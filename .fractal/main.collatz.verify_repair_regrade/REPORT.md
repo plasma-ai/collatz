@@ -24,6 +24,13 @@
   - `math/spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index.md`;
   - `math/spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/evidence/`
     (the complete pinned code tree);
+  - `math/spine_potential/L528_g2_prime_top_density_kill/leads/mechanism_reach_ceiling/_index.md`;
+  - `math/spine_potential/L528_g2_prime_top_density_kill/leads/mechanism_reach_ceiling/evidence/`
+    (the complete pinned code tree);
+  - `math/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index.md`
+    and its complete pinned `evidence/` tree;
+  - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
+    (no evidence directory exists at the pin; this is the refuted history row);
   - the cited dependency pages
     `math/spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index.md`,
     `math/spine_potential/L683_garcia_tal_floor/_index.md`,
@@ -34,8 +41,11 @@
     `math/g2_divergence/b1/L10_parity_words_above_floor/_index.md`,
     `math/models_computation/L115_bounded_excess_fragments/_index.md`,
     `math/g2_divergence/zeta/L268_chi_completeness_rotation/_index.md`,
-    `math/g2_divergence/zeta/L440_truncated_explicit_formula/_index.md`, and
-    `math/wall/wallb/d1/L260_schedule_rigidity/_index.md`.
+    `math/g2_divergence/zeta/L440_truncated_explicit_formula/_index.md`,
+    `math/wall/wallb/d1/L260_schedule_rigidity/_index.md`,
+    `math/spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index.md`,
+    and
+    `math/spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index.md`.
 - **Live governing/read-only paths:** `wiki/anatomy.md`,
   `wiki/nodes/verify.md`, and the live parent ledger
   `main.collatz:math/lemmas.md` at each verdict.
@@ -120,6 +130,49 @@ radio-first wording I nevertheless displayed that already-receipted UUID
 again.  This was a repeated display, not a new arrival, and added no author
 or sibling mathematics. No other `.fractal` node directory was read, no
 merge was performed, and no subscription was added.
+
+Iteration 87.3 repeated the four checks before lots 6–7 were adjudicated.
+At EXECUTE start the printed record was:
+
+```text
+HEAD=b5b7d1a1e0bfd48602107b87a31c8df6a4f76b1e
+?? .fractal/main.collatz.verify_repair_regrade/plans/2026-07-31T07:02:49.967Z-87.3-close_pool_lots6_7_crosslot.md
+MERGE_HEAD_ABSENT
+MERGE_COMMITS_PARENT_TO_HEAD_BEGIN
+MERGE_COMMITS_PARENT_TO_HEAD_END
+MERGE_BASE=e6870cdc2986eeecde8f1314de3e7c2674313b85
+PIN_RESOLVES=e6870cdc2986eeecde8f1314de3e7c2674313b85
+sub_id,node,target,channel,created_at
+```
+
+The sole status entry was PREPARE's own current plan; no committed repository
+surface was modified, no merge was in progress, no parent-to-node merge
+commit existed, the base was the true freeze, the freeze resolved, and the
+subscription table was empty.  `git archive` then printed every selected
+lot-6 and lot-7 page/evidence path and the cited dependency pages into
+`tmp/frozen_87_3`; `tmp/execute/frozen_extract.stdout` is the extraction
+record.  The inbox remained zero unread/one total, the one being already
+receipted parent UUID `077F7D02`, whose only content was the pin resolution.
+No author audit file existed under either pinned lot, and no other node
+directory was read.
+
+The closing isolation replay printed the same branch head and:
+
+```text
+MERGE_HEAD_ABSENT
+MERGE_COMMITS_PARENT_TO_HEAD_BEGIN
+MERGE_COMMITS_PARENT_TO_HEAD_END
+OUTSIDE_NODE_DIFF_BEGIN
+OUTSIDE_NODE_DIFF_END
+PARENT=fe05a1d6d8c611b19d03bf47916a36f6e64fb2b3
+MERGE_BASE=e6870cdc2986eeecde8f1314de3e7c2674313b85
+PIN_RESOLVES=e6870cdc2986eeecde8f1314de3e7c2674313b85
+sub_id,node,target,channel,created_at
+```
+
+Thus every pending write remained inside this node, no merge entered, and the
+blind/pin checks still held after adjudication.  Full output is
+`tmp/execute/isolation_final.stdout`.
 
 ## Lot 1: floor_forced_word_law
 
@@ -1016,7 +1069,16 @@ minimum ratio at \(N=5488\) strictly between \(2^{-14}\) and \(2^{-13}\),
 terminal \((\Delta,z,r)\) bit lengths \((16326,16324,16298)\), and the exact
 all-ones segment \(1,\ldots,74\).
 
-All eight mutation teeth were re-invoked and their actual witnesses printed:
+All eight mutation teeth were re-invoked from pinned bytes by the retained
+normalization producer:
+
+```sh
+.fractal/main.collatz.verify_repair_regrade/tmp/venv_py313/bin/python \
+  .fractal/main.collatz.verify_repair_regrade/harness/lot2/teeth_rerun.py \
+  --frozen-main .fractal/main.collatz.verify_repair_regrade/tmp/frozen_87_3/math/spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/evidence/main.py
+```
+
+Its actual output was:
 
 ```text
 1: P=9,Q=4,C=5,r=3,s=8 (reversed delta*r)
@@ -1028,8 +1090,9 @@ All eight mutation teeth were re-invoked and their actual witnesses printed:
 7: even jump at low-lift index 74
 8: H75=224 and rbar_75 is not all ones
 TOTAL 8
-EXIT=0
 ```
+
+The producer exited `0`.
 
 **Structurally disjoint verifier leg.** The author computes affine data by a
 forward recurrence and solves seed classes with modular inverses; the verifier
@@ -2430,66 +2493,642 @@ artifact (\(4097\) instead of \(17093\)) rather than failing loudly.
 
 ### (a) Restatement
 
-PENDING — scheduled for a later iteration.
+This is an **open lead, tier 0 (author-recorded)** under L528.  It states two
+candidate-proof reach bounds for one floor/pinch mechanism; it proves neither
+non-firing nor a kill, closes none of L527–L529, and says nothing about L528's
+bounded-pd-subsequence face.  Its input is the corrected, memberwise cap law:
+for fixed \(\gamma,h>0\), if
+\(\Phi(n)\ge2^{\gamma n}\) and \(p_w(K)\ge2^{hK}\), then some
+\(K_0(\gamma,h)\) has
+\(\Phi(p_w(K))>2^K+2\) for **every** integer \(K\ge K_0\); firing can remain
+only at \(1\le K<K_0\).  Here
+\(\lambda=\log_2(3/2)\), and on the stated bounded-\((1+S_N)\)
+(F)/convergent-anchor regime the filed height envelope is
+\(\Phi(N)=M H_w^*(N)+1\), with \(M\) the hypothetical realizer scale.
+
+**THEOREM 1 (rate ceiling).**  For every binary parity word and the stated
+Collatz height envelope, \(h\le1\) and \(\gamma\le\lambda\).  Therefore
+\[
+ \gamma2^h\le2\lambda=\log_2(9/4)<2,
+\]
+so \(\gamma2^{hK}>K+1\) fails at \(K=1\) for every admissible pair.  In the
+best admissible pair \((\gamma,h)=(\lambda,1)\), it also fails at \(K=2\)
+and first holds at \(K=3\).  Thus every permissible cap index satisfies
+\(K_0\ge3\), and the residual range contains \(\{1,2\}\).  The claimed price is
+\[
+ K_0=O\!\left(h^{-2}+h^{-1}\log(1/\gamma)\right);
+\]
+for \(\gamma=1/2\) and \(h=1,1/2,1/8,1/32\), the exact displayed values are
+\(4,9,55,295\).  The labelled wall consequence is only that stronger
+admissible rates cannot restore an every-\(K\) conclusion for this mechanism.
+
+**THEOREM 2 (firing window).**  Quantify over every aperiodic \(w\) satisfying
+\(p_w(K)\ge2^{hK}\), every filed envelope
+\(\Phi(N)=M H_w^*(N)+1\) satisfying \(\Phi(n)\ge2^{\gamma n}\), and put
+\(h_1=H_w^*(2)>0\).  Every firing integer \(K\) is claimed to obey
+\[
+ \log_2(Mh_1-1)<K<K_0(\gamma,h),
+\]
+and a nonempty window necessarily has
+\[
+ M<\frac{2^{K_0(\gamma,h)}+1}{h_1}.
+\]
+The \(+1\) is retained at the sign site: the collision pinch is
+\(2^K\le|x_j-x_i|\le\max(x_i+1,x_j+1)-2\), hence the firing threshold is
+\(2^K+2\).  The stated consequence is a reach ceiling depending on \(M\),
+not an absolute scale bound and not a proof that firing never occurs.
 
 ### (b) Checklist verdicts
 
-PENDING — scheduled for a later iteration.
+1. **“Almost all” upgraded to “all”: not found.**  Both the rate hypotheses
+   and the firing conclusion are pointwise for a fixed member.
+2. **Induction presupposing termination: not found.**  The cap induction starts
+   at an explicitly chosen \(K_0\) and advances a decreasing ratio.
+3. **Probabilistic/averaging heuristic as proof: not found.**  All rate and
+   edge comparisons are deterministic.
+4. **Circular use of Collatz-equivalent content: not found.**  The page bounds
+   one mechanism and expressly leaves all kill statements open.
+5. **Exceptional sets dropped from density: not found.**  Aperiodicity,
+   memberwise constants, the bounded-\((1+S_N)\) regime, and the finite initial
+   range are explicit.
+6. **2-adic conjugacy misuse: not-applicable.**  No 2-adic transport is used.
+7. **Finite verification overreach: not found in the mathematical tables.**
+   The twelve/sixteen rate-pair tables and finite Morse–Hedlund sample are
+   fenced; the universal steps have symbolic proofs.
+8. **Relaxed/averaged convergence substituted for an orbit: not found.**
+   \(\Phi\) is a pointwise envelope for the fixed hypothetical realizer.
+9. **Model-class transport instead of entailment: not-applicable.**
+10. **Infinite-family uniformity from finite members: not found.**  The theorem
+    says fixed memberwise \(\gamma,h\), and claims no family uniformity.
+11. **Consequence sentences as claim surfaces: refuted.**  “Exact arithmetic
+    only” is a pinned evidence consequence, but `firing_window.py:33` chooses
+    letters using the binary float literal `0.6180339887`.
+12. **Sequence quantifiers carry inventory bounds: passed, with one domain
+    defect.**  Every-\(K\), sufficiently-large-\(K\), aperiodic, and finite
+    ranges are explicit; however the displayed real logarithm omits the
+    required \(Mh_1>1\) domain.
+13. **Reproducibility notes: refuted.**  All advertised commands reran, but the
+    card's exact-only description is false at the word-generation decision.
+14. **Verdict words spelled in full: passed.**  This lot uses
+    `refuted-as-stated`.
+15. **Certified-bracket functions fail loudly: not-applicable to the rate
+    algebra; refuted for the exactness claim.**  No certified enclosure routine
+    is used, and the float decision is neither bracketed nor guarded.
+16. **Harness leg with no failing input: passed.**  Four independent red inputs
+    respectively reject \(K=2\) propagation, the filed edge as sharp, a real
+    logarithm at \(Mh_1=1\), and acceptance of the float as exact.
+
+All eight fresh source mutations across `main.py`, `rate_ceiling.py`, and
+`firing_window.py` printed named failures and exited nonzero.  That confirms
+the existing mathematical teeth; none tests the false exact-arithmetic prose.
+Orbit-ensemble deduplication is not-applicable because no statistical
+significance claim is made.
 
 ### (c) Weakest steps re-derived
 
-PENDING — scheduled for a later iteration.
+**1. Rate ceiling and the first possible propagation index.**  Binary
+complexity gives \(p_w(K)\le2^K\), so
+\(2^{hK}\le2^K\) for all \(K\), hence \(h\le1\).  Since
+\[
+ P_N=\frac{3^{O_N}}{2^N}\le(3/2)^N=2^{\lambda N},
+\]
+bounded \(1+S_N\) gives \(\Phi(N)\le C2^{\lambda N}\).  Combining this with
+\(\Phi(N)\ge2^{\gamma N}\) for all \(N\) forces
+\(\gamma\le\lambda\).  At the extremal pair, exponentiation converts the first
+three tests to exact integers:
+\[
+\begin{array}{c|c}
+K&\lambda2^K>K+1\\ \hline
+1&9>16\quad\text{false}\\
+2&81>128\quad\text{false}\\
+3&6561>4096\quad\text{true}.
+\end{array}
+\]
+The product ceiling itself is \(2\lambda<2\iff9<16\).  Thus the advertised
+\(K_0\ge3\) and surviving \(\{1,2\}\) are exact.
+
+For existence and pricing, choose \(K_0\) so that
+\(\gamma2^{hK_0}>K_0+1\) and
+\(2^h\ge(K_0+2)/(K_0+1)\).  The second ratio decreases; multiplying the first
+strict inequality by \(2^h\) and using the second propagates it.  Taking
+\[
+K_0\gg h^{-1}\log(1/\gamma)+h^{-1}\log(1/h)+h^{-1}
+\]
+satisfies both, and \(\log(1/h)=O(1/h)\) on \(0<h\le1\), yielding the page's
+looser \(O(h^{-2}+h^{-1}\log(1/\gamma))\) price.
+
+**2. Firing-window algebra.**  Firing is exactly
+\[
+2^K+1>M H_w^*(p_w(K)).
+\]
+Morse–Hedlund gives \(p_w(K)\ge K+1\ge2\) for aperiodic \(w\); monotonicity of
+\(H_w^*\) therefore gives \(2^K+1>Mh_1\).  When \(Mh_1>1\), taking logarithms
+gives the displayed lower edge.  The corrected cap gives \(K<K_0\).
+Consequently the page's scale inequality follows, although it is deliberately
+loose: because \(K\) is integral, the exact first value that makes the window
+empty is
+\[
+ Mh_1\ge 2^{K_0-1}+1,
+\]
+not \(2^{K_0}+1\).  The filed inequality remains a valid necessary condition,
+but its “edge sharpness” evidence does not make it the exact cutoff.
+
+The earliest unsupported expression is now explicit: the hypotheses state
+only \(h_1>0\), so \(Mh_1-1\) may be nonpositive.  The repair is to add
+\(Mh_1>1\), retain \(2^K+1>Mh_1\) instead of taking a real logarithm, or state
+an extended-real convention.
 
 ### (d) Strongest attack
 
-PENDING — scheduled for a later iteration.
+The fixed attack list targeted \(K=1,2\), the price asymptotic, both firing
+edges, the logarithm's domain, aperiodicity, the exact-only evidence claim,
+the sign-site constants, and any attempted family-to-member transport.
+
+The strongest mathematical boundary was \(M=h_1=1\).  The independent
+full-language construction printed
+`m=1 h1=1 p1=2 phi_p1=2 log_argument=0 firing_K1=1`: the inequality form is
+meaningful and fires at \(K=1\), while the displayed real logarithm is
+undefined.  This is a missing domain fence, not a disproof of the corrected
+cap.  The same harness exhaustively checked 592 dyadic admissible rate pairs
+(1184 separate \(K=1,2\) failures), 84 analytic price certificates, and exact
+backward firing edges for \(K_0=3,\ldots,20\).  No rate-ceiling
+counterexample was found.
+
+The decisive pinned-artifact counterexample is simpler and source-exact:
+
+```text
+FROZEN_EXACTNESS_COUNTEREXAMPLE float_decision_line=33 literal=0.6180339887
+```
+
+The frozen card and page say “Exact arithmetic only,” but
+`firing_window.py:33` assigns that binary float to the Sturmian-word slope and
+uses it in letter decisions.  This directly falsifies the reproducibility
+surface.  The repair shape is to use certified rational/Decimal bounds with a
+fail-loud distance guard, or weaken the description to finite floating-point
+evidence.
+
+Exact keeper command:
+
+```sh
+.fractal/main.collatz.verify_repair_regrade/tmp/venv_py313/bin/python \
+  .fractal/main.collatz.verify_repair_regrade/harness/lot6/verify.py \
+  --frozen-firing-window \
+  .fractal/main.collatz.verify_repair_regrade/tmp/frozen_87_3/math/spine_potential/L528_g2_prime_top_density_kill/leads/mechanism_reach_ceiling/evidence/firing_window.py
+```
+
+The output in `tmp/execute/lot6_harness.stdout` ended
+`LOT6_INDEPENDENT_CORE_PASS_PINNED_ARTIFACT_REFUTED`.  Appending each of
+`--accept-k2-propagation`, `--require-filed-edge-sharp`,
+`--require-real-log-at-boundary`, and `--accept-float-as-exact` separately
+printed its exact witness and exited 1; combined output is
+`tmp/execute/lot6_harness_red.stdout`.
 
 ### (e) Dependency check
 
-PENDING — scheduled for a later iteration.
+The sanctioned live-ledger read at filing found L260/L261 proved tier 2,
+L527/L528/L529 open, and no claim row for this lead.  The page's corrected cap
+carrier is the pinned `height_complexity_collision` stub; that stub points
+whole to lot 3's folded demand-law flank and says “eventual finite localization
+only.”  Lot 3 carries exactly the fixed-member \(K\ge K_0\) statement used
+here.  Although lot 3 was refuted as a whole, this cap fragment survived its
+independent audit and was also re-derived above; no false family-to-member
+transport is consumed.
+
+The positional-height page is used only for
+\(\Phi=M H_w^*+1\), monotonicity, and the bounded-\((1+S_N)\) regime.  The
+binary and Morse–Hedlund inputs are stated locally.  The mutual carrier
+pointers are consistent with the pin.  The missing \(Mh_1>1\) fence is local
+to this page, not supplied by any cited row.
 
 ### (f) Evidence re-runs and disjoint reproduction leg
 
-PENDING — scheduled for a later iteration.
+All three frozen executables were run with the node-local Python and their
+terminal banners read (the `main.py` banner additionally ends with a
+`wrote=` tail naming its scratch `report.json`; that machine-local path tail
+is elided here):
+
+```text
+rate_ceiling.py: RATE_CEILING PASS
+firing_window.py: FIRING_WINDOW PASS
+main.py: MECHANISM_REACH PASS legs=19 best_case_K0=3
+```
+
+The tables reproduced the sixteen rate pairs
+\((\gamma,h)\in\{1/2,1/4,1/16,1/64\}\times\{1,1/2,1/8,1/32\}\), the exact
+\(K_0\) values, the aperiodic \(p_w(1..6)=[2,3,4,5,6,7]\), the periodic
+control \(p(11..14)=[11,11,11,11]\), and the two advertised edge controls.
+Full outputs are `tmp/execute/lot6_rate_ceiling.stdout`,
+`tmp/execute/lot6_firing_window.stdout`, and
+`tmp/execute/lot6_main.stdout`; the fresh JSON is
+`tmp/execute/lot6_main_output/report.json`.
+The interpreter was Python 3.13.12 in the node-local scratch venv; `pip
+freeze` was empty, and every retained leg uses only the standard library.
+
+The fresh mutation command recorded in `harness/lot6/README.md` killed all
+eight mutations and printed
+`LOT6_MUTATION_AUDIT_PASS killed=8`; output is
+`tmp/execute/lot6_mutation_teeth.stdout`.
+
+The structurally disjoint keeper uses integer power comparisons, exhaustive
+dyadic rates, analytic sufficient bounds, an independently constructed
+full-language boundary, and static frozen-source inspection; it imports none
+of the author's modules.  Its exact command and all red commands are in
+`harness/lot6/README.md`, and its principal exact output was:
+
+```text
+RATE_CEILING_CLEARED K1=9<=16 K2=81<=128 K3=6561>4096 first_true=3
+DYADIC_ADMISSIBLE_EXHAUST pairs=592 K1_K2_failure_checks=1184
+ANALYTIC_PRICE_CERTIFICATES checks=84 maximum_sufficient_K=65540
+BACKWARD_FIRING_EDGES K0=3..20 checks=18 first_empty_at_K0_3=5 first_empty_at_K0_20=524289 formula=2^(K0-1)+1
+FULL_LANGUAGE_BOUNDARY max_k=8 word_length=3580 padding=1530 block_length=2048 complexity_checks=8 m=1 h1=1 p1=2 phi_p1=2 log_argument=0 final_phi4_num_bits=9710 final_phi4_den_bits=6129 final_rate_rhs_exp=3580 firing_K1=1
+FROZEN_EXACTNESS_COUNTEREXAMPLE float_decision_line=33 literal=0.6180339887
+LOT6_INDEPENDENT_CORE_PASS_PINNED_ARTIFACT_REFUTED
+```
 
 ### Verdict
 
-PENDING — scheduled for a later iteration.
+`refuted-as-stated` — the rate ceiling, \(K_0\ge3\), loose pricing,
+corrected-cap use, and inequality form of the firing window survived.  The
+displayed log lacks its real-domain fence, and the pinned exact-only evidence
+claim is directly false because a float decides the frozen word.
 
 ## Lot 7: L583/L584 remint pair
 
 ### (a) Restatement
 
-PENDING — scheduled for a later iteration.
+The pair consists of two distinct live rows with the same descriptive slug but
+different ids and content.  Pinned and live `math/lemmas.md` record **L583
+proved tier 0** (author-recorded) and **L584 refuted tier 0**.  L584 preserves
+the historically refuted mint; its evidence tree was moved to L583, and its
+page says to cite L583, never L584, for the values-form result.  L583 is the
+reminted repaired core.  Absence of an L584 evidence directory is therefore
+status-compatible, not a missing proof artifact.
+
+Both use \(T(x)=(3x+1)/2\) on odds and \(x/2\) on evens, pre-step parity,
+\(L_3=\log_2 3\), \(\beta=1/L_3\),
+\(e(n)=\lfloor n\beta\rfloor\),
+\[
+ W(n)=e(n+1)-e(n),\qquad
+ W_\gamma(n)=\lfloor(n+1)\beta+\gamma\rfloor-\lfloor n\beta+\gamma\rfloor
+\]
+for every \(\gamma\in[0,1)\).  A supercritical convergent rung is
+\((h,q)\) with \(3^q>2^h\); \((h',q')\) is its successor, \(h''\) the
+numerator two rungs later, and \((h_-,q_-)\) its predecessor.  The aligned
+mid-cell word is
+\[
+C(n)=\left\lfloor\frac{2q(n+1)-1}{2h}\right\rfloor-
+     \left\lfloor\frac{2qn-1}{2h}\right\rfloor,
+\]
+with \(q\) ones.  For a length-\(h\), \(q\)-one word with one positions
+\(j_i\), \(c_w=\sum_i3^{q-1-i}2^{j_i}\), and \(c_{\max}\) is the maximum
+over all \(h\) rotations.  Put
+\[
+D=3^q-2^h,\quad N=h+h'-2,\quad
+\Lambda=N+h''+h'-1.
+\]
+Except for the explicitly fenced endpoint table below, L583 quantifies every
+clause over **every** supercritical convergent rung, certified or not.
+
+**LEMMA P.**  Universally,
+\(W(0)=0\ne1=C(0)\), \(W(n)=C(n)\) for
+\(1\le n\le h+h'-2\), and disagreement returns at
+\(n=h+h'-1\).  Hence the canonical prefix has at most one fixed-phase defect
+through \(L^*=h+h'-1\), while \(W[1:1+L)\) is defect-free for
+\(L\le N\).  Only at the seven machine-swept rungs through
+\((176251,111202)\), after minimising over **all** \(h\) phases, L583 asserts
+the exact endpoint minima \(1,2\) at \(L^*,L^*+1\) and \(0,1\) at
+\(N,N+1\).  It expressly does not extrapolate those phase minima to all
+rungs.  Berthé–Holton–Zamboni, Proposition 3.3 and §4.2, is cited only for
+the characteristic-prefix word-side numerator, not for the all-phase Hamming
+translation.
+
+**LEMMA D+.**  At every rung,
+\[
+\frac{\ln2}{2}\frac{2^h}{q'}<D<\frac{2^h}{q'}.
+\]
+**THEOREM C.**  If \(h'\ge8\), define
+\[
+M=q'(2^{h'-2}-2q),\qquad
+B_{\rm safe}=\lfloor\log_2(M-1)\rfloor.
+\]
+Then \(M>1\), \(B_{\rm safe}\ge h'-2\), and for every integer
+\(0\le B\le B_{\rm safe}\),
+\(D2^B+c_{\max}<2^N\).  L261 Theorem A at \(d=0\) therefore excludes every
+positive integral \(T\)-window, entering at a value at most \(2^B\), whose
+word is \(W(1),\ldots,W(N)\).  Unbounded successor numerators make every fixed
+value scale served by some rung.  L363's all-rotation bound
+\(c_{\max}<q3^q<q2^{h+1}\) is the stated input; no partial-quotient growth
+hypothesis is used.
+
+**THEOREM U.**  For every \(h'\ge8\), every positive integral orbit window of
+length \(\Lambda\), every \(\gamma\in[0,1)\), and every
+\(B\le B_{\rm safe}\), it is impossible that the parity word be a factor of
+\(W_\gamma\) and every window value be at most \(2^B\).  In entering-value
+form, \(x_0\le2^b\) is sufficient whenever
+\[
+3\,2^b+\Lambda+1\le M-1.
+\]
+This uses \(x_t\le3x_0+t+1\), common factor language and the stated
+Morse–Hedlund recurrence length from L346.  In particular the page carries a
+one-bit price when its additional side condition holds, and exact measured
+entering ceilings \(67,490,24737\) at the three displayed rungs.
+
+**COROLLARY U′.**  For every \(d\ge0\), if a length-\(L\) positive integral
+window is within Hamming distance \(d\) of a factor of some \(W_\gamma\), all
+its values are at most \(2^B\) with \(B\le B_{\rm safe}\), and
+\(L\ge(d+1)\Lambda\), then it is impossible.  The least-serving
+\(h'\sim b\) statement and the displayed \(\Lambda/B_{\rm safe}\) ratios are
+explicitly **measured, not derived**; no overshoot law is claimed.  The exact
+identity
+\(\Lambda=(2+a_{k+2})h'+2h-3\) is retained.  The tail-level exclusion is
+credited to L362; the finite-window/value-scale form is the asserted addition.
+The band-narrow consequence is expressly conditional on L320(c), tier 0; the
+band-wide half, excursion costs/counts, L528, and Collatz remain open.  The
+\(+1\) sign site is L261's positive affine constant and has no asserted
+\(3x-1\) twin analogue.
+
+The remint boundary is therefore exact: L584's universal all-rung phase
+endpoints became L583's seven-rung table; the displayed window price changed
+from \(\Lambda+N\) to \(\Lambda\); L320 was added and cited at tier 0; and
+least-serving \(h'\sim b\) became measured.  The fixed-phase plateau, D+,
+Theorems C/U, carry bound, and U′ pigeonhole moved as the claimed surviving
+core.
+
+More explicitly, the **L584 statement retained as refuted history** has the
+same conventions, D+, C, U, U′, sign site, and every-supercritical-rung
+quantifiers just restated, but it asserts all-phase endpoint exactness at
+every rung, prints the intercept windows as
+\(312,2672,126792=\Lambda+N\), states least-serving \(h'\sim b\) without the
+measured/no-overshoot fence, and consumes L320 only as a prose pin.  Its
+machine cap is seven phase-swept rungs, four named exact ceiling points, six
+intercepts at each of three rungs, and 260-letter constructed-orbit value
+checks.  L583 retains exactly those finite caps but corrects their reading:
+the occurrence executable certifies a start by \(\Lambda\), hence containment
+only inside \(\Lambda+N\); length-\(\Lambda\) containment is the imported
+recurrence theorem, not that finite leg.
 
 ### (b) Checklist verdicts
 
-PENDING — scheduled for a later iteration.
+1. **“Almost all” upgraded to “all”: not found.**  Universal fixed-phase and
+   per-rung clauses are distinguished from the seven-rung all-phase table.
+2. **Induction presupposing termination: not found.**  The CF and
+   pigeonhole arguments are finite; scale service uses unbounded convergent
+   denominators, not orbit termination.
+3. **Probabilistic/averaging heuristic as proof: not found in the statement.**
+   Random-orbit band lengths and \(h'\sim b\) are labelled measured.
+4. **Circular use of Collatz-equivalent content: not found.**  The page states
+   finite necessary exclusions and explicitly disclaims L528/Collatz.
+5. **Exceptional sets dropped from density: not found.**  The
+   \(h'\ge8\), \(B\)-range, \(\gamma\)-range, seven-rung fence, and window
+   lengths are explicit.
+6. **2-adic conjugacy misuse: not found.**  The 2-adic constructed values are
+   finite evidence only; positive-integral exclusion is supplied by L261.
+7. **Finite verification overreach: refuted in the evidence description.**
+   The mathematical all-phase claim is fenced to seven rungs, but the evidence
+   card calls twelve random placements “complete enumeration.”
+8. **Relaxed/averaged convergence substituted for an orbit: not found.**
+   Mechanical factors and positive integral orbit windows remain distinct.
+9. **Model-class transport instead of entailment: not-applicable.**
+10. **Infinite-family uniformity from finite members: not found.**  The page
+    expressly declines an overshoot theorem and imports recurrence for the
+    universal intercept step.
+11. **Consequence sentences as claim surfaces: refuted.**  The L583 evidence
+    surface still calls itself L584, claims complete enumeration, and says
+    every leg fails nonzero although one exact-point leg has no assertion.
+12. **Sequence quantifiers carry inventory bounds: passed in the repaired
+    statement.**  Every-rung, seven-rung-only, every phase, every intercept,
+    \(d\ge0\), and all machine caps are separated.
+13. **Reproducibility notes: refuted.**  `main.py` opens “Evidence battery for
+    L584” and terminates `all L584 legs passed`; `defect_tolerant.py` samples
+    rather than enumerates; `intercept_uniform.py` still prints the old
+    \(\Lambda+N\) lengths.
+14. **Verdict words spelled in full: passed.**  This lot uses
+    `refuted-as-stated`.
+15. **Certified-bracket functions fail loudly: refuted in one exact leg.**
+    Decimal floor decisions carry a guard, but `ceiling_exact_points.py`
+    merely prints a Boolean match and exits 0 when that match is false.
+16. **Harness leg with no failing input: passed.**  The independent keeper's
+    four red inputs reject stale identity, sampled-as-complete coverage, the
+    unrepaired executable window, and omission of L346.
+
+Pair ids, statuses, tiers, statement hashes, and both pinned/live ledger rows
+were checked independently.  The same slug is allowed; no id is reused and
+the content is distinct.  Orbit-ensemble deduplication is not-applicable.
 
 ### (c) Weakest steps re-derived
 
-PENDING — scheduled for a later iteration.
+**1. D+ and the cell inequality.**  Let
+\(\delta=L_3-h/q>0\) and \(t=q\delta\).  Consecutive-convergent bounds give
+\[
+\frac1{q+q'}<t<\frac1{q'}.
+\]
+Because \(D=2^h(2^t-1)\) and
+\((\ln2)t<2^t-1<t\) on \(0<t<1\), while
+\(q+q'<2q'\), D+ follows.  If \(B\le B_{\rm safe}\), then
+\[
+\begin{aligned}
+D2^B+c_{\max}
+&<\frac{2^h}{q'}q'(2^{h'-2}-2q)+q2^{h+1}\\
+&=2^{h+h'-2}=2^N.
+\end{aligned}
+\]
+For \(h'\ge8\), \(q<h'\) and \(q'\ge2\); the elementary
+\(2^{h'-2}\ge4(h'-1)+1\) gives
+\((q'-1)2^{h'-2}\ge2qq'+1\), hence \(M-1\ge2^{h'-2}\) and
+\(B_{\rm safe}\ge h'-2\).  This reproduces the load-bearing strictness.
+
+**2. Intercept transport and entering values.**  The L346 recurrence input
+places the defect-free length-\(N\) plateau factor inside every
+length-\(\Lambda=N+h''+h'-1\) mechanical window.  Theorem C then excludes it
+when the values are in the safe cell.  For a slope-\(\beta\) factor, the first
+\(t\) letters have at most \(t\beta+1\) ones, so the homogeneous multiplier is
+at most \(3\); expanding the positive affine carries bounds their normalized
+sum by \(t+1\), giving \(x_t\le3x_0+t+1\).  Thus the entering condition places
+every translated value below \(M\), and the same strict cell calculation
+applies directly with \(X\le M-1\).
+
+**3. Defect tolerance.**  Deleting \(d\) defect positions leaves at most
+\(d+1\) clean runs with total length \(L-d\).  If
+\(L\ge(d+1)\Lambda\), one run has length at least
+\[
+\left\lceil\frac{L-d}{d+1}\right\rceil\ge\Lambda,
+\]
+so Theorem U applies.  The keeper exhaustively checked all 4430 placements for
+\(\Lambda=1,\ldots,6\) and \(d=0,\ldots,3\), independently of the frozen
+sampling code.
+
+**4. Fixed-phase prior-art fence.**  The
+[publisher's paper page](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/122/4/82056/initial-powers-of-sturmian-sequences)
+confirms Berthé–Holton–Zamboni, *Acta Arith.* 122 (2006), 315–347, DOI
+10.4064/aa122-4-1.  Proposition 3.3 in the
+[publisher's PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/82056)
+computes prefix powers from S-adic/
+Ostrowski digits; §4.2 specializes to the characteristic sequence by setting
+all intercept digits to zero.  This is compatible with L583's narrowed
+characteristic-prefix use and does not supply min-over-all-phases Hamming
+endpoints.  Independent exact power comparison verified 26437 fixed-phase
+letters across four rungs; the seven-rung endpoint table remains finite
+machine evidence at its stated fence.
 
 ### (d) Strongest attack
 
-PENDING — scheduled for a later iteration.
+The fixed attack list preceded any audit-file check and targeted the remint
+identity, coverage claims, the repaired \(\Lambda\) window, literal
+dependencies, core arithmetic, scope drift, id reuse, L584's missing evidence,
+and all finite caps.
+
+Three executable defects were exhibited.
+
+1. Frozen `evidence/main.py:1,49` still says L584, although it resides under
+   L583 and L584's page says the tree moved.
+2. The card says U′ uses “complete enumeration of defect placements,” but
+   `defect_tolerant.py:23,62` seeds `random` and samples one placement for
+   each of three \(\gamma\)'s and four \(d\)'s.  That is 12 samples.  At the
+   filed \(\Lambda=2105\), the exact advertised placement inventory is
+   \[
+   3\sum_{d\in\{0,1,3,10\}}\binom{(d+1)2105}{d}
+   =36556275449146066610636775691996489623.
+   \]
+3. Mutating the expected shifted ceiling from 125758 to 125759 made
+   `ceiling_exact_points.py` print
+   `match: shifted False, prefix True` and still exit 0.  The aggregate runner
+   checks only return codes, so the false exact point is accepted.
+
+The mutation run printed:
+
+```text
+TOOTH plateau_anchor KILLED
+TOOTH intercept_ceiling KILLED
+TOOTH defect_pigeonhole KILLED
+TOOTH ceiling_exact_point ESCAPED_FALSE_COMPARISON
+LOT7_MUTATION_AUDIT killed=3 escaped=1 failing_input=wrong_expected_ceiling_125759
+```
+
+The repaired theorem says length \(\Lambda\), while the frozen composition leg
+still computes and prints `occ_bound + N`, namely
+\(312,2672,126792\), rather than \(230,2105,101013\).  L583 itself discloses
+that this leg certifies only occurrence start and imports recurrence for the
+length-\(\Lambda\) claim, so this is a coverage/reproducibility defect, not a
+counterexample to Theorem U.
+
+Exact independent command:
+
+```sh
+.fractal/main.collatz.verify_repair_regrade/tmp/venv_py313/bin/python \
+  .fractal/main.collatz.verify_repair_regrade/harness/lot7/verify.py \
+  --l583 .fractal/main.collatz.verify_repair_regrade/tmp/frozen_87_3/math/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index.md \
+  --l584 .fractal/main.collatz.verify_repair_regrade/tmp/frozen_87_3/math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md \
+  --evidence .fractal/main.collatz.verify_repair_regrade/tmp/frozen_87_3/math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence \
+  --ledger .fractal/main.collatz.verify_repair_regrade/tmp/frozen_87_3/math/lemmas.md
+```
+
+Its exact output is in `tmp/execute/lot7_harness.stdout`; the four red-input
+runs are in `tmp/execute/lot7_harness_red.stdout`.
 
 ### (e) Dependency check
 
-PENDING — scheduled for a later iteration.
+The sanctioned live parent ledger at filing recorded L260/L261 proved tier 2,
+L320 and L346 proved tier 0, L362/L363/L441 proved tier 1, L528 open, L583
+proved tier 0, and L584 refuted tier 0.  Thus every named external row exists
+at the standing L583 says it consumes.  L320 is now present in `depends_on`
+and its band-narrow consequence is expressly tier-0 conditional.
+
+There is one literal dependency defect: Theorem U explicitly says it consumes
+L346's recurrence package and J3 move, but L583's frontmatter lists only
+L261, L363, L441, L362, and L320.  The page's own “consumption note”
+acknowledges this omission without adjudicating it.  Since L346 is
+load-bearing for the universal-intercept theorem, the literal dependency
+listing is incomplete even though the row is live.  The repair is simply to
+add L346 to `depends_on` (or carry the recurrence proof locally).
+
+L584's refuted row and L583's proved tier-0 row are simultaneously present,
+distinct, and linked reciprocally.  No identifier was reused.  No tier
+promotion follows from this verification.
 
 ### (f) Evidence re-runs and disjoint reproduction leg
 
-PENDING — scheduled for a later iteration.
+Every frozen L583 evidence leg was run separately, then the aggregate was run
+from pinned bytes; each leg's decisive printed line follows
+(`ceiling_exact_points.py` prints no PASS banner, so its mid-stream match
+line is quoted; the others are terminal banners):
+
+```text
+plateau_all_rungs.py: ALL CHECKS PASSED (92 checks, 29.6s)
+ceiling_exact_points.py: match: shifted True, prefix True
+intercept_uniform.py: ALL PASS
+defect_tolerant.py: ALL PASS
+main.py: all L584 legs passed
+```
+
+The separate and aggregate processes exited 0.  Printed outputs are
+`tmp/execute/lot7_plateau.stdout`, `tmp/execute/lot7_ceiling.stdout`,
+`tmp/execute/lot7_intercept.stdout`, `tmp/execute/lot7_defect.stdout`, and
+`tmp/execute/lot7_main.stdout`; the pre-rerun committed JSON snapshot is
+`tmp/execute/lot7_pinned_results_snapshot.json`.  The plateau leg reproduced
+all seven phase sweeps and anchors; the ceiling leg reproduced the stated
+points; the intercept leg printed the old longer windows; the defect leg
+printed twelve sampled configurations.
+The interpreter was Python 3.13.12 in the same empty-dependency scratch venv;
+all frozen and retained programs are standard-library only.
+
+The fresh mutation command is in `harness/lot7/README.md`; its output
+`tmp/execute/lot7_mutation_teeth.stdout` is the exhibited
+three-killed/one-escaped result above.
+
+The disjoint keeper imports no frozen module.  It derives
+\(\lfloor n/\log_2 3\rfloor\) by exact comparison \(3^e\le2^n\), validates
+convergent sides and determinants, reconstructs the plateau and cell
+inequality, exhausts an independent defect inventory, parses both frontmatter
+blocks and ledger rows, and treats frozen code only as text for the coverage
+audit.  Its principal printed output was:
+
+```text
+PAIR_BOUNDARY ids=L583,L584 status=proved,refuted tier=0,0 sha_prefix=013dbf374510,0dd111a2cf1e
+INDEPENDENT_INTEGER_CORE rungs=4 plateau_letters=26437 cell_checks=4 method=power_comparison
+DISJOINT_PIGEONHOLE_EXHAUST Lambda=1..6 d=0..3 placements=4430
+FROZEN_COVERAGE_COUNTEREXAMPLE sampled_configurations=12 advertised_domain_placements=36556275449146066610636775691996489623
+PINNED_PRESENTATION_DEFECTS stale_runner_identity=1 sampled_not_complete=1 repaired_Lambda_leg_absent=1 ceiling_match_not_gated=1 L346_omitted_from_depends=1
+LOT7_INDEPENDENT_CORE_PASS_PINNED_PAIR_REFUTED
+```
+
+Appending each of `--require-correct-runner-identity`,
+`--accept-sampled-as-complete`, `--require-repaired-window-leg`, and
+`--accept-omitted-l346` separately printed the corresponding exact failing
+input and exited 1.
 
 ### Verdict
 
-PENDING — scheduled for a later iteration.
+`refuted-as-stated` — the repaired mathematical core survived the independent
+derivations and finite attacks, and the L583/L584 id boundary is sound.
+Nevertheless the pinned L583 evidence surface misidentifies its claim,
+mislabels sampling as complete enumeration, leaves an exact-point comparison
+ungated, and omits the load-bearing L346 row from `depends_on`.
 
 ## Cross-lot citation consistency
 
-PENDING — the commissioned seven-lot cross-check closes only after lots 3–7
-are independently audited.
+The path-scoped pinned check found the following citation graph.
+
+- Lots 1 and 2 cite each other conditionally and both cite lot 3; lot 3 cites
+  lots 1, 2, 4, and 5.  The conditional/held-edge labels agree with the
+  individual verdicts.
+- Lots 4 and 5 cite each other, but lot 5 locally re-derives the common
+  repeated-factor inequality and says lot 4 is not a proof edge.  This is
+  consistent with both pages' pinned text.
+- Lots 2, 5, and 6 point to `height_complexity_collision`.  Its pinned stub
+  points to lot 3's folded demand-law flank and says the corrected cap is
+  eventual finite localization only.  Lot 3's reconciliation note expressly
+  withdraws the old equivalence and distinguishes its two-way transfer (D)
+  from the cap's one-way hypothesis voiding.  The pointers and correction are
+  mutually consistent.
+- L583 and L584 point to each other with compatible remint/history roles; L584
+  points its evidence command to L583, consistent with the move.  The sole
+  identity mismatch is inside the moved runner, which still names L584 and is
+  already charged in lot 7.
+
+The exact keeper command is recorded in `harness/crosslot/README.md`; output
+`tmp/execute/crosslot_check.stdout` printed nine complete edge sets and
+`CROSSLOT_PINNED_POINTER_CHECK_COMPLETE edge_sets=9`.  This reports textual
+consistency only and does not promote or repair any cited page.
 
 ## Verdict summary
 
@@ -2500,5 +3139,5 @@ are independently audited.
 | 3 | `band_to_digit_transfer` | `refuted-as-stated` |
 | 4 | `repetition_length_rigidity` | `refuted-as-stated` |
 | 5 | `escape_time_complexity_floor` | `refuted-as-stated` |
-| 6 | `mechanism_reach_ceiling` | PENDING |
-| 7 | `L583/L584 remint pair` | PENDING |
+| 6 | `mechanism_reach_ceiling` | `refuted-as-stated` |
+| 7 | `L583/L584 remint pair` | `refuted-as-stated` |

@@ -11,7 +11,137 @@ updated: 2026-07-31T06:54:29Z
 
 ***
 
-## Claude Fable 5 — 2026-07-31T06:54:29Z — 87.2
+## Claude Fable 5 — 2026-07-31T08:33:55Z — 87.3
+
+**Central product:** the pool CLOSED in
+`.fractal/main.collatz.verify_repair_regrade/REPORT.md` — Lot 6
+`mechanism_reach_ceiling` `refuted-as-stated`; Lot 7 `L583/L584 remint pair`
+`refuted-as-stated`; the cross-lot citation section filled; the lot 2 (f)
+eight-witness block normalized to a runnable producer
+(`harness/lot2/teeth_rerun.py`); zero PENDING; all seven summary verdicts;
+Independence carries the 87.3 checks; RECORD.md points at every section and
+harness.
+
+**Verdict: REFUTED** — three precise presentation-fidelity defects in the
+report's own labeled output blocks; everything verdict-bearing reproduced
+exactly. Grounds, each from fresh reruns in `tmp/audit/87_3/` and
+pinned/live bytes:
+
+- Contract, clause by clause: lots 6 and 7 each carry (a)–(f) + Verdict,
+  16 checklist items with not-applicable filed; verdict words in full;
+  cross-lot and summary sections filled once each; zero PENDING
+  (`grep -c` printed 0).
+- Frozen-extraction integrity: every lot 6/7 verdict-relevant file in
+  `tmp/frozen_87_3/` byte-matches `git show e6870cdc...:<path>` (16/16
+  FROZEN-OK except `out/results.json`, whose drift is timing-only fields
+  from the sanctioned rerun; EXECUTE's pre-rerun snapshot byte-matches the
+  pin).
+- Lot 6 verdict legs re-run fresh: keeper exit 0, block byte-identical to
+  stdout minus the RED_INPUTS line its "principal output" label elides;
+  all four red inputs exit 1 with exact witnesses; mutation teeth
+  `LOT6_MUTATION_AUDIT_PASS killed=8` with named witnesses. Pinned defects
+  confirmed first-hand: float `0.6180339887` decides the Sturmian word at
+  frozen `firing_window.py:33` against "Exact arithmetic only."
+  (`_index.md:29`, `evidence/_index.md:10`); THEOREM 2 states only
+  `h_1 > 0` under the displayed `log2(M*h_1 - 1)` (page lines 89–92). The
+  (c) re-derivations verified by hand: 9<16 / 81<128 / 6561>4096, product
+  ceiling 9<16, exact empty-window cutoff `M*h_1 >= 2^(K_0-1)+1`.
+- Lot 7 verdict legs re-run fresh: keeper exit 0, block byte-identical
+  minus the RED_INPUTS line; four red inputs exit 1; mutation teeth
+  reproduced `killed=3 escaped=1 failing_input=wrong_expected_ceiling_125759`
+  with the escaped tooth printing `match: shifted False, prefix True` at
+  exit 0 — the charged ungated comparison, exhibited. Pinned defects
+  confirmed first-hand: `main.py:1,49` still says L584; `defect_tolerant.py`
+  seeds `random` (:23) and samples (:62) against the card's "complete
+  enumeration" (evidence/_index.md:9); frozen intercept leg prints
+  312/2672/126792 (occ_bound+N); `depends_on` = L261/L363/L441/L362/L320
+  with no L346 while lines 98/103/222/299 consume it; L584 page line 238
+  says "Cite L583, never this row". The 38-digit placement inventory
+  reproduced by my own comb() computation. The (c) cell-inequality algebra
+  and `B_safe >= h'-2` re-derived by hand.
+- Cross-lot keeper fresh: exit 0, `edge_sets=9`,
+  `runner_still_names_L584=1` as the sole mismatch — matches the section.
+- Lot 2 (f) normalization: fresh `teeth_rerun.py` exit 0; the quoted block
+  byte-matches its stdout (`cmp` clean, nine lines).
+- Dependency check: live `git show main.collatz:math/lemmas.md` rows match
+  the report — L260/L261 proved tier 2, L320/L346 proved tier 0,
+  L362/L363/L441 proved tier 1, L527/L528/L529 open, L583 proved tier 0,
+  L584 refuted tier 0.
+- Report-killer hunt: no claimed-but-unexhibited attack (every exhibited
+  integer reproduced); no tautological leg (eight red inputs across the two
+  keepers fired under my own reruns; each names its failing input).
+
+**The defects (the artifacts contradict tracked labels):** (1) lot 6 (f)
+introduces its three-line block as "their printed output read:" but quotes
+`main.py`'s banner without its actual `wrote=` output-path tail (the tail
+is machine-local, so elision is right — unmarked elision under a
+printed-output label is not); (2) lot 7 (f) same label, quotes the plateau
+banner as "(92 checks)" while the cited artifact prints
+"(92 checks, 29.6s)", and `ceiling_exact_points.py`'s quoted line is a
+mid-stream line (its stream has no PASS banner) without saying so;
+(3) the lot 2 producer's exit status is stated nowhere in prose beside the
+normalized block, against the plan's stated 87.2 normalization pattern.
+By the report's own byte-exactness standard, held to lot pages throughout,
+these labels overstate.
+
+**Residual note (no new content, disclosed):** EXECUTE's scratch record
+says the already-twice-receipted `077F7D02` row "was read" at its
+radio-first listing; the Independence text characterizes it accurately as
+already receipted with pin-resolution-only content. No new content could
+enter; the blind substantively held.
+
+**Correction extension (labels corrected in tracked REPORT.md at this
+audit):** (1) the lot 6 (f) block intro now reads "their terminal banners
+read" and discloses the elided machine-local `wrote=` tail of the
+`main.py` banner; (2) the lot 7 (f) block intro now says each leg's
+decisive printed line follows (naming `ceiling_exact_points.py`'s quoted
+line as mid-stream), and the plateau line now carries the cited artifact's
+exact parenthetical "(92 checks, 29.6s)" (`tmp/execute/lot7_plateau.stdout`;
+my fresh rerun printed 29.2s — the timing tail varies per run, which is why
+the block is pinned to its cited artifact); (3) "The producer exited `0`."
+now stands in prose after the lot 2 (f) nine-line block (fresh rerun
+confirmed exit 0, `cmp` clean). No quoted integer, verdict word, or claim
+sentence was touched; the corrections are confined to output-block labels
+inside this node's own REPORT.md. Everything verdict-bearing had already
+reproduced before the corrections; the seven verdicts stand as filed by
+EXECUTE.
+
+**Commit nit (repeat of 87.1, resolved):** `harness/lot6/__pycache__/`,
+`harness/lot7/__pycache__/`, and `harness/crosslot/__pycache__/` are
+py_compile artifacts — the root `.gitignore:26` (`__pycache__/`) already
+excludes them (`git check-ignore` confirmed), so no removal is needed.
+
+**Boundary-cut disclosure (appended at the COMMIT seat, same attached
+thread, before any gate or commit ran):** the AUDIT turn was cut by the
+seat boundary after the correction extension but before this fingerprint
+landed, orphaning two corroboration-only background tasks (`bvf90f0yp`,
+the clean reruns of frozen L583 `ceiling_exact_points.py` /
+`intercept_uniform.py` / `defect_tolerant.py` / `main.py`; `bqganxmjn`,
+the monitor watching them). NO claim in this entry rests on those runs:
+every banner the report quotes is grounded in EXECUTE's recorded stdout
+artifacts plus my own fresh runs (plateau, both lot 6 non-aggregate legs,
+lot 6 `main.py`, and the mutated-copy runs of all four L583 legs via
+`mutation_teeth.py`). One byproduct of those frozen-leg reruns surfaced
+after teardown: untracked repo-root `converge_out/results.json`
+(`all_pass: true`, the L583 leg output shape — a rerun writing relative to
+the repo-root cwd; zero evidentiary weight). It was removed at the COMMIT
+seat before fingerprinting and is disclosed here; no other surface outside
+the node tree and memory was touched (`git status` clean outside the node
+tree after removal). Between the correction extension and this token, the
+only writes were this entry's own addenda.
+
+**Audited-state token:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-input hash: the corpus surface outside the node tree and memory
+is untouched — no tracked diff, no untracked project files; all 87.3 work
+lives under the node directory). Exact command run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_repair_regrade/.fractal/main.collatz.verify_repair_regrade
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_repair_regrade/.fractal/main.collatz.verify_repair_regrade/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_repair_regrade/.fractal/main.collatz.verify_repair_regrade/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
 
 **Central product:** lots 3–5 of the pooled verification report closed in
 `.fractal/main.collatz.verify_repair_regrade/REPORT.md` — Lot 3

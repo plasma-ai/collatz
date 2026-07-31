@@ -19,6 +19,11 @@
   `.fractal/main.collatz.verify_repair_regrade/harness/lot2/verify.py`; exact
   command:
   `python3 .fractal/main.collatz.verify_repair_regrade/harness/lot2/verify.py`.
+  The eight frozen mutation witnesses have a separate runnable provenance
+  producer at
+  `.fractal/main.collatz.verify_repair_regrade/harness/lot2/teeth_rerun.py`;
+  its exact command is recorded beside the byte-matching output block in
+  REPORT subsection (f).
   All seven required subsections are closed; the commissioned fourth-lane
   proof re-audit is explicitly recorded as not applicable.
 - Lot 3 (`band_to_digit_transfer`): verdict `refuted-as-stated`; see
@@ -56,7 +61,30 @@
   The mathematical floor and corrected cap survived, but the frozen
   unfenced `kappa_floor(2,10000)` silently returns 4097 instead of the exact
   17093. All seven required subsections are closed.
-- Lots 6–7: scheduled for later iterations.
+- Lot 6 (`mechanism_reach_ceiling`): verdict `refuted-as-stated`; see
+  `.fractal/main.collatz.verify_repair_regrade/REPORT.md` section
+  `## Lot 6: mechanism_reach_ceiling`, especially
+  `### (c) Weakest steps re-derived`, `### (d) Strongest attack`, and
+  `### Verdict`. Runnable independent leg:
+  `.fractal/main.collatz.verify_repair_regrade/harness/lot6/verify.py`;
+  the exact primary and red commands are in
+  `.fractal/main.collatz.verify_repair_regrade/harness/lot6/README.md`.
+  The rate ceiling survived; the real-log domain fence and exact-only evidence
+  claim did not. All seven required subsections are closed.
+- Lot 7 (`L583/L584 remint pair`): verdict `refuted-as-stated`; see
+  `.fractal/main.collatz.verify_repair_regrade/REPORT.md` section
+  `## Lot 7: L583/L584 remint pair`, especially
+  `### (c) Weakest steps re-derived`, `### (d) Strongest attack`, and
+  `### Verdict`. Runnable independent leg:
+  `.fractal/main.collatz.verify_repair_regrade/harness/lot7/verify.py`;
+  the exact primary, red, and mutation commands are in
+  `.fractal/main.collatz.verify_repair_regrade/harness/lot7/README.md`.
+  The repaired mathematical core and distinct pair ids survived; evidence
+  identity/coverage/gating and the L346 dependency listing did not. All seven
+  required subsections are closed.
+- Cross-lot carrier/citation consistency is closed in REPORT section
+  `## Cross-lot citation consistency`; runnable pointer check:
+  `.fractal/main.collatz.verify_repair_regrade/harness/crosslot/check.py`.
 
 The detailed append-as-run ledger for this detached step is
 `.fractal/main.collatz.verify_repair_regrade/tmp/execute/RECORD.md`.
