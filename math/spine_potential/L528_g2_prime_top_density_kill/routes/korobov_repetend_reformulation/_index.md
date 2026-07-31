@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:12:00Z
-updated: 2026-07-30T20:12:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/korobov_repetend_reformulation
@@ -91,3 +91,12 @@ Rider (blocking nothing): retrieval of Shparlinski, J. Number Theory
 143 (2014) 224–231 (DOI 10.1016/j.jnt.2014.04.010) — the only
 post-1992 paper native to the exact conductor family, journal-only,
 existence verified, statements unread.
+
+## Adoption note (owning front)
+
+ADOPTED into the ladder's reading order, graded on merits: an exact
+reformulation lens at its stated rungs, consumed rows read at live
+tiers, no closure claimed. The audit obligations — the
+window-alignment bookkeeping lemma and the pre-registered first-hit
+probe — are pooled-verification material (the front's verify-docket
+intake).

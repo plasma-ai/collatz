@@ -51,7 +51,7 @@ Checks:
       [(2,27),(2,39),(1,33),(1,21),(1,13),(2,21),(2,28),(2,38)] nor on
       a deterministic shrinking family (d <= 2, g in {8,16,24}, length
       <= 3), and the normalized wrap proximity (n_min q + c)/(2^N q)
-      reaches EXACTLY 1594208/1594323 = 0.9999279... at N = 233 -- the
+      reaches EXACTLY 1594208/1594323 = 0.9999278... at N = 233 -- the
       margin is thin, and the pin stops any future "A1 has room" claim.
   C8  Cylinder bridge (the step A1's proof needs): on every (d,g) word
       with d,g <= 2 and length <= 2, a residue r <= min(2^N, 64) follows

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T22:56:12Z
+updated: 2026-07-31T02:44:26Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -88,7 +88,9 @@ bounded-coefficient 5-monomial S-unit equation, and the ESS
 uniform-count import (L611) bounds all small-representative events
 over the entire ladder at once — minima forced to infinity in
 full-conductor form. A 43-rung exact leg reproduces the tracking.
-Decisive open audit: full-conductor vs per-prime consumption.
+The statement-shape audit is ruled at the door (full-conductor
+consumption fires; reach capped at the guarded fragment); the
+open docket is audit items 1-3 and 5.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly

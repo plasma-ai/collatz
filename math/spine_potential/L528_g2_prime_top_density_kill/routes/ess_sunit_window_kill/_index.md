@@ -7,12 +7,14 @@ desc: |
   uniform-count import (L611) bounds all small-representative events
   over the entire ladder at once — minima forced to infinity in
   full-conductor form. A 43-rung exact leg reproduces the tracking.
-  Decisive open audit: full-conductor vs per-prime consumption.
+  The statement-shape audit is ruled at the door (full-conductor
+  consumption fires; reach capped at the guarded fragment); the
+  open docket is audit items 1-3 and 5.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T20:10:00Z
-updated: 2026-07-30T19:17:16Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill
@@ -60,13 +62,14 @@ the design-level reason to trust this normal form.
 By [[g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 0
 import row; ESS Ann. Math. 155 (2002) Thm 1.1): normalizing (E) by
 its fifth term gives a 4-term unit equation over Γ (rank 2), so each
-fixed coefficient vector admits at most A(4,2) = exp(24^{12}·3)
-nondegenerate solutions, uniformly in the coefficients. Coefficient
-vectors with |y| ≤ B, |s| ≤ B + 2^c number ≤ 32·B·(B + 2^c); the
-variable tuple determines (t, b, A′, K′, A, K), hence rung and
-offset. Therefore: for every B ≥ 1, c ≥ 0, the nondegenerate
+fixed coefficient vector admits at most A(4,6) = exp(24^{12}·7)
+nondegenerate solutions, uniformly in the coefficients (the count
+reads A(4,6) per the import row; qualitative finiteness is
+unaffected). Coefficient vectors with |y| ≤ B, |s| ≤ B + 2^c number
+≤ 32·B·(B + 2^c); the variable tuple determines (t, b, A′, K′, A, K),
+hence rung and offset. Therefore: for every B ≥ 1, c ≥ 0, the nondegenerate
 small-representative events over the ENTIRE ladder number at most
-32·B·(B + 2^c)·exp(24^{12}·3) — the windowed coset minimum over the
+32·B·(B + 2^c)·exp(24^{12}·7) — the windowed coset minimum over the
 O(log D) window tends to infinity along the rung family. Degenerate
 events: every 2-element vanishing subsum of (E) closes by explicit
 valuation inequalities (v2/v3 per pair), confining degeneracy to an
@@ -112,11 +115,19 @@ not fatal (audit item 5).
    events, which the count admits finitely), creature (consumes
    value/height data, never word statistics), twin (sign-blind,
    vacuity stated).
-4. THE DECISIVE STATEMENT-SHAPE AUDIT: whether the door's pinned
-   window family is consumed in full-conductor form (mechanism
-   fires) or irreducibly per-prime (mechanism silent; the factoring
-   wall). This is a read of L568's window clauses owned by the G2′
-   front — the door page is not this route's pen.
+4. THE DECISIVE STATEMENT-SHAPE AUDIT — RULED by the owning front;
+   the ruling of record lives on
+   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
+   and is never cited without its correction. The door's pinned
+   window family is consumed in FULL-CONDUCTOR form — L568
+   quantifies at D_k = |2^{A_k} − 3^{K_k}| whole, and "per-prime"
+   names only the ⟨2⟩-side-vs-⟨3⟩-side convention, never
+   per-prime-power minima — so the mechanism fires and this route's
+   per-prime kill condition does not. Honest reach: a full-conductor
+   O(log D)-offset elementwise bound reaches only the guarded
+   fragment, never the pinned-window minimum, so the route's ESS
+   consequence, degenerate tree, and inventory clauses remain
+   unproved — items 1–3 and 5 are the open child docket.
 5. The effectivity audit: confirm the H2-pins-B argument at the pd
    subsequence consumes divergence exactly once, cited.
 

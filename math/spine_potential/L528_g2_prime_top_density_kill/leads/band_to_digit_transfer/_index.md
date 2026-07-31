@@ -24,7 +24,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T18:52:00Z
-updated: 2026-07-30T22:00:59Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer
@@ -260,13 +260,16 @@ already astronomical. Measured densities on live corner words:
 `b_N = 3^{D_N} − 1` in closed form — it fires everywhere there,
 correctly (that word's seed is the integer `−1`).
 
-*Adaptive stress (computational evidence):* an adaptive block-level
-dodger (choosing each `{P,Q}` macroblock to minimize even-`b_N` hops,
-inside the filed family) reached even-density 0.3886 over 404 hops —
-shaving ≈ 0.10 off the coin-flip rate and approaching no all-odd
-tail; the forcing adversary reached 0.5891; the NT-guarded
-letter-level dodger managed only 0.4333, with the NT guard consuming
-215/300 of its choices.
+*Adaptive stress (search data; no floor is certified):* the adaptive
+block-level dodger (choosing each `{P,Q}` macroblock to minimize
+even-`b_N` hops, inside the filed family) reaches even-density 0.052
+once the harness's choice budget is freed — its 0.3886 plateau over
+404 hops is a choice-budget artifact of the search harness, so the
+hunt is withdrawn as no-cheap-counterexample evidence at modulus 2.
+What the runs do show: the parity event fires infinitely often in
+every measured run (no all-odd tail is produced); the forcing
+adversary reached 0.5891; the NT-guarded letter-level dodger managed
+only 0.4333, with the NT guard consuming 215/300 of its choices.
 
 The restatement chain, with standings:
 
@@ -818,8 +821,11 @@ matches the walk at `s` and `t`, and `X_s ≡ X_t (mod 2^ℓ)` with
 `X_s ≠ X_t`.
 
 Measured factor complexity: 16 / 45 / 120 / 314 / 937 / 2194 at
-`q = 8 / 16 / 32 / 64 / 128 / 256` — growth exponent `≈ 1.23` on the last
-doubling, far inside the proved `O(q^{3.25})`.
+`q = 8 / 16 / 32 / 64 / 128 / 256` — far inside the proved `O(q^{3.25})`
+at every measured `q`. The last-doubling growth exponent (`≈ 1.23` as
+printed) is a truncation artifact of the finite measurement window
+(word depth 3000, factor starts 2700) and supports no growth-exponent
+estimate.
 
 Mutation controls (`mutation_controls.py`, 6 controls, 0 escaped): a
 flipped letter breaks the exact strip; `r_N + 2` fails hop realization;
@@ -845,10 +851,10 @@ complexity bound `O(q^{3+θ})` exceeds the firing threshold `q^{1/θ}`. The
 lever is purely a complexity question about a fixed explicit word: **any
 proved bound `p_{w^{(θ)}}(q) = O(q^γ)` with `γ < 1/θ` extends the kill to
 that `θ`**; a bound of degree `< 1/θ` for all `θ < 1` — e.g. the `O(q²)`
-shape the measured census (exponent `≈ 1.23`) suggests and the
-bracket-word literature (Adamczewski–Konieczny, arXiv:2203.10814) makes
-plausible but is **not** here checked to cover — would kill the entire
-middle row. That named question, not a new mechanism, is the honest next
+shape the bracket-word literature (Adamczewski–Konieczny,
+arXiv:2203.10814) makes plausible but is **not** here checked to cover
+(the measured census exponent is a window-truncation artifact and
+supports no specific degree) — would kill the entire middle row. That named question, not a new mechanism, is the honest next
 target on this ladder; the high row stays untouchable by the cap law
 regardless. New in the extension (tier 0 throughout): the `θ`-family
 construction, the exact-identity strip (no greedy induction needed),
@@ -899,10 +905,20 @@ infinitely often ((E), equivalent up to the pullback clause) — or the
 mod-2 parity demand `b_N` even infinitely often ((E′), sufficient).
 The cheapest target is (E′): one parity bit per hop, certificate
 `m_0 + S_N >= 2^{H_N}` per even index, measured at coin-flip density
-on every live corner word, and resistant to its first adversarial
-hunt. The standing fence:
+on every live corner word (the adversarial-hunt resistance datum is
+withdrawn as a search artifact — see the adaptive-stress note at
+(E′)). The standing fence:
 aggregate/Weyl machinery is walled for pointwise minima (L545(d)), so
 an equidistribution theorem does not discharge it; what is needed is
 pointwise non-avoidance at a fixed small modulus on the adaptive
 class. Nothing on this page shortens the map of record — the
 instrument-space is re-coordinatized, not the chain.
+
+**Verification debt (standing).** The pullback-sign qualifier on (E)
+is undischarged: a consuming scope lemma — the eventually-all-odd leg
+of the composition refutation filed on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
+— reads (E) as an unqualified equivalence, while the criterion holds
+only up to the pullback-sign clause. The qualifier rides the pooled
+verification-debt list; every consumer of (E) carries it until
+discharged.

@@ -4,7 +4,7 @@ desc: |
   Open lead: the L326-compatible countermodel family for the
   windowed_minimum_bound door's clause (iii) is wall-visible --
   thin funding forces the mechanical band (L320(c) rigidity), which
-  is L261 Theorem-Z terrain: the per-rung ceiling law is now L584's
+  is L261 Theorem-Z terrain: the per-rung ceiling law is now L583's
   theorem (exact side condition; four exact data points), the slow
   padded witness is dead at every base value, and the thin-funding
   dichotomy's surviving enemy space is the band-wide half alone.
@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:25:00Z
-updated: 2026-07-30T05:00:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure
@@ -71,7 +71,7 @@ specification for the next countermodel AND the next Psi candidate:
 read the band width first): band-narrow (<= L3) stretches are
 mechanical (L320(c)) and sit in Theorem-Z terrain — dead at EVERY
 base value, every intercept, every rung in the values form
-([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+([[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 superseding the earlier 2^24699 certified-rung frontier); band-wide
 stretches hold entropy but pay the graded altitude budget. Neither
 half is the seed/gap excursion charge killed by
@@ -110,7 +110,7 @@ profile's periodic extension at a phase, cell fire test
    condition** (superseding this item's earlier two-data-point
    conjecture; the plateau datum L* = p_k + p_{k+1} − 1 is proved at
    every supercritical rung by
-   [[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+   [[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
    Lemma P, tier 0, candidate proof). The advertised closed form
    floor(L*′ − log2 D_k) is **not an identity**: it fails exactly at
    the two D = 1 rungs (1,1) and (3,2) (exact ceiling 8 vs formula 9
@@ -125,13 +125,13 @@ profile's periodic extension at a phase, cell fire test
    reproduced), **62888/302010 at (176251,111202)**. The prefix
    anchors are stated with the kernel-licensed c_max (at the toy rung
    (3,2) the phase-sharp c_mid = 5 gives 4 where c_max gives 3;
-   identical at every rung that matters). With L584 Theorem C the law
+   identical at every rung that matters). With L583 Theorem C the law
    fires at EVERY rung with h' ≥ 8 (B_safe ≥ h'−2), so (R-a) is
    dissolved — no certified-ladder extension is required. Recorded,
    unexplained: the best phases (569 = 84 + 485; 19) carry the CF
    structure — Ostrowski-flavoured, not load-bearing.
 5. **Consequence for the slow fence family — excluded at EVERY base
-   value** (L584 Theorem C + the order-of-quantifiers argument: rung
+   value** (L583 Theorem C + the order-of-quantifiers argument: rung
    first, then the least pad stage with L_m ≥ N+1; the pad envelope's
    binary logarithm is O(log N) + log2 x_r against a safe scale
    > N/2 − 2). The earlier per-certificate frontiers stand as exact
@@ -140,7 +140,7 @@ profile's periodic extension at a phase, cell fire test
    baseline 2^960, exact threshold floor(2^1005/3^28) − 32), and
    x_r ≤ 2^125717 from rung (50508,31867) alone (exact boundary,
    both sides). The family has NO remaining life at any base; (R-b)
-   is not needed at all in the values form (L584 Theorem U absorbs
+   is not needed at all in the values form (L583 Theorem U absorbs
    the intercept via the occurrence input at a one-bit price).
 
 **The (50508,31867) rung's runnable legs (adopted evidence, graded).**
@@ -157,7 +157,7 @@ measured rung), and `plateau_zero_row.py` (the zero-row theorem at all
 certified rungs). All four re-run green from this home. Grading note at
 adoption: the derivation prose's Lemma A gloss overstates the ceiling
 by exactly one at the two D = 1 rungs — the exact side condition is
-item 4's (L584's corrected form); the ceilings asserted here are the
+item 4's (L583's corrected form); the ceilings asserted here are the
 exact integer comparisons, which are unaffected. The conditional
 frontier sentence carries its rider verbatim: the exclusion rides L261
 Theorem A (tier 2, cited) and this lead's stage-2 pad conversion,
@@ -172,7 +172,7 @@ deletes the band-narrow half entirely.
 
 **Next increments.** (a) CONSUMED: the next-rung compute landed (the
 ra_rung_cell's third exact point, reproduced independently) and the
-all-rung law is L584's — this increment is closed. (b) The band-wide
+all-rung law is L583's — this increment is closed. (b) The band-wide
 half: turning the graded altitude budget into a contradiction — the
 open half of clause (iii)'s enemy space, and the route frontier's
 missing implication (from H2 + CT on ONE fixed escaping integer, force

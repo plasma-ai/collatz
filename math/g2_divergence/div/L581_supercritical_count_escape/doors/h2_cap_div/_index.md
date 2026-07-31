@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T22:00:00Z
-updated: 2026-07-30T11:40:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div
@@ -104,7 +104,7 @@ countermodel space splits by the thin-funding dichotomy
 ([[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]):
 **band-narrow (<= L3) schedules are DEAD in the values form at every
 scale, every intercept, every rung**
-([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+([[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 tier 0 candidate proof: any band-narrow stretch of length >= Lambda(k)
 at values <= 2^{B_safe(k)} is impossible; (R-a) and (R-b) both
 dissolved on
@@ -133,19 +133,19 @@ epsilon at scheduled odd stage starts), or a quantitative lower bound
 sending the least positive representatives of the nested parity
 cylinders 3^{O_m} n + c_m == 0 (mod 2^{N_m}) to infinity. Either arm
 meets the bar through L581. The band-narrow instance of the second
-arm is now carried by L584 (dead at every scale and intercept); what
+arm is now carried by L583 (dead at every scale and intercept); what
 the implication still owes is exactly its band-wide case — the (RES)
 obligation above.
 
 **Ways in (recorded standing).** (a) The all-scale representative
 estimate for stage-end cylinders — the direct swing at the frontier
 implication, now scoped to the band-wide arm (the band-narrow arm is
-L584's, closed). (b) The band-wide contradiction — turn the graded
+L583's, closed). (b) The band-wide contradiction — turn the graded
 altitude budget into a count cap on the thin tame skeleton (F-C: S and
 nu read only O(p^{1/9}) points); the (RES) statement above is its
 exact target. (c) CONSUMED: the next-rung compute landed (third exact
 point 37633/125758 at (50508,31867), the ra_rung_cell + independent
-reproduction) and the all-rung law is L584's — this way-in is closed.
+reproduction) and the all-rung law is L583's — this way-in is closed.
 (d) Anchor-ladder / least-realizer decompositions — inbound route
 material posing the same object in Denjoy-Koksma/Ostrowski and
 S-unit-conductor normal forms; graded on the shelf at adoption before

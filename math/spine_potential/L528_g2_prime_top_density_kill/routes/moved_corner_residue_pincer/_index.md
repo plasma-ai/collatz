@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-30T22:47:55Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer
@@ -356,7 +356,7 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   plus shortcut map, which preserves the nonpositive half-line, and equality is
   excluded because `c_j` is odd and `c_j = -2^{N_{j-1}+d_j} mod 3`, so
   `3^{D_j}` never divides it. The margin is thin: an engineered shrinking word
-  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999279` at
+  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999278...` at
   `N_j = 233`. No size argument can prove A1 — the orbit-positivity step is
   load-bearing, and it needs the finite-word cylinder bijection (the
   divisibility class *is* the parity cylinder, and the parity vector of the
@@ -389,7 +389,9 @@ never duplicate: a repulsion statement proved for either face's residue
 transfers its content through (MASTER), and the (RES)-family object of
 the retired door program is this object with the CT hypothesis swapped
 for NT. The two faces are moreover WELDED through the bank (candidate
-identities, audit owed, exact at every checked block):
+identities carrying candidate proofs — nine members at tier-0
+candidate rung in the pooled identity audit filed on this page —
+exact at every checked block):
 `2^{delta_0} C_j = c_j - Delta_j` (the mantissa carry is the value
 carry minus the S-unit gap — the two ledgers are one object at
 L557(c)'s conductor family) and, on realized orbits,

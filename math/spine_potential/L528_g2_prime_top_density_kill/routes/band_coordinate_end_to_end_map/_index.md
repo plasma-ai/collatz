@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-07-30T19:29:52Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map
@@ -256,6 +256,32 @@ to the closes-into-a-cycle branch — correctly not excluded. Every kill link
 passes through distinctness (L29(i)) or aperiodicity; arm R is
 creature-safe by theorem (positive word entropy of an integer orbit
 already implies unboundedness).
+
+## Adoption note (owning front)
+
+ADOPTED as the front's THIRD live map, graded on merits: a genuinely
+distinct split axis (the band parameter c, a height coordinate), the
+map form followed whole, held links read at live tiers. Rank:
+[[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
+stays the map of record (hypothesis economy),
+[[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path]]
+second, this map third: its held prefix leans on card-recorded states
+at links 3/5/6, and link 6's kill mechanism (chain (I) of
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]])
+carries a fresh-context refutation-as-stated report pending grading —
+a soft link in the held prefix until gap g1's pooled audit resolves.
+**The weakest-joint seam, the owner's call**: link 6/g1 — the
+chain-(I) dependency — ahead of the map's own links-3/5 probe; the g1
+audit gates cells B and C's floor at once. Two products wired at
+adoption: the gamma = p* composition refutation (the entropy cap and
+the parity budget face the SAME way — no composed two-sided pinch
+shortcuts across cells B/C; the dictionary gamma = p* itself is exact
+and held), and ground gained inside cells C/D — the
+eventually-periodic subclass of the corner grammar is dead through
+period 14
+([[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
+candidate rung): a periodic-core boundary theorem; no cell closes,
+and the aperiodic bulk stands.
 
 ## What would sharpen this
 

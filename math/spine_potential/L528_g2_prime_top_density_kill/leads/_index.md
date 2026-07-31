@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T22:56:12Z
+updated: 2026-07-31T02:44:26Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -153,6 +153,15 @@ and exact dyadic summation. Survived a sealed independent six-rung
 verification (refutation-failed) and the commissioning grading. With
 L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
 consequence is dependency-held until then.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead (Tier 0, author-recorded): the orbit-cardinality counting
+mechanism replacing the -1 involution; a THEOREM lands: no
+canonical all-odd tail is eventually periodic with any
+supercritical depth pattern of period <= 14 (2508
+patterns: 2163 by criterion, 345 by exact decision, zero
+survivors). The r-tail is finite since theta = Delta/S lies in
+[1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
+multiplicative-order lower bound at the reduced conductors M_pi.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
 enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic
@@ -310,8 +319,8 @@ renewal on Z_2; the pure-depth-2 sustaining set is the explicit
 self-similar set 8*3^{-M} + 2K with an exact capital formula; and
 a THEOREM lands: no all-odd tail is eventually constant depth 2
 (-1 in <8> mod 3^v kills the digit window). The capital ledger
-toward (H) is refuted as stated; the periodic-pattern bridge to
-conductors 3^D - 2^E is the staged successor pose.
+toward (H) is refuted as stated; the periodic bridge is
+corrected to the reduced conductor M_pi; successor filed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

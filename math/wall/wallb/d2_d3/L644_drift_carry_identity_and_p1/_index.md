@@ -126,7 +126,7 @@ depends_on:
   - L646
   - L247
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -191,7 +191,7 @@ the executed twin family (9^(k+2)-1)/8 shows the offset floor is
 NOT sign-generic — said plainly, not hidden. The constant-stride
 ghost (L34, bare id) has no steered-backstep state, hence no a_i,
 c_j, e_j, d_j; nothing here is a divergence-only claim.
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 dock respected: no canonical-word / band-narrow / near-Sturmian
 form is derived; (K) is a ledger inequality on (j, D_j, b).
 [[g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1):
