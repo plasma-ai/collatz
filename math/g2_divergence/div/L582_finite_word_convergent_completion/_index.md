@@ -40,7 +40,7 @@ lean: Collatz.L582.claim
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z
-updated: 2026-07-29T21:15:00Z
+updated: 2026-07-31T02:42:08Z
 ---
 
 # g2_divergence/div/L582_finite_word_convergent_completion
@@ -52,12 +52,13 @@ order induction (with the evenness step displayed), the
 bijection step through L260(T1), and the tail-score preservation
 of displayed pd certificates.
 
-[[g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]:
-Machine evidence for L582: exhaustive materialisation over all 502
-nonzero words of length 1..8 -- carry, discrete log over the 3-smooth
-order, realizer n_E, true T-orbit run with parity-word match,
-power-of-two endpoint, and convergence to 1 -- plus the primitive-root
-certificate at O = 3039. Exact integer arithmetic; exit 0 = green.
+[[g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]: Machine evidence for L582: exhaustive materialisation over all
+502 nonzero words of length 1..8 -- carry, discrete log over the
+3-smooth order, realizer n_E, true T-orbit run with parity-word
+match, power-of-two endpoint, and convergence to 1 -- plus the
+primitive-root certificate at O = 3039. verify/ holds the adopted
+independent verify legs and their in-repo rerun recipes. Exact
+integer arithmetic; exit 0 = green.
 
 ***
 
