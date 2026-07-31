@@ -164,17 +164,60 @@ every `ε > 0`, every realizer of an admissible rigid word has only
 finitely many blocks with `(1+ε)log₂M_i + ε·a_i < D_{i+1}` — eventually
 the bank exceeds `2^{(1−o(1))D_i}` at every block; feeding back through
 the telescope, funding such banks needs `≥ 2^{(2−o(1))Λ}` blocks per
-depth level `Λ`. The residual survival channel, named exactly:
-doubly-exponentially-lingering schedules — the standing churn/count
-gap; no close is claimed. All Subspace-descended inputs are ineffective
-with no exceptional-set bound; the target is nonexistence, so the
-quantifier hygiene of the standing ineffectivity note applies.
+depth level `Λ`. All Subspace-descended inputs are ineffective with no
+exceptional-set bound; the target is nonexistence, so the quantifier
+hygiene of the standing ineffectivity note applies.
 
-A second pincer, stated as a target only: lingering block words are
-rotation codings of LINEAR complexity, and on this face the bounded
-remainder + expansion hypotheses of the published steering-word method
-hold — a proved above-linear supply-side complexity floor on realized
-words here would contradict the rotation coding directly.
+**The churn/count gap, as a counting problem.** The channel that
+survives the composed statement is doubly-exponentially-lingering
+schedules, and the statement whose proof closes it is a count: there is
+a `B(Λ) = o(4^{(1−o(1))Λ})` bounding, for every admissible rigid word
+and every positive-integer realizer, the number of blocks at depth
+level `Λ`, for all large `Λ`. Standing partial counts: the telescope
+equality `log₂M_i = log₂(M + S_{r_i}) − D_i + O(1)` (banks at a level
+are an increasing, 2-adically structured sequence, never free data);
+L612(b)/(c)'s fixed-bank density-zero law sits in the wrong regime
+(the channel's banks diverge); L613(e)'s eulerian ceiling is the no-go
+any proof must respect (never assembled from per-pair counts alone).
+
+**The paired-level congruence sieve (candidate closure of the count;
+pending adversarial audit).** Subtracting the block-composed identity
+between two same-class blocks at one level CANCELS the carry — the
+composed `C` is the same odd integer for same-class blocks — and
+forces the bank difference into one residue class modulo
+`2^{a°(Λ)}`, `a°(Λ) ≈ 2.24Λ` measured; pigeonholed across a level this
+prices seeds at `≈ 2^{3.24Λ}` per level, i.e.
+`B(Λ) = 5 + 6·(M + (4/3)·r_end(Λ))·2^{−(Λ+a°(Λ))}` — closing the count
+with room whenever `r_end(Λ) ≤ 4^{(1.6−δ)Λ}` and self-defeating above
+it (the time must itself be assembled from blocks the same bound
+constrains). Machine record: a realized 32-block paired-lingering
+prefix (least cylinder representative, exact integers) with per-level
+pairwise valuations `v₂(M_c − M_a)` matching the forced congruence,
+floors `2^{71}` where the fast-face `F_i` stalls at `2^{22}`. Composed
+with the fast-face law this would be an effective TIF*-shaped exclusion
+of the whole block-band family, rigid and rich, no Subspace input, all
+constants explicit — candidate only until the sieve's derivation
+(same-class subtraction step and the `a°(Λ)` growth) survives the same
+adversarial audit discipline as the fast-face law; its non-claims are
+recorded with the audit surface below.
+
+The rotation-coding pincer, priced as a reformulation: the statement is
+an above-linear supply-side complexity floor on band-locked lingering
+realized words (`p_w(K)/K → ∞`); the implication chain is floor +
+rotation coding (lingering rigid words have `p_w(K) = O(K)`) ⟹ the
+lingering face is empty of realizers ⟹ with the fast-face law the
+whole rigid band family dies. The bridge obligation — unpaid, the
+route's standing price on this pincer — is connecting the published
+steering-word method's complexity coordinate to the band's rotation
+coordinate: on this face the bounded-remainder hypothesis holds exactly
+(the band is a bounded remainder set) and the Lyapunov mismatch that
+kills the method on rigid families is absent, but the method's
+expansion and separation hypotheses must be verified on realized words,
+not word classes. Adjacent print with the same multiplier-slot shape,
+for whoever pays the bridge: the Corvaja–Zannier gcd bounds
+(`gcd(2^n−1, 3^n−1)`), Levin's generalizations, and
+Bugeaud–Corvaja–Zannier — all ineffective; no effective variant is in
+print on this shape.
 
 ## First probe
 
@@ -187,7 +230,13 @@ lingering stall). Then the adversarial audit of the one-paragraph floor
 derivation — audit surface: the depth-exactness `v₂(x_{r_i}+1) = D_i`
 at block heads, the `S ≤ (4/3)r` interior constant on rich fillers, and
 L577's initial-segment fence (all eventual statements past the first
-anchor).
+anchor). The sieve carries its own audit surface, separate: the
+same-class subtraction step (that both blocks consume the SAME composed
+odd carry, not merely congruent ones), the measured `a°(Λ) ≈ 2.24Λ`
+growth (one prefix family measured — audit demands adversarial
+schedules tuned against it), and the pigeonhole's independence of the
+level-width lower bound it feeds (no circularity with the demand
+display).
 
 ## What this route does NOT do
 
