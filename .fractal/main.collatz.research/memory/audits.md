@@ -2000,3 +2000,32 @@ VERIFIED against the floor face's text, evidence-shape gap closed. Rungs
 honest throughout: candidate proof / computational evidence / partial
 result, tier 0 everywhere, no mint (L585–L586 untouched), no tier
 asserted anywhere.
+
+**Fingerprint addendum (landed 2026-07-31T20:07:55Z, the 5.29 PREPARE
+seat — the seat that found the battery marker, per the 5.20 MANAGE
+handoff).** Battery run 4 (the final 22 legs, detached) exited GREEN:
+marker `tmp/review/battery_run4.done` reads `GREEN`, run-4 log tail
+`remaining legs: all green` — cumulative 59/59 evidence legs green
+across runs 2–4. Deposit sweep executed at this seat: 47 untracked
+leg-runtime paths under `math/` removed (all gitignored
+`**/evidence/output/` + `__pycache__` species; `math/.wiki/cache/`
+kept); zero tracked-file runtime drift (`git status` clean under
+`math/` before the sweep). Audited-state handle: the 5.20 iteration's
+claim-bearing surface was captured whole by the failed-iteration
+auto-commit `d5c8340d` BEFORE any seat could hash it uncommitted, so
+the commit hash is the byte-exact handle for the audited state. The
+charter command, run as recorded from the worktree root at this seat
+(post-commit, post-5.29-merges):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)$MEMORY_DIR" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)$MEMORY_DIR" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+returned `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-blob
+token, certifying the surface is EMPTY (everything claim-bearing is
+committed; nothing uncommitted or untracked remains). Read together:
+the 5.20 audited state is `d5c8340d`'s tree, its evidence battery is
+59/59 green, and no claim-bearing byte moved uncommitted since.

@@ -2858,3 +2858,52 @@ in run4.log — a leg red on a foreign row is a waiver candidate per the
 5.16/9519E785 precedent (root radioed, not edited); a leg red on OUR
 filed evidence blocks the outbox claim and is repaired at the warmest
 seat.
+
+## 5.29 PREPARE census (2026-07-31)
+
+- **Iteration-label aliasing, on the record:** the harness names this
+  iteration 5.29; every "5.21" forward-reference in the 5.20 MANAGE
+  census above means THIS iteration. (The fleet's counters jumped in
+  step — the root's wave went 1.21 → 1.28 the same way.)
+- **5.20 battery handoff EXECUTED at this seat:** marker
+  `tmp/review/battery_run4.done` = GREEN, cumulative 59/59 legs green
+  (runs 2–4). 47 untracked leg-runtime deposits under `math/` swept
+  (gitignored `**/evidence/output/` + `__pycache__` species; wiki cache
+  kept); zero tracked drift. Fingerprint addendum landed on the 5.20
+  audits entry: surface already captured whole by auto-commit
+  `d5c8340d`; charter command returned the empty-blob token
+  `e69de29b…` (surface empty — nothing claim-bearing uncommitted).
+  The 5.20 entry is no longer stale at the finish gate.
+- **Two-stage parent merge (root PREPARE ran concurrently):** wave 1 =
+  the 1.21 census (73 commits) at `4c57fdb6`, two conflicts resolved
+  upstream-side (tschakaloff probe/deep_probe JSON — `elapsed_seconds`
+  timing noise only), NONE parked; wave 2 = the 1.28 census (87
+  commits) at `216a080b`, clean. Parent level at census close. The
+  root's 1.28 wave had already absorbed this branch through
+  `9fe5bdcc`.
+- **verify_cycle2 MERGED** (`--no-ff`, `9fe5bdcc`) — the merge the 5.20
+  census deferred. Trajectory verdict from the committed diff: ON
+  TRACK and COMPLETE — both lots delivered exactly as radioed (report
+  + preserved harness under its node memory; $54.61 of $150). **The
+  5.20 intake item is now UNBLOCKED: grade the steward report on the
+  MERGED artifacts (root countersigning) — top intake this PLAN.**
+- **Subtree: all 13 children terminal** (12 completed +
+  mc_universality_gap exited-at-reserve). Nothing active, nothing
+  paused, no reconciliation debt.
+- **Upstream deltas that move THIS node's docket** (detail in the 5.29
+  deltas brief, `tmp/prepare_deltas.md`): (1) a `digit_forcing` DOOR
+  now stands on L527's ladder with a dedicated root crew
+  (`main.collatz.door_digit_forcing`, live) — the chartroom does not
+  prosecute it, but overlap with our L527 queue leads is triage
+  material; (2) L527 ladder grew ~10 new leads/routes from g1 (incl.
+  sunit_alignment_bridge, unified_pin_lemma, vw_measure_dividend —
+  the 791D767A intake species); (3) verify verdicts: L683
+  fidelity-confirmed (our foundations row), L601 fidelity-DEFECT,
+  fence-regrade lot2 refuted-as-stated; (4) new mints L602/L603
+  (quasi-affine reach + collapse no-cancellation, tier 0) and
+  L690–L692 (keyhole rigidity/optimum/two-rung decoder, tier 0);
+  L619 gained a kernel triple; L647 tier 0 → 1; L565 restated
+  (priority trichotomy); (5) research lane cap raised 3,800 → 4,500
+  on the armed ledger; (6) evidence outputs are now fleet-wide
+  gitignored (`**/evidence/output/`, regenerate-on-demand; tracked
+  outputs stay tracked, new intentional commits use `git add -f`).
