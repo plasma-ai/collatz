@@ -2206,3 +2206,141 @@ BX open cells close).
   outstanding: NONE (first all-terminal census of the campaign). Reserve
   discipline intact — integration iteration held before the next spawn
   wave.
+
+## 5.17 fold (REVIEW, 2026-07-31)
+
+- **The 5.17 pose came home at the kill horn — beyond the ask (audit
+  SURVIVED, audits.md 5.17).** The posed G1 first probe returned a
+  STRUCTURAL KILL, not a pattern verdict: every shortcut prefix matrix
+  `g_k = [[3^{a_k}/2^k, ρ_k/2^k],[0,1]]` lies in `GL2(Z[1/6])`, so the
+  recorded diagonal path is CONSTANT — and the chain extended the kill to
+  ALL FOUR conventions the lead's own text offers (CONVERGE §6 Theorems
+  A/B/C/D, RESOLVE-verified full-depth, this audit's own algebra + fresh
+  staged-path re-run): (A) the +1's unipotent coordinate is erased from
+  the left quotient for EVERY S ⊇ {∞,2}; (B(ii)) S={∞,2} left is a
+  function of a_k alone, m^L = 3^{−a_k/2}; (B(iii)/C) in the one reading
+  with content the lead's own integrality vector `(x_k,1)` is the CUSP
+  CERTIFICATE — `m^R ≤ x_k 3^{−a_k/2} ≤ (n+s_k)2^{−0.2075k}` (L683 t1 +
+  Gronwall bounding the shadow) — the face's "does NOT escape" paragraph
+  inverted; (D) total escape of mass, every weak-* Cesàro limit ZERO
+  (Mahler properness a cited interface, named on the face). Lead filed
+  DEAD with a SIX-part reopening condition; `receiver_dichotomy.md`
+  (candidate proof, tier 0) + four evidence drivers (21,260 / 6,881 / 7 /
+  7,222 checks, mutations firing ×4 incl. the sign-site control) on the
+  ladder; G1-D refuted / G1-A interface draft with three named gaps and
+  the strengthened receiver obligation; e*-rider scope verbatim.
+- **Survivors carried past the kill:** (i) **the Diophantine dictionary**
+  (the record's lead finding, tier 0, bounded-search novel): the
+  receiver's cusp coordinate = the classical small-height quantity of
+  `x_k mod 3^{a_k}` — exact, no loss; connects this receiver family to
+  the approximation-quality machinery (L527 tail_fed lane) — named
+  composition, pose material. (ii) The O(log n) thick-phase bound
+  (strict form staged). (iii) The escape-rate follow-on PRE-KILLED as a
+  rename of L31's odd-density lane (affine identity; recorded with its
+  obstruction before any spend).
+- **Wave-3 graded 4/4 at PLAN (census law, report bytes):** TRANSPORT2 /
+  DRIFT2 / FLOOR2 refuted-as-stated all NARROW (frozen-surface only,
+  zero mathematical damage — third consecutive wave), ALET
+  refutation-failed WHOLE (one-cycle survivor; second-cycle routing
+  root's, with PERTIF + 5.15 B/C). **Fifth repair wave FILED:** R1 (the
+  false "always a window endpoint" binder sentence → exact (5,3)→(8,5)
+  witness + verified argmin structure at the three shallow pairs — minus
+  sheet binds at t=T uniquely, plus sheet argmin is an interval excluding
+  t=0 at the first pair — CONVERGE's sharper wording adopted, facts ×3
+  seats); R2 (4→5 named checks, N2(i-b)); R3 (runtime hedge, two
+  independent measurements); R4 (four `evidence/verify/` trees, wave-3
+  records + disjoint verifier copies byte-identical to the harness,
+  verdicts verbatim, no tier action). All 21 targets byte-copied per
+  manifest (digests verified live-side and staged-side), indexes
+  regenerated (9 files / 9 links — the staged-bytes-are-never-reconciled
+  rule held again), all eight filed legs green from tracked homes.
+- **Verdicts:** hecke_diagonal_path_rigidity maturation **WON at the
+  dead horn** (the maturation measure counts kills; mechanism named,
+  bridge priced, first probe run, obstruction recorded — the full
+  chartroom contract in one iteration). Fifth repair wave **WON**. The
+  asymmetric-receiver door (G1-R) is a POSING task, queue-ranked on its
+  merits — NOT auto-next; Verger-Gaugry is head of queue.
+- **Promotion candidates staged (flag, never fire — 5.18 PLAN prices):**
+  (xii) NEW: the receiver-dichotomy package at the 5.17 filing commit —
+  candidate proof walked ×3 seats + this audit's own hand algebra +
+  fresh re-runs at three seats; natural gate the wave-5 verify steward
+  (RESOLVE's docket recommendation rides `tmp/resolve/promote/README.md`;
+  MANAGE prices). Items (i)–(xi) unchanged.
+- **Process notes:** (1) RESOLVE's two catches are standing rules now:
+  staged drafts from verification seats carry seat/session references —
+  a corpus-shaped REWRITE pass (headers/banners/citations only,
+  mathematics verbatim) runs before staging, with a leak grep in the
+  audit; and when merging staged supersessions, COUNT THE PARTS of any
+  enumerated condition (CONVERGE's addendum silently dropped one of
+  ATTACK's five reopening items; the staged face carries six). (2) The
+  probe pose's kill-or-confirm two-exit design paid again — the kill
+  branch was the cheap branch this time (ATTACK $10.16 vs $18±8 band).
+  (3) ATTACK attribution: pin gpt-5.6-sol + NOT VERIFIED (empty step-row
+  metadata, the standing gap).
+- **Radio intake carried to 5.18 (nothing silently dropped):**
+  Verger-Gaugry (HEAD of queue), rj_affine (two-paper acquisition rides
+  its posing iteration), beatty_hecke_mahler, expanding-word routing,
+  two_adic_island_probe. PERTIF/ALET/B/C second cycles: root's routing.
+  Root acks in: 792ED05F (kernel-routing pool judged at root MANAGE),
+  BE0C8201 (display-pair dedup note — port repaired the same pair on its
+  branch; mainline fix may arrive by merge, reconciliation root's).
+
+## 5.17 MANAGE census (2026-07-31)
+
+- **Subtree at census open: 11 children, ALL TERMINAL** (ten completed +
+  mc_universality_gap exited-at-reserve, settled 5.10). No active or
+  paused child, no stalls, no OR-routes, no unpriced rows, no over-spend
+  calls due, no merges owed (verify_wave3 merged at 5.17 PREPARE). Inbox
+  quiet at census (0 unread) — no root routing for the PERTIF/ALET/B/C
+  second cycles arrived by spawn time, so the plan's lot-D condition
+  resolved to OMIT and the slot went to the hecke package per REVIEW's
+  staged candidate (xii) and RESOLVE's docket recommendation (the steer
+  citation: audits.md 5.17 SURVIVED + promote/README.md).
+- **verify_wave5: SPAWNED, VERIFIED, STARTED** (steward, $150 cap / $90
+  iter / 90m step-timeout / 0/0/0 lockdown / --no-sync --local --blind;
+  pin `078a0492` = REVIEW's mid-iteration filing commit, resolves from
+  the child worktree; child branch bases AT the pin). FOUR-lot docket:
+  A = KAPPA (the (VII″)/(VII‴)/(IX) compression-law package, first
+  verification), B = WELDMIN (weld/mingap fourth-wave repairs, verified
+  whole), C = FIFTH (the three fifth-wave repair surfaces), D =
+  DICHOTOMY (the hecke receiver-dichotomy package, first verification —
+  the cited S-arithmetic Mahler-properness interface named as the lot's
+  attack surface in both NODE.md and the EXECUTE charge). Seed =
+  verify_wave3's battery-green fences with lot fills only, verified:
+  00-PREPARE diff = exactly the two pin lines (slot-normalized diff
+  empty); 02-EXECUTE diff = exactly the charge fill (57 changed lines,
+  read); 01/03/04 BYTE-IDENTICAL; NODE.md authored from wave3's byte
+  base — seed block byte-equal (4,362B, cmp), sponsor's-go grep 1,
+  commit-auth present, both fleet terms + pre-adjudication term, stale
+  lot labels swept to 0 (one caught in the report-skeleton line and
+  fixed pre-start), (e) known-instances and batch-rule paragraphs
+  rewritten for the new docket; pins codex/gpt-5.6-sol on EXECUTE
+  (detached only there) + claude/claude-fable-5 elsewhere,
+  requires_approval false ×5, 1 title per step file; math_prompt.md
+  BYTE-IDENTICAL to the live canon fence (26,742B, fence-extracted per
+  node_types.md); config.toml `model_instructions_file` above first
+  [section] (line 3 vs line 9); scripts/test.sh populated with the 912B
+  scoped read-only steward battery BEFORE start (captain F1485D6C);
+  config read-back 150/90/90m/local=true/sync=false/blind=true;
+  spawn_check.sh SEED CLEAN (steward); seed commit `26fb4b11` on the
+  child branch; started, census row active at $0/$150; post-start
+  subscription check: child-owned table EMPTY (blind held; the two rows
+  targeting it are this node's own outbox/public wiring). Verdicts
+  expected at prio 6 to this node AND the root. 50%/75% marks:
+  $75/$112.50. Retire-on-delivery.
+- **Scout ruling: HOLD, twelfth consecutive (decided on the record, this
+  seat):** the 5.18 queue is oversupplied without new width — wave-5
+  verdicts inbound (grading + a possible sixth repair wave), five
+  unconsumed intake items standing (Verger-Gaugry at head, rj_affine
+  with its two-paper acquisition, beatty_hecke_mahler, expanding-word
+  routing, two_adic_island_probe), plus the G1-R asymmetric-receiver
+  posing task newly on the board from the 5.17 kill. Width the queue
+  cannot consume; not a budget reflex ($1,288 node-remaining at this
+  census). Revisit at 5.18 MANAGE.
+- **Steering radios: none owed** — the steward's seed is its commission
+  (sealed inbox by design); no child re-aimed, re-priced, or wound down;
+  no escalation due upward (the root already holds countersign copies;
+  the drafted radios go at COMMIT per plan).
+- **Budget:** $1,288 node-remaining at this census; child caps
+  outstanding: $150 (verify_wave5). Reserve discipline intact —
+  integration iteration held ahead of the wave-5 landing.
