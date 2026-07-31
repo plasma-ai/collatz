@@ -88,7 +88,21 @@ while the deep census roots are systematically NON-defects: 463 and
 equations at every exponent, and 4571 is excluded on the 2^a - 3^b side
 by mod 8 (the 3^b - 2^a side remains OPEN, deliberately).  Alphabet
 enrichment saturates at the base rung; no enrichment absorbs the deep
-roots.
+roots.  WORD-LEVEL CAVEAT, part of the law's statement: the
+single-letter dichotomy above is unstable at word radius --
+17787 = 3 * 77^2 with 77 = 3^4 - 2^2 a defect letter is a radius-3
+defect WORD (structurally like the base member 75 = 3 * 5^2), and
+180999 = 3^2 * 7 * 13^2 * 17 is a radius-4 word (7, 13, 17 all
+defects) -- so the recorded-scope species boundary is the FRESH-PRIME
+boundary: a recorded root is a bounded-radius defect word exactly when
+every prime factor is a defect prime, and the word-escapers are
+exactly the roots containing one of the five fresh primes
+{463, 653, 149, 173, 181} (none is |2^a - 3^b| for any a <= 400,
+b <= 252, by scan).  A rescue spec quantified over defect-decorated
+WORDS absorbs 17787 and 180999 but never 463/4571/21903/91171/294849
+-- the congruence riders stand as single-letter statements, and any
+word-level quantifier must carry the fresh-prime boundary
+explicitly.
 
 **The budget law, exact floor/ceil pair form.**  The offset-graded
 demand is B(k, t) = ceil(2^t / (D_k D_{k-1})); Zone I and Zone II are

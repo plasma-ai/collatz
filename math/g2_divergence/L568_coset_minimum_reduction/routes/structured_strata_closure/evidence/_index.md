@@ -58,4 +58,16 @@ decides any verdict; machine tables land under `output/`.
   `attribution_probe.py` (+ the byte-copied `membership_engine.py`)
   attributes every recorded Zone-II bad head to a forward-anchor-empty
   coset and the three deep census roots to anchored cosets by
-  exhaustive anchor-triple enumeration.  Outputs are never committed.
+  exhaustive anchor-triple enumeration;
+  `joint_diameter_149_94.py` computes the full (149,94) joint datum --
+  certified quotient coordinates (2,2,2,8,30) of index 1920, exact
+  diameter 5 with its distance histogram, loudness delta = 1/5 with a
+  deafest character, the registered class distances ([11] at 3, [463]
+  at 0, the multi-root class at 4), and the 32-class anchor count
+  against the counting-law cap 36 -- by bounded local S-logs (orders
+  at most 30, no full BSGS), with two-log/letter-label mutation
+  controls and the sign-exact telescope check; its independent
+  companion `joint_diameter_verify_149_94.py` reproduces every datum
+  Smith-free by exhausting the 46,080-tuple local ambient product and
+  quotienting by the certified orbit of 2.  Outputs are never
+  committed.

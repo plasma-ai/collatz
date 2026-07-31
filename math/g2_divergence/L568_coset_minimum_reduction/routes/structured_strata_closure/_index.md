@@ -108,15 +108,33 @@ enters (CV1-clean).
    ANCHOR SUPPLY -- which cosets and heads the anchor lattice reaches --
    and the measured answer is adverse on the recorded record: the exact
    symmetric Cayley diameters of J_k on the enriched anchor family are
-   4, 5, 3 at (46,29), (65,41), (84,53) -- not <= 2, with the
-   length-<= 2 balls covering only 25/48, 42/112, 27/32 cosets -- and
-   exhaustive forward-anchor attribution places EVERY recorded
-   zone_ii_statement bad head (7 at three rungs, 11 at (149,94)) in a
-   forward-anchor-EMPTY coset (0 matching residues among 348/574/848/
-   1692 anchor triples), at exact minimal enriched-word distances
-   3, 4, 3, while the deep census's principal-coset nonanchor roots
-   463, 4571, 17787 are all anchored (47/1692, 147/2352, 5/4400
-   matches; 18/18 Zone-I controls pass).  The coverage leg is not
+   4, 5, 3, 5 at (46,29), (65,41), (84,53), (149,94) -- not <= 2, with
+   the length-<= 2 balls covering only 25/48, 42/112, 27/32 cosets at
+   the first three, and the (149,94) quotient (certified coordinates
+   (2,2,2,8,30), index 1920) carrying distance histogram
+   1, 18, 151, 671, 952, 127 over distances 0..5, computed twice
+   independently (a bounded-local-dlog BFS certificate and a Smith-free
+   exhaustive orbit-quotient enumeration agreeing byte-for-datum;
+   both re-run from util/q2_probes/) -- and exhaustive forward-anchor
+   attribution places EVERY recorded zone_ii_statement bad head (7 at
+   three rungs, 11 at (149,94)) in a forward-anchor-EMPTY coset (0
+   matching residues among 348/574/848/1692 anchor triples), at exact
+   minimal enriched-word distances 3, 4, 3, 3, while the deep census's
+   principal-coset nonanchor roots 463, 4571, 17787 are all anchored
+   (47/1692, 147/2352, 5/4400 matches; 18/18 Zone-I controls pass; at
+   (149,94) the class of 463 sits at distance 0 and the multi-root
+   class {29, 239, 261, 1103} is one class at distance 4).  Two
+   companion facts sharpen the supply picture at (149,94): the anchor
+   family occupies exactly 32 of the 1920 classes -- consistent with
+   the provable counting law that the anchored-class count is at most
+   2*|Q_k^unit|*omega_k with omega_k = ord_{J_k}([3]) dividing
+   gcd(K_k, exp J_k) (Lagrange plus the rung congruence; cap 36 here,
+   attained only without collisions, and four anchor-collision buckets
+   exist) -- and two calibration fits die on the exact datum: a
+   ladder-stable volume law diam = round(log_g |J_k|) with
+   g in [2.57, 3.18] predicts 7 where the diameter is 5, and the
+   occupancy law "bad heads sit at word distance >= diam - 1" fails
+   (distance of [11] is 3 = diam - 2).  The coverage leg is not
    bookkeeping: it is exactly where the recorded obstruction lives.
 2. *Recursive growth bridge: DELETED by the rung-local epsilon lemma
    (recorded strength).*  With eps_k = (rho_k + 2 - beta_k)/(rho_k + 1)
@@ -166,23 +184,47 @@ The rest of the subspace-theorem corpus is on record as blind here
 (three checked derivations, K1-K3): this instance is the unique
 surviving import of its genre.
 
-**Posed sub-problem.**  The anchor-supply statement, in either form:
-control the anchored-coset coverage of the enriched anchor family along
-the certified ladder -- equivalently, the family's word metric on J_k
-and the occupancy of Zone-II heads among its distance strata (the
-recorded record: diameters 4, 5, 3; bad heads at distances 3, 4, 3 in
-anchor-empty cosets) -- or prove that the smooth stratum this route
-caps is empty on the heads the coverage misses, collapsing the route
-to its calibration.  The count side is closed as restated: the lemma
-pair above attaches the dimension-2 count to every ANCHORED origin
-with no growth input.
+**Posed sub-problem -- the loudness form.**  The anchor-supply
+statement has an equivalent per-rung-computable restatement: with
+delta_k the alphabet LOUDNESS -- the minimum over nontrivial characters
+chi of J_k of the loudest letter's phase, max over letters w of
+||chi(w)|| -- the transference pinch
 
-**First probe.**  Jointly compute the enriched-family diameter and the
-bad-head word distance at (149,94) (the engines re-run from
-util/q2_probes/), then hunt a recurrence or quotient obstruction
-governing those distances along the ladder rather than another fixed
-small-radius guess; beside it, re-commit the epsilon lemma's four-line
-derivation and its 42-cell sweep under this entry.
+    1/(3*delta_k)  <=  diam(J_k, W_k)  <=  (s_k^{3/2}/2) / delta_k
+
+(lower bound an elementary arithmetic-progression floor; upper bound
+Banaszczyk's transference theorem plus two elementary norm
+conversions) converts the coverage leg, up to an explicit poly(s_k)
+factor, into an S-unit character statement: the loudness law
+delta_k >= |J_k|^{-c/s_k}.  The pinch holds at the fully computed
+rung: delta = 1/5 exactly at (149,94), floor 1/(3*delta) = 5/3 <=
+diameter 5, deafest character (1,1,1,2,9) in the certified
+coordinates.  The loudness law is the renamed hard core, not a
+discharge -- each per-rung instance is finitely decidable (the
+(149,94) instance is ~36K character-letter evaluations), and any
+all-rung composition inherits the declared poly(s_k) ~ k^{3/2} loss.
+Equivalent alternative: prove the smooth stratum this route caps is
+empty on the heads the coverage misses, collapsing the route to its
+calibration.  The count side is closed as restated: the lemma pair
+above attaches the dimension-2 count to every ANCHORED origin with no
+growth input.  A floor bounds ambition from below: no O(1) uniform
+diameter bound is possible on any subsequence with unbounded index
+(the alphabet budget is <= 2k + O(1) letters, so diam >=
+log|J_k|/log(2s_k+1) unconditionally) -- the correctly posed law is
+the matched form diam_k = Theta(log|J_k|/log s_k), and its price is
+an index-growth law for <2> mod D_k along the certified chain, an
+object nothing in the corpus controls.
+
+**First probe.**  Pin the transference bridge and battery the loudness
+law: (i) verify Banaszczyk's constant and the l1/l2/l-infinity
+conversion chain against the published statement (no machine content);
+(ii) compute delta_k and the exact diameter at the remaining feasible
+rungs (the (149,94) engines re-run from util/q2_probes/ --
+joint_diameter_149_94.py and its Smith-free verifier
+joint_diameter_verify_149_94.py -- and bound the local dlogs by the
+S-part structure, so factored predecessors are in reach), testing the
+pinch at every computed point; beside it, re-commit the epsilon
+lemma's four-line derivation and its 42-cell sweep under this entry.
 
 **Lens.**  L568's zero-run dictionary verbatim: each counted class IS
 one maximal run, and the +1 is priced exactly once per class at the
@@ -198,9 +240,12 @@ evidence; the epsilon lemma's figures are recorded exact computations
 whose derivation and sweep script are owed re-committal (named in the
 first probe), and nothing beyond the recorded 42-cell chain is
 asserted; the coverage diameters and head attributions are exact finite
-data at the tested rungs -- three values neither establish nor refute a
+data at the tested rungs -- four values neither establish nor refute a
 ladder-uniform diameter bound, and four anchor-empty heads do not prove
-every future Zone-II head anchor-empty; the smooth stratum is not all
+every future Zone-II head anchor-empty; the transference pinch's upper
+bound is cited published mathematics with its constant-pinning owed
+(the first probe), and the loudness law itself is open at every rung
+beyond the computed instances; the smooth stratum is not all
 of Zone II and is empty on the recorded base-rung obstruction, and no
 statement is made about the rough core beyond its being the residual
 target; no windowed minimum, inventory theorem, divergence statement,

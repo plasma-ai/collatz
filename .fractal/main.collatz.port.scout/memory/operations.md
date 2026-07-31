@@ -128,6 +128,23 @@ for ANY realized word, so it rides survey briefs as foreign-tool material.
 Spot-check rule going forward: name every multi-thousand-line delta even
 when other-lane, one line each. Calibration note rides the COMMIT outbox.
 
+Third recorded miss class: "own-branch interrupted-iteration state
+unnamed" — a deltas brief covered the merge wave in full but never
+mentioned that the branch's own last pre-merge commit was a backstop save
+(`(failed on REVIEW)`, agent error exit 1) sitting directly in the merged
+range, with a COMPLETE un-graded fan-out + EXPERIMENT record (4 reports +
+LEADS.md + probe record with VALIDATION PASS) alive in tmp scratch; the
+brief's queued-pose section re-listed the already-surveyed pose as
+STANDS-FIRST for a fresh fan-out. PLAN's interrupted-work check caught it
+(git log -1 label + tmp inspection); a plan drafted from the brief alone
+would have re-posed a surveyed question and orphaned ~$100 of delivered
+survey product. Spot-check rule going forward: PREPARE reads its own
+branch's last iteration commit label and inventories tmp/survey +
+tmp/experiment BEFORE writing the queued-pose section; PLAN's
+interrupted-work check stays the backstop. Surfaced to the parent on the
+COMMIT outbox. A recurring pattern here is canon-revision evidence for
+the operator, never a license to re-pin mid-run.
+
 ## Evidence re-derivation from ledger figures (worked; reuse)
 
 When filing debt cites scratch artifacts a later sweep's reset destroyed,
@@ -203,11 +220,17 @@ record is gone.
 
 ## Standing state
 
-Graded ledger current in memory/leads.md through the non-lift selection
-sweep (S-rows; 1 worth-a-node: S-1 nonlift_congruence_cover, survived an
-exact full-period probe at its second rung, demand layer re-posed
-special-family-only after the generic law died on 475 exact argmins).
-The non-lift hatch pose is CONSUMED. FILING DEBT FD-1..FD-4 CLEARED:
+Graded ledger current in memory/leads.md through the P-2×P-5
+composed-synthesis sweep (SY rows; 2 worth-a-node: SY-7
+composed_deep_head_cap, minted as a route on L568 with green evidence,
+and SY-13 loudness_reformulation, folded into structured_strata_closure
+as the coverage leg's re-pose of record). Pose (i) is CONSUMED; the
+pose queue leads with (ii) Maynard-successors. Before that: the
+non-lift selection sweep (S-rows; 1 worth-a-node: S-1
+nonlift_congruence_cover, survived an exact full-period probe at its
+second rung, demand layer re-posed special-family-only after the
+generic law died on 475 exact argmins). The non-lift hatch pose is
+CONSUMED. FILING DEBT FD-1..FD-4 CLEARED:
 routes/nonlift_congruence_cover + leads/selection_independent_floors +
 leads/r_shadow_law + leads/import_triviality_frontier all on L568,
 evidence mains green, dedupe directive A338F812 honored; the S-11
