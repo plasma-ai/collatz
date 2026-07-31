@@ -78,6 +78,14 @@
   "Collatz.SpinePotential.L527_G1TowerKill.Statement",
   "Collatz.SpinePotential.L528_G2PrimeTopDensityKill.Statement",
   "Collatz.SpinePotential.L529_NoDivergentOrbit.Statement",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.CensusAssembly",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.CensusCore",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Dyadic",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Fidelity",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.O3dFundamental",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Proof",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.QualitativeTarget",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Statement",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Fidelity",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Proof",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Statement",
@@ -176,7 +184,9 @@
   "Collatz.L582.statement",
   "Collatz.L582.claim",
   "Collatz.L601.statement",
-  "Collatz.L601.claim"],
+  "Collatz.L601.claim",
+  "Collatz.L683.statement",
+  "Collatz.L683.claim"],
  "claims":
  [{"statement":
    {"sha256": "1f1213eaf5c938803169bae131978522d62b5b044c747aa21d90566ba8c89512",
@@ -462,4 +472,15 @@
    "decls":
    [{"role": "statement", "name": "Collatz.L601.statement"},
     {"role": "claim", "name": "Collatz.L601.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256": "1470b5316a59ed1f9b588d9e4259f1e8659c67182617d493984869421ba871af",
+    "pretty":
+    "∀ (n : ℕ),\n  1 ≤ n →\n    Collatz.TOrbitDiverges n →\n      Collatz.L683.oddPointReciprocalSummable n ∧ Collatz.L683.fullOrbitReciprocalSummable n"},
+   "module": "Collatz.SpinePotential.L683_GarciaTalFloor.Statement",
+   "id": "L683",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L683.statement"},
+    {"role": "claim", "name": "Collatz.L683.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]}]}

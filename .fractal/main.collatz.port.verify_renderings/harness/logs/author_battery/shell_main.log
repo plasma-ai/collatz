@@ -1,0 +1,37 @@
+cwd=.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering
+command=python3 evidence/main.py
+--- stdout+stderr ---
+[1] admissible pinned-spine rungs (A, K, D, l(0)):
+    (  5,  3)  D=5  l(0)=7
+    (  8,  5)  D=13  l(0)=20
+    ( 19, 12)  D=7153  l(0)=74
+    ( 65, 41)  D=420491770248316829  l(0)=88
+    ( 84, 53)  D=40432553845953101497907  l(0)=479
+    (149, 94)  D=6658797337875234031939788887132653648015943  l(0)=108
+[2] forward direction: 776 (rung, n) pairs with n <= Q_j all give r_j(n) = 0, and r_j(Q_j + 1) != 0 at every rung
+[3] tail from A=  5: min_j l_j(0) =    7; {0..6} all-zero = True; 7 leaves zero = True
+[3] tail from A=  8: min_j l_j(0) =   20; {0..19} all-zero = True; 20 leaves zero = True
+[3] tail from A= 19: min_j l_j(0) =   74; {0..73} all-zero = True; 74 leaves zero = True
+[3] tail from A= 65: min_j l_j(0) =   88; {0..87} all-zero = True; 88 leaves zero = True
+[3] tail from A= 84: min_j l_j(0) =  108; {0..107} all-zero = True; 108 leaves zero = True
+[3] tail from A=149: min_j l_j(0) =  108; {0..107} all-zero = True; 108 leaves zero = True
+[4] exhaustive converse mod 2^19 on [(5, 3), (8, 5), (19, 12)]: all-zero fiber = [0, 1, 2, 3, 4, 5, 6] = the naturals below min_j l_j(0) = 7; no non-integral seed appears
+[5] (S) Q_{j'} < 2^{A_j} at every consecutive spine pair: [(5, 8, 20), (8, 19, 74), (19, 65, 88), (65, 84, 479), (84, 149, 108)] -- all hold
+[6] the two subsequences read different things (first n<=25 with r_j(n) != 0):
+    spine (  5,  3) l(0)=   7: n=7
+    spine (  8,  5) l(0)=  20: n=20
+    spine ( 19, 12) l(0)=  74: never in 0..25
+    spine ( 65, 41) l(0)=  88: never in 0..25
+    spine ( 84, 53) l(0)= 479: never in 0..25
+    spine (149, 94) l(0)= 108: never in 0..25
+    tight (  3,  1) l(0)=   2: n=2
+    tight (  4,  3) l(0)=   2: n=2
+    tight ( 20,  1) l(0)=   2: n=2
+    tight ( 21,  1) l(0)=   2: n=2
+    tight ( 66,  1) l(0)=   2: n=2
+    tight ( 85,  1) l(0)=   2: n=2
+    tight (150,  1) l(0)=   2: n=2
+PASS keyhole rendering: integrality is exactly tail-vanishing of the residue family on a spread subsequence
+WROTE <worktree>/.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/output/result.json
+--- status ---
+exit_code=0

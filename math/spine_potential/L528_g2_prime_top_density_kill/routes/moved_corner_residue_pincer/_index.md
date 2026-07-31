@@ -12,7 +12,11 @@ desc: |
   is prefix-local and its hugging stratum is empty off the
   near-critical face); the surviving levers are the mantissa RATE
   statement -- with explicit unrealized members by macro-series
-  transcendence -- and the adelic sign-rigidity target.
+  transcendence -- and the adelic sign-rigidity target, whose
+  bounded-depth subface carries the DICT dictionary (the exact
+  augmented-minimum shift t_j, welding the Phi- and Z-laws into one
+  lever at bounded depth) with its digit-wise seed-window reading
+  and the periodic-class t-certificate.
 tags: []
 sources: []
 status: open
@@ -442,8 +446,174 @@ corner a fortiori (L577(C)/the freeze's transfer).
    `u = 1024a + 945 -> 2187a + 2019`; their domain is three classes
    modulo 1024 and every output is `21 mod 27`. Emptiness of this
    sparse survivor set is the pinned obstruction, not an established
-   kill (`evidence/e2_bounded_depth_sign_rig/`). Scope correction
-   stands: H2_V bounds only the clearance cone (`Q_r <= 5V`); it does
+   kill (`evidence/e2_bounded_depth_sign_rig/`).
+
+   **THE DICT DICTIONARY (proof of the bounded-depth IFF, exact
+   shift; tier 0, candidate proof awaiting adversarial audit).** For
+   every block prefix and every next depth `d_{j+1} >= 1` there is a
+   unique `t_j ∈ {0, ..., 2^{d_{j+1}} - 1}` with
+
+   ```
+   n_min^+(j) = n_min(j) + t_j 2^{N_j},
+   t_j = -(x_j^min + 1) 3^{-D_j}  (mod 2^{d_{j+1}}),
+   ```
+
+   where `x_j^min = (3^{D_j} n_min(j) + c_j)/2^{N_j}` is the plain
+   minimum's (MASTER) endpoint; substituting the shift into (U+)
+   gives exactly
+
+   ```
+   2^{d_{j+1}} Z_j = Phi_j + t_j 2^{N_j} + 2^{-rho_j}.
+   ```
+
+   Proof: reducing the augmented congruence mod `2^{N_j}` puts
+   `n_min^+(j)` in the plain cylinder (one class, `3^{D_j}` odd), and
+   the augmented class mod `2^{d_{j+1}} 2^{N_j}` pins
+   `0 <= t_j < 2^{d_{j+1}}`; then
+   `3^{D_j} n_min^+(j) + c_j + 2^{N_j} = 2^{N_j}(x_j^min +
+   3^{D_j} t_j + 1)` turns the augmented divisibility into
+   `2^{d_{j+1}} | x_j^min + 3^{D_j} t_j + 1`, which inverts (odd
+   modulus) to the displayed `t_j`; dividing (U+) by `3^{D_j}` and
+   substituting the shift gives the `Z` display. The two minima
+   coincide (`t_j = 0`) IFF `x_j^min = -1 (mod 2^{d_{j+1}})`, and
+   both branches are inhabited: the first `C = (4,2)` separator
+   prefix has `n_min = 15`, `n_min^+ = 207 = 15 + 3·64` — the shift
+   is not a cosmetic boundary term — while the code prefix `100`
+   after six letters has `n_min = n_min^+ = 95541455` with
+   `x^min = 413671711 = -1 (mod 16)`. Corollary, the bounded-depth
+   IFF proved: on a corner word with `d_j <= V` for every `j`, a
+   positive-integer realizer exists IFF `Phi_j` is bounded along a
+   subsequence IFF `Z_j` is — a realizer `m` satisfies
+   `2^{d_{j+1}} | x_j + 1` at every `j` (`2^d | x + 1` is exactly
+   "the next `d` steps are odd"), so `t_j = 0` on the tail where
+   `n_min = m` and the display bounds `Z_j`; conversely
+   `n_min(j) <= n_min^+(j) < 2^{d_{j+1}} Z_j <= 2^V B` at bounded
+   returns squeezes the monotone `n_min` ladder. Hence at globally
+   bounded depth `Phi_j -> infinity` IFF `Z_j -> infinity`: this
+   item's `Z`-obligation IS
+   [[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
+   `Phi`-law (tier 0, candidate proof, read live) in other
+   coordinates — one lever, not two. The defect outside bounded
+   depth is one-sided and exact: `Z_j <= B` gives only
+   `n_min^+(j) < 2^{d_{j+1}} B`, which need not squeeze the plain
+   ladder when `d_{j+1} -> infinity` — a failed estimate, with no
+   counterexample word exhibited
+   (`evidence/e4_anchor_rate_dict/`).
+
+   **Rate composition on the killed class (tier 0, candidate
+   composition riding L647 and the band kill's chain, each at its
+   live standing).** On every corner word with eventually
+   log-bounded `rho` (`rho_j <= c log2(j+2) + K` for all large `j`)
+   and subexponential factor complexity — the killed class of
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/_index|complexity_deficiency_band_kill]],
+   with its e5 widening — `Phi_j -> infinity`, and `Z_j -> infinity`
+   at globally bounded depth: were `Phi_j` bounded, L647(a) would
+   stabilize the ladder to one positive realizer, NT would drive it
+   divergent, and its word is exactly what the band kill's mechanism
+   item 5 excludes. The exact corner intersection with a two-sided
+   `rho_j = c log2(j+2) + O(1)` profile is `c > 1` (the ledger terms
+   are pinched between fixed positive multiples of `(j+2)^{-c}`, and
+   the dyadic harmonic blocks refute `c = 1`); for the one-sided
+   upper bound alone `c > 1` is NECESSARY and NOT sufficient — an
+   upper bound on `rho` lower-bounds the ledger terms and can never
+   force convergence.
+
+   **The seed-window dictionary (digit-wise reading; tier 0 — N3/N4
+   elementary proofs, N1/N2 candidate proofs, the rest leads, walls
+   and failed upgrades as marked).** The prefix cylinders are nested
+   balls of radius `2^{-N_j}` in `Z_2`, so `nu := lim_j n_min(j)`
+   exists, `n_min(j)` is the representative of `nu mod 2^{N_j}` in
+   `[1, 2^{N_j}]`, and a positive-integer realizer exists IFF `nu`
+   has finitely many binary 1-digits. (N1) With
+   `u_j = (n_min(j+1) - n_min(j))/2^{N_j}`, exactly
+   `u_j = t_j + 2^{d_{j+1}} s_j` with `0 <= s_j < 2^{g_{j+1}}`:
+   `t_j` is the integer coded by `nu`'s digits in the ODD-RUN window
+   `[N_j, N_j + d_{j+1})`, and `s_j` its digits in the gap window
+   `[N_j + d_{j+1}, N_{j+1})`; a block contributes parity `1^d 0^g`,
+   so the odd-run windows are exactly the parity-1 positions and
+   `t_j != 0` at some `j` IFF `supp(nu)` meets `supp(w)`. (N2) The
+   closed form `Z_j = (x_j^+ + 1) 2^{-rho_j - d_{j+1}}` (`x_j^+` the
+   augmented minimum's endpoint): `Z` is a function of the odd-run
+   digits alone — the gap digits `s_j` move `n_min(j+1)` but never
+   `Z_j` — so `Z` and `Phi` are NOT step-wise equivalent even at
+   bounded depth; the dictionary's asymptotic equivalence is the
+   strongest true statement, and this says exactly why. (N3, proved)
+   On any NT word `N_j < D_j log2 3` eventually, so the gap
+   positions have upper density `< 1 - 1/log2 3 = 0.3690702...`.
+   (N4, proved) A seed whose support is disjoint from its own parity
+   support from position 0 is `nu = 0` (`p_0 = v_2(nu)` halvings
+   land the value odd at step `p_0`). (N5, failed upgrade, the
+   obstruction exact) "`t_j != 0` infinitely often" is STRICTLY
+   stronger than the kill: imposing the disjointness only from a
+   position `P >= 1` leaves an eventual class in `Z_2` that is rich
+   — greedy tails place 1-digits at density `0.485–0.692` and the
+   achievable tail support grows linearly in depth — so the
+   bounded-depth hypothesis cannot be removed by digit geometry
+   alone; a proof must consume NT itself. (N7, dead lever, filed
+   beside lever (c)'s bricks) The maximal-odd-run greedy
+   `d_{j+1} := v_2(x_j^min + 1)` forces `t_j = 0` at every block but
+   pins `d_{next} = 1` and drives `rho_j -> -infinity`: the word is
+   `(1,1)^infinity`, the trivial cycle's, seed `nu = 1` — "always
+   take the longest odd run the minimum supports" is "track a small
+   realized orbit", exactly not NT (theorem-grade trace); do not
+   resurrect it.
+
+   **Lead (open — a lead, never a claim).** On every NT block word,
+   `t_j != 0` infinitely often. By N1 this would give the kill at
+   EVERY depth, bounded or not; N3 constrains any counterexample's
+   support density, and N5 shows digit geometry alone cannot prove
+   it. Stress evidence (exact finite scope, nothing asymptotic):
+   `t = 0` events are anti-clustered — over ~6.1 million prefixes
+   (all separator codes through length 14, and all NT-shaped
+   `d ∈ {1..4}`, `g ∈ {1,2}` words at 7 blocks) every measured
+   maximal `t = 0` run is strictly below the independent-events
+   baseline at the measured frequency.
+
+   **Theorem P (the periodic-class t-certificate; tier 0, candidate
+   proof awaiting adversarial audit).** For a periodic NT block word
+   with per-period totals `(D, N)` and one-period carry `c_P`, the
+   seed is `xi = c_P/(2^N - 3^D) < 0`, a negative rational with odd
+   denominator (Lemma P0: NT makes `2^N - 3^D < 0`, the plus-lane
+   deposit stream makes `c_P > 0`). Write `xi = -a/m'` in lowest
+   terms, `p = ord_{m'}(2)` for `m' > 1`, `g = gcd(N, p)`, and `W`
+   the set of parity-1 positions of one period in `Z/N`. Trichotomy:
+   (i) `m' = 1` (negative-integer seed) — the digits are eventually
+   all 1 and `t_j != 0` for ALL large `j`; (ii) coverage — if
+   `W mod g = Z/g` then `t_j != 0` infinitely often, with no digit
+   computation (`p`, `g` and the window classes decide); (iii) in
+   general, `t_j != 0` infinitely often IFF some eventual-period
+   1-digit of `xi` sits in a window class mod `g` — a finite, exact,
+   per-word decision procedure. Corollaries: coverage is FREE
+   whenever `g <= max_a d_a` (a window is `d_a` consecutive
+   positions, and any `g` consecutive integers cover `Z/g`), so the
+   digit check is only ever needed when every depth in the period is
+   `< g`; and honesty — on periodic words this adds NO kill ground
+   beyond rationality (a non-integer rational seed already gives
+   `n_min(j) -> infinity`) — the content is DECIDABILITY of the
+   lead's mechanism, which by N1 kills at every depth wherever it
+   holds. Sweep (exact finite scope): all 15,812 periodic NT block
+   words at per-period clock `N <= 18` carry an exact certificate
+   `t_j != 0` infinitely often — 0 undecided, 0 counterexamples.
+   `(CA)^infinity` is the exhibit: tail `t`-period 10 blocks, one
+   period `[3, 3, 10, 3, 10, 2, 9, 2, 7, 1]`, no zero. The three
+   separator words whose joint `t`-periods — 166 / 131,696 /
+   238,843,660 BLOCKS — put a direct walk out of reach are decided
+   COVERED: the certificate costs one `ord` and one `gcd`, never the
+   joint period (`evidence/e4_anchor_rate_dict/`).
+
+   Wall duties, this material's own: plus lane only. The twin break
+   is exhibited — the realized `3x-1` cycle `5 -> 7 -> 10 -> 5`
+   realizes an NT word with convergent ledger and bank
+   `(8/9)^j < 1` (its periodic "seed" is the REALIZED positive
+   integer 5, so nothing in Theorem P transports). The L34
+   constant-stride ghost (tier 1 read live) has no MASTER cylinder,
+   hence no 2-adic seed and no `t_j` — it exits before N1. Nothing
+   here touches L260/L261's aperiodic bulk (proved, tier 2 read
+   live); Theorem P is periodic-only by construction, and N5 shows
+   the purely digital route cannot reach that bulk.
+
+   Scope correction stands: H2_V bounds only the clearance cone
+   (`Q_r <= 5V`); it does
    NOT bound the deposit exponents or imply a finite alphabet.
    Uniformity over an ADAPTIVELY CHOSEN word from the NT-and-H2 class
    remains the species any surviving lever must prove.

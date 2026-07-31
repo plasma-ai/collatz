@@ -1,0 +1,92 @@
+{
+  "actual_orbit_battery": {
+    "carry_alignment_congruence_checks": 44131,
+    "global_pd_tail_max_checks": 42085,
+    "identity_checks": 44131,
+    "localized_virtual_lock_checks": 515085,
+    "maximum_orbit_time_to_terminal_sample": 115,
+    "maximum_run_depth_seen": 9,
+    "pointwise_height_and_carry_checks": 515085,
+    "seeds": 1023
+  },
+  "arithmetic": "Python integers and fractions.Fraction only",
+  "checks": 8,
+  "failures": 0,
+  "mutation_drop_integrality": {
+    "anchor_scores_strictly_descend": true,
+    "mutation_verdict": "EXPECTED FAILURE: re-anchor/H1 data without integrality does not force the height/lock inequalities",
+    "rows": [
+      {
+        "anchor_score_drop": 2,
+        "d": 3,
+        "drop_integrality_named_predicate_failed": true,
+        "drop_integrality_virtual_lock_M1_failed": true,
+        "first_zero_height_den_bits": 3,
+        "first_zero_height_num_bits": 5,
+        "gap": 7,
+        "i": 0,
+        "next_anchor_height_den_bits": 10,
+        "next_anchor_height_num_bits": 5,
+        "next_depth": 9,
+        "reanchor_3L_minus_2s": 13
+      },
+      {
+        "anchor_score_drop": 2,
+        "d": 9,
+        "drop_integrality_named_predicate_failed": true,
+        "drop_integrality_virtual_lock_M1_failed": true,
+        "first_zero_height_den_bits": 19,
+        "first_zero_height_num_bits": 24,
+        "gap": 100,
+        "i": 1,
+        "next_anchor_height_den_bits": 119,
+        "next_anchor_height_num_bits": 24,
+        "next_depth": 81,
+        "reanchor_3L_minus_2s": 43
+      },
+      {
+        "anchor_score_drop": 2,
+        "d": 81,
+        "drop_integrality_named_predicate_failed": true,
+        "drop_integrality_virtual_lock_M1_failed": true,
+        "first_zero_height_den_bits": 200,
+        "first_zero_height_num_bits": 247,
+        "gap": 9640,
+        "i": 2,
+        "next_anchor_height_den_bits": 9840,
+        "next_anchor_height_num_bits": 247,
+        "next_depth": 6561,
+        "reanchor_3L_minus_2s": 403
+      }
+    ],
+    "word": "d_0=3, d_(i+1)=d_i^2, g_i=(3d_(i+1)-5d_i+2)/2",
+    "zero_positions_are_reanchored": true
+  },
+  "mutation_drop_reanchor": {
+    "claimed_simple_bound": "x_j+1 > 2^(V/15) = 4",
+    "cycle": [
+      1,
+      2
+    ],
+    "drop_reanchor_named_predicate_failed": true,
+    "minimum_x_plus_1": 2,
+    "mutation_verdict": "EXPECTED FAILURE: integrality without H1/re-anchor depth growth does not force the quantitative conclusion",
+    "seed": 1,
+    "stable_pd_depths": [
+      1
+    ],
+    "test_V": 30
+  },
+  "mutation_summary": {
+    "drop_integrality_fails": true,
+    "drop_reanchor_fails": true
+  },
+  "named_predicate": "for each V, every sufficiently late zero has one future pd depth > V that simultaneously pays the exact integer height, carry-alignment, clock, and localized virtual-lock demands",
+  "scope": "finite exact implementation audit; the universal result is proved in THEOREM.md",
+  "sign_certificates": {
+    "alpha_gt_five_eighths__3_fifth_lt_2_eighth": true,
+    "five_over_72_gt_one_over_15": true,
+    "log2_mu_gt_one_ninth__3_27_lt_2_43": true,
+    "mu_positive__3_cubed_lt_2_fifth": true
+  }
+}

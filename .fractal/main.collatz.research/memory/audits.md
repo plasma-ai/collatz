@@ -1732,3 +1732,93 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.18 — 2026-07-31T12:20:19Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.18`
+(codex/gpt-5.6-sol pins stated in its preflight; outcome label `Partial
+result`); `tmp/converge/CONVERGENCE.md` line 1 = `5.18`, model stamp
+claude-opus-5 matching the deployed `steps/04-CONVERGE.md` pin;
+`tmp/resolve/RESOLUTION.md` line 1 = `5.18`, model stamp claude-fable-5
+matching the `steps/05-RESOLVE.md` pin. All three are audit subjects.
+
+**Central claim audited:** the pd-predecessor closure package as staged for
+filing (`tmp/resolve/promote/.../pd_predecessor_closure/`) — the iteration's
+load-bearing result, which the g2p adoption radio and the wave lead's
+re-pricing both lean on: Lemmas S (2(t'−t) ≤ 3d_{t'}+2, sharp), R (backward
+pd propagation in a run), P″ (d_t ≤ d_{t'}+1, sharp), C (immediate pd
+predecessor of every depth-≤V pd time past the first lies in A_{V+1},
+consecutive there, within M = floor((3V+2)/2), with the odd-step recurrence
+clause on divergent orbits), THEOREM C0 (a divergent orbit with infinitely
+many depth-0 pd times has infinite prime support on B_0, via 2X − 3Y = 1 in
+⟨S⟩², L611 t1 count + L29(i) t1 distinctness — unconditional on tier-1 rows),
+THEOREM C (general V, B_V form, conditional on the fixed-k lemma), Lemma H
+(odd-free returns are rigid halving hops of exact length max(1,⌈3d/2⌉)),
+excursion flight (conditional) — all candidate proof, tier 0.
+
+**Refutation attempt (this seat, independent):** hand re-derivation of the
+full chain from the L527 definitions — the per-step recurrence split at k=0;
+Lemma R's max(3d_j+3, 3d_j−2) collapse; the case-split via R walking pd back
+to t+1; Lemma S's non-pd iteration D3(x_u) = 3d_{t'} − 2(t'−u) with D3 ≥ 0 at
+u = t+1; P″'s 3d_{t'} ≥ 3(d_t−1) + 2(d_t−1) = 5d_t−5 ⟹ d_t ≤ ⌊(3d_{t'}+5)/5⌋
+≤ d_{t'}+1 including the d_t ∈ {0,1} and t'=t+1 edge cases; Lemma C's
+odd-step clause (odd-free ⟹ halvings ⟹ d_u = 0, backward value-increasing
+chain in A_V bounded by L29(i)'s x_t → ∞, with the D1-corrected quantifier
+making pred(t') well-defined past the first pd time); C0's depth pinch
+(d_u ≥ 1 odd, ≤ 1 by P″), the 2x_{t'} = 3x_u+1 form, two-variable
+nondegeneracy, and the L29(i) visit-once injection. NO BREAK FOUND. Fresh
+re-run of the staged closure evidence leg from a scratch copy
+(`tmp/review/closure_evidence_rerun/`, `python3 main.py`): exit 0, RESULT
+GREEN, 8.9s, printed output reproducing every number the page cites — 20,012
+orbits / 1,351,813 preperiod times / 340,840 in-run pairs / 799,368
+consecutive pd pairs (510,382 + 288,986) / slack-0 S witness (27,44→45) /
+398,098 P″ equality cases / Lemma C 0/0/0 at V=0..4 / Lemma H 902,053
+odd-free + 1,871,518 odd-carrying pairs, 0 violations. RESOLUTION spot-check:
+promote wave driver digest = `dab4974b…` = the attack driver as recorded;
+MANIFEST concordant. D1–D4 statement repairs verified present on the staged
+bytes (Lemma C quantifier; Corollary N label; IVT minimal-descent
+qualification; wave frontmatter stamps).
+
+**Verdict: SURVIVED** — not refuted by this pass. The rungs claimed are the
+rungs the artifacts support: candidate proof awaiting non-author audit,
+tier 0, everywhere; Theorem C0's inputs L611/L29 read t1 live this iteration
+(the composition itself stays t0, author-recorded). The conditional items
+(Theorem C, excursion flight) carry their condition on their face. The wave
+lead's own package (anchor theorem, fixed-k lemma, fixed-run lemma, L582
+obstruction families, Leg-2 dead-as-posed with two named obstructions,
+venue-kill quarantine) HELD at ATTACK/CONVERGE/RESOLVE rungs with RESOLVE's
+21 full-depth walks; this seat's spot checks concord. Known honest limits
+carried on the record: evidence battery is convergent orbits only (the
+divergence-consuming steps are argument, not evidence — the pages say so);
+ATTACK attribution pin + NOT VERIFIED (standing gap); no web sweep of the
+S/P″/C/H lemma family (narrow, corpus-internal; flagged on the page's
+sharpen list).
+
+**Fingerprint addendum (the entry's one addendum; computed at 5.18 MANAGE
+after the REVIEW-boundary recovery — the 5.5 precedent: the REVIEW session
+ended at its step boundary while the gate battery ran in background; the
+battery was re-run WHOLE at MANAGE, exit 0, `gate battery: all green`
+(`tmp/review/battery_5_18b.log`: ledger, wiki×3, ledger --check, reflint,
+display-gate 0 offending, all 36 touched evidence legs green incl. both
+newly filed legs); post-battery sweep per the structural rule — battery →
+git status → sweep → fingerprint: three timing-only snapshot drifts
+restored to HEAD bytes via `git show HEAD:` (L583 results.json, two
+tschakaloff probe JSONs — all `elapsed_seconds`-only), two runtime deposit
+dirs removed (the hecke leg's probe_output/ AGAIN, and the wave leg's
+7.6MB wave_minima_probe_output/ — regenerate-on-demand per fleet norm;
+the wiki-registered link row for it reverted), battery pycache swept;
+`wiki update` then reported nothing to update and `wiki lint --path math`
+0 issues. The claim-bearing surface did not move between REVIEW's last
+write and this token — the only post-REVIEW edits are the sweep-restores
+above and the stale link-row removal, verified by git status read before
+hashing.)** Token `59ad5bdf4effa64863ba2742c1ab466386c2814b`, from the
+worktree root, exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -11,14 +11,14 @@ desc: >
   open gap.
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-07-31T02:34:17Z
+updated: 2026-07-31T12:32:45Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/_index|evidence/]]: main.py re-verifies the fuel-functional coordinate laws exactly (fuel table, kappa table, composed fixed-point exhibit, cone cap; exit 0); util/ carries the quota-extinction census probe and results, the abstraction-rail obstruction record, the bulk-operator cycle kill with its non-saturated negative-rail exhibit, the saturation ledger, and the exhaustive period <= 8 pattern census.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/_index|evidence/]]: main.py re-verifies the fuel-functional coordinate laws exactly (fuel table, kappa table, composed fixed-point exhibit, cone cap; exit 0); util/ carries the quota-extinction census probe (its results.json record regenerates into output/, not committed), the abstraction-rail obstruction record, the bulk-operator cycle kill with its non-saturated negative-rail exhibit, the saturation ledger, and the exhaustive period <= 8 pattern census.
 
 ***
 
@@ -46,7 +46,9 @@ orbit-like, adversarial 12-step-lookahead, rail-capital preloads) ×
 slacks {6, 20, 40} = 15,219 exact censuses — every plus-lane tree
 extinct (max depth 307, zero censored, cap never hit); the twin b = 1
 ray alive past depth 400 as the control. Evidence:
-`evidence/util/probe.py`, `evidence/util/results.json`;
+`evidence/util/probe.py`, which writes its census record to
+`evidence/output/results.json` (regenerate-on-demand run output, zero
+evidentiary weight, not committed);
 `evidence/main.py` re-verifies the coordinate laws below.
 
 The dodger floor is demolished: the 0.3886 even-density plateau is
