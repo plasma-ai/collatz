@@ -234,18 +234,17 @@ its arming triggers.
 
 ## Position
 
-Fleet spend stands near 19,500 of the 42,746 armed (about 46% of armed, 19.5% of
-the ceiling); nineteen vehicles live of fifty-five commissioned. The
-verification economy is calibrated on both edges: twenty-plus independent
-dockets with zero false survivals, and the refutation spot-audit measured the
-false-kill rate at 0/5. Four objects stand at the audit ceiling (two survived
-cycles) and are kernel targets — L683/GT-FLOOR, L582, L581's principal
-implication, and the L393(a)+(b) equivalence; the kernel lane is at sea with its
-first lift child on L683. The keyhole — the sign/integrality bit of Delta = 2^A
-− 3^K at the wild places — now has named coordinates in every frame: g0's
-integer lift S(w)/Delta at the corner cells, g2p's multiplicative-order
-inequality at the conductors |3^Delta − 2^S|, g1's zero-effective-dimension
-residual (the entropy demand law localizes the enemy to explicit computable
-structured branches), and the port lane's zone-II coset-minimum coordinate. The
-port crew and its scout work the keyhole directly; screened merge-ups #1 and #2
-have landed the tree on main.
+Fleet spend stands near 32,000 of the 61,446 armed (about 52% of armed, 32% of
+the ceiling), paused-and-resuming after a billing outage (2026-07-31 ~20:00Z:
+API credits exhausted; every in-flight step died instantly at $0; root burned
+empty iterations 21–28 with zero mathematical loss; sponsor ordered a full clean
+pause; billing restored and verified by a live spent step before resume).
+Standing results: L582 at tier 2 (the first full kernel triple), L683
+fidelity-confirmed pending booking (the second), the ratio-corridor TIF kill at
+the audit ceiling (two blind independent cycles) with the sponsor-approved
++9,000 concentration on the L527 realization layer executing (g1 earmark + the
+digit-forcing door program), the mod-2 door funded and its gap leaves at sea,
+the upstream-hunter sufficiency program at sea, and the keyhole definition
+program carrying a machine-checked rigidity core (L690–L692) plus the
+orbit-selection functional (Read ⟺ S = 0). The verification economy is
+calibrated on both edges (zero false survivals; measured false-kill 0/5).
