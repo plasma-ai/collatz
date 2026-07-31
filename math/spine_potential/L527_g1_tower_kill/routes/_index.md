@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T01:41:15Z
+updated: 2026-07-31T04:32:18Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -32,6 +32,15 @@ and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion campaign over the tower kill's
+explicit enemy inventory, in tape coordinates. Seven links: the L601
+address; the pd-free-strata free discharge; the structured-collapse
+classification; three gaps (the Tschakaloff base audit with its
+widened-lemma fold, the AMV retrieval, the ratio-corridor lacunarity
+candidate); and the hard core stated loudly, the realization-side
+principle its terminal open pose. A map asserts navigation, never
+standing. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure/]]: The fused-pivot route: a descent tail makes the no-hijack event a
 theorem of the word (the ceiling kill), so the whole k >= 2
@@ -82,6 +91,15 @@ census route's currency — and the sparse-edit transport ring
 (edit-position ratio kappa > mu(1+L3)+1 ~ 127), the first covered
 family beyond eventual agreement. Gated on the tschakaloff base
 audit. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge/]]: Route: the word trichotomy (eventually-all-ones / score-unbounded /
+score-bounded) and the free discharge of TIF* off the first two
+strata -- the score-unbounded corollary of the pd ladder's realizer
+bound plus the -1-ray argument -- so TIF* is equivalent to its
+restriction to score-bounded words, where the pd machinery is
+total. Names the kernel-vs-prose H1 convention seam. Posed
+sub-problem: mint the corollary and trichotomy; add L601's
+vacuity-convention note. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
