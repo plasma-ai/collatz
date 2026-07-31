@@ -20,7 +20,25 @@ The sanctioned live dependency check additionally read
 `main.collatz.g0` with `git show`; neither was used as a replacement for a
 frozen lot artifact.
 
-Lots 2–6 remain pending and have not been adjudicated.
+For lot 2 the rooted frozen paths read were:
+
+- the complete tree
+  `math/g0_cycles/L587_single_seam_shell_all_magnitudes/`, including the
+  claim card, proof, author evidence and outputs, and adopted keeper tree;
+- `.fractal/main.collatz.g0.verify_pool6/report.md`, lines 50–388 (the actual
+  pool6 lot-1 license and verdict), plus its lot-1 harness inventory;
+- `math/g0_cycles/L576_uniform_area2_exclusion/_index.md` and
+  `math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/report.md` as
+  related frozen context; and
+- `math/lemmas.md`.
+
+The plan inventory called L587’s adopted
+`evidence/verify/report.md` the pool6 report. Its bytes instead identify the
+older pool-2 vehicle and pin. The actual pool6 report above was therefore
+extracted from the same frozen commit; no plan, memory, or live sibling
+material was substituted.
+
+Lots 3–6 remain pending and have not been adjudicated.
 
 ## Independence
 
@@ -29,10 +47,12 @@ Lots 2–6 remain pending and have not been adjudicated.
 - **Inbox:** the first check printed `0 unread (0 total)` and `[]`; the
   verdict-filing check `fractal radio messages --all --json --body` printed
   `[]`. There were no arrival UUIDs. The inbox remained sealed.
-- **Committed-clean/no-merge condition:** at the verdict check,
-  `git status --short --branch` printed the branch header and only
-  `?? .fractal/main.collatz.g0.verify_pool8/`, the verifier’s own report,
-  harness, memory, plan, and scratch tree. No corpus path was modified.
+- **Committed-clean/no-merge condition:** the second PREPARE began from a
+  committed-clean worktree at node commit `0ff6bf43`. At the lot-2 verdict
+  check, `git status --short --branch` printed only changes under
+  `.fractal/main.collatz.g0.verify_pool8/`: this report, this node’s memory,
+  the lot-2 harness, and its plan. The explicit outside-node status filter
+  printed `none`; no corpus path was modified.
   `git rev-parse -q --verify MERGE_HEAD` printed no hash (recorded as `none`);
   `git log --merges --oneline main.collatz.g0..HEAD` printed nothing.
 - **Invariant merge base:** `git merge-base HEAD main.collatz.g0` printed
@@ -40,11 +60,12 @@ Lots 2–6 remain pending and have not been adjudicated.
   baseline.
 - **Pin:** `git cat-file -t
   5204a79cc259b282121763f233f2bc7486dde708` printed `commit`.
-- **Committed-byte route:** the extraction command was
-  `git archive 5204a79cc259b282121763f233f2bc7486dde708 math | tar -x -C
-  .fractal/main.collatz.g0.verify_pool8/tmp/frozen`. A fresh path-specific
-  archive listing printed the lot page, evidence index, and evidence driver.
-  No working-tree copy of a lot was read.
+- **Committed-byte route:** lot 2 was freshly extracted with
+  `git archive 5204a79cc259b282121763f233f2bc7486dde708
+  math/g0_cycles/L587_single_seam_shell_all_magnitudes ... | tar -x -C
+  .fractal/main.collatz.g0.verify_pool8/tmp/frozen/91.2_lot2_fresh`.
+  A final path-specific archive listing printed the claim page, proof, and
+  aggregate driver. No working-tree copy of a lot was read.
 - **Seed-pin discrepancy:** the deployed PREPARE profile names the older
   ancestor `f5846e4a723a0204af3de740b1ea7deb75f726ec`, whereas the mission and
   docket pin the 2.13 filing `5204a79c…`. Both resolve, the former is an
@@ -58,6 +79,8 @@ Lots 2–6 remain pending and have not been adjudicated.
 - **No integration:** no merge, checkout, pull, or upstream artifact read
   occurred. The sole live read was the sanctioned dependency command
   `git show main.collatz.g0:math/lemmas.md`.
+- **Process containment:** the final process census for the lot-2 harness and
+  extraction paths printed `none`; no launched computation remained alive.
 
 ## Lot 1(a) — Restatement
 
@@ -324,9 +347,278 @@ mentions; the proof’s validity does not ride on their asserted conclusions.
 Lot 1 is first in the pooled verification ordering and has no batch-internal
 premise.
 
-## Lot 2 — PENDING
+## Lot 2(a) — Restatement
 
-The L587 repaired-dossier regrade has not yet been adjudicated.
+Let \(p_j/q_j\) be a continued-fraction convergent of
+\(\alpha=\log_2 3\), let \(D_j=2^{p_j}-3^{q_j}\), and let \(s_j\) be the
+standard cyclic word of length \(q_j\) and total height \(p_j\). At one cyclic
+seam, including the wrap, transfer a signed integer amount \(\delta\),
+\(|\delta|=\mu\), between the adjacent letters while preserving total height.
+The resulting possibly letter-invalid word is evaluated in
+\(\mathbb Z[1/2]\), where divisibility by the odd \(D_j\) is well-defined and
+rotation-invariant.
+
+Writing \(Q_j=\log_3q_{j+1}\), L587 claims that whenever
+
+\[
+q_j-q_{j-1}\ge 3.2Q_j+12
+\]
+
+(\(j=5\) and every \(j\ge7\)), no rotation, seam, sign, or integer magnitude
+
+\[
+1\le\mu\le
+\frac{q_j-q_{j-1}-2Q_j-7}{2\log_3 2}
+\]
+
+gives \(D_j\mid\rho\). At the three failing levels, only \(\mu=2\) is
+additionally treated: \(j=4,6\) have no formal hit, while \(j=3\) has one
+canonical formal hit, which is letter-invalid. The integer-cycle consequence
+is vacuous for every \(\mu\ge2\), because one changed letter is nonpositive;
+\(\mu=1\) is L372’s area-1 shell.
+
+This lot also claims that the three surfaces named by pool6 were repaired:
+the keeper index is current, the magnitude-two rerun preserves its committed
+index, and the cover docstring honestly describes its Decimal seeds.
+
+**Verdict: refuted-as-stated.** The output-index and cover-docstring repairs
+landed, the repair diff did not alter the exclusion mathematics, and the
+central divisibility exclusion survived both the author rerun and a disjoint
+466,572-configuration attack. The repaired dossier nevertheless retains two
+exact statement/evidence contradictions:
+
+1. The card says the verifier’s 922-row wrap scan is “corroboration, not the
+   warrant” (`_index.md:229-233`), while the keeper index still calls that
+   same scan “the wrap seams’ current warrant”
+   (`evidence/verify/_index.md:30-31`). The linked keeper script still prints
+   PASS for counterexamples to the already-repaired old \(V\), wrap-\(\nu\),
+   and decimal sentences and reads no current page bytes. Thus the keeper
+   body’s open/discharged sentence was changed, but the indexed keeper tree
+   was not brought wholly current as claimed.
+2. The card still says the cover’s overlap requirement “was verified exactly
+   through \(j=22\)” (`_index.md:114-116`). The named cover driver constructs
+   only 14 continued-fraction terms, checks imported rows only in
+   `range(3,11)`, and runs certificate levels only at \(j=5,7,8\)
+   (`evidence/cover/main.py:65,187-190,209-241`). No L587 engine contains a
+   \(j=22\) leg. The adopted historical report records the same mismatch at
+   `evidence/verify/report.md:170-174`.
+
+These are refutations of the complete claim/evidence dossier as stated, not
+counterexamples to its central divisibility exclusion.
+
+**Repair shapes (not executed):**
+
+1. change the keeper link description from “current warrant” to an explicitly
+   historical, pin-scoped corroboration description; scope the old
+   `uniform_and_surface.py` labels to their historical pin and add a
+   page-coupled current-repair regression leg;
+2. delete or qualify the \(j=22\) reproducibility sentence, or preserve an
+   exact \(j\le22\) engine whose executed output supports it; and
+3. retain the successful index-preserving generator and honest Decimal-seed
+   docstring unchanged.
+
+## Lot 2(b) — Audit-checklist verdicts
+
+### Canonical modes
+
+1. **“Almost all” upgraded to “all”: not applicable.** The theorem is a
+   deterministic conditional cover, not a density statement.
+2. **Induction presupposing termination: not applicable.** There is no orbit
+   induction or termination premise.
+3. **Probabilistic/averaging heuristic as proof: not applicable.** The proof
+   uses identities and explicit inequalities. The finite evidence is
+   exhaustive on each inventory it actually names.
+4. **Circular use of a Collatz-equivalent statement: survived.** The only
+   load-bearing imports are L372’s shell/size package and L328’s effective
+   denominator control. Neither is the L587 conclusion.
+5. **Exceptional sets dropped: survived.** The \(j=3\) formal hit is explicit;
+   \(j=4,6\) and \(\mu=2\) are separately scoped; no \(\mu\ge3\) claim is made
+   at the three failing levels.
+6. **2-adic conjugacy misuse: not applicable.** The extension is direct
+   arithmetic in \(\mathbb Z[1/2]\) modulo an odd conductor. The exact wrap
+   and rotation keeper tests reproduced with zero failures.
+7. **Finite verification overreach: refuted-as-stated on the reproducibility
+   surface.** The analytic all-level proof does not rest on the finite census,
+   but the separate assertion of exact verification through \(j=22\) has no
+   such engine. The actual cover import loop stops at \(j=10\).
+8. **Relaxed/averaged dynamics replacing actual dynamics: not applicable.**
+   Formal-word divisibility is exact, and the card states explicitly that the
+   \(\mu\ge2\) integer-cycle consequence is vacuous.
+
+### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No
+   axiom-system extension is classified.
+2. **Uniformity over an infinite family from finite instances: survived on
+   the mathematical surface.** The uniform conclusion is carried by the
+   displayed \(T/H\) inequalities and L372’s all-tail Cond+ result, not by
+   extrapolating the \(j=5,7,8\) census.
+3. **Consequence sentences are claim surfaces: refuted-as-stated.** “Now
+   corroboration, not the warrant” and “current warrant” are opposite
+   present-tense descriptions of the same 922-row scan.
+4. **Sequence quantifiers carry inventory bounds: survived.** Levels, seams,
+   signs, rotations, magnitudes, and the three exceptional levels are all
+   explicit.
+5. **Reproducibility notes are claims: refuted-as-stated.** The fresh aggregate
+   printed `ALL PROBES GREEN`, preserved all 14 output files byte-for-byte,
+   and the repaired cover docstring matches its Decimal use. The separate
+   \(j=22\) sentence remains unsupported, and the keeper’s current-warrant
+   description is not page-coupled.
+6. **Verdict words spelled in full: survived.** This section uses
+   `refuted-as-stated`; no ambiguous abbreviation carries a verdict.
+7. **Certified-bracket functions fail loudly: not applicable.** The author
+   cover uses fixed-precision Decimal seeds rather than a cap-limited certified
+   bracket API, and its repaired docstring now says so.
+8. **A harness leg with no failing input: survived.** The preserved lot-2
+   runner demonstrates six nonzero controls: resolving each residual page
+   contradiction, regressing each successful repair, injecting a forbidden
+   proof-file change into the repair diff, and replacing \(D_4=7153\) by \(1\).
+
+The neighbouring evidence-clause discipline bites twice: neither the stale
+“current warrant” link description nor the \(j=22\) sentence has a current
+page-reading leg that turns red. Ensemble deduplication is not applicable.
+
+## Lot 2(c) — Weakest steps re-derived
+
+### 1. Seam transport and two-monomial collapse
+
+At an interior seam, only prefix height \(E_s\) changes, so exactly
+
+\[
+\rho(w')-\rho(w)
+=3^{q-1-s}2^{E_s}(2^\delta-1)
+=\varepsilon(2^\mu-1)2^V3^{q-1-s},
+\quad
+V=E_s-\mu\mathbf1_{\delta<0}.
+\]
+
+At the wrap, direct summation instead gives
+
+\[
+2^\delta\rho(w')
+=\rho(w)+(2^\delta-1)3^{q-1}.
+\]
+
+Since \(2^p\equiv3^q\pmod D\), the dossier’s Laurent wrap expression is
+congruent to \(2^\delta\rho(w')\), a unit multiple. Multiplying by
+\(D'=D_{j-1}\), then using L372’s identity
+
+\[
+\rho_jD'-\rho_{j-1}D=(-1)^j2^{p+p'-2},
+\]
+
+reduces divisibility to the stated two-monomial \(C\). The ordinary and
+control keeper runs reproduced 7,656 interior identities, 2,148 wrap
+identities, 2,148 wrap congruences, and 45,852 rotation identities.
+
+### 2. The repaired odd-wrap estimate
+
+For odd \(\mu\), \(c=v_3(2^\mu-1)=0\), so at the wrap normalization \(T\)
+has \(\nu=-1\). Put \(a=\log_3 2\), \(g=q-q'\). After common-content removal,
+the magnitudes are
+
+\[
+X_0=3\cdot2^{p+p'-2-V},
+\qquad
+X_1=(2^\mu-1)|D'|.
+\]
+
+With \(\theta'=p'-q'\log_2 3\), \(|\theta'|<1/12\), and L372’s upper size
+bound,
+
+\[
+\log_3X_0<q'+1+\mu a,\qquad
+\log_3X_1<q'+\mu a.
+\]
+
+The exact magnitude bound is
+
+\[
+g\ge2Q+2\mu a+7,
+\]
+
+which implies \(q'+1+\mu a<q-Q-2\). Thus both terms are below
+\(3^{q-Q-2}=B_0/9<M/2\). \(X_1\) is odd while \(X_0\) has positive
+2-exponent, so W2 makes the normalized sum nonzero. An independent
+integer-power check covered all 464 odd-wrap rows with zero bound failures.
+
+### 3. Exact magnitude inventory and direct finite attack
+
+For integer \(\mu\), exponentiating the claimed bound gives the exact
+equivalence
+
+\[
+\mu\le\mu_{\max}(j)
+\iff
+2^{2\mu}q_{j+1}^2\le3^{q_j-q_{j-1}-7}.
+\]
+
+It yields exact maxima \(11,185,265\) at \(j=5,7,8\), hence
+
+\[
+2(41)(11)+2(306)(185)+2(665)(265)=466572
+\]
+
+claimed configurations and \(2(11+185+265)=922\) wrap rows. The verifier
+generated upper mechanical words, edited cyclic seams directly, and evaluated
+the Laurent numerator modulo \(D_j\), without the author’s standard-word
+recursion, \(D_{j-1}\) collapse, or certificate selection. It found zero
+hits and zero direct-rebuild mismatches. At \(j=3,4,6,\mu=2\), the
+\((\text{hits},\text{valid hits})\) counts were respectively
+\((1,0),(0,0),(0,0)\).
+
+## Lot 2(d) — Strongest refutation attack
+
+The strongest whole-dossier attack cross-read every present-tense repair
+sentence against the file it indexes, parsed the named cover’s actual level
+inventory, snapshotted the author output tree around a fresh rerun, and
+diffed the pool6 pin against the repair commit. It succeeded on the two exact
+surfaces in part (a): the keeper still says “current warrant” where the card
+says “not the warrant,” and the \(j=22\) verification sentence has no named
+engine.
+
+The attack failed against the other two licensed repairs and against the
+central exclusion:
+
+- the aggregate rerun exited 0, printed `ALL PROBES GREEN`, retained all 14
+  committed output files, and reproduced their SHA-256 hashes exactly;
+- the cover docstring explicitly identifies its uncertified Decimal seeds;
+- the complete repair diff changes only the card roadmap, keeper index,
+  generator cleanup, and docstring—never `_proof.md` or an exclusion
+  algorithm; and
+- the disjoint integer census reproduced all finite statement counts and the
+  odd-wrap inequalities.
+
+The preserved runner is
+`harness/lot2_l587_regrade/run.sh`. Rerun:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot2_l587_regrade/run.sh
+```
+
+Its final run printed all six `CONTROL_FLIP ... observed` rows,
+`VERDICT_SURFACE refuted-as-stated`, and
+`LOT2_RESULT PASS (verdict witnesses reproduced: refuted-as-stated)`.
+
+## Lot 2(e) — Dependency check
+
+The frozen and sanctioned-live commands
+
+```sh
+rg '^\| L(328|372|587) \|' <frozen-extraction>/math/lemmas.md
+git show main.collatz.g0:math/lemmas.md |
+  rg '^\| L(328|372|587) \|'
+```
+
+agree: L328 and L372 are `proved`, ledger tier 1, with blank stale fields;
+L587 remains open. L372 supplies the one-step Wronskian,
+consecutive-conductor coprimality, size and balanced-height bounds, rotation
+transport, the exceptional-level scope, and Cond+. L328 supplies the
+effective denominator control consumed by L372’s all-tail Cond+ result. The
+two-step identity is derivable from L372 and is optional; no L576 conclusion
+is load-bearing. There is no batch-internal premise or citation cycle.
+Contract part (e) passes under both ledger readings, but cannot cure the
+**refuted-as-stated** dossier surfaces.
 
 ## Lot 3 — PENDING
 

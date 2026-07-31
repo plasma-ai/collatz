@@ -4,7 +4,7 @@ desc: Per-iteration isolation-fence check results (command output, verbatim) for
 tags: [independence]
 sources: []
 created: 2026-07-31T06:54:03Z
-updated: 2026-07-31T06:54:03Z
+updated: 2026-07-31T07:36:00Z
 ---
 
 # isolation_checks
@@ -47,5 +47,21 @@ stale fill carried from an earlier pool's seed. Parent notified by radio
 | Committed-bytes read | `git archive 5204a79c... math/lemmas.md \| tar -tf -` | extraction OK |
 | Subscriptions EMPTY | `fractal radio subs` | header only — zero rows, nothing auto-wired to unsubscribe |
 | Inbox | `fractal radio messages` | 0 unread, 0 total — no arrivals to log |
+
+All checks pass. No isolation breach. The blind holds.
+
+## Iteration 2 (2026-07-31T07:36Z, PREPARE)
+
+| Check | Command | Result |
+| --- | --- | --- |
+| Seed integrity | `grep -rn '{{' <node>/steps/` | no hits (exit 1) — no unfilled slots |
+| Committed-clean | `git status --porcelain` | empty (iteration 1's scaffold now committed at 0ff6bf43); MERGE_HEAD absent (`git rev-parse -q --verify MERGE_HEAD` exit 1); no conflict markers |
+| No merge commits | `git log --merges main.collatz.g0..HEAD` | prints nothing |
+| Base unmoved | `git merge-base HEAD main.collatz.g0` | `5204a79cc259b282121763f233f2bc7486dde708` — literal match with the iteration-1 recorded hash |
+| Seed pin resolves | `git cat-file -e f5846e4a...` | exit 0, type commit (known stale fill, see discrepancy note above) |
+| Artifact pin resolves | `git cat-file -e 5204a79c...` | exit 0, type commit |
+| Committed-bytes read | `git archive 5204a79c... math/lemmas.md \| tar -tf -` | extraction OK (exit 0) |
+| Subscriptions EMPTY | `fractal radio subs` | header only — zero rows |
+| Inbox | `fractal radio messages` | 0 unread, 0 total — no arrivals to log; seal holds |
 
 All checks pass. No isolation breach. The blind holds.
