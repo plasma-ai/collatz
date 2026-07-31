@@ -1,0 +1,3 @@
+[FINDING] current L582 record is incomplete: no adopted verdict-bearing report in evidence/verify (_index.md, audit_record.py, completion_table.jsonl, verify_l582.py), and no named second grader
+[PASS] composition-first/base-3-digit/direct-tail reproduction: 1013 exhaustive words through length 9; 34 length-12 samples; max E=177159, max simulated tail=177148 steps
+LOT5_INDEPENDENT_AUDIT_PASS

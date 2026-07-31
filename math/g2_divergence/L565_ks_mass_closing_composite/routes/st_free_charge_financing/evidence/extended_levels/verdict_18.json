@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "error": null,
+  "levels_complete": [
+    18
+  ],
+  "definition_note": "proxy thresholds and registered chained-run convention; exact Theta unpinned",
+  "summary": [
+    {
+      "j": 18,
+      "m": 1,
+      "dip_floor": 2,
+      "windows": 17718,
+      "slope_A": {
+        "qualifying_count": 1496,
+        "gap_weighted_sum": 29843,
+        "Q_num": 21755547,
+        "Q_den": 32768,
+        "Q_decimal": 663.9266052246094,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 29,
+        "max_chain_witness": {
+          "exit": 451117,
+          "return": 282305,
+          "gap": 45,
+          "E": 72,
+          "chain_runs": 29,
+          "nondipping": true,
+          "min_interior": 11291
+        },
+        "raw_0p66j_violations": 596,
+        "plus1_violations": 506,
+        "first_plus1_witness": {
+          "exit": 263309,
+          "return": 325133,
+          "gap": 33,
+          "E": 52,
+          "chain_runs": 21,
+          "nondipping": true,
+          "min_interior": 6943
+        }
+      },
+      "ceiling_B": {
+        "qualifying_count": 1278,
+        "gap_weighted_sum": 27227,
+        "Q_num": 19848483,
+        "Q_den": 32768,
+        "Q_decimal": 605.7276306152344,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 29,
+        "max_chain_witness": {
+          "exit": 451117,
+          "return": 282305,
+          "gap": 45,
+          "E": 72,
+          "chain_runs": 29,
+          "nondipping": true,
+          "min_interior": 11291
+        },
+        "raw_0p66j_violations": 596,
+        "plus1_violations": 506,
+        "first_plus1_witness": {
+          "exit": 263309,
+          "return": 325133,
+          "gap": 33,
+          "E": 52,
+          "chain_runs": 21,
+          "nondipping": true,
+          "min_interior": 6943
+        }
+      }
+    }
+  ],
+  "verdict": "DISPLAY-FAILS-AT-j",
+  "first_failure": {
+    "j": 18,
+    "proxy": "slope_A",
+    "kind": "chain-runs",
+    "witness": {
+      "exit": 263309,
+      "return": 325133,
+      "gap": 33,
+      "E": 52,
+      "chain_runs": 21,
+      "nondipping": true,
+      "min_interior": 6943
+    }
+  }
+}

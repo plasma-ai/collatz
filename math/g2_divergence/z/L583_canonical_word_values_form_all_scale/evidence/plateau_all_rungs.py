@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.4 independent verification of ATTACK's plateau/ceiling chain.
+"""Independent verification of the plateau/ceiling chain.
 
 Written fresh for this step; imports nothing from the attack scripts.  Every
 quantity is recomputed by a different algorithm than the attack used:

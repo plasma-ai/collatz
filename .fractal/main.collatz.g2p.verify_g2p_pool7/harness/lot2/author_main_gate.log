@@ -1,0 +1,7 @@
+command: /Library/Developer/CommandLineTools/usr/bin/python3 -u .fractal/main.collatz.g2p.verify_g2p_pool7/tmp/artifact/math/spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence/main.py
+sha256: 0e2a945a861f643c16255f0d06691cc9cc4de524bdca4b9edf3544ebaa90527e
+python: Python 3.9.6
+started_utc: 2026-07-31T13:51:01Z
+general orbit-cardinality criterion: 76 primitive supercritical patterns through L=8; criterion killed 24, residual 51 (exact decisions 172, fused 272), degenerate M_pi=1 1; coset proper (1649 units outside); teeth fired (widened window, wrong exponent pair, bridge cross-check)
+runtime_seconds: 24
+exit_code: 0
