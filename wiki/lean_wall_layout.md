@@ -62,6 +62,15 @@ exists, then promotes to `Wall/Common.lean`:
 The two oddPart helpers live in `Collatz.Core` — import Core, never redeclare
 them.
 
+## Gate rule for module authors
+
+`lake env lean <module>` is not equivalent to `lake build`: the lakefile sets
+`autoImplicit = false` under `[leanOptions]` ("No silently-introduced implicit
+binders anywhere in the corpus") and `lake env lean` does not apply it — a
+module relying on an auto-bound implicit passes the bare invocation and fails
+the build. Gate every module on `lake build`; bare `lake env lean` is a quick
+elaboration probe only.
+
 ## Corpus-gate build costs
 
 The Wall area dominates corpus build time through three kernel-decide leaves:
