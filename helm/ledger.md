@@ -154,6 +154,16 @@ the audit ceiling — further confirmation routes to KERNEL verification (Lean),
 never a third audit; the verify pool re-aims at repair regrades, new mints, and
 kernelization support; two-cycle survivors become kernel targets.
 
+**The one-time push exception, the sponsor's words verbatim:**
+
+> Just do it now as the exception to the rule
+
+Scope: a single sponsor-ordered push of local `main` to `origin/main`
+(2026-07-31, in session, on the sponsor's direct request "Can you push any local
+commits to main?"). The standing prohibition is unchanged before and after:
+pushes stay forbidden; the pre-push refusal hook was removed for the one push
+and reinstated immediately after; no node ever pushes.
+
 **The no-hedging ruling, the sponsor's words verbatim:**
 
 > The goal should be to solve the conjecture inside $100K -- whatever maximizes
