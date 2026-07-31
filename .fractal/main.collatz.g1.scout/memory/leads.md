@@ -1848,3 +1848,83 @@ s4). Wall ~12 min, under the 30-min bound (the lingering CLI process
 was killed post-completion at bound+grace). 20.12 probe queue:
 p_w/(F) and A–K retrieval ride the survey debt rows; push-out stats
 stay gated on the wall repair.
+
+## Reconciliation (93.2 PREPARE — the parent 3.14/3.15 wave + root 1.17/1.18 intake)
+
+Parent merge fast-forwarded to the parent tip 942c71ba (pre-merge
+fbdc9fe7; 506 files). The parent's 3.14 attack, its 3.15 census, the
+docket-#8 repair wave, the root's (H)-dichotomy filings, pivot_weld's
+72.3 rooted frontier, and the root's tape-form claim family L684–L689
+all arrived. Additive marks (originals stand as graded):
+
+- **01_lift_bit_evolution_law re-pose (93.1 mark) /
+  clearance_carry_digit_correlation territory**: 93.2 mark —
+  CONSUMED-CLOSED by the parent's own 3.14 ATTACK: the pose of record
+  ran full-altitude and returned a VERIFIED NIL — the lane of record
+  is an obstruction record (`leads/clearance_carry_digit_correlation`,
+  the parent's pen): exact lift-aware transport (T)/(A) proved, its
+  zero-tape specialization IS THEOREM U, the 14/41 depth-strip theorem
+  true and subsumed; parent ruling "NO leaf spawns on this lane."
+- **wbcz_g1_rail (20.11, worth-a-node)**: 93.2 mark — the 3.14 nil
+  bears directly on the rail pose's lane; any future WBCZ-shaped pose
+  is priced under the parent's new fence-shape law (a local-currency
+  pose must exhibit an INFINITE free-zone window before pricing) and
+  must consume ν(w)-integrality per the 3.14 exhaustion finding.
+  NAMING TANGLE flagged: my `routes/clearance_carry_digit_correlation`
+  now coexists with the parent's same-slug lead — the parent's
+  frontier claims the resolution at its intake; not folded here.
+- **vw_measure_dividend (20.11, worth-a-node)**: 93.2 mark — merged
+  into the parent tree at 3.15 PREPARE; sits on the theta flank, which
+  the parent's 3.14 exhaustion finding names the ONLY live on-tree
+  family (consumes ν(w)-integrality). Scope note kept honest: the
+  anchor free zone kills irrationality measures at the ANCHOR FACE
+  (d_r/O_r); the VW measures are per-fiber 2-adic at fixed q — a
+  distinct face, not covered by that kill. Intake grading pending.
+- **deficit_ceiling_reformulation (20.7) THMQ caution**: 93.2 mark —
+  repair LANDED (exact all-K certificate, 25K² for K ≥ 8); the E1-leg
+  ground note now points at a repaired card.
+- **measure_psi_fourth_row (20.10) + demand_door_bar_sharpened
+  (20.9) cautions**: 93.2 mark — PSILOCK/C0CHAIN repairs LANDED
+  (LOCK axis "narrowed, not closed"; corrected display + (1,0)
+  boundary + L601 proved|0 disclosure); the door ledger now carries
+  FOUR suppliers, all failing bar clause (ii); the fourth Ψ-row
+  transcription the 20.10 row anticipated is done (parent's pen).
+- **theta_to_1_sag family rows (20.4–20.9) caution**: 93.2 mark —
+  post_tape_entry_theorem card touched by the repair wave; re-read
+  the repaired card before consuming the sag opt-in face.
+- **znumber_calibration_pushout (20.10/20.11)**: 93.2 mark — gate
+  unchanged: docket-#8 s4 (clearance_conditioned_wall) repair NOT on
+  this tree; the queued probe stays fenced.
+- **docket_verdict_theta + docket_verdict_liftbit +
+  flag_ramp_absence_narrowing (20.11)**: 93.2 mark — CONSUMED: ramp
+  lead labels narrowed per these verdicts (first-APPLIED instance;
+  VW1991 companion contact; MY 2004 low-density slice named,
+  quarry-disjoint); descriptive_axis_wall mint novelty-unblocked
+  (verify gate still owed at the parent).
+- **lopez_stoll_2021_gap (20.11)**: 93.2 mark — CONSUMED: the
+  LS-2021 arXiv:2101.12747 commissioned-audit pose is live at the
+  parent with "NO consumption before audit" standing.
+- **afs_div2_discriminant (20.11) + the afs route**: 93.2 mark —
+  CONSUMED: afs_tape_dichotomy ADOPTED by the parent with the
+  suffix-local branch refuted-as-probed and the wall branch live.
+- **siegel_numen_weld (20.11)**: refine stands (re-pose inside
+  Siegel's F_{2,3} frame); unaffected by the merge.
+- **04_strip_residual_class + 05_ak_coefficient_retrieval
+  (not-surveyed debt)**: 93.2 mark — parent endorsed both as wave-1
+  slots this iteration ("scout's own recommendation", frontier 3.15
+  census); 05 is additionally the theta flank's named gap (a) — the
+  Hermite–Padé escape strip retrieval, one deferral already recorded.
+- **vw1991_ksv_retrieval (20.11, queued)**: 93.2 mark — queue
+  matured; rides 20.12.
+- **rooted-rate program rows (20.9) + separator_program (20.10)**:
+  93.2 mark — fresh merged results bear on both:
+  rooted_growth_certificate (V ≤ 25 frontier + freeze theorem,
+  pivot_weld 72.3) supersedes the constructed V=5/7 witnesses as
+  supply frontier of record; separator_program ADOPTED as the
+  parent's spawn-board candidate; L687 (tape_form_g1_horn_minimal,
+  kernel `Collatz.L601.l527_iff_tifStarMinimal`, proved|0) gives the
+  kill a machine-checked tape-form shell — quarry ground for 20.12.
+- **FREEZE fence (filing law this iteration)**: docket #9 steward at
+  sea; no filing may touch the L600 card, lift_bit_law_of_record,
+  surplus_demand_law, tschakaloff_ramp_seed_irrationality, or
+  band_return_seed_floors until the steward's grading.
