@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:04:54Z
-updated: 2026-07-30T22:05:39Z
+updated: 2026-07-31T13:33:49Z
 ---
 
 # g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify
@@ -22,6 +22,8 @@ updated: 2026-07-30T22:05:39Z
 [[g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_record.py|audit_record.py]]: ...
 
 [[g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/completion_table.jsonl|completion_table.jsonl]]: ...
+
+[[g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/fidelity_report|fidelity_report]]: ...
 
 [[g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/verify_l582.py|verify_l582.py]]: ...
 

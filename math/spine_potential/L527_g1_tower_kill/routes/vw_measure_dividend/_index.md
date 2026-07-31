@@ -85,14 +85,44 @@ L577(E) (tier 1). It is not a cell-wide law and overlaps no horn.
 Extend the ramp lead's closure from the qualitative corollary to the
 printed measure form — a lead-level extension under the same import
 discipline (VW theorems imported, not re-proved; hypothesis fidelity
-for 1989 already checked at page-image level on the ramp lead;
-VW 1991 hypothesis-checked so far only through Philippon's zbMATH
-review — fetching its full text sharpens or replaces the 1989
-exponent at D = 2) — then hand the per-fiber ceiling to the
-deficit-weighted census owner to price consumption. The remaining
-audit obligation is the transport constant on the R1(a) form
-(coefficient height of the collapse identity's linear form in terms
-of a, b), an algebra check, not new mathematics.
+for 1989 already checked at page-image level on the ramp lead) —
+then hand the per-fiber ceiling to the deficit-weighted census owner
+to price consumption. The remaining audit obligation is the transport
+constant on the R1(a) form (coefficient height of the collapse
+identity's linear form in terms of a, b), an algebra check, not new
+mathematics.
+
+**The VW 1991 obligation compresses to one bit — the surcharge
+question.** Triangulating the 1989 Satz, Rochev's primary
+(arXiv:1006.5413, in hand, self-contained), and the Sorokin–Väänänen
+2007 review through the lane identity `θ = (M−1)/(1−Mγ)` with
+`M = 1/Γ(D,0)`: the whole remaining D-point debt is whether the
+finite-place exponent carries the structural `δ(p) = 1` surcharge.
+If YES, μ ≈ 5.714 at the corridor flagship (θ enclosure (4.7143,
+4.7144), the certified row above) and the 0.825K ceiling stands —
+the review-level reading closes confirmatory. If NO, μ = θ ≈ 4.7143
+and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
+bit is settleable without the unobtainable text: a day-sized
+refutation-charged derivation audit of Rochev 2010 at w = 2, or one
+interlibrary scan (J. Number Theory 39 (1991) 225–236 / Result.
+Math. 50 (2007) 141–153). Import-target repoint, same school,
+superseding: SV 2007 states general K AND general place with the
+measure included, so the fetch obligation points there rather than
+at VW 1991 (a Springer wall replaces an Elsevier wall); the bridge
+is one fetch plus a hypothesis-fidelity check, zero new mathematics.
+
+The fiber-currency path this route carries, end to end: the tape
+form fixes ν(w)-integrality as the single non-positional input
+([[g1_tower/L601_tape_infinitude_form/_index|L601]], proved, tier 0);
+this route converts printed theta measures into per-fiber deficit
+ceilings; the surcharge bit fixes the exponent; the census owner
+prices consumption; the honest residual is the general-word transfer
+— no print covers exponent words constrained only by growth/density
+of the DIV\*∧H1 type with linear coefficient heights (six nearest
+misses, each failing exactly one hypothesis: sub-lacunarity with
+heights, integer-q with place and band, S-unit streams, ladder-only
+windows, geometric exponents, unit weights at the archimedean
+place) — priced as genuinely new mathematics, never assumed.
 
 ## Conditionality and fences
 
@@ -102,3 +132,15 @@ instantiation and the ceiling conversion are the corpus's); fiber
 currency only — nothing here states a law on the whole residual
 cell; sign-site as on the ramp lead (the q-inhomogeneity constant 1
 and the Mersenne prefactor), ghost-opaque (integrality-consuming).
+
+## Owner's grade (G1 front)
+
+**ADOPTED — fiber currency for the deficit-weighted census's
+high-deficit sector.** The dividend is exactly what the adopted
+deficit route can consume: per-fiber effective measures with the
+ceiling conversion already priced, and no new mathematics between the
+print and the ceiling. Relation to the reach boundary, pinned: the
+measures μ ≈ 49 and μ ≈ 5.71 price NAMED fibers, while
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]]
+prices the whole mechanism's perimeter — the two compose, and neither
+substitutes for the other.

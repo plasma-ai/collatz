@@ -258,3 +258,28 @@ Previous picture (through iteration 2's REVIEW):
   BEFORE launching (period 33 ran 64 min of CPU and was killed;
   period 30 cost 29× the whole 15–26 range) — the g-value pricing
   probe is minutes and predicts the split.
+
+## 4.14
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $88 by budget delta
+  vs the $40 + $150 + $120 = $310 envelope — the largest underrun yet
+  (~3.5x), and NOT thin product**: ATTACK $7.04 recorded (codex, 24 min,
+  all four pose parts landed); CONVERGE and RESOLVE together ≈ $80 while
+  producing the campaign's deepest verification layer to date (CONVERGE:
+  five own scripts, N1–N9 including two proved lemmas and the N6 lead;
+  RESOLVE: a 2,372,088-check independent DICT implementation, Theorem P
+  + a 254,112-check periodic sweep, the A1 adjudication). The pattern
+  from 4.12 confirmed at scale: exact-arithmetic congruence work is
+  compute-heavy/token-light — the seats' cost concentrates in argument
+  text, not sweeps. NEXT composition-shaped pose: price the detached
+  window at ≈ $150 total (ATTACK $40 + $55 + $55), keep the $150/$120
+  ceilings only for poses that invite heavy prose verification
+  (multi-claim boards, literature-adjacent statements).
+- **REVIEW at triple-agent filing width** on the widest pen docket
+  (7 staged drafts + pool6 execution + scout-intake repairs + own-pen
+  ESS/L686/map judgments): the standing subagent pattern held; own-pen
+  audit (independent implementation, ~230 checks incl. the full
+  Theorem P (CA)^∞ certificate) cost ≈ $7 of compute-light script time.
+- **Spawn-wave iteration shape**: SYNC+PLAN ≈ $8 (plans written from
+  a fully-oriented PREPARE brief; no re-derivation) — the brief-quality
+  dividend is real and repeatable.

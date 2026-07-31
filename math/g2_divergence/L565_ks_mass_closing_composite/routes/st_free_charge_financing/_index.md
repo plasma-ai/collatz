@@ -2,23 +2,30 @@
 name: g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing
 desc: |
   Open route: finance the ST-free charge route honestly. The
-  per-window "chain factor ~0.66j" has no carrying clause in any
-  filed row, and the charged class hides a sliver between three
-  distinct threshold constants; the repair is a gap-weighted
-  census cap (or the D3-weld expansion) plus a three-way class
-  split at g*(j), with the sliver leg financeable today from
-  L343(a) and definitions. First probe: the j <= 14 exhaustive
-  gap-weighted census against the 0.66j display and 2^j/j^3.
+  "chain factor ~0.66j" has no carrying clause in any filed row;
+  the charged class hides a sliver between three threshold
+  constants; the repair is a gap-weighted census cap plus a
+  three-way split at g*(j). First probe (j <= 14 census) ran
+  integer-exact: the 0.66j display fails at j = 10 (18 chained
+  runs vs 7.6, independently replayed) — the demotion branch
+  fires; the 2^j/j^3 mint shape stays undecided at j <= 14.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-07-31T09:20:00Z
+updated: 2026-07-31T11:33:05Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/_index|..]]
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/_index|evidence/]]: First-probe evidence: the exhaustive j = 10/12/14 gap-weighted
+census (probe.py) with its pre-registered proxies and chained-run
+convention (FORMULATION.md), the per-level tables and verdict
+(table.txt, verdict.json), and the independent value-by-value
+replay of the j = 10 display-failure witness
+(replay_witness.py, first_failure_replay.txt).
 
 ***
 
@@ -88,6 +95,34 @@ hypothesis (2)(ii) on it; a small-j window chaining more than ~0.66j runs
 forces the citable form to demote the ST-free route to the
 sliver-plus-corridor classes. Either outcome is a priced, filed-form
 sharpening of this claim's charge financing.
+
+**First-probe record (integer-exact; lead language).** The j <= 14
+exhaustive census ran at j = 10/12/14 under two rounded threshold
+proxies — exact Theta_eps is unpinned per the three-constant display
+above, so evidence/FORMULATION.md registers the proxies, the eps = 1
+non-dipping predicate, and an exact post-exit chained-run convention
+before enumeration (evidence/: probe.py, verdict.json, table.txt,
+replay_witness.py, first_failure_replay.txt). The sweep is exhaustive
+over every odd down-exit in B_j: 103/251/1,088 returned windows at
+j = 10/12/14, positive-carry pin and no-skip return checked on every
+retained window. First registered display failure: j = 10, exit 1029
+(first return 1079, gap 29, valuation sum E = 46), chaining 18
+post-exit run segments — 18 > 0.66·10 + 1 = 7.6 by exact
+cross-multiplication, independently replayed value-by-value; both
+proxies also show violations at j = 14 (max chained runs 20 at j = 10).
+Per this page's own pre-registered reading, the census forces the
+demotion branch: the 0.66j-shaped chained-run display fails as
+instantiated, and the citable charge form demotes the ST-free route to
+the sliver-plus-corridor classes. The normalized gap-weighted
+coefficients are exact and highly nonmonotone (Q_10 = 129375/128,
+Q_12 = 999/16, Q_14 = 489461/2048 under proxy A), so the three small
+levels neither validate nor refute the 2^j/j^3 mint shape — leg (i)'s
+weighted summation stays open on its own merits. Scope, loud: the kill
+is of the rounded-threshold, eps-1, post-exit run-segment INSTANTIATION
+only; the unpinned exact-Theta_eps class, other chained-run
+conventions, and any eventual asymptotic form are untouched, and the
+raw gap-weighted census remains usable for the mint independently of
+the chained-run convention.
 
 **Sign-site.** The charged identity's +1s form a quartet, and the split
 must respect it: one convention +1 (the charge/share endpoint — G4's

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T09:59:35Z
+updated: 2026-07-31T14:17:28Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -26,6 +26,31 @@ read as the hyperbolic plane -- the strip coordinate is the walk's height, the
 lambda ledger IS the horocycle coordinate, and the periodic-core realizer of
 the walls is the walk's boundary fixed point; the two-register master frame in
 which machine and geometry are one object. Tier-0 lead material, not probed.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget/_index|anchor_lift_budget/]]: The translated-window quantifier settles negatively: the initial
+t = 0 anchor family is not exhaustive, because a corpus-internal
+enemy -- the N5 anchor family with offset t* = A_k + A_{k-1} - 2 --
+produces anchors with growing lifts and a moving-coefficient
+diagonal law no fixed-coefficient count sees.  Any composed
+window theorem must carry an anchor-lift budget as an explicit
+hypothesis, in the exact floor/ceil pair form of the budget law
+B(k,t) = ceil(2^t/(D_k D_{k-1})), boundary-attained at both
+licensed rungs.  Design input for the window-demand owner, exact
+witnesses at both licensed rungs.  Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/_index|anchor_transport_inventory/]]: The anchored-event carriage layer of the missing inventory clause,
+settled in both directions: the posed four-field record
+(y, t, lambda, sigma) is not a sufficient statistic at the base rung
+(exact two-label collision surviving every lift budget), while the
+three-field coordinate (y, r, lambda) is an exact bijection with the
+signed anchors, making the ladder transport a bijection rather than a
+forward map.  Collisions are decidable at each rung, and the recorded
+ladder is decided: the obstruction is base-rung only under the label
+reading of the offset, and recurs at depth under the canonical-offset
+reading, which is itself undecidable on admitted ground.  A reach
+lemma then prices the lift budget: budgeted anchored inventories are
+confined to a one-sided collar and cannot serve the generic-offset
+zone.  Tier-0 author-recorded lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/antipode_dlog_forcing/_index|antipode_dlog_forcing/]]:
 Open lead: g0's L349 antipode law is the corpus's only proved pointwise
@@ -142,6 +167,15 @@ substitution rule; the transfer is a certificate FORMAT, hunting a
 substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/order_coupling_law/_index|order_coupling_law/]]: Candidate order-coupling lemma with short proof: for every divisor
+m > 1 of |2^A - 3^K| coprime to 6, the reduced orders P/g and R/g
+divide A and K respectively -- equivalently the relation lattice
+at m lies in the rectangle p'Z x r'Z.  Composed against the
+repaired order-import frame and the relation-desert lattice as a
+divisibility constraint, with the ord_D(2) > 10^7 one-cell
+certificate at (1054,665).  Structure not control: +1-blind by
+construction, declared.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import/]]: Open lead: the mod-2 parity program's periodic-core kill reaches
 this claim's ground as ONE importable arithmetic statement --

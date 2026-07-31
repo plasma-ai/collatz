@@ -58,7 +58,12 @@ the two meet only at the war statement itself.
    conjunct is redundant on the integer slice (the card's own note:
    H1 implies DIV\* on positive integers), so the demand this map must
    ultimately consume is ONE tail — H1's eventually-always quantifier —
-   never a pair.
+   never a pair. The kernel now also holds the minimal tape form of
+   this kill —
+   [[spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]
+   (`Collatz.L601.l527_iff_tifStarMinimal`, proved|0, kernel-backed,
+   read live) — the tape-coordinates restatement this link asserts, now
+   a ledger row of its own.
 
 3. **HELD — [[g1_tower/L600_post_tape_universality/_index|L600]],
    post-tape universality (tier 0, read live; its docket pass refuted
@@ -170,7 +175,16 @@ the two meet only at the war statement itself.
    the residual cell contains a COMPUTABLE word, so
    complexity/effective-dimension/randomness demands all fail on the
    cell; positive factor entropy does not force positive effective
-   dimension). The demand law's surviving shape is the door's Ψ-form
+   dimension). The (H) gap is settled on both horns: universal dead in
+   every usable reading (Proved carriers via `W_{5/3}`; superlinear
+   conditional via `W(D)`; denominator-1 failing at every probe —
+   [[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/_index|h1_appearance_floor]]);
+   class-local alive exactly at forced superpolynomial complexity (C1),
+   inhabited by `W_dB` (candidate proof,
+   [[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class]])
+   — the residual is the polynomial-complexity stratum, where NO cap
+   theorem of the (H) shape can exist: the gap is re-posed, not merely
+   open. The demand law's surviving shape is the door's Ψ-form
    (arithmetic obstruction at finite scale, unbounded on the residual
    cell — the bar and its four-supplier failure ledger on
    [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]),
@@ -217,7 +231,20 @@ the two meet only at the war statement itself.
    `log2 3` is silent at every late anchor with margin tending to 1.
    GAP t2's remaining object is therefore digit avoidance on the
    supercritical carry face, in a currency that is neither size, nor
-   rational approximation, nor the hop identity.
+   rational approximation, nor the hop identity. MEASURED — the
+   integrality currency's one surviving instrument family now has a
+   measured perimeter: the named theta mechanism reaches exactly the
+   eventually quasi-affine schedules, and on them exactly the 1-density
+   window `log₃2 < ρ < 1/(log₂3 (1 − Γ(ℓ,0)))` of width `O(1/ℓ)`
+   hugging the sharp DIV\* density floor, with both point-count levers
+   shut and both membership conditions closed integer criteria in the
+   slope data
+   ([[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]],
+   tier 0, candidate proof, conditional on VW 1989) — so GAP t2's
+   demand now has a price: any general-word instrument must either
+   leave the named move grammar (variable modulus / infinite points /
+   higher-dimensional Mahler) or strengthen the approximation theorem
+   below Γ(ℓ,0).
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's
