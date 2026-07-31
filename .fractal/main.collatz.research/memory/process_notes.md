@@ -2839,8 +2839,8 @@ BX open cells close).
 
 Run 3 (the 43-leg resume) was ALSO killed at a session teardown —
 mid-leg 22 (`tail_fed_floor_instrument`, header printed, no output;
-legs 1–21 green by fail-fast design). Cumulative green: 16 (run 2)
-+ 21 (run 3) = 37 of 59. The final 22 legs (list
+legs 1–21 green by fail-fast design). Cumulative green: 16 (run 2) +
+21 (run 3) = 37 of 59. The final 22 legs (list
 `tmp/review/legs_rest2.txt`, re-including the interrupted leg) now run
 DETACHED (setsid/nohup, PID 72987) into
 `tmp/review/battery_5_20_run4.log`, with a marker file
