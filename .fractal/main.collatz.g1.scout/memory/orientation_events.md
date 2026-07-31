@@ -681,3 +681,27 @@ Standing canon-revision evidence for the operator.
   the branch fired. Working rule kept: triangulated absence verdicts
   carry their residual-risk flag into the grade, and REVIEW's
   radio-first check is load-bearing.
+
+## 130.2: the hold-the-turn fix WORKS (third launch landed 4/4)
+
+The 20.14 fan-out completed on the third attempt: launch as the
+collapsed seat's action right after PLAN, then the seat stayed IN-TURN
+~42 min with sleep-and-check Bash poll batches (for-loops with sleep
+inside pass the harness; a LEADING bare `sleep N;` in a compound is
+blocked — use `until <check>; do sleep 6; done` bounded forms) until
+all four pre-registered reports landed. Zero errors, pins verified from
+per-agent meta. The launching-turn boundary diagnosis is confirmed
+canon: turn end = fan-out death; held turn = delivery. Recorded price
+of the width-4 collapsed shape ≈$115–120 all-in vs the $170 envelope.
+Standing lesson: copy the hold-the-turn SURVEY orders verbatim into
+every fan-out plan.
+
+## test.sh evidence-leg sweep runs long against the merge-base (canon friction)
+
+The Part II battery's evidence-leg loop keys on
+`git merge-base HEAD main`, which on this worktree is far behind — it
+re-runs every parent-side evidence leg merged since (30+ min, still
+running at 130.2 close). The commit-time guards (fractal commit lint +
+math wiki gates + ledger --check + reflint) are the per-iteration
+gates; treat test.sh as the retirement/wind-down battery or run it
+backgrounded. Flag for the operator if it recurs as a blocker.
