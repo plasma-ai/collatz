@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-31T15:17:06Z
+updated: 2026-07-31T16:16:28Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -34,6 +34,16 @@ the three-units partition reduces exactly on that door
 (U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
 the semiconvergent extension as the stratum's sharpenings. Lead
 language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps/]]: Open route: one-sided order-statistic gaps of the carry spectrum at
+the actual multiples x·Delta — an oriented comparison at the full
+modulus, the shape the corner_window p-adic depth wall leaves as the
+sole survivor. Toy evidence is positive on both completions: the
+inhabited twin realizes zero upper gaps exactly at its closure
+ranks; forward toys show strictly positive gaps. The verified bottom
+ladder is rigid but A-independent, so the route lives or dies in the
+deep spectrum near the target. Posed sub-problem: a one-sided gap
+bound near x·Delta that never evaluates per-candidate membership.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
 z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the

@@ -71,25 +71,39 @@ updated: 2026-07-31T11:54:24Z
   cover-pricing kill test (`wiki/approach_vetting.md`: any
   cover-and-exclude instrument is priced occupancy-floor vs
   census-ceiling BEFORE construction).
-- FOURTH standing fence, parent-ruled (steer msg 9D39CCB2; the
-  `doors/corner_window/padic_depth_wall.md` page landed UPSTREAM and
-  merges here at the next PREPARE — cite the page once merged): any
-  lead whose mechanism decodes the pivot p-adically (mod 2^h = the
-  forward orbit; mod 3^m = the backward orbit) or reads an invertible
-  small modulus (coprime to 6 below ~1.2e20) is pre-killed by theorem.
-  Applied on the record: trailing_digit_automata_3adic regraded dead;
-  stewart_closure_pinch exposure flagged (forced-sparsity input vs
-  decode — the page text decides at the parent's intake).
+- FOURTH standing fence, parent-ruled and NOW COMMITTED-CITABLE:
+  `doors/corner_window/padic_depth_wall.md`, carried by the door index
+  as the SEVENTH amendment (Theorems 1–8, rungs per result: 2-adic
+  decode = forward orbit priced at a certified >= 9.8155e19-bit
+  one-block deficit; 3-adic decode = branching backward orbit,
+  saturated below depth A/6; every invertible modulus coprime to 6
+  below ~1.2e20 fully covered): any lead whose mechanism decodes the
+  pivot p-adically or reads an invertible small modulus is pre-killed
+  by theorem. The surviving object for g1's residue half, per the
+  page: a GLOBAL ORIENTED COMPARISON at the full modulus — no
+  absolute values, no p-adic decode. Applied on the record:
+  trailing_digit_automata_3adic regraded dead; stewart_closure_pinch
+  exposure flagged (forced-sparsity input vs decode — the page text
+  decides at the parent's intake).
 - Published-frontier note on the bilinear layer (degree_two_carry_forms
   §8, from scout2's Böhm–Sontacchi brief): no published
   bilinear/quadratic layer exists on the cycle-equation numerators —
   survey angles hunting published machinery at that exact layer are
   low-yield by record.
 - Tranche: $300, $100/iter cap, ~$100–115 measured per width-5
-  iteration, $20 wind-down reserve. PLAN prices each iteration whole
-  as go/no-go. The parent's standing read (msg 9D39CCB2): the tranche
-  covers one more full iteration plus wind-down; retire-at-return
-  applies when fan-out-exhausted per canon.
+  iteration ($101.70 recorded at the one full-width pass; $44.05 at
+  the no-fan-out debt-clearance pass), $20 wind-down reserve. PLAN
+  prices each iteration whole as go/no-go. **FAN-OUT-EXHAUSTED, on the
+  record**: the go/no-go gate priced a width-5 fan-out carried through
+  grading+filing at ~$108 against a terminal remainder under the
+  reserve — no further fan-out launches without a parent re-arm. The
+  licensed next fan-out if re-armed (cut_fresh_fanout_at_new_object,
+  opt-in = re-arm): aimed ONLY at the padic_depth_wall's surviving
+  object (global oriented comparison at full modulus), never a
+  verbatim re-pose of the five cleared angles. The parent's standing
+  read (msg 9D39CCB2): retire-at-return applies when
+  fan-out-exhausted per canon; its re-arm/retire decision is queued
+  at its MANAGE.
 - Filing state: the survey harvest is FILED — theta at
   `routes/theta_quotient_phase_certificate/` (parent intake pending:
   content-blindness check vs the p-adic fences), the CJ/DZ skeleton
@@ -103,6 +117,27 @@ updated: 2026-07-31T11:54:24Z
   adjudicated NOT rival maps (they decompose the map of record's
   residue-half gap); no fifth map filed. All probe evidence re-runs
   green from filed locations. Nothing ungraded, nothing unfiled.
+- Probe-docket harvest also FILED (the oriented-object pass, graded
+  in `memory/leads.md`): **`routes/carry_spectrum_order_gaps/` is the
+  standing worth-a-node** — one-sided order-statistic gaps of the
+  carry spectrum at the actual multiples x·Delta, the first candidate
+  instantiation of the wall's surviving object with positive toy
+  evidence (twin: 11 zero upper gaps exactly at its 11 closure
+  ranks); posed bridge: a one-sided near-target gap bound that never
+  evaluates per-candidate membership; named risk: the verified bottom
+  ladder is A-independent. `leads/uniform_baker_davenport_gap/` filed
+  DEAD (the reduction is circular at the corner: common-epsilon
+  decides exactly "is 0 in the phase family"). Franklin: SECOND
+  instantiation dead (dihedral cross-necklace; no fiber with two
+  necklaces through A<=18) — entry sharpened, enriched-state-space
+  construction now the binding precondition. Staircase: first-step
+  census DONE (twin lifts are minimal zero relations length 11–17;
+  next step is the definition task, in the entry). Sieve route:
+  exact resultant confirmation folded (the trichotomy's third branch
+  is forced). structured_family_digit_theorem_demand
+  falsified-as-stated (power-of-two nonclosure minimizers; quantifier
+  defect recorded in the ledger, ledger-resident).
+  global_relation_transfer dead (folds into the sieve trichotomy).
 
 ## Infrastructure facts
 

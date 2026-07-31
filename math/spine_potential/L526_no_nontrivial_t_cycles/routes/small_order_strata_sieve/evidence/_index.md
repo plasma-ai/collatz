@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:34:56Z
-updated: 2026-07-31T15:15:12Z
+updated: 2026-07-31T16:10:51Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence
@@ -29,6 +29,14 @@ corollary regenerated from the committed corner scan.
 supports at d in {6,18,28}, checks every exact rational relation
 space equals the span of contained signed prime polygons, and
 certifies the rank over Q (Hadamard 216 < 1000003). Exit 0 = green.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/resultant_trichotomy_check/_index|resultant_trichotomy_check/]]: Exact resultant confirmation that the per-stratum trichotomy's third
+branch is forced. probe.py computes Sylvester resultants of Phi_d
+against relation polynomials at d in {6, 18, 28}, verifies the
+prime-divisibility iff common-factor-over-F_p law for every p <= 97
+on nondegenerate controls, and exhibits the cyclotomic-degenerate
+branch (Phi_d | R != 0, resultant zero, no certificate) on the
+recorded witness. Exit 0 from this location; run.log ends PROBE_OK.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/succinct_identity/_index|succinct_identity/]]: The succinct-identity scan: succinct_gcd_identity.py proves and
 checks gcd(Delta, cleared(g^d-1)) = gcd(Delta, 2^d-1, 3^d-1) at six

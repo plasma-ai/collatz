@@ -7,18 +7,29 @@ desc: |
   into cell-relation applications plus relations from an explicitly
   bounded family. The naive form (no staircase constraint) is FALSE
   by the binary-expansion-of-3^k counterexample; the theorem must
-  consume the staircase. First step: the toy-cell decomposition
-  census.
+  consume the staircase. The toy-cell decomposition census is done:
+  no fixed tiny block bound is natural — nine of the inhabited twin's
+  eleven lifts are minimal zero relations of length 11–17 with no
+  proper zero subsum. The next step is definitional: fix the allowed
+  cell-relation application and a cell-dependent bound before any
+  further census.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:05:00Z
-updated: 2026-07-31T15:05:00Z
+updated: 2026-07-31T16:10:51Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem/evidence/_index|evidence/]]: The toy-cell decomposition census. probe.py expands every exact
+closure on the toy battery (exhaustive through the 203,490 words of
+(13,21)) as a signed 2-3-monomial multiset, enumerates all zero
+subsums, computes optimal maximum block lengths, and records the
+binary-expansion-of-3^k length calibration for k <= 20. Exit 0 from
+this location; run.log ends PROBE_OK.
 
 ***
 
@@ -53,13 +64,30 @@ char-0 cyclotomic at small length (dozens of terms), against a
 staircase demand of length ~2·10^20 — so the gap is genuinely new
 mathematics, priced as the mountain of its chain.
 
-## First construction step
+## First construction step — done, with a decisive output
 
-The toy-cell decomposition census: at cells small enough for
-exhaustion, enumerate every vanishing sum of the staircase shape and
-test whether it decomposes into cell-relation applications plus
-bounded-family relations — a toy-priced falsifier of the weakest
-joint before any general attempt.
+The toy-cell decomposition census is executed (`evidence/probe.py`,
+`evidence/run.log`): every exact closure on the toy battery expanded
+as a signed multiset of 2^a·3^b monomials (x in binary), every zero
+subsum enumerated, and the smallest possible maximum block length of
+an exact partition computed — exhaustive through the 203,490 words of
+(13,21). The falsifier-sized proxy "every toy lift partitions into
+zero blocks of length at most 6" is FALSE on the inhabited twin: nine
+of (7,11)'s eleven lifts have NO proper zero subsum at all — they are
+minimal zero relations of length 11, 13, or 17 — and the other two
+have optimal maximum block length 11; the (2,3) controls need at most
+6, the trivial forward controls (1,2), (2,4) need 3 and 4. The
+binary-expansion calibration reaches minimal length 18 by k = 19, 20,
+non-monotonically: no fixed tiny bound is natural even before the
+staircase constraint. The twin is not a counterexample to the
+unrestricted designed statement — a true theorem may route inhabited
+lifts into an explicit exceptional family or carry a cell-dependent
+bound — but the census fixes the earliest unsupported joint: the
+allowed "cell-relation application" and the quantitative meaning of
+"bounded family" must be DEFINED before any further census, since
+absent the definition any finite relation can be declared an
+exceptional family post hoc. That definition task is now the lead's
+next step.
 
 ## Lens, twin, fences
 

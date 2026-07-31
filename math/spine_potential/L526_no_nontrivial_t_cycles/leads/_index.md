@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T15:11:55Z
+updated: 2026-07-31T16:10:51Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -104,6 +104,10 @@ falsified: every necklace size divides the odd corner A, so any
 necklace-preserving involution has a fixed point — at the twin AND
 at the forward corner alike. Any surviving version must mix
 necklaces or carry signed states whose orientation consumes the +1.
+The cheapest cross-necklace instantiation — dihedral reflection — is
+also falsified: through A <= 18 no closure fiber has two necklaces,
+and reflection is not a closure symmetry on the inhabited twin. Any
+surviving version must first construct an enriched state space.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/gamma_fixed_point_quantization/_index|gamma_fixed_point_quantization/]]: Open lead: the Bezout generator's cyclic action Gamma = <g> on
 Z/N quantizes hit counts at the distinguished phase 0 — counts on
@@ -272,8 +276,12 @@ vanishing signed 2-3-monomial sum of the step-2 shape decomposes
 into cell-relation applications plus relations from an explicitly
 bounded family. The naive form (no staircase constraint) is FALSE
 by the binary-expansion-of-3^k counterexample; the theorem must
-consume the staircase. First step: the toy-cell decomposition
-census.
+consume the staircase. The toy-cell decomposition census is done:
+no fixed tiny block bound is natural — nine of the inhabited twin's
+eleven lifts are minimal zero relations of length 11–17 with no
+proper zero subsum. The next step is definitional: fix the allowed
+cell-relation application and a cell-dependent bound before any
+further census.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
 opposite sides of the T/H window, where no single unit shift
@@ -299,6 +307,16 @@ probing; the scalar and visible-affine instantiations are falsified
 (47/100 block tests, both exact controls passing). The named
 obstruction every re-entry must control: the 3^l suffix-count
 channel.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/uniform_baker_davenport_gap/_index|uniform_baker_davenport_gap/]]: Dead lead: a uniform Baker–Davenport reduction over the admissible
+exponential phase family as the missing containment tool. The
+reduction is circular at the decisive step: with q coprime to N and
+a sufficiently good convergent, every NONZERO rational phase clears
+the positivity test automatically, while the zero phase fails at
+every q — so the common-epsilon premise decides exactly whether the
+zero phase is in the family, which is the containment question
+itself. Reopening requires a family-level inequality proving
+zero-phase absence before reduction — the demand verbatim.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (pricing, measured): g1's cheapest known purchase is the
 window-restricted minimum sweep -- the 2999134612042387894158

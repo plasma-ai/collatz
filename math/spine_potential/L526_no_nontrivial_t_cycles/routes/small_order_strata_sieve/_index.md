@@ -110,6 +110,20 @@ route]] and the boundary of the
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/character_one_bit_ceiling/_index|one-bit
 ceiling]].
 
+The trichotomy's necessity is independently confirmed by exact
+resultant arithmetic (evidence/resultant_trichotomy_check/, re-run
+from this location): on the toy systems Phi_d(T) = 0, d in
+{6, 18, 28}, the nondegenerate controls obey the resultant law exactly
+(Res(Phi_d, R) = 7, 37, 8149, and for every prime p <= 97, p | Res if
+and only if the reductions share a common factor over F_p, checked by
+exact polynomial gcd), while the recorded witness R_6 = (T-1)(T^3+1)
+is nonzero with resultant zero because Phi_6 | R_6 — the same planted
+branch exists at d = 18 and 28. The two-branch transfer is therefore
+false on the live stratum as a matter of resultant arithmetic, not of
+word data: the third branch is forced, and no resultant-type
+exceptional integer bypasses the classification-plus-realizability
+handoff posed below.
+
 ## The published trichotomy skeleton (Mann / Conway-Jones / Dvornicich-Zannier)
 
 The vanishing-sums-of-roots-of-unity classification — Mann's theorem,
