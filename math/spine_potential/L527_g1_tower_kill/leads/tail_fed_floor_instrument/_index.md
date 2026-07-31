@@ -17,7 +17,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T13:48:03Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument
@@ -32,8 +32,7 @@ and L577(A)/(E); the obstruction record (bounded distortion,
 Abel-Dini ceiling, Diophantine gap, band separation); a
 six-mutation scratch-copy control; the sparse 110/101 witness
 (natural partial sums obey (VII), the limit is Liouville).
-Load-bearing comparisons exact; floats only in report strings
-and two wide-margin guards.
+Load-bearing comparisons exact; floats only in report strings.
 
 ***
 
@@ -523,14 +522,14 @@ are proved, the non-existence of every possible race is not.
 > `θ_i = Σ_{s<d_i}(2/3)^s ∈ [1,3)`. With `p+1` the block-`I` start,
 > `R_{p+1} = R_I` and `R_I·T_p = (1/3)Σ_{i≥I}θ_i·R_I/R_i ≥
 > (1/3)Σ_{i≥I}R_I/R_i ≥ ((I+2)^c/6)·Σ_{i≥I}(i+2)^{−c} >
-> ((I+2)^c/6)·∫_{I+2}^∞x^{−c}dx`. ∎ **Consequence:** a bounded carry is
-> sufficient for `B = n` (by (VII″)) but FALSE on the target class — on
-> the critical band the carry grows at least linearly in the block index
-> even in the enemy's own `B = n` configuration. A surviving cross-place
-> comparison must run on (VII″)'s exact criterion `k_p/R_{p+1} → 0` and
-> nothing coarser; the "bound the carry" formulation is retired. This
-> pricing statement is a theorem, not prose judgment: its only
-> ingredients are clause (IV)'s bracket and (VII″).
+> ((I+2)^c/6)·∫_{I+2}^∞x^{−c}dx`. ∎ **Conditional consequence:** if a
+> critical-band word also satisfies `B = n`, then its carry is unbounded.
+> No such `B = n` word is exhibited here. Thus bounded carry remains a
+> sufficient condition for `B = n` (by (VII″)), while its necessity on the
+> target class is unresolved. A surviving cross-place comparison should use
+> (VII″)'s exact criterion `k_p/R_{p+1} → 0`; replacing it by bounded carry
+> incurs a presently unpriced nonvacuity gap. The proved statement uses only
+> clause (IV)'s bracket and the conditional identity from (VII″).
 >
 > **(f) The tail bound is not reachable by an absolute-value estimate
 > (proved).** With `t_q = 2^{e_q}/3^{q+1}`, every word obeys

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T14:31:18Z
+updated: 2026-07-31T18:32:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -165,6 +165,65 @@ f(N)/log N -> infinity fails at a residual-cell word: no complexity-type
 demand law follows from residual membership. Bounds nothing, kills no
 word; L527 stays exactly as open.
 
+[[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge/]]: The bridge between the digit-forcing demand and the alignment recurrence,
+and the ruling it forces. THEOREM A (Candidate proof, own chain): on every
+all-one window [t,t+D) the lift word F defined by R_(t+D) = R_t + 2^t F
+satisfies F = -(y_t+1)3^(-O_t) mod 2^D, equivalently R_(t+D) =
+-(C_t+2^t)3^(-O_t) mod 2^(t+D); F's binary digits are exactly the seed
+digits at positions t..t+D-1, so the two coordinate systems -- digit packet
+and carry-seed residue class -- are the SAME wound, and the alignment index
+is exactly 2^D (the hidden O(1) is zero; with the exit zero, 2^(D+1)). The
+forced data is NOT a function of (t,D,O_t): strict pasts 10 and 01 both sit
+at (2,1,1) and force F = 0 and F = 1. Hence the bridge carries no forcing:
+"the packet contains a 1" is a strictly additional demand. COROLLARY B
+(Candidate proof): F = 0 iff R_(t+D) = R_t iff 2^D | y_t+1 iff the least
+prefix representative already tracks the D one steps. THEOREM C (Candidate
+proof): the block decomposition R_(N_i) = R_(B_(i-1)) + 2^(B_(i-1)) A_i +
+2^(t_i) F_i, with beta(N_i) -> infinity iff (A_i,F_i) nonzero infinitely
+often. Separation witness (Candidate proof): M = 1, word (10)^infinity --
+forced classes recur at unbounded positions with every packet zero, so
+recurrence of alignment does not imply new digits; the witness has bounded
+depth and is not H1, and provably cannot be made H1, so the obstruction is
+insufficient input and not a wall. THEOREM N1 (Candidate proof): with
+Lambda_t = 3^(O_t)+C_t, deltahat = floor(O_t log2 3)-t-L and delta =
+floor(log2 Lambda_t)-t-L, the seed obeys the unconditional bound R_(t+L) >=
+(2^(t+L)-2^t-C_t)/3^(O_t); if L >= 2 and delta <= -2 then beta(t+L) >=
+-delta-3 (unconditional digit forcing, sharp on 0^t 1^L); if deltahat >= 1
+the bound forces nothing; and the lacunary product-formula gap at the zero
+pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (the
+ruling): the height-lock lane and the sparse-zeros irrationality lane are
+one lane, so the digit-forcing branch cannot be closed by any argument whose
+only non-congruence input is archimedean -- on w* the deficit equals THEOREM
+T's published T5 lock margins bit for bit and grows like (4/3)L_i. THEOREM
+N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
+congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
+affine function of a_i -- no unknown on the right-hand side, index exactly
+2^(g_i+d_(i+1)), and the schedule determines nu(w) to precision
+sum(g_j+d_(j+1)), so there is no residual seed supply to price against the
+per-window demand. THEOREM R2 (Candidate proof, own chain): the
+super-critical wedge of H1 AND DIV* is dead ground -- the endpoint family
+w** (anchors L_i = ceil(5 t_i/8), single-zero gaps) is strong-H1 with a
+LINEAR threshold K(V), DIV*, E-law-compliant, aperiodic, and provably
+unrealized with beta(N) > (N-1)/43 - 1 (envelope + run law; certificate
+3^104 < 2^165); in the dead wide-gap corridor's (R, beta) coordinates the
+whole wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 dies by the
+same deficit functional (the corridor kill IS N1's kill in earlier
+notation, and w** is its beta = 0 edge, R = 13/8 < 5/3, outside the
+corridor's reach). Partition ruling: the archimedean channel kills exactly
+the super-critical part of the class and is empty on the rest; N1(2) is
+NOT a bound the class never meets; the digit-forcing branch stays open on
+exactly the sub-critical region, w* deep inside it. w_R calibration:
+deficit <= 0 through block 9, positive increasing from block 10
+(ratio -> 5 log2 3 - 15/2), so w_R's late nonzero packets are not
+archimedean-accounted. Computational evidence: two independent engines,
+the second rebuilding w* from THEOREM T's rule -- 15 checks and 32 checks,
+zero failures, the nine w* beta values and the nine T5 margins reproduced,
+the deficit trend walked to block 20 (word length 83,883,691); the R2
+wedge battery (20 checks, zero failures) verifies the endpoint family's pd
+inventory positionwise, the forcing bounds exactly per block, the
+sign-site rejection 12/12, the sub-critical control's vacuity, and the
+w_R trend to block 44.
+
 [[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class/]]: The equal-composition de Bruijn class W_dB: a HORN-B witness for the
 (H)-cap. Replace the first 100 gap cell of each W* block by one of the
 equal-composition cells {100, 010}; on each constant-depth stretch two
@@ -288,6 +347,23 @@ equal-composition de Bruijn class (Horn B): the (H) instrument is dead
 universally, alive exactly at forced superpolynomial complexity.
 Positional only; no integer realizer asserted; nothing here closes
 L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter/]]: The measured perimeter of the 2-adic cyclotomic-Hankel window
+(candidate proofs P1-P7): Rochev (1.13) covers the corridor iff
+s <= 2, so two Tschakaloff points are maximal (P1); a period-p
+quasi-affine schedule needs exactly 2p points at one modulus (P2);
+the covered sub-corridor is log_2(3)/T(2p) - 1 < H/C < log_2(3) - 1,
+so period 1 alone is whole-corridor and the reach shrinks
+monotonically (P3); the perimeter is encoding-robust -- Rochev's own
+degree trick (d = p, s = 2) improves the threshold at every p >= 2
+and still fails (P4); against the DIV*-free tape-form target the
+instrument covers the whole positive quadrant and the uncovered set
+is a low band that swallows the corridor as p grows (P5); the R1
+family's H1 boundary is exactly 3c > 2h, unconditional (P6); and
+TIF*_min holds restricted to the whole R1 family, conditional on
+the Rochev import and frozen R1(a) (P7). The successor demand is
+priced: period 2 costs a factor 2.2239 in the cyclotomic-dividend
+exponent at m = 4.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
@@ -511,6 +587,15 @@ rigidity, two-valuation logic, zero-set rigidity), the Siegel
 F_{2,3} frame dictionary with its refuted import direction, and the
 re-confirmed absence of any foreign clause-(ii) supplier.
 
+[[spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/_index|rj_affine_rigidity_program/]]: Dead as posed: positive-entropy Collatz empirical laws carry only a
+branch-affine split balance, not joint times-2/times-3 invariance;
+Bernoulli parity laws are non-Haar positive-entropy countermodels,
+while every positive-Haar finite residue cylinder recurs on positional
+H1 words -- the corridor's full-shift enemy, and the guarded corridor
+w* whose H1 proof is four elementary inequalities. The surviving
+integral-origin program owes two nonlocal theorems, AIR+ and H1
+avoidance. Weaker-but-informative.
+
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
 exact witnesses settle every threshold through 26; K-path turns a
 safe rooted reverse path below 2^h into two post-tape compliant pd
@@ -731,6 +816,14 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
+g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
+THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
+archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
+killing the reading that positive H1 structural laws composed
+against size-rent bookkeeping contradict. Rent constant exactly 8.
+Valuation-exact/bit-level compositions are explicitly NOT killed.
 
 [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
 weld demand (candidate proof), correcting the non-complete

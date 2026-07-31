@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T14:31:18Z
+updated: 2026-07-31T18:32:44Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -121,6 +121,21 @@ on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion/]]: Open route on GAP A.  The exact regime is a valuation-rigid
+deterministic tail in the u-coordinate, its eventually periodic
+subclass is excluded at every period by an odd-denominator affine
+return argument, and in value coordinates the corner obeys exact
+2/3-adic valuation laws that kill the even-valuation subclass with
+an exact exit time.  The adaptive aperiodic exact bulk remains the
+gap.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, and the capital decision boundary it
+exposes. The exact fuel ledger separates strict depth-2 rides from
+nonexact 22 resets and welds M2 to a reload-work demand of 3(2p*-1);
+the two-rail capital coordinate then decides every hop of the all-odd
+game except one cell -- the depth-2 continuation at capital 2 -- and
+GAP B is exactly that cell. The banked pure-2 cylinders live in it.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
 resource; carried by a mint-ready count-bank exchange inequality.
@@ -195,6 +210,23 @@ width lies in the H2 class, which fattens to positive entropy
 immediately above the mechanical threshold, so comparator-shaped
 (z-lane) engines reach only the F3 corner. Lead language.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor-coordinate currency.
+Exact display: at every H2_V index with nonzero DICT shift,
+log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — so
+"t_j ≠ 0 at infinitely many H2_V indices" is a Ψ-shaped sufficient
+kill with an exact escape rate, equivalent to the face at bounded
+depth by the weld. The openness concentrates in one tail condition
+plus the unbounded-depth dodge profile, priced as a gap bill.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
+primes and its empirical discriminator. Lemma P1 verifies at theorem
+level, but the corollary re-pricing mis-conditions by a factor S —
+making the T7 splitting door finite-range and the size/capacity door
+structurally unavoidable. The discriminator: a complete prime-S
+factorization sweep through periods ~45–75, where one found breaking
+prime settles the pricing and hands the front its first live prime-S
+residual layer.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
 chain of reset seeds read at pd times; the face kill becomes chain
@@ -230,6 +262,16 @@ instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
+contains a strictly stronger per-window theorem — WINDOW-FLOOR:
+N_J <= 8(J+1)*2^{J*199/200} orbit points per dyadic block, constants
+map-level and orbit-uniform, J >= 29, zero new mathematics. Composed
+with the corner's height law (L146 P3 deposit positivity) it empties
+every growth exponent in (1, 200/199) and all regularly-varying
+index-1 profiles from the post-FLOOR corner, reversing the "sieve
+buys no margin" verdict. Source fidelity re-read confirmed exactly;
+the mint of WINDOW-FLOOR as its own row is the root's decision.
 
 ***
 

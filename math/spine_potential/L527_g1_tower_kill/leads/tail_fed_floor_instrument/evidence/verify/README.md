@@ -45,3 +45,22 @@ python3 math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/
 Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
+
+## Wave 5 / KAPPA frozen verdict
+
+Frozen commit: `078a0492eb6911dc3263b4f392ff34aa1f0e526e`.
+Candidate verdict: **refuted-as-stated**. The plateau and cross-place
+mathematics survived, but three verdict predicates used binary floats and N5b
+was decorative: mutating its asserted delta set from `{1,2}` to `{7,8}` still
+returned success. Separately, the page proved only the conditional `B=n =>`
+unbounded-carry statement and exhibited no critical-band `B=n` object.
+
+The preserved verifier targets the frozen bytes, not the later repairs:
+
+```sh
+python3 math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/wave5_lot_a_disjoint.py \
+  --artifact-root "$ARTIFACT_ROOT" --output /tmp/wave5_lot_a.json
+```
+
+This candidate frozen-pin verdict makes no tier promotion; repaired author
+bytes do not inherit its standing.

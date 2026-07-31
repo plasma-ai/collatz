@@ -492,3 +492,27 @@ executed again: tail plan on file with verify-only orders for the
 re-deployed steps, no fan-out, no duplicate radio. Registry $83.35
 remaining of the $2,250 cap, below the $85 reserve → $0 productive.
 Standing canon-revision evidence for the operator.
+
+## 93.3 (20.13)
+
+- **Skill-registry name mismatch**: the seed's `workflow` skill is not
+  invocable by name through the Skill tool on this surface ("Unknown
+  skill: workflow"); the contract was read byte-exact from
+  `.claude/skills/workflow/SKILL.md` and executed faithfully. Canon
+  friction, recurring-candidate — flag for the operator if it repeats.
+- **Fan-out bills the seat**: the SURVEY seat's arm carries the
+  agents' spend live (~$85 for width 4 at ultracode, ~67 min). The
+  seat-holding poll loop itself is cheap; the kill line (stop the run
+  when remaining ≈ tail need + margin) worked — all four reports were
+  on disk before the stop; only two return-receipts were sacrificed.
+  Lesson for PLAN pricing: the weave seat's arm must carry fan-out +
+  weave together (~$95 at width 4), and the receipts are expendable
+  once reports land.
+- **Mid-iteration parent state can supersede survey verdicts**: the
+  parent's 68BB5C22 (read at REVIEW's radio-first) landed the
+  cyclotomic instrument in print WHILE angle 03 was triangulating its
+  absence — three rows re-graded at REVIEW (2 superseded, 1 refuted).
+  The refuted triangulation had honestly flagged its low-risk branch;
+  the branch fired. Working rule kept: triangulated absence verdicts
+  carry their residual-risk flag into the grade, and REVIEW's
+  radio-first check is load-bearing.
