@@ -1,0 +1,122 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program
+desc: |
+  Open door, the mod-2/parity program: force the parity event on the
+  residual enemy class — the mod-8 branch criterion (GAP A) or the
+  one-parity-bit event b_N even infinitely often (GAP B, with its
+  quantitative density form at p*). One parity bit per hop refutes
+  realization; the banked ground is PT, the exact criticality and
+  budget theorems, the constant-2 kill, and the periodic-pattern
+  kill through period 14. Bar fixed before pricing.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T02:20:00Z
+updated: 2026-07-31T02:20:00Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/_index|..]]
+
+***
+
+**Status: OPEN. Sole ownership: the G2′ front. The bar below is fixed
+BEFORE any pose is priced against it; poses through this door are
+sized to 90-minute-plus turns. A candidate's death is recorded on this
+door with its brick, never re-walked.**
+
+## The program
+
+One parity bit per hop kills realization on the corner class. The
+branch criterion of
+[[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge]]
+(item 2 of its instrument narrowing) makes realization of a residual
+enemy word equivalent — up to the pullback clause of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]](E)
+— to a mod-8 congruence demand on the conductor-canonical
+representatives b_N at every large N; and b_N EVEN at infinitely many
+N is sufficient for non-realization (certificate
+m_0 + S_N ≥ 2^{H_N} per even index — one line from the margin
+account). The exact one-bit instrument is banked:
+[[spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/_index|parity_transfer_law]]
+(b_{N+1} mod 2 = the top bit of the one-modulus-further lifted
+correction, the 160-row carrier — NOT a closed dynamics: each hop
+costs e extra input bits, exactly). The Archimedean side is priced:
+[[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
+— the mod-16 carrier is EXACTLY critical and depth-symmetric (it
+supplies no deep-letter bias for free), while supercriticality
+demands depth-2 density > p* − o(1), p* = (2−log₂3)/(log₂3−1).
+
+## The two named gaps (the door's posed sub-problems)
+
+- **GAP A — the mod-8 branch criterion.** Prove pointwise
+  avoidance-failure at modulus 8 on the adaptive residual class:
+  every residual enemy word's canonical representatives b_N violate
+  the branch criterion's mod-8 demand at infinitely many N. The
+  proof shape is pointwise avoidance-failure at a fixed small
+  modulus, never an exponential lower bound; the pullback-sign
+  qualifier of band_to_digit_transfer (E) is part of the statement
+  and must be discharged, not assumed.
+- **GAP B — the one-parity-bit event.** Prove b_N is even infinitely
+  often on every residual enemy word — or its quantitative density
+  form: no all-odd low-lift tail sustains depth-2 letter density
+  ≥ p* (the measured all-odd ceiling is ~0.50 asymptotic against
+  p* ≈ 0.70951 — real slack; the adversarial dodger-floor evidence
+  is withdrawn as a search artifact, and the sufficiency theorem is
+  untouched by that withdrawal).
+
+## The bar (fixed before pricing)
+
+A candidate passes this door only if ALL of:
+
+1. **Full quantifier strength on the stated class**: GAP A or GAP B
+   closed with "infinitely many N" (or the density form's limit
+   statement) on the adaptive residual class — no fixed-onset or
+   bounded-horizon surrogate (brick: exact criticality — the same
+   exhaustive tree sustains 450 hops and is extinct at 465, both
+   inevitable at a critical carrier; short local forcing lemmas are
+   false-or-vacuous there).
+2. **Fence-legality**: no equidistribution or aggregate/Weyl step
+   (the L545(d) wall for pointwise minima); no fixed-modulus
+   closed-dynamics premise (the precision-growth identity is exact —
+   the base-8 repunit family (8^m−1)/7 realizes every finite run
+   length, so mod-2^k relaxations bound exactly 1); the adversary's
+   steering cost is accounted pointwise.
+3. **The +1 sites named**: the instrument exhibits its strictness at
+   the margin account (m_0 + S_N ≥ 2^{H_N}) or the carrier's exact
+   criticality, states where the L34 ghost exits (the ghost fails
+   the cleared 3x+1 relation at roughly half its labels — exact
+   arithmetic, not word statistics), and states what its twin
+   analogue does at the twin's own site.
+4. **Wall duties**: prices
+   [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/[[wall/wallb/d1/L261_cf_ladder/_index|L261]]'s
+   adaptive aperiodic bulk honestly — a periodic-core or
+   fixed-profile argument does not pass — and survives the creature
+   test (consumes orbit/value/margin data, never word statistics
+   alone).
+5. **Runnable evidence**: exact-arithmetic machine legs with mutation
+   teeth, exit 0, filed with the claim.
+
+**Partial credit is recorded, never bar-passing**: a kill of a named
+enemy subclass files on this door as ground gained — the
+eventually-periodic class through period 14 is already banked
+([[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
+with
+[[spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill]]
+its constant-pattern ancestor) — but the bar is the class-level
+parity event, and only that closes the door.
+
+## Banked ground and standing bricks
+
+Banked (tier-0 candidate rungs unless the ledger says otherwise, read
+live): PT's 160-row carrier; (M1) exact criticality + exact depth
+symmetry; (M2) the p* density floor; R3 (no all-odd tail is
+eventually constant depth 2); the period ≤ 14 periodic-pattern kill;
+the 465-extinction of the exhaustive margin tree. Bricks already on
+record (never re-walked): mod-2^k relaxed automata (bound exactly 1
+at every k); consecutive-run caps (the repunit family); R4's capital
+ledger as stated (Δκ unbounded under depth-1); bounded-horizon local
+forcing at a fixed onset (criticality); the equidistribution route
+(L545(d)). Candidate deaths and new bricks file HERE with their
+witnesses.

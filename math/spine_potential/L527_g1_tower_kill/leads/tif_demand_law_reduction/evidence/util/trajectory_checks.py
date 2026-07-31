@@ -16,8 +16,9 @@ The finite computation checks:
 * three requested word families;
 * the finite witness and combinatorial fixtures in the L614 obstruction.
 
-The all-K conclusion in P2 also has an analytic leg, written in
-``P2_OBSTRUCTION.md``.  This driver checks every finite premise of that leg;
+The all-K conclusion also has an analytic leg, recorded on the lead page
+(``_index.md``, section "The band-to-digit collision does not fire here").
+This driver checks every finite premise of that leg;
 it does not pretend that a finite loop proves an asymptotic statement.
 """
 
@@ -397,7 +398,8 @@ def p2_obstruction(saturation: dict[str, Any]) -> dict[str, Any]:
     fixtures = [factor_fixture(K) for K in (261, 300, 512)]
 
     # The floor/ceiling estimates used in the proof are checked over a broad
-    # range; P2_OBSTRUCTION.md proves them symbolically for every K>=261.
+    # range; the lead page's obstruction section proves them symbolically for
+    # every K>=261.
     arithmetic_bad: list[int] = []
     for K in range(261, 5001):
         number_s = K // 2 - ((2 * K + 4) // 5) + 1

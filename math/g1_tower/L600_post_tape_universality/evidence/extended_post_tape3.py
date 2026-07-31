@@ -29,6 +29,7 @@ for k in (1, 4, 8, 16):
     print(f"    k={k:2d}: residues of y mod 3^{k} over 20 odd q >= k: {vals} "
           f"| predicted {target} | constant & correct: "
           f"{vals == {target}}")
+    assert vals == {target}, f"3-adic residue prediction fails at k={k}: {vals} != {{{target}}}"
 
 print()
 print("(ii) non-vacuity: post-tape window with a NONEMPTY block, access = 0")
@@ -83,3 +84,5 @@ for q in (1001, 1001 + mod):
     print(f"      hops: {[(h['r'], h['d'], h['g'], h['regime'], h['m>=2^g']) for h in hops]}")
     print(f"      NONEMPTY BLOCKS: {blocks}")
     print(f"      access payment over the window I_j-sum = {access}")
+    assert blocks, f"q={q}: expected at least one nonempty block in the window"
+    assert access == 0, f"q={q}: post-tape access payment must be 0, got {access}"

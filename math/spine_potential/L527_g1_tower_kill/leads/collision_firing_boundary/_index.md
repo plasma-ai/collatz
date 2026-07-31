@@ -14,28 +14,41 @@ desc: |
   uncountable all-rows family. WALL SIDE (THEOREM N, tail closed): free
   {100,010}-filler variants with positive entropy defeat universal
   exclusion at every row (sup_K Theta_w <= 2^64 + 1 on the sqrt witness,
-  no argued remainder). The residual is ENTROPY-INDEXED: height decides
-  nothing in either direction; the door bar for break_ledger_rate is an
-  entropy-side integrality law. L614's saturation word and the post-tape
-  pivot are untouched; L527 stays exactly as open.
+  no argued remainder). CARRIER, two levels: the fence's THEOREM 1/(F)
+  is THE carrier of the family kill -- Corollary 3 covers only the Pi
+  subfamily and fails on M+'s geometric members; M+'s own position and
+  peak estimates prove (F) directly ((3/2)lambda < 0.87745 < 1). STRATA
+  OF RECORD: the only exact partition of DIV*-and-H1 is C_fire vs C_res
+  by liminf H*(p(K))/2^K; Corollaries 3/4/5 are overlapping sufficient
+  killed cells, the exponential-height/positive-entropy cell has the
+  mechanism defeated memberwise with reach bounded numerically and NO
+  categorical fence (the every-K CAP consequence is withdrawn), the
+  critical faces stay open; C_res holds L614's computable saturation
+  word, C_fire the greedy strip witness by THEOREM Q. The residual is
+  ENTROPY-INDEXED: height decides nothing in either direction; the door
+  bar for break_ledger_rate is an entropy-side integrality law. L614's
+  saturation word and the post-tape pivot are untouched; L527 stays
+  exactly as open.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:30:52Z
-updated: 2026-07-30T22:38:26Z
+updated: 2026-07-31T02:49:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/evidence/_index|evidence/]]: Four exact-integer drivers, stdlib only, no arguments needed, exit 0
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/evidence/_index|evidence/]]: Five exact-integer drivers, stdlib only, no arguments needed, exit 0
 = green: main.py (52 checks) membership and firing on the sub-half
 rows; family_kill.py (118 checks) THEOREM M+'s position bound and
 firing at K up to 200 on four schedules through theta = 1;
 entropy_wall.py (15 checks) the free-filler wall with K_0 = 65 on
 the sqrt witness; n_tail.py (25 checks) LEMMAS T1/T2 closing the
-K > 90 tail.
+K > 90 tail; carrier_weld_check.py (26 checks) the two-level
+carrier weld with a live re-run of family_kill.py as its source
+audit.
 
 ***
 
@@ -48,6 +61,31 @@ band_to_digit_transfer lead, whose transfer identity is a different
 instrument).** [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]
 (tier 1) and [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 2) are cited at their live rows and not re-proved.
+
+> **Carrier.** The fence's THEOREM 1/(F) is THE carrier for this family's
+> kill. Corollary 3 is the Π-subfamily specialization, not the family's
+> carrier: the subsumption recorded on
+> [[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence]]
+> covers `W★` and the schedule family `𝒲` (`D ∈ Π`) — polynomial global
+> positional height plus quadratic complexity — and those hypotheses fail on
+> `M⁺`'s geometric members. For `D_0 = 22`, `D_{i+1} = D_i + ⌊D_i/2⌋` the
+> schedule is `M⁺`-admissible (`0 ≤ D_{i+1} − D_i ≤ D_i/2`) yet breaks Π's
+> eventual-unit-step clause at the first transition, and its block peaks
+> satisfy `H*_w(n_i) ≥ P_{r_i}(3/2)^{D_i} ≥ (3/2)^{D_i}` with `n_i = O(D_i)`
+> (filler bound `m_i < 5D_i/12 + 1` gives block length `L_i < (9/4)D_i + 4`,
+> and `D_{i+1} ≥ (3/2)D_i − 1` makes the geometric sum `O(D_i)`), so no
+> polynomial global height bound exists. THEOREM M⁺'s own position and peak
+> estimates prove (F) directly at the complexity address —
+> `log₂Φ_{w,M}(p_w(K)) ≤ (3/2)λ(K−1) + log₂M + 2log₂K + log₂log₂K + O(1)`
+> with `(3/2)λ < 0.87745 < 1` — which is the valid kill for the whole family.
+> The construction, DIV*/H1 membership, the uniform complexity bound and the
+> position/peak estimate remain this page's content; the kill's common form
+> of record is (complexity degree)·θ < 1 through (F).
+>
+> *Asymptotic warrant note:* `n_i = O(D_i)` consumes the filed greedy filler
+> bound; cite that bound, never the finite degree table, which is a shadow
+> (26 checks, zero failures, exact peak witnesses beating `n^A` for
+> `A = 1..20`).
 
 ## Setting
 
@@ -178,6 +216,82 @@ instrument that spends on ENTROPY, and the
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
 door's missing object inherits that bar.
 
+## The strata of record
+
+**The strata of record for `𝒞 = {w : DIV*(w) ∧ H1(w)}`, with
+`F_w(K) = H*_w(p_w(K))/2^K` (the fence's firing functional). Labels: tier 0
+throughout; every cell's warrant carries its conditionality inline.** The
+exclusion-law carrier (`height_complexity_collision`, consuming L260(T1),
+tier 2) and the fence's THEOREM 1/Corollaries INFORM — no cell asserts their
+content at a tier.
+
+> **(B1) The exact partition (unconditional, a dichotomy of the
+> functional):** `𝒞 = 𝒞_fire ⊔ 𝒞_res`, where
+> `𝒞_fire = {liminf_K F_w(K) = 0}` and `𝒞_res = {liminf_K F_w(K) > 0}`.
+> This is the ONLY exact partition the fence supplies. The named cells below
+> are overlapping SUFFICIENT subsets of `𝒞_fire` plus one fenced sub-part of
+> `𝒞_res`; they do not partition `𝒞`, and no refinement of (B1) follows
+> from them.
+
+| # | cell (exact hypothesis) | status | warrant, at its rung |
+|---|---|---|---|
+| 1 | `H*_w(N) = O(N^D)`, `p_w(K) = 2^{o(K)}` | in `𝒞_fire`, killed | fence Corollary 3 (tier 0 — informs), conditional on the exclusion-law rung |
+| 2 | `liminf_K p_w(K)/K < κ = 1/log₂(3/2) = 1.7095…` | in `𝒞_fire`, killed | fence Corollary 4 = the published Dubickas slope, positionally (same rung). Scope fact: H1 is UNUSED here |
+| 3 | `H*_w(N) ≤ c·2^{N^θ}`, `θ ∈ (0,1)`, `p_w(K) = o(K^{1/θ})` | in `𝒞_fire`, killed | fence Corollary 5 (same rung) |
+| 4 | exponential LOWER height (`Φ(N) ≥ 2^{γN}`) × positive entropy (`p(K) ≥ 2^{hK}`), `γ,h > 0` | mechanism DEFEATED memberwise; reach BOUNDED numerically; **no categorical fence** | the warrant of record below |
+| 5 | critical and uncovered faces — equality-order cases of `F`, the slope band `[κ, κ_H1?)`, and all of `𝒞_res` beyond row 4's hypotheses | OPEN | nothing; (B1) alone gives no envelope-class refinement |
+
+Row 5's slope band is the `κ_H1` boundary question, carried on
+[[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map]]'s
+GAP t2.
+
+**Row 4's warrant of record:** no categorical fence is claimed — the
+every-`K` CAP consequence (`Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K + 2` at every `K`)
+is withdrawn: finite localisation does not negate an existential firing
+condition, and family cardinality does not give memberwise complexity. What
+is proved: (a) the mechanism's universal exclusion is DEFEATED on an
+explicit member — THEOREM N's `sup_K Θ_w(K) ≤ 2^{64}+1 < ∞` (this page),
+whose entropy is constructed MEMBERWISE and whose `K`-range is closed at
+every `K ≥ 65` by T1/T2 with the finite range carried by
+`Θ_w(K) ≤ 2^K + 1`; and (b) the corrected eventual CAP law plus its reach
+bounds — rate ceiling `γ·2^h ≤ log₂(9/4) < 2` so `K_0 ≥ 3` always; every
+firing index in the window `(log₂(M·h_1 − 1), K_0(γ,h))`, `h_1 = H*_w(2)`,
+hence nonempty only if `M·h_1 < 2^{K_0} + 1` — the mechanism reaches only
+realizers of bounded scale (the summary form `M < 2^{K_0}+1` is the
+`h_1 ≥ 1` relaxation of this; `H(0) = 1` gives `h_1 ≥ 1` always, so both
+are true and the window form is the sharp one). Neither (a) nor (b) says
+any cell word is realizable or unrealizable.
+
+**Explicit inhabitants (the strata are not empty abstractions):**
+
+- `𝒞_res` contains an explicitly COMPUTABLE word:
+  [[g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
+  saturation word
+  ([[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall]]
+  (W3), with `log₂F(K) > K²/26.7 − K → +∞`) — the witness that walls every
+  descriptive demand law on the residual.
+- `𝒞_fire` contains the greedy strip witness (zero factor entropy,
+  one-sided margin, superpolynomial height): its placement is PROVED by
+  THEOREM Q on
+  [[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]
+  (`p_w(K) = O(K²)`) — a proof, not a measurement.
+
+**Sign-site line (the lens discipline):** the `+1` enters through the carry
+`C_N` feeding `H_w = P_N(1 + S_N)` via `S_N = C_N/3^{O_N}` (L601), and the
+exclusion comparison is made at `H*_w(p_w(K))` against `2^K`; H1 enters ONLY
+in the TENDING form through L577(E). A strata row that survives `C_N = 0`
+prices the ghost's data — rows 1–4 all consume the carry through `H_w`.
+
+Verification: rows 1–3 are one-line specializations of (F); the carrier
+weld and row 4's geometric witnesses are shadowed by
+`evidence/carrier_weld_check.py` (26 checks, zero failures, including a
+live re-run of `family_kill.py` as its source audit), all four
+source-battery legs behind row 4 and the inhabitants run green
+([[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas]]'s
+25, this page's wall 15 and tail 25, L614's `RESULT PASS`), and THEOREM Q's
+own shadow lives on the strip route (`strip_complexity_quadratic.py`,
+8 checks, zero failures).
+
 ## Evidence (computational evidence at exactly these scopes)
 
 - `evidence/main.py` (52/52): membership at `θ = 1/3`, `2/5`, irregular;
@@ -197,6 +311,12 @@ door's missing object inherits that bar.
   table at all eight `K` — choice-independence confirmed) and structural
   (`K = 40..210`); T2 exact to 210 + ratio lemma; the `1/3 ≥ 1/8`
   first-increment constant.
+- `evidence/carrier_weld_check.py` (26/26): the two-level carrier weld —
+  the logarithmic schedule in Π; the geometric schedule `M⁺`-admissible yet
+  breaking Π's eventual-unit-step clause at the first transition; exact
+  geometric peak witnesses beating `n^A` for `A = 1..20`; and a live re-run
+  of `family_kill.py` confirming its 118/118 with the GEO firing rows
+  (`K = 40, 100, 200`), against the stored `carrier_weld_results.json`.
 
 ## What this does NOT do (fences, load-bearing)
 

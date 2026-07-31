@@ -11,6 +11,57 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.3 (L393(a)+(b) lift + L683 disposition)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | — | $3.61 | detached; 730-file parent merge integration |
+| SYNC | ~$0.6 | $0.55 | |
+| PLAN | ~$5 | $4.01 | |
+| ATTACK | ~$30 (2h cap) | $12.48 booked | first attempt died exit 143 after 1825s UNPRICED; retry completed 1899s. 0.42× priced — third consecutive ~0.4× forced-lift data point |
+| CONVERGE | ~$15 | $10.40 | 0.69×; includes the unpriced L683 forward attack (the GT6Census weakening) |
+| RESOLVE | ~$8 | ≈$10–11 | over line: bought the third full re-gate + amended-module build/audit + the L683 chain the $260 spawn stands on — attack-charge spend, not padding |
+| REVIEW | ~$15 | ≈$12 at write time | audit probe + filing + battery + staging + fold + two radios |
+| MANAGE + COMMIT | $8 + $5 | pending | |
+
+**Base rates, updated:**
+
+- Forced kernel lifts: ~0.4× priced ATTACK holds for the third time
+  (L581-PI 0.41×, L582 0.32×, L393 0.42×). Price the next lift's ATTACK
+  at ~$15–20 nominal with a 2h cap, not $30+.
+- Verification legs (CONVERGE) ~0.7×; RESOLVE scales with the filing
+  decisions that must be independently rebuilt, not with attack size.
+- Spawn ledger 70.3: `l683o3` `--max-cost=260` to be committed at
+  MANAGE (post-REVIEW); l683's unspent ~$145 already returned.
+- ATTACK retries: one exit-143 death mid-run cost ~30min wall, $0
+  booked — size step timeouts for one retry, not more.
+
+## 70.2 (L581-PI lift + L582 triple landing)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $2.28 | detached |
+| SYNC | ~$0.7 | $0.49 | |
+| PLAN | ~$8 | $4.58 | deeper ground reads than 70.1 |
+| ATTACK | ~$35 (2h cap) | $14.51 (50.6m) | codex gpt-5.6-sol; full 938-line hypothesis-form lift |
+| CONVERGE | ~$15 | $14.66 (36.5m) | re-gate + walk + TWO new kernel modules (Clause326iii, GlobalCap) + L393 feasibility read — construction folded in at ~1× |
+| RESOLVE | ~$8 | ≈$7 | adjudication + measured L393(b) exp-bound probe |
+| REVIEW | ~$18 | ≈$11 at write time | audit probe + BOTH landings (L581-PI modules + L582 triple/pin) + battery + fold |
+| MANAGE + COMMIT | $5 + $5 | pending | |
+
+**Base rates, updated:**
+
+- Forced-conditional (hypothesis-form) lift ≈ **$45 own-thread
+  end-to-end** at ~0.4× priced ATTACK — statement design did NOT run
+  hot; the section-4 binding defaults (hypothesis at the card's
+  fence-sentence altitude, bridges proved inline) are what kept it
+  cheap. Price L393(a)+(b) ATTACK at ~$20–30, own-thread, no leaf.
+- Landing a staged triple under the pin grant ≈ **$3–5 of REVIEW time**
+  (copy + one-line edit + ledger + one build/audit cycle + battery).
+- Spawn ledger: l683 $200 committed; leaf reports $32.79 spent at its
+  dossier verdict — the wall verdict cost ~$35, not $200; unspent
+  tranche returns at wind-down.
+
 ## 70.1 (L582 lift, first iteration)
 
 | line item | priced | actual | note |

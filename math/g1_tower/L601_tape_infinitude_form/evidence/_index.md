@@ -48,8 +48,10 @@ cylinder/boundary reproduction plus the H1-weakening fence witness
   with `P_N`, `S_N` exact `Fraction`s from the word, checked against
   the iterated orbit at 120 prefixes for each of nine seeds
   (0 mismatches), and DIV* separating the two divergent-shaped
-  templates (log_2 magnitude rising without bound) from real
-  convergent orbits (bounded, ending below 1).
+  templates (log_2 magnitude strictly increasing across the four
+  sampled positions per K = 40 template, asserted — a finite check,
+  no unbounded claim) from real convergent orbits (bounded, ending
+  below 1).
 - `h1_implies_div_check.py` — the card note's sanity face: the
   depth-size bound `2^d | x+1 ⟹ x ≥ 2^d − 1` in exact integers, pd
   recurrence exhibited on real orbits (the kernel row

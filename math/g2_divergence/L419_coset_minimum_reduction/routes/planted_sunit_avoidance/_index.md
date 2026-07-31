@@ -54,6 +54,17 @@ a skeptic's brief plus a continued-fraction characterization; the exact
 mediant identity and the per-coset index-carrying design rule survive as
 instruments below.
 
+**Recorded negative certificate on the reopening condition's first leg
+(author-recorded, exact enumeration on the disclosed A,K <= 12 grid).**
+The nearest candidate extension -- the signed two-term family
+3^v |2^a - 3^b| widened to both signs, 3^v |2^a +- 3^b| -- covers the
+unconditional witness m = 35 and 232 of the 317 unplanted minima, but
+leaves 85 with no signed two-term representation within the grid.  So the
+two-term repair fails the reopening condition's exhaustiveness demand,
+and no family of two-term S-unit values can meet it: a qualifying supply
+classification needs members of a genuinely different shape.  The
+reopening condition stands unmet; this certificate saves the re-walk.
+
 **The planted supply (author-recorded, exact integers, disclosed
 caps).** Over the conductor grid D = |2^A - 3^K|, A, K <= 8 (42
 testable conductors): among coset minima below D/(2I) (I the subgroup

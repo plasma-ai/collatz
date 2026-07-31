@@ -1,0 +1,10 @@
+{
+  "accessible_divisor_rows": 32,
+  "elapsed_seconds": 12.87364441700629,
+  "prime_powers": 12,
+  "prime_powers_with_sampled_onset": 12,
+  "rungs": 8,
+  "rungs_with_exact_order": 4,
+  "rungs_with_sampled_onset": 4,
+  "smooth_comparables_inapplicable": 12
+}

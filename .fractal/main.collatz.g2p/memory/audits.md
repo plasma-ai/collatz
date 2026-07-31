@@ -891,3 +891,86 @@ or staged outputs during/after the fingerprint window is the
 recurring token hazard — compute the token only after every
 evidence-leg process has exited (the new standing rule beside the
 subagent-poll rule).
+
+## 4.12 — audit of the periodic-pattern kill chain (the combined theorem the central claim)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), effort xhigh — the attached
+REVIEW seat.
+
+Timestamp: 2026-07-31T02:15:56Z
+
+Central claim audited: **the combined theorem (candidate proof awaiting
+adversarial audit): no canonical all-odd tail in the gap-one depth-{1,2}
+corner grammar is eventually periodic with any supercritical depth pattern
+of period ≤ 14 — standing on the corrected periodic bridge (Claim C:
+sustainment ⟺ every base-2^S digit of (u−u*)/2 lies in the window Q_pi),
+the general reduced-denominator law (T1), the k-look-ahead count (T2), the
+orbit-cardinality criterion with its exact integer r-tail (T3/T4), and the
+exact per-(pattern, r) decisions (T5 + the C engine: 2,508 patterns, 2,163
+by criterion, 345 by decision, 327,083,139,247 states walked, zero
+survivors).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) Fresh re-run, this session, my own fourth
+implementation written from definitions only
+(`tmp/review_4_12/orbit_kill_fresh.py`): for the base instance
+pi=(1,2,2,2,2), r=0 it derives the window mask {1,4,7,10,13} from the
+mixed-radix block structure (not assumed), and prints ord_3299(2^14)=1649,
+-1 NOT in <B> mod 3299 (the predecessor's involution genuinely fails —
+the counting principle is what carries), 106 allowed states in (0,q) (all
+units — matching CONVERGE's instrumented 106 and RESOLVE's reference
+independently), counting bound 512 < 1649, and ZERO fully-allowed
+<B^{-1}> orbits over ALL of (0,q). Printed line: "VERDICT: REPRODUCED —
+kill confirmed". (ii) I walked T3's argument at its stated labels:
+absorption into (0,q) via max Q_pi < B/2 (the contraction's fixed point
+qB/(2(B−1)) < q), the in-(0,q) dynamics equal to ×B^{-1} mod q, and the
+full-orbit traversal forcing every state of a sustaining stream into the
+allowed set — sound; and T4's exact-integer monotone tail (LHS ×3^Delta
+vs RHS ×3^S per r-step, Delta < S) with RESOLVE's coverage patch (every
+r < r0 tested exactly — the patch closed a real gap its own first scan
+had). (iii) The chain's dependency honesty checks out: the theorem is
+capped at candidate rung BY ITS OWN GROUND (R3 §1–§2 and Claim C, tier-0
+candidates on tracked pages), the bridge carries three independent
+implementations (attack 4,000 states, CONVERGE cross-check, RESOLVE
+3,000 + 8/8 constructed-deep at the point of use), and the T6 leans at
+L=12/13 are declared row-exactly. Residual risk, recorded not refuted:
+the two big engine sweeps (75.3B + 251.8B states) are not reproducible in
+this seat's budget — they are validated by 444 reference pairs reproduced
+across two independent implementations, and the rung claims no more.
+Claim A's scope-lemma leg (a) carries an undischarged pullback-sign
+qualifier (band_to_digit_transfer clause (E)) — recorded on the
+verification-debt list; nothing in the surviving chain stands on it.
+
+Chain integrity: all three records carried the current `4.12` stamp;
+CONVERGE's and RESOLVE's model stamps match the deployed step pins
+(claude-opus-5, claude-fable-5); ATTACK's activity row does not attest a
+served model (schema has no model column) — the deployed pin is
+codex/gpt-5.6-sol and CONVERGE recorded the attribution honestly. No
+record failures this iteration.
+
+**Addendum (audited-state fingerprint).** Token:
+`0d8c49d78bf71a42eab511de9a92f94685c90f09`, computed at this
+iteration's COMMIT seat (the REVIEW session ended while the gate
+battery ran; no claim-bearing tracked surface moved between REVIEW's
+last write and this token — the interim writes were node-dir plumbing
+and memory, both excluded from the hash by construction, plus the
+battery's own idempotent regenerations which REVIEW's filings already
+reflected). Command, run from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate battery at this token: static gates green (ledger, wiki
+math/wiki/helm update+lint, ledger --check, reflint clean,
+display-gate passed) and all seven touched evidence legs green in
+full with printed claim lines read (L583 four-leg battery incl. the
+long ceiling leg; all_odd_archimedean_budget; the new
+general_orbit_cardinality_criterion gate; parity_transfer_law;
+shift_coordinate_constant2_kill; ess_sunit_window_kill;
+moved_corner_residue_pincer).

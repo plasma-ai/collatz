@@ -37,6 +37,15 @@ have exact counterexamples, and the counting shape is provably equivalent,
 in the regime that killed it, to the bare Zone-II head count the coordinate
 was introduced to control.  The surviving question is stated at the end.
 
+**Verification standing.**  An independent fresh-context adversarial pass
+covered the card, the five-probe evidence tree, and the sibling
+dlog-boundary paragraph: the mathematics survived on every component, two
+probe surfaces were refuted-as-stated on evidence gating (exits not bound
+to the printed verdicts) and are repaired in the present tree — the grading
+record with per-component verdicts, the quoted exhibit, and both graders is
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/grading_record|evidence/verify/grading_record]]
+(root countersign pending; no tier asserted).
+
 **Coordinate and dlog-anchor lattice.**  Use the pinned transport spine,
 indexed from 0:
 

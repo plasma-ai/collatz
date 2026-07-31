@@ -48,7 +48,7 @@ statement: |
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
 updated: 2026-07-30T02:55:00Z
@@ -146,14 +146,16 @@ R-1 is proved outright under that pass (the substitution
 immediate); R-2 is a valid composition conditional on L579(iv) — the
 pass's strongest counterattacks (the orbit-dependent choice `M = m_N`;
 the infinitely-often quantifier) failed — and the census totals
-reproduced on a disjoint direct-anchor route. The tier assertion stays
-gated on the verification of the consumed rows L577/L579, and the gate
-does not clear: L577's leg is met (the pooled dependency-ordered pass
-adjudicated L577 refutation-failed), L579's is not (that pass adjudicated
-L579's package refuted-as-stated on evidence and consequence surfaces; the
-consumed (iv) fragment survived the pass's independent rederivation, and
-L579's card is repaired) — the gate now reads: gated on L579's repaired
-card surviving a verification pass; this row stays tier 0. The consequence
+reproduced on a disjoint direct-anchor route. The tier assertion's gate is
+CLEARED on both legs: L577's leg is met (the pooled dependency-ordered
+pass adjudicated L577 refutation-failed; the ledger row holds tier 1),
+and L579's leg is met (the repaired card survived the repair-wave
+docket's isolated blind pass refutation-failed; the ledger row holds
+tier 1). This row's own independent fresh-context verification survived
+at the pin above (R-1 outright; R-2 as exactly the explicit conditional
+on L579(iv) it states), so the row is asserted tier 1 by the
+commissioning front — never by the author's seat — with the root
+countersign flagged on the radio. The consequence
 sentence is pinned to its colon clause's narrow reading in the statement. Row
 citations read live tiers: L379 tier 1 (fenced to hop identities), L577
 and L579 tier 0, L428 open (machinery citation).
@@ -169,13 +171,13 @@ and L579 tier 0, L428 open (machinery citation).
 - [x] Independent fresh-context adversarial verification (run at the pin
   above; survived — R-1 outright, R-2 conditional on L579(iv); the broad
   consequence sentence pinned to its colon clause's narrow reading).
-- [ ] Tier assertion: gated on L579's repaired card surviving a
-  verification pass (L577's leg of the gate is met: refutation-failed
-  under the pooled dependency-ordered pass).
+- [x] Tier assertion: both gate legs met (L577 refutation-failed under
+  the pooled dependency-ordered pass; L579's repaired card
+  refutation-failed under the repair-wave docket's isolated blind pass)
+  — asserted tier 1 by the commissioning front, root countersign
+  flagged.
 
 **Next:**
 
-1. L579's repaired card through a verification pass (the remaining leg of
-   this row's tier gate).
-2. Consumers: the door's exit-price pose (what does the exit hop pay, in
+1. Consumers: the door's exit-price pose (what does the exit hop pay, in
    which currency) composes against this card's regime facts.

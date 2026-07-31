@@ -1,0 +1,57 @@
+== verifier leg C1 ==
+C1 CORROBORATED: spine conductors, Q_k, rho_k, translate rule, and periods
+  detail: all exact pins agree for k=3,...,8; ceilings use bit_length and orders use complete prime factorizations
+  failing input: changing rho_5 from 63 to 62, or omitting the k=4 translate, fails an equality assertion
+C1 CORROBORATED: deep conductor factorizations used by the coordinate
+  detail: 15 root factors and 39 recursive factors pass complete-factorization Pocklington verification; every factor product equals D_k
+  failing input: altering any root factor, exponent, n-1 factor product, Fermat congruence, or gcd witness makes the fixture verifier fail
+C1 CORROBORATED: hover/supplemental origins and dlog-anchor offsets at k=3,4
+  detail: origin rows=[(3, 1, 2201, True), (3, 5, 5, False), (3, 11, 4952, True), (3, 29, 29, False), (4, 1, 1, False), (4, 7, 7, False), (4, 13, 4758132, True), (4, 73, 319433, True)]; anchor-count vectors are [36,12,36,12] and [68,68,56,56]
+  failing input: reversing sign priority, shifting every origin, admitting the nonunit q=5 at k=4, or using radius rho+1 changes a checked row
+C1 CORROBORATED: unit exclusions and optional mediant translate in value space
+  detail: (raw,final) anchor-value counts={3: (96, 96), 4: (136, 248), 5: (348, 662), 6: (574, 1090), 7: (848, 1614), 8: (1692, 3278)}
+  failing input: including a nonunit q or applying the translate at k=3 changes the checked value sets
+== verifier leg C2 ==
+C2 CORROBORATED: complete plus-hover odd-head census below D/64 and S1 witnesses
+  detail: binary long division gives exactly 14 heads; Zone-II values are 25@261, 47@1690, 73@779, 75@973 with distances 22,27,22,22
+  failing input: adding 23 to the expected census, replacing 25 by the Zone-I value 35, or changing rho from 17 makes an assertion fail
+== verifier leg C3 ==
+C3 CORROBORATED: gap lemma: distinct v-bad heads have cyclic distance at least v+1
+  detail: all 136 (k,j,v) rows at k=3,4 satisfy the exact inequality; the general parity/no-reduction derivation is recorded in the report
+  failing input: requiring gap at least v+2 fails on equality cells; changing strict 2^v*x<D to admit a boundary value also changes the checked inventory
+C3 CORROBORATED: the universal stronger S3 spacing demand is killed at k=4
+  detail: each key has the exact v=6 Zone-II pin {1: (7, 1302, 1309, 39959, 37187), 7: (7, 5800, 5807, 40217, 70211), 13: (7, 4353, 4360, 40149, 61507), 73: (7, 4625, 4632, 40101, 55363)}; every gap is 7<32
+  failing input: replacing the expected gap 7 by 8 or either direct power witness makes the exact tuple comparison fail
+== verifier leg C4 ==
+C4 CORROBORATED: S2 holds throughout its k=3,4 domain
+  detail: a fresh cyclic sliding-maximum computation checked 3984 (j,v,W) cells; per-rung largest observed M values={3: 1190, 4: 998998}
+  failing input: replacing the factor-two denominator 2^v by the raw denominator 2^(v+1) produces known failing cells; a zero bound also fails
+C4 CORROBORATED: S2 fails at each k=5,6,7,8
+  detail: exact certificates (x,v,W,bound)={5: (7, 37, 2, 1), 6: (7, 55, 2, 1), 7: (7, 72, 2, 1), 8: (11, 138, 2, 1)}; each has the three required Zone-II values and therefore M>=2>1
+  failing input: using anchor x=1 at k=5 makes all three values Zone I and fails the certificate, exactly the mutation used against author gating
+== verifier leg C5 ==
+C5 CORROBORATED: M=W*N^II in every stated k=5 deep-threshold cell
+  detail: Pohlig--Hellman prime-power lifting with CRT (no BSGS and no orbit enumeration) partitions 21 classes and checks 3150 (class,v,W) cells; pins={'v36_class7_W63': (126, 34, 63), 'v36_class13_W62': (62, 33, 62), 'v34_class11_W63': (315, 133, 189), 'v37_class7_W2': (2, 1, 2)}
+  failing input: moving any anchor by one offset, deleting a Zone-II head, or requiring the identity after inserting a Zone-I start fails
+C5 CORROBORATED: the S2-prime repair is false
+  detail: the PH/CRT leg finds 315 failing deep cells; in particular class {7,21}, v=36, W=63 has (M,S2,S2-prime) =(126,34,63)
+  failing input: replacing M=126 by 63 or removing head 21 makes the strict repair violation disappear and fails the pin
+C5 CORROBORATED: gap, shell, window/locality, and dead-reduction lemmas
+  detail: exact small-rung audit={'shell_rows': 144, 'gap_rows': 136, 'dead_reduction_failures': 9}; window union/decomposition is also realized by every PH/CRT deep cell
+  failing input: the false W-free cap N<=P/2^v fails in exactly 9 of the 136 enumerated rows, so expecting zero failures makes the leg fail
+== verifier leg C6 ==
+C6 CORROBORATED: base census completeness below 7153/64
+  detail: the inverse-doubling period closes after 1705 distinct values and contains exactly the card's 14 odd strict-threshold values
+  failing input: an expected fifteenth value, a missing listed value, or replacing 64*x<D by a mutated threshold fails the exact-set assertion
+C6 CORROBORATED: 2^370 is congruent to 13 modulo 7153
+  detail: exact modular exponentiation returns 13; the inverse stream places value 1 at doubling offset 370 and value 35 at distance 12
+  failing input: exponent 371 returns a residue unequal to 13
+== verifier leg C7 ==
+C7 CORROBORATED: the sibling dlog-boundary resolution paragraph's exact facts
+  detail: inverse long division verifies the pole, 35's Zone-I distance, and four corrected Zone-II witnesses; independent gap, S2, and PH/CRT legs verify the three shape kills
+  failing input: exponent 371, witness 35 as Zone II, gap 8, or anchor witness x=1 in the deep certificate each makes a named assertion fail
+== verifier leg author-gate ==
+C4/C5 REFUTED: the evidence note that main.py exits 0 only if all five probes pass
+  detail: two load-bearing inputs are corrupted: the k=5 S2 witness becomes the anchor 1 and rung-5 P becomes 1. Output explicitly says `CERTIFICATE VALID: False` and `2^P mod D = 2 (must be 1)`, yet labels both probes PASS, prints ALL PROBES PASS, and exits 0
+  failing input: WITNESS[5]=1 together with rung5_exact_deep P=1 in a fresh git-archive copy of the pinned artifact
+ZONE-II VERIFIER HARNESS: PASS (15 corroborations, 1 reproduced refutation)
