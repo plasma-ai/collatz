@@ -9,7 +9,7 @@ updated: 2026-07-31T07:15:58Z
 
 # state
 
-The pooled docket advances next to lot 5, the repaired L618 size-law addendum.
+The pooled docket advances next to lot 6, the carry-collapse wall package.
 
 Lot 1 is filed **refuted-as-stated** in `report/report.md`: its corrected
 \(m\ge92\) computation survived, but the pinned proof falsely states
@@ -77,6 +77,30 @@ The lot-4 repair shapes are to say “largest valuation,” correct one complete
 four-seam witness row, restrict every transport claim to \(k=2\) while keeping
 only arbitrary-width coalescence, and inline or independently grade the cited
 mixed-rung carrier.
+
+Lot 5 is filed **refuted-as-stated** on the repaired L618 size-law addendum,
+although its central mathematics and all named finite-evidence repairs survive.
+The disjoint exact route reproduces all 135 factor-two brackets, sandwiches,
+splitting identities, and valuations, both repaired base witnesses, the
+odd/perfect matching distinction, and the full wall fixture. The planted
+exception changes status and exits exactly 1; the present-files manifest and
+backend receipt are correct.
+
+Two independent defects decide the whole. The pool5 license had already named
+the F-cap's missing inventory: the page still quantifies “every configuration”
+and writes \(F=m2+\alpha m3\) without defining configuration, \(m2\), or
+\(m3\). Also, the size proof explicitly consumes L618(ii), while both frozen
+and verdict-time live ledgers record L618 as proved at tier 0, failing the
+verify contract's dependency clause. The default run reproduces every
+mathematical receipt field, but not `result.json` bytes because
+`elapsed_seconds` varies and no normalization contract is stated.
+
+The repair shapes are to define and prove (or remove) the F-cap inventory;
+derive the matching expansion locally or wait for an admissible L618 grade;
+canonicalize the receipt by excluding timing or state an exact normalization;
+and replace the ambiguous `O(3)` display by a proved hard error or honest
+\(O(1)\). The preserved runner is
+`harness/lot5_l618_size_law/run.sh`.
 
 Each lot harness lives at `harness/lot<N>_<slug>/`, has one `run.sh`, extracts
 the frozen commit itself, reruns author evidence, runs a disjoint attack, and

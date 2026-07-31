@@ -140,6 +140,21 @@ adjudicated.
   parent had already exited, and a post-kill census over the lot-4 scratch and
   author-engine patterns printed `none`. No result from that interrupted leg
   was adopted. The corrected full harness subsequently completed normally.
+- **Lot-5 continuation of the blind:** subscriptions remained `[]`. A passive
+  execute-start listing exposed one priority-3 parent acknowledgement, UUID
+  `28612D68`, saying only that the already-recorded seed discrepancies were
+  nonblocking and that there was no steering change. It was not a KILL/STOP,
+  was not marked read, supplied no artifact or proof information, and changed
+  no work. The later metadata-only listing showed the same sole arrival. No
+  subscription was added and no radio message was sent.
+- **Lot-5 committed-byte/process containment:** the complete L618 subtree, the
+  pool5 lot-6 license, frozen ledger, and frozen verify charter were extracted
+  from `5204a79c…` into `tmp/execute/frozen_91_5/`; the 20-file inventory and
+  hashes were printed before any engine ran. The mid-verdict outside-node
+  dirty-path filter printed nothing, `MERGE_HEAD` printed `none`, the merge log
+  remained empty, and the merge base remained exactly `5204a79c…`. The final
+  census over the author probe, disjoint engine, planted-exception probe, and
+  lot-5 scratch printed `none`.
 
 ## Lot 1(a) — Restatement
 
@@ -1298,9 +1313,290 @@ The pool5 report is refutation/license context, not a premise. No batch-internal
 citation cycle exists. The satisfactory ledger rows cannot cure the
 **refuted-as-stated** page surfaces or the candidate-carrier dependency.
 
-## Lot 5 — PENDING
+## Lot 5 — refuted-as-stated
 
-The repaired L618 size-law addendum has not yet been adjudicated.
+### Lot 5(a) — Restatement
+
+The frozen surfaces read for this lot were the complete
+`math/g0_cycles/L618_depth_m_collapse_identity/` tree, in particular
+`size_law_addendum.md` and all five files under `evidence/size_law_135/`;
+the pool5 license at
+`.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 6; the frozen
+verify charter and ledger; and the L618 claim/proof/author-evidence/adopted-
+keeper context. The only live surface was
+`git show main.collatz.g0:math/lemmas.md` for part (e).
+
+Let \(p_n/q_n\) be the convergents of \(\alpha=\log_2 3\), with digits
+\(a_n\) and errors \(\delta_n=p_n-\alpha q_n\). Put
+
+\[
+\begin{aligned}
+A_n&=\sum_{t=0}^{a_n-1}
+  3^{q_{n-2}+(a_n-1-t)q_{n-1}}2^{tp_{n-1}},\\
+B_n&=2^{a_np_{n-1}},
+\end{aligned}
+\]
+
+and define \(K_{r,r}=0,K_{r,r+1}=1\),
+\(K_{r,n}=A_nK_{r,n-1}+B_nK_{r,n-2}\). If \(N_{r,j}\) is the classical
+continuant of \((a_{r+2},\ldots,a_j)\) and the intended window sum is
+\(c_{r,j}=\sum_{n=r+2}^j a_n|\delta_{n-1}|\), the addendum asserts
+
+\[
+3^{q_j-q_{r+1}}2^{-c_{r,j}}
+ \le K_{r,j}\le
+N_{r,j}2^{c_{r,j}}3^{q_j-q_{r+1}},\qquad c_{r,j}\le4,
+\]
+
+and
+
+\[
+v_2(K_{r,j})=0,\qquad
+v_3(K_{r,j})=q_r[\,j-r\text{ even}\,].
+\]
+
+It also gives a conductor estimate, sufficient pass/fail conditions for the
+size clause, an upper-interval statement for the valuation-stripped cofactor
+\(T_{r,j}\), the repaired \((3,5)\) and \((2,4)\) base witnesses, a rescaled
+classical-continuant law, an F-cap/two-column “equivalent dual,” two exact wall
+fixtures, and a 135-pair evidence receipt.
+
+**Verdict: refuted-as-stated.** The central size, rescaled, valuation, base,
+and numeric-evidence repairs survived. The repaired whole nevertheless fails
+on three exact surfaces.
+
+1. The pool5 license expressly found that “every configuration,” \(m2\),
+   \(m3\), admissibility, and the shift inventory were undefined. The repaired
+   page still says, at `size_law_addendum.md:160-169`,
+   \(F:=m2+\alpha m3\) and “for every configuration”
+   \(F\le b_r=p_{r+1}+p_r-2\), without defining any of those quantified
+   objects or proving the bound. Thus one pool5-named surface was not repaired;
+   the advertised F-cap/equivalent-dual claim remains uncheckable.
+2. At `size_law_addendum.md:92-100` the growth proof explicitly begins “By
+   L618(ii)” and consumes its universal positive matching expansion. At verdict
+   filing, both the frozen and sanctioned-live ledger rows were
+   `L618 | ... | proved | 0`, with no stale marker. A load-bearing tier-0
+   premise fails report-contract part (e) outright.
+3. The standing paragraph unqualifiedly says the default reproduces the
+   committed artifact. A fresh default-parameter run reproduced `pairs.tsv`
+   byte-for-byte and every mathematical JSON field, but `result.json` was not
+   byte-identical: its committed `elapsed_seconds` value
+   `14.409275624988368` became `24.744001625018427` in the final full run.
+   No receipt-level normalization contract excludes that volatile field. This
+   is a narrow reproducibility-wording defect, not a numerical failure.
+
+The `O(3)` in the displayed M-formula also remains non-certifying. At
+\((r,j)=(11,13)\), exact integer comparison gives
+
+\[
+2^{24}q_{12}<q_{13}q_{14}<2^{25}q_{12},
+\]
+
+so the displayed main term exceeds the exact integer \(M\) by strictly between
+three and four bits. This refutes a hard “within three bits” reading; under
+standard big-O notation `O(3)` is merely an unspecified \(O(1)\), not a usable
+three-bit certificate.
+
+**Repair shapes (not executed):** define the configuration inventory,
+\(m2,m3\), admissible shifts, and prove the F-cap, or remove/demote the entire
+F-cap/equivalent-dual consequence; either derive the positive matching
+expansion locally from the displayed recurrence or wait until L618 itself has
+an admissible live grade; make the receipt canonical by excluding timing data
+or state and test an explicit normalization contract; and replace `O(3)` by a
+proved hard error (at least four bits for the displayed fixture) or honest
+\(O(1)\) language. Keep the surviving page and checker repairs unchanged.
+
+### Lot 5(b) — Audit-checklist verdicts
+
+#### Canonical modes
+
+1. **“Almost all” upgraded to “all”: survived after the evidence repair.** No
+   density claim occurs. The former 75/135 all-row overclaim is repaired:
+   `TARGET_JS=set(range(2,17))`, and both exact routes checked 135/135 rows.
+2. **Induction presupposing termination: not applicable.** The continuant,
+   matching, and valuation inductions are finite in \(n\).
+3. **Probabilistic/averaging heuristic as proof: survived.** Every deciding
+   size and valuation step is a positive-term identity or exact CF bound.
+4. **Circular use of a Collatz-equivalent statement: survived.** No orbit
+   termination or cycle exclusion is assumed. The L618 standing failure is a
+   dependency-grade defect, not circularity.
+5. **Exceptional sets dropped from density arguments: not applicable.** There
+   is no density argument; the three finite exception lists are explicit and
+   now gate status and exit.
+6. **2-adic conjugacy misuse: not applicable.** The page uses ordinary integer
+   valuations of \(K\), not a shift-space transport.
+7. **Finite verification overreach: survived for the central law.** The page
+   offers a symbolic positive-matching proof; the 135 rows are accurately
+   scoped to \(2\le j\le16\). The unproved F-cap is a missing quantified
+   argument, not evidence that the finite rows imply it.
+8. **Relaxed/averaged dynamics replacing actual dynamics: not applicable.**
+   No dynamical convergence is used.
+
+#### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No
+   axiom-system extension is classified.
+2. **Uniformity over an infinite family from finitely many instances:
+   refuted-as-stated on the F-cap only.** The \(c\le4\) law follows from a
+   uniform summable CF tail. “Every configuration” has no defined inventory or
+   proof, so the claimed F-cap uniformity is unsupported.
+3. **Consequence sentences are claim surfaces: refuted-as-stated.** The repaired
+   base-honesty sentence is exactly true, but the F-cap/equivalent-dual
+   consequence is unproved and the unqualified artifact-reproduction sentence
+   is false byte-for-byte. The upper-interval sentence survived through
+   \(j=16\) in the exact disjoint sweep; no universal proof beyond the page's
+   rescaled-law argument was inferred from that finite check.
+4. **Sequence quantifiers carry inventory bounds: refuted-as-stated.** The page
+   never defines the objects quantified by “every configuration,” exactly the
+   residual pool5 finding.
+5. **Reproducibility notes are claims: mostly repaired, with one residual
+   wording failure.** Coverage is 135/135; all three exception lists determine
+   exit status; the manifest hashes exactly `probe.py`, `pairs.tsv`, and
+   `result.json`; the backend is `gmpy2 2.3.1`; and default sign coverage is 18
+   conductors. Literal artifact identity fails only on volatile elapsed time.
+6. **Verdict words spelled in full: survived.** The verdict is
+   `refuted-as-stated`.
+7. **Certified-bracket functions fail loudly: survived.** Exact factor-two
+   comparisons raise immediately; an in-program alarm exits 124; and a planted
+   exception changes status to `exceptions` and exits exactly 1.
+8. **A harness leg with no failing input: survived.** Six verifier controls
+   visibly failed: planted exception, wrong hash, changed base constant,
+   reversed sandwich direction, tampered result, and changed matching term.
+
+The neighbouring ensemble-deduplication discipline is not applicable.
+Evidence-tests-its-own-clauses now survives for every finite receipt predicate
+but still fails for the F-cap and for byte-level artifact reproduction: neither
+has a page-coupled author leg.
+
+### Lot 5(c) — Weakest steps re-derived
+
+1. **Positive matchings give the two-sided law.** Each expanded unmatched term
+   is exactly
+   \[
+   3^{q_{n-2}+(a_n-1-t)q_{n-1}}2^{tp_{n-1}}
+   =3^{q_n-q_{n-1}}2^{t\delta_{n-1}},
+   \]
+   while a matched edge contributes
+   \[
+   B_n=3^{q_n-q_{n-2}}2^{a_n\delta_{n-1}}.
+   \]
+   A path matching partitions \(r+2,\ldots,j\) into singletons and adjacent
+   pairs, so the powers of 3 telescope to \(q_j-q_{r+1}\). Its total binary
+   slip has absolute value at most
+   \(c_{r,j}=\sum_{n=r+2}^j a_n|\delta_{n-1}|\). The number of expanded
+   positive terms is the ordinary continuant \(N_{r,j}\). Consequently the
+   slightly stronger lower bound
+   \[
+   N_{r,j}3^{q_j-q_{r+1}}2^{-c_{r,j}}
+   \le K_{r,j}\le
+   N_{r,j}3^{q_j-q_{r+1}}2^{c_{r,j}}
+   \]
+   holds. Since \(|\delta_{n-1}|<1/q_n\),
+   \(a_n|\delta_{n-1}|<1/q_{n-1}\), and
+   \(q_{k+2}\ge2q_k\), the two parity tails sum to less than 3. Thus the
+   page's slots 3.3 and 4 are conservative.
+
+2. **The two valuations require different extremal matchings.** Every \(A_n\)
+   is odd with exact \(v_3(A_n)=q_{n-2}\); every \(B_n\) is even and prime to
+   3. Hence \(A_nK_{r,n-1}\) is odd and \(B_nK_{r,n-2}\) is even, proving
+   every \(K\) odd. For \(v_3\), the bases are 0 at depth one and \(q_r\) at
+   depth two. At odd depth the two recurrence summands have valuations
+   positive and 0; at even depth they have valuations greater than \(q_r\) and
+   exactly \(q_r\). Strictly unequal valuations preclude cancellation and
+   prove the stated alternating law. The repaired example is exact:
+   \(A_3A_2=153\) is the unique odd term, \(B_3=64\) is the distinct perfect
+   matching and 3-adic minimum, and \(K_{0,3}=217\).
+
+3. **The rescaled law and repaired base witnesses.** Setting
+   \(\kappa_{r,n}=K_{r,n}2^{p_{r+1}-p_n}\) turns the recurrence into
+   \[
+   \kappa_{r,n}=a_n^*\kappa_{r,n-1}+\kappa_{r,n-2},\qquad
+   a_n^*=2^{\delta_{n-1}-\delta_n}
+          \sum_{t=0}^{a_n-1}2^{t\delta_{n-1}}.
+   \]
+   The same reciprocal-denominator tails bound the accumulated digit
+   perturbation by \(7/q_{r+1}\), yielding the displayed rescaled estimate.
+   Direct exact construction gives
+   \[
+   4K_{3,5}=812529386124876
+   <420491770248316829=|D_5|
+   \]
+   and, after exact valuation stripping,
+   \(4T_{2,4}=1996<7153=|D_4|\). Thus both page repairs are correct. Neither
+   derivation defines \(m2,m3\) or entails the F-cap; calling that cap an
+   equivalent dual is the earliest unsupported transition.
+
+### Lot 5(d) — Strongest refutation attack
+
+The attack first compared every pool5-named kill with the repaired bytes. The
+matching and base sentences were repaired exactly; sandwich coverage is now
+all 135 rows; exception lists gate the exit; the manifest has exactly the three
+payload entries and correct hashes; default sign coverage is restored; and the
+backend version is in the receipt. The comparison nevertheless found the
+pool5 F-cap/inventory finding unchanged at lines 160–169. It then applied the
+strict dependency rule and found L618 itself still at live tier 0. Either
+finding independently fixes the whole-lot verdict at `refuted-as-stated`.
+
+The strongest mathematical attack failed. The author probe printed 18 exact
+conductor certifications, `pair_count: 135`, three empty exception lists, the
+wall fixtures, and status `complete`. The separate L618 core engine printed all
+16 PASS rows and `ALL 16 CHECKS PASSED`. The verifier then discovered the CF
+digits from a 220-digit Decimal logarithm, certified every decision by exact
+unimodularity and integer-power signs, constructed each \(A_n\) as its literal
+positive monomial sum rather than the author's conductor quotient, and applied
+path-continuant matrices. It independently checked 135/135 factor-two brackets,
+135/135 \(c=4\) sandwiches, 135/135 splitting identities, and 135/135 exact
+valuations, and reproduced
+
+\[
+(\operatorname{bits}K_{11,14},b_{11},
+\operatorname{bits}(2^{b_{11}}K_{11,14}),
+\operatorname{bits}|D_{14}|,\text{excess})
+=(16609676,301992,16911668,16785897,125771).
+\]
+
+Disjointness is structural: the frozen probe hardcodes the digit prefix, forms
+\(H_n\) by exact division by \(D_{n-1}\), and advances one scalar recurrence
+per \(r\); the verifier discovers the prefix independently, forms the expanded
+monomial sum directly, and uses continuant matrices. It imports no target
+module. Agreement therefore cannot share a bad target helper or quotient-
+divisibility bug.
+
+The preserved command is:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot5_l618_size_law/run.sh
+```
+
+The fresh full run printed all six `CONTROL_FLIP ... observed` rows. In
+particular the docket-mandated synthetic sandwich exception printed
+`status: exceptions` and exited 1. The runner ended
+`VERDICT_SURFACE refuted-as-stated` and
+`LOT5_RESULT PASS (verdict witness reproduced: refuted-as-stated)`.
+
+### Lot 5(e) — Dependency check
+
+The sanctioned verdict-time read was
+`git show main.collatz.g0:math/lemmas.md` at parent commit
+`1e851280c914a128a068a7a82fccfd129f5d9e4b`; its SHA-256 was
+`c043e3278164b2deaee0271ccf42725418f1af5dc452ef94394430dc09c51000`.
+The relevant rows have no stale marker.
+
+| Row | Use | Frozen standing | Live standing |
+| --- | --- | --- | --- |
+| L618 | Universal positive matching expansion explicitly consumed at lines 92–100 | proved, tier 0 | proved, tier 0 |
+| L372 | Standard-ladder context inherited by L618; not directly invoked as an addendum premise | proved, tier 1 | proved, tier 1 |
+| L375 | L618 context; not directly consumed by the size proof | proved, tier 2 | proved, tier 2 |
+| L5/L118/L167 | Expressly described as assembly fences, not proof premises | proved, tier 1 | proved, tier 1 |
+
+Part (e) fails under the current reading because L618(ii) is load-bearing and
+L618 is below tier 1. There is no same-batch L618-core row in this six-lot
+docket, hence no batch-internal rescue and no citation cycle. The verifier's
+finite reconstruction proves the recurrence and matching arithmetic on the 135
+receipt pairs; it does not re-audit the whole universal L618 identity package
+or change its ledger standing. A future admissible L618 grade would clear this
+dependency obstruction but would not define the page's F-cap or repair its
+receipt-normalization wording.
 
 ## Lot 6 — PENDING
 

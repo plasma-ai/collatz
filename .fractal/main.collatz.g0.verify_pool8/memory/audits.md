@@ -364,3 +364,100 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T10:16:11Z — 91.5
+
+**Central product:** the lot-5 verdict in `report/report.md` — the repaired
+L618 size-law addendum (`size_law_addendum.md` + `evidence/size_law_135/`)
+adjudicated **refuted-as-stated** (survivor scope: the central size, rescaled,
+valuation, base-witness, and numeric-evidence repairs), with the preserved
+harness `harness/lot5_l618_size_law/` and six planted controls.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from artifacts re-derived and re-run fresh (auditor scratch
+`tmp/audit/`, captures `tmp/audit/harness_rerun.log`,
+`tmp/audit/planted_exception_audit.log`):
+
+- **Contract check, clause by clause:** Lot 5(a)–(e) complete against the
+  frozen charter (`wiki/nodes/verify.md`, auditor's own extraction) —
+  restatement in the verifier's words; all 8 canonical modes + all 8 named
+  patterns item-by-item with not-applicable filed as verdicts; three weakest
+  steps re-derived (positive matchings, dual-valuation extremal matchings,
+  rescaled law + base witnesses); strongest attack exhibited with exact
+  witnesses and the preserved rerun command; (e) dual-read frozen + live.
+  Verdict words spelled in full; Lot 6 stub PENDING. Nothing missing → not
+  void.
+- **All three refutation witnesses verified against frozen bytes** (fresh
+  `git archive` extraction, auditor's own, 20 files): (1) the F-cap surface —
+  `F := m2 + alpha m3` at `size_law_addendum.md:163` is the page's sole
+  occurrence of `m2`, with "for every configuration" and no inventory or
+  proof, and the pool5 license names exactly this surface (pool5 report
+  lines 2240–2242: "m₂, m₃, admissibility ... not defined anywhere ... not a
+  checkable quantified claim as filed") — an unrepaired pool5-named surface;
+  (2) the page's load-bearing "By L618(ii)" derivation opener is verbatim on
+  the frozen page, and the L618 ledger row is `proved | 0` (tier 0, no stale
+  marker) in BOTH the frozen ledger and the auditor's own sanctioned
+  `git show main.collatz.g0:math/lemmas.md` read — live parent tip
+  `1e851280c914a128a068a7a82fccfd129f5d9e4b` literal-matches the report's
+  stated verdict-time tip; (3) the unqualified "the default reproduces the
+  committed artifact" sentence is verbatim at page line 38, and the fresh
+  harness run reproduced the elapsed-only byte mismatch
+  (`result_equal_except_elapsed=true result_byte_equal=false`).
+- **Secondary witness hand-checked:** the O(3) bracket at (r,j)=(11,13) —
+  2^24·q₁₂ = 1,865,659,973,632 < q₁₃·q₁₄ = 2,017,927,255,769 <
+  2^25·q₁₂ = 3,731,319,947,264, log₂ ratio ≈ 24.113 — verified by the
+  auditor's own exact-integer computation (q₁₂,q₁₃,q₁₄ =
+  111202, 190537, 10590737).
+- **Load-bearing evidence re-run fresh:** the preserved command
+  (`bash harness/lot5_l618_size_law/run.sh`) exited 0 printing AUTHOR_REPRO
+  PASS, MANIFEST PASS (exactly `pairs.tsv,probe.py,result.json`),
+  PAGE_ARITHMETIC PASS (both repaired base witnesses exact), the two
+  refutation legs visibly (`REFUTATION F_CAP_UNDEFINED`,
+  `DEPENDENCY_REFUTATION` with frozen/live tier-0 rows), the disjoint
+  engine's independent CF discovery with exact signs and 135/135 on all four
+  check families, the exact (11,14) fixture tuple
+  (16609676, 301992, 16911668, 16785897, 125771), all six
+  `CONTROL_FLIP … observed` rows, `VERDICT_SURFACE refuted-as-stated`, and
+  `LOT5_RESULT PASS (verdict witness reproduced: refuted-as-stated)`.
+- **Docket-mandated gate verified independently:** the auditor rebuilt the
+  planted-exception mutant from the extracted `probe.py` using run.sh's own
+  patch and ran it directly: `status: exceptions`, EXACT_EXIT_CODE:1.
+- **Report-killer hunt:** no leg passes regardless — `expect_flip` fails the
+  whole run on a non-flipping control (NOT_OBSERVED → exit 1), the page legs
+  read the extracted page bytes (`--page` mutants flip), and the attack is
+  exhibited (page quotes + license quotes + ledger rows + exact arithmetic),
+  all reproduced by the auditor. Gates green
+  (`bash <node>/scripts/test.sh`: "steward gate battery: all green").
+- **No tracked-text correction needed:** the corpus surface is untouched;
+  the verdict refutes nothing that tracked files assert.
+
+**Calibration notes for the next PLAN (not defects in this verdict):**
+
+1. The execute-start passive inbox listing used `--json --body` and thereby
+   exposed the parent acknowledgement's procedural body ("no steering
+   change; proceed lots 5–6"; UUID `28612D68`, priority 3, not KILL/STOP,
+   not marked read). The report's independence section discloses the
+   exposure and its content honestly; RECORD.md names the exact flag. The
+   verdict's evidence chain (frozen bytes + sanctioned live ledger read) is
+   independent of that message. For lot 6: passive listings should stay
+   metadata-only (no `--body`) to keep the seal's letter as well as its
+   spirit; COMMIT's outbox line should carry the disclosure to the
+   commissioning parent.
+2. The inbox arrival (message id 1619, UUID `28612D68`) is logged for the
+   independence section; the seal otherwise held (subscriptions `[]`, no
+   merge, base unmoved at `5204a79c…`).
+
+**Fingerprint (recorded after all writes):** token
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-blob hash: the
+claim-bearing corpus surface has no tracked diff and no untracked files
+outside the excluded node tree and memory). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
