@@ -164,3 +164,24 @@ by a third route (last-letter-first reconstruction plus direct integer
 replay), confirming the stated author/verifier structural
 disjointness. The defects are adoption-surface defects, not
 mathematical ones.
+
+## Pool-7 record reconciliation
+
+Pool 7 froze the L582 record at pin
+`9b36b5b9bea603d9a4b19902368e6f029dd66905` and returned
+**refuted-as-stated** on the record only: at that freeze, the adopted bundle
+still named no second grader and carried no durable verdict-bearing
+commissioning/grading record. The underlying all-word completion theorem and
+its executable mathematics survived that audit.
+
+That defect is recorded, not erased, but it is mooted for the standing tier by
+the later mainline adoption commit
+`009a3af42b189bd38eb6cf0a99a102c5c69b9313`. That commit adopted the
+652-line non-author `evidence/verify/fidelity_report.md`, whose overall verdict
+is `fidelity-confirmed` for the whole statement frozen at
+`5b452fa9fb5e61463189df82519fdd0ab2ec0603`, and paired it with the existing
+kernel triple `Collatz.L582.statement` / `.claim` / `.refutation` on the
+standard axiom trio. Thus the current tier-2 warrant does not rely on the
+defective pool-2 grading phrase attacked by pool 7: it relies on the kernel
+triple plus the later adopted, named non-author whole-statement fidelity audit.
+No statement repair or tier change is owed by the pool-7 verdict.

@@ -1,0 +1,35 @@
+{
+  "G_mass_ceiling_fraction_of_budget": 0.0,
+  "G_mass_certified_interval": [
+    0,
+    0
+  ],
+  "G_mass_log2_fsum": 0.0,
+  "H_mass_ceiling_fraction_of_budget": 6.4882553368341445e-15,
+  "H_mass_certified_interval": [
+    2054003,
+    2114648
+  ],
+  "H_mass_log2_fsum": 2084081.238381169,
+  "arithmetic": "exact Python integers; binary64 only for displayed log sums",
+  "completed_D": 100000,
+  "corner": {
+    "A": 325919355854421968365,
+    "K": 205632218873398596256,
+    "budget_bits_A_minus_74": 325919355854421968291
+  },
+  "elapsed_seconds": 358.73565166600747,
+  "max_G_bits": 0,
+  "max_H_bits": 605,
+  "nontrivial_G_count": 0,
+  "nontrivial_G_rows": [],
+  "nontrivial_H_count": 60645,
+  "prefix_20000_digest_expected": "00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218",
+  "prefix_20000_digest_reproduced": "00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218",
+  "requested_D": 100000,
+  "scope": "Order/mass bookkeeping only. Repetitions at multiples are retained. The H ledger controls distinct-prime radical mass, not prime-power multiplicity. No carry phase or containment conclusion is tested.",
+  "stop_reason": "range",
+  "universal_sum_d_ceiling": 5000050000,
+  "wall_seconds_bound": 1800.0
+}
+PROBE_OK

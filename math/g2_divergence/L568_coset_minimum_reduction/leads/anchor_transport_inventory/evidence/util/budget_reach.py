@@ -12,7 +12,13 @@ ONE-SIDED collar.  Reach <= |Lambda| * (rho_k + ceil(log2(B+1)) + 1).
 from __future__ import annotations
 
 import sys
-from math import ceil, gcd, log2
+from math import gcd
+
+
+def ceil_log2(n: int) -> int:
+    """Exact ceil(log2(n)) for n >= 1, by bit length -- no floating log
+    participates in any committed value (fleet precision convention)."""
+    return (n - 1).bit_length()
 
 SPINE = [(3, 2), (5, 3), (8, 5), (19, 12), (27, 17), (46, 29),
          (65, 41), (84, 53), (149, 94)]
@@ -46,7 +52,7 @@ def main() -> int:
         orbit[x] = len(orbit)
         x = 2 * x % d
     period = len(orbit)
-    rho = ceil(log2(d * dp))
+    rho = ceil_log2(d * dp)
     print(f"rung {SPINE[3]}: D={d} D_prev={dp} origin={inv} period={period} rho={rho}")
 
     labels = []
@@ -101,7 +107,7 @@ def main() -> int:
     for k in range(3, 8):
         dk, dpk, kkk = COND[k], COND[k - 1], SPINE[k][1]
         lam = 2 * len([q for q in q_set(k) if gcd(q, dk) == 1]) * kkk
-        rk = ceil(log2(dk * dpk))
+        rk = ceil_log2(dk * dpk)
         pk = ORD2[k]
         bound = lam * (rk + 1)
         need = pk / lam - rk

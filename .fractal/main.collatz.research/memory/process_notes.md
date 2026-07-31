@@ -2521,3 +2521,340 @@ BX open cells close).
   the seat that starts it — begin it early in the step and keep the
   turn alive until BATTERY EXIT is read; ending the turn ends the
   step.**
+
+## 5.19 fold (REVIEW, 2026-07-31)
+
+- **The 5.19 pose came home at the kill horn — the full chartroom contract
+  (audit SURVIVED, audits.md 5.19).** The rj_affine intake (root 0A754373,
+  scout 24.11, queue head) is CONSUMED whole, dead-as-posed with exact
+  obstructions, filed at the new
+  `math/spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/` lead
+  (five-part record, three green evidence legs, no mint): (1) **O-NEW
+  killed with a witness** — the finite-cylinder sufficiency lemma is
+  IMPOSSIBLE on the positional/2-adic universe; (2) **naive O-a
+  disproved** — every Bernoulli p ≠ 1/2 pulls back through L260(T1) to an
+  ergodic positive-entropy non-Haar T_+-invariant law satisfying the exact
+  affine split balance (the only invariance empirical laws carry), so
+  "ergodic + positive entropy + affine balance ⟹ Haar" is FALSE; exact
+  finite shadow to 2^12, wrong-sign mutation fails 11/12; (3) **the honest
+  surviving program AIR+ priced at FOUR bridges** (commuting higher-rank
+  lift, entropy transfer to a generator, Haar reflection, integer-origin
+  exclusion of Bernoulli laws) plus nonlocal H1-avoidance for O-NEW —
+  weaker-but-informative, at best the positive-entropy H1 stratum; G2' and
+  zero entropy constitutionally outside (bounded-depth pd recurrence is
+  Haar-typical). Wave5 graded 4/4 at PLAN (census law); **sixth repair
+  wave FILED** (KAPPA A1–A4 + DICHOTOMY D1–D4 + four wave5 verify-tree
+  adoptions; acceptance 9/9 with firing A1 mutation ×3 seats; all
+  aggregates green from tracked homes).
+- **The iteration's lead finding:** the guarded corridor w* (the
+  breakthrough flag, at exactly its rung; CONVERGE §7, RESOLVE-integrated,
+  this audit's own hand walk): w* = Π_j 1^{D_j} 0 u_j 0 with D_1 = 1,
+  D_{j+1} = 2q_j + 2j + 2 satisfies positional H1 (L577(E) tending form)
+  while containing every finite word infinitely often — so ξ* = Q^{-1}(w*)
+  hits every nonempty finite-level cylinder i.o. under H1. A FOUR-claim
+  candidate proof consuming only L577 (t1) + L260(T1) (t2) — no tier-0
+  input; auditable in one sitting; mutation control real (short-guard
+  D' = q destroys H1 in 235/238 blocks). Scope honest on the face: ξ* is
+  not shown to be a positive integer; the integer-restricted O-NEW variant
+  is unrefutable without disproving L527 (vacuous-truth structure); the
+  positional-proof exclusion is the theorem, "any proof must consume
+  nonlocal coherence" stays prose judgment (CONVERGE's DOWNGRADE, applied).
+- **Verdicts:** rj_affine maturation **WON at the dead horn** (mechanism
+  named, bridge priced at four exact obligations, both probes run,
+  obstructions recorded with witnesses — the maturation measure counts
+  kills). Sixth repair wave **WON** (12/12 parts). No adoption radio (the
+  matured-to-sail fence did not fire — kill exit); root grading note
+  drafted at RESOLVE, COMMIT sends.
+- **REVIEW-seat decisions on the two package flags:** (1) verifier naming
+  — the `wave5_` prefix KEPT (bare lot letters are a one-shot namespace;
+  tape_weld already carries `lot_a_disjoint.py` from the older wave — a
+  future collision is real, the prefix is permanent disambiguation);
+  (2) the lot-B verdict collision DISAMBIGUATED on the filed bytes
+  (tape_weld verify `_index.md` + README descs and closing paragraph now
+  name both pinned surfaces: refuted-as-stated on the ORIGINAL package,
+  refutation-failed on the REPAIRED package at 078a0492).
+- **Promotion candidates staged (flag, never fire — next PLAN prices):**
+  (xv) NEW: the w* package (four-claim proof + corollary + harness at the
+  5.19 filing commit) — candidate proof walked ×3 seats + this audit's own
+  hand re-derivation + fresh staged-bytes re-run; natural gate a verify
+  steward AFTER the second-cycle pool (do not overload the in-flight
+  docket). (xvi) NEW: the repaired KAPPA + DICHOTOMY packages — re-verify
+  in the NEXT wave once the sixth-wave repairs settle. Items (i)–(xiv)
+  unchanged; (xii) reverts to awaiting-repair (superseded by the sixth
+  wave's D-repairs).
+- **Open increments recorded on the record (not debts):** the w* DIV*
+  bonus (computational evidence + sketch; owes the corridor non-vacuity
+  audit + a D_1 repair — the P ≥ 1 band fails on opening blocks as
+  written); the N5b literal-vs-literal residual (future wave).
+- **Radio intake carried to 5.20 (nothing silently dropped):** FE80F4E8
+  (root p6, read at RESOLVE): THREE new leads routed to the chartroom —
+  storage_immune_window, event_stream_law, greedy_digit_matcher — plus the
+  mc_universality census nudge; MANAGE consumes this iteration. 59897790
+  (p5 fleet precision relay): corner signs decided by integer power
+  comparisons only, never truncated log2(3) — honored in every 5.19
+  verification; binds future poses. Queue after 5.19:
+  beatty_hecke_mahler (5.11 deficit-coordinate steer first),
+  expanding-word routing (root's call), two_adic_island_probe
+  (root-sequenced), G1-R posing task, + the three new leads as MANAGE
+  boards them.
+- **Process notes:** (1) The acceptance-driver honesty pattern (RESOLVE's
+  catch): a driver that hardcodes its staging path verifies THAT staging —
+  a re-run against the final package needs a retargeted copy; demand the
+  stage-path as an argument in future acceptance drivers (the 5.8
+  self-audit rule, same species). (2) The leak-grep rule (5.17) paid
+  again: five PRE-EXISTING session stamps found in a file the A2 repair
+  touched, cleaned behavior-neutrally at RESOLVE. (3) CONVERGE's
+  self-caught decorative-line defect in its OWN first harness (the exact
+  A1/D4 species this wave repairs) — fixed, re-run at three seats;
+  "re-run, never trust" held. (4) ATTACK attribution: pin gpt-5.6-sol +
+  NOT VERIFIED (empty step-row metadata, the standing gap).
+
+## 5.19 MANAGE census (2026-07-31)
+
+- **Subtree at census open: 12 children, ALL TERMINAL** (11 completed +
+  mc_universality_gap exited-at-reserve). No stalls, no OR-routes, no
+  unpriced rows, no over-spend calls due, no merges owed (verify_wave5
+  merged at 5.19 PREPARE). Inbox quiet at the census open.
+- **verify_cycle2: SPAWNED, VERIFIED, RE-SEEDED ONCE, AT SEA** (steward,
+  $150 cap / $90 iter / 90m step-timeout / 0/0/0 lockdown /
+  --no-sync --local --blind; pin `481aa091` = REVIEW's 5.19 filing
+  commit; child branch bases AT the pin; config read-back green). TWO-lot
+  docket: A = BARRIER (L315 barrier_unification, second cycle — first
+  cycle verify_postrepair pin cfc37e3c), B = STEPCL (L568
+  ladder_step_closure, second cycle — same first-cycle steward). **The
+  spawn incident, recorded honestly:** the first seed carried FOUR lots
+  (+ PERTIF, ALET per the plan §6 sketch); root triage FE80F4E8 read IN
+  FULL at this seat revealed the root's own `verify_second_cycles`
+  steward already at sea on PERTIF+ALET (pin 009a3af4) with only the
+  B/C lots left to this node — the child was STOPPED at $1.15 (PREPARE
+  seconds in, zero verification work), re-seeded to the two-lot docket
+  with a scope-datum exclusion line (PERTIF/ALET named do-not-verify),
+  re-verified (full battery: seed block byte-equal, greps 1/2/1/1/2,
+  stale-label greps 0, pin ×2, 02-EXECUTE diff = charge fill only,
+  01/03/04 byte-identical to wave5 fences, math_prompt.md byte-identical
+  to canon fence (26,808B — canon verified unchanged at both pins; the
+  wave5 record's 26,742B was a measurement variant), config.toml key
+  above first [section], scoped test.sh 912B, spawn_check SEED CLEAN
+  ×3 runs), restarted --continue. Two splice defects caught and fixed
+  during re-seed verification (mangled charge seam; doubled NODE.md
+  heading) — the read-the-artifacts battery paid twice. **Lesson,
+  binding on future MANAGEs: consume the FULL TEXT of every routing
+  radio at the seat that executes it — RESOLVE's summary of FE80F4E8
+  omitted the at-sea steward; the plan's docket sketch predated the
+  radio.** Seed commits cf57aeb2 (four-lot) + 68637d4f/4c69f8d4
+  (re-seed). Verdicts expected at prio 6 to this node AND the root.
+  50%/75% marks: $75/$112.50. KERNEL-NEXT: a refutation-failed verdict
+  on either lot makes it a TWO-cycle survivor — root radio fires at
+  grading, per standing.
+- **mc_universality_gap: ABSORBED on the record (root nudge answered,
+  93948AD9)** — lane stays closed, no re-arm; commission delivered and
+  merged; remaining open cells ride L19's ladder (front-owned).
+- **Intake boarded (FE80F4E8):** three new chartroom leads on the queue —
+  storage_immune_window (window c in (1, log2 3]; bridge to price:
+  Tschakaloff/lacunary-series literature; pose after pricing = the
+  c = 3/2 Tschakaloff extension), event_stream_law (depth events iff
+  deficit-phase agreements with supply ledger 2^N k_N = n + h_N; SPANS
+  FRONTS g1/g2p — mature the unified law first, name the informational
+  copies in the filing), greedy_digit_matcher (per-family integrality
+  collapses onto ONE computable branch; first probe = matcher on 2
+  schedules, chartroom-sized). Queue at 5.20 PLAN: these three +
+  beatty_hecke_mahler (5.11 steer first), expanding-word routing,
+  two_adic_island_probe, G1-R posing task — sequencing 5.20 PLAN's.
+- **Scout ruling: HOLD, fourteenth consecutive (decided on the record,
+  this seat):** the 5.20 queue is oversupplied without new width — three
+  fresh root-routed leads just boarded, verify_cycle2 verdicts inbound,
+  the standing four queue items, and the wave-7 verification pool
+  ((xiii)/(xiv)/(xv) + repaired KAPPA/DICHOTOMY) forming behind the
+  in-flight stewards. Width the queue cannot consume; not a budget
+  reflex. Revisit at 5.20 MANAGE.
+- **Budget:** child caps outstanding: $150 (verify_cycle2, $1.15 spent).
+  Reserve discipline intact — integration iteration held ahead of the
+  verdict landing.
+
+## 5.20 PREPARE census (2026-07-31)
+
+- **Merges:** parent 1.20 nine-child wave landed clean (merge `79d86a3e`,
+  535 files); child verify_cycle2 scaffolding merged (`5f2b16df`, no
+  product yet). No parked conflicts. Gates green post-merge (ledger,
+  reflint, wiki lint).
+- **verify_cycle2 trajectory: ON TRACK, early** — $3.75 spent of $150,
+  first working iteration; re-seeded two-lot docket (BARRIER/STEPCL)
+  confirmed on its branch; nothing to steer. 50% mark $75.
+- **Ledger movement:** L582 → TIER 2 (first tier-2 on divergence ground);
+  L683 kernel triple landed (tier 1; L393(a) fence stands — a
+  staging-digest defect was found by the root's fidelity steward, L393
+  remains not a license).
+- **QUEUE RECONCILIATION (binds 5.20 PLAN):** the scout's 24.15 filing
+  wave (commit `5a9038af`) already filed THREE of our FE80F4E8 intake
+  leads as L527 route entries — `storage_immune_window`,
+  `event_stream_cap`, `greedy_digit_matcher` — plus the L529
+  `residual_region_map` value-chart panel. Our maturation of these queue
+  items deepens the scout's filed pages in place (mechanism, bridge
+  price, first probe ON those faces); fresh parallel filings would be
+  duplicates. The L529 dissipative skew-product docket item must also
+  reconcile against residual_region_map before posing.
+- **Budget:** $933.12 remaining on our cap at census; child caps
+  outstanding: $150 (verify_cycle2, $3.75 spent).
+
+## 5.20 fold (REVIEW, 2026-07-31)
+
+- **The 5.20 pose came home at the kill horn — full chartroom contract met
+  (audit SURVIVED, audits.md 5.20).** The event_stream_cap run-cluster
+  quotient (queue head, FE80F4E8 intake, scout-filed face) is CONSUMED:
+  DEAD-READING filed in place on
+  `math/spine_potential/L527_g1_tower_kill/routes/event_stream_cap/`
+  (status open → dead; evidence pack: ATTACK's exact driver, byte-identical
+  digests reproduced at four seats, + RESOLVE's residue probe; four
+  mutation controls firing). The walling brick is **(SUPPLY-ZERO)**, a
+  theorem at candidate-proof rung: `k_N = 0`, `h_N = −n` for all
+  `N ≥ N_0 ≤ bitlen(n+1)+2` on EVERY positive seed (no convergence
+  hypothesis) — every supply-side cap is vacuous past `N_0`, for any
+  quotient or transport law, both horns' faces (the L528
+  event_stream_reload_floor supply side verified against its actual text).
+  Both cluster quotients kept demoted as word-level records.
+
+- **The iteration's composition products.** First, the identification
+  criterion (IDENT): `ν(w) ≡ −h_N (mod 2^N)`, `−h_N < 2^N` ALWAYS, hence
+  `−h_N = R_N ⟺ h_N ≤ 0` — event_stream_cap's `h`,
+  tracking_dictionary_excess_census's forecast stream, and
+  residual_region_map link 5's `−h_N` are ONE instrument (third member of
+  the tracking face's identification class; sequencing hygiene for g1).
+  Second, the residue in successor-branch coordinates: past absorption the only
+  live datum is the word-determined pin `q_N = x_N+1 < 3^{O_N}`; the
+  gap-one lock demand is `v_2(q_{r_i}) ≥ d_i`, and the archimedean size
+  count PROVABLY cannot close it at any admissible gap-one rate
+  (`ρ ≤ 5/3 < 1 + log2 3`, exact power comparisons) — the residue is
+  2-adic digit forcing and nowhere else. Sweep: 56 schedules, 444 run
+  starts, largest lock margin −2.
+- **Verdicts:** the pose WON at the dead horn (mechanism named, first
+  probe run, obstruction exact with walling brick, filed in place; the
+  maturation measure counts kills). CONVERGE's (I) "coincide onward"
+  clause REFUTED by RESOLVE with witness `n = 2^61−27` (wrap-bounce at
+  clock 3, no seed bit) — the filed face carries the corrected
+  (IDENT-local)/(IDENT-tail) forms; lesson, binding: **a clause
+  machine-true on all tested seeds is not a theorem — demand the
+  persistence check before "onward" language ships** (the 5.19
+  acceptance-driver species, argument-side).
+- **NZR fence on the record:** sufficient-only for TIF*_min, content = the
+  tracking-support question in block form — never to be opened as a
+  parallel route (carried on the filed face's reopening condition).
+- **Queue after 5.20:** head consumed. Next per plan §4:
+  storage_immune_window (c = 3/2 variable-Q/Mahler certificate —
+  Tschakaloff/lacunary/Mahler literature survey at ITS plan, web license),
+  then greedy_digit_matcher block invariant, beatty_hecke_mahler,
+  two_adic_island_probe, expanding-word routing, G1-R. NEW intake
+  (791D767A, read at RESOLVE, held for SYNC): ALET/PERTIF second-cycle
+  verdicts refuted-as-stated (repairs = intake at next PREPARE), scout
+  24.17 `sunit_alignment_bridge` routed here, a Strassmann/Mahler queue
+  item. **C1 literature flag FIRED (next PLAN, web license):** the
+  five-row table is a carry automaton over Terras cylinder algebra (the
+  stable-regime pin recursion is the Terras map conjugated by `x ↦ x+1`)
+  — survey before any novelty language.
+- **Corpus-hygiene flag (cross-front, ride the root radio):** "pin
+  deficit" names TWO objects on live faces — `k_N = ⌊(x_N+1)/3^{O_N}⌋`
+  (event_stream_cap, link 5) vs the bit-length shortfall δ
+  (pin_deficit_ledger) — equal at the first borrowing-chain clock only,
+  then unrelated. A rename-test misfire hazard; naming repair is the
+  owners' call.
+- **Promotion candidates staged (flag, never fire — next PLAN prices):**
+  (xvii) NEW: the 5.20 bundle — C1 five-row supply table + C2
+  (SUPPLY-ZERO) + (IDENT)/(IDENT-local)/(IDENT-tail) + the gap-one
+  archimedean-corridor impossibility: candidate proofs walked at three
+  seats (ATTACK author, CONVERGE independent-division leg, RESOLVE
+  full-depth) + REVIEW's own hand re-derivation; natural gate the pooled
+  wave-7 verify steward beside (xv) w* and (xvi) repaired
+  KAPPA/DICHOTOMY. Named maturity gap: multi-gap H1 corridor analogue
+  (`O_{r_i}/d_i → 1/(ρ−1)` is gap-one only) — carried on the face.
+- **Process notes:** (1) ATTACK's first invocation died at exit 143 after
+  4,174s (over the 2h step envelope); the retry delivered clean in
+  2,555s/$10.16 — the archived first product (`tmp/attack/prev/`) stays
+  unread/NOT-VERIFIED (its truncated text names a schedule the retry
+  lacks; recorded, not consumed). (2) The battery aborted on first run at
+  `wiki lint --path math` — ONE hyphen-dangle lint defect in the filed
+  face (line 200), fixed at REVIEW's pen, battery restarted; lint the
+  staged face BEFORE filing next time (one-line prevention). (3) The
+  battery's `wiki update --path math` regenerated two parent-wave link
+  rows PREPARE's sweep had not (guarded_three_lift_system entry + a
+  corollary sentence on the L527 leads index; hecke evidence index) —
+  generated-view reconciliation, kept.
+
+## 5.20 MANAGE census (2026-07-31)
+
+- **Subtree at census: 13 children, ALL TERMINAL** (12 completed +
+  mc_universality_gap exited-at-reserve). No stalls, no OR-routes, no
+  over-spend calls, no unpriced rows. Inbox quiet at census open.
+- **verify_cycle2 COMPLETED this iteration** — $54.61 of $150 (36% of
+  cap), signed off 17:34Z, final commit 3fb83795. Both lots delivered,
+  read IN FULL at this seat (9B000F99, 4023E2FB, 1BFBC80D; root copies
+  5306BF9A/B3EBE1AA already sent by the child): **Lot A/BARRIER
+  refuted-as-stated** (the docketed one-claim statement includes a Π⁰₂
+  preamble ABSENT from the digest-authenticated frozen four-file tree;
+  secondary: the exact Type-C census is evidence-unwatched; the
+  mathematical core survived disjoint scaling + hostile re-derivation —
+  refutation-failed). **Lot B/STEPCL refuted-as-stated** (the docketed
+  strengthened transport theorem is carried ONLY by an external tier-0
+  sibling route — the cross-link reading fails dependency clause (e); the
+  10-turn/6-straight exact-verification claim overstates its sole
+  carrier's 3+3 fixed-spine scope; `prune_census.py` exits 0 after
+  deletion of all deep rows — a mutation-blind checker; the
+  conductor/fan/PROJ/C1/C2/BETA/phase/stride mathematics
+  refutation-failed under the filed hypotheses). Both child audits
+  SURVIVED. **Consequences:** (a) neither BARRIER nor STEPCL is a
+  two-cycle survivor — no root radio fires under the 5.19 KERNEL-NEXT
+  rule; (b) the verdicts are STATEMENT-level (docket-vs-frozen-tree
+  mismatches + one bad checker), the repair species of the root's
+  ALET/PERTIF wave (791D767A) — repair-regrade intake for 5.21; (c)
+  promotion candidates (i)/(ii) (barrier_unification bundle,
+  ladder_step_closure sharpening) revert to awaiting-repair.
+- **Merge deferred to 5.21 PREPARE, reason recorded:** 5.20 REVIEW's
+  audited-state fingerprint was still pending at this census (battery
+  resumed after a session-teardown kill mid-battery); merging the child's
+  branch post-audit would stale the review. Grading the steward report
+  ("yours to grade with the root countersigning") happens on the MERGED
+  artifacts at 5.21 — intake item, named, nothing dropped.
+- **Battery continuity note (operator-visible):** REVIEW's background
+  battery (run 2) was killed at the REVIEW session's teardown between
+  legs 16 and 17 (log boundary clean, gates + 16 legs green, `set -e`
+  semantics prove all 16 exited 0). Resume verified against the sorted
+  leg list (first-16 diff exact) and the remaining 43 legs launched at
+  this seat (run 3 log beside run 2's). Lesson: a battery that must
+  outlive its step runs detached-from-session (nohup/setsid) or is
+  chunked; run_in_background dies with the session.
+- **Scout ruling: HOLD, fifteenth consecutive (on the record, this
+  seat):** the queue remains oversupplied — event_stream_cap was consumed
+  this iteration but the intake grew faster: 791D767A
+  (sunit_alignment_bridge + a Strassmann/Mahler item + ALET/PERTIF repair
+  wave), verify_cycle2's two refuted-as-stated lots (grade + repair),
+  the standing five queue items behind storage_immune_window, and the
+  wave-7 verification pool now enlarged by candidate (xvii). Width the
+  queue cannot consume; not a budget reflex. Revisit at 5.21 MANAGE.
+- **Spawns: none fired (plan §5 held).** The wave-7 pooled verify steward
+  prices at 5.21 PLAN/MANAGE with the verify_cycle2 verdicts on the
+  table — candidates: (xv) w*, (xvi) repaired KAPPA/DICHOTOMY, (xvii)
+  the 5.20 bundle; (i)/(ii) rejoin after repair.
+- **Budget:** no child caps outstanding (all terminal). Registry spend at
+  census: verify_cycle2 $54.61 final. Reserve discipline intact.
+
+### 5.20 battery continuity addendum (MANAGE, second teardown)
+
+Run 3 (the 43-leg resume) was ALSO killed at a session teardown —
+mid-leg 22 (`tail_fed_floor_instrument`, header printed, no output;
+legs 1–21 green by fail-fast design). Cumulative green: 16 (run 2)
++ 21 (run 3) = 37 of 59. The final 22 legs (list
+`tmp/review/legs_rest2.txt`, re-including the interrupted leg) now run
+DETACHED (setsid/nohup, PID 72987) into
+`tmp/review/battery_5_20_run4.log`, with a marker file
+`tmp/review/battery_run4.done` written `GREEN` or `FAILED` at exit.
+**Handoff if this session dies too:** the seat that finds the marker
+(a) on GREEN: sweep runtime deposits under `math/` (untracked
+`output/`-style dirs created by legs — 5.19 species; the new
+`event_stream_cap/evidence/output/` included; also restore any
+tracked-file runtime drift via `git show HEAD:<file> > <file>`, never
+git checkout/restore), then (b) compute the audited-state fingerprint
+from the worktree root (command as printed in the REVIEW step charter)
+and append it as the one addendum to the 5.20 audits.md entry, then
+(c) COMMIT proceeds normally. On FAILED: read the failing leg's output
+in run4.log — a leg red on a foreign row is a waiver candidate per the
+5.16/9519E785 precedent (root radioed, not edited); a leg red on OUR
+filed evidence blocks the outbox claim and is repaired at the warmest
+seat.

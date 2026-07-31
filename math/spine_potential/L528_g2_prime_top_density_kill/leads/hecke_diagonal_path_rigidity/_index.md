@@ -97,10 +97,12 @@ statistic). With the shortcut prefix
   `A = Σ 1/x_k`. Hence `m^R(g_k) → 0` at least exponentially,
   `{k : m^R(g_k) ≥ ε}` is finite for every `ε`, and every weak-* limit
   of the Cesàro empirical measures is the **zero** measure: total escape
-  of mass, no probability limit to hand a classification theorem. The
-  thick phase is transient and short: `m^R(g_k) ≥ 1/2` forces
-  `k ≤ (log₂(n+s_k)+1)/(1 − log₂3/2)` — `O(log n)` steps, a vanishing
-  fraction of any prefix.
+  of mass, no probability limit to hand a classification theorem. For each
+  fixed divergent orbit the thick phase is finite. Writing
+  `A(n)=Σ_{x_k odd}1/x_k`, the proved bound is
+  `k ≤ [log₂n+log₂(1+(A(n)/3)e^{A(n)/3})+1]/(1−log₂3/2)`.
+  L683 gives pointwise finiteness of `A(n)`, not a uniform bound in `n`, so
+  no uniform `O(log n)` estimate is established.
 
 **The escape-shaped reading, which the recorded design rejected, is the
 correct one.** Escape is exactly what happens; what is false is the
@@ -120,14 +122,14 @@ the shortest vector, `log₂ m^R(g_k) = (a_k/2)·log₂3 − k + log₂(n+s_k)`
 is affine in `(a_k, k)` plus the bounded shadow, exactly the information
 the odd-density drift observable (L31) already carries.
 
-The full elementary argument — all four conventions, the exact decay
-data, and the `O(log n)` thick-phase bound — is
+The full elementary argument — all four conventions, the exact decay data,
+and the pointwise thick-phase bound with its explicit `A(n)` dependence — is
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/receiver_dichotomy|receiver_dichotomy]];
 its runnable checks are `evidence/receiver_dichotomy_probe.py` (sentinel
 `KILL_RECORDED_RECEIVER_ALL_FOUR_CONVENTIONS`),
 `evidence/left_right_separation.py` (sentinel
 `LEFT_RIGHT_SEPARATION_PASS`), and `evidence/thick_phase_length.py`
-(sentinel `THICK_PHASE_IS_O_LOG_N`).
+(sentinel `THICK_PHASE_DEMONSTRATION_ONLY`; finite-orbit demonstration only).
 
 The +1 is not ignored: it enters as rho_{k+1} = 3 rho_k + 2^k at an odd
 shortcut step, checked at every executed prefix with a firing sign

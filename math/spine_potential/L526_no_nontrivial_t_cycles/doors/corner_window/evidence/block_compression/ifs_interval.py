@@ -125,4 +125,12 @@ with localcontext() as ctx:
         )
         + "\n"
     )
-    sys.exit(0 if covers else 1)
+    # exit-determining quoted rows: the covering verdict AND the page's
+    # occupancy count (the depth-91 error row is the REFUTED absorbing-tail
+    # bound -- printed for the record, deliberately NOT a passing gate; see
+    # the page's Lemma D verdict block)
+    quoted_ok = (cells == 1200537821090292886602)
+    if not quoted_ok:
+        print(f"  QUOTED-ROW CHECK: FAIL -- cells {cells} != page's "
+              f"1200537821090292886602")
+    sys.exit(0 if (covers and quoted_ok) else 1)

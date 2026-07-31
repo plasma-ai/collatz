@@ -21,8 +21,8 @@ The recommended 70.7 shape is therefore a claim-local exact floor certificate
 in parallel with the prefix/tail algebra, followed by one rigid L619 triple;
 do **not** first lift all of L230/L370/L371.
 
-This dossier reads the live row at `math/lemmas.md:461`; that row says tier 0
-and is authoritative even though a radio described later audit activity.
+This dossier reads the live `| L619 |` row of `math/lemmas.md`; that row says
+tier 0 and is authoritative even though a radio described later audit activity.
 
 ## Exact target and notation normalization
 
@@ -104,10 +104,14 @@ could close.
 
 ### Missing
 
-There is no `Collatz.L230`, `Collatz.L370`, `Collatz.L371`, or
-`Collatz.L619` source/declaration in `lean/` or claim row in
-`lean/Manifest.json`.  Thus no imported theorem currently carries the
-closing-price provenance, certified corner floor, or L371(i) identity.
+At the time this preflight was authored there was no `Collatz.L230`,
+`Collatz.L370`, `Collatz.L371`, or `Collatz.L619` source/declaration in
+`lean/` or claim row in `lean/Manifest.json`, so no imported theorem
+carried the closing-price provenance, certified corner floor, or L371(i)
+identity.  This still holds for L230/L370/L371.  It no longer holds for
+L619: the stage-1/stage-2 lift landed `namespace Collatz.L619` with
+`statement`/`claim` and an `L619` claim row, so the rerun commands below
+now print L619 hits by design — read `../l619_core/` for that surface.
 `l619_inventory.log` records the exact search and the resident declaration
 sites; rerun its checks with:
 
@@ -244,9 +248,14 @@ bash .fractal/main.collatz.kernel/tmp/attack/verify_l619_evidence.sh \
 `l619_evidence_run2/VERDICT.txt`, `l619_evidence_run2/run.log`, and
 `l619_evidence_run2/output/result.json` record 16/16 PASS, including 163,840
 small-orbit identity checks and an exhaustive audit of 32,764 Boolean words /
-458,748 prefixes through length 14.  The copied source and corpus source both
-have SHA-256
-`e071f539f8be2dbec4f8da3a2df2bbded5c8aec0125414f4fbe0b42e40ff4e5d`.
+458,748 prefixes through length 14.  Those outputs correspond to an earlier
+source revision (historical SHA-256 prefix `e071f539…`), not the current driver.
+At the HEAD this dossier prepares for audit, the corpus source
+`math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/main.py` has
+SHA-256
+`117b2f5ab60a33c3ef4a69f83ce77b06480df2dffbca61a33ab107fbbc283f24`;
+its later exit-determining repair means the historical outputs do not certify
+it.  Re-run the current claim evidence leg for current computational evidence.
 This is **computational evidence only**: it does not certify the huge corner
 floor in Lean and finite tail tests do not prove the all-length swap theorem.
 

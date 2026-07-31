@@ -154,6 +154,16 @@ the audit ceiling — further confirmation routes to KERNEL verification (Lean),
 never a third audit; the verify pool re-aims at repair regrades, new mints, and
 kernelization support; two-cycle survivors become kernel targets.
 
+**The one-time push exception, the sponsor's words verbatim:**
+
+> Just do it now as the exception to the rule
+
+Scope: a single sponsor-ordered push of local `main` to `origin/main`
+(2026-07-31, in session, on the sponsor's direct request "Can you push any local
+commits to main?"). The standing prohibition is unchanged before and after:
+pushes stay forbidden; the pre-push refusal hook was removed for the one push
+and reinstated immediately after; no node ever pushes.
+
 **The no-hedging ruling, the sponsor's words verbatim:**
 
 > The goal should be to solve the conjecture inside $100K -- whatever maximizes
@@ -186,28 +196,33 @@ record; caps re-set via `node config set`, confirmed old → new):
 
 | lane                                                         | cap (USD)  |
 | ------------------------------------------------------------ | ---------- |
-| g0 front                                                     | 7,700      |
-| g1 front                                                     | 9,000      |
+| g0 front (sponsor blanket +1,500)                            | 9,200      |
+| g1 front (concentration re-arm; +6,000 realization earmark)  | 15,000     |
 | g2p front (incl. converted tranche + released mod-2 earmark) | 13,500     |
-| research (chartroom)                                         | 3,800      |
+| research (chartroom)                                         | 4,500      |
 | scout (crow's nest)                                          | 2,496      |
 | steward opening docket #1                                    | 150        |
 | root own-deck allowance                                      | 3,500      |
-| root verify pool (standing)                                  | 3,300      |
+| root verify pool (standing)                                  | 3,750      |
 | port-program lane (the keyhole)                              | 5,000      |
 | port scout (sponsor-authorized)                              | 700        |
-| kernel lane (KERNEL-NEXT lifts)                              | 1,500      |
-| **armed total (root `--max-cost`)**                          | **50,246** |
+| kernel lane (KERNEL-NEXT lifts; Phase-2 (b) extension)       | 2,000      |
+| digit-forcing door program (sponsor-armed, concentration)    | 3,000      |
+| **armed total (root `--max-cost`)**                          | **61,446** |
 
-The g0/g1/g2p rows and the root total above are reconciled to the live registry
+The front rows and the root total above are reconciled to the live registry
 read-backs (`fractal node list` caps; root `config.json` max_cost) — the
-captain-side raises (g0 6,200 → 7,700; g1 7,000 → 9,000; g2p 9,500 → 13,500 on
-the released mod-2 earmark; root 43,146 → 46,246 → 50,246) executed via
-`node config set` ahead of this table. RESIDUAL FOR THE CAPTAIN'S TRUE-UP: the
-row-sum reads 50,646 — 400 above the armed root cap — matching the verify pool's
-400 margin draw; whether that draw rides inside a lane row or the margin note is
-the captain's pen to fix. First-mate clerking only; no cap was changed by this
-edit.
+sponsor's concentration approval (33CB3FC3 approved in full, send 6431FFE8: g1
+9,000 → 15,000 with +6,000 earmarked to the realization lane; the root door
+program 3,000 armed; g0 7,700 → 9,200 under the blanket; root 50,246 → 61,446)
+executed captain-side, with the kernel Phase-2 extension (1,500 → 2,000) and the
+three fidelity/regrade stewards (450, drawn from the verify pool, raising its
+standing row 3,300 → 3,750) executed first-mate-side via `node config set`.
+RESIDUAL FOR THE CAPTAIN'S TRUE-UP: the row-sum reads 62,796 — 1,350 above the
+armed root cap — the prior 400 verify-pool margin draw plus the 450 steward wave
+plus the 500 kernel extension, all drawn from the tabled re-arm margin; whether
+those draws ride inside lane rows or the margin note is the captain's pen to
+fix. First-mate clerking only beyond the named `node config set` executions.
 
 Tabled, never armed: the re-arm margin (6,500 — 400 drawn to the verify pool
 under the KERNEL-NEXT policy, the two-cycle survivor fidelity audits) and the

@@ -5,9 +5,11 @@ desc: |
   valid tight coordinate sequences is cut out of the raw product of residue
   rings by conditions each mentioning at most two rungs and each decidable in
   O(1) arithmetic, so a keyhole-side statement need not quantify over the
-  image of the seed map. A single rung (A,0) already attains the ladder
-  optimum, so the two-rung anchor construction is not minimal under the rung
-  definition as filed. And the whole near-injectivity regime is exactly the
+  image of the seed map. A single rung (A,0) attains the ladder optimum
+  among raw-window rungs, but the rung definition of record carries K >= 1
+  and excludes it -- the (A,0) family is the bookkeeping exhibit behind
+  that ruling, never an admissible ladder. And the whole near-injectivity
+  regime is exactly the
   regime Q = 1, where the window discards at most one bit -- the pinned
   transport spine has Q from 6 to 478, so no decoder of this kind exists
   there. Exhaustive stdlib certificates are executable beside the page.
@@ -45,8 +47,9 @@ rungs \((A_j,K_j)\) with \(A_1<A_2<\cdots\) and \(D_j=\lvert
 ## 1. The ladder optimum is attained by one rung per height
 
 **Proposition.** For every \(A\ge2\) the rung \((A,0)\) — conductor
-\(D=2^A-1\) — is admissible (odd, \(1<D<2^A\)) and tight (\(2^{A-1}<D\), so
-\(Q=1\)), and
+\(D=2^A-1\) — satisfies the raw window constraints (odd, \(1<D<2^A\)) and is
+tight (\(2^{A-1}<D\), so \(Q=1\)) — NOT admissible under the rung definition
+of record, which carries \(K_j\ge1\) (the ruling below) — and
 
 \[
 r_{A,0}(R)=
@@ -67,9 +70,10 @@ at \(R=0\) and \(2^A-R\) for \(1\le R<2^A\). Reducing modulo \(D=2^A-1\):
 injective on \([2,2^A)\) and never takes the value \(0\). \(\square\)
 
 Taking heights strictly increasing, the single-rung family
-\(\{(A,0)\}_{A\in\mathcal A}\) is admissible, satisfies (LC) (tightness gives
-\(\ell\le Q+1=2\), so \(\ell_j+\ell_{j+1}-2\le2<2^{A_j}\)), and is faithful on
-\(\mathbb Z_2\setminus\{0\}\).
+\(\{(A,0)\}_{A\in\mathcal A}\) satisfies the raw window constraints and (LC)
+(tightness gives \(\ell\le Q+1=2\), so \(\ell_j+\ell_{j+1}-2\le2<2^{A_j}\)),
+and is faithful on \(\mathbb Z_2\setminus\{0\}\) — a bookkeeping family
+outside the admissible class of record.
 
 **Consequence, stated as a dichotomy.** Either the Question-3 optimum is
 attained by one rung per height — so \(L^{*}\) and any two-rung anchor

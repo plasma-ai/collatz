@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T14:17:28Z
+updated: 2026-07-31T18:32:39Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -116,6 +116,25 @@ outright, covering Q=3^n with explicit exponents. Fill-in lower
 bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/_index|endpoint_height_reach/]]: The non-lift selection hatch is priced, not opened: within the
+completion-reading semantics, reading a v-zero-run closer at
+inverse endpoint h forces the reading word's 2-adic seed to carry
+a one bit at position h, so a word of height l reads only inside
+ONE one-sided interval anchored at the word's own dlog phase -- a
+forward collar with |Lambda| = 1 and radius the orbit's archimedean
+height.  The height and lift budgets are provably incomparable
+(exact witnesses both ways); the reading splits into a
+residue-FORCED band inside the rung block and a surgically FREE
+band above it; and the readable catalog equals the v-bad states of
+the initial completion window, with nonemptiness decided by the
+ODD-restricted window minimum (boundary counterexamples pinned).
+Window continuity of the T-map makes dyadic-scale visits MANDATORY
+for every divergent orbit at every rung at or above its minimum
+height, and at those visits the whole read set is determined by
+the rung residue alone -- no functional, no selection freedom --
+with an exhaustive residue census at the base rung.  Tier-0
+author-recorded.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
 2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE
 class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
@@ -125,6 +144,16 @@ conductors. Fence: the fitted polylog zero-run coefficient 2 is
 FALSE beyond 64 bits (exact witness at d = 5); Bugeaud-Laurent
 Theorem 3 gives a certified per-prefix cap but retains log(m),
 hence no offset-uniform polylog law.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/import_triviality_frontier/_index|import_triviality_frontier/]]: The triviality frontier for counting-shaped analytic imports at
+S-unit conductors, term-matched to published theorems at primitive
+conductors: per-factor Burgess is the deepest published
+selection-shaped control and still dies strictly before the deep
+regime at every recorded rung; the p_max^(1/4) display is refuted
+at mixed cells and the corrected bar is lower, so the import bar
+strengthens.  Carries the generic-demand refutation record: 330
+distinct argmin exponents over the 475 exact Zone-II heads at
+(27,17), one ladder-union hit.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
 recurrences as step data. The fan closed form determines the
@@ -168,6 +197,21 @@ substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional/_index|orbit_selection_functional/]]: A canonical non-lift completion-reading relation for L568 anchored
+events, and its exact boundary.  A word seed's inverse-cylinder
+tape is compared with the periodic L568 digit completion at the
+carriage/dlog phase; the resulting nonnegative score vanishes
+exactly on local completion-reading, and the score uses the
+carriage lift only to recover event identity, never as a
+threshold.  At (19,12) one positive word selects exactly the four
+recorded Zone-II v=6 closers, and that zero set is disjoint from
+the anchor lattice, from cyclic Zone I, and from the forward
+budget collar at radius rho -- so a sublevel set of a non-lift
+selector need not be budget-reachable.  The same word reaches 1,
+and current-rung sheet scores fail cross-rung coherence, so local
+completion-reading is not residual-orbit reading: a global
+admissibility gate remains necessary.  Tier-0 author-recorded.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/order_coupling_law/_index|order_coupling_law/]]: Candidate order-coupling lemma with short proof: for every divisor
 m > 1 of |2^A - 3^K| coprime to 6, the reduced orders P/g and R/g
 divide A and K respectively -- equivalently the relation lattice
@@ -200,6 +244,16 @@ Korobov's, all equidistribution (enemy direction). The one pointwise
 repulsion species at theorem level is the p-adic two-log floor
 (Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/r_shadow_law/_index|r_shadow_law/]]: Exact structure on the three-field transport coordinate of
+anchor_transport_inventory: the shadow residue obeys
+r = -u * D^{-1} (mod D_prev); the offset-fixing replica shift acts
+on it by multiplicative rotation; the q = D_prev label family is
+the fiber-rigid zero-section and carries 3 of 4 witness minimal
+anchors at the base rung; value windows at one rung are r-windows
+at the next through a unit multiplier.  One-line proofs each,
+exhaustively verified over all 61,380 service cells.  Lead
+language throughout.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/relation_desert_reformulation/_index|relation_desert_reformulation/]]: Reformulation lead: the order import's dominant case is equivalent
 (candidate-proof, two-sided, loss O(log^2 M)) to a relation-lattice
 desert at M_pi -- no short relation 2^a 3^b == 1 mod M_pi off the
@@ -229,6 +283,15 @@ circular as exact identities, and the measured binding structure
 (membership dead at two pairs, lift alone binding at the
 anchor-perfect pairs). Kills the cocycle-repulsion opener; the
 windowed-minimum door itself stays open. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside the budget-reach lemma of
+anchor_transport_inventory: the per-slab supply cap (at most
+2|Lambda| offsets per lift-bit slab carry any anchor, for every
+selection functional; exactly 28/1705 per slab at (19,12)) and
+the covering cardinality/height floors (>= P/W anchors;
+bounded-exponent families exponentially tall).  They close
+bounded and scale-matched selection; the surviving shape is
+full-density described selection.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
 Open lead: five recorded candidates together arm most of the windowed-minimum

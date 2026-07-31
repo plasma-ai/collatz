@@ -9,8 +9,7 @@ desc: |
   Abel-Dini ceiling, Diophantine gap, band separation); a
   six-mutation scratch-copy control; the sparse 110/101 witness
   (natural partial sums obey (VII), the limit is Liouville).
-  Load-bearing comparisons exact; floats only in report strings
-  and two wide-margin guards.
+  Load-bearing comparisons exact; floats only in report strings.
 tags: []
 sources: []
 created: 2026-07-30T15:30:05Z
@@ -28,9 +27,12 @@ seed-to-parity direction — 285 exit-determining checks.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/compression_and_carry.py|compression_and_carry.py]]:
 Exact checks for (IX): clause (IV)'s bracket and the carry lower bound
-against its closed form, the compression ratios on both Liouville
+against its closed form (conditional on `B=n`, with no nonvacuity witness),
+the compression ratios on both Liouville
 witnesses (no cancellation at either), the all-ones-period bound on the
-critical word, and the `Δ ≥ 3` triangle threshold.
+critical word, and the `Δ ≥ 3` triangle threshold. Its 18 post-repair
+exit-determining predicates use only integers and `Fraction`; decimal
+renderings occur only in report strings.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/cross_place_identity.py|cross_place_identity.py]]:
 Exact integer/Fraction checks for (VII″), including direct divisibility,
