@@ -516,8 +516,10 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   S-unit conductor is `3`, so the `3^q` faces with `q >= 2` are outside
   the S-unit family; it explicitly supplies no transport theorem, and
   it forbids an identification of the printed conductor families, not
-  every conceivable future transport. L596 is refuted live at tier 0
-  and is not used. Opt-in/reopening condition: construct a native
+  every conceivable future transport. L596 stands repaired on the live
+  ledger (proved, tier 0) and carries the same L557(c) wall internally;
+  this fence rests on L557(c) alone and consumes nothing from L596.
+  Opt-in/reopening condition: construct a native
   transport into the enemy-anchored family with the deposit recursion
   preserved; a family resemblance or slot renaming does not suffice.
 - **Baker/two-log has no domain on this route's alphabets** (and is an
@@ -545,11 +547,25 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   family is exactly the orbit-word family). What transfers is the Padé
   MACHINERY, not any theorem: the staircase-Padé program (interpolation
   at the deposit staircase's exponent pairs, degeneracy horn forced to
-  exhibit realization) was the posed wedge on the dodging class — now
+  exhibit realization) was the posed wedge on the dodging class. Its
+  first increment, the exact `r = 2` determinant test, is run
+  (exact rational arithmetic, exit-determining): the literal
+  Palojärvi–Seppälä `m = 2, k = 1, t = 1` determinant is nonzero on all
+  4,032 ordered distinct regime pairs `1 ≤ d_i, g_i ≤ 8`, with ratio to
+  the powered alternant exactly `−1/24` throughout — nonvanishing is
+  free at `r = 2`. The probe isolates the real obstruction: every
+  `α = q − 1` with `q = 3^d/2^{d+g}` has `v_3(α) = 0` (identically —
+  `v_3(q) > 0` forces it), and 266,240 bounded scalar-rescaling checks
+  `α_s = 3^s(q−1), t_s = 3^{−s}` admit no exception, so the source's
+  Taylor-log system is out of its p-adic convergence domain on this
+  family at every parameter. The literal Taylor-log transplant is dead
+  as an all-parameter algebraic obstruction. The wedge is moreover
   ORPHANED with lever (c)'s wall, since its stated target was a
-  valuation bound on the prefix-local deviation; it must be re-posed on
-  a non-local functional before its first increment (the exact `r = 2`
-  determinant test) is priced again.
+  valuation bound on the prefix-local deviation. A re-pose owes BOTH a
+  non-local functional target and a genuinely different analytic
+  function system (or an interpolation scheme not expanding
+  `log(1 + αt)` at `q − 1`) — those design obligations, not the
+  determinant, are the wedge's open first steps.
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate

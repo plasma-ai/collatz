@@ -222,3 +222,44 @@ Spawn ledger: verify_weld_wave $150 priced at PLAN §4, spawn executes at
 MANAGE this iteration (pin = HEAD 89da162e — all four lots committed
 pre-5.11; the 5.11 tail_fed filing queues for the NEXT wave).
 verify_transport_bundles early and healthy at PREPARE ($5.08/$150).
+
+## 5.12 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $4 | $4.05 | on target (three-merge lap + report fold) |
+| SYNC | $0.5 | $0.50 | on target |
+| PLAN | ~$6 | $4.94 | report whole + memory tails + page greps; under |
+| ATTACK | $10 ± 5 | $23.06 | over band top on REAL work: ten-file staging + two new legs + manifests + the island-probe triage overflow; the codex-cheap prior did not transfer (config reads agent claude/model inherit — attribution NOT VERIFIED); price repair-staging attacks $18 ± 8 |
+| CONVERGE + RESOLVE | $35 ± 15 | $39.37 ($13.34 + $26.04) | inside band — CONVERGE authored three new theorems (T/T′/G) + a third census implementation; RESOLVE ran a fourth + 16 re-runs + final staging with the C1 fold |
+| REVIEW | $18 ± 8 | ~$13 (in flight) | audit incl. fifth census implementation + filing was cp-free (git apply of FINAL.patch) + battery |
+| MANAGE | $8 ± 4 | pending | weld-wave delivery census + retire + scout decision, no spawn |
+| COMMIT | $2.5 | pending | outbox + drafted root radio |
+| **Envelope** | **~$85 (65–115)** | **~$96 projected** | inside band; byte-ready patch staging (FINAL.patch, apply --check pre-verified) made REVIEW's filing one command — adopt as the standard shape when repairs target existing pages |
+
+Spawn ledger: none fired (as planned). verify_weld_wave DELIVERED mid-iteration
+at $44.64/$150 (3x under cap, read from the census row — the verify-steward
+price holds); its grading
+books to 5.13 PLAN, census/retire at this MANAGE. Post-repair verify steward
+priced-and-held ~$150 (pin = the 5.12 iteration commit; docket five lots —
+5.13 PLAN re-prices against the weld verdicts, may split).
+
+## 5.13 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $4 | $3.29 | on target (three-way already landed 5.12; two-merge lap) |
+| SYNC | $0.5 | $0.59 | on target |
+| PLAN | $7 | $4.02 | 667-line report read whole; under |
+| ATTACK | $20 ± 8 | $23.55 | top of band on real work: 22-file staging + T/T′/G fresh walk with two defects found and repaired + island probe |
+| CONVERGE + RESOLVE | $35 ± 15 | $50.79 ($22.07 + $28.72) | over band top CARRYING the problem: CONVERGE found the §11a sheet-sign defect in a fragment steward+repair both retained, authored Lemma S/Theorem F/Theorem V + the 16-check leg, walked Fence 1′; RESOLVE re-verified at full depth, found three draft defects (periodic-part scope, rung-4 census attribution, label collisions), assembled FINAL.v2.patch. The recurring shape (5.11 precedent): when verification opens obstruction-theorem space, the overrun IS the product. Price $45 ± 15 when a repair pose touches a retained-fragment surface |
+| REVIEW | $16 ± 8 | ~$15 (in flight) | audit incl. 26-fact independent re-derivation + filing (patch apply + byte-compare) + battery + folds |
+| MANAGE | $12 ± 5 | pending | steward spawn battery + census + scout decision |
+| COMMIT | $2.5 | pending | outbox + 2 drafted radios |
+| **Envelope** | **~$97 (75–130)** | **~$115–120 projected** | inside band top; the CONVERGE/RESOLVE overrun is attack-grade spend per the charge |
+
+Spawn ledger: post-repair verify steward $150 priced at PLAN §4, spawn
+executes at MANAGE this iteration (pin cfc37e3c, five lots; tail_fed lot
+carries cosmetic live-page drift — two de-localized WROTE lines vs the
+pin). The weld-repair re-verification wave queues for 5.14+, pin AFTER
+the 5.13 commit.

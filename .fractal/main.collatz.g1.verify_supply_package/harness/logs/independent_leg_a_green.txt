@@ -1,0 +1,32 @@
+COMMAND: python3 .fractal/main.collatz.g1.verify_supply_package/harness/verify_l610.py --leg A --saturation-max-n 2000 --max-raw-steps 50000
+PYTHON: Python 3.13.12
+PASS  A:env_8log2_minus_2_gt_3
+PASS  A:env_invlog2_plus_invlog3_lt_e
+PASS  A:env_one_plus_lambda_over_log3_le_3lambda
+PASS  A:env_L328_face_dominated_at_endpoint
+PASS  A:env_coefficient_absorbs_one
+PASS  A:fixpoint_A_ge_10
+PASS  A:fixpoint_c_ge_exp11
+PASS  A:fixpoint_v_ge_21
+PASS  A:fixpoint_21_ge_log4_plus_2log21
+PASS  A:fixpoint_monotonicity_domain
+PASS  A:linear_point_gamma_94000000000000
+PASS  A:linear_decreasing_piece
+PASS  A:linear_slope_gamma_94000000000000
+PASS  A:7_5e13_witness_above_line
+PASS  A:7_5e13_envelope_still_open
+PASS  A:epsilon_d1_lt_1_4e_minus_8
+PASS  A:epsilon_dtop_lt_1_4e_minus_8
+PASS  A:epsilon_log_branch_L_ge_P_at_start
+PASS  A:epsilon_log_branch_dPdu_ge_half
+PASS  A:tail_monotonicity
+PASS  A:tail_top_lt_1e_minus_12
+PASS  A:floor_coefficient_2_4e12
+PASS  A:C2_theta_gt_21301
+PASS  A:C2_regime_21300
+PASS  A:C2_cap_22845
+PASS  A:archimedean_over_2adic_gt_1_6e10
+PASS  A:saturation_family_through_Nmax
+SUMMARY A checks=27 mutation=none arithmetic=int+Fraction log=range-reduced-alternating-Mercator
+RESULT PASS
+EXIT_CODE=0

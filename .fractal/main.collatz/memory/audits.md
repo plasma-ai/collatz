@@ -1209,3 +1209,166 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.13 — the W★ kill chain (the demand-law G1 lane's first proved instance)
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-30T18:26:45Z. Iteration label: 1.13.
+
+**Central claim audited:** the composite W★ kill — the explicit greedy word
+W★ (super-blocks `1^{D_i} 0 (100)^{m_i}`, `D_i = ⌈log₂(i+2)⌉ + 20`, `m_i`
+maximal with `3^{O+D+m} ≥ 2^{N+D+1+3m}`) satisfies `DIV* ∧ H1` (candidate
+proof) and has NO nonnegative-integer realizer (candidate proof): P1's
+cylinder equivalence + the complexity lemma `p_{W★}(K) ≤ 13K²` (Proved, own
+chain) + the polynomial envelope + `band_to_digit_transfer`'s firing
+condition, violated at `K = 130 + 2⌈log₂(M+1)⌉`. Hence `ν(W★)` has
+infinitely many nonzero binary digits — the first proved instance of TIF*'s
+demand on L527's own supply class, and proof the transfer instrument reaches
+the G1 class. RESOLVE's finishing attack (the complexity lemma) closed
+CONVERGE's one named gap.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, fresh to this seat:
+
+1. Computational: fresh re-run of RESOLVE's driver from a digest-verified
+   copy (`a56e44ce…6f37`) in `tmp/review_1_13/` — printed
+   `checks=14 failures=0` this session, with the head `(D,m)` table, 488
+   super-blocks, the 30k factor counts `{8:17,…,256:2858}` equal to
+   CONVERGE's independent implementation, the peak envelope
+   `3^{5O} ≤ 2^{70+5k}(k+2)^3` at all 3,681 peaks, and the §8.4 exclusion
+   comparison true at all four executed M scales (bitlen 1/21/101/1001).
+2. Analytical: Lemmas A–E hand-walked whole — the rotation model's exactness
+   (log₂ monotone, `3^a = 2^b` only trivially, `ξ_d` interior by unique
+   factorization), Lemma B's 2ℓ-arc refinement, Lemma C's stretch bound with
+   the gap-segment case via `q_d > 0.41339d − 1.7067`, Lemma D's four local
+   classes summing to `2K+3`, Lemma E's charge arithmetic re-summed
+   independently (`10.295K² + 44.4K − 360 ≤ 10.30K² + 45K`; total spanning
+   `11.3K² + 30K`); the envelope corollary's in-gap peak argument
+   (`(3/4)Π` group maxima); and §8's four steps, including the pigeonhole +
+   L260 T1 (tier 2) firing-condition walk. The general-M step of §8.4 —
+   sketched inline in COMPLEXITY_LEMMA.md — I re-derived independently:
+   `log₂LHS ≈ 70 + 3log₂n + 5log₂(3M+n)` grows as `5b + O(log b)` in
+   `b = ⌈log₂(M+1)⌉` against `log₂RHS = 657.9 + 10b`; margin enormous at
+   every scale (212.8 vs 657.9 at b=0). No break found.
+
+Scope fences confirmed held: P2's obstruction (the transfer does NOT fire
+from L614's saturation word at any K) is not broadened into a class wall —
+the W★ kill and the L614 obstruction coexist by design; no class-level claim
+rides the instance. Rungs: composite kill = candidate proof, tier 0, own
+chain; complexity lemma + pd ladder = Proved, tier 0, own chain, unaudited
+by any independent pass (verify wake stages them). Record integrity: all
+three records current (`1.13`), CONVERGENCE.md stamped `claude-opus-5`
+matching the 04-CONVERGE pin, RESOLUTION.md stamped `claude-fable-5`
+matching the 05-RESOLVE pin, ATTACK served by its pinned `gpt-5.6-sol` per
+CONVERGE's rollout evidence. No record failures this iteration.
+
+### 1.13 grading dockets (same seat, same session)
+
+**verify_tschakaloff: graded ASSERTED.** Steward verdict refutation-failed on
+the whole pinned card (tschakaloff_ramp_seed_irrationality, pin 9aa42d28);
+report checked from merged bytes this session: frozen independent attack list
+BEFORE the author audit was opened, disjoint keeper leg, path-scoped archive
+reads only, invariant merge-base printed twice, sealed inbox — non-author
+chain clean (root commissioned, scout authored, steward verified).
+Consequence booked: the TIF*/L601 family-closure candidate holds ONE survived
+independent refutation cycle — enters the concentration watch (the
+sponsor-amended trigger needs two); g1 adoption/mint decisions follow the
+MANAGE radio.
+
+**Twin-transportability rejection rule: ADOPTED.** The canon_friction
+candidate absorbed into wiki/approach_vetting.md's covariance kill test in
+rejection form, with the wall scoping made explicit (cycle-kill /
+all-orbits-home conclusions die on the twin countermodel; divergence-only
+conclusions stay under the ghost; the weld clause-(g) pattern named as the
+lawful transfer exemplar). Friction entry cleared from wiki/canon_friction.md.
+
+**Filing note:** the demand-law fourth-lane section, tif_demand_law_reduction,
+and pd_ladder_and_h1_reach filed per RESOLUTION.md's staged set; both new
+evidence mains re-run green from their filed homes this session (printed
+output read: ALL LEGS GREEN twice, cross-pin green). Battery state: red on
+exactly the one inherited offense (L563 _proof.md:184, g2p's steered repair)
+— green-except-inherited recorded; beatty:108 display defect routed to g0
+(root's gate does not flag it; research's does — gate-coverage nuance noted
+in the correction radio D7943513).
+
+**Audited-state fingerprint (computed after all writes):**
+`ea86862d3e5da31e876084bcf99abf925798747e`, by exactly this command from the
+worktree root:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 1.14 — the W★ schedule-family theorem and the positional height–complexity fence
+
+**Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat's session
+identity. Timestamp: 2026-07-30T21:25:40Z. Iteration label: `1.14`.**
+
+**Records:** all three current (`1.14` first lines); CONVERGENCE.md stamped
+`claude-opus-5` matching the 04-CONVERGE pin; RESOLUTION.md stamped
+`claude-fable-5` matching the 05-RESOLVE pin; ATTACK model attribution
+UNAVAILABLE from the step row (CONVERGE's finding, recorded there). No record
+failures.
+
+**Central claim audited:** NEW-1, the positional height–complexity fence —
+Theorem 1 (DIV* + condition (F): liminf_K H*_w(p_w(K))/2^K = 0 ⟹ no
+nonnegative integer realizes w) with Corollary 3 (polynomial positional
+height + subexponential complexity ⟹ no realizer) and Corollary 6 (TIF*'s
+conclusion on the whole polynomial-height subexponential-complexity stratum
+of L527's supply class) — the class statement the schedule-family theorem
+(Claims 1–3) is a sliver of, and the result the rest of the iteration's
+product leans on.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+- Re-derived Theorem 1 whole, own derivation: x_N = P_N(M+S_N) ≤ M·H_w(N)
+  for M ≥ 1 (S(M−1) ≥ 0); DIV* forces x_N ≥ H_w(N) → ∞, hence pairwise
+  distinct values (a repeat makes the orbit periodic and bounded); envelope
+  Φ_M = M·H*_w + 1 nondecreasing; the imported firing condition — checked
+  against its FILED carrier `height_complexity_collision/_index.md`, not
+  from memory — gives H*_w(p_w(K))/2^K ≥ 1/M for all K, contradicting (F).
+  M = 0 realizes only the all-even word. Corollary 3's arithmetic
+  (c·p(K)^D = 2^{o(K)}) checked. No break found.
+- Fresh THIRD re-run of the fence evidence in `tmp/review/` (digest chain
+  verified: staged = work = review copy, `771e9c25…00b07d26`): printed
+  `checks=76 mutations=6 failures=0`, `ALL LEGS GREEN`, exit 0 — the L614
+  (F)-failure leg (log₂ ratio rising −3 → 65), the Sturmian sub-κ
+  inhabitation leg, and all six mutation controls fired, read from my own
+  output.
+- Supporting set spot-checked via RESOLVE's independent third runs (family
+  certificate byte-identical JSON `25d9123a…`; vacuity probe 25/2/0): its
+  records were themselves audited for stamps and digests above.
+- Composition finding (this pass's own): g1's 3.11 THEOREM M (P8 radios, its
+  own pen, outside chain) closes its kill through the same fence — its words
+  have p = O(K² log K) and height exponent θ < 1/2, so H*(p(K))/2^K → 0,
+  i.e. (F) holds; the natural common form is c·θ < 1. Noted for the steer
+  and the g1 reply; THEOREM M itself is g1's product, unaudited here,
+  provisional.
+
+**Scope fences confirmed held:** Bernstein–Lagarias open converse consumed
+nowhere (CONVERGE's dependency walk re-read; distinctness comes from
+divergence, not aperiodicity); L614 stays out (its own filed all-K
+obstruction, re-measured); the CAP LAW's residual untouched; no map-row
+edits; no mint; cardinality's coverage weight recorded as negligible
+(CONVERGE's framing correction adopted — the structural characterization is
+the content).
+
+**Rungs at filing:** family theorem + coverage + fence chain = Candidate
+proof / Computational evidence, tier 0, own chain, per the records; RES-1
+Lemma A elementary Proved (own chain); RES-2 19/10 slope floor on 𝒮 =
+Candidate proof, tier 0, own chain. Nothing exceeds the rung of the filed
+firing condition it imports. No tier asserted anywhere.
+
+**Audited-state fingerprint (computed after all writes):**
+`1c8a5c463a4fcc38c67048bed8dffe78fb0f179d`, by exactly this command from the
+worktree root:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz" && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

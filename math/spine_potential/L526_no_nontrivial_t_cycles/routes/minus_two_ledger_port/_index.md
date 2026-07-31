@@ -132,12 +132,14 @@ open problems -- this entry's grade prices exactly that.
   demanded only where Delta | S is forced.
 - **Fiber-image evidence consistent with the lemma.** An exhaustive
   ballot+budget fiber-image computation at eight toy conductors found
-  NO coset or subgroup trapping: seven primes saturate fully, the
-  eighth (2^19 - 1) covers all but six residues at depth 32 with the
-  deficit shrinking 18,181 -> 1,156 -> 6 and no additive or
-  multiplier-coset structure, and the constrained walk covers MORE
-  residues than its unrestricted control -- the residue level shows no
-  closure-correlated structure, exactly as the lemma predicts.
+  NO coset or subgroup trapping: all eight primes saturate fully --
+  the last holdout (2^19 - 1) covers all but six residues at depth 32
+  with the deficit shrinking 18,181 -> 1,156 -> 6 and then reaches
+  ALL 524,287 residues at depth 33 (deficit trajectory
+  18,181 -> 1,156 -> 6 -> 0, exact) -- and the constrained walk covers
+  MORE residues than its unrestricted control: the residue level shows
+  no closure-correlated structure at any tested conductor, exactly as
+  the lemma predicts.
 - **L619 reconciliation**: the budget predicate of
   [[g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]]
   (tier 0) is an Archimedean integer inequality on the prefix pair --

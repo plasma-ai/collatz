@@ -329,3 +329,68 @@ carries no model field — 6.3 precedent, disclosed each time.
   mutation (a more permissive predicate still passes); falsify content
   by TIGHTENING the asserted bound or perturbing the asserted constant
   so genuine content must fail the check.
+
+## 24.8 operational findings (SURVEY)
+
+- **Width-7 fable fan-out pricing datum (first at this width)**:
+  wf_3c5c5bc1-81c, launched 16:34:16Z, complete 17:04 (28.0 min), 7/7,
+  0 errors, 0 retries, 1,302,008 subagent tokens, 173 tool uses. Billed
+  ~$72 to the SURVEY session launch->completion (vs $64.4 planned =
+  7 x $9.2) — ~$2.5/min at width 7 with two literature-heavy angles,
+  consistent with the ops §24.4 hot-rate rule. Next PLAN prices width-7
+  at ~$75 nominal / ~$85 with retry contingency, width-5 rules
+  unchanged.
+- **Pin pattern held again (ruling 6AEE2E31)**: request meta.json
+  `fable` x7; served message.model claude-fable-5 on all 7 transcripts.
+  The plan's §4 call form carried the skill-literal `model: 'opus'`;
+  launch correctly deviated per the standing ruling and the deviation is
+  recorded on the weave — future PLANs should write the call form with
+  `model: 'fable'` directly so plan and launch agree.
+- **Poll pattern**: seq-loop with `sleep 30` + explicit timeout 600000
+  held the seat over four windows; early 3-poll spawn check caught
+  nothing wrong (7 journal rows at T+2 min). Reports landed T+20 to
+  T+30 min under the 35/45-minute brief time budget.
+- **Iteration flex fired**: SURVEY close ≈ $90 of the $120 iter cap ->
+  EXPERIMENT flexed to ~$10/two probes on the weave handoff (plan §6
+  rule); REVIEW's $14 protected line untouched. The plan's backlog
+  probes carry to 24.9.
+
+## 24.9 operational findings + standing orders from parent 5CC22171
+
+- **CV1 STANDING ORDER (binds every future survey)**: anchored
+  effective-engine bodies (Stewart/Yu/Bugeaud-type anchored bounds) are
+  theorem-closed dead — buy only non-anchored/positional bodies
+  (BGK-class subgroup equidistribution, effective x2x3,
+  positional-Zsygmondy, wild-place structure). PLAN cuts any angle
+  built on an anchored engine; REVIEW cites CV1 on such rows.
+- **EXPERIMENT stand-down line (binding, from the parent)**: decisive
+  artifacts are filed or copied out BEFORE any stand-down. Goes in
+  every future EXPERIMENT brief verbatim.
+- **Audit-subject discipline (while root steward verify_pinch_bridge
+  runs, pin 363fde28)**: band_escape_entropy_pinch and
+  tape_anchor_bridge_package are pinned — scout filings touching those
+  routes land as NEW sections/leads only. Applied at 24.9; check the
+  audit's status at every PREPARE until the verdict lands.
+- **Purge defect recurred at the same seam**: the detached EXPERIMENT
+  seat purged tmp/experiment/ per its step-level start-clean contract
+  BEFORE reading the plan's hardened allowlist (24.5 rule) — second
+  occurrence of contract-vs-plan precedence. Nothing lost (deletable
+  set = staged 24.8 material, archives verified at SURVEY). RULE
+  SHARPENED: the allowlist must ride in the DISPATCH PROMPT's opening
+  lines (the text the seat reads before any action), never only in the
+  plan file; PLAN writes it into the EXPERIMENT brief directly.
+- **Filings-first iteration shape priced right**: six filings (one
+  flagship map ~2x a normal filing) + two evidence trees with
+  reproduction-equality + mutations + gates + ledger ran ~$11 on the
+  REVIEW seat through gates (vs $35 protected); whole iteration
+  tracking ~$45 vs $73 nominal. A pure filing wave is cheaper than the
+  24.5 calibration when evidence legs are staged read-back rather than
+  fresh probes.
+- **Two-probe detached docket**: both probes terminal in one detached
+  step; deterministic rerun + payload-equality again earned its line
+  (probe A's zsh read-only $status wrapper glitch was caught by the
+  rerun, not hidden). Keep reruns in every probe contract.
+- **Mission-text staleness recorded for the operator**: the seed's
+  "L528's map shelf is EMPTY" line is stale (board_composition_path
+  live since root 1.12; band_coordinate_end_to_end_map filed 24.9).
+  Canon-revision evidence, not a re-pin license.

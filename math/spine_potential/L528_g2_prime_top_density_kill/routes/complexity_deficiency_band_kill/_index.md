@@ -109,14 +109,24 @@ until its pooled fresh-context audit survives; this page therefore
 retains its sharper, self-contained `O(N^3)` target as the owed leg.
 The route is waiting on a named verification event, not walled.
 
-**The saturating-sawtooth composition is blocked on a missing object**:
-the corpus's only on-disk specification of the (RES) sawtooth — one
-Sturmian-language violation per 35 letters — does not determine
-complexity (probe outcome: two payloads with identical one-per-35
-metadata measured `p(14) = 16` and `15,842`). Whether the actual
-sawtooth schedule is subexponential (and so dies by this kill) is open
-until that schedule is recovered and filed; the cadence description
-alone can support no composition.
+**The saturating-sawtooth composition is now unblocked**: the cadence
+description alone supports no composition (probe outcome: two payloads
+with identical one-per-35 metadata measured `p(14) = 16` and
+`15,842`), but the actual (RES) sawtooth schedule is recovered and
+deterministically re-materializable — `evidence/e2_res_schedule/`
+carries the repaired materialization (`materialize.py`, horizon
+200,000, schedule SHA-256 prefix `72335028`, exactly 23 completed
+cycles passing W1–W6, all 199,966 length-35 windows checked, repaired
+low-altitude counts `82 ≤ 1620` at θ = 4 and `196 ≤ 6480` at θ = 16)
+plus an independent audit (`audit.py`: regenerates the word with exact
+Fraction peak comparisons, byte-compares all 200,000 symbols, and runs
+the legacy W4 miscount `(1,96)` as a negative control; both exit 0).
+The repair is W4-only: the source's loop multiplied the odd-step
+numerator by 3 before testing altitude, counting a strict subset of
+the L581 set at pre-step A(j). Scope stands: word-level countermodel
+only — no fixed realizer, (RES) not settled. The composition question
+(is the recovered schedule's complexity subexponential?) is now a
+runnable probe against this evidence.
 
 ## Battery
 
@@ -167,8 +177,9 @@ battery states.
 (1) The owed subexponential ceiling as a proof (`O(N^3)` target) — with
 it, the band-family kill is a composition of cited rows plus one
 elementary lemma, and every constructible low-complexity witness dies
-as an orbit word. (2) The recovery of the actual (RES) sawtooth
-schedule, deciding the composition this page's probe showed cannot run
-on the cadence description. (3) Any complexity lower bound forced by NT
+as an orbit word. (2) The composition probe on the recovered schedule
+(`evidence/e2_res_schedule/`): measure the materialized word's factor
+complexity at the kill's horizons — subexponential decides the
+composition this page's cadence probe could not. (3) Any complexity lower bound forced by NT
 alone on corner words — it would convert the fence from "band family
 dead" to "slow-NT enemies need exponential entropy" as a theorem.

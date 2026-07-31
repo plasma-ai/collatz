@@ -60,3 +60,23 @@ and its wrap-up leaves the corpus half-filed with the verdict already
 of record — the next attached seat completes the filing before any new
 work, and the fingerprint stales nothing so long as it is computed
 after ALL writes of the iteration's claim-bearing surface.
+
+## REVIEW 3.9 process death mid-filing (settled at MANAGE 3.9; fourth doctrine application)
+
+The REVIEW seat's session ended with its three delegated filing agents
+mid-write (spine wave: all five card writes on disk, unverified; tape
+wave: L600 only, L601/L599/harness adoption missing; attack-product:
+lead dir + door evidence landed, door blocks unappended). The audit
+verdict (SURVIVED) and the four intake grades had landed before the
+death; the fingerprint had not. Settled at MANAGE 3.9 per the
+3.6/3.7/3.8 precedent: all three agents resumed from saved transcripts
+with disk-state deltas in the resume message; the maps reconciliation,
+L580 cross-reference, memory fold, post-mortem, gates, and fingerprint
+executed at the MANAGE seat after the resumes delivered. Lesson
+(recurring, fourth occurrence — the pattern is structural, not noise):
+delegated filing agents + a session boundary = expect partial delivery;
+the resume message should always carry the observed disk state so the
+agent verifies rather than re-executes. Canon-revision evidence for the
+operator's ledger: REVIEW waves this heavy may belong before the
+audit's wrap-up in the step's own budget, or the wave splits across
+REVIEW/MANAGE by design.

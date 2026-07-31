@@ -23,7 +23,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T09:04:59Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
@@ -35,8 +35,10 @@ census driver with its independent re-implementation, the
 saturated flat family driver with its orbit-replaying control,
 the block-level census (generator of record, four independent
 checks, the dip analysis), the cheap-window run-cap disproof
-witnesses, and the menu-resolution and polynomial-classification
-machine faces — exact integers, mutation-controlled.
+witnesses, the menu-resolution and polynomial-classification
+machine faces, and the radical-currency slack checks (the
+slackness arithmetic, the tight-face pinch, the fresh-prime
+calibration probe) — exact integers, mutation-controlled.
 
 ***
 
@@ -495,15 +497,19 @@ on three independent walls, each theorem-backed:
    one with `I_J = 0` (the Mersenne post-tape lift) — walling brick:
    **extended post-tape universality**
    ([[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|the lead]]),
-   whose THEOREM 2 realizes any finite window of positional data —
-   parity word, depths, gaps, bank comparisons, regime/exit types,
-   stretch lengths, 3-adic writes, pd flags, clearance thresholds — on a
-   positive integer orbit strictly after tape exhaustion, with access
-   payment exactly 0 (bank-rise exit classes included).
+   whose THEOREM 2 realizes any finite window of parity-letter data —
+   parity word, depths, gaps, stretch lengths, and the lemma-realized
+   window quantities (bank comparisons, regime/exit types, 3-adic
+   writes) — on a positive integer orbit strictly after tape
+   exhaustion, with access payment exactly 0 (bank-rise exit classes
+   included). pd flags and clearance thresholds are NOT in the free
+   conditioning class (the row's clearance fence, witnessed at its
+   docket pass): conditioning on them is tail-consuming, branch (i)
+   of the obstruction class below.
 
 **The obstruction class, exactly (the CGN lesson completed by
-theorem):** no true statement of the form [finite window of positional
-anchor-stream data] ⟹ `I_J ≥ 1` exists. Any surviving instrument must
+theorem):** no true statement of the form [finite window of
+parity-letter anchor-stream data] ⟹ `I_J ≥ 1` exists. Any surviving instrument must
 consume (i) the infinite tail itself (divergence or H1's
 eventually-always quantifier), or (ii) the seed's own bitlength — the
 per-orbit INEFFECTIVE variant the
@@ -536,8 +542,12 @@ the 2-adic seed `ν(w)`) on the R side; the
 lead carries the exact statement (L527 ⟺ TIF\*) and the sign-site
 (`C_{N+1} = 3^{ω_N}C_N + ω_N·2^N`). Instruments pricing the bank on the
 R side are pricing a Z_2 quantity twice. Stability caveat carried
-honestly: THEOREM 2's window stability is asymptotic in the
-representative ("for all large t"), not immediate.
+honestly, sharpened by the row's docket pass: window stability is
+asymptotic in the representative ("for all large t") for the
+parity-letter quantities, and for pd flags/clearances it FAILS
+outright — realized clearance grows without bound along the
+completion family (the clearance fence's witness, `Q_0 ≥ 3r − 4`),
+which is exactly why they sit outside the conditioning class.
 
 **Killed lane — the cheap-window run cap.** For every `0 < δ < 1` and
 every `L ≥ 1` some orbit of `d ↦ ⌈d·log_2 3⌉` has `L` consecutive
@@ -1360,3 +1370,314 @@ whole drop sits in `s ≤ 4`); F-3's flat runs are the `J = s = 0` corner
 where the bank pays `c·(D+O) + 5E` directly (F-3's coefficients are the
 identity's `J = 0` slice); and the zero-toll families' seed banks grow
 per the identity's `3H_0 ≥ c·Σ(D+O) + 5·ΣE − 4N` at `ΣJ = 0`.
+
+## Obstruction record — forced over-depth has zero additional coset codimension (the J > 0 coset re-read; tier 0)
+
+**What is walled.** Any instrument that prices the forced `J > 0` event
+as a **second** 2-adic coincidence, re-reading the parity cylinder the
+word already fixes. Together with the radical-currency slack record
+below, this closes the `J > 0` coset-cost injection site (the successor
+re-aim recorded on
+[[spine_potential/L527_g1_tower_kill/leads/anchor_chain_drop_forcing/_index|the
+anchor-chain lead]], its §3, aimed at this door's bar): route (i) of the
+C2–C6 escape map (orbit-adaptive centres reading the same cylinder) dies
+here; route (iii)'s one C6-clean currency (first-occurrence prime
+support) is priced slack in the companion record.
+
+- **Word completion (proved).** For a parity word `w` of length `N`
+  with `O` odd symbols, `T^N(x) = (3^O x + C_w)/2^N` where `C ← 3C + 2^j`
+  at each odd symbol; the cylinder is one residue mod `2^N`; `3 ∤ C_w`;
+  and since `v_3(2^{2·3^k} − 1) = 1 + k` makes 2 a primitive root mod
+  `3^O`, there are arbitrarily large `E` with `2^E ≡ C_w (mod 3^O)`, for
+  which `x_E = (2^E − C_w)/3^O` is a positive integer realizing `w` with
+  `T^N(x_E) = 2^{E−N}` — so it reaches 1.
+- **Over-depth is positional (proved).** With `B_r = 3d − 2r`
+  ([[g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s score),
+  `B_{r+t} = B_r − 5t`, so an internal run point is pd **iff** `t ≤ J`
+  where `J = d − ⌈Q/5⌉`. Hence `J > 0` is a function of the depth/gap
+  word once the pd ordering is fixed: it cuts no residue class beyond
+  the word cylinder.
+- **Near-critical staircase (proved + executed).** For
+  `d_{i+1} = ⌈log2 3^{d_i}⌉`, `d_0 ≥ 5`: `3^17 < 2^27` gives
+  `log2 3 < 27/17`, hence `3d_{i+1} − 5d_i − 2 < 1 − 4d_i/17 < 0` (every
+  scheduled anchor pd), `g_i = 1`, `Q_i = 3d_{i+1} − 2`, and
+  `J_i > 4d_i/85 − 1` — **unbounded** — while `E = 1`, carry 1,
+  `|Δlog2 m| < 2`, `gcd(m_i, m_{i+1}) = 1` and the cofactor product
+  `∏(1 + 1/(3^{d_i}m_i)) → 1`.
+- **No `ΣJ` radical rate (proved).** In a depth-`D` block,
+  `x_{r+t} + 1 = 3^t 2^{D−t} m_r` for `0 ≤ t ≤ J`, so all `J+1` internal
+  pd mantissas carry the prime support of `3m_r`, independent of `J`:
+  they are the several splittings of one and the same S-unit term tuple.
+  Over-depth buys no new primes.
+
+**Scope fence.** This kills only the *positional re-read*. It does
+**not** kill the prime-support price: endpoint prime support is not a
+function of the parity cylinder (the completions' mantissas grow with
+`E`). The certificates are finite witness families on convergent
+completions; no divergent-orbit claim is made by them.
+
+**Positioning against the door's standing apparatus.** The near-critical
+staircase is already the door's FOURTH MANDATORY SCHEDULE and clause 1's
+accumulated-reading witness; this record's marginal content is (a) the
+**coset reading** — `J > 0` cuts nothing beyond the cylinder, so a
+"second 2-adic toll" is dead at posing time; (b) the `pd(r+t) ⟺ t ≤ J`
+equivalence as a stated, machine-verified law (it also independently
+confirms L577's conventions); (c) the within-block support identity
+killing every `ΣJ`-weighted radical reading; (d) large-`J` executed
+witnesses (`maxJ = 24` at `d_0 = 200`, `maxJ = 77` at `d_0 = 1000`) two
+orders beyond the door's earlier `maxJ ≤ 4` executions.
+
+**Evidence.**
+`../../../../g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/evidence/main.py`
+(the smooth-support lead's battery; its `util/staircase_completion.py`
+leg runs the actual completions `d_0 = 20, 40, 5`, cylinder lifts
+`10^{12}` and `10^{30}`, and one executed even-tail completion at
+`O = 3`, with four executed mutation counters, the dropped-carry mutant
+included; its `util/independent_check.py` leg supplies the independent
+large-`J` witnesses `maxJ = 24` (`d_0 = 200`) and `maxJ = 77`
+(`d_0 = 1000`), word-exact, all near-critical columns green, cofactor
+within `10^{-6}` of 1, stable under cylinder lift `10^{40}`; an `O = 13`
+even-tail completion — 713,686-bit seed, 713,706 steps to 1, every
+scheduled anchor **globally** pd; and the `pd(r+t) ⟺ t ≤ J` equivalence
+verified at every internal run index of 506 orbits).
+
+## Obstruction record — the S-unit radical currency is rate-class slack (the J > 0 injection's surviving currency; tier 0)
+
+Companion to the coset-codimension record above — together they price
+the `J > 0` coset-cost injection site against the S-unit/radical face of
+the door's injection list.
+
+**What is walled.** Pricing the forced `J > 0` event stream in the
+**first-occurrence union radical** `R_N = Σ_{p ∈ P_N} log2 p` cannot
+produce a resource contradiction, at any `N`.
+
+- **Envelope (proved, elementary).** Charging each prime to its first
+  hop, `R_N ≤ log2 3 + Σ_{i≤N} log2(m_{r_i} m_{r_i^+})` — the union
+  radical is dominated by mantissa logarithms, i.e. by the
+  accounting-scale quantity the bank/record ledger already tracks and
+  the J auto-funding wall extension above certifies free for the
+  `J`-account.
+- **Floor on that envelope (proved from
+  [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](a) — tier
+  0, read live; refuted-as-stated at its docket on card-surface defects
+  with the mathematics surviving, the card carrying its docket repairs —
+  at `M = 1`).** All but finitely many attached hops have
+  `m_{r_i} m_{r_i^+} ≥ 3`, so the envelope is
+  `≥ (N − c_O) log2 3 = Ω(N)`.
+- **Demand (conditional on
+  [[g1_tower/L611_ess_uniform_count_import_row/_index|L611]] — tier 0;
+  refuted-as-stated at its docket on an undisclosed carrier-typo card
+  note; the ESS Thm 1.1 import itself audited source-correct in the
+  same docket pass).** `R_N ≥ log2 3 · max(1, (ln N/18^9 − 3)/2)`.
+- **Slackness (proved).** `(ln N/18^9 − 3)/2 > N` has no solution
+  `N ≥ 1`, and `demand/envelope ≤ (ln N/18^9)/(2(N − c_O)) → 0`. At
+  `ln N = 10^{13}` the demand is 37.6 bits against an envelope of
+  `10^{4.34×10^{12}}` bits. The census demand is additionally **vacuous
+  below `N = exp(3·18^9)`**.
+- **No `ΣJ` multiplication (proved; the companion record's within-block
+  support identity).** Within a depth-`D` block the internal pd
+  mantissas are `3^t m_r` (`0 ≤ t ≤ J`), one S-unit tuple's several
+  splittings — over-depth buys no new primes, so the census prices
+  event count, never the `ΣJ` rate.
+
+**Reopening condition (exact).** Either
+
+- **(i) a cap, opposite in direction to the exclusion itself:** a
+  theorem bounding the forced stream's distinct-prime count by
+  `s_N ≤ c·ln N` with `c < 1/(2·18^9)` — any `o(log N)` cap in
+  particular. The
+  [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/_index|smooth-support
+  exclusion]] pushes the other way (support escapes every finite set);
+  nothing on the front points here. Or
+- **(ii) a primitive-divisor rate law, density form:** fresh events (a
+  prime unseen earlier in the stream) at positive density — demand
+  `s_N = Ω(N^δ)` already suffices to beat the envelope's `Ω(N)` floor
+  comparison at exponent-level and re-arm the currency. Two calibration
+  facts bind the form (calibration probe, 10,003 convergent orbits,
+  173,151 hops, positive-`J` attached substream 99,384 hops): the
+  strict per-event form is **false in vivo** — fresh rate 0.574 on the
+  forced substream, with recharge runs (no new prime) up to 13
+  consecutive hops — and the observed fresh density is ≈ 0.56–0.57, so
+  a density-form law is empirically open, not supported against
+  adversarial (divergent) streams. Convergent-battery caveat: these
+  streams weight small values; calibration only.
+- **Route note (prose judgment, primary-source check owed):** (ii)
+  cannot come from S-unit **solution counting** — from `N ≤ f(s)` one
+  gets `s ≥ f^{-1}(N)`, so `s = Ω(N^δ)` needs `f` polynomial in the
+  rank, while ESS is exponential and superpolynomial-in-`s` lower-bound
+  families are reported for the two-term equation
+  (Erdős–Stewart–Tijdeman lineage; primary-source check owed —
+  arXiv:1108.3819 surfaced, unread).
+
+**Concrete successor pointer.**
+[[g0_cycles/L80_primitive_part_effectivity/_index|L80]] (tier 1, read
+live) carries the corpus's cyclotomic ray-primitive machinery
+(`Φ*_g ≥ Φ_g(X,Y)/P(g)`, mirror instantiation `X = 3^k̂`, `Y = 2^n̂`) —
+the natural existing per-event new-prime instrument. It does **not**
+apply to THEOREM U's four-term form `3^d m + 2^g − 1` as stated
+(primitive-divisor technology lives on two-term forms; the `m`-part
+breaks Zsygmondy-type factorizations). Adapting it to a density-form
+fresh-event law on the forced stream — or walling that adaptation — is
+the sharpest successor pose on this face. Its wall branch is also
+priced: mantissa smoothness is NOT parity-cylinder-invariant (mantissas
+move with the lift), so the companion record's word-completion machinery
+does not manufacture long smooth chains at large value; a wall witness
+needs a genuinely new construction. In-vivo calibration for both
+branches: `B = 31`-smooth chains of length 11 and `B = 127`-smooth
+chains of length 15 occur on convergent segments (small-value-weighted),
+so no uniform-in-orbit chain bound is available to a law, and any
+claimed density law must tolerate recharge runs ≥ 13.
+
+**Extension (same obstruction, second instrument): the tight face.** At
+gap `g = 1` the reduction is three-term, `m'2^{d'+1} = 3^d m + 1`, with
+linear form
+`Λ = (d'+1)log2 + log m' − d log3 − log m = log(1 + 1/(3^d m))`, so
+`0 < Λ ≤ 1/(3^d m)` (proved; executed on 4,313 real tight hops with
+exact `Fraction` certificates). Feeding this into a Matveev-type lower
+bound (carrier [[g1_tower/L591_linear_forms_import_row/_index|L591]](A.4)
+— tier 0, read live, with a live dependency finding via L610 — consumed
+conditionally only) gives
+`d log3 + log m < C·log(m·m')·log(max(d, d'+1))`: on tight hops **depth
+is effectively priced by mantissa height** — L610's pinch shape with the
+bounded-bank hypothesis deleted (L610 itself refuted-as-stated at its
+docket on its dependency contract and a certificate-direction card note,
+not on the pinch mechanism).
+
+**Why the extension belongs in this record.** Both instruments
+extractable from THEOREM U — S-unit counting (union radical) and
+linear-forms effectivity (tight pinch) — charge in **mantissa
+logarithms**, i.e. in the bank/record currency the record-drop wall and
+the J auto-funding extension above certify free for the `J`-account.
+Route-class judgment (two proved instances, general claim prose): the
+door's currency list is exhausted structurally, because THEOREM U's
+arithmetic content measures one quantity.
+
+**Positive spin-off (claim-sized spawn material, recorded, not
+filed).** The tight face is where an *effective* smooth-support
+exclusion can live (explicit height bound, hence an onset — the
+effectivity L580's scope fence lacks); it needs a repaired or
+re-audited L591 dependency first.
+
+Runnable checks: `evidence/radical_rate_slack.py` (the slackness
+arithmetic in exact log scale and the count-bound inversion
+demonstration; five checks). Run: `python3 radical_rate_slack.py`;
+expect `RESULT GREEN` (log of record beside it).
+`evidence/tight_face_pinch.py` (the tight-face identity and bracket on
+4,313 real tight hops, exact `Fraction` certificates). Run:
+`python3 tight_face_pinch.py --output tight_face_pinch_results.json`;
+expect `RESULT GREEN` (JSON and log beside it).
+`evidence/newprime_rate_probe.py` (the calibration probe: fresh/recharge
+rates, recharge runs, smooth-chain maxima; stdlib, deterministic,
+bounded). Run:
+`python3 newprime_rate_probe.py --output newprime_rate_results.json`;
+expect `RESULT GREEN` (JSON and log beside it). L580(a)/L611 standings
+are read live from the ledger, as stated above.
+
+## The CG threshold collapse — the grammar carries zero demand beyond its threshold (tier 0, author-recorded)
+
+Let `CG(V)` be the clearance-grammar normal form: eventually always along
+pd anchors, `Q_n > V`, `δ_n ≥ ⌈Q_n/5⌉`, `Q_n = 3δ_{n+1} − 2τ_n` with the
+next pd anchor as canonical attainer,
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](C)'s inclusive
+carry/reset recursion at every anchor, and the R-A telescope with its
+pd-sparsity inequality.
+
+> **NOTE (the threshold collapse).** For every `V ≥ 1` and every positive
+> integer orbit,
+>
+> ```
+>         CG(V)   ⟺   [ ∃N ∀n ≥ N :  Q_n > V ] .
+> ```
+>
+> Every clause of `CG(V)` other than the threshold is an **unconditional
+> theorem about every positive orbit**, consuming nothing beyond `Q_n > 0`,
+> which the threshold itself supplies:
+>
+> - `δ_n ≥ ⌈Q_n/5⌉` is
+>   [[g1_tower/L578_clearance_financing_cap/_index|L578]](a),
+>   unconditional at pd anchors (pd gives `3δ ≥ Q − 2δ`);
+> - the canonical attainer *is* the next pd anchor whenever `Q > 0` — the
+>   earliest anchor attaining the closed maximum beats every anchor after
+>   it, hence is pd by L577(A), and every anchor strictly between has
+>   strictly smaller score, hence is not pd;
+> - the carry/reset recursion is L577(C) verbatim, at all anchors,
+>   unconditional;
+> - the R-A identity is the summation of
+>   `Q_h = 2δ_h + 3δ_{h+1} − 2(p_{h+1}−p_h)` and its cap is block
+>   disjointness — both unconditional. `(CG-thin)` is the identity plus
+>   the threshold.
+>
+> **Consequence for the door.** The clearance grammar carries **exactly
+> zero** demand beyond its threshold. An instrument consuming "`CG(V)`
+> for finitely many `V`" consumes precisely "`Q_n > max V` eventually
+> along pd anchors" — one tail statement with one parameter. So the
+> door's demand law cannot draw leverage from the grammar's shape; only
+> from its quantifier. Anything filed as "the grammar forces …" must name
+> which clause is doing work, and by this note the answer is always the
+> threshold.
+>
+> Corollary of the same kind, already on the ledger and cited not
+> re-proved: an orbit reaching `1` fails `CG(V)` for every `V ≥ 1`,
+> because every `1` of the terminal `1↔2` cycle is a pd anchor of depth 1
+> with clearance exactly `1`. (The general form — eventually periodic
+> orbits have bounded `Q`-streams — is recorded on
+> [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]'s
+> proof of (c) and
+> [[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]].)
+
+The B2 near-critical staircase (`d_{i+1} = ⌈d_i·log₂3⌉`) **saturates the
+record-drop bound** — `S_n ≈ −c·p_n` at exactly the universal rate
+`c = 5 − 3·log₂3` of
+[[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free]]
+— which is why the near-critical schedule is the clearance-conditioned
+wall's extremal family. And after the collapse the quantifier's finite
+slices are the door's whole residual demand, and they are realizable
+link-by-link **except at exactly one place** — one consecutive-pd link
+past the seed horizon: the block-supported slices are realized on
+terminating tape-zero witnesses
+([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]),
+the whole-history slice is real on integers with a measured cost law
+([[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]),
+and its entry link is theorem-fed at every threshold with the pivot
+localized
+([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]).
+
+**Fence.** The note is an **equivalent formulation**, not a reduction —
+it makes the normal form's content precise and *smaller* than it reads.
+It bounds nothing and is not progress on H1.
+
+Runnable check: the clause set is checked clause by clause on live orbits
+(`threshold`, `depth_floor`, `two_thirds`, `canonical_attainer`,
+`reset_recursion`, `ra_identity`, `ra_cap`, `ra_thin`), 0 failures at two
+parameter sets, plus L577(E)'s finite face (608 pd-time-in-pd-block, 725
+five-`a`-criterion, 179 min-pd-depth checks), on the
+clearance_conditioned_wall lead's
+[evidence/main.py](../../leads/clearance_conditioned_wall/evidence/main.py).
+
+## The port coordinate — this door's orientation of the one-bit program (tier 0, author-recorded)
+
+The fleet's one-bit program reads every front's kill through a single
+bit: the sign/integrality bit of `Δ = 2^A − 3^K` at the wild places.
+**This door's coordinate of that bit is CONDITIONAL ACCESS TO THE
+UNREAD TAPE**: whether the conditional law of the seed's unread
+inverse-cylinder digits `η_N` — conditioned on the pd-history/clearance
+grammar the anchor stream exhibits — can be forced away from the
+terminating-tape point beyond every finite depth on the H1 class. In
+the door's own vocabulary this is exactly the residual demand after
+the threshold collapse (the note above): the quantifier's
+non-block-supported finite slices and their single localized pivot —
+one consecutive-pd link past the seed horizon
+([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]).
+The UNCONDITIONAL marginal law of unread-digit access is already exact
+— `P(Δ ≥ K) = 2^{−K}` on the length-`N` word family
+([[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]],
+Proposition Δ) — so the program's whole open content on this door is
+the CONDITIONAL refinement: the correlation between the deficit and
+the grammar shape. The door program orients on this coordinate: every
+future bar and pose on this door prices in the clearance-conditioned
+unread-digit currency — a statement about the conditional measure of
+unread digits, never window accounting.
+
+**Fence.** A coordinate is an aim, not progress: this block bounds
+nothing, reduces nothing, and asserts no tier. It fixes the currency
+in which the door's demand law must ultimately be paid.

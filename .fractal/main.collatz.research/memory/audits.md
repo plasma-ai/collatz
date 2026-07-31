@@ -1052,3 +1052,184 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.12 — 2026-07-30T18:17:13Z
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `5.12`;
+`tmp/converge/CONVERGENCE.md` line 1 = `5.12`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `5.12`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects; the final staging is RESOLVE's
+`tmp/resolve/promote/staged/` (ten files; delta vs the attack's staging is
+three lot-A files, the C1 cap-relativity fold — containment proved upstream).
+
+**Central claim audited:** the final three-lot repair staging — the
+load-bearing composite this iteration's booked debt rests on: (i) lot B's corrected
+direction law (the universal-companion equivalence `A ∪ {COL} ⊨ Q ⟺ every
+companion M ⊨ A ∧ ¬Q has M ⊨ ¬COL`, pointwise contraposition, no completeness
+theorem; the old some-companion "exactly when" necessity killed by a concrete
+two-valuation countermodel) with the five-row Type-C classification (L26/L27,
+L38/L62, L167, L175, L19) and L5/L118 re-typed Type-R on their inhabited
+domains; (ii) lot A's 36-cell beta-reentry inventory now DEFINED (tuple
+domain, two strict guards, displayed congruence), quoted cap-relative, with
+the cap-robust survivor (zero current-beta-0 cells at every cap 8–40) carrying
+the conclusion; (iii) the seven complete conductor/prime/order/phase
+certificates (`phase_orders.py`) closing both pages' false reproducibility
+sentences; (iv) lot C's three-way coverage split with explicit denial.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the direction law re-derived by my own
+hand, both directions, edge cases (`A ⊨ Q` vacuous-companions; `A ∪ {COL}`
+inconsistent) included; the countermodel checked by hand (`M` upgrades, `N`
+witnesses non-consequence); the free-bridge proposition walked (soundness
+only). (2) One computation re-run fresh with my own implementation written
+from the staged page's stated rule (`tmp/review/rerun_5_12/review_census.py`
+— a FIFTH implementation, direct `pow(x,-1,m)` inverse route, importing
+nothing from any seat's code), judged on printed output: cap-32 census
+`(2,0,0,0,0,0,34)`, total 36, zero beta=0 cells; pair-1 cell set equal to my
+own hand derivation at (5,3)→(8,5) (beta=1 only, sigma'=−sigma, congruence
+walked mod 5 by hand); pair-7 degeneracy structure (sigma'=−sigma, q=0,
+beta'=beta−53, beta exactly 53..69); both structural identities (D_pp=1,
+e'=−1 at the seed pair; e' = +D_pp identically at the last pair); cap-sweep
+endpoints 74 (cap 8, 3 pairs inhabited) and 26 (cap 40, 2 pairs) — sentinel
+`REVIEW_5_12_CENSUS_ALL_CHECKS_PASS`, exit 0. (3) The staged phase-order leg
+re-run fresh to my own output dir: all seven PASS rows, factors/orders/phases
+byte-matching CONVERGE's V7 table through the 40432553845953101497907-row.
+(4) Fence greps at this seat: staged lot B `seven` = 0, `empty codomain` = 0;
+staged `main.py` float-sqrt = 0; zero held-mint ids (L668–L682) anywhere in
+the staged tree; all three staged pages carry grading folds citing pin
+d6730a83. (5) `git apply --check --whitespace=error-all FINAL.patch` clean
+against live HEAD `84404add`; the four-mutant audit re-run at this seat —
+`VERDICT PASS`, every mutant exit 1. (6) L5/L118 inhabitation read live from
+`math/lemmas.md` at this iteration's PLAN and re-confirmed in the staged
+Type-R paragraph — the re-typing quotes the rows' own existence clauses.
+
+Secondary claims spot-checked, none refuted: CONVERGE's V6(a)/(b)
+qualifications (cap-dependence; both inhabited pairs are structural
+degeneracies — my own run reproduces both, and the staged page carries the
+cap-relative quote per its own K1-census discipline); V15's DOWNGRADE of the
+attack's triage disposition (the orbit-grade four-point theorem is NOT a
+duplicate of live Fence 1 — confirmed by RESOLVE against the live lead's own
+named fifth reopening condition, adopted at that reading); the L175
+plan-discrepancy note (live row reads TIER 2 with Lean pin, plan §1 said
+tier 1 — harmless here, an emptiness row at either tier; recorded as a plan
+reading miss, graded in the post-mortem). CONVERGE's new work (Theorem T /
+T′ / Corollary G, bounded-microcode masking on the foreign minimal_gap_object
+lead) is carried at `[Candidate proof]`/tier 0, probes re-run green upstream
+with fault twins — NOT audited to filing grade at this seat and NOT filed
+this iteration: the plan's fence bans foreign-page edits, so the routing
+holds for 5.13 (draft digest 05f6ecc2… pinned in RESOLUTION §4). Both
+CONVERGE and RESOLVE flag anti-inflation: sign-blind, twin-stable, no
+Collatz consequence — no breakthrough radio fires, and I concur after the
+creature-test re-read.
+
+Chain provenance: ATTACK (step row exit 0, $23.06, duration 3046s; serving
+model NOT VERIFIED — the activity schema carries no model column and
+config.json reads `agent: claude, model: null` (inherit); recorded per the
+standing attribution rule, sixth consecutive iteration), CONVERGE
+(claude-opus-5, matches pin; third implementation + cap sweep + three
+manifest re-checks), RESOLVE (claude-fable-5, matches pin; fourth
+implementation + 16 re-runs + the two full-depth walks). My fresh census
+implementation makes the FIFTH seat-independent pass on the inventory
+arithmetic and the third on the phase certificates.
+
+**Known limits carried honestly (not defects):** everything staged is tier-0
+author repair work — refuted-as-stated pages repaired by their author await
+the post-repair verify wave before any verify-gated mint fires (mint map:
+L668–L682 intact, gate unchanged); the beta/phase results are finite
+seven-pair certificates, no all-rung theorem and no (MISSING) bound; the
+direction law is textbook contraposition, corrective value only (novelty
+recorded, not credited); the one blocker is the FOREIGN display-gate offense
+`math/g0_cycles/L371_t_equals_f/routes/beatty_ballot_rigidity/_index.md:108`
+(live `tools display-gate` exit 1, exactly one offense tree-wide, page
+g0.scout-authored — root radioed 9C5D107B; no one in this subtree edits it,
+per the 5.9 waiver precedent) — the full battery is recorded against that
+sole pre-existing failure.
+
+**Wrap-up record (movement two, same seat):** the ten-file repair filed by
+one `git apply` of RESOLVE's pre-verified FINAL.patch (filed bytes proved
+byte-identical to the audited staging, per-file cmp); `wiki update --path
+math` regenerated the L315 leads/_index link row; every touched leg re-run
+green from its tracked home at this seat (beta_reentry with cap sweep,
+phase_orders, lot B main.py, lot A 68-check main.py under PYTHONPATH=$PWD,
+lot C main.py); four-mutant audit VERDICT PASS. Gates: wiki update/lint
+clean ×3 roots + memory (two mechanical repairs at this seat: one hyphen
+dangle in this entry, one path-only continuation line in PREPARE's census
+fold — the known 5.8 canon hazard), `tools ledger --check` current, `tools
+reflint` clean, `lint.sh` exit 0; **`test.sh` exit 1 on exactly the one
+FOREIGN pre-existing display offense (L371:108, root radioed 9C5D107B) —
+zero offenses from this filing, recorded as the sole battery failure.**
+Canon addition (`wiki/canon_friction.md`): the duplicate-disposition rule
+(a "stronger fence covers this" disposition names the implication direction
+and witness, or records incomparability). CONVERGE's T/T′/G draft HELD
+unfiled (foreign lead; routing 5.13). NO mint (L668–L682 intact), no door
+walled, no tier asserted above 0 anywhere in the filed surface. Calibration
+row + process_notes fold + plan post-mortem on disk.
+
+**Audited-state fingerprint (addendum, computed after ALL writes — filing,
+link row, memory fold, calibration, canon entry, post-mortem, lint
+repairs):** token `ae48d8b8939fae66ee685cf40cdff886d090c413`, from the
+worktree root, exact command as run (NODE_DIR exported inline per the 5.1
+precedent so the re-run is environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 5.13 (REVIEW audit, 2026-07-30)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+Timestamp: 2026-07-30T21:17:38Z. Iteration label: 5.13.
+
+**Central claim audited:** the §11a band-sign correction package on
+`tape_weld_dichotomy` — the band-run section's sheet attribution is
+backwards (the governing ⟨2⟩-orbit is that of −X̂, so the sheets swap
+wherever −1 ∉ ⟨2⟩ mod D), the exhaustive (19,12) census of all-zero-band
+prefixes splits 0 in ⟨2⟩ / 182 in −⟨2⟩ / 74 non-unit, and THEOREM (band
+vacuity) reclassifies the band route from reduction to restatement of
+L527. Chosen as central because it corrects a fragment BOTH the
+independent weld steward and this iteration's repair retained, and it is
+the walling-grade brick downstream work will lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass. My refutation attempt
+(`tmp/review/audit_band_sign.py`, my own arithmetic from the stated rules
+— exact T-simulation for the witness words, my own orbit/order/factoring
+code, the D·x mod 2^A transcription verified against both witness rows):
+26/26 facts confirmed by printed output produced at this seat — ord_D(2)
+= 1705 odd with −1 ∉ ⟨2⟩ (min orbit(−1) = 11); both witness words
+reproduced from raw simulation; observed band bits agree with the −X̂
+orbit reading and contradict the X̂ reading in BOTH columns; census
+exactly 0/182/74/0 (no other-unit hits); Lemma 2's cycle law exact on 12
+exhaustive residues at D=13 and 11 sampled at D=7153; the 4/7 pre-period
+countermodel (justifying RESOLVE's periodic-part scoping) reproduced;
+the Theorem F freedom instance realizes the w₀ predicate on all 256
+prefixes at (8,5). One initial mismatch was MY check's convention
+(excluding r=0 gives 1705); the staged page's 1706/7153 is correct under
+the all-residues convention (r=0 is a trivially unforced integer tape) —
+re-verified inclusive: 1706 exactly. Concrete reason for SURVIVED: the
+correction's decisive content is settled by direct measurement my own
+code reproduces, independent of Lemma 2.
+
+Records: all three current (5.13 first lines); CONVERGE stamp
+claude-opus-5 = pin, RESOLVE stamp claude-fable-5 = pin. No record
+failures. RESOLUTION spot-check: its §2 B4/B5 ground-truth verdict
+re-run fresh by this seat's own implementation — matches line for line.
+
+**Audited-state fingerprint (addendum, computed after ALL writes —
+patch filing, hygiene repair, link rows, memory fold, calibration,
+post-mortem, lint repairs):** token
+`d220b6a86f29fed192cba616d4c93bea49f432fd`, from the worktree root,
+exact command as run (NODE_DIR exported inline so the re-run is
+environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

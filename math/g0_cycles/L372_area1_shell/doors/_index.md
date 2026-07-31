@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-07-30T21:15:53Z
 ---
 
 # g0_cycles/L372_area1_shell/doors
@@ -27,7 +27,13 @@ size bound on the normalized collapse. First rung r = 3. The
 depth-free frame rule is proved at the whole close-or-kill horizon
 (candidate, tier 0): the exact rule at j = 8, the shared-threshold
 rule at j = 10..13, and bar item 4's conditional uniform selector
-with its proved size package; the exact base tables close
+(hypotheses (W)/(G)/coprimality; H4 deleted) with its proved size
+package, the finite range decided to j = 117, the fixed-horizon and
+low-run renewal theorems, and the L328-route wall isolating the
+residue -- restated 2.10 as the exact demand set HR ∧ WR ∧ CP
+(demand_set.md) with HR a ladder-growth/geometric-gap demand
+(hr_geometric_gap.md; the average form refuted by exact witness);
+the exact base tables close
 j = 3,4,5,6 in both census conventions. The mixed 2+1 partition is a separate
 named rung, met at candidate by Theorem M21-X (mixed_rung.md: the
 adjacent carries coalesce to one binomial defect before the Wronskian;

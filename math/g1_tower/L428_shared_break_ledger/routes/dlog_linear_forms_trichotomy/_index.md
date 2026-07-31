@@ -1,31 +1,37 @@
 ---
 name: g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy
 desc: |
-  The pay-or-certify trichotomy: the published 2-adic linear-forms
-  cap on the coset demand, composed with the bank telescope, forces
-  every hop of a deep g ≡ 1 tail to pay bank churn at rate ~L3·d,
-  or even steps, or certify bank level >= c·d/polylog(d) — shrinking
-  the demand rate law's missing object to a burst-localization
-  question. Serves gap g1. Posed sub-problem: the burst gap — the
-  per-window quantifier localization; gated on the linear-forms
-  import row.
+  The pay-or-certify trichotomy: the minted 2-adic cap (L591) composed
+  with the bank telescope forces every hop of a deep g ≡ 1 tail to pay
+  bank churn ~L3·d, or even steps, or certify bank level >= v/15,835 —
+  the absorption lemma (candidate) removes the cap's regime side
+  condition on the continuation branch, so the certify branch carries
+  no log-d factor. Serves gap g1. Posed: the burst gap; the composition
+  lemma (bridge item 3) is claim-sized and now fully displayable.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T16:16:57Z
+updated: 2026-07-30T13:38:00Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|..]]
 
+[[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/evidence/_index|evidence/]]: Evidence packs for this route's displays: the certified brackets
+behind the working constants and the absorption lemma's two decisive
+margins, with the independent mutation audit.
+
 ***
 
 **Status: open route (tier-0 throughout). Serves gap g1 of
 [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|the
-map of record]]. Gated on a source-carried import row (below); nothing
-here is usable before that row exists.**
+map of record]]. The gating import row is minted:
+[[g1_tower/L591_linear_forms_import_row/_index|L591]] (tier read live)
+carries the two-log and n-log 2-adic caps with explicit constants and
+the degenerate-case ledger; its interface C2 ((I.3)–(I.4)) is this
+route's exact consumption surface.**
 
 ## The mechanism
 
@@ -48,22 +54,33 @@ face L579 leaves open. Composed with the bank telescope
 hop of a deep tail, EITHER bank churn `>= ~L3·d_n` is paid (reset), OR
 even steps `>= 5·g_n` with `g_n` large
 ([[g1_tower/L578_clearance_financing_cap/_index|L578]](b)'s currency), OR
-the hop certifies bank level `>= c·d_n/(log d_n)^κ`. Since level is the
-integral of past increments, the certificate converts to cost:
+the hop certifies bank level `>= v_n/15,835` — linear, no log-d factor,
+and (per the absorption lemma below) with no floor-activity side
+condition anywhere on the trichotomy's continuation branch. Since level
+is the integral of past increments, the certificate converts to cost:
 
-- **Fragment A (cumulative; H2-OVERLAP FLAGGED).** On any divergent
-  `g`-bounded tail, cumulative witness-window cost up to hop `n` is
-  `>= c·d_n/(log d_n)^κ − O(1)`. As stated this survives weakening to
-  merely-unbounded clearance — it registers on the cross-horn side and
-  does NOT open this front's door; it files as shared credit only.
-- **Target B (per-block ratchet; H2-clean).** Under the TENDING form the
-  required bank level ratchets geometrically along cheap stretches
-  (depth multiplies by `L3` per cheap window while level is static), so
-  a cheap stretch from level `B` has length `<= log_{L3}(B·polylog/d) +
-  O(1)`; eventually always, every block of `O(log log x_e)` consecutive
-  canonical witness windows pays amortized `>= c·Q/(log Q)^κ`. The
-  mechanical H2 check passes: with `Q` merely unbounded, low-`Q` epochs
-  recur and the ratchet never engages.
+- **Fragment A (cumulative; H2-OVERLAP CONFIRMED at the corrected
+  constants).** On any divergent `g`-bounded tail, cumulative
+  witness-window bank mass up to a depth-`d_n` arrival is
+  `>= d_n/15,835 − O(1)` (no polylog on the absorbed regime; the O(1)
+  is the start bank). It fires off a SINGLE deep arrival, so it
+  survives merely-unbounded clearance verbatim — it registers on the
+  cross-horn side and does NOT open this front's door; it files as
+  shared credit only, never as door progress.
+- **Target B (per-block ratchet; H2 flag riding, now fully
+  displayable).** Under the TENDING form the required bank level
+  ratchets by `L3` per cheap hop (depth multiplies by `L3` per cheap
+  window while level is static), so a cheap stretch entered at depth
+  `d_0` from level `B` has length `<= log_{L3}(15,835·B/d_0) + O(1)` —
+  the former "polylog" is the CONSTANT 15,835 on the whole absorbed
+  regime (`κ = 0`; the absorption lemma below is what licenses the
+  constant on the whole branch); eventually always, every block of
+  `O(log log x_e)` consecutive canonical witness windows pays amortized
+  `>= Q/15,835`. The mechanical H2 check passes at the corrected
+  constants: with `Q` merely unbounded, low-`Q` epochs recur and the
+  ratchet never engages — engagement consumes TENDING, and per the
+  rank-1 door's clause-1 closure that consumption cannot be a
+  local-currency per-window form.
 
 **The residual — the posed sub-problem — is the burst gap:** localize the
 quantifier from per-block to per-window (`φ(Q) → ∞` on EVERY late window,
@@ -84,9 +101,85 @@ recorded there (the convergent-rung ramp carries under half a nat of
 TOTAL cumulative F-mass, so no floor on arbitrary infinite ramps can
 exist; sub-Legendre-cheap depths are exact rung multiples). The two
 cumulative fragments have complementary failure modes: Fragment A
-(2-adic cap, polylog loss, g-bounded tails) vs the energy floor (no gap
-hypothesis, dies on sparse ramps); the uncovered face is the
-sqrt-occupancy law named on that route.
+(2-adic cap, g-bounded tails, single-arrival credit) vs the energy
+floor (no gap hypothesis, dies on sparse ramps); the uncovered face is
+the sqrt-occupancy law named on that route.
+
+## The absorption lemma (candidate — the certify branch without its regime hypothesis)
+
+The floor-10 regime `d <= 21,300·ln H_m` looks self-referential — a bare
+hop yields only the tautology `log H_m >= d/21300`, and the bare-hop seam
+is real: a bank at its own certificate `v/15,835` sits BELOW the
+floor-active threshold `d/(21300·ln 2)` by the factor
+`15835/(21300·ln 2) = 1.072539`. The trichotomy never faces the seam,
+because its churn alternative bounds `d`:
+
+**Statement (candidate; tier asserted: none).** Let `m >= 1` odd,
+`d, g >= 1`, `v := v_2(3^d m + 2^g − 1) >= 3`, `u = −m/(2^g−1)` in lowest
+terms, and suppose `d <= (v + K)/L3` (implied by `Δ <= K` via the exact
+hop ledger [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi)
+and `ε > 0`). If `v >= 2.1·K` then `log2 H(u) >= v/15,835`, hence
+`max(log2 m, g) >= v/15,835` — no regime hypothesis, no log-d factor.
+
+**Argument (from L591 (I.3)/(C.3) as filed; certified constants).**
+`v >= 3` excludes every dependent face (the sign-split above), so (I.3)
+applies. Suppose `t := log2 H(u) < v/15,835`, `s := v/t > 15,835`. The
+branch coupling gives — exactly, by `L3·ln 2 = ln 3` —
+`b' = d/ln H(u) + 1/ln 3 <= (s(1 + K/v) + 1)/ln 3`. If `b' <= b'*` the
+floor-10 cap reads `v <= C_bit·t <= 15,835·t < v` — contradiction
+(decisive bracket: `C_bit = 15834.6806 <= 15,835`). If `b' > b'*` then
+`y := s(1 + K/v) > S* := e^{9.6}·ln 3/ln 2 − 1 = 23400.6251…`, the
+squared bracket obeys `M <= μ(y) := ln(y+1) − ln ln 3 + ln ln 2 + 0.4`
+with the EXACT symbolic endpoint identity `μ(S*) = 10`, and `y/μ(y)²` is
+increasing on `y >= S*` (`2yμ′/μ <= 2/μ <= 1/5 < 1`), so the cap
+`s <= (C_bit/100)·μ(y)²` forces `1 + K/v >= S*/15,835` — refuted by
+`v >= 2.1·K`, since `15835/(S* − 15835) = 2.093019… < 2.1` (decisive
+bracket; margin 0.00698). ∎
+
+The two decisive margins are independently certified (directed-rounding
+Decimal enclosures at 160 transcendental digits with 1000-ulp padding;
+planted violations — 15,834 for the first threshold, 2.09 for the second
+— each fail exactly their named check with nonzero exit):
+`evidence/absorption_brackets/` beside this page carries both the
+route-side bracket script and the independent mutation audit. The
+remaining proof obligations for a mint are exactly two: the branch
+coupling's derivation from the hop ledger, and the monotonicity step —
+both one-page adversarial walks.
+
+**What the lemma changes.** L610 §5's printed objection (the bare-hop
+tautology) is correct for a bare hop and dissolved inside the
+trichotomy: bare-(C.2) consumers keep the tautology warning; trichotomy
+consumers drop the regime hypothesis at the price of the explicit branch
+hypothesis `(Δ <= K, v >= 2.1·K; at K = 2: v >= 5)`. The bare-hop seam
+is also the exact reason naive certificate-chaining fails across hops
+and the ratchet/occupancy input is genuinely needed: certificates do not
+self-sustain the floor regime — the branch hypothesis is re-earned each
+hop from the churn alternative.
+
+**Sign-sites, named per branch (none sign-blind):** churn is a strict
+one-sided payment because `ε_n > 0` at the positive Mersenne carry
+`c' = 2^{g_n} − 1 >= 1`; the demand EXISTS as an equation
+(`v_n = d_{n+1} + g_n`) only through L381's pair ledger with `c' > 0`
+odd; the cap's nonvanishing hypothesis is carry positivity verbatim
+(L591's degenerate-case ledger names it at every leg). Ghost: every
+branch consumes objects absent on L34's ghost (the hop equation, `ε_n`,
+`v_n`) — transparent evasion. Creature (inhabited-pole): the certify
+display does not exclude the creature's cell (`v = 27` needs
+`log2 max(m, 1023) >= 27/15,835`; the carry alone supplies ~10 bits),
+the burst floor is inhabited-sharp at its cell
+(`F(17) = ln(2^27/3^17)` exactly), and no sharpening of the burst
+envelope past `(2·5077565)^{1/17} = 2.594…` per step is lawful there.
+Twin honesty: the cap itself is |·|-symmetric; the one-sidedness lives
+in the demand's existence and `ε_n > 0` — the certify branch alone is
+sign-light, the trichotomy as composed is sign-consuming.
+
+H2 discipline: the trichotomy is a per-hop SIZE-quantified display —
+H2-FLAGGED as lead material; its lawful consumption toward
+[[spine_potential/L527_g1_tower_kill/_index|L527]] is through the
+TENDING-gated ratchet (Target B), never as a bare bar; the certify
+branch is denominated in bank LEVEL — the rank-1 door's sole open
+column — and injects Diophantine content, so it is lawful under the
+repaired clause-1 discipline.
 
 ## Evidence and its honest limit
 
@@ -95,25 +188,47 @@ Exact-integer scan over 163,540 + 34,650 anchor hops (odd seeds to
 never exceeded `0.61·(1 + log2 m)(1 + g)(1 + log2 d)` — the cap's SHAPE
 with room.
 
-The two-log constants now stand transcribed at report level (import row
-still owed; the transcription is carried second-hand until the source
-pass): Bugeaud–Laurent 1996 Corollaire 1, quoted verbatim in
-Pink–Ziegler arXiv:1604.04720 Theorem 2 (their eq. (8) is the published
-log isometry `ν_p(log_p ξ) = ν_p(ξ − 1)` that makes the cap literally a
-pole-repulsion radius), specializes at `p = 2` to prefactor
-`24·2/(log 2)^4 = 207.941` with `B = max{log b' + 0.0335, 10}`; the
-`B = 10` floor is active for ALL `d <= 21,300·ln m` (exact crossover
-`b' = e^{9.96651}`), where the cap is LINEAR in `log m` with NO log-d
-factor: `v_2(3^d·m + 1) <= 22,845·ln m = 15,835·log2 m` (`m ≠ ±3^k`;
-the degenerate corner is elementary and bounded by 2). So on that whole
-regime every deep `g ≡ 1` arrival certifies a bank floor
-`log2(m_n) >= (d_{n+1} + 1)/15,835` — the certify branch with all
-constants displayed. Brute calibration: max demand over `d < 3000`, odd
-`m < 1000` is 24 at `(1589, 773)` vs cap 151,923 — realized maxima sit
-four orders below the cap, which is why the cap feeds the certify
-branch, never a direct kill. Yu's n-log form (via Palojärvi–Seppälä
-arXiv:2107.00971 Thm A.2) is four orders worse at two logs and is the
-only tool past two constants.
+The two-log constants stand at claim grade:
+[[g1_tower/L591_linear_forms_import_row/_index|L591]] (C.1)–(C.3) carries
+Bugeaud–Laurent 1996 Thm 3 as a hashed primary (the Pink–Ziegler
+verbatim quote — their eq. (8) is the published log isometry
+`ν_p(log_p ξ) = ν_p(ξ − 1)` making the cap literally a pole-repulsion
+radius — remains the corroborating transcription). All three working
+constants are CONFIRMED against (C.2) as printed, at certified brackets
+(widths < 10⁻¹⁸), and all three are razor-thin: the exact range
+coefficient is `R = b'* − 1/ln 3 = 21300.1669…` (21,300 is the largest
+safe integer; margin 7.8 ppm), the nat-cap is
+`C_nat = 4800·ln 3/(ln 2)⁴ = 22844.6151…` (22,845 a valid round-up,
+17 ppm), the bit-cap `C_bit = 4800·ln 3/(ln 2)³ = 15834.6806…` (15,835 a
+valid round-up, 20 ppm). On the floor-10 regime the cap is LINEAR in
+`log m` with NO log-d factor, and every deep `g ≡ 1` arrival certifies a
+bank floor `log2(m_n) >= (d_{n+1} + 1)/15,835` — the certify branch with
+all constants displayed. **Two transcription seams (print discipline for
+any mint):** (i) the rounded additive constant `0.0335` and the range
+"ALL `d <= 21,300·ln m`" are mutually inconsistent at printed precision
+(under 0.0335 the crossover coefficient drops to `21299.89…`, short by
+0.108) — print the additive constant exactly (`log log 2 + 2/5 =
+0.03348707…`) or lower the range coefficient to 21,299; 0.0335 stays
+safe only where it rounds a cap UP; (ii) "22,845·ln m = 15,835·log2 m"
+is not an equality (`22845·ln 2 = 15834.947…`) — each rounding is
+separately a valid cap. **The dependent faces split by sign and the
+split is load-bearing:** the plus form (this route's arrival demand,
+L591 (I.3) at `u = −m/(2^g−1)` reduced, same constants by `h(−x) =
+h(x)`) has LTE face `v <= 2` exactly, and the general-gap degenerate
+faces (`m = (2^g−1)·3^k`, `m·3^k = 2^g−1`) are all `<= 2` — so
+`v >= 3` routes EVERY dependent face away and no
+multiplicative-independence side condition rides the deep-tail display;
+the minus-form (C.3) face `2 + v_2(d + r)` is unbounded and belongs to
+the GAP calibration, never to the arrival demand. Battery-scale verdict:
+since `H_m >= 2` always, the floor-10 regime covers ALL
+`d <= 21300·ln 2 = 14,764` uniformly in `m` (14.8× the standing
+battery's depth ceiling with no condition on the mantissa); exact
+plus-form scan (odd `m ∈ [3, 2001]`, `m ≠ 3^k`, `d ∈ [1, 400]`): max
+realized demand 19 at `(d, m) = (370, 647)` against cap ≈ 147,861 —
+realized maxima sit four orders below the cap, which is why the cap
+feeds the certify branch, never a direct kill. Yu's n-log form (L591
+(B.2)–(B.3)) is four orders worse at two logs and is the only tool past
+two constants.
 
 The burst regime gains a second, exponential floor: the Ellison bound
 `|2^j − 3^q| > 2.56^q/2` for `q > 12` (Rozier–Terracol arXiv:2502.00948
@@ -201,17 +316,14 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
 
 ## Bridge price (in order)
 
-1. **The import row (gates everything):** a source-carried claim stating
-   the two-log and n-log 2-adic caps with explicit constants and the
-   degenerate-case ledger (Bugeaud–Laurent; Yu 1987, with Yu 1989's
-   removal of the independence condition), the pattern L328 set with
-   Rhin. Verbatim carriers with constants located: Matveev's theorem as
-   quoted in arXiv 1707.07229 §2 (archimedean) and Yu's lemma with
-   constant table in de Weger, CWI Tract 65, Lemma 2.6 (2-adic,
-   `C_1(2,2) = 768523`, `C_1(2,3) = 476217`); the two-log specialization
-   now transcribed above at report level via Pink–Ziegler's verbatim
-   quote — the row must still fetch the Bugeaud–Laurent original (or the
-   Bugeaud 2018 book restatement) per the quotation-at-minting law.
+1. **The import row: LANDED.**
+   [[g1_tower/L591_linear_forms_import_row/_index|L591]] (tier read
+   live) carries all three legs with hashed primary sources — Matveev
+   via DLR (A.1)–(A.4), Yu/de Weger CWI-65 (B.2)–(B.3),
+   Bugeaud–Laurent 1996 Thm 3 (C.1)–(C.3) — with the degenerate-case
+   ledger and this route's consumption surface named as interface C2
+   ((I.3)–(I.4)). The quotation-at-minting law is satisfied at the row;
+   the print-discipline seams above ride any consumer.
 1b. **The Ellison import (the burst leg's one new source):** the
    primary is fetched, hashed, and transcribed (facts above); what
    remains for a mint is the row itself carrying the two-Theorem-3

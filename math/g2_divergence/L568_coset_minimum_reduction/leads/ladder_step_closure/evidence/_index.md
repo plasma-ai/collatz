@@ -3,13 +3,15 @@ name: g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evide
 desc: |
   Aggregate exact check for the ladder_step_closure sharpening: the
   fan closed form on the recorded spine, the (PROJ) projection lemma,
-  the turn-quotient refutation witnesses, (BETA-CL), the closed-form
-  transport shift, and the (PRUNE) incidence spot checks. Exit 0 =
-  green. The census driver and its data are preserved beside it.
+  the explicit C2 turn-quotient witnesses at 2593/6791, (BETA-CL),
+  the closed-form transport shift, and the (PRUNE) incidence spot
+  checks. The census driver carries the remaining six C1 witnesses;
+  phase_orders.py carries the seven complete conductor/order/phase
+  certificates.
 tags: []
 sources: []
 created: 2026-07-30T02:45:00Z
-updated: 2026-07-30T02:42:46Z
+updated: 2026-07-30T16:15:24Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence
@@ -17,6 +19,12 @@ updated: 2026-07-30T02:42:46Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|..]]
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/main.py|main.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/phase_orders.py|phase_orders.py]]: Complete stdlib exact-integer certificates for the seven predecessor
+conductor factorizations, factor primality, local and combined
+multiplicative orders of 2, nontrivial cofactor tests, and canonical
+beta-zero phase representatives up to sign. Exit 0 only when every
+certificate passes; takes `--output-dir`.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/prune_census.json|prune_census.json]]: ...
 
@@ -64,3 +72,16 @@ beta-mismatch pinned mod `q` at 14; both recorded ground-truth re-entries
 permitted. The spine continuation past `(149,94)` is the Stern-Brocot
 reconstruction (an inference); each pair's report is unconditional at that
 pair.
+
+`phase_orders.py` is independent of `main.py` and the census driver. Re-run
+from this evidence directory:
+
+```sh
+python3 phase_orders.py --output-dir <scratch>
+```
+
+The factor and `p-1` decompositions use complete trial division, local orders
+are reduced prime by prime, global orders are lcms, and every prime divisor of
+each resulting order gets a nontrivial cofactor test. The JSON output records
+the seven conductor/factor/order/phase rows. This finite certificate says
+nothing about later conductors.

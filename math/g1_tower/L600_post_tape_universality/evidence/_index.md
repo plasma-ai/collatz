@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:42:00Z
-updated: 2026-07-30T05:50:00Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # g1_tower/L600_post_tape_universality/evidence
@@ -25,6 +25,16 @@ updated: 2026-07-30T05:50:00Z
 [[g1_tower/L600_post_tape_universality/evidence/indep_post_tape.py|indep_post_tape.py]]: ...
 
 [[g1_tower/L600_post_tape_universality/evidence/main.py|main.py]]: ...
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/_index|verify/]]: The keeper harness legs of the independent adversarial pass that
+adjudicated the pre-repair statement refuted-as-stated -- THEOREM
+2's part 3 claimed eventual pd/clearance constancy, and the
+refutation leg constructs the unbounded-clearance witness family
+behind the statement's CLEARANCE FENCE -- while THEOREM 1, LEMMA A
+and zero post-tape access survived: the reproduction leg re-derives
+them by a structurally disjoint route (backward closed-formula
+cylinder residues, bitwise Hensel lifting of q). The repaired
+statement on the card consumed those findings.
 
 ***
 

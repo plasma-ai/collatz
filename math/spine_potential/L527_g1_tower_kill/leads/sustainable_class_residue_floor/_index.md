@@ -3,40 +3,31 @@ name: spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor
 desc: |
   The sustainable-class residue floor: ∃G_V ↑ ∞ with the least odd seed
   realizing a V-sustainable pd-interval of clock length L bounded below
-  by G_V(L) — any growing G_V finitises (S) with an explicit F(B). The
-  fixed-t rung is candidate-proved: a prefix with exactly t zero letters
-  forces log2(n+1) ≥ (j−t)/Σ_{r≤t}(log2 3)^r, exhaustively consistent to
-  j = 60, t ≤ 6. The printed shelf holds no antecedent; Rozier's Lemma
-  6.1 is the solved supercritical base case. Obstruction (a) is CLOSED
-  by the relaxation wall (every size-aggregation floor from the relaxed
-  currency caps at d_V bits; the gap is the congruence phase), so the
-  counting face must fund G_V: the ACCEPT census with its ordered-minima
-  growth signal, the exact conversion candidates A/B (corrected
-  constants), and the factor-vs-prefix bridge as the remaining open
-  obstruction.
+  by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
+  fixed-t rung is candidate-proved; the printed shelf holds no
+  antecedent. Obstruction (a) is CLOSED by the relaxation wall;
+  obstruction (b) closes as a question (the pin-floor transfer is an
+  identity — per-anchor pin floor = R_ell exactly); the counting face
+  must fund G_V, re-priced to the dip-survival frontier (windows inert
+  at the minimum), whose rateless form is termination-strength and
+  whose needed rigidity strictly contains the pin route's posed gap.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T09:20:00Z
-updated: 2026-07-30T13:27:35Z
+updated: 2026-07-30T13:40:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/_index|evidence/]]: The lead's machine faces: residue_floor.py enumerates min I_0(j, j-t)
-exactly by cylinder residues (validated against a direct carry
-recurrence through j = 12); check_proved_floor.py checks every
-enumerated minimum against the candidate proof's rational certificate;
-relaxation_probe.py verifies the flat size-relaxed witness rows in
-exact Fraction arithmetic with the d-1 boundary mutation firing;
-candidate_b_probe.py verifies the defined-c e.p. prefix floor and
-refutes the order-only column; census_audit.py and census_source.py
-verify the ACCEPT census (bijection, three semantics, direct-vs-tree
-agreement, gauge and ledger mutations); floor_scan.py is the ordered
-minima scanner behind the growth signal. main.py runs the bounded legs
-and exits 0 iff every decisive check is green.
+[[spine_potential/L527_g1_tower_kill/leads/sustainable_class_residue_floor/evidence/_index|evidence/]]: The lead's machine faces: exact enumerators and certificates for the
+fixed-t rung, the relaxation-wall witnesses, the defined-c prefix
+floor, the ACCEPT census (bijection, semantics agreement, gauge and
+ledger mutations), the ordered-minima scanner, and the
+selection-price table with the r_V threshold checker. main.py runs
+the bounded legs and exits 0 iff every decisive check is green.
 
 ***
 
@@ -170,6 +161,41 @@ from `t = 1` to every fixed `t`.
    asymptotic entropy headroom. Any thinness pricing must come from an
    ordered-residue mechanism, not letter counting.
 
+   **The bridge closed as a question (reflexivity).** The pin-ledger
+   telescope supplies no transfer to build here, because the transfer
+   display is an identity. At every full run anchor `(r, d)` of any
+   word, with `ℓ = r + d`, `M = 3^{O_r}`, the pin congruence makes
+   `m ↦ n' = (2^ℓ·m − C_r − 2^r)/3^{O_r}` an increasing bijection
+   between the positive members of the pin class and the integers
+   `≡ R_ℓ (mod 2^ℓ)` above a fixed bound, with step `2^ℓ` in `n'`; the
+   positive cylinder representative `R_ℓ` has a positive corresponding
+   mantissa (its finite parity prefix is the given word), so **the
+   exact per-anchor pin floor equals `R_ℓ`, at every anchor, with no
+   late-anchor or `m < 3^O` hypothesis** (checked on every odd-starting
+   word at every length 3–14 — 36,879 anchors, the dropped-`2^r` and
+   flipped-carry mutations changing all of them; the early cases
+   `m ≥ 3^O` are present and conform). Hence min-over-accepted-class of
+   per-word pin floors IS min-over-class of `C` itself, reflexively;
+   the enemy of the class minimum is not a designed word but the orbit
+   word of `G*(N)` itself (at level `N` the least representative of a
+   class is an odd integer whose word is its own orbit word — greedy
+   low-chasing is bit-freezing the seed; measured frontier lineage at
+   `V = 4, F = 5`: 239, 495, 2287, 4591, 84975, 192751, refining
+   cylinder-wise, `2287 ≡ 239 (mod 2^{11})`). And the constraint
+   system itself is congruence-free: dip-freeness is the archimedean
+   carry floor `C_k > V·2^k − 3^{O_k}`, the interior window condition
+   is identically `3d' − 2g > V` — a depth floor keyed to the gap with
+   NO ceiling — so the admissible next-depth window at fixed `F` is
+   unbounded above, and no single-hop or per-window exclusion of low
+   pin visits is possible even in principle: the mechanism this face
+   demands is multi-hop phase rigidity on a class STRICTLY CONTAINING
+   the H1-window class of the pin route's posed gap
+   ([[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger]],
+   the single-branch exit problem). Sustainability forces nothing
+   about the deficit per-word — both deficit extremes are
+   sustained-compatible, and the flat family `(1^{d_V}0)^∞` is
+   alignment-rejected at `F = r_V` by the strict `p* > ld` inequality.
+
 Calibration inherited verbatim from the SUST lead: every enumerated or
 sampled seed terminates, so finiteness on searched domains is a
 triviality — the machine faces measure shape only and are no evidence
@@ -239,15 +265,117 @@ over the class, the coset-minimum vocabulary of L596. Adjacency stated
 anchors consuming L580(b)'s bridge; this census is seed-side ACCEPT
 counting on the cylinder tree — different object, no shared display.
 
+**The selection price (the cover-start allowance F, measured and then
+closed by an exact threshold).** Exhaustive exact tables over every
+integer level `N = 16..28` at every `F` (268,402,688 class-level nodes;
+independently re-validated against both corpus source semantics on all
+32,768 odd residues at `N = 16` — 2,097,152 comparisons, zero
+disagreements; extended to `N = 32`, 4,294,934,528 nodes, all overlap
+cells byte-identical): at every tested level the first nonempty
+allowance is CONSTANT in `N` — `F_min(V) = 3, 4, 5, 7` at
+`V = 1, 2, 4, 8` — and a self-contained candidate argument
+(`evidence/threshold_lemma.md`) gives the exact all-`N` nonemptiness
+threshold `r_V = min{r ≥ 2 : 2·3^{r−1} − 2^{r−1} > V·2^r}`, necessity
+from the all-ones-prefix gauge ceiling before the last V-dip,
+sufficiency by the constructive word `1^{r_V−1}0 1^{N−r_V}` — checked
+adversarially on every odd class at `N = 2..13`, every `V = 1..64`,
+every `F` (6,264,870 predicate evaluations, zero failures; weakening
+the strict inequality fires at `V = 1`). Consequence, stated as the
+honest redirect: mere NONEMPTINESS has a constant explicit selection
+price, so it cannot supply an ordered-residue floor — while the least
+accepted residue keeps growing in the deepened box (at `F` fixed just
+above threshold, `N = 16 → 32`: `V = 4`: 239 → 2287; `V = 8`:
+959 → 6591; counts strictly increase, so depletion and least-element
+growth stay cleanly separated). The ordered-residue problem therefore
+lives at FIXED `F = r_V`: control the least numerical representative
+there (or prove a realizability transfer from the outer surrogate to
+true orbits). The gauge-no-carry mutation changes every `V`-row of the
+table (the census feels the carry at every allowance); the
+coefficient-2 ledger mutation fires on every `V ≥ 2` row at the smaller
+populated allowances and can have slack at `F ≥ 14` — the two controls
+separate the two load-bearing mechanisms without overclaiming
+per-cell sensitivity.
+
+## The frontier re-priced (inertness, the dichotomy, and the loss column)
+
+**Windows are inert at the minimum — and, where tested, everywhere.**
+With `DIP(r)` = no V-dip in `(F, N]` and `ALIGN(r)` = a G-candidate pd
+anchor starting in `(ld, F]` (or the truncated-run repair), the full
+predicate satisfies `ACCEPT ≡ DIP ∧ ALIGN` exactly on all 32,768 odd
+classes at `(V, F, N) = (4, 5, 16)` and on ALL odd classes at
+`N = 20, 24` for `V ∈ {1, 2}` (exhaustive: accepted counts 13,624 and
+171,442 at `V = 1`, 4,485 and 55,834 at `V = 2`, identical under both
+predicates, minima 27 and 71 identical; the ledger-coefficient mutation
+changes 59/789/64 decisions, so the window test is live, not omitted);
+at `(8, 7, 16)` exactly 3 of 32,768 classes are window-decided, none
+near the minimum, and the rejection census strictly below the minimum
+carries zero window rows through `N = 64`. The problem of the
+fixed-`F` ordered residue is therefore a DIP-SURVIVAL frontier with an
+O(1) alignment overlay — one inequality family
+`3^{O_k} + C_k > V·2^k` against the orbit itself — and any thinning
+pose priced in window scores is graded against this inertness face
+first.
+
+**The dichotomy, in honest coordinates.** Dips are monotone (a V-dip
+at `k_0 > F` rejects `r` at every `N ≥ k_0`), and dip-freeness past `F`
+forever forces `x_k(r) > V` for all `k > F` (`Δ_k = x_k − (r−1)P_k`
+with `P_k > 0`), so for `V ≥ 2` the orbit never reaches the `{1, 2}`
+tail: **`G*(N)` bounded along a subsequence forces a non-terminating
+odd integer**, and rateless growth is equivalent to "no odd integer is
+dip-free past `F` forever" — the fixed-`F` class minimum IS (S)
+anchored at `F`, in coset coordinates. Growth on searched domains
+follows from pointwise termination with no rate (the recorded
+calibration), and any PROOF of growth is termination-strength on the
+sustained class. Enemy taxonomy narrowing the climber cell: eventually
+periodic words with `ν(w) ∉ Z_{≥0}` carry the defined-`c` floor
+`R_K ≥ 2^{K−c(w)}` and rigid gap-1 cells carry per-word exponential
+certificate chains — both uniform-floor sub-classes with measured bite
+at the minimum ZERO (the frontier words are neither) — so the class-min
+enemy is fenced into the non-e.p., non-rigid climber cell: the
+record-climbing integers. A band-dweller branch closes conditionally:
+accepted `r` with gauge `Δ_k ≤ W` throughout `(F, N]` and
+`N − F > W(1 + r)` has a repeated orbit value, hence a nontrivial cycle
+below `W(1 + r)` with all values `> V` — impossible below the verified
+cycle radius (consumed as a fence); the closure is quantitatively
+vacuous at reachable scale (the bound is negative at every measured
+minimum) and is sign-consuming exactly through the cycle exclusion
+(under `3x − 1` the attractor `{5, 7, 10}` band-dwells forever at
+`V ≤ 4` — machine-checked — while under `3x + 1` the attractor `{1, 2}`
+sits below every `V ≥ 2` and forces the dip).
+
+**The loss column (is the outer census the right instrument?).** The
+outer ACCEPT minimum under-prices the least TRUE-orbit realizer, and at
+`V = 8` the loss GROWS: `LOSS := true/outer` runs `≈ 196` at `N = 16`
+(187,839 / 959), `583103/1471 ≈ 396` at `N = 20`, and
+`851391/1471 ≈ 579` at `N = 24` (ascending scans certified complete
+below `2^{20}`, no orbit-cap unknowns), while at `V = 4` the loss falls
+to `4591/495 ≈ 9.3` and freezes (true minimum 4,591 stable through
+`N = 24`) — no uniform monotone law, and the depth-shift echo (true
+minimum at one level equal to the outer minimum at a deeper level) does
+not replicate across `V`. Transfer-as-tightness is dead;
+transfer-as-existence survived where probed (the outer minimum class
+959 first realizes at lift `t = 741`, seed 48,563,135; no accepted
+class without a realizer found). Measure arguments cannot produce the
+lift (the a.e.-only fence, and integers are Haar-null in `Z_2`); if
+`LOSS(·, 8)` diverges, the census growth signal is a strict
+under-estimate of the mechanism's real strength.
+
 ## What would sharpen this
 
 An adversarial walk of the fixed-t candidate proof and of the
 relaxation wall's flat construction (each one page, elementary); the
 `t = 2` closed-form parametrization through the Lemma 6.1 mechanism as
-a sharper base; the ordered-residue MECHANISM behind the growth signal
-(why does the minimum survivor grow — entropy cannot fund it, so what
-does); and the count-vs-F selection-price table (the first measurement
-of obstruction 2's selection price, posed, never landed).
+a sharper base; an adversarial walk of the nonemptiness-threshold
+candidate argument (`evidence/threshold_lemma.md`, one page); and the
+ordered-residue MECHANISM at fixed `F = r_V`, in its re-priced form:
+the dip-survival frontier's growth (windows inert; entropy at zero
+headroom; the pin telescope reflexive — the mechanism must be
+multi-hop phase rigidity on a class strictly containing the pin
+route's posed gap, so whoever closes either closes at the shared
+core); the inertness replay at higher `(N, V)` cells with a hunt for a
+window-decided minimum (finding one kills the reduction); and the loss
+columns `LOSS(N, 8)` beyond `N = 24` — divergence would mean the outer
+census forfeits the mechanism's real strength.
 
 ## Owner's grade (the front that owns this ladder)
 

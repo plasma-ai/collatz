@@ -52,7 +52,9 @@ operator, not this tree), and the window-restricted minimum sweep
 window_minimum_sweep lead]], measured, ~2.5x under the raise);
 behind them, the band-scale verification gaps above m = 92
 (odd-index champion checks and witness floor-provenance --
-checkable computations, not conceptual doors).
+checkable computations, not conceptual doors); the
+structural-omission sub-problem's prosecution is at sea (a dedicated
+leaf on the owning front).
 
 **The fixed bar (stated before any door program is priced).** A
 corner residue theorem earns its keep iff it excludes a positive

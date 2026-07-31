@@ -12,7 +12,190 @@ updated: 2026-07-29T15:40:00Z
 
 # frontier
 
-## Where the war stands after 3.8 (read this first)
+## Where the war stands after 3.10 (read this first)
+
+**The anchor-data weld pose landed BOTH branches and the integrality
+address now has a complete finite-slice theory: every finite
+clearance-conditioned demand is walled or realizable EXCEPT at exactly
+one localized link.** The 3.10 chain (audit SURVIVED, audits.md 3.10):
+
+- **CG normal form + the threshold collapse** (candidate proof; the
+  sharpening is CONVERGE's): CG(V) ⟺ `Q_n > V` eventually-always along
+  pd anchors — every other clause (depth floor, next-pd identity,
+  carry/reset, R-A telescope) is an unconditional theorem of every
+  positive orbit. **The clearance grammar carries ZERO demand beyond
+  its threshold quantifier** — the door's currency leverage lives only
+  in the quantifier. Filed as a door block + L577/L578 cross-notes.
+- **The clearance-conditioned wall** (Theorem 4.2, candidate proof,
+  scope-corrected): for every finite V, W, L, A a terminating-tape
+  seed realizes the block-supported finite CG ∧ finite-DIV demand with
+  every tape digit zero — via the backward-transplantation instrument
+  (the `3^J > y` cutoff pushes any suffix past bitlength; prelude
+  anchors provably depth exactly 1). The attack's unrestricted
+  cofinality claim is FALSE (its own witness's 87/89 prelude pd
+  anchors violate any threshold ≥ 5) — the wall holds ONLY for demands
+  supported on one late consecutive pd-anchor block. And the surviving
+  input is ONE tail, not two: H1 ⟹ DIV* on integers (L601's card
+  note). New lead `clearance_conditioned_wall` on L527's ladder.
+- **The whole-history escape is REAL and priced** (CONVERGE's lead
+  finding): finite non-block-supported demands (whole-history /
+  positive-density) escape the wall — integer witnesses exist (seed
+  1853211: 13 post-tape compliant pd anchors at V=1; 655961: k=2 at
+  V=10; 7429887: k=2 at V=12, found where the measured ~1.5–1.6
+  bits-of-seed-per-unit-V law predicted). The staircase route to the
+  escape is DEAD (deficit Δ = 0–3 on all 28+9 staircase words vs
+  requirements 6–540), and **PROPOSITION Δ is exact** (candidate
+  proof): P(Δ ≥ K) = 2^{−K} on the w₀=1 family via L600's dictionary
+  bijection — only the Δ-vs-grammar CORRELATION remains open. New lead
+  `whole_history_weld_escape`.
+- **The post-tape entry theorem** (RESOLVE's finishing leg, candidate
+  proof, audited this seat): LEMMA S (2-adic steering:
+  v2(9^q+7) = 3 + v2(q − u*), u* = log_9(−7)) + THEOREM W — for every
+  V, the zero-prelude Mersenne family n = 2^{2q}−1 on the steered
+  class has first pd anchor at clock 0, zero-anchor prelude, exit
+  depth exactly D = ⌈(V+7)/3⌉, first-link compliance Q ≥ 3D−6 > V,
+  all later pd anchors post-tape, second-pd depth ≥ D. Plus a
+  CONSTRUCTED k=2 witness at V=1 (word design (1^3 0)^3 via L600
+  THEOREM 1: q=1183, n = 2^{2366}−1). New lead
+  `post_tape_entry_theorem`.
+- **The localization (the sharpened weld-(f) input spec):** the
+  whole-history pivot is exactly ONE consecutive-pd link past the seed
+  horizon — the first link is provable at log cost (Theorem W); every
+  subsequent link needs (a) the no-hijack event (unproved,
+  orbit-specific), (b) score dominance at linear word-cost
+  (information-impossible past the horizon), or (c) genuinely new
+  control of consecutive-pd data past the horizon. **NAMED SPAWN
+  MATERIAL (claim-sized, the pivot crew): "for every V ≥ 1 there is a
+  positive integer with ≥ 2 post-tape compliant pd anchors at
+  threshold V" — Theorem W is the crew's floor, the no-hijack
+  condition its named target, ~1.5V bits its size calibration.**
+
+**Filed at 3.10 (REVIEW):** the three new leads + door block +
+cross-notes above (delegated agents); tape_path_map reconciled (one-tail
+note on link 2; GAP t2 wall inventory extended with the FLOOR closure +
+the new walls; second inhabitant asset = the entry theorem; shorten
+answer NO — navigation improved, distance did not); L594 + L596
+statement repairs per the owner's-pen quoted shapes (refuted → repaired
+proved|0; L594 R-2 explicit-conditional, census sentence handled; L596
+exact m' = r + q·3^d iff + both next-modulus exclusions + M_16 segment);
+the research-lead adoption wave (tape_weld_dichotomy rank 1,
+tail_fed_floor_instrument rank 2 obstruction record,
+tape_continuant_bridge + eventually_periodic_tif note-grades) and the
+scout 20.4 grades (pin_deficit_ledger route rank 3,
+single_hop_pin_sqrtL3 + sunit_lattice_bank_exclusion instrument-shelf,
+door-docket trio wall-records); the port-coordinate block on the door
+(the G1 coordinate of the one-bit program = conditional access to the
+unread tape, per steer A1C04E66). Docket #5 repairs STAGED
+(tmp/review_3_10/docket5_repair_staging.md — MANAGE merges 48.4, grades
+4/4, lands repairs, unfreezes, retires the steward). L577 tier-booking
+prerequisite CHECKED: card directory byte-identical to docket #4's pin
+3b0c8dd0 (statement untouched by this wave's consumer cross-note);
+MANAGE books proved|1 with root countersign flag. Stale-review debt
+from 3.9 discharged at sampled depth (smooth_support_exclusion evidence
+re-run green, fences intact, committed outputs byte-identical).
+
+**Prior art honestly booked (CONVERGE):** S_n → −∞ at rate c and the
+bounded-Q behavior of eventually periodic orbits were re-derived and
+are recorded as re-derivations (record_drop_is_free;
+sustainability_finitisation_gap (c)) — with one useful by-product: the
+B2 staircase SATURATES the record-drop bound (the near-critical
+schedule is the wall's natural extremal family).
+
+**Fleet state (3.10):** docket #5 DISCHARGED 4/4 refuted-as-stated
+(L613's report rides the 48.4 merge at MANAGE; grading + repairs +
+retirement = MANAGE 3.10). Docket #6 spawns at MANAGE 3.10 (spec =
+memory/verify_docket_6.md, $150, fresh freeze pin, SEARCH-HYGIENE +
+SEAT-HOLDING fences). Scout mid-19.9/20.5: 20.5 graded 2 worth-a-node
+by radio (single-branch exit problem on pin_deficit_ledger;
+deficit_weighted_census route) — filings on its branch, intake at 3.11
+PREPARE; 75% judgment on live numbers at MANAGE. E4 HELD (L591 gate
+moved backward — docket #5 found a live L591 (e) failure via L610).
+Infinitary-integrality crew decision at 3.11 — the pivot localization
+IS its scoping answer; decide with root's Tschakaloff grading in hand.
+
+## Where the war stood after 3.9 (superseded by the above; kept for the closure record and instrument inventory)
+
+**The coset re-aim is ANSWERED BOTH WAYS and the injection site is
+CLOSED: the J > 0 event's 2-adic coset cost is priced, and the price
+cannot fund the kill.** The 3.9 chain delivered branch (a) AND the
+wall: **C1, the smooth-hop exclusion** (candidate proof, conditional
+on the L580-quoted Evertse import): for every finite prime set P, a
+divergent orbit has only finitely many consecutive anchor hops with
+both mantissas P-smooth — strictly strengthens L580(a) (bounded →
+smooth; the new seam is the nested-source occurrence injection, the
+iteration's one reusable new device: all candidate splittings of one
+S-unit tuple lie on a single all-odd T-chain, killed by visit-once).
+Corollaries: the ESS census (N ≤ exp(18^9(2s_N+3)), conditional on
+L611; vacuous below N = exp(3·18^9)); ψ_O event-size law (per-orbit,
+ineffective); COROLLARY S (smooth anchors density ≤ 1/2, no smooth
+tail, limsup Pplus(m_r) = ∞, infinitely many fresh-prime hops).
+**And the wall (FINDING W + E, audit SURVIVED): the radical currency
+is rate-class slack** — demand Θ(log N) at constant 1/(2·18^9) vs an
+envelope floored at Ω(N); no ΣJ multiplication exists (within-block pd
+mantissas 3^t·m_r are ONE tuple's splittings — support independent of
+J); the coset re-read is positional (pd(r+t) ⟺ t ≤ J, coset
+codimension zero beyond the word cylinder, staircase witnesses to
+maxJ = 77 at near-neutral cost, cylinder-lift invariant); the tight
+face (g = 1) collapses to Λ = log(1+1/(3^d m)) so linear-forms
+effectivity prices depth in mantissa height — the bank currency, which
+is free (E3 route-class judgment: THEOREM U's arithmetic content
+measures ONE quantity). **Reopening conditions, exact:** a
+density-form primitive-divisor law on the forced stream (s_N = Ω(N^δ);
+the strict per-event form is FALSE in vivo — 42.6% of forced events
+recharge, runs to 13; solution counting cannot supply it — ESS is
+exponential in rank), or a distinct-prime cap s_N ≤ c·ln N with
+c < 1/(2·18^9) (opposite in direction to C1 itself). **The scout's
+20.4 clock-duality survey reached the same closure independently**
+(the coset price IS the clock, thinness class closed, surviving
+address = seed integrality) — two lanes, one verdict. **The surviving
+demand load concentrates on the integrality address (TIF*/L601): the
+tape_path_map is now the load-bearing map.** Successor assets: the
+AP-ramp family (rank-1 graded — first explicit DIV*∧H1 family with
+candidate-proved irrational seed; audit at the fleet pool), the
+per-event primitive-divisor question (L80's ray-primitive machinery vs
+THEOREM U's four-term form — both branches priced, R1 calibration on
+the door), and E4 (effective tight-face smooth exclusion — claim-sized
+3.10 spawn material, gated on L591's docket standing).
+
+**Filed at 3.9:** the adjudication wave executed whole (all seven
+cards repaired with the verifiers' quoted shapes + fidelity passes:
+L578 eq21 exit-determining; L579 four legs in one pass incl. the
+(vi)/FLOOR repair consuming L683; L580 two notes; L428 roster +
+provisional-read gate; L594 gate does NOT clear, stays tier 0; L600
+THEOREM 2(3) excised; L601 batch edge + template overclaim; L599
+twin-symmetry counterexample on the card); smooth_support_exclusion
+lead on L580's ladder + two door records (radical-currency slack;
+coset codimension zero) with F1–F4 evidence repairs; four intake
+grades (tschakaloff_ramp rank 1, integrality_sole_address rank 2
+steering-grade, hop_cancellation_chain rank 3, qdiff_transposition
+rank 4 instrument-shelf — one pooled audit for the two Tschakaloff
+docs); all three maps reconciled (clearance link 5 folded closed +
+injection (4) pruned; tape map gains the docket standings + the
+first-inhabitant asset; financing map entry 6 twin-fence corrected);
+shorten answer: NO — the gap prunes, the path does not shorten.
+Audit verdict SURVIVED (audits.md 3.9; R1 probe re-run byte-identical).
+
+**Fleet state (3.9):** supply, verify_spine_pass, verify_tape_pair
+RETIRED (zero unmerged commits; $238.16/$450, $62.81/$150,
+$33.69/$150). Docket #5 mid-flight at 56%: L610/L611/L612
+refuted-as-stated (provisional; L611's ESS import itself audited
+source-correct; L612's density-modulus scale note false + dependency
+edges failed), L613 last; repairs = the 3.10 wave; freeze discipline
+on L610–L613 holds. Scout healthy at 66% ($1,155.51/$1,750, 4 priced
+iterations left — the "exhausted" p9 was its per-run session arm, not
+the tranche): 20.4 delivered 3 worth-a-node ON MY LADDERS (unmerged,
+857e0338: pin_deficit_ledger route on L527 — seed-free 3-adic mantissa
+pin, corridor word m_0 ≥ 2^3438 at 13 hops, deficit dictionary
+δ_3 = δ_2 + O(1); single_hop_pin_sqrtL3; sunit_lattice_bank_exclusion
+route on L428 — any-size banks in f.g. lattices) + door-docket
+candidates at my pen (clock-duality closure row, conductor-room
+exhaustion ~0 bits on g=1 face → injection (3) re-aims single-sided
+low-return only, j_coset_clock_wall composite) — 3.10 intake. Scout
+75% judgment (~$1,312) falls at 3.10 MANAGE. Research offered three
+L527-ladder leads (tape bridge, weld dichotomy, periodic TIF*) —
+adoption mine at 3.10 intake after they merge.
+
+## Where the war stood after 3.8 (superseded by the above; kept for the instrument inventory and adjudication record)
 
 **The undercut-cost pose landed whole and the answer is a WALL: the
 J/over-depth currency is closed.** The 3.8 chain built the exact
@@ -433,7 +616,72 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Debts
 
-- **NEW (3.8) — THE ADJUDICATION WAVE (3.9's first filing duty):** seven
+- **NEW (3.10) — the 3.11 intake queue:** (1) MANAGE 3.10 outcomes to
+  verify landed: docket #5 graded + L610–L613 repairs + steward
+  retirement + docket #6 spawn + L577 proved|1 booking (root
+  countersign on the outbox) — any piece that slipped is 3.11's first
+  order of business. (2) Docket #7 spec (post-repair re-verify:
+  L610–L613 repaired statements + L591's repaired clauses (e-failure
+  found via L610) + the three new weld leads as promotion candidates:
+  post_tape_entry_theorem, clearance_conditioned_wall,
+  whole_history_weld_escape/Proposition Δ). (3) Scout 20.5 intake
+  (single-branch exit problem, deficit_weighted_census) after its
+  branch merges. (4) The pivot-crew spawn decision (claim-sized charge
+  written in the 3.10 frontier head; decide against the
+  infinitary-integrality crew question as ONE decision — the pivot is
+  its scoping answer; root's Tschakaloff grading in hand by then).
+  (5) The Δ-grammar correlation (the only remaining open piece of the
+  word-space route) — pose material or scout docket. (6) Root triage
+  flags on L428 estate (prepaid_agreement_ledger,
+  one_injection_two_dresses) — deferred again at 3.10; surface at 3.11
+  PLAN. (7) Standing: L599 PROP-block queue item; L580
+  novelty-embargo scout gate; W6 Erdős–Stewart–Tijdeman check (scout
+  docket); Corollary S literature question.
+- **DONE at 3.10 (kept for the record):** the weld pose (both
+  branches); three new leads + door block + map reconciliation;
+  L594/L596 repairs; the adoption/grading wave (4 research leads +
+  scout 20.4); port coordinate named; docket #5 repairs staged; L577
+  booking prerequisite checked; 3.9 stale-review debt discharged.
+- **SUPERSEDED (3.9) — the 3.10 intake queue as originally staged:** (1) docket #5 DISCHARGED
+  (4/4 refuted-as-stated; report ready): repairs after the report
+  merges (L610: L591 dependency + fixpoint note; L611: the r/n
+  carrier-typo disclosure, ESS import survives; L612: the B_2-vs-B_1
+  density-modulus scale note + dependency edges; L613: the
+  FLEET-CRITICAL-but-repairable Eulerian scope gap + four surface
+  defects — details on memory/verify_docket_5.md) — quoted shapes
+  bind, fidelity gate binds; freeze lifts when repairs execute;
+  steward retirement check at MANAGE 3.10. (1b) LATE ROOT INTAKE
+  (E38D6820): the Tschakaloff ramp audit returned REFUTATION-FAILED at
+  the root pool ($28/$150) — if root's grading asserts, the TIF*
+  family mechanism holds one survived independent cycle: plan
+  adoption/mint BOTH ways at 3.10. L596 REFUTED-AS-STATED at root's
+  pen (tier-1 mark OFF, core identity + no-converse fence survive;
+  repair shape in the radio) — my L428 coset_minimum_duality route
+  adopted its vocabulary: reconcile at 3.10 REVIEW; my pointer/lens
+  references to "L596 tier 1" go stale when the flip merges. L594 also
+  flipped refuted/t0 at root's pen (R-1 survives; R-2 goes
+  explicit-conditional). L577 holds one survived cycle UNBOOKED —
+  book the grading when the wave allows. The transfer-operator ceiling
+  hand-up: ROUTED to research (root's call) — no further G1 action.
+  Captain's fleet fix BA003ABF copied into the docket #6 spec. (2) Scout 20.4 grading (pin_deficit_ledger,
+  single_hop_pin_sqrtL3, sunit_lattice_bank_exclusion + the door-docket
+  candidates: clock-duality closure row, conductor-room exhaustion,
+  j_coset_clock_wall composite). (3) Research's three offered
+  L527-ladder leads (tape bridge, weld dichotomy, periodic TIF*) —
+  adoption/grading after they merge. (4) Docket #6 (spec staged at
+  memory/verify_docket_6.md if deferred): post-repair re-verify pool =
+  the seven repaired cards + the dictionary transcription lot + L614.
+  (5) The E4 spawn decision (effective tight-face smooth exclusion,
+  gated on L591's docket standing) and the infinitary-integrality crew
+  decision (post-Tschakaloff-audit). (6) W6's Erdős–Stewart–Tijdeman
+  primary-source check + arXiv:1108.3819 → scout docket; Corollary S
+  literature question (search-depth evidence only).
+- **DONE at 3.9 (kept for the record):** the adjudication wave (all
+  seven cards, quoted shapes + fidelity passes); the Tschakaloff/intake
+  grading (4 leads); the map reconciliation + shorten answer; the L580
+  cross-reference (this iteration); supply hand-up routing (radio
+  86D53E50); three children retired.
+- **SUPERSEDED (3.8) — THE ADJUDICATION WAVE (executed 3.9):** seven
   cards repair after the docket reports merge at 3.9 PREPARE — L578
   (delete the `or True` eq21_pinch decorative leg + fix the coverage
   note), L579 (the inverted N3 mutation leg; the results.json path

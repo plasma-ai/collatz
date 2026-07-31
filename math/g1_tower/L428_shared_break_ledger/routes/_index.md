@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-30T04:28:55Z
+updated: 2026-07-30T15:48:08Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -59,14 +59,13 @@ rungs, a half-Fermat ladder converging to log_2adic(−3)/4, and one
 tracking class per scale. Serves g1. Posed: mint the dictionary,
 then the scale-doubling digit-overlap lemma.
 
-[[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy/]]: The pay-or-certify trichotomy: the published 2-adic linear-forms
-cap on the coset demand, composed with the bank telescope, forces
-every hop of a deep g ≡ 1 tail to pay bank churn at rate ~L3·d,
-or even steps, or certify bank level >= c·d/polylog(d) — shrinking
-the demand rate law's missing object to a burst-localization
-question. Serves gap g1. Posed sub-problem: the burst gap — the
-per-window quantifier localization; gated on the linear-forms
-import row.
+[[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy/]]: The pay-or-certify trichotomy: the minted 2-adic cap (L591) composed
+with the bank telescope forces every hop of a deep g ≡ 1 tail to pay
+bank churn ~L3·d, or even steps, or certify bank level >= v/15,835 —
+the absorption lemma (candidate) removes the cap's regime side
+condition on the continuation branch, so the certify branch carries
+no log-d factor. Serves gap g1. Posed: the burst gap; the composition
+lemma (bridge item 3) is claim-sized and now fully displayable.
 
 [[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row/]]: Card-ready, id-free draft of the explicit archimedean and 2-adic
 linear-forms import shared by the consecutive-pd exclusion, the
@@ -100,6 +99,16 @@ price into the injection currencies. First exact quanta: the
 ord-divisibility persistence law and the 3-adic write/erase
 dictionary at exit gaps. Posed: the block-level census pricing
 the record-increment law's currencies before imports.
+
+[[g1_tower/L428_shared_break_ledger/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas from
+the coefficient/enumeration role into the S-unit variable role
+extends the bounded-bank exclusions to mantissas of any size in any
+fixed finitely generated multiplicative lattice — Evertse 1984
+qualitatively, the ESS 2002 uniform count explicitly when 3 is
+outside S — forcing recurrent prime injection into the anchor bank
+stream on every divergent orbit. An arithmetic-injection-form
+fragment; posed sub-problem: the mantissa-extraction lemma and the
+enlarged-group re-run. Lead language throughout.
 
 ***
 

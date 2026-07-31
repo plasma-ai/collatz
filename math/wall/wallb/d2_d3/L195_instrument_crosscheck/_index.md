@@ -175,3 +175,19 @@ statement belongs to the area manager.
 
 1. Re-run a fresh-context whole-statement verification against the
    narrowed scope and let the area manager grade the result.
+
+## Verification record (root docket #1, grade of record)
+
+The root's verify steward pass on this row returned
+**refuted-as-stated against its pinned statement**: the pinned
+version's literal no-floats clause contradicted the seed-pinned
+MT19937 binary-float comparison that selects the seeded-random
+corpus. The finite evaluator agreement itself — the claim's content —
+**survived disjoint reproduction**. The repair the verdict orders is
+already implemented by the statement as it now stands (the
+wall-estate repair pass, prior to the grade): the exactness clause is
+scoped to the window-data, schedule, and L3-symbolic calculations,
+and the float corpus selector is disclosed in-statement as
+deterministic and reproducible. Status stays proved, tier stays 0;
+the row is ready for regrade against the current statement — the
+regrade docket is the root's.
