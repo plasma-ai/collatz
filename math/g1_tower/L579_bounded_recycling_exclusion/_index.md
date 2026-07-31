@@ -124,7 +124,7 @@ statement: |
   contrast with L426/L427's kappa = 57 horizon and q_217 is part of
   the point). [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L379, L29, L683]
 created: 2026-07-29T14:55:00Z
 updated: 2026-07-29T18:09:26Z
@@ -201,9 +201,20 @@ gcd 3 not dividing 2^4 + 1 = 17.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded this front; the assembly was independently
-re-derived and its evidence freshly re-run under this front's adversarial
-audit. The pooled independent docket pass adjudicated the pre-repair package
+Proved, tier 1 — the repaired pinned statement survived an independent
+fresh-context adversarial verification charged to refute it: the pooled
+repair-wave docket (L600, L601, L599, L428, then the spare lot L578, L579,
+L580), an isolated verify vehicle reading only bytes at pin
+`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
+refutation-failed — the N3 control, results path, and ceiling unit are
+repaired; the finite and asymptotic scopes survived the attack. The card
+directory is byte-identical to that pin at booking. The tier is asserted by
+the commissioning front on the steward's independent pass, never by the
+author seat.
+
+Earlier standing, kept for the record: author-recorded this front; the
+assembly was independently re-derived and its evidence freshly re-run under
+this front's adversarial audit. The pooled independent docket pass adjudicated the pre-repair package
 refuted-as-stated on evidence and consequence surfaces — an inverted
 (decorative) N3 plus-carry mutation control, a committed keeper snapshot
 whose embedded output path broke the promised byte-match, and (v)'s

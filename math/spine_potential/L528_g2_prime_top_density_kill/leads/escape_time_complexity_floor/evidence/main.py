@@ -13,6 +13,8 @@ Evidence, not proof.  It checks, in exact integer arithmetic only:
   seam dossier, with the measured slack;
 * the COUNTING form  p_w(N) >= (J+1) / ceil(X_J / 2^N)  for arbitrary J;
 * the exact pole identity  (x_j + 1) * 2^j = (x_0 + 1) * 3^{O_j} * Q_j;
+* repair controls for the CAP quantifier, memberwise transport, and the
+  Theorem-B convention 1/0=+infinity;
 * the bounded-depth growth ceiling table, by integer power comparisons;
 * the FINITE FORM: LEMMA Q's explicit correction bound
   1 <= Q_j,  Q_j^2 <= 2 E_j + 1  (with Q_j = 1 attained and Q_j > 2
@@ -432,6 +434,36 @@ def render(name: str, values: dict) -> list[str]:
     return lines
 
 
+def repair_controls_leg() -> dict[str, int | str]:
+    """Exact controls for the repaired CAP and family/member boundary."""
+    # Phi(n)=2^(1+n/4), p(K)=2^K at (gamma,h,K)=(1/4,1,1); fourth powers stay
+    # in integers: Phi(p(1))^4 = 2^(4(1+p(1)/4)) against (2^1+2)^4.
+    cap_exponent = 4 * (1 + Fraction(1, 4) * 2**1)
+    assert cap_exponent.denominator == 1
+    cap_lhs = 2**cap_exponent.numerator
+    cap_rhs = (2**1 + 2) ** 4
+    assert cap_lhs < cap_rhs  # the every-K claim fails at K=1
+    boundary_lhs = 2 ** (2**1)  # Phi(n)=2^n at n=p(1)=2^1
+    boundary_rhs = 2**1 + 2
+    assert boundary_lhs == boundary_rhs  # strict boundary mutation
+    period = "10" + "110" * 3
+    assert len(period) == 11 and period.count("1") == 7
+    assert 3 ** period.count("1") > 2 ** len(period)
+    for k in range(1, 40):
+        cyclic = period * (k // len(period) + 2)
+        assert len({cyclic[i:i + k] for i in range(len(period))}) <= 11
+    return {
+        "cap_every_K_counterexample_fourth_power_lhs": cap_lhs,
+        "cap_every_K_counterexample_fourth_power_rhs": cap_rhs,
+        "cap_strict_boundary": f"{boundary_lhs}={boundary_rhs}",
+        "period_length": 11,
+        "period_ones": 7,
+        "period_complexity_upper_bound": 11,
+        "G_zero_convention": "1/0=+infinity",
+        "surviving_cap": "eventual finite localization only",
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=Path(__file__).with_suffix(".out"))
@@ -465,6 +497,7 @@ def main() -> int:
             "finite_floor",
             finite_floor_leg(finite_seeds, args.finite_max_steps, args.max_n),
         ),
+        ("repair_controls", repair_controls_leg()),
     ]
     lines = ["OVERALL=PASS"]
     for name, values in sections:

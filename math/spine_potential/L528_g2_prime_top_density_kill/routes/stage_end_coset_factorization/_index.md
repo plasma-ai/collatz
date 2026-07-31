@@ -174,7 +174,25 @@ form only: the three-distance/Ostrowski structure of the
 at exponentially growing modulus (the F-B-compatible reading); the
 band-narrow stratum is priced by
 [[wall/wallb/d1/L261_cf_ladder/_index|L261]]'s certified terrain —
-cite, never recompute rungs (sibling-owned probe cell). The open
+cite, never recompute rungs (sibling-owned probe cell). Sharpened aim
+for this increment: the Ostrowski/three-distance structure is the
+CLOCK, never the repulsion — unconditional all-block avoidance is
+word-false (anchor steering is
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]] in anchor
+coordinates), so the estimate's honest form is ONE effective
+inequality: a Baker/Yu lower bound on rep_{3^{O(N)}}(c_N·2^{−N}) at
+tame times consuming the carry's S-unit digit structure
+(c_N = Σ 3^{O−O(i)}2^{A(i−1)}) in place of its height. Its first
+honest case is two-block words (f = 2), where the form has three
+bounded-height multiplicands and Yu's Forum Math. 19 (2007) bound is
+unconditional; the computable crossover where the adaptive union wall
+(L260/L261) overtakes the Yu bound is either the counterexample shape
+or the induction seam. The kernel-side supporting package (the
+[[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]](b) f = 1
+identification, the dlog linearization ind(s) = log_3(s²)/log_3(4)
+mod 3^{n−1} with valuation-drift law v_3(ind(1+3^j u)) = j−1, and the
+proven-zone structure) is ledger-carried survey ground awaiting its
+mint — a one-page lemma off L557(b) with a hardened evidence leg. The open
 content, sharpened by the equivalence: the clause-(ii)-side forcing of
 NON-REALIZABILITY — what makes divergence-with-cofinal-tameness deny
 every fixed positive integer the whole word — is the route's standing

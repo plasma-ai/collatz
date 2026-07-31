@@ -80,9 +80,12 @@ entropy + recurrence implies homogeneous (Haar or closed-orbit)", the
 enemy is squeezed: Haar is excluded by drift, closed-orbit by
 divergence (bounded integer orbits are periodic), zero entropy by the
 face hypothesis. The kill would be exactly face-shaped: no divergent
-orbit with empirically positive word entropy — the foreign half of the
-cap-law bisection on
-[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]].
+orbit with empirically positive word entropy. This face was formerly
+described as the foreign half of a cap-law bisection; the corrected cap on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
+only localizes transfer firing to finitely many indices and supplies no
+categorical wall. The homogeneous-dynamics route is therefore independently
+aimed at the positive-entropy face, not a consequence of CAP.
 
 **The escape-shaped crude version is wrong, and the kill records why.**
 "Divergence = escape of mass, apply escape-of-mass-costs-entropy" fails:

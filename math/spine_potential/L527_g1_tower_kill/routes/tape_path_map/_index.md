@@ -138,7 +138,19 @@ the two meet only at the war statement itself.
    supported on one late consecutive pd-anchor block force no bit
    ([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]);
    and the clearance grammar carries zero demand beyond its threshold
-   quantifier (the CG threshold collapse on the door). The surviving
+   quantifier (the CG threshold collapse on the door). NEWEST WALL, the
+   collision measurement
+   ([[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]):
+   the height/complexity collision instrument is measurement-complete
+   on this class — it proves TIF\* on every rigid greedy word at every
+   height row (an uncountable family, conditional on the filed
+   exclusion law's rung), and positive-entropy words defeat universal
+   exclusion at every height row with no argued tail — so the
+   envelope/complexity instrument class is CLOSED as a class-wide
+   route, and any t2 instrument must spend on ENTROPY (the filler
+   choice freedom itself), not on height, envelope, clearance, depth,
+   gap, bank growth, or record drop (the wall witnesses and the killed
+   family agree in every one of those currencies). The surviving
    finite conditioning class — whole-history/positive-density demands —
    is REAL and priced
    ([[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]),
@@ -179,6 +191,20 @@ exactly one localized place, so any instrument proving t1/t2 must
 consume precisely what the localization names — one consecutive-pd
 link past the seed horizon — and nothing weaker.
 
+**Third inhabitant asset (navigational, tier 0; the widest):** the
+collision firing boundary
+([[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]],
+candidate proofs, exclusions conditional on the filed exclusion law's
+rung) holds an UNCOUNTABLE proved-TIF\* family inside DIV\*∧H1
+covering every height row `θ ∈ (0, 1]` — where this docket previously
+held one word — together with the exact ceiling: positive-entropy
+words defeat universal exclusion at every row, so the residual
+between the collision instrument and the class-uniform demand is the
+positive-entropy stratum plus the localized pivot. The remaining
+distance on this map is therefore exactly two objects: entropy-side
+integrality (the rank-1 door's sharpened bar) and the pivot's second
+link.
+
 ## The shorten answer of record
 
 This map was charted at the reconciliation that walled the tape lane
@@ -192,4 +218,9 @@ of `ν(w)`), and the first candidate inhabitant family stands on the
 docket. The weld pass narrowed it once more: the demand is one tail
 (H1's), its finite slices are walled or realizable except at exactly
 one localized link, and two inhabitant assets now stand on the gap
-docket. Navigation improved; distance did not.
+docket. The collision measurement narrowed it a third time, both ways
+at once: the proved-TIF\* territory expanded from one word to an
+uncountable all-rows family, and the whole envelope/complexity
+instrument class closed as a class-wide route — the surviving demand
+is exactly entropy-side integrality plus the pivot's second link.
+Navigation improved; distance did not.

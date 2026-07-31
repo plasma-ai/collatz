@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T22:09:24Z
+updated: 2026-07-31T01:41:15Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -36,6 +36,24 @@ is load-bearing: the witnesses' own preludes are depth-1 pd anchors
 of clearance ≤ 4, violating the threshold clause. The surviving
 non-finitary input is ONE tail — H1's (L601's card note). Fills the
 hole L600's COROLLARY names.
+
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary/]]: The collision instrument measured exactly on the G1 class, both sides,
+every height row (candidate proofs; tier 0). KILL SIDE (THEOREM M+): for
+EVERY nondecreasing depth schedule with D_0 >= 22, D_i -> infinity,
+increments <= D_i/2, the rigid greedy word prod_i 1^{D_i} 0 (100)^{m_i}
+lies in DIV* and H1's TENDING horn and satisfies p_w(K) <= r_{i_K} + 2K+3
+(i_K = first block of depth >= K), so the envelope at the complexity
+address never exceeds ~ (3/2)*lambda*K < K bits: the filed collision
+fires at all large K and NO POSITIVE INTEGER realizes the word -- at
+every height row theta in (0, 1], exponential included, with no
+complexity-constant condition. W-star's singleton extends to an
+uncountable all-rows family. WALL SIDE (THEOREM N, tail closed): free
+{100,010}-filler variants with positive entropy defeat universal
+exclusion at every row (sup_K Theta_w <= 2^64 + 1 on the sqrt witness,
+no argued remainder). The residual is ENTROPY-INDEXED: height decides
+nothing in either direction; the door bar for break_ledger_rate is an
+entropy-side integrality law. L614's saturation word and the post-tape
+pivot are untouched; L527 stays exactly as open.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -304,9 +322,19 @@ demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
 one-sided interval [0,L], eventually quantified) -- an equivalent
 formulation, never a reduction, and the fourth lane of one coordinate
 system. The band-to-digit collision cannot exclude L614's saturation
-word at ANY K (complexity x height for K >= 261, the exact cylinder
-R_512 > 2^511 for K <= 260), so DIV*+H1 supplies no class-uniform
+word at ANY K (complexity x height for K >= 193, the exact cylinder
+R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy
+(shell / strip / deep) crossed with increment periodicity and
+factor entropy covers every DIV*-and-H1 word except two inhabited
+cells (the strip entropy cell and the deep void) plus two priced
+walls; the L614 saturation word is placed (Tschakaloff-reached,
+band-to-digit-invisible, no third mechanism needed); two enemy
+words with exact failure coordinates calibrate every instrument;
+ring-1 elimination is closed to bookkeeping. Lead language
+throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality/]]: H1 depth ramps make the tape an exact q-power ladder: the seed of
 w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
@@ -318,6 +346,17 @@ proof's algebra are parity-free in the increment, extending the
 covered family to every integer increment including the canonical
 L614 witness word, gated behind the same audit. Candidate only: the
 posed sub-problem is the non-author audit; novelty unresolved.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension/]]: Lead: the specialized 2-adic Tschakaloff lemma of
+tschakaloff_ramp_seed_irrationality applies verbatim to a strictly
+larger non-AP DIV*-and-H1 family than the AP ramps it was minted for --
+the resonant combs (one AP deep track, constant-depth fillers, periodic
+gaps), whose seed collapses exactly to one Tschakaloff value; includes
+the standard deep/shallow H1 witness shape. Companion rigidity
+dichotomy prices the collapse boundary: one value iff eventually a
+resonant comb; finite form iff quasi-linear depths + periodic gaps;
+otherwise impossible along exactly two axes (exponent stationarity;
+Mersenne prime support). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
 point, depth, and repay are exact clearance arithmetic (p = e_s − h,

@@ -1,0 +1,8 @@
+PASS R1 omitted rule: all 256 outputs are valid lifts landing in {0,1} :: valid=256, target_set=[0, 1]
+PASS R2 omitted rule: membership in {1} is exactly the nonconstant bit w_0 :: ones=128, zeros=128
+PASS R3 omitted rule is a fixed selected lift and is not the canonical rule :: canonical_matches=20, noncanonical=236
+PASS R4 finite-prefix identity: P'(1+S') = 3^c P(1+E') + P(S-E) :: 567 exact Fraction cases, failures=0
+PASS R5 old sequence dichotomy fails on an explicit parity word :: letters=202, high_last=16173092699229880893718618465586445357583280647840659957609/49039857307708443467467104868809893875799651909875269632, low_last=16173092699229880893718618465586445357583280647840659957609/6427752177035961102167848369364650410088811975131171341205504
+
+CHECKS=5 FAILURES=0
+RESULT PASS

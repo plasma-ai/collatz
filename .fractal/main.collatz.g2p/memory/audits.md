@@ -784,3 +784,110 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.11 — audit of the parity-law / all-odd chain (R3 the central claim)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), attached REVIEW seat.
+Timestamp: Thu Jul 30 21:45:59 UTC 2026. Iteration label: **4.11**.
+
+**Record integrity:** all three records carry the current `4.11` stamp;
+CONVERGENCE.md's model stamp (claude-opus-5) and RESOLUTION.md's
+(claude-fable-5) match the deployed step pins read from
+steps/04-CONVERGE.md and steps/05-RESOLVE.md. ATTACK's serving model is
+unrecorded in the activity row (the standing harness gap; CONVERGE
+recorded it as an attribution gap; cost/shape consistent with the codex
+pin). No record failures — fourth consecutive clean chain.
+
+**Central claim audited:** R3 (RESOLVE's finishing attack, the
+iteration's boldest load-bearing product): *on the gap-one depth-{1,2}
+corner grammar, no all-odd word is eventually constant depth 2 — every
+all-odd word takes depth 1 infinitely often* (candidate proof,
+unconditional on the grammar). Chosen because it was born at the LAST
+detached seat and therefore carries the least independent verification,
+while the successor pose (the G conductor bridge) and the door's
+frontier both lean on it.
+
+**Verdict: SURVIVED** (not refuted by this pass; hygiene, not a tier).
+
+Reason, concretely: (1) I re-derived the proof's five steps myself from
+the staged draft — the (C1) reverse construction and its geometric sum
+8·3^{-(M+2)}·Σ(8/9)^k = 8·3^{-M} (|8/9|_2 = 1/8 < 1, so the 2-adic sum
+converges as claimed); the eventually-periodic digit tail of a
+3-power-denominator rational; the degenerate v=0 tails dying on
+all-7s/positivity; the periodic-block-to-real-expansion correspondence
+making "all base-8 digits ≤ 3" ⟺ "the whole coset c'⟨8⟩ mod 3^v lies in
+the open interval (0, 3^v/2)" (order within the block is irrelevant to
+the all-quantifier — the step is sound); and the kill: ⟨8⟩ is a cyclic
+even-order subgroup of the cyclic group U(3^v) (ord 8 = 2·3^{v-2} for
+v ≥ 2; ⟨8⟩ = ⟨2⟩ at v = 1), so it contains the unique involution −1,
+the coset pairs c' with 3^v − c', and the pair cannot both sit below
+3^v/2. No gap found at any step. (2) I re-ran RESOLVE's staged evidence
+leg fresh (`tmp/resolve/promote/evidence_main.py`, my own invocation):
+printed `EVIDENCE PASS: all assertions held`, exit 0, including the
+(U0)-(U3) machine checks (298 hops), C1/C2/C3, and the T-block
+(coset symmetry+exclusion at v = 2..9). (3) I wrote my own independent
+one-file check (different code path, no shared source): for v = 1..9,
+−1 ∈ ⟨8⟩ mod 3^v and ZERO cosets of ⟨8⟩ lie in the open lower half —
+the decisive exclusion confirmed independently.
+
+**Chain verdicts adopted from the records (spot-checked, not re-run in
+full):** claims A (PT), B (AO invariant, with CONVERGE's finite-cylinder
+scope correction), D (ESS gate FIRES, with the guarded-fragment
+qualifier mandatory in any filing) HELD by both detached seats; claim
+C's reproduction exact with significance DOWNGRADED — the same driver
+run 15 hops past the certificate proves extinction at 465 (CONVERGE
+found it; RESOLVE reproduced it from its own run; the downgrade is
+adopted as the filing instruction). CONVERGE's (M1)/(M2) at candidate
+rung and (H)'s measured ceiling at computational evidence; RESOLVE's
+u-coordinate and R2 at candidate rung, R4 refuted-as-stated (failed
+approach with brick). Spot-check of RESOLUTION.md performed per the
+step contract: the evidence re-run above IS the spot-check (its
+verdict table hangs on that artifact), plus the R3 walk.
+
+**Addendum slot (fingerprint):** to follow after all writes.
+
+**Fingerprint addendum (4.11).** Audited-state token:
+`8689c4e75ed8fc9388e85aa2ad7cd5816a1534ee`, computed after all REVIEW
+writes (the three new leads with evidence, both door notes, the
+demand-law-flank fold, the pool4 lot repairs + L582 record bundle,
+the wall verification records, the L583 remint + L584 reversion, the
+pincer fence repair, the route adoption notes, the four display
+fixes, the ledger regeneration, the memory fold, and both
+post-mortems). Timing note, honest: the token was computed at
+MANAGE-start rather than REVIEW-close — the REVIEW session ended
+while the full test battery ran in background (killed at the session
+boundary, partial log at 1,892 lines with every printed leg green);
+no claim-bearing file changed between REVIEW's last write and this
+computation (working-tree surface identical, 43 non-node paths). The
+battery re-runs in background at MANAGE; its exit code is recorded in
+the COMMIT-step gate run. Exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+**Second fingerprint addendum (4.11 COMMIT, token movement explained
+byte-precisely).** The COMMIT-gate re-run returned
+`580edd8c8e10624a3de8f1d40ce6d85be03bfa6d` against the recorded
+`8689c4e75ed8fc9388e85aa2ad7cd5816a1534ee` — a mismatch. Cause,
+established from file mtimes and task records: the L583 evidence
+re-run that REVIEW itself launched in background (and whose green
+exit REVIEW recorded) completed at 22:35:34Z, three minutes AFTER the
+MANAGE-start token computation, regenerating the untracked
+`math/g2_divergence/z/L583_.../evidence/out/results.json` with fresh
+bytes. No statement, proof, label, or prose moved — the mover is the
+output artifact of the exact leg the review verified (printed "all
+L584 legs passed", exit 0). The token is STABLE at `580edd8c…` across
+two spaced re-computations with the gate battery running. Per the
+gate law the review reads as stale on the letter, so the node does
+NOT finish this iteration (it was not finishing regardless — L528
+open, children active); the 4.12 REVIEW covers the settled text.
+Hygiene note for 4.12: evidence regeneration that rewrites committed
+or staged outputs during/after the fingerprint window is the
+recurring token hazard — compute the token only after every
+evidence-leg process has exited (the new standing rule beside the
+subagent-poll rule).

@@ -35,9 +35,13 @@ control. Standard library only.
 currency species.** Setting: shortcut map on the plus lane, germ depth
 d_a = v_2(x_a + 1); u_a = 3^{-O_a} in Z_2; the anchored predictor
 q_a = n + 2^a z_a with z_a = -u_a x_a; the anchored cost Z+[a,b) is
-q_a's bit defect against the parity word, and the diagonal charge
-Delta+ is the exposure coordinate of the retired position-aware
-supplier design.
+q_a's bit defect against the parity word. The diagonal charge is
+defined operationally, on this page: with q_N the length-N
+parity-cylinder realizer of the orbit word (q_N = n − 2^N u_N x_N in
+Z_2), the exposure sequence is e_N = bit_N(q_N) xor w_N and
+Delta+[a,b) = sum_{N=a}^{b-1} e_N. (This durable definition was
+missing — the page pointed only at a retired position-aware supplier
+design; see the verification record.)
 
 ## Statement A — exposure-inertness (the brick)
 
@@ -77,15 +81,22 @@ scope defect touches no consequence below.
 1. **BW-EXPOSE is a walled route**: it asks for Delta+ >= 1 at
    cofinally late anchors, and Delta+ = 0 there at every depth — its
    only possible proof is the theorem it was commissioned to supply.
-2. **BW-FRESH's count mode is a restatement of the cap, not a route
-   to it**: a positive diagonal charge forces the interval to contain
-   a set bit of n, so the postulated family is a bounded-multiplicity
-   injection into a fixed finite anchor set.
+2. **BW-FRESH's count mode is not funded by A alone**: a positive
+   diagonal charge forces the interval to contain a set bit of n —
+   that much A gives — but bounded multiplicity does NOT follow: for
+   n = 1 every interval [0, b) has positive charge through the same
+   lone set bit, so arbitrarily many intervals can share one anchor.
+   The postulated bounded-multiplicity injection needs a separate
+   restriction on the allowed interval family (disjointness or the
+   like), which neither A nor this page supplies.
 3. **Species-level**: any supplier whose currency is the diagonal
    exposure has total budget popcount(n) over the whole orbit and can
    never fund a cofinal floor. A surviving position-aware object needs
-   an unbounded currency; Z+ is one (B), but it is subject to the
-   weight duty recorded on
+   an unbounded currency; B makes Z+ >= 1 per deep late cell, so its
+   TOTAL is unbounded exactly on orbits with infinitely many deep
+   (d >= 3) late anchors — an inventory statement B does not supply
+   (the plus orbit of 1 has no deep cell and total deep-run budget
+   zero) — and it is subject to the weight duty recorded on
    [[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]]
    (a bounded per-cell currency supplies no leverage on the post-FLOOR
    residual), and the species pair is sign-split — A is sign-blind
@@ -102,3 +113,27 @@ the per-odd-step depth decrement are L334 DL-2 / L265 RL1 / L310 /
 L338 F2 on this tree; new here is only the count identity
 Z+[a, a+d_a) = d_a - popcount(3^{-O_a} mod 2^{d_a}), its positivity at
 depth >= 3, and the exposure-inertness consequences.
+
+## Verification record (4.11)
+
+Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
+verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7), jointly
+with
+[[g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation]];
+this page is repaired to the surviving core. Defects found here:
+
+- the page consumed the diagonal charge without defining it — the
+  only durable pointer was a retired supplier design; the operational
+  definition (e_N, Delta+) is now stated in the setting;
+- BW-FRESH's bounded-multiplicity consequence does not follow from
+  Statement A alone (n = 1: every interval [0, b) is positively
+  charged through one set bit) — re-scoped above;
+- the "unbounded replacement currency" reading of Z+ omitted the
+  required infinite deep-anchor inventory (the plus orbit of 1 has
+  none) — re-scoped above.
+
+Survives: the exposure identity e_N = bit_N(n) and the popcount(n)
+cap under the now-stated operational definition; BW-EXPOSE's wall;
+the deep Z-floor, its tightness, and the shallow counterexamples; and
+the depth->=3 scoped pinch. Both frozen evidence legs reran
+byte-identically for the steward on a supported interpreter.
