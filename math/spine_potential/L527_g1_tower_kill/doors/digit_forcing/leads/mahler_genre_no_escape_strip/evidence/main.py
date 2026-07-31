@@ -28,9 +28,11 @@ Checks, all exact (integers and Fractions; no floating point in any verdict):
 Scope: finite computational evidence only; the quantified theorem rests on the
 derivation on the lead page, not on this sampling.
 
-Usage: main.py <report.json>    (exit 0 iff every check passes)
+Usage: main.py [report.json]    (default: output/report.json beside this
+driver; exit 0 iff every check passes)
 """
 import json
+import os
 import sys
 from fractions import Fraction
 from math import gcd, lcm
@@ -127,7 +129,9 @@ def solve_pade(h, ldeg, mdeg):
 
 
 def main():
-    report_path = sys.argv[1]
+    default_report = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                  "output", "report.json")
+    report_path = sys.argv[1] if len(sys.argv) > 1 else default_report
 
     # 1 --- certificates
     certs = {"3^306 < 2^485": pow(3, 306) < pow(2, 485),
@@ -273,6 +277,7 @@ def main():
               "finite computational evidence only; the quantified statement "
               "rests on the lead page's derivation", "checks": CHECKS,
               "n_checks": len(CHECKS), "n_failures": len(failures)}
+    os.makedirs(os.path.dirname(os.path.abspath(report_path)), exist_ok=True)
     with open(report_path, "w") as f:
         json.dump(report, f, indent=1, default=str)
     print(f"wrote {report_path}: {len(CHECKS)} checks, {len(failures)} failures")

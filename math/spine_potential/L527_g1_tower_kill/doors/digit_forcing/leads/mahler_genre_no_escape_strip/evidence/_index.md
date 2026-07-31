@@ -23,7 +23,8 @@ updated: 2026-07-31T21:55:48Z
 ***
 
 `main.py` is deterministic, stdlib-only, takes its JSON report destination as
-an argument, and exits nonzero if any check fails.  Its five checks:
+an argument (default `output/report.json` beside itself), and exits nonzero
+if any check fails.  Its five checks:
 the `2 > log_2 3` and `485/306` bracketing certificates; the grid of
 closing `L` over `s in {2,3,4}`, `deg P in {2,3,4,6}` (some `L <= 2` closes every
 cell, limit ratio `2`); the Padé engine end-to-end on four general grammars
