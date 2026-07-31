@@ -37,6 +37,15 @@ route's own posed sub-problem, carried by an exact finite computation
 (`evidence/`) and one elementary counting identity. It asserts no tier
 and touches no ledger row.
 
+**Ranking.** Fence-inventory context on closed terrain: this
+obstruction is what killed the moving-modulus geometric-sumset
+OR-route (the conductor_discrepancy_orbit route's decision section),
+and its surviving-demand sentence — a certificate must consume the
+phase or the full conductor — feeds the corner door's fence
+inventory. The live pose material it points at is the companion
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index|linear_form_kernel]]
+lead, not this page.
+
 ## Where it points
 
 The route's posed sub-problem asks, at the fixed prime
