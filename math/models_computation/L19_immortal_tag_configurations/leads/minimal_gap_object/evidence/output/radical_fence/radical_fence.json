@@ -1,0 +1,11 @@
+{
+  "arithmetic": "exact Fraction",
+  "slopes_checked": 2980,
+  "bad_denominator": 0,
+  "compositions": 27696,
+  "outside_m_to_the_L": 0,
+  "one_over_B_realizations": 77,
+  "radical_counterexamples": [],
+  "injected_fault": false,
+  "verdict": "PASS"
+}

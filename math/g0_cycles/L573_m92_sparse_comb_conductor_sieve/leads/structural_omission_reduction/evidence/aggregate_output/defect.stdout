@@ -1,0 +1,16 @@
+PASS  closure-free identity b_A-S=2^A-3^K  32766 words
+PASS  planted +1 mutation flips the identity  32766/32766 rejected
+PASS  actual-orbit affine and +1-carry identities  28672 positive odd-start segments
+PASS  defect congruence at every small determinant prime  37013 prime-divisor cases
+PASS  planted nu+1 mutation flips every congruence  37013/37013 rejected
+PASS  defect floor nu>=-1 under 0<Delta(x+1)/2^A<2  19 cases
+PASS  defect floor is sharp  [{'x': 3, 'A': 4, 'K': 2, 'Delta': 7}, {'x': 5, 'A': 2, 'K': 1, 'Delta': 1}, {'x': 11, 'A': 5, 'K': 3, 'Delta': 5}]
+PASS  corner sign-site ratio is strictly below two  X*+1=17233559145553948757362 < 2*t0=22470003382186042514602
+PASS  same-window realization has |nu|<1  if x and y=S/Delta both lie in (T,X*], then |nu|=(Delta/2^A)|y-x|<(X*-t0)/t0<1
+PASS  planted doubled-window mutation destroys |nu|<1 certificate  the strict-sub-octave width is load-bearing
+PASS  corner p is coprime to 3 and divides Delta  
+PASS  (7,11) twin closes at defect zero  [1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0]
+PASS  (7,11) twin attains the demanded residue  S=2363=17*139
+PASS  planted twin-word mutation flips closure data  
+
+14/14 defect-reduction checks passed

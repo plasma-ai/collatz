@@ -1,0 +1,2 @@
+FAIL: 2990 slopes, 10 with denominator not dividing m; 28049 compositions, 4601 outside m**L; 148 realizations of 1/B, 45 violating rad(B)|rad(m); injected_fault=True
+first counterexample: m=2 L=1 B=3 combo=['1/3']
