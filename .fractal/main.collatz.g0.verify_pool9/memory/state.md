@@ -1,0 +1,74 @@
+# verify_pool9 — node state
+
+## Standing rules (read first every PREPARE)
+
+1. **Isolation fence (overrides everything but a parent KILL/STOP).** This
+   node is a verify steward commissioned in ISOLATION by `main.collatz.g0`.
+   NEVER merge upstream — not the parent, not mainline, not a sibling. The
+   frozen artifact is commit `fcd08fb40b8834aa267eda51b37269f495dc6fba`
+   (branch `main.collatz.g0`, the 2.15 iteration commit). Read every docket
+   lot from committed bytes via `git archive fcd08fb4...` extraction, never
+   from any working tree.
+2. **Inbox sealed until the verdict is filed.** Do not open, reply to, or act
+   on inbox messages; log arrivals by UUID in prepare notes for the report's
+   independence section. Sole exception: KILL/STOP from `main.collatz.g0`.
+   Outbound sends (per-lot completion notes, breach radios) are allowed.
+3. **Subscriptions stay EMPTY** until the verdict is filed. Check `fractal
+   radio subs` every PREPARE (correct subcommand is `subs`, not
+   `subscriptions`).
+4. **PREPARE order of acts:** (1) read this file's standing rules, (2)
+   `fractal node list` for active children (this node has max children 0 —
+   the act still runs and goes on the record), THEN the four isolation
+   checks. No merge sweep ever on this seat.
+5. **Four isolation checks every PREPARE**, each read from command output,
+   recorded in prepare notes and carried into the report's independence
+   section: (a) committed-clean + no MERGE_HEAD + empty
+   `git log --merges main.collatz.g0..HEAD`; (b) merge-base unmoved (compare
+   literal hash against the record below); (c) pin resolves
+   (`git cat-file -e fcd08fb4...`) + `git archive` extraction works; (d)
+   `fractal radio subs` empty. Any failed check = ISOLATION BREACH: fail-loud
+   stop, radio the commissioner, no verification work over it. Exception
+   (operator splice, binding): a moved merge-base whose cause my own probes
+   establish as outward integration of my own commits (my commits ancestors
+   of the parent branch, nothing upstream entered, blind checks green) is
+   pre-adjudicated — record the cause, re-record the base, PROCEED without a
+   hold.
+6. **One lot per EXECUTE pass, docket order binding** (five lots; see
+   NODE.md). A lot ballooning past two passes is a radio event to the
+   commissioner, never a silent overrun.
+7. **Report contract:** per `wiki/nodes/verify.md` READ AT THE FROZEN STATE
+   (own worktree bytes / archive extraction). Parts (a)–(e) per lot, verdicts
+   spelled in full (refutation-failed vs refuted-as-stated, exact witnesses
+   when refuted), disjoint-reproduction harness leg per lot with planted
+   negative controls that flip each leg's verdict, RECORD.md current.
+   Verdicts move no tiers.
+8. **Foundations read-only dependency check** is sanctioned:
+   `git show main.collatz.g0:math/lemmas.md` at the frozen merge-base only.
+   The ledger row always wins; cite, never re-prove.
+9. **Budget:** $250 tranche, reserve $25; observed steward price ~$23–27/lot;
+   five lots + wrap should land inside ~$160. Honest headroom, never a
+   target.
+
+## Isolation record
+
+- PRE_MERGE / merge-base with `main.collatz.g0` (first-iteration record,
+  invariant reference): `1e851280c914a128a068a7a82fccfd129f5d9e4b`
+- Frozen artifact pin: `fcd08fb40b8834aa267eda51b37269f495dc6fba` — resolves,
+  `git archive --list` extraction OK (first iteration).
+- First-iteration checks: worktree committed-clean (only own untracked node
+  seed dir at spawn, committed same step), NO_MERGE_HEAD, merges log empty,
+  subs table empty (nothing auto-wired, nothing consumed), inbox 0 total —
+  zero arrivals to log.
+
+## Docket position
+
+- Lot 1 (degree_two_carry_forms decision page): NOT STARTED — next.
+- Lot 2 (relative_phase_wall page): not started.
+- Lot 3 (certificate_admission_price criterion + state-interval law): not
+  started.
+- Lot 4 (small_order_strata_sieve succinct gcd identity + corner
+  elimination): not started.
+- Lot 5 (m=3 corner pin): not started.
+- Report skeleton / RECORD.md: not yet created.
+- Subscription self-check at first PLAN: pending (mandatory; PREPARE already
+  observed subs empty — PLAN re-runs and records it for the report).
