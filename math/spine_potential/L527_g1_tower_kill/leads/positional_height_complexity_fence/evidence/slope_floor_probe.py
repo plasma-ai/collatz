@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
 """Evidence for the H1 slope floor 19/10 on the single-zero shape class.
 
-Companion to H1_SLOPE_FLOOR.md (RESOLVE 1.14). Exact integer arithmetic
-throughout; every loop bounded up front; exit 0 = all legs green; every
+Companion to the lead page's 19/10-floor section (``../_index.md``). Exact
+integer/Fraction arithmetic in every verdict (floats appear only in display
+formatting); every loop bounded up front; exit 0 = all legs green; every
 load-bearing leg carries a firing mutation control.
 
-Run:  python3 main.py
+Run:  python3 slope_floor_probe.py
 """
 
 import sys
 from fractions import Fraction
+
+
+def exceeds_kappa(fr):
+    """fr > kappa = 1/log2(3/2), exactly: with fr = p/q in lowest terms,
+    p/q > kappa  <=>  (3/2)^p > 2^q  <=>  3^p > 2^{p+q}."""
+    p, q = fr.numerator, fr.denominator
+    return 3 ** p > 2 ** (p + q)
 
 CHECKS = 0
 FAILURES = 0
@@ -167,17 +175,18 @@ ratios = []
 for i in range(6, 30):
     K = DS[i] + 2
     ratios.append(Fraction(closed_form_count(K, DS), K))
-last = float(ratios[-1])
-check(all(ratios[j] <= ratios[j + 1] for j in range(len(ratios) - 1)) and 1.899 < last <= 1.9,
+last = ratios[-1]
+check(all(ratios[j] <= ratios[j + 1] for j in range(len(ratios) - 1))
+      and Fraction(1899, 1000) < last <= Fraction(19, 10),
       "p(K_i)/K_i ascends to 19/10 from below at the worst phase "
       "(finite-ladder deficit ~(3/5)^m; the floor is asymptotic)",
-      f"head={float(ratios[0]):.4f} tail={last:.6f}")
+      f"head={float(ratios[0]):.4f} tail={float(last):.6f}")
 
 # interior phase: max over K in one geometric period ~ 1 + 15/16.
 i = 20
 peak = max(Fraction(closed_form_count(K, DS), K)
            for K in range(DS[i] + 2, DS[i + 1] + 3, max(1, (DS[i + 1] - DS[i]) // 200)))
-check(abs(float(peak) - (1 + 15 / 16)) < 0.02,
+check(abs(peak - (1 + Fraction(15, 16))) < Fraction(1, 50),
       "interior-phase maximum ~= 1 + 15/16", f"measured={float(peak):.4f}")
 
 
@@ -192,15 +201,18 @@ def liminf_theory(c):
     return 1 + best
 
 
-theory = {"3/2": float(liminf_theory(Fraction(3, 2))),
-          "8/5": float(liminf_theory(Fraction(8, 5))),
-          "5/3": float(liminf_theory(Fraction(5, 3)))}
-measured_new4 = {"3/2": 2.2305, "8/5": 2.0234, "5/3": 1.9141}
-ok_th = all(abs(theory[k] - measured_new4[k]) < 0.05 for k in theory)
-check(ok_th, "general-c closed form reproduces NEW-4's three measured slopes to <0.05",
-      f"theory={ {k: round(v, 4) for k, v in theory.items()} } measured={measured_new4}")
-check(abs(theory["5/3"] - 1.9) < 0.001, "the c->5/3 theoretical liminf is 19/10",
-      f"{theory['5/3']:.5f}")
+theory = {"3/2": liminf_theory(Fraction(3, 2)),
+          "8/5": liminf_theory(Fraction(8, 5)),
+          "5/3": liminf_theory(Fraction(5, 3))}
+measured_sweep = {"3/2": Fraction(22305, 10000), "8/5": Fraction(20234, 10000),
+                  "5/3": Fraction(19141, 10000)}
+ok_th = all(abs(theory[k] - measured_sweep[k]) < Fraction(5, 100) for k in theory)
+check(ok_th, "general-c closed form reproduces the sweep's three measured slopes to <1/20",
+      f"theory={ {k: round(float(v), 4) for k, v in theory.items()} } "
+      f"measured={ {k: round(float(v), 4) for k, v in measured_sweep.items()} }")
+check(abs(theory["5/3"] - Fraction(19, 10)) < Fraction(1, 1000),
+      "the c->5/3 theoretical liminf is 19/10",
+      f"{float(theory['5/3']):.5f}")
 
 # ------------------------------------------------------- E4: the optimization (DP)
 
@@ -241,22 +253,25 @@ def dp_min_objective(N, S, hereditary=True):
 
 obj30, _, _ = dp_min_objective(30, 2)
 obj60, _, _ = dp_min_objective(60, 2)
-check(abs(obj60 / 60 - 0.9) < 0.1 and abs(obj60 / 60 - 0.9) <= abs(obj30 / 30 - 0.9) + 0.02,
+check(abs(Fraction(obj60, 60) - Fraction(9, 10)) < Fraction(1, 10)
+      and abs(Fraction(obj60, 60) - Fraction(9, 10))
+      <= abs(Fraction(obj30, 30) - Fraction(9, 10)) + Fraction(1, 50),
       "constrained DP minimum brackets 9/10 and tightens with the grid",
       f"min/N: N=30: {obj30 / 30:.4f}, N=60: {obj60 / 60:.4f}")
 
 obj_mut, _, _ = dp_min_objective(60, 2, hereditary=False)
-mutation(obj_mut / 60 < 0.55, "removing the hereditary mass floor collapses the minimum",
+mutation(Fraction(obj_mut, 60) < Fraction(11, 20),
+         "removing the hereditary mass floor collapses the minimum",
          f"unconstrained min={obj_mut / 60:.4f}")
 
 # the DP minima ascend toward 9/10 as the grid refines: the slack under-demand
 # and the integer bottom of the ladder are both O(1/N) effects.
 obj120, v120, m120 = dp_min_objective(120, 2)
-seq = [obj30 / 30, obj60 / 60, obj120 / 120]
-check(seq[0] <= seq[1] <= seq[2] < 0.9 and seq[2] > 0.85,
+seq = [Fraction(obj30, 30), Fraction(obj60, 60), Fraction(obj120, 120)]
+check(seq[0] <= seq[1] <= seq[2] < Fraction(9, 10) and seq[2] > Fraction(17, 20),
       "DP minima ascend toward 9/10 with the grid and stay below it "
       "(the continuum LP value; proof in the doc, Theorem D)",
-      f"min/N at N=30,60,120: {[round(s, 4) for s in seq]}; "
+      f"min/N at N=30,60,120: {[round(float(s), 4) for s in seq]}; "
       f"N=120 argmin ends at value={v120 / 120:.3f}, mass={m120 / 120:.3f}")
 
 # ------------------------------------------------------- E5: controls
@@ -273,10 +288,11 @@ mutation(all(Bf[i] < Bf[i + 1] for i in range(len(Bf) - 1)),
          "factorial-run word: anchor scores strictly RISE -- no pd time, outside H1",
          f"B={Bf[:4]}...")
 K = fact[4] + 2
-slope_fact = closed_form_count(K, fact) / K
-mutation(slope_fact < 1.1,
+slope_fact = Fraction(closed_form_count(K, fact), K)
+mutation(slope_fact < Fraction(11, 10),
          "factorial-run word: the factor-count slope collapses toward 1",
-         f"formula slope at K={K}: {slope_fact:.4f} (floor gone without the mass constraint)")
+         f"formula slope at K={K}: {float(slope_fact):.4f} "
+         "(floor gone without the mass constraint)")
 
 # c=2 growth: anchors rise (violates the 5/3 cap) -- H1 structure destroyed.
 c2 = [21]
@@ -308,12 +324,13 @@ for K in (256, 384, 512):
     wg, _ = build_word(DG[:nb], [2] * nb)
     wg2, _ = build_word(DG[:nb + 1], [2] * (nb + 1))
     d1, d2 = direct_count(wg, K), direct_count(wg2, K)
-    ref = closed_form_count(K, DS) / K      # single-zero extremal at the SAME K
-    slopes_g2.append((K, d1 / K, ref, d1 == d2))
-check(all(s >= ref - 0.03 for _, s, ref, _ in slopes_g2) and all(st for *_, st in slopes_g2),
-      "g=2 variant tracks the single-zero extremal count at the same K within 0.03 "
+    ref = Fraction(closed_form_count(K, DS), K)  # single-zero extremal, SAME K
+    slopes_g2.append((K, Fraction(d1, K), ref, d1 == d2))
+check(all(s >= ref - Fraction(3, 100) for _, s, ref, _ in slopes_g2)
+      and all(st for *_, st in slopes_g2),
+      "g=2 variant tracks the single-zero extremal count at the same K within 3/100 "
       "(the O(G/K) degradation of the remark), prefix-stable",
-      f"{[(K, round(s, 4), round(ref, 4)) for K, s, ref, _ in slopes_g2]}")
+      f"{[(K, round(float(s), 4), round(float(ref), 4)) for K, s, ref, _ in slopes_g2]}")
 
 # ------------------------------------------------------- E6: open-boundary probes
 
@@ -329,9 +346,10 @@ def probe(label, ds, gaps, KS=(128, 256, 512)):
         w1, _ = build_word(ds[:nb], gaps[:nb])
         w2, _ = build_word(ds[:nb + 1], gaps[:nb + 1])
         c1, c2 = direct_count(w1, K), direct_count(w2, K)
-        rows.append((K, round(c1 / K, 4), c1 == c2))
+        rows.append((K, Fraction(c1, K), c1 == c2))
     stable = all(r[2] for r in rows)
-    print(f"  probe {label}: slopes {[(r[0], r[1]) for r in rows]} prefix-stable={stable}")
+    print(f"  probe {label}: slopes {[(r[0], round(float(r[1]), 4)) for r in rows]} "
+          f"prefix-stable={stable}")
     return min(r[1] for r in rows)
 
 
@@ -359,11 +377,12 @@ check(all(Bp[i] >= Bp[i + 1] for i in range(len(Bp) - 1)),
       f"B head={Bp[:5]}")
 m2 = probe("gap-financed rho=1.9 mu=1/2", dg, gg)
 
-kappa = 1.70951
-print(f"  probe minima: staircase={m1}, gap-financed={m2}; kappa={kappa}, floor=1.9")
-check(m1 > kappa and m2 > kappa,
-      "no probe dips below kappa (a dip would be a breakthrough flag, filed loud)",
-      f"min slopes: {m1}, {m2}")
+print(f"  probe minima: staircase={float(m1):.4f}, gap-financed={float(m2):.4f}; "
+      f"kappa=1.70951..., floor=19/10")
+check(exceeds_kappa(m1) and exceeds_kappa(m2),
+      "no probe dips below kappa (exact power test; a dip would be a "
+      "breakthrough flag, filed loud)",
+      f"min slopes: {float(m1):.4f}, {float(m2):.4f}")
 
 # ------------------------------------------------------- summary
 

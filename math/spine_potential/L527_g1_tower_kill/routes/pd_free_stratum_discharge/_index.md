@@ -117,3 +117,14 @@ consumes realized integrality, so it is ghost-separating by design
 ([[g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read live). Conclusions are
 divergence-side non-realizability; the `3x−1` analogue rides `x − 1`
 identically, and no cycles-side claim is made.
+
+## Owner's grade (G1 front)
+
+**ADOPTED — root-scout authored; the owning front adopts.** The
+trichotomy and the score-unbounded corollary discharge TIF\* on the
+first two strata for free, narrowing lane 4's live enemy class to the
+score-bounded stratum where the pd machinery is total; the staged
+probes are exact and exit-determining. Roadmap note: the route's
+Lean-shaped statement (the corollary and the trichotomy, with L601's
+vacuity-convention paragraph) is a mint candidate BLOCKED on a
+claim-id grant — the debt rides this note until an id lands.

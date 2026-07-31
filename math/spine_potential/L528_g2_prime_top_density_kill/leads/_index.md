@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T03:25:41Z
+updated: 2026-07-31T11:00:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -157,20 +157,23 @@ consequence is dependency-held until then.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead (Tier 0, author-recorded): the orbit-cardinality counting
 mechanism replacing the -1 involution; a THEOREM lands: no
 canonical all-odd tail is eventually periodic with any
-supercritical depth pattern of period <= 14 (2508
-patterns: 2163 by criterion, 345 by exact decision, zero
-survivors). The r-tail is finite since theta = Delta/S lies in
+supercritical depth pattern of period <= 32 (periods 2-14: 2508
+patterns, 2163 by criterion, 345 by exact decision; periods
+15-32: three branches -- (T7) phase cover, criterion, exact
+coset-transversal walk; zero survivors, zero unresolved). The
+r-tail is finite since theta = Delta/S lies in
 [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
-multiplicative-order lower bound at the reduced conductors M_pi.
+multiplicative-order lower bound at the reduced conductors M_pi
+(operative dominant case ord_{M_pi}(2^S) > 2^Delta *
+ceil(M_pi/2^S)).
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
-enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic
-space PGL2(Z[1/6])\PGL2(R x Q2 x Q3); the unipotent coordinate
-b_k = rho_k/3^{a_k} survives as the +1's own coordinate, and
-integrality is finite-place smallness. The face's three defining
-properties transport to the hypotheses of positive-entropy measure
-classification; the priced bridge is two gap theorems (G1 entropy
-transport; G2 classification). Tier 0.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Dead reformulation lead as recorded, under every convention its text
+offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and
+the path is constant; any S containing 2 erases the unipotent (+1)
+coordinate from the left quotient; in the one reading with content
+the orbit's own integrality vector certifies exponential escape —
+total escape of mass, nothing to classify. Reopen only on the
+six-part asymmetric-receiver condition. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer; this stub preserves the link
 target.

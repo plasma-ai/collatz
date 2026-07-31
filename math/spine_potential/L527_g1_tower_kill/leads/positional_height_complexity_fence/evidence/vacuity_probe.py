@@ -1,8 +1,8 @@
 """The sub-kappa vacuity question, made quantitative on single-zero-gap words.
 
-CONVERGE 1.14 attack leg 2.  Stdlib only, exact integers/Fraction, exit 0 = green.
+Stdlib only, exact integers/Fraction, exit 0 = green.
 
-The question from ``../HEIGHT_COMPLEXITY_FENCE.md`` section 8 was "does H1 force
+The question from the lead page (``../_index.md``) was "does H1 force
 p_w(K)/K -> infinity?".  This driver answers it NO and replaces it with a sharper
 quantitative statement.
 
@@ -11,11 +11,15 @@ geometric run growth d_i = round(d_0 * c^i), the shape of L614's word with its
 growth rate as a parameter.  Two exact constraints collide:
 
   H1 CEILING.  The L577/L614 anchor score is B_i = 3 d_i - 2 r_i with
-  r_{i+1} = r_i + d_i + 1.  B_{i+1} - B_i = 3 d_{i+1} - 5 d_i - 2, so the anchor
-  scores decrease (every anchor pd, clearance Q_i = 3 d_{i+1} - 2 -> infinity,
-  hence H1) exactly when 3 d_{i+1} < 5 d_i + 2, i.e. asymptotically c < 5/3.
-  The same bound is what makes A_k = 3 v_k - 2k -> -infinity, so the pd
-  predicate is well defined at all.
+  r_{i+1} = r_i + d_i + 1.  B_{i+1} - B_i = 3 d_{i+1} - 5 d_i - 2, so the
+  anchor scores are NONINCREASING -- every anchor pd -- exactly when
+  3 d_{i+1} <= 5 d_i + 2 at every step, asymptotically c <= 5/3.  Strict
+  decrease is sufficient, not necessary: the rounded boundary recurrence
+  d_{i+1} = floor((5 d_i + 2)/3) meets equality yet keeps every anchor pd
+  (control V1b).  H1 needs in addition B_i -> -infinity (strict drops recur,
+  making A_k = 3 v_k - 2k -> -infinity, so the pd predicate is defined) and
+  clearance Q_i = 3 d_{i+1} - 2 -> infinity; both hold at every strictly
+  geometric rate c < 5/3 swept here and on the boundary recurrence.
 
   SUB-KAPPA FLOOR.  Every length-K window lying inside the initial segment that
   covers all blocks shorter than K is a distinct factor, so
@@ -127,6 +131,51 @@ mutation(all(anc2[i + 1][1] - anc2[i][1] > 0 for i in range(10, 30)),
          f"B_i head from i=10: {[anc2[i][1] for i in range(10, 14)]}")
 
 print()
+print("== V1b: the rounded 5/3 boundary -- equality steps, pd intact "
+      "(strict '<' refuted) ==")
+# d_{i+1} = floor((5 d_i + 2)/3): score steps B_{i+1} - B_i = -((5 d_i + 2)
+# mod 3) lie in {-2, -1, 0}, and equality steps occur, e.g. at (35, 59),
+# (59, 99), (275, 459).  Anchor nonincrease -- hence every anchor pd --
+# survives equality: strict decrease is sufficient, not necessary, and the
+# pd-relevant condition is 3 d_{i+1} <= 5 d_i + 2.
+bd = [21]
+for _ in range(24):
+    bd.append((5 * bd[-1] + 2) // 3)
+banc = anchors(bd)
+bdiffs = [banc[i + 1][1] - banc[i][1] for i in range(len(banc) - 1)]
+eq_pairs = [(bd[i], bd[i + 1]) for i in range(len(bd) - 1)
+            if 3 * bd[i + 1] == 5 * bd[i] + 2]
+check(all(x <= 0 for x in bdiffs) and any(x == 0 for x in bdiffs)
+      and {(35, 59), (59, 99), (275, 459)} <= set(eq_pairs),
+      "V1b boundary recurrence: anchor scores NONINCREASING with equality steps "
+      "at (35,59), (59,99), (275,459) -- 'decrease exactly when <' is refuted",
+      f"score diffs head={bdiffs[:12]}, equality pairs head={eq_pairs[:4]}")
+# pd survives the equality steps: every anchor of the first blocks is a pd
+# time on the built prefix (direct word computation), and the clearance still
+# rises -- the H1 structure is intact at the boundary.
+bw = gap_word(bd[:10], sum(bd[:10]) + 10)
+run = 0
+bv = [0] * len(bw)
+for k in range(len(bw) - 1, -1, -1):
+    run = run + 1 if bw[k] == 1 else 0
+    bv[k] = run
+bA = [3 * bv[k] - 2 * k for k in range(len(bw))]
+bsuf = [-(10 ** 9)] * (len(bA) + 1)
+for k in range(len(bA) - 1, -1, -1):
+    bsuf[k] = max(bA[k], bsuf[k + 1])
+bpos, r = [], 0
+for d in bd[:10]:
+    bpos.append(r)
+    r += d + 1
+bQ = [3 * bd[i + 1] - 2 for i in range(9)]
+check(all(bA[bpos[i]] >= bsuf[bpos[i] + 1] for i in range(7))
+      and all(bQ[i] < bQ[i + 1] for i in range(len(bQ) - 1))
+      and all(bd[i] < bd[i + 1] for i in range(9)),
+      "V1b boundary recurrence: every anchor pd on the built prefix despite the "
+      "equality steps; clearance rises -- nonincrease (<=) is the pd condition",
+      f"depths head={bd[:6]}, ceil(Q/5) head={[-(-q // 5) for q in bQ[:5]]}")
+
+print()
 print("== V2: H1 holds exactly (clearance Q_i = 3 d_{i+1} - 2 -> infinity) ==")
 for cn, cd, name in RATES[:3]:
     ds = depths(4, cn, cd, 40)
@@ -228,28 +277,30 @@ for cn, cd in SWEEP:
     h1 = all(anc[i + 1][1] - anc[i][1] < 0 for i in range(10, 40))
     w = gap_word(ds, 400000)
     slope = min(Fraction(complexity(w, K), K) for K in (128, 256, 512))
-    trend.append((f"{cn}/{cd}", round(float(Fraction(cn, cd)), 5), h1,
-                  round(float(slope), 4)))
+    trend.append((f"{cn}/{cd}", Fraction(cn, cd), h1, slope))
 for row in trend:
-    print(f"     c={row[0]} ({row[1]}): H1={row[2]}, min p(K)/K over K=128,256,512 = {row[3]}")
+    print(f"     c={row[0]} ({round(float(row[1]), 5)}): H1={row[2]}, "
+          f"min p(K)/K over K=128,256,512 = {round(float(row[3]), 4)}")
 check(all(h1 for _, _, h1, _ in trend),
       "V7 every swept rate below 5/3 still satisfies H1 exactly",
-      f"rates swept: {[r[1] for r in trend]}")
-crossed = [r for r in trend if r[3] < float(KAPPA)]
+      f"rates swept: {[round(float(r[1]), 5) for r in trend]}")
+crossed = [r for r in trend if r[3] < KAPPA]
 check(len(crossed) == 0,
       "V7 no swept rate drops the measured slope below kappa = 1.7095",
-      f"slopes = {[r[3] for r in trend]}; closest approach = {min(r[3] for r in trend)}")
+      f"slopes = {[round(float(r[3]), 4) for r in trend]}; "
+      f"closest approach = {round(float(min(r[3] for r in trend)), 4)}")
 check(trend[-1][3] < trend[0][3],
       "V7 the slope DOES decrease monotonically toward the H1 ceiling -- the "
       "question is quantitative, not settled",
-      f"{trend[0][3]} at c={trend[0][1]} down to {trend[-1][3]} at c={trend[-1][1]}")
+      f"{round(float(trend[0][3]), 4)} at c={round(float(trend[0][1]), 5)} down "
+      f"to {round(float(trend[-1][3]), 4)} at c={round(float(trend[-1][1]), 5)}")
 
 # mutation: the H1 ceiling is what stops the sweep -- above it, slopes go lower
 ds_hi = depths(4, 5, 2, 70)          # c = 2.5 > kappa/(kappa-1)?  no, but > 5/3
 w_hi = gap_word(ds_hi, 400000)
 slope_hi = min(Fraction(complexity(w_hi, K), K) for K in (128, 256, 512))
 anc_hi = anchors(ds_hi)
-mutation(float(slope_hi) < min(r[3] for r in trend)
+mutation(slope_hi < min(r[3] for r in trend)
          and any(anc_hi[i + 1][1] - anc_hi[i][1] > 0 for i in range(10, 40)),
          "V6/V7 mutant: pushing c ABOVE the H1 ceiling does lower the slope "
          "further, and simultaneously destroys H1 -- the two really do pull "

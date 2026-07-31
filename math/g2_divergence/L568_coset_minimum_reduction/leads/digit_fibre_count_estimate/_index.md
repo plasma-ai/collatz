@@ -1,0 +1,203 @@
+---
+name: g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate
+desc: |
+  Open lead: the periodic core's one remaining opening is a
+  CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
+  |V_2(q)| <= C*q*2^{-2L} -- forced-separator words whose image
+  under a fixed odd unit mod 2^{kS} lands in (0,q) -- not an order
+  lower bound. Two equivalent formulations (Dirichlet-kernel
+  product / Beatty-digit dual), the restricted-digit literature
+  home with the base-degeneracy caveat, and a three-door
+  convergence: L393's two-band residual and L565's up-window tail
+  want the hard lower-bound half of the same Maynard-template
+  instrument, this lead the easy upper-bound half. Measured margins
+  43x-1e8 at fourteen decided hard rows say the ask is loose.
+  Claim-sized spawn material.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T09:04:08Z
+updated: 2026-07-31T09:04:08Z
+---
+
+# g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
+
+***
+
+**Status: open. Tier 0 (author-recorded).** A designed-lead gap
+statement — the estimate below is missing mathematics, an open
+obligation, never a result. It is claim-sized spawn material: one
+self-contained estimate, three consumers on tracked pages, and (per
+the approach ladder) whoever prices funded work on it names its door
+in the same motion, before the work starts.
+
+**The object.** For a primitive supercritical period
+`π = (d_0, …, d_{L-1}) ∈ {1,2}^L` put `Δ = Σ d_i`, `S = L + Δ`,
+`B = 2^S`, `s_i = Σ_{j<i} (1 + d_j)`, and let `q = M_π·3^r` (odd)
+range over the reduced conductors, with their finite `3`-power tails,
+of the
+[[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]]
+lead on this ladder. `Q_π ⊂ [0, B)` is the digit-word set of the
+gap-one depth-{1,2} corner grammar — the integers whose `L` forced
+separator bits vanish, equivalently the sumset
+`J_0 + J_1 + … + J_{L-1}` of `L` scaled intervals
+`J_i = 2^{s_i}·[0, 2^{d_i})` of lengths `2^{d_i} ∈ {2,4}` — and
+`A_k ⊂ [0, B^k)` its `k`-block analogue, the words with all `L·k`
+forced separator bits zero (`A_1 = Q_π`). The object is the fibre
+count at `k ≤ 2`:
+
+    |V_k(q)| = #{ a ∈ A_k : u·a mod 2^{kS} ∈ (0, q) },
+    u = −q mod 2^{kS}, a fixed odd unit —
+
+**the number of digit-restricted integers whose image under
+multiplication by a fixed unit lands in a short interval modulo a
+power of the digit base.** This is not an order-theoretic quantity:
+no multiplicative-order lower bound computes it, and the
+order-bound literature is the wrong shelf for it.
+
+**The Fourier shape (first formulation).** The indicator of `A_k`
+factorises over the forced bit positions `f_i`,
+
+    1_{A_k}(a) = Π_i (1 + (−1)^{bit_{f_i}(a)}) / 2,
+
+so its transform `Â_k` is a product of `L·k` cosine factors and
+
+    |V_k(q)| = |A_k|·q/B^k + O( Σ_{h≠0} |Â_k(q·h)|·|Î(h)| ),
+
+`I` the interval of length `q` — the classical
+restricted-digits-in-progressions setting, whose known difficulty is
+the resonant `h` where the cosine product fails to be small. At
+`k = 1` the shape is sharper on both sides. The count is a digit set
+intersected with a Bohr set,
+
+    |V_1(q)| = #{ a ∈ Q_π : {q·a/B} > 1 − q/B },
+
+of heuristic size `2^Δ·q/B`; and because `Q_π` is a sumset of scaled
+intervals, `|Â_1|` is a product of `L` Dirichlet kernels — with
+`D_d(x) = sin(π·2^d·x)/sin(π·x)`,
+
+    |Â_1(h)| = Π_{i<L} |D_{d_i}(h·2^{s_i}/B)|.
+
+So the analytic target, in its cleanest shape, is the kernel-product
+sum `Σ_{h≠0} |Π_{i<L} D_{d_i}(h·2^{s_i}/B)| · min(q, 1/‖h/B‖)`,
+evaluated along the orbit `h ↦ q·h mod B`, at the forced-separator
+spacings (gaps 2 and 3) of the corner grammar.
+
+**The Beatty-digit dual (second formulation).** The same count has an
+exact dual form,
+
+    |V_k(q)| = #{ m ≥ 1 : ⌊m·2^{kS}/q⌋ ∈ A_k },
+
+at `k = 1` the Beatty statement
+
+    |V_1(q)| = #( Beatty(α) ∩ Q_π ∩ [0, 2^{S−1}) ),   α = 2^S/q > 1 —
+
+the count of Beatty values `⌊m·α⌋` whose bits vanish at the `L`
+forced positions. The dual hands the estimate a second, independent
+tool set — three-distance/Ostrowski expansions of `α` against the
+Fourier/Dirichlet-kernel products above — a second literature home
+(digits of Beatty sequences, distinct from the missing-digit circle
+below), and it poses the count at `q > 2^S` as well.
+
+**What it must deliver.** Constant-factor, not sharp — no power
+saving, no equidistribution, no asymptotic:
+
+    |V_2(q)| ≤ C · q · 2^{−2L}    for an absolute constant C
+
+(the naive digit density: `|A_k|·q/B^k = q·2^{−kL}`). Against the
+exact order data this discharges the periodic core's
+count-versus-order obligation on the decided hard classes. Measured
+exactly at fourteen rows of the decided hard-class landscape (the
+criterion-failing reduced-conductor classes recorded on the import
+lead, less the two with `q > 2^S`, plus a period-20 residual row at
+`r = 0` and `r = 1`): the exact `|V_2(q)|` sits below `ord_q(2^S)` at
+all fourteen, margins from 43× (reduced conductor 588665) up to
+10^8×, while the coarse count bound `2^{kΔ}·⌈q/B^k⌉` — which discards
+a factor `B^k/q` — clears only three of the fourteen and the exact
+`|V_1|` clears twelve. The naive density is not merely a heuristic
+ceiling but the observed value: `q·2^{−kL}` matches the exact counts
+to about 0.5% per row at `k = 1` (96,071,931 exact against 96,072,382
+predicted at the period-20 row) and to 0.6–0.7% in aggregate at
+`k = 2` (4830 exact against 4801.2 predicted, summed over the
+fourteen rows) — no gross resonance in this family. Stated plainly:
+`C ≤ 43` is what these rows need, no constant is claimed proved, and
+the fourteen rows are the decided hard-class set, not all patterns.
+
+**The three-door convergence.** Three obligations of the g2 front
+want one analytic instrument — the Maynard restricted-digits template
+catalogued at
+[[library/number_theory/exponential_sums/_index|the exponential-sums
+shelf]].
+[[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|L393's
+two-band-residual door]] (obstruction O1: a far-band supply theorem
+at any exponent `c < 1`) and
+[[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|L565's
+up-window-tail door]] (which records that those two doors want the
+same theorem) want a LOWER bound — supply, many digit-constrained
+survivors — the hard direction, the one the full circle method
+exists for. This lead wants an UPPER bound — few digit-restricted
+words land in the fibre — the major-arc/easy half of the same
+decomposition. One estimate, bought once, spent three times; the
+statement is self-contained and independent of every Collatz fence.
+
+**The literature home.** Identification by titles and abstracts only
+— none of the papers below is consumed, and none is held except the
+Maynard entry: Erdos–Mauduit–Sarkozy, *On arithmetic properties of
+integers with missing digits I: distribution in residue classes*
+(1998) — the foundational missing-digit equidistribution result;
+*Arithmetic progressions with restricted digits* (arXiv:1809.02430);
+*Distribution of integers with digit restrictions via Markov chains*
+(arXiv:2411.07418) — Markov-chain rather than Fourier conditions,
+covering all missing-digit sets; and Maynard, *Primes with restricted
+digits* (2016), held at
+[[library/number_theory/exponential_sums/_index|the exponential-sums
+shelf]]. **The degeneracy caveat.** The modulus `2^{kS}` is a power
+of the digit base, so the residue-class version of the question is
+degenerate: reduction mod `2^j` sees only the low `j` bits, and a
+forced-zero-bit set is perfectly structured there, not
+equidistributed. The content is therefore the short-interval /
+unit-multiplication form displayed above — the multiplicative
+distortion of a digit set, the same core mechanism as Maynard's
+restricted-digit primes — not the Erdos–Mauduit–Sarkozy
+residue-class theorem.
+
+**Counting convention (binds any evidence filed on this lead).**
+V-counts are unfiltered: the fibre interval is all of `(0, q)`, with
+no coprimality or reachability filter on the residue
+`u·a mod 2^{kS}`. The periodic core's projection criterion — which
+prices the image `P_{π,r}(D,k)` of `V_k(q)` in `Z/D` at a divisor
+`D | q` against `ord_D(2^S)` — stays sound under this convention,
+because the orbit it prices lies in the classes coprime to `q` and
+unfiltered counting only enlarges `P`: a criterion fired against the
+unfiltered count is fired a fortiori against the true orbit.
+
+**Consumer wiring.** The periodic core's obligation consumes this
+lead's CONCLUSION as a named dependency, never its method. The
+importable statement lives on this ladder as
+[[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]];
+its candidate-proof carrier — the reduction, the criterion, and the
+exact decisions — is the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
+lead on L528's ladder, and that page's pointwise-only fence stays as
+written: no equidistribution, Weyl, density, or averaging device is
+ever built there. The estimate lives — and would be proved — here;
+the consuming pages name its conclusion, the displayed
+constant-factor bound, as an external input, the way a classical
+order fact is cited.
+
+**Scope.** A periodic-core boundary instrument. Even proved in full
+it does not price L260/L261's aperiodic bulk, is no progress on
+L528's top-density kill, and supplies nothing toward L393/L565's
+lower-bound half — the convergence shares the instrument, not the
+conclusion.
+
+**What would sharpen this.** What must exist: the displayed
+constant-factor bound at `k ≤ 2`, uniform over primitive
+supercritical `π`, in either formulation. First construction step:
+bound the Dirichlet-kernel product sum at the forced-separator
+spacings (gaps 2 and 3), or work the Ostrowski/three-distance
+structure of `α = 2^S/q` against the forced positions — and
+calibrate against the decided hard classes, whose exact `|V_1|`,
+`|V_2|`, and orders are exact data.

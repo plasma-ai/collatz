@@ -3,12 +3,15 @@ name: wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
   STALE VERIFICATION — supply repointed onto tier-1 L571;
   whole-row re-verification owed; this row is not itself refuted.
-  L302 (Tao-2019 mechanism classification): the strongest known
-  measure-relaxed decrease has its mechanism reconstructed as
-  M1-M5 and classified sigma-blind at mechanism level; the family
-  leg inverts the drift fuel at q = 5. Source fence on-row: the
-  classification binds to the reconstruction, not the paper.
-  Map: Syracuse aggregation of shortcut T_{q,c}.
+  Adversarial audit of the repointed row: M2, M5, the partial-sum
+  identity, and the multiplier-sign result survive; M3's exact
+  drift equality and M4's sign-blindness entailment carry named
+  gaps (the verification record). L302 (Tao-2019 mechanism
+  classification): the strongest known measure-relaxed decrease has
+  its mechanism reconstructed as M1-M5; the family leg inverts the
+  drift fuel at q = 5. Source fence on-row: the classification
+  binds to the reconstruction, not the paper. Map: Syracuse
+  aggregation of shortcut T_{q,c}.
 tags: []
 sources: []
 id: L302
@@ -82,7 +85,6 @@ status: proved
 standing: stale
 tier: 0
 depends_on:
-  - L204
   - L571
 created: 2026-07-24T03:20:00Z
 updated: 2026-07-30T18:38:14Z
@@ -203,18 +205,59 @@ steward, node `main.collatz.g2p.verify_g2p_pool3`, lot 1, report filed
 on its node branch at commit `50226448`; refutation-failed, fenced to
 the pinned statement's witnessed inventory) — and L571's clause-(i)
 fence, finite depth with explicit windows and no infinite-horizon
-density claim, covers exactly what this row consumes. The `depends_on`
-entry [[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is
-decorative — no proof site on this row consumes its false
-compound-member price, so this row does not inherit that defect. The
+density claim, covers exactly what this row consumes. No proof site on
+this row consumes
+[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]]'s false
+compound-member price — its former `depends_on` edge was decorative,
+which the corpus law forbids, and is dropped — so this row does not
+inherit that defect. The
 predecessors [[wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] and
 [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] remain
 refuted as stated and supply nothing here. The repoint alone does not
 lift `standing: stale`: a fresh whole-row verification of this row must
-be graded first, and that pass is sequenced behind the root's verify
+be graded first — gated on the upstream verification of this row's
+supply rows, sequenced behind the root's verify
 docket #1, the L195/L196/L200 verification pass (the roadmap records
 the gate). Until that graded pass, the cards and ledger state the
 truth, and the remaining chain is named.
+
+**Verification record.** The repointed whole row was adjudicated
+**refuted-as-stated** on the report of verify steward
+main.collatz.g2p.verify_g2p_pool5 (report commit 048ffdbd) — the
+verdict binds to the frozen, self-contained M1–M5 reconstruction and
+its repointed supply, never to the cited external paper — and this
+record repairs the row's account to its surviving strength. Survives:
+M2's exact census (the one-odd-class identity, six identical tables),
+M5's conjugation identity, the geometric partial-sum identity
+`sum_{i<=K} i 2^-i = 2 - (K + 2) 2^-K`, and the multiplier-sign
+result `sign(L_q - 2) = sign(q - 4)`. Gaps, as the report names them:
+
+- **M3.** The exact step identity is `log2(Syr(n)/n) = log2 q - a(n)
+  + log2(1 + c/(q n))`; M2 fixes the distribution of `a(n)`, not the
+  last term, and over every finite positive-odd census the product of
+  the omitted factors is strictly greater than 1 at `c = +1` and
+  strictly inside `(0, 1)` at `c = -1` — the correction cannot be
+  dropped exactly. A limiting formulation could repair the drift
+  statement; the frozen row neither states nor proves one.
+- **M4.** Declaring the input types (nu2 statistics, value
+  magnitudes, 3-adic offsets) does not entail that every joint reader
+  of their data commutes with negation: two cells with valuation
+  multiset `(1, 1)`, magnitudes `(8, 1)` and uniform unit offsets
+  `(1, 2)` mod 3 negate to offsets `(2, 1)` — every named marginal
+  preserved — while the admitted joint reader
+  `R = sum_j |x_j| chi_3(r_j)` (`chi_3(1) = 1`, `chi_3(2) = -1`)
+  changes from 7 to -7. The repointed supply, L571 clause (i), proves
+  fixed finite windows only and expressly disclaims infinite-horizon
+  density, so no quantified interface theorem closes M4's propagation
+  gap. The sigma-leg consequence sentences — "M4's declared inputs
+  carry no sign(c) reader", "the reconstruction transports verbatim",
+  and the terminal residue conclusion — await that joint-invariance
+  bridge and carry no warrant until it is supplied.
+
+The stale marker stays; nothing in this record lifts it. The author
+evidence gate remains green but carries no leg for the load-bearing
+M4 clause or for the actual logarithmic-ratio equality — recorded so
+that no green run is read as covering them.
 
 **Source-fence pricing.** An abstract-level literature check corroborated
 the reconstruction against the paper's stated theorem and mechanism; the
@@ -230,14 +273,24 @@ remains un-claimed.
   at every supply site (statement, proof, doors).
 - [ ] Fresh whole-row verification graded — only that pass lifts
   `standing: stale`; until it lands this row may not be newly cited.
-  Explicit gate: the pass is sequenced behind the root's verify
+  Explicit gate: the pass remains gated on the upstream verification
+  of this row's supply rows, sequenced behind the root's verify
   docket #1, the L195/L196/L200 verification pass (the unverified
   roots under the d2_d3 lifts), which has not landed.
-- [x] Proved: the reconstruction M1-M5 with its exact facts (the
-  one-odd-class identity, the level-18 census with all six tables
-  identical, E[a] = 2, the conjugation identity) and the two-leg
-  verdict -- fuel inversion at q = 5, sigma-blindness at mechanism
-  level for the reconstruction.
+- [x] Repoint record adjudicated refuted-as-stated by verify steward
+  main.collatz.g2p.verify_g2p_pool5 (report commit 048ffdbd); repairs
+  applied: the record re-scoped to the surviving legs with the M3/M4
+  gaps stated (the verification record above), the decorative L204
+  dependency edge dropped, the stale marker kept.
+- [x] Proved and audit-surviving: M2's one-odd-class identity and the
+  level-18 census with all six tables identical, the exact partial-sum
+  identity behind E[a] = 2, the conjugation identity M5, and the
+  multiplier-sign discriminator behind the family leg's fuel inversion
+  at q = 5.
+- [ ] The M3 drift equality as an exact statement of the actual
+  logarithmic ratio, and the sigma leg's M4 entailment (the
+  joint-invariance bridge): named gaps under the verification record;
+  the sigma-blindness verdict awaits them.
 - [x] Evidence green: every machine fact re-checked in integer or
   Fraction arithmetic; the census counts a theorem at every level
   via the one-odd-class identity.

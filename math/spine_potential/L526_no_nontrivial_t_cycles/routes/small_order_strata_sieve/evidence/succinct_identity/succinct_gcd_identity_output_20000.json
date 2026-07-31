@@ -1,0 +1,59 @@
+{
+  "arithmetic": "exact Python integers",
+  "corner_G_sequence_sha256": "00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218",
+  "corner_H_d_nontrivial_count": 11925,
+  "corner_domain": {
+    "A": 325919355854421968365,
+    "K": 205632218873398596256,
+    "d_range": [
+      1,
+      20000
+    ]
+  },
+  "corner_max_H_d_bits": 328,
+  "corner_nontrivial_G_d": [],
+  "identity": "gcd(Delta,C_d)=gcd(Delta,2^d-1,3^d-1)",
+  "scope_limit": "This computes the small-order gcd strata exactly. It does not make the word-dependent nonzero resultants succinct, and it does not classify the cyclotomic-degenerate branch.",
+  "small_grid_domain": {
+    "cases": 5100,
+    "coprime_K_A": "1<=K,A<=20",
+    "d_range": [
+      1,
+      20
+    ]
+  },
+  "small_grid_failures": [],
+  "toy_domain": {
+    "cells": [
+      [
+        5,
+        8
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        41,
+        65
+      ],
+      [
+        306,
+        485
+      ],
+      [
+        7,
+        11
+      ]
+    ],
+    "d_range": [
+      1,
+      30
+    ]
+  },
+  "toy_failures": []
+}

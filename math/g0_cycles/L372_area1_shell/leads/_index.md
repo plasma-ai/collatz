@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T23:11:21Z
+updated: 2026-07-31T06:41:02Z
 ---
 
 # g0_cycles/L372_area1_shell/leads
@@ -20,13 +20,13 @@ updated: 2026-07-30T23:11:21Z
 [[g0_cycles/L372_area1_shell/_index|..]]
 
 [[g0_cycles/L372_area1_shell/leads/demand_set_published_frontier/_index|demand_set_published_frontier/]]: The published frontier against the demand-set clauses and tail-gcd
-legs. HR horn: nothing in print gives Levy-type lower growth for the
-specific number log_2 3 or denies geometric thinning of its digits
->= 3; an all-1-completion argument shows measure plus finite prefix
-can never supply the horn. CP: bounded-determinant H_d is
-elementarily effective; eventual universal coprimality is false.
-DE(c)/moving-rho gcd: no published fit (BCZ ineffective,
-Ailon-Rudnick open, Grieve-Wang legs unproved).
+legs. HR horn: nothing in print gives Levy-type lower growth for
+log_2 3 or denies geometric thinning of its digits >= 3; measure
+plus prefix provably cannot supply the horn. Past it: effective
+quadratic separation (Cijsouw-Waldschmidt shape) forces the CF out
+of every periodic pattern, killing both countermodel families; the
+sharpened enemy is aperiodic {1,2}-runs. CP: bounded H_d
+elementary; DE(c)/moving-rho gcd: no fit.
 
 [[g0_cycles/L372_area1_shell/leads/four_term_window_bridge/_index|four_term_window_bridge/]]:
 Open lead: the two-defect corner/straddle residue (this claim's

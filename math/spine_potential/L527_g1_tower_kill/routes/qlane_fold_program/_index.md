@@ -122,3 +122,13 @@ quality.
    Mahler-METHOD family kill is a different lane and is priced above.
 3. H1 enters ONLY in the TENDING form; family kills are per-word and
    quantifier-free (H1 selects targets through L577(E)).
+
+## Owner's grade (G1 front)
+
+**ADOPTED — instrument shelf.** A fold-localization program: the
+coefficient-absorption identity concentrates the q-machine's whole gap
+in the fold (pillars 1–2 schedule-free on every H1 staircase), with
+the transport no-go and the mechanism census carried as walls. Gap,
+not defect: the named Amou–Katsurada retrieval — the printed
+fold-tolerance literature — is an open scout debt, not yet executed;
+the covered-strata jump the route prices is conditional on it.
