@@ -1,0 +1,130 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
+desc: |
+  The base-3/2 second-tape route: printed rational-base numeration
+  (Akiyama-Frougny-Sakarovitch) gives the orbit a second tape on which
+  every odd shortcut step appends the digit 1 — anchor runs write
+  their depth blocks verbatim — and whose length IS the orbit height,
+  so the height-arrival failure pattern is structurally void in this
+  coordinate. The route's single gate is the divide-by-two tape lemma:
+  suffix-local edits transport the H1 grammar into the printed
+  rigidity world; edit-global is a filed wall with a crisp reopening.
+  Carries the Z-number calibration and the state-conditioned push-out
+  as the lawful residue of Mahler's mechanism. Lead language
+  throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T06:10:00Z
+updated: 2026-07-31T06:10:00Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+***
+
+**Status: open. Tier 0 — a priced bridge with one decisive gate;
+nothing here is a claim of record.** Printed base: Akiyama–Frougny–
+Sakarovitch, Israel J. Math. 168 (2008) 53–91 (the 3/2-number system:
+unique finite expansions of integers; the language `L_{3/2}` is not
+context-free; no real's expansion is eventually periodic);
+Frougny–Klouda, RAIRO-TIA 46 (2012) 87–106 (the p-adic side);
+Eliahou–Verger-Gaugry, C. R. Acad. Sci. 363 (2025) 329–336,
+arXiv:2504.13716; Andrieu–Eliahou–Vivion, arXiv:2510.11723 (the
+normality program, with the printed attestation that no implication
+between that web and Collatz is known).
+
+## The bridge facts (printed, cited)
+
+- **The append-1 law** (Eliahou–Verger-Gaugry, Cor. 3.2): for odd `n`,
+  `⟨T(n)⟩_{3/2} = ⟨n⟩_{3/2}·1`. An anchor run of depth `d` writes the
+  literal block `1^d` onto the base-3/2 tape of the orbit value — the
+  sign-site in this coordinate is the forced middle digit `a = 1` at
+  odd nodes (the map's +1 verbatim).
+- **Scale IS height**: `len⟨x⟩_{3/2} ≈ log_{3/2} x`, so scale-K
+  statements on this tape are height-synchronized — the door's
+  height-arrival diagnosis (every filed Ψ failure lost the race
+  between a word-supplied exponent and the height) cannot fire here by
+  construction. This is the only coordinate system on record with that
+  property.
+- **The tail-criterion twin** (Frougny–Klouda, Lemma 3.3 and
+  Thm 3.26): on the integer slice, finite (3/2)-expansion ⟺
+  nonnegative; negative rationals never terminate; eventually periodic
+  ⟺ rational in `Q_r` — proved by CONTRACTION pigeonhole (the MD
+  algorithm divides by 3/2). L601's tail criterion is the same
+  classification shape on the other completion, where the dynamics
+  EXPANDS — the entire difficulty of TIF* is the contraction/expansion
+  asymmetry, and the numeration literature has banked the contracting
+  half. (General-rational caveat: the finite class on Q is larger than
+  N — their Prop. 3.17 governs; any consumer carries this.)
+
+## The gate: the ÷2 tape lemma
+
+The even step `n ↦ n/2` has no printed edit characterization on
+`L_{3/2}` (the printed transducers connect sibling p/q-systems, never
+÷2). The route's whole fate is the locality profile of ÷2 edits on
+`⟨n⟩_{3/2}`:
+
+- **Suffix-local** (bounded or log-bounded lookback): the full
+  T-dynamics becomes a bounded-lookahead tape process; the H1 grammar
+  (unbounded written 1-blocks at pd anchors, `Q → ∞` by L577(E), tier
+  1) transports into a world with genuine rigidity theorems
+  (non-context-freeness, minimal/maximal-word machinery, subtree
+  structure) — promote and re-pose the demand there. A positive answer
+  would be surprising (base-2/base-3/2 transversality is the 2↔3
+  rigidity wall in numeration clothes).
+- **Edit-global with positive density** (expected): file the
+  obstruction as a wall with the reopening condition "any transducer
+  class realizing ÷2 on `L_{3/2}`", and the lane stays
+  import-structure-only as currently fenced.
+
+First probe (decisive, exact integers): edit-distance and common
+prefix/suffix profiles of `⟨n⟩_{3/2}` vs `⟨n/2⟩_{3/2}` over ~10⁵ even
+`n` across sizes, plus a T-orbit replay confirming the append-1 law
+and recording even-step edit statistics conditioned on anchor
+position.
+
+## The Z-number calibration and the push-out (carried walls and the residue)
+
+Mahler's Z-number problem is the bridge's difficulty gauge, via the
+printed carry dictionary (AFS §6: Mahler's Z-number expansion IS the
+minimal word of the tree; the integer-part map is the `⌈3x/2⌉`
+recursion): their kill needs ONE occurrence of the factor 11 per
+minimal word and has stood open since 1968 — even the letter-occurrence
+('4/3') question is open — while this shell's demand is
+infinitely-often on a comparable carry word. The problems are
+wall-complementary: their once-suffices demand would die on this
+corpus's finite-window universality (L600, tier 0), and this shell's
+tail demand has no analogue wall on their side; the transportable
+content is the counting method (already fenced into the finitisation
+lane) and the affine push-out computation. The lawful residue after
+the walls take their cuts is the **state-conditioned push-out**: the
+designed missing lemma "on any DIV*∧H1 word past the `Q > V` onset,
+every window of length `f(V)` contains a lift bit `η = 1`" (`f`
+explicit) — it escapes the descriptive wall (not a complexity demand)
+and L600 (the conditioning is the unbounded tail quantifier), and it
+is the Ψ-form's two clauses fused (every realizer `M ≥ 2^{N(V)}`;
+`sup_V = ∞` from H1's TENDING form). It is a lawful rearrangement of
+the target, not a reduction; its first probe is clearance-conditioned
+lift-bit window statistics on the explicit cell words (extending the
+door's unconditioned baseline).
+
+## Ghost verdict and fences
+
+- The tape reading is ghost-opaque: tree nodes are integers, and the
+  tape accumulates the whole orbit history — exactly the input the
+  L34 constant-itinerary ghost lacks. The normality/equidistribution
+  web (Andrieu–Eliahou–Vivion Thm 1.7: minimal-word normality ⟺
+  `⌈(3/2)·⌉`-orbit equidistribution mod `2^k`) lives on the ghost's
+  own recursion — ghost-admitting supply, lawful only as calibration
+  or wall, never a kill carrier.
+- The tail-transfer dictionary (lift bits ⟺ an AFS-side tail property
+  of the same integer data) is a two-completion digit dictionary —
+  priced as the problem itself, never consumed as a lemma.
+- H1 enters ONLY in the TENDING form. The even-density equivalence of
+  Eliahou–Verger-Gaugry (Prop. 2.6: Collatz ⟺ every Collatz word has
+  even-density → 1/2) is whole-conjecture currency and carries the
+  H2-OVERLAP flag if ever read as a horn statement.
+- No export into the Z-number problem; content flows inward only.
