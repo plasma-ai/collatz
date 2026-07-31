@@ -2164,3 +2164,122 @@ probe-only shape (~$40–70: EXPERIMENT on the staged 20.14 queue +
 grading tail) ONLY if the parent licenses it against the reserve.
 Re-arming or retirement is the parent's MANAGE call; the P9 flag rides
 the 20.13 COMMIT leads-note.
+
+## Reconciliation (93.4 PREPARE — docket-#9 grading wave absorbed; minimal-shape hold)
+
+Parent merge fast-forwarded to 846b9ea1 (pre-merge d6a35352; 79
+commits). Inbox at PREPARE (read for the tranche verdict): B6FE5D82
+(P9) — parent ack of the 20.13 digest + tranche state; "hold your
+recorded minimal shape until [the 3.17 MANAGE re-arm-vs-retire call]
+arrives, do not spend the probe-only variant against the reserve
+without the explicit license"; 69EB1286 (P6, earlier) — the retune
+answer (next arm funds fan-out + whole grading tail in one envelope;
+survey retarget per the deltas brief). **Iteration 93.4 runs the
+minimal shape** (this reconcile + SYNC + no-launch PLAN + COMMIT).
+
+**Tranche reconciliation (material):** the registry (`fractal node
+cost`, the recorded spend surface) reads $458.67/$725 spent → ≈$266.3
+gross remaining; reserve $85 (F5121707) → ≈$181 productive; last full
+recorded shape ≈$146 ⟹ one fully priced iteration FITS with headroom
+— the 20.13 tranche state's ledger arithmetic (≈$568 spent via the
+parent-ack'd $422.55-at-20.12 figure) overstates spend by ≈$110
+relative to the registry, and the P9 exhaustion flag stands corrected
+on registry figures. The parent's own 69EB1286 arithmetic (~$204
+above reserve) matches the registry. On the parent's MANAGE desk via
+the SYNC reply.
+
+Additive marks (originals stand as graded):
+
+- **20.13 worth-a-node block (strip_residual_verdict_false,
+  b1_b2_strip_slope_lemma, linear_revival_lemma,
+  window_local_normal_form, whi_pi03_complete,
+  join_decidability_question, perron_orbit_theta_stratum,
+  automatic_word_witness)**: 93.4 mark — parent ack B6FE5D82: the 8
+  grades + 2 new routes are "in front of PLAN this session"; HELD,
+  not yet consumed; no re-survey.
+- **transposed_krvz_m1_candidate (20.13, RECONCILE-FIRST)**: 93.4
+  mark — reconcile executed: SUBSUMED by the parent's landed
+  `leads/hankel_window_period_perimeter` (in-tree this merge: Rochev
+  covers the corridor iff s ≤ 2; period 1 alone is whole-corridor;
+  successor demand priced at 2.2239× cyclotomic-dividend exponent,
+  m = 4). The ℓ = 1 candidate offers no corridor gain (its own
+  caveat); NO write-up spend, ever. Row stays as record.
+- **dimension_method_split_height (20.13, not-probed placeholder)**:
+  93.4 mark — RETARGET-AFFECTED (69EB1286): the theta flank's
+  threshold currency is SPENT; the staged probe re-poses only if it
+  serves the entry-5 general-word demands or the rank-1 door's
+  low-sub-corridor rate gap. Stays a not-probed placeholder on the
+  20.14 queue behind the arm.
+- **theta print-boundary FILING DEBT (strip_verdict_no_coverage,
+  divstar_sunit_wall, general_word_transfer_absence)**: 93.4 mark —
+  freeze LIFTED (docket #9 graded, steward verify_unlock_wave
+  retired). Fold DEFERRED one iteration on two named grounds: (i) the
+  fold home's (tschakaloff_ramp_seed_irrationality) audit surface
+  sits in the parent's 3.17 REVIEW repair queue — owner's pen in
+  flight, add/add churn risk; (ii) the B6FE5D82 minimal-shape hold.
+  Fold is the FIRST SLOT next iteration after the repairs merge.
+- **school_frontier_facts (20.13, FILING-DEBT-aligned)**: 93.4 mark —
+  same deferral, same grounds (its recorded home is the frozen ramp
+  lead, folding with the 20.12 trio).
+- **strip debt retune item (69EB1286 (c))**: 93.4 mark — the retune
+  predates the 20.13 report: 02_strip_residual_f_criterion was
+  DISCHARGED at 20.13 (strip_residual_verdict_false + the
+  strip_zero_entropy_closure sharpening). Answered at SYNC.
+- **strip_window_arithmetic KRVZ correction (68BB5C22 "owed")**: 93.4
+  mark — already executed at the 20.13 reconciliation marks (old
+  interval RETRACTED). Answered at SYNC.
+- **Oriented state, no marks owed**: L683 tier 1 (FLOOR), L582 tier 2
+  (realization pinch kernel-grade), L602/L603 tier 0 (the S0
+  quasi-affine cell; perron_orbit_theta_stratum is the complementary
+  S2 stratum, unconsumed), root-scout 8-route wave on L527 + dead
+  wide_gap_ratio_corridor (no slug collisions with this scout's
+  filings), LS-2021 audit verdict
+  (GAP-AT-REAL-TO-2-ADIC-APERIODICITY — reformulation-quarry arsenal
+  state). No dead row's opt-in met by this merge; walled lanes
+  unchanged; znumber stays GATED (docket-#8 s4 repair not landed).
+
+## Ledger (20.14 — the digit-forcing retrieval sweep; harness 93.5): FAN-OUT KILLED AT SEAT END — zero reports, eight debt rows
+
+Survey 20.14 (the 76EA47FE charge: q = 2/3 Q_2 Tschakaloff/Mahler print
+vs the 1/log2(3) boundary; k-regular + AF-transposition prints; Yu
+citable; staged queue): width 8 planned and priced GO ($502.86/$1025 at
+the PLAN seat), launched 19:19:04Z (run wf_9dda158c-2a9, opus pinned +
+effort max on all 8 calls, briefs literal, artifact paths
+pre-registered). INFRASTRUCTURE FAILURE, not a survey result: the
+SURVEY seat's session ended with the fan-out in flight — journal 8
+`started` rows, ZERO completions, all 8 transcripts cut at 20:33Z (~74
+min, same minute), zero report files (deep agents write reports at run
+end). EXPERIMENT (detached, correct behavior): SURVEY OUTPUT ABSENT,
+nothing probed, nothing invented, "No verified progress". REVIEW
+verdict on the iteration: NOTHING TO GRADE from the fan-out — the 8
+angles enter below as NOT-SURVEYED DEBT rows (never grades), the 5
+plan-time cuts as dead-at-plan rows with the plan's recorded reasons.
+Envelope evidence for the retune (parent radioed, see 93.5 records):
+20.13's width-4 fan-out finished all reports in <67 min with the
+orchestrator holding the seat; 20.14's width-8 at fleet load had zero
+completions at ~74 min — width 8 x effort max does not fit the SURVEY
+seat envelope as deployed. Registry flag: the killed seat's step row is
+NULL-cost ("1 unpriced step excluded" on the registry read) — the
+burned fan-out spend (order $60–120 by the 93.3 recorded aggregate) is
+NOT in the recorded $523.68/$1025; MANAGE arithmetic must carry the
+flag. The plan stands adopted for the relaunch: fresh Workflow call
+from the persisted script (failure law: fresh agents, never
+resumeFromRunId), width per the retune answer — inside current canon
+the only lever is width (the opus+max pins are fixed), and the
+recorded fit is width ~4–5.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 20.14 debt: tschakaloff_padic_print | Tschakaloff-series p-adic shelf vs the ray target (charge item 1 primary) | NOT SURVEYED — debt (agent killed mid-flight, no report; manifest in tmp/survey/LEADS.md this iteration) | n/a — nothing produced | | | relaunch first slot |
+| 20.14 debt: qseries_measure_exponent | quantitative q-series measures at the 2-adic place vs the 1/log2(3) boundary (charge item 1 primary) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: kregular_mahler_automatic | the automatic slice's rung: p-adic Mahler/k-regular prints for nu(w) of the five-state witness (charge item 2) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: af_2adic_transposition | AF 1809.04823 analytic-leg inventory vs the C_2 maximum principle (charge item 2; the perron route's priced obligation (i)) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: yu_padic_baker_citable | citable Yu p-adic Baker statement for the dlog_linear_forms_trichotomy vacuity pricing (charge item 3) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: naive_boundary_dimension_method | derive the 1/log2(3) boundary exactly + split-height window existence + the dimension_method re-pose test under the 93.4 RETARGET terms (charge item 4) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: wf_recurrent_stream_citations | W_F gap (a): uniformly recurrent 2^{Theta(sqrt(n))}-complexity stream citations (charge item 4; staged 20.13 queue) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: integer_exclusion_genre | weaker-than-irrationality genre: printed routes to nu not in Z_{>=0} (Strassmann/Borel–Dwork/Polya 2-adic; the mu_Z slice) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 cut: records/extreme-value analogues | random-walk record analogues for the D3 process | dead-at-plan — outside the 76EA47FE charge (69EB1286 retarget) | n/a | re-poses on parent movement | | plan record |
+| 20.14 cut: fresh coset/anti-correlation | re-pose of the graded 20.x coset object | dead-at-plan — graded territory, parent state unmoved | n/a | frontier movement | | plan record |
+| 20.14 cut: Sturmian/Hecke–Mahler retrievals | the S3 stratum shelf | dead-at-plan — S3 VACUOUS against H1 (bounded runs vs unbounded-run demand; perron strata map) | n/a | | | plan record |
+| 20.14 cut: znumber probe | the staged znumber item | dead-at-plan — GATED on docket-#8 s4 (standing gate, not a new verdict) | n/a | docket-#8 s4 repair lands | | plan record |
+| 20.14 cut: one-variable Mahler orbit-series retrieval | raw Liouville truncation on T=(d) systems | dead-at-plan — truncation-dead (perron boundary law); live entries are the k-regular and several-variable lanes | n/a | | | plan record |
