@@ -5,7 +5,7 @@ desc: |
   FIRST act every iteration is to read this file's standing rules,
   BEFORE any git command beyond recording the PRE_MERGE hash.
 created: 2026-07-31T11:54:24Z
-updated: 2026-07-31T16:18:08Z
+updated: 2026-07-31T17:39:32Z
 ---
 
 # state
@@ -111,6 +111,24 @@ updated: 2026-07-31T16:18:08Z
   trailing_digit_automata_3adic regraded dead; stewart_closure_pinch
   exposure flagged (forced-sparsity input vs decode — the page text
   decides at the parent's intake).
+- FIFTH standing fence, parent-ruled and COMMITTED-CITABLE: the door
+  index's EIGHTH amendment (theta_phase_certificate closure) —
+  normalized-kernel aggregates barred: any kernel K >= 0 on Z/Delta
+  with K(0) = 1 (the normalization a soft indicator needs to detect a
+  hit at all) gives A(t) = sum_{x,c} K(x-c-t) >= N(t) identically, so
+  proving A(t) < 1 is never easier than proving the cell empty; no
+  parameter of K softens the diagonal (weight exactly 1 at every
+  parameter value); both natural expansions of the discrete-Gaussian
+  family degenerate in the valid range (primal carries N(t) as its
+  v = 0 term; dual is exact Fourier inversion via T(k) = 1 to parts
+  in 10^3). Pre-kills any candidate that is, or collapses to, a
+  nonnegative normalized-kernel aggregate at the full modulus. The
+  surviving object is unchanged (global oriented comparison at full
+  modulus) and now also barred from being such an aggregate. The
+  amendment's one named forward artifact (the dual source factor
+  h_3(A_1,A_2,A_3) = the Heath-Brown–Konyagin / Bourgain–Konyagin
+  surface) is PARENT-exposed ground, outside this node's scoped
+  license.
 - Published-frontier note on the bilinear layer (degree_two_carry_forms
   §8, from scout2's Böhm–Sontacchi brief): no published
   bilinear/quadratic layer exists on the cycle-equation numerators —
@@ -145,14 +163,19 @@ updated: 2026-07-31T16:18:08Z
   identically so Q<1 never beats emptiness; dual expansion dies on
   the T(k) squeeze; parent filed `leads/theta_phase_certificate`
   dead + the door's EIGHTH amendment barring normalized-kernel
-  aggregates — not yet arrived upstream as of the last merge; this node's
+  aggregates — BOTH NOW ARRIVED upstream on this branch (the parent's
+  2.17 filing wave is merged; the amendment is committed-citable, see
+  the FIFTH standing fence bullet below); this node's
   theta route entry is CLOSED with that outcome on the record:
   `routes/theta_quotient_phase_certificate/` now carries
   `status: dead` with the closure section (normalization identity
   Q(t) >= N(t), census-free overlap lemma at (7,5), T(k) squeeze on
   the dual, reopen condition stated), mechanism surviving as the
   census-free emptiness proof only). four_currency_exhaustion FILED BY PARENT — never
-  double-file a copy from this branch. bilinear_gcd_strip stands
+  double-file a copy from this branch (arrived upstream:
+  `leads/four_currency_exhaustion/`, status dead, survey negative of
+  record; reopen = a fifth currency or one of the four re-proved at
+  the corner's regime). bilinear_gcd_strip stands
   worth-a-node with a filing condition: any filing states
   gcd(A,K)=1 explicitly (benign at the corner; certified at
   RESOLVE). mann_cj_dz confirmed spawn material; R_d harness rebuild
