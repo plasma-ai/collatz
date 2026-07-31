@@ -142,7 +142,13 @@ residual there and this map's gap g2 is one instrument menu for it.
    chain (I) as one statement and chain (II)'s boundary-order lemma. The
    card's two named seams: the imported telescope against the T-clock, and
    the counting quantifiers. Until this survives, cell B's kill — and the
-   forced-entropy floor on cell C — are candidate-strength.
+   forced-entropy floor on cell C — are candidate-strength. Jaw split,
+   recorded: the LOWER jaw (distinct states + cylinder bijection forcing
+   `p_w(N) ≥ τ(N)`) is double-derived — the same two-row mechanism is
+   independently derived on
+   [[spine_potential/L527_g1_tower_kill/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill]]
+   steps (3)–(4) — so the audit seams shrink to the UPPER jaw (the
+   telescope import and the counting quantifiers).
 
 8. **GAP g2 — the successor face: cell C, band-locked gap-one depth-{1,2}
    words at `c ≥ c_*` with FORCED `h_w ∈ [1/c, h_0]` (owner: the g2p
@@ -150,22 +156,35 @@ residual there and this map's gap g2 is one instrument menu for it.
    words from the full band language at entropy above `1/c` — pure counting
    cannot (the binomial cap is sharp on the full language), so any
    improvement must consume realization data. Three named arms, none held:
-   **Arm D (digit).**
-   [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]'s
-   firing condition `2^K + 2 ≤ Φ(p_w(K))` is, on polynomial height
-   `Φ(n) ≍ n^c`, exactly the statement `h_w ≥ 1/c`: **the transfer arm is
-   the supplier of the face's lower complexity edge, and it saturates
-   there** — at or above the edge the necessary condition holds and no
-   exclusion fires, so the transfer is not a kill arm on this face. Its
-   conclusion shape elsewhere lands on the demand-law's named target (the
-   least representatives `(r_N)` unbounded). Two boundary records fence
-   this arm: the transfer's cap law does NOT fence this face (it requires
-   exponential height `Φ(n) ≥ 2^{γn}`; this face's envelope is polynomial)
-   — so refined caps on the realizable subfamily remain nominally open
-   beside arms M/R; and the θ-bracket boundary exponent
-   `θ* = (√13−3)/2` on the transfer card is a HEIGHT exponent while the
-   tube cap of link 6 is an ENTROPY rate — the two are dimensionally
-   incomparable and no numerical comparison between them composes.
+   **Arm D-fire (firing condition).** The firing condition
+   `2^K + 2 ≤ Φ(p_w(K))` — carried since the transfer split by
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
+   (the digit/coset card
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+   holds the criticality half) — is, on polynomial height `Φ(n) ≍ n^c`,
+   exactly the statement `h_w ≥ 1/c`: **this arm is the supplier of the
+   face's lower complexity edge, and it saturates there** — at or above
+   the edge the necessary condition holds and no exclusion fires, so
+   D-fire is not a kill arm on this face. Its conclusion shape elsewhere
+   lands on the demand-law's named target (the least representatives
+   `(r_N)` unbounded). Two boundary records fence it: the cap law does
+   NOT fence this face (it requires exponential height `Φ(n) ≥ 2^{γn}`;
+   this face's envelope is polynomial) — so refined caps on the
+   realizable subfamily remain nominally open beside arms M/R; and the
+   θ-bracket boundary exponent `θ* = (√13−3)/2` is a HEIGHT exponent
+   while the tube cap of link 6 is an ENTROPY rate — dimensionally
+   incomparable, no numerical comparison composes.
+   **Arm D-crit (criticality / mod-2 channel; live).** Cell C's grammar
+   is the corner grammar, where the branch quantity `b_N` is TOTAL (gap
+   one: last gap odd always holds), so the landed criticality card's
+   branch criterion (mod 8) and parity criterion (mod 2) are defined at
+   every hop. The parity criterion prices one bit per hop — measured
+   pass rate 0.48–0.52 on band ensembles with an adversary floor 0.3886
+   — so the face's kill demand along this arm is POINTWISE mod-2
+   non-avoidance of even `b_N`, a second closure coordinate beside the
+   D-fire edge (either closes its half alone). Fences carried: L545(d)
+   (tier 0, read live) prices aggregate-vs-pointwise, and the
+   semiconvergent brick (E″) fences the naive density argument.
    **Arm M (Mahler/holonomic).**
    [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer]]
    cell (a): bounded-depth alphabet is exactly this face's grammar; the jaw
@@ -196,6 +215,28 @@ residual there and this map's gap g2 is one instrument menu for it.
    exist: an enemy-census witness (a non-band polynomial-envelope word
    satisfying every filed constraint) or a drift-robust windowed cap.
    Until one exists, cell D(b) is the map's least-charted ground.
+   PARTIAL CLOSE, recorded: the SUB-ENTROPY half of D(b) is unrealizable
+   by the fire mechanism alone — polynomial height with complexity below
+   the firing edge collides via L260(T1) (tier 2) + L29(i) (tier 1),
+   unconditional on gap g1 (the audit gates only the band-cap jaw, which
+   this half does not consume) — so D(b)'s residual restates to
+   POSITIVE-ENTROPY polynomial-height non-band words.
+   (a′) *Gap-parity scope fence for every criterion-based arm at general
+   gaps*: `b_N` exists iff the last gap is odd, and the class DIV*∧H1
+   contains words with eventually-all-even gap tails — the family
+   `w_{g,d0} = ∏_{i≥0} 1^{d0+i} 0^g` is DIV*∧H1 for every fixed
+   `g ≥ 1` (exact positional derivation: anchor-score drop
+   `B_i − B_{i+1} = 2d_i + 1`, least pd depth `⌈(3d_i−1)/5⌉ → ∞`,
+   block-end multiplier `3^{d_i}/2^{d_i+2} > 1`; probe-hardened at 384
+   parameter pairs `g ≤ 32, d0 ≤ 12` with byte-identical reruns and a
+   rejected tighten mutation), so fixed even `g` yields NO odd gap at
+   all. Cell C is unaffected (gap one is odd — D-crit's `b_N` stays
+   total); at general gaps every criterion-based kill needs the
+   composite-hop extension across even gaps (THEOREM-U-shaped
+   telescoping) or must record this obstruction. The family is a
+   constant-gap hybrid of filed mechanisms (L614 schedule, the `g = 2`
+   bounded-gap control, the AP ramp), positional only — no integrality
+   claim rides it.
 
 10. **GAP g4 — cell E, the superpolynomial face (owner: the g2p front; its
     one named instrument, the middle-row complexity lever
@@ -217,6 +258,14 @@ residual there and this map's gap g2 is one instrument menu for it.
     linear in the pd gaps.  The live g4 task is therefore either to obtain
     the named memberwise complexity control, or to use those absolute
     burst positions/H2 returns to force one finite firing index directly.
+    Bursts are complexity-expensive in exactly the
+    coin a complexity ceiling would spend. Boundary record: the cell's
+    genuinely uncovered face is POLYNOMIAL complexity × EXPONENTIAL
+    height — the witness word sits on
+    [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction]]
+    (L614's saturation word, height at complexity index `2^{Θ(K²)}`) —
+    and no filed cap or floor reaches it; instruments priced against
+    cell E must say which side of that face they price.
 
 **Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
 tier 2 and L683/L325(e) tier 1). Links 3–6 are tier-0 compositions at their

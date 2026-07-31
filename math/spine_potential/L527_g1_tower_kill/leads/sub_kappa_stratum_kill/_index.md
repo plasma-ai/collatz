@@ -130,6 +130,44 @@ certifying equality there; dropping `c ∉ Z + αZ` collapses to the
 Sturmian `n+1` class, and tightening `2n` to `2n−1` fails — both
 mutations fired.
 
+## Published-floor attribution, and the proved 19/10 fence beside this page
+
+- **The exponential-height branch of the stratum kill re-derives a
+  published theorem at exact strength**: Dubickas 2009 ("Powers of a
+  rational number modulo 1 cannot lie in a small interval", Glasgow
+  Math. J. 51, 243–252), Theorem 5 — same map (his U is the shortcut
+  T), same constant (`κ = 1/(log₂3 − 1)`; his 1.70951129… truncates
+  it), same four proof steps. The kill AS FILED here remains an
+  extension of the published floor, with the deltas named: the
+  tape-side transfer to `ν(w)` (steps (1)–(2) above — the genuinely
+  new step, the one L601's TIF* address consumes), effectivity of the
+  constants, envelope-uniform firing (the published floor reaches no
+  W★/greedy/bracket instance; the transfer's cap law does), and the
+  growth grading of the ladder. Independent attribution cross-check:
+  arXiv:2510.11723 p. 15 states the published floor in the same
+  normalization. Consumers citing this page for the bare floor
+  `liminf p_w(N)/N ≥ κ` on realized divergent words should cite
+  Dubickas 2009 as the source of record; this page's own content is
+  the transfer and the stratum organization.
+- **The vacuity question has since been answered on one shape class,
+  by theorem**:
+  [[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence]]
+  (tier 0, read live) proves the slope floor is exactly `19/10` on the
+  single-zero eventually-strictly-increasing shape class 𝒮 (extremal
+  `W_{5/3}` attains it), and as a consequence the sub-`κ` stratum of
+  DIV*∧H1 is EMPTY on 𝒮 (margin ≈ 0.19: `19/10 − κ`). On 𝒮 this
+  page's kill is vacuous — retired by that fence, not by refutation;
+  its live ground is exactly the complement of 𝒮 (unbounded-gap and
+  irregular shapes), where the fence card itself states no general
+  `κ_H1` claim. Exact-slice search evidence on that complement
+  (one-parameter extremal family `g_i = ⌊μ d_i⌋`,
+  `d_{i+1} = ⌊(5d_i + 2g_i)/3⌋`, 25 grid points `μ ∈ [0.02, 0.58]`,
+  checkpoints through `K = 1024`, exact integer arithmetic with
+  tighten-direction mutation control): every row stayed above `19/10`
+  (best sampled ratio `145/64` at `K = 64`, growing to 3.70 at
+  `K = 1024`) — bounded negative evidence only for that slice;
+  irregular gap financing remains unsearched.
+
 ## Fences, loud
 
 - **Audit debt inherited**: every floor consumed here (Theorem A/A1 for
@@ -140,7 +178,9 @@ mutations fired.
 - **Possible vacuity, stated**: nothing here shows a DIV* word of
   sub-`κ` complexity exists. The implication is useful even if the
   class is empty (it removes a stratum an instrument would otherwise
-  have to price), but emptiness is a different statement.
+  have to price), but emptiness is a different statement. On the shape
+  class 𝒮, emptiness within DIV*∧H1 is now proved by the 19/10 fence
+  (section above); off 𝒮 the question stays open.
 - **Grammar-side, per the standing obstruction**:
   [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
   closes the approximation-quality route at both places and steers:
