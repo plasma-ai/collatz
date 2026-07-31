@@ -1,6 +1,10 @@
 ---
 name: memory
-desc: ...
+desc: |
+  This scout's private brain: the graded-lead ledger (every lead
+  issued, one row per lead, with filing state) and the operations
+  calibration page (measured fan-out pricing, model-pin record,
+  seat mechanics, EXPERIMENT budget guidance).
 tags: []
 sources: []
 created: 2026-07-30T21:31:12Z

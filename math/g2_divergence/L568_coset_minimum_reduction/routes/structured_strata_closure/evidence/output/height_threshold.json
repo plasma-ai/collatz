@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "epsilon": "1/5",
+  "scope": "recorded spine indices 3..8, conditional on measuring the offset from an anchor belonging to the coset",
+  "rows": [
+    {
+      "spine_index": 3,
+      "A": 19,
+      "K": 12,
+      "D": 7153,
+      "D_previous": 13,
+      "rho": 17,
+      "minimum_ZoneII_distance_from_an_anchor": 18,
+      "D_previous_to_fourth_at_least_D": true,
+      "all_y_below_half_obey_y_fifth_lt_2_to_4i": true,
+      "2_to_i_ninth_exceeds_D": true,
+      "2_to_i_exceeds_2_to_10": true
+    },
+    {
+      "spine_index": 4,
+      "A": 27,
+      "K": 17,
+      "D": 5077565,
+      "D_previous": 7153,
+      "rho": 36,
+      "minimum_ZoneII_distance_from_an_anchor": 37,
+      "D_previous_to_fourth_at_least_D": true,
+      "all_y_below_half_obey_y_fifth_lt_2_to_4i": true,
+      "2_to_i_ninth_exceeds_D": true,
+      "2_to_i_exceeds_2_to_10": true
+    },
+    {
+      "spine_index": 5,
+      "A": 46,
+      "K": 29,
+      "D": 1738366812781,
+      "D_previous": 5077565,
+      "rho": 63,
+      "minimum_ZoneII_distance_from_an_anchor": 64,
+      "D_previous_to_fourth_at_least_D": true,
+      "all_y_below_half_obey_y_fifth_lt_2_to_4i": true,
+      "2_to_i_ninth_exceeds_D": true,
+      "2_to_i_exceeds_2_to_10": true
+    },
+    {
+      "spine_index": 6,
+      "A": 65,
+      "K": 41,
+      "D": 420491770248316829,
+      "D_previous": 1738366812781,
+      "rho": 100,
+      "minimum_ZoneII_distance_from_an_anchor": 101,
+      "D_previous_to_fourth_at_least_D": true,
+      "all_y_below_half_obey_y_fifth_lt_2_to_4i": true,
+      "2_to_i_ninth_exceeds_D": true,
+      "2_to_i_exceeds_2_to_10": true
+    },
+    {
+      "spine_index": 7,
+      "A": 84,
+      "K": 53,
+      "D": 40432553845953101497907,
+      "D_previous": 420491770248316829,
+      "rho": 134,
+      "minimum_ZoneII_distance_from_an_anchor": 135,
+      "D_previous_to_fourth_at_least_D": true,
+      "all_y_below_half_obey_y_fifth_lt_2_to_4i": true,
+      "2_to_i_ninth_exceeds_D": true,
+      "2_to_i_exceeds_2_to_10": true
+    },
+    {
+      "spine_index": 8,
+      "A": 149,
+      "K": 94,
+      "D": 6658797337875234031939788887132653648015943,
+      "D_previous": 40432553845953101497907,
+      "rho": 218,
+      "minimum_ZoneII_distance_from_an_anchor": 219,
+      "D_previous_to_fourth_at_least_D": true,
+      "all_y_below_half_obey_y_fifth_lt_2_to_4i": true,
+      "2_to_i_ninth_exceeds_D": true,
+      "2_to_i_exceeds_2_to_10": true
+    }
+  ]
+}
