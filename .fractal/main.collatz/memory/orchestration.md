@@ -494,45 +494,72 @@ g0 and g1 (both: decomposition right, no re-form, no extension).
 
 ## Watch items
 
-**Merged-child trajectory reads (all five on track, judged from
-committed diffs):**
+**Merged-child trajectory reads (all seven lanes on track, judged from
+committed diffs at the 1.17 integration):**
 
-- **g0** — DE wave landed on the L328 door (wall + H4 deletion +
-  decided certificate + renewal theorems, candidate); R1 j=8 census
-  closed; structural_omission leaf COMPLETED both frames (merged into
-  g0); four-map shelf reconciled, no link flips; pool #5 at sea; own
-  scout's three-frame rung on L526 leads graded worth-a-node; x0-pin
-  preflight killed a ~386M-row census before spend (good economics).
-- **g1** — coset-cost pose answered both ways (J>0 injection site
-  closed with exact reopening conditions, audit survived; scout
-  clock-duality converged independently); docket #5 discharged 4/4:
-  **L610–L613 adjudicated refuted-as-stated, ledger rows still
-  proved/tier 0 — owner's-pen repairs in flight** (supply_package
-  steward retired after 48.4). L600's statement SHARPENED (clearance
-  fence + corollary narrowed to parity-letter antecedents; LEMMA C
-  stability step) and L579/L599 edited — docket #4's pinned verify
-  surfaces re-check against the updated L600 text before pricing.
-- **g2p** — band-to-digit transfer lead survived its THIRD clean audit
-  chain (zero seat disagreements, 22-file evidence tree); pool3
-  adjudication: **L571 → tier 1**, L302 supply repointed (stale held
-  behind root docket 1), L584/L581 repaired to surviving cores; pool4
-  lots 2–5 book to its 4.11; routes crew verified at sea ($900).
-- **research** — transport repair wave filed whole (direction law
-  corrected at theorem grade, five-row codomain classification, census
-  verified by fifth implementation, audit survived); weld_wave steward
-  retired 3/3 refuted-as-stated; grading books to its 5.13; canon:
-  **two new canon_friction entries merged** — twin-transportability as
-  hard pre-kill (resolution: `wiki/approach_vetting.md` absorbs it in
-  rejection form — a pending corpus-commons edit, root-shaped) and the
-  duplicate-disposition witness rule.
-- **scout** — 24.8 graded whole: five worth-a-node (tube-cap certified
-  pinch c ≤ 27095/7861, sub-kappa stratum kill with H1 removed,
-  **first L528 end-to-end map**, PF-H2-minus one-sentence reduction,
-  S-arithmetic rigidity boarding), 34 notes, θ*-weld killed at probe;
-  **filings deferred to 24.9 on thin seat** — triage rides MANAGE per
-  the signal book.
-- **verify_pinch_bridge** — seed commit only, mid-first-iteration,
-  unmerged this pass (normal).
+- **g0** (4,605/7,700, 60% — the 75% line ~5,775 approaches) —
+  unconditional corner m-floor lead FILED (m ≥ 92 at the corner from
+  l2 + run law + theta alone, x*-free; counting family pinned at
+  exactly m = 92, deficit 23.85 bits to m ≥ 93) with door fourth
+  amendment; m = 2 full-modulus congruence kill read honestly as zero
+  purchase; pool5/pool6 verdict intake executed across eight pages
+  (L587/L588 statement repairs); p3_asymptotic_bridge COMPLETED and
+  merged (bridge dead both directions, 93-leg battery green); 100-file
+  auto-commit battery-sweep residue stripped; scout2 + conductor_orbit
+  at sea; **fourth PREPARE merge-order miss recorded at its own pen
+  (SYNC escalation armed)**.
+- **g1** (5,233/9,000, 58%) — demand-law iteration: psi-form door bar +
+  descriptive_axis_wall lead + carrier weld + theorem Q (strip witness
+  quadratic); strip route graded refuted-as-proof with non-shrinking
+  repair; docket #6 repairs landed (L600/L601 surfaces, freeze
+  lifted); **L594 + L611 booked tier 1 with ROOT COUNTERSIGN
+  FLAGGED**; docket #7 graded 5/5 accepted, steward retired
+  (L591/L612/L613 repair queue, L610 batch-only); docket #8
+  commissioned and at sea; scout 20.6 graded (band_return_seed_floors
+  route, certified cf champion step law; shorten: no).
+- **g2p** (4,476/13,500, 33%) — gamma = p* composition REFUTED with
+  exact dictionary; periodic-pattern kill filed through period 14 with
+  L568 order-import successor; mod-2 door bar fixed; L393
+  clause-scoped two-cycle grade; maps reconciled; ess_window
+  (31/800) + pool6 (70/300) at sea; pool5 six-lot report merged;
+  routes crew COMPLETED (281/900); its scout 23.14 probe pass merged
+  (bulk-operator kill with cycle exhibit, korobov atlas).
+- **kernel** (291/1,500, 19%) — **L582 kernel triple SURFACED under
+  the root pin grant; L581-PI hypothesis-form kernel content landed
+  (105 modules, 26 claims, audit pass)**; l683 leaf COMPLETED and
+  merged: dossier WALLED at obstruction o3, three drafts staged with
+  digests; L393 lift priced own-thread; l683o3 leaf at sea (3/260).
+- **port** (706/5,000, 14%) — keyhole information ledger + ladder
+  rigidity filed on L315's ladder (corrected hierarchy with exact
+  refutation witnesses, TIF*-class word in every cylinder, seed pinned
+  up to bounded translation ≤ 7 with one lift index restoring
+  faithfulness); **zone-ii verify graded with C4/C5 evidence-gating
+  repair — ROOT COUNTERSIGN REQUESTED**; scout p-2/p-5 route filings
+  graded; L684–L689 block in hand; its scout merged
+  (extreme_deep_finite_alphabet + structured_strata_closure routes on
+  L568, green evidence).
+- **research** (2,337/3,800, 61%) — third repair wave HOME from the
+  postrepair five-lot docket (all six steward defects reproduced
+  independently ×3 seats): transport page repaired (corrected turn law
+  2^-Δ = 3^-(m+1)·Kp·2^R, 1,580,062/0 exhaustive census, proved
+  two-sheet floor closed form); tail_fed (VII)/(VII') re-scoped with
+  honest obituary — **general approximation-quality route proved OPEN
+  by the sparse 110/101 Liouville witness (reopens a recorded-dead
+  route)**; B/C one-cycle survivors FLAGGED FOR KERNEL-NEXT;
+  verify_weld_wave_2 delivered + retired 63/150 (weld/mingap
+  refuted-as-stated narrow, **pertif survived** — grading its 5.16);
+  verify_wave3 COMPLETED at sea-side (34/150, A'/D'/E'/ALET docket,
+  merges at its PREPARE); (VII'') cross-place identity held as 5.16
+  pose candidate.
+- **scout** (1,160/2,496, 46%) — 24.12 countable-family exclusion
+  survey graded 5 worth-a-node incl. **P8 ratio-corridor candidate
+  under root audit freeze** (verify_ratio_corridor steward is at sea on
+  exactly this); pd_free_stratum_discharge + countable_family_exclusion_map
+  FILED on L527; **angle01 third failure ESCALATED — root answer owed**.
+
+Root verify stewards at sea (five): fence_chain (4/250),
+l601_fidelity (4/150), g1_countersign (8/120), repair_regrade (5/275),
+ratio_corridor (6/150) — all early, none reporting yet.
 
 - g1's L577 tier grading (one survived cycle, unbooked) and its
   L594/L596 repair shapes + the L610–L613 docket-#5 repairs above.
