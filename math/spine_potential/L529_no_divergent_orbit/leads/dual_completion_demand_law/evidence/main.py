@@ -30,6 +30,7 @@ import argparse
 import itertools
 import json
 import sys
+from fractions import Fraction
 from pathlib import Path
 from typing import Any
 
@@ -196,6 +197,11 @@ def families_cdg(depths: list[int], max_n: int) -> dict[str, Any]:
     branch2: list[int] = []
     zeros = 0
     seam: dict[str, Any] | None = None
+    high_lifts = 0
+    digit_counts = {4: [0] * 4, 8: [0] * 8}
+    ratio_bins = [0, 0, 0, 0]  # >=1/2, [1/4,1/2), [1/8,1/4), <1/8
+    min_ratio: tuple[int, int, int] | None = None
+    terminal: dict[str, int] = {}
     for n in range(1, max_n + 1):
         j = n - 1
         c = 3 ** depths[j] * c + q
@@ -224,6 +230,27 @@ def families_cdg(depths: list[int], max_n: int) -> dict[str, Any]:
             violations.append(n)
         if lifted["digits"][n - 1] == 0:
             zeros += 1
+        digit = lifted["digits"][n - 1]
+        alphabet = 1 << (1 + depths[n])
+        digit_counts[alphabet][digit] += 1
+        if r_n >= q:
+            high_lifts += 1
+        if 2 * r_bar >= q:
+            ratio_bins[0] += 1
+        elif 4 * r_bar >= q:
+            ratio_bins[1] += 1
+        elif 8 * r_bar >= q:
+            ratio_bins[2] += 1
+        else:
+            ratio_bins[3] += 1
+        if min_ratio is None or r_bar * min_ratio[1] < min_ratio[0] * q:
+            min_ratio = (r_bar, q, n)
+        if n == max_n:
+            terminal = {
+                "delta_bits": delta.bit_length(),
+                "z_bits": z.bit_length(),
+                "seed_floor_bits": r_n.bit_length(),
+            }
         if n == 74:
             seam = {"N": 74, "z_bits": z.bit_length(),
                     "twin_residue": (-z) % delta,
@@ -244,8 +271,36 @@ def families_cdg(depths: list[int], max_n: int) -> dict[str, Any]:
           and seam["circular_residue"] == 1, seam)
     convict("use the sign-blind circular representative in the law",
             seam is not None and seam["circular_residue"] > 76**10, seam)
-    return {"scan": {"first": 74, "last": max_n, "zero_digits": zeros},
-            "seam": seam, "cylinder_bits": closed.bit_length()}
+    digit_statistics: dict[str, Any] = {}
+    for alphabet, counts in digit_counts.items():
+        total = sum(counts)
+        chi = Fraction(alphabet * sum(c0 * c0 for c0 in counts), total) - total
+        digit_statistics[str(alphabet)] = {
+            "counts": counts,
+            "total": total,
+            "chi_square": [chi.numerator, chi.denominator],
+        }
+    assert min_ratio is not None
+    measurements = {
+        "indices": max_n - 73,
+        "high_lifts": high_lifts,
+        "digit_statistics": digit_statistics,
+        "rbar_over_q_bins": ratio_bins,
+        "minimum_rbar_over_q": {
+            "numerator_hex": hex(min_ratio[0]),
+            "denominator_hex": hex(min_ratio[1]),
+            "N": min_ratio[2],
+            "between_two_to_minus_14_and_minus_13":
+                (1 << 14) * min_ratio[0] > min_ratio[1]
+                and (1 << 13) * min_ratio[0] < min_ratio[1],
+        },
+        "terminal_bit_lengths": terminal,
+    }
+    return {"scan": {"first": 74, "last": max_n, "zero_digits": zeros,
+                     "small_conductor_residue_violations": len(violations),
+                     "thin_branch_indices": branch2},
+            "seam": seam, "cylinder_bits": closed.bit_length(),
+            "measurements": measurements}
 
 
 def family_e() -> dict[str, Any]:

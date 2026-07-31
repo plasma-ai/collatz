@@ -1,0 +1,385 @@
+==============================================================================
+CASE: Selector mathematics
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/selector_exact.py
+[PASS] independent atanh route certifies the required CF prefix — terms=32
+[PASS] witness passes +2 but fails the exact +3 family — 4096 < 4352 but 8192 > 4352
+[PASS] j=8 exact A rule — used=64, exact=64
+[PASS] j=8 frame range
+[PASS] j=8 W/G imply D and both ratios — {'W': True, 'G': True, 'D': True, 'Rp': True, 'Ra': True}
+[PASS] j=8 eleven directly scanned endpoint maxima — argmax={'F0.defect': 664, 'F3.defect': 52, 'F2.defect12': 52, 'F2.defect3': 193, 'F1.defect1': 63, 'F1.defect2': 129, 'F1.defect3': 664}
+[PASS] j=8 independent tie valuations — shapes=[(358, -1)], blocks=[(358, 84, 168)], floor=400
+[PASS] j=10 exact A rule — used=678, exact=678
+[PASS] j=10 frame range
+[PASS] j=10 W/G imply D and both ratios — {'W': True, 'G': True, 'D': True, 'Rp': True, 'Ra': True}
+[PASS] j=10 eleven directly scanned endpoint maxima — argmax={'F0.defect': 31866, 'F3.defect': 664, 'F2.defect12': 664, 'F2.defect3': 2035, 'F1.defect1': 677, 'F1.defect2': 1357, 'F1.defect3': 31866}
+[PASS] j=10 independent tie valuations — shapes=[(16265, -1)], blocks=[(16265, 1054, 2108)], floor=23672
+[PASS] j=11 exact A rule — used=679, exact=679
+[PASS] j=11 frame range
+[PASS] j=11 W/G imply D and both ratios — {'W': True, 'G': True, 'D': True, 'Rp': True, 'Ra': True}
+[PASS] j=11 eleven directly scanned endpoint maxima — argmax={'F0.defect': 31866, 'F3.defect': 664, 'F2.defect12': 664, 'F2.defect3': 2038, 'F1.defect1': 678, 'F1.defect2': 1359, 'F1.defect3': 31866}
+[PASS] j=11 independent tie valuations — shapes=[(16265, -1)], blocks=[(16265, 1054, 2108)], floor=99961
+[PASS] j=12 exact A rule — used=680, exact=680
+[PASS] j=12 frame range
+[PASS] j=12 W/G imply D and both ratios — {'W': True, 'G': True, 'D': True, 'Rp': True, 'Ra': True}
+[PASS] j=12 eleven directly scanned endpoint maxima — argmax={'F0.defect': 111201, 'F3.defect': 664, 'F2.defect12': 664, 'F2.defect3': 2041, 'F1.defect1': 679, 'F1.defect2': 1361, 'F1.defect3': 111201}
+[PASS] j=12 independent tie valuations — shapes=[(16265, -1)], blocks=[(16265, 1054, 2108)], floor=149415
+[PASS] j=13 exact A rule — used=684, exact=684
+[PASS] j=13 frame range
+[PASS] j=13 W/G imply D and both ratios — {'W': True, 'G': True, 'D': True, 'Rp': True, 'Ra': True}
+[PASS] j=13 eleven directly scanned endpoint maxima — argmax={'F0.defect': 111201, 'F3.defect': 664, 'F2.defect12': 664, 'F2.defect3': 2053, 'F1.defect1': 683, 'F1.defect2': 1369, 'F1.defect3': 111201}
+[PASS] j=13 independent tie valuations — shapes=[(16265, -1)], blocks=[(16265, 1054, 2108)], floor=276212
+[PASS] equal-u row (1,2,1,-1) is letter-invalid
+[PASS] equal-u row (3,4,1,-1) is letter-invalid
+[PASS] equal-u row (6,7,1,-1) is letter-invalid
+[PASS] equal-u row (8,9,1,-1) is letter-invalid
+[PASS] equal-u row (11,12,1,-1) is letter-invalid
+[PASS] equal-u row (13,14,1,-1) is letter-invalid
+[PASS] equal-u row (15,16,1,-1) is letter-invalid
+[PASS] equal-u row (18,19,1,-1) is letter-invalid
+[PASS] equal-u row (20,21,1,-1) is letter-invalid
+[PASS] equal-u row (23,24,1,-1) is letter-invalid
+[PASS] equal-u row (25,26,1,-1) is letter-invalid
+[PASS] equal-u row (27,28,1,-1) is letter-invalid
+[PASS] equal-u row (30,31,1,-1) is letter-invalid
+[PASS] equal-u row (32,33,1,-1) is letter-invalid
+[PASS] equal-u row (35,36,1,-1) is letter-invalid
+[PASS] equal-u row (37,38,1,-1) is letter-invalid
+[PASS] equal-u row (39,40,1,-1) is letter-invalid
+[PASS] equal-u row (42,43,1,-1) is letter-invalid
+[PASS] equal-u row (44,45,1,-1) is letter-invalid
+[PASS] equal-u row (47,48,1,-1) is letter-invalid
+[PASS] equal-u row (49,50,1,-1) is letter-invalid
+[PASS] equal-u row (52,53,1,-1) is letter-invalid
+[PASS] equal-u row (54,55,1,-1) is letter-invalid
+[PASS] equal-u row (56,57,1,-1) is letter-invalid
+[PASS] equal-u row (59,60,1,-1) is letter-invalid
+[PASS] equal-u row (61,62,1,-1) is letter-invalid
+[PASS] equal-u row (64,65,1,-1) is letter-invalid
+[PASS] equal-u row (66,67,1,-1) is letter-invalid
+[PASS] equal-u row (68,69,1,-1) is letter-invalid
+[PASS] equal-u row (71,72,1,-1) is letter-invalid
+[PASS] equal-u row (73,74,1,-1) is letter-invalid
+[PASS] equal-u row (76,77,1,-1) is letter-invalid
+[PASS] equal-u row (78,79,1,-1) is letter-invalid
+[PASS] equal-u row (80,81,1,-1) is letter-invalid
+[PASS] equal-u row (83,84,1,-1) is letter-invalid
+[PASS] equal-u row (85,86,1,-1) is letter-invalid
+[PASS] equal-u row (88,89,1,-1) is letter-invalid
+[PASS] equal-u row (90,91,1,-1) is letter-invalid
+[PASS] equal-u row (92,93,1,-1) is letter-invalid
+[PASS] equal-u row (95,96,1,-1) is letter-invalid
+[PASS] equal-u row (97,98,1,-1) is letter-invalid
+[PASS] equal-u row (100,101,1,-1) is letter-invalid
+[PASS] equal-u row (102,103,1,-1) is letter-invalid
+[PASS] equal-u row (105,106,1,-1) is letter-invalid
+[PASS] equal-u row (107,108,1,-1) is letter-invalid
+[PASS] equal-u row (109,110,1,-1) is letter-invalid
+[PASS] equal-u row (112,113,1,-1) is letter-invalid
+[PASS] equal-u row (114,115,1,-1) is letter-invalid
+[PASS] equal-u row (117,118,1,-1) is letter-invalid
+[PASS] equal-u row (119,120,1,-1) is letter-invalid
+[PASS] equal-u row (121,122,1,-1) is letter-invalid
+[PASS] equal-u row (124,125,1,-1) is letter-invalid
+[PASS] equal-u row (126,127,1,-1) is letter-invalid
+[PASS] equal-u row (129,130,1,-1) is letter-invalid
+[PASS] equal-u row (131,132,1,-1) is letter-invalid
+[PASS] equal-u row (133,134,1,-1) is letter-invalid
+[PASS] equal-u row (136,137,1,-1) is letter-invalid
+[PASS] equal-u row (138,139,1,-1) is letter-invalid
+[PASS] equal-u row (141,142,1,-1) is letter-invalid
+[PASS] equal-u row (143,144,1,-1) is letter-invalid
+[PASS] equal-u row (145,146,1,-1) is letter-invalid
+[PASS] equal-u row (148,149,1,-1) is letter-invalid
+[PASS] equal-u row (150,151,1,-1) is letter-invalid
+[PASS] equal-u row (153,154,1,-1) is letter-invalid
+[PASS] equal-u row (155,156,1,-1) is letter-invalid
+[PASS] equal-u row (158,159,1,-1) is letter-invalid
+[PASS] equal-u row (160,161,1,-1) is letter-invalid
+[PASS] equal-u row (162,163,1,-1) is letter-invalid
+[PASS] equal-u row (165,166,1,-1) is letter-invalid
+[PASS] equal-u row (167,168,1,-1) is letter-invalid
+[PASS] equal-u row (170,171,1,-1) is letter-invalid
+[PASS] equal-u row (172,173,1,-1) is letter-invalid
+[PASS] equal-u row (174,175,1,-1) is letter-invalid
+[PASS] equal-u row (177,178,1,-1) is letter-invalid
+[PASS] equal-u row (179,180,1,-1) is letter-invalid
+[PASS] equal-u row (182,183,1,-1) is letter-invalid
+[PASS] equal-u row (184,185,1,-1) is letter-invalid
+[PASS] equal-u row (186,187,1,-1) is letter-invalid
+[PASS] equal-u row (189,190,1,-1) is letter-invalid
+[PASS] equal-u row (191,192,1,-1) is letter-invalid
+[PASS] equal-u row (194,195,1,-1) is letter-invalid
+[PASS] equal-u row (196,197,1,-1) is letter-invalid
+[PASS] equal-u row (198,199,1,-1) is letter-invalid
+[PASS] equal-u row (201,202,1,-1) is letter-invalid
+[PASS] equal-u row (203,204,1,-1) is letter-invalid
+[PASS] equal-u row (206,207,1,-1) is letter-invalid
+[PASS] equal-u row (208,209,1,-1) is letter-invalid
+[PASS] equal-u row (211,212,1,-1) is letter-invalid
+[PASS] equal-u row (213,214,1,-1) is letter-invalid
+[PASS] equal-u row (215,216,1,-1) is letter-invalid
+[PASS] equal-u row (218,219,1,-1) is letter-invalid
+[PASS] equal-u row (220,221,1,-1) is letter-invalid
+[PASS] equal-u row (223,224,1,-1) is letter-invalid
+[PASS] equal-u row (225,226,1,-1) is letter-invalid
+[PASS] equal-u row (227,228,1,-1) is letter-invalid
+[PASS] equal-u row (230,231,1,-1) is letter-invalid
+[PASS] equal-u row (232,233,1,-1) is letter-invalid
+[PASS] equal-u row (235,236,1,-1) is letter-invalid
+[PASS] equal-u row (237,238,1,-1) is letter-invalid
+[PASS] equal-u row (239,240,1,-1) is letter-invalid
+[PASS] equal-u row (242,243,1,-1) is letter-invalid
+[PASS] equal-u row (244,245,1,-1) is letter-invalid
+[PASS] equal-u row (247,248,1,-1) is letter-invalid
+[PASS] equal-u row (249,250,1,-1) is letter-invalid
+[PASS] equal-u row (251,252,1,-1) is letter-invalid
+[PASS] equal-u row (254,255,1,-1) is letter-invalid
+[PASS] equal-u row (256,257,1,-1) is letter-invalid
+[PASS] equal-u row (259,260,1,-1) is letter-invalid
+[PASS] equal-u row (261,262,1,-1) is letter-invalid
+[PASS] equal-u row (264,265,1,-1) is letter-invalid
+[PASS] equal-u row (266,267,1,-1) is letter-invalid
+[PASS] equal-u row (268,269,1,-1) is letter-invalid
+[PASS] equal-u row (271,272,1,-1) is letter-invalid
+[PASS] equal-u row (273,274,1,-1) is letter-invalid
+[PASS] equal-u row (276,277,1,-1) is letter-invalid
+[PASS] equal-u row (278,279,1,-1) is letter-invalid
+[PASS] equal-u row (280,281,1,-1) is letter-invalid
+[PASS] equal-u row (283,284,1,-1) is letter-invalid
+[PASS] equal-u row (285,286,1,-1) is letter-invalid
+[PASS] equal-u row (288,289,1,-1) is letter-invalid
+[PASS] equal-u row (290,291,1,-1) is letter-invalid
+[PASS] equal-u row (292,293,1,-1) is letter-invalid
+[PASS] equal-u row (295,296,1,-1) is letter-invalid
+[PASS] equal-u row (297,298,1,-1) is letter-invalid
+[PASS] equal-u row (300,301,1,-1) is letter-invalid
+[PASS] equal-u row (302,303,1,-1) is letter-invalid
+[PASS] equal-u row (304,305,1,-1) is letter-invalid
+[PASS] equal-u row (307,308,1,-1) is letter-invalid
+[PASS] equal-u row (309,310,1,-1) is letter-invalid
+[PASS] equal-u row (312,313,1,-1) is letter-invalid
+[PASS] equal-u row (314,315,1,-1) is letter-invalid
+[PASS] equal-u row (317,318,1,-1) is letter-invalid
+[PASS] equal-u row (319,320,1,-1) is letter-invalid
+[PASS] equal-u row (321,322,1,-1) is letter-invalid
+[PASS] equal-u row (324,325,1,-1) is letter-invalid
+[PASS] equal-u row (326,327,1,-1) is letter-invalid
+[PASS] equal-u row (329,330,1,-1) is letter-invalid
+[PASS] equal-u row (331,332,1,-1) is letter-invalid
+[PASS] equal-u row (333,334,1,-1) is letter-invalid
+[PASS] equal-u row (336,337,1,-1) is letter-invalid
+[PASS] equal-u row (338,339,1,-1) is letter-invalid
+[PASS] equal-u row (341,342,1,-1) is letter-invalid
+[PASS] equal-u row (343,344,1,-1) is letter-invalid
+[PASS] equal-u row (345,346,1,-1) is letter-invalid
+[PASS] equal-u row (348,349,1,-1) is letter-invalid
+[PASS] equal-u row (350,351,1,-1) is letter-invalid
+[PASS] equal-u row (353,354,1,-1) is letter-invalid
+[PASS] equal-u row (355,356,1,-1) is letter-invalid
+[PASS] equal-u row (358,359,1,-1) is letter-invalid
+[PASS] equal-u row (360,361,1,-1) is letter-invalid
+[PASS] equal-u row (362,363,1,-1) is letter-invalid
+[PASS] equal-u row (365,366,1,-1) is letter-invalid
+[PASS] equal-u row (367,368,1,-1) is letter-invalid
+[PASS] equal-u row (370,371,1,-1) is letter-invalid
+[PASS] equal-u row (372,373,1,-1) is letter-invalid
+[PASS] equal-u row (374,375,1,-1) is letter-invalid
+[PASS] equal-u row (377,378,1,-1) is letter-invalid
+[PASS] equal-u row (379,380,1,-1) is letter-invalid
+[PASS] equal-u row (382,383,1,-1) is letter-invalid
+[PASS] equal-u row (384,385,1,-1) is letter-invalid
+[PASS] equal-u row (386,387,1,-1) is letter-invalid
+[PASS] equal-u row (389,390,1,-1) is letter-invalid
+[PASS] equal-u row (391,392,1,-1) is letter-invalid
+[PASS] equal-u row (394,395,1,-1) is letter-invalid
+[PASS] equal-u row (396,397,1,-1) is letter-invalid
+[PASS] equal-u row (398,399,1,-1) is letter-invalid
+[PASS] equal-u row (401,402,1,-1) is letter-invalid
+[PASS] equal-u row (403,404,1,-1) is letter-invalid
+[PASS] equal-u row (406,407,1,-1) is letter-invalid
+[PASS] equal-u row (408,409,1,-1) is letter-invalid
+[PASS] equal-u row (411,412,1,-1) is letter-invalid
+[PASS] equal-u row (413,414,1,-1) is letter-invalid
+[PASS] equal-u row (415,416,1,-1) is letter-invalid
+[PASS] equal-u row (418,419,1,-1) is letter-invalid
+[PASS] equal-u row (420,421,1,-1) is letter-invalid
+[PASS] equal-u row (423,424,1,-1) is letter-invalid
+[PASS] equal-u row (425,426,1,-1) is letter-invalid
+[PASS] equal-u row (427,428,1,-1) is letter-invalid
+[PASS] equal-u row (430,431,1,-1) is letter-invalid
+[PASS] equal-u row (432,433,1,-1) is letter-invalid
+[PASS] equal-u row (435,436,1,-1) is letter-invalid
+[PASS] equal-u row (437,438,1,-1) is letter-invalid
+[PASS] equal-u row (439,440,1,-1) is letter-invalid
+[PASS] equal-u row (442,443,1,-1) is letter-invalid
+[PASS] equal-u row (444,445,1,-1) is letter-invalid
+[PASS] equal-u row (447,448,1,-1) is letter-invalid
+[PASS] equal-u row (449,450,1,-1) is letter-invalid
+[PASS] equal-u row (451,452,1,-1) is letter-invalid
+[PASS] equal-u row (454,455,1,-1) is letter-invalid
+[PASS] equal-u row (456,457,1,-1) is letter-invalid
+[PASS] equal-u row (459,460,1,-1) is letter-invalid
+[PASS] equal-u row (461,462,1,-1) is letter-invalid
+[PASS] equal-u row (464,465,1,-1) is letter-invalid
+[PASS] equal-u row (466,467,1,-1) is letter-invalid
+[PASS] equal-u row (468,469,1,-1) is letter-invalid
+[PASS] equal-u row (471,472,1,-1) is letter-invalid
+[PASS] equal-u row (473,474,1,-1) is letter-invalid
+[PASS] equal-u row (476,477,1,-1) is letter-invalid
+[PASS] equal-u row (478,479,1,-1) is letter-invalid
+[PASS] equal-u row (480,481,1,-1) is letter-invalid
+[PASS] equal-u row (483,484,1,-1) is letter-invalid
+[PASS] equal-u row (485,486,1,-1) is letter-invalid
+[PASS] equal-u row (488,489,1,-1) is letter-invalid
+[PASS] equal-u row (490,491,1,-1) is letter-invalid
+[PASS] equal-u row (492,493,1,-1) is letter-invalid
+[PASS] equal-u row (495,496,1,-1) is letter-invalid
+[PASS] equal-u row (497,498,1,-1) is letter-invalid
+[PASS] equal-u row (500,501,1,-1) is letter-invalid
+[PASS] equal-u row (502,503,1,-1) is letter-invalid
+[PASS] equal-u row (504,505,1,-1) is letter-invalid
+[PASS] equal-u row (507,508,1,-1) is letter-invalid
+[PASS] equal-u row (509,510,1,-1) is letter-invalid
+[PASS] equal-u row (512,513,1,-1) is letter-invalid
+[PASS] equal-u row (514,515,1,-1) is letter-invalid
+[PASS] equal-u row (517,518,1,-1) is letter-invalid
+[PASS] equal-u row (519,520,1,-1) is letter-invalid
+[PASS] equal-u row (521,522,1,-1) is letter-invalid
+[PASS] equal-u row (524,525,1,-1) is letter-invalid
+[PASS] equal-u row (526,527,1,-1) is letter-invalid
+[PASS] equal-u row (529,530,1,-1) is letter-invalid
+[PASS] equal-u row (531,532,1,-1) is letter-invalid
+[PASS] equal-u row (533,534,1,-1) is letter-invalid
+[PASS] equal-u row (536,537,1,-1) is letter-invalid
+[PASS] equal-u row (538,539,1,-1) is letter-invalid
+[PASS] equal-u row (541,542,1,-1) is letter-invalid
+[PASS] equal-u row (543,544,1,-1) is letter-invalid
+[PASS] equal-u row (545,546,1,-1) is letter-invalid
+[PASS] equal-u row (548,549,1,-1) is letter-invalid
+[PASS] equal-u row (550,551,1,-1) is letter-invalid
+[PASS] equal-u row (553,554,1,-1) is letter-invalid
+[PASS] equal-u row (555,556,1,-1) is letter-invalid
+[PASS] equal-u row (557,558,1,-1) is letter-invalid
+[PASS] equal-u row (560,561,1,-1) is letter-invalid
+[PASS] equal-u row (562,563,1,-1) is letter-invalid
+[PASS] equal-u row (565,566,1,-1) is letter-invalid
+[PASS] equal-u row (567,568,1,-1) is letter-invalid
+[PASS] equal-u row (570,571,1,-1) is letter-invalid
+[PASS] equal-u row (572,573,1,-1) is letter-invalid
+[PASS] equal-u row (574,575,1,-1) is letter-invalid
+[PASS] equal-u row (577,578,1,-1) is letter-invalid
+[PASS] equal-u row (579,580,1,-1) is letter-invalid
+[PASS] equal-u row (582,583,1,-1) is letter-invalid
+[PASS] equal-u row (584,585,1,-1) is letter-invalid
+[PASS] equal-u row (586,587,1,-1) is letter-invalid
+[PASS] equal-u row (589,590,1,-1) is letter-invalid
+[PASS] equal-u row (591,592,1,-1) is letter-invalid
+[PASS] equal-u row (594,595,1,-1) is letter-invalid
+[PASS] equal-u row (596,597,1,-1) is letter-invalid
+[PASS] equal-u row (598,599,1,-1) is letter-invalid
+[PASS] equal-u row (601,602,1,-1) is letter-invalid
+[PASS] equal-u row (603,604,1,-1) is letter-invalid
+[PASS] equal-u row (606,607,1,-1) is letter-invalid
+[PASS] equal-u row (608,609,1,-1) is letter-invalid
+[PASS] equal-u row (610,611,1,-1) is letter-invalid
+[PASS] equal-u row (613,614,1,-1) is letter-invalid
+[PASS] equal-u row (615,616,1,-1) is letter-invalid
+[PASS] equal-u row (618,619,1,-1) is letter-invalid
+[PASS] equal-u row (620,621,1,-1) is letter-invalid
+[PASS] equal-u row (623,624,1,-1) is letter-invalid
+[PASS] equal-u row (625,626,1,-1) is letter-invalid
+[PASS] equal-u row (627,628,1,-1) is letter-invalid
+[PASS] equal-u row (630,631,1,-1) is letter-invalid
+[PASS] equal-u row (632,633,1,-1) is letter-invalid
+[PASS] equal-u row (635,636,1,-1) is letter-invalid
+[PASS] equal-u row (637,638,1,-1) is letter-invalid
+[PASS] equal-u row (639,640,1,-1) is letter-invalid
+[PASS] equal-u row (642,643,1,-1) is letter-invalid
+[PASS] equal-u row (644,645,1,-1) is letter-invalid
+[PASS] equal-u row (647,648,1,-1) is letter-invalid
+[PASS] equal-u row (649,650,1,-1) is letter-invalid
+[PASS] equal-u row (651,652,1,-1) is letter-invalid
+[PASS] equal-u row (654,655,1,-1) is letter-invalid
+[PASS] equal-u row (656,657,1,-1) is letter-invalid
+[PASS] equal-u row (659,660,1,-1) is letter-invalid
+[PASS] equal-u row (661,662,1,-1) is letter-invalid
+[PASS] all equal-u pairs were classified — rows=275
+[PASS] j=8 matching K agrees with direct determinant
+[PASS] representative F0 selects its named frame
+[PASS] j=8 direct rebuild F0 signs=(-1, -1, -1)
+[PASS] representative F3 selects its named frame
+[PASS] j=8 direct rebuild F3 signs=(-1, -1, 1)
+[PASS] j=8 direct rebuild F3 signs=(-1, -1, -1)
+[PASS] representative F2 selects its named frame
+[PASS] j=8 direct rebuild F2 signs=(-1, 1, 1)
+[PASS] j=8 direct rebuild F2 signs=(-1, 1, -1)
+[PASS] j=8 direct rebuild F2 signs=(-1, -1, 1)
+[PASS] j=8 direct rebuild F2 signs=(-1, -1, -1)
+[PASS] representative F1 selects its named frame
+[PASS] j=8 direct rebuild F1 signs=(-1, -1, 1)
+[PASS] j=8 direct rebuild F1 signs=(-1, -1, -1)
+[PASS] j=8 direct rebuild covers every frame — valid configurations=9, frames=['F0', 'F1', 'F2', 'F3']
+[PASS] (r,j)=(13,15) has the stated false-H4 low slice — A=190555, floor=-301994, E_tau-b=-301993
+[PASS] deleted H4 is not consumed in the exception
+==============================================================================
+SELECTOR EXACT AUDIT PASSED: five horizon levels, eleven families per level, H4 surgery, +3 repair, and direct j=8 rebuilds.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: F0 planted +2 regression
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/selector_exact.py --control f0_plus2
+[FAIL] PLANTED false claim: +2 suffices for the exact family — 4096 < 4352 but 8192 > 4352
+==============================================================================
+SELECTOR EXACT AUDIT FAILED: ['PLANTED false claim: +2 suffices for the exact family']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: A-rule planted off-by-one
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/selector_exact.py --control a_too_small
+[FAIL] PLANTED false A-rule threshold — used=63, exact=64
+==============================================================================
+SELECTOR EXACT AUDIT FAILED: ['PLANTED false A-rule threshold']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: H4 planted uniform reading
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/selector_exact.py --control h4_uniform
+[FAIL] PLANTED false claim: the H4 floor exceeds 2p_r in the exception — floor=-301994, 2p_r=603988
+==============================================================================
+SELECTOR EXACT AUDIT FAILED: ['PLANTED false claim: the H4 floor exceeds 2p_r in the exception']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Frozen evidence-coverage finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/evidence_coverage_gap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+VALIDATION_COVERAGE: literal_claimed_pairs=91 charitable_size_domain_pairs=78 executed_pairs=65 literal_missing=[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (0, 10), (0, 11), (0, 12), (0, 13), (1, 2), (1, 3), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12), (12, 13)] size_domain_missing=[(0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (0, 10), (0, 11), (0, 12), (0, 13), (1, 3)]
+EXACT_WITNESS: (r,j)=(0,2) is claimed but the frozen loops start at j=4,r=1
+STALE_PLUS_TWO_IN_DRIVER: True
+ZERO_HIT_CLAUSE_HAS_EXIT_GATE: False
+EVIDENCE COVERAGE FINDING EXHIBITED: the runnable notes overstate coverage, retain +2, and leave the zero-hit clause ungated.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Author-checker opposite-clause mutation
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/checker_mutation.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+MUTATION: opposite zero-hit clause
+AUTHOR_CHECKER_RETURN_CODE: 0
+AUTHOR_CHECKER_SUMMARY: ['SELECTOR CERTIFICATION PASSED', 'kill tests: 5/5 PASS']
+AUTHOR_CHECKER_FAILURES: []
+CHECKER MUTATION FINDING EXHIBITED: the checker accepts the mutually incompatible seven-hit clause.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Evidence-coverage planted repair
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/evidence_coverage_gap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control repaired
+VALIDATION_COVERAGE: literal_claimed_pairs=91 charitable_size_domain_pairs=78 executed_pairs=65 literal_missing=[] size_domain_missing=[]
+EXACT_WITNESS: (r,j)=(0,2) is claimed but the frozen loops start at j=4,r=1
+STALE_PLUS_TWO_IN_DRIVER: False
+ZERO_HIT_CLAUSE_HAS_EXIT_GATE: True
+NO EVIDENCE COVERAGE FINDING: planted repair removed the defects.
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Author-checker covered-clause control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot2/checker_mutation.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control covered_clause
+MUTATION: covered census-count clause
+AUTHOR_CHECKER_RETURN_CODE: 1
+AUTHOR_CHECKER_SUMMARY: []
+AUTHOR_CHECKER_FAILURES: None
+COVERED-CLAUSE CONTROL: DETECTED
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+LOT2 HARNESS PASSED: 3/3 clean/finding legs passed and 5/5 planted controls/repairs flipped to nonzero.

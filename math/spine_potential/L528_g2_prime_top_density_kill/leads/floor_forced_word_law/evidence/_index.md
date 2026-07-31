@@ -73,7 +73,8 @@ dictionary, `L379`'s per-hop bracket with the exact product bound
 `P_N <= 1/(1 - sum u)`, and the greedy band on a ladder of targets straddling
 `c = 1`. Standard library only; every family carries a firing mutation, and
 the certificate-redundancy identity `alpha + beta = log_2(3/2)` is checked
-exactly.
+exactly. The error-upgrade mutation is verdict-bearing: at the documented
+defaults it must fire exactly `240 - 8 = 232` times.
 
 The mantissa-layer driver:
 
@@ -82,17 +83,24 @@ python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_w
 ```
 
 reads anchors off genuine Lagarias-`T` orbits, never off algebraic
-surrogates: the hop law and exact matching condition (8,000 hops), the
-lifting cylinder by exhaustive orbit walk with two-sided modulus minimality
-(270 words, 231,672 odd seeds), the one-hop counterexample to the
+surrogates. At the documented defaults the hop law and exact matching
+condition cover 16,000 hops, and the lifting cylinder exhausts 1,088 words
+over 6,487,200 odd seeds with two-sided modulus minimality. It also checks the
+one-hop counterexample to the
 one-bit-smaller modulus, the constant word's `-1` seed and prefix cap, the
 `3x - 1` twin lane (flipped carry; the constant word realized by the
 `5 -> 7 -> 10 -> 5` cycle), the greedy band with its induction constants, the
-endpoint-coset statistics, the periodic-word sign dichotomy (1,884 words),
-the corner cylinder-mass identities and seed count, the rationality-kill
+endpoint-coset statistics, the periodic-word sign dichotomy (1,884 words,
+including the contracting nonintegral control `3/5`), the corner
+cylinder-mass identities and seed count, the rationality-kill
 refutation, a firing sign mutation per word, and the coset-floor identity at
-every bite index. About one to two minutes; exit 0 plus `ALL CHECKS PASSED`
-is the verdict.
+every bite index. Every report field is an integer, rational pair, or string;
+no float is emitted under the exact-arithmetic label. About one to two
+minutes; exit 0 plus `ALL CHECKS PASSED` is the verdict.
+
+The primary `main.py` also gates the exact floor-stall witness `r_75=r_76`
+and the contracting nonintegral fixed point, so neither corrected
+consequence can regress silently.
 
 The seed-floor driver:
 

@@ -8,21 +8,48 @@ desc: |
   first integer-biting instrument), the floor raise
   (operator-owned), and the band-scale verification gaps above
   m = 92; the bar block carries the historical bar, the
-  total-cost-to-finish restatement, and the second amendment --
+  total-cost-to-finish restatement, the second amendment --
   the shallow-depth bar form, conditional remainder pricing
   (the flat mean is 3.6-4.9x optimistic on remainders), and the
   fixed-conductor route priced out (x-free demand, counting the
-  only lever, structural omission the surviving shape).
+  only lever) -- and the third amendment: the interval-cover route
+  priced out (Lemma C + Lemma D on the block_compression page,
+  >= 2^67.09 intervals against the 2^64.44 ceiling), with the
+  full-modulus exponential congruence the surviving residue shape.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-24T12:10:00Z
+updated: 2026-07-31T00:38:52Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression|block_compression]]: Two elementary lemmas and one pricing verdict on the mod-Delta
+collider's certificate mechanism: the exact m-block compression of
+the corner residual (the 92-variable reduction, obtained), and the
+lattice-resolution floor on any interval-closure certificate --
+N_occ >= 2^70.02 proved via the IFS interval attractor, so
+>= 2^67.09 leaves against the door's 2^64.44 census ceiling. The
+parity-cylinder mode is priced at the census order. Tier 0, rungs
+per result.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|evidence/]]: Machine evidence for the corner_window door's pages — one
+subdirectory per page, stdlib-only exact engines, each page names
+its expected printed terminal line.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
+filed at the rung its artifacts support.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
+lift, its two-branch dynamics, the exact tail carry language with
+its disjoint two-branch grammar and binomial cardinality, the
+odd-letter block event map, and the corner one-bit anchor
+1 < H_0 = (x+1)/T < 2. Candidate proof awaiting adversarial
+audit; the injectivity sub-proof is the elementary 2-adic
+argument. Tier 0.
 
 ***
 
@@ -170,6 +197,35 @@ the candidate-realizable reach misses the demanded residue.
 The full argument with labels per part:
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
 fixed_conductor_class_demands lead]].
+
+THIRD AMENDMENT (the interval-cover route priced out; recorded with
+its warrant, the blocks above stay the record). Any instrument whose
+kill mechanism is a rational-interval cover of the corner carry
+language that excludes the one-bit lattice by interval disjointness
+is priced BEFORE construction: consecutive permitted lattice points
+sit exactly 4*delta apart, so a lattice-free leaf interval meets at
+most two 4*delta-cells, and any such certificate carries at least
+N_occ/2 intervals, where N_occ counts occupied cells
+([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression|block_compression]],
+Lemma C -- the floor is on total interval count, unions included).
+N_occ >= 2^70.02 is PROVED for the m=92 class (Lemma D: the
+descending-comb family's residual closure is a full interval,
+4*delta-dense at depth 91; >= 2^68.09 with the depth-20 shallow
+class respected), so the floor is >= 2^67.09 intervals against this
+door's 2^64.44 census finishing ceiling -- over the finish by 6.3x
+to 24x, unconditionally. The parity-cylinder closure mode is priced
+separately at the same order as the L619 sweep the ceiling already
+books (P(n) census; prose-judgment identification, stated as such on
+the page). Consequence: the mod-Delta collider's design (the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry
+page]]) survives its gates and its covering mechanism cannot clear
+this bar; the residue half's surviving shape at full modulus is the
+exponential-congruence reformulation (the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
+lead]]). Rungs: Lemma C and Lemma D candidate proofs
+(machine-checked, the covering step in exact rationals, not yet
+adversarially audited); the analogue-cell saturation and corner
+separation data computational evidence, corroboration only.
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])
