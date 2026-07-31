@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T12:46:32Z
+updated: 2026-07-31T15:19:10Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -79,15 +79,19 @@ candidate); and the hard core stated loudly, the realization-side
 principle its terminal open pose. A map asserts navigation, never
 standing. Tier 0.
 
-[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The transposed cyclotomic-Hankel instrument: the KRVZ/Bezivin
-Hankel-determinant method's algebraic core is place-free, and its
-cyclotomic dividend homogenizes at q = 3^c/2^(c+h) to 2-adic units
-of full archimedean size, so the dividend transposes to the 2-adic
-fight undiminished; the printed archimedean window already overlaps
-the escape strip's band, and the posed sub-problem is to compute the
-transposed window -- reach 0.780776 closes the whole corridor, any
-partial reach closes a named sub-strip. Day-one falsifier at
-(c,h) = (30,1). Lead language throughout.
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The 2-adic cyclotomic-Hankel window: the instrument is a LOCATED
+PRINT -- Rochev 2011 Theorem 1.1 (Izv. Math. 75:1, 177-221) is
+already p-adic and m-point, so nothing remains to transpose -- and
+the window is computed: the lower threshold tau > tau_0 ~ 0.5835
+sits below the corridor start 0.6309, so the window contains the
+whole corridor. Candidate rung, conditional on the Rochev import
+(statement primary-verified, proof unaudited) and the frozen R1(a)
+carrier. The closure in fact covers the whole positive quadrant --
+the corridor is DIV*, which the tape-form target does not consume.
+The wall is now the measured period perimeter (the perimeter
+lead). Measure honesty: Rochev's measure is weaker than every
+polynomial bound, so the extension over R1(b)'s half is
+qualitative only.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND

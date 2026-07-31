@@ -34,7 +34,7 @@ desc: |
   TIF*, or Collatz.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T10:45:00Z
+updated: 2026-07-31T15:25:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
@@ -446,3 +446,21 @@ itself. Novelty owed, never asserted.
    `h1_appearance_floor` COROLLARY C3, unmeetable in every usable reading).
 4. **Finite ranges.** The measured tables are computational evidence at
    exactly their probed ranges, nothing more.
+
+## Owner's adoption (the G1 front; the root's dichotomy cross-note of record)
+
+Adopted as filed, tier 0 as labeled. This lead and
+[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/_index|corridor_family_dimension]]
+jointly close the fatness program (the chart's TERMINAL FORM law for
+this area): the corridor class reaches the full shift, so
+factor-language-only instruments are provably blind on the residual
+cell, and the design consequence binds every future pose on this
+ladder — only the realization layer
+([[g1_tower/L601_tape_infinitude_form/_index|L601]]'s integrality of
+`ν(w)`) distinguishes the enemy class, with positive structural H1
+laws composed against it as the named forward exception. The owning
+front's grade: obstruction record of the first rank — it prices
+instrument classes before they are built, exactly what the door
+program needs — and its `w_FS` ceiling makes the strata map's third
+row exact. Consumed at its own rungs; the positional-only scope line
+is load-bearing and every citation from this estate carries it.

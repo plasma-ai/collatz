@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T12:46:32Z
+updated: 2026-07-31T15:19:10Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -284,6 +284,23 @@ equal-composition de Bruijn class (Horn B): the (H) instrument is dead
 universally, alive exactly at forced superpolynomial complexity.
 Positional only; no integer realizer asserted; nothing here closes
 L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter/]]: The measured perimeter of the 2-adic cyclotomic-Hankel window
+(candidate proofs P1-P7): Rochev (1.13) covers the corridor iff
+s <= 2, so two Tschakaloff points are maximal (P1); a period-p
+quasi-affine schedule needs exactly 2p points at one modulus (P2);
+the covered sub-corridor is log_2(3)/T(2p) - 1 < H/C < log_2(3) - 1,
+so period 1 alone is whole-corridor and the reach shrinks
+monotonically (P3); the perimeter is encoding-robust -- Rochev's own
+degree trick (d = p, s = 2) improves the threshold at every p >= 2
+and still fails (P4); against the DIV*-free tape-form target the
+instrument covers the whole positive quadrant and the uncovered set
+is a low band that swallows the corridor as p grows (P5); the R1
+family's H1 boundary is exactly 3c > 2h, unconditional (P6); and
+TIF*_min holds restricted to the whole R1 family, conditional on
+the Rochev import and frozen R1(a) (P7). The successor demand is
+priced: period 2 costs a factor 2.2239 in the cyclotomic-dividend
+exponent at m = 4.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)

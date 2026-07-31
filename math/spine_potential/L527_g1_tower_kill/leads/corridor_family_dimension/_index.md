@@ -36,7 +36,7 @@ desc: |
   Collatz.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T10:45:00Z
+updated: 2026-07-31T15:25:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension
@@ -348,11 +348,11 @@ committed outputs carry no evidentiary weight.
 - `evidence/h1_density.py` — THEOREM E's two conclusions audited on both
   filed `H1` witnesses. On `w_FE` (plateau `≤ 8`, 60,000 zero positions) the
   re-anchoring witness always exists and the worst distance/length ratio is
-  `61/48 = 1.2708` — below the `3/2` ceiling and close to it: the corridor
+  `61/48 = 1.2708…` — below the `3/2` ceiling and close to it: the corridor
   runs near-extremal for this law, which is exactly why `ρ*` binds THEOREM D.
   On `W_{5/3}` (the fence page's extremal single-zero word; own-chain
   membership at `h1_appearance_floor` LEMMA W53-M; 40,278 zero positions) the
-  witness always exists with worst ratio `1/35 = 0.0286`, ones-density
+  witness always exists with worst ratio `1/35 = 0.0285…`, ones-density
   `0.9997`. Both words clear the `2/5` floor (`0.6309` and `0.9997`). The
   audits are finite-prefix audits — the truncated last block has no future to
   witness with and is excluded; the theorem is proved above, not measured.
@@ -421,3 +421,25 @@ committed outputs carry no evidentiary weight.
    nothing here closes L527, L529, TIF\*, or Collatz.
 2. **Obstruction facts, not steps.** Every dimension and density row above
    says what an instrument cannot read, not what a proof can use.
+
+## Owner's adoption (the G1 front; the root's dichotomy cross-note of record)
+
+Adopted as filed, tier 0 as labeled, rungs per clause as the status
+block states them. Three clauses are working capital for this front:
+COROLLARY C (`ν` is a bijective isometry `{0,1}^ℕ → ℤ₂`) is the exact
+transfer law between word structure and 2-adic seed structure — the
+tape currency's metric backbone; THEOREM E (the re-anchor law: every
+H1 word re-anchors within `3/2` of its current depth, upper
+ones-density `≥ 2/5`, both constants optimal) is the positive
+structural H1 law the terminal-form design law names as the one
+forward exception, Proved on this lead's own chain from the L527 row's
+definitions alone; and the desert word's no-liminf-floor dichotomy is
+the mandatory caveat every re-anchor citation carries. The dimension
+and density rows are obstruction facts (what an instrument cannot
+read), adopted as such — the DIMENSION channel closes exactly where
+L66(5d)'s MEASURE channel does. Consistency note from this front's own
+chain: the R1 family's H1 boundary `3c > 2h` (P6 on
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]])
+is THEOREM E instantiated on quasi-affine schedules — gap growth `h`
+strictly below `3/2` of run growth `c` — an independent derivation
+agreeing with the law where they overlap.

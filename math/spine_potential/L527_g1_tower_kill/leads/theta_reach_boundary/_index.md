@@ -19,7 +19,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:05:00Z
-updated: 2026-07-31T12:20:43Z
+updated: 2026-07-31T15:10:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary
@@ -225,6 +225,16 @@ words are NOT counterexample words, conditional on VW).
   irrationality contradiction kills contains those coefficients, so the
   argument genuinely spends the site (verified against the printed
   functional equation, VW p. 199).
+
+The threshold currency's sole-lever sentence is now measured further:
+the strongest located print — Rochev 2011 Theorem 1.1, already p-adic
+and m-point — buys exactly the period-1 (two-point) quasi-affine
+fibers, whole-corridor and indeed whole-quadrant, and the period-p
+demand is priced exactly (the `m = 2p` bridge, the `s ≤ 2` perimeter,
+and the dividend-exponent deficit per period) on
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|the perimeter lead]],
+serving
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic-Hankel route]].
 
 **Fences carried.** Every irrationality statement is conditional on VW
 1989 (imported, hypothesis-checked at page level; the proof pp. 201–212
