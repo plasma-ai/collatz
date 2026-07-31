@@ -1380,3 +1380,58 @@ battery-residue rule (it was never committed upstream). Test-battery
 state at token time: ALL GREEN — ledger, wiki lint (math/wiki/helm),
 ledger --check, reflint, display-gate ("Display extinction passed"),
 and every touched evidence leg exit 0.
+
+## 4.16 — pool7 six-lot adjudication + the L645 general transition law
+
+Model stamp: **Claude Fable 5** (`claude-fable-5`), attached REVIEW seat.
+Timestamp: 2026-07-31T19:18:39Z. Iteration label: **4.16**.
+
+**Record integrity**: all three records CURRENT (`4.16` first lines);
+CONVERGENCE.md model stamp `claude-opus-5` = deployed 04-CONVERGE.md pin;
+RESOLUTION.md stamp `claude-fable-5` = deployed 05-RESOLVE.md pin. Full
+subject stands; no record failure this iteration.
+
+**Central claim audited**: the repaired L645 law — (GT), the exact
+all-epoch transition
+`3 eta_{j+1} = 2^(a_j+1+sigma_j) eta_j + (2^(a_j+1+sigma_j) -
+2^(a_j+1)) x_j + 1 - 2^(-e_{j+1})` with old T1 as the `sigma = 0`
+specialization — together with the collision nonexistence (no head-free
+post-event law in `(a, e, e', eta)`, even augmented by `sigma, b`) and
+the event-pair law's proved clauses (carrier pair PSI/CHI, alternation
+theorem M1+P3, persistence criterion P4', event cost, corrected
+head-free recurrence T9).
+
+**Verdict: SURVIVED.**
+
+Reason, concrete: (1) I re-derived (GT) independently at this seat from
+the two backstep laws and `y_j = 2^(e_j)(x_j + eta_j)` — the drop
+ledger `e_{j+1} = e_j + b_j - a_j - sigma_j` is a bitlen tautology, so
+(GT) is an unconditional identity; the event-boundary term
+`2^(a+1)(2^sigma - 1) x_j` is exactly what the old T1 omitted. (2) I
+hand-checked Claim B's collision arithmetic: rows (191,12289) and
+(47,3073) both give (a,e,e',eta,sigma,b) = (0,6,8,65/64,-1,1) — 2^6*191
+= 12224, 12289-12224 = 65; 2^6*47 = 3008, 3073-3008 = 65 — with next
+drifts -16127/256 vs -3839/256, difference -48 = -(191-47)/3 exactly
+(the general law's -x/3 coefficient at sigma=-1, a=0); the
+nonexistence follows. (3) Fresh re-run at this seat, system python3, of
+the FILING gate `tmp/resolve/promote/evidence_event_pair_main_v2.py`:
+exit 0, printed output asserts every machine-caps line including the
+two legs RESOLVE's defect-fix added (T8'(iv) quarter-cut at 481
+run-opening rows, worst ratio 0.9734; L644(I) scope
+518524/5236/472-fail), the pool-7 counterexample row (true eta_7 =
+-30655/2048 vs old T1 6535/6144), and the collision pair. (4) The one
+defect of the iteration — CONVERGE's staged machine-caps sentence
+asserting a T8'(iv) leg its v1 driver did not contain — was caught by
+RESOLVE and repaired by the v2 driver rather than by weakening the
+caps; my fresh run confirms the repair (the caps are now true of the
+gate). No break found in the load-bearing chain.
+
+Scope notes: the six pool-7 adjudication packages file per
+`tmp/resolve/promote/RULINGS.md` (nine ordered items); L645 files as
+proved-with-repaired-statement (repair in place, tier 0 unchanged);
+the one tier move (L647 0 -> 1) is warranted by pool 7's independent
+fresh-context cycle, never by this iteration's own work; lot 2 files
+as RE-SCOPE (the pre-registered ~30-min bounded-gate rule applied to a
+three-times-reproduced pricing ground); custody freeze 508A54BD lifts
+with that filing. No kill claimed; L528 unmoved; wall separators
+priced by citation only.

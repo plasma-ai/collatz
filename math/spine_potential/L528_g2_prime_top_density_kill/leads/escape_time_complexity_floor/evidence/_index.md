@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:11:11Z
-updated: 2026-07-31T18:32:39Z
+updated: 2026-07-31T18:56:47Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/evidence

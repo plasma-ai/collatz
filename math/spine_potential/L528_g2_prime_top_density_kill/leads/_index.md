@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T12:58:08Z
+updated: 2026-07-31T19:45:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -157,11 +157,13 @@ consequence is dependency-held until then.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead (Tier 0, author-recorded): the orbit-cardinality counting
 mechanism replacing the -1 involution; a THEOREM lands: no
 canonical all-odd tail is eventually periodic with any
-supercritical depth pattern of period <= 32 (periods 2-14: 2508
-patterns, 2163 by criterion, 345 by exact decision; periods
-15-32: three branches -- (T7) phase cover, criterion, exact
-coset-transversal walk; zero survivors, zero unresolved). The
-r-tail is finite since theta = Delta/S lies in
+supercritical depth pattern of the exact period-15 boundary on
+the committed evidence surface, with bounded lower-period
+overlap legs; author-recorded extension totals through 32
+(periods 2-14: 2508 patterns, 2163 by criterion, 345 by exact
+decision; periods 15-32: three branches -- (T7) phase cover,
+criterion, exact coset-transversal walk; zero survivors, zero
+unresolved). The r-tail is finite since theta = Delta/S lies in
 [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
 multiplicative-order lower bound at the reduced conductors M_pi
 (operative dominant case ord_{M_pi}(2^S) > 2^Delta *
