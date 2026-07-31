@@ -102,3 +102,15 @@ instantiation and the ceiling conversion are the corpus's); fiber
 currency only — nothing here states a law on the whole residual
 cell; sign-site as on the ramp lead (the q-inhomogeneity constant 1
 and the Mersenne prefactor), ghost-opaque (integrality-consuming).
+
+## Owner's grade (G1 front)
+
+**ADOPTED — fiber currency for the deficit-weighted census's
+high-deficit sector.** The dividend is exactly what the adopted
+deficit route can consume: per-fiber effective measures with the
+ceiling conversion already priced, and no new mathematics between the
+print and the ceiling. Relation to the reach boundary, pinned: the
+measures μ ≈ 49 and μ ≈ 5.71 price NAMED fibers, while
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]]
+prices the whole mechanism's perimeter — the two compose, and neither
+substitutes for the other.

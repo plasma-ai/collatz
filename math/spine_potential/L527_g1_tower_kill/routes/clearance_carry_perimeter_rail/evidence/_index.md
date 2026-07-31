@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/evidence
+name: spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/evidence
 desc: |
   Verification scripts for the exact-law kit and the route's computed
   ratios: per-hop laws A-D with mutation controls on 12,871 anchor
@@ -11,9 +11,9 @@ created: 2026-07-31T08:30:00Z
 updated: 2026-07-31T08:30:00Z
 ---
 
-# spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/evidence
+# spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/evidence
 
-[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/_index|..]]
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/_index|..]]
 
 ***
 

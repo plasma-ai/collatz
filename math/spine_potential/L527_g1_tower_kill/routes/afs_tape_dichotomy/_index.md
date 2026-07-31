@@ -161,4 +161,7 @@ are global — so the dichotomy's wall branch is the live one, filed
 with its reopening condition ("any transducer class realizing ÷2 on
 `L_{3/2}`") and the lane import-structure-only as fenced. The Z-number
 calibration and the state-conditioned push-out ride as the lawful
-residue.
+residue. The wall-branch resolution is adopted as a wall record,
+consumed per its stated scope only: the verdict is sample refutation
+on exact integers, never a proof-grade closure of the dichotomy, which
+remains the gate's open form.

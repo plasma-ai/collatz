@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T12:28:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -50,7 +50,7 @@ free-integer-multiplier import are the standing instruments.
 Candidate pending adversarial audit; audit surface named. Tier 0
 throughout.
 
-[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation/]]: The residual lane's first inhabitant record: the lane's kill is a
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/_index|clearance_carry_perimeter_rail/]]: The residual lane's first inhabitant record: the lane's kill is a
 BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
 coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
 the L614 schedule's integer slice; with the exact-law kit (forced
