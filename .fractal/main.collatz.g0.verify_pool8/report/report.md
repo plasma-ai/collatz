@@ -58,8 +58,23 @@ For lot 3 the rooted frozen paths read were:
   `math/lemmas.md`.
 
 The prior verifier’s adopted `evidence/verify/report.md` was read as a
-historical pool-2 report, not as the pool6 repair license. Lots 4–6 remain
-pending and have not been adjudicated.
+historical pool-2 report, not as the pool6 repair license.
+
+For lot 4 the rooted frozen paths read were:
+
+- `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index.md`;
+- the complete six-file author-evidence tree
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/`;
+- the complete page-and-evidence tree
+  `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/`;
+- `.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 5, as the
+  frozen license and exact wider-witness record answered by the re-scope; and
+- `math/lemmas.md`, plus the adjacent page’s cited `mixed_rung.md` carrier
+  located in the same frozen tree for dependency classification.
+
+The sanctioned live read was limited to L119, L328, and L372 in
+`main.collatz.g0:math/lemmas.md`. Lots 5–6 remain pending and have not been
+adjudicated.
 
 ## Independence
 
@@ -113,6 +128,18 @@ pending and have not been adjudicated.
 - **Process containment:** the final process census for the lot-2 harness and
   extraction paths printed `none`; no launched computation remained alive.
   The corresponding lot-3 census also printed `none`.
+- **Lot-4 continuation of the blind:** the execute-start passive inbox listing
+  printed `0 unread (0 total)` and `[]`; `fractal radio subs --json` printed
+  `[]`. The lot was extracted into `tmp/execute/frozen_91_4/` from
+  `5204a79c…`; the printed manifest contains the two target trees, their
+  author evidence, and the pool5 report, with SHA-256 values recorded in the
+  execute ledger. No subscription was added and no inbox message was opened.
+- **Lot-4 process containment:** the first interrupted harness draft left one
+  verifier `m2_audit.py` process alive in its transient extraction. The final
+  census exposed PID 57390 and its exact command; it was terminated, its
+  parent had already exited, and a post-kill census over the lot-4 scratch and
+  author-engine patterns printed `none`. No result from that interrupted leg
+  was adopted. The corrected full harness subsequently completed normally.
 
 ## Lot 1(a) — Restatement
 
@@ -1016,10 +1043,260 @@ and expressly fences L588’s open candidate frame out of its minted theorem.
 There is no batch-internal citation or dependency cycle. The vacuous
 dependency result cannot cure the **refuted-as-stated** dossier surfaces.
 
-## Lot 4 — PENDING
+## Lot 4(a) — Restatement
 
-The \(m=2\) kill section and adjacent-cluster width-three re-scope have not yet
-been adjudicated.
+This lot contains two candidate surfaces and receives one verdict.
+
+1. At the corner cell, a two-block word
+   \(w=1^a0^e1^b0^f\), with \(a+b=K\), \(e+f=L\), is assumed to close at a
+   positive integral fixed point \(x\in(t_0,X^*]\) that is the least element
+   of its cycle. With
+   \[
+   \begin{aligned}
+   S&=3^K+2^a3^b(2^e-1)-2^{K+e},\\
+   R&=2^{a+f}(2^e-1)+3^a(2^f-1),
+   \end{aligned}
+   \]
+   the section asserts
+   \(3^bR-2^fS=\Delta\). Closure gives \(\Delta\mid R\);
+   the \(+1\) run law gives \(a=v_2(x+1)\le72\); leastness gives \(e\le a\);
+   and the corner exponents give \(0<R<\Delta\), a contradiction. It then
+   identifies \(R=\Delta\,\operatorname{oddpart}(y+1)\), records the exact
+   one-instance small-cell coverage, and fences out sign-blind transport with
+   the \(\Delta=-139\) twin.
+2. The adjacent-cluster page purports to repair the pool5 arbitrary-width
+   failure by restricting its actual candidate statement to \(k=2\), three
+   consecutive unit seams. It asserts a 32-cell nonzero coefficient table with
+   \(\max|c|=74,\max|c'|=47\), 1,960 fixed-cut direct identities, exact
+   \(j=7,8\) site certificates, and seven envelope rows at \(j=7,\ldots,13\).
+   Its standing block also records the four- and nine-seam witnesses that
+   invalidate wider “verbatim transport,” and its repaired envelope program is
+   required to exit nonzero when any row fails.
+
+**Verdict: refuted-as-stated.** Both intended mathematical cores survived:
+the two-block contradiction is correct, and the expressly \(k=2\)
+adjacent-cluster statement reproduces. Three exact claim surfaces nevertheless
+fall.
+
+- The m=2 page says “the largest admissible first-block start is
+  \(x+1=3\cdot2^{72}\)” (`full_modulus_exponential_congruence/_index.md:69-71`).
+  In the same window,
+  \[
+  X^*+1=17233559145553948757362
+   >3\cdot2^{72}=14167099448608935641088
+  \]
+  is an even first-block start, with \(v_2(X^*+1)=1\). What is largest is the
+  **valuation**: \(a=72\), attained uniquely at odd cofactor \(3\); no odd
+  cofactor exists for \(a=73\).
+- The repaired adjacent standing block assigns
+  \(A-V=484\) and \(q-B=56\) to \(j=8,r=315\), then identifies
+  \(3^{55}=3^{r+3}\) (`adjacent_cluster_transport/_index.md:33-36`).
+  Already \(r+3=318\), not 55. Direct full-carry reconstruction at the printed
+  coordinates gives
+  \[
+  c'=143,\quad V=499,\quad B=346,\quad A-V=1038,\quad q-B=319.
+  \]
+  The displayed \(A-V=484,q-B=56\) values belong to the pool5 witness
+  \(j=7,r=52,c'=85,V=83,B=250\).
+- Although the formal statement is now \(k=2\), the frontmatter still says
+  **any** consecutive cluster is closed by the transport
+  (`adjacent_cluster_transport/_index.md:4-11`), the observation says the
+  transport applies “verbatim” before introducing the restriction
+  (`ibid.:49-63`), and the author script repeats the arbitrary-width claim
+  (`evidence/new_adjacent_cluster.py:1-20`). These present-tense assertions
+  directly conflict with the standing block’s wider-cluster refutation.
+
+**Repair shapes (not executed):**
+
+1. replace “largest admissible first-block start” by “largest possible
+   valuation,” retaining the unique \(3\cdot2^{72}\) witness and \(a=73\)
+   exclusion;
+2. either restore the first wider witness to \(j=7,r=52\), or replace all of
+   its numbers by the correct \(j=8,r=315\) values;
+3. restrict the frontmatter, observation, evidence docstring, and reusable-
+   transport consequence to \(k=2\), while retaining arbitrary-width
+   **coalescence** only as the true algebraic observation; and
+4. make the \(k=2\) derivation self-contained or first obtain an admissible
+   grade for the expressly cited `mixed_rung.md` carrier. Keep the repaired
+   exit gate and all surviving engines unchanged.
+
+## Lot 4(b) — Audit-checklist verdicts
+
+### Canonical modes
+
+1. **“Almost all” upgraded to “all”: survived in the repaired \(k=2\)
+   inventory.** The page now distinguishes fixed-cut counts 558/1,224 from
+   cyclic counts 566/1,230. The residual arbitrary-width prose is a quantifier
+   defect, not a density defect.
+2. **Induction presupposing termination: not applicable.** All recurrences are
+   finite word, convergent, or envelope recurrences.
+3. **Probabilistic/averaging heuristic as proof: survived.** Neither deciding
+   core uses probability; the full-modulus heuristic below the audited section
+   is expressly labeled heuristic.
+4. **Circular use of a Collatz-equivalent statement: survived.** The m=2
+   contradiction uses the word equation, run law, leastness, and exact size
+   bounds. No global termination assertion is consumed.
+5. **Exceptional sets dropped: survived.** The m=2 result is explicitly
+   conditional on the window and least start; the adjacent statement explicitly
+   requires letter validity, \(k=2\), coefficient budget, \(A-V\ge1\), and
+   Cond+.
+6. **2-adic conjugacy misuse: not applicable.** All valuations and carries are
+   ordinary integer identities.
+7. **Finite verification overreach: refuted-as-stated on the stale adjacent
+   prose.** Seven finite envelopes plus the tail Cond+ result prove the stated
+   width-three constants, not arbitrary-width verbatim transport.
+8. **Relaxed/averaged dynamics replacing actual dynamics: survived.** The
+   checks use literal word carries and exact modular/exponent inequalities.
+
+### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No
+   axiom-system extension occurs.
+2. **Uniformity over an infinite family from finitely many instances:
+   refuted-as-stated outside \(k=2\).** The surviving proof is uniform only
+   after the width is fixed. The frontmatter and observation retain the
+   refuted width-independent transport.
+3. **Consequence sentences are claim surfaces: refuted-as-stated.** The
+   “largest start” sentence is numerically false; the standing witness attaches
+   one coordinate pair to another pair’s invariants; and “applies verbatim” is
+   contradicted by the page’s own wider witnesses.
+4. **Sequence quantifiers carry inventory bounds: survived in the formal
+   statement, failed in surrounding prose.** Lines 65–70 pin \(k=2\); the
+   frontmatter, observation, and script docstring do not.
+5. **Reproducibility notes are claims: survived on the printed counts and exit
+   policy.** Fresh runs reproduced 3,025/8,281/2,701/46,539 m=2 rows, all four
+   author controls, the 32-cell table, 1,960 rows, and seven envelopes. The
+   repaired gate returned nonzero on a false coefficient bound.
+6. **Verdict words spelled in full: survived.** The verdict is
+   `refuted-as-stated`.
+7. **Certified-bracket functions fail loudly: not applicable.** These engines
+   use exact integers and no capped bracket routine.
+8. **A harness leg with no failing input: survived.** The author m=2 suite has
+   four visible failures. The preserved verifier harness additionally flips
+   six inputs, including both directions demanded of the envelope gate.
+
+The neighbouring ensemble-deduplication discipline is not applicable.
+Evidence-tests-its-own-clauses survives for the repaired envelope exit gate but
+fails for page accuracy: neither author engine reads the transplanted standing
+witness or the stale arbitrary-width prose.
+
+## Lot 4(c) — Weakest steps re-derived
+
+### 1. Complement, oddpart, and the strict size contradiction
+
+Direct affine word composition gives the displayed \(S\), and expansion gives
+\[
+3^bR-2^fS=2^{K+L}-3^K=\Delta.
+\]
+Since \(3\nmid\Delta\), closure \(\Delta\mid S\) implies \(\Delta\mid R\).
+If \(y\) is the second block start, its run length is
+\(b=v_2(y+1)\); direct substitution into the first-block landing equation gives
+\[
+\frac{R}{\Delta}=\frac{y+1}{2^b}
+ =\operatorname{oddpart}(y+1).
+\]
+Thus \(R>0\) and \(R<\Delta\) would already be impossible.
+
+For the independent size route, \(a\le72\), \(e\le a\), and \(f=L-e\) give
+\[
+2^{a+f}(2^e-1)<2^{L+72},\qquad
+3^a(2^f-1)<2^{L+143},
+\]
+so \(R<2^{L+144}<2^{L+147}\). Meanwhile
+\(\Theta<2^{74}\) gives
+\(\Delta=3^K/\Theta>2^{K-74}\), and
+\(K-74\ge L+147\). The contradiction is strict. Exhaustive affine
+reconstruction on \(K,L\in[2,14]\) covered 8,281 words (7,014 at
+\(\Delta>0\)) and found the unique positive closure
+\((K,L,a,e,x)=(2,2,1,1,1)\), where
+\(R=7=\Delta\,\operatorname{oddpart}(2)\).
+
+### 2. The valuation cap versus the false “largest start” wording
+
+For \(n=x+1=2^au\), \(u\) odd, the exact window contains
+\(3\cdot2^{72}\), contains no odd multiple of \(2^{73}\), and is below
+\(2^{74}\). Hence \(\max a=72\). But numerical order and valuation order are
+different: the upper endpoint \(X^*+1\) displayed above is larger and has
+valuation one. The proof needs only the correct valuation statement, so the
+mathematical kill survives this sentence-level refutation.
+
+The twin fence also reproduces exactly. At the \(\Delta=-139\) cell the
+\((4,1,3,3)\) split has
+\[
+S=2363=17\cdot139,\qquad R=695=5\cdot139,
+\]
+and the run law is \(v_2(x-1)\), so the positive-sign argument cannot be
+transported.
+
+### 3. Width-three direct carries and the corrupted wider witness
+
+The verifier generated \(s_j\) as phased rational mechanical words, not by the
+author’s recursive concatenation. For each seam cluster it changed the letters
+first, computed both full carries, and factored their difference by its actual
+2- and 3-valuations. This independently gives 32 nonzero width-three cells,
+\(\max|c|=74,\max|c'|=47\), and all seven envelope rows true.
+
+The same calculation separates the two four-seam fixtures:
+\[
+\begin{array}{c|c|c|c|c|c}
+(j,r)&c'&V&B&A-V&q-B\\ \hline
+(7,52)&85&83&250&484&56\\
+(8,315)&143&499&346&1038&319.
+\end{array}
+\]
+The page joined the second row’s coordinates to the first row’s values. The
+nine-seam row is correct:
+\((j,r,c',V,B,A-V,q-B)=(8,317,401,502,339,1035,326)\).
+
+## Lot 4(d) — Strongest refutation attack
+
+The attack reran every named author engine from a fresh archive. The m=2
+aggregate ended `AGGREGATE RESULT PASS`; the adjacent site engine ended
+`ALL CLOSED IN CLAIMED SCOPE`; and the envelope engine printed all four
+predicates true at every \(j=7,\ldots,13\) and ended `ALL OK`.
+
+It then used independent affine carry composition for m=2 and
+mechanical-word/direct-full-carry reconstruction for adjacent clusters. That
+route produced the exact false-sentence witness \(X^*+1\), the two distinct
+four-seam rows above, and the residual arbitrary-width page contradiction.
+It failed to refute the complement, oddpart, exponent envelope, twin fence,
+width-three table, or seven finite envelopes.
+
+The preserved runner is
+`harness/lot4_m2_adjacent_rescope/run.sh`. Rerun:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot4_m2_adjacent_rescope/run.sh
+```
+
+Its fresh run printed six visible nonzero controls: 72 changed to 73, the
+\(R\)-bound direction inverted, 401 changed to 402, `CMAX` changed to one
+million, the exit guard inverted, and the stale scope sentence repaired. It
+ended `VERDICT_SURFACE refuted-as-stated` and `LOT4_RESULT PASS`.
+
+## Lot 4(e) — Dependency check
+
+The frozen and sanctioned-live ledger readings agree: L119, L328, and L372 are
+proved at ledger tier 1, with blank stale fields. L119 and the batch-internal
+unconditional m-floor lead appear only as stronger contextual kills in the
+m=2 standing paragraph; the audited two-block derivation does not consume
+either. The run law and least-start inequality were re-derived directly, so
+the m=2 core has no unresolved external premise.
+
+The adjacent statement consumes L372’s size and Cond+ interfaces, with L328
+feeding L372’s all-tail Cond+ closure. Those ledger dependencies satisfy part
+(e) under both readings. Strict part (e) nevertheless fails because the proof
+expressly says “the mixed rung’s sections 2–3” are its proof
+(`adjacent_cluster_transport/_index.md:80-86`), while the frozen carrier
+`mixed_rung.md:22-23` calls itself an author-recorded candidate whose
+non-author audit is open. It is neither a passing claim nor another passing
+lot in this batch. The verifier’s self-contained finite reconstruction
+supports the survivor scope but cannot repair the pinned proof’s dependency
+record.
+
+The pool5 report is refutation/license context, not a premise. No batch-internal
+citation cycle exists. The satisfactory ledger rows cannot cure the
+**refuted-as-stated** page surfaces or the candidate-carrier dependency.
 
 ## Lot 5 — PENDING
 

@@ -9,6 +9,97 @@ updated: 2026-07-31T09:01:35Z
 
 # audits
 
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T09:37:24Z — 91.4
+
+**Central product:** the lot-4 verdict in `report/report.md` — the m=2 kill
+section + the adjacent-cluster width-three re-scope adjudicated
+**refuted-as-stated** (both mathematical cores survived: the two-block
+complement contradiction and the expressly k=2 adjacent statement; the
+refutation surfaces are the numerically false "largest admissible
+first-block start" sentence, the transplanted four-seam witness row at
+j=8, r=315, the residual arbitrary-width prose in frontmatter/observation/
+script docstring, and the strict (e) failure on the tier-0 mixed_rung
+carrier), with the preserved harness `harness/lot4_m2_adjacent_rescope/`
+and six planted controls.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from artifacts re-derived and re-run fresh (auditor scratch
+`tmp/audit/`, own extraction `tmp/audit/frozen_91.4/`, capture
+`tmp/audit/harness_rerun_91.4.log`):
+
+- **Contract check, clause by clause:** lot 4 (a)–(e) complete —
+  restatement with full-word verdict and four named repair shapes; all 8
+  canonical modes + all 8 named patterns item-by-item with not-applicable
+  filed as verdicts; three weakest steps re-derived; strongest attack
+  exhibited with its rerun command; dependency check dual-read (frozen +
+  sanctioned live `git show main.collatz.g0:math/lemmas.md` — L119, L328,
+  L372 all `proved` tier 1 live, agreeing with the frozen reading; the
+  live parent HEAD has moved to `2e656522...` since EXECUTE's read but the
+  rows are unchanged and the read is read-only). Lot-4 PENDING stub gone;
+  lots 5–6 PENDING intact. Nothing missing → not void.
+- **All witnesses verified against frozen bytes, auditor's own
+  extraction:** the m=2 page carries "the largest admissible first-block
+  start is x+1=3·2^72" at `_index.md:69-71`; frozen
+  `two_block_kill.py:21` pins XSTAR=17233559145553948757361, and my own
+  arithmetic confirms X*+1 = 17233559145553948757362 > 3·2^72 =
+  14167099448608935641088 with v₂(X*+1)=1 and X*+1 < 2^74 — the sentence
+  is false as a statement about starts while the valuation cap a=72
+  stands. The adjacent standing block (`_index.md:33-36`) attaches
+  A−V=484, q−B=56, and "3^{q−B}=3^{56}>3^{55}=3^{r+3}" to j=8, r=315 —
+  internally false on its face (r+3=318); both 56 and 55 belong to the
+  r=52 row (52+4=56, 52+3=55). The frontmatter (`:4-11`) retains the
+  arbitrary-width "closes it wherever" claim, the observation (`:49-63`)
+  says "applies **verbatim**" for general k before the k=2 restriction
+  lands at `:65`, and `new_adjacent_cluster.py:1-20` claims every width-w
+  cluster closes when 2^{2w+1} < (5/4)q_j. The frozen
+  `mixed_rung.md:22-23` self-declares "candidate proof, author-recorded
+  (tier 0)" while the adjacent proof line (`:80-86`) expressly consumes
+  its sections 2–3.
+- **Load-bearing evidence re-run fresh:** the preserved harness at its
+  stated command printed PIN, 13 frozen files, `AGGREGATE RESULT PASS`
+  (all four author m=2 controls returning 1), `AUTHOR_ADJACENT PASS`,
+  `AUTHOR_ENVELOPE PASS`, both disjoint auditor PASS terminals, six
+  `CONTROL_FLIP ... observed` rows with visible failure lines (72→73,
+  R-direction, witness numerator 401→402, CMAX=1000000 claim violation,
+  inverted exit guard — both gate directions — and the scope-sentence
+  repair control), `VERDICT_SURFACE refuted-as-stated`, `LOT4_RESULT
+  PASS`; exit 0.
+- **Independent re-derivations:** the complement identity
+  3^b·R − 2^f·S = 2^{K+L} − 3^K verified over 2000 random exponent tuples
+  by my own code; the printed margin exponents cross-check exactly
+  (Δ > 2^{K−74} with K−74 = 205632218873398596182 = q_43 − 74, R <
+  2^{L+144} with the printed margin 85345081892375223929 = K−L−218,
+  consistent with K−L = 85345081892375224147); the disjoint auditor's
+  full-carry rows (7,52)→484/56, (8,315)→1038/319, (8,317)→1035/326 all
+  match the report's table, and its hard-coded fixture assertions mean
+  the leg fails exactly when the page's witness numbers would be correct
+  — no vacuous leg.
+- **Report-killer hunt:** every claimed attack is exhibited (I reproduced
+  each witness from my own extraction and rerun); every leg has a named
+  failing input (the six controls plus the auditors' failure paths). The
+  charitable-reading question EXECUTE flagged (valuation vs. numerical
+  start) does not move the verdict: the transplant witness is internally
+  decisive and the residual-scope and (e) surfaces are independent.
+
+No label correction owed: the tracked lot-4 text claims exactly what the
+evidence supports (cores survived, page surfaces refuted, repair shapes
+named, no tier asserted). state.md advances the docket to lot 5 with the
+verdict facts retained.
+
+**Fingerprint (audited-state token):** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+— the empty-input hash: the corpus surface carries no diff and no untracked
+files; every change lives under the excluded node tree and memory, as the
+lot-4 fences require. Command run verbatim (with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8`):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ## Claude Fable 5 (claude-fable-5) — 2026-07-31T09:01:35Z — 91.3
 
 **Central product:** the lot-3 verdict in `report/report.md` — the L588

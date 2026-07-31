@@ -9,8 +9,7 @@ updated: 2026-07-31T07:15:58Z
 
 # state
 
-The pooled docket advances next to lot 4, the m=2 kill section together with
-the adjacent-cluster width-three re-scope.
+The pooled docket advances next to lot 5, the repaired L618 size-law addendum.
 
 Lot 1 is filed **refuted-as-stated** in `report/report.md`: its corrected
 \(m\ge92\) computation survived, but the pinned proof falsely states
@@ -56,6 +55,28 @@ The L588 repair shapes are to make every keeper description historical where
 appropriate, add a page-coupled current qualifier/first-descent leg, and narrow
 the \(j=123\) consequence to the proved chain/realisability-cap family rather
 than asserting residue-class information is universally necessary.
+
+Lot 4 is filed **refuted-as-stated** on page surfaces and a strict dependency
+failure, while both intended cores survive. The m=2 complement identity,
+oddpart reading, \(a\le72\) valuation cap, exponent envelope, small-cell
+census, and twin fence all reproduce. Its prose incorrectly calls
+\(3\cdot2^{72}\) the largest admissible start:
+\(X^*+1=17233559145553948757362\) is larger; what is maximal is the valuation
+72, uniquely at odd cofactor 3.
+
+The adjacent \(k=2\) table, site counts, and seven envelopes also reproduce,
+and the repaired exit gate flips in both directions. The standing block
+transplanted the \(j=7,r=52\) values \(A-V=484,q-B=56\) onto
+\(j=8,r=315\); the latter actually gives
+\(c'=143,V=499,B=346,A-V=1038,q-B=319\). The frontmatter, observation, and
+evidence docstring still claim the already-refuted arbitrary-width verbatim
+transport beside the correctly re-scoped statement. Finally, the proof still
+delegates load-bearing sections to the ungraded `mixed_rung.md` candidate.
+
+The lot-4 repair shapes are to say “largest valuation,” correct one complete
+four-seam witness row, restrict every transport claim to \(k=2\) while keeping
+only arbitrary-width coalescence, and inline or independently grade the cited
+mixed-rung carrier.
 
 Each lot harness lives at `harness/lot<N>_<slug>/`, has one `run.sh`, extracts
 the frozen commit itself, reruns author evidence, runs a disjoint attack, and
