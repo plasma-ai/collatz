@@ -11,6 +11,34 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.4 (L326 GLOBAL CAP discharge — first analytic-leg lift)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $4.25 | detached; 262-file parent merge |
+| SYNC | $0.4 | $0.52 | |
+| PLAN | ~$5 | $4.71 | |
+| ATTACK | ~$25 (2h cap) | $11.23 (27.7m) | 0.45× — fourth consecutive ~0.4× forced-lift point; the analytic leg cost nothing extra (exact-rational telescoping route, no `Real.log`) |
+| CONVERGE | ~$14 | $5.04 (16.1m) | 0.36×; AND authored the sharp package (40/27 + headroom) inside the line |
+| RESOLVE | ~$8 | $11.57 (19.0m) | 1.45× — over line full-depth-verifying CONVERGE's new work + extended-tree re-gate in the landing shape; attack-charge spend, not padding |
+| REVIEW | ~$14 | ≈$13 at write time | probe + landing (3 modules + manifest) + staged-note edits + battery + fold + radio |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE |
+
+**Base rates, updated:**
+
+- Forced kernel lifts: ~0.4× priced ATTACK now holds for the FOURTH
+  time (L581-PI 0.41×, L582 0.32×, L393 0.42×, L326-cap 0.45×), and
+  the first analytic-statement lift priced identically to
+  vocabulary-resident ones — when the statement is already rendered in
+  exact ℚ, expect the attack to find a rational route and price at
+  the same base. Keep pricing lift ATTACKs at $15–25 nominal, 2h cap.
+- New pattern: a CONVERGE that goes under-line may spend the slack
+  authoring supplementary kernel content; the RESOLVE that then
+  full-depth-verifies it runs ~1.5× its line. Net iteration cost
+  unchanged; allocate the pair jointly (~$20 combined) rather than
+  per-seat.
+- No spawns this iteration; `l683o3` tranche untouched by this ledger.
+
 ## 70.3 (L393(a)+(b) lift + L683 disposition)
 
 | line item | priced | actual | note |

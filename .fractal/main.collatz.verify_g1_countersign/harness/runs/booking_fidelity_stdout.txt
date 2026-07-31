@@ -1,0 +1,11 @@
+docket=e6870cdc2986eeecde8f1314de3e7c2674313b85
+steward_freeze=751891a6a4575e086cbe9e7ea2bed24015b5cf2f
+booking=73184abac139bc17170eb233fae1fc499986b086
+booking_scoped_paths_exact=true
+L578: statement_identical=true proof_identical=true evidence_identical=true steward_verdict=refutation-failed verdict=countersign-defect
+  DEFECT incomplete-tier-booking-roadmap: 209:- [ ] Independent fresh-context verification of the repaired package (the; 219:1. The re-verification pass on the repaired package (pooled with the
+L579: statement_identical=true proof_identical=true evidence_identical=true steward_verdict=refutation-failed verdict=countersign-defect
+  DEFECT incomplete-tier-booking-roadmap: 249:- [ ] Independent fresh-context verification of the repaired package (the; 264:1. The re-verification pass on the repaired package (pooled with the
+L580: statement_identical=true proof_identical=true evidence_identical=true steward_verdict=refutation-failed verdict=countersign-defect
+  DEFECT incomplete-tier-booking-roadmap: 207:- [ ] Independent fresh-context verification of the repaired card (the; 224:1. The re-verification pass on the repaired card (pooled with the
+  DEFECT source-carriage-wording-conflict: 13:- "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page is this claim's leads/evertse_primary_pass); the NOVELTY half of the docket item is delivered (the scout's divergent-side sweep of record: all three objects not found in print; contacts named below))"; 23:(source-carried, cited, never re-proved; qualitative finiteness only, NO

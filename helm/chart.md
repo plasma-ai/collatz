@@ -75,7 +75,19 @@ not a signal that maps go unused here.
 G1 (deep divergence): both sides of the question covered below the fences; the
 depth law rests on L328's effective irrationality measure. Ranked doors: the
 three open composition claims (L426–L428) — the area's named missing objects —
-and the splice/collar programs on the claims' pages.
+and the splice/collar programs on the claims' pages. Design law on the
+storage/height lane (L527's ladder, `h1_appearance_floor` +
+`equal_composition_debruijn_class`): the (H)-shape universal cap is dead in
+every usable reading — every unbounded denominator and every constant ≥ 5
+refuted on Proved-rung carriers, superlinear independently (conditional),
+denominator-1 failing at every probe — and its class-local survival forces
+superpolynomial language supply (COROLLARY C1: the complexity lift is necessary,
+not chosen). Construction-data pricing is therefore NECESSARY for any storage
+instrument on L527: the shortest conceivable storage path is class-splitting —
+identify a structural coding/recurrence certificate, prove the cap there, move
+the residual — and a universal inequality from DIV\*∩H1 alone is not a route;
+the polynomial-complexity stratum, which contains every filed corridor member
+below the coded class, can never carry one.
 
 G2′ (bounded-depth divergence): the deepest corpus and the campaign's live
 front. The repaired board is L565 (KS-mass composite), L566 (CARRY four-gap),

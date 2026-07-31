@@ -152,3 +152,48 @@ updated: 2026-07-30T21:16:45Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 61.4
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T05:18:31Z (`date -u`).
+- **Iteration:** 61.4.
+- **Central claim:** the Question-3 sharp optimum (CONVERGE's lead finding,
+  RESOLVE-verified, staged for the `keyhole_ladder_rigidity` lead): on the
+  explicit admissible ladder L* = (3,1),(4,3),(5,1),(6,1),… (all rungs
+  tight), the keyhole residue-family map ρ: ν ↦ (r_j(ν))_j has exactly one
+  non-singleton fiber, the unavoidable pair {0,1}, hence is faithful on
+  Z_{>=1}; the lead's recorded design ruling "residue family alone is
+  ill-posed — by exactly three bits" is ladder-specific (true of the
+  transport spine, false of L*/L**), and one ladder (L**) carries the
+  optimum together with the whole pinned transport spine.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: (1) the proof
+  was independently re-walked at this seat from the lead's own
+  Setting/Lemma 1 (tight-rung translate criterion r(ν+1)=r(ν) ⟺
+  X̂(ν) < 2^A − D, checked including the wraparound branch −S ≢ 0 mod D;
+  the (A,1)-rung chain forcing −3ν = t ∈ {0,1,2} exactly in Z_2 with the
+  cross-height congruence step 2^A ≥ 32 > 2; the (4,3) computations
+  X̂(−1/3)=[55]_16=7 ≥ 5 and X̂(−2/3)=[110]_16=14 ≥ 5 re-derived by hand
+  via 3·5 ≡ −1, 3·10 ≡ −2 mod 16; B1's universal {0,1} collision closing
+  the converse) — no gap found; (2) a fresh refutation attempt at this
+  seat, own code written from the lead's formulas only
+  (`tmp/review61.4/refute_lstar.py`), at the fresh modulus 2^15 no prior
+  seat used, printed: L* non-singleton fibers = exactly the one pair
+  {0,1}, max fiber size 2,
+  and the (4,3)-less ladder's non-singleton fibers exactly equal to the
+  closed-form prediction {0,1},{−1/3,2/3},{−2/3,1/3} mod 2^15 — the
+  refutation attempt FAILED on both prongs. Records: all three stamps
+  current (61.4) with CONVERGE/RESOLVE model stamps matching their step
+  pins; no record failures. SURVIVED is hygiene, not a tier: the result is
+  tier-0 author-recorded (candidate proof awaiting adversarial audit) and
+  files at exactly that rung.
+- **Fingerprint (computed after all writes):** `8add28a9085f2207c4ad34981542e39367e2aa36`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

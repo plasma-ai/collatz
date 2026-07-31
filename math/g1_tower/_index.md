@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T19:35:45Z
+updated: 2026-07-31T06:43:59Z
 ---
 
 # g1_tower
@@ -278,9 +278,11 @@ and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
 digits. The single non-positional input is integrality of ν(w) =
 Bernstein's Φ(w); TIF* slices the open half of the
 Bernstein–Lagarias Periodicity Conjecture. A card note collapses
-the hypothesis pair on the integer slice: H1 alone forces
-x_N -> infinity, so L527 is exactly "no positive integer T-orbit
-satisfies H1". An equivalent formulation, never a reduction.
+the hypothesis pair outright: H1 alone forces x_N -> infinity, so
+L527 is exactly "no T-orbit satisfies H1" and TIF*'s hypothesis
+pair DIV* AND H1 may be read as H1 alone — both the divergent and
+the positive qualifiers are redundant. An equivalent formulation,
+never a reduction.
 Map: T.
 
 [[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor

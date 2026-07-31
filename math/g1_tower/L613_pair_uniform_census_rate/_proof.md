@@ -136,8 +136,14 @@ hypothesis "every ordered pair recurs at most \(B\) times" can force
 Two further observations follow from the same construction, both scoped
 to the finite extremal word. The finite word may be rotated arbitrarily,
 so within it the hypothesis constrains no ordinal position; and its
-symbol multiplicities may be taken equal, so within it the hypothesis
-forces no symbol to be rare. These are facts about the finite object
+symbol multiplicities are near-equal: each symbol occurs \(DB\) times
+among the word's first \(D^2B\) positions (outgoing-edge counts) and
+\(DB\) times among its last \(D^2B\) positions (incoming-edge counts),
+so the first and last symbols coincide, that symbol occurs \(DB+1\)
+times, and every other symbol occurs exactly \(DB\) times — exact
+equality is impossible for \(D>1\), the length \(D^2B+1\) being
+\(\equiv1\pmod D\) — so within it the hypothesis forces no symbol to be
+rare. These are facts about the finite object
 only: no infinite word over \(D\) symbols obeys a finite global cap on
 every ordered pair — among its infinitely many adjacent pairs some one
 of the \(D^2\) pair types recurs infinitely often — so rotation of the

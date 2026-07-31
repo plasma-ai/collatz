@@ -1,0 +1,10 @@
+parent_tip	019f03137a4d3ed1b31b8a8a7550edd2dd9689b9
+claim	status	tier	stale	role
+L119	proved	1	no	upstream corner-pair provenance
+L183	proved	1	no	upstream repaired ladder premise
+L229	proved	1	no	K,A and window provenance
+L230	proved	1	no	Xstar closing price
+L370	proved	1	no	t0 and corner-window constants
+L371	proved	1	no	T=3^K/Delta identity
+L118	proved	1	no	historical discarded proof route, not consumed
+L526	open	-	no	identification target, not consumed

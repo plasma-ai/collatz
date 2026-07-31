@@ -133,3 +133,11 @@ the Stephan-method probe (state the S-unit equation on the family's
 greedy exponents) — if Subspace-theorem complexity floors run on
 supply-class shapes, wall witnesses gain unconditional entropy
 certificates and the dichotomy's boundary gains an independent check.
+
+## Owner's grade (G1 front)
+
+**ADOPTED as the novelty record of record for the M⁺/N lot.** The
+honest mint sentence drafted here rides the docket-#9 M⁺/N promotion
+lot — no mint before that docket's verify pass AND the outward
+literature gate both clear. Dubickas 2009 is the mechanism contact;
+bare uncountability is never claimed as novel anywhere on this front.
