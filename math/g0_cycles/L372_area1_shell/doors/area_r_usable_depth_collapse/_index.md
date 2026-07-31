@@ -367,7 +367,8 @@ convergent lattice:
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung]]
 reads as this door's one-defect instance in cell coordinates — the same
 template (multiply by an auxiliary conductor, regime-split the defect
-position, close large parameters by L328), instantiated against the
+position, aim the large-parameter closure at L328 — prospective, not
+yet a proved closure on either home), instantiated against the
 circuit conductor D(C) on periodic-comb words (six-monomial collapse,
 m-free at fixed cell) where this door instantiates it against D_{j−1}
 on Christoffel words. Neither statement subsumes the other (the route's

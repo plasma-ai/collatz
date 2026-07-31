@@ -13,7 +13,7 @@ desc: |
   <= 3-step boundary layer) and m > 0 (the e-drop side).
 status: open
 created: 2026-07-24T02:37:50Z
-updated: 2026-07-30T01:57:04Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events
@@ -326,7 +326,7 @@ the twin.
 Deep-count / no-three-deep alone cannot: the supercritical price
 forces deep density > 0.58496 while no-three-deep permits 2/3, and
 the surviving corridor has positive entropy;
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]'s
 values-form kill blocks replacing that corridor by a
 mechanical/band-narrow word; the needed input is value-side. On
 the P- side the brick is the boundary layer: which margins

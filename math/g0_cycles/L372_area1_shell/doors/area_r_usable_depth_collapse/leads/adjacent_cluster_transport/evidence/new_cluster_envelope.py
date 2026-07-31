@@ -46,3 +46,5 @@ for j in range(7, 14):
           f"widened H env (2*3^(q'+10)*q+ < M): {h_env}   Cond+: {cond}")
 print()
 print("ENVELOPE CLOSURE j=7..13:", "ALL OK" if allok else "FAILURE")
+if not allok:
+    raise SystemExit(1)

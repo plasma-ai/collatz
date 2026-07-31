@@ -313,3 +313,21 @@ refines the collision mechanism (both cap laws honored: the counting
 saturation IS the proof that the next link must be non-collision). The
 pivot's second link is a different sub-branch and another node's
 commission.
+
+## Owner's grade (G1 front)
+
+**ADOPTED as a ranked route — the whole-kill reformulation of record on
+the entropy-corrected currency.** TARGET Q is word-side and tail-shaped,
+so it clears the door bar's height-arrival diagnosis by form (nothing
+here compares a scale-`K` count against reached height), and its two
+jaws are exactly the 3.12/3.13 currency corrections: `G_V` sharp at 3/5
+(consume only E3′(ii)-R, the repaired form — the original is refuted
+with certificates and fenced above) and full factor entropy on the
+class. Composition: TARGET Q ⟹ TIF* whole ⟹ L527 via
+[[g1_tower/L601_tape_infinitude_form/_index|L601]] — the route lands on
+the same address as the lift-bit program
+([[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]),
+in aggregate (deficit ceiling) where the lift-bit law is local (digit
+forcing). The fundable ladder above stands as priced; the LBH
+reconciliation stays literature-fenced (Rozier's proved zone is
+disjoint from the divergence window — never cite it as progress).

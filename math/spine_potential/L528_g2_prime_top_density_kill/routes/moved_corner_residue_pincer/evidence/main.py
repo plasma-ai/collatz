@@ -51,7 +51,7 @@ Checks:
       [(2,27),(2,39),(1,33),(1,21),(1,13),(2,21),(2,28),(2,38)] nor on
       a deterministic shrinking family (d <= 2, g in {8,16,24}, length
       <= 3), and the normalized wrap proximity (n_min q + c)/(2^N q)
-      reaches EXACTLY 1594208/1594323 = 0.9999279... at N = 233 -- the
+      reaches EXACTLY 1594208/1594323 = 0.9999278... at N = 233 -- the
       margin is thin, and the pin stops any future "A1 has room" claim.
   C8  Cylinder bridge (the step A1's proof needs): on every (d,g) word
       with d,g <= 2 and length <= 2, a residue r <= min(2^N, 64) follows
@@ -77,6 +77,58 @@ Checks:
       a convergent ledger realized by a NON-divergent orbit, so the
       conversion's divergence half consumes P_j >= 1 -- the +1 -- and
       cannot be reused on the twin.
+  C12 Separation criterion: over ALL 31 supercritical letters (d,g) with
+      d <= 9, g <= 9 (3^d > 2^{d+g}), the fixed point
+      gamma*_t = (3^d - 2^d)/(2^{d+g} - 3^d) satisfies
+      gamma*_t = -(-1)^{g_t} mod 3, and for every ordered pair
+      v_3(gamma*_s - gamma*_t) = 0 iff g_s, g_t have opposite parity
+      (930 pairs; the 72 shared-fixed-point pairs are the g = 0 letters,
+      all same-parity, read as v_3 = +infinity).
+  C13 Parity-alternation dodge: h_j = v_3(gamma_j - gamma*_{t_j}) equals
+      d_{t_j} at EVERY index of every four-letter-period word (o1 e1 o2
+      e2)^6 over six odd-g and six even-g supercritical letters (1296
+      words) -- bounded dodging is generic, not one alphabet's accident.
+  C14 Height ceiling: h_j <= D_j at every index of the separator
+      Thue-Morse word (256 letters), a C^120 run, the middle band to 16
+      stages, and (53,31)^40; plus the exact hugging-domain verdict --
+      3^{2900 d} > 2^{2900(d+g)+d} for (2,1),(3,1),(4,2) (hugging needs
+      rho_j/D_j < 1/2900 i.o., excluded on both route alphabets) and
+      reversed for the near-critical letter (53,31), which is itself
+      supercritical (3^53 > 2^84).
+  C15 Counting kill: for both filed macro alphabets (CACB/CBCA at totals
+      (13,19) with digits 3500387/3^13, 3092579/3^13; BC/CB at totals
+      (7,10) with digits 2579/3^7, 2971/3^7): v_2(a_0 - a_1) < N
+      (8 and 3), the code -> S(eps) map is injective on all 2^12
+      length-12 codes (zero collisions), and the first-difference law
+      v_2(S - S') = N m + v_2(a_0 - a_1) holds on all 4032 ordered pairs
+      of distinct length-6 codes.
+  C16 Separator family (the constructed enemy): every binary code
+      through 10 CA/CB half-macros (1024 codes, 20480 letter prefixes)
+      has h_j <= 4 with the maximum attained; the Thue-Morse member
+      through 512 letters has rho strictly increasing, ledger partial
+      sum < 8, and H2_2 at every index -- the full corner package plus
+      the bounded dodge, exhaustively at this horizon.
+  C17 Middle band (the strata are not exhaustive): B^1 C^1 B^2 C^2 ...
+      through 20 stages has h = 3k at the end of every B^k and h = 4k at
+      the end of every C^k (unbounded), H2_2 at every index, and
+      h_j/rho_j -> 0 witnessed by the exact end-of-stage ratio bound
+      decaying strictly across stages 5/10/15/20 to below 2/5.
+  C18 Unified display (U+): on EVERY mantissa word with letters <= 3 and
+      length <= 5 (199287 words), the weld 2^{delta_0} C_L
+      = c_L - (3^{D_L} - 2^{N_L}), the identification n_min^+
+      = 2^{delta_0} s_L - 1 with the least positive solution of
+      3^{D_L} n + (c_L + 2^{N_L}) = 0 mod 2^{N_L+delta_L}, and the
+      display G_L 2^{N_L+delta_L} = 3^{D_L} n_min^+ + (c_L + 2^{N_L})
+      all hold exactly, with G_L in [1, 3^{D_L}].
+  C19 Locality (the lever-(c) wall brick): with M_j = Q_t c_j
+      - P_t 2^{N_j} (h_j = v_3(M_j)), the run identity M_{j+1}
+      = 3^{d_t} M_j inside a run and the switch identity Q_s M_j^{(t)}
+      = Q_t M_j^{(s)} + Q_s Q_t 2^{N_j} (gamma*_s - gamma*_t) hold
+      exactly, and h_j = d_{t_j} r_j + min(h_before, sigma) whenever
+      those two valuations differ, on five words: the separator
+      Thue-Morse word, the middle band, a parity-alternating word, the
+      same-parity run word (A^5 B^7)^6 (sigma = 2, max h = 23 = 3*7+2),
+      and a six-letter mixed-alphabet word.
 """
 
 import json
@@ -96,6 +148,18 @@ SHRINK_RATIO = Fraction(1594208, 1594323)
 ENEMY_DEPTHS = (1, 3, 17)
 ENEMY_K = (4, 3236)
 ENEMY_NEXT_DEPTH = 6543101591
+LETTER_A, LETTER_B, LETTER_C = (2, 1), (3, 1), (4, 2)
+NEAR_CRITICAL = (53, 31)
+HUG_KAPPA = 2900
+MACRO_FAMILIES = (
+    ((LETTER_C, LETTER_A, LETTER_C, LETTER_B), (LETTER_C, LETTER_B, LETTER_C, LETTER_A)),
+    ((LETTER_B, LETTER_C), (LETTER_C, LETTER_B)),
+)
+MACRO_CARRIES = ((3500387, 3092579), (2579, 2971))
+SEP_HALF_MACROS = 10
+SEP_TM_LETTERS = 512
+MIDDLE_STAGES = 20
+UPLUS_MAX_LEN = 5
 
 
 def fail(name: str, detail: str):
@@ -545,6 +609,336 @@ def run_twin_break_site():
     return blocks
 
 
+def v3_frac(fr: Fraction) -> int:
+    """3-adic valuation of a nonzero Fraction."""
+    n, d = fr.numerator, fr.denominator
+    v = 0
+    while n % 3 == 0:
+        n //= 3
+        v += 1
+    while d % 3 == 0:
+        d //= 3
+        v -= 1
+    return v
+
+
+def gamma_fix(d: int, g: int) -> Fraction:
+    """Fixed point of the per-letter deposit map in the gamma coordinate."""
+    return Fraction(3**d - 2**d, 2 ** (d + g) - 3**d)
+
+
+def deviation_walk(word):
+    """Per index: (h_j, D_j, N_j, c_j) with h_j = v_3(gamma_j - gamma*_{t_j})."""
+    c = D = N = 0
+    out = []
+    for d, g in word:
+        c = 3**d * c + (1 << N) * (3**d - 2**d)
+        D += d
+        N += d + g
+        out.append((v3_frac(Fraction(c, 1 << N) - gamma_fix(d, g)), D, N, c))
+    return out
+
+
+def supercritical_letters(dmax: int, gmax: int):
+    return [
+        (d, g)
+        for d in range(1, dmax + 1)
+        for g in range(0, gmax + 1)
+        if 3**d > 2 ** (d + g)
+    ]
+
+
+def sep_word(code):
+    """Concatenation of Q_0 = CA, Q_1 = CB along a binary code."""
+    out = []
+    for b in code:
+        out.extend((LETTER_C, LETTER_A) if b == 0 else (LETTER_C, LETTER_B))
+    return out
+
+
+def middle_band_word(stages: int):
+    out = []
+    for k in range(1, stages + 1):
+        out.extend([LETTER_B] * k + [LETTER_C] * k)
+    return out
+
+
+def h2v_ok(word, V: int) -> bool:
+    """3 d_{j+1} <= 2 g_j + 5V at every adjacent index."""
+    return all(3 * word[i + 1][0] <= 2 * word[i][1] + 5 * V for i in range(len(word) - 1))
+
+
+def run_separation_criterion():
+    letters = supercritical_letters(9, 9)
+    if len(letters) != 31:
+        fail("C12-count", f"supercritical letters {len(letters)} != 31")
+    for d, g in letters:
+        resid = gamma_fix(d, g) + (-1) ** g
+        if resid != 0 and v3_frac(resid) < 1:
+            fail("C12-residue", f"letter ({d},{g})")
+    pairs = shared = 0
+    for s in letters:
+        for t in letters:
+            if s == t:
+                continue
+            pairs += 1
+            fs, ft = gamma_fix(*s), gamma_fix(*t)
+            opposite = (s[1] - t[1]) % 2 == 1
+            if fs == ft:
+                shared += 1
+                if opposite:
+                    fail("C12-shared", f"{s} {t}: shared fixed point, opposite parity")
+                continue
+            if (v3_frac(fs - ft) == 0) != opposite:
+                fail("C12-sep", f"{s} {t}: v3 {v3_frac(fs - ft)} opposite {opposite}")
+    if pairs != 930 or shared != 72:
+        fail("C12-pairs", f"pairs {pairs} != 930 or shared {shared} != 72")
+    return pairs
+
+
+def run_parity_alternation():
+    odd = [(2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (4, 3)]
+    even = [(4, 2), (5, 2), (6, 2), (7, 2), (8, 2), (7, 4)]
+    words = 0
+    for o1 in odd:
+        for e1 in even:
+            for o2 in odd:
+                for e2 in even:
+                    words += 1
+                    word = [o1, e1, o2, e2] * 6
+                    for (h, D, N, c), (d, g) in zip(deviation_walk(word), word):
+                        if h != d:
+                            fail("C13-h", f"{(o1, e1, o2, e2)}: h {h} != d {d}")
+    if words != 1296:
+        fail("C13-count", f"words {words} != 1296")
+    return words
+
+
+def run_height_ceiling():
+    tm = [bin(k).count("1") % 2 for k in range(SEP_TM_LETTERS // 4)]
+    stress = (
+        sep_word(tm),
+        [LETTER_C] * 120,
+        middle_band_word(16),
+        [NEAR_CRITICAL] * 40,
+    )
+    checked = 0
+    for word in stress:
+        for h, D, N, c in deviation_walk(word):
+            checked += 1
+            if h > D:
+                fail("C14-ceiling", f"h {h} > D {D}")
+    for d, g in (LETTER_A, LETTER_B, LETTER_C):
+        if not 3 ** (HUG_KAPPA * d) > 2 ** (HUG_KAPPA * (d + g) + d):
+            fail("C14-excluded", f"letter ({d},{g}) not hugging-excluded")
+    d, g = NEAR_CRITICAL
+    if not (3**53 > 2**84 and 3 ** (HUG_KAPPA * d) < 2 ** (HUG_KAPPA * (d + g) + d)):
+        fail("C14-near-critical", "(53,31) not supercritical-and-permitted")
+    return checked
+
+
+def _macro_totals_and_digits(macros):
+    totals = set()
+    digits = []
+    for m in macros:
+        data = anchor_data(m)[-1]
+        _, _, c, D, N = data
+        totals.add((D, N))
+        digits.append(Fraction(c, 3**D))
+    if len(totals) != 1:
+        fail("C15-totals", f"unequal macro totals {totals}")
+    (D, N) = totals.pop()
+    return D, N, digits
+
+
+def run_counting_kill():
+    for fam_i, (macros, carries) in enumerate(zip(MACRO_FAMILIES, MACRO_CARRIES)):
+        D, N, digits = _macro_totals_and_digits(macros)
+        a0, a1 = digits
+        if (a0.numerator, a1.numerator) != carries or a0.denominator != 3**D:
+            fail("C15-digits", f"family {fam_i}: {a0}, {a1}")
+        sep = v2((a0 - a1).numerator)
+        if sep >= N:
+            fail("C15-sep", f"family {fam_i}: v2(a0-a1) {sep} >= N {N}")
+        x = Fraction(1 << N, 3**D)
+        values = set()
+        for code in range(1 << 12):
+            s = sum(
+                (a0 if (code >> k) & 1 == 0 else a1) * x**k for k in range(12)
+            )
+            if s in values:
+                fail("C15-collision", f"family {fam_i}: code {code}")
+            values.add(s)
+        sums6 = [
+            sum((a0 if (c >> k) & 1 == 0 else a1) * x**k for k in range(6))
+            for c in range(1 << 6)
+        ]
+        for c1 in range(1 << 6):
+            for c2 in range(1 << 6):
+                if c1 == c2:
+                    continue
+                m = next(k for k in range(6) if (c1 >> k) & 1 != (c2 >> k) & 1)
+                if v2((sums6[c1] - sums6[c2]).numerator) != N * m + sep:
+                    fail("C15-firstdiff", f"family {fam_i}: codes {c1},{c2}")
+    return len(MACRO_FAMILIES)
+
+
+def run_separator_family():
+    max_h = 0
+    prefixes = 0
+    for code in range(1 << SEP_HALF_MACROS):
+        word = sep_word([(code >> i) & 1 for i in range(SEP_HALF_MACROS)])
+        walk = deviation_walk(word)
+        prefixes += len(walk)
+        max_h = max(max_h, max(h for h, D, N, c in walk))
+    if max_h != 4:
+        fail("C16-h", f"max h {max_h} != 4")
+    if prefixes != (1 << SEP_HALF_MACROS) * 2 * SEP_HALF_MACROS:
+        fail("C16-count", f"prefixes {prefixes}")
+    tm = [bin(k).count("1") % 2 for k in range(SEP_TM_LETTERS // 2)]
+    word = sep_word(tm)
+    walk = deviation_walk(word)
+    ledger = Fraction(1)
+    rho_prev = None
+    for h, D, N, c in walk:
+        rho_pow = Fraction(3**D, 1 << N)
+        if rho_prev is not None and rho_pow <= rho_prev:
+            fail("C16-rho", f"rho not strictly increasing at D {D}")
+        rho_prev = rho_pow
+        ledger += 1 / rho_pow
+    if ledger >= 8:
+        fail("C16-ledger", f"ledger partial sum {float(ledger):.3f} >= 8")
+    if not h2v_ok(word, 2):
+        fail("C16-h2", "H2_2 fails on the Thue-Morse member")
+    return prefixes
+
+
+def run_middle_band():
+    word = middle_band_word(MIDDLE_STAGES)
+    walk = deviation_walk(word)
+    if not h2v_ok(word, 2):
+        fail("C17-h2", "H2_2 fails on the middle band")
+    idx = 0
+    for k in range(1, MIDDLE_STAGES + 1):
+        idx += k
+        if walk[idx - 1][0] != 3 * k:
+            fail("C17-endB", f"stage {k}: h {walk[idx - 1][0]} != {3 * k}")
+        idx += k
+        if walk[idx - 1][0] != 4 * k:
+            fail("C17-endC", f"stage {k}: h {walk[idx - 1][0]} != {4 * k}")
+    # h_j/rho_j -> 0 witnessed at the horizon: the end-of-stage upper
+    # bound 1000 h / (1584 D - 1000 N) (rho_j > 1.584 D_j - N_j exactly,
+    # via 1584/1000 < log2 3) decays strictly across stages 5/10/15/20
+    # and ends below 2/5.
+    ratios = []
+    idx = 0
+    for k in range(1, MIDDLE_STAGES + 1):
+        idx += 2 * k
+        if k % 5 == 0:
+            h, D, N, c = walk[idx - 1]
+            ratios.append(Fraction(1000 * h, 1584 * D - 1000 * N))
+    if not all(ratios[i] > ratios[i + 1] for i in range(len(ratios) - 1)):
+        fail("C17-ratio", f"end-of-stage ratio bounds not decaying: {ratios}")
+    if not ratios[-1] < Fraction(2, 5):
+        fail("C17-ratio-final", f"final ratio bound {ratios[-1]} >= 2/5")
+    return len(walk)
+
+
+def run_unified_display():
+    checked_words = 0
+    for L in range(1, UPLUS_MAX_LEN + 1):
+        for flat in product(U_ALPHABET, repeat=2 * L + 1):
+            depths = flat[: L + 1]
+            gaps = flat[L + 1 :]
+            checked_words += 1
+            word = list(zip(depths[:-1], gaps))
+            qq, MM, cL, D, N = anchor_data(word)[-1]
+            Q, MH, C, D2, H, Lsum = mantissa_data(depths, gaps)[-1]
+            if D2 != D:
+                fail("C18-D", f"depths {depths} gaps {gaps}")
+            delta0, deltaL = depths[0], depths[-1]
+            # the weld: 2^{delta_0} C_L = c_L - (3^{D_L} - 2^{N_L}).
+            if (1 << delta0) * C != cL - (3**D - (1 << N)):
+                fail("C18-weld", f"depths {depths} gaps {gaps}")
+            # n_min^+ from the projected seed vs the augmented congruence.
+            s = cylinder_min(Q, C, H)
+            n_plus = (1 << delta0) * s - 1
+            n_cong = cylinder_min(3**D, cL + (1 << N), N + deltaL)
+            if n_plus != n_cong:
+                fail("C18-nplus", f"depths {depths} gaps {gaps}: {n_plus} {n_cong}")
+            # the boxed display, and G in the residue range.
+            G = rep3(C, H, Q)
+            if not 1 <= G <= Q:
+                fail("C18-range", f"depths {depths} gaps {gaps}: G {G}")
+            if G * (1 << (N + deltaL)) != 3**D * n_plus + (cL + (1 << N)):
+                fail("C18-display", f"depths {depths} gaps {gaps}")
+    return checked_words
+
+
+def _m_witness(letter, c, N):
+    d, g = letter
+    fix = gamma_fix(d, g)
+    return fix.denominator * c - fix.numerator * (1 << N)
+
+
+def run_locality():
+    tm = [bin(k).count("1") % 2 for k in range(64)]
+    words = (
+        sep_word(tm),
+        middle_band_word(12),
+        [(2, 1), (4, 2), (3, 1), (5, 2)] * 12,
+        ([LETTER_A] * 5 + [LETTER_B] * 7) * 6,
+        [(2, 1), (4, 2), (6, 1), (5, 2), (3, 1), (7, 2)] * 8,
+    )
+    max_h_run_word = 0
+    for wi, word in enumerate(words):
+        c = D = N = 0
+        h_prev = None
+        run_len = 0
+        prev_letter = None
+        for j, (d, g) in enumerate(word):
+            c_before, N_before = c, N
+            c = 3**d * c + (1 << N) * (3**d - 2**d)
+            D += d
+            N += d + g
+            M_now = _m_witness((d, g), c, N)
+            h = v3_frac(Fraction(M_now, 1))
+            if prev_letter == (d, g):
+                run_len += 1
+                # (RUN): M_{j+1} = 3^{d} M_j exactly inside a run.
+                M_prev = _m_witness((d, g), c_before, N_before)
+                if M_now != 3**d * M_prev:
+                    fail("C19-run", f"word {wi} j {j}")
+            else:
+                run_len = 1
+                if prev_letter is not None:
+                    # (SWITCH) at the same index j (after applying letter j):
+                    # Q_s M^{(t)} = Q_t M^{(s)} + Q_s Q_t 2^N (gamma*_s - gamma*_t)
+                    s_letter, t_letter = prev_letter, (d, g)
+                    fs, ft = gamma_fix(*s_letter), gamma_fix(*t_letter)
+                    Ms = _m_witness(s_letter, c, N)
+                    Mt = _m_witness(t_letter, c, N)
+                    lhs = fs.denominator * Mt
+                    rhs = ft.denominator * Ms + fs.denominator * ft.denominator * (
+                        1 << N
+                    ) * (fs - ft)
+                    if lhs != rhs:
+                        fail("C19-switch", f"word {wi} j {j}")
+                    # locality: h = d*r + min(h_before, sigma) when they differ.
+                    if fs != ft:
+                        sigma = v3_frac(fs - ft)
+                        if h_prev is not None and h_prev != sigma:
+                            if h != d * run_len + min(h_prev, sigma):
+                                fail("C19-local", f"word {wi} j {j}: h {h}")
+            h_prev = h
+            prev_letter = (d, g)
+            if wi == 3:
+                max_h_run_word = max(max_h_run_word, h)
+    if max_h_run_word != 23:
+        fail("C19-runword", f"max h on (A^5 B^7)^6 is {max_h_run_word} != 23")
+    return len(words)
+
+
 def main():
     total_blocks, pinch_checked = run_orbit_checks()
     # PIN: the four transients carry exactly 147 blocks (the survey probe's
@@ -576,6 +970,21 @@ def main():
         fail("C9-count", f"hops {hops} != {hops_expected}")
     enemy_depth = run_coherence_enemy()
     twin_blocks = run_twin_break_site()
+    sep_pairs = run_separation_criterion()
+    alt_words = run_parity_alternation()
+    ceiling_prefixes = run_height_ceiling()
+    macro_families = run_counting_kill()
+    sep_prefixes = run_separator_family()
+    if sep_prefixes != 20480:
+        fail("C16-total", f"separator prefixes {sep_prefixes} != 20480")
+    band_letters = run_middle_band()
+    if band_letters != MIDDLE_STAGES * (MIDDLE_STAGES + 1):
+        fail("C17-count", f"band letters {band_letters}")
+    uplus_words = run_unified_display()
+    uplus_expected = sum(3 ** (2 * L + 1) for L in range(1, UPLUS_MAX_LEN + 1))
+    if uplus_words != uplus_expected:
+        fail("C18-count", f"(U+) words {uplus_words} != {uplus_expected}")
+    locality_words = run_locality()
     out = Path(__file__).parent / "output"
     out.mkdir(exist_ok=True)
     (out / "results.json").write_text(
@@ -597,6 +1006,14 @@ def main():
                 "enemy_chain_K": list(ENEMY_K),
                 "enemy_next_depth": enemy_depth,
                 "twin_cycle_blocks": twin_blocks,
+                "separation_pairs": sep_pairs,
+                "alternating_words": alt_words,
+                "ceiling_prefixes": ceiling_prefixes,
+                "macro_families": macro_families,
+                "separator_prefixes": sep_prefixes,
+                "middle_band_letters": band_letters,
+                "u_plus_words": uplus_words,
+                "locality_words": locality_words,
             },
             indent=2,
         )
@@ -610,7 +1027,14 @@ def main():
         f"counterexample; max wrap proximity {SHRINK_RATIO} over "
         f"{wrap_checked} prefixes; cylinder bridge on {bridge_words} words; "
         f"{hops} hops localized; enemy chain K={list(ENEMY_K)} next depth "
-        f"{enemy_depth}; twin cycle exhibit {twin_blocks} blocks."
+        f"{enemy_depth}; twin cycle exhibit {twin_blocks} blocks; separation "
+        f"criterion on {sep_pairs} pairs; {alt_words} alternating dodgers; "
+        f"height ceiling on {ceiling_prefixes} prefixes with the exact "
+        f"hugging-domain verdict; counting kill on {macro_families} macro "
+        f"families; separator enemy exhaustive on {sep_prefixes} prefixes "
+        f"(max h 4); middle band {band_letters} letters (h unbounded, "
+        f"ratio decaying); (U+) on {uplus_words} words; locality on "
+        f"{locality_words} words."
     )
 
 

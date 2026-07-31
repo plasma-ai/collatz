@@ -1,0 +1,34 @@
+== E1: the extremal word W_{5/3}: exact pd/H1 structure and DIV* growth ==
+PASS extremal anchor scores nonincreasing with drops in {0,1,2} -- B head=[63, 61, 61, 61, 59, 57]
+PASS every anchor (first 10 blocks) is a pd time on the built prefix -- A* attained at k=0: maxA=63 == B_0=63: True
+PASS A* = B_0 = 63 attained at the first anchor -- A*=63
+PASS within-run positions past floor(h/5) are non-pd (h in {0,1,2} here)
+PASS pd depths along anchors are the strictly increasing d_i -> H1 (tending) -- depths head=[21, 35, 59, 99, 165, 275]
+PASS DIV* growth certificates: 3^d > 2^(d+1) exactly at all sampled run values -- log2 P rises by lambda*d-1 > 0 per block; within-block min is the block end
+== E2: closed form == direct factor enumeration (two implementations) ==
+PASS p(K): direct enumeration (two prefix lengths) == closed form at 12 K's -- all equal; prefix-adequacy stable
+PASS MUTATION FIRED: dropping the min(d_{i-1}, .) truncation breaks exactness -- mutant=1037 direct=501
+== E3: slope at worst phase K_i = d_i + 2 descends to 19/10; general-c formula ==
+PASS p(K_i)/K_i ascends to 19/10 from below at the worst phase (finite-ladder deficit ~(3/5)^m; the floor is asymptotic) -- head=1.8373 tail=1.900000
+PASS interior-phase maximum ~= 1 + 15/16 -- measured=1.9375
+PASS general-c closed form reproduces NEW-4's three measured slopes to <0.05 -- theory={'3/2': 2.2222, '8/5': 2.026, '5/3': 1.9} measured={'3/2': 2.2305, '8/5': 2.0234, '5/3': 1.9141}
+PASS the c->5/3 theoretical liminf is 19/10 -- 1.90000
+== E4: DP over discretized legal value profiles brackets the LP minimum 9/10 ==
+PASS constrained DP minimum brackets 9/10 and tightens with the grid -- min/N: N=30: 0.8333, N=60: 0.8667
+PASS MUTATION FIRED: removing the hereditary mass floor collapses the minimum -- unconstrained min=0.0000
+PASS DP minima ascend toward 9/10 with the grid and stay below it (the continuum LP value; proof in the doc, Theorem D) -- min/N at N=30,60,120: [0.8333, 0.8667, 0.8833]; N=120 argmin ends at value=0.600, mass=1.483
+== E5: controls -- Lemma A carries the floor ==
+PASS MUTATION FIRED: factorial-run word: anchor scores strictly RISE -- no pd time, outside H1 -- B=[72, 310, 1868, 13386]...
+PASS MUTATION FIRED: factorial-run word: the factor-count slope collapses toward 1 -- formula slope at K=40322: 1.0216 (floor gone without the mass constraint)
+PASS MUTATION FIRED: c=2 schedule: anchor scores rise somewhere -- beyond the H1 growth cap -- B head=[63, 82, 122, 204, 370]
+PASS g=2 variant: anchors are pd times (H1 structure intact)
+PASS g=2 variant tracks the single-zero extremal count at the same K within 0.03 (the O(G/K) degradation of the remark), prefix-stable -- [(256, 1.8125, 1.8164), (384, 1.8464, 1.8516), (512, 1.8477, 1.8535)]
+== E6: probe shapes toward the open boundary (measured; NO claims) ==
+  probe staircase x2 at c=5/3: slopes [(128, 2.3828), (256, 2.6523), (512, 2.7402)] prefix-stable=True
+PASS gap-financed probe: anchors nonincreasing (H1-legal shape at rho=1.9, mu=1/2) -- B head=[120, 108, 84, 39, -44]
+  probe gap-financed rho=1.9 mu=1/2: slopes [(128, 3.4922), (256, 3.707), (512, 3.8242)] prefix-stable=True
+  probe minima: staircase=2.3828, gap-financed=3.4922; kappa=1.70951, floor=1.9
+PASS no probe dips below kappa (a dip would be a breakthrough flag, filed loud) -- min slopes: 2.3828, 3.4922
+
+checks=22 mutations=5 failures=0
+ALL LEGS GREEN

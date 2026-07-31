@@ -60,6 +60,32 @@ cc_ok = all(pow(2, z[0], cond(z)) == pow(3, z[1], cond(z))
 check(cc_ok, "N2(i) conductor congruence 2^{A} === 3^{K} (mod D) at every rung",
       f"checked at {sum(1 for z in SPINE if cond(z) > 1)} rungs with D > 1")
 
+# the SEPARATE drift equality at the three turns (the display on
+# the route page): 2^{-Delta} === 3^{-(m+1)K_p} 2^{R} (mod D_p).
+# Multiplied through it is 3^{(m+1)K_p} === 2^{(m+1)A_p}, the
+# conductor congruence raised to the (m+1)-st power, since
+# Delta + R = (m+1)A_p at a turn.
+sep_rows = []
+sep_ok = True
+for (r, v, cur) in PAIRS:
+    u = (cur[0] - v[0], cur[1] - v[1])
+    du = (u[0] - r[0], u[1] - r[1])
+    if du[0] % v[0] == 0 and du[1] * v[0] == du[0] * v[1]:
+        continue                                  # straight
+    tot = (u[0] + r[0], u[1] + r[1])
+    m = tot[0] // v[0]
+    Dp = cond(v)
+    delta = v[0] + u[0]
+    lhs = pow(pow(2, delta, Dp), -1, Dp)
+    rhs = pow(pow(3, (m + 1) * v[1], Dp), -1, Dp) * pow(2, r[0], Dp) % Dp
+    sep_ok = sep_ok and lhs == rhs and delta + r[0] == (m + 1) * v[0]
+    sep_rows.append(f"{v}->{cur}: 2^-{delta}={lhs}, "
+                    f"3^-({m + 1}*K_p)*2^{r[0]}={rhs}")
+check(sep_ok and len(sep_rows) == 3,
+      "N2(i-b) SEPARATE turn drift equality 2^{-Delta} === 3^{-(m+1)K_p} 2^{R} "
+      "(mod D_p) at every turn, residues printed",
+      "; ".join(sep_rows))
+
 bad = None
 cells = 0
 forms = []

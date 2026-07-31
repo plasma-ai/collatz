@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-30T15:29:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/L393_exact_factorization
@@ -205,6 +205,21 @@ definition (repair shape 1) was a source-text dependency audit over
 the eight in-area consumers, not a whole-statement verification of any
 consumer.
 
+**Verification record (clauses (a)+(b), the owner's grade).** The
+REPAIRED statement of clauses (a)+(b) has survived TWO independent
+fresh-context adversarial cycles: the front's pooled verify steward
+`main.collatz.g2p.verify_g2p_pool4` (lot 1, report committed in its
+node tree), and the root's regrade steward
+`main.collatz.verify_l393a_regrade` (disjoint harness, git-archive
+isolation, blind to the first cycle; verdict REFUTATION-FAILED on the
+complete bounded (a)+(b)-repaired docket; report committed at
+6b3e19e1). The tier-1 warrant for clauses (a)+(b) therefore stands on
+this tree with both verdicts cited. The ROW's tier is held at 0 solely
+by clauses (c) and (d), which carry no independent verification — the
+ledger's single tier column prices the whole statement, and this card
+never claims above it. Clauses (a)+(b) are staged for kernel
+formalization.
+
 **What this claim does NOT assert.** It does not close either kill: both cells
 of the factorization remain open problems. It does not assert the two-band
 closure (that is [[g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
@@ -227,11 +242,16 @@ door.
   adversarial verification (the `main.collatz.verify_l393a` steward):
   refuted-as-stated on the exactness-attribution sentence alone; the
   factorization, emptiness, one-way scope, and dip cost all survived;
-  repaired in place (shape 1, narrow kill(DIV) kept). The REPAIRED
-  statement's own independent re-verification is a named verify-docket
-  subject and has not run — the row stays tier 0.
+  repaired in place (shape 1, narrow kill(DIV) kept).
+- [x] The REPAIRED (a)+(b) statement survived two further independent
+  fresh-context cycles (`main.collatz.g2p.verify_g2p_pool4` lot 1;
+  `main.collatz.verify_l393a_regrade`, refutation-failed, disjoint
+  harness) — the tier-1 warrant for (a)+(b) stands on the tree; see
+  the verification record. The row's tier is held at 0 by (c)+(d)
+  alone.
 - [ ] Tier 0: clauses (c) and (d) have no independent fresh-context
-  adversarial verification.
+  adversarial verification — the one remaining bar between this row
+  and tier 1.
 
 **Next:**
 

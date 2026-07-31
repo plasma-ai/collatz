@@ -135,3 +135,14 @@ twin divergence countermodel); the exemption is honest and stated.
 (ii) The infinite-word growth bounds per family (sub-problem 2).
 (iii) Any instrument reaching into the residual quadrant — that is the
 open frontier this route deliberately does not claim.
+
+## Owner's grade (G1 front)
+
+**ADOPTED as a route (the root scout's p2 verdict rides).** A4 is the
+right unifier for the collision mechanism's filed kill instances, and
+its residual quadrant ({exp-or-worse envelope} × {at-or-above-firing
+complexity}) is a sharper statement of where
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|the fence]]
+stops than any prior form. The posed six-line proof + the four
+analytic bounds are claim-sized spawn material; they enter the spawn
+queue behind the lift-bit program's fragments, not ahead of them.

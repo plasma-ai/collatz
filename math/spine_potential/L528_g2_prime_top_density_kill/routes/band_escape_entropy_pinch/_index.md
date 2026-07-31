@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:10:00Z
-updated: 2026-07-30T15:24:20Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch
@@ -179,7 +179,7 @@ from this directory.
    primary paper's Corollary 2.3 in this entry's probe record, but a
    non-author check is the standing obligation).
 
-## The three audit contacts (stated for the auditor)
+## The audit contacts (stated for the auditor)
 
 - **The height/Liouville zero-margin fence**
   ([[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]):
@@ -205,6 +205,11 @@ from this directory.
   audit's first attack: if either cap's derivation (chain (I) link 4;
   chain (II) links 2–3) has a quantifier hole, the route collapses back
   onto the fence.
+- **The uniformity fence:** the constants in the ramp and parser
+  bounds (chain (I) links 3–4: `B_c`, the `O_c(N)` ramp count, the
+  `O_c(1)` pair count) are `c`-dependent. The route is pointwise in
+  each fixed `c`, not a single uniform assertion over `1 < c < c_*`;
+  no statement here is uniform in `c`.
 - **The twin answer:** the conclusions are divergence-only — cycles are
   not divergent. Known plus- and minus-side periodic cores fail chain
   (I) link 2's distinctness hypothesis outright, so nothing here falsely
@@ -249,20 +254,42 @@ factors are NOT `O_c(N)` — and re-derive the enclosure of `c_*`
 independently; the evidence driver (`evidence/main.py`, exit 0 = green,
 ~15 s) re-certifies every finite leg from this directory.
 
-## Adoption note (owning front, 4.11)
+## Adoption note (owning front)
 
 ADOPTED into the ladder's reading order at the pincer's flank, graded
 on merits: candidate proofs with runnable exact-arithmetic legs,
-consumed rows read at live tiers, no closure claimed. The three
-mandatory audit contacts stated above are the adoption condition —
-the audit obligation is pooled-verification material (docket #6
-intake at this front). One composition contact, found at adoption
-and load-bearing for ranking: this page's `γ = (2−λ)/(λ−1)` IS the
-depth-2 density floor `p*` of
+consumed rows read at live tiers, no closure claimed. The mandatory
+audit contacts stated above are the adoption condition — the audit
+obligation is pooled-verification material at this front. **Flag
+carried on chain (I):** the chain carries a fresh-context steward
+refutation-as-stated report (verify steward, root's pen), grading
+pending at the root; the chain's links are consumed here at
+candidate rung with that flag carried.
+
+**Composition contact, refuted as a source of new kill content.**
+The dictionary is exact: this page's `γ = (2−λ)/(λ−1)` IS the
+per-hop depth-2 density floor `p*` of
 [[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
-(the same formula) — the balance point this route's entropy cap
-prices is exactly the density threshold an all-odd low-lift tail
-must sustain to stay supercritical. The two instruments meet on the
-same grammar at the same constant from opposite sides (entropy
-above, parity below); a pose that composes them is charted next-lap
-material at this front.
+— the same formula, the same per-hop depth-two density coordinate
+`p = K/n`, the same counting convention (machine-checked
+symbolically and numerically, with a fired per-total-depth mutation
+tooth). But the two instruments face the SAME way, and no two-sided
+pinch exists: `h(q) = H₂(q)/(2+q)` is strictly decreasing on
+`[γ, 1)` — closed form `h′(q) = log₂((1−q)³/q²)/(2+q)² < 0` for
+`q ≥ 1/2`, with `γ > 1/2 ⟺ 2⁵ > 27 = 3³` (theorem-grade brick) —
+and band locking already pins `q = γ` on the common scope, so chain
+(I) alone already excludes every fixed `1 < c < c_*`; the budget
+floor (M2) gives only `p ≥ γ − o(1)`, which is COMPATIBLE with that
+balance, not opposed. No extension of the constant-2 kill and no
+progress on the density target (H) follows from composing them. At
+`c = c_*` the exponents tie (`h(γ) = 1/c_*`) and (M1)'s mean-one
+carrier inventory does not imply pathwise strictness on an adaptive
+path — that tie is its own successor question, out of scope here.
+The composition verdict is candidate rung: its scope-intersection
+and cap-direction legs ride the pooled verification queue, and its
+scope lemma consumes
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]](E)
+whose pullback-sign qualifier is undischarged. Reopen only if an
+all-odd-specific uniform-window complexity cap is proved, or the
+critical-band prefactor statement `p_w(N) = o(2^{h₀N})` at
+`c = c_*` lands.

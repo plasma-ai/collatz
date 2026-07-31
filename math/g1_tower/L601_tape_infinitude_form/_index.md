@@ -9,9 +9,11 @@ desc: |
   digits. The single non-positional input is integrality of ν(w) =
   Bernstein's Φ(w); TIF* slices the open half of the
   Bernstein–Lagarias Periodicity Conjecture. A card note collapses
-  the hypothesis pair on the integer slice: H1 alone forces
-  x_N -> infinity, so L527 is exactly "no positive integer T-orbit
-  satisfies H1". An equivalent formulation, never a reduction.
+  the hypothesis pair outright: H1 alone forces x_N -> infinity, so
+  L527 is exactly "no T-orbit satisfies H1" and TIF*'s hypothesis
+  pair DIV* AND H1 may be read as H1 alone — both the divergent and
+  the positive qualifiers are redundant. An equivalent formulation,
+  never a reduction.
   Map: T.
 tags: []
 sources: []
@@ -185,40 +187,38 @@ No class restriction: the hypothesis of L527's horn — divergence *and*
 H1 — is positional in full, and the single non-positional input in the
 problem is integrality of `ν(w)`.
 
-## The hypothesis pair collapses on the integer slice (H1 implies DIV*)
+## The hypothesis pair collapses (H1 implies DIV*)
 
 Card note — tier 0, author-recorded; rung `Proved` on the math-layer
-ladder; the proof walked by a non-author within-chain pass, not tier 1.
+ladder, not tier 1.
 
-**NOTE. H1 IMPLIES DIV\* ON POSITIVE INTEGERS — the hypothesis pair
-collapses.** Let `n ≥ 1` have a `T`-orbit satisfying H1. Then
-`x_N → ∞`, i.e. `DIV*(w)` holds.
+**NOTE. H1 IMPLIES DIV\* — the hypothesis pair collapses, and the
+divergence premise is redundant in the statement of record.** Let `n`
+have a `T`-orbit satisfying H1. Then `x_N → ∞`, i.e. `DIV*(w)` holds.
+No positivity hypothesis is needed: `n = 0` fails H1 outright (its
+orbit is constant, position 0 is pd, and its depth `v_2(1) = 0`, so H1
+dies at `V = 0`).
 
 *Proof.* (i) Fix `V`. H1 gives `K` past which every pd time `k ≥ K` has
 `v_2(x_k+1) > V`; pd times recur beyond every index
 ([[spine_potential/L527_g1_tower_kill/_index|L527]]'s kernel row
 `exists_isPd_iterate_ge`), so such a `k` exists, and `2^{V+1} | x_k + 1`
 with `x_k + 1 ≥ 1` forces `x_k ≥ 2^{V+1} − 1`. Hence the orbit is
-unbounded. (ii) If `liminf x_N = L < ∞`, infinitely many iterates lie in
-`{1, …, L}`, so a value repeats and the orbit is eventually periodic,
-hence bounded — contradicting (i). So `x_N → ∞`. ∎
+unbounded. (ii) A revisited orbit value `x_i = x_j`, `i < j`, confines
+the whole orbit to `{x_0, …, x_{j−1}}`, so the orbit would be bounded,
+contradicting (i); hence `k ↦ x_k` is injective, and an injective
+sequence `Z_{≥0} → Z_{≥0}` tends to infinity. ∎
 
-**Consequences.** `L527 ⟺ no positive integer T-orbit satisfies H1` —
-the "divergent" qualifier is redundant (divergence here is the kernel's
-own predicate: `Collatz.L529.DivergentOrbit` is `x_N → ∞`). TIF\*'s
-hypothesis pair `DIV* ∧ H1` reduces to `H1` on the integer slice (the
-2-adic slice is untouched: the argument uses positivity and integrality
-in both steps). For the two-completion lens: on this horn the
-**archimedean side of the pinch is implied by the 2-adic side**, so a
-candidate gains nothing from a separate divergence premise, and any
-bookkeeping carrying `DIV*` as an extra hypothesis may drop it without
-loss.
-
-**Scope, loud.** Positive integer seeds only — step (i) uses
-`x_k + 1 ≥ 1` and step (ii) uses finiteness of `{1, …, L}` in `Z`;
-NOTHING is claimed for abstract parity words, where both steps consume
-exactly the integrality and positivity a word does not supply. Nothing
-here bears on L527's truth; it is hypothesis economy on the statement.
+**Consequences.** `L527 ⟺ no T-orbit satisfies H1` — both the
+"divergent" and the "positive" qualifiers are redundant. And the
+reduction reaches TIF\* itself, not only the integer slice: every word
+whose seed has finite binary support is realized by a natural number,
+so the non-realized words satisfy TIF\*'s conclusion automatically and
+TIF\*'s hypothesis pair `DIV* ∧ H1` may be replaced by `H1` outright.
+For the two-completion lens: the archimedean leg is not merely implied
+by the 2-adic side — it can be deleted from the statement, and the
+archimedean input is spent once, inside the boundedness step of the
+proof above.
 
 ## Why this is the right minimal form
 
@@ -347,11 +347,19 @@ displays and asserted checks. The pass independently re-derived and
 confirmed the core ν/DIV\*/H1 proposition, its converse, the
 no-class-restriction TIF\* formulation, the boundary cases, the exact
 sandwich, the naive-form fence (with the exact linear-corner witness
-now on the card), and the integer-slice H1 note — those stand at full
-strength, unweakened. The repaired card is author-recorded — not tier
+now on the card), and the H1⇒DIV\* note in its original integer-slice form — those
+stand at full strength, unweakened. (The note has since been
+strengthened on the card to the hypothesis-pair collapse reaching
+TIF\* itself; the strengthened form is author-recorded and its
+re-verification is owed with the card's.) The repaired card is author-recorded — not tier
 1; its re-verification is owed. The pass's harness legs are preserved
 runnable under `evidence/verify/`. Reported as a genuine iff, never as
-a reduction.
+a reduction. A kernel rendering of this row's equivalence exists at
+`Collatz.L601.claim` (author-recorded; the whole-statement fidelity
+audit is owed), with the card note and the DIV\*-free form of TIF\*
+kernel-checked alongside it as
+`Collatz.L601.divergentOrbit_of_pdDepths` and
+`Collatz.L601.l527_iff_tifStarMinimal`.
 
 ## Known consumers
 

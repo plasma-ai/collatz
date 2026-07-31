@@ -184,6 +184,10 @@ spine-side bar is fixed on
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|L527's
 rank-1 door]].
 
+Per [[g1_tower/L601_tape_infinitude_form/_index|L601]]'s H1⇒DIV\* note,
+the divergence premise in this equivalence is redundant: the condition
+may be read with H1 alone.
+
 ## Roadmap
 
 - [x] The headline equivalence repaired onto the clearance currency

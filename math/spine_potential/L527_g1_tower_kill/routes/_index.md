@@ -12,12 +12,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T03:12:34Z
+updated: 2026-07-31T07:10:39Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy/]]: The base-3/2 second-tape route: printed rational-base numeration
+(Akiyama-Frougny-Sakarovitch) gives the orbit a second tape on which
+every odd shortcut step appends the digit 1 — anchor runs write
+their depth blocks verbatim — and whose length IS the orbit height,
+so the height-arrival failure pattern is structurally void in this
+coordinate. The route's single gate is the divide-by-two tape lemma:
+suffix-local edits transport the H1 grammar into the printed
+rigidity world; edit-global is a filed wall with a crisp reopening.
+Carries the Z-number calibration and the state-conditioned push-out
+as the lawful residue of Mahler's mechanism. Lead language
+throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction/]]: Reformulation route, equivalent direction, realized as a claim of
 record: H1 restated exactly on the anchor stream THEOREM U
@@ -44,6 +56,15 @@ and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion campaign over the tower kill's
+explicit enemy inventory, in tape coordinates. Seven links: the L601
+address; the pd-free-strata free discharge; the structured-collapse
+classification; three gaps (the Tschakaloff base audit with its
+widened-lemma fold, the AMV retrieval, the ratio-corridor lacunarity
+candidate); and the hard core stated loudly, the realization-side
+principle its terminal open pose. A map asserts navigation, never
+standing. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
@@ -112,6 +133,15 @@ census route's currency — and the sparse-edit transport ring
 family beyond eventual agreement. Gated on the tschakaloff base
 audit. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge/]]: Route: the word trichotomy (eventually-all-ones / score-unbounded /
+score-bounded) and the free discharge of TIF* off the first two
+strata -- the score-unbounded corollary of the pd ladder's realizer
+bound plus the -1-ray argument -- so TIF* is equivalent to its
+restriction to score-bounded words, where the pd machinery is
+total. Names the kernel-vs-prose H1 convention seam. Posed
+sub-problem: mint the corollary and trichotomy; add L601's
+vacuity-convention note. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
 exact drift identity gives certified per-word seed floors on the
@@ -125,6 +155,18 @@ single-branch exit problem (deficit rigidity in steering-capacity
 form), with the sqrt(log2 3)-shell occupation law as companion. Lead
 language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/qlane_fold_program/_index|qlane_fold_program/]]: The q-lane widening route: of the 2-adic q-Pade machine's three
+pillars (denominator clearing, unique-minimum nonvanishing, the
+fold), the first two are schedule-free on every H1 staircase and
+only the fold is grammar-bound — the coefficient-absorption identity
+rewrites every o(i)-increment perturbation of a linear schedule as
+an exact Tschakaloff ladder with S-unit coefficients of height
+o(n^2). Two increments: the Amou-Katsurada retrieval (the printed
+fold-tolerance literature) and the moving-comb fold lemma (the named
+missing object: a quality multiplier >= L3 uniform on the H1
+envelope, ceiling phi, 2.09% of room). Carries the transport no-go
+and the mechanism census as walls. Lead language throughout.
+
 [[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map/]]: Map-lead toward the L527 kill: the held prefix (kernel two-horn
 assembly; the anchor-clearance equivalence; THEOREM U's telescope;
 the linear record-decay ceiling) runs to a gap exactly one induced
@@ -133,6 +175,17 @@ nearest-neighbor demand on consecutive pd anchors, split into a
 lower law (forced payment) and an upper law (the kill), with two
 machine-derived constraints any upper law must clear. Bounds
 nothing; lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/separator_program/_index|separator_program/]]: The separator route to L527: any language S over parity words with
+W_{DIV*&H1} inside S and S disjoint from the integer words Q(Z>=0)
+yields L527 in two lines through L601. The walls pin S's lawful
+classes (integer-sloped counter/cost automata in the clearance
+currency; moving-modulus 2-adic congruence families), three candidate
+lemmas place both sides outside omega-regularity, and the opening
+dichotomy — omega-regular inseparability (a permanent wall subsuming
+the finite-window and finite-V kills) versus separability (L527) —
+is machine-testable against a stated kill harness. Lead language
+throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/sparse_bank_stratification/_index|sparse_bank_stratification/]]: Digit-sparsity strata restore fixed term count to the hop equation:
 a deep hop onto a bank with at most k nonzero binary digits is a
