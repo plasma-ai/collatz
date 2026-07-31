@@ -70,7 +70,12 @@ def kappa_floor(seed: int, n: int) -> int:
         m = candidate
         candidate += 1
         if candidate > 4096:
-            break
+            # Fail loudly: this helper's contract is the exact floor, and a
+            # capped value (e.g. 4097 where the exact answer is 17093 at
+            # (2, 10000)) must never be returned as if certified.
+            raise AssertionError(
+                f"kappa_floor(seed={seed}, n={n}) exceeded the iteration cap; "
+                "result would be uncertified")
     return m + 1
 
 

@@ -329,6 +329,12 @@ Bilinear collapse and the
 carry-degree-one anchors; L573's conductor comb is a proper-divisor
 family outside the full-hyperplane class.
 
+**Published frontier (the committed scout2 Böhm–Sontacchi brief):** no
+published bilinear/quadratic layer exists on the cycle-equation
+numerators, so the collapse and factorization results above are
+corpus-bespoke at that layer; each individual algebraic step is
+elementary and no literature novelty is claimed for it.
+
 ## 9. Dead ends this page closes (walling bricks are theorems)
 
 - **The universal quadratic proof route** (any conditioning): §2 — a

@@ -73,10 +73,12 @@ A candidate passes this door only if ALL of:
 1. **Full quantifier strength on the stated class**: GAP A or GAP B
    closed with "infinitely many N" (or the density form's limit
    statement) on the adaptive residual class — no fixed-onset or
-   bounded-horizon surrogate (brick: exact criticality — the same
-   exhaustive tree sustains 450 hops and is extinct at 465, both
-   inevitable at a critical carrier; short local forcing lemmas are
-   false-or-vacuous there).
+   bounded-horizon surrogate (brick: the exhaustive margin tree
+   sustains 450 hops and is extinct at 465 — exact finite facts, so a
+   fixed-onset forcing lemma with horizon below the sustain depth is
+   false by witness; the census behind them records one-hop admission
+   sets only, so no dynamical "inevitability" reading rides the brick
+   — per the carrier lead's refuted-readings record).
 2. **Fence-legality**: no equidistribution or aggregate/Weyl step
    (the L545(d) wall for pointwise minima); no fixed-modulus
    closed-dynamics premise (the precision-growth identity is exact —
@@ -117,6 +119,6 @@ the 465-extinction of the exhaustive margin tree. Bricks already on
 record (never re-walked): mod-2^k relaxed automata (bound exactly 1
 at every k); consecutive-run caps (the repunit family); R4's capital
 ledger as stated (Δκ unbounded under depth-1); bounded-horizon local
-forcing at a fixed onset (criticality); the equidistribution route
-(L545(d)). Candidate deaths and new bricks file HERE with their
+forcing at a fixed onset (the 450-hop sustain witness); the
+equidistribution route (L545(d)). Candidate deaths and new bricks file HERE with their
 witnesses.

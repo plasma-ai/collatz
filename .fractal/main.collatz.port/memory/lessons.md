@@ -102,3 +102,25 @@ Corollary: committed outputs under `evidence/out/` (not `output/`)
 escape the fleet gitignore fence and churn on every battery run —
 restore HEAD bytes (`git show HEAD:<file> >`) rather than committing
 timing noise, and route the fence gap to the root.
+
+- **Run the page's How-to-verify VERBATIM, bare python3, at the filing
+  pen.** The 61.6 staged mutation harnesses parsed `--python` with
+  `type=Path` and later `.resolve()`d it — a bare `python3` became a
+  cwd-relative path and the page's own How-to-verify did not run,
+  invisibly, because every prior seat had passed an absolute venv
+  interpreter. Interpreter args resolve through `shutil.which` first;
+  and the filing gate is the page's commands exactly as written, not
+  the seats' historical invocations.
+- **The canonical `evidence/main.py` must run BARE.** The fleet
+  battery's evidence-leg sweep invokes every lead's `main.py` with no
+  arguments; a filed driver with a required `--root` reds the battery
+  (61.6, caught on the same filing). Required args get lazy defaults
+  derived from `__file__` (walk up to `math/lemmas.md`) — lazy, not
+  parser-time, because mutation harnesses run relocated copies in /tmp
+  with explicit `--root`, where an eager default would walk and crash.
+  The battery re-run after filing is part of the gate, not optional.
+- **Scratch homes come from the deployed step, never the plan.** The
+  61.6 plan named `tmp/attack61.6/` while the deployed ATTACK step pins
+  `tmp/attack/`; ATTACK correctly resolved toward containment. Plans
+  name the deployed step's scratch home (`tmp/attack/`, `tmp/converge/`,
+  `tmp/resolve/`) and version inside it via `prev/` archiving.

@@ -204,6 +204,21 @@ residual there and this map's gap g2 is one instrument menu for it.
    only the frame pointer was stale. Creature-safe by
    the face's own entropy floor (bounded integer orbits are periodic,
    hence zero-entropy).
+   **Residual refinement (tier 0, riding the moved-corner pincer's
+   DICT/rate composition at its live standing).** *The open
+   anchor-rate enemy is a bounded-depth corner word outside the named
+   e5 greedy families whose ρ profile is not eventually
+   logarithmically bounded or whose individual parity word has
+   positive factor entropy.* This face's forced-entropy survivor is
+   the residual's positive-entropy disjunct. Complexity bookkeeping
+   binding every arm here: factor complexity belongs to the
+   INDIVIDUAL code word, never to the cardinality of a code set —
+   for a strictly alternating two-letter coding `W(u)` at the
+   block-letter level, exactly `p_{W(u)}(2m) = 2 p_u(m)` and
+   `p_{W(u)}(2m+1) = p_u(m) + p_u(m+1)` (`m ≥ 1`), so one coded
+   family spans periodic, low-complexity aperiodic and
+   positive-entropy members and no single complexity growth can
+   honestly be assigned to "the family".
 
 9. **GAP g3 — cell D (owner: the g2p front).** Two sub-fronts:
    (a) *general-alphabet band words* — link 3's dictionary gives
@@ -244,6 +259,25 @@ residual there and this map's gap g2 is one instrument menu for it.
    constant-gap hybrid of filed mechanisms (L614 schedule, the `g = 2`
    bounded-gap control, the AP ramp), positional only — no integrality
    claim rides it.
+   **Residual refinement, separator placement (tier 0, riding the
+   moved-corner pincer's DICT/rate composition at its live
+   standing).** The same residual binds this cell: *the open
+   anchor-rate enemy is a bounded-depth corner word outside the named
+   e5 greedy families whose ρ profile is not eventually
+   logarithmically bounded or whose individual parity word has
+   positive factor entropy.* The constructed CA/CB separator family
+   falls on its superlogarithmic side for EVERY code: the exact
+   per-macro drift multipliers are `log₂(729/512) = 0.5097750…` (CA)
+   and `log₂(2187/1024) = 1.0947375…` (CB), both positive, so `ρ`
+   grows linearly in macro count and `ρ_j/log₂ j → ∞` regardless of
+   the code's individual factor complexity — the constructed enemy
+   family survives that composition untouched, on the residual side,
+   and it is not in the e5 families (its height exponent is linear,
+   far beyond `θ < 0.3028`). Zero-margin fact: the family sits ON the
+   H2_2 boundary — the maximum of `3d_next − (2g + 10)` over its
+   letter pairs is exactly `0`, attained at `g = 1`, `d_next = 4` —
+   so any alphabet change lowering a gap to `0` or raising a depth
+   past `4` breaks H2_2 at `V = 2`.
 
 10. **GAP g4 — cell E, the superpolynomial face (owner: the g2p front; its
     one named instrument, the middle-row complexity lever

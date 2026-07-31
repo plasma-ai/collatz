@@ -6,12 +6,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T07:55:46Z
+updated: 2026-07-31T13:57:18Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
 
 [[spine_potential/L315_reaching_one_iff_kills/_index|..]]
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/_index|bare_spine_composition/]]: Tier-0 lead: the bare-spine composition.  On any cofinal admissible (LC)
+spine the residue readings alone, with the fixed public rung data,
+enumerate the exact seed fiber by a cross-rung lift filter; infinite
+binary support is constant on every fiber with an empty exceptional
+census; and the four tape shells admit coordinate-only iff-components
+quantifying over readings and their enumerated fiber members -- with no
+lift index and no tight rung.  A provably-(LC) cofinal spine inside the
+lossy band discharges the spine hypothesis.  The boundary lemma's
+S-dominance shortcut is refuted: S_{i+1} >= 2^{A_i} fails at an exact
+consecutive greedy pair and cofinally (window argument, Dirichlet only),
+so the maximal-size keeper stays the exact conditional.  Exhaustive and
+constructive certificates are executable beside the page.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index|barrier_unification/]]: Open lead: the corpus's nine no-go rows factor through one mechanism -- a
 certificate class whose validity is a universal obligation dies once a

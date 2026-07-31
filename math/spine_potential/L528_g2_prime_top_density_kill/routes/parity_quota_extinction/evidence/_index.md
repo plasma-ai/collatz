@@ -3,8 +3,9 @@ name: spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinct
 desc: >
   main.py re-verifies the fuel-functional coordinate laws exactly
   (fuel table, kappa table, composed fixed-point exhibit, cone cap;
-  exit 0); util/ carries the quota-extinction census probe and
-  results, the abstraction-rail obstruction record, the bulk-operator
+  exit 0); util/ carries the quota-extinction census probe (its
+  results.json record regenerates into output/, not committed), the
+  abstraction-rail obstruction record, the bulk-operator
   cycle kill with its non-saturated negative-rail exhibit, the
   saturation ledger, and the exhaustive period <= 8 pattern census.
 tags: []

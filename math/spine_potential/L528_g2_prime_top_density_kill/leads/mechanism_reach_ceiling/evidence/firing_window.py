@@ -30,7 +30,12 @@ def ck(n,c,d=''):
 
 # --- Morse-Hedlund: aperiodic => p_w(K) >= K+1.  Verify on real aperiodic words.
 def comp(w,K): return len({w[i:i+K] for i in range(len(w)-K+1)})
-sturm=''.join('1' if (int((i+1)*0.6180339887)-int(i*0.6180339887)) else '0' for i in range(4000))
+# Sturmian slope alpha = (sqrt(5)-1)/2, generated EXACTLY: for integer k >= 0,
+# floor(k*alpha) = (isqrt(5*k*k) - k)//2 (k*sqrt(5) is irrational for k >= 1,
+# so the inner floor commutes with the halving) -- no float decides the word.
+from math import isqrt
+def _fl(k): return (isqrt(5*k*k)-k)//2
+sturm=''.join('1' if _fl(i+1)-_fl(i) else '0' for i in range(4000))
 ok=all(comp(sturm,K)>=K+1 for K in range(1,40))
 ck("Morse-Hedlund p_w(K) >= K+1 on an aperiodic (Sturmian) word, K<=39", ok,
    f"p_w(1..6)={[comp(sturm,K) for K in range(1,7)]}")
