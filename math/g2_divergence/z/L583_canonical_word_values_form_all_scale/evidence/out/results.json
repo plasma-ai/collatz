@@ -538,12 +538,12 @@
       "ok": true
     },
     {
-      "detail": "got (1, 2, 0, 1) argmins [0]/[1] in 19.2s",
+      "detail": "got (1, 2, 0, 1) argmins [0]/[1] in 19.3s",
       "name": "(176251,111202): EXHAUSTIVE min over all 176251 phases \u2014 prefix L*=478244 gives 1, next gives 2; shifted N=478243 gives 0, next gives 1",
       "ok": true
     }
   ],
-  "elapsed_s": 29.4,
+  "elapsed_s": 29.6,
   "failures": [],
   "rows": [
     {

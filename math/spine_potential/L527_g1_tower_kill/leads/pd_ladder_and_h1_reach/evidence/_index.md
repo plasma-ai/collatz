@@ -1,11 +1,14 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence
 desc: |
-  Two independent exact-integer drivers for the pd ladder and the
-  W-star package: the ladder's two inequalities as integer comparisons
-  at every consecutive pd pair on four words to 30,000 letters, W-star
-  built from its greedy rule (boundary band, P_k >= 1, peak envelope,
-  DIV* certified lower bound, exact per-block pd criterion, cylinder
+  Two independent drivers for the pd ladder and the W-star package,
+  every verdict-determining comparison exact integer (float values
+  appear only in reading-only notes): the ladder's two inequalities as
+  integer comparisons at every consecutive pd pair on four words to
+  30,000 letters, W-star built from its greedy rule (boundary band,
+  P_k >= 1, peak envelope, S_N computed exactly at four marks by the
+  carry recursion — finite scope, unboundedness is the analytic B3
+  statement — exact per-block pd criterion, cylinder
   representatives by running T); and an independent implementation
   with exact q_d power tests, the peak envelope at every peak, the
   in-stretch cylinder bound, factor counts to K = 512 on a

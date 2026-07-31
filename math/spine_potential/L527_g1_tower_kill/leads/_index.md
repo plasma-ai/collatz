@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T01:41:15Z
+updated: 2026-07-31T04:31:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -169,7 +169,13 @@ hashed primaries, the exact dictionary, and the nearest-miss record.
 reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
 the positional height H_w(N) = P_N(1+S_N) makes the firing class the
 purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
-is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+is EXACTLY the mechanism's M-uniform firing class. Now two-sided: the
+factor-height inequality (every factor's supercritical excess is under
+log2(H*+1)) and the positional-height dictionary
+(1/2) 2^E <= H* <= (1+O_N) 2^E identify the positional height with the
+maximal window excess up to the ones-count's log, so DIV* is a
+window-density condition up to log N, and any height envelope caps all
+runs -- hence all pd depths -- at O(log of the envelope). Two branches: any
 DIV* word of polynomial positional height and SUBEXPONENTIAL subword
 complexity has no nonnegative-integer realizer (the G = 0 branch the
 filed growth-grading skips -- there the complexity floor is 2^{N/D},
@@ -230,6 +236,27 @@ Archimedean growth cap and the LOCK alone, no H1 input. DROP is
 universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
+
+[[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (charge factor complexity
+to K^A times log positional height at the appearance horizon times
+2^{plus-lift weight}). Dead on two grounds. (1) False as stated: for
+every K >= 4 a presentation-delay plateau word w_K in DIV* cap H1 --
+(10)^q hiding an arbitrarily long appearance horizon behind two
+plus-lift bits, then a rich low-height 3^q+1 block, then L614's tail --
+has p = 2^K against a poly(K) right side (candidate proof; exact
+drivers). (2) Inert for L527 even where true: on an enemy word SPI can
+contradict a positive-entropy bar only together with an independently
+proved ceiling on log2 H* at the appearance horizon, which DIV* cap H1
+does not supply; with only the universal ceiling, SPI's consequence is
+weaker than p <= R for every K >= K_0 (eventual form, corrected cap law
+honoured). The pincer closes the whole price shape f(H*), and the
+witness is efficiently presented at 2 <= K <= 8, defeating the
+efficient-presentation and log R repairs there ((Q), the initial-segment
+equidistribution obligation, recorded open). H1-blind, so unrepaired
+survivors belong to the L529/TIF* lane. Reopens on one condition: a
+theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
+DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
+under another name (prose judgment). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
 escape eliminates the two-sided face of the rank-1 door's injection (b)
