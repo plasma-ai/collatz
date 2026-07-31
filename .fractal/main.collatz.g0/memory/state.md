@@ -7,10 +7,61 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T09:50:00Z
+updated: 2026-07-31T17:40:00Z
 ---
 
 # state
+
+## Children (state at 2.18 PREPARE census — supersedes 2.17 censuses)
+
+- **Merges executed at 2.18 PREPARE** (pre-merge
+  `0f002f8615dc6291916a5678952d6434e83be446`): NONE — parent
+  "Already up to date" (non-anomalous: `git log ..main.collatz`
+  EMPTY, root mid-wave), all 17 non-active child branches at 0
+  unmerged commits, the THREE ACTIVE children (r3_pushforward,
+  verify_pool9, scout3) identified at act (2) and untouched.
+  **FOURTH consecutive clean PREPARE under the spawner-amended
+  order.** HEAD unchanged at the pre-merge hash; tree clean; no
+  conflicts, nothing parked, no reconciliation commit, no
+  integration radio (no-noise rule).
+- **Child trajectories (judged from committed branches):**
+  r3_pushforward ACTIVE fresh ($5.13/$425, last ~3m, ZERO own
+  commits — mid-iteration-1; merge base = the spawn pin 205a1e80
+  exactly, the pin holds); verify_pool9 ACTIVE healthy
+  ($88.95/$250 = 35.6%, last ~3m, below marks $125/$187.50; branch
+  = seed + lot-verdict commits 108.1–108.3 matching the radioed
+  verdicts of record; ~$27–29/lot pace; lot 4
+  small_order_strata_sieve in flight, lot 5 remains; lots-2/3
+  merge-intake adjudication PENDS pool9 completion, not this
+  PREPARE); scout3 ACTIVE healthy on the scoped re-survey
+  ($277.63/$500 = 55.5%, last ~11s; branch intel, hypothesis until
+  merge: 100.6 = wind-down docket whole then re-arm consumed with
+  the scoped license + RETIRE AT RETURN recorded per EA98D48A;
+  100.5 = **carry_spectrum_order_gaps SURVIVED its filed kill
+  condition on the exhaustive 78-cell battery (nowhere
+  A-independent/x-blind/rank-determined) and sharpened to the
+  two-layer datum** — points AGAINST the R3 crew's named kill
+  condition firing, de-risks the funded crew; relay only after
+  merge or via scout3's own radio at SYNC).
+- **No external deltas:** no ledger movement, no door/route/map
+  change, no NODE.md/canon retune since the 2.17 iteration commit.
+  PLAN deepens standing work (the 2.17 standing-debt list below
+  rides whole: repair remainder BY NAME, pool10 staging under the
+  one-pool ceiling, mint from L620, NOVELTY + CONTROLS lessons
+  binding, map full pass at 2.18 REVIEW).
+- **Budget mark at this PREPARE:** spent ≈ $5,983 of $9,200 =
+  65.0%; 75% line ($6,900) ≈ $916 out — NOT this iteration.
+  Committed-unspent child caps ≈ $806 (scout3 ~$222 + pool9 ~$161
+  + R3 ~$420); armed reserve $500. No finish-gate pressure.
+- **Seat re-run (session boundary between the census commit and
+  step completion):** the PREPARE seat re-ran and re-verified the
+  entire census live from disk under the amended order — same
+  three actives (r3 $7.83, pool9 $88.95, scout3 $281.30),
+  parent log still empty, all non-active branches still at 0,
+  tree clean; findings identical, brief updated in place with the
+  re-run record. Different class from the 2.10/2.15
+  orphaned-battery handoffs (no work product at risk); no action
+  owed.
 
 ## Children (state at 2.17 PREPARE census — supersedes 2.16 censuses)
 
@@ -194,6 +245,102 @@ updated: 2026-07-31T09:50:00Z
   the lemma proved; the surviving object's first concrete candidate
   instantiation arrives NOT from theta but from scout3's
   carry_spectrum_order_gaps — routed to the R3 crew.
+
+## MANAGE record (2.17) — R3 SPAWNED at the filing pin; scout3 RE-ARMED +$200 scoped; the mid-step filing commit
+
+- **THE FILING COMMIT LANDED AT MANAGE (205a1e80), not COMMIT — for
+  cause, with the chain kept:** the R3 seed cites pages that existed
+  only in the uncommitted 2.17 filing wave, and a child forks from
+  committed bytes; the folded 2.16 lesson (never defer a pin fill
+  across seats) says the fill lands here. BEFORE committing, this seat
+  re-ran REVIEW's fingerprint command byte-for-byte and got EXACTLY
+  the recorded token `7e78d135a9bfaa4dcc6040c20a810b666bb0f3dc` — the
+  audited surface was intact when committed. **COMMIT: do NOT re-run
+  the fingerprint against the now-empty surface; read this record as
+  the re-verification of record (the 2.15 seat-handoff precedent),
+  verify the commit exists (205a1e80) and carries the fingerprint
+  note in its message, and land the iteration commit on top.** One
+  stray swept in: `math/g2_divergence/L393_exact_factorization/leads/
+  wave_minima_sunit_count/evidence/wave_minima_probe_output/summary.txt`
+  — pre-existing untracked (predates 2.17, part of REVIEW's hashed
+  surface), g2 ground, owner upstream; COMMIT's outbox flags it to
+  the root as a hygiene note (possible battery-poison class, the
+  owner prunes or keeps).
+
+- **Spawn EXECUTED and VERIFIED: r3_pushforward** (branch
+  main.collatz.g0.r3_pushforward, ACTIVE, iteration 1 dispatched
+  17:22Z; init row pins 205a1e80). Init flags: `--no-sync --local
+  --max-cost=425 --max-iter-cost=150 --step-timeout=120m
+  --max-depth=0 --max-children=0 --max-descendants=0 --inherit=all`
+  (one flag string, wrapped).
+  Battery ALL GREEN pre-start: seed block BYTE-EQUAL (parent NODE.md
+  48–129 vs child, cmp clean); four term-greps 1/1/1/1; both fleet
+  terms present; leaf surgery = 07-MANAGE.md removed (8 steps
+  remain); attack-chain pins exact (codex/gpt-5.6-sol,
+  claude/claude-opus-5, claude/claude-fable-5); math_prompt
+  BYTE-IDENTICAL to parent + config.toml key at line 3 above first
+  [section] (line 9); test.sh 50-line real battery (inherited,
+  non-stub); no unfilled placeholders; config read-back local=True /
+  425 / 150 / 120m / 0-0-0 / reserve 42.5 / sync False; door check
+  corner_window `status: open` with bar block; **spawn_check.sh
+  main.collatz.g0.r3_pushforward crew-leaf → SEED CLEAN, exit 0**
+  (the hygiene order C9493387's required record; note the script
+  needs BOTH args — an argless run dies on set -u). Mission = the
+  final R3 charge (tmp/resolve/promote/R3_spawn_charge_final.md)
+  verbatim-embedded with mission/role/budget/foundations/wiring
+  authored fresh; completion requirements = branch (i)/(ii)
+  done-condition or parent stop order.
+
+- **scout3 RE-ARMED: cap 300 → 500 on disk** (config set, read back;
+  fresh +$200 tranche = one width-5 fan-out ~$110 + one grade/filing
+  pass ~$45 + $20 reserve + margin). Grounds (the judged call):
+  re-arm is the canon default; the graded-and-consumed condition
+  holds (carry_spectrum consumed into the R3 seed THIS window); the
+  scoped license was already on the record (its 575B7F49); and the
+  named risk (deep-spectrum A-independence) is the R3 crew's kill
+  condition — a cheap scout verdict there de-risks a funded crew.
+  TERMS radioed (EA98D48A p7): scope = the oriented object ONLY
+  (carry_spectrum bridge + named risk; published spacing/three-gap
+  shelf at the literal-phase framing), RETIRE AT RETURN, final absent
+  a new ground its own graded rows expose. Census at decision:
+  $268.07 spent, mid-iteration-close; the old tranche held no priced
+  lap ($31.93 left vs $43–44 minimum measured).
+- **pool9 healthy, hands off:** $86.93/$250 = 35% at this census
+  (below marks $125/$187.50), active ~1m, mid-lot-3
+  (certificate_admission_price) after lots 1–2 verdicted and radioed.
+  Lot-1/lot-2 handling landed at REVIEW (annotation + countersign
+  radio 3B70520F). **Lot-3 verdict arrived at COMMIT (B51566FF):
+  certificate_admission_price REFUTED-AS-STATED on the
+  evidence-contract sentence ONLY — the twin "planted control" plants
+  nothing (payload byte-equal to the clean run; three of the four
+  controls genuinely plant) — while the ENTIRE mathematical core
+  survived disjoint reproduction (counting identity, admission iff,
+  r>=1 state-interval law with the r=0 fence, the (7,5)/(9,5)
+  same-prime pair, the (9,6) impossibility). Repair shape: rewrite to
+  "three planted controls + a twin sanity detector" or give twin a
+  genuine mutation. SAME DEFECT CLASS as the 2.17 exemplar's
+  planted-hit tautology — the controls lesson is now twice-observed
+  fleet-wide; 2.18 REVIEW adjudicates at merge intake (grade + page
+  annotation + root countersign). Docket: lots 1–3 filed, lot 4
+  (small_order_strata_sieve) next; $80.78/$250, ~$27/lot pace.
+- **Kernel reply (F19D61F9):** ACCEPTED the offered Consequences.lean
+  (minimality-free mod-4 element residue at the corner from L619
+  partB k=2), with the double-count guard note (L619(ii) holds the
+  minimality form) and the novelty-unchecked label required.
+- **Wind-down arithmetic (raise-adjusted, census actuals):** cap
+  $9,200, spent ≈ $5,930 = 64.5%; 75% line $6,900 ≈ $970 out (NOT
+  this iteration — the crossing expectation predates the raise).
+  Committed-unspent child caps ≈ $820 (scout3 ~$232 + pool9 ~$163 +
+  R3 $425). Uncommitted ≈ $2,430; armed reserve $500 → productive
+  ≈ $1,930 ≈ 8–10 own iterations OR fewer + pool10 ($250) + the
+  integration reserve. No finish-gate pressure.
+- **Charter check:** scout at sea (re-armed, scoped); verify wake
+  covered (pool9 mid-docket; pool10 staged, one-pool ceiling); door
+  program at sea (the R3 crew owns the door's surviving object); no
+  OR-losers; no stalls; the one spawn verified before booking; no
+  unverified spawns. Map-reconciliation-at-re-arm debt: the full pass
+  rides to 2.18 REVIEW (the 2.16 full pass + this iteration's g1
+  event edit are current; recorded so the debt never silently drops).
 
 ## Children (state at 2.16 PREPARE census — supersedes 2.15 censuses)
 
