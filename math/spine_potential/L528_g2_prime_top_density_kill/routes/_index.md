@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T09:59:35Z
+updated: 2026-07-31T15:21:56Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -109,6 +109,13 @@ family by anchor coincidence -- and every finitary family cut dies
 on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, and the capital decision boundary it
+exposes. The exact fuel ledger separates strict depth-2 rides from
+nonexact 22 resets and welds M2 to a reload-work demand of 3(2p*-1);
+the two-rail capital coordinate then decides every hop of the all-odd
+game except one cell -- the depth-2 continuation at capital 2 -- and
+GAP B is exactly that cell. The banked pure-2 cylinders live in it.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
