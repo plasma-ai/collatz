@@ -2,12 +2,12 @@
 name: state
 desc: |
   Position of the keyhole mission: the supply question priced both
-  ways (finite-local lower bound ZERO, filed; read-freeness generic,
-  the near-critical threshold the new handle), two new leads on
-  L568's ladder, hatch 4 decided both sides beneath, L690-L692 minted
-  with the kernel core, the L601 (e)-classifications discharged,
-  scout 64.9 graded, the mint carried behind the returned steward
-  docket, and the frontier at the near-critical regime and the
+  ways (finite-local lower bound ZERO; read-freeness generic, the
+  near-critical threshold the new handle), two new leads on L568's
+  ladder, hatch 4 decided both sides, L690-L692 minted with the
+  kernel core, the verify_compositions docket merged (C4
+  refuted-as-stated; grading due at REVIEW, gating the L693-L695
+  mint), and the frontier at the near-critical regime and the
   gap-criterion converse.
 tags: []
 sources: []
@@ -343,6 +343,58 @@ requirement on g2p)
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
 
+## 137.2 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read, then `fractal node list` — scout
+  ACTIVE (113.87/530), upstream_hunter ACTIVE (79.69/500), neither merged;
+  **verify_compositions COMPLETED** — merged this PREPARE per its RETURN
+  choreography (`merge main.collatz.port.verify_compositions`, 60d40d36).
+- **Parent 138.1/138.2 wave merged (8b0ef3b0; pre-merge ad002e96):**
+  clean, no conflicts, nothing parked, no NODE.md retune. Contents at
+  this altitude: (1) **L683 (FLOOR) tier 1→2** — non-author fidelity
+  audit filed (`L683_garcia_tal_floor/evidence/verify/fidelity_report.md`);
+  strengthens L647's hypothesis bank (rides L683 FLOOR) and the
+  divergence chapters; (2) new lead `band_deficit_partition` on L528
+  (transfer + pd-shadow dichotomy + theorem S, candidate/tier 0 — root's
+  surface, adjacent to the tape bridge's G2P horn); (3) fence extremal
+  below-clause repaired (`positional_height_complexity_fence`); (4) root
+  spawned verify_df_bridge; (5) helm/ledger Position rewritten: fleet
+  ~32,000/61,446 armed (~52%), billing outage 2026-07-31 ~20:00Z recorded
+  (clean pause + verified resume — the fleet-wide continue's cause),
+  keyhole program named as carrying the rigidity core (L690–L692) + the
+  orbit-selection functional. **L568 ladder, `lean/`, L690–L692 rows,
+  helm/chart all UNCHANGED this wave.**
+- **verify_compositions merge contents:** its own estate only (final
+  `verify_report.md` + harness rework + audits memory + 118.2/128.1
+  plans; no corpus writes — correct steward shape). Final verdict labels
+  of record (report `## Verdicts`): C4 REFUTED-AS-STATED — the
+  unqualified exact-singleton-boundary consequence is false (admissible
+  cofinal tight ladder at (3,1)→(4,3): r_1=1 has E_1={5,6}, R1 gives
+  c=7≥S'=5, every next fiber singleton — a nonsingleton prefix
+  determines final size); Theorem 6 proper, R1, S-dominance addendum
+  SURVIVED. C2/C5/C6/C7 refutation-failed clean. C1/C3/C8
+  refutation-failed ON THE MATHEMATICS with (e)-dependency records (C1:
+  L690 tier-0 load-bearing; C3: L601+L684–L690 tier-0 in-statement,
+  dual reading filed; C8: pincer/hatch cross-links consume tier-0/open
+  premises) — the commissioning chain (this lane) classifies at grading.
+  Trajectory: COMPLETED ON TRACK, high-quality blind audit ($17.77 of
+  $150 this run; memory terminal).
+- **Child trajectories (from committed diffs):** scout ACTIVE, 132.1
+  committed on its branch (unmerged, per canon): P2×P5 synthesis salvage
+  graded — `composed_deep_head_cap` route minted on L568 (evidence
+  green), loudness re-pose + (149,94) diameter-5 datum into
+  structured_strata_closure, pairing-gcd lemma + across-rung genesis
+  record on imprimitive_telescope, 26 graded entries — ON TRACK.
+  upstream_hunter ACTIVE, 127.1 committed on its branch (unmerged):
+  `integrality_floor_sufficiency` lead filed on L315's ladder,
+  certificate chain converged and audited, parent radioed p7 (matches
+  LANDED radio 65B4BFD0) — ON TRACK.
+- **Gates green after merge:** ledger --check up to date, reflint clean,
+  wiki update ×3 no changes, lint clean (two pre-existing desc-length
+  warnings on upstream wall surfaces: L302_tao_mechanism of record;
+  L645_drift_threshold evidence desc 696 chars — owner's pen, flagged
+  not fixed). No reconcile commit needed. Integration radioed 2625AF4D.
+
 ## 137.1 PREPARE census (integration + trajectories)
 
 - **Order of acts held:** state.md read, then `fractal node list` —
@@ -599,13 +651,13 @@ requirement on g2p)
 
 ## Open duties
 
-- **Grade the RETURNED verify_compositions docket post-merge** (its
-  report is on the child branch; RETURN radios 436EB99C/5920691C:
-  C4 refuted-as-stated — the tight-ladder 'stopping certificate'
-  counterexample was itself refuted in its audit, verdict labels
-  corrected — C1–C3+C5–C8 refutation-failed). Bears on promotion
-  candidate #1 and the NatKR watch item. Next PREPARE merges; next
-  REVIEW grades.
+- **Grade the RETURNED verify_compositions docket — MERGED at 137.2
+  PREPARE, grading due THIS REVIEW** (report at
+  `.fractal/main.collatz.port.verify_compositions/report/verify_report.md`;
+  final labels in the 137.2 census above: C4 refuted-as-stated,
+  C1–C3+C5–C8 refutation-failed, (e)-dependency classifications on
+  C1/C3/C8 are this chain's to rule). Bears on promotion candidate #1
+  and the NatKR watch item; the C4 grading gates the L693–L695 mint.
 - **MINT L693–L695 CARRIED (ids in hand, FC6FC3D8; never expire
   mid-block):** carried at 137.1 REVIEW with reason — the returned
   verify_compositions docket bears directly on the bare-spine pair's
