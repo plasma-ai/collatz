@@ -1,0 +1,51 @@
+---
+name: isolation_checks
+desc: Per-iteration isolation-fence check results (command output, verbatim) for the report's independence section.
+tags: [independence]
+sources: []
+created: 2026-07-31T06:54:03Z
+updated: 2026-07-31T06:54:03Z
+---
+
+# isolation_checks
+
+The verify isolation fence, checked each PREPARE from command output. The
+report's independence section is assembled from these rows.
+
+## Standing identities
+
+- Branch: `main.collatz.g0.verify_pool8`; parent: `main.collatz.g0`.
+- Frozen artifact (the world judged): `5204a79cc259b282121763f233f2bc7486dde708`
+  (the 2.13 REVIEW filing on `main.collatz.g0`) — per NODE.md mission text.
+  All lot reads go through `git archive 5204a79c...`, never a working tree.
+- Merge-base recorded at iteration 1: `5204a79cc259b282121763f233f2bc7486dde708`
+  (equals HEAD and the frozen artifact — the branch was cut at the freeze).
+  Every later iteration compares its re-run against this literal hash.
+
+## Seed pin discrepancy (noticed iteration 1, non-blocking)
+
+The PREPARE profile's pin slot names `f5846e4a723a0204af3de740b1ea7deb75f726ec`
+(the 2.10 REVIEW commit) as "the frozen artifact's pinned commit"; the mission
+text pins `5204a79cc259b282121763f233f2bc7486dde708` (2.13 REVIEW). Both
+resolve; `f5846e4a` is an ancestor of `5204a79c`; the docket's lots (the
+carry_collapse package, the 2.13 L618 evidence repairs, the m=2 verdicts
+section) exist only at `5204a79c`, whose commit subject matches the mission's
+description exactly. The mission governs: the artifact is `5204a79c`. Likely a
+stale fill carried from an earlier pool's seed. Parent notified by radio
+(non-blocking notice); both pins checked each iteration anyway.
+
+## Iteration 1 (2026-07-31T06:54Z, PREPARE)
+
+| Check | Command | Result |
+| --- | --- | --- |
+| Seed integrity | `grep -rn '{{' <node>/steps/` | no hits (exit 1) — no unfilled slots |
+| Committed-clean | `git status` | clean except untracked `.fractal/main.collatz.g0.verify_pool8/` (the node's own scaffolding); no MERGE_HEAD; no conflict markers |
+| No merge commits | `git log --merges main.collatz.g0..HEAD` | prints nothing |
+| Base unmoved | `git merge-base HEAD main.collatz.g0` | `5204a79cc259b282121763f233f2bc7486dde708` (recorded; first iteration) |
+| Seed pin resolves | `git cat-file -e f5846e4a...` | resolves (2.10 REVIEW commit; ancestor of the artifact) |
+| Artifact pin resolves | `git log -1 5204a79c...` | resolves; subject = the 2.13 REVIEW filing |
+| Committed-bytes read | `git archive 5204a79c... math/lemmas.md \| tar -tf -` | extraction OK |
+| Subscriptions EMPTY | `fractal radio subs` | header only — zero rows, nothing auto-wired to unsubscribe |
+| Inbox | `fractal radio messages` | 0 unread, 0 total — no arrivals to log |
+
+All checks pass. No isolation breach. The blind holds.
