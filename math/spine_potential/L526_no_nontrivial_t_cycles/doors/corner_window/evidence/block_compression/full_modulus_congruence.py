@@ -18,6 +18,8 @@ Checked against the direct integer S on every m-block word of small cells, both
 as an iff and as an exact value match.
 """
 
+import sys
+
 from itertools import combinations
 
 
@@ -89,3 +91,4 @@ print()
 print(f"congruence form matches the direct integer S on {agree} words, "
       f"mismatches={bad}; words with Delta | S: {zero_cases}")
 print("RESULT", "PASS" if bad == 0 else "FAIL")
+sys.exit(1 if bad else 0)
