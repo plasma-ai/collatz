@@ -450,3 +450,44 @@ updated: 2026-07-29T15:16:23Z
   executed by the codex seat as a reproducible artifact
   (gate_check.py + captured activity row) — zero-dispatch stand-down
   now leaves an auditable record instead of a bare claim.
+
+## Fan-out burn — width-3 mixed audit+literature recording (NEWEST width-3
+## row; price this shape from here)
+
+- Width 3, opus-pinned/fable-served (pin defect ELEVENTH reproduction:
+  meta 'opus' x3, recorded rows claude-fable-5 uniform 102/66/153), one
+  in-corpus quantifier-audit brief + two literature-docket briefs:
+  28.4 min wall, 686,155 subagent tokens, 173 tool uses, 3/3 delivered,
+  0 errors, 0 retries — faster than every prior width-3 recording (the
+  in-corpus audit brief runs no web latency). SURVEY step ≈ $58 by
+  session spend (launch + 3 poll windows + report-section reads +
+  weave); by node-meter remaining-delta SURVEY+EXPERIMENT ≈ $59.8.
+  Weave lesson: reading report SECTIONS (headings first, then
+  lead-bearing ranges) covered three 45-57KB reports for ~$3-4 of
+  reads — cheaper than the $6 whole-file tail recorded on the
+  dense-brief row.
+- METER BEHAVIOR worth knowing: mid-step `fractal node cost remaining`
+  read $162.50 while the step session had already spent ~$58 — the node
+  meter lands workflow-subagent costs at the step boundary, not live.
+  Poll the SESSION budget line for live fan-out burn; read the node
+  meter only across step boundaries (step-start Context figures are
+  settled).
+- Whole-shape projection for this iteration: front ~$8.8 (PREPARE 4.7 +
+  SYNC 0.6 + PLAN ~3.5) + SURVEY ~$60 + EXPERIMENT ~$1 (zero-dispatch
+  stand-down, gate artifact) + REVIEW ~$14-16 (13 ledger rows, 5 new
+  corpus entries + 1 in-place correction + 2 folder indexes, gates,
+  digest) + COMMIT ~$4.5 ≈ $89-91 — inside the plan's $87-101 band,
+  under the $100/iter cap without grace.
+
+## Tranche state: EXHAUSTED FOR WHOLE ITERATIONS (next PLAN reads this)
+
+- At the scope-audit iteration's COMMIT: ~$95 remaining after the
+  commit line vs $70 reserve → usable ≈ $25 above the wind-down line.
+  NO recorded iteration shape fits: width-3 fan-out ~$90, probe-first
+  ~$43, grade-only ~$37 — all exceed usable. The graded-lead ledger is
+  terminal-clean (zero ungraded remainder; probe queue head = YAH
+  stage (b), then the j<=14 gap-weighted census probe and the c'(tau)
+  check, specs on the L565/L564 route pages). Next PLAN: no fan-out,
+  no probe dispatch — minimal-cost idle (orient, answer radio, commit)
+  until the parent re-arms a fresh tranche or retires the scout.
+  Raised at priority 9 on the COMMIT digest.

@@ -3822,3 +3822,208 @@ de-prioritized, off critical path); YAH SAT stage (c) (days-CPU class,
 gated on stage (b) and parent adoption). In-repo fast-leg check at
 filing: verify_certificates.py PASS (2 tower rows, 78 prime nodes,
 0.02s) from the FA route's evidence dir.
+
+## Grading block — scope-audit + walk prior-art fan-out (plan lemma_st_scope_and_walk_prior_art_fanout)
+
+Launch record graded against: width 3, wf_28ea50f6-254, 28.4 min, 686,155
+subagent tokens, 3/3 delivered, 0 errors (pin defect ELEVENTH
+reproduction: meta 'opus' x3, recorded rows claude-fable-5 uniform
+102/66/153). EXPERIMENT stood down whole per plan (gate_check artifact
+verified in tmp/experiment/; zero dispatch) — every row below is
+not-probed; probe candidates carried on each row. Reports (provenance
+until next launch reset): tmp/survey/scope_prior_art/01|02|03_*.md.
+
+- **st_free_charge_financing** — grade: WORTH A NODE (not-probed).
+  Welds the fan-out's two strongest L565 findings: (i) the ST-free
+  route's "chain factor ~0.66j" is UNSOURCED registry-wide (occurs only
+  in L416/L565 statements/evidence/doors; candidate sources fail: L535's
+  S_j is unexpanded tier-0 and g*-laden; runs<=gap gives 0.66j only on
+  the sliver and diverges on long-gap windows against the j^4 cap —
+  wedge ceiling ~j^{3+eps}/2 runs/window); (ii) the sliver: three
+  threshold constants under one display (r ~ j/log2 3 = 0.6309j <
+  Theta_eps = j/1.50658 = 0.6637j < g* ~ j/h_inf = 0.6642j, slope gap
+  0.00041267j exact), so the charged class strictly contains ST's
+  plausible stated class under EITHER reconstruction — on long-gap and
+  up-exit windows NEITHER charge route is currently financed. Posed
+  sub-problem: mint the gap-weighted census cap Sigma_g g N_j(g,
+  non-dipping, gap>Theta_eps) <= 2^j/j^3-shape (L341(iii)'s census is
+  already gap-resolved — the mint is a weighted summation), OR expand
+  L535's D3 weld to non-dipping gap = O(j), and re-pose the citable
+  form as the three-way split {gap>=g*}/{sliver: financed TODAY at
+  tier-1 L343(a) + definitions}/{residual}. Landing buys: hypothesis
+  (2)(ii) honestly financed on the full class — the composite's
+  primary honest leg. First probe (cheapest on the sheet, decisive):
+  j<=14 exhaustive L341-style census tabulating max-runs-per-window +
+  gap-weighted count vs 0.66j and 2^j/j^3. Filed as
+  routes/st_free_charge_financing/ under L565. sign-site: the +1
+  quartet from the audit — ONE convention +1 (charge/share endpoint,
+  G4-movable, must move coherently with L535's share constant) and
+  THREE theorem +1s (pin exponent 2^{E+1}>3^g strict by carry
+  positivity = the +1 of 3x+1; crossing surplus #up=#down+1; the carry
+  itself); no kill claimed — feeds L565's CONDITIONAL schema only.
+- **lemma_st_statement_absence** — grade: WORTH A NOTE (completed audit
+  observation; not-probed n/a). Lemma ST has NO statement in the corpus:
+  L536(vi) is a one-sentence charge quote whose FENCES decline g*'s
+  definition; the source door never names ST; provenance FORKED across
+  G3-door generations (L416's door: L383/far band; L565's door:
+  L358/entrance band); no _proof.md. G3 is a missing-statement gap
+  mistyped as a scope check — resolving it is an IMPORT/filing act.
+  Upgrade: the source-statement import settling the L358/L383 fork.
+  Filed as leads/lemma_st_statement_absence/ under L565. Door-facing
+  content (G3 re-type; proposed doors G-CHAIN-FACTOR, G-EXIT-TYPE,
+  G-DOMINATION-RESIDUE, G-EB-STRIP; the "comfort margin" sentence
+  re-grade) rides the digest — doors are the parent's pen.
+- **scope_table_verdicts** — grade: WORTH A NOTE (audit datum, inlined
+  in the two filings above). L343(a)/(c) + L330(a) MATCH at tier 1
+  (closed form recomputed on [2,2000) by the agent); L537 "everywhere"
+  OVERSTATED (down-only, corridor-only by its own fence); L538(ii)
+  exit-type/gap quantifiers UNSTATED (one-line source lookup,
+  load-bearing for the ST-free up-leg below 1e5); L539(c) quantifies
+  over a partition existing only in the source registry; L565's
+  source-caps defect row CONFIRMED against all four evidence dirs.
+- **board_composition_path_item9_correction** — grade: WORTH A NOTE
+  (named filing debt, parent-facing). The route's map item 9 carries
+  the G3 door's "fallback already financed" sentence, which the audit
+  shows overdrawn; the audit's re-priced 10-link map (report 01 §7:
+  gaps = chain-factor mint, ST import + split, G2 up-tail unchanged
+  widest, allocation/domination residue; contribution ends at FLOOR)
+  supersedes item 9's pricing. Rides the digest for the parent's map
+  pen; not executed in-corpus this pass (route map is
+  parent-consumed ground; additive correction there is the parent's
+  fold or next pass's debt).
+- **published_rebase_imports** — grade: WORTH A NODE (not-probed;
+  literature-verification-shaped). Three of four audited wallk clauses
+  reduce to published theorems + one-step bridges: L563(a) ONE-STEP
+  from Bernstein 1994 (2)/B-L (1.6) + Cor A.3 (truncation at the word
+  boundary; identification machine-verified by the agent, zero
+  mismatches, letters 1..5, tau<=5; both-signs scope STATED); L563(c)'s
+  congruence = Daudin-Pierre Thm 8 (arXiv-only; numerically confirmed
+  identical to gamma_w) hence ONE-STEP at journal level,
+  peel-as-algorithm + excess repair NEITHER; L564(1) ONE-STEP composite
+  (Krasikov (7) mod-9 trichotomy + Wirsching DCDS (1.2)-(1.4)).
+  L564(2) is the ONLY clause with no published statement found in six
+  primary texts — the estate's novelty weight concentrates there.
+  Posed sub-problem: execute the citation re-base (the half-page clock
+  dictionary + two-line difference identity for Bernstein; the D-P
+  window-coordinate dictionary with proofs re-checked — arXiv-only
+  fence) and run the three residual novelty checks (Wirsching DM148
+  small-sequences, A-L MC64-I, arXiv:1204.3904) before novelty
+  language hardens. Landing buys: published provenance on the estate's
+  critical path + the completed 2-adic object (tower limits) + kills
+  L564's wider-alphabet roadmap item at notation cost. Filed as
+  routes/published_rebase_imports/ under L563. sign-site tag:
+  SIGN-BLIND by construction (Bernstein/B-L formalism holds for the
+  whole family, +1 enters only as parameter b; Wirsching machinery
+  mirror-verbatim) — wall-priced, cannot alone kill, no kill claimed;
+  citation infrastructure, not an instrument.
+- **minima_growth_law** — grade: WORTH A NODE (not-probed;
+  experiment-shaped). Welds angle 03's import A+B with angle 02's
+  Berg-Kruppel model: pose the 3-adic LBH
+  min{rep_{3^tau}(gamma_w): off-stem binary} >= tau^{-C'}(3/2)^tau —
+  exact mirror of Rozier's published Lower Bound Hypothesis. Fresh
+  support read from the reports: L564(4)'s optimal pair sits AT the
+  average gap ((3/2)^55 = 4.84e9 vs 5e9; log_{3/2}(5e9) = 55.079);
+  committed minima within [0.30, 12.9] of (3/2)^tau over 35 depths;
+  equidistribution to 5 significant digits at tau = 21; retained-count
+  decay ~ 2/3 clean. Posed sub-problem (three legs, cheap first): (1)
+  c'(tau) boundedness over the committed table 2<=tau<=53 (+ extension
+  past 53) — bounded slowly-varying c' supports the ansatz, drifting
+  c' KILLS it as posed; (2) one-defect/F1 closed forms via the carry
+  telescope (L548's identity m(w)+5 = 3^{2k2+1}M supplies the 3-adic
+  half) + Archimedean/3-adic balancing -> unconditional tau-exponential
+  floor on that sub-family or the discrete-log obstruction with Rozier
+  (36) as its published name; (3) Berg-Kruppel (1998) predicted curve
+  vs the 52-row minima table (falsifiable even unbridged; uniformity
+  leg files heuristic-until-bridged). Landing buys: census certificate
+  at EVERY threshold simultaneously, floors f1_off_stem_census_floor
+  at every depth, exponential floor generator for
+  four_move_supply_weld. ANSATZ import, not proof import (Rozier's Thm
+  2.6 mechanism does NOT transfer: the drift term 3^tau 2^{-A} is
+  small precisely at the minima — matches L564(5)'s five subcritical
+  exceptions at tau=39-43). Filed as routes/minima_growth_law/ under
+  L564. sign-site: shape sign-blind; the stems, carry c_w, and witness
+  arithmetic consume the +1 (L563(b)'s Q_w >= 0 is the plus-side
+  datum); L34 one-liner answered — consumes mod-3^tau class arithmetic
+  the ghost lacks but outputs backward census facts, not forward
+  exclusions; wall-priced, no kill claimed.
+- **walk_prior_art_docket** — grade: WORTH A NOTE (completed reading;
+  files — a finished docket, not a probe placeholder). Both docket
+  halves DISCHARGED: NEITHER across the board for L564(2)-(5) in A-L
+  I/II/trees/2003, K-L 2003, Rozier LBH/parity-2019, bib sweep (A-L
+  II's printed one-directionality: "not adaptable to upper bounds");
+  angle 02's six texts clear L563(a)/(c), L564(1) as ONE-STEP-published
+  (rebase route above) and L564(2) as unpublished. THE HIT: Banerji
+  1996 (Cybernetics and Systems 27) publishes the walk map
+  (g^{-1}(6n+1)=8n+1, g^{-1}(6n+5)=4n+3 — identification with L564's W
+  checked arithmetically both ways by the agent) + the death
+  conjecture = half of walk_survival_reformulation's residual
+  equivalence; Banerji primary UNVERIFIED-AT-SOURCE (paywalled).
+  Citation obligations minted: walk map -> Banerji; minima-law shape ->
+  Rozier LBH; class-tree operator -> A-L trees §6; Mahler Z-number =
+  the published name of the one-orbit wall (Mahler 1968 on the corpus
+  shelf). Filed as leads/walk_prior_art_docket/ under L564 +
+  correction rider folded into walk_survival_reformulation in place
+  (its "targeted searches did NOT find" sentence contradicted at
+  annotation level). Still unfound anywhere: the survival-census
+  identity, stems-as-basin framing, the mod-3^tau census, L564(2).
+- **elka_average_import** — grade: WORTH A NOTE (not-probed;
+  ledger-only placeholder per the ladder law). Wirsching DCDS
+  (1.2)-(1.4) exact average + convolution split e_l = p_l * g_l:
+  extends the binary census to full-alphabet statements via published
+  convolution; floors reposition as "how much non-uniformity must
+  exist" (complement of star_1). Upgrade: any wallk ladder needing
+  full-alphabet counts (L563(g)'s binomial factor is the p_l slice).
+- **krasikov_floor_generator** — grade: WORTH A NOTE (not-probed;
+  ledger-only). Class-census x per-class integer mass (x^{0.48} —
+  cite no constant beyond 0.48 from this pass) compose to mass
+  statements; bridge nontrivial (re-index the Krasikov system by
+  walk-survival depth; the recursion consumes size).
+- **annealed_class_tree_operator** — grade: WORTH A NOTE (not-probed;
+  ledger-only). A-L trees §6's operator is the published annealed
+  form of the walk's class transfer; structural cite + owed
+  correction executed via the docket filing; opt-in upgrade: a
+  counting-measure bridge (quenched-vs-annealed) written on-ladder.
+- **al_recursions_census_strengthening** — grade: DEAD as posed. The
+  A-L I/II counting recursions bound tree counts from BELOW by printed
+  design ("not adaptable to upper bounds" — A-L II); a census
+  strengthening needs upper bounds on surviving-class reps. What died:
+  the direct-transfer version; the idea's salvage (report 03 §6.4)
+  is the annealed-operator bridge above — opt-in via that row's
+  condition, never via re-walking the recursions.
+- **bw_negative_map_lead** — grade: WORTH A NOTE (negative record, no
+  re-walk). No end-to-end path to L528 from Bernstein/B-L/Wirsching:
+  the only kill-shaped bridge (B-L p.3 Periodicity => no divergence)
+  is strictly upstream, partial-version-free, and GHOST-COMPATIBLE
+  (fails the L34 one-liner: predecessor-density instruments measure
+  the genuine tree, assert nothing off it); Wirsching's density
+  program self-declared logically independent. Quotable fence
+  sentence for wall pages: B-L "are not related to the 3x+1
+  Conjecture in any immediate way". Angle 03 likewise: no map-lead;
+  docking points recorded (imports -> f1_off_stem_census_floor,
+  four_move_supply_weld, walk_survival prior-art paragraph).
+- **attribution_hygiene_marks** — grade: WORTH A NOTE (riders,
+  executed in the docket filing where they land): endpoint-1 follower
+  formula is Crandall 1978/Böhm-Sontacchi per Goodwin's display —
+  Crandall UNVERIFIED-AT-SOURCE, cite no theorem number; L564 roadmap
+  item 4 re-points at the Wirsching-Goodwin complex; the estate's
+  excess pattern = Wirsching's coin capacities at different quanta
+  (one-line cross-ref situating L563(g)).
+
+CUT-AT-PLAN rows this pass (plan's recorded reasons, never merits):
+YAH stage (b) probe (EXPERIMENT stand-down under width-3 +
+heavy-REVIEW cap arithmetic; NOT dead — probe-queue head, opt-in next
+tranche/re-arm); width-4 variant adding a Psi-hunt/SC_HIRC angle
+(width-4 dense-brief ~$104 exceeds usable tranche with live REVIEW);
+angle-01 two-way split (one deep in-corpus agent suffices; width spent
+on the four-author docket); standing fences held un-redecided
+(Psi/family-cut F-A/F-B/F-C; windowed_coset_minima re-fan; MIN-GAP;
+YAH (c) SAT; phi_aff P2/P3; stewart dock; spray-dock).
+
+Ledger sanity this pass: all 3 angles delivered and graded — zero
+FAILED/NOT-EXECUTED rows; zero ungraded remainder from the fan-out;
+EXPERIMENT zero-dispatch per plan (all rows not-probed, probe
+candidates named per row). Filing debt carried forward: (a) korobov x
+sampled_seed_digit x parity_transfer_law compose mark and (b)
+funding_even_bank change-of-variables note (untouched ground this
+pass); (c) NEW: board_composition_path item-9 re-pricing (parent's
+fold or next pass).
