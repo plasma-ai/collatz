@@ -14,6 +14,96 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.5
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T08:52:17Z
+
+- **Iteration:** 70.5
+
+- **Central claim:** the staged five-module package at
+  `tmp/resolve/promote/odd_point_connector/` (ATTACK's
+  OddPointExtraction connector + CONVERGE's OddPointFullOrbit,
+  OrbitDivergence, L581OrbitInstance, L393ActualOrbits; 78 public
+  declarations) is a kernel-checked, statement-faithful concrete-orbit
+  connector: it renders the Syracuse odd-point extraction of actual
+  positive shortcut orbits, discharges the L393 fragment's disclosed
+  prose identifications (`L393Divergent` = divergent orbit, both
+  directions; the ι-indexed family instantiated on actual orbits),
+  instantiates L393(b)'s fakeDIV emptiness and quantified dip cost and
+  the L581-PI core's three orbit premises on actual divergent orbits,
+  proves the filed L683 row's second conjunct equivalent to its first,
+  and builds sorry-free on the standard trio with zero claim surface
+  (claims stay 27).
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  driver + purged-clone gate; CONVERGE's own re-gate script,
+  transcription probe, four negative controls, 304-start independent
+  Python re-derivation, and two kernel-decided concrete certificates at
+  starts ATTACK never used; RESOLVE's line-by-line source walk of all
+  1021 lines, fresh-clone landing gate at the exact final paths with
+  non-circular staleness control, 6/6 positive probes, 14/14 negative
+  controls, and the complete 78-declaration axiom sweep). This pass
+  attacked the remaining failure mode — statement drift — by
+  hand-transcribing at this seat, from the live ledger rows
+  (`math/lemmas.md` rows 320/358/466) and the Core map definitions
+  (never from candidate module text), five statements with all
+  connector vocabulary unfolded to `collatzT`/`syracuse`/`oddPart`/
+  `padicValNat`: the L393(b) quantified dip cost with the literal
+  `3 * Real.log 2` constant on the actual orbit's Syracuse odd points,
+  the fakeDIV emptiness on the same, the L683 odd-point/full-orbit
+  summability equivalence, the L325(a) unbounded⟺divergent word
+  bridge, and the disclosure-(ii) biconditional (orbit divergence IS
+  odd-point divergence). All five elaborate in RESOLVE's verified
+  landing clone (`tmp/review/ReviewProbe.lean`, output
+  `tmp/review/review_probe_output.log`, this seat's own run), and all
+  six probed faces print axiom closure exactly
+  `[propext, Classical.choice, Quot.sound]`. My own negative control
+  (dip-cost constant perturbed to `2 * Real.log 2`, a design distinct
+  from the attack's, CONVERGE's, and RESOLVE's controls) fails
+  elaboration with the printed mismatch showing the true
+  `3 * Real.log 2` — the probe discriminates
+  (`tmp/review/review_negative_output.log`, exit 1). Custody: the five
+  staged module files are `cmp`-identical to the landing clone's
+  installed copies; the package's `SHA256SUMS` checks 35/35 OK; the
+  tracked tree carries none of the five modules and `git status` shows
+  only the two entries present at PLAN (all three detached write
+  fences held). Definitional hunt at this seat found no break: the
+  redundant `_hDivergent` binder on the concrete dip-cost face is
+  weaker-than-provable presentational uniformity, honestly disclosed
+  and adjudicated KEEP by RESOLVE; the `decide +kernel` usage is the
+  documented kernel evaluator, not `native_decide` (forbidden-surface
+  scans empty on all five sources); the two sub-trio axiom closures
+  are subsets, which the audit accepts.
+
+- **Tier language:** kernel content verified in staged scratch, to be
+  filed this seat as plain declarations (zero claim surface — claims
+  27 unchanged, machine-confirmed on all three chains + my probe run);
+  no tier asserted from this seat; the L393/L581/L683/L325 rows' tier
+  cells untouched; never "kernel triple", never "tier 2". CONVERGE's
+  four supplementary modules carry Tier-0 author-recorded language
+  with RESOLVE's non-author source walk recorded beside them — still
+  Tier 0; the walk is a rung note, not a tier. No breakthrough claim
+  (concurring with CONVERGE §10 and RESOLVE §9: connector/interface
+  class, elementary orbit arithmetic and reindexing; nothing proves
+  divergence, bounds reciprocal mass, or moves FLOOR; no priority-≥8
+  radio owed).
+
+- **Fingerprint (addendum, computed after all writes):**
+  `96dd6b3b731b87b9dd88c958110981f28302483f`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 70.4
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
