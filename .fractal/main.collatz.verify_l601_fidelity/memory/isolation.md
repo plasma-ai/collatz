@@ -26,6 +26,13 @@ Independence section verbatim from here):
    read as the artifact.
 4. **Subscriptions.** `fractal radio subs --json` prints `[]`.
 
+## Later-iteration re-checks
+
+Each PREPARE re-runs all four checks and compares the merge-base literally.
+Latest re-check (85.2): all four green; merge-base unchanged at
+`e6870cdc2986eeecde8f1314de3e7c2674313b85`; worktree committed-clean with no
+merge commits; both pins resolve; subscriptions `[]`; no new inbox arrivals.
+
 ## Pin resolution
 
 Commissioning-parent directive `C076897E` identifies the PREPARE template's

@@ -7,13 +7,12 @@
 
 The core equivalence is semantically sound under the kernel's literal H1
 convention, and the `nu`, finite-digit, DIV*, realized-word H1, and L527-left-side
-renderings all survived. The whole fidelity claim nevertheless fails because
-the pd-free-word vacuity convention is material and undisclosed, the statement
-file instead says that the all-ones depth is the *only* junk convention, and
-three declarations offered as fidelity certificates do not exist in the frozen
-compiled surface. One of those absent declarations is also claimed by the
-commission's non-rendered-item inventory to render the card's H1-implies-DIV*
-note separately.
+renderings all survived. The two offered surface-reduction certificates and
+the separately rendered H1-implies-DIV* theorem also exist under their exact
+offered names in the frozen `Minimal.lean` module and have the required types.
+The whole fidelity claim nevertheless fails because the pd-free-word vacuity
+convention is material and undisclosed, while the statement file instead says
+that the all-ones depth is the *only* junk convention.
 
 This verdict is only the non-author statement-correspondence half of L601's
 tier-2 gate. It audits no derivation or proof and moves no tier.
@@ -28,16 +27,19 @@ Frozen mathematical surfaces read:
 - `math/g1_tower/L601_tape_infinitude_form/_index.md`;
 - `lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Statement.lean`;
 - `lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Fidelity.lean`;
+- `lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Minimal.lean` (certificate
+  declarations only);
 - the L601 row of `lean/Manifest.json`;
 - cited dependency surfaces
   `math/spine_potential/L527_g1_tower_kill/_index.md` and
   `lean/Collatz/SpinePotential/L527_G1TowerKill/Statement.lean`.
 
 The live dependency ledger was read, without merging, from
-`main.collatz:math/lemmas.md`. No proof source or `audit.md` was opened. Lean
-compiled the module imported by the named `Fidelity.lean` surface only so that
-declaration *types* could be queried; no proof term or proof correctness was
-inspected.
+`main.collatz:math/lemmas.md`. No dedicated derivation/proof module or
+`audit.md` was opened. The authorized `Minimal` certificate module contains
+theorem bodies, but it was read and compiled only to locate the three offered
+declarations and query their *types*; no proof term or proof correctness was
+audited.
 
 The pinned manifest contains exactly one L601 row, with pretty statement
 `Collatz.L527.statement ↔ Collatz.L601.TIFStar` and SHA-256
@@ -118,7 +120,7 @@ where the last predicate has the same eventual-always quantifier order as
 | Probabilistic/averaging heuristic used as proof | **Not applicable.** All load-bearing checks are definitional, exact algebra, theorem-type inspection, or exhaustive finite attack explicitly scoped as finite. |
 | Circular use of a Collatz-equivalent statement | **Passed.** L527 is the equivalence target, not a premise assumed true. The replacement realizer chain does not assume either side of the equivalence. |
 | Exceptional sets dropped from density arguments | **Not applicable.** There is no density argument. The pd-free stratum is instead exhibited explicitly below. |
-| 2-adic conjugacy misuse | **Passed.** Finite binary support is transferred to a natural seed only through `finiteBinarySupport_iff_exists_nat` and `realizes_of_nu_eq_nat`; no shift fact is silently transported to positive integers. |
+| 2-adic conjugacy misuse | **Passed.** Finite binary support is transferred to a natural seed through the frozen `realized_of_hasFiniteBinarySupport` certificate (itself typed in terms of the digit predicate); no shift fact is silently transported to positive integers. |
 | Finite verification cited beyond base-case coverage | **Passed.** The independent \(8190\)-word run is reported only as bounded attack evidence; the mathematical conclusions use exact definitions and displayed certificate types. |
 | Relaxed/averaged convergence substituted for an orbit | **Passed.** `DivStar` is `Tendsto divScale atTop atTop`; on realized words `divStar_iff_divergentOrbit` identifies it with L529's actual-orbit `Tendsto`. |
 
@@ -128,9 +130,9 @@ where the last predicate has the same eventual-always quantifier order as
 |---|---|
 | Model-class transport instead of entailment | **Not applicable.** No axiom-system classification is made. |
 | Infinite-family uniformity from finitely many cases | **Passed.** No universal conclusion is inferred from the harness. |
-| Consequence sentences are claim surfaces | **Failed.** The statement comment's “only junk convention” sentence is false as a disclosure claim, and the claimed separately rendered H1-implies-DIV* theorem is absent. |
+| Consequence sentences are claim surfaces | **Failed.** The statement comment's “only junk convention” sentence is false as a disclosure claim. The separately rendered H1-implies-DIV* theorem, by contrast, exists in the frozen `Minimal` module with the offered type. |
 | Sequence quantifiers carry inventory bounds | **Failed for disclosure.** The kernel deliberately ranges over every word but does not state whether a cofinal pd inventory is presupposed. On pd-free words the implication-form H1 is true; the recurrence-presupposing prose reading is false. |
-| Reproducibility notes are claims | **Passed after rerun, with one defect found.** All commands below were run. They reproduce the missing offered declarations and the exact-arithmetic checks. |
+| Reproducibility notes are claims | **Passed after rerun.** All commands below were run. The corrected Minimal-import probe resolves all offered declarations, and the exact-arithmetic and mutation checks reproduce. |
 | Verdict words spelled in full | **Passed.** The report uses `refuted-as-stated`, `fidelity-confirmed`, and `fidelity-defect` in full. |
 | Certified-bracket routines fail loudly | **Not applicable.** No numeric enclosure or capped certification occurs. |
 | Harness leg has a named failing input | **Passed.** Three mutation inputs were run and each exited nonzero with its first exact witness. |
@@ -142,25 +144,39 @@ pd-free-word boundary probe.
 
 ### Surface reduction
 
-The two exact offered names
-`Collatz.L601.realized_of_hasFiniteBinarySupport` and
-`Collatz.L601.tifStar_iff_canonical` are absent. A clean build followed by
-`#check` reports `unknownIdentifier` for each. Thus the offered certificate
-inventory is not faithful to the frozen surface.
+The frozen module
+`Collatz.G1Tower.L601_TapeInfinitudeForm.Minimal`, listed exactly once in
+the frozen manifest's module universe, contains the two exact offered
+declarations:
 
-The semantic reduction nevertheless survives through declarations that do
-exist. From finite support,
-`finiteBinarySupport_iff_exists_nat` gives \(n\) with \(\nu(w)=n\);
-`realizes_of_nu_eq_nat` makes \(n\) realize \(w\);
-`positive_of_divStar_of_realizes` gives \(1\le n\); and the two realized-word
-pins transfer DIV* and H1 to `DivergentOrbit` and
-`PdDepthsTendToInfinity`. Conversely, `realizes_wordOf`,
-`nu_eq_nat_of_realizes`, and those same iff pins send every L527
-counterexample back to a TIF* counterexample. Therefore off-realizer choices
-cannot alter TIF*'s truth, even though the named aliases are missing.
+```text
+Collatz.L601.realized_of_hasFiniteBinarySupport :
+  ∀ (w : Collatz.L601.Word),
+    Collatz.L601.HasFiniteBinarySupport (Collatz.L601.nu w) →
+      ∃ n, Collatz.L601.Realizes n w
 
-**Point verdict: `fidelity-defect`** (certificate naming/disclosure; the
-semantic reduction itself is confirmed).
+Collatz.L601.tifStar_iff_canonical :
+  Collatz.L601.TIFStar ↔
+    ∀ (n : ℕ), 1 ≤ n →
+      Collatz.L601.DivStar (Collatz.L601.wordOf n) →
+      Collatz.L601.WordH1 (Collatz.L601.wordOf n) → False
+```
+
+These types say exactly what the offered reduction claims. A TIF* violation
+has finite binary support, so the first certificate puts it on the natural
+realizer slice. The second certificate identifies the whole unrestricted
+TIF* proposition with its positive canonical-word restriction. Therefore
+rendering choices away from realizers cannot move TIF*'s truth value; there is
+no need to audit their semantics further.
+
+The names occur zero times in the two narrower Statement/Fidelity files
+because neither imports `Minimal`. That is module topology, not
+nonexistence and not a statement discrepancy: the docket did not assert that
+the declarations lived in either narrower file. A card-side kernel-fidelity
+block naming `Minimal` would improve discoverability, but no mathematical
+rendering repair is required.
+
+**Point verdict: `fidelity-confirmed`.**
 
 ### Attack point 1 — `nu`
 
@@ -262,7 +278,11 @@ There are two exact readings:
    \]
    It is false on every pd-free word.
 
-The literal expanded L527 sentence supports \(H_K\), so under that reading the
+The first is the literal kernel definition at
+`lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Statement.lean:185-187`;
+the second is the natural recurrence-bearing reading inherited from the
+card's positive-orbit discussion. The literal expanded L527 sentence supports
+\(H_K\), so under that reading the
 kernel is faithful. Under \(H_R\), the kernel has enlarged the hypothesis
 class and is not faithful. The L601 card never chooses between them for
 abstract words, while `Statement.lean:31-33` says the all-ones depth is the
@@ -318,20 +338,30 @@ TIF*, and re-prove the equivalence.
 
 The bank-direction/THEOREM U material and the finite template table are indeed
 absent from `Collatz.L601.statement`, as they should be. The H1-implies-DIV*
-note is also absent from the statement, but the claimed separate declaration
-`Collatz.L601.divergentOrbit_of_pdDepths` does not exist in the built frozen
-environment and occurs zero times in the two named statement-fidelity files.
-The repair is either to add and pin the theorem with the positive-integer
-hypotheses used by the card note, or to disclose the note as prose-only.
+card note is absent from that proposition but is rendered separately in the
+frozen `Minimal` module by the stronger declaration
 
-If the list is meant to inventory *all* non-rendered card material, it is also
-incomplete: the naive-form witness, the external \(\nu=\Phi\)/periodicity
-identification, measured evidence counts, and the finite table are prose or
-evidence claims rather than clauses of `Collatz.L601.statement`. The repair is
-to label the list narrowly as the three mission-relevant extras, or append the
-remaining non-rendered prose inventory.
+```text
+@Collatz.L601.divergentOrbit_of_pdDepths :
+  ∀ {n : ℕ},
+    Collatz.L527.PdDepthsTendToInfinity n →
+      Collatz.L529.DivergentOrbit n
+```
 
-**Point verdict: `fidelity-defect`.**
+(the card assumes \(n\ge1\), whereas the theorem shows that the H1 premise
+itself excludes the remaining natural boundary). Thus all three
+mission-relevant non-rendered items are classified accurately.
+
+The card also contains a naive-form witness, the external
+\(\nu=\Phi\)/periodicity identification, and measured finite evidence. Those
+are explicitly presented as a remark, prior-art/significance prose, and finite
+evidence rather than clauses of the corollary; they are not additional
+rendering choices for `Collatz.L601.statement`. Relative to the pinned
+corollary surface, the disclosure inventory is therefore complete. As a
+navigation improvement only, the card could name `Minimal` beside the
+separate H1 theorem.
+
+**Point verdict: `fidelity-confirmed`.**
 
 ## Weakest steps re-derived
 
@@ -350,12 +380,14 @@ arbitrary `tsum` default, and its prefixes converge to the card's residues.
 ### 2. Every possible TIF* counterexample is realized
 
 Assume `DivStar w`, `WordH1 w`, and finite support of `nu w`. The digit theorem
-gives \(n\in\mathbb N\) with \(\nu(w)=n\). The realizer theorem gives
-`Realizes n w`; DIV* rules out \(n=0\), so \(1\le n\). The realized-word iff
+gives \(n\in\mathbb N\) with \(\nu(w)=n\); equivalently, the exact frozen
+certificate `realized_of_hasFiniteBinarySupport` directly gives
+`Realizes n w`. DIV* rules out \(n=0\), so \(1\le n\). The realized-word iff
 pins then give a divergent orbit satisfying L527's H1. Conversely, from any
 positive divergent L527-H1 orbit \(n\), take `wordOf n`; its seed is \(n\),
-its support is finite, and the two iff pins give the TIF* hypotheses. This is
-the full semantic reduction promised by the missing alias names.
+its support is finite, and the two iff pins give the TIF* hypotheses. The
+frozen theorem `tifStar_iff_canonical` packages precisely this two-way
+localization.
 
 ### 3. The subtraction-free pd predicate is exact on realizers
 
@@ -383,7 +415,8 @@ Rerun from the workspace root:
 /usr/bin/python3 .fractal/main.collatz.verify_l601_fidelity/harness/l601_statement_attack.py --frozen-root .fractal/main.collatz.verify_l601_fidelity/tmp/execute/frozen --max-prefix 12 --blocks 5
 ```
 
-Printed output:
+Printed output (the final `EXIT_CODE` line is the capture wrapper's recorded
+exit status; the bare command prints the lines above it):
 
 ```text
 L601_STATEMENT_BYTES_SHA256=492502af52080dc13edd6cb513c71ee34559b7c72e30013bf0438fb8bfdeac86
@@ -418,6 +451,7 @@ RECURRENCE_REQUIRED_WORDH1=0
 PD_FREE_FAMILY_FRONT=PASS
 MUTATION=none
 HARNESS_RESULT=PASS
+EXIT_CODE=0
 ```
 
 The author's recorded route samples selected templates and nine seeds. This
@@ -440,16 +474,39 @@ Their captured outputs are respectively
 `tmp/execute/mutation_flip_carry_sign.out`, and
 `tmp/execute/mutation_require_pd.out` within this node directory.
 
-The missing-declaration attack is independently rerunnable:
+The three `OFFERED_NAME_*=0` lines in the canonical output count occurrences
+only in the two named Statement/Fidelity files (the harness source states this
+scope). They are file-topology observations and are not a declaration-existence
+test. The earlier Fidelity-only `unknownIdentifier` probe is withdrawn as a
+verdict carrier: it fails identically when the names exist in an unimported
+module.
+
+The corrected declaration probe imports the frozen Minimal module:
 
 ```text
-cd lean && set -o pipefail
-lake env lean ../.fractal/main.collatz.verify_l601_fidelity/tmp/execute/CheckOffered.lean
+cd lean &&
+lake build Collatz.G1Tower.L601_TapeInfinitudeForm.Minimal &&
+lake env lean ../.fractal/main.collatz.verify_l601_fidelity/tmp/audit/AuditCheckMinimal.lean
 ```
 
-It exits 1 and prints `unknownIdentifier` for all three offered names. The
-replacement declaration types are printed by the same command with
-`CheckL601.lean`.
+Fresh capture `tmp/execute/minimal_elaboration.out` prints:
+
+```text
+Build completed successfully (2078 jobs).
+BUILD_EXIT_CODE=0
+Collatz.L601.realized_of_hasFiniteBinarySupport : ∀ (w : Collatz.L601.Word),
+  Collatz.L601.HasFiniteBinarySupport (Collatz.L601.nu w) → ∃ n, Collatz.L601.Realizes n w
+Collatz.L601.tifStar_iff_canonical : Collatz.L601.TIFStar ↔
+  ∀ (n : ℕ), 1 ≤ n → Collatz.L601.DivStar (Collatz.L601.wordOf n) →
+    Collatz.L601.WordH1 (Collatz.L601.wordOf n) → False
+@Collatz.L601.divergentOrbit_of_pdDepths : ∀ {n : ℕ},
+  Collatz.L527.PdDepthsTendToInfinity n → Collatz.L529.DivergentOrbit n
+PROBE_EXIT_CODE=0
+COMBINED_EXIT_CODE=0
+```
+
+This leg fails if the frozen Minimal module does not build, an offered name
+does not resolve under the correct import, or an elaborated type differs.
 
 ## Dependency check
 
@@ -462,6 +519,11 @@ git show main.collatz:math/lemmas.md |
 
 The printed live rows record L601 proved at tier 0, L527 and L529 as open
 statement shells with no tier, L315 at tier 2, and L379/L577 at tier 1.
+The parent reference had advanced to
+`5b452fa9fb5e61463189df82519fdd0ab2ec0603` when this refresh ran.
+A scoped exact diff of these six rows against the freeze printed
+`ROW_DELTA=(none)` (`tmp/execute/ledger_delta.out`), so the live move changes
+none of the dependency facts used here.
 
 For contract item (e), there is no external load-bearing theorem premise in
 the proposition under audit. L527 is the identification target on the left
@@ -477,8 +539,11 @@ definitional-target exception. This report does not upgrade any row.
 The four checks were rerun by:
 
 ```text
-bash .fractal/main.collatz.verify_l601_fidelity/tmp/execute/run_independence.sh
+bash .fractal/main.collatz.verify_l601_fidelity/tmp/execute/prev/85.1/run_independence.sh
 ```
+
+(the script and its output were archived under `tmp/execute/prev/85.1/` when
+the repair pass began its own fresh capture set)
 
 and printed:
 
@@ -505,6 +570,34 @@ commit on the verifier branch. The first-iteration merge base was
 hash. The authoritative pin resolved, and `git archive` extracted the named
 card, statement, fidelity, and manifest files into this node's scratch; the
 L527 dependency surfaces were extracted by separate path-exact archives.
+`Minimal.lean` was read by path-exact `git show` at the same pin; before
+elaboration, `git diff <pin> HEAD --stat -- lean/` printed an empty diff with
+zero output bytes.
+
+The next PREPARE reran the four isolation checks before any repair work. Its
+command outputs were recorded as:
+
+```text
+HEAD=fc262c76622c104a4d6526c10de9b996bdc039a0
+BRANCH=main.collatz.verify_l601_fidelity
+GIT_STATUS=committed-clean
+MERGE_HEAD=absent
+MERGE_COMMITS_main.collatz..HEAD=(empty)
+MERGE_BASE=e6870cdc2986eeecde8f1314de3e7c2674313b85
+FIRST_ITERATION_MERGE_BASE=e6870cdc2986eeecde8f1314de3e7c2674313b85
+MERGE_BASE_LITERAL_MATCH=1
+AUTHORITATIVE_PIN_RESOLVES=e6870cdc2986eeecde8f1314de3e7c2674313b85
+TEMPLATE_PIN_RESOLVES=363fde285d4b853069cfe1c820ea5d7b50278498
+SUBSCRIPTIONS=[]
+```
+
+During the repair the parent reference advanced, but the fresh isolation
+capture `tmp/execute/outward_integration_check.out` printed verifier
+`HEAD=fc262c76622c104a4d6526c10de9b996bdc039a0`, parent
+`5b452fa9fb5e61463189df82519fdd0ab2ec0603`, and the same
+`MERGE_BASE=e6870cdc2986eeecde8f1314de3e7c2674313b85`, with no merge state,
+no merge commits, the pin resolving, and subscriptions still `[]`. Thus only
+the parent reference moved; nothing upstream entered this blind worktree.
 
 The subscription table was empty. One priority-9 parent message,
 `C076897E`, was read under the step's radio-first commissioning-directive
@@ -523,9 +616,12 @@ written. But the audit question also requires every junk-value and rendering
 choice to be disclosed. The pd-free vacuity convention is omitted and is
 contradicted by the statement comment's “only junk convention” claim; the
 continuum family above shows that the omitted stratum is large and satisfies
-the formal DIV*–H1 antecedent. In addition, all three named offered
-certificates are absent, making the separate-rendering disclosure false for the
-H1 note.
+the formal DIV*–H1 antecedent. The corrected Minimal-import probe establishes
+that all three offered certificates exist and have the required types, so the
+prior nonexistence ground is withdrawn; the surface reduction and
+non-rendered-item inventory are fidelity-confirmed. The surviving
+vacuity-convention seam alone is sufficient to refute whole-surface fidelity
+as stated.
 
 **Overall whole-statement verdict: `fidelity-defect`.**  
 **Overall verify-channel verdict: `refuted-as-stated`.**
