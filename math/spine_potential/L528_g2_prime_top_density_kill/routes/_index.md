@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T09:59:35Z
+updated: 2026-07-31T14:52:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -109,6 +109,14 @@ family by anchor coincidence -- and every finitary family cut dies
 on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion/]]: Open route on GAP A.  The exact regime is a valuation-rigid
+deterministic tail in the u-coordinate, its eventually periodic
+subclass is excluded at every period by an odd-denominator affine
+return argument, and in value coordinates the corner obeys exact
+2/3-adic valuation laws that kill the even-valuation subclass with
+an exact exit time.  The adaptive aperiodic exact bulk remains the
+gap.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
