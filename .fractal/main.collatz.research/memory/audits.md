@@ -1945,3 +1945,58 @@ HERE). Post-commit residual token, same command re-run after the commit:
 claim-bearing is committed). COMMIT verifies against the RESIDUAL token;
 the only post-token writes are this addendum and the memory folds, both
 inside the hash's exclusions (verified by re-running the command).
+
+## 5.20 (REVIEW, 2026-07-31)
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), REVIEW seat.
+**Timestamp:** 2026-07-31T19:17:11Z. **Iteration:** 5.20.
+
+**Central claim audited:** C2 / (SUPPLY-ZERO) — for every positive integer
+seed `n`, the supply coordinate `k_N = (n + h_N)/2^N` reaches the absorbing
+value 0 by `N_0 <= bit_length(n+1) + 2`, hence `y_N = n + h_N = 0` and
+`h_N = -n` on the whole tail — the walling brick under the iteration's
+DEAD-READING verdict on the `event_stream_cap` RC-cap route (L527 ladder),
+under the L528 floor-face supply-side consequence, and under the
+(IDENT-tail) form of the identification.
+
+**Verdict: SURVIVED** — not refuted by this pass. My own hand
+re-derivation, independent of all three records: (i) `h` moves only by
+`0, ±2^N` (five-row table re-derived from `A' = 3A` / `A' = A + 2^N` with
+canonical ranges — the row-4/row-5 split is exactly `q < M-1`), so
+`|h_N| <= 2^N` by induction from `|h_0| = 1`, giving `0 <= k_N < n/2^N + 1`
+and `k_N ∈ {0,1}` once `2^N > n`; (ii) the `k = 1` endgame: persistence
+only via the wrap row (`q = M-1`, `k' = (k+1)/2 = 1`), which sets `q' = 0`
+and `x'+1 = M'` odd, forcing an even letter with `q' = 0 < M'-1` (ordinary
+even row, `k'' = 0`) — `M' = 1` would force `x' = 0`, impossible on a
+positive orbit, and the wrap cannot refire (`q' = 0 = M'-1` iff `M' = 1`);
+(iii) `k = 0` absorbing (the `(k±1)/2` rows need `k` odd). Refutation
+angles tried and closed: canonical-division well-definedness; `k >= 0`
+(else `x_N + 1 < 0`); endgame refire; scope overreach (the filing kills
+the MECHANISM and retains the dictionary — the RC-cap statement itself is
+TIF*_min-equivalent and untouched); consistency with the scout's filed
+odd-step dichotomy (row 5 is an even-letter row — no contradiction).
+Fresh computation, this seat, printed output read: staged
+`evidence/main.py` from the promote package →
+`"verdict": "DEAD-READING"`, `report.json` digest `d83c6b41…` and
+`report.md` `12c168b3…` byte-identical to ATTACK's run.log and CONVERGE's
+independent rerun; `evidence/util/probe_residue_lock.py` →
+`"verdict": "RESIDUE-INCREMENT-OK"`, `residue_lock.json` digest
+`e21e08bd…` equal to RESOLVE's record; all four mutation controls firing
+(wrong-sign 18,965/19,134; shuffle first mismatch clock 238; probe M1
+947/952 reject; M2 pin data differs). Staged manifest 7/7 OK.
+
+**Secondary checks this seat:** (IDENT) walked by hand (the
+mod-`2^N` reduction + the strict bound from `q_N < M_N`, `A_N > 0` + the criterion
+`-h_N = R_N ⟺ h_N <= 0`); RESOLVE's witness `n = 2^61 - 27` verified by
+my own arithmetic (`C_2 = 1`, `A_2 = 5 = 3·(-1) + 4·2`, `q_2 = 2 = M-1`,
+wrap at even `w_2`, `h_3 = 3 > 0`, bit 3 of `n` is 0 since
+`n = 2^61 - 32 + 5`) — the refutation of CONVERGE's "coincide onward"
+clause is genuine, and the staged face carries the corrected local/tail
+forms. Chain shape: ATTACK (retry after an exit-143 kill; first attempt's
+product archived unread) → CONVERGE independent-division leg, all six
+claims HELD, two own-check corrections recorded → RESOLVE full-depth
+walks, one inherited overclaim REFUTED with witness, L528 consequence
+VERIFIED against the floor face's text, evidence-shape gap closed. Rungs
+honest throughout: candidate proof / computational evidence / partial
+result, tier 0 everywhere, no mint (L585–L586 untouched), no tier
+asserted anywhere.

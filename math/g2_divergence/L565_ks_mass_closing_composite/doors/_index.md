@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-27T13:29:45Z
+updated: 2026-07-31T19:45:37Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/doors
@@ -24,17 +24,20 @@ but their re-earned-tier consumption and the whole-composition
 adversarial pass remain open. Closing it needs the same orbit-run-decomposition
 object the source program's kernel spine identified.
 
-[[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope/]]:
-Open door (gap G3): Lemma ST -- the per-window dwell charge the primary route
-spends on every beyond-threshold non-dipping window -- has no statement
-anywhere in the corpus, and its provenance is forked across source-registry
-rows (L358 = L536 vs L383 = L538): a missing-statement gap, resolved by an
-import act, not a reading act. File ST's source statement with its window-class
-quantifier explicit (and L538(ii)'s exit-type/gap quantifier, the same registry
-read), settle the fork, then grade the scope extension. Until the import lands
-the composite's citable text consumes ST only as a named hypothesis on the
-crossing class, and the ST-free fallback's financing is itself open on the
-st_free_charge_financing route.
+[[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope/]]: Open door (gap G3, re-priced): Lemma ST -- the per-window dwell
+charge the primary route spends on every beyond-threshold
+non-dipping window -- has no reachable statement ANYWHERE
+(repo, git history, published record; the import act is dead as
+posed), but every displayed constant decodes exactly into
+Terras's admissible-word count, so g*(j) is definable IN-TREE as
+the census capacity crossing of L341(iii): the door's resolution
+is now a MINT act -- state and prove the ST candidate on the
+census, with its window-class quantifier explicit -- not an
+import. L538(ii)'s quantifiers cannot be imported either
+(orthogonal basis). Until the mint lands the composite's citable
+text consumes ST only as a named hypothesis on the crossing
+class, and the ST-free fallback's financing is itself open on
+the st_free_charge_financing route.
 
 [[g2_divergence/L565_ks_mass_closing_composite/doors/threshold_pinning/_index|threshold_pinning/]]:
 Open door (gap G4): the financing quotes one wedge-kill threshold from a family
