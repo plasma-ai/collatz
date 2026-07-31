@@ -48,6 +48,32 @@ updated: 2026-07-31T16:18:08Z
 
 ## Position
 
+- **RE-ARMED, on the record** (parent MANAGE, msg EA98D48A;
+  `max_cost` 300 -> 500 verified on disk in config): a fresh +$200
+  tranche = ONE width-5 fan-out pass (~$110 measured) + ONE
+  grade/filing pass (~$45 measured) + the $20 reserve + margin. The
+  wind-down that preceded the re-arm is complete: every surveyed
+  lead graded, the harvest filed in-corpus, the theta route entry
+  closed in place. **SCOPED LICENSE (consumed verbatim):** the
+  re-survey aims ONLY at the surviving oriented object —
+  (1) carry_spectrum_order_gaps' bridge and its NAMED RISK
+  (deep-spectrum near-target statistics proving as A-independent as
+  the bottom ladder; that risk is exactly the R3 crew's kill
+  condition, so a cheap survey/probe verdict there directly
+  de-risks the funded crew); (2) the published shelf on
+  order-statistic gaps of geometric/dilated spectra mod one modulus
+  (three-distance-theorem generalizations, Ostrowski-adjacent
+  spacing results) AT the literal-phase framing the lens tags
+  demand — the four-currency exhaustion stands, so any borrow names
+  its currency and re-proves on the bespoke structure. **TERMS:**
+  retire at return; this tranche is final absent NEW survey ground
+  exposed by this node's own graded rows; ledger terminal-clean at
+  return exactly as now held; the SURVEY seat-holding rule stays
+  binding on the fan-out. Context to read at the next PREPARE
+  merge: theta genre closed at the parent (eighth amendment, the
+  Q(t) >= N(t) walling brick); the R3 crew is at sea
+  (branch `main.collatz.g0.r3_pushforward`, pin 205a1e80) with this
+  node's falsifier sharpening in its seed intel.
 - Commission: G0 scout (third commission), parent/consumer
   `main.collatz.g0`. Target front: L526 (no nontrivial T-cycles,
   tier 2), the corner_window door's residue half.
@@ -107,18 +133,25 @@ updated: 2026-07-31T16:18:08Z
   tranche raise (575B7F49) is WITH MANAGE under the standing rule —
   ONE final filing/mining lap iff a priced lap + reserve fits,
   retire at return; no re-arm beyond tranche without new survey
-  ground. The next PLAN prices the final lap against this rule and
-  the recorded remainder; absent a fit, the iteration is
-  wind-down/handoff, not build.
+  ground. The $300-tranche go/no-go found NO FIT (usable-above-reserve
+  ~$17 vs $43.27 cheapest recorded shape) and the node executed the
+  full wind-down/handoff — then the parent RE-ARMED at return
+  (+$200, cap 500; see the RE-ARMED bullet at the top of Position
+  for the scoped license and terms). The licensed fan-out is live
+  again, re-aimed by the directive.
 - Parent adjudications CONSUMED (msg FF0C5A25) — binding filing
   facts: THETA GENRE CLOSED at the parent's deck (the overlap lemma
   proved census-free at (7,5); F_s(0)=1 gives Q(t) >= N(t)
   identically so Q<1 never beats emptiness; dual expansion dies on
   the T(k) squeeze; parent filed `leads/theta_phase_certificate`
   dead + the door's EIGHTH amendment barring normalized-kernel
-  aggregates — arrives on merge; this node's theta route entry reads
-  with that outcome, mechanism survives as the census-free emptiness
-  proof only). four_currency_exhaustion FILED BY PARENT — never
+  aggregates — not yet arrived upstream as of the last merge; this node's
+  theta route entry is CLOSED with that outcome on the record:
+  `routes/theta_quotient_phase_certificate/` now carries
+  `status: dead` with the closure section (normalization identity
+  Q(t) >= N(t), census-free overlap lemma at (7,5), T(k) squeeze on
+  the dual, reopen condition stated), mechanism surviving as the
+  census-free emptiness proof only). four_currency_exhaustion FILED BY PARENT — never
   double-file a copy from this branch. bilinear_gcd_strip stands
   worth-a-node with a filing condition: any filing states
   gcd(A,K)=1 explicitly (benign at the corner; certified at

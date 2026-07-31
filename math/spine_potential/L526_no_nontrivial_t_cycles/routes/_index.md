@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-31T17:00:37Z
+updated: 2026-07-31T17:24:06Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -162,14 +162,15 @@ vanishing-sums classification is the recorded published repair
 skeleton. Posed: rebuild the word-level R_d harness, repair the
 branch on the CJ/DZ skeleton; extend the scan.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate/_index|theta_quotient_phase_certificate/]]: Open route: the discrete-Gaussian theta quotient (Banaszczyk /
-Aharonov-Regev) evaluated AT the literal avoiding phase t = 0 -- the
-one published quantitative technology whose deciding quantity
-consumes the target coset. Toy-scale rational Q < 1 certificate
-computed exactly at a 46-dim (7,5) exemplar with planted-hit and
-twin controls. Posed: the per-translate overlap lemma (<= 1,730 source
-residues per signed coordinate translate) that would make the
-certificate non-enumerative.
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate/_index|theta_quotient_phase_certificate/]]: Dead route: the discrete-Gaussian theta quotient (Banaszczyk /
+Aharonov-Regev) evaluated AT the literal avoiding phase t = 0.
+Toy-scale rational Q < 1 certificate computed exactly at a 46-dim
+(7,5) exemplar with planted-hit and twin controls; the posed
+per-translate overlap lemma is proved census-free at (7,5). Killed
+by the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
+identically, so a Q < 1 certificate can never beat a direct
+emptiness proof -- the mechanism survives only as the census-free
+emptiness proof, never as an independent decider.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is

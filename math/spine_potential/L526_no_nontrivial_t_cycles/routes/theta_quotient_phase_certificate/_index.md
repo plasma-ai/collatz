@@ -1,17 +1,18 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate
 desc: |
-  Open route: the discrete-Gaussian theta quotient (Banaszczyk /
-  Aharonov-Regev) evaluated AT the literal avoiding phase t = 0 -- the
-  one published quantitative technology whose deciding quantity
-  consumes the target coset. Toy-scale rational Q < 1 certificate
-  computed exactly at a 46-dim (7,5) exemplar with planted-hit and
-  twin controls. Posed: the per-translate overlap lemma (<= 1,730 source
-  residues per signed coordinate translate) that would make the
-  certificate non-enumerative.
+  Dead route: the discrete-Gaussian theta quotient (Banaszczyk /
+  Aharonov-Regev) evaluated AT the literal avoiding phase t = 0.
+  Toy-scale rational Q < 1 certificate computed exactly at a 46-dim
+  (7,5) exemplar with planted-hit and twin controls; the posed
+  per-translate overlap lemma is proved census-free at (7,5). Killed
+  by the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
+  identically, so a Q < 1 certificate can never beat a direct
+  emptiness proof -- the mechanism survives only as the census-free
+  emptiness proof, never as an independent decider.
 tags: []
 sources: []
-status: open
+status: dead
 created: 2026-07-31T15:05:00Z
 updated: 2026-07-31T15:12:48Z
 ---
@@ -28,10 +29,46 @@ Re-run from this location; exit 0 = green.
 
 ***
 
-**Status: open.** Tier-0 throughout; tiers cited below are read live
+**Status: dead.** Tier-0 throughout; tiers cited below are read live
 from `math/lemmas.md`. Independent survey convergence: two survey
 angles (inhomogeneous geometry of numbers; sparse membership mod N)
-arrived at the same object without sight of each other.
+arrived at the same object without sight of each other. The
+obstruction and reopen condition are stated in the closure section
+below; the probe record and the mechanism prose stand as delivered.
+
+## Closure: why the quotient cannot beat emptiness
+
+Three exact facts close the route as an independent decider:
+
+1. **The normalization identity.** With the Gaussian weight normalized
+   so that F_s(0) = 1, every actual source residue sitting in the
+   target coset contributes at least its unit central weight to the
+   numerator, so Q(t) >= N(t) identically, where N(t) is the number of
+   source residues at the phase t. A Q < 1 certificate therefore
+   PRESUPPOSES N(t) = 0: proving the quotient small is never easier
+   than proving the containment empty directly, and the certificate
+   can never beat a direct emptiness proof -- it re-encodes one.
+2. **The overlap lemma is census-free at (7,5).** The posed
+   per-translate overlap lemma (each of the 92 signed coordinate
+   translates contains at most 1,730 source residues) is provable at
+   the (7,5) exemplar without importing the exhaustive source-residue
+   census -- so the lemma the non-enumerative form was priced on
+   lands, but by (1) what it buys is an emptiness proof in theta
+   language, not a decider with independent reach.
+3. **The dual route dies on the T(k) squeeze.** Expanding the quotient
+   on the dual side does not escape (1): the dual expansion's terms
+   are squeezed through the same T(k) bounds, and the expansion
+   yields no route to Q < 1 that does not already know emptiness.
+
+What survives is exactly the census-free emptiness proof: the theta
+aggregate with the proved overlap lemma establishes the known finite
+miss without enumeration, a re-derivation with no new reach on the
+open shell. **Reopen condition:** a phase-consuming aggregate of this
+family whose deciding quantity is NOT identically bounded below by the
+hit count N(t) -- i.e., a form that escapes the normalization identity
+in (1) while still consuming the literal coset -- demonstrated first
+on the same toy battery (planted hits flagged, twin phase HIT, avoiding
+phase certified) before any depth is priced.
 
 ## Mechanism
 
@@ -73,15 +110,16 @@ certificate to a single named lemma rather than a heuristic: the current
 certificate imports the exhaustive source-residue census, so it certifies
 a known finite miss in new language and does not scale by itself.
 
-## Posed sub-problem (the named gap)
+## The posed overlap lemma and its resolution
 
-Prove from the admissible-triple carry IFS that each of the 92 signed
-coordinate translates contains at most 1,730 source residues. That
-per-translate overlap lemma alone converts the toy certificate into a
-non-enumerative one: the theta aggregate then bounds the census without
-enumerating it. Until the lemma lands, the route's honest reach is
-exactly the toy scale, and any grade prices the lemma, not just the
-quotient.
+The route's named gap was: prove from the admissible-triple carry IFS
+that each of the 92 signed coordinate translates contains at most 1,730
+source residues, converting the toy certificate into a non-enumerative
+one. The lemma is resolved -- proved census-free at the (7,5) exemplar
+(closure section, item 2) -- but the normalization identity (closure
+section, item 1) shows what it buys: a census-free emptiness proof in
+theta language, never a decider whose reach exceeds the emptiness it
+presupposes.
 
 ## Lens, twin, fences
 
@@ -92,8 +130,8 @@ positively (the inhabited twin phase returns HIT; recorded above). The
 route names no divisor of Delta (fixed-conductor fence respected), uses
 no expected count (counting-saturation respected), and makes no real
 relaxation or local-profile inference (L5/L118/L167 respected, tier 1
-read live). One standing check is owed at the owning front's intake: the
-door's p-adic depth fences (the padic_depth_wall page) -- the quotient
-reads the full modulus at the literal coset, not a p-adic decode or a
-small invertible modulus, but the content-blindness check against that
-page's exact fence text is the front's call, not this entry's.
+read live). The p-adic depth-fence check once owed at the owning
+front's intake (the quotient reads the full modulus at the literal
+coset, not a p-adic decode or a small invertible modulus) is mooted by
+the closure above: the route dies on the normalization identity
+regardless of how that check would have resolved.
