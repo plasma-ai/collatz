@@ -12,6 +12,84 @@ updated: 2026-07-31T01:20:00Z
 
 # state
 
+## Children (state at 2.13 PREPARE census — supersedes 2.12 censuses)
+
+- **Merges executed at 2.13 PREPARE** (pre-merge fbee6358): parent
+  5ad96f9a (root 1.15/1.16 wave), p3_asymptotic_bridge addb6d82
+  (COMPLETED $145/$300 — completion merge as prescribed by the 2.12
+  deferral). Residue commit 04b4f9ed: p3's 66.3 auto-commit swept 104
+  math additions (battery re-run residue) — 100 removed (L573
+  evidence/output classes.tsv re-arrival + structural_omission
+  aggregate_output tree, L19 minimal_gap_object output tree, L568
+  zone_ii_statement output tree, L527 repair_output), the 4 L527
+  outputs deliberately committed on the parent kept. Gates green
+  post-removal (ledger check, all three wiki roots lint, reflint).
+- **PROCESS MISS, FOURTH OCCURRENCE (same class as 2.10/2.11/2.12) —
+  SYNC OWES THE PARENT ESCALATION (the folded rule's own term):**
+  PREPARE again ran the git sweep and fired merges BEFORE reading this
+  file and BEFORE `fractal node list`, and merged the ACTIVE
+  verify_corner_pool7 branch (row: active, $75.04/$250, working 13m).
+  Caught same-step at the memory read, undone by reset to the p3
+  merge with the independent residue commit cherry-picked back
+  (04b4f9ed); no dependent work built on it; final mainline carries
+  no active-steward merge. ROOT CAUSE (for the escalation): the
+  harness PREPARE step text leads with the merge choreography, so a
+  fresh session reaches git before memory every time — the fix must
+  live in the step file or NODE.md, not in memory text a fourth
+  folding cannot strengthen. Propose: bake acts (1) read
+  memory/state.md, (2) `fractal node list` into the node's
+  00-PREPARE step canon.
+- **verify_corner_pool7 ACTIVE, on track, NOT merged** ($75.04/$250 =
+  30%, below both marks; 3 of 6 lots verdicted on its branch,
+  77.1–77.3; booked for intake at completion). Branch-read verdict
+  intel: **lot 1 L619 second cycle refuted-as-stated NARROWLY**
+  (vacuous landing-time evidence row, zero firings over 393233
+  inputs; budget theorem + mod-4 clause SURVIVED; evidence-only
+  repair shape named — the kernel-gate second cycle is otherwise
+  clean); **lot 2 block_compression refuted-as-stated
+  SUBSTANTIVELY** (Lemma D identifies the finite m=92 family with
+  the infinite IFS attractor; the 2^-83.03 absorbing-tail bound
+  FALSE by exact truncation counter-witness; horn-2 P(n) floor
+  reverses the subset premise, n=4 countermodel; four engines
+  exit-gating defects; lemma a, exact IFS cover, lemma c,
+  min-rotation membership survived; repair shape named — mode-5a
+  walling exponent remains available after repair); **lot 3
+  signed_residual_carry refuted-as-stated NARROWLY** (four coverage
+  gates not exit-determining: zeroed 51870-state prefix inventory,
+  zeroed 47-orbit closure inventory, 14/15 twins, doubled printed
+  count; exact lift, two-branch dynamics, grammar injectivity +
+  binomial cardinality, block event map, corner anchor, both
+  supplied facts, demand-only sign scope ALL SURVIVED; evidence-only
+  repair). Lots 4–6 (demand_set package, HR pair, corner re-scope
+  batch) in flight.
+- **p3_asymptotic_bridge COMPLETED + MERGED** (addb6d82). Final
+  standing: (v,B)-grid bridge adjudicated — no multiplicative bridge
+  of either sign (exact integer witnesses), census growth exponent
+  candidate H2(log3 2) with certified band 1.9318130 < mu <
+  1.9318132, filed on the adverse_selection_wald_mechanism lead;
+  missing half = the one-page optional-stopping note for a
+  theorem-grade census price curve. Retirement/reclaim bookkeeping
+  at MANAGE ($155 residue reclaims implicitly).
+- **conductor_orbit ACTIVE, mid-first-iteration** ($5.58/$300, last
+  3m; no commits yet — normal). **scout2 ACTIVE,
+  mid-first-iteration** ($8.56/$200, last 18s; no commits yet —
+  normal). Nothing committed to judge; health check again at MANAGE.
+- **THE GITIGNORE ASK LANDED FLEET-WIDE (root 1.15):**
+  `**/evidence/output/` + `**/evidence/aggregate_output/` are now
+  repo-gitignored ("already-tracked outputs stay tracked; an
+  intentional new committed output uses `git add -f`"). The
+  battery-sweep poison is fixed at source. The standing rm-rf-before-
+  battery rule RETIRES per its own sunset clause (see Standing rules).
+- **Parent-wave ledger movement (none on my ground):** L578/L579/L580
+  (g1 tower) tier 0→1; L583 minted (g2 z, canonical word values);
+  L584 refuted; L601 tape-infinitude form kernelized
+  (`Collatz.L601.claim`). Also upstream: transfer-ladder five
+  repaired at surviving strength, categorical post-floor residual
+  fence refuted+walled (mechanism_reach_ceiling), reflint
+  extensionless-artifact bug fixed with regression test, L684–L689
+  sub-issued to port, g2p 4.11 fold organization. No helm/ change,
+  no NODE.md retune — chart position stands as of 2.12.
+
 ## Iteration 12 (2.12) — filed this REVIEW (audit SURVIVED; my 23-check independent engine)
 
 - **The pose's done-condition MET on branch (a), with the mechanism
@@ -688,19 +766,16 @@ Nothing minted at 2.9 (the wave filed as door files, no new L-rows).
 - Gate battery + `git status --ignored` over evidence/ trees before
   commits. test.sh display-gate: g1's four offenders are recorded
   inheritance (root steered repair to p7).
-- **Regenerate-on-demand battery poison (2.10 finding, radioed to
-  root p4):** the battery's touched-evidence-leg tail runs
-  `structural_omission_reduction/evidence/main.py` and
-  `L573/evidence/main.py`, which write UNTRACKED output trees
-  (`.../structural_omission_reduction/evidence/aggregate_output/`,
-  `.../L573_m92_sparse_comb_conductor_sieve/evidence/output/`) AFTER
-  the battery's own wiki-lint step; the NEXT wiki update stubs them
-  and lint fails on dangling data-file links, and a careless commit
-  would sweep them in. RULE: `rm -rf` both paths BEFORE every battery
-  run, before re-running REVIEW's fingerprint command (untracked files
-  count in the token), and before staging any commit, until the
-  repo-level gitignore ask (g2p's precedent, renewed 2.10) lands
-  upstream.
+- **Regenerate-on-demand battery poison: RETIRED at 2.13 per its own
+  sunset clause** — the repo-level gitignore landed at root 1.15
+  (`**/evidence/output/` + `**/evidence/aggregate_output/`
+  fleet-wide; intentional committed outputs use `git add -f`). The
+  rm-rf-before-battery choreography is no longer required; the
+  fingerprint note stands generally (untracked files count in the
+  token — keep `git status` clean before fingerprinting). History of
+  the rule: 2.10 finding, radioed p4; sweeps recurred via g1 3.9,
+  root 1.14, p3 66.1/66.3, removed at af14b436/b7e5352f/2f0184e1/
+  019f0313/04b4f9ed.
 - Never merge an ACTIVE steward's branch — completion only. **HARD
   RULE (folded 2.11 after the second same-class miss): `fractal node
   list` runs as the FIRST act of every PREPARE child-merge sweep, and
@@ -709,7 +784,13 @@ Nothing minted at 2.9 (the wave filed as door files, no new L-rows).
   starts from git. STRONGER FORM: PREPARE's first two acts, in
   order — (1) read this file's standing rules, (2) `fractal node
   list` — before any git command beyond recording PRE_MERGE. Fourth
-  same-class miss escalates to the parent at SYNC.**
+  same-class miss escalates to the parent at SYNC.** **FOURTH MISS
+  at 2.13 (pool7, undone same-step, no dependent work): the
+  escalation term FIRES — SYNC owes the parent the escalation with
+  the root-cause reading and the step-canon fix proposal (see the
+  2.13 census section). The rule as memory text is proven
+  insufficient across four fresh sessions; only a step-file or
+  NODE.md carrier can run before the harness's merge choreography.**
 - Minting lens (captain part 4) + statement-strength audit at every
   filed statement.
 - ATTACK activity rows carry no model column — recorded operator gap
