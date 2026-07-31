@@ -86,7 +86,23 @@ updated: 2026-07-29T15:16:23Z
   the wider probe-bounds run is quoted in page prose as the wider
   deterministic run with its flags named.
 
-## Fan-out burn — width-4 moved-corner recording (NEWEST; price from this)
+## Fan-out burn — width-3 pincer-levers recording (NEWEST; price from this)
+
+- Width 3, opus-pinned/fable-served (pin defect SIXTH reproduction: calls
+  pinned model 'opus' + effort 'max', all four transcript files —
+  3 agents + 1 runtime auto-retry — recorded claude-fable-5 uniform),
+  theory+machine-check briefs, one literature-heavy: 48.5 min wall,
+  643,829 subagent tokens, 3/3 delivered, 0 errors, one runtime
+  auto-retry on angle 01 (interrupted mid-run, fresh agent restarted the
+  angle and delivered — the retry cost rides the recorded total).
+  SURVEY-step total ≈ $60–63 (launch + polls + 3 report reads + weave)
+  — the retry pushed a nominal ~$45–50 width-3 toward width-4 cost;
+  price width 3 at ~$50 clean / ~$63 with one retry. Poll windows again
+  metered the burn ($9.5 and $16 spikes as rounds landed); scratch dirs
+  appeared mid-run as the liveness signal.
+
+## Fan-out burn — width-4 moved-corner recording (superseded by the width-3
+## row above for forward pricing of small widths; keep for width-4)
 
 - Width 4, opus-pinned/fable-served (pin defect FIFTH reproduction: meta
   'opus' ×4, 220 recorded rows claude-fable-5 uniform), theory+literature

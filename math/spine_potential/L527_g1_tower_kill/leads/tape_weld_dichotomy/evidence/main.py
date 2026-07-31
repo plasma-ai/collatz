@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Evidence leg for the tape_weld_dichotomy lead (tier 0).
 
-Runs the three independent checkers beside this driver (`weld_dichotomy.py`,
-`band_run_route.py`, `lane_closure.py`) and requires every one of them to exit 0
+Runs the five independent checkers beside this driver (`weld_dichotomy.py`,
+`band_run_route.py`, `lane_closure.py`, `repair_checks.py`,
+`lift_freedom_and_band_sign.py`) and requires every one of them to exit 0
 with `RESULT PASS`, zero failures, the recorded check-count floors, and every
 required named check present.
 Exit-determining: any missing PASS, any FAIL line, any nonzero child exit, or
@@ -39,9 +40,9 @@ MODULES: dict[str, tuple[int, tuple[str, ...]]] = {
     "band_run_route.py": (
         6,
         (
-            "N3(i) the principal coset's full-period run bound EXCEEDS every "
-            "ladder band length",
-            "N3(iii) rung j=3: prefixes landing in the PRINCIPAL coset",
+            "N3(i) the principal-orbit run bound (governing the minus-sheet "
+            "words) EXCEEDS every ladder band length",
+            "N3(iii) rung j=3: prefixes landing in the coset",
             "N3(v) VERDICT",
         ),
     ),
@@ -52,6 +53,27 @@ MODULES: dict[str, tuple[int, tuple[str, ...]]] = {
             "N4(ii) coherence: X_j === -3^{K_j-K_{j+1}} X_{j+1}",
             "N4(iii) unwinding the twist returns exactly prefix compatibility",
             "N4(iv) exhaustive at A=19",
+        ),
+    ),
+    "repair_checks.py": (
+        5,
+        (
+            "R1 omitted rule: all 256 outputs are valid lifts",
+            "R2 omitted rule: membership in {1} is exactly",
+            "R4 finite-prefix identity",
+            "R5 old sequence dichotomy fails",
+        ),
+    ),
+    "lift_freedom_and_band_sign.py": (
+        18,
+        (
+            "F2 for every prefix set S and nonempty proper F, some rule "
+            "detects exactly S",
+            "S3 NO prefix with Xhat in the principal coset <2> has an "
+            "all-zero band",
+            "S5 the -1-in-<2> rung table",
+            "V1 the all-zero-band prefixes are exactly the words with "
+            "nu < 2^{A_prev}",
         ),
     ),
 }

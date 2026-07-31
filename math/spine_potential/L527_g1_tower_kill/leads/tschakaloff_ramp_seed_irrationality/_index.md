@@ -6,7 +6,10 @@ desc: |
   and a self-contained candidate proof (specialized 2-adic Tschakaloff
   lemma, certificate 3^89 < 2^144) gives irrationality for the whole
   even-AP family plus eventual-tail shifts -- the first explicit
-  DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+  DIV*-and-H1 family carrying TIF*'s conclusion; the collapse and the
+  proof's algebra are parity-free in the increment, extending the
+  covered family to every integer increment including the canonical
+  L614 witness word, gated behind the same audit. Candidate only: the
   posed sub-problem is the non-author audit; novelty unresolved.
 tags: []
 sources: []
@@ -73,6 +76,47 @@ DIV\*-and-H1 (positional criteria of L577, tier 0 read live). A
 refutation-first author-chain audit found no fatal gap
 ([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/audit|the audit]]);
 it is not a fresh-context non-author review.
+
+## The integer-increment extension (odd increments; the canonical word)
+
+The collapse and the candidate proof's algebra are parity-free in the
+increment. For ANY depth schedule and constant gap `g` the seed obeys
+the universal display (one telescoping from the block cocycle
+`C⁺ = 3^d C + 2^N(3^d − 2^d)`; verified 2-adically mod `2^{2400}` on
+non-AP in-window schedules and mod `2^{3000}` on AP cases):
+
+    −ν(w) = 1 + (2^g − 1) · Σ_{u≥0} 2^{g·u} · (2/3)^{O_{u+1}}   (in Z_2),
+
+the Mersenne carry factoring out of the entire seed globally; and for
+`d_i = c·i + b` with ANY integer `c ≥ 1` this collapses to the single
+Tschakaloff value `ν = −1 − (2^g − 1)(2/3)^b·T_Q(2^{b+c+g}·3^{−(b+c)})`
+with `Q = (3/2)^c` — the even-increment case `c = 2a` is the family
+above, and `c = 1` covers the canonical supply-side witness word of
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614]] and
+L601's evidence template, which the even-AP family excludes. A
+refutation-charged re-walk of the whole derivation chain at general
+`c` (collapse, denominator clearing, unique-minimum 2-adic valuation,
+Archimedean height, rationality contradiction, tail transport, and the
+L577 positional membership) finds no parity use: with `q₁ = 3^c`,
+`q₂ = 2^c`, `e = v₂(q₂) = c > 0`, both asymptotic coefficients acquire
+the same factor `c`, which cancels, leaving the identical integer
+certificate `3^89 < 2^144`. Exact checks: twenty AP collapses at
+`1 ≤ c ≤ 5` at 512-bit 2-adic precision (a deliberately wrong increment
+changes every value) and twenty-four independently constructed
+odd-increment integer forms, all integral with exactly the predicted 2-adic
+valuations. Standing unchanged, stated loudly: the extension stands or
+falls exactly with the base derivation — it does not discharge, and is
+gated behind, this entry's posed fresh-context non-author audit; on
+survival the covered family includes the canonical witness word, and
+the candidate conclusion there would be the first proved-candidate
+non-integrality (indeed irrationality) of that word's seed — per-word,
+never the class (link 4's transfer gap is untouched). A companion
+exchange display prices what any measure-strength version would buy:
+a finite 2-adic irrationality measure `μ` on a fiber family forces the
+sub-par deficit ceiling `δ₂(w, K) ≤ (1 − 1/μ)·K + O_c(1)` on the
+fibers — the currency the deficit-weighted operator's high-deficit
+sector consumes
+([[spine_potential/L527_g1_tower_kill/routes/deficit_weighted_census/_index|deficit_weighted_census]]).
 
 ## The chain to the kill
 

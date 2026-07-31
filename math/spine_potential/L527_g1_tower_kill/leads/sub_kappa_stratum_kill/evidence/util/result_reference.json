@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "arithmetic": "exact Python integers",
+  "bounds": {
+    "max_seed": 4096,
+    "max_word_length": 15,
+    "max_N": 12,
+    "max_steps": 5000,
+    "max_seconds": 120.0
+  },
+  "word_rows_checked": 65534,
+  "bijection_verified_through_N": 15,
+  "escape_cutoffs_checked": 45756,
+  "factor_instances_checked": 83459,
+  "growth_steps_checked": 209133,
+  "skipped_after_repetition": 3396,
+  "skipped_without_escape_in_bound": 0,
+  "sharp_cutoff_collision_witness": {
+    "seed": 55,
+    "N": 8,
+    "tau": 18,
+    "x_tau": 350
+  },
+  "elapsed_seconds": 0.277371916003176
+}

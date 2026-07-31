@@ -30,12 +30,12 @@ MUTATIONS: dict[str, tuple[str, str, str, str]] = {
         "good = (1 < D < (1 << A)) and X == D and gcd(X, D) == 1",
         "(d) seed-1 prefix",
     ),
-    # inflate the principal coset's minimum, killing the run bound
+    # inflate the principal orbit's minimum, killing the run bound
     "band_run_zmax": (
         "band_run_route.py",
         "    zmax_principal = D.bit_length() - 1          # floor(log2 D), m(C) = 1",
         "    zmax_principal = D.bit_length() - 40         # floor(log2 D), m(C) = 1",
-        "N3(i) the principal coset",
+        "N3(i) the principal-orbit",
     ),
     # flip the coherence twist's sign
     "coherence_sign": (
@@ -43,6 +43,34 @@ MUTATIONS: dict[str, tuple[str, str, str, str]] = {
         "        rhs = (-twist) * numerator(wb, A2, K2) % mod",
         "        rhs = twist * numerator(wb, A2, K2) % mod",
         "N4(ii) coherence",
+    ),
+    # invert the omitted rule's target bit
+    "omitted_target_bit": (
+        "repair_checks.py",
+        "        target = w0",
+        "        target = 1 - w0",
+        "R2 omitted rule",
+    ),
+    # delete the nonnegative tail term in the repaired finite-prefix identity
+    "tail_identity": (
+        "repair_checks.py",
+        "                        rhs = pow3(c) * P * (1 + Eprime) + P * tail",
+        "                        rhs = pow3(c) * P * (1 + Eprime) - P * tail",
+        "R4 finite-prefix identity",
+    ),
+    # swap the governing orbit back to orbit(b) -- the sign defect itself
+    "band_sign_swap": (
+        "lift_freedom_and_band_sign.py",
+        "    mb, mnb = orbit_min(b, D), orbit_min(-b, D)",
+        "    mb, mnb = orbit_min(-b, D), orbit_min(b, D)",
+        "S1 z_max(+b/D)",
+    ),
+    # break the freedom construction's modular inverse
+    "freedom_inverse": (
+        "lift_freedom_and_band_sign.py",
+        "inv = pow((1 << A) % D, -1, D)",
+        "inv = 1",
+        "F1 (A,K)=(8,5)",
     ),
 }
 

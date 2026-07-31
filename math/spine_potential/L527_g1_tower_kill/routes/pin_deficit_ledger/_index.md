@@ -7,14 +7,17 @@ desc: |
   gap-1 face; telescoped, the floor is par minus the deficit, and the
   deficit dictionary (mantissa-side deficit = seed-side coset-minimum
   deficit to O(1)) compresses the horn's gap-1 face to one scalar
-  sequence's growth. Two posed sub-problems: deficit rigidity under the
-  lift cocycle, and the sqrt(log2 3)-shell occupation law. Lead
+  sequence's growth. The lift recurrence is solved in closed form (the
+  affine increment law — THEOREM U at address level) and the deficit
+  dichotomy plus chain-lift pruning reduce the open sub-problem to the
+  single-branch exit problem (deficit rigidity in steering-capacity
+  form), with the sqrt(log2 3)-shell occupation law as companion. Lead
   language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:35:00Z
-updated: 2026-07-30T15:48:08Z
+updated: 2026-07-30T19:44:12Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger
@@ -25,8 +28,10 @@ updated: 2026-07-30T15:48:08Z
 cone-certificate dynamic program (52,407 transitions, uniform floors
 14 to 300 bits, 30 par-deflation checks in [-8,0], both mutations
 firing), the two bounded adaptive deficit hunts (901,632 transitions,
-max deficit 19 bits, no 32-bit event) with their JSON records, and
-the exact cocycle form of the open obstruction.
+max deficit 19 bits, no 32-bit event) with their JSON records, the
+exact cocycle form of the open obstruction, the increment-law and
+chain-lift probes with their records, the exact borrowing witness,
+and the 31.4M-state window-tree starvation exhaust.
 
 ***
 
@@ -121,30 +126,100 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    designed schedules, and no eight-hit run was found; a beam survival
    is computational evidence only, never a tail bound.
 
-5. **GAP (the posed sub-problem; owner: this front). The deficit
-   rigidity theorem.** The exact open form (the cocycle display, full
-   derivation at
+5. **CANDIDATE LEMMA CLUSTER (the increment law and the borrowing
+   dichotomy — the gap's asked-for first object, delivered; machine
+   faces green, owes a one-page adversarial walk of the five short
+   proofs).** The setting is the cocycle display (full derivation at
    [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/evidence/output/obstruction_form.md|obstruction_form.md]]):
    at a fixed prefix with `M = 3^O` and `q = (C_N + 2^N)·2^{−N} mod M`,
-   the next-block pins are `p_d = q·2^{−d} mod M` as the depth varies —
-   a short orbit segment of multiplication by `2^{−1}` mod `3^O` — and a
-   large deficit at threshold `k` is exactly this segment hitting the
-   low interval `{1, …, 2^{bitlen(M)−k} − 1}` during the admissible H1
-   window `d ∈ [d_prev + 1, ⌊(5d_prev + 2)/3⌋]`; after the block both
-   modulus and target lift by the exact non-stationary cocycle
-   `O⁺ = O + d`, `C⁺ = 3^d C + 2^N(3^d − 2^d)`. Repeated large deficits
-   are therefore a shrinking-target problem for this exact cocycle — not
-   independent samples, not fixed-modulus equidistribution. **Posed:
-   control the short admissible `2^{−1}`-orbit segment uniformly under
-   the lift recurrence (deficit rigidity — bound `|δ_{u+1} − δ_u|` below
-   par-rate on H1-forced hop shapes), or exhibit a lift invariant that
-   makes repeated low visits possible (the enemy family, which would
-   file as the new witness).** Blind search past the executed 901,632
-   transitions has low value (the target's random-model frequency is
-   ~`2^{−32}` per transition); the increment law of the lifted target
-   address is the first object to derive.
+   the next-block pins are `p_d = q·2^{−d} mod M`, and after the block
+   both modulus and target lift by `O⁺ = O + d`,
+   `C⁺ = 3^d C + 2^N(3^d − 2^d)`. What the lift recurrence actually is,
+   in closed form (derived twice independently, in two coordinate
+   systems that agree exactly; `evidence/util/probe_increment_law.py`,
+   389 random general-gap transitions + all 83 realized-orbit blocks of
+   27/703/26623 + a 46-block ramp to a 2,012-bit modulus, carry-sign
+   and dropped-`2^N` mutations firing everywhere):
 
-6. **GAP COMPANION (sub-target b; same owner). The √(log2 3) shell.**
+   ```
+   q⁺ ≡ 3^d·2^{−(d+g)}·q + (1 − 2^{−g})     (mod 3^{O+d})
+      ≡ (3^d·q + 2^d)·2^{−(d+1)}  at g = 1  —  THEOREM U at address level:
+   ```
+
+   the map `(q, O) → (q⁺, O + d)` is an AFFINE skew product over the
+   schedule with universal additive constant; no fresh arithmetic
+   enters the address recursion, and all non-algebraic content sits in
+   the canonical representative's size (the deficit) and 2-adic digits.
+   Structure delivered with it, each exactly checked: the **one-stream
+   law** (a window's pins are nested truncations of ONE 2-adic stream
+   `−q⁺·3^{−(O+d)}`, so the designer's per-block steering capacity is
+   `≤ log₂|window|` bits and correlated — never `|window|` independent
+   samples); the **deficit dichotomy** (any reset caps the next deficit
+   at the fresh ceiling `d' + 1`; above it the pin is an exact integer
+   quotient and the deficit splits; super-ceiling entry forces the
+   `−3^{−d}` coset family — L596's minus-side classes at conductors
+   moving with the schedule, the wall resource in coset vocabulary —
+   and accumulated deficit is UNBANKABLE: one reset destroys the
+   stock); the **borrowing theorem** (within a super-ceiling run the
+   pins are the literal mantissa orbit of the integer
+   `x_a = 2^{d_a}·p_a − 1`, the word's depths forced letter-for-letter
+   to that orbit's valuations, the deficit growing at exactly par rate;
+   hence any `c·par` deficit tail with `c > 2/3` is realized by a
+   single positive integer — TIF* economics restated with an explicit
+   threshold, never a new reduction); and the **chain-lift pruning**
+   (`evidence/util/probe_chain_lift.py`, elementary proof + 41,309
+   chain pairs exhausted: same-window threshold hits at separation
+   below threshold are exact 2-power multiples forming one geometric
+   chain, and under the gap-1 lift every SHALLOW chain member's next
+   address lands in the top half of the lifted modulus — deficit `≤ 1`
+   — so only the deepest member can continue the super-ceiling
+   sector). Enemy-side control, staked on witnesses: finite borrowing
+   runs are constructible by 2-adic aiming wherever the prefix supply
+   is not window-starved (exact exhibit in
+   `evidence/output/borrowing_witness.json`: prefix depths
+   `(1, 4, 6, 3, 5)`, pin `424630669 ≡ 2445 (mod 2^{12})`, run
+   `(3, 4, 5)` with deficits `2 → 6 → 13`, borrowed integer
+   `3397045351` realizing the run at `g = 1`, forced crash verified) —
+   while the pure H1-window tree is starved: the exhaustive window
+   tree through 31,394,102 states
+   (`evidence/output/starvation_level12.json`) contains exactly ONE
+   inheritance entry, at-ceiling, dying immediately — the window's
+   forced depth growth is itself the starvation mechanism.
+
+6. **GAP (the posed sub-problem, restated at its post-dichotomy
+   position; owner: this front). The single-branch exit problem —
+   deficit rigidity in steering-capacity form.** By link 5 the
+   shrinking-target problem splits: everything above the fresh ceiling
+   is exact integer Syracuse (all-points, word-rigid — no measure
+   content), everything below is bounded by the current depth and
+   unbankable, and the high-deficit sector is ONE surviving branch per
+   window (chain-lift pruning). What remains open is exactly:
+   **derive a uniform contraction/exit estimate for the one surviving
+   high-deficit branch of the affine address cocycle — equivalently,
+   the steering-capacity statement: for every state reachable by a
+   gap-1 H1-window prefix and every `j ≥ 1`, the number of `j`-block
+   window continuations whose canonical pin rep lies in any fixed
+   residue class mod `2^Λ` is at most
+   `K·max(1, Π_u |window(d_u)|/2^Λ)` — or refute it by a witness word
+   steering its own stream into `Λ` prescribed digits at
+   capacity-beating cost (the aiming template of link 5's enemy
+   control; any such witness is machine-checkable against the filed
+   probes).** Proved on any positive-density hop class, super-ceiling
+   blocks have density zero on every designed H1 word, deficit growth
+   is `o(par)`, and link 4's dictionary excludes integer seeds on the
+   gap-1 DIV*∧H1 face — the arithmetic-injection fragment gap g1
+   names. An unconditional borrowing-length bound at ALL deficits is
+   the horn itself (link 5's borrowing theorem shows why nothing
+   cheaper closes it); the conditional structure is the true shape.
+   The AGGREGATE form of the same input — a θ-weighted recurrent-exit
+   law, strictly weaker than uniform rigidity — is posed on
+   [[spine_potential/L527_g1_tower_kill/routes/deficit_weighted_census/_index|deficit_weighted_census]]
+   (one gap, two sufficient conditions; the routes cross-consume).
+   Blind search past the executed 901,632 transitions retains its
+   recorded low value; the structure above, not search, is the
+   frontier.
+
+7. **GAP COMPANION (sub-target b; same owner). The √(log2 3) shell.**
    The pin's local germ — the single-hop floor
    `m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)`, reading only
    `(d, g, d')`, irreducible to `R_ℓ` — is a bank-LEVEL floor in the
@@ -168,7 +243,7 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    positive-density occupation input any consumer of the cone
    certificates owes.
 
-7. **HELD — the terrain the route poses against (the gap-1 phase
+8. **HELD — the terrain the route poses against (the gap-1 phase
    diagram; exact certificates in the evidence pack).** One parameter,
    the growth ratio `ρ ~ D_{u+1}/D_u`, with the per-hop drift identity
    `ΔH = L3·D − D' − 1 + κ` at `g = 1`: `ρ > 5/3` — pd terrain does not
@@ -221,3 +296,23 @@ drift instead of the prefix's sizes, which is what turns a provably
 vacuous floor into par-sized certificates on the H1-cheap class; whether
 the printed literature contains the late-window aggregation is not yet
 checked and rides any mint pass as an obligation.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — route rank 3 on this shell's ladder,** behind the
+tape-currency lanes: the coset/S-unit closure relocated the surviving
+demand load to the integrality address, and this route's currency is
+clearance-side. The graded assets are the seed-free 3-adic mantissa pin
+(link 3), the corridor word bound (`m_0 ≥ 2^3438` at 13 hops, link 7's
+corridor), and the deficit dictionary `δ_3 = δ_2 + O(1)` (link 4). The
+two posed sub-problems (deficit rigidity, link 5; the √(log2 3)-shell
+occupation law, link 6) and the single-branch exit problem beside them
+are spawn material, never this front's own pose. Consumption condition:
+compositions with the door's demand law price in clearance currency
+only — no positional or finite-window instrument may consume this route
+(L600's obstruction corollary).
+
+**ADOPTED-note — the single-hop √L3 pin.** The single-hop floor
+`m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)` with its `ρ = √(log2 3)`
+shell boundary (link 6) is adopted as an instrument-shelf entry;
+consumption is gated on this route's rank.
