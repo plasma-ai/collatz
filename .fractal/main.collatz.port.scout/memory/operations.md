@@ -91,17 +91,65 @@ files exist in `plans/` — reconcile PLAN pricing from `fractal node
 activity` rows plus this page's measured figures, and read plans directly
 from the `plans/` directory.
 
+## PREPARE-brief calibration (spot-check misses)
+
+One recorded miss class: "route named, outsized evidence payload unnamed" —
+a deltas brief covered a new upstream route (L528
+`parity_quota_extinction`, 208-line page) but not its 167,433-line
+committed `evidence/util/results.json`, the largest single file of that
+merge. Upstream terrain (g2p's pen; util-classified, not `out/`), so no
+scout action — but the spot-check should keep sizing evidence payloads
+separately from the pages that carry them. Radioed to the parent at
+priority 3 when found. A recurring pattern here is canon-revision evidence
+for the operator, never a license to re-pin mid-run.
+
+## Evidence re-derivation from ledger figures (worked; reuse)
+
+When filing debt cites scratch artifacts a later sweep's reset destroyed,
+the ledger's inlined figures suffice to re-author evidence from scratch —
+the census convention lives in the committed engine (deep-regime domain =
+odd y <= (D-1)/2^ceil(log2 ord_D(2)); diagonal membership = local
+membership + pairwise reduced-dlog compatibility, the committed
+membership_engine pattern), and a reproduction that matches the recorded
+figures exactly confirms the convention. Both E-4 witness censuses
+reproduced EXACTLY this way (47,532 and 1,023,613 values). CAVEAT: one
+recorded figure (the 2,476/2,500 mutation count) used a convention that
+did NOT survive — when that happens, supersede with a reproducible
+mutation carrying the same verdict and record the supersession in the
+ledger, never file an unreproducible number. Fresh factorizations via
+scratch Pollard rho + embedded PM1 tables, product- and order-checked in
+the committed script.
+
+## EXPERIMENT cap behavior (calibration point)
+
+A HARD dollar cap written into the plan is honored by the codex line: the
+Q-2 A/B probe pair ran with independent verification and a deterministic
+full rerun, and the optional probe C was dropped with an explicit
+not-probed block rather than risk the guard — cap-honoring confirmed as
+the observed behavior, with the summary written probe-by-probe as the
+canon demands.
+
 ## Standing state
 
-Graded ledger current in memory/leads.md; both sweeps' provenance and the
-open FILING DEBT (P-2 sharpening, P-5 sharpening, E-4 route filing) live
-in its provenance blocks — the ledger is the source of truth for what is
-filed vs owed. P-2/P-5 stand as routes on L568's ladder (evidence green)
-with fresh consequential marks (law refuted at imprimitive cells;
-growth-law obligation deletable). The first sweep's artifacts are
-archived at tmp/archive_deep_regime_sweep/ (byte-verified); tmp/survey/
-and tmp/experiment/ hold the synthesis sweep's reports and probe record
-until the next launch resets them — the ledger inlines or cites
-everything decisive, so a reset loses nothing durable beyond
-this-iteration provenance. EXPERIMENT needs a hard cost cap in its own
-brief (calibrated: ~+17% overshoot on the codex line).
+Graded ledger current in memory/leads.md; FILING DEBT (1)–(6) is CLEARED
+— the ledger's FILING RECORD block carries each item's corpus path, and
+the ledger is the source of truth for what is filed vs owed. On L568's
+ladder now stand: routes extreme_deep_finite_alphabet and
+structured_strata_closure (both sharpened in place, evidence green),
+NEW routes imprimitive_telescope (fiber-product identity, censuses
+re-derived exactly) and omega_pair_lemma (corrected five-event base
+catalog pinned), and NEW lead anchor_lift_budget (N5 witnesses pinned).
+The next PLAN is free to fan out; queued poses: the N^II synthesis
+(P-2 x P-5, both routes sharpened to the pose's wanted state) and the
+reduced-conductor order-import gap (CV1-fenced, factor-aware angle
+only). Q-2's re-posed probe: joint diameter + bad-head distance at
+(149,94), then the recurrence/quotient obstruction hunt. E-5's epsilon
+lemma is owed re-committal (β_k definition and sweep died with reset
+scratch; filed at recorded strength on the P-5 route). The first
+sweep's artifacts are archived at tmp/archive_deep_regime_sweep/
+(byte-verified); tmp/survey/ holds the ESS sweep's reports,
+tmp/experiment_adopted/ its probe record, tmp/experiment/ the Q-2 probe
+record — the ledger inlines or cites everything decisive, so a reset
+loses nothing durable beyond this-iteration provenance. EXPERIMENT
+needs a hard cost cap in its own brief (calibrated: ~+17% overshoot on
+the codex line; a HARD cap is honored — see the cap-behavior section).

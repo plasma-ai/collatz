@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T05:03:20Z
+updated: 2026-07-31T09:21:27Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -26,6 +26,15 @@ read as the hyperbolic plane -- the strip coordinate is the walk's height, the
 lambda ledger IS the horocycle coordinate, and the periodic-core realizer of
 the walls is the walk's boundary fixed point; the two-register master frame in
 which machine and geometry are one object. Tier-0 lead material, not probed.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget/_index|anchor_lift_budget/]]: The translated-window quantifier settles negatively: the initial
+t = 0 anchor family is not exhaustive, because a corpus-internal
+enemy -- the N5 anchor family with offset t* = A_k + A_{k-1} - 2 --
+produces anchors with growing lifts and a moving-coefficient
+diagonal law no fixed-coefficient count sees.  Any composed
+window theorem must carry an anchor-lift budget as an explicit
+hypothesis.  Design input for the window-demand owner, exact
+witnesses at both licensed rungs.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/antipode_dlog_forcing/_index|antipode_dlog_forcing/]]:
 Open lead: g0's L349 antipode law is the corpus's only proved pointwise
