@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T00:39:57Z
+updated: 2026-07-31T02:32:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -103,6 +103,15 @@ the source bank is exponential in the landing depth. Elementary +
 effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Dead lead, kept for its obstruction: no gap-financed H1 word sits
+below the kappa complexity slope -- unbounded zero-gaps beside H1's
+unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
+factors), so the would-be sub-kappa witness class of long-gap
+constructions is empty and the unbounded-gap face of the multi-zero
+floor question resolves at floor 2, above the 19/10 single-zero
+floor. Reopens only for bounded-gap multi-zero shapes, which are a
+different idea. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)

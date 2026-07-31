@@ -211,10 +211,17 @@ Tract 65 machinery, in corpus hands per the L579 source-pass lead) —
 applied per THEOREM-U hop instead of per cycle. On the `m̃ = m̃'` and
 `m = 3^r` faces the hop form is homogeneous
 (`Λ = (d'+g)·log 2 − d·log 3 ∈ (0, 2^g/(3^d·m))`): the computed CF of
-`log2 3` replaces the generic 14.3-measure and caps `d` with constant
-`a_max + 2 ≈ 10^5`-scale (the champion table's computation reached
-`q > 10^{103139}`) instead of `360·d^{13.3}`, for all `d` below the
-computed range. On the general face the form is INHOMOGENEOUS with
+`log2 3` replaces the generic 14.3-measure and caps `d` with the
+certified partial-quotient constant instead of `360·d^{13.3}`, for all
+`d` below the certified range. Parity correction, load-bearing for any
+parity-blind window use: the printed champion table (Simons–de Weger
+§6.2, reaching `q > 10^{103139}`) tracks EVEN-INDEX champions only —
+its `a_max = 104,733` is the even-index maximum; the certified
+all-parity maximum over the same range is `a_{169725} = 698,813`
+(6.7×), per the certified 229,484-term stream on
+[[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor]]
+— consume the champion STEP LAW there (per-window `a_{K+1} + 2`), never
+one printed `a_max`. On the general face the form is INHOMOGENEOUS with
 constant `β = log(m̃'/m̃)` — de Weger's inhomogeneous lattice reduction
 applies PER MANTISSA PAIR `<= M`: finitely many reductions, each
 shrinking the Matveev-scale ceiling `D*(M)` to a

@@ -58,27 +58,36 @@ carry-differential addresses. Ghost-killer: the branching differential
 siblings. Non-collision (no envelope-vs-complexity read); H1 in the
 TENDING form throughout.
 
-## Test program (graded steps)
+## Test program (graded steps; steps 1–2 largely discharged in closed form)
 
-1. **Census.** At the wall's sqrt schedule to `K = 64–90`, enumerate
-   choice prefixes at the first `m` filler slots (`m ≈ 12–20`), compute
-   exact cylinder residues per branch, and tabulate branch-wise
-   least-cylinder-representative floors. Density entropy is constant
-   across the family while subword entropy varies with the choice set —
-   any measured dependence of the floor distribution on choice-set
-   entropy at fixed density is the first subword-entropy-axis
-   realizer-floor data on record (the published lower-bound hypothesis
-   prices floors by density entropy only).
-2. **Structure.** Derive the Lopez–Stoll-type exact series for
-   `ν(w(c))` with the choice bits explicit — their Theorem 1 technology
-   is the only printed exact-seed computation on a structured class;
-   the family's band rotation produces the same convergent-denominator
-   shape `3^p − 2^q`, with choice bits as finite exponent
-   perturbations. Deliverable: closed-form carry differentials at
-   choice sites.
+The census-and-series halves of this program are now obtained as law on
+[[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors]]:
+the realizer floors are closed-form —
+`M ≥ F_i = ((2^{D_i}−1)2^{r_i} − T_{r_i})/3^{O_i}` at every block head,
+band-pinned to `log₂F_i ∈ (D_i − γ, D_i]` — and they are ENTROPY-BLIND:
+rigid and rich branches carry identical floors on the same schedule, so
+the floor distribution does NOT depend on choice-set entropy at fixed
+density (the answer to step 1's posed question is a law, not a data
+table; on fast schedules the floors diverge and exclude every branch
+unconditionally). The carry differentials at choice sites are exact
+single monomials: flipping filler slot `j` of a block `(D, m)` changes
+the block carry by `2^{D+1+3j}·3^{m−1−j}` — step 2's deliverable
+without the series.
+
+1. **Census (residual scope).** The subword-entropy axis is dead at the
+   floor level (entropy-blind law above); what remains census-worthy is
+   the LINGERING face only (`D_i ≲ log₂r_i`), where the floors stall
+   and branch-wise least-representative data is still the first data of
+   its kind.
+2. **Structure (residual scope).** The Lopez–Stoll-type exact series
+   for `ν(w(c))` remains the printed handle for the full 2-adic seed
+   (the floors bound realizers, never compute seeds); choice bits enter
+   as the monomial differentials above.
 3. **Law candidate.** "No branch is eventually integer-compatible" as a
    rigidity statement about the explicit IFS, testable branch-by-branch
-   to finite depth in exact arithmetic. Honest price: a slice of the
+   to finite depth in exact arithmetic — on the fast face this is now
+   the audited form of the band-return floor law; on the lingering face
+   it remains open. Honest price: a slice of the
    open half of the Bernstein–Lagarias periodicity territory (per
    [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]);
    the value is the minimal terrain, the printed handle, and the new

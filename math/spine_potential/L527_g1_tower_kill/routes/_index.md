@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T00:41:01Z
+updated: 2026-07-31T02:19:45Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -26,6 +26,18 @@ an exact one-block carry/reset recursion — the full statement,
 proof, and evidence now live at L577. This entry keeps the route's
 posed sub-problem and its falsification condition.
 
+[[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
+M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
+from THEOREM U and the band alone -- so sup F_i = infinity excludes
+every positive-integer realizer: an unconditional, entropy-blind
+TIF*-shaped kill of the whole family (rigid and rich wall words alike)
+on every schedule with limsup(D_i - log2 r_i) = infinity. The residual
+demand concentrates onto the lingering face D_i <~ log2 r_i, where
+the block-composed S-unit identity and the Corvaja-Zannier
+free-integer-multiplier import are the standing instruments.
+Candidate pending adversarial audit; audit surface named. Tier 0
+throughout.
+
 [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,
 and the demand fragments as held links; the demand rate law
@@ -37,8 +49,11 @@ live board onto L527's own ladder. Lead language throughout.
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
 H1 word -- implies TIF* on the whole class, hence L527 whole via L601,
 every stratum at once. Two jaws fix the currency: the H1-guard class is
-exponentially small (<= 2^{(3/5)N + o(N)} legal prefixes -- candidate
-lemma E3'), while factor entropy is FULL on the class (the de Bruijn-gap staircase
+exponentially small in its one true form -- the pd-terminated witnessed
+window count G_V, sharp at 3/5 (candidate lemma E3'(ii)-R; the
+extendable-prefix and fixed-V readings are refuted with machine
+certificates and kept as fences) -- while factor entropy is FULL on the
+class (the de Bruijn-gap staircase
 W_dB certifies entropy 1 inside DIV* AND H1), so no
 subword-complexity instrument can carry the law -- and the counting instruments
 saturate exactly at the break-even h(1+c) = 1 (occupancy closure E2).

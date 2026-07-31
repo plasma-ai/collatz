@@ -5,8 +5,11 @@ desc: |
   Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
   H1 word -- implies TIF* on the whole class, hence L527 whole via L601,
   every stratum at once. Two jaws fix the currency: the H1-guard class is
-  exponentially small (<= 2^{(3/5)N + o(N)} legal prefixes -- candidate
-  lemma E3'), while factor entropy is FULL on the class (the de Bruijn-gap staircase
+  exponentially small in its one true form -- the pd-terminated witnessed
+  window count G_V, sharp at 3/5 (candidate lemma E3'(ii)-R; the
+  extendable-prefix and fixed-V readings are refuted with machine
+  certificates and kept as fences) -- while factor entropy is FULL on the
+  class (the de Bruijn-gap staircase
   W_dB certifies entropy 1 inside DIV* AND H1), so no
   subword-complexity instrument can carry the law -- and the counting instruments
   saturate exactly at the break-even h(1+c) = 1 (occupancy closure E2).
@@ -50,25 +53,85 @@ meaning), is H2-clean (no depth quantifier; H1 enters as class
 membership in the TENDING form via L577(E)), and dies on the L34 ghost
 at `R_N` (the ghost has no lifts, residues, or atoms).
 
-## Jaw 1 — the guard-class counting ceiling (candidate lemma E3′)
+> **TARGET Q-io (posed; the weaker form that still kills).** There is
+> `ρ < 1` such that every `w ∈ DIV* ∧ H1` has `Δ_{N_t}(w) ≤ ρN_t` along
+> `w`'s pd-exit horizons `N_t → ∞`.
 
-> **E3′ (candidate lemma).** (i) Frequency face: every weak-\* limit of
-> the empirical measures of an H1 word has measure entropy `≤ 3/5`
-> (free text letter-frequency `≤ 3/5`; runs and pads carry zero entropy
-> per letter; refines to `≈ 0.577` under the DIV\* density floor).
-> (ii) Counting face (load-bearing): the number of guard-legal length-`N`
-> prefixes at depth floor `V` is `≤ 2^{(3/5)N + o(N)}` uniformly in
-> `V ≥ V_0(N)`.
+Q-io suffices: a terminating tape has deficit slope 1 at EVERY horizon,
+so a ceiling along any infinite horizon sequence already contradicts
+termination — and the pd-exit horizons are exactly where the repaired
+counting jaw applies (the seam lemma below), so Q-io aligns both jaws
+on one horizon sequence at no cost in strength.
 
-Mechanism: between consecutive pd anchors the suffix-score maximum is
-attained at the next anchor, so every free letter lives within
-`(3/2)·d` of it with linearly tapered run depths — the `3`-per-depth /
-`2`-per-step exchange of `B = 3a − 2r` read as a counting tax
-(`3/5 = (3/2)/(5/2)`). The gap-attainment step is machine-checked:
-25,074 gap-anchor comparisons over 200 randomized guard-legal staircase
-words, 0 violations. The one design obligation is the finitisation of
-the tail predicate to a prefix grammar — the seam named on
-[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]].
+## Jaw 1 — the guard-class counting ceiling (candidate lemma E3′(ii)-R)
+
+The counting face survives in exactly one form, and the two natural
+alternatives are refuted with machine certificates — the false forms
+are kept below as fences.
+
+> **The grammar (the finitisation, made exact).** For `V, N ≥ 1`, the
+> pd-terminated witnessed guard grammar is
+> `G_V(N) := { u ∈ {0,1}^N : u_{N−1} = 1`, and every position `k`
+> outside `u`'s final maximal 1-run with depth `a_k(u) ≤ V` (0-letters,
+> `a_k = 0`, included) is outscored within `u`: `∃ j ∈ (k, N)` with
+> `B_j(u) > B_k(u) }` — depths and scores positional per L577's run
+> law; one-sweep form: with `D_N := −∞`, `D_k = max(3a_k, D_{k+1} − 2)`,
+> demand `3a_k < D_{k+1} − 2` at every such `k`. All demands are
+> internal to `u`; the only exemption is the final run (zero-entropy,
+> `log₂N` bits).
+
+> **E3′(ii)-R (candidate lemma; one page from L577 vocabulary).**
+> (a) *Ceiling*: `|G_V(N)| ≤ 2^{(3/5)N + 2H(2/(V+1))N + log₂N + O(1)}`
+> (`H` binary entropy); hence `|G_{V(N)}(N)| ≤ 2^{(3/5)N + o(N)}` for
+> ANY `V(N) → ∞`, however slowly. Method: canonical-record parse +
+> bijective compression into a 3/5-rate self-delimiting code — the
+> structure lemma gives (i) no records hide between record anchors,
+> (ii) between consecutive records the suffix max is attained at the
+> next record (gap-attainment, here a three-line theorem), (iii) the
+> whole inter-record gap, pads included, is shorter than `(3/2)·d_next`
+> (an unoutscored even time would be a depth-0 record), so every word
+> is letter-for-letter at most 3/5 window.
+> (b) *Seam*: for any word `w` with no depth-`≤V` record past `s₀`,
+> every window `w[s, e(ρ))` from a block exit `s > s₀` to a later
+> record-anchor exit lies in `G_V` — the suffix maximum of a non-record
+> time is attained inside such a window, so witnesses come free. H1 in
+> the TENDING form supplies `s₀(V, w)` for every `V` (L577(E)) and
+> pd-exit horizons recur (L577(F)): **every H1 word presents
+> `G_V`-legal windows at infinitely many horizons.** Against
+> merely-unbounded depths the seam is FALSE (shallow records recur and
+> windows never purge) — the quantifier discipline bites exactly here.
+> (c) *Sharpness*: `c(V) := lim_N log₂|G_V(N)|/N` exists, exceeds `3/5`
+> at every fixed `V`, and decreases to `3/5`; the value is attained
+> inside `DIV* ∧ H1` (growing-staircase family, ones-density 0.7,
+> windows of length `(3/2)(d − 2log₂d)` with run-capped free content).
+
+**The false forms (fences; both machine-certified).** (1) The
+extendable reading — "`u` is legal iff `u` extends to a class word" —
+counts `2^N` EXACTLY: the giant-run rescue appends `0 1^D` with
+`D > (5/3)N + 2V` and a growing staircase, rescuing every binary
+prefix (exhaustive 4096/4096 at `N = 12`, `V = 5`). Corollary: the
+prefix entropy of `DIV* ∧ H1` is 1 — the prefix twin of W_dB's
+factor-entropy exhibit below. Any consumer reading "guard-legal
+prefix" extendably is consuming a false statement. (2) The
+fixed-`V` constant is false: capped Perron measurements give
+rigorous lower bounds `c(1) ≥ 0.7543`, `c(2) ≥ 0.6856`, `c(3) ≥
+0.6483`, `c(4) ≥ 0.6257`, `c(6) ≥ 0.6071` — all strictly above `3/5`,
+with excess decaying `≈ 0.3·2^{−0.9V}`. The `V → ∞` clause is
+load-bearing, and any rate `V(N) → ∞` suffices.
+
+The exchange rate is unchanged: `3/5 = (3/2)/(5/2)` of `B = 3a − 2k`,
+the `3`-per-depth / `2`-per-step tax, is where the `+1` (via the run
+law) prices the count. The prior 25,074-comparison staircase census is
+subsumed: it verified the gap-attainment step — now a three-line
+theorem — with its "judged on the first half" convention an unnamed
+form of the pd-termination; the evidence-grade harness for this jaw is
+the `G_V` battery (cross-validated membership implementations, exact
+`|G_V(N)|` tables, capped-Perron rates with saturation reporting, and
+the 4096/4096 rescue fixture as the false-form control). The seam
+named on
+[[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]
+is discharged by (b) at the price of the windowed quantifier — which
+Q-io absorbs for free.
 
 ## The currency exhibit — W_dB (factor entropy is FULL on the class)
 
@@ -83,7 +146,10 @@ class**, any instrument premised on "H1 words are factor-entropy-poor"
 is pre-refuted, and the entropy-side law must be denominated in
 deficit / class-mass, never subword complexity. (The frequency-currency
 tax of E3′(i) and this factor-currency fullness are consistent: the
-guarded zones grow, so rare factors cost nothing.)
+guarded zones grow, so rare factors cost nothing.) The prefix-side
+twin: the prefix entropy of the class is 1 (the giant-run rescue,
+fence (1) above) — neither factor nor prefix entropy of `DIV* ∧ H1`
+can carry a law; only witnessed-window mass can.
 
 ## The saturation boundary (candidate lemmas E1, E2)
 
@@ -149,26 +215,96 @@ SURVIVE conditioning on a designed grammar; Q needs extreme-deficit
 mass to VANISH under conditioning on the H1 grammar. The exact
 conditional law localizes both past the bitlength boundary, where the
 super-boundary collapse converts Q to: no integer `< 2^b` stays
-guard-legal to horizon `N` as `N → ∞`.
+guard-legal to horizon `N` as `N → ∞`. In operator form (the SM-spec
+statement on deficit_correlation_closure): one guard-conditioned
+deficit transfer operator, two boundary values — its rooted
+deficit-weighted mass at the design residue is the closure route's
+`F > 0`; its global decay rate is ladder item 4's exponent, exactly
+`2^{(3/5)N − (N−b) − b}·2 = 2·2^{−(2/5)N}` with E3′(ii)-R as the
+counting input.
+
+## The aggregate half — Q_AGG (ladder item 4, made exact)
+
+With the atom map `A_N(w) = R_N(w)` (a bijection `{0,1}^N → Z/2^N`;
+Terras/L260(T1), tier 2) read against aligned boxes of length `2^b`:
+
+> **Q_AGG (posed).** There are `δ > 1`, `ε(N) → 0`, `V_0(·)` with,
+> uniformly in `V ≥ V_0(N)`, in `b`, and in the box, for all
+> `b < N ≤ δb`: the guard-class atom distribution has
+> `max-frequency ≤ 2^{−(N−b) + ε(N)N}` (min-entropy full at scale
+> `2^b`). At the box `[0, 2^b)` this is verbatim "all but a
+> `2^{−(2/5)N + o(N)}` fraction of `b`-bit integers exit guard-legality
+> by horizon `N ≤ δb`". Below the boundary (`N ≤ b`) the statement is
+> EXACT and free (each cylinder is one residue class mod `2^N`); above
+> `N = (5/2)b` the aggregate lands at `2^{o(b)}` survivors and the
+> per-instance tail (item 5) takes over — the split is mandatory, not
+> convenient.
+
+> **Q_AGG-S (the repaired target a prover should attack).** The naive
+> form "the atom window is Fourier-flat over the guard class" is FALSE
+> at fixed scale — under guard conditioning the boundary window carries
+> a `b`-stable low-frequency bias (measured `≈ 2^{−5.4}` at `s = 2`)
+> living entirely in the boundary-block phase (the depth of the anchor
+> block crossing the horizon). Stratified by that block data the
+> mantissa direction is flat at sampling scale. So the row-ready form
+> is: conditioned on guard-legality to `N` AND the boundary block's
+> `(d, phase)`, the boundary mantissa mod `2^s` has Fourier maximum
+> `≤ 2^{−cs}` + sampling floor, uniformly in `N ≥ b ≥ Cs`; Q_AGG
+> follows by summing strata. This is THEOREM U's `(d, m)`-state
+> speaking: the correct aggregate instrument is a transfer/renewal
+> statement on the anchor stream, not a bare character-sum bound.
+
+**The dual-Syracuse ladder (proof program, cheapest first).** The atom
+has the exact anchor-composed expansion
+`R ≡ −Σ_i 2^{A_i}(3^{d_i} − 2^{d_i})·3^{−D_{i+1}} (mod 2^{A_W})` — the
+precise 2↔3 mirror of the published Syracuse offset (Tao,
+arXiv:1909.03562, displays (1.22)/(1.29)), both multiplicative drivers
+full-index cyclic (`ord(2 mod 3^k) = 2·3^{k−1}`,
+`ord(3 mod 2^s) = 2^{s−2}`). DS1: the unconditioned dual of Tao's
+Prop 1.17 (`sup_{ξ odd} |E e(ξ·DSyr/2^A)| ≪ W^{−A'}`) is
+provable-by-transplant shaped — no printed source crosses the
+bitlength horizon (Tao's Remark 1.10 declines the 2-adic side), and it
+would resolve the posed one-bit-past-horizon minimal instance at all
+window widths. DS2: the grammar twist is a twisted Perron–Frobenius
+gap — real at every tested dyadic frequency, but funding only
+logarithmic-width windows per stretch (the twist gap decays like the
+cosine curvature), so DS2 works per-window inside DS3's renewal, never
+in one sweep. DS3 = Q_AGG-S, the hard core. Rate honesty: polynomial
+rates (Tao's printed shape) fund a polynomial aggregate law only; the
+`2^{−(2/5)N}` dividend needs the exponential upgrade (open even on the
+printed 3-adic side, his Remark 1.15) or the second-moment bypass
+(SM-G on deficit_correlation_closure — mean-square over `ξ` suffices
+for Paley–Zygmund, a strictly weaker demand than the sup-form).
+Printed-machinery verdicts, priced at exact statements: the
+Mauduit–Rivat carry-truncation method has an exact Collatz counterpart
+below the boundary (the affine shift law, EMPTY exceptional set) and
+NOTHING LEFT TO TRUNCATE above it (all seed digits consumed at
+`N = b`); Spiegelhofer's level-of-distribution is the only printed
+linear-scale window family and dies on the Bernstein–Lagarias
+conjugacy (base-2 self-similarity does not survive it);
+Gowers/automatic-sequence transference dies at exponential sparsity.
+Above the boundary every fresh atom bit is carry-generated — Q_AGG's
+new regime is verbatim a max-frequency statement about the
+Mersenne-carry process, the sign-site read at its sharpest.
 
 ## The fundable ladder (cheapest first)
 
-1. E3′(ii) at the one-page level (L577 vocabulary + the positional
-   fence's attained-max lemma; the finitisation seam is the risk), with
-   the two machine drivers promoted to evidence-grade harnesses (W_dB's
-   four signatures with mutation controls; exhaustive
-   small-`N` prefix-count checks). Adversarial leg: hunt a guard-legal class of
-   size `2^{cN}`, `c > 3/5`.
+1. E3′(ii)-R at the one-page level — the grammar, seam lemma, ceiling,
+   and sharpness above (L577 vocabulary; the seam is discharged, the
+   risk is now only the audit), with the `G_V` battery as its
+   evidence-grade harness. The adversarial leg is DISCHARGED both ways:
+   the false forms are refuted with certificates (the fences above)
+   and no in-grammar family beats `3/5 + δ(V)`.
 2. E1 + E2 (half a page each; E1 rides the existing audit gate).
 3. The Rozier reconciliation onto the route cards (locators above).
-4. The aggregate half of Q: a max-frequency / min-entropy bound for the
-   atom map at window scale `K = δb` (Mauduit–Rivat-shape carry
-   truncation; yields "all but a `2^{-(2/5)N}` fraction of `b`-bit
-   integers exit guard-legality by horizon `N ≤ δb`").
+4. Q_AGG-S via the dual-Syracuse ladder (DS1 transplant first — one
+   page, two constants to watch: the index-4 driver and the
+   `3^d − 2^d` block factor), or via the SM-G second-moment bypass.
 5. The per-instance tail transfer — the hard core; its only lawful
    non-measure shape is residue-defined exceptional sets linked by the
    exact T-linkage of consecutive tail atoms (ghost-killer: carries and
-   lifts). Named, not funded.
+   lifts); Q_AGG's survivor sets arrive residue-defined for free.
+   Named, not funded.
 
 ## What this route does NOT do
 
