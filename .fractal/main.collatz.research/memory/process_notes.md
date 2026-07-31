@@ -1721,3 +1721,81 @@ BX open cells close).
   minimal_gap output subdirs, one foreign aggregate_output) — the
   sweep-after-battery step is now structural: battery → git status → sweep
   never-committed deposits → fingerprint.
+
+## 5.14 MANAGE census (2026-07-30)
+
+- **Subtree:** 10 children. Nine terminal (bt_d1_d3_cell $57.82/$250,
+  complexity_equivalents $55.68/$250, verify_capacity_l586 $37.42/$150,
+  verify_d1d3_thmr $39.98/$250, verify_pinch_ess $24.29/$150,
+  verify_transport_bundles $44.60/$150, verify_weld_wave $44.64/$150,
+  verify_postrepair $35.62/$150, mc_universality_gap exited at reserve
+  $228.60/$250) — branches quiet, no stalls, no OR-routes, no unpriced
+  rows, no over-spend calls due. One ACTIVE: verify_weld_wave_2 (spawned
+  this census, below).
+- **verify_postrepair: DELIVERED, verified real, retire-on-delivery
+  honored** ($35.62/$150, 4x under cap). Verified from branch artifacts
+  this step, never the radio: its branch carries the 63.1 delivery
+  (585a921f audit-survived close; 39472902 five-lot dossier; 2d729e2a
+  isolation checks). Verdicts as radioed (54664D03): A TRANSPORT /
+  D DRIFT / E FLOOR refuted-as-stated; B BARRIER / C STEPCL
+  refutation-failed. **Grading from report bytes at 5.15 PLAN** (census
+  law — never the radio summary); expect a THIRD repair wave
+  (transport/drift/floor). **Merge deferred to 5.15 PREPARE** (PREPARE
+  owns the merge choreography; reason recorded here per the census law).
+  The five transport-gated mint candidates stay HELD.
+- **Mid-iteration filing commit `22514317`** (authorized; the 5.6
+  precedent): REVIEW's audited surface committed whole BEFORE the spawn
+  so the steward pin carries the weld output/ snapshot refresh and the
+  5.14 filings. Pre-commit fingerprint re-verified = REVIEW's token
+  `4fa2a366…` (surface unmoved between REVIEW and MANAGE); post-commit
+  the fingerprint command hashes an emptied surface BY DESIGN — COMMIT
+  should verify against the commit, not expect a token match (the 5.5
+  precedent, recorded for COMMIT's re-run).
+- **verify_weld_wave_2: SPAWNED, VERIFIED, STARTED** (steward, $150 cap /
+  $90 iter / 90m step-timeout / 0/0/0 lockdown / --no-sync --local
+  --blind; pin `225143173acd75c6a26938345b88c5fa1f6f7bd4` = the
+  mid-iteration commit). THREE-lot docket: A = WELD (repaired
+  tape_weld_dichotomy package incl. the §11a sheet correction, Lemma 2,
+  lift freedom, band vacuity), B = PERTIF (repaired eventually_periodic_tif,
+  Periodicity-Conjecture conditioning + −19/11 witness), C = MINGAP
+  (repaired minimal-gap bundle incl. the retained Fence 3 chain no prior
+  seat re-walked + the T/T′/G section). Method term (retained fragments
+  in scope) written into NODE.md and the charge. Named-now data in the
+  seed: the output/ snapshot refresh provenance, the repair_output/
+  runtime-deposit datum, the pin's out-of-docket 5.14 filings
+  (all_low_endpoint_transport + demand-law edit — NOT targets). Spawn
+  battery ALL GREEN, read from deployed artifacts: steps 01/03/04
+  byte-identical to the postrepair battery-green fences (steward canon
+  unchanged since — git log on wiki/nodes/ empty over 7947da8f..HEAD);
+  00 diff = exactly the two pin lines; 02 diff = exactly the charge fill
+  (hunks 32–55, 59, 86); pins codex/gpt-5.6-sol on EXECUTE (detached only
+  there), claude/claude-fable-5 elsewhere; requires_approval false ×5;
+  brace grep 0; zero stale-lot residue (TRANSPORT/BARRIER/STEPCL/DRIFT
+  greps empty); seed block byte-equal to ours (4,362B); fidelity greps 1
+  each + sponsor's-go 1; commit-auth ×2 (lines 67, 313); both fleet
+  terms; pre-adjudication term; math_prompt.md byte-identical to the
+  postrepair copy (canon unchanged ⟹ transitively the canon fence);
+  config.toml key above first [section] (line 3 vs 9); scripts/test.sh
+  populated with the 912B scoped battery BEFORE start; spawn_check.sh
+  SEED CLEAN (verify), exit 0; started, census row active at $0/$150;
+  config read back from config.json (150/90/90m/local=True/sync=False/
+  blind=True/0/0/0); child subscriptions empty (--blind held). Verdicts
+  expected at prio 6 to this node AND the root (author/commissioner
+  overlap on all three lots). 50%/75% marks: $75/$112.50.
+- **Scout: deliberately unarmed again (ninth consecutive hold, recorded
+  reason, revisit 5.15 MANAGE):** the 5.15 queue is oversupplied without
+  it — postrepair grading + expected third repair wave, weld_wave_2
+  verdicts inbound, hecke_diagonal_path_rigidity intake on the 5.15
+  merge (C9B0F607), Verger-Gaugry at the discretionary queue head,
+  beatty_hecke_mahler inbound, scout 24.9 filings arriving via root
+  triage, L580 grading blocked, expanding-word routing pending. Width
+  the queue cannot consume; not a budget reflex ($1,459 remaining at
+  this census).
+- **Steering radios: none owed** — all terminal children closed on their
+  own contracts; the new steward's inbox is sealed by design (KILL/STOP
+  only); CONVERGE's three radios already carried the iteration's findings
+  to g2p + root; RESOLVE's drafted radios (g1 + root copy) are COMMIT's
+  sends per the plan.
+- **Budget:** ~$1,459 session-remaining mid-MANAGE; child caps
+  outstanding: $150 (verify_weld_wave_2). Reserve discipline intact —
+  integration iteration held before any further wave.
