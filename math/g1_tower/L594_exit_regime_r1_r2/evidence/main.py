@@ -19,9 +19,8 @@ Beyond both probes' own green verdicts, this driver requires the census
 counts R-1 cites on the full corpus to reproduce exactly from the probe's
 results: 1,888,645 anchor hops with zero failures, 1,354,874 generalized
 exits, the exit classification 790,842 / 197,827 / 366,205, and a firing
-wrong-divisor (gcd | 2^g + 1) mutation. (The statement's 152,980-hop wild
-sub-corpus stratification is a recorded census fact of the 3.4 exit
-census; its corpus generation is not part of the committed probes.)
+wrong-divisor (gcd | 2^g + 1) mutation. The statement's census clause
+asserts exactly what this run regenerates and nothing beyond it.
 
 Deterministic, exact integers in every probe verdict. Expected runtime:
 minutes, dominated by the census sweep. Exit 0 iff both probes are green

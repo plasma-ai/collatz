@@ -1180,3 +1180,56 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.13 (REVIEW audit, 2026-07-30)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat.
+Timestamp: 2026-07-30T21:17:38Z. Iteration label: 5.13.
+
+**Central claim audited:** the §11a band-sign correction package on
+`tape_weld_dichotomy` — the band-run section's sheet attribution is
+backwards (the governing ⟨2⟩-orbit is that of −X̂, so the sheets swap
+wherever −1 ∉ ⟨2⟩ mod D), the exhaustive (19,12) census of all-zero-band
+prefixes splits 0 in ⟨2⟩ / 182 in −⟨2⟩ / 74 non-unit, and THEOREM (band
+vacuity) reclassifies the band route from reduction to restatement of
+L527. Chosen as central because it corrects a fragment BOTH the
+independent weld steward and this iteration's repair retained, and it is
+the walling-grade brick downstream work will lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass. My refutation attempt
+(`tmp/review/audit_band_sign.py`, my own arithmetic from the stated rules
+— exact T-simulation for the witness words, my own orbit/order/factoring
+code, the D·x mod 2^A transcription verified against both witness rows):
+26/26 facts confirmed by printed output produced at this seat — ord_D(2)
+= 1705 odd with −1 ∉ ⟨2⟩ (min orbit(−1) = 11); both witness words
+reproduced from raw simulation; observed band bits agree with the −X̂
+orbit reading and contradict the X̂ reading in BOTH columns; census
+exactly 0/182/74/0 (no other-unit hits); Lemma 2's cycle law exact on 12
+exhaustive residues at D=13 and 11 sampled at D=7153; the 4/7 pre-period
+countermodel (justifying RESOLVE's periodic-part scoping) reproduced;
+the Theorem F freedom instance realizes the w₀ predicate on all 256
+prefixes at (8,5). One initial mismatch was MY check's convention
+(excluding r=0 gives 1705); the staged page's 1706/7153 is correct under
+the all-residues convention (r=0 is a trivially unforced integer tape) —
+re-verified inclusive: 1706 exactly. Concrete reason for SURVIVED: the
+correction's decisive content is settled by direct measurement my own
+code reproduces, independent of Lemma 2.
+
+Records: all three current (5.13 first lines); CONVERGE stamp
+claude-opus-5 = pin, RESOLVE stamp claude-fable-5 = pin. No record
+failures. RESOLUTION spot-check: its §2 B4/B5 ground-truth verdict
+re-run fresh by this seat's own implementation — matches line for line.
+
+**Audited-state fingerprint (addendum, computed after ALL writes —
+patch filing, hygiene repair, link rows, memory fold, calibration,
+post-mortem, lint repairs):** token
+`d220b6a86f29fed192cba616d4c93bea49f432fd`, from the worktree root,
+exact command as run (NODE_DIR exported inline so the re-run is
+environment-independent):
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -43,9 +43,8 @@ satisfy every such hypothesis verbatim, so a cofactor-conditioned local
 law is refuted by the same witnesses as the unconditioned one. ∎
 
 The census fact riding the statement (zero violations on 1,888,645 anchor
-hops; the wild sub-corpus's `gcd > 1` hops all at `g >= 2`; the firing
-`gcd | 2^g + 1` control) is computational evidence, not part of this
-proof; `evidence/main.py` reproduces its full-corpus counts.
+hops; the firing `gcd | 2^g + 1` control) is computational evidence, not
+part of this proof; `evidence/main.py` reproduces it in full.
 
 ## R-2 (divergent-side self-termination)
 

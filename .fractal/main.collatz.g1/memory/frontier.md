@@ -12,7 +12,108 @@ updated: 2026-07-29T15:40:00Z
 
 # frontier
 
-## Where the war stands after 3.9 (read this first)
+## Where the war stands after 3.10 (read this first)
+
+**The anchor-data weld pose landed BOTH branches and the integrality
+address now has a complete finite-slice theory: every finite
+clearance-conditioned demand is walled or realizable EXCEPT at exactly
+one localized link.** The 3.10 chain (audit SURVIVED, audits.md 3.10):
+
+- **CG normal form + the threshold collapse** (candidate proof; the
+  sharpening is CONVERGE's): CG(V) ⟺ `Q_n > V` eventually-always along
+  pd anchors — every other clause (depth floor, next-pd identity,
+  carry/reset, R-A telescope) is an unconditional theorem of every
+  positive orbit. **The clearance grammar carries ZERO demand beyond
+  its threshold quantifier** — the door's currency leverage lives only
+  in the quantifier. Filed as a door block + L577/L578 cross-notes.
+- **The clearance-conditioned wall** (Theorem 4.2, candidate proof,
+  scope-corrected): for every finite V, W, L, A a terminating-tape
+  seed realizes the block-supported finite CG ∧ finite-DIV demand with
+  every tape digit zero — via the backward-transplantation instrument
+  (the `3^J > y` cutoff pushes any suffix past bitlength; prelude
+  anchors provably depth exactly 1). The attack's unrestricted
+  cofinality claim is FALSE (its own witness's 87/89 prelude pd
+  anchors violate any threshold ≥ 5) — the wall holds ONLY for demands
+  supported on one late consecutive pd-anchor block. And the surviving
+  input is ONE tail, not two: H1 ⟹ DIV* on integers (L601's card
+  note). New lead `clearance_conditioned_wall` on L527's ladder.
+- **The whole-history escape is REAL and priced** (CONVERGE's lead
+  finding): finite non-block-supported demands (whole-history /
+  positive-density) escape the wall — integer witnesses exist (seed
+  1853211: 13 post-tape compliant pd anchors at V=1; 655961: k=2 at
+  V=10; 7429887: k=2 at V=12, found where the measured ~1.5–1.6
+  bits-of-seed-per-unit-V law predicted). The staircase route to the
+  escape is DEAD (deficit Δ = 0–3 on all 28+9 staircase words vs
+  requirements 6–540), and **PROPOSITION Δ is exact** (candidate
+  proof): P(Δ ≥ K) = 2^{−K} on the w₀=1 family via L600's dictionary
+  bijection — only the Δ-vs-grammar CORRELATION remains open. New lead
+  `whole_history_weld_escape`.
+- **The post-tape entry theorem** (RESOLVE's finishing leg, candidate
+  proof, audited this seat): LEMMA S (2-adic steering:
+  v2(9^q+7) = 3 + v2(q − u*), u* = log_9(−7)) + THEOREM W — for every
+  V, the zero-prelude Mersenne family n = 2^{2q}−1 on the steered
+  class has first pd anchor at clock 0, zero-anchor prelude, exit
+  depth exactly D = ⌈(V+7)/3⌉, first-link compliance Q ≥ 3D−6 > V,
+  all later pd anchors post-tape, second-pd depth ≥ D. Plus a
+  CONSTRUCTED k=2 witness at V=1 (word design (1^3 0)^3 via L600
+  THEOREM 1: q=1183, n = 2^{2366}−1). New lead
+  `post_tape_entry_theorem`.
+- **The localization (the sharpened weld-(f) input spec):** the
+  whole-history pivot is exactly ONE consecutive-pd link past the seed
+  horizon — the first link is provable at log cost (Theorem W); every
+  subsequent link needs (a) the no-hijack event (unproved,
+  orbit-specific), (b) score dominance at linear word-cost
+  (information-impossible past the horizon), or (c) genuinely new
+  control of consecutive-pd data past the horizon. **NAMED SPAWN
+  MATERIAL (claim-sized, the pivot crew): "for every V ≥ 1 there is a
+  positive integer with ≥ 2 post-tape compliant pd anchors at
+  threshold V" — Theorem W is the crew's floor, the no-hijack
+  condition its named target, ~1.5V bits its size calibration.**
+
+**Filed at 3.10 (REVIEW):** the three new leads + door block +
+cross-notes above (delegated agents); tape_path_map reconciled (one-tail
+note on link 2; GAP t2 wall inventory extended with the FLOOR closure +
+the new walls; second inhabitant asset = the entry theorem; shorten
+answer NO — navigation improved, distance did not); L594 + L596
+statement repairs per the owner's-pen quoted shapes (refuted → repaired
+proved|0; L594 R-2 explicit-conditional, census sentence handled; L596
+exact m' = r + q·3^d iff + both next-modulus exclusions + M_16 segment);
+the research-lead adoption wave (tape_weld_dichotomy rank 1,
+tail_fed_floor_instrument rank 2 obstruction record,
+tape_continuant_bridge + eventually_periodic_tif note-grades) and the
+scout 20.4 grades (pin_deficit_ledger route rank 3,
+single_hop_pin_sqrtL3 + sunit_lattice_bank_exclusion instrument-shelf,
+door-docket trio wall-records); the port-coordinate block on the door
+(the G1 coordinate of the one-bit program = conditional access to the
+unread tape, per steer A1C04E66). Docket #5 repairs STAGED
+(tmp/review_3_10/docket5_repair_staging.md — MANAGE merges 48.4, grades
+4/4, lands repairs, unfreezes, retires the steward). L577 tier-booking
+prerequisite CHECKED: card directory byte-identical to docket #4's pin
+3b0c8dd0 (statement untouched by this wave's consumer cross-note);
+MANAGE books proved|1 with root countersign flag. Stale-review debt
+from 3.9 discharged at sampled depth (smooth_support_exclusion evidence
+re-run green, fences intact, committed outputs byte-identical).
+
+**Prior art honestly booked (CONVERGE):** S_n → −∞ at rate c and the
+bounded-Q behavior of eventually periodic orbits were re-derived and
+are recorded as re-derivations (record_drop_is_free;
+sustainability_finitisation_gap (c)) — with one useful by-product: the
+B2 staircase SATURATES the record-drop bound (the near-critical
+schedule is the wall's natural extremal family).
+
+**Fleet state (3.10):** docket #5 DISCHARGED 4/4 refuted-as-stated
+(L613's report rides the 48.4 merge at MANAGE; grading + repairs +
+retirement = MANAGE 3.10). Docket #6 spawns at MANAGE 3.10 (spec =
+memory/verify_docket_6.md, $150, fresh freeze pin, SEARCH-HYGIENE +
+SEAT-HOLDING fences). Scout mid-19.9/20.5: 20.5 graded 2 worth-a-node
+by radio (single-branch exit problem on pin_deficit_ledger;
+deficit_weighted_census route) — filings on its branch, intake at 3.11
+PREPARE; 75% judgment on live numbers at MANAGE. E4 HELD (L591 gate
+moved backward — docket #5 found a live L591 (e) failure via L610).
+Infinitary-integrality crew decision at 3.11 — the pivot localization
+IS its scoping answer; decide with root's Tschakaloff grading in hand.
+
+## Where the war stood after 3.9 (superseded by the above; kept for the closure record and instrument inventory)
 
 **The coset re-aim is ANSWERED BOTH WAYS and the injection site is
 CLOSED: the J > 0 event's 2-adic coset cost is priced, and the price
@@ -515,7 +616,33 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Debts
 
-- **NEW (3.9) — the 3.10 intake queue:** (1) docket #5 DISCHARGED
+- **NEW (3.10) — the 3.11 intake queue:** (1) MANAGE 3.10 outcomes to
+  verify landed: docket #5 graded + L610–L613 repairs + steward
+  retirement + docket #6 spawn + L577 proved|1 booking (root
+  countersign on the outbox) — any piece that slipped is 3.11's first
+  order of business. (2) Docket #7 spec (post-repair re-verify:
+  L610–L613 repaired statements + L591's repaired clauses (e-failure
+  found via L610) + the three new weld leads as promotion candidates:
+  post_tape_entry_theorem, clearance_conditioned_wall,
+  whole_history_weld_escape/Proposition Δ). (3) Scout 20.5 intake
+  (single-branch exit problem, deficit_weighted_census) after its
+  branch merges. (4) The pivot-crew spawn decision (claim-sized charge
+  written in the 3.10 frontier head; decide against the
+  infinitary-integrality crew question as ONE decision — the pivot is
+  its scoping answer; root's Tschakaloff grading in hand by then).
+  (5) The Δ-grammar correlation (the only remaining open piece of the
+  word-space route) — pose material or scout docket. (6) Root triage
+  flags on L428 estate (prepaid_agreement_ledger,
+  one_injection_two_dresses) — deferred again at 3.10; surface at 3.11
+  PLAN. (7) Standing: L599 PROP-block queue item; L580
+  novelty-embargo scout gate; W6 Erdős–Stewart–Tijdeman check (scout
+  docket); Corollary S literature question.
+- **DONE at 3.10 (kept for the record):** the weld pose (both
+  branches); three new leads + door block + map reconciliation;
+  L594/L596 repairs; the adoption/grading wave (4 research leads +
+  scout 20.4); port coordinate named; docket #5 repairs staged; L577
+  booking prerequisite checked; 3.9 stale-review debt discharged.
+- **SUPERSEDED (3.9) — the 3.10 intake queue as originally staged:** (1) docket #5 DISCHARGED
   (4/4 refuted-as-stated; report ready): repairs after the report
   merges (L610: L591 dependency + fixpoint note; L611: the r/n
   carrier-typo disclosure, ESS import survives; L612: the B_2-vs-B_1

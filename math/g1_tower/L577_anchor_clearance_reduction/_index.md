@@ -75,7 +75,7 @@ statement: |
   cofactor_divides_carry lead; the general window form is inside
   L381's proof). [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
 updated: 2026-07-30T06:28:00Z
@@ -150,12 +150,19 @@ is what carries the claim for divergent orbits.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; the arguments originated on L527's ladder
-(the `anchor_clearance_reduction` route, now pointing here) and were walked
-whole and re-verified on independent implementations within this front; no
-independent fresh-context pass yet. The pooled verify docket (L577, L578,
-L579, L580, the repaired L428) is staged at the commission's trigger; a fleet-level
-pass on this reduction is staged at the root.
+Proved, tier 1 — the pinned statement survived an independent fresh-context
+adversarial verification charged to refute it: the pooled dependency-ordered
+pass (L577, L578, L579, L580, the repaired L428), an isolated verify vehicle
+reading only bytes at pin `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed
+L577 refutation-failed — the only row of its five-row docket to pass whole —
+with no L577(C)/(D) tripwire fired. The card directory is byte-identical to
+that pin at booking (the sole post-pin edit is one consumer cross-note line
+in the roadmap, outside the statement). The tier is asserted by the
+commissioning front on the steward's independent pass, never by the author
+seat; the arguments originated on L527's ladder (the
+`anchor_clearance_reduction` route, now pointing here) and were walked whole
+on independent implementations within this front before the pass. A
+fleet-level pass on this reduction remains staged at the root.
 
 **Literature flag (live until the scout's primary-source pass lands).** The
 component run law is classical (Syracuse in x+1 coordinates; recorded as such
@@ -174,7 +181,16 @@ docket.
   ([[g1_tower/L578_clearance_financing_cap/_index|L578]],
   [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]) all speak this
   claim's currency.
-- [ ] Independent fresh-context verification (the pooled docket; staged).
+- [x] The CG threshold collapse composes clauses (A)/(B)/(C)/(E) with
+  L578(a) into the clearance-grammar normal form — `CG(V)` ⟺ the threshold
+  clause alone — recorded on the
+  [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+  door and consumed by the
+  [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
+  lead.
+- [x] Independent fresh-context verification: refutation-failed under the
+  pooled dependency-ordered pass at pin `3b0c8dd0` (the docket's one
+  whole-row pass); tier 1 booked by the commissioning front.
 - [ ] Literature flag discharged by the scout's primary-source pass.
 
 **Next:**

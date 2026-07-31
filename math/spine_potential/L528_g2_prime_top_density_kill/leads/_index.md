@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T19:16:37Z
+updated: 2026-07-30T22:09:24Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -141,6 +141,15 @@ verification (refutation-failed) and the commissioning grading. With
 L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
 consequence is dependency-held until then.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
+enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic
+space PGL2(Z[1/6])\PGL2(R x Q2 x Q3); the unipotent coordinate
+b_k = rho_k/3^{a_k} survives as the +1's own coordinate, and
+integrality is finite-place smallness. The face's three defining
+properties transport to the hypotheses of positive-entropy measure
+classification; the priced bridge is two gap theorems (G1 entropy
+transport; G2 classification). Tier 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
 height/complexity collision on a distinct-value positive T-orbit,
 subsuming the escape-time floor, its 1.7095 slope corollary, and
@@ -225,7 +234,9 @@ FLOOR-series out is the dyadic-occupancy obligation restated; the
 mantissa-clock collapse narrows out (ii)'s datum space to the
 Archimedean stabilization survivor, so the rank sits on forcing
 non-divergence first, forcing NT to fail second. NT does not
-separate the L34 ghost; the twin duty is non-transport.
+separate the L34 ghost; the twin duty is non-transport. The
+transfer consumption restates the residual as one firing
+statement with a single named gap (G-W1).
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
 for grading divergence-side leads. (a) Reciprocal sums along
@@ -273,6 +284,15 @@ BOTH endpoints). The asymptotic Div-only exclusion instantiation is
 dead — no L326 consumption, and its o(1) slope needs unproved
 q = o(n). Surviving object: the exact finite tail-minimum bound,
 the sharpest priced form of the reset-chain funding-cap question.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
+whose entropy is capped by exact count -- A_300^10000 < 2^2358300
+with 3^3419 < 2^5419 gives parity entropy < 7861/27095, extending
+the entropy pinch's floor/cap contradiction from c < 3.1167 to
+every 1 < c <= 27095/7861 = 3.4467..., conditional on the route's
+other candidate links. Files beside band_escape_entropy_pinch.
+Posed: a fresh-context audit of the covering/code-transfer
+argument's three quantifiers. Tier 0.
 
 ***
 

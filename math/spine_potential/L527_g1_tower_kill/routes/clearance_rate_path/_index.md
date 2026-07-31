@@ -203,7 +203,20 @@ front's kill as its first gap in chain order is accepted as accurate.
    word has non-terminating 2-adic seed —
    [[spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/_index|tape_infinitude_form]],
    the second-map seed of record: it removes the block/window/ledger
-   machinery and names the one non-positional input). This is still a
+   machinery and names the one non-positional input). NEWEST CLOSURE,
+   the grammar column: the CG threshold collapse (the rank-1 door's
+   collapse block) proves the clearance grammar carries ZERO demand
+   beyond its threshold quantifier — `CG(V) ⟺ Q_n > V`
+   eventually-always; every other grammar clause is an unconditional
+   theorem of every positive orbit — so g1's demand law cannot be
+   sourced from grammar SHAPE at all, only from the quantifier; and
+   the quantifier's finite slices are walled or realizable except at
+   exactly one localized link
+   ([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
+   [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]],
+   [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]])
+   — the demand load this map shares with the tape map now sits on
+   that pivot. This is still a
    cross-hop, pd-history-conditional covariance object (what the L34
    ghost lacks and any candidate must consume: carry sign, LOCK
    divisibility, coset representatives, bound ACROSS hops conditional on

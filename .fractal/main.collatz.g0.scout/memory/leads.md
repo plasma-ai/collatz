@@ -2821,6 +2821,10 @@ Worth a node:
   posed sub-problem at candidate strength, so the surviving posed
   sub-problem is adversarial acceptance — a verify-shaped node, the
   parent's to spawn or the door owner's to adopt; radioed.)
+- MARK (consumed): parent radio 42435925 (option-A decision reply)
+  books the wrap-transport batch as verification-shaped into the
+  parent's 2.10 verify-pool pricing — "do not self-verify" standing.
+  The rung's surviving sub-problem is now in the parent's pipeline.
 
 Worth a note:
 
@@ -2850,6 +2854,9 @@ Worth a note:
   (sign_preflight/). Lens: joint window x pin congruence per the
   route; the batch's registered sign-site check is exactly what fired
   — the lens working as designed, recorded as such.
+- MARK: parent radio 42435925 acknowledges the retro-correction and
+  the Delta>0 refine on record ("x0-pin retro-correction and Delta>0
+  refine noted") — the refine stays backlog rank 2, unconsumed.
 
 Cut at plan (entered per the manifest, reasons of record):
 
@@ -2881,3 +2888,59 @@ the repaired x0-pin census at Delta > 0 cells (odd j), conductor/window
 re-priced; (3) F2 j = 8 census extension (parent re-aim gate,
 unchanged); (4) census r2 port (offer only); (5) j = 8
 exceptional-subtorus (verdict pending).
+
+## Rows — race-cover hold gate (no launch, no dispatch; provenance:
+## plan 2026-07-30T19:05:44.396Z-26.10-race_cover_hold_brief_prestage.md,
+## tmp/survey/LEADS.md angle manifest, tmp/experiment/SUMMARY.md
+## NOT-EXECUTED-by-design record)
+
+New leads this gate: NONE (zero-lead gate by design, not a zero-survivor
+sweep — nothing was surveyed). Ungraded debt at gate close: none from
+this gate; the three staged angles below are pending-dispatch rows, not
+survey debt.
+
+Cut at plan (entered per the manifest, reason of record):
+
+- **CUT any fan-out or probe dispatch this gate** — dead at plan: race
+  cover in force (parent radio 42435925, option A: reserve 90 → 35
+  turns at the parent's MANAGE; this gate's grant $33.38 =
+  remaining − 90 proved the config had not landed; the parent's
+  explicit instruction spends such a gate as a minimal hold/no-launch
+  seat, never terminal wind-down on the stale ceiling). Re-entry:
+  AUTOMATIC at the first gate whose seat grant shows the new reserve
+  (grant ≈ remaining − 35) — the approved final survey dispatches
+  there in the probe/no-launch shape.
+
+Staged, not surveyed (pending-dispatch rows — the next PREPARE reads
+these as the queued final survey, never as surveyed ground):
+
+- **STAGED angle 1 gcd(2^d−1, 3^d−1) published state** — brief
+  `tmp/probes/briefs/P1_gcd_2d3d_published_state.md`, verified (five
+  sections, ground paths resolve: area_r door DE(c) leg +
+  bcz_gcd_upper_bound door). Consumer-fit kill test pre-named.
+- **STAGED angle 2 CF run-length + S-unit/3-monomial + large-prime
+  frontier** — brief `tmp/probes/briefs/P2_cf_runlength_sunit_effective.md`,
+  verified. Carries the parent's WATCH grading: a published 1-heavy-run
+  theorem at the (G) ceiling shape is the escalation-grade hit.
+- **STAGED angle 3 x0-pin Delta>0 census (the rank-1 refine)** — brief
+  `tmp/probes/briefs/P3_x0_pin_delta_positive_census.md`, verified
+  (cell-sign preflight BOTH ends pre-registered, runs FIRST; twin
+  inhabitation + preflight-honesty kill tests pre-named).
+
+Batch fences staged with them: COMMON_FENCES.md (10 items + batch
+fences incl. the twin-transportability pre-kill in rejection form per
+wiki/canon_friction.md, citation-audit variant for the literature
+probes) and MANIFEST.md (strict P1 → P2 → P3, staged caps $12/$14/$10
+under a $36 pass cap — the dispatching PLAN confirms against its live
+grant). Consumed prior briefs archived at
+`tmp/probes/briefs_archive/envelope_x0_pass/`.
+
+Probe backlog (re-ranked; supersedes the prior batch's ranking): the
+wrap adversarial-acceptance item LEFT the backlog — consumed by the
+parent (radio 42435925 books the wrap-transport batch into its
+verify-pool pricing; "do not self-verify" standing). Now: (1) x0-pin
+Delta>0 census refine = STAGED as P3 above; (2) F2 j = 8 census
+extension (opt-in unchanged: the parent's re-aim names it — the final
+survey's angle set does NOT, so the gate stays closed); (3) census r2
+port (offer only); (4) j = 8 exceptional-subtorus (fund-or-kill verdict
+PENDING — never spend ahead of it).

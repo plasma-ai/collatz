@@ -1,0 +1,115 @@
+{
+  "outcome_label": "Computational evidence",
+  "checks_passed": 16,
+  "checks_total": 16,
+  "checks": [
+    {
+      "name": "construction SHA256SUMS",
+      "pass": true,
+      "detail": "4 files"
+    },
+    {
+      "name": "independent recurrence and endpoints",
+      "pass": true,
+      "detail": "(30, 116) ... 144062514742485083173"
+    },
+    {
+      "name": "independent corner structure",
+      "pass": true,
+      "detail": "a_K=120287136981023372016, separation reserve=85"
+    },
+    {
+      "name": "independent strip and L574-avoidance",
+      "pass": true,
+      "detail": "(43,141 is used only at computational-evidence provenance)"
+    },
+    {
+      "name": "independent depth-20 door-bar population",
+      "pass": true,
+      "detail": "5720670179806640"
+    },
+    {
+      "name": "independent L575 power margins",
+      "pass": true,
+      "detail": "106"
+    },
+    {
+      "name": "independent strict-min-rotation margins",
+      "pass": true,
+      "detail": "718"
+    },
+    {
+      "name": "independent live-window sandwich",
+      "pass": true,
+      "detail": "negative exponent=-68544072957799531917, tail margin=34"
+    },
+    {
+      "name": "independent direct-sum L619 budgets",
+      "pass": true,
+      "detail": "least slack=(2, 53987017090148347500549)"
+    },
+    {
+      "name": "budget artifact agrees with direct sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "normalized-q base residue",
+      "pass": true,
+      "detail": "5643540"
+    },
+    {
+      "name": "independent seam weights",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "independent full residue reach",
+      "pass": true,
+      "detail": "[17211963, 17218217]"
+    },
+    {
+      "name": "independent zero-hit count",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "name": "published witness mask",
+      "pass": true,
+      "detail": "mask=0x5280d7, residue=0"
+    },
+    {
+      "name": "scope text refuses integer realizability",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "construction_manifest": [
+    {
+      "name": "result.json",
+      "expected": "a022a39af423c22bb7685b7a5f0ff757ba4d54d2619dd45980a4d9f6859f86e3",
+      "actual": "a022a39af423c22bb7685b7a5f0ff757ba4d54d2619dd45980a4d9f6859f86e3"
+    },
+    {
+      "name": "witness.json",
+      "expected": "fdf4e998e8ead4d8ee0543d92bef31352385975c559d1b7815f0b3f1243a0cec",
+      "actual": "fdf4e998e8ead4d8ee0543d92bef31352385975c559d1b7815f0b3f1243a0cec"
+    },
+    {
+      "name": "residue_growth.csv",
+      "expected": "3efb8f4a742b78492c445c5ca068655d5cb30f266768d9cc11c9f524542cfbf0",
+      "actual": "3efb8f4a742b78492c445c5ca068655d5cb30f266768d9cc11c9f524542cfbf0"
+    },
+    {
+      "name": "prefix_budgets.csv",
+      "expected": "b1ef52f46e8b1fcd26f92577e65b4b6a1a6ac7adb14c8f21eae6a97f4aed2b85",
+      "actual": "b1ef52f46e8b1fcd26f92577e65b4b6a1a6ac7adb14c8f21eae6a97f4aed2b85"
+    }
+  ],
+  "base_residue": 5643540,
+  "zero_hits": 16,
+  "last_reach_counts": [
+    17211963,
+    17218217
+  ]
+}

@@ -1,0 +1,18 @@
+PASS  construction SHA256SUMS  4 files
+PASS  independent recurrence and endpoints  (30, 116) ... 144062514742485083173
+PASS  independent corner structure  a_K=120287136981023372016, separation reserve=85
+PASS  independent strip and L574-avoidance  (43,141 is used only at computational-evidence provenance)
+PASS  independent depth-20 door-bar population  5720670179806640
+PASS  independent L575 power margins  106
+PASS  independent strict-min-rotation margins  718
+PASS  independent live-window sandwich  negative exponent=-68544072957799531917, tail margin=34
+PASS  independent direct-sum L619 budgets  least slack=(2, 53987017090148347500549)
+PASS  budget artifact agrees with direct sum  
+PASS  normalized-q base residue  5643540
+PASS  independent seam weights  
+PASS  independent full residue reach  [17211963, 17218217]
+PASS  independent zero-hit count  16
+PASS  published witness mask  mask=0x5280d7, residue=0
+PASS  scope text refuses integer realizability  
+
+16/16 independent checks passed

@@ -5,17 +5,22 @@ desc: |
   cone-certificate dynamic program (52,407 transitions, uniform floors
   14 to 300 bits, 30 par-deflation checks in [-8,0], both mutations
   firing), the two bounded adaptive deficit hunts (901,632 transitions,
-  max deficit 19 bits, no 32-bit event) with their JSON records, and
-  the exact cocycle form of the open obstruction.
+  max deficit 19 bits, no 32-bit event) with their JSON records, the
+  exact cocycle form of the open obstruction, the increment-law and
+  chain-lift probes with their records, the exact borrowing witness,
+  and the 31.4M-state window-tree starvation exhaust.
 tags: []
 sources: []
 created: 2026-07-30T15:35:00Z
-updated: 2026-07-30T15:35:00Z
+updated: 2026-07-30T17:56:36Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/evidence
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/evidence/common.py|common.py]]: Shared cylinder/window machinery (the H1 window, the carry
+recurrence, canonical addresses and pins) imported by the util probes.
 
 ***
 
@@ -41,6 +46,35 @@ arithmetic and explicit command-line bounds; runs are deterministic.
   threshold event. Beam searches, not range theorems: survival is
   computational evidence only.
 - `output/obstruction_form.md` — the exact shrinking-target/cocycle form
-  of the open sub-problem (route link 5): the pin walk as a
+  of the open sub-problem (route link 5's setting): the pin walk as a
   `×2^{−1}`-orbit segment mod `3^O` under the lift recurrence
   `O⁺ = O + d`, `C⁺ = 3^d C + 2^N(3^d − 2^d)`.
+- `common.py` — shared cylinder/window machinery (H1 window, carry
+  recurrence, canonical addresses and pins) imported by the two probes
+  below.
+- `util/probe_increment_law.py` — the link-5 increment-law checker:
+  both coordinate forms of the affine law verified against the cylinder
+  formula on random general-gap schedules, the realized orbits
+  27/703/26623, and a ramp to a 2,012-bit modulus, with carry-sign and
+  dropped-`2^N` mutations; the bounded-tree dichotomy checks (D1–D4)
+  ride the same run. Run of record: JSON to
+  `output/increment_law.json` — 389 + 83 + 46 transitions green, 363
+  dichotomy transitions, zero violations, both mutations fire
+  everywhere.
+- `util/probe_chain_lift.py` — the link-5 chain-lift pruning checker:
+  exhausts every unit address for `O ≤ 8` and every H1 window with
+  `d_prev ≤ 10`; verifies exact integer doubling on all eligible chain
+  pairs, top-half landing (deficit ≤ 1) of every shallow chain member
+  under the gap-1 lift, desuspension recovery, and both mutations. Run
+  of record: JSON to `output/chain_lift.json` — 41,309 chain pairs,
+  287,634 window pins, 82,618 desuspensions, zero violations.
+- `output/borrowing_witness.json` — the enemy-side exact exhibit
+  (route link 5): prefix depths `(1, 4, 6, 3, 5)`, pin
+  `424630669 ≡ 2445 (mod 2^{12})`, run `(3, 4, 5)` with deficits
+  `2 → 6 → 13`, borrowed integer `3397045351`, forced crash — every
+  identity of the dichotomy firing on it.
+- `output/starvation_level12.json` — the window-tree starvation
+  exhaust extended to 31,394,102 states (12 blocks, depth cap 30):
+  exactly one inheritance entry, schedule `(2, 3)`, at-ceiling, dying
+  immediately; the strict-growth mutation produces 41 hits by level 8,
+  so the H1 window is load-bearing.

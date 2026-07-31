@@ -5,9 +5,10 @@ desc: |
   hop with both endpoint mantissas <= M has bank length
   d <= 9.4e13·ln max(M,2) for M <= 10^100, and d <= Psi_0(M) with no
   range restriction — a displayed effective form of L580(a)'s
-  bounded-endpoint face, gap hypothesis deleted; plus the single-sided
-  low-landing source-bank floor at kappa = 1 and the C→T value-transfer
-  lemma behind T-side uses of L29(i). Map: T.
+  bounded-endpoint face, gap hypothesis deleted, every L591-consuming
+  display an explicit conditional on repaired L591(A.4)/(C.2)/(C.3);
+  plus the single-sided low-landing source-bank floor at kappa = 1 and
+  the C→T value-transfer lemma behind T-side uses of L29(i). Map: T.
 tags: []
 sources: []
 id: L610
@@ -283,9 +284,18 @@ statement: |
     per-hop L328 pricing (L328 enters ONLY on the `m = m'` face), no local
     cofactor conditioning, no finite-window positional bar, no `x_N - kappa N`
     corridor.
-  - **Import exposure.** L591 is tier 0 and under steward audit; every
-    statement here composes it at tier 0 and inherits any repair landing on
-    (A.4), (C.2), or (C.3).
+  - **Import exposure, stated as an explicit conditional.** L591 is proved
+    tier 0, read live at its row. The carry cap (1.1), the unequal-face
+    pinch (2.2), the ceilings (3.1)–(3.2) with the §3(c) refinement, the
+    orbit consequence (4.1)–(4.2), and the floors (5.2)–(5.3) are stated
+    as explicit conditionals on repaired L591(A.4) (integer `A_j`,
+    first-power `log(eB)`, the corrected `b/a` sign), (C.2) (the
+    multiplicatively-independent `v_2(3^d m - 1)` face), and (C.3) (the
+    exact power-of-three LTE face), exactly as filed on that row —
+    conditional on those clauses and nothing stronger, never a silent
+    citation. The exact displays (0.1)–(0.3), the equal-face (2.3) (L328,
+    tier 1, read live), and the C→T transfer lemma consume nothing from
+    L591 and are asserted outright.
 
   No novelty is claimed (standing embargo pending the scout's prior-art
   verdict); the components are classical and named as such. [map: T]
@@ -330,7 +340,8 @@ and on a divergent orbit that caps how many such hops there can ever be.
 
 `evidence/main.py` exits 0 and certifies, in exact integers and
 `fractions.Fraction` with no floats in any decision: the four elementary
-envelope steps of §3(a) and the fixpoint lemma's side conditions; that
+envelope steps of §3(a) and the fixpoint lemma's threshold inequalities
+`A >= 10` and `v >= log 4 + 2 log v` at `v = 21`; that
 `Psi_0(M)` dominates the envelope's crossover at `M = 1, 3, 31, 10^3, 10^6,
 10^12, 10^30, 10^100`; that the §3(c) refinement is monotone and reaches the
 crossover; the §3(b) linear certificate at `9.5*10^13` for all `M <= 10^100`
@@ -340,6 +351,18 @@ crossover; the §3(b) linear certificate at `9.5*10^13` for all `M <= 10^100`
 plan-era coefficient `7.5*10^13` FAILS the same linear certificate, a
 `K/1000` mutation is refuted by the envelope, and every realized
 bounded-bank hop in the door's seed battery respects the displayed ceiling.
+
+Certification scope of the fixpoint side conditions, stated exactly:
+`main.py`'s `c_M >= e^11` and `v = 11 + log lambda_M + log c_M >= 21`
+legs evaluate the UPPER enclosure `c_hi_at_1`, and `resolve_recheck.py`'s
+`fixpoint_v_at_least_21` leg the upper `c1_hi`, so those legs certify
+only that the upper enclosure crosses the threshold — an upper enclosure
+crossing a threshold cannot certify that the exact displayed `c_M`
+crosses it. The displayed side conditions themselves are certified with
+LOWER enclosures by the adopted keeper leg `evidence/verify/main.py`
+(its Leg A proves `log c_M >= 11`, hence `v >= 21`, with correct
+interval directions); no more than this is claimed for the committed
+author scripts.
 The imported theorems L591(A.4)/(C.2)/(C.3) and L328 are CONSUMED, never
 verified here. The two-run displays, the bit identity (0.3), the run bound,
 the gcd/carry reduction, and all three degenerate faces are additionally
@@ -355,11 +378,42 @@ step, the §5 endpoint bridge, and the supply-channel lead's universal
 threshold — 36/36, exit 0. Its two negative controls fire: the `7.5*10^13`
 line is directly refuted at `M = 3` (envelope's lower bracket exceeds
 `t log 3` just above the line), and `gamma = 5*10^11` fails the point
-comparison.
+comparison. Its `fixpoint_v_at_least_21` leg shares `main.py`'s
+upper-enclosure direction (`c1_hi`) and carries the same narrowed
+certification scope.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The statement survived two fresh-context
+Proved as repaired, tier 0 — the statement above is the repaired
+statement; the refuted verdict attaches to the pre-repair statement only.
+The pooled dependency-ordered docket pass of record (freeze pin
+837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+accepted by the commissioning front, on two independent defects, quoted:
+"the pinned card overstates what its author scripts certify" — in the
+pinned `evidence/main.py`, `c_hi_at_1` is formed from upper bounds and
+then used to claim the lower bounds `c_M >= e^11` and
+`11 + log lambda_M + log c_M >= 21`, with `resolve_recheck.py` repeating
+the direction with `c1_hi`, and "an upper enclosure crossing a threshold
+cannot certify that the exact displayed c_M crosses it" — and "its
+load-bearing external L591 citation fails the live-ledger dependency
+rule" (L591 is proved tier 0, read live). The pass's surviving list,
+quoted: "The mathematical two-run ceiling, corrected sign, orbit count,
+C-to-T bridge, and first-power-log floor survived the independent
+attacks conditional on repaired L591(A.4)/(C.2)/(C.3)." The repair
+executes exactly that shape, on the conservative branch: the
+certification note is narrowed to what the committed scripts certify
+(the lower-enclosure certification lives on the adopted keeper leg
+under `evidence/verify/`, whose Leg A proves `log c_M >= 11` and shows
+the theorem itself still holds), and every L591-consuming display is
+restated as an explicit conditional on repaired L591(A.4)/(C.2)/(C.3),
+read live at that row. The row stays proved, tier 0, as repaired; the
+pooled post-repair re-verification (docket #7: L610–L613 with L591's
+repaired clauses) is the named next gate. Statement-fidelity pass run:
+every quantifier, hypothesis, and constant in the repaired statement
+traced to its proof or evidence line; no orphan claims.
+
+The paragraph below records the pre-docket verification state, kept for
+the record. The statement survived two fresh-context
 verification passes (CONVERGE and RESOLVE, same iteration) that walked every
 load-bearing step, re-checked every imported constant against L591 as filed,
 and re-ran every computation from digest-proved copies; those passes are
@@ -374,14 +428,23 @@ certificate. No novelty assertion is made.
 - [x] Two-run displays, uniform carry cap, envelope, displayed ceiling,
   linear form on `M <= 10^100`, orbit consequence, C→T transfer lemma,
   `kappa = 1` floor, and runnable evidence.
-- [ ] Independent fresh-context adversarial audit (tier 1 gate).
+- [x] Statement repair per the pooled docket verdict (owner's pen): the
+  fixpoint-certificate note narrowed to what the committed scripts
+  certify; every L591-consuming display an explicit conditional on
+  repaired L591(A.4)/(C.2)/(C.3); the pass's keeper harness adopted
+  under evidence/verify/.
+- [ ] The pooled post-repair re-verification of the repaired row (tier
+  gate; the pre-repair card's pass returned refuted-as-stated on the
+  certification note and the L591 dependency edge — the mathematics
+  survived it conditional on L591's repaired clauses).
 - [ ] Position on L427's `bounded_type_hop_ceiling` route once the parent's
   scout integration lands the sharpened route text.
 - [ ] The open half: WHEN low landings occur. Nothing here touches it.
 
 **Next:**
 
-1. Adversarial audit of §2–§3 (the fixpoint lemma's side conditions and the
-   §3(b) monotonicity split are the two places to attack).
+1. The re-verification pass on the repaired row (pooled with the
+   docket's repaired rows: L611, L612, L613, and L591's repaired
+   clauses).
 2. The recurrence question, which is the door's injection (b) and is not
    advanced by this card.

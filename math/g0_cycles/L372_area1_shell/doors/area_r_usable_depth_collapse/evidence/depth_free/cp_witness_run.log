@@ -1,0 +1,11 @@
+[N4c] witness periods w = lcm(ord_l 2, ord_l 3) <= 60 (primes l < 20000): [4, 6, 10, 11, 12, 16, 18, 23, 28, 30, 35, 36, 40, 42, 43, 48, 52, 58, 60]
+[N4c] smallest prime per period: [(4, 5), (6, 7), (10, 11), (11, 23), (12, 13), (16, 17), (18, 19), (23, 47), (28, 29), (30, 31)]
+[N4c] d <= 120 with H_d > 1 unexplained by these periods: []
+[N4a] det(j-1,j) == 1 for every j <= 119: True; det(j-2,j) == a_j for every j <= 119: True; H_1 = 1
+[N4a] direct big-integer gcd(D_(j-1), D_j) for j = 4..11: [1, 1, 1, 1, 1, 1, 1, 1] => consecutive conductors are coprime with no hypothesis
+[N4b] d <= 200 with H_d = 1: 89/200; first 26: [1, 2, 3, 5, 7, 9, 13, 14, 15, 17, 19, 21, 25, 26, 27, 29, 31, 34, 37, 38, 39, 41, 45, 47, 49, 51]
+[N4d] levels 8..117 whose adjacent depth (m = 2, d = a_j) has H_(a_j) = 1, so CP is automatic there: 88/110
+[N4d] exceptional digits a_j = [4, 6, 8, 10, 11, 12, 16, 18, 20, 23, 55]; each is divisible by a witness period: [(4, [4]), (6, [6]), (8, [4]), (10, [10]), (11, [11]), (12, [4, 6]), (16, [4, 16]), (18, [6, 18]), (20, [4, 10]), (23, [23]), (55, [11])]
+[N4e] every level 8..117 has a depth within k <= 9 whose determinant is witness-free (H_d = 1): True; max k needed = 5
+[N4e] NOTE: witness-freeness alone does not give a usable depth -- it must also pass (W) and (G). At 10 levels every (W)/(G) survivor has H_d != 1 and the modular residue step is what decides CP.
+[N4] PASS (0 failures)
