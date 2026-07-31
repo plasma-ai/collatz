@@ -42,11 +42,27 @@ desc: |
   invertible modulus below ~1.2e20 is covered by theorem -- the
   surviving object is the global oriented comparison at the full
   modulus, no absolute values, no p-adic decode.
+  The eighth amendment (theta_phase_certificate) closes the
+  normalized-kernel aggregate family: any kernel K >= 0 on Z/Delta with
+  K(0) = 1 -- the normalization a soft indicator needs to detect a hit
+  at all -- gives A(t) = sum_{x,c} K(x-c-t) >= N(t) identically, so
+  proving A(t) < 1 is never easier than proving the cell empty, and no
+  parameter of K can soften the diagonal, whose weight is exactly 1 at
+  every parameter value.  For the discrete-Gaussian family the two
+  natural expansions both degenerate inside the certificate's valid
+  range: the primal one has N(t) as its v = 0 term by construction, and
+  the dual one has weight T(k) = 1 to parts in 10^3 there, so it is
+  exact Fourier inversion of N(t).  The exemplar's overlap docket item
+  is struck rather than discharged -- the smoothing parameter is free,
+  and at any s <= 0.4588 the trivial support bound closes the aggregate
+  with no overlap bound at all.  The surviving object is unchanged: the
+  global oriented comparison at the full modulus, now also barred from
+  being an aggregate of a normalized kernel.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T14:30:59Z
+updated: 2026-07-31T16:57:07Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -57,9 +73,13 @@ updated: 2026-07-31T14:30:59Z
 collider's certificate mechanism: the exact m-block compression of
 the corner residual (the 92-variable reduction, obtained), and the
 lattice-resolution floor on any interval-closure certificate --
-N_occ >= 2^70.02 proved via the IFS interval attractor, so
->= 2^67.09 leaves against the door's 2^64.44 census ceiling. The
-parity-cylinder mode is priced at the census order. Tier 0, rungs
+N_occ >= 2^70.02 as the IFS interval's cell count, CONDITIONAL on
+the open finite-net transfer from the finite family to the
+attractor (the absorbing-tail bound was refuted as stated; the
+named open act is the finite-net lemma), so >= 2^67.09 leaves
+against the door's 2^64.44 census ceiling under mode 5a once the
+transfer lands. The parity-cylinder mode's P(n) floor is demoted
+to a measurement (necessary-condition reversal). Tier 0, rungs
 per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]]: One identity and the route wall it gives on the corner_window door's
@@ -368,6 +388,83 @@ at the full modulus (no absolute values, no p-adic decode). The
 page:
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]
 (rungs per result, tier 0).
+
+EIGHTH AMENDMENT (the normalized-kernel aggregate family walled; recorded
+with its warrant, the blocks above stay the record). Let `K >= 0` be any
+kernel on `Z/Delta` normalized so that `K(0) = 1` -- the normalization
+every soft indicator needs in order to register a hit -- and let
+
+    A(t) = sum_{x in S, c in C} K(x - c - t)
+
+be the aggregate over the cell's source residues `S` and target coset `C`.
+Because each zero-difference pair contributes exactly `K(0) = 1` and every
+other term is nonnegative,
+
+    A(t) >= N(t) = #(S cap (t + C))     identically,
+
+so `A(t) < 1` implies `N(t) = 0` unconditionally: **any proof that the
+aggregate is below 1 is already a proof that the cell is empty.** The
+family can therefore only raise the price of the containment demand, never
+lower it, and no parameter of `K` reaches the obstruction -- the diagonal
+term's weight is exactly 1 at every parameter value.
+
+For the discrete-Gaussian instance `K = F_s`, with
+`F_s(r) = rho_s(Lambda + t_r)/rho_s(Lambda)` and `Lambda = ker phi`, both
+of its natural expansions degenerate inside the range where the aggregate
+can be below 1 at all:
+
+- **Primal** (Poisson over `Z^n`): `A(t) rho_s(Lambda) = sum_v N(phi(v)+t)
+  exp(-pi |v|^2/s^2)`, whose `v = 0` term is `N(t)` with weight 1. The
+  certificate is thus *equivalent* to the emptiness count whenever the
+  non-diagonal mass is below 1 -- and such an `s` exists for every finite
+  `|S|` and every finite `n`, since the non-diagonal mass drops below 1 as
+  soon as `s^2 < pi/ln(2n |S|)`. At the corner (`n = 92`) that is
+  `s < 2.42e-1` for `|S| <= 2^70` and `s < 2.13e-9` even for
+  `|S| <= 2^(10^18)`. Consequently **the corner's aggregate reduces, with
+  no overlap or counting lemma of any kind, to "is the corner cell
+  empty?"**, and any docket item asking for unit-shift overlap bounds at
+  the corner is off the critical path.
+- **Dual** (finite Fourier inversion of the congruence indicator): with
+  `T(k) = prod_j theta(k a_j/Delta)`, the `k = 0` mode is the density
+  `|S||C|/Delta`, not `N(t)`, and the expansion carries `e(-kt/Delta)`, so
+  it is phase-sensitive and passes the sixth amendment's filter. This is
+  the family's only non-circular shape. It dies on a parameter squeeze:
+  truncating the `k`-sum requires `T(k)` small for most `k`, while validity
+  requires the non-diagonal mass below 1, and the two regimes are disjoint.
+  Measured at the `(7,5)` exemplar over 4,000 sampled `k`: at `s <= 0.7`
+  the mass is `<= 0.024` (valid) with median `T = 0.9997`; at `s = 0.9` the
+  mass is 0.79 (valid) with median `T = 0.978`; at `s = 1.0` the mass is
+  already 6.42 (invalid) and at `s = 1.2` it is 1707 with median
+  `T = 0.543`. Wherever the aggregate can be below 1, the dual sum is
+  exact Fourier inversion of `N(t)` to parts in `10^3` -- nothing to
+  truncate.
+
+Scope, stated exactly: this is a **no-free-lunch** wall, not an
+impossibility theorem. It does not prove `A(t) < 1` unprovable; it proves
+that any such proof is a proof of emptiness, that the family's parameter
+freedom buys nothing at the diagonal, and that the Gaussian instance's two
+expansions both collapse to the emptiness count. What it removes is the
+family's motivation -- "certify emptiness without enumerating the source
+set" -- and the pricing that rested on it. Reviving the analytic route
+requires first exhibiting a kernel whose dual weight decays in `k` while
+its aggregate stays below 1; that is a question about kernels, not about
+Collatz.
+
+Consequence for this door's residue half: unchanged in shape and one genre
+narrower. The sixth amendment requires the surviving instrument to prove a
+quantity at the actual phase `t = 0` (arg, never `|f(xi)|`); the seventh
+bars every invertible modulus below ~1.2e20; this bars normalized-kernel
+aggregates. The surviving object remains the global oriented comparison at
+the full modulus. The one forward artifact the exemplar leaves is the
+source factor's closed form in the dual expansion -- `h_3(A_1, A_2, A_3)`,
+the complete homogeneous symmetric cubic in exponential sums over a
+geometric progression, which is the Heath-Brown-Konyagin /
+Bourgain-Konyagin surface rather than a bespoke one
+([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index|the
+theta_phase_certificate lead]]). Rungs: the two identities and the
+reduction are proved statements (elementary, exact arithmetic); the
+weight-concentration measurement and the corner threshold table are
+computational evidence.
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])

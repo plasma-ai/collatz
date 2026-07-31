@@ -6,9 +6,13 @@ desc: |
   collider's certificate mechanism: the exact m-block compression of
   the corner residual (the 92-variable reduction, obtained), and the
   lattice-resolution floor on any interval-closure certificate --
-  N_occ >= 2^70.02 proved via the IFS interval attractor, so
-  >= 2^67.09 leaves against the door's 2^64.44 census ceiling. The
-  parity-cylinder mode is priced at the census order. Tier 0, rungs
+  N_occ >= 2^70.02 as the IFS interval's cell count, CONDITIONAL on
+  the open finite-net transfer from the finite family to the
+  attractor (the absorbing-tail bound was refuted as stated; the
+  named open act is the finite-net lemma), so >= 2^67.09 leaves
+  against the door's 2^64.44 census ceiling under mode 5a once the
+  transfer lands. The parity-cylinder mode's P(n) floor is demoted
+  to a measurement (necessary-condition reversal). Tier 0, rungs
   per result.
 tags: []
 sources: []
@@ -123,7 +127,7 @@ in its own cell. The family's maximum gap decays geometrically with depth
 (ratio ≈0.37 per knob level, four consecutive ratios within 0.035) — the
 interval-attractor signature, not the Cantor stall.
 
-## Lemma D (the residual set is an interval) — rung: candidate proof
+## Lemma D (the IFS attractor is an interval) — rung: candidate proof for the attractor statement; the finite-family transfer is OPEN
 
 By Lemma A a comb member's residual is exactly the coding map of the affine IFS
 \(f_{(k,e)}(x)=c_k+r_{(k,e)}x\), \(c_k=3(1-(2/3)^k)\),
@@ -139,29 +143,42 @@ overlap margins 0.223894, 0.152333, 0.316101, verified in **exact rational
 arithmetic** by the 2.11 REVIEW engine (the fixed points and image endpoints
 are exact fractions). So \(I\) is invariant, hence \(V=I\). \(\square\)
 
-**Corollary (the pricing theorem).** The depth-91 truncation lies within
-\(r_{\max}^{91}|I|=2^{-83.03}\) of every attractor point — \(2^{11.8}\times\)
-finer than the lattice gap — so the family is \(4\delta\)-dense in its interval
-and every in-band cell is occupied:
+**Corollary (the pricing figure) — REFUTED-AS-STATED; the occupancy
+conclusion is OPEN pending a finite-net lemma.** The original display
+claimed the depth-91 truncation lies within
+\(r_{\max}^{91}|I|=2^{-83.03}\) of every attractor point, hence
+\(4\delta\)-density and "every in-band cell is occupied, proved" with
 \(N_{\rm occ}\ge1.2005\times10^{21}=2^{70.0242}\) (engine print
-1200537821090292886602; the independent REVIEW engine reproduces the bound to
-13 significant digits at 1200537821090292873156, an endpoint-convention
-difference of relative size \(10^{-14}\) — both clear the criterion's
-threshold by 4.58 bits), i.e. **≥ 80.0 % of all \(2^{70.345}\) cells are
-occupied, proved.** With the door's depth-20 shallow class respected (block 1
-fixed at \((k_1,e_1)=(20,9)\), knobs on blocks 2..91) the residual set is the
-affine image \(\tfrac13(c_{20}+r_1V)\), still an interval, giving
-\(N_{\rm occ}\ge2^{68.0938}\); at \(k_1=21,22\) it rises to
-\(2^{68.51}, 2^{68.92}\).
+1200537821090292886602). The independent verification (the pooled
+steward's lot, exact-`Fraction` closed-form endpoints against the
+author's iterative `Decimal`) refuted the absorbing-tail error bound as
+stated: the **finite** corner family is the depth-91 truncation *set*,
+not an \(r_{\max}^{91}\)-net of the attractor — the identification of
+the finite family with the infinite attractor is exactly the unproved
+step. What stands: Lemma D's attractor statement (\(V=I\), exact
+covering with positive overlap margins — that leg survived the same
+pass), the cell-count arithmetic of the interval (the engine rows above
+reproduce and are exit-determining), and the depth-20 affine-image
+variants (\(N_{\rm occ}\ge2^{68.0938}\) at \(k_1=20\), \(2^{68.51}\),
+\(2^{68.92}\) at 21, 22) **as interval cell counts, conditional on the
+open transfer**. The named open act: an absorbing-tail finite-net lemma
+with conservative exact counts (fixed-depth variant included) — until it
+lands, the occupancy conclusion carries no "proved" label and the
+mode-5a walling exponent is the only consumer kept available.
 
-## The verdict — rung: candidate proof
+## The verdict — rung: candidate proof for mode 5a, CONDITIONAL on the open finite-net transfer
 
-**The interval-closure mechanism of the mod-Delta collider cannot lower this
-door's finishing price.** Lemma C + Lemma D force \(\ge2^{67.09}\) intervals
-(depth-20-compliant; \(\ge2^{69.02}\) unconstrained) against the \(2^{64.44}\)
-ceiling — \(6.3\times\) to \(24\times\) over the finish it was meant to
-undercut. The occupancy criterion is met with three orders to spare (80 %
-against the 3.337 % threshold), so the verdict needs no extrapolation.
+**The interval-closure mechanism (mode 5a) of the mod-Delta collider
+cannot lower this door's finishing price, conditional on the corollary's
+open finite-net transfer.** Lemma C + the interval cell counts force
+\(\ge2^{67.09}\) intervals (depth-20-compliant; \(\ge2^{69.02}\)
+unconstrained) against the \(2^{64.44}\) ceiling — \(6.3\times\) to
+\(24\times\) over the finish it was meant to undercut — **once** the
+finite family's \(4\delta\)-density in its interval is proved (the
+corollary's named open act). The occupancy margin (80 % against the
+3.337 % threshold) is the interval's, not yet the finite family's. The
+verdict is stated for mode 5a only; the 5b (cylinder) branch's floor is
+demoted below.
 
 **Scope.** Lemma D covers exactly the class the collider's design defines
 (weight \(A\), \(K\) odd letters, min rotation, m=92 profile; the
@@ -187,14 +204,20 @@ A mode-5b leaf closes on a depth-\(n\) parity cylinder, which by L118(A) is one
 class mod \(2^n\) — the design text carries one cylinder per node, so a
 cylinder closure kills one shared-prefix class at a time (the per-class
 reading; recorded as the textual one at 2.11 RESOLVE). A class word's prefix
-must obey \(B_i\le H_0\le(X^*+1)/T\) at every depth (L619's inequality shape
-past its depth-122 truncation). So the leaves needed at depth \(n\) number at
-least \(P(n)=\#\{\)length-\(n\) words with \(B_n\le(X^*+1)/T\}\), measured by
-exact DFS: \(P(16)=2835\), \(P(24)=282764\), \(P(32)=34028047\), marginal
-growth 0.872 bits/letter and rising toward \(H(1/\log_23)=0.951\).
-Extrapolated, \(P(73)\approx2^{60.8}\) and the census crosses \(2^{64.44}\) at
-depth 73–77 — exactly the window's own scale \(\log_2T=73.25\), where a class
-mod \(2^{73}\) holds under one window integer.
+must obey \(B_i\le H_0\le(X^*+1)/T\) at every depth (an inequality of the
+same shape as L619's, cited as definitional context — the page consumes no
+L619 clause as a premise). **DEMOTED from a floor to a measurement:** the
+budget condition is *necessary* for a class word, so
+\(P(n)=\#\{\)length-\(n\) words with \(B_n\le(X^*+1)/T\}\) counts the
+budget-surviving cylinders, and reading it as "leaves needed \(\ge P(n)\)"
+reverses a necessary condition into a lower bound — that reversal is
+refuted-as-stated (the design may close many budget-surviving classes under
+one leaf unless an extendability/equality theorem is supplied, which this
+page does not hold). What stands is the measurement itself, by exact DFS:
+\(P(16)=2835\), \(P(24)=282764\), \(P(32)=34028047\), marginal growth 0.872
+bits/letter rising toward \(H(1/\log_23)=0.951\); extrapolated
+\(P(73)\approx2^{60.8}\), crossing \(2^{64.44}\) at depth 73–77 — the
+window's own scale \(\log_2T=73.25\).
 
 That is not a win for the design: enumerating surviving shared-prefix classes
 and excluding each **is** L619's method, and its price is what the door's
@@ -208,13 +231,15 @@ out outright.)
 
 | closure mode | floor on certificate size | vs \(2^{64.44}\) |
 |---|---|---|
-| 5a, lattice-disjoint intervals | \(\ge2^{67.09}\) (depth-20-compliant; \(2^{69.02}\) unconstrained) | over by 6.3–24× |
-| 5b, parity cylinders | \(\ge P(n)\approx2^{60.8}\) at the working depth | same order — and it *is* the L619 sweep |
+| 5a, lattice-disjoint intervals | \(\ge2^{67.09}\) (depth-20-compliant; \(2^{69.02}\) unconstrained), CONDITIONAL on the finite-net transfer | over by 6.3–24× once the transfer lands |
+| 5b, parity cylinders | no floor held — \(P(n)\approx2^{60.8}\) is a measurement of budget-surviving cylinders, not a leaf floor (necessary-condition reversal, refuted as stated) | open pending an extendability/equality theorem |
 
-**The mod-Delta collider cannot lower this door's finishing price by either
-closure mode.** Its design survives every pre-kill gate and its first lemma
-holds; it still does not clear the restated bar, and no further construction
-along the named mechanism will change that.
+**The mod-Delta collider's 5a mode does not clear the restated bar once the
+finite-net transfer lands; the 5b mode carries no held floor.** Its design
+survives every pre-kill gate and its first lemma's attractor statement
+holds; the page's verdict is conditional exactly where stated above, and
+the two named open acts (the finite-net lemma; the 5b
+extendability/equality theorem) are the only routes to strengthening it.
 
 **The one open horn, named.** A theorem-grade floor for the parity-cylinder
 mode (or the design's re-scoped 5b semantics) remains open; L118 does not

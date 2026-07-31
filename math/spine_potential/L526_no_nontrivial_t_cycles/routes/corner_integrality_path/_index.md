@@ -210,7 +210,15 @@ navigation, never standing.
    survives for g1 is a GLOBAL oriented comparison at the full
    modulus between the pivot target's Fourier coefficient and the
    91-block source push-forward, with no absolute values (the wall's
-   exact constant forbids estimates) and no p-adic decode. The door's
+   exact constant forbids estimates), no p-adic decode, and -- the
+   2.17 landing -- no normalized-kernel aggregate (the door's eighth
+   amendment: any kernel with K(0) = 1 prices the diagonal at exactly
+   1, so certifying its aggregate below 1 is never cheaper than the
+   emptiness itself; both Gaussian expansions degenerate inside the
+   valid parameter range, and the
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate
+   lead]] is the graded-out exemplar, its census-free emptiness proof
+   and dual-expansion squeeze recorded there). The door's
    ranked purchase branches (floor buy / census bracket) move up
    accordingly against any further covering-mechanism construction. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
