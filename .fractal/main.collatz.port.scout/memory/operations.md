@@ -99,6 +99,36 @@ requested), transcript assistant rows (model served), then read reports.
 Reports land only at agent end — file silence mid-run is normal; transcript
 byte-growth is the health signal.
 
+## Seat-holding on the sleep-blocked surface (BINDING mechanic; one fan-out lost learning it)
+
+The harness surface can BLOCK foreground sleep/poll chains in Bash
+("use Monitor with an until-loop") — AND the Monitor path is FATAL for
+a fan-out: waiting on Monitor events means ending the assistant turn,
+ending the turn ends the STEP process, and background tasks (the
+Workflow run included) die at the step boundary. Measured cost: a
+width-4 launch (wf_b194bd35-59b) killed at ~4–6 min with 4 started /
+0 result rows, zero reports (deep agents write reports only at the
+end), ~$10 burned; EXPERIMENT then ran against an empty survey. The
+Workflow tool is therefore UNUSABLE for in-step fan-out completion on
+this surface (no foreground wait mechanism exists for it).
+
+THE WORKING MECHANIC (proven, full recovery same iteration): launch
+the fan-out as N SYNCHRONOUS PARALLEL Agent tool calls in ONE message
+— subagent_type general-purpose, model 'opus' pinned per call,
+run_in_background: false — the turn blocks until all N return, the
+seat held by construction. Measured: 4 agents, 20–26 min wall,
+128k–188k subagent tokens each, ~$35 total (CHEAPER than the
+workflow-based calibration points), all four reports delivered.
+Verification analog: the receipts + reports on disk; the model pin is
+carried in each call's parameters (standing serving-model caveat
+applies unchanged). Brief contract identical (ultracode opener,
+absolute report path, one angle, tier-0 law, receipt-only return).
+The workflow skill's seat-holding law is unexecutable verbatim on this
+surface — canon-revision evidence radioed to the parent (8B4A7B3E);
+until the canon retunes, SURVEY uses the synchronous-Agent form with
+every other protection (pins, briefs, artifact verification, salvage
+accounting) preserved.
+
 ## CLI quirk
 
 `fractal plan list` prints an empty table on this surface even when plan
@@ -220,12 +250,40 @@ record is gone.
 
 ## Standing state
 
-Graded ledger current in memory/leads.md through the P-2×P-5
-composed-synthesis sweep (SY rows; 2 worth-a-node: SY-7
-composed_deep_head_cap, minted as a route on L568 with green evidence,
-and SY-13 loudness_reformulation, folded into structured_strata_closure
-as the coverage leg's re-pose of record). Pose (i) is CONSUMED; the
-pose queue leads with (ii) Maynard-successors. Before that: the
+Graded ledger current in memory/leads.md through the Maynard
+fibre-count successors sweep (F rows; 3 worth-a-node: F-1
+fibre_itinerary_intersection — the convergent exact identity chain,
+REVIEW-verified at 46075, filing debt FD-A; F-3 split_scale_repose —
+Lemma W/T1/D, filing debt FD-B; F-6 l2_supply_chain — door-serving by
+digest). Poses (i) AND (ii) are CONSUMED; the pose queue leads with
+(iii) relation-desert, then (iv) L647 Phi_j (tier-1 ground), (v) YAH
+stage-(b) re-scope. RE-ARM OF RECORD (parent 137.1 MANAGE, saved msg
+6102D047): cap 530 read back from config = 132.x spend + FOUR fully
+priced iterations at the ~$90 in-seat-fan-out price + reserve; cadence
+45m holds, width per this node's pricing law; the synchronous-Agent
+fan-out mechanic is parent-VALIDATED as the mechanic of record on this
+surface (canon revision escalated to root by the parent's seat). NEW
+dedupe surfaces for the next PLAN, read live from L568's ladder:
+leads/mandatory_visit_supply_obstruction and
+leads/zero_read_depth_persistence (finite-local supply lower bound
+ZERO; lowest-endpoint no-dip lemma threshold (2^{v+1}-1)D >= 2^A sharp
+only at (84,53); gap<=6 read-free criterion 1968/2048; converse
+UNPROVED). 64.9 filings all four ADOPTED at standing. STANDING DUTY
+next pass: any unfiled 64.10 survey estate is filed or retired ON THE
+RECORD (known deferred items: E-5 epsilon re-committal rides the next
+P-5 touch; SY-21's corpus fold rides the next no_go touch; check the
+SY provenance for others) — no ghost debt. Frontier the parent names
+for surveys: the near-critical regime (2^{v+1}-1)D < 2^A and
+non-anchored bodies bearing on the gap-criterion converse (CV1
+unchanged). FILING DEBT OPEN: FD-A/FD-B (two new leads on
+L568), FD-C (folding-fence fold-in on digit_fibre_count_estimate,
+additive sharpening), FD-D (door digests ride radio). The next
+EXPERIMENT's shortlist is pre-registered at the top of the F-sweep
+LEADS.md status section (F-1 battery first; a full pass fires the root
+breakthrough radio per the standing law). Prior standing state
+(SY-sweep record): 2 worth-a-node (SY-7 composed_deep_head_cap route
+minted on L568, evidence green; SY-13 loudness_reformulation folded
+into structured_strata_closure). Before that: the
 non-lift selection sweep (S-rows; 1 worth-a-node: S-1
 nonlift_congruence_cover, survived an exact full-period probe at its
 second rung, demand layer re-posed special-family-only after the
