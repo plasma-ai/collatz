@@ -90,20 +90,22 @@ produced the iteration's lead finding:**
   consumption fenced behind pool8 lot (e); E-4/imprimitive_telescope
   at this pen, next spawn wave.
 
-## Subtree (state at 4.24 PREPARE)
+## Subtree (state at 135.1 PREPARE — resume)
 
-**SPONSOR-ORDERED FULL PAUSE in force (2026-07-31T20:03:55Z, operator
-stop cascaded root → this node → children; reason: credit outage
-repair). Iterations 4.17–4.23 all failed at zero cost during the
-outage (agent error, ~13 s each) — no work was lost and none was
-done; 4.16's MANAGE docket below remains UNEXECUTED. This node and
-all three active children park gracefully after their current steps.
-On resume: PLAN reads tmp/prepare_deltas.md (4.24), then the queue is
-the unexecuted MANAGE docket + the yah adjudication + the scout
-re-arm decision.**
+**PAUSE LIFTED (operator resume 2026-07-31T20:28Z; this node continued
+as iteration series 135.x with a fresh $13,500 meter — helm/ledger.md
+tranche unchanged). All three active children resumed by the operator
+with spend meters RESET (gap_a 0.86/1500, gap_b 0.81/1500, scout
+0.67/1740): the scout's "$155 left" wall is gone from the meter, so
+the staged re-arm decision (+$400 + width remedy vs retire) becomes a
+RATIFY/RE-SCOPE call at MANAGE — the meter granted more than the
+staged price; judge deliberately, don't drift into it. Calibration's
+prior-spend history still prices magnitudes. Queue on resume
+unchanged: the unexecuted 4.16 MANAGE docket + the yah adjudication +
+the scout decision; PLAN reads tmp/prepare_deltas.md (135.1).**
 
-- **pool7**: COMPLETE ($85.48/$300), verdicts executed — RETIRE at
-  MANAGE.
+- **pool7**: COMPLETE ($88.11 final/$300), verdicts executed — RETIRE
+  at MANAGE.
 - **verify_yah_stage_b**: COMPLETE ($46.55/$200), merged at 4.24
   PREPARE. Verdicts on L568's yah_termination_certificates stage-(b)
   lots: lot 1 (encoding_lemma) refuted-as-stated — ARTIFACT-FIDELITY
@@ -177,6 +179,25 @@ re-arm decision.**
   (hatch 4 closed both sides — tape-local no-go + rung-scale residue
   law; mandatory dyadic visits; root-audited SURVIVED). My tranche
   unchanged ($13,500, helm/ledger.md reconciled to 61,446 root).
+- **Port's L568 co-tending wave LANDED (parent 1.28 wave, merged
+  135.1 PREPARE)**: three leads (import_triviality_frontier — Burgess
+  import bar strengthened, generic-demand refutation 330/475 argmins;
+  r_shadow_law — exact shadow residue transport on
+  anchor_transport_inventory's coordinate, 61,380 cells;
+  selection_independent_floors — per-slab supply cap + covering
+  cardinality/height floors, closes bounded and scale-matched
+  selection) + one route (nonlift_congruence_cover — the non-lift
+  hatch's cover component, CRT-exact, posed sub-problem = rung-uniform
+  cover theorem). All lead-language, tier-0 filings into MY
+  L568 estate — adoption/ranking owed at my pen (joins the existing
+  port co-tending intake, entry 3 of L568 roadmap Next).
+- **Canon adds (pause-window deploy)**: 00-PREPARE order-of-acts is
+  now canon (crew__00_prepare.md; note it names `memory/state.md` —
+  this node's standing-rules file is frontier.md); steward fill-sheet
+  SEEDING law now canon (steward__profiles.md: lockdown flags on the
+  spawn line, battery populated byte-for-byte at seeding, seed gate
+  exit-0 recorded in the MANAGE record before start) — binds pool8 +
+  decay-leaf spawns.
 - **Verify pool (staged)**: pool8's six lots (L583 fidelity; L565
   split first cycle; graved-leg findings; extended census; port's
   anchor_transport_inventory; research's pd_predecessor_closure) +
@@ -237,8 +258,8 @@ re-arm decision.**
 ## Hygiene flags (COMMIT outbox carries)
 
 - Upward-offering custody: staged texts held under tmp/attack (4.15
-  adjudication evidence) — the root's pen rules; do not garbage-
-  collect that scratch until the root's adjudication lands.
+  adjudication evidence) — the root's pen rules; do not
+  garbage-collect that scratch until the root's adjudication lands.
 - gap_a evidence/out gitignore mismatch: ruled to gap_a's pen.
 - L645 evidence event_law_driver.py writes JSON to a caller-supplied
   path (documented /tmp invocation); no in-tree residue.
