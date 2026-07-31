@@ -412,3 +412,26 @@ lesson would have made it one battery). COMMIT ~$11. Own-thread envelope
 ≈ $174 vs ~$105 priced — both divergences named, neither padding; next
 plan prices REVIEW ~$35±15 when a full battery rides it and keeps MANAGE
 $14 with the full-text-radio rule now binding.
+
+## 5.20 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $3.72 | on target (heavy parent merge, zero conflicts) |
+| SYNC | $0.5 | $0.57 | on target |
+| PLAN | ~$8 | $4.53 | under: face reads + ledger greps ran lean |
+| ATTACK | $20 ± 8 | $10.16 (retry) + one UNPRICED failed invocation (exit 143 at 4,174s — over the step envelope; no cost row recorded for the failed run) | retry landed the full contract at half of center — fifth consecutive kill-exit iteration pricing under center; the failed first attempt is the 5.19 "agent error" species again, now at full step length |
+| CONVERGE | $14 ± 6 | $11.32 | inside band, authoring beyond verification AGAIN (the (I) identification + F3 sweep — the verification-opens-theorem-space shape, cheap side) |
+| RESOLVE | $20 ± 8 | $16.29 | inside band: full-depth walks + one inherited-claim refutation with witness + evidence-shape gap closed + byte-final package |
+| REVIEW | $35 ± 15 | ~$12–18 (in flight) | audit (own hand C2/(IDENT) walks + witness re-derivation + fresh two-driver re-run) + filing + battery ×2 (first aborted on ONE lint dangle in the filed face — fix cost one line; lint staged faces BEFORE filing) + folds |
+| MANAGE | $14 | pending | census + scout re-ruling + verify_cycle2 watch |
+| COMMIT | $6 | pending | outbox + root radio + fingerprint verify |
+| **Envelope** | **~$120 (90–165)** | **~$75–90 projected** | low half — the kill-exit discount compounds when CONVERGE/RESOLVE also land cheap-side |
+
+Spawn ledger: none fired (plan §5 held — 75% rule, reorganization before
+extension). Outstanding child caps: verify_cycle2 $150 ($3.75 at census).
+Battery note confirmed again: 59 touched legs this window (vs merge-base
+with main, inflated by the parent wave) — the battery IS REVIEW's big
+line; it aborted once on a lint issue in the newly filed face, so the
+cheap prevention is `wiki lint --path math` on the staged face BEFORE the
+battery, not after.

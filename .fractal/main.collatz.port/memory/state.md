@@ -2,17 +2,16 @@
 name: state
 desc: |
   Current position of the keyhole mission: hatch 4 decided both sides
-  (orbit_selection_functional boundary + endpoint_height_reach's
-  height collar, mandatory dyadic visits, rung-scale residue law --
-  open remainder = the mandatory-visit census question), L690-L692
-  minted with the kernel core landed, the carriage and rigidity
-  estate beneath, the D1-D9 grades consumed with D7 repaired, the
-  scout 64.7/64.8 grading records, the precision sweep, and the
-  61.8/61.9 duties.
+  (orbit_selection_functional boundary + endpoint_height_reach, open
+  remainder = the mandatory-visit census question), L690-L692 minted
+  with the kernel core landed, the carriage and rigidity estate
+  beneath, the D1-D9 grades consumed, the scout grading records, the
+  61.9 PREPARE census (parent 1.20 wave + scout 64.9; cap read-back
+  5,000), and the 61.9 REVIEW/MANAGE queues.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T11:41:58Z
+updated: 2026-07-31T18:37:34Z
 ---
 
 # state
@@ -304,68 +303,86 @@ requirement on g2p)
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
 
-## 61.8 PREPARE census (integration + trajectories)
+## 61.9 PREPARE census (integration + trajectories)
 
-- **Parent 1.19 wave merged (095a9292; pre-merge 71d057c5):**
-  (1) L582 REGRADED TIER 2 (proved | 2) — first tier-2 on divergence
-  ground; the live promotion precedent for this lane's g2_divergence
-  estate (kernel triple + fidelity-confirmed non-author audit is the
-  demonstrated path). (2) Realization-composition pinch filed on
-  L527's `corridor_family_dimension` (THEOREM P + sharp constants
-  L1–L4 + cascade tower T + LEMMA R): the class-wide xhat branch is
-  CLOSED, successor = 2-adic digit-forcing; wide-gap corridor filed
-  DEAD (both derivations mutually confirming); integer-slice
-  exclusion corollary on `full_entropy_corridor` — G1-side motion
-  that bears on the tape bridge's ground (Phase 2). (3) Repair-regrade
-  seven lots graded ASSERTED at root, lots 1–6 repaired in place,
-  lot 7 routed to g2p. (4) Merge conflict: ONE line in
-  `corridor_family_dimension` — both sides had repaired the same
-  display-gate offender (`1/35`), ours `0.02857...` vs parent's
-  `0.0285...`, both lawful truncations-with-ellipsis; took ours per
-  the work-in-progress rule. NOT substantive, nothing parked.
-- **Scout 64.7 merged (970eaa7d):** filing debt f1–f4 cleared on
-  L568's ladder — `routes/full_class_inventory_no_go` (R-7 no-go +
-  four-wall kill map + rescue clause), `routes/deep_stratum_self_lift`,
-  `leads/order_coupling_law` (mint candidate, 22/22 + 8/8 + p=37);
-  `anchor_lift_budget` sharpened to exact floor/ceil pair form. All
-  three new evidence mains RE-RUN GREEN at this seat (exit 0). No
-  fan-out (filing-first); queued poses stand for its next PLAN.
-  Trajectory: ON TRACK.
-- **verify_renderings 99.1 merged (1993a5a3): RETURNED.** D1–D9
-  verdicts at pin fefd0171: D1–D5, D8, D9 refutation-failed; D6
-  refuted-as-stated (load-bearing L684–L689 rows tier 0 under both
-  current and post-L601-repair readings); D7 refuted-as-stated
-  ((A,0) asserted admissible while the same component's ruling
-  requires K≥1 — internal contradiction). Independence record clean
-  (subscriptions stripped before any read, author tree extracted from
-  `git archive` at the pin, no author narrative read); all eight
-  author commands re-run green from archived bytes. Report +
-  attack_notes + independent harness on its seed pages; verdicts
-  read from the committed report at this seat, matching its commit
-  claim. Trajectory: COMPLETE — grade at REVIEW, retirement decision
-  at MANAGE.
-- **verify_rigidity / verify_zone_ii:** already retired (61.6);
-  branch tips are ancestors, no new commits, nothing to do.
-- **Post-merge reconciliation (committed this seat):** the 1.19 wave
-  carried four mechanical index defects on L528's ladder (missing
-  `probe_output` index, stale `main.out` link row, two link-desc
-  drifts) — repaired by regeneration + one pruned dangling row; all
-  gates green after (ledger --check, reflint, wiki lint on math/
-  wiki/helm).
-- No NODE.md retune in the wave; no parked conflicts.
+- **Parent 1.20 wave merged (1f94cc85; pre-merge 62faae48):** one
+  conflict, `lean/Manifest.json` (generated) — resolved by rebuild +
+  `lake exe audit --emit` (8797 jobs green; AUDIT PASS 4527 constants,
+  142 modules, 29 claims — L582 + L683 kernel triples joined the
+  manifest). Wave contents: (1) L582 tier 2 of record on mainline;
+  (2) L683 tier 1 kernel (`Collatz.L683.claim`, FLOOR with explicit
+  consequence fences); kernel lane 70.4/70.5 (L326 global-cap
+  discharge → L581-pi core unconditional, sharp 40/27; odd-point
+  extraction connector); (3) root 1.20: digit_forcing_alignment_bridge
+  lead on L527 (audit SURVIVED) + digit-forcing door program
+  SPONSOR-ARMED at 3,000 — new spearhead adjacent to the tape/keyhole
+  coordinate; (4) g2p 4.15 + g2p-scout 23.21 on L568's ladder:
+  `routes/fibre_lattice_repulsion_svp` (absence heuristic falsified
+  13/14 with certificates, anchoring mechanism isolated),
+  `leads/digit_fibre_count_estimate`, stage_b evidence tree, L565
+  clause-2 three-way split, extended census j≤30, "l568 port
+  reconciliation" recorded on the card; (5) g0 2.17 theta genre closed
+  by theorem + corner_window eighth amendment; g1 3.17 pivot_weld v27
+  frontier + LS-2021 reports; (6) helm/ledger: concentration executed
+  (g1 15,000, g2p 13,500, g0 9,200, kernel 2,000 option (b)), one-time
+  push exception recorded (prohibition unchanged). **Cap read-back:
+  this lane's `max_cost` = 5,000** (helm row "port-program lane (the
+  keyhole) 5,000"; supersedes the seed's 2,500 — 50%/75% judgments key
+  off 5,000). No NODE.md retune; nothing parked.
+- **Scout 64.8/64.9 merged (c7421869):** 64.8 graded the non-lift
+  selection sweep (S-1 congruence cover WORTH-A-NODE — survived exact
+  full-period probe at second rung, all 475 Zone-II heads licensed;
+  generic demand law dead — 330 argmins vs ladder set; S-11 p_max
+  Burgess boundary falsified as theorem transfer, bar strengthens;
+  88-cell mutation figure superseded by the 80/88-aggregate +
+  88/88-structural pair). 64.9 cleared filing debt FD-1..4 under the
+  dedupe directive: `routes/nonlift_congruence_cover` +
+  `leads/selection_independent_floors`, `leads/r_shadow_law`,
+  `leads/import_triviality_frontier`, all evidence mains green
+  (confirmed in the merged diff). Q-7 gate evaluated not-met — honest
+  deferral with flip conditions. ~1.9 iterations left in tranche (its
+  own telemetry). Trajectory: ON TRACK. The four new filings are
+  UNGRADED — REVIEW's adopt-or-grade intake.
+- **upstream_hunter:** just launched (61.8 MANAGE spawn); active
+  (registry: cap 500, spent ~3), zero own commits — branch tip still
+  the 61.8 commit. Too early to judge; nothing to merge.
+- **verify_compositions:** mid-docket; its PREPARE 118.1 recorded the
+  isolation baseline (blind holds, subs table emptied, artifact
+  extracted from pin). Not merged (mid-iteration). ON TRACK.
+- **verify_renderings / verify_rigidity / verify_zone_ii:** fully
+  integrated previously; branch tips ancestors, nothing to do.
+- **Post-merge reconciliation (committed c19458c7):** index link rows
+  regenerated on L568 leads/routes + L527 leads + one L528 evidence
+  index; all gates green after (ledger --check, reflint, wiki
+  update+lint on math/wiki/helm; tree clean).
+
+- **61.9 PREPARE brief miss (recorded at PLAN, first occurrence):** the
+  deltas brief did not mention the parent wave's L601 lean edits
+  (`G1Tower/L601_TapeInfinitudeForm/Statement.lean` +14,
+  `Fidelity.lean` +9) — a statement-fidelity clarification making the
+  `WordH1` pd-free VACUITY BOUNDARY explicit in-kernel (vacuous reading
+  deliberate on every Boolean stream; cannot change TIFStar's truth —
+  violations recover L527 via the realized-word transfer pins; a
+  continuum-sized pd-free stratum inside DIV*–H1 named). Read at PLAN
+  61.9; bears directly on the two L601 dual-reading (e)-classifications
+  REVIEW owes the operator. Single miss — watch; recurring misses go to
+  the parent radio as canon-revision evidence.
 
 ## Open duties
 
-- **61.8 MANAGE queue (this iteration):** (1) verify_renderings
-  RETIREMENT (grading consumed at REVIEW; verify_rigidity precedent;
-  ~$126 unspent cap releases). (2) verify_compositions steward SPAWN
-  per the 61.8 plan (docket D1–D8 over bare_spine_composition +
-  anchor_transport_inventory; $150/2h/0-0-0; pin = the post-REVIEW
-  commit; seed from verify_renderings' NODE.md template). (3) Scout
-  census + steering radio: 64.7 grades of record + the overlap ruling
-  (BF3CCABC answered: cross-link, never duplicate) + dedupe line for
-  the 64.8 FD filing pass naming anchor_transport_inventory,
-  orbit_selection_functional, endpoint_height_reach.
+- **61.9 REVIEW queue:** grade the scout's four 64.9 filings
+  (`routes/nonlift_congruence_cover` — worth-a-node standing to weigh;
+  `leads/selection_independent_floors`, `leads/r_shadow_law`,
+  `leads/import_triviality_frontier`) at the adopt-or-grade pen;
+  check dedupe against orbit_selection_functional /
+  endpoint_height_reach / anchor_transport_inventory (the dedupe
+  directive was in force for its filing pass — verify it held).
+- **61.9 MANAGE queue:** (1) SCOUT RENEWAL decision — ~1.9 iterations
+  left in tranche (cap 1045, spent ~787); retune cadence/width per its
+  telemetry; the S-1 worth-a-node standing bears on whether its next
+  tranche re-aims. (2) upstream_hunter first read (just launched,
+  zero commits — leave to work unless off-task signals appear).
+  (3) verify_compositions mid-docket — no action, watch for RETURN.
 - **61.9 PLAN pose material (ranked by the 61.8 steer):** (a) the
   MANDATORY-VISIT CENSUS QUESTION — the joint distribution of (sheet,
   dip pattern) over the mandatory scale-A visits of the admissible

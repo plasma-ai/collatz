@@ -2695,3 +2695,166 @@ BX open cells close).
   reconcile against residual_region_map before posing.
 - **Budget:** $933.12 remaining on our cap at census; child caps
   outstanding: $150 (verify_cycle2, $3.75 spent).
+
+## 5.20 fold (REVIEW, 2026-07-31)
+
+- **The 5.20 pose came home at the kill horn — full chartroom contract met
+  (audit SURVIVED, audits.md 5.20).** The event_stream_cap run-cluster
+  quotient (queue head, FE80F4E8 intake, scout-filed face) is CONSUMED:
+  DEAD-READING filed in place on
+  `math/spine_potential/L527_g1_tower_kill/routes/event_stream_cap/`
+  (status open → dead; evidence pack: ATTACK's exact driver, byte-identical
+  digests reproduced at four seats, + RESOLVE's residue probe; four
+  mutation controls firing). The walling brick is **(SUPPLY-ZERO)**, a
+  theorem at candidate-proof rung: `k_N = 0`, `h_N = −n` for all
+  `N ≥ N_0 ≤ bitlen(n+1)+2` on EVERY positive seed (no convergence
+  hypothesis) — every supply-side cap is vacuous past `N_0`, for any
+  quotient or transport law, both horns' faces (the L528
+  event_stream_reload_floor supply side verified against its actual text).
+  Both cluster quotients kept demoted as word-level records.
+
+- **The iteration's composition products.** First, the identification
+  criterion (IDENT): `ν(w) ≡ −h_N (mod 2^N)`, `−h_N < 2^N` ALWAYS, hence
+  `−h_N = R_N ⟺ h_N ≤ 0` — event_stream_cap's `h`,
+  tracking_dictionary_excess_census's forecast stream, and
+  residual_region_map link 5's `−h_N` are ONE instrument (third member of
+  the tracking face's identification class; sequencing hygiene for g1).
+  Second, the residue in successor-branch coordinates: past absorption the only
+  live datum is the word-determined pin `q_N = x_N+1 < 3^{O_N}`; the
+  gap-one lock demand is `v_2(q_{r_i}) ≥ d_i`, and the archimedean size
+  count PROVABLY cannot close it at any admissible gap-one rate
+  (`ρ ≤ 5/3 < 1 + log2 3`, exact power comparisons) — the residue is
+  2-adic digit forcing and nowhere else. Sweep: 56 schedules, 444 run
+  starts, largest lock margin −2.
+- **Verdicts:** the pose WON at the dead horn (mechanism named, first
+  probe run, obstruction exact with walling brick, filed in place; the
+  maturation measure counts kills). CONVERGE's (I) "coincide onward"
+  clause REFUTED by RESOLVE with witness `n = 2^61−27` (wrap-bounce at
+  clock 3, no seed bit) — the filed face carries the corrected
+  (IDENT-local)/(IDENT-tail) forms; lesson, binding: **a clause
+  machine-true on all tested seeds is not a theorem — demand the
+  persistence check before "onward" language ships** (the 5.19
+  acceptance-driver species, argument-side).
+- **NZR fence on the record:** sufficient-only for TIF*_min, content = the
+  tracking-support question in block form — never to be opened as a
+  parallel route (carried on the filed face's reopening condition).
+- **Queue after 5.20:** head consumed. Next per plan §4:
+  storage_immune_window (c = 3/2 variable-Q/Mahler certificate —
+  Tschakaloff/lacunary/Mahler literature survey at ITS plan, web license),
+  then greedy_digit_matcher block invariant, beatty_hecke_mahler,
+  two_adic_island_probe, expanding-word routing, G1-R. NEW intake
+  (791D767A, read at RESOLVE, held for SYNC): ALET/PERTIF second-cycle
+  verdicts refuted-as-stated (repairs = intake at next PREPARE), scout
+  24.17 `sunit_alignment_bridge` routed here, a Strassmann/Mahler queue
+  item. **C1 literature flag FIRED (next PLAN, web license):** the
+  five-row table is a carry automaton over Terras cylinder algebra (the
+  stable-regime pin recursion is the Terras map conjugated by `x ↦ x+1`)
+  — survey before any novelty language.
+- **Corpus-hygiene flag (cross-front, ride the root radio):** "pin
+  deficit" names TWO objects on live faces — `k_N = ⌊(x_N+1)/3^{O_N}⌋`
+  (event_stream_cap, link 5) vs the bit-length shortfall δ
+  (pin_deficit_ledger) — equal at the first borrowing-chain clock only,
+  then unrelated. A rename-test misfire hazard; naming repair is the
+  owners' call.
+- **Promotion candidates staged (flag, never fire — next PLAN prices):**
+  (xvii) NEW: the 5.20 bundle — C1 five-row supply table + C2
+  (SUPPLY-ZERO) + (IDENT)/(IDENT-local)/(IDENT-tail) + the gap-one
+  archimedean-corridor impossibility: candidate proofs walked at three
+  seats (ATTACK author, CONVERGE independent-division leg, RESOLVE
+  full-depth) + REVIEW's own hand re-derivation; natural gate the pooled
+  wave-7 verify steward beside (xv) w* and (xvi) repaired
+  KAPPA/DICHOTOMY. Named maturity gap: multi-gap H1 corridor analogue
+  (`O_{r_i}/d_i → 1/(ρ−1)` is gap-one only) — carried on the face.
+- **Process notes:** (1) ATTACK's first invocation died at exit 143 after
+  4,174s (over the 2h step envelope); the retry delivered clean in
+  2,555s/$10.16 — the archived first product (`tmp/attack/prev/`) stays
+  unread/NOT-VERIFIED (its truncated text names a schedule the retry
+  lacks; recorded, not consumed). (2) The battery aborted on first run at
+  `wiki lint --path math` — ONE hyphen-dangle lint defect in the filed
+  face (line 200), fixed at REVIEW's pen, battery restarted; lint the
+  staged face BEFORE filing next time (one-line prevention). (3) The
+  battery's `wiki update --path math` regenerated two parent-wave link
+  rows PREPARE's sweep had not (guarded_three_lift_system entry + a
+  corollary sentence on the L527 leads index; hecke evidence index) —
+  generated-view reconciliation, kept.
+
+## 5.20 MANAGE census (2026-07-31)
+
+- **Subtree at census: 13 children, ALL TERMINAL** (12 completed +
+  mc_universality_gap exited-at-reserve). No stalls, no OR-routes, no
+  over-spend calls, no unpriced rows. Inbox quiet at census open.
+- **verify_cycle2 COMPLETED this iteration** — $54.61 of $150 (36% of
+  cap), signed off 17:34Z, final commit 3fb83795. Both lots delivered,
+  read IN FULL at this seat (9B000F99, 4023E2FB, 1BFBC80D; root copies
+  5306BF9A/B3EBE1AA already sent by the child): **Lot A/BARRIER
+  refuted-as-stated** (the docketed one-claim statement includes a Π⁰₂
+  preamble ABSENT from the digest-authenticated frozen four-file tree;
+  secondary: the exact Type-C census is evidence-unwatched; the
+  mathematical core survived disjoint scaling + hostile re-derivation —
+  refutation-failed). **Lot B/STEPCL refuted-as-stated** (the docketed
+  strengthened transport theorem is carried ONLY by an external tier-0
+  sibling route — the cross-link reading fails dependency clause (e); the
+  10-turn/6-straight exact-verification claim overstates its sole
+  carrier's 3+3 fixed-spine scope; `prune_census.py` exits 0 after
+  deletion of all deep rows — a mutation-blind checker; the
+  conductor/fan/PROJ/C1/C2/BETA/phase/stride mathematics
+  refutation-failed under the filed hypotheses). Both child audits
+  SURVIVED. **Consequences:** (a) neither BARRIER nor STEPCL is a
+  two-cycle survivor — no root radio fires under the 5.19 KERNEL-NEXT
+  rule; (b) the verdicts are STATEMENT-level (docket-vs-frozen-tree
+  mismatches + one bad checker), the repair species of the root's
+  ALET/PERTIF wave (791D767A) — repair-regrade intake for 5.21; (c)
+  promotion candidates (i)/(ii) (barrier_unification bundle,
+  ladder_step_closure sharpening) revert to awaiting-repair.
+- **Merge deferred to 5.21 PREPARE, reason recorded:** 5.20 REVIEW's
+  audited-state fingerprint was still pending at this census (battery
+  resumed after a session-teardown kill mid-battery); merging the child's
+  branch post-audit would stale the review. Grading the steward report
+  ("yours to grade with the root countersigning") happens on the MERGED
+  artifacts at 5.21 — intake item, named, nothing dropped.
+- **Battery continuity note (operator-visible):** REVIEW's background
+  battery (run 2) was killed at the REVIEW session's teardown between
+  legs 16 and 17 (log boundary clean, gates + 16 legs green, `set -e`
+  semantics prove all 16 exited 0). Resume verified against the sorted
+  leg list (first-16 diff exact) and the remaining 43 legs launched at
+  this seat (run 3 log beside run 2's). Lesson: a battery that must
+  outlive its step runs detached-from-session (nohup/setsid) or is
+  chunked; run_in_background dies with the session.
+- **Scout ruling: HOLD, fifteenth consecutive (on the record, this
+  seat):** the queue remains oversupplied — event_stream_cap was consumed
+  this iteration but the intake grew faster: 791D767A
+  (sunit_alignment_bridge + a Strassmann/Mahler item + ALET/PERTIF repair
+  wave), verify_cycle2's two refuted-as-stated lots (grade + repair),
+  the standing five queue items behind storage_immune_window, and the
+  wave-7 verification pool now enlarged by candidate (xvii). Width the
+  queue cannot consume; not a budget reflex. Revisit at 5.21 MANAGE.
+- **Spawns: none fired (plan §5 held).** The wave-7 pooled verify steward
+  prices at 5.21 PLAN/MANAGE with the verify_cycle2 verdicts on the
+  table — candidates: (xv) w*, (xvi) repaired KAPPA/DICHOTOMY, (xvii)
+  the 5.20 bundle; (i)/(ii) rejoin after repair.
+- **Budget:** no child caps outstanding (all terminal). Registry spend at
+  census: verify_cycle2 $54.61 final. Reserve discipline intact.
+
+### 5.20 battery continuity addendum (MANAGE, second teardown)
+
+Run 3 (the 43-leg resume) was ALSO killed at a session teardown —
+mid-leg 22 (`tail_fed_floor_instrument`, header printed, no output;
+legs 1–21 green by fail-fast design). Cumulative green: 16 (run 2)
++ 21 (run 3) = 37 of 59. The final 22 legs (list
+`tmp/review/legs_rest2.txt`, re-including the interrupted leg) now run
+DETACHED (setsid/nohup, PID 72987) into
+`tmp/review/battery_5_20_run4.log`, with a marker file
+`tmp/review/battery_run4.done` written `GREEN` or `FAILED` at exit.
+**Handoff if this session dies too:** the seat that finds the marker
+(a) on GREEN: sweep runtime deposits under `math/` (untracked
+`output/`-style dirs created by legs — 5.19 species; the new
+`event_stream_cap/evidence/output/` included; also restore any
+tracked-file runtime drift via `git show HEAD:<file> > <file>`, never
+git checkout/restore), then (b) compute the audited-state fingerprint
+from the worktree root (command as printed in the REVIEW step charter)
+and append it as the one addendum to the 5.20 audits.md entry, then
+(c) COMMIT proceeds normally. On FAILED: read the failing leg's output
+in run4.log — a leg red on a foreign row is a waiver candidate per the
+5.16/9519E785 precedent (root radioed, not edited); a leg red on OUR
+filed evidence blocks the outbox claim and is repaired at the warmest
+seat.

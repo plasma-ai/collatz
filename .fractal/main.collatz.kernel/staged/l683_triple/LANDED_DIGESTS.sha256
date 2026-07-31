@@ -6,4 +6,5 @@ a516e8a2a9ae35e3b12cbe06b704fb3bbe9ac5e63c0374620173aeecf87923eb  O3dFundamental
 61b7286ad6b0d5e3a1a07c54eacb026a4bae5e803fdad2423f393abeadf5995f  Proof.lean
 0d215778eafab8cad52afba8a0d93697a7b84433c47bc01470a37ab9c8d528ae  QualitativeTarget.lean
 699847b6d64e3f74c878af59eda39aee0abfa6e858b42908fb1a99e394c2c373  Statement.lean
-9d97bf4007541fd4f0fde4414e400cc9622a4c0e38ffa67f82436d8a091b068b  lean/Manifest.json
+# lean/Manifest.json is generated and deliberately not byte-pinned here:
+# its global bytes change whenever any later kernel claim lands.

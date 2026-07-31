@@ -1,0 +1,565 @@
+{
+  "L6_exact_fibers": {
+    "S": [
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "zero": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "arithmetic": "exact integers and Fraction; no float",
+  "boundary": {
+    "S_prime": 2129412227129308898286361090030589822,
+    "c": 80338388389,
+    "junction_sizes": {
+      "321295702319": 2,
+      "321295702321": 5
+    },
+    "keeper": 34265571280700536290052764619540748591,
+    "keeper_lift_count": 968344569232298862646695,
+    "next_junction": {
+      "3": {
+        "base": 139,
+        "dropper": 1369554795901712742261457098128756018572214351588763893899,
+        "keeper": 1331992541219843459347456957913709476888736427470107967627,
+        "sizes": [
+          3,
+          2
+        ]
+      },
+      "4": {
+        "base": 110,
+        "dropper": 1317758543540199255383760671961603746634065951996591997038,
+        "keeper": 1280196288858329972469760531746557204950588027877936070766,
+        "sizes": [
+          4,
+          2
+        ]
+      },
+      "5": {
+        "base": 33,
+        "dropper": 1087245277091920228922671113030053847452664904982764453921,
+        "keeper": 670543400271212167167032263112272279031436700320865976353,
+        "sizes": [
+          5,
+          2
+        ]
+      },
+      "6": {
+        "base": 7,
+        "dropper": 309373573954849340144667918472560003546644150364347039751,
+        "keeper": 271811319272980057230667778257513461863166226245691113479,
+        "sizes": [
+          6,
+          2
+        ]
+      }
+    }
+  },
+  "failing_inputs": {
+    "boundary": "replace c<S' by c<=S' or alter a keeper size",
+    "filter": "invert the cross-rung membership test",
+    "screen": "delete any exact H hit or perturb either band endpoint",
+    "support": "force r(-1)=0"
+  },
+  "negative_orbit_vector": {
+    "-6": {
+      "DIV*": true,
+      "H1": true,
+      "period_word": "1",
+      "preperiod": 4,
+      "states": [
+        -6,
+        -3,
+        -4,
+        -2,
+        -1
+      ]
+    },
+    "-5": {
+      "DIV*": true,
+      "H1": false,
+      "period_word": "110",
+      "preperiod": 0,
+      "states": [
+        -5,
+        -7,
+        -10
+      ]
+    },
+    "-4": {
+      "DIV*": true,
+      "H1": true,
+      "period_word": "1",
+      "preperiod": 2,
+      "states": [
+        -4,
+        -2,
+        -1
+      ]
+    },
+    "-3": {
+      "DIV*": true,
+      "H1": true,
+      "period_word": "1",
+      "preperiod": 3,
+      "states": [
+        -3,
+        -4,
+        -2,
+        -1
+      ]
+    },
+    "-2": {
+      "DIV*": true,
+      "H1": true,
+      "period_word": "1",
+      "preperiod": 1,
+      "states": [
+        -2,
+        -1
+      ]
+    },
+    "-1": {
+      "DIV*": true,
+      "H1": true,
+      "period_word": "1",
+      "preperiod": 0,
+      "states": [
+        -1
+      ]
+    }
+  },
+  "non_LC_counterprobe": {
+    "Q_sum": 20,
+    "colliding_top_seeds": [
+      0,
+      8
+    ],
+    "lower": [
+      3,
+      1
+    ],
+    "lower_modulus": 8,
+    "readings": [
+      0,
+      0
+    ],
+    "upper": [
+      8,
+      5
+    ]
+  },
+  "nonsingleton_stopping_counterexample": {
+    "E_J": [
+      0,
+      1
+    ],
+    "J": 1,
+    "checked_prefix_rows": [
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          3,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          4,
+          3
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          5,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          6,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          7,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          8,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          9,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          10,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          11,
+          1
+        ]
+      },
+      {
+        "fiber": [
+          0,
+          1
+        ],
+        "through": [
+          12,
+          1
+        ]
+      }
+    ],
+    "cofinal_extension": "(3,1),(4,3),(A,1) for every A>=5",
+    "conclusion": "a non-singleton finite prefix is an exact stopping certificate",
+    "spread": "2^3 <= D(4,3)=11"
+  },
+  "pin": "30cb19ae82bde6635850e2bb28df26d5979295f3",
+  "rational_screen": {
+    "H_exact": [
+      {
+        "A": 450248,
+        "K": 284075,
+        "S_bits": 450227
+      },
+      {
+        "A": 752242,
+        "K": 474612,
+        "S_bits": 752222
+      },
+      {
+        "A": 1054236,
+        "K": 665149,
+        "S_bits": 1054217
+      },
+      {
+        "A": 1356230,
+        "K": 855686,
+        "S_bits": 1356211
+      }
+    ],
+    "H_screen_candidates_exactly_confirmed": 4,
+    "alpha_width_lt_2^-400": true,
+    "ambiguous_H_cases": 0,
+    "ambiguous_band_cases_exactly_decided": 0,
+    "band_hits": 89243,
+    "greedy_prefix": [
+      [
+        41,
+        26
+      ],
+      [
+        125,
+        79
+      ],
+      [
+        190,
+        120
+      ],
+      [
+        209,
+        132
+      ],
+      [
+        274,
+        173
+      ],
+      [
+        293,
+        185
+      ],
+      [
+        358,
+        226
+      ],
+      [
+        377,
+        238
+      ],
+      [
+        442,
+        279
+      ],
+      [
+        526,
+        332
+      ],
+      [
+        610,
+        385
+      ],
+      [
+        675,
+        426
+      ]
+    ],
+    "max_k": 3000000,
+    "method": "positive rational log series; 300-bit fixed point with certified endpoints",
+    "window_interior_hits": []
+  },
+  "small_LC_ladders": [
+    {
+      "ladder": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "result": {
+        "cap": 2,
+        "histogram": {
+          "1": 4090,
+          "2": 3
+        },
+        "mismatches": 0,
+        "non_translate_runs": 0,
+        "oversize": 0,
+        "reading_groups": 4093,
+        "residues": 4096
+      }
+    },
+    {
+      "ladder": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          2
+        ]
+      ],
+      "result": {
+        "cap": 2,
+        "histogram": {
+          "1": 4090,
+          "2": 3
+        },
+        "mismatches": 0,
+        "non_translate_runs": 0,
+        "oversize": 0,
+        "reading_groups": 4093,
+        "residues": 4096
+      }
+    },
+    {
+      "ladder": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          3
+        ]
+      ],
+      "result": {
+        "cap": 2,
+        "histogram": {
+          "1": 4090,
+          "2": 3
+        },
+        "mismatches": 0,
+        "non_translate_runs": 0,
+        "oversize": 0,
+        "reading_groups": 4093,
+        "residues": 4096
+      }
+    },
+    {
+      "ladder": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "result": {
+        "cap": 2,
+        "histogram": {
+          "1": 4090,
+          "2": 3
+        },
+        "mismatches": 0,
+        "non_translate_runs": 0,
+        "oversize": 0,
+        "reading_groups": 4093,
+        "residues": 4096
+      }
+    }
+  ],
+  "status": "PASS",
+  "support_separation": [
+    {
+      "S": 2,
+      "r0": 0,
+      "r_minus1": 2,
+      "rung": [
+        5,
+        3
+      ]
+    },
+    {
+      "S": 9,
+      "r0": 0,
+      "r_minus1": 9,
+      "rung": [
+        8,
+        5
+      ]
+    },
+    {
+      "S": 2119,
+      "r0": 0,
+      "r_minus1": 2119,
+      "rung": [
+        19,
+        12
+      ]
+    },
+    {
+      "S": 2201038,
+      "r0": 0,
+      "r_minus1": 2201038,
+      "rung": [
+        27,
+        17
+      ]
+    },
+    {
+      "S": 834071666424,
+      "r0": 0,
+      "r_minus1": 834071666424,
+      "rung": [
+        46,
+        29
+      ]
+    },
+    {
+      "S": 310704135815539109,
+      "r0": 0,
+      "r_minus1": 310704135815539109,
+      "rung": [
+        65,
+        41
+      ]
+    },
+    {
+      "S": 16052375468484279299270,
+      "r0": 0,
+      "r_minus1": 16052375468484279299270,
+      "rung": [
+        84,
+        53
+      ]
+    },
+    {
+      "S": 1132531200329899111585573801553627853667411,
+      "r0": 0,
+      "r_minus1": 1132531200329899111585573801553627853667411,
+      "rung": [
+        149,
+        94
+      ]
+    }
+  ],
+  "transport_exhaustive": {
+    "cap": 7,
+    "histogram": {
+      "1": 6781,
+      "2": 12499,
+      "3": 12089,
+      "4": 7847,
+      "5": 11357,
+      "6": 35019,
+      "7": 22565
+    },
+    "mismatches": 0,
+    "non_translate_runs": 0,
+    "oversize": 0,
+    "reading_groups": 108157,
+    "residues": 524288
+  }
+}
