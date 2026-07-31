@@ -1,18 +1,20 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope
 desc: |
-  Open door (gap G3): Lemma ST -- the per-window dwell charge the
-  primary route spends on every beyond-threshold non-dipping
-  window -- has no statement anywhere in the corpus, and its
-  provenance is forked across source-registry rows (L358 = L536 vs
-  L383 = L538): a missing-statement gap, resolved by an import
-  act, not a reading act. File ST's source statement with its
-  window-class quantifier explicit (and L538(ii)'s exit-type/gap
-  quantifier, the same registry read), settle the fork, then grade
-  the scope extension. Until the import lands the composite's
-  citable text consumes ST only as a named hypothesis on the
-  crossing class, and the ST-free fallback's financing is itself
-  open on the st_free_charge_financing route.
+  Open door (gap G3, re-priced): Lemma ST -- the per-window dwell
+  charge the primary route spends on every beyond-threshold
+  non-dipping window -- has no reachable statement ANYWHERE
+  (repo, git history, published record; the import act is dead as
+  posed), but every displayed constant decodes exactly into
+  Terras's admissible-word count, so g*(j) is definable IN-TREE as
+  the census capacity crossing of L341(iii): the door's resolution
+  is now a MINT act -- state and prove the ST candidate on the
+  census, with its window-class quantifier explicit -- not an
+  import. L538(ii)'s quantifiers cannot be imported either
+  (orthogonal basis). Until the mint lands the composite's citable
+  text consumes ST only as a named hypothesis on the crossing
+  class, and the ST-free fallback's financing is itself open on
+  the st_free_charge_financing route.
 tags: []
 sources: []
 status: open
@@ -26,7 +28,30 @@ updated: 2026-07-24T11:54:19Z
 
 ***
 
-**Status: open.**
+**Status: open — re-priced: the import act is DEAD as posed; the
+resolution is a MINT.**
+
+**The re-price (the import verdict).** The independent source hunt
+is complete and negative
+([[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]):
+no reachable ST statement exists in the repo, its git history, or
+the published record (Terras 1976 read whole at source; six
+distinctive-string searches empty, logged) — the fork below settles
+as "no source statement exists on either row." But the verdict's
+positive half re-prices the door rather than walling it: every
+displayed constant decodes exactly into Terras's admissible-word
+count — h_inf = log₂(3)·H(1/log₂3) = 1.5056439... is the
+per-gap-step entropy of the L341(iii) census and the displayed
+exponents are H(γ) = 0.94996... — so g*(j) is definable IN-TREE as
+the census capacity crossing, and the door's resolution converts
+from an unexecutable import to a MINTABLE ST candidate: state and
+prove the per-window dwell charge on the census class, quantifier
+explicit. L538(ii)'s exit-type/gap quantifiers CANNOT be imported
+the same way (orthogonal basis, per the verdict lead); any up-exit
+use below the exact-certificate end still consumes an unstated
+hypothesis until the mint states its class. The original import
+framing below is retained as the door's history; its "import act"
+is superseded by this re-price.
 
 **The gap.** The primary charge route prices each beyond-threshold
 non-dipping window at g*(j) + 1 ~ 0.664 j + 1 via Lemma ST -- and
