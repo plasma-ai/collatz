@@ -94,6 +94,20 @@ separating the box from W = 203,490 cosets in dimension 46 is a tight regime,
 not a soft one. A usable bound has to beat that, and no bound is claimed
 here.
 
+**Ranking.** The corner door's
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree-two
+decision]] routes the whole surviving Delta-consumption of the
+S-degree-<=2 carry-form class to exactly this instrument class: pivot
+realizability of the linear closure form is a small-residue containment
+— the least nonnegative residue of a Z-linear form must land in an
+explicit sparse set — and a PROVED containment bound is the corner
+residue demand's single named object. The corner instantiation differs
+from this page's (7, 5) exemplar in one load-bearing way: it lives at
+the full modulus Delta (the closure form's pivot congruence), not at a
+fixed prime divisor, so the fixed-conductor fence does not reach it.
+This lead is the front's top pose candidate for that demand; the
+bridge obligation above is its posed sub-problem shape.
+
 ## Fences and sign
 
 Twin-neutral: this is a finite-place identity, consumed only jointly with the

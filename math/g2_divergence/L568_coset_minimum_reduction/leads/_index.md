@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T09:21:27Z
+updated: 2026-07-31T11:38:42Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -56,6 +56,19 @@ non-targets covered identically) and, certified by discrete logs,
 at every rung of L568's own nine-rung ladder (depth <= 2,
 I <= 1920). Filed so the next reader of the reopening clause does
 not rebuild it.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
+CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
+|V_2(q)| <= C*q*2^{-2L} -- forced-separator words whose image
+under a fixed odd unit mod 2^{kS} lands in (0,q) -- not an order
+lower bound. Two equivalent formulations (Dirichlet-kernel
+product / Beatty-digit dual), the restricted-digit literature
+home with the base-degeneracy caveat, and a three-door
+convergence: L393's two-band residual and L565's up-window tail
+want the hard lower-bound half of the same Maynard-template
+instrument, this lead the easy upper-bound half. Measured margins
+43x-1e8 at fourteen decided hard rows say the ask is loose.
+Claim-sized spawn material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]:
 Open lead: the borrow machine B_D -- odd b emits 1 and
@@ -143,10 +156,16 @@ material.
 this claim's ground as ONE importable arithmetic statement --
 all-pattern PP-COS-ESC follows from a multiplicative-order lower
 bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
-|3^Delta-2^S|); dominant case ord_{M_pi}(2^S) > 2^Delta *
-M_pi^{Delta/S}, Delta/S <= 2/3. The import is an OPEN obligation;
-the gcd(Delta,S) > 1 algebraic-factor sub-family defeats it as
-stated and needs a factor-aware pose.
+|3^Delta-2^S|); operative dominant case ord_{M_pi}(2^S) > 2^Delta
+* ceil(M_pi/2^S) (the power form 2^Delta * M_pi^{Delta/S} is
+unsatisfiable at every pattern -- the repair is proved on the
+page). The repaired import is itself FALSE as a universal
+statement: the exact census through period 22 kills 41 of 115
+reduced-conductor classes on exact r-windows, 15 order-hopeless
+among them. Every surviving pose concedes the failing windows --
+the per-(pi, r) disjunction on this page (phase cover OR corrected
+size demand OR projection capacity) and the two-clause
+factor-aware re-pose on this claim's routes ladder.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
 inventory level: no Shparlinski 2014 prime-power paper exists; the
@@ -155,6 +174,14 @@ prime-power statement; the p = 3, k growing, full-index regime is
 Korobov's, all equidistribution (enemy direction). The one pointwise
 repulsion species at theorem level is the p-adic two-log floor
 (Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/relation_desert_reformulation/_index|relation_desert_reformulation/]]: Reformulation lead: the order import's dominant case is equivalent
+(candidate-proof, two-sided, loss O(log^2 M)) to a relation-lattice
+desert at M_pi -- no short relation 2^a 3^b == 1 mod M_pi off the
+line Z(S,-Delta). The UNIVERSAL constant-one desert is refuted by
+four exact off-line witnesses at period-15/16 classes; the
+Carmichael carve-out is a sound one-sided detector, not an exact
+classifier. Survives: the bridge and the restricted-regime ask.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
 ladder_step_closure e'-sequence and its evidence's D_prev data,
@@ -270,7 +297,7 @@ head-count question.  Tier-0 refutation record.
 
 ***
 
-Twenty-five leads stand on this claim, twenty-two open and three dead.
+Twenty-seven leads stand on this claim, twenty-four open and three dead.
 Two localize the missing object: the zone-localization entry
 splits the center gate into an anchor-local zone covered
 unconditionally by floors and transport and a generic-offset zone

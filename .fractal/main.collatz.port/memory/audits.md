@@ -243,3 +243,65 @@ updated: 2026-07-30T21:16:45Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 61.6
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T10:39:56Z (`date -u`).
+- **Iteration:** 61.6.
+- **Central claim:** the conditional bare-spine composition chain (staged
+  under `tmp/resolve/promote/bare_spine_composition/`): (1) on any cofinal
+  nondegenerate (LC) spine, the keyhole reading family determines the exact
+  seed fiber by reading-only reconstruction (top-rung lifts filtered by
+  reduction into the previous level; inverse limit = a run of ≤ min_j ℓ_j
+  consecutive integer translates); (2) finite binary support is constant on
+  every reading fiber, with EMPTY exceptional census (a straddling fiber
+  would need −1 and 0 to share a reading, but r(0)=0 ≠ S=r(−1) at every
+  admissible rung); (3) `CollatzConjectureC ⟺ G0_L ∧ G1_L ∧ G2P_L` on any
+  such spine — no lift index, no tight-rung retreat — conditional
+  in-statement on tier-0 rows (L601/L684–L689 fidelity, rigidity Lemma
+  1/Theorem 2); (4) the hypothesis is dischargeable: L(6), an explicitly
+  constructed cofinal all-scale-(LC) spine wholly inside the lossy band
+  (Q≡6), proved by band selection + Dirichlet, so the composition on L(6)
+  is conditional only on the tier-0 corpus rows.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: (1) own-code
+  refutation attempt at this seat (`tmp/review61.6/audit_refute.py`,
+  written from the stated formulas only, bare python3, exact integers) at
+  FRESH parameters no prior seat used — band-vs-divmod identity on the
+  fresh window K ∈ (2000,2600] (0 mismatches, 19 six-banded); L(6)
+  regenerated from my own band test (recorded 12 rungs = exact prefix),
+  Q≡6/nondegeneracy/(LC)/spread verified per pair in exact integers;
+  separation r(0)=0 ≠ S=r(−1) at all 8 transport cells, every L(6) rung,
+  and 300 fresh random admissible rungs; EXHAUSTIVE
+  reconstruction-vs-direct-grouping at fresh height 20 on a fresh ladder
+  (7,3),(12,7),(16,10),(20,12): 1,048,576 residues, 994,421 readings, 0
+  mismatches, partition total exact; the −6/−5 witness words re-walked by
+  my own orbit code (0100 1^∞ and (110)^∞ confirmed); R1's keeper decided
+  by my own arithmetic at the (41,26)→(125,79) junction (c=80338388389 <
+  S', keeper shares the depth-1 reading, top-rung lift count 7) — the
+  printed output is `AUDIT PASS (0 failures)`, refutation FAILED on every
+  prong; (2) the census argument and the partition/substitution logic
+  re-derived at this seat (fiber members differ by ordinary integers ⇒
+  integrality fiber-constant; straddle forces −1,0 into one fiber, killed
+  by separation; the six substitution rows were read verbatim from the
+  live ledger by RESOLVE this iteration and the G1_L mapping re-checked
+  here against L687's no-DIV*-hypothesis clause). One audit-side
+  correction to my own driver recorded: the recorded 12 L(6) rungs are a
+  display PREFIX of the scan, not its entirety — my initial full-equality
+  expectation was the defect, not the product. Records: all three stamps
+  current (61.6); CONVERGE (claude-opus-5) and RESOLVE (claude-fable-5)
+  model stamps match their deployed step pins; ATTACK's codex/gpt-5.6-sol
+  pin corroborated by CONVERGE from the session rollout. SURVIVED is
+  hygiene, not a tier: everything is tier-0 author-recorded candidate
+  proof (conditional where stated) and files at exactly that rung; the
+  chain's own fresh-context verification steward is a future spawn.
+- **Fingerprint (computed after all writes):** `f1ba26a731441bcd26db5238ec24543c02f029b2`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

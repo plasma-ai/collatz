@@ -31,7 +31,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 LEGS = [
-    [sys.executable, str(HERE / "plateau_all_rungs.py"), str(HERE / "out")],
+    [sys.executable, str(HERE / "plateau_all_rungs.py"), str(HERE / "output")],
     [sys.executable, str(HERE / "ceiling_exact_points.py")],
     [sys.executable, str(HERE / "intercept_uniform.py")],
     [sys.executable, str(HERE / "defect_tolerant.py")],

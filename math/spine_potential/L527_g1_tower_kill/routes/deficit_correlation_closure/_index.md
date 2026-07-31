@@ -84,21 +84,32 @@ cofinality clause; nothing here is a divergence statement or H1 progress.
 
 ## Foundations (the exact conditional deficit law — mint candidates)
 
-With Δ(w) = N − bitlength(R_N(w)) and R_N the dictionary residue (L600):
+With Δ(w) = N − bitlength(R_N(w)) and R_N the dictionary residue (L600).
+**Dependency standing (disclosure).** R_N is L600's dictionary residue,
+consumed load-bearing throughout this package; L600's live ledger row is
+proved, tier 0 (author-recorded, own chain — no independent-verification
+rung). Every statement below rides that standing until L600 crosses it.
 
-- **THEOREM A (candidate proof; exhaustively machine-checked at N = 16
-  and independently re-implemented at levels 4–15, all 32,760 words).**
-  Conditioned on ANY event in the σ-algebra of the first r letters:
+- **THEOREM A (the positive-probability conditional law; candidate
+  proof; exhaustively machine-checked at N = 16 and independently
+  re-implemented at levels 4–15, all 32,760 words).** Conditioned on any
+  event of POSITIVE PROBABILITY in the σ-algebra of the first r letters:
   P(Δ ≥ K) = 2^{−K} EXACTLY for K ≤ N − r, and for K > N − r the entire
   conditional mass is one atom per cylinder — the cylinder's own minimal
-  lift. The Δ-vs-grammar correlation is exactly zero below the boundary;
-  there is no approximate regime. (PROPOSITION Δ is the r = 1 case.)
-- **THEOREM C (rigidity; candidate proof).** Words with minimal lift
-  < 2^b correspond exactly to odd integers < 2^b whose true orbits carry
-  the grammar: post-horizon letters are orbit OUTPUTS, not design
-  parameters. The correlation question is, without loss, short-integer
-  orbit statistics — the no-design form of the localization, re-derived
-  from the dictionary bijection alone.
+  lift. The positive-probability fence is load-bearing: on the empty
+  event both numerator and denominator vanish and the conditional
+  probability is undefined. The Δ-vs-grammar correlation is exactly zero
+  below the boundary; there is no approximate regime. (PROPOSITION Δ is
+  the r = 1 case.)
+- **THEOREM C (rigidity; candidate proof; scope b ≤ N, the deficit
+  regime).** For b ≤ N, words with minimal lift < 2^b correspond exactly
+  to odd integers < 2^b whose true orbits carry the grammar: the
+  word-to-least-residue map is a bijection and no two distinct integers
+  in [0, 2^b) ⊂ [0, 2^N) are congruent modulo 2^N, so post-horizon
+  letters are orbit OUTPUTS, not design parameters. The correlation
+  question is, without loss, short-integer orbit statistics — the
+  no-design form of the localization, re-derived from the dictionary
+  bijection alone.
 - **THEOREM D (periodic deficit law; candidate proof, scope D ≥ 2).**
   A periodic design's minimal lifts are truncations of the rational
   x* = c/(2^p − 3^o): Δ is eventually periodic in the block count with
@@ -137,8 +148,11 @@ must be tested against realization).
   anchors); derived witness cost 2θ ≈ 1.36 bits/V against the measured
   1.5–1.6; soft critical threshold V* ≈ 13–14 past which typical-seed
   supply stops growing — constructions are the only supply there. Atom
-  correlation of fixed-link grammars measured ≈ 0 (≤ 5% relative
-  deviation over all level-21 cylinders).
+  correlation of fixed-link grammars: NOT uniformly flat — the
+  measurement's maximum relative deviations over level-21 cylinders are
+  0.4207 (G1 at V = 10), 0.4338 (G2 at V = 5) and 2.1553 (GW at V = 5);
+  exact check at G2, V = 5: the maximum over β = 12..21 is
+  33303/76777 > 1/20, attained at β = 12.
 
 ## The open statement, instruments, and first probe
 
@@ -367,6 +381,17 @@ merely-unbounded depths.
   (u_m = c·2^{−pm} mod B, word-end value (3^{om}u_m − c)/B) is the
   second steering coordinate for constructions outside the Mersenne
   family.
+
+- Frontier reconciliation: the exact integer witnesses on
+  [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
+  (least-witness frontier, exhaustive envelope through 2.32·10^11) and
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]
+  (rooted witnesses through threshold 25; V = 26 first unresolved)
+  supersede this page's constructed V = 5 and V = 7 witnesses as the
+  supply frontier of record. The rooted instrument this route names is
+  built on the latter lead, where the width identity and freeze theorem
+  re-pose its growth demand as a positive pass-density demand: the
+  guarded rooted reverse tree provably freezes at the first probed root.
 
 ## Owner's grade (the owning front)
 

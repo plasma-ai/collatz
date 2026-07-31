@@ -1,0 +1,14 @@
+{
+  "atanh_terms": 2200,
+  "criterion_K_bit_coefficient": 133,
+  "criterion_constant_bits": 120,
+  "criterion_q_multiplier": 10,
+  "decimal_scale_digits": 1000,
+  "expected_direct_transitions": 15,
+  "expected_last_A": "2891749283347274585532309907898123722661582487773815042477226",
+  "expected_last_K": "1824490662732734601669105440867448004203383915810101771945345",
+  "expected_spine_rungs": 649,
+  "l328_denominator_constant": 720,
+  "planted_nonmonotone": [],
+  "tail_K_bits": 200
+}

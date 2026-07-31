@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T23:21:17Z
-updated: 2026-07-30T23:43:06Z
+updated: 2026-07-31T08:31:05Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence
@@ -41,6 +41,8 @@ zero-letter reduction; the drop-`ω` mutation fires. Close:
 `checks=17 failures=0 words=8190 stage_cases=54486 boundary=4974`.
 
 [[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence/results.json|results.json]]: ...
+
+[[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate package verdict for ALET.
 
 ***
 

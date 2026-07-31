@@ -350,6 +350,38 @@ updated: 2026-07-29T13:41:03Z
   installs and engine verification beside it; the plan's $45–70 band
   was right.
 
+## 2.14 (the degree-two decision)
+
+- ATTACK **$9.22** (34.3 min) — under the sub-$15 novelty alarm on a
+  decide-the-class pose; the alarm fired and the anchor test
+  discharged it with the right answer (the instrument branch IS the
+  m=2 complement re-encoding — fourth consecutive anchor-test kill;
+  the attack self-reported and re-aimed to the wall branch honestly).
+  Confirmed pattern: on a pose whose branch (a) is instrument-shaped
+  over classical substrate, expect sub-band ATTACK and price the
+  verification chain as the product's real engine.
+- CONVERGE and RESOLVE both overdelivered decisively AGAIN (fifth+
+  consecutive): CONVERGE's C11/C12 (trichotomy + local-adaptive
+  closure + the vacuity trap) and RESOLVE's E/E′/F (granularity
+  closure + degree-free factorization) are the iteration's actual
+  decision — the inherited wall alone would have left the class
+  open. The new-work-headroom rule is now structural: on any
+  decide/classify pose, the verification seats ARE the closers.
+- REVIEW (this seat): audit engine 16 checks (ninth distinct
+  implementation) + 121-check staged re-run + 3 repair-docket
+  executions with mutation probes + lead ranking + route/door edits;
+  the staged-complete promote package (page + manifest + 7 engines,
+  digest-pinned) again made filing mechanical — demand this shape
+  from RESOLVE every iteration.
+- Divergence to carry: the plan priced REVIEW $50–85 expecting the
+  repair slice + filing; actuals landed in-band with the mutation
+  probes included. The FILING_MANIFEST's exact-hunk form held: all
+  three hunks applied verbatim against live pages; one staged-page
+  defect found at gates (two wikilinks pointed at a door-local
+  leads/ path for a ladder-level lead) — cheap fix, but add
+  "reflint the staged page's wikilinks against the live tree" to
+  RESOLVE's staging checklist.
+
 ## 2.12 (the full-modulus m ≥ 2 kill + the intake wave)
 
 - Seat spends: PREPARE $6.27 · SYNC $0.83 · PLAN $6.98 (incl. the

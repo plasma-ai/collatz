@@ -192,9 +192,16 @@ residual there and this map's gap g2 is one instrument menu for it.
    **Arm R (positive-entropy rigidity).** The face's forced entropy
    `h_w ≥ 1/c_* > 0.3208` (or `≥ 7861/27095`-adjacent under link 6's
    extension) is exactly the hypothesis positive-entropy two-prime
-   rigidity needs; see
+   rigidity needs. The previously boarded homogeneous frame on
    [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity]]
-   for the boarded frame and its two priced gap theorems. Creature-safe by
+   is DEAD as recorded by its filing front (killed under all four
+   conventions its text offered); what stands there is the
+   asymmetric-receiver reopening condition and the G1-A interface
+   draft with three named gaps, plus one reusable dictionary any
+   reboarded frame must answer to (the receiver's cusp coordinate
+   equals the Diophantine quality of x_k mod 3^{a_k}). This arm's
+   entropy-floor transport observation is untouched by that death —
+   only the frame pointer was stale. Creature-safe by
    the face's own entropy floor (bounded integer orbits are periodic,
    hence zero-entropy).
 

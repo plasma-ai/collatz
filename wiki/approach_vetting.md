@@ -118,6 +118,40 @@ reformulation ladders repeatedly reached the same death by the covariance test
 after spend, when the twin certificate was computable at the plan seat for free
 — this rule moves that kill to before the first priced hour.
 
+## The cover-pricing kill test (mechanism pricing before construction)
+
+Any instrument whose kill mechanism is a COVER of a carry/word language that
+excludes a lattice by interval disjointness is priced BEFORE construction:
+consecutive permitted lattice points sit at exact spacing g, a lattice-free leaf
+meets at most 2 g-cells, so the certificate carries at least N_occ/2 intervals —
+and N_occ is measurable, often PROVABLE via an IFS interval-attractor identity
+that turns occupancy of an astronomically large word class into a small
+exact-rational covering check. Check: compute the occupancy floor and the census
+ceiling; a certificate priced above the ceiling kills the mechanism
+unconditionally, before any construction is funded. Carrying record: the
+corner_window door's amendment and block-compression pages on the G0 corner
+shell (candidate rung), where the first application priced a collider's
+interval-closure mechanism out unconditionally (>= 2^67.09 intervals against a
+2^64.44 census ceiling). Transfers to any future cover-and-exclude instrument on
+either side of the pinch.
+
+## The carry-collapse kill test (one-sided, linear instruments)
+
+The carry of every contiguous cyclic factor of a closed word is its endpoint
+form S(V) = 2^{A(V)} z − 3^{K(V)} y, so every Z-linear functional of factor
+carries reduces to a Z-linear combination of {2^A z, 3^K y} — factor-carry
+bookkeeping cannot consume the defect Delta. Check (one-sided): if a proposed
+cycle-side instrument's deciding quantity has S-degree \<= 1 in the carries, it
+is PRE-KILLED — the collapse identity reduces it to endpoint data that every
+candidate already satisfies; otherwise the test is silent (degree >= 2
+instruments are not cleared, only not killed). Carrying record: the
+carry_collapse evidence page under the corner_window door on the G0 corner
+shell, at
+`math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/carry_collapse`
+(candidate rung). Calibration: validated four-for-four on that door's recorded
+dead ends — each prior dead-end instrument would have been killed at plan time
+by this test, before its profiles were built.
+
 ## The rename-of-live-lane novelty test
 
 Before pricing any "new approach": strip the proposal's vocabulary

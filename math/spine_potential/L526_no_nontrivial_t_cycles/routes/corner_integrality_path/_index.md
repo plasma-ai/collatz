@@ -164,10 +164,16 @@ navigation, never standing.
    (the n_0 = 46 pricing, the fixed-conductor fence's class), per
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|the
    door's carry_collapse wall page]] and its one-sided kill test
-   (the pre-filter every future g1 pose runs first); the surviving
-   demand is arithmetic on unreduced exponential magnitudes
-   >= Delta, smallest named open object the S-degree->=2 carry
-   forms. The door's ranked
+   (the pre-filter every future g1 pose runs first); the
+   S-degree-<=2 slice of that demand is DECIDED (the door's
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree-two
+   decision page]]: no conditioning granularity yields a mechanism,
+   and closure is consumable once, linearly, at every S-degree), so
+   the surviving demand re-prices to a proved small-residue
+   containment for the LINEAR closure form -- the
+   linear_form_kernel lead's closest-vector object -- with
+   S-degree->=3 forms formally open but already bound by the same
+   residue factorization. The door's ranked
    purchase branches (floor buy / census bracket) move up
    accordingly against any further covering-mechanism construction. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
@@ -181,7 +187,14 @@ navigation, never standing.
    strictly stronger artifact; the census bracket undercuts both
    (its accounting on the sibling map and the door's amended bar).
    Any purchase closes m = 92 outright; the residue is the in-tree
-   theorem swing.
+   theorem swing. The residue thread is also ROUTE-UNIQUE: the
+   moving-modulus geometric-sumset OR-route beside it (the
+   [[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit
+   route]]) is dead by exact obstruction — fixed-divisor orbit/order
+   data cannot force the corner miss (the
+   [[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/_index|certificate_admission_price
+   lead]]'s same-conductor witness pair) — so this gap's residue
+   demand has no live sibling route.
 6. **Gap g2 -- the program-reliance leg at full strength (owner:
    [[g0_cycles/L4_conditional_cycle_length_floor/doors/kernel_verified_floor/_index|L4's
    kernel_verified_floor door]]).** C2's floor provenance is the one

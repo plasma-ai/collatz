@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T09:21:27Z
+updated: 2026-07-31T11:38:42Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -31,6 +31,14 @@ the coset-inventory fiber is priced no-inventory by an exact
 Poisson calibration, and an accident-budget null prices the whole
 record as consistent with noise, naming the finite battery that
 would decide it.  Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/factor_aware_two_clause_repose/_index|factor_aware_two_clause_repose/]]: Open route: the surviving re-pose of the periodic-conductor order
+import after its displayed dominant-case inequality was refuted at
+exact census classes. Two clauses -- (FA-I) an arithmetic tail for
+r >= R(pi) with the exponent-share collapse conceded up front via a
+per-factor demand floor, and (FA-II) a certified finite-window
+decision for r < R(pi). Calibrated onsets; the sole open arithmetic
+content is the X_d cap. Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/imprimitive_telescope/_index|imprimitive_telescope/]]: Open route on the composite-cell structure of the deep-regime
 census: at imprimitive S-unit conductors the diagonal subgroup
@@ -66,6 +74,15 @@ is exactly the surviving obligation: measured coverage diameters
 are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
 anchor-empty coset; the growth-law leg is deleted by a rung-local
 epsilon lemma at recorded strength.  Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient form
+onto SAT-searched exact-string rewriting termination certificates
+(Yolcu-Aaronson-Heule): encode the corner all-odd/low-lift quota
+system as nondeterministic exact rewriting, search matrix
+interpretations on the RESTRICTED systems. Stage (a) is
+machine-checked with an independent audit; the binary-only shortcut
+is impossible (bin(3^D) nonregular), so the next obligation is the
+mixed-base rule system plus a quota-counter interface.
 
 ***
 

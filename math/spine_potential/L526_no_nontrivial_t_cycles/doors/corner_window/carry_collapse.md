@@ -318,7 +318,15 @@ show no super-cancellation (min relative gap \(5.4\times10^{-3}\)); the
 2,309 exact equalities are all orbit-product coincidences. Conjecture
 (stated as such): window-forced smallness of a scale-matched quadratic
 carry form demands orbit-point product coincidences — orbit data, not
-\(\Delta\) arithmetic. The class stays OPEN.
+\(\Delta\) arithmetic. On the congruence side that conjecture is now
+superseded by theorem: the \(S\)-degree-\(\le2\) class is **DECIDED** —
+see
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|the
+degree-two decision page]] — no conditioning granularity yields a
+mechanism, and the class's entire surviving \(\Delta\)-consumption is
+pivot realizability of the LINEAR closure form (a small-residue
+containment, the linear_form_kernel object). Closure is consumable
+exactly once, and linearly, at every \(S\)-degree.
 
 ## Evidence
 

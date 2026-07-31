@@ -1,0 +1,56 @@
+{
+  "arithmetic": "exact Python integers; no floating point",
+  "blocks": 24000,
+  "c": 2,
+  "ceiling_normal_form_brackets_checked": 23926,
+  "entry_certificates": {
+    "increment_bound_from_j74": true,
+    "j73_below": true,
+    "j74_above": true
+  },
+  "factor_complexity": {
+    "16": 26,
+    "24": 56,
+    "32": 91,
+    "8": 9
+  },
+  "mutation": {
+    "detected": true,
+    "first_ceiling_bracket_failure": 74,
+    "kind": "reverse every post-prefix greedy decision"
+  },
+  "parity_length": 65078,
+  "rational_c_ladder": [
+    {
+      "c": "1/2",
+      "ceiling_brackets_checked": 2989,
+      "crossing": 11
+    },
+    {
+      "c": "1/1",
+      "ceiling_brackets_checked": 2970,
+      "crossing": 30
+    },
+    {
+      "c": "21/20",
+      "ceiling_brackets_checked": 2968,
+      "crossing": 32
+    },
+    {
+      "c": "11/10",
+      "ceiling_brackets_checked": 2966,
+      "crossing": 34
+    },
+    {
+      "c": "3/2",
+      "ceiling_brackets_checked": 2949,
+      "crossing": 51
+    },
+    {
+      "c": "2/1",
+      "ceiling_brackets_checked": 2926,
+      "crossing": 74
+    }
+  ],
+  "scope": "Finite exact audit of the c=2 normal form and pinned counts, plus six rational-c normal-form calibrations. The all-real-c cubic theorem is the separate elementary proof."
+}

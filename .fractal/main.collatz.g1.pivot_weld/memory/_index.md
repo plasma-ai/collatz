@@ -4,12 +4,16 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-30T23:03:01Z
-updated: 2026-07-31T03:44:10Z
+updated: 2026-07-31T08:02:27Z
 ---
 
 # memory
 
 [[audits|audits]]: The review-seat audit ledger: one entry per iteration — model stamp,
 timestamp, iteration label, central claim, verdict, fingerprint addendum.
+
+[[frontier|frontier]]: The node's working frontier state and instrument facts: settled V-range,
+the V=26 obstruction, dead routes, the live search levers, and seat
+calibration.
 
 ***
