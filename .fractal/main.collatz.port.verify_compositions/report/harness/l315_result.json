@@ -27,51 +27,405 @@
       "321295702321": 5
     },
     "keeper": 34265571280700536290052764619540748591,
-    "keeper_lift_count": 968344569232298862646695,
-    "next_junction": {
-      "3": {
-        "base": 139,
-        "dropper": 1369554795901712742261457098128756018572214351588763893899,
-        "keeper": 1331992541219843459347456957913709476888736427470107967627,
-        "sizes": [
-          3,
-          2
-        ]
-      },
-      "4": {
-        "base": 110,
-        "dropper": 1317758543540199255383760671961603746634065951996591997038,
-        "keeper": 1280196288858329972469760531746557204950588027877936070766,
-        "sizes": [
-          4,
-          2
-        ]
-      },
-      "5": {
-        "base": 33,
-        "dropper": 1087245277091920228922671113030053847452664904982764453921,
-        "keeper": 670543400271212167167032263112272279031436700320865976353,
-        "sizes": [
-          5,
-          2
-        ]
-      },
-      "6": {
-        "base": 7,
-        "dropper": 309373573954849340144667918472560003546644150364347039751,
-        "keeper": 271811319272980057230667778257513461863166226245691113479,
-        "sizes": [
-          6,
-          2
-        ]
-      }
-    }
+    "keeper_lift_count": 968344569232298862646695
   },
   "failing_inputs": {
     "boundary": "replace c<S' by c<=S' or alter a keeper size",
     "filter": "invert the cross-rung membership test",
+    "k2_dropper_census": "shift the canonical-wrap threshold by one lower modulus",
     "screen": "delete any exact H hit or perturb either band endpoint",
-    "support": "force r(-1)=0"
+    "support": "force r(-1)=0",
+    "theorem6_both_continuations": "move the constructed dropper from block Q'-1 to Q'-2"
+  },
+  "k2_dropper_census": {
+    "criterion": "keeper iff c+n*2^A < 2^A'-D'; wrap gives singleton",
+    "lossy_L6_symbolic": {
+      "E_J": [
+        321295702319,
+        321295702320
+      ],
+      "Q_prime": 6,
+      "S_prime": 202866237440104074233552513555785989790268262584953759162,
+      "c": 871294468958891087316984578369603279,
+      "current_readings": [
+        88205982919,
+        5739587716013146381605791507735035897
+      ],
+      "current_rungs": [
+        [
+          41,
+          26
+        ],
+        [
+          125,
+          79
+        ]
+      ],
+      "grid_size": 36893488147419103232,
+      "keeper_readings": 31539467176460636612,
+      "left_endpoint": 321295702319,
+      "singleton_readings": 10708041941916933240,
+      "upper": [
+        190,
+        120
+      ],
+      "witnesses": {
+        "dropper": {
+          "fiber": [
+            265963067165562986320357486203300853092826472103059872047
+          ],
+          "grid_index": 31539467176460636612,
+          "reading": 202866237440104074247306510300065941321750514762956140778,
+          "seed": 265963067165562986320357486203300853092826472103059872047
+        },
+        "keeper": {
+          "fiber": [
+            111276280188138316248023526967020851319504396920886352175,
+            111276280188138316248023526967020851319504396920886352176
+          ],
+          "grid_index": 0,
+          "reading": 871294468958891087316984578369603279,
+          "seed": 111276280188138316248023526967020851319504396920886352175
+        }
+      },
+      "wrap_threshold_M_minus_D": 1341540567778909171504714882094228168319702094694166150047
+    },
+    "lossy_small_exhaustive": [
+      {
+        "E_J": [
+          0,
+          1
+        ],
+        "Q_prime": 3,
+        "S_prime": 13,
+        "brute_census": {
+          "extensions": 10,
+          "fiber_size_histogram": {
+            "1": 4,
+            "2": 6
+          },
+          "groups": {
+            "0": [
+              0,
+              1
+            ],
+            "1": [
+              49
+            ],
+            "5": [
+              56
+            ],
+            "6": [
+              40,
+              41
+            ],
+            "7": [
+              24,
+              25
+            ],
+            "8": [
+              8,
+              9
+            ],
+            "9": [
+              57
+            ],
+            "14": [
+              48
+            ],
+            "15": [
+              32,
+              33
+            ],
+            "16": [
+              16,
+              17
+            ]
+          }
+        },
+        "c": 0,
+        "current_readings": [
+          0
+        ],
+        "current_rungs": [
+          [
+            3,
+            1
+          ]
+        ],
+        "grid_size": 8,
+        "keeper_readings": 6,
+        "left_endpoint": 0,
+        "singleton_readings": 4,
+        "upper": [
+          6,
+          4
+        ],
+        "witnesses": {
+          "dropper": {
+            "fiber": [
+              48
+            ],
+            "grid_index": 6,
+            "reading": 14,
+            "seed": 48
+          },
+          "keeper": {
+            "fiber": [
+              0,
+              1
+            ],
+            "grid_index": 0,
+            "reading": 0,
+            "seed": 0
+          }
+        },
+        "wrap_threshold_M_minus_D": 47
+      },
+      {
+        "E_J": [
+          5,
+          6
+        ],
+        "Q_prime": 3,
+        "S_prime": 13,
+        "brute_census": {
+          "extensions": 10,
+          "fiber_size_histogram": {
+            "1": 4,
+            "2": 6
+          },
+          "groups": {
+            "2": [
+              37
+            ],
+            "3": [
+              21,
+              22
+            ],
+            "4": [
+              5,
+              6
+            ],
+            "5": [
+              53,
+              54
+            ],
+            "6": [
+              38
+            ],
+            "10": [
+              45
+            ],
+            "11": [
+              29,
+              30
+            ],
+            "12": [
+              13,
+              14
+            ],
+            "13": [
+              61,
+              62
+            ],
+            "14": [
+              46
+            ]
+          }
+        },
+        "c": 5,
+        "current_readings": [
+          1
+        ],
+        "current_rungs": [
+          [
+            3,
+            1
+          ]
+        ],
+        "grid_size": 8,
+        "keeper_readings": 6,
+        "left_endpoint": 5,
+        "singleton_readings": 4,
+        "upper": [
+          6,
+          4
+        ],
+        "witnesses": {
+          "dropper": {
+            "fiber": [
+              37
+            ],
+            "grid_index": 6,
+            "reading": 2,
+            "seed": 37
+          },
+          "keeper": {
+            "fiber": [
+              53,
+              54
+            ],
+            "grid_index": 0,
+            "reading": 5,
+            "seed": 53
+          }
+        },
+        "wrap_threshold_M_minus_D": 47
+      },
+      {
+        "E_J": [
+          2,
+          3
+        ],
+        "Q_prime": 3,
+        "S_prime": 13,
+        "brute_census": {
+          "extensions": 10,
+          "fiber_size_histogram": {
+            "1": 4,
+            "2": 6
+          },
+          "groups": {
+            "0": [
+              2,
+              3
+            ],
+            "1": [
+              50,
+              51
+            ],
+            "2": [
+              34,
+              35
+            ],
+            "3": [
+              19
+            ],
+            "7": [
+              26
+            ],
+            "8": [
+              10,
+              11
+            ],
+            "9": [
+              58,
+              59
+            ],
+            "10": [
+              42,
+              43
+            ],
+            "11": [
+              27
+            ],
+            "16": [
+              18
+            ]
+          }
+        },
+        "c": 2,
+        "current_readings": [
+          2
+        ],
+        "current_rungs": [
+          [
+            3,
+            1
+          ]
+        ],
+        "grid_size": 8,
+        "keeper_readings": 6,
+        "left_endpoint": 2,
+        "singleton_readings": 4,
+        "upper": [
+          6,
+          4
+        ],
+        "witnesses": {
+          "dropper": {
+            "fiber": [
+              18
+            ],
+            "grid_index": 6,
+            "reading": 16,
+            "seed": 18
+          },
+          "keeper": {
+            "fiber": [
+              34,
+              35
+            ],
+            "grid_index": 0,
+            "reading": 2,
+            "seed": 34
+          }
+        },
+        "wrap_threshold_M_minus_D": 47
+      }
+    ],
+    "tight_boundary_counterexample": {
+      "E_J": [
+        5,
+        6
+      ],
+      "Q_prime": 1,
+      "S_prime": 5,
+      "all_extensions_singleton": true,
+      "brute_census": {
+        "extensions": 4,
+        "fiber_size_histogram": {
+          "1": 4
+        },
+        "groups": {
+          "2": [
+            6
+          ],
+          "4": [
+            13
+          ],
+          "7": [
+            5
+          ],
+          "10": [
+            14
+          ]
+        }
+      },
+      "c": 7,
+      "cofinal_extension": "(3,1),(4,3),(A,1) for every A>=5",
+      "consequence": "the nonsingleton prefix r1=1 determines final fiber size 1",
+      "current_readings": [
+        1
+      ],
+      "current_rungs": [
+        [
+          3,
+          1
+        ]
+      ],
+      "grid_size": 2,
+      "keeper_readings": 0,
+      "left_endpoint": 5,
+      "singleton_readings": 4,
+      "tail_proof": "for A>=5: D=2^A-3, Q=1, S=3; admissible, LC, cofinal",
+      "upper": [
+        4,
+        3
+      ],
+      "witnesses": {
+        "dropper": {
+          "fiber": [
+            5
+          ],
+          "grid_index": 0,
+          "reading": 7,
+          "seed": 5
+        }
+      },
+      "wrap_threshold_M_minus_D": 5
+    }
   },
   "negative_orbit_vector": {
     "-6": {
@@ -160,118 +514,6 @@
       8,
       5
     ]
-  },
-  "nonsingleton_stopping_counterexample": {
-    "E_J": [
-      0,
-      1
-    ],
-    "J": 1,
-    "checked_prefix_rows": [
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          3,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          4,
-          3
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          5,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          6,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          7,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          8,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          9,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          10,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          11,
-          1
-        ]
-      },
-      {
-        "fiber": [
-          0,
-          1
-        ],
-        "through": [
-          12,
-          1
-        ]
-      }
-    ],
-    "cofinal_extension": "(3,1),(4,3),(A,1) for every A>=5",
-    "conclusion": "a non-singleton finite prefix is an exact stopping certificate",
-    "spread": "2^3 <= D(4,3)=11"
   },
   "pin": "30cb19ae82bde6635850e2bb28df26d5979295f3",
   "rational_screen": {
@@ -545,6 +787,110 @@
       ]
     }
   ],
+  "theorem6_both_continuations": {
+    "Q_prime": 6,
+    "junction": [
+      [
+        125,
+        79
+      ],
+      [
+        190,
+        120
+      ]
+    ],
+    "spread": "2^125 <= D(190, 120)",
+    "tested_sizes": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "witnesses": {
+      "3": {
+        "E_J": [
+          139,
+          140,
+          141
+        ],
+        "base": 139,
+        "dropper": 1369554795901712742261457098128756018572214351588763893899,
+        "keeper": 1331992541219843459347456957913709476888736427470107967627,
+        "left_endpoint": 139,
+        "lift_blocks": [
+          0,
+          5
+        ],
+        "sizes": [
+          3,
+          2
+        ]
+      },
+      "4": {
+        "E_J": [
+          110,
+          111,
+          112,
+          113
+        ],
+        "base": 110,
+        "dropper": 1317758543540199255383760671961603746634065951996591997038,
+        "keeper": 1280196288858329972469760531746557204950588027877936070766,
+        "left_endpoint": 110,
+        "lift_blocks": [
+          0,
+          5
+        ],
+        "sizes": [
+          4,
+          2
+        ]
+      },
+      "5": {
+        "E_J": [
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "base": 33,
+        "dropper": 1087245277091920228922671113030053847452664904982764453921,
+        "keeper": 670543400271212167167032263112272279031436700320865976353,
+        "left_endpoint": 33,
+        "lift_blocks": [
+          0,
+          5
+        ],
+        "sizes": [
+          5,
+          2
+        ]
+      },
+      "6": {
+        "E_J": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "base": 7,
+        "dropper": 309373573954849340144667918472560003546644150364347039751,
+        "keeper": 271811319272980057230667778257513461863166226245691113479,
+        "left_endpoint": 7,
+        "lift_blocks": [
+          0,
+          5
+        ],
+        "sizes": [
+          6,
+          2
+        ]
+      }
+    }
+  },
   "transport_exhaustive": {
     "cap": 7,
     "histogram": {

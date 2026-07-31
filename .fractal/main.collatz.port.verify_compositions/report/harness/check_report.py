@@ -35,7 +35,16 @@ def main() -> int:
     l568 = json.loads((harness / "l568_result.json").read_text())
     mutations = json.loads((harness / "mutation_result.json").read_text())
     assert l315["status"] == l568["status"] == "PASS"
-    assert l315["nonsingleton_stopping_counterexample"]["E_J"] == [0, 1]
+    assert "nonsingleton_stopping_counterexample" not in l315
+    assert l315["theorem6_both_continuations"]["tested_sizes"] == [3, 4, 5, 6]
+    tight = l315["k2_dropper_census"]["tight_boundary_counterexample"]
+    assert tight["E_J"] == [5, 6]
+    assert tight["keeper_readings"] == 0
+    assert tight["singleton_readings"] == 4
+    assert tight["all_extensions_singleton"] is True
+    assert "**C4 — refuted-as-stated" in text.split("## Verdicts", 1)[1]
+    assert not any(word in text.split("## Verdicts", 1)[1]
+                   for word in ("verdict withheld", "re-pose pending"))
     assert mutations["all_killed"] is True
     print("REPORT AND HARNESS CONTRACT: PASS")
     return 0
