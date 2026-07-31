@@ -42,4 +42,13 @@ no `MERGE_HEAD`, `git log --merges main.collatz.g0..HEAD` empty), merge-base
 subscriptions EMPTY (header row only), inbox 0 unread / 0 total (no UUIDs to
 log). Seed grep clean (exit 1, no hits). No breach.
 
+Iteration 67.4 re-check: all four checks match the baseline literally —
+worktree committed-clean (`git status` clean, own commits
+`7832666c`/`a8b2fd61`/`c86d07ee` since base; no `MERGE_HEAD`,
+`git log --merges main.collatz.g0..HEAD` empty), merge-base
+`f599dd371ed6ffdf1770f38837add4c962064b94` unchanged, pin resolves with
+`git archive` extraction listing committed files (exit 0), subscriptions
+EMPTY (header row only), inbox 0 unread / 0 total (no UUIDs to log). Seed
+grep clean (exit 1, no hits). No breach.
+
 ***

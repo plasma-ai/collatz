@@ -234,4 +234,96 @@ updated: 2026-07-30T22:58:45Z
   all live under the excluded node tree; the tracked corpus surface is
   untouched, so the claim-bearing surface this token certifies is empty).
 
+## 67.4 — lot 4 (uck cross-reading pair) verification report and pool wrap
+
+- **Model stamp:** Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+- **Timestamp:** 2026-07-31T00:38:47Z.
+- **Central product:** the lot-4 section of `report.md` (uck cross-reading
+  pair, verdict **refuted-as-stated** on the shared support surface — the
+  unsupported present-tense L328 closure sentence at both homes and the
+  broken cited L618 size-law receipt — with the cross-reading alignment,
+  both uck engines, the six-monomial identity, the finite censuses, and the
+  substantive L618 calculations recorded as refutation-failed) plus the
+  preserved harness `harness/lot4_uck/` with four planted controls, and the
+  pool wrap (header read inventory, Independence, Debts finalized; no
+  `Pending` token remains).
+- **Verdict: SURVIVED** — not refuted by this pass. Reasons, each re-derived
+  from artifacts, never the record's self-assessment:
+  - Contract check (frozen `wiki/nodes/verify.md`) clause by clause: header
+    block extended with the 135-file/1,092,619-byte lot-4 read inventory;
+    (a) restatement of both homes with the claim-by-claim cross-reading
+    table (eight aligned surfaces, divergence attack failed); (b) all eight
+    canonical modes + eight named patterns + both pointed-elsewhere
+    disciplines verdicted; (c) three weakest steps re-derived (six-monomial
+    collapse telescoping, m-free-at-fixed-cell with the exact infinite
+    fixed-K family (1,h+1,h+1), what L328 supplies vs. the five unfiled
+    predicates); (d) strongest attack exhibited line-precise with named
+    repair shapes; (e) dependency check with the dual navigation/literal
+    reading properly left to the commissioner. Verdict words spelled in
+    full. Lots 1–3 bodies untouched (`git diff HEAD` shows exactly four
+    hunks: header, lot-4 stub replacement, Independence, Debts).
+  - Both refutation witnesses independently confirmed from pinned bytes by
+    my own commands, not from the harness's word: (1) door `_index.md`
+    Program text "close large parameters by L328" (:365-372 window) and
+    route `_index.md:114-115` "L328 closes large parameters on both sides"
+    in the present tense, while route `:128-145` says "the five battery
+    steps carry no exact predicates in this entry yet" and both committed
+    uck engines have zero `L328`/`Rhin` hits (grep -c = 0 on the pinned
+    bytes of `evidence/main.py` and `direct_scan.py`); (2) my own pin
+    extraction of `L618.../evidence/size_law_135/` + literal
+    `shasum -a 256 -c SHA256SUMS.txt` exits 1 — the manifest lists six
+    files, `probe.py`/`pairs.tsv`/`result.json` OK, `SUMMARY.md`/
+    `run.stdout`/`run.stderr` FAILED open (absent from the pin: `git
+    ls-tree` shows exactly five committed files); `probe.py:6` imports
+    unpinned `gmpy2` and `:39` defaults `--sign-through 16` while the
+    committed `result.json` carries 18 `conductor_signs` rows — the
+    defaults-mismatch confirmed from bytes.
+  - Load-bearing evidence re-run fresh in `tmp/audit/lot4/`: harness normal
+    run exit 0 with four `PASS LEG` rows (`cross_reading_alignment`,
+    `evidence_and_cell_first_reproduction` printing
+    cell_first_cells=1714 / cell_first_configurations=52921,
+    `unsupported_l328_closure_surface`, `filing_time_dependency_discipline`),
+    `AUDIT_OUTCOME=REFUTED_AS_STATED`, `VERDICT=PASS`; all four controls
+    (`diverge_conductor`, `corrupt_output`, `qualify_l328`, `promote_l618`)
+    exit 1, each flipping exactly its named leg — no tautological leg found.
+    The legs are substantive: `support_leg` checks six independent
+    machine-checkable facts against the extracted frozen bytes;
+    `dependency_leg` parses the pinned filing-ledger commit `af14b436`
+    (disclosed in the report) rather than asserting; the harness is
+    stdlib-only and its subprocess sites are `git rev-parse`/`git archive`
+    self-extraction, bounded candidate-engine runs in a temp extraction,
+    and the pinned `git show` ledger read.
+  - (e) re-read live myself: `git show main.collatz.g0:math/lemmas.md` at
+    parent commit `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf` — L2 proved
+    tier 2, L328 proved tier 1 (no stale), L337 proved tier 0, L372 proved
+    tier 1 (no stale), L526 open, L587 open, L618 proved tier 0. Matches the
+    report's (e) rows exactly.
+  - Report-killer hunt: every claimed attack is exhibited — the (d)
+    numbers not printed by the harness were located in the preserved
+    execute runs (`tmp/lot4/runs/refutation_search.log`:
+    `PRIMITIVITY_TESTED=310464 BAD=0`, `TAIL_TESTED=459 BAD=0`); every
+    harness leg has a demonstrated failing input (the four single-leg red
+    controls, re-run by me); Debts names the rejected recursive-cleanup
+    command, the size-law defaults mismatch, and the deliberately-unrun
+    optional deep anchors with the proof's own cost/warrant language —
+    nothing staged was silently dropped. Nothing found.
+  - Node gate re-run fresh: `bash scripts/test.sh` exit 0,
+    `steward gate battery: all green` (log `tmp/audit/lot4/node_test.log`).
+- **Fingerprint** (recorded after all writes; command run exactly as below
+  from the worktree root):
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool6/.fractal/main.collatz.g0.verify_pool6/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool6/.fractal/main.collatz.g0.verify_pool6/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash —
+  correct here by construction, fourth time in this pool's pattern:
+  `NODE_DIR` verified set in the running shell so `${NODE_DIR%/*}` excludes
+  the whole `.fractal` tree; the report, harness, plan, and memory writes
+  all live under the excluded node tree; the tracked corpus surface is
+  untouched, so the claim-bearing surface this token certifies is empty).
+
 ***

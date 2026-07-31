@@ -26,14 +26,26 @@
   charter. In total the lot plus charter comprised 63 files and 324,838 bytes;
   all 24 JSON documents and the corridor TSV parsed, and every other file was
   decoded and read.
+- **Frozen lot-4 surfaces read:** all 104 committed files beneath the
+  `math/g0_cycles/L372_area1_shell/doors/`
+  `area_r_usable_depth_collapse/` door and all eight files beneath the
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/`
+  `one_defect_uck_rung/` route. The Program's citation closure added the
+  complete 17-file L618 dossier, L337's card/proof, and L328's
+  card/proof/primary engine. With the frozen verify charter, the final lot-4
+  read inventory comprised 135 files and 1,092,619 bytes; all 29 JSON
+  documents parsed and every file decoded.
 - **Frozen dependency and contract surfaces read:**
   `math/g0_cycles/L372_area1_shell/_index.md`,
   `math/g0_cycles/L372_area1_shell/_proof.md`,
-  `math/g1_tower/L328_rhin87_effective_measure/_index.md`, and
+  the complete L618 dossier, L337's card/proof,
+  `math/g1_tower/L328_rhin87_effective_measure/_index.md`,
+  its proof/primary engine, and
   `wiki/nodes/verify.md`.
-- **Read method:** every lot and frozen dependency byte was read by
-  `git archive` or `git show` at the pin, never from a working tree. Contract
-  part (e) alone used the sanctioned live-ledger read identified below.
+- **Read method:** every byte used to adjudicate a lot or frozen dependency
+  was read by `git archive` or `git show` at the pin, never substituted from
+  a working tree. Contract part (e) alone used the sanctioned live-ledger read
+  identified below.
 
 ## Lot 1 — L587 second cycle
 
@@ -1159,17 +1171,363 @@ Each mutation flips only its intended leg.
 
 ## Lot 4 — uck cross-reading pair
 
-Pending. No lot-4 artifact was read or verdict filed in this pass.
+### (a) Pair restated
+
+The door-side Program and the route-side transport note describe one
+cross-reading, not an implication between the two open programs.
+
+On the door side, the top-band convergent-word program multiplies by a shallower
+convergent conductor.  Its exact transfer carrier is
+
+\[
+\rho_jD_{j-m}-\rho_{j-m}D_j
+=(-1)^{j-m+1}2^{p_{j-m+1}+p_{j-m}-2}K_{j-m,j},
+\]
+
+with \(K\) a deformed continuant.  A usable depth additionally needs size,
+valuation, and coprimality inputs.  On the route side, a periodic comb
+\(C=(k,h)\), repeated \(m-1\) times with one defective circuit
+\(C'=(k+\kappa,h+\eta)\) at position \(b_0\), is multiplied by
+
+\[
+D(C)=2^{k+h}-3^k.
+\]
+
+The repeated geometric sums then collapse to six signed monomials.  The two
+homes align the following roles:
+
+- \(D(C)\) plays the door's auxiliary \(D_{j-1}\);
+- the six-monomial identity plays the depth-continuant collapse;
+- the split over \(b_0\) plays the seam-spread regime split;
+- the intended large-parameter input is L328;
+- only the order “size, valuation, gcd” and the T-form normalization lesson
+  transport.  The door's \((W)/(G)\) selector does not transport, neither
+  program subsumes the other, and no theorem or mint rides the note.
+
+The audited assertion is that the two descriptions say the same mathematics
+and that their declarative content is supported by the committed route probe
+and the door artifacts it names.
+
+#### Claim-by-claim cross-reading table
+
+| surface | door Program | route transport note | audit |
+|---|---|---|---|
+| Domain | periodic-comb bottom band versus Christoffel top band; neither statement subsumes the other | one-defect cell-coordinate instance of the *template*; door theorems do not transport | aligned |
+| Auxiliary conductor | \(D(C)\) against \(D_{j-1}\) | \(D(C)\) “plays \(D_{j-1}\)” | aligned |
+| Collapse carrier | six monomials against depth continuant \(K\) | six-monomial relation “plays” the continuant collapse | aligned; both exact finite carriers reran |
+| Regime variable | defect position versus seam frames | \(b_0\) versus seam-spread frames | aligned |
+| Large-parameter input | “close large parameters by L328” | “L328 closes large parameters on both sides” | textually aligned but unsupported as a present-tense closure |
+| Transported content | navigation only; neither statement subsumes; no uck mint before audit | battery order and T-form lesson only; \((W)/(G)\) has no comb analogue; no mint | aligned |
+| Finite uck evidence | cited through the route | nine-check engine and parameter-bounded scan | reproduced exactly |
+| L618 size-law receipt | depth carrier and size normalization cited | T-form ruling cited | substantive probe reproduced, but the committed manifest is broken and the dependency is unpinned |
+
+No constant, conductor index, domain, sign, or scope qualifier is contradicted
+between the two homes.  The divergence attack therefore failed.  The pair falls
+instead on its shared support surface.
+
+### (b) Audit-checklist verdicts
+
+#### Canonical modes
+
+1. **“Almost all” upgraded to “all”: not found.** The transport note is
+   explicitly an open, uniform posed problem; the finite boxes are separately
+   labelled empirical.
+2. **Induction presupposing termination: not applicable.** No orbit induction
+   occurs.
+3. **Probabilistic or averaging heuristic as proof: not found in the
+   cross-reading.** The route engine has seeded sample legs, but the identities
+   were re-derived algebraically and the two cited censuses are exhaustive on
+   their stated finite domains.
+4. **Circular use of a Collatz-equivalent statement: not found.** The
+   cross-reading relates two proper cycle subprograms and expressly says no
+   theorem transports.
+5. **Exceptional sets dropped: survived.** The comb and Christoffel domains
+   remain distinct; the \((W)/(G)\) selector's missing comb analogue, the
+   \(\Delta>0\) sign fence, and the infinite fixed-\(K\) family are all named.
+6. **2-adic conjugacy misuse: not applicable.** The statements use exact
+   integer carry identities and odd conductors, not a shift-to-integers
+   transport.
+7. **Finite verification presented as uniform closure:
+   refuted-as-stated.** Door `_index.md:369-370` and route
+   `_index.md:114-115` say in the present tense that L328 closes large
+   parameters.  Yet route `_index.md:128-145` calls L328-closability part of
+   the posed battery, says its five exact predicates are not in the entry, and
+   asks that they be stated before a cover table exists.  Neither committed uck
+   engine contains an L328/Rhin leg.  Thus the finite exact evidence does not
+   support the displayed uniform-closure sentence.
+8. **Relaxed or averaged dynamics substituted for the actual object: not
+   applicable.** Every computed carry is the literal exponent-word carry.
+
+#### Named patterns
+
+1. **Model-class transport instead of entailment: survived.** Both homes call
+   the relation a template/navigation cross-reading and deny theorem
+   transport or subsumption.
+2. **Uniformity inferred from finitely many instances:
+   refuted-as-stated.** The uck engines close \(K\le14\) and the separate
+   parameter box, but no exact L328-closing predicates or proof are committed.
+   The sentence “L328 closes” is stronger than “the posed inequalities are
+   intended to be L328-closable.”
+3. **Consequence sentences are claim surfaces:
+   refuted-as-stated.** The shared present-tense L328 sentence is auditable
+   independently of the surrounding “navigation, not a claim” disclaimer.
+   The correct candidate-strength wording is prospective until the predicates
+   and their implications are proved.
+4. **Sequence quantifiers carry inventory bounds: survived elsewhere.** The
+   route states every finite parameter bound and explicitly proves by the
+   family \((1,h+1,h+1)\) that fixed \(K\) does not bound the domain.  Its
+   all-cell conclusion remains a posed subproblem, not a finite-scan
+   consequence.
+5. **Reproducibility notes are claims: mixed; the uck runs survived, the cited
+   size-law receipt is refuted.** The uck `main.py`, `direct_scan.py`,
+   `results.json`, `direct_scan.json`, and `direct_scan.stdout` all reproduced
+   exactly.  By contrast, literal
+   `shasum -a 256 -c evidence/size_law_135/SHA256SUMS.txt` on the cited L618
+   T-form receipt exits 1: `SUMMARY.md`, `run.stdout`, and `run.stderr` are
+   listed but absent.  Its `gmpy2` dependency has no local version pin.
+6. **Verdict words spelled in full: satisfied here.** This report says
+   `refuted-as-stated` and `refutation-failed` in full.
+7. **Certified-bracket functions fail loudly: survived on the executed
+   probes.** The uck computations use integers.  The cited size-law probe
+   carries a signal timeout that exits 124, and its verdict-bearing brackets
+   use integer cross-multiplication; floating logarithms populate display
+   fields only.
+8. **Harness leg with no failing input: survived for this vehicle.** The four
+   preserved legs have four demonstrated single-leg controls: conductor-map
+   divergence, output corruption, prospective qualification of the L328
+   sentence, and a synthetic tier-1 L618 ledger row.
+
+The ensemble-deduplication discipline is not applicable: no orbit-ensemble
+significance claim occurs.  The evidence-tests-its-own-clauses discipline
+fails exactly at the L328 closure sentence: no committed route leg consumes
+L328 or would turn red if the unfiled cover predicates were not L328-closable.
+
+### (c) Weakest steps re-derived
+
+#### 1. The two auxiliary-conductor collapses really have the advertised form
+
+For block lengths \(k_b\), excesses \(h_b\), cumulative endpoints \(t_b\), and
+\(e_b=t_b+\sum_{c<b}h_c\), direct telescoping gives
+
+\[
+\rho(w)=3^K-2^A+
+\sum_b2^{e_b}(2^{h_b}-1)3^{K-t_b}.
+\]
+
+For \(m-1\) copies of \(C=(k,h)\) and one \(C'\), multiplying the geometric
+sums by \(D(C)=2^{k+h}-3^k\) leaves the route's six displayed monomials.
+Fresh execution checked 8,310 exact instances.  Independently, a cell-first
+enumeration evaluated the right side above without constructing words and
+recovered 52,921 parameter-box configurations and zero divisibility hits.
+
+On the door side, the shared recurrence
+
+\[
+v_n=A_nv_{n-1}+B_nv_{n-2},\qquad v_n=(\rho_n,D_n),
+\]
+
+implies
+
+\[
+v_j=K_{r,j}v_{r+1}+L_{r,j}v_r.
+\]
+
+Taking determinants with \(v_r\) and inserting the adjacent Wronskian yields
+the displayed depth determinant.  The cited L618 primary engine reran all
+sixteen checks and reproduced its committed result bytes.
+
+These are analogous cross-determinant operations.  They are not a substitution
+that turns one theorem into the other, exactly as both pages say.
+
+#### 2. “\(m\)-free at fixed cell” is an algebraic shape, not yet a uniform kill
+
+The route's explicit exponents contain \(mk\) and \(m(k+h)\).  At fixed cell
+
+\[
+K=mk+\kappa,\qquad A=m(k+h)+\kappa+\eta,
+\]
+
+so these become \(K-\kappa\) and \(A-\kappa-\eta\).  This removes explicit
+\(m\) from the collapse coefficients, while \(b_0\), the circuit data, and the
+regime inequalities remain.  It justifies the phrase “\(m\)-free at fixed
+cell”; it does not prove that the five regimes cover every cell.
+
+The finite-domain warning is also exact.  For every \(h\ge1\),
+
+\[
+(m,k,\kappa,\eta,b_0)=(2,1,1,0,1)
+\]
+
+gives word \((1,h+1,h+1)\), \(K=3\),
+\(A=3+2h\), and \(\Delta=2^{3+2h}-27>0\).  The word is primitive because its
+first letter differs from the other two.  Hence a \(K\)-bounded census alone
+cannot be exhaustive.
+
+#### 3. What L328 supplies, and what it does not
+
+With \(\alpha=\log_2 3\), L328 applied at \((p,q)=(A,K)\) supplies
+
+\[
+\left|\alpha-\frac AK\right|>
+\frac1{360K^{14.3}},
+\qquad
+|A-K\alpha|>\frac1{360K^{13.3}}.
+\]
+
+Since
+
+\[
+\Delta=2^A-3^K=3^K\bigl(2^{A-K\alpha}-1\bigr),
+\]
+
+this is an effective lower separation of the two powers.  It can feed a
+specified size inequality.  It does **not**, by itself, state the size/PIN3/
+PIN2/CRT/fold predicates, prove their regime cover, or produce a comb analogue
+of the door's \((W)/(G)\) selector.
+
+The door itself records the limitation at `_index.md:302-315`: its
+L328-plus-finite-prefix selector avenue is insufficient and additional
+continued-fraction arithmetic is needed.  That limitation is author-candidate
+material, so it is not used here as a proved countertheorem; the route's own
+admission that its predicates are absent is already enough to show that the
+committed artifacts do not establish the present-tense closure sentence.
+
+### (d) Strongest attack and exact witnesses
+
+The strongest divergence and finite-mathematics attacks failed:
+
+- the two homes agree on every role and every scope disclaimer in the table;
+- the uck nine-check engine reran with nine PASS rows and regenerated
+  `results.json` byte-for-byte;
+- the parameter-bounded scan regenerated both its JSON and stdout byte-for-byte;
+- a structurally disjoint cell-first enumeration recovered 1,714 cells,
+  52,921 configurations, and zero positive integral hits;
+- a bounded search over 310,464 larger primitive-word rows found no
+  nonprimitive member, and 459 exact tail-lemma rows found no counterexample;
+- the L618 primary determinant engine and the substantive 135-pair size-law
+  probe both reran successfully.
+
+The attack **did not fail on the support surface**.  It found two exact
+witnesses:
+
+1. **Unsupported shared closure sentence.** Door `_index.md:369-370` says the
+   template closes large parameters by L328; route `_index.md:114-115` says
+   L328 closes large parameters on both sides.  The route then says at
+   `_index.md:128-145` that L328-closability is part of the posed subproblem
+   and that its five predicates have not been stated.  Its committed engines
+   contain no L328/Rhin check.  Present-tense closure is therefore unsupported.
+2. **Broken cited T-form receipt.** The L618 size-law `SHA256SUMS.txt` lists six
+   files, but three are absent.  The surviving probe has no dependency lock and
+   its defaults (`--sign-through 16`) do not generate the committed
+   18-sign artifact; the reconstructed `--sign-through 17` run does reproduce
+   every substantive field, with only elapsed time changing.  Thus the
+   mathematics survived, but the committed receipt's literal reproducibility
+   claim did not.
+
+**Named repair shapes (not applied here):**
+
+- Replace both “L328 closes” sentences by prospective candidate language until
+  all five comb predicates and the L328 implications are stated and proved.
+- Keep the nontransport/no-mint fences verbatim; they are correct and aligned.
+- Add a pinned dependency specification and exact rerun command for the L618
+  size-law probe; regenerate a single-root manifest from committed files only,
+  excluding elapsed time from any deterministic digest.
+- For contract part (e), either make L618 and its size-law lesson purely
+  contextual in both notes, inline the exact facts actually needed, or wait for
+  the dependency's independent grade before treating it as a premise.
+
+### (e) Dependency check
+
+The sole live-parent read was
+
+```sh
+git show main.collatz.g0:math/lemmas.md
+```
+
+at parent commit `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`.
+Neither ladder page has a `depends_on` field, which is structurally normal for
+a door and a route.  The relevant live rows are:
+
+- L2: proved, recorded tier 2;
+- L328: proved, recorded tier 1, no stale marker;
+- L337: proved, recorded tier 0;
+- L372: proved, recorded tier 1, no stale marker;
+- L618: proved, recorded tier 0;
+- L526: open target/container;
+- L587: open and used only for the route's distinctness comparison.
+
+The two texts require the same dual reading:
+
+- **Navigation reading:** their explicit “navigation/cross-reading only; no
+  mint; no theorem transports” language means L618, the door, and the T-form
+  lesson identify analogous carriers rather than premises of a proved
+  conclusion.  L2 and L328 are the only established background rows used
+  mathematically, and both meet part (e).  On this reading part (e) has no
+  failing proof premise.
+- **Literal factual reading:** the Program calls L618 “the identity package,”
+  and the route says it transports L618's T-form ruling.  Those declarative
+  facts are premises of the asserted mapping.  L618 is tier 0 in the filing
+  ledger, while its size-law addendum is likewise author-candidate; the
+  unminted door is not a tiered dependency at all.  On this reading part (e)
+  fails outright.
+
+The commissioner must classify that dependency reading.  The lot is already
+refuted independently by the unsupported present-tense L328 sentence and the
+literal cited-receipt defect.
+
+### Verdict
+
+**refuted-as-stated.**
+
+The claim-by-claim cross-reading, both uck engines, the six-monomial identity,
+the finite censuses, and the substantive L618 calculations are
+**refutation-failed**.  No mathematical divergence or finite counterexample
+was found.  The pinned pair nevertheless falls because both homes assert
+present-tense L328 closure that their committed artifacts expressly leave
+posed, and the cited T-form receipt does not validate its own committed file
+inventory.  This verdict moves no standing.
+
+### Harness
+
+Preserved at
+`.fractal/main.collatz.g0.verify_pool6/harness/lot4_uck/`.
+It is standard-library-only, self-extracts the pinned bytes, and runs candidate
+engines only as bounded subprocesses in temporary storage.
+
+Normal rerun:
+
+```sh
+ulimit -t 180
+PYTHONDONTWRITEBYTECODE=1 \
+  .fractal/main.collatz.g0.verify_pool6/harness/lot4_uck/run_all.sh .
+```
+
+The fresh run printed four `PASS LEG` rows,
+`AUDIT_OUTCOME=REFUTED_AS_STATED`, and `VERDICT=PASS`.
+
+The four controls each printed exactly one named `FAIL LEG`, ended
+`VERDICT=FAIL`, and exited 1:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot4_uck/controls/diverge_conductor.py --root .
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot4_uck/controls/corrupt_output.py --root .
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot4_uck/controls/qualify_l328.py --root .
+PYTHONDONTWRITEBYTECODE=1 python3 .fractal/main.collatz.g0.verify_pool6/harness/lot4_uck/controls/promote_l618.py --root .
+```
+
+They respectively create a conductor-map divergence, corrupt a committed uck
+result, replace the unsupported closure sentence by prospective language, and
+synthesize a filing-time tier-1 L618 row.  Each flips only its intended leg.
 
 ## Independence
 
 1. **Subscription self-check:** at the first PLAN the subscription table was
-   empty. The lot-2 and lot-3 EXECUTE initial and verdict-filing checks of
-   `fractal radio subs --json` each printed `[]`. Nothing was auto-wired or
-   unsubscribed, and no subscription was created.
-2. **Inbox seal:** the initial and verdict-filing passive listings each printed
-   `0 unread (0 total)` and `[]`. There are no arrival UUIDs, no KILL/STOP
-   directive, and no message was opened or acted on.
+   empty. Every later PLAN/EXECUTE recheck, including lot 4, printed either
+   `[]` or only the CSV header. Nothing was auto-wired or unsubscribed, and no
+   subscription was created.
+2. **Inbox seal:** the initial and verdict-filing passive listings in all four
+   passes printed `0 unread (0 total)` and `[]`. There are no arrival UUIDs,
+   no KILL/STOP directive, and no message was opened or acted on.
 3. **Committed-clean/no merge:** the tracked project surface began clean and
    remained untouched. The final status named only permitted files beneath
    `.fractal/main.collatz.g0.verify_pool6/`. `MERGE_HEAD` was absent, and
@@ -1180,26 +1538,37 @@ Pending. No lot-4 artifact was read or verdict filed in this pass.
    named in part (e), but no parent byte entered this worktree.
 5. **Pin resolves:** `git cat-file -t
    f5846e4a723a0204af3de740b1ea7deb75f726ec` printed `commit`.
-6. **Archive, not worktree:** the complete 13-file L588 tree and the complete
-   62-file lot-3 tree were separately extracted from that pin beneath node
-   scratch and hashed before reruns. With the frozen verify charter, the
-   lot-3 read inventory was 63 files. Each preserved harness also extracts the
-   pin directly.
+6. **Archive, not worktree:** every adjudication inventory came from the pin.
+   Lot 2's complete tree had 13 files; lot 3's complete tree had 62 files
+   (63 with the charter); lot 4's two primary trees had 112 files, and its
+   citation closure plus charter brought the read inventory to 135.  Each
+   extraction was hashed before reruns, and every preserved harness extracts
+   the pin directly.
 7. **No-merge attestation:** no merge, fetch, pull, or upstream working-tree
    read occurred. The only live parent content read was the contract-authorized
-   `git show main.collatz.g0:math/lemmas.md` for part (e). No radio send occurred
-   in this per-lot pass.
+   `git show main.collatz.g0:math/lemmas.md` for part (e). No radio send
+   occurred before the lot-4 verdict was filed.
 
 ## Debts
 
-No staged-but-unrun lot-2 or lot-3 check remains. For lot 3, every load-bearing
-new engine was rerun, the base probes and \(j=9,\ldots,13\) horizon samples
-were rerun, the two hard-path scripts were both attacked from an ordinary
-archive context and reproduced in an isolated compatibility layout, all four
-new harness legs and all four controls were run, and every printed result was
-read. The first malformed zsh loop for \(j=12,13\) exited at argument parsing
-and is preserved as a failed invocation; both jobs were then rerun separately
-with correct bounded arguments and byte-comparison.
+No staged-but-unrun lot-1, lot-2, lot-3, or lot-4 check remains. For lot 4,
+both uck engines, the L618 primary engine, both variants needed to reconstruct
+the L618 size-law receipt, the disjoint census, all four harness legs, and all
+four controls were run and their printed results read.  The source-default
+size-law invocation exposed the committed sign-range mismatch; the explicit
+`--sign-through 17` invocation then reproduced every substantive result.  The
+first candidate-rerun shell command was rejected before execution because it
+contained a recursive scratch cleanup; a new uniquely named tree was used
+instead and no check was dropped.
+
+For lot 3, every load-bearing new engine was rerun, the base probes and
+\(j=9,\ldots,13\) horizon samples were rerun, the two hard-path scripts were
+both attacked from an ordinary archive context and reproduced in an isolated
+compatibility layout, all four new harness legs and all four controls were run,
+and every printed result was read. The first malformed zsh loop for
+\(j=12,13\) exited at argument parsing and is preserved as a failed invocation;
+both jobs were then rerun separately with correct bounded arguments and
+byte-comparison.
 
 One exact lot-3 reproduction is impossible from committed source:
 `output/coalescence_control.stdout` has no committed generating script.
@@ -1212,5 +1581,9 @@ The optional corroborative deep anchors
 frozen proof advertises costs of about ten core-minutes and a few core-hours,
 respectively, and expressly makes the proved lattice lemma—not either
 optional scan—the load-bearing uniform argument. They are unrun optional
-corroboration, not a staged or required check. Lot 4 remains the only pending
-docket row and is outside this pass.
+corroboration, not a staged or required check.
+
+The lot-4 L618 size-law receipt cannot pass its own literal manifest because
+three listed files are not committed.  This is a verdict-bearing artifact
+defect, not an unrun debt.  Its surviving computation was nevertheless rerun
+successfully with the explicit scratch dependency pin recorded above.
