@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T05:03:20Z
+updated: 2026-07-31T07:13:04Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -105,6 +105,27 @@ f(N)/log N -> infinity fails at a residual-cell word: no complexity-type
 demand law follows from residual membership. Bounds nothing, kills no
 word; L527 stays exactly as open.
 
+[[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class/]]: The equal-composition de Bruijn class W_dB: a HORN-B witness for the
+(H)-cap. Replace the first 100 gap cell of each W* block by one of the
+equal-composition cells {100, 010}; on each constant-depth stretch two
+copies of a de Bruijn cycle choose the cells. Block geometry, the
+greedy band, polynomial height, DIV*, and H1 all survive pointwise,
+while p_w(K) >= 2^(floor(sqrt(K)/4)) and R_w(K) <= (12K+121) 2^(3K+10),
+so K^A log2 H*_w(R_w(K)+K) / p_w(K) -> 0 for every fixed A >= 0 -- the
+cap with arbitrary polynomial margin (H_infty), and by THEOREM D' the
+same for maximum supercritical window excess (candidate proof, full
+derivation in _proof.md). Baseline honesty: under a single fixed
+polynomial the cap was already met by W* itself; the purchase here is
+the arbitrary-polynomial margin, and h1_appearance_floor's COROLLARY C1
+proves the complexity lift Theta(K^2) -> 2^(Theta(sqrt K)) was forced,
+not chosen -- no polynomial-complexity word can satisfy (H_infty).
+Positional word-class result only: no integer realizer is asserted and
+nothing here closes L527, L529, TIF*, or Collatz. H1 on this class is
+real but glacial (depth grows like (1/10) log2 i): no finite run
+displays a large pd depth, and a small measured depth is not a defect.
+Novelty owed: six primary contacts plus the nearest de Bruijn/Collatz
+precedent recorded below, no collision found in the bounded pass.
+
 [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif/]]: Tier-0 record: TIF* holds outright on the eventually-periodic
 parity-word class, with no H1 hypothesis -- the divergent regime
 forces the 2-adic seed to be a NEGATIVE rational, which never
@@ -139,6 +160,27 @@ constructions is empty and the unbounded-gap face of the multi-zero
 floor question resolves at floor 2, above the 19/10 single-zero
 floor. Reopens only for bounded-gap multi-zero shapes, which are a
 different idea. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/_index|h1_appearance_floor/]]: The H1 appearance-horizon height floor and the (H)-cap dichotomy floor.
+COROLLARY F'' (Proved, own chain): H1 alone -- pd depths to infinity --
+supplies the 1^K factor for every K, so log2 H*_w(R_w(K)+K) exceeds
+lambda K - 1 on every H1 word (carriers R'/D' on the positional fence,
+Proved tier 0); F' with the p_w(K) = 2^K hypothesis dropped. COROLLARY C1
+(Proved): any DIV* cap H1 word meeting the (H) cap has p_w(K) >
+poly(K)(lambda K - 1) -- the for-all-A form forces superpolynomial
+complexity. COROLLARY C3 (Proved, own chain; carriers F'' + W53-M +
+W53-C): the universal cap is FALSE at every denominator with liminf >
+2.5/lambda = 4.27 -- every unbounded denominator, every nonconstant
+monotone polynomial, every constant >= 5 -- witnessed by the extremal
+single-zero word W_{5/3} (in DIV* and H1 by own-chain proof; linear
+complexity p <= 2.5K + 2 log2 K). COROLLARY C2 (Conditional on the
+schedule-family theorem): superlinear denominators independently die on
+the W(D) family. Denominator-1..4 readings fail at every probed K on
+W_{5/3} (computational evidence, 17 exact probes). Together with the
+equal-composition de Bruijn class (Horn B): the (H) instrument is dead
+universally, alive exactly at forced superpolynomial complexity.
+Positional only; no integer realizer asserted; nothing here closes
+L527.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
@@ -315,7 +357,13 @@ equidistribution obligation, recorded open). H1-blind, so unrepaired
 survivors belong to the L529/TIF* lane. Reopens on one condition: a
 theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
 DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
-under another name (prose judgment). Tier 0.
+under another name (prose judgment). That condition is now priced from
+both sides (h1_appearance_floor): unmeetable as a universal theorem in
+every usable reading (every denominator with liminf > 4.27, Proved-rung
+carriers; superlinear independently, conditional; denominator-1 failing
+at every probe), satisfiable class-locally at forced superpolynomial
+complexity (equal_composition_debruijn_class, candidate proof) -- the
+universal reopening condition is retired as unmeetable. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
 escape eliminates the two-sided face of the rank-1 door's injection (b)
