@@ -93,9 +93,12 @@ complexity slope `s = liminf p_w(N)/N`:
 - `s < κ`: dead by the lemma above (no grammar hypothesis at all).
 - Two-boundary rotation words at drift `s ∈ (0, 1/2)`: dead by the
   rotation join below, conditional on the floor page's audit debt.
-- `s ∈ [κ, ∞)` general: open — the transfer's cap law closes the
-  floor/pinch mechanism against positive-entropy exponential-height
-  words, so this ground needs realization data, not sharper counting.
+- `s ∈ [κ, ∞)` general: open. Genuine memberwise exponential lower
+  bounds on complexity and height imply only that the transfer cannot
+  fire for all sufficiently large `K`; they leave a finite initial
+  range open. Thus there is no categorical cap-law wall: this ground
+  needs a finite-range control or different signed realization data,
+  not merely an asymptotic slope count.
 
 ## The rotation join
 

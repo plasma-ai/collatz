@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T22:09:24Z
+updated: 2026-07-31T01:12:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -62,14 +62,10 @@ word-arithmetic lane; any bank consumer must spend the plus sign.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
 exact and constant-free. Recovers the 1.7095 slope L544(c) records
-from its source registry as the single weakest case (maximal growth
-rate), proves it in-tree free of L544(e)'s rider, and grades the
-floor by the orbit's own growth rate, so that a depth ceiling A
-multiplies the slope to 1/((A/(A+1))log2 3 - 1). A fully finite
-form rides below: the even-step correction obeys
-1 <= Q_j <= sqrt(2 E_j + 1) (exponent-sharp), so the height is a
-word statistic to within sqrt(2j+1) and every floor statement has
-an explicit machine-checkable criterion with no asymptotics.
+as its single weakest case, grades the floor by the orbit's own
+growth rate (a depth ceiling A multiplies the slope), carries the
+exponent-sharp finite form 1 <= Q_j <= sqrt(2 E_j + 1), and states
+the corrected cap law as eventual finite localization only.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness (ESS)
 closes the recursive family qualitatively IF the consumer seam
@@ -109,11 +105,12 @@ old divergent-ledger CARRY corner is orbit-dead; a greedy band
 family with threshold at exactly c = 1 shows the surviving
 convergent-ledger corner abuts the sieve with no margin, its
 near-critical member witnessed at c = 2. The finite bank makes
-L579(vi)'s telescope error an orbit constant. At the mantissa
-layer the witness word's forced growth is exactly quadratic and
+the directly derived mantissa-telescope error an orbit constant. At
+the mantissa layer the witness word's forced growth is exactly quadratic and
 consistent, its computable seed floor puts any realization above
 2^16297, the endpoint-coset route closes at every finite index by
-an exact identity, and no eventually periodic word survives.
+an exact identity, and an eventually periodic corner word has no
+divergent positive realization.
 Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
@@ -153,12 +150,12 @@ transport; G2 classification). Tier 0.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
 height/complexity collision on a distinct-value positive T-orbit,
 subsuming the escape-time floor, its 1.7095 slope corollary, and
-repetition rigidity. Its exclusion law kills floor_forced_word_law's
-near-critical greedy witness (unbounded seed residues, seed not a
-positive integer) and the theta-bracket middle row below
-theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
-exponential-height word, so the post-FLOOR fence is out of reach.
-Tier 0.
+repetition rigidity. Conditional on the stated band/cylinder fragments,
+its exclusion law kills floor_forced_word_law's near-critical greedy
+witness and the theta-bracket middle row below
+theta* = (sqrt(13)-3)/2. The corrected cap law gives only eventual
+finite localization under memberwise exponential hypotheses; it does
+not fence off the post-FLOOR residual. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than
@@ -196,6 +193,15 @@ anchor predicate reads Theta(log x) forward bits; and the anchor
 budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mechanism_reach_ceiling/_index|mechanism_reach_ceiling/]]: Lead: the floor/pinch transfer's reach is a two-sided window.
+Admissible rates are capped (h <= 1 binary, gamma <= log2(3/2) by
+the height envelope), so K_0 >= 3 for every admissible pair and
+the categorical residual fence cannot be recovered by
+strengthening rates. With the filed envelope Phi = M*H*_w + 1,
+every firing index lies in (log2(M*h_1 - 1), K_0(gamma,h)): the
+mechanism reaches only realizers of bounded scale, K_0 priced at
+O(h^-2 + h^-1 log(1/gamma)). Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/near_critical_sparse_selection_fence/_index|near_critical_sparse_selection_fence/]]: Lead: the near-critical corner admits zero-density H2 selection. An
 exact max-plus word has slope runaway at every anchor, divergent
@@ -263,11 +269,10 @@ the aggregate-clearance obstruction record's aperiodic enemy
 grammar as an infinite object, kills every equality-corner member
 with unbounded early squares, and re-aims the H2 enemy design
 space into word complexity, where a measured density wall pinches
-the corner against NT. The law's reach has an explicit ceiling:
-the law-affordable member c (density 2/9, sieve-clean, entire
-repetition inventory affordable past seed 906 bits) — the pinch
-conjecture's kill-consequence reading is false as posed and must
-be demand-minus-supply-relative to carry a kill.
+the corner against NT. A density-2/9 candidate c survives the
+100,275-letter census with S0=906, but the proposed infinite
+inventory proof has a false gap-sum lemma. It is finite evidence,
+not an infinite law-affordable member.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the

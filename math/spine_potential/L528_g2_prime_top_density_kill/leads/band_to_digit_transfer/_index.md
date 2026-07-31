@@ -46,24 +46,17 @@ independent fresh-context seats and an audit re-derivation (four
 implementations total), which is chain hygiene, not a tier. The cited
 rows are consumed at their live `math/lemmas.md` standing.
 
-**Reconciliation note (standing obligation).** The root front filed a
-lead of this same name on this ladder in its 1.12 wave, built
-independently from the demand-law side (radio steer of record:
-message 6BC8EFC5; its findings at radio standing: the firing condition
-subsumes escape-time floor/A1/repetition-rigidity instruments; the
-near-critical greedy witness of
-[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]
-is dead at candidate strength; a theta-bracket row dies below
-theta* = (sqrt 13 − 3)/2; a CAP LAW places the positive-entropy
-exponential-height residual beyond every refinement of this
-mechanism). Where the two constructions overlap they agree: the CAP
-LAW and the interface identity (D) below say the same thing from two
-sides — this mechanism's hypothesis is its conclusion, so no
-refinement of it reaches the residual. That filing now lives whole at
-[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
-(relocated at integration; its evidence tree is intact there). The
-fold of that page into this one is owed; until then its findings
-inform and are not built on here.
+**Reconciliation note.** An older filing with this name was relocated whole to
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]].
+Its CAP comparison has now been repaired: under memberwise exponential
+complexity and exponential height it excludes a collision only for all
+sufficiently large `K`, so it yields finite localization and **not** a
+categorical positive-entropy residual fence. Family cardinality also supplies no
+memberwise complexity bound. The overlap with this page is therefore only the
+exact interface coordinates: digit extraction, lifted endpoint, and the
+high/low-lift split. Neither page may infer from CAP that every refinement
+misses the residual; the adaptive pointwise nonavoidance obligation below
+remains open.
 
 ## Conventions
 

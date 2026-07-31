@@ -423,9 +423,13 @@ def main():
 
     # ---- leg 9: corner-conjunction membership ---------------------------------
     print("leg 9: corner conjunction (NT, H2, ledger series)")
-    # H2 at V=1: 5 d_j + 2 - 3 d_{j+1} >= 1 for all alphabet pairs
+    # H2 at V=1: anchor scores strictly decrease and the depth-one point in
+    # each block stays above the next (hence every later) anchor score.
     h2 = all(5 * a + 2 - 3 * b >= 1 for a in (1, 2) for b in (1, 2))
     check("H2 inequality 5d+2-3d' >= 1 on the whole alphabet", h2)
+    depth_one_pd = all(7 - 3 * b >= 1 for b in (1, 2))
+    check("H2 depth-one pd margin 7-3d' >= 1 on the whole alphabet",
+          depth_one_pd)
     # NT: rho_j -> infinity: strip gives rho_j >= (j-1)^{1/4} - 1; witness growth
     ok_nt = decide_ge_quartic(D[depth - 1], D[depth - 1] + depth - 2, depth - 2)
     check("NT witness: rho at top of range >= (j-1)^{1/4} - 1 > 0", ok_nt)

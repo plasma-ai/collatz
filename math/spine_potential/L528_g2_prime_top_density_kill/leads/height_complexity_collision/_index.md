@@ -4,30 +4,32 @@ desc: |
   Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
   height/complexity collision on a distinct-value positive T-orbit,
   subsuming the escape-time floor, its 1.7095 slope corollary, and
-  repetition rigidity. Its exclusion law kills floor_forced_word_law's
-  near-critical greedy witness (unbounded seed residues, seed not a
-  positive integer) and the theta-bracket middle row below
-  theta* = (sqrt(13)-3)/2; a cap law fences off every positive-entropy
-  exponential-height word, so the post-FLOOR fence is out of reach.
-  Tier 0.
+  repetition rigidity. Conditional on the stated band/cylinder fragments,
+  its exclusion law kills floor_forced_word_law's near-critical greedy
+  witness and the theta-bracket middle row below
+  theta* = (sqrt(13)-3)/2. The corrected cap law gives only eventual
+  finite localization under memberwise exponential hypotheses; it does
+  not fence off the post-FLOOR residual. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:20:00Z
-updated: 2026-07-30T16:02:56Z
+updated: 2026-07-30T23:23:46Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/evidence/_index|evidence/]]: Exact-integer evidence for the band-to-digit transfer lead. main.py
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/evidence/_index|evidence/]]: Exact-integer evidence for the height/complexity collision lead. main.py
 (no arguments, exits 0 = green): the greedy word from its threshold
 rule, formula (11) agreement, band/strip/carry, the cylinder tower
 walked on T itself, factor counts against the O(q^4) bound, four
 c = 2 collision certificates, three c-family certificates, the
-firing condition on real orbit data, and the positive-entropy
-boundary word. middle_row_checks.py (writes its report to the
+firing condition on real orbit data, corrected CAP mutations, the
+bounded-complexity periodic-member control, and one finite
+high-complexity prefix. The firing leg includes the named false
+equal-factor red input `(1,2,1)`. middle_row_checks.py (writes its report to the
 output directory named by its first argument; run with a scratch
 path) and mutation_controls.py: the theta = 1/4 bracket word
 generated exactly, strip, corner membership, four collision
@@ -37,7 +39,8 @@ integer or Fraction comparison.
 ***
 
 **Lead, tier 0 (author-recorded).** Rungs, per clause: the firing condition,
-the exclusion law, the cap law, the `O(q^4)` factor bound and the greedy kill
+the exclusion law, the corrected cap law, the `O(q^4)` factor bound, and the
+greedy kill
 are **candidate proofs awaiting adversarial audit**; every certificate table
 is **computational evidence** at exactly its stated range; the trichotomy
 reading is **prose judgment**, labelled where it appears. No tier is
@@ -82,21 +85,25 @@ the complexity of Collatz words encoding divergent trajectories); taking the
 two equal factors to be consecutive block copies recovers
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]'s
 law at `K = L(j−1)`. What this page adds is that **all three are one
-inequality**, that the inequality is the *exact* firing condition of the
-mechanism (nothing weaker fires, nothing stronger is available), and the two
-consequences below.
+inequality**, and the two consequences below. “Exact” here identifies this
+particular collision test; it is not a maximality claim about every possible
+height/complexity instrument.
 
-## The greedy witness word is unrealizable
+## Conditional exclusion of the greedy witness word
 
-`floor_forced_word_law`'s near-critical witness is the gap-one depth word
+The near-critical witness of
+`floor_forced_word_law` is the gap-one depth word
 with `d_j = 2` for `j < 74` and thereafter `d_j = 2` iff `ρ_j < τ_j`,
-`ρ_j = λD_j − j`, `τ_j = 2log₂(j+2)`. That page proves the band
+`ρ_j = λD_j − j`, `τ_j = 2log₂(j+2)`. The argument below consumes only the
+explicit tier-0 fragments consisting of this greedy rule, the exact cylinder
+tower, and the band
 `|ρ_j − τ_j| < 1` for `j ≥ 74`, hence
 `(j+2)²/2 < P_j/Q_j < 4(j+2)²`, and states its own remaining obligation:
 realization is equivalent to boundedness of the least cylinder
 representatives `(r_N)`, with "nothing here proves `(r_N)` unbounded".
 
-> **Greedy seed escape.** `sup_N r_N = sup_N r̄_N = ∞`. Equivalently the
+> **Conditional greedy seed escape.** Assuming those explicit fragments,
+> `sup_N r_N = sup_N r̄_N = ∞`. Equivalently the
 > word's unique point `m_* ∈ Z_2` is not a positive integer, and the
 > witness word has no positive-integer realization.
 
@@ -157,7 +164,7 @@ and depth sum `D` shifts `ρ` by the nonzero constant `log₂(3^D/2^{D+p})`
 positive realizer has pairwise distinct values. Now `Φ(p_w(K))` is polynomial
 in `K` while `2^K` is exponential, so the firing condition fails for large
 `K`: no realizer. Since realization is equivalent to boundedness of `(r_N)`
-(`floor_forced_word_law`, seed-floor bullet) and `(r_N)` is nondecreasing,
+by the explicit cylinder equivalence and `(r_N)` is nondecreasing,
 `sup_N r_N = ∞`; and `r̄_N = [m_*]_{Q_N}` bounded would make `m_*` a positive
 odd integer, already excluded. ∎
 
@@ -201,9 +208,9 @@ claims that its pigeonhole range was enumerated.
 
 ## The family, and where its constants are not uniform
 
-The same proof covers the whole fixed-target greedy family of
-`floor_forced_word_law`: for fixed `c > 1` replace `τ_j` by `c log₂(j+2)`.
-The band lemma holds past a finite seam for every `c > 0`, giving
+Conditionally on the explicit tier-0 band lemma, the same proof covers the
+whole fixed-target greedy family of `floor_forced_word_law`: for fixed `c > 1`
+replace `τ_j` by `c log₂(j+2)`. The lemma gives, past a finite seam,
 `(j+2)^c/2 < P_j/Q_j < 4(j+2)^c`; the carry series converges because
 `2^{H_j}/3^{D_{j+1}} < 2/[3(j+2)^c]`; and the rounding function has the same
 shape with `κ' = c/log(3/2)`, so only the constant in the total-variation
@@ -223,24 +230,42 @@ because a lower target is crossed sooner. The non-uniformity is in the
 contradiction is exponential against polynomial — but the transfer's `S`
 constant is unbounded on the family, so no statement here is uniform in `c`.
 
-## The cap law: this mechanism cannot reach the residual
+## Corrected cap law: eventual finite localization
 
-> **Cap law.** If `Φ(n) ≥ 2^{γn}` for some `γ > 0` and `p_w(K) ≥ 2^{hK}` for
-> some `h > 0`, then `Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K + 2` for every `K ≥ 1`:
-> the firing condition never fires.
+> **Cap law (corrected).** If `Φ(n) ≥ 2^{γn}` and
+> `p_w(K) ≥ 2^{hK}` for fixed memberwise constants `γ,h > 0`, then there is
+> `K_0 = K_0(γ,h)` such that
+> ```
+> Φ(p_w(K)) ≥ 2^{γ 2^{hK}} > 2^K + 2       for every K ≥ K_0.
+> ```
 
-By
+*Proof.* Choose `K_0` with
+`γ2^{hK_0} > K_0+1` and
+`2^h ≥ (K_0+2)/(K_0+1)`. The latter ratio decreases, so induction gives
+`γ2^{hK} > K+1` for all `K ≥ K_0`; exponentiation gives the displayed
+inequality. ∎
+
+This is **eventual**, not an every-`K` statement. For the discarded
+quantifier take `h=1`, `γ=1/4`, `p_w(K)=2^K`, and
+`Φ(n)=2^{1+n/4}`. At `K=1`, fourth powers give
+`Φ(p_w(1))^4=64<256=(2^1+2)^4`, so the collision test fires. The simpler
+boundary `Φ(n)=2^n`, `γ=h=K=1`, gives equality `4=4`, also refuting the old
+strict inequality.
+
+Thus genuine memberwise exponential hypotheses reduce possible firing indices
+to the finite set `1 ≤ K < K_0`; they do not show that set empty. Nor can the
+finite-word cardinality statement in
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
-the post-FLOOR conjunction is realized by `2^{Ω(N)}` words of length `N`,
-including six independent pseudo-random schedules — positive entropy — and
-every member has linear `ρ`-drift, hence exponential height. Both hypotheses
-of the cap law hold there. **Consequently no sharpening of this transfer — no
-better complexity bound, no better band constant, no finite-depth refinement
-— can reach the post-FLOOR residual.** The mechanism's class boundary is
-exactly the set of `(w, Φ)` admitting some `K` with `2^K + 2 > Φ(p_w(K))`.
-A boundary word is certified in the evidence: an aperiodic depth word with
-positive linear `ρ`-drift (exact: `3^{D_700} > 2^{D_700+700}`) and positive
-entropy, whose firing condition fails at every `K ≤ 25`.
+be transported to each infinite member's subword complexity. Its period
+`(10)(110)^3` has seven ones in length eleven and hence positive drift
+`3^7>2^11`, but its memberwise complexity is at most eleven. The categorical
+post-FLOOR residual fence and the claim that no refinement can reach it are
+therefore withdrawn.
+
+The evidence retains only a finite high-complexity prefix: it has positive
+finite-prefix drift and no firing at the tested `K < 24`. That is
+computational evidence, neither positive entropy nor an asymptotic boundary
+theorem.
 
 **Trichotomy (prose judgment).** `NT` forces `ρ_j → ∞`, so the corner grammar
 splits by the *rate*:
@@ -251,7 +276,9 @@ splits by the *rate*:
 | `j^θ`, `0 < θ < 1` | `2^{Θ(j^θ)}` | up to `≈ (K/γ)^{1/θ}` |
 | `Θ(j)` — the counting fence | `2^{Θ(j)}` | below slope `κ` only |
 
-The low row is now dead; the high row is untouchable here; the middle row is
+The low row is dead on the conditional fragments above; the high row receives
+only the corrected finite-localization statement when memberwise hypotheses
+are separately supplied; the middle row is
 charted on both ends in the next section — inhabited at every rate, and dead
 below the explicit boundary exponent `θ* = (√13−3)/2`.
 
@@ -284,35 +311,34 @@ d_j = 1 + (⌈F_θ(j)⌉ − ⌈F_θ(j−1)⌉)        (j ≥ J₀).
 **(i) Well-defined.** `F_θ'(x) = (θx^{θ−1} + β)/λ > 0`, and
 `θx^{θ−1} < 2λ−1` for `x > x₀(θ)`, so by the mean value theorem
 `0 < F_θ(j) − F_θ(j−1) < 1` for `j ≥ J₀`; hence the ceiling increments lie
-in `{0,1}` and `d_j ∈ {1,2}`. `F_θ(x)` is never an integer at integer
-`x ≥ 1`: `F_θ(x) = a ∈ Z` reads `(a+x)μ − (a+2x) = x^θ`, i.e.
-`3^{a+x}/2^{a+2x} = 2^{x^θ}`; if `x^θ` is irrational the right side is
-transcendental (Gelfond–Schneider, `x^θ` algebraic irrational) while the
-left is rational; if `x^θ = n ∈ Z` then `3^{a+x} = 2^{a+2x+n}` contradicts
-unique factorization (`a + x ≥ 1`). The same argument makes every
-comparison `Aμ − B ≷ x^θ` (integers `A ≥ 1, B, x`) strict, which is what
-lets the evidence driver generate the word *exactly* by escalating-precision
-interval arithmetic on `μ` — no float decides anything, and termination is
-guaranteed.
+in `{0,1}` and `d_j ∈ {1,2}`. No nonintegrality assertion is needed.
+Indeed the former all-real strictness claim is false: with
+`θ = log_3(7log_2(3)-10) ∈ (0,1)` one has `F_θ(3)=4`
+(`1<7log_2(3)-10<3` follows from `2^11<3^7<2^13`). For fixed algebraic
+`θ` such as the evidenced `θ=1/4`, comparisons are strict by the elementary
+integer case plus Gelfond--Schneider in the algebraic-irrational case; that is
+enough for the exact escalating-precision evidence driver. No termination
+claim is made for arbitrary real `θ`.
 
 **(ii) Two-count identity.** For `j ≥ J₀` the number of twos is
 `a_j = ⌈F_θ(j−1)⌉ + Δ₀`, `Δ₀ = J₀ − ⌈F_θ(J₀−1)⌉` (telescoping; at
 `θ = 1/4`, `Δ₀ = 3 − 4 = −1`).
 
-**(iii) Drift strip.** With `δ_j = ⌈F_θ(j−1)⌉ − F_θ(j−1) ∈ (0,1)` and
+**(iii) Drift strip.** With `δ_j = ⌈F_θ(j−1)⌉ − F_θ(j−1) ∈ [0,1)` and
 `D_j = j + a_j`,
 
 ```
 ρ_j = λa_j − βj = (j−1)^θ + (λΔ₀ − β) + λδ_j,
 ```
 
-so, strictly,
+so, with the correct half-open endpoints,
 
 ```
-ρ_j − (j−1)^θ ∈ (c⁻, c⁺),   c⁻ = λΔ₀ − β,   c⁺ = c⁻ + λ        (j ≥ J₀).
+ρ_j − (j−1)^θ ∈ [c⁻, c⁺),   c⁻ = λΔ₀ − β,   c⁺ = c⁻ + λ        (j ≥ J₀).
 ```
 
-At `θ = 1/4` this is `ρ_j − (j−1)^{1/4} ∈ (−1, −β)`. The strip is an exact
+At `θ = 1/4` the strictness control applies, so this specializes to
+`ρ_j − (j−1)^{1/4} ∈ (−1, −β)`. The strip is an exact
 identity of the construction, not a tracked estimate: the word IS the
 bracket word of its own target.
 
@@ -322,11 +348,14 @@ the FLOOR-compatible corner conjunction `NT ∧ H2 ∧ Σ_j 2^{−ρ_j} < ∞` o
 [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]:
 
 - **NT**: `ρ_j = (j−1)^θ + O(1) → ∞`.
-- **H2 at V = 1**: `floor_forced_word_law` proves it from
+- **H2 at V = 1**: directly,
   `S_j − S_{j+1} = 5d_j + 2 − 3d_{j+1} ≥ 1`, an inequality over the
-  alphabet alone (minimum 1 at `(d_j,d_{j+1}) = (1,2)`), so it holds for
-  every gap-one word, this one included.
-- **Ledger series**: `2^{−ρ_j} < 2^{−(j−1)^θ − c⁻}`, and `Σ_j 2^{−j^θ}`
+  alphabet alone (minimum 1 at `(d_j,d_{j+1}) = (1,2)`), makes the anchor
+  scores strictly decrease. Inside a block the score drops by five per odd
+  step, and its depth-one point exceeds the next anchor score by
+  `7−3d_{j+1}∈{1,4}`. Thus every formal block contains a depth-one pd point,
+  for this and every gap-one `{1,2}` word.
+- **Ledger series**: `2^{−ρ_j} ≤ 2^{−(j−1)^θ − c⁻}`, and `Σ_j 2^{−j^θ}`
   converges for every `θ > 0`.
 - **Aperiodic**: an eventually periodic word shifts `ρ` by
   `log₂(3^D/2^{D+p}) ≠ 0` (unique factorization) per period, hence
@@ -480,13 +509,14 @@ that `θ`**; a bound of degree `< 1/θ` for all `θ < 1` — e.g. the `O(q²)`
 shape the measured census (exponent `≈ 1.23`) suggests and the
 bracket-word literature (Adamczewski–Konieczny, arXiv:2203.10814) makes
 plausible but is **not** here checked to cover — would kill the entire
-middle row. That named question, not a new mechanism, is the honest next
-target on this ladder; the high row stays untouchable by the cap law
-regardless. New in the extension (tier 0 throughout): the `θ`-family
+middle row. That named question is the next target on this ladder. The
+corrected cap law only localizes high-row firing to finitely many `K` under
+separate memberwise exponential hypotheses; it does not establish
+untouchability. New in the extension (tier 0 throughout): the `θ`-family
 construction, the exact-identity strip (no greedy induction needed),
 corner-conjunction membership at every rate, the kill below the explicit
-boundary `θ*`, and the exact-arithmetic generation method for
-irrational-target bracket words (Gelfond–Schneider termination). No
+boundary `θ*`, and the exact-arithmetic generation method at the fixed
+algebraic parameter `θ=1/4` (Gelfond--Schneider termination there). No
 Stewart, Senge–Straus, Dubickas, or Konieczny–Müllner theorem is consumed
 by the extension.
 
@@ -512,12 +542,13 @@ they bind digit counts of known integers across two bases, and `m_*` is a
 
 ## Scope
 
-Nothing here proves L528, G2′, or Collatz, and the cap law says why this
-mechanism cannot. No claim id is minted. No L596, L594, L577 or L568 clause
+Nothing here proves L528, G2′, or Collatz; the corrected cap law does not say
+that this mechanism cannot reach the residual. No claim id is minted. No
+L596, L594, L577 or L568 clause
 is consumed: the conclusion is absolute seed escape, strictly weaker than
-L568's windowed positive-proportion conclusion, and L568's own row records
-that its unwindowed form is false (witness `39/3 = 13` at offset 202742,
-outside the ruled `[0,200000)` window). The periodic-word case is not touched
-and does not need to be: `floor_forced_word_law`'s periodic closure
-(L268(a)'s sign criterion in anchor coordinates) already kills every periodic
-word outright, so the corner's live enemy set is aperiodic words only.
+L568's windowed positive-proportion conclusion. The numerical datum
+`39/3 = 13` at offset 202742 is mentioned only to delimit L568's pinned
+`[0,200000)` window; no L568 conclusion is imported. The periodic-word case is not touched
+and does not need to be: on the corner's positive-drift side the affine period
+has a negative fixed point, so no positive integer realizes it. Contracting
+periods are not asserted to be cycles without an integrality check.

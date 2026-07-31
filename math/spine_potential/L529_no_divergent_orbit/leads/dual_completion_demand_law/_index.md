@@ -7,10 +7,13 @@ desc: |
   seed, port centre gate, and the G1 tape lane (TIF* on DIV*+H1 is
   the epsilon=2 instance, an equivalent formulation). Reductions
   exact, but the shared object is a coordinate system, not an
-  instrument (three refuting witnesses). On the CARRY corner
+  instrument (one self-contained refuting witness and two further
+  conditional fence reports). On the CARRY corner
   (C-Delta) is proved exactly equivalent to non-realization: no
   further coordinate change is progress; height/Liouville pinches
-  have zero margin. Missing object: a band-to-digit transfer. Tier 0.
+  have zero margin. The exact digit/branch coordinates and a diagonal
+  subclass are now filed; the remaining adaptive anchored-floor demand is
+  equivalent to the original corner kill, not yet an instrument. Tier 0.
 tags: []
 sources: []
 status: open
@@ -34,12 +37,14 @@ all-ones certificate. Eight firing mutations.
 ***
 
 **Lead, tier 0 (author-recorded).** Every statement below is a composition at
-the rung stated in place. The cited rows (L260 T1/T2, L268(a), L568, L573's
-fixed-conductor lead, `floor_forced_word_law`) are consumed at their live
-standing and never strengthened; the quantitative CARRY statements are
-conditional on `floor_forced_word_law`'s own-chain growth band, which is tier 0
-and in the pooled verification queue. Nothing here proves L526, L527, L528, or
-Collatz.
+the rung stated in place. Held L260(T1/T2) and L268(a) are consumed at their
+live standing. Tier-0 L568 and L573's fixed-conductor lead are reported only
+inside explicit conditionals, never promoted to proof edges. Whenever the
+CARRY lane uses the band, it uses only the explicit
+conditional fragment
+`(N+2)^2/2 < P_N/Q_N < 4(N+2)^2` for `N >= 74`, not the
+whole `floor_forced_word_law` page as a held edge. Nothing here proves L526,
+L527, L528, or Collatz.
 
 ## The normal form
 
@@ -58,20 +63,19 @@ This is a **schema**, not a theorem: multiplication by a unit permutes every
 residue ring, so the lattice pair alone omits no initial interval. The word or
 coset class is the content.
 
-**The corner's near-critical witness is now excluded, and the CARRY
-demand's exact obligation with it.** The plus-lane corner demand
-`m_* ∈ Z_{>0}` on `floor_forced_word_law`'s near-critical greedy word is
-false: the induced least cylinder representatives are unbounded, so the
-word's unique 2-adic point is not a positive integer
-([[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
-tier 0, candidate proof). This is a demand refuted *on one witness class*,
-not a class-uniform bound — the demand law's three refuting witnesses (the
-`2^28` saturation family, the trivial-cycle word, L568's unwindowed falsity)
-stand untouched, and the transfer's own cap law shows why the instrument
-cannot be made class-uniform: it dies against positive entropy at positive
-exponential growth. The normal form's reading is unchanged; what changed is
-that the coordinate system's near-critical corner is no longer inhabited by
-its named witness.
+**Conditional corner consequence, not a held exclusion.** If the
+near-critical greedy word satisfies the anchored-floor conclusion of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]],
+then its least cylinder representatives are unbounded and its unique 2-adic
+point is not a positive integer. That antecedent is tier 0, so this page does
+not use the conclusion as an unconditional premise. The former categorical
+CAP gloss is withdrawn: the corrected comparison only confines a collision
+firing to finitely many initial `K`, and cardinality of a family of prefixes
+does not imply a memberwise subword-complexity lower bound. The trivial-cycle
+word is the self-contained class-uniform counterexample here. The `2^28`
+saturation family and L568's unwindowed falsity remain conditional fence
+reports at their tier-0 standing, not premises. The normal form is still a
+coordinate system rather than an instrument.
 
 ## The three reductions are exact
 
@@ -82,9 +86,11 @@ its named witness.
   [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
   fixed_conductor_class_demands lead]], `b_A − S = Δ` identically, so `Δ | b_A`
   is the same predicate. The reduction is exact and does **not** make the task
-  lattice-only: that lead's 2^28-member admissible family surjects onto the
-  displayed corner prime's residue ring, so the surviving input is the
-  structural omission filter on candidate-realizable completions.
+  lattice-only. The tier-0 fixed-conductor lead reports that its
+  `2^28`-member admissible family surjects onto the displayed corner prime's
+  residue ring; **conditionally on that lead**, the remaining input would be a
+  structural omission filter on candidate-realizable completions. It is not a
+  proof edge here.
 - **CARRY seed.** For the gap-one band-greedy witness of
   [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]],
   with `2^{H_N} m_N = 3^{D_N} m_0 + C_N`, requiring an odd endpoint gives the
@@ -92,11 +98,13 @@ its named witness.
   boundedness of `(r_N)`: the schema at `ε = 2`, `I = [1,L]`, eventually
   quantified. The cylinder is one class per depth; here that is proved per hop
   (exactly one lift keeps the valuation exact) rather than only cited.
-- **Port centre gate.** [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
-  windowed coset minimum is literally `min_{t in W} [2^t B]_{|2^A − 3^K|}` with
-  `B = σ 3^b D_prev^{-1}`: the schema at `ε = Δ`, `I = [1,L]`. The window and
-  the chain-head/per-prime/dedup filters are load-bearing — L568's own row
-  records that the unwindowed form is FALSE.
+- **Port coordinate.** The definitional expression in
+  [[g2_divergence/L568_coset_minimum_reduction/_index|L568]] is
+  `min_{t in W} [2^t B]_{|2^A − 3^K|}` with
+  `B = σ 3^b D_prev^{-1}`: the schema at `ε = Δ`, `I = [1,L]`. Any assertion
+  that the window and chain-head/per-prime/dedup filters are exhaustive remains
+  conditional on live tier-0 L568. Its own row records that the unwindowed form
+  is FALSE.
 
 ## The fourth lane: the G1 tape demand is the same normal form
 
@@ -253,9 +261,8 @@ sandwich, lane closure, seed-floor equivalence — gives
 conditional only on the filed growth band. (CΔ) is therefore **not** merely
 sufficient: the conductor coordinate loses nothing — no integer-lift loss
 survives — and the two completions offer the same target at the same
-strength. (Measured, consistently: the high lift is selected at 2995 of 5927
-indices with excess of order `Q_N`, never `O(1)` — the lane the closure
-lemma proves empty is also empty in the data.)
+strength. (At the filed finite range, the high lift is selected at 2995 of
+5927 indices; this count is evidence only, not an asymptotic premise.)
 
 **Parity selector.** `r_N = r̄_N ⟺ a_N + r̄_N` is odd; otherwise
 `r_N = r̄_N + Q_N`. (The endpoint at seed `m` is `m + (Δ_N m + C_N)/Q_N`, and
@@ -291,8 +298,9 @@ Over the 5927 indices `74 ≤ N ≤ 6000`, exact integers throughout:
   zero" has probability zero — a measured heuristic, not a proof;
 - `r̄_N/Q_N` distribution: `≥ 1/2` at 49.4% of indices, `[1/4,1/2)` at 25.2%,
   `[1/8,1/4)` at 13.1%, `< 1/8` at 12.4% — the uniform profile to within 0.7
-  points; minimum `2^{-13.58}`, of the order `1/5927` that 5927 uniform samples
-  predict. An instrument should therefore target the **infinitely-often** form
+  points; the exact minimum occurs at `N=5488` and lies strictly between
+  `2^{-14}` and `2^{-13}`. An instrument should therefore target the
+  **infinitely-often** form
   `r̄_N ≥ εQ_N`, never a uniform floor;
 - at `N = 6000` the datum carries no tension with realization: `z_N` is
   identically the minimal admissible seed's displacement `m_N(r_N) − r_N`, and
@@ -331,15 +339,16 @@ Over the 5927 indices `74 ≤ N ≤ 6000`, exact integers throughout:
 
 ## What the three demands share, and what they do not
 
-Shared: the normal form and the affine-square bridge. Not shared: the filter
-that does the work. G0 needs a realizability-omission filter at one **fixed**
-conductor over an astronomically large class (its class-uniform residue bound is
-refuted by the filed 2^28 saturation). CARRY needs the band/valuation-forced
-schedule at **growing** moduli for a single word (its class-uniform bound is
-refuted by the trivial-cycle word). The port needs its pinned **window** over a
-recursive coset family (the unwindowed form is FALSE). One instrument class for
-all three is therefore refuted at content level, with three explicit witnesses,
-while the coordinate system is genuinely common.
+Shared: the normal form and the affine-square bridge. Not shared: the proposed
+filter that does the work. G0's tier-0 route asks for a realizability-omission
+filter at one **fixed** conductor and reports a `2^28` saturation obstruction.
+CARRY needs the band/valuation-forced schedule at **growing** moduli for a
+single word; its class-uniform bound is refuted here by the trivial-cycle word.
+The tier-0 port route asks for a pinned **window** over a recursive coset family
+and reports that its unwindowed form is false. Thus the self-contained CARRY
+control refutes a class-uniform instrument, while the stronger three-front
+no-one-instrument reading remains conditional on the two named tier-0 fence
+reports. The coordinate system itself is genuinely common.
 
 ## Aiming
 
@@ -348,14 +357,18 @@ eventually zero; by the lane closure the exact form is **`(r̄_N)` unbounded** �
 any escape to infinity, however slow, kills the corner. (`r̄_N ≥ εQ_N`
 infinitely often — the measured scale-free form — is sufficient but strictly
 more than needed; an instrument need not produce a positive-proportion floor.)
-The band condition `|ρ_j − τ_j| < 1` is Archimedean; the target is 2-adic; the
-only bridge the corpus owns between the completions on this word is the
-affine-square identity, which transports the demand without weakening it — and
-by the exact equivalence, without strengthening it either. The missing object
-is therefore a **band-to-digit transfer**: a theorem converting an Archimedean
-growth constraint on a valuation-forced depth schedule into unboundedness of
-the induced 2-adic seed residues. No published row supplies it. That statement,
-and not a further coordinate change, is the corner's centre gate.
+The band condition `|ρ_j − τ_j| < 1` is Archimedean; the target is 2-adic. The
+filed tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band-to-digit transfer]]
+records candidate exact digit extraction, the lift-correct cylinder weld, the
+mod-8/mod-2 branch coordinates, and a diagonal nonavoidance subclass. The
+digit/lift coordinates used on this page are independently checked by its own
+driver; the external diagonal subclass is context, not a premise. None of
+those coordinates proves the adaptive statement: on the actual greedy path,
+an anchored-floor theorem is equivalent to unboundedness of the induced
+2-adic seed residues, hence equivalent to the original corner kill. The
+remaining centre gate is **pointwise nonavoidance for that adaptive path**,
+not another coordinate change and not a categorical entropy argument.
 
 ## Scope
 

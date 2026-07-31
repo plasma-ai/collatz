@@ -200,17 +200,23 @@ residual there and this map's gap g2 is one instrument menu for it.
 10. **GAP g4 — cell E, the superpolynomial face (owner: the g2p front; its
     one named instrument, the middle-row complexity lever
     `p_w(q) = O(q^γ)` with `γ < 1/θ*`, is routed ground).** The floor
-    mechanism is fenced against this cell by the corpus's own record:
-    every available complexity upper bound is exponential, and the
-    transfer's cap law closes every refinement of the floor/pinch
-    mechanism against the positive-entropy + exponential-height residual.
+    mechanism has no categorical fence against this cell.  The corrected
+    cap calculation says only that a *fixed word* with simultaneous
+    memberwise lower bounds
+    `Phi(n) >= 2^(gamma n)` and `p_w(K) >= 2^(hK)` cannot fire the
+    transfer inequality for all sufficiently large `K`; it leaves every
+    finite `K` open.  Moreover, exponential cardinality of a witness
+    family supplies neither lower bound for any one member.  Thus the
+    former positive-entropy + exponential-height “residual above every
+    refinement” is withdrawn rather than promoted to a wall.
     What this map records without pricing the lever: the H2 conjunct is
     the unspent hypothesis here — the pd sawtooth cap (one line from
     L527's pd definition) confines every deep entry powering the growth to
     the gaps between bounded-depth pd returns, so cell E's enemy is a
     BURST word: sparse recurrent present-domination with depth spikes
-    linear in the pd gaps. Bursts are complexity-expensive in exactly the
-    coin a complexity ceiling would spend.
+    linear in the pd gaps.  The live g4 task is therefore either to obtain
+    the named memberwise complexity control, or to use those absolute
+    burst positions/H2 returns to force one finite firing index directly.
 
 **Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
 tier 2 and L683/L325(e) tier 1). Links 3–6 are tier-0 compositions at their

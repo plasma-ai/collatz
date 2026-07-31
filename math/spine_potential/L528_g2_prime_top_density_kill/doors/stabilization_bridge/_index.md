@@ -164,15 +164,17 @@ pass bars 1 or 4. The frontier after it:
    than the carry flip): m_* ∈ Z_{<0} ⟺ eventual high lift;
    m_* ∈ Z_{>0} ⟺ eventual low lift with branch exactness; the twin
    form reads the negated coset.
-5. **The residual above every refinement of this mechanism.** The
-   root front's independent construction (its 1.12 wave; radio
-   6BC8EFC5, at radio standing pending the fold) proves a CAP LAW
-   agreeing with item 1 from the other side and splits the datum:
-   the polynomial-height low-complexity lane dies to the transfer;
-   the honest residual is aperiodic positive-entropy
-   exponential-height words, beyond every refinement of this
-   mechanism. Consistent with the map of record's out-(iii)-first
-   rank, which now has a theorem behind it. The named lever left on
-   this door's side: a proved subword-complexity bound
-   p_w(q) = O(q^γ), γ < 1/θ, on the theta-bracket words would extend
-   the kill lane (root's 1.12 finding, radio standing).
+5. **No residual wall follows from the cap calculation.** If one fixed
+   word satisfies memberwise lower bounds
+   `Phi(n) >= 2^(gamma n)` and `p_w(K) >= 2^(hK)`, then
+   `Phi(p_w(K)) > 2^K + 2` for all sufficiently large `K`.  This
+   finite-localization statement neither rules out a firing index among
+   the remaining finite `K` nor transfers exponential cardinality of a
+   witness family to memberwise complexity.  The exact mutation
+   `gamma = 1/4`, `h = 1`, `K = 1`, `Phi(n) = 2^(1+n/4)` gives
+   `Phi(p_w(1))^4 = 64 < 256 = 4^4`, so the former every-`K` cap and its
+   “beyond every refinement” residual are withdrawn.  The live lever on
+   this door's side remains a proved memberwise subword-complexity bound
+   `p_w(q) = O(q^gamma)`, `gamma < 1/theta`, supplemented by a check over
+   the finite `K`-range or positional/H2 information capable of forcing
+   one firing index.

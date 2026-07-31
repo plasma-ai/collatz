@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-30T22:09:24Z
+updated: 2026-07-31T01:08:32Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -51,10 +51,13 @@ lattice) bridged by the affine-square identity -- G0 corner, CARRY
 seed, port centre gate, and the G1 tape lane (TIF* on DIV*+H1 is
 the epsilon=2 instance, an equivalent formulation). Reductions
 exact, but the shared object is a coordinate system, not an
-instrument (three refuting witnesses). On the CARRY corner
+instrument (one self-contained refuting witness and two further
+conditional fence reports). On the CARRY corner
 (C-Delta) is proved exactly equivalent to non-realization: no
 further coordinate change is progress; height/Liouville pinches
-have zero margin. Missing object: a band-to-digit transfer. Tier 0.
+have zero margin. The exact digit/branch coordinates and a diagonal
+subclass are now filed; the remaining adaptive anchored-floor demand is
+equivalent to the original corner kill, not yet an instrument. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master: every
 non-eventually-periodic anchor word with rho_N -> infinity has

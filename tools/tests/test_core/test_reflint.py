@@ -122,9 +122,11 @@ def test_code_blocks_and_external_targets_never_count(repo: pathlib.Path) -> Non
 
 def test_dangling_wikilinks_are_findings(repo: pathlib.Path) -> None:
     """Test that unresolvable wikilink targets report file:line findings."""
-    # a sibling page and an asset for the resolving links to arrive at
+    # a sibling page, an asset, and an extensionless artifact for the
+    # resolving links to arrive at
     write_page(repo / 'wiki' / 'notes' / 'sibling.md', '# sibling')
     (repo / 'wiki' / 'notes' / 'chart.pdf').write_text('stub', encoding='utf-8')
+    (repo / 'wiki' / 'notes' / 'SHA256SUMS').write_text('stub', encoding='utf-8')
     # one page linking every form: root- and page-relative, labeled
     # (plain and table-escaped pipes), anchored, asset, and dangling
     write_page(
@@ -138,17 +140,25 @@ def test_dangling_wikilinks_are_findings(repo: pathlib.Path) -> None:
         '| ---- | ---- |',
         '| law  | [[anatomy\\|the corpus law]] |',
         '',
+        'The digests are [[notes/SHA256SUMS]] (an extensionless artifact,',
+        'not a page); the missing artifact is [[notes/MISSINGSUMS]].',
+        '',
         'The chart asset is [[notes/chart.pdf]]; the missing page is',
         '[[no_such_page]] and the missing asset is [[notes/gone.pdf]].',
     )
     report = lint_references(repo)
     assert report.clean is False
     issue_count = len(report.issues)
-    assert issue_count == 2, report.issues
+    assert issue_count == 3, report.issues
     # findings carry the file, line, and offending target
-    assert "wiki/notes/method.md:11: dangling wikilink 'no_such_page'" in report.issues
+    assert "wiki/notes/method.md:14: dangling wikilink 'no_such_page'" in report.issues
     assert (
-        "wiki/notes/method.md:11: dangling wikilink 'notes/gone.pdf'" in report.issues
+        "wiki/notes/method.md:14: dangling wikilink 'notes/gone.pdf'" in report.issues
+    )
+    # an extensionless target naming no page AND no artifact still flags
+    assert (
+        "wiki/notes/method.md:11: dangling wikilink 'notes/MISSINGSUMS'"
+        in report.issues
     )
 
 
