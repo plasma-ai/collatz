@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:05:00Z
-updated: 2026-07-30T04:05:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier
@@ -74,7 +74,7 @@ invisible to every tool of this family — direct linear-forms attacks on
 the stage-end gap are dead at any fidelity, and value-side routes must
 enter through the S-unit rung conductors instead. The isolated
 remainder for the door's obligation: the Λ = 0 branch lands in
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]'s
 dead terrain (tier 0 per the ledger); the band-wide many-term branch
 restates the obligation as a p-adic many-log problem whose missing
 ingredient is a constant polynomial in the reset count — the named open

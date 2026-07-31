@@ -23,8 +23,17 @@ updated: 2026-07-30T17:33:52Z
 
 # The size-law addendum: the two-sided growth law for the depth-m cofactor
 
-**Standing: candidate, author-recorded (tier 0); the non-author audit is
-the open act before any tier motion.**
+**Standing: candidate, tier 0; one pooled adversarial verification
+returned refuted-as-stated on this page's consequence and evidence
+surfaces, repaired in place.** The central Dirichlet-only size law and
+the exact valuation law SURVIVED independent derivation; the kills were
+the false empty-base-window sentence (repaired below with the exact
+(3,5) and (2,4) witnesses), the wrong unique-odd-term attribution in
+the matchings argument (repaired: the 2-adic and 3-adic minima are
+different terms), and checker-surface findings (75/135 sandwich
+coverage, ungated exception lists, three absent manifest files) that
+remain open evidence debts recorded on L618's roadmap. The non-author
+audit of the repaired page is the open act before any tier motion.
 
 The size law for the normalized depth-m cofactor `K_{r,j}` of
 [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]] (proved, tier 0
@@ -88,10 +97,14 @@ monomials is exactly `N_{r,j}`.
 **Derivation of (2) (ultrametric induction / matchings minimum, two
 independent arguments).** Ultrametric: `v_3(A_n) = q_{n-2}` exactly,
 `v_3(B_n) = 0`, and strict ultrametric inequality propagates through
-the recurrence from the base. Matchings: every `A_n` is odd so the
-unique perfect matching (m odd) is the unique odd term -- `v_2 = 0`
-and `v_3 = 0`; at m even every matching leaves an odd number of
-vertices unmatched and the unique valuation-minimal term is the
+the recurrence from the base. Matchings: the 2-adic and 3-adic minima
+are attained by DIFFERENT terms and the two arguments are separate --
+at m odd the all-unmatched term `prod A_n` is the unique odd term
+(every `A_n` is odd; e.g. at `(r,j,m) = (0,3,3)` the unique odd term
+is `A_3 A_2 = 153`, while the perfect matching contributes `B_3 = 64`,
+even), and the perfect matching is separately the unique
+3-adic-minimal term; at m even every matching leaves an odd number of
+vertices unmatched and the unique 3-adic-minimal term is the
 near-perfect matching leaving exactly the first vertex `r+2` unmatched,
 giving `v_3 = q_r` by uniqueness of the minimum.
 
@@ -110,9 +123,16 @@ giving `v_3 = q_r` by uniqueness of the minimum.
   window and two-legged selector assembly consume shallow anchors).
   The falsified fixed-small-window family aimed at the wrong end of
   this interval.
-- **Base honesty.** The windows at `j = 4, 5` are EMPTY by the law
-  (`alpha q_3 = 7.9 < log2(q_4 q_5) ~ 8.9 + c`; similarly at 5) --
-  the recorded base failures are predicted, not patched.
+- **Base honesty.** The windows at `j = 4, 5` are NOT empty: the raw
+  pass clause `4 K_{r,j} < |D_j|` is satisfied at `(r, j) = (3, 5)`
+  (`K_{3,5} = 203132346531219`, `4 K_{3,5} = 812529386124876 <
+  |D_5| = 420491770248316829`) and, under the stripped convention, at
+  `(r, j) = (2, 4)` (`4 T_{2,4} = 1996 < 7153 = |D_4|`). What the law's
+  sufficient condition predicts at these `j` is only that the
+  CONDITION fails -- failure of a sufficient pass condition does not
+  imply failure of the clause. The recorded base failures of the
+  sufficient condition are predicted; the windows themselves are
+  inhabited.
 
 ## The dual: F-cap / two-column ledger form (equivalent; conversion stated)
 

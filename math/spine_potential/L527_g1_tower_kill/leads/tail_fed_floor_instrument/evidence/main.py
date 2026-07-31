@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evidence leg for the tail_fed_floor_instrument lead (tier 0).
 
-Runs the five independent checkers beside this driver and requires every one to
+Runs the six checkers beside this driver and requires every one to
 exit 0 with zero FAIL lines, the recorded check-count floor, and every required
 named check present:
 
@@ -17,6 +17,12 @@ named check present:
                          the effective Abel-Dini ceiling, the Diophantine
                          quality gap, and the band separation against the
                          AP-ramp lane
+  sparse_liouville_witness.py
+                         the sparse 110/101 witness: a valid parity word whose
+                         natural partial sums all satisfy (VII) while its real
+                         Bernstein value is Liouville via periodic-tail
+                         approximants (exact reduced denominators and
+                         cross-multiplied bounds)
   mutation_control.py    plants six content mutations on scratch copies of the
                          two structurally independent checkers and requires each
                          to exit nonzero at its named check
@@ -95,6 +101,19 @@ MODULES: dict[str, tuple[int, tuple[str, ...]]] = {
             "N5_two_adic_carries_no_inequality",
         ),
     ),
+    "sparse_liouville_witness.py": (
+        12,
+        (
+            "W2_valid_word",
+            "W3_vii_denominator_exact",
+            "W3_vii_tail_bound",
+            "W4_reduced_denominator_j1",
+            "W4_reduced_denominator_j2",
+            "W5_liouville_bound_j1",
+            "W5_liouville_bound_j2",
+            "W6_all_j_coefficient",
+        ),
+    ),
     "mutation_control.py": (
         6,
         (
@@ -143,7 +162,7 @@ def main() -> int:
             print(f"PROBLEM {p}")
         print("RESULT FAIL")
         return 1
-    print("RESULT PASS — five independent checkers green, all required checks present")
+    print("RESULT PASS — six checkers green, all required checks present")
     return 0
 
 

@@ -1,4 +1,4 @@
-"""Evidence battery for L584 (canonical-word values-form kill, all scales).
+"""Evidence battery for L583 (canonical-word values-form kill, all scales).
 
 Four legs, run in order; any failure exits nonzero. Standard library only,
 exact integer arithmetic throughout except leg 3's guarded high-precision
@@ -46,7 +46,7 @@ def main():
             print(f"[FAIL] {name}")
             return 1
         print(f"[PASS] {name}")
-    print("all L584 legs passed")
+    print("all L583 legs passed")
     return 0
 
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-30T23:11:21Z
+updated: 2026-07-31T01:28:15Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -33,11 +33,14 @@ mechanism -- survivors of the exact descent+budget cuts are
 Cramer-tilted meanders at the corner's own density 1/log2(3), their
 kill price obeys an exact Wald first-passage identity, and five
 recorded production numbers reproduce from the two-parameter
-fluctuation model with zero fitted constants. An instrument offer to
-the return-time census route's owner: the posed one-page
-optional-stopping note plus the monotone (v,B)-grid sandwich would
-upgrade the census price curve -- the corner's purchase bar of record
--- from sampled to theorem-grade. Lead language throughout.
+fluctuation model with zero fitted constants. The (v,B)-grid half of
+the instrument offer is adjudicated: no multiplicative bridge of
+either sign exists (exact integer witnesses), and the census growth
+exponent has a candidate exact determination H_2(log_3 2) with
+certified band 1.9318130 < mu < 1.9318132 (evidence landed under
+evidence/). The one-page optional-stopping note remains the missing
+half for a theorem-grade census price curve. Lead language
+throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in

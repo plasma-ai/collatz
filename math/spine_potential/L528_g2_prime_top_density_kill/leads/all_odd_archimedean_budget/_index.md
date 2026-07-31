@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-07-30T22:00:59Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget
@@ -97,6 +97,13 @@ density never exceeds `p* - ε` cannot exceed**
 
 The margin is a finite budget: it buys hops at a fixed exchange rate
 set by the density deficit.
+
+The same constant reappears on the 2-adic side: `p*` is the lower
+endpoint of the conductor-tail exponent bound
+`theta = Delta/S ∈ [1/log_2 3, 2/3]` that
+[[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
+carries for every supercritical pattern — the endpoint is attained
+exactly at the critical density `p = p*`.
 
 ## (H) The measured all-odd density ceiling
 
@@ -192,7 +199,10 @@ class.
 - **L260/L261**: (M1) is uniform over the carrier, (M2) is per-word,
   (H) is measured over adaptive full trees. No periodic-core step.
 - **Sign-site**: the `+1` enters through `A = 3^{d_N}b_N + 1`, which
-  fixes the carrier table; deleting it changes (M1).
+  fixes the carrier table; deleting it changes (M1). (M2)'s displayed
+  clock derivation is itself sign-blind: the sign-specific inputs are
+  (M1)'s carrier, canonical oddness, and the positive telescope, and
+  no current theorem spends them to make (M2) strict.
 - **The greedy brick** is not re-walked; noted only as consistent —
   the greedy word reaches high depth-2 density precisely by abandoning
   parity (`b_N = 3^{D_N} - 1`, even at every hop), which is the trade
@@ -268,3 +278,23 @@ Archimedean constraint) while their density stays near 0.50. **(H) is
 genuinely a density statement and does not reduce to any local run
 constraint** — a future pose at this door should not spend on local
 combinatorics of the depth word.
+
+**3. The entropy-cap x parity-budget two-sided pinch at the shared
+constant.** Dead as a source of new kill content. The
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
+route's `gamma = (2 - log_2 3)/(log_2 3 - 1)` is exactly this page's
+`p*` — the normalization dictionary is exact — but the two
+instruments face the same way. Brick (theorem-grade):
+`h(q) = H_2(q)/(2+q)` is strictly decreasing on `[p*, 1)`
+(`h'(q) = log_2((1-q)^3/q^2)/(2+q)^2 < 0` for `q ≥ 1/2`, and
+`p* > 1/2 ⟺ 2^5 > 27 = 3^3`); band locking already pins `q = p*` on
+the common scope, so the entropy route's chain (I) alone already
+excludes every fixed `1 < c < c_*`, while (M2) gives only
+`p ≥ p* − o(1)` — compatible, not opposed. The cap controls factor
+complexity only under the band route's uniform-window balance;
+outside that scope a global all-odd density does not imply the
+binomial factor cap. The exact normalization survives; no new
+inequality does. Reopen only with an all-odd-specific uniform-window
+complexity cap (a pointwise all-odd language bound) or the
+critical-band prefactor statement `p_w(N) = o(2^{h_0 N})` at
+`c = c_*`.

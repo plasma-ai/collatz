@@ -7,13 +7,13 @@ desc: |
   self-similar set 8*3^{-M} + 2K with an exact capital formula; and
   a THEOREM lands: no all-odd tail is eventually constant depth 2
   (-1 in <8> mod 3^v kills the digit window). The capital ledger
-  toward (H) is refuted as stated; the periodic-pattern bridge to
-  conductors 3^D - 2^E is the staged successor pose.
+  toward (H) is refuted as stated; the periodic bridge is
+  corrected to the reduced conductor M_pi; successor filed.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T22:00:59Z
-updated: 2026-07-30T22:00:59Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill
@@ -249,25 +249,93 @@ i.e. it must price how often the depth-1 map can land in the exponentially
 thin sets `{κ ≥ k}` (measure `2^{-k}` per (C1)), which is a recurrence
 statement, not a one-step bound.
 
-## 5. The periodic-pattern bridge (heuristic; the successor pose)
+## 5. The periodic-pattern bridge (corrected law, candidate proof; successor filed)
 
 The same reverse construction runs for any eventually periodic depth
-pattern π with per-period total shift `E` and conductor increment `Δ`: the
-sustaining constant becomes a geometric sum of ratio `2^E/3^Δ`, whose value
-acquires the denominator `3^Δ - 2^E` — **the full composite conductor of the
-[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]/window
-program**. For π = (2,2,2,1) (depth-2 density 3/4 > p*):
-`3^7 - 2^11 = 139`, `ord(2^{11} mod 139) = 138` (a primitive root), and
-`-1 ∈ ⟨2^{11}⟩ mod 139` (machine-verified). If the mixed-radix digit-window
-analysis carries through as in §3(iv-v) — the window per 11-bit block is a
-product set with even low bits, disjoint from its complement — the same
-symmetry kills eventually-(2,2,2,1)-periodic all-odd tails, a
-**supercritical-density** enemy. This is where the parity program and the
-coset-minimum program (L568, the ESS route) meet: the pattern kills live at
-exactly the composite conductors `|3^Δ - 2^E|`. Not proved here; staged as
-the next pose's target — the filed gate re-runs the `-1 ∈ ⟨2^{11}⟩` probe
-at both moduli, and the fuller probe data are the 4.11 detached chain
-records'.
+pattern `π = (d_0, …, d_{L-1})`: with `Δ = Σ d_i`, `S = L + Δ`,
+`s_i = Σ_{j<i} (1 + d_j)` and the affine numerator
+
+    C_0 = 0,   C_{i+1} = 3^{d_i} C_i + 2^{s_{i+1}},   C_π := C_L,
+
+the sustaining constant is the traveling point `z_π = C_π/(3^Δ - 2^S)`
+(a 2-adic geometric sum of ratio `2^S/3^Δ`), and its reduced
+denominator is
+
+    M_π = |3^Δ - 2^S| / gcd(C_π, |3^Δ - 2^S|)
+
+— **not**, in general, the full composite conductor `|3^Δ - 2^S|` of
+the [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]/window
+program. The universal full-denominator law is **disproved by explicit
+witness**: the primitive supercritical `π = (1,1,2,2,2,2,2,2)` has
+`C_π = 49350364`, `F = 3^14 - 2^22 = 588665 = 5·7·11^2·139`,
+`gcd = 7`, reduced `7050052/84095` (earlier cancellations: first
+nonconstant `(1,2,1,2)`, `gcd = 59`; first primitive `(1,1,2,2,2)`,
+`gcd = 7`). Every periodic-pattern statement must be posed at `M_π`,
+never at `3^Δ - 2^S`. The reduced numerator moreover lies in the
+single `⟨3⟩`-coset `(C_π/(2G))⟨3⟩` of `(Z/M_π)^*`
+(`G = gcd(C_π, |3^Δ - 2^S|)`), an orbit-invariant constraint since
+`2^S ≡ 3^Δ (mod 3^Δ - 2^S)`.
+
+The full digit-window successor is PP-COS-ESC: every reachable
+`⟨2^S⟩`-coset in a divisor of `M_π·3^M` must hit the complement of
+the mixed-radix digit window. The `(2,2,2,1)` point remains the valid
+instance it was: `gcd(C_π, 139) = 1`, so `M_π = 139 = 3^7 - 2^11`,
+`ord(2^{11} mod 139) = 138` (a primitive root), and
+`-1 ∈ ⟨2^{11}⟩ mod 139` (machine-verified; the filed gate re-runs the
+probe at both moduli `139` and `139·3^4`). It is **not**
+pattern-uniform: for `π = (1,2,2,2,2)`, `M_π = 3299` is prime with
+`ord_{3299}(2^{14}) = 1649` odd, so `-1` is absent from `⟨2^{14}⟩`
+and the §3(iv-v) symmetry does not transport. The successor is filed
+as the sibling
+[[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
+lead: a counting principle replacing the `-1` involution, carrying
+the prefix parameter `3^M` uniformly, killing every supercritical
+pattern of period ≤ 14, with the all-pattern residual stated as one
+multiplicative-order import on L568's ladder.
+
+## 6. The traveling-phase parity calculation (restricted candidate; the whole-pattern route is a failed approach)
+
+**Restricted candidate theorem (candidate proof awaiting adversarial
+audit).** For the pattern `π = (1,2,2,2,2)` (depth sum `Δ = 9`, total
+shift `S = L + Δ = 14`, reduced conductor
+`M_π = 3299 = 3^9 − 2^14`, prime), the zero-boundary traveling
+phase-zero point is `−26281/3299`. Since `ord_3299(3) = 1649` and
+`gcd(9, 1649) = 1`, every full-period exponent progression
+`D ↦ D + 9` reaches arbitrarily large `D ≡ 2 (mod 1649)`, and on that
+class `[26281·3^{−D}]_{3299} = 2187` — odd, as is `26281` — so the
+least canonical representative of the traveling point is EVEN,
+infinitely often along that slice. Small-`D` guard (load-bearing): at
+`D = 2` the unreduced quotient is `−2` while the canonical residue is
+`7`; the parity conclusion is used only at arbitrarily large
+exponents in the same residue class, never at small `D`.
+
+**Candidate death: do not promote this to a whole-pattern kill.** The
+whole-pattern phase-parity route is DEAD. The traveling point is the
+single all-zero-digit member of the sustaining family; a general
+reachable state differs from it by a free mixed-radix digit stream
+whose denominator carries the prefix factor `3^M`, and those digits
+are precisely what decides sustainment. The identity
+
+    (u − u*_π(M))/2 = −(A(3^Δ − B) + C_π)/(2(3^Δ − B)·3^M),   B = 2^S,
+
+exhibits both missing variables (`A` and `3^M`) — the phase
+computation controls the all-zero digit stream and nothing else. The
+restricted zero-boundary-slice parity fact above stands at its
+stated rung. Reopen only by lifting to the full `M_π·3^M` conductor —
+which the orbit-cardinality mechanism
+([[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]])
+does by a different route that does not rehabilitate this one.
+
+A bounded census through period length 21 (143,135 primitive
+supercritical patterns) finds the same obstruction on every
+zero-boundary traveling slice (computational evidence at exactly that
+range). It samples no prefix data and must not be presented as
+evidence for the whole-pattern theorem.
+
+Audit debt carried: the phase-rational/canonical-representative
+bridge, the sufficiently-large-`D` step, and the boundary-parameter
+gap with its full `M_π·3^M` quantifiers are the named attack points
+for the pooled fresh-context audit.
 
 ## Evidence
 

@@ -57,9 +57,18 @@ countable enemy family — the missing instrument must price
 DEFINABILITY/CHOICE STRUCTURE (the branch's construction data), not
 measure, not height, not complexity alone. The deck-side bar is
 numerical (kill realizers only up to scale M < (2^{K₀}+1)/h₁, or
-change mechanism); SPI (scratch conjecture, signed lift-state
-storage) is the one mechanism candidate aimed at the residue, with
-g1's computable filler trees as its first-probe words. All candidate
+change mechanism). SPI IS DEAD (deck attack, audit SURVIVED): the
+universal inequality false by the presentation-delay plateau, and the
+whole storage-price shape inert for L527 at every K ≥ K₀ — a route
+killed clean, settled ground, no future spend. What replaces it is
+sharper and named: the window-excess cap (H) at the appearance
+horizon (bounding log₂H* at h_K by p/poly(K) on DIV* ∩ H1 — L261's
+F1 face by prose judgment), now the deck thread's one live obligation
+on this lane; the FHI/dictionary pair (Proved, deck chain) gives the
+coordinates. The scout's ratio-corridor candidate (single-zero
+schedules, tier-0 candidate surviving its own chain) is under
+independent audit — if it survives, the Fibonacci-ray families die
+and this entry re-reads. All candidate
 rung, converts through verification cycles — g1's chain holds ZERO
 independent cycles yet.
 

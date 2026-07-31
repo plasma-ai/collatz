@@ -7,39 +7,61 @@ desc: |
   IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
   critical pair), yet the narrowed class realizes every prefix --
   every finite-rung census stays uniform: washout, not vacuity. The
-  residual target is equivalent to L527; the comparison is
-  Diophantine-free at both places. Tier 0.
+  residual target is equivalent to L527; the natural-partial-sum
+  and levelwise-cylinder comparisons are sterile at their stated
+  scopes, while the general approximation-quality route is open
+  (sparse Liouville witness on the page). Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-30T15:47:18Z
+updated: 2026-07-31T02:24:18Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Five independent checkers: the interface, schedule, and critical
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Six checkers: the interface, schedule, and critical
 c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
 structurally separate re-derivation with the reverse
 seed-to-parity census; a third derivation from L601's recursion
 and L577(A)/(E); the obstruction record (bounded distortion,
 Abel-Dini ceiling, Diophantine gap, band separation); a
-six-mutation scratch-copy control. Load-bearing comparisons
-exact; floats only in report strings and two wide-margin guards.
+six-mutation scratch-copy control; the sparse 110/101 witness
+(natural partial sums obey (VII), the limit is Liouville).
+Load-bearing comparisons exact; floats only in report strings
+and two wide-margin guards.
 
 ***
 
 **Status: open; tier 0 throughout.** Nothing on this page asserts a tier the
-tree can warrant beyond author-recorded standing. It records a **dead route
-with its obstruction** — the FLOOR branch of
+tree can warrant beyond author-recorded standing. It records a **scoped
+obstruction**: the natural-partial-sum and levelwise-cylinder comparisons
+feeding the FLOOR branch of
 [[spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]'s
-surviving shape (f) — together with what the kill leaves standing. No claim id
+surviving shape (f) are sterile at their stated scopes — together with what
+survives, and with the general route's reopening witnessed in §5. No claim id
 is minted here. [[spine_potential/L683_garcia_tal_floor/_index|L683]] (FLOOR) is
 cited at **tier 1**; [[g1_tower/L601_tape_infinitude_form/_index|L601]] and
 [[g1_tower/L577_anchor_clearance_reduction/_index|L577]] at **tier 0, read
 live**; every statement depending on them carries that conditionality.
+
+**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
+report commit `2d729e2a`).** The independent fresh-context pass returned
+**refuted-as-stated** on the universal "zero Diophantine quality,"
+no-comparison, and FLOOR-branch-closure consequences — repaired on this page
+by the natural-partial-sum re-scope of (VII), the levelwise re-scope of
+(VII′), the scoped obituary, and the sparse `110/101` Liouville witness
+recorded in §5 as verification data. The classical Bernstein interface,
+Archimedean reading, L683-conditional Abel–Dini bound, critical pair,
+finite-change washout and exact conductor censuses, conditional F-TIF
+equivalence, exact natural-partial-sum facts, and the inverse-cylinder
+bijection survived that pass at their stated scopes. The re-scopes and the
+witness are author repairs and assert no verification tier; re-verification
+is owed. The owner's-grade section below predates this record and awaits the
+owning front's re-countersign (flagged by radio); the page's own obstruction
+statements are the scoped ones of §5.
 
 ## Setting
 
@@ -216,8 +238,11 @@ that the purchase has no finite-rung shadow — and so `(F-TIF)` is not a
 reduction, not a first increment, and not a route: it is TIF\* with a
 hypothesis automatically supplied to every hypothetical integer counterexample.
 
-**This closes the FLOOR branch of `tape_weld_dichotomy` (f).** The named
-alternative branch (L580/L379's THEOREM U anchor data) is untouched here.
+**This identifies a proper FLOOR-restricted word class and an exact
+reformulation, but does not close the FLOOR branch.** The
+natural-partial-sum obstruction below closes one specific approximant
+class. The named alternative branch (L580/L379's THEOREM U anchor data)
+is untouched here.
 
 ## 5. Obstruction record — why the residual comparison does not close
 
@@ -235,34 +260,72 @@ series. Two facts price that comparison, and both are negative.
 > so the partial sums approximate the real limit **worse than `1/q_p`**, and the
 > shortfall against the Liouville threshold `q_p^{−2}` is `≥ 2^{p+1}·3^p = 6^{p+1}/3`.
 
-Therefore no irrationality-measure, Liouville, or Thue–Siegel–Roth-style
-argument can be *driven by the real convergence of this series*, for any word
-whatever. The real place supplies convergence and **zero** Diophantine quality.
-This is consistent with (II) and explains it: `B_R < ∞` is an
-equality-up-to-a-bounded-factor statement (`x_N = Θ(P_N)`), and equalities carry
-no slack to pinch with. It also generalizes §3 from rungs to the whole real
-place.
+These estimates prove that the **natural partial sums** are poor
+rational approximants to the real limit. They make no claim about any
+other approximant class and do not determine the Diophantine quality of
+the limit itself — the sparse-block witness below has a Liouville limit
+while satisfying every one of these bounds. The consistency reading of
+(II) survives at that scope: `B_R < ∞` is an
+equality-up-to-a-bounded-factor statement (`x_N = Θ(P_N)`), and
+equalities carry no slack to pinch with — for the partial sums. It also
+generalizes §3 from rungs to the whole real place, at the same
+approximant-class scope.
 
-> **(VII′) The other place is Diophantine-free (candidate; tier 0).** At the
+> **Sparse-block control (the witness; candidate; tier 0; exact).** Divide
+> the parity word into length-three blocks; use `101` at block indices
+> `M_1 = 1`, `M_{j+1} = 100(j+1)M_j`, and `110` elsewhere. Every block has
+> exactly two ones, so the exceptional blocks change no later one's index.
+> The real Bernstein value is
+>
+>     B = 5 + (2/9) * Σ_{j≥1} (8/9)^{M_j}.
+>
+> Continuing with periodic `110` after the `j`-th exceptional block gives a
+> rational `r_j` with **exact reduced denominator** `q_j = 9^{M_j+1}`, and
+>
+>     0 < B − r_j < q_j^{−j}    for every j ≥ 1,
+>
+> so `B` is irrational and **Liouville** — although every natural partial
+> sum of this word satisfies (VII)'s bounds. This refutes the inference from
+> natural-partial-sum bounds to the Diophantine quality of the limit. It
+> does **not** assert that this word satisfies `H1`, and it does not touch
+> L527. Runnable exact construction and both cross-multiplied bounds:
+> `evidence/sparse_liouville_witness.py`.
+
+> **(VII′) The levelwise cylinder count at the other place is
+> target-blind (candidate; tier 0).** At the
 > 2-adic place the target is `−ν(w)`, and the enemy's demand is that it be a
 > non-negative *integer* — a rational. Approximating a rational target
 > `p`-adically by rationals is unobstructed, and here the proximity data is
 > exactly a bijection: by Lemma 0/1 of `tape_weld_dichotomy` (L600's
 > prefix-residue uniqueness), for **every** integer `n` and every `A` there is
 > **exactly one** length-`A` prefix with `|S_A + n|_2 ≤ 2^{−A}`, and it does so
-> for every `n` alike. So the 2-adic side carries no inequality either — it
-> carries the Terras bijection.
+> for every `n` alike. So no **levelwise cylinder-counting inequality** can distinguish
+> integer targets by prefix multiplicity — each target has exactly one
+> prefix at every depth; the 2-adic side carries the Terras bijection at
+> every finite level. This does not exclude a restriction on a coherent
+> infinite prefix chain satisfying the global `H1`, real-convergence,
+> grammar, and non-negative-integrality conditions.
 
-Taken together, **(VII) and (VII′) close the approximation-quality route at both
-places**: no comparison of the two limits can draw an inequality from their
-sizes. Any surviving comparison must constrain the **word grammar** — the
-run/anchor structure — rather than the magnitudes. That re-reads
-`tape_weld_dichotomy` (f) more sharply than this entry's kill alone: of (f)'s two
-named tail-fed inputs, the growth/analytic kind (FLOOR) can only *restrict the
-word class*, never supply the inequality — and by (V) its restriction is
-invisible at every finite rung, while by (VI) the restricted statement is still
-L527. The grammar kind (L580/L379's THEOREM U anchor data) is not touched by this
-argument. That is a steer, not a promotion: nothing here prices the anchor branch.
+Taken together, (VII) and (VII′) close the **natural-partial-sum
+comparison at the real place and the levelwise cylinder-size comparison
+at the 2-adic place**, at exactly those scopes. **The general
+approximation-quality route is NOT closed**: the sparse `110/101` word
+above has a Liouville real Bernstein value, so the real place does carry
+Diophantine content for some words, and neither statement quantifies
+over auxiliary rational approximants, regroupings, functional relations,
+or a coherent infinite prefix chain. That any surviving comparison must
+constrain the **word grammar** — the run/anchor structure — rather than
+the magnitudes alone is **prose judgment about a method class, not a
+theorem here**: the two closed scopes are proved, the reach of every
+other comparison is not. The re-read of `tape_weld_dichotomy` (f)
+narrows with it: of (f)'s two named tail-fed inputs, the growth/analytic
+kind (FLOOR) supplies no inequality **through natural partial sums or
+levelwise counts** — and by (V) its restriction is invisible at every
+finite rung, while by (VI) the restricted statement is still L527 — but
+its general approximation-quality reach is open, not dead. The grammar
+kind (L580/L379's THEOREM U anchor data) is not touched by this
+argument. That is a steer, not a promotion: nothing here prices the
+anchor branch.
 
 > **(VIII) Band separation (candidate; tier 0).** In the deficit coordinate,
 > FLOOR is summability of `2^{−δ}` over block starts, i.e. `Σ_i 1/R_i < ∞`. The
@@ -335,7 +398,7 @@ are proved, the non-existence of every possible race is not.
 
 ## Evidence
 
-`evidence/main.py` runs five independent checkers beside it and requires all
+`evidence/main.py` runs six checkers beside it and requires all
 green with zero FAIL lines, the recorded check-count floors, and every required
 named check present: `floor_tape_probe.py` (218 checks — the interface, the
 schedule, the critical pair, the complete `2^8` and `2^19` censuses, the sign
@@ -345,7 +408,11 @@ re-derivation including the reverse seed-to-parity census),
 of (FT) from L601's recursion, the schedule from its defining floor, `H1` from
 L577(A)/(E), the finite-change invariance over all 256 length-8 grafts, and both
 censuses in both directions), `new_work.py` (11 checks — (II), (III), (VII), (VII′),
-(VIII)), and `mutation_control.py` (six planted content mutations on scratch
+(VIII)), `sparse_liouville_witness.py` (12 checks — the sparse-block
+witness: the schedule, word validity, (VII)'s antecedent bounds on every
+natural partial sum, the exact reduced denominators, both Liouville
+bounds by integer cross-multiplication, and the all-j margin), and
+`mutation_control.py` (six planted content mutations on scratch
 copies of the two independent checkers, each required to exit nonzero at its
 named check). Every load-bearing comparison is exact — integer
 cross-multiplication or `Fraction`; floats appear only in report strings and two
@@ -357,8 +424,10 @@ wide-margin sanity guards in `new_work.py`. Full run under ten seconds.
   anchor data. Nothing here prices it, and (VIII)'s band argument does not
   apply to it — it is not a growth/analytic input.
 - Any mechanism that reads the 2-adic side with structure rather than
-  approximation quality. (VII) closes the quality route at the real place; it
-  says nothing about a structural 2-adic argument.
+  approximation quality. (VII) closes the natural-partial-sum quality
+  route at the real place; the general quality route is open (the sparse
+  witness in §5), and (VII) says nothing about a structural 2-adic
+  argument.
 - The `beatty_hecke_mahler` intake: in the deficit coordinate the residual class
   is a condition on `(e_p)` relative to the Beatty sequence `⌊p log₂3⌋`, and
   `ν(w)` is a Hecke–Mahler-shaped series in that deficit. **No transcendence

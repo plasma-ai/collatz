@@ -353,8 +353,18 @@ lemma. It is off by default.
   derives (the corner window sits entirely above \(X_w\), so every in-tree
   consumer is unaffected), and the one-way \(x\le X_w\) fact is recorded
   from clause (i) alone. Keeper harness: `evidence/verify/`.
-- [ ] Pool #4 re-verification of the repaired statement (verify debt,
-  priced with the pool).
+- [x] Second pooled adversarial cycle run: verdict refuted-as-stated on
+  two dossier surfaces — the frozen keeper index counting three flipping
+  controls against the runner/README/fresh-execution count of four, and
+  the adopted `frame_scope.py` prose still calling the pinned claim
+  unqualified while the card carries the x > X_w frame qualifier — with
+  NO counterexample to the repaired mathematical statement (the 44
+  half-open stretches, the unimodular lemma, and the (123,195) envelope
+  failure all reproduced). Both surfaces repaired in place.
+- [ ] Regrade of the repaired dossier in the next pooled verification
+  cycle (verify debt, priced with the pool); under the concentration
+  ruling a survival there routes to the kernel queue, not a third
+  audit.
 - [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

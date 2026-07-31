@@ -227,7 +227,7 @@ def main() -> int:
         check(
             f"P2 §4: P_(p_w({K})) > 2^{K}",
             3**O_n > (1 << (n + K)),
-            f"n={n} O_n={O_n} log2P~{O_n * 1.5849625007211562 - n:.1f}",
+            f"n={n} O_n={O_n}",
         )
         # the exact margin polynomial
         check(
@@ -238,8 +238,8 @@ def main() -> int:
         n_s = K // 2 - -(-2 * K // 5) + 1
         min_a = min(3 * s - K - 1 for s in range(-(-2 * K // 5), K // 2 + 1))
         check(
-            f"P2 §3 count arithmetic at K={K}: #s >= K/12 and #a >= K/6",
-            n_s >= K / 12 and min_a >= K / 6,
+            f"P2 §3 count arithmetic at K={K}: 12*#s >= K and 6*#a >= K",
+            12 * n_s >= K and 6 * min_a >= K,
             f"#s={n_s} min#a={min_a}",
         )
 

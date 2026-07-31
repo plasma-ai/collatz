@@ -78,7 +78,7 @@ depends_on:
   - L646
   - L247
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # wall/wallb/d2_d3/L643_margin_gate_theorem
@@ -130,7 +130,7 @@ consumed. The constant-stride ghost (L34, bare id): no
 steered-backstep states, no spine, no gate — scoped out; no
 divergence-only conclusion is drawn anywhere (this is a
 chain-existence fence inside L247's F-a clause).
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 dock: no mechanical/near-Sturmian word input anywhere — the
 governed word is the margin's own orbit word, an exact object, not
 a values-form.

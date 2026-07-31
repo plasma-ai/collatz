@@ -212,14 +212,15 @@ def main() -> int:
     check("W-star: P_k <= 2^21 (k+2)^{3/5} at every in-block peak "
           "(polynomial height, exponent 3/5 > log2(3/2))", peak_ok,
           f"{len(peaks)} peaks")
-    # the constant is the shift's price, not a growth defect: the peak/log2(k)
-    # ratio must DECREASE toward log2(3/2) = 0.585
+    # the constant is the shift's price, not a growth defect; the peak/log2(k)
+    # ratio trend toward log2(3/2) = 0.585 is a float READING, not a verdict
+    # (an exact version would need integer power brackets and the trend is not
+    # load-bearing: the exact polynomial-height check above carries the claim).
     ratios = [round((oo * math.log2(3) - p) / math.log2(p + 2), 3)
               for p, oo in peaks]
-    check("W-star: peak log2 P / log2 k is decreasing over the last decade "
-          "(toward the asymptote log2(3/2) = 0.585)",
-          ratios[-1] < ratios[len(ratios) // 4],
-          f"ratio at 1/4 of the way {ratios[len(ratios)//4]} -> last {ratios[-1]}")
+    note("W-star: peak log2 P / log2 k trend (float, for reading only): "
+         f"at 1/4 of the way {ratios[len(ratios)//4]} -> last {ratios[-1]} "
+         "(asymptote log2(3/2) = 0.585)")
     note("W-star peak log2 P (float, for reading only): "
          + str([round(oo * math.log2(3) - p, 2) for p, oo in peaks[-4:]]))
 
@@ -285,24 +286,40 @@ def main() -> int:
     out["pd_ladder"]["W_star"] = pd_ladder_test("W_star", word, 900)
 
     # B5: DIV*.  S_N = (1/3) sum_{ones k} 1/P_k >= (1/3) sum_{ones k} 1/(k+2)
-    # by B3, so S_N diverges logarithmically at least.  Exact integer witness:
-    # count the ones and lower-bound the harmonic tail.
-    ones_pos = [k for k, b in enumerate(word) if b]
-    harm = [0.0]
-    s = 0.0
+    # by B3, so S_N diverges (analytic; not finitely certifiable).  Exact
+    # integer witness at four marks: S_N = C_N / 3^{O_N} computed by the carry
+    # recursion C_{N+1} = 3^{w_N} C_N + w_N 2^N, compared exactly by
+    # cross-multiplication.  (A termwise harmonic lower bound 1/(3(k+2)) on
+    # the one-position increments is FALSE -- deep stretches make 2^k/3^{O_{k+1}}
+    # smaller -- so no such surrogate series is used: the sums are exact.)
+    marks_at = (1_000, 5_000, 15_000, LEN)
     marks = {}
-    for k in ones_pos:
-        s += 1.0 / (3.0 * (k + 2))
-        if k + 1 in (1_000, 5_000, 15_000, LEN):
-            marks[k + 1] = s
-    lower = {kk: marks[kk] for kk in sorted(marks)}
-    check("W-star: DIV* -- the certified lower bound on S_N is strictly "
-          "increasing and unbounded (harmonic)",
-          all(a < b for a, b in zip(list(lower.values()), list(lower.values())[1:])),
-          f"S_N >= {[round(x,4) for x in lower.values()]} at N={list(lower)}")
-    note("W-star: DIV* then follows from P_N >= 1 (B1') and S_N -> infinity, "
-         "since P_N(1+S_N) >= 1 + S_N -> infinity")
-    out["wstar_S_lower"] = {str(k): round(x, 6) for k, x in lower.items()}
+    C, O = 0, 0
+    for N, b in enumerate(word):
+        if N + 1 > LEN:
+            break
+        if b:
+            C = 3 * C + (1 << N)
+            O += 1
+        if N + 1 in marks_at:
+            marks[N + 1] = (C, O)
+    mk = sorted(marks)
+    # S_{N1} < S_{N2}  <=>  C_{N1} * 3^{O_{N2}-O_{N1}} < C_{N2}  (O nondecr.)
+    strictly_up = all(
+        marks[a][0] * 3 ** (marks[b][1] - marks[a][1]) < marks[b][0]
+        for a, b in zip(mk, mk[1:])
+    )
+    check("W-star: S_N computed exactly at four marks is strictly increasing "
+          "(finite scope; unboundedness of S_N is B3's analytic statement, "
+          "not certified by this finite check)",
+          strictly_up,
+          f"marks N={mk}, O_N={[marks[k][1] for k in mk]}")
+    note("W-star: DIV* then follows from P_N >= 1 (B1') and S_N -> infinity "
+         "(B3, analytic), since P_N(1+S_N) >= 1 + S_N -> infinity")
+    out["wstar_S_exact_marks"] = {
+        str(k): {"O_N": marks[k][1], "C_N_bits": marks[k][0].bit_length()}
+        for k in mk
+    }
 
     # B6: the transfer's remaining leg, MEASURED (not proved): complexity
     prefix = word[:30_000]

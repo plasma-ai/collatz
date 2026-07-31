@@ -349,3 +349,31 @@ updated: 2026-07-29T13:41:03Z
   execution-ready still costs REVIEW $50+ when it carries new-page
   installs and engine verification beside it; the plan's $45–70 band
   was right.
+
+## 2.12 (the full-modulus m ≥ 2 kill + the intake wave)
+
+- Seat spends: PREPARE $6.27 · SYNC $0.83 · PLAN $6.98 (incl. the
+  reflint settlement commit) · ATTACK $5.13/26.7m · CONVERGE
+  $13.35/41m · RESOLVE $17.05/30m · REVIEW ~$45 (audit engine +
+  manifest filing + intake wave (a)–(d) + map reconciliation + fold +
+  gates). Plan bands: ATTACK $18–45 (UNDER — novelty alarm fired,
+  discharged with the right answer: the mechanism IS the +1 run law
+  re-encoded; the alarm is well calibrated for design-adjacent kills
+  on classical substrate), CONVERGE $30–55 (under — but its
+  new-work, NEW-A/NEW-B, is the iteration's lead product: third
+  consecutive iteration where CONVERGE's surplus IS the product),
+  RESOLVE $25–40 (under, with the floor-chain repair + full-DP
+  verification), REVIEW $60–95 (under at ~$45: the manifest's
+  staged-complete lead page made filing cheap — the
+  supersede-the-drafts-with-a-finished-page pattern is the cheapest
+  REVIEW filing shape yet; keep demanding it of RESOLVE).
+- The intake wave's real cost: ~40% of REVIEW's spend for (a)–(d)
+  across 8 pages/scripts with verdict-quoted witnesses. The (e) tail
+  priced correctly as droppable — five docket items carried to 2.13
+  without loss.
+- Chain-shape lesson: when three seats each verify the same scan,
+  the fourth's marginal value is the DIVERSITY of its implementation
+  (my composition-DP + two-precision Decimal chain found only
+  tolerance bugs in my own harness — the mathematics was already
+  pinned). Two independent verifications + one distinct-method audit
+  is the saturation point for computational claims of this size.
