@@ -215,19 +215,35 @@ adversarial verification of the pooled verify steward (node
 `main.collatz.g2p.verify_g2p_pool3`, lot 1, report filed on its node branch at
 commit `50226448`), charged to refute the row frozen at pin
 `bfee10d38d829b5326df0e757213070aea9bde8d`; its verdict is
-**refutation-failed** on a structurally disjoint three-leg harness — a direct
-ascending census of the defining valuation predicates over complete periods
-(every count and disjointness exact, including `13/512`), word-first backward
-solution of the branch equations with large signed affine tests and invariant
-odd-label slices, and a formal-in-`L = log2 3` certificate-cancellation and
-positive-CRT-slice leg on exactly the Farkas seam the author evidence leaves
-to L167. The affine, AP-price, survival, sign-transport, family-bijection,
-and fenced Farkas conclusions all survived the attacks; the verdict is
-limited to the pinned statement's witnessed inventory and does not enlarge
-its explicit reader, multiplier, density, or finite-window fences. The
-commissioning node's review seat graded that non-author record and
-adjudicated the move; the warrant is the steward's verification, never
-self-promotion.
+**refutation-failed** on a three-leg harness, adopted whole as the keeper
+legs under
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|evidence/verify/]]
+— a direct ascending census of the defining valuation predicates over
+complete periods (every count and disjointness exact, including `13/512`;
+this leg shares the author census's complete-period predicate-scan primitive
+at a broader grid — a reproduction, not a disjoint route), word-first
+backward solution of the branch equations with large signed affine tests and
+invariant odd-label slices, and a
+formal-in-`L = log2 3` certificate-cancellation and
+positive-CRT-slice leg on exactly the Farkas
+seam the author evidence leaves to L167 — the reverse-word and Farkas legs
+structurally disjoint from the author route. The affine, AP-price, survival,
+sign-transport, family-bijection, and fenced Farkas conclusions all survived
+the attacks; the verdict is limited to the pinned statement's witnessed
+inventory and does not enlarge its explicit reader, multiplier, density, or
+finite-window fences. The commissioning node's review seat graded that
+non-author record and adjudicated the move; the warrant is the steward's
+verification, never self-promotion.
+
+This grading record was itself adjudicated **refuted-as-stated** — record
+only, no finding on the mathematics and no tier move — on the report of
+verify steward main.collatz.g2p.verify_g2p_pool5 (report commit 048ffdbd),
+for two record defects, both repaired here: the relied-on keeper legs had
+no claim-local home (they are now adopted under `evidence/verify/`, re-run
+green from this tree), and the harness was described as unqualifiedly
+three-leg-disjoint where the census leg shares the author's
+complete-period predicate-scan primitive (the route relation above is now
+stated leg by leg). The record warrants exactly what it asserts.
 
 ## Roadmap
 
@@ -246,6 +262,12 @@ self-promotion.
       fresh-context adversarial pass returned refutation-failed on the whole
       displayed statement, fenced to the witnessed inventory (the tier
       paragraph above).
+- [x] Grading record adjudicated refuted-as-stated — record only, no tier
+      move — by verify steward main.collatz.g2p.verify_g2p_pool5 (report
+      commit 048ffdbd); repairs applied: the keeper legs adopted under
+      `evidence/verify/` (all three re-run green from this tree) and the
+      census leg named as a shared-primitive reproduction rather than a
+      disjoint route.
 - [ ] A `q = 5, 9` decrease kill, if one is wanted: the price sheet here is
       family-uniform, but the kill is the committed instance's.
 

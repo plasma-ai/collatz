@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T02:44:26Z
+updated: 2026-07-31T09:25:49Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -47,6 +47,19 @@ non-targets covered identically) and, certified by discrete logs,
 at every rung of L568's own nine-rung ladder (depth <= 2,
 I <= 1920). Filed so the next reader of the reopening clause does
 not rebuild it.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
+CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
+|V_2(q)| <= C*q*2^{-2L} -- forced-separator words whose image
+under a fixed odd unit mod 2^{kS} lands in (0,q) -- not an order
+lower bound. Two equivalent formulations (Dirichlet-kernel
+product / Beatty-digit dual), the restricted-digit literature
+home with the base-degeneracy caveat, and a three-door
+convergence: L393's two-band residual and L565's up-window tail
+want the hard lower-bound half of the same Maynard-template
+instrument, this lead the easy upper-bound half. Measured margins
+43x-1e8 at fourteen decided hard rows say the ask is loose.
+Claim-sized spawn material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]:
 Open lead: the borrow machine B_D -- odd b emits 1 and
@@ -132,10 +145,13 @@ material.
 this claim's ground as ONE importable arithmetic statement --
 all-pattern PP-COS-ESC follows from a multiplicative-order lower
 bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
-|3^Delta-2^S|); dominant case ord_{M_pi}(2^S) > 2^Delta *
-M_pi^{Delta/S}, Delta/S <= 2/3. The import is an OPEN obligation;
-the gcd(Delta,S) > 1 algebraic-factor sub-family defeats it as
-stated and needs a factor-aware pose.
+|3^Delta-2^S|); operative dominant case ord_{M_pi}(2^S) > 2^Delta
+* ceil(M_pi/2^S) (the power form 2^Delta * M_pi^{Delta/S} is
+unsatisfiable at every pattern -- the repair is proved on the
+page). The import is an OPEN obligation, honestly posed as a
+per-(pi, r) disjunction (phase cover OR corrected size demand OR
+projection capacity); the sub-family where a large divisor of S
+divides ord_{M_pi 3^r}(2) carries the entire size load.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
 inventory level: no Shparlinski 2014 prime-power paper exists; the
@@ -255,7 +271,7 @@ head-count question.  Tier-0 refutation record.
 
 ***
 
-Twenty-five leads stand on this claim, twenty-two open and three dead.
+Twenty-seven leads stand on this claim, twenty-four open and three dead.
 Two localize the missing object: the zone-localization entry
 splits the center gate into an anchor-local zone covered
 unconditionally by floors and transport and a generic-offset zone

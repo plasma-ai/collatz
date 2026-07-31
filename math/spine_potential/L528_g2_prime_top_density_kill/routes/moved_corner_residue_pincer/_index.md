@@ -498,6 +498,33 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   explicit asymptotic family with full-depth valuation at sub-two-log
   height.
 
+## Records
+
+Mint, hold, and intake decisions on this page's audited material
+(tier-0 records; standing lives on the claim cards, never here):
+
+- **Mint and hold.** Candidate A — the anchor-coordinate equivalence
+  of item 4's consequence paragraph, free of lemma (iii) — is minted
+  as
+  [[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]
+  (tier 0, candidate proof; the pooled audit on this page is its cited
+  audit, and the claim carries its own machine gate and its verify
+  debt). Candidate B — H2's exact purchase (under the anchor bound
+  every H2_V index is an exact hop) together with the finite-alphabet
+  truth of lemma (iii) — is HELD from minting: two heterogeneous
+  components without a single crisp statement; re-weigh after the
+  crew's RATE/SIGN-RIG levers settle which component the lane
+  consumes.
+- **Intake, provisional steering.** The digit-production unification
+  triage (routed from the root scout survey) is recorded as
+  PROVISIONAL steering only: its claims — RATE ⟺ face on the killable
+  class; the RATE/SIGN-RIG collapse to one digit-production mint; six
+  gates over the non-anchored buy-list — are not gradable at claim
+  grade until the material lands in-tree. The standing rider that the
+  archimedean-dodging class f5 is empty-as-worded (the card owes its
+  metric before any Padé spend) already binds. No mint issues from
+  this triage.
+
 ## Fences
 
 - **L582** (proved, tier 1 read live) consumed, not violated: every
