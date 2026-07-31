@@ -1,0 +1,11 @@
+[PASS] frozen L582 metadata says proved/tier 0 and depends only on L260
+[PASS] frozen L260(T1) metadata says proved/tier 2
+[PASS] L582 proof exposes branch-sufficiency and D3-tail steps
+[PASS] primitive-root proper-divisor tests for O=1..10
+[PASS] residue-first parity-cylinder bijection for N=1..10
+[PASS] affine-composition carry agrees with printed sum on 2036 words
+[PASS] BSGS congruence gives a positive exact integer completion for every word
+[PASS] true T prefix matches word, L260 residue, and power-of-two endpoint
+[PASS] closed-form infinite tail leaves every finite D3/pd certificate unchanged
+[ARTIFACT] .fractal/main.collatz.g2p.verify_g2p_pool7/tmp/execute/completion_table_regenerated.jsonl: 2036 JSONL rows, sha256=aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77
+L582 ATTACK HARNESS PASSED: 9/9 grouped checks; 2036 nonzero words through length 10

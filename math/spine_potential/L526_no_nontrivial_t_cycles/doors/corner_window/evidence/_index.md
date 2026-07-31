@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T09:14:19Z
+updated: 2026-07-31T11:26:27Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence
@@ -70,6 +70,8 @@ controls — even_modulus and anchor_mislabel are vacuous as
 controls, per the page's section 10 honesty note).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/_index|full_modulus_m2/]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall/_index|relative_phase_wall/]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/signed_residual_carry/_index|signed_residual_carry/]]: The signed_residual_carry page's check: independent_recheck.py
 (stdlib, takes an output-dir argv) rebuilds the carry language from

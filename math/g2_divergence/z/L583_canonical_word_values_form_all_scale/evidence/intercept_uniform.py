@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.4, new work: the intercept-uniform values-form kill.
+"""The intercept-uniform values-form kill.
 
 Tests the three ingredients of the extension of ATTACK's Theorem C from
 intercept 0 to EVERY intercept, in the values form:

@@ -1890,3 +1890,208 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.19 — the realization-composition pinch, its sharp constants, and the death of the class-wide x̂ branch
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-31T13:15:08Z. Iteration label: 1.19.
+
+**Records:** all three current and correctly pinned — ATTACK `1.19` (codex
+seat; step row 2560 completed, no model-drop annotation, per CONVERGE's
+intake), CONVERGE `1.19`/opus-5 (matches `steps/04-CONVERGE.md` pin),
+RESOLVE `1.19`/fable-5 (matches `steps/05-RESOLVE.md` pin; a stale 1.18
+predecessor record was archived whole, nothing adopted). No record failure
+this iteration. resolve SHA256SUMS 13/13 OK at this seat.
+
+**Central claim audited:** the composite the staged lead
+`reanchor_realizer_pinch` files on L527's ladder — (a) THEOREM P (the
+quantitative re-anchor/realizer pinch: after every zero n ≥ K(V) on a
+strong-H1 integer orbit, the tail-max pd re-anchor t > n has L > V,
+3L > 2s, the height floor x_n+1 ≥ 2^L(2/3)^q > μ^L with μ = √(32/27),
+the L-bit carry alignment, the uniform floor x_j+1 > 2^{V/15}, the
+localized virtual-lock demand m ≥ (2^L−1)/x̂_t, and the linear speed
+limit on K(V)); (b) L1–L4 (re-anchor is a run start; window runs short;
+μ SHARP via the greedy cascade with exact telescoping 3L−2q = 2+2r+σ;
+c_* exactly the max-min balance point) — the two constant-improvement
+routes provably closed; (c) THEOREM T (the cascade tower w*: one
+explicit word satisfying strong H1 with explicit thresholds and DIV*,
+whose selected re-anchors make the height floor asymptotically sharp
+cofinally, and whose lock margin diverges — the localized lock prices
+nothing on it); (d) LEMMA R (x̂_N ≥ (2^{d_N}−1)/m on realized words:
+a uniform class-wide x̂ estimate at re-anchors IS the exclusion, and by
+T it is FALSE on H1∧DIV* — lock-based exclusion is intrinsically
+family-bound; the ledger-level successor collapses to the 2-adic
+digit-forcing branch); all at Candidate proof, own chain, tier 0, with
+the least-realizer tables (cascade and tower, β(N)/N → 1) as
+computational evidence.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, mine this session:
+
+1. Hand re-derivations, my own: THEOREM P's core chain ((8)'s v₂ drop
+   by exactly one per odd step; the envelope coefficient sign
+   3log₂(3/2) − 2 < 0 ⟺ 3³ < 2⁵; the selection argument with strict
+   a_t > a_n; (2)'s direction including q ≤ s and (2/3)^q ≥ (2/3)^s;
+   (4)/(4a) as exact multiplications; (5)'s odd-state passage with the
+   three integer certificates 3⁵ < 2⁸, 3²⁷ < 2⁴³, 5/72 > 1/15; (6) from
+   C_t ≤ mC_t at m ≥ 1); L1 (a one at t−1 would beat the [n,∞) argmax
+   by +5); L2 (run cannot contain t−1, so t−p ≥ d_p+1, whence
+   5d_p ≤ 3L−2); L3's telescoping identity and the σ_{k+1} ≤ (3/5)σ_k
+   decay, plus the μ-algebra log₂μ = 1 − (3/2)log₂(3/2); LEMMA R's
+   full inequality chain and R1's contradiction shape; T5's analytic
+   sanity (t_i ≈ 5L_i, margin ≈ (log₂3 − 1)t_i − L_i ≈ 1.9L_i,
+   consistent with the stated (4/3)L_i − O(i²) floor and the measured
+   doubling).
+2. Computational, fresh at this seat: the ONE author-run-only
+   computation in the package — RESOLVE's tower driver — re-run from a
+   digest-verified copy (4cac8953…05ae0 equal at staged evidence,
+   resolve/work, and my copy) in tmp/review19/rerun/: printed output
+   read this session — PASS tower_driver blocks=9 word_length=40302
+   CHECKS=10 FAILURES=0, the nine margins (−17, 1, 57, 192, 491, 1125,
+   2435, 5105, 10505) and nine β values (63…40300) matching the staged
+   tables exactly, and the κ=8 mutant failing predicate Q with the
+   exact witness (233, 2). Report byte-identical to both recorded
+   copies. Block-9 arithmetic cross-checked (18697 − 8192 = 10505).
+
+The break I hunted and did not find: a direction slip in (2)'s height
+floor (both inequalities walked); a tail-selection slip in L1/L2 (the
+argmax is over [n,∞), so t−1 ≥ n is in range); a telescoping error in
+L3 (exact); an m-direction error in LEMMA R (C_N ≤ mC_N needs exactly
+m ≥ 1); a construction-trusting check in the tower driver (pd inventory
+is recomputed from the word by suffix maxima — verified in my own run's
+check list); a tautological mutation (the κ mutant rebuilds the object
+and fails a named predicate with a printed witness).
+
+**Chain findings adopted:** CONVERGE's two recorded weaknesses stand as
+facts (the drop-H1 control is structurally weak — necessarily, since C1
+itself forces divergence on the integer slice; the 42,085
+tail-max-check line in the attack driver is tautological and appears in
+NO staged draft — confirmed by grep at this seat); CONVERGE's C2
+duplication finding (below) and its exposition notes; RESOLVE's intake
+archive of the stale 1.18 record.
+
+**C2 duplication, graded at this seat:** the wide-gap corridor disproof
+is mathematically confirmed by two disjoint code paths and is ALREADY
+ESTABLISHED — the scout's 24.15 regrade (leads ledger rows
+wide_gap_ratio_corridor (P-2) / _dead; digest radio 87B76E9B at
+11:37Z) landed five minutes into ATTACK's run, while the pose (written
+11:26Z) pointed at the 24.14 row still advertising the blind spot. NOT
+a culpable novelty miss: the regrade was unmerged and unradioed at
+pose time; the duplication cost ~1/4 of one attack turn and bought a
+second independent derivation recorded as mutually confirming.
+Calibration, not defect — carried to the post-mortem (a pose consuming
+a live scout row inherits regrade risk; the cheap mitigation is an
+ATTACK-start grep of the scout's outbox for the row name).
+
+**Not verified, held at stated standings:** whether w* is realized
+(ν(w*) ∈ Z≥0 — open, expected false, exactly the concentrated
+kill-shaped question); the w_FE/w_FS construction assertions (C3 is
+explicitly conditional; premises verified faithful against corpus lines
+by CONVERGE); THEOREM E whole-statement fidelity (non-author audit
+question, flagged since ATTACK's self-audit); the five prior-art
+citations' bibliographic details (no claim rests on them); the
+dimension question (not attempted, per the plan's priority order — "no
+saving" stated in the package).
+
+Fingerprint: appended after wrap-up writes land.
+
+### Addendum — Docket A (L582 tier-2 regrade) and Docket B (the seven-lot gradings), same session
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), REVIEW seat.
+Label: 1.19 (session continuing past the main entry).
+
+**Docket A EXECUTED: L582 is TIER 2.** Warrant verified live at this
+seat before the move: (i) `lean: Collatz.L582.claim` on the page and
+the generated row; (ii) verify_l582_fidelity REPORT read from merged
+bytes — "Overall verdict: fidelity-confirmed" at pin 5b452fa9, a
+fresh-context non-author statement steward; (iii) anatomy's tier
+ladder read live (##Tiers): kernel decl + axioms + whole-statement
+fidelity by non-author audit = tier 2. Page tier field moved 1 → 2,
+tier paragraph rewritten on the three-leg warrant, fidelity report
+adopted at evidence/verify/fidelity_report.md (machine-path scan
+clean), roadmap tier-2 gate checked, `tools ledger` regenerated — the
+row reads proved/2. The pool2 grading incompleteness stays annotated;
+the tier-2 warrant does not lean on it.
+
+**Docket B gradings, all seven lots ASSERTED from report bytes**
+(report at the merged steward tree; my own spot-verification: lot 1's
+counterexample re-derived by hand — 9^10 = 3486784401 >
+2147483648 = 2·8^10, so 10α > 1 exactly as exhibited):
+
+1. floor_forced_word_law — refuted-as-stated (universal Band lemma,
+   initial-overshoot counterexample). REPAIRED at this pen: the
+   initial-error fence `rho_{J_0} < tau_{J_0}` added to the lemma box,
+   the proof's base-error step corrected, the exact witness recorded
+   as the scope-repair note; the separately certified c=2 instance
+   stands.
+2. dual_completion_demand_law — refutation-failed WHOLE (in-scope
+   surface; fourth-lane section excluded by commission). BOOKED: one
+   survived independent cycle on the page's standing paragraph. No
+   tier motion (no ledger row).
+3. band_to_digit_transfer — refuted-as-stated (resonant real-θ
+   counterexample against the universal never-integer sentence; wrong
+   L596 tier label; 40-vs-41). REPAIRED at this pen: nonresonance
+   hypothesis stated and scoped (GS argument retained for rational θ,
+   where it is sound), resonant witness recorded; L596 corrected to
+   tier 0 with the elementary one-way fact proved in place (division
+   algorithm); 41 checks; the extension-summary termination phrase
+   scoped.
+4. repetition_length_rigidity — refuted-as-stated (three-vs-four legs
+   reproducibility). REPAIRED: page and evidence card now say four
+   legs, the fourth (repair_controls.py) named.
+5. escape_time_complexity_floor — refuted-as-stated (kappa_floor's
+   silent cap return 4097-vs-17093). REPAIRED in the driver: the cap
+   branch now raises (fail-loud); default run re-run at this seat —
+   exit 0, all quoted counts unchanged; the (2,10000) probe verified
+   to raise.
+6. mechanism_reach_ceiling — refuted-as-stated (displayed log missing
+   its real-domain fence; float deciding the frozen Sturmian word).
+   REPAIRED: the fence `M·h_1 > 1` displayed with its vacuity reading;
+   the word generated exactly via floor(k·(sqrt5-1)/2) =
+   (isqrt(5k²)−k)//2 — driver re-run at this seat, exit 0, printed
+   values identical, and the exact word verified BYTE-IDENTICAL to the
+   float version on the probed range (so no downstream number moved).
+7. L583/L584 remint pair — refuted-as-stated (L583 evidence-surface
+   defects; core mathematics survived; id boundary sound). ROUTED to
+   g2p (custody), radio 5F5C39CC, report cited.
+
+**Mechanics sweep:** display gate initially FAILED with two offenders,
+both in the deck's own corridor_family_dimension filing (61/48
+truncation without ellipsis; 1/35 rounded UP) — repaired to honest
+truncations; `tools display-gate` now prints "Display extinction
+passed." A first attempted repair of three g2p ROUND-DOWN rows was
+REVERTED after reading the gate's source (informational rows; the
+gate demands literal truncated prefixes — rounding "up" to the
+nearest digit CREATES offenders). tools ledger/--check, reflint, wiki
+lint math (advisory descs only, g2p custody, already routed) and
+memory all clean; full battery exit recorded below after the re-run.
+
+**Radios sent at this seat (fire-and-forget):** 5F5C39CC (g2p, lot 7 +
+gradings + L582 tier 2), EF683195 (scout, wide-gap filing debt
+discharged).
+
+Fingerprint: appended after the mid-iteration commit (the commit hash
+recorded beside it; the token hashes the post-commit surface).
+
+**Fingerprint addendum (computed last, after all writes and the
+mid-iteration commit).** The filing wave is COMMITTED at
+`009a3af42b189bd38eb6cf0a99a102c5c69b9313` (the steward pin MANAGE
+uses); the battery ran green end-to-end before it (`gate battery: all
+green`, exit 0 — display gate repaired first, two runs). Audited-state
+token over the post-commit surface:
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-surface token —
+tracked diff empty, no untracked project files; the commit hash above
+pins the claim-bearing content). Battery-churn watch item: the hecke
+lead's `evidence/probe_output/` files regenerated by the battery's
+touched-leg pass rode the commit — if they prove volatile across runs
+they need an ignore row at research's pen. Exact command run,
+byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

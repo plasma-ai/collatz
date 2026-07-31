@@ -311,21 +311,38 @@ Write `alpha = log_2(9/8)`, `beta = log_2(4/3)`, and note
 construction is therefore governed by a single certificate, not two.
 
 > **Band lemma.** Let `tau` be nondecreasing with increments
-> `Delta_j = tau_{j+1} - tau_j` in `(0, alpha)` for `j >= J_0`, and with
+> `Delta_j = tau_{j+1} - tau_j` in `(0, alpha)` for `j >= J_0`, with
 > `sum_{j >= J_0} (alpha - Delta_j) = infinity` (automatic whenever
-> `Delta_j -> 0`). On the alphabet `{(2,1),(1,1)}` take `d_j = 2` until the
+> `Delta_j -> 0`), **and with the initial-error fence `rho_{J_0} < tau_{J_0}`**
+> (equivalently: the first-crossing base condition
+> `0 <= rho_J - tau_J < alpha` holds, certified per target family). On the
+> alphabet `{(2,1),(1,1)}` take `d_j = 2` until the
 > first index `J >= J_0` with `rho_J >= tau_J`, and thereafter `d_j = 2` if
 > `rho_j < tau_j`, else `d_j = 1`. Then `J` exists and
 > `|rho_j - tau_j| < 1` for every `j >= J`.
 
 *Proof.* Under the all-two prefix the error `rho_j - tau_j` gains
 `alpha - Delta_j > 0` per step, and the gains sum to infinity, so the first
-crossing index `J` exists; the base error
+crossing index `J` exists; the initial-error fence puts the crossing strictly
+after `J_0`, so the base error
 `e_J = e_{J-1} + alpha - Delta_{J-1}` lies in `[0, alpha)`. If the error is
 negative the step adds `alpha - Delta_j`, which lies in `(0, alpha)`, so the
 error stays above `-1` and below `alpha < 1`. If the error is in `[0,1)` the
 step subtracts `beta + Delta_j < beta + alpha < 1`, so the error stays above
 `-1`. ∎
+
+**Scope repair of record (pooled repair-regrade steward, verdict
+refuted-as-stated on the unfenced form; mathematical core surviving).** The
+lemma as previously displayed omitted the initial-error fence and is FALSE
+without it — exact witness: `alpha = log_2(9/8)`, `J_0 = 10`,
+`tau_j = 0` for `j <= 10` and `(j-10)alpha/2` beyond; the all-two prefix gives
+`rho_j = j*alpha`, so `J = J_0 = 10` and
+`|rho_J - tau_J| = 10*alpha > 1` by the integer certificate
+`9^10 = 3486784401 > 2147483648 = 2*8^10`, contradicting the band. The
+proof's base-error step silently assumed a below-target predecessor,
+unavailable at `J = J_0`. The separately certified `c = 2` instance is not
+refuted by this witness and stands; every consumer of the lemma must certify
+the fence for its target family.
 
 (The divergent-gains hypothesis is load-bearing for `J`'s existence: strict
 per-step gain alone does not force the crossing — a target with

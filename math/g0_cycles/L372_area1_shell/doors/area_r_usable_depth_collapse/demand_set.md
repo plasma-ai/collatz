@@ -1,6 +1,6 @@
 ---
 name: g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/demand_set
-title: The corrected demand-set theorem for DE(b): HR, WR, CP exactly
+title: The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
 desc: |
   Candidate proof awaiting adversarial audit (tier 0). The full
   selector-availability question has an exact three-clause demand set:
@@ -22,7 +22,12 @@ created: 2026-07-30T21:05:00Z
 updated: 2026-07-30T21:15:53Z
 ---
 
-# The corrected demand-set theorem for DE(b): HR, WR, CP exactly
+# The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
+
+(Retitled at 2.15 per the pool7 lot-4 verdict: theorem (D) assigns the
+three-clause conjunction to DE_sel — full selector availability — and
+DE_b is obtained by dropping CP; the original title's "DE(b)" contradicted
+the page's own §"The exact demand-set theorem".)
 
 **Ladder label:** candidate proof awaiting adversarial audit.  This is
 author-work at tier 0.  The finite range is a candidate computer-assisted
@@ -40,8 +45,12 @@ The full selector-availability question has an exact three-clause demand set:
 
 This gives an if-and-only-if with no asymptotic constants hidden in `O(1)`.
 The proposed replacement of clause 1 by “the run average is at least `3/2`”
-is false, even as an asymptotic criterion; the exact witness and correction
-are in `average_failure_and_correction.md`.
+is false, even as an asymptotic criterion; the exact witness: the periodic
+word `(2,2,1,2,1,2,1)` has run average `11/7 > 3/2` and still fails (G) —
+the correction is exactly HR's dyadically normalized continuant condition.
+(The 2.15 repair inlines this witness; the page originally cited a
+companion file `average_failure_and_correction.md` that was never
+committed — the pool7 lot-4 verdict's dangling-citation finding.)
 
 The exact computation in `demand_set_check.py` additionally certifies all
 three clauses, including actual cross-conductor coprimality, at every

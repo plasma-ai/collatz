@@ -31,10 +31,14 @@ desc: |
   sqrt(K) -> K, the closed-form pd delta-identity, and the 288 K 4^K
   stabilization bound. Novelty owed, not asserted. Positional only: no
   integral realizer is asserted and nothing here closes L527, L529,
-  TIF*, or Collatz.
+  TIF*, or Collatz. A conditional candidate corollary (final section):
+  neither named witness lies in the nonnegative-integer slice --
+  nu(w_FE), nu(w_FS) are not nonnegative integers, conditional on this
+  page's own construction assertions -- a consistency record for the
+  closed-program verdict, never an enemy-class reduction.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T10:45:00Z
+updated: 2026-07-31T13:20:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
@@ -446,3 +450,73 @@ itself. Novelty owed, never asserted.
    `h1_appearance_floor` COROLLARY C3, unmeetable in every usable reading).
 4. **Finite ranges.** The measured tables are computational evidence at
    exactly their probed ranges, nothing more.
+
+## Neither named witness lies in the nonnegative-integer slice
+
+**Rung: Conditional candidate corollary (tier 0, own chain)** — conditional on
+this page's own construction assertions, which are themselves *candidate
+proofs*; this corollary is at most as strong as they are and must never be
+filed firmer.
+
+**A general sparse-anchor realization obstruction.** For a word put
+`P_N = 3^{O_N}/2^N`, `S_N = C_N/3^{O_N}`, `x̂_N = P_N(1+S_N)`. The exact `+1`
+deposit expansion is
+
+    S_N = Σ_{j<N, w_j=1} 1/(3P_j).
+
+If `P_j ≥ 1` for every `j < N` and `P_N < B`, then each term is at most `1/3` and
+there are at most `N` of them, so
+
+    S_N ≤ N/3        and        x̂_N < B(1 + N/3).
+
+If the `N = N_i` are run starts of depths `d_i` with `2^{d_i}/(N_i+1) → ∞`, then
+no fixed positive integer realizes the word: an integer realizer `m` satisfies the
+localized lock `m ≥ (2^{d_i}−1)/x̂_{N_i} ≥ 3(2^{d_i}−1)/(B(N_i+3))`, whose right
+side then tends to infinity. Equivalently `ν(w) ∉ Z≥0`.
+
+The obstruction is composition-essential: without an integer realizer there is no
+divisibility numerator `2^{d_i}`, and without anchors deep relative to their
+positions the quotient need not grow. The driver's mutation replaces `d_q = 6q+24`
+by `d_q = q+24` and the certified lower bound turns *downward*
+(`16, 15, 14, 13, 12, 11, 10, 9` across `q = 1..128`), because
+`2^{q+24}/(48q2^q·8/3) = 2^{24}·3/(8·48q) → 0`.
+
+**Application to `w_FE`.** This page's construction gives `d_q = 6q+24`,
+`P_j ≥ 1` at all earlier positions, `1 ≤ P_{N_i} < 8/3`, and — by equation (14)
+re-indexed at `q = 2K`, `288K·4^K = 144q·2^q` — the plateau endpoint bound
+`N_i < E_q < 144q·2^q`. Hence `x̂_{N_i} < (8/3)(1 + 48q2^q)` and
+
+    m > (2^{6q+24} − 1) / ((8/3)(1 + 48q·2^q)) → ∞.
+
+(The page's own cell-count bound `m_i < (5/2)q + 11` gives the tighter
+`E_q < (27q+116)2^q`, so the estimate used is valid and conservative for every
+`q ≥ 1`.)
+
+**Application to `w_FS`.** The construction gives `P_j ≥ 1` everywhere,
+`1 ≤ P_{N_i} < 2`, `d_q = 6q+24`, and blocks `1^{d_q} 0 u 0^z`. With `a ≤ q` ones
+in the raw gadget and `λ = log₂(3/2)`, the logarithm of `P` immediately before the
+greedy tail is below `λd_q + a log₂3 − q ≤ λ(d_q+q)`, so `z < λ(d_q+q) < 3(d_q+q)/5`
+using `3⁵ < 2⁸`. A plateau-`q` block therefore has length
+`< d_q + 1 + q + (3/5)(d_q+q) = 11.2q + 39.4 < 12q + 40`, and summing its `2^q`
+blocks over earlier plateaus gives
+`N_i < E_q ≤ (12q+40)(2^{q+1}−1) < (24q+80)2^q`. Hence
+`x̂_{N_i} < 2(1 + (24q+80)2^q/3)` and
+
+    m > (2^{6q+24} − 1) / (2(1 + (24q+80)2^q/3)) → ∞.
+
+Exact floor-log₂ realizer lower bounds rise to **649** (`w_FE`) and **652**
+(`w_FS`) at `q = 128`, strictly increasing across `q ∈ {1,2,4,8,16,32,64,128}`.
+
+**What this does and does not cost the enemy.** It removes the two named
+positional witnesses from the integer slice. It does **not** narrow the
+DIV*∩H1 supply class: both words were positional constructions that asserted no
+realizer in the first place (this page: "no integral realizer is asserted"). So
+the content is a consistency result — the fatness program's witnesses were never
+integer-realized — which corroborates the closed-program verdict rather than
+reducing the enemy class. It must not be read as an enemy-class reduction, and
+it makes no new factor-language claim.
+
+**Evidence.**
+[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/evidence/named_exclusion_driver.py|named_exclusion_driver.py]]
+(exact, stdlib only; output-report path as argument). Printed headline:
+`PASS named_exclusion_driver families=2 depth_mutations=1 CHECKS=4 FAILURES=0`.

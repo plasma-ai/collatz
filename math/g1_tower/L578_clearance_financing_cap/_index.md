@@ -206,9 +206,12 @@ second bound. Both facts live as bar rationale on the rank-1 door.
 - [x] The evidence-coverage repair: the eq21 pinch leg checks the actual
   clause-(c) consequence and is exit-determining (the decorative bypass and
   reversed c_6 factor the pooled pass refuted are gone).
-- [ ] Independent fresh-context verification of the repaired package (the
-  pre-repair package's pooled pass returned refuted-as-stated on the
-  evidence-coverage surface only; clauses (a)–(f) survived it).
+- [x] Independent fresh-context verification of the repaired package:
+  refutation-failed under the repair-wave docket's isolated blind pass at
+  pin `751891a6` (the pre-repair package's pooled pass had returned
+  refuted-as-stated on the evidence-coverage surface only; clauses (a)–(f)
+  survived it); tier 1 booked by the commissioning front, root countersign
+  filed.
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this
@@ -216,9 +219,7 @@ second bound. Both facts live as bar rationale on the rank-1 door.
 
 **Next:**
 
-1. The re-verification pass on the repaired package (pooled with the
-   docket's repaired rows: L577, L579, L580, and L428).
-2. The composition with
+1. The composition with
    [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]'s bank laws
    is filed: the per-anchor payment display and the exact increment
    ledger live as the rank-1 door's price displays (with their committed

@@ -191,8 +191,9 @@ depends_on:
   - L441
   - L362
   - L320
+  - L346
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T22:12:20Z
+updated: 2026-07-31T15:47:06Z
 ---
 
 # g2_divergence/z/L583_canonical_word_values_form_all_scale
@@ -204,16 +205,20 @@ certificate chain with Lemma P and both min-over-phase endpoints
 at all seven supercritical rungs, the exact ceiling points with
 the (3,2) brick and its scope condition, the intercept-uniform
 occurrence/value-bound checks at guarded precision, and Corollary
-U's defect-tolerant pigeonhole by complete enumeration. Standard
-library only; exit 0 = green.
+U's defect-tolerant pigeonhole on twelve deterministic seeded
+placement samples. Standard library only; any failed leg exits
+the aggregate runner nonzero.
 
 ***
 
-Author-recorded (tier 0); every clause is a candidate proof that
-survived this iteration's two independent fresh-context verification
-passes plus the review audit, with the machine caps re-run three
-independent ways — no external verification tier is asserted. The
-statement block is self-contained: Lemma P's fixed-phase plateau is
+Author-recorded (tier 0); every clause is a candidate proof. The latest
+repair/regrade report refuted the frozen presentation surface while finding
+no counterexample to the repaired mathematical core: runner identity,
+sampling coverage, exact-point gating, and the L346 dependency are the
+adjudicated defects staged here. No post-repair independent whole-page cycle
+has run, and no external verification tier is asserted. The statement block
+is self-contained except for its explicit dependencies: Lemma P's
+fixed-phase plateau is
 proved from the floor identity outright (no import consumed as a
 premise; the published initial-powers theorem is cited as prior art
 for the word side; the all-phase endpoint exactness is scoped to the
@@ -294,8 +299,14 @@ repair pass's statement, now under a fresh id so the regrade can pin
 it cleanly; the regrade docket is the root's. Author-recorded
 (tier 0) until that regrade.
 
-Consumption note carried with the row (hygiene flag, adjudicate at
-promotion): the pool3 report filed dual readings of this statement's
-L346 consumption — under the literal reading L346 is omitted from
-depends_on — without adjudicating a defect. The flag rides until the
-regrade or a promotion pass adjudicates it.
+**Adjudication record (repair/regrade lot 7).** The occurrence/recurrence
+step in Theorem U is load-bearing, so L346 is now explicit in `depends_on`;
+the former omission flag is retired, without changing the row's tier-0
+standing. The aggregate runner and output directory already carry the L583
+identity. The defect-placement driver is only a deterministic seeded sample
+of twelve placements, not complete enumeration; the universal pigeonhole
+argument is the displayed prose proof. The occurrence driver checks an
+occurrence **start** by `Lambda` and therefore machine-covers containment in
+`Lambda+N` letters; the length-`Lambda` universal containment is the imported
+L346 recurrence theorem, not a machine result. The exact-point leg now gates
+the filed third and fourth pairs rather than merely printing their booleans.

@@ -78,6 +78,11 @@ definition requires \(K_j\ge1\), in which case the definition at
 `keyhole_ladder_rigidity` (which constrains only \(1<D_j<2^{A_j}\)) and the
 executed test `admissible(a,k) = 1 < conductor(a,k) < 2**a` in
 `keyhole_shell_rendering/evidence/main.py` both need that constraint added.
+The ruling of record takes the second horn: the rung definition carries
+\(K_j\ge1\) — the `keyhole_ladder_rigidity` Setting and both executed
+admissibility tests (`main.py` and `spread_ladders_exist.py` beside it) now
+state it — because \(K=0\) carries no 2-versus-3 content (the scope note
+below); the \((A,0)\) family stays on this page as the bookkeeping exhibit.
 
 **Scope.** \(K=0\) carries no 2-versus-3 content: \(r_{A,0}\) is the seed
 residue negated and read in \(\mathbb Z/(2^A-1)\). The proposition therefore

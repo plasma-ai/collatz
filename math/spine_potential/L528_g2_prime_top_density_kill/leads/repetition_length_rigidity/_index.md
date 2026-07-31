@@ -320,8 +320,10 @@ ranking with 33 near-binding exact checks, family membership, and the
 
 ## How to verify
 
-`evidence/main.py` (stdlib only, exact `int`/`Fraction`, exit 0) runs three
-legs, each printing its own numbers:
+`evidence/main.py` (stdlib only, exact `int`/`Fraction`, exit 0) runs four
+legs, each printing its own numbers (count corrected of record: the page
+previously advertised three — the pooled repair-regrade steward's fresh run
+prints four headers and `EVIDENCE PASS: all four legs passed`):
 
 1. `repetition_law.py` — every odd seed `< 4000`, all block lengths `L ≤ 6`:
    **97,337 consecutive repetitions, zero law violations**, the affine
@@ -334,6 +336,8 @@ legs, each printing its own numbers:
 3. `sharpened.py` — the inequality-free `8^j | x_t + 5` form, the saturation
    measurement to `n = 512`, and the crossover computed twice (decimal constant
    and pure integer comparison) as a mutual control.
+4. `repair_controls.py` — the repair-wave controls (each rebuilt object
+   failing its named predicate), run as the aggregate's fourth leg.
 
 The reach-and-limits section is carried by two further standalone drivers
 (each exits 0, printed output is the record): `family_and_evasion.py` — the
