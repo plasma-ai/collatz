@@ -2344,3 +2344,22 @@ BX open cells close).
 - **Budget:** $1,288 node-remaining at this census; child caps
   outstanding: $150 (verify_wave5). Reserve discipline intact —
   integration iteration held ahead of the wave-5 landing.
+
+## 5.18 PREPARE census (2026-07-31)
+
+- **Parent merge LANDED clean** (`66ba99dc`, pre-merge `cbd74aab`): the
+  root's 1.17/1.18 ten-branch wave — six kernel-backed tape-form rows
+  L684–L689 (L689: CollatzConjectureC ↔ L526TapeForm ∧ DivStarTapeForm;
+  L687: L527 ↔ TIF*_min with no DIV* hypothesis), the G1 chart design law
+  (construction-data pricing NECESSARY on L527's storage lane), g1's
+  dichotomy leads + two new open L527 routes (qlane_fold_program,
+  separator_program), L526/L315 ladder growth, L612/L613 in-place repairs.
+  No conflicts parked; link rows verified intact (parent reconciled
+  upstream); ledger/reflint/wiki-lint green. Full list:
+  tmp/prepare_deltas.md.
+- **verify_wave5: ON TRACK, just underway** — seed-only commit
+  (`26fb4b11`) at pin `078a0492`, $2.48/$150, active minutes before
+  census. Merge SKIPPED (active child, scaffolding-only). Verdicts
+  expected prio 6. All 11 other children terminal, nothing owed.
+- **No NODE.md retune; helm/orders.md unchanged.** L529 ladder untouched
+  by the merge — dissipative skew-product docket item stands as left.
