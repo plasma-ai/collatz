@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T06:46:08Z
+updated: 2026-07-31T07:10:39Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -76,9 +76,12 @@ the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
 statements are un-upgradeable by theorem. The least-odd gap-1
-candidate family is excluded exhaustively through depth 512: any
-theta-to-1 family must be a correlated post-tape or reset-cycle
-construction.
+candidate family is excluded exhaustively through depth 512, and the
+theorem-fed post-tape family n = 2^{2q}−1 is closed too (rigid
+address walk + level bijection + effective linear-forms cap: one
+seed-length doubling per depth bit, zone sag floor, finiteness law) —
+the missing compact ceiling is sharpened to a height-uniform
+anti-Liouville statement for the orbit's own rigid address walk.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -237,7 +240,13 @@ hashed primaries, the exact dictionary, and the nearest-miss record.
 reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
 the positional height H_w(N) = P_N(1+S_N) makes the firing class the
 purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
-is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+is EXACTLY the mechanism's M-uniform firing class. Now two-sided: the
+factor-height inequality (every factor's supercritical excess is under
+log2(H*+1)) and the positional-height dictionary
+(1/2) 2^E <= H* <= (1+O_N) 2^E identify the positional height with the
+maximal window excess up to the ones-count's log, so DIV* is a
+window-density condition up to log N, and any height envelope caps all
+runs -- hence all pd depths -- at O(log of the envelope). Two branches: any
 DIV* word of polynomial positional height and SUBEXPONENTIAL subword
 complexity has no nonnegative-integer realizer (the G = 0 branch the
 filed growth-grading skips -- there the complexity floor is 2^{N/D},
@@ -299,6 +308,27 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
+[[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (charge factor complexity
+to K^A times log positional height at the appearance horizon times
+2^{plus-lift weight}). Dead on two grounds. (1) False as stated: for
+every K >= 4 a presentation-delay plateau word w_K in DIV* cap H1 --
+(10)^q hiding an arbitrarily long appearance horizon behind two
+plus-lift bits, then a rich low-height 3^q+1 block, then L614's tail --
+has p = 2^K against a poly(K) right side (candidate proof; exact
+drivers). (2) Inert for L527 even where true: on an enemy word SPI can
+contradict a positive-entropy bar only together with an independently
+proved ceiling on log2 H* at the appearance horizon, which DIV* cap H1
+does not supply; with only the universal ceiling, SPI's consequence is
+weaker than p <= R for every K >= K_0 (eventual form, corrected cap law
+honoured). The pincer closes the whole price shape f(H*), and the
+witness is efficiently presented at 2 <= K <= 8, defeating the
+efficient-presentation and log R repairs there ((Q), the initial-segment
+equidistribution obligation, recorded open). H1-blind, so unrepaired
+survivors belong to the L529/TIF* lane. Reopens on one condition: a
+theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
+DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
+under another name (prose judgment). Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
 escape eliminates the two-sided face of the rank-1 door's injection (b)
 from divergence alone (bounded-bank pairs stop, after an explicit count),
@@ -354,8 +384,10 @@ Archimedean convergence of the Bernstein series whose 2-adic limit
 IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
 critical pair), yet the narrowed class realizes every prefix --
 every finite-rung census stays uniform: washout, not vacuity. The
-residual target is equivalent to L527; the comparison is
-Diophantine-free at both places. Tier 0.
+residual target is equivalent to L527; the natural-partial-sum
+and levelwise-cylinder comparisons are sterile at their stated
+scopes, while the general approximation-quality route is open
+(sparse Liouville witness on the page). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
@@ -454,6 +486,12 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
+weld demand (candidate proof), correcting the non-complete
+all-anchors-pd block grammar; the exact linear deficit demand on that
+special subgrammar; the Mersenne-tail cost obstruction; and exact
+integer witnesses through threshold 21. Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
 and positive-density grammar conditioning evade the block-support

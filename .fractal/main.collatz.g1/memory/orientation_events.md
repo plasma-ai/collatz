@@ -27,32 +27,15 @@ machine — kill only the specific background task's own PID tree
 (`kill -- -<pgid>` of my task), or let it run out.** Entry drops when
 one full fleet lap passes with no spurious-red reports.
 
-## Inherited display-gate red from upstream (PARKED at PREPARE 3.13; SYNC to route)
+## Cross-seat owed-item drops (lesson kept; display-red resolved at 3.14)
 
-The 3.13 parent merge (12636e0d) carries two `tools` pytest failures
-(`test_display_extinction.py::test_regression_fixture_and_live_tree_pass`,
-`test_tools_commands.py::test_display_gate_command_reports_every_hit_and_passes_live_tree`):
-the live-tree display gate finds 2 offending decimal displays, in
-`math/g0_cycles/L232_corner_harmonic_mean_pin/_proof.md` (`449/1250 =
-0.3592`) and
-`math/spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index.md`
-(truncated 0.9999279… without the gate's marker). Both files and the
-tools package are byte-identical to `main.collatz`, so the root's own
-tree carries the same red — inherited estate (g0's and g2p's pages),
-not caused by or fixable from this branch. Routed: radio the root a
-defect report at SYNC 3.13; until upstream repairs, our `pytest tools`
-gate runs carry these 2 as a known inherited red — named, counted,
-excluded from pass/fail judgment on OUR writes. **Routing miss,
-settled:** the SYNC 3.13 seat processed the inbox but did not send
-this defect radio (the owed-item list rode the brief, which SYNC does
-not read; first occurrence of a cross-seat owed-item drop). Sent from
-PLAN 3.13 instead (C26DC28F). Lesson: owed radios named in the brief
-are PLAN's to verify sent — PLAN reads the brief, SYNC does not; a
-second occurrence surfaces to the parent as canon-revision evidence. The 3.12 reflint red
-(11 dangling SHA256SUMS links) resolved this merge: root fixed
-`reflint.py` extensionless-artifact resolution with a regression test;
-`tools reflint` now clean. Entry drops when a parent merge brings the
-display fix.
+The 3.13 inherited display-gate pytest red resolved at the 3.14 parent
+merge (root fixed the offending pages upstream; `pytest tools` 184
+passed). Surviving lesson from its routing miss: owed radios named in
+the deltas brief are PLAN's to verify sent — PLAN reads the brief,
+SYNC does not (first occurrence of a cross-seat owed-item drop,
+settled by sending from PLAN 3.13, C26DC28F); a second occurrence
+surfaces to the parent as canon-revision evidence.
 
 ## PREPARE 3.8 brief omission (benign, recorded at PLAN 3.8)
 

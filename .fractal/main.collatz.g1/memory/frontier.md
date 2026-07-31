@@ -1442,6 +1442,75 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   computed at THIS seat after all claim-bearing writes (the addendum on
   the 3.8 audits entry carries the honesty note).
 
+## Subtree observations (PREPARE 3.14)
+
+- **Scout: MERGED (15 commits — iterations 19.14–19.17 + the re-arm
+  taking effect at continue), ON TRACK.** The 19.x tranche closed
+  honestly: exhaustion marked at 19.15, reserve-tail adopt-and-close
+  laps through 19.17 (sixth tail-redeployment occurrence marked,
+  ledger terminal-clean 377 rows / 0 ungraded), parent report radioed,
+  wind-down committed. The 3.13 re-arm landed as config commits at
+  continue (max_cost now $725 with the spend counter reset); NOW
+  ACTIVE on the fresh run ($3.08/$725, last ~7m). Content merged:
+  tranches 20.9 + 20.10 graded (7/10 and 4/14 worth-a-node/-a-note);
+  3 NEW routes on L527's ladder — `separator_program`
+  (inseparability dichotomy, spawn-sized, machine-testable),
+  `qlane_fold_program` (fold localization; Amou–Katsurada retrieval +
+  moving-comb fold lemma spec), `afs_tape_dichotomy`
+  (height-arrival-void coordinate; div-by-2 tape lemma gate); lead
+  updates `compactified_sag_gauge` (+96, sag family barrier —
+  post-tape lane closed, anti-Liouville re-spec),
+  `post_tape_entry_theorem` (+21), `band_return_seed_floors` (+73),
+  `deficit_correlation_closure` (+88 net); memory/leads.md +236.
+  20.10 also settled the print docket confident-absence (wall mint
+  unblocked) and killed its fan-out at threshold 3/5 (01/04 ride as
+  debt). Grading/adoption of the three routes and lead updates is
+  MINE (REVIEW).
+- **pivot_weld: MERGED (3 commits), the 3.13 stall concern RESOLVED —
+  72.1 landed the `weld_deficit_certificate` lead claim-complete
+  (2,123 insertions on L527's ladder: THEOREM FC word-level weld
+  certificate + DL/DL-U demand laws + executed frontier V ≤ 21 by
+  verified witnesses, V = 22 envelope; author-side REVIEW verdict
+  SURVIVED, fresh main.py re-run exit 0 with mutation controls).
+  Deferred debts named in its own audit: two promote addenda
+  (CONVERGE FPT sections, RESOLVE frontier extension) not yet folded.
+  72.2 (rooted_growth_certificate plan) FAILED ON ATTACK — the commit
+  is the failure-state commit; node ACTIVE again (last ~22m),
+  $116.35/$450 (26%). Watch at next PREPARE: whether 72.2 recovered;
+  50% judgment point $225. Adoption/grading of the 72.1 lead is MINE
+  (REVIEW).**
+- **verify_demand_cluster: completed and retired (settled at 3.13);
+  zero new commits. Retired-quiet confirmed:** sparse, supply,
+  verify_clearance_chain, verify_mint_wave_a/b, verify_repair_wave,
+  verify_regrade_wave, verify_spine_pass, verify_supply_package,
+  verify_tape_pair — zero new commits.
+- **Merges clean, zero conflicts** (parent d06a57ba, scout 6fa18521,
+  pivot_weld dfe6395d). New evidence `_index.md` minted + descs
+  filled for the weld lead; math lint clean (339 notes), ledger
+  up to date, reflint clean.
+- **Parent wave notes for PLAN (details in the 3.14 deltas brief):**
+  the ROOT SCOUT's countable-family exclusion survey landed 2 NEW
+  routes on MY L527 ladder — `pd_free_stratum_discharge` (119-line +
+  evidence: main.py + doubling-ray/score-unbounded probes) and
+  `countable_family_exclusion_map` (132-line) — graded 5 worth-a-node
+  at the root incl. a p8 ratio-corridor candidate under root audit
+  freeze; grading/adoption on my ladder is MINE. The root's SPI
+  program is DEAD by disproof + inertness pincer —
+  `signed_presentation_inequality` filed as a 240-line dead lead on
+  my ladder, `positional_height_complexity_fence` sharpened +146
+  (FHI/factor-height dictionary + fhi_main.py evidence);
+  `tail_fed_floor_instrument` +143 (sparse_liouville_witness);
+  `pd_ladder_and_h1_reach` reworked (+40, reach_law evidence).
+  Ledger rows: L582 gained kernel decl `Collatz.L582.claim` (tier 1);
+  L581's citation corrected L584→L583. Kernel node: L393 a+b
+  fragment landed (17 decls trio-clean). helm/chart.md and orders.md
+  UNCHANGED (only ledger.md moved). Root radioed a display-gate
+  upstream defect fixed on mainline — check whether the 3.13 parked
+  pytest red cleared (run in flight this PREPARE).
+- **Standing tripwire (carried):** any repair touching L577(C)'s max
+  entries or (D)'s hop form re-opens the root's chain base — radio the
+  root in the same iteration.
+
 ## Subtree observations (PREPARE 3.13)
 
 - **Scout: MERGED (9 commits — iterations 19.12/19.13, tranches 20.7 +

@@ -9,9 +9,20 @@ desc: |
 tags: []
 sources: []
 status: open
+created: 2026-07-31T07:10:39Z
+updated: 2026-07-31T07:11:56Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/_index|evidence/]]: Exact-integer checks for the finite weld certificate: main.py replays
+the named witnesses, six complete finite certificates, the special
+demand shapes through V = 200, and three firing controls sub-minute;
+full_frontier.sh recomputes the exhaustive C-search frontier (~45 min).
+
+***
 
 **Status: open. Tier 0 throughout.** Rungs: candidate proof for the finite
 certificate theorem and special-subgrammar demand law; computational evidence
