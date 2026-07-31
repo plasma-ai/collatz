@@ -126,3 +126,14 @@ verdict on
 carries this outcome as its part (c), with the common-bank algebra
 recorded on that door's dead list (not a common supplier — walling brick
 (CI) above).
+
+## Owner's grade (the owning front)
+
+**ADOPTED as an obligation record; the requested mint is HELD.** The
+common-injection obligation is real and stands as recorded above. The
+mint's condition, stated: the demand-rate-law door's bar is now
+entropy-side integrality
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]),
+so the common-injection statement must be restated against that bar and
+survive an independent verify pass before any mint — nothing mints from
+this front without surviving independent verification.
