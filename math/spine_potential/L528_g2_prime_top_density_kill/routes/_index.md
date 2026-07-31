@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T21:24:12Z
+updated: 2026-07-31T00:26:36Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -122,8 +122,11 @@ making the corner kill EQUIVALENT to a computable word law. The
 anchored T=0 repulsion form collapses to the face statement by an
 exact storage identity; the windowed forms carry no residue
 information beyond the endpoint (dead by sigma-algebra equality);
-the surviving levers are the mantissa rate statement and the
-many-log pose on the deposit recursion.
+the deposit-flow stratum frame is walled as framed (the deviation
+is prefix-local and its hugging stratum is empty off the
+near-critical face); the surviving levers are the mantissa RATE
+statement -- with explicit unrealized members by macro-series
+transcendence -- and the adelic sign-rigidity target.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to

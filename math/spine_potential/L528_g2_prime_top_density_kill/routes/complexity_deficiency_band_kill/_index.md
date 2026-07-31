@@ -98,6 +98,17 @@ factors with parity complexity `991` at `n = 36`, while its single
 periodic member stabilizes at `p = 11` — bounded complexity, and not a
 positive-integer orbit (`evidence/main.py`, exact at finite scale).
 
+**Kin/audit dependency on the owed leg.**
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
+carries a tier-0 candidate proof of exactly the shape this route's
+missing ceiling needs: its greedy member has `p(N) = O_c(N^{kappa+2})`
+— polynomial, hence subexponential, factor complexity — at every
+target (rotation normal form, Matveev finite type, labelled
+boundary-order lemma). It INFORMS this route but is not load-bearing
+until its pooled fresh-context audit survives; this page therefore
+retains its sharper, self-contained `O(N^3)` target as the owed leg.
+The route is waiting on a named verification event, not walled.
+
 **The saturating-sawtooth composition is blocked on a missing object**:
 the corpus's only on-disk specification of the (RES) sawtooth — one
 Sturmian-language violation per 35 letters — does not determine
