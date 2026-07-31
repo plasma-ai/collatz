@@ -2003,3 +2003,52 @@ Limitations recorded verbatim in SUMMARY.md. 20.13 probe queue:
 normalized higher-trit mirror scan (refine row), automatic-word
 finite search, Rochev Izvestiya retrieval; znumber push-out stays
 gated on the docket-#8 s4 repair.
+
+## Reconciliation (93.3 PREPARE — the parent 3.15/3.16 wave; theta reach boundary landed)
+
+Parent merge fast-forwarded to 21a3ffc5 (pre-merge bdef3e46; 80 files
+scoped). Additive marks (originals stand as graded):
+
+- **20.12 worth-a-node block (afs_div2_rational_relation,
+  cyclotomic_hankel_2adic_window, vw1991_surcharge_bit,
+  wh1_composite_class_gap)**: 93.3 mark — parent ack F3EEFEF2: report
+  "landed whole", all four HELD for the parent's PLAN grading; not
+  yet consumed; no re-survey.
+- **vw_measure_dividend (20.11, worth-a-node)**: 93.3 mark —
+  CONSUMED: owner's grade written on the route page ("ADOPTED —
+  fiber currency for the deficit-weighted census's high-deficit
+  sector"); composes with theta_reach_boundary (fiber vs perimeter).
+- **wbcz_g1_rail naming tangle (20.11/93.2 flag)**: 93.3 mark —
+  RESOLVED by parent: my route renamed clearance_carry_perimeter_rail
+  (rename ack on F3EEFEF2).
+- **02_strip_residual_f_criterion (20.12 UNGRADED debt)**: 93.3 mark
+  — still ungraded; the 20.12 escalation's recommendation (single
+  agent, output-length discipline, staged sub-reports) is 20.13's
+  first slot; fresh ground waiting includes the chart's TERMINAL FORM
+  (re-anchor law + metric ceilings).
+- **rochev_izvestiya_retrieval (20.12 queue)**: 93.3 mark — matured
+  ("first slot on the next retrieval batch" = 20.13); now DOUBLY
+  licensed: theta_reach_boundary's currency (b) names strictly
+  stronger Hermite–Padé inputs than VW Γ(ℓ,0) as the one lever on the
+  threshold currency.
+- **mirror_seed_pinch refine + automatic_word_slice_tif named test**:
+  93.3 mark — both ride the 20.13 probe queue per the 20.12
+  EXPERIMENT record; znumber_calibration_pushout stays GATED (docket
+  #8 s4 repair not in this merge).
+- **theta print-boundary FILING DEBT (strip_verdict_no_coverage,
+  divstar_sunit_wall, general_word_transfer_absence)**: 93.3 mark —
+  freeze STANDS (docket #9 steward at sea, 3.16 census); fold at
+  freeze lift, unchanged.
+- No dead row's opt-in condition met by this merge; walled lanes
+  unchanged; correlation lane stays closed (no leaf poses).
+
+New binding instruments for 20.13 PLAN, from the merge: the map of
+record's σ*-positivity reproduction kill test (demand-law poses);
+chart TERMINAL FORM (factor-language-only instruments pre-killed;
+ν(w)-integrality consumers the only live family; re-anchor law the
+forward exception); vetting lens cover-pricing + carry-collapse
+plan-seat tests.
+
+Tranche of record: $422.55/$725 at 20.12 COMMIT (parent-ack'd);
+session arm $170 (MANAGE ~$200 ask not granted this arm — sizing
+statement owed on SYNC reply + COMMIT outbox).
