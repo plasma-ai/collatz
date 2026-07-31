@@ -553,6 +553,28 @@ updated: 2026-07-29T15:16:23Z
   backgrounds a longer poll — pass timeout: 600000 explicitly on
   poll windows or the window detaches and re-bills on notify.
 
+## Width-3 + orphaned-launch overrun — settled figure (price
+## interrupt-recovery shapes from this)
+
+- The (DECAY)-hunt iteration settled at $99.44 by remaining-delta
+  ($268.99 → $169.55): width-3 fan-out (clean relaunch, 3/3 delivered,
+  620,706 subagent tokens, 54.8 min) + an ORPHANED first launch (~$7,
+  zero reports, session interrupt) + a double-session front; EXPERIMENT
+  zero-dispatch stand-down (conjunctive gate: spend $85.88 > $68 at
+  dispatch) was the mitigation that kept REVIEW+COMMIT alive. Lesson:
+  an interrupted SURVEY session re-bills the front (~$12+) and strands
+  the launch cost — price a relaunch branch at +$10–15 whenever a
+  session interrupt fires, and keep the conjunctive EXPERIMENT gate.
+
+## Tranche state: FINAL FULL ITERATION (reads after the (DECAY) hunt)
+
+- $169.55 remaining at the next step-start read; reserve $70 → usable
+  ≈ $98. One probe-first ($43–52) or grade-only ($37) iteration fits
+  with headroom; a width-3 fan-out ($90–97) fits with ~zero headroom
+  and overshoot risk into reserve. After that pass, usable ≈ reserve —
+  tranche EXHAUSTED for whole iterations; the COMMIT digest names it
+  for the parent's MANAGE (re-arm or retire).
+
 ## Width-3 fan-out + FIRED experiment gate + full filing tail — recorded
 
 - EIGHTH recording (NEWEST for this shape; price width-3-with-probe
