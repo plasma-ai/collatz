@@ -59,19 +59,29 @@ the design-level reason to trust this normal form.
 
 By [[g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 0
 import row; ESS Ann. Math. 155 (2002) Thm 1.1): normalizing (E) by
-its fifth term gives a 4-term unit equation over Γ (rank 2), so each
-fixed coefficient vector admits at most A(4,2) = exp(24^{12}·3)
-nondegenerate solutions, uniformly in the coefficients. Coefficient
+its fifth term gives a 4-term unit equation whose solution tuples
+range over a group of rank ≤ 6 (the rank-2 display previously here
+undercounted the tuple group; the deep audit's rank accounting is in
+`evidence/` — qualitative full-conductor finiteness SURVIVES, the
+count enlarges only), so each fixed coefficient vector admits at most
+A(4,6) = exp(24^{12}·7) nondegenerate solutions, uniformly in the
+coefficients. Coefficient
 vectors with |y| ≤ B, |s| ≤ B + 2^c number ≤ 32·B·(B + 2^c); the
 variable tuple determines (t, b, A′, K′, A, K), hence rung and
 offset. Therefore: for every B ≥ 1, c ≥ 0, the nondegenerate
 small-representative events over the ENTIRE ladder number at most
-32·B·(B + 2^c)·exp(24^{12}·3) — the windowed coset minimum over the
+32·B·(B + 2^c)·exp(24^{12}·7) — the windowed coset minimum over the
 O(log D) window tends to infinity along the rung family. Degenerate
 events: every 2-element vanishing subsum of (E) closes by explicit
-valuation inequalities (v2/v3 per pair), confining degeneracy to an
-explicit finite ladder prefix (the growth input is L328's tier-1
-ladder growth, cited never re-proved).
+valuation inequalities (v2/v3 per pair) — and the closure is stronger
+than valuation-per-pair: all ten pair branches close SYMBOLICALLY,
+with the {2,3} branch closing by identity rather than inequality, and
+the event-to-solution map is injective (exhaustive exact enumeration,
+8,798,208 tuples: 19 proper degeneracies, all at the (8,5)/(11,7)
+rungs in exactly the predicted pair/complement forms, zero from
+(19,12) onward) — confining degeneracy to an explicit finite ladder
+prefix (the growth input is L328's tier-1 ladder growth, cited never
+re-proved).
 
 ## Machine evidence
 
@@ -112,11 +122,19 @@ not fatal (audit item 5).
    events, which the count admits finitely), creature (consumes
    value/height data, never word statistics), twin (sign-blind,
    vacuity stated).
-4. THE DECISIVE STATEMENT-SHAPE AUDIT: whether the door's pinned
-   window family is consumed in full-conductor form (mechanism
-   fires) or irreducibly per-prime (mechanism silent; the factoring
-   wall). This is a read of L568's window clauses owned by the G2′
-   front — the door page is not this route's pen.
+4. THE DECISIVE STATEMENT-SHAPE AUDIT — RESOLVED at the door:
+   the ruling on L568's `doors/windowed_minimum_bound` finds the
+   conditional consumer quantifies at the FULL conductor D_k
+   (full-conductor consumption FIRES; "per-prime family" there is the
+   ⟨2⟩-side vs ⟨3⟩-side convention, never per-prime-power minima), so
+   this route's kill condition does not fire and the route is not to
+   be graved on factorization grounds. THE CORRECTION WELDED TO THE
+   RULING (never cite it without this): an elementwise O(log D)-offset
+   full-conductor lower bound — what the bounded-coefficient cutoff
+   delivers — is NOT yet a bound on the door's pinned-window-minimum
+   object; the ESS consequence, the degenerate-subsum tree, and the
+   door's inventory/anchor clauses remain unproved. The residual
+   sub-problem is exactly that object gap.
 5. The effectivity audit: confirm the H2-pins-B argument at the pd
    subsequence consumes divergence exactly once, cited.
 
@@ -124,7 +142,10 @@ not fatal (audit item 5).
 
 An infinite degenerate family (a subtorus translate meeting the
 ladder events infinitely often), or a door-side ruling that only
-per-prime windows serve the reduction's inventory.
+per-prime windows serve the reduction's inventory — the latter is
+RESOLVED NOT FIRED (audit item 4 above): the door ruling finds
+full-conductor consumption, with the elementwise-vs-pinned-object
+correction welded to it.
 
 ## Map (held links labeled with live tiers; gaps named with owners)
 

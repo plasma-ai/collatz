@@ -2920,3 +2920,256 @@ rho-obstruction fold into complexity_deficiency_band_kill; (5) the two
 page-correction notes for the parent's band_to_digit fold (1.23 artifact;
 adaptive-stress downgrade). Scratch survives until the next launch-path
 reset; decisive numbers are inlined above per the ledger law.
+
+### PREPARE reconciliation marks (parent 4.11 wave + root 1.14 upstream,
+### fast-forward absorption; additive beside the grades above — no
+### re-grades)
+
+- **ess_sunit_window_kill** [mark, additive — WATCH RESOLVED in the
+  route's favor]: the parent's 4.11 ESS statement-shape ruling landed on
+  L568's windowed_minimum_bound door — full-conductor consumption FIRES;
+  the route's recorded kill condition ("only per-prime windows serve the
+  reduction's inventory") does NOT fire; the door forbids graving the
+  route on factorization grounds. The correction travels with the ruling:
+  an elementwise O(log D)-offset full-conductor lower bound (what the
+  bounded-coefficient cutoff delivers) is not yet a bound on the door's
+  pinned-window-minimum object; family fenced three-sided; sign-blind
+  anchor seam quantified. Filing debt item (3) EXPANDS: fold the ruling
+  cross-cite + object-gap qualifier into the route page and repair the
+  door's now-stale "(not yet filed in this tree)" parenthetical.
+- **parity_quota_extinction_pose (U′)** [mark, additive]: the parent's
+  4.11 filed parity_transfer_law (exact one-bit b_N transfer, 160-row
+  carrier), shift_coordinate_constant2_kill (2-adic renewal coordinate;
+  THEOREM: no all-odd tail eventually constant depth 2), and
+  all_odd_archimedean_budget (supercritical density > 0.70951 vs all-odd
+  ~0.50) on the SAME all-odd/parity coordinate. U′'s filing (debt item 1)
+  composes — its distinct content is the quota-tilted extinction machine,
+  the spectral fence (JSR >= 1 refinement), and the dodger demolition;
+  cite the parent's pages for the coordinate laws, never re-derive.
+- **theta_bracket_halfrow_kill** [mark, additive]: the parent's 4.11
+  band_escape_entropy_pinch route (greedy dies at every c via Matveev
+  polynomial complexity) and tube_cap_refinement (cap extension to
+  c <= 3.4467) opened the entropy/complexity flank the half-row kill
+  serves; filing (debt item 2) positions Theorem A' + Corollary B as the
+  all-theta < 1/2 complexity supplier on that flank and maps the band
+  cells it prices.
+- **sampled_seed_digit_reformulation** [mark, additive]: the parent's
+  parity_transfer_law now carries the b_N-parity coordinate as an exact
+  law with proof — the compose-at-next-touch obligation now points at
+  THREE pages (korobov route, parity_transfer_law, U′ filing).
+- **Cut-row confirmation**: height_complexity_collision folded into
+  band_to_digit_transfer at 4.11 (stub preserves the link target) —
+  matches the 23.12 cut row's booking; no action.
+- **Consumption census**: U′ + theta-bracket worth-a-node rows PENDING
+  (parent merged the 23.12 grades at its 4.12 PREPARE; adoption expected
+  at the parent's next PLAN). reset_chain_transience cross-cite debt
+  verified PAID (pd_word_class_dictionary cite present on the route
+  page).
+- **Policy deltas binding future poses**: (a) sponsor's verification
+  policy — two survived adversarial audit cycles is the audit ceiling,
+  then KERNEL (Lean), never a third audit; shape audit chains in
+  worth-a-node poses accordingly. (b) approach_vetting's new
+  twin-transportability PRE-KILL (rejection form) + L529's
+  three_shell_no_go_convergence posing filter (prefix/finite-window/
+  re-coordinatization candidates rejectable at posing time) — both bind
+  the plan seat's vetting this iteration. (c) canon_friction: duplicate
+  dispositions must name implication direction + witness or grade as a
+  claim surface — binds the grading pen.
+- **Ledger rows moved this merge**: L571 → tier 1 (verify pools
+  completed). No other foundation-row movement.
+
+### Transfer-flank-2 fan-out grades (width-3, 3/3 delivered, run
+### wf_34bf461c-46f; EXPERIMENT STOOD DOWN WHOLE on the plan's $63
+### ladder line — ALL new rows not-probed; pin defect NINTH
+### reproduction ('opus' x3 requested, fable-5 served 46/50/191 rows),
+### graded on merits per 782EB5AF)
+
+Provenance: reports tmp/survey/transfer_flank2/01..03_*.md + LEADS.md
+while scratch survives; decisive numbers inlined below per the ledger
+law. FILING RECORD this pass (the named debt PAID, all five items):
+(1) routes/parity_quota_extinction/ FILED (page + evidence/main.py
+exit 0 + util probe artifacts in-repo); (2) routes/
+theta_bracket_halfrow_kill/ FILED (page + audit artifacts in-repo;
+certified mu-oracle swap + theta=2/5 collision table booked OWED on
+the page); (3) ess_sunit_window_kill corrected (rank A(4,6) =
+exp(24^12*7); {2,3} symbolic sharpening; door ruling cross-cite WELDED
+with elementwise-vs-pinned qualifier; kill condition marked resolved
+not fired) — door's stale "(not yet filed)" parenthetical is the
+PARENT'S pen, riding the digest; (4) sawtooth rho-obstruction folded
+into complexity_deficiency_band_kill with reopen condition;
+(5) band_to_digit two correction notes landed (1.23 truncation
+artifact; 0.3886 choice-budget downgrade). FILING REMAINDER (named,
+next touch): korobov ceiling-atlas section (02-D below); F1 as a
+claim-level lead page (03 below).
+
+- **fuel_functional_weld (01-A/01-C/01-D)** — grade: WORTH A NODE
+  (not-probed; machine legs in the report's own scratch ALL PASS and
+  the coordinate laws re-verified at filing in
+  routes/parity_quota_extinction/evidence/main.py, exit 0 — read at
+  grading). phi = v_2(b+1) exactly classifies incoming-d2 (v,w)
+  letters (proved in-line, 4,000-state leg); rides spend 3 fuel/hop,
+  cap 0.5283 D_N by positivity; the JSR>=1 refutation RELOCATED to the
+  saturated class phi >= K; repaired spectral target = L_K^bulk
+  (saturation excised both lanes) growth < 1, registered
+  kill-or-confirm probe (P3 in tmp/survey/LEADS.md). Posed
+  sub-problem: the probe, then reload-frequency pricing (G1 in final
+  coordinates: syndetic deep 2-adic agreement with the rigid
+  conductor-phase stream -j*9^{-1}*3^{D} mod 2^k — "the burden flips").
+  What landing buys: converts 15,219/15,219 per-state extinction into
+  per-word syndetic reload; leaves ONE gap on the E' program. lens:
+  R x Z_2, Z_3 at conductor dock; sign-site: rails carry the +-1 (plus
+  rail = zero set of b+1, no positive root; twin rail root realized);
+  ghost dies at integer-seed consumption; L545(d) clean (finite
+  zero-counts). FILED into routes/parity_quota_extinction/ (composed
+  with the U' machine per debt item 1). consumed: pending.
+- **exact_channel_conductor_carrier (01-B)** — grade: WORTH A NODE
+  (not-probed; exhibit z* = -7256/139 = -kappa/(3^7-2^11) re-verified
+  exact at filing, evidence/main.py). Every supercritical periodic
+  strict-EXACT ray anchors at a NEGATIVE rational with denominator the
+  FULL composite conductor |3^Delta - 2^E|; ride cap linear in D_N via
+  positivity (the +1 spend); twin cap degenerates exactly at its
+  realized b = 1 ray; per-pattern compliance census is the cheap
+  decider; ride length = L568 zero-run dictionary currency at the
+  composite conductor. FIRST STRUCTURAL LINK parity-program <->
+  center-gate ground, where the shift page's staged pose predicted.
+  Posed sub-problem: the mixed-radix window symmetry at full composite
+  conductors (owner: shift_coordinate page's staged successor) + the
+  (B2) census sweep over primitive patterns period <= 8 (P3 tail).
+  Honest scope: sigma = 0 skeleton; aperiodic bulk untouched
+  (L260/L261). lens: as 01-A; sign-site: A_0 > 0 > z*_pi. FILED into
+  routes/parity_quota_extinction/. consumed: pending.
+- **01 killed shapes K1-K5** — grade: DEAD (each with killing fence,
+  recorded on the route page): involution-amortization for run
+  frequency (order growth — periodicity tool; live only at the
+  periodic leg); bare max-plus/Karp on residue quotients (rail
+  certifies survival); per-word iteration-cost charging (circular via
+  band_to_digit (D)); cumulative 3-adic ledger (v_3 resets, one line);
+  strict channels of census-empty patterns.
+- **sources_dead_for_repulsion (02-A/02-B/02-C)** — grade: WORTH A
+  NOTE (durable source verdicts; entry-9 source-read debt DISCHARGED).
+  Shparlinski-2014 resolved: title/Zbl/MSC pinned, full text closed
+  (12 channels), reconstructed [REC]-marked — equidistribution +
+  count-cap species only, theta > 1/2 windows, anchor-uniform
+  T(b,N;nu) ~ cN [SRC via Bachman]; NO repulsion clause. Yu 2007-III
+  read at theorem level (Chim p.190 consequence + Yu 2013 Acta
+  open-access with Yu's own club-deltas): ord upper bounds, Xi != 1
+  stratum, p^{f}/delta(a) species; varying-conductor scope SETTLED at
+  source (no uniform-growing-modulus mechanism in the series).
+  Standing deaths yu_padic_structural_death +
+  yu_kernel_dock_reclassification CONFIRMED AND SHARPENED AT SOURCE
+  (both escape hatches priced shut: Stewart device subpolynomial;
+  delta(a) generically ~p). upgrade: none needed — fence rows extend.
+- **korobov_ceiling_atlas (02-D)** — grade: WORTH A NOTE (filing-grade
+  extension of korobov_repetend_reformulation's frontier section;
+  FILING REMAINDER — next touch). Per-species at-source ceilings:
+  Korobov p-power exp((log m)^{2/3}) (gamma edition discrepancy
+  1/(2e6) vs 1/(3e6) flagged); Vandehey smooth (arXiv:1606.07911 at
+  source — covers 3^alpha AND 2^a3^b); Bourgain-2008 general-m Thm
+  8.28 (all-divisor-order hypothesis); Korobov Thm 32 block-counting
+  m^{1/2+eps}. Door's O(log D) window certified inside the open gap of
+  the ENTIRE published record per species. Calibrator probe
+  pre-registered (P4). upgrade: file the section + run P4.
+- **sunit_divisor_order_wall (02-E)** — grade: WORTH A NOTE (sharpens
+  sunit_dock_open_enemy_side to a named quantifier): Bourgain's
+  hypothesis (ord(2,m') > (m')^gamma for EVERY divisor m' > m^eps) is
+  behind the factoring wall EVEN TO STATE at ladder rungs; no weaker
+  published variant.
+- **jnt1996_record_correction (02-F)** — grade: WORTH A NOTE (record
+  correction, rides the digest): the "phantom" 1996 JNT m=2^k item IS
+  real (Shparlinski, JNT 60 (1996) 233-244, MR1412961); substance of
+  ks_book_false_as_attributed unchanged (complete sums only).
+- **delta_a_subgroup_note (02-G)** — grade: WORTH A NOTE: Baker-lane
+  p-cost is |<input residues>| in the residue field (Yu 2013 second
+  refinement) — second published site where multiplicative-subgroup
+  size enters the effective lane; no door composition (direction
+  fence); files beside mcycle_bounded_term_precedent at next touch.
+- **stewart_device_priced (02-H)** — grade: WORTH A NOTE (extends
+  yu_padic_structural_death): the device trades term count
+  k ~ log p/log log p for p -> p^{1-1/(51.9 log log p)} —
+  subpolynomial vs polynomial demand; best published escape hatch,
+  insufficient by species.
+- **erdos_squeeze_absence (02-I)** — grade: DEAD as a pose (two
+  unbuilt bridges: a floor identity for off-diagonal two-base forms;
+  support-to-window). The only repulsion output in these sources
+  (prime-support largeness) rides the cyclotomic factor family
+  2^A-3^K lacks. opt-in: either bridge falling out of other work —
+  gaps named so they can be recognized.
+- **anchor_uniformity_precedent (02-J)** — grade: WORTH A NOTE:
+  T(b,N;nu)'s "for all b" is the door's pinned-window statement SHAPE
+  in print (enemy side, zero arithmetic); dock: ess audit item 4
+  write-up as statement-form precedent.
+- **modulus_descent_defensive (02-K)** — grade: WORTH A NOTE
+  (defensive fence): Vandehey descent needs smoothness to iterate — at
+  S-unit rungs no smooth divisor chain: "the technique's own engine
+  requirement certifies the ladder's safety."
+- **complexity_lane_closure (03-B/03-C, F1)** — grade: WORTH A NODE
+  (not-probed; the verification pass IS the posed sub-problem). The
+  candidate pricing theorem: a complexity cap on realized residual
+  words below the firing threshold is EQUIVALENT to the stratum kill
+  (vacuous-or-exclusion via the filed firing condition; consumes
+  L260(T1) tier 2 + L29(i) tier 1) — the complexity-coordinate twin of
+  the stabilization door's anchored-engine brick; P2 dies at posing
+  (it IS the conjecture, L29(i)); P1/REG dies on three legs (word-level
+  FALSE by exact count; orbit-level priced at the kill = G-W1 under
+  another name; positionality). Closes the out-(ii) complexity lane
+  permanently; the door's arithmetic frontier (mod-8/mod-2/all-odd at
+  the shared constant p* = theta0 = gamma = 0.709511 — THREE
+  instruments, one constant) becomes the unique surviving out-(ii)
+  continuation. Posed sub-problem: F1's fresh-context verification
+  hour (P5: check the "some K" quantifier not smuggled; file beside
+  the anchored-engine brick — DOOR pen, rides the digest for the
+  parent's adoption; claim-level lead page is my filing remainder).
+  What landing buys: retires every future "better complexity bound"
+  pose at the door — a routing theorem cited forever. lens: routing/
+  pricing statement, sign-free at its level; carried record: envelope's
+  positive Mersenne carry, L260(T1) plus lane; door-facing. consumed:
+  pending.
+- **corridor_entropy_fence (03-D, F2)** — grade: WORTH A NOTE
+  (exact-count evidence, not seat-hardened — Decimal endpoints, not
+  certified integers). Middle-row corridor class at width W >= 2 has
+  local entropy >= 0.76/letter (matches tube certificate 0.7861 from
+  below); width-lambda count EXACTLY 1 (canonical-strip poses = bar-4
+  self-selection). upgrade: P1 probe (certified Stern-Brocot endpoints
+  — same machinery as the theta evidence leg); then file as the fence
+  entry's evidence leg. Scratch: transfer_flank2/scratch03/.
+- **theta_cell_map (03-A)** — grade: WORTH A NOTE (folded into the
+  theta route filing, debt item 2): supplier's new ground = canonical
+  cell-E theta in [0.3027, 1/2); escapes enumerated (face C forced
+  entropy, non-canonical bulk, bursts, high row); smallest honest open
+  interval theta = 1/2 exactly (constants decide, one afternoon).
+- **beatty_duality_no (03-E)** — grade: WORTH A NOTE (novelty
+  upgrade, folded into the theta filing): duality is slope-inverting
+  but atom-position-preserving (machine-checked exact); KM opposite
+  composition order; AK definitional gap; class appears UNPUBLISHED at
+  any complexity strength; caveat: named encodings only, auditor PDF
+  check owed. band_to_digit Novelty paragraph now has both correction
+  halves (owner: page author chain — rides the digest).
+- **three_instrument_constant (03-F)** — grade: WORTH A NOTE (routing
+  datum): p* = theta0 = gamma = 0.709511 from three instruments
+  (bracket slope / band balance / all-odd budget) — the arithmetic
+  frontier's shared constant; composition contact for the parent's
+  frontier ranking.
+
+CUT-AT-PLAN rows this pass (reasons in the plan + LEADS.md manifest,
+never merits): (H)/G-bridge literature flanks (parent: future lap);
+Psi/family-cut (standing hold, outranked); windowed_coset_minima
+re-fan (graded ground; door-ruling UP-pricing feeds the ess chain);
+korobov deeper first-hit extension (EXPERIMENT-shaped; seat stood
+down; composes with P4); sawtooth (dead as probed; fold-only = debt
+4); 23.9 pincer pair (routes crew's); fourth angle (REVIEW's $20
+line protected).
+
+NOT-PROBED remainder (EXPERIMENT stand-down): every new row above is
+not-probed; the pre-registered probe queue P1-P5 (certified corridor
+DP; theta=2/5 certified collision table; L_K^bulk power iteration +
+saturation ledger + census sweep; ceiling calibrator; F1 verification
+hour) is recorded in tmp/survey/LEADS.md and carries to the next
+probe pass — P1+P2 share the Stern-Brocot certified-endpoint
+machinery.
+
+Iteration product summary: 3 worth-a-node (fuel weld + conductor
+carrier, filed together on routes/parity_quota_extinction/;
+complexity-lane closure F1), 11 worth-a-note, 2 dead (Erdos-squeeze
+pose; K1-K5 recorded on the route page), 0 hollow agents; filing debt
+1-5 PAID; filing remainder named (korobov atlas section; F1 claim-level
+page). Ledger state: GRADED-WHOLE.

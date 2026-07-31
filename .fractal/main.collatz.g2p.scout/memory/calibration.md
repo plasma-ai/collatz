@@ -355,3 +355,20 @@ updated: 2026-07-29T15:16:23Z
   past the current run's spend (they aggregate beyond the run) — read
   the remaining/spent totals for the verdict; per-step decomposition of
   a past iteration is not retrievable in one flag.
+
+## Fan-out burn — width-3 dense-brief recording (NEWEST; supersedes the
+## width-3 clean row for pricing briefs that read preserved artifacts)
+
+- Width 3, opus-pinned/fable-served (pin defect NINTH reproduction),
+  briefs pointing at dense preserved artifacts + one literature-retrieval
+  angle: 37.3 min wall, 658,916 subagent tokens, 3/3 delivered, 0 errors.
+  SURVEY-step total ≈ $66 by step end — the delta over the ~$56 clean
+  prior is the REPORT-READ+WEAVE TAIL on three 33–54KB content-dense
+  reports (~$6 of reads + weave writing). Price this shape at $60–66
+  and line-item the read tail; the $63 ladder line fired and EXPERIMENT
+  stood down whole (correct trade when the probe queue can carry).
+- REVIEW at ~$20 carried: 2 route-page filings with evidence, 3 page
+  corrections, full grading block, gates, digest — feasible but with
+  zero slack; the filing remainder (an atlas section + one lead page)
+  was named rather than crammed. A 5-item debt + fresh grading is the
+  ceiling for one $20 REVIEW.
