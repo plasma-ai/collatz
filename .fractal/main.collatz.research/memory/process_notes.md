@@ -3062,3 +3062,22 @@ seat.
   foreign-row red = waiver candidate per 9519E785, our-page red =
   repair at the warmest seat) executes at this seat when the marker
   lands, else falls to COMMIT per the post-mortem note.
+
+## 136.1 COMMIT addendum — the sweep scar (binding)
+
+- **The deposit sweep at the COMMIT seat deleted 41 TRACKED evidence
+  output files** (`find math -type d -name output -path '*/evidence/*' |
+  xargs rm -rf` — the pre-gitignore-era outputs are tracked, and the
+  fleet norm says tracked outputs STAY tracked). Caught one commit late
+  from the commit's own delete-mode lines; all 41 restored from the
+  parent commit and committed (`89bf2625`); net two-commit diff carries
+  ZERO deletions. **Binding rule: a deposit sweep removes only paths git
+  does not know — sweep by `git status --porcelain` / `git ls-files
+  --others` output or `git clean -ndX` preview, NEVER by find-over-path
+  shape.** Read the commit's own diff stat after every commit (the
+  charter's `git diff HEAD~` re-read is what caught this).
+- Battery disposition recorded on the audits addendum: KILLED-PARTIAL at
+  COMMIT per the compute-kill law (37/77 legs green incl. both filed
+  legs; gates green; remainder = prior-iteration foreign legs, ran-list
+  at `tmp/review/battery_136_1_ran.txt`) — next warm seat re-runs the
+  remainder per the chunked-battery handoff.
