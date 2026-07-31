@@ -105,3 +105,19 @@ agent verifies rather than re-executes. Canon-revision evidence for the
 operator's ledger: REVIEW waves this heavy may belong before the
 audit's wrap-up in the step's own budget, or the wave splits across
 REVIEW/MANAGE by design.
+
+## 3.14: PREPARE brief missed the port keyhole leads' arrival
+
+The 3.14 deltas brief recorded the parent 1.16/1.17 wave's
+mission-relevant deltas but not the two port keyhole leads
+(`keyhole_ladder_rigidity`, `keyhole_information_ledger`) landing on
+L315's commons ladder — REVIEW found them on tree while executing the
+"carried by name, pages not on tree" instruction from the plan (they
+HAD merged). Impact contained: the adoption judgment was made at
+REVIEW 3.14 (note-grade awareness; Cor 3's closing ruling not adopted
+per port's 9F09B132 — the corrected section is still in flight on the
+port's branch). Second brief miss of this kind escalates to the parent
+per the canon; first occurrence, recorded here. Lesson: the brief's
+"mission-relevant deltas from the parent wave" sweep should grep the
+commons ladders (L315/L527/L529 leads+routes) for NEW directories, not
+only the areas this node owns.

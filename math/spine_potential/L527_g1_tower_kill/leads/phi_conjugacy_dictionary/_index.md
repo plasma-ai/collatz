@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:40:00Z
-updated: 2026-07-30T11:25:00Z
+updated: 2026-07-31T08:25:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary
@@ -85,7 +85,10 @@ PROBE 1).
 
 (1) No published statement reads the BINARY DIGITS of Φ(z) against word
 structure — the only digit fact in print is a.e. density (measure;
-ghost-admitting). (2) Every published word→no-integer-seed exclusion
+ghost-admitting); the nearest print is López–Stoll, Integers 9 (2009)
+#A13, which computes examples of Φ-images of Sturmian words suggesting
+full digit complexity (examples and an open question, no theorem;
+bounded-run word class, disjoint from the growing-run quarry). (2) Every published word→no-integer-seed exclusion
 factors through a finite closed form (cycle equations); DIV\* words
 never close — TIF\* is the first demand for an infinite-word exclusion,
 and its novelty seam survives this pass CLEAN. (3) The word side has

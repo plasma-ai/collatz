@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T07:10:39Z
+updated: 2026-07-31T09:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -49,6 +49,16 @@ the block-composed S-unit identity and the Corvaja-Zannier
 free-integer-multiplier import are the standing instruments.
 Candidate pending adversarial audit; audit surface named. Tier 0
 throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation/]]: The residual lane's first inhabitant record: the lane's kill is a
+BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
+coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
+the L614 schedule's integer slice; with the exact-law kit (forced
+3-adic residue, the per-hop 3-adic reset at the Mersenne carry, the
+two-hop composed congruence with exact defect), the obstruction
+perimeter proving the lane is exactly one theorem deep, and the
+priced print gap (slowly-moving versus fully-coupled subspace
+technology).
 
 [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,
@@ -222,6 +232,16 @@ The second map of the kill's portfolio, genuinely distinct from
 the clearance path: it removes the block/window/ledger machinery
 and fights on integrality of the 2-adic seed. Lead language
 throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/_index|vw_measure_dividend/]]: The printed theta theorems are quantitative and the corpus imported
+only the qualitative corollary: instantiating Vaananen-Wallisser's
+printed exponent gives effective 2-adic irrationality measures on
+both theta families (mu about 49 on the constant-gap ramp, mu about
+5.71 on the growing-gap corridor flagship), and the ramp lead's own
+exchange display converts a per-fiber measure into the deficit
+ceiling delta_2 <= (1-1/mu)K + O(1) -- the deficit-weighted census
+consumable, with no new mathematics between the print and the
+ceiling.
 
 ***
 

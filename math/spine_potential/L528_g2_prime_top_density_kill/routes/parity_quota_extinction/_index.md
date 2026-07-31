@@ -2,11 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction
 desc: >
   The quota-tilted extinction route on the all-odd/parity coordinate:
-  exact per-state extinction of the plus-lane all-odd subtree, the
-  fuel functional v_2(b+1) with its conductor-side EXACT-channel
-  closure, the fuel-stratified spectral pose dead as posed by a
-  non-saturated negative-rail cycle exhibit, and reload-frequency
-  pricing as the single named open gap.
+  exact extinction of the plus-lane all-odd subtree, the fuel
+  functional v_2(b+1) with its EXACT-channel closure, the spectral
+  pose dead by a negative-rail cycle exhibit, the cone-aware finite
+  operator dead at definition level for the existential-lift
+  finite-cylinder class (cylinder lemma; inverse-Jacobian pricing
+  twin-unfaithful), and reload-frequency pricing as the single named
+  open gap.
 status: open
 created: 2026-07-31T00:44:42Z
 updated: 2026-07-31T02:34:17Z
@@ -146,6 +148,40 @@ periodic rails — no finite replacement state space or normalized
 edge-weight law is currently defined; fuel truncation alone cannot do
 it.
 
+The definition-level gap is now closed in the negative direction for
+the natural quotient class (`evidence/cylinder_obstruction.md`,
+`evidence/probe_cylinder_obstruction.py`). Cylinder lemma
+(candidate-proof note, exhaustively machine-checked below): for any
+rail edge `z' = 3^d z / 2^{1+d} + 1` with `v₂(z) = 1 + d` and any
+precision `K`, the positive integer `[z]_{2^{K+1+d}}` realizes exactly
+the same input cylinder and has an exact positive image in the output
+cylinder of `z'` — so under any state built from bounded 2-adic
+residue, bounded conductor phase, finitely truncated valuation/pattern
+memory, and finitely many edgewise Archimedean labels, with edges
+present when some positive canonical lift realizes the local hop,
+every negative strict-EXACT rail edge is indistinguishable from a real
+positive edge (verified on all 76 census rotations at every
+`K = 9..16`: 608 rail-cycle/precision pairs, 4,240 edges, a positive
+exact lift on every edge). No existential-lift finite-cylinder
+refinement can exclude the rails (the (2,2,2,1) acceptance test is
+unpassable in this class), and finite residue/phase/fuel memory
+cannot stop the abstract killing cycle. The one canonical
+normalization found, the inverse-Jacobian law `w(d) = 2^{1+d}/3^d`,
+prices every supercritical periodic rail below 1
+(`evidence/weight_candidate_kill.py`,
+`evidence/weight_candidate.json`: all 76 rotations,
+`Π w = 2^E/3^Δ < 1`) — but the realized twin ray (`b = 1, d = 2`)
+receives weight `(8/9)^n → 0` while remaining exactly alive, so
+decay-implies-extinction under this operator would prove the false
+twin statement: the normalization that solves the rail pricing
+destroys faithfulness. The structural feature no finite quotient
+sees: unbounded path-coherence data — a sign/cone-dependent
+correction must consume exactly what finite local state cannot carry.
+End-marked exact-string systems escape the lemma (negative rationals
+have no finite positive word) at the price of a countably infinite
+configuration space; that re-aim is docked at
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates]].
+
 The period ≤ 8 compliance census is now exhaustive
 (`evidence/util/pattern_census.json`, `evidence/util/side_legs.py`):
 76 primitive supercritical words, 12 rotation classes, all 12
@@ -177,8 +213,14 @@ where the pricing must land.
    and edge-weight law faithful to positive canonical integers that
    excludes or prices every negative periodic rail (the exhibit above
    is the specification's acceptance test: it must assign the
-   (2,2,2,1) rail no surviving mass). Open at the definition level;
-   the fuel-truncated 0/1 form is the recorded dead shape.
+   (2,2,2,1) rail no surviving mass). DEAD at the definition level for
+   the whole existential-lift finite-cylinder class, by the cylinder
+   lemma in the spectral section — exclusion is impossible (every rail
+   edge has a positive lift in the same cylinder) and the one
+   canonical pricing normalization is twin-unfaithful. Reopens only
+   with a non-cylinder finite partition that breaks cylinder locality
+   by design, or through the exact-string re-aim docked at
+   yah_termination_certificates.
 3. Reload-frequency pricing (the open mathematics; the word-complexity
    tail channel is the licensed input).
 
@@ -205,4 +247,8 @@ empty compliance census; any bulk operator whose state truncates the
 fuel φ = v₂(b+1) with 0/1 lift-adjacency weights — the negative
 periodic rails survive every such truncation and close
 quota-admissible cycles (the exhibit in the spectral section is the
-standing witness).
+standing witness); any existential-lift finite-cylinder state space
+(the cylinder lemma — every rail edge carries a positive lift in the
+same cylinder); the inverse-Jacobian weighting `w(d) = 2^{1+d}/3^d`
+read as extinction-faithful (the realized twin ray decays under it
+while exactly alive).
