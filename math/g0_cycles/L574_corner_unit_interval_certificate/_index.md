@@ -56,14 +56,21 @@ statement: |
   its rational fixed point remains in the unit interval containing
   b_{t,t'} and is nonintegral; at a LIVE-TESTED pair it also lies
   above F+2^58, while at a NONLIVE-TESTED pair it lies at or below
-  that cleared slice. The uniform sufficient staircase, with
+  that cleared slice. The uniform sufficient staircase FOR 92-BLOCK
+  MINIMAL-EXCESS WORDS (J = 91), with
   P_m = min{ P : 89 * 2^{m-1} * 2^P * (floor(T)+1) < d_min * 3^P }
   and d_min the least certified distance above, is
-  P_3=163,...,P_91=313. Every covered x lies in one of finitely many
+  P_3=163,...,P_91=313; for general J the 89 must be replaced by a
+  budget depending on J-2 (witness that the unfenced sentence is
+  false: J=1,335,003, s_1=5, s_2=119, s_m=P_m thereafter meets the
+  displayed thresholds and violates the exact tail hypothesis). Every covered x lies in one of finitely many
   certified unit intervals -- 25 at depth 1 and at most 10395 over
   the stated depth-2 outer box. Nonintegrality, not a purported live
   interval census, is why the exclusion subtracts ZERO integers from
-  the corner window's live population. CANDIDATE-FENCE CONTEXT:
+  the corner window's live population. CANDIDATE-FENCE CONTEXT
+  (conditional on L575 at tier >= 1; L575 currently holds tier 0, so
+  this clause carries L575's stated hypotheses and its provisional
+  standing, never more):
   under L575's repaired cell hypothesis v_2(n+1)<A, satisfied by
   every corner application because n+1<2^74<2^A, Theorem G's depth-1
   family is candidate-vacuous (exact (G2) forces s_2>=139 versus
@@ -196,8 +203,27 @@ no independent tier is asserted.
   same wave. Keeper harness: evidence/verify/ (pool #3 steward,
   frozen-pin instrument; NOTE its main.py requires --repo-root and
   --out-dir explicitly).
-- [ ] Pool #4 re-verification of the repaired surfaces (verify debt,
-  priced with the pool).
+- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 3,
+  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  "The repaired rational floor, exact Theorem-G threshold 139,
+  depth-one core, 10,395-pair depth-two census, and Corollary G2
+  conditional on its exact tail inequality survived fresh independent
+  derivations"; the whole-row kills were three surfaces: the
+  depth-two staircase advertised without its J = 91 fence (exact
+  witness J=1,335,003, s_1=5, s_2=119, s_m=P_m thereafter), two
+  reproducibility notes (the theorem_g utility docstring's "both
+  signs"; the pool3 report's "34 pass rows" where the run prints 44),
+  and part (e)'s L575 consumption at tier 0. RE-SCOPED at 2.11
+  REVIEW (071D1582): the staircase sentence carries its J = 91 fence
+  with the witness in statement and proof, the docstring aligned to
+  the proof's sign domain, the pool3 report line carries a bracketed
+  pool4 correction (frozen record, never silently rewritten), and
+  the candidate-fence clause declares its L575 conditionality — a
+  successor tier-0 statement, not an upgrade. Pool4's exhibit
+  commands are the regression
+  (`harness/lot3_l574/staircase_attack.py --repo-root .` →
+  REFUTATION EXHIBITED; `--controls` → CONTROL FLIPPED with the
+  J=91 fence inserted).
 - [ ] Nothing else: the depth-3 census (~1.1e7 certified residues) is
   feasible but buys a smaller word yield than depth 2 (clause 3's
   anticorrelation), and the honest successor question -- indexing the

@@ -37,3 +37,20 @@ updated: 2026-07-30T21:23:55Z
   when filing onto a shared ladder, recount and correct in the same pass.
 - **Evidence stays stdlib-only.** Scratch venvs (`tmp/keyhole-venv`)
   never become filed dependencies; filed probes run on bare python3.
+- **A kernel landing forces a disclosure edit on the owner's card.**
+  `tools reflint` gates the manifest row's kernel `depends` against the
+  claim page's `depends_on` — "wiki view and kernel view are different
+  columns" is true of content but false at the gate: landing
+  `Collatz.L<id>.claim` whose manifest depends on L529 REQUIRES L529 in
+  the card's `depends_on` in the same commit. Budget the owner radio for
+  it; it is mechanical and gate-mandated, not a prose edit.
+- **Kernel scratch builds are cheap on this host.** APFS-clone a sibling
+  checkout's built `.lake` (`cp -Rc`) after byte-checking
+  `lake-manifest.json` + `lean-toolchain`; a full corpus build + audit
+  then completes in minutes. Never copy a scratch `Manifest.json` into
+  the tree — always `lake exe audit --emit` fresh where you gate.
+- **Lead-rung evidence follows the claim shape.** A lead's runnable
+  corroboration lands as `evidence/main.py` + `evidence/_index.md` under
+  the lead directory (zone_ii_statement and barrier_unification are the
+  precedents); `wiki update` generates the link rows — never hand-add
+  them.

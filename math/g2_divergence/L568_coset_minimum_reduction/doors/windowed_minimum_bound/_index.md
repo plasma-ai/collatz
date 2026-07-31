@@ -20,7 +20,9 @@ updated: 2026-07-30T04:40:00Z
 
 ***
 
-**Status: open.**
+**Status: open.** The 4.11 ESS statement-shape ruling has landed on this
+page — full-conductor consumption FIRES, with the guarded-fragment
+correction that travels with it (the ruling paragraphs at the foot).
 
 **The gap.** No row here or in the source registry lower-bounds
 any windowed coset minimum. Everything else about the object is
@@ -267,3 +269,75 @@ standard-word (convergent) ladder -- the same forms
 [[g0_cycles/L367_rc0_statement/_index|RC-0]]'s (U7) conductor-sieve
 clause consumes on the cycle side, so one tier-1 pass serves both
 areas.
+
+**The 4.11 ESS statement-shape ruling (tier 0, author-recorded).** A
+statement-shape ruling on a question the scout front's
+`ess_sunit_window_kill` route (not yet filed in this tree) posed to this
+door's pen. It settles the *modulus* question only, and the correction
+below travels with it — never cite the ruling without it.
+**Full-conductor consumption: the mechanism FIRES.** L568's conditional
+reduction quantifies its windows "*at D_k = |2^{A_k} − 3^{K_k}|*" — the
+whole composite modulus — and its "*required 2/3-prime identification*"
+names the primes 2 and 3, i.e. the ⟨2⟩-side versus ⟨3⟩-side convention.
+It never quantifies over p^e | D_k. This door's own phrase "per-prime
+family" is ruled the same way by
+[[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]],
+which pins it as "*the ⟨2⟩-side prime family on the nine-rung spine from
+(3,2)*". **No factorization of D_k, and no separate estimate modulo each
+prime power dividing D_k, occurs in the consumption.** Consequently a
+route whose bound is stated at the full conductor is the right arithmetic
+species, and the ess_sunit_window_kill route's stated kill condition — "a
+door-side ruling that only per-prime windows serve the reduction's
+inventory" — **does not fire**. Do not grave that route on factorization
+grounds.
+
+**The correction that travels with the ruling.** The ruling settles the
+modulus, **not the object**. This door's own frontier already states that
+the O(log D)-offset **elementwise** form "*even granted reaches only the
+guarded fragment, never the pinned-window minimum*". The ESS route
+proposes to force the pinned-window minimum to infinity. So a
+full-conductor, O(log D)-offset elementwise lower bound — which is what
+the route's bounded-coefficient cutoff delivers — **is not yet a bound on
+this door's object**, and any use of the FIRES ruling that omits this
+qualifier overstates it. Two further live clauses bear on the same route
+and are not discharged by the ruling: the family specification is fenced
+from three sides (any window family carrying the bound must be
+non-finitary and divergence-only), and the sign-blind anchor seam is
+quantified above (window minima 10214057 ≠ 19344295 at
+D = 1738366812781), so windowed twin data require transporting the
+anchor.
+
+**What remains owed by the route (unchanged by the ruling).** The
+bidirectional inventory theorem; the integer lift and anchor carry across
+every rung; sign, index (b > 0), and least-chain-head coverage; the
+2/3-side identification; injectivity of the claimed map into solutions of
+the five-monomial equation; and the complete degenerate-subsum tree. The
+route's "the bounded-coefficient regime and the door's window are the
+same cut" is exact **only** for its named initial-anchor family (t = 0
+anchor σ3^b D_{k−1}^{−1} mod D_k); a future inventory may select a
+translated window [t_0, t_0 + O(log D)] with t_0 unbounded in the
+coefficient scale, and neither L568 nor the route proves all consumer
+anchors are initial.
+
+**L561(d) is not contradicted (checked, and the fence reads the other
+way).** [[g2_divergence/L561_coset_segment_dichotomy/_index|L561]]'s
+M_n(k) = rep_{3^n}(2^{−1}8^{−k}) lives at the modulus family 3^n, and
+clauses (c)–(d) are complete-period statements: minimum constant 4, no
+conductor-growing full-period floor. L561's own FENCES clause says
+"*Only a proper segment can evade the full-period obstruction; whether
+any useful bound holds there is outside the assertion.*" The route's
+object is a proper O(log D_k) window at the S-unit conductors. So L561
+does not merely fail to contradict the route — its fence names proper
+segments as the only possible evasion, which is affirmative support for
+the route's window **shape** and never for its bound. No weld between
+the families is inferred.
+
+**Recommendation carried forward.** The composed-theorem pose that
+follows the route's filing is briefed to prove or refute the ESS
+implication in the initial full-conductor anchor family (injectivity
+plus the entire degenerate tree), marking the inventory/anchor extension
+as an explicit assumption; it may not claim the L568 consumer theorem
+until the b > 0, sign, least-chain-head, anchor, lift, and 2/3-side
+clauses are discharged — and until the guarded-fragment gap above is
+addressed. The statement-shape gate is open; the proof, object, and
+wiring gates are not.

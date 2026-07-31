@@ -1,0 +1,792 @@
+==============================================================================
+CASE: Renewal/DE(b)/2-tail mathematics
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/renewal_obstruction.py
+[PASS] Mercator certificate supplies 120 digits — head=[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3]
+[PASS] corpus rational alpha bounds
+[PASS] Theorem R coefficient assembly — low=572/25, total=672/25
+[PASS] log2(3)<8/5 by powers
+[PASS] low-digit denominator step i=2
+[PASS] low-digit denominator step i=3
+[PASS] low-digit denominator step i=4
+[PASS] low-digit denominator step i=6
+[PASS] low-digit denominator step i=8
+[PASS] low-digit denominator step i=10
+[PASS] low-digit denominator step i=11
+[PASS] low-digit denominator step i=12
+[PASS] low-digit denominator step i=13
+[PASS] low-digit denominator step i=15
+[PASS] low-digit denominator step i=18
+[PASS] low-digit denominator step i=19
+[PASS] low-digit denominator step i=21
+[PASS] low-digit denominator step i=23
+[PASS] low-digit denominator step i=26
+[PASS] low-digit denominator step i=27
+[PASS] low-digit denominator step i=30
+[PASS] low-digit denominator step i=32
+[PASS] low-digit denominator step i=34
+[PASS] low-digit denominator step i=35
+[PASS] low-digit denominator step i=37
+[PASS] low-digit denominator step i=39
+[PASS] low-digit denominator step i=40
+[PASS] low-digit denominator step i=41
+[PASS] low-digit denominator step i=42
+[PASS] low-digit denominator step i=43
+[PASS] low-digit denominator step i=47
+[PASS] low-digit denominator step i=48
+[PASS] low-digit denominator step i=50
+[PASS] low-digit denominator step i=51
+[PASS] low-digit denominator step i=52
+[PASS] low-digit denominator step i=54
+[PASS] low-digit denominator step i=56
+[PASS] low-digit denominator step i=59
+[PASS] low-digit denominator step i=62
+[PASS] low-digit denominator step i=64
+[PASS] low-digit denominator step i=65
+[PASS] low-digit denominator step i=66
+[PASS] low-digit denominator step i=67
+[PASS] low-digit denominator step i=68
+[PASS] low-digit denominator step i=70
+[PASS] low-digit denominator step i=71
+[PASS] low-digit denominator step i=72
+[PASS] low-digit denominator step i=75
+[PASS] low-digit denominator step i=76
+[PASS] low-digit denominator step i=77
+[PASS] low-digit denominator step i=78
+[PASS] low-digit denominator step i=79
+[PASS] low-digit denominator step i=82
+[PASS] low-digit denominator step i=83
+[PASS] low-digit denominator step i=84
+[PASS] low-digit denominator step i=85
+[PASS] low-digit denominator step i=88
+[PASS] low-digit denominator step i=89
+[PASS] low-digit denominator step i=90
+[PASS] low-digit denominator step i=94
+[PASS] low-digit denominator step i=96
+[PASS] low-digit denominator step i=97
+[PASS] low-digit denominator step i=98
+[PASS] low-digit denominator step i=99
+[PASS] low-digit denominator step i=100
+[PASS] low-digit denominator step i=103
+[PASS] low-digit denominator step i=104
+[PASS] low-digit denominator step i=105
+[PASS] low-digit denominator step i=106
+[PASS] low-digit denominator step i=108
+[PASS] low-digit denominator step i=111
+[PASS] low-digit denominator step i=112
+[PASS] low-digit denominator step i=113
+[PASS] low-digit denominator step i=115
+[PASS] low-digit denominator step i=116
+[PASS] low-digit denominator step i=117
+[PASS] low-digit denominator step i=119
+[PASS] Theorem R reach row r=8 — actual=(194, 38), expected=(194, 38)
+[PASS] Theorem R reach row r=13 — actual=(147681, 69), expected=(147681, 69)
+[PASS] Theorem R reach row r=19 — actual=(73654234, 99), expected=(73654234, 99)
+[PASS] Theorem R reach row r=23 — actual=(5019736367, 121), expected=(5019736367, 121)
+[PASS] Theorem R reach row r=30 — actual=(63388013653003, 164), expected=(63388013653003, 164)
+[PASS] Theorem R reach row r=35 — actual=(44960941142528001, 195), expected=(44960941142528001, 195)
+[PASS] Theorem R never certifies an exact W/G refusal on j=8..117 — theorem=67, exact=68, unsound=[]
+[PASS] all 110 levels j=8..117 have an exact W/G depth — missing=[]
+[PASS] all 68 Cond_3-failing levels are covered — count=68
+[PASS] certificate multiplicity range — range=1..42
+[PASS] 2-tail obstruction prefix n=10 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=12 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=15 — A+2=57, admissible=[6, 8, 13]
+[PASS] 2-tail obstruction prefix n=20 — A+2=57, admissible=[6, 8, 13, 15, 16]
+[PASS] 2-tail obstruction prefix n=30 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28]
+[PASS] 2-tail obstruction prefix n=60 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57]
+[PASS] 2-tail obstruction prefix n=120 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57, 59, 60, 62, 68, 72, 73, 79, 80, 85, 86, 90, 91, 92, 94, 100, 101, 106, 108, 109, 113, 117]
+[PASS] explicit first killing level j*(10) — admissible=[6, 8], first_dead=950
+[PASS] n=10 killing comparison is exact and Cond_3 fails — bits=21600/21609
+SUMMARY: failures=0, theorem_R_rows=67, exact_WG_rows=68, DEb_levels=110, Cond3_failures=68, jstar10=950
+RENEWAL/OBSTRUCTION EXACT LEG PASSED
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Theorem-R off-by-one control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/renewal_obstruction.py --control renewal_plus_one
+[PASS] Mercator certificate supplies 120 digits — head=[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3]
+[PASS] corpus rational alpha bounds
+[PASS] Theorem R coefficient assembly — low=572/25, total=672/25
+[PASS] log2(3)<8/5 by powers
+[PASS] low-digit denominator step i=2
+[PASS] low-digit denominator step i=3
+[PASS] low-digit denominator step i=4
+[PASS] low-digit denominator step i=6
+[PASS] low-digit denominator step i=8
+[PASS] low-digit denominator step i=10
+[PASS] low-digit denominator step i=11
+[PASS] low-digit denominator step i=12
+[PASS] low-digit denominator step i=13
+[PASS] low-digit denominator step i=15
+[PASS] low-digit denominator step i=18
+[PASS] low-digit denominator step i=19
+[PASS] low-digit denominator step i=21
+[PASS] low-digit denominator step i=23
+[PASS] low-digit denominator step i=26
+[PASS] low-digit denominator step i=27
+[PASS] low-digit denominator step i=30
+[PASS] low-digit denominator step i=32
+[PASS] low-digit denominator step i=34
+[PASS] low-digit denominator step i=35
+[PASS] low-digit denominator step i=37
+[PASS] low-digit denominator step i=39
+[PASS] low-digit denominator step i=40
+[PASS] low-digit denominator step i=41
+[PASS] low-digit denominator step i=42
+[PASS] low-digit denominator step i=43
+[PASS] low-digit denominator step i=47
+[PASS] low-digit denominator step i=48
+[PASS] low-digit denominator step i=50
+[PASS] low-digit denominator step i=51
+[PASS] low-digit denominator step i=52
+[PASS] low-digit denominator step i=54
+[PASS] low-digit denominator step i=56
+[PASS] low-digit denominator step i=59
+[PASS] low-digit denominator step i=62
+[PASS] low-digit denominator step i=64
+[PASS] low-digit denominator step i=65
+[PASS] low-digit denominator step i=66
+[PASS] low-digit denominator step i=67
+[PASS] low-digit denominator step i=68
+[PASS] low-digit denominator step i=70
+[PASS] low-digit denominator step i=71
+[PASS] low-digit denominator step i=72
+[PASS] low-digit denominator step i=75
+[PASS] low-digit denominator step i=76
+[PASS] low-digit denominator step i=77
+[PASS] low-digit denominator step i=78
+[PASS] low-digit denominator step i=79
+[PASS] low-digit denominator step i=82
+[PASS] low-digit denominator step i=83
+[PASS] low-digit denominator step i=84
+[PASS] low-digit denominator step i=85
+[PASS] low-digit denominator step i=88
+[PASS] low-digit denominator step i=89
+[PASS] low-digit denominator step i=90
+[PASS] low-digit denominator step i=94
+[PASS] low-digit denominator step i=96
+[PASS] low-digit denominator step i=97
+[PASS] low-digit denominator step i=98
+[PASS] low-digit denominator step i=99
+[PASS] low-digit denominator step i=100
+[PASS] low-digit denominator step i=103
+[PASS] low-digit denominator step i=104
+[PASS] low-digit denominator step i=105
+[PASS] low-digit denominator step i=106
+[PASS] low-digit denominator step i=108
+[PASS] low-digit denominator step i=111
+[PASS] low-digit denominator step i=112
+[PASS] low-digit denominator step i=113
+[PASS] low-digit denominator step i=115
+[PASS] low-digit denominator step i=116
+[PASS] low-digit denominator step i=117
+[PASS] low-digit denominator step i=119
+[FAIL] Theorem R reach row r=8 — actual=(194, 38), expected=(195, 38)
+[PASS] Theorem R reach row r=13 — actual=(147681, 69), expected=(147681, 69)
+[PASS] Theorem R reach row r=19 — actual=(73654234, 99), expected=(73654234, 99)
+[PASS] Theorem R reach row r=23 — actual=(5019736367, 121), expected=(5019736367, 121)
+[PASS] Theorem R reach row r=30 — actual=(63388013653003, 164), expected=(63388013653003, 164)
+[PASS] Theorem R reach row r=35 — actual=(44960941142528001, 195), expected=(44960941142528001, 195)
+[PASS] Theorem R never certifies an exact W/G refusal on j=8..117 — theorem=67, exact=68, unsound=[]
+[PASS] all 110 levels j=8..117 have an exact W/G depth — missing=[]
+[PASS] all 68 Cond_3-failing levels are covered — count=68
+[PASS] certificate multiplicity range — range=1..42
+[PASS] 2-tail obstruction prefix n=10 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=12 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=15 — A+2=57, admissible=[6, 8, 13]
+[PASS] 2-tail obstruction prefix n=20 — A+2=57, admissible=[6, 8, 13, 15, 16]
+[PASS] 2-tail obstruction prefix n=30 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28]
+[PASS] 2-tail obstruction prefix n=60 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57]
+[PASS] 2-tail obstruction prefix n=120 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57, 59, 60, 62, 68, 72, 73, 79, 80, 85, 86, 90, 91, 92, 94, 100, 101, 106, 108, 109, 113, 117]
+[PASS] explicit first killing level j*(10) — admissible=[6, 8], first_dead=950
+[PASS] n=10 killing comparison is exact and Cond_3 fails — bits=21600/21609
+SUMMARY: failures=1, theorem_R_rows=67, exact_WG_rows=68, DEb_levels=110, Cond3_failures=68, jstar10=950
+FAILED LABELS: ['Theorem R reach row r=8']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: DE(b) dropped-level control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/renewal_obstruction.py --control drop_level_8
+[PASS] Mercator certificate supplies 120 digits — head=[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3]
+[PASS] corpus rational alpha bounds
+[PASS] Theorem R coefficient assembly — low=572/25, total=672/25
+[PASS] log2(3)<8/5 by powers
+[PASS] low-digit denominator step i=2
+[PASS] low-digit denominator step i=3
+[PASS] low-digit denominator step i=4
+[PASS] low-digit denominator step i=6
+[PASS] low-digit denominator step i=8
+[PASS] low-digit denominator step i=10
+[PASS] low-digit denominator step i=11
+[PASS] low-digit denominator step i=12
+[PASS] low-digit denominator step i=13
+[PASS] low-digit denominator step i=15
+[PASS] low-digit denominator step i=18
+[PASS] low-digit denominator step i=19
+[PASS] low-digit denominator step i=21
+[PASS] low-digit denominator step i=23
+[PASS] low-digit denominator step i=26
+[PASS] low-digit denominator step i=27
+[PASS] low-digit denominator step i=30
+[PASS] low-digit denominator step i=32
+[PASS] low-digit denominator step i=34
+[PASS] low-digit denominator step i=35
+[PASS] low-digit denominator step i=37
+[PASS] low-digit denominator step i=39
+[PASS] low-digit denominator step i=40
+[PASS] low-digit denominator step i=41
+[PASS] low-digit denominator step i=42
+[PASS] low-digit denominator step i=43
+[PASS] low-digit denominator step i=47
+[PASS] low-digit denominator step i=48
+[PASS] low-digit denominator step i=50
+[PASS] low-digit denominator step i=51
+[PASS] low-digit denominator step i=52
+[PASS] low-digit denominator step i=54
+[PASS] low-digit denominator step i=56
+[PASS] low-digit denominator step i=59
+[PASS] low-digit denominator step i=62
+[PASS] low-digit denominator step i=64
+[PASS] low-digit denominator step i=65
+[PASS] low-digit denominator step i=66
+[PASS] low-digit denominator step i=67
+[PASS] low-digit denominator step i=68
+[PASS] low-digit denominator step i=70
+[PASS] low-digit denominator step i=71
+[PASS] low-digit denominator step i=72
+[PASS] low-digit denominator step i=75
+[PASS] low-digit denominator step i=76
+[PASS] low-digit denominator step i=77
+[PASS] low-digit denominator step i=78
+[PASS] low-digit denominator step i=79
+[PASS] low-digit denominator step i=82
+[PASS] low-digit denominator step i=83
+[PASS] low-digit denominator step i=84
+[PASS] low-digit denominator step i=85
+[PASS] low-digit denominator step i=88
+[PASS] low-digit denominator step i=89
+[PASS] low-digit denominator step i=90
+[PASS] low-digit denominator step i=94
+[PASS] low-digit denominator step i=96
+[PASS] low-digit denominator step i=97
+[PASS] low-digit denominator step i=98
+[PASS] low-digit denominator step i=99
+[PASS] low-digit denominator step i=100
+[PASS] low-digit denominator step i=103
+[PASS] low-digit denominator step i=104
+[PASS] low-digit denominator step i=105
+[PASS] low-digit denominator step i=106
+[PASS] low-digit denominator step i=108
+[PASS] low-digit denominator step i=111
+[PASS] low-digit denominator step i=112
+[PASS] low-digit denominator step i=113
+[PASS] low-digit denominator step i=115
+[PASS] low-digit denominator step i=116
+[PASS] low-digit denominator step i=117
+[PASS] low-digit denominator step i=119
+[PASS] Theorem R reach row r=8 — actual=(194, 38), expected=(194, 38)
+[PASS] Theorem R reach row r=13 — actual=(147681, 69), expected=(147681, 69)
+[PASS] Theorem R reach row r=19 — actual=(73654234, 99), expected=(73654234, 99)
+[PASS] Theorem R reach row r=23 — actual=(5019736367, 121), expected=(5019736367, 121)
+[PASS] Theorem R reach row r=30 — actual=(63388013653003, 164), expected=(63388013653003, 164)
+[PASS] Theorem R reach row r=35 — actual=(44960941142528001, 195), expected=(44960941142528001, 195)
+[PASS] Theorem R never certifies an exact W/G refusal on j=8..117 — theorem=67, exact=68, unsound=[]
+[FAIL] all 110 levels j=8..117 have an exact W/G depth — missing=[8]
+[FAIL] all 68 Cond_3-failing levels are covered — count=68
+[FAIL] certificate multiplicity range — range=0..42
+[PASS] 2-tail obstruction prefix n=10 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=12 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=15 — A+2=57, admissible=[6, 8, 13]
+[PASS] 2-tail obstruction prefix n=20 — A+2=57, admissible=[6, 8, 13, 15, 16]
+[PASS] 2-tail obstruction prefix n=30 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28]
+[PASS] 2-tail obstruction prefix n=60 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57]
+[PASS] 2-tail obstruction prefix n=120 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57, 59, 60, 62, 68, 72, 73, 79, 80, 85, 86, 90, 91, 92, 94, 100, 101, 106, 108, 109, 113, 117]
+[PASS] explicit first killing level j*(10) — admissible=[6, 8], first_dead=950
+[PASS] n=10 killing comparison is exact and Cond_3 fails — bits=21600/21609
+SUMMARY: failures=3, theorem_R_rows=67, exact_WG_rows=68, DEb_levels=110, Cond3_failures=68, jstar10=950
+FAILED LABELS: ['all 110 levels j=8..117 have an exact W/G depth', 'all 68 Cond_3-failing levels are covered', 'certificate multiplicity range']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: 2-tail killing-level control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/renewal_obstruction.py --control kill_949
+[PASS] Mercator certificate supplies 120 digits — head=[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3]
+[PASS] corpus rational alpha bounds
+[PASS] Theorem R coefficient assembly — low=572/25, total=672/25
+[PASS] log2(3)<8/5 by powers
+[PASS] low-digit denominator step i=2
+[PASS] low-digit denominator step i=3
+[PASS] low-digit denominator step i=4
+[PASS] low-digit denominator step i=6
+[PASS] low-digit denominator step i=8
+[PASS] low-digit denominator step i=10
+[PASS] low-digit denominator step i=11
+[PASS] low-digit denominator step i=12
+[PASS] low-digit denominator step i=13
+[PASS] low-digit denominator step i=15
+[PASS] low-digit denominator step i=18
+[PASS] low-digit denominator step i=19
+[PASS] low-digit denominator step i=21
+[PASS] low-digit denominator step i=23
+[PASS] low-digit denominator step i=26
+[PASS] low-digit denominator step i=27
+[PASS] low-digit denominator step i=30
+[PASS] low-digit denominator step i=32
+[PASS] low-digit denominator step i=34
+[PASS] low-digit denominator step i=35
+[PASS] low-digit denominator step i=37
+[PASS] low-digit denominator step i=39
+[PASS] low-digit denominator step i=40
+[PASS] low-digit denominator step i=41
+[PASS] low-digit denominator step i=42
+[PASS] low-digit denominator step i=43
+[PASS] low-digit denominator step i=47
+[PASS] low-digit denominator step i=48
+[PASS] low-digit denominator step i=50
+[PASS] low-digit denominator step i=51
+[PASS] low-digit denominator step i=52
+[PASS] low-digit denominator step i=54
+[PASS] low-digit denominator step i=56
+[PASS] low-digit denominator step i=59
+[PASS] low-digit denominator step i=62
+[PASS] low-digit denominator step i=64
+[PASS] low-digit denominator step i=65
+[PASS] low-digit denominator step i=66
+[PASS] low-digit denominator step i=67
+[PASS] low-digit denominator step i=68
+[PASS] low-digit denominator step i=70
+[PASS] low-digit denominator step i=71
+[PASS] low-digit denominator step i=72
+[PASS] low-digit denominator step i=75
+[PASS] low-digit denominator step i=76
+[PASS] low-digit denominator step i=77
+[PASS] low-digit denominator step i=78
+[PASS] low-digit denominator step i=79
+[PASS] low-digit denominator step i=82
+[PASS] low-digit denominator step i=83
+[PASS] low-digit denominator step i=84
+[PASS] low-digit denominator step i=85
+[PASS] low-digit denominator step i=88
+[PASS] low-digit denominator step i=89
+[PASS] low-digit denominator step i=90
+[PASS] low-digit denominator step i=94
+[PASS] low-digit denominator step i=96
+[PASS] low-digit denominator step i=97
+[PASS] low-digit denominator step i=98
+[PASS] low-digit denominator step i=99
+[PASS] low-digit denominator step i=100
+[PASS] low-digit denominator step i=103
+[PASS] low-digit denominator step i=104
+[PASS] low-digit denominator step i=105
+[PASS] low-digit denominator step i=106
+[PASS] low-digit denominator step i=108
+[PASS] low-digit denominator step i=111
+[PASS] low-digit denominator step i=112
+[PASS] low-digit denominator step i=113
+[PASS] low-digit denominator step i=115
+[PASS] low-digit denominator step i=116
+[PASS] low-digit denominator step i=117
+[PASS] low-digit denominator step i=119
+[PASS] Theorem R reach row r=8 — actual=(194, 38), expected=(194, 38)
+[PASS] Theorem R reach row r=13 — actual=(147681, 69), expected=(147681, 69)
+[PASS] Theorem R reach row r=19 — actual=(73654234, 99), expected=(73654234, 99)
+[PASS] Theorem R reach row r=23 — actual=(5019736367, 121), expected=(5019736367, 121)
+[PASS] Theorem R reach row r=30 — actual=(63388013653003, 164), expected=(63388013653003, 164)
+[PASS] Theorem R reach row r=35 — actual=(44960941142528001, 195), expected=(44960941142528001, 195)
+[PASS] Theorem R never certifies an exact W/G refusal on j=8..117 — theorem=67, exact=68, unsound=[]
+[PASS] all 110 levels j=8..117 have an exact W/G depth — missing=[]
+[PASS] all 68 Cond_3-failing levels are covered — count=68
+[PASS] certificate multiplicity range — range=1..42
+[PASS] 2-tail obstruction prefix n=10 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=12 — A+2=25, admissible=[6, 8]
+[PASS] 2-tail obstruction prefix n=15 — A+2=57, admissible=[6, 8, 13]
+[PASS] 2-tail obstruction prefix n=20 — A+2=57, admissible=[6, 8, 13, 15, 16]
+[PASS] 2-tail obstruction prefix n=30 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28]
+[PASS] 2-tail obstruction prefix n=60 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57]
+[PASS] 2-tail obstruction prefix n=120 — A+2=57, admissible=[6, 8, 13, 15, 16, 19, 21, 23, 24, 27, 28, 30, 32, 35, 37, 43, 44, 45, 48, 52, 54, 56, 57, 59, 60, 62, 68, 72, 73, 79, 80, 85, 86, 90, 91, 92, 94, 100, 101, 106, 108, 109, 113, 117]
+[FAIL] explicit first killing level j*(10) — admissible=[6, 8], first_dead=950
+[PASS] n=10 killing comparison is exact and Cond_3 fails — bits=21600/21609
+SUMMARY: failures=1, theorem_R_rows=67, exact_WG_rows=68, DEb_levels=110, Cond3_failures=68, jstar10=950
+FAILED LABELS: ['explicit first killing level j*(10)']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Residue 3/2-threshold finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/residue_rate.py
+certified-prefix measurement: longest_low=5, longest_avg_below_3/2=5, longest_all_ones=5, minimum_G_bit_margin=7, G_failures=[]
+[PASS] independent 120-digit residue measurement
+period=(1, 2, 1, 2, 1, 2, 2), average=11/7, trace=127, determinant=-1, chi(2^7)=127
+[PASS] all-2 rate is greater than 2
+RESIDUE-THRESHOLD FINDING: average 11/7 exceeds 3/2, but the period transfer Perron root is below 2^7; repeated copies therefore eventually fail (G).
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Self-repairing-period control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/residue_rate.py --control self_repairing_period
+certified-prefix measurement: longest_low=5, longest_avg_below_3/2=5, longest_all_ones=5, minimum_G_bit_margin=7, G_failures=[]
+[PASS] independent 120-digit residue measurement
+period=(1, 2, 1, 2, 1, 2, 2, 2), average=13/8, trace=306, determinant=1, chi(2^8)=-12799
+[PASS] all-2 rate is greater than 2
+RESIDUE-THRESHOLD FINDING ABSENT
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Theorem-R certified-CF cap finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/renewal_cap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+low-precision renewal checker return code=0
+precision fields: certified_digits=74, levels_tested=64, status=pass, failures=[], commissioned_rows={8: (194, 38), 13: (147681, 69), 19: (73654234, 99), 23: (5019736367, 121), 30: (63388013653003, 164), 35: (44960941142528001, 195)}
+RENEWAL-CAP FINDING: the checker requested 120 digits but silently accepted 74 at the series cap, reduced its sweep to 64 levels, and returned zero.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Theorem-R planted length gate
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/renewal_cap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control repair_length_gate
+low-precision renewal checker return code=1
+precision fields: certified_digits=74, levels_tested=64, status=fail, failures=['certified only 74/120 digits'], commissioned_rows={8: (194, 38), 13: (147681, 69), 19: (73654234, 99), 23: (5019736367, 121), 30: (63388013653003, 164), 35: (44960941142528001, 195)}
+CONTROL: requiring all 120 requested digits rejects the truncated Theorem-R run.
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: H4 level-free mathematics
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/h4_exact.py
+[PASS] full K congruence (6, 8) — modulus exponent p_7=485
+[PASS] two exact block valuations (6, 8) — actual=(84,168), expected=(84,168)
+[PASS] unique b-height shape (6, 8) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 8) — actual=[(411, -1)]
+[PASS] last-term floor (6, 8) — floor=400, 2p_r=168
+[PASS] full K congruence (6, 9) — modulus exponent p_7=485
+[PASS] two exact block valuations (6, 9) — actual=(84,168), expected=(84,168)
+[PASS] unique b-height shape (6, 9) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 9) — actual=[(411, -1)]
+[PASS] last-term floor (6, 9) — floor=24157, 2p_r=168
+[PASS] full K congruence (8, 10) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 10) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 10) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 10) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 10) — floor=23672, 2p_r=2108
+[PASS] full K congruence (8, 11) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 11) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 11) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 11) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 11) — floor=99961, 2p_r=2108
+[PASS] full K congruence (8, 12) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 12) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 12) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 12) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 12) — floor=149415, 2p_r=2108
+[PASS] full K congruence (8, 13) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 13) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 13) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 13) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 13) — floor=276212, 2p_r=2108
+[PASS] actual (13,15) H4-false selector exception — A=190555, 3A=571665, q_j-2=10781272, floor=-301994
+[PASS] literal 1,200-seam low-tie census — formal=498, letter_valid=0, all_adjacent_pattern=True
+[PASS] low-slice u1=b branch is vacuous — E_tau=16785920, b=17087913
+SUMMARY: pairs=6, valuations=[(6, 8, 84, 168), (6, 9, 84, 168), (8, 10, 1054, 2108), (8, 11, 1054, 2108), (8, 12, 1054, 2108), (8, 13, 1054, 2108)], exception_A=190555, formal_ties=498, valid_ties=0, failures=0
+H4 EXACT LEG PASSED
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: H4 wrong-sign control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/h4_exact.py --control wrong_sign
+[PASS] full K congruence (6, 8) — modulus exponent p_7=485
+[FAIL] two exact block valuations (6, 8) — actual=(84,85), expected=(84,168)
+[PASS] unique b-height shape (6, 8) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 8) — actual=[(411, -1)]
+[PASS] last-term floor (6, 8) — floor=400, 2p_r=168
+[PASS] full K congruence (6, 9) — modulus exponent p_7=485
+[FAIL] two exact block valuations (6, 9) — actual=(84,85), expected=(84,168)
+[PASS] unique b-height shape (6, 9) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 9) — actual=[(411, -1)]
+[PASS] last-term floor (6, 9) — floor=24157, 2p_r=168
+[PASS] full K congruence (8, 10) — modulus exponent p_9=24727
+[FAIL] two exact block valuations (8, 10) — actual=(1054,1055), expected=(1054,2108)
+[PASS] unique b-height shape (8, 10) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 10) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 10) — floor=23672, 2p_r=2108
+[PASS] full K congruence (8, 11) — modulus exponent p_9=24727
+[FAIL] two exact block valuations (8, 11) — actual=(1054,1055), expected=(1054,2108)
+[PASS] unique b-height shape (8, 11) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 11) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 11) — floor=99961, 2p_r=2108
+[PASS] full K congruence (8, 12) — modulus exponent p_9=24727
+[FAIL] two exact block valuations (8, 12) — actual=(1054,1055), expected=(1054,2108)
+[PASS] unique b-height shape (8, 12) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 12) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 12) — floor=149415, 2p_r=2108
+[PASS] full K congruence (8, 13) — modulus exponent p_9=24727
+[FAIL] two exact block valuations (8, 13) — actual=(1054,1055), expected=(1054,2108)
+[PASS] unique b-height shape (8, 13) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 13) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 13) — floor=276212, 2p_r=2108
+[PASS] actual (13,15) H4-false selector exception — A=190555, 3A=571665, q_j-2=10781272, floor=-301994
+[PASS] literal 1,200-seam low-tie census — formal=498, letter_valid=0, all_adjacent_pattern=True
+[PASS] low-slice u1=b branch is vacuous — E_tau=16785920, b=17087913
+SUMMARY: pairs=6, valuations=[(6, 8, 84, 85), (6, 9, 84, 85), (8, 10, 1054, 1055), (8, 11, 1054, 1055), (8, 12, 1054, 1055), (8, 13, 1054, 1055)], exception_A=190555, formal_ties=498, valid_ties=0, failures=6
+FAILED LABELS: ['two exact block valuations (6, 8)', 'two exact block valuations (6, 9)', 'two exact block valuations (8, 10)', 'two exact block valuations (8, 11)', 'two exact block valuations (8, 12)', 'two exact block valuations (8, 13)']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: H4 false-uniformity control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/h4_exact.py --control exception_uniform
+[PASS] full K congruence (6, 8) — modulus exponent p_7=485
+[PASS] two exact block valuations (6, 8) — actual=(84,168), expected=(84,168)
+[PASS] unique b-height shape (6, 8) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 8) — actual=[(411, -1)]
+[PASS] last-term floor (6, 8) — floor=400, 2p_r=168
+[PASS] full K congruence (6, 9) — modulus exponent p_7=485
+[PASS] two exact block valuations (6, 9) — actual=(84,168), expected=(84,168)
+[PASS] unique b-height shape (6, 9) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 9) — actual=[(411, -1)]
+[PASS] last-term floor (6, 9) — floor=24157, 2p_r=168
+[PASS] full K congruence (8, 10) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 10) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 10) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 10) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 10) — floor=23672, 2p_r=2108
+[PASS] full K congruence (8, 11) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 11) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 11) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 11) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 11) — floor=99961, 2p_r=2108
+[PASS] full K congruence (8, 12) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 12) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 12) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 12) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 12) — floor=149415, 2p_r=2108
+[PASS] full K congruence (8, 13) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 13) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 13) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 13) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 13) — floor=276212, 2p_r=2108
+[FAIL] actual (13,15) H4-false selector exception — A=190555, 3A=571665, q_j-2=10781272, floor=-301994
+[PASS] literal 1,200-seam low-tie census — formal=498, letter_valid=0, all_adjacent_pattern=True
+[PASS] low-slice u1=b branch is vacuous — E_tau=16785920, b=17087913
+SUMMARY: pairs=6, valuations=[(6, 8, 84, 168), (6, 9, 84, 168), (8, 10, 1054, 2108), (8, 11, 1054, 2108), (8, 12, 1054, 2108), (8, 13, 1054, 2108)], exception_A=190555, formal_ties=498, valid_ties=0, failures=1
+FAILED LABELS: ['actual (13,15) H4-false selector exception']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: H4 invalid-tie control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/h4_exact.py --control admit_invalid_ties
+[PASS] full K congruence (6, 8) — modulus exponent p_7=485
+[PASS] two exact block valuations (6, 8) — actual=(84,168), expected=(84,168)
+[PASS] unique b-height shape (6, 8) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 8) — actual=[(411, -1)]
+[PASS] last-term floor (6, 8) — floor=400, 2p_r=168
+[PASS] full K congruence (6, 9) — modulus exponent p_7=485
+[PASS] two exact block valuations (6, 9) — actual=(84,168), expected=(84,168)
+[PASS] unique b-height shape (6, 9) — actual=[(358, -1)]
+[PASS] unique b+p_r height shape (6, 9) — actual=[(411, -1)]
+[PASS] last-term floor (6, 9) — floor=24157, 2p_r=168
+[PASS] full K congruence (8, 10) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 10) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 10) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 10) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 10) — floor=23672, 2p_r=2108
+[PASS] full K congruence (8, 11) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 11) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 11) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 11) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 11) — floor=99961, 2p_r=2108
+[PASS] full K congruence (8, 12) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 12) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 12) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 12) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 12) — floor=149415, 2p_r=2108
+[PASS] full K congruence (8, 13) — modulus exponent p_9=24727
+[PASS] two exact block valuations (8, 13) — actual=(1054,2108), expected=(1054,2108)
+[PASS] unique b-height shape (8, 13) — actual=[(16265, -1)]
+[PASS] unique b+p_r height shape (8, 13) — actual=[(16930, -1)]
+[PASS] last-term floor (8, 13) — floor=276212, 2p_r=2108
+[PASS] actual (13,15) H4-false selector exception — A=190555, 3A=571665, q_j-2=10781272, floor=-301994
+[FAIL] literal 1,200-seam low-tie census — formal=498, letter_valid=498, all_adjacent_pattern=True
+[PASS] low-slice u1=b branch is vacuous — E_tau=16785920, b=17087913
+SUMMARY: pairs=6, valuations=[(6, 8, 84, 168), (6, 9, 84, 168), (8, 10, 1054, 2108), (8, 11, 1054, 2108), (8, 12, 1054, 2108), (8, 13, 1054, 2108)], exception_A=190555, formal_ties=498, valid_ties=498, failures=1
+FAILED LABELS: ['literal 1,200-seam low-tie census']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Adjacent-window mathematics
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/delta_exact.py
+[PASS] race constant gamma(1+gamma)-1 — value=18919/100
+[PASS] post-substitution log coefficient — value=2516227/1000
+[PASS] assembled constants — before=10153/5, total=203863/100
+[PASS] Fibonacci endpoint — F_27=196418, 2^17=131072
+[PASS] monotonicity certificate — 4c=2516227/250
+[PASS] Delta endpoint clears target — f(2^17)=20721511/1000, target=20000
+[PASS] self-contained S2 exact replacement — ln2 in (32739453941/47233105920,556571437717/802962800640)
+[PASS] exact +3 F0 endpoint distinguishes obsolete +2 — obsolete=16<17, exact=32>=17
+[PASS] two seam-width cases — edges=59980/3, 9996
+[PASS] seam endpoint constants
+SUMMARY: q_coefficient=18919/100, d_coefficient=2516227/1000, constant=203863/100, endpoint=20721511/1000, failures=0
+DELTA EXACT LEG PASSED
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Delta strengthened-target control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/delta_exact.py --control target_21000
+[PASS] race constant gamma(1+gamma)-1 — value=18919/100
+[PASS] post-substitution log coefficient — value=2516227/1000
+[PASS] assembled constants — before=10153/5, total=203863/100
+[PASS] Fibonacci endpoint — F_27=196418, 2^17=131072
+[PASS] monotonicity certificate — 4c=2516227/250
+[FAIL] Delta endpoint clears target — f(2^17)=20721511/1000, target=21000
+[PASS] self-contained S2 exact replacement — ln2 in (32739453941/47233105920,556571437717/802962800640)
+[PASS] exact +3 F0 endpoint distinguishes obsolete +2 — obsolete=16<17, exact=32>=17
+[PASS] two seam-width cases — edges=59980/3, 9996
+[PASS] seam endpoint constants
+SUMMARY: q_coefficient=18919/100, d_coefficient=2516227/1000, constant=203863/100, endpoint=20721511/1000, failures=1
+FAILED LABELS: ['Delta endpoint clears target']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: F0 obsolete-plus2 control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/delta_exact.py --control pretend_plus2_exact
+[PASS] race constant gamma(1+gamma)-1 — value=18919/100
+[PASS] post-substitution log coefficient — value=2516227/1000
+[PASS] assembled constants — before=10153/5, total=203863/100
+[PASS] Fibonacci endpoint — F_27=196418, 2^17=131072
+[PASS] monotonicity certificate — 4c=2516227/250
+[PASS] Delta endpoint clears target — f(2^17)=20721511/1000, target=20000
+[PASS] self-contained S2 exact replacement — ln2 in (32739453941/47233105920,556571437717/802962800640)
+[FAIL] exact +3 F0 endpoint distinguishes obsolete +2 — obsolete=16<17, exact=32>=17
+[PASS] two seam-width cases — edges=59980/3, 9996
+[PASS] seam endpoint constants
+SUMMARY: q_coefficient=18919/100, d_coefficient=2516227/1000, constant=203863/100, endpoint=20721511/1000, failures=1
+FAILED LABELS: ['exact +3 F0 endpoint distinguishes obsolete +2']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Fixed-horizon mathematics
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/fixed_exact.py
+[PASS] minimal fixed-horizon row m=2 — (k,J)=(18,29), expected=(18, 29)
+[PASS] strict k_m endpoint m=2
+[PASS] minimal fixed-horizon row m=3 — (k,J)=(22,36), expected=(22, 36)
+[PASS] strict k_m endpoint m=3
+[PASS] minimal fixed-horizon row m=4 — (k,J)=(26,43), expected=(26, 43)
+[PASS] strict k_m endpoint m=4
+[PASS] minimal fixed-horizon row m=5 — (k,J)=(30,49), expected=(30, 49)
+[PASS] strict k_m endpoint m=5
+[PASS] minimal fixed-horizon row m=6 — (k,J)=(34,56), expected=(34, 56)
+[PASS] strict k_m endpoint m=6
+[PASS] minimal fixed-horizon row m=7 — (k,J)=(38,63), expected=(38, 63)
+[PASS] strict k_m endpoint m=7
+[PASS] minimal fixed-horizon row m=8 — (k,J)=(42,70), expected=(42, 70)
+[PASS] strict k_m endpoint m=8
+[PASS] m=2 specialization identities — T/B/C=18919/100, 2516227/1000, 120449/50
+[PASS] m=3 specialization identities — T/B/C=2528527/1000, 336294091/10000, 16098367/500
+[PASS] adjacent C5 endpoint — value=699092/125
+[PASS] two-step C6 endpoint — value=1382635079/1250
+[PASS] adjacent determinant gcd rows — rows={1: 1, 2: 1, 3: 1}
+[PASS] two-step determinant gcd rows — rows={2: 1, 3: 1, 5: 1}
+[PASS] uniform k_m/J_m envelopes m=2..200 — failures=[]
+[PASS] Fibonacci induction leg m=2..200 — failures=[]
+[PASS] tail-continuant gcd census — coprime=41/62
+[PASS] nonautomatic tail-gcd witnesses — witnesses={(1, 2, 1): (4, 5), (2, 2, 2): (12, 455), (1, 2, 1, 2): (11, 23)}
+[PASS] actual prefix anchor (21, 23) — row=(21, 23, (9, 2), 2, True, True, 1)
+[PASS] actual prefix anchor (24, 27) — row=(24, 27, (7, 1, 1), 2, True, True, 1)
+SUMMARY: adjacent_endpoint=699092/125, two_step_endpoint=1382635079/1250, tail_coprime=41/62, anchors=[(21, 23, (9, 2), 2, True, True, 1), (24, 27, (7, 1, 1), 2, True, True, 1)], failures=0
+FIXED-HORIZON EXACT LEG PASSED
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Fixed-horizon undercut-k control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/fixed_exact.py --control undercut_k3
+[PASS] minimal fixed-horizon row m=2 — (k,J)=(18,29), expected=(18, 29)
+[PASS] strict k_m endpoint m=2
+[FAIL] minimal fixed-horizon row m=3 — (k,J)=(22,36), expected=(21, 36)
+[PASS] strict k_m endpoint m=3
+[PASS] minimal fixed-horizon row m=4 — (k,J)=(26,43), expected=(26, 43)
+[PASS] strict k_m endpoint m=4
+[PASS] minimal fixed-horizon row m=5 — (k,J)=(30,49), expected=(30, 49)
+[PASS] strict k_m endpoint m=5
+[PASS] minimal fixed-horizon row m=6 — (k,J)=(34,56), expected=(34, 56)
+[PASS] strict k_m endpoint m=6
+[PASS] minimal fixed-horizon row m=7 — (k,J)=(38,63), expected=(38, 63)
+[PASS] strict k_m endpoint m=7
+[PASS] minimal fixed-horizon row m=8 — (k,J)=(42,70), expected=(42, 70)
+[PASS] strict k_m endpoint m=8
+[PASS] m=2 specialization identities — T/B/C=18919/100, 2516227/1000, 120449/50
+[PASS] m=3 specialization identities — T/B/C=2528527/1000, 336294091/10000, 16098367/500
+[PASS] adjacent C5 endpoint — value=699092/125
+[PASS] two-step C6 endpoint — value=1382635079/1250
+[PASS] adjacent determinant gcd rows — rows={1: 1, 2: 1, 3: 1}
+[PASS] two-step determinant gcd rows — rows={2: 1, 3: 1, 5: 1}
+[PASS] uniform k_m/J_m envelopes m=2..200 — failures=[]
+[PASS] Fibonacci induction leg m=2..200 — failures=[]
+[PASS] tail-continuant gcd census — coprime=41/62
+[PASS] nonautomatic tail-gcd witnesses — witnesses={(1, 2, 1): (4, 5), (2, 2, 2): (12, 455), (1, 2, 1, 2): (11, 23)}
+[PASS] actual prefix anchor (21, 23) — row=(21, 23, (9, 2), 2, True, True, 1)
+[PASS] actual prefix anchor (24, 27) — row=(24, 27, (7, 1, 1), 2, True, True, 1)
+SUMMARY: adjacent_endpoint=699092/125, two_step_endpoint=1382635079/1250, tail_coprime=41/62, anchors=[(21, 23, (9, 2), 2, True, True, 1), (24, 27, (7, 1, 1), 2, True, True, 1)], failures=1
+FAILED LABELS: ['minimal fixed-horizon row m=3']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Tail-gcd overclaim control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/fixed_exact.py --control all_tails_coprime
+[PASS] minimal fixed-horizon row m=2 — (k,J)=(18,29), expected=(18, 29)
+[PASS] strict k_m endpoint m=2
+[PASS] minimal fixed-horizon row m=3 — (k,J)=(22,36), expected=(22, 36)
+[PASS] strict k_m endpoint m=3
+[PASS] minimal fixed-horizon row m=4 — (k,J)=(26,43), expected=(26, 43)
+[PASS] strict k_m endpoint m=4
+[PASS] minimal fixed-horizon row m=5 — (k,J)=(30,49), expected=(30, 49)
+[PASS] strict k_m endpoint m=5
+[PASS] minimal fixed-horizon row m=6 — (k,J)=(34,56), expected=(34, 56)
+[PASS] strict k_m endpoint m=6
+[PASS] minimal fixed-horizon row m=7 — (k,J)=(38,63), expected=(38, 63)
+[PASS] strict k_m endpoint m=7
+[PASS] minimal fixed-horizon row m=8 — (k,J)=(42,70), expected=(42, 70)
+[PASS] strict k_m endpoint m=8
+[PASS] m=2 specialization identities — T/B/C=18919/100, 2516227/1000, 120449/50
+[PASS] m=3 specialization identities — T/B/C=2528527/1000, 336294091/10000, 16098367/500
+[PASS] adjacent C5 endpoint — value=699092/125
+[PASS] two-step C6 endpoint — value=1382635079/1250
+[PASS] adjacent determinant gcd rows — rows={1: 1, 2: 1, 3: 1}
+[PASS] two-step determinant gcd rows — rows={2: 1, 3: 1, 5: 1}
+[PASS] uniform k_m/J_m envelopes m=2..200 — failures=[]
+[PASS] Fibonacci induction leg m=2..200 — failures=[]
+[FAIL] tail-continuant gcd census — coprime=41/62
+[PASS] nonautomatic tail-gcd witnesses — witnesses={(1, 2, 1): (4, 5), (2, 2, 2): (12, 455), (1, 2, 1, 2): (11, 23)}
+[PASS] actual prefix anchor (21, 23) — row=(21, 23, (9, 2), 2, True, True, 1)
+[PASS] actual prefix anchor (24, 27) — row=(24, 27, (7, 1, 1), 2, True, True, 1)
+SUMMARY: adjacent_endpoint=699092/125, two_step_endpoint=1382635079/1250, tail_coprime=41/62, anchors=[(21, 23, (9, 2), 2, True, True, 1), (24, 27, (7, 1, 1), 2, True, True, 1)], failures=1
+FAILED LABELS: ['tail-continuant gcd census']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: H4 attribution + obstruction-scope findings
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/source_fidelity.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+H4 attribution: page_six=True, checker_six=False, page_498/1200=True, checker_498/1200=False
+obstruction scope: unqualified_statement=True, proof_has_358_qualifier=True, uniform_chain_present=True, A=359,q=1 gives 1/361<1/360=True
+SOURCE-FIDELITY FINDINGS: the H4 page attributes six valuation pairs and a 498/1200 census to a checker that carries neither surface, and the obstruction's unqualified finite-prefix sentence is proved only under the stated <=358 digit bound.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: H4 attribution planted repair
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/source_fidelity.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control repair_h4_description
+H4 attribution: page_six=False, checker_six=False, page_498/1200=False, checker_498/1200=False
+obstruction scope: unqualified_statement=True, proof_has_358_qualifier=True, uniform_chain_present=True, A=359,q=1 gives 1/361<1/360=True
+SOURCE-FIDELITY FINDING SET ABSENT AFTER PLANTED SOURCE REPAIR
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Obstruction statement planted qualifier
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/source_fidelity.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control qualify_obstruction
+H4 attribution: page_six=True, checker_six=False, page_498/1200=True, checker_498/1200=False
+obstruction scope: unqualified_statement=False, proof_has_358_qualifier=True, uniform_chain_present=True, A=359,q=1 gives 1/361<1/360=True
+SOURCE-FIDELITY FINDING SET ABSENT AFTER PLANTED SOURCE REPAIR
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: DE(b) missing-gate finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/certificate_gate.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+mutated checker return code=0
+central fields: levels_with_a_certifying_depth=0, NONE_count=110, all_levels_certified=False, uncovered_levels_all_certified=False, status=pass, failures=[]
+CERTIFICATE-GATE FINDING: all 110 certificates were erased, yet the target checker still returned zero and printed pass.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: DE(b) planted gate repair
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/certificate_gate.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control repair_gate
+mutated checker return code=1
+central fields: levels_with_a_certifying_depth=0, NONE_count=110, all_levels_certified=False, uncovered_levels_all_certified=False, status=fail, failures=['central DE(b) certificate failed: missing=[8, 9, 10, 11, 12], undecided=[]']
+CONTROL: adding the missing central gate rejects the all-certificates-erased mutation.
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Certified-CF cap-truncation finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/certified_cap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+low-precision checker return code=0
+precision fields: certified_digits=12, j_range=[8, 9], levels_tested=2, status=pass, failures=[]
+CERTIFIED-CAP FINDING: the bracket routine returned only 12/120 digits at its cap and the driver silently certified only levels 8..9 while still returning zero.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Certified-CF planted length gate
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot4/certified_cap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control repair_length_gate
+low-precision checker return code=1
+precision fields: certified_digits=12, j_range=[8, 9], levels_tested=2, status=fail, failures=['certified only 12/120 digits']
+CONTROL: requiring 120 digits rejects the cap-truncated certificate.
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+LOT4 HARNESS PASSED: 9/9 independent/finding legs passed and 16/16 planted controls/repairs flipped to nonzero.
+HARNESS_COMMAND_RETURN=0

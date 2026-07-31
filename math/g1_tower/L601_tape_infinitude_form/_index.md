@@ -58,7 +58,8 @@ statement: |
   reduction. [map: T]
 status: proved
 tier: 0
-depends_on: [L527, L577, L379]
+lean: Collatz.L601.claim
+depends_on: [L527, L529, L577, L379]
 created: 2026-07-30T05:50:00Z
 updated: 2026-07-30T15:57:27Z
 ---

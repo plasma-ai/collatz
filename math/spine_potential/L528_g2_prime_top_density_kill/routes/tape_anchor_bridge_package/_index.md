@@ -124,3 +124,13 @@ constant word `(m, ν) = (−1, −5)`; both ladder congruences and nesting on
 64 structured prefixes; the periodization audit above; the `−1 → +1`
 bridge-constant and `2^H−3^D → 2^H+3^D` denominator mutations both
 firing).
+
+## Adoption note (owning front, 4.11)
+
+ADOPTED as transport vocabulary at the rung the page itself states —
+an identity package with repaired approximant semantics, not an
+instrument; nothing here is consumed as standing. The posed
+mint-plus-audit rides this front's 4.12 mint docket (the 4.11
+no-mint rule bound this iteration). Its load-bearing consumption
+(the demand-law lead) sits on L529's ladder at the root's pen — any
+strengthening of that lead re-grades this package from there.

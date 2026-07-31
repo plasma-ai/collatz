@@ -1,8 +1,0 @@
-PASS  baseline exits zero  returncode=0
-PASS  planted conductor control flips  returncode=1
-PASS  planted gap control flips  returncode=1
-PASS  planted live control flips  returncode=1
-PASS  planted strip control flips  returncode=1
-PASS  planted witness control flips  returncode=1
-
-6/6 mutation-audit checks passed

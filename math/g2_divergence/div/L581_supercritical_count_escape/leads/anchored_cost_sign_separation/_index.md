@@ -1,32 +1,35 @@
 ---
 name: g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation
 desc: |
-  Lead (sign audit): the anchored cost Z asks the same 2-adic
-  question on both lanes with opposite targets — Z+ = 0 iff
-  3^{O_a} = -1 mod 2^{d_a} (impossible at depth >= 3, since -1 is
-  not in <3>), while the mirror's Z- = 0 iff 3^{O_a} = +1 (the group
-  identity, generic). So the Z-FLOOR is plus-only by a proved group
-  fact, and the diagonal exposure statement is sign-blind (holds
-  verbatim on 3n-1) — it can wall routes but never join a kill that
-  must consume L321's plus-only obstruction.
+  Lead (sign audit): at finite-depth late anchors the anchored cost
+  Z asks the same 2-adic question on both lanes with opposite
+  targets — Z+ = 0 iff 3^{O_a} = -1 mod 2^{d_a} (impossible at depth
+  >= 3, since -1 is not in <3>), while the mirror's Z- = 0 iff
+  3^{O_a} = +1 (the group identity, generic). So the Z-FLOOR is
+  plus-only by a proved group fact, and the diagonal exposure
+  statement is sign-blind (holds verbatim on 3n-1) — it can wall
+  routes but cannot by itself supply the sign distinction a kill
+  consuming L321's plus-only obstruction needs. Repaired at 4.11
+  (see the verification record).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:35:00Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-30T22:04:49Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation
 
 [[g2_divergence/div/L581_supercritical_count_escape/leads/_index|..]]
 
-[[g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/evidence/_index|evidence/]]: Two-lane census at the pinned range (seeds to 4001, 48 steps): on
-the plus lane zero deep (d >= 3) zero-cost late cells with zero
-identity/run failures; on the mirror lane thousands of zero-cost
-deep cells, every one at 3^{O_a} = +1 mod 2^{d_a}; the group
-certificate (-1 never in <3> mod 2^d, 3 <= d <= 12; +1 always);
-the exceptionless depth-3 parity mechanism in both directions.
-Standard library only.
+[[g2_divergence/div/L581_supercritical_count_escape/leads/anchored_cost_sign_separation/evidence/_index|evidence/]]: Two-lane census at the pinned range (seeds to 4001, 48 steps; the
+mirror census skips the fixed point seed 1, whose mirror depth is
+infinite): on the plus lane zero deep (d >= 3) zero-cost late
+cells with zero identity/run failures; on the mirror lane
+thousands of zero-cost deep cells, every one at
+3^{O_a} = +1 mod 2^{d_a}; the group certificate (-1 never in <3>
+mod 2^d, 3 <= d <= 12; +1 always); the exceptionless depth-3
+parity mechanism in both directions. Standard library only.
 
 ***
 
@@ -55,7 +58,12 @@ structure of <3> in (Z/2^d)^*.
 
 ## Statement (the separation)
 
-For every n and every a >= bitlen(n), on each lane: the descending run
+For every n and every a >= bitlen(n) with d_a < ∞ — the finite-depth
+hypothesis is load-bearing: on the mirror lane it excludes exactly the
+fixed point x_a = 1, where d_a = v_2(0) = +∞ and neither the
+length-d_a run nor the modulus 2^{d_a} is defined (the census leg
+skips that orbit; see the verification record) — on each lane: the
+descending run
 is all-odd of length exactly d_a (RL1; RL1's argument with DL-2's twin
 clause on the mirror), n < 2^a gives bit_{a+s}(q_a) = bit_s(z_a) for
 s < d_a, and the lane enters only through x_a's own form:
@@ -81,17 +89,25 @@ plus floor is free; the mirror floor collapses — for that reason alone.
 | statement | currency | total budget | sign character |
 |---|---|---|---|
 | diagonal exposure (EXPOSURE-INERT) | diagonal | popcount(n), bounded | sign-blind: e_N = bit_N(n) holds verbatim on the mirror |
-| Z-FLOOR (Z+ >= 1 per deep run) | anchored | unbounded | sign-sensitive, by the separation above |
+| Z-FLOOR (Z+ >= 1 per deep run) | anchored | unbounded exactly on orbits with infinitely many deep anchors (no inventory theorem here) | sign-sensitive, by the separation above |
 
-Two rulings: (1) the sign-blind half is the half that walls BW-EXPOSE —
-legitimate, a negative result may be sign-blind, but a statement true
-verbatim on 3n-1 can never be a component of any KILL, since it cannot
-consume L321's plus-only obstruction; (2) the sign-sensitive half is
-the half with unbounded budget, so any reactivation of the insurance
-program on
-[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]]
-must build on Z+, and it now has a PROVED reason why Z+ is plus-only
-rather than an assumption that it is. The weight duty (the currency
+Two rulings, scoped: (1) the sign-blind half is the half that walls
+BW-EXPOSE — legitimate, a negative result may be sign-blind — and a
+statement true verbatim on 3n-1 cannot BY ITSELF supply the sign
+distinction, so it can never alone consume L321's plus-only
+obstruction; it may still ride in a kill as a component beside a
+sign-sensitive premise (the interpreted-c fence of
+[[wall/sign_datum/L146_additive_sign_datum/_index|L146]]: a sign-blind
+arithmetic theorem may attach through an oriented diagram conjunct),
+so no categorical component ban follows; (2) the sign-sensitive half
+is the one with a per-deep-cell floor — its total budget is unbounded
+exactly on orbits with infinitely many deep anchors, an inventory
+nothing here proves — so Z+ is the currency of the two that CAN carry
+a reactivation of the insurance program on
+[[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]],
+with a PROVED reason why it is plus-only rather than an assumption
+that it is — not a proved necessity that every reactivation build on
+it. The weight duty (the currency
 must not be a reparametrization of the occupancy obligation) is
 recorded on that door beside this note.
 
@@ -102,3 +118,32 @@ the mirror's divergence-only FLOOR analogue is true or false; no claim
 that Z+ >= 1 per deep run funds anything (the finite-word fence and its
 LATE-PHASE-COMPLETION gap are untouched). The separators L260/L261
 (tier 2) and L321 (tier 1) remain the price.
+
+## Verification record (4.11)
+
+Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
+verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7), jointly
+with
+[[g2_divergence/div/L581_supercritical_count_escape/leads/diagonal_exposure_wall/_index|diagonal_exposure_wall]];
+this page is repaired to the surviving core. Defects found here:
+
+- the separation quantified over every late anchor on both lanes
+  without a finite-depth hypothesis, and is undefined at the mirror
+  fixed point x = 1 (d_a = v_2(0) = +∞), which the census leg
+  silently skips — the hypothesis is now stated;
+- the currency table's unqualified "unbounded" total-budget entry
+  omitted the required infinite deep-anchor inventory — re-scoped
+  above;
+- the categorical rulings ("can never be a component of any KILL";
+  "any reactivation must build on Z+") over-entailed: sign-blindness
+  bars a statement from supplying the sign distinction ALONE, not
+  from joining a kill beside a sign-sensitive premise (L146's
+  interpreted-c fence), and the currency comparison proves no
+  necessity — re-scoped above.
+
+Survives: both signed cost formulas and both iff statements at
+finite-depth late anchors; the group asymmetry (-1 not in <3> mod 2^d
+for d >= 3, +1 the identity); the exceptionless plus floor at depth
+>= 3; the depth-3 even-O_a mirror criterion in both directions; and
+both finite censuses on their finite-depth domain. Both frozen
+evidence legs reran byte-identically for the steward.
