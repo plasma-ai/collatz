@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T14:17:28Z
+updated: 2026-07-31T17:22:40Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -126,6 +126,16 @@ FALSE beyond 64 bits (exact witness at d = 5); Bugeaud-Laurent
 Theorem 3 gives a certified per-prefix cap but retains log(m),
 hence no offset-uniform polylog law.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/import_triviality_frontier/_index|import_triviality_frontier/]]: The triviality frontier for counting-shaped analytic imports at
+S-unit conductors, term-matched to published theorems at primitive
+conductors: per-factor Burgess is the deepest published
+selection-shaped control and still dies strictly before the deep
+regime at every recorded rung; the p_max^(1/4) display is refuted
+at mixed cells and the corrected bar is lower, so the import bar
+strengthens.  Carries the generic-demand refutation record: 330
+distinct argmin exponents over the 475 exact Zone-II heads at
+(27,17), one ladder-union hit.  Lead language throughout.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
 recurrences as step data. The fan closed form determines the
 transported twist from the determinant mode alone (no discrete
@@ -200,6 +210,16 @@ Korobov's, all equidistribution (enemy direction). The one pointwise
 repulsion species at theorem level is the p-adic two-log floor
 (Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/r_shadow_law/_index|r_shadow_law/]]: Exact structure on the three-field transport coordinate of
+anchor_transport_inventory: the shadow residue obeys
+r = -u * D^{-1} (mod D_prev); the offset-fixing replica shift acts
+on it by multiplicative rotation; the q = D_prev label family is
+the fiber-rigid zero-section and carries 3 of 4 witness minimal
+anchors at the base rung; value windows at one rung are r-windows
+at the next through a unit multiplier.  One-line proofs each,
+exhaustively verified over all 61,380 service cells.  Lead
+language throughout.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/relation_desert_reformulation/_index|relation_desert_reformulation/]]: Reformulation lead: the order import's dominant case is equivalent
 (candidate-proof, two-sided, loss O(log^2 M)) to a relation-lattice
 desert at M_pi -- no short relation 2^a 3^b == 1 mod M_pi off the
@@ -229,6 +249,15 @@ circular as exact identities, and the measured binding structure
 (membership dead at two pairs, lift alone binding at the
 anchor-perfect pairs). Kills the cocycle-repulsion opener; the
 windowed-minimum door itself stays open. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside the budget-reach lemma of
+anchor_transport_inventory: the per-slab supply cap (at most
+2|Lambda| offsets per lift-bit slab carry any anchor, for every
+selection functional; exactly 28/1705 per slab at (19,12)) and
+the covering cardinality/height floors (>= P/W anchors;
+bounded-exponent families exponentially tall).  They close
+bounded and scale-matched selection; the surviving shape is
+full-density described selection.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
 Open lead: five recorded candidates together arm most of the windowed-minimum

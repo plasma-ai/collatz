@@ -156,14 +156,30 @@ and protect a >= $25 REVIEW tail; at width 5 (~$80 SURVEY) that does NOT
 fit $110 — either the filing pass moves to a grade-only follow-on
 iteration (the proven pattern) or the fan-out poll cadence gets leaner.
 
-## Filing-first iteration pricing (calibration point)
+## Filing-first iteration pricing (calibration point, twice measured)
 
 A no-fan-out filing iteration (SURVEY verify-only + EXPERIMENT under a
 $12 hard cap + REVIEW authoring four corpus filings) runs well under
 the $110 iteration cap — the REVIEW seat comfortably carries four
 pages plus evidence adaptation plus ledger work when no fresh grading
-backlog competes for it. The proven cadence stands: heavy fan-out and
-heavy filing do not share an iteration.
+backlog competes for it. Second measurement, full recorded shape:
+PREPARE 5.47 / SYNC 0.60 / PLAN 3.61 / SURVEY 3.70 verify-only /
+EXPERIMENT 6.43 (a $12 HARD cap honored with wide margin — staging
+four evidence drivers from surviving records is cheap) / REVIEW ~15–17
+(four filings + a gate evaluation + gates) / COMMIT ~6.5: iteration
+~$42–45, roughly 40% of a fan-out iteration. The proven cadence
+stands: heavy fan-out and heavy filing do not share an iteration.
+
+## Detached-line scratch purge and reconstruction (observed; expect it)
+
+The per-iteration scratch purge can hit tmp/experiment source dirs
+between iterations; the detached codex line, given the manifest,
+reconstructed the named source directories from the node's immutable
+session record and re-derived every number fresh — treat surviving
+directory NAMES as unreliable and figures as authoritative only when
+recomputed. The staging manifest (source sections + exact figures per
+filing) is what makes that reconstruction cheap; keep building one at
+SURVEY on every filing pass.
 
 ## EXPERIMENT source-restore mechanic (observed; reuse)
 
@@ -182,10 +198,15 @@ Graded ledger current in memory/leads.md through the non-lift selection
 sweep (S-rows; 1 worth-a-node: S-1 nonlift_congruence_cover, survived an
 exact full-period probe at its second rung, demand layer re-posed
 special-family-only after the generic law died on 475 exact argmins).
-The non-lift hatch pose is CONSUMED. FILING DEBT FD-1..FD-4 stands
-DECLARED (S-1 route filing; S-2/S-10 floors and S-6 r-shadow fold beside
-anchor_transport_inventory under the parent's dedupe directive A338F812;
-S-11's corrected import bar) — a filing-first iteration clears it; R-1's
+The non-lift hatch pose is CONSUMED. FILING DEBT FD-1..FD-4 CLEARED:
+routes/nonlift_congruence_cover + leads/selection_independent_floors +
+leads/r_shadow_law + leads/import_triviality_frontier all on L568,
+evidence mains green, dedupe directive A338F812 honored; the S-11
+"all 88 cells" figure superseded by the reproducible 80/88-aggregate /
+88/88-structural pair (same verdict, mixed term indispensable). Q-7's
+gate evaluated NOT MET (ess tree lemma self-labels tier-0 candidate
+awaiting audit; no committed injectivity-enumeration leg) — deferral on
+the row with two cheap flip conditions to re-check each PREPARE. R-1's
 corpus deferral is recorded with reason (engine never delivered
 runnable). Queued poses standing, preference order: (i) P-2×P-5
 synthesis (deep-regime N^II bound); then the survey's own unprobed kill
