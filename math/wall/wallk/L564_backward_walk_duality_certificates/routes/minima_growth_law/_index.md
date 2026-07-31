@@ -3,22 +3,29 @@ name: wall/wallk/L564_backward_walk_duality_certificates/routes/minima_growth_la
 desc: |
   Open route: the 3-adic Lower Bound Hypothesis — off-stem census
   minima grow at the average gap, min rep >= tau^(-C') (3/2)^tau,
-  the exact mirror of Rozier's published LBH, with the certified
-  threshold pair at the equidistribution edge ((3/2)^55 = 4.84e9
-  vs 5e9). Probe legs: c'(tau) boundedness on the committed
-  table, one-defect/F1 closed forms with the balancing, the
-  Berg–Krüppel model vs the 52-row table. An ansatz import, not
-  a proof import.
+  the exact mirror of Rozier's published LBH. Probe legs: c'(tau)
+  boundedness, one-defect/F1 closed forms with the balancing, the
+  Berg–Krüppel model vs the 52-row table. An ansatz import, not a
+  proof import. Leg 1 ran integer-exact: BOUNDED-TREND through
+  tau = 61 (the C=1 envelope holds at every certified depth);
+  legs 2-3 unrun.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-07-31T09:20:00Z
+updated: 2026-07-31T11:33:05Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates/routes/minima_growth_law
 
 [[wall/wallk/L564_backward_walk_duality_certificates/routes/_index|..]]
+
+[[wall/wallk/L564_backward_walk_duality_certificates/routes/minima_growth_law/evidence/_index|evidence/]]: Leg-1 evidence: the fresh exact off-stem census driver
+(run_census.py, analyze.py) with its pre-registered classifier
+(FORMULATION.md), certified minima and c'(tau) through tau = 61
+(deepening_verdict.json, cprime_table_deepening.txt,
+breadth_verdict.json) — the BOUNDED-TREND record behind the
+route's leg-1 block.
 
 ***
 
@@ -97,6 +104,22 @@ its simplest stratum's difficulty at the other prime.
    table: a falsifiable predicted curve even unbridged; the uniformity
    leg files heuristic-until-bridged, exactly as Wirsching files his
    conjectures.
+
+**Leg-1 record (integer-exact, finite; lead language).** The census was
+freshly recomputed — never read from the committed table — to threshold
+5e9 / depth 56 and then 1e11 / depth 70 (evidence/: FORMULATION.md
+pre-registers the finite classifier before computation; run_census.py +
+analyze.py; deepening_verdict.json + cprime_table_deepening.txt). Exact
+off-stem minima certified for every 2 <= tau <= 61 (m_54 = 971,546,410
+is the first depth past the committed 2..53; m_61 = 79,985,151,334);
+every certified row satisfies the pre-registered integer-exact C=1
+envelope m_tau 2^tau tau >= 3^tau; and c'(tau) on 55..61 ranges
+approximately -0.315..0.031 against the known high point
+c'(54) ~ 0.301, with no upward record drift — the pre-registered
+verdict is BOUNDED-TREND at range 61. The ansatz as posed survives its
+cheapest trend killer. This is finite backward-census evidence only: it
+neither proves the infinite law nor moves the sign/ghost pricing below.
+Legs 2 and 3 remain unrun.
 
 **Sign-site, tagged plainly.** The SHAPE (minima at the average gap) is
 sign-blind — the mirror family has its own surviving classes and the
