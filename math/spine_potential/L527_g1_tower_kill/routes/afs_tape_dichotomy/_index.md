@@ -157,6 +157,54 @@ as new mathematics. The tape is the whole orbit history, so this
 instrument consumes construction data (never a DIV*∩H1-only
 universal inequality).
 
+**The reopening condition now has a candidate lemma-level
+realization.** The lead
+[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/_index|halving_realizer_correctness]]
+records at tier-0 candidate rung that the filed five-state rational
+relation, with both tapes externally restricted to canonical
+`L_{3/2}`, has graph `{(⟨2n⟩, ⟨n⟩) : n ≥ 0}`. The carrier is the exact
+invariant `N′_k = 2N_k + c_k`; its terminal telescope makes every
+accepting split satisfy `[input] = 2[output]`, and trimmedness makes
+the `L`-output split unique. (G2) is answered in its strong form: the
+restricted halving function is right-sequential in the strict sense — a
+total 9-state deterministic transduction with **no final-output
+function** — and its output delay is 2, which is optimal. The length
+offset equals `len ⟨c_m⟩ ∈ {1,2}` for `n > 0`, `c_m` the doubling
+run's terminal carry, and that exact form is what licenses the delay
+bound. Five and nine states are realization counts, not minimality
+claims, and the machine does not recognize the non-context-free
+canonical language. Independent exact evidence rebuilds the filed
+table, exhausts integers through 250000 (three independent
+implementations; per-driver exhaustive bounds 50000, 200000, 250000,
+with structured samples to 1024 bits), replays the filed band/orbit
+corpus, and carries fifteen named mutation controls. This promotes only the reopening
+witness from probe to candidate-lemma level; the suffix-local wall and
+all of its recorded fences remain unchanged.
+
+**(G3) frontier.** With (G1)–(G2) available at candidate rung, the wall
+branch re-poses as carry-sustainability on this one finite machine
+along H1's TENDING-only printed `1^d` schedule. The `+1` sign-site is
+that forced digit 1 written at the LSD end before the next halving
+run; the proposed instrument must consume carry/terminal state against
+realized-orbit integrality and must say explicitly what its
+ghost-opaque view sees. The composite is confirmed faithful on the tape
+alone: the odd step writes 1 at the LSD end (`[1·w] = 1/2 + r[w]`, the
+recorded EVG25 Cor. 3.2 convention), the even step is the sequential
+machine above, and with the schedule supplied the two generate the
+shortcut orbit with no integer arithmetic in the loop. This fixes the
+shape of the (G3) demand: the schedule must be **printed**, never read
+off the tape. Reading it off the tape would mean deciding evenness of
+`[w]` for `w ∈ L`, which is exactly an `L`-membership test on the
+halved word — the non-positional input the terminal-form law requires
+this instrument to declare, consumed at the accept/terminal condition
+and not available to the finite machine (`L_{3/2}` is not
+context-free). In H1's TENDING form the `1^d` schedule is printed, so
+the carry-sustainability question is well posed as a schedule-driven
+question; a pose that silently reads parity off the tape has smuggled
+in an integrality decision, and that failure mode is now named. No
+factor-language-only or H2-overlap conclusion is licensed by the
+present lemma.
+
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
 Mahler's Z-number problem is the bridge's difficulty gauge, via the

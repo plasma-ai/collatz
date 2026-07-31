@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T12:46:32Z
+updated: 2026-07-31T16:54:29Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -284,6 +284,16 @@ equal-composition de Bruijn class (Horn B): the (H) instrument is dead
 universally, alive exactly at forced superpolynomial complexity.
 Positional only; no integer realizer asserted; nothing here closes
 L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/_index|halving_realizer_correctness/]]: Candidate all-of-L_{3/2} correctness for the five-state
+division-by-two relation and a delay-optimal strict
+right-sequential realization: externally restricting both tapes to
+canonical words, the raw relation's graph is exactly
+{(<2n>, <n>)}, carried by the invariant N' = 2N + c and its
+accepting-split telescope [in] = 2[out]; the restricted function is
+a total 9-state sequential transduction with no final-output
+function and optimal delay 2. Canonical-language restrictions
+remain external; five and nine states are realization counts.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
