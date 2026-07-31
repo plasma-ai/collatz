@@ -20,8 +20,9 @@ statement: |
   hop by THEOREM U: m'·2^{d'+g} = 3^d·m + (2^g − 1), gap
   g = v_2(3^d·m − 1) >= 1); divergence consumed exactly where named
   (L29(i): values -> infinity, pairwise distinct). IMPORTED THEOREM
-  (source-carried, cited, never re-proved; qualitative finiteness only, NO
-  effectivity available): Evertse 1984 (Compositio Math. 53, 225-244,
+  (cited by locator only, no frozen copy carried, never re-proved;
+  qualitative finiteness only, NO effectivity available): Evertse 1984
+  (Compositio Math. 53, 225-244,
   Theorem 1 / Corollary 1) — in a fixed number field with fixed finite
   place set and term count, x_0 + ... + x_n = 0 has finitely many
   projective S-unit solutions with no vanishing proper subsum. (a) THE
@@ -204,9 +205,11 @@ only, stated against those contacts; the sweep's report of record is
 
 - [x] Legs (a)/(b) proved conditional on the cited import; evidence green;
   filed on the rank-1 door's fragment ledger as F-2.
-- [ ] Independent fresh-context verification of the repaired card (the
-  docket's fourth row; the pre-repair card's pass returned
-  refuted-as-stated on the two corrected notes only).
+- [x] Independent fresh-context verification of the repaired card:
+  refutation-failed under the repair-wave docket's isolated blind pass at
+  pin `751891a6` (the docket's fourth row; the pre-repair card's pass had
+  returned refuted-as-stated on the two corrected notes only); tier 1
+  booked by the commissioning front, root countersign filed.
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with
   the clearance — the named open lane toward
@@ -221,9 +224,7 @@ only, stated against those contacts; the sweep's report of record is
 
 **Next:**
 
-1. The re-verification pass on the repaired card (pooled with the
-   docket's repaired rows: L577, L578, L579, and L428).
-2. The moving-threshold bridge-height lane (spawn material; gated on the
+1. The moving-threshold bridge-height lane (spawn material; gated on the
    linear-forms import row).
 
 ## Ladder cross-reference (the five leads, ranked; the owning front's pen)

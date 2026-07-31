@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T12:46:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -25,10 +25,13 @@ every odd shortcut step appends the digit 1 — anchor runs write
 their depth blocks verbatim — and whose length IS the orbit height,
 so the height-arrival failure pattern is structurally void in this
 coordinate. The route's single gate is the divide-by-two tape lemma:
-suffix-local edits transport the H1 grammar into the printed
-rigidity world; edit-global is a filed wall with a crisp reopening.
-Carries the Z-number calibration and the state-conditioned push-out
-as the lawful residue of Mahler's mechanism. Lead language
+suffix-local edits are refuted as probed, but the wall branch's
+reopening condition is met at probe level by an explicit five-state
+rational halving relation — the gate's open form is the proof-grade
+lemma pair (all-of-L_{3/2} correctness; right-sequentiality), after
+which the kill re-poses as carry-sustainability on one finite
+machine. Carries the Z-number calibration and the state-conditioned
+push-out as the lawful residue of Mahler's mechanism. Lead language
 throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction/]]: Reformulation route, equivalent direction, realized as a claim of
@@ -50,7 +53,7 @@ free-integer-multiplier import are the standing instruments.
 Candidate pending adversarial audit; audit surface named. Tier 0
 throughout.
 
-[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation/]]: The residual lane's first inhabitant record: the lane's kill is a
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/_index|clearance_carry_perimeter_rail/]]: The residual lane's first inhabitant record: the lane's kill is a
 BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
 coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
 the L614 schedule's integer slice; with the exact-law kit (forced
@@ -75,6 +78,16 @@ widened-lemma fold, the AMV retrieval, the ratio-corridor lacunarity
 candidate); and the hard core stated loudly, the realization-side
 principle its terminal open pose. A map asserts navigation, never
 standing. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The transposed cyclotomic-Hankel instrument: the KRVZ/Bezivin
+Hankel-determinant method's algebraic core is place-free, and its
+cyclotomic dividend homogenizes at q = 3^c/2^(c+h) to 2-adic units
+of full archimedean size, so the dividend transposes to the 2-adic
+fight undiminished; the printed archimedean window already overlaps
+the escape strip's band, and the posed sub-problem is to compute the
+transposed window -- reach 0.780776 closes the whole corridor, any
+partial reach closes a named sub-strip. Day-one falsifier at
+(c,h) = (30,1). Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND

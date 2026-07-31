@@ -62,16 +62,27 @@ quality.
 
 ## The two increments
 
-- **The Amou–Katsurada retrieval (first).** The printed literature on
-  Mahler's method for generalized Tschakaloff series under coefficient
-  growth: Duverney (Port. Math. 53 (1996); Period. Math. Hungar. 35
-  (1997)); Amou–Katsurada, J. Number Theory 77 (1999) and 104 (2004);
-  the place-general measure framework is Matala-aho, Proc. Roy. Soc.
-  Edinburgh A 132 (2002) 639–659. The retrieval question: does their
-  fold tolerate S-unit coefficient streams `2^{E}·3^{−E'}` with
-  `E = o(i²)`? If yes, the covered strata jump from
-  eventually-periodic increments (the q-Shidlovskii ring) to the
-  bounded-increment-perturbation band of every linear schedule.
+- **The Amou–Katsurada retrieval (answered).** The printed literature
+  on Mahler's method for generalized Tschakaloff series under
+  coefficient growth: Duverney (Port. Math. 53 (1996); Period. Math.
+  Hungar. 35 (1997)); Amou–Katsurada, J. Number Theory 77 (1999) and
+  104 (2004); the place-general measure framework is Matala-aho,
+  Proc. Roy. Soc. Edinburgh A 132 (2002) 639–659. The retrieval
+  question — does their fold tolerate S-unit coefficient streams
+  `2^{E}·3^{−E'}` with `E = o(i²)`? — is answered NO at printed
+  strength: the printed ceilings are log-height `O(n^{1+η})` with
+  `η < 1/2` (resp. `O(n)` with a measure), at integer `q`, at the
+  archimedean place. The covered-strata jump does not fire by
+  citation. The sharper missing-object boundary is the conjunction
+  (integer-q → split-height-q) AND (`O(n^{1+η})` → `o(n²)`) AND
+  (`C` → `Z₂`), with the lcm mechanism of the printed proofs the
+  interaction site where the three relaxations meet.
+- **The sub-lacunarity decimation wall.** The one printed
+  structured→general p-adic crossing (Corvaja–Zannier 2002) requires
+  `m_{k+N}/m_k > L`; polynomial exponent growth is
+  decimation-invariant, so the lacunarity hypothesis is unreachable
+  by regrouping — "make the word lacunary by blocking" cannot be
+  financed on any H1 staircase of this route's type.
 - **The moving-comb fold lemma (the named missing object).** Integer
   forms from an ARBITRARY H1 staircase (`d_i → ∞`,
   `3d_{i+1} < 5d_i + 2`) with quality multiplier `≥ L3` uniformly.
@@ -97,10 +108,13 @@ quality.
   two mechanisms: explicit approximant sequences at quality > 1
   (effective, grammar-bound — this lane) and Subspace-descended digit
   theorems (ineffective, and dead by direction here: they consume
-  digit-stream hypotheses, and the digit stream is the target). There
-  is no printed p-adic Mahler-method value theorem; the missing object
-  is a fold/multiplier uniformization, not a place or effectivity
-  question.
+  digit-stream hypotheses, and the digit stream is the target). Printed
+  p-adic Mahler-method value theorems DO exist at theorem level —
+  Molchanov 1983, Wang 2006 (with measures; hypothesis `ρ² > n₀²max`
+  transcribed), Chirskii 1999 — but all at geometric exponents only,
+  useless on the quarry's polynomial staircases; the operative verdict
+  stands: the missing object is a fold/multiplier uniformization, not
+  a place or effectivity question.
 - **The Ψ-reading of the per-fiber measure** (delivered to the door's
   ledger): clause (i) proved-candidate on fibers with height-arrival
   PASSED (a tail-consuming instrument; certificates of height
@@ -128,7 +142,7 @@ quality.
 **ADOPTED — instrument shelf.** A fold-localization program: the
 coefficient-absorption identity concentrates the q-machine's whole gap
 in the fold (pillars 1–2 schedule-free on every H1 staircase), with
-the transport no-go and the mechanism census carried as walls. Gap,
-not defect: the named Amou–Katsurada retrieval — the printed
-fold-tolerance literature — is an open scout debt, not yet executed;
-the covered-strata jump the route prices is conditional on it.
+the transport no-go and the mechanism census carried as walls. The
+named Amou–Katsurada retrieval is answered on the record above: the
+covered-strata jump does not fire by citation, and the route's gap is
+the sharper missing-object boundary the answer names.
