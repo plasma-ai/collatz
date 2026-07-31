@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T23:11:49Z
+updated: 2026-07-31T06:40:36Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -71,6 +71,15 @@ producer must consume integrality/Archimedean input. Foreign tools
 exposed: representation theory of x^2 + 2y^2 (h(-8) = 1), ring class
 fields of Z[sqrt(-2)], theta series. Lead language throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier/]]: Open route: compose two-variable p-adic two-log valuation caps on
+v_p(2^A - 3^K) (Bugeaud-Laurent 1996; Chim 2025 line) with L328's
+uniform size floor into the first stated effective GPF bound
+uniform in BOTH exponents, P(2^A - 3^K) >= P*(A) ~
+sqrt(A)/polylog. Posed: the constants audit deciding whether the
+corner value clears 3.33e8 (bracket 2.8e8-2.0e9). Wall carried:
+GPF-class theorems yield existence, already banked at the corner;
+the residue consumer needs a NAMED prime.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Open route: the cell-general one-defect exclusion -- every one-defect
 perturbation of a periodic comb collapses against its circuit conductor
 to a six-monomial 2-3-Mersenne relation that is m-free at fixed cell;
@@ -78,6 +87,15 @@ the posed theorem (no such configuration is integral at any Delta > 0
 cell) would be the first uniform-in-m exclusion on a primitive word
 family, the bottom-band rung of the g3 instrument. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/opposite_symbol_reciprocity_ladder/_index|opposite_symbol_reciprocity_ladder/]]: Open route: two-term-reducible closure demands force opposite
+Jacobi symbols J(u^k1 - 1 | Delta) = -J(u^k2 - 1 | Delta) at the
+positive parity class, evaluated factorization-free by the
+reciprocity ladder to conductors 3^k - 2^k; verified k = 1..305 at
+(306,485), rejecting 58.03% of the unit two-term lattice. The
+as-written corner evaluation is dead (one side needs ~1.03e20
+bits); the posed sub-problem is the compression bridge. Live
+target: two-term-reducible strata within m >= 92 words.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path/_index|order_carrier_omission_path/]]: Open route and candidate second end-to-end map: the whole-word
 integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is exactly
@@ -122,6 +140,15 @@ composed with a certified finite remainder. Genuinely distinct
 from corner_integrality_path: no m = 92 pinning, no corner
 window, no per-m ladder. Lead language throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/_index|small_order_strata_sieve/]]: Open route: factorization-free small-order elimination at the full
+modulus via the proved identity gcd(Delta, cleared(g^d-1)) =
+gcd(Delta, 2^d-1, 3^d-1), O(d)-bit per order. Corner scan: G_d = 1
+for all d <= 20000, so every prime of the corner modulus has
+ord_p(g) > 20000. The two-branch transfer dichotomy is false: the
+third branch (Phi_d | R_d != 0) is inhabited, half-turn symmetric,
+routing to the two-term-reducible strata. Posed: repair the branch;
+extend the scan.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is
 equivalent to the claim above the corner frontier given held legs, with
@@ -129,6 +156,15 @@ the bridge obligation two elementary mints (the width bound and the
 live-cell reduction); m vanishes from the quantifier and one-sided
 small-margin literature opens on the quantifier set. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/_index|wrap_undershoot_stratification/]]: Open route: per-rotation all-positive grouped forms of the m-block
+closure demand make 0 < Sigma_r < Delta an outright kill
+(undershoot), no group theory. Toy censuses kill every profile at
+(13,21) and (41,65); universal corner undershoot is FALSE at m = 92
+(a positive 92-block profile has, in every rotation, a grouped term
+exceeding Delta; 92 exact deficit certificates). Survives as a
+stratifier plus the posed bulk instrument on the m >= 92 strata the
+classifier cannot kill.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the
 moving quotient of the depth-r transfer integer to the single class
