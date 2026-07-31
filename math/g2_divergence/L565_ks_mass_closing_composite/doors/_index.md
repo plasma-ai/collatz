@@ -3,7 +3,8 @@ name: g2_divergence/L565_ks_mass_closing_composite/doors
 desc: |
   The composite's honest gaps as doors: the composed write-up
   (G1), the up-window tail past the exact-certificate range (G2),
-  Lemma ST's scope (G3), and the threshold/convention pin (G4).
+  the Lemma ST statement import (G3), and the threshold/convention
+  pin (G4).
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
@@ -24,11 +25,16 @@ adversarial pass remain open. Closing it needs the same orbit-run-decomposition
 object the source program's kernel spine identified.
 
 [[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope/]]:
-Open door (gap G3): Lemma ST's per-window dwell charge is stated for CROSSING
-windows, but the composite's primary route charges every beyond-threshold
-non-dipping window with it. Confirm the scope at write-up -- or route around it:
-the ST-free charge (2 L*(j) - 1 per run, L343) closes on the j^4-shaped caps
-wherever ST fails.
+Open door (gap G3): Lemma ST -- the per-window dwell charge the primary route
+spends on every beyond-threshold non-dipping window -- has no statement
+anywhere in the corpus, and its provenance is forked across source-registry
+rows (L358 = L536 vs L383 = L538): a missing-statement gap, resolved by an
+import act, not a reading act. File ST's source statement with its window-class
+quantifier explicit (and L538(ii)'s exit-type/gap quantifier, the same registry
+read), settle the fork, then grade the scope extension. Until the import lands
+the composite's citable text consumes ST only as a named hypothesis on the
+crossing class, and the ST-free fallback's financing is itself open on the
+st_free_charge_financing route.
 
 [[g2_divergence/L565_ks_mass_closing_composite/doors/threshold_pinning/_index|threshold_pinning/]]:
 Open door (gap G4): the financing quotes one wedge-kill threshold from a family
@@ -49,5 +55,15 @@ purchase left on the DIV face.
 The four doors are the claim's gap inventory G1-G4, carried
 exactly as the composition names them; G5 (what the composite does
 not buy) is scope prose on the claim page, not an approach. The
-write-up door is the gate: G3 and G4 close with it, and G2 is the
+write-up door is the gate: G4 closes with it, G3 closes by the
+source-statement import rather than at the write-up, and G2 is the
 one leg that needs new mathematics or new certificates.
+
+Two further scope-audit gaps -- the domination-residue hypothesis
+wording and the exit-band strip -- are candidates for door status.
+They stay recorded on the scope-audit forensics (the
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/_index|st_free_charge_financing]]
+route and the
+[[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence]]
+lead) pending their evidence legs; door status is the owning
+front's decision, taken when those legs land.

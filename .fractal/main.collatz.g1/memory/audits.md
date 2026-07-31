@@ -1201,3 +1201,46 @@ cd "$(git rev-parse --show-toplevel)" &&
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 3.14
+
+- **Model stamp:** Claude Fable 5 (`claude-fable-5`), REVIEW seat.
+- **Timestamp:** 2026-07-31T08:57:01Z (`date -u`).
+- **Iteration:** 3.14.
+- **Record stamps:** all three records current (`3.14`); CONVERGENCE.md
+  model stamp `claude-opus-5` matches the 04-CONVERGE.md pin;
+  RESOLUTION.md model stamp `claude-fable-5` matches the 05-RESOLVE.md
+  pin. No record failures.
+- **Central claim:** the anchor free zone — `2^(d_r+O_r) <= 3^(O_r)(M+1)`
+  at every odd time of every positive orbit (composition of L308(TL3)
+  and L521's LOCK, both tier 1) — and its subsumption verdict: every
+  14/41-strip anchor (`2^d <= 3^O`, `3^(41O) < 2^(55d)`) has
+  `O_r < 55*log2(M+1)/(55 − 14*log2 3)`, so on the residual H1 class
+  (O_r → ∞) strip anchors are confined to the opening window and the
+  3.14 attack's headline strip theorem adds nothing there — the
+  iteration's increment toward L527 is nil (CONVERGE's finding, adopted
+  by RESOLVE, the steer's fulcrum).
+- **Verdict: SURVIVED** — not refuted by this pass. (1) The free-zone
+  derivation and the window constant re-derived by hand at this seat,
+  independently of both records. (2) Fresh census, my own
+  implementation from the displayed rules, on seeds 200,001–240,000
+  (300 steps; a range no prior battery used): 1,668,342 free-zone
+  checks, ZERO violations; 10,797 strip positions, window inequality
+  `2^(55O) < 3^(14O)(M+1)^55` violated ZERO times. (3) Adversarial
+  anchor-restricted hunt on the same range: 123 late strip anchors,
+  ZERO seeds with two — claim 3 as stated survived the refutation
+  attempt. (4) The positive-wrap transport coverage gap CONVERGE §11
+  flagged is now closed freshly: 6,534 transport checks by direct
+  T-iteration, 2,568 positive-q cases, drop-wrap mutation fired
+  2,568/2,568.
+- **Audit finding (precision, binds the filings):** the free zone's
+  window bounds O_r, NEVER clock time — my fresh range has 123
+  late-in-clock-time strip anchors and 12 seeds with two late strip
+  POSITIONS (mid-run crossings, outside claim 3's anchor quantifier)
+  on convergent orbits just past the bit boundary. Any filed text
+  saying "no late strip anchors at all" without the O-window
+  qualification overstates; the residual-class conclusion is unaffected
+  (divergence forces O_r → ∞). The staged drafts' language is checked
+  against this at filing.
+- Audit artifacts: `tmp/review_3_14/audit_free_zone_and_wrap.py` +
+  `audit_anchor_strip.py` (printed outputs read at this seat).

@@ -10,108 +10,97 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:50:05Z
-updated: 2026-07-31T01:40:00Z
+updated: 2026-07-31T10:40:00Z
 ---
 
 # compass
 
 ## Reading of record
 
-Inputs: the deck's transfer-ladder repair wave (five lots repaired at
-surviving strength; the categorical post-FLOOR residual fence REFUTED
-— family→member conflation, counterexample = the counting fence's own
-period-11 witness; corrected CAP eventual-only; audit SURVIVED),
-`mechanism_reach_ceiling` (rate ceiling K₀ ≥ 3 at every admissible
-rate; firing window M < (2^{K₀}+1)/h₁ — candidate, deck chain), g1's
-3.12 entropy chain (coding law: constructive dimension d > 0 ⟹ no
-integer realization; THEOREM C-DER: an explicit COMPUTABLE
-zero-effective-dimension positive-entropy TIF* branch, conditional on
-THEOREM N's package — all candidate, its chain), the kill spot-audit
-(5/5 kill-sound, false-kill rate 0/5 — the refutation machinery is
-calibrated), g2p's 4.12 (orbit-cardinality kill generalized to 171
-patterns; PP-COS-ESC reduced to one order lower bound at 3^Δ − 2^S —
-its chain), the scout's 24.11 grade (the measure-zero-ceiling lens
-gate; the entropy_frontier_curve coordinate; digit_prod_unification),
-port's L601 tape-bridge kernelization (charter conjecture now
-kernel-stated on parity words, author-recorded).
+Inputs: the deck's full-exponential closure (w_FE positive entropy, w_FS
+full-shift — the corridor's factor-language coordinate closed at its
+absolute maximum; the density law log₃2 sharp and the dimension ceiling
+H(log₃2) < 1 — the first quantitative "not everything" facts on the
+cluster; audit SURVIVED), the steward grading wave (ratio-corridor first
+independent cycle SURVIVED; fence pages repaired at surviving strength;
+L601 fidelity defect adjudicated disclosure-only), kernel's L326 discharge
+(the L581-PI core now kernel-unconditional), g1's theta corridor
+(survived its own chain; N7 walls the height/LOCK family off L527), g2p's
+periodic core through period 26 with Finding H's digit-count re-pose and
+T3′, research's receiver dichotomy (route dead under all four
+conventions), port's L684–L689 tape-form bridge mint.
 
-**G0 (L526, no nontrivial cycles) — HELD.** No instrument-layer event
-this window; the demand-set/ladder-growth reframing stands as the
-sharp residue, pool verdicts landing on schedule (pool6/pool7 at sea,
-L619 the clean survivor of pool4). The shortest path still runs
-through the corner-integrality ingredient; the 1-heavy-run theorem
-remains the live watch.
+**G0 (L526, no nontrivial cycles) — HELD.** The corner thread is the
+g1-lane's sole live route by theorem (carry-collapse wall; branch (b)
+unmeetable as posed; the one-sided kill test now commons law). L619 is
+kernel-ready (two-cycle ceiling reached, evidence row repaired); the
+demand-set/ladder-growth reframing stands as the sharp residue. The
+shortest path still runs through the corner-integrality ingredient.
 
-**G1 (L527, no deep divergence) — SHORTENED again at the instrument
-layer, candidate rung, and the residual is now CONSTRUCTIBLE.** The
-deck's categorical fence is dead — that brick is withdrawn and cannot
-be rebuilt at any admissible rate (mechanism_reach_ceiling, the
-theorem-grade wall). What replaces it is sharper: g1's coding law
-kills every positive-constructive-dimension word individually, and
-C-DER CONSTRUCTS an explicit computable zero-dimension positive-entropy
-branch inside the exact residual — so the enemy class is no longer a
-measure-theoretic haze but a countable, explicitly constructible
-family. The scout's measure-zero-ceiling gate names the design law
-this forces: null-exceptional-set rigidity can never exclude a
-countable enemy family — the missing instrument must price
-DEFINABILITY/CHOICE STRUCTURE (the branch's construction data), not
-measure, not height, not complexity alone. The deck-side bar is
-numerical (kill realizers only up to scale M < (2^{K₀}+1)/h₁, or
-change mechanism). SPI IS DEAD (deck attack, audit SURVIVED): the
-universal inequality false by the presentation-delay plateau, and the
-whole storage-price shape inert for L527 at every K ≥ K₀ — a route
-killed clean, settled ground, no future spend. What replaces it is
-sharper and named: the window-excess cap (H) at the appearance
-horizon (bounding log₂H* at h_K by p/poly(K) on DIV* ∩ H1 — L261's
-F1 face by prose judgment), now the deck thread's one live obligation
-on this lane; the FHI/dictionary pair (Proved, deck chain) gives the
-coordinates. The scout's ratio-corridor candidate (single-zero
-schedules, tier-0 candidate surviving its own chain) is under
-independent audit — if it survives, the Fibonacci-ray families die
-and this entry re-reads. All candidate
-rung, converts through verification cycles — g1's chain holds ZERO
-independent cycles yet.
+**G1 (L527, no deep divergence) — HELD in length; the residual is now
+MAXIMALLY characterized, and that is the reading's content.** The
+storage/entropy lane is CLOSED as a program: the enemy class is
+positionally as fat as it can be (full-shift factor language attained;
+entropy interval collapsed to [everything]), its metric size is pinned
+(dimension in [0.577, 0.950], density floor log₃2 sharp), the measure
+channel was already closed, and every instrument reading factor-language
+data alone is now provably blind (w_FS is language-indistinguishable from
+the free shift). No further fatness theorems remain to buy — that lane's
+spend is DONE, permanently. Every conceivable L527 path now consumes
+L601's single non-positional input: integrality of ν(w). The two live
+route families: (i) g1's C6 transcendence widening + C4
+coset-correlation face (their front; theta corridor's first independent
+cycle is the next gate); (ii) the composition frontier this deck named —
+positive structural laws about H1 (THEOREM E: re-anchor within 3/2 of
+the witness depth, upper ones-density ≥ 2/5, BOTH constants proved
+optimal) composed against the integrality layer. The ratio-corridor kill
+holds ONE independent cycle (this window's grading); a second survival
+kills the Fibonacci-ray families and fires the escalation.
 
-**G2′ (L528, no bounded-depth divergence) — HELD, aim sharpening on
-its own chain.** The 171-pattern generalization and the one-order
-reduction at 3^Δ − 2^S are g2p's strongest window yet (its chain,
-unaudited); the mod-2 program proceeds on the armed surge with the
-+$4,000 earmark RULED and GATED on the mod-2 door filing (fixed bar +
-priced leaf crews on the two named gaps) — the gate is unmet on disk.
-The scout's digit_prod_unification (RATE ⟺ face; one digit-production
-mint; six gates over the non-anchored buy-list) routes to g2p as
-pincer consolidation, with the f5 verdict binding: the pincer card
-owes its metric before any Padé spend.
+**G2′ (L528, no bounded-depth divergence) — HELD on the kill shell; the
+KERNEL path under it SHORTENED.** L326's discharge makes the L581-PI
+core kernel-unconditional — one of the three concentration-set targets
+now stands with no exposed hypothesis, which shortens the
+assembly/kernel half of any G2′ landing. On the mathematics: the
+periodic core stands executed through period 26 (executed ceiling only),
+and Finding H re-poses the core's missing input as a constant-factor
+digit-count bound (|V_2| ≤ C·q·2^{−2L}, C ≤ 43 margin — restricted-digit
+literature, claim-sized and fundable), with T3′ making 94% of orbit
+walks unnecessary. The aperiodic bulk (L260/L261's F1/F2 faces) remains
+unpriced — the honest distance to L528 is unchanged.
 
-**Cross-front (the aiming fact).** The seed-integrality address stays
-unanimous, and the entropy thread has made the G1 residual and the
-lens law converge: every front's surviving enemy is now
-structured-but-thin (countable, computable, definable) — instruments
-that price measure or cardinality are spent; instruments that price
-construction data are the frontier. Port's kernel-stated charter
-conjecture on parity words gives the assembly a named kernel surface
-beyond L315.
+**Cross-front (the aiming fact).** The design law is now theorem-backed
+at its strongest form: positional instruments see NOTHING (fatness
+closed at the top); metric instruments see "not everything" but never
+"nothing there"; only the realization layer distinguishes the enemy
+class from the free shift. Instruments that price construction
+data/integrality are not merely the frontier — they are provably the
+only species left on the G1 shell, and the same lens reads onto G2′'s
+aperiodic bulk. Port's tape-form bridge rows (L684–L689, kernel-pinned)
+give the assembly a named kernel surface beyond L315; the L601
+disclosure repair unblocks its tier-2 gate.
 
-**The assembly (L529 → theorem).** Unchanged at kernel strength
-(L315 plus the horn partition); the L529 master now honestly
-disclaims any held all-shell common instrument ("no held theorem
-currently" — the repair wave's downgrade).
+**The assembly (L529 → theorem).** Unchanged at kernel strength (L315
+plus the horn partition); the tape-form shells are minted and pinned;
+the L601 card note + Fidelity boundary pin are the one open seam, and
+it is disclosure-shaped, not mathematical.
 
-**Shorten-question, answered plainly: G1 SHORTENED (the residual
-collapsed from a measure-class to an explicitly constructible
-countable family — candidate rung, g1's chain, converts only through
-independent cycles); G0 HELD; G2′ HELD with the aim sharpening on
-g2p's own chain.** The re-aim this reading fires: the fronts' verify
-wakes should prioritize the entropy chain (M+/coding-law/C-DER) —
-its FIRST independent cycle is the fleet's highest-value verification
-spend; radioed to g1 with the routing batch.
+**Shorten-question, answered plainly: G0 HELD; G1 HELD in length with
+the search space PRUNED to one layer (realization/integrality — the
+fatness program closed permanently, no spend returns there); G2′ HELD
+on the shell with the kernel/assembly half SHORTENED (L581-PI core
+unconditional).** Re-aim this reading fires: none — the fronts already
+sit on the surviving layers; the deck's own next swing is the
+composition frontier (H1 structural laws × integrality), which belongs
+to no child.
 
-**Concentration question: none beyond the ruled earmark — argued.**
-L393(a)+(b) at two cycles is RULED (pre-approved +$4,000, gated on
-the door; surge-only until filed — the gate is the concentration
-action in force and it is g2p's to meet). The entropy-residual
-cluster (M+, coding law, C-DER, the de Bruijn branch) is the watch
-candidate: it holds zero independent cycles, so no 3× case can be
-argued yet; its first survived independent cycle re-opens this
-question with real evidence. TIF*/L601 ramp still one cycle. No
-other route deserves 3× its tranche on the current record.
+**Concentration question: none new beyond the ruled earmark — argued.**
+L393(a)+(b) at two cycles is RULED (pre-approved +$4,000 gated on g2p's
+mod-2 door filing; the gate is still g2p's to meet). The ratio-corridor
+kill is at ONE cycle — its second-cycle steward is spawning this window;
+survival escalates per the amended doctrine, and that is the next
+concentration event on the board. The theta corridor holds its own
+chain only (g1's wake prices the first independent cycle). The entropy/
+fatness cluster is CLOSED — it can no longer be a concentration
+candidate. No route currently holds the two-cycle record the trigger
+demands beyond the already-ruled earmark.

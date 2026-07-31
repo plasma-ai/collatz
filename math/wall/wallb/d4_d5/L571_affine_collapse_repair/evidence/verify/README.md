@@ -1,7 +1,11 @@
 ---
 name: wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README
 title: L571 — adopted keeper legs of the independent verification
-desc: ...
+desc:
+  The three keeper legs of the pooled verify steward's harness carrying L571's
+  refutation-failed pass — exact-arithmetic, pin-bound, author-independent —
+  with the run commands, GREEN sentinels, and each leg's route relation to the
+  author evidence stated exactly.
 tags: []
 sources: []
 created: 2026-07-31T09:25:49Z

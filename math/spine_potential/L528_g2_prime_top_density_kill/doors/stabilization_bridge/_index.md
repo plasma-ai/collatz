@@ -189,9 +189,11 @@ pass bars 1 or 4. The frontier after it:
    p* = (2 − log_2 3)/(log_2 3 − 1) = 0.70951… (elementary,
    candidate-proof rung), while the mod-16 parity carrier is
    **exactly critical** (mean offspring exactly 1) and **exactly
-   depth-symmetric** (16 of 32 cells admit each depth letter), so it
-   cannot supply the required deep-letter bias (finite exhaustion,
-   candidate-proof rung). The exhaustive measured all-odd ceiling is
+   depth-symmetric** (16 of 32 cells admit each depth letter) (finite
+   exhaustion, candidate-proof rung; per the lead's record, the
+   census — admission sets only, no transition law — does not by
+   itself decide whether the carrier can supply the required
+   deep-letter bias). The exhaustive measured all-odd ceiling is
    ~0.50 asymptotically (0.68 at horizon 50, decaying; 112 onsets,
    no onset reaching p* at any horizon — computational evidence).
    **The pose to aim here is no longer a renewal law but the density

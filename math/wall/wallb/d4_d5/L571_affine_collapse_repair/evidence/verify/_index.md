@@ -11,17 +11,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
-updated: 2026-07-31T09:25:49Z
+updated: 2026-07-31T11:02:17Z
 ---
 
 # wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 
 [[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|..]]
 
-[[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The exact re-run commands with their pinned bounds, the
-route relation of each leg to the author evidence (which legs are
-structurally disjoint and which is a shared-primitive reproduction),
-and the concrete failing input of every mutation.
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the pooled verify steward's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
 
 [[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: The Farkas cancellations as formal integer
 polynomials in log2(3) — including the K = 1 compound closure through
