@@ -38,6 +38,15 @@
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md`,
   and
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index.md`.
+- Lot-4 claim page and complete commissioned evidence tree read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/`
+  (`_index.md`, `evidence/_index.md`,
+  `evidence/succinct_identity/_index.md`,
+  `evidence/succinct_identity/succinct_gcd_identity.py`,
+  `evidence/succinct_identity/known_prime_anchor.py`, and the provenance-only
+  `evidence/succinct_identity/succinct_gcd_identity_output_20000.json`).
+- Lot-4 consumer-direction check read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md`.
 - Frozen claim ledger read: `math/lemmas.md`.
 
 Every listed artifact was extracted from the pin with `git archive`; no lot
@@ -123,6 +132,31 @@ read `status=archive-extracted`; every Lot-3 input listed above came from that
 archive. The only pre-existing working-tree changes were the authorized
 node-local PLAN/state files recorded by PREPARE; no mathematical or upstream
 artifact was read from the working tree.
+
+Lot 4 repeated the four checks before judgment. PREPARE printed a clean
+committed state, no `MERGE_HEAD`, no merge hash, the unchanged merge-base
+`1e851280c914a128a068a7a82fccfd129f5d9e4b`, a resolving pin, and a successful
+whole-pin archive listing of 13,273 entries. `fractal radio subs` printed only
+its header. EXECUTE then read the following recheck after PLAN had created its
+two authorized node-local paths:
+
+```text
+ M .fractal/main.collatz.g0.verify_pool9/memory/state.md
+?? .fractal/main.collatz.g0.verify_pool9/plans/2026-07-31T17:23:25.474Z-108.4-lot4_small_order_strata_sieve_verdict.md
+NO_MERGE_HEAD
+1e851280c914a128a068a7a82fccfd129f5d9e4b
+PIN_RESOLVES
+13273
+sub_id,node,target,channel,created_at
+0 unread (0 total; --all shows everything)
+[]
+```
+
+The merge-log interval was empty. Thus no KILL/STOP directive or other inbox
+arrival existed, the subscription table remained empty, and no message body
+was opened. The path-limited Lot-4 extraction printed the exact pin and eight
+files; the durable harness independently re-extracted the full commissioned
+route tree before every author and verifier leg.
 
 ## Lot 1 — (a) Claim restated in the verifier's own words
 
@@ -1081,9 +1115,331 @@ This verdict moves no tier and does not refute the surviving mathematical
 fragments. The commissioner decides whether to repair the evidence sentence
 and regrade those fragments.
 
-## Lot 4 — small_order_strata_sieve succinct identity and corner elimination
+## Lot 4 — (a) Claim restated in the verifier's own words
 
-Pending. Docket order forbids beginning this lot before lot 3 is filed.
+At the corner cell put
+
+\[
+ K=205632218873398596256,\qquad
+ A=325919355854421968365,\qquad
+ \Delta=2^A-3^K.
+\]
+
+Since \(\gcd(K,A)=1\), choose \(x,M>0\) with \(Kx-AM=1\), and let
+\(g=2^x3^{-M}\) modulo any divisor of \(\Delta\). The commissioned claims are:
+
+1. For every \(d\ge1\),
+
+   \[
+   G_d:=\gcd(\Delta,\operatorname{cleared}(g^d-1))
+      =\gcd(\Delta,2^d-1,3^d-1).
+   \]
+
+   This is asserted as an integer identity, including every prime-power
+   multiplicity. It also gives
+   \(\gcd(G_m,G_n)=G_{\gcd(m,n)}\).
+2. The exact corner scan covers every integer \(1\le d\le20000\) and finds
+   \(G_d=1\) throughout. Therefore every prime \(p\mid\Delta\) has
+   \(\operatorname{ord}_p(g)>20000\). This conclusion concerns **all prime
+   divisors of \(\Delta\)** and the order of the joint generator \(g\), not
+   merely primes below a numerical bound and not either single-base order.
+3. The regime above the scan is inhabited: \(p=17218217\) is prime and divides
+   \(\Delta\), while
+   \(\operatorname{ord}_p(g)=p-1=17218216=2^3\cdot53\cdot40609\).
+
+The evidence pages additionally present `succinct_gcd_identity.py` as the
+checker for the all-trivial corner scan and direct readers to rerun it. Under
+the frozen evidence contract, the central corner verdict must therefore be in
+the checker's exit gate; a printed counterexample followed by success is a
+reproducibility-claim failure even if the clean output happens to be correct.
+
+## Lot 4 — (b) Audit checklist verdicts
+
+### Canonical and named failure modes
+
+| checklist mode | verdict |
+|---|---|
+| “almost all” upgraded to “all” | **Not found in the mathematical result.** Both implementations covered the inclusive integer range 1 through 20,000. The verifier found the stronger fact \(\gcd(\Delta,2^d-1)=1\) at every one of those 20,000 values. |
+| induction presupposing termination | **Not applicable.** The identity is finite modular algebra and the scan is a bounded loop. |
+| probabilistic/averaging heuristic as proof | **Not found.** All arithmetic is exact; no density expectation supports the gcd conclusion. |
+| circular use of a Collatz-equivalent statement | **Not found.** L526 is not assumed. The cell relation and modular orders are studied conditionally on the displayed integers. |
+| exceptional sets dropped from density | **Not applicable.** There is no density argument and no skipped \(d\) in the claimed prefix. |
+| 2-adic conjugacy misuse | **Not applicable.** No shift/integer transport occurs. |
+| finite verification presented as universal proof | **Not found in the order consequence.** The scan proves only the strict lower bound 20,000, and the page explicitly leaves \(20000<d<17218216\) unscanned. The identity itself is symbolic rather than extrapolated from toys. |
+| relaxed/averaged system substituted for an orbit | **Not applicable.** The sieve claims divisibility information only and expressly carries no kill content by itself. |
+| model-class transport instead of entailment | **Not applicable.** No axiom extension is classified. |
+| finite instances promoted to an infinite-family uniform bound | **Not found.** Toy/grid checks corroborate but do not prove the all-cell identity; the arbitrary-divisor proof does. The finite corner bound retains its parameter 20,000. |
+| consequence sentences as independent claim surfaces | **Mathematical consequences survived.** Composition follows after restoring prime-power valuations, and the order conclusion has the correct all-prime/joint-order scope. The checker consequence failed separately at its exit gate. |
+| sequence quantifier missing an inventory bound | **Not found.** The scanned inventory is written explicitly as \(1\le d\le20000\); the unscanned interval is named. |
+| reproducibility note | **Refuted.** A one-constant mutation makes the engine print the central corner counterexample \(G_6=7\), yet its final `SystemExit` still returns zero because it gates only toy and grid failures. |
+| verdict words abbreviated ambiguously | **Satisfied here.** The verdict below is written `refuted-as-stated` in full. |
+| capped bracket routine fails silently | **Not applicable.** Neither engine computes certified analytic brackets. |
+| harness leg has no failing input | **Failed for the author's corner-scan exit leg.** The exact \(A+1\) input does not flip its exit verdict. The verifier's six controls each fail exactly one named leg. |
+
+No orbit-ensemble statistic occurs. Clause-to-evidence coverage was checked at
+the identity, finite scan, range, order-scope, anchor, and exit-gate clauses.
+The first five have effective failing inputs in the verifier harness; the
+sixth is the exact frozen failure.
+
+### Commissioned high-risk surfaces
+
+| surface | verdict |
+|---|---|
+| arbitrary composite divisor and prime powers | **Survived.** The two congruence directions hold for every divisor \(q\mid\Delta\), not just a prime. At the synthetic cell \((K,A)=(2,13)\), \(\Delta'=8183=7^2\cdot167\), \(d=42\), and both the direct and succinct gcds are 49, retaining \(v_7=2\). |
+| composition law | **Survived after expanding a terse sentence.** The page's `p | G_d` wording alone sees only radicals, but the preceding arbitrary-divisor identity supplies the missing valuations. Applying the standard integer gcd law to each of bases 2 and 3 proves the displayed composition equality with multiplicity. Four square-factor stress pairs also agreed. |
+| author clean scan | **Survived.** The fresh run printed the inclusive range, 11,925 nontrivial \(H_d\), maximum \(H_d\) size 328 bits, no nontrivial \(G_d\), and digest `00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218`; its JSON exactly matched the committed provenance file. |
+| disjoint full-range scan | **Survived.** The determinant-first verifier covered all 20,000 values, found zero even at the larger intermediate \(\gcd(\Delta,2^d-1)\), and obtained the same digest. |
+| order inference and quantifier scope | **Survived.** If \(p\mid\Delta\) and \(r=\operatorname{ord}_p(g)\le20000\), then \(p\mid G_r\), contradicting the scan. At the anchor, \(\operatorname{ord}_p(2)=40609\) while \(\operatorname{ord}_p(3)=\operatorname{ord}_p(g)=17218216\), demonstrating why replacing the joint order by one base would be wrong. |
+| known-prime anchor | **Survived independently.** Deterministic Miller--Rabin says 17,218,217 is prime; modular exponentiation gives \(2^A-3^K\equiv0\pmod p\); iterative Bézout gives \(g=12705234\); and prime-cofactor tests against \(2,53,40609\) give exact order \(p-1\). The nearby prime 17,218,219 is an effective control and has determinant residue 3,698,858. |
+| author exit gating | **Refuted.** Frozen line 142 is `raise SystemExit(0 if not toy_failures and not grid_failures else 1)`; it omits `corner_nontrivial_G_d`. The \(A+1,d\le6\) witness prints \(G_6=7\), empty toy/grid failure lists, and exit status zero. |
+| fences and reach | **Survived.** The page names no factor in the prefix sieve, derives no actual cycle exclusion, states the unscanned gap, and does not cross L5/L118/L167. The named anchor is explicitly an above-prefix inhabitant, not used by the factorization-free scan. |
+
+### Whole-page section inventory
+
+| pinned section | whole-section verdict |
+|---|---|
+| status and proved-form succinct identity | Tier-0 language is honest. The identity and composition statement survived, with the prime-power valuation line made explicit below. |
+| corner elimination | The exact scan and all-prime joint-order consequence survived; its checker exit gate did not. |
+| false dichotomy and route handoff | This is not a premise of the commissioned succinct-identity/corner result. The page labels the third branch inhabited and routes it as an obstruction; no claim that the dichotomy survived is smuggled into the sieve. |
+| posed sub-problem | Properly posed as future work; no completion is claimed. |
+| lens, twin, and fences | Scope is sign-blind divisibility only, with no exclusion or expected-count claim. |
+| bilinear \(\pm\) identity / determinant strip | Explicitly labeled candidate and a transcription probe not yet installed in this evidence tree. It is not used to justify the proved prefix. Algebraically, the quotient in the plus form is integral because \(\Delta\) is odd and the two factors \(g^d-1,g^d+1\) are coprime modulo every odd prime. No stronger reach is claimed. |
+| evidence indices | **Refuted at exit gating.** Clean receipts reproduce, but the central all-trivial field is not a condition of success. |
+
+## Lot 4 — (c) Weakest steps re-derived
+
+### 1. The identity at an arbitrary divisor, not merely a prime
+
+The exact arithmetic check gives
+
+\[
+\gcd(K,A)=1,\qquad
+x=123139092617126647266,\qquad
+M=77692117359936589403,
+\]
+
+with \(Kx-AM=1\). Also \(\Delta\) is odd and
+\(\Delta\equiv2\pmod3\), so 2 and 3 are units modulo every
+\(q\mid\Delta\). In \((\mathbb Z/q\mathbb Z)^\times\), set
+\(g=2^x3^{-M}\). The relation \(2^A=3^K\) gives
+
+\[
+ g^K=2^{Kx}3^{-KM}
+     =2(2^A/3^K)^M=2,
+\qquad
+ g^A=(2^A)^x3^{-AM}=3^{Kx-AM}=3.
+\]
+
+Thus \(g^d=1\) implies both \(2^d=1\) and \(3^d=1\). Conversely, those
+two congruences imply
+\(g^d=(2^d)^x(3^d)^{-M}=1\). This equivalence holds for **every** divisor
+\(q\) of \(\Delta\), including \(q=p^e\). Taking \(q\) successively to be
+the two displayed gcds proves mutual divisibility and hence equality. No
+squarefreeness assumption enters.
+
+### 2. Composition and the exact order scope
+
+For a prime \(\ell\),
+
+\[
+ v_\ell(G_d)=\min\{v_\ell(\Delta),v_\ell(2^d-1),v_\ell(3^d-1)\}.
+\]
+
+If \(r=\gcd(m,n)\), the integer identity
+\(\gcd(a^m-1,a^n-1)=a^r-1\) for \(a=2,3\) shows, valuation by valuation,
+that
+
+\[
+ \gcd(G_m,G_n)=G_r.
+\]
+
+Modulo a prime \(p\mid\Delta\), the arbitrary-divisor equivalence also says
+
+\[
+ p\mid G_d
+ \iff \operatorname{ord}_p(2)\mid d\text{ and }
+       \operatorname{ord}_p(3)\mid d
+ \iff \operatorname{ord}_p(g)\mid d.
+\]
+
+The last equivalence follows because \(g^d=1\) is equivalent to the two
+single-base congruences; in particular
+\(\operatorname{ord}_p(g)=\operatorname{lcm}(\operatorname{ord}_p(2),
+\operatorname{ord}_p(3))\). Therefore an order \(r\le20000\) would put
+\(p\) into the scanned \(G_r\), proving the page's strict lower bound for
+every prime factor of \(\Delta\).
+
+### 3. The finite corner calculation by a disjoint route
+
+For each \(d\), the verifier first formed
+
+\[
+ a_d=\gcd\!\left(2^d-1,
+   \bigl(2^{A\bmod d}-3^K\bigr)\bmod(2^d-1)\right)
+   =\gcd(\Delta,2^d-1),
+\]
+
+using \(2^d\equiv1\pmod{2^d-1}\). It then computed
+\(G_d=\gcd(a_d,3^d-1)\). This reverses the author's order: the author first
+forms \(H_d=\gcd(2^d-1,3^d-1)\) and reduces \(\Delta\) modulo \(H_d\).
+The full exact scan found \(a_d=1\) for every \(1\le d\le20000\), so it
+proves the claimed \(G_d=1\) prefix by a strictly stronger intermediate
+statement. Agreement of the sequence digest is an additional exact receipt,
+not an assumption from the committed JSON.
+
+At the anchor, independent Miller--Rabin and order reduction gave
+
+\[
+ p=17218217,\quad g=12705234,\quad
+ (\operatorname{ord}_p(2),\operatorname{ord}_p(3),
+   \operatorname{ord}_p(g))=(40609,17218216,17218216).
+\]
+
+The factorization \(p-1=2^3\cdot53\cdot40609\) was multiplied back exactly,
+and \(g^{(p-1)/q}\ne1\) for each prime \(q\mid p-1\), certifying full order.
+
+## Lot 4 — (d) Strongest refutation attempted
+
+The strongest attacks on the mathematical statements failed.
+
+- A prime-only reading was forced at the square divisor 49. It lost one
+  factor of 7 and was rejected: at \((K,A,d)=(2,13,42)\), the determinant is
+  \(8183=7^2\cdot167\), and both exact gcd routes return 49 rather than 7.
+- Both range endpoints were attacked. The clean engines start at 1 and end at
+  20,000 inclusively; the truncated-19,999 verifier control turns only the
+  coverage leg red.
+- The order conclusion was replaced by a single-base statement. The anchor's
+  orders \(40609\) and \(17218216\) expose that substitution, while their lcm
+  agrees exactly with \(\operatorname{ord}_p(g)\).
+- The anchor was changed to the nearby prime 17,218,219. Primality still holds,
+  but the determinant residue becomes 3,698,858 rather than zero.
+
+The strongest whole-evidence attack **succeeded**. Frozen
+`math/spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/succinct_identity/succinct_gcd_identity.py:142`
+is exactly
+
+```python
+raise SystemExit(0 if not toy_failures and not grid_failures else 1)
+```
+
+The corner result accumulated at lines 103--112 is absent. Replacing only
+`CORNER_A = 325919355854421968365` by the next integer and running the bounded
+command with argument 6 prints
+
+```text
+corner_domain.A=325919355854421968366
+corner_domain.d_range=[1,6]
+corner_nontrivial_G_d=[{d:6,G_d:"7",H_d:"7"}]
+toy_failures=[]
+small_grid_failures=[]
+process_exit=0
+```
+
+The output has SHA-256
+`17c8988e8f3f0e18cc4b1d0ba5cc9ee2db88547e3f0c90770bba557112a3580f`.
+Thus a false central corner verdict does not flip the checker verdict. This is
+an exact reproducibility/exit-gating witness; it does **not** contradict the
+clean corner arithmetic, which the disjoint verifier independently confirmed.
+
+## Lot 4 — (e) Dependency check
+
+The sanctioned live-parent ledger read at verdict filing reports:
+
+- **Ambient proved row:** L2 is `proved`, tier 2, no stale mark. It supplies
+  the cycle-equation context in which \(\Delta\) and carry closure arise, but
+  the gcd identity itself was re-derived solely from the displayed relation
+  \(2^A=3^K\pmod q\).
+- **Independent corroboration, not consumed:** L371 and L372 are each
+  `proved`, tier 1, with no stale mark. They record the same determinant prime
+  17,218,217, but the Lot-4 anchor independently reproved primality,
+  divisibility, generator value, and order, so neither ledger assertion is a
+  substitute for the evidence leg.
+- **Fences/context:** L5, L118, and L167 are each `proved`, tier 1, with no
+  stale mark. The page claims no Archimedean exclusion, local-profile
+  consequence, or descent certificate.
+- **Open and tier-0 rows:** L526 is open; L573, L618, and L619 are tier 0.
+  None is assumed. The `relative_phase_wall` page consumes this route as
+  kernel-structure prior art, so the dependency direction is Lot 4 to Lot 2,
+  never Lot 2 to Lot 4.
+
+The ledger read contained zero `standing: stale` marks on the rows above.
+Part (e) therefore passes. The page falls on its own checker interface, not on
+a tier-0 premise or on any earlier lot in this batch.
+
+## Lot 4 — harness, route disjointness, and rerun
+
+Author route: build the common-base gcd
+\(H_d=\gcd(2^d-1,3^d-1)\), then reduce the corner determinant modulo that
+small integer. Verifier route: reduce the determinant modulo \(2^d-1\) first,
+then test \(3^d-1\) only on the surviving divisor. The latter never constructs
+the author's \(H_d\) sequence and found the stronger zero-candidate result, so
+the two scans do not share the common-gcd construction's bug class. The anchor
+also replaces trial-division primality by deterministic Miller--Rabin, and the
+prime-power leg is a separate synthetic exact-divisor proof audit.
+
+Durable harness: `harness/lot4_small_order_strata_sieve/`. From the repository
+root run:
+
+```sh
+PYTHON=python3 bash .fractal/main.collatz.g0.verify_pool9/harness/lot4_small_order_strata_sieve/rerun.sh
+```
+
+The executed CPython 3.13.12 / standard-library-only cold run printed, among
+its full receipts:
+
+```text
+author_scan_range=1..20000
+author_scan_nontrivial_G=0
+author_scan_H_nontrivial=11925 max_bits=328
+author_anchor=p:17218217 g:12705234 order:17218216
+author_corner_failure_witness=d:6 G_d:7
+author_corner_failure_exit=0
+leg=prime_power_identity pass=true
+leg=scan_triviality pass=true
+leg=scan_range pass=true
+leg=order_scope pass=true
+leg=anchor pass=true
+leg=author_exit_gate pass=true
+checks=6 failures=0
+page_exit_gate_refuted=true
+page_verdict=refuted-as-stated
+verifier_controls=6 detected=6
+frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+lot4_verdict=refuted-as-stated
+status=pass
+```
+
+Named verifier failing inputs:
+
+1. `radical_only`: replace the square-sensitive gcd 49 by its radical 7;
+   only the prime-power identity leg fails.
+2. `scan_wrong_exponent`: use the exact \(A+1\) corner, producing \(G_6=7\);
+   only scan triviality fails.
+3. `range_truncated`: report 19,999 as the last covered index; only range
+   coverage fails.
+4. `order_single_base`: replace the joint lcm order by
+   \(\operatorname{ord}_p(2)=40609\); only order scope fails.
+5. `anchor_wrong_prime`: replace \(p\) by the prime 17,218,219; only the
+   anchor leg fails.
+6. `gate_fixed`: change the observed planted-failure exit from zero to the
+   proper nonzero value; only the verifier's frozen-gate refutation leg fails.
+
+Every control printed its unique expected failed leg, all other legs
+`pass=true`, and `status=control-detected`.
+
+## Lot 4 — verdict
+
+**Verdict: refuted-as-stated.** The arbitrary-prime-power identity,
+composition law, exact 1-through-20,000 corner elimination, all-prime joint
+order inference, and known-prime anchor all survived fresh-context attack. The
+pinned evidence tree nevertheless presents its scan script as the checker for
+that corner conclusion, while the script's success predicate omits the corner
+result entirely. The exact \(A+1,d=6\) witness prints \(G_6=7\) and still exits
+zero.
+
+This verdict moves no tier and does not refute the surviving mathematical
+fragments. The commissioner decides whether repairing the one-line exit gate
+is sufficient for a regrade.
 
 ## Lot 5 — m=3 corner pin
 
@@ -1095,8 +1451,10 @@ The binding order is lots 1, 2, 3, 4, 5. Lot 1 consumes no batch-internal
 claim. Lot 2 was verified after Lot 1 and re-derived the only lot-1 fragment it
 names, so it does not depend on Lot 1's refuted conjunction. Lot 3 consumes no
 earlier lot: it re-derives its state law and census data from the frozen
-definitions. Later lots will treat earlier results only at the standing earned
-in this same report; no citation cycle is permitted.
+definitions. Lot 4 consumes no earlier lot; the relative-phase wall's use of
+the sieve is the reverse dependency direction. Lot 5 will treat earlier
+results only at the standing earned in this same report; no citation cycle is
+permitted.
 
 ## Pooled verdict summary
 
@@ -1105,12 +1463,12 @@ in this same report; no citation cycle is permitted.
 | 1 | degree-two carry-form decision page | **refuted-as-stated** |
 | 2 | relative_phase_wall | **refutation-failed** |
 | 3 | conductor_orbit admission price and state-interval law | **refuted-as-stated** |
-| 4 | small-order strata sieve | pending |
+| 4 | small-order strata sieve | **refuted-as-stated** |
 | 5 | m=3 corner pin | pending |
 
 ## Debts
 
-Lots 4–5 remain to be verified, one per subsequent EXECUTE pass. The final
+Lot 5 remains to be verified in the next EXECUTE pass. The final
 filing must repeat the live parent-ledger dependency read, run the steward gate
 battery, post the whole-docket verdict/spend table, and finish the node in that
 same final iteration.

@@ -20,6 +20,7 @@ git -C "$ROOT" archive "$PIN" \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index.md \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier \
+  math/spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve \
   | tar -x -C "$DEST"
 
 printf 'pin=%s\n' "$PIN"

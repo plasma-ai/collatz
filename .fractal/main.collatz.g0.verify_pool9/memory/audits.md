@@ -61,6 +61,100 @@ updated: 2026-07-31T15:25:27Z
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
 
+## Fable 5 (claude-fable-5) — 2026-07-31T18:09 UTC — 108.4
+
+- **Central product:** the lot-4 verdict filing — `report/report.md` Lot 4
+  parts (a)–(e) + harness section + verdict **refuted-as-stated** for the
+  small_order_strata_sieve succinct identity + corner elimination (the
+  pinned evidence tree presents `succinct_gcd_identity.py` as the checker
+  for the corner all-trivial claim and twice directs "re-run the script to
+  verify", while the script's success predicate gates only toy/grid
+  failures and ignores `corner_nontrivial_G_d`; the mathematical core —
+  arbitrary-divisor/prime-power identity, exact d<=20000 scan, all-prime
+  joint-order scope, p=17218217 anchor — survived); updated `RECORD.md`;
+  the disjoint harness `harness/lot4_small_order_strata_sieve/` (audit.py,
+  controls.sh, rerun.sh, requirements.lock); `extract.sh` extended with the
+  frozen route tree.
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason:** every load-bearing surface reproduced fresh. (1) The stated
+  rerun command
+  (`PYTHON=python3 bash .../lot4_small_order_strata_sieve/rerun.sh`) exited
+  0 from my own invocation: author clean scan exit 0 with range 1..20000,
+  zero nontrivial G_d, 11,925 nontrivial H_d, max 328 bits, JSON equal to
+  the committed provenance file; anchor p:17218217 g:12705234
+  order:17218216; the A+1 demonstration printed `d:6 G_d:7`, exit 0,
+  `flipped_exit=false`; six verifier legs `checks=6 failures=0` with the
+  independent delta-first scan finding `left_candidate_count=0` (the
+  stronger fact gcd(Delta,2^d-1)=1 throughout) and the SAME digest
+  `00313813...`; `verifier_controls=6 detected=6`, each control flipping
+  EXACTLY its named leg (radical_only → prime_power_identity, value 7 vs
+  49; scan_wrong_exponent → scan_triviality with the planted {d:6,G_d:7};
+  range_truncated → scan_range 19,999; order_single_base → order_scope
+  claimed 40609; anchor_wrong_prime → anchor at 17218219 with residue
+  3,698,858; gate_fixed → author_exit_gate, the refutation leg's own
+  failing input). (2) The decisive witness verified MY OWN WAY, bypassing
+  the harness: my own `git archive` extraction of the pin, my own one-line
+  sed mutation (diff shows exactly the constant), my own run printed
+  `corner_nontrivial_G_d=[{d:6,G_d:7,H_d:7}]` with empty toy/grid lists and
+  **exit 0**; frozen line 142 read from my extraction is exactly
+  `raise SystemExit(0 if not toy_failures and not grid_failures else 1)`
+  and the corner accumulator (lines 84–112) never feeds it, while the
+  gating toy/grid checks are corner-independent. (3) Statement fidelity
+  from my own read of the pinned bytes: the evidence index says the script
+  "proves and checks ... then scans the actual corner, finding G_d = 1 for
+  all d <= 20000" and both the JSON blurb and the index tail say "re-run
+  the script to verify" — the script is the page's stated verification
+  mechanism, so exit-insensitivity to the corner result falsifies the
+  presented contract (same defect class as lot 3's twin control;
+  the commissioned brief explicitly poses the exit-gating question);
+  the route page's own claims (identity, scan, all-prime joint-order
+  consequence, anchor, unscanned gap honesty) match the report's (a)
+  restatement. (4) My own independent arithmetic (not the harness):
+  Kx−AM=1 at the report's Bézout pair; A odd, Delta odd, Delta≡2 mod 3;
+  deterministic Miller–Rabin primality of 17218217; 2^A≡3^K mod p;
+  g=12705234 with g^K=2, g^A=3 mod p; ord(2)=40609, ord(3)=ord(g)=p−1=
+  2^3·53·40609 (both odd factors prime, product exact, cofactor
+  certification, lcm law); control prime 17218219 residue 3,698,858;
+  synthetic (2,13) d=42 gives G_42=49=7^2 (prime-power multiplicity
+  retained, radical answer 7 refuted); A+1 corner G_6=7 and clean G_6=1 by
+  modular arithmetic; my own delta-first sample d<=300 all-trivial;
+  composition law at toy (41,65) all m,n<25; identity vs direct cleared
+  form at the negative twin (7,11) d<=30. The identity's (c)1 derivation
+  re-checked algebraically: g^K=2^{1+AM}3^{−KM}=2 via 2^A=3^K, g^A=3^{Kx−AM}=3,
+  both directions of the divisor equivalence, no squarefreeness anywhere.
+  (5) The anchor engine's own gate checked (the report is silent on it,
+  warranted): asserts fire before the print — primality, factorization
+  product, p|Delta, full order. (6) (e) re-checked against the LIVE parent
+  ledger (`git show main.collatz.g0:math/lemmas.md`): L2 proved tier 2,
+  L371/L372 proved tier 1 (both carrying 17218217 as corroboration, cited
+  not consumed), L5/L118/L167 tier 1 fences, L526 open, L573/L618/L619
+  tier 0, zero `standing: stale` marks anywhere in the live ledger — agrees
+  with the filing. (7) Contract sweep against the frozen
+  `wiki/nodes/verify.md` (my own extraction): (a)–(e) complete per claim,
+  canonical modes + named patterns verdicted item-by-item, three weakest
+  steps re-derived, strongest attack exhibited (and it succeeded — stated
+  plainly), verdict word in full, no tier move, independence section
+  extended with lot 4's four PREPARE checks as command output, RECORD.md
+  moved lot 4 to Filed with lot 5 honest pending, pooled summary current.
+  (8) Fence check: `git status --porcelain` shows only node-tree paths
+  (report/, harness/, RECORD.md, memory/, plans/) — no corpus surface
+  touched. Quality note, not a defect: the harness controls reuse the
+  baseline's scan cache (constants asserted) rather than recomputing the
+  197-second scan per control — the perturbations act on the checked
+  quantities downstream of the cache, so no control is weakened.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+  empty-stream hash — the whole product lives under the node tree, which
+  the token excludes by design; no corpus surface changed; same token as
+  the lot-1/2/3 passes for the same reason). Exact command run, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## Fable 5 (claude-fable-5) — 2026-07-31T17:13 UTC — 108.3
 
 - **Central product:** the lot-3 verdict filing — `report/report.md` Lot 3

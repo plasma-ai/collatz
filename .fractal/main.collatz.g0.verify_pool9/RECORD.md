@@ -3,7 +3,7 @@
 - Vehicle: `main.collatz.g0.verify_pool9`
 - Pin: `fcd08fb40b8834aa267eda51b37269f495dc6fba`
 - Frozen merge-base: `1e851280c914a128a068a7a82fccfd129f5d9e4b`
-- Last completed EXECUTE pass: `108.3`
+- Last completed EXECUTE pass: `108.4`
 - Report: `report/report.md`
 
 ## Filed
@@ -36,9 +36,17 @@
    only mode/status fields its JSON equals the clean JSON. Full audit:
    `report/report.md` under “Lot 3 — (a)” through “Lot 3 — verdict”. Runnable
    exhibit: `harness/lot3_certificate_admission_price/rerun.sh`.
+4. **small_order_strata_sieve succinct identity + corner elimination —
+   refuted-as-stated.** The mathematical core survived: the arbitrary-divisor
+   proof retains prime powers, a determinant-first scan independently finds
+   `G_d = 1` for every `1 <= d <= 20000`, the all-prime joint-order inference
+   has the stated scope, and the `p = 17218217` anchor reproduces. The exact
+   refutation is frozen `succinct_gcd_identity.py:142`: its success predicate
+   gates only toy/grid failures. Incrementing only `CORNER_A` produces
+   `G_6 = 7` with empty toy/grid failures and process exit 0. Full audit:
+   `report/report.md` under “Lot 4 — (a)” through “Lot 4 — verdict”. Runnable
+   exhibit: `harness/lot4_small_order_strata_sieve/rerun.sh`.
 
 ## Pending
 
-4. `routes/small_order_strata_sieve/` succinct identity and corner
-   elimination.
 5. `routes/wrap_undershoot_stratification/` m=3 corner pin.

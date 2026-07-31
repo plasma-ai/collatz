@@ -104,13 +104,21 @@ updated: 2026-07-31T15:25:27Z
   law, (7,5)/(9,5)/(9,6) figures — survived attack). Report section
   complete; harness `harness/lot3_certificate_admission_price/rerun.sh`
   green; AUDIT verdict SURVIVED (see memory/audits.md). Completion note
-  owed to the parent at COMMIT this pass.
+  SENT to the parent (msg 1886, uuid B51566FF, priority 7; confirmed in
+  `fractal radio sent`) — no obligation outstanding.
 - Lot 4 (small_order_strata_sieve succinct gcd identity + corner
-  elimination): not started — NEXT.
-- Lot 5 (m=3 corner pin): not started.
+  elimination): FILED — verdict **refuted-as-stated** (the mathematical core
+  survived: arbitrary-divisor/prime-power identity, exact `d <= 20000` scan,
+  joint-order scope, and the `p = 17218217` anchor; the frozen scan engine's
+  exit gate falls because line 142 ignores `corner_nontrivial_G_d`, and the
+  exact `CORNER_A + 1`, `d = 6` witness prints `G_6 = 7` with exit 0). Report
+  section complete; harness
+  `harness/lot4_small_order_strata_sieve/rerun.sh` green. Completion note is
+  a COMMIT-step obligation.
+- Lot 5 (m=3 corner pin): not started — NEXT.
 - Report skeleton: `report/report.md` live (header + independence filled,
-  lots 1–3 complete, lots 4–5 honest pending stubs); root `RECORD.md`
-  current (lots 1–3 under Filed, 4–5 under Pending).
+  lots 1–4 complete, lot 5 honest pending); root `RECORD.md` current (lots
+  1–4 under Filed, 5 under Pending).
 - Subscription self-check at first PLAN: DONE — `fractal radio subs` printed
   header only (`sub_id,node,target,channel,created_at`), zero rows, nothing
   auto-wired, nothing consumed; inbox 0 unread / 0 total at the same read.
