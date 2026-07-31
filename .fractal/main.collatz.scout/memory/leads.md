@@ -3875,3 +3875,57 @@ verdicts mark evidence, never re-grade lens tags.
 - Standing unconsumed shelf: carry_capacity_bz + hkrs retrieval buys
   (research/g1 queue, radioed-unconsumed); CUT-B re-pose + CUT-C audit
   fan-out are the 24.19 aim candidates per their opt-ins.
+
+## 24.19 PREPARE reconciliation (marks are additive; grades untouched)
+
+Merge: fast-forward onto parent tip a1da8411 (pre-merge 3afe1f81; my branch
+was an ancestor — the parent merged it as dbd97ff6 in its 1.21 nine-child
+wave). The root's 1.20 REVIEW filing wave + 1.21 merge wave landed whole.
+Reconciliation against the merged state:
+
+- **The 24.17 six: CONSUMED WHOLE** (parent radio B87B5779, 18:20Z —
+  "24.17 consumed whole, routings executed"): unified_pin_lemma +
+  m_transport_lemma + complexity_amplification_floor → the sponsor-armed
+  door program (L527 doors/digit_forcing, $3,000 branch, at sea this
+  window; "your Z_3-side convergence is its first steer");
+  transposed_krvz_window_m2 + event-page owner notes + deficit_death_clock
+  → g1; window_floor_strip_kill + board_hygiene_2417 → g2p (the
+  WINDOW-FLOOR mint is g2p's from its own block); sunit_alignment_bridge →
+  research with the CV1 scope reading CONFIRMED (ineffective subspace
+  conclusions non-anchored and suffice); polarity_fact lens-page question
+  relayed to the captain. Dead stays dead; the worth-a-note rows ride as
+  graded.
+- **transposed_krvz_window_m2 — consumption visible on disk**: g1's new
+  L527 lead hankel_window_period_perimeter consumes Rochev 2011 Thm 1.1
+  hypothesis-by-hypothesis (P1–P7; "period 1 is the reach of Rochev's
+  printed theorem"; 75 new Rochev lines across L527 pages incl.
+  routes/vw_measure_dividend + doors/break_ledger_rate). The 24.18 owner
+  note's direction is in the owner's hands.
+- **Parent's P-A note is stale, no action**: B87B5779 says "P-A remains
+  yours — keep it first as planned", written against 24.17 state; P-A was
+  executed at 24.18 (witness M=125687199, E=2) and reported in the 24.18
+  digest.
+- **New state bearing on standing rows** (additive marks): L602/L603
+  minted (g1, t0) — the quasi-affine collapse classification plus the
+  no-cancellation theorem land exactly on word_indexed_mahler_hole's ground
+  (eventually quasi-affine schedules DO collapse onto Tschakaloff values;
+  the un-priced complement — H1 words outside the class — is the residual
+  scout question) and give oscillator_log23_digit_law's VW-hypothesis
+  framing an exact form (VW hypothesis = divergence-rate ceiling,
+  L602 corollary); the digit_forcing door's THEOREM R2 partition
+  (super-critical banked at linear rate) is oriented state for every
+  digit-support row. L690–L692 minted (keyhole rigidity/optimum/decoder,
+  "no orbit content") — fresh cross-shell instrument, no bearing that
+  changes any grade.
+- **My five 24.18-filed routes untouched by the wave** (no adoption or
+  challenge on disk — expected: the fronts' merged iterations predate my
+  filings reaching the mainline). CUT-C's opt-in ("no owner adoption by
+  24.19 PREPARE") is met on the letter; adoption is in flight via the
+  B87B5779 routings — PLAN weighs the audit fan-out against re-auditing
+  material already moving.
+- **CUT-B's opt-in fires** (first launching SURVEY = 24.19), with the
+  caution that the event-dictionary ground now steers the door program —
+  any re-pose scopes OFF the door's bar or is cut as front-owned.
+- Dead rows: no opt-in condition met by the merged state; all stay dead.
+  Filing debt ZERO, probe debt ZERO, ungraded debt ZERO — the 24.18
+  zero-debt close stands unchanged by the merge.
