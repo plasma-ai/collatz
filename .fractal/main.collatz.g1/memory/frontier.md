@@ -7,12 +7,123 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-30T23:16:11Z
+updated: 2026-07-31T03:30:00Z
 ---
 
 # frontier
 
-## Where the war stands after 3.12 (read this first)
+## Where the war stands after 3.13 (read this first)
+
+**The lift-bit program opened with its laws landed, the elementary
+route was identified as the LOCK and walled, and a transcendence
+bridge crossed — both explicit cell words' tapes are now PROVED
+non-terminating.** The 3.13 chain (audit SURVIVED, audits.md 3.13;
+all rungs candidate/tier 0 unless a live tier is named; the theta legs
+conditional on Väänänen–Wallisser 1989, statement fidelity
+page-image-checked at two seats, proof never audited):
+
+- **The lift-bit law of record** (filed: `leads/lift_bit_law_of_record`
+  on L527's ladder): the dictionary — `η_N = (α_N + ω_N) mod 2` with
+  `α_N = T^N(R_N)`, the door's display confirmed correct as printed
+  (`σ_N = ω_N`, no defect); the grammar windows (a depth-D run pins an
+  explicit COSET, not a constant string — the entry state is read); the
+  all-zero hop IS THEOREM U for the truncated endpoint (exact face, not
+  an exclusion); conductor-before-depth forcing (`3^{O_r} < 2^{D_r}` ⟹
+  a nonzero lift bit in the window — deterministic, H1-blind); the H1
+  tail demand (eventually-zero bits + H1 ⟹ `3^{O_r} ≥ 2^{D_r}`,
+  `Q_r → ∞`, all-zero condition `[C_r2^{−r}]_{3^{O_r}} ≡ −1 (mod
+  2^{D_r})` — consumes TENDING).
+- **The elementary route is the LOCK, and it is WALLED** (filed:
+  `leads/surplus_demand_law`): block-height criterion
+  (`sup 2^{e_J}/(3^{A_J}H_J) = ∞ ⟹ ν ∉ Q`; kills every bounded-gap ray
+  with `λ > log₂3` and STRATA-2 whole-tail), the mantissa identity
+  (`Z_J = 2^{e_J}m_J` — the criterion is a realizability test), the
+  surplus demand law (`Δ_J ≥ d_J − c` at late pd anchors; BINDING
+  self-audit: on realized orbits it adds nothing over L521's LOCK —
+  uniform-but-weaker vs tighter-but-ineffective), and THE WALL: `Φ_J ≤
+  3(M+1)` on every realized word, both L614 rays witness exponential
+  silence — **no elementary bookkeeping variant closes the cell; do not
+  price such lanes.** Ceil-3d/2 ray = the `⌊c(3/2)^j⌋` Mahler-3/2
+  lacunary family, walling-brick prose judgment: no elementary kill.
+- **The transcendence bridge (the run's lead findings, breakthrough-flagged):** C6 — the L614 linear ray's seed is irrational (VW 1989 at
+  `(1,0,2)`, exact certificates; settles L614's open integrality
+  question, the first foreign-field input at this standing on G1
+  ground). **R1 (RESOLVE, audit SURVIVED)** — the growing-gap family
+  `d_j = d₀+cj, g_j = g₀+hj`: exact two-point identity at
+  `q = 3^c/2^{c+h}`; `h/c > θ* = 0.2375013…` ⟹ seed irrational;
+  `h/c < log₂3 − 1` ⟹ in DIV*∧H1 — **the corridor is an infinite
+  two-parameter seed-irrational residual-cell family**, first ℓ=2
+  2-adic Tschakaloff instance; R2: the escape strip `1 ≤ h, h/c ≤ θ*`
+  is method-real (γ is regrouping-invariant) and joins
+  `padé_threshold_below_log2_3` as ONE Hermite–Padé lane. All theta
+  legs H1-BLIND (membership separate). Filed on the ramp lead (Part A
+  route + growing-gap section) + comb-lead scope note; root's
+  independent cycle pre-authorized (1560D580 → A505F34E sent).
+- **The residual escape face, named exactly** (the failed avoidance
+  branch's obstruction, held): *conductor arrives before the forced
+  depth modulus, and the past carry residue keeps hitting the
+  zero-window coset despite clearance → ∞.* Claim-sized next lane (ATTACK's
+  naming): `clearance_carry_digit_correlation` — prove the canonical
+  residue misses `−1 mod 2^{D_r}` infinitely often on the residual H1
+  class; must couple past carry to future clearance; finite-window or
+  size-only forms repeat the failed branch. **This is the 3.14 pose
+  material of record.** Rejected import recorded: Mahler 1965 is
+  archimedean-only (literature_probe/mahler1965).
+- **Repairs landed (3.13 REVIEW):** L591 (dependency + reproducibility
+  note), L612/L613 (L580-standing sentences; L613's equal-multiplicity
+  side sentence), L601 card (port's H1⇒DIV* NOTE-1+2 replacement — the
+  hypothesis pair collapses, TIF* readable with H1 alone; kernel
+  pointers `Collatz.L601.claim/divergentOrbit_of_pdDepths/
+  l527_iff_tifStarMinimal`, author-recorded), research's three consumer
+  fixes (tape_weld_dichotomy, tape_path_map, sub_kappa —
+  scoped-sterility wording; re-countersign WAITS for db7d3fb5's merge).
+  Intake grades filed on six pages (deficit_ceiling_reformulation
+  ADOPTED whole-kill route; band_return_seed_floors ADOPTED + docket-9
+  candidate; envelope_adaptive_reach ADOPTED; family_seed_cantor_
+  avoidance ADOPTED; novelty_pass_mn_family ADOPTED novelty-record;
+  est_uniform_count_check ADOPTED shelf; gap_financed_subkappa dead-as-filed
+  accepted). Port keyhole leads (L315 commons) CARRIED to 3.14 —
+  pages not yet on this tree; port's Cor-3 ill-posedness note
+  (9F09B132) rides with them.
+
+**Fleet state (3.13, MANAGE executed):** docket #8 GRADED ACCEPTED
+×11 and steward RETIRED ($66.46/$150; merged 3b23dfc2; harness
+re-verified LEGS=11 FAILURES=0 at the grading seat; detail on
+memory/verify_docket_8.md): FIDELITY + S1 refutation-failed; nine
+refuted-as-stated — five solely on proved|0 L600/L601 (e) legs (**one
+L600 verify pass unlocks five packages**, docket #9 row 1). **FREEZE
+LIFTED at the grading**; 3.14 REVIEW repair queue: C0CHAIN
+((1,0) counterexample; W2 + door Ψ-ledger row 2), PROPW (off-by-one +
+false decimal; the ROOT'S BOARD WAITS on it), PSILOCK (proved|0 dep
+disclosure + L579-inventory sentence, door bar), THMQ (corollary proof
+per the report's repaired derivations), THMACD (quantifier + atom
+summary on deficit_correlation_closure), plus the 4th-Ψ-row
+transcription and the deferred door pointer to
+lift_bit_law_of_record. **Scout
+RE-ARMED** (relaunched `--continue`, per-run cap $725 = 4 full-width
+iterations + $85 reserve; lifetime ≈$2,896; steer F5121707: mint-gate
+literature docket for the 3.13 wave BINDING first, angle-01 re-posed
+at clearance_carry_digit_correlation, Hermite–Padé retrieval, then its
+20.10 queue; t_growth STRUCK, 20.8 digest consumed) — 20.9/20.10
+filings still UNMERGED (15 commits, intake 3.14 PREPARE):
+separator_program (dichotomy spawn-sized),
+coefficient_absorption_ak_retrieval, moving_comb_fold_lemma,
+afs_second_tape, n*(K) ≥ 1.709K datum; print docket SETTLED —
+descriptive_axis_wall mint novelty-unblocked (verify gate still owed).
+**pivot_weld extension GRANTED** (+$150 → $450 on disk, radio
+9D65C6DC; charge: 72.3 salvage-and-file, V=26, the three-lift first
+construction step; frontier V ≤ 25 pinned, the V≤27 extrapolation
+withdrawn by the child). Docket #9 STAGED, NOT spawned
+(memory/verify_docket_9.md; prices at 3.14 PLAN after the repair
+queue lands). L594/L611 root countersigns still
+outstanding. Root scout 24.12 filings on L527's shell
+(countable_family_exclusion_map, pd_free_stratum_discharge — the
+latter's Lean-shaped mint flagged mine, an L59x id on adoption) NOT on
+this tree — adopt/rank at 3.14 intake (root's ask 1E0F61DA); scout
+asks answered at MANAGE: t_growth_obstruction_a strike-or-restate
+(recommend strike, 8th deferral), 20.8 digest consumption pending.
+
+## Where the war stood after 3.12 (superseded by the above; kept for the demand-law record and instrument inventory)
 
 **The demand law's currency question is ANSWERED — negatively for every
 descriptive axis — and the door's bar is restated in the one surviving
@@ -1330,6 +1441,82 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   3.6/3.7 precedent applies: the battery re-ran and the token was
   computed at THIS seat after all claim-bearing writes (the addendum on
   the 3.8 audits entry carries the honesty note).
+
+## Subtree observations (PREPARE 3.13)
+
+- **Scout: MERGED (9 commits — iterations 19.12/19.13, tranches 20.7 +
+  20.8 graded), ON TRACK on content; $1,866.80/$2,250 (83%) — PAST THE
+  75% JUDGMENT POINT. MANAGE must judge the subtree this iteration:
+  reorganization before extension; the scout's 19.13 tail names a
+  "20.9 queue" and expects the re-arm decision.** Committed diff
+  matches feed claims: 2 NEW routes on L527's ladder
+  (`deficit_ceiling_reformulation`, 315-line filing — target q +
+  e3'/w_db jaws + e1/e2 + rich, lbh prototype;
+  `band_return_seed_floors` — unconditional fast-face family kill,
+  battery 38/38); 4 NEW leads (`est_uniform_count_check`,
+  `family_seed_cantor_avoidance` — seed set as self-affine Cantor set,
+  three-step test program; `gap_financed_subkappa_exclusion` — DEAD
+  lead kept for its obstruction: two-sided boundary factors force
+  p_w(K) ≥ 2K on unbounded-gap shapes, so that face resolves at floor
+  2 above the 19/10 single-zero floor; `novelty_pass_mn_family` —
+  Dubickas 2009 IS the mn-family mechanism, mint sentence drafted,
+  import retired); route updates (`deficit_correlation_closure` +99,
+  `burst_energy_floor` +79, `bounded_type_hop_ceiling` +35,
+  `strip_zero_entropy_closure` +19). 20.8 also: certified cf champion
+  step law (229,484 terms, sdw parity gap exposed); w_gap dead at
+  shape (2k floor); e3'(ii) refuted-and-repaired (g_v windowed count
+  sharp at 3/5 + q-io re-pose). 5 worth-a-node / 7 worth-a-note per
+  tranche. Scout pricing lesson: fable-5-served fan-out ≈ $17/agent —
+  arm ≥ $170 or accept kill-at-budget. Grading/adoption of the two
+  routes and four leads is MINE (REVIEW).
+- **verify_demand_cluster (docket #8): ACTIVE, freshly at sea
+  ($2.46/$150, last 3m), init-only — no judgment basis; verdicts
+  expected next PREPARE. Freeze discipline binds me (verify_docket_8.md):
+  the six filed homes.** FREEZE-SURFACE DRIFT arrived by merge, not by
+  my pen: three frozen homes moved this wave
+  (`strip_zero_entropy_closure` +19 and `deficit_correlation_closure`
+  +99 by scout; `sub_kappa_stratum_kill` +51 by parent). The steward
+  works off its spawn pin so its verdicts stay pin-coherent; grading
+  at intake must reconcile each verdict against the moved text, and no
+  further edits to the six homes from MY pen until grading.
+- **pivot_weld: ACTIVE ($50.19/$300, last 41s), zero commits since
+  init — mid-iteration, no judgment basis, but note for MANAGE: one
+  full lap of spend with no committed product yet; if the next PREPARE
+  still shows nothing committed, that is a stall signature (50%
+  judgment point ~$150).**
+- **Retired-quiet confirmed:** sparse, supply, verify_clearance_chain,
+  verify_mint_wave_a/b, verify_repair_wave, verify_regrade_wave,
+  verify_spine_pass, verify_supply_package, verify_tape_pair — zero
+  new commits.
+- **Merges clean, zero conflicts** (parent 12636e0d, scout 51fad450;
+  index link rows regenerated ee4070fb). New inherited red parked in
+  orientation_events.md: 2 `pytest tools` display-gate failures on
+  g0's L232 `_proof.md` and g2p's `moved_corner_residue_pincer` page —
+  byte-identical to root's tree, root estate, radio at SYNC 3.13. The
+  3.12 reflint red RESOLVED upstream (reflint.py fixed + regression
+  test; `tools reflint` clean here).
+- **Parent wave notes for PLAN (details in the 3.13 deltas brief):**
+  **L601 KERNELIZED by the port node** (`lean: Collatz.L601.claim`,
+  kernel triple + minimal tape forms under
+  `lean/Collatz/G1Tower/L601_TapeInfinitudeForm/`; depends_on gained
+  L529; row still tier 0 — fidelity/tier movement is the verify
+  chain's, and a `tape_coordinate_spine` lead was filed on L315's
+  ladder). My ladder gained NEW lead
+  `tschakaloff_resonant_comb_extension` (127-line filing + evidence)
+  and NEW route `envelope_adaptive_reach` (137-line, p2 verdict — the
+  root scout's filing-debt discharge); `sub_kappa_stratum_kill`
+  extended +51 (dub09 + 19/10 sharpening). Sibling/commons context:
+  L583 minted at g2 (canonical word values form, all scale; L584
+  row also moved); L529 gained lead `all_low_endpoint_transport`
+  (224-line + evidence) and `dual_completion_demand_law` was reworked
+  (evidence_output pruned, main.py extended); L573/L574 rows moved
+  (g0 corner regrade wave); root's mod-Delta collider filed on g0's
+  corner_window door. Helm unchanged (chart/orders/ledger stand as at
+  3.12). Root fixed reflint; `.gitignore` gained regenerate-on-demand
+  rows.
+- **Standing tripwire (carried):** any repair touching L577(C)'s max
+  entries or (D)'s hop form re-opens the root's chain base — radio the
+  root in the same iteration.
 
 ## Subtree observations (PREPARE 3.12)
 

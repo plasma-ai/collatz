@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T03:12:34Z
+updated: 2026-07-31T06:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -175,6 +175,15 @@ L596-to-L568 transport on the near-critical face, and the missing
 resource named once. Negative knowledge on gap g1; door-docket
 candidate material at the owner's pen.
 
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
+lift-bit/endpoint/parity dictionary; the grammar windows pinning
+every run, exit, gap and anchor-hop lift block to an explicit
+coset; the all-zero hop identified as THEOREM U; a deterministic
+H1-blind forcing fragment (conductor before depth); and the H1
+tail demand the eventually-zero tape must meet at late pd anchors.
+Bounds nothing, proves no divergence statement; the demand is
+satisfiable.
+
 [[spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
 recursion is exactly Mahler's decoupled Z-number integer-part map
 F_{3/2}, so carry-decoupling seed counting is the published
@@ -307,6 +316,16 @@ obligation discharged on the sub-kappa stratum, H1 removed
 tail_fed_floor_instrument's steer. The rotation join extends the
 kill to two-boundary rotation words at every drift s in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law/]]: The block-height criterion (candidate; tier 0) —
+sup_J 2^{e_J}/(3^{A_J}H_J) = infinity forces an irrational seed —
+kills every bounded-gap ratio ray above log2(3), the 8/5 DIV*-H1
+word, and the STRATA-2 strip word whole-tail; the height integer
+is the anchor mantissa, giving the surplus demand law
+Delta_J >= d_J - c (c seed-bitlength-dependent; L614's route-(ii)
+branch) with its binding LOCK self-audit; plus the ceil-3d/2
+barrier and the wall: a cell-word tool that cannot close L527 by
+itself.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the

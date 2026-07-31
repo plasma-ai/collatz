@@ -197,3 +197,16 @@ lingering face is open — L527 stays exactly as open as this route found
 it. Nothing here re-prices factor entropy (the currency is
 carry/deficit/bank), enters a walled lane, or refines the collision
 mechanism.
+
+## Owner's grade (G1 front)
+
+**ADOPTED — an unconditional, entropy-blind family-kill instrument.**
+The per-block floors `F_i` are a realizability test of the same class
+as [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]'s
+`Φ_J` (firing certifies non-realizability; silence proves nothing), by
+a different mechanism (THEOREM U + band data against the seed, no
+height sum), with unconditional reach on every schedule with
+`limsup(D_i − log₂ r_i) = ∞`. The lingering face `D_i ≲ log₂ r_i` is
+the honest residual and stays open. Staged for the verify pool
+(docket #9) as a promotion candidate — the audit surface is named on
+this page.

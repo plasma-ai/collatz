@@ -125,3 +125,15 @@ already-commissioned fleet-pool pass; no G1 chain leans on leg A's
 irrationality before that audit survives. Odd per-period exponent sums
 (q = 3^e/2^e, e odd) are excluded as stated -- the e-uniform extension is
 the auditor's call, never assumed.
+
+## Scope note on leg B's boundary
+
+Leg B's dichotomy fence concerns its own structured-collapse regrouping
+notion (finite AP-partitions of the block index set). The Mersenne WEIGHT
+term-split at arithmetic gap schedules is a different move that crosses
+that boundary legally — two theta ladders at the same modulus
+3^c/2^{c+h} — and the growing-gap corridor result
+([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|the ramp lead's growing-gap two-value extension]])
+is the witness that the "spend on crossing stratum 3 is priced off"
+practical fence was too wide. Leg B's "(iii) impossible" verdict about
+its own collapse notion is NOT contradicted.

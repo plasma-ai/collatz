@@ -23,8 +23,8 @@ statement: |
       C_M(K) = q_M^2 * sum_{W=1}^K B_W.
 
   The census is stated as an explicit conditional on its two cited
-  carriers, read live at their rows (both tier 0), never a silent
-  citation: L580(b)'s bridge identity, nondegeneracy, ratio recovery,
+  carriers, read live at their rows (standing the ledger's to state),
+  never a silent citation: L580(b)'s bridge identity, nondegeneracy, ratio recovery,
   and visit-once assembly (cited, never re-proved here), and L611's
   coefficient-uniform ESS count with its `B_W` specialization (as
   repaired on that row). Conditional on those carriers and nothing
@@ -137,9 +137,10 @@ transfer to the pd-anchor substream and no recurrence forcing.
 L611 supplies the ESS theorem and constants only.  L580 supplies exactly
 its bridge identity, nondegeneracy proof, ratio recovery, and visit-once
 assembly.  Both edges are explicit conditionals of the statement, never
-silent citations: L580(b) is an out-of-batch tier-0 carrier — the census
-conditions on its cited bridge mathematics as filed on that row — and
-L611 is consumed as repaired on its row, tier 0, read live.  The Evertse primary-pass lead's explicitly defective old
+silent citations: L580(b) is an out-of-batch carrier — the census
+conditions on its cited bridge mathematics as filed on that row, its
+standing the ledger's to state — and L611 is consumed as repaired on
+its row, read live.  The Evertse primary-pass lead's explicitly defective old
 phrase — “no bound on the solutions is available, only on their number”
 — conflated two absent outputs.  The two repairs are: Evertse 1984 gives
 neither a numerical cardinality bound nor a coordinate-height/location

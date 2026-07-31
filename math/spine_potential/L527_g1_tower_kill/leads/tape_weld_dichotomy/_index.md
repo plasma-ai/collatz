@@ -154,8 +154,10 @@ read the tail. The growth/analytic tail-fed branch (L683's FLOOR) is dead
 with its obstruction recorded at
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
 the FLOOR-narrowed class still realizes every prefix (washout), the
-residual statement is equivalent to L527 itself, and the comparison is
-Diophantine-free at both places. The anchor-side branch (L580/L379's
+residual statement is equivalent to L527 itself, and the
+natural-partial-sum and levelwise-cylinder comparisons are sterile at
+their scopes; the general approximation-quality route remains open
+(witnessed by the sparse Liouville witness on that lead). The anchor-side branch (L580/L379's
 THEOREM U data) remains a named external input; the present page neither
 proves it sufficient nor claims it is the unique possible input.
 
