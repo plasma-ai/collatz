@@ -21,6 +21,10 @@
   "Collatz.G0Cycles.L375_C1Kernel.Fidelity",
   "Collatz.G0Cycles.L375_C1Kernel.Proof",
   "Collatz.G0Cycles.L375_C1Kernel.Statement",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.Fidelity",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.Minimal",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.Proof",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.Statement",
   "Collatz.G2Divergence.L153_OffsetSumTelescope.Fidelity",
   "Collatz.G2Divergence.L153_OffsetSumTelescope.Proof",
   "Collatz.G2Divergence.L153_OffsetSumTelescope.Statement",
@@ -151,7 +155,9 @@
   "Collatz.L526.statement",
   "Collatz.L527.statement",
   "Collatz.L528.statement",
-  "Collatz.L529.statement"],
+  "Collatz.L529.statement",
+  "Collatz.L601.statement",
+  "Collatz.L601.claim"],
  "claims":
  [{"statement":
    {"sha256": "1f1213eaf5c938803169bae131978522d62b5b044c747aa21d90566ba8c89512",
@@ -416,4 +422,14 @@
    "id": "L529",
    "depends": [],
    "decls": [{"role": "statement", "name": "Collatz.L529.statement"}],
-   "axioms": ["propext", "Quot.sound"]}]}
+   "axioms": ["propext", "Quot.sound"]},
+  {"statement":
+   {"sha256": "b9f18c203b181dddbfb8dd0ed1e70b31f0502f0b73511739dba7c3982287f4cb",
+    "pretty": "Collatz.L527.statement ↔ Collatz.L601.TIFStar"},
+   "module": "Collatz.G1Tower.L601_TapeInfinitudeForm.Statement",
+   "id": "L601",
+   "depends": ["L527", "L529"],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L601.statement"},
+    {"role": "claim", "name": "Collatz.L601.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]}]}
