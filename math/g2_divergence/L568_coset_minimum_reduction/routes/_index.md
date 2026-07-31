@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T09:59:35Z
+updated: 2026-07-31T11:38:42Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -25,10 +25,12 @@ the dlog of the previous conductor. Lead language throughout.
 depth: on the principal/twin cosets of the recorded spine rungs,
 the deep-regime census below D/ord reduces to at most one nonanchor
 root per sign after division by the least 3^s anchor chain --
-verified exactly through 393-bit conductors -- while two exact
-S-unit killers and an exhaustive arbitrary-coset scan pin the two
-obligations any theorem must discharge: the near-critical
-hypothesis and the coset-inventory fiber.  Lead language throughout.
+verified exactly through 393-bit conductors -- refuted at two
+imprimitive cells, so primitivity gcd(A,K)=1 enters the hypothesis;
+the coset-inventory fiber is priced no-inventory by an exact
+Poisson calibration, and an accident-budget null prices the whole
+record as consistent with noise, naming the finite battery that
+would decide it.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/factor_aware_two_clause_repose/_index|factor_aware_two_clause_repose/]]: Open route: the surviving re-pose of the periodic-conductor order
 import after its displayed dominant-case inequality was refuted at
@@ -38,14 +40,40 @@ per-factor demand floor, and (FA-II) a certified finite-window
 decision for r < R(pi). Calibrated onsets; the sole open arithmetic
 content is the X_d cap. Lead language throughout.
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/imprimitive_telescope/_index|imprimitive_telescope/]]: Open route on the composite-cell structure of the deep-regime
+census: at imprimitive S-unit conductors the diagonal subgroup
+factors through a generalized-CRT fiber product -- membership at
+each algebraic block plus dlog compatibility across blocks -- and
+the census law of the finite-alphabet route fails there by exact
+witness, with the compatibility leg mutation-verified
+load-bearing.  The surviving statement is the fiber-product
+identity itself; the posed sub-problem is uniform control of its
+compatibility fiber on the doubled/multiples family, or the
+primitive-rung law with the witnesses as boundary stones.  Lead
+language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/omega_pair_lemma/_index|omega_pair_lemma/]]: Open route on the pair structure of the deep census: any two
+census members of one coset satisfy a four-monomial bounded-wrap
+S-unit pair equation over <2,3>, whose degenerate closure is
+two lines, whose nondegenerate solutions fall under a uniform
+finite count, and whose corollaries -- gap self-improvement past
+v+1, translated-window coverage by lift reset, and the
+universality split of the windowed minimum -- are the route's
+product.  The base-event catalog is corrected to five events by
+exact falsification of the three-event prefix.  Lead language
+throughout.
+
 [[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/_index|structured_strata_closure/]]: Open route purifying Zone II to its rough core: deep smallness
 events with 2-3-smooth Bezout cofactor reduce, after chain dedup,
 to an exact dimension-2 product inequality whose proper subspaces
 are precisely the class = maximal-run = one-chain-head quotient
-verified exhaustively at the base rungs, so the quantitative
-Subspace count caps the smooth stratum rung-uniformly with no
-order or factoring input.  Two named bridge obligations remain.
-Lead language throughout.
+verified exhaustively at the base rungs.  The exponent-control leg
+is discharged as restated by a three-line anchor-origin lemma
+whose single hypothesis -- the origin lies on the anchor lattice --
+is exactly the surviving obligation: measured coverage diameters
+are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
+anchor-empty coset; the growth-law leg is deleted by a rung-local
+epsilon lemma at recorded strength.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient form
 onto SAT-searched exact-string rewriting termination certificates
