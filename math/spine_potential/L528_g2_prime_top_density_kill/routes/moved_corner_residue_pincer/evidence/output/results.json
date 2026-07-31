@@ -29,5 +29,13 @@
     3236
   ],
   "enemy_next_depth": 6543101591,
-  "twin_cycle_blocks": 9
+  "twin_cycle_blocks": 9,
+  "separation_pairs": 930,
+  "alternating_words": 1296,
+  "ceiling_prefixes": 688,
+  "macro_families": 2,
+  "separator_prefixes": 20480,
+  "middle_band_letters": 420,
+  "u_plus_words": 199287,
+  "locality_words": 5
 }
