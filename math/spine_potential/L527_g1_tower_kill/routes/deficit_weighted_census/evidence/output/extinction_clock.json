@@ -1,0 +1,294 @@
+{
+  "bounds": {
+    "J": [
+      1,
+      30
+    ],
+    "N": [
+      1,
+      60
+    ]
+  },
+  "clock": {
+    "1": 2,
+    "2": 4,
+    "3": 6,
+    "4": 6,
+    "5": 8,
+    "6": 8,
+    "7": 14,
+    "8": 14,
+    "9": 14,
+    "10": 14,
+    "11": 15,
+    "12": 17,
+    "13": 17,
+    "14": 19,
+    "15": 23,
+    "16": 23,
+    "17": 23,
+    "18": 24,
+    "19": 26,
+    "20": 26,
+    "21": 29,
+    "22": 29,
+    "23": 31,
+    "24": 33,
+    "25": 33,
+    "26": 34,
+    "27": 39,
+    "28": 39,
+    "29": 44,
+    "30": 44
+  },
+  "frontier_rows": [
+    {
+      "N": 1,
+      "nodes": 1,
+      "min_bitlength": 1
+    },
+    {
+      "N": 2,
+      "nodes": 1,
+      "min_bitlength": 2
+    },
+    {
+      "N": 3,
+      "nodes": 2,
+      "min_bitlength": 2
+    },
+    {
+      "N": 4,
+      "nodes": 3,
+      "min_bitlength": 3
+    },
+    {
+      "N": 5,
+      "nodes": 4,
+      "min_bitlength": 3
+    },
+    {
+      "N": 6,
+      "nodes": 5,
+      "min_bitlength": 5
+    },
+    {
+      "N": 7,
+      "nodes": 7,
+      "min_bitlength": 5
+    },
+    {
+      "N": 8,
+      "nodes": 8,
+      "min_bitlength": 7
+    },
+    {
+      "N": 9,
+      "nodes": 10,
+      "min_bitlength": 7
+    },
+    {
+      "N": 10,
+      "nodes": 11,
+      "min_bitlength": 7
+    },
+    {
+      "N": 11,
+      "nodes": 13,
+      "min_bitlength": 7
+    },
+    {
+      "N": 12,
+      "nodes": 16,
+      "min_bitlength": 7
+    },
+    {
+      "N": 13,
+      "nodes": 18,
+      "min_bitlength": 7
+    },
+    {
+      "N": 14,
+      "nodes": 21,
+      "min_bitlength": 11
+    },
+    {
+      "N": 15,
+      "nodes": 26,
+      "min_bitlength": 12
+    },
+    {
+      "N": 16,
+      "nodes": 29,
+      "min_bitlength": 12
+    },
+    {
+      "N": 17,
+      "nodes": 33,
+      "min_bitlength": 14
+    },
+    {
+      "N": 18,
+      "nodes": 38,
+      "min_bitlength": 14
+    },
+    {
+      "N": 19,
+      "nodes": 44,
+      "min_bitlength": 15
+    },
+    {
+      "N": 20,
+      "nodes": 50,
+      "min_bitlength": 15
+    },
+    {
+      "N": 21,
+      "nodes": 57,
+      "min_bitlength": 15
+    },
+    {
+      "N": 22,
+      "nodes": 66,
+      "min_bitlength": 15
+    },
+    {
+      "N": 23,
+      "nodes": 76,
+      "min_bitlength": 18
+    },
+    {
+      "N": 24,
+      "nodes": 85,
+      "min_bitlength": 19
+    },
+    {
+      "N": 25,
+      "nodes": 98,
+      "min_bitlength": 19
+    },
+    {
+      "N": 26,
+      "nodes": 111,
+      "min_bitlength": 21
+    },
+    {
+      "N": 27,
+      "nodes": 127,
+      "min_bitlength": 21
+    },
+    {
+      "N": 28,
+      "nodes": 143,
+      "min_bitlength": 21
+    },
+    {
+      "N": 29,
+      "nodes": 162,
+      "min_bitlength": 23
+    },
+    {
+      "N": 30,
+      "nodes": 184,
+      "min_bitlength": 23
+    },
+    {
+      "N": 31,
+      "nodes": 208,
+      "min_bitlength": 24
+    },
+    {
+      "N": 32,
+      "nodes": 234,
+      "min_bitlength": 24
+    },
+    {
+      "N": 33,
+      "nodes": 264,
+      "min_bitlength": 26
+    },
+    {
+      "N": 34,
+      "nodes": 297,
+      "min_bitlength": 27
+    },
+    {
+      "N": 35,
+      "nodes": 337,
+      "min_bitlength": 27
+    },
+    {
+      "N": 36,
+      "nodes": 382,
+      "min_bitlength": 27
+    },
+    {
+      "N": 37,
+      "nodes": 430,
+      "min_bitlength": 27
+    },
+    {
+      "N": 38,
+      "nodes": 485,
+      "min_bitlength": 27
+    },
+    {
+      "N": 39,
+      "nodes": 546,
+      "min_bitlength": 29
+    },
+    {
+      "N": 40,
+      "nodes": 615,
+      "min_bitlength": 29
+    },
+    {
+      "N": 41,
+      "nodes": 691,
+      "min_bitlength": 29
+    },
+    {
+      "N": 42,
+      "nodes": 773,
+      "min_bitlength": 29
+    },
+    {
+      "N": 43,
+      "nodes": 866,
+      "min_bitlength": 29
+    },
+    {
+      "N": 44,
+      "nodes": 970,
+      "min_bitlength": 34
+    }
+  ],
+  "strict_depth_growth_mutation_clock": {
+    "1": 2,
+    "2": 4,
+    "3": 6,
+    "4": 6,
+    "5": 8,
+    "6": 8,
+    "7": 14,
+    "8": 14,
+    "9": 14,
+    "10": 16,
+    "11": 16,
+    "12": 17,
+    "13": 19,
+    "14": 22,
+    "15": 23,
+    "16": 23,
+    "17": 25,
+    "18": 25,
+    "19": 26,
+    "20": 29
+  },
+  "assertions": {
+    "complete_through_max_J": true,
+    "reproduces_J2_through_J20": true,
+    "forced_N_above_J": true,
+    "strict_depth_growth_load_bearing": true
+  }
+}

@@ -364,3 +364,16 @@ wide-margin sanity guards in `new_work.py`. Full run under ten seconds.
   `ν(w)` is a Hecke–Mahler-shaped series in that deficit. **No transcendence
   statement is claimed or verified here** — the coordinate match is recorded so
   that filing, when it lands, is read against this normalization first.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — rank 2 of this intake, as an obstruction record.** The FLOOR
+branch of the weld dichotomy's surviving shape (f) is
+dead-with-obstruction, and the two obstruction theorems are the adopted
+assets: (VII) — the partial sums' reduced denominators are exactly
+`3^{p+1}` with zero Diophantine quality at the real place — and (VII′) —
+the 2-adic proximity data is a bijection, exactly one prefix per target
+per depth. Both enter this front's instrument-design fences: no size or
+approximation-quality comparison at either place. Consumption condition:
+an outside-subtree tier-0 record — it informs this front's aim and
+fences, never supports a proof step here.

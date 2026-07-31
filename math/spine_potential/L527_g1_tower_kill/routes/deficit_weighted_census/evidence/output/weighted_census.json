@@ -1,0 +1,277 @@
+{
+  "bounds": {
+    "full_tree_depth": 14,
+    "gap_class_max_N": 40,
+    "theta": [
+      1,
+      4
+    ]
+  },
+  "renewal_complement_checks": 16383,
+  "full_tree_histogram": {
+    "0": 8192,
+    "1": 4096,
+    "2": 2048,
+    "3": 1024,
+    "4": 512,
+    "5": 256,
+    "6": 128,
+    "7": 64,
+    "8": 32,
+    "9": 16,
+    "10": 8,
+    "11": 4,
+    "12": 2,
+    "13": 1,
+    "14": 1
+  },
+  "survival_census_checks": [
+    [
+      12,
+      4,
+      0
+    ],
+    [
+      12,
+      8,
+      1
+    ],
+    [
+      12,
+      12,
+      16
+    ],
+    [
+      18,
+      4,
+      0
+    ],
+    [
+      18,
+      8,
+      0
+    ],
+    [
+      18,
+      12,
+      0
+    ],
+    [
+      24,
+      4,
+      0
+    ],
+    [
+      24,
+      8,
+      0
+    ],
+    [
+      24,
+      12,
+      0
+    ]
+  ],
+  "uniform_scale_tail_checks": 374,
+  "gap_class_rows": {
+    "2": {
+      "count": 1,
+      "min_bitlength": 2,
+      "max_deficit": 0,
+      "W_exact": [
+        1,
+        16
+      ]
+    },
+    "4": {
+      "count": 3,
+      "min_bitlength": 3,
+      "max_deficit": 1,
+      "W_exact": [
+        3,
+        128
+      ]
+    },
+    "6": {
+      "count": 5,
+      "min_bitlength": 5,
+      "max_deficit": 1,
+      "W_exact": [
+        11,
+        4096
+      ]
+    },
+    "8": {
+      "count": 8,
+      "min_bitlength": 7,
+      "max_deficit": 1,
+      "W_exact": [
+        17,
+        65536
+      ]
+    },
+    "10": {
+      "count": 11,
+      "min_bitlength": 7,
+      "max_deficit": 3,
+      "W_exact": [
+        11,
+        65536
+      ]
+    },
+    "12": {
+      "count": 16,
+      "min_bitlength": 7,
+      "max_deficit": 5,
+      "W_exact": [
+        1063,
+        16777216
+      ]
+    },
+    "14": {
+      "count": 21,
+      "min_bitlength": 11,
+      "max_deficit": 3,
+      "W_exact": [
+        9,
+        16777216
+      ]
+    },
+    "16": {
+      "count": 29,
+      "min_bitlength": 12,
+      "max_deficit": 4,
+      "W_exact": [
+        89,
+        1073741824
+      ]
+    },
+    "18": {
+      "count": 38,
+      "min_bitlength": 14,
+      "max_deficit": 4,
+      "W_exact": [
+        689,
+        68719476736
+      ]
+    },
+    "20": {
+      "count": 50,
+      "min_bitlength": 15,
+      "max_deficit": 5,
+      "W_exact": [
+        283,
+        137438953472
+      ]
+    },
+    "22": {
+      "count": 66,
+      "min_bitlength": 15,
+      "max_deficit": 7,
+      "W_exact": [
+        4389,
+        4398046511104
+      ]
+    },
+    "24": {
+      "count": 85,
+      "min_bitlength": 19,
+      "max_deficit": 5,
+      "W_exact": [
+        41,
+        2199023255552
+      ]
+    },
+    "26": {
+      "count": 111,
+      "min_bitlength": 21,
+      "max_deficit": 5,
+      "W_exact": [
+        2595,
+        2251799813685248
+      ]
+    },
+    "28": {
+      "count": 143,
+      "min_bitlength": 21,
+      "max_deficit": 7,
+      "W_exact": [
+        10633,
+        36028797018963968
+      ]
+    },
+    "30": {
+      "count": 184,
+      "min_bitlength": 23,
+      "max_deficit": 7,
+      "W_exact": [
+        16757,
+        576460752303423488
+      ]
+    },
+    "32": {
+      "count": 234,
+      "min_bitlength": 24,
+      "max_deficit": 8,
+      "W_exact": [
+        38475,
+        9223372036854775808
+      ]
+    },
+    "34": {
+      "count": 297,
+      "min_bitlength": 27,
+      "max_deficit": 7,
+      "W_exact": [
+        1185,
+        4611686018427387904
+      ]
+    },
+    "36": {
+      "count": 382,
+      "min_bitlength": 27,
+      "max_deficit": 9,
+      "W_exact": [
+        283103,
+        2361183241434822606848
+      ]
+    },
+    "38": {
+      "count": 485,
+      "min_bitlength": 27,
+      "max_deficit": 11,
+      "W_exact": [
+        1134665,
+        18889465931478580854784
+      ]
+    },
+    "40": {
+      "count": 615,
+      "min_bitlength": 29,
+      "max_deficit": 11,
+      "W_exact": [
+        5314815,
+        1208925819614629174706176
+      ]
+    }
+  },
+  "theta_equals_one_half_boundary_mutation_tail_J2": {
+    "14": "11/2",
+    "30": "27/2",
+    "60": "57/2"
+  },
+  "proof_audit": {
+    "prefix_closed_survivor_sets": true,
+    "finite_scale_sets_decrease": true,
+    "uniform_tail_uses_strict_theta_below_half": true,
+    "converse_uses_only_finite_intersection": true,
+    "claim_is_equivalence_not_reduction": true
+  },
+  "assertions": {
+    "renewal_nonvacuous": true,
+    "histogram_exact_geometric": true,
+    "census_identity_nonvacuous": true,
+    "tail_bound_nonvacuous": true,
+    "strict_threshold_load_bearing": true
+  }
+}

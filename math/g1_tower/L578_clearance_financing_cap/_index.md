@@ -185,6 +185,13 @@ second bound. Both facts live as bar rationale on the rank-1 door.
 
 - [x] (a)–(f) proved and machine-checked; the even-step budget is the door
   bar's currency.
+- [x] The CG threshold collapse composes (a)/(b)/(e) with L577's clauses
+  into the clearance-grammar normal form — `CG(V)` ⟺ the threshold clause
+  alone — recorded on the
+  [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+  door and consumed by the
+  [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
+  lead.
 - [x] The evidence-coverage repair: the eq21 pinch leg checks the actual
   clause-(c) consequence and is exit-determining (the decorative bypass and
   reversed c_6 factor the pooled pass refuted are gone).

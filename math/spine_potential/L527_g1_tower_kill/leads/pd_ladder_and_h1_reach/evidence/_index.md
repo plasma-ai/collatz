@@ -10,16 +10,24 @@ desc: |
   with exact q_d power tests, the peak envelope at every peak, the
   in-stretch cylinder bound, factor counts to K = 512 on a
   250,000-letter prefix, and the exclusion arithmetic at four seeds to
-  2^1000. Cross-pinned on the 30k factor table. Exit 0 = green.
+  2^1000. Cross-pinned on the 30k factor table. family_certificate.py:
+  the schedule family -- five exact members (a = 1/2, 1, 3/2, 7/3, 3,
+  two offsets) built from the greedy rule, band and pd identities
+  walked, factor counts under 256(K+1)^2 on 60,000-letter prefixes,
+  exact exclusion-law firing depths at three seed scales, W-star head
+  cross-pin letter-for-letter; 102 checks, 16 mutation controls, exit
+  0. Exit 0 = green on every driver.
 tags: []
 sources: []
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-30T18:45:00Z
+updated: 2026-07-30T21:30:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/family_certificate.py|family_certificate.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/main.py|main.py]]: ...
 
@@ -57,3 +65,14 @@ computed 30,000-letter factor tables must both equal
 `{8:17, 16:33, 32:119, 64:564, 128:1445, 256:2858}` — a word-build drift in
 either leg fires here. Every number the lead states is printed or written to
 `output/` by these drivers; nothing is carried from a committed output.
+
+***
+
+`family_certificate.py` certifies the schedule-family section (run
+`python3 family_certificate.py out.json`; expected tail
+`checks=102 failures=0`): five exact family members at two offsets, the
+boundary-band invariant and per-block pd criterion per member, prefix factor
+counts below `256(K+1)^2`, exclusion-law firing at three seed scales with the
+minimal-depth-minus-one control, pairwise-distinct sampled words, and the
+W★ head cross-pin `(21,7),(22,9),(22,8),(23,9),(23,9),(23,9)` against the
+section above.

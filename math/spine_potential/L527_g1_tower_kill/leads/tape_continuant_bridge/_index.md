@@ -210,3 +210,12 @@ What remains open is the target itself: infinitely many aligned
 odd-state events on the `DIV* ∧ H1` class — TIF* in this coordinate. No
 finite computation addresses that quantifier, and this lead supplies no
 instrument for it.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — note grade, rank 3 of this intake.** An honest re-encoding
+by a unit at the continuant moduli, not a reduction — the entry says so
+itself. Adopted as vocabulary beside
+[[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]];
+no consumption is planned until an instrument needs the rung-aligned
+coordinates. Tier 0; the grade adopts a coordinate, never standing.

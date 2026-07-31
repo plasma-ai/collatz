@@ -1,0 +1,95 @@
+# L573 pool-4 independent harness
+
+Run all commands from the repository root.  Every frozen read is extracted from
+commit `42d65f4366d45736499f7c469a453643ab532b87` with `git archive`; no
+working-tree `math/` byte is read.
+
+## Independent mathematical battery
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/verify.py \
+  --repo-root . \
+  --out-dir .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot2/independent
+```
+
+The bounded inventories are 40,670 quotient-log entries and exactly 337,650
+\((h,t)\) pairs.  The five real legs check:
+
+1. a full-factor Pocklington certificate for \(p=17218217\), exact order of
+   \(z=2/3\), and \(p\mid 2^A-3^K\);
+2. the carry/crossing identity on a direct small-cell word and three large-cell
+   residue probes;
+3. all exceptional classes by subgroup discrete logs of orders \(8,53,40609\)
+   followed by CRT;
+4. \(\lfloor T\rfloor\) and all 25 base floors with rational directed series;
+5. the exact tail threshold, family/candidate counts, cap boundaries, and
+   exceptional/nonexceptional split.
+
+This is structurally disjoint from the author's route.  The author solves
+337,650 discrete logs separately by baby-step/giant-step and brackets \(T\)
+with the \(1/3,1/5\) log decomposition.  This harness builds only three small
+quotient tables, reconstructs every exponent by CRT, and uses
+\(\log 3=2\operatorname{atanh}(1/2)\) with an explicit rational exponential
+tail.  It imports and executes no author code.
+
+Demonstrate a verdict-flipping input for every real leg:
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/verify.py \
+  --repo-root . \
+  --out-dir .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot2/controls \
+  --controls
+```
+
+The planted controls are \(z^2\) (nonprimitive), a moved 2-letter, a fake
+low exception plus the false threshold 155, the wrong \(T\)-floor plus a
+shrunk \(1/20\) base window, and a doubled tail majorant plus an off-by-one
+family floor.  Each must print `CONTROL FLIPPED`; a control accepted by its
+real predicate exits nonzero.
+
+## Repaired proof-method surface
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/proof_surface_attack.py \
+  --repo-root .
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/proof_surface_attack.py \
+  --repo-root . --controls
+```
+
+The first command checks the repaired prime-cofactor sentence against the
+frozen AST and the complete prime-divisor inventory of \(p-1\).  The control
+restores the stale exhaustive-log wording and must reject it.
+
+## Frozen author reproduction
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/author_reproduction.py \
+  --repo-root . \
+  --out-dir .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot2/author
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/author_reproduction.py \
+  --repo-root . \
+  --out-dir .fractal/main.collatz.g0.verify_corner_pool4/tmp/execute/lot2/author_controls \
+  --controls
+```
+
+This leg runs the author program only as the object being reproduced.  It
+compares its printed PASS rows with the static check-site inventory, requires
+the final success marker, and checks the regenerated class table's SHA-256,
+row count, and header.  Its controls plant a wrong PASS count and a corrupt
+success marker; both must be rejected.
+
+## Strict dependency attack
+
+```sh
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/dependency_attack.py \
+  --repo-root . --parent-branch main.collatz.g0
+python3 .fractal/main.collatz.g0.verify_corner_pool4/harness/lot2_l573/dependency_attack.py \
+  --repo-root . --parent-branch main.collatz.g0 --controls
+```
+
+This is the sole live-upstream read: `git show
+main.collatz.g0:math/lemmas.md`.  The real attack exits zero only when it
+exhibits the two simultaneous part-(e) failures—L575 below tier 1 in the live
+ledger and lot 1 not passing this batch.  Its control substitutes a tier-1,
+`refutation-failed` L575; that input must clear the same predicate and print
+`CONTROL FLIPPED`.

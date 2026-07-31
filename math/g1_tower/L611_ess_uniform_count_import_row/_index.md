@@ -80,13 +80,21 @@ The definitions immediately preceding the theorem give exactly the field,
 group, equation, and nondegeneracy convention in the statement above.
 The paragraph immediately following it says that the bound depends only
 on \(n\) and \(r\), so coefficient-uniformity is source-literal.  The
-Evertse 2004 self-citation carrier gives the same formula and
-nondegeneracy convention.  Its convention allows an arbitrary
-characteristic-zero field whereas the Annals introduction first replaces
-the field by an algebraically closed one.  This is harmless: embed the
-field and group in an algebraic closure and apply the same bound there.
-The row states the primary's algebraically closed normalization.  No
-formula or hypothesis discrepancy remains.
+Evertse 2004 self-citation carrier gives the same count formula but NOT
+verbatim the same nondegeneracy convention: on its page 2, equation
+(1.3) prints the nonempty subsum index set as
+\(I\subseteq\{1,\ldots,r\}\), where ESS and this row require
+\(I\subseteq\{1,\ldots,n\}\).  The seam is an evident typographical slip
+in the carrier — the intended \(\{1,\ldots,n\}\) is forced by the
+\(n\)-term sum itself and is printed correctly in the Annals primary —
+and it has no effect on the import, whose nondegeneracy convention this
+row takes from the Annals primary alone; the seam is disclosed here
+rather than silently repaired.  The carrier's field convention allows an
+arbitrary characteristic-zero field whereas the Annals introduction
+first replaces the field by an algebraically closed one.  This is
+harmless: embed the field and group in an algebraic closure and apply
+the same bound there.  The row states the primary's algebraically closed
+normalization.
 
 Evertse–Győry Theorem 1 on journal page 331 works in its own, narrower
 notation: \(F\) is a finitely generated extension of \(\mathbb Q\),
@@ -190,21 +198,52 @@ outside its authoring chain.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded import row.  The source bytes and finite
-specializations are checked; the published theorem is consumed as
-published and has not been independently proved in this corpus.
+Proved as repaired, tier 0 — the card above is the repaired card; the
+refuted verdict attaches to the pre-repair card only.  The pooled
+dependency-ordered docket pass of record (freeze pin 837cce4d)
+adjudicated the pinned card refuted-as-stated, graded and accepted by
+the commissioning front, on exactly one defect, quoted: "On PDF page 2,
+equation (1.3) literally quantifies nonempty I ⊆ {1,…,r}, whereas ESS
+and L611 require I ⊆ {1,…,n}.  This is an evident source typo, not a
+counterexample to ESS, but silently repairing it makes the card's
+source-fidelity consequence false as written."  The repair executes
+exactly that shape: the "same nondegeneracy convention … no discrepancy
+remains" sentence is replaced by the exact convention-seam disclosure in
+the seam audit above.  The pass's verdict keeps the rest standing,
+quoted: "This verdict does not refute ESS Theorem 1.1, the
+Evertse--Győry precursor, the displayed B_W specialization, or the row's
+count-only scope; those survived the stated attacks."  The pass's keeper
+harness is adopted under `evidence/verify/` (structurally disjoint:
+prime-factor synthesis and a balanced product tree, fraction-free rank
+elimination, closed-form anchor generation; three named failing inputs).
+The row stays proved, tier 0, as repaired; the pooled post-repair
+re-verification (docket #7: L610–L613 with L591's repaired clauses) is
+the named next gate.  Statement-fidelity pass run: every quantifier,
+hypothesis, and constant in the repaired statement traced to its
+source-transcription or evidence line; no orphan claims.
+
+The source bytes and finite specializations are checked; the published
+theorem is consumed as published and has not been independently proved
+in this corpus.
 
 ## Roadmap
 
 - [x] Primary ESS transcription, carrier reconciliation, source pins,
   specialization constants, and runnable seam checks assembled.
-- [ ] Independent source-fidelity and whole-statement audit.
+- [x] Statement repair per the pooled docket verdict (owner's pen): the
+  carrier's eq (1.3) index-set seam disclosed in place of the false
+  "no discrepancy remains" note; the pass's keeper harness adopted
+  under evidence/verify/.
+- [ ] The pooled post-repair re-verification of the repaired row (the
+  pre-repair card's pass returned refuted-as-stated on the
+  source-fidelity note alone).
 - [ ] Place the Evertse–Győry and Evertse 2004 frozen bytes on the
   library shelf if the parent elects to carry them.
 
 **Next:**
 
-1. A fresh-context steward audit of the statement against all three
-   frozen sources.
+1. The re-verification pass on the repaired row (pooled with the
+   docket's repaired rows: L610, L612, L613, and L591's repaired
+   clauses).
 2. Consume the interface only through a separately proved fixed-group,
    nondegenerate, injective normalization.

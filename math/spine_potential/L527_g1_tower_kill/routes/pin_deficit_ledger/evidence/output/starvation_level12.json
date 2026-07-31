@@ -1,0 +1,293 @@
+{
+  "bounds": {
+    "level": 12,
+    "depth_cap": 30
+  },
+  "states": 31394102,
+  "hits": [
+    {
+      "schedule": [
+        2,
+        3
+      ],
+      "v2_q": 4,
+      "address_deficit": 0
+    }
+  ],
+  "forced_next_depth_after_quoted_hit": 1,
+  "next_window": [
+    4,
+    5
+  ],
+  "strict_lower_window_mutation": {
+    "bounds": {
+      "level": 8,
+      "cap": 18
+    },
+    "states": 182670,
+    "n_hits": 41,
+    "first_hits": [
+      {
+        "schedule": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          4,
+          4
+        ],
+        "v2_q": 5,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "v2_q": 5,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          6
+        ],
+        "v2_q": 8,
+        "address_deficit": 1
+      },
+      {
+        "schedule": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          4
+        ],
+        "v2_q": 6,
+        "address_deficit": 1
+      },
+      {
+        "schedule": [
+          2,
+          2,
+          2,
+          4
+        ],
+        "v2_q": 5,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          7
+        ],
+        "v2_q": 9,
+        "address_deficit": 3
+      },
+      {
+        "schedule": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          7,
+          7
+        ],
+        "v2_q": 8,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3
+        ],
+        "v2_q": 4,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "v2_q": 7,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          8
+        ],
+        "v2_q": 10,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          7
+        ],
+        "v2_q": 9,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          3,
+          3,
+          5,
+          5,
+          6,
+          6
+        ],
+        "v2_q": 9,
+        "address_deficit": 2
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          7
+        ],
+        "v2_q": 8,
+        "address_deficit": 1
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          6
+        ],
+        "v2_q": 7,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          4,
+          4,
+          4,
+          5,
+          6
+        ],
+        "v2_q": 7,
+        "address_deficit": 0
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7,
+          7
+        ],
+        "v2_q": 9,
+        "address_deficit": 1
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          4,
+          6,
+          10,
+          11,
+          11
+        ],
+        "v2_q": 12,
+        "address_deficit": 1
+      },
+      {
+        "schedule": [
+          2,
+          3,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "v2_q": 7,
+        "address_deficit": 1
+      },
+      {
+        "schedule": [
+          2,
+          4,
+          5,
+          6,
+          6,
+          8,
+          8,
+          12
+        ],
+        "v2_q": 14,
+        "address_deficit": 2
+      },
+      {
+        "schedule": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "v2_q": 4,
+        "address_deficit": 0
+      }
+    ]
+  },
+  "assertions": {
+    "exact_unique_hit": true,
+    "forced_continuation_outside_window": true,
+    "strict_lower_bound_load_bearing": true
+  }
+}

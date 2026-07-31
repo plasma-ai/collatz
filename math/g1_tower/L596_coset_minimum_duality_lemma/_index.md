@@ -17,20 +17,29 @@ statement: |
   `2^e·M_n(k) = 1 + 3^n·t`. These are the SAME integer identity with slots
   renamed, `(e, n, M, t) ↔ (d'+1, d, m', m)`: the current mantissa is a
   representative of the address `(−, −d)` mod `2^{d'+1}`, and the next
-  mantissa is a representative of `2^{−(d'+1)}` at conductor `3^d` (when
-  `m' < 3^d` it IS the least representative — the one-way floor of the
-  least-representative lead, its iff-form false with recorded equality
-  cases carried verbatim). Two-sign completeness on the real stream: the
-  plus-side event `m ≡ +3^{−d} (mod 2^g)` is exactly the gap, the
-  minus-side event `m ≡ −3^{−d} (mod 2^{d'+1})` exactly the `g ≡ 1` depth
-  demand — deep demands and deep gaps are the two signs of one address
-  family, so the two cells of L579's surviving face are one object.
+  mantissa is a representative of `2^{−(d'+1)}` at conductor `3^d` — the
+  exact floor form `m' = r + q·3^d` with `r` the least positive
+  representative of `2^{−(d'+1)}` mod `3^d` and `q ≥ 0` an integer, with
+  the genuine iff `m' = r ⟺ m' < 3^d` (equivalently `q = 0`; in this
+  form the floor implication's converse is tautologically true).
+  Two-sign completeness on the real stream, both next-modulus exclusions
+  printed (a bare congruence means valuation at least the displayed
+  level, never exactly it): the plus-side event `m ≡ +3^{−d} (mod 2^g)`
+  TOGETHER WITH `m ≢ +3^{−d} (mod 2^{g+1})` is exactly the gap `g`, and
+  at a gap-1 hop the minus-side event `m ≡ −3^{−d} (mod 2^{d'+1})`
+  TOGETHER WITH `m ≢ −3^{−d} (mod 2^{d'+2})` is exactly the `g ≡ 1`
+  depth demand at target depth `d'` — deep demands and deep gaps are the
+  two signs of one address family, so the two cells of L579's surviving
+  face are one object.
   Shared-realizer exhibit (the weave made an integer):
   `2^13·59 = 3^6·663 + 1` is simultaneously the kernel-side
   proper-segment minimum event `M_6(4) = 59`, the G1-side windowed
   least-representative event `R2(6,1,12) = 663`, and a realized THEOREM U
   hop `(6, 663, 1, 12, 59)`; a second instance at scale is
-  `2^28·1768513 = 3^16·11028287 + 1` with `M_16(9) = 1768513`.
+  `2^28·1768513 = 3^16·11028287 + 1` with `M_16(9) = 1768513` the
+  minimum of `M_16` on the segment `7 ≤ j ≤ 9` ONLY (the maximal such
+  segment ending at `j = 9`: it is NOT the minimum over `0 ≤ j ≤ 9`,
+  where `M_16(6) = 1497515` is smaller).
   WHAT DOES NOT TRANSPORT (the fence): the family crossing is walled by
   L557(c) (tier 1) — the two-prime coset minimum operates within ONE
   conductor, never across families; the raw converse dies on disjoint
@@ -38,11 +47,11 @@ statement: |
   CLASS with three faces never transported across them (`2^K` with
   `s = 3`, this front; `3^n` with `s = 8`, the kernel stratum; the S-unit
   rungs with `s = 2`, L568). [map: T]
-status: refuted
+status: proved
 tier: 0
 depends_on: [L379, L561, L557, L568, L579]
 created: 2026-07-30T02:32:00Z
-updated: 2026-07-30T02:32:00Z
+updated: 2026-07-30T19:05:28Z
 ---
 
 # g1_tower/L596_coset_minimum_duality_lemma
@@ -51,11 +60,12 @@ updated: 2026-07-30T02:32:00Z
 
 [[g1_tower/L596_coset_minimum_duality_lemma/evidence/_index|evidence/]]: Exact-integer verification of the duality lemma: both
 shared-realizer identities asserted whole, M_6(4) and M_16(9)
-recomputed from L561(e)'s definition (the proper-segment minimum
-by direct enumeration), R2(6,1,12) recomputed from the windowed
-least-representative definition, the hop (6, 663, 1, 12, 59)
-replayed on the actual orbit, and the two-sign check on a small
-anchor stream.
+recomputed from L561(e)'s definition (the proper-segment and
+stated-segment minima by direct enumeration), R2(6,1,12) recomputed
+from the windowed least-representative definition, the hop
+(6, 663, 1, 12, 59) replayed on the actual orbit, and the two-sign
+check (both next-modulus exclusions) with the exact floor form's
+genuine iff on a small anchor stream.
 
 ***
 
@@ -87,19 +97,24 @@ rigidity remain posed there, gated behind the linear-forms import row.
 The identity is a slot renaming checked whole in exact integers.
 `evidence/main.py` asserts both shared-realizer identities, recomputes
 `M_6(4) = 59` (with its proper-segment minimality, by direct enumeration)
-and `M_16(9) = 1768513` from L561(e)'s definition, recomputes
+and `M_16(9) = 1768513` (with its stated-segment minimality: the minimum
+over `7 ≤ j ≤ 9` by direct enumeration, and `M_16(6) = 1497515 < 1768513`
+witnessing the segment maximal) from L561(e)'s definition, recomputes
 `R2(6,1,12) = 663` from the windowed least-representative definition,
 replays the hop `(6, 663, 1, 12, 59)` on the actual shortcut-T orbit with
 THEOREM U checked at the hop and the run law at every odd step, and runs
-the two-sign check on a small anchor stream. Deterministic, standard
+the two-sign check with both next-modulus exclusions and the exact floor
+form's genuine iff on a small anchor stream. Deterministic, standard
 library only, under a second.
 
 ## Current standing
 
-Refuted as stated, tier 0 — the tier-1 mark came off at the second
-independent cycle. A second fresh-context adversarial pass (the root
-pool's second-cycle docket, lot 3, structurally disjoint from the first
-cycle's vehicle) refuted the PRINTED statement on three surface defects,
+Proved as repaired, tier 0 — the tier-1 mark came off at the second
+independent cycle and stays off; the statement above is the repaired
+statement, and the refuted verdict attaches to the pre-repair statement
+only. A second fresh-context adversarial pass (the root pool's
+second-cycle docket, lot 3, structurally disjoint from the first
+cycle's vehicle) refuted the PRE-REPAIR statement on three surface defects,
 each re-verified arithmetically at grading: (1) the parenthetical "its
 iff-form false" is wrong — the floor implication's converse is
 tautologically true (`m' = r + q·3^d` with `q ≥ 0`, so `m' = r ⟺
@@ -115,6 +130,16 @@ second pass confirmed it load-bearing), and the first exhibit's three
 readings all held both cycles. Repair is the owner's pen: state the
 exact `m' = r + q·3^d` form with its genuine iff, print both
 next-modulus exclusions, and state a segment for the large exhibit.
+The repair executes exactly that shape: the statement states the exact
+floor form `m' = r + q·3^d` with its genuine iff `m' = r ⟺ m' < 3^d`,
+prints both next-modulus exclusions in the two-sign characterization
+(each refusing its recorded counterexample level — `d = 1, m = 3` fails
+the plus exclusion at level 1 and meets both plus parts exactly at its
+actual gap 3; `d = 1, m = 5` fails the minus exclusion at level 1 and
+meets both minus parts exactly at its actual target depth 3), and
+scopes the large exhibit to the exact segment `7 ≤ j ≤ 9` on which
+`M_16(9)` is the minimum. Tier motion restarts on the repaired
+statement surviving a fresh independent pass; this row stays tier 0.
 The paragraph below records the FIRST cycle's result, kept for the
 record; its refutation-failed verdict attaches to attack angles the
 second cycle did not repeat, never to the three clauses above.
@@ -151,11 +176,12 @@ same-chain.
 - [x] Statement and runnable evidence filed; the source route points here.
 - [x] Independent fresh-context verification: refutation-failed at the
   pin above; tier 1 asserted by the commissioning front.
-- [ ] Statement repair per the second-cycle verdict (owner's pen): the
+- [x] Statement repair per the second-cycle verdict (owner's pen): the
   exact `m' = r + q·3^d` floor form with its genuine iff; both
   next-modulus exclusions in the two-sign characterization; a stated
-  segment for the `M_16` exhibit. Tier motion restarts on the repaired
-  statement surviving a fresh independent pass.
+  segment for the `M_16` exhibit.
+- [ ] Tier motion restarts on the repaired statement surviving a fresh
+  independent pass.
 - [ ] The posed mint the route carries (bad-set law, proper-segment floor,
   cross-block rigidity) — gated behind the linear-forms import row, on the
   route's own ladder.
