@@ -142,6 +142,7 @@ updated: 2026-07-31T15:25:27Z
   baseline's scan cache (constants asserted) rather than recomputing the
   197-second scan per control — the perturbations act on the checked
   quantities downstream of the cache, so no control is weakened.
+
 - **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
   empty-stream hash — the whole product lives under the node tree, which
   the token excludes by design; no corpus surface changed; same token as
