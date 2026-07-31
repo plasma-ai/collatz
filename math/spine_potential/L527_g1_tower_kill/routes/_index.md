@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T19:18:38Z
+updated: 2026-07-31T21:13:52Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -49,6 +49,14 @@ realized point is the least nonnegative residue of 2^{-N}C_N mod
 Buys adversary removal and the Omega-closure bridge; the
 tail-exclusion stays outside; the sharp constant sits unnamed in
 L218's proof step (a).
+
+[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The automatic slice of TIF* made concrete: an explicit five-state
+2-automatic word satisfying DIV* and H1 in the TENDING form — the
+first word class where the seed series' exponent staircase is
+k-regular, opening the printed Mahler-method/k-regular shelf on the
+exact object. Capped by the chart's design law (automatic sits
+inside polynomial complexity): the value is the foreign-method
+beachhead, never the kill alone. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
 M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
@@ -88,6 +96,15 @@ and the demand fragments as held links; the demand rate law
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/complexity_amplification_floor/_index|complexity_amplification_floor/]]: Reformulation entry (direction: STRONGER; bridge: Morse-Hedlund,
+elementary). The complexity floor p_{bits(nu(w))}(n) >= n+1 for every
+H1 word implies the tracked-integrality frontier's minimal form and
+also kills rational seeds. Machine datum: the tower word has minimal
+input complexity p(n) = n+1 while bits(nu(w*)) shows maximal 2-kernel
+F2-rank at every level and full p(n) = 2^n through n = 9 — maximal
+complexity amplification. The regularity lane's polarity inverts;
+identification lanes are dead; the floor is the live pose.
+
 [[spine_potential/L527_g1_tower_kill/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion campaign over the tower kill's
 explicit enemy inventory, in tape coordinates. Seven links: the L601
 address; the pd-free-strata free discharge; the structured-collapse
@@ -97,15 +114,19 @@ candidate); and the hard core stated loudly, the realization-side
 principle its terminal open pose. A map asserts navigation, never
 standing. Tier 0.
 
-[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The transposed cyclotomic-Hankel instrument: the KRVZ/Bezivin
-Hankel-determinant method's algebraic core is place-free, and its
-cyclotomic dividend homogenizes at q = 3^c/2^(c+h) to 2-adic units
-of full archimedean size, so the dividend transposes to the 2-adic
-fight undiminished; the printed archimedean window already overlaps
-the escape strip's band, and the posed sub-problem is to compute the
-transposed window -- reach 0.780776 closes the whole corridor, any
-partial reach closes a named sub-strip. Day-one falsifier at
-(c,h) = (30,1). Lead language throughout.
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The 2-adic cyclotomic-Hankel window: the instrument is a LOCATED
+PRINT -- Rochev 2011 Theorem 1.1 (Izv. Math. 75:1, 177-221) is
+already p-adic and m-point, so nothing remains to transpose -- and
+the window is computed: the lower threshold tau > tau_0 ~ 0.5835
+sits below the corridor start 0.6309, so the window contains the
+whole corridor. Candidate rung, conditional on the Rochev import
+(statement primary-verified, proof unaudited) and the frozen R1(a)
+carrier. The closure in fact covers the whole positive quadrant --
+the corridor is DIV*, which the tape-form target does not consume.
+The wall is now the measured period perimeter (the perimeter
+lead). Measure honesty: Rochev's measure is weaker than every
+polynomial bound, so the extension over R1(b)'s half is
+qualitative only.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
@@ -193,6 +214,16 @@ show the forced non-slot channel persistently active; the per-slot
 shortcut lemma is falsified: a block-level invariant is the
 remaining proof obligation.
 
+[[spine_potential/L527_g1_tower_kill/routes/m_transport_lemma/_index|m_transport_lemma/]]: Isolates the single non-circular residue in the measure-to-pointwise
+gap: at frozen m, deep g-events lie on one progression mod 2^{k-2}
+(elementary LTE), with the one-step closed form
+d' = v2(oddpart(3^d m - 1) + 1). Machine-refuted neighbors recorded
+exactly (raw-depth repulsion, per-window positivity, per-event spend
+floors — all false). The finite excess cap E <= 1 is refuted by the
+exact witness M=125687199 (depth pair (27,29), E=2); depth statistics
+concentrate in the u=3 phase class, so the surviving pose is
+anti-concentration within that class at higher moduli.
+
 [[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the verified AP-ramp construction
 upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
 standard two-consecutive-forms refinement, buying the sub-par
@@ -210,6 +241,17 @@ restriction to score-bounded words, where the pd machinery is
 total. Names the kernel-vs-prose H1 convention seam. Posed
 sub-problem: mint the corollary and trichotomy; add L601's
 vacuity-convention note. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Several-variable Mahler carrier for a genuinely non-quasi-affine
+stratum of the collapse complement: block schedules whose exponent
+streams ride orbits of a primitive integer matrix (Perron
+schedules, dimension >= 3, 1 < rho < lambda*density) collapse onto
+regular singular T-Mahler systems whose Adamczewski-Faverjon
+admissibility condition IS DIV*; the archimedean value theory is
+printed, and the single missing leg for TIF* on the stratum is a
+2-adic transposition of the analytic lemma chain. Carries the
+strata map of the collapse complement and the exact truncation
+boundary law. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
@@ -299,6 +341,15 @@ p_w(K) = O(K^2) by rotation coding, so its C_fire placement is a
 candidate proof, not a measurement. Rides the exclusion law's own
 audit gate. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge/]]: The carry run-compresses into pure 2-3-S-units: the cofinal alignment
+family is a family of S-unit forms with one fixed integer coefficient
+and O(log^2 t) terms on tower geometry. A p-adic subspace-genre kill
+needs exactly two named gaps beyond the published frontier: G1
+n-uniformity, G2 compressed non-degeneracy. Probed: the raw 32-term
+form has exactly one vanishing subsum (endpoint/target pair, a
+presentation artifact); the normalized 30-term form has zero.
+Ineffective conclusions suffice (the kill consumes no constants).
+
 [[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
 the tape-infinitude equivalence (L601), the finite-window
 obstruction theorem (L600), the tape-bit dictionary, and the SUST
@@ -317,6 +368,23 @@ continuation IS the least representative's orbit word. Census:
 the pd-record excess E(M) has exhaustive maximum +1 over all odd
 M < 2^24 (witnesses 27, 31), zero rent violations — H1 demands
 E = +infinity.
+
+[[spine_potential/L527_g1_tower_kill/routes/transparent_collaboration_lemma/_index|transparent_collaboration_lemma/]]: The multi-slot exit-law system scalarizes exactly: per cell, one
+fibered scalar Strassmann instance controls all collaborative
+zeroing, pivot forced into one class mod 2^{(L+D-a_1)-3}.
+Collaboration is provably transparent (relocates the root, never
+creates, destroys, splits, or amortizes capacity). Probed at scale,
+zero violations. Carries the typing-rule obstruction package (no
+resultant eliminant; no global 2-adic position-channel extension).
+
+[[spine_potential/L527_g1_tower_kill/routes/unified_pin_lemma/_index|unified_pin_lemma/]]: THEOREM P's L-bit alignment, the tracking dictionary's forecast bit
+law, and the event dictionary are one congruence family: one predicate
+P(N, Lambda), six presentations, sharpest form the 2-adic pullback
+v2(x_N+1) >= Lambda iff |n - z*_N|_2 <= 2^{-(N+Lambda)} with rational
+centers z*_N in Z[1/3]. Machine battery green both directions with
+mutation controls; the supply-cap face dissolves into the
+measure-to-pointwise gap; v3-defect census of the centers probed
+(max defect 11, event-conditioned refinement posed).
 
 [[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/_index|vw_measure_dividend/]]: The printed theta theorems are quantitative and the corpus imported
 only the qualitative corollary: instantiating Vaananen-Wallisser's

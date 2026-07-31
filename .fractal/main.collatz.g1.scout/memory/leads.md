@@ -2324,3 +2324,44 @@ Merge `2bb4abfe` (PRE_MERGE `21b9d3a1`): the parent's 3.17 iteration +
   $60–120: the flag rides all whole-tranche arithmetic until priced);
   run 130 arm $1025, ~$1023 remaining at this seat. GO verdict in
   `tmp/prepare_deltas.md`.
+
+## Ledger (130.1 — the 20.14 relaunch, kill #2; the theta fold discharged; harness run 130)
+
+Relaunch per the parent's retune answer 3B7BBC4E (width 4–5, no
+envelope extension, staged plan verbatim, charge-priority order):
+width 4 chosen at PLAN (the $170/iteration envelope excludes 5 —
+pricing table on the 130.1 plan), angles 1/2/5/8 launched 20:52:37Z
+as the SURVEY seat's first action (run wf_5109f9e0-a0d; opus pinned
+on every call and verified from per-agent meta at launch; effort max
+literal in every call; briefs literal with the digit_forcing
+consumption thread; paths pre-registered). KILLED AT 21:05:34Z with
+ZERO reports — kill #2 on this charge: the SURVEY step row ends at
+exactly that stamp (916s, $6.69 recorded) and all four agent
+transcripts cut at the same second at 1.1–2.3 MB each (~13 min of
+real burn). ROOT CAUSE, revised from 20.14's envelope reading: the
+failure boundary is the LAUNCHING TURN — the seat armed background
+waiters and ended its turn; the runner closed the step on the idle
+turn and teardown killed the fan-out immediately. The session
+afterlife is unreliable (93.5: ~67 min; here: zero). The one
+completed fan-out shape on this node (20.13) held the launching turn
+~62 min until reports landed. FIX for the next plan, literal SURVEY
+orders: stay in-turn after launch with cheap shell poll batches
+against the pre-registered report paths; end the turn only after the
+weave. Full mechanics entry: orientation_events (130.1, kill #2).
+EXPERIMENT (detached): correct behavior again — SUMMARY.md reports
+SURVEY OUTPUT ABSENT, no probes run, nothing invented; its record is
+engaged and sound (the plan's own stand-down order). REVIEW verdict
+on the fan-out: NOTHING TO GRADE — no artifacts exist. Radio: parent
+notified at REVIEW (E6346BA3, P7) with diagnosis + fix + re-relaunch
+intent. Registry honesty: the killed agents' burn is unrecorded
+AGAIN — the NULL-cost/unrecorded-burn flag now rides TWO kills
+(20.14 order $60–120; 130.1 order $20–50; cumulative $80–170);
+recorded run-130 spend ≈$32/$1025 at this seat.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 130.1 mark: 20.14 debt rows tschakaloff_padic_print, qseries_measure_exponent, yu_padic_baker_citable, integer_exclusion_genre | relaunched at width 4 and killed by step teardown (kill #2, zero reports; ~13 min real burn each, unrecorded) | NOT SURVEYED — debt carried (additive mark on the 20.14 rows; never a grade) | n/a — nothing produced | | | re-relaunch next iteration: same staged plan + hold-the-turn SURVEY orders; priority order unchanged (1, 2, 5, 8, then 4; 3/6/7 queue behind) |
+| 130.1 mark: 20.14 debt rows af_2adic_transposition, kregular_mahler_automatic, naive_boundary_dimension_method, wf_recurrent_stream_citations | queued behind width 4, never launched this iteration | NOT SURVEYED — debt unchanged (additive mark) | n/a | | | af_2adic_transposition first slot after 1/2/5/8 clear |
+| 130.1 mark: 20.14 cut rows (all 5) | dead-at-plan plan records | stand untouched (no re-entry; reasons on the 20.14 rows) | n/a | per stated conditions | | plan record |
+| 130.1: experiment_record_absent_feeder | EXPERIMENT correctly reported SURVEY OUTPUT ABSENT and stood down per the plan's order; no prior archive treated as current | record engaged and sound — not a lead, a process verdict | n/a | | | this section |
+| 130.1: theta_filing_debt_fold | the ACTIVATED fold executed at REVIEW first slot: 20.12 trio (strip_verdict_no_coverage + its strip_window_arithmetic certified numbers, divstar_sunit_wall, general_word_transfer_absence) + 20.13 school_frontier_facts folded into L527/leads/tschakaloff_ramp_seed_irrationality as the "printed boundary at the strip and the corridor" census block (freeze-text absence verified live on the page before folding; timeless register; tier-0; L601 cited by row) | FILING DISCHARGED — the debt rows' recorded home received the fold; not a lead grade | n/a (filing act) | | | gates green after fold (tools ledger; wiki update+lint math; reflint); the 20.12/20.13 rows' FILING-DEBT marks are discharged by this entry (additive; original rows untouched) |

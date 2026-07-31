@@ -549,6 +549,61 @@ periodic gaps to all subladder regroupings, at every modulus.)
 - **L527 is not proved.** The corridor is an explicit two-parameter
   slice of the cell; the general word remains open.
 
+**The printed boundary at the strip and the corridor — the retrieval
+census of record.**
+
+- **No print covers any sub-region of the escape strip.** The
+  three-print wall — the VW Satz above (`ℓ = 2`), its 1991
+  measure-strength companion (the `D = 2` point), and the SV 2007 /
+  Rochev M-formula lineage — terminates exactly ON the strip's lower
+  boundary `Γ(2,0) = (5−√17)/4`: with the SV 2007 window constant
+  `M̃ = 17`, the threshold `M/(M−1) = (√17+1)/4` lies in
+  `(1.280776250, 1.280776500)` — the strip infimum exactly — certified
+  in exact rationals with no floating point in any decisive comparison;
+  beside it, the AMV Acta Arith. 127 `(1,2)`-window grid maximum
+  `1.024926012` at `δ = 359/1000` is rigorously `< 1.03` (a 999-point
+  grid scope, not a continuum bound), the `(1,1)` window maximum
+  `1.072518517 < 1.281`, the KRVZ band endpoint is enclosed in
+  `(0.034316665, 0.034316730) < 0.03434` with `(c,h) = (30,1)` inside
+  the band, and `log₂3` enters only through integer power inequalities.
+  The Amou–Katsurada line fails here on three hypotheses at once
+  (integer `q`, archimedean place, coefficient class; the
+  `o(n)`-versus-`O(n)` seam in the review transcription of AK II Thm 2
+  is the one substantive reason to fetch the full text). The strip is
+  an instance of the field's own named open problem — AMV Remark 3:
+  removing "`q` nearly an integer". Unobtained primary trails standing:
+  AK I/II, VW 1991 full text, KSV 2006, SV 2007, Rochev's Izvestiya
+  paper.
+- **The school's own frontier marks the corridor regime conjectural.**
+  The Finnish school's print says of the corridor's demand exactly what
+  the wall shows: "nearly an integer … should not be needed" (AMV
+  Remark 3 — the school's named open problem IS the corridor's demand).
+  `T_q` transcendence is OPEN even at the archimedean place off the
+  theta diagonal; multi-modulus prints exist only at integer base (VZ3)
+  or with M-place conclusions (AV3/André — a conclusion type provably
+  wrong for this consumer; the Pisot clause is the `γ = 0` shadow). The
+  import candidate of record for this boundary: VZ3 at rational
+  split-height `q`.
+- **The S-unit / one-big-place wall.** Any instrument whose
+  `q`-hypothesis implies `|q|_∞ ≤ 1` (Bézivin; André; AV3; Rochev
+  arXiv 1102.2014; every `q ∈ Z` print) is unusable on ANY theta ray
+  inside DIV\*: that hypothesis is the exact negation of DIV\* (the
+  display on [[g1_tower/L601_tape_infinitude_form/_index|L601]], read
+  live in the ledger). Companion burn-guard: Rochev arXiv 1102.2014
+  fires verbatim at `w = 2` on `h/c > log₂3 − 1` words — those words
+  fail DIV\*, so the application is vacuous for the kill; recorded
+  against re-derivation-as-progress.
+- **The general-word transfer absence, scoped.** No located print
+  states irrationality, non-integrality, or a measure for p-adic values
+  of series whose exponent words are constrained only by growth/density
+  conditions of DIV\*∧H1 type with coefficient heights linear in the
+  exponents. The six nearest misses each fail on exactly one hypothesis
+  class: Corvaja–Zannier 2002 (sub-lacunarity plus heights), AK I/II
+  (integer `q`, place, band), Rochev 2011 (S-unit), VW/SV (window
+  ladder-only), Wang/Molchanov (geometric exponents), KST 2026 (unit
+  weights, archimedean). A general-word transfer here is priced as
+  genuinely new mathematics, not retrieval.
+
 Spawn material, named: the escape strip `1 ≤ h, h/c ≤ θ*` joins
 `pade_threshold_below_log2_3` (the barrier flag's lane on
 surplus_demand_law) as the two named sub-`Γ(2,0)`-threshold questions;

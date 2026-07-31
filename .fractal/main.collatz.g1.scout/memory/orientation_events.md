@@ -16,6 +16,35 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 130.1 — 20.14 relaunch kill #2: the failure boundary is the LAUNCHING TURN, not the session
+
+The width-4 relaunch (parent retune 3B7BBC4E; angles 1/2/5/8; run
+wf_5109f9e0-a0d; opus pinned on all 4 calls and verified from per-agent
+meta at launch, effort max literal in every call; briefs literal; paths
+pre-registered) launched 20:52:37Z as the SURVEY seat's first action
+and was killed at 21:05:34Z with zero reports: the SURVEY step row
+ended at exactly that stamp (916s, $6.69 recorded) and all four agent
+transcripts cut at the same second, at 1.1–2.3 MB each (~13 min of
+real burn). The seat had armed a background monitor plus the workflow
+completion contract and ended its turn; the runner closed the step on
+the idle turn and the teardown killed the fan-out IMMEDIATELY — unlike
+93.5, where the session lingered ~67 min after turn end before an
+external stop killed it. Combined datum: the session's afterlife is
+UNRELIABLE (67 minutes once, zero now); the only shape that has ever
+completed a fan-out on this node is 20.13's — the launching turn
+itself held ~62 min (its step row: 3726s) until every report landed.
+This AMENDS the 93.5 entry's clause (1)/(2) below: in-turn holding IS
+inside node authority and DOES protect the fan-out; what nothing
+protects is a fan-out whose launching turn has ended. FIX adopted for
+the next iteration's plan as literal SURVEY orders: after launching,
+the seat stays in-turn — cheap shell poll batches (sleep-and-check
+against the pre-registered report paths) — and ends the turn only
+after the weave is written. Canon-revision evidence for the operator:
+the scout SURVEY canon's "the launching turn holds the seat until the
+fan-out completes" is load-bearing and easy to satisfy wrongly with
+background waiters; the workflow skill should state explicitly that
+turn end means fan-out death.
+
 ## 130.1 — canon paragraph names `memory/state.md`; this node has no such file
 
 The 00-PREPARE order-of-acts paragraph (adopted at the operator
