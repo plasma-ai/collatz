@@ -36,7 +36,7 @@ desc: |
   Collatz.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T15:25:00Z
+updated: 2026-07-31T10:45:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension
