@@ -401,3 +401,10 @@ the re-armed 20.11, not grading debt). Flagged P9 in the 19.15 digest.
 Pricing lesson recorded in the 19.15 plan post-mortem: a width-5
 full-width iteration needs ≥$160 arm at current context depth; the
 $140.80 arm cost angles 01/04.
+
+## Tail-redeployment pattern: FOURTH occurrence (19.15 tail)
+
+The harness re-deployed 19.15's PLAN after the attached session ran
+the collapsed loop to COMMIT (766273cb + e922d24b). Adopt-and-close
+executed again (tail plan on file); all four occurrences handled
+cleanly. Standing canon-revision evidence for the operator.
