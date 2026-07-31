@@ -79,6 +79,19 @@ orbit, a divergence premise, or a positivity premise.
   `exists_isPd_iterate_ge` (pd recurrence) and `h1_iff_not_h2` (the horn
   partition).
 
+The kernel bridges are priced at their statement rungs by six
+author-recorded claims of record:
+[[spine_potential/L684_tape_form_cycle_shell/_index|L684]] (L526 tape iff),
+[[spine_potential/L685_tape_form_divergence_shell/_index|L685]] (L529 tape
+iff), [[spine_potential/L686_tape_form_g2p_horn/_index|L686]] (L528 tape iff),
+[[spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]] (the minimal
+L527 tape iff),
+[[spine_potential/L688_tape_form_horn_partition/_index|L688]] (the tape horn
+partition), and
+[[spine_potential/L689_tape_form_conjecture/_index|L689]] (the two-factor and
+split charter tape forms). Their tiers are read live; none inherits L315's
+tier.
+
 Kernel declarations, every one with axiom set
 `[propext, Classical.choice, Quot.sound]`:
 `Collatz.L601.l526_iff_l526TapeForm`, `l529_iff_divStarTapeForm`,
@@ -105,10 +118,13 @@ Kernel declarations, every one with axiom set
 1. The whole-statement fidelity audit of L601's kernel statement (owed):
    until it lands, the tape rendering -- and anything read off it -- is
    author-recorded.
-2. Claim ids for the bridges, so the reformulation prices at its true rung.
+2. Independent whole-statement fidelity audits of the six bridge claims
+   L684--L689, including both displayed forms on L689.
 3. A word-side instrument that consumes one of the tape forms and could not
    have consumed the orbit form. That is the point of the reformulation and the
-   only test of whether it earns its keep.
+   only test of whether it earns its keep. Any such instrument must spend the
+   Collatz \(+1\) at the cylinder-carry / seed-recurrence sign-site; the iff
+   rows themselves license no kill.
 
 ## How to verify
 

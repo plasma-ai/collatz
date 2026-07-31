@@ -1,0 +1,22 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/evidence
+desc: |
+  main.py: exact, deterministic engine for the admission-price lead --
+  rebuilds the (7, 5)/(8, 5) censuses with the 2x2 window table at P,
+  the (9, 6) and (9, 5) Delta > 0 legs (the latter tracked mod P and
+  mod the full conductor at once), audits the gap-sweep identity by
+  brute force, and runs the twin control; four planted controls flip
+  its verdicts (--control), --quick for the short pass.
+tags: []
+sources: []
+created: 2026-07-31T05:38:35Z
+updated: 2026-07-31T05:38:35Z
+---
+
+# spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/evidence
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/evidence/main.py|main.py]]: ...
+
+***

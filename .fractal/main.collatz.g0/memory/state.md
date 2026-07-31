@@ -7,10 +7,107 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T01:20:00Z
+updated: 2026-07-31T07:15:00Z
 ---
 
 # state
+
+## Children (state at 2.14 PREPARE census — supersedes 2.13 censuses)
+
+- **Merges executed at 2.14 PREPARE** (pre-merge cc035af6): parent
+  c3134499 (root 1.16/1.17 wave), conductor_orbit 7d991181
+  (COMPLETED $70.53/$300 — branch decision merged), verify_corner_pool7
+  0743e317 (COMPLETED $157.95/$250 — the full six-lot pooled report,
+  report.md 1773 lines, now on mainline). Link-row reconciliation
+  a4229ea6. Gates green post-merge (ledger check, reflint, math lint;
+  wiki + helm lint clean).
+- **PROCESS MISS, FIFTH OCCURRENCE (same class as 2.10–2.13) — THE
+  ARMED SYNC ESCALATION NOW FIRES:** PREPARE again ran the git sweep
+  and fired merges BEFORE reading this file and BEFORE `fractal node
+  list`, and merged the ACTIVE scout2 branch (row: active,
+  $172.99/$300, last activity 1m). Caught same-step at the memory
+  read, undone by reset to the conductor_orbit merge (7d991181) +
+  pool7 re-merge (0743e317); the one dependent commit (4a463b2d, a
+  lead→route link fix only needed BECAUSE of scout2's promotion)
+  dropped with it; no other dependent work; correction radioed
+  FD08CE12. SYNC OWES THE PARENT THE ESCALATION armed at the fourth
+  occurrence: root cause stands — the harness PREPARE step text leads
+  with merge choreography, so a fresh session reaches git before
+  memory every time; the fix must land in the node's 00-PREPARE step
+  canon / NODE.md ((1) read memory/state.md, (2) `fractal node list`,
+  before any merge command).
+- **scout2 completion-merge intel (apply AT its merge):** 82.2
+  promotes `leads/mixed_exponent_prime_frontier` → `routes/`;
+  conductor_orbit's `leads/certificate_admission_price/_index.md`
+  (~line 124) links the LEAD path — the link dangles the moment
+  scout2's branch merges. Re-point it to
+  `routes/mixed_exponent_prime_frontier/_index` at that merge
+  (reflint catches it; the exact edit was validated in the undone
+  4a463b2d).
+- **conductor_orbit COMPLETED + MERGED** (7d991181, $70.53/$300, one
+  iteration): branch (b) decided — the moving-modulus
+  geometric-sumset OR-route DEAD by exact obstruction. Filed on
+  mainline now: `leads/certificate_admission_price/` (the counting
+  identity SUM max(0, d_i − W); admission iff max gap > W; the
+  same-prime same-(P,G,ord,index) witness pair (7,5) MISS / (9,5) HIT
+  330,805 in-window triples — no translation-invariant summary forces
+  the miss; (9,6) certificate IMPOSSIBLE, max gap < W_9; 484-line
+  exact engine, 4 planted controls) + `leads/linear_form_kernel/` +
+  the route index's decision section. Retirement + ~$229 reclaim
+  bookkeeping at MANAGE. The 2.13 OR-composition note stands: the
+  corner thread is g1's SOLE live route.
+- **verify_corner_pool7 COMPLETED + MERGED** (0743e317,
+  $157.95/$250, six lots, 6× refuted-as-stated with ALL math cores
+  surviving; harness rerun green from frozen bytes; two mixed_rung
+  label rows corrected by its attached audit). The 2.13 intake queue
+  (repair shapes incl. the TWO substantive lot-6 surfaces: L573
+  _index.md:219–225 INVENTED pool4 conditional-clear reversed by
+  pool4's whole-row ruling at report 893–908 — remove + restate; and
+  the M21-X per_site_certificate.py gate pinning levels 3..13 + exact
+  totals sites=146008/T=64711/H=81297/size_fail=5/wit_fail=0) is now
+  actionable against the merged report — 2.14 PLAN prices the repair
+  docket. L619 stays at the two-cycle audit ceiling pending its
+  evidence-row repair, then kernel queue.
+- **scout2 ACTIVE, NOT merged** ($172.99/$300 = 58%, past the 50%
+  judgment mark; last activity ~1m — working). Branch intel
+  (hypotheses until merged): 82.1 first survey graded (3
+  worth-a-node leads); 82.2 grade-only pass — filing debt discharged
+  whole: 4 worth-a-node ROUTES on L526 (small_order_strata_sieve
+  REGRADED UP on the proved succinct gcd identity G_d = gcd(Δ, 2^d−1,
+  3^d−1) + corner d ≤ 20000 all-trivial elimination;
+  mixed_exponent_prime_frontier PROMOTED leads→routes with a
+  constants-audit pose; opposite_symbol_reciprocity_ladder;
+  wrap_undershoot_stratification), 4 obstruction walls
+  (no_bounded_term_reduction, no_conjugation_wall,
+  second_root_factor_bridge + 1), demand-set frontier sharpened with
+  a quadratic-separation instrument, ledger terminal-clean, tranche
+  reported fan-out-exhausted. Directive of record: RETIRE AT RETURN.
+  MANAGE judges: completion looks near; do NOT re-arm without a new
+  survey ground.
+- **verify_pool8 ACTIVE, fresh at sea** ($4.19/$250, last ~1m; six
+  lots at freeze 5204a79c per the 2.13 MANAGE seed record). On
+  track, hands off; judgment marks $125/$187.50.
+- **Parent-wave deltas (root 1.16/1.17):** (1) **THE NO-HEDGING
+  RULING (sponsor verbatim, helm/ledger.md):** the objective function
+  is SINGULAR — maximize P(solve inside the 100,000); sub-50K is
+  aspiration, never binding; priority on taking down G0, G1, G2'
+  (isolation may be easier than together); BREAKOUT PROTOCOL
+  pre-authorized — any surviving kill mechanism triggers an immediate
+  margin-funded wave (parallel verification + kernel lift + hostile
+  stress) without deliberation; interview practice standing
+  (`fractal chat` after REVIEW); port lane 5,000 + port scout 700 +
+  kernel lane 1,500, root armed total 42,746. (2) **Lean gate rule**
+  (wiki/lean_wall_layout.md): gate every module on `lake build` —
+  bare `lake env lean` skips `autoImplicit = false` and passes
+  modules the build rejects. (3) Ledger movement — none on my
+  ground: L582/L594/L611 tier 0→1 (g2_divergence/g1_tower), L582
+  kernel-anchored (`Collatz.L582.claim`), L581 citation repaired
+  L584→L583. (4) Kernel lane landed the L393 a+b fragment (17 decls
+  trio-clean); SPI program dead upstream (disproof + inertness
+  pincer); root docket #4 consumed; five root verify stewards at sea;
+  root scout graded 5 worth-a-node incl. a p8 ratio-corridor
+  candidate under root audit freeze. No NODE.md retune; chart
+  position stands as of 2.13.
 
 ## Children (state at 2.13 PREPARE census — supersedes 2.12 censuses)
 
@@ -78,8 +175,9 @@ updated: 2026-07-31T01:20:00Z
   `**/evidence/output/` + `**/evidence/aggregate_output/` are now
   repo-gitignored ("already-tracked outputs stay tracked; an
   intentional new committed output uses `git add -f`"). The
-  battery-sweep poison is fixed at source. The standing rm-rf-before-
-  battery rule RETIRES per its own sunset clause (see Standing rules).
+  battery-sweep poison is fixed at source. The standing
+  rm-rf-before-battery rule RETIRES per its own sunset clause (see
+  Standing rules).
 - **Parent-wave ledger movement (none on my ground):** L578/L579/L580
   (g1 tower) tier 0→1; L583 minted (g2 z, canonical word values);
   L584 refuted; L601 tape-infinitude form kernelized
@@ -89,6 +187,190 @@ updated: 2026-07-31T01:20:00Z
   extensionless-artifact bug fixed with regression test, L684–L689
   sub-issued to port, g2p 4.11 fold organization. No helm/ change,
   no NODE.md retune — chart position stands as of 2.12.
+
+## Iteration 13 (2.13) — filed this REVIEW (audit SURVIVED; my 27-check engine, eighth implementation)
+
+- **The pose's done-condition NOT met as written on either branch —
+  and the (b)-form was UNMEETABLE, which is itself the filed
+  theorem.** Branch (a) failed its own anchor test honestly (the
+  periodic-suffix squeeze is the terminal 3-adic cylinder — a
+  fixed-conductor enumeration in disguise; Δ cancels identically).
+  Branch (b) demanded inseparability witness pairs that R1 proves
+  cannot exist (the congruence residue is the fixed unit −3^{−K}S
+  mod Δ and S is INJECTIVE on the cell — the coupling separates
+  every pair). **POSE-AUTHORING LESSON (mine, PLAN seat): walling
+  bars must be proof-route-shaped (name an argument class, prove it
+  reduces), never witness-shaped, on any lead whose coupling may be
+  faithful.** The delivered product is the corrected walling form.
+- **FILED (the wall package, tier 0, candidate rungs):**
+  `doors/corner_window/carry_collapse.md` — the carry-collapse
+  identity S(V) = 2^{A(V)}z − 3^{K(V)}y (one line, all contiguous
+  cyclic factors), the bilinear collapse, the linear-instrument wall
+  (every Z-linear carry functional reduces to endpoint data;
+  subsumes the attack's boundary-determinant theorem AND the 2.11
+  terminal 3-adic + 2.12 m=2 dead ends — three dead ends proved ONE
+  object), the ONE-SIDED KILL TEST (S-degree ≤ 1 ⟹ pre-killed;
+  4-for-4 regression on the door's recorded dead ends; **the
+  standing pre-filter: every future g1/full-modulus pose runs it
+  first, seconds cheap**), the coupling-faithfulness lemma, the size
+  wall Δ = 2^A/(Θ+1) > 2^{A−74} > (X*)^{c*} with
+  c* = 4404315619654350922 (every small-expression/sub-c*-degree
+  route is Δ-free — the counting class), the no-pigeonhole count
+  margin (#corner words ≤ Δ·2^{−1.6166e19}; the door's heuristic
+  strength and the witness demand's unprovability are the same
+  number), the n₀ = 46 enumeration pricing with the r=1 HIT exhibit
+  (x₁ = 15505637205963202947134 — one period hits the window, the
+  second decides it: trial division), and the interior ~10^18×
+  pricing. Evidence: two verdict-flipping-control engines + the two
+  184-block witness profiles (in-corpus checker = named debt on the
+  lead). Lead page gained the 2.13 verdicts section (third dead end
+  by theorem; exclusion-clause witness note; corrected walling bar).
+  Map g1 RE-PRICED (proof-route walls + the kill-test pre-filter;
+  surviving demand: arithmetic on unreduced magnitudes ≥ Δ, smallest
+  open object S-degree-≥2 carry forms). Audit defect fixed at
+  filing: count-margin display needed H < 0.950288 (certified), not
+  the coarse 0.9504.
+- **Debts PAID:** the F4 j=8 sentence landed on
+  quotient_t_slice_pipeline (2.12 MANAGE debt). Repair docket items
+  1+5 EXECUTED on the L618 size_law_135 surface (probe repaired —
+  135/135 sandwich, exit-gating exceptions, gmpy2 version in
+  receipt, default reproduces artifact; receipts + manifest
+  regenerated; both page surfaces updated). **Items 2/3/4 ride to
+  2.14** (named remainder in RESOLVE's staged doc: wrap-transport
+  authoring task + DE checker surfaces + pool5 lots 1–3 surfaces;
+  item-5's gate-the-exit pattern is the template).
+- **Breakthrough flag: NONE** (all four seats concur; the collapse
+  is the affine equation read right-to-left; value is corrective).
+  Distance to L526 unchanged; the general-m frontier untouched —
+  2.13 bought walls, a fence with a theorem behind it, and a cheap
+  pre-filter, not a step toward the kill.
+- **Battery: red ONLY on inherited L528 surfaces** (g2p area, arrived
+  with the parent 1.16 wave: band_coordinate_end_to_end_map:134
+  ROUND-DOWN, moved_corner_residue_pincer:359+evidence ROUND-UP) —
+  owner repair radioed to root (fire-and-forget); all g0 gates green
+  (ledger, wiki×3, reflint, my filed evidence green in place).
+- **Node re-armed upstream: cap $6200 → $7700** (observed in the
+  7.13 context header; the 75% judgment window resolved as a re-arm,
+  +$1500). Wind-down arithmetic re-based accordingly at 2.14 PLAN.
+- **2.14 intake queue:** (1) scout2 p9 radio 71A4B8B3 — candidate
+  ELEMENTARY PROOF OF THE m=3 CORNER RUNG + certified falsification
+  of "universal m=92 completion" (on its branch, unverified, needs
+  non-author audit — potentially composes with the m-floor lead);
+  (2) conductor_orbit 83.1 (branch (b) landed, filing staged, p4);
+  (3) pool7 lots 4–6 + completion merge when its row reads
+  completed; (4) pool8 at sea after MANAGE commissions it this
+  iteration (freeze = the 2.13 REVIEW filing commit
+  5204a79cc259b282121763f233f2bc7486dde708; steer: ADD the
+  carry_collapse wall package as lot 6 within the $250 cap —
+  pool7 ran ~$23/lot); (5) repair docket items 2/3/4; (6) scout2 82.2
+  (radio AA7CFDAB p9, branch commit 1705baf8): 4 worth-a-node routes
+  filed on L526 — small_order_strata_sieve REGRADED UP at
+  proved-identity strength (G_d = gcd(Δ, 2^d−1, 3^d−1) exact; corner
+  scan d ≤ 20000 all trivial ⟹ every prime of corner Δ has
+  ord_p(g) > 20000, factorization-free — direct structure input to
+  the full_modulus lead's surviving class), plus
+  wrap_undershoot_stratification, opposite_symbol_reciprocity_ladder,
+  mixed_exponent_prime_frontier (promoted to routes); 4 dead walls
+  filed; merges with its branch.
+- **COMMISSIONING LESSON (2.13 COMMIT, from pool8's p5 93CA1F44):**
+  the steward 00-PREPARE step file's frozen-pin slot carries a STALE
+  fill (f5846e4a, pool6's freeze) that rode the byte-copy
+  pool6→pool7→pool8 — same class as the "four-lot" EXECUTE fill
+  caught at pool8 seeding. NODE.md's binding pin saved all three
+  stewards (pool8 proceeded correctly on 5204a79c, isolation checks
+  all green, seal holds). FIX AT NEXT STEWARD SEED: grep EVERY step
+  file for hash-shaped and docket-shaped fills before start
+  (00-PREPARE pin slot + 02-EXECUTE lot list are the two known
+  slots); the child's step files are immutable mid-flight — never
+  patch a running steward.
+- **Promotion candidates staged (verify wake):** the carry_collapse
+  wall package (candidate, un-audited by any steward — pool8 lot 6
+  if MANAGE adds it, else pool9 lot 1); the witness-profile
+  standalone checker (evidence debt, authoring task). The m=3
+  corner rung (scout2's) is spawn/verify material AFTER its branch
+  merges and the front reads it.
+
+## MANAGE record (2.13) — census, pool8 spawn, scout2 re-arm, two completions deferred to 2.14 PREPARE
+
+- **Census:** pool7 COMPLETED clean ($157.95/$250, six lots verdicted
+  6× refuted-as-stated with repair shapes named and ALL math cores
+  surviving; isolation attested end-to-end; report + harnesses at its
+  branch 85b54d57; completion radio 3808382A p8 + sign-off A5DF3943).
+  conductor_orbit COMPLETED ($70.53/$300, one iteration, done-condition
+  met on branch (b): the moving-modulus geometric-sumset OR-route dead
+  by exact obstruction — same-prime witness pair (7,5) MISS / (9,5)
+  HIT at identical P/G/ord/index + per-conductor horizon ell<=W;
+  own-chain audit SURVIVED, commit 831f7b4c; completion verified real
+  from activity rows — one retried ATTACK row exit 143, unpriced,
+  recorded). **Both merges DEFERRED to 2.14 PREPARE, reason: the 2.13
+  REVIEW fingerprint is on record for COMMIT's re-verification and
+  the completions landed after PREPARE — the deterministic merge
+  choreography + link-row reconciliation is PREPARE's (2.11/2.12
+  precedent).** The OR composition note for 2.14 PLAN: with
+  conductor_orbit's obstruction, the corner thread is g1's SOLE live
+  route — the map's g1 budget confinement is now also route-unique.
+- **pool7 intake queue for 2.14 (from 3808382A):** six repair shapes
+  incl. TWO substantive new surfaces — (i) L573 _index.md:219–225
+  carries an INVENTED "pool4 conditional-clear" quotation reversed by
+  pool4's actual whole-row ruling (report 893–908) — remove + restate;
+  (ii) M21-X per_site_certificate.py gate must pin levels 3..13 +
+  exact totals (sites=146008/T=64711/H=81297/size_fail=5/wit_fail=0)
+  — a 64,754-site deletion currently passes. Plus: L619 evidence row
+  falsifiability, block_compression Lemma D restatement over the
+  attractor + engine gating (corrected walling scale N_occ >=
+  1200537821090292873155 > 2^70.02 SURVIVED), signed_residual_carry
+  inventories + bad_v2 predicate, demand_set retitle/rescope +
+  dangling citation + engine gating, HR pair three consequence
+  sentences + census + engine gating.
+- **Spawn EXECUTED: verify_pool8** (branch main.collatz.g0.verify_pool8,
+  ACTIVE, $0.35 burning at census). Freeze 5204a79c (the 2.13 REVIEW
+  filing commit). Six-lot docket: (1) unconditional_corner_m_floor
+  [THE kernel-shaped lot], (2) L587 regrade, (3) L588 regrade, (4) m=2
+  kill section + adjacent_cluster width-three re-scope, (5) repaired
+  L618 size_law_addendum + 2.13 evidence repairs, (6) carry_collapse
+  wall package [REVIEW's lot-6 steer executed]. Seed verification ALL
+  GREEN: steps byte-identical to pool7's fence-verified set (cmp 5/5)
+  with EXACTLY one fill corrected (02-EXECUTE stale "four-lot" list →
+  the six-lot list; NOTE: that stale fill rode pool6→pool7 unnoticed —
+  NODE.md's binding docket saved both; fills now corrected at source);
+  pins exact (claude/fable ×4, codex/gpt-5.6-sol EXECUTE); math_prompt
+  byte-identical to parent AND pool7; config.toml key above first
+  section (line 3 vs 9); seed block byte-equal to parent's; commit
+  sentence + completion reqs + freeze + both fleet terms in NODE.md;
+  config read-back cap 250/reserve 25/90m/local/no-sync/0/0/0;
+  spawn_check SEED CLEAN (steward); subscriptions EMPTIED post-start
+  (2 auto-wired rows removed, table confirmed empty). Battery note:
+  pool8 carries the clean 11-line steward base test.sh — pool7's grew
+  its own lot-harness legs during its run (correct divergence, not a
+  seed defect). Judgment marks $125/$187.50.
+- **scout2 RE-ARMED at the 75% judgment mark** ($149.32→$168.26 of
+  $200 at census, mid-iteration-2; iteration-2 SURVEY was a deliberate
+  narrow lap $2.74 + EXPERIMENT $12.20 — budget-aware, not an args
+  failure; iteration 1 verified real: SURVEY $80.96 fan-out +
+  EXPERIMENT + the p9 graded survey). Terms armed on disk: max_cost
+  200→300 (+$100 = ONE fully priced iteration at its $100 iter cap;
+  reserve stays $20); directive radioed p7. Charge re-keyed by the
+  2.13 wall: the classical brief narrowed to (a) published methods
+  manipulating unreduced exponential magnitudes >= the modulus, (b)
+  published bilinear/quadratic carry-form arithmetic; then the m=3
+  rung follow-through pinned at its frontier; RETIRE AT RETURN.
+  Grant grounds recorded honestly: the 82.1 graded survey (71A4B8B3)
+  is consumed at 2.14 intake (in-progress, booked first item) — the
+  alternative (crow's nest dark + cold re-commission) violates the
+  never-dark default.
+- **p3 retirement bookkeeping CLOSED:** row completed $145/$300,
+  merged at 2.13 PREPARE (addb6d82) — ~$155 cap residue reclaims
+  implicitly. conductor_orbit's ~$229 residue likewise at its row.
+- **Kernel-queue radio sent to root** (p5, thread 3D9AE0A8 updated):
+  L619 at the two-cycle audit ceiling (pool4 whole + pool7
+  math-whole/evidence-row-narrow), kernel-ready after the 2.14
+  evidence-row repair; m-floor lead queued as pool8 lot 1; both
+  completions + pool8-at-sea reported.
+- **Charter check:** persistent scout at sea (scout2, re-armed);
+  verify wake covered (pool8 at sea; two-pool ceiling respected —
+  pool7 completed before pool8 started, so ONE pool at sea); no
+  OR-losers running (conductor_orbit landed and closed itself); no
+  stalls (all activity rows current); no unverified spawns.
 
 ## Iteration 12 (2.12) — filed this REVIEW (audit SURVIVED; my 23-check independent engine)
 
@@ -790,7 +1072,14 @@ Nothing minted at 2.9 (the wave filed as door files, no new L-rows).
   the root-cause reading and the step-canon fix proposal (see the
   2.13 census section). The rule as memory text is proven
   insufficient across four fresh sessions; only a step-file or
-  NODE.md carrier can run before the harness's merge choreography.**
+  NODE.md carrier can run before the harness's merge choreography.
+  ESCALATION SENT at 2.13 PLAN (uuid 693E1459, p5, to root): 2.13's
+  SYNC seat (inbox-only, quiet inbox) never read this file and
+  missed the armed term — same root-cause family, the owed act
+  lived only in memory text a seat doesn't read. PLAN carried it
+  same-iteration; the send names the one-step delay plainly. A
+  fifth same-class PREPARE miss re-escalates citing this line and
+  the unrepaired canon.**
 - Minting lens (captain part 4) + statement-strength audit at every
   filed statement.
 - ATTACK activity rows carry no model column — recorded operator gap

@@ -132,9 +132,10 @@ the two meet only at the war statement itself.
    integrality currency, each theorem-grade on its carrier: the FLOOR
    branch is dead with obstruction
    ([[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
-   zero Diophantine quality at the real place; the 2-adic proximity
-   bijection — no size/approximation-quality comparison closes the
-   pinch at either place); finite clearance-conditioned demands
+   the natural-partial-sum and levelwise-cylinder comparisons are
+   sterile at their scopes; the general approximation-quality route
+   remains open — the sparse Liouville witness on that
+   lead); finite clearance-conditioned demands
    supported on one late consecutive pd-anchor block force no bit
    ([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]);
    and the clearance grammar carries zero demand beyond its threshold
@@ -183,7 +184,28 @@ the two meet only at the war statement itself.
    its rung — either answer sharpens the strata, neither moves L527;
    the single-zero class holds `19/10` exactly (root-deck tier 0,
    informs) and no universal floor above κ is established on the
-   corpus.
+   corpus. OPENED — the lift-bit target now has its laws of record
+   ([[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]:
+   the exact digit dictionary `η_N = (α_N + ω_N) mod 2`, the
+   grammar-window cosets, the all-zero-hop = THEOREM U face, the
+   H1-blind conductor forcing, and the H1 tail demand
+   `[C_r2^{−r}]_{3^{O_r}} ≡ −1 (mod 2^{D_r})` — the TENDING-consuming
+   form), and the elementary bookkeeping axis is WALLED
+   ([[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]:
+   the block-height/LOCK family is a realizability test, silent with
+   exponential room on both explicit surviving rays — no elementary
+   variant closes the cell). The transcendence axis holds the cell's
+   first proved infinite families: the constant-gap theta kill and the
+   growing-gap corridor `θ* < h/c < log₂3 − 1`
+   ([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]],
+   conditional on the published import, H1-blind), and both explicit
+   cell words' tapes are proved non-terminating. The residual face of
+   t2, named exactly: conductor arrives before the forced depth
+   modulus AND the past carry residue keeps hitting the zero-window
+   coset despite clearance → ∞ — the claim-sized lane is
+   `clearance_carry_digit_correlation` (couple the past-facing carry
+   state to L577's future-facing clearance; finite-window or size-only
+   statements repeat the walled branch).
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's

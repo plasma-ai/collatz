@@ -1,0 +1,41 @@
+L614 supply-side positional saturation -- exact checks
+raw-replay spine: T is iterated, every quantity read off the word
+
+variant ceil(3d/2) ray, d0=128, W=8,  M=1e12
+    depths[0:4]=[128, 192, 288, 432]...  hops=8  ALL TRUE
+variant ceil(3d/2) ray, d0=99,  W=6,  M=1e24
+    depths[0:4]=[99, 149, 224, 336]...  hops=6  ALL TRUE
+linear ray d_i=99+i,    W=10, M=1e12
+    depths[0:4]=[99, 100, 101, 102]...  hops=10  ALL TRUE
+linear ray d_i=4+i,     W=12, M=1e6
+    depths[0:4]=[4, 5, 6, 7]...  hops=12  ALL TRUE
+    FALSE: info_all_depths_at_least_99
+linear ray d_i=99+i,    W=20, M=1e50
+    depths[0:4]=[99, 100, 101, 102]...  hops=20  ALL TRUE
+
+clause (d) exact certificates:
+    linear_base_81_gt_64=True
+    linear_fails_at_3=True
+    linear_least_d_is_4=True
+    linear_holds_to_4000=True
+    variant_9_18_exact=True
+    variant_8_19_exact=True
+    variant_base_cert=True
+    variant_holds_from_18_to_4000=True
+    variant_raw_predicate_holds_at_12=True
+    variant_raw_predicate_fails_at_17=True
+    all_certificates_hold=True
+
+negative controls (each must fire):
+    wrong_residue_breaks_word=True
+    shallow_ray_breaks_lemmaA=True
+    increasing_score_ray_not_all_pd=True
+    L578b_holds_just_below_break=True
+    L578b_fails_just_above_break=True
+    L578b_slack_is_large_here=True
+    all_controls_fire=True
+
+cases_all_true=True
+certificates_hold=True
+controls_all_fire=True
+RESULT PASS

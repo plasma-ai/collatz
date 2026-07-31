@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T02:58:33Z
-updated: 2026-07-31T02:58:33Z
+updated: 2026-07-31T05:07:58Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity
@@ -22,7 +22,9 @@ updated: 2026-07-31T02:58:33Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/_index|evidence/]]: Exact stdlib evidence for ladder rigidity: the ladder condition on the whole
 pinned transport spine, exhaustive fiber tests over all 2^8 and all 2^19
 seeds for three ladders, the two-fold deep-window defect with exact carry
-counts, and a big-integer deep-ladder probe through (149,94).
+counts, a big-integer deep-ladder probe through (149,94), and the
+Question-3 certificates -- the universal 0,1 collision and the exact
+ladder optimum with its single unavoidable fiber.
 
 ***
 
@@ -178,10 +180,189 @@ This replaces the ledger's design ruling. Read together:
 4. and the minimal repair is the canonical lift index at a single rung, not
    lift data at unbounded rungs.
 
-The translation ambiguity is nevertheless real and fatal to a *bare* iff:
-Collatz-truth is not invariant under \(\nu\mapsto\nu+\Delta\). So a
-`Collatz ⟺ keyhole` statement whose keyhole side is the residue/event family
-alone is ill-posed — by exactly three bits, with the repair named.
+The translation ambiguity is real, and on this ladder it is fatal to a *bare*
+iff: Collatz-truth is not invariant under \(\nu\mapsto\nu+\Delta\), so a
+`Collatz ⟺ keyhole` statement posed on the transport spine with the
+residue/event family alone as its keyhole side is ill-posed — by up to three
+bits, with the repair named. The defect is a property of the ladder, not of
+the reading: Question 3 below exhibits an admissible ladder on which the
+ambiguity is one pair of seeds and the bare iff is well-posed.
+
+## Question 3, closed: the exact minimum of the translation group
+
+Write \(Q_j=\lfloor 2^{A_j}/D_j\rfloor\) and call a rung **tight** when
+\(Q_j=1\) — equivalently \(2^{A_j-1}<D_j<2^{A_j}\), equivalently
+\(\lceil 2^{A_j}/D_j\rceil=2\).
+
+**(i) Proposition (universal adjacent collision).** For every admissible finite
+or infinite ladder, the distinct 2-adic seeds \(0\) and \(1\) have the same
+residue family: \(r_j(0)=r_j(1)=0\) at every rung. Hence no admissible ladder
+makes \(\nu\mapsto(r_j)_j\) injective on \(\mathbb Z_2\), and
+\(\min_j\lceil2^{A_j}/D_j\rceil\ge2\) always.
+
+*Proof.* \(\widehat X_j(0)=0\). Since \(0<D_j<2^{A_j}\), \(D_j\) is its own
+canonical representative, so \(\widehat X_j(1)=[D_j]_{2^{A_j}}=D_j\). Both are
+\(0\) modulo \(D_j\), at every rung independently, so no intersection over rungs
+removes the pair. For the bound, \(D_j<2^{A_j}\) gives \(2^{A_j}/D_j>1\). In the
+interval form the same fact reads \(i_j(0)=0\) and \(\ell_j(0)=Q_j+1\ge2\), so
+\(\Delta=1\) lies in every rung interval. \(\square\)
+
+**(ii) The floor \(2\) is attained, at every scale.** For each \(A\ge3\) let
+\(K\) be largest with \(3^K<2^{A-1}\) (such \(K\ge1\) exists). Then
+\(D=2^A-3^K\) satisfies \(2^{A-1}<D<2^A\): the rung \((A,K)\) is admissible and
+tight. Tightness is therefore not a scarce accident — it is available at every
+rung height.
+
+**(iii) Lemma (single-rung translate criterion).** For an admissible rung and
+any \(\nu\), \(r(\nu+1)=r(\nu)\) if and only if \(\widehat X(\nu)<2^{A}-D\).
+
+*Proof.* \(R(\nu+1)=R(\nu)+1\) in \(\mathbb Z/2^{A}\), so
+\(\widehat X(\nu+1)\equiv\widehat X(\nu)+D\). If \(\widehat X(\nu)+D<2^{A}\) the
+congruence is an equality and the residue is unchanged. Otherwise
+\(\widehat X(\nu+1)=\widehat X(\nu)+D-2^{A}\), so
+\(r(\nu+1)-r(\nu)\equiv-2^{A}\equiv-S\pmod{D}\), and \(0<S<D\) because an odd
+\(D>1\) does not divide a power of two. \(\square\)
+
+On a tight rung with \(D=2^{A}-3^{K}\) one has \(2^{A}-D=S=3^{K}\) and
+\(\widehat X(\nu)=[-3^{K}\nu]_{2^{A}}\), so the criterion reads
+\([-3^{K}\nu]_{2^{A}}<3^{K}\).
+
+**(iv) Theorem (the exact optimum).** Let
+
+\[
+  L^{*}\;=\;(3,1),\ (4,3),\ (5,1),\ (6,1),\ (7,1),\ \ldots
+\]
+
+(that is, \((A,1)\) for every \(A\ge5\), with \((4,3)\) in place of \((4,1)\)).
+Every rung of \(L^{*}\) is admissible and tight, \(A_j\to\infty\), and the
+ladder condition (LC) holds automatically. Then
+
+\[
+  (r_j(\nu))_j=(r_j(\nu'))_j\ \text{with}\ \nu\ne\nu'
+  \quad\Longleftrightarrow\quad
+  \{\nu,\nu'\}=\{0,1\}.
+\]
+
+So on \(L^{*}\) the residue family is a **faithful coordinate on
+\(\mathbb Z_2\setminus\{0\}\)** — in particular on the whole Collatz domain
+\(\mathbb Z_{\ge1}\) — and its only defect is the collision (i) proves no ladder
+can escape.
+
+*Proof.* Admissibility and tightness: \(D=5\in(4,8)\) at \((3,1)\);
+\(D=|16-27|=11\in(8,16)\) at \((4,3)\); \(D=2^{A}-3\in(2^{A-1},2^{A})\) at
+\((A,1)\) for \(A\ge5\).
+
+Tightness gives \(\ell_j\le Q_j+1=2\), so (LC) reads \(\ell_j+\ell_{j+1}-2\le
+2<2^{A_j}\) and holds at every pair. By Lemma 1, \(r_j(\nu')=r_j(\nu)\) forces
+\(\nu'\equiv\nu+m_j \pmod{2^{A_j}}\) with \(-i_j\le m_j\le\ell_j-1-i_j\); since
+\(\ell_j\le2\) we get \(m_j\in\{-1,0,1\}\). Reducing the rung-\((j{+}1)\)
+congruence modulo \(2^{A_j}\) gives \(m_{j+1}\equiv m_j\), while
+\(|m_{j+1}-m_j|\le2<2^{A_j}\); hence all \(m_j\) equal one integer
+\(\Delta\in\{-1,0,1\}\), and \(A_j\to\infty\) makes \(\nu'=\nu+\Delta\) in
+\(\mathbb Z_2\). With \(\nu\ne\nu'\), after swapping we may take
+\(\Delta=1\).
+
+By (iii) at every rung, \(\nu'=\nu+1\) requires
+\(\widehat X_j(\nu)<2^{A_j}-D_j\). At the rungs \((A,1)\), \(A\ge5\), this is
+\([-3\nu]_{2^{A}}<3\), i.e. \(-3\nu\equiv t_A\pmod{2^{A}}\) with
+\(t_A\in\{0,1,2\}\). For \(A<A'\) the two congruences force \(t_{A'}\equiv
+t_A\pmod{2^{A}}\), and \(2^{A}\ge32>2\), so all \(t_A\) coincide with a single
+\(t\in\{0,1,2\}\) and \(-3\nu=t\) exactly in \(\mathbb Z_2\). As \(3\) is a unit
+of \(\mathbb Z_2\), \(\nu\in\{0,-\tfrac13,-\tfrac23\}\).
+
+At the rung \((4,3)\), \(D=11\) and \(2^{4}-D=5\). Since
+\(-\tfrac13\equiv5\) and \(-\tfrac23\equiv10 \pmod{16}\),
+
+\[
+ \widehat X(0)=0<5,\qquad
+ \widehat X(-\tfrac13)=[55]_{16}=7\ge5,\qquad
+ \widehat X(-\tfrac23)=[110]_{16}=14\ge5 .
+\]
+
+The last two fail the criterion, leaving \(\nu=0\) and \(\nu'=1\). The converse
+is (i). \(\square\)
+
+**Why \((4,3)\) is in the ladder.** Without it — on the pure ladder \((A,1)\),
+\(A\ge3\) — the same argument leaves exactly three collided pairs,
+
+\[
+ \{0,1\},\qquad \{-\tfrac13,\ \tfrac23\},\qquad \{-\tfrac23,\ \tfrac13\},
+\]
+
+because \(3^{K}\cdot(\pm\tfrac13),\ 3^{K}\cdot(\pm\tfrac23)\) are integers of
+absolute value below \(3^{K}\) and so pass the tight-rung criterion at *every*
+rung of the first kind. The single rung \((4,3)\) is the cheapest admissible
+tight rung whose conductor is not of the form \(2^{A}-3\); it breaks both
+extra pairs and cannot break \(\{0,1\}\).
+
+**(v) The optimum costs the transport spine nothing.** Nothing above forces a
+choice between the two things a ladder is wanted for. Let
+
+\[
+  L^{**}\;=\;(3,1),\ (4,3),\ \underbrace{(5,3),\ (8,5),\ (19,12),\ (65,41),\ (84,53),\ \ldots}_{\text{the pinned transport spine}},\ \ \text{interleaved with }(A,1)\text{ rungs},
+\]
+
+with the tight rungs \((A,1)\) inserted at heights \(A\) exceeding every spine
+rung already used, so that \(A_1<A_2<\cdots\) and infinitely many tight rungs
+occur. Then \(L^{**}\) is admissible, satisfies (LC), **contains the whole
+pinned transport spine**, and has the same conclusion as \(L^{*}\): its only
+non-singleton residue fiber is \(\{0,1\}\).
+
+*Proof.* The proof of (iv) uses only (a) that infinitely many rungs are of the
+form \((A,1)\), which forces \(-3\nu\in\{0,1,2\}\) exactly, and (b) the single
+rung \((4,3)\), which excludes \(-\tfrac13\) and \(-\tfrac23\). Both are present.
+The extra spine rungs can only shrink fibers further, and (LC) is checked pair
+by pair: at each junction the spine rung's \(\ell\) is bounded by
+\(\lceil2^{A}/D\rceil\) — \(7,20,74,\ldots\) — against \(2^{A_j}\) of the lower
+rung, which the lead's own (LC) verification already covers, and the
+tight-rung junctions contribute \(\ell\le2\). \(\square\)
+
+**(vi) The design ruling, in its final form.** The keyhole reading's deficit is
+not a property of the keyhole — it is a property of the ladder, and it is not
+forced:
+
+- on the pinned transport spine alone the translation group has up to \(7\)
+  elements (Corollary 3);
+- on \(L^{*}\), and on \(L^{**}\) which contains the spine, it has \(2\)
+  elements, carried by the single pair \(\{0,1\}\);
+- by (i), \(1\) is unreachable, so both are optimal.
+
+Consequently a `Collatz ⟺ keyhole` statement whose keyhole side is the
+residue/event family alone is **well-posed on \(L^{**}\)**: the one collision it
+cannot avoid is \(\{0,1\}\), and \(0\) is not a Collatz seed. No lift index and
+no repair term is needed, and no transport rung is surrendered to get that —
+only the ladder must be named in the statement.
+
+**(vii) Corollary (Proposition 4 on a tight rung).** Proposition 4 needs
+\(2^{s}\ge\ell_j\); tightness gives \(\ell_j\le2\), so \(s=1\) is admissible and
+the window \([1,A_j)\) is *every tape digit but the bottom one*. Hence a single
+tight rung determines all of \(R_j\) except its lowest bit, up to one carry —
+against the spine's thresholds \(s=5,7,7,9\) at \((8,5),(19,12),(65,41),(84,53)\)
+and its "all but \(O(\log K_j)\) digits". The exceptional residue counts at
+\(s=1\) are exact and small on the \(2^{A}-3\) rungs: \(1\) of \(5\) at
+\((3,1)\), \(1\) of \(253\) at \((8,1)\), \(1\) of \(524285\) at \((19,1)\)
+(and \(2\) of \(11\) at \((4,3)\), \(121\) of \(781\) at \((10,5)\), \(815\) of
+\(2465\) at \((12,8)\) — the count grows with \(3^{K_j}=S_j\), so the
+\(K_j=1\) rungs are the extremal ones).
+
+**(viii) The structural reading.** Tightness means \(D_j=|2^{A_j}-3^{K_j}|\) is
+nearly as large as \(2^{A_j}\) — that is, \(3^{K_j}\) is a **bad** approximation
+to \(2^{A_j}\). The transport spine is built from the **convergents** of
+\(\log_23\), where \(D_j\) is as small as possible, because that is where
+multiplicative transport is tight. Faithfulness wants the opposite extreme of
+the same family: *the rungs that transport best are the rungs that remember
+worst.* The two demands are per-rung and therefore reconcilable in one ladder,
+which is what (v) shows — but they are not served by the same rungs, so a
+keyhole statement that silently reuses the transport spine and nothing else
+inherits a \(7\)-element ambiguity it never needed to carry.
+
+**Scope and sign-site.** (i) closes faithfulness on the lead's stated domain
+\(\mathbb Z_2\), all gcd strata included as on the companion information
+ledger; (iv)–(vi) settle the restricted questions per ladder: on \(L^{*}\) and
+\(L^{**}\) the coordinate is faithful on \(\mathbb Z_2\setminus\{0\}\), hence
+on \(\mathbb Z_{\ge1}\), while on the bare transport spine it is not. All of
+it is coordinate mathematics, not a kill: nothing here spends Collatz sign
+information, and no conclusion about L526–L529 is licensed by any of it.
 
 ## Proposition 4 (the single-rung defect is one carry bit)
 
@@ -248,6 +429,12 @@ exhaustion is possible.
 2. Kernelization: Lemma 1 and Theorem 2 are finite, elementary, and
    quantifier-clean — the natural first kernel target on this surface, and an
    iff-shaped one.
-3. A rung ladder minimizing \(\min_j\lceil2^{A_j}/D_j\rceil\) would shrink the
-   translation group further; whether it can be driven to \(1\) by any admissible
-   ladder is open here.
+3. Question 3 is closed: the translation group can never be a singleton
+   (universal \(0,1\) collision) and can always be driven to exactly two
+   elements, on an explicitly constructed admissible ladder that also
+   contains the whole pinned transport spine, where the sole collision is
+   \(\{0,1\}\) and the coordinate is faithful on \(\mathbb Z_{\ge1}\). What
+   remains open on this surface is whether the tight rungs' own conductors
+   \(2^{A}-3^{K}\) with \(3^{K}<2^{A-1}\) carry any usable transport or
+   equidistribution content of their own, and kernelization of Lemma 1,
+   Theorem 2 and the optimum.

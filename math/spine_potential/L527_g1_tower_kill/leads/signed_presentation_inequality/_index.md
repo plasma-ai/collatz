@@ -20,7 +20,13 @@ desc: |
   survivors belong to the L529/TIF* lane. Reopens on one condition: a
   theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
   DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
-  under another name (prose judgment). Tier 0.
+  under another name (prose judgment). That condition is now priced from
+  both sides (h1_appearance_floor): unmeetable as a universal theorem in
+  every usable reading (every denominator with liminf > 4.27, Proved-rung
+  carriers; superlinear independently, conditional; denominator-1 failing
+  at every probe), satisfiable class-locally at forced superpolynomial
+  complexity (equal_composition_debruijn_class, candidate proof) -- the
+  universal reopening condition is retired as unmeetable. Tier 0.
 ```
 tags: []
 sources: []
@@ -218,6 +224,29 @@ route inert with all three in hand. This entry reopens on **one** condition:
 
 Anyone producing that theorem reopens this entry; nobody should re-walk the
 inequality without it.
+
+**The reopening condition is now priced from both sides, and the route stays
+dead.** (i) It is **unmeetable as a universal theorem in every usable
+reading**: by COROLLARY C3 of `h1_appearance_floor` (Proved-rung carriers:
+F″ + the `W_{5/3}` lemmas), every denominator with
+`liminf poly(K) > 2.5/λ = 4.27` — in particular every unbounded denominator —
+is refuted by the extremal single-zero word `W_{5/3} ∈ DIV* ∩ H1`; by
+COROLLARY C2 (conditional on the schedule-family theorem) every superlinear
+denominator is independently refuted by the filed `W(D)` family; and even the
+denominator-1 reading fails at every probed `K` on `W_{5/3}` (computational
+evidence, 17 exact probes). The surviving readings — bounded denominators
+below `4.27` — cannot contradict an entropy bar and are not a storage
+instrument. (ii) The condition IS satisfiable **class-locally, in the strong
+form**: on the named class `W_dB ⊂ DIV* ∩ H1`
+(`equal_composition_debruijn_class`, candidate proof),
+`K^A log₂H*_w(R_w(K)+K)/p_w(K) → 0` for every fixed `A ≥ 0` — equivalently,
+by THEOREM D′, the same for maximum supercritical window excess. By
+COROLLARY C1 this is only possible at superpolynomial complexity, which is
+exactly what that class's de Bruijn coding buys (`p = 2^{Θ(√K)}` at
+polynomial height). This does not resurrect universal SPI (clauses 1–3
+remain dead); it localizes the height/storage instrument to explicit
+superpolynomial-complexity strata, and the **universal reopening condition
+is retired as unmeetable** in every reading that could have served SPI.
 
 ### What is NOT claimed
 

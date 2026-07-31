@@ -92,3 +92,13 @@ without the series.
    [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]]);
    the value is the minimal terrain, the printed handle, and the new
    data axis, never a claimed shortcut.
+
+## Owner's grade (G1 front)
+
+**ADOPTED.** The IFS/address framing is the set-level home for the
+family-kill records now accumulating: the theta-family and block-height
+kills ([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]],
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]])
+are proved seed-irrationality instances on schedule slices of exactly
+this Cantor set — first entries for the census step of the three-step
+program posed here. The census itself stays scout/spawn material.

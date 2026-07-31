@@ -1,0 +1,86 @@
+{
+  "all_required_external_dependencies_eligible": true,
+  "rows": {
+    "L134": {
+      "area": "wall",
+      "lean": "",
+      "link": "wall/drift/L134_depth_capacity_ledger/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L29": {
+      "area": "wall",
+      "lean": "",
+      "link": "wall/foundations/L29_divergence_dichotomy/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L379": {
+      "area": "g1_tower",
+      "lean": "",
+      "link": "g1_tower/L379_break_rewrite_dissolved/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L521": {
+      "area": "g1_tower",
+      "lean": "",
+      "link": "g1_tower/L521_lock_pinch_package/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L577": {
+      "area": "g1_tower",
+      "lean": "",
+      "link": "g1_tower/L577_anchor_clearance_reduction/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L578": {
+      "area": "g1_tower",
+      "lean": "",
+      "link": "g1_tower/L578_clearance_financing_cap/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L579": {
+      "area": "g1_tower",
+      "lean": "",
+      "link": "g1_tower/L579_bounded_recycling_exclusion/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L580": {
+      "area": "g1_tower",
+      "lean": "",
+      "link": "g1_tower/L580_bounded_bank_sunit_exclusion/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L63": {
+      "area": "wall",
+      "lean": "",
+      "link": "wall/drift/L63_quantified_drift_floor/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    },
+    "L683": {
+      "area": "spine_potential",
+      "lean": "",
+      "link": "spine_potential/L683_garcia_tal_floor/_index.md",
+      "stale_mark_in_row": false,
+      "status": "proved",
+      "tier": "1"
+    }
+  },
+  "source": "git show main.collatz:math/lemmas.md"
+}

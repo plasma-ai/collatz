@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T06:54:38Z
+updated: 2026-07-31T07:49:59Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -76,9 +76,12 @@ the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
 statements are un-upgradeable by theorem. The least-odd gap-1
-candidate family is excluded exhaustively through depth 512: any
-theta-to-1 family must be a correlated post-tape or reset-cycle
-construction.
+candidate family is excluded exhaustively through depth 512, and the
+theorem-fed post-tape family n = 2^{2q}−1 is closed too (rigid
+address walk + level bijection + effective linear-forms cap: one
+seed-length doubling per depth bit, zone sag floor, finiteness law) —
+the missing compact ceiling is sharpened to a height-uniform
+anti-Liouville statement for the orbit's own rigid address walk.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -104,6 +107,27 @@ quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with
 f(N)/log N -> infinity fails at a residual-cell word: no complexity-type
 demand law follows from residual membership. Bounds nothing, kills no
 word; L527 stays exactly as open.
+
+[[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class/]]: The equal-composition de Bruijn class W_dB: a HORN-B witness for the
+(H)-cap. Replace the first 100 gap cell of each W* block by one of the
+equal-composition cells {100, 010}; on each constant-depth stretch two
+copies of a de Bruijn cycle choose the cells. Block geometry, the
+greedy band, polynomial height, DIV*, and H1 all survive pointwise,
+while p_w(K) >= 2^(floor(sqrt(K)/4)) and R_w(K) <= (12K+121) 2^(3K+10),
+so K^A log2 H*_w(R_w(K)+K) / p_w(K) -> 0 for every fixed A >= 0 -- the
+cap with arbitrary polynomial margin (H_infty), and by THEOREM D' the
+same for maximum supercritical window excess (candidate proof, full
+derivation in _proof.md). Baseline honesty: under a single fixed
+polynomial the cap was already met by W* itself; the purchase here is
+the arbitrary-polynomial margin, and h1_appearance_floor's COROLLARY C1
+proves the complexity lift Theta(K^2) -> 2^(Theta(sqrt K)) was forced,
+not chosen -- no polynomial-complexity word can satisfy (H_infty).
+Positional word-class result only: no integer realizer is asserted and
+nothing here closes L527, L529, TIF*, or Collatz. H1 on this class is
+real but glacial (depth grows like (1/10) log2 i): no finite run
+displays a large pd depth, and a small measured depth is not a defect.
+Novelty owed: six primary contacts plus the nearest de Bruijn/Collatz
+precedent recorded below, no collision found in the bounded pass.
 
 [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif/]]: Tier-0 record: TIF* holds outright on the eventually-periodic
 parity-word class, with no H1 hypothesis -- the divergent regime
@@ -140,6 +164,27 @@ floor question resolves at floor 2, above the 19/10 single-zero
 floor. Reopens only for bounded-gap multi-zero shapes, which are a
 different idea. Tier 0.
 
+[[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/_index|h1_appearance_floor/]]: The H1 appearance-horizon height floor and the (H)-cap dichotomy floor.
+COROLLARY F'' (Proved, own chain): H1 alone -- pd depths to infinity --
+supplies the 1^K factor for every K, so log2 H*_w(R_w(K)+K) exceeds
+lambda K - 1 on every H1 word (carriers R'/D' on the positional fence,
+Proved tier 0); F' with the p_w(K) = 2^K hypothesis dropped. COROLLARY C1
+(Proved): any DIV* cap H1 word meeting the (H) cap has p_w(K) >
+poly(K)(lambda K - 1) -- the for-all-A form forces superpolynomial
+complexity. COROLLARY C3 (Proved, own chain; carriers F'' + W53-M +
+W53-C): the universal cap is FALSE at every denominator with liminf >
+2.5/lambda = 4.27 -- every unbounded denominator, every nonconstant
+monotone polynomial, every constant >= 5 -- witnessed by the extremal
+single-zero word W_{5/3} (in DIV* and H1 by own-chain proof; linear
+complexity p <= 2.5K + 2 log2 K). COROLLARY C2 (Conditional on the
+schedule-family theorem): superlinear denominators independently die on
+the W(D) family. Denominator-1..4 readings fail at every probed K on
+W_{5/3} (computational evidence, 17 exact probes). Together with the
+equal-composition de Bruijn class (Horn B): the (H) instrument is dead
+universally, alive exactly at forced superpolynomial complexity.
+Positional only; no integer realizer asserted; nothing here closes
+L527.
+
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
 at strictly increasing odd scales (F2); termination demands every
@@ -174,6 +219,15 @@ and the clearance budget, the conductor-room display exhausting the
 L596-to-L568 transport on the near-critical face, and the missing
 resource named once. Negative knowledge on gap g1; door-docket
 candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
+lift-bit/endpoint/parity dictionary; the grammar windows pinning
+every run, exit, gap and anchor-hop lift block to an explicit
+coset; the all-zero hop identified as THEOREM U; a deterministic
+H1-blind forcing fragment (conductor before depth); and the H1
+tail demand the eventually-zero tape must meet at late pd anchors.
+Bounds nothing, proves no divergence statement; the demand is
+satisfiable.
 
 [[spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
 recursion is exactly Mahler's decoupled Z-number integer-part map
@@ -315,7 +369,13 @@ equidistribution obligation, recorded open). H1-blind, so unrepaired
 survivors belong to the L529/TIF* lane. Reopens on one condition: a
 theorem bounding log2 H* at the appearance horizon by p_w(K)/poly(K) on
 DIV* cap H1 words -- equivalently a window-excess cap, L261's F1 face
-under another name (prose judgment). Tier 0.
+under another name (prose judgment). That condition is now priced from
+both sides (h1_appearance_floor): unmeetable as a universal theorem in
+every usable reading (every denominator with liminf > 4.27, Proved-rung
+carriers; superlinear independently, conditional; denominator-1 failing
+at every probe), satisfiable class-locally at forced superpolynomial
+complexity (equal_composition_debruijn_class, candidate proof) -- the
+universal reopening condition is retired as unmeetable. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
 escape eliminates the two-sided face of the rank-1 door's injection (b)
@@ -334,6 +394,16 @@ obligation discharged on the sub-kappa stratum, H1 removed
 tail_fed_floor_instrument's steer. The rotation join extends the
 kill to two-boundary rotation words at every drift s in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law/]]: The block-height criterion (candidate; tier 0) —
+sup_J 2^{e_J}/(3^{A_J}H_J) = infinity forces an irrational seed —
+kills every bounded-gap ratio ray above log2(3), the 8/5 DIV*-H1
+word, and the STRATA-2 strip word whole-tail; the height integer
+is the anchor mantissa, giving the surplus demand law
+Delta_J >= d_J - c (c seed-bitlength-dependent; L614's route-(ii)
+branch) with its binding LOCK self-audit; plus the ceil-3d/2
+barrier and the wall: a cell-word tool that cannot close L527 by
+itself.
 
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
@@ -365,7 +435,9 @@ every finite-rung census stays uniform: washout, not vacuity. The
 residual target is equivalent to L527; the natural-partial-sum
 and levelwise-cylinder comparisons are sterile at their stated
 scopes, while the general approximation-quality route is open
-(sparse Liouville witness on the page). Tier 0.
+(sparse Liouville witness on the page); the truncate-and-periodize
+sub-route reduces, by the compression law (IX), to one
+sign-structure tail bound. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
@@ -464,6 +536,12 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
+weld demand (candidate proof), correcting the non-complete
+all-anchors-pd block grammar; the exact linear deficit demand on that
+special subgrammar; the Mersenne-tail cost obstruction; and exact
+integer witnesses through threshold 21. Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
 and positive-density grammar conditioning evade the block-support

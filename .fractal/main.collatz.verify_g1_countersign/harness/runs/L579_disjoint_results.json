@@ -1,0 +1,74 @@
+{
+  "all_pass": true,
+  "arithmetic": "integers only",
+  "bounds": {
+    "exp_max": 32,
+    "threshold_cap": 1000,
+    "type_max": 15
+  },
+  "failures": [],
+  "inhabited_types": 306,
+  "lot": "L579",
+  "multi_solution_types": 37,
+  "mutation_failing_inputs": {
+    "delete_LTE_plus_one": {
+      "actual_v3_2powt_minus_1": 1,
+      "mutated_v3_t_over_2": 0,
+      "t": 2
+    },
+    "delete_leading_factor_3": {
+      "mutated_left": 2,
+      "one": [
+        3,
+        1
+      ],
+      "right": 6,
+      "true_left": 6,
+      "two": [
+        5,
+        3
+      ],
+      "type": [
+        1,
+        1,
+        5
+      ]
+    },
+    "lower_threshold_by_one": {
+      "G": 1,
+      "M": 9,
+      "first_certified_violation": 17,
+      "mutated_upper": 16
+    },
+    "replace_N_plus_1_by_N": {
+      "N": 1,
+      "mutated_upper": 1,
+      "product_f_denominator": 3,
+      "product_f_numerator": 4,
+      "seed": 1,
+      "true_upper": 2
+    }
+  },
+  "route": "fixed hop type; scan right-hand exponent; exact quotient factorization; denominator-cleared threshold certificates",
+  "solution_pairs_checked": 37,
+  "thresholds": {
+    "G1_M9": {
+      "P": 25,
+      "advertised_upper": 17,
+      "first_certified_violation": 17,
+      "twice_log_upper": 8
+    },
+    "G2_M9": {
+      "P": 50,
+      "advertised_upper": 28,
+      "first_certified_violation": 28,
+      "twice_log_upper": 8
+    },
+    "G3_M27": {
+      "P": 588,
+      "advertised_upper": 261,
+      "first_certified_violation": 261,
+      "twice_log_upper": 10
+    }
+  }
+}

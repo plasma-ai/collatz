@@ -164,6 +164,27 @@ anchors") reduces to producing that one link. This is the sharpened
 weld-(f) input specification at the finest grain the record reaches, and
 the next instrument should be designed against it.
 
+## The address book (Lemma S at every post-tape clock)
+
+Lemma S is the clock-0 slice of an exact identity: with `c_k := 8C_k +
+2^{k+3} − 3^{O_k}` (always odd — the carry's oddness makes it a 2-adic
+unit) and `u_k := log₉(−c_k·3^{−O_k}) ∈ Z₂`, the checkpoint depth at
+post-tape clock `k` is `depth_k = v₂(q − u_k) − k` exactly (`k = 0`
+gives `c₀ = 7`, `u₀ = u*`). The addresses nest (`u_k ≡ q mod 2^k` on
+the realized word, `u_k → q` 2-adically) and are rigid: constant along
+an odd run, stepping by exactly bit `j` at an even letter `j` — the
+depth staircase is the excess of the seed's convergence to its own
+address stream over the forced rate, and `depth` measures 2-adic
+proximity of the orbit to the `−1`-ray through its own word. Seed-free
+form: for any positive seed with word data `(O_N, C_N)`, the shifted
+residues `ν_N = −(C_N + 2^N)·3^{−O_N}` satisfy `depth_N = v₂(n − ν_N) −
+N` with the same rigidity. Consequence for gauge questions on this
+family: `q mod 2^H ⟷ post-tape words of length H` is a bijection (the
+`9^q` subgroup structure composed with the Terras level bijection), so
+depth is priced at one seed-length doubling per bit — the
+[[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|sag gauge]]
+carries the closure this buys.
+
 ## Relation to standing objects
 
 - Serves the

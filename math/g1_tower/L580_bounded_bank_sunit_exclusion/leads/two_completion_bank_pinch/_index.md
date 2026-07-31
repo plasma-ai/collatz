@@ -36,8 +36,8 @@ successor.
 Everything here is Tier 0; the central statement is a **candidate
 proof refutation-failed in the commissioned fresh-context docket,
 conditional on L580's stated anchor coordinates and THEOREM U** — a
-candidate verdict, not a tier move; L580 remains the named tier-0
-condition. The verifier independently supplied the implicit
+candidate verdict, not a tier move; L580 remains the named
+condition, consumed at the tier the live ledger row carries. The verifier independently supplied the implicit
 `q = d − k ≥ 1` seam, audited the Bugeaud–Laurent specialization and
 propagated cutoff, reproduced the six-hop census by a disjoint reverse
 enumeration, and checked that all six sources reach 1. Owner's grade
