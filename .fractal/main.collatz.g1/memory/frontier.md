@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-31T15:35:00Z
+updated: 2026-07-31T15:55:00Z
 ---
 
 # frontier
@@ -191,6 +191,58 @@ conditional on VW 1989):
   the session boundary mid-L603-sweep after the two display-offender
   fixes; run 1 was green everywhere else) and computes the
   audited-state token per the 3.6–3.15 precedent.
+
+**Fleet state (3.17 PREPARE census):** all four ready children MERGED
+clean (parent 9eccc51c + pivot_weld 94618dff + scout b519fceb +
+ls2021 85ea075a + unlock_wave f091fcb9; two L527 lead conflicts
+resolved by rule — corridor_family_dimension display-form = parent's
+repaired side; full_entropy_corridor both-append = both kept, root's
+integer-slice corollary + my owner's adoption; nothing parked).
+**Parent 1.20 wave onto MY ladder:** L582 REGRADED TIER 2 (first
+tier-2 on divergence ground) and L683 (García–Tal floor,
+spine_potential commons) now proved tier 1 with kernel triple; NEW
+L527 leads from the root — `reanchor_realizer_pinch` (348 lines, the
+realization-composition pinch: THEOREM P + sharp constants + cascade
+tower + LEMMA R; successor = 2-adic digit-forcing) and
+`wide_gap_ratio_corridor` FILED DEAD (both derivations mutually
+confirming); NEW L527 routes from the root scout —
+`fixed_point_return_composition` (the L527 map, gap = carry-seed
+alignment recurrence), `atr_double_pin`, `chain_discharge_theorem`,
+`event_stream_cap`, `greedy_digit_matcher`,
+`sibling_v3_finite_flip_rigidity`, `tracking_dictionary_excess_census`
+— grading/adoption on my ladder is MINE; L529 gained
+`residual_region_map` (cross-horn ground). helm/chart.md, orders.md,
+NODE.md, anatomy, vetting lens ALL UNCHANGED. **Steward reports now
+on mainline** (both graded ACCEPTED at 3.16 MANAGE): docket #9 all
+six rows refuted-as-stated — four with the MATHEMATICS SURVIVED and
+the kill on audit surfaces (false exact-arithmetic scope lines,
+aggregator accepting failure as green, L614 consumed below required
+standing, exit-nonzero contract violations), two artifact-level pin
+misses (BANDFLOOR, L610 spare) — repairs owed at 3.17 REVIEW per the
+3.16 grading; LS-2021 report + fetch record landed
+(GAP-AT-REAL-TO-2-ADIC-APERIODICITY at the (15)/(16) bridge, no
+counterexample, embargo permanent-form). **Children:** pivot_weld
+72.6 MERGED, RECOVERED from the 72.5 ATTACK failure — v27 frontier
+filed on rooted_growth_certificate (witness n27 settles ALL 1 ≤ V ≤
+27 exactly; first unsettled V = 28, blocker pinned as strict Q>V
+equality failure; d4 lawful floor, coded source brick +
+shortest-return kill, compose C1, attenuation + shield supply laws;
+spot-checked against filed page, claims match) — ACTIVE $328.43/$450
+= 73%, the PRE-DECIDED 75% judgment (C56ADA98: chain completion IS
+the reorganization, no extension) bites ~$337 — MANAGE 3.17 acts.
+scout 93.3 MERGED, ON TRACK ($455.02/$725 = 63%): 20.13 graded —
+strip implication REFUTED with residual priced, surcharge bit YES via
+mirror law, WH1 Π⁰₃-complete, 8 worth-a-node; 2 NEW routes on my
+ladder (`perron_orbit_theta_stratum` + automatic-word-witness filing;
+`separator_program` + `strip_zero_entropy_closure` evidence extended)
+— grading/adoption MINE. afs_transducer_kill ACTIVE $7.48/$450,
+mid-first-iteration, zero commits — nothing to merge or judge.
+**verify_reach_wave (docket #10) init'd 15:32Z, NOT STARTED, spend
+blank — the start trigger HAS FIRED** (#9 returned and graded); pins
+await filling (the staged spec: fills-only vs #9 lineage, stale-pin
+grep) — START IS MANAGE 3.17'S FIRST FLEET ACT. Retired-quiet
+confirmed: sparse, supply, and all seven pre-#9 verify branches at
+zero new commits.
 
 **Fleet state (3.16 MANAGE executed):** verify_unlock_wave (docket #9)
 COMPLETED at $63.67/$150 and GRADED ACCEPTED (all six verdicts adopted;
