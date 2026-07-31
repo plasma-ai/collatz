@@ -705,3 +705,16 @@ running at 130.2 close). The commit-time guards (fractal commit lint +
 math wiki gates + ledger --check + reflint) are the per-iteration
 gates; treat test.sh as the retirement/wind-down battery or run it
 backgrounded. Flag for the operator if it recurs as a blocker.
+
+## Tail-redeployment pattern: SEVENTH occurrence (130.2 tail)
+
+The harness re-deployed 130.2's PLAN after the attached session ran
+the collapsed loop to COMMIT (04bea174 + fbda9166 — the iteration
+whose fan-out LANDED). Adopt-and-close executed again: position
+verified from disk (4/4 reports, 2/2 probe manifests, ledger
+0-ungraded, tree clean), both PLAN decisions no-ops, tail plan on
+file with verify-only orders and a no-duplicate-radio clause
+(plans/2026-07-31T23:39:51.746Z-130.2-iteration_tail_adopt_and_close.md).
+Standing canon-revision evidence for the operator: the runner should
+detect a completed iteration (HEAD commit label matches the current
+run.iter) before re-deploying the per-step seats.
