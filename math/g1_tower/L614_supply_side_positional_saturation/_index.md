@@ -254,6 +254,15 @@ sweep (Steiner / Simons–de Weger docket) remains owed.
   open).
 - `math/g1_tower/L613_pair_uniform_census_rate/` — (e) of that row is the
   scoping model COROLLARY 1 copies.
+- [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
+  and
+  [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]
+  — COROLLARY 2's named surviving branch (instruments consuming the
+  integrality of `ν(w)`) is now inhabited: the ramp lead's theta kill
+  (tier 0, candidate, conditional on its published import) settles this
+  card's open integrality question on the linear ray, and the surplus
+  demand law is the route-(ii) instrument form. COROLLARY 1's
+  supply-side no-go survives in its finite-prefix reading.
 
 ## Roadmap
 

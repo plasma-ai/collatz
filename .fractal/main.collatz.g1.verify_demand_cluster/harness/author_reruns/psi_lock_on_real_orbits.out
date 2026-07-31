@@ -1,0 +1,7 @@
+PASS Psi_lock condition (i): M >= Psi_lock at every pd anchor with Q>0 -- {'pd_anchors_tested': 28133, 'violations': 0, 'seeds': 4000}
+PASS Observation Z cap: Psi_lock <= (x_r+1)/(m_r H_w(r)) at every such anchor -- {'violations': 0}
+PASS the bound is weak: max over all tested anchors of Psi_lock/M is well under 1 -- {'max_ratio': 0.142857, 'attained_at': {'seed': 7, 'r': 0, 'd': 3, 'Q': 1, 'm': 1, 'psi_le_M': True, 'psi_over_M': 0.142857, 'psi_le_cap': True}}
+PASS cylinder identity x_r = P_r(M + S_r) verified exactly at every tested anchor -- {'anchors': 28133}
+PASS Observation Z is visible: max ratio at m_r = 1 exceeds max ratio at m_r >= 8 -- {'n_m1': 557, 'max_ratio_m1': 0.142857, 'n_m8plus': 10077, 'max_ratio_m8plus': 0.058824}
+WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster/harness/author_reruns/generated/psi_lock_on_real_orbits.json
+CHECKS=5 FAILURES=0

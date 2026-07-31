@@ -1,0 +1,10 @@
+PD-BLOCK CHAIN CHECK PASS
+battery: {'orbits': 1526, 'pairs': 2377, 'c1_blocks': 3389, 'c2': 2377, 'c3': 2377, 'c4': 2377, 'c5_orbits': 694, 'mut_a': 1496, 'mut_b': 1468, 'mut_c': 1468, 'mut_d': 546, 'mut_c_eligible': 1468}
+J-rate summary: sum J = 3276, (c/5)sum(D+O)+sumE-(4/5)N in [2260.4, 2262.4], N=2377, sum(D+O)=6889, sumE=3826
+  (auto-funding: J-supply 3276 >= demand floor 2260.4 on this convergent battery: True — NOTE the law needs the bank term 3(H_0-H_N) which is omitted here, so >= is not asserted, only reported)
+staircase probe (door family): d dp Q D' tau J s J/d [c/5 = 0.0490..]
+    6 10 28 10 1 0 2 J/d=0.0000
+    10 16 46 16 1 0 4 J/d=0.0000
+    20 32 94 32 1 1 1 J/d=0.0500
+    40 64 190 64 1 2 0 J/d=0.0500
+    80 127 379 127 1 4 1 J/d=0.0500
