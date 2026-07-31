@@ -9,16 +9,20 @@ updated: 2026-07-31T16:41:13Z
 
 # state
 
-Lot 1 has a contract-complete `refuted-as-stated` verdict in `REPORT.md`.
-The compact arithmetic itself survived an opposite-direction audit: 223 rules,
-91 counter rules, exact macro transitions, and exact `+581`/conditional `-1419`
-semantics on the bounded attack domains recorded in
-`harness/results/lot1_independent.json`. The frozen bundle nevertheless fails
-artifact fidelity: `run_fresh_stage_a.py` builds a duplicated
-`math/g2_divergence` path and exits 2, the PDF named by `source_sha256.txt` is
-not frozen, and `generated_rules.json`/`typed_rules.json` are cited but absent.
+All three frozen lots have contract-complete verdicts in `REPORT.md`.
 
-Lots 2 and 3 remain open. The next action is to audit the exact quota-gap
-certificate and its consuming role, then the conditional one-way E-prime bridge
-and every imported hypothesis, without reopening or weakening the filed Lot 1
-verdict.
+Lot 1 is `refuted-as-stated`: the compact arithmetic survived the bounded
+opposite-direction attack, but the frozen bundle's fresh wrapper is broken, its
+named PDF is unavailable, and two cited generated rule artifacts are absent.
+
+Lots 2 and 3 are `refutation-failed`. A manual base-10,000 limb derivation
+independently certifies `3^3419 < 2^5419`; exhaustive quota-prefix attacks
+confirm the exact identity, finite preload, and 2,000 one-letter-shift bound.
+The bridge is one-way and conditional, uses E-prime only as a sufficient
+criterion, and disclaims the full L568 door. Its application still depends on
+the candidate macro lemma and the tier-0 M2/E-prime lead clauses; the report
+files both readings of dependency clause (e).
+
+The runnable keeper and mutation teeth are
+`harness/independent_lots23.py`; fresh frozen author output is under
+`harness/results/lots23_author/`.

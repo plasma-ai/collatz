@@ -1,0 +1,1 @@
+RESULT {"all_rows_regenerated_and_validated": true, "deposit_zero_output_mismatches": 2360, "elapsed_seconds": 0.0415776250010822, "mutation_teeth_rejected": {"correction": true, "end_marker": true, "output_bit": true}, "old_conductor_phase_parity_mismatches": 684, "probe": "independent_YAH_stage_a_audit", "producer_sha256_reproduced": true, "rows_checked": 2360}

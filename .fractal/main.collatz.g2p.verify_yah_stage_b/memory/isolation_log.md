@@ -41,3 +41,21 @@ Independence section verbatim.
 
 Seed integrity: `grep -rn '{{' steps/` printed nothing (exit 1) — no unfilled
 slots.
+
+## Iteration 112.2 (PREPARE, 2026-07-31T16:55Z)
+
+1. **Committed-clean / no merge**: `git status --porcelain` printed nothing
+   (fully clean — the seed directory was committed at iteration 1's COMMIT).
+   No `MERGE_HEAD` in `.git`. `git log --merges main.collatz.g2p..HEAD`
+   printed nothing.
+2. **Merge-base**: `git merge-base HEAD main.collatz.g2p` =
+   `612956f914b9df5efccc34c33508f15a4df57634` — literal match with the
+   iteration-1 baseline; base unmoved.
+3. **Pin resolves**: `git cat-file -e a03277ade1b38b89edc7461f06bce916bc1067aa`
+   exit 0. `tmp/frozen/` extraction intact — 36 files, unchanged.
+4. **Subscription table**: `fractal radio subs` prints an empty table.
+
+**Inbox UUID log**: iteration 112.2 — inbox empty (0 unread, 0 total). No
+UUIDs to log.
+
+Seed integrity (112.2): `grep -rn '{{' steps/` printed nothing (exit 1).
