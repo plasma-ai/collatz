@@ -290,10 +290,13 @@ EXACT_N ⟺ v_2(3^{d_N} b_N + 2^{g_N} − 1) = g_N + d_{N+1}
    locality (modulus `<= 8` at a single hop), not strength.
 
 Filed relation:
-[[g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 1)
+[[g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 0 —
+live ledger tier; an outside tier-0 row informs, never supports)
 carries THEOREM U at gap one and the one-way floor
 "`m' < 3^d` ⟹ `m'` is the least representative" (its iff-form recorded
-false) — only that one-way direction is used here;
+false) — only that one-way direction is used here, and it is elementary:
+`m' ≡ m (mod 3^d)` with `0 < m' < 3^d` forces `m'` to be the least
+positive residue of its class, proved in place by the division algorithm;
 [[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]]'s proof
 carries representative wrap exclusion in a different conductor
 setting.
@@ -750,16 +753,33 @@ d_j = 1 + (⌈F_θ(j)⌉ − ⌈F_θ(j−1)⌉)        (j ≥ J₀).
 **(i) Well-defined.** `F_θ'(x) = (θx^{θ−1} + β)/λ > 0`, and
 `θx^{θ−1} < 2λ−1` for `x > x₀(θ)`, so by the mean value theorem
 `0 < F_θ(j) − F_θ(j−1) < 1` for `j ≥ J₀`; hence the ceiling increments lie
-in `{0,1}` and `d_j ∈ {1,2}`. `F_θ(x)` is never an integer at integer
-`x ≥ 1`: `F_θ(x) = a ∈ Z` reads `(a+x)μ − (a+2x) = x^θ`, i.e.
-`3^{a+x}/2^{a+2x} = 2^{x^θ}`; if `x^θ` is irrational the right side is
-transcendental (Gelfond–Schneider, `x^θ` algebraic irrational) while the
-left is rational; if `x^θ = n ∈ Z` then `3^{a+x} = 2^{a+2x+n}` contradicts
-unique factorization (`a + x ≥ 1`). The same argument makes every
-comparison `Aμ − B ≷ x^θ` (integers `A ≥ 1, B, x`) strict, which is what
-lets the evidence driver generate the word *exactly* by escalating-precision
-interval arithmetic on `μ` — no float decides anything, and termination is
-guaranteed.
+in `{0,1}` and `d_j ∈ {1,2}`. **Nonresonance hypothesis (load-bearing;
+the unrestricted claim is refuted — see the scope repair below):** call θ
+*nonresonant* when no comparison `Aμ − B = x^θ` holds exactly with
+integers `A ≥ 1, B, x ≥ 1`. Under nonresonance, `F_θ(x)` is never an
+integer at integer `x ≥ 1` and every comparison `Aμ − B ≷ x^θ` is strict,
+which is what lets a driver generate the word *exactly* by
+escalating-precision interval arithmetic on `μ` with guaranteed
+termination. For rational θ (in particular the evidence driver's
+`θ = 1/4`) nonresonance is a theorem: `F_θ(x) = a ∈ Z` reads
+`(a+x)μ − (a+2x) = x^θ`, i.e. `3^{a+x}/2^{a+2x} = 2^{x^θ}`; `x^{1/4}` is
+an integer or an algebraic irrational, so the right side is rational
+only if `x^θ = n ∈ Z`, and then `3^{a+x} = 2^{a+2x+n}` contradicts
+unique factorization (`a + x ≥ 1`); the irrational-algebraic case is
+transcendental by Gelfond–Schneider.
+
+**Scope repair of record (pooled repair-regrade steward; verdict
+refuted-as-stated on the unrestricted sentence; the θ = 1/4 word and
+every retained certificate surviving).** For arbitrary REAL θ the
+never-integer claim and its strict-strip consequence are FALSE:
+Gelfond–Schneider needs an algebraic irrational exponent, and resonant
+real θ exist — exact witness `x = 100`, `a = 88` with
+`100^θ = 188μ − 288` (three integer-power comparisons certify
+`0 < θ < 1/2`, `x₀ < 100`, `J₀ ≤ 101`), where `F_θ(100) = 88` exactly and
+the strict strip fails at `j = 101`. Every general-real-θ statement on
+this page therefore carries the nonresonance hypothesis; alternatively
+the half-open error interval `[0,1)` with the correspondingly half-open
+drift strip retains arbitrary real θ.
 
 **(ii) Two-count identity.** For `j ≥ J₀` the number of twos is
 `a_j = ⌈F_θ(j−1)⌉ + Δ₀`, `Δ₀ = J₀ − ⌈F_θ(J₀−1)⌉` (telescoping; at
@@ -889,7 +909,7 @@ gives an explicit depth `N(R)` with `r_{N(R)} > R`. Exact evaluations:
 #### Middle-row certificates (computational evidence, at exactly these ranges)
 
 Word depth 3000, factor starts 2700, every decision exact
-(`middle_row_checks.py`, 40 checks, 0 failures; the `μ`-oracle is a
+(`middle_row_checks.py`, 41 checks, 0 failures; the `μ`-oracle is a
 Stern–Brocot interval refined by integer power comparisons):
 
 | leg | result |
@@ -958,7 +978,8 @@ hypotheses; it does not establish untouchability. New in the extension
 construction, the exact-identity strip (no greedy induction needed),
 corner-conjunction membership at every rate, the kill below the explicit
 boundary `θ*`, and the exact-arithmetic generation method for
-irrational-target bracket words (Gelfond–Schneider termination). No
+irrational-target bracket words (termination under the nonresonance
+hypothesis; Gelfond–Schneider for rational θ). No
 Stewart, Senge–Straus, Dubickas, or Konieczny–Müllner theorem is consumed
 by the extension.
 

@@ -352,7 +352,7 @@ committed outputs carry no evidentiary weight.
   runs near-extremal for this law, which is exactly why `ρ*` binds THEOREM D.
   On `W_{5/3}` (the fence page's extremal single-zero word; own-chain
   membership at `h1_appearance_floor` LEMMA W53-M; 40,278 zero positions) the
-  witness always exists with worst ratio `1/35 = 0.0285...`, ones-density
+  witness always exists with worst ratio `1/35 = 0.02857...`, ones-density
   `0.9997`. Both words clear the `2/5` floor (`0.6309` and `0.9997`). The
   audits are finite-prefix audits — the truncated last block has no future to
   witness with and is excluded; the theorem is proved above, not measured.

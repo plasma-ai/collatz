@@ -1,0 +1,17 @@
+cwd=.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering
+command=python3 evidence/renderings_independent.py
+--- stdout+stderr ---
+PASS independent_direct_partition_A6 {"A": 6, "domain_size": 64, "reading_count": 63, "fibre_sizes": [1, 2], "non_singletons": [[[0, 0], [0, 1]]]}
+PASS independent_direct_partition_A7 {"A": 7, "domain_size": 128, "reading_count": 127, "fibre_sizes": [1, 2], "non_singletons": [[[0, 0], [0, 1]]]}
+PASS independent_direct_partition_A9 {"A": 9, "domain_size": 512, "reading_count": 511, "fibre_sizes": [1, 2], "non_singletons": [[[0, 0], [0, 1]]]}
+PASS independent_direct_partition_A11 {"A": 11, "domain_size": 2048, "reading_count": 2047, "fibre_sizes": [1, 2], "non_singletons": [[[0, 0], [0, 1]]]}
+PASS independent_direct_partition_A14 {"A": 14, "domain_size": 16384, "reading_count": 16383, "fibre_sizes": [1, 2], "non_singletons": [[[0, 0], [0, 1]]]}
+PASS independent_direct_partition_A17 {"A": 17, "domain_size": 131072, "reading_count": 131071, "fibre_sizes": [1, 2], "non_singletons": [[[0, 0], [0, 1]]]}
+PASS independent_cylinder_word_bijection_N_le_12 {"words_checked": 8190, "failures": []}
+PASS independent_exceptional_words {"seed0_prefix": "0000000000000000", "seed1_prefix": "1010101010101010", "seed1_depths": [1, 0], "even_phase_pd_reduction": true}
+PASS independent_eventually_one_witness {"rows": [{"A": 6, "seed": "-101/27", "seed_mod_2powA": 1, "state_after_prefix": "-1", "word_matches": true}, {"A": 11, "seed": "-1805/243", "seed_mod_2powA": 1, "state_after_prefix": "-1", "word_matches": true}, {"A": 17, "seed": "-124511/6561", "seed_mod_2powA": 1, "state_after_prefix": "-1", "word_matches": true}], "failures": []}
+PASS independent_L568_integer_lift_loss_D5 {"D": 5, "state": "-1/5", "unshifted_lift": 1, "translated_lift": -4, "same_residue": true, "valuations": [0, 2]}
+PASS independent rendering check
+WROTE <worktree>/.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/output/independent.json
+--- status ---
+exit_code=0

@@ -28,11 +28,17 @@ desc: |
   linear closure form or freeze, and word-measurable conditioning is
   predicate-complete (degenerate) -- so the residue demand re-prices
   to a proved small-residue containment for the linear closure form.
+  The sixth amendment (relative_phase_wall) walls the phase-blind
+  instrument family at the full modulus: every translation-invariant
+  lattice/box/Fourier-magnitude summary coexists with both distance
+  verdicts, so the containment demand is phase-sensitive by theorem
+  -- the surviving instrument must prove a quantity at the actual
+  phase t = 0 (Fourier basis: arg f(xi), never |f(xi)|).
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T09:14:19Z
+updated: 2026-07-31T11:26:27Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -91,6 +97,21 @@ its expected printed terminal line.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
 filed at the rung its artifacts support.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|relative_phase_wall]]: The corner's closure demand is a membership question for a single
+residue, and the whole translation-invariant instrument family cannot
+answer it. The corner carry set S(A,K) has at most C(A,K) residues
+modulo Delta and C(A,K) < 2^(A-74) < Delta, so both a hit phase and an
+avoiding phase exist with every phase-blind summary held fixed. Walls
+the phase-blind CVP / covering-radius / transference class at the full
+modulus (strictly upgrading the recorded (7,5) covering-radius
+vacuity), and -- by the same token -- the absolute-value circle
+method, for which the exact constant is sum_{xi != 0} |f(xi)| >=
+Delta - |S|, so the triangle-inequality count bound is never below 1.
+Survives the all-block-profiles union (Vandermonde) and the
+non-wrapping restriction (an m = 2 split closes that crack; the
+canonical 92-block partition does not). Carries a one-sided
+translation-invariance pre-filter. Tier 0, rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
 lift, its two-branch dynamics, the exact tail carry language with

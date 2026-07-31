@@ -35,7 +35,7 @@ statement: |
   u is 3 - 2k < 0. [map: T, shortcut clock; parity-cylinder
   coordinates; the bijection step cites L260(T1), tier 2]
 status: proved
-tier: 1
+tier: 2
 lean: Collatz.L582.claim
 depends_on:
   - L260
@@ -87,10 +87,22 @@ The survey debt rides the roadmap below and is paid before any novelty
 language. What is corpus-new is only the exhaustive form replacing the
 recorded probe.
 
-**Tier 1.** The whole statement survived the independent fresh-context
-adversarial verification of the pooled verify steward (label
-`main.collatz.g2p.verify_g2p_pool2`), charged to refute the row frozen at
-pin `dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
+**Tier 2.** All three legs of the tier-2 warrant stand on this tree.
+(i) The named kernel declaration `Collatz.L582.claim` exists and passes
+the universal axiom audit (standard trio, no sorry, no native_decide).
+(ii) Whole-statement fidelity is confirmed by a non-author statement
+audit: the fresh-context steward `main.collatz.verify_l582_fidelity`,
+auditing at pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
+returned **fidelity-confirmed** — the declaration renders the ledger
+statement's four clauses without a dropped quantifier, hypothesis,
+fence, map convention, or certificate clause, with every total
+definition fenced before it contributes to the conjunction; the full
+audit report is adopted at `evidence/verify/fidelity_report.md`.
+(iii) The adversarial history beneath it: the whole statement survived
+the independent fresh-context adversarial verification of the pooled
+verify steward (label `main.collatz.g2p.verify_g2p_pool2`), charged to
+refute the row frozen at pin
+`dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
 **refutation-failed** on a structurally disjoint harness — residue-first
 parity-cylinder enumeration, baby-step/giant-step discrete logarithms, and
 a closed-form evaluation of the infinite D3 tail — covering all 2,036
@@ -98,18 +110,24 @@ nonzero words through length 10, including the clause (iv) surface the
 author leg does not exercise. The adopted keeper leg, its exact witness
 table, and the self-contained in-repo rerun recipe live under
 `evidence/verify/` — the durable record of that verification. The
-grading record is incomplete: the adjudication was recorded only as
-"the commissioning node's review seat" — the second grader is unnamed,
-and no durable pass/void grading record accompanies the move (found by
-verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7); annotated
-here, not repaired by invention — see the verification record below).
-The warrant is the steward's verification, never self-promotion.
+pool2 grading record remains incomplete as annotated: the adjudication
+was recorded only as "the commissioning node's review seat" — the second
+grader is unnamed, and no durable pass/void grading record accompanies
+that move (found by verify steward main.collatz.g2p.verify_g2p_pool4
+(2ea1eea7); annotated here, not repaired by invention — see the
+verification record below). The tier-2 warrant does not lean on that
+grading: it stands on the kernel triple and the fidelity audit. The
+warrant is the stewards' verification, never self-promotion.
 
 ## Roadmap
 
 - [x] **Verify leg:** independent fresh-context adversarial pass
   complete — the whole statement survived the pooled steward's disjoint
-  harness (refutation-failed); tier 1 is the standing this tree warrants.
+  harness (refutation-failed).
+- [x] **Tier-2 gate:** kernel triple (`Collatz.L582.claim`) plus the
+  non-author whole-statement fidelity audit (fidelity-confirmed;
+  `evidence/verify/fidelity_report.md`) — tier 2 is the standing this
+  tree warrants.
 - [ ] **Survey debt:** the parity-vector completion literature
   (Terras 1976, Everett 1977 — "Iteration of the number theoretic
   function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —

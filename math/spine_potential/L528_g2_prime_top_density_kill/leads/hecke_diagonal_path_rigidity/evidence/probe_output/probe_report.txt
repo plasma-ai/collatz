@@ -1,0 +1,46 @@
+HECKE G1 TRANSPORTED-PATTERN FIRST PROBE
+OUTPUT_DATA /Users/aturner/plasma/collatz/.worktrees/main.collatz/math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/probe_output/probe_data.json
+SCOPE finite proxy diagnostic only; not evidence for G1
+SEEDS high=[27, 703, 26623, 626331, 837799]
+SEEDS large=[1162245013835, 2110408307415, 1554201293567, 1350431781481, 1421508141767, 1981394911605, 1845965050171, 1729833577077, 1407985840013, 1974847683619, 1665941135625, 1252436646211]
+SEEDS controls=[3, 7, 19, 25, 65, 97, 871, 6171]
+
+ORBIT family=high_excursion seed=27 peak_index=45 peak=4616 full_steps=70 ascent_density=11/15 full_density=41/70 ascent_h12=0.423955236771 ascent_R2=33/46
+ORBIT family=high_excursion seed=703 peak_index=48 peak=125252 full_steps=108 ascent_density=35/48 full_density=31/54 ascent_h12=0.434121113802 ascent_R2=33/49
+ORBIT family=high_excursion seed=26623 peak_index=35 peak=53179010 full_steps=194 ascent_density=29/35 full_density=113/194 ascent_h12=0.382080208393 ascent_R2=1/2
+ORBIT family=high_excursion seed=626331 peak_index=62 peak=3611141594 full_steps=319 ascent_density=47/62 full_density=189/319 ascent_h12=0.461664713952 ascent_R2=5/9
+ORBIT family=high_excursion seed=837799 peak_index=32 peak=1487492288 full_steps=329 ascent_density=27/32 full_density=195/329 ascent_h12=0.358089943962 ascent_R2=6/11
+ORBIT family=large_deterministic seed=1162245013835 peak_index=2 peak=2615051281130 full_steps=148 ascent_density=1 full_density=17/37 ascent_h12=NA ascent_R2=1
+ORBIT family=large_deterministic seed=2110408307415 peak_index=38 peak=19515481692020 full_steps=247 ascent_density=13/19 full_density=10/19 ascent_h12=0.396240625180 ascent_R2=9/13
+ORBIT family=large_deterministic seed=1554201293567 peak_index=34 peak=76651168802192 full_steps=242 ascent_density=25/34 full_density=127/242 ascent_h12=0.376963496338 ascent_R2=22/35
+ORBIT family=large_deterministic seed=1350431781481 peak_index=18 peak=8213136479000 full_steps=188 ascent_density=13/18 full_density=93/188 ascent_h12=0.233946243505 ascent_R2=15/19
+ORBIT family=large_deterministic seed=1421508141767 peak_index=3 peak=4797589978466 full_steps=169 ascent_density=1 full_density=81/169 ascent_h12=NA ascent_R2=3/4
+ORBIT family=large_deterministic seed=1981394911605 peak_index=1 peak=2972092367408 full_steps=125 ascent_density=1 full_density=53/125 ascent_h12=NA ascent_R2=1
+ORBIT family=large_deterministic seed=1845965050171 peak_index=5 peak=4672599033248 full_steps=171 ascent_density=4/5 full_density=82/171 ascent_h12=NA ascent_R2=1
+ORBIT family=large_deterministic seed=1729833577077 peak_index=25 peak=6657570305756 full_steps=163 ascent_density=17/25 full_density=77/163 ascent_h12=0.317279576838 ascent_R2=10/13
+ORBIT family=large_deterministic seed=1407985840013 peak_index=1 peak=2111978760020 full_steps=115 ascent_density=1 full_density=47/115 ascent_h12=NA ascent_R2=1
+ORBIT family=large_deterministic seed=1974847683619 peak_index=2 peak=4443407288144 full_steps=182 ascent_density=1 full_density=89/182 ascent_h12=NA ascent_R2=1
+ORBIT family=large_deterministic seed=1665941135625 peak_index=5 peak=4216913499554 full_steps=174 ascent_density=4/5 full_density=14/29 ascent_h12=NA ascent_R2=5/6
+ORBIT family=large_deterministic seed=1252436646211 peak_index=18 peak=7617143825936 full_steps=183 ascent_density=13/18 full_density=30/61 ascent_h12=0.233946243505 ascent_R2=14/19
+ORBIT family=small_control seed=3 peak_index=2 peak=8 full_steps=5 ascent_density=1 full_density=2/5 ascent_h12=NA ascent_R2=1
+ORBIT family=small_control seed=7 peak_index=3 peak=26 full_steps=11 ascent_density=1 full_density=5/11 ascent_h12=NA ascent_R2=3/4
+ORBIT family=small_control seed=19 peak_index=2 peak=44 full_steps=14 ascent_density=1 full_density=3/7 ascent_h12=NA ascent_R2=1
+ORBIT family=small_control seed=25 peak_index=4 peak=44 full_steps=16 ascent_density=3/4 full_density=7/16 ascent_h12=NA ascent_R2=1
+ORBIT family=small_control seed=65 peak_index=1 peak=98 full_steps=19 ascent_density=1 full_density=8/19 ascent_h12=NA ascent_R2=1
+ORBIT family=small_control seed=97 peak_index=50 peak=4616 full_steps=75 ascent_density=7/10 full_density=43/75 ascent_h12=0.440450184905 ascent_R2=38/51
+ORBIT family=small_control seed=871 peak_index=17 peak=95498 full_steps=113 ascent_density=15/17 full_density=65/113 ascent_h12=0.215413541727 ascent_R2=1/2
+ORBIT family=small_control seed=6171 peak_index=46 peak=487700 full_steps=165 ascent_density=33/46 full_density=32/55 ascent_h12=0.427440251412 ascent_R2=35/47
+
+LEG ENTROPY RESULT PASS CONDITION ENTROPY_DEGENERATE NONDEGENERATE_REQUIRED_SEEDS [27, 703, 26623, 626331, 837799]
+LEG Q2_RECURRENCE RESULT PASS CONDITION Q2_RETURN_THIN RECURRENT_REQUIRED_SEEDS [27, 703, 26623, 626331, 837799]
+LEG DRIFT RESULT PASS CONDITION DRIFT_NO_SEPARATION SEPARATED_REQUIRED_SEEDS [27, 703, 26623, 626331, 837799]
+LEG MOVING_LATTICE RESULT KILL KILL LATTICE_QUOTIENT_COLLAPSE PREFIX_MATRICES 3570 SHORTEST_NORM 1
+
+MUTATION ENTROPY_DEGENERATE CAUGHT
+MUTATION Q2_RETURN_THIN CAUGHT
+MUTATION DRIFT_NO_SEPARATION CAUGHT
+MUTATION LATTICE_NON_S_ENTRY CAUGHT
+MUTATION PLUS_ONE_TO_MINUS_ONE CAUGHT
+CHECKS 7222
+FAILURES 0
+RESULT KILL_TRANSPORT_PATTERN_DIAGONAL_COLLAPSE

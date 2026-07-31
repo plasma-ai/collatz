@@ -1,0 +1,80 @@
+{
+  "arithmetic": "Python integers and fractions.Fraction only",
+  "checks": 4,
+  "construction_inputs": {
+    "w_FE": "depth=6q+24, N<144q2^q, 1<=P_j and P_start<8/3",
+    "w_FS": "depth=6q+24, N<(24q+80)2^q, 1<=P_j and P_start<2"
+  },
+  "failures": 0,
+  "integer_sign_certificate": {
+    "3_pow_5_lt_2_pow_8": true
+  },
+  "mutation": {
+    "change": "replace depth 6q+24 by q+24 while retaining the w_FE position bound",
+    "last_two_floor_log2_values": [
+      10,
+      9
+    ],
+    "named_predicate_failed": "the certified realizer lower bound no longer diverges"
+  },
+  "rows": [
+    {
+      "depth": 30,
+      "q": 1,
+      "slow_depth_mutation_floor_log2": 16,
+      "w_FE_floor_log2_realizer_lower_bound": 21,
+      "w_FS_floor_log2_realizer_lower_bound": 22
+    },
+    {
+      "depth": 36,
+      "q": 2,
+      "slow_depth_mutation_floor_log2": 15,
+      "w_FE_floor_log2_realizer_lower_bound": 25,
+      "w_FS_floor_log2_realizer_lower_bound": 27
+    },
+    {
+      "depth": 48,
+      "q": 4,
+      "slow_depth_mutation_floor_log2": 14,
+      "w_FE_floor_log2_realizer_lower_bound": 34,
+      "w_FS_floor_log2_realizer_lower_bound": 37
+    },
+    {
+      "depth": 72,
+      "q": 8,
+      "slow_depth_mutation_floor_log2": 13,
+      "w_FE_floor_log2_realizer_lower_bound": 53,
+      "w_FS_floor_log2_realizer_lower_bound": 56
+    },
+    {
+      "depth": 120,
+      "q": 16,
+      "slow_depth_mutation_floor_log2": 12,
+      "w_FE_floor_log2_realizer_lower_bound": 92,
+      "w_FS_floor_log2_realizer_lower_bound": 95
+    },
+    {
+      "depth": 216,
+      "q": 32,
+      "slow_depth_mutation_floor_log2": 11,
+      "w_FE_floor_log2_realizer_lower_bound": 171,
+      "w_FS_floor_log2_realizer_lower_bound": 174
+    },
+    {
+      "depth": 408,
+      "q": 64,
+      "slow_depth_mutation_floor_log2": 10,
+      "w_FE_floor_log2_realizer_lower_bound": 330,
+      "w_FS_floor_log2_realizer_lower_bound": 333
+    },
+    {
+      "depth": 792,
+      "q": 128,
+      "slow_depth_mutation_floor_log2": 9,
+      "w_FE_floor_log2_realizer_lower_bound": 649,
+      "w_FS_floor_log2_realizer_lower_bound": 652
+    }
+  ],
+  "scope": "finite exact audit of the analytic lower bounds; construction premises and unboundedness are proved in NAMED_EXCLUSIONS.md",
+  "verdict": "both named construction words fail the nonnegative-integer realization demand"
+}

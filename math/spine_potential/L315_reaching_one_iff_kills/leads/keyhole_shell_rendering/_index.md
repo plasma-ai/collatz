@@ -253,6 +253,16 @@ and
 
 — L601's `runDepth`/`WordIsPd`/`WordH1` verbatim on the decoded word.
 
+Convention, disclosed: \(\Phi_{\mathrm{H1}}\) inherits L601's H1 shape, in
+which the inner implication \(\operatorname{KPD}_\rho(k)\Rightarrow
+V<d_\rho(k)\) is vacuously satisfied on any tail with no pd positions —
+the pd-free-word convention the root's L601 fidelity review flagged as
+material. Every witness on this page decides H1 at recurring pd positions
+(the \(1^\infty\) tail has all late positions pd at depth \(\top\); the
+\((110)^\infty\) tail has pd positions of depth 2 recurring), so no
+conclusion here rides the vacuous branch; the convention is disclosed so a
+consumer of \(\Phi_{\mathrm{H1}}\) on arbitrary words prices it.
+
 **Theorem (candidate proof).** For every parity word \(w\),
 \(\operatorname{H1}(w)\iff\Phi_{\mathrm{H1}}(\mathrm{KR}_{\mathcal
 T}(\nu(w)))\).
@@ -488,9 +498,10 @@ L568-lift obstruction; and the conditional coordinate-only shell forms.
 2. Kernelization: the decoder theorem and both \(\Phi\)-equivalences are
    elementary and quantifier-clean; the natural first kernel target is the
    decoder theorem at a fixed height, then the EP sharpenings.
-3. **The real target now:** the windowed-minimum side. The renderings put
-   every shell on the keyhole surface in the rigidity coordinate; claim
-   the geometry by either proving faithfulness on a lossy subsequence
-   (cross-rung chaining, per `keyhole_ladder_rigidity` Theorem 2 — not
-   rung-local, per the intrinsics lead's dichotomy) or constructing the
-   bidirectional lift-and-anchor inventory the L568 gap section names.
+3. The cross-rung-chaining horn is discharged by the sibling
+   `bare_spine_composition` lead: the reading family over an (LC) spine
+   enumerates its exact fiber, and the shells compose over readings and
+   fiber members with no lift index. What remains of this item is the
+   other horn — L568's bidirectional lift-and-anchor inventory (anchor
+   selection, exhaustivity, 2/3-prime identification), which the lift
+   filter's candidate transport begins but does not close.

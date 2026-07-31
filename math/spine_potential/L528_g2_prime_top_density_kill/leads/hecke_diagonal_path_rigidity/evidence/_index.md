@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-07-31T08:31:05Z
+updated: 2026-07-31T14:17:28Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence
@@ -22,6 +22,8 @@ fixes the seed family and kill conditions in its header, checks the shortcut
 affine identity at every prefix, writes exact JSON plus a human report to an
 output directory, and runs five mutation controls in system temporary
 directories.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/probe_output/_index|probe_output/]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/receiver_dichotomy_probe.py|receiver_dichotomy_probe.py]]: ...
 
