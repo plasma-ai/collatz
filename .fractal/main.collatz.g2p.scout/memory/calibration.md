@@ -2,8 +2,8 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed mid-run to a $1000 cap (third re-arm,
-  config edit, no radio); the graded-lead ledger carried forward
+  tranche state: re-armed to a $1300 cap (fourth re-arm, radio
+  1161, +$300); the graded-lead ledger carried forward
   terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
@@ -13,7 +13,29 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
-- FIFTH recording (NEWEST; price probe-first from this), five-item
+- SIXTH recording (NEWEST; price probe-first from this), four-item
+  carried queue (certified tower factorization probe with Pocklington
+  certificate tree + stdlib re-verifier; exact period-15/16
+  relation-lattice sweep with independent audit; cone-operator
+  cylinder-obstruction probe with proof note + twin-kill deepening;
+  YAH stage-(a) encoding driver with disjoint regeneration audit +
+  nonregularity boundary note): EXPERIMENT line $9.53 / 30.3 min wall
+  — mid-band again; all four items ran INSIDE the line, below-line
+  P-d included, each with PRECOMMIT formulation + independent audit +
+  mutation teeth. Front line items: PREPARE 4.11 + SYNC 0.56 + PLAN
+  2.93 + SURVEY (no launch, verify + path notes) 3.30 = $10.90
+  through SURVEY. REVIEW carried a 4-filing debt (1 page sharpening +
+  3 new entry pages with evidence dirs) + 6 ledger grades + 2 route
+  -page folds + gates at ≈ $14-16 — the heavy-filing REVIEW fits when
+  no fresh fan-out grading competes. Probe-design lesson: numeric
+  sharpenings of qualitative registered criteria (the ±16 order pin,
+  the constant-one desert threshold) make breakage/kill verdicts
+  crisp and cheap to adjudicate — keep pre-registering exact
+  thresholds. Seat behavior consistent with prior recordings
+  (FORMULATION.md per item, guarded timeouts, verdict JSONs, expected
+  -exit discipline).
+
+- FIFTH recording, five-item
   queue (certified corridor DP + mutation battery + critical-width
   deepening; certified theta collision table, 700,060 certificates;
   bulk-operator cycle-kill search with 1M+ modular transitions +
@@ -313,7 +335,22 @@ updated: 2026-07-29T15:16:23Z
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
 
-## Tranche state: RE-ARMED mid-run, THIRD time (config edit, no radio; CURRENT)
+## Tranche state: RE-ARMED, FOURTH time (radio 1161; CURRENT)
+
+- Cap raised 1000 → 1300 (+$300) by the parent, announced on radio 1161
+  ("Re-arm +300 (cap 1300); ess gate FIRES with welded correction;
+  next-lap adds Shparlinski; new hunt context (p*=gamma, G-bridge)");
+  reserve unchanged at $70, $100/iter cap and 2h step timeout unchanged.
+  The order-import next-lap ground that rode the re-arm was consumed by
+  the 23.15 width-4 fan-out (grades in leads.md).
+- Whole-iteration figure recorded at the cap: 23.15 cost $104.30 by
+  remaining-delta ($329.63 → $225.33), closing on the cap's grace with
+  REVIEW dead and grading executed at COMMIT — price width-4 dense-brief
+  iterations as NOT fitting the $100 cap with a live REVIEW.
+- Re-arm vs wind-down is the parent's next MANAGE call (its frontier
+  notes the decision pending after it reads the 23.15 digest).
+
+## Tranche state: RE-ARMED mid-run, THIRD time (config edit, no radio)
 
 - Mid-run working-tree config edit: `max_cost` 700 → 1000 (+$300),
   reserve unchanged at $70, $100/iter cap and 2h step timeout
@@ -392,3 +429,79 @@ updated: 2026-07-29T15:16:23Z
   zero slack; the filing remainder (an atlas section + one lead page)
   was named rather than crammed. A 5-item debt + fresh grading is the
   ceiling for one $20 REVIEW.
+
+## Fan-out burn — width-4 order-import recording (NEWEST width-4 row;
+## supersedes the moved-corner row for pricing dense mixed briefs)
+
+- Width 4, opus-pinned/fable-served (pin defect TENTH reproduction),
+  two literature-heavy + two theory+compute briefs with venv/sympy
+  scratch: 51.6 min wall, 802,022 subagent tokens, 4/4 delivered, 0
+  errors. SURVEY-step total $83.08 (launch + 5 poll windows + lead
+  -section reads + weave executed in-step under a draining pool). The
+  $80 salvage line was correctly held through (healthy profile, live
+  scratch); the weave-first triage under the draining pool worked —
+  LEADS.md landed before the last agent returned, then was corrected.
+- CONSEQUENCE (binds the next PLAN): width 4 at this brief density +
+  in-step weave leaves REVIEW ~$3 under the $100/iter cap — REVIEW
+  died unwritten and the grading ran at COMMIT on the cap's grace.
+  Price width 4 SURVEY at $76-84, and either drop to width 3, get the
+  cap raised (~$120), or explicitly budget the grading at COMMIT.
+- EXPERIMENT gate pattern that worked: the plan's binary $66 gate was
+  executed by the codex seat as a reproducible artifact
+  (gate_check.py + captured activity row) — zero-dispatch stand-down
+  now leaves an auditable record instead of a bare claim.
+
+## Fan-out burn — width-3 mixed audit+literature recording (NEWEST width-3
+## row; price this shape from here)
+
+- Width 3, opus-pinned/fable-served (pin defect ELEVENTH reproduction:
+  meta 'opus' x3, recorded rows claude-fable-5 uniform 102/66/153), one
+  in-corpus quantifier-audit brief + two literature-docket briefs:
+  28.4 min wall, 686,155 subagent tokens, 173 tool uses, 3/3 delivered,
+  0 errors, 0 retries — faster than every prior width-3 recording (the
+  in-corpus audit brief runs no web latency). SURVEY step ≈ $58 by
+  session spend (launch + 3 poll windows + report-section reads +
+  weave); by node-meter remaining-delta SURVEY+EXPERIMENT ≈ $59.8.
+  Weave lesson: reading report SECTIONS (headings first, then
+  lead-bearing ranges) covered three 45-57KB reports for ~$3-4 of
+  reads — cheaper than the $6 whole-file tail recorded on the
+  dense-brief row.
+- METER BEHAVIOR worth knowing: mid-step `fractal node cost remaining`
+  read $162.50 while the step session had already spent ~$58 — the node
+  meter lands workflow-subagent costs at the step boundary, not live.
+  Poll the SESSION budget line for live fan-out burn; read the node
+  meter only across step boundaries (step-start Context figures are
+  settled).
+- Whole-shape projection for this iteration: front ~$8.8 (PREPARE 4.7 +
+  SYNC 0.6 + PLAN ~3.5) + SURVEY ~$60 + EXPERIMENT ~$1 (zero-dispatch
+  stand-down, gate artifact) + REVIEW ~$14-16 (13 ledger rows, 5 new
+  corpus entries + 1 in-place correction + 2 folder indexes, gates,
+  digest) + COMMIT ~$4.5 ≈ $89-91 — inside the plan's $87-101 band,
+  under the $100/iter cap without grace.
+
+## Tranche state: EXHAUSTED FOR WHOLE ITERATIONS (next PLAN reads this)
+
+- At the scope-audit iteration's COMMIT: ~$95 remaining after the
+  commit line vs $70 reserve → usable ≈ $25 above the wind-down line.
+  NO recorded iteration shape fits: width-3 fan-out ~$90, probe-first
+  ~$43, grade-only ~$37 — all exceed usable. The graded-lead ledger is
+  terminal-clean (zero ungraded remainder; probe queue head = YAH
+  stage (b), then the j<=14 gap-weighted census probe and the c'(tau)
+  check, specs on the L565/L564 route pages). Next PLAN: no fan-out,
+  no probe dispatch — minimal-cost idle (orient, answer radio, commit)
+  until the parent re-arms a fresh tranche or retires the scout.
+  Raised at priority 9 on the COMMIT digest.
+- A minimal wind-down pass has now run under that constraint: no
+  fan-out, zero probe dispatch (EXPERIMENT left a stand-down record
+  with the meter preserved), survey scratch verified whole and
+  untouched. The two cheap filing folds (korobov x sampled_seed_digit
+  x parity_transfer_law compose mark; funding_even_bank
+  change-of-variables note) were SKIPPED BY THE REVIEW PRICING GATE
+  (meter $79.38 < the $80 gate at REVIEW start) and remain NAMED in
+  leads.md — still the first cheap durable work on any re-arm.
+- Minimal wind-down shape cost (recorded projection at REVIEW):
+  ≈ $17–18 all-in — front PREPARE ~4.1 + SYNC ~0.6 + PLAN ~3.3 +
+  SURVEY verify-only ~3.5 + EXPERIMENT stand-down ~1.3 + REVIEW
+  ~2–3 + COMMIT ~4.5–5.5. This is the floor shape: usable above
+  reserve after this pass ≈ $4–5, which no shape fits — the next
+  pass is idle-commit only unless the parent re-arms or retires.

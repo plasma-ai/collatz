@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T03:25:41Z
+updated: 2026-07-31T09:25:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -157,11 +157,15 @@ consequence is dependency-held until then.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead (Tier 0, author-recorded): the orbit-cardinality counting
 mechanism replacing the -1 involution; a THEOREM lands: no
 canonical all-odd tail is eventually periodic with any
-supercritical depth pattern of period <= 14 (2508
-patterns: 2163 by criterion, 345 by exact decision, zero
-survivors). The r-tail is finite since theta = Delta/S lies in
+supercritical depth pattern of period <= 32 (periods 2-14: 2508
+patterns, 2163 by criterion, 345 by exact decision; periods
+15-32: three branches -- (T7) phase cover, criterion, exact
+coset-transversal walk; zero survivors, zero unresolved). The
+r-tail is finite since theta = Delta/S lies in
 [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
-multiplicative-order lower bound at the reduced conductors M_pi.
+multiplicative-order lower bound at the reduced conductors M_pi
+(operative dominant case ord_{M_pi}(2^S) > 2^Delta *
+ceil(M_pi/2^S)).
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
 enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic

@@ -29,14 +29,18 @@ updated: 2026-07-30T19:18:29Z
 
 ***
 
-Contents: `materialize.py` (the source script recovered byte-exact —
-SHA-256 cbe2c2670eb4...81c5 — with the W4-only pre-step repair and
-exit-determining assertions on every pin; ~3 min), `audit.py` (the
-independent implementation: regenerates the word with exact Fraction
-peak comparisons, byte-compares all 200,000 symbols, re-checks every
-pin and W1–W6, and runs the legacy W4 miscount (1,96) as a negative
-control), `verdict.json` and `audit.json` (machine-readable records,
-both runs exit 0). The schedule binary is not committed — it is
-deterministically re-materializable from `materialize.py` and pinned
-by its SHA-256 prefix 72335028. Scope: word-level countermodel; no
-fixed realizer; (RES) not settled.
+Contents: `materialize.py` (the recovered generator with the W4-only
+pre-step repair and exit-determining assertions on every pin; ~3 min),
+`audit.py` (the independent implementation: regenerates the word with
+exact Fraction peak comparisons, byte-compares all 200,000 symbols,
+re-checks every pin and W1–W6, and runs the legacy W4 miscount (1,96)
+as a negative control), `verdict.json` and `audit.json`
+(machine-readable records, both runs exit 0 from a clean checkout).
+Provenance: the audited original generator (pre-repair) has SHA-256
+`cbe2c2670eb4d20404b5f3f3107e2e3e32fdcdf9912089fcfa0365c7a54381c5`,
+preserved off-corpus; the leg carries no dependency on that file — the
+schedule identity is pinned by the word's own SHA-256 prefix 72335028,
+and the repair scope (W4 pre-step only) is stated in FORMULATION. The
+schedule binary is not committed — it is deterministically
+re-materializable from `materialize.py`. Scope: word-level
+countermodel; no fixed realizer; (RES) not settled.

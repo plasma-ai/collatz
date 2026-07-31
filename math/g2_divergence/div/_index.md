@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-07-29T21:24:28Z
+updated: 2026-07-31T09:25:49Z
 ---
 
 # g2_divergence/div
@@ -213,6 +213,18 @@ primitive-root congruence -- so every finite pd/reset/tame
 transcript occurs on convergent orbits. Upgrades the door's
 19/19 realizability probe to an all-words theorem; the brick
 under the transport-depletion verdict. Map: T, shortcut clock.
+
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647_anchor_coordinate_boundedness_equivalence/]]: L647 (anchor-coordinate boundedness equivalence): the moved-corner
+kill {Div and NT and H2 and convergent ledger} = empty is
+EQUIVALENT to the computable word law "no corner word keeps the
+anchor coordinate Phi_j bounded along a subsequence" -- Phi_j <= B
+infinitely often stabilizes the cylinder-minimum ladder n_min(j)
+to one positive realizer of the whole word, which NT drives
+divergent; conversely B1 pins Phi_j <= (n+1) P_inf on every
+realized divergent orbit. Free of the coherence lemma; Phi_j
+strictly increasing, so the criterion carries no i.o./all slack.
+Candidate proof, tier 0. Map: T, anchor-block coordinates; plus
+lane only.
 
 ***
 
