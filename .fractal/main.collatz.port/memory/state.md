@@ -111,13 +111,26 @@ updated: 2026-07-31T05:55:00Z
   the new price. No re-arm due this iteration; the re-arm decision
   arrives at ~1 priced iteration remaining — next MANAGE re-reads the
   per-iteration cost trend and re-arms or retunes cadence/width then.
-- **Scout synthesis radios (95E6E8F1/43409E38) await next PLAN/REVIEW
-  grading from branch bytes:** E-4 `imprimitive_telescope` flagged
-  worth-a-node (P-2's at-most-one-nonanchor-root law REFUTED at
-  imprimitive rungs (130,82)/(110,66) — bears on OUR graded P-2 route on
-  L568's ladder); P-5's growth-law obligation deletable via a rung-local
-  epsilon lemma; tranche ~3 iterations left with a cap-overrun
-  calibration note. Grading pen: REVIEW, on merged bytes.
+- **Scout synthesis bytes MERGED (61.5 PREPARE) — grading pen open:**
+  64.3 integrated (`merge main.collatz.port.scout`); the committed diff
+  matches the radios (95E6E8F1/43409E38). Ledger rows E-1..E-9 + ns-1 +
+  four cut rows landed in scout leads memory: E-1 tape-keyhole edit-ball
+  bridge DEAD AS POSED (falsified at (27,17), all 27 rotation carries
+  land Zone II at distance ~26,000 vs rho=36); E-4
+  `imprimitive_telescope` worth-a-node (P-2's at-most-one-nonanchor-root
+  law REFUTED at imprimitive cells (130,82)/(110,66), exhaustive
+  censuses; primitivity gcd(A,K)=1 must enter the hypothesis; primitive
+  retreat OPEN); E-5 rung-local epsilon lemma DELETES P-5's growth-law
+  obligation (author-run sweeps green to K=20000); E-6/E-7 price P-2's
+  fiber obligation no-inventory/consistent-with-noise; E-8 EF count
+  never beats trivial index/2 (P-5's value structural, never numeric);
+  E-9 W=J S-unit generation (not-probed); ns-1 anchor-relative exponent
+  control NOT SURVEYED (debt — now P-5's only load-bearing open leg).
+  Scout declared FILING DEBT (P-2 re-pose, P-5 epsilon discharge, E-4
+  route filing) for its next filing pass — REVIEW grades, scout files.
+  Trajectory: ON TRACK — honest debt booking, measured pricing
+  calibration (compute-heavy width-5 ~$134/iteration > $110 cap; width
+  4 or bounded-compute width 5 next), salvage-floor mechanic recorded.
 - **Cross-front repairs sent 61.4:** g2p display repair notice
   (DF7A0FCD — two ROUND-UP displays on `moved_corner_residue_pincer`
   fixed in place at this seat, content untouched); root fence-gap note
