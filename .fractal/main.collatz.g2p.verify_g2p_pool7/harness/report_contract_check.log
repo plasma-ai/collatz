@@ -1,0 +1,4 @@
+PASS report skeleton: 38 exact H2 headings
+PASS filed verdict tokens: lots 1-6 exactly one
+PASS checklist numbering: 1..16 for lots 1-6
+PASS every harness file is indexed and every indexed path exists

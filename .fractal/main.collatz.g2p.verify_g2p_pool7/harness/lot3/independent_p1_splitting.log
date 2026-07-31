@@ -1,0 +1,8 @@
+PASS P1 raw instance p=1971023 m=19 Delta=25 S=38: 3^((p-1)/m) mod p = 1
+PASS P1 raw instance p=458651 m=5 Delta=19 S=30: 3^((p-1)/m) mod p = 1
+PASS P1 raw instance p=59783440459 m=7 Delta=23 S=35: 3^((p-1)/m) mod p = 1
+PASS split criterion ell=5, primes<=20000: unramified=2260 progression=563 split=115; observed_all=23/452, Chebotarev_target=1/20; observed_given_progression=115/563, conditional_target=1/5
+PASS split criterion ell=7, primes<=20000: unramified=2260 progression=377 split=51; observed_all=51/2260, Chebotarev_target=1/42; observed_given_progression=51/377, conditional_target=1/7
+PASS split criterion ell=11, primes<=20000: unramified=2260 progression=224 split=17; observed_all=17/2260, Chebotarev_target=1/110; observed_given_progression=17/224, conditional_target=1/11
+PASS split criterion ell=19, primes<=20000: unramified=2260 progression=120 split=7; observed_all=7/2260, Chebotarev_target=1/342; observed_given_progression=7/120, conditional_target=1/19
+PASS method split: Eratosthenes sieve + exhaustive roots of x^ell-3 over each finite field; all ratios exact Fractions
