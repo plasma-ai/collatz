@@ -6,12 +6,13 @@ desc: |
   north-star statement shape on lossy spines with the L(6)
   realizability discharge), the verify_rigidity verdicts graded and
   the rigidity repair pass executed (C4 replaced, C7 coverage
-  repaired, N1 ruled K>=1, Phi_H1 vacuity disclosed), and the open
-  duties for 61.6 MANAGE/COMMIT and 61.7.
+  repaired, N1 ruled K>=1, Phi_H1 vacuity disclosed), the 61.7
+  PREPARE census (parent 1.18/1.19 wave + scout 64.5 merged), and
+  the open duties for 61.7.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T11:05:00Z
+updated: 2026-07-31T11:41:58Z
 ---
 
 # state
@@ -100,6 +101,47 @@ updated: 2026-07-31T11:05:00Z
   triple; Phase 1 CLOSED both ways (zone_ii_statement, verified 61.3,
   root countersign upheld 1.17).
 
+## 61.7 PREPARE census (integration + trajectories)
+
+- **Parent 1.18/1.19 wave merged (565d7fca):** (1) L647 minted
+  (g2_divergence/div, proved | 0) — anchor-coordinate boundedness
+  EQUIVALENCE (kill {Div ∧ NT ∧ H2_V ∧ convergent ledger} = ∅ ⟺ no
+  corner word keeps Φ_j bounded along a subsequence) — iff-shaped
+  material in an anchor coordinate; REVIEW should read it for
+  Phase-2 relate-back (post-hoc analysis, never a filing requirement
+  on g2p). (2) TWO NEW COMMONS KILL TESTS in `wiki/approach_vetting.md`:
+  cover-pricing (occupancy floor vs census ceiling, prices
+  cover-and-exclude instruments before construction) + carry-collapse
+  (one-sided cycle-side instruments with S-degree ≤ 1 in carries are
+  PRE-KILLED) — both join this lane's standing falsifier vocabulary;
+  Phase-1 poses must price against them. (3) Chart G1 terminal form:
+  fatness program closed; "only the realization layer (L601's
+  integrality of ν(w)) distinguishes the enemy class from the free
+  shift" — the tape bridge's (Phase-2 first kernel target) weight
+  went UP. (4) L582 fidelity-confirmed tier-2-eligible at the root.
+  (5) g2p landed heavily on L568's ladder (order-import periodic
+  boundary to 32, new leads digit_fibre_count_estimate +
+  relation_desert_reformulation, new routes
+  factor_aware_two_clause_repose + yah_termination_certificates) —
+  L568 is co-tended; check overlap before this lane's scout files
+  more there. (6) Merge conflict: tschakaloff evidence output JSONs,
+  elapsed_seconds drift only — took parent side (generated outputs,
+  zero evidentiary weight); NOT substantive, nothing parked.
+- **Scout 64.5 merged (82e8d410):** filing debt 1–6 cleared; p-2/p-5
+  routes sharpened in place; NEW routes `imprimitive_telescope` +
+  `omega_pair_lemma`, NEW lead `anchor_lift_budget` on L568's ladder
+  with green re-derived evidence; q-2 probed both ways under the hard
+  cap (q2_probes engines committed). Scout at 64.6 PREPARE (merged
+  this lane's 61.5 wave; 61.6 not yet in its tree — mid-iteration).
+  Trajectory: ON TRACK. L568 index link rows reconciled (edc04844).
+- **verify_renderings:** init-only commit (docket D1–D9, pin
+  fefd0171) — mid-iteration, skipped per law. Trajectory: nominal,
+  too early to judge.
+- **verify_rigidity / verify_zone_ii:** no new commits; both returned
+  and graded. MANAGE: confirm verify_rigidity retirement executed
+  (planned at 61.6 MANAGE; close message doesn't record it).
+- No NODE.md retune in the wave; no parked conflicts.
+
 ## Open duties
 
 - **61.6 MANAGE (this iteration):** (1) retire `verify_rigidity`
@@ -121,9 +163,10 @@ updated: 2026-07-31T11:05:00Z
   RESOLVE's FILING_NOTES). (5) Route-B service note radio to
   g2_divergence's owners (text staged in FILING_NOTES — served, never
   filed on L568's pages by this lane).
-- **61.7 PLAN queue:** (a) scout 64.5 merge at PREPARE → REVIEW grades
-  the three new L568 entries + E-4 spawn decision now UNBLOCKED (debt
-  cleared); (b) next pose material: the L568 route-B remainder (anchor
+- **61.7 PLAN queue:** (a) scout 64.5 MERGED at PREPARE → REVIEW
+  grades the three new L568 entries (imprimitive_telescope,
+  omega_pair_lemma, anchor_lift_budget) + E-4 spawn decision now
+  UNBLOCKED (debt cleared); (b) next pose material: the L568 route-B remainder (anchor
   selection on top of the lift filter — the reconstruction gives the
   candidate transport; the inventory needs anchor + bidirectional
   exhaustivity + 2/3-prime identification), OR kernelization prep of
