@@ -3,25 +3,25 @@ name: g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling
 desc: |
   The bounded-type hop ceiling: effective depth ceilings for
   bounded-data hops — finitely many EVER on a divergent orbit, in any
-  pattern. Sharpened by the two-run collapse: THEOREM U makes every
-  bounded-landing-bank source a two-long-run binary number, the
-  delivered import row prices both runs, and the gap hypothesis
-  deletes — d <= D*(M) explicit for ALL bounded-bank hops, plus a
-  single-sided source-bank floor at every low landing; the per-hop
-  inhomogeneous-reduction sharpening and the endpoint-bank window
-  ceiling (the effective companion to L580(b) at every hop distance)
-  ride the same import gate, with the bounded-arm map as navigation.
-  Posed: referee the assembly, falsifier sweep, novelty grep, mint.
+  pattern. The two-run collapse is minted as L610; the endpoint-bank
+  window ceiling is minted as L592 §1 — this route carries the pointer,
+  the four-cell boundary ownership, the corrected certified constants,
+  and the counts × sizes no-go naming the per-word budget cap as the
+  missing object. Posed: the churn conversion (map link 7).
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T16:16:57Z
+updated: 2026-07-30T13:38:00Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling
 
 [[g1_tower/L427_recycling_funnel/routes/_index|..]]
+
+[[g1_tower/L427_recycling_funnel/routes/bounded_type_hop_ceiling/evidence/_index|evidence/]]: Evidence packs for this route's displays: the box-complete
+endpoint-window falsifier sweep (exact integers against L592 §1 as
+adjudicated, all mutation controls firing).
 
 ***
 
@@ -239,81 +239,108 @@ planted `3x+q` 1-cycles — and must NOT exclude them under the q-axis
 mutation. These are the lineage's own inhabited poles; they ride the
 mutation battery beside the creature.
 
-## The endpoint-bank window ceiling (the companion display at hop distance)
+## The endpoint-bank window ceiling (MINTED — cite, never re-prove)
 
-The same three moves survive deleting the cycle closure, with the bank
-drift as a third log. Over ANY `W` consecutive anchor hops of a
-positive T-orbit with pairwise-distinct values, L579(vi)'s exact
-telescope gives
-
-```
-Λ_W := A_W·ln2 − D_0·ln3 + ln(m_W/m_0) = Σ_{n<W} ln f_n ∈ (0, W/x_min],
-```
-
-with `x_min` the window's least anchor value, `A_W = Σ(d_{i+1}+g_i)`,
-`D_0 = Σ d_i` — interior mantissas CANCEL; only the endpoint banks
-enter (the archimedean mirror of L580(b)'s place-set observation).
-Strict positivity is carry positivity (the sign-site; the ghost has
-`f_n ≡ 1`, `Λ_W ≡ 0`, and the instrument correctly dies there).
-Against the import row's (A.4) Matveev leg (the `m̃_0 = m̃_W` face
-routes to L328 at polynomial grade — the K-dagger mantissa-return
-witnesses' face; `m = 3^r` to LTE):
+The display this section posed is a claim of record:
+[[g1_tower/L592_moving_threshold_bridge_height/_index|L592]] §1 (tier read
+live; candidate proof, import-conditional on the `u ≠ 1` face via
+[[g1_tower/L591_linear_forms_import_row/_index|L591]]'s interface C1; the
+`u = 1` face on [[g1_tower/L328_rhin87_effective_measure/_index|L328]]
+alone, import-free) is the mint. For an arbitrary anchor pair `A → B`
+spanning `H` consecutive-anchor hops on a positive T-orbit — no divergence
+hypothesis — with `X` the least anchor value in `(A, B]`,
+`B_w = max(O, ν) = max(D_0, A_W)`, `u = m_B/m_A` reduced, and both endpoint
+mantissas `<= M`:
 
 ```
-x_min < W·(e·max(D_0, A_W))^{C_A·ln3·ln2·H},  H = max(ln max(m̃_0, m̃_W), 0.16),
+u ≠ 1:  X < (14427/10000)·H·(e·B_w)^{C_M},
+        C_M = C_A·log3·log2·max(log M, 0.16);
+        equivalently B_w > (1/e)·(10000·X/(14427·H))^{1/C_M};
+u = 1:  X < 520·H·O^{13.3}.
 ```
 
-so on a divergent tail (running floor `V → ∞`), any two anchors with
-mantissas `<= M` at hop distance `W <= V/2` ride a window of exponent
-budget `max(D_0, A_W) > (V/W)^{1/(C_A·ln3·ln2·max(ln M, 0.16))}/e` —
-an effective, fence-free, explicit-constant budget cost for
-bounded-bank returns at ANY hop distance, interior banks free. This is
-the EFFECTIVE companion to L580(b)'s per-fixed-distance ineffective
-bridge exclusion; the two compose (counts from the Evertse pass's
-uniform-count upgrade; sizes from this display). Honest constants:
-`C_A·ln3·ln2 > 2.81·10^12` certified, and the force region is exact —
-every realizable window has `max(D_0, A_W) >= 2W`, so the ceiling
-excludes nothing unless `x_min > W·(2eW)^{C_M}` (at `W = 1`,
-`x_min > 10^{2.06·10^12}`): the all-distances budget clause is
-all-distances in FORM, force-empty at every reachable scale, and any
-mint prints this region or a consumer will read uniform force into it.
-The REACHABLE force lives on the `m̃_0 = m̃_W` diagonal
-(`V > 360·W^{14.3}/ln2`; `W = 1` bites at `x_min > 520`) — see
-[[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling]],
-which needs no import row at all. Priced as a shape. Not an exit-price bar from clearance size,
-not adaptive congruences, not per-hop L328 deficit summing (one form
-per WINDOW, height-degrading exactly as the door's no-go 1 forces), no
-pd conditioning (the pd_pair route prices the consecutive-pd case with
-a stronger engine on a narrower class; this is the unconditional
-flank). H2 screen: H1-free, demand-side fragment, shared credit.
-Falsifier record (exact integers, zero violations): 2,844 windows over
-26,439 anchors (odd seeds < 20,000 plus long orbits and skeleton heads;
-`W <= 62`, reduced endpoint banks `<= 31`) — the telescope identity as
-a full product on every window, strict positivity, the `W/x_min`
-bracket, both floors, and the ceiling, all exact; carry-sign mutation
-fired 2,844/2,844, and the genuine `3x−1` twin battery (5,238 windows)
-has `Λ_W < 0` throughout with the two-sided mirror bracket anchored at
-`x − 1`; ghost dead by parity on every window; the `m̃_0 = m̃_W` face
-green at the K-dagger witnesses `x_0 = 3, 23, 39, 5631` and on all 150
-equal-face windows; the creature's planted window is NOT excluded by
-the carry-honest bracket (it sits at 98.08% of it) while the naive
-`q = 1` bracket falsely excludes it — the floor is carry-BLIND,
-positivity carry-SIGN, the bracket carry-MAGNITUDE, so the q-scaled
-bracket rides any mint. The bracket side is near-sharp (worst battery
-margin 1.0056, the landing-299 fiber; 17 windows under 1.1): all
-removable conservatism lives on the floor side. (A.4)-hypotheses
-referee: the application is hypothesis-clean as printed; the one
-genuine degenerate face (`m_0 = m_W`, any bank size) routes to L328;
-three wording repairs print at mint — nonvanishing = carry
-NONvanishing, secured by parity (carry-sign-blind), with positivity
-picking the pinch's side and the identification exact only at the
-ghost boundary; the `m = 3^r → LTE` clause is inert on this window
-display (LTE is 2-adic — archimedean 3-power ratio faces stay inside
-(A.4) or route to L328 at shifted `q'`, and the full-cancellation
-sub-face `m̃_W/m̃_0 = 3^{D_0}` is self-killing); the endpoint gcd
-reduction is plain arithmetic (the per-hop cofactor law is unused
-here). The import gate is MET (L591 minted, steward fidelity audit in
-flight); the mint waits on that audit plus the wording repairs.
+That is this section's telescope display verbatim (`O = D_0`, `ν = A_W`
+exactly; `ε·ln2 = Λ_W`): L579(vi)'s exact telescope with interior
+mantissas cancelled, priced ONCE per window against L591(A.4) on the
+unequal face — the referee record's four wording seams are absorbed by the
+mint (nonvanishing = carry positivity via L381's pair ledger; one L328
+application per window on the equal face; the LTE clause inert here; the
+cofactor law unused). The conditionality rides inline: L592 was
+adjudicated refuted-as-stated at one numerical proof-page sentence (the
+`K_M` onset display; exact `M = 3` calculation) and repaired in place —
+its §1 endpoint law survived that audit untouched. Any consumer of the
+shape on a `3x+q` lane carries the q-scaled bracket `Λ_W < W·q/x_min`: the
+creature `q = 2^27 − 3^17 = 5077565` (planted word `(1023, 17, 10)`) sits
+at 98.08% of its q-honest bracket and the naive `q = 1` bracket falsely
+excludes it — the floor is carry-blind, positivity carry-sign, the bracket
+carry-magnitude.
+
+**The boundary, four cells, one owner each — nothing on it is left to
+mint:**
+
+| cell | owner | display |
+|---|---|---|
+| `W = 1` sizes, both completions closed | [[g1_tower/L610_two_run_hop_ceiling/_index|L610]] | `d ≤ Psi_0(M)` universal; `d ≤ 9.4·10^13·λ_M` for `M ≤ 10^100` (the posed `7.5·10^13·ln M` is REFUTED by certificate at that mint and is not quotable); counting `(4.1)`, value threshold `(4.2)`, single-sided `κ = 1` floor `§5` |
+| all-`W` sizes, interior banks free | [[g1_tower/L592_moving_threshold_bridge_height/_index|L592]] §1 | the display above; hypothesis-lighter than posed here (no distinct-values needed for the display) |
+| all-`W` counts | [[g1_tower/L612_low_low_hop_census/_index|L612]] / [[g1_tower/L613_pair_uniform_census_rate/_index|L613]] | `≤ B_W` identity-words per ordered pair, orbit-free (L613(a)); `≤ ⌈M/2⌉²·B_W` low-low pairs per span, `C_M(K)` cumulative, Banach density zero, return-gap quantiles (L612); `log B_1 = 4·18^9` |
+| rate sharpness | [[g1_tower/L613_pair_uniform_census_rate/_index|L613]](e) | the eulerian ceiling: no multiplicity-only input beats the `2·sqrt(N/B_1)` bank record or yields an onset |
+
+The cells do not imply one another: the censuses' own scope blocks
+disclaim heights ("counts but does not locate"), L610 is per-hop and
+cannot be iterated through a window whose interiors are high-bank, and a
+size display cannot count. The effective companion to
+[[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](b) at every hop
+distance therefore EXISTS and is L592 §1; this route carries the pointer,
+not the pen. At `W = 1` L592 §1 is strictly dominated by L610 (an `X`-cap
+bounds `d` only when the source anchor is the window minimum; L610's cap
+is absolute) — consumers price `W = 1` at L610 and `W ≥ 2` at L592 §1.
+
+**Corrected constants (certified, exact rationals; the pre-mint text of
+this section overstated).** `C_A·ln3·ln2 ∈ (2.6168·10^12, 2.6169·10^12)`
+— the `> 2.81·10^12` previously printed here is refuted. Every unequal
+reduced pair has `max(m̃_0, m̃_W) ≥ 3`, so the minimal realizable exponent
+is `C_M ≥ C_A·ln3·ln2·ln3 > 2.8749·10^12`, and the force region is
+correspondingly exact: at `W = 1` the (A.4)-face ceiling excludes nothing
+below `x_min ≈ 10^{2.114·10^12}` (previously printed `10^{2.06·10^12}`).
+Every realizable window has `A_W ≥ 2W`, so the clause stays all-distances
+in FORM and force-empty at every reachable scale; the REACHABLE force
+lives on the `m̃_0 = m̃_W` diagonal (L592 (1.5) grade), owned import-free
+by
+[[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling]].
+
+**Residue this section still owns (tier-0 observations):**
+
+1. *Per-pair height remark.* L591 (I.1) prices the reduced pair directly:
+   `C_{max(m̃_0, m̃_W)}` replaces the uniform `C_M` whenever
+   `max(m̃_0, m̃_W) < M` — strictly smaller exponent on split pairs, zero
+   new import; an annotation candidate on L592's consumers.
+2. *The counts × sizes no-go (sign-blind: a statement about ESS's output
+   type, not about the map).* L613(a) bounds the NUMBER of
+   identity-satisfying words per endpoint pair, never a word's BUDGET
+   `max(D_0, A_W)`; so composing the census with L592 §1 yields no
+   effective height cutoff — L612's HEIGHT-CUTOFF obligation stays open,
+   and its missing object is exactly a per-word budget cap at fixed
+   endpoints and span (at `W = 1` that cap is L610's carry cap (1.1) with
+   its depth pinch (1.2), which is why `W = 1` closes absolutely; at
+   `W ≥ 2` it would cap the window's interior exponent word — depths and
+   gaps — which no standing row does). Composition spends budget for that
+   object, not for a derivation.
+3. The falsifier record of this section (telescope identity, positivity,
+   bracket, floors, ceiling, both mutations, K-dagger equal-face routing,
+   creature discipline) stands as run — extended by a box-complete sweep
+   (source `m_0 ≤ 31` odd, `d_0 ≤ 400`, all `W ≤ 64`; 18,651 low-low
+   windows, 16,645 of the `W ≥ 2` windows with interior bank > 31; zero
+   violations; carry-sign mutation 18,651/18,651; genuine twin battery
+   13,911/13,911 with the `(x−1)`-anchored mirror bracket; ghost vacuous;
+   creature not excluded with the naive bracket firing) — every check in
+   exact integers against L592 §1 as adjudicated; the sweep pack is
+   preserved under `evidence/endpoint_window_sweep/` beside this page.
+
+Consumption fences unchanged by the fold: H2 screen H1-free, demand-side
+fragment, shared credit; not an exit-price bar from clearance size, not
+adaptive congruences, not per-hop L328 deficit summing (one form per
+WINDOW), no pd conditioning — the fences ride the pointer exactly as they
+rode the posed display.
 
 ## The bounded-arm map (navigation for L427(b)'s bounded-bank face; map grammar)
 
@@ -325,16 +352,20 @@ flight); the mint waits on that audit plus the wording repairs.
 3. HELD — L580(a),(b) + the Evertse pass (tier 0; ineffective,
    divergence consumed at L29(i) only): finitely many low–low hops and
    low–low pairs per fixed distance; with the ESS/E–G count upgrade
-   (import owed on that pass), at most `⌈M/2⌉²·A_0` low–low hops ever —
-   finiteness where link 5 buys sizes.
-4. GAP — the linear-forms import row minted as a claim (owner:
-   [[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row]];
-   the same gate the trichotomy and pd_pair routes name).
-5. GAP — the endpoint-bank window ceiling above proved as a claim
-   (falsifier grade green per the record above; owner: the mint, on
-   steward A's L591 audit plus the three wording repairs): deletes
-   "bounded bank recurring at unbounded hop distance" as a FREE face —
-   in FORM at all distances, in FORCE per the exact region above.
+   (import landed:
+   [[g1_tower/L611_ess_uniform_count_import_row/_index|L611]], tier read
+   live), at most `⌈M/2⌉²·A_0` low–low hops ever — finiteness where
+   link 5 buys sizes.
+4. HELD — the linear-forms import row is minted:
+   [[g1_tower/L591_linear_forms_import_row/_index|L591]] (tier read
+   live; the row the trichotomy and pd_pair routes gate on; posed by
+   [[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row]]).
+5. HELD (candidate-proof rung, import-conditional) — the endpoint-bank
+   window ceiling is minted as
+   [[g1_tower/L592_moving_threshold_bridge_height/_index|L592]] §1;
+   deletes "bounded bank recurring at unbounded hop distance" as a FREE
+   face in FORM at all distances, in FORCE per the exact region above;
+   counts for the same face are L612/L613's.
    5a. GAP, cheaper and import-free — the diagonal fragment
    ([[g1_tower/L427_recycling_funnel/routes/diagonal_return_ceiling/_index|diagonal_return_ceiling]]):
    equal-endpoint returns priced by L579(vi) + L328 + L29(i) alone, no
@@ -356,8 +387,10 @@ flight); the mint waits on that audit plus the wording repairs.
 
 Sign-site of the path: carry positivity at every link (`Λ_W > 0`; the
 S-unit nondegeneracy; the LTE site). Ghost: dies at links 2, 3, 5. The
-composed warrant today is the held prefix 1–3; links 4–7 are the
-ordered gap docket, link 4 the posed sub-problem of record.
+composed warrant today is links 1–5 held (5 at candidate-proof rung,
+import-conditional; tiers read live) plus 6 at route grade; link 7 —
+the churn conversion — is the one remaining gap and the posed
+sub-problem of record.
 
 ## Divergent-side novelty (the completed sweep's verdicts for this route)
 

@@ -6,12 +6,14 @@ desc: |
   saturated flat family driver with its orbit-replaying control,
   the block-level census (generator of record, four independent
   checks, the dip analysis), the cheap-window run-cap disproof
-  witnesses, and the menu-resolution and polynomial-classification
-  machine faces — exact integers, mutation-controlled.
+  witnesses, the menu-resolution and polynomial-classification
+  machine faces, and the radical-currency slack checks (the
+  slackness arithmetic, the tight-face pinch, the fresh-prime
+  calibration probe) — exact integers, mutation-controlled.
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
-updated: 2026-07-30T02:57:02Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence
@@ -134,12 +136,22 @@ case; germ grid × anchor grid in exact integers; three registered
 mutations). Run: `python3 menu_resolution_check.py`; expect
 `VERDICT: PASS menu_resolution_check`.
 
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.log|newprime_rate_probe.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.py|newprime_rate_probe.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_results.json|newprime_rate_results.json]]: ...
+
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/polynomial_classification_check.py|polynomial_classification_check.py]]:
 the polynomial-observable classification's machine face
 (`v2(f(x)) = μ·d + O(1)` with slope the multiplicity of `x + 1` in `f`,
 prescribed-root construction, `μ = 0` boundedness). Run:
 `python3 polynomial_classification_check.py`; expect
 `VERDICT: PASS polynomial_classification_check`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/radical_rate_slack.log|radical_rate_slack.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/radical_rate_slack.py|radical_rate_slack.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/saturated_flat_family.py|saturated_flat_family.py]]:
 the saturated flat family driver (`d = 1..300`: identities, bounded gap,
@@ -163,5 +175,11 @@ the exact stretch ledger `ΣQ + 2Σg = 3Σd − 3d_1` on positive all-pd
 stretches (4,181 stretches, 0 failures, both mutation controls firing)
 and the mean-depth corollary frontier. Run:
 `python3 stretch_ledger_check.py`; expect `RESULT GREEN`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch.log|tight_face_pinch.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch.py|tight_face_pinch.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch_results.json|tight_face_pinch_results.json]]: ...
 
 ***

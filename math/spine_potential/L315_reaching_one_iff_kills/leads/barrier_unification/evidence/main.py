@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Runnable check for the barrier-unification lead.
 
-Four legs, all exact-integer, no floats and no third-party dependencies.
+Five legs, all exact-integer/Boolean, no floats and no third-party
+dependencies.
 
 Leg 1 (live-row fidelity).  The nine attacked rows plus every further row the
 lead cites are read from math/lemmas.md.  The fifteen carrying rows have their
@@ -30,6 +31,12 @@ are checked at their premises:
 Leg 2(b) is a finite-range census: it verifies the premise on [1, N], never a
 density theorem.
 
+Leg 2(c) (corrected direction law).  The universal-companion equivalence is
+checked on the complete two-atom truth table, and the page's concrete
+some-companion countermodel is checked exactly: M falsifies both Q and COL,
+whereas N satisfies COL and falsifies Q.  Thus M itself upgrades, while
+COL does not entail Q.
+
 Leg 3 (the Type-M ceiling dichotomy, exact).  (a) every mixed-offset system in
 the enumerated range satisfying (WD) and (Nd) has balanced parity branching --
 exactly half of the odd residues mod 2^{j+1} have odd image, which the lemma
@@ -55,6 +62,7 @@ from __future__ import annotations
 
 import argparse
 import itertools
+import math
 import re
 import sys
 from pathlib import Path
@@ -241,6 +249,36 @@ def main() -> int:
         "partition exact, cousin counts >= N^(1093/2500)"
     )
 
+    # ---- leg 2(c): corrected direction law and concrete countermodel -------
+    valuations = [(col, q) for col in (False, True) for q in (False, True)]
+    truth_rows = [
+        (
+            col,
+            q,
+            (not col) or q,  # COL -> Q
+            q or (not col),  # not Q -> not COL
+        )
+        for col, q in valuations
+    ]
+    if not all(consequence == companion for _, _, consequence, companion in truth_rows):
+        failures.append("leg2c: pointwise contraposition failed")
+    model_m = {"COL": False, "Q": False}
+    model_n = {"COL": True, "Q": False}
+    concrete_countermodel = (
+        not model_m["Q"]
+        and not model_m["COL"]
+        and model_n["COL"]
+        and not model_n["Q"]
+    )
+    if not concrete_countermodel:
+        failures.append("leg2c: concrete some-companion countermodel failed")
+    print(
+        "leg2c: universal consequence/companion forms agree on all four "
+        f"valuations; M=(COL={int(model_m['COL'])},Q={int(model_m['Q'])}) "
+        f"and N=(COL={int(model_n['COL'])},Q={int(model_n['Q'])}); "
+        f"concrete-countermodel={concrete_countermodel}"
+    )
+
     # ---- leg 3: the Type-M ceiling dichotomy ------------------------------
     # (a) (Nd) forces balanced parity branching -- proved by cardinality, checked
     #     on every (WD)+(Nd) offset map in the enumerated range.
@@ -297,7 +335,7 @@ def main() -> int:
     for k in (3, 4):
         if word_counts[k] != odd_count:
             failures.append(f"leg3b: count(1^{k}) {word_counts[k]} != odd count")
-        if abs(word_counts[k] - (span >> k)) <= 10 * int(span**0.5):
+        if abs(word_counts[k] - (span >> k)) <= 10 * math.isqrt(span):
             failures.append(f"leg3b: Ax3 gap at k={k} is not order N")
     print(
         f"leg3b: degenerate (Nd) images {images} (not injective); orbit of 1 "
@@ -342,9 +380,10 @@ def main() -> int:
             print(f"FAIL: {failure}")
         return 1
     print(
-        "PASS: live rows stand, both direction-law premises hold exactly, the "
-        "Type-M ceiling dichotomy holds on the enumerated range, and the ghost "
-        "survives affine exactness at every checked finite modulus"
+        "PASS: live rows stand, both free-upgrade premises and the corrected "
+        "direction-law countermodel hold exactly, the Type-M ceiling dichotomy "
+        "holds on the enumerated range, and the ghost survives affine exactness "
+        "at every checked finite modulus"
     )
     return 0
 

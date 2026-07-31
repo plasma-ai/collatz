@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page arrives with the next scout merge); the NOVELTY half of the docket item is delivered (the scout's divergent-side sweep of record: all three objects not found in print; contacts named below))"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page is this claim's leads/evertse_primary_pass); the NOVELTY half of the docket item is delivered (the scout's divergent-side sweep of record: all three objects not found in print; contacts named below))"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |
@@ -157,8 +157,14 @@ Proved, tier 0 — author-recorded this front, conditional on the cited
 Evertse import; the assembly was independently re-derived twice in-front
 (both nondegeneracy arguments, the place sets, the ratio recovery, the
 L29(i) step) and its checkable legs re-run from digest-verified copies
-with byte-identical outputs; no independent fresh-context pass yet (staged
-for the pooled verify docket as its fifth row).
+with byte-identical outputs. The pooled independent docket pass (this
+claim its fourth row) adjudicated the pre-repair card refuted-as-stated on
+two false card notes alone — a lead-arrival note and a docket-position
+note, both corrected — while the S-unit mathematics, the Evertse assembly
+and hypothesis audit, the ineffectivity fence, and the named-contact
+scopes survived primary-source, proof, evidence, mutation, and
+structurally disjoint attack. Tier stays 0 until the repaired card
+survives a fresh pass.
 
 **Novelty flag (DISCHARGED — both halves of the scout's pass of record
 landed: fidelity licensed as printed on all five seams; the
@@ -184,8 +190,9 @@ only, stated against those contacts; the sweep's report of record is
 
 - [x] Legs (a)/(b) proved conditional on the cited import; evidence green;
   filed on the rank-1 door's fragment ledger as F-2.
-- [ ] Independent fresh-context verification (the pooled docket's fifth
-  row; staged).
+- [ ] Independent fresh-context verification of the repaired card (the
+  docket's fourth row; the pre-repair card's pass returned
+  refuted-as-stated on the two corrected notes only).
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with
   the clearance — the named open lane toward
@@ -200,6 +207,56 @@ only, stated against those contacts; the sweep's report of record is
 
 **Next:**
 
-1. The pooled verify pass (with L577, L578, L579, and the repaired L428).
+1. The re-verification pass on the repaired card (pooled with the
+   docket's repaired rows: L577, L578, L579, and L428).
 2. The moving-threshold bridge-height lane (spawn material; gated on the
    linear-forms import row).
+
+## Ladder cross-reference (the five leads, ranked; the owning front's pen)
+
+The ladder's entries serve one program — pricing the bounded/structured
+bank through the S-unit reduction — and they compose, not compete:
+
+1. **[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/smooth_support_exclusion/_index|smooth_support_exclusion]]
+   (rank 1 — the strengthening).** Strictly implies clause (a)
+   (bounded ⟹ P-smooth at P = {p ≤ M}); its marginal content is the
+   unbounded-but-smooth regime no other entry sees, and its
+   fresh-hop/density corollaries are the ladder's sharpest positive
+   product. Consumes the same Evertse import as the card; adds the
+   nested-source occurrence injection (the reusable seam). Its census
+   leg leans on ess_uniform_count's import row (L611) and inherits
+   that row's standing.
+2. **[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/_index|two_completion_bank_pinch]]
+   (rank 2 — the effectivity island).** The one entry with EFFECTIVE
+   output (explicit depth cutoffs on the 3-power-ratio cells); the
+   tight-face collapse on the rank-1 door's obstruction record
+   (Λ = log(1+1/(3^d m)) at g = 1) is its natural continuation, and
+   the effective tight-face smooth exclusion (the door's named
+   spin-off) would fuse ranks 1 and 2 — the ladder's best open
+   composition.
+3. **[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/ess_uniform_count/_index|ess_uniform_count]]
+   (rank 3 — the count upgrade).** Replaces qualitative finiteness by
+   ESS's coefficient-uniform count; consumed by rank 1's census leg
+   (via L611's import row) and by the door's slack record — which also
+   fixes its ceiling: counts see event number, never ΣJ, and ESS's
+   exponential-in-rank shape cannot yield a density-form
+   primitive-divisor law (the door's reopening condition names what
+   would).
+4. **[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|evertse_primary_pass]]
+   (rank 4 — the citation ground).** The seam-by-seam import audit
+   every other entry stands on; report-of-facts, complete for the
+   1984 paper; its successor-pins (E–G 1988, ESS 2002,
+   Amoroso–Viada) are the count upgrade's sources.
+5. **[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/cycle_lineage_prior_pass/_index|cycle_lineage_prior_pass]]
+   (rank 5 — the novelty fence).** Report-of-facts: the published
+   Baker-method lineage is cycle-closed at every load-bearing step,
+   so the divergent-side exclusions here have no published
+   counterpart; the transportable half (champion tables, lattice
+   reduction) is instrument material only.
+
+Cross-ladder: the scout-filed S-unit lattice route on
+[[g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder
+(any-size banks in finitely generated lattices) extends this program
+past bounded/smooth support entirely — its grading rides the owning
+front's next intake, and its adjacency to ranks 1 and 3 is recorded
+here so the two ladders compose deliberately, never by accident.

@@ -166,16 +166,30 @@ navigation, never standing.
    UC_mS is the entire cost of raising the seam count, so the
    r >= 3 door question is where this gap's "every m > 92 at
    once" pressure goes next. The area-3 side's engine (the depth-m
-   collapse identity L618 + the UC_mS pose) has returned its first
-   products on that door: the frame rule at the whole close-or-kill
-   horizon and the mixed 2+1 rung (Theorem M21-X, the door's bar
-   item 6) both stand at candidate, bar-7 audits outstanding, and the
-   adjacent-support generalization is a filed lead; the
-   Delta-consumption side's first
-   uniform-in-m probe (one_defect_uck_rung) is at sea as a second
-   probe cell. The surviving frontier re-aims at the
-   area-3 NON-adjacent three-unit stratum, the depth-existence
-   residue, and the
+   collapse identity L618 + the UC_mS pose) now holds, all candidate
+   tier 0 with bar-7 audits pending on the pooled channel: the frame
+   rule at the whole close-or-kill horizon, the mixed 2+1 rung
+   (Theorem M21-X, the door's bar item 6), the size-law addendum on
+   L618's cofactor, and -- the 2.9 wave -- the selector package at
+   reduced hypotheses (W)/(G)/coprimality (H4 deleted), the
+   adjacent-depth analytic window (Delta > 20000, j >= 28,
+   conditional on the S1/S2 package), depth existence DECIDED at
+   8 <= j <= 117 (all 68 uncovered levels), and renewal theorems at
+   every fixed horizon and along low-digit runs to the intrinsic (G)
+   ceiling. The adjacent-support stratum falls to the coalescence
+   mechanism (adjacent_cluster_transport, candidate); the j = 8
+   area-3 branch of the sibling quotient pipeline is closed by exact
+   census (zero survivors in 390,339,040). What remains open on this
+   engine is exactly: the asymptotic depth-existence residue in its
+   sharp form -- a 1-heavy-run bound on the CF of log_2 3 against the
+   (G) ceiling plus the tail-gcd leg, with the
+   L328-plus-finite-prefix avenue WALLED (the door's new obituary;
+   the walling brick is L328 used against itself) -- and the
+   non-adjacent three-unit stratum; the Delta-consumption side's
+   first uniform-in-m probe (one_defect_uck_rung) is at sea as a
+   second probe cell. The surviving frontier re-aims at the
+   area-3 NON-adjacent three-unit stratum, the 1-heavy-run residue,
+   and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the
    s_unit_ascent_path map]] (links 6-8), whose gcd-upper-bound end is

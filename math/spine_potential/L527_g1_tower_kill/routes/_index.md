@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T06:38:45Z
+updated: 2026-07-30T15:48:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -40,6 +40,16 @@ along the map's own docket (Fork B, the pd-anchor fixed-target
 face, sufficient with zero bridge; Fork C, the sparse-excursion
 complement, gap g2's territory). Serves g1. Posed: the
 word-functional truncated system with integer realizability.
+
+[[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
+pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
+exact drift identity gives certified per-word seed floors on the
+gap-1 face; telescoped, the floor is par minus the deficit, and the
+deficit dictionary (mantissa-side deficit = seed-side coset-minimum
+deficit to O(1)) compresses the horn's gap-1 face to one scalar
+sequence's growth. Two posed sub-problems: deficit rigidity under the
+lift cocycle, and the sqrt(log2 3)-shell occupation law. Lead
+language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map/]]: Map-lead toward the L527 kill: the held prefix (kernel two-horn
 assembly; the anchor-clearance equivalence; THEOREM U's telescope;

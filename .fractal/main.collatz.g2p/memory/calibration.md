@@ -157,3 +157,28 @@ Previous picture (through iteration 2's REVIEW):
   quality pays at REVIEW — keep commissioning staged drafts).
 - **Verify steward pricing**: docket #4 armed at $275 for 5 lots
   (~$55/lot, consistent with the $150–200/4-claim band).
+
+## 4.10
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $210 vs the
+  $15 + $150 + $120 = $285 envelope** — inside the lines. ATTACK
+  $17.42 vs ≤ $15 (the codex pin WAS deployed this iteration —
+  gpt-5.6-sol in steps/03-ATTACK.md — so the claude-band $15 was the
+  wrong-agent assumption in reverse; price ATTACK by the DEPLOYED pin,
+  $15 claude / $35 codex, read from the step file at PLAN, not from
+  the last iteration's actual).
+- **CONVERGE/RESOLVE on a heavy first-construction product**: both
+  seats ran deep (CONVERGE produced CV1/CV2/CV4 as own work; RESOLVE
+  wrote a third implementation + the adaptive stress) and stayed
+  inside their $150/$120 ceilings. The 4.9 rule holds: heavy lines for
+  fresh heavy product, ≤ $60/$40 confirm-and-close when adopted.
+- **REVIEW on the campaign's widest docket** (pool3 four-lot
+  adjudication + transfer filings + A5 + keeper notes) parallelized
+  three subagent packages; REVIEW spend ≈ $30 own-thread at the
+  fingerprint point. The 4.8 pattern (subagents for mechanical filing
+  at 3+ backlog) confirmed a second time.
+- **Planning lesson, not pricing**: the TARGET's engine-import leg was
+  refuted by the chain (CV1) rather than discharged — when a pose
+  names an import, the plan should also pose the equivalence question
+  first (one cheap identity check before an expensive hunt). An
+  equivalence found early beats an import hunted long.

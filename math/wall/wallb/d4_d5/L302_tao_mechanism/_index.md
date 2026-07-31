@@ -1,8 +1,8 @@
 ---
 name: wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
-  STALE VERIFICATION — the statement's terminal residue clause
-  consumes refuted-as-stated L249; this row is not itself refuted.
+  STALE VERIFICATION — supply repointed onto tier-1 L571;
+  whole-row re-verification owed; this row is not itself refuted.
   L302 (Tao-2019 mechanism classification): the strongest known
   measure-relaxed decrease has its mechanism reconstructed as
   M1-M5 and classified sigma-blind at mechanism level; the family
@@ -77,14 +77,15 @@ statement: |
   read order-coupled value data not present in this reconstruction:
   size refinements transport by the same magnitude arguments, and
   residue-alphabet refinements collapse to word data plus an initial
-  label (the general affine collapse, L249).
+  label (the finite-depth affine collapse, L571 (i)).
 status: proved
 standing: stale
 tier: 0
 depends_on:
   - L204
+  - L571
 created: 2026-07-24T03:20:00Z
-updated: 2026-07-24T03:22:11Z
+updated: 2026-07-30T18:38:14Z
 ---
 
 # wall/wallb/d4_d5/L302_tao_mechanism
@@ -130,8 +131,9 @@ gf1's margin arithmetic (L174/L180) -- three instruments, one port,
 no sign content. The residue it leaves open -- whether the
 exceptional-set structure itself could host a sigma reader -- is
 precisely the question the door's terminal row
-([[wall/wallb/d4_d5/L249_affine_collapse/_index|L249]], the general
-affine collapse) closes.
+([[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]], the
+repaired affine collapse, tier 1) closes within its finite-depth and
+witnessed-inventory fences.
 
 **Conventions.** "Density" for the classified statement is
 logarithmic, as the statement itself demands; everywhere else
@@ -176,37 +178,43 @@ level — its drift fuel inverts at q = 5 through the shared multiplier
 port — with the source fence kept loud and the one open residue
 routed into the exceptional-set structure, not the mechanism]].
 
-**Standing.** **STALE VERIFICATION — not refuted.** Its frozen statement's
-final consequence sentence says that residue-alphabet refinements collapse
-by L249, and the body uses that result to close the exceptional-set residue.
-L249 was refuted as stated, so this load-bearing prose dependency invalidates
-the whole-row verification even though the M1–M5 reconstruction fragments
-remain separately supported. The statement remains author-recorded at status
-`proved`, tier 0, but its verification chain is invalidated and the row may
-not be cited until it is independently re-verified or its dependency chain
-is re-established.  Stale does not assert that the proposition is false.
+**Standing.** **STALE VERIFICATION — not refuted.** The whole-row
+verification on record was graded against a statement whose final
+consequence sentence consumed the refuted-as-stated
+[[wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] to close the
+exceptional-set residue, so that verification chain is invalid even though
+the M1–M5 reconstruction fragments remain separately supported. The supply
+is repointed onto tier-1 L571 (next paragraph), but no fresh whole-row
+verification has been graded against the repointed statement: the row
+remains author-recorded at status `proved`, tier 0, and may not be newly
+cited until that pass lands.  Stale does not assert that the proposition
+is false.
 
-The repair's shape is fixed by reconciliation audit; the repoint is not
+The repair's shape was fixed by reconciliation audit and the repoint is
 landed. What the residue closure and the M4 interface consume is the
 finite-depth affine-collapse package: the depth-`i` affine identity with
 its sign-linear window constant `C_i` (linear in `c`, hence negating
 under the twin) and the label transport that carries residue alphabets
-across it. The `depends_on` entry
-[[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is decorative — no
-proof site on this row consumes its false compound-member price, so this
-row does not inherit that defect. The successor filing that carries the
-package, [[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]], is
-refuted as stated on its clause (iv) bijection-identity sub-clause, not
-on the finite-depth clause this row needs — and a refuted row cannot
-supply a repoint. The corrected successor,
-[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]], carries the
-package with that one clause narrowed and stands author-recorded at
-tier 0, unverified; the repoint is deliberately not applied to this row
-until L571 has survived independent whole-statement verification, and a
-fresh whole-row verification of this row must then be graded before
-`standing: stale` lifts. Terminal until the corrected supply chain is
-verified whole: the cards and ledger state the truth, and the remaining
-chain is named.
+across it. The supply is
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
+which carries the package at tier 1 — the whole L571 statement survived
+independent fresh-context adversarial verification (pooled verify
+steward, node `main.collatz.g2p.verify_g2p_pool3`, lot 1, report filed
+on its node branch at commit `50226448`; refutation-failed, fenced to
+the pinned statement's witnessed inventory) — and L571's clause-(i)
+fence, finite depth with explicit windows and no infinite-horizon
+density claim, covers exactly what this row consumes. The `depends_on`
+entry [[wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is
+decorative — no proof site on this row consumes its false
+compound-member price, so this row does not inherit that defect. The
+predecessors [[wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] and
+[[wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] remain
+refuted as stated and supply nothing here. The repoint alone does not
+lift `standing: stale`: a fresh whole-row verification of this row must
+be graded first, and that pass is sequenced behind the root's verify
+docket #1, the L195/L196/L200 verification pass (the roadmap records
+the gate). Until that graded pass, the cards and ledger state the
+truth, and the remaining chain is named.
 
 **Source-fence pricing.** An abstract-level literature check corroborated
 the reconstruction against the paper's stated theorem and mechanism; the
@@ -215,14 +223,16 @@ remains un-claimed.
 
 ## Roadmap
 
-- [ ] Re-establish the invalidated dependency chain before any new
-  citation or verification claim. The reconciled supply is the
-  finite-depth affine-collapse package; its first successor filing
-  (L560) is refuted as stated, and the corrected successor
-  [[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] is
-  filed at tier 0. Remaining: L571 survives independent whole-statement
-  verification, the repoint is applied, and a fresh whole-row
-  verification is graded — only then does `standing: stale` lift.
+- [x] Supply chain re-established: the corrected successor
+  [[wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] survived
+  independent whole-statement verification (tier 1, fenced to its
+  witnessed inventory) and the repoint onto its clause (i) is applied
+  at every supply site (statement, proof, doors).
+- [ ] Fresh whole-row verification graded — only that pass lifts
+  `standing: stale`; until it lands this row may not be newly cited.
+  Explicit gate: the pass is sequenced behind the root's verify
+  docket #1, the L195/L196/L200 verification pass (the unverified
+  roots under the d2_d3 lifts), which has not landed.
 - [x] Proved: the reconstruction M1-M5 with its exact facts (the
   one-odd-class identity, the level-18 census with all six tables
   identical, E[a] = 2, the conjugation identity) and the two-leg
@@ -248,7 +258,7 @@ remains un-claimed.
 1. Push the sigma-variant question where the door points: a
    candidate must read order-coupled value data outside the
    cylinder + v_2 + |n| grammar and survive the affine collapse
-   (L249); constructing one or proving none exists closes the door.
+   (L571); constructing one or proving none exists closes the door.
 2. A line-by-line audit of the published argument would bind the
    classification to the paper and retire the source fence -- not
    claimed today, deliberately.
