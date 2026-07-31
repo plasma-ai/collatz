@@ -2,8 +2,9 @@
 name: spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/verify/README
 title: Independent verification record
 desc: |
-  Candidate refuted-as-stated verdict, surviving-fragment inventory, exact rerun,
-  and exhibited failing inputs for the frozen package.
+  Two candidate verdicts on two pinned surfaces: refuted-as-stated on the
+  original frozen package (inventory, exact rerun, failing inputs), and
+  refutation-failed on the repaired package at pin 078a0492 (Wave 5).
 tags: []
 sources: []
 created: 2026-07-31T06:06:58Z
@@ -41,3 +42,17 @@ Exit 0 with `RESULT PASS` is the positive control.  The negative-control
 commands above must exit nonzero at the named check.  The optional first
 positional argument is an output directory; it defaults to `output/` beside
 the verifier.
+
+## Wave 5 / WELDMIN frozen verdict
+
+At frozen commit `078a0492eb6911dc3263b4f392ff34aa1f0e526e`, the independent
+candidate verdict was **refutation-failed**. Exact reverse enumeration and
+greatest-bisimulation deletion reproduced MINGAP; direct modular arithmetic
+reproduced the WELD counterexample and no retained clause failed.
+
+```sh
+python3 math/spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/verify/wave5_lot_b_disjoint.py \
+  --artifact-root "$ARTIFACT_ROOT" --output /tmp/wave5_lot_b.json
+```
+
+This records a candidate frozen-pin verdict and makes no tier promotion.

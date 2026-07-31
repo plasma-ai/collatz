@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-31T19:45:37Z
 ---
 
 # wall/wallb/d2_d3
@@ -165,12 +165,16 @@ addenda: the offset is the log-ratio of 3^(j+1)/h (L, a division
 of the door's published identity), valuation-1 run rigidity (V),
 the valuation budget (B). Candidate proof, tier 0. Map: T, q = 3.
 
-[[wall/wallb/d2_d3/L645_drift_threshold/_index|L645_drift_threshold/]]: L645 (the drift-threshold lemma, T1-T6): the normalized companion
-drift eta_j of a 4^l-bumped head is word-determined; the companion
-margin is m(y_j) = 2^(e_j)(m_j + eta_j) exactly; the margin-event
-criterion is an exact interval condition; every event requires
-|eta_j| > 1 and zeta_j > 1 (the word envelope); gap-0 words are
-event-free at every head and every bump level; the Case A/B split
+[[wall/wallb/d2_d3/L645_drift_threshold/_index|L645_drift_threshold/]]: L645 (the drift-threshold lemma, repaired T0-T6 + the event-pair
+law T7-T9): the exact all-epoch transition law (GT) with the
+drop-mismatch term explicit — old T1 is its equal-drop
+specialization, valid through the first margin event and refuted
+at every unequal-drop row; the companion margin identity; the
+exact event criterion; the honest two-arm threshold (strict only
+on the positive arm); the agreed-prefix envelope with its exact
+scope; gap-0 words event-free; the carrier pair PSI/CHI, the
+alternation theorem, the exact persistence criterion, the event
+cost, and the corrected head-free recurrence. The Case A/B split
 of the margin_events door obligation. Candidate proof, tier 0.
 Map: T, q = 3.
 

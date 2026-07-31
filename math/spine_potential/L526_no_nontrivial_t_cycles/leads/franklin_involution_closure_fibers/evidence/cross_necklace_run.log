@@ -1,0 +1,268 @@
+{
+  "battery": [
+    {
+      "cell": {
+        "K": 5,
+        "A": 8,
+        "signed_delta": 13
+      },
+      "words": 56,
+      "hits": 0,
+      "necklaces": 0,
+      "necklace_sizes": [],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 0,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 8,
+        "A": 13,
+        "signed_delta": 1631
+      },
+      "words": 1287,
+      "hits": 0,
+      "necklaces": 0,
+      "necklace_sizes": [],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 0,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 2,
+        "A": 3,
+        "signed_delta": -1
+      },
+      "words": 3,
+      "hits": 3,
+      "necklaces": 1,
+      "necklace_sizes": [
+        3
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 7,
+        "A": 11,
+        "signed_delta": -139
+      },
+      "words": 330,
+      "hits": 11,
+      "necklaces": 1,
+      "necklace_sizes": [
+        11
+      ],
+      "reflection_preserves_fiber": false,
+      "fixed_reflection_necklaces": 0,
+      "free_cross_necklace_pairing": false,
+      "first_escape": {
+        "source": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "reflected_necklace": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "cell": {
+        "K": 1,
+        "A": 1,
+        "signed_delta": -1
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 2,
+        "A": 2,
+        "signed_delta": -5
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 3,
+        "A": 3,
+        "signed_delta": -19
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 4,
+        "A": 4,
+        "signed_delta": -65
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 5,
+        "A": 5,
+        "signed_delta": -211
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 6,
+        "A": 6,
+        "signed_delta": -665
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 7,
+        "A": 7,
+        "signed_delta": -2059
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 8,
+        "A": 8,
+        "signed_delta": -6305
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 9,
+        "A": 9,
+        "signed_delta": -19171
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    },
+    {
+      "cell": {
+        "K": 10,
+        "A": 10,
+        "signed_delta": -58025
+      },
+      "words": 1,
+      "hits": 1,
+      "necklaces": 1,
+      "necklace_sizes": [
+        1
+      ],
+      "reflection_preserves_fiber": true,
+      "fixed_reflection_necklaces": 1,
+      "free_cross_necklace_pairing": false,
+      "first_escape": null
+    }
+  ],
+  "all_cells_with_multiple_necklaces": [],
+  "scan_cell_count": 171
+}
+PROBE_OK

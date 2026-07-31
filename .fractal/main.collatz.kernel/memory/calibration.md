@@ -11,6 +11,90 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.9 (staged-surface pre-audit sweep — first verification-only, hold iteration)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$1.5 | $1.27 | detached; "already up to date" steady state |
+| SYNC | $0.5 | $0.42 | |
+| PLAN | ~$3 | $3.24 | |
+| ATTACK | $12 floor | $13.36 (37.9m) | 1.11× booked; one prior attempt died exit 143 at 32.7m UNPRICED (rm-rf/re-run loop under its scratch venv) — the retry law (size for one retry) holds a second time |
+| CONVERGE | $5 | $8.59 (23.7m) | 1.72× — over line carrying the problem further: found F3/F4/F5 (the iteration's lead finding, three sub-classes the pose's legs cannot see), walked+upgraded R1, ran its own clean-clone battery, caught the test.sh base-ref vacuation |
+| RESOLVE | $3 | $7.29 (15.3m) | 2.43× — full-depth re-derivation of every adopted byte fact + mid-swing Phase-2 ruling intake/adjudication (`EB00ABFE`, unpriced arrival) + steward heads-up radio |
+| REVIEW | $6 | ≈$9 at write time | audit probe (third sweep reproduction) + 9-edit docket application + post-apply sweep + disclosure radio + folds + battery |
+| MANAGE + COMMIT | $1.5 + $1 | pending | census-only MANAGE expected (both children completed) |
+
+**Base rates, updated:**
+
+- **Verification-only sweep iteration: ~$45 end-to-end vs ~$33.5
+  priced (1.35×).** The under-pricing sat in CONVERGE/RESOLVE: a
+  "confirm-and-close" pricing assumed the sweep finds little; a sweep
+  that FINDS things converts downstream seats into finders/adjudicators
+  at attack-charge depth. Next verification pose: price the joint
+  CONVERGE+RESOLVE line at ~2× the confirm-and-close floor unless the
+  surface is already known-clean.
+- Mid-swing unpriced arrivals for the third time (Phase-2 ruling at
+  RESOLVE, cf. 70.6 L601 repairs, 70.7 l393 directive): they execute
+  inside the receiving seat's line when disclosure/adjudication-scoped;
+  keep the ~10% slack.
+- ATTACK retry law reconfirmed (second exit-143 death, unpriced;
+  cf. 70.3).
+
+## 70.8 (L619 stage-2 rigid triple — second assembly-class iteration)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$5 | $3.19 | detached; 76-commit parent wave, zero conflicts |
+| SYNC | $0.5 | $0.55 | |
+| PLAN | ~$4 | $4.23 | |
+| ATTACK | $15 (90m) | $9.43 (31.0m) | 0.63× — assembly over a proof-complete core came in under the ~1× class base; the 90m timeout was right (25m of it was the clean-clone gate build) |
+| CONVERGE | jointly $18 | $12.14 (39.0m) | **found the iteration's one real defect** (clause-(i) chain-middle relation unrendered), built + gated the repaired byte-set itself, added 5 negative controls + a reshaped whole-row transcription + the manifest-fingerprint machinery finding (radioed `236D3B62`) + a Tier-0 consequence |
+| RESOLVE | (joint) | $11.98 (18.0m) | third full clean-clone gate on the repaired set + adjudication (ADOPT repaired) + landing procedure + correspondence addendum; joint $24.12 vs $18 — 1.34×, over line carrying a REAL defect repair to a proven landing set: attack-charge spend, calibration not defect |
+| REVIEW | ~$12 | ≈$12 at write time | probe (7 primitive transcriptions + fresh negative control) + landing (3 modules + manifest 29 + pin + ledger) + staged updates + courtesy radio + battery + folds |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE expected (no children) |
+
+**Base rates, updated:**
+
+- **Assembly-class ATTACK: 0.6–1.1× band** (70.6: 1.08×, 70.8: 0.63×).
+  Keep pricing at ~1× nominal; the variance is which side of the gate
+  wait dominates.
+- **Joint CONVERGE+RESOLVE: when the product carries a REPAIR, expect
+  ~1.3× the size-priced line** — the repair triples the gate count
+  (defect gate + repaired gate + adjudication gate). Worth every
+  dollar: the alternative was landing a statement a fidelity audit
+  faults. Price the joint line at ~$25 when the pose is
+  assembly-with-fidelity-risk.
+- A 90m ATTACK timeout is the right envelope for triple-assembly
+  (31m actual, 25m of it the mandatory clean-clone gate build).
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | — | $4.89 | detached; ten-branch parent wave (665 files) |
+| SYNC | $0.5 | $0.53 | |
+| PLAN | ~$5 | $3.82 | incl. dossier reads + evidence preflight re-run |
+| ATTACK | $25 (2h cap) | $22.70 (65.2m) | **0.91× — a lift carrying a NOVEL analytic-certificate module runs near PAR, not at the 0.4–0.55× forced-lift discount** — and the seat closed the optional stretch (C) inside the line. Third ATTACK class base: fresh-resident 0.4–0.55×; verify/assemble ~1×; novel-certificate ~0.9× |
+| CONVERGE | jointly $34 | $12.74 (40.2m) | held all 7 claims + authored 3 forward modules (clause (ii), non-integrality, row-verbatim wrappers) + own ten-module gate |
+| RESOLVE | (joint) | $16.41 (21.3m) | own digest-pinned landing gate + full ten-module walk + probe re-run + stage-2 design notes; joint $29.15 vs $34 — 0.86×, the joint law holds on a ~2,900-line product |
+| REVIEW | $15 | ≈$12 at write time | probe + landing (10 modules + manifest) + `staged/l619_core/` + l393 digest repair (root directive, unpriced arrival) + two radios + folds + battery |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE expected (no children) |
+
+**Base rates, updated:**
+
+- **ATTACK class table now three-point:** vocabulary-resident forced
+  lift 0.4–0.55×; verification/assembly ~1× (70.6); novel-certificate
+  lift ~0.9× (this row). Price by which class the pose is, not by a
+  single discount.
+- Joint CONVERGE+RESOLVE at 0.86× on a $34 line sized to ~2,900
+  landing lines — the size-by-expected-product rule holds for the
+  third consecutive iteration.
+- Stage-2 pre-price (~$45–60, RESOLVE's estimate from stage-1 actuals)
+  is an assembly-class iteration: ATTACK ~1× base applies.
+- Mid-iteration directive arrivals (the l393 digest repair) again
+  executed inside REVIEW's line when disclosure-scoped — second
+  confirmation of the 70.6 note.
+- Zero seat deaths, zero retries this iteration (contrast ~10% slack
+  budgeted): keep the slack — 70.3/70.6 both saw deaths.
+
 ## 70.6 (L683 triple promotion — first verification/assembly iteration)
 
 | line item | priced | actual | note |

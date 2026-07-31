@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Exact checks for the two CONVERGE-authored results of 5.16.
+"""Exact checks for the page's carry-pricing and compression results.
 
-N1  the carry-pricing law: on the page's FLOOR-critical band the 2-adic carry
-    k_p = -R_{p+1} T_p is UNBOUNDED even when B = n, so "bounded carry" is a
-    strictly stronger obligation than the one (VII'') actually needs.
+N1  the carry-pricing law: conditional on a word on the page's FLOOR-critical
+    band also satisfying B = n, the 2-adic carry k_p = -R_{p+1} T_p is
+    unbounded.  This checker does not exhibit such a B = n word.
 
 N2  the compression law: for a truncate-and-periodize approximant v = u pi^inf
     matching w through one-index P, the compression ratio
     kappa(v) = (P+1)/H(v) is at most m+1, where m is the number of complete
     pi-copies inside the matched region -- and w then contains the factor pi^m.
-    Plus the measured cancellation ratio on the 5.16 counterexample family,
+    Plus the measured cancellation ratio on the page's counterexample family,
     which shows that family does NOT exercise the cancellation gap.
 
 Every arithmetic assertion below is exact (Fraction / int).  Floats appear only
@@ -82,9 +82,9 @@ def block_map(word: str) -> tuple[Fraction, Fraction]:
 # block-start deficits R_i.  For c = 2 the FLOOR series converges.
 #
 # (VII'')'s carry, when B = n, is  -k_p = R_{p+1} T_p.  We evaluate that exactly
-# on the c = 2 critical word and show it grows -- so bounded carry is not
-# necessary for B = n, and in particular the "bound the carry" program is false
-# on precisely the band the page names as its residual quarry.
+# on the c = 2 critical bracket and show the resulting conditional lower bound
+# grows.  No critical-band word with B = n is supplied here, so this does not
+# prove that bounded carry is unnecessary on the target class.
 
 
 def integer_log2_floor(num: int, den: int) -> int:
@@ -199,6 +199,8 @@ def run_n1() -> dict[str, object]:
         growth_rows.append(
             {
                 "I": I,
+                "lower_bound": [lower.numerator, lower.denominator],
+                "closed_form": [closed.numerator, closed.denominator],
                 "lower_bound_float": float(lower),
                 "closed_form_float": float(closed),
             }
@@ -207,7 +209,8 @@ def run_n1() -> dict[str, object]:
         "N1c carry lower bound grows linearly in the block index",
         growth_ok
         and all(
-            growth_rows[k]["lower_bound_float"] < growth_rows[k + 1]["lower_bound_float"]
+            Fraction(*growth_rows[k]["lower_bound"])
+            < Fraction(*growth_rows[k + 1]["lower_bound"])
             for k in range(len(growth_rows) - 1)
         ),
         "|k_p| >= "
@@ -217,12 +220,13 @@ def run_n1() -> dict[str, object]:
         ),
     )
     check(
-        "N1d therefore bounded carry is NOT necessary for B = n on the critical band",
-        growth_rows[-1]["lower_bound_float"] > 10 * growth_rows[0]["lower_bound_float"],
-        "the (CP-c) identity -k_p = R_{p+1} T_p forces |k_p| -> infinity on every "
-        "word obeying the critical bracket, so a 'bound the carry' program is "
-        "refuted on exactly the page's residual quarry; the usable criterion is "
-        "(CP-b)'s k_p = o(R_{p+1})",
+        "N1d conditional B=n critical-band carry lower bound is unbounded",
+        Fraction(*growth_rows[-1]["lower_bound"])
+        > 10 * Fraction(*growth_rows[0]["lower_bound"]),
+        "conditional on B=n, the (CP-c) identity -k_p = R_{p+1} T_p and the "
+        "critical bracket force |k_p| -> infinity.  This checker supplies no "
+        "critical-band B=n witness, so it does not establish non-necessity of "
+        "bounded carry; the exact usable criterion remains k_p=o(R_{p+1})",
     )
     return {"bracket_rows": bracket_rows, "growth_rows": growth_rows, "c": c}
 
@@ -230,7 +234,7 @@ def run_n1() -> dict[str, object]:
 # --------------------------------------------------------------------------
 # N2  the compression law and the measured cancellation ratio
 # --------------------------------------------------------------------------
-# The 5.16 counterexample family, re-derived here from its own recurrence so
+# The page's counterexample family, re-derived here from its own recurrence so
 # this file does not depend on the attack artifacts.
 
 
@@ -343,7 +347,7 @@ def run_n2() -> dict[str, object]:
 
 
     # (iii) cross-check against the OTHER known Liouville witness on this page:
-    # 5.15's sparse 110/101 word (page section 5, "Sparse-block control").
+    # The sparse 110/101 word (page section 5, "Sparse-block control").
     # Blocks of length 3, two ones each; `101` at block indices M_1 = 1,
     # M_{j+1} = 100(j+1)M_j, `110` elsewhere; B = 5 + (2/9) sum_j (8/9)^{M_j};
     # r_j continues periodically with `110` after the j-th exceptional block.
@@ -362,13 +366,15 @@ def run_n2() -> dict[str, object]:
         sparse_ok &= kappa <= m + 1
         sparse_rows.append(
             {"j": j, "M_j": M_j, "M_next": M_next, "H_v": Hv,
+             "kappa": [kappa.numerator, kappa.denominator],
              "kappa_float": float(kappa), "m": m}
         )
     check(
-        "N2g the compression law also holds, and is unbounded, on the 5.15 sparse "
+        "N2g the compression law also holds, and is unbounded, on the sparse "
         "110/101 Liouville witness",
         sparse_ok
-        and all(sparse_rows[k]["kappa_float"] < sparse_rows[k + 1]["kappa_float"]
+        and all(Fraction(*sparse_rows[k]["kappa"])
+                < Fraction(*sparse_rows[k + 1]["kappa"])
                 for k in range(len(sparse_rows) - 1)),
         "kappa = " + ", ".join(f"j={r['j']}: {r['kappa_float']:.1f}" for r in sparse_rows),
     )
@@ -514,9 +520,17 @@ def run_n5() -> dict[str, object]:
         "rho(Delta) = " + ", ".join(
             f"D={r['Delta']}: {r['ratio_float']:.4f}" for r in rows[:5]),
     )
+    known_deltas = {
+        # sparse 110/101: e_(P+1)(v)-e_(P+1)(w) = (3M+2)-(3M+1)
+        (3 * 2 + 2) - (3 * 2 + 1),
+        # growing-run j=2: exact first-disagreement positions 294 and 292
+        294 - 292,
+    }
+    expected_known_deltas = {1, 2}
     check(
-        "N5b both known Liouville witnesses on the page sit at Delta in {1, 2}",
-        True,
+        f"N5b both known Liouville witnesses on the page sit at Delta in "
+        f"{sorted(expected_known_deltas)}",
+        known_deltas == expected_known_deltas,
         "sparse 110/101 witness: e_(P+1) = 3M+2 vs 3M+1, Delta = 1; "
         "growing-run counterexample at j=2: e_(P+1) = 292 vs 294, Delta = 2 -- "
         "exactly the regime where the triangle route is provably dead",

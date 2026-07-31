@@ -377,3 +377,61 @@ held in-turn plus sweep plus fingerprint; not census growth), COMMIT ~$8.
 Own-thread envelope ≈ $120 vs ~$100 priced — the divergence is the
 boundary incident, recorded in the census note; price MANAGE $10 still,
 and price the battery into whichever seat HOLDS it in-turn.
+
+## 5.19 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $3.32 | on target (heavy parent merge, one link-row reconcile) |
+| SYNC | $0.5 | $0.51 | on target |
+| PLAN | ~$9 | $7.62 | on target — includes the web survey + two-paper acquisition |
+| ATTACK | $18 ± 8 | $11.72 | low half of band: the kill exit ran cheap AGAIN (two-exit design pays a fourth time) — a witness-construction kill + 12-part staging at ~2/3 of center |
+| CONVERGE | $14 ± 6 | $11.50 | inside band while AUTHORING the w* construction (the verification-opens-theorem-space shape landed cheap-side this time) |
+| RESOLVE | $22 ± 8 | $18.22 | inside band: full-depth w* walk + repair verification + 27-file byte-final package |
+| REVIEW | $18 ± 8 | ~$15–20 (in flight) | audit (hand re-derivation of all four w* claims + fresh staged-bytes re-run) + package filing + 47-leg battery held in-turn (display-gate foreign-pair waiver + L583 timeout chase inside it) |
+| MANAGE | $14 | pending | census + second-cycle steward spawn battery + scout ruling + 3-lead intake |
+| COMMIT | $6 | pending | outbox + root grading note + fingerprint verify |
+| **Envelope** | **~$105 (80–145)** | **~$92–100 projected** | inside band, low half — third consecutive kill-exit iteration pricing under center |
+
+Spawn ledger: none fired at this seat; the pooled second-cycle steward
+($150, four one-cycle survivors) spawns at THIS MANAGE, pin = REVIEW's
+mid-iteration filing commit. Outstanding child caps: none (all 12 terminal).
+Battery note for future pricing: the touched-legs window vs merge-base with
+`main` now sweeps 47 legs (~30–60 min wall) after the ten-branch parent
+merge — price the battery's wall-clock into REVIEW and start it FIRST.
+
+5.19 actuals recorded at COMMIT: REVIEW $69.61 (vs $18±8 priced — the
+divergence IS the 47-leg battery held in-turn plus the L583
+contention-chase plus the polling to keep the turn alive; depth, not
+decoration — the battery-window note above is the fix: start it FIRST and
+price REVIEW's line to include it), MANAGE $40.44 (vs $14 — the steward
+spawn battery ran THREE times: the four-lot seed, the FE80F4E8-driven
+re-seed to two lots, and the seam-fix verification; the re-seed was the
+correct call caught at $1.15 of child spend, but the full-text-radio
+lesson would have made it one battery). COMMIT ~$11. Own-thread envelope
+≈ $174 vs ~$105 priced — both divergences named, neither padding; next
+plan prices REVIEW ~$35±15 when a full battery rides it and keeps MANAGE
+$14 with the full-text-radio rule now binding.
+
+## 5.20 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $3.72 | on target (heavy parent merge, zero conflicts) |
+| SYNC | $0.5 | $0.57 | on target |
+| PLAN | ~$8 | $4.53 | under: face reads + ledger greps ran lean |
+| ATTACK | $20 ± 8 | $10.16 (retry) + one UNPRICED failed invocation (exit 143 at 4,174s — over the step envelope; no cost row recorded for the failed run) | retry landed the full contract at half of center — fifth consecutive kill-exit iteration pricing under center; the failed first attempt is the 5.19 "agent error" species again, now at full step length |
+| CONVERGE | $14 ± 6 | $11.32 | inside band, authoring beyond verification AGAIN (the (I) identification + F3 sweep — the verification-opens-theorem-space shape, cheap side) |
+| RESOLVE | $20 ± 8 | $16.29 | inside band: full-depth walks + one inherited-claim refutation with witness + evidence-shape gap closed + byte-final package |
+| REVIEW | $35 ± 15 | ~$12–18 (in flight) | audit (own hand C2/(IDENT) walks + witness re-derivation + fresh two-driver re-run) + filing + battery ×2 (first aborted on ONE lint dangle in the filed face — fix cost one line; lint staged faces BEFORE filing) + folds |
+| MANAGE | $14 | pending | census + scout re-ruling + verify_cycle2 watch |
+| COMMIT | $6 | pending | outbox + root radio + fingerprint verify |
+| **Envelope** | **~$120 (90–165)** | **~$75–90 projected** | low half — the kill-exit discount compounds when CONVERGE/RESOLVE also land cheap-side |
+
+Spawn ledger: none fired (plan §5 held — 75% rule, reorganization before
+extension). Outstanding child caps: verify_cycle2 $150 ($3.75 at census).
+Battery note confirmed again: 59 touched legs this window (vs merge-base
+with main, inflated by the parent wave) — the battery IS REVIEW's big
+line; it aborted once on a lint issue in the newly filed face, so the
+cheap prevention is `wiki lint --path math` on the staged face BEFORE the
+battery, not after.

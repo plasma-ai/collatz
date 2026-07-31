@@ -1,0 +1,36 @@
+{
+  "cell_count": 7,
+  "word_count": 205174,
+  "closure_count": 18,
+  "criteria": {
+    "C1_uniform": true,
+    "C2_explicit_B": true,
+    "C3_twin_routed": true,
+    "C4_binary_priced": true,
+    "C5_filed_census_reproduced": true
+  },
+  "twin": {
+    "closure_count": 11,
+    "x": [
+      17,
+      25,
+      34,
+      37,
+      41,
+      55,
+      61,
+      68,
+      82,
+      91,
+      136
+    ]
+  },
+  "binary_witnesses_excluded": 20,
+  "tautology_diagnostic": {
+    "pre_invariant_support_count_equals_original_word_count_every_cell": true,
+    "invariant_reimposes_original_equation": "ev(M)+d*Delta=0 with d=-sign(Delta)*x is exactly S(w)=x*abs(Delta)",
+    "consumer_shrinkage_obtained": false
+  },
+  "decision": "definition-contract-survived; descent-mechanism-not-obtained"
+}
+PROBE_OK

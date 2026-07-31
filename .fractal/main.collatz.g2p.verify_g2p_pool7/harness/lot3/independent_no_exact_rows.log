@@ -1,0 +1,8 @@
+PASS independent no-exact L=27: finite_r=1914 criterion=1914 exact_needed=0
+PASS independent no-exact L=28: finite_r=59587 criterion=59587 exact_needed=0
+PASS independent no-exact L=29: finite_r=1523320 criterion=1523320 exact_needed=0
+PASS independent no-exact L=31: finite_r=456064 criterion=456064 exact_needed=0
+PASS method split: direct ord(2^S) identity and forward T3 checks only; no exact-walk implementation exists in this leg
+real 144.02
+user 143.25
+sys 0.42

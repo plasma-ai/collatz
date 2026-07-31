@@ -1350,3 +1350,100 @@ cd "$(git rev-parse --show-toplevel)" &&
   aggregate printed `ALL CHECKS PASSED (92 checks)` before the session
   boundary (the two later full re-runs died at session ends mid-run —
   operational, not a red leg; no leg printed a failure in any run).
+
+## 3.16
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-31T14:59:14Z (`date -u`).
+- **Iteration:** 3.16.
+- **Record stamps:** all three records current (`3.16`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's activity row
+  carries no model column (standing schema gap; CONVERGE recorded the
+  attribution honestly — codex seat per the pinned profile, cost/
+  duration matching the codex row shape). No record failures.
+- **Central claim audited:** RESOLVE's own W3.1 + W3.2 — the
+  iteration's least-passed load-bearing cluster (RESOLVE-authored,
+  zero non-author passes; the priority-8 radio, the staged P6/P7
+  filing, and the family-closure headline all lean on it): **the H1
+  boundary of the R1 family** — for every positive `(d0,g0,c,h)`,
+  `WordH1(v) ⟺ 3c > 2h` against the kernel `WordH1` of
+  `Collatz.L601` (unconditional, elementary) — and **the R1-family
+  TIF*_min closure** — `WordH1(v) → ¬HasFiniteBinarySupport(ν(v))`,
+  conditional on Rochev 2011 Thm 1.1 (UNVERIFIED-IMPORT, statement
+  primary-verified at three seats) and R1(a) (frozen tier-0 carrier).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a
+  tier. Reason: (1) I re-derived the boundary theorem's chain
+  independently at this seat — Lemma 1's run-start domination
+  (within-run positions lose 3 per step against the +2j budget; gap
+  positions
+  have depth 0), Lemma 2's finite decision window (my own difference
+  computation `φ_k(m+1) − φ_k(m) = 3c − 2(D_m + G_m)`, strictly
+  negative for `m ≥ m°`, so the brute-force range through block `M+1`
+  plus the checked `φ_k(M+1) ≤ 3δ` dominates every later position),
+  Proposition 3's run-position interval law by my own algebra
+  (`s[i+1] − k = δ + G_i`, so `φ_k(i+1) ≤ 3δ ⟺ 5δ ≥ 3D_{i+1} − 2G_i
+  = (3c−2h)i + (3d0+3c−2g0) = τ_i` — exact match) and the gap law
+  `2ω ≥ 3D_{i+1}`, and Theorem 4's two directions (forward: pd depths
+  `≥ ⌈τ_i/5⌉ → ∞` plus run-start non-vacuity from the m=1 condition
+  `3c ≤ 2(d0+g0) + 2(c+h)i`; reverse: `τ_i` non-increasing at
+  `3c ≤ 2h` gives bounded-depth pd witnesses in every late block).
+  (2) Fresh re-run from a digest-verified copy (sha256 `77fd1770…`
+  matching `tmp/resolve/SHA256SUMS`; my copy `tmp/review_3_16/`):
+  printed `RESULT: PASS (20418 checks, 0 failures, mutations all
+  fired)` — H1a 20,121 definitional-vs-closed positions, H1b 240
+  interval laws, verdict ⟺ `3c > 2h` at 16/16 grid points spanning
+  all three regimes, all four mutation controls fired — every number
+  matching RESOLUTION.md verbatim. (3) W3.2's composition walked: the
+  `3c ≤ 2h` half is vacuous by W3.1; the `3c > 2h` half consumes the
+  whole-quadrant irrationality (claim 1 + N5a, both verified by two
+  prior seats and their decisive rational chain re-done by hand here:
+  `(7/8)/(29/54) = 189/116`, `945 > 928`, `3^5 < 256`), and
+  `finiteBinarySupport_iff_exists_nat` puts finite support inside `Q`.
+  Conditionalities carried verbatim in every staged sentence checked.
+  Honesty note carried to the filing: W3.1's machine leg verifies the
+  closed-form laws at finite blocks; the `∀`-quantifier rides the hand
+  derivation — `Candidate proof` is the correct rung, not `Proved`.
+- **Cross-seat disagreement adjudicated (the radio):** CONVERGE
+  recorded that a p8 would misrepresent; RESOLVE fired p8 `911A9A01`
+  per the plan's PRE-COMMITTED criterion with every deflation CONVERGE
+  named carried in the body. Ruling: RESOLVE was right on process (the
+  bar was pre-committed exactly so no later seat re-grades it) and
+  CONVERGE right on substance (breakthrough-of-kind flag NONE stands in
+  both records; the radio is the numeric criterion's signal, honestly
+  deflated). Residue for the filings: the tape-form frame (N5) is the
+  filing frame; no novelty language for the instrument (Rochev 2011 IS
+  the print — the route's survey line falls); increments stated
+  exactly (low sub-corridor + the off-corridor H1 band `log₂3 − 1 <
+  h/c < 3/2`).
+- **Upstream chain state:** ATTACK's six claims — 1, 3, 4, 5, 6 HELD
+  by CONVERGE (1 and 6 at Candidate proof conditional on the Rochev
+  import + frozen R1(a); 3/4/5 at Computational evidence with the
+  KRVZ-endpoint plan-input correction CONFIRMED at 60 dps), claim 2
+  DOWNGRADED to Partial result (structural: Rochev §4 Lemma 4.1 and
+  Prop 6.1 are imports — exposition, not a second proof). CONVERGE's
+  own N1–N5 (perimeter `s ≤ 2`/`m ≤ 2`; the period-`p` bridge `2p`
+  points; the graded reach law; encoding robustness via Rochev Remark
+  1.1; the DIV*-free reframing against L687 with the low band that
+  fills the corridor as `p → ∞`) all at Candidate proof, with N5c
+  posed open. RESOLVE spot-checked CONVERGE (7/7 digest-matched
+  re-runs, 4/4 byte-identical JSONs), walked the Rochev specialization
+  from the primary page images itself, answered N5c (W3.1/W3.2),
+  re-checked R1(a) with a third independent implementation at fresh
+  points mod 2^300, and made the owed VW 1989 primary retrieval (SATZ
+  statement fidelity CONFIRMED; R1(b)'s recorded reading exact; the
+  measure-strength regression now primary-verified on both sides). No
+  disagreement between any two seats survives unresolved except the
+  radio ruling above, settled here.
+- **Intake noted (child-authored, provisional; grading is MANAGE's):**
+  verify_unlock_wave's mid-flight verdicts now cover ALL FIVE docket-#9
+  rows REFUTED-AS-STATED (L600UNLOCK, LIFTBIT, SURPLUS, THETA at
+  root-trigger, BANDFLOOR; spare L610 also refuted at artifact level) —
+  the freeze on the five row homes stands; NOTHING in this iteration's
+  chain leans on any of them (the plan's fence held, verified by both
+  detached seats' records). verify_ls2021_audit's verdict landed:
+  GAP-AT-REAL-TO-2-ADIC-APERIODICITY — the embargo held; the root relay
+  rides this REVIEW (owed by the 3.15 plan the iteration it lands).
+- Audit artifacts: `tmp/review_3_16/r1_word_h1_boundary.py` (digest
+  match printed above) + its printed PASS line, read at this seat.

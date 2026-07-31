@@ -1,0 +1,7 @@
+depth=  4 K=  8 q(mod 2^K)=141 t=35+s*64 (s>=0), Q0>=8
+depth=  8 K= 12 q(mod 2^K)=2061 t=515+s*1024 (s>=0), Q0>=20
+depth= 16 K= 20 q(mod 2^K)=1044493 t=261123+s*262144 (s>=0), Q0>=44
+depth= 32 K= 36 q(mod 2^K)=40781737997 t=10195434499+s*17179869184 (s>=0), Q0>=92
+depth= 64 K= 68 q(mod 2^K)=25141457007684349965 t=6285364251921087491+s*73786976294838206464 (s>=0), Q0>=188
+NEGATIVE CONTROL: flipped q residue bit rejected at every depth
+L600 CLEARANCE REFUTATION PASS: largest certified lower bound Q0>=188, and q+s*2^K makes t arbitrarily large

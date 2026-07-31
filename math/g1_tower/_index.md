@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-31T06:43:59Z
+updated: 2026-07-31T15:19:10Z
 ---
 
 # g1_tower
@@ -284,6 +284,35 @@ pair DIV* AND H1 may be read as H1 alone — both the divergent and
 the positive qualifiers are redundant. An equivalent formulation,
 never a reduction.
 Map: T.
+
+[[g1_tower/L602_quasi_affine_reach_package/_index|L602_quasi_affine_reach_package/]]: L602 (the quasi-affine reach package): the named theta moves —
+block telescope, Mersenne split, residue regrouping, q-difference
+merge — collapse a positive block schedule onto a finite rational
+combination of Tschakaloff values at one modulus q = 3^A/2^(A+C)
+iff the schedule is eventually affine on each residue class of
+some finite period (Theorem C; the negative face syntactic, never
+a transcendence claim); on that class both cell conditions are
+closed integer criteria in the slopes alone — DIV* iff
+3^A > 2^(A+C), H1 iff sigma*(s) > 0 at every eventually-pd residue
+via L577(E) — and the VW hypothesis is exactly a
+divergence-rate ceiling: the 1-density window
+log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width O(1/ell).
+No irrationality claim on this card: the VW-conditional families
+stay on the source lead. Candidate proof throughout (Lemma A and
+the collapse identity proved, exact algebra). Map: T.
+
+[[g1_tower/L603_collapse_no_cancellation/_index|L603_collapse_no_cancellation/]]: L603 (the collapse no-cancellation theorem): for every positive
+eventually quasi-affine block schedule, the aggregated coefficient
+of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
+the orbit count, unconditionally. Three elementary steps: an orbit
+spans at most two consecutive q-levels; inside a level the 3-adic
+valuations -W_s are pairwise distinct, the c_s = 0 pair combining
+to X_s(1 - 2^(e_s)) != 0; the two-level valuation equation forces
+max_H W - max_L W = -B, impossible. Both point-count levers shut
+(with R2's regrouping direction). The 3-adic half of the
+cancellation equation IS satisfiable on its own — the obstruction
+is positivity of the depth intercepts, not a 3-adic coincidence.
+No irrationality content. Candidate proof. Map: T.
 
 [[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor
 hop with both endpoint mantissas <= M has bank length
