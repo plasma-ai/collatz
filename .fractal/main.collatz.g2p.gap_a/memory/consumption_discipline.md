@@ -39,6 +39,34 @@ parent outbox shorthand "PT/M1 refuted-as-stated" miscounts it)
   resurrect it from stale copies. Route-page spot-check done: the filing
   cites only the corrected relation.
 
+## Pool7 verdicts (merged on the parent's mainline; live ledger tiers govern)
+
+- **L647 (Φ-law): survived** its first independent verify cycle — still
+  tier 0 in the live ledger until the parent grades/promotes; cite at the
+  live tier only. Theorem E's weld consumes it; the weld's rung is
+  unchanged by the survival (tier 0 in-area composition).
+- **T7 (phase cover) + P1: survived**, with scout 23.20's caveat standing:
+  P1 verifies but its corollary re-pricing mis-conditions by a factor S
+  (T7's splitting door is finite-range; the size door unavoidable). Do not
+  consume the un-repriced corollary.
+- **L645 clause (T1): EXACT COUNTEREXAMPLE found (pool7 lot 6).** Parent
+  adjudication is its top intake; the ledger row still reads proved/0.
+  NEVER consume L645(T1) until the adjudication lands. (L645/L646 are
+  L247-lineage backward-search rows — not in this lane's chain anyway.)
+
+## Upstream scope repair on a banked carrier (band_to_digit_transfer)
+
+The θ-word extension section now carries a load-bearing **nonresonance
+hypothesis** for general real θ (exact resonant witness `x=100, a=88` with
+`100^θ = 188μ − 288`; the unrestricted never-integer sentence is
+refuted-as-stated). The `θ = 1/4` driver word and every retained
+certificate survive; rational θ nonresonance is a theorem. If this lane
+ever consumes the θ-extension, carry the hypothesis explicitly. **The
+clauses this lane actually consumes — the b_N dictionary, clause (E), the
+CV1 identity — are untouched by the repair.** Side effect: the L596
+dependency is now annotated tier 0 with the one used direction proved in
+place (division algorithm), so the carrier is self-contained there.
+
 ## Corrections of our own chain's scratch (RESOLVE, both proved)
 
 - **Pin modulus**: a length-n code pins its corner survivors to one class

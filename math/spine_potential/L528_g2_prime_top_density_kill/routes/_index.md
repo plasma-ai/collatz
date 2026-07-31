@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T17:40:00Z
+updated: 2026-07-31T19:37:23Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -130,8 +130,15 @@ an exact exit time.  The depth-2 return system closes the corner
 into one exact recurrence whose mod-8 face is the door's own
 congruence (one admitting class of four per return) and whose
 divergence price pins the reset mean at (1-p*)/p*; the corner
-obligation is welded to the anchor-rate Phi/Z law.  The adaptive
-aperiodic exact bulk remains the gap.
+obligation is welded to the anchor-rate Phi/Z law.  The convergent
+ledger and the 2-adic realizer are the two completions of one
+rational seed series (W'/H), the coercive height-inequality shape is
+walled at theorem grade (every single-horizon size-versus-valuation
+coupling reduces to u_K >= 1 plus the two-sided height comparison),
+and a nonzero DICT shift buys mantissa escape at the corner-sharp
+rate log2 Z_j > N_j - 2.  The adaptive aperiodic exact bulk remains
+the gap, now posed as (1'): a word-uniform lower bound on the
+augmented cylinder minimum.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, and the capital decision boundary it
 exposes. The exact fuel ledger separates strict depth-2 rides from

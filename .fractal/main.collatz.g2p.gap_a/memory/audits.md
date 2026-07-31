@@ -135,3 +135,90 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 103.3
+
+Model: Claude Fable 5 (`claude-fable-5`) — this REVIEW session's own identity.
+Timestamp: Fri Jul 31 19:29:42 UTC 2026.
+
+**Central claim audited:** the iteration's load-bearing product — Theorem W′
+(the exact production/precision weld `Q_K z_K = P_K z_0 + C_K`,
+`C_K/P_K = S_K`, `z_K = 2^{Δ_K}(z_0 + S_K)`) with its valuation–size trade
+corollary (`A_K := Q_K z_K` has `v₂(A_K) = 3K + 2R_K + 2r_K + 3 = N_{K+1}`
+exactly and odd part `u_K`, so every single-horizon size-versus-valuation
+engine over F's bit count + C4's pin + the D/G3/D′ ledger proves no more than
+`u_K ≥ 1` plus (V2)) — the theorem-grade wall that replaces the route page's
+reopening condition 1 with condition (1′) — together with Theorem H/(SER-ret)
+(the seed series `Σ 2^{−ρ_j}` with both completions in closed form: real
+`z_0(2^{E_*}−1)` on divergent orbits, 2-adic `−z_0`), Theorem D′ (the
+L579(vi)-transport summable correction via L683 tier 1), Remark H1 (the
+eventually-periodic corroboration of Theorem B — CONVERGE's self-correction
+honored: corroboration, never a theorem slot), and E′ (the corner-sharp
+display `log2 Z_j > N_j − d_{j+1} ≥ N_j − 2`). All tier 0, candidate rungs as
+marked.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, my own work this seat: (i) hand re-derived the full W′
+recursion (`P_{i+1} = a_i P_i`, `Q_{i+1} = b_i Q_i`,
+`C_{i+1} = a_i C_i + Q_{i+1} > 0`), the closed form (W3) by my own induction
+(base `Δ_0 = 0, S_0 = 0`), `C_K/P_K = Σ Q_j/P_j` by dividing the carry
+recursion, and `log₂(P_K/Q_K) = αK − βR_K = Δ_K` from the exponent
+bookkeeping; (ii) hand re-derived the valuation law
+`A_K = 2^{3K+2R_K+2r_K+3} u_K` (P_K odd, no cancellation) and the corollary's
+two-sided reduction (`A_K ≥ 2^{v₂} ⟺ u_K ≥ 1`;
+`A_K ≤ P_K z_0 2^{E_*} ⟺ (V2)`); (iii) hand re-derived D′'s summability
+(`ε_i = log₂(1 + 1/(z_i−1))`, `z_i − 1 = 3(X_i−1)/2`,
+`ε_i ≤ 4/(3X_i ln 2)` at `X_i ≥ 11`, L683 read live: proved tier 1) and
+(V1)–(V3); (iv) hand re-derived (SER-ret) (`z_0 + S_K = A_K/P_K`, `P_K` odd,
+`v₂ → ∞` forces 2-adic convergence to `−z_0`) and H1's both-completions
+geometric argument including the `c = α/β` irrationality step
+(`2q + p = 0` degenerate case checked) and the `Δ_P < 0` contraction branch
+(integer subsequences converging must be eventually constant); (v) verified
+the Insertion-3 arithmetic `(3K+2R_K) − log₂(z_K/z_0) = K(3−α) + R_K(2+β) −
+E_K` and the (1′) precision guard's `u_K = 2^{Δ_K−2r_K−3}(z_0+S_K)`;
+(vi) fresh re-run of the staged driver `two_completion_seed.py` (digest
+`6630c532…` — CONVERGE and RESOLVE staged copies byte-identical, verified) in
+my own scratch (`tmp/review/`): printed final line `TWO-COMPLETION SEED PASS:
+248 realized returns … 8 periodic and 3 eventually periodic reset words obey
+the sign law … 2040 nonzero DICT shifts over 2816 corner block transitions
+… (min slack 3527560040/3486784401); 4/4 teeth refuted their mutated
+statements`, exit 0; the printed JSON's periodic table internally consistent
+(every `Δ_P > 0` word has negative 2-adic seed, every `Δ_P < 0` positive);
+tooth `sign_law` run explicitly, printed `MUTATION REFUTED`, exit 1.
+
+Records: all three valid (SUMMARY.md / CONVERGENCE.md / RESOLUTION.md each
+stamped 103.3; CONVERGE model stamp `claude-opus-5` matches its step pin;
+RESOLVE stamp `claude-fable-5` matches its pin). Chain verdicts: the attack's
+four claims HELD by CONVERGE (V at candidate; W identities held with the wall
+completed by N2; Ψ/V=2 composition exact with the constant sharpened by N1;
+G3-vs-RATE settled negative); CONVERGE's own N1/N2 CONFIRMED by RESOLVE's
+full-depth audit; CONVERGE's N3 self-correction (H1 redundant with Theorem B
+— A3 supplies the exactness hypothesis) CONFIRMED by RESOLVE and honored in
+the staged draft. No disagreement at claim level anywhere in the chain. GAP A
+remains OPEN — no new subclass killed this iteration; the product is the
+wall, the sharpened display, the dropped dependency, and the two settled
+mandatory verdicts (Ψ-composition exact at V=2, not reopening condition 2;
+G3 delivers nothing toward RATE). Plan done-condition arms 2 and 3 MET; arm 1
+NOT MET and walled as posed.
+
+Gate state at REVIEW close, each run individually with printed output read
+(the full test.sh battery's evidence-leg loop runs merge-inherited legs
+measured in tens of minutes — per-gate confirmations run instead, the
+103.1/103.2 precedent; no finish gate this iteration): tools ledger --check,
+tools reflint, tools display-gate (offending: 0), wiki lint math/wiki/helm
+(no issues; two hyphen-dangle issues my filing introduced were repaired
+this seat), memory lint clean, lint.sh exit 0; the new driver
+`two_completion_seed.py` run fresh at its filed location (printed
+`TWO-COMPLETION SEED PASS…`, exit 0); the five prior drivers untouched by
+this iteration and green per the 103.1/103.2 records.
+
+Fingerprint token (computed after all writes, from the worktree root):
+`5b2d4e8f04ec940f75c14628be145da64a0b5e11`
+Command as run (NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
