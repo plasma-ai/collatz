@@ -610,3 +610,24 @@ carries no model field — 6.3 precedent, disclosed each time.
   convergence detection needed full reads). REVIEW seat opens with the
   iteration at ≈ $95 spent of the $120 cap — grade-first is forced arithmetic,
   not judgment.
+
+## 24.15 filing-seat process facts
+
+- **First zero-debt close**: filing debt, probe debt, and ungraded debt all
+  zero at REVIEW close — the no-fan-out consolidation shape (PREPARE's
+  brief + parent 230ED899 file-first approval) did exactly what it priced.
+- **Corpus filing mechanics learned**: tape-family claim dirs are
+  `L686_tape_form_g2p_horn`, `L687_tape_form_g1_horn_minimal`,
+  `L688_tape_form_horn_partition`, `L689_tape_form_conjecture`; L402 is at
+  `wall/wallb/connector/`; L614 is `L614_supply_side_positional_saturation`
+  — guessing slugs from claim nicknames produced 6 stale links, all caught
+  by `wiki lint --path math` (run it BEFORE booking the seat done). Descs
+  must be < 500 chars (lint note); frontmatter descs overwrite index link
+  rows on `wiki update`.
+- **EXPERIMENT seat contract worked**: BRIEF.md composed at SURVEY
+  (complete-at-dispatch, carve-out first line, absolute paths, per-probe
+  specs in row language) → 8/8 probed, zero custody incidents, mandatory
+  SUMMARY.md with one headline number per probe, REPRODUCE.sh + SHA256SUMS
+  + byte-identical rerun. Keep this brief shape.
+- **Probes ran ~$21-24 for 8 probes with deepening legs** (detached seat,
+  vs $18 nominal booked +17% pad — within pad). SURVEY verify-only ~$4.

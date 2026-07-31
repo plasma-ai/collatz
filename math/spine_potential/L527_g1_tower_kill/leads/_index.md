@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T07:49:59Z
+updated: 2026-07-31T11:34:36Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -554,6 +554,15 @@ PROPOSITION Δ makes the deficit law exact (P(Δ ≥ K) = 2^{−K} on the
 w_0 = 1 family, candidate proof), so only the Δ-vs-grammar
 correlation stays open; the claim-sized repair target is named
 spawn material.
+
+[[spine_potential/L527_g1_tower_kill/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor/]]: Dead: the proposed wide-gap geometric enemy corridor (run ratio
+R in (5/3, ~1.767), gap fraction beta dodging every recorded
+instrument) does not exist. With the prior-run index convention
+d_i/A_i -> R − 1, the block-height quotient's normalized log tends
+to R + beta − log2 3 > 0 for all R > 5/3, so block height fires
+throughout the claimed region; surplus and virtual LOCK fire too.
+Reopens only for nongeometric schedules or on dropping a named
+hypothesis of the asymptotic computation.
 
 ***
 

@@ -3479,3 +3479,113 @@ not scout filing debt. Remaining ungraded debt:
   the six worth-a-node rows above file per their owners at the next
   filing-capable seat. Source reports archive at next SURVEY reset →
   tmp/archive/survey_24_14/; content survives via this ledger regardless.
+
+## 24.15 — consolidation iteration: filing debt cleared, probe docket executed whole
+
+### Iteration verification (this seat, from artifacts)
+
+No fan-out (plan: no-launch consolidation; parent approval 230ED899
+"file-first 24.15 approved" read at REVIEW). EXPERIMENT executed the ENTIRE
+carried docket — 8/8 probed, zero not-probed — detached seat, exact
+arithmetic throughout, all breadth probes + all four deepening legs rerun
+byte-identical (tmp/experiment/24_15/reproducibility.log ALL PASSED; fresh
+SHA256SUMS per probe dir); custody pre- AND post-flight all-OK, frozen tree
+untouched (custody logs). Decisive numbers below read from output artifacts
+directly, not from the seat's summary. Parent notes consumed: ratio-corridor
+independent cycle 1 SURVIVED (root-graded), custody freeze on
+04_fibonacci_mahler_ray LIFTED (second blind cycle at sea; the 34,867
+seed-count discrepancy was commission-metadata defect, actual 34,903
+confirmed); freeze-lift changes nothing this seat deletes — archive rules
+unchanged.
+
+### Probe-verdict marks (additive on the named rows; grades this seat)
+
+| row | probe verdict (headline read from artifact) | grade action |
+| --- | --- | --- |
+| exit_law_capacity (P-A) | survived-probe, scalar channel only: 8,176 parity/target cases D=4..12 all obey the scalar Strassmann bound (max one root; c(D)=2^(D-3)-1, c(12)=511). Honest scope: the probed formulation is the affine SCALAR channel (the survey never fixed a block/eliminant — underdetermination recorded pre-run in FORMULATION.md); the system-level eliminant reduction is still the open body | mark: worth-a-node grade unchanged; the A2 first increment now machine-confirmed at its stated scope; refine: the collaborative multi-slot → one-scalar reduction is the next increment |
+| statement_c_reentry_rent (P-B) | survived-probe: exhaustive cone d=10..24, g=1 has 102 pairs; at c=1/8, 91/102 pass globally and every d-slice has density >= 1/2; least grid c for global half-density 10/256, per-d 26/256, both certified < log2 3 by integer power comparison; 11 failures named exactly (e.g. (15,26) minrep 3,537,026) | mark: worth-a-note grade unchanged (positive finite single-hop datum; neither asymptotic density nor composition along one realized orbit); upgrade path = the aggregate deficit_weighted form did NOT need to fire |
+| tracking_dictionary_excess_census (P-1) | mechanism CONFIRMED at 2^24, witness prose CORRECTED: all 8,388,607 odd seeds < 2^24 completed; 551,396,578 pd events; global max E = 1; enemy count E>=2 = ZERO; rent violations ZERO (smallest margin 0.7548875 at (3,0,2)); the E=1 witnesses are 27 AND 31 — NOT 27 and 41 (M=41 has bitlen 6 = pd depth 6, E=0; the survey's witness line was a prose error, falsified-as-probed applies to that line ONLY) | mark: worth-a-node grade unchanged, evidence upgraded survey-scratch → EXPERIMENT-exhaustive; witness correction folded into the corpus filing; posed sub-problem (1) (adversarial walk) still open |
+| wide_gap_ratio_corridor (P-2) | falsified-as-probed AND idea-dead at geometric scope: the exact 14-block table reverses the survey's central claims (block-height floor-log rises 121 → 30,403; virtual LOCK 120 → 30,402; surplus deficit certified > 141,416/5 at block 13) — root cause an INDEX ERROR (prior-run convention gives d_i/A_i → R−1 = 0.7, not (R−1)/R); deepening makes it structural: log2(Phi_i)/A_i → R + beta − log2 3 > 0 for ALL R > 5/3 even at beta=0 (3^3<2^5), four corridor controls rise (3,433…21,394), the (3/2,0) control falls (−1,352). The word IS DIV*∧H1 (floor-log P = 68,377) — the class exists, it is just not instrument-silent | REGRADE (new row below): wide_gap_ratio_corridor_dead |
+| chain_discharge_theorem (P-3) | survived-probe + audited-and-repaired: 13 guarded chains on two adversarial schedules (ratio just under 2.057; mixed cascade with 3 strict jumps; elapsed to 1,462; terminal LOCK floor-log to 1,978, min 26) all pass every strict step, clock, and demand; refutation-first proof audit found FOUR boundary defects (liminf-zero return selection; printed /6 constant — true exponent (5−3log₂3)/3, twice as strong, passing exact cubic checks at all 19 chain points with min margin 84 bits; chains jumping ell=V; naked LOCK false on 0^∞ — H_K excludes it) and delivers a complete repaired candidate argument; 2M control 511,488 instances | mark: worth-a-node grade unchanged, strengthened (constant doubled, repairs explicit); posed sub-problem now = independent fresh-context verification of the REPAIRED argument; strategic scope honest: discharges H_K∧¬DIV* only, a cell finite-support localization already removes |
+| greedy_digit_matcher (P-4) | survived-probe + deepened to 20,000 letters: constant/log schedules give 8,193/8,247 forced non-slot ones, every completed block active (minima 10/19), bit 19,999 set on both; both mutations fired at every slot (opposite choice flips the bit; sibling difference valuation exactly p); per-slot shortcut FALSIFIED (finalized slot pattern 000 in 905/887 cases) | mark: worth-a-node grade unchanged; the posed sub-problem sharpened to the block-level invariant (empirically slack at minima 10/19); zeroable-forced-bits branch did NOT occur |
+| storage_immune_window (P-5) | sub-problem resolved to the OBSTRUCTION branch: every floor-geometric ladder (c ∈ {31/20, 3/2, 22/15}, AP control sound) breaks the fixed-Q telescope at the FOURTH term (exponent diffs 17/26, 15/23, 14/20) — the 3^89<2^144 certificate never reaches an applicable fixed-Q series; the series form itself verified exact (carry vs block-series agree mod 2^10000, all three schedules; supports 5,017/4,986/5,014) | mark: worth-a-node grade unchanged; the row's own either-outcome clause fired on the obstruction side — named datum for the q-difference lane filed; variable-Q/multi-value/Mahler explicitly untouched |
+| event_stream_law (P-6) | dictionary CONFIRMED everywhere, crude RC-cap instantiation dead structurally: all event-dictionary identities pass at every selected event on 4 genuine orbits + the guarded Fibonacci word; BOTH calibration gates pass (borrowing chain 2→6→13 anchor 3397045351 ADMITTED with pins re-derived; twin b=1 degenerates, infinite valuation); the window-disjoint/bounded-overlap reading is FALSE parametrically — Fibonacci overlap d_i−1→∞ (B(r_i)−B(r_{i+1})=F_{i−1}+2), odd-step quotient dichotomy h_{N+1}−h_N ∈ {0, −2^N} (26 pairs lose old bits, 26 reset; at depth-144, 143-coordinate overlap with v₂(h_240−h_239)=239 — zero transport) | mark: worth-a-node grade unchanged for the LAW (spec with named gaps); the crude-version death is a version death, not an idea death — refine: the cap/floor must quotient run clusters or prove an inter-event transfer/charge law (now the filed posed sub-problem on both horn entries) |
+
+### New row (additive regrade; the 24.14 row stands as history)
+
+| lead | idea | grade | lens | opt-in / refine | consumed |
+| --- | --- | --- | --- | --- | --- |
+| wide_gap_ratio_corridor_dead | P-2's verdict on the 24.14 worth-a-node row: the geometric beyond-5/3 wide-gap corridor DOES NOT EXIST — not the (1.7,0.1) instantiation only, the geometric idea: with the carrying card's prior-run index A_i, every schedule with d_{i+1}/d_i → R > 5/3, g_i/d_i → beta >= 0, bounded H_i has log2(block-height quotient)/A_i → R + beta − log2 3 > 0 (3^3<2^5), so block height fires throughout the claimed region; virtual LOCK fires; surplus deficit diverges (Q_i = 5d_i − 3A_i recurrence). Root cause: the survey conflated d_i/A_i → R−1 with (R−1)/R. The enemy family's VALUE survives inverted: geometric wide-gap ground is NOT instrument-blind — the gap-1 cone conflation in the qlane staircase spec suggested blindness that is not real | dead (idea-level at geometric scope; obstruction structural, machine-distinguished both signs) | as an enemy family it needed no sign-site; its kill came from the recorded instruments' actual reach | opt-in: nongeometric schedule design, or dropping bounded-H_i / convergent-ratio hypotheses; corpus filing: leads/wide_gap_ratio_corridor (status: dead) on L527; the qlane spec correction remains g1's owed action (re-radioed in digest) | |
+
+### Resolution: experiment_standdown_2414
+
+CLOSED — the carried docket executed WHOLE at 24.15 EXPERIMENT (8/8 probed,
+verdicts above; reproduction byte-identical; custody intact with pre/post
+logs). The purge-order canon observation stands (carve-out rode plan text
+again this iteration and HELD — no purge incident; the standing-contract
+canon revision remains the operator's open item, evidence already radioed
+4BE1413E).
+
+### Filing record (24.15) — the whole booked debt DISCHARGED, 10 entries
+
+All under the scout's pen (ladder entries + poses; no claim card, door,
+or helm touched; `tools ledger --check` confirms no claim-row delta):
+
+- (a) `L529/routes/residual_region_map/` — the value-chart panel filed
+  BESIDE cross_horn_live_board (the incumbent board's link 5 is the KS-mass
+  composite and was NOT touched — the rewritten link 5 is the PANEL's own,
+  per survey 06 §4.2 quotient-dual text verbatim + §4.3 cell labels + P-6's
+  overlap/reset obstruction folded into it; corridor-audit status updated
+  to "first cycle survived, second at sea" per parent 230ED899).
+- (b1) `L527/routes/atr_double_pin/` — mint pose verbatim (survey 01 §7)
+  with priority amendment (L218 overlap), does-NOT-claim block, kernel
+  path, audit repairs, and the Ω-closure bridge as map item 2 (this also
+  discharges omega_closure_bridge's "rides the atr mint" upgrade clause).
+- (b2) `L527/routes/sibling_v3_finite_flip_rigidity/` — mint pose (survey
+  02 §6) with mandatory fiber-scope fix, Bernstein 1994 attribution, the
+  B2 reformulation-quarry rider (implication direction + bridge price),
+  and the 4-link map sketch.
+- (c1) `L527/routes/tracking_dictionary_excess_census/` — dictionary +
+  census with P-1's witness correction (27, 31) and 2^24 exhaustion inline.
+- (c2) `L527/routes/chain_discharge_theorem/` — with all four P-3 repairs
+  and the doubled constant folded; owner g1, posed beside
+  surplus_demand_law's virtual LOCK; L687 card note named as owner's owed
+  action (not touched by me).
+- (c3) `L527/leads/wide_gap_ratio_corridor/` status: DEAD — obstruction +
+  reopen conditions + what the death buys (calibration inversion).
+- (c4) `L527/routes/storage_immune_window/` — window + series form + P-5
+  obstruction datum; cross-linked to both tschakaloff leads +
+  qdifference_window_correction fence.
+- (c5a) `L527/routes/event_stream_cap/` — RC-cap face: dictionary +
+  verification + calibration gates + P-6 obstruction + surviving crux as
+  posed sub-problem.
+- (c5b) `L528/routes/event_stream_reload_floor/` — RC-floor face: the
+  corrected reload-frequency pose for g2p (deficit-digit pullback, not a
+  third frontend); L528's routes ladder now carries the scout's cross-horn
+  face pair. NOTE: this is a route entry, not an end-to-end map — L528's
+  MAP shelf (end-to-end) remains honestly EMPTY.
+- (c6) `L527/routes/greedy_digit_matcher/` — matcher + 20,000-letter
+  evidence + block-level invariant as the posed sub-problem.
+
+Gates at filing seat: `wiki update --path math` + `wiki lint --path math`
+clean (0 flags on filed entries; 352 pre-existing notes elsewhere, outside
+this pen), `tools reflint` clean, `tools ledger --check` clean. Stale-link
+repairs during filing: the tape-family directory names are
+L686_tape_form_g2p_horn / L687_tape_form_g1_horn_minimal /
+L688_tape_form_horn_partition / L689_tape_form_conjecture; L402 lives at
+wall/wallb/connector/; L614 is L614_supply_side_positional_saturation
+(recorded for future filings).
+
+### Debt position after 24.15
+
+- Filing debt: ZERO (first time since 24.13; the three-times-booked (a),
+  (b1), (b2) landed).
+- Probe debt: ZERO (docket executed whole; no not-probed rows).
+- Ungraded debt: ZERO (all 8 probe verdicts marked; standdown row closed).
+- Open posed sub-problems now live on CORPUS entries (owners: L527 front ×4,
+  g1 ×2, g2p ×1) rather than only in this ledger.
+- Standing unconsumed shelf (unchanged): carry_capacity_bz + hkrs retrieval
+  buys (research/g1 queue); 24.16 aim candidate: narrow adversarial-audit
+  fan-out on the tracking-dictionary derivation + the repaired
+  chain-discharge argument IF the L527 front has not adopted by 24.16
+  PREPARE's read.
