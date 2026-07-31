@@ -2,11 +2,11 @@
 name: state
 desc: |
   Present verification state for the six-lot corner pool: the frozen pin,
-  isolation invariant, delivered lot, and next docket item.
+  isolation invariant, delivered lots, and next docket item.
 tags: []
 sources: []
 created: 2026-07-31T01:34:35Z
-updated: 2026-07-31T01:34:35Z
+updated: 2026-07-31T04:40:00Z
 ---
 
 # state
@@ -18,7 +18,7 @@ The verifier is blind and unsubscribed. Its immutable merge-base against
 the node-local `git archive` extraction. The sole live read is the parent
 branch's committed `math/lemmas.md` for dependency standing.
 
-Two lots are filed, both refuted-as-stated, both with survivors named.
+Four lots are filed, all refuted-as-stated, all with survivors named.
 Lot 1 (L619): mathematical budget and mod-4 clauses survive the independent
 exact attacks; the refutation is the narrow vacuous landing-time evidence row
 (`last_odd` defined as the maximum, then searched after — no input can fail
@@ -30,10 +30,29 @@ refutation is Lemma D's identification of the finite m=92 family (at most
 r_max^91·|I| truncation bound (all-(5,2) counter-witness, c_k92 < 3 <
 1995/601), the horn-2 P(n) floor's reversed subset premise (n=4
 countermodel), and four evidence engines that accept false-content mutations
-with exit 0. Reports and harnesses live under this node's `report/`,
-`harness/lot1_l619/` (8 controls), and `harness/lot2_block_compression/`
-(8 controls, 6 adjudicated legs).
+with exit 0. Lot 3 (signed_residual_carry): the exact lift, two-branch
+dynamics, grammar injectivity with binomial cardinality, block event map,
+corner anchor, both supplied facts, and the demand-only sign scope survive;
+the refutation is the evidence coverage gates (zeroed prefix/closure
+inventories, 14/15 twin representatives, and a doubled printed count all
+reach the terminal pass with exit 0; the bad_v2 row checks denominator
+parity, not the promised first-even valuation). Lot 4 (demand_set): theorem
+(D), identities (1)–(9) including the H_d determinant decision, the finite
+110-level certificate with independently re-certified CF digits, and the
+sign-scope fence all survive; the refutation is the title/H1 assigning the
+three-clause theorem to DE(b) while the body assigns it to DE_sel and drops
+CP from DE_b, the dangling `average_failure_and_correction.md` citation
+(absent from the whole frozen tree), and ten false-content mutations
+accepted with exit 0 by the two advertised evidence engines (four source,
+six payload). Reports and harnesses live under this node's `report/` and
+`harness/lot1_l619/` (8 controls), `harness/lot2_block_compression/`
+(8 controls, 6 adjudicated legs), `harness/lot3_signed_residual_carry/`
+(14 controls), `harness/lot4_demand_set/` (12 verifier controls, 7 author
+controls, 16-case engine screen).
 
-The next unopened docket item is lot 3, the signed residual-carry first
-lemma (`signed_residual_carry`). Lots 4–6 follow in binding order. The
-pool-4 report remains unread until the corner re-scope batch.
+The next unopened docket item is lot 5, the HR pair
+(`hr_geometric_gap.md`: the ladder-growth reframing with sharp c_φ, the
+geometric-gap closed form, §(E)'s norm-bound theorem, and the crossover
+localization; evidence `hr_geometric_gap.py` and `norm_bound_check.py`).
+Lot 6 (the corner re-scope batch) follows; the pool-4 report remains unread
+until then.

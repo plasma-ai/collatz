@@ -229,3 +229,94 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T04:32:41Z — 77.4
+
+**Central product:** the lot 4 (demand_set package) verdict-bearing section of
+`report/report.md` (§Lot 4, verdict **refuted-as-stated**) plus the preserved
+harness (`harness/lot4_demand_set/`, 8 attack legs, 12 verifier controls, 16
+engine-screen mutations) and the updated independence section (including the
+77.4 dead-predecessor quarantine note).
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+**Load-bearing witnesses reproduced by my own independent means (not the
+harness's mutation code), all under `tmp/audit/lot4/`:**
+
+- Title/body nomenclature: my own reads of the frozen bytes confirm
+  `demand_set.md:3,25` say "for DE(b): HR, WR, CP exactly" while `:94-99`
+  define DE_b as the W-question and `:125-130` say "Likewise DE_b(J) is
+  obtained by dropping CP."
+- Dangling citation: my own `find`/`grep` over the ENTIRE frozen tree —
+  zero files matching `average_failure*`; the only mention of the name is
+  the citing sentence itself (`demand_set.md:42-44`).
+- Source acceptances: my own `sed` mutations on fresh copies —
+  `range(8, 118)` → `range(8, 117)` (109 levels) and
+  `if activation(p, r) >= 0` → `if True or ...` (active predicate dropped) —
+  both print `"status": "pass"` with exit 0 from the pristine-interface run.
+- Payload acceptances: my own JSON corruptions —
+  `max_chosen_determinant` 667→9999 and row-0 `active_count` →77 — both
+  accepted by `independent_audit.py` with exit 0 and empty `failures`; its
+  output computes `maximum_selected_determinant` from its own recomputation
+  and never compares the payload's advertised field
+  (`independent_audit.py:267-283`, read by me).
+
+**What I re-ran fresh (judged from printed output):**
+
+- Adjudicating driver at its stated command, my own scratch: exit 0,
+  8 legs, `restatement_findings=2`, `engine_false_content_acceptances=10`
+  (4 source + 6 payload, names identical to the report), verdict line
+  `refuted-as-stated`; every quoted count matches the report exactly
+  (376/110/36,289 theorem-D; 115/252/8,184 HR; 43/145/67 WR; 39/9,722
+  identity-9 with (8,13,12,455,1) and the residue-sensitive witness
+  (4,11,1551,285407,23); CF 140 common digits from 800 terms).
+- `controls.sh` fresh: 12/12 verifier controls fired, each with a
+  discriminating assertion (leg coverage: restatement carrier, two
+  theorem-D bookkeeping breaks, two HR identity breaks, WR coefficient,
+  two identity-9 breaks, two CF breaks, dependency staleness, screen
+  inventory 16≠17).
+- `rerun.sh` fresh: 4 author engines exit 0, regenerated payload
+  BYTE-IDENTICAL to the committed json, quoted carriers match
+  (levels=110 cond3=68 undecided=0 max_d=667 direct=6 min_G=665/8@(6,8)),
+  7/7 author controls fired.
+- Dependency check re-executed myself: `git show main.collatz.g0:math/lemmas.md`
+  at tip `1a6475f4f402b8044b5a38bc4a40260f64daa56f` (matches the report's
+  recorded tip; the parent advanced since lot 3 — live read, sanctioned):
+  L328 proved/ledger-1/no stale mark carrying exactly the CF-denominator
+  interface `q_(k+1) < 360 * q_k^(133/10)` for all k >= 0; L372
+  proved/ledger-1/no stale mark, identification-only role. Matches (e).
+- Gate battery `scripts/test.sh` from the worktree: exit 0,
+  `steward gate battery: all green`.
+
+**Contract checks (frozen verify.md, clause by clause):** (a) restatement in
+the verifier's own words, faithful to the frozen page including the DE_b/DE_sel
+split and the sign-scope fence; (b) canonical + named mode tables itemized;
+(c) three weakest steps re-derived (theorem-D equivalence incl. vacuous
+conditionals; HR/WR constants — I hand-checked 14.3·(8/5) = 572/25 and the
+(7)–(8) assembly; identity (9) incl. prime powers — I hand-checked the
+coprime-to-6 and cross-powering steps at PLAN); (d) strongest attack exhibited
+with witnesses at real line spans, all verified against frozen bytes by my own
+reads (259 range, 266 active predicate, 236–240 known_head prefix pinning only
+18 of 120 digits, 36–50 atanh tail, 525–530 terminal gate keyed only on
+`failures`, 296–347 unchecked payload fields); (e) at the live tip with both
+rows quoted; verdict word spelled in full; repair shape named, never executed;
+no tier asserted.
+
+**Report-killer hunt:** no claimed-but-unexhibitable attack (every witness
+class reproduced by my own independent means above); no leg that passes
+regardless (all 12 verifier controls fire with concrete assertions; the screen
+inventory is itself guarded by a control). The 77.4 stamps are present on all
+execute artifacts; the dead-predecessor quarantine is recorded in independence
+item 9 and nothing from it was adopted.
+
+**Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-input hash — the corpus surface outside the node tree is
+untouched). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

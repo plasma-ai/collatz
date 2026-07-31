@@ -42,6 +42,24 @@
     (the signed-residual summary and consequence sentence only)
 
   No demand-set, HR, or pool-4 report page was opened.
+- Frozen page/code paths read for lot 4:
+
+  - `math/g0_cycles/L372_area1_shell/_index.md` (dependency inventory only)
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/demand_set.md`
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index.md`
+    (the demand-set summary only)
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/_index.md`
+    and `evidence/depth_free/_index.md` (the demand-set descriptions and
+    control contract)
+  - `evidence/depth_free/demand_set_check.py`,
+    `independent_audit.py`, `demand_set_output.json`,
+    `cond3_scope.py`, and `cp_witness_periods.py`
+  - `selector_l328_obstruction.md` (only the attributed
+    \(j^*(10)=950\) sentence)
+
+  The committed JSON was used only as a reproducibility comparator and
+  verifier input; fresh execution supplied the evidence. No
+  `hr_geometric_gap` page or engine and no pool-4 report page was opened.
 - Frozen governing pages read for method only:
   `wiki/anatomy.md`, `helm/orders.md`, `wiki/nodes/verify.md`,
   `wiki/nodes/node_types.md`, `wiki/nodes/node_authoring.md`,
@@ -58,12 +76,14 @@
    `git log --merges main.collatz.g0..HEAD` printed no branch merge commit.
    The next PREPARE, before lot 2, again printed a committed-clean tree, no
    `MERGE_HEAD`, and no branch merge commit. Lot 3's PREPARE repeated all
-   three checks with the same result.
+   three checks with the same result. Lot 4's PREPARE and final EXECUTE
+   isolation sweep again printed an empty tracked-status interval, no
+   `MERGE_HEAD`, and no branch merge commit.
 2. **Merge-base.** The first-iteration baseline and the re-read merge-base were
    both `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`. Lot 2's PREPARE re-read the
    same hash after this node's own lot-1 commit; the cause was outward work
    only and the base remained unmoved. Lot 3's PREPARE again read the same
-   hash.
+   hash. Lot 4's final sweep again printed the same merge-base.
 3. **Pin resolution.** The mission pin
    `95fc8d11302a29f2171f09b9a0c0d9e8fedb5c4d` resolved as a commit whose sole
    parent is the merge-base above. The older profile pin
@@ -76,17 +96,28 @@
    PLAN recorded the mandatory state as empty, and EXECUTE re-ran
    `fractal radio subs --json`, which printed `[]`. Nothing was unsubscribed
    because no row existed. Lot 2's PREPARE and EXECUTE again printed an empty
-   table. Lot 3's PREPARE and EXECUTE again printed `[]`. No subscription was
-   added.
+   table. Lot 3's PREPARE and EXECUTE again printed `[]`. Lot 4's PREPARE,
+   opening EXECUTE check, and final sweep all printed `[]`. No subscription
+   was added.
 6. **Inbox.** PREPARE and PLAN recorded zero arrivals. EXECUTE's passive
    `fractal radio messages --json` listing printed `[]` and
-   `0 unread (0 total)`. Lots 2 and 3 repeated the same passive result. Arrival
-   UUID log: none. No inbox message was opened, replied to, or acted on.
+   `0 unread (0 total)`. Lots 2 and 3 repeated the same passive result. Lot 4's
+   opening and final passive listings again printed `0 unread (0 total)` and
+   `[]`. Arrival UUID log: none. No inbox message was opened, replied to, or
+   acted on.
 7. **No integration.** No merge, pull, fetch, push, or checkout of another
    branch occurred. Parent movement was observed only through the sanctioned
    read-only ledger query.
 8. **Anchoring control.** The pool-4 first-cycle report was not read. No author
    plan, memory, or sibling report informed this verdict.
+9. **Current-stamp predecessor.** EXECUTE found a `77.4` record and partial
+   lot-4 harness left by a dead predecessor. Its record stamp and file
+   inventory were inspected only to identify the collision, then the whole
+   surface was moved intact under
+   `tmp/execute/prev/predecessor_77_4_20260731T040430Z/`. No source file,
+   result, or classification was copied. The frozen tree was re-extracted,
+   the harness was recreated from blank paths, and every mathematical,
+   mutation, author-control, and dependency result was rerun before use.
 
 ## Lot 1 — L619 corner-prefix budget exclusion (second cycle)
 
@@ -816,39 +847,254 @@ that computes \(v_2\) of each common-denominator numerator and compares it with
 the first even position (with the \(e=0\) boundary explicit). The mathematical
 page and its demand-only sign fence need no change on the evidence here.
 
-## Lot 4 — demand_set (DE(b) = HR ∧ WR ∧ CP)
+## Lot 4 — demand_set (DE_sel = HR ∧ WR ∧ CP; pinned title says DE(b))
 
 ### (a) Claim restated
 
-PENDING — not read in this pass.
+For \(\alpha=\log_2 3\), let \(p_i/q_i\) be its continued-fraction
+convergents and \(D_i=2^{p_i}-3^{q_i}\). At level \(j\ge8\), a depth
+\(3\le r\le j-2\) is active when
+\[
+N_r=p_{r+1}-3p_r-21\ge0.
+\]
+The nested depth sets successively impose
+\[
+\begin{aligned}
+G(r,j)&:\ q_j>2^{j-r+1},\\
+W(r,j)&:\ 2^{N_r}q_{r+1}^4>
+  \bigl(q_j(q_j+q_{j+1})9^{j-r-2}\bigr)^4,\\
+C(r,j)&:\ \gcd(D_r,D_j)=1.
+\end{aligned}
+\]
+Thus \({\cal A}_j\supseteq{\cal G}_j\supseteq{\cal W}_j
+\supseteq{\cal C}_j\).
+
+The body distinguishes two questions. \(DE_b(J)\) asks that
+\({\cal W}_j\ne\varnothing\) at every Cond\(_3\)-failing
+\(j\ge J\); full selector availability \(DE_{\rm sel}(J)\) asks that
+\({\cal C}_j\ne\varnothing\). It defines:
+
+- HR: the greatest active depth satisfies \(G\);
+- WR: if HR holds, \({\cal W}_j\ne\varnothing\);
+- CP: if \({\cal W}_j\ne\varnothing\), then
+  \({\cal C}_j\ne\varnothing\).
+
+The mathematical theorem is
+\[
+DE_{\rm sel}(J)\iff
+(\forall j\in{\cal U}_J)\,[HR(j)\wedge WR(j)\wedge CP(j)],
+\]
+while \(DE_b\) is the same bookkeeping statement with CP dropped. The page
+then gives the activation and normalized-continuant identities (1)–(6), the
+window-expiration bounds (7)–(8), and the exact conductor identity
+\[
+\gcd(D_r,D_j)=
+\gcd\!\left(H_d,D_r\bmod H_d,D_j\bmod H_d\right),\qquad
+H_d=\gcd(2^d-1,3^d-1),
+\]
+where \(d=|p_rq_j-p_jq_r|\).
+
+The finite claim is that every \(8\le j\le117\), not merely the 68
+Cond\(_3\)-failing levels, has a \(W/G/\)coprime depth; the largest chosen
+determinant is 667 and the minimum last-active \(G\)-ratio is
+\(665/8\) at \((r,j)=(6,8)\). The asymptotic demand remains open. The sign
+section claims only hypothesis supply: it does not turn sign-neutral CF
+arithmetic into an area-3 exclusion.
+
+The pinned title and H1 instead call the three-clause theorem a theorem “for
+DE(b).” That is not the theorem the body's definitions state, and it is an
+audited surface rather than a harmless alternate notation.
 
 ### (b) Item-by-item audit verdict
 
-PENDING.
+| Canonical mode | Verdict |
+| --- | --- |
+| “Almost all” upgraded to “all” | **Not present in the mathematical body.** The finite range and the still-open asymptotic demand are separated explicitly. |
+| Induction presupposes termination | **Not applicable.** The arguments are finite recurrences and set bookkeeping. |
+| Probabilistic/averaging heuristic presented as proof | **Avoided.** The page rejects the arithmetic-average surrogate and uses exact continuants. |
+| Circular use of a Collatz-equivalent statement | **Not present.** The page supplies hypotheses to a selector theorem it explicitly does not re-prove. |
+| Exceptional sets dropped from density arguments | **Not applicable.** The quantified inventory is the named Cond\(_3\)-failure set; the finite engine checks the larger full range. |
+| 2-adic conjugacy misuse | **Not present.** Identity (9) is an ordinary modular prime-power argument. |
+| Finite verification cited beyond base coverage | **Avoided in prose.** The finite certificate is stated only for \(8\le j\le117\), and the asymptotic clauses remain open. The primary engine nevertheless accepts a 109-level source mutation, so its reproducibility gate does not enforce that scope. |
+| Relaxed/averaged system substituted for the actual object | **Not present.** Raw integer \(W,G,C\) predicates drive the theorem and certificate. |
+
+| Named pattern | Verdict |
+| --- | --- |
+| Model-class transport instead of entailment | **Not applicable.** |
+| Infinite-family uniformity from finitely many instances | **Avoided.** Symbolic identities are separated from the finite certificate; L328 supplies the one all-\(j\) Cond\(_3\) implication. |
+| Consequence sentences are claim surfaces | **Partly refuted.** The all-2 expiration, post-certificate split, exact counts, and sign-only scope survived. The title/H1's DE(b) identification conflicts with the body, and the promised exact-witness file is absent. |
+| Sequence quantifiers carry inventory bounds | **Present.** \(j\), \(r\), \({\cal U}_J\), and the finite interval are explicit. |
+| Reproducibility notes are claims | **Refuted.** The named witness file does not exist; the primary and second engines accept concrete false-content mutations while retaining exit 0. |
+| Verdict words spelled in full | **Observed here.** |
+| Certified-bracket functions fail loudly | **No cap exhaustion occurs, but the evidence gate is defective.** Halving the author’s stated positive tail bound—making the enclosure proof invalid—still produces exit 0 in both author engines because the coincident digits remain unchanged. |
+| Harness leg with no failing input is decoration | **Found for advertised payload fields.** The second implementation ignores six mutated fields and exits 0: active count, maximum determinant, a Cond\(_3\) row label, undecided-W inventory, direct-gcd row, and minimum-\(G\) ratio. |
+
+The dedupe-before-testing discipline is not applicable. The neighbouring
+evidence-tests-its-own-clauses discipline fails at the exact mutations in (d).
+The rung label “candidate proof awaiting adversarial audit” is conservative.
+The author `independent_audit.py` is honestly a code-separated second
+implementation over the payload, but it shares the primary atanh route and is
+not a structurally disjoint verification leg.
 
 ### (c) Weakest steps re-derived
 
-PENDING.
+1. **Theorem (D), including vacuous conditionals.** Since \(G(r,j)\) is
+   upward-monotone in \(r\), \({\cal G}_j\ne\varnothing\) iff the greatest
+   active depth satisfies \(G\), which is HR. Under HR, WR is equivalent to
+   \({\cal W}_j\ne\varnothing\); once that set is nonempty, CP is equivalent
+   to \({\cal C}_j\ne\varnothing\). Conversely, any element of
+   \({\cal C}_j\) lies in \(W\subseteq G\subseteq A\), forces HR by
+   monotonicity, and makes both material conditionals true. The verifier
+   exhausted 376 ordered nested-set systems—including vacuous cases—and
+   checked 36,289 actual monotonicity pairs at all 110 levels. Dropping CP
+   gives exactly the \(DE_b\) equivalence. Since all levels 8–117 have a
+   coprime witness, both truth values of the tail give
+   \(DE_{\rm sel}(8)\iff{\mathfrak D}(118)\).
+2. **HR and WR constants.** The CF recurrence gives
+   \[
+   N_r=(a_{r+1}-3)p_r+p_{r-1}-21.
+   \]
+   With \(h=r+1,\ t=j-r-1\), \(G(r,j)\) is
+   \(q_j/2^t>4\), and division of
+   \(q_{h+s}=a_{h+s}q_{h+s-1}+q_{h+s-2}\) by \(2^s\) gives the
+   \(1/4\)-recurrence (3). The all-1 specialization gives
+   \(F_{t+1}q_h+F_tq_{h-1}\), while positive recurrence coefficients make it
+   the minimum over every \(\{1,2\}^t\) word. Independent exact checks covered
+   115 activation rows, 252 recurrence rows, and 8,184 such words, recovering
+   \(c_\varphi=3.270559453959\ldots\). For WR,
+   \(14.3(8/5)=572/25\); substituting the low-run bound into the single L328
+   use yields (7), and multiplying by four yields (8). Exact exponent
+   comparisons checked 145 low-run rows and 67 instances where (8) fires.
+3. **Identity (9), including prime powers.** Every \(D_i\) is odd and nonzero
+   modulo 3, so a common prime power is invertible modulo 6. From
+   \(2^{p_r}\equiv3^{q_r}\) and
+   \(2^{p_j}\equiv3^{q_j}\), cross-powering and cancellation give both
+   \(2^d\equiv1\) and \(3^d\equiv1\); hence the common prime power divides
+   \(H_d\). The reverse containment is immediate from the three-way gcd.
+   This proof uses convergents only to ensure \(d>0\). Direct construction
+   agreed for all 39 pairs with \(8\le j\le13\) and for 9,722 bounded
+   non-convergent exponent pairs. It reproduced
+   \((8,13,d,H_d,\gcd)=(8,13,12,455,1)\) and found the residue-sensitive
+   witness \((r,j,d,H_d,\gcd)=(4,11,1551,285407,23)\).
 
 ### (d) Strongest attack and outcome
 
-PENDING.
+The strongest mathematical attacks failed. A fresh implementation of the
+nested sets found a coprime witness at every level. The HR and WR identities
+survived exact boundary, recurrence, coefficient, and expiration checks.
+Identity (9) survived direct construction and a non-convergent generality box.
+A structurally disjoint CF computation used the Mercator series for
+\(\ln2\) and the alternating series for \(\ln(3/2)\), with different tail
+theorems from the author's two positive atanh series; its rational interval
+certified 140 common digits and matched all 120 used digits.
+
+The as-stated and evidence attacks succeeded:
+
+- `demand_set.md:3,25` assign HR∧WR∧CP to DE(b), while
+  `:94-99,125-130` assign it to \(DE_{\rm sel}\) and explicitly drop CP from
+  \(DE_b\).
+- `demand_set.md:42-44` promises the exact average counter-witness and
+  correction in `average_failure_and_correction.md`; an exhaustive filename
+  search over the entire frozen commit found no such file.
+- On disposable copies of `demand_set_check.py`, four false-content mutations
+  still exited 0: line 259's range changed to 109 levels; line 266's
+  \(N_r\ge0\) active predicate removed; a wrong digit inserted after lines
+  236–237; and lines 36–50's certified upper-tail allowance halved. The
+  second implementation rejected the range and digit corruptions but accepted
+  the dropped-active and invalid-tail cases.
+- On corrupted payload copies, `independent_audit.py:145-195,267-283`
+  rejected a wrong CF digit, missing chosen depth, wrong chosen determinant,
+  and missing row, but exited 0 after each of six false fields generated at
+  `demand_set_check.py:296-347`: wrong active count, wrong maximum chosen
+  determinant, a deleted Cond\(_3\)-failure row label, a fake undecided-W
+  entry, a wrong direct-gcd cross-check, and a wrong minimum-\(G\) ratio.
+
+All sixteen mutations and their exit classifications are preserved in
+`engine_screening.py`; these findings refute coverage and reproducibility
+claims, not the surviving theorem (D), constants, finite witnesses, or
+identity (9).
 
 ### (e) Dependency check
 
-PENDING.
+The one sanctioned live read was
+`git show main.collatz.g0:math/lemmas.md` at parent tip
+`1a6475f4f402b8044b5a38bc4a40260f64daa56f`.
+
+- L328 was `proved`, recorded standing 1, with no stale mark, and carried
+  exactly \(q_{k+1}<360q_k^{133/10}\) for all \(k\ge0\). This is the sole
+  load-bearing external premise, used in (7)–(8) and the all-\(j\)
+  Cond\(_3\) scope fact.
+- L372 was `proved`, recorded standing 1, with no stale mark. Here it is the
+  door owner and sign-site/identification context, not a premise of theorem
+  (D).
+
+The frozen L372 card declares only `depends_on: [L328]`. There is no
+batch-internal premise, so lots 1–3 are not credited as support.
 
 ### Audit checklist
 
-PENDING.
+All canonical and named modes are itemized in (b). The mathematical theorem,
+finite witnesses, exact constants, determinant identity, and sign-scope fence
+survived. The exact adverse findings are the title/body mismatch, missing
+promised artifact, and false-content acceptance. No planned clause,
+source/payload mutation, author control, dependency row, or independent digit
+check was silently dropped.
 
 ### Harness and legs
 
-PENDING.
+Preserved under
+`.fractal/main.collatz.g0.verify_corner_pool7/harness/lot4_demand_set/`:
+
+- `restatement_fidelity.py`, `theorem_d_equivalence.py`,
+  `hr_identities.py`, `wr_expiration.py`, `identity9_cp.py`,
+  `cf_digits_independent.py`, `engine_screening.py`, and
+  `dependency_inventory.py`;
+- `exact_common.py`, `dependency_snapshot.tsv`, `rerun.sh`, `audit.py`,
+  `controls.py`, `controls.sh`, and `requirements.lock`.
+
+Re-run:
+
+```sh
+PYTHON=/path/to/python3 bash .fractal/main.collatz.g0.verify_corner_pool7/harness/lot4_demand_set/rerun.sh
+PYTHONPATH=.fractal/main.collatz.g0.verify_corner_pool7/harness/lot4_demand_set \
+  /path/to/python3 .fractal/main.collatz.g0.verify_corner_pool7/harness/lot4_demand_set/audit.py \
+  --root .fractal/main.collatz.g0.verify_corner_pool7/tmp/frozen \
+  --scratch /tmp/lot4_audit
+PYTHON=/path/to/python3 bash .fractal/main.collatz.g0.verify_corner_pool7/harness/lot4_demand_set/controls.sh
+```
+
+The fresh author rerun printed four clean engines, byte-identical regenerated
+payload, and all seven author controls firing. The adjudicating driver printed
+all eight attack legs, two restatement findings, and ten false-content
+acceptances. All twelve verifier-leg controls fired. The CF route is
+structurally disjoint for the series identities, tail bounds, and
+implementation; agreement on all 120 exact digits cannot share the author's
+two-atanh bug class.
 
 ### Verdict
 
-PENDING.
+**refuted-as-stated.**
+
+The mathematical theorem correctly belongs to \(DE_{\rm sel}\), with the
+drop-CP form belonging to \(DE_b\); theorem (D), identities (1)–(9), the exact
+finite certificate, and the restrained sign-site statement survived. The
+exact refutation witnesses are the frozen title/body sites
+`demand_set.md:3,25,94-99,125-130`, the missing-target citation at
+`:42-44`, and the accepted false-content mutations at
+`demand_set_check.py:36-50,236-240,259,266,296-347,525-530` and
+`independent_audit.py:145-195,267-283`, instantiated by the preserved
+`engine_screening.py`.
+
+**Repair shape.** Rename the title, H1, and checker docstring to identify the
+three-clause theorem as \(DE_{\rm sel}\), while keeping the body's explicit
+drop-CP \(DE_b\) form. Either add the promised
+`average_failure_and_correction.md` with its executable witness or remove the
+promise and inline the exact witness. Make the primary range, active inventory,
+all 120 certified digits, and every quoted summary carrier exit-determining;
+bind the returned atanh upper width to the proved tail formula. Either validate
+all payload fields in the second implementation or narrow its advertised scope
+and remove unchecked carriers. Re-run the mutation inventory after repair; no
+change to the surviving mathematical formulas is indicated by this audit.
 
 ## Lot 5 — hr_geometric_gap (HR pair)
 
@@ -920,22 +1166,26 @@ PENDING.
 
 ## Verification ordering and batch-internal citations
 
-The binding order is lots 1 through 6. Lots 1, 2, and 3 were audited in that
+The binding order is lots 1 through 6. Lots 1, 2, 3, and 4 were audited in that
 order and none uses a later lot as support. Lot 2 does not credit lot 1 as a
 passing premise: its narrow reading re-derives the needed block-boundary
 inequality from Lemma A, while its literal-dependency reading records lot 1's
-failed batch standing. Lot 3 consumes no batch-internal premise. Lots 4–6
-remain unread and unadjudicated. No
-batch-internal citation has been credited at candidate standing.
+failed batch standing. Lot 3 consumes no batch-internal premise. Lot 4
+consumes only external L328 and does not credit an earlier docket lot.
+Lots 5–6 remain unread and unadjudicated. No batch-internal citation has been
+credited at candidate standing.
 
 ## Debts (staged-but-unrun checks, named exactly)
 
-No lot-1, lot-2, or lot-3 check was staged and silently dropped. The repaired lot-1
-audit and all eight controls were run and their printed outputs read. For lot
-2, all nine frozen-engine invocations (eight engines), the extraction carrier,
-all six independent adjudication legs, and all eight verifier controls were
-run and their printed outputs read. For lot 3, the frozen engine, all six
-independent mathematical/scope legs, all three fence legs, all four accepted
-author-coverage mutations, and all fourteen verifier controls were run and
-their printed outputs read. Lots 4–6 are the remaining mission docket,
-expressly outside this one-lot EXECUTE pass, not hidden check debt.
+No lot-1, lot-2, lot-3, or lot-4 check was staged and silently dropped. The
+repaired lot-1 audit and all eight controls were run and their printed outputs
+read. For lot 2, all nine frozen-engine invocations (eight engines), the
+extraction carrier, all six independent adjudication legs, and all eight
+verifier controls were run and their printed outputs read. For lot 3, the
+frozen engine, all six independent mathematical/scope legs, all three fence
+legs, all four accepted author-coverage mutations, and all fourteen verifier
+controls were run and their printed outputs read. For lot 4, all four scoped
+frozen engines, seven author controls, eight adjudicating legs, sixteen
+source/payload mutations, and twelve verifier controls were run and their
+printed outputs read. Lots 5–6 are the remaining mission docket, expressly
+outside this one-lot EXECUTE pass, not hidden check debt.
