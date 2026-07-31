@@ -2283,3 +2283,44 @@ recorded fit is width ~4–5.
 | 20.14 cut: Sturmian/Hecke–Mahler retrievals | the S3 stratum shelf | dead-at-plan — S3 VACUOUS against H1 (bounded runs vs unbounded-run demand; perron strata map) | n/a | | | plan record |
 | 20.14 cut: znumber probe | the staged znumber item | dead-at-plan — GATED on docket-#8 s4 (standing gate, not a new verdict) | n/a | docket-#8 s4 repair lands | | plan record |
 | 20.14 cut: one-variable Mahler orbit-series retrieval | raw Liouville truncation on T=(d) systems | dead-at-plan — truncation-dead (perron boundary law); live entries are the k-regular and several-variable lanes | n/a | | | plan record |
+
+## Reconciliation (130.1 PREPARE — the parent 3.17/3.18 wave absorbed; redeploy, fresh run 130)
+
+Merge `2bb4abfe` (PRE_MERGE `21b9d3a1`): the parent's 3.17 iteration +
+3.18 census, carrying the root 1.20/1.21 filing wave. Additive marks
+(grades untouched; grading stays REVIEW's):
+
+- **20.14 debt rows (all 8): standing directive unchanged** — the
+  relaunch clears them this iteration at width 4–5 (the 93.5
+  post-mortem's recorded fit; priority 1, 2, 5, 8, 4; angles 3/6/7
+  queue). NEW consumer evidence from the merge: the sponsor-armed
+  `L527/doors/digit_forcing` names a 2-adic finiteness principle
+  (Strassmann/Mahler) on the explicit lacunary series for ν(w*) as one
+  of its two live shapes — bears directly on debt rows
+  tschakaloff_padic_print, qseries_measure_exponent, and
+  integer_exclusion_genre (the Strassmann genre now has a named door
+  instance to serve; PLAN threads it into the briefs' consumption
+  paths).
+- **theta filing-debt-aligned rows (20.12 trio + 20.13
+  school_frontier_facts): fold ACTIVATED** — the owner's 3.17 REVIEW
+  repairs merged (the ramp lead's freeze text is gone from
+  `L527/leads/tschakaloff_ramp_seed_irrationality`). Per the recorded
+  terms the fold is the first slot of the first armed iteration after
+  the repairs merge — this iteration's REVIEW.
+- **Corpus-record reconciliation**: 8 root-scout routes merged onto the
+  L527 map (afs_tape_dichotomy, sunit_alignment_bridge,
+  m_transport_lemma, unified_pin_lemma, transparent_collaboration_lemma,
+  complexity_amplification_floor, chain_discharge_theorem,
+  fixed_point_return_composition), NEW leads
+  digit_forcing_alignment_bridge and w_r_rent_witness, extended
+  event_stream_cap — all oriented state, none this scout's filings, no
+  duplicate-slug filing debt found against this ledger's rows.
+- **Ledger moves**: L577/L578/L579 → tier 1; L647 tier 1; L690/L691/L692
+  minted tier 0 (keyhole ladder vocabulary, digit-forcing-adjacent);
+  L601 tier 0 stands. No row this ledger consumes moved DOWN; no
+  refuted-row repairs touching graded leads.
+- **Registry note**: budgets are per-run — run 93 closed $537.20
+  recorded + 1 NULL step (the killed fan-out's unrecorded burn, order
+  $60–120: the flag rides all whole-tranche arithmetic until priced);
+  run 130 arm $1025, ~$1023 remaining at this seat. GO verdict in
+  `tmp/prepare_deltas.md`.

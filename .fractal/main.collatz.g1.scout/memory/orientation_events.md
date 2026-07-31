@@ -16,6 +16,18 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 130.1 — canon paragraph names `memory/state.md`; this node has no such file
+
+The 00-PREPARE order-of-acts paragraph (adopted at the operator
+pause-window deploy, e468ccb9/21b9d3a1) makes "read `memory/state.md`'s
+standing rules" act (1). This node's memory contains no `state.md` and
+never has — the index names only `leads.md` and `orientation_events.md`.
+Act (1) was satisfied from the memory index + this log's head; the
+order (memory before `fractal node list` before any merge git) was
+honored. Canon-revision evidence for the operator: the paragraph's file
+name should either be node-generic ("the node's memory root") or the
+seed should scaffold a `state.md`. Not a blocker; no re-pin.
+
 ## 93.5 — 20.14 FAN-OUT KILLED AT SEAT END: zero reports, the width-vs-envelope retune datum
 
 The first armed fan-out after the re-arm died to the seat envelope,
