@@ -1,0 +1,116 @@
+{
+  "schema": "rooted-growth-certificate-v2",
+  "certificates": [
+    {
+      "name": "beam-control-V1",
+      "V": 1,
+      "n": 5173193,
+      "expected_bitlength": 23,
+      "expected_convergence_clock": 151,
+      "expected_post_tape": [
+        [35, 11, 4],
+        [50, 4, 10]
+      ]
+    },
+    {
+      "name": "settled-table-V13",
+      "V": 13,
+      "n": 173715739,
+      "expected_bitlength": 28,
+      "expected_convergence_clock": 221,
+      "expected_post_tape": [
+        [28, 8, 25],
+        [37, 9, 17]
+      ]
+    },
+    {
+      "name": "settled-table-V19",
+      "V": 19,
+      "n": 41308974939,
+      "expected_bitlength": 36,
+      "expected_convergence_clock": 427,
+      "expected_post_tape": [
+        [36, 10, 26],
+        [48, 10, 22]
+      ]
+    },
+    {
+      "name": "new-rooted-V22",
+      "V": 22,
+      "n": 30877535909344329,
+      "expected_bitlength": 55,
+      "expected_convergence_clock": 540,
+      "expected_post_tape": [
+        [56, 9, 25],
+        [66, 9, 25]
+      ],
+      "rooted_path": {
+        "reverse_depth": 56,
+        "prefix_parities": "10111001110000011111001010101101111111111111111111111110",
+        "root": 15629112661806311935,
+        "design_parities": "111111111011111111101111111110",
+        "root_modulus_bits": 30,
+        "root_residue": 159803903,
+        "root_parameter": 14555745443,
+        "expected_odd_edges": 41,
+        "expected_floor_log3_root": 40,
+        "expected_root_targets": [
+          [0, 9, 25],
+          [10, 9, 25]
+        ]
+      }
+    },
+    {
+      "name": "same-rooted-witness-V24",
+      "V": 24,
+      "n": 30877535909344329,
+      "expected_bitlength": 55,
+      "expected_convergence_clock": 540,
+      "expected_post_tape": [
+        [56, 9, 25],
+        [66, 9, 25]
+      ],
+      "rooted_path": {
+        "reverse_depth": 56,
+        "prefix_parities": "10111001110000011111001010101101111111111111111111111110",
+        "root": 15629112661806311935,
+        "design_parities": "111111111011111111101111111110",
+        "root_modulus_bits": 30,
+        "root_residue": 159803903,
+        "root_parameter": 14555745443,
+        "expected_odd_edges": 41,
+        "expected_floor_log3_root": 40,
+        "expected_root_targets": [
+          [0, 9, 25],
+          [10, 9, 25]
+        ]
+      }
+    },
+    {
+      "name": "new-rooted-V25",
+      "V": 25,
+      "n": 1023186548584017913,
+      "expected_bitlength": 60,
+      "expected_convergence_clock": 377,
+      "expected_post_tape": [
+        [60, 10, 28],
+        [71, 10, 28]
+      ],
+      "rooted_path": {
+        "reverse_depth": 60,
+        "prefix_parities": "101101101101000101111101000101110111111111111111111111111100",
+        "root": 873957452025164307455,
+        "design_parities": "111111111101111111111011111111110",
+        "root_modulus_bits": 33,
+        "root_residue": 4788427775,
+        "root_parameter": 101742038040,
+        "expected_odd_edges": 44,
+        "expected_floor_log3_root": 43,
+        "expected_root_targets": [
+          [0, 10, 28],
+          [11, 10, 28]
+        ]
+      }
+    }
+  ]
+}

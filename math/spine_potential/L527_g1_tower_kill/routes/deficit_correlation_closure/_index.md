@@ -279,6 +279,17 @@ merely-unbounded depths.
   second steering coordinate for constructions outside the Mersenne
   family.
 
+- Frontier reconciliation: the exact integer witnesses on
+  [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
+  (least-witness frontier, exhaustive envelope through 2.32·10^11) and
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]
+  (rooted witnesses through threshold 25; V = 26 first unresolved)
+  supersede this page's constructed V = 5 and V = 7 witnesses as the
+  supply frontier of record. The rooted instrument this route names is
+  built on the latter lead, where the width identity and freeze theorem
+  re-pose its growth demand as a positive pass-density demand: the
+  guarded rooted reverse tree provably freezes at the first probed root.
+
 ## Owner's grade (the owning front)
 
 **ADOPTED (owner's pass) — pivot-serving.** The fusion is the route's

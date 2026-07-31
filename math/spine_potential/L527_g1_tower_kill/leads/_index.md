@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T03:12:34Z
+updated: 2026-07-31T07:59:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -290,6 +290,16 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
+exact witnesses settle every threshold through 25; K-path turns a
+safe rooted reverse path below 2^h into two post-tape compliant pd
+anchors; K-count gives the exact binomial count needed to force such
+a path.  The exit-register, ternary-digit-loss, and one-sided
+saturation obstructions pin the missing guarded three-lift theorem,
+and the width identity with the freeze theorem re-poses it as a
+positive pass-density demand: the guarded rooted reverse tree
+provably freezes at the probed root.  Tier 0 throughout.
+
 [[spine_potential/L527_g1_tower_kill/leads/single_sided_supply_channel/_index|single_sided_supply_channel/]]: The supply side's only surviving channel is single-sided: L610's bank
 escape eliminates the two-sided face of the rank-1 door's injection (b)
 from divergence alone (bounded-bank pairs stop, after an explicit count),
@@ -435,6 +445,12 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
+weld demand (candidate proof), correcting the non-complete
+all-anchors-pd block grammar; the exact linear deficit demand on that
+special subgrammar; the Mersenne-tail cost obstruction; and exact
+integer witnesses through threshold 21. Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
 and positive-density grammar conditioning evade the block-support

@@ -181,6 +181,14 @@ the next instrument should be designed against it.
   collapse recorded there: CG(V) ⟺ threshold clause), and the
   quantifier's finite slices are realizable link-by-link except at
   exactly one place.
+- The k = 2 frontier of record lives on
+  [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
+  (the complete finite certificate, the demand laws, the exhaustive
+  least-witness frontier) and
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]
+  (exact rooted witnesses through threshold 25, the rooted-path
+  implications, and the count-to-size crossing naming the exact count
+  needed to cross the tape horizon).
 - Novelty honesty: v_2(9^t − 1) = 3 + v_2(t) and the cyclic structure of
   units mod 2^m are classical; Theorem W's assembly (steered exit depth ⟹
   per-V compliant whole-history entry on a zero-prelude family) is
