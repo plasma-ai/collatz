@@ -2,9 +2,9 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed to a $1300 cap (fourth re-arm, radio
-  1161, +$300); the graded-lead ledger carried forward
-  terminal-clean.
+  tranche state: re-armed to a $1740 cap (fifth re-arm, inbox
+  95BED2A3, +$440 = 4 priced iterations, reserve $70); the
+  graded-lead ledger carried forward terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -12,6 +12,27 @@ updated: 2026-07-29T15:16:23Z
 # calibration
 
 ## Probe-first (no-launch) iteration shape — recorded
+
+- SEVENTH recording (NEWEST; price probe-first-with-heavy-filing from
+  this), three-item parent-docket queue (c'(tau) exact census with
+  deepening to 1e11/depth-70; j<=14 gap-weighted census with
+  independent witness replay; YAH stage-(b) schema with four
+  deepening pushes to a 223-rule compact typed system + bridge
+  analysis): EXPERIMENT line ~$11.3 — the survivor-deepening pushes
+  ride INSIDE the line and produce a large artifact set (60+ files,
+  28 filed). Front line: PREPARE ~4.0 + SYNC ~0.7 + PLAN ~3.7 +
+  SURVEY (no launch; verify + two pre-flights) ~3.4 ≈ $11.8 through
+  SURVEY. REVIEW carried 1 executed fold + 1 already-filed check + 3
+  route-page record blocks + 3 evidence filings (40 files copied) +
+  ~20 lint repairs (desc fills on adopted files, desc trims, index
+  bodies) ≈ $12-16 — when a probe pass lands a big artifact set, the
+  FILING tail is the heavy line, and the adopted-file desc debt
+  (every .md copied into evidence/ needs a desc) is a predictable
+  ~$2-3 surcharge to price in. Whole shape projection ≈ $48-52
+  all-in (final at COMMIT). Verdict-shape lesson: pointing the seat
+  at route pages whose probes pre-register their own
+  interpretation (the demotion branch, the kill classifier) makes
+  REVIEW grading near-mechanical — keep specs on route pages.
 
 - SIXTH recording (NEWEST; price probe-first from this), four-item
   carried queue (certified tower factorization probe with Pocklington

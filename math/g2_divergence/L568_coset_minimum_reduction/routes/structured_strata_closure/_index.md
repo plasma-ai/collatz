@@ -5,27 +5,32 @@ desc: |
   events with 2-3-smooth Bezout cofactor reduce, after chain dedup,
   to an exact dimension-2 product inequality whose proper subspaces
   are precisely the class = maximal-run = one-chain-head quotient
-  verified exhaustively at the base rungs, so the quantitative
-  Subspace count caps the smooth stratum rung-uniformly with no
-  order or factoring input.  Two named bridge obligations remain.
-  Lead language throughout.
+  verified exhaustively at the base rungs.  The exponent-control leg
+  is discharged as restated by a three-line anchor-origin lemma
+  whose single hypothesis -- the origin lies on the anchor lattice --
+  is exactly the surviving obligation: measured coverage diameters
+  are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
+  anchor-empty coset; the growth-law leg is deleted by a rung-local
+  epsilon lemma at recorded strength.  Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-07-31T01:10:00Z
+updated: 2026-07-31T09:21:27Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence/_index|evidence/]]: Two exact stdlib probes: the exhaustive class/run/head quotient
-audit on all unit cosets at the three base rungs (6,836 orbit
-states, K1-K3 checked exactly), and the exact-power verification
-that the anchor-relative Zone-II radius clears the dimension-2
-inequality's height thresholds on every recorded spine cell.
-main.py pins both recorded verdicts.
+[[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence/_index|evidence/]]: Exact stdlib probes: the exhaustive class/run/head quotient audit
+on all unit cosets at the three base rungs (6,836 orbit states,
+K1-K3 checked exactly) and the height-threshold verification run
+by main.py, beside standalone regenerate-on-demand batteries --
+the (19,12) anchor/lemma/no-smooth spot checks and the
+coverage-diameter and head-attribution probe pair with their
+byte-copied certified engines.  main.py pins the two recorded
+verdicts it runs.
 
 ***
 
@@ -75,25 +80,80 @@ from (19,12) through (149,94).  The count is rung-uniform and consumes
 neither ord_D(2) nor any factorization; no Baker or anchored input
 enters (CV1-clean).
 
-**Bridge obligations -- the route's open legs, both explicit.**
+**Bridge obligations -- the ledger of the route's legs.**
 
-1. *Anchor-relative exponent control.*  Every counted coset/event needs
-   an anchor whose Zone-II distance controls the unwrapped exponent i;
-   without it the product-inequality instance does not attach to the
-   Zone-II census.  This is the route's hard leg.
-2. *Recursive growth bridge.*  The ladder must supply a fixed growth law
-   (of the shape D_prev^4 >= D) making the threshold clearance uniform;
-   it is verified only on the six recorded target cells, not proved
-   along the ladder.
+1. *Anchor-relative exponent control: DISCHARGED AS RESTATED, with the
+   restriction loud.*  The statement holds by a three-line lemma.  With
+   P_k = ord_{D_k}(2), rho_k = ceil(log2(D_k D_{k-1})), the anchor set
+   A(C) of a coset C = the units eta*q*3^gamma lying in C (eta = +-1,
+   q in Q_k, 0 <= gamma < K_k), Lambda = dlog A(C), and "Zone II" for y
+   meaning cyclic-dist(dlog y, Lambda) > rho_k:
+
+   > For every odd D >= 3, every coset C, every anchor a in A(C), every
+   > y in C, and every presentation y = a*2^i - m*D_k (i >= 0, m > 0):
+   > if y is Zone II then i >= rho_k + 1.  Proof: 2^i = y*a^{-1} in
+   > (Z/D)^*, so i is congruent to the least nonnegative residue t of
+   > dlog(y) - dlog(a) mod P_k, hence i >= t >= cyclic-dist(dlog y,
+   > dlog a) >= cyclic-dist(dlog y, Lambda) > rho_k, the last two
+   > steps because a in A(C) puts dlog(a) in Lambda.
+
+   No dlog is computed by the lemma; dlogs occur only inside Zone II's
+   definition, which it quantifies over.  The SINGLE working hypothesis
+   is a in A(C) -- the origin on the anchor lattice -- and it is
+   load-bearing by witness: at (19,12) every recorded Zone-II head has
+   small-exponent presentations from NON-anchor origins (25 = 3589*2 -
+   D with zone distance 21; 47 = 225*2^5 - D; 73 = 3613*2 - D;
+   75 = 1807*4 - D), so exponent control fails at i = 1 the moment the
+   hypothesis is dropped.  The leg's surviving content is therefore
+   ANCHOR SUPPLY -- which cosets and heads the anchor lattice reaches --
+   and the measured answer is adverse on the recorded record: the exact
+   symmetric Cayley diameters of J_k on the enriched anchor family are
+   4, 5, 3 at (46,29), (65,41), (84,53) -- not <= 2, with the
+   length-<= 2 balls covering only 25/48, 42/112, 27/32 cosets -- and
+   exhaustive forward-anchor attribution places EVERY recorded
+   zone_ii_statement bad head (7 at three rungs, 11 at (149,94)) in a
+   forward-anchor-EMPTY coset (0 matching residues among 348/574/848/
+   1692 anchor triples), at exact minimal enriched-word distances
+   3, 4, 3, while the deep census's principal-coset nonanchor roots
+   463, 4571, 17787 are all anchored (47/1692, 147/2352, 5/4400
+   matches; 18/18 Zone-I controls pass).  The coverage leg is not
+   bookkeeping: it is exactly where the recorded obstruction lives.
+2. *Recursive growth bridge: DELETED by the rung-local epsilon lemma
+   (recorded strength).*  With eps_k = (rho_k + 2 - beta_k)/(rho_k + 1)
+   the threshold clearance is rung-local: both Evertse-Ferretti
+   thresholds clear at every rung with D_{k-1} >= 3 (rho_k >= beta_k +
+   1), eps_k >= 1/3 with recorded minimum 0.3506 on the 42-cell mediant
+   chain through K = 20000, and C(eps_k) sits below the uniform C(1/5)
+   everywhere -- no ladder growth law of any shape is needed.  The
+   lemma composes with the anchor-origin lemma above: a Zone-II smooth
+   event presented from an anchor has height 2^i >= 2^{rho_k+1} >=
+   2*D_k*D_{k-1}, clearing the large-height threshold at the rung
+   itself.  The figures are recorded exact computations; the four-line
+   derivation and its sweep script are owed re-committal under this
+   entry (part of the first probe below).
 
 Also on record: the initial discrete log is NOT Euclid-computable from
 this argument (after one exponent pin i the class positions are i + t
 mod ord, but the pin itself needs enumeration or a dlog); the route's
 count constant must be the quantitative-inequality subspace count, not a
-rank-4 bound; and the finite lift/cofactor-exponent domain for a sweep
-beyond the base rungs is a formulation obligation -- no such domain is
-pinned by the derivation, and imposing one silently would test a
-different statement.
+rank-4 bound -- and the explicit dimension-2 count never beats the
+trivial deep-regime alphabet bound index/2 at any certifiable index, so
+the import's value here is structural (rung-uniform, factoring-free,
+order-free), never numeric; and the finite lift/cofactor-exponent
+domain for a sweep beyond the base rungs is a formulation obligation --
+no such domain is pinned by the derivation, and imposing one silently
+would test a different statement.
+
+**Scope datum -- where the stratum lives.**  At the only fully
+enumerable rung (19,12), the smooth-from-anchors stratum is EMPTY on
+the recorded obstruction: all four recorded Zone-II heads {25, 47, 73,
+75} have NO smooth presentation y = a*2^i - 3^beta*D from ANY of their
+coset's 36 anchors through beta <= 40 (exhaustive per (a, beta)), and
+every smooth presentation that does exist in range obeys i >= rho + 1
+-- zero violations of the anchor-origin lemma (re-runs from
+util/spot_19_12.py).  The stratum this route caps misses all of the
+recorded deep witnesses at the base rung; the stratum may inhabit
+deeper rungs, but the calibration burden now sits on the route.
 
 **What landing buys.**  The smooth-cofactor stratum of the Zone-II
 census capped rung-uniformly by a published counting theorem, purifying
@@ -106,17 +166,23 @@ The rest of the subspace-theorem corpus is on record as blind here
 (three checked derivations, K1-K3): this instance is the unique
 surviving import of its genre.
 
-**Posed sub-problem.**  Write the corrected dimension-2
-quantitative-inequality count with its explicit subspace-count constant
-and nondegeneracy split, then discharge the two bridge obligations as
-lemmas: (1) the anchor-relative exponent statement on the recorded
-spine, (2) the ladder growth law making the eps = 1/5 threshold
-clearance uniform.
+**Posed sub-problem.**  The anchor-supply statement, in either form:
+control the anchored-coset coverage of the enriched anchor family along
+the certified ladder -- equivalently, the family's word metric on J_k
+and the occupancy of Zone-II heads among its distance strata (the
+recorded record: diameters 4, 5, 3; bad heads at distances 3, 4, 3 in
+anchor-empty cosets) -- or prove that the smooth stratum this route
+caps is empty on the heads the coverage misses, collapsing the route
+to its calibration.  The count side is closed as restated: the lemma
+pair above attaches the dimension-2 count to every ANCHORED origin
+with no growth input.
 
-**First probe.**  Pin the finite lift/cofactor-exponent domain and run
-the comparison sweep: predicted class counts from the quantitative
-inequality against exhaustive smooth-cofactor enumeration on the next
-certified rungs -- exact, stdlib, factoring-free on the smooth stratum.
+**First probe.**  Jointly compute the enriched-family diameter and the
+bad-head word distance at (149,94) (the engines re-run from
+util/q2_probes/), then hunt a recurrence or quotient obstruction
+governing those distances along the ladder rather than another fixed
+small-radius guess; beside it, re-commit the epsilon lemma's four-line
+derivation and its 42-cell sweep under this entry.
 
 **Lens.**  L568's zero-run dictionary verbatim: each counted class IS
 one maximal run, and the +1 is priced exactly once per class at the
@@ -128,7 +194,14 @@ it is answerable to the ghost and the almost-all/all gap instead.
 **What is not claimed.**  No all-rung bound; the quotient is exact
 finite data on the three base rungs; the Subspace theorem is cited as
 published mathematics, not implemented or machine-certified in the
-evidence; the smooth stratum is not all of Zone II, and no statement is
-made about the rough core beyond its being the residual target; no
-windowed minimum, inventory theorem, divergence statement, or Collatz
-implication.
+evidence; the epsilon lemma's figures are recorded exact computations
+whose derivation and sweep script are owed re-committal (named in the
+first probe), and nothing beyond the recorded 42-cell chain is
+asserted; the coverage diameters and head attributions are exact finite
+data at the tested rungs -- three values neither establish nor refute a
+ladder-uniform diameter bound, and four anchor-empty heads do not prove
+every future Zone-II head anchor-empty; the smooth stratum is not all
+of Zone II and is empty on the recorded base-rung obstruction, and no
+statement is made about the rough core beyond its being the residual
+target; no windowed minimum, inventory theorem, divergence statement,
+or Collatz implication.

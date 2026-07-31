@@ -99,7 +99,9 @@ indices at realistic rates, not an unpriced remainder.
 
 > Let `w` be aperiodic with `p_w(K) >= 2^{hK}`, let `Phi(N) = M * H*_w(N) + 1`
 > satisfy `Phi(n) >= 2^{gamma n}`, and put `h_1 = H*_w(2) > 0`. Then every firing
-> index `K` satisfies
+> index `K` satisfies `2^K + 1 > M * h_1` — displayed, on the real domain
+> `M * h_1 > 1` (the fence the log needs; when `M * h_1 <= 1` the lower edge
+> is vacuous and constrains nothing),
 > ```
 > log2(M * h_1 - 1)  <  K  <  K_0(gamma, h),
 > ```

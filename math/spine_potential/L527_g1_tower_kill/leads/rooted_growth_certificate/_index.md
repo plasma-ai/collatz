@@ -2,7 +2,7 @@
 name: spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate
 desc: |
   A rooted-path soundness wrapper for the two-post-tape weld demand:
-  exact witnesses settle every threshold through 25; K-path turns a
+  exact witnesses settle every threshold through 26; K-path turns a
   safe rooted reverse path below 2^h into two post-tape compliant pd
   anchors; K-count gives the exact binomial count needed to force such
   a path.  The exit-register, ternary-digit-loss, and one-sided
@@ -65,6 +65,89 @@ is strictly greater than \(V\).  An anchor is **post-tape** when its clock is
 at least the seed's bitlength.  The weld demand asks for two post-tape
 anchors in this prefix.
 
+## The run-sequence calculus
+
+List the orbit's maximal odd runs in clock order as \((\rho_i,\Delta_i)\):
+run \(i\) begins at the anchor clock \(\rho_i\) with depth
+\(\Delta_i=v_2(x_{\rho_i}+1)\), its even exit is at \(\rho_i+\Delta_i\), and
+\[
+g_i=\rho_{i+1}-\rho_i-\Delta_i\ge1
+\]
+is the gap of even letters before the next run.  Write
+\(N_i=D_3(x_{\rho_i})\) and let \(Q_i\) be the anchor's clearance.
+
+> **Run-sequence calculus (elementary).**
+> \[
+> Q_i=\max(0,\,N_{i+1}-2g_i),\qquad
+> N_i=\max(3\Delta_i,\,Q_i-2\Delta_i),
+> \]
+> \[
+> x_{\rho_i}\ \hbox{is pd}\iff Q_i\le5\Delta_i,
+> \]
+> and the anchor is harmless at threshold \(V\) iff
+> \(Q_i>\min(5\Delta_i,V)\).
+
+**Proof.** At an even clock \(x_j+1\) is odd, so \(d(x_j)=0\) and even
+clocks contribute nothing to the suffix maximum defining \(D_3\).  Inside a
+run the depth falls by one per clock while the discount grows by two, so
+each run's contribution is maximal at its start.  Splitting the suffix
+maximum at the run boundary gives the two displayed recursions.  The pd
+criterion is the second one read backwards: \(D_3=3\Delta\) iff
+\(Q-2\Delta\le3\Delta\).  Finally an anchor is harmless exactly when it is
+not a pd anchor (\(Q>5\Delta\)) or is compliant (\(Q>V\)). \(\square\)
+
+Three consequences worth stating.
+
+- For the designed word \((1^D0)^m\) every run has gap \(1\), so
+  \(Q=3D-2\) and \(N=3D\) at every designed anchor: **the designed chain is
+  compliant at every threshold \(V<3D-2\), for every \(m\),
+  unconditionally.**  Compliance is therefore not the difficulty in the
+  weld demand.
+- By the pd criterion, a designed anchor of depth \(D\) is pd **iff its
+  true clearance is at most \(5D\)**.  This is the no-hijack event of
+  [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]'s
+  COROLLARY C written as one numerical inequality on one quantity.
+- On the Mersenne carrier the calculus prices the seed anchor exactly: the
+  seed run exits at clock \(2q\) and THEOREM W's (W2) puts the first
+  designed anchor at \(2q+3\), so the gap is \(3\) and
+  \(Q_0=\max(0,3D-6)=3D-6\).  Seed compliance \(Q_0>V\) is therefore
+  \(3D-6>V\), i.e. \(D\ge\lceil(V+7)/3\rceil\) — the filed constant of
+  COROLLARY C re-derived as exactly the seed anchor's compliance bar.
+  Measured: \(Q_0=3,6,9\) at the verified \(V=1,5,7\) members.
+
+The first recursion is the recursive form of the next-pd identity already
+recorded on
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
+(\(Q_r=3\delta'-2\tau\) at positive clearance), and the pd criterion is a
+one-line consequence of
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor form —
+no novelty is claimed.  What the calculus adds is that the whole compliance
+question becomes a one-dimensional backward recursion on the run-length
+sequence, with no integer arithmetic — which is what makes the pd
+inequality \(Q\le5D\) the visible residue of the pivot.  The calculus is
+exact for the *realized* orbit; it says nothing about which words are
+realized by a seed of a given bitlength — that is the tape inequality,
+untouched here.
+
+`evidence/util/run_calculus.py` recomputes every clearance, every \(D_3\)
+at every anchor, and every pd flag from the run-length sequence alone and
+compares against the exact \(D_3\) field: zero mismatches over ten integers
+and \(668\) runs, the three rooted witnesses included, with the
+calculus-derived compliant prefixes reproducing the exact ones.
+`evidence/util/rs_verify.py` re-implements the same check inside an
+independent streaming two-pass \(D_3\) verifier: exact on all \(763\,036\)
+runs across six orbits — the three rooted witnesses (77, 128, 82 runs) and
+the three verified Mersenne members (4\,773; 68\,743; 689\,233 runs) —
+zero mismatches.
+
+```sh
+timeout 600 python3 evidence/util/run_calculus.py
+timeout 600 python3 evidence/util/rs_verify.py --cases small \
+  --output evidence/output/rs_verify_small.json
+timeout 3600 python3 evidence/util/rs_verify.py --cases m7 \
+  --output evidence/output/rs_verify_m7.json
+```
+
 ## Exact finite frontier
 
 Exact shortcut-\(T\) iteration gives
@@ -97,17 +180,39 @@ T^{60}(n_{25})=873\,957\,452\,025\,164\,307\,455,
 \]
 and the next thirty-three parity letters are \((1^{10}0)^3\).
 
-The witness \(n_{25}\) alone carries two post-tape compliant pd anchors
-at every integer threshold \(1\le V\le25\); \(n_{24}\) is an independent
-second instance for \(V\le24\).  The same \(n_{25}\) does **not** settle
-\(V=26\): the earlier pd anchor
+The same \(n_{25}\) does **not** settle \(V=26\): the earlier pd anchor
 \[
 (r,d,Q)=(33,25,26)
 \]
 is not compliant because the inequality is strict, and it terminates the
 compliant prefix before the two designed anchors.  This is a failure of this
-seed only, not a nonexistence statement at \(V=26\).  Thus \(V=26\) is the
-first threshold not settled by the exact frontier recorded here.
+seed only, not a nonexistence statement at \(V=26\).
+
+A third exact rooted witness settles \(V=26\):
+\[
+n_{26}=116\,243\,230\,214\,582\,271,\qquad
+\operatorname{bitlength}(n_{26})=57,
+\]
+with post-tape compliant pd anchors
+\[
+(r,d,Q)=(57,11,31),\ (69,11,31)
+\]
+at threshold \(V=26\).  Its full compliant prefix there is
+\((0,12,27),(33,23,31),(57,11,31),(69,11,31)\), terminated by the next pd
+anchor \((81,11,11)\).  Its clock-\(57\) value is
+\[
+T^{57}(n_{26})=264\,771\,886\,571\,034\,404\,863,
+\]
+and the next thirty-six parity letters are \((1^{11}0)^3\).
+
+The witness \(n_{26}\) alone carries two post-tape compliant pd anchors
+at every integer threshold \(1\le V\le26\); \(n_{25}\) is an independent
+second instance for \(V\le25\), and \(n_{24}\) a third for \(V\le24\).
+The same integer does **not** settle \(V=27\) or \(V=28\): its own seed
+anchor \((0,12,27)\) has clearance exactly \(27\), so strictness
+terminates the prefix at once.  Again a failure of one seed, not a
+nonexistence statement.  Thus \(V=27\) is the first threshold not settled
+by the exact frontier recorded here.
 
 The evidence checker iterates both seeds to \(1\), uses the exact terminal
 value \(D_3(1)=3\), propagates
@@ -326,8 +431,10 @@ states per layer, were also dry:
 Both beam statements are non-exhaustive computational evidence: their pruning
 can discard a cylinder whose least representative is bad but a higher
 representative is good.  A non-null witness would have been replayed exactly,
-but a dry beam proves no nonexistence.  Therefore the finite frontier remains
-\(V\le25\), with \(V=26\) unresolved.
+but a dry beam proves no nonexistence.  The dry beams and the frozen exact
+probe are statements about this one root and these pruning rules; the exact
+witness \(n_{26}\) above settles \(V=26\) by construction, so the finite
+frontier is \(V\le26\), with \(V=27\) unresolved.
 
 The long probes are reproducible from this lead's `evidence/util/`:
 
@@ -462,10 +569,12 @@ the count-to-tape inequality and the closure obstruction.
 [`evidence/main.py`](evidence/main.py) is a deterministic, standard-library
 checker with no required arguments.  It:
 
-- checks six exact finite certificates and both rooted paths;
+- checks seven exact finite certificates and both rooted paths;
 - recomputes every anchor, pd flag, clearance, tape inequality, designed word,
   affine identity, carry, odd-edge count, and root split;
-- checks the \(V=25\) witness's exact \(V=26\) blocker;
+- checks the \(V=25\) witness's exact \(V=26\) blocker, the \(V=26\)
+  witness's exact \(V=27\)/\(V=28\) blocker, and the all-thresholds sweep
+  (\(n_{26}\) carries every \(1\le V\le26\));
 - checks the \(29/61\) exit-register fixture;
 - checks seventy-two ternary-digit-loss instances; and
 - checks the four-value saturation fixture.

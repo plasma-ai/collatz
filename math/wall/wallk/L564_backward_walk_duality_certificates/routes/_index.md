@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:20:00Z
-updated: 2026-07-31T08:34:58Z
+updated: 2026-07-31T11:35:58Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates/routes
@@ -18,12 +18,12 @@ updated: 2026-07-31T08:34:58Z
 
 [[wall/wallk/L564_backward_walk_duality_certificates/routes/minima_growth_law/_index|minima_growth_law/]]: Open route: the 3-adic Lower Bound Hypothesis — off-stem census
 minima grow at the average gap, min rep >= tau^(-C') (3/2)^tau,
-the exact mirror of Rozier's published LBH, with the certified
-threshold pair at the equidistribution edge ((3/2)^55 = 4.84e9
-vs 5e9). Probe legs: c'(tau) boundedness on the committed
-table, one-defect/F1 closed forms with the balancing, the
-Berg–Krüppel model vs the 52-row table. An ansatz import, not
-a proof import.
+the exact mirror of Rozier's published LBH. Probe legs: c'(tau)
+boundedness, one-defect/F1 closed forms with the balancing, the
+Berg–Krüppel model vs the 52-row table. An ansatz import, not a
+proof import. Leg 1 ran integer-exact: BOUNDED-TREND through
+tau = 61 (the C=1 envelope holds at every certified depth);
+legs 2-3 unrun.
 
 ***
 

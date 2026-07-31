@@ -36,7 +36,16 @@ all-ones certificate. Eight firing mutations.
 
 ***
 
-**Lead, tier 0 (author-recorded).** Every statement below is a composition at
+**Lead, tier 0 (author-recorded); one survived independent cycle on the
+in-scope surface.** The page (its already-survived fourth-lane section
+excluded by commission) survived a fresh-context adversarial pass of the
+pooled repair-regrade steward WHOLE — verdict refutation-failed: every
+in-scope exact identity, fence, conditionality boundary, consequence
+sentence, evidence mutation, and disjoint reproduction leg held (exact
+affine exhaustion 4,072 cases / 16,288 lift checks; carry local-lift
+prefixes 160 with flipped-carry rejection; both red inputs firing).
+Tier motion above 0 still needs its ledger row; none is asserted.
+Every statement below is a composition at
 the rung stated in place. Held L260(T1/T2) and L268(a) are consumed at their
 live standing. Tier-0 L568 and L573's fixed-conductor lead are reported only
 inside explicit conditionals, never promoted to proof edges. Whenever the

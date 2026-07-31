@@ -9,7 +9,9 @@ desc: |
   enemies to entropy-rich words. The once-owed leg is closed: the
   cubic ceiling O_c(N^3) is a candidate theorem (evidence
   e3_band_ceiling), so the stated band-family kill is a complete
-  candidate-proof chain (tier 0 throughout).
+  candidate-proof chain (tier 0 throughout); via L647 the killed
+  class converts to anchor-coordinate currency (Phi_j -> infinity,
+  and Z_j -> infinity at globally bounded depth).
 tags: []
 sources: []
 status: open
@@ -114,6 +116,33 @@ cubic word theorem is sign-independent — it does not transport that
 pin to the twin. The proof is elementary and imports no theorem; no
 fresh literature search has been run by any seat on this node, so no
 novelty is claimed for the ceiling's type.
+
+**The kill in anchor-coordinate currency (tier 0, candidate
+composition riding this route's chain and
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]],
+tier 0 read live, at their live standings).** On every corner word
+in the killed class — eventually log-bounded `rho` with
+subexponential factor complexity, widened by e5 to the polylog and
+low-power greedy families (`evidence/e5_general_band/`) — the anchor
+coordinate diverges: `Phi_j -> infinity`; and at globally bounded
+depth `Z_j -> infinity` in the moved-corner pincer's DICT dictionary
+(see
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
+item 5). Were `Phi_j` bounded, L647(a) would stabilize the
+cylinder-minimum ladder to one positive realizer, NT plus the bank
+would make its orbit divergent, and that orbit's word is exactly
+what mechanism item 5 excludes. Three caveats ride the conversion:
+(i) e5's `kappa = 2` contradiction is asymptotic-only (crossover
+`N ≈ 3–5·10^3`), so no finite-scale reading of the currency
+statement is licensed; (ii) the greedy families' depths sit in
+`{1, 2}` EVENTUALLY — finitely many blocks before the all-depth-two
+crossing may exceed two — which suffices for global
+depth-boundedness; (iii) under a one-sided
+`rho_j <= c log2(j+2) + K` bound, `c > 1` is necessary for the
+corner ledger and NOT sufficient — the exact iff at `c > 1` belongs
+only to the two-sided `rho_j = c log2(j+2) + O(1)` profile, since an
+upper bound on `rho` only lower-bounds the ledger terms and can
+never force convergence.
 
 ## The complement: where this fences, the counting fence begins
 
@@ -235,4 +264,27 @@ to "slow-NT enemies need exponential entropy" as a theorem. (4) A
 sharper order-cell count for the generalized ceiling
 (`evidence/e5_general_band/`): each exponent `k < 3` in
 `O(N^{k+theta})` raises the power-band threshold toward
-`theta < (sqrt(k^2+4) - k)/2`.
+`theta < (sqrt(k^2+4) - k)/2`. (5) NOT the escape-time collision
+mechanism on the entropy-rich residual — walled, with the
+obstruction exact (tier 0; the inversion lemma a conditional
+result, the transfer a failed approach). The lemma: fix a prefix
+`j`, put `m = n_min(j)`, `alpha = log2(3/2)`; if
+`K + p_w(K) <= N_j` and the `m`-orbit values at positions
+`0, ..., p_w(K)` are pairwise distinct, then the pigeonhole
+collision (L260(T1), tier 2 read live) inverts to
+`m + 1 >= (2^K + 2) 2^{-alpha p_w(K)}`, hence
+`Phi_j > (2^K + 2) 2^{-alpha p_w(K)} - 1`. Two exact blocks: on a
+positive-entropy word `p_w(K) >= 2^{hK}` makes
+`K - alpha p_w(K) -> -infinity`, so the bound is weaker than
+`m >= 1` — high factor complexity PREVENTS the collision instead of
+forcing the anchor upward; and L29's value distinctness (tier 1
+read live) belongs to one fixed divergent orbit, while the
+`n_min(j)` are moving finite-prefix minimizers not known divergent,
+which need not inherit it. This walls the COLLISION MECHANISM's
+pointwise rate on entropy-rich words, not every arithmetic
+instrument — the pigeonhole consumes LOW complexity as its resource
+and the residual is defined by that resource's absence; it must
+never be filed as "no pointwise rate exists" without the qualifier
+"from this collision mechanism". Reopening condition: a memberwise
+upper complexity bound below the collision edge, or new arithmetic
+control of the DICT shifts `t_j` or of the prefix-minimizer values.

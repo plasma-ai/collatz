@@ -1,0 +1,11 @@
+j=10 exit=1029 return=1079 gap=29 E=46 chain_runs=18
+levels_after_exit=[7, 7, 6, 5, 4, 5, 6, 6, 7, 6, 6, 7, 6, 7, 7, 7, 8, 8, 9, 8, 7, 7, 8, 8, 8, 8, 8, 9, 10]
+valuations=[4, 2, 2, 3, 2, 1, 1, 1, 1, 2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 2, 3, 1, 1, 2, 1, 2, 1, 1, 1]
+values_after_exit=[193, 145, 109, 41, 31, 47, 71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263, 395, 593, 445, 167, 251, 377, 283, 425, 319, 479, 719, 1079]
+return_in_Bj=True
+gap_matches=True
+E_matches=True
+chain_matches=True
+pin=True
+slope_A_beyond=True
+display_plus1_fails=True

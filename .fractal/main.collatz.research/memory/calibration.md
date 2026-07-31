@@ -348,3 +348,32 @@ Spawn ledger: none fired at this seat; wave-5 verify steward ($150,
 four-lot docket + RESOLVE's hecke-package recommendation) spawns at THIS
 MANAGE, pin = REVIEW's mid-iteration filing commit. Outstanding child
 caps: none (all 11 terminal).
+
+## 5.18 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$5 | $3.72 | under: heavy parent merge but zero conflicts — mechanical again |
+| SYNC | $0.5 | $0.52 | on target |
+| PLAN | ~$7 | $7.34 | on target — includes the venue-check web work (the check itself ~$1.5 of it) |
+| ATTACK | $18 ± 8 | $18.30 | dead center (plus one UNPRICED failed invocation, agent error exit 143, 8 min — no artifact loss, retry clean) |
+| CONVERGE | $14 ± 6 | $20.94 | ~$1 over band top, carrying the problem further: the seat AUTHORED the closure package (lead finding) beyond verification — the 5.17 "verification-opens-theorem-space" shape again, this time expensive-side; keep $14 ± 6 for pure verification, expect the top when the record invites new work |
+| RESOLVE | $22 ± 8 | $22.14 | dead center: 21 full-depth walks + D1–D4 + Lemma H/excursion flight + staging |
+| REVIEW | $18 ± 8 | ~$14–16 (in flight) | audit (hand chain walk + fresh leg re-run) + 2-package filing + 36-leg battery + folds |
+| MANAGE | $10 | pending | census + scout ruling + 13F5D9E0 consumption |
+| COMMIT | $6 | pending | outbox + root venue-verdict radio + g2p adoption radio |
+| **Envelope** | **~$100 (75–135)** | **~$105–110 projected** | inside band; the two-exit design priced correctly a third time |
+
+Spawn ledger: none fired (as planned, §5). verify_wave5 active
+($2.48/$150 at PREPARE census; verdicts not landed by REVIEW close).
+Next-wave note: 13F5D9E0's pooled second-cycle steward + the (xiii)/(xiv)
+candidates share the same gate — price ONE pooled docket at 5.19/5.20
+MANAGE when the wave5 verdicts land (4–6 claim economics).
+
+5.18 actuals recorded at COMMIT: REVIEW $14.23 (under band — the audit
+was a clean-win read; the battery moved to MANAGE), MANAGE $25.19 (vs $10
+priced — the overrun IS the REVIEW-boundary recovery: the 36-leg battery
+held in-turn plus sweep plus fingerprint; not census growth), COMMIT ~$8.
+Own-thread envelope ≈ $120 vs ~$100 priced — the divergence is the
+boundary incident, recorded in the census note; price MANAGE $10 still,
+and price the battery into whichever seat HOLDS it in-turn.

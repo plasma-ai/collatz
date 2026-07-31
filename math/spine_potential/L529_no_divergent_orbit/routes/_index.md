@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T18:01:13Z
+updated: 2026-07-31T11:33:09Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/routes
@@ -34,6 +34,14 @@ composite and the CARRY four-gap/coset-minimum board.  Every live
 tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
 narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
 with semantic adoption and the lanes' scope debts remaining.
+
+[[spine_potential/L529_no_divergent_orbit/routes/residual_region_map/_index|residual_region_map/]]: The value-chart panel under cross_horn_live_board: the five-axis
+chart in tape coordinates, the horn partition's cells from L688,
+and region R — the realization-only remainder where both horns'
+terminal gaps live. Carries the quotient-dual unified
+realization-side principle (one integer, two valuations, one
+event law; "three frontends of one stream" is dead language) and
+the event-window overlap obstruction any rate cap must quotient.
 
 [[spine_potential/L529_no_divergent_orbit/routes/three_cell_partition/_index|three_cell_partition/]]: Open reformulation route, equivalent direction: the divergence
 problem partitioned unconditionally into three cells -- bounded

@@ -3460,6 +3460,15 @@ LEADS.md weave). Pricing failure named in the plan's post-mortem.
   data is plus-side; twin data (M=1 total cancellation) is where the
   statement empties, see the sign-site row. Hand-back to the lead page
   (filing debt 1). consumed: pending (rides this digest, high).
+  [mark, PREPARE reconciliation: CONSUMED — the parent's order-import
+  chain landed the repair: unsatisfiable import display proved and
+  repaired on BOTH pages, periodic boundary extended to 32 via the
+  sign-blind (T7) phase-cover mechanism (periods 15-32, zero
+  survivors, zero unresolved), and the successor re-posed as L568's
+  digit_fibre_count_estimate lead (constant-factor UPPER bound on a
+  digit-restricted fibre count — direction inverted from the dead
+  order lower bound). The hand-back filing debt is discharged
+  upstream.]
 - **factor_aware_two_clause_repose** — grade: WORTH A NODE (not-probed;
   decisive evidence read from 02 §0/§7 on disk). The 02 agent's verdict,
   theorem-shaped: NO pure per-factor order statement recovering (STAR)
@@ -3597,6 +3606,15 @@ LEADS.md weave). Pricing failure named in the plan's post-mortem.
   (integral traveling point = realized cycle); plus-side M_pi = 1
   empty through L = 14 except pattern (2). This is the executable
   twin test made a reusable datum.
+  [mark, PREPARE reconciliation: the twin-bullet ask this row seeded
+  is ANSWERED on the consequence side (parent re-arm 95BED2A3): under
+  the deposit flip C^- = -C_pi EXACTLY (induction from C^-_0 = 0), so
+  SAME reduced conductor with the coset constant flipped; -1 not in
+  <3> at 15/15 tracked conductors (the coset branch does not
+  transport); (T7) is sign-blind and kills the twin lane wherever it
+  fires. OPEN half, not mine to close: the sibling lead's definitional
+  read (is the twin exactly the deposit flip) — never close it from
+  memory.]
 - **reload_frequency_pricing** — grade: WORTH A NOTE (the door's
   cheapest genuinely-open lemma per the 04 agent; no published dock —
   shrinking targets are measure-typical, games prove the dodger's
@@ -3797,6 +3815,9 @@ the plan's lens statement (completion pair (T,T_-) per L146/L147 t1).
   parent's pen). sign-site: margin account m_0 + S_N >= 2^{H_N} (door
   bar item 3); twin dies by soundness (tooth 2); creature answered by
   the published unary-negative theorem [SRC per the 04 report].
+  [mark, PREPARE reconciliation: the stage-(b) probe's opt-in
+  condition (next tranche/re-arm) is MET — re-arm 95BED2A3 names it
+  docket item 2(i), the probe queue head. Licensed this iteration.]
 - **factor_aware_two_clause_repose** — mark (additive; grade WORTH A
   NODE stands): P-a's certified tower breakage is supporting shape
   evidence FOR the FA-II finite-window clause (failure sets plausibly
@@ -3861,6 +3882,10 @@ until next launch reset): tmp/survey/scope_prior_art/01|02|03_*.md.
   THREE theorem +1s (pin exponent 2^{E+1}>3^g strict by carry
   positivity = the +1 of 3x+1; crossing surplus #up=#down+1; the carry
   itself); no kill claimed — feeds L565's CONDITIONAL schema only.
+  [mark, PREPARE reconciliation: route survived the merge in place;
+  its first probe (j<=14 gap-weighted census) is ADOPTED into the
+  parent's re-arm docket as item 2(ii) — mine to run, filed grades to
+  this row. Route unconsumed as a node.]
 - **lemma_st_statement_absence** — grade: WORTH A NOTE (completed audit
   observation; not-probed n/a). Lemma ST has NO statement in the corpus:
   L536(vi) is a one-sentence charge quote whose FENCES decline g*'s
@@ -3891,6 +3916,12 @@ until next launch reset): tmp/survey/scope_prior_art/01|02|03_*.md.
   pen; not executed in-corpus this pass (route map is
   parent-consumed ground; additive correction there is the parent's
   fold or next pass's debt).
+  [mark, PREPARE reconciliation: digest received-and-held (parent
+  reply 77989608 — door decisions and the item-9 fold are the
+  parent's pen); NOT named in the re-arm docket, so the debt stays
+  parent-side. G3 re-type not yet executed in-tree; the parent DID
+  wire L565's up_window_tail door to L568's digit_fibre_count_estimate
+  lead (three obligations, one Maynard-template instrument).]
 - **published_rebase_imports** — grade: WORTH A NODE (not-probed;
   literature-verification-shaped). Three of four audited wallk clauses
   reduce to published theorems + one-step bridges: L563(a) ONE-STEP
@@ -3916,6 +3947,9 @@ until next launch reset): tmp/survey/scope_prior_art/01|02|03_*.md.
   whole family, +1 enters only as parameter b; Wirsching machinery
   mirror-verbatim) — wall-priced, cannot alone kill, no kill claimed;
   citation infrastructure, not an instrument.
+  [mark, PREPARE reconciliation: route survived the merge in place;
+  no parent action visible in the latest parent merge and not named
+  in the re-arm docket — HELD, consumed: pending.]
 - **minima_growth_law** — grade: WORTH A NODE (not-probed;
   experiment-shaped). Welds angle 03's import A+B with angle 02's
   Berg-Kruppel model: pose the 3-adic LBH
@@ -3946,6 +3980,12 @@ until next launch reset): tmp/survey/scope_prior_art/01|02|03_*.md.
   datum); L34 one-liner answered — consumes mod-3^tau class arithmetic
   the ghost lacks but outputs backward census facts, not forward
   exclusions; wall-priced, no kill claimed.
+  [mark, PREPARE reconciliation: route survived the merge in place;
+  leg (1) — c'(tau) boundedness over the committed table — is ADOPTED
+  into the parent's re-arm docket as item 2(iii) with the explicit
+  instruction "the last can KILL the ansatz as posed, run it EARLY".
+  Mine to run; a drifting c' kills this row as posed and the grade
+  moves to dead-with-refine at REVIEW.]
 - **walk_prior_art_docket** — grade: WORTH A NOTE (completed reading;
   files — a finished docket, not a probe placeholder). Both docket
   halves DISCHARGED: NEITHER across the board for L564(2)-(5) in A-L
@@ -4027,3 +4067,142 @@ sampled_seed_digit x parity_transfer_law compose mark and (b)
 funding_even_bank change-of-variables note (untouched ground this
 pass); (c) NEW: board_composition_path item-9 re-pricing (parent's
 fold or next pass).
+
+## PREPARE reconciliation — re-arm in force, standing state
+
+The tranche is RE-ARMED (parent 95BED2A3, priority 8): cap raised
+1300 -> 1740 (+440 = 4 fully priced iterations at the observed ~$110
+band, $70 reserve unchanged). The parent's ordered docket binds the
+current iteration: (1) filing folds (a)+(b) above — now licensed,
+execute first; (2) the probe queue — YAH stage-(b) [head],
+j<=14 gap-weighted census [st_free_charge_financing row],
+c'(tau) boundedness [minima_growth_law row, run EARLY, kill-capable];
+(3) two NEW survey lanes, width 5-10 licensed: (a) splitting-condition
+literature (prime factors of 3^Delta-2^S in residue classes mod S;
+Kummer/Chebotarev; context = Lemma P1 + prime-S corollary on
+general_orbit_cardinality_criterion), (b) restricted-digit count
+literature at the exact short-interval form of L568's
+digit_fibre_count_estimate lead (EMS 1998, arXiv:1809.02430,
+arXiv:2411.07418, Maynard 2016, three-distance/Ostrowski) — UPPER
+bound direction only, no repulsion-clause resurrections.
+
+New merged ground standing (survey against it, never re-propose):
+L686 tape form of L528 (kernel-backed iff, L601 tape coordinates,
+family L684-L689) — the reformulation quarry's tape coordinate now
+EXISTS in-tree; L647 anchor-coordinate boundedness equivalence
+(computable word law, Psi-adjacent, g2_divergence/div); L568 routes
+extreme_deep_finite_alphabet + structured_strata_closure (sibling
+work); ess_sunit_window_kill route rewritten by the parent
+(initial-anchor windows only, false at translated anchors);
+complexity_deficiency_band_kill cubic-ceiling leg closed (candidate
+theorem). Cut-at-plan fences all still standing un-redecided
+(Psi/family-cut F-A/F-B/F-C; windowed_coset_minima re-fan; MIN-GAP;
+YAH (c) SAT; phi_aff P2/P3; stewart dock; spray-dock) — the re-arm
+docket does not lift them.
+
+## Probe-pass grades (plan probe_queue_and_folds_lanes_staged; detached
+## exact seat; artifacts tmp/experiment/p{1,2,3}_* until next purge;
+## decisive legs filed in-repo at the route evidence paths named below)
+
+- **minima_growth_law leg 1 — c'(tau) boundedness** [mark, additive on
+  the WORTH A NODE route row]: survived-probe. Fresh integer-exact
+  census (never read from the committed table) to 5e9/depth-56 then
+  1e11/depth-70; exact off-stem minima certified 2 <= tau <= 61
+  (m_54 = 971,546,410 first past the committed 53; m_61 =
+  79,985,151,334); pre-registered C=1 envelope m_tau*2^tau*tau >= 3^tau
+  holds at EVERY certified depth; c'(55..61) in ~[-0.315, 0.031]
+  against the high point c'(54) ~ 0.301, no upward record drift.
+  Pre-registered verdict BOUNDED-TREND at range 61 — the ansatz
+  SURVIVES its cheapest trend killer (kill-capable probe did not
+  fire). Finite backward-census evidence only. FILED:
+  math/wall/wallk/L564_backward_walk_duality_certificates/routes/minima_growth_law/evidence/
+  + leg-1 record block + desc on the route page. Lens: page's own
+  sign-site block (shape sign-blind; +1 in the stems' closed
+  forms/carry; L34 answered as backward-census-only). Legs 2-3 unrun
+  (next probes on this route).
+- **st_free_charge_financing first probe — j<=14 gap-weighted census**
+  [mark, additive on the WORTH A NODE route row]: falsified-as-probed;
+  refine: the ROUTE lives — what died is the rounded-threshold, eps-1,
+  post-exit run-segment INSTANTIATION of the 0.66j+1 chained-run
+  display (exact Theta_eps is unpinned per the route's three-constant
+  sliver display; other chained-run conventions and any asymptotic
+  form untouched). Witness, independently replayed value-by-value:
+  j = 10, exit 1029, first return 1079, gap 29, E = 46, 18 chained
+  post-exit run segments > 0.66*10+1 = 7.6 exact; violations under
+  both proxies at j = 14 too; max chain 20. Per the page's OWN
+  pre-registered reading this fires the demotion branch: the citable
+  charge form demotes the ST-free route to sliver-plus-corridor
+  classes. Mint shape (2^j/j^3) undecided at j <= 14: normalized
+  gap-weighted coefficients exact and nonmonotone (Q_10 = 129375/128,
+  Q_12 = 999/16, Q_14 = 489461/2048 proxy A) — leg (i)'s weighted
+  summation stays open on its merits. FILED:
+  math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/
+  + first-probe record block + desc on the route page. Lens: the
+  page's +1 quartet block stands unchanged. Parent action item: the
+  L565 composite's hypothesis (2)(ii) citable form now owes the
+  three-way split re-pose (the route page carries it).
+- **yah_termination_certificates stage-(b)** [mark, additive on the
+  WORTH A NODE route row; queue head, opt-in consumed]:
+  survived-probe, deepened far past its pose. The drafted schema is a
+  fence-legal finite LOCAL system: 72 digit rules replay all 2,360
+  fresh stage-(a) transitions (unique accepting carry = stage-(a) j;
+  deleting the +1 flips all 2,360 outputs); literal engine (LHS <= 2
+  tokens) 1,952,488 rewrites, one completing branch per row, all
+  11,752 wrong-carry branches stop; full typed handoffs pass
+  (1,187 odd / 1,173 even fire / 608 underflow-block); compact system
+  223 RULES with unbounded BINARY quota tape (91-rule counter,
+  exhaustive 0..20000 + 256-bit controls); static controller
+  factorization passes on all 223 rules. Candidate one-way bridge:
+  Q_n = 2000*k_2(n) - 1419*n bounded below via integer-exact
+  p* > 1419/2000 (equivalent 3^3419 < 2^5419, certified twice
+  independently) + the filed tier-0 M2 interface => conditional on the
+  candidate macro-step lemma, all-string termination of the 223-rule
+  system forces the E' parity event on the depth-{1,2} low-lift
+  corner. NO SAT search ran (plan fence held). FILED:
+  .../yah_termination_certificates/evidence/stage_b/ (28 files) +
+  stage-(b) record block + desc on the route page. Lens: sign-site =
+  the door bar's margin account + the twin-UNSAT tooth (page block);
+  ghost answered pre-encoding (stage-(a) record). POSED SUB-PROBLEM
+  (worth-a-node follow-on, spawnable): independent HOSTILE audit of
+  evidence/stage_b/ENCODING_LEMMA_AUDIT.md + DOOR_BRIDGE_SCOPE.md
+  (macro-step lemma + M2/E' quantifier alignment + the unaudited
+  interval-isolation step); only on survival translate the 223-rule
+  system to certificate-search format with the five mutation teeth
+  retained (stage (c) stays gated on front adoption). Done-condition
+  sketch: audit verdict filed on the route page; buy = a sound
+  certificate target for the one published fence-legal kill-direction
+  mechanism at the door's statement shape.
+
+## Filing folds — CLEARED
+
+- Fold (a) korobov x sampled_seed_digit x parity_transfer_law compose
+  mark: EXECUTED — compose-at-next-touch block filed on
+  routes/korobov_repetend_reformulation/ (one coordinate, three
+  readers: this route, parity_transfer_law's exact law, the (U')
+  filing at parity_quota_extinction/evidence/util/). Filing debt
+  CLEARED.
+- Fold (b) funding_even_bank change-of-variables note: FOUND ALREADY
+  FILED — reset_chain_transience/ instrument (v) carries the exact
+  change-of-variables + boundary residual + toll-is-not-this-object
+  content verbatim to the spec; no duplicate written. Filing debt
+  CLEARED (already-in-place).
+
+## Lanes deferred (this pass's angle accounting)
+
+- Survey lanes (a) splitting-condition literature and (b)
+  restricted-digit counts: DEFERRED-BY-PRICING — the mandatory probe
+  queue + folds + filing REVIEW does not share a $100/iter cap with a
+  width-4+ fan-out at recorded burn ($13-15/agent); docket order
+  (folds -> probes -> lanes) resolved the cut. License STANDS (width
+  5-10 for the two lanes combined); angle designs + pinned call form
+  staged in the plan file; lane pre-flight paths resolved in
+  tmp/survey/lane_preflight.md (digit_fibre direction note: the lane
+  fence is the EASY UPPER-BOUND half; the lead page's line 12 names
+  the hard lower half as the wanted counterpart — quote the fence
+  verbatim in briefs). Next PLAN prices the fan-out.
+
+Ledger sanity this pass: zero fan-out rows (no launch, per plan); all
+three queued probes dispatched and graded — zero ungraded remainder;
+zero FAILED/NOT-EXECUTED; folds (a)/(b) CLEARED; probe queue now
+EMPTY (minima legs 2-3 and the YAH hostile audit are the named next
+probes, not yet queued).
