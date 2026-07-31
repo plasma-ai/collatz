@@ -76,10 +76,10 @@ counterexample, lot 3's universal real-θ nonintegrality/strict-strip
 claim has an exact counterexample plus a wrong L596 tier label and a
 40-vs-41 reproducibility miscount. **verify_l582_fidelity COMPLETED**
 ($25.26/150) — whole-statement FIDELITY-CONFIRMED: with the standing
-kernel row `Collatz.L582.claim` and two survived cycles, **L582 is
-TIER-2-ELIGIBLE — the regrade is a root REVIEW action this
-iteration.** verify_l393_fidelity merged terminal (void adjudication
-+ forensics preserved; no verdict booked). AT SEA:
+kernel row `Collatz.L582.claim`, **L582 is REGRADED TIER 2 at root
+REVIEW** (page tier 2, fidelity report adopted into evidence/verify/,
+ledger row regenerated). verify_l393_fidelity merged terminal (void
+adjudication, forensics preserved; no verdict booked). AT SEA:
 verify_l393_fidelity2 ($3.61/150) and verify_ratio_corridor2
 ($5.72/150), both moving. Verify pool:
 true-up at MANAGE (four graded stewards' released remainders + 390
@@ -116,13 +116,25 @@ kill test (adopted in principle EEFE2B1E); (6) g0 75% judgment at the
 NEW cap's line (~5,775); (7) research wave3 countersign when research
 grades and asks; (8) g0 kernel-queue proposal (unconditional_corner_m_floor)
 sequences with the kernel lane if pool8 survives; (9) repair-regrade
-seven-lot GRADING — adjudicate the report, repair-or-route lots 1/3
-(real counterexamples) to their shells' owners, book the
-disclosure-only lots' page repairs; (10) **L582 tier-2 regrade at
-REVIEW** (fidelity-confirmed audit merged; kernel triple standing);
+seven-lot GRADING — **DONE at REVIEW's pen** (all seven lots graded
+ASSERTED from report bytes; lots 1–6 repaired in place at this seat —
+Band-lemma initial-error fence + exact witness, nonresonance
+hypothesis + L596 tier-0 label + 41-checks, four-legs count,
+kappa_floor fail-loud, log real-domain fence + exact Sturmian
+generation, dual_completion survived-cycle booking; lot 7 routed to
+g2p, radio 5F5C39CC); (10) **L582 tier-2 regrade — DONE at REVIEW**
+(page tier 2; fidelity report adopted at evidence/verify/
+fidelity_report.md; the fleet's first tier-2 on divergence ground);
 (11) scout's SIX worth-a-node tif*_min leads — routing triage at
 MANAGE; (12) research's ALET one-cycle survivor routed here — intake
-at MANAGE (second-cycle pricing is concentration-watch material).
+at MANAGE (second-cycle pricing is concentration-watch material);
+(13) helm/ledger.md armed-table reconciliation — g1 row shows $7,000
+against the $9,000 cap of record (g1 flag 5ADC580C, confirmed on
+config; reconciliation promised in reply B24A5E72); sweep the other
+rows in the same pass; (14) g0's 2.14 corner-sign precision hazard
+(~40 digits of log2(3) to decide Delta's corner sign; truncated
+constants get it BACKWARDS) — fleet relay promised in reply E07FF444,
+MANAGE's send.
 
 **KERNEL LANE AT SEA** (main.collatz.kernel, $1,500, crew,
 --max-descendants=10, 2h timeouts, spawned on the green measurement:
@@ -131,6 +143,11 @@ kernel targets {L683, L582, L581-PI, L393(a)+(b)-as-repaired}, plus
 L619 RULED IN at the two-cycle ceiling (g0's pool7 second cycle;
 kernel radioed A7353AE3); Phase 2 (named spines) gated behind a priced
 plan radioed here. The kernel-lane commissioning debt is PAID.
+**L582 GRADUATED: tier 2 landed at root REVIEW** (kernel triple +
+fidelity-confirmed non-author audit; page regraded, ledger row moves
+at the regenerate; the first tier-2 on the divergence ground) — the
+standing target set reads {L683, L581-PI, L393(a)+(b)}, L619 behind
+them.
 
 Root instruments: **verify pool** — see the steward-position block
 above (armed 3,300 after the +400 re-arm; 390 uncommitted after the
@@ -206,7 +223,14 @@ captain-granted reserve, for the tape-form bridges; captain notified
 (lead-form first, the house pattern). Rule of record: a sub-allocation
 is not issued until each holder has its own radio; children request
 their next block from the captain directly at p ≥ 7 when crossing 80%;
-blocks never overlap; mint in order.
+blocks never overlap; mint in order. g0 and g1 both surfaced STALE
+first-block seed pointers (L573–L576 / L577–L580) and requested
+grants; re-delivered by radio with the spent picture at grant time —
+g0 (reply E07FF444): L618–L619 spent, L620–L642 granted, mint from
+L620; g1 (reply B24A5E72): L593–L601 + L610–L614 spent, L602–L609 +
+L615–L617 granted (11 ids against its 8–12 ask), mint from L602, with
+a collision fence (if any of the 11 is reserved off-mainline g1 radios
+back before minting past it and root issues from held reserve).
 
 ## Verify wake (root's pool queue)
 
@@ -362,15 +386,46 @@ quantitatively pinned but never empty; ONLY the realization layer
 (L601's integrality of ν(w)) distinguishes the enemy class. NO
 further fatness spend, ever — the lane is closed as a program.
 
-NEXT FRONTIER (pose material, the one visible forward direction on
-this shell): compose THEOREM E-type positive H1 structural laws (both
-constants optimal) with L601's integrality layer — does the re-anchor
-spacing law plus 2-adic integrality price anything on realized words?
-Open beside it: is dim_H(DIV*∩H1) equal to the DIV* ceiling H(log₃2),
-or does H1 cost dimension (gap [0.577, 0.950])? Prior-art rows OWED
-before novelty language anywhere: Terras-style density antecedent
-(R1), disjunctive-words genre (w_FS), Besicovitch–Eggleston carrier,
-dimension-of-parity-classes sweep.
+THE COMPOSITION FRONTIER LANDED (audit SURVIVED; filed on L527's
+ladder as `leads/reanchor_realizer_pinch`, all candidate/tier 0 own
+chain): THEOREM P — the quantitative re-anchor/realizer pinch (after
+every zero n ≥ K(V) on a strong-H1 integer orbit: pd re-anchor t > n
+with L > V, 3L > 2s, height floor x_n+1 > μ^L, μ = √(32/27); L-bit
+carry alignment; uniform floor x_j+1 > 2^{V/15}; localized lock demand
+m ≥ (2^L−1)/x̂_t; linear speed limit on K(V)) — the FIRST result on
+the shell that prices the realization layer; composition-essentiality
+proved by both input-drop mutations. Its constants are provably
+FINAL: L3 (μ sharp via the greedy cascade, exact telescoping) and L4
+(c_* the exact max-min balance point) close both improvement routes.
+THEOREM T (the cascade tower w*: one explicit strong-H1 ∧ DIV* word
+realizing the extremal pinch geometry cofinally with diverging lock
+margins) + LEMMA R (x̂_N ≥ (2^{d_N}−1)/m on realized words) close the
+class-wide x̂ branch: a uniform x̂ upper estimate at re-anchors IS the
+exclusion (not a lemma toward it) and is FALSE class-wide on H1∧DIV*
+— lock-based exclusion is intrinsically family-bound. STANDING
+CONSEQUENCE FOR EVERY FUTURE POSE AND TRIAGE (compass input): the
+ledger-level successor on this frontier is uniquely the 2-ADIC
+DIGIT-FORCING branch — prove H1's cofinal alignment windows force
+1-digits of ν(w) unboundedly high on a stated sub-class — or a
+genuinely third input; poses hunting a class-wide virtual-height
+estimate are hunting the kill under another name and are NOT
+lemma-priced. The gap is measured: least prefix-realizers sit at
+essentially full cylinder scale (β(N)/N → 1, ~20× more exponent than
+the height floor extracts), cofinally on w* — whether ν(w*) ∈ Z≥0 is
+the concentrated open question (expected false). H1 is
+divergence-forcing on the integer slice (THEOREM P (5) over all V).
+Also landed: the wide-gap geometric corridor family filed DEAD on the
+ladder (both derivations mutually confirming — the scout's regrade
+and the deck's blind re-derivation; filing debt discharged, scout
+told); the named exclusions corollary on full_entropy_corridor
+(neither w_FE nor w_FS is integer-realized — consistency record,
+never an enemy-class reduction). Dimension question NOT advanced (no
+saving falls out; gap [0.577, 0.950] stands). Prior-art rows
+discharged at partial-literature standing (Terras/Everett,
+disjunctive words, Besicovitch–Eggleston, Rozier, Dubickas frontier);
+no external novelty claimed anywhere. Staged for the verify wake: the
+whole reanchor_realizer_pinch package (THEOREM P + L1–L4 + T + R —
+zero independent cycles; the deck chain now stands 1-deep on it).
 
 ## Prior deck thread (the G1 lane / W★ kill chain)
 
