@@ -3796,3 +3796,82 @@ re-read. Probe debt: SEVEN rows carried. Ungraded debt: ZERO.
   L528 ladder; transposed_krvz_window_m2 → owner notes to g1, no edit of
   their route).
 - Probe debt: SEVEN (carried docket above). Ungraded debt: ZERO.
+
+## Iteration 24.18 graded rows (appended at 24.18 REVIEW; consolidation iteration — no fan-out; evidence provenance: tmp/experiment/24_18/p_{a..g}/ read from output artifacts directly this seat, never the summary alone; scratch paths are provenance only, never load-bearing — decisive numbers inlined below)
+
+### Iteration verification (this seat, from artifacts)
+
+No fan-out (plan: no-launch consolidation; SURVEY verified the 24.17
+artifact inventory 12/12 present, manifest whole, and composed the
+EXPERIMENT dispatch complete-at-dispatch). EXPERIMENT executed the ENTIRE
+carried docket — 7/7 probed, zero not-probed — detached seat, exact
+arithmetic, per-probe FORMULATION.md pre-registered, per-directory
+SHA256SUMS all OK (VERIFY_OUTPUT.txt: "RUN VERDICT: all manifests and
+summary-structure checks pass"). P-A's witness independently replayed in a
+second language; P-C's raw zero pattern used as the normalized search's
+positive control; P-E retains the fetched primary PDF + page images; P-G
+freshly re-ran both adopted certificate legs. Every verdict below read
+from output.txt/JSON artifacts directly. Lens tags on carrying rows scoped
+to the 24.17 plan §2 lens statement (restated in the 24.18 plan §2) — probe
+verdicts mark evidence, never re-grade lens tags.
+
+### Probe-verdict marks (additive on the named rows; grades this seat)
+
+| probe | carrying row(s) | verdict (headline read from artifact) | grade action |
+| --- | --- | --- | --- |
+| P-A | four_to_minus_D_pricing (refine consumed) + m_transport_lemma (falsification control) | **falsified-as-probed (the crude uniform cap E<=1)**: exact witness M=125687199, bitlen 27, T^9(M)=536870911=2^29-1, v2+29, E=2 — independently replayed (reaches 1 in 295 shortcut steps, replay max E=2). Complete census < 2^24: 8,388,607 odd seeds, zero capped, max E=1; extension exhausted 62,843,598 further odd seeds before the witness, zero capped. Fixed-multiplier-3 trees (13 trees, 3,250,000 nodes, D=24..36) structurally could not see this multiplier-1 target — recorded so nobody re-runs that shape | the refine row's licensed re-entry is now CONSUMED with its answer: the census two-completion prediction (E>=2 exists above 2^24 at O(0.1)/band) got its witness — the root's concentration caution has its exhibit; uniform-cap readings dead at any fidelity that cites the finite census; m_transport_lemma row survives with the E>=2 pricing folded (transport statements must price >= 2 excess bits) |
+| P-B | m_transport_lemma | **falsified-as-probed (the crude cross-class uniformity)**: on 25,951 verified consecutive-anchor pairs (mutation fires 18,512), the 85 post-deep pairs split u=1: 78/78 force d'=1; u=3: 7/7 carry every d'>=2 — depth maximally concentrated in one normalized phase class, a direct residue consequence of the one-step closed form | version death, not idea death: the surviving pose sharpened to anti-concentration WITHIN u=3 at higher moduli (refine: stratify 3^d m mod 2^{g+j}, j>2); folded into the filed route entry |
+| P-C | sunit_alignment_bridge | **falsified-as-probed (raw-form G2) + normalized form survives**: windows 6/6/8/10 terms zero vanishing subsums (exhaustive); raw global 32-term form EXACTLY ONE — (-2^1061·3^0)+(+2^1061)=0, endpoint/target presentation artifact (target shift to 2^1062 removes it; mutation control fires); normalized 30-term form ZERO proper vanishing subsums (exact MITM 32,768/half; pair reinsertion reproduces raw pattern as positive control) | G2 re-posed on the NORMALIZED presentation (version death answered by normalization — the compression idea untouched); folded into the filed route entry; general normalized G2 stays the open bridge leg |
+| P-D | unified_pin_lemma | **survived-probe (calibration)**: 1,604 exact defects across seeds 27/703/26623/3397045351, N<=400; histogram {0:685,1:677,2:95,3:64,4:43,5:23,6:10,7:2,8:2,9:1,10:1,11:1}; max defect 11 uniquely at (26623,11,11,0); control 31911 reaches 8; both center computations (Fraction-sum vs closed form) agree on every prefix; leading-(-1) mutation fires 401/401 per seed | the denominator cap is often non-sharp (up to 11 powers of 3) AND the max sits in an initial all-odd prefix — raw defect is NOT a separating statistic; the CHARGE LAW pose must be event-conditioned; folded into the filed route entry |
+| P-E | transposed_krvz_window_m2 | **survived-probe, STRONGER form**: Rochev Izv. 75 (2011) Theorem 1.1 checked hypothesis-by-hypothesis at (5,1) and (30,1) — ALL PASS (threshold lower bound 189/116 > 8/5 while every strip instance has lambda <= log2(3) < 8/5 by 3^5 < 2^8; truncation controls 40/45/50 digits hold; point-ratio and P(0) conditions pass); the theorem DIRECTLY gives linear independence of 1, T_q(a1), T_q(a2) — the bespoke A_2(2)=1/4 / B(2)>=0.0883 split is UNNECESSARY; the paper contains no such constants. Deepening: adversarial hypothesis audit found no gap; the seed-collapse bridge closed by a finite block telescope + two convergent Q_2 regroupings, 54-case three-way control CHECKS=10 FAILURES=0 | mark: worth-a-node evidence upgraded — tier-0 candidate family corollary: every arithmetic growing-run/growing-gap word with positive d_0,g_0,c,h and 3^c > 2^{c+h} has irrational seed (source-backed lead evidence, NOT a promoted claim; theorem statement checked, proof NOT audited; no transfer to general H1 words). Owner note to g1 rewritten around the direct-theorem replacement (below) |
+| P-F | cluster_deficiency_census | **survived-probe (narrowly)**: exhaustive to 2^20 (524,287 odd seeds); max single deficient-step depth 19 at (919519,0,5,23,19,18), bitlen 20, relative depth -1 (independent replay verified); old max 13 at (43099,...) reproduced exactly; bands 17/18/19/20 maxima 13/14/14/19, no D_1 >= bitlen step above 2^16; slack-1 mutation fired (+3,607,856 detections). Six low-bit enemy steps below 2^7 truthfully recorded (incl. (27,26,3,33,6,4) with D_1-bitlen=+1) — the calibration must be band-relative, never a universal all-seed cap | worth-a-note grade unchanged; the high-band margin is ONE bit — the statistic is close to its own refutation and licenses nothing asymptotic; G-E upgrade consumed |
+| P-G | window_floor_strip_kill | **survived-probe (mint prerequisite GREEN)**: fidelity CONFIRMED, zero discrepancies — live dossier records delta1=1/20, delta2=199/200, g(k)<=3k^{199/200} k>=2^29, constants map-level/orbit-uniform; at a=k=2^J GT(6) collapses to N_J <= 8(J+1)·2^{199J/200} (coefficient 8 an immediate exact collapse, NOT literally printed in b1 — one inequality); dividing by 2^J gives exponent -1/200 and b1's dyadic summation follows immediately; finite exact boundary sweep J=29..400 (372 rows) clean; mutation control: coefficient 6 fails symbolically; b1 rerun majorant ceiling 960187, both adopted verdict lines reproduced | the quotable mint-gating verdict for the ROOT's WINDOW-FLOOR decision (in the 24.18 digest); folded into the filed route entry |
+
+### Cuts at PLAN (ledger entry per manifest; reasons verbatim from plan §4)
+
+| angle | status | reason |
+| --- | --- | --- |
+| CUT-A any fan-out against unchanged 24.17 position | dead-at-plan | re-survey fence: parent not moved, 24.17 six are the freshest ground; opt-in = the state moving |
+| CUT-B event-stream cluster-quotient re-pose (CUT-1 licensed re-entry) | dead-at-plan | a SURVEY question, not a probe — needs a launching iteration's width; opt-in = first launching SURVEY (24.19 aim candidate) |
+| CUT-C narrow adversarial-audit fan-out on the 24.17 six | dead-at-plan | filing-first (24.15 precedent): unfiled leads invisible to fronts; audits serve owners' mint/adopt decisions; opt-in = no owner adoption by 24.19 PREPARE |
+
+### Filing record + debt position (24.18)
+
+- FILED this seat (fd4 discharge, five corpus entries — worth-a-node rows
+  file at routes/ per the ladder canon; the plan's leads/ shorthand
+  corrected here, deviation noted in the post-mortem):
+  - `L527/routes/unified_pin_lemma/` (P-D census + event-conditioned
+    charge-law pose folded; boundary rider G-D carried);
+  - `L527/routes/m_transport_lemma/` (P-A witness + E>=2 pricing, P-B
+    concentration + refined u=3 pose, polarity fact, refuted neighbors);
+  - `L527/routes/sunit_alignment_bridge/` (P-C raw kill + normalized
+    survival folded; G2 re-posed on normalized form);
+  - `L527/routes/complexity_amplification_floor/` (reformulation entry:
+    direction STRONGER, bridge Morse–Hedlund priced);
+  - `L528/routes/window_floor_strip_kill/` (P-G fidelity verdict folded;
+    mint = root's pen, entry poses only; honest note: not an end-to-end
+    map, L528's MAP shelf remains empty).
+- OWNER NOTE composed for g1 (fd4-6; COMMIT radios via parent routing per
+  the deficit_death_clock precedent; NO corpus edit of their route page):
+  "transposed_krvz_window_m2 owner note (24.18): (1) P-E replaces
+  Milestone 1 — Rochev Izv. Math. 75 (2011) 177-221 Theorem 1.1 checked
+  hypothesis-by-hypothesis COVERS (5,1), (30,1), and the whole
+  two-place-big strip directly (threshold bound 189/116 > 8/5 >
+  lambda = log2 3 - epsilon on the strip; truncation controls hold); the
+  bespoke A_2(2)=1/4 derivation and the B(2) >= 0.0883 whole-strip
+  criterion are UNNECESSARY on this route — the paper supplies no such
+  constants and needs none; statement checked, proof NOT audited (that
+  audit is the honest residual if you consume the theorem). (2) The
+  seed-collapse bridge is closed at tier 0 by a finite block telescope +
+  two convergent Q_2 regroupings (54-case three-way control, artifacts
+  under the scout's 24.18 experiment scratch). Net: tier-0 candidate
+  family corollary — every arithmetic growing-run/growing-gap word with
+  positive d_0,g_0,c,h and 3^c > 2^{c+h} has irrational seed; NO transfer
+  to general H1 words. (3) Standing from 24.17: the reach-formula
+  convention slip (certified A7) on your route page and the m=2 two-point
+  gap framing are superseded by (1)-(2)."
+- Probe debt: ZERO (docket executed whole, 7/7). Ungraded debt: ZERO.
+  Filing debt: ZERO (fd4 discharged; first zero-debt close since 24.15).
+- Standing unconsumed shelf: carry_capacity_bz + hkrs retrieval buys
+  (research/g1 queue, radioed-unconsumed); CUT-B re-pose + CUT-C audit
+  fan-out are the 24.19 aim candidates per their opt-ins.

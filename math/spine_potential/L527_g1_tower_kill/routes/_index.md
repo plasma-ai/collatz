@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T15:57:10Z
+updated: 2026-07-31T17:38:53Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -87,6 +87,15 @@ and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/complexity_amplification_floor/_index|complexity_amplification_floor/]]: Reformulation entry (direction: STRONGER; bridge: Morse-Hedlund,
+elementary). The complexity floor p_{bits(nu(w))}(n) >= n+1 for every
+H1 word implies the tracked-integrality frontier's minimal form and
+also kills rational seeds. Machine datum: the tower word has minimal
+input complexity p(n) = n+1 while bits(nu(w*)) shows maximal 2-kernel
+F2-rank at every level and full p(n) = 2^n through n = 9 — maximal
+complexity amplification. The regularity lane's polarity inverts;
+identification lanes are dead; the floor is the live pose.
 
 [[spine_potential/L527_g1_tower_kill/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion campaign over the tower kill's
 explicit enemy inventory, in tape coordinates. Seven links: the L601
@@ -190,6 +199,16 @@ collapses onto one computable branch. Exact 20,000-letter marches
 show the forced non-slot channel persistently active; the per-slot
 shortcut lemma is falsified: a block-level invariant is the
 remaining proof obligation.
+
+[[spine_potential/L527_g1_tower_kill/routes/m_transport_lemma/_index|m_transport_lemma/]]: Isolates the single non-circular residue in the measure-to-pointwise
+gap: at frozen m, deep g-events lie on one progression mod 2^{k-2}
+(elementary LTE), with the one-step closed form
+d' = v2(oddpart(3^d m - 1) + 1). Machine-refuted neighbors recorded
+exactly (raw-depth repulsion, per-window positivity, per-event spend
+floors — all false). The finite excess cap E <= 1 is refuted by the
+exact witness M=125687199 (depth pair (27,29), E=2); depth statistics
+concentrate in the u=3 phase class, so the surviving pose is
+anti-concentration within that class at higher moduli.
 
 [[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the verified AP-ramp construction
 upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
@@ -297,6 +316,15 @@ p_w(K) = O(K^2) by rotation coding, so its C_fire placement is a
 candidate proof, not a measurement. Rides the exclusion law's own
 audit gate. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge/]]: The carry run-compresses into pure 2-3-S-units: the cofinal alignment
+family is a family of S-unit forms with one fixed integer coefficient
+and O(log^2 t) terms on tower geometry. A p-adic subspace-genre kill
+needs exactly two named gaps beyond the published frontier: G1
+n-uniformity, G2 compressed non-degeneracy. Probed: the raw 32-term
+form has exactly one vanishing subsum (endpoint/target pair, a
+presentation artifact); the normalized 30-term form has zero.
+Ineffective conclusions suffice (the kill consumes no constants).
+
 [[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
 the tape-infinitude equivalence (L601), the finite-window
 obstruction theorem (L600), the tape-bit dictionary, and the SUST
@@ -323,6 +351,15 @@ Collaboration is provably transparent (relocates the root, never
 creates, destroys, splits, or amortizes capacity). Probed at scale,
 zero violations. Carries the typing-rule obstruction package (no
 resultant eliminant; no global 2-adic position-channel extension).
+
+[[spine_potential/L527_g1_tower_kill/routes/unified_pin_lemma/_index|unified_pin_lemma/]]: THEOREM P's L-bit alignment, the tracking dictionary's forecast bit
+law, and the event dictionary are one congruence family: one predicate
+P(N, Lambda), six presentations, sharpest form the 2-adic pullback
+v2(x_N+1) >= Lambda iff |n - z*_N|_2 <= 2^{-(N+Lambda)} with rational
+centers z*_N in Z[1/3]. Machine battery green both directions with
+mutation controls; the supply-cap face dissolves into the
+measure-to-pointwise gap; v3-defect census of the centers probed
+(max defect 11, event-conditioned refinement posed).
 
 [[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/_index|vw_measure_dividend/]]: The printed theta theorems are quantitative and the corpus imported
 only the qualitative corollary: instantiating Vaananen-Wallisser's

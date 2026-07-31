@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T14:31:18Z
+updated: 2026-07-31T17:38:53Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -230,6 +230,16 @@ instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
+contains a strictly stronger per-window theorem — WINDOW-FLOOR:
+N_J <= 8(J+1)*2^{J*199/200} orbit points per dyadic block, constants
+map-level and orbit-uniform, J >= 29, zero new mathematics. Composed
+with the corner's height law (L146 P3 deposit positivity) it empties
+every growth exponent in (1, 200/199) and all regularly-varying
+index-1 profiles from the post-FLOOR corner, reversing the "sieve
+buys no margin" verdict. Source fidelity re-read confirmed exactly;
+the mint of WINDOW-FLOOR as its own row is the root's decision.
 
 ***
 

@@ -685,3 +685,15 @@ carries no model field — 6.3 precedent, disclosed each time.
   / stand down at $80) worked as intended — no mid-grade death risk.
 - **24.16 survey scratch archived** to tmp/archive/survey_24_16/ before
   launch, copy diff-verified (COPY-VERIFIED) pre-delete.
+
+## Filing rung is graded, not quoted (24.18)
+
+The 24.18 PREPARE brief and plan both carried "leads/ entries" as the fd4
+destination shorthand; the step canon's rung rule (worth-a-note → leads/,
+worth-a-node → routes/) is what actually governs, and all five fd4 rows
+were worth-a-node → filed at routes/. Rule for future briefs: name the
+TARGET LADDER only (claim + fd item), never the rung — REVIEW reads the
+rung off the grade at filing time. Also: wiki CLI must run from the
+worktree root (a cwd inside math/ errors with "Path is inside the wiki");
+and new-entry cross-links need the /_index suffix on folder targets or
+lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).
