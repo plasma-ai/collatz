@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T01:28:15Z
+updated: 2026-07-31T06:39:55Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -51,6 +51,14 @@ amenable and Tarski-safe. The two poles sandwich the problem, parity is the
 piece structure separating them, and each pole enforces a design law on
 instruments.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/auxiliary_modulus_vacuity/_index|auxiliary_modulus_vacuity/]]: Dead: auxiliary-modulus programs against the closure demand are
+vacuous. The demand Delta | Sigma(w) is p-adically supported exactly
+on the primes of Delta: for any modulus M coprime to Delta the
+demand imposes no constraint mod M whatsoever, killing every
+auxiliary-modulus shadow — covering-congruence programs included.
+Reopen only for an instrument whose modulus provably shares a prime
+with Delta without naming it.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol/]]:
 Open lead: six recorded links order the Banach-Tarski entries into one gated
 protocol -- L269's certified atom counts as D1's acceptance test, L153(d) as
@@ -67,6 +75,15 @@ by x2, x3) is exactly the two finite-place directions, and the archimedean line
 (the drift character of L48's mean-blindness brick) lies inside Sigma because
 integer coefficients absorb expansion. The reopening condition is priced as
 impossibility inside the valuation framework. Tier-0 context.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling/]]: Dead: character/symbol arguments cannot close primitive m >= 3
+vanishing demands at the full modulus. Characters are
+multiplicative, the demand is additive: a primitive m-term
+vanishing sum admits NO symbol consequence, so every character
+instrument reaches exactly the two-term-reducible strata (one bit
+per stratum). Bounds the opposite-symbol route. Reopen for a
+reduction making the target class two-term-reducible, or an
+additive-multiplicative bridge with a named sign-site.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]:
 Open lead: L153(d), kernel-held, proves a non-root closed +1 backward-chain
@@ -94,14 +111,14 @@ Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier/]]: No published effective theorem forces a large prime factor of
-2^A - 3^K uniformly at mixed near-critical exponents: fixed-form
-rows (Shorey; Bugeaud) carry constants degrading in the fixed
-exponent K, Stewart's Lucas/Lehmer bound covers only same-recurrence
-terms, and effective S-unit theory (Bajpai-Bennett, five terms over
-{inf, 2, 3}) needs fixed coefficients the moving quotient denies.
-Exemplar: the single prime 44,835,377,399 | D_5 certifies the (7, 5)
-census's total window miss.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/mod_delta_relation_lattice/_index|mod_delta_relation_lattice/]]: Open lead (reformulation, weaker-but-informative): the relation
+lattice {(a,b): 2^a 3^b == 1 mod Delta} meets the exact size box
+2^|a| 3^|b| < |Delta| only at (0,0) at every probed cell — a
+"mod-Delta Mann with size" injectivity lemma, verified at five
+cells AND the negative twin (7,11). The lemma is sign-neutral: a
+feeder whose consumer must spend the sign; the once-proposed
+sign-asymmetry mechanism is falsified by the twin. Upgrade: a
+general-cell proof plus a sign-spending consumer.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/monks_ap_sufficiency/_index|monks_ap_sufficiency/]]: Reformulation lead (literature import): the conjecture — and
 separately the nontrivial-cycle and divergent-orbit conjectures —
@@ -110,6 +127,24 @@ is restatable on ANY single arithmetic progression {A + Bn}
 bridge is published, so the entry is pure domain freedom: any
 future positive argument may choose one AP to its liking. No
 corpus consumer yet; twin-transports verbatim (consumes nothing).
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction/]]: Dead: no bounded-term reduction of the m-block closure equation
+exists. Content-freeness blocks rescaling, wrap quantization blocks
+recentering, multiplicative independence of 2 and 3 conserves the
+monomial count, and x is word-determined — so "absorb the rest into
+x" and every fixed-term-count normal form fails structurally.
+Fences proposals feeding the m-block demand to fixed-arity
+machinery. Reopen only with an explicit term-count-reducing
+identity checked at a toy cell.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/no_conjugation_wall/_index|no_conjugation_wall/]]: Dead: the classical vanishing-sum shelf does not transport to
+(Z/Delta)^x at unknown factorization. Every classical closer of
+m-term vanishing sums — Mann descent, Conway-Jones, norms, BCH
+spectra, field descent — consumes Galois conjugates at a
+load-bearing step, and Z/Delta with unknown factorization supplies
+no Galois action, no norms, no conjugate sums. Reopen only for
+machinery whose load-bearing step is conjugation-free (the
+small-order gcd sieve is the recorded legal shape).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]:
 Open literature lead: Juschenko-Monod (Theorem A) makes topological full groups
@@ -145,6 +180,15 @@ fences: each moment is a fenced finite-ball return probability, the limit is an
 infinite-tail invariant. Kesten's criterion makes component amenability a
 candidate separating datum; calibrations: the three negative cycle components
 and the G_5 control M_5.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/second_root_factor_bridge/_index|second_root_factor_bridge/]]: Open lead: the genus-flavored dichotomy "an inequivalent second
+square root of 2 mod Delta exposes a factor" has a TRUE computable
+branch — gcd(s -+ r, Delta) splits Delta, witnessed at (8,13),
+Delta = 1631 = 7 * 233 — but the branch is the elementary
+root-splitting lemma. The whole burden is the unpriced bridge:
+produce an inequivalent root FROM a closure stratum without
+factor-equivalent information; no positive toy closure exists to
+calibrate such a map.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index|signed_schreier_geometry/]]:
 Open lead: Kohl's three-involution Collatz group turns reaching one into

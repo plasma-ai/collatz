@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:50:45Z
-updated: 2026-07-31T03:50:45Z
+updated: 2026-07-31T05:35:00Z
 ---
 
 # leads
@@ -44,17 +44,21 @@ Survey: pose-feeder question (what closes m-term vanishing congruences at a
 modulus of unknown factorization) + two rider charges; width 5, run
 wf_4d3f156c-0f6, 5/5 reports delivered, pins verified opus on every recorded
 agent meta row (effort rides only the persisted script; recorded rows carry
-model, not effort). EXPERIMENT: 3 plan-capped probes, all delivered with
-exact-arithmetic verdict blocks (step row completed at $7.25;
-`fractal node activity` does not expose the EXPERIMENT model row — the
-gpt-5.6-sol pin is not independently verifiable from the recorded surface,
-noted honestly). REVIEW was cut short by budget exhaustion before writing any
-row; grading was completed at COMMIT under REVIEW's rules, from the survey
-reports, the woven lead sheet, and the EXPERIMENT summary as they sat on
-disk. Grading provenance (this-iteration scratch, survives until the next
-launch's reset): the five reports and LEADS.md under the node's tmp/survey/,
-probe artifacts under tmp/experiment/. Decisive evidence is inlined in each
-row below because scratch paths are not durable citations.
+model, not effort). First probe wave: 3 plan-capped probes with
+exact-arithmetic verdict blocks; grading completed under REVIEW's rules from
+the reports, the woven lead sheet, and the probe summary on disk. Second
+probe wave (upgrade probes of not-probed notes, grade-only constraint in
+force): 5 probes P1-P5, all delivered with verdict blocks and a byte-for-byte
+verification log; record at tmp/experiment/SUMMARY.md with per-probe
+directories p1_small_order_sieve .. p5_genus_dichotomy (this scratch replaced
+the first wave's probe directories; survey reports still under tmp/survey/).
+Decisive evidence is inlined in each row below because scratch paths are not
+durable citations; P1's decisive scripts are preserved durably at the filed
+route's evidence/ home. Filing debt discharged whole at REVIEW: three
+worth-a-node filings (two fresh routes with end-to-end maps folded in as map
+sections; one in-place promotion leads/->routes/), four wall entries, two
+wall folds, the demand-set sharpening, and three probed-note filings — filed:
+fields per row below name the corpus paths.
 
 ## Rows — worth a node
 
@@ -90,7 +94,33 @@ row below because scratch paths are not durable citations.
   candidate proof survive on their own merits.
 - what landing buys: the m = 3 rung of the closure-congruence pose, by
   elementary size arithmetic — hypothesis-free at the corner cell.
-- filed: not yet (filing debt, next REVIEW). consumed: —
+- filed: `math/spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/`
+  (route; the map_wrap_undershoot sketch folded in as its End-to-end
+  map section per anatomy — a map is a route run toward the kill, one
+  idea one entry; fourth amendment cited, poses m >= 92 only, no D(Q)
+  route; folding check executed on the page: the (x+1)-side lift is
+  the grouped form read at ONE block start, this route quantifies
+  over ALL m rotations — distinguished, not duplicated). consumed: —
+- merged-state mark (additive): the parent's 2.12 landed L119's
+  `unconditional_corner_m_floor` lead whole (candidate + green engine:
+  m >= 92 at the corner from L2 + run law + Theta alone, X*-free) and the
+  door's FOURTH AMENDMENT (counting family pinned at exactly m = 92,
+  deficit 23.85 bits to m >= 93; size window exhausted at the corner).
+  Bears on this row two ways. (i) Sub-problem (a), the m = 3 corner
+  undershoot proof, is corner-subsumed: by the parent's own m = 2
+  precedent on the full_modulus lead ("zero live-minima purchase" — the
+  kill is implied by the stronger m-floor), an m = 3 kill grades the same;
+  its residual value is mechanism diversity only. The row's live edge is
+  sub-problem (b) — the bulk instrument on the m >= 92 strata — and the
+  stratifier vocabulary as input to the closure congruence. (ii) The
+  full_modulus page now fences successor poses: "should NOT route through
+  a D(Q) omission theorem: the counting instrument dominates that route
+  below m = 92 and saturates there" — any filing of this row cites the
+  fourth amendment and poses at m >= 92 only. Folding check owed at
+  filing: the page's new exact (x+1)-side integer lift (92 positive
+  per-block terms; normalized window bit in (1, 1.5340]) is close kin to
+  this row's per-rotation grouped forms — fold or sharply distinguish
+  (rotations = the lift read at each block start), never duplicate.
 
 ### opposite_symbol_reciprocity_ladder
 - idea: at the positive corner parity class, m=2 closure forces opposite
@@ -122,7 +152,17 @@ row below because scratch paths are not durable citations.
 - what landing buys: a factorization-free parity sieve on the m=2 and
   two-term-reducible strata of the closure congruence, composable with the
   stratum inventory (stratum_kill_engine row).
-- filed: not yet (filing debt). consumed: —
+- filed: `math/spine_potential/L526_no_nontrivial_t_cycles/routes/opposite_symbol_reciprocity_ladder/`
+  (route; the map_character_strata sketch folded in as its End-to-end
+  map section; narrowed to two-term-reducible strata within m >= 92
+  words, fourth amendment cited; the one-bit reach bound carried by
+  cross-link to the filed ceiling entry). consumed: —
+- merged-state mark (additive): the m = 2 instance at the corner is now
+  killed at candidate rung on the full_modulus lead itself (two-block
+  complement identity, graded zero purchase), and the counting family pins
+  m >= 92 — this row's m = 2 headline target is moot at the corner. The
+  live target narrows to the two-term-reducible strata WITHIN m >= 92
+  words; the filing poses there, citing the fourth amendment.
 
 ### mixed_exponent_valuation_sum_audit
 - idea: compose Chim 2025 / Bugeaud–Laurent 1996 two-variable p-adic two-log
@@ -147,15 +187,24 @@ row below because scratch paths are not durable citations.
   orbit-route window) — the tag the predecessor filing itself carries,
   unchanged by this grade.
 - not probed by EXPERIMENT (out of probe scale — recorded decision at the
-  weave). filed: the target filing already exists in-corpus; the graded edge
-  + repricing note are filing debt (sharpen in place, never duplicate).
-  consumed: —
+  weave). filed: the existing filing PROMOTED per anatomy's ladder
+  (git mv leads/ -> routes/), now at
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/` with
+  the opening rewritten for the route rung (mechanism = the two-variable
+  p-adic composition; posed sub-problem = the constants audit), the
+  existence/identity wall attached as its own section with the
+  consumer sentence repointed (existence banked; NAMED prime owed),
+  inbound links fixed, stale generated index row
+  reconciled. consumed: —
+- merged-state mark (additive): the mixed_exponent_prime_frontier filing
+  was untouched by the parent's 2.12 merge — row and repricing note stand
+  as graded.
 
 ## Rows — worth a note
 
 ### small_order_strata_sieve
-- idea: the factorization-free residue of Mann/Dvornicich–Zannier — per-
-  stratum resultant/gcd certificates gcd(Delta, cleared(g^d - 1)) for all
+- idea: the factorization-free residue of Mann/Dvornicich–Zannier —
+  per-stratum resultant/gcd certificates gcd(Delta, cleared(g^d - 1)) for all
   small orders d at once (no divisor named) + a char-0 combinatorial branch
   (admissible partial-sum exponents never pair off mod d); generalizes
   L573's single-prime conductor sieve to every small-order prime of Delta.
@@ -165,7 +214,33 @@ row below because scratch paths are not durable citations.
   they compose across d as claimed, regrade at node bar.
 - lens: divisibility face; sign inherited from the size relation on the
   surviving huge-order strata; twin answer owed at the probe.
-- filed: not yet (filing debt). consumed: —
+- probe verdict (additive; record tmp/experiment/p1_small_order_sieve/,
+  decisive scripts preserved at the filed route's evidence/): the upgrade
+  condition FIRED at proved-identity strength — exact cross-power
+  elimination gives G_d = gcd(Delta, cleared(g^d-1)) =
+  gcd(Delta, 2^d-1, 3^d-1), whose divisor characterization proves
+  gcd(G_m,G_n) = G_gcd(m,n) for ALL m,n (matches every direct toy gcd,
+  d <= 30, six cells); the O(d)-bit form repairs the naive corner scale
+  wall (>= 1.2e20 bits), and the exhaustive corner scan finds G_d = 1
+  for all d <= 20000 (11,925 nontrivial H_d, max 328 bits) — every
+  prime of the corner modulus has ord_p(g) > 20000; anchor
+  p = 17218217 has ord_p(g) = p-1 (large-order regime inhabited; gap
+  20000 < d < 17218216 unscanned). What died: the transported
+  two-branch transfer skeleton (falsified-as-probed) — the third branch
+  Phi_d | R_d != 0 is inhabited on live exact-order strata (6,467
+  witnesses across three toy cells, all half-turn symmetric, factor
+  1 + T^(d/2) — routes to the two-term-reducible strata). Twin answer
+  delivered: the gcd mechanism is sign-blind ((7,11) passes
+  identically); sign spent by consumers.
+- REGRADED: worth a node (per the recorded upgrade condition). Posed
+  sub-problem: (a) repair the skeleton to the explicit trichotomy with
+  the degenerate class handed to the symbol engine; (b) extend the
+  corner elimination past d = 20000 via the succinct identity.
+- refine: the two-branch dichotomy version died; the sieve idea
+  survives with the third branch explicit.
+- filed: `math/spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/`
+  (route, with evidence/succinct_identity/ carrying the decisive
+  scripts and the d <= 20000 output). consumed: —
 
 ### factorization_free_order_floors
 - idea: multiplicative-order lower bounds mod Delta from pure size — Delta |
@@ -189,6 +264,9 @@ row below because scratch paths are not durable citations.
   strata at toy cells; consumer of opposite_symbol_reciprocity_ladder.
 - lens: rides the symbol law's sign-site (J(-1|Delta) trichotomy).
 - filed: not yet. consumed: —
+- merged-state mark (additive): rides the symbol row's narrowing — the
+  live strata are the two-term-reducible classes within m >= 92 words
+  (m = 2 at the corner is dead at candidate rung; counting pins m >= 92).
 
 ### periodic_pattern_escape
 - idea: effective Fel'dman/Baker-class quadratic separation forces the CF of
@@ -209,8 +287,10 @@ row below because scratch paths are not durable citations.
 - lens: twin-symmetric feeder (an alpha = log2 3 statement); sign spent by
   the consumer (the demand set's window/renewal legs on L372's ground) —
   named, per the charge.
-- filed: not yet (targets the demand_set_published_frontier ground: sharpen
-  in place). consumed: —
+- filed: folded into
+  `math/g0_cycles/L372_area1_shell/leads/demand_set_published_frontier/`
+  (the quadratic-separation instrument section; sharpen in place).
+  consumed: —
 
 ### injectivity_radius_mod_delta_mann
 - idea (reformulation quarry): the relation lattice {(a,b): 2^a 3^b == 1 mod
@@ -221,7 +301,16 @@ row below because scratch paths are not durable citations.
   cells; bridge obligation priced before any consumer leans on it.
 - lens: both faces coupled (size box x relation lattice); sign via Delta > 0
   in the box asymmetry — owed a check at the probe.
-- filed: not yet. consumed: —
+- probe verdict (additive; record tmp/experiment/p2_injectivity_radius/):
+  falsified-as-probed on the SIGN half — exhaustive enumeration of the
+  entire exact box at every plan cell finds lattice ∩ box = {(0,0)} =
+  Z(A,-K) ∩ box, INCLUDING the negative twin (7,11), 63 box points: the
+  claimed Delta > 0 box asymmetry is false (falsified-by-twin). What
+  died: the sign-consuming instantiation; the lattice lemma survives
+  sign-neutral. Grade stands worth a note with corrected direction
+  (weaker-but-informative feeder; consumer must spend the sign).
+- filed: `math/spine_potential/L526_no_nontrivial_t_cycles/leads/mod_delta_relation_lattice/`.
+  consumed: —
 
 ### leading_run_dictionary
 - idea (reformulation, agent-stated implication EQUIVALENT with exact
@@ -230,12 +319,37 @@ row below because scratch paths are not durable citations.
 - grade: worth a note, not-probed. Upgrade: verify the bridge exactly at
   small q; then it opens digit-combinatorics tools on the HR horn.
 - lens: twin-symmetric feeder; consumer spends the sign (as above).
-- filed: not yet. consumed: —
+- probe verdict (additive; record tmp/experiment/p3_leading_run_dictionary/):
+  falsified-as-probed on the EQUIVALENCE — the exact local D <-> run
+  bridge survives both directions on the certified CF prefix, but exact
+  HR is q_j * 2^(r_j-1) > 2^j (a last-past-active-depth predicate) while
+  the run encodes |D_j| and future approximation; the zero-slack
+  threshold has the exact false positive (q,p) = (5,8) (L = 4,
+  2^4 = 16 >= 15 = 3q, next digit 2). What died: the "equivalent"
+  direction; the corrected local dictionary survives as
+  weaker-but-informative. Grade stands worth a note, corrected
+  direction.
+- filed: folded into
+  `math/g0_cycles/L372_area1_shell/leads/demand_set_published_frontier/`
+  (probed-dictionaries section; sharpen in place). consumed: —
 
 ### record_count_reformulation
 - idea: HR as a record-count statement (agent-stated implication:
   equivalent). grade: worth a note, not-probed; upgrade = bridge check.
-- filed: not yet. consumed: —
+- probe verdict (additive; record tmp/experiment/p4_record_count/):
+  falsified-as-probed — the claimed equivalence between positive
+  additive ladder surplus and a coefficient-gap record count is refuted
+  by an exact adaptive continued fraction: 4*2^j <= q_j <= 8*2^j
+  inductively (checked to j = 2000; integer-power witnesses at
+  delta = 1/2, 1/10, 1/100), surplus uniformly positive yet record
+  count j+1 beats (1-delta)log2 Q once delta(j+3) > 2. What died: the
+  coefficient-gap equivalence as stated (strictly stronger than the
+  surplus); the corrected candidate (coefficient-1 additive record
+  bound) survives with its bridge unpriced. Grade stands worth a note,
+  corrected direction.
+- filed: folded into
+  `math/g0_cycles/L372_area1_shell/leads/demand_set_published_frontier/`
+  (probed-dictionaries section). consumed: —
 
 ### certified_digit_factory
 - idea: extend the certified CF digit stream of log2 3 ("the only moving
@@ -250,7 +364,17 @@ row below because scratch paths are not durable citations.
   language: speculative).
 - grade: worth a note, not-probed. Upgrade: a toy-cell probe of the
   dichotomy's computable branch.
-- filed: not yet. consumed: —
+- probe verdict (additive; record tmp/experiment/p5_genus_dichotomy/):
+  survived-probe, honestly reduced — the computable branch is TRUE
+  (at (8,13), Delta = 1631 = 7*233, planted roots r = 1250, s = 1313
+  both square to 2; gcd(s-r,Delta) = 7, gcd(s+r,Delta) = 233) but is
+  the elementary root-splitting lemma; the ENTIRE burden is the
+  unpriced word-to-root bridge (produce an inequivalent root from a
+  closure stratum without factor-equivalent information), and no
+  positive toy closure exists to calibrate a candidate map. Grade
+  stands worth a note with the bridge named as the open question.
+- filed: `math/spine_potential/L526_no_nontrivial_t_cycles/leads/second_root_factor_bridge/`.
+  consumed: —
 
 ### size_to_order_lemma
 - idea: converts GPF-row currency into order-condition currency (feeds the
@@ -306,40 +430,54 @@ row below because scratch paths are not durable citations.
 - unknown factorization = no Galois action on Z/Delta: every classical
   vanishing-sum closer (Mann descent, norms, BCH spectra, field descent)
   consumes conjugates at a load-bearing step. Scopes the whole transported
-  vanishing-sum shelf. filed: not yet.
+  vanishing-sum shelf. filed:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/no_conjugation_wall/`
+  (status: dead; conjugation-free legal shapes named).
 
 ### free_x_vacuity
 - one-line proof in the survey report: the closure demand is p-adically
   supported exactly on the primes of Delta — any modulus M coprime to Delta
   sees nothing. Kills all auxiliary-modulus shadows, including
   covering-congruence programs as posed at the survey (the charge's item (b)
-  answered negatively). filed: not yet.
+  answered negatively). filed:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/auxiliary_modulus_vacuity/`
+  (status: dead; obstruction + reopen condition stated).
 
 ### one_bit_ceiling
 - characters are multiplicative, the demand additive: primitive m >= 3
   vanishing sums admit NO symbol consequence; symbols reach exactly the
   two-term-reducible strata. Bounds the symbol engine's reach — carried on
-  the opposite-symbol row. filed: not yet.
+  the opposite-symbol row. filed:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/character_one_bit_ceiling/`
+  (status: dead; cross-linked from the symbol route and the sieve
+  route).
 
 ### existence_identity_wall
 - every GPF/omega/radical theorem yields EXISTENCE of large primes, which is
   already banked at the corner (survey report: sieve clean to 1e11 +
   v_17218217 = 1); the corner's residue half needs a NAMED prime /
   explicitness. Attached to the mixed-exponent node grade; carries the
-  repricing note to the frontier filing's owner. filed: not yet.
+  repricing note to the frontier filing's owner. filed: folded into
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/`
+  (its existence/identity wall section; consumer sentence repointed).
 
 ### direction_asymmetry_wall
 - every effective 2-3-corridor instrument (Baker/LMN/Matveev, Padé lines,
   Stewart digit counts, Tijdeman gaps) bounds |u log 2 + v log 3| from
-  BELOW — the wrong direction for the HR horn's growth demand. filed: not
-  yet.
+  BELOW — the wrong direction for the HR horn's growth demand. filed:
+  folded into
+  `math/g0_cycles/L372_area1_shell/leads/demand_set_published_frontier/`
+  (the direction-asymmetry paragraph of the HR section).
 
 ### no_bounded_term_reduction
 - recorded negative from the integer-side report: no bounded-term reduction
   of the m-block equation exists (content-freeness blocks rescaling, wrap
   quantization blocks recentering, multiplicative independence conserves
   monomial count, x is word-determined). Fences future "absorb the rest into
-  x" proposals. filed: not yet.
+  x" proposals. filed:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/no_bounded_term_reduction/`
+  (status: dead; reopen = an explicit term-count-reducing identity
+  checked at a toy cell).
 
 ## Rows — map-leads (ride their parent rows' grades)
 
@@ -348,14 +486,25 @@ row below because scratch paths are not durable citations.
   to a corner kill via wrap-and-undershoot; navigation language only.
   Grade: worth a note riding wrap_undershoot_stratification; the m = 92 bulk
   witness (above) now names the map's central gap honestly: the bulk
-  instrument. Corpus filing in map grammar is filing debt.
+  instrument. filed: as the End-to-end map section of
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/` in
+  map grammar (held links L1/L2 tier 2, L371 tier 1, L119 tier 1 read
+  live with the tier-0 corner sharpening as context; two gaps
+  with owner = the g0 front).
+- merged-state mark (additive): the map's early rungs (small-m undershoot
+  kills) are dominated by the counting family per the door's fourth
+  amendment — the map files with the bulk instrument at m >= 92 as its
+  central gap; identity unchanged, range re-priced.
 
 ### map_character_strata
 - where a full m >= 2 kill could run through the character angle: strata
   inventory + symbol law + order floors; names the inventory-lemma gap
   ("every m <= 92 word is either two-term-reducible or ...") with owner.
-  Grade: worth a note riding opposite_symbol_reciprocity_ladder. Filing
-  debt.
+  Grade: worth a note riding opposite_symbol_reciprocity_ladder.
+  filed: as the End-to-end map section of
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/opposite_symbol_reciprocity_ladder/`
+  (map grammar; the inventory-lemma gap named with owner = the g0
+  front).
 
 ## Rows — dead at plan (pre-kills, recorded reasons; graded rows, never silent)
 
@@ -381,15 +530,23 @@ row below because scratch paths are not durable citations.
   exists because no proper divisor of Delta appears. opt-in: the door's own
   stated re-entry terms only.
 
-## Filing debt (next REVIEW's first order of business)
+## Filing state (terminal-clean)
 
-Corpus filing owed per anatomy's ladder, none executed this iteration
-(REVIEW's budget was exhausted; grading completed at COMMIT): the three
-worth-a-node rows (routes/-shaped material on the full_modulus ground /
-L526 ladder; the mixed-exponent row sharpens the existing predecessor filing
-in place), the two map-leads in map grammar, the walls as dead/obstruction
-lead entries where non-obvious (free_x_vacuity, one_bit_ceiling,
-existence_identity_wall at minimum), and the periodic-escape note onto the
-demand_set_published_frontier ground (sharpen in place). Search existing
-slugs first; grep the recorded_ideation_kills_corner door before anything
-corner-shaped.
+The filing debt is DISCHARGED whole: every graded row above either
+carries a `filed:` corpus path, is folded into a named filed entry, or
+is a not-probed note that stays ledger-only until probed per canon
+(factorization_free_order_floors, stratum_kill_engine,
+certified_digit_factory, size_to_order_lemma,
+zsygmondy_imprimitive_strata, form_class_prime_location,
+fractional_part_coupling, introspection_closure, carry_chain_reading,
+bounded_multiplier_char0_transfer — fold-at-filing flag standing —
+and clearing_cascade, whose routing note rides the parent radio, never
+standalone filing). Pre-filing fences were executed: existing slugs
+searched (the mixed-exponent filing sharpened/promoted in place, no
+duplicate minted), the recorded_ideation_kills_corner door grepped
+before the corner-shaped filings (no overlap with its four kills; the
+symbol route answers its sign-symmetry fixture by naming the
+J(-1|Delta) sign-site on the page). No ungraded row exists. Filing
+pen boundaries held: no door edited (the fourth amendment and the
+full_modulus lead are cited, never touched), no claim card, no helm,
+no new claim id.

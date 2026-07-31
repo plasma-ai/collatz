@@ -50,10 +50,16 @@ updated: 2026-07-31T04:47:38Z
 
 ## Tranche state (next PLAN's budget-feasibility recheck reads this)
 
-- TRANCHE-EXHAUSTED for fan-out purposes: after the first full iteration
-  (recorded ~$101 spent; ~$94 remaining at its COMMIT, reserve ~$35 →
-  ~$59 available), the remaining budget cannot carry a fully priced
-  width-5 survey iteration (~$101 measured) through grading. Parent
-  radioed at priority 9. Next PLAN: no fan-out — clear the ledger's
-  filing debt (see leads.md Filing debt section), keep the loop minimal,
-  await re-arm or retire on the record.
+- TRANCHE-EXHAUSTED for fan-out purposes: the remaining budget cannot
+  carry a fully priced width-5 survey iteration (~$107 measured,
+  full-cost recorded rows) through grading. Parent radioed (priority 9
+  at the exhaustion call; re-raised with the grade-only digest). The
+  grade-only pass is DONE: filing debt discharged whole, probe wave
+  P1-P5 graded and folded, ledger terminal-clean (see leads.md Filing
+  state section). Next PLAN: still no fan-out — keep the loop minimal
+  (grade/probe-scale work only if the parent directs), await re-arm in
+  whole priced iterations at the measured ~$107 figure or retirement
+  on the record.
+- Grade-only iteration price (recorded shape): verify-only SURVEY at
+  minutes-scale; 5-probe EXPERIMENT ~$15; REVIEW carrying ~11 corpus
+  filings + ledger folding ~$25; COMMIT ~$6.
