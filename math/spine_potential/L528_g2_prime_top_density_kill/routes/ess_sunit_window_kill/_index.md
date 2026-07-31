@@ -61,20 +61,29 @@ the design-level reason to trust this normal form.
 
 By [[g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 0
 import row; ESS Ann. Math. 155 (2002) Thm 1.1): normalizing (E) by
-its fifth term gives a 4-term unit equation over Γ (rank 2), so each
-fixed coefficient vector admits at most A(4,6) = exp(24^{12}·7)
-nondegenerate solutions, uniformly in the coefficients (the count
-reads A(4,6) per the import row; qualitative finiteness is
-unaffected). Coefficient vectors with |y| ≤ B, |s| ≤ B + 2^c number
-≤ 32·B·(B + 2^c); the variable tuple determines (t, b, A′, K′, A, K),
-hence rung and offset. Therefore: for every B ≥ 1, c ≥ 0, the nondegenerate
+its fifth term gives a 4-term unit equation whose solution tuples
+range over a group of rank ≤ 6 (the rank-2 display previously here
+undercounted the tuple group; the deep audit's rank accounting is in
+`evidence/` — qualitative full-conductor finiteness SURVIVES, the
+count enlarges only), so each fixed coefficient vector admits at most
+A(4,6) = exp(24^{12}·7) nondegenerate solutions, uniformly in the
+coefficients. Coefficient
+vectors with |y| ≤ B, |s| ≤ B + 2^c number ≤ 32·B·(B + 2^c); the
+variable tuple determines (t, b, A′, K′, A, K), hence rung and
+offset. Therefore: for every B ≥ 1, c ≥ 0, the nondegenerate
 small-representative events over the ENTIRE ladder number at most
 32·B·(B + 2^c)·exp(24^{12}·7) — the windowed coset minimum over the
 O(log D) window tends to infinity along the rung family. Degenerate
 events: every 2-element vanishing subsum of (E) closes by explicit
-valuation inequalities (v2/v3 per pair), confining degeneracy to an
-explicit finite ladder prefix (the growth input is L328's tier-1
-ladder growth, cited never re-proved).
+valuation inequalities (v2/v3 per pair) — and the closure is stronger
+than valuation-per-pair: all ten pair branches close SYMBOLICALLY,
+with the {2,3} branch closing by identity rather than inequality, and
+the event-to-solution map is injective (exhaustive exact enumeration,
+8,798,208 tuples: 19 proper degeneracies, all at the (8,5)/(11,7)
+rungs in exactly the predicted pair/complement forms, zero from
+(19,12) onward) — confining degeneracy to an explicit finite ladder
+prefix (the growth input is L328's tier-1 ladder growth, cited never
+re-proved).
 
 ## Machine evidence
 
@@ -135,7 +144,10 @@ not fatal (audit item 5).
 
 An infinite degenerate family (a subtorus translate meeting the
 ladder events infinitely often), or a door-side ruling that only
-per-prime windows serve the reduction's inventory.
+per-prime windows serve the reduction's inventory — the latter is
+RESOLVED NOT FIRED (audit item 4 above): the door ruling finds
+full-conductor consumption, with the elementwise-vs-pinned-object
+correction welded to it.
 
 ## Map (held links labeled with live tiers; gaps named with owners)
 

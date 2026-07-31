@@ -183,3 +183,16 @@ complexity at the kill's horizons — subexponential decides the
 composition this page's cadence probe could not. (3) Any complexity lower bound forced by NT
 alone on corner words — it would convert the fence from "band family
 dead" to "slow-NT enemies need exponential entropy" as a theorem.
+
+## The recovered-schedule composition: dead as probed (rho obstruction)
+
+The composition probe (item 2 above) is settled NEGATIVELY on the
+recovered schedule: the materialized word (source recovered byte-exact,
+all pins passing, independent audit green — `evidence/e2_res_schedule/`)
+has LOW factor complexity through q = 8192, BUT its generator forces
+rho/log(E+2) UNBOUNDED along peaks — it cannot satisfy this route's
+log-bounded-rho premise. The composition on THIS schedule is dead; the
+word-level (RES) countermodel and the route on its intended family
+remain live. Reopen condition: a schedule variant with certified
+log-bounded rho — construct the variant first, never re-probe this
+schedule.

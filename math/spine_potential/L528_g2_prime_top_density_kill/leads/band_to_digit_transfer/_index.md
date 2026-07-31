@@ -279,6 +279,15 @@ every measured run (no all-odd tail is produced); the forcing
 adversary reached 0.5891; the NT-guarded letter-level dodger managed
 only 0.4333, with the NT guard consuming 215/300 of its choices.
 
+(Correction note, exact: the 0.3886 plateau is NOT a resistance floor
+— it is choice-budget arithmetic: a coin model with the dodger's
+choice budget reproduces 0.3886/0.4333/0.5891 to the digit, and a
+lookahead-20 dodger under true NT credit reaches even-density 0.052
+(≈ 1/horizon, no floor resolved) while STILL admitting no all-odd
+tail — the adaptive-stress "resistant" reading downgrades to
+budget-limited-search; the extinction record is on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction]].)
+
 The restatement chain, with standings:
 
 | form | modulus | standing |
@@ -852,10 +861,11 @@ matches the walk at `s` and `t`, and `X_s ≡ X_t (mod 2^ℓ)` with
 
 Measured factor complexity: 16 / 45 / 120 / 314 / 937 / 2194 at
 `q = 8 / 16 / 32 / 64 / 128 / 256` — far inside the proved `O(q^{3.25})`
-at every measured `q`. The last-doubling growth exponent (`≈ 1.23` as
-printed) is a truncation artifact of the finite measurement window
-(word depth 3000, factor starts 2700) and supports no growth-exponent
-estimate.
+at every measured `q`. (Correction note: the last-doubling growth
+exponent `≈ 1.23` as printed is a truncation artifact of the short
+census (word depth 3000, factor starts 2700) — the exponent climbs to
+≈ 1.67 by N = 60000; treat the measured census as a lower envelope
+only, never as evidence of an `O(q^{1.23})`-class bound.)
 
 Mutation controls (`mutation_controls.py`, 6 controls, 0 escaped): a
 flipped letter breaks the exact strip; `r_N + 2` fails hop realization;

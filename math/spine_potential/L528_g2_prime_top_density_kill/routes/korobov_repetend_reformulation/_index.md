@@ -47,7 +47,9 @@ of the center gate: the L419-side transport package).
   (τ the period); Thm 5 is the block-count version; power windows
   P > τ^ε get 3P^{1−γ₁ε²}. So at 3^α conductors, equidistribution
   (the enemy of repulsion) reaches only exponent-windows longer than
-  e^{~175·α^{2/3}}.
+  e^{~175·α^{2/3}}. Edition caveat: the γ constant appears as
+  1/(2·10⁶) in one edition and 1/(3·10⁶) in another; the discrepancy
+  is flagged, not resolved — nothing here selects between them.
 - Floor: the two-log lower-bound species holds the extreme short
   end (the record's standing baseline).
 - The door's poly-scale windows sit STRICTLY INSIDE the open gap:
@@ -56,6 +58,57 @@ of the center gate: the L419-side transport package).
   55-year wall in front of it. This delivers
   [[g2_divergence/L561_coset_segment_dichotomy/_index|L561]]'s named
   unknown explicitly at the kernel family.
+
+## The per-species ceiling atlas (source-level, quantifier-explicit)
+
+The published ceiling record at each conductor species the ladder
+meets, read at source; every entry is enemy-direction
+(equidistribution), so the atlas calibrates the open gap and can kill
+nothing by itself:
+
+- **Prime powers p^α** — Korobov (above): nontrivial only past
+  exp((log m)^{2/3})-scale exponent windows, with the γ edition
+  discrepancy flagged.
+- **Smooth 2^a·3^b (and 3^α as the b-pure case)** — Vandehey
+  (arXiv:1606.07911, read at source): the modulus-descent
+  differencing engine (its Lemma 3.1) iterates only down a SMOOTH
+  divisor chain — fixed prime support is the engine's own
+  requirement, so the technique cannot run at S-unit rungs whose
+  conductors lack a smooth chain: the descent's engine requirement
+  certifies the ladder's safety below Korobov scale.
+- **General m under a divisor-order hypothesis** — Bourgain 2008
+  Thm 8.28: needs ord(b, m′) > (m′)^γ for EVERY divisor m′ > m^ε —
+  at ladder rungs this hypothesis is behind the factoring wall even
+  to STATE (no weaker published variant); it cannot be certified,
+  only assumed.
+- **General odd m, block counting** — Korobov's book, Thm 32:
+  m^{1/2+ε}-quality block counts — polynomially far above the door's
+  O(log D) windows.
+
+The door's window scale sits inside the open gap of the entire
+published record, per species, with each species' missing hypothesis
+named.
+
+## Calibrator record (registered domains; evidence/)
+
+The pre-registered calibrator ran exact at its registered domains
+(`evidence/util/calibrator_probe.py`, verdict/tables/comparison
+JSONs): the first-hit statistic reproduced the standing K1 table
+exactly (all 20 rung and prime-power rows match hit, symmetric-hit,
+and order fields); exact order closed on 4 of 8 S-unit rungs, with
+sampled additive-window onsets W\*(D) = 3, 4, 175, 203 at
+D = 5, 13, 7153, 5077565; 32 accessible-divisor order rows tabulated
+at γ ∈ {0.1, 0.25, 0.5} with inaccessible cofactors explicitly
+untested. **Scope finding (sharp):** every 3^α row has W\* = 3
+because 2 generates the full unit group mod 3^α — every three
+consecutive additive residues contain exactly two units — so the
+additive-window onset statistic (the T(b,N;ν) shape) is structurally
+trivial at the kernel family and is NOT the short-EXPONENT-segment
+statistic the door object reads; and all twelve proposed smooth
+2^a·3^b comparables are inapplicable to a binary multiplicative coset
+(gcd(2, 2^a·3^b) > 1; the reduced odd denominator is 3^b, duplicating
+the prime-power rows). Any future calibration here must sample
+exponent segments of the ⟨2⟩-walk, not additive windows.
 
 ## First probe (pre-registered shape)
 
@@ -86,17 +139,23 @@ over adaptive families is exactly as open as the door object itself
 ## What would upgrade this route
 
 The alignment-bookkeeping lemma minted claim-grade (the h′-term
-accounting), plus the first-hit probe run at its registered domains.
-Rider (blocking nothing): retrieval of Shparlinski, J. Number Theory
-143 (2014) 224–231 (DOI 10.1016/j.jnt.2014.04.010) — the only
-post-1992 paper native to the exact conductor family, journal-only,
-existence verified, statements unread.
+accounting). The first-hit probe has run at its registered domains
+(the calibrator record above). Rider RESOLVED: Shparlinski, J. Number
+Theory 143 (2014) 224–231 (DOI 10.1016/j.jnt.2014.04.010) — full text
+closed after a genuine multi-channel sweep (no preprint exists);
+reconstructed at quantifier level with every clause marked
+reconstructed-vs-sourced: the sourced statement is the anchor-uniform
+windowed coset count T(b,N;ν) ~ c(p,g)·N at p^ν for windows
+N > p^{θν}, θ > 1/2 fixed — equidistribution and concentration-count
+species only, NO repulsion clause, sourced or reconstructed. The
+paper's statement SHAPE (anchor-uniform, pinned windows) is the door
+object's shape in print, on the enemy side, at the wrong scale.
 
 ## Adoption note (owning front)
 
 ADOPTED into the ladder's reading order, graded on merits: an exact
 reformulation lens at its stated rungs, consumed rows read at live
 tiers, no closure claimed. The audit obligations — the
-window-alignment bookkeeping lemma and the pre-registered first-hit
-probe — are pooled-verification material (the front's verify-docket
-intake).
+window-alignment bookkeeping lemma and the first-hit probe's run
+record (the calibrator record above) — are pooled-verification
+material (the front's verify-docket intake).
