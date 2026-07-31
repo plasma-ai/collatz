@@ -367,3 +367,24 @@ merely-unbounded depths.
   (u_m = c·2^{−pm} mod B, word-end value (3^{om}u_m − c)/B) is the
   second steering coordinate for constructions outside the Mersenne
   family.
+
+## Owner's grade (the owning front)
+
+**ADOPTED (owner's pass) — pivot-serving.** The fusion is the route's
+value: with the no-hijack event a theorem of the word on descent tails,
+the whole-history pivot's k ≥ 2 repair concentrates in ONE arithmetic
+statement (conditional-deficit non-vanishing on designed words), and the
+constructed k = 2 witnesses at V = 5 and V = 7 move the frontier past
+the entry theorem's k = 1 floor. Routing of record: the pivot statement
+itself is the pivot-weld leaf's charge, so construction-facing
+increments here route to that leaf through the owning front's pen —
+this page's ground informs the leaf's poses, never a parallel attack.
+The exact conditional law + rigidity package (the dictionary/atom
+cluster) is one independent adversarial cycle from mint maturity; that
+cycle is staged in the owning front's verify pool, and the mint waits
+on it — no rung above lead language is asserted meanwhile. Instrument
+discipline: any demand object graduating from this route prices against
+the door's Ψ-form bar on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+(clause (ii) on the residual cell — the height-arrival diagnosis) before
+any spawn.

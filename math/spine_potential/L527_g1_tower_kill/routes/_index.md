@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T02:19:45Z
+updated: 2026-07-31T03:12:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -82,6 +82,19 @@ sector is branching-rigid by the window chain law with one-branch
 pruning under the lift. The posed missing input: a theta-weighted
 recurrent-exit law on class survivors. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/envelope_adaptive_reach/_index|envelope_adaptive_reach/]]: Route: the adaptive-envelope reach predicate A4 -- for aperiodic w
+with envelope E*_w(n) = max_{N<=n} P_N(1+S_N), the condition
+liminf_K (log2 E*_w(p_w(K)) - K) = -infinity forces no positive
+integer to realize w, hence nu(w) not in Z>=0: TIF*'s obligation
+discharged on every DIV*-and-H1 member it covers. One membership
+predicate unifying the collision mechanism's four filed kill
+instances; residual = the {exp-or-worse envelope} x
+{at-or-above-firing complexity} quadrant. Posed sub-problem: the
+six-line proof (collision + necessity via the L601 sandwich) plus
+analytic envelope/complexity bounds for the four named families.
+Exact finite classifier validated through 200,000-letter prefixes
+(three-versus-one split). Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often
 escape from ONE fixed residue class per depth bound — factoring
@@ -131,14 +144,21 @@ along the demand stream. A fragment route; its composition target is
 the reload law (digit-mass non-autarky), the door's frequency law in
 tape coordinates.
 
-[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: The strip closure at zero entropy: every DIV*-and-H1 word with
-margin O(log N) and zero factor-complexity entropy has no
-positive-integer realization — a one-page composition of the
-band-to-digit exclusion law with L601's cylinder identity and
-Fekete's lemma, upgrading the W-star single-word kill to a class
-statement and pinning the strip residual to the entropy cell
-h(1+c) >= 1. Rides the exclusion law's own audit gate. Lead
-language throughout.
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: The strip closure at zero entropy: would deliver that every
+DIV*-and-H1 word with margin O(log N) and zero factor-complexity
+entropy has no positive-integer realization, upgrading the W-star
+single-word kill to a class statement and pinning the strip
+residual to the entropy cell h(1+c) >= 1. GRADE OF RECORD: the
+proof shape as displayed is REFUTED -- S_N <= N/3 needs a P-floor
+the one-sided margin does not supply, and the defect is inhabited
+by an explicit zero-entropy strip word with S_N > N/3 and
+superpolynomial height; the route stays open and the would-deliver
+is NOT withdrawn. The surviving repair restates the proof step as
+(F) at the complexity address, where the fence's THEOREM 1 does
+the killing; THEOREM Q proves the witness's quadratic complexity
+p_w(K) = O(K^2) by rotation coding, so its C_fire placement is a
+candidate proof, not a measurement. Rides the exclusion law's own
+audit gate. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
 the tape-infinitude equivalence (L601), the finite-window

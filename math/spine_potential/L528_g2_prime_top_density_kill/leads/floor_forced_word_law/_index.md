@@ -10,11 +10,12 @@ desc: |
   family with threshold at exactly c = 1 shows the surviving
   convergent-ledger corner abuts the sieve with no margin, its
   near-critical member witnessed at c = 2. The finite bank makes
-  L579(vi)'s telescope error an orbit constant. At the mantissa
-  layer the witness word's forced growth is exactly quadratic and
+  the directly derived mantissa-telescope error an orbit constant. At
+  the mantissa layer the witness word's forced growth is exactly quadratic and
   consistent, its computable seed floor puts any realization above
   2^16297, the endpoint-coset route closes at every finite index by
-  an exact identity, and no eventually periodic word survives.
+  an exact identity, and an eventually periodic corner word has no
+  divergent positive realization.
   Tier 0.
 tags: []
 sources: []
@@ -288,7 +289,10 @@ S_j-S_{j+1} = 5d_j+2-3d_{j+1} >= 1.
 ```
 
 Every anchor is a strict suffix record, the next anchor attains the clearance,
-and `Q_j = 3d_{j+1}-2 in {1,4}`. Thus H2 holds at `V=1` at every anchor.
+and `Q_j = 3d_{j+1}-2 in {1,4}`. Inside a block the score drops by five per
+odd step, so its depth-one point exceeds the next anchor score by
+`7-3d_{j+1} in {1,4}`. Hence every block contains a depth-one pd point and
+the formal grammar has H2 at `V=1` (the anchor itself may have depth two).
 
 **Scope.** This is a depth/gap grammar object. It assigns no mantissa, asserts
 no THEOREM-U realization, and constructs no divergent orbit. It proves that
@@ -335,8 +339,9 @@ for **every** `c > 0`, and `2^{-rho_j}` is within a factor two of
 
 - `c <= 1`: the ledger series diverges and the word is orbit-unrealizable by a
   divergent positive orbit;
-- `c > 1`: the ledger series converges, `NT` holds, and every anchor is pd
-  with clearance in `{1,4}`, so `H2` holds at `V = 1`.
+- `c > 1`: the ledger series converges, `NT` holds, every anchor is pd with
+  clearance in `{1,4}`, and the same depth-one margin
+  `7-3d_{j+1} in {1,4}` gives `H2` at `V = 1`.
 
 Slowly varying targets sit in the same lemma —
 `tau_j = log_2((j+2)(log_2(j+3))^{1+eps})` still converges — so the
@@ -348,12 +353,20 @@ argument to spend.
 **Scope.** Every word here is a depth/gap grammar object: no mantissa, no
 THEOREM-U hop constraint, no orbit.
 
-## The L579 bank distinction
+## The two banks are compatible
 
-The word “bank” names two different objects on the live pages. FLOOR makes
-the even-factor bank `P^ev` finite. L579(iv)–(v) says a divergent gap-one
-tail must have unbounded mantissa inventory `m_j`. These statements are
-compatible: when `g_j=1`,
+The word “bank” names two different objects. FLOOR makes the even-factor bank
+`P^ev` finite. On the depth-`{1,2}`, gap-one family treated here, a
+hypothetical divergent realization has unbounded mantissas for the elementary
+reason
+
+```
+m_j = (x_{r_j}+1)/2^{d_j} >= (x_{r_j}+1)/4 -> infinity.
+```
+
+Thus no clause of tier-0 L579 is a premise of this section. (L579 records a
+stronger general bounded-recycling law at its live standing.) The two
+statements are compatible: when `g_j=1`,
 
 ```
 u_j = 1/(3^{d_j}m_j),
@@ -362,19 +375,19 @@ u_j = 1/(3^{d_j}m_j),
 so summability of `u_j` does not bound `m_j` (the evidence's two-bank
 separation exhibits this on an abstract sequence model with unbounded odd
 mantissas and factor mass below `1/3` — an algebraic compatibility model, not
-a THEOREM-U orbit). The weakest valid corollary is
-that any divergent gap-one realization must have a finite even-factor bank
-and unbounded mantissas simultaneously. A bounded-mantissa gap-one tail is
-excluded by L579 already, without FLOOR. The naked gap-one separator
+a THEOREM-U orbit). The self-contained corollary used below is only that a
+divergent realization of this bounded-depth witness has a finite even-factor
+bank and unbounded mantissas simultaneously. The naked gap-one separator
 structure is not excluded by finiteness of `P^ev`.
 
 ## What the finite bank does to the mantissa telescope
 
-L579(vi) writes the mantissa telescope with an error term
-`sum_{n<N} eps_n`, `eps_n = log_2 f_n`, and bounds it by `log_2(N+1)` on
-distinct-value orbits — recording, loud, that a bank spike at an enormous
-index can be dwarfed by that term. On a divergent orbit the forced package
-removes the loss: `eps_n = log_2(1 + u_n) <= u_n / ln 2` and
+Taking logarithms in the displayed mantissa hop law and summing gives, directly,
+the telescope with error `sum_{n<N} eps_n`,
+`eps_n = log_2(1+u_n)`.  No L579 clause is consumed.  On any distinct-value
+orbit, ordering the distinct positive anchor values gives the elementary
+bound `sum_{n<N} eps_n < log_2(N+1)`.  On a divergent orbit the forced package
+removes even that loss: `eps_n <= u_n / ln 2` and
 `sum_n u_n < infinity`, so
 
 ```
@@ -473,9 +486,11 @@ period map `m -> (3^D m + C)/2^H` has the unique fixed point
 `v_2(m_{q+kp} - m†) = v_2(m_q - m†) - kH` forces any integer realization onto
 `m_q = m†` exactly. The sign of `2^H - 3^D` decides: every period with
 positive `rho`-drift — `(log_2 3 - 1)D > G` over the block, the constant word
-among them — has `m† < 0` and is unrealizable outright, and every period
-below that drift closes into a cycle: bounded, hence no divergent realization
-either way. This is
+among them — has `m† < 0` and is unrealizable outright. Below that drift,
+`m† > 0`, but it need not be integral (the exact control
+`8m'=3m+3` has fixed point `3/5`). A positive **integral** realization, if
+one exists, is forced onto `m†` and is periodic, hence bounded. Thus no
+eventually periodic corner word has a divergent positive realization. This is
 [[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a)'s sign
 criterion (`d(W) = 2^E - 3^r` at `r = D`, `E = H`) in anchor coordinates;
 [[g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c) is the
@@ -490,11 +505,18 @@ sum_w 2^{-H_N}         = 2 (3/8)^N,
 sum_w 2^{-(d_0 + H_N)} = (3/4)(3/8)^N,
 ```
 
-exactly, so against `2^{N+1}` words the per-hop margin is
-`log_2(4/3) ~= 0.415` bits, and at most `2 M^{0.41407}` odd seeds below `M`
-keep the grammar for `~ log_2(M)/2.41504` hops (classical Terras counting;
-instrument class
-[[wall/wallb/d4_d5/L205_terras_instrument/_index|L205]]). The ledger
+exactly. The elementary union bound for residue classes gives
+
+```
+#{odd seeds < M keeping N hops}
+  <= M (3/4)(3/8)^N + 2^{N+1}.
+```
+
+Balancing the two terms gives
+`O(M^{1/log_2(16/3)}) = O(M^{0.4141...})` seeds at
+`N ~ log_2(M)/log_2(16/3)`. This derivation is self-contained; tier-0
+[[wall/wallb/d4_d5/L205_terras_instrument/_index|L205]] is only the historical
+instrument-class comparison and is not a proof edge. The ledger
 threshold for the same corner sits at exactly `c = 1` with zero margin. A
 measure-zero word class can still hold one realizing seed; these constants
 exclude nothing alone — they locate the slack at the seed layer.
@@ -510,14 +532,20 @@ is exactly what balances them. Two instruments price the obligation:
 - *Seed floor.* A positive realization lies in every cylinder, so
   `m_0 >= r_N` for every `N`, where `r_N` is the least positive
   representative of the length-`N` cylinder — computable and nondecreasing —
-  and realization is **equivalent** to boundedness of `(r_N)`. Executed to
+  and realization is **equivalent** to boundedness of `(r_N)`. The nested
+  representatives satisfy
+  `r_{N+1}=r_N+2^{H_N+1}t_N` with `t_N >= 0`: the floor is nondecreasing,
+  but may stall; every nonzero jump is an integer multiple of the old
+  modulus. Executed to
   `N = 6000` (`r_N` at full modulus length at every checkpoint): any
   positive-integer realization of the witness word has `m_0 >= r_6000`, a
   16,298-bit integer, so `m_0 >= 2^16297` and
   `x_{r_0} = 4 m_0 - 1 > 2^16298`. On genuine orbits the floor never exceeds
   the true mantissa and stabilises at it once the modulus passes it (the
-  lemma's sharpness control). Each further prefix raises the floor at rate
-  `2^{H_N}`; nothing here proves `(r_N)` unbounded, and nothing is claimed.
+  lemma's sharpness control). The exact mutation control
+  `r_75=r_76=50549900000907449615000653288161807513069645792263573402069269217279`
+  rules out any strict per-prefix-rise reading. Nothing here proves `(r_N)`
+  unbounded, and nothing is claimed.
 
 - *Endpoint coset, closed at finite depth by an identity.* With
   `b_N == C_N 2^{-H_N} (mod 3^{D_N})`, `0 <= b_N < 3^{D_N}`, every
@@ -593,24 +621,20 @@ is the residue-local version of the first content priced to its fence: the
 periodic sub-case is closed, the seed floor is effective, and the surviving
 obligation is exactly the integrality of one 2-adic point per aperiodic word.
 
-The corner's coordinate freedom is now settled on
+The tier-0
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|the
-dual-completion demand-law lead]] (tier 0): the conductor-completion demand
-(C-Delta) is proved exactly equivalent to non-realization of the witness word
-(conditional only on this page's growth band), the endpoint-coset and
-conductor routes collapse to the single sequence of least seed
-representatives, and height/p-adic-Liouville pinches are fenced with zero
-margin. Consequence for this page's obligation: no further coordinate change
-on the corner is progress; the exact target is that the normalized seed
-residues are unbounded, and the named missing object is a band-to-digit
-transfer — an instrument may be built at either completion, the two being
-theorem-equal.
+dual-completion demand-law lead]] records a candidate affine-square
+equivalence between the conductor and endpoint coordinates, conditional on
+this page's explicit growth band. It is not a held proof edge. This page's own
+cylinder equivalence already identifies its exact target as unboundedness of
+the least seed representatives; conditionally on the dual page, the conductor
+coordinate loses no information and a further coordinate change buys nothing.
 
-That instrument is built on
+The tier-0
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
-exact digit extraction and a lift-correct L568 interface at tier 0, with
-the branch criterion restating this page's `(r_N)`-boundedness content as
-a bounded-modulus congruence demand on the endpoint coset points `b_N`
-(mod 8 on the corner; a mod-2 sufficient form). The adaptive floor remains
-open, and its anchored form is proved equivalent to this page's own
-obligation — no importable engine sits below the kill's strength.
+records candidate exact digit extraction and a lift-correct L568 interface,
+with a branch criterion phrased as a bounded-modulus congruence demand on the
+endpoint coset points `b_N` (mod 8 on the corner; a mod-2 sufficient form).
+Those external conclusions are not consumed here. The adaptive floor remains
+open; the only unconditional target on this page is its own cylinder
+unboundedness statement.

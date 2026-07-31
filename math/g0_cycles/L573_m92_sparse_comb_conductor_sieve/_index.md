@@ -52,7 +52,10 @@ statement: |
   (n_t, n_t + 1). Nonintegrality of all members, rather than an
   all-member interval enclosure, is why the exclusion subtracts
   ZERO integers from the corner window's live population.
-  CANDIDATE RELEVANCE: under L575's repaired cell fence
+  CANDIDATE RELEVANCE (conditional on L575 at tier >= 1; L575
+  currently holds tier 0, so this clause carries L575's stated
+  hypotheses and its provisional standing, never more): under L575's
+  repaired cell fence
   v_2(n+1) < A, which every corner application satisfies because
   n+1 < 2^74 < 2^A, a corner candidate in this family must have
   r <= 114 and h <= 138; hence at most 328389 parameter triples are
@@ -201,8 +204,25 @@ the open act; no independent tier is asserted.
   conductor sieve's mathematics survived all attacks; part (e)'s batch
   reading clears with L575's repair in the same wave. Keeper harness:
   evidence/verify/ (pool #3 steward, frozen-pin instrument).
-- [ ] Pool #4 re-verification of the repaired surface (verify debt,
-  priced with the pool).
+- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 2,
+  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  "The repaired proof-method sentence matches the frozen code, and
+  the sparse-comb fixed-cell nonintegrality theorem, 337,650
+  exception classes, 25 base floors, exact tail threshold, and
+  candidate-cap arithmetic survived a new quotient-log/CRT route";
+  the whole-row kill is report-contract part (e) alone: the
+  candidate-relevance clause consumes L575 at tier 0 under the
+  strict batch rule. RE-SCOPED at 2.11 REVIEW (071D1582): the
+  clause now declares its L575 conditionality explicitly in the
+  statement — a scope annotation, not a math change; the
+  unconditional fixed-cell theorem is untouched. Adjudication call,
+  on the record: pool4's own conditional-clear ("if the commissioner
+  classifies L575's false utility sentence outside the row being
+  graded, the conditional batch reading would clear") is ADOPTED —
+  L575's twin-duty/check-count surfaces were documentation defects
+  outside L573's consumed content (the fence laws themselves
+  survived lot 1), so L573's mathematics stands whole with the
+  declared conditionality.
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family
   clears the repaired fence first.

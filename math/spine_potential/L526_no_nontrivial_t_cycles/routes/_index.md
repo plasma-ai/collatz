@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T18:09:14Z
+updated: 2026-07-30T23:11:49Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -34,6 +34,15 @@ the three-units partition reduces exactly on that door
 (U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
 the semiconvergent extension as the stratum's sharpenings. Lead
 language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
+z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the
+signed multiset {(z_s, c)}; the normalized quotient form removes all
+huge powers. Interior z-states two levels up fill an interval of
+q_r + a_{r+2} integers (r >= 1). At (7, 5) the census compresses to
+32,444 signed triples on 46 states; the single prime 44,835,377,399
+certifies the total miss. Open bridge: uniform moving-modulus
+geometric-sumset avoidance.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path/_index|corner_integrality_path/]]:
 Open end-to-end map: the corner-window path to the G0 kill --
@@ -121,19 +130,14 @@ live-cell reduction); m vanishes from the quantifier and one-sided
 small-margin literature opens on the quantifier set. Lead language
 throughout.
 
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the moving
-quotient of the depth-r transfer integer to the single class -rho_r
-mod D_r, so at a chosen shallow conductor exceeding the realized
-cycle-minimum window the pin class either misses the window
-(realized-cycle exclusion) or forces one exact candidate. Exact demos
-on record (empty candidate set at the first level; twin-consistent).
-Cell-sign fence recorded: the sieve's plus-side consumption reads
-only Delta > 0 cells -- at a Delta < 0 cell a positive carry has a
-negative moving quotient and the positive-window comparison is
-vacuous. The hard step is stated honestly: all-j uniformity is NOT a
-finite-orbit pigeonhole -- the ladder recurrence mod D_r is
-nonautonomously CF-driven -- and needs new modular structure of the
-digit stream. Lead language throughout.
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the
+moving quotient of the depth-r transfer integer to the single class
+-rho_r mod D_r, so a shallow conductor exceeding the realized window
+either misses (realized-cycle exclusion) or forces one exact
+candidate. Delta > 0 census on record: (5, 4) leaves 4,032 of 12,752
+words in-window, (7, 5) misses all 7,295,302, no equality, twin
+inhabited. Cell-sign fence recorded; all-j uniformity needs new
+modular structure of the digit stream.
 
 ***
 

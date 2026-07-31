@@ -76,6 +76,28 @@ def main() -> int:
     sign_blind_mutation_holds = 8 * plus_fixed == 9 * plus_fixed - 1
     assert not sign_blind_mutation_holds
 
+    # Reconciliation controls for the old CAP filing.  With gamma=1/4,
+    # h=1, K=1, p(K)=2^K and Phi(n)=2^(1+n/4), fourth powers avoid
+    # radicals and give Phi(2)^4=64 < (2^1+2)^4=256.  Thus an every-K
+    # non-firing claim is false.  The boundary Phi(n)=2^n gives equality.
+    cap_mutation = {
+        "gamma": "1/4",
+        "h": 1,
+        "K": 1,
+        "p_K": 2,
+        "phi_p_fourth_power": 64,
+        "threshold_fourth_power": 256,
+    }
+    assert cap_mutation["phi_p_fourth_power"] < cap_mutation["threshold_fourth_power"]
+    assert 2**2 == 2**1 + 2
+
+    # A period has at most one length-K factor per cyclic starting position.
+    # This member has positive drift but bounded memberwise complexity, so
+    # family cardinality cannot be transported to each member.
+    period = "10" + "110" * 3
+    assert len(period) == 11 and period.count("1") == 7
+    assert 3**7 > 2**11
+
     result = {
         "result": "PASS",
         "required_spec_clauses": len(REQUIRED_PHRASES),
@@ -95,6 +117,18 @@ def main() -> int:
             "claim": "the plus seed -1 also satisfies the twin recurrence",
             "status": "FIRED",
         },
+        "cap_reconciliation": {
+            "every_K_mutation": cap_mutation,
+            "strict_boundary": {"phi_p": 4, "threshold": 4},
+            "survivor": "eventual finite localization only",
+        },
+        "memberwise_transport_control": {
+            "period": period,
+            "ones": 7,
+            "length": 11,
+            "positive_drift": True,
+            "subword_complexity_upper_bound": 11,
+        },
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2) + "\n")
@@ -102,10 +136,11 @@ def main() -> int:
     print("PASS sign control: plus seed -1; twin seed +1; twin cycle 5->7->10->5")
     print("PASS ghost fails exact +1 carry at first marked transition: 12 != 13")
     print("PASS sign-blind mutation fired")
+    print("PASS CAP every-K mutation: 64 < 256; strict boundary: 4 = 4")
+    print("PASS memberwise transport control: period 11, 7 ones, 3^7 > 2^11")
     print(f"PASS wrote {args.output}")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
