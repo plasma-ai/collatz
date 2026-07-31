@@ -12,12 +12,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:12:00Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-07-31T03:25:41Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/korobov_repetend_reformulation
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/korobov_repetend_reformulation/evidence/_index|evidence/]]: util/ carries the calibrator probe at its registered domains — exact K1 first-hit reproduction (20/20 rows), sampled additive-window onsets at rungs and prime powers, and 32 accessible-divisor order rows — with its verdict, tables, and the comparison against the standing K1 record.
 
 ***
 
