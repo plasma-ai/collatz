@@ -13,7 +13,53 @@ updated: 2026-07-30T21:16:45Z
 
 # audits
 
-## 61.1
+## 61.5
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T07:52:33Z (`date -u`).
+- **Iteration:** 61.5.
+- **Central claim:** the sharp two-rung decoder (ATTACK claim 1, the root of
+  the product's dependency tree — claims 2, 3, 5 and CONVERGE's N2 all stand
+  on it): for every A ≥ 5, the joint keyhole reading
+  (r_{4,3}(z), r_{A,1}(z)), with
+  r_{A,K}(z) = ([|2^A−3^K|(z mod 2^A)]_{2^A}) mod |2^A−3^K|, partitions
+  Z/2^A into singletons plus the single double fiber {0,1}; hence along any
+  unbounded set of heights carrying (A,1) the keyhole reading decodes the
+  full parity word of every seed z ∉ {0,1}, and the H1/DIV* renderings
+  (claims 2–3), the finite-reading impossibility witnesses (claim 4), and
+  the coordinate-only shell composition (claim 5, conditional) follow.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: (1) a fresh
+  independent implementation at this seat, written from SUMMARY.md's
+  statement alone (`tmp/review61.5/audit_decoder.py`, printed output read
+  this session — all checks PASS): exhaustive two-rung partition at the
+  FRESH height A=21 no prior seat exhausted (all 2,097,152 residues:
+  singletons plus exactly {0,1}) and at A=5,6,7 with the same fresh code;
+  (2) the proof's mechanism confirmed, not just its outcome: the
+  (A,1)-collision set at A=21 is exactly {0, −3⁻¹, −2·3⁻¹} mod 2^21
+  (criterion (C)), the candidates reduce mod 16 to exactly {0,5,10}, the
+  (4,3) anchor numerators are exactly {0,7,14} against threshold 5, and the
+  sole joint survivor is z=0; (3) the universal {0,1} collision verified at
+  six rungs including (27,17) and (46,29) — the two spine rungs the attack's
+  evidence omitted (C-1); (4) Steps 1–3 of DECODER_THEOREM.md plus the
+  converse and the wrap-around pair hand-walked at this seat — sound.
+  Chain records consistent: CONVERGE held claims 1–4, 6, 7 (one coverage
+  sentence FAILED, C-1), downgraded claim 5 to conditional on the
+  unverified integrality import (correct), and added N1/N2/N3; RESOLVE
+  confirmed every
+  verdict, repaired the C-1/claim-4 evidence defects in staging, and added
+  18-mutation coverage. SURVIVED is hygiene, not a tier: everything files
+  tier-0 author-recorded (candidate proofs awaiting adversarial audit), and
+  the composition's conditionality rides inside its statement.
+- **Fingerprint (computed after all writes):** `275c7df109449fbf6ace4cfafe1fdc9006e128b8`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
 
 - **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
   as stated by this session.
