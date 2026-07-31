@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T22:49:42Z
+updated: 2026-07-31T00:41:01Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -32,6 +32,20 @@ and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
+Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
+H1 word -- implies TIF* on the whole class, hence L527 whole via L601,
+every stratum at once. Two jaws fix the currency: the H1-guard class is
+exponentially small (<= 2^{(3/5)N + o(N)} legal prefixes -- candidate
+lemma E3'), while factor entropy is FULL on the class (the de Bruijn-gap staircase
+W_dB certifies entropy 1 inside DIV* AND H1), so no
+subword-complexity instrument can carry the law -- and the counting instruments
+saturate exactly at the break-even h(1+c) = 1 (occupancy closure E2).
+The published prototype is Rozier's lower bound hypothesis (LBH), which
+implies Q at rho = 0.951; its proved zone is disjoint from the
+divergence window. The residue-richness form (RICH) is the same missing
+object in dual coordinates. Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure/]]: The fused-pivot route: a descent tail makes the no-hijack event a
 theorem of the word (the ceiling kill), so the whole k >= 2

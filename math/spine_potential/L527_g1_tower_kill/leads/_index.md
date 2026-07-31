@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T23:34:44Z
+updated: 2026-07-31T00:39:57Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -85,6 +85,17 @@ terminates. Hence every TIF* counterexample word is aperiodic.
 The former exact-rational disjointness claim is false; the converse
 rational-to-periodic implication is an open Periodicity Conjecture.
 
+[[spine_potential/L527_g1_tower_kill/leads/family_seed_cantor_avoidance/_index|family_seed_cantor_avoidance/]]: Lead: the free-filler family's 2-adic seed set is an explicitly
+addressed positive-dimension self-affine Cantor set, and the demanded
+entropy-side integrality law, restricted to one schedule, IS the
+digit-avoidance statement "the family seed set avoids the nonnegative
+integers". The choice-tree embedding is isometric by the parity-vector
+bijection; the seed map is the address map of the affine IFS
+{2x, (2x-1)/3}; the only printed computational handle for exact seeds
+on structured word classes is the Lopez-Stoll series. A three-step
+test program is posed, opening with a census that would produce the
+first subword-entropy-axis realizer-floor data. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
 clearance face Q = 5d) pays from the mantissa bank — per hop
 (2m)^15 > 2^(d+25g), so no Mersenne-type anchor hops flat; per run
@@ -137,6 +148,18 @@ times, published decoupling needs every step), whose yield would be
 an explicit O(x^gamma) count of H1-prefix realizers — finitisation
 currency, an instrument ceiling, never the kill. Reformulation entry
 with the bridge priced.
+
+[[spine_potential/L527_g1_tower_kill/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family/]]: Lead: the literature verdict on the assembled M+/N family statement
+(collision_firing_boundary), component by component. The collision
+mechanism itself is published -- Dubickas 2009, whose Theorem 5 with
+orbit determinism already gives an uncountable sub-kappa exclusion
+family in substance -- so bare uncountability is never the novelty
+claim. What no published or citation-record contact reaches: exclusion
+INSIDE the supply class (H1 membership, every height row, complexity
+slopes above kappa), the address-local firing geometry, and the
+entropy-indexed dichotomy. Nearest contacts, the honest mint sentence,
+discrepancy flags, and the residual exposures are recorded. Facts as
+printed with locators; tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach/]]: Lead: the pd times are the suffix maxima of the score A_k = 3 v_k - 2k,
 and along consecutive pd times the depth increment is pinned to within
