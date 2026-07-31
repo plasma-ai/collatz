@@ -37,16 +37,24 @@ The report of record is `report/report.md`; preserved independent code is under
   impossible.  Backward endpoint generation checked the exact onset and
   threshold.  The section's words “not necessary” have no supplied infinite
   converse counterexample and should be read as “not claimed necessary.”
-
-## Open docket
-
-- Lot 5, L571 grading record: audit adoption completeness, exact fence,
-  preserved harness rerun, grader attribution, and claimed structural
-  disjointness; do not re-audit L571 mathematics.
-- Lot 6, L302 repointed row: reconstruct M1–M5 from the card alone and test
-  whether L571 supplies every use after the repoint.  The live row is proved,
-  stale, tier 0.
+- Lot 5, L571 grading record: the adopted statement and scope fence match the
+  judged bytes, and all three cited pool3 commands reproduce.  The adoption
+  record nevertheless falls: no relied-on keeper leg was graduated to
+  L571's `evidence/verify/` legal home, and pool3 Leg 1 shares the author's
+  ascending complete-period predicate census despite the unqualified
+  three-leg-disjoint description.  This is a record-only finding; it does not
+  adjudicate L571's mathematics or move its tier.
+- Lot 6, L302 as repointed: the exact class census, geometric partial sum,
+  integer conjugation, and multiplier-sign fragments survive.  The whole row
+  falls because M3 omits
+  \(\log_2(1+c/(qn))\) from the actual Syracuse increment without stating or
+  proving a limiting repair, and M4's three declared input types do not entail
+  joint negation invariance.  L571(i) is finite-depth and explicitly has no
+  infinite-horizon density conclusion, so it cannot supply the missing bridge.
+  Frontmatter also retains the decorative refuted L204 dependency, contrary to
+  corpus law.
 
 The inbox and subscription tables are empty.  The current parent-side live
-ledger carries L568 proved tier 0, L571 proved tier 1, and L302 proved/stale
-tier 0.
+ledger carries L167 and L571 proved tier 1; L204, L249, and L560 refuted tier
+0; and L302 proved/stale tier 0.  All six docket verdicts are filed in the
+report of record.

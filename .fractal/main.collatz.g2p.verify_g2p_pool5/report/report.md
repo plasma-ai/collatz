@@ -1,20 +1,29 @@
 # Six-lot frozen-docket verification report
 
-**Outcome: Partial result.**
+**Outcome: Disproved.**
 
 - **Verify vehicle:** `main.collatz.g2p.verify_g2p_pool5`
 - **Author branch under audit:** `main.collatz.g2p`
 - **Pinned commit:** `8ee55f1541b24c237907c71b685b8a01ad9d845a`
-- **Filing state:** lots 1–4 filed; lots 5–6 not yet filed.
+- **Filing state:** all six lots filed.
 - **Frozen lead page read for lots 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index.md`
 - **Frozen code/specification tree read for lots 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/`
-- **Frozen pages reserved for later lots, not yet adjudicated:**
-  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` and
-  `math/wall/wallb/d4_d5/L302_tao_mechanism/`.
+- **Frozen L571 record pages/code read for lot 5:**
+  `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` at the docket pin,
+  the same tree at judged row pin
+  `bfee10d38d829b5326df0e757213070aea9bde8d`, and
+  `.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md` plus
+  `.fractal/main.collatz.g2p.verify_g2p_pool3/harness/lot1_l571/` at
+  committed pool3 record `50226448`.
+- **Frozen L302 pages/code read for lot 6:**
+  `math/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`, `_proof.md`,
+  `evidence/main.py`, `evidence/output/nu2_census.md`, and the repoint-only
+  context
+  `doors/sigma_variant_refinement/_index.md`.
 - **Live dependency ledger:** `math/lemmas.md` as committed on
-  `main.collatz.g2p`; both filings read it at parent commit
+  `main.collatz.g2p`; all filings read it at parent commit
   `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`.
 
 ## Independence
@@ -35,7 +44,8 @@
   The pin/hash, subscription, and inbox checks below remained green, so the
   standing pre-adjudication rule permits proceeding through this movement.
   PREPARE and filing for lots 3–4 both printed the same re-based hash, with no
-  further movement.
+  further movement.  Filing for lots 5–6 again printed that exact hash and no
+  merge commit.
 - **Pin resolution:** `git cat-file -e
   8ee55f1541b24c237907c71b685b8a01ad9d845a^{commit}` printed `OK`; the second
   filing's `git cat-file -t` printed `commit`.
@@ -46,16 +56,24 @@
   hashed to the same SHA-256,
   `3b03d6598cb2878d006f2c4ffecf5dc92fa1c9e43e5c9686c6fc3c912371ce1d`.
   The second filing repeated the two-hash comparison with the same result.  No
-  target working tree was read.
+  target working tree was read.  Lot 5 and Lot 6 were independently
+  re-extracted by bounded `git archive` commands; their complete SHA-256
+  manifest is `tmp/execute/frozen_sha256.txt`.  In particular, the frozen L571
+  and L302 cards hash respectively to
+  `8cd4304a85f857503be7b72de0021df5ec49bf930c4cd6a399f6498c2a553dcb`
+  and
+  `05af58a3365bf75648f0972d4324eebd36b29fd7d09cc2e01bb63b29f3b33ebe`.
 - **Subscriptions:** two auto-wired parent subscriptions were removed in
   PREPARE before any feed read.  Both first PLAN and filing-time
   `fractal radio subs --json` printed `[]`; PREPARE, EXECUTE, and filing for
-  lots 3–4 again printed `[]`.  No subscription was added.
+  lots 3–4 again printed `[]`; the Lot-5/Lot-6 filing printed the empty
+  header once more.  No subscription was added.
 - **Inbox UUID log:** PREPARE, first EXECUTE check, and filing-time
   `fractal radio messages --all --json` for the first filing each printed
   `[]`; PREPARE, EXECUTE, and filing for the second filing again printed `[]`
   (0 unread/0 total).  There are no UUIDs to log.  No inbox body, reply,
-  reaction, or feed was opened.
+  reaction, or feed was opened.  The final passive Lot-5/Lot-6 listing again
+  printed `[]`.
 - **Excluded material:** no author plan, memory, detached record, post-pin
   demand-law flank, or upstream working-tree artifact was read.
 
@@ -94,6 +112,22 @@ and `fractions.Fraction`, with no floats and no third-party package.
   timeout 120s python3 \
     .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot4_parity_certificate.py \
     --hops 10 --endpoint-lifts 4
+  ```
+
+- `harness/lot5_record_audit.py`
+
+  ```sh
+  timeout 120s python3 \
+    .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot5_record_audit.py \
+    --root .
+  ```
+
+- `harness/lot6_mechanism_census.py`
+
+  ```sh
+  timeout 120s python3 \
+    .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot6_mechanism_census.py \
+    --root . --level 14
   ```
 
 `harness/README.md` states the route disjointness and a falsifying input for
@@ -914,48 +948,311 @@ scope-language issue does not weaken the commissioned one-way result.
 
 ## Lot 5 (L571-record) — restatement
 
-Not yet filed.
+This lot adjudicates the **adoption record**, not L571's mathematics.  The
+record says that the whole L571 statement frozen at
+`bfee10d38d829b5326df0e757213070aea9bde8d` survived the independent pool3
+vehicle's first, dependency-ordered lot.  It attributes a full
+refutation-failed result to a three-leg harness: complete-period valuation
+census including the exact \(13/512\) anchor, word-first reverse construction
+with affine/label tests, and formal-polynomial Farkas cancellation with
+positive CRT slices.  It further says that this harness is structurally
+disjoint, that the commissioning review seat graded it, and that the warrant is
+limited to the statement's witnessed inventory without enlarging any reader,
+multiplier, density, or finite-window fence.
+
+The adopted card at the docket pin promotes the row prose/roadmap to tier 1,
+leaves the mathematical statement unchanged, and points to the pool3 report at
+commit `50226448`.  Under the verifier charter, that adoption also owes a
+durable keeper leg in the claim's `evidence/verify/` home and an accurate
+description of which reproduction routes are structurally disjoint.
 
 ## Lot 5 (L571-record) — checklist
 
-Not yet filed.
+| Audit mode | Verdict |
+|---|---|
+| “Almost all” upgraded to “all” | Not triggered by the adoption prose.  Its scope sentence preserves the pinned inventory and every explicit fence. |
+| Induction presupposes termination | Not applicable to the grading record.  The pool report's induction is finite-depth only, but its mathematics is not this lot's subject. |
+| Probabilistic/averaging heuristic as proof | Not triggered.  The record reports exact integer/Fraction legs and a proof audit, not probabilistic evidence. |
+| Circular use of a Collatz-equivalent statement | Not triggered.  The record cites L167's finite certificate obstruction, not Collatz or an equivalent convergence assertion. |
+| Exceptional sets dropped | Not triggered in the record.  The fence retains the upper-natural-density-zero exceptional set and witnessed inventory. |
+| 2-adic conjugacy misuse | Not applicable to the adoption decision.  No shift-space transport is newly asserted by the grading prose. |
+| Finite verification overreach | Not triggered by the scope language: bounded counts are reported as reproductions, while the pool report separately supplies algebraic derivations. |
+| Relaxed/averaged convergence substituted for an orbit | Not applicable.  The adopted record makes no convergence claim. |
+| Model-class transport instead of entailment | Not applicable to the adoption mechanics. |
+| Infinite-family uniformity from finite instances | Not triggered by the record; its verdict is expressly fenced to the quantified pinned statement. |
+| Consequence sentences as separate surfaces | **Triggered.**  The Tier-1 paragraph's consequence that a “structurally disjoint three-leg harness” warrants adoption is inaccurate as to Leg 1 and omits the required keeper-leg adoption. |
+| Sequence quantifier missing an inventory bound | Not triggered.  “Witnessed inventory” and the non-enlargement fence are explicit in both report and card. |
+| Reproducibility notes as claims | The three cited pool3 commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
+| Verdict words abbreviated | Not triggered.  The pool report and card spell the underlying result in full. |
+| Certified-bracket cap artifact | Not applicable.  No enclosure routine is used. |
+| Harness leg with no failing input | The substantive reverse, census, and Farkas legs can fail and print named mutations.  The defect is instead that one census leg shares the author's primitive and none of the relied-on legs was graduated into L571's legal keeper home. |
+
+Adjacent disciplines:
+
+- **Merged-orbit deduplication:** not applicable; no ensemble significance
+  claim is part of this grading record.
+- **Evidence tests its own clauses:** failed at the adoption layer.
+  `git ls-tree` at the adopted pin contains no
+  `L571_affine_collapse_repair/evidence/verify/` file, so the record's
+  independent-evidence carrier is not present where the verifier charter
+  requires it.
 
 ## Lot 5 (L571-record) — weakest steps
 
-Not yet filed.
+**1. Statement fidelity and fence carriage.**  Extracting the frontmatter
+`statement: |` block from the judged and adopted cards gives byte-identical
+text.  The only card changes are `tier: 0` to `tier: 1`, standing/adjudication
+prose, and roadmap state.  The adopted paragraph repeats the pool verdict's
+witnessed-inventory limitation and explicitly refuses to enlarge reader,
+multiplier, density, or finite-window scope.  This part survives.
+
+**2. Contract completeness of the underlying report.**  Pool3 Lot 1 has all
+six required headings, all sixteen checklist modes, a vehicle/freeze header,
+four isolation results, empty subscriptions and UUID log, three weakest-step
+derivations, an exhibited attack, the live L167 dependency check, a full
+verdict word, and three exact rerun commands.  Removing the dependency heading
+in a scratch mutation is detected by `lot5_record_audit.py`.  This part
+survives.
+
+**3. Durable, disjoint evidence at adoption.**  The verifier charter requires
+keeper legs to graduate to the claim's `evidence/verify/` home at adoption.
+The adopted L571 tree has only `_index.md`, `_proof.md`,
+`evidence/_index.md`, and `evidence/main.py`; no keeper leg or adopted report
+exists there.  In addition, pool3 `predicate_census.py` and author
+`five_family_census_ok` both ascend through a complete power-of-two period,
+build the same five sets from the same divisibility predicates, intersect
+them, and count their union.  Pool3 Leg 1 broadens the grid, but it is not a
+different enumeration direction or algorithmic primitive.  The reverse-word
+and formal-Farkas legs remain genuinely disjoint, so this finding does not
+re-adjudicate the mathematics; it refutes the record's unqualified
+three-leg-disjoint description.
 
 ## Lot 5 (L571-record) — strongest attack
 
-Not yet filed.
+The strongest attack asked whether the adoption's evidence and disjointness
+claims are true of the committed tree, rather than merely described in prose.
+It succeeded in two independent ways.
+
+First,
+
+```sh
+git ls-tree -r --name-only \
+  8ee55f1541b24c237907c71b685b8a01ad9d845a -- \
+  math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
+```
+
+printed nothing.  The three pool3 legs are relied on by the card but remain
+only under a verifier seed path.  This violates the adoption duty in
+`wiki/nodes/verify.md`; a pointer to commit `50226448` is not the mandated
+claim-local keeper adoption.
+
+Second, source comparison refuted the report's portrayal of the author as
+using only predicted-class construction.  Both the author and pool3 Leg 1 use
+`for x in range(period)`, the same CLIMB/DESC/JUMP/compound predicates,
+pairwise intersections, and exact union cardinality.  This is a shared bug
+class under the contract's definition.  Pool3 Legs 2 and 3 use different
+primitives and remain valuable.
+
+The foreign harness itself is reproducible:
+
+- the census printed 15 cells, 342426 scaling memberships, and \(13/512\);
+- the reverse leg printed 196596 words, 7200 affine/label checks, and 288
+  invariant slices;
+- the Farkas leg printed exact cancellations and 720 CRT slices.
+
+The independent preserved checker
+`harness/lot5_record_audit.py` binds the seven inputs to their commits,
+reconstructs the five residue classes algebraically at modulus 512
+(\(3/128\) for four families and \(13/512\) for five), detects four
+mutations, and prints both record defects.  Thus reproducibility and statement
+fidelity survive, but the adoption record as a whole does not.
 
 ## Lot 5 (L571-record) — dependency check
 
-Not yet filed.
+At verdict filing, the sanctioned live ledger at parent commit
+`2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` reports:
+
+```text
+id=L167 area=g0_cycles status=proved tier=1
+id=L571 area=wall status=proved tier=1
+```
+
+Neither carries a stale marker.  L167 is the sole mathematical premise of the
+judged L571 proof and is checked in the pool3 report; L571 is the row whose
+adoption record is under review, not an external premise.  L204, L249, and
+L560 occur only as refuted predecessor/comparison rows and supply nothing to
+this adoption.  Dependency check (e) therefore passes.  The fatal findings are
+record/adoption defects, not a hidden tier-0 mathematical premise.
 
 ## Lot 5 (L571-record) — verdict
 
-Not yet filed.
+**refuted-as-stated.**
+
+This verdict is limited to the frozen **grading/adoption record**.  It makes no
+finding on L571's mathematics and moves no tier.  The commissioner decides the
+row's standing after repairing or adjudicating the missing keeper adoption and
+the overstated Leg-1 disjointness.
 
 ## Lot 6 (L302) — restatement
 
-Not yet filed.
+Under Syracuse aggregation
+\[
+\operatorname{Syr}_{q,c}(n)=\frac{qn+c}{2^{a(n)}},
+\qquad a(n)=v_2(qn+c),
+\]
+the frozen row classifies its own M1--M5 reconstruction, not the cited Tao
+paper.  M2 says each valuation \(a(n)=i\) is one odd class modulo
+\(2^{i+1}\), giving identical exact count tables for the six
+\((q,c)\in\{3,5,9\}\times\{\pm1\}\).  M3 takes the geometric mean
+\(\mathbb E a=2\) and declares the logarithmic drift to be
+\(\log_2q-2\).  M4 black-boxes first-passage propagation, declaring as inputs
+only valuation statistics, value magnitudes, and 3-adic offsets.  M5 is the
+integer conjugation identity \(q(-n)+1=-(qn-1)\).
+
+The family verdict says the drift fuel reverses at \(q=5,9\), but expressly
+does not disprove the corresponding analog theorem.  The sigma verdict says
+the whole reconstruction transports verbatim to \(3x-1\), hence is
+sigma-blind at mechanism level.  Fine exceptional-set/value-offset structure
+is left open.  The terminal residue sentence and proof repoint their
+finite-depth affine-collapse supply from the refuted predecessors onto L571(i),
+whose fence allows explicit finite windows but no infinite-horizon density
+claim.  The source fence forbids attributing this audit to the external paper.
 
 ## Lot 6 (L302) — checklist
 
-Not yet filed.
+| Audit mode | Verdict |
+|---|---|
+| “Almost all” upgraded to “all” | Not triggered.  The external statement remains “almost all” in logarithmic density and is fenced as the classified target. |
+| Induction presupposes termination | Not triggered.  The geometric partial-sum induction is finite and assumes no orbit termination. |
+| Probabilistic/averaging heuristic as proof | **Triggered.**  M3 promotes the geometric valuation average to an exact average of the actual Syracuse logarithmic ratio while silently omitting the \(c/(qn)\) term and without defining/proving the needed limit. |
+| Circular use of a Collatz-equivalent statement | Not triggered.  The row classifies a mechanism and does not assume the Collatz conclusion. |
+| Exceptional sets dropped | Not triggered at the theorem-target surface.  The exceptional-set fine structure is explicitly left open. |
+| 2-adic conjugacy misuse | **Triggered at the transport consequence.**  M5 is a valid integer identity, but negating labels does not make every positive-domain joint function of magnitudes and 3-adic offsets invariant. |
+| Finite verification overreach | The level-18 census is correctly identified as an instance backed by a general residue-class proof.  The overreach occurs instead when finite-depth L571(i) is used toward M4's propagation interface. |
+| Relaxed/averaged convergence substituted for an orbit | **Triggered in M3/M4.**  An averaged multiplier cocycle is treated as the actual drift input without the omitted-term limit, then handed to an unspecified first-passage black box. |
+| Model-class transport instead of entailment | **Triggered.**  Naming three input types does not entail that every black box using their joint data commutes with negation. |
+| Infinite-family uniformity from finite instances | **Triggered at the repointed interface.**  L571(i) proves each explicit finite window and explicitly disclaims infinite-horizon density; no uniform bridge to M4 is stated. |
+| Consequence sentences as separate surfaces | **Triggered.**  “M4's declared inputs carry no sign reader,” “the reconstruction transports verbatim,” and the terminal residue conclusion each require the missing joint-invariance bridge. |
+| Sequence quantifier missing an inventory bound | **Triggered.**  M4's iterated-offset/first-passage assertion gives neither the window inventory nor a uniformity hypothesis, while its cited supply is finite-window only. |
+| Reproducibility notes as claims | The full frozen author gate was rerun against pinned `tools/` and printed five `[ok]` rows and `ALL CHECKS PASS (5 checks)`.  None checks M4 or the actual logarithmic-ratio equality. |
+| Verdict words abbreviated | Not triggered in this report. |
+| Certified-bracket cap artifact | Not applicable.  Both author and verifier use exact arithmetic and no enclosure routine. |
+| Harness leg with no failing input | The class-count, conjugation, omitted-factor, and odd-character mutations all fail.  The primary evidence is substantive on M2/M5 but has no leg for the load-bearing M4 clause. |
+
+Adjacent disciplines:
+
+- **Merged-orbit deduplication:** not applicable; no statistical significance
+  test is filed.
+- **Evidence tests its own clauses:** failed.  The five author checks cover the
+  class identity, census, conjugation, multiplier sign, and geometric
+  partial-sum formula.  Falsifying M4's sign-blindness or changing the actual
+  drift equality leaves all five green.
 
 ## Lot 6 (L302) — weakest steps
 
-Not yet filed.
+**1. M2's exact census.**  For fixed \(i\ge1\),
+\[
+qn+c\equiv2^i\pmod {2^{i+1}}
+\]
+has the unique class
+\[
+n\equiv q^{-1}(2^i-c)\pmod {2^{i+1}},
+\]
+which is odd.  In \(0<n<2^{A+2}\) it has exactly
+\(2^{A+1-i}\) lifts.  Constructing these classes rather than scanning starts
+reproduced six identical tables through \(A=14\).  This step survives.
+
+**2. M3's drift equality.**  The exact identity is
+\[
+\log_2\!\frac{\operatorname{Syr}_{q,c}(n)}n
+=\log_2q-a(n)+\log_2\!\left(1+\frac{c}{qn}\right).
+\]
+M2 determines the distribution of \(a\), not the last term.  Over every
+finite positive-odd census the product of the last factors is strictly greater
+than one for \(c=+1\) and strictly between zero and one for \(c=-1\), so the
+correction cannot be dropped exactly.  A limiting formulation could repair
+the statement, but the frozen row neither states nor proves it.  This step
+fails as a self-contained exact derivation.
+
+**3. M4's interface and L571(i).**  L571(i) proves that a fixed finite residue
+window is an affine function of the exact word and initial label, with the
+window constant linear in \(c\).  It does not say that all joint functions of
+valuation data, magnitudes, and offsets are invariant, and it explicitly
+disclaims infinite-horizon density.  M4 supplies no quantified interface
+theorem closing that gap.  The proof therefore classifies a syntactic list of
+inputs rather than proving the required entailment.
 
 ## Lot 6 (L302) — strongest attack
 
-Not yet filed.
+The strongest attack constructed an exact model of M4's declared interface
+that preserves every named marginal but distinguishes the signs.  Take two
+cells with valuation multiset \((1,1)\), magnitude sequence \((8,1)\), and
+uniform unit offsets \((1,2)\bmod3\).  Negation changes the offsets to
+\((2,1)\), preserving the valuation, magnitude, and offset multisets.  But the
+allowed joint reader
+\[
+R=\sum_j |x_j|\,\chi_3(r_j),\qquad
+\chi_3(1)=1,\quad \chi_3(2)=-1,
+\]
+changes from \(7\) to \(-7\).  Thus even exact offset equidistribution and
+negation-blind magnitudes do not entail invariance without a joint
+commutation/independence hypothesis.  This is precisely the kind of
+mod-3/value coupling the row's own honest-residue paragraph leaves open.
+
+The repointed supply does not close the attack.  L571(i) explains how the
+offsets relabel at each fixed window; it neither forbids the odd character nor
+provides a uniform density theorem for M4.  Therefore “M4's declared inputs
+carry no sign reader” is an unsupported load-bearing assertion.
+
+The independent preserved harness
+`harness/lot6_mechanism_census.py` additionally:
+
+- reconstructs M2 class-first through level 14;
+- checks \(\sum_{i\le K}i2^{-i}=2-(K+2)2^{-K}\) through \(K=60\);
+- checks 420 signed conjugation instances and the multiplier signs;
+- certifies with exact products that M3 omitted a nonzero term;
+- inventories every L571 occurrence and confirms L571(i)'s fence; and
+- detects the decorative refuted L204 frontmatter edge.
+
+The exact fragments survive, but the M3 equality, M4 entailment, and claimed
+whole-row self-containedness do not.
 
 ## Lot 6 (L302) — dependency check
 
-Not yet filed.
+At verdict filing, the live ledger reports:
+
+```text
+id=L204 area=wall status=refuted tier=0
+id=L249 area=wall status=refuted tier=0
+id=L302 area=wall status=proved (stale) tier=0
+id=L560 area=wall status=refuted tier=0
+id=L571 area=wall status=proved tier=1
+```
+
+No statement or proof site still consumes L204, L249, or L560; their prose
+appearances are historical/refutation disclosures.  L571 is the sole actual
+repointed premise, stands at tier 1 with no stale marker, and its clause (i)
+does supply the finite affine identity and label representation.
+
+The dual reading required by the contract is:
+
+- **Consumption reading:** (e) passes, because actual proof consumption is
+  L571 alone.
+- **Literal frontmatter reading:** (e) fails, because
+  `depends_on: [L204, L571]` retains refuted tier-0 L204.  The card itself calls
+  that edge “decorative,” but `wiki/anatomy.md` expressly forbids decorative
+  dependency edges.  The 4.10 repoint is therefore incomplete as metadata even
+  apart from the mathematical gaps.
+
+L302's own stale tier-0 row is the subject, not a premise; its standing is
+exactly why this whole-row pass was commissioned.  L167 is upstream of the
+already-tier-1 L571 record and itself remains proved tier 1.
 
 ## Lot 6 (L302) — verdict
 
-Not yet filed.
+**refuted-as-stated.**
+
+The verdict binds only to the frozen, self-contained M1--M5 reconstruction and
+its repointed supply.  It says nothing about the cited external paper.  M2,
+M5, the geometric partial-sum identity, and the multiplier-sign result survive;
+the commissioner should not lift L302's stale marker on this record.

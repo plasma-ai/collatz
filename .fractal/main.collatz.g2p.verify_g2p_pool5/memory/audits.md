@@ -125,3 +125,72 @@ updated: 2026-07-30T23:09:20Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## claude-fable-5 — 2026-07-31T00:27:43Z — 71.3
+
+- **Central product:** the completed verdict-bearing report at
+  `report/report.md` (lots 5–6 newly filed; all six lots now carry verdicts)
+  plus the two new preserved harnesses `harness/lot5_record_audit.py` and
+  `harness/lot6_mechanism_census.py`.
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason:** the report meets the contract for the newly filed lots, checked
+  clause by clause: six mandated headings per lot (36 lot headings total,
+  mechanical count), 16 checklist rows plus the two adjacent disciplines per
+  lot, exactly one full-word verdict per lot (report lines
+  300/479/739/941/1089/1253; line 955's `refutation-failed` is the pool3
+  record's own verdict quoted inside lot 5's restatement — the lot's subject,
+  not a second verdict), header/Independence/Harness-index sections updated
+  to the all-six filing state, lots 1–4 text untouched. Load-bearing evidence
+  re-run fresh in `tmp/audit/`: `lot5_record_audit.py --root .` printed all
+  four PASS carriers, four firing mutations, and both record defects
+  reproduced; `lot6_mechanism_census.py --root . --level 14` printed six
+  identical class-first tables through level 14, three firing mutations, the
+  M3 nonunit exact correction products, the M4 fixture reader `7 -> -7`, and
+  the L204 frontmatter edge; the frozen L302 author gate from the pin
+  extraction printed five `[ok]` rows and `ALL CHECKS PASS (5 checks)`; the
+  contested pool3 census leg re-run from blob-matched bytes (all four pool3
+  blobs equal `git rev-parse 50226448:<path>`) printed 15 cells, 342426
+  memberships, and `13/512`. Every verdict-carrying fact was hand-verified
+  against frozen bytes: (lot 5) `git ls-tree` at the docket pin prints
+  nothing under `L571_affine_collapse_repair/evidence/verify/` while
+  `wiki/nodes/verify.md` (lines 86/135/230/237) mandates keeper-leg
+  graduation there at adoption; pool3 REPORT.md line 155 contrasts the
+  author route as predicts/constructs-classes against leg 1's
+  decide-membership-from-predicates, yet the author's own
+  `five_family_census_ok` at the pin decides membership from the original
+  predicates over an ascending complete period (`for x in range(period)`) —
+  the adopted card's umbrella "structurally disjoint three-leg harness" is
+  overstated as to leg 1, with legs 2–3 correctly reported as remaining
+  disjoint; (lot 6) the frozen `_proof.md` M3 line reads
+  `E[log2(Syr(n)/n)] = log2 q - E[a] = L_q - 2` with no
+  `log2(1 + c/(qn))` term or limit argument anywhere in M3; the sigma leg's
+  own stated obligation ("exactly that its declared inputs are
+  twin-identical -- and each is") is refuted at the joint level by the
+  exhibited fixture (magnitudes (8,1), offsets (1,2) mod 3, joint reader
+  flips 7 to −7 under negation while every declared marginal is preserved);
+  the frozen frontmatter carries `- L204` in `depends_on` while the card
+  prose itself calls that edge "decorative" and `wiki/anatomy.md` states
+  "Decorative lineage or context recorded in `depends_on` is a defect"; the
+  (e) dual reading is filed. Live ledger quotes verified at parent HEAD
+  `2d1cc5fb`: L167 proved tier 1; L204/L249/L560 refuted tier 0; L571 proved
+  tier 1; L302 proved (stale) tier 0. Neither report-killer present: every
+  claimed attack is exhibited and reproduced fresh; every leg names failing
+  inputs and its mutations fire. Verdict semantics honest: lot 5 binds to
+  the adoption record only and moves no tier; lot 6 is filed as the
+  commissioner's stale-marker input. EXECUTE record stamped `71.3`;
+  `git status` lists only node-tree writes (report, two harnesses, README,
+  state.md, plan) — no `math/`, `wiki/`, or `helm/` path; subscriptions and
+  inbox empty at audit time; no radio send in EXECUTE; the priority-6
+  six-lot summary correctly deferred to COMMIT with lot 6 named first.
+- **Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+  (the empty-surface token: every 71.3 artifact lives under the excluded
+  node tree and memory, so the claim-bearing corpus surface is untouched),
+  produced by:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5 &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool5/.fractal/main.collatz.g2p.verify_g2p_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

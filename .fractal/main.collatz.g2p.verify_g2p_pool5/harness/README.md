@@ -23,6 +23,14 @@ timeout 120s python3 \
 timeout 120s python3 \
   .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot4_parity_certificate.py \
   --hops 10 --endpoint-lifts 4
+
+timeout 120s python3 \
+  .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot5_record_audit.py \
+  --root .
+
+timeout 120s python3 \
+  .fractal/main.collatz.g2p.verify_g2p_pool5/harness/lot6_mechanism_census.py \
+  --root . --level 14
 ```
 
 ## Structural disjointness and failing inputs
@@ -59,3 +67,21 @@ timeout 120s python3 \
   even-parity trigger to odd fails on the realized `m_0=m_N=1` control, while
   strengthening the certificate from `2^H` to `2^(H+1)` fails on an explicitly
   printed even-`b_N` endpoint lift.
+- **Lot 5.** The author and pool3 census legs scan predicates over ascending
+  complete periods.  This verifier constructs the five residue classes
+  algebraically at a descending common modulus, without scanning a start, and
+  separately audits report/card bytes with `git show` and SHA-256 bindings.
+  It detects removal of a mandatory report heading, a changed quantified
+  statement bound, the wrong compound residue `171` in place of `170`, and
+  removal of the source signature proving that pool3 Leg 1 shares the author's
+  census primitive.  Its successful output confirms both record defects: no
+  adopted `evidence/verify` keeper leg, and the overstated Leg-1 disjointness;
+  the pool3 reverse-word and formal-Farkas legs remain disjoint.
+- **Lot 6.** The author enumerates positive odd starts forward.  The verifier
+  solves each valuation class by modular algebra, counts its lifts without
+  enumeration, and tests conjugation on signed class-first representatives.
+  An altered class count and a wrong conjugation sign fail.  Two further exact
+  falsifiers attack the load-bearing steps: the product of the omitted
+  `1+c/(qn)` drift factors is not one, and a magnitude-coupled odd character
+  on uniform mod-3 offsets changes from `7` to `-7` under negation despite
+  identical declared marginals.
