@@ -1,0 +1,3 @@
+route4_exact.py: rc=0
+route4_census.json sha256=eca189d42273b9e6717de118295518a1cc89307465d87d4a436da44100256bca
+census_third.py: rc=0; [12] census_third.json written |  | ALL THIRD-IMPLEMENTATION CHECKS PASSED -- kill test GREEN

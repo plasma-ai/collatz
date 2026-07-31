@@ -1,0 +1,82 @@
+[
+ {
+  "name": "D = X* - t_0",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "t_0 odd, t_0 < 2^74",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "K even, K > 591, floor(K/3) >= 197",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "A odd, A >= 3",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Delta == 7 (mod 8)  => Delta odd, Delta != 1 (given Delta > 0)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "Delta == 2 (mod 3)  => gcd(Delta, 3) = 1",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "safe-tail chain: (2/3)^3 < 1/2 and 2^-75 < 2^-74 < 1/t_0",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "2^{122-floor(K/3)} <= 2^-75",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "budget + rho identities on all odd n < 2^13, depth 20",
+  "pass": true,
+  "detail": "163840 identity checks"
+ },
+ {
+  "name": "(f,b) integer maintenance equals exact budget on all words <= 14",
+  "pass": true,
+  "detail": "32764 words"
+ },
+ {
+  "name": "adjacent-swap tail lower bound holds at every prefix",
+  "pass": true,
+  "detail": "458748 prefixes, 130913 equality cases"
+ },
+ {
+  "name": "transfer B_k <= B_A - R_min at every prefix",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "landing-time dictionary: odd-map schedule == word one-positions, (f+1)-th landing >= k at every prefix",
+  "pass": true,
+  "detail": "28672 orbit prefixes"
+ },
+ {
+  "name": "odds-first completion attains R_min exactly (witness family)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "trivial cycle closure B_A = (x+1)Delta/3^K on 1<->2, 15 repetitions",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "x == 1 (mod 4), x > 1  =>  T^2(x) = (3x+1)/4 < x",
+  "pass": true,
+  "detail": ""
+ }
+]
