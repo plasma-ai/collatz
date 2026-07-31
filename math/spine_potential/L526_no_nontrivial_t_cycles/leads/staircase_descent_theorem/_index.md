@@ -2,34 +2,31 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem
 desc: |
   Open lead (designed, missing mathematics): a descent theorem for
-  vanishing sums of the closure lift's staircase shape — every
-  vanishing signed 2-3-monomial sum of the step-2 shape decomposes
-  into cell-relation applications plus relations from an explicitly
-  bounded family. The naive form (no staircase constraint) is FALSE
-  by the binary-expansion-of-3^k counterexample; the theorem must
-  consume the staircase. The toy-cell decomposition census is done:
-  no fixed tiny block bound is natural — nine of the inhabited twin's
-  eleven lifts are minimal zero relations of length 11–17 with no
-  proper zero subsum. The next step is definitional: fix the allowed
-  cell-relation application and a cell-dependent bound before any
-  further census.
+  vanishing sums of the closure lift's staircase shape; the naive form
+  is FALSE by the binary-expansion-of-3^k witness. The definition task
+  is discharged (D1 defect-ledger rewrite, D2 uniform family with
+  formula bound) but delivers NO descent: the ledger absorbs x, and
+  the D1-coset lemma shows cell rewrites never shrink the K carry
+  cosets. Next: a second exact relation crossing the D1 cosets.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:05:00Z
-updated: 2026-07-31T16:10:51Z
+updated: 2026-07-31T17:00:37Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem/evidence/_index|evidence/]]: The toy-cell decomposition census. probe.py expands every exact
-closure on the toy battery (exhaustive through the 203,490 words of
-(13,21)) as a signed 2-3-monomial multiset, enumerates all zero
-subsums, computes optimal maximum block lengths, and records the
-binary-expansion-of-3^k length calibration for k <= 20. Exit 0 from
-this location; run.log ends PROBE_OK.
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem/evidence/_index|evidence/]]: The toy-cell decomposition census and the definition pair's checks.
+probe.py: signed 2-3-monomial expansion of every exact toy closure,
+zero-subsum enumeration and binary-witness calibration.
+definition.md: the D1 defect-ledger rewrite and D2 bounded family;
+checker.py verifies the non-post-hoc contract on the filed census;
+orbit_obstruction.md and orbit_audit.py carry the D1-coset no-shrink
+lemma and its finite check. All exit 0 from this location; logs end
+PROBE_OK / ORBIT_AUDIT_OK.
 
 ***
 
@@ -86,8 +83,68 @@ bound — but the census fixes the earliest unsupported joint: the
 allowed "cell-relation application" and the quantitative meaning of
 "bounded family" must be DEFINED before any further census, since
 absent the definition any finite relation can be declared an
-exceptional family post hoc. That definition task is now the lead's
-next step.
+exceptional family post hoc.
+
+## The definition pair, discharged — and what it does not deliver
+
+The definition task is discharged by an exact pair
+(`evidence/definition.md`, checked mechanically by
+`evidence/checker.py` against the filed census; aggregates in
+`evidence/checker_results.json`, summary `evidence/checker_report.md`):
+
+- **D1 (allowed cell-relation application).** A ledger state is a
+  pair (M, d) — a finite signed multiset M of monomials 2^a·3^b and
+  an integer defect ledger d — with the exact invariant
+  ev(M) + d·(2^A − 3^K) = 0. The oriented application removes a
+  signed occurrence at (A+u, v), inserts it at (u, K+v), and pays
+  d -> d + sigma·2^u·3^v; the invariant is preserved exactly, so
+  2^A <-> 3^K is never falsely treated as a characteristic-zero
+  equality — its nonzero defect is carried by the ledger.
+- **D2 (bounded family, formula bound).** The cell-normal family
+  F_(K,A): exactly the K positive staircase monomials 2^(q_i)·3^(K−i)
+  with 0 <= q_1 < ... < q_K < A, ledger of sign opposite to Delta,
+  1 <= |d| <= Q(K,A) = floor(2^(A−K)·(3^K − 2^K)/|Delta|), and state
+  height at most B(K,A) = max(A, K, bit_length(Q(K,A))) — a formula
+  uniform in (K, A), never a list.
+
+All five non-post-hoc criteria hold on the filed census (7 cells,
+205,174 words, all 18 closing lifts): the definition is uniform in
+(K, A) with no reference to any specific lift; B is explicit; every
+closure reduces in popcount(x) legal moves to its K-term normal state
+inside the B bound with the invariant intact after every move; all
+eleven (7,11) twin lifts route into the same uniformly defined family
+(router duty, honestly); and every binary-expansion witness for
+k <= 20 is excluded by a checkable graded-staircase predicate (mixed
+signs, no positive K-term support at 3-grades K−1, ..., 0), never by
+a list.
+
+The limitation is load-bearing and exactly measured: the definition
+delivers NO descent. Before the invariant is imposed, the normal
+family has exactly binom(A, K) staircase supports — the original word
+domain — and imposing the invariant with d = −sign(Delta)·x is
+exactly S(w) = x·|Delta| again: the canonical rewrite merely moves x
+into the ledger. Deciding membership in F_(K,A) still contains the
+original containment question member by member.
+
+## The D1-coset obstruction (why no second census can repair this)
+
+The no-shrink obstruction is structural
+(`evidence/orbit_obstruction.md`, its finite check
+`evidence/orbit_audit.py` verified on all 18 closures,
+`evidence/orbit_results.json`): a D1 move keeps every monomial
+coordinate inside its coset (a, b) + Z·(A, −K) and preserves the
+signed mass of every coset. The K carry coordinates (q_i, K−i) lie in
+the fundamental rectangle [0, A) x [0, K), occupy K DISTINCT cosets
+of mass +1 each, and the terminal state admits neither orientation of
+D1 — every D1-equivalent state has l1 norm at least K. The only
+cosets the canonical rewrite cancels are the zero-mass high pairs
+(A+b, 0) / (b, K). Cell rewrites alone therefore can never descend
+below K terms or merge two staircase terms; iterating 2^A <-> 3^K
+buys census after census under the same move and shrinks nothing.
+The earliest unsupported joint moves accordingly: what must exist is
+a SECOND exact relation or invariant that crosses the D1 cosets and
+shrinks the cell-normal family without evaluating its members — that,
+not another census, is the lead's next step.
 
 ## Lens, twin, fences
 

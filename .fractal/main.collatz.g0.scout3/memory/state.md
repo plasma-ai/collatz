@@ -5,7 +5,7 @@ desc: |
   FIRST act every iteration is to read this file's standing rules,
   BEFORE any git command beyond recording the PRE_MERGE hash.
 created: 2026-07-31T11:54:24Z
-updated: 2026-07-31T11:54:24Z
+updated: 2026-07-31T16:18:08Z
 ---
 
 # state
@@ -92,7 +92,9 @@ updated: 2026-07-31T11:54:24Z
   low-yield by record.
 - Tranche: $300, $100/iter cap, ~$100–115 measured per width-5
   iteration ($101.70 recorded at the one full-width pass; $44.05 at
-  the no-fan-out debt-clearance pass), $20 wind-down reserve. PLAN
+  the no-fan-out debt-clearance pass; $43.27 at the no-fan-out
+  probe-docket pass — the no-fan-out shape prices reproducibly at
+  ~$43–44), $20 wind-down reserve. PLAN
   prices each iteration whole as go/no-go. **FAN-OUT-EXHAUSTED, on the
   record**: the go/no-go gate priced a width-5 fan-out carried through
   grading+filing at ~$108 against a terminal remainder under the
@@ -101,12 +103,36 @@ updated: 2026-07-31T11:54:24Z
   opt-in = re-arm): aimed ONLY at the padic_depth_wall's surviving
   object (global oriented comparison at full modulus), never a
   verbatim re-pose of the five cleared angles. The parent's standing
-  read (msg 9D39CCB2): retire-at-return applies when
-  fan-out-exhausted per canon; its re-arm/retire decision is queued
-  at its MANAGE.
+  read (msg 9D39CCB2, superseded in detail by msg FF0C5A25): the
+  tranche raise (575B7F49) is WITH MANAGE under the standing rule —
+  ONE final filing/mining lap iff a priced lap + reserve fits,
+  retire at return; no re-arm beyond tranche without new survey
+  ground. The next PLAN prices the final lap against this rule and
+  the recorded remainder; absent a fit, the iteration is
+  wind-down/handoff, not build.
+- Parent adjudications CONSUMED (msg FF0C5A25) — binding filing
+  facts: THETA GENRE CLOSED at the parent's deck (the overlap lemma
+  proved census-free at (7,5); F_s(0)=1 gives Q(t) >= N(t)
+  identically so Q<1 never beats emptiness; dual expansion dies on
+  the T(k) squeeze; parent filed `leads/theta_phase_certificate`
+  dead + the door's EIGHTH amendment barring normalized-kernel
+  aggregates — arrives on merge; this node's theta route entry reads
+  with that outcome, mechanism survives as the census-free emptiness
+  proof only). four_currency_exhaustion FILED BY PARENT — never
+  double-file a copy from this branch. bilinear_gcd_strip stands
+  worth-a-node with a filing condition: any filing states
+  gcd(A,K)=1 explicitly (benign at the corner; certified at
+  RESOLVE). mann_cj_dz confirmed spawn material; R_d harness rebuild
+  gates spend; open one-liner at the parent: d in {6,18,28}
+  completeness vs the route page (answered in the outbound leads
+  note: those are exactly the planted-branch degenerate d the exact
+  confirmation covered; no completeness beyond them is claimed).
+  carry_spectrum_order_gaps CONSUMED into the R3 crew's charge —
+  the falsifier check and sharpened two-layer datum ride this
+  branch's merge.
 - Filing state: the survey harvest is FILED — theta at
-  `routes/theta_quotient_phase_certificate/` (parent intake pending:
-  content-blindness check vs the p-adic fences), the CJ/DZ skeleton
+  `routes/theta_quotient_phase_certificate/` (adjudicated: genre
+  closed, see the adjudications bullet above), the CJ/DZ skeleton
   and the 1e5 scan extension folded into
   `routes/small_order_strata_sieve/` (posed (b) discharged to 1e5;
   the R_d word-level harness rebuild gates trichotomy spend),
@@ -119,20 +145,37 @@ updated: 2026-07-31T11:54:24Z
   green from filed locations. Nothing ungraded, nothing unfiled.
 - Probe-docket harvest also FILED (the oriented-object pass, graded
   in `memory/leads.md`): **`routes/carry_spectrum_order_gaps/` is the
-  standing worth-a-node** — one-sided order-statistic gaps of the
-  carry spectrum at the actual multiples x·Delta, the first candidate
-  instantiation of the wall's surviving object with positive toy
-  evidence (twin: 11 zero upper gaps exactly at its 11 closure
-  ranks); posed bridge: a one-sided near-target gap bound that never
-  evaluates per-candidate membership; named risk: the verified bottom
-  ladder is A-independent. `leads/uniform_baker_davenport_gap/` filed
+  standing worth-a-node, falsifier-checked** — one-sided
+  order-statistic gaps of the carry spectrum at the actual multiples
+  x·Delta, the first candidate instantiation of the wall's surviving
+  object with positive toy evidence (twin: 11 zero upper gaps exactly
+  at its 11 closure ranks); posed bridge: a one-sided near-target gap
+  bound that never evaluates per-candidate membership. The route's
+  own kill condition is ANSWERED NEGATIVELY on the exhaustive
+  3<=K<A<=15 battery (78 cells, both signs): near-target windows are
+  nowhere A-independent, x-blind, or rank-determined (T1 657/657, T2
+  46/46, T3 raw 47/47+111/111+761/761). The adversarial anchor
+  decomposition sharpens the datum to TWO LAYERS: the anchor-free
+  local shape consumes (A,|Delta|) at fixed (K,x); the literal phase
+  contributes exactly the target's scalar displacement inside its
+  rank gap (179/179 pairs) — within-gap phase reads that reduce to
+  the displacement are empty, a fence recorded in the entry. `leads/uniform_baker_davenport_gap/` filed
   DEAD (the reduction is circular at the corner: common-epsilon
   decides exactly "is 0 in the phase family"). Franklin: SECOND
   instantiation dead (dihedral cross-necklace; no fiber with two
   necklaces through A<=18) — entry sharpened, enriched-state-space
   construction now the binding precondition. Staircase: first-step
-  census DONE (twin lifts are minimal zero relations length 11–17;
-  next step is the definition task, in the entry). Sieve route:
+  census DONE (twin lifts are minimal zero relations length 11–17)
+  and the definition task DISCHARGED — D1 defect-ledger rewrite +
+  D2 uniform family with formula bound B(K,A) pass the C1–C5
+  non-post-hoc contract on the whole filed census (7 cells, 205,174
+  words, 18 closures, 11 twin lifts routed, binary witnesses
+  excluded by predicate) but deliver NO descent (the ledger absorbs
+  x; membership re-contains S(w) = x·|Delta|), and the D1-coset
+  lemma (finite check ORBIT_AUDIT_OK on all 18 closures) proves
+  cell rewrites alone never shrink the K carry cosets; the entry's
+  next step is now a SECOND exact relation crossing the D1 cosets —
+  another census under the same move is pre-killed. Sieve route:
   exact resultant confirmation folded (the trichotomy's third branch
   is forced). structured_family_digit_theorem_demand
   falsified-as-stated (power-of-two nonclosure minimizers; quantifier

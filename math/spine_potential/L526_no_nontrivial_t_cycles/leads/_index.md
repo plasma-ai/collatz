@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T16:10:51Z
+updated: 2026-07-31T17:00:37Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -271,17 +271,12 @@ Independent adversarial acceptance open. The three-singleton residue
 is a dense-comparability wall, not coefficient growth.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem/_index|staircase_descent_theorem/]]: Open lead (designed, missing mathematics): a descent theorem for
-vanishing sums of the closure lift's staircase shape — every
-vanishing signed 2-3-monomial sum of the step-2 shape decomposes
-into cell-relation applications plus relations from an explicitly
-bounded family. The naive form (no staircase constraint) is FALSE
-by the binary-expansion-of-3^k counterexample; the theorem must
-consume the staircase. The toy-cell decomposition census is done:
-no fixed tiny block bound is natural — nine of the inhabited twin's
-eleven lifts are minimal zero relations of length 11–17 with no
-proper zero subsum. The next step is definitional: fix the allowed
-cell-relation application and a cell-dependent bound before any
-further census.
+vanishing sums of the closure lift's staircase shape; the naive form
+is FALSE by the binary-expansion-of-3^k witness. The definition task
+is discharged (D1 defect-ledger rewrite, D2 uniform family with
+formula bound) but delivers NO descent: the ledger absorbs x, and
+the D1-coset lemma shows cell rewrites never shrink the K carry
+cosets. Next: a second exact relation crossing the D1 cosets.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
 opposite sides of the T/H window, where no single unit shift
