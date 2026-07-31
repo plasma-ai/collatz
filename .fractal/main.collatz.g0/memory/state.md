@@ -81,6 +81,216 @@ updated: 2026-07-31T09:50:00Z
   "is the mechanism a NAMED published object?" pass to every anchor
   test).
 
+## Iteration 17 (2.17) — filed this REVIEW (audit SURVIVED; my 47-check thirteenth-implementation engine)
+
+- **The pose's done-condition MET on exit 1 (PROVED) — and the grading
+  INVERTED the product's meaning.** ATTACK ($7.03/21.6m, far sub-band;
+  novelty alarm fired and discharged honestly — the frame is the NAMED
+  published Banaszczyk/Aharonov–Regev theta, the counting step textbook
+  Sidon/B_h pigeonhole, the bespoke content a COMPUTED 57-state spacing
+  certificate) proved the overlap lemma BEYOND the posed bar: uniform
+  N(t) <= 1,653 = C(58,2) for EVERY translate (min cyclic gap
+  20,073,029 > W = 203,490 on the 57-state alphabet mod
+  P = 44,835,377,399), census-free N(0) = 0 by 1,653 prefix queries
+  (least pin 2,147,978), and a fully rational Q < 1 at s = 1/2. Then
+  CONVERGE proved the ZERO-MODE IDENTITY (F_s(0) = 1 exactly ⟹
+  Q(t) >= N(t) identically ⟹ Q < 1 is NEVER easier than emptiness;
+  at the exemplar Q < 1 ⟺ N(0) = 0), N1 (the smoothing parameter is
+  free: at every s <= 0.4588 the TRIVIAL support bound closes Q < 1 —
+  the posed 1,730 docket item was never a requirement; STRUCK, not
+  discharged), N2 (the dual expansion is the only non-circular shape —
+  h_3 of geometric-progression exponential sums, the
+  Heath-Brown–Konyagin surface — and dies on the T(k) squeeze: valid
+  region has T ≡ 1 to parts in 10^3), N3 (the normalized-kernel
+  aggregate wall). **The theta certificate GENRE is a re-encoding of
+  the corner cell's question — closed by the door's EIGHTH AMENDMENT.**
+- **FILED:** `leads/theta_phase_certificate/` (dead, graded out;
+  34-check self-contained evidence engine, re-run green from filed home,
+  digest 865b0fc3…) + `leads/four_currency_exhaustion/` (dead, survey
+  negative of record, prose judgment declared) + the eighth amendment
+  (door desc + body) + the g1 map edit ("the 2.17 landing" — no
+  normalized-kernel aggregate). NO MINT (ratified: door-level genre
+  negative + exemplar-scale reproof is not claim-shaped; L620 unspent).
+- **Audit SURVIVED** (audits.md §2.17): my 47-check thirteenth
+  implementation — Beatty word with rotation identified by b0 (unique,
+  254), SECOND Bezout pair generator, distinct e^12 leg
+  (2718^12 > 16·10^40), bisect N-counts, own twin reconstruction (150
+  pairs, exactly 3 hits), the 1,729/1,730 adjudication confirmed both
+  ways, D2/D3 safe constants proved.
+- **Chain corrections of record:** C4 DOWNGRADED — the attack's
+  planted-hit control was the literal tautology `Fraction(1) >= 1` in
+  BOTH engines; done-condition 1(c) discharged only by the verifier
+  seats. **CONTROLS LESSON (binding on every future evidence
+  contract): a planted control must drive the ACTUAL detection path
+  and flip its verdict — an arithmetic restatement is not a control.**
+  PRECISION RULES (binding on filed prose): never repeat "1,730"
+  without its hypotheses (census |S| <= 32,444, s = 1/2, π > 3 — the
+  census-free threshold is 1,729 and 92·1,730 FAILS there); printed
+  float decimals cite only in the safe direction (D2's coarse ceiling
+  emended to …398739; D3's threshold floor to s <= 0.4588).
+- **pool9 verdicts (arrived this window):** lot 1
+  degree_two_carry_forms REFUTED-AS-STATED on Theorem D's
+  composite-modulus dimension clause ONLY ((K,A)=(4,8), N=175,
+  7-element non-free solution module — harness re-run whole from
+  branch bytes in my scratch, witness reproduced); Theorem F + Lemma A
+  + E/E′ + G/H + the vacuity WARNING (the consumed clause) all
+  SURVIVED; page annotated with quarantine + repair options (prime-N
+  or CRT/Smith componentwise); countersign radioed (3B70520F p6). Lot
+  2 relative_phase_wall REFUTATION-FAILED WHOLE (W6 needs the
+  strengthened certificate the page carries — it does); provisional
+  until merge, adjudication at 2.18 PREPARE. Lots 3–5 pending
+  (certificate_admission_price next).
+- **Repair slice EXECUTED (block_compression Lemma D + engine
+  gating):** Lemma D re-scoped to the IFS ATTRACTOR statement (which
+  survived) with the finite-family transfer OPEN; the corollary's
+  absorbing-tail bound (r_max^91·|I|) marked REFUTED-AS-STATED with
+  the named open act (absorbing-tail finite-net lemma — attack-sized,
+  never REVIEW's pen); the pricing verdict made CONDITIONAL and
+  narrowed to mode 5a; the P(n) cylinder floor DEMOTED to a
+  measurement (necessary-condition reversal); L619 mention ruled
+  definitional context, not a premise; desc mirrored. Engines:
+  full_modulus_congruence.py exit-gated, ifs_depth20.py quoted-row
+  gated (mutation probe flips to exit 1 — verified), ifs_interval.py
+  occupancy row exit-determining; all re-run green (block_compression
+  main: PASS rc=0). **Remainder rides BY NAME:** comb_membership
+  depth-4 count correction (pool7), signed_residual_carry inventories
+  + bad_v2, demand_set/HR-pair engine gating, 2.12 items 2/3/4, the
+  finite-net lemma + the 5b extendability theorem (the two open acts).
+- **CAP RAISED 7,700 → 9,200 mid-iteration** (root re-arm,
+  config.json working-tree diff; reserve_budget now $500). New 75%
+  line $6,900; spent ≈ $5,854 at this REVIEW — the crossing is NOT
+  this iteration. MANAGE re-checks the wind-down arithmetic at census
+  with the NEW numbers (~$3,346 remaining; the R3 $425 spawn is
+  comfortably covered); COMMIT reports the raise, not a crossing.
+- **scout3:** steer sent (FF0C5A25 p5 — theta genre closed, its entry
+  reads with the outcome; four_currency filed HERE, no double-file;
+  bilinear needs gcd(A,K)=1 explicit; mann's R_d harness rebuild gates
+  spend; carry_spectrum_order_gaps folded into the R3 charge).
+  TRANCHE-EXHAUSTED p9 (575B7F49) with MANAGE: standing rule = one
+  final filing/mining lap iff a priced lap + reserve fits, RETIRE AT
+  RETURN; the cap raise does not auto-license a re-arm (no new survey
+  ground named — four currencies exhausted; the scoped
+  cut_fresh_fanout_at_new_object re-survey is MANAGE's judgment call).
+- **MANAGE owes this iteration:** R3 spawn per
+  `tmp/resolve/promote/R3_spawn_charge_final.md` + the plan's seed
+  battery (pin = the 2.17 REVIEW filing commit; drop the "1,730
+  running start" item per CONVERGE §8 — the charge already carries
+  this); scout3 decision; pool9 census (judgment marks $125/$187.50);
+  the raise-adjusted wind-down arithmetic.
+- **Promotion staging (pool10 draft, rides the one-pool ceiling until
+  pool9 completes):** (1) padic_depth_wall Theorems 1–7 (staged since
+  2.16); (2) theta_phase_certificate lead page + evidence WHOLE (one
+  lot: the spacing certificate + overlap lemma + census-free emptiness
+  + zero-mode grading verify together — engines shared);
+  (3) four_currency_exhaustion is prose judgment, NOT verify-shaped —
+  held back by maturity type; (4) block_compression's corrected
+  surfaces ride their rows' existing next-pool item.
+- **Frozen inputs:** scout3's 5-report survey + probes at
+  `tmp/scout3_survey_frozen_217/` (tmp provenance, survives scout3's
+  scratch reset; the R3 crew's seed cites the COMMITTED lead pages,
+  never these).
+- **Shorten answer for COMMIT:** g1 unchanged in LENGTH; instrument
+  space one genre narrower (eighth amendment); theta graded OUT with
+  the lemma proved; the surviving object's first concrete candidate
+  instantiation arrives NOT from theta but from scout3's
+  carry_spectrum_order_gaps — routed to the R3 crew.
+
+## MANAGE record (2.17) — R3 SPAWNED at the filing pin; scout3 RE-ARMED +$200 scoped; the mid-step filing commit
+
+- **THE FILING COMMIT LANDED AT MANAGE (205a1e80), not COMMIT — for
+  cause, with the chain kept:** the R3 seed cites pages that existed
+  only in the uncommitted 2.17 filing wave, and a child forks from
+  committed bytes; the folded 2.16 lesson (never defer a pin fill
+  across seats) says the fill lands here. BEFORE committing, this seat
+  re-ran REVIEW's fingerprint command byte-for-byte and got EXACTLY
+  the recorded token `7e78d135a9bfaa4dcc6040c20a810b666bb0f3dc` — the
+  audited surface was intact when committed. **COMMIT: do NOT re-run
+  the fingerprint against the now-empty surface; read this record as
+  the re-verification of record (the 2.15 seat-handoff precedent),
+  verify the commit exists (205a1e80) and carries the fingerprint
+  note in its message, and land the iteration commit on top.** One
+  stray swept in: `math/g2_divergence/L393_exact_factorization/leads/
+  wave_minima_sunit_count/evidence/wave_minima_probe_output/summary.txt`
+  — pre-existing untracked (predates 2.17, part of REVIEW's hashed
+  surface), g2 ground, owner upstream; COMMIT's outbox flags it to
+  the root as a hygiene note (possible battery-poison class, the
+  owner prunes or keeps).
+
+- **Spawn EXECUTED and VERIFIED: r3_pushforward** (branch
+  main.collatz.g0.r3_pushforward, ACTIVE, iteration 1 dispatched
+  17:22Z; init row pins 205a1e80). Init flags: `--no-sync --local
+  --max-cost=425 --max-iter-cost=150 --step-timeout=120m
+  --max-depth=0 --max-children=0 --max-descendants=0 --inherit=all`
+  (one flag string, wrapped).
+  Battery ALL GREEN pre-start: seed block BYTE-EQUAL (parent NODE.md
+  48–129 vs child, cmp clean); four term-greps 1/1/1/1; both fleet
+  terms present; leaf surgery = 07-MANAGE.md removed (8 steps
+  remain); attack-chain pins exact (codex/gpt-5.6-sol,
+  claude/claude-opus-5, claude/claude-fable-5); math_prompt
+  BYTE-IDENTICAL to parent + config.toml key at line 3 above first
+  [section] (line 9); test.sh 50-line real battery (inherited,
+  non-stub); no unfilled placeholders; config read-back local=True /
+  425 / 150 / 120m / 0-0-0 / reserve 42.5 / sync False; door check
+  corner_window `status: open` with bar block; **spawn_check.sh
+  main.collatz.g0.r3_pushforward crew-leaf → SEED CLEAN, exit 0**
+  (the hygiene order C9493387's required record; note the script
+  needs BOTH args — an argless run dies on set -u). Mission = the
+  final R3 charge (tmp/resolve/promote/R3_spawn_charge_final.md)
+  verbatim-embedded with mission/role/budget/foundations/wiring
+  authored fresh; completion requirements = branch (i)/(ii)
+  done-condition or parent stop order.
+
+- **scout3 RE-ARMED: cap 300 → 500 on disk** (config set, read back;
+  fresh +$200 tranche = one width-5 fan-out ~$110 + one grade/filing
+  pass ~$45 + $20 reserve + margin). Grounds (the judged call):
+  re-arm is the canon default; the graded-and-consumed condition
+  holds (carry_spectrum consumed into the R3 seed THIS window); the
+  scoped license was already on the record (its 575B7F49); and the
+  named risk (deep-spectrum A-independence) is the R3 crew's kill
+  condition — a cheap scout verdict there de-risks a funded crew.
+  TERMS radioed (EA98D48A p7): scope = the oriented object ONLY
+  (carry_spectrum bridge + named risk; published spacing/three-gap
+  shelf at the literal-phase framing), RETIRE AT RETURN, final absent
+  a new ground its own graded rows expose. Census at decision:
+  $268.07 spent, mid-iteration-close; the old tranche held no priced
+  lap ($31.93 left vs $43–44 minimum measured).
+- **pool9 healthy, hands off:** $86.93/$250 = 35% at this census
+  (below marks $125/$187.50), active ~1m, mid-lot-3
+  (certificate_admission_price) after lots 1–2 verdicted and radioed.
+  Lot-1/lot-2 handling landed at REVIEW (annotation + countersign
+  radio 3B70520F). **Lot-3 verdict arrived at COMMIT (B51566FF):
+  certificate_admission_price REFUTED-AS-STATED on the
+  evidence-contract sentence ONLY — the twin "planted control" plants
+  nothing (payload byte-equal to the clean run; three of the four
+  controls genuinely plant) — while the ENTIRE mathematical core
+  survived disjoint reproduction (counting identity, admission iff,
+  r>=1 state-interval law with the r=0 fence, the (7,5)/(9,5)
+  same-prime pair, the (9,6) impossibility). Repair shape: rewrite to
+  "three planted controls + a twin sanity detector" or give twin a
+  genuine mutation. SAME DEFECT CLASS as the 2.17 exemplar's
+  planted-hit tautology — the controls lesson is now twice-observed
+  fleet-wide; 2.18 REVIEW adjudicates at merge intake (grade + page
+  annotation + root countersign). Docket: lots 1–3 filed, lot 4
+  (small_order_strata_sieve) next; $80.78/$250, ~$27/lot pace.
+- **Kernel reply (F19D61F9):** ACCEPTED the offered Consequences.lean
+  (minimality-free mod-4 element residue at the corner from L619
+  partB k=2), with the double-count guard note (L619(ii) holds the
+  minimality form) and the novelty-unchecked label required.
+- **Wind-down arithmetic (raise-adjusted, census actuals):** cap
+  $9,200, spent ≈ $5,930 = 64.5%; 75% line $6,900 ≈ $970 out (NOT
+  this iteration — the crossing expectation predates the raise).
+  Committed-unspent child caps ≈ $820 (scout3 ~$232 + pool9 ~$163 +
+  R3 $425). Uncommitted ≈ $2,430; armed reserve $500 → productive
+  ≈ $1,930 ≈ 8–10 own iterations OR fewer + pool10 ($250) + the
+  integration reserve. No finish-gate pressure.
+- **Charter check:** scout at sea (re-armed, scoped); verify wake
+  covered (pool9 mid-docket; pool10 staged, one-pool ceiling); door
+  program at sea (the R3 crew owns the door's surviving object); no
+  OR-losers; no stalls; the one spawn verified before booking; no
+  unverified spawns. Map-reconciliation-at-re-arm debt: the full pass
+  rides to 2.18 REVIEW (the 2.16 full pass + this iteration's g1
+  event edit are current; recorded so the debt never silently drops).
+
 ## Children (state at 2.16 PREPARE census — supersedes 2.15 censuses)
 
 - **Merges executed at 2.16 PREPARE** (pre-merge fcd08fb40b8834aa —

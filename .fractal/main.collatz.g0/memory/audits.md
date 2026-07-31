@@ -1704,3 +1704,138 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.17 — the theta overlap lemma + the zero-mode grading (the genre closed)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 16:44:42 UTC 2026. **Iteration:** 2.17.
+
+**Central claim audited:** the composite product of the theta pose —
+C1 (the uniform overlap lemma: every cyclic W = 203,490 window in
+Z/P, P = 44,835,377,399, contains at most 1,653 = C(58,2) source
+residues of the (7,5) admissible-triple model, proved census-free from
+the 57-state alphabet's certified min cyclic gap 20,073,029 > W),
+C2 (census-free literal-phase exclusion N(0) = 0 — the load-bearing
+leg), C3 (the fully rational Q < 1 theta certificate), C4 (sign-site +
+controls) — together with the grading verdict the chain stands on them:
+the ZERO-MODE IDENTITY (F_s(0) = 1 exactly, hence Q(t) >= N(t)
+identically, hence Q < 1 is never easier than emptiness itself), N1
+(the posed 1,730 bound was never a requirement — free smoothing
+parameter; trivial-bound closure at s = 9/20), N2 (dual expansion +
+the T(k) squeeze), N3 (the normalized-kernel aggregate wall, the
+eighth-amendment candidate: the theta certificate genre is a
+re-encoding of the corner cell's question, not an instrument for it).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_217/review_audit.py` — THIRTEENTH methodologically
+distinct implementation: w7 built as the Beatty mechanical word of
+slope 485/306 with the rotation identified by b0 (unique, rotation
+254); generator G re-derived from a SECOND Bezout pair (111,70) and
+proved equal to the (46,29) generator through 2^65 ≡ 3^41; e^12 >
+160,000 proved via e > 2718/1000 (8-term Taylor) + the exact integer
+2718^12 > 16·10^40; N-counts by bisect on the sorted 31,998 distinct
+pins; the twin rebuilt from this seat's own carry construction):
+**ALL 47 CHECKS PASSED, exit 0, printed output read** — the 57-state
+alphabet from the site rule with 356 occurrences and sound collapse,
+z-ranges exact, min cyclic gap 20,073,029 > W with the 57 gaps summing
+to P (true cyclic partition), N(0) = 0 census-free, 0 not a pin (the
+`pin>0` blind spot verified empty), least pin 2,147,978 with the
+translated target t = 2,147,977 flipping to HIT, all 92 signed-shift
+overlaps ≤ 1,653 on the relaxed superset (actual max 1, mass 12 on the
+census), global relaxed max_t N(t) = 4, the exact fine majorant
+0.955733278814338995789… < 1 to 21 digits, the census-free per-shift
+threshold 1,729 vs the census threshold 1,730 (CONVERGE's Disagreement
+1 CONFIRMED in my own rationals: 92·1,730·x + other ≥ 1.0000082…
+census-free — the certificate closes because 1,653 ≤ 1,729, never
+because 1,730 was met), N1's s = 9/20 trivial-bound closure
+(Q ≤ 0.5515… with NO overlap bound), the exhaustive twin (all 150
+pairs, exactly 3 hits, carries 19/38/76 → 130/260/103 reproduced, twin
+source min gap 4 — the spacing premise fails at the inhabited twin
+exactly as demanded by the plan's fence-leg), and the D3 boundary
+(trivial closure CLOSES at s = 0.4588, FAILS at 0.4589 on this
+majorant). (b) Hand re-derivations this seat: the spacing pigeonhole
+(min-gap > W ⟹ ≤ 1 alphabet residue per W-window; fixing a sorted
+multiset's first two states pins the third into one cyclic W-interval;
+C(58,2) = 1,653 prefixes; admissibility deletes, collisions shrink —
+every step sound and genuinely uniform in t); the zero-mode identity
+(F_s(0) = ρ_s(Λ)/ρ_s(Λ) = 1 definitional, F_s ≥ 0, so each
+zero-difference pair contributes exactly 1 and Q(t) ≥ N(t); with the
+nonzero-mode mass < 1 at the exemplar, Q < 1 ⟺ N(0) = 0 — CONVERGE's
+lead finding is a theorem and its §3 walk is correct at every step).
+(c) The staged filing surface run fresh from a digest-checked copy
+(sha256 865b0fc3… equal across BOTH promote trees):
+**34/34 PASS, exit 0** — including the DISCRIMINATING planted-hit
+control (0 at the literal phase, 3 at t = 2,147,977) and the
+exhaustive twin control the attack's own engines lacked.
+
+**Chain verdicts adopted after spot-verification:** C1/C2/C3 HELD at
+candidate-proof rungs with CONVERGE's two recorded disagreements
+CONFIRMED (the "beats 1,730" framing inverted; C3 logically inert
+given C2 — Q < 1 ⟺ N(0) = 0); C4 DOWNGRADED exactly as CONVERGE
+ruled — the attack's planted-hit control is the literal tautology
+`Fraction(1) >= 1` in BOTH engines (verified by reading
+`overlap_certificate.py:303-305` and `independent_check.py:234`), so
+one of the nine cross-engine comparisons is vacuous and the plan's
+done-condition 1(c) is discharged only by the verifier seats'
+discriminating re-implementations (CONVERGE's `controls_217.py` 12/12
+re-run green by RESOLVE; RESOLVE's `spotcheck_217.py` 79/79; my own
+leg (a)); N1/N2/N3 HELD at their stated rungs (N1's headline re-proved
+in my own code; N2's identities re-run green by RESOLVE, its squeeze
+measurement adopted as computational evidence; N3's reduction is the
+zero-mode identity, hand-walked). RESOLVE's D1/D2/D3 defect findings
+verified: D1 (CONVERGE's `verify_217.py` exits 1 as-written on the
+disclosed mis-coded π-leg — record hygiene, leg re-proved thrice
+elsewhere), D2 (the coarse-majorant printed float …708 is BELOW the
+exact value …738087 — the staged pages carry the safe ceiling …739),
+D3 (the "s ≤ 0.4589" rounding overstates the certified range — staged
+pages say s ≤ 0.4588, and my leg (a) proves the boundary directly).
+The done-condition: MET on exit 1 (PROVED) — B = 1,653 ≤ 1,729
+census-free, independent engines plural, controls discriminating at
+the verifier seats, the twin fence-leg closed.
+
+**Separate verified finding (movement-two license for the page
+annotation):** verify_pool9's lot-1 verdict — `degree_two_carry_forms`
+REFUTED-AS-STATED on Theorem D's composite-modulus dimension clause
+ONLY (Theorem F, C1, Lemma A, E/E′, G/H under K ≤ A−2, and D's
+empty-Z vacuity warning all survived) — re-verified in THIS seat's
+hands before any label moved: the lot-1 harness re-run whole from
+git-archived branch bytes (commit 773697e2) in my scratch, exit 0,
+printed witness read — at (K,A) = (4,8), N = 175 = Δ, the vanishing
+coefficient set on the projection is {0,25,50,75,100,125,150},
+cardinality 7, against free-module cardinalities 175^k ∈ {1, 175}:
+the 7-element solution module is not free and no dimension formula
+describes it (7 | 175 makes the structural point unconditional). The
+2.17 chain rides NOTHING on Theorem D (RESOLVE's grep, re-confirmed).
+Formal grading and the root countersign remain pending; no tier moves.
+Also of record: pool9's lot-2 verdict (relative_phase_wall
+refutation-failed WHOLE, W6 needing exactly the strengthened
+certificate the page carries) arrived this step — provisional until
+its branch merges; adjudication at 2.18 PREPARE.
+
+**Record integrity:** all three records current (`2.17` first lines);
+CONVERGENCE.md stamp claude-opus-5 matches the deployed 04-CONVERGE
+pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE; RESOLVE
+archived the 2.16 leftovers before writing (`tmp/resolve/prev/2.16/`);
+ATTACK's activity row carries no model field (recorded build gap;
+pinned codex/gpt-5.6-sol; $7.03, 21.6 min — the sub-$15 novelty alarm
+FIRED and was discharged with the honest answer: the frame is the
+NAMED published Banaszczyk/Aharonov–Regev object, declared; the
+counting step is textbook Sidon/B_h pigeonhole; the bespoke content is
+the computed 57-state spacing certificate — and the grading outcome is
+that the genre is closed, so the cheap swing priced the ground
+correctly). No stale scratch adopted.
+
+**Fingerprint addendum (computed after all writes):**
+`7e78d135a9bfaa4dcc6040c20a810b666bb0f3dc`, from the worktree root via
+exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T14:30:59Z
+updated: 2026-07-31T16:47:59Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -57,6 +57,22 @@ is the branching backward orbit, saturated below depth A/6; every
 invertible modulus below ~1.2e20 is covered by theorem -- the
 surviving object is the global oriented comparison at the full
 modulus, no absolute values, no p-adic decode.
+The eighth amendment (theta_phase_certificate) closes the
+normalized-kernel aggregate family: any kernel K >= 0 on Z/Delta with
+K(0) = 1 -- the normalization a soft indicator needs to detect a hit
+at all -- gives A(t) = sum_{x,c} K(x-c-t) >= N(t) identically, so
+proving A(t) < 1 is never easier than proving the cell empty, and no
+parameter of K can soften the diagonal, whose weight is exactly 1 at
+every parameter value.  For the discrete-Gaussian family the two
+natural expansions both degenerate inside the certificate's valid
+range: the primal one has N(t) as its v = 0 term by construction, and
+the dual one has weight T(k) = 1 to parts in 10^3 there, so it is
+exact Fourier inversion of N(t).  The exemplar's overlap docket item
+is struck rather than discharged -- the smoothing parameter is free,
+and at any s <= 0.4588 the trivial support bound closes the aggregate
+with no overlap bound at all.  The surviving object is unchanged: the
+global oriented comparison at the full modulus, now also barred from
+being an aggregate of a normalized kernel.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying
