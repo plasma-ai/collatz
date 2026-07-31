@@ -1,24 +1,19 @@
 ---
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve
 desc: |
-  Open route: the x0-pin sieve -- the quotient-class law pins the moving
-  quotient of the depth-r transfer integer to the single class -rho_r
-  mod D_r, so at a chosen shallow conductor exceeding the realized
-  cycle-minimum window the pin class either misses the window
-  (realized-cycle exclusion) or forces one exact candidate. Exact demos
-  on record (empty candidate set at the first level; twin-consistent).
-  Cell-sign fence recorded: the sieve's plus-side consumption reads
-  only Delta > 0 cells -- at a Delta < 0 cell a positive carry has a
-  negative moving quotient and the positive-window comparison is
-  vacuous. The hard step is stated honestly: all-j uniformity is NOT a
-  finite-orbit pigeonhole -- the ladder recurrence mod D_r is
-  nonautonomously CF-driven -- and needs new modular structure of the
-  digit stream. Lead language throughout.
+  Open route: the x0-pin sieve -- the quotient-class law pins the
+  moving quotient of the depth-r transfer integer to the single class
+  -rho_r mod D_r, so a shallow conductor exceeding the realized window
+  either misses (realized-cycle exclusion) or forces one exact
+  candidate. Delta > 0 census on record: (5, 4) leaves 4,032 of 12,752
+  words in-window, (7, 5) misses all 7,295,302, no equality, twin
+  inhabited. Cell-sign fence recorded; all-j uniformity needs new
+  modular structure of the digit stream.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T06:39:32Z
-updated: 2026-07-30T18:00:19Z
+updated: 2026-07-30T23:06:40Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve
@@ -28,8 +23,10 @@ updated: 2026-07-30T18:00:19Z
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/evidence/_index|evidence/]]: Evidence for the x0-pin sieve route: the exact first-level demo
 (empty candidate set at j = 5 through D_4 = -7153) and the
 twin-consistency control, the executable witness record for the
-nonautonomy obstruction to any finite-orbit uniformity shortcut, and
-the cell-sign preflight fixing the Delta > 0 cell fence.
+nonautonomy obstruction to any finite-orbit uniformity shortcut, the
+cell-sign preflight fixing the Delta > 0 cell fence, and the
+Delta > 0 non-adjacent area-3 census (preflighted cells, exact
+tallies, survivor tables, independent reproductions).
 
 ***
 
@@ -144,11 +141,37 @@ arithmetic and the conductor-depth condition behave exactly as
 stated), but its 100% window-miss rate at D_5 carries no plus-side
 exclusion content; the j = 5 demo, at a Delta > 0 cell, is unaffected.
 The twin control transports unchanged (pin classes 4 mod 13 and
-17 mod 7153 inhabit the realized x_0 = 17). The honest open leg,
-re-posed: the non-adjacent family census AT Delta > 0 cells (odd j in
-this indexing), the conductor/window pair re-priced there, and
-survivor structure at any conductor/level pair that leaves in-window
-survivors.
+17 mod 7153 inhabit the realized x_0 = 17).
+
+**Run record (Delta > 0 non-adjacent census; exact arithmetic;
+delta_positive_census evidence below).** The re-posed plus-side leg is
+run: exact preflight over j in {5, 7, 9, 11} (integer power
+comparisons; all four have D_j > 0, gcd(D_r, D_j) = 1 and
+|D_r| > q_j q_{j+1} at the candidate conductors; j = 9, 11 exceed the
+registered enumeration cap and carry preflight only). The stratum is
+the full fixed-cut interior pairwise-nonadjacent three-singleton
+area-3 family. At (j, r) = (5, 4): 67,488 raw signed configurations,
+12,752 letter-valid; 8,720 miss the window and 4,032 survive in-window
+(miss fraction 545/797); least positive pin 8; no configuration
+realizes the exact equality rho' = x·D_j; full survivor structure on
+record (167 distinct pin residues; all eight sign patterns populated).
+At (j, r) = (7, 5): ALL 7,295,302 letter-valid configurations miss the
+window 1 <= x <= 203,490 -- the least positive pin over the whole
+stratum is 64,070,629,209,548 -- and no equality occurs. Scale
+honesty: a uniform-residue calibration expects only ~3.5e-6 in-window
+hits at (7, 5), so total miss is scale-compatible and is NOT itself a
+uniform mechanism. Twin control: the 3x-1 17-cycle stays pinned at its
+realized x_0 = 17 at both conductors. Two independent exhaustive
+implementations agree on every tally, minimum, and survivor digest.
+This is the route's first plus-side measured-exclusion content; the
+connected-family record above remains mechanism demonstration only.
+The finite-place structure of these pins factors exactly through the
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor-discrepancy
+orbit]] (the compression, its state-interval law, and the one-prime
+CRT certificate at (7, 5) live there). The open legs now: rotated cuts
+and the other area-3 shapes; survivor structure at further plus-side
+cells that leave in-window survivors (the (5, 4) table is the
+exemplar); and the all-j uniformity step above, unchanged.
 
 ## Honest scope and what a landing buys
 
