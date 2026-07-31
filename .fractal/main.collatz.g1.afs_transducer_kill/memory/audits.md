@@ -152,3 +152,95 @@ export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_tr
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Entry: through-length-12 Sturmian short-factor package (123.1)
+
+Model stamp: Claude (Fable 5) — `claude-fable-5`, this session's stated
+identity. Timestamp: 2026-07-31T21:57:45Z. Label: `123.1`.
+
+**Central claim audited:** the staged N9–N15 package on the lead
+`transducer_carry_sustainability` — the exact lifted-phase engine with the
+`+1` as nonnegative drift (N9); the height-fenced realized bans `121`
+(≥ 10, exact source set `{6,10,16,24,26,40}`), `2222` (global), `2221222`
+(global), `1221221221` (≥ 14, 30 low sources) with computer-assisted
+complete finite residuals (N10–N13 + through-12 corollary); the uniform
+certificate `g(w) >= G(m) > 0` with the fence `M(H) -> inf` (N14); the
+unconditional subshift ceiling — on a divergent orbit every shift-limit
+point of the offset word lies in the Sturmian subshift, so the
+factor-forcing programme cannot kill L527 (N14.1, the lead finding); the
+theta-interior lemma `0 < theta_k < 1` (N15.0) and the exact one-per-class
+threshold-discrepancy set `{2 n_(k-1) : k >= 2}` (N15).
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Refutation attempts at this seat: (i) certificate arithmetic and exponent
+identities re-computed by hand (`(63/62)^3 = 250047/238328 < 256/243`,
+`19/18 < 2187/2048`, `94/93 < 531441/524288`, `(316/315)^10 < 2^27/3^17`,
+`169/144 < 32/27`; `r^(3beta-5) = 256/243`, `r^(7-4beta) = 2187/2048`,
+`r^(12-7beta) = 531441/524288`, `r^(10beta-17) = 2^27/3^17` — all agree);
+(ii) N14's proof walked whole at this seat: the label-constraint
+containment in `[0,1)` (all four inequalities), the intercept form
+`q_i = u + c_i` reconstructed from `#1s = 2i - S_i`, the A=B exclusion via
+irrationality, the four-case endpoint analysis with `t = beta - 1`
+substitution landing every case on `±(N - k beta)`, `k <= m`, and the (4)
+monotonicity argument; (iii) N9's five displays re-derived (the
+`(3z+1)/2 = r(z+1) - 1` iteration, the class recursion
+`n_(k+1) = r n_k + (n_k mod 2)/2`, the N2 threshold substitutions);
+(iv) N10's chain re-derived at its labels (labels 1,2,1 give
+`p_2 = p_0 + 3 - 2beta + d_0 + d_1`; the ban inequality
+exponentiates exactly; residual bound `e_0 <= 12`, `x_0 < n_14 = 315`,
+class values re-derived to `n_14`); (v) N14.1's finiteness argument and
+N15.0's two 2-adic arguments (even runs strictly decrease `v_2`; all-odd
+runs force `n ≡ 2^s - 1 (mod 2^s)`) re-derived; (vi) ONE fresh
+computation at this seat: the fourth-implementation leg
+(`tmp/resolve/promote/evidence/factor_package_check.py`) re-run to
+`tmp/review/factor_package_rerun.log` — exit 0, STATUS=PASS printed, all
+R-predicates green with content matching the records (residual sets
+element-for-element; R8 exactly-one-per-class 2..24). Stamps: all three
+records carry `123.1` on line 1; CONVERGE model `claude-opus-5` and
+RESOLVE model `claude-fable-5` match the deployed step pins. The chain
+beneath: ATTACK (re-established the inherited 109.3 draft independently,
+strengthened P2 to hypothesis-free) → CONVERGE (opus-5, method-disjoint
+instrument, all units HELD, U1–U6 new) → RESOLVE (digest-proved re-runs,
+fourth implementation R1–R8, full hand-walks, N15.0 new lemma, grades all
+WON). No disagreement found with any recorded verdict.
+
+**N4 hostile walk (the plan's named line item): SURVIVED.** The filed
+corrected N4 proof walked hostilely at this seat: the exact step identity,
+the per-run geometric decay (`sum_i (2/3)^i = 3` gives the run bound
+`1/(x ln r)`), runs `<= E + 1`, the Cesàro split (`D <= C_B + E/(B ln r)`
+for every `B`, so `D = o(E)`), divergence consumed exactly once (run-start
+values -> infinity), `E -> inf` via the all-odd-tail 2-adic exclusion, and
+the terminal cycle as the necessity witness — all hold. One wording
+looseness repaired at this seat (label-correction law): the consequence's
+middle clause read as an unconditional interval statement but is
+established and used conditionally on the divergent orbit's existence; a
+one-line parenthetical was added to the filed text. The operative
+conclusion (no mean-offset band can contradict an H1-TENDING deficit) is
+unaffected.
+
+Filing per `tmp/resolve/promote/FILING_MAP.md` follows this entry; the
+evidence stamps flag (iteration constants inside two inherited legs) is
+resolved per its recommendation: filed byte-identical for digest
+continuity, tension noted to the parent at COMMIT.
+
+Fingerprint addendum: audited-state token
+`70a5e38e1d7adf9e294a87a329a99fdcd3c0882e`, computed after all filings
+(four evidence legs digest-verified byte-identical, derivation N9–N15 +
+evidence block, seven `_index.md` edits incl. the adopted OPTIONAL lens
+sentence, two route-page edits, the N4 conditionality clarification, the
+`1.049171...` display repair), the memory fold, and the post-mortem
+landed. Battery state at token time: the full gate battery
+(`scripts/test.sh`) ran to completion in background with exit 0 BEFORE
+the final display repair (its display-gate phase had reported the
+`1.049177` offender it tolerated); after the repair, `wiki update/lint
+--path math`, `tools ledger --check`, and `tools display-gate` were
+re-run attached — all green, display extinction passed with offending: 0.
+No background compute running at token time; tracked surface quiescent.
+Exact command text as run:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill"; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

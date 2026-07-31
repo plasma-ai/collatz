@@ -315,7 +315,7 @@ k   D4 NFA edges   E_k edges   E_k \ NFA   NFA \ E_k
 > A_N -> log_r(2) = 1.709511291351...
 > ```
 >
-> Consequently, for every sound over-approximation of the pass relation, the attainable mean-offset interval **contains** `log_r 2`; hence no mean-offset band can contradict an H1-TENDING deficit, at any window scale.
+> Consequently, for every sound over-approximation of the pass relation, the attainable mean-offset interval **contains** `log_r 2` whenever a divergent orbit exists (the horn's own hypothesis — the reductio a mean band would serve supplies it); hence no mean-offset band can contradict an H1-TENDING deficit, at any window scale.
 
 **The divergence hypothesis is necessary.** The terminal cycle refutes the unrestricted statement: on the tail `... 2 -> 1 -> 2 -> 1 ...` every even pass is `2 -> 1` with offset 1, so `A_N -> 1`. Under the conjecture that is every positive orbit. What fails without divergence is exactly the map's `+1`: the identity `x_t = x_0 (3/2)^O 2^{-E}` is false, and the true one carries the drift factor below, which is unbounded on orbits visiting small values infinitely often.
 
@@ -401,6 +401,446 @@ The conjecture this computes toward — for every factor length `m` there is a f
 
 **Programme consequence (conditional, stated as such).** N7 computes the exact window hierarchy converging, on the probed horizon, to precisely the Sturmian language. IF that convergence is the true limit (per factor length — the Z-wall-capped conjecture above), then the entire factor-forcing line has a proven ceiling: its limit object is a language every word of which is compatible with the H1 deficit demand by N8. A kill in this coordinate then cannot come from factor structure at any window scale; it must come from the coherence channel — the intercept dynamics under the forced writes, i.e. which `theta`-exceptional sources an integral orbit can persistently occupy. This extends N4's walling brick from means to all factor-level structure, conditionally; the unconditional parts are N4 (means) and N8's discrepancy identity.
 
+## N9. The exact lifted-phase engine, and the `+1` as a nonnegative drift
+
+Write `beta = log_r 2 = 1.709511...` (so N5's rotation number is
+`alpha = 2 - beta` and its threshold is `t = beta - 1 = 1 - alpha`), and let
+`M = lim_k n_k/r^k` as in N5, so `n_k = M r^k - theta_k` with
+`0 <= theta_k <= 1`.
+
+> **CANDIDATE THEOREM N9 (candidate proof, tier 0).** Enumerate the
+> consecutive even sources of a positive shortcut orbit as `x_i`; put
+> `y_i = x_i/2`, `k_i = ell(x_i)`, `e_i = ell(y_i)`,
+> `delta_i = k_i - e_i in {1,2}`, and let `h_i >= 0` be the number of odd
+> shortcut steps between `y_i` and `x_(i+1)`. Define the lifted phase
+> `p_i = log_r(x_i / (M r^(k_i)))`. Then
+>
+> ```
+> x_(i+1) = r^(h_i) y_i (1 + (1 - r^(-h_i))/y_i)                    (N9.1)
+> p_(i+1) = p_i + delta_i - beta + d_i,
+>           d_i = log_r(1 + (1 - r^(-h_i))/y_i) >= 0                (N9.2)
+> p_i < 1,        p_i >= -log_r(1 + 1/x_i)                          (N9.3)
+> delta_i = 2  =>  p_i < t                                          (N9.4)
+> delta_i = 1  =>  p_i >= t - log_r(1 + 1/y_i)                      (N9.5)
+> ```
+>
+> and whenever every participating output has height at least `H`, every
+> error term above is at most `eps_H = log_r(1 + 1/n_H)`.
+
+*Proof.* `n_(k+1) = r n_k + (n_k mod 2)/2`, so `n_k/r^k` is nondecreasing,
+and the tail of its increment series, multiplied by `r^k`, is at most
+`(2r)^(-1) sum_(j>=0) r^(-j) = 1`; hence `0 <= theta_k <= 1` (N15 sharpens
+this to `0 < theta_k < 1`; only the two-sided unit bound is used in
+N9-N14). For (N9.1): `z -> (3z+1)/2 = r(z+1) - 1`, so `h` odd steps send
+`y` to `r^h (y+1) - 1`, and factoring out `r^h y` gives the displayed form.
+The append-1 law (D1) gives `k_(i+1) = e_i + h_i = k_i - delta_i + h_i`;
+taking `log_r` of (N9.1) then yields (N9.2). For (N9.3): `x_i < n_(k_i+1)
+<= M r^(k_i+1)` gives `p_i < 1`, and `x_i >= n_(k_i) >= M r^(k_i) - 1`
+gives `x_i + 1 >= M r^(k_i)`, i.e. the lower bound. For (N9.4):
+`delta_i = 2` is `x_i < 2 n_(k_i-1) <= 2 M r^(k_i-1)` by N2, and
+`2/r = r^t`. For (N9.5): `delta_i = 1` is `y_i >= n_(k_i-1)` by N2, while
+`M r^(k_i-1) = n_(k_i-1) + theta_(k_i-1) <= y_i + 1`. For the error cap:
+output height `e >= H` means `y >= n_H`, and `d_i <= log_r(1 + 1/y_i)`. ∎
+
+**Sign-site.** The map's `+1` — the forced bottom digit 1 at each odd step
+— is exactly the nonnegative drift `d_i`, and it is spent explicitly in
+every certificate below: against a final label 2 it works for the
+contradiction (N11 and N12 need no drift bound at all), while against a
+final label 1 it works for the occurrence, so N10 and N13 must bound its
+accumulated product from above. This is the phase-coordinate form of D1's
+income/expenditure split.
+
+Exact finite identity check: `P1_PHASE_ENGINE` (25,000 consecutive even
+sources; the exact `Fraction` identity (N9.1) plus the height law
+`ell(x_(i+1)) = k_i - delta_i + h_i`; the machine leg checks the
+multiplicative identity, from which (N9.2) follows by taking `log_r` — no
+logarithm is evaluated) and, by a method-disjoint instrument,
+`V3_PHASE_IDENTITY` with `V2_STEP_LAWS` (append-1 and the N2 threshold on
+all 50,000 even `x <= 100000`, zero failures).
+
+## N10. The realized `121` fence, and its exact source set
+
+> **CANDIDATE THEOREM N10 (candidate proof, tier 0; computer-assisted
+> finite residual).** No occurrence of the offset factor `121` on any
+> positive shortcut orbit has all three participating outputs at height at
+> least 10. The exact set of even sources at which a `121` occurrence
+> begins, over all positive shortcut orbits, is
+>
+> ```
+> {6, 10, 16, 24, 26, 40} .
+> ```
+
+*Proof.* Let the occurrence have labels `1,2,1` at passes `0,1,2`. By
+(N9.2) and `p_0 < 1`, `p_2 = p_0 + 3 - 2 beta + d_0 + d_1 <
+4 - 2 beta + d_0 + d_1`, while the final label 1 and (N9.5) force
+`p_2 >= t - log_r(1 + 1/y_2)`. Hence
+
+```
+256/243 = r^(3 beta - 5) < r^(d_0) r^(d_1) (1 + 1/y_2) .
+```
+
+If all three outputs have height at least 10, then `y_0, y_1, y_2 >=
+n_10 = 62`, so the right side is at most `(63/62)^3 = 250047/238328 =
+1.049171... < 256/243 = 1.053497...`, a contradiction. Otherwise some
+`e_j <= 9`; the height recurrence `e_(i+1) = e_i + h_i - delta_(i+1) >=
+e_i - delta_(i+1)` gives `e_0 <= 9 + delta_1 + delta_2 = 12`, hence
+`k_0 = e_0 + 1 <= 13` and `x_0 < n_14 = 315`. An occurrence is determined
+by its starting even source (the even-return map is deterministic), so
+replaying every even `x_0 < 315` decides every remaining occurrence:
+exactly the six listed sources realize `121`, each with minimum output
+height at most 4. The set is therefore orbit-quantified, not a census. ∎
+
+Support: `P3_121_CERTIFICATE`, `P3_121_EXACT`; independently
+`V8_CERTIFICATES_DERIVED` (the certificate rebuilt from the boundary
+table), `V4_RESIDUAL_ENUMERATIONS`, `V5_RESIDUAL_COMPLETENESS`, and a
+third residual enumeration in `R7_RESIDUALS_AND_HEIGHT_LAW`.
+
+## N11. `2222` is globally forbidden
+
+> **CANDIDATE THEOREM N11 (candidate proof, tier 0; computer-assisted
+> finite residual).** No positive shortcut orbit realizes the offset
+> factor `2222`, at any height — the terminal cycle and `4 -> 2 -> 1`
+> included.
+
+*Proof.* With four labels 2, (N9.2) gives `p_3 >= p_0 + 6 - 3 beta` (the
+drifts are nonnegative), and the final label 2 forces `p_3 < t`; with
+`p_0 >= -log_r(1 + 1/x_0)` from (N9.3), an occurrence requires
+
+```
+2187/2048 = r^(7 - 4 beta) < 1 + 1/x_0 .
+```
+
+If the first output has height at least 5, then `k_0 = e_0 + 2 >= 7`, so
+`x_0 >= n_7 = 18` and `1 + 1/x_0 <= 19/18 = 1.05555... < 2187/2048 =
+1.06787...`, a contradiction. Otherwise `e_0 <= 4`, so `k_0 <= 6` and
+`x_0 < n_7 = 18`; all eight even sources below 18 are replayed and none
+realizes `2222`. Both terminal-cycle sources lie in that interval, and the
+cycle's offset word is `1 1 1 ...`, with no letter 2 at all. ∎
+
+Support: `P4_2222_GLOBAL`; independently `V8_CERTIFICATES_DERIVED`,
+`V4_RESIDUAL_ENUMERATIONS`, `V5_RESIDUAL_COMPLETENESS`, `R7`.
+
+## N12. `2221222` is globally forbidden
+
+> **CANDIDATE THEOREM N12 (candidate proof, tier 0; computer-assisted
+> finite residual).** No positive shortcut orbit realizes the offset
+> factor `2221222`, at any height.
+
+*Proof.* The first six labels sum to 11, so `p_6 >= p_0 + 11 - 6 beta`,
+and the final label 2 with (N9.3) forces
+
+```
+531441/524288 = r^(12 - 7 beta) < 1 + 1/x_0 .
+```
+
+If the first output has height at least 9, then `k_0 = e_0 + 2 >= 11`,
+`x_0 >= n_11 = 93`, and `1 + 1/x_0 <= 94/93 = 1.010752... <
+531441/524288 = 1.013641...`, a contradiction. Otherwise `e_0 <= 8`,
+`k_0 <= 10`, `x_0 < n_11 = 93`; all 46 even sources below 93 are replayed
+and none realizes the word. The terminal cycle lies inside that
+interval. ∎
+
+Support: `P5_2221222_GLOBAL`; independently as for N11.
+
+## N13. `1221221221`, and the through-length-12 corollary
+
+> **CANDIDATE THEOREM N13 (candidate proof, tier 0; computer-assisted
+> finite residual).** No occurrence of `1221221221` has all ten
+> participating outputs at height at least 14. Exactly 30 even sources
+> below `n_30 = 207381` begin an occurrence, and every one has minimum
+> output height at most 5 — so the enumeration is complete and the fence
+> is the only surviving constraint.
+>
+> **Corollary (through length 12).** Every realized offset factor of
+> length at most 12, all of whose participating outputs have height at
+> least 14, lies in the Sturmian factor language of rotation `alpha`.
+
+*Proof.* The first nine labels sum to 15, so with `p_0 < 1` and the final
+label 1 against (N9.5),
+
+```
+2^27/3^17 = r^(10 beta - 17) < ( prod_(i<9) r^(d_i) ) (1 + 1/y_9) .
+```
+
+If all ten outputs have height at least 14, each of the ten right-hand
+factors is at most `1 + 1/n_14 = 316/315`, and `(316/315)^10 =
+1.032204... < 2^27/3^17 = 1.039315...`, a contradiction. Otherwise some
+`e_j <= 13`, and `e_0 <= 13 + sum_(i=1..9) delta_i = 13 + 15 = 28`, so
+`k_0 = e_0 + 1 <= 29` and `x_0 < n_30 = 207381`; exhausting all 103,690
+even sources in that interval leaves exactly the 30 recorded occurrences.
+
+For the corollary: the minimal forbidden factors of the Sturmian language
+of rotation `alpha` through length 12 are `{11, 121, 2222, 2221222,
+1221221221}` (N5; recomputed here twice more, by LP feasibility and by
+certified sampling). A non-Sturmian word of length at most 12 contains one
+of the five as a factor, and each of the five is banned once its own
+participating outputs are at height at least 14: `11` by N14's `11` clause
+at height 6 (or by N6/D5), `121` by N10 at height 10, `2222` and `2221222`
+globally by N11/N12, `1221221221` by the fence above. ∎
+
+**What this upgrades.** N7 had the through-12 Sturmian agreement as
+COMPUTED evidence only, capped at heights `<= 300` and window scales
+`k <= 14`, the cap resting on the route's recorded Z-number wall (whether
+the per-height union underlying each `E_k` stabilizes). N10-N13 establish
+the same conclusion **at all heights**, consuming only `0 <= theta_k <= 1`,
+the exact orbit recurrence, and rational inequalities. No `E_k`
+stabilization is used or implied, and no content flows outward into the
+Z-number problem.
+
+Support: `P6_LONG_FACTOR`, `P7_THROUGH12_COROLLARY`; independently
+`V4_RESIDUAL_ENUMERATIONS`, `V5_RESIDUAL_COMPLETENESS`,
+`V8_CERTIFICATES_DERIVED`, `U1_LP_LANGUAGE` (a second, enclosure-free
+computation of the minimal forbidden set, cross-checked by a third,
+numeric one), `R4_STURMIAN_THROUGH_12`, `R7`.
+
+## N14. One exact certificate for every non-Sturmian factor at once
+
+For a word `w = delta_0 ... delta_(m-1) in {1,2}^m` put
+`S_i = sum_(l<i) delta_l`, `c_i = S_i - i beta`, and
+
+```
+A(w) = max( 0, max_{delta_i = 1} (t - c_i) ) ,
+B(w) = min( 1, min_{delta_i = 2} (t - c_i) ) ,      g(w) = A(w) - B(w) .
+```
+
+Every one of these quantities lies in `Z + Z beta`, so all comparisons are
+exact rational tests: `r^(a + b beta) = (3/2)^a 2^b`, and `a + b beta > 0`
+iff `(3/2)^a 2^b > 1`.
+
+> **CANDIDATE THEOREM N14 (candidate proof, tier 0).**
+>
+> 1. **(Language.)** `w` is a factor of the Sturmian coding of rotation
+>    `alpha` iff `A(w) < B(w)`.
+> 2. **(Realized certificate.)** If `w` occurs on a positive shortcut
+>    orbit with every participating even-pass output at height at least
+>    `H`, then `g(w) < m eps_H`. Equivalently, `w` is banned at
+>    all-output height `>= H` as soon as `(1 + 1/n_H)^m <= r^(g(w))` — a
+>    rational inequality.
+> 3. **(Diophantine floor.)** For every non-Sturmian `w` of length `m`,
+>    `g(w) >= G(m) := min_{1 <= k <= m} || k beta || > 0`, where `||.||`
+>    is the distance to the nearest integer.
+> 4. **(Uniform fence.)** With `M(H) := max{ m : m eps_H <= G(m) }`:
+>    every realized offset factor of length at most `M(H)`, on any segment
+>    whose participating outputs all have height at least `H`, is
+>    Sturmian; and `M(H) -> infinity` as `H -> infinity`.
+
+*Proof.* (1) The coding constraints on the intercept `u = q_0` are
+`u in [0,1)`, `q_i = u + c_i >= t` at each label 1, and `q_i < t` at each
+label 2. The label constraints alone keep every `q_i` in `[0,1)`: label 2
+gives `q_(i+1) = q_i + alpha < t + alpha = 1` and `q_(i+1) > 0`; label 1
+gives `q_(i+1) = q_i - t >= 0` and `q_(i+1) < 1 - t < 1`. So the affine
+system without reduction mod 1 is exactly the rotation coding, and it
+reads `A(w) <= u < B(w)`: feasible iff `A(w) < B(w)` (`A = B` never
+occurs: two candidate endpoints are distinct linear forms in `Z + Z beta`
+— equality would force an integer multiple of `beta` into `Z`, against
+irrationality — except the pair `0, 1`, which differ outright).
+
+(2) By (N9.2), `p_i = u + c_i + D_i` with `u = p_0` and
+`D_i = sum_(l<i) d_l`, where `0 <= d_l <= eps_H` because `y_l >= n_H`.
+Each label-2 constraint (N9.4) gives `u < t - c_i - D_i <= t - c_i`, and
+(N9.3) gives `u < 1`; so `u < B(w)`. Each label-1 constraint (N9.5) gives
+`u >= t - c_i - D_i - eps_H >= t - c_i - (i+1) eps_H >= t - c_i - m eps_H`,
+and (N9.3) gives `u >= -eps_H >= -m eps_H`; so `u >= A(w) - m eps_H`.
+Hence `A(w) - m eps_H < B(w)`, i.e. `g(w) < m eps_H`. Exponentiating base
+`r` turns the ban condition into the displayed rational inequality.
+
+(3) `g(w)` is a difference of two of the quantities `0`, `1`, `t - c_i`,
+so it is one of: `c_j - c_i = (S_j - S_i) - (j - i) beta` with
+`1 <= |j - i| <= m - 1`; `t - c_i - 1 = (i+1) beta - (S_i + 2)` with
+`i + 1 <= m`; `c_j - t = (S_j + 1) - (j+1) beta` with `j + 1 <= m`; or
+`0 - 1 = -1` — and the last case is feasible by (1), so it never occurs
+for non-Sturmian `w`. In each surviving case `g(w) = ±(N - k beta)` with
+`1 <= k <= m` and `N` an integer, so `|g(w)| >= || k beta || >= G(m)`;
+and for non-Sturmian `w`, `g(w) >= 0` by (1) and `g(w) != 0` because
+`beta` is irrational (classical; equivalently `log_2 3` is irrational).
+Note `|| k beta || = || k alpha ||`, since `k beta = 2k - k alpha`.
+
+(4) If `m eps_H <= G(m)` then, `G` being nonincreasing and `m' eps_H`
+increasing in `m'`, also `m' eps_H <= G(m')` for every `m' <= m`; so by
+(2)+(3) no non-Sturmian word of length at most `m` occurs with all outputs
+at height `>= H`. For fixed `m`, `eps_H -> 0` as `H -> infinity` while
+`G(m) > 0` is fixed, so `M(H) -> infinity`. ∎
+
+**This subsumes the per-word certificates.** `r^(g(w))` is exactly the
+constant each of N10-N13 derived by hand: `32/27` for `11`, `256/243` for
+`121`, `2187/2048` for `2222`, `531441/524288` for `2221222`,
+`2^27/3^17` for `1221221221` (`U1_GAP_REPRODUCES_CERTIFICATES`,
+`R3_LP_GAPS`). The per-word arguments remain sharper — they spend `(i+1)`
+error terms at the binding index rather than `m` — so N14 buys uniformity
+in the word, not sharpness in one word. It also replaces any compactness
+argument for the qualitative statement "every fixed non-Sturmian factor
+has some height fence": (2)+(3) give `H(w) = min{ H : m eps_H <= g(w) }`
+explicitly, with no limit, no subsequence, and no coding-boundary
+perturbation.
+
+**The `11` ban inside the phase engine (self-containment).**
+`g("11") = 2 beta - 3`, `r^(g) = 32/27`, and two error terms at
+`n_6 = 12` give `(13/12)^2 = 169/144 = 1.17361... < 32/27 = 1.18518...`:
+`11` is impossible with both outputs at height at least 6. Residually,
+some output at height `<= 5` forces `e_0 <= 6`, `k_0 <= 7`,
+`x_0 < n_8 = 27`, and replaying every even source below 27 gives exactly
+`{2, 4}`, each with minimum output height 1 (`U3_ELEVEN_BAN_IN_PHASE`).
+This re-proves N6's content inside this single instrument — `4 -> 2 -> 1`
+and the terminal cycle's `x_0 = 2` are the complete exceptions — so the
+through-12 corollary of N13 needs no import from the freed-window
+abstraction.
+
+**Computed values (exact; nearest integers in `|| k beta ||` certified by
+the integer test, never by float).**
+
+```
+G(2) = 2 - beta       G(3) = G(4) = 3 beta - 5     G(7) ... G(20) = 12 - 7 beta
+G(24) = 24 beta - 41  G(31) = 53 - 31 beta
+
+fence by length:  m <= 2 : H = 7    m <= 3 : H = 10    m <= 4 : H = 11
+                  m <= 7 : H = 16   m <= 12 : H = 17   m <= 20 : H = 18
+                  m <= 24 : H = 19  m <= 31 : H = 24
+
+M(10) = 3   M(12) = 6   M(16) = 9   M(17) = 14   M(18) = 21   M(20) = 30
+M(24) = 38  M(25) = 57
+```
+
+The table's search ceiling is `m < 60`; values reported at 59 by the
+evidence are the ceiling, not the true `M(H)` (`U2_UNIFORM_FENCE`,
+`R5_G_AND_FENCE_TABLES`).
+
+**Rate (conditional result, labelled as such).** Any effective
+irrationality measure `|| k beta || >= c k^(-kappa)` — of the kind
+Baker-type theory for linear forms in two logarithms supplies — upgrades
+`M(H) -> infinity` to `M(H) >= (c' n_H)^(1/(1+kappa))`, polynomial in the
+height scale. No constant is asserted here and none was consulted; the
+unconditional content is `M(H) -> infinity` with the exact table above.
+
+### N14.1. The subshift ceiling, unconditionally
+
+> **CANDIDATE COROLLARY N14.1 (candidate proof, tier 0).** Let a positive
+> shortcut orbit be divergent (`x_t -> infinity` in the kernel's sense).
+> Then every word occurring infinitely often in its offset word is
+> Sturmian of slope `alpha`; equivalently, every limit point of the shift
+> orbit of the offset word lies in the Sturmian subshift `X_alpha`.
+
+*Proof.* Divergence means only finitely many even passes have output
+below any fixed height `H`. Fix non-Sturmian `w` of length `m`; by
+N14(2)-(3) every occurrence of `w` has some participating output below
+`H(w)`, a pass index from a finite set, and each pass index participates
+in at most `m` occurrence positions — so `w` occurs finitely often. Any
+word in the shift-limit set has all of its factors occurring infinitely
+often in the offset word, hence all Sturmian, hence lies in `X_alpha` (a
+subshift is determined by its language). The offset word is infinite
+because every infinite orbit has infinitely many even passes (D2/N4). ∎
+
+**Consequence for the programme (the load-bearing use).** N8 proved that
+a Sturmian offset word has discrepancy `|sum_(i<N) delta_i - N beta| <= 1`
+and drew the factor-forcing ceiling *conditionally* on the window
+hierarchy converging to the Sturmian language — a conditional standing on
+the route's Z-number wall. N14.1 reaches the ceiling on the integral side
+with no such hypothesis:
+
+> **the factor-forcing programme cannot kill L527.** No forbidden-factor
+> statement about the offset word — at any factor length, from any window
+> scale, exact or freed — can contradict an H1-TENDING divergent orbit,
+> because the realized word's shift-limit set already lies in a subshift
+> every element of which is compatible with the deficit demand by N8.
+
+This is a walling brick for a pose family, not a kill. It says nothing
+about the surviving intercept/jitter channel and claims nothing about it:
+no `E_k` stabilization, no Z-number consequence, no Collatz conclusion.
+
+## N15. The rotation-coding discrepancy set is exactly the doubled class boundary
+
+First, the jitter never sits on its endpoints:
+
+> **LEMMA N15.0 (candidate proof, tier 0).** `0 < theta_k < 1` for every
+> `k >= 1` (sharpening N5's recorded `theta_k in [0, 1)`).
+
+*Proof.* From `n_(j+1) = r n_j + (n_j mod 2)/2`,
+
+```
+theta_k = (1/2) sum_(i>=0) (n_(k+i) mod 2) (2/3)^(i+1)
+```
+
+exactly. So `theta_k = 0` iff `n_j` is even for ALL `j >= k` — impossible:
+for even `n_j`, `v_2(n_(j+1)) = v_2(3 n_j / 2) = v_2(n_j) - 1` strictly
+decreases, so the first odd boundary at or after `k` has index exactly
+`k + v_2(n_k)`. And `theta_k = 1` iff `n_j` is odd for ALL `j >= k` —
+impossible: on odd `n` the boundary recursion is the shortcut odd step
+`n -> (3n+1)/2`, and a forward all-odd run of length `s` forces
+`n ≡ 2^s - 1 (mod 2^s)`, so the run starting at odd `n_k` has length
+exactly `v_2(n_k + 1)` and the first even boundary at or after `k` has
+index `k + v_2(n_k + 1)`. ∎
+
+Machine leg: `THETA_INTERIOR` (both index predictions checked exact for
+`k <= 400`; the enclosure `0 < theta_k < 1` at a `K = 300` `Fraction`
+`M`-sandwich for `k <= 60`; the tail-sum identity consistent with the
+enclosure).
+
+> **CANDIDATE THEOREM N15 (candidate proof, tier 0).** For an even source
+> `x` with `k = ell(x)` and `y = x/2`, the realized offset test of N2
+> (`delta = 1` iff `y >= n_(k-1)`) and the ideal rotation test of N5
+> (`delta = 1` iff `y >= M r^(k-1)`) disagree iff `y = n_(k-1)`. The
+> disagreement set over all even sources is therefore exactly
+>
+> ```
+> { 2 n_(k-1) : k >= 2 } ,
+> ```
+>
+> one source in EVERY length class, always in the direction "realized 1,
+> ideal 2".
+
+*Proof.* `M r^(k-1) = n_(k-1) + theta_(k-1)` with `0 < theta_(k-1) < 1`
+(N15.0). A disagreement of the kind realized-1/ideal-2 means
+`n_(k-1) <= y < n_(k-1) + theta_(k-1)`, an interval of length less than 1
+containing exactly one integer, `y = n_(k-1)`. The reverse kind is empty:
+`y < n_(k-1)` implies `y < M r^(k-1)`. The source `x = 2 n_(k-1)` really
+lies in class `k`: `n_k <= 2 n_(k-1)` (from `n_k = ceil(3 n_(k-1)/2)`)
+and `2 n_(k-1) < (9/4) n_(k-1) <= n_(k+1)`. ∎
+
+In phase coordinates: the realized threshold is `t - tau_k` with
+`tau_k = -log_r(1 - theta_(k-1) r^(-(k-1))/M) > 0`, so the jitter band is
+exponentially thin in the height and contains exactly one even source per
+class. The two smallest boundary sources are `x = 2` and `x = 4` — the
+terminal cycle and its entry head the jitter set, which is consistent
+with the `{2, 4}` exception set of N14's `11` clause.
+
+**Consequence (the (G3) demand, sharply posed).** By N9 the realized
+offset word is the coding of the drifting phase orbit against the exact
+threshold `t`, except at the passes with `x_i = 2 n_(k_i - 1)`. So the
+deviation of the realized word from a rigid rotation coding has exactly
+two components, and no others:
+
+1. **intercept drift** — the accumulated `+1` income `sum_i d_i`, which
+   is `o(E)` on divergent orbits by N4 and summable exactly when
+   `sum_i 1/y_i < infinity`;
+2. **boundary hits** — the passes with `x_i = 2 n_(k_i - 1)`, one
+   candidate source per length class.
+
+The tail-coherence question of (G3) becomes: *can a positive shortcut
+orbit hit the explicit thin set `{2 n_(k-1) : k >= 2}` infinitely often,
+or accumulate unbounded drift `sum d_i`?* If neither, its offset word is
+eventually the coding of a rotation orbit with a convergent intercept,
+and N8 pins the discrepancy.
+
+**Not proved, recorded as the surviving obligation.** The Borel-Cantelli
+exclusion (the phase bands have widths `~ r^(-k)`, which are summable)
+needs equidistribution of the realized phase sequence — the route's
+recorded Z-number wall; not claimed. The deterministic alternative needs
+a lower bound `|p_i - t| >= c i^(-(1+eps))`, a Diophantine property of
+the orbit's *intercept* rather than of `alpha`, which is not available;
+not claimed. This is exactly why the coherence channel survives, now as
+an explicit proof obligation rather than a vague demand.
+
+**Relation to N5.** N5's measured "1-2 exceptional even `x` per class"
+compares the composite ideal instrument (ideal length function AND ideal
+threshold); N15 isolates the threshold test at the exact class index and
+gets exactly one. A sharpening of N5's residual-channel description, not
+a correction of it.
+
+Support: `U5_THRESHOLD_DISCREPANCY` (classes 2..28 scanned whole with the
+certified `M`-sandwich: each class's disagreement set exactly
+`{2 n_(k-1)}`, direction fixed, none undecidable), `THETA_INTERIOR`, and
+independently `R8_U5_EXACT_CLASSES` (classes 2..24, a second exact
+implementation).
+
 ## Evidence and adversarial checks
 
 Full rerun command, from the repository root:
@@ -412,3 +852,65 @@ python3 math/spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainab
 The executed run reports Q1–Q6 and four subprocess mutations in `output/report.json`; Q4 checked 3,193,745 realized transitions across the exhaustive and calibration corpus. The finite checks make no limit claim. Four mutations fail by the intended named predicates: deletion of the write-1 (`Q1_GROWTH_LAW`), tightening the sharp scale bound (`Q2_SCALE_BOUNDS`), deletion of a rebuilt NFA edge (`Q4_WINDOW_ACTION`), and insertion of an accepted word into the forbidden list (`Q5_OFFSET_LANGUAGE`).
 
 Independent verifier legs under `evidence/util/` (stdout-only; each states what it checks and fails loudly by predicate name): `independent_check.py` (V1–V8: length classes, growth law, scale bounds, offset criterion, realized `11`/`121`/`12121` hunts, mean offset, window states), `compare_artifact.py` (the exact relation `E_k` versus the generated `output/window_automata.json`), `block_density.py` (the block characterisation and forced density), `sturmian.py` and `sturmian_by_height.py` (the rotation identification and its measured deviation by height), `resolve_check.py` (S1–S6: a fourth implementation — length classes, offset rule, exact relation with through-12 forbidden factors, the artifact's `minimal_forbidden_through_12` fields, the boundary-certified Sturmian comparison, and the realized gap-factor census), `ek_probe.py` (N7's `k = 9..14` computation).
+
+The short-factor package N9-N15 carries three further exit-determining
+legs under `evidence/util/`, each with its own isolated mutation battery
+(run each directly; each prints named predicates with content, then
+`STATUS`, and exits nonzero on any failure):
+
+```
+python3 math/spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/util/phase_package.py --out-dir /tmp/afs-phase-package
+python3 math/spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/util/phase_lp_check.py --out-dir /tmp/afs-phase-lp
+python3 math/spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/util/threshold_discrepancy.py
+python3 math/spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/util/factor_package_check.py
+```
+
+- `phase_package.py` — the package leg: `P1_PHASE_ENGINE` (exact
+  `Fraction` identity (N9.1) on 25,000 consecutive even sources),
+  `P3_121_CERTIFICATE`/`P3_121_EXACT`, `P4_2222_GLOBAL`,
+  `P5_2221222_GLOBAL`, `P6_LONG_FACTOR`, `P7_THROUGH12_COROLLARY` (a
+  boundary-certified rotation computation of the minimal forbidden set,
+  55-term rational `atanh` enclosures), and `P8_EXACT_RELATION_PROBE`
+  (the exact relation rebuilt at `k = 6, 8, 13, 14, 20`, heights
+  `k+1..300` — COMPUTATIONAL EVIDENCE ONLY, per N3/N7's caps; at `k = 20`:
+  1,798 states, 3,596 edges, none of the four target words admitted).
+  Eight isolated mutations, each failing its named predicate:
+  `drop_plus_one -> P1`, `inflate_121_drift -> P3_121_CERTIFICATE`,
+  `delete_121_exception -> P3_121_EXACT`, `lower_2222_fence -> P4`,
+  `lower_2221222_fence -> P5`, `lower_long_height -> P6`,
+  `fake_sturmian_word -> P7`, `shift_relation_threshold -> P8`.
+- `phase_lp_check.py` — the method-disjoint leg: no code or method shared
+  with the package leg (digit-recursion length function checked against
+  the `n_k` table; step-by-step orbit iteration; NO transcendental
+  anywhere — every comparison decided in `Z + Z beta` by the exact
+  rational test `r^(a + b beta) = (3/2)^a 2^b`). `V1`-`V5`, `V8` (the
+  certificates rebuilt from the boundary table at their sharp values),
+  `U1_LP_LANGUAGE` (the Sturmian language by LP feasibility, cross-checked
+  by 60-digit `Decimal` sampling), `U1_GAP_REPRODUCES_CERTIFICATES` (the
+  LP gap `r^(g(w))` equals every hand certificate), `U2_UNIFORM_FENCE`
+  (the `G(m)`/`M(H)` tables, exact, with the fences checked against the
+  exhaustively enumerated realized occurrences), `U3_ELEVEN_BAN_IN_PHASE`.
+  Four isolated mutations: `mut_beta_rational` and `mut_lp_drop_zero_bound`
+  (each showing a load-bearing input of `U1_LP_LANGUAGE`),
+  `mut_uniform_no_relax -> U2` (the mutated fence is refuted by replayed
+  orbits — a check against the theorem, not the code),
+  `mut_long_fence_13 -> V8` (fence height 14 is honest).
+- `threshold_discrepancy.py` — the N15 leg: `U5_THRESHOLD_DISCREPANCY`
+  (classes 2..28 scanned whole; disagreement sets exactly `{2 n_(k-1)}`)
+  and `THETA_INTERIOR` (N15.0's two exact 2-adic index predictions,
+  `k <= 400`, plus the `(0,1)` enclosure). Two isolated mutations:
+  `widen_jitter_band -> U5_THRESHOLD_DISCREPANCY`,
+  `shift_first_odd -> THETA_INTERIOR`.
+- `factor_package_check.py` — a fourth, from-the-statements
+  implementation binding the package's constants together: `R1`-`R8`
+  (the `n_k` values; all certificate inequalities sharp and original;
+  the symbolic LP gaps; the Sturmian language through length 12; the
+  `G(m)`/`M(H)` tables; the theta-interior predictions and enclosure;
+  all five residual enumerations by a third orbit stepper plus the
+  height recurrence `e_(i+1) = e_i + h_i - delta_(i+1)` on seeds
+  3..2000; the exact per-class disagreement sets). No float in any
+  exit-determining test.
+
+The finite checks support and never replace N9-N15's quantified proofs;
+the computer-assisted parts are exactly the finite residual enumerations
+(complete by the proved source bounds) and the displayed exact tables.

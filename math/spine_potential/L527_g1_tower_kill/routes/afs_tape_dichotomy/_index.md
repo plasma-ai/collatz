@@ -294,6 +294,34 @@ contradict the deficit demand**: if the computed convergence is the true limit
 ceiling, extending the mean-band brick from averages to all factor-level
 structure.
 
+**The short stratum is settled, and the factor channel is walled.** The
+realized offset word's short-factor structure is now theorem rather than
+census: every factor of length at most 12, on any segment whose even-pass
+outputs all sit at height at least 14, is Sturmian (lead N10–N13; `2222`
+and `2221222` are forbidden outright, at every height), and the fence is
+uniform in the word — at output height `H` every factor up to an explicit
+length `M(H) -> infinity` is Sturmian, e.g. all lengths `<= 12` at
+`H = 17` and `<= 31` at `H = 24` (lead N14). All of it is Z-free: the
+proofs consume `0 <= theta_k <= 1`, the exact orbit recurrence, and
+rational inequalities, so nothing rests on the per-height stabilization
+that caps the computed hierarchy. The consequence is a closure, not a
+kill (lead N14.1): on a divergent orbit the offset word's shift-limit set
+lies inside the Sturmian subshift, so — with the bounded-discrepancy
+identity — **no forbidden-factor statement at any window scale, exact or
+freed, can obstruct the H1-TENDING demand**; the conditional ceiling
+recorded above is now unconditional on the realized side. The deviation
+from the rotation is pinned exactly (lead N15): `0 < theta_k < 1` at
+every scale (two exact 2-adic index laws on the boundary sequence), and
+the realized threshold disagrees with the ideal one at exactly ONE even
+source per length class, `x = 2 n_(k-1)` — the first two being the
+terminal cycle's `2` and `4`. The coherence demand is thereby posed on an
+explicit thin set: can a positive orbit hit `{2 n_(k-1) : k >= 2}`
+infinitely often, or accumulate unbounded drift `sum d_i`? The
+Borel-Cantelli exclusion needs realized-phase equidistribution (the
+recorded Z-number wall); the deterministic exclusion needs an intercept
+Diophantine property that is not available. Neither is claimed; that pair
+is the channel's exact surviving obligation.
+
 **The live half, and the next frontier.** What survives is cross-time
 coherence, now in closed coordinates: which sequences of `theta`-exceptional
 sources — equivalently which arriving-carry/refill sequences at the window,
@@ -307,7 +335,9 @@ tape process on finite canonical words is the integral orbit process exactly,
 while any window-level relation is positional and cannot decide whether an
 allowed infinite offset path comes from a single integral orbit. No
 factor-language-only conclusion is promoted to a kill, and the suffix-local
-wall and all of its recorded fences remain unchanged.
+wall and all of its recorded fences remain unchanged. The intercept/jitter
+target is now in its sharpest recorded form: the one-per-class boundary set
+`{2 n_(k-1)}` plus the drift sum, per the settled-stratum paragraph above.
 
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
