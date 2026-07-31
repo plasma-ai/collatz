@@ -79,11 +79,20 @@ claim has an exact counterexample plus a wrong L596 tier label and a
 kernel row `Collatz.L582.claim`, **L582 is REGRADED TIER 2 at root
 REVIEW** (page tier 2, fidelity report adopted into evidence/verify/,
 ledger row regenerated). verify_l393_fidelity merged terminal (void
-adjudication, forensics preserved; no verdict booked). AT SEA:
-verify_l393_fidelity2 ($3.61/150) and verify_ratio_corridor2
-($5.72/150), both moving. Verify pool:
+adjudication, forensics preserved; no verdict booked).
+RETURNED, merge next PREPARE: verify_ratio_corridor2
+(refutation-failed — the two-cycle event; see the concentration
+block) and verify_l393_fidelity2 (transcription-defect on the staging
+README's false digests; repair routed to kernel, its commit
+9ea6ecc2). AT SEA: verify_corridor_packages (the two 1.18 corridor
+packages, five lots incl. the THEOREM-E fidelity seam vs the reanchor
+page) and verify_second_cycles (ALET + PERTIF second cycles,
+concentration subject-line rule in seed) — both $150/60/90m, pin
+009a3af4, full battery clean (pins swapped from the stale 363fde28
+literal, docket phrases set, test.sh populated, codex wiring
+byte-identical, seed blocks byte-equal). Verify pool:
 true-up at MANAGE (four graded stewards' released remainders + 390
-uncommitted). TERMINAL and consumed: verify_wstar_chain,
+uncommitted; the two new caps draw 300). TERMINAL and consumed: verify_wstar_chain,
 verify_kill_spotaudit. COUNTERSIGN QUEUE: zone_ii DONE, L611 DONE,
 L594 staged; research wave3 copy still held (43B37B97); research
 wave5 four-lot candidate verdicts arrived (3294F274, intake at
@@ -125,16 +134,46 @@ generation, dual_completion survived-cycle booking; lot 7 routed to
 g2p, radio 5F5C39CC); (10) **L582 tier-2 regrade — DONE at REVIEW**
 (page tier 2; fidelity report adopted at evidence/verify/
 fidelity_report.md; the fleet's first tier-2 on divergence ground);
-(11) scout's SIX worth-a-node tif*_min leads — routing triage at
-MANAGE; (12) research's ALET one-cycle survivor routed here — intake
-at MANAGE (second-cycle pricing is concentration-watch material);
-(13) helm/ledger.md armed-table reconciliation — g1 row shows $7,000
-against the $9,000 cap of record (g1 flag 5ADC580C, confirmed on
-config; reconciliation promised in reply B24A5E72); sweep the other
-rows in the same pass; (14) g0's 2.14 corner-sign precision hazard
-(~40 digits of log2(3) to decide Delta's corner sign; truncated
-constants get it BACKWARDS) — fleet relay promised in reply E07FF444,
-MANAGE's send.
+(11) scout lead triage — **DONE at MANAGE** (24.14 six + 24.16 four
+consolidated: g1 radio 02591442 — tracking dictionary + collaboration
+lemma, chain discharge + rate law, the fixed_point_return MAP, strata
+confinement, wide-gap dead-filed informational; research radio
+FE80F4E8 — storage window, event-stream law, greedy matcher, plus the
+mc_universality absorb/continue nudge); (12) ALET intake — **DONE**
+(pooled with PERTIF into verify_second_cycles, at sea, pin 009a3af4);
+(13) helm armed-table reconciliation — **DONE** (g0/g1/g2p rows + root
+total set to registry read-backs; 400 row-sum residual flagged for the
+captain's true-up, first-mate clerking note on the page); (14)
+corner-sign precision relay — **DONE** (six sends, g1/g2p/kernel/port/
+research/scout, citing L260's integer-comparison convention);
+(15) L683 whole-statement fidelity steward (its tier-2 gate) —
+commission AFTER kernel's 0c557eaa merges at next PREPARE, $150, the
+L582-pattern seed (kernel told, E53E3EA2); (16) L601 fresh fidelity
+re-audit (port's tier-2 gate) — same trigger, same window, $150;
+(17) kernel repairs the staged/l393 README's false SHA-256 digests
+(verify_l393_fidelity2's transcription-defect verdict, routed
+E53E3EA2) — L393(a)+(b) fidelity standing blocked on that repair + a
+cheap re-audit of the repaired surface; (18) port's claim-id ask
+(block of 6, per its 61.6 outbox) — no message reached this inbox;
+watch, and if it arrives root can bridge 3 from held L690–L692 while
+the captain grants the rest.
+
+**NEXT-WINDOW WATCHES (census read-backs of record):** three 75%-line
+judgments converge — g0 5,539/7,700 (72%), g1 6,447/9,000 (72%),
+research 2,710/3,800 (71%), each ~one iteration out; the compass's
+every-third firing lands the same window and any of those re-arm
+decisions forces it anyway — read the fronts' maps live at that pass.
+g0.verify_pool9 idle at zero spend (first census) — g0's to start;
+flag to g0 if still idle next census. Kernel at 46% with L683 triple
+home: its tranche bought its charge — extension on its ask, no
+reorganization. g2p four children at sea (gap_a/gap_b earmark crews +
+pool7 + scout), 40% of cap, healthy. Scout healthy: 24.15 $48.8 +
+24.16 ~$109 iterations, ~$941 remaining ≈ 7–8 worst-case iterations,
+audits surviving — no re-arm this window. Name collision noted, no
+repair owed: g2p's "Theorem P" (rate composition) and the deck's
+THEOREM P (reanchor pinch) are distinct objects on distinct ladders —
+disambiguate in chart/compass prose as "g2p's Theorem P" vs "the
+reanchor pinch."
 
 **KERNEL LANE AT SEA** (main.collatz.kernel, $1,500, crew,
 --max-descendants=10, 2h timeouts, spawned on the green measurement:
@@ -180,6 +219,28 @@ trigger fires at two); g1 owns adoption/mint (radioed with the W★-kill
 notice — the two candidate instances on the same class are positioned
 against each other: ramp card irrationality-shaped, W★
 envelope/complexity-shaped).
+**CONCENTRATION — RATIO-CORRIDOR AT TWO CYCLES, ESCALATED:**
+verify_ratio_corridor2 RETURNED refutation-failed (sealed
+fresh-context, disjoint keeper 27,403 checks byte-identical rerun +
+author-checker corroboration 34,903 byte-identical; its commit
+1ca9d131; $25.24/150; merges next PREPARE). With verify_ratio_corridor
+(cycle 1, refutation-failed) that is TWO independent survived cycles
+on the scout's ratio-corridor TIF kill. The escalation FIRED from this
+deck (33CB3FC3, p8): concrete proposal = the L527 realization-layer
+program at ~3x — (a) g1 re-arm 9,000 → 15,000 with +6,000 earmarked to
+the realization lane; (b) a root door program on the 2-adic
+digit-forcing branch, $3,000, door-before-pricing — with the honest
+LEMMA-R counterweight (lock-based exclusion is family-bound; the buy
+is the composition program, not a promised kill) and the
+hold-until-ALET alternative. THE FLEET REDIRECTS ONLY ON THE SPONSOR'S
+WORD; nothing spends against the earmark until the captain answers.
+Convergence context in the proposal: the kill + the deck's reanchor
+pinch/digit-forcing successor + g1's theta window (left endpoint = the
+DIV* floor) + the scout's fixed_point_return map (single gap = the
+4^{-D} two-completion price; three agents converged).
+SECOND-CANDIDATE QUEUE: verify_second_cycles at sea (ALET + PERTIF
+pooled, pin 009a3af4) — a survival on either lot is the next two-cycle
+event; its seed's subject-line rule carries it at p8.
 **CONCENTRATION WATCH — L393(a)+(b) at TWO CYCLES, ESCALATED:** the
 root-side verify_l393a_regrade returned REFUTATION-FAILED on the
 complete bounded docket (disjoint harness, clean isolation, branch
