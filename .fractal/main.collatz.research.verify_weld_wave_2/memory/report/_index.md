@@ -1,12 +1,12 @@
 ---
 name: report
 desc: |
-  Fresh-context refutation report on the frozen WELD and PERTIF packages,
-  with MINGAP explicitly pending.
+  Filed fresh-context refutation report on the frozen WELD, PERTIF, and
+  MINGAP packages.
 tags: []
 sources: []
 created: 2026-07-31T00:49:02Z
-updated: 2026-07-31T00:49:02Z
+updated: 2026-07-31T01:42:27Z
 ---
 
 # report
@@ -22,32 +22,38 @@ updated: 2026-07-31T00:49:02Z
 - Frozen source branch: `main.collatz.research`.
 - Frozen commit:
   `225143173acd75c6a26938345b88c5fa1f6f7bd4`.
+- Report status: **FILED** as a three-lot candidate-verdict docket; no tier
+  move is asserted here.
 - Claim pages read from the frozen archive:
   `math/spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/_index.md`
+  `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md`,
   and
-  `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md`.
+  `math/models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/_index.md`.
 
 - Code trees read and rerun from the frozen archive:
   `math/spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy/evidence/`
+  `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/`,
   and
-  `math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/`.
+  `math/models_computation/L19_immortal_tag_configurations/leads/minimal_gap_object/evidence/`.
 
 - Frozen context pages read only for definitions:
   `math/spine_potential/L527_g1_tower_kill/_index.md`,
   `math/g2_divergence/L568_coset_minimum_reduction/_index.md`,
-  `math/g1_tower/L601_tape_infinitude_form/_index.md`, and
-  `math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index.md`.
-- The MINGAP tree was extracted but not read or attacked; it remains outside
-  this pass under the disk plan's fence.
-- There are no separate proof pages for WELD or PERTIF; each proof is on its
-  `_index.md`.
+  `math/g1_tower/L601_tape_infinitude_form/_index.md`,
+  `math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index.md`,
+  and
+  `math/models_computation/L19_immortal_tag_configurations/_index.md`.
+- There are no separate proof pages for these packages; each proof is on its
+  lead `_index.md`.
 
 ## Independence
 
-- Before claim work, `git status --short --branch` showed the vehicle branch
-  and only the untracked
-  `.fractal/main.collatz.research.verify_weld_wave_2/` seed that this vehicle
-  owns. `git rev-parse -q --verify MERGE_HEAD` printed nothing,
+- Before first-iteration claim work, `git status --short --branch` showed the
+  vehicle branch and only this vehicle's untracked seed. Before iteration
+  74.2, PREPARE printed `nothing to commit, working tree clean` at
+  `ccf5f47ba2af6358acd246efe40a253c44d44f3e`; at the filing snapshot the only
+  changes were this node's report/harness work and its expected plan file.
+  `git rev-parse -q --verify MERGE_HEAD` printed nothing,
   `git log --oneline --merges main.collatz.research..HEAD` printed nothing,
   and the PREPARE conflict scan found no residue outside a documentation line
   that quotes the scan command. No foreign project edit or merge was present.
@@ -57,31 +63,41 @@ updated: 2026-07-31T00:49:02Z
   merge-base did not move and no parent bytes were merged.
 - `git cat-file -t 225143173acd75c6a26938345b88c5fa1f6f7bd4`
   printed `commit`.
-- The docket paths were extracted by
+- Every docket path was extracted by
   `git archive 225143173acd75c6a26938345b88c5fa1f6f7bd4 ... | tar -x`
-  into node scratch. The extraction contained 60 files. The frozen page
-  SHA-256 values printed as WELD
+  into node scratch, never read from a working tree. The frozen page SHA-256
+  values printed as WELD
   `9162c2bb6d3cd986658e3cf915e160919a7e6407ee1913a657264d42d07faa29`,
   PERTIF
-  `415e023a38f57b47bb26d6d574122e17b60a6870eb505630a659b3ba685b7b77`,
-  and extracted-but-unread MINGAP
+  `415e023a38f57b47bb26d6d574122e17b60a6870eb505630a659b3ba685b7b77`, and
+  MINGAP
   `925f8dd0bf0ca3d3b73b4dfea73a979eb805daadbc3ab57f232e7b22ee142494`.
-  No docket mathematics was read from a working tree.
+  MINGAP's `main.py` and \(U_2\) JSON hashes were respectively
+  `d96457aba77ecbfc99945d8342a26dc070205821b4458bd75fac64587ac37804`
+  and
+  `349bf830b9d27b89800f1f9b680c0078c6d2a5ccdddca7b1b0cd301f015dada2`.
 
-- `fractal radio subs --json` printed `[]` before claim work and again before
-  closing this pass. Nothing was unsubscribed because no row existed, and no
-  subscription was created.
+- `fractal radio subs --json` printed `[]` before first claim work, at
+  iteration-74.2 PREPARE, and at the 2026-07-31T01:42:27Z filing snapshot.
+  Nothing was unsubscribed because no row existed, and no subscription was
+  created.
 - `fractal radio messages --json` printed `[]` with `0 unread (0 total; --all
-  shows everything)`. There are no arrival UUIDs to log and no KILL/STOP.
-  Nothing was opened, replied to, or acted on.
-- The only post-freeze read was the sanctioned dependency read
+  shows everything)` at all three snapshots. There are no inbox-arrival UUIDs
+  to log and no KILL/STOP. The inbox was never opened, replied to, or acted on.
+- The node's configured depth, child, and descendant limits were each zero.
+  No node was spawned, minted, or consulted.
+- The only post-freeze repository-branch read beyond the frozen artifacts was
+  the sanctioned dependency read
   `git show main.collatz.research:math/lemmas.md`. For this pass it resolved
   parent commit `b7e5352f2cd0b6cdd85c019cf711bbe3b8a8d083`; it was read-only
   and was not merged.
-- Verification ordering is A/WELD, then B/PERTIF. The lots are mutually
-  independent; this is docket order, not a dependency edge. The elementary
-  finite-binary-support fact mentioned across the two pages was independently
-  proved in each audit, so neither lot relies on the other's verdict.
+- A supplementary primary-source check downloaded Ivanov's 2015 thesis and
+  Korec's 1996 article directly, without receiving any agent communication.
+  It did not replace frozen claim bytes or supply a missing proof premise.
+- Verification ordering is A/WELD, then B/PERTIF, then C/MINGAP. The lots are
+  mutually independent; this is docket order, not a dependency edge. Facts
+  mentioned on more than one page were independently derived in the
+  corresponding audit, so no lot relies on another lot's verdict.
 
 ## Lot A claim WELD — (a)–(e)
 
@@ -487,20 +503,370 @@ zero failures, three killed mutations, and `PASS`.
 
 ## Lot C claim MINGAP — (a)–(e)
 
-PENDING — lot C verification not yet run; this report is not yet filed.
+### (a) Restatement in the verifier's words
+
+MINGAP is a scoped bundle about total-positive generalized Collatz functions
+and one particular separable two-counter encoding. Its assertions are not a
+global minimum for every programmable GCF.
+
+1. For modulus one, integrality makes the single affine rule
+   \(g(n)=an+b\) integral-coefficient and positivity gives \(a\ge0\) and
+   \(a+b\ge1\). For \(a\ge2\),
+   \[
+   g(n)-n=(a-1)(n-1)+(a+b-1).
+   \]
+   This makes reachability decidable. At \(g(n)=2n,n=2\), the corrected
+   right-hand side is \(1+1=2\), whereas the omitted-term predecessor gave
+   \(1\).
+2. The exact map belongs to every even-modulus GCF class, so a decider there
+   would decide exact-map reachability. Modulus \(3\) is only the least
+   modulus *greater than one* that does not contain the modulus-2 class.
+   Kaščák's 396 construction is only a partial-OLOA comparison: no same-modulus
+   total-positive reachability-preserving totalization is supplied or claimed.
+3. In the fixed full-configuration discipline
+   \[
+   E(s,x,y)=Q(C+2^x3^y)+\ell_s,\qquad m=6Q,
+   \]
+   congruent labels modulo \(Q\) must denote bisimilar machine states. Thus
+   \(Q\ge b(P)\), where \(b(P)\) is the number of instruction-labelled
+   bisimulation classes. The quotient compiler attains \(Q=b(P)\), so the
+   least modulus *inside this coupled discipline* is exactly \(6b(P)\).
+4. Ivanov's 278-state \(U_2\) table has \(b(U_2)=270\), with four
+   nonsingleton triples. Every weakly universal elementary two-counter machine
+   has \(b(P)\ge6\). Consequently the explicit \(U_2\) route prices at
+   \(1620>396\), while any compatible route strictly below 396 would require
+   \(6\le b(P)\le65\). The comparison is explicitly cross-format.
+5. A branch slope denominator divides the GCF modulus, and a composition of at
+   most \(L\) branches has denominator dividing \(m^L\). The masking lemma then
+   yields Theorem T: at prime-power modulus, a bounded-microcode,
+   full-configuration, injective separable encoding cannot zero-test both
+   counters.
+6. For general \(m\), Theorem T-prime (the page's T′) gives
+   \(\operatorname{rad}(AB)\mid\operatorname{rad}(m)\). Its repaired threshold
+   is
+   \[
+   h_A(u)=\max_{q\mid u}
+   \left\lceil\frac{v_q(u)}{v_q(A)}\right\rceil.
+   \]
+   In particular, \(2^{100}\nmid6^{39}\) because
+   \(v_2(6^{39})=39\); the correct threshold is 100.
+7. With unbounded microcode lengths, Corollary G asserts only
+   \[
+   \#\{x:\lambda(x)\le\Lambda\}
+      \le e\Lambda(\Lambda+1)/2+\Lambda.
+   \]
+   This gives an \(\Omega(\sqrt N)\) lower bound for the \(N\)-th order
+   statistic, not for each \(\lambda(x)\). The assignment
+   \(\lambda(4^k)=k,\lambda(x)=x+1\) otherwise obeys the count while
+   \(k/2^k\to0\).
+
+Part-by-part findings:
+
+- The repaired modulus-1 identity, the \(g(n)=2n,n=2\) diagnostic, the
+  modulus-3 noncontainment witness, the 396 totalization fence, and both
+  uses of “least” survived.
+- The mod-\(Q\) DEC invariant and the exact coupled-\(6Q\) closure survived.
+  The orbit-grade modulus-6 witness is not a counterexample because the
+  theorem requires correctness on every configuration.
+- A reverse-preimage minimization independently gave \(b(U_2)=270\), the
+  four asserted triples, and \(6b(U_2)=1620>396\). The five-class
+  case analysis establishing \(b(P)\ge6\) also survived.
+- Theorem T, T-prime's valuation threshold, its
+  \(2^{100}\nmid6^{39}\) countermodel, and Corollary G's demotion all survived
+  symbolic attack.
+- A package-level claim did not survive: the frozen evidence page says
+  “exact integers and `Fraction` throughout,” but
+  `checks/bounded_microcode_repair_check.py` uses Python true division at
+  line 119 (`ratios = [k / (2**k) for k in range(1, 21)]`), producing
+  `float` values that feed the T3 check predicate; the file's only other
+  AST division node, line 129, is a `pathlib` path join, not arithmetic.
+  This is a false reproducibility statement. Separately, `five_class_floor_check.py` still emits the stale
+  weaker endpoint \(b(P)\ge5\); that inequality is true, but that helper no
+  longer states the package's current \(b(P)\ge6\) endpoint.
+
+### (b) Item-by-item audit-checklist verdicts
+
+1. **“almost all” quietly upgraded to “all”:** not applicable. MINGAP uses no
+   density-one premise.
+2. **induction that presupposes termination:** survived. The masking induction
+   has the fixed finite bound \(L\); the five-state proof assumes an infinite
+   run only to derive a replay certificate and does not assume that the run
+   terminates.
+3. **probabilistic or averaging heuristics presented as proofs:** survived.
+   The finite screens are labelled corroboration; the carriers are symbolic
+   identities, exhaustive finite partitions, and a complete infinite-run case
+   split.
+4. **circular use of a statement equivalent to Collatz:** survived. The
+   even-modulus observation is filed only as an obstruction to a decider, not
+   as an undecidability theorem or a premise.
+5. **exceptional sets dropped from density arguments:** not applicable. The
+   full-configuration and reachable-orbit grades are separated explicitly.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:**
+   survived. The power-of-two masking argument is ordinary divisibility on
+   encoded integers, and its orbit-only corollary names the actual orbit that
+   supplies infinitely many exponents.
+7. **finite verification (~2^71) cited as more than base-case coverage:**
+   survived mathematically. The \(U_2\) result is an exhaustive finite
+   minimization of the named 278-state table; \(b(P)\ge6\), Theorem T, T-prime,
+   and G have general proofs independent of their bounded probes.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit:** not applicable.
+9. **Model-class transport instead of entailment:** survived because the 396
+   number is repeatedly marked partial-OLOA and cross-format. The missing
+   total-positive totalization is an open obligation, not silently imported.
+   Projection to a bisimulation quotient preserves the counters and each
+   instruction step, so the \(U_2\) quotient claim is entailment rather than
+   analogy.
+10. **Uniformity over an infinite family asserted from finitely many
+    instances:** survived. The full-configuration phase argument is symbolic
+    in \(Q\), the five-class inventory is finite and exhaustive, and the
+    masking proofs quantify algebraically over all fixed \(L\).
+11. **Consequence sentences are claim surfaces:** survived on the mathematical
+    conclusions. The page says the \(U_2\) route is dead, not the entire
+    residual window; G says order statistic, not pointwise rate; and 396 is
+    qualified.
+12. **Sequence quantifiers carry inventory bounds in the claim text:**
+    survived. Theorem T fixes \(L\), the orbit corollary names the infinite
+    fixture orbit, and G quantifies each sublevel \(\Lambda\) separately.
+13. **Reproducibility notes are claims:** finding. The evidence page's literal
+    “exact integers and `Fraction` throughout” claim is false:
+    `bounded_microcode_repair_check.py:119` forms
+    `ratios = [k / (2**k) for k in range(1, 21)]`, which Python evaluates as
+    binary `float` values feeding the T3 check predicate. (The file's only
+    other AST division node, line 129, is a `pathlib` path join, not
+    arithmetic.) The stale
+    `B_MIN = 5` helper is also not the current endpoint carrier.
+14. **Verdict words spelled in full:** satisfied here; the candidate package
+    verdict below is `refuted-as-stated`.
+15. **Certified-bracket functions fail loudly:** not applicable. No capped
+    numerical enclosure carries a MINGAP theorem.
+16. **A harness leg with no failing input is decoration:** survived. The
+    author's fault twins exit nonzero at their planted faults. The verifier
+    leg was run with expected class count 269 and expected height 99; each
+    printed its named `FAIL`, printed `RESULT FAIL`, and exited 1.
+
+Pointed audit disciplines:
+
+- **Merged-orbit samples must be deduplicated:** no orbit-sample count carries
+  a docket conclusion. The \(U_2\) computation partitions the 278 distinct
+  control states once each; the four nonsingleton blocks are reported as
+  sets, not multiply seeded orbit hits.
+- **Evidence scripts must test their own prose clauses:** finding. The
+  conductor prints green despite the false all-exact-arithmetic sentence,
+  because no check asserts that its arithmetic objects are `int` or
+  `Fraction`. The legacy floor helper also continues to print
+  \([5,65]\) beside the separately established current window \([6,65]\).
+
+### (c) Weakest steps re-derived
+
+1. **The mod-\(Q\) DEC invariant and exact coupled floor.** For product
+   residues \(0,2,3,4\bmod6\), independent exponent pairs force the slope
+   table
+   \[
+   \begin{array}{c|cccc}
+   H&1&1&1&1\\
+   I_0&2&2&2&2\\
+   I_1&3&3&3&3\\
+   D_0&1/2&1/2&1&1/2\\
+   D_1&1/3&1&1/3&1 .
+   \end{array}
+   \]
+   If \(\ell_t-\ell_s=Qh\), shifted-residue comparison permits \(D_0\) only
+   at \(h\equiv0,2,4\pmod6\) and \(D_1\) only at
+   \(h\equiv0,3\pmod6\); every cross-instruction pairing fails. For an
+   `INC` target the label difference is \(A_iQh\). For a DEC nonzero target
+   it is \(Qh/A_i\), still a multiple of \(Q\) because the permitted phases
+   make \(2\mid h\) or \(3\mid h\). Zero-target differences remain \(Qh\).
+   Thus label congruence is a bisimulation and \(Q\ge b(P)\). Conversely,
+   applying the displayed compiler to the bisimulation quotient at
+   \(Q=b(P)\) and labelling each original state by its class gives
+   step-exactness for the original program. Therefore the minimum is
+   exactly \(6b(P)\), but only in the stated coupled, every-configuration
+   discipline.
+2. **The class floor and the \(U_2\) endpoint.** Universality requires all five
+   observations \(I_0,I_1,D_0,D_1,H\); omitting one leaves a total nonhalting
+   machine or a decidable one-counter/passenger case. If \(b(P)=5\), its
+   quotient has one state of each observation and six targets, hence exactly
+   \(5^6=15{,}625\) shapes. A revisit with each counter unchanged, or grown
+   without an intervening zero branch on that counter, replays forever.
+   On an infinite run: if neither zero branch is eventually used, a tail
+   control cycle has nonnegative counter deltas; if exactly one is used
+   infinitely, the other counter's values at repeated zero events would have
+   to decrease forever to avoid replay; if both are used infinitely, both
+   increment states recur, so a reachable `HALT` must lie on a nonzero DEC
+   branch, which freezes that counter and contradicts that recurrence.
+   Hence every five-class shape has decidable halting and \(b(P)\ge6\).
+   Separately, queued reverse-preimage splitters on the frozen \(U_2\) table
+   made 265 splits and left 270 stable blocks, with precisely
+   \[
+   \{45,150,270\},\ \{46,151,271\},\
+   \{200,230,256\},\ \{201,231,257\}
+   \]
+   nonsingleton. Therefore \(6b(U_2)=1620>396\).
+3. **Bounded masking, repaired valuation height, and G.** Integrality on a
+   residue class gives \(m a_r=g(n+m)-g(n)\in\mathbb Z\), so a reduced branch
+   slope denominator divides \(m\). Starting with a difference divisible by
+   \(m^L\), each of at most \(L\) common branches removes at most one factor
+   \(m\); the itinerary is therefore shared. At prime-power modulus,
+   infinitely many congruent exponent sources and a pigeonhole over the
+   finitely many lengths force a composed slope \(1/B\), and the mirror forces
+   \(1/A\). Thus \(A,B\) are powers of the same prime, contradicting
+   injectivity. For general \(m^L=uv\), with \(u\) supported on primes of
+   \(A\) and \((v,A)=1\), exponents divisible by
+   \(\operatorname{ord}_v(A)\) and at least
+   \(h_A(u)\) make every pairwise difference divisible by \(m^L\).
+   Hence \(B\mid m^L\), and symmetrically \(A\mid m^L\), proving the radical
+   inclusion. For fixed length \(\lambda\), at most one exponent above its
+   masking threshold and at most \(e\lambda\) below it are possible; summing
+   through \(\Lambda\) gives G's bound. Inverting that count gives only the
+   sorted \(\Omega(\sqrt N)\) statement, and the exact fractions
+   \(k/2^k\) in the sparse assignment tend to zero.
+
+### (d) Strongest attack attempted
+
+The strongest mathematical attack was to use the page's own modulus-6
+two-state fixture against the assertion \(m\ge6b(P)\). It really has
+\(b(P)=2\) and compiles its six designated reachable configurations at
+\(m=6<12\). The attack fails against Fence 3 because the theorem requires
+step-exactness on every configuration. The same table fails at the explicitly
+named off-orbit configuration \((0,0,1)\); the page uses this witness to mark
+the grade boundary rather than hiding it.
+
+The next attack tried to evade the \(b(P)\ge6\) proof with an infinite
+five-state run on which both zero branches fire. It also failed: repeated zero
+events force both opposite counter values unbounded unless a replay
+certificate already fires, so both increment states recur. Any reachable
+`HALT` then has to occupy a nonzero DEC target and prevents the corresponding
+increment recurrence. The exhaustive \(5^6\) structural inventory leaves no
+HALT-reachable shape satisfying those necessary conditions.
+
+A different attack on the package as filed succeeded. The AST of the frozen
+masking checker has true-division nodes at lines 119 and 129, and direct
+evaluation gives `type(20 / (2**20)) is float`. This contradicts the evidence
+page's all-exact-arithmetic reproducibility sentence. It does not invalidate
+Theorem T-prime or G—the verifier rechecked those with integers and
+`Fraction`—but it refutes the one package's literal evidence surface.
+
+### (e) Dependency check
+
+The filing-time live parent ledger was read from parent commit
+`b7e5352f2cd0b6cdd85c019cf711bbe3b8a8d083`.
+
+- L19 is `proved`, tier 1. It is MINGAP's tag-system shell and supplies
+  context only; no L19 theorem is consumed.
+- L582 is `proved`, tier 1, with no stale mark. The docket describes
+  T-prime as citing L582(ii). Under that reading, the cited primitive-root
+  clause meets the required standing. In the frozen proof itself, T-prime
+  needs only the elementary existence of multiplicative order for a unit
+  modulo finite \(v\), and never mentions L582; the argument above is
+  self-contained. Thus (e) passes on either reading.
+- L315 (tier 2), L527 (open), L568 (tier 0), and L601 (tier 0) are unrelated
+  shell or vocabulary rows for the other lots and are not MINGAP premises.
+- Fence 3's phase table, target propagation, quotient, \(b(P)\) floor, and
+  finite \(U_2\) minimization consume only objects and proofs on the MINGAP
+  page plus the frozen table. The 396 comparison is explicitly conditioned
+  on a cross-format benchmark, not transported as a total-positive GCF
+  theorem.
+- Ivanov's published weak universality of \(U_2\) is an explicitly imported
+  external theorem. Its 2015 primary thesis was checked for the 278-command
+  program and universality statement; the finite claim \(b(U_2)=270\) does
+  not depend on universality, while the phrase “published-\(U_2\) route” does.
+  Korec's weak-universality definition and its total encoder/decoder
+  convention were also checked in the 1996 primary article.
+- There is no batch-internal dependency. A/WELD, B/PERTIF, and C/MINGAP were
+  verified in docket order, and none consumes another lot's candidate
+  verdict. MINGAP passes (e); its package refutation is independent of every
+  dual reading above.
 
 ## Lot C — disjoint reproduction leg
 
-PENDING — lot C verification not yet run; this report is not yet filed.
+Preserved leg:
+`.fractal/main.collatz.research.verify_weld_wave_2/memory/harness/lot_c_disjoint.py`.
+
+Rerun:
+
+`python3 .fractal/main.collatz.research.verify_weld_wave_2/memory/harness/lot_c_disjoint.py`
+
+It reads the \(U_2\) table directly from the frozen commit through an in-memory
+`git archive`, checks its SHA-256, and ignores the supplied `block` field. It
+printed twelve named checks, zero failures, and `RESULT PASS`.
+
+The author's two \(U_2\) algorithms use forward full-signature refinement and
+all-pairs greatest-fixed-point deletion. The verifier constructs reverse
+transition indices and propagates queued predecessor splitters. A
+forward-signature update bug or pair-deletion bug cannot be shared with this
+reverse-preimage algorithm. As a supplementary transcription check, an
+independent regex parse of Ivanov's primary appendix found 112 decrements, 165
+increments, one halt, and exact equality with all 278 frozen JSON commands
+after dropping the nonsemantic `block` field. The preserved optional rerun is
+the same command above with `--ivanov-text PATH`, where `PATH` is
+`pdftotext -layout` output of the thesis; it printed
+`PASS C7P Ivanov primary-table transcription`.
+
+The same leg expands the modulus-1 identity as a multivariate integer
+polynomial, generates phase slopes from exponent points rather than a stored
+table, checks DEC divisibility, enumerates all \(5^6\) quotient target
+inventories, derives height 100, and checks the sparse countermodel using
+`fractions.Fraction`. Its mathematical route uses only exact integers and
+fractions. C11 deliberately evaluates one Python `/` expression solely to
+exhibit the frozen author's `float` bug; no mathematical verdict depends on
+that floating value.
+
+Failing inputs were run:
+
+- `--expect-b-u2 269` printed
+  `FAIL C6 reverse-splitter U_2 minimization`, printed `RESULT FAIL`, and
+  exited 1.
+- `--expect-height 99` printed
+  `FAIL C9 valuation-height countermodel`, printed `RESULT FAIL`, and exited
+  1.
+
+For reproduction reference only, the author `main.py` was rerun from a fresh
+archive extraction under a 900-second bound. It printed 207 lines, all named
+sections passed, and its final line began `GREEN:`. Every checker was then run
+separately under the same bound; all printed pass and both mutation audits
+killed their planted faults. Those runs do not test the false exact-arithmetic
+prose claim.
 
 ## Lot C — verdicts
 
-PENDING — lot C verification not yet run; this report is not yet filed.
+- Fence 2's repaired identity, modulus-axis inventory, guarded “least,” and
+  named 396 totalization obligation: refutation-failed.
+- Fence 3's mod-\(Q\) DEC invariant and exact coupled-\(6Q\) lower/upper
+  closure: refutation-failed.
+- \(b(U_2)=270\), the four nonsingleton triples, \(b(P)\ge6\), and the
+  qualified \(1620>396\) comparison: refutation-failed.
+- Theorem T, T-prime with valuation height, the
+  \(2^{100}\nmid6^{39}\) countermodel, and Corollary G's sublevel/order-statistic
+  form: refutation-failed.
+- The evidence page's “exact integers and `Fraction` throughout”
+  reproducibility claim: refuted-as-stated.
+- The legacy \(b(P)\ge5\) helper: stale as current endpoint evidence, but its
+  weaker inequality is true and is not a mathematical refutation.
+- Candidate verdict on the single MINGAP package as filed:
+  **refuted-as-stated**.
 
 ## Attacks that failed
 
-PENDING — lot C verification not yet run; this report is not yet filed.
+- **A/WELD:** attacks on the repaired periodic-part sign law, finite-prefix
+  invariance, lift freedom, band-vacuity equivalence, and null-set fence all
+  failed under exact algebra. WELD nevertheless fell to the distinct
+  \((65,41)\) principal-sheet counterexample recorded above.
+- **B/PERTIF:** the attempt to turn rationality into an unconditional
+  eventually-periodic classification failed because that direction is
+  explicitly conditioned on the named-open Periodicity Conjecture. Boundary
+  attacks with all-zero periods and arbitrary finite prefixes also failed.
+- **C/MINGAP:** the orbit-grade modulus-6 witness failed against Fence 3's
+  every-configuration scope; the five-state both-zero-branch escape failed
+  against the replay case split; the old logarithmic threshold failed against
+  the repaired valuation height; and the sparse assignment attacks only the
+  discarded pointwise reading of G. MINGAP nevertheless fell on its false
+  reproducibility statement.
 
 ## Verdict summary
 
-PENDING — lot C verification not yet run; this report is not yet filed.
+- Lot A / WELD candidate verdict: **refuted-as-stated**.
+- Lot B / PERTIF candidate verdict: **refutation-failed**.
+- Lot C / MINGAP candidate verdict: **refuted-as-stated**.
+- Docket status: **FILED**. These are isolated candidate verdicts; this
+  vehicle asserts no tier promotion.

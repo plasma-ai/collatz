@@ -71,3 +71,95 @@ updated: 2026-07-31T00:58:29Z
   ```
 
   with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_weld_wave_2/.fractal/main.collatz.research.verify_weld_wave_2`.
+
+## Fable 5 (claude-fable-5) — 2026-07-31T01:56:41Z — 74.2
+
+- **Central product**: the completed three-lot refutation report at
+  `memory/report/_index.md` (lot C/MINGAP sections filed, candidate verdict
+  refuted-as-stated; header/independence refreshed to the filed three-lot
+  state) plus the preserved disjoint leg
+  `memory/harness/lot_c_disjoint.py` and harness README/desc refreshes.
+- **Verdict**: REFUTED — the report's exhibition of its decisive lot C
+  attack contains two factual misstatements about the frozen bytes,
+  contradicted by this seat's own extraction
+  (`git archive 22514317… … evidence/checks/bounded_microcode_repair_check.py`
+  read fresh in `tmp/audit/frozen/`):
+  1. The (a) part-by-part findings sentence and (b) item 13 both assert
+     Python true division "at lines 119 and 129, producing `float`" /
+     "Python evaluates these as binary `float`". Frozen line 129 is
+     `target = out / "bounded_microcode_repair_check.json"` — a `pathlib`
+     path join (an AST `Div` node, but operator-overloaded), which evaluates
+     to a `Path`, not a `float`, and is not arithmetic at all. Only line 119
+     is arithmetic float division.
+  2. (b) item 13 quotes frozen line 119 as `[k / (2**k) for k in
+     range(20, 40)]`; the frozen bytes read
+     `ratios = [k / (2**k) for k in range(1, 21)]`.
+  The verdict-bearing substance is CONFIRMED in frozen bytes and is not
+  overturned: `evidence/_index.md:43` carries the blanket "Standard library
+  only, exact integers and `Fraction` throughout, deterministic" claim
+  scoping the whole run, and frozen line 119's float list feeds the T3 check
+  predicate (`ratios[-1] < 0.00002` and float monotonicity comparisons) and
+  the serialized JSON report — so the false-reproducibility-note refutation
+  and the MINGAP candidate verdict stand on line 119 alone, under the
+  checklist rule "Reproducibility notes are claims" read verbatim from
+  `wiki/nodes/verify.md`. But a refutation report's decisive evidence must
+  be byte-accurate; a quote the rerun contradicts is a defect in the central
+  product. The report's own harness row is accurate
+  (`AST true-division lines=[119, 129]; type(20/2**20)=float`) and (d)'s
+  AST-level phrasing is defensible; the two prose sites above are not.
+- **Everything else survived this pass, from fresh re-derivation and
+  re-runs in `tmp/audit/`**: (1) Contract shape complete — thirteen mandated
+  headings in exact order, `grep -c PENDING` = 0, (a)–(e) present and
+  labeled for lot C with per-part findings on every docket-named part,
+  verdict words spelled in full, candidate-verdict language only,
+  independence section carrying the four isolation facts, the empty
+  subscription table, the empty-inbox UUID log, and the A-then-B-then-C
+  ordering statement. (2) The preserved leg re-ran green at its stated
+  command (12 named PASS rows, `CHECKS=12 FAILURES=0`, `RESULT PASS`,
+  exit 0) and FAILED correctly on both stated failing inputs
+  (`--expect-b-u2 269` → `FAIL C6`, exit 1; `--expect-height 99` →
+  `FAIL C9`, exit 1 — exit codes read unpiped). (3) C11 reads the evidence
+  index prose and the checker AST from `git archive` frozen bytes via
+  `frozen_member_bytes`, so its failing input is a frozen artifact without
+  the defect — not a pass-regardless leg; C5 pins the U_2 table SHA-256.
+  (4) The checklist items in (b) match `wiki/nodes/verify.md` verbatim
+  (8 canonical modes + 8 named patterns, the two pointed disciplines filed
+  separately, as the contract requires). (5) (e) was filed from a live
+  `git show main.collatz.research:math/lemmas.md` read (parent commit
+  `b7e5352f…`): L582 tier 1 covers the docket's cited reading, and the
+  report correctly notes the frozen T-prime proof is self-contained; L19
+  context-only; no batch dependency. This seat re-read the same rows live
+  and concurs. (6) Diff fences held: exactly four hunks in the report
+  (frontmatter, header, independence, stub replacement); lot A/B findings
+  bodies and both committed harness legs byte-untouched; no tracked file
+  outside the node tree modified. (7) RECORD.md stamped 74.2, closed
+  honestly, delivered-versus-open stated. (8) Radio: subs `[]`, inbox
+  0 unread / 0 total at this seat's own listing; seal kept.
+- Correction extension and fingerprint follow below.
+- **Correction extension (REFUTED defects corrected in tracked text)**: the
+  two misstating sites in `memory/report/_index.md` were corrected to the
+  frozen bytes — the (a) part-by-part findings sentence now reads "uses
+  Python true division at line 119
+  (`ratios = [k / (2**k) for k in range(1, 21)]`), producing `float` values
+  that feed the T3 check predicate; the file's only other AST division node,
+  line 129, is a `pathlib` path join, not arithmetic"; (b) item 13 now
+  quotes line 119 verbatim as `ratios = [k / (2**k) for k in range(1, 21)]`
+  and confines the binary-`float` evaluation claim to it, with line 129
+  named as the non-arithmetic path join. No other report text was touched;
+  the corrections change no verdict line — the MINGAP candidate verdict
+  (refuted-as-stated on the false reproducibility note) stands on the
+  corrected, byte-accurate exhibition. Post-correction:
+  `wiki update --path memory` / `wiki lint --path memory` re-run below.
+- Fingerprint (recorded after all writes, corrections included): token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash — the
+  corpus surface carries no tracked diff and no untracked files outside the
+  excluded node tree), from exactly:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_weld_wave_2/.fractal/main.collatz.research.verify_weld_wave_2/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_weld_wave_2/.fractal/main.collatz.research.verify_weld_wave_2/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_weld_wave_2/.fractal/main.collatz.research.verify_weld_wave_2`.

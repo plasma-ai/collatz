@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:49:02Z
-updated: 2026-07-31T00:58:29Z
+updated: 2026-07-31T01:46:55Z
 ---
 
 # memory
@@ -15,13 +15,13 @@ updated: 2026-07-31T00:58:29Z
 iterations.
 
 [[harness/_index|harness/]]: Independent exact-arithmetic reproduction and attack legs for the frozen
-WELD and PERTIF packages.
+WELD, PERTIF, and MINGAP packages.
 
 [[isolation_baseline|isolation_baseline]]: First-iteration command outputs that anchor the verify vehicle's isolation
 checks.
 
-[[report/_index|report/]]: Fresh-context refutation report on the frozen WELD and PERTIF packages,
-with MINGAP explicitly pending.
+[[report/_index|report/]]: Filed fresh-context refutation report on the frozen WELD, PERTIF, and
+MINGAP packages.
 
 ***
 

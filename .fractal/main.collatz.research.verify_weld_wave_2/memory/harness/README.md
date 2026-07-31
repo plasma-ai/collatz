@@ -1,17 +1,21 @@
 ---
 name: harness/README
 desc: |
-  Runnable exact-arithmetic verifier legs for the frozen WELD and PERTIF lots.
+  Runnable exact-arithmetic verifier legs for the frozen WELD, PERTIF, and
+  MINGAP lots.
 tags: []
 sources: []
 created: 2026-07-31T00:49:02Z
-updated: 2026-07-31T00:49:02Z
+updated: 2026-07-31T01:41:07Z
 ---
 
 # harness/README
 
-All legs use Python arbitrary-precision integers and, where rational values are
-needed, `fractions.Fraction`. No floating-point arithmetic is used.
+All mathematical reproduction legs use Python arbitrary-precision integers
+and, where rational values are needed, `fractions.Fraction`. Lot C additionally
+evaluates one Python `/` expression solely to exhibit that the frozen author's
+purportedly all-exact checker in fact creates a `float`; that probe carries no
+mathematical comparison.
 
 ## Lot A / WELD
 
@@ -46,3 +50,38 @@ Failing input:
 `python3 .fractal/main.collatz.research.verify_weld_wave_2/memory/harness/lot_b_disjoint.py --expect-period 5`
 makes check B2 fail, so the leg cannot pass independently of the claimed
 periodic witness.
+
+## Lot C / MINGAP
+
+Rerun from the repository root:
+
+`python3 .fractal/main.collatz.research.verify_weld_wave_2/memory/harness/lot_c_disjoint.py`
+
+The author's two minimizers use forward full-signature refinement and
+all-pairs greatest-fixed-point deletion. This leg reads the pinned \(U_2\)
+table in memory through `git archive`, ignores its supplied block labels,
+constructs reverse transition indices, and propagates queued predecessor
+splitters. It also expands the modulus-1 identity as an integer polynomial,
+derives the six-phase slope table from exponent points, checks the DEC target
+divisibility, enumerates the five-observation quotient inventory, derives the
+valuation threshold, and tests Corollary G with `fractions.Fraction`.
+
+If `pdftotext -layout` output from Ivanov's thesis is available, pass it as
+`--ivanov-text PATH`; optional check C7P parses only the appendix's \(U_2\)
+block and compares all 278 commands with the frozen JSON.
+
+The final two checks reproduce the package-level findings: the evidence page
+claims exact integers and `Fraction` throughout although its masking checker
+uses Python true division, and the legacy five-class helper still carries the
+weaker endpoint \(b(P)\ge5\) beside the current \(b(P)\ge6\) checker.
+
+Failing inputs:
+
+- `python3 .fractal/main.collatz.research.verify_weld_wave_2/memory/harness/lot_c_disjoint.py --expect-b-u2 269`
+  makes C6 fail.
+- `python3 .fractal/main.collatz.research.verify_weld_wave_2/memory/harness/lot_c_disjoint.py --expect-height 99`
+  makes C9 fail.
+
+Each command prints `RESULT FAIL` and exits 1. The default run performs twelve
+named checks, prints `RESULT PASS`, and uses no floating-point arithmetic in
+its mathematical reproduction.
