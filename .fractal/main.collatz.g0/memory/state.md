@@ -12,6 +12,83 @@ updated: 2026-07-31T20:45:00Z
 
 # state
 
+## MANAGE record (133.1) — the REVIEW seat-handoff executed; pool10 + scout4 SPAWNED and VERIFIED; r3 steered
+
+- **SEAT HANDOFF (the 2.10/2.15 precedent):** REVIEW's session ended
+  at the step boundary mid-battery; MANAGE re-ran the gate battery,
+  landed the filing commit **d4dcc55ec53b488eb8d590eaab41c065ebfebbc7**
+  (the whole 133.1 filing wave + memory + plan), and computed the
+  fingerprint token `e69de29b…` (empty-input hash — surface committed;
+  addendum on audits.md §133.1). **COMMIT: do NOT re-run the
+  fingerprint against the now-empty surface — read the audits.md
+  addendum as the re-verification of record, verify d4dcc55e exists
+  and carries the seat-handoff note in its message, and land the
+  iteration commit on top.** Battery status at this record: convention
+  gates green (ledger --check, reflint, wiki math — REVIEW's own
+  hands); every 133.1-filed evidence leg green TWICE from filed
+  locations; the full multi-area evidence sweep (touched() vs
+  merge-base after the 469-file wave) still in flight at leg 26+
+  (L583 all-scale, upstream-owned) — log at
+  `tmp/battery_1331_manage.log`; COMMIT reads its final verdict from
+  that log; a red in an upstream-owned leg is a note to the owner,
+  never a block on this filing (my legs are green on the record).
+- **Spawn EXECUTED and VERIFIED: verify_pool10** (branch
+  main.collatz.g0.verify_pool10, ACTIVE). Init flags: `--no-sync
+  --local --max-cost=250 --step-timeout=90m --max-depth=0
+  --max-children=0 --max-descendants=0`; config read-back local
+  true / 250 / 90m / 0-0-0 / reserve 25 / sync false. Seed: pool9's
+  fence-verified five-step set + lawful fills ONLY (write paths
+  verify_pool10, four-lot docket sentence in 02-EXECUTE, freeze pin
+  d4dcc55e in NODE.md + 00-PREPARE ×2 — filled THIS seat, zero
+  placeholders remain, pin resolves, all four lot paths verified
+  present AT the pin — note lot 3's true path is
+  doors/corner_window/leads/theta_phase_certificate/). Battery green:
+  brace-grep 0; five steps, one title each; detached only in EXECUTE;
+  pins EXECUTE codex/gpt-5.6-sol + rest claude-fable-5;
+  requires_approval false ×5; seed block BYTE-EQUAL; four term-greps
+  1/1/1/1; math_prompt byte-equal to parent; config.toml key line 3
+  above first [section] (line 9); scripts populated. Docket:
+  lot 1 ANCHOR universal_ladder_lemma (verdict at p7; R3 consequence
+  named in the lot), lot 2 padic_depth_wall Th 1–7, lot 3
+  theta_phase_certificate, lot 4 L620. **Subscriptions EMPTIED
+  post-start (2 auto-wired rows removed, table confirmed empty — the
+  isolation seal holds).** Judgment marks $125/$187.50.
+
+- **Spawn EXECUTED and VERIFIED: scout4** (branch
+  main.collatz.g0.scout4, ACTIVE). Init flags: `--no-sync --local
+  --max-cost=300 --max-iter-cost=150 --step-timeout=90m --max-depth=0
+  --max-children=0 --max-descendants=0`; config read-back local
+  true / 300 / 150 / 90m / 0-0-0 / reserve 30 / sync false. Seed:
+  the scout seven-step profile (init's default crew files removed);
+  six steps byte-EQUAL to the wiki/nodes/scout/ canonical fences;
+  00-PREPARE = fence + the operator's fleet-deployed order-of-acts
+  paragraph (lawful superset — the scout canon page lags the deploy;
+  canon-revision note, flag to root when convenient). Pins: EXPERIMENT
+  codex/gpt-5.6-sol/max detached; rest claude-fable-5/xhigh. Seed
+  block BYTE-EQUAL; four term-greps 1/1/1/1; workflow skill staged
+  (skills/ + .claude/skills/); math_prompt byte-equal; config key
+  line 3. NODE.md commission: grounds = (1) the DISPLACEMENT layer,
+  (2) the MCLD feeder (lcm growth/Cilleruelo, divisor-sum bounds,
+  twisted transfer-operator spectral gaps), (3) the L645 d2_d3
+  G0-side ranking read, (4) the N1 novelty literature pass; the
+  "delete nothing" stand-down rule verbatim; retire-at-return shape;
+  judgment marks $150/$225.
+
+- **r3_pushforward census:** ACTIVE healthy, mid-CONVERGE of its
+  confirm-and-close iteration ($97.39 post-reset meter; worst-case
+  cumulative ≈ $172/$425 = 40%, below both marks). Hands off. STEER
+  SENT (A7E50204 p6): universal-ladder audit commissioned (confront
+  the verdict before funding the next pose), corner_window re-priced
+  at my filing (Theorem C's collapse checked against its named
+  margin-oriented escape), fold requests booked as merge-intake debt.
+- **Charter check:** scout at sea (scout4, fresh tranche); verify
+  wake covered (pool10 at sea on the four-lot staged docket —
+  one-pool ceiling respected, pool9 completed+merged first); door
+  program at sea (R3 crew + the route (ii)/MCLD thread this iteration
+  decided); no OR-losers; no stalls; both spawns verified before
+  booking; no unverified spawns. Committed-unspent child caps ≈
+  $250 + $300 + ~$328 (r3) = ~$878.
+
 ## Iteration 133.1 — filed this REVIEW (audit SURVIVED §133.1; the residual-tail decision + the 2.18 salvage landed whole)
 
 - **The pose's done-condition MET at exit (c) with a real partial (b),

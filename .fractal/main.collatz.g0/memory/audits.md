@@ -1933,3 +1933,22 @@ strata; finite same-tail collections below the bar; independent-fibre
 products). Salvage-confirm printed outputs on disk in all cases. No
 prose-only exit.
 
+**Fingerprint addendum (computed after all writes; seat-handoff
+record):** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input
+hash: the claim-bearing surface was filed and committed at
+d4dcc55ec53b488eb8d590eaab41c065ebfebbc7 — the 133.1 REVIEW filing
+commit — leaving no uncommitted claim-bearing diff). SEAT HANDOFF of
+record (the 2.10/2.15 precedent): the REVIEW session ended at the step
+boundary while the gate battery ran; MANAGE re-ran the battery,
+executed the filing commit, and computed this token. The convention
+gates (ledger --check, reflint, wiki math update+lint) were green at
+REVIEW's own hands; every filed evidence leg ran green twice from its
+filed location (REVIEW + the manifest re-run table). Computed from the
+worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
