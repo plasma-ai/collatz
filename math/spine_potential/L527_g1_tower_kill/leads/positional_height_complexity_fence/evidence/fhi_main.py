@@ -16,9 +16,14 @@ B. The suffix-multiplier identity:
    (The 1/2 is load-bearing: CONVERGE's first draft omitted it and this check
    caught the error.  Equivalently Y_N = M(0,N) + sum_{w_k=1} 3^{O_N-O_{k+1}}/2^{N-k}.)
 C. LEAST GOOD q: the smallest q for which the length-L_K parity word of 3^q+1
-   carries the full K-language and stays under the L_K^6 height ceiling.
-   This decides whether the disproof's gadget is EFFICIENTLY PRESENTED
-   (R_w(K) <= p_w(K)^{1+o(1)}) and whether an added log R price survives it.
+   carries the full K-language and stays under the L_K^6 height ceiling,
+   found by EXHAUSTIVE upward scan from q = 1 -- so every printed row is the
+   true minimum, and the default rows K = 2..7 are pinned to their known
+   minima (3, 3, 4, 15, 27, 63).  (A bounded local search around a heuristic
+   start cannot certify minimality; an earlier draft's q0-anchored scan
+   printed false minima at K = 4..7.)  This decides whether the disproof's
+   gadget is EFFICIENTLY PRESENTED (R_w(K) <= p_w(K)^{1+o(1)}) and whether
+   an added log R price survives it.
 """
 
 from fractions import Fraction
@@ -154,33 +159,21 @@ def main():
     out["run_corollary"] = run_rows
 
     # ------------------------------------------------------------------ Part C
-    # LEAST GOOD q for the gadget, K = 2..K_MAX
-    # default keeps the no-argument gate under a minute; the K = 8 row of the filed
-    # table is reproduced by `main.py <out.json> 8` (about six minutes).
+    # LEAST GOOD q for the gadget, K = 2..K_MAX, by exhaustive upward scan:
+    # the first (rich, low) q from q = 1 IS the least, by construction.
     K_MAX = int(sys.argv[2]) if len(sys.argv) > 2 else 7
     rows = []
     for K in range(2, K_MAX + 1):
         L = K * (K + 4) * 2 ** K
         ceiling = Fraction(L) ** 6
-        # a rich window needs the seed to have ~L bits, i.e. q ~ L/log2(3) = 0.63093 L
-        q0 = max(1, (L * 1000) // 1585)
         found = None
-        # scan up from q0 until a good q appears, then scan DOWN to find the true least
-        q, limit = q0, q0 + 4 * L + 4000
-        while q < limit:
+        q, limit = 1, 4 * L + 4000
+        while q <= limit:
             rich, low, ymax = full_language_and_height(pow(3, q) + 1, L, K, ceiling)
             if rich and low:
                 found = (q, ymax)
                 break
             q += 1
-        if found is not None:
-            q, ymax = found
-            probes_below = min(q - 1, 250)
-            for qq in range(q - 1, q - 1 - probes_below, -1):
-                rich, low, y2 = full_language_and_height(pow(3, qq) + 1, L, K, ceiling)
-                if rich and low:
-                    found, q, ymax = (qq, y2), qq, y2
-            out.setdefault("downward_scan_depth", {})[str(K)] = probes_below
         if found is None:
             rows.append({"K": K, "L_K": L, "least_good_q": None, "searched_to": limit})
             print(f"  K={K}: NO good q found up to {limit}")
@@ -229,10 +222,16 @@ def main():
            and r["B_plus_at_horizon"] == 2 for r in good),
        {"B_plus": [r["B_plus_at_horizon"] for r in good]})
     ck("every gadget instance found satisfies H* <= 2 L_K^6", all(r["H_star_le_2L6"] for r in good))
-    ck("least good q is a small multiple of L_K (q/L < 1.0 for every K found)",
-       all(r["q_over_L"] < 1.0 for r in good), {"q_over_L": [round(r["q_over_L"], 4) for r in good]})
-    ck("gadget is EFFICIENTLY PRESENTED at these K: R/p is polynomial, not exponential",
-       all(r["R_over_p"] < 4 * r["K"] * (r["K"] + 4) for r in good),
+    PINNED_LEAST_Q = {2: 3, 3: 3, 4: 4, 5: 15, 6: 27, 7: 63}
+    ck("least good q (exhaustive from q=1) matches the pinned minima for K = 2..7",
+       all(r["least_good_q"] == PINNED_LEAST_Q[r["K"]]
+           for r in good if r["K"] in PINNED_LEAST_Q),
+       {"(K, least_q)": [(r["K"], r["least_good_q"]) for r in good if r["K"] in PINNED_LEAST_Q]})
+    ck("least good q sits below L_K (q < L_K for every K found, integer form)",
+       all(r["least_good_q"] < r["L_K"] for r in good),
+       {"q": [r["least_good_q"] for r in good], "L_K": [r["L_K"] for r in good]})
+    ck("gadget is EFFICIENTLY PRESENTED at these K: R < 4K(K+4) p (integer form)",
+       all(r["R_w(K)"] < 4 * r["K"] * (r["K"] + 4) * r["p_w(K)"] for r in good),
        {"R_over_p": [round(r["R_over_p"], 2) for r in good],
         "poly_reference_4K(K+4)": [4 * r["K"] * (r["K"] + 4) for r in good]})
 

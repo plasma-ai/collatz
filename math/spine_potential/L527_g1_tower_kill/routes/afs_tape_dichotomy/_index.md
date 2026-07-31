@@ -7,27 +7,31 @@ desc: |
   their depth blocks verbatim — and whose length IS the orbit height,
   so the height-arrival failure pattern is structurally void in this
   coordinate. The route's single gate is the divide-by-two tape lemma:
-  suffix-local edits transport the H1 grammar into the printed
-  rigidity world; edit-global is a filed wall with a crisp reopening.
-  Carries the Z-number calibration and the state-conditioned push-out
-  as the lawful residue of Mahler's mechanism. Lead language
+  suffix-local edits are refuted as probed, but the wall branch's
+  reopening condition is met at probe level by an explicit five-state
+  rational halving relation — the gate's open form is the proof-grade
+  lemma pair (all-of-L_{3/2} correctness; right-sequentiality), after
+  which the kill re-poses as carry-sustainability on one finite
+  machine. Carries the Z-number calibration and the state-conditioned
+  push-out as the lawful residue of Mahler's mechanism. Lead language
   throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T12:46:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/evidence/_index|evidence/]]: The div-by-2 edit-profile probe behind the gate's dichotomy verdict:
-base-3/2 words computed by the EVG25 convention (append-1 law
-verified on odd controls), edit profiles of the halving action across
-size bands and orbit positions -- global edits, empty common
-suffixes.
+[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/evidence/_index|evidence/]]: The div-by-2 probes behind the gate's state: the edit-profile probe
+(base-3/2 words by the EVG25 convention, append-1 law verified on
+odd controls; global edits, empty common suffixes) and the
+five-state rational halving relation (carry closure {0,1,2},
+transition tables, exact replay on the same corpus) that meets the
+wall branch's reopening condition at probe level.
 
 ***
 
@@ -65,6 +69,14 @@ between that web and Collatz is known).
   asymmetry, and the numeration literature has banked the contracting
   half. (General-rational caveat: the finite class on Q is larger than
   N — their Prop. 3.17 governs; any consumer carries this.)
+- **The pumping obstruction** (AFS Lemma 8): `uv^k ∈ L_{3/2}` forces
+  `q^{(k−1)|v|}` to divide `π(uv) − π(u)` — a printed 2-adic valuation
+  obstruction, the corpus's two-prime pinch in numeration clothes; it
+  is the citation-grade killer for any claimed sequential realizer
+  that would pump. Companion receipts: expansions are unique; no
+  real's expansion is eventually periodic; the odometer is sequential;
+  and AFS Prop. 10 reads base-3 residues off the LSD end — the two
+  ends of the tape are the two completions.
 
 ## The gate: the ÷2 tape lemma
 
@@ -107,6 +119,43 @@ its reopening condition ("any transducer class realizing ÷2 on
 `L_{3/2}`"), and the lane stays import-structure-only as fenced. A
 proof-grade closure of the dichotomy (not a sample) remains the gate's
 open form.
+
+**The reopening condition is met at probe level: an explicit
+five-state rational relation realizes ÷2 on the probe corpus.**
+Doubling on 3/2-expansions is a letter-to-letter carry machine
+(digitwise `a ↦ 2a` composed with the digit-set conversion; the AFS
+addition-transducer mechanism): with the residual invariant
+`N′_k = 2N_k + c_k`, an input digit `a_k` emits `b_k = 2(a_k+c_k) mod 3`
+with carry update `c_{k+1} = (2c_k + 2a_k − b_k)/3`, and the carry
+closure from `c_0 = 0` is exactly `{0, 1, 2}`. Halving is the inverse
+relation: from input `b_k`, emit `a_k = 2b_k − c_k mod 3` under the
+same carry update, with the doubling remainder turned into a bounded
+input/epsilon terminal gadget — five states in all (three carry
+states, one auxiliary terminal, one accept). Exact replay: value-map
+round trips on 1–40, exhaustive doubling-plus-inverse on 0–10000, and
+the full probe corpus above (200 banded odd mantissas, 8–128 bits;
+345 even orbit positions of seeds 27, 703, 26623) — on every input
+the canonical output set is the singleton containing the canonical
+expansion of the exact half
+([evidence/util/halving_transducer.py](evidence/util/halving_transducer.py),
+[evidence/util/transition_table.tsv](evidence/util/transition_table.tsv)).
+This reconciles with the edit-global finding rather than contradicting
+it: the relation is not suffix-local — its edits span the word — but
+its STATE is bounded; edit-globality measures output differences,
+not machine memory. The gate's open form is now the posed lemma pair:
+(G1) prove the five-state relation computes ÷2 on all of `L_{3/2}`
+(the probe corpus is green; the lemma is bounded), and (G2) the
+bounded-offset right-sequentiality question for the inverse
+(functional determinization along `N′ = 2N + c`). With (G1) the
+shortcut dynamics is an ITERATED FINITE RATIONAL RELATION on the AFS
+tape — the odd step appends the digit 1 (Cor. 3.2 above), the even
+step is the five-state machine — and the kill re-poses as
+carry-sustainability for one explicit finite machine along the H1
+schedule, whose pd runs print `1^d` verbatim; the remaining gap is
+(G3) a tail-coherent integrality theorem on a printed machine, priced
+as new mathematics. The tape is the whole orbit history, so this
+instrument consumes construction data (never a DIV*∩H1-only
+universal inequality).
 
 ## The Z-number calibration and the push-out (carried walls and the residue)
 

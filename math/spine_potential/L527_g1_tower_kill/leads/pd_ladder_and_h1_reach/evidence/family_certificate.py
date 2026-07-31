@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 """Exact certificates for the candidate W★ schedule-family theorem.
 
-The mathematical proof is in FAMILY_THEOREM.md.  This driver checks its
-load-bearing identities on five independently generated family members:
+The mathematical proof is the schedule-family section of the parent lead's
+`_index.md` ("The schedule family: W★ is one member of a continuum").  This
+driver checks its load-bearing identities on five independently generated
+family members:
 
 * exact greedy boundary band and two-valued rotation coding;
 * P_n >= 1 and an exact polynomial peak envelope;
 * the eventual pd criterion, including every gap position;
 * the 2L rotation-cylinder bound and exact prefix factor counts;
-* an explicit exclusion-law firing depth for three hypothetical seeds.
+* an explicit exclusion-law firing depth for three hypothetical seeds;
+* formula-level unboundedness witnesses for the D_i -> infinity clause, with
+  a bounded (b+5-capped) schedule as a control that must FAIL them.
 
 All verdicts use integers or Fraction.  Finite checks are evidence for the
-proof's formulas, not a replacement for its asymptotic arguments.
+proof's formulas, not a replacement for its asymptotic arguments -- except
+the unboundedness witnesses, which certify the schedule FORMULA at explicit
+far indices and therefore reject every bounded mutation of it.
 
 Usage:
     python3 family_certificate.py [OUTPUT.json]
@@ -79,6 +85,37 @@ def q_of_d(d: int) -> int:
 
 def schedule_depth(i: int, p: int, q: int, b: int) -> int:
     return b + ceil_rational_log2(i + 2, p, q)
+
+
+def capped_schedule_depth(i: int, p: int, q: int, b: int) -> int:
+    """The silent-mutation control: the schedule capped at b+5.
+
+    Bounded, hence outside Pi -- no finite-prefix nondecrease/growth check can
+    see the difference, so the unboundedness witnesses below must reject it.
+    """
+    return min(b + ceil_rational_log2(i + 2, p, q), b + 5)
+
+
+def unboundedness_witnesses(depth, p: int, q: int, b: int,
+                            floor_depth: int) -> tuple[bool, list[tuple[int, int, int]]]:
+    """Formula-level certificate for the D_i -> infinity clause of Pi.
+
+    For each target t on a ladder above the built prefix's last depth, the
+    witness index is i_t = 2^e with e = ceil(q(t-b)/p): then
+    (i_t + 2)^p > 2^{pe} >= 2^{q(t-b)}, so ceil((p/q) log2(i_t + 2)) >= t - b
+    and depth(i_t) >= t.  A schedule bounded by ANY finite cap fails every
+    target above the cap, so this row is exit-determining for unboundedness:
+    the b+5-capped control must (and does) go red here.
+    """
+    ok = True
+    rows: list[tuple[int, int, int]] = []
+    for j in range(1, 8):
+        t = floor_depth + 2**j
+        e = (q * (t - b) + p - 1) // p
+        d = depth(1 << e)
+        ok &= d >= t
+        rows.append((t, e, d))
+    return ok, rows
 
 
 def eventual_unit_index(p: int, q: int) -> int:
@@ -203,10 +240,14 @@ def verify_member(name: str, p: int, q: int, b: int) -> dict[str, object]:
 
     prefix = f"{name}: "
     check(prefix + "at least 70,000 letters built", len(word) >= 70_000)
-    check(prefix + "D_i nondecreasing and unbounded on certificate",
+    ub_ok, ub_rows = unboundedness_witnesses(
+        lambda idx: schedule_depth(idx, p, q, b), p, q, b, blocks[-1][0])
+    check(prefix + "D_i nondecreasing; unbounded by formula-level witnesses "
+          "at explicit far indices",
           all(blocks[j][0] <= blocks[j + 1][0] for j in range(len(blocks) - 1))
-          and blocks[-1][0] > blocks[0][0],
-          f"D={blocks[0][0]}..{blocks[-1][0]}, blocks={len(blocks)}")
+          and ub_ok,
+          f"D={blocks[0][0]}..{blocks[-1][0]}, blocks={len(blocks)}, "
+          f"(t, log2 i_t, D(i_t)) tail={ub_rows[-3:]}")
     check(prefix + "eventual unit-step threshold is exact",
           (I + 3) ** p < (1 << q) * (I + 2) ** p
           and all(blocks[j + 1][0] - blocks[j][0] in (0, 1)
@@ -279,9 +320,10 @@ def verify_member(name: str, p: int, q: int, b: int) -> dict[str, object]:
     check(prefix + "exact pd run criterion at every certified tail block",
           criterion_ok, f"{len(h_values)} blocks")
     check(prefix + "no gap position is pd on the certified tail", gaps_ok)
-    check(prefix + "H1 driver h_i > D_i/2-8 (divergent schedule lower envelope)",
+    check(prefix + "H1 driver h_i > D_i/2-8 (lower envelope), divergent by the "
+          "unboundedness witnesses",
           all(2 * h > d - 16 for h, (d, _) in zip(h_values, blocks[I:]))
-          and schedule_depth(1_000_000, p, q, b) > blocks[0][0],
+          and ub_ok,
           f"h head={h_values[:3]} tail={h_values[-3:]}")
 
     # Rotation-cylinder check on every actual constant-d stretch.
@@ -330,6 +372,13 @@ def verify_member(name: str, p: int, q: int, b: int) -> dict[str, object]:
              off_by_one_witness)
     mutation(prefix + "minimal firing depth minus one does not fire",
              minimality_mutations)
+    cap_ok, cap_rows = unboundedness_witnesses(
+        lambda idx: capped_schedule_depth(idx, p, q, b), p, q, b, blocks[-1][0])
+    mutation(prefix + "b+5-capped bounded schedule FAILS the unboundedness "
+             "witnesses",
+             not cap_ok,
+             f"capped D at far indices={[r[2] for r in cap_rows]} vs "
+             f"targets={[r[0] for r in cap_rows]}")
 
     return {
         "name": name,

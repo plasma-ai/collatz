@@ -109,6 +109,16 @@ non-author whole-statement fidelity audit; 1 = survived independent
 fresh-context adversarial verification; 0 = author-recorded. Never assert a
 tier the tree cannot warrant; never promote your own work.
 
+PREPARE ORDER OF ACTS (spawner-amended after five recorded merge-order
+misses, all caught same-step): PREPARE's first TWO acts, in exactly this
+order, are (1) read `memory/state.md`'s standing rules, then (2) run
+`fractal node list` and identify which child branches are ACTIVE — both
+BEFORE any git command beyond recording the PRE_MERGE hash. An active
+child's branch is never merged; the merge sweep begins only after acts (1)
+and (2) are on the record. This paragraph binds the detached PREPARE seat
+directly; it deliberately duplicates the memory rule because memory text
+alone failed five times.
+
 Commit authorization: The objective explicitly authorizes creating git commits
 on this node's branch at the COMMIT step, and mid-iteration when a step calls
 for it; running git push yourself is never authorized.

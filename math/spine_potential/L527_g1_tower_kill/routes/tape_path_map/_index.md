@@ -215,7 +215,7 @@ the two meet only at the war statement itself.
    conditional on the published import, H1-blind), and both explicit
    cell words' tapes are proved non-terminating. The residual face of
    t2 now carries its obstruction record
-   ([[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation]]:
+   ([[spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/_index|clearance_carry_transport_obstruction]]:
    the exact transport (T)/(A), the THEOREM U circularity split, the
    headroom law (H)/(H*), and the 14/41 depth-strip verdict — tier 0,
    candidate proof). The conductor-before-depth escape face is **not**

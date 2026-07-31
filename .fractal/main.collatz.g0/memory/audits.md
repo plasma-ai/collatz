@@ -1355,3 +1355,123 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fracta
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.14 — the degree-two carry-form decision (the universal wall, the trichotomy, the granularity closure)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 09:05:18 UTC 2026. **Iteration:** 2.14.
+
+**Central claim audited:** the degree-two decision, staged as
+`tmp/resolve/promote/degree_two_carry_forms.md` — the S-degree-≤2
+carry-form class as an instrument class for the corner closure
+congruence is DECIDED at every conditioning granularity: (i) the
+universal quadratic collapse (ATTACK) — a total-degree-≤2 polynomial
+vanishing on the closure hyperplane mod N = |Δ| is closure × linear,
+q = Lh, so the universal proof route is a re-encoding; (ii) the
+fixed-partition-fiber trichotomy (CONVERGE C11) — re-encoding, pivot
+realizability (a small-residue condition on the LINEAR closure form),
+or frozen degeneration, with the vacuity trap making corner witness
+search unfalsifiable; (iii) locally adaptive cut rules change nothing
+(CONVERGE C12); (iv) word-measurable conditioning is
+predicate-complete — the class degenerates, realizing every exclusion
+predicate, so no mechanism and no wall exist there (RESOLVE Theorem
+E/E′); (v) all mod-Δ content of any carry-form congruence at any
+granularity and any S-degree factors through the single linear pivot
+congruence (RESOLVE Theorem F). Net: no new arithmetic of Δ anywhere
+in the class; the surviving Δ-consumption is the linear_form_kernel
+lead's small-residue/closest-vector object.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_214/audit_214.py` — NINTH methodologically distinct
+implementation: carries via my own affine-composition state machine
+S′ = 3S + 2^A cross-checked against the closed formula; the wall by
+exhaustive SET equality on REAL cells with composite moduli no prior
+seat used as cells — (2,6) with Δ = 55 = 5·11 and twin (4,5) with
+N = 49 = 7², 3025 = 3025 and 2401 = 2401 — plus the INHOMOGENEOUS
+total-degree-≤2 exhaustive case at real cell (2,4) (343 = 343, the
+stronger statement the page's Note (i) claims); Lemma A on a real
+(5,8) fiber built by cutting words, not concatenating; proj Z =
+pivot-realizable; Theorem E re-implemented from the page statement at
+(2,4) and twin (7,11) with two predicates each — exclusion set equals
+¬P EXACTLY in all four runs, the unit first-carry claim asserted not
+assumed; Theorem F on my own genuinely global rule, the
+cut-at-the-LAST-one rule, 243 + 324 forms, valid ⟺ remainder-vanishes
+with zero
+mismatches; corner ε ∈ [1.284107e−22, 1.284108e−22] at Decimal
+precisions 60 AND 130 and the bracket 2^{−74} < 1 − 2^{−ε} < 2^{−73},
+i.e. 2^{A−74} < Δ < 2^{A−73}): **16/16 PASS, printed output read.**
+(b) Hand re-derivations this seat: identity (1) from the affine
+composition (deriving the odd-step update S′ = 3S + 2^A myself);
+C1's proof whole (division at the unit pivot, the zero-function
+evaluation lemma at 0/±e_i/e_i+e_j with 2 a unit, the homogeneity
+grading argument h_0·u_m = 0 ⟹ h_0 = 0); C2's rotation invariance
+(the difference is t(ca − db) and the cell relation IS ac ≡ bd);
+Theorem E's three clauses from the page's own proof; Theorem F's
+two-line algebra; Corollary C's max-carry geometric sum
+2^{A−K}(3^K − 2^K). (c) All SEVEN staged engines re-run green from
+digest-verified copies (every digest matches the records:
+cdaf4d7c/da26478f/56fb314e/dd1756ed/6e1082ce/db572804/8f98a12a):
+**121 checks, 0 failures**, and the three genuine controls
+(add_remainder, drop_delta, wrong_relation) all flip to
+control-detected. PROMOTE.SHA256SUMS 9/9 OK. (d) C8's downgrade
+confirmed by my own code read (quadratic_wall.py:655 — the
+even_modulus detection contains the tautology `14 % 2 == 0`; :659 —
+anchor_mislabel restates the passing anchor-4 check); the staged
+page's §10 carries the honest three-controls count and the
+anchor-3-is-prose note, and the manifest bans the bad sentences from
+filed pages. (e) The three manifest hunks' OLD anchors verified
+present on the live tracked pages (carry_collapse.md:321, route
+_index.md:169, door _index.md desc).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's HELD
+C1–C7/C10 and its three downgrades (C1b scope sentence → prose
+judgment: no calculus is defined, nothing to prove; C8 five controls
+→ three; C9's unnamed "globally coupled" escape → the named
+pivot-realizability escape) — each independently confirmed;
+RESOLVE's crosscheck finding that "fixed partition" means the FIBER
+(cuts + per-block one-counts; the unfiltered reading falsifies
+Lemma A) — the staged page states it loudly at §1 and §3; CONVERGE's
+Theorem-D correction of the ATTACK's proposed next step (witness
+search at the corner is unfalsifiable — only a proved containment
+counts), which re-prices the 2.15 pose space; the anchor-4 verdict
+(the instrument branch was the m=2 complement re-encoding — FOURTH
+consecutive anchor-test kill, the door's one-sided kill test is not a
+novelty gate). ATTACK's $9.22 fired the plan's sub-$15 novelty alarm;
+the anchor test adjudicated it correctly and honestly (the attack
+self-reported the re-encoding and re-aimed to the wall).
+
+**Also of record:** scout2 RETIRED this iteration (radio B0F37649 p7:
+graded ledger committed on its branch; Böhm–Sontacchi verdict — NO
+published bilinear/quadratic layer, supporting the page's bespoke
+standing; formal novelty re-check at the 2.15 completion-merge
+intake). Breakthrough flag: **NONE**, all four seats concur and this
+seat concurs — the value is decisive route-closing (the 2.11→2.14
+residue line's class question answered whole) plus the g1 demand
+re-price to one named object; every proof is elementary and the
+records say so plainly. Record integrity: all three records current
+(`2.14` first lines); CONVERGENCE.md stamp matches the deployed
+04-CONVERGE pin (claude-opus-5); RESOLUTION.md matches 05-RESOLVE
+(claude-fable-5); both detached seats archived the 2.13 leftovers
+before writing; no stale scratch adopted; no compute left running.
+
+**Fingerprint addendum (computed after all writes — the decision-page
+filing with its 7-engine evidence tree and _index, the three manifest
+hunks, the three repair-docket executions, the two lead rankings, the
+route-unique confinement fold, the memory fold, and the post-mortem;
+gates green: tools ledger --check, wiki update+lint on math and
+memory, reflint, lint.sh, the FULL battery `gate battery: all green`
+exit 0 — including the seven filed engines run in place — and the
+L583 battery timing-churn restored to HEAD bytes):**
+`3caacb1e9eda44c2dbfc46acf6f16edc1d03733f`, from the worktree root
+via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -1,0 +1,523 @@
+{
+  "arithmetic": "exact Python integers and Fraction",
+  "gate": {
+    "A1_storage_holds": true,
+    "Gamma": [
+      5,
+      9
+    ],
+    "M": 8,
+    "R": 4,
+    "c": 5,
+    "cylinder_tied_g_top": 5,
+    "epsilon": [
+      8,
+      9
+    ],
+    "many_log_distance": [
+      4,
+      9
+    ],
+    "many_log_witness": 1,
+    "n_min": 3,
+    "q": 9,
+    "tied_gap_over_epsilon": 5,
+    "top_boundary_holds": false,
+    "verdict": "inherited same-event identification refuted",
+    "word": [
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "gate_boundary_census": {
+    "A1_storage_holds": 7380,
+    "alphabet": "all (d,g) with 1<=d,g<=3",
+    "arbitrary_many_log_events": 7354,
+    "maximum_block_length": 4,
+    "minimum_cylinder_tied_distance_in_epsilon_units": 1,
+    "same_event_mismatches": 7354,
+    "top_equalities": 0,
+    "words": 7380
+  },
+  "induced_survivor_search": {
+    "horizon": 18,
+    "rows": [
+      {
+        "codes": 2,
+        "macro_horizon": 1,
+        "minimum_code": "0",
+        "minimum_initial_seed_x": "38351",
+        "minimum_initial_u": "299",
+        "minimum_seed_bits": 16,
+        "terminal_u_for_minimum_code": "426"
+      },
+      {
+        "codes": 4,
+        "macro_horizon": 2,
+        "minimum_code": "00",
+        "minimum_initial_seed_x": "15308239",
+        "minimum_initial_u": "119595",
+        "minimum_seed_bits": 24,
+        "terminal_u_for_minimum_code": "242454"
+      },
+      {
+        "codes": 8,
+        "macro_horizon": 3,
+        "minimum_code": "011",
+        "minimum_initial_seed_x": "1205835215",
+        "minimum_initial_u": "9420587",
+        "minimum_seed_bits": 31,
+        "terminal_u_for_minimum_code": "61183344"
+      },
+      {
+        "codes": 16,
+        "macro_horizon": 4,
+        "minimum_code": "0011",
+        "minimum_initial_seed_x": "5165082580431",
+        "minimum_initial_u": "40352207659",
+        "minimum_seed_bits": 43,
+        "terminal_u_for_minimum_code": "373147114251"
+      },
+      {
+        "codes": 32,
+        "macro_horizon": 5,
+        "minimum_code": "11101",
+        "minimum_initial_seed_x": "773474995263695",
+        "minimum_initial_u": "6042773400497",
+        "minimum_seed_bits": 50,
+        "terminal_u_for_minimum_code": "179014900627569"
+      },
+      {
+        "codes": 64,
+        "macro_horizon": 6,
+        "minimum_code": "100100",
+        "minimum_initial_seed_x": "103610146171771087",
+        "minimum_initial_u": "809454266966961",
+        "minimum_seed_bits": 57,
+        "terminal_u_for_minimum_code": "15174704366822289"
+      },
+      {
+        "codes": 128,
+        "macro_horizon": 7,
+        "minimum_code": "0100000",
+        "minimum_initial_seed_x": "17706248907159213519",
+        "minimum_initial_u": "138330069587181355",
+        "minimum_seed_bits": 64,
+        "terminal_u_for_minimum_code": "2461562265987037299"
+      },
+      {
+        "codes": 256,
+        "macro_horizon": 8,
+        "minimum_code": "10000000",
+        "minimum_initial_seed_x": "5227192483968357357775",
+        "minimum_initial_u": "40837441281002791857",
+        "minimum_seed_bits": 73,
+        "terminal_u_for_minimum_code": "1034690164506282770031"
+      },
+      {
+        "codes": 512,
+        "macro_horizon": 9,
+        "minimum_code": "110010001",
+        "minimum_initial_seed_x": "5946968793916566708541647",
+        "minimum_initial_u": "46460693702473177410481",
+        "minimum_seed_bits": 83,
+        "terminal_u_for_minimum_code": "5656774053859684412474991"
+      },
+      {
+        "codes": 1024,
+        "macro_horizon": 10,
+        "minimum_code": "0001010111",
+        "minimum_initial_seed_x": "110151360685308382959736271",
+        "minimum_initial_u": "860557505353971741872939",
+        "minimum_seed_bits": 87,
+        "terminal_u_for_minimum_code": "223775154348673874579047452"
+      },
+      {
+        "codes": 2048,
+        "macro_horizon": 11,
+        "minimum_code": "10001000111",
+        "minimum_initial_seed_x": "693131148024770893557607291087",
+        "minimum_initial_u": "5415087093943522605918806961",
+        "minimum_seed_bits": 100,
+        "terminal_u_for_minimum_code": "2004910461937741269227549647404"
+      },
+      {
+        "codes": 4096,
+        "macro_horizon": 12,
+        "minimum_code": "001100110000",
+        "minimum_initial_seed_x": "142632365775830491977689521034703",
+        "minimum_initial_u": "1114315357623675718575699383083",
+        "minimum_seed_bits": 107,
+        "terminal_u_for_minimum_code": "391619186006640135967128881111817"
+      },
+      {
+        "codes": 8192,
+        "macro_horizon": 13,
+        "minimum_code": "1000010010100",
+        "minimum_initial_seed_x": "152723251804476003975500753223669967",
+        "minimum_initial_u": "1193150404722468781058599634559921",
+        "minimum_seed_bits": 117,
+        "terminal_u_for_minimum_code": "597047115607231535824697815878166125"
+      },
+      {
+        "codes": 16384,
+        "macro_horizon": 14,
+        "minimum_code": "11110111000010",
+        "minimum_initial_seed_x": "27594459379805457508726681196045916367",
+        "minimum_initial_u": "215581713904730136786927196844108721",
+        "minimum_seed_bits": 125,
+        "terminal_u_for_minimum_code": "777585109747807086214376542528764469578"
+      },
+      {
+        "codes": 32768,
+        "macro_horizon": 15,
+        "minimum_code": "000100100101100",
+        "minimum_initial_seed_x": "26783791742344069509466806249520500413903",
+        "minimum_initial_u": "209248372987063043042709423824378909483",
+        "minimum_seed_bits": 135,
+        "terminal_u_for_minimum_code": "318406478237063397840865652341708646392644"
+      },
+      {
+        "codes": 65536,
+        "macro_horizon": 16,
+        "minimum_code": "0010100000110100",
+        "minimum_initial_seed_x": "730737027370611306201912920113849444177359",
+        "minimum_initial_u": "5708883026332900829702444688389448782635",
+        "minimum_seed_bits": 140,
+        "terminal_u_for_minimum_code": "12368827059088477714397846494121071368419646"
+      },
+      {
+        "codes": 131072,
+        "macro_horizon": 17,
+        "minimum_code": "00000000010001000",
+        "minimum_initial_seed_x": "1041250811503586476113880675709998523482740175",
+        "minimum_initial_u": "8134771964871769344639692778984363464708907",
+        "minimum_seed_bits": 150,
+        "terminal_u_for_minimum_code": "7435437820738537753097067849978150642238964517"
+      },
+      {
+        "codes": 262144,
+        "macro_horizon": 18,
+        "minimum_code": "100010100001000110",
+        "minimum_initial_seed_x": "240581296654689464261141698613899986860422322383",
+        "minimum_initial_u": "1879541380114761439540169520421093647347049393",
+        "minimum_seed_bits": 158,
+        "terminal_u_for_minimum_code": "12383279007155448474762325099854869938265466535143"
+      }
+    ],
+    "scope": "Exhaustive exact survivor cylinders for the induced C-anchor map. The final minimum excludes every positive separator realizer below it, but is not an asymptotic emptiness proof.",
+    "terminal_codes": 262144
+  },
+  "separator": {
+    "V": 4,
+    "code_tree_nodes_checked": 524286,
+    "family": {
+      "0": [
+        "C",
+        "A"
+      ],
+      "1": [
+        "C",
+        "B"
+      ]
+    },
+    "horizon": 18,
+    "letter_prefixes_checked": 1048572,
+    "letters": {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        3,
+        1
+      ],
+      "C": [
+        4,
+        2
+      ]
+    },
+    "mutation_rejections": 524286,
+    "rows": [
+      {
+        "codes": 2,
+        "macro_horizon": 1,
+        "maximum_consecutive_unchanged_n_min_extensions": 0,
+        "minimum_G_times_2_minus_rho": [
+          254464,
+          729
+        ],
+        "minimum_n_code": "1",
+        "minimum_normalized_code": "0",
+        "minimum_terminal_n": "207",
+        "minimum_terminal_n_bits": 8,
+        "terminal_exact_half_cylinder_hits": 0
+      },
+      {
+        "codes": 4,
+        "macro_horizon": 2,
+        "maximum_consecutive_unchanged_n_min_extensions": 0,
+        "minimum_G_times_2_minus_rho": [
+          90521993216,
+          531441
+        ],
+        "minimum_n_code": "00",
+        "minimum_normalized_code": "00",
+        "minimum_terminal_n": "103887",
+        "minimum_terminal_n_bits": 17,
+        "terminal_exact_half_cylinder_hits": 0
+      },
+      {
+        "codes": 8,
+        "macro_horizon": 3,
+        "maximum_consecutive_unchanged_n_min_extensions": 0,
+        "minimum_G_times_2_minus_rho": [
+          6940259665313792,
+          1162261467
+        ],
+        "minimum_n_code": "000",
+        "minimum_normalized_code": "100",
+        "minimum_terminal_n": "48862671",
+        "minimum_terminal_n_bits": 26,
+        "terminal_exact_half_cylinder_hits": 0
+      },
+      {
+        "codes": 16,
+        "macro_horizon": 4,
+        "maximum_consecutive_unchanged_n_min_extensions": 1,
+        "minimum_G_times_2_minus_rho": [
+          10230466805757214982144,
+          2541865828329
+        ],
+        "minimum_n_code": "0010",
+        "minimum_normalized_code": "1100",
+        "minimum_terminal_n": "11121825231",
+        "minimum_terminal_n_bits": 34,
+        "terminal_exact_half_cylinder_hits": 0
+      },
+      {
+        "codes": 32,
+        "macro_horizon": 5,
+        "maximum_consecutive_unchanged_n_min_extensions": 1,
+        "minimum_G_times_2_minus_rho": [
+          3168055603093683516781625344,
+          1853020188851841
+        ],
+        "minimum_n_code": "00110",
+        "minimum_normalized_code": "10010",
+        "minimum_terminal_n": "5165082580431",
+        "minimum_terminal_n_bits": 43,
+        "terminal_exact_half_cylinder_hits": 1
+      },
+      {
+        "codes": 64,
+        "macro_horizon": 6,
+        "maximum_consecutive_unchanged_n_min_extensions": 1,
+        "minimum_G_times_2_minus_rho": [
+          167799187500540072078586320781312,
+          450283905890997363
+        ],
+        "minimum_n_code": "111011",
+        "minimum_normalized_code": "000100",
+        "minimum_terminal_n": "773474995263695",
+        "minimum_terminal_n_bits": 50,
+        "terminal_exact_half_cylinder_hits": 2
+      },
+      {
+        "codes": 128,
+        "macro_horizon": 7,
+        "maximum_consecutive_unchanged_n_min_extensions": 1,
+        "minimum_G_times_2_minus_rho": [
+          363262473137307482283224944189009559552,
+          328256967394537077627
+        ],
+        "minimum_n_code": "1001001",
+        "minimum_normalized_code": "0100000",
+        "minimum_terminal_n": "103610146171771087",
+        "minimum_terminal_n_bits": 57,
+        "terminal_exact_half_cylinder_hits": 7
+      },
+      {
+        "codes": 256,
+        "macro_horizon": 8,
+        "maximum_consecutive_unchanged_n_min_extensions": 2,
+        "minimum_G_times_2_minus_rho": [
+          5256441144607658111132651510269897863539458048,
+          19383245667680019896796723
+        ],
+        "minimum_n_code": "01000000",
+        "minimum_normalized_code": "01011011",
+        "minimum_terminal_n": "17706248907159213519",
+        "minimum_terminal_n_bits": 64,
+        "terminal_exact_half_cylinder_hits": 8
+      },
+      {
+        "codes": 512,
+        "macro_horizon": 9,
+        "maximum_consecutive_unchanged_n_min_extensions": 2,
+        "minimum_G_times_2_minus_rho": [
+          158857186233698040019526574237236820818605128024064,
+          4710128697246244834921603689
+        ],
+        "minimum_n_code": "100000000",
+        "minimum_normalized_code": "010011001",
+        "minimum_terminal_n": "5227192483968357357775",
+        "minimum_terminal_n_bits": 73,
+        "terminal_exact_half_cylinder_hits": 9
+      },
+      {
+        "codes": 1024,
+        "macro_horizon": 10,
+        "maximum_consecutive_unchanged_n_min_extensions": 2,
+        "minimum_G_times_2_minus_rho": [
+          70917177181565278965321117684143352825365475008161251328,
+          10301051460877537453973547267843
+        ],
+        "minimum_n_code": "1100100010",
+        "minimum_normalized_code": "0001010111",
+        "minimum_terminal_n": "5946968793916566708541647",
+        "minimum_terminal_n_bits": 83,
+        "terminal_exact_half_cylinder_hits": 36
+      },
+      {
+        "codes": 2048,
+        "macro_horizon": 11,
+        "maximum_consecutive_unchanged_n_min_extensions": 2,
+        "minimum_G_times_2_minus_rho": [
+          812904741626638417389679333185935629383975038133482320560128,
+          834385168331080533771857328695283
+        ],
+        "minimum_n_code": "00100001110",
+        "minimum_normalized_code": "01001010000",
+        "minimum_terminal_n": "9358865151957900175086294479",
+        "minimum_terminal_n_bits": 93,
+        "terminal_exact_half_cylinder_hits": 69
+      },
+      {
+        "codes": 4096,
+        "macro_horizon": 12,
+        "maximum_consecutive_unchanged_n_min_extensions": 2,
+        "minimum_G_times_2_minus_rho": [
+          367033885774933852983108481517429158198387024435131043860432551936,
+          1824800363140073127359051977856583921
+        ],
+        "minimum_n_code": "000010100110",
+        "minimum_normalized_code": "101000100100",
+        "minimum_terminal_n": "2796364938451772372680702531023",
+        "minimum_terminal_n_bits": 102,
+        "terminal_exact_half_cylinder_hits": 138
+      },
+      {
+        "codes": 8192,
+        "macro_horizon": 13,
+        "maximum_consecutive_unchanged_n_min_extensions": 3,
+        "minimum_G_times_2_minus_rho": [
+          877090975611065973435516547820566147514965144701195514415775192650350592,
+          443426488243037769948249630619149892803
+        ],
+        "minimum_n_code": "0011001100001",
+        "minimum_normalized_code": "0000001000011",
+        "minimum_terminal_n": "142632365775830491977689521034703",
+        "minimum_terminal_n_bits": 107,
+        "terminal_exact_half_cylinder_hits": 233
+      },
+      {
+        "codes": 16384,
+        "macro_horizon": 14,
+        "maximum_consecutive_unchanged_n_min_extensions": 3,
+        "minimum_G_times_2_minus_rho": [
+          12724808078277189174470590489083190786986086918636585848150631177912764596224,
+          107752636643058178097424660240453423951129
+        ],
+        "minimum_n_code": "00001011101001",
+        "minimum_normalized_code": "00010000001000",
+        "minimum_terminal_n": "191061648288607094113632924016940495",
+        "minimum_terminal_n_bits": 118,
+        "terminal_exact_half_cylinder_hits": 511
+      },
+      {
+        "codes": 32768,
+        "macro_horizon": 15,
+        "maximum_consecutive_unchanged_n_min_extensions": 3,
+        "minimum_G_times_2_minus_rho": [
+          529807838938049325492188901174403988576195583840498083621269933243372960374442688512,
+          6362685441135942358474828762538534230890216321
+        ],
+        "minimum_n_code": "001101001011101",
+        "minimum_normalized_code": "000011100110010",
+        "minimum_terminal_n": "160428511672789661236531751983122060751",
+        "minimum_terminal_n_bits": 127,
+        "terminal_exact_half_cylinder_hits": 1020
+      },
+      {
+        "codes": 65536,
+        "macro_horizon": 16,
+        "maximum_consecutive_unchanged_n_min_extensions": 3,
+        "minimum_G_times_2_minus_rho": [
+          70613519526252292484529489401296664651713467744896689471762531363537102813207983843966976,
+          1546132562196033993109383389296863818106322566003
+        ],
+        "minimum_n_code": "0001000000000110",
+        "minimum_normalized_code": "0010100000110100",
+        "minimum_terminal_n": "32467013429601296744627979639282744268239",
+        "minimum_terminal_n_bits": 135,
+        "terminal_exact_half_cylinder_hits": 2036
+      },
+      {
+        "codes": 131072,
+        "macro_horizon": 17,
+        "maximum_consecutive_unchanged_n_min_extensions": 3,
+        "minimum_G_times_2_minus_rho": [
+          17017373628986280038152506662688531092890644453685601376405872792298909912859023002347981766656,
+          3381391913522726342930221472392241170198527451848561
+        ],
+        "minimum_n_code": "00101100000001100",
+        "minimum_normalized_code": "01000100011001010",
+        "minimum_terminal_n": "24315548518254255517378234812767551368041935",
+        "minimum_terminal_n_bits": 145,
+        "terminal_exact_half_cylinder_hits": 4145
+      },
+      {
+        "codes": 262144,
+        "macro_horizon": 18,
+        "maximum_consecutive_unchanged_n_min_extensions": 4,
+        "minimum_G_times_2_minus_rho": [
+          5130879570812667651840137193245684872000383307089773885658672165959768509410900203845128293156126720,
+          2465034704958067503996131453373943813074726512397600969
+        ],
+        "minimum_n_code": "001010010100111111",
+        "minimum_normalized_code": "110001100001100000",
+        "minimum_terminal_n": "5232865939422905485557157476364108269441619407",
+        "minimum_terminal_n_bits": 152,
+        "terminal_exact_half_cylinder_hits": 8347
+      }
+    ],
+    "scope": "Exhaustive finite binary code tree only. It excludes a separator realizer below the final minimum through this horizon, but proves no asymptotic lower bound and no infinite-word nonrealizability.",
+    "terminal_codes": 262144,
+    "true_orbit_bank_closure_checks": 510
+  },
+  "separator_normal_form": {
+    "C_anchor_coordinate": "x=128*u+79",
+    "domain_mod_1024": {
+      "Q0_CA": [
+        299,
+        811
+      ],
+      "Q1_CB": [
+        945
+      ]
+    },
+    "forced_output_congruence": "u' == 21 (mod 27)",
+    "induced_branches": {
+      "Q0": "u=512*a+299 -> u'=729*a+426",
+      "Q1": "u=1024*a+945 -> u'=2187*a+2019"
+    },
+    "post_first_step_refinement": {
+      "Q0": "u=13824*b+4395 -> u'=19683*b+6258",
+      "Q1": "u=27648*b+4017 -> u'=59049*b+8580"
+    },
+    "scope": "Exact conjugacy of separator realization to survival under two affine branches. It sharpens the obstruction but does not prove that the positive-integer survivor set is empty."
+  }
+}

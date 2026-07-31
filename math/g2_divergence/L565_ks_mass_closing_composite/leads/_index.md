@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-29T04:19:09Z
+updated: 2026-07-31T08:33:57Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/leads
@@ -24,6 +24,15 @@ sub-duplication-rate statements for the inverse branching; the
 published engine of this shape is the Krasikov-Lagarias
 difference-inequality method. Tier-0 lead material, not probed;
 adoption reads the sharpened copy on L416's ladder.
+
+[[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence/]]: Open lead: Lemma ST has no statement anywhere in the corpus —
+L536(vi) is a one-sentence charge quote whose own fences decline
+g*'s definition, the source door never names ST, and the two G3
+door generations attribute the lemma to two different source
+rows (L358 vs L383). The G3 scope question is therefore a
+missing-statement gap: resolving it is an import/filing act
+(bring the source statement in with its window-class quantifier
+and settle the provenance fork), not a reading act.
 
 ***
 

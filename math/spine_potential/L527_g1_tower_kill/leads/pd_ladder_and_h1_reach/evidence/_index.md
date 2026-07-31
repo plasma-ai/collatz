@@ -17,9 +17,12 @@ desc: |
   the schedule family -- five exact members (a = 1/2, 1, 3/2, 7/3, 3,
   two offsets) built from the greedy rule, band and pd identities
   walked, factor counts under 256(K+1)^2 on 60,000-letter prefixes,
-  exact exclusion-law firing depths at three seed scales, W-star head
-  cross-pin letter-for-letter; 102 checks, 16 mutation controls, exit
-  0. Exit 0 = green on every driver.
+  formula-level unboundedness witnesses at explicit far indices per
+  member (the D_i -> infinity clause is exit-determining: a b+5-capped
+  bounded schedule is the always-run control that must and does fail
+  them), exact exclusion-law firing depths at three seed scales, W-star
+  head cross-pin letter-for-letter; 107 checks, 21 mutation controls,
+  exit 0. Exit 0 = green on every driver.
 tags: []
 sources: []
 created: 2026-07-30T18:45:00Z
@@ -71,11 +74,15 @@ either leg fires here. Every number the lead states is printed or written to
 
 ***
 
-`family_certificate.py` certifies the schedule-family section (run
+`family_certificate.py` certifies the schedule-family section of the lead's
+`_index.md` — the proof of record for the family theorem — (run
 `python3 family_certificate.py out.json`; expected tail
-`checks=102 failures=0`): five exact family members at two offsets, the
+`checks=107 failures=0`): five exact family members at two offsets, the
 boundary-band invariant and per-block pd criterion per member, prefix factor
-counts below `256(K+1)^2`, exclusion-law firing at three seed scales with the
-minimal-depth-minus-one control, pairwise-distinct sampled words, and the
-W★ head cross-pin `(21,7),(22,9),(22,8),(23,9),(23,9),(23,9)` against the
-section above.
+counts below `256(K+1)^2`, formula-level unboundedness witnesses at explicit
+far indices (a bounded schedule cannot pass them: the b+5-capped control must
+and does fail, so the `D_i → ∞` clause is exit-determining rather than a
+finite-prefix consistency note), exclusion-law firing at three seed scales
+with the minimal-depth-minus-one control, pairwise-distinct sampled words,
+and the W★ head cross-pin `(21,7),(22,9),(22,8),(23,9),(23,9),(23,9)` against
+the section above.

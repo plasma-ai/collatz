@@ -328,3 +328,23 @@ Spawn ledger: none fired (as planned). verify_wave3 active (~$3–4/$150 at
 PREPARE). Wave-5 verify steward held ~$150 for 5.17 (pin post-filing);
 docket grew: (VII‴)+(IX) package joins the weld/mingap repairs + PERTIF
 second cycle (root's routing call).
+
+## 5.17 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$8 | $4.12 | under: the 198k-insertion parent merge was mechanical (no conflicts); heavy-merge PREPAREs price $8 only when reconciliation is real |
+| SYNC | $0.5 | $0.57 | on target |
+| PLAN | ~$7 | $7.73 | on target (702-line report whole + two routing radios + reconciliation) |
+| ATTACK | $18 ± 8 | $10.16 | in band, low half — the kill branch was the CHEAP branch this time: the structural collapse is three lines of algebra; the spend went to the probe driver + 18-target staging. Keep $18 ± 8 for prove-or-refute on fresh construction space; the two-exit design cannot predict which exit is expensive |
+| CONVERGE | $20 ± 8 | $10.85 | under band bottom while ADDING the §6 dichotomy (the recurring shape: verification-opens-obstruction-theorem-space runs cheap on this config); price verification-of-honest-kill CONVERGE $14 ± 6 |
+| RESOLVE | $22 ± 8 | $22.38 | dead center: full-depth walks ×8 + 21-target merged staging + 330-check audit + corpus-shaped rewrites |
+| REVIEW | $18 ± 8 | ~$14–18 (in flight) | audit (own algebra + hand instance + fresh staged re-run) + 21-target byte-copy filing + battery + folds |
+| MANAGE | $12 | pending | wave-5 spawn battery + all-terminal census + scout ruling |
+| COMMIT | $6 | pending | outbox + two drafted radios |
+| **Envelope** | **~$112 (85–145)** | **~$95–100 projected** | inside band, low half — the kill exit spared the statement-work spend the confirm exit would have bought |
+
+Spawn ledger: none fired at this seat; wave-5 verify steward ($150,
+four-lot docket + RESOLVE's hecke-package recommendation) spawns at THIS
+MANAGE, pin = REVIEW's mid-iteration filing commit. Outstanding child
+caps: none (all 11 terminal).

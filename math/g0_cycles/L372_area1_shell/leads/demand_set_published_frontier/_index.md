@@ -2,13 +2,13 @@
 name: g0_cycles/L372_area1_shell/leads/demand_set_published_frontier
 desc: |
   The published frontier against the demand-set clauses and tail-gcd
-  legs. HR horn: nothing in print gives Levy-type lower growth for the
-  specific number log_2 3 or denies geometric thinning of its digits
-  >= 3; an all-1-completion argument shows measure plus finite prefix
-  can never supply the horn. CP: bounded-determinant H_d is
-  elementarily effective; eventual universal coprimality is false.
-  DE(c)/moving-rho gcd: no published fit (BCZ ineffective,
-  Ailon-Rudnick open, Grieve-Wang legs unproved).
+  legs. HR horn: nothing in print gives Levy-type lower growth for
+  log_2 3 or denies geometric thinning of its digits >= 3; measure
+  plus prefix provably cannot supply the horn. Past it: effective
+  quadratic separation (Cijsouw-Waldschmidt shape) forces the CF out
+  of every periodic pattern, killing both countermodel families; the
+  sharpened enemy is aperiodic {1,2}-runs. CP: bounded H_d
+  elementary; DE(c)/moving-rho gcd: no fit.
 tags: []
 sources: []
 status: open
@@ -68,6 +68,64 @@ arithmetic special to the infinite digit stream of log_2 3. (This says
 nothing about log_2 3 having such a tail; it bounds what the tool
 class can prove.)
 
+**The direction-asymmetry wall (why the shelf misses).** Every
+effective instrument on the 2-3 corridor — Baker/LMN/Matveev linear
+forms, Pade-approximation lines, Stewart-style digit counts,
+Tijdeman-type gap bounds — bounds |u log 2 + v log 3| from BELOW,
+i.e. caps how CLOSE the next convergent can come (the L328 fence
+direction, tier 1, read live). The HR horn demands the opposite
+inequality direction: a LOWER bound on denominator growth, i.e. a
+guarantee that good approximations keep arriving. No shelf row runs
+in that direction, which is why the table above closes empty.
+
+**The first instrument strictly past the obstruction: effective
+quadratic separation.** Every eventually-periodic continued fraction
+is a quadratic irrational, and effective irrationality measures of
+Fel'dman/Baker class for quadratics — the Cijsouw-Waldschmidt shape
+(Compositio Math. 34 (1977), Thm 1; primary source audited, statement
+shape confirmed, no numerical constants extracted) — separate log_2 3
+from every fixed quadratic effectively. Consequence: the CF of
+log_2 3 must LEAVE any fixed eventually-periodic pattern within an
+effective depth — a digit-stream input that measure-plus-prefix
+arguments provably cannot supply (the obstruction above), and it
+kills exactly the two recorded countermodel families, since all-1
+tails and 2-bar tails are quadratics. Exact quadratic mechanics
+passed 8/8 bounded cases (certified log_2 3 interval width
+< 1.92e-308, 160 common CF digits; both corpus-shaped completions
+separated; empirical separation exponents ~1.026 and ~1.242 under the
+stated non-theorem convention). The HR horn itself remains untouched:
+the sharpened enemy is the APERIODIC {1,2}-run tail, which is not a
+quadratic and which no shelf row reaches. What would upgrade this
+instrument: extracted explicit kappa/c from the named source and
+computed escape depths, or any instrument reaching aperiodic {1,2}
+tails.
+
+**Two probed reformulation dictionaries (corrected directions, exact
+witnesses).** Both were surveyed as HR-equivalent restatements; exact
+probes refute the equivalences and leave corrected
+weaker-but-informative forms:
+
+- **Leading-run dictionary.** The exact local bridge between
+  |D_j| = |2^p - 3^q| and the leading constant run L of the binary
+  expansion of 3^q survives in both directions on the certified CF
+  prefix, but exact HR is q_j * 2^(r_j - 1) > 2^j — a predicate on
+  the last past active depth — while the local run encodes |D_j| and
+  FUTURE approximation; and the zero-slack threshold reading
+  2^L >= 3q has the exact false positive (q,p) = (5,8): L = 4,
+  2^4 = 16 >= 15 = 3q, next digit 2. The corrected dictionary is a
+  local size gauge, weaker-but-informative, not an HR equivalence.
+- **Record-count reformulation.** The claimed equivalence between
+  positive additive ladder surplus (liminf_j (log_2 q_j - j) > 0) and
+  a coefficient-gap record count (j(Q) <= (1 - delta) log_2 Q) is
+  refuted by an exact adaptive continued fraction: its denominators
+  satisfy 4 * 2^j <= q_j <= 8 * 2^j inductively (checked to
+  j = 2000), so the additive surplus is uniformly positive, yet at
+  Q = q_j the record count is j + 1, exceeding (1 - delta) log_2 Q
+  for every fixed delta > 0 once delta(j + 3) > 2. The coefficient-gap
+  statement is strictly stronger than the surplus; a coefficient-1
+  additive record bound remains the candidate corrected form, its
+  bridge unpriced.
+
 ## The CP clause: bounded-determinant gcds
 
 CP consumes H_d = gcd(2^d - 1, 3^d - 1) at SPECIFIC small determinants
@@ -117,6 +175,9 @@ face.
 1. A published theorem giving Levy-type growth for log_2 3 itself (or
    a class provably containing it), or denying geometric thinning of
    its digits >= 3 -- either collapses the HR horn; escalation-grade.
+   Short of that: explicit kappa/c for the quadratic-separation
+   instrument above (computable escape depths from every periodic
+   pattern), or any instrument reaching aperiodic {1,2} tails.
 2. An effectivization of the BCZ bound (computable threshold), or a
    proof of the integer Ailon-Rudnick statement -- reprices DE(c).
 3. Independent verification of the order-support formula -- promotes

@@ -39,4 +39,10 @@ as a purchase, not a rebuild.
 analytic law as a theorem at ANY exponent c < 1 for up-windows (the
 supply-theorem shape the kill(FD) obstruction inventory on
 [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|two_band_residual]]
-lists as O1 -- the two doors want the same theorem).
+lists as O1 -- the two doors want the same theorem). The mod-2
+parity program's periodic core wants that same Maynard-template
+instrument in the opposite, easier direction (an upper bound on a
+digit-restricted fibre count, not supply), so three obligations
+share one analytic input -- the estimate is carried on
+[[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/_index|L568's
+digit-fibre-count lead]].
