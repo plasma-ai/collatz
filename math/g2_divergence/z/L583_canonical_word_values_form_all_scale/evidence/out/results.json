@@ -533,17 +533,17 @@
       "ok": true
     },
     {
-      "detail": "got (1, 2, 0, 1) argmins [0]/[1] in 2.9s",
+      "detail": "got (1, 2, 0, 1) argmins [0]/[1] in 2.0s",
       "name": "(50508,31867): EXHAUSTIVE min over all 50508 phases \u2014 prefix L*=176250 gives 1, next gives 2; shifted N=176249 gives 0, next gives 1",
       "ok": true
     },
     {
-      "detail": "got (1, 2, 0, 1) argmins [0]/[1] in 26.0s",
+      "detail": "got (1, 2, 0, 1) argmins [0]/[1] in 19.8s",
       "name": "(176251,111202): EXHAUSTIVE min over all 176251 phases \u2014 prefix L*=478244 gives 1, next gives 2; shifted N=478243 gives 0, next gives 1",
       "ok": true
     }
   ],
-  "elapsed_s": 39.9,
+  "elapsed_s": 30.4,
   "failures": [],
   "rows": [
     {

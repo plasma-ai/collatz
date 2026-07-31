@@ -409,3 +409,28 @@ updated: 2026-07-29T13:41:03Z
   tolerance bugs in my own harness — the mathematics was already
   pinned). Two independent verifications + one distinct-method audit
   is the saturation point for computational claims of this size.
+
+## 2.15 (the relative-phase wall)
+
+- ATTACK **$6.52** (codex, 24.9 min) — far under the $18–45 design
+  band; the sub-$15 alarm fired and the anchor test discharged it
+  with the OPPOSITE verdict for the first time in five swings: NOT a
+  re-encoding. New calibration fact: an elementary-but-genuinely-new
+  WALL pose prices like a repair pose — the alarm's discharge is the
+  anchor test's answer, never the price itself; cheap ≠ recycled.
+- CONVERGE overdelivered again (sixth+ consecutive; W1–W6 including
+  the W6 no-wrap crack found AND closed same-pass — the chain's
+  self-repair at its best); RESOLVE added RM1 + the third full
+  implementation + resolved both riders (R2 name-resolution, R3
+  tape-form adjudication). The staged-complete page + byte-exact
+  FILING_MANIFEST again made REVIEW filing mechanical — the manifest
+  carried SEVEN hunks incl. two rider lines; all OLD anchors present
+  (one wrapped a word earlier than staged — grep the live wrapping
+  before staging hunks that span a line break).
+- REVIEW: audit engine (tenth distinct, 44 checks incl. two fresh
+  exhaustive cells with opposite actual-phase verdicts — the
+  strongest single audit exhibit yet at trivial compute) + 7-item
+  manifest execution + 2 repair-docket items whole; in-band.
+- Steward-pricing note for pool9: the wall page is ONE lot
+  (candidate §1–§3 + proved §4–§8 verify together — the engines are
+  shared); price the 5-lot docket at the pool8 shape ($250).
