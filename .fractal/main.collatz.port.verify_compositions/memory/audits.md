@@ -88,3 +88,75 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions`.
+
+## Claude (Fable 5) — 2026-07-31T20:12:41Z — 118.2
+
+**Central product:** the completed verify report at
+`.fractal/main.collatz.port.verify_compositions/report/verify_report.md`
+(harness beside it at `report/harness/`), now carrying final full-word
+verdicts C1–C8, including the re-posed C4 filed **refuted-as-stated**.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+**What was re-run fresh (all judged from printed output, exact integers):**
+
+1. **The decisive C4 exhibit, by an independent route.** Fresh script
+   `tmp/audit/c4_certificate_recheck.py` (built on the 118.1 audit's own
+   card-(RF) reimplementation, independent of the report harness):
+   on `(3,1),(4,3),(A,1)`, rung parameters `(8,5,1,3)/(16,11,1,5)/`
+   `(2^A-3,1,3)` confirmed; `E_1(1) = {5,6}` by (RF) and brute;
+   `c = 11*5 mod 8 = 7 >= S' = 5` (R1: no keeper); all four one-rung
+   extensions `{2:[6],4:[13],7:[5],10:[14]}` singletons by (RF) == brute;
+   singletons persist to depth 10; keeper grid `{7,15}` empty below the
+   `M'-D' = 5` threshold. The report's giant greedy-L(6) size-2 census
+   satisfies the exact identity `keepers + singletons/2 = 2^65` (grid
+   size), an independent consistency check.
+2. **Harness battery quick run** (`--max-k 1000`): printed
+   `L315 INDEPENDENT HARNESS: PASS` including the new REFUTATION line.
+3. **Mutation audit fresh:** all six mutations killed (`AssertionError`,
+   exit 1 each), including the Theorem-6 drop-block move and the k=2 wrap
+   threshold shift — both new legs have real failing inputs; the
+   decoration leg (`nonsingleton_stopping_counterexample`) is gone from
+   the harness.
+4. **Contract checker fresh:** `REPORT AND HARNESS CONTRACT: PASS`
+   (headings, 16 checklist rows per component, full-word verdicts,
+   C4 result keys, RECORD.md pointer).
+
+**Why the C4 verdict word stands.** The exhibit is not the withdrawn
+plateau argument: it is a forced-singleton certificate supplied by the
+card's own R1 at a no-keeper maximal-size prefix, and it directly falsifies
+the unqualified pinned sentence ("the only finite stopping certificate is
+the trivial one `|E_J|=1`") and the docket's "singletons the exact
+decidable boundary" under their plain readings. The plan's verdict rule is
+met: the card claims the consequence with "Consequently", unfenced, while
+Theorem 6's own hypothesis is `3<=k<=Q'`.
+
+**Residual defense, noted for the findings radio (not a defect in the
+filing):** the card's Theorems 1–2 commentary ("does not claim a finite
+observer can recognize the final plateau — that impossibility is Theorem 6
+below") suggests a narrower permanence-recognition reading of "stopping
+certificate". The report does not quote-and-dispatch that reading in (d) as
+the plan's borderline clause contemplated. It does not change the outcome:
+under the narrow reading the exhibit leaves Theorem 6's moral intact (the
+report itself scopes "Theorem 6 proper remains valid in its stated range"),
+but the consequence sentence then rests on k=2 / maximal-size-dropper cases
+the card nowhere proves — an unproved load-bearing step presented as a
+consequence, still a refutation-charge success — and the report's own wrap
+analysis (C4 (c) steps 1–2) supplies the missing argument. The
+per-component summary radioed at COMMIT should carry this one-sentence
+nuance so the commissioning chain grades with both readings visible.
+
+**Audited-state fingerprint (run after all writes; no corrections were
+needed this pass):** token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the
+empty-input hash: the whole product lives under the node tree (excluded by
+design), and the corpus surface carries no tracked diff and no untracked
+file. Exact command run, from the worktree root:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.verify_compositions/.fractal/main.collatz.port.verify_compositions`.

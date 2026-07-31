@@ -347,7 +347,7 @@ def rational_screen(max_k: int) -> dict[str, object]:
 
 
 def boundary_witnesses() -> dict[str, object]:
-    r1, r2, r3 = (41, 26), (125, 79), (190, 120)
+    r1, r2 = (41, 26), (125, 79)
     seeds = (321295702321, 321295702319)
     shared = read(seeds[0], r1)
     assert read(seeds[1], r1) == shared
@@ -366,6 +366,17 @@ def boundary_witnesses() -> dict[str, object]:
     assert len(translate_fiber(keeper, [r1, r2])) == 7
     assert keeper == 34265571280700536290052764619540748591
 
+    return {"junction_sizes": sizes, "c": c, "S_prime": s2, "keeper": keeper,
+            "keeper_lift_count": keeper_lift_count}
+
+
+def theorem6_both_continuations() -> dict[str, object]:
+    """Attack Theorem 6 at every realized k=3,...,Q' in one spread junction."""
+    r1, r2, r3 = (41, 26), (125, 79), (190, 120)
+    m2 = 1 << r2[0]
+    m3, d3, q3, _ = data(r3)
+    assert d3 >= m2 and q3 == 6
+
     found: dict[int, int] = {}
     for seed in range(20_000):
         k = len(translate_fiber(seed, [r1, r2]))
@@ -380,41 +391,168 @@ def boundary_witnesses() -> dict[str, object]:
         fiber = sorted(translate_fiber(seed, [r1, r2]))
         z = fiber[0]
         c3 = d3 * z % m2
-        keep = c3 * pow(d3, -1, m3) % m3
-        u = (5 * d3 - c3 + m2 - 1) // m2
+        # The block i=0 is realized because c3<m2<=d3 and keeps k.
+        keep_xhat = c3
+        keep = keep_xhat * pow(d3, -1, m3) % m3
+        # Independently solve the grid congruence for the first point in
+        # block i=Q'-1.  Moving this target to Q'-2 is a planted mutation:
+        # at k=3 that block can keep rather than drop.
+        target = (q3 - 1) * d3
+        u = (target - c3 + m2 - 1) // m2
         xhat = c3 + u * m2
+        assert target <= xhat < q3 * d3
         drop = xhat * pow(d3, -1, m3) % m3
-        ks, ds = len(translate_fiber(keep, [r1, r2, r3])), len(translate_fiber(drop, [r1, r2, r3]))
-        assert ks == k and ds < k and keep % m2 == z and drop % m2 == z
-        table[k] = {"base": seed, "keeper": keep, "dropper": drop, "sizes": [ks, ds]}
-    return {"junction_sizes": sizes, "c": c, "S_prime": s2, "keeper": keeper,
-            "keeper_lift_count": keeper_lift_count, "next_junction": table}
+        keep_size = len(translate_fiber(keep, [r1, r2, r3]))
+        drop_size = len(translate_fiber(drop, [r1, r2, r3]))
+        assert keep_size == k and drop_size < k
+        assert keep % m2 == z and drop % m2 == z
+        table[k] = {
+            "base": seed, "E_J": fiber, "left_endpoint": z,
+            "keeper": keep, "dropper": drop,
+            "lift_blocks": [0, q3 - 1], "sizes": [keep_size, drop_size],
+        }
+    return {
+        "junction": [r2, r3], "spread": f"2^{r2[0]} <= D{r3}",
+        "Q_prime": q3, "tested_sizes": sorted(table), "witnesses": table,
+    }
 
 
-def nonsingleton_stopping_counterexample() -> dict[str, object]:
-    """Refute the card's sentence that only singleton prefixes can stop.
+def grid_count_below(c: int, step: int, stop: int, total: int) -> int:
+    """Count c+n*step < stop for 0<=n<total, with a fail-loud domain."""
+    assert 0 <= c < step and step > 0 and stop >= 0 and total > 0
+    if c >= stop:
+        return 0
+    return min(total, (stop - 1 - c) // step + 1)
 
-    The public tight ladder from the pinned rigidity card starts (3,1),(4,3)
-    and then has (A,1) for every A>=5.  The first zero-reading fiber is
-    already {0,1}; the universal adjacent collision keeps both members at
-    every later rung, while the first-rung cap prevents any third member.
-    The first junction even satisfies the spread hypothesis 2^3 <= 11.
+
+def k2_extension_summary(
+    current_rungs: list[tuple[int, int]], left: int, upper: tuple[int, int]
+) -> dict[str, object]:
+    """Classify every next reading from the two-point fiber {left,left+1}.
+
+    This is a symbolic modular-inverse route, not cross-rung lift filtering.
+    The lifts of ``left`` have canonical numerators ``c+n*M_J``.  Adding one
+    to the seed adds D' to that numerator.  Hence a reading keeps both points
+    exactly below ``M'-D'``; at or above that threshold the canonical wrap
+    separates them.  Each keeper reading consumes two compatible top residues,
+    while every remaining compatible residue is a distinct singleton reading.
     """
-    prefix = [(3, 1), (4, 3)] + [(a, 1) for a in range(5, 13)]
-    assert all(1 < conductor(r) < (1 << r[0]) for r in prefix)
-    assert all(data(prefix[i])[2] + data(prefix[i + 1])[2] < (1 << prefix[i][0])
-               for i in range(len(prefix) - 1))
-    assert conductor(prefix[1]) >= (1 << prefix[0][0])
-    rows = []
-    for end in range(1, len(prefix) + 1):
-        p = prefix[:end]
-        fiber = reconstruct(tuple(0 for _ in p), p)
-        assert fiber == {0, 1}
-        rows.append({"through": p[-1], "fiber": sorted(fiber)})
-    return {"cofinal_extension": "(3,1),(4,3),(A,1) for every A>=5",
-            "J": 1, "spread": "2^3 <= D(4,3)=11", "E_J": [0, 1],
-            "checked_prefix_rows": rows,
-            "conclusion": "a non-singleton finite prefix is an exact stopping certificate"}
+    lower_m = 1 << current_rungs[-1][0]
+    current_readings = tuple(read(left, rung) for rung in current_rungs)
+    current = reconstruct(current_readings, current_rungs)
+    assert current == {left % lower_m, (left + 1) % lower_m}
+    m_top, d_top, q_top, s_top = data(upper)
+    assert m_top % lower_m == 0
+    grid_size = m_top // lower_m
+    c = d_top * (left % lower_m) % lower_m
+    threshold = m_top - d_top
+    keeper_readings = grid_count_below(c, lower_m, threshold, grid_size)
+    singleton_readings = 2 * (grid_size - keeper_readings)
+    inv = pow(d_top, -1, m_top)
+
+    witnesses: dict[str, object] = {}
+    if keeper_readings:
+        xhat = c
+        seed = xhat * inv % m_top
+        readings = current_readings + (read(seed, upper),)
+        fiber = reconstruct(readings, current_rungs + [upper])
+        assert seed % lower_m == left % lower_m and len(fiber) == 2
+        witnesses["keeper"] = {"grid_index": 0, "seed": seed,
+                                 "reading": readings[-1], "fiber": sorted(fiber)}
+    if keeper_readings < grid_size:
+        n = keeper_readings
+        xhat = c + n * lower_m
+        assert threshold <= xhat < m_top
+        seed = xhat * inv % m_top
+        readings = current_readings + (read(seed, upper),)
+        fiber = reconstruct(readings, current_rungs + [upper])
+        assert seed % lower_m == left % lower_m and len(fiber) == 1
+        witnesses["dropper"] = {"grid_index": n, "seed": seed,
+                                  "reading": readings[-1], "fiber": sorted(fiber)}
+
+    return {
+        "current_rungs": current_rungs, "upper": upper,
+        "current_readings": current_readings, "E_J": sorted(current),
+        "Q_prime": q_top, "S_prime": s_top, "left_endpoint": left,
+        "c": c, "grid_size": grid_size, "wrap_threshold_M_minus_D": threshold,
+        "keeper_readings": keeper_readings,
+        "singleton_readings": singleton_readings, "witnesses": witnesses,
+    }
+
+
+def brute_k2_census(
+    current_rungs: list[tuple[int, int]], readings: tuple[int, ...],
+    upper: tuple[int, int]
+) -> dict[str, object]:
+    """Exhaust every compatible top residue for small moduli only."""
+    current = reconstruct(readings, current_rungs)
+    assert len(current) == 2
+    lower_m = 1 << current_rungs[-1][0]
+    m_top = 1 << upper[0]
+    assert m_top <= 64
+    groups: dict[int, list[int]] = defaultdict(list)
+    for seed in range(m_top):
+        if seed % lower_m in current:
+            groups[read(seed, upper)].append(seed)
+    histogram = Counter(map(len, groups.values()))
+    assert set(histogram) <= {1, 2}
+    return {
+        "extensions": len(groups), "fiber_size_histogram": dict(sorted(histogram.items())),
+        "groups": {r: seeds for r, seeds in sorted(groups.items())},
+    }
+
+
+def k2_dropper_census() -> dict[str, object]:
+    """Close the lossy k=2 gap and attack the global stopping consequence."""
+    low, lossy = (3, 1), (6, 4)
+    assert data(lossy)[1] >= (1 << low[0]) and data(lossy)[2] == 3
+    lossy_rows = []
+    for reading in range(3):
+        pair = candidates(reading, low)
+        assert len(pair) == 2
+        left = min(pair)
+        row = k2_extension_summary([low], left, lossy)
+        brute = brute_k2_census([low], (reading,), lossy)
+        assert brute["fiber_size_histogram"] == {
+            1: row["singleton_readings"], 2: row["keeper_readings"]
+        }
+        row["brute_census"] = brute
+        lossy_rows.append(row)
+
+    # A live k=2 fiber on the card's greedy L(6), decided without enumerating
+    # the 2^(190-125) lifts.  Direct RF is used only for the two witness fibers.
+    r1, r2, r3 = (41, 26), (125, 79), (190, 120)
+    l6_left = 321295702319
+    l6 = k2_extension_summary([r1, r2], l6_left, r3)
+    assert 0 < l6["keeper_readings"] < l6["grid_size"]
+
+    # Decisive boundary counterexample.  The tight cofinal ladder is
+    # (3,1),(4,3),(A,1) for A>=5.  Reading r1=1 has E1={5,6}; R1's own
+    # c<S' test fails, so every valid next reading is already a singleton.
+    tight_upper = (4, 3)
+    tight_pair = candidates(1, low)
+    assert tight_pair == {5, 6}
+    tight = k2_extension_summary([low], 5, tight_upper)
+    tight_brute = brute_k2_census([low], (1,), tight_upper)
+    assert tight["c"] == 7 and tight["S_prime"] == 5
+    assert tight["keeper_readings"] == 0 and tight["singleton_readings"] == 4
+    assert tight_brute["fiber_size_histogram"] == {1: 4}
+    finite_prefix = [low, tight_upper] + [(a, 1) for a in range(5, 21)]
+    assert all(1 < conductor(r) < (1 << r[0]) for r in finite_prefix)
+    assert all(data(finite_prefix[i])[2] + data(finite_prefix[i + 1])[2]
+               < (1 << finite_prefix[i][0]) for i in range(len(finite_prefix) - 1))
+    tight["brute_census"] = tight_brute
+    tight["cofinal_extension"] = "(3,1),(4,3),(A,1) for every A>=5"
+    tight["tail_proof"] = "for A>=5: D=2^A-3, Q=1, S=3; admissible, LC, cofinal"
+    tight["all_extensions_singleton"] = True
+    tight["consequence"] = (
+        "the nonsingleton prefix r1=1 determines final fiber size 1"
+    )
+    return {
+        "criterion": "keeper iff c+n*2^A < 2^A'-D'; wrap gives singleton",
+        "lossy_small_exhaustive": lossy_rows, "lossy_L6_symbolic": l6,
+        "tight_boundary_counterexample": tight,
+    }
 
 
 def main() -> int:
@@ -437,7 +575,8 @@ def main() -> int:
     assert sorted(zeros) == list(range(7)) and neg_signed == list(range(-6, 0))
     screen = rational_screen(ns.max_k)
     boundary = boundary_witnesses()
-    stopping_counterexample = nonsingleton_stopping_counterexample()
+    theorem6 = theorem6_both_continuations()
+    k2 = k2_dropper_census()
     result = {
         "pin": PIN, "arithmetic": "exact integers and Fraction; no float",
         "transport_exhaustive": exhaustive, "small_LC_ladders": small,
@@ -445,13 +584,16 @@ def main() -> int:
         "negative_orbit_vector": vector, "L6_exact_fibers": {
             "zero": sorted(zeros), "S": neg_signed,
         }, "rational_screen": screen, "boundary": boundary,
-        "nonsingleton_stopping_counterexample": stopping_counterexample,
+        "theorem6_both_continuations": theorem6,
+        "k2_dropper_census": k2,
         "status": "PASS",
         "failing_inputs": {
             "filter": "invert the cross-rung membership test",
             "support": "force r(-1)=0",
             "screen": "delete any exact H hit or perturb either band endpoint",
             "boundary": "replace c<S' by c<=S' or alter a keeper size",
+            "theorem6_both_continuations": "move the constructed dropper from block Q'-1 to Q'-2",
+            "k2_dropper_census": "shift the canonical-wrap threshold by one lower modulus",
         },
     }
     ns.output.parent.mkdir(parents=True, exist_ok=True)
@@ -461,8 +603,9 @@ def main() -> int:
     print(f"non-LC reduction collision: {lc_probe}")
     print(f"H violations through K={ns.max_k}: {[r['K'] for r in screen['H_exact']]}")
     print(f"boundary: c={boundary['c']} < S'={boundary['S_prime']}; keeper={boundary['keeper']}")
-    print("REFUTATION: " + stopping_counterexample["conclusion"] + " on "
-          + stopping_counterexample["cofinal_extension"])
+    print(f"Theorem 6 continuation sizes tested: {theorem6['tested_sizes']}")
+    tight = k2["tight_boundary_counterexample"]
+    print("REFUTATION: " + tight["consequence"] + " on " + tight["cofinal_extension"])
     print(f"artifact: {ns.output.resolve()}")
     return 0
 

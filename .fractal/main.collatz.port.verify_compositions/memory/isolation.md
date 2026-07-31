@@ -15,6 +15,10 @@ iterations re-run the same commands and compare against the literals here;
 any drift is an isolation breach — fail-loud stop, radio the commissioning
 parent, no self-repair.
 
+**Standing:** every re-run to date matches the baseline literals exactly —
+committed-clean/no-merge holds, merge-base unchanged, pin resolves, subs
+table empty, inbox still 0 total (no arrival UUIDs to log). The blind holds.
+
 ## The four checks
 
 1. **Committed-clean / no merges.** `git status`: clean except the node's own

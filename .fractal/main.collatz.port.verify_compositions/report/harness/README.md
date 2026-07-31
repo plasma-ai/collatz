@@ -35,6 +35,14 @@ INDEPENDENT HARNESS: PASS`, a JSON object with `"all_killed": true`, and
   and exact powers only for the rigorously isolated boundary candidates.  The
   logarithm source, interval propagation, and selection direction differ, so a
   shift-and-square or floating-collar omission cannot be shared.
+- L315 stopping route: the author used Koenig-style cross-rung lift filtering
+  and finite residue sweeps.  The verifier instead solves the two-point
+  extension equations symbolically: the left-endpoint numerators form the
+  grid `c+n*2^A`, adding the adjacent seed adds `D'`, and canonical wrap at
+  `2^A'-D'` is counted by integer division.  A separate exhaustive check at
+  moduli 16 and 64 groups actual residues by reading.  The symbolic threshold
+  derivation cannot share a lift-filter membership or enumeration-coverage bug;
+  the small exhaustive side is only a cross-check, not the derivation.
 - L568 author route: full-period coset walks with offset tables.  Verifier
   route: CRT inverse equations, direct label-residue buckets, and forward
   label exponentiation into residue sets.  No discrete logarithm table is
@@ -42,16 +50,19 @@ INDEPENDENT HARNESS: PASS`, a JSON object with `"all_killed": true`, and
 
 ## Inputs that make legs fail
 
-The mutation audit actually runs five such inputs: inversion of the cross-rung
-filter, replacement of the exact non-singleton stopping fiber, a sign error in
-the CRT inverse, replacement of the collision label 27, and corruption of the
-budget-zero reach count.  Each must terminate nonzero.  The main scripts also
-name further failing inputs in their JSON `failing_inputs` objects.
+The mutation audit actually runs six such inputs: inversion of the cross-rung
+filter; moving Theorem 6's constructed dropper from block `Q'-1` to `Q'-2`;
+shifting the two-point canonical-wrap threshold by one lower modulus; a sign
+error in the CRT inverse; replacement of collision label 27; and corruption of
+the budget-zero reach count.  Each must terminate nonzero.  The main scripts
+also name further failing inputs in their JSON `failing_inputs` objects.
 
 `verify_l315.py` deliberately finds and records one valid non-(LC) reduction
 collision, so the (LC) hypothesis is attacked from its failing side rather
-than merely sampled where it holds.  Its `nonsingleton_stopping_counterexample`
-leg records the permanent tight-ladder plateau `E_1(0)={0,1}`; the leg's
-printed "REFUTATION" conclusion was withdrawn on audit — the plateau is not a
-finite stopping certificate (valid dropping extensions exist at every depth),
-the leg checks plateau-permanence only, and it needs replacement at re-pose.
+than merely sampled where it holds.  The replacement
+`theorem6_both_continuations` leg checks actual keep/drop witnesses at every
+realized size 3--6.  The `k2_dropper_census` leg has two independently biting
+sides: its small lossy census fails if either side of the wrap boundary is
+misclassified, and its tight `(3,1)->(4,3)` census fails unless all four valid
+extensions of reading `r_1=1` are singleton.  The previously used all-zero
+plateau is not a certificate and is not a harness leg.
