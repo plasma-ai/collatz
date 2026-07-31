@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:59:15Z
-updated: 2026-07-31T04:35:25Z
+updated: 2026-07-31T06:06:51Z
 ---
 
 # memory
@@ -19,7 +19,7 @@ detached EXECUTE seat's central product, with correction extensions
 and the audited-state fingerprint.
 
 [[state|state]]: Present verification state for the six-lot corner pool: the frozen pin,
-isolation invariant, delivered lots, and next docket item.
+isolation invariant, delivered verdicts, survivors, and repair shapes.
 
 ***
 

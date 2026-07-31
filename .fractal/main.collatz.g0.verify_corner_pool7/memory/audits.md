@@ -425,3 +425,115 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T06:28:05Z — 77.6
+
+**Central product:** the lot 6 (corner re-scope batch vs pool4 license)
+verdict-bearing section of `report/report.md` (§Lot 6, verdict
+**refuted-as-stated**), the pooled wrap (six-lot summary table, independence
+items 1–12, exact-debt closure), the preserved harness
+(`harness/lot6_corner_rescope/`, 8 legs, 8 planted controls), and the memory
+state advance to the closed six-lot standing.
+
+**Verdict: REFUTED** — narrowly, on two report label surfaces that
+misdescribe the frozen `mixed_rung.md` exit-contract sentence; the lot 6
+verdict itself, both refutation witnesses, every other per-surface grade,
+the harness, and the wrap survived my independent attack.
+
+1. Report §Lot 6 (b) grading table, `mixed_rung.md` row: grade **BROADER
+   THAN THE IMPLEMENTATION** with witness "Lines 382–394 say the checker
+   exits 0 iff all of its stated checks pass." My own read of the frozen
+   page shows its ONLY exit-contract passage (lines 383–393; no other
+   iff/exit sentence exists — own grep) splits the contract per program:
+   `census.py`/`independent_audit.py`/`kill_tests.py` "exit 0 iff all their
+   checks pass"; `per_site_certificate.py` "exits 0 iff its failure set
+   equals EXACTLY the certified baseline." That failure-set iff is TRUE of
+   the frozen implementation (`if ALL_FAILS == EXPECTED_FAILS`), and the
+   level-deletion mutant even satisfies it. The prose is accurate to the
+   implementation; what the evidence supports is narrower: the sentence's
+   "repaired per pool4 lot 6" provenance overstates license-fidelity
+   because the gate it describes is strictly weaker than pool4's exhibited
+   exact-advertised-totals control gate (pool4 report.md:2270–2275, own
+   read).
+2. Report §Lot 6 (b) named-pattern row "Reproducibility notes are claims:
+   refuted" closes with "The M21-X 'exits 0 iff' sentence fails under the
+   level-deletion witness." Same misdescription: the witness kills the
+   GATE's license-completeness, not the frozen sentence's truth.
+
+**What survived my independent re-execution (own scratch `tmp/audit/lot6/`,
+judged from printed output I produced now):**
+
+- Refutation witness 1 (L573 false attribution), by my own reads: frozen
+  `L573.../_index.md:219-225` attributes and ADOPTS "pool4's own
+  conditional-clear ('if the commissioner classifies…')"; my own greps for
+  "conditional-clear" and "commissioner classifies" over the ENTIRE frozen
+  pool4 node tree exit 1 (absent); pool4 report.md:893–908 (own read)
+  rules the opposite: "the only contract-compliant whole-row verdict is
+  `refuted-as-stated`", explicitly rejecting the fragment-level reading.
+- Refutation witness 2 (M21-X coverage acceptance), by my OWN mutation
+  (authored by my own script, not the harness's): `range(3, 14)` →
+  `range(3, 13)` on the frozen `per_site_certificate.py` prints 81,254
+  certified sites (T=37,756, H=43,498) instead of 146,008 (T=64,711,
+  H=81,297), retains exactly the five base failures, and prints
+  `FAILURE SET == CERTIFIED BASELINE ... exit 0` (artifact
+  `tmp/audit/lot6/own_mutant/own_drop_j13.out`).
+- The preserved harness end-to-end from the frozen extraction and my own
+  live-ledger pull: all 8 legs PASS, `LOT6 VERDICT: refuted-as-stated`,
+  both repair shapes, then all 8 planted controls FLIPPED
+  (`tmp/audit/lot6/rerun1.out`, exit 0) — no leg passes regardless; each
+  control names the failing input.
+- Exact-match grades spot-checked at frozen bytes by my own reads: L575
+  mirrored twin transport (1 mod 4, v_2(x-1), 5→7→5 witness) + 15+13=28
+  counts + honest 071D1582 re-scope annotation; L574 J=91 fence + general-J
+  budget warning in statement AND proof + positive-Δ domain
+  (2,014,585/2,015,538, 953 skipped) + bracketed 44-row correction at
+  `evidence/verify/report.md:935-936`; L618 two-implementations sentence
+  with rational-elimination cross-check (`_proof.md:24-28`); L573 statement
+  conditionality (`_index.md:55-70`) honest, conditional on L575 at
+  tier >= 1 while recording its tier-0 standing.
+- License fidelity of the report's anchors: pool4:638–643 ("additional and
+  conditional… does not use them") and pool4:2270–2275 (exact advertised
+  totals gate) read by my own sed — the report's license readings are
+  faithful; the exact-totals condition IS load-bearing in pool4's exhibited
+  standard, so refutation 2 and the "sound in direction but incomplete"
+  replacement-judgment grade are correctly calibrated.
+- Clause (e) live, by my own `git show main.collatz.g0:math/lemmas.md`
+  (parent tip 1a6475f4, unchanged): L372 proved/tier 1; L573, L574, L575,
+  L618 proved/tier 0; the ledger's only `stale` tokens sit on L302/L303 —
+  none of the five rows. Matches the report's (e).
+- Contract completeness: (a)–(e) present per claim; canonical + named mode
+  tables itemized; verdict words spelled in full; repair shapes named,
+  never executed; no tier asserted; pooled summary lists all six lots;
+  independence section items 1–12 carry the boundary facts including the
+  lot-6 closing sweep; debts section names none dropped.
+
+**Repair executed at this seat (labels only, next entry extension):** the
+two report rows above are corrected to what the evidence supports; the lot
+verdict line and both filed witnesses stand untouched.
+
+**Correction extension (2026-07-31T06:31Z):** both misdescribing label
+surfaces are corrected in `report/report.md`, each carrying a bracketed
+audit note naming the old text: the §Lot 6 (b) grading-table row for the
+`mixed_rung.md` exit-contract sentence now reads **ACCURATE TO THE
+IMPLEMENTATION; OVERSTATES LICENSE-FIDELITY** with the failure-set-iff
+reading and the provenance-clause defect as its witness; the named-pattern
+row "Reproducibility notes are claims" now locates the overstatement in the
+"repaired per pool4 lot 6" provenance rather than asserting the sentence
+fails under the level-deletion witness. `memory/state.md` carries no
+instance of the misdescription (own grep, no matches). The lot 6 verdict
+line (`refuted-as-stated`), both filed refutation witnesses, the repair
+shapes, and every other surface stand as filed. No harness or corpus byte
+touched.
+
+**Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-input hash — the tracked project diff and untracked project files
+outside memory and the node tree are both empty: the corpus surface is
+untouched, as the verify fence requires). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

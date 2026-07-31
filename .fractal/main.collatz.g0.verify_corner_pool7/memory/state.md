@@ -2,7 +2,7 @@
 name: state
 desc: |
   Present verification state for the six-lot corner pool: the frozen pin,
-  isolation invariant, delivered lots, and next docket item.
+  isolation invariant, delivered verdicts, survivors, and repair shapes.
 tags: []
 sources: []
 created: 2026-07-31T01:34:35Z
@@ -18,7 +18,7 @@ The verifier is blind and unsubscribed. Its immutable merge-base against
 the node-local `git archive` extraction. The sole live read is the parent
 branch's committed `math/lemmas.md` for dependency standing.
 
-Five lots are filed, all refuted-as-stated, all with survivors named.
+Six lots are filed, all refuted-as-stated, all with survivors named.
 Lot 1 (L619): mathematical budget and mod-4 clauses survive the independent
 exact attacks; the refutation is the narrow vacuous landing-time evidence row
 (`last_odd` defined as the maximum, then searched after — no input can fail
@@ -62,5 +62,20 @@ cap exhaustion is silently reported as exact, and canonical main.py invokes
 none of the four engines. Its harness has 6 legs, 10 findings, 13 verifier
 controls, and 7 author controls.
 
-The next unopened docket item is lot 6, the narrow corner re-scope batch. The
-pool-4 report remains unread until that pass.
+Lot 6 (the narrow corner re-scope batch): L575's mirrored twin transport and
+15+13 count, L573's explicit statement conditionality, L574's J=91 fence,
+sign-domain and bracketed report repairs, L618's two-implementation sentence,
+and M21-X's rejection of added failure tuples survive. Two exact surfaces
+refute the batch as stated. L573's roadmap attributes and adopts a
+“pool4 conditional-clear” absent from, and contrary to, pool 4's explicit
+whole-row ruling. M21-X gates only the five expected failure tuples: removing
+all 64,754 level-13 sites leaves 81,254 sites, the same failure set, and exit
+0. The repair shapes are to remove the false attribution and to gate the
+exact level inventory and totals
+`sites=146008, T=64711, H=81297, size_fail=5, wit_fail=0` in addition to the
+failure identities. The preserved lot-6 harness has eight adjudicating legs
+and eight planted controls under `harness/lot6_corner_rescope/`.
+
+The pooled docket is closed. The verdict-bearing report, preserved harnesses,
+and exact repair shapes are ready for attached audit and commissioner filing;
+no tier movement is asserted here.

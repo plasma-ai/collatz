@@ -74,6 +74,26 @@
   independent exact implementations, and disposable mutations supplied the
   evidence. The pool-4 report and every lot-6 re-scope surface remained
   unopened.
+- Frozen page/code paths read for lot 6:
+
+  - `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`, solely as
+    the line-anchored license being compared;
+  - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`,
+    `evidence/_index.md`, and `evidence/main.py`;
+  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md`;
+  - `math/g0_cycles/L574_corner_unit_interval_certificate/_index.md`,
+    `_proof.md`, `evidence/util/theorem_g.py`, and
+    `evidence/verify/report.md`;
+  - `math/g0_cycles/L618_depth_m_collapse_identity/_proof.md`;
+  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung.md`
+    and its `evidence/mixed_rung/` programs
+    `per_site_certificate.py`, `census.py`, `independent_audit.py`, and
+    `kill_tests.py`.
+
+  The narrow parent-to-pin diff was also computed from archived bytes at
+  `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf` and the mission pin. It was
+  used only to delimit the re-scope wave; neither working tree was read as
+  artifact evidence.
 - Frozen governing pages read for method only:
   `wiki/anatomy.md`, `helm/orders.md`, `wiki/nodes/verify.md`,
   `wiki/nodes/node_types.md`, `wiki/nodes/node_authoring.md`,
@@ -122,8 +142,11 @@
 7. **No integration.** No merge, pull, fetch, push, or checkout of another
    branch occurred. Parent movement was observed only through the sanctioned
    read-only ledger query.
-8. **Anchoring control.** The pool-4 first-cycle report was not read. No author
-   plan, memory, or sibling report informed this verdict.
+8. **Anchoring control.** The pool-4 first-cycle report was not read during
+   lots 1–5. Lot 6 then required that report as the frozen license under
+   judgment; it was read only from the mission-pin archive and only after the
+   earlier lots had been filed. No author plan, author memory, or sibling
+   narrative other than that expressly docketed report informed a verdict.
 9. **Current-stamp predecessor.** EXECUTE found a `77.4` record and partial
    lot-4 harness left by a dead predecessor. Its record stamp and file
    inventory were inspected only to identify the collision, then the whole
@@ -153,6 +176,22 @@
     `.fractal/**` produced the empty-input hash
     `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`; the corpus surface is
     untouched.
+12. **Lot-6 isolation continuation and final sweep.** Its opening and closing
+    passive inbox listings each printed `0 unread (0 total)` and `[]`; its
+    subscription queries printed `[]`. Nothing was opened and no subscription
+    was added. The merge-base remained
+    `af14b43655ed4bcb77f5093f0f2a4a09d7467dcf`, with no `MERGE_HEAD` and no
+    branch merge commit. The prior execute surface was archived intact under
+    `tmp/execute/prev/77.5_before_77.6/`; all lot-6 comparisons, author runs,
+    mutations, audit legs, and controls were recreated. The sole live
+    substantive read was
+    `git show main.collatz.g0:math/lemmas.md`, at parent tip
+    `1a6475f4f402b8044b5a38bc4a40260f64daa56f`; its saved bytes have SHA-256
+    `322cb92fb07db62851c9132e2c8a29c27411502f78cd47e99b14ad2bdd72f66b`.
+    No merge, pull, fetch, push, cross-branch checkout, or upstream working-tree
+    read occurred. The closing corpus diff and untracked-file query printed no
+    path outside this node, the pin marker still matched the mission commit,
+    and no launched evidence or harness process remained.
 
 ## Lot 1 — L619 corner-prefix budget exclusion (second cycle)
 
@@ -1438,47 +1477,280 @@ wrapper actually runs.
 
 ### (a) Claim restated
 
-PENDING — not read in this pass. The pool-4 report remains unread.
+This lot is a narrow fidelity claim, not a new audit of the mathematical
+wholes. Relative to pool 4's frozen report, the 2.11 wave claims to have made
+exactly these licensed changes:
+
+1. L575 replaces the false verbatim \(3x-1\) transport by the mirrored laws
+   \(a_i=1\iff x_i\equiv1\pmod4\) and \(v_2(x-1)\), retains the \(5\to7\to5\)
+   witness, and corrects the advertised battery from \(15+12\) to
+   \(15+13=28\), without moving the frontmatter proposition.
+2. L573 declares that its candidate-relevance clause is conditional on L575
+   at the required standing, while the fixed-cell nonintegrality theorem
+   consumes no such premise. It must not attribute a broader adjudication to
+   pool 4.
+3. L574 fences the depth-two staircase at \(J=91\), warns that a general
+   \(J\) needs a \(J-2\)-dependent budget, retains the exact counterexample to
+   the unfenced sentence, corrects `theorem_g.py` to its positive-\(\Delta\)
+   domain, and brackets rather than rewrites the old 34-row report sentence
+   with the actual 44-row count.
+4. L618 says that two preserved implementations cover all four clauses,
+   retaining exact rational elimination only as a methodologically distinct
+   cross-check.
+5. M21-X replaces the absent exit gate by a gate recognizing the documented
+   five base-level size failures and no others, and `mixed_rung.md` describes
+   the resulting exit contract. The license requires the acceptance condition
+   to carry the dossier's exact advertised totals, not merely the names of the
+   five failures.
+
+A passing lot would require every item above, no omitted repair, and no
+re-scope broader than pool 4's words.
 
 ### (b) Item-by-item audit verdict
 
-PENDING.
+Per-surface license grades:
+
+| Frozen surface | Grade | Exact frozen witness |
+| --- | --- | --- |
+| L575 twin duty and counts | **EXACT MATCH** | `_index.md:135-140,195-207`; `evidence/main.py:18`; `evidence/_index.md:14` |
+| L573 declared L575 conditionality | **BROADER THAN LICENSE** | The statement annotation at `_index.md:55-70` is an exact match; the roadmap at `:219-225` additionally invents and adopts a pool-4 conditional-clear. |
+| L574 fence, sign domain, report correction | **EXACT MATCH** | `_index.md:59-66,206-222`; `_proof.md:134-137`; `evidence/util/theorem_g.py:14-18`; `evidence/verify/report.md:935-936` |
+| L618 implementation sentence | **EXACT MATCH** | `_proof.md:24-28` names two full implementations and a distinct cross-check. |
+| M21-X pinned-baseline source gate | **LICENSED DIRECTION, MISSED COVERAGE CONDITION** | `per_site_certificate.py:26-37,115-135` records the five real failures but accepts solely on `ALL_FAILS == EXPECTED_FAILS`. |
+| `mixed_rung.md` exit-contract sentence | **ACCURATE TO THE IMPLEMENTATION; OVERSTATES LICENSE-FIDELITY** | Lines 383–393 state the failure-set-equality contract for `per_site_certificate.py` — true of the frozen gate, which the level-deletion mutant still satisfies — but their "repaired per pool4 lot 6" provenance overstates: the gate described is strictly weaker than pool4's exhibited exact-advertised-totals control gate, and the level-deletion witness exhibits the gap. [Corrected at attached audit 77.6: the row previously read "BROADER THAN THE IMPLEMENTATION" with the witness "Lines 382–394 say the checker exits 0 iff all of its stated checks pass"; the frozen sentence splits the contract per program and states the failure-set iff for the per-site checker, so the defect is license-fidelity of the provenance clause, not prose-versus-implementation truth.] |
+
+The parent's replacement judgment is therefore graded **sound in direction but
+incomplete**. A blanket zero-failure gate would reject the true baseline, so
+pinning the five expected failures is necessary. It is not sufficient for the
+license's exact-total acceptance condition.
+
+Canonical modes:
+
+- **“Almost all” upgraded to “all”: not applicable.** No density or
+  almost-everywhere inference is made by this re-scope.
+- **Induction presupposing termination: not applicable.** No induction is a
+  premise of the fidelity claim.
+- **Probabilistic or averaging heuristic presented as proof: not
+  applicable.** Every lot-6 decision is textual, integer-exact, or an
+  exhaustive run over the stated finite inventory.
+- **Circular use of a Collatz-equivalent statement: not applicable.** This lot
+  compares repair surfaces with a report license; it does not close an orbit
+  theorem.
+- **Exceptional sets dropped from density arguments: not applicable.** No
+  density argument occurs.
+- **2-adic conjugacy misuse: survived on the repaired L575 surface.** The twin
+  law is expressly not verbatim and changes both \(x+1\) to \(x-1\) and
+  residue \(3\bmod4\) to \(1\bmod4\), with the \(5\to7\to5\) witness.
+- **Finite verification cited beyond base-case coverage: refuted on the M21-X
+  exit contract.** The source's enumerated range is \(3\le j\le13\), but the
+  acceptance predicate checks only the failure set. Deleting all of level 13
+  preserves that set and still exits 0.
+- **Relaxed or averaged convergence substituted for the orbit: not
+  applicable.** No convergence argument occurs.
+
+Named patterns:
+
+- **Model-class transport instead of entailment: not applicable.** No model
+  class is classified.
+- **Uniformity over an infinite family inferred from finite instances:
+  survived where in scope.** L574 now limits the 89-term staircase to
+  \(J=91\) and expressly demands a \(J-2\)-dependent budget in general.
+- **Consequence sentences are claim surfaces: refuted.** L573's roadmap
+  purports to adopt “pool4's own conditional-clear,” although that quoted
+  ruling is absent from the license and contradicts the license's explicit
+  whole-row verdict. M21-X's prose also overstates what its gate enforces.
+- **Sequence quantifiers carry inventory bounds: survived on L574, refuted on
+  the M21-X executable inventory.** The \(J=91\) fence is present in statement
+  and proof. By contrast, levels \(3,\ldots,13\) are part of the per-site
+  advertised inventory but are not acceptance-determining.
+- **Reproducibility notes are claims: refuted.** L575's 13-check correction,
+  L574's sign domain and bracketed 44-row correction, and L618's
+  two-implementation sentence match the license. The `mixed_rung.md:383-393`
+  note's "repaired per pool4 lot 6" provenance overstates: the failure-set
+  sentence is true of the frozen gate, but that gate accepts the
+  level-deletion witness which pool4's exhibited exact-totals gate rejects.
+  [Corrected at attached audit 77.6: this row previously said the "exits 0
+  iff" sentence itself fails under the level-deletion witness; it does not —
+  the witness kills the gate's license-completeness, not the sentence's
+  truth.]
+- **Verdict words spelled in full: survived.** Every adjudicating surface uses
+  `refuted-as-stated` or `refutation-failed` in full.
+- **Certified-bracket functions fail loudly: not applicable.** No capped
+  numerical enclosure is used to decide this lot.
+- **A harness leg with no failing input is decoration: survived.** Eight
+  planted controls each flip a distinct audit leg; the repaired-total control
+  specifically removes the dynamic M21-X refutation.
+
+The two neighbouring disciplines were also checked at their home rules. There
+is no orbit-ensemble statistic to deduplicate. The evidence-tests-its-own-
+clauses discipline bites exactly at M21-X: the advertised finite coverage is
+printed but is not enforced by the exit predicate.
 
 ### (c) Weakest steps re-derived
 
-PENDING.
+1. **What pool 4 actually licenses.** The report says the L575 twin transport
+   changes \(x+1\) to \(x-1\) and \(3\bmod4\) to \(1\bmod4\)
+   (`report.md:490-500`), records \(15+13=28\) (`:515-540`), calls L573's
+   candidate clause additional and conditional (`:638-643`), requires
+   \(J=91\) or a \(J-2\)-dependent budget for L574 (`:1016-1019`), counts only
+   two full L618 implementations (`:1356-1365`), and describes an M21-X
+   conditional gate requiring exact advertised totals, including the five
+   base failures (`:2270-2275`). These anchors were extracted before any
+   target-surface classification.
+2. **The four literal repair groups.** The L575 frontmatter statement block
+   has SHA-256
+   `0cb6d0806d3c933a968cdfb873e8e7cf3c08d0f9c88cd02bd17f890c299c9cc1`,
+   identical to the pre-wave block; only its roadmap/twin/count surfaces
+   changed. L574 contains the \(J=91\) fence in both statement and proof, the
+   positive-\(\Delta\) count \(2{,}014{,}585\) out of \(2{,}015{,}538\), and
+   the bracketed 44-row correction. L618 names exactly the author and pool-3
+   implementations while retaining rational elimination as a cross-check.
+   L573's statement correctly carries L575's provisional conditionality.
+3. **Why an exact failure set is not an exact census gate.** Let \(F\) be the
+   set of observed failure tuples and \(F_0\) the five documented base
+   failures. The frozen predicate accepts exactly when \(F=F_0\). This
+   implication detects added or missing failure tuples, but says nothing about
+   whether every advertised passing site was visited. Therefore it cannot
+   imply the claimed coverage totals without a separate inventory assertion.
 
 ### (d) Strongest attack and outcome
 
-PENDING.
+Two independent attacks succeeded.
+
+First, deleting the top advertised level by changing only
+
+```python
+for j in range(3, 14):
+```
+
+to `range(3, 13)` removes all 64,754 \(j=13\) sites. The mutant prints only
+81,254 certified sites, with \(T=37{,}756\) and \(H=43{,}498\), yet retains
+exactly the five expected base failures and exits 0. The pristine source
+prints 146,008 sites, \(T=64{,}711\), \(H=81{,}297\), five size failures and
+zero witness failures. Conversely, pool 4's analytic mutation
+`M = 1 if j == 7 else abs(D)` creates 104 new failures (109 total) and the
+new gate correctly exits 1. Thus the repair is real but incomplete: it prices
+failure identity, not finite-inventory completeness.
+
+Second, frozen
+`math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md:219-225`
+attributes to “pool4's own conditional-clear” the sentence beginning “if the
+commissioner classifies…”. That text occurs nowhere in the pool-4 report.
+Pool 4 instead states at its lines 893–908 that part (e) fails under both
+readings and that the only contract-compliant whole-row verdict is
+`refuted-as-stated`. L573's newly explicit conditional statement survived;
+the roadmap's provenance and adopted adjudication did not.
+
+The other strongest surface attacks failed: the L575 frontmatter hash did not
+move; every mirrored-law/count anchor was present; L574 carried all four
+licensed corrections; and L618 named exactly the two complete carriers.
 
 ### (e) Dependency check
 
-PENDING.
+The sanctioned live ledger snapshot, read from parent tip
+`1a6475f4f402b8044b5a38bc4a40260f64daa56f`, lists L372 as proved at tier 1
+and L573, L574, L575, and L618 as proved at tier 0; none of those rows is
+marked stale.
+
+This narrow fidelity lot does not consume the tier-0 mathematical assertions
+as proof premises. L575 is the expressly conditional target named on L573 and
+L574, while the pages themselves say its required standing is not yet met.
+L372, L573, L574, L575, and L618 identify the re-scoped surfaces; their
+content is not credited at candidate standing. The frozen pool-4 report is the
+mission-specified license, not a theorem premise. The pre-wave commit is used
+only for byte-diff scope. Accordingly, no batch-internal result is used to
+support another docket lot, and the two refutations above are direct
+license/exit-contract witnesses.
 
 ### Audit checklist
 
-PENDING.
+All eight canonical modes and all eight named patterns are explicitly
+adjudicated in (b), including not-applicable outcomes. The L575 mirrored
+transport, all repaired count statements, L573 conditional statement and
+roadmap attribution, L574 inventory/sign/report surfaces, L618 implementation
+inventory, M21-X prose/source equivalence, live dependencies, and the exact
+parent-to-pin scope were checked. The author programs `census.py`,
+`independent_audit.py`, and `kill_tests.py` were rerun and printed their clean
+advertised results. `per_site_certificate.py` and both bounded mutations were
+run with their full output read. No staged lot-6 check was silently dropped.
 
 ### Harness and legs
 
-PENDING.
+Preserved under
+`.fractal/main.collatz.g0.verify_corner_pool7/harness/lot6_corner_rescope/`:
+
+- `audit.py`, containing the report-license, L575, L573, L574, L618, M21-X
+  static, M21-X dynamic, and dependency legs;
+- `controls.py`, with one planted flip for each of the eight legs;
+- `rerun.sh`, `README.md`, and `requirements.lock`.
+
+The verifier's route differs from the repaired author surface in the
+verdict-bearing dimension: the author enumerates the complete range and then
+compares failure identities; the verifier removes an entire passing level and
+asks whether acceptance depends on coverage. Exact subprocess exits, integers,
+text anchors, and SHA-256 decide every leg; no floating point is used.
+
+Re-run from the repository root, with a fresh output directory:
+
+```sh
+NODE=.fractal/main.collatz.g0.verify_corner_pool7
+bash "$NODE/harness/extract.sh"
+git show main.collatz.g0:math/lemmas.md > /tmp/lot6_live_lemmas.md
+python3 -m venv /tmp/lot6_venv
+PYTHON=/tmp/lot6_venv/bin/python timeout 2400 \
+  bash "$NODE/harness/lot6_corner_rescope/rerun.sh" \
+  "$NODE/tmp/frozen" /tmp/lot6_live_lemmas.md /tmp/lot6_corner_rescope
+```
+
+The accepted full run printed all eight audit legs, the verdict below, all
+eight intended control flips, and `LOT6 CONTROLS: 8/8 FLIPPED`.
 
 ### Verdict
 
-PENDING.
+**refuted-as-stated.**
+
+L575's mirrored transport/count repairs, L573's statement conditionality,
+L574's four repairs, L618's two-carrier correction, and the M21-X gate's
+ability to reject added failure tuples survived. The batch nevertheless
+exceeds or misses its license at two exact surfaces:
+
+1. L573 attributes and adopts a conditional-clear that pool 4 did not make
+   and in fact expressly rejected as a whole-row verdict.
+2. M21-X accepts a 64,754-site coverage deletion because it gates only the
+   failure set, not the exact level/site/frame totals that pool 4 licensed.
+
+**Repair shapes.** Remove the false pool-4 quotation and adoption claim; state
+instead that pool 4 refuted the whole row while the fixed-cell fragment and
+new conditional statement survived, leaving any successor adjudication
+author-recorded pending a fresh whole-row pass. Strengthen
+`per_site_certificate.py` so acceptance also requires levels \(3,\ldots,13\)
+and exact totals
+`sites=146008, T=64711, H=81297, size_fail=5, wit_fail=0` (or an exact
+per-level table), then make `mixed_rung.md` describe that full gate.
 
 ## Verification ordering and batch-internal citations
 
-The binding order is lots 1 through 6. Lots 1 through 5 were audited in that
-order and none uses a later lot as support. Lot 2 does not credit lot 1 as a
+The binding order is lots 1 through 6, and all six were audited in that order;
+none uses a later lot as support. Lot 2 does not credit lot 1 as a
 passing premise: its narrow reading re-derives the needed block-boundary
 inequality from Lemma A, while its literal-dependency reading records lot 1's
 failed batch standing. Lot 3 consumes no batch-internal premise. Lot 4
 consumes only external L328 and does not credit an earlier docket lot. Lot 5
 re-derives the WR constants and determinant facts it cross-reads from lot 4;
-lot 4 is not credited as support. Lot 6 remains unread and unadjudicated. No
-batch-internal citation has been credited at candidate standing.
+lot 4 is not credited as support. Lot 6 compares its targets directly with
+the pool-4 license and credits none of lots 1–5. No batch-internal citation
+has been credited at candidate standing.
+
+## Pooled verdict summary
+
+| Dependency order | Lot | Verdict |
+| ---: | --- | --- |
+| 1 | L619 second cycle | **refuted-as-stated** |
+| 2 | cover-pricing walling brick | **refuted-as-stated** |
+| 3 | signed residual-carry first lemma | **refuted-as-stated** |
+| 4 | demand-set package | **refuted-as-stated** |
+| 5 | HR pair | **refuted-as-stated** |
+| 6 | corner re-scope batch | **refuted-as-stated** |
 
 ## Debts (staged-but-unrun checks, named exactly)
 
@@ -1494,6 +1766,8 @@ frozen engines, seven author controls, eight adjudicating legs, sixteen
 source/payload mutations, and twelve verifier controls were run and their
 printed outputs read. For lot 5, all four frozen engines, seven advertised
 author controls, six adjudicating legs, thirteen source mutations, and
-thirteen verifier controls were run and their printed outputs read. Lot 6 is
-the remaining mission docket, expressly outside this one-lot EXECUTE pass,
-not hidden check debt.
+thirteen verifier controls were run and their printed outputs read. For lot 6,
+the three auxiliary author programs, pristine per-site program, both per-site
+mutations, eight adjudicating legs, and all eight verifier controls were run
+and their printed outputs read. No docket lot or staged check remains hidden
+as debt.
