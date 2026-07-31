@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T01:24:26Z
+updated: 2026-07-31T09:59:35Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -30,6 +30,14 @@ S-unit killers and an exhaustive arbitrary-coset scan pin the two
 obligations any theorem must discharge: the near-critical
 hypothesis and the coset-inventory fiber.  Lead language throughout.
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/factor_aware_two_clause_repose/_index|factor_aware_two_clause_repose/]]: Open route: the surviving re-pose of the periodic-conductor order
+import after its displayed dominant-case inequality was refuted at
+exact census classes. Two clauses -- (FA-I) an arithmetic tail for
+r >= R(pi) with the exponent-share collapse conceded up front via a
+per-factor demand floor, and (FA-II) a certified finite-window
+decision for r < R(pi). Calibrated onsets; the sole open arithmetic
+content is the X_d cap. Lead language throughout.
+
 [[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/_index|structured_strata_closure/]]: Open route purifying Zone II to its rough core: deep smallness
 events with 2-3-smooth Bezout cofactor reduce, after chain dedup,
 to an exact dimension-2 product inequality whose proper subspaces
@@ -38,6 +46,15 @@ verified exhaustively at the base rungs, so the quantitative
 Subspace count caps the smooth stratum rung-uniformly with no
 order or factoring input.  Two named bridge obligations remain.
 Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient form
+onto SAT-searched exact-string rewriting termination certificates
+(Yolcu-Aaronson-Heule): encode the corner all-odd/low-lift quota
+system as nondeterministic exact rewriting, search matrix
+interpretations on the RESTRICTED systems. Stage (a) is
+machine-checked with an independent audit; the binary-only shortcut
+is impossible (bin(3^D) nonregular), so the next obligation is the
+mixed-base rule system plus a quota-counter interface.
 
 ***
 

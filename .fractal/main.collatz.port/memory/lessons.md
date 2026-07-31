@@ -67,6 +67,26 @@ updated: 2026-07-30T21:23:55Z
   at the filing pen (the hygiene state commits no outputs; in-place runs
   regenerate them untracked).
 
+- **Spine-coverage sentences: enumerate from the corpus list, never
+  retype it.** The same defect class fired twice in one iteration
+  window: the steward's C7 refuted the rigidity driver's "whole pinned
+  transport spine" claim (five rungs omitted), and the 61.5 attack's
+  fresh driver omitted (27,17),(46,29) from a hand-typed PINNED_SPINE
+  while its prose claimed "each pinned transport height" (C-1). Any
+  driver claiming spine coverage imports or byte-matches the spine list
+  carried by `keyhole_ladder_rigidity`'s evidence and prints one row
+  per covered cell; the prose coverage sentence is written FROM the
+  printed rows.
+- **A conjunct comparing a value to itself checks nothing.** The 61.5
+  attack's witness row computed `witness_readings` from a value already
+  constrained equal to the base in the same conjunction — a tautology
+  advertising an independent check it never performed (and a hard-coded
+  `predicate_split` literal beside it). Kin to the exit-binding lesson:
+  every advertised comparison must draw its two sides from independent
+  computations (e.g. rational readings computed from the fraction vs
+  seed readings from the residue), and planted mutations must cover the
+  repaired sites specifically.
+
 ## Merge intake can red gates PREPARE does not run
 
 The fleet display gate (`tools display-gate`, part of the standard

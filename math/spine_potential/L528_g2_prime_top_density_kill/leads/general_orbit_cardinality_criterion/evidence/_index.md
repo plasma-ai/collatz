@@ -1,18 +1,21 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence
 desc: |
-  Two stdlib exact-integer gates: main.py (the census leg — closed
+  Three stdlib exact-integer gates: main.py (the census leg — closed
   forms, the reduced-denominator law and ⟨3⟩-coset clause, the
   criterion and integer tail through period 8, exact decisions inside
-  the word fuse, three teeth; ~20 s) and extension_main.py (the
+  the word fuse, three teeth; ~20 s), extension_main.py (the
   extension leg — the float-free tail threshold, the period-11
   residual identified from scratch, bounded MITM decisions with zero
-  survivors, four teeth, a 600-state bridge agreement; ~2 s); exit 0
-  = green.
+  survivors, four teeth, a 600-state bridge agreement; ~2 s) and
+  t7_main.py (the (T7)+boundary leg — the phase-cover census
+  re-derived at periods 15–16, Lemma P1 on three instances plus a
+  prime-S layer hypothesis check, the full period-15 boundary row
+  through the exact coset-transversal branch; <1 s); exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-31T02:20:00Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-07-31T09:25:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence
@@ -25,9 +28,11 @@ updated: 2026-07-31T02:20:00Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence/main.py|main.py]]: the census leg — every assertion in order, exit 0 = all green
 (~20 s); legs (1)–(5) as listed in its docstring.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence/t7_main.py|t7_main.py]]: ...
+
 ***
 
-Two independent runnable legs, both standard library, exact integers
+Three independent runnable legs, all standard library, exact integers
 only, no third-party dependency.
 
 `main.py` (~20 s): **(1)** the window closed forms — `|Q_π| = 2^Δ`
@@ -63,6 +68,28 @@ exact division and walk depth ≥ 2 asserted on every walked hit;
 **(5)** a 600-state honest-forward-map bridge agreement at the
 period-11 class.
 
+`t7_main.py` (<1 s): **(1)** the (T7) phase-cover census at periods
+15 and 16, re-derived from scratch — necklace enumeration of the
+primitive supercritical cyclic classes (depth-2 position
+combinations, cross-checked against the Möbius primitive-necklace
+formula), `C_π/G/M_π` from the standing closed forms, certified
+multiplicative orders (factorization by trial division plus
+deterministic Miller–Rabin, verified by multiply-back; each order
+certified by pow-check plus prime-divisor minimality), the
+stabilised-`r` covering check at every `0 ≤ r ≤ 1 + v_3(S)` —
+asserting 129 classes/116 phase-killed at L = 15 and 155/19 at
+L = 16; **(2)** Lemma P1 on three recorded instances (every
+hypothesis re-verified, then the conclusion
+`3^((p-1)/ℓ^e) ≡ 1 (mod p)`) plus the T7-prime hypothesis on the
+full prime-`S` layer L = 15, K = 11 (`S = 41`, 91 classes: no
+`p ≡ 1 (mod 41)` divides any `M_π`, `41²` divides none,
+`gcd(41, ord_{M_π}(2)) = 1` on all); **(3)** the period-15 boundary
+row in full — the three-branch decision procedure over all 129
+classes, asserting patterns=1935, classes=129, phase=116,
+finite-r=756, criterion=506, exact=250, orbits=4176, the HNF index
+identity at every exact pair, every orbit walked to escape and
+re-walked from a second anchor, zero survivors, zero unresolved.
+
 Printed output of a green `main.py` run, whole:
 
 ```
@@ -82,7 +109,22 @@ gate 5: bridge forward-map agreement 600/600 at L=11
 extension evidence: ALL GATES GREEN (5 gate groups)
 ```
 
-Exit code 0 for both. The full decision sweeps behind the theorem's
-§1 accounting (3084 + 901 + 168 pairs, 327,083,139,247 states, zero
-survivors) are the campaign scratch records' and are not re-run by
-these gates.
+Printed output of a green `t7_main.py` run, whole:
+
+```
+PASS leg 1: (T7) census L=15: classes=129 phase_killed=116 (patterns=1935, Moebius cross-check OK)
+PASS leg 1: (T7) census L=16: classes=155 phase_killed=19 (patterns=2480, Moebius cross-check OK)
+PASS leg 2: Lemma P1 at p=1971023 l^e=19 S=38 Delta=25: hypotheses re-verified, 3^((p-1)/19) == 1 (mod p)
+PASS leg 2: Lemma P1 at p=458651 l^e=5 S=30 Delta=19: hypotheses re-verified, 3^((p-1)/5) == 1 (mod p)
+PASS leg 2: Lemma P1 at p=59783440459 l^e=7 S=35 Delta=23: hypotheses re-verified, 3^((p-1)/7) == 1 (mod p)
+PASS leg 2: T7-prime layer L=15 K=11 S=41: 91 classes, no p == 1 (mod 41) in any M_pi, 41^2 in none, gcd(41, ord_M(2)) = 1 on all -- g_r = 1 at every r
+PASS leg 3: period-15 boundary row: patterns=1935 classes=129 phase=116 finite_r=756 criterion=506 exact=250 orbits=4176 max_escape_depth=1 second_anchor_rechecks=4176 survivors=0 unresolved=0
+t7 evidence: ALL GATES GREEN (3 legs)
+```
+
+Exit code 0 for all three. The full decision sweeps behind the
+theorem's §1 accounting (3084 + 901 + 168 pairs and 327,083,139,247
+states for periods ≤ 14; the period-15–32 table and the twin-coset
+re-runs) are the campaign scratch records' — heavy-compute
+verification chains awaiting the independent verify cycle — and are
+not re-run by these gates.

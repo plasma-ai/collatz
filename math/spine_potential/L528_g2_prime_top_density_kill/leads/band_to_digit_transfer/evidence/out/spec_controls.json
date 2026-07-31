@@ -24,5 +24,27 @@
   "mutation": {
     "claim": "the plus seed -1 also satisfies the twin recurrence",
     "status": "FIRED"
+  },
+  "cap_reconciliation": {
+    "every_K_mutation": {
+      "gamma": "1/4",
+      "h": 1,
+      "K": 1,
+      "p_K": 2,
+      "phi_p_fourth_power": 64,
+      "threshold_fourth_power": 256
+    },
+    "strict_boundary": {
+      "phi_p": 4,
+      "threshold": 4
+    },
+    "survivor": "eventual finite localization only"
+  },
+  "memberwise_transport_control": {
+    "period": "10110110110",
+    "ones": 7,
+    "length": 11,
+    "positive_drift": true,
+    "subword_complexity_upper_bound": 11
   }
 }

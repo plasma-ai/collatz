@@ -16,10 +16,13 @@ odds-first completion; (e) the cap transfer B_k <= B_{A'} - R_min re-derived
 as an identity of the enumeration, plus the trivial shortcut cycle closure
 B_A = (x+1)Delta/3^K on 1 <-> 2 repeated 15 times; (f) the minimality
 residue: every odd x == 1 (mod 4), 1 < x < 2^20, has T^2(x) = (3x+1)/4 < x;
-(g) the landing-time fact of the conditional branch: on every enumerated
-word, all times strictly between the last prefix odd step and k are even
-steps, so the f-th Syracuse landing time is >= k. Deterministic, stdlib
-only; exit 0 iff every check passes. Runtime ~10 s.
+(g) the landing-time dictionary of the conditional branch: on every T-orbit
+from odd starts below 2^12 to depth 14, the Syracuse landing schedule
+computed independently from the odd map (t_1 = 0, t_{j+1} = t_j +
+v_2(3 y_j + 1), never reading the parity word) coincides exactly with the
+word's one-positions, so a prefix of length k with f odd steps has its
+(f+1)-th landing at time >= k. Deterministic, stdlib only; exit 0 iff
+every check passes. Runtime ~10 s.
 """
 
 import json
@@ -136,24 +139,48 @@ for L in range(2, LMAX + 1):
             # transfer: B_k <= B_A - R_min  (same inequality, recorded separately)
             if Bs[k] > BA - rmin:
                 bad_transfer += 1
-        # (g) landing-time fact: after the last odd step of any prefix, the
-        # remaining prefix times are even steps by definition of the word --
-        # verify the f-th landing (first odd step at or after k... i.e. next
-        # odd value) cannot occur before k: equivalent to "no odd step in the
-        # word between the last prefix odd step and time k", true by reading
-        # the word; check it mechanically for every prefix:
-        for k in range(1, Ap + 1):
-            if fs[k] > 0:
-                last_odd = max(i for i in range(k) if word[i] == 1)
-                if any(word[i] == 1 for i in range(last_odd + 1, k)):
-                    bad_landing += 1
 check("(f,b) integer maintenance equals exact budget on all words <= 14",
       bad_rec == 0, f"{n_words} words")
 check("adjacent-swap tail lower bound holds at every prefix",
       bad_tail == 0, f"{n_prefix} prefixes, {tail_eq} equality cases")
 check("transfer B_k <= B_A - R_min at every prefix", bad_transfer == 0)
-check("landing-time fact: no odd step between last prefix odd and k",
-      bad_landing == 0)
+
+# --- (g) the landing-time dictionary on actual orbits ---------------------------
+# Two independent computations per odd start x < 2^12, depth 14: the T-orbit
+# parity word (via t_step), and the Syracuse landing schedule t_1 = 0,
+# t_{j+1} = t_j + v_2(3 y_j + 1) from the odd map, never reading the word.
+# The schedule's entries below k must be exactly the word's one-positions,
+# so a prefix with f odd steps has its (f+1)-th landing at time >= k.
+GDEPTH = 14
+n_orbit_prefix = 0
+for n in range(1, 2**12, 2):
+    x = n
+    word = []
+    for _ in range(GDEPTH):
+        word.append(x % 2)
+        x = t_step(x)
+    ones = [i for i, bit in enumerate(word) if bit == 1]
+    # independent landing schedule from the odd Syracuse map
+    sched, t, y = [], 0, n
+    while t < GDEPTH:
+        sched.append(t)
+        v = 3 * y + 1
+        e = 0
+        while v % 2 == 0:
+            v //= 2
+            e += 1
+        y = v
+        t += e
+    if sched != ones:
+        bad_landing += 1
+    for k in range(1, GDEPTH + 1):
+        n_orbit_prefix += 1
+        f = sum(word[:k])
+        if len(sched) > f and sched[f] < k:
+            bad_landing += 1
+check("landing-time dictionary: odd-map schedule == word one-positions, "
+      "(f+1)-th landing >= k at every prefix",
+      bad_landing == 0, f"{n_orbit_prefix} orbit prefixes")
 # equality attained by odds-first completions: check the witness family
 ok_wit = True
 for Kp in range(1, 6):

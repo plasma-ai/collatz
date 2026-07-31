@@ -1,0 +1,22 @@
+{
+  "baseline_k_cap": 200000,
+  "bounded_b_max": 32,
+  "chain_rule": "whole_window_indexed_doubling_segment_choose_least_y_then_t",
+  "joint_signed_point_budget": 120000000,
+  "known_identity": {
+    "A": 8,
+    "A_prev": 5,
+    "K": 5,
+    "K_prev": 3,
+    "b": 0,
+    "s": 1,
+    "sign": -1,
+    "t": 3,
+    "y": 1
+  },
+  "large_conductor_alert_bits": 128,
+  "per_sign": true,
+  "planted_small_events": [],
+  "small_threshold": 18446744073709551616,
+  "window_extra_bits": 17
+}

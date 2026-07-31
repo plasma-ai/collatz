@@ -253,3 +253,9 @@ census slice and the named witnesses this page's claims lean on.
   surviving target is finite-flavoured — the whole-history demand's one
   open link — rather than "consume the eventually-always quantifier" in
   the abstract.
+- The demand this page prices is certified and measured on
+  [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
+  (THEOREM FC, the placement and density laws, the exhaustive frontier —
+  Proposition Δ's marginal law is consumed there at tier 0) and carried
+  to the constructed frontier through threshold 25 on
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]].

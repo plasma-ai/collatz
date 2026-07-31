@@ -87,7 +87,18 @@ instrument on L527: the shortest conceivable storage path is class-splitting —
 identify a structural coding/recurrence certificate, prove the cap there, move
 the residual — and a universal inequality from DIV\*∩H1 alone is not a route;
 the polynomial-complexity stratum, which contains every filed corridor member
-below the coded class, can never carry one.
+below the coded class, can never carry one. TERMINAL FORM (the fatness program's
+closure, `full_entropy_corridor` + `corridor_family_dimension`, tier 0): the
+class reaches the full shift (a member whose factor language is everything,
+`p_w(K) = 2^K`, entropy exactly 1, cap satisfied at polynomial height), so
+instruments reading factor-language data alone are provably blind; the metric
+side carries the first quantitative ceilings (cumulative ones-density ≥ log₃2
+sharp; class dimension ≤ H(log₃2) < 1, floor 0.1845 on the equal-composition
+family) — pinned, never empty. Only the realization layer (L601's integrality of
+ν(w)) distinguishes the enemy class from the free shift; no further fatness
+theorem exists to buy. The forward exception: positive structural H1 laws (the
+re-anchor law — every zero sees a run of length L within 3/2·L, upper density ≥
+2/5, both constants optimal) composed against the integrality layer.
 
 G2′ (bounded-depth divergence): the deepest corpus and the campaign's live
 front. The repaired board is L565 (KS-mass composite), L566 (CARRY four-gap),

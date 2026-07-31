@@ -215,14 +215,20 @@ the open act; no independent tier is asserted.
   strict batch rule. RE-SCOPED at 2.11 REVIEW (071D1582): the
   clause now declares its L575 conditionality explicitly in the
   statement — a scope annotation, not a math change; the
-  unconditional fixed-cell theorem is untouched. Adjudication call,
-  on the record: pool4's own conditional-clear ("if the commissioner
-  classifies L575's false utility sentence outside the row being
-  graded, the conditional batch reading would clear") is ADOPTED —
-  L575's twin-duty/check-count surfaces were documentation defects
-  outside L573's consumed content (the fence laws themselves
-  survived lot 1), so L573's mathematics stands whole with the
-  declared conditionality.
+  unconditional fixed-cell theorem is untouched. Pool4's ruling on
+  the record (report lines ~893–908, corrected here at 2.14 after
+  pool7 lot 6 found the prior paraphrase invented): the batch rule
+  is ROW-level, never fragment-level, so the only contract-compliant
+  whole-row verdict was refuted-as-stated even though the verifier
+  independently reproduced the exact L575 fence/caps this row
+  consumes and recorded that lot 1's refutations (twin-duty
+  sentence, stale check-count prose) "do not mathematically falsify"
+  them. The 2.11 re-scope answers exactly that ruling: the clause
+  now rides L575's stated hypotheses and provisional standing
+  explicitly, and no conditional-clear is claimed from pool4 —
+  the whole-row verdict stands as filed, with the surviving
+  fixed-cell fragment and the re-scoped clause the row's honest
+  content.
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family
   clears the repaired fence first.

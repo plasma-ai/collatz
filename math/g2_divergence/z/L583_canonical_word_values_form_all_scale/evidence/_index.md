@@ -26,8 +26,8 @@ updated: 2026-07-30T22:06:04Z
 
 [[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/main.py|main.py]]: ...
 
-[[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/out/_index|out/]]: Machine-written battery output (results.json), regenerated on
-every run of evidence/main.py. Committed for inspection only;
+`output/`: machine-written battery output (`results.json`), regenerated
+on every run of evidence/main.py. Regenerate-on-demand, untracked;
 carries zero evidentiary weight -- verify by re-running.
 
 [[g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/plateau_all_rungs.py|plateau_all_rungs.py]]: ...

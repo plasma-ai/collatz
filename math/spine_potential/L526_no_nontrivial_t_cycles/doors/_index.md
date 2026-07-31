@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T03:39:09Z
+updated: 2026-07-31T09:14:19Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -36,6 +36,13 @@ run-length family is pinned at exactly m >= 92 at the cell
 (deficit 23.85 bits to m >= 93 against the L2(c)-forced floor),
 so the residue half's budget is entirely on the closure
 congruence.
+The fifth amendment decides the S-degree-<=2 carry-form class
+(degree_two_carry_forms): no conditioning granularity yields a
+mechanism -- universal forms are closure x linear, fixed and
+locally-adaptive partitions reduce to pivot realizability of the
+linear closure form or freeze, and word-measurable conditioning is
+predicate-complete (degenerate) -- so the residue demand re-prices
+to a proved small-residue containment for the linear closure form.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

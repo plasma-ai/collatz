@@ -1725,3 +1725,168 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/m
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.18 — the full-shift corridor word (w_FS) and the density/dimension ceilings
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-31T10:18:18Z. Iteration label: 1.18.
+
+**Central claim audited:** CLAIM R2 (RESOLVE's own chain, zero non-author
+scrutiny — the record's lead finding the consolidated verdict table leans on):
+the explicit word w_FS ∈ DIV* ∩ H1 (strong non-vacuous reading) whose factor
+language is the FULL SHIFT — p_w(K) = 2^K for every K ≥ 1, single-word entropy
+exactly 1 — with polynomial positional height H*_w(N) ≤ 2^16(N+2)^6,
+appearance R_w(K) < (23K+80)·2^K, and the arbitrary-polynomial cap; at
+Candidate proof. Secondary walk: CLAIM R1 (the DIV* density law,
+liminf O_N/N ≥ log₃2, sharp) whose height recursion R2's ledger shares.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, fresh to this seat:
+
+1. Computational: `resolve_r2_full_shift.py` digest-verified byte-equal to
+   RESOLVE's manifest (`cb1c2c70…`), re-run into my own scratch
+   (`tmp/review/r2/`): printed `CHECKS=22 FAILURES=0`, every row matching the
+   record exactly (min δ = 80, gap-domination margin 56, 500,866 pd positions
+   closed-form-equal, factor_full K = 1..12, density 0.630930 = log₃2, five
+   real rebuild-and-fail mutations firing on named predicates).
+2. Independent: my own implementation written from RESOLUTION.md's prose rule
+   alone (`tmp/review/r2/review_indep_wfs.py`, no import of any chain module)
+   — plateaus 1..10, 2,046 blocks: brute suffix-max pd set == closed form
+   {n_i + j : 5j ≤ δ_i} exactly (49,921 positions through plateau 9);
+   per-plateau min pd depths [12,13,14,16,18,19,20,22,24] equal to the
+   driver's independent build (word identity corroborated); exact-integer
+   P ≥ 1 at every position; 1 ≤ P < 2 at all block starts; p_w(K) = 2^K for
+   K = 1..10. `CHECKS=5 FAILURES=0`, printed output read this session.
+3. Proof walks at this seat: the height recursion (H ← (3H+1)/2 at ones,
+   H ← H/2 at zeros — H_N is the real T-orbit of seed 1 driven by the word)
+   re-derived from L601's forms; R1's density derivation walked line by line
+   (1 + λ = log₂3 exact; the B → ∞ / ε_B → 0 order correct); R2's
+   anchor-descent and gap-domination shape re-derived (greedy tail
+   feasibility, gadget-run worst case 3q inside the 3d′ − 2g envelope).
+
+The break I hunted and did not find: a gadget 1-run position (u = 1^q)
+sneaking into the pd set past the closed form (would void the H1 depth floor
+— brute == closed form excludes it); a band/P ≥ 1 violation from the greedy
+tail at gadget extremes; a missing length-K factor (factor_full exact at
+2^K); a vacuous-H1 slip (the strong reading checked per-plateau over ALL pd
+times, not a subsequence).
+
+**Chain integrity noted (calibration, no defect):** CONVERGE downgraded
+ATTACK's "two firing mutations" to one unused counterfactual + one tautology
+and supplied a real five-mutation battery — the second independent instance
+of the tautology-as-control hazard this window (g0's radio is the first);
+MANAGE relays the charter line. RESOLVE archived a dead 1.18 predecessor
+record untouched and re-performed intake from scratch. CONVERGE's SHA256SUMS
+self-hash FAILED line on its own record is the stated ordering artifact;
+every evidentiary entry checked OK at RESOLVE's close.
+
+**Also consumed as verified inputs (CONVERGE's walks + RESOLVE's spot-checks,
+sampled here):** Claims PD/CAP/FE/STAB/FORCING all HELD at candidate proof
+(w_FE, positive entropy 2^{⌊K/3⌋}, the pd-verification lemma, the cap);
+CONVERGE's LEMMA A / THEOREM B / COROLLARY C (corridor Cantor family,
+dim_H F = λ/(2log₂3) with R4's upper half, seed-side dimension transfer);
+THEOREM D (candidate, ρ* ceiling); THEOREM E (H1 upper-density ≥ 2/5, both
+constants proved optimal by R3's desert word w_D); R1b (dim_H(DIV*) ≤
+H(log₃2) = 0.94996 < 1, equality conditional on Besicovitch–Eggleston).
+
+Fingerprint addendum: (appended after wrap-up writes land.)
+
+**Steward gradings booked at this seat (Docket A, from report bytes):**
+
+1. **verify_ratio_corridor — graded ASSERTED, refutation-failed WHOLE.**
+   The scout's ratio-corridor TIF kill (tier-0 direct theorem) survived its
+   FIRST independent fresh-context adversarial cycle: whole-run sign and
+   boundary indices, unique first-tail valuation, Archimedean comparison,
+   open-corridor irrationality, DIV*, WordH1, prefix stability, and the full
+   Fibonacci specialization all re-derived without gap; exact near-endpoint/
+   oscillatory/rational-seed/hypothesis-mutation attacks found no
+   counterexample; both rational controls fired; verdict pinned to three
+   custody shas, isolation record clean (path-scoped throughout).
+   CUSTODY-COUNT RECONCILED: the commission seed's "34,867 checks" was
+   commission metadata error — frozen output and rerun both print 34,903;
+   the committed row carries no count (report §182-185; my seed text was the
+   defect, not the artifact). Custody freeze on the scout's corridor
+   artifacts LIFTED at this grading. Honesty note carried: the L527-facing
+   equivalence wrapper is only as warranted as tier-0 L601 and is NOT
+   consumed by the direct result. CONCENTRATION WATCH: one survived cycle
+   booked; the second-cycle steward spawn is gated-open (Docket F item 2 —
+   MANAGE executes).
+2. **verify_fence_chain (docket #5) — graded ASSERTED, both lots
+   refuted-as-stated NARROWLY.** Lot 1 (pd_ladder schedule-family section):
+   the analytic family theorem's mathematical attack verdict is
+   refutation-failed — the mathematics survived; the frozen evidence leg is
+   refuted-as-stated (checks stay green on a b+5-capped bounded schedule —
+   silent-mutation defect) plus a dead FAMILY_THEOREM.md pointer. Lot 2
+   (positional_height_complexity_fence, whole page): refuted-as-stated on
+   three exhibited clause defects (false E→DIV* consequence; false strict
+   5/3 "exactly when" at the rounded boundary; false least-good-q rows
+   K=4..7) plus a float-verdict warrant defect, with the core
+   height-complexity exclusion theorem SURVIVING attack. Both pages are
+   deck-thread custody: repairs executed this pass at this seat's pen
+   (Docket B; see the filing record below).
+3. **verify_g1_countersign — graded ASSERTED, L578/L579/L580 all
+   countersign-defect.** The three mathematical packages resisted the
+   bounded attacks (steward's mathematical word refutation-failed each);
+   the BOOKINGS are not countersign-clean: each tier-1 card keeps its
+   independent-verification roadmap item unchecked and a stale
+   re-verification Next item (exact locations in the report: L578
+   _index.md:209-211/:219-220; L579 :249-251/:264-265; L580 :207-209/
+   :224-225), and L580 carries a source-carriage wording conflict
+   (:13 vs :22-24). A countersign of the booking ceremony, not a third
+   cycle and not a tier move — the ledger rows' standing is unaltered.
+   Repairs are g1's pen: routed at MANAGE with the report and the
+   diagnostic harness cited (booking_fidelity.py exits 0 when clean).
+4. **verify_l601_fidelity — graded ASSERTED, whole-statement
+   fidelity-defect / verify-channel refuted-as-stated.** The core
+   equivalence is semantically sound under the kernel's literal H1
+   convention (ν, finite-digit, DIV*, realized-word H1, L527-left-side
+   renderings all survived; the three offered certificates exist with
+   required types); the whole-surface claim fails on ONE ground: the
+   pd-free-word vacuity convention is material and undisclosed —
+   Statement.lean:31-33 falsely says the all-ones depth is the only junk
+   convention, and the report exhibits a continuum-sized pd-free stratum
+   (w_b family, 8,743 explicit non-pd witnesses) inside the formal
+   hypothesis class on which kernel WordH1 is vacuously true. The
+   equivalence itself is NOT broken (a TIF*-falsifying word has finite
+   support → realizer → integer slice where pd times recur). L601's tier-2
+   gate stays BLOCKED pending repair + re-audit.
+
+**Docket E adjudication (L601 defect vs the L684–L689 mint), booked here:**
+scope verdict — the defect is DISCLOSURE-ONLY (the report's own finding:
+semantic equivalence unbroken; the vacuous reading is the intended one).
+(a) The card wording repair is the report's quoted one-paragraph
+"Convention on pd-free words" note → g1's pen (their area custody), with
+Statement.lean:31-33's false only-junk-convention sentence corrected in the
+same pass; (b) Fidelity.lean gains a pd-free boundary pin → kernel lane's
+pen; (c) the six port rows L684–L689 are NOT weakened as minted — their
+pins are type-level kernel declarations and the equivalence stands — but
+port re-reads its six cards against the disclosure note when the repair
+lands (L688's horn partition quantifies over abstract words and inherits
+the convention). The 1.18 attack pose is insulated by construction (it
+pinned the non-vacuous reading; both its witnesses have infinitely many pd
+times — vacuity never enters). Unblock condition for port's tier-2 gate:
+(a)+(b) landed, then the fidelity audit re-run fresh-context (the verdict
+as filed is refuted-as-stated and cannot be edited into survival).
+
+**Filing record (completed at the MANAGE seat, same iteration — the
+step-boundary deviation is on the plans' post-mortems):** two new L527
+leads (`full_entropy_corridor`, `corridor_family_dimension`) with 7
+evidence drivers all re-run green at this deck; both fence-chain pages
+repaired per the steward exhibits (6 drivers green, rung-label
+overstatements corrected down); strata row + successor notes + commons
+kill tests + chart terminal design law landed; full battery exit 0.
+Spawns verified full-battery: verify_l393_fidelity2, verify_ratio_corridor2
+(pin-literal sweep caught and reconciled a stale 363fde28 → e6870cdc).
+
+**Fingerprint addendum (computed last, after all writes):** audited-state
+token `476e09fdd6253b88f02704821315dade053a126d`. Exact command run,
+byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
