@@ -5,17 +5,18 @@ desc: >
   flank: arc-sharing plus near/far-split counting extends the
   theta-bracket middle-row kill from theta* = 0.3027 to every
   theta < 1/2; candidate proof after two audit repairs, with the
-  certified evidence leg owed and the door-side scope priced.
+  certified mu-oracle swap and theta = 2/5 collision table delivered
+  exact and the door-side scope priced.
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-07-31T00:45:57Z
+updated: 2026-07-31T02:34:17Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/evidence/_index|evidence/]]: Audit artifacts of Theorem A-prime / Corollary B (exact 120,000-letter Stern-Brocot-certified record, exceptional-theta certificates, arc-transition legs) under util/; the certified mu-oracle swap and the theta = 2/5 collision-certificate table are the OWED completion.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/evidence/_index|evidence/]]: Audit artifacts of Theorem A-prime / Corollary B (exact 120,000-letter Stern-Brocot-certified record, exceptional-theta certificates, arc-transition legs) under util/, with the delivered certified mu-oracle swap, the theta = 2/5 collision-certificate table, and the certified corridor-count DP with its critical-width record.
 
 ***
 
@@ -56,10 +57,18 @@ In cells B/C it adds elementary effectivity to the twice-dead greedy
 lane only. It does NOT touch: face C (forced positive entropy ≥ 1/c —
 no polynomial bound exists there), cell D, the non-canonical middle-row
 bulk (entropy-rich at every locking width above the canonical strip —
-exact ballot-DP counts, rates ≥ 0.76 per letter at width ≥ 2, matching
-the tube certificate's 0.7861 upper bound from below, while the
-canonical width is locally forced, count 1), burst words, or the high
-row. Smallest honest open interval: θ = 1/2 exactly, where exponents
+exact ballot-DP counts at certified integer endpoints, all 45,580 sign
+classifications exact: counts > 2²²⁵ over L = 300 windows, certified
+rates 0.7639–0.8241 per letter at width ≥ 2, matching the tube
+certificate's 0.7861 upper bound from below, while the canonical width
+is locally forced, count exactly 1 in all four registered
+(θ, j₀) rows), burst words, or the high row. The width-λ pinning has
+measured finite-window margins: the four critical shrink widths at
+L = 300 are ≈ 0.0021, 0.0169, 0.0695, 0.0019 (exact rational
+enclosures in `evidence/util/corridor_critical_width.json`) — a
+sub-critical shrink such as 1/1000 leaves every count at one, and
+1/500 is the first tested decrement that removes a registered path.
+Smallest honest open interval: θ = 1/2 exactly, where exponents
 tie and constants decide.
 
 ## Door-side scope (priced, not hoped)
@@ -94,20 +103,37 @@ auditor's PDF check of the two quoted theorem shapes is owed.
 `evidence/util/` carries the audit artifacts (audit.md,
 corollary_chain_audit.md, exceptional_theta.py/json,
 arc_transition.py/json, probe.py, results.json — exact,
-CLI-re-runnable). **OWED (the leg's completion): the certified μ-oracle
-swap and the exact collision-certificate table at θ = 2/5** — the
-decisive artifact beyond the standing kill's provable reach; the same
-Stern–Brocot certified-endpoint machinery serves the corridor-entropy
-count above. Until that leg lands, the bound's exact-audit standing
-rests on the 16/16-row record in `evidence/util/results.json`.
+CLI-re-runnable) and the DELIVERED certified legs:
+
+- **The certified μ-oracle swap + θ = 2/5 collision-certificate
+  table** (`theta25_collision_probe.py`, verdict/table/log JSONs) —
+  the 60,000-letter ceiling-increment word regenerated under the
+  integer-power Stern–Brocot oracle (μ certificate width
+  1/347927230795; 359,970 exact ceiling comparisons; SHA-256 matches
+  the preserved audit record); all 700,060 far-pair certificates over
+  q ∈ {8, …, 1024}, XCAP = 200,000 resolved with zero uncertified
+  anchors and an empty exact-gap list; 138,094 pairs cross exactly
+  one integer and none more; the displayed Theorem A′ bound and the
+  +64 smoke bound hold at all eight q. Honest scope: an exact finite
+  -prefix record — the infinite collision lemma and any composed kill
+  are not claimed by this table.
+- **The certified corridor-count DP** (`corridor_certified_dp.py`,
+  verdict JSON) with its critical-width deepening
+  (`corridor_critical_width.py`/`.json`) — the cell-map counts above
+  at certified integer endpoints, with the width-λ finite-window
+  margins measured exactly. One registered-battery honesty note: the
+  pre-registered mutation "shrink λ by 1/1000 must destroy the
+  exact-one verdict" did NOT fire (1/1000 sits strictly below every
+  measured critical shrink), so the battery's registered predicate
+  failed as stated while both substantive count predictions
+  certified; the mutation was miscalibrated against finite-window
+  margins the deepening then measured.
 
 ## Posed sub-problems
 
-1. The certified μ-oracle swap + θ = 2/5 collision-certificate table
-   (pre-registered; minutes once the certified endpoints are wired).
-2. The θ = 1/2 endpoint (constants decide; one afternoon of exact
+1. The θ = 1/2 endpoint (constants decide; one afternoon of exact
    arithmetic).
-3. Fresh-context audit of Theorem A′/Corollary B as repaired (two-cycle
+2. Fresh-context audit of Theorem A′/Corollary B as repaired (two-cycle
    ceiling, then kernel target, per the standing verification policy).
 
 ## Lens

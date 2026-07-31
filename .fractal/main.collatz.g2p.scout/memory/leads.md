@@ -3173,3 +3173,198 @@ complexity-lane closure F1), 11 worth-a-note, 2 dead (Erdos-squeeze
 pose; K1-K5 recorded on the route page), 0 hollow agents; filing debt
 1-5 PAID; filing remainder named (korobov atlas section; F1 claim-level
 page). Ledger state: GRADED-WHOLE.
+
+### Probe-pass grades (P1–P5 queue executed WHOLE by the codex seat;
+### cross-checker verify_all.py 59/59 PASS, exit 0; all decisive
+### numbers below read from the per-item verdict artifacts at grading,
+### never from the seat's summary alone; additive marks/re-grades on
+### the transfer-flank-2 rows — no silent rewrites)
+
+Provenance: tmp/experiment/{P1_corridor_dp,P2_theta_collision,
+P3_bulk_operator,P5_f1_quantifier,P4_korobov_calibrator}/ while scratch
+survives; decisive artifacts FILED in-repo this pass (see filing record
+below) per the purge law. Seat behavior: per-item PRECOMMIT.md before
+output examination, frozen formulations, hard-guarded domains,
+v1-error artifacts retained with correction memos — the recorded
+practice held.
+
+- **corridor_entropy_fence (P1)** [mark, additive — probed;
+  evidence CERTIFIED, registered formulation falsified-as-probed]:
+  the exact-Fraction ballot DP re-ran at certified integer endpoints
+  (Stern–Brocot mu certificate width 1/347927230795, integer-power
+  orientation both sides; all 45,580 base sign classifications exact,
+  0 unresolved). BOTH substantive predictions held: all wide counts
+  > 2^225 (certified rates 0.7639–0.8241/letter, matching the tube
+  certificate 0.7861 from below), all four width-lambda counts
+  EXACTLY 1. Mutation battery split: endpoint-inflation fired
+  (first unresolved at theta=2/5, j0=1e4, l=6, a=6); the
+  lambda-1/1000 shrink did NOT flip (all four rows stayed exact-one,
+  minimum certified margins 0.00056–0.034) → registered_pass=false
+  AS REGISTERED. Deepening (frozen, 3,924 comparisons, all exact):
+  the four finite-window critical shrink intervals are
+  (0.00211..., 0.00211...), (0.01691..., 0.01691...),
+  (0.06945..., 0.06945...), (0.00192..., 0.00192...) — 1/1000 lies
+  strictly below every one; 1/500 destroys exactly one row. Verdict:
+  the mutation instantiation was miscalibrated (decrement below the
+  finite-window critical width), a probe-design death, not a fence
+  defect — the deepening MEASURED the width-lambda pinning's
+  finite-size margins, which is sharper evidence than the pass bit.
+  Grade WORTH A NOTE stands, evidence upgraded Decimal→certified.
+  refine: none owed on the idea; future mutation batteries calibrate
+  against measured critical widths. lens: unchanged (word-level
+  pricing, sign-free at level; carried record L260(T1) plus lane).
+  FILED: theta route evidence/util/ (certified DP + critical-width
+  record). consumed: pending.
+- **theta_bracket_halfrow_kill (P2)** [mark, additive — the OWED
+  evidence leg DELIVERED, probed-PASS]: registered_pass=true. The
+  certified mu-oracle swap + theta=2/5 collision-certificate table
+  landed at the registered domain (N=60,000-letter word, SHA-256
+  69c50f5a...45b0b matching the preserved audit hash; 359,970 exact
+  ceiling-oracle comparisons; q in {8..1024}, XCAP=200,000): all
+  700,060 pair certificates resolved, ZERO uncertified anchors,
+  exact-gap list EMPTY, 138,094 pairs cross exactly one integer,
+  none more; displayed Theorem-A' bound AND +64 smoke bound hold at
+  all eight q. Scope honest: finite-prefix record; the infinite
+  collision lemma and composed kill are NOT claimed. Posed
+  sub-problem 1 of the route is DONE; the OWED marker clears on the
+  page this pass. Grade WORTH A NODE stands (pending parent
+  adoption); remaining sub-problems: theta=1/2 endpoint;
+  fresh-context audit of A'/Corollary B (two-cycle ceiling then
+  kernel). lens: unchanged (R x Z_2; sign-site the envelope's
+  positive Mersenne carry; L260(T1) t2 consumed at firing). FILED:
+  route evidence/util/ + page prose updated. consumed: pending.
+- **fuel_functional_weld (P3)** [RE-GRADE, additive — cites the
+  worth-a-node entry above; REGISTERED KILL FIRED]: the
+  fuel-stratified 0/1 bulk operator L_K^bulk is DEAD AS POSED. The
+  (2,2,2,1) strict-EXACT channel's negative rational rail closes a
+  quota-admissible, wholly non-saturated plus-bulk cycle at EVERY
+  K=9..16: b-states -2465/139 → -907/139 → -1003/139 → -1111/139
+  (A-coordinate fixed point z* = -7256/139, returns exactly), plus
+  fuels v_2(b+1) = (1,8,5,2), quota credits (+2905,+2905,+2905,-7095)
+  → net +1620 per period with cyclic partial sums never below zero;
+  1,046,528 modular transitions certified (compatible b-lift, j=0,
+  odd child, phase update, full conductor-phase return; cycle length
+  2048 at conductor order 512; K=8 excluded only because fuel 8
+  saturates there). Every allowed edge has unit weight in the
+  report's literal 0/1 matrix, so lambda_K >= 1 for all K=9..16 —
+  registered predictions (i)(iii) FALSIFIED, kill exhibit first-class
+  per the registered condition. STRUCTURAL death, not numerical:
+  truncating v_2(b+1) excises only the b=-1 rail; every negative
+  rational strict-EXACT rail — the conductor carrier's OWN family —
+  survives the bulk quotient and rides forever (rationals never hit
+  the positivity cone the cap prices). WHAT DIED: the operator as
+  posed (saturation-excision on a fuel-truncated quotient — recorded
+  as a dead shape on the route page: K6). WHAT SURVIVES: the fuel
+  identities (all machine legs), the cone cap on canonical positive
+  integers, the periodic EXACT-closure, the reload re-pose (gap b),
+  and BOTH side legs: saturation ledger PASS (10,000 exact canonical
+  samples, every phi >= K entry within the (1.585 D_N - K)/3 + 4
+  bound, max consumption 93.75%; a v1 semantic error — counting
+  onward to rail termination — produced 122 phantom failures,
+  corrected with artifacts retained) and the (B2) census PASS.
+  refine: the genuine reformulation gap — a finite operator faithful
+  to positive canonical integers must encode the cone/conductor
+  exclusion of ALL negative periodic rails; no finite replacement
+  state space or normalized edge-weight law is currently defined.
+  Route grade after re-grade: the spectral leg (posed sub-problem 2)
+  RESOLVED NEGATIVE as posed; the route stays live on gaps a (mixed
+  -radix window symmetry, owner: shift page's staged successor) and
+  b (reload-frequency pricing, THE open gap) — WORTH A NOTE as a
+  route-state (the worth-a-node pose it carried is consumed by this
+  kill-or-confirm; the next node-shaped object here is the cone-aware
+  operator spec, not yet posable as a concrete child brief). lens:
+  unchanged; the kill itself is sign-legible — the killing rails are
+  NEGATIVE rationals, exactly the A_0 > 0 > z*_pi sign-site's other
+  side. FILED: route page spectral section rewritten + evidence/util/
+  (cycle_kill.py, cycle_exhibit.json, side_legs suite). consumed:
+  pending (parent should read the re-grade WITH the 23.13 grade).
+- **exact_channel_conductor_carrier (P3 census leg)** [mark, additive
+  — (B2) census probed-PASS, family SYSTEMATIC]: exhaustive census
+  over primitive supercritical patterns period <= 8: 76 primitive
+  words, 12 rotation classes, ALL 12 compliant, ZERO empty strict
+  channels — every class's unique negative rational fixed cycle
+  realizes exactly the demanded valuation trace. The K5 cheap-kill
+  branch (census-empty = channel dead outright) produced NO bricks in
+  this range; the negative-rail family is systematic, not an
+  accident of (2,2,2,1). This UPGRADES the carrier's structural
+  content (the family the bulk operator must cone-price is the
+  carrier's family, everywhere in range) and is the same fact that
+  killed the bulk operator as posed. Grade WORTH A NODE stands.
+  lens: unchanged (A_0 > 0 > z*_pi). FILED: census artifacts under
+  the route's evidence/util/. consumed: pending.
+- **complexity_lane_closure (P5, F1)** [mark, additive — verification
+  hour probed-PASS; filing remainder PAID]: the two-line equivalence
+  CONFIRMED at quantifier level by the fresh-context seat: with
+  R_Phi(w) = "a positive pairwise-distinct T-orbit realizes w and
+  obeys Phi", CAP (forall w: R_Phi(w) → exists K with
+  Phi(p_w(K)) < 2^K+2) ⟺ KILL (forall w: not R_Phi(w)): KILL→CAP
+  vacuously; CAP→KILL because the filed firing condition gives the
+  opposite weak inequality for EVERY K whenever R_Phi(w) holds, so
+  one K contradicts firing at that same K. NO some-K → infinitely
+  -many-K smuggle, NO some-K → all-K smuggle (verdict.json fields
+  false/false). L260(T1) proved tier 2 + L29(i) proved tier 1
+  consumed as stated (per live ledger). TWO filing corrections
+  carried onto the lead page: (a) use the direct inequality or
+  define Phi^{-1}(y) = min{n : Phi(n) >= y} (infinity if empty);
+  (b) "permanently closes the complexity lane" is ROUTE JUDGMENT,
+  not a logical corollary — a theorem on all words of a structural
+  stratum could be stronger than the kill and still be a proof
+  route; the filed page states the equivalence and prices the lane,
+  never the permanence slogan. Grade WORTH A NODE stands: posed
+  sub-problem now the independent adversarial audit cycle (per the
+  sponsor's two-cycle-then-kernel policy) + the door-brick adoption
+  (parent's pen, riding the digest). lens: routing theorem,
+  sign-free at its level; carried record L260(T1) plus lane. FILED:
+  leads/complexity_lane_closure/ on L528's ladder (claim-level lead
+  page per plan Part B.3b — a door-facing pricing brick, not an
+  L528 attack route, hence leads/ not routes/). consumed: pending.
+- **korobov_ceiling_atlas (P4)** [mark, additive — calibrator
+  probed; survived as bounded tables WITH a sharp scope finding;
+  filing remainder PAID]: K1 first-hit reproduction EXACT (all 20
+  rung/prime-power rows match the preserved hit/symmetric-hit/order
+  fields). Exact order closed on 4/8 S-unit rungs; sampled additive
+  -window onsets W*(D) = 3, 4, 175, 203 at D = 5, 13, 7153, 5077565.
+  ALL twelve 3^alpha rows have W* = 3 — STRUCTURALLY TRIVIAL: 2
+  generates the full unit group mod 3^alpha, so every 3 consecutive
+  additive residues contain exactly 2 units; the T(b,N;nu)-style
+  additive-window statistic is NOT the short-EXPONENT-segment
+  statistic the door needs — the calibrator sharply limits what the
+  onset can mean at the kernel family. All 12 proposed smooth
+  2^a3^b comparables INAPPLICABLE (gcd(2, 2^a 3^b) > 1; reduced
+  binary rationals have odd denominator 3^b, duplicating the
+  prime-power rows). 32 accessible-divisor order rows tabulated at
+  gamma in {0.1, 0.25, 0.5}; inaccessible cofactors explicitly
+  untested; both Korobov gamma editions stay flagged. All
+  enemy-direction calibration — no kill issues (by construction).
+  Grade WORTH A NOTE stands. FILED: atlas section + calibrator
+  evidence on routes/korobov_repetend_reformulation/; the 02-A
+  retrieval resolution folded into the route's rider. consumed:
+  pending.
+
+CUT-AT-PLAN rows this pass (plan 23.14 Part D, reasons never merits):
+fresh fan-out at any width (upstream unchanged; unconsumed grades);
+(H)/G-bridge flanks (parent: future lap, 89A69D23); Psi/family-cut
+(standing hold, F-A/F-B/F-C, outranked); windowed_coset_minima re-fan
+(graded ground, parent's pen); sawtooth (dead as probed, opt-in
+unmet); 23.9 pincer pair (routes crew's).
+
+FILING RECORD this pass: (1) theta route — OWED cleared, P2+P1
+evidence filed under evidence/util/, prose updated; (2)
+parity_quota_extinction route — spectral section rewritten to the
+fired kill with the exhibit, K6 dead shape added, census plus
+saturation plus cycle artifacts filed under evidence/util/; (3)
+routes/korobov_repetend_reformulation/ — ceiling-atlas section +
+calibrator evidence/ + rider resolution (remainder a PAID); (4)
+leads/complexity_lane_closure/ — claim-level lead page with the P5
+audit quoted and both filing corrections applied (remainder b PAID).
+Next-touch folds NOT taken this pass (slack spent on the four
+filings): funding_even_bank change-of-variables note; korobov x
+sampled_seed_digit x parity_transfer_law compose mark — both remain
+named.
+
+Iteration product summary: 0 new worth-a-node (probe pass, no
+fan-out), 1 registered kill FIRED (bulk operator dead as posed, with
+first-class exhibit), 2 OWED/registered evidence legs DELIVERED
+certified (P2 collision table; P1 certified corridor DP), 1
+equivalence audit PASS (F1), 1 calibrator with scope finding (P4),
+2 filing remainders PAID, 0 hollow items. Ledger state: GRADED-WHOLE.

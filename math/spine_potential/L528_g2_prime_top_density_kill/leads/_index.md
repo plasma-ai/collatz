@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T22:56:12Z
+updated: 2026-07-31T02:34:17Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -71,6 +71,8 @@ can cross arbitrary finite thresholds. Thus H2 forces no density,
 skipped-mass, run-length, or one-sided slope law at the depth/gap
 ledger level. Escape needs the cofactor, S-unit, or
 word-arithmetic lane; any bank consumer must spend the plus sign.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/complexity_lane_closure/_index|complexity_lane_closure/]]: Candidate pricing theorem (routing brick): a complexity cap on realized residual words below the firing threshold is equivalent to the stratum kill itself — vacuous-or-exclusion through the filed firing condition — so no complexity upper-bound engine serves the stabilization door's out-(ii) lane below the kill's own strength; quantifier audit clean, independent adversarial audit owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),

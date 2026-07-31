@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T00:44:42Z
+updated: 2026-07-31T02:34:17Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -165,7 +165,7 @@ the converse leak is confined by a pd agreement-cap inequality to
 logarithmic-rate accumulation, isolating the aperiodic pointwise
 kernel as the single residual. Lead language throughout.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact per-state extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its conductor-side EXACT-channel closure, the fuel-stratified spectral pose, and reload-frequency pricing as the single named open gap.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact per-state extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its conductor-side EXACT-channel closure, the fuel-stratified spectral pose dead as posed by a non-saturated negative-rail cycle exhibit, and reload-frequency pricing as the single named open gap.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary/]]: Open route: the two-line seam dictionary — checkpoint depth is the
 parity word's remaining-run-length functional — makes L527/L528's
@@ -208,7 +208,7 @@ depth d_N = d_0 (witness (1,2,1)). Transport vocabulary, not an
 instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified evidence leg owed and the door-side scope priced.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
 
 ***
 

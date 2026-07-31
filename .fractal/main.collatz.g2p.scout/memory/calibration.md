@@ -13,6 +13,26 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
+- FIFTH recording (NEWEST; price probe-first from this), five-item
+  queue (certified corridor DP + mutation battery + critical-width
+  deepening; certified theta collision table, 700,060 certificates;
+  bulk-operator cycle-kill search with 1M+ modular transitions +
+  saturation ledger + exhaustive period<=8 census; quantifier-audit
+  read; coset calibrator over 20 conductors): EXPERIMENT line $9.69 /
+  37.4 min wall — mid-band. Front line items: PREPARE 4.32 + SYNC 0.54
+  + PLAN 3.78 + SURVEY (no launch, verify only) 2.97 = $11.61 through
+  SURVEY. REVIEW (5 grades + 4 filings incl. 2 new pages + gates +
+  digest) ≈ $10-12. Whole shape ≈ $31-34 — the cheapest full-value
+  recording; a registered kill-or-confirm resolved (kill fired, with
+  exhibit), two OWED certified legs delivered, one audit passed, in
+  one pass. Seat behavior consistent: PRECOMMITs before output,
+  hard-guarded domains, v1 errors retained with correction memos,
+  cross-artifact checker (59 invariants) shipped. Probe-design lesson:
+  pre-registered mutation sizes must be calibrated against measured
+  finite-window margins (a 1/1000 shrink sat below every critical
+  width and failed the battery while both substantive predictions
+  certified) — register the margin measurement itself when in doubt.
+
 - FOURTH recording, three-item mint-hardening + dock-re-pose queue (a
   guard-boundary descent leg, an exhaustive twelve-rung floor scan
   through a 1040-bit conductor, and a three-candidate sign-sensitive

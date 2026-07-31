@@ -3,8 +3,9 @@ name: spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfro
 desc: >
   Audit artifacts of Theorem A-prime / Corollary B (exact 120,000-letter
   Stern-Brocot-certified record, exceptional-theta certificates,
-  arc-transition legs) under util/; the certified mu-oracle swap and
-  the theta = 2/5 collision-certificate table are the OWED completion.
+  arc-transition legs) under util/, with the delivered certified
+  mu-oracle swap, the theta = 2/5 collision-certificate table, and the
+  certified corridor-count DP with its critical-width record.
 tags: []
 sources: []
 created: 2026-07-31T00:44:42Z

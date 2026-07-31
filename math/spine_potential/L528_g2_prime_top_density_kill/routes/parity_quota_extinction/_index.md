@@ -4,18 +4,19 @@ desc: >
   The quota-tilted extinction route on the all-odd/parity coordinate:
   exact per-state extinction of the plus-lane all-odd subtree, the
   fuel functional v_2(b+1) with its conductor-side EXACT-channel
-  closure, the fuel-stratified spectral pose, and reload-frequency
+  closure, the fuel-stratified spectral pose dead as posed by a
+  non-saturated negative-rail cycle exhibit, and reload-frequency
   pricing as the single named open gap.
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-07-31T00:45:57Z
+updated: 2026-07-31T02:34:17Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/_index|evidence/]]: main.py re-verifies the fuel-functional coordinate laws exactly (fuel table, kappa table, composed fixed-point exhibit, cone cap; exit 0); util/ carries the quota-extinction census probe, its results, and the abstraction-rail obstruction record.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/_index|evidence/]]: main.py re-verifies the fuel-functional coordinate laws exactly (fuel table, kappa table, composed fixed-point exhibit, cone cap; exit 0); util/ carries the quota-extinction census probe and results, the abstraction-rail obstruction record, the bulk-operator cycle kill with its non-saturated negative-rail exhibit, the saturation ledger, and the exhaustive period <= 8 pattern census.
 
 ***
 
@@ -96,45 +97,88 @@ twin the same display vanishes exactly at the realized b = 1 ray
 π = (2,2,2,1), z\* = −7256/139, 139 = 3⁷ − 2¹¹, compliant valuation
 census (`evidence/main.py`). The per-pattern compliance census is the
 cheap decider: a pattern whose census empties has its strict channel
-dead outright. Ride length identifies with L568's zero-run dictionary
+dead outright — and the census is now exhaustive at period ≤ 8 with
+zero empty channels (12/12 rotation classes compliant; see the
+spectral section below), so the negative-rail family is systematic in
+this range. Ride length identifies with L568's zero-run dictionary
 currency at the composite conductor: the bridge gives the coupling its
 conductor-side carrier for the EXACT channel. Honest scope: this is the
 σ = 0 skeleton; the full pattern-sustaining sets need the mixed-radix
 window symmetry posed on the shift-coordinate page, and closing every
 periodic pattern says nothing about the aperiodic bulk (L260/L261).
 
-## The spectral pose (gap c) and the reload re-pose (gap b)
+## The spectral pose (gap c): dead as posed, by exhibit
 
 The bare mod-2^K transfer operator's plus-lane JSR ≥ 1 refutation
 (`evidence/util/abstraction_rail_obstruction.md`) lives entirely in the
-saturated class φ ≥ K (b ≡ −1 mod 2^K). Posed repair: the
+saturated class φ ≥ K (b ≡ −1 mod 2^K). The posed repair — the
 fuel-stratified, quota-tilted bulk operator L_K^bulk on states with
-τ = min(φ, K) < K, saturation surrendered as absorbing-alive and priced
-by the cone cap's exit law (non-spectral, reads the conductor exponent
-— tail data, not a fixed window; the three-shell channel consumed is
-integrality). Registered predictions: bulk growth rate < 1 on BOTH
-lanes, stabilizing in K — the sign lives in the saturation exit law
-(plus-saturation self-empties by the cap; twin-saturation contains the
-realized ray). If the bulk statement lands, all-odd quota survival
-forces syndetic RELOAD: deep 2-adic agreement of c with the rigid
-conductor-phase stream −j·9^{-1}·3^{D} (mod 2^k). Repeated reloads
-compose into pattern-sustaining conditions (killed above for periodic
-patterns); the aperiodic residue is a reload schedule of growing
-complexity. **The single named open gap: reload-frequency pricing** —
-an upper bound on the syndetic rate of deep phase-agreement events
-along adaptive quota words. The 160-row carrier's 3-bits-per-hop
-iteration cost is the reload budget's supply side; the exchange rate
-against the density budget's 0.18 slack is where the pricing must land.
+τ = min(φ, K) < K, saturation surrendered as absorbing-alive — is
+**dead as posed**, by first-class exhibit
+(`evidence/util/bulk_cycle_kill.py`,
+`evidence/util/bulk_cycle_exhibit.json`): the (2,2,2,1) strict-EXACT
+channel's negative rational rail closes a quota-admissible, wholly
+non-saturated plus-bulk cycle at every K = 9..16 — b-states
+−2465/139 → −907/139 → −1003/139 → −1111/139 (the composed fixed
+point z\* = −7256/139 returns exactly), plus fuels φ = (1, 8, 5, 2),
+quota credits (+2905, +2905, +2905, −7095) with net +1620 per period
+and cyclic partial sums never below zero; 1,046,528 modular
+transitions certified (compatible b-lift, phase update, full
+conductor-phase return; cycle length 2048 at conductor order 512;
+K = 8 escapes only because φ = 8 saturates there). Every allowed edge
+has unit weight in the operator's literal 0/1 matrix, so its growth
+rate is ≥ 1 at every K = 9..16. The death is structural, not
+numerical: truncating φ = v₂(b+1) excises only the b = −1 rail, and
+every negative rational strict-EXACT rail — exactly the conductor
+carrier family of the section above, systematic by the census below —
+survives the bulk quotient and rides forever, because a negative
+rational never spends the positivity the cone cap prices. What
+survives the kill: the fuel identities, the cone cap on canonical
+positive integers, the periodic EXACT-closure, and the saturated-class
+exit law (10,000 exact canonical samples all inside the
+(1.585·D − K)/3 + 4 bound, worst row at 93.75% of allowance;
+`evidence/util/saturation_ledger.json`, with a v1 counting-semantics
+correction retained at
+`evidence/util/v1_saturation_semantic_correction.md`). The honest
+reformulation gap: a finite operator faithful to positive canonical
+integers must encode the cone/conductor exclusion of ALL negative
+periodic rails — no finite replacement state space or normalized
+edge-weight law is currently defined; fuel truncation alone cannot do
+it.
+
+The period ≤ 8 compliance census is now exhaustive
+(`evidence/util/pattern_census.json`, `evidence/util/side_legs.py`):
+76 primitive supercritical words, 12 rotation classes, all 12
+compliant, zero empty strict channels — every class's unique negative
+rational fixed cycle realizes exactly the demanded valuation trace.
+The cheap per-pattern decider produced no dead channels in this range;
+the negative-rail family is systematic, not an accident of (2,2,2,1).
+
+## The reload re-pose (gap b)
+
+If a bulk-extinction statement in ANY repaired form lands, all-odd
+quota survival forces syndetic RELOAD: deep 2-adic agreement of c with
+the rigid conductor-phase stream −j·9^{-1}·3^{D} (mod 2^k). Repeated
+reloads compose into pattern-sustaining conditions (killed above for
+periodic patterns); the aperiodic residue is a reload schedule of
+growing complexity. **The single named open gap: reload-frequency
+pricing** — an upper bound on the syndetic rate of deep
+phase-agreement events along adaptive quota words. The 160-row
+carrier's 3-bits-per-hop iteration cost is the reload budget's supply
+side; the exchange rate against the density budget's 0.18 slack is
+where the pricing must land.
 
 ## Posed sub-problems
 
 1. The mixed-radix window symmetry at full composite conductors — the
    shift-coordinate page's staged pose; delivers the periodic-exclusion
    leg wholesale.
-2. The bulk-extinction spectral statement (L_K^bulk growth < 1, uniform
-   in K) — probe-first: power-iterate S_K for K = 8..16 with saturated
-   classes excised on both lanes; a plus-lane rate ≥ 1 with a recovered
-   non-saturated cycle kills the pose.
+2. The cone-aware bulk operator specification — a finite state space
+   and edge-weight law faithful to positive canonical integers that
+   excludes or prices every negative periodic rail (the exhibit above
+   is the specification's acceptance test: it must assign the
+   (2,2,2,1) rail no surviving mass). Open at the definition level;
+   the fuel-truncated 0/1 form is the recorded dead shape.
 3. Reload-frequency pricing (the open mathematics; the word-complexity
    tail channel is the licensed input).
 
@@ -157,4 +201,8 @@ the periodic leg); bare max-plus/Karp on any residue quotient (the rail
 certifies survival); charging iteration cost per-word against the
 margin (circular through the band_to_digit interface identity); any
 cumulative 3-adic ledger (v₃ resets); strict channels of patterns with
-empty compliance census.
+empty compliance census; any bulk operator whose state truncates the
+fuel φ = v₂(b+1) with 0/1 lift-adjacency weights — the negative
+periodic rails survive every such truncation and close
+quota-admissible cycles (the exhibit in the spectral section is the
+standing witness).
