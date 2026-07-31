@@ -16,6 +16,22 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 93.4 — node CONTINUED (process restart) between PLAN and the downstream seats; zero loss
+
+The node process restarted ~9 minutes after the 93.4 minimal-shape
+plan was written (16:32Z write, 16:41Z resume); the resumed session
+(seated 01-SYNC) re-verified position from disk: parent tip unchanged
+(846b9ea1, already merged), inbox 0 unread, feed unread empty — the
+B6FE5D82 hold still governed, the 93.4 SYNC reply 8FC88C98 had
+already gone out (no duplicate send), and the plan was adopted
+unmodified with a CONTINUE EVENT execution record. Downstream seats
+ran per the plan's no-launch orders in the resumed session. Same
+cheap-continue shape as 20.3: a committed PREPARE + a plan on file
+made the resume near-free. One standing-pattern datum: continue-mode
+cleanup preserved untracked files (the plan file itself survived
+uncommitted), so "cleaned of uncommitted changes" means tracked
+modifications only — untracked scratch and plans persist.
+
 ## Tail-redeployment pattern: SEVENTH occurrence (93.1 tail)
 
 The harness re-deployed 93.1's PLAN after the attached session ran
