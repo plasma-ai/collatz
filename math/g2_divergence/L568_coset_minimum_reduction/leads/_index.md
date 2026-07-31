@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T18:32:39Z
+updated: 2026-07-31T22:34:59Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -171,6 +171,19 @@ shallow 3-adic neighborhoods of small integers -- framed 3-adically like the
 coset families, where the Stewart entry is framed by digit sums. No shelf card,
 absent from the lead sheet; L9's Erdos-ternary lead records a different
 connection. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/_index|mandatory_visit_supply_obstruction/]]: The finite-local mandatory-read supply lower bound is ZERO, exactly:
+in the exhaustive 2048-thread descending family over the rungs
+(19,12), (13,8), (12,7) at v = 6, exactly 100 threads are
+keyhole-admissible, 92 of them have zero reads at the three
+designated states, 83 at EVERY visit of their actual orbits to the
+required heights (the two quantifiers differ and both are produced by
+the battery), and explicit all-plus and all-twin witnesses are
+read-free at every required-height visit and terminate — so a
+positive supply theorem cannot be finite-local: L582 (proved, tier 2)
+realizes every finite nonzero parity word by a convergent orbit,
+hence no fixed finite parity/residue proxy implies divergent residual
+membership.  Tier-0 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
 windowed_minimum_bound door's clause (iii) is wall-visible --
@@ -373,6 +386,21 @@ Open lead: the board's pinned danger witnesses all sit period-deep, far from
 the anchored windows -- the center gate splits into an anchor-local zone
 controlled unconditionally by size forcing and transport, and a generic-offset
 zone where the missing repulsion actually lives. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence/]]: Designated rung-scale reads do not accumulate with depth, and the
+reason is a size inequality, not a coincidence: at conductors with
+(2^{v+1} - 1) D >= 2^A no height-A state can read at its own lowest
+set bit -- a dip there needs an even quotient j >= 2 in the carry
+B = j D - x' and a carry below D/2^v, forcing x' above
+(2^{v+1} - 1) D / 2^v, while the readability clip caps x' below
+2^{A-v}.  On the posed 12-bit-head family this makes read-freeness
+generic -- 1968 of 2048 parameters are read-free at EVERY such rung,
+characterised exactly by "no set-bit gap of 7 or more above the
+lowest set bit" -- so the depth census's 100 -> 37 -> 4 -> 2 collapse
+is the principal-sheet filter (-98 of 100) and not read extinction
+(+5 reading threads of 2048).  The hypothesis is sharp: an exact
+height-84 witness at the near-critical rung (84,53) reads at its own
+lowest set bit with carry 1.  Tier-0 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/_index|zone_ii_statement/]]: Open lead: the dlog-anchor lattice makes the Zone-I/Zone-II
 boundary exact on the pinned transport spine, and all three

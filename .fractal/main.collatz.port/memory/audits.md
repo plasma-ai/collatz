@@ -13,6 +13,74 @@ updated: 2026-07-30T21:16:45Z
 
 # audits
 
+## 137.1
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T22:32:33Z (`date -u`).
+- **Iteration:** 137.1.
+- **Central claim:** the zero-read persistence composite (staged
+  `tmp/resolve/promote/`, the load-bearing product the ladder will lean on):
+  (1) the LOWEST-ENDPOINT NO-DIP LEMMA — for v ≥ 1, A ≥ 1, D odd,
+  m = 2^A + R (0 < R < 2^A), h₀ = v₂(R): h₀ always satisfies the tape
+  clause and is a read only if (2^{v+1}−1)D < 2^A; at v = 6 the hypothesis
+  127D ≥ 2^A holds at every corpus spine rung except (84,53), where an
+  exact height-84 witness reads at its own lowest set bit with carry 1 —
+  near-criticality of the rung, not depth, is the failure mode; (2) the
+  READ-FREE TAPE CRITERION — on the 12-bit-head family q ∈ [2^11, 2^12)
+  with m = q·2^{A−11}, a set-bit gap ≤ 6 above the lowest bit makes the
+  parameter read-free at EVERY rung with 127D ≥ 2^A; exactly 1968 of 2048
+  qualify (read-freeness generic, not a boundary ray), the depth census's
+  100→37→4→2 collapse is the principal-sheet filter (−98) not read
+  extinction (+5), and the ambient zero-read counts are 1973/1969/1968/1968;
+  and beside it (3) the salvaged Leg A — the finite-local mandatory-read
+  supply lower bound is ZERO exactly (2048-thread family at
+  (19,12)/(13,8)/(12,7): 100 admissible, 92 zero-read at designated states,
+  83 at every actual-orbit visit, terminating all-plus/all-twin witnesses
+  1090048 / 3·2^19), with the L582 (proved|2) nonlocality inference.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: own-code
+  refutation attempt at this seat (`tmp/review137.1/audit_refute.py`,
+  written from the staged pages' statements alone, bare python3, exact
+  integers, printed output read this session — `REVIEW AUDIT PASS
+  (36 checks, 0 failures)`): (1) the lemma checked EXHAUSTIVELY at the two
+  FRESH rungs (16,10) (D=6487) and (18,11) (D=84997) no prior seat used —
+  zero dips and zero reads at lowest endpoints over all 65,535 + 262,143
+  states; (2) sharpness re-witnessed at the FRESH near-critical rung
+  (233,147) (127D/2^A ≈ 0.922): my own x' = 2D−1 construction produces a
+  height-233 state reading at h₀ = 6 with carry exactly 1, and the same
+  construction is blocked at (100,63) where the hypothesis holds — the
+  threshold, not coincidence; (3) the 1968 count re-derived from my own
+  gap predicate, all 1968 verified read-free at both fresh rungs, the
+  corner q = 2^11 handled by its stated trivial route; (4) Leg A
+  re-derived whole with my own subgroup enumeration (orders 1705/87/902)
+  and my own orbit walker: 100 admissible, 92 designated-zero, ambient
+  1973, all-visits 83, witnesses 90/24 shortcut steps with zero visit
+  reads, the N₋ = 2·m₁₉(3072) identity; (5) q ∈ {3072, 3584} read-free at
+  all six enumerated rungs and the C5 ray mechanics (X̂ = 2^{A−1},
+  B_{A−1} = D−1 even, block 96 at A) confirmed at the fresh rung (33,20).
+  Proof hand-walks at this seat: §3.1 (the odd×odd parity argument, the
+  j ≥ 2 forcing, the clip bound — sound, including the D | x' degenerate
+  case) and §3.2's eligibility reduction (h₀ = A−11+v₂(q−2^11) = A−11+j₀
+  for q > 2^11 — the staged corner fix F1 is exactly right). Chain records
+  consistent: CONVERGE held C1–C7 with byte-identical re-runs + fully
+  independent own-code (own Pollard rho/Miller–Rabin/Pohlig–Hellman) and
+  contributed §3.1/§3.2 as its lead finding; RESOLVE triply verified,
+  found five presentational defects (F1–F5, all fixed in staging, none
+  mathematical), caught its own recount base-order bug via witness pins,
+  and replaced two dead mutations. SURVIVED is hygiene, not a tier:
+  everything files tier-0 author-recorded (candidate proofs + exact
+  computation), the converse of the criterion is computational evidence
+  on six rungs only, and both staged pages say so verbatim.
+- **Fingerprint (computed after all writes):** `eb6a965b5692e7a9e76435318c7b74a95a0912a0`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 61.8
 
 - **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
