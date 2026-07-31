@@ -3,12 +3,12 @@ name: g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_
 desc: |
   Open lead: the mod-2 parity program's periodic-core kill reaches
   this claim's ground as ONE importable arithmetic statement --
-  all-pattern PP-COS-ESC follows from a multiplicative-order lower
-  bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
-  |3^Delta-2^S|); dominant case ord_{M_pi}(2^S) > 2^Delta *
-  M_pi^{Delta/S}, Delta/S <= 2/3. The import is an OPEN obligation;
-  the gcd(Delta,S) > 1 algebraic-factor sub-family defeats it as
-  stated and needs a factor-aware pose.
+  all-pattern PP-COS-ESC from an order lower bound at the REDUCED
+  conductors M_pi; dominant case ord_{M_pi}(2^S) > 2^Delta *
+  M_pi^{Delta/S}. The displayed inequality is FALSE as stated at
+  exact census classes (41 of 115 through period 22, order-hopeless
+  classes among them); the surviving pose is the two-clause
+  factor-aware re-pose on this claim's routes ladder.
 tags: []
 sources: []
 status: open
@@ -58,6 +58,65 @@ half-interval `-1`-involution of the constant-2 kill (and the
 one-digit count of its first-pattern successor) by a
 multiplicative-order lower bound at the composite conductors
 `3^Δ - 2^S`.
+
+**The display is false as stated.** The exact census over all
+reduced-conductor classes of primitive supercritical patterns through
+period 22 — 115 classes — decides the displayed dominant-case
+inequality by exact integer arithmetic: **41 classes fail on exact
+`r`-windows**, with count-over-order deficits ranging 1.7× to 56.3×
+(census generator and full table:
+[[g2_divergence/L568_coset_minimum_reduction/routes/factor_aware_two_clause_repose/_index|factor_aware_two_clause_repose]],
+`evidence/census_orders.py`). The failing windows obey a frozen-window
+law — each failing class fails exactly on `[onset, ~Δ/log₂ 3]`, the
+onset controlled by `(1 + σ + a)` — exact on all 41 failing classes.
+So the import as displayed is not an open conjecture to be proved: it
+is refuted at named finite classes, and every viable descendant is a
+re-pose that concedes the failing windows.
+
+**Order-hopeless classes.** At 15 census classes the count side
+satisfies `count_0 ≥ λ(M_π)` (Carmichael function of the reduced
+conductor). Since every element order divides `λ(M_π)`, **no order
+lower bound of any strength can close these classes** — they are
+decidable only by exact decision or by a shape-aware count that sees
+more than the subgroup order. Any re-pose must route these classes
+around its arithmetic clause.
+
+**The forced-order mechanism.** The small orders on the
+`gcd(Δ, S) > 1` sub-family are not accidents: every primitive prime
+`p` of the cyclotomic part `Φ_e(3^a, 2^b)` has `e | p − 1` and
+`e | d | S`, so `2^S` kills the `e`-part of the order at every prime
+of that factor simultaneously (exponent-share collapse). At the
+`d = 3` conductor the per-prime order health is essentially perfect —
+2 is a primitive root at two of the three primes — yet the subgroup
+index is still `95040 = 432 (forced) × 220 (lcm collapse)`. No pure
+per-factor order statement recovers the display at all `r < r_0`: the
+count side cannot descend to factor moduli, the order side only loses
+by descending, and the collapse forces the small orders. This is the
+four-part obstruction that makes the two-clause re-pose the unique
+surviving shape.
+
+**The even-(11,17) tower datum.** The family `(D, S) = (22, 34)·m`
+(conductors `3^{22m} − 2^{34m}`) fails the display at every computed
+member `m = 1..6` on `Θ(Δ)`-long `r`-windows — but exact,
+certificate-audited computations at the next two members break the
+pattern: at `m = 7` the complete factorization (74-digit conductor)
+gives `log₂ ord − D = 36.9`, and the display has **no failing `r`**
+in `0 ≤ r < 292`; at `m = 8`, `log₂ ord − D = 23.3` with no failing
+`r` in `0 ≤ r < 328` (Pocklington certificate tree re-verified by a
+dependency-free checker; probe and certificates under the re-pose
+route's `evidence/`). No known infinite falsification family exists:
+on every family computed so far the failure set is finite and
+windowed — exactly the shape the two-clause re-pose prices.
+
+**Audit flag for the carrying lead's twin paragraph.** The
+[[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
+lead's twin bullet states the twin's deposit "can change
+`gcd(C_π, F)`". The bare deposit flip does not realize this: it gives
+`C^− = −C_π` exactly, so `gcd(C_π, F)` is unchanged; any gcd change
+must come from re-anchoring the window, not from the flip. The twin
+paragraph makes no twin claim (nothing transports), so nothing
+downstream breaks — but that bullet needs its own audit before
+anything is built on it.
 
 **Why the reduced conductor.** The reduction to the *full* conductor
 `|3^Δ - 2^S|` is false — the primitive supercritical pattern
@@ -122,12 +181,16 @@ band/entropy instrument leaves open at `c = c_*`.
 proof of all-pattern PP-COS-ESC would not price L260/L261's aperiodic
 bulk and would not be L528.
 
-**What would sharpen this.** What must exist: the displayed order
-lower bound, uniform over primitive supercritical `π`, at the reduced
-conductors — with the `gcd(Δ, S) > 1` sub-family handled per
-algebraic factor. What it delivers: all-pattern PP-COS-ESC, closing
-the periodic-core boundary of the mod-2 parity program in one stroke.
-First construction step: pose the bound per algebraic factor of
-`3^Δ - 2^S` on the `gcd(Δ, S) > 1` sub-family, and calibrate the
-claim's effective S-unit / coset-minimum machinery against the
-decided hard classes above, whose orders and indices are exact data.
+**What would sharpen this.** The display itself is refuted (above);
+what must exist instead is the two-clause factor-aware re-pose — an
+arithmetic tail clause for `r ≥ R(π)` plus a certified finite-window
+decision for `r < R(π)` — posed, calibrated, and carried with its
+open arithmetic content on
+[[g2_divergence/L568_coset_minimum_reduction/routes/factor_aware_two_clause_repose/_index|factor_aware_two_clause_repose]].
+The lattice reformulation of the dominant case and its exact limits
+are recorded on
+[[g2_divergence/L568_coset_minimum_reduction/leads/relation_desert_reformulation/_index|relation_desert_reformulation]].
+What a landed re-pose delivers is unchanged: all-pattern PP-COS-ESC,
+closing the periodic-core boundary of the mod-2 parity program —
+with the order-hopeless classes routed to decisions or a shape-aware
+count, never to an order bound.

@@ -2,8 +2,8 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed mid-run to a $1000 cap (third re-arm,
-  config edit, no radio); the graded-lead ledger carried forward
+  tranche state: re-armed to a $1300 cap (fourth re-arm, radio
+  1161, +$300); the graded-lead ledger carried forward
   terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
@@ -13,7 +13,29 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
-- FIFTH recording (NEWEST; price probe-first from this), five-item
+- SIXTH recording (NEWEST; price probe-first from this), four-item
+  carried queue (certified tower factorization probe with Pocklington
+  certificate tree + stdlib re-verifier; exact period-15/16
+  relation-lattice sweep with independent audit; cone-operator
+  cylinder-obstruction probe with proof note + twin-kill deepening;
+  YAH stage-(a) encoding driver with disjoint regeneration audit +
+  nonregularity boundary note): EXPERIMENT line $9.53 / 30.3 min wall
+  — mid-band again; all four items ran INSIDE the line, below-line
+  P-d included, each with PRECOMMIT formulation + independent audit +
+  mutation teeth. Front line items: PREPARE 4.11 + SYNC 0.56 + PLAN
+  2.93 + SURVEY (no launch, verify + path notes) 3.30 = $10.90
+  through SURVEY. REVIEW carried a 4-filing debt (1 page sharpening +
+  3 new entry pages with evidence dirs) + 6 ledger grades + 2 route
+  -page folds + gates at ≈ $14-16 — the heavy-filing REVIEW fits when
+  no fresh fan-out grading competes. Probe-design lesson: numeric
+  sharpenings of qualitative registered criteria (the ±16 order pin,
+  the constant-one desert threshold) make breakage/kill verdicts
+  crisp and cheap to adjudicate — keep pre-registering exact
+  thresholds. Seat behavior consistent with prior recordings
+  (FORMULATION.md per item, guarded timeouts, verdict JSONs, expected
+  -exit discipline).
+
+- FIFTH recording, five-item
   queue (certified corridor DP + mutation battery + critical-width
   deepening; certified theta collision table, 700,060 certificates;
   bulk-operator cycle-kill search with 1M+ modular transitions +
@@ -313,7 +335,22 @@ updated: 2026-07-29T15:16:23Z
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
 
-## Tranche state: RE-ARMED mid-run, THIRD time (config edit, no radio; CURRENT)
+## Tranche state: RE-ARMED, FOURTH time (radio 1161; CURRENT)
+
+- Cap raised 1000 → 1300 (+$300) by the parent, announced on radio 1161
+  ("Re-arm +300 (cap 1300); ess gate FIRES with welded correction;
+  next-lap adds Shparlinski; new hunt context (p*=gamma, G-bridge)");
+  reserve unchanged at $70, $100/iter cap and 2h step timeout unchanged.
+  The order-import next-lap ground that rode the re-arm was consumed by
+  the 23.15 width-4 fan-out (grades in leads.md).
+- Whole-iteration figure recorded at the cap: 23.15 cost $104.30 by
+  remaining-delta ($329.63 → $225.33), closing on the cap's grace with
+  REVIEW dead and grading executed at COMMIT — price width-4 dense-brief
+  iterations as NOT fitting the $100 cap with a live REVIEW.
+- Re-arm vs wind-down is the parent's next MANAGE call (its frontier
+  notes the decision pending after it reads the 23.15 digest).
+
+## Tranche state: RE-ARMED mid-run, THIRD time (config edit, no radio)
 
 - Mid-run working-tree config edit: `max_cost` 700 → 1000 (+$300),
   reserve unchanged at $70, $100/iter cap and 2h step timeout

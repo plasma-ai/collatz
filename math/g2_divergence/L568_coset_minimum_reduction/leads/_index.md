@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T02:44:26Z
+updated: 2026-07-31T06:37:07Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -130,12 +130,12 @@ material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import/]]: Open lead: the mod-2 parity program's periodic-core kill reaches
 this claim's ground as ONE importable arithmetic statement --
-all-pattern PP-COS-ESC follows from a multiplicative-order lower
-bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
-|3^Delta-2^S|); dominant case ord_{M_pi}(2^S) > 2^Delta *
-M_pi^{Delta/S}, Delta/S <= 2/3. The import is an OPEN obligation;
-the gcd(Delta,S) > 1 algebraic-factor sub-family defeats it as
-stated and needs a factor-aware pose.
+all-pattern PP-COS-ESC from an order lower bound at the REDUCED
+conductors M_pi; dominant case ord_{M_pi}(2^S) > 2^Delta *
+M_pi^{Delta/S}. The displayed inequality is FALSE as stated at
+exact census classes (41 of 115 through period 22, order-hopeless
+classes among them); the surviving pose is the two-clause
+factor-aware re-pose on this claim's routes ladder.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
 inventory level: no Shparlinski 2014 prime-power paper exists; the
@@ -144,6 +144,14 @@ prime-power statement; the p = 3, k growing, full-index regime is
 Korobov's, all equidistribution (enemy direction). The one pointwise
 repulsion species at theorem level is the p-adic two-log floor
 (Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/relation_desert_reformulation/_index|relation_desert_reformulation/]]: Reformulation lead: the order import's dominant case is equivalent
+(candidate-proof, two-sided, loss O(log^2 M)) to a relation-lattice
+desert at M_pi -- no short relation 2^a 3^b == 1 mod M_pi off the
+line Z(S,-Delta). The UNIVERSAL constant-one desert is refuted by
+four exact off-line witnesses at period-15/16 classes; the
+Carmichael carve-out is a sound one-sided detector, not an exact
+classifier. Survives: the bridge and the restricted-regime ask.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
 ladder_step_closure e'-sequence and its evidence's D_prev data,

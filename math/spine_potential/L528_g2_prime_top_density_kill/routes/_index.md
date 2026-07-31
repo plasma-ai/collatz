@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T03:25:41Z
+updated: 2026-07-31T06:36:26Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -170,7 +170,7 @@ the converse leak is confined by a pd agreement-cap inequality to
 logarithmic-rate accumulation, isolating the aperiodic pointwise
 kernel as the single residual. Lead language throughout.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact per-state extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its conductor-side EXACT-channel closure, the fuel-stratified spectral pose dead as posed by a non-saturated negative-rail cycle exhibit, and reload-frequency pricing as the single named open gap.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its EXACT-channel closure, the spectral pose dead by a negative-rail cycle exhibit, the cone-aware finite operator dead at definition level for the existential-lift finite-cylinder class (cylinder lemma; inverse-Jacobian pricing twin-unfaithful), and reload-frequency pricing as the single named open gap.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary/]]: Open route: the two-line seam dictionary — checkpoint depth is the
 parity word's remaining-run-length functional — makes L527/L528's

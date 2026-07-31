@@ -3678,3 +3678,147 @@ two-clause re-pose drafted and calibrated), 5 cut-at-plan, 0 hollow
 agents, 0 ungraded remainder. Ledger state: GRADED-WHOLE; corpus
 filing debt named above (REVIEW step died at the cap before filing —
 process record at the top of this block).
+
+## Probe-pass grades (plan file_debt_probe_queue; detached exact seat;
+## artifacts tmp/experiment/p_{a,b,c,d}_* until next purge, decisive legs
+## filed in-repo — paths inline below)
+
+Verification: all four probes ran with registered domains, PRECOMMIT
+formulation files, independent audits, and verdict JSONs; every number
+below was read from the artifact named beside it. Grades relative to
+the plan's lens statement (completion pair (T,T_-) per L146/L147 t1).
+
+- **even_11_17_tower_persistence** — grade: DEAD (regrade of the
+  even_11_17_tower worth-a-note row; additive, cites it). The
+  persistence pose was falsified-as-probed at BOTH registered new
+  members with complete certified factorizations (m7.json/m8.json,
+  certificates.json 78-node Pocklington tree, stdlib re-verified):
+  m=7 (D=154, S=238): failure_r EMPTY on 0<=r<292 (required run 39),
+  log2(omega)-D = 36.907 — far OUTSIDE the +-16 pin; m=8 (D=176,
+  S=272): failure_r EMPTY on 0<=r<328 (required run 44), log2(omega)-D
+  = 23.3457. What died: the tower as an infinite falsification family
+  (the idea at this family, any fidelity — exact and certified). The
+  surviving datum: the family's failure set is plausibly FINITE
+  (members m=1..6 fail, m=7,8 clean) — this FEEDS the FA-II finite
+  window clause as supporting shape evidence; folded into the FA route
+  filing (routes/factor_aware_two_clause_repose/ under L568, evidence
+  legs probe_tower.py + certificates.json + verify_certificates.py
+  filed there). sign-site: inherited from the family frame (C_pi
+  reduction), unchanged. Opt-in: none on this tower; other towers need
+  their own probes before any infinite-family claim.
+- **relation_desert_universal_form** — grade: DEAD (regrade of
+  relation_desert_reformulation item (ii); additive, cites it). The
+  registered constant-one universal desert is falsified-as-probed at 4
+  of 20 reduced conductors over ALL 284 period-15/16 necklace classes
+  (4,415 rotations; result.json + stdlib independent audit
+  reproducing both successive minima and all witness keys, one
+  mutation rejected): exact off-line witnesses at (L,K,G,M) =
+  (15,12,61,52910671703) v=(-1084390,-1686875) ratio 0.628;
+  (16,12,4235,1247840947) 0.105; (16,12,121,43674433145) 0.210;
+  (16,12,55,96083752919) 0.526. What died: the UNIVERSAL desert at any
+  fidelity (exact family witnesses). What survives (worth a note,
+  carried on the lead page leads/relation_desert_reformulation/ under
+  L568): the R1-R3 equivalence bridge (candidate-proof, UNAUDITED —
+  now diagnostic: it translates the known import falsification into
+  lattice witnesses, and the probe confirmed the translation fires);
+  the witness table as the restriction boundary any Varju-facing ask
+  must respect. refine: pose the desert only on the restricted regime
+  the FA tail clause needs (r >= R(pi), classes clear of witnesses);
+  the (i) bridge audit is worth running only against a restricted
+  pose. sign-site: +1 enters through M_pi; twin lattice degenerates to
+  Z^2 at M=1 (statement correctly empty) — unchanged.
+- **lambda_carveout_exactness** — grade: DEAD as exact classifier
+  (regrade of lambda_carveout_repose; additive, cites it). Exact class
+  isolation falsified-as-probed at 11 of 20 reduced conductors
+  (mismatch keys in result.json; e.g. (15,12,61,52910671703): actual
+  failure set {0,1,2,3}, certificate-failure set EMPTY). In every
+  observed mismatch the certificate never fires while the order
+  criterion loses — the carve-out is a SOUND one-sided infeasibility
+  detector, never an exact router. Surviving note: keep it as the
+  cheap sound pre-filter in any re-pose; the exact routing the
+  original spec wanted needs the shape-aware count instead. refine:
+  one-sided use only.
+- **cone_aware_operator_definition** — grade: DEAD, obstruction named
+  (the PRECOMMIT FAIL branch of the carried P-c probe; new row on the
+  parity_quota_extinction ground). The finite-cylinder
+  existential-lift class CANNOT satisfy K-a: for every negative
+  strict-EXACT rail edge z' = 3^d z / 2^{1+d} + 1 and precision K, the
+  positive integer [z]_{2^{K+1+d}} realizes the same input cylinder
+  with an exact positive image in the output cylinder (lemma proved in
+  cylinder_obstruction.md, verified on all 76 census rotations x K =
+  9..16: 608 rail/precision pairs, 4,240 edges, positive lift on
+  every edge). The one canonical normalization found, the
+  inverse-Jacobian law w(d) = 2^{1+d}/3^d, passes K-a pricing on all
+  76 rotations (prod = 2^E/3^Delta < 1) but is KILLED by the
+  registered twin ray (b=1, d=2): weight (8/9)^n -> 0 while the ray is
+  exactly alive — decay-implies-extinction would prove the FALSE twin
+  statement (executable twin kill; weight_candidate_kill.py). Named
+  structural feature no finite quotient sees: unbounded path-coherence
+  data; missing normalization semantics (no faithfulness lower bound
+  separating legitimate damping from vacuous) is a second
+  definition-level obstruction. The K6 grave generalizes to the whole
+  natural quotient class. What died: the idea within the
+  finite-cylinder/existential-lift class (any fidelity). Opt-in: a
+  non-cylinder finite partition is NOT excluded — reopen only with a
+  partition breaking cylinder locality by design. Surviving re-aim:
+  end-marked exact-string systems (countably infinite configurations)
+  — exactly the YAH ground; docked there. Evidence filed on
+  routes/parity_quota_extinction/ (L528 ladder). sign-site: the
+  canonical positive cone's fuel identities (K-c) held unchanged in
+  every tested coordinate change; the twin kill above is the lens
+  tag's teeth.
+- **yah_termination_certificates** — grade: WORTH A NODE, strengthened
+  (regrade; additive, cites the prior worth-a-node row). Stage (a)
+  SURVIVED the registered probe: all 2,360 LEG1 transitions
+  (seed 20260730, forty words in {1,2}^62) agree exactly across the
+  dynamic rule, the carry recurrence, and the independent canonical
+  definition; all end-marker round trips, terminal-zero removals, cone
+  bounds, and top-correction parity bits pass; deposit -1 conjugacy
+  control passes; registered twin cycles (1), (5,7,10), and the
+  11-state cycle from 17 checked as soundness witnesses; the L34
+  ghost fails the cleared integer relation before encoding, as
+  required. Disjoint audit regenerated every row (SHA-256 reproduced),
+  rejected 3 mutations; deleting the +1 changes ALL 2,360 outputs and
+  the old conductor phase changes 684 parities — deposit and phase are
+  load-bearing. NEW sharpening (locality_boundary.md): bin(3^D) is
+  NONREGULAR (word-length set is the Beatty set floor(D log2 3)+1,
+  irrational density kills ultimate periodicity) — no finite-carry
+  binary-only rewrite system exists; stage (b) MUST supply mixed-base
+  auxiliary rules + an explicit unbounded quota-counter interface
+  before any SAT stage. Posed sub-problem (updated): stage (b) the
+  faithful finite local mixed-base rule system + quota-counter
+  interface + the encoding lemma (termination <=> the door statement's
+  sufficient form) at candidate-proof rung, with the nonregularity
+  brick as a design fence; stages (c)/(d) unchanged (SAT dims 2-6,
+  both semirings, negative branching, restricted systems; certificate
+  ships with stdlib verifier + five mutation teeth). Filed as
+  routes/yah_termination_certificates/ under L568 (promotion by fresh
+  evidence; door-facing content rides the digest — door page is the
+  parent's pen). sign-site: margin account m_0 + S_N >= 2^{H_N} (door
+  bar item 3); twin dies by soundness (tooth 2); creature answered by
+  the published unary-negative theorem [SRC per the 04 report].
+- **factor_aware_two_clause_repose** — mark (additive; grade WORTH A
+  NODE stands): P-a's certified tower breakage is supporting shape
+  evidence FOR the FA-II finite-window clause (failure sets plausibly
+  finite per family), and P-b's witnesses bound what FA-I may demand
+  (no universal lattice-desert strengthening available). Filed as
+  routes/factor_aware_two_clause_repose/ under L568 with census +
+  calibration + tower evidence legs; the posed sub-problem (mint
+  FA-L1/FA-L2 + R(pi) onset, attack the X_d cap) is unchanged.
+
+Ledger sanity this pass: the four probe rows above close the probe
+queue P-a/P-b/P-c/P-d — zero not-probed remainder from the queue;
+filing debt items (1) and (2) executed in-corpus (paths above); item
+(3) cheap folds: NAMED for a later pass, not crammed (korobov x
+sampled_seed_digit x parity_transfer_law compose mark;
+funding_even_bank change-of-variables note).
+
+CUT-AT-PLAN rows this pass (plan file_debt_probe_queue; reasons never
+merits): fresh fan-out at any width (parent's steer pending after the
+order-import digest; filing debt was binding first order); survey aims
+L565 Lemma-ST scope audit + walk-survival prior-art docket (queued
+behind the parent's steer; no width this pass); MIN-GAP ground (parent
+de-prioritized, off critical path); YAH SAT stage (c) (days-CPU class,
+gated on stage (b) and parent adoption). In-repo fast-leg check at
+filing: verify_certificates.py PASS (2 tower rows, 78 prime nodes,
+0.02s) from the FA route's evidence dir.
