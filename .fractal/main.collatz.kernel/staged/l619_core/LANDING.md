@@ -61,3 +61,9 @@ manifest 28 → 29) is the next iteration's pose;
 notes. The row's NOT-claimed fence rides everything: no exclusion
 outside `(T, X*]` or at another cell, no `k > 122`, not the sieve's
 word-descent branch, not the L588 extension, no twin analogue.
+
+Stage-2 pointer (70.8): the rigid triple + `lean:` pin are now landed —
+see `l619_stage2_correspondence.md` in this directory for the stage-2
+statement-correspondence addendum (the fidelity auditor's entry note is
+its first section) and `LANDED_DIGESTS.sha256` for the three stage-2
+module digests.

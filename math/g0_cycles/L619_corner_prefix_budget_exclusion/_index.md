@@ -64,6 +64,7 @@ statement: |
   verification tier. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
 updated: 2026-07-30T06:06:10Z

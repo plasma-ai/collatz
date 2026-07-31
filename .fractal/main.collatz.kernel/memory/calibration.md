@@ -11,7 +11,32 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
-## 70.7 (L619 stage-1 kernel core — first novel-certificate lift)
+## 70.8 (L619 stage-2 rigid triple — second assembly-class iteration)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$5 | $3.19 | detached; 76-commit parent wave, zero conflicts |
+| SYNC | $0.5 | $0.55 | |
+| PLAN | ~$4 | $4.23 | |
+| ATTACK | $15 (90m) | $9.43 (31.0m) | 0.63× — assembly over a proof-complete core came in under the ~1× class base; the 90m timeout was right (25m of it was the clean-clone gate build) |
+| CONVERGE | jointly $18 | $12.14 (39.0m) | **found the iteration's one real defect** (clause-(i) chain-middle relation unrendered), built + gated the repaired byte-set itself, added 5 negative controls + a reshaped whole-row transcription + the manifest-fingerprint machinery finding (radioed `236D3B62`) + a Tier-0 consequence |
+| RESOLVE | (joint) | $11.98 (18.0m) | third full clean-clone gate on the repaired set + adjudication (ADOPT repaired) + landing procedure + correspondence addendum; joint $24.12 vs $18 — 1.34×, over line carrying a REAL defect repair to a proven landing set: attack-charge spend, calibration not defect |
+| REVIEW | ~$12 | ≈$12 at write time | probe (7 primitive transcriptions + fresh negative control) + landing (3 modules + manifest 29 + pin + ledger) + staged updates + courtesy radio + battery + folds |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE expected (no children) |
+
+**Base rates, updated:**
+
+- **Assembly-class ATTACK: 0.6–1.1× band** (70.6: 1.08×, 70.8: 0.63×).
+  Keep pricing at ~1× nominal; the variance is which side of the gate
+  wait dominates.
+- **Joint CONVERGE+RESOLVE: when the product carries a REPAIR, expect
+  ~1.3× the size-priced line** — the repair triples the gate count
+  (defect gate + repaired gate + adjudication gate). Worth every
+  dollar: the alternative was landing a statement a fidelity audit
+  faults. Price the joint line at ~$25 when the pose is
+  assembly-with-fidelity-risk.
+- A 90m ATTACK timeout is the right envelope for triple-assembly
+  (31m actual, 25m of it the mandatory clean-clone gate build).
 
 | line item | priced | actual | note |
 | --- | --- | --- | --- |

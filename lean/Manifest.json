@@ -30,9 +30,12 @@
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Cap",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Constants",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.CornerFloorCertificate",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Fidelity",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.MinimalityResidue",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.PrefixState",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Proof",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.RowStatement",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Statement",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.TailMinimum",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.TailSwap",
   "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.ThresholdIrrational",
@@ -195,6 +198,8 @@
   "Collatz.L582.claim",
   "Collatz.L601.statement",
   "Collatz.L601.claim",
+  "Collatz.L619.statement",
+  "Collatz.L619.claim",
   "Collatz.L683.statement",
   "Collatz.L683.claim"],
  "claims":
@@ -482,6 +487,16 @@
    "decls":
    [{"role": "statement", "name": "Collatz.L601.statement"},
     {"role": "claim", "name": "Collatz.L601.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256": "8a1a332b1efaebec18a28113667c745e85b935fecc3e380381fe611da4ee5512",
+    "pretty": "Collatz.L619.partA ∧ Collatz.L619.partB ∧ Collatz.L619.partC ∧ Collatz.L619.partD"},
+   "module": "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Statement",
+   "id": "L619",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L619.statement"},
+    {"role": "claim", "name": "Collatz.L619.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
    {"sha256": "1470b5316a59ed1f9b588d9e4259f1e8659c67182617d493984869421ba871af",

@@ -14,6 +14,100 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.8
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T16:34:27Z
+
+- **Iteration:** 70.8
+
+- **Central claim:** the adjudicated repaired byte-set (the rigid L619
+  stage-2 triple `Statement.lean`/`Proof.lean`/`Fidelity.lean` at
+  digests `67070632…`/`14534c48…`/`40365b75…`, staged at
+  `tmp/resolve/promote/` and byte-identical to CONVERGE's staging) is a
+  kernel-checked, statement-faithful rendering of the filed L619 row
+  (`math/lemmas.md` row 461, read live): `Collatz.L619.statement` is
+  the four named parts carrying every asserted relation of the row —
+  including the chain-middle inequality `E < (D+1)/t₀` that CONVERGE
+  found missing from ATTACK's byte-set and repaired —
+  `Collatz.L619.claim` proves it from the landed stage-1 core alone,
+  and the package gates clean (claims 29, L619 entry exactly
+  `{statement, claim}` on the trio, `depends: []`), ready to land under
+  grant `51FAA0B7` application #3.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  clean-clone gate `verify_l619_stage2_01.log` on its own byte-set;
+  CONVERGE's independent re-gate plus its repaired-set gate
+  `regate_repaired2.log` with five must-fail controls at fresh sites, a
+  genuinely reshaped whole-row transcription `conv_row461`, and an
+  independent numeric re-derivation of every row constant/congruence;
+  RESOLVE's own third full gate `regate_70_8_resolve.log`, exit 0, with
+  the chain-middle must-fail control — and all seats' emitted manifests
+  byte-identical, sha `6ee7e0bf…`). This pass attacked the remaining
+  failure mode — statement drift — by hand-transcribing at this seat,
+  from row 461 read live (never from module text), seven statements
+  with vocabulary unfolded to primitives (`collatzT`,
+  `Function.iterate`, `%`, `Finset.range` sums, the row's literal
+  constants with explicit casts), discharged through explicit term-mode
+  projections of `claim` — never `simp`/`simpa`, so success is
+  definitional unification against the packet: the WHOLE four-relation
+  clause-(i) chain under the row's full hypothesis set (including the
+  repaired middle relation), the class exclusion with the predicate in
+  the row's own `>` direction and prefix-sharing unfolded to parity
+  primitives, the closure specialization in both displayed denominator
+  forms, the telescope fully unfolded, clause (ii)'s residue conjunct
+  projected alone, `statement = partA ∧ partB ∧ partC ∧ partD` by
+  kernel `rfl`, and `claim : statement`. All elaborate in RESOLVE's
+  verified gate clone (`tmp/review/ReviewProbe708.lean`, built via
+  `lake build`, exit 0, output read:
+  `tmp/review/review_probe_output.log`). The map convention was checked
+  by fresh `#eval` at a start no prior seat used (printed
+  `[9, 14, 7, 11, 17, 26, 13, 20, 10, 5]`, matching the values this
+  seat precomputed from the row's T), and the claim's printed axiom
+  closure is exactly `[propext, Classical.choice, Quot.sound]`. My own
+  negative control at a site no prior seat perturbed — the row's
+  k-floor `2 ≤ k` weakened to `1 ≤ k` — fails elaboration with the
+  printed mismatch showing the true `2 ≤ k`
+  (`tmp/review/review_negative_output.log`, exit 1) — the probe
+  discriminates. Custody at this seat: the staged trio is
+  `cmp`-identical between CONVERGE's and RESOLVE's `promote/` trees and
+  to the gate clone's installed copies (3/3), digests match RESOLVE's
+  adjudication table exactly, and the tracked tree carries only the
+  PREPARE-owned plan file — all three detached write fences held; the
+  probe files were removed from the clone after the runs (sources +
+  build artifacts), restoring it to the state its log describes.
+  Definitional hunt found no break: the repair's added conjunct is
+  exactly the row's chain-middle relation with its discharger
+  (`corner_envelope_lt_cap`) already in the tracked stage-1 core inside
+  the very proof the packet runs; the equality fence stays strict-only
+  (tested by CONVERGE's `ConvNegEqualityFence`); hypothesis honesty
+  holds in my own transcriptions (the row's full set bound, including
+  the three hypotheses the core does not consume). Two non-routine
+  CONVERGE findings carried, neither a defect in the product: the
+  manifest statement fingerprint is blind to part-body edits (12/29
+  claims, two tier-2; triple-confirmed; radioed to root `236D3B62` —
+  shared machinery, not this lane's pen), and the Tier-0
+  minimality-free mod-4 residue `conv_corner_window_three_mod_four`
+  (kernel-checked, novelty unassessed, offered to the owning front, not
+  landed).
+
+- **Tier language:** kernel triple to be landed this seat under grant
+  `51FAA0B7` (application #3) — "kernel triple landed", never "tier 2"
+  (the root-commissioned non-author fidelity audit is the other half
+  and has not run); the L619 row's tier cell untouched by this lane. No
+  breakthrough claim (concurring with CONVERGE and RESOLVE: a
+  kernel-packaging instrument over the 70.7-landed stage-1 core; no new
+  mathematics). ATTACK's model attribution carried as CONVERGE recorded
+  it: pin `gpt-5.6-sol`; served model not evidenced by the activity
+  record.
+
+- **Fingerprint (addendum, computed after all writes):** _pending — added
+  after the wrap-up below._
+
 ## 70.7
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW

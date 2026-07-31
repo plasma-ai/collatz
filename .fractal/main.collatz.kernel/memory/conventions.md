@@ -113,6 +113,22 @@ Same family: `norm_num [pow_succ]` on large powers (`(2/3)^592`) hits
 the recursion ceiling — group exponents in blocks (`(2/3)^3 < 1/2`,
 `592 = 3·197 + 1`) and keep every large exponent symbolic.
 
+## Manifest-fingerprint blind spot (found 70.8, triple-confirmed)
+
+**The manifest's per-claim `statementSha` supplies NO statement-drift
+detection for named-parts claims.** `lean/Audit/Main.lean` fingerprints
+`ppExpr` of the `statement` BODY without delta-unfolding — for the
+house pattern `statement := partA ∧ partB ∧ partC ∧ partD` the rendered
+string is just the four part names, so the digest is invariant under
+ANY edit inside a part. Executed evidence: the 70.8 chain-middle repair
+changed `partB` and every emitted manifest stayed byte-identical
+(`6ee7e0bf…`). Exposure at 716487cb: 12/29 claims fully
+part-referential, incl. tier-2 L2 and L582. Consequences for this lane:
+(1) NEVER cite manifest byte-identity as fidelity evidence for a
+named-parts claim — the Fidelity.lean pins + transcription probes are
+the defence, and they are mandatory, not decorative; (2) the fix is
+root's (`lean/Audit/` is shared machinery) — radioed `236D3B62`, p6.
+
 ## Corner-sign convention (fleet relay F6384CB9, complied 70.7)
 
 Corner-cell sign decisions need ~40 digits of `log2(3)` — any
