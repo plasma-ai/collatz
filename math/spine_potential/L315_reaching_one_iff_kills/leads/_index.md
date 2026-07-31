@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T18:18:29Z
+updated: 2026-07-30T23:52:34Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -40,5 +40,21 @@ abc-radical, published p-adic two-log, GRH/Artin order, and
 effective S-unit counting remain live with named bridge
 obligations. The market is weaker-but-informative, never a
 Collatz reduction.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/_index|tape_coordinate_spine/]]: Open lead (reformulation, direction EQUIVALENT): the charter conjecture with
+no orbit quantifier anywhere. Every shell of L315's kernel-certified
+decomposition has an unrestricted parity-word form, so
+CollatzConjectureC <-> L526TapeForm /\ DivStarTapeForm, where the cycle
+shell says the only periodic parity words with a positive integral 2-adic
+seed are those of 1 and 2, and the divergence shell says no parity word
+whose cylinder scale diverges has a terminating 2-adic seed. The split form
+puts the G1 horn on H1 alone and the G2' horn on DIV* alone. All bridges
+are kernel-checked in the Collatz.L601 namespace; L315's own reshaping is
+untouched and no claim row moves. An equivalence, never a reduction: the
+mathematics of the 2-adic conjugacy is classical (Bernstein 1994,
+Bernstein-Lagarias 1996, Rozier 2019 -- attributed on L601's card, where nu
+is Bernstein's Phi), and no novelty is claimed for it; the fleet-new content
+is the kernel composition. Tier-0 lead material, author-recorded; the
+bridges are candidate proofs awaiting adversarial audit.
 
 ***
