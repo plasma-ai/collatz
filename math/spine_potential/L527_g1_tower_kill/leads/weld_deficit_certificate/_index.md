@@ -9,9 +9,21 @@ desc: |
 tags: []
 sources: []
 status: open
+created: 2026-07-31T08:44:21Z
+updated: 2026-07-31T08:46:01Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/_index|evidence/]]: The finite weld certificate's evidence battery: the exact bounded C
+search for two post-tape compliant pd anchors with its sharded
+parallel driver and full-frontier recompute script, an independent
+step-by-step witness verifier, a fast shard-manifest audit, and the
+aggregating main leg (exact integers, no third-party imports).
+
+***
 
 **Status: open. Tier 0 throughout.** Rungs: candidate proof for the finite
 certificate theorem and special-subgrammar demand law; computational evidence

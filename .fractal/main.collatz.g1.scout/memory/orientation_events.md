@@ -16,6 +16,20 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 93.1 — PREPARE/parent-commit timing race RECURRED (2nd occurrence); merge performed at the SYNC seat
+
+The parent's 3.13 commit e3e52a65 landed 07:08:06Z — about three
+minutes before the 93.1 PREPARE's merge check read "Already up to
+date" — so the brief's "no corpus changes" and "pages not on this
+branch" lines were accurate at write and stale at SYNC (the exact 20.1
+shape). The SYNC seat caught it via the parent's outbox row (56FFFC52
+named the landed pages), performed the merge (87e3a414, conflict-free),
+and disclosed in the ack (3F4B068B); the fan-out briefs then cited the
+filed 3.13 pages instead of radio text. 2nd occurrence of the race —
+the workaround of record (front-half seat spot-checks the parent tip
+against the brief's pre-merge hash) worked both times; canon-revision
+evidence only if it recurs at higher frequency.
+
 ## 19.14 — codex EXPERIMENT dispatch served reasoning effort NONE against the effort pin (1st occurrence; caught at dispatch verify, relaunched)
 
 The 20.9 EXPERIMENT dispatch (codex CLI, gpt-5.6-sol) came up with the

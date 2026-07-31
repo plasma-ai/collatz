@@ -16,12 +16,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-07-31T06:10:00Z
+updated: 2026-07-31T08:44:21Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/evidence/_index|evidence/]]: The div-by-2 edit-profile probe behind the gate's dichotomy verdict:
+base-3/2 words computed by the EVG25 convention (append-1 law
+verified on odd controls), edit profiles of the halving action across
+size bands and orbit positions -- global edits, empty common
+suffixes.
 
 ***
 
@@ -85,6 +91,22 @@ prefix/suffix profiles of `⟨n⟩_{3/2}` vs `⟨n/2⟩_{3/2}` over ~10⁵ even
 `n` across sizes, plus a T-orbit replay confirming the append-1 law
 and recording even-step edit statistics conditioned on anchor
 position.
+
+**Probe outcome (a reduced instance of the probe above; exact
+integers, convention verified against EVG25 Cor 3.2 on 20 odd
+controls):** on 200 odd `m` across eight size bands (comparing
+`⟨2m⟩` to `⟨m⟩`) plus 345 even positions among the first 250
+shortcut-orbit positions of seeds 27, 703, 26623, the ÷2 edit region
+is GLOBAL — for 64–128-bit `m` the median common-prefix proportion is
+0.0181, the median edit-width proportion is 0.9816, and the common
+suffix is empty in every size band
+([evidence/util/div2_edit_profile.py](evidence/util/div2_edit_profile.py)).
+The suffix-local branch is falsified as probed on this sample; the
+route stands on the expected edit-global branch — the wall above with
+its reopening condition ("any transducer class realizing ÷2 on
+`L_{3/2}`"), and the lane stays import-structure-only as fenced. A
+proof-grade closure of the dichotomy (not a sample) remains the gate's
+open form.
 
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
