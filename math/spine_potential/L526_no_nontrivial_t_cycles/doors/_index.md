@@ -9,18 +9,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T13:29:54Z
+updated: 2026-07-31T00:38:52Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
 
 [[spine_potential/L526_no_nontrivial_t_cycles/_index|..]]
 
-[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|corner_window/]]:
-Open door (rank 1, purchase-shaped): the corner cell's remaining objects are
-priced -- the named one-bit-slack integrality residue, the floor raise
-(operator-owned), and the band-scale verification gaps above m = 92; the
-certified duty atlas makes post-buy live sets mechanical.
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|corner_window/]]: Open door (rank 1, purchase-shaped): the corner cell's
+remaining objects are priced -- the named one-bit-slack
+integrality residue (the G0 coordinate of the fleet's shared
+one-bit port), the class-level budget exclusion (L619, the
+first integer-biting instrument), the floor raise
+(operator-owned), and the band-scale verification gaps above
+m = 92; the bar block carries the historical bar, the
+total-cost-to-finish restatement, the second amendment --
+the shallow-depth bar form, conditional remainder pricing
+(the flat mean is 3.6-4.9x optimistic on remainders), and the
+fixed-conductor route priced out (x-free demand, counting the
+only lever) -- and the third amendment: the interval-cover route
+priced out (Lemma C + Lemma D on the block_compression page,
+>= 2^67.09 intervals against the 2^64.44 ceiling), with the
+full-modulus exponential congruence the surviving residue shape.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

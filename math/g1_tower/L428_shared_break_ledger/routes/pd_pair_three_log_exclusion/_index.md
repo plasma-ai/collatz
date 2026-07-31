@@ -1,34 +1,28 @@
 ---
 name: g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion
 desc: |
-  Open route (candidate proof, conditional on the unminted linear-forms
-  import row): the bounded-bank consecutive-pd-pair exclusion — the
-  archimedean three-log bound collides with the exponentially small
-  telescope error on every low-low pd pair past an explicit depth
-  δ*(M), giving under H1 the pair-max bank law
+  Route realized as claim L595 (candidate proof, conditional on the
+  L591 import row): the bounded-bank consecutive-pd-pair exclusion —
+  the archimedean three-log bound collides with the exponentially
+  small telescope error on every low-low pd pair past an explicit
+  depth δ*(M), giving under H1 the pair-max bank law
   max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
   of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
-  no gap hypothesis). Mint gated on the import row plus an independent
-  re-derivation.
+  no gap hypothesis). Statement and evidence live on L595's card.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:45:00Z
-updated: 2026-07-29T17:43:27Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|..]]
 
-[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/_index|evidence/]]: Exact-integer checks of every budget leg the route composes — the
-canonical-witness identity, the pd cap, the depth step, the pair
-ledger, the epsilon-bracket, the even-step and tau budgets, the
-coefficient cap, and the on-fiber criterion — plus the door-harness
-schedules, with mutation controls. The imported linear-forms bound
-itself is not probed.
-
 ***
+
+Minted as L595 — see math/g1_tower/L595_pd_pair_three_log_exclusion/.
 
 **Status: open — candidate proof awaiting independent verification,
 Conditional on the archimedean linear-forms import for the `u ≠ 1` face
@@ -78,12 +72,14 @@ the crossing past δ ≈ C_M where the slope has fallen under
 positive-clearance pd anchor past the value-floor index with
 δ_n ≥ δ*(M) has both m_n ≤ M and m_{n+1} ≤ M. (For u_n = 1 the import is
 not consumed: L328's measure gives ε_n > 1/(360·(O^w_n)^{13.3}) — tier
-read live.) (5) THE H1 COROLLARY (TENDING consumed at L577(E) exactly):
-under H1, eventually always along pd anchors,
-max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ with explicit
-φ(Q) = c''·(Q/5)/(C·log2(Q/5)) — equivalently, for every M the low-bank
-pd anchors eventually have no two consecutive members; the sub-stream
-{n : m_n > M} has gaps ≤ 2. (6) SCOPE, LOUD: pair-max at density 1/2,
+read live.) (5) THE H1 COROLLARY (TENDING consumed at L577(E) exactly; QUALITATIVE
+form only — the explicit-rate display once shown here carried an
+undefined constant and an unproved inversion of δ*(M) and is WITHDRAWN;
+deriving an explicit rate by inverting δ*(M) is owed work on L595's
+roadmap): under H1, eventually always along pd anchors,
+max(log2 m_n, log2 m_{n+1}) → ∞ — equivalently, for every M the
+low-bank pd anchors eventually have no two consecutive members; the
+sub-stream {n : m_n > M} has gaps ≤ 2. (6) SCOPE, LOUD: pair-max at density 1/2,
 never per-anchor; bank LEVEL, never increments; no bar clause of
 break_ledger_rate cleared; the pairwise engine survives deleting H1
 (shared/L528-side credit, like every fragment); the corollary breaks at
@@ -152,7 +148,9 @@ levels → increments in the bar's currency.
 
 ## Sanity witnesses (bar clause 5)
 
-Evaluated in `evidence/main.py`: the `g ≡ 1` escape schedule (72 exact
+Evaluated in L595's `evidence/main.py`
+(math/g1_tower/L595_pd_pair_three_log_exclusion/evidence/main.py): the
+`g ≡ 1` escape schedule (72 exact
 blocks, d_n = n + 2) — pair ledger exact, structural clearance
 Q = 3d + 1, bank growth 2,765 → 4,119 bits visible, as the corollary
 demands; the two record-margin separation schedules are silent below

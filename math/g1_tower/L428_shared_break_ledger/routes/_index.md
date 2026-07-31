@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-07-29T21:32:16Z
+updated: 2026-07-30T15:48:08Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes
@@ -23,6 +23,15 @@ identities with an effective, growing seed floor per mismatch —
 H1 realizability as a pure word problem. Serves gap g1. Posed
 sub-problem: mint the reduction (pin, collapse, oracle, floor)
 and attack the word-block pigeonhole it opens at unbounded bank.
+
+[[g1_tower/L428_shared_break_ledger/routes/burst_energy_floor/_index|burst_energy_floor/]]: The cumulative burst-energy floor: for any N distinct block depths
+below the certified-CF horizon of log2(3), the summed per-block
+demand is at least quadratic in N over the range — the only
+instrument shape that survives adversarial, history-conditional
+depth ramps. Carrier is a published count pigeonhole; the companion
+Legendre rigidity forces every sub-Legendre-cheap depth onto a
+convergent-denominator progression. Closes the burst gap's
+cumulative face onto one named object: the sqrt-occupancy law.
 
 [[g1_tower/L428_shared_break_ledger/routes/collar_inertness/_index|collar_inertness/]]: Open route: split the mantissa m = 3^a m~; on the thin collar
 h(m~) <= d/(C1 (log d)^2), the effective two-log bound caps the
@@ -50,14 +59,13 @@ rungs, a half-Fermat ladder converging to log_2adic(−3)/4, and one
 tracking class per scale. Serves g1. Posed: mint the dictionary,
 then the scale-doubling digit-overlap lemma.
 
-[[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy/]]: The pay-or-certify trichotomy: the published 2-adic linear-forms
-cap on the coset demand, composed with the bank telescope, forces
-every hop of a deep g ≡ 1 tail to pay bank churn at rate ~L3·d,
-or even steps, or certify bank level >= c·d/polylog(d) — shrinking
-the demand rate law's missing object to a burst-localization
-question. Serves gap g1. Posed sub-problem: the burst gap — the
-per-window quantifier localization; gated on the linear-forms
-import row.
+[[g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy/]]: The pay-or-certify trichotomy: the minted 2-adic cap (L591) composed
+with the bank telescope forces every hop of a deep g ≡ 1 tail to pay
+bank churn ~L3·d, or even steps, or certify bank level >= v/15,835 —
+the absorption lemma (candidate) removes the cap's regime side
+condition on the continuation branch, so the certify branch carries
+no log-d factor. Serves gap g1. Posed: the burst gap; the composition
+lemma (bridge item 3) is claim-sized and now fully displayable.
 
 [[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/_index|linear_forms_import_row/]]: Card-ready, id-free draft of the explicit archimedean and 2-adic
 linear-forms import shared by the consecutive-pd exclusion, the
@@ -66,15 +74,14 @@ source statements, constants, degeneracies, and three consumption
 interfaces are pinned; the row awaits a captain-allocated claim id
 and independent source-fidelity audit.
 
-[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Open route (candidate proof, conditional on the unminted linear-forms
-import row): the bounded-bank consecutive-pd-pair exclusion — the
-archimedean three-log bound collides with the exponentially small
-telescope error on every low-low pd pair past an explicit depth
-δ*(M), giving under H1 the pair-max bank law
+[[g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Route realized as claim L595 (candidate proof, conditional on the
+L591 import row): the bounded-bank consecutive-pd-pair exclusion —
+the archimedean three-log bound collides with the exponentially
+small telescope error on every low-low pd pair past an explicit
+depth δ*(M), giving under H1 the pair-max bank law
 max(log2 m_n, log2 m_{n+1}) ≥ φ(Q_n) → ∞ along pd anchors. Sibling
 of dlog_linear_forms_trichotomy (same import gate, archimedean leg,
-no gap hypothesis). Mint gated on the import row plus an independent
-re-derivation.
+no gap hypothesis). Statement and evidence live on L595's card.
 
 [[g1_tower/L428_shared_break_ledger/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
 stream. At positive clearance, L577(C)'s RESET branch attains
@@ -83,6 +90,25 @@ induced pd skeleton are one renewal process, three meters are one
 account at three index sets, and the spacing law collapses the H2
 enemy's schedule freedom to one axis. Posed sub-problem: mint the
 biconditional, join, and spacing law with a fresh-context pass.
+
+[[g1_tower/L428_shared_break_ledger/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
+stretch composes through the bounded-bank bridge identity into a
+fixed-place relation with all interior carries 1 — the exit hop is
+the block's unique arithmetic-injection site, forcing any exit
+price into the injection currencies. First exact quanta: the
+ord-divisibility persistence law and the 3-adic write/erase
+dictionary at exit gaps. Posed: the block-level census pricing
+the record-increment law's currencies before imports.
+
+[[g1_tower/L428_shared_break_ledger/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas from
+the coefficient/enumeration role into the S-unit variable role
+extends the bounded-bank exclusions to mantissas of any size in any
+fixed finitely generated multiplicative lattice — Evertse 1984
+qualitatively, the ESS 2002 uniform count explicitly when 3 is
+outside S — forcing recurrent prime injection into the anchor bank
+stream on every divergent orbit. An arithmetic-injection-form
+fragment; posed sub-problem: the mantissa-extraction lemma and the
+enlarged-group re-run. Lead language throughout.
 
 ***
 

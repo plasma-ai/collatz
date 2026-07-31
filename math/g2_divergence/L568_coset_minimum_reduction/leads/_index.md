@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T01:54:47Z
+updated: 2026-07-30T21:19:31Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -58,14 +58,14 @@ D the carry vanishes, so the object is a section statement, not a
 quotient statement. Tier-0 lead material; identifications
 (i)-(iii) machine-checked at the (19,12) conductor.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]:
-Open lead: published subgroup-interval counts bound the
+[[g2_divergence/L568_coset_minimum_reduction/leads/dlog_avoidance_count/_index|dlog_avoidance_count/]]: Open lead: published subgroup-interval counts bound the
 NUMBER of small coset elements, so the windowed bound restates
 equivalently as discrete-log avoidance -- the dlogs of the few
 small elements avoid the wall-relevant windows. Relocates the
 mystery from minimum size to dlog position. Tier-0 lead
-material, not probed; adoption reads the probed copy on L419's
-ladder.
+material, not probed; adoption reads the live probed copy on
+L419's ladder (L419 itself is refuted-as-written terrain:
+citable, never relied on).
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/effective_density_calibration/_index|effective_density_calibration/]]:
 Open lead: BLMV's effective x2x3 results are the only unconditional effective
@@ -82,14 +82,17 @@ class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
 mantissa is exactly the least representative of 3^(−d) mod 2^g —
 deep tame gaps ARE small-representative events at 2-power
 conductors. Fence: the fitted polylog zero-run coefficient 2 is
-FALSE beyond 64 bits (exact witness at d = 5); no polylog claim
-without a theorem-level p-adic source.
+FALSE beyond 64 bits (exact witness at d = 5); Bugeaud-Laurent
+Theorem 3 gives a certified per-prefix cap but retains log(m),
+hence no offset-uniform polylog law.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]:
-Open lead: the exact conductor step identity e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'
-explains the ladder's observed recurrences as step data and gives family
-closure across step changes, including the first irregular step -- deprecating
-the 13-recurrence in favor of the law. Tier-0 lead material.
+[[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
+recurrences as step data. The fan closed form determines the
+transported twist from the determinant mode alone (no discrete
+log); signed closure (q <= 2) is refuted at seven deep conductors,
+and (BETA-CL) shows <2,3>-level closure is automatic, so the beta
+index absorbs the failure. Closed-form sign/beta/phase transport
+at every rung. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]:
 Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is the published
@@ -125,6 +128,14 @@ substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
+inventory level: no Shparlinski 2014 prime-power paper exists; the
+1999 Konyagin-Shparlinski book carries no pointwise short-window
+prime-power statement; the p = 3, k growing, full-index regime is
+Korobov's, all equidistribution (enemy direction). The one pointwise
+repulsion species at theorem level is the p-adic two-log floor
+(Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
 ladder_step_closure e'-sequence and its evidence's D_prev data,
 shares with L337's convergent ladder the rungs (3,2), (8,5),
@@ -137,6 +148,15 @@ named Upgrade is DELIVERED on this entry: (UW)/(UT), proved
 mechanical-word pair is +2^x 3^b exactly, and rho at every mediant
 lies in the parent hover coset with the sign resolved by parent
 side; runnable evidence attached. Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break/]]: Open lead (a walling result with structure): what a fixed-window
+rung-to-rung transfer of the windowed coset minima can and cannot
+be -- the exact quantity that fails to transfer (the integer lift
+of the transported carry), a proof that the natural repairs are
+circular as exact identities, and the measured binding structure
+(membership dead at two pairs, lift alone binding at the
+anchor-perfect pairs). Kills the cocycle-repulsion opener; the
+windowed-minimum door itself stays open. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/single_seam_composition/_index|single_seam_composition/]]:
 Open lead: five recorded candidates together arm most of the windowed-minimum
@@ -174,6 +194,16 @@ the prime factors of D = |2^A - 3^K|; pricing and dead ground transport;
 itinerary, (d,T)-parity, d | K are unconsumed conditioning. One mechanism pays
 both. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/succinct_witness_form/_index|succinct_witness_form/]]: Dead lead (dead by shape): once an exact polynomial-time L568
+window/floor family is pinned, a violating offset is
+NP-verifiable without walking and its count is #P, while the
+bound is exactly emptiness of that counterexample language. The
+primary brick is the shape barrier on the L566 compass lead: the
+typing is shape-determined and transfers nothing. Secondary
+bricks: the live MISSING object pins no family/floor predicate,
+and the proposed maximal-run counting collapse is false on the
+toy docket.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/three_tau_floors/_index|three_tau_floors/]]: Open lead, two floors on the 3^tau minima: (a) a rate-free
 fixed-window divergence of the minima, a two-line mint whose
 compatible-lift monotonicity is exact at small conductors with
@@ -205,9 +235,18 @@ the anchored windows -- the center gate splits into an anchor-local zone
 controlled unconditionally by size forcing and transport, and a generic-offset
 zone where the missing repulsion actually lives. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/_index|zone_ii_statement/]]: Open lead: the dlog-anchor lattice makes the Zone-I/Zone-II
+boundary exact on the pinned transport spine, and all three
+posed statement shapes are then refuted -- the bare floor by
+exact base-rung witnesses, the spacing form by an elementary
+gap theorem holding at every rung, and the factor-two counting
+form at every spine rung beyond the two enumerated.  Records
+the exact witnesses, the killing lemmas, and the surviving
+head-count question.  Tier-0 refutation record.
+
 ***
 
-Seventeen leads stand on this claim, sixteen open and one dead.
+Twenty-five leads stand on this claim, twenty-two open and three dead.
 Two localize the missing object: the zone-localization entry
 splits the center gate into an anchor-local zone covered
 unconditionally by floors and transport and a generic-offset zone

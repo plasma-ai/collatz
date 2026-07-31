@@ -1,0 +1,23 @@
+---
+name: spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/evidence
+desc: |
+  Exact stdlib corroboration of the tape forms' content (never their
+  proofs, which are kernel declarations): the period-p <= 16 census of
+  the cycle equation on words returning exactly the positive integral
+  seeds {1, 2} with each admitting word verified to be its seed's own
+  parity word, the seed recurrence nu(tail w) = T(nu w) on its residue
+  face, and the two DIV* boundary words (all-even scale 2^-N, all-ones
+  scale diverging). main.py runs all checks and exits 0.
+tags: []
+sources: []
+created: 2026-07-30T23:48:42Z
+updated: 2026-07-30T23:52:34Z
+---
+
+# spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/evidence
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/_index|..]]
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/evidence/main.py|main.py]]: ...
+
+***

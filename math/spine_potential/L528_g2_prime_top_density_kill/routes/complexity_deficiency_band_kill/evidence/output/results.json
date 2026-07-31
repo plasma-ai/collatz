@@ -1,0 +1,14 @@
+{
+  "band_blocks": 24000,
+  "band_parity_length": 65078,
+  "band_p": {
+    "8": 9,
+    "16": 26,
+    "24": 56,
+    "32": 91
+  },
+  "escape_demand_at_32": 65536,
+  "rich_p36": 991,
+  "aligned_six_cell_factors": 4096,
+  "periodic_p": 11
+}

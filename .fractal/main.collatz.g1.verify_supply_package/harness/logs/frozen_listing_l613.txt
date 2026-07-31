@@ -1,0 +1,15 @@
+pin=837cce4d04f7ea8f7e5a7578a0c5de1de2d27382
+archive_root=.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613
+.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/_index.md
+.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/_proof.md
+.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/_index.md
+.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/main.py
+.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/results.json
+.fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/lemmas.md
+sha256:
+30686b24fb5167d26a0f0e6e0b97e1971b02293c685c72a34d30629eedcf9a4d  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/_index.md
+d0d533b070d4317c097eca6a69863eda8c58724b3b85023b0349663183fa3742  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/_proof.md
+ef8f9ba87f5dc4292e170dd338339d3b9b1d844d0abb7ad81b0687a673314a29  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/_index.md
+b3e36a832a0ccb0d794020a93d4245961130530f125d2f68c18ee826ae71f32a  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/main.py
+50308dd4d6594c2003f1b083bf5532549771dc9636488eb1e5e6cefdec270138  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/g1_tower/L613_pair_uniform_census_rate/evidence/results.json
+9931272d8c4af3577a7313679fa3eb99a2b5f1023f03e1981856a6e8590979f4  .fractal/main.collatz.g1.verify_supply_package/tmp/frozen_837cce4d_l613/math/lemmas.md

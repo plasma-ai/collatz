@@ -68,11 +68,13 @@ R_p -> infinity divergent-sum cell is kill(FD)'s. Hence
 FLOOR <=> kill(DIV) AND kill(FD),
 
 and the two factors have disjoint scopes by construction. The
-factorization is EXACT rather than merely sufficient because of
-(b): on the tame side there is nothing else -- the convergent-sum
-tame cell is empty unconditionally, so kill(DIV) is equivalent to
-"no divergent orbit is cofinally tame at all", and kill(FD) is
-everything the floor demands beyond it. (For a divergent orbit
+partition and the two factor definitions alone make this
+factorization exact. Clause (b) supplies the additional
+identification of kill(DIV) with "no divergent orbit is cofinally
+tame at all": it empties the convergent-sum tame cell, while
+kill(DIV) empties the divergent-sum tame cell. Thus (b) removes
+slack from the interpretation of the DIV factor, but is used in
+neither direction of the displayed factorization. (For a divergent orbit
 with R_p -> infinity and convergent sum nothing is demanded:
 x_p = y_p R_p with y_inf < infinity is the escape-by-drift shape
 the face's other instruments price; it violates no clause here.)

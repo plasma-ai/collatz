@@ -6,7 +6,7 @@ desc: |
   kill test, the two-pass novelty audit, the creature test, the sign
   classification, dedupe-before-testing, composition-over-search,
   kill-first pre-spawn economics, the instrument-record template,
-  and the two minting process laws.
+  and the minting process laws.
 tags: []
 sources: []
 created: 2026-07-24T15:00:00Z
@@ -98,6 +98,25 @@ Three executable forms:
 
 Calibration: the single most lethal instrument on the record — a quarter of
 audited clusters die to it.
+
+**The twin-transportability pre-kill (rejection form).** An instrument whose
+candidate argument spends nothing at its named sign-sites is twin-transportable:
+it runs verbatim at c = −1. Where the transported conclusion meets the twin's
+standing countermodel — cycle-kills and all-orbits-home conclusions, falsified
+by the twin's small cycles — the instrument is rejected BEFORE any work is
+priced, and the twin witness (the verbatim c = −1 run landing on {1}, {5, 7,
+10}, or the 17-cycle) is the certificate, recorded on the ladder entry. This
+extends the sign axiom: naming the sign-site is necessary, and the argument must
+also SPEND there. The wall scoping above is part of the rule: divergence-only
+conclusions are not covered (the twin lane holds no divergence countermodel —
+they die on the ghost or the almost-all/all gap instead), and a lawful
+divergence-class kill may transfer to the twin lane intact — the in-class
+exemplar is the weld dichotomy's clause-(g) pattern (the tape_weld_dichotomy
+lead on L527's ladder): hypotheses that are limit conditions, sign consumption
+localized in a named imported carrier. Calibration: instruments maturing on the
+reformulation ladders repeatedly reached the same death by the covariance test
+after spend, when the twin certificate was computable at the plan seat for free
+— this rule moves that kill to before the first priced hour.
 
 ## The rename-of-live-lane novelty test
 
@@ -230,12 +249,46 @@ no front owns the ground — never the record's.
 
 ## Process law (minting)
 
-Two rulings, binding on any minting workflow: (i) no claim mints while a
+Four rulings, binding on any minting workflow: (i) no claim mints while a
 verifier's REQUIRED repair is undischarged — the repair blocks the mint, not the
 follow-up; (ii) quotation at minting preserves qualifiers — a quoted statement
 carries its fences, caps, and conditionals verbatim, never a strengthened
-paraphrase. Both rulings price one defect class: a mint carrying text a verifier
-had already flagged.
+paraphrase. The first two rulings price one defect class: a mint carrying text a
+verifier had already flagged.
+
+(iii) The statement-strength audit, at minting and at every repair: a statement
+sentence claims exactly what its argument forces — a fence the proof assumes
+appears in the statement block (the fleet minting rule), and a sentence of the
+form "X requires Y" carries the weakest Y the argument forces, never a
+sufficient value read as a necessary one. The second shape is the corpus's
+recurring statement defect: a uniform sufficient threshold (a staircase or
+budget value) masquerades as an exact necessity and survives coverage-style
+review because the sentence stays true enough for its conclusion — the corner
+rows' candidate-vacuity reads carried the sufficient staircase value P_2 = 150
+where exact necessity forces s_2 >= 139 (L574's candidate-fence clause now
+distinguishes the two; its evidence carries the exact-threshold check). The
+mechanical check is cheap and runs before the sentence files: for each "requires
+Y", derive the exact threshold from the cited argument; when Y descends from a
+uniform bound, expect the true threshold strictly smaller.
+
+(iv) The evidence-gating audit, at minting and at every repair: every check in
+an evidence leg is exit-determining in the content sense — falsifying what the
+check asserts must flip the leg to a nonzero exit at that check. The defect
+class this prices is the check whose condition is detached from its asserted
+content: a condition reduced to a literal-constant comparison passes even when
+the sentence it guards is made false (the corner rows' tail-threshold check
+carried the bare literal `145 > 114`, so asserting the false "needs r >= 146"
+still exited 0 — the condition now binds the exact guard inequality), and a
+generated artifact without a read-back gate accepts silent corruption (the
+sparse-comb class table lacked a digest check — one corrupted byte after
+generation exited 0; the leg now gates the pinned SHA-256, row count, and
+header). The mechanical check is a mutation audit in a scratch copy, never on
+the tracked leg: for each check, perturb the content it asserts — the expected
+constant, the bound by one, the fixture datum — run the leg, and read a nonzero
+exit whose first failure names that check; a check that cannot be made to fail
+by falsifying its content is repaired before the leg grounds any acceptance.
+Printed PASS-row counts are not the check inventory — enumerate the check sites
+from the code (one site can print twice).
 
 Fleet design, run startup sequencing, and node conventions are the node canon's
 (wiki/nodes/); pre-registration needs no separate mechanics — anatomy.md's

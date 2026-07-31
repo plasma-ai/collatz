@@ -1,5 +1,0 @@
-classes.tsv is regenerate-on-demand: run `python3 ../main.py` (writes it here beside this summary; ~30 s).
-Frozen fingerprint of the recorded table this summary replaces:
-  sha256 dce08c37f22f49d41127ae974f24a9818daeadd59881712d9204adec32acbe06
-  rows 337652 (stamp line + header + 337650 affine classes, one per (h, t) slice)
-  header: h t lo_r hi_r exception_mod_17218216 total exceptional excluded

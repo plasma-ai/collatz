@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T13:37:02Z
+updated: 2026-07-30T01:15:47Z
 ---
 
 # g0_cycles/L574_corner_unit_interval_certificate/_proof
@@ -68,6 +68,16 @@ floor(T) 2^26 > (2^58 + 1) 3^26 (margin ratio 1.0291 -- the single
 tight inequality on which "beyond L369's slice" rests); and
 x < T(1 + 4/9 + 1/100) < (3/2) T < X* by 3(floor(T)+1) < 2 X*. ∎
 
+The exact (G2), before uniform tail budgeting, already forces s_2>=139:
+its first term gives 200 T 2^{s_2}<3^{s_2}; the certified floor bounds
+satisfy 200 floor(T) 2^138 >= 3^138 and
+200 (floor(T)+1) 2^139 < 3^139. Thus s_2<=138 is impossible. The
+threshold is attained within Theorem G: take simple levels s_1=2 and
+s_2=139, no other prefinal excess, and a_K=L-1. Then J=2, (G1) and
+(G3) hold, and (G2) is exactly the certified s_2=139 inequality.
+In particular P_2=150 below is a sufficient 90-term budget, not a
+necessary threshold.
+
 **The staircase form of (G2).** With
 P_i = min{ P : 9000 * 2^{i-1} * 2^P * (floor(T)+1) < 3^P }, each
 threshold certifies T * 2^{i-1} q^{P_i} < 1/9000, and the sum over the
@@ -78,17 +88,58 @@ staircase is finite, nondecreasing, P_2 = 150, P_91 = 302, all
 25 * C(K - 489, 90) (t in [2,26], s_2 >= 400, block-isolation gaps
 >= 2, s_91 <= K - 1) -- a lower bound ~2.5 * 10^1691.
 
-## Corollary G2 (depth 2, complete)
+## Corollary G2 (depth 2, outer-box certificate)
 
-A word whose two lowest deviation levels t < t' are both simple has
-base b_{t,t'} = T(1 + q^t + 2 q^{t'}). Liveness (x - F > 2^58) forces
-t <= 28 (from q^t * 7/3 > 2^58/T). Over the cut t' <= 400 there are
-exactly 10395 live pairs, and in the same certified 1200-bit
-arithmetic every one of their bases is decided off the integers: worst
-distance to Z is 1.047e-4 at (t, t') = (5, 119); zero pairs within
-1e-6. The sufficient staircase for the remaining levels rises to
-P_3 = 163, ..., P_91 = 313. So the depth-2 stratum is emptied with no
-conductor prime and no exceptional progressions. ∎
+A word whose two lowest deviation levels t<t' are both simple has
+
+    x = b_{t,t'} + tail - corr,
+    b_{t,t'} = T(1 + q^t + 2q^{t'}),
+    tail = T sum_{m>=3} 2^{m-1}q^{s_m},
+    corr = T 2^J q^K.
+
+Retaining (G3) gives corr<2^{-15}. The certified census over
+2<=t<t'<=400, t<=28 contains 10395 pairs. Every base interval is
+decided without straddling an integer; if d_{t,t'} denotes its
+certified lower distance from Z, then
+
+    d_{t,t'} > 10^{-4} > 2^{-15}
+
+for all pairs, with the least lower distance at (5,119). Thus the
+stated tail condition tail<dist(b_{t,t'},Z) keeps
+x=b+tail-corr in the same open unit interval as b: the positive and
+negative perturbations are each smaller than the corresponding base
+margin. Hence x is nonintegral.
+
+The finite box is not itself a liveness assertion. For every covered
+word,
+
+    x-F > floor(T)(q^t+2q^{t'}) - 2^{-15},                 (5)
+    x-F < (floor(T)+1)(q^t+2q^{t'}) + 1/2.                (6)
+
+Here (5) drops the positive tail and bounds the correction using
+(G3); (6) uses tail<dist(b,Z)<=1/2 and drops the negative correction.
+The upper envelope q^t+2q^{t'}<=(7/3)q^t in (6) proves that a live
+covered word must have t<=28. The bound t'<=400 is the corollary's
+declared finite cut, not a consequence of liveness.
+
+Define LIVE-TESTED and NONLIVE-TESTED by whether the right side of
+(5) is >2^58 or the right side of (6) is <=2^58, respectively.
+Exact reverse enumeration partitions all 10395 pairs: 9654 are
+LIVE-TESTED, 741 are NONLIVE-TESTED, and none is undecided.
+In particular (28,400) is NONLIVE-TESTED. These labels have their
+literal proved meanings: every covered word at a LIVE-TESTED pair
+lies above F+2^58, while every covered word at a NONLIVE-TESTED pair
+lies in the cleared bottom slice.
+
+Finally — under the hypothesis J = 91 (the 92-block minimal-excess
+word class; for general J the term count 89 must be replaced by a
+budget depending on J-2, and pool4's witness J=1,335,003, s_1=5,
+s_2=119, s_m=P_m thereafter shows the unfenced sentence false) —
+budgeting each of the 89 remaining terms against the least
+certified distance gives the uniform sufficient staircase
+P_3=163,...,P_91=313. Therefore every word in the stated outer-box
+portion that meets this staircase is excluded, without a conductor
+prime or exceptional progressions. ∎
 
 ## Kill tests
 
@@ -97,7 +148,9 @@ conductor prime and no exceptional progressions. ∎
 c T (1 + q^t). At c* = Delta:
 b_t(c*) = 3^K (1 + q^t) = 3^K + 2^t 3^{K-t}, an exact integer -- no
 unit-interval gap exists and the certificate provably cannot fire at
-saturation. The +1 is consumed at the demand that x = S(w)/Delta be an
+saturation. At depth 2 the same identity gives
+b_{t,t'}(c*) = 3^K + 2^t 3^{K-t} + 2^{t'+1}3^{K-t'}, again an exact
+integer. The +1 is consumed at the demand that x = S(w)/Delta be an
 integer with the base bounded off Z.
 
 **L5 (real-relaxation barrier).** L5 bars exclusions built solely from
@@ -125,7 +178,9 @@ generalisation and the architectural finding, not a second mechanism.
 
 **Falsehood control (non-vacuous).** The certificate, stated exactly
 with no thresholds, run over every word of every cell with K <= 8 and
-letters <= 6 -- 2014585 words, both signs of 2^A - 3^K -- fires on
+letters <= 6 -- the 2,014,585 words with 2^A - 3^K > 0 (the full cube
+has 2,015,538; the 953 nonpositive-Delta words are skipped, where the
+certificate's hypotheses are not posed) -- fires on
 1003 words and never on a word with integral x. The inhabited twin
 cells are untouched: no rotation of the 3x-1 17-cycle at (7,11), nor
 (1,2)/(2,1) at x = 5, 7, nor (2) at x = 1, is certified.
@@ -138,10 +193,13 @@ h >= 2), so the conductor prime is uniquely load-bearing on the
 44191632 (SC) words with r <= 149 -- by word count, the Archimedean
 engine closes almost all of (SC). **By candidate relevance the
 architecture inverts
-([[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]]):** a
-corner candidate has s_2 <= 114 < 145 <= the tail argument's reach and
-< 150 <= the staircase's first step, so on the candidate set the prime
-carries 100% of the content and Theorem G carries none. Both facts are
+([[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired L575]]):** a
+corner candidate in L229's window satisfies
+n+1<2^74<2^A, hence L575's stated fence v_2(n+1)<A; it has
+s_2 <= 114 < 139, the exact (G2) threshold, as well as
+< 145 <= the tail argument's reach and < 150 <= the uniform
+staircase's first step. Thus on the candidate set the prime carries
+100% of the content and Theorem G carries none. Both facts are
 exact; a reader who keeps only one should keep the second.
 
 ## The exact fence on the route
@@ -166,7 +224,9 @@ recorded_ideation_kills_corner door]], sharpened: the wall's cost is
 not per-word (closed-form strata are free) but the low-pattern count,
 which is what the integer metric sees. An instrument indexed by the
 window integer n instead of the word's low pattern is the only way to
-break the anticorrelation, and the 2-adic index
+break the anticorrelation. For a corner-window integer,
+n+1<2^74<2^A, so the repaired L575 cell translation applies and the
+2-adic index
 p_1 = v_2(n Delta - 3^K) = v_2(n + 1) makes that instrument L369's own
 floor-adic census -- the pricing of which is
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|the

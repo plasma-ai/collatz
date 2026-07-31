@@ -1,0 +1,1285 @@
+{
+  "arithmetic": "Python integers and fractions only; no floats",
+  "checks": [
+    {
+      "detail": "G_0=0 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_0"
+    },
+    {
+      "detail": "G_1=11 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_1"
+    },
+    {
+      "detail": "G_2=22 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_2"
+    },
+    {
+      "detail": "G_3=35 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_3"
+    },
+    {
+      "detail": "G_4=48 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_4"
+    },
+    {
+      "detail": "G_5=62 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_5"
+    },
+    {
+      "detail": "G_6=76 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_6"
+    },
+    {
+      "detail": "G_7=92 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_7"
+    },
+    {
+      "detail": "G_8=107 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_8"
+    },
+    {
+      "detail": "G_9=123 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_9"
+    },
+    {
+      "detail": "G_10=140 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_10"
+    },
+    {
+      "detail": "G_11=158 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_11"
+    },
+    {
+      "detail": "G_12=176 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_12"
+    },
+    {
+      "detail": "G_13=194 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_13"
+    },
+    {
+      "detail": "G_14=214 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_14"
+    },
+    {
+      "detail": "G_15=233 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_15"
+    },
+    {
+      "detail": "G_16=254 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_16"
+    },
+    {
+      "detail": "G_17=275 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_17"
+    },
+    {
+      "detail": "G_18=296 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_18"
+    },
+    {
+      "detail": "G_19=318 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_19"
+    },
+    {
+      "detail": "G_20=341 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_20"
+    },
+    {
+      "detail": "G_21=365 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_21"
+    },
+    {
+      "detail": "G_22=388 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_22"
+    },
+    {
+      "detail": "G_23=413 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_23"
+    },
+    {
+      "detail": "G_24=438 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_24"
+    },
+    {
+      "detail": "G_25=464 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_25"
+    },
+    {
+      "detail": "G_26=490 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_26"
+    },
+    {
+      "detail": "G_27=517 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_27"
+    },
+    {
+      "detail": "G_28=544 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_28"
+    },
+    {
+      "detail": "G_29=572 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_29"
+    },
+    {
+      "detail": "G_30=601 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_30"
+    },
+    {
+      "detail": "G_31=630 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_31"
+    },
+    {
+      "detail": "G_32=660 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_32"
+    },
+    {
+      "detail": "G_33=690 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_33"
+    },
+    {
+      "detail": "G_34=721 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_34"
+    },
+    {
+      "detail": "G_35=753 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_35"
+    },
+    {
+      "detail": "G_36=785 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_36"
+    },
+    {
+      "detail": "G_37=818 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_37"
+    },
+    {
+      "detail": "G_38=851 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_38"
+    },
+    {
+      "detail": "G_39=885 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_39"
+    },
+    {
+      "detail": "G_40=919 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_40"
+    },
+    {
+      "detail": "G_41=954 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_41"
+    },
+    {
+      "detail": "G_42=990 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_42"
+    },
+    {
+      "detail": "G_43=1026 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_43"
+    },
+    {
+      "detail": "G_44=1063 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_44"
+    },
+    {
+      "detail": "G_45=1101 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_45"
+    },
+    {
+      "detail": "G_46=1139 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_46"
+    },
+    {
+      "detail": "G_47=1177 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_47"
+    },
+    {
+      "detail": "G_48=1216 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_48"
+    },
+    {
+      "detail": "G_49=1256 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_49"
+    },
+    {
+      "detail": "G_50=1296 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_50"
+    },
+    {
+      "detail": "G_51=1337 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_51"
+    },
+    {
+      "detail": "G_52=1379 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_52"
+    },
+    {
+      "detail": "G_53=1421 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_53"
+    },
+    {
+      "detail": "G_54=1464 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_54"
+    },
+    {
+      "detail": "G_55=1507 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_55"
+    },
+    {
+      "detail": "G_56=1551 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_56"
+    },
+    {
+      "detail": "G_57=1595 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_57"
+    },
+    {
+      "detail": "G_58=1640 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_58"
+    },
+    {
+      "detail": "G_59=1686 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_59"
+    },
+    {
+      "detail": "G_60=1732 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_60"
+    },
+    {
+      "detail": "G_61=1779 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_61"
+    },
+    {
+      "detail": "G_62=1826 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_62"
+    },
+    {
+      "detail": "G_63=1874 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_63"
+    },
+    {
+      "detail": "G_64=1922 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_64"
+    },
+    {
+      "detail": "G_65=1972 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_65"
+    },
+    {
+      "detail": "G_66=2021 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_66"
+    },
+    {
+      "detail": "G_67=2072 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_67"
+    },
+    {
+      "detail": "G_68=2122 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_68"
+    },
+    {
+      "detail": "G_69=2174 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_69"
+    },
+    {
+      "detail": "G_70=2226 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_70"
+    },
+    {
+      "detail": "G_71=2279 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_71"
+    },
+    {
+      "detail": "G_72=2332 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_72"
+    },
+    {
+      "detail": "G_73=2386 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_73"
+    },
+    {
+      "detail": "G_74=2440 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_74"
+    },
+    {
+      "detail": "G_75=2495 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_75"
+    },
+    {
+      "detail": "G_76=2551 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_76"
+    },
+    {
+      "detail": "G_77=2607 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_77"
+    },
+    {
+      "detail": "G_78=2663 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_78"
+    },
+    {
+      "detail": "G_79=2721 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_79"
+    },
+    {
+      "detail": "G_80=2779 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_80"
+    },
+    {
+      "detail": "G_81=2837 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_81"
+    },
+    {
+      "detail": "G_82=2896 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_82"
+    },
+    {
+      "detail": "G_83=2956 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_83"
+    },
+    {
+      "detail": "G_84=3016 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_84"
+    },
+    {
+      "detail": "G_85=3077 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_85"
+    },
+    {
+      "detail": "G_86=3138 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_86"
+    },
+    {
+      "detail": "G_87=3200 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_87"
+    },
+    {
+      "detail": "G_88=3263 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_88"
+    },
+    {
+      "detail": "G_89=3326 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_89"
+    },
+    {
+      "detail": "G_90=3390 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_90"
+    },
+    {
+      "detail": "G_91=3454 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_91"
+    },
+    {
+      "detail": "G_92=3519 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_92"
+    },
+    {
+      "detail": "G_93=3584 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_93"
+    },
+    {
+      "detail": "G_94=3651 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_94"
+    },
+    {
+      "detail": "G_95=3717 agrees with exact rational-log floor",
+      "name": "critical_c1_cumulative_zero_95"
+    },
+    {
+      "detail": "all exact gaps satisfy 1 <= g_i <= d_i",
+      "name": "critical_c1_valid_gaps"
+    },
+    {
+      "detail": "anchor suffix scores decrease strictly, so every anchor is pd",
+      "name": "critical_c1_pd_anchor_scores"
+    },
+    {
+      "detail": "next-anchor clearance is at least d_i+3 and tends to infinity",
+      "name": "critical_c1_h1_clearance"
+    },
+    {
+      "detail": "all exact R_i brackets and block-series comparisons hold",
+      "name": "critical_c1_ratio_and_series_bounds"
+    },
+    {
+      "detail": "G_0=0 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_0"
+    },
+    {
+      "detail": "G_1=10 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_1"
+    },
+    {
+      "detail": "G_2=21 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_2"
+    },
+    {
+      "detail": "G_3=34 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_3"
+    },
+    {
+      "detail": "G_4=47 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_4"
+    },
+    {
+      "detail": "G_5=60 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_5"
+    },
+    {
+      "detail": "G_6=74 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_6"
+    },
+    {
+      "detail": "G_7=89 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_7"
+    },
+    {
+      "detail": "G_8=105 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_8"
+    },
+    {
+      "detail": "G_9=121 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_9"
+    },
+    {
+      "detail": "G_10=138 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_10"
+    },
+    {
+      "detail": "G_11=155 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_11"
+    },
+    {
+      "detail": "G_12=173 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_12"
+    },
+    {
+      "detail": "G_13=191 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_13"
+    },
+    {
+      "detail": "G_14=211 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_14"
+    },
+    {
+      "detail": "G_15=230 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_15"
+    },
+    {
+      "detail": "G_16=251 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_16"
+    },
+    {
+      "detail": "G_17=271 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_17"
+    },
+    {
+      "detail": "G_18=293 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_18"
+    },
+    {
+      "detail": "G_19=315 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_19"
+    },
+    {
+      "detail": "G_20=338 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_20"
+    },
+    {
+      "detail": "G_21=361 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_21"
+    },
+    {
+      "detail": "G_22=385 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_22"
+    },
+    {
+      "detail": "G_23=409 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_23"
+    },
+    {
+      "detail": "G_24=434 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_24"
+    },
+    {
+      "detail": "G_25=460 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_25"
+    },
+    {
+      "detail": "G_26=486 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_26"
+    },
+    {
+      "detail": "G_27=513 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_27"
+    },
+    {
+      "detail": "G_28=540 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_28"
+    },
+    {
+      "detail": "G_29=568 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_29"
+    },
+    {
+      "detail": "G_30=597 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_30"
+    },
+    {
+      "detail": "G_31=626 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_31"
+    },
+    {
+      "detail": "G_32=656 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_32"
+    },
+    {
+      "detail": "G_33=686 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_33"
+    },
+    {
+      "detail": "G_34=717 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_34"
+    },
+    {
+      "detail": "G_35=749 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_35"
+    },
+    {
+      "detail": "G_36=781 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_36"
+    },
+    {
+      "detail": "G_37=813 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_37"
+    },
+    {
+      "detail": "G_38=847 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_38"
+    },
+    {
+      "detail": "G_39=881 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_39"
+    },
+    {
+      "detail": "G_40=915 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_40"
+    },
+    {
+      "detail": "G_41=950 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_41"
+    },
+    {
+      "detail": "G_42=986 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_42"
+    },
+    {
+      "detail": "G_43=1022 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_43"
+    },
+    {
+      "detail": "G_44=1059 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_44"
+    },
+    {
+      "detail": "G_45=1096 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_45"
+    },
+    {
+      "detail": "G_46=1134 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_46"
+    },
+    {
+      "detail": "G_47=1172 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_47"
+    },
+    {
+      "detail": "G_48=1212 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_48"
+    },
+    {
+      "detail": "G_49=1251 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_49"
+    },
+    {
+      "detail": "G_50=1292 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_50"
+    },
+    {
+      "detail": "G_51=1333 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_51"
+    },
+    {
+      "detail": "G_52=1374 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_52"
+    },
+    {
+      "detail": "G_53=1416 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_53"
+    },
+    {
+      "detail": "G_54=1459 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_54"
+    },
+    {
+      "detail": "G_55=1502 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_55"
+    },
+    {
+      "detail": "G_56=1546 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_56"
+    },
+    {
+      "detail": "G_57=1590 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_57"
+    },
+    {
+      "detail": "G_58=1635 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_58"
+    },
+    {
+      "detail": "G_59=1681 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_59"
+    },
+    {
+      "detail": "G_60=1727 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_60"
+    },
+    {
+      "detail": "G_61=1774 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_61"
+    },
+    {
+      "detail": "G_62=1821 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_62"
+    },
+    {
+      "detail": "G_63=1869 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_63"
+    },
+    {
+      "detail": "G_64=1917 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_64"
+    },
+    {
+      "detail": "G_65=1967 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_65"
+    },
+    {
+      "detail": "G_66=2016 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_66"
+    },
+    {
+      "detail": "G_67=2066 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_67"
+    },
+    {
+      "detail": "G_68=2117 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_68"
+    },
+    {
+      "detail": "G_69=2169 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_69"
+    },
+    {
+      "detail": "G_70=2221 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_70"
+    },
+    {
+      "detail": "G_71=2273 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_71"
+    },
+    {
+      "detail": "G_72=2327 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_72"
+    },
+    {
+      "detail": "G_73=2380 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_73"
+    },
+    {
+      "detail": "G_74=2435 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_74"
+    },
+    {
+      "detail": "G_75=2490 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_75"
+    },
+    {
+      "detail": "G_76=2545 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_76"
+    },
+    {
+      "detail": "G_77=2601 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_77"
+    },
+    {
+      "detail": "G_78=2658 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_78"
+    },
+    {
+      "detail": "G_79=2715 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_79"
+    },
+    {
+      "detail": "G_80=2773 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_80"
+    },
+    {
+      "detail": "G_81=2832 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_81"
+    },
+    {
+      "detail": "G_82=2891 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_82"
+    },
+    {
+      "detail": "G_83=2950 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_83"
+    },
+    {
+      "detail": "G_84=3011 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_84"
+    },
+    {
+      "detail": "G_85=3071 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_85"
+    },
+    {
+      "detail": "G_86=3133 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_86"
+    },
+    {
+      "detail": "G_87=3195 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_87"
+    },
+    {
+      "detail": "G_88=3257 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_88"
+    },
+    {
+      "detail": "G_89=3320 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_89"
+    },
+    {
+      "detail": "G_90=3384 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_90"
+    },
+    {
+      "detail": "G_91=3448 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_91"
+    },
+    {
+      "detail": "G_92=3513 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_92"
+    },
+    {
+      "detail": "G_93=3579 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_93"
+    },
+    {
+      "detail": "G_94=3645 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_94"
+    },
+    {
+      "detail": "G_95=3712 agrees with exact rational-log floor",
+      "name": "critical_c2_cumulative_zero_95"
+    },
+    {
+      "detail": "all exact gaps satisfy 1 <= g_i <= d_i",
+      "name": "critical_c2_valid_gaps"
+    },
+    {
+      "detail": "anchor suffix scores decrease strictly, so every anchor is pd",
+      "name": "critical_c2_pd_anchor_scores"
+    },
+    {
+      "detail": "next-anchor clearance is at least d_i+3 and tends to infinity",
+      "name": "critical_c2_h1_clearance"
+    },
+    {
+      "detail": "all exact R_i brackets and block-series comparisons hold",
+      "name": "critical_c2_ratio_and_series_bounds"
+    },
+    {
+      "detail": "AP-ramp anchor scores are nonincreasing and clearance grows",
+      "name": "comfortable_h1"
+    },
+    {
+      "detail": "from block 1 the start-ratio grows by factor >2, so FLOOR is automatic",
+      "name": "comfortable_floor_null"
+    },
+    {
+      "detail": "110 has real-convergent ratio 8/9, plus seed -5, twin seed +5",
+      "name": "period_110_sign_control"
+    },
+    {
+      "detail": "10 is the seed-1 finite-tape control and its real series diverges",
+      "name": "period_10_negative_control"
+    },
+    {
+      "detail": "p-series threshold distinguishes c=1 from c=2",
+      "name": "critical_classification_threshold"
+    },
+    {
+      "detail": "D=13 is an odd conductor",
+      "name": "weld_D_odd_8"
+    },
+    {
+      "detail": "all 256 plus and twin canonical numerators occur exactly once",
+      "name": "weld_bijection_A8"
+    },
+    {
+      "detail": "residue counts are exactly the [0,2^A) uniform baseline (19/20)",
+      "name": "weld_uniform_residue_census_A8"
+    },
+    {
+      "detail": "negation permutes [0,2^A), so the complete twin census is identical",
+      "name": "weld_twin_permutation_A8"
+    },
+    {
+      "detail": "<2> closes at identity with order 12",
+      "name": "subgroup_closes_mod_13"
+    },
+    {
+      "detail": "the +/- sheet is negation-stable and has count 236",
+      "name": "weld_sheet_twin_A8"
+    },
+    {
+      "detail": "D=7153 is an odd conductor",
+      "name": "weld_D_odd_19"
+    },
+    {
+      "detail": "all 524288 plus and twin canonical numerators occur exactly once",
+      "name": "weld_bijection_A19"
+    },
+    {
+      "detail": "residue counts are exactly the [0,2^A) uniform baseline (73/74)",
+      "name": "weld_uniform_residue_census_A19"
+    },
+    {
+      "detail": "negation permutes [0,2^A), so the complete twin census is identical",
+      "name": "weld_twin_permutation_A19"
+    },
+    {
+      "detail": "<2> closes at identity with order 1705",
+      "name": "subgroup_closes_mod_7153"
+    },
+    {
+      "detail": "the +/- sheet is negation-stable and has count 249944",
+      "name": "weld_sheet_twin_A19"
+    },
+    {
+      "detail": "full exact sheet count is 249944",
+      "name": "weld_known_249944"
+    }
+  ],
+  "comfortable": {
+    "aperiodic": true,
+    "blocks_checked": 64,
+    "classification": "convergent",
+    "div_star": true,
+    "h1": true,
+    "nearby_lane": "tschakaloff_ramp_seed_irrationality (candidate; not used)",
+    "partial_sum": {
+      "denominator": "22248379254742312524138873242007720964996542789353084636270455588754484022234787561794740780787060955745171738357644386919814358473038371738012062264560308714462378376238859354616198425203150810459464974603299247454635280497772082887860835491046856514940038929546622796375856442586880779925336862185996297032473368185847652418954227477288844599146321524401005448913873986076259229736797381663096180891824236167149474640895240590210093077851389605403912350711705594323021234439908752169942343563430840181571811047918519278467863091987911639748636871232006037522195464560263147238170383161737110345408411699995980917916315245992403904546317554558405732392194229577461312585851316510339409392170111259052387494161212065593579384694933352852734756430748960107851189259814781091720125282437670285759104382411410205291194601626908877471928173501237650946322639390040781195987611872163909637481784367039793751711242416662943333221538143679146238450034121047744842349324740022479987390012778286580052181992772808623837813681644421487622828550301164773801054962035420797106538191621811804733502253939045458175674890489136304336442283786088718112670828534045185299640471686030324758501288841927243567835435736572316964663706560683478697676880530297141948276299077010120736197231242170872398798007969279938574128188555025857578886796810118736238388988590250547538707628784498859376083935490943996102001119645296070409915982058122498487083039970352200156744892026914191806635559663594275633858152690247082165420080835935447767938912284175129656120131928170166566379175591515850186439496951277615981056879739176710592112835346556035273954235470419493062163981760060898107155480564885035599837352000292756256890147810708838269727506197710703651519782855835601204309862875989709122671945312242722337779069954703846948817153607387872006235568720209831895468576580687293665362820965321844025971613785900500846806019616209029884657078314565425210396353488275635681201086707436137608223974363567109745067",
+      "denominator_bits": 6592,
+      "numerator": "110352899132316230035882211481138732381201030135493471563772857734165272316926709538693609294424386785046255884866283470272268544266441553077268022591977320957253408180607351957450539045343108972849054170575558779445082589709199173030124709652786826523188169524291046380247128028864712942926157142467515529930909069429187490194347610695479228571276246129854053772831255401137699789932622612191391058629848066503245669592328144747451047184012749629930425699542431700701287424326076735044980454629428564947537677856732853141789930993539094839619288837284396430749985622232847211239704806125168985150842553610749939438502863215723703785032278901887193560153216169629390546143422226185924846665676362254148444710010325221850864376202011823260006314906895736295706491852839514056004700503329046910826436586649789958652949392829014478479382103648309972657553627959894625698058154834265585365955953995764167235702444303130465344451021168849552295140522408269632026153829797083732370696544256027802108037324192209819362910158896122029860772850317095541001191655681724652297362091963767111608900155416332686247237059710984025324492992515496824258999546360654765434485720488892754707001565968642217857007041680616896368261061893431701602156457679512383811767043175564279412053969082693480300111526617024958896348341196116255583548908705794473407816830170474376729435157677804099708143082029201878289551417358959162062415384721763472209549164555267070387679480703973323722365174365923956839583376055994743291569657668797121606425195132438082321713770398085257184407284528876133511178849676180406303962733719089829570410367779865752679817841785135158366818202419838772850136692223827808824209436719507365628187002327570709413192473097850339061891713997168686149607247126704813736239108309951154606207291512242865534567937810565143128289277095099564817635806205195633281151475790235745447165846509614233139597804533475117057626476614786214266635010143345089161633975535158812356773839066828847906405",
+      "numerator_bits": 6595,
+      "sha256": "3afdc88a8b9b467411df3da4b44a8d59ed832a433e4dcfff461290eb7af75ba2"
+    }
+  },
+  "controls": [
+    {
+      "DIV*": true,
+      "FLOOR_series": "divergent",
+      "H1": true,
+      "aperiodic": true,
+      "family": "critical c=1",
+      "role": "discriminated/excluded class"
+    },
+    {
+      "DIV*": true,
+      "FLOOR_series": "convergent",
+      "H1": true,
+      "aperiodic": true,
+      "family": "critical c=2",
+      "role": "critical surviving class; TIF remains open"
+    },
+    {
+      "DIV*": true,
+      "FLOOR_series": "convergent geometrically",
+      "H1": true,
+      "aperiodic": true,
+      "family": "AP ramp d_i=2i+2,g=1",
+      "role": "comfortable null; nearby Tschakaloff candidate uses AP rigidity"
+    },
+    {
+      "DIV*": true,
+      "FLOOR_series": "convergent geometrically",
+      "H1": false,
+      "aperiodic": false,
+      "family": "periodic 110 (+ lane)",
+      "role": "eventually-periodic control; nu=-5 has infinite 2-adic tape"
+    },
+    {
+      "DIV*": "plus-word gauge only",
+      "FLOOR_series": "same convergent series",
+      "H1": false,
+      "aperiodic": false,
+      "family": "periodic 110 (3n-1 twin)",
+      "role": "sign control; twin nu=+5 is the 5-7-10 cycle"
+    },
+    {
+      "DIV*": false,
+      "FLOOR_series": "divergent",
+      "H1": false,
+      "aperiodic": false,
+      "family": "periodic 10 (+ lane, seed 1)",
+      "role": "finite-tape negative control"
+    }
+  ],
+  "critical": [
+    {
+      "aperiodic": true,
+      "blocks_checked": 96,
+      "c": 1,
+      "classification": "divergent",
+      "div_star": true,
+      "h1": true,
+      "partial_sums": {
+        "16": {
+          "denominator": "285910971967376939774054136121903676444599644336360635847336700410237815147829821331508825139834974349280665237135846058573259535356061675091935530090594454548186729766431331404629765682940775134923457108472267",
+          "denominator_bits": 696,
+          "numerator": "3213352403692458195034656279723487414578923684612490641706159341182363814633223481209085181034645481928583961870452925500604083105018174122083378370868784174409956092706603824672909639125228092818720757040829793",
+          "numerator_bits": 700,
+          "sha256": "8644e4b90a188f8a06eb6922c6d950d75ce0c1e141fc8f08784697e82f5f0d65"
+        },
+        "32": {
+          "denominator": "34089772803521026377931359023924278141961141314481085357492722844810200530985617962212854800507045233513525112248238725930976280732740731369264580590500111688747710996424960427177051978717183770487609524998736628995209289573983326339911810098246222651605876552816211039952027930690742011118059382073894921061707985057790802709577426786501228815509342485678368913806448574864313774890489458160478066339573255901557820642122322406871005246121534350385496326471759450927718462181840029861128957893104800891120432506729445659339881686050895593707",
+          "denominator_bits": 1799,
+          "numerator": "477910685371783778863930092763373586526291479982987797812169582863098052900837423687020808017747415166982180783379632556458841496792249631036628785755099318405888783575792696638362754815391903425567379295657492624755564561630712803779472686018980006884829145559214362795989616744506165816289444176517960620673463243618623110296441632583936051033022738333829171912771757721425211147250448250945778529807927869072213272250132357802080034461915971042253091775097771051219213748780265132040379518980535565209815438631356875831839227978334256857793",
+          "numerator_bits": 1803,
+          "sha256": "05ae2f48b6d78cc17cf0311c5f391d5f83931e3dbc632b88c39fe04820e7b118"
+        },
+        "64": {
+          "denominator": "1301770127450583819998156685944115913155039452634439287445532056662006715609482801480634732163608262379847830993115153897533556501556878882077306952765697823174108749737464657610666815702493751121452993184985129771673860178808714846348762831195524831246987646469156838712593163066527181155342241435099812154453223569719966327609703017793289223600990714092164903504204153039650480404000072390200387102536004154023860793449754080355371063297488902995834222828469676056815578876482312053079134213062603238212398957432641406457458660603488240686363345383201357664261450102225039577135324586724850851303136220817653650416194037464151228680326279250531994056301382009792606823173165868728686115546623586526716955767845524257752128405806300401344915587890393825125860228669499778597247594456133696327173979907082763362458137090612610913082713069884944151350327784071801389926036619644966212811132544389290742724787276707739710075991290476935369487390777372368963890955138618837616427110648220482392728320339624206337936194408383949596685284419337589915536665498789995766874716827136706582396016817040133714505395997265527084148030755975967831024589939860628550226738706562266926523970444917405483132078059076677222502790741682270198509540565954877279995009706299633394944573671205320886122385645274708557034685538519508035298196821766305794469505223613341644186431460132904374547922483388281789884482413307152098356587371739551800651649428029495591679869856160247813461374527458308335930584946011022323298718810310923958054429607511512906056561984158800395036512924591425321400107",
+          "denominator_bits": 5223,
+          "numerator": "22059873044363238738530521421953116783196890663736142425159043385755657113433586661733848545871942367368853242943303660099369018126268139566110908456014647894795448697458672022621502993783392217500119866908015204869016838498827777592412905327765225636420864231591804092638540456147166352825135009244033230151883221746231888095325406298363537048320641836841300415907322275215720650646637608750343621299907042268895619790709715885735920955502085747515844392778111941358864164575816796349033560623987078375785703584733998742972991156099574991100067131008660093287744158022877191177930402513103224741075922903432180293527223443768116735720302907015653677161503606288798711471750716707724357372005393974673777295408254146225352145245923786114193278804025886632850332152772445748511151115903461044140335456911070784621494900805314192340356534443911900186658566872083585434521579051809529379441185145401656024914059925279277930587949539927079452104793978696374427497505141300872780301165545290762733734227556949673739653556310457187775926750864686185174797415349499970864044524204167094069744827219697015452911177019330007903985894648598564938173198215034676983175282710385402960702224402269737615742272226848901392988326792745342153572112816868148924388367746329480622447012523026324807968387035292271723177572879356048451830053457341471441656110322886216602418415294731867130386564706942733612832368591115489347317266710497271347229286098534610165912435744996251412436534228705659984724815690228648989595889723973940085187713937366370186984939591512171552226226073539920058017153",
+          "numerator_bits": 5227,
+          "sha256": "d50467e69443817176f371e81ee4ac027cb291871d4ceef6e781dfc360bfba05"
+        },
+        "8": {
+          "denominator": "166599860176309800046026634524986233548179040667038295235391424284221259369213254148867387",
+          "denominator_bits": 297,
+          "numerator": "1445638484492089150368480163938914250634154655521569380563330551211654420221322038751416241",
+          "numerator_bits": 300,
+          "sha256": "7ba847bd84dfb5b6276c239f8500f7dcacb4a46645b05d99f20bb8fabf19c484"
+        },
+        "96": {
+          "denominator": "18561340112366277157164730718289846321658696998597423947091433108258159799104391233197283389168703296395434711658682058768282298856469293464157050825270504086964491809465429790374382431355609212102909006419651933152550801986475903455066155379716261003057289385011374143645772233792501947812060930890990186852816886985930520594676093474852175850378849245486402797937094624511287751655420277502145840431434833390508995537351616573765337930295417366293940325048361294547439740722957040009493832587343425283611266890227890794210091259330866604296991885561197284469171531393238447568147381921682531969160079273533307345551259760887900848564570209850832419796505566891210519910048884037795958780598625415325488868864110681845665457280937497136043710716566129646395835705607850465266344895093272545551074103956509505837293577919586649363988219712403751609897525582460410125365509320813957848968653610332042796194855106611578837860814069614652969504545979358194365478171666768283509996026593491189132452865505346678769026509869908366788426659493593271686438417106066803474619263654918685534913402374644844073622964146763498762598103147743691893935794653958357315832682592462057901752400666540765523605816562741302144602751331907736390804515484495174516349131155853234551186200562247458861293488652147865166659678238151352365157735090161200207922461591595978597569610466956950541950984728280421506486835314752317286133243305054705760381245595582289902852237398210406676817138004124683028570537883574527876529410235008094243908900813484385711888347358469953999199235790018584069689587521467865468855027248486889381861911640540097197466057106243362566703856194198100721596869826731173793040366150666501585353924403239139379246561890297824505841254427003780465465935558035463522148794662458434054530143195261361317168935239730172164168741553751417996912520782490815699442562732204134316599513975007330066883289049092415561675081405321406911687237922726031581972711826116304253512020751062222476870537189993498188578542099517724653739087628049620731695957647142059997264989888653762775657208799300975824134688587881049425353042385122968550670836720190047253670169629306567793394060686012337427299303657846522793756412451928054559079956947585436878587560723743521614255315869896312277366583916536958572122904825271589385277100344594069495183602362356457907337198244728076600412719809611453338924946765302462271913707673112120189242732435617262690700144982668842771376901446019862457899843067563194012014942575287491215733164355554721497976753618660480063213893353732125864494520889479965805958226689569197435691886639512545627330167230280510493246522067723326128566787259118646813632925870674806025115974481872925002517877542635343421699151327184057739225731895378640494585659809607797507190545237047867964098217473259561863425447055963982299203802294452268882066948039232901322621880645234376065332189499841645689006408941472647343625563517394602184375556680014233387955909884472040444104723658708555447388726674871802076603829882904362520933147868469593023424032121998270282590916617503047119551476501867",
+          "denominator_bits": 10269,
+          "numerator": "348208747186638556396470201386885466010170620599487575975843132724454216722461703238288405905322809923345606022130621447868873556011741748619818633224598081383429915454614909095658294524662403498429031473114740849664260501802323698479514486250850580353249674935580829135114308043582838937527327680421757589729308525305014842333399696373288746318443255809506105429361185760613578847255184800137785651725050109889532894953872079818345507577067291951263000496248932753579494612748388190189648251366957016410642452604153597664655358695826856280853817553556747657152062797924358104251909817275558304189126323805822758730876776323139665502955707375626013331160340320425486418503369307187621081844036355639443716318014007708170539693968753517183362187000363336239534264664602199422002001212224720901033990203923358751516335505050716371321833666230048857095118645122425071311991372070117236388911740662914075831151121589503669513175234542862695157995706437791068451908891290795883965104708757065681509213552835760449846123101923687275671136657472826601840032140700165936087293932871463106917133344824252137394917607776519285112903547912301234113411343881316279153161053314526565927910318067806079351920909174515611646898363892458849152511169762443277561246582747258477749784566118670991031196637644225734775298948363275361044837738561952096716497711501721745667871327717048323548304387470483843732196155969276634441210205486708875234385258402939462087330817952691823940247097167635089080716677202689282151193362916720910530284288513496849538794238684126272868390922369179859363116070226780129410469637797501393951537848453533350041054517547320759017761218390923972345520164242159424105952308248406060657365162365971385894823536979543453980630965299079498255834837761804620250147873515391396218052122122603349434311158626461360693062911757398094385307057220422906119718283278348840901860386290963760014586010695187699605742835858060461306190124990149592003360188226929574324152409415434446844620700855377375944672971468586305012473915082007293466198721527728923050158457385924769228072740760822447006278337538432671786565238701992580816583660348497884605203052179990816135689719297352223061482785739477534913731900113322090502162013245969341212642116520263331156860172535192358467285347425293328904168642010163448951165511650312583020243249525180859248374893219725042693710772405319686751468854711603825686267938201196232941774830445506865951952643651718108053759306324560428421880933460945394718668318810234945195480388568721749216815290158842015568657827048339852102600871676815927746112830364972547310424556379686766237927643663759575490558931283435263700548351700692084934884766216807242464759730105852798434482919204421250917993960810522156804647581117435348192364303002722466329504073271752685081043736435183848177591716671716641369122125863407183140162882857790862842000231636769937294995393763083499637041662372208697109069956741202883836157818147672978761341035653745667242483275777338022885652028279577694400519003954317322637874161155778879815779179276828042369859324483330811965934988077121",
+          "numerator_bits": 10274,
+          "sha256": "4079ae96c1a4a7806bcbed15bf0fd5cbbbb4c7756a9494c071749dd6b00b5396"
+        }
+      },
+      "samples": [
+        {
+          "D_i": 0,
+          "G_i": 0,
+          "R_lower": "2^1/2^1",
+          "R_upper": "2*2^1/2^1",
+          "anchor_time": 0,
+          "d_i": 20,
+          "g_i": 11,
+          "i": 0,
+          "next_clearance_lower": 41,
+          "score": 60
+        },
+        {
+          "D_i": 20,
+          "G_i": 11,
+          "R_lower": "3^1/2^1",
+          "R_upper": "2*3^1/2^1",
+          "anchor_time": 31,
+          "d_i": 21,
+          "g_i": 11,
+          "i": 1,
+          "next_clearance_lower": 44,
+          "score": 1
+        },
+        {
+          "D_i": 41,
+          "G_i": 22,
+          "R_lower": "4^1/2^1",
+          "R_upper": "2*4^1/2^1",
+          "anchor_time": 63,
+          "d_i": 22,
+          "g_i": 13,
+          "i": 2,
+          "next_clearance_lower": 43,
+          "score": -60
+        },
+        {
+          "D_i": 86,
+          "G_i": 48,
+          "R_lower": "6^1/2^1",
+          "R_upper": "2*6^1/2^1",
+          "anchor_time": 134,
+          "d_i": 24,
+          "g_i": 14,
+          "i": 4,
+          "next_clearance_lower": 47,
+          "score": -196
+        },
+        {
+          "D_i": 188,
+          "G_i": 107,
+          "R_lower": "10^1/2^1",
+          "R_upper": "2*10^1/2^1",
+          "anchor_time": 295,
+          "d_i": 28,
+          "g_i": 16,
+          "i": 8,
+          "next_clearance_lower": 55,
+          "score": -506
+        },
+        {
+          "D_i": 440,
+          "G_i": 254,
+          "R_lower": "18^1/2^1",
+          "R_upper": "2*18^1/2^1",
+          "anchor_time": 694,
+          "d_i": 36,
+          "g_i": 21,
+          "i": 16,
+          "next_clearance_lower": 69,
+          "score": -1280
+        },
+        {
+          "D_i": 1136,
+          "G_i": 660,
+          "R_lower": "34^1/2^1",
+          "R_upper": "2*34^1/2^1",
+          "anchor_time": 1796,
+          "d_i": 52,
+          "g_i": 30,
+          "i": 32,
+          "next_clearance_lower": 99,
+          "score": -3436
+        },
+        {
+          "D_i": 3296,
+          "G_i": 1922,
+          "R_lower": "66^1/2^1",
+          "R_upper": "2*66^1/2^1",
+          "anchor_time": 5218,
+          "d_i": 84,
+          "g_i": 50,
+          "i": 64,
+          "next_clearance_lower": 155,
+          "score": -10184
+        },
+        {
+          "D_i": 6365,
+          "G_i": 3717,
+          "R_lower": "97^1/2^1",
+          "R_upper": "2*97^1/2^1",
+          "anchor_time": 10082,
+          "d_i": 115,
+          "g_i": 67,
+          "i": 95,
+          "next_clearance_lower": 214,
+          "score": -19819
+        }
+      ]
+    },
+    {
+      "aperiodic": true,
+      "blocks_checked": 96,
+      "c": 2,
+      "classification": "convergent",
+      "div_star": true,
+      "h1": true,
+      "partial_sums": {
+        "16": {
+          "denominator": "285910971967376939774054136121903676444599644336360635847336700410237815147829821331508825139834974349280665237135846058573259535356061675091935530090594454548186729766431331404629765682940775134923457108472267",
+          "denominator_bits": 696,
+          "numerator": "1655105156085703976719188967909057957252122959685141208792459732593399425563959868542300282637285506525844087818118968062642091050468231180814677612361976190226099416738066080986817457728532794876710838850835809",
+          "numerator_bits": 699,
+          "sha256": "6f76e9551d3aaf47c606e0c2ff78b6b30d6df86de1e40e66b4bc4b95c170ce49"
+        },
+        "32": {
+          "denominator": "34089772803521026377931359023924278141961141314481085357492722844810200530985617962212854800507045233513525112248238725930976280732740731369264580590500111688747710996424960427177051978717183770487609524998736628995209289573983326339911810098246222651605876552816211039952027930690742011118059382073894921061707985057790802709577426786501228815509342485678368913806448574864313774890489458160478066339573255901557820642122322406871005246121534350385496326471759450927718462181840029861128957893104800891120432506729445659339881686050895593707",
+          "denominator_bits": 1799,
+          "numerator": "205221550048550943923339328161008842138986409836229473821260545368736413179072635084717675219811509955869181037702454438586896787605039961935977395832281794184113352417005612426244373329651001648380612950462978427688256339549613448743378588115941295413476278358919506505885694649311222772010496319258738747597038004763615880438020422427222641253620338039896341029734874803312827513094783658808459692867778149639365875509467824382666457015932597390850327793211016622606844976176082518089812985131597339546814678550700890593997542964851176473281",
+          "numerator_bits": 1802,
+          "sha256": "94ec419a8e7ed4fab443c9d9991076240c8492ea41da78f2443e0652f6dee2cf"
+        },
+        "64": {
+          "denominator": "1301770127450583819998156685944115913155039452634439287445532056662006715609482801480634732163608262379847830993115153897533556501556878882077306952765697823174108749737464657610666815702493751121452993184985129771673860178808714846348762831195524831246987646469156838712593163066527181155342241435099812154453223569719966327609703017793289223600990714092164903504204153039650480404000072390200387102536004154023860793449754080355371063297488902995834222828469676056815578876482312053079134213062603238212398957432641406457458660603488240686363345383201357664261450102225039577135324586724850851303136220817653650416194037464151228680326279250531994056301382009792606823173165868728686115546623586526716955767845524257752128405806300401344915587890393825125860228669499778597247594456133696327173979907082763362458137090612610913082713069884944151350327784071801389926036619644966212811132544389290742724787276707739710075991290476935369487390777372368963890955138618837616427110648220482392728320339624206337936194408383949596685284419337589915536665498789995766874716827136706582396016817040133714505395997265527084148030755975967831024589939860628550226738706562266926523970444917405483132078059076677222502790741682270198509540565954877279995009706299633394944573671205320886122385645274708557034685538519508035298196821766305794469505223613341644186431460132904374547922483388281789884482413307152098356587371739551800651649428029495591679869856160247813461374527458308335930584946011022323298718810310923958054429607511512906056561984158800395036512924591425321400107",
+          "denominator_bits": 5223,
+          "numerator": "8012846414339455582859288171685519096885961096706070974380442183777045750205421705842301223776721288167563083434886524822944682943112513930681749102254102669029112150870004318167752125946688632586390906162798181700862689758711798546548052286349444705549144921735725712962623889162343485855194549790130596676224664759949211560651657291495551952735401759507781273628594800038754697266562148899703029002261523592486249295526477639930435212582831801185121967393500021322640654870199734947803633231870563112624510878595832075406510036472808454267796436949812065846623801831316423730769081259667895689901626983743925470952929503428666214235845245258792751073238741696102435803894408943941971120856849566995007545208195278570726610939064529642828324434910519571618900343476838536744581957215142993156130307492616928569137910753351743704124122041271817385771594118970446927117724059485309327989852635653229334126684717856786379015893025185148390361841810093695378476376299445337301369365346851655955555449195297140027928311966329009064322955125180659018457425689735392451671750779379396774150646942022983123024397723804101809049329859017965843530138203418500424155235616320514526907060317689827983479335810689638025869698760591375701238858401503318070126449849997809204806476256613473378415763058883612612267096163272887040425183812661625603041294900562789470073930834561954895085774643681023344053343295888684001774728266557205263430333361993543532465074467136009640300820741292964601931107863899208971397568967294216816675775291612545938750008654953894183450687751115404285994369",
+          "numerator_bits": 5226,
+          "sha256": "88e06debc5d6232b024a811c875dd7da00a4e9831e0936bb5aaced272a4d1fbf"
+        },
+        "8": {
+          "denominator": "166599860176309800046026634524986233548179040667038295235391424284221259369213254148867387",
+          "denominator_bits": 297,
+          "numerator": "890729925808772438727899206461533185158627521359816740652515352133882624486659557319135153",
+          "numerator_bits": 299,
+          "sha256": "d0a226919daf417b83fb054359b9758014c9b3ea8aab4376378989cadc1a6a40"
+        },
+        "96": {
+          "denominator": "18561340112366277157164730718289846321658696998597423947091433108258159799104391233197283389168703296395434711658682058768282298856469293464157050825270504086964491809465429790374382431355609212102909006419651933152550801986475903455066155379716261003057289385011374143645772233792501947812060930890990186852816886985930520594676093474852175850378849245486402797937094624511287751655420277502145840431434833390508995537351616573765337930295417366293940325048361294547439740722957040009493832587343425283611266890227890794210091259330866604296991885561197284469171531393238447568147381921682531969160079273533307345551259760887900848564570209850832419796505566891210519910048884037795958780598625415325488868864110681845665457280937497136043710716566129646395835705607850465266344895093272545551074103956509505837293577919586649363988219712403751609897525582460410125365509320813957848968653610332042796194855106611578837860814069614652969504545979358194365478171666768283509996026593491189132452865505346678769026509869908366788426659493593271686438417106066803474619263654918685534913402374644844073622964146763498762598103147743691893935794653958357315832682592462057901752400666540765523605816562741302144602751331907736390804515484495174516349131155853234551186200562247458861293488652147865166659678238151352365157735090161200207922461591595978597569610466956950541950984728280421506486835314752317286133243305054705760381245595582289902852237398210406676817138004124683028570537883574527876529410235008094243908900813484385711888347358469953999199235790018584069689587521467865468855027248486889381861911640540097197466057106243362566703856194198100721596869826731173793040366150666501585353924403239139379246561890297824505841254427003780465465935558035463522148794662458434054530143195261361317168935239730172164168741553751417996912520782490815699442562732204134316599513975007330066883289049092415561675081405321406911687237922726031581972711826116304253512020751062222476870537189993498188578542099517724653739087628049620731695957647142059997264989888653762775657208799300975824134688587881049425353042385122968550670836720190047253670169629306567793394060686012337427299303657846522793756412451928054559079956947585436878587560723743521614255315869896312277366583916536958572122904825271589385277100344594069495183602362356457907337198244728076600412719809611453338924946765302462271913707673112120189242732435617262690700144982668842771376901446019862457899843067563194012014942575287491215733164355554721497976753618660480063213893353732125864494520889479965805958226689569197435691886639512545627330167230280510493246522067723326128566787259118646813632925870674806025115974481872925002517877542635343421699151327184057739225731895378640494585659809607797507190545237047867964098217473259561863425447055963982299203802294452268882066948039232901322621880645234376065332189499841645689006408941472647343625563517394602184375556680014233387955909884472040444104723658708555447388726674871802076603829882904362520933147868469593023424032121998270282590916617503047119551476501867",
+          "denominator_bits": 10269,
+          "numerator": "115029384145535869548183150560908490117599294343659726904204371033394619588806198100934887550936891801254091611595750450422528285181527485379451474194368095211594472786692044065209951969546173830056257428674570038020525401704557801537551016777423470986877948672425855470313304048588620480575546910228111157237171077501393946550390693108014176250828442990193384184612078386199036459838498109832925657330269086379081149907460743623986317391338908988563515172866563503201585995371431673920329114987882987949349255906499346705161467299035490788409474641614817568041436695640319549416974324399607289592431966461487513223834159572483967543115245042956090714344141435057673843404549550820409009923524334759280905513094890802222123911174481466436903379773829079180205250499322117291365326841903023480462270925479493010176221202136789776876965385898409255556519500175332150911290900043148378395713745404343924380979723768304553628829138952102570217270060631941568102681730509074780893935758586547968035546681900313105163813827077112505664385306273865339016692719966349835669247981082093077246643941585668019663575147467795844923450627446352183257116058955809433085001416867798900022196898075905811555322679539038131006589634992314888990003584821627091535345529277896326255634302814174305327064756123138002835586801223832358819240764398112640618477649706253489952502880779481017415916631316481544592644862831299770161665377115344685573090274996411693525785963689196078800119166695738824919965245718485253897419606005732240342097446733836899989567110209447734931003997846377984228077738989634400942620398334042368785279691620272259987883662904955377218563955467995395100867814786283286822451909017620444315764686658007686265924070248844742091224608809524671529168177537846041415194055064731631265738142728750891733042406500239501124832190636627565631139077997819523315857981158259575291029013992876572770063810838893142105832458140205693135605510553089006700312038002399756709177367546043939952795957214931637177247498247688574113461774802291868714131313671661262746697327045301873287567943061817154857416916175740606933184184223659748288731511031396483459914747638543959836376264525920438498954053639758805801135714648290582379621350240235638015721312089756369695382443474277417589297689470667588685575158983610630588868204207211177362340631642140723158561292183099581397058061099664136925161168212165349884653770350245274602771428391946722328051558410125742113730303148792396774780950541024970141576341669471313529902172266195876463299032581077431995661553345921667844720573791321754170890738503350253647716284234631617019334744793054088043481865209296567836445477574095705363018631690514863724850997285514663125596889682940466902238403515892994602787139512545276811067229995836687329799896789881753223788303053966075264385648585893877020647929757896194228460396486296115645213080306470129602608242943608683328198260953054769005443919833538110519332266842817077763022372304633372913691820109266288546028018202184775583661311465325235730330416747741926782545034632719597058533224029812795679227766024257",
+          "numerator_bits": 10272,
+          "sha256": "f0da8a988ceff375640046f38f004fa187333a6b61894cc1f374355007a9a1cb"
+        }
+      },
+      "samples": [
+        {
+          "D_i": 0,
+          "G_i": 0,
+          "R_lower": "2^2/2^2",
+          "R_upper": "2*2^2/2^2",
+          "anchor_time": 0,
+          "d_i": 20,
+          "g_i": 10,
+          "i": 0,
+          "next_clearance_lower": 43,
+          "score": 60
+        },
+        {
+          "D_i": 20,
+          "G_i": 10,
+          "R_lower": "3^2/2^2",
+          "R_upper": "2*3^2/2^2",
+          "anchor_time": 30,
+          "d_i": 21,
+          "g_i": 11,
+          "i": 1,
+          "next_clearance_lower": 44,
+          "score": 3
+        },
+        {
+          "D_i": 41,
+          "G_i": 21,
+          "R_lower": "4^2/2^2",
+          "R_upper": "2*4^2/2^2",
+          "anchor_time": 62,
+          "d_i": 22,
+          "g_i": 13,
+          "i": 2,
+          "next_clearance_lower": 43,
+          "score": -58
+        },
+        {
+          "D_i": 86,
+          "G_i": 47,
+          "R_lower": "6^2/2^2",
+          "R_upper": "2*6^2/2^2",
+          "anchor_time": 133,
+          "d_i": 24,
+          "g_i": 13,
+          "i": 4,
+          "next_clearance_lower": 49,
+          "score": -194
+        },
+        {
+          "D_i": 188,
+          "G_i": 105,
+          "R_lower": "10^2/2^2",
+          "R_upper": "2*10^2/2^2",
+          "anchor_time": 293,
+          "d_i": 28,
+          "g_i": 16,
+          "i": 8,
+          "next_clearance_lower": 55,
+          "score": -502
+        },
+        {
+          "D_i": 440,
+          "G_i": 251,
+          "R_lower": "18^2/2^2",
+          "R_upper": "2*18^2/2^2",
+          "anchor_time": 691,
+          "d_i": 36,
+          "g_i": 20,
+          "i": 16,
+          "next_clearance_lower": 71,
+          "score": -1274
+        },
+        {
+          "D_i": 1136,
+          "G_i": 656,
+          "R_lower": "34^2/2^2",
+          "R_upper": "2*34^2/2^2",
+          "anchor_time": 1792,
+          "d_i": 52,
+          "g_i": 30,
+          "i": 32,
+          "next_clearance_lower": 99,
+          "score": -3428
+        },
+        {
+          "D_i": 3296,
+          "G_i": 1917,
+          "R_lower": "66^2/2^2",
+          "R_upper": "2*66^2/2^2",
+          "anchor_time": 5213,
+          "d_i": 84,
+          "g_i": 50,
+          "i": 64,
+          "next_clearance_lower": 155,
+          "score": -10174
+        },
+        {
+          "D_i": 6365,
+          "G_i": 3712,
+          "R_lower": "97^2/2^2",
+          "R_upper": "2*97^2/2^2",
+          "anchor_time": 10077,
+          "d_i": 115,
+          "g_i": 67,
+          "i": 95,
+          "next_clearance_lower": 214,
+          "score": -19809
+        }
+      ]
+    }
+  ],
+  "verdict": "NONVACUOUS BUT FINITE-RUNG WASHOUT: c=1 is excluded, c=2 survives; every finite prefix/rung remains exactly uniform.",
+  "welds": [
+    {
+      "A": 8,
+      "D": 13,
+      "K": 5,
+      "prefixes": 256,
+      "residue_count_max": 20,
+      "residue_count_min": 19,
+      "sheet_count": 236,
+      "sheet_size": 12,
+      "subgroup_order": 12,
+      "tail": "one c=2 FLOOR/H1 tail grafted behind each prefix",
+      "tail_extensions": 256,
+      "twin_sheet_count": 236
+    },
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "prefixes": 524288,
+      "residue_count_max": 74,
+      "residue_count_min": 73,
+      "sheet_count": 249944,
+      "sheet_size": 3410,
+      "subgroup_order": 1705,
+      "tail": "one c=2 FLOOR/H1 tail grafted behind each prefix",
+      "tail_extensions": 524288,
+      "twin_sheet_count": 249944
+    }
+  ]
+}

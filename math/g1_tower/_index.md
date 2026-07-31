@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-29T20:42:31Z
+updated: 2026-07-30T19:35:45Z
 ---
 
 # g1_tower
@@ -150,7 +150,8 @@ killed; moving windows fenced, not killed. Proved arithmetic, verified in vivo.
 anchor stream THEOREM U governs — pd is an anchor-only positional
 record, the clearance Q_r = D3 at the block's even exit has a
 closed anchor form and an exact one-block carry/reset recursion,
-and H1 holds iff Q_r tends to infinity along pd anchors. An exact
+H1 holds iff Q_r tends to infinity along pd anchors, and pd anchors
+recur beyond every index (positivity alone). An exact
 reformulation, equivalent direction; bounds nothing. Map: T.
 
 [[g1_tower/L578_clearance_financing_cap/_index|L578_clearance_financing_cap/]]: L578 (the clearance financing cap): at pd anchors Q <= 5d; on every
@@ -174,6 +175,156 @@ both endpoint mantissas <= M (no gap hypothesis), and for fixed
 within K hops — bounded-bank returns have hop distance tending to
 infinity. Conditional on the cited Evertse theorem (ineffective); the
 door's F-ledger complement narrows to the unbounded bank. Map: T.
+
+[[g1_tower/L591_linear_forms_import_row/_index|L591_linear_forms_import_row/]]: L591 (the explicit linear-forms import row, archimedean + 2-adic):
+three source-carried lower-bound theorems — the Matveev-lineage
+archimedean carrier (Ddamulira–Luca–Rakotomalala arXiv 1707.07229v1,
+§2 Thm 2), the Yu-lineage 2-adic bound (de Weger, CWI Tract 65,
+Lemma 2.6, full printed constant table), and Bugeaud–Laurent's
+sharper two-log 2-adic bound (JNT 61 (1996), Thm 3) — with
+source-literal specializations, three consumer interfaces (C1–C3),
+the degenerate-case ledger, and SHA-256 source pins. Consumed as
+published; single-source import on each leg. Map: none consumed.
+
+[[g1_tower/L592_moving_threshold_bridge_height/_index|L592_moving_threshold_bridge_height/]]: L592 (the moving-threshold bridge-height law; candidate proof,
+import-conditional on the u ≠ 1 face via L591's interface C1, the
+u = 1 face on L328 alone): a W-uniform effective endpoint
+bridge-height law (the import applied once, after all intermediate
+mantissas cancel), composed with the cross-window height recursion
+(H-REC)/(H-DROP), yields two effective moving thresholds for
+bounded-bank endpoint returns on late consecutive-pd stretches —
+K_M(t_-) linear in the stretch-minimum exit height, and H_0^M(Q)
+logarithmic in the current clearance via the geometric tail floor.
+A lower SPACING law, not a payment/supply law. Map: T.
+
+[[g1_tower/L593_first_attainer_financing_law/_index|L593_first_attainer_financing_law/]]: L593 (the first-attainer financing law): for every anchor the
+clearance is financed exactly by the FIRST pd anchor after it —
+four faces of one object (first-attainer, nearest-neighbour, record
+ledger, terminal spike), with the two repairs (reset tie priority;
+Q > 0 on the unclipped forms) part of the statement, the scope
+correction reading the row as a sharpening of L578(e), and the L305
+join (a join, not a rename). Composed with L577(E), H1 becomes a
+nearest-neighbour demand on consecutive pd anchors, TENDING
+preserved termwise. Map: T.
+
+[[g1_tower/L594_exit_regime_r1_r2/_index|L594_exit_regime_r1_r2/]]: L594 (R-1/R-2, the near-critical exit regime — one card, two
+parts): R-1, cofactor vacuity at g = 1 — consecutive mantissas
+across a gap-1 hop are coprime, so every cofactor-conditioned local
+law is satisfied vacuously on the near-critical regime and repairs
+nothing there; R-2, divergent-side self-termination, stated as an
+explicit conditional on L579(iv) — conditional on that row, the
+near-critical gap-1 non-increasing-bank regime cannot persist as a
+tail on a divergent orbit, so a divergent orbit leaves it
+infinitely often. Exit density is not claimed. Map: T.
+
+[[g1_tower/L595_pd_pair_three_log_exclusion/_index|L595_pd_pair_three_log_exclusion/]]: L595 (R2, the bounded-bank consecutive-pd-pair exclusion, three-log
+route; conditional on the L591 archimedean import for the u ≠ 1
+face): past an explicit depth δ*(M) no positive-clearance pd anchor
+of a divergent orbit has both pair mantissas ≤ M, and under H1,
+qualitatively, max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors —
+no explicit rate stated. Pair-max at density 1/2; levels, never
+increments. Map: T.
+
+[[g1_tower/L596_coset_minimum_duality_lemma/_index|L596_coset_minimum_duality_lemma/]]: L596 (the duality lemma): THEOREM U at gap 1 and L561(e) are the
+same integer identity under the slot renaming (e, n, M, t) ↔
+(d'+1, d, m', m) — the coset-minimum estate and the G1 demand
+stream sample one object, with shared extremal realizers and
+two-sign completeness on the real stream; the family crossing is
+walled (L557(c)) and nothing transports across conductor faces.
+Map: T.
+
+[[g1_tower/L597_saturated_flat_family/_index|L597_saturated_flat_family/]]: L597 (the saturated flat family): for every d >= 1 an explicit
+anchor hop of the shortcut map with gap g in {2,3,4}, cofactor law
+saturated (gcd(m, m') = 2^g - 1), score preserved (flat), local
+reset entry 5d unbounded, and m' < m — both factors of any
+cofactor-novelty-shaped payment exactly one. On the saturated coset
+no exit bar reads clearance size alone; the class-wide wall is
+refuted (the fixed-coset counterfamily forcing novelty 3 is
+recorded). A LOCAL family, chaining impossible. Map: T.
+
+[[g1_tower/L598_nonincreasing_bank_trio/_index|L598_nonincreasing_bank_trio/]]: L598 (the non-increasing-bank trio, three objects at three rungs):
+NBT — no divergent orbit's bank can stop rising (proved, effective,
+elementary + L328); NBT-F — frozen hops land logarithmically
+shallow, 2^(10 d') < 1080^10 * d^133 per hop (proved); NBT-Q — deep
+non-increasing runs are bank-length-priced, N <= 2*m_0 + 1 at
+depths >= 99 below the physical ceiling (candidate proof awaiting
+adversarial audit — the rung is part of the statement). Map: T.
+
+[[g1_tower/L599_record_skeleton_package/_index|L599_record_skeleton_package/]]: L599 (the record-skeleton package): the exact bookkeeping the
+record-financing currency uses, on one row — mandatory decrement
+rate, financing horizon, clearance caps, carry tax,
+last-argmax-is-pd, tie-safe pd-reset propagation, terminal-reset
+deferral inflation, and the (★) score/bank identity by citation.
+Bookkeeping consolidation; bounds nothing; not a discriminator;
+plus-lane (3x+1) only — the twin carry has the opposite sign (the
+5→7→10→5 fence on the card). Map: T.
+
+[[g1_tower/L600_post_tape_universality/_index|L600_post_tape_universality/]]: L600 (post-tape universality, the finite-window obstruction
+theorem): every finite odd-start parity word — with the window
+data it determines: depths and gaps of in-window runs, bank
+comparisons, regime/exit types, stretch lengths, 3-adic writes —
+is realized on a positive integer orbit strictly after tape
+exhaustion, with access payment exactly 0. No finite-window
+positional conditioning forces a new inverse-cylinder bit; pd
+flags and clearances are NOT window data — they read the unbounded
+future (the clearance fence on the card). Deletes a class of
+proofs, kills nothing. Map: T.
+
+[[g1_tower/L601_tape_infinitude_form/_index|L601_tape_infinitude_form/]]: L601 (the tape-infinitude form): L527 with the block machinery
+removed — divergence and H1 are exactly positional
+(x_N = P_N(n + S_N) exactly, so divergence is the word condition
+DIV*), and L527 is equivalent to TIF*: every parity word with DIV*
+and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
+digits. The single non-positional input is integrality of ν(w) =
+Bernstein's Φ(w); TIF* slices the open half of the
+Bernstein–Lagarias Periodicity Conjecture. A card note collapses
+the hypothesis pair on the integer slice: H1 alone forces
+x_N -> infinity, so L527 is exactly "no positive integer T-orbit
+satisfies H1". An equivalent formulation, never a reduction.
+Map: T.
+
+[[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor
+hop with both endpoint mantissas <= M has bank length
+d <= 9.4e13·ln max(M,2) for M <= 10^100, and d <= Psi_0(M) with no
+range restriction — a displayed effective form of L580(a)'s
+bounded-endpoint face, gap hypothesis deleted, every L591-consuming
+display an explicit conditional on repaired L591(A.4)/(C.2)/(C.3);
+plus the single-sided low-landing source-bank floor at kappa = 1 and
+the C→T value-transfer lemma behind T-side uses of L29(i). Map: T.
+
+[[g1_tower/L611_ess_uniform_count_import_row/_index|L611_ess_uniform_count_import_row/]]: L611 (the ESS/Evertse-Győry uniform-count import row): the
+coefficient-uniform bound for nondegenerate solutions of a linear
+equation in a finite-rank multiplicative group, with the exact
+exp((6n)^(3n)(r+1)) constant, source pins, a primary-source
+transcription, and the bridge-count specialization constants.
+Imported as published; no height or location bound. Map: none.
+
+[[g1_tower/L612_low_low_hop_census/_index|L612_low_low_hop_census/]]: L612 (the low-low hop census): ESS coefficient-uniform counts applied
+to L580's endpoint-only bridge identity give an explicit whole-orbit
+bound on every fixed-span low-bank pair, a prefix-free close-pair
+budget, uniform upper-Banach-density zero for every fixed bank, and
+an explicit return-gap exception distribution — stated as an explicit
+conditional on the L580(b) and repaired-L611 carriers. Counts but does
+not locate; no effective last exception or pd transfer. Map: T.
+
+[[g1_tower/L613_pair_uniform_census_rate/_index|L613_pair_uniform_census_rate/]]: L613 (the pair-uniform census and its rate ceiling): ESS
+coefficient-uniformity makes the L612 count orbit-free and bank-free —
+for every ordered mantissa pair, at most B_W depths land on it after W
+hops, with no divergence hypothesis at all — which upgrades to an
+explicit square-root bank-record law uniform in window position, and
+which is SHARP: the finite Eulerian word saturates the pigeonhole, so
+no multiplicity bound can force a faster window rate (onset/rarity
+scoped to the finite extremal object). Stated conditional on the
+L580(b)/L611/L612 carriers as repaired. Prices the census currency
+for the rank-1 door's supply lane. Map: T.
+
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614_supply_side_positional_saturation/]]: L614 (supply-side positional saturation): an explicit anchor word with
+DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, so no
+instrument reading only positional data plus DIV*, H1 and the displayed
+L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
+landing. Closes route (i) of L600's trichotomy for bank-level
+conclusions, leaving the seed-bitlength route as the only survivor.
+A no-go; bounds nothing, kills a proof class. Map: T.
 
 ***
 

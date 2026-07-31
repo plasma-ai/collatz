@@ -81,6 +81,20 @@ genuinely late-anchor statement. Given the wall above, the DROP horn is
 not a contradiction, so this split is a bookkeeping tool, never a
 dichotomy that can be closed by killing one side.
 
+## The wall extends to the pd chain's over-depth account
+
+Via the pd-block chain dictionary
+([[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary]]),
+`S(r) − S(r') = 5J + s` between consecutive pd anchors on
+positive-demand terrain: the `J`-account (over-depth `J = D − ⌈Q_r/5⌉`,
+equivalently pd-run length beyond the anchor, equivalently the
+saturation slack `5D − Q`) is the drop account divided by 5. This
+wall's free-supply verdict therefore transfers to
+`J`/over-depth/saturation-slack verbatim; the rank-1 door's
+wall-extension block
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]])
+carries the consequence — over-depth is a closed cost column.
+
 ## Reopening condition
 
 A candidate reopens this route only by bounding the record-drop account
@@ -95,5 +109,5 @@ The score-drop ledger and its telescope are checked exactly inside
 [the clearance_rate_path map's evidence](../../routes/clearance_rate_path/evidence/main.py)
 (the suffix-score drop ledger checks) and the drop law's strict form on
 multi-pd windows inside
-[the pd_pair_three_log_exclusion route's evidence](../../../../g1_tower/L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/main.py)
+[the pd_pair_three_log_exclusion route's evidence](../../../../g1_tower/L595_pd_pair_three_log_exclusion/evidence/main.py)
 (the budget-chain checks it composes with).

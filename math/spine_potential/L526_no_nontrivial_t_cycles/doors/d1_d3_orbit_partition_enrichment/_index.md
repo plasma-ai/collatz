@@ -72,7 +72,16 @@ delivered, sign-site carried to sign-site, no target instrument
 inserted by hand); and (4) the candidate's sign-read run through
 [[wall/wallb/excursion/L333_consumption_battery/_index|L333]]'s flip
 and invariance harnesses with planted controls, CONSUMING verdict
-required. The cell is DEAD exactly when the obstruction is proved or
+required. AMENDMENT (recorded with its reason; the original clauses
+stay visible): clause (1)(iii)'s "non-tautologically" is not
+adjudicable as an extensional condition on the invariant (the
+clause-(iii) lead below), so the anti-circularity demand binds in
+clause (3) instead, where it is derivational and checkable — the
+D1 -> D3 translation must be written clause-complete WITHOUT the
+positive kill or any target instrument inserted by hand, and clause
+(1)(iii) reads simply "implies the positive cycle kill" with its
+non-circularity warranted by clause (3)'s translation discipline.
+The cell is DEAD exactly when the obstruction is proved or
 exactly recorded at the transport-interface level, sharp enough that
 the dead cell stays dead. Anything the push produces of independent
 value graduates to its own claim and is linked.
@@ -105,9 +114,11 @@ of the walling are dead on the record (the
 blindness route]] on this door's route shelf; and "classify harder,"
 exhausted because the interface's reading at fixed sign is already
 maximal — isomorphic to the problem's own coordinates). The door
-therefore remains open, its bar
-unchanged, pending an independent pass on L586 and the owning front's
-decision on the clause-(iii) finding; the index-theoretic reading remains
+therefore remains open; the owning front's decision on the
+clause-(iii) finding is TAKEN and recorded in the bar block's
+amendment (anti-circularity moved into clause (3), where it is
+derivational and checkable), still pending an independent pass on
+L586; the index-theoretic reading remains
 conditional on L586 and is recorded on the
 [[wall/foundations/L66_no_affine_linearization/leads/aadic_duality_orbit_transport/_index|a-adic
 duality lead]]; genuinely external non-factoring constructions remain the

@@ -1,4 +1,3 @@
-2.1
 """Exact probe for the M92+ sparse-comb conductor sieve.
 
 The driver uses only the Python standard library.  It writes its artifacts to
@@ -7,6 +6,7 @@ rerun it without touching the recorded output.
 """
 
 import argparse
+import hashlib
 from fractions import Fraction
 from itertools import combinations
 from math import gcd, isqrt
@@ -67,6 +67,10 @@ EXPECTED_EXCEPTIONAL_TOTAL = 4_032_457_178_060_887_624
 EXPECTED_EXCLUDED_TOTAL = 69_431_714_670_145_654_979_690_933
 INTEGRAL_SURVIVOR_CAP = 0
 GUARANTEED_NONINTEGRAL = EXPECTED_FAMILY_TOTAL
+EXPECTED_CLASSES_SHA256 = (
+    "ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef"
+)
+EXPECTED_CLASSES_ROWS = 337_651  # header plus 337,650 class rows
 
 LOG_BITS = 520
 T_BITS = 400
@@ -356,7 +360,7 @@ def main() -> int:
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
     checks = Checks()
-    lines = ["2.1", "M92+ sparse-comb conductor probe", ""]
+    lines = ["M92+ sparse-comb conductor probe", ""]
 
     # 1. Prime, conductor, and primitive-root certificates.
     p = DELTA_PRIME
@@ -393,7 +397,6 @@ def main() -> int:
     min_exception = ORDER
     min_admissible_exception = ORDER
     class_rows = [
-        "2.1",
         "h\tt\tlo_r\thi_r\texception_mod_17218216"
         "\ttotal\texceptional\texcluded",
     ]
@@ -516,7 +519,8 @@ def main() -> int:
         "certified analytic T sandwich reproduces floor(T)",
         t_lo >> T_BITS == t_hi >> T_BITS == FLOOR_T,
     )
-    base_rows = ["2.1", "t\tbase_floor"]
+    base_rows = ["t\tbase_floor"]
+    base_intervals: dict[int, tuple[Fraction, Fraction, int]] = {}
     bases_separated = True
     for t in range(T_MIN, T_MAX + 1):
         multiplier_num = 3**t + 2**t
@@ -534,6 +538,7 @@ def main() -> int:
         bases_separated &= floor_lo == floor_hi
         bases_separated &= lo - floor_lo > Fraction(1, 100)
         bases_separated &= hi - floor_hi < Fraction(99, 100)
+        base_intervals[t] = (lo, hi, floor_lo)
         base_rows.append(f"{t}\t{floor_lo}")
     # The exact sufficient inequality
     # 18*2^74*(2/3)^r < 1/100 first holds at r=145.
@@ -565,6 +570,33 @@ def main() -> int:
         and tail_below_cent
         and INTEGRAL_SURVIVOR_CAP == 0
         and GUARANTEED_NONINTEGRAL == EXPECTED_FAMILY_TOTAL,
+    )
+
+    # Regression for the consequence sentence that killed the predecessor.
+    # This admissible small-r word is nonexceptional, hence outside the
+    # repaired exceptional-only interval clause.  Its first positive rear term
+    # already exceeds one, while a nonzero conductor residue still proves
+    # Delta does not divide S.
+    wh, wt, wr = 2, 2, 16
+    wlo = max(R_BASE_MIN, wt + 2)
+    whi = K - 89 * wh - 2
+    wexp = classes[(wh, wt)]
+    wres = corner_residue_from_definition(wt, wr, wh, p)
+    wlo_base, _, wn = base_intervals[wt]
+    tail_lower = Fraction(2 * FLOOR_T * 2**wr, 3**wr)
+    witness_ok = (
+        wlo <= wr <= whi
+        and wr % ORDER != wexp
+        and wres != 0
+        and tail_lower > 1
+        and wlo_base > wn + Fraction(1, 100)
+        and wlo_base + tail_lower > wn + 1
+    )
+    checks.check(
+        "predecessor witness (h,t,r)=(2,2,16): nonexceptional, "
+        "rear tail > 1 so the old all-member interval sentence fails, "
+        "but S mod p != 0 so Delta does not divide S",
+        witness_ok,
     )
     checks.check(
         "spacing frontier: h=13508,t=9 has exception r=97 and its "
@@ -704,6 +736,26 @@ def main() -> int:
         (X_STAR - FLOOR_T) // 2 - 2**57 == standing_remaining,
     )
 
+    # Materialize the large table before rendering the check report, then
+    # read its bytes back.  This makes the frozen digest an exit gate rather
+    # than documentation beside an unchecked artifact.
+    classes_text = "\n".join(class_rows) + "\n"
+    base_floors_text = "\n".join(base_rows) + "\n"
+    classes_path = args.out_dir / "classes.tsv"
+    base_floors_path = args.out_dir / "base_floors.tsv"
+    classes_path.write_text(classes_text)
+    base_floors_path.write_text(base_floors_text)
+    classes_bytes = classes_path.read_bytes()
+    classes_lines = classes_bytes.splitlines()
+    checks.check(
+        "generated classes.tsv has the pinned SHA-256, row count, and header",
+        hashlib.sha256(classes_bytes).hexdigest() == EXPECTED_CLASSES_SHA256
+        and len(classes_lines) == EXPECTED_CLASSES_ROWS
+        and classes_lines[0]
+        == b"h\tt\tlo_r\thi_r\texception_mod_17218216"
+        b"\ttotal\texceptional\texcluded",
+    )
+
     # Render recorded artifacts.
     lines.extend(
         [
@@ -741,8 +793,6 @@ def main() -> int:
     lines.append("ALL CHECKS PASS" if checks.ok else "CHECK FAILURE")
 
     (args.out_dir / "probe.txt").write_text("\n".join(lines) + "\n")
-    (args.out_dir / "classes.tsv").write_text("\n".join(class_rows) + "\n")
-    (args.out_dir / "base_floors.tsv").write_text("\n".join(base_rows) + "\n")
 
     print("\n".join(lines))
     return 0 if checks.ok else 1

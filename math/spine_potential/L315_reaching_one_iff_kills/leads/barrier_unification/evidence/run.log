@@ -1,0 +1,11 @@
+leg1: 25/25 cited rows read; 15 tier pins hold, quoted rows proved
+leg2a: ghost d_0=4 min=4 steps=2000; strictly increasing, 1 never attained, d_m*4^m >= 4*5^m throughout
+leg2b: cycle lengths {1: 1, 5: 3, 17: 11}; census N=1000000 tree(1)=327679 tree(5)=323351 tree(17)=348970; partition exact, cousin counts >= N^(1093/2500)
+leg2c: universal consequence/companion forms agree on all four valuations; M=(COL=0,Q=0) and N=(COL=1,Q=0); concrete-countermodel=True
+leg3a: (WD)+(Nd) systems enumerated 416; balanced 416
+leg3b: degenerate (Nd) images [3, 1, 1, 3] (not injective); orbit of 1 strictly increasing 200 steps; count(1^k)={1: 100000, 3: 100000, 4: 100000} vs N*2^-k at N=200000; Ax3 violated by order N
+leg4: k=2 modulus=4 C1=5 all-odd steps=500; Ax5_k and Ax2 hold, ray strictly increasing to 90 digits
+leg4: k=3 modulus=8 C1=9 all-odd steps=500; Ax5_k and Ax2 hold, ray strictly increasing to 90 digits
+leg4: k=4 modulus=16 C1=17 all-odd steps=500; Ax5_k and Ax2 hold, ray strictly increasing to 90 digits
+leg4: k=6 modulus=64 C1=65 all-odd steps=500; Ax5_k and Ax2 hold, ray strictly increasing to 91 digits
+PASS: live rows stand, both free-upgrade premises and the corrected direction-law countermodel hold exactly, the Type-M ceiling dichotomy holds on the enumerated range, and the ghost survives affine exactness at every checked finite modulus

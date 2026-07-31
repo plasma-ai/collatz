@@ -1,0 +1,1 @@
+/opt/homebrew/bin/timeout 600s .fractal/main.collatz.g1.verify_spine_pass/tmp/venv/bin/python .fractal/main.collatz.g1.verify_spine_pass/tmp/frozen-3b0c8dd0/math/g1_tower/L578_clearance_financing_cap/evidence/verify/main.py --seed-limit 3000 --hop-cap 20000 --output .fractal/main.collatz.g1.verify_spine_pass/harness/runs/author_evidence/L578/verify_fresh_results.json

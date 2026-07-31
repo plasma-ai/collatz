@@ -1,0 +1,145 @@
+==============================================================================
+CASE: Frame mathematics
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/frame_exact.py
+[PASS] certified CF prefix — 14 digits, atanh terms=32
+[PASS] certified mechanical ladder constants
+[PASS] all mechanical words have letters 1 or 2
+[PASS] j=8 threshold triple (64,229,293) clears all 11 families — first failing family=None
+[PASS] j=8 four worst endpoints reproduce exactly — {'F0': 1036, 'F1': 874, 'F2': 1036, 'F3': 1035}
+[PASS] j=8 endpoint-row census
+[PASS] per-level threshold boxes reproduce — {10: (678, 1354, 14909, 15587), 11: (679, 1357, 14906, 15585), 12: (679, 1358, 14906, 15585), 13: (683, 1366, 14898, 15581)}
+[PASS] shared horizon triple (683, 8132, 15581) clears all levels/families — 44 exact inequalities
+[PASS] Lemma R integer comparison agrees with direct exact powers — 800 pairs
+[PASS] j=8 valuation constants and tie block — {'nu': 53, 'tau': 611, 'shapes': [(358, -1)], 'floor': 400, 'blocks': [(358, -1, 84, 168, [(411, -1)])]}
+[PASS] j=8 exceptional-slice census — potential=626, letter-valid-even=297
+[PASS] horizon valuation witnesses are level-free where claimed — p8/2p8 block law and four exact last-term floors
+FRAME EXACT PASSED: j=8 and four horizon levels; thresholds, Lemmas E/R/V, and exact tie data reproduced.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: j8 off-by-one threshold control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/frame_exact.py --control j8_A_63
+[PASS] certified CF prefix — 14 digits, atanh terms=32
+[PASS] certified mechanical ladder constants
+[PASS] all mechanical words have letters 1 or 2
+[FAIL] j=8 threshold triple (63,229,293) clears all 11 families — first failing family=('F0.base', 63, 1039)
+[PASS] j=8 A=63 has an exact letter-valid counterconfiguration — seams=(63,100,200), signs=(-1,-1,-1), letters=(2,2,2), E63=100, base=K*2^468, 4*base>|D8|
+[PASS] j=8 endpoint-row census
+[PASS] per-level threshold boxes reproduce — {10: (678, 1354, 14909, 15587), 11: (679, 1357, 14906, 15585), 12: (679, 1358, 14906, 15585), 13: (683, 1366, 14898, 15581)}
+[PASS] shared horizon triple (683, 8132, 15581) clears all levels/families — 44 exact inequalities
+[PASS] Lemma R integer comparison agrees with direct exact powers — 800 pairs
+[PASS] j=8 valuation constants and tie block — {'nu': 53, 'tau': 611, 'shapes': [(358, -1)], 'floor': 400, 'blocks': [(358, -1, 84, 168, [(411, -1)])]}
+[PASS] j=8 exceptional-slice census — potential=626, letter-valid-even=297
+[PASS] horizon valuation witnesses are level-free where claimed — p8/2p8 block law and four exact last-term floors
+FRAME EXACT FAILED: ['j=8 threshold triple (63,229,293) clears all 11 families']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: horizon off-by-one threshold control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/frame_exact.py --control horizon_A_682
+[PASS] certified CF prefix — 14 digits, atanh terms=32
+[PASS] certified mechanical ladder constants
+[PASS] all mechanical words have letters 1 or 2
+[PASS] j=8 threshold triple (64,229,293) clears all 11 families — first failing family=None
+[PASS] j=8 four worst endpoints reproduce exactly — {'F0': 1036, 'F1': 874, 'F2': 1036, 'F3': 1035}
+[PASS] j=8 endpoint-row census
+[PASS] per-level threshold boxes reproduce — {10: (678, 1354, 14909, 15587), 11: (679, 1357, 14906, 15585), 12: (679, 1358, 14906, 15585), 13: (683, 1366, 14898, 15581)}
+[FAIL] shared horizon triple (682, 8132, 15581) clears all levels/families — first witness=(13, 'F0.base', 682, 301971)
+[PASS] Lemma R integer comparison agrees with direct exact powers — 800 pairs
+[PASS] j=8 valuation constants and tie block — {'nu': 53, 'tau': 611, 'shapes': [(358, -1)], 'floor': 400, 'blocks': [(358, -1, 84, 168, [(411, -1)])]}
+[PASS] j=8 exceptional-slice census — potential=626, letter-valid-even=297
+[PASS] horizon valuation witnesses are level-free where claimed — p8/2p8 block law and four exact last-term floors
+FRAME EXACT FAILED: ['shared horizon triple (682, 8132, 15581) clears all levels/families']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: valuation false-cap control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/frame_exact.py --control valuation_cap_p8
+[PASS] certified CF prefix — 14 digits, atanh terms=32
+[PASS] certified mechanical ladder constants
+[PASS] all mechanical words have letters 1 or 2
+[PASS] j=8 threshold triple (64,229,293) clears all 11 families — first failing family=None
+[PASS] j=8 four worst endpoints reproduce exactly — {'F0': 1036, 'F1': 874, 'F2': 1036, 'F3': 1035}
+[PASS] j=8 endpoint-row census
+[PASS] per-level threshold boxes reproduce — {10: (678, 1354, 14909, 15587), 11: (679, 1357, 14906, 15585), 12: (679, 1358, 14906, 15585), 13: (683, 1366, 14898, 15581)}
+[PASS] shared horizon triple (683, 8132, 15581) clears all levels/families — 44 exact inequalities
+[PASS] Lemma R integer comparison agrees with direct exact powers — 800 pairs
+[PASS] j=8 valuation constants and tie block — {'nu': 53, 'tau': 611, 'shapes': [(358, -1)], 'floor': 400, 'blocks': [(358, -1, 84, 168, [(411, -1)])]}
+[PASS] j=8 exceptional-slice census — potential=626, letter-valid-even=297
+[FAIL] horizon valuation witnesses are level-free where claimed — first witness=(10, 'false cap fails: 2108 is not < p8=1054')
+FRAME EXACT FAILED: ['horizon valuation witnesses are level-free where claimed']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Lemma R false-slope control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/frame_exact.py --control lemma_R_slope_plus_one
+[PASS] certified CF prefix — 14 digits, atanh terms=32
+[PASS] certified mechanical ladder constants
+[PASS] all mechanical words have letters 1 or 2
+[PASS] j=8 threshold triple (64,229,293) clears all 11 families — first failing family=None
+[PASS] j=8 four worst endpoints reproduce exactly — {'F0': 1036, 'F1': 874, 'F2': 1036, 'F3': 1035}
+[PASS] j=8 endpoint-row census
+[PASS] per-level threshold boxes reproduce — {10: (678, 1354, 14909, 15587), 11: (679, 1357, 14906, 15585), 12: (679, 1358, 14906, 15585), 13: (683, 1366, 14898, 15581)}
+[PASS] shared horizon triple (683, 8132, 15581) clears all levels/families — 44 exact inequalities
+[FAIL] Lemma R integer comparison agrees with direct exact powers — first witness=(8, 1, 64, False, True)
+[PASS] j=8 valuation constants and tie block — {'nu': 53, 'tau': 611, 'shapes': [(358, -1)], 'floor': 400, 'blocks': [(358, -1, 84, 168, [(411, -1)])]}
+[PASS] j=8 exceptional-slice census — potential=626, letter-valid-even=297
+[PASS] horizon valuation witnesses are level-free where claimed — p8/2p8 block law and four exact last-term floors
+FRAME EXACT FAILED: ['Lemma R integer comparison agrees with direct exact powers']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Commissioned-checker attribution finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/checker_attribution.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+rule_certify_j8 contains 797/797: False
+horizon_rule_prove contains 120/120: False
+selector_certify contains both commissioned counts: True
+target pages state their different own counts: True
+ATTRIBUTION FINDING: 797/797 and 120/120 belong to selector_certify.py, not the two commissioned target checkers.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Checker-attribution planted repair
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/checker_attribution.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control repaired
+rule_certify_j8 contains 797/797: True
+horizon_rule_prove contains 120/120: True
+selector_certify contains both commissioned counts: True
+target pages state their different own counts: True
+ATTRIBUTION FINDING ABSENT
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Horizon exact-data table-label finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/table_label.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+unqualified logarithm headers present: True
+checker records bit_length()-1 floors: True
+D10 witness: odd>1, floor(log2|D10|)=50490, |D10|!=2^50490: True
+TABLE-LABEL FINDING: the table displays log2 values as integers, but the certificate computes their floors.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Horizon table-label planted repair
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/table_label.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control floor_headers
+unqualified logarithm headers present: False
+checker records bit_length()-1 floors: True
+D10 witness: odd>1, floor(log2|D10|)=50490, |D10|!=2^50490: True
+TABLE-LABEL FINDING ABSENT
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: j8 dossier-threshold mutation finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/dossier_mutation.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+mutation=false F0 threshold mutation
+author checker return code=0
+output tail:
+    "F1_F2_F3": "last traded defect is the unique 3-adic minimum; 9 coordinate boundary rows checked",
+    "shifted_coordinate_boundary_rows": 9
+  }
+}
+DOSSIER-GATE FINDING: the false S1>=63 mutation was accepted because the checker hard-codes 64 but does not compare that threshold with its dossier.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: j8 genuinely gated census control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot3/dossier_mutation.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control covered_census
+mutation=covered census mutation
+author checker return code=1
+output tail:
+  File "<frozen-root>/math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/rule_certify_j8.py", line 762, in kill_tests
+    assert phrase in statement
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError
+CONTROL: the genuinely gated census mutation was rejected.
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+LOT3 HARNESS PASSED: 4/4 clean/finding legs passed and 7/7 planted controls/repairs flipped to nonzero.

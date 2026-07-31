@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:20:00Z
-updated: 2026-07-29T12:53:44Z
+updated: 2026-07-30T08:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form
@@ -204,6 +204,32 @@ ledger layer, where it is provably inert — and it must be spent there at
 **unbounded precision** (value growth, mass, size: Archimedean content), never
 residue-locally, by the lifting fence above.
 
+The design law has been tested against a full residue-local injection, and it
+held. Pricing the moved corner `NT ∧ H2 ∧ Σ2^{−R_j} < ∞` at the mantissa
+layer in this route's own coordinates reproduces this section exactly — the
+cylinder modulus at `2^{1+Σ(γ_i+δ_{i+1})}`, the per-hop congruence above, the
+infinite-word limit at the unique-seed statement credited to L10(a′) and
+L115(i) — and then stalls at exactly the obligation this section names:
+whether one explicit 2-adic point is a positive rational integer. Three facts
+from that pricing are worth carrying. The *periodic* sub-case is not open at
+all:
+[[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a)'s sign
+criterion excludes every positive-drift period and turns the rest into
+bounded cycles, so the corner's live enemy set is aperiodic words only. The
+*endpoint-coset* comparison cannot fire at any finite depth: by the
+coset-floor identity, at most one cylinder seed has endpoint mantissa below
+`3^{D_N}` — the least representative, exactly when its endpoint is below the
+modulus — and that endpoint IS the coset representative, so the route's
+refutable content is the boundedness of the computable seed floor `(r_N)`,
+itself effective (the witness word's floor passes `2^16297` by `N = 6000`).
+And the remaining obligation has a reference class: a multiplicatively
+defined least representative staying `O(N²)` is a
+small-least-representative demand of the same shape as Mahler's Z-number and
+`⌊(3/2)^n⌋` problems, where the individual-orbit direction is open — the
+direction a kill needs is the hard one. That reading is prose judgment, not a
+theorem; the mantissa-layer filing lives on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+
 **Fence 3 (the reset-toll ceiling).** The one-hop toll `3d' ≤ 2g + Q_r` and
 every rearrangement of it are closed to this sub-problem. Its Archimedean
 form `A^3 < 2^{5g+q_r}(m')^3` (with `A = x_e+1`, `q_r = max(0, 3d'−2g)`) is
@@ -268,28 +294,48 @@ clause (f) with the bank retained,
 produce *growth* against that display, not merely a bound, because a bounded
 contribution is `O(1)` against companions linear in `τ`.
 
-**The residual corner is a chartered cell of the DIV-face program.**
-Injection 2's entire residue is the corner `Σ_j 1/x_{r_j} = ∞` under NT —
-necessary form: for every `ε > 0`, `R_j < (1+ε)log_2 j` infinitely often
-(sub-logarithmic runaway) — and via this route's own §(2)
-(`CT ⟺ liminf R_p < ∞`) plus the anchor/odd-point run comparison
-(`Σ_odd 1/x ≤ 3Σ_anchors 1/x_r`), that corner is **verbatim the `kill(FD)`
-cell of [[g2_divergence/L393_exact_factorization/_index|L393]](a)** — the
-second factor of FLOOR, with a filed reduction (L393(d)) to the two-band
-residual at the `2^j/j^{2+ε}` count shape (cone L330 + L343 + L341 + L535).
-The corner is **`(d,g)`-ledger-satisfiable jointly with NT and H2 at
-`V = 1`**: two explicit words over *this fence's own two block types* land
-inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and an
-adaptive-greedy word, exponent `1/2` — both machine-checked), the
-anchor-coordinate, H2-joint twins of L393(c)'s Terras-lifting fence. So the
-fence this route already carries against ledger-only arguments covers
-injection 2's residue too; **not claimed empty**, and **not a Diophantine
-region** (a vanishing-per-block-`Δ` construction would force the convergents
-of `log_2 3`, but the witnesses need none). Consequence for aiming: the
-corner belongs to the DIV-face program's two-band residual, which consumes
-Archimedean content exactly as this route's design law requires — it is not
-fresh territory for a CARRY-face pose, and if `kill(FD)` lands, the bank is
-bounded on the whole CARRY face and injection 2 is dead permanently.
+**FLOOR is the landed external injection, and the residual corner moves.**
+The imported theorem on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]
+gives `sum_odd 1/x < infinity` on every divergent positive orbit. Composed
+with the anchor/odd-run comparison, L379's factor bracket, and the exact
+anchor factorisation, it forces
+
+```
+P_inf < infinity,
+sum_j 2^{-R_j} < infinity,
+sum_j 2^{g_j}/A_j < infinity.
+```
+
+The proof, sign-site audit and twin answer are filed at
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]].
+Thus the former `NT AND H2 AND sum_j 2^{-R_j} = infinity` corner — L393(a)'s
+`kill(FD)` cell at the ledger vocabulary — is orbit-dead under FLOOR. The
+old adaptive grammar and Family N's band sub-family remain valid ledger
+fences but are not divergent-orbit candidates.
+
+The pre-FLOOR ledger record is preserved: the former corner is verbatim the
+`kill(FD)` cell of [[g2_divergence/L393_exact_factorization/_index|L393]](a)
+— the second factor of FLOOR, with a filed reduction (L393(d)) to the
+two-band residual at the `2^j/j^{2+ε}` count shape (cone
+L330 + L343 + L341 + L535); two explicit words over this fence's own two
+block types land inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and
+an adaptive-greedy word, exponent `1/2` — both machine-checked, both now
+orbit-dead as divergent-orbit candidates while remaining valid ledger
+fences); and the region is **not Diophantine** — a construction with
+vanishing per-block `Δ` would force the convergents of `log_2 3`, but the
+witnesses need none.
+
+The FLOOR-compatible corner is
+`NT AND H2 AND sum_j 2^{-R_j} < infinity`. It is still satisfiable in the
+`(d,g)` projection: on `g_j = 1`, choose `d_j in {1,2}` greedily so that
+`R_j` tracks `2 log_2(j+2)` within one after a finite prefix. Then NT holds,
+the ledger series is bounded by a multiple of `sum_j(j+2)^{-2}`, and every
+anchor is pd with clearance in `{1,4}`. This is a grammar object, not an
+orbit. Consequently the route still owes its posed mantissa and global
+integrality kill; FLOOR removes the divergent-series cell but supplies no
+contradiction on the moved convergent-series corner. L393(d)'s two-band
+residual prices the former cell and has no direct purchase on the latter.
 
 ## The posed sub-problem
 
@@ -358,14 +404,26 @@ swapped, wrong recursion shift, reversed implication, and two stream mutations.
 What the probe cannot do is seek the falsifier that matters, a divergent orbit.
 It exists to stop a wrong identity or a wrong recursion from being built on.
 
-## Literature flag for the front's survey
+## Literature standing (the owed survey, delivered)
 
 `v2(T(x)+1) = v2(x+1) - 1` and the `x+1` coordinates are elementary and already
 recorded as such in this corpus; the bank identity of (1) is an immediate
 consequence, and **no novelty is claimed for it** against the classical
-parity-vector, `2`-adic conjugacy and stopping-time literature. A survey is owed
-before any statement here is fixed for filing as a claim of record. Flag, not a
-survey.
+parity-vector, `2`-adic conjugacy and stopping-time literature. The owed survey
+was run at theorem level (full-text sweeps of two annotated bibliographies for
+bank-product identities): the `(x+1)`-clock EVEN-STEP bank product
+`Q_k = prod_{even steps}(1 + 1/(x_i+1))` is elementary and **unpublished as
+stated** — every bank-product identity found in the indexed literature is
+odd-clock. Nearest published kin, to cite wherever a statement here is fixed
+for filing: Crandall 1978 (`C_{q,r}` analysis) and Eliahou 1993–Rozier
+Lemma 2.5 (`T^j(n)/n = 2^{-j} prod(3 + 1/m_k)`) — the odd-clock duals;
+Kuttler 1994 (`T^k(2^k n - 1) = 3^k n - 1`, the run law's iterated form,
+folklore as recorded); Pan 2000 (the monotone bank functional `D_k`, odd-step
+factor `(3/4)(1 + 1/(3x))`). Also recorded here for the next touch of that
+row: Rozier's Theorem 2.6 mechanism (distinct-values bank cap
+`prod(1 + 1/(3m)) = O(j^{1/6})`) is the published sibling of L579(vi)'s
+`log2(N+1)` distinct-values telescope error. No priority risk found;
+tier-0 survey verdict, not a claim of record.
 
 ## What this entry deliberately does not do
 

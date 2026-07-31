@@ -1,0 +1,154 @@
+{
+  "probe": "tschakaloff_h1_ramp_single_value_collapse",
+  "arithmetic": "exact Python integers and fractions",
+  "precision_bits": 4096,
+  "series": {
+    "T_9over4_8over9": {
+      "terms_used": 64,
+      "omitted_tail_term_v2_lower_bound": 4224
+    },
+    "T_9over4_32over81": {
+      "terms_used": 63,
+      "omitted_tail_term_v2_lower_bound": 4221
+    }
+  },
+  "identities": {
+    "nu_equals_original_mod_2K": true,
+    "nu_equals_collapsed_mod_2K": true,
+    "qdifference_identity_mod_2K": true,
+    "original_equals_collapsed_mod_2K": true
+  },
+  "finite_modification_transports": [
+    {
+      "cutoff": 24,
+      "flipped_positions": [
+        0
+      ],
+      "base_prefix_ones": 20,
+      "modified_prefix_ones": 19,
+      "affine_multiplier": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "direct_equals_transport_mod_2K": true
+    },
+    {
+      "cutoff": 24,
+      "flipped_positions": [
+        2
+      ],
+      "base_prefix_ones": 20,
+      "modified_prefix_ones": 21,
+      "affine_multiplier": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "direct_equals_transport_mod_2K": true
+    },
+    {
+      "cutoff": 24,
+      "flipped_positions": [
+        1,
+        7,
+        10
+      ],
+      "base_prefix_ones": 20,
+      "modified_prefix_ones": 19,
+      "affine_multiplier": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "direct_equals_transport_mod_2K": true
+    }
+  ],
+  "pade_z_equals_one_rows": [
+    {
+      "n": 6,
+      "m_floor_3n_over_5": 3,
+      "integral": true,
+      "predicted_v2": 198,
+      "actual_v2": 198,
+      "valuation_exact": true,
+      "height_bits": 182.02895195717204,
+      "v2_minus_height_bits": 15.97104804282796
+    },
+    {
+      "n": 8,
+      "m_floor_3n_over_5": 4,
+      "integral": true,
+      "predicted_v2": 348,
+      "actual_v2": 348,
+      "valuation_exact": true,
+      "height_bits": 324.6771661970322,
+      "v2_minus_height_bits": 23.322833802967807
+    },
+    {
+      "n": 10,
+      "m_floor_3n_over_5": 6,
+      "integral": true,
+      "predicted_v2": 592,
+      "actual_v2": 592,
+      "valuation_exact": true,
+      "height_bits": 556.0818393083517,
+      "v2_minus_height_bits": 35.91816069164827
+    },
+    {
+      "n": 12,
+      "m_floor_3n_over_5": 7,
+      "integral": true,
+      "predicted_v2": 836,
+      "actual_v2": 836,
+      "valuation_exact": true,
+      "height_bits": 790.6562949039128,
+      "v2_minus_height_bits": 45.343705096087206
+    },
+    {
+      "n": 14,
+      "m_floor_3n_over_5": 8,
+      "integral": true,
+      "predicted_v2": 1122,
+      "actual_v2": 1122,
+      "valuation_exact": true,
+      "height_bits": 1066.4397705113922,
+      "v2_minus_height_bits": 55.560229488607774
+    },
+    {
+      "n": 16,
+      "m_floor_3n_over_5": 9,
+      "integral": true,
+      "predicted_v2": 1450,
+      "actual_v2": 1450,
+      "valuation_exact": true,
+      "height_bits": 1383.432270697941,
+      "v2_minus_height_bits": 66.56772930205898
+    }
+  ],
+  "pade_scope": "This is the z=1 exact integer-form/valuation harness only; it is not a proof or citation for z=32/81.",
+  "mutations": {
+    "Q_wrong_ladder_point": {
+      "wrong_argument": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "terms_used": 64,
+      "first_differing_bit": 4,
+      "breaks_qdifference_mod_2K": true,
+      "omitted_tail_term_v2_lower_bound": 4096
+    },
+    "C_coefficient_4_over_9_to_5_over_9": {
+      "first_differing_bit": 0,
+      "breaks_ramp_identity_mod_2K": true
+    }
+  },
+  "integrity_assertions": {
+    "nu_equals_original_mod_2K": true,
+    "nu_equals_collapsed_mod_2K": true,
+    "qdifference_identity_mod_2K": true,
+    "all_three_finite_modification_transports": true,
+    "all_six_pade_forms_integral": true,
+    "all_six_predicted_valuations_exact": true,
+    "both_mutations_detected": true,
+    "all_omitted_series_terms_divisible_by_2K": true
+  },
+  "elapsed_seconds": 0.08447250002063811
+}

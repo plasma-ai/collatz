@@ -62,9 +62,10 @@ This proves F + 2^58 < x < 3T/2 < X*.
 Exact certificates give p = 17218217 prime,
 p - 1 = 2^3 * 53 * 40609 with prime cofactors, p | Delta with
 2^A == 3^K == 5853653 (mod p), and z = 2 * 3^{-1} (mod p) of exact
-order p - 1 (the evidence certifies primitivity by the exhaustive log
-table: the orbit closes at k = p - 1 having hit p - 1 distinct
-classes). Reducing (1) modulo p and collecting the r-dependence:
+order p - 1 (the evidence certifies primitivity by prime-cofactor
+exponent tests: z^{p-1} == 1 and z^{(p-1)/q} != 1 for each prime
+q | p - 1, the `primitive_checks` list of evidence/main.py). Reducing
+(1) modulo p and collecting the r-dependence:
 
     S(w_{h,t,r}) == C_t + D_h z^r  (mod p),                            (2)
     C_t = 3^K (1 + z^t) - 2^{K+91},
@@ -113,6 +114,28 @@ census minimum 154 clears it with ratio ~38.6.
 
 Items 3 and 4 together exclude every word of (SC). ∎
 
+The unit-interval conclusion in step 4 is deliberately scoped:
+only the exceptional progressions use (3)-(4), so only their fixed
+points are asserted to lie in the 25 intervals. Nonexceptional words
+are excluded by the conductor congruence in step 3, which proves
+nonintegrality without locating their fixed points in those
+intervals. Thus the all-member conclusion is nonintegrality, and that
+conclusion alone implies zero integer measure.
+
+## 5. Candidate relevance under the repaired fence
+
+For a hypothetical corner cycle in L229's window,
+n+1 < 2^74 < 2^A, so the explicit cell hypothesis
+v_2(n+1)<A in
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired
+L575]] holds. Its corner caps give r=s_2<=114 and, at that level,
+h<=138. Hence at most 2397*137=328389 triples from (SC) can be
+candidate words. Every exceptional progression begins at r>=154, so
+all candidate-relevant triples are nonexceptional and step 3's
+conductor-prime argument excludes them. This is the only use of
+L575; it uses the repaired statement with its fence, never the
+predecessor's false unconditional cell translation.
+
 ## Sign-site and saturation
 
 For the affine family 3x + c the closure is x Delta = c S(w); the +1
@@ -133,5 +156,5 @@ stops: at (h, t) = (13508, 9) the class representative is 97 and
 fails is the uniform tail argument, not the exclusion. Extending (SC)
 requires an exception-specific interval branch or a second conductor
 factor -- and, per the design fence
-[[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]], any
+[[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired L575]], any
 extension worth building must first be checked candidate-relevant.

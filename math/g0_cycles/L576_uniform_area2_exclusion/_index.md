@@ -160,6 +160,13 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
 
 - [x] Statement of record posed and filed with the candidate-proof
   dossier and exact-arithmetic evidence at every enumerable level.
+- [x] Root docket-B verdict on the repaired Lemma SZ:
+  REFUTED-AS-STATED, narrow — the "j >= 4" header overstated the
+  uniform derivation's scope (proved uniform at j >= 6; j = 6, 7, 8
+  machine-exhaustive; the j = 5 clauses proved by the verifier's own
+  enumeration). Repair executed 2.9: the SZ header restated to
+  j >= 6 (all Theorem A2 consumes), with the j = 4, 5 coverage
+  routed through the finite scans as the dossier already proves.
 - [x] Independent adversarial audit of the dossier returned:
   refuted-as-stated on the uniform bridge (Lemma SZ underived; the
   3.47/2.47 margins under-derived by an exact 0.003433) — the
@@ -174,10 +181,14 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
   from L372 alone, so no new audit exposure is inherited). The
   repaired whole stands at candidate proof awaiting adversarial
   audit, tier 0.
-- [ ] Independent fresh-context adversarial audit of the REPAIRED
-  dossier (the open act; staged into the verify channel's next
-  pooled pass with the recorded highest-risk surfaces as the attack
-  map).
+- [x] Independent fresh-context adversarial audit of the REPAIRED
+  dossier (pool #2, steward `verify_area2_shell`): **refutation
+  failed** — the repaired dossier survived a four-leg disjoint attack
+  (finite ground truth, W2S surface, margin splice, tail interlocks;
+  each leg with a planted flipping control), with three
+  non-load-bearing findings disclosed in the graded report. Keeper
+  harness and report adopted at `evidence/verify/`. Any tier motion
+  remains the gate's, not this page's.
 - [x] The magnitude-2 single-defect component of the metric area-2
   shell: landed at every magnitude as
   [[g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]

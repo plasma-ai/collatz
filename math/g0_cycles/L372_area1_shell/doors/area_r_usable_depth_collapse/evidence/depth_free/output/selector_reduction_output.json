@@ -1,0 +1,193 @@
+{
+ "standing": "candidate reduction, author-recorded, tier 0; (S1) NOT proved",
+ "criterion": "Delta(r,j) = log2|D_j| - log2 K_{r,j} - b/2 > O(1)",
+ "size_lemmas": {
+  "S1": "log2 K_{r,j} = p_j - p_{r+1} + log2(q_j/q_{r+1}) + O(m) \u2014 OPEN; route: L618(ii) matching sum, all-unmatched matching dominates",
+  "S2": "log2|D_j| = p_j - log2 q_{j+1} + O(1) \u2014 classical convergent theory"
+ },
+ "levels": [
+  {
+   "j": 8,
+   "q_j": 665,
+   "min_admissible_r": 4,
+   "max_admissible_r": 6,
+   "delta_at_r8": null
+  },
+  {
+   "j": 9,
+   "q_j": 15601,
+   "min_admissible_r": 6,
+   "max_admissible_r": 7,
+   "delta_at_r8": null
+  },
+  {
+   "j": 10,
+   "q_j": 31867,
+   "min_admissible_r": 6,
+   "max_admissible_r": 8,
+   "delta_at_r8": 11819.429336477375
+  },
+  {
+   "j": 11,
+   "q_j": 79335,
+   "min_admissible_r": 6,
+   "max_admissible_r": 9,
+   "delta_at_r8": 11817.120180855572
+  },
+  {
+   "j": 12,
+   "q_j": 111202,
+   "min_admissible_r": 6,
+   "max_admissible_r": 10,
+   "delta_at_r8": 11816.609123223772
+  },
+  {
+   "j": 13,
+   "q_j": 190537,
+   "min_admissible_r": 6,
+   "max_admissible_r": 11,
+   "delta_at_r8": 11810.029050838562
+  },
+  {
+   "j": 14,
+   "q_j": 10590737,
+   "min_admissible_r": 6,
+   "max_admissible_r": 12,
+   "delta_at_r8": 11803.92982604301
+  },
+  {
+   "j": 15,
+   "q_j": 10781274,
+   "min_admissible_r": 6,
+   "max_admissible_r": 13,
+   "delta_at_r8": 11801.804982684302
+  },
+  {
+   "j": 16,
+   "q_j": 53715833,
+   "min_admissible_r": 6,
+   "max_admissible_r": 14,
+   "delta_at_r8": 11797.674539799944
+  },
+  {
+   "j": 17,
+   "q_j": 171928773,
+   "min_admissible_r": 6,
+   "max_admissible_r": 15,
+   "delta_at_r8": 11795.03946419511
+  },
+  {
+   "j": 18,
+   "q_j": 225644606,
+   "min_admissible_r": 6,
+   "max_admissible_r": 16,
+   "delta_at_r8": 11794.559249813487
+  },
+  {
+   "j": 19,
+   "q_j": 397573379,
+   "min_admissible_r": 6,
+   "max_admissible_r": 17,
+   "delta_at_r8": 11789.75073075386
+  },
+  {
+   "j": 20,
+   "q_j": 6189245291,
+   "min_admissible_r": 6,
+   "max_admissible_r": 18,
+   "delta_at_r8": 11785.645225575454
+  },
+  {
+   "j": 21,
+   "q_j": 6586818670,
+   "min_admissible_r": 6,
+   "max_admissible_r": 19,
+   "delta_at_r8": 11782.31423613443
+  },
+  {
+   "j": 22,
+   "q_j": 65470613321,
+   "min_admissible_r": 6,
+   "max_admissible_r": 20,
+   "delta_at_r8": 11777.866925614371
+  },
+  {
+   "j": 23,
+   "q_j": 137528045312,
+   "min_admissible_r": 6,
+   "max_admissible_r": 21,
+   "delta_at_r8": 11774.436492130662
+  },
+  {
+   "j": 24,
+   "q_j": 753110839881,
+   "min_admissible_r": 6,
+   "max_admissible_r": 22,
+   "delta_at_r8": 11769.066075726014
+  },
+  {
+   "j": 25,
+   "q_j": 5409303924479,
+   "min_admissible_r": 6,
+   "max_admissible_r": 23,
+   "delta_at_r8": 11765.370059989831
+  },
+  {
+   "j": 26,
+   "q_j": 6162414764360,
+   "min_admissible_r": 6,
+   "max_admissible_r": 24,
+   "delta_at_r8": 11764.867964562507
+  },
+  {
+   "j": 27,
+   "q_j": 11571718688839,
+   "min_admissible_r": 6,
+   "max_admissible_r": 25,
+   "delta_at_r8": 11761.919063411036
+  },
+  {
+   "j": 28,
+   "q_j": 52449289519716,
+   "min_admissible_r": 6,
+   "max_admissible_r": 26,
+   "delta_at_r8": 11756.581247048045
+  },
+  {
+   "j": 29,
+   "q_j": 431166034846567,
+   "min_admissible_r": 6,
+   "max_admissible_r": 27,
+   "delta_at_r8": 11753.426086493186
+  },
+  {
+   "j": 30,
+   "q_j": 483615324366283,
+   "min_admissible_r": 6,
+   "max_admissible_r": 28,
+   "delta_at_r8": 11749.681151565928
+  }
+ ],
+ "known_threshold_fits": {
+  "6,8": {
+   "A": 64,
+   "C": 293
+  },
+  "8,10": {
+   "A": 678,
+   "C": 15587
+  },
+  "8,11": {
+   "A": 679,
+   "C": 15585
+  },
+  "8,12": {
+   "A": 679,
+   "C": 15585
+  },
+  "8,13": {
+   "A": 683,
+   "C": 15581
+  }
+ }
+}

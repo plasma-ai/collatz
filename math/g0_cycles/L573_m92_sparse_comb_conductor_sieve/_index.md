@@ -1,17 +1,14 @@
 ---
 name: g0_cycles/L573_m92_sparse_comb_conductor_sieve
 desc: |
-  L573 -- REFUTED AS STATED: the statement's all-member consequence
-  "every member's x lies in one of 25 unit intervals" is false —
-  member (h, t, r) = (2, 2, 16) has rear tail
-  > 2 floor(T) (2/3)^16 > 3.4e19, so its x exceeds every listed
-  endpoint. The primary nonintegrality theorem survives: all
+  L573 -- repaired sparse-comb conductor sieve. All
   69431718702602833040578557 sparse-comb words at the m = 92 corner
   cell have nonintegral fixed point (conductor prime 17218217 kills
   the nonexceptional classes; exceptional progressions have
   r >= 154 and die by certified fractional separation). Repair =
-  scope the interval sentence to the exceptional progressions.
-  Map: shortcut T.
+  the 25-unit-interval enclosure is stated only for the exceptional
+  progressions, and candidate relevance is scoped by L575's repaired
+  valuation fence. Map: shortcut T.
 tags: []
 sources: []
 id: L573
@@ -50,22 +47,32 @@ statement: |
   r-free base b_t = T(1 + q^t - 2^{91} q^K) lies in
   (n_t + 1/100, n_t + 99/100) for a certified integer n_t
   (t = 2..26), and the rear tail is positive and < 1/100 for every
-  r >= 145 (tail guard 1800 * 2^{74+145} < 3^{145}), so x lies
-  strictly in (n_t, n_t + 1). Every member's x therefore lies in
-  one of 25 unit intervals: the exclusion subtracts ZERO integers
-  from the corner window's live population. COMPOSITION: to read
-  this as excluding word shapes of a hypothetical 92-cycle, the W92
-  prefix rides verbatim -- conditional on, consumed as stated
-  hypotheses: C2 (the verified floor X0 = 2^71 - 1; computational
-  provenance), C7 (the SdW printed ceiling band), C8 (the
-  21'-certified ladder stall K >= q' -- L119), and Theorem 21'
-  (L183); no input from SdW Lemma 7. The fixed-cell theorem itself
-  consumes none of them. [map: shortcut T]
-status: refuted
+  r >= 145 (tail guard 1800 * 2^{74+145} < 3^{145}), so every
+  EXCEPTIONAL member lies strictly in its corresponding
+  (n_t, n_t + 1). Nonintegrality of all members, rather than an
+  all-member interval enclosure, is why the exclusion subtracts
+  ZERO integers from the corner window's live population.
+  CANDIDATE RELEVANCE (conditional on L575 at tier >= 1; L575
+  currently holds tier 0, so this clause carries L575's stated
+  hypotheses and its provisional standing, never more): under L575's
+  repaired cell fence
+  v_2(n+1) < A, which every corner application satisfies because
+  n+1 < 2^74 < 2^A, a corner candidate in this family must have
+  r <= 114 and h <= 138; hence at most 328389 parameter triples are
+  candidate-relevant, and all are nonexceptional and killed by the
+  conductor prime. COMPOSITION: to read this as excluding word
+  shapes of a hypothetical 92-cycle, the W92 prefix rides verbatim
+  -- conditional on, consumed as stated hypotheses: C2 (the verified
+  floor X0 = 2^71 - 1; computational provenance), C7 (the SdW
+  printed ceiling band), C8 (the 21'-certified ladder stall
+  K >= q' -- L119), and Theorem 21' (L183); no input from SdW
+  Lemma 7. The fixed-cell nonintegrality theorem itself consumes
+  none of those W92 hypotheses. [map: shortcut T]
+status: proved
 tier: 0
-depends_on: [L2, L229, L370]
+depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -86,11 +93,23 @@ nonintegrality theorem is untouched.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|evidence/]]: Machine evidence for L573: primality and primitivity certificates
 at p = 17218217, all 337650 exception-class certificates with
-substitution checks, the 25 base floors from a directed-series
+substitution checks, the generated class table's pinned SHA-256,
+row count, and header as an exit gate, the 25 base floors from a
+directed-series
 400-bit sandwich for T, the r >= 145 tail guard at its exact
 threshold, the exact family counts, the saturation control at
 (K,A) = (5,8), the twin-cell controls, and the docket coverage
 arithmetic reconciled against L370's corner count.
+The predecessor witness (h,t,r)=(2,2,16) is checked as
+nonexceptional, is shown by exact arithmetic to escape the
+exceptional-only interval enclosure, and remains nonintegral
+because its carry residue is nonzero modulo the conductor prime.
+
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/_index|leads/]]: Leads of L573: the fixed-conductor class-demand fence -- the x-free
+identity b_A - S = Delta makes every fixed-divisor closure demand a
+pure counting question against the admissible completion set, and
+the counting fails at every depth at the corner; structural
+omission is the surviving shape.
 
 ***
 
@@ -114,11 +133,15 @@ measure of the distance that remains.
    subtracts nothing from the corner window's live population of
    2999134612042387894158 odd minima above F + 2^58 (the count is
    [[g0_cycles/L370_duty_atlas_descent/_index|L370]]'s corner-interval
-   count 2999278727230463750030 minus L369's 2^57-odd slice); every
-   member's x lies in one of 25 unit intervals.
+   count 2999278727230463750030 minus L369's 2^57-odd slice). This is
+   because every member has nonintegral x. Only the exceptional
+   progressions are enclosed in the 25 displayed unit intervals.
 2. **Candidate-relevance scope (the deviation-gap fence,
-   [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]]).** A
-   corner candidate word has second deviation level s_2 <= 114, while
+   [[g0_cycles/L575_corner_deviation_gap_fence/_index|the repaired
+   L575]]).** Under its stated valuation fence
+   v_2(n+1) < A — satisfied at the corner by
+   n+1 < 2^74 < 2^A — a corner candidate word has second deviation
+   level s_2 <= 114, while
    this proof's tail argument needs r >= 145: the conductor prime
    carries 100% of the candidate-relevant content, on at most 328389
    of the family's 69431718702602833040578557 words (t <= 26,
@@ -143,23 +166,23 @@ shape, exact location, conductor reduction, exceptional emptying).
 Then run the machine leg: `python3 evidence/main.py` (~30 s, standard
 library only; writes its recorded tables to `evidence/output/`). Exit
 0 = every certificate, count, control, and exact inequality passes,
-including the saturation fixture (all 35 words at (K,A) = (5,8) fail
+including the generated class table's pinned digest, row count, and
+header, the saturation fixture (all 35 words at (K,A) = (5,8) fail
 c = 1 closure and realize at c* = Delta = 13) and the twin controls
 (the 3x-1 17-cycle's rotations, x = 5, 7 at (2,3), x = 1 at (2)).
 
-**Standing.** Refuted as stated: the independent verify pass (docket
-#1, pinned commit 92e35f0) refuted the statement's all-member
-unit-interval consequence, re-verified by the commissioning front
-before this label moved ([_refutation.md](_refutation.md)). The
-primary nonintegrality theorem — the count, the modular sieve, the
-first exceptional representative at 154, and the exceptional
-enclosure — survived the independent pass's strongest attacks and its
-full forward-log permutation re-derivation (337650 classes recovered
-exactly); it is a surviving fragment, recorded not promoted. The
-statement's candidate-relevance clause also cites L575, itself now
-refuted as stated (its surviving caps are what the clause consumes —
-fragment survival is not a batch pass). The steward report's formal
-grading and the root countersign are pending; no tier is asserted.
+**Standing.** Author-recorded repaired whole. The 25-unit-interval
+sentence is restricted to the exceptional progressions for which its
+tail hypothesis is proved; zero integer measure now follows directly
+from the all-member nonintegrality theorem. Candidate relevance reads
+only L575's repaired, explicitly fenced corner caps. The predecessor
+counterexample remains in [_refutation.md](_refutation.md) and is an
+executed regression fixture: it escapes the interval enclosure because
+it is nonexceptional, but the conductor residue still proves it
+nonintegral. The generated 337650-row class table is read back and
+checked against its pinned digest, row count, and header before a
+zero exit. Independent adversarial audit of this restated whole is
+the open act; no independent tier is asserted.
 
 ## Roadmap
 
@@ -171,16 +194,41 @@ grading and the root countersign are pending; no tier is asserted.
 - [x] Independent adversarial audit returned: refuted-as-stated on
   the all-member 25-unit-interval consequence
   ([_refutation.md](_refutation.md)).
-- [ ] REPAIR (the successor statement): scope the interval sentence
-  to the exceptional progressions (r >= 154), restate the
-  candidate-relevance clause against L575's repaired fence, and
-  re-enter the verify channel as the restated whole.
+- [x] REPAIR: the interval sentence is scoped to the exceptional
+  progressions (r >= 154), candidate relevance consumes L575's
+  repaired fence, the predecessor witness is an executed regression,
+  and the generated class-table digest is exit-determining.
+- [x] Pool #3 independent verification: refuted-as-stated on the
+  proof-method sentence (_proof.md:65, "exhaustive log table" vs the
+  actual prime-cofactor exponent certificate); repaired in place. The
+  conductor sieve's mathematics survived all attacks; part (e)'s batch
+  reading clears with L575's repair in the same wave. Keeper harness:
+  evidence/verify/ (pool #3 steward, frozen-pin instrument).
+- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 2,
+  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  "The repaired proof-method sentence matches the frozen code, and
+  the sparse-comb fixed-cell nonintegrality theorem, 337,650
+  exception classes, 25 base floors, exact tail threshold, and
+  candidate-cap arithmetic survived a new quotient-log/CRT route";
+  the whole-row kill is report-contract part (e) alone: the
+  candidate-relevance clause consumes L575 at tier 0 under the
+  strict batch rule. RE-SCOPED at 2.11 REVIEW (071D1582): the
+  clause now declares its L575 conditionality explicitly in the
+  statement — a scope annotation, not a math change; the
+  unconditional fixed-cell theorem is untouched. Adjudication call,
+  on the record: pool4's own conditional-clear ("if the commissioner
+  classifies L575's false utility sentence outside the row being
+  graded, the conditional batch reading would clear") is ADOPTED —
+  L575's twin-duty/check-count surfaces were documentation defects
+  outside L573's consumed content (the fence laws themselves
+  survived lot 1), so L573's mathematics stands whole with the
+  declared conditionality.
 - [ ] The exception-specific interval branch that would extend the
   family past h = 13507 -- worth building only if a successor family
   clears the repaired fence first.
 
-**Next:** nothing on this row itself moves the kill; the front's next
-swing is priced on
+**Next:** independently audit the restated whole. Nothing else on this
+row moves the kill; the front's next swing is priced on
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|the
 corner_window door]] against its stated bar (candidate-relevant
 integers per odd step), which this row scores zero on.

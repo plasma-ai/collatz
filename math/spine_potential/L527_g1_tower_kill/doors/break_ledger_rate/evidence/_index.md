@@ -1,17 +1,19 @@
 ---
 name: spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence
 desc: |
-  Executed witnesses for the door's repaired clause 1 (the
-  per-window family, the iterated staircase, the stretch ledger),
-  the exit census driver with its independent re-implementation
-  (the sharpened question measured; CGN's globality kill), and the
-  saturated flat family driver with its orbit-replaying control
-  (the wall against clearance-priced exit bars) — exact integers,
-  mutation-controlled.
+  Executed witnesses for the door's repaired clause 1, the exit
+  census driver with its independent re-implementation, the
+  saturated flat family driver with its orbit-replaying control,
+  the block-level census (generator of record, four independent
+  checks, the dip analysis), the cheap-window run-cap disproof
+  witnesses, the menu-resolution and polynomial-classification
+  machine faces, and the radical-currency slack checks (the
+  slackness arithmetic, the tight-face pinch, the fresh-prime
+  calibration probe) — exact integers, mutation-controlled.
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
-updated: 2026-07-29T23:41:42Z
+updated: 2026-07-30T16:13:53Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence
@@ -25,12 +27,84 @@ globally pd, `Q = 3d' − 2`; orbits run to 1 in exact integers. Run:
 `python3 bar_currency_witness.py`; expect `RESULT GREEN` (printed rows
 match the door's table).
 
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/block_census.py|block_census.py]]:
+the block-level census generator of record (maximal-stretch block
+identities assembled exactly, valuation-ordering audit, exit-carry
+factorizations, the ord-memory / v_3-dictionary / exit-tree tables).
+Run: `python block_census.py --seed-max 100000 --step-cap 500000
+--output <path>.json`; data artifacts of record beside it
+(`block_census_results.json`, `block_census_results_ord_memory.tsv`,
+`block_census_results_v3_dictionary.tsv`,
+`block_census_results_exit_tree.tsv`, `block_census_run.log`).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/block_census_results.json|block_census_results.json]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/block_census_results_exit_tree.tsv|block_census_results_exit_tree.tsv]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/block_census_results_ord_memory.tsv|block_census_results_ord_memory.tsv]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/block_census_results_v3_dictionary.tsv|block_census_results_v3_dictionary.tsv]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/block_census_run.log|block_census_run.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_aggregate.log|dip_aggregate.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_aggregate.py|dip_aggregate.py]]:
+the length-3 dip decomposition by entry coset over the exit-tree table
+(reads `block_census_results_exit_tree.tsv` beside it; log beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_dedupe.log|dip_dedupe.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_dedupe.py|dip_dedupe.py]]:
+the dedup collapse — the dip cell's raw blocks reduce to 4 entry
+states, the entire B-exit mass the single state `(d, m) = (1, 61)` (log
+beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_mechanism.log|dip_mechanism.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_mechanism.py|dip_mechanism.py]]:
+the three coset lemmas (regime-gap law, mod-8 split, no bank rise from
+depth 1) and the escalator law — enumeration-verified, zero violations
+(log beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_realized.log|dip_realized.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_realized.py|dip_realized.py]]:
+realized (1, 5 mod 8) length-3 block mass vs the class-uniform coset
+prediction (log beside it).
+
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/exit_price_probe.py|exit_price_probe.py]]:
 the exit census driver (the door's exit-census block, the CGN candidate
 and its globality kill, the height-column window census) — 100,554
 deduplicated seeds, exact integers, eight planted mutations. Run:
 `python3 exit_price_probe.py --seed-max 100000 --step-cap 500000
 --output <path>.json`; expect `RESULT GREEN` (~2 min).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_census.log|indep_census.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_census.py|indep_census.py]]:
+independent re-implementation — structural counts and the corrected
+3-adic face table over all 1,354,874 generalized exits (log beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_census_blockexits.log|indep_census_blockexits.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_census_blockexits.py|indep_census_blockexits.py]]:
+the face table restricted to block exits — reproduces
+150,713 / 13,488 / 95,554 / 41,671 / 9,475 / 4,013 exactly (log beside
+it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_controls.log|indep_controls.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_controls.py|indep_controls.py]]:
+the ord-lattice lemma check (58,476 instances, 0 violations), the
+twin-lane sign mutation, and the p = 3 informativeness probe (log
+beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_pilot_and_pd.log|indep_pilot_and_pd.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/indep_pilot_and_pd.py|indep_pilot_and_pd.py]]:
+the strict-regime pilot table to six decimals (the pilot-pair
+correction) and the pd/clearance example (log beside it).
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/independent_census_control.py|independent_census_control.py]]:
 independent re-implementation of the census (anchors by walking maximal
@@ -55,16 +129,57 @@ seed reaching 1 in 3,003 shortcut steps): all 8 windows `E = 1`,
 `ΣQ = 1058`. Run: `python3 iterated_staircase_witness.py 3 8`; expect
 `RESULT GREEN`.
 
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/menu_resolution_check.py|menu_resolution_check.py]]:
+the menu-resolution law's machine face (the trichotomy, the constant
+read past the resolution, the finite-menu kill, the `a = 4b` trivial
+case; germ grid × anchor grid in exact integers; three registered
+mutations). Run: `python3 menu_resolution_check.py`; expect
+`VERDICT: PASS menu_resolution_check`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.log|newprime_rate_probe.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.py|newprime_rate_probe.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_results.json|newprime_rate_results.json]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/polynomial_classification_check.py|polynomial_classification_check.py]]:
+the polynomial-observable classification's machine face
+(`v2(f(x)) = μ·d + O(1)` with slope the multiplicity of `x + 1` in `f`,
+prescribed-root construction, `μ = 0` boundedness). Run:
+`python3 polynomial_classification_check.py`; expect
+`VERDICT: PASS polynomial_classification_check`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/radical_rate_slack.log|radical_rate_slack.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/radical_rate_slack.py|radical_rate_slack.py]]: ...
+
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/saturated_flat_family.py|saturated_flat_family.py]]:
 the saturated flat family driver (`d = 1..300`: identities, bounded gap,
 unbounded strictly-growing reset entry; two mutations). Run:
 `python3 saturated_flat_family.py --d-max 300 --output <path>.json`;
 expect `RESULT GREEN`.
 
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/staircase_counterexample.py|staircase_counterexample.py]]:
+the cheap-window run-cap disproof witnesses — exact runs beating every
+advertised toy bound (`N(1/2) ≤ 12` at 15,252 → run 14; `N(1/4) ≤ 6` at
+12,835 → run 7; `N(1/10) ≤ 3` at 12,999 → run 4). Run:
+`python staircase_counterexample.py --output <path>.json`; expect
+`RESULT PASS` (JSON + log of record beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/staircase_counterexamples.json|staircase_counterexamples.json]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/staircase_counterexamples.log|staircase_counterexamples.log]]: ...
+
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/stretch_ledger_check.py|stretch_ledger_check.py]]:
 the exact stretch ledger `ΣQ + 2Σg = 3Σd − 3d_1` on positive all-pd
 stretches (4,181 stretches, 0 failures, both mutation controls firing)
 and the mean-depth corollary frontier. Run:
 `python3 stretch_ledger_check.py`; expect `RESULT GREEN`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch.log|tight_face_pinch.log]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch.py|tight_face_pinch.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/tight_face_pinch_results.json|tight_face_pinch_results.json]]: ...
 
 ***

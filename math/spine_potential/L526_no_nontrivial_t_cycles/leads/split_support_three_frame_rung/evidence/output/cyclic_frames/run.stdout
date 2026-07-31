@@ -1,0 +1,1 @@
+{"counts": [171274, 814892], "cover_checks": {"H1": {"3^13": 1594323, "596*1412": 841552}, "H2": {"3^20": 3486784401, "8568*228*1412": 2758347648}}, "selected": [{"selected_H1": 47429, "selected_H2": 9351, "selected_N": 106440, "selected_X": 8054}, {"selected_H1": 387651, "selected_H2": 17952, "selected_N": 218335, "selected_X": 190954}], "total": 986166}

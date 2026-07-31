@@ -17,17 +17,12 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:00:00Z
-updated: 2026-07-29T20:17:48Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height
 
 [[g1_tower/L427_recycling_funnel/routes/_index|..]]
-
-[[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/evidence/_index|evidence/]]: Exact-integer evidence for the W-uniform endpoint bridge law and the
-budget legs of its moving-threshold composition, with the
-countermodel harness whose honest surviving role the route's §3
-states.
 
 [[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/height_recursion_law/_index|height_recursion_law/]]: The route's engine page: a cross-window height recursion, elementary
 from L578(a)-(d), caps the maximum window exit height by the minimum
@@ -40,6 +35,8 @@ via the geometric tail floor).  The surviving gaps are a rate (the
 onset index) and the supply side, both named on the route page.
 
 ***
+
+Minted as L592 — see math/g1_tower/L592_moving_threshold_bridge_height/.
 
 **Status: open — Partial result: the effective moving-threshold law is
 landed at candidate proof, import-conditional.**  The W-uniform
@@ -299,11 +296,15 @@ upgrade, not a door opening.
 
 ## 8. Verification
 
+The evidence moved whole to L592 (the endpoint_law leg —
+math/g1_tower/L592_moving_threshold_bridge_height/evidence/); from that
+directory:
+
 ```sh
-python3 evidence/main.py
+python3 endpoint_law/main.py
 ```
 
-The driver also reads the sibling import row's evidence results
+The driver also reads the import row's (L591) evidence results
 (`--import-results` overrides the default in-repo path) for the single
 check that the Phase-A package is present and green — re-run that
 package first for a fully fresh chain.

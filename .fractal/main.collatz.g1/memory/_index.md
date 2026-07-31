@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-29T23:52:19Z
+updated: 2026-07-30T23:09:05Z
 ---
 
 # memory
@@ -30,6 +30,58 @@ profile. Status: STAGED, fires at the FIRST MANAGE after the mint
 wave lands (blocked on the root's id grant). Not silently droppable:
 if ids never land, this debt files on each surviving claim's roadmap
 at the finish gate.
+
+[[verify_docket_3|verify_docket_3]]: The commissioning spec for this front's third pooled verify steward
+(verify_tape_pair): rows L600 -> L601 -> L599 in dependency order.
+Status: RETURNED at 3.8 — all three refuted-as-stated (L600 clearance
+stability; L601 batch edge + template overclaim; L599 twin-symmetry
+counterexample), surviving fragments named; steward self-finished.
+MERGED at 3.9 PREPARE ($33.69/$150; report at the steward's
+REPORT.md, harnesses in its estate, NOT adopted under the rows);
+repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
+
+[[verify_docket_4|verify_docket_4]]: The commissioning spec for this front's fourth pooled verify steward
+(verify_spine_pass): the repaired spine rows L577 -> L578 -> L579 ->
+L580 -> L428. Status: RETURNED at 3.8 — L577 PASSED; the other four
+refuted-as-stated on evidence/card-surface defects, mathematics
+surviving; L594's tier gate does NOT clear. MERGED at 3.9 PREPARE
+($62.81/$150; REPORT.md + report/verdict_report.md on the steward;
+disjoint harnesses adopted under all five rows' evidence/verify/);
+repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
+
+[[verify_docket_5|verify_docket_5]]: The staged commissioning spec for this front's fifth pooled verify
+steward (verify_supply_package): the supply crew's mint package
+L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
+staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
+joint package). Priced at PLAN 3.8 ($150). Status: CLOSED at MANAGE
+3.10 — 48.4 merged (report complete, all four rows), all four
+child-authored verdicts GRADED ACCEPTED (refuted-as-stated ×4,
+surviving cores as the verdicts name them), the four statement
+repairs landed per the quoted shapes (freeze LIFTED), keeper
+harnesses adopted under the cards' evidence/verify/, and the steward
+RETIRED at $111.20/$150 (zero unmerged commits). Post-repair
+re-verify = docket #7 (staged). Freeze pin was 837cce4d.
+
+[[verify_docket_6|verify_docket_6]]: The staged commissioning spec for this front's sixth pooled verify
+steward: post-repair re-verification of the 3.9 adjudication wave
+(L600 -> L601 -> L599 -> L428 statement-level repairs, spares
+L578/L579/L580 surface re-checks) + the undercut-clearance
+dictionary transcription lot + L614. Priced at PLAN 3.9 ($150).
+Status: RETURNED + GRADED + RETIRED at MANAGE 3.11 (62.1 sign-off
+7A13BA62; report merged at 33874eeb; $31.13/$150; zero unmerged
+commits). Verdicts graded ACCEPTED: L600/L601/L599/L428
+refuted-as-stated; spares L578/L579/L580 refutation-failed —
+BOOKED proved|1 (L577 pattern, root countersign flagged). Repair
+queue = 3.12 REVIEW; unreached spares inherited by docket #7.
+
+[[verify_docket_7|verify_docket_7]]: The staged commissioning spec for this front's seventh pooled verify
+steward: post-repair re-verification of the docket-#5 repair wave
+(L610 -> L611 -> L612 -> L613 as repaired) plus L591's live (e)
+defect and the 3.10 weld leads as promotion candidates
+(post_tape_entry_theorem first). Status: STAGED at MANAGE 3.10;
+PLAN 3.11 prices it; spawn at the first MANAGE after docket #6
+returns (two stewards in flight on overlapping ground is a
+cross-contamination risk). Deferral never becomes cancellation.
 
 ***
 

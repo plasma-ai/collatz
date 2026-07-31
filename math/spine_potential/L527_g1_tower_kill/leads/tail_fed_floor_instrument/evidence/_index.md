@@ -1,0 +1,69 @@
+---
+name: spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence
+desc: |
+  Five independent checkers: the interface, schedule, and critical
+  c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
+  structurally separate re-derivation with the reverse
+  seed-to-parity census; a third derivation from L601's recursion
+  and L577(A)/(E); the obstruction record (bounded distortion,
+  Abel-Dini ceiling, Diophantine gap, band separation); a
+  six-mutation scratch-copy control. Load-bearing comparisons
+  exact; floats only in report strings and two wide-margin guards.
+tags: []
+sources: []
+created: 2026-07-30T15:30:05Z
+updated: 2026-07-30T15:45:18Z
+---
+
+# spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/adversarial_audit.py|adversarial_audit.py]]: A structurally separate re-derivation of the same claims: literal
+depth/score streams, pd and `ceil(Q/5)` checked directly, all 256
+length-8 grafts, and the `2^19` census enumerated in the reverse
+seed-to-parity direction — 285 exit-determining checks.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/floor_tape_probe.py|floor_tape_probe.py]]: The interface and the toy: the `w_c` schedule's exact gaps, pd
+anchor scores and clearance, the `R_i` bracket and block-series
+comparisons, the `c=1`/`c=2` p-series threshold, the comfortable
+AP-ramp and periodic null controls, the `110` twin sign control, and
+the complete `2^8` and `2^19` prefix censuses with residue counts,
+sheet counts and twin permutation — 218 exit-determining checks.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/independent_check.py|independent_check.py]]: A third, independently authored checker: (FT) against L601's own
+cylinder recursion at 30 (word, rung) pairs, the block-minimum
+bound, the whole schedule re-derived from its defining floor by
+integer cross-multiplication, `H1` from L577(A)/(E), the real
+series' finite-change invariance and `H1` survival over all 256
+length-8 grafts, and both rung censuses computed forward AND
+reverse — 38 exit-determining checks (plus two NOTE consequence
+lines).
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/main.py|main.py]]: Exit-determining driver: runs the five checkers, requires exit 0,
+zero FAIL/ERROR lines, the recorded PASS-count floors (200 / 250 /
+38 / 11 / 6) and every required named check present. Exit 0 = green.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/mutation_audit.py|mutation_audit.py]]: The interface checker's own three-mutation control (weld count,
+twin sign, convergence threshold), each required to exit nonzero at
+its named check.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/mutation_control.py|mutation_control.py]]: Six content mutations planted on scratch copies of the two
+independently authored checkers — the `R_i` bracket constant, the
+(FT) 3-power shift, the harmonic comparison constant, the cylinder
+identity's seed term, the Abel-Dini constant, and the critical
+words' growth rate — each required to exit nonzero at its named
+check. Mutants are written to scratch (a system temp directory by
+default); no checker is modified in place and nothing lands under a
+committable tree.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/new_work.py|new_work.py]]: The obstruction record: the cylinder identity and bounded-distortion
+supremum on seven real orbits, the exact per-term Abel-Dini relation
+and the effective `F >= 3log(1 + B_R/n)` ceiling, the exact
+`3^{p+1}` denominator with the `T_p*q_p >= 2^{p+1}/3` quality gap and
+its Liouville margin, the AP-ramp/critical band separation with
+the constant-gap forcing, and the 2-adic side's bijectivity (exactly
+one length-A prefix per integer target) — 11 exit-determining checks
+(plus three NOTE consequence lines).
+
+***

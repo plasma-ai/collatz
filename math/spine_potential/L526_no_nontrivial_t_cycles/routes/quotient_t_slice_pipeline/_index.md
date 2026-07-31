@@ -10,12 +10,15 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T21:11:00Z
+updated: 2026-07-29T23:11:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/evidence/_index|evidence/]]: Evidence for the quotient/t-slice route: the independent exact
+re-derivation of the quotient-zero table.
 
 ***
 
@@ -90,9 +93,48 @@ Prove the four-rung Cond3/SZ3 cover lemma against the measured tables
 (cover conditions as inequalities in consecutive convergent denominators,
 closed for large `j` by [[g1_tower/L328_rhin87_effective_measure/_index|L328]],
 tier 1); witness-kill the `j = 5, 6` exceptional slices; run the `j = 8`
-area-3 scan. First cheap probe: re-derive the `j = 5..8` area-2
-quotient-zero table by independent exact enumeration -- the route's
-weakest joint is that the 100% forcing rests on one implementation.
+area-3 scan. The route's former weakest joint -- the 100% forcing
+resting on one implementation -- is discharged: an independent exact
+enumeration (`evidence/quotient_zero_rederivation/`, built from this
+entry and the corpus alone, no sight of the original code) reproduces
+the table whole -- area-2 residuals `0/3,280`, `0/5,512`, `0/186,660`,
+`0/883,120` at `j = 5..8`; area-3 residual/`t'`-bound `3,534 / 17` at
+`j = 5`, `204 / 3` at `j = 6`, and `0 / 37,829,760` enumerated at
+`j = 7` -- with one sharpening the re-derivation forces on the prose:
+the exact divisibility census has ZERO hits, so no nonzero quotient
+`t'` actually occurs anywhere in surveyed range; the `j = 5, 6` slices
+are CANDIDATE slices (bounds `|t'| <= 17` resp. `<= 3` with their
+`v_2/v_3` inventories in `candidate_slices.tsv`), not occurring
+quotients. The `j = 6` candidate branch is now CLOSED
+(`evidence/j6_witness_kill/`): exhaustive re-enumeration reproduces all
+187,408 signed three-unit configurations and exactly 204 candidate rows
+(quotient-band histogram 169/20/15 at `|t| = 1, 2, 3`), zero
+divisibility hits, and every candidate dies at the smallest rungs of
+the 2/3-residue witness ladder -- 68 by mod 3, 20 by mod 2, 116 by
+mod 4, ZERO survivors, no factoring of `D_6` consumed. The `j = 5`
+candidate branch is now CLOSED the same way
+(`evidence/j5_witness_kill/`): a route-faithful exact re-enumeration
+(D1 collapse only -- the D2 system applies only at `a_j = 1` levels and
+`a_5 = 3`) reproduces all 85,280 signed three-seam configurations and
+exactly the 3,534 candidate rows, zero divisibility hits, and every
+candidate dies inside the bounded ladder `{2^e, 3^e}`, `e <= 4` --
+1,067 by mod 2, 142 by mod 4, 118 by mod 8, 1,471 by mod 3, 410 by
+mod 9, 290 by mod 27, 36 by mod 81, ZERO survivors, no factoring of
+`D_5` consumed. Both bounded exceptional t-slices of the trichotomy
+are therefore closed, and the `j = 8` area-3 branch is now CLOSED the
+same way (`evidence/j8_area3_kill/`): the exceptional-subtorus
+classification is definition-first (each non-wrap move touches one
+prefix height -- contributions add exactly; the wrap move is one
+global rescaling; the earlier fixed-unit wrap identity is FALSE and
+its falsification is preserved in the evidence), and the exact census
+scans all 8*C(665,3) = 390,339,040 signed configurations --
+388,578,112 non-wrap via an exact 2+1 lookup in 877,812 queries
+(legitimate because all 1,328 signed increments are distinct mod
+|D_8|), 1,760,928 wrap directly -- with ZERO divisibility survivors,
+coverage counters summing to the full census, and 2,003 word-rebuild
+comparisons mismatch-free. All three trichotomy branches are now
+closed in surveyed range; the route's remaining open leg is the
+four-rung Cond3/SZ3 cover lemma against the measured tables.
 
 ## Lens
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T01:43:09Z
+updated: 2026-07-30T22:09:24Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -27,6 +27,24 @@ survived (machine evidence); step (ii)'s domination is termwise given
 the envelope, so the route stands or falls on the clock-coupling/
 summability residual alone.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map/]]: Open end-to-end map: L528 in the band coordinate. Held prefix at
+tier 1 (L315; PF-H2-minus on L683 + L325(e)); the anchor-height
+dictionary makes the band parameter c a height coordinate, so a
+five-cell partition of anchor words partitions residual orbits.
+Cell A dies on FLOOR (every grammar); cell B (1 < c < c_*) on the
+entropy pinch behind one audit gap; face C carries three named
+arms with the transfer arm the edge-supplier; cells D/E carry
+structured gaps with owners. Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch/]]: Route: two candidate compositions on the band-locked corner subface.
+(I) A gap-one depth-{1,2} word band-locked at target 1 < c < c_*
+(3.11670 < c_* < 3.11671, exact enclosure) is the tail word of no
+divergent positive orbit: escape-time factor floor 2^{N/c-O(1)} vs
+the balance-forced binomial cap at rate H2(gamma)/(2+gamma). (II) The
+greedy member has polynomial complexity at EVERY c (Matveev), so the
+greedy family dies at every target (c <= 1 via FLOOR). Candidate
+proofs awaiting fresh-context audit; not a closure of L528.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path/]]: Open end-to-end map, adopted by the owning front as its second
 live map: the live g2 board (L565/L566/L567/L568 with
 L343/L393/L396 beneath) composed to the G2' kill. The board
@@ -37,14 +55,32 @@ the pd runway lemma weakens the widest gap to its H2-scoped
 form. g1 is the posed sub-problem of record. Lead language
 throughout.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer/]]: Open route (tier-0 lead material): the center gate reduced to
+per-rung arc repulsion by an exact zero-loss descent equivalence (no
+discrete log), feeding the rung-transfer induction toward (RES) on
+h2_cap_div. Two mint-ready specs stand for the owning front's pen:
+the guarded descent law (boundary-hardened, calibration exception
+listed) and the monomial-window floor (exhaustive twelve-rung leg
+plus the elementary two-sign argument). The census-level
+sign-sensitive dock appendages are dead as probed; the open joints
+are the forcing side.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill/_index|complexity_deficiency_band_kill/]]: The complexity-deficiency kill of the band family: FLOOR's value pin
+makes the escape clock exponential in word length on log-bounded-rho
+corner words, and Theorem A forces factor complexity at least the
+escape clock -- so every subexponential-complexity corner word (the
+whole greedy band family) dies as an orbit word, fencing the corner's
+enemies to entropy-rich words. One owed leg: the subexponential
+ceiling for band words (measured saturated-linear; target O(N^3)).
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
-cofinal-tameness clock, the DIV face killed directly as
-{Div and CT and H2} empty -- without FLOOR -- via a non-finitary
-commitment functional over the sign-repelled center family, then
-the CARRY face under the mantissa design law. Two held links
+cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze adopted at tier 0 with its clearance
-contingency named), two gaps: entry 3 reduced to the H2 cap
-SC_HIRC (clause ii is L581's theorem), entry 4 the CARRY face.
+contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
+both tier 1, its WITHOUT-FLOOR programme insurance only), one
+gap: entry 4, the CARRY face, owned by this front, is the whole
+remaining obligation and equals the unsplit {Div and H2} = empty
+(the PF-H2-minus residual lead).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
@@ -71,6 +107,14 @@ falsified on data (the conditioning pins the left entry residue and
 buys nothing on the right); any retry must first specify a class map
 retaining return-word/excess data plus an asymptotic normalization.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/harmonic_mass_reformulation/_index|harmonic_mass_reformulation/]]: Map to the FaceDIV half of the kill through a counting statement:
+every divergent tail eventually lives in S_B for every B with
+divergent reciprocal sum (bridge proved in-entry, no H2 input), so
+MASS-TaoCC -- some B has finite reciprocal S_B-sum -- empties FaceDIV
+for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
+the exceptional-set shape counting methods natively produce; priced
+one named exponent beyond Tao 2019's log-density zero.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer
 realizing an enemy prefix with given supercritical count. The
@@ -79,6 +123,18 @@ collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
 tautology, and the normalized floor is empirically false; the
 normal form stands, and the open content is a re-posed
 value-bearing dock.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer/]]: The bi-adic pincer on the moved corner: the word-computable carry
+residue at power-of-three conductors is pinned two-sidedly -- hop
+integrality below, FLOOR's finite bank at the 2^rho scale above --
+making the corner kill EQUIVALENT to a computable word law. The
+anchored T=0 repulsion form collapses to the face statement by an
+exact storage identity, and the collapse extends to every window
+offset (candidate lemma W1: the windowed forms read tree-neighbor
+cylinder minima). The surviving leverage: the mantissa rate statement
+(RATE) at unbounded anchor depth, the stratum-dichotomy kills with
+the dodging class as the delimited enemy, and the adelic
+sign-rigidity target (SIGN-RIG) for the deposit stream.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
@@ -127,6 +183,14 @@ is dead by saturation. The realizer equivalence closes the
 enemy-search lane: bounded (xi - Gamma)/A is exactly a fixed
 positive integer realizing the whole word — the estimate IS
 non-realizability, never a cheaper reduction.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/_index|tape_anchor_bridge_package/]]: Route: the cross-front bridge package — the affine bridge
+nu(w) = 2^{d_0} m_*(W) - 1 identifying the tape and anchor charts,
+and the two-prime ladder congruence — with repaired approximant
+semantics: literal periodization returns only at matching terminal
+depth d_N = d_0 (witness (1,2,1)). Transport vocabulary, not an
+instrument — the demand-law lead proves the conductor coordinate
+lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 ***
 

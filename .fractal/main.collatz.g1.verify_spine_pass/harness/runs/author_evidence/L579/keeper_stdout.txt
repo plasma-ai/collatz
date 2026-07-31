@@ -1,0 +1,35 @@
+route: anchor-batch orbits; signed-c recurrence generation; Fraction-product telescope
+bounds: seeds=1500 hops=20000 a<=60 b<=60 odd<=15 |c|<=15 threshold<=1000
+recurrence grid: inhabited=162 pairs=26 positive=11 negative=15
+orbit work: seeds=1513 hops=22724
+saturation skeletons:
+  seed=4294967295 anchors=63 hops=62
+  seed=4294967293 anchors=64 hops=63
+  seed=4294967291 anchors=68 hops=67
+  seed=18446744073709551615 anchors=133 hops=132
+  seed=18446744073709551613 anchors=134 hops=133
+  seed=18446744073709551611 anchors=102 hops=101
+  seed=340282366920938463463374607431768211455 anchors=229 hops=228
+  seed=340282366920938463463374607431768211453 anchors=233 hops=232
+  seed=340282366920938463463374607431768211451 anchors=263 hops=262
+  seed=115792089237316195423570985008687907853269984665640564039457584007913129639935 anchors=411 hops=410
+  seed=115792089237316195423570985008687907853269984665640564039457584007913129639933 anchors=420 hops=419
+  seed=115792089237316195423570985008687907853269984665640564039457584007913129639931 anchors=375 hops=374
+d* upper certificates:
+  G1_M9: D=17 P=25 advertised<=17
+  G2_M9: D=28 P=50 advertised<=28
+  G3_M27: D=261 P=588 advertised<=261
+mutation failing inputs:
+  mutation_hop_reverse_carry: {"i": 0, "left": 4, "right_mutated": 2, "seed": 1}
+  mutation_i_LTE_delete_plus_one: {"actual": 1, "mutated": 0, "t": 2}
+  mutation_i_delete_factor_3_plus: {"c": 5, "left_mutated": 2, "mu": 1, "mup": 1, "one": [3, 1], "right": 6, "two": [5, 3]}
+  mutation_i_delete_factor_3_twin: {"c": -1, "left_mutated": 2, "mu": 1, "mup": 1, "one": [1, 1], "right": 6, "two": [3, 2]}
+  mutation_iii_lower_each_dstar_upper_by_one: {"G": 1, "M": 9, "first_certified_violation": 17, "mutated_upper": 16}
+  mutation_vi_log_bound_N_plus_1_to_N: {"N": 1, "mutated_bound": 1, "product_f": "4/3", "seed": 1}
+asymptotic attack certificates:
+  L3_lt_317_over_200: True
+  317_over_200_pow50_lt_3pow21: True
+  therefore_true_alpha_lt_21_over_50: True
+  counterfamily B=1,G->infinity: D0>5G/3 while claimed scale=(21/50)G
+PASS all L579 finite arithmetic, hop, threshold-upper, and telescope checks
+REFUTATION witness: the two advertised ~0.42 asymptotics fail as literal ~ claims

@@ -3,8 +3,8 @@ name: g0_cycles/L588_corner_window_word_faithfulness/_proof
 title: 'Candidate proof: descent word-faithfulness above the envelope floor'
 desc: |
   Expansion, the positive-carry sign branch, the above-floor carry bound, the
-  complete upper one-sided continued-fraction envelope, and the exact
-  corner-window floor.
+  complete upper one-sided continued-fraction envelope, the exact
+  corner-window floor, and the frame-free sub-horizon envelope.
 tags: []
 sources: []
 created: 2026-07-29T22:10:33Z
@@ -393,7 +393,9 @@ condition \(3^ix+\rho_i>X_w2^{c_i}\) with the positive carry dropped, so it is
 conservative in the safe direction. For \(x\) above the corner floor it holds
 whenever \(E_j<\log_2 1.35=0.4330\ldots\).
 
-For the first-descent corollary, suppose either first descent occurs before
+For the first-descent corollary, suppose \(x>X_w\) — the hypothesis is
+load-bearing, not decorative: \(x=1\) has word descent at \(j=1\) and no
+integer-descent index at all — and suppose either first descent occurs before
 \(J\). Before the first integer descent every \(x_i\ge x\), and the frame's
 hypothesis \(x_i>X_w\) then follows from \(x>X_w\); at a word-ascent index no
 integer descent is possible by (3). The equivalence just proved therefore
@@ -475,9 +477,10 @@ be lifted to do so: the witness's exact threshold is
 so by (4) every \(x\equiv165\pmod{2^{28}}\) exceeding \(218\) — in particular
 every such \(x\) above \(X_w\), which shares all \(17\) letters because the
 first \(j\) letters are pinned by \(x\bmod2^{c_j+1}\) — descends at \(j=17\).
-This too is executable in the evidence. Whether item 2 survives deleting its
-frame outright is therefore **open**. What is proved about the obstruction is
-only this: without a floor, (5) yields nothing better than
+This too is executable in the evidence. Section 8 deletes the frame outright
+on the initial sub-horizon \(1\le j\le122\); at the remaining indices
+\(123\le j<J\), frame deletion is **open**. What is proved about the
+obstruction there is this: without a floor, (5) yields nothing better than
 \(r_{i+1}\le r_i+(x+r_i)/3\), which grows geometrically, so the method of
 section 2 has no frame-free analogue. Beyond that, a *heuristic* estimate —
 assuming the normalized carry \(r_j=\frac13\sum_{i<j}2^{\varepsilon_i}\) is
@@ -508,6 +511,95 @@ disprove faithfulness at or beyond \(J\); it shows the envelope used here no
 longer establishes it. Extension needs a different mechanism and is not
 claimed.
 
+## 8. Deleting the frame on an initial sub-horizon
+
+Section 2's carry bound is linear in \(1/\mu\) and therefore has no
+frame-free analogue. A different bound does, on an initial segment of the
+horizon: drop the orbit entirely and bound the carry over all words a window
+input could realise.
+
+Fix \(j\ge1\) and \(c=c_j\). Since
+\(\rho_j=\sum_{i<j}3^{\,j-1-i}2^{c_i}\) is strictly increasing in every
+\(2^{c_i}\), it suffices to bound each \(2^{c_i}\) from above. Two exact
+constraints do so:
+
+1. **Chain.** \(c_0=0\), and each of the \(j-i\) letters after step \(i\)
+   contributes at least \(1\), so \(c_i\le c-(j-i)\).
+2. **Realisability.** \(x_i\ge1\) with \(2^{c_i}x_i=3^ix+\rho_i\) gives
+   \(2^{c_i}\le 3^ix+\rho_i\); and \(\rho_i\le x(4^i-3^i)\) by induction
+   (\(\rho_0=0\); and
+   \(\rho_{i+1}=3\rho_i+2^{c_i}\le 3x(4^i-3^i)+3^ix+x(4^i-3^i)
+   =x(4^{i+1}-3^{i+1})\)), whence \(2^{c_i}\le 4^ix\).
+
+Hence for every odd \(x\le X^{*}\) realising any length-\(j\) word of
+total weight \(c\),
+
+\[
+ \rho_j\ \le\ \mathrm{RHO}(j,c)\ :=\ 3^{\,j-1}
+ +\sum_{i=1}^{j-1}3^{\,j-1-i}\min\!\left(2^{\,c-(j-i)},\,4^iX^{*}\right),
+\]
+
+the \(i=0\) term being exactly \(3^{\,j-1}\) because \(2^{c_0}=1\), with
+\(X^{*}=17233559145553948757361\) the window ceiling. The admissible \(c\)
+at index \(j\) are those with \(3^j<2^c\le 4^jX^{*}\) — word descent, and
+realisability at \(i=j\).
+
+By (4) a word-descent index \(j\) is an integer-descent index for a given
+\(x\) exactly when \(x>\rho_j/(2^{c_j}-3^j)\). So if
+
+\[
+ \mathrm{RHO}(j,c)\ <\ T'_{\mathrm{odd}}\,(2^c-3^j)
+ \qquad\text{for every admissible }c,
+\]
+
+with \(T'_{\mathrm{odd}}=11235001691093021257303\) the odd window floor,
+then every odd window \(x\) satisfies
+\(x\ge T'_{\mathrm{odd}}>\rho_j/(2^{c_j}-3^j)\) and descends at \(j\)
+whenever it word-descends there. Together with section 1's unconditional
+ascent branch, both predicates then agree at \(j\) for every window input,
+with no hypothesis on the prefix.
+
+The test is a finite exact integer comparison. It passes at every
+\(1\le j\le122\) and first fails at \(j=123\), \(c=195\) — the smallest
+admissible weight there — where the envelope reaches about
+\(9.0\times10^{22}\) against a floor near \(1.1\times10^{22}\);
+`evidence/main.py` runs it. Representative worst cases: \(j=41\) at the
+convergent \(c=65\); \(j=121\) at \(c=192\), clearing the floor by less
+than a factor \(1.2\) — the tightest index of the sub-horizon; \(j=122\) at
+\(c=194\) with an order of magnitude to spare.
+
+The failure at \(j=123\) is the method's ceiling, not the term-wise
+relaxation's. The extremal cap-feasible weight assignment at \((123,195)\) is
+\((c-j+1,1,\dots,1)\) — chain caps met with equality, and the realisability
+cap holds at every \(i\) since \(2^{c-j+1}=2^{73}\le4X^{*}\) — and its
+carry is exactly
+
+\[
+ 3^{122}+\sum_{i=1}^{122}3^{\,122-i}\,2^{\,72+i}
+ \;=\;3^{122}+2^{195}\!\left((3/2)^{122}-1\right)
+ \;=\;3^{122}\bigl(1+2^{73}\bigr)-2^{195}
+ \;\ge\;T'_{\mathrm{odd}}\,\bigl(2^{195}-3^{123}\bigr).
+\]
+
+Every upper envelope derived from the chain and realisability caps alone must
+dominate that assignment, so every such envelope fails the test at
+\((123,195)\): deleting the frame past \(j=122\) by a residue-blind
+word-level bound of this shape is impossible whatever its constants, and
+further progress needs residue-class information. (For scale, the chain carry
+runs as \((3/2)^{\,j-1}\), and exactly
+\((3/2)^{125}<T'_{\mathrm{odd}}\le(3/2)^{126}\).)
+
+Past the ceiling the obstruction is arithmetic rather than analytic: a
+word-descent index \(j\ge123\) has \(2^{c_j}>3^{123}>2^{194}\), so
+\(c_j\ge195\), and the odd integers realising a given length-\(j\) word
+form one residue class of modulus \(2^{c_j+1}\ge2^{196}\) — the first
+\(j\) letters are pinned by \(x\bmod2^{c_j+1}\) — while the whole corner
+window is \(5998557454460927500058<2^{73}\) wide. Such a class meets the
+window in at most one integer, and its modulus exceeds the window's width by a
+factor of at least \(2^{123}\): a frame-free failure past \(j=122\) would
+be an isolated lattice point, which is why no window search can exhibit one
+and no density argument can exclude one. Neither direction is claimed.
+
 ## Evidence
 
 Run:
@@ -522,7 +614,11 @@ denominators as a redundant ladder anchor, verifies (1) on deterministic orbit
 samples, checks first-descent threshold semantics for every odd \(x\le20000\),
 checks the above-floor carry bound and the relaxed threshold envelope of (10) on
 complete orbit prefixes with \(\mu\) taken as the running prefix minimum,
-confirms the word-level frame criterion at five floors, and executes the
+confirms the word-level frame criterion at five floors, certifies §8's
+realisable-word envelope at every index through \(122\) with its exact first
+failure and cap-ceiling at \((123,195)\), the \((3/2)\) bracket, the
+residue-class modulus, and a window brute-force cross-check at small \(j\),
+and executes the
 \(3x-1\) sign control, the \(x=1\) boundary, and the frame-deletion witness
 together with its non-lifting certificate. Exit \(0\)
 means all printed assertions passed; committed output carries no evidentiary

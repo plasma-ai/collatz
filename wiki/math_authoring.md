@@ -49,6 +49,11 @@ page is how the `wiki` CLI behaves while you write one.
   separator (add the separator if the stub lacks one). This bites hardest on
   theme/organizing directories under thematic nesting, whose stubs generate with
   only link rows.
+- **A list-item continuation line must not consist solely of a code-span path.**
+  The linter reads a bare `` `path/to/page/` `` continuation line as a link row,
+  which ends the list -- the NEXT `- ` item then lints as a wrapped list marker
+  (reported at the next item's line, which hides the cause). Fold the path into
+  flowing prose ("Filed at `path` (4 files, ...)") so words share its line.
 - **Moving claims into theme subtrees.** `git mv` alone leaves every full-path
   wikilink stale (double-bracket `<area>/L..` forms with and without an
   `/_index` suffix, in prose, link rows, and `_proof.md` pages, from your own
@@ -164,6 +169,13 @@ page is how the `wiki` CLI behaves while you write one.
   body is only generated link rows lints as `Empty content` -- write a short
   timeless family narrative after the `***` separator (what the family is, what
   its live door is), in addition to the `desc:` frontmatter.
+- **No prose between link rows.** The index parser folds every non-blank line
+  between two link rows into the PRECEDING row's description -- a rerun command
+  or code fence placed mid-section silently becomes part of a row's desc, and
+  lint surfaces it only indirectly (a `Missing period` naming a row whose
+  visible desc plainly ends in one -- the folded prose is the real tail). Keep
+  the link-row section pure rows; every rerun block, sentinel, and narrative
+  goes after the `***` separator.
 - **Cycle.** After adding or renaming pages: `tools ledger` when claim
   frontmatter changed, then `wiki update --path math`, fix what
   `wiki lint --path math` flags, repeat until lint is silent. Run the same cycle

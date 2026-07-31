@@ -12,12 +12,32 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-29T22:57:21Z
+updated: 2026-07-30T23:11:21Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
 
 [[spine_potential/L526_no_nontrivial_t_cycles/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider/]]: Lead: the conditional lemma "abc collapses the cycle-cell strip
+[F, T] cell-uniformly" — for fixed 0 < eta < 1, abc gives Delta >=
+c_eta (2^A)^(1-eta), hence T <= c_eta^{-1} 3^(eta K) at every
+plus-oriented cell. Shrinkage-only and ineffective: abc supplies
+no explicit c_eta, and the held Rhin measure dominates every
+fixed-eta abc bound asymptotically. Machine-checked radical
+identity and twin fixture; primary-source scope audit of the one
+refereed abc-to-Collatz conditional.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/_index|adverse_selection_wald_mechanism/]]: Open lead: the corner census's adverse-selection correction has a
+mechanism -- survivors of the exact descent+budget cuts are
+Cramer-tilted meanders at the corner's own density 1/log2(3), their
+kill price obeys an exact Wald first-passage identity, and five
+recorded production numbers reproduce from the two-parameter
+fluctuation model with zero fitted constants. An instrument offer to
+the return-time census route's owner: the posed one-page
+optional-stopping note plus the monotone (v,B)-grid sandwich would
+upgrade the census price curve -- the corner's purchase bar of record
+-- from sampled to theorem-grade. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/ambient_class_transposition_sandwich/_index|ambient_class_transposition_sandwich/]]:
 Open lead: closing the parity-branching piece structure into a group lands in
@@ -71,6 +91,23 @@ Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier/]]: No published effective theorem forces a large prime factor of
+2^A - 3^K uniformly at mixed near-critical exponents: fixed-form
+rows (Shorey; Bugeaud) carry constants degrading in the fixed
+exponent K, Stewart's Lucas/Lehmer bound covers only same-recurrence
+terms, and effective S-unit theory (Bajpai-Bennett, five terms over
+{inf, 2, 3}) needs fixed coefficients the moving quotient denies.
+Exemplar: the single prime 44,835,377,399 | D_5 certifies the (7, 5)
+census's total window miss.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/monks_ap_sufficiency/_index|monks_ap_sufficiency/]]: Reformulation lead (literature import): the conjecture — and
+separately the nontrivial-cycle and divergent-orbit conjectures —
+is restatable on ANY single arithmetic progression {A + Bn}
+(Kenneth Monks 2006, Proc. AMS 134). Direction: equivalent; the
+bridge is published, so the entry is pure domain freedom: any
+future positive argument may choose one AP to its liking. No
+corpus consumer yet; twin-transports verbatim (consumes nothing).
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]:
 Open literature lead: Juschenko-Monod (Theorem A) makes topological full groups
 of minimal Cantor systems amenable. The +1 map on Z_2 x Z_3 is a minimal
@@ -112,6 +149,18 @@ transitivity, and the section map s bijects its orbits on Z with the undirected
 T-components. That exactness is also the obstruction: the orbit partition IS
 the component partition, and descent statistics project to undirected T-paths,
 so neither supplies an invariant the dynamics does not already carry.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/split_support_three_frame_rung/_index|split_support_three_frame_rung/]]: Lead (tier 0): on the area-3 split-support stratum the defect is two
+carry monomials with stripped coefficients in {1,5,7}; three shift
+frames close all 979,308 interior configurations at j = 7, 8
+exactly, nonzero legs proved by unique least valuation. Candidate
+rung at author-candidate-proof strength: fixed-cut coverage under
+the corridor q_j - 2 q_{j-1} >= 3 log_3 q_{j+1} + 15 and, via a
+rotation-unit transport with a four-case seam-zero normal form,
+cyclic coverage at constant 20; through j = 20 the corridor fails
+exactly at the a_j = 1 negative-margin levels {12, 13, 15, 18, 19}.
+Independent adversarial acceptance open. The three-singleton residue
+is a dense-comparability wall, not coefficient growth.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
 opposite sides of the T/H window, where no single unit shift

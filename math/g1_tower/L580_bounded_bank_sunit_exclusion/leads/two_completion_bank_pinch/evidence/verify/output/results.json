@@ -1,0 +1,89 @@
+{
+  "anchor_pairs_walked": 11491567,
+  "bank": 15,
+  "closed_form_mismatches": 0,
+  "expected_complete_set": [
+    {
+      "d": 1,
+      "d_prime": 1,
+      "m": 1,
+      "m_prime": 1
+    },
+    {
+      "d": 2,
+      "d_prime": 1,
+      "m": 1,
+      "m_prime": 1
+    },
+    {
+      "d": 4,
+      "d_prime": 1,
+      "m": 1,
+      "m_prime": 3
+    },
+    {
+      "d": 1,
+      "d_prime": 1,
+      "m": 3,
+      "m_prime": 1
+    },
+    {
+      "d": 3,
+      "d_prime": 1,
+      "m": 3,
+      "m_prime": 3
+    },
+    {
+      "d": 2,
+      "d_prime": 1,
+      "m": 9,
+      "m_prime": 3
+    }
+  ],
+  "matches_proved_complete_set": true,
+  "max_seed": 1000000,
+  "same_bank_hops_found": [
+    {
+      "d": 1,
+      "d_prime": 1,
+      "m": 1,
+      "m_prime": 1,
+      "occurrences": 1
+    },
+    {
+      "d": 2,
+      "d_prime": 1,
+      "m": 1,
+      "m_prime": 1,
+      "occurrences": 1
+    },
+    {
+      "d": 4,
+      "d_prime": 1,
+      "m": 1,
+      "m_prime": 3,
+      "occurrences": 1
+    },
+    {
+      "d": 1,
+      "d_prime": 1,
+      "m": 3,
+      "m_prime": 1,
+      "occurrences": 468993
+    },
+    {
+      "d": 3,
+      "d_prime": 1,
+      "m": 3,
+      "m_prime": 3,
+      "occurrences": 217171
+    },
+    {
+      "d": 2,
+      "d_prime": 1,
+      "m": 9,
+      "m_prime": 3,
+      "occurrences": 8456
+    }
+  ]
+}

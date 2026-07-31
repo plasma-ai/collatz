@@ -12,12 +12,22 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:11:00Z
-updated: 2026-07-29T21:11:00Z
+updated: 2026-07-30T06:29:45Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/evidence/_index|evidence/]]: Machine evidence for the one-defect rung: the identities the route's
+material consumes, re-verified on freshly generated data (block
+identity, six-monomial collapse display of record, the (7,11) twin
+that makes the Delta > 0 fence load-bearing), the infinite-tail and
+cyclic-invariance lemmas that make a bounded enumeration exhaustive,
+the five-step exclusion battery run exhaustively at small cells, the
+soundness of the size step's m-free regime inequality, and the exact
+scan reproducing the one-defect census with the K-bounded-domain
+infiniteness witness.
 
 ***
 
@@ -96,6 +106,19 @@ regime-split the defect position, close large parameters by
 s-unit ascent architecture itself. This route is that template's
 bottom-band instantiation; the shell is its top-band one.
 
+**Door transport note (the owning front's cross-reading).** In cell
+coordinates this route is the one-defect instance of the
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+door's collapse template: D(C) plays D_{j−1}, the six-monomial relation
+plays the depth continuant's collapse, the regime split over b0 plays
+the door's seam-spread frames, and L328 closes large parameters on both
+sides. The door's 2.9 machinery does NOT transport as theorems (its
+selector consumes the convergent ladder's (W)/(G) data, which has no
+comb analogue yet); what transports is the battery ORDER — size first,
+valuation second, gcd last — and the door's normalization lesson (the
+T-form ruling on L618's size law). Cross-reading only; no mint rides
+this note (the front's ruling: audit debt first, pool #6 horizon).
+
 ## Posed sub-problem
 
 Prove: no one-defect configuration at any `Delta > 0` cell has
@@ -106,9 +129,20 @@ block; regime-cover conditions as inequalities in the cell data,
 L328-closable for large cells, finite exact scans at failures. Empirical
 state: exhaustive over all one-defect configurations with `m <= 8`,
 `k, h <= 6`, `|kappa|, |eta| <= 4` at `Delta > 0` cells -- 52,921
-configurations, ZERO integral fixed points of either sign. First cheap
-probe: extend the exhaustive scan to `K <= 60` and tabulate which battery
-step kills each configuration -- the cover table is the theorem's skeleton.
+configurations, ZERO integral fixed points of either sign. A K-bounded
+extension of this scan is ILL-POSED: fixed `K` does not bound the
+domain -- for every `h >= 1` the parameters
+`(m, k, kappa, eta, b0) = (2, 1, 1, 0, 1)` give a valid primitive word
+`(1, h+1, h+1)` at `K = 3`, `A = 3 + 2h`, `Delta > 0` (an infinite
+family at fixed `K`; `evidence/parameter_bounded_scan/` verifies the
+census reproduction, the family's validity over its first 100 members,
+and the twin fixture exactly: `(K, A, Delta, S) = (7, 11, -139, 2363)`,
+mirrored minimum 17) -- and the five battery steps carry no exact
+predicates in this entry yet. First cheap probe, re-posed: state the
+exact predicate of each battery step (size / PIN3 / PIN2 / CRT / fold),
+then tabulate the cover table over a PARAMETER-bounded domain
+(`m, k, h, kappa, eta, b0` bounds extended beyond the census box) --
+never a K-bounded one; the cover table is the theorem's skeleton.
 
 ## What its landing buys
 

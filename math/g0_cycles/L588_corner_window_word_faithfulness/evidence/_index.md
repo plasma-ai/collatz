@@ -5,13 +5,13 @@ desc: |
   main.py in exact integer/Fraction arithmetic certifying the log and
   continued-fraction enclosures, the complete 44-stretch upper one-sided
   ladder with its partition property, the threshold envelope maximum and
-  margin, a million-denominator running-minimum anchor, the exact corner
-  floor and window endpoints, the above-floor frame bounds, and the orbit
-  anchors. Exit 0 = every printed assertion passed.
+  margin, the exact corner floor and window endpoints, the above-floor
+  frame bounds, the frame-free sub-horizon envelope through j = 122, and
+  the orbit anchors. Exit 0 = every printed assertion passed.
 tags: []
 sources: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-07-29T22:10:33Z
+updated: 2026-07-30T09:47:37Z
 ---
 
 # g0_cycles/L588_corner_window_word_faithfulness/evidence
@@ -20,6 +20,12 @@ updated: 2026-07-29T22:10:33Z
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/main.py|main.py]]:
 The single exact certificate driver.
+
+[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/_index|verify/]]: The keeper harness and graded report of the pool #2 independent
+verification (refuted-as-stated on the unqualified first-descent
+sentence, exact witness x = 1; the framed theorem and its numerical
+certificates survived); four disjoint legs plus a driver, each with
+a planted flipping control.
 
 ***
 
@@ -79,6 +85,23 @@ last line. What the run certifies:
   `T' > 1.35 X_w`, the explicit odd window endpoints, and `X* < 2^74`.
 - **The horizon obstruction.** The error at `j = J` and the resulting envelope,
   asserted above the corner floor.
+- **The frame-free sub-horizon.** Statement item 4's realisable-word envelope
+  `RHO(j, c) = 3^{j-1} + SUM 3^{j-1-i} min(2^{c-(j-i)}, 4^i X*)` tested at
+  every `1 <= j <= 122` and every admissible `c`, all exact integers, with
+  the recorded worst cases asserted (`j = 41` at `c = 65`; `j = 121` at
+  `c = 192`, the tightest index; `j = 122` at `c = 194`); the first failure
+  located exactly at `(j, c) = (123, 195)`; the cap-ceiling certificate there
+  (the extremal chain assignment's exact carry `3^122 (1 + 2^73) - 2^195`
+  already meets the floor times the gap, so every cap-derived envelope fails
+  at `j = 123`); the exact bracket `(3/2)^125 < T'_odd <= (3/2)^126`;
+  `c_j >= 195` at any word-descent `j >= 123` from `2^194 < 3^123`, with the
+  realising class modulus `2^{c_j+1} >= 2^196` against the window width
+  (`< 2^73`); the modulus exhibit (the length-17 word of `x = 165` is
+  invariant under `+k 2^28` and broken under some `+k 2^27`, likewise
+  `x = 7, j = 6` under `2^14` versus `2^13`); and a frame-free brute-force
+  cross-check of item 4 on window sub-bands through the full sub-horizon,
+  with the off-window control `x = 165` confirming the harness detects the
+  known frame-deletion failure at `j = 17`.
 - **Orbit anchors.** The transfer identity on deterministic orbits;
   first-word-descent threshold semantics for every odd `x <= 20000` with
   ascent faithfulness checked at every earlier index; the `x = 1` boundary

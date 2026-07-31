@@ -1,0 +1,118 @@
+{
+  "source": "Angeltveit, arXiv:2602.10466v1, Lemmas 2.7-2.8 and Algorithm 2",
+  "merge_rule": "m=T^k(n0) == 2 mod 3 and (2m-1)/3 < n0",
+  "scope": "n == 3 mod 4; first N modified-Collatz steps; exact exhaustive validation",
+  "rows": [
+    {
+      "N": 20,
+      "domain": 262144,
+      "unmerged": {
+        "nodes": 63459,
+        "branches": 31729,
+        "descent_prune_nodes": 4402,
+        "pathmerge_prune_nodes": 0,
+        "weighted_pruned_inputs": 234816,
+        "survivors": 27328,
+        "seconds": 0.06784191600308986
+      },
+      "merged": {
+        "nodes": 51557,
+        "branches": 25778,
+        "descent_prune_nodes": 1958,
+        "pathmerge_prune_nodes": 1336,
+        "weighted_pruned_inputs": 239659,
+        "survivors": 22485,
+        "seconds": 0.057642542000394315
+      },
+      "direct_merged": {
+        "direct_steps": 2108694,
+        "direct_survivors": 22485,
+        "direct_descent_exclusions": 201073,
+        "direct_pathmerge_exclusions": 38586,
+        "mismatches": 0,
+        "first_mismatches": [],
+        "seconds": 0.22908454199932748
+      },
+      "node_reduction": 11902,
+      "node_reduction_ppm": 187554,
+      "merged_states_per_input_num": 51557,
+      "merged_states_per_input_den": 262144,
+      "unmerged_to_merged_time_ratio": 1.176941780302225,
+      "direct_to_merged_time_ratio": 3.9742269172959164
+    },
+    {
+      "N": 22,
+      "domain": 1048576,
+      "unmerged": {
+        "nodes": 211337,
+        "branches": 105668,
+        "descent_prune_nodes": 12447,
+        "pathmerge_prune_nodes": 0,
+        "weighted_pruned_inputs": 955354,
+        "survivors": 93222,
+        "seconds": 0.24613616600254318
+      },
+      "merged": {
+        "nodes": 175859,
+        "branches": 87929,
+        "descent_prune_nodes": 7262,
+        "pathmerge_prune_nodes": 6729,
+        "weighted_pruned_inputs": 974637,
+        "survivors": 73939,
+        "seconds": 0.21500512499915203
+      },
+      "direct_merged": {
+        "direct_steps": 8604048,
+        "direct_survivors": 73939,
+        "direct_descent_exclusions": 814900,
+        "direct_pathmerge_exclusions": 159737,
+        "mismatches": 0,
+        "first_mismatches": [],
+        "seconds": 0.9301974999980303
+      },
+      "node_reduction": 35478,
+      "node_reduction_ppm": 167874,
+      "merged_states_per_input_num": 175859,
+      "merged_states_per_input_den": 1048576,
+      "unmerged_to_merged_time_ratio": 1.144792088111918,
+      "direct_to_merged_time_ratio": 4.326396870780168
+    },
+    {
+      "N": 24,
+      "domain": 4194304,
+      "unmerged": {
+        "nodes": 735395,
+        "branches": 367697,
+        "descent_prune_nodes": 81117,
+        "pathmerge_prune_nodes": 0,
+        "weighted_pruned_inputs": 3907723,
+        "survivors": 286581,
+        "seconds": 0.9456495000049472
+      },
+      "merged": {
+        "nodes": 603403,
+        "branches": 301701,
+        "descent_prune_nodes": 50581,
+        "pathmerge_prune_nodes": 6729,
+        "weighted_pruned_inputs": 3949912,
+        "survivors": 244392,
+        "seconds": 0.8012402080057655
+      },
+      "direct_merged": {
+        "direct_steps": 34991614,
+        "direct_survivors": 244392,
+        "direct_descent_exclusions": 3310964,
+        "direct_pathmerge_exclusions": 638948,
+        "mismatches": 0,
+        "first_mismatches": [],
+        "seconds": 3.8243822079966776
+      },
+      "node_reduction": 131992,
+      "node_reduction_ppm": 179484,
+      "merged_states_per_input_num": 603403,
+      "merged_states_per_input_den": 4194304,
+      "unmerged_to_merged_time_ratio": 1.1802322082145715,
+      "direct_to_merged_time_ratio": 4.773078247677204
+    }
+  ]
+}

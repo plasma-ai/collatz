@@ -1,76 +1,53 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction
 desc: |
-  L568 (the coset-minimum reduction, complete and pinned): every
-  residual geometry the source program's verified set names --
-  hover zero-runs, corner one-runs, the kernel's periodic-tail
-  minimal representatives, and their 3n-1 twins -- is exactly and
-  bidirectionally an offset-windowed small-representative event
-  for one recursive family of <2>-cosets at S-unit conductors;
-  the bound itself is the single missing object (the board's
-  center gate). Map: T + 3n-1 twin.
+  L568 (elementary coset dictionary + conditional reduction --
+  refuted as stated by the pool2 pooled verification, re-scoped
+  in place): for every odd D >= 3 and unit b, the
+  zero-run/twin/sieve dictionary holds unconditionally; IF an
+  exhaustive bidirectional inventory theorem carries lift,
+  anchor, and the 2/3-prime identification across every rung,
+  THEN windowed-minimum lower bounds transfer to exactly that
+  class. The bound stays the missing object. Map: T + 3n-1 twin.
 tags: []
 sources: []
 id: L568
 statement: |
   For odd D >= 3 and b with gcd(b, D) = 1, write b<2> for the
-  cyclic coset {b 2^i mod D} in (Z/D)^*/<2>-coordinates, m(C) for
-  the least element of a coset C (representatives in (0, D)), and
-  call D an S-unit conductor when D = |2^A - 3^K|. Source registry
-  id L404 is now filed as
-  [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-  at tier 0 and is consumed only at that tier. Source ids
-  L385/L406/L408/L409/L410 remain source-only at their recorded
-  standing; no source-registry grade transfers. (REDUCTION): every residual geometry
-  the source program's verified set names -- hover zero-runs at
-  locked blocks, corner one-runs, the locked stratum of the digit
-  wall (registry row L385's exactly-located wall, where the law
-  R_j = Z*filt(j+1) is exact at all 299 scanned blocks), and the
-  3-adic kernel's periodic-tail minimal representatives (source
-  registry row L404's aggregate, filed separately as
-  [[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-  at tier 0), together with all their 3n-1 twins -- is
-  exactly and bidirectionally an
-  offset-windowed small-representative event for ONE recursively
-  generated family of <2>-cosets at S-unit conductors. The
-  clauses: (EXACTNESS, registry row L409): the 2-adic expansion
-  of -b/D has zero-run at offset t of length exactly v_2(b_t)
-  (b_t the digit recurrence's state), the full-period longest run
-  is z_max = floor(log2(D/m(C))), and maximal runs are in census
-  bijection with the run-closing odd coset elements (the odd
-  elements below D/2). (BOTH SIGNS, rows
-  L409 + L410): the 3n-1 twin's geometry is the negated coset
-  -b<2>; twin and plus data split iff -1 is not in <2> mod D.
-  (BOTH PRIMES, row L408): the 2-side and 3-side residual
-  geometries are digit ledgers of ONE rational, jointly capped by
-  the <2,3>-coset minimum; scope is per periodic word --
-  consumers price the coset FAMILY. (RECURSIVE DOMAIN, row L410):
-  the ladder transport law -- the hover coset at rung k is
-  +-3^b (D_{k-1})^{-1}<2> -- verified at all eight consecutive
-  rung pairs, with exact full-period coset minima at nine ladder
-  rungs through D ~ 6.7e42, and the sieve theorem: nontrivial
-  coset minima have no divisor in <2>, so the family is
-  attackable on least chain heads only. (EXHAUSTIVENESS, row
-  L406, cited as the source program's convergent judgment, not as
-  theorem-warrant here): the transfer calculus's cone duality
-  admits no sixth generator -- the only remaining strength source
-  of the calculus's type is the extremal input this reduction
-  targets. (SHAPE UNIQUENESS, pinned by the source program's
-  dual-verified witnesses): the unwindowed form is FALSE (a hover
-  coset at the (19,12) rung is principal); the raw iid/Poisson
-  null fails at 13 of 64 conductors (the chain-deduped pooled
-  form survives); the joint <2,3> cap is trivial at all four
-  demonstration conductors; and the collapse lemma fails first at
-  the (149,94) rung -- the unique surviving statement shape is
-  offset-windowed, chain-deduped, per-prime family,
-  index-carrying. (MISSING): the bound itself -- no row here or
-  in the source registry lower-bounds any windowed coset minimum.
+  cyclic coset {b 2^i mod D}, m(C) for the least element of a
+  coset C (representatives in (0, D)), and call D an S-unit
+  conductor when D = |2^A - 3^K|. Map: T + 3n-1 twin.
+  (ELEMENTARY COSET DICTIONARY, unconditional, for every odd
+  D >= 3 and unit b mod D): (1) ZERO-RUN DICTIONARY: in the
+  least-significant-first 2-adic digit recurrence for -b/D, the
+  zero run opened at state b_t has length exactly v_2(b_t); the
+  full-period longest run is z_max = floor(log2(D / m(C))); and
+  maximal runs are in census bijection with the run-closing odd
+  coset elements {y in C : y odd, 2y < D}. (2) TWIN DICTIONARY:
+  replacing b by -b gives the 3n-1 mirror; the twin's geometry is
+  the negated coset -b<2>, and the two full cosets coincide iff
+  -1 in <2> mod D. (3) SIEVE LEMMA: a nonprincipal coset minimum
+  has no nontrivial divisor lying in <2>; otherwise division
+  gives a smaller representative in the same coset. (CONDITIONAL
+  REDUCTION): separately, suppose a theorem gives an exhaustive
+  bidirectional inventory from a precisely stated class of
+  residual orbit geometries to signed, indexed, anchored windows
+  in a recursively specified family C_{k,s} at
+  D_k = |2^{A_k} - 3^{K_k}|, carries the integer lift and window
+  anchor across every rung, and supplies the required 2/3-prime
+  identification. Then lower bounds for those windowed minima
+  transfer to exactly that inventoried class. NOT asserted: that
+  the inventory theorem exists, that the family is exhaustive or
+  unique, or that any windowed minimum grows. (FINITE DATA ONLY):
+  the pinned 18-cell anchored table is data on the ruled b = 0,
+  doubling, [0, 200000), nine-rung reading -- with an independent
+  exact recomputation in the live evidence tree -- not a theorem
+  about all indices, primes, or rungs.
 status: proved
 tier: 0
-depends_on:
-  - L545
+depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-29T12:32:01Z
+updated: 2026-07-30T04:42:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction
@@ -115,27 +92,31 @@ route's declared kill condition at its probed range (A,K <= 12; the surviving
 terrain is A,K <= 8) -- re-scope or grave sits with the g2p front's adoption
 docket.
 
-**Significance.** This is the board's center gate. The source
-program's verified set kept finding the same object at the bottom
-of independent lanes -- the hover wall, the corner runs, the
-3-adic kernel's pointwise gap, and (by the funnel identification
-[[g2_divergence/L567_deep_funnel_identification/_index|L567]])
-the CARRY face's whole DEEP residual -- and this claim records the
-reduction: all of them are windowed small-representative events
-for one recursive coset family at S-unit conductors. One
-lower-bound increment on a windowed coset minimum advances the
-deep horn, the kernel-pointwise program, and the funnel
-simultaneously; the four-gap reduction
-[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
-DEEP door is the same purchase. Fund repulsion, not more
-structure: statement design is closed.
+**Significance.** This is the board's center gate, carried at its warranted
+strength. The elementary coset dictionary -- zero-run law, z_max formula, run
+census, twin negation with the sign-split criterion, and the sieve lemma --
+holds unconditionally for every odd conductor and unit, with proof on this
+page. The exact-and-bidirectional reduction this id once asserted -- every
+residual geometry the source program names, an offset-windowed
+small-representative event for ONE recursive coset family -- is refuted as
+stated: no such inventory theorem exists in this corpus, and the defect record
+below carries the exact findings. What remains of the reduction is the honest
+conditional: IF the inventory theorem lands (exhaustive, bidirectional,
+lift-and-anchor-carrying, with the 2/3-prime identification), THEN
+windowed-minimum lower bounds transfer to exactly the inventoried class. One
+lower-bound increment on a windowed coset minimum still pays every lane the
+inventory covers; the four-gap template
+[[g2_divergence/L566_carry_four_gap_reduction/_index|L566]] and the funnel
+transfer [[g2_divergence/L567_deep_funnel_identification/_index|L567]] both
+name this door as their DEEP hypothesis. Fund repulsion AND the inventory:
+statement design is NOT closed by any theorem on this page.
 
 **Area frame.** [[g2_divergence/_index|The g2_divergence chapter frames
 L568 as the endpoint reduction of its CARRY program: the funnel
 narrowed to a coset-minimum question with its identity clauses
 machine-verified]].
 
-**The twin-split fence is a shared predicate.** The BOTH SIGNS
+**The twin-split fence is a shared predicate.** The TWIN DICTIONARY
 clause's split criterion -- twin and plus data are independent iff
 -1 is not in <2> mod D -- is the same subgroup fence
 [[wall/wallk/L273_anchored_census_transport/_index|L273 proves its
@@ -162,26 +143,67 @@ where that symbol is -1 and the per-prime fence holds. The
 conductor-level fence at composite D is stricter than its per-prime
 reads; the edge asserts navigation, no standing moves.
 
-**Standing (a composition, recorded honestly).** Recorded by its
-author; tier 0. The reduction retains source provenance for ids
-L385/L406/L408/L409/L410, which remain source-only at their recorded
-standing, while source id L404 now stands separately as
-[[g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] at
-tier 0 and is consumed only at that tier. No source-registry grade transfers.
-The blanket registry predicate is repaired; the composed reduction itself has
-had no independent adversarial pass. Carried caveats, verbatim from the
-record: the windowed table (18/18 rung/sign points) is
-author-recorded only, NOT independently verified -- the cheapest
-promotion on the road, owed before any consumer leans on the
-windowed constants; the scope fences do not yet overlap cleanly
-(locked-block conductors at q ~ #arcs sit beyond the ladder
-family; the transport law is full-period while the wall-relevant
-form is offset-windowed); "unique" means unique among
-corpus-proposed forms; and the corrected null is calibration
-licensed in pooled/band form only (pointwise violators survive).
-The identity clauses themselves are elementary and self-contained
--- `evidence/main.py` verifies them exactly over randomized
-conductors and the first ladder rungs.
+**Standing (refuted as stated; re-scoped in place).** Recorded by its author;
+tier 0. The row's original statement was **refuted as stated** by independent
+pooled fresh-context verification charged to refute it -- the pool2 steward,
+whose report is committed at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (lot 4), with its
+runnable harness beside it at
+`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l568/`. The statement now
+carried is the re-scoped warranted clause set: the unconditional elementary
+dictionary plus the conditional reduction. The original statement is
+superseded -- retained in git and quoted whole in the report's lot-4
+restatement -- and, per the L416--L419 precedent, a superseded statement stays
+citable, never relied on. The elementary layer stands with proof: in the
+inverse-doubling digit recurrence an even state is halved until it first
+becomes odd, so the zero run opened at state b_t has length v_2(b_t); the
+least representative m = m(C) is odd (else m/2 is a smaller element of the
+same coset); if y = 2^z u < D lies in C then its odd part u lies in C, whence
+m 2^z <= y < D, and conversely doubling m without wrap realizes every exponent
+through floor(log2(D/m)) -- the longest-run formula; a run closes at an odd
+state y precisely when its predecessor in the recurrence is the even
+representative 2y < D, so the closers are exactly {y in C : y odd, 2y < D};
+negating b negates every coset state, and C = -C exactly when -1 in <2>; and
+if 1 < q divides m(C) with q in <2>, then m(C)/q is a smaller positive
+representative of the same coset, a contradiction. These arguments are
+universal; the sweeps test their implementation and edge conventions.
+
+**Verification notes (author-side; tier language unchanged).** The elementary
+layer carries two independent re-derivations beyond the author leg. First, the
+pool2 steward's structurally disjoint exact-arithmetic harness -- 13,230 unit
+pairs over odd 3 <= D <= 255, 909,774 small-case digits, and both signs at
+four selected S-unit conductors -- found no defect in the dictionary clauses
+(1)--(3). Second, a separately written author-side re-derivation re-walked the
+whole derivation independently with its own harness, reproduced the pool2
+sweep totals exactly from an independent implementation, and added two riders:
+the exactness identity S*D = b*(2^P - 1) tying one period's digit polynomial S
+to the expanded rational -b/D, and the no-all-odd-coset lemma (no coset of <2>
+is all-odd in canonical representatives, so z_max >= 1 always). Both are
+author-side verification notes: the row stays tier 0, and only an isolated
+verify child moves tiers. The 18-cell anchored table additionally carries the
+independent exact recomputation at
+[[g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent/_index|evidence/windowed_table_independent/]]
+(two disjoint generators byte-identical, all three mutations fired); its
+bounded consistency rider also reproduced the window-sieve scope
+counterexample 39/3 = 13, whose quotient occurs only at offset 202742 --
+outside the ruled window -- so the sieve lemma is a full-period statement,
+never a windowed one.
+
+**Defect record (pool2, lot 4).** The exact defects of the superseded
+statement, each with the audit's finding:
+
+| Defect | Audit finding |
+|---|---|
+| Central REDUCTION | No bidirectional map sends every hover/corner/locked-wall/kernel/twin event to an anchored L568 window. |
+| Full-period to offset | The connecting corollary is admittedly unwritten; the rung_transfer_break lead shows it loses an integer lift and an anchor. |
+| Recursive domain | Eight transitions and nine rungs are finite data; no all-rung inventory/recurrence theorem is in the target evidence. |
+| BOTH PRIMES | The "one rational" joint 2/3-side ledger is source-only and absent from the evidence. |
+| Scope overlap | Locked-block conductors and ladder conductors are not shown to share the required domain. |
+| Exhaustiveness | "No sixth generator" is explicitly a source-program judgment, not theorem warrant. |
+| Shape uniqueness | Finite failures/calibrations rule out tested forms only; they do not prove uniqueness among all forms. |
+| Least-chain-head consequence | The divisor lemma does not define or prove that every search may be restricted ONLY to least chain heads. |
+| Evidence prose | The old "exact integers in every verdict" sentence was false because the author leg used one float logarithm; the adjacent integer bracket happened to protect the tested formula. |
+| Contract (e) | L545 is tier 0 and the other source ids have no ledger rows. |
 
 **Doors.**
 [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
@@ -192,40 +214,62 @@ conductors and the first ladder rungs.
 (the fences' seam).
 
 **What this claim does NOT assert.** No windowed coset minimum is
-lower-bounded -- the reduction is a target map onto an object
-nothing in this corpus or the source registry has bounded. The
-exhaustiveness clause is a convergent judgment of the source
-program, quoted as judgment, never as theorem-warrant. Nothing
-here asserts the windowed table's constants.
+lower-bounded. No inventory theorem exists: the reduction clause is
+conditional on one, and the defect record prices exactly what it must carry
+(bidirectionality, the integer lift, the window anchor, the 2/3-prime
+identification, domain overlap). The exhaustiveness and shape-uniqueness
+judgments of the source program are not asserted at any strength. Nothing here
+asserts the windowed table's constants beyond finite data at recorded
+standing. L545 is cited in the defect record as a bare id only -- read
+context, not consumption.
 
 ## Roadmap
 
-- [ ]
+- [x] Refuted as stated by the pool2 pooled verification (lot 4) and
+  re-scoped in place onto the warranted clause set: the elementary
+  dictionary (unconditional, with proof above) plus the conditional
+  reduction. The defect record above carries the exact findings.
+- [x] The elementary layer's derivation independently re-walked twice
+  (pool2's structurally disjoint harness; a second author-side
+  re-derivation with identical sweep totals and the S*D = b*(2^P - 1)
+  exactness rider) -- author-side notes, tier unchanged.
+- [x]
   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]]
-  -- the 18/18 windowed table is author-recorded only; owed before any consumer
-  leans on the windowed constants.
+  -- MET at recorded standing: the independent adversarial recomputation is
+  the evidence leg at `evidence/windowed_table_independent/` (two disjoint
+  exact-integer generators, byte-identical; convention reading ruled on the
+  door). Consumers lean on the leg's constants at recorded standing.
 - [ ]
   [[g2_divergence/L568_coset_minimum_reduction/doors/scope_fence_overlap/_index|scope_fence_overlap]]
   -- locked-block conductors beyond the ladder family; the
-  full-period-to-windowed transport corollary unwritten.
+  full-period-to-windowed transport corollary unwritten -- and now
+  MEASURED as a genuine seam, not a formality: the full-period law loses
+  exactly the integer lift of the transported carry, and the pinned-window
+  membership interface is 0-hit dead at two rungs (the
+  [[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break
+  lead]]). Any corollary written here must carry the lift or change
+  interface. This is the same obligation the conditional reduction's
+  lift-and-anchor hypothesis names.
 - [ ]
   [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
   -- THE object: no repulsion mechanism lower-bounds any windowed coset minimum.
-- [ ] Independent adversarial pass on the composed reduction
-  itself (the composition has had none; tier 0 stands until it
-  does).
+- [ ] The inventory theorem itself -- the conditional reduction's
+  hypothesis: an exhaustive bidirectional map from a precisely stated
+  class of residual orbit geometries onto signed, indexed, anchored
+  windows, carrying lift and anchor across every rung, with the
+  2/3-prime identification.
 
 **Next:**
 
-1. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_table_pass/_index|windowed_table_pass]]
-   -- the cheapest promotion on the whole road and prerequisite for any serious
-   bound attempt.
+1. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
+   -- the transport-recursion induction's probe family is EXHAUSTED (the
+   rung_transfer_break lead: lift loss by witness, repairs circular by
+   identity, membership 0-hit at two rungs); the door's next pose buys
+   position/anchor content (the dominance interface) or a different
+   repulsion species. L337's N1/N5/N5-general closed forms remain the
+   proved arithmetic under any successor.
 2. [[g2_divergence/L568_coset_minimum_reduction/doors/scope_fence_overlap/_index|scope_fence_overlap]]
-   -- statement work, not new mathematics: extend or fence the family's
-   generation rule; write the windowed transport corollary.
-3. [[g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound/_index|windowed_minimum_bound]]
-   -- open with the transport-recursion induction (the general transport form,
-   not the observed 13-recurrence); its proved arithmetic is
-   [[g0_cycles/L337_necklace_gcd_package/_index|L337's N1/N5/N5-general closed
-   forms -- the bilinear step law and the +-(D_{j-1})^{-1}<2> residue coset on
-   the convergent ladder]].
+   -- statement work with measured content: the windowed transport
+   corollary must now be written against the lead's exact loss law, or the
+   fence redrawn; it is the first construction step toward the inventory
+   theorem the conditional reduction assumes.

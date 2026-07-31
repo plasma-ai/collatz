@@ -1,0 +1,108 @@
+{
+ "letters": 250000,
+ "blocks": 3681,
+ "factor_counts_30k": {
+  "8": 17,
+  "16": 33,
+  "32": 119,
+  "64": 564,
+  "128": 1445,
+  "256": 2858
+ },
+ "factor_counts_long": {
+  "8": 17,
+  "16": 33,
+  "32": 125,
+  "64": 694,
+  "128": 2038,
+  "256": 4259,
+  "512": 8005
+ },
+ "q_d": {
+  "21": 7,
+  "22": 8,
+  "23": 8,
+  "24": 9,
+  "25": 9,
+  "26": 10,
+  "27": 10,
+  "28": 10,
+  "29": 11,
+  "30": 11,
+  "31": 12,
+  "32": 12
+ },
+ "checks": [
+  {
+   "name": "W-star head (D,m) = [(21,7),(22,9),(22,8),(23,9),(23,9),(23,9)]",
+   "ok": true,
+   "detail": "head=[(21, 7), (22, 9), (22, 8), (23, 9), (23, 9), (23, 9)]"
+  },
+  {
+   "name": "488 super-blocks start in the first 30,000 letters",
+   "ok": true,
+   "detail": "n=488"
+  },
+  {
+   "name": "block 488 (the 30k tail) carries (D,m) = (29,11)",
+   "ok": true,
+   "detail": "blocks[487]=(29, 11)"
+  },
+  {
+   "name": "30k-prefix factor counts equal CONVERGE's table",
+   "ok": true,
+   "detail": "mine={8: 17, 16: 33, 32: 119, 64: 564, 128: 1445, 256: 2858}"
+  },
+  {
+   "name": "stretch structure: D_i = ceil(log2(i+2))+20, steps in {0,1}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "m_i in {q_d, q_d+1} and m_i >= 7 at every block",
+   "ok": true,
+   "detail": "q_d table {21: 7, 22: 8, 23: 8, 24: 9, 25: 9, 26: 10, 27: 10, 28: 10, 29: 11, 30: 11, 31: 12, 32: 12}"
+  },
+  {
+   "name": "boundary band: 3^O >= 2^N and 3^{O+1} < 2^{N+3} at every boundary",
+   "ok": true,
+   "detail": "3680 boundaries"
+  },
+  {
+   "name": "P_k >= 1 (3^{O_k} >= 2^k) at every position k < 60000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "peak envelope: 3^{5 O} <= 2^{70+5k} (k+2)^3 at every block peak (P_k <= 2^14 (k+2)^{3/5})",
+   "ok": true,
+   "detail": "3681 peaks"
+  },
+  {
+   "name": "anchor scores 3D_i - 2k_i strictly decreasing along blocks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cylinder bound: distinct m-words of length L within a stretch <= 2L",
+   "ok": true,
+   "detail": "d=31 L=2: 3<=2L=4; d=31 L=4: 5<=2L=8; d=31 L=8: 9<=2L=16; d=32 L=2: 3<=2L=4; d=32 L=4: 5<=2L=8; d=32 L=8: 9<=2L=16"
+  },
+  {
+   "name": "p(K) nondecreasing on the grid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "p(K) <= 13K^2 + 130K + 10 on the grid (lemma bound, measured side)",
+   "ok": true,
+   "detail": "ratios [0.009, 0.0061, 0.0072, 0.0113, 0.0089, 0.0048, 0.0023]"
+  },
+  {
+   "name": "exclusion: 2^70 (n+2)^3 (3M+n)^5 < 243*2^{5K} at K=130+2ceil(log2(M+1)), n=13K^2+130K+10",
+   "ok": true,
+   "detail": "rows (bitlen(M),K,ok): [(1, 132, True), (21, 172, True), (101, 332, True), (1001, 2132, True)]"
+  }
+ ],
+ "failures": 0
+}

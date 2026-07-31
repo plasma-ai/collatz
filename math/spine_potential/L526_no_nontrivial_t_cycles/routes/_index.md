@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T22:57:21Z
+updated: 2026-07-30T23:11:49Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -25,12 +25,24 @@ closure itself is owned elsewhere and open-in-repair; this route
 carries the architecture, never the closure. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/area3_staircase_package/_index|area3_staircase_package/]]: Open route: the area-3 stratum's partition dossier plan -- the
-magnitude-3-times-unit partition closes by the area-1 argument with
-constants bumped by log3 7, the unit-plus-magnitude-2 partition carries
-the letter-valid content with two new one-line branches, and the
-three-units partition's residual is an explicit three-scale straddle
-box; with the staircase-span law and the semiconvergent extension as
-the stratum's sharpenings. Lead language throughout.
+single-seam magnitude-3 partition is RETIRED as a cycle obligation
+(letter-invalid whole, L587's row; its formal-shell dossier stays
+available but buys no cycle ground), the unit-plus-magnitude-2
+partition carries the letter-valid content (exact two-family
+classification now on the area_r_usable_depth_collapse door), and
+the three-units partition reduces exactly on that door
+(U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
+the semiconvergent extension as the stratum's sharpenings. Lead
+language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
+z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the
+signed multiset {(z_s, c)}; the normalized quotient form removes all
+huge powers. Interior z-states two levels up fill an interval of
+q_r + a_{r+2} integers (r >= 1). At (7, 5) the census compresses to
+32,444 signed triples on 46 states; the single prime 44,835,377,399
+certifies the total miss. Open bridge: uniform moving-modulus
+geometric-sumset avoidance.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path/_index|corner_integrality_path/]]:
 Open end-to-end map: the corner-window path to the G0 kill --
@@ -48,6 +60,17 @@ margin -- re-opening the certificate search in the one quantifier shape
 the impossibility stratum did not close, with the truncated-Bellman
 defect census as the posed experiment. Lead language throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/minus_two_ledger_port/_index|minus_two_ledger_port/]]: Open reformulation route: the Jacobi symbol of -2 against the
+conductor reads the Archimedean sign -- (-2 | |2^A - 3^K|) =
+sgn(3^K - 2^A) at every cell with A >= 3 -- so L526 at A >= 3 is
+equivalent to the producer gap H: plus-cell cycle existence never
+yields u^2 + 2v^2 == 0 (mod Delta) with gcd(v, Delta) = 1. One bit,
+uniform in m. The bridge is priced by the closure-blindness lemma:
+no residue-level functional mod Delta can be the producer -- the
+producer must consume integrality/Archimedean input. Foreign tools
+exposed: representation theory of x^2 + 2y^2 (h(-8) = 1), ring class
+fields of Z[sqrt(-2)], theta series. Lead language throughout.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Open route: the cell-general one-defect exclusion -- every one-defect
 perturbation of a periodic comb collapses against its circuit conductor
 to a six-monomial 2-3-Mersenne relation that is m-free at fixed cell;
@@ -56,13 +79,25 @@ cell) would be the first uniform-in-m exclusion on a primitive word
 family, the bottom-band rung of the g3 instrument. Lead language
 throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path/_index|order_carrier_omission_path/]]: Open route and candidate second end-to-end map: the whole-word
+integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is exactly
+divisibility by the 2-sparse element h = 3 - 2 alpha^(A-K) in the
+monogenic order Z[alpha], alpha = 2^(1/K), with N(h) = 3^K - 2^A =
+-Delta -- principal at the corner with clean conductor, division
+witness the rotated orbit with an entrywise sign law that flips
+exactly at the 3x+1/3x-1 line -- so g1's structural-omission
+sub-problem restates as: the positive-2-power-coefficient manifold
+misses the ideal (h), a carry-propagation statement that closes only
+at full period. Lead language throughout.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quadratic_genus_sign_ledger/_index|quadratic_genus_sign_ledger/]]: Open route: at corner parity (K even, A odd) the conductor is
 represented as Delta = 2x^2 - y^2 with an explicit smooth square root
 of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
 congruence in Z[sqrt 2], and Delta == 7 (mod 8) forces an
 odd-multiplicity sign-split prime -- the one surveyed corner instrument
-that breaks on the twin at its first line. Consumption inequality
-open. Lead language throughout.
+that breaks on the twin at its first line. Consumption inequality: the
+statistical half is dead by its own null-census criterion; the
+ledger-statement half stays open. Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline/]]: Open route: control the moving-target gcd quotient by forcing the
 collapsed representative to quotient zero at staircase-covered levels,
@@ -74,9 +109,10 @@ of the s-unit ascent map's remainder legs. Lead language throughout.
 cycles are the descent-threshold equality points of the corner
 window, the window census equals the word census once descent
 word-faithfulness is proved, and the whole-window kill runs as a
-certified class-level descent/budget computation priced orders of
-magnitude under the whole-window sweep and the floor buy. Lead
-language throughout.
+certified class-level descent/budget computation -- a PURCHASE
+rigorously priced in [2^56.15, 2^64.44] class operations, never a
+finite-horizon theorem (the all-odd class walls every horizon
+h <= 72). Lead language throughout.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|s_unit_ascent_path/]]: Open end-to-end map: the S-unit ascent to the G0 kill -- from the
 exact cycle equation through the Christoffel kernel and the
@@ -94,12 +130,24 @@ live-cell reduction); m vanishes from the quantifier and one-sided
 small-margin literature opens on the quantifier set. Lead language
 throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the
+moving quotient of the depth-r transfer integer to the single class
+-rho_r mod D_r, so a shallow conductor exceeding the realized window
+either misses (realized-cycle exclusion) or forces one exact
+candidate. Delta > 0 census on record: (5, 4) leaves 4,032 of 12,752
+words in-window, (7, 5) misses all 7,295,302, no equality, twin
+inhabited. Cell-sign fence recorded; all-j uniformity needs new
+modular structure of the digit stream.
+
 ***
 
-Three end-to-end maps stand on this kill, open: the corner-window
+Four end-to-end maps stand on this kill, open: the corner-window
 path (the map of record, the formalization of the front's ranked
-door order as a single chain to the fall), the S-unit ascent, and
-the return-time census. The kill expects a long campaign, so the
+door order as a single chain to the fall), the S-unit ascent, the
+return-time census, and the order-carrier omission path (the
+candidate algebraic second map beside the map of record: one
+omission statement in a monogenic order, no residue sweep, no floor
+buy). The kill expects a long campaign, so the
 portfolio duty holds: genuinely distinct maps and route studies are
 welcome beside them -- a map through the new-arithmetic door
 directly, or through a reformulation -- and the gap docket of the

@@ -5,7 +5,8 @@ desc: |
   anchor stream THEOREM U governs — pd is an anchor-only positional
   record, the clearance Q_r = D3 at the block's even exit has a
   closed anchor form and an exact one-block carry/reset recursion,
-  and H1 holds iff Q_r tends to infinity along pd anchors. An exact
+  H1 holds iff Q_r tends to infinity along pd anchors, and pd anchors
+  recur beyond every index (positivity alone). An exact
   reformulation, equivalent direction; bounds nothing. Map: T.
 tags: []
 sources: []
@@ -52,7 +53,10 @@ statement: |
   time is deeper than V) holds IFF Q_r -> infinity along pd anchors —
   equivalently: for every V there is R such that every pd anchor
   r >= R admits a later anchor rho with 3a_rho − 2(rho − e(r)) > V.
-  FENCES, CARRIED VERBATIM. (1) INITIAL SEGMENT: the block tiling
+  (F) PD-ANCHOR RECURRENCE: for every index k there is a pd anchor
+  rho >= k — pd anchors recur beyond every index; no hypothesis on
+  the orbit beyond positivity is consumed (neither H1 nor
+  divergence). FENCES, CARRIED VERBATIM. (1) INITIAL SEGMENT: the block tiling
   starts at the FIRST anchor; an even seed's opening even segment
   belongs to no block and can contain depth-zero pd times; every
   eventual quantifier above is read past the first anchor (legitimate
@@ -71,10 +75,10 @@ statement: |
   cofactor_divides_carry lead; the general window form is inside
   L381's proof). [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-07-29T18:09:26Z
+updated: 2026-07-30T06:28:00Z
 ---
 
 # g1_tower/L577_anchor_clearance_reduction
@@ -84,20 +88,23 @@ updated: 2026-07-29T18:09:26Z
 [[g1_tower/L577_anchor_clearance_reduction/_proof|_proof]]: Proof of L577: the run law as the sign-site, pd as an anchor-only
 record, the closed anchor form and one-block carry/reset recursion
 of the clearance, THEOREM U in anchor coordinates with hop
-autonomy, and the exact H1 iff on the clearance along pd anchors
-with the initial-segment fence and quantifier discipline.
+autonomy, the exact H1 iff on the clearance along pd anchors
+with the initial-segment fence and quantifier discipline, and the
+unconditional pd-anchor recurrence clause.
 
 [[g1_tower/L577_anchor_clearance_reduction/evidence/_index|evidence/]]: Machine evidence for the anchor-clearance reduction: exhaustive
 exact-integer checks of the anchor-only record form of pd, the
 closed anchor form and one-block recursion of the clearance, the
 carry/reset dichotomy, THEOREM U's coordinates and hop autonomy,
 and the minimum-pd-depth clause -- each paired with a mutation
-control proving the check can fail.
+control proving the check can fail -- plus a dedicated
+scope-honest check of clause (F)'s pd-anchor recurrence.
 
 [[g1_tower/L577_anchor_clearance_reduction/leads/_index|leads/]]: The claim's lead folder: durable observations serving the
-anchor-clearance reduction's standing — currently the
-primary-source novelty pass on the two flagged preprints. Tier-0
-by construction; one directory per idea.
+anchor-clearance reduction's standing — the primary-source
+novelty pass on the two flagged preprints, and the carry-chain
+length bound with its reset-recurrence corollary. Tier-0 by
+construction; one directory per idea.
 
 ***
 
@@ -127,22 +134,35 @@ reading fails the forward direction too.
 ## How to verify
 
 The equivalence is elementary and proved whole in [_proof.md](_proof.md) —
-five short arguments on L527's own definitions, consuming only the run law,
+six short arguments on L527's own definitions, consuming only the run law,
 the two kernel-held facts of L527's statement module (`d3_isGreatest`,
 `exists_isPd_iterate_ge`, cited as kernel facts), and THEOREM U's hop
-identity. `evidence/main.py` checks (A)–(E)'s finite content in exact integer
-arithmetic on every seed in [1, 5000) — even seeds exercise the
-initial-segment fence — plus a long-orbit sample, each check paired with a
-mutation control that must fail.
+identity; clause (F)'s recurrence consumes only (A), the infinitude of
+anchors, and `d3_isGreatest`. `evidence/main.py` checks (A)–(E)'s finite
+content in exact integer arithmetic on every seed in [1, 5000) — even seeds
+exercise the initial-segment fence — plus a long-orbit sample, each check
+paired with a mutation control that must fail.
+`evidence/pd_anchor_recurrence.py` exercises clause (F) separately, with
+its scope stated honestly: on a terminating orbit the terminal time is
+always a pd anchor, so a finite census cannot falsify the clause — the run
+demonstrates the bookkeeping and its discriminating control, and the proof
+is what carries the claim for divergent orbits.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded; the arguments originated on L527's ladder
-(the `anchor_clearance_reduction` route, now pointing here) and were walked
-whole and re-verified on independent implementations within this front; no
-independent fresh-context pass yet. The pooled verify docket (L577, L578,
-L579, L580, the repaired L428) is staged at the commission's trigger; a fleet-level
-pass on this reduction is staged at the root.
+Proved, tier 1 — the pinned statement survived an independent fresh-context
+adversarial verification charged to refute it: the pooled dependency-ordered
+pass (L577, L578, L579, L580, the repaired L428), an isolated verify vehicle
+reading only bytes at pin `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed
+L577 refutation-failed — the only row of its five-row docket to pass whole —
+with no L577(C)/(D) tripwire fired. The card directory is byte-identical to
+that pin at booking (the sole post-pin edit is one consumer cross-note line
+in the roadmap, outside the statement). The tier is asserted by the
+commissioning front on the steward's independent pass, never by the author
+seat; the arguments originated on L527's ladder (the
+`anchor_clearance_reduction` route, now pointing here) and were walked whole
+on independent implementations within this front before the pass. A
+fleet-level pass on this reduction remains staged at the root.
 
 **Literature flag (live until the scout's primary-source pass lands).** The
 component run law is classical (Syracuse in x+1 coordinates; recorded as such
@@ -161,7 +181,16 @@ docket.
   ([[g1_tower/L578_clearance_financing_cap/_index|L578]],
   [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]) all speak this
   claim's currency.
-- [ ] Independent fresh-context verification (the pooled docket; staged).
+- [x] The CG threshold collapse composes clauses (A)/(B)/(C)/(E) with
+  L578(a) into the clearance-grammar normal form — `CG(V)` ⟺ the threshold
+  clause alone — recorded on the
+  [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+  door and consumed by the
+  [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
+  lead.
+- [x] Independent fresh-context verification: refutation-failed under the
+  pooled dependency-ordered pass at pin `3b0c8dd0` (the docket's one
+  whole-row pass); tier 1 booked by the commissioning front.
 - [ ] Literature flag discharged by the scout's primary-source pass.
 
 **Next:**

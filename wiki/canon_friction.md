@@ -141,15 +141,17 @@ derive on a hit.
 
 ## Canon cadence overtaken by a sponsor ruling
 
-**The scout canon still paces scouts the ruling has unpaced.** The scout pages
-under `nodes/` carry a ~30-minute sleep cadence and hour-scale step sizing,
-while the ruling in force runs every scout unpaced — no sleep, step-timeouts at
-the ~2h manager-rank ceiling — with the terms carried by seed text and live
-config edits instead of canon. Two costs: every future scout seed must override
-its own canon by copied clause, and scout tranche economics read differently per
-page and per ruling (an unpaced scout burns wall-clock faster, so per-iteration
-pricing understates per-day burn). Resolution: the scout canon absorbs the
-unpaced terms; staged for the between-campaigns pass.
+**The scout canon's cadence has been overtaken twice; the ruling in force is
+45-minute pacing.** The scout pages under `nodes/` carry a ~30-minute sleep
+cadence and hour-scale step sizing. An early ruling ran scouts unpaced — no
+sleep, step-timeouts at the ~2h manager-rank ceiling — and a later sponsor
+ruling (A5E5D2B8, of record in the fleet's seeds and live scout configs)
+superseded it: every scout is PACED at 45-minute sleep, step-timeouts at the ~2h
+manager-rank ceiling — pacing is coverage-over-time, each survey landing on
+evolved fleet state. The 45m/2h terms are carried by seed text and live config
+edits instead of canon, so every future scout seed must copy the clause, and
+scout tranche economics read per the paced cadence. Resolution: the scout canon
+absorbs the 45m-paced terms; staged for the between-campaigns pass.
 
 ## Attribution the harness cannot attest
 
@@ -160,3 +162,45 @@ seats independently fell back to reading codex session rollouts to attribute an
 attack's served model, and a model-drop event is visible only when the harness
 happens to emit one. Resolution: the harness stamps the served model into each
 step row's metadata at step end, making pin audits mechanical.
+
+## A rejection rule the lens runs but does not yet state as doctrine
+
+**Twin-transportability as a hard pre-kill: an argument that spends nothing at
+its named sign-sites is rejected before any work is priced.** The lens's
+covariance kill test asks where the +1 enters an instrument's pinch, but it is
+stated as a test to run, not as a rejection rule with a certificate: a
+transfer-step argument that spends nothing at its named sign-sites is
+twin-transportable — it works verbatim on the `3n−1` lane, where the target
+statement is false (the twin's small cycles are the standing countermodel) — so
+its kill content is zero and the twin answer is the certificate. The in-class
+exemplar is the weld dichotomy's (g) kill pattern
+(`math/spine_potential/L527_g1_tower_kill/leads/tape_weld_dichotomy`, clause
+(g)): the kill transfers inside the `DIV* ∧ H1` class exactly because its
+hypotheses are limit conditions and its sign consumption is localized in a named
+imported carrier — the pattern a lawful kill exhibits and the rule tests
+against. Where it bites: instruments maturing on the reformulation ladders
+repeatedly reach the same death by the covariance test after spend, when the
+twin certificate was computable at the plan seat for free. Resolution:
+`wiki/approach_vetting.md`'s kill tests absorb the rule in rejection form — an
+instrument whose candidate argument is twin-transportable at its named
+sign-sites is pre-killed, recorded with the twin witness, and spared any spend.
+
+## A disposition claim the verification chain asserts but no seat is required to check
+
+**"A stronger live fence already covers this" is a checkable implication, and
+chains assert it unchecked.** Triage and grading seats routinely disposition a
+result as a duplicate by pointing at a live fence, but the disposition sentence
+carries a logical claim — the fence implies the result — that no step canon
+obliges any seat to verify in either direction. The failure mode is discarding a
+true theorem: a 5.12 research-crew triage called its own orbit-grade four-point
+obstruction "dead — the live all-configuration fence is stronger," while the two
+statements are incomparable (the fence's hypothesis is step-exactness on every
+configuration; the result demands correctness only on the designated forward
+orbit — exactly the fence's own recorded reopening condition), and only a
+downstream verification seat's live-page read caught it before the discard
+filed. Where it bites: every duplicate disposition on a maturation or grading
+docket — the cheaper the disposition looks, the less likely any seat re-derives
+it. Resolution: a duplicate disposition names the implication's direction and
+its witness (which hypothesis of the covering statement subsumes the discarded
+one), or records incomparability; a disposition that cannot say which is a claim
+surface and grades as one.

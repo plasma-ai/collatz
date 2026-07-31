@@ -12,14 +12,23 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:35:00Z
-updated: 2026-07-29T20:35:00Z
+updated: 2026-07-30T06:43:40Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|..]]
 
+[[g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality/evidence/_index|evidence/]]: The First-probe driver: exact canonical bad-set profiles at
+M = 3^6..3^16 and at the period-1705 S-unit rung, the head checks
+(torsion realizer 4 at j = period-1; pole 1 at offset 370), the exact
+3^n-face counting law, the polynomial break, and the honest UNDEFINED
+on the incidence subtest (four contract slots missing on the route).
+
 ***
+
+The duality lemma is minted as L596 — see
+math/g1_tower/L596_coset_minimum_duality_lemma/.
 
 **Status: open route (tier-0 throughout; a reformulation entry per the
 contract — every implication direction below is stated with its bridge
@@ -116,6 +125,76 @@ the S-unit side. Honesty: the mint shrinks g1 to burst-gap plus
 composition — it does not close it; and no finite census of shared
 realizers evidences clause 3 (falsification value only).
 
+## Published perimeter (the divergent-side sweep record)
+
+A four-clause sweep (whole-ladder scope; object-not-id; the standing
+coordinate substitutions; both clocks) of the sampled object and the
+duality against the published literature, sources fetched and hashed,
+both parts of Lagarias's annotated bibliography (arXiv math/0309224,
+math/0608208) grepped in full text:
+
+- The sampled coset-minimum stream itself (least representatives of
+  `±3^{-j}` cosets mod `2^K`, `j` varying; windowed minima): not found
+  as theorem, conjecture, or computation. Its full-period, diagonal,
+  and per-point shadows are published in five separate literatures —
+  the full-period digit structure (López–Stoll 2012, Integers 12 #A28;
+  Rowland 2010; the Stoneham/Korobov normality line), the diagonal
+  samples (OEIS A002380 with the Pillai 1936 lineage; the kernel-face
+  mirror A283754), the per-point floor (Bugeaud–Laurent 1996 / Yu via
+  de Weger's Lemma 2.6 — clause 2's own import, degenerate at sampler
+  torsion exactly as priced above), full-period equidistribution
+  pressure (the Korobov/Konyagin–Shparlinski class; the tract's
+  machinery covers `2^K` with `g = 3` of maximal order `2^{K-2}` —
+  transport note), and two-base digit repulsion (Senge–Straus; Stewart
+  1980). OEIS value searches for the three natural `2^K`-face streams
+  return no matches; Coons–Winning 2015 print, of the bare
+  bi-periodicity observation, that it is "one of the few existing
+  structural results concerning the modular distribution of the powers
+  of a primitive root."
+- The two-sign form is partially published in digit coordinates only:
+  López–Stoll Theorem 3(4) prints the complementary-halves law
+  `x_{i+ℓ_k/2} + x_i = 1` for the binary period of `1/3^k` (the ± pair
+  as digit negation, forced by `2^{ℓ_k/2} ≡ −1 mod 3^k`). As coset
+  events of one orbit stream: not found.
+- The proper-segment coset-minimum floor: not found in windowed form
+  anywhere swept; the only published floors are the per-point cap and
+  Stewart's doubly-logarithmic repulsion.
+- The duality identification itself (the G1 demand stream as the
+  sampled coset-minimum stream with shared extremal realizers): not
+  found. Closest relatives: Colussi 2011 (with Hew 2016, Stérin 2020)
+  identify trajectory words with concatenations of contiguous extracts
+  of the binary repetends of `1/3^h` — the identification half, with no
+  minima, no signs, no slots; Tao 2019's Syracuse random variables give
+  the moving-coset distribution mod `3^n`, measure-only.
+- Adaptive/self-tuning/moving-target phrasing is absent from both
+  bibliography parts (zero occurrences of the phrase family).
+- The S-unit reverse citation graph closes the perimeter's remaining
+  flank: across 1,684 citing-work records of the Evertse 1984 /
+  Evertse–Schlickewei–Schmidt 2002 finiteness constellation (three
+  independent indexes — OpenAlex, Semantic Scholar, zbMATH Open; Google
+  Scholar and MathSciNet unreachable, recorded), the only
+  dlog/coset-adjacent citers are full-period or short-interval
+  multiplicative-congruence items of the Shparlinski class — none
+  samples along an orbit, none prices least representatives, none is
+  3x+1-adjacent. No divergent-side S-unit statement exists that could
+  transport onto the duality's orbit-conditional windows.
+
+Boundary condition this perimeter supplies to clause 1: López–Stoll's
+full-period window census (every length-m factor of the period of
+`±1/3^k` occurs, absolute frequency deviation `≤ 2`, plus the parity
+dictionary `x_i = (2^i mod 3^k) mod 2`) is the full-period half of the
+bad-set law — so the mint's unpublished residue is exactly the
+j-sampled, conductor-moving window and nothing else. The first probe
+below therefore gains a rider: compute the López–Stoll offset census at
+matched scales beside `Bad_M(H)` and compare the j-sampled bad set
+against the full-period near-uniform density restricted to the sampled
+offsets — agreement calibrates clause 3's no-resonance statement
+against a published constant-2 census; deviation localizes the one
+remaining piece of new mathematics. Nearest secondary spur: Nathanson
+heights (a published minimum-over-a-multiplicative-orbit functional;
+Nathanson, Huicochea) merit one spot-check for segment-minimum
+techniques at prime-power conductors before funded clause-1 work.
+
 ## First probe (go/no-go, script-sized)
 
 Compute `Bad_M(H)` exactly at `M = 3^6..3^16` and at the S-unit rung of
@@ -124,6 +203,58 @@ sanity schedules and the eight certified rung pairs against the
 computed sets: any incidence kills the fixed-V form where it stands and
 localizes the failure; clean sheets fix clause 3's exact avoidance
 statement before any funded work.
+
+**Probe verdict: NO-GO on clause 1, class-wide.** The probe ran
+([[g1_tower/L428_shared_break_ledger/routes/coset_minimum_duality/evidence/_index|evidence]]).
+`Bad_M(H)` was computed exactly at `M = 3^6 … 3^16` and at the S-unit rung
+of period 1705, one byte per offset recording `ceil(log_2 rho(j))`, which
+determines every `Bad_M(H)` at integer `H`. The two expected heads
+reproduce: the torsion realizer with constant value 4 sits uniquely at
+`j = P_n − 1` on every 3-power face, and the pole with value 1 sits
+uniquely at offset 370 modulo 7153 (certified directly by
+`2^370 ≡ 13 mod 7153`). Clause 1's bad-set law is nevertheless **false,
+and false in kind rather than in calibration.**
+
+On the `3^n` face the sampled set is exactly computable. LTE gives
+`ord_{3^n}(8) = 2·3^{n−2}`, so `⟨8⟩` is the index-3 subgroup of
+`(Z/3^n)^*`, which is exactly `{r : r ≡ ±1 mod 9}`; hence `2^{−1}⟨8⟩` is
+exactly `{r : r ≡ 4, 5 mod 9}`, independent of `n`. Therefore, for every
+`n >= 2` and every `H` with `2^H < 3^n`,
+
+    |Bad_{3^n}(H)| = floor((2^H+5)/9) + floor((2^H+4)/9),
+
+exactly — verified against the computed profiles at all 198 in-range rows,
+and independently by direct residue counting. The cardinality is `Θ(2^H)`,
+so no slots `c_0, p` make `|Bad_M(H)| <= c_0 H^p` true uniformly over the
+conductor class: at `c_0 = 10^6, p = 10` it already fails at `H = 87`, and
+any slots fail the same way.
+
+The same failure holds on the S-unit face the route singles out, for the
+same structural reason. `rho_{M,s,u}(j) = rep_M(u s^{−j})` is a bijection
+from `[0, ord_M(s))` onto the coset `u⟨s⟩ ⊆ (Z/M)^*`, so `|Bad_M(H)|`
+counts integers up to `2^H` lying in a union of residue classes; it can be
+polynomial in `H` only if that coset is vanishingly sparse in the initial
+segment. On this class the index is small — 3 on the `3^n` face, and 4 at
+the 7153 rung (`7153 = 23·311`, `phi = 6820 = 4·1705`) — and the computed
+S-unit table shows `|Bad(H)|/2^H` settling on `0.241` by `H = 12`, the
+index-4 density. Clause 1 conflates "the least representatives are
+arithmetically structured heads" (true: the minimum is a genuine pole with
+S-unit meaning) with "few addresses have small representatives" (false:
+`Θ(2^H)` of them do, at every conductor of the class). **Re-slotting
+`c_0, p` cannot repair clause 1; the counting mechanism has to be
+replaced, or the height normalization changed.**
+
+**Clause 3's incidence subtest did not run, and could not.** The
+First-probe contract as written omits four slots the predicate needs: the
+threshold `H` (or the fixed `V`), a coset-address sequence for each of the
+three named schedules, the queried offset/window and conductor face for
+each of the eight certified rung pairs, and the quantifier saying whether
+avoidance is pointwise, windowed, or eventual. The eight rung pairs were
+reconstructed and are all unimodular, and the three schedules were
+located, but with those slots empty there is no incidence predicate to
+test. This is an interface defect on the route, **not** a counterexample
+to a later fully quantified fixed-`V` avoidance statement — that statement
+remains untested, and testing it needs the contract completed first.
 
 ## Lens
 

@@ -5,9 +5,9 @@ desc: |
   stream and its ceiling -- the local toll is L577(C) read off the
   max, its Archimedean form is the honest hop cubed (an identity on
   the local-demand branch), and the whole instrument reduces to
-  L577(C) summed plus the even-bank slack. Names the four injections
-  any continuation must supply and the exact H2 bridge through
-  L577(E); machine-checked exact-integer.
+  L577(C) summed plus the even-bank slack. Disposes of the former
+  bank injection, names the three live injections, and states the
+  exact H2 bridge through L577(E); machine-checked exact-integer.
 tags: []
 sources: []
 status: open
@@ -24,8 +24,9 @@ the anchor frame and hop, L577(C)'s recursion, the local toll and
 its exact-identity branch, the gap window, the global clearance
 cone with the exact (x+1) transfer, the single-charge cone, the
 reduction to L577(C) summed, the
-telescope's absorption, and the H2 bridge through L577(E) -- plus
-two sharpness families, four firing mutations, and the
+telescope's consecutive-tail obstruction and its cofinal-subsequence
+falsifier, and the H2 bridge through L577(E) -- plus two sharpness
+families, the bank-sign counterinput, firing mutations, and the
 grammar/creature controls. Exact int/Fraction; 16 legs, exit 0 =
 green.
 
@@ -42,7 +43,7 @@ demand in. What it rests on:
 alone also consumes
 [[g1_tower/L578_clearance_financing_cap/_index|L578]](c) — and the window
 clause below shows that consumption is removable on the local-demand branch.
-What would upgrade it: any one of the four named injections in **The
+What would upgrade it: any one of the three live injections in **The
 ceiling** below; the instrument itself is closed.
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
@@ -50,6 +51,26 @@ and composes on tier-0 ground (L577, L578). Nothing on this page claims a
 verification tier. The reduction in **The ceiling** is what the page exists
 for; the toll clauses are recorded because the reduction is a statement *about*
 them.
+
+**Verification and repair record.** Independent two-lot, fresh-context
+adjudication of the superseded formulation is **refuted-as-stated**. Its local
+tolls, retained clause (f), exact window identity, inclusive-tie reading, H2
+bridge, and initial-segment fence survived. Its claimed cofinal-subsequence
+absorption silently required a consecutive anchor tail, and its bank-slack
+sentence had the wrong implication direction. The present formulation narrows
+the obstruction to that consecutive-tail scope, records the cofinal
+countermodels, repairs the sign sentence and the depth-zero wording, and
+changes none of the surviving formulas — and it survived an independent
+fresh-context refutation cycle run by the root's verify steward node
+`main.collatz.verify_carry_shelf` (root commit 026d9233): the refutation
+failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
+at `evidence/verify/` — autonomous anchor hops generated backwards from
+`(d', g, m')`, the inclusive max-plus recursion exhausted over bounded integer
+boxes, block-level anchor chains, the H2 suffix equivalence, and the
+prosecution identities by suffix-score dynamic programming, exact integers and
+`Fraction`s with no shortcut-T orbit enumeration. That is an independent
+survival record and strengthens this page's standing; the page remains a lead,
+author-recorded, and asserts no verification tier.
 
 ## The frame
 
@@ -123,36 +144,65 @@ Taking `log_2` of the window form `27^{O}·m_{start}^3 < 2^{5E+ΣQ_j}·m_{end}^3
 substituting the exact transfer
 `log_2 m_{end} = d_{start} + log_2 m_{start} + ΔF + log_2 P − d_{end}` with
 `ΔF = (log_2 3 − 1)O − E`, and cancelling, the toll becomes exactly
-`Σ_j Q_j > 3O − 2E + 3d_{end} − 3d_{start} − 3log_2 P`; dropping `log_2 P > 0`
-leaves `Σ_j Q_j ≥ 3Σ_{j≥2}d_j − 2Σ_j g_j`, which is `Q_{r_j} ≥ 3d_{j+1} − 2g_j`
-summed. The reduction is an identity, not merely a bound: the window toll's
-multiplicative slack over `27^O m_{start}^3` **equals** `2^{ΣQ − S1}·P^3`
-exactly, `S1` the summed entry — machine-checked as an exact `Fraction`
-equality on the evidence battery's consecutive-anchor windows.
+`Σ_j Q_j > 3O − 2E + 3d_{end} − 3d_{start} − 3log_2 P`. Because `P > 1`,
+the toll alone gives only `ΣQ > S1 − 3log_2 P`; it does **not** give
+`ΣQ ≥ S1`. The latter inequality holds independently, by summing L577(C)'s
+entries `Q_{r_j} ≥ 3d_{j+1} − 2g_j`. The exact counterinput
+`(S1, ΣQ, P) = (1, 0, 4/3)` has
+`2^{ΣQ−S1}P^3 = 32/27 > 1` while `ΣQ ≥ S1` is false. The reduction is an
+identity, not merely a bound: the window toll's multiplicative slack over
+`27^O m_{start}^3` **equals** `2^{ΣQ − S1}·P^3` exactly, `S1` the summed
+entry — machine-checked as an exact `Fraction` equality on the evidence
+battery's consecutive-anchor windows.
 
-**The telescope is vacuous, and here is why.** Summing the slope-excess form
-over an anchor subsequence telescopes both the prefix excess and the mantissa
-ratio, leaving
+**The consecutive-tail obstruction, and only that obstruction.** On a
+**consecutive anchor tail** on which every anchor has `Q_r ≤ 5V`, summing the
+slope-excess form telescopes both the prefix excess and the mantissa ratio,
+leaving
 `Σ_{j≤n} d_j < (c/5)O_n + E_n + (3/5)log_2(m_{n+1}/m_1) + (1/5)Σ_{j≤n}Q_{r_j}`.
 A kill through this display needs the right side forced below the left — with
-a pointwise charge `Q_{r_j} ≤ 5V` and a bounded bank, that requires the
-average sampled depth to exceed `5V/(5 − 2log_2 3)`. But the depth toll (a)
-summed, together with slope runaway `Σg_j < (log_2 3 − 1)Σd_j`, forces the
-average depth **below that same constant**: the telescope's bite is exactly
-spent by L577(C) summed, and nothing is left. At `V = 0` the display is
-non-vacuous but trivial for another reason: `Q_r ≡ 0` forces `3d' ≤ 2g`, so
-`E_n ≥ (3/2)(O_n − d_1)`, contradicting slope runaway outright. **Obstruction,
-stated for the record: the telescope is vacuous everywhere it is not
-trivial.**
+that tailwise charge and a bounded endpoint bank, that requires the average
+tail depth to exceed `5V/(5 − 2log_2 3)`. But the depth toll (a) summed over
+the same consecutive tail, together with slope runaway
+`Σg_j < (log_2 3 − 1)Σd_j`, forces the average below that same constant: the
+telescope's bite is spent by L577(C) summed. At `V = 0`, tailwise `Q_r = 0`
+forces `3d' ≤ 2g` at every consecutive hop, hence
+`E_n ≥ (3/2)(O_n − d_1)`, contradicting slope runaway.
+
+H2 does **not** supply such a tail. It supplies only a cofinal selected set of
+pd anchors with bounded clearance, and the skipped anchors remain in `O_n`,
+`E_n`, and the future maximum. Exact periodic max-plus words witness the
+failure: at `V = 1`,
+`d = (9,2,2,2,2)`, `g = (1,1,1,1,1)` has selected phase clearance `4` but
+skipped clearances `(7,13,19,25)`; its slope excess is positive per period
+(`Σg < (log₂3 − 1)Σd`, certified by `3^17 > 2^22`), yet its sampled depth `9`
+exceeds the average-depth cap a cofinal reading of the obstruction would
+demand: `9 > 5/(5 − 2log₂3) ⟺ 2^40 > 3^18`. At `V = 0`,
+`d = (9,1,2,2,2,2)`, `g = (2,1,1,1,1,1)` has selected clearance `0`,
+skipped clearances `(4,7,13,19,25)`, again positive slope excess
+(`3^18 > 2^25`), and the even-step conclusion a cofinal reading of the
+`V = 0` case would force — `2E ≥ 3(O − d_sel)` — fails on it:
+`2·7 < 3(18−9)`. The selected phase is cofinal and pd in both words.
+These are anchor-grammar countermodels, not asserted orbit realizations.
+The genuine seed-63 window supplies the finite shadow: selected anchors
+`(0,16)`, source depth `6`, source clearance `0`, `O=11`, `E=5`, so
+`3^11 > 2^16` but `2E < 3(O−6)`. Thus the obstruction is valid exactly on
+the consecutive-tail scope and does not close the H2-supplied inventory.
 
 **Reopening condition.** This lead reopens only on an injection of content
-L577(C) does not carry. Three live inside the instrument, one arrives from
-outside it, and a continuation that names none of them is re-deriving the
-ceiling:
+L577(C) does not carry. Three live possibilities remain; the former bank
+injection is retained below as a closed disposition. A continuation that names
+none of the live three is re-deriving the ceiling:
 
-1. **A clearance-budget law** — any non-pointwise bound on `Σ_{j≤n} Q_{r_j}`,
-   e.g. `o(n)`. Pointwise `Q_{r_j} ≤ 5V` is precisely what absorbs the
-   telescope, so a pointwise strengthening cannot help however small `V` is.
+1. **A cofinal-inventory law** — a non-pointwise bound stated on the
+   H2-supplied cofinal selected anchors **and controlling the skipped blocks**:
+   for example, a bound on all-anchor clearance mass between selections, a
+   density/syndeticity law for the selected set, or a relation between skipped
+   depth/gap mass and `ΣQ`. A budget over a consecutive tail does not apply,
+   and a pointwise strengthening on the selected anchors cannot help however
+   small `V` is. The exact ledger-level obstruction and its reopening
+   conditions are recorded at
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/_index|cofinal_clearance_inventory_fence]].
    **Prosecuted and recorded.** The non-pointwise budget was posed and run at
    full strength. Result: on a positive-clearance chain of consecutive pd
    anchors the exact aggregate is the filed depth/position telescope —
@@ -197,8 +247,9 @@ ceiling:
    item rested on is withdrawn. **The one live residue is a chartered cell,
    not a new lane:** the bank is unbounded iff `Σ_j 1/x_{r_j} = ∞`, which
    under NT is L393(a)'s `kill(FD)` cell (necessary form: for every `ε > 0`,
-   `R_j < (1+ε)log_2 j` infinitely often — sub-logarithmic runaway; no
-   `O(1)`-window or positive-density form is forced). That cell is
+   `R_j < (1+ε)log_2 j` infinitely often — below every supercritical
+   logarithmic margin infinitely often; no `O(1)`-window or positive-density
+   form is forced). That cell is
    `(d,g)`-ledger-satisfiable jointly with NT and H2 (even_bank_ledger_cap,
    The surviving corner), owns a filed reduction (L393(d), the two-band
    residual), and if `kill(FD)` lands the bank is bounded on the whole CARRY
@@ -229,9 +280,9 @@ pd time forces its own block's **anchor** pd — the score `B_t = 3v_2(x_t+1) �
 falls by exactly 5 per step through a run, so a block's maximal score sits at
 its anchor — with `Q_r ≤ 5a ≤ 5V` by (E)'s iff (`a run point of depth a is pd
 iff 5a ≥ Q_r`); a depth-0 pd time forces the *previous* anchor pd with
-`Q_r = 0`. Conversely a pd anchor with `Q_r ≤ 5V` contains a pd run point of
-depth `≤ V` ((E)'s minimum pd depth `ceil(Q_r/5)` when `Q_r > 0`; every run
-point when `Q_r = 0`). So
+`Q_r = 0`. Conversely, if `0 < Q_r ≤ 5V`, a pd anchor contains a pd odd-run
+point of depth `ceil(Q_r/5) ≤ V`; at the boundary `Q_r = V = 0`, use the
+block's pd **even exit**, whose depth is zero (not an odd-run point). So
 
 > H2 ⟺ some `V` has cofinally many **pd anchors** with `Q_r ≤ 5V`,
 

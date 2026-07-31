@@ -12,12 +12,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-07-30T00:33:35Z
+updated: 2026-07-30T13:40:08Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
 
 [[g1_tower/L428_shared_break_ledger/_index|..]]
+
+[[g1_tower/L428_shared_break_ledger/leads/carry_prime_handoff_law/_index|carry_prime_handoff_law/]]: Word-oracle payment-column vocabulary at explicit moduli (candidate,
+exactly verified): gcd(m, m') = gcd(m, 2^g − 1) — novelty is a
+source-coset functional; the mod-3 landing class is word-determined;
+the 3-part novelty schedule is a pure word functional,
+self-quenching; p ≠ 3 carriers do not quench. Claims no floor
+(ghost-evading); used alone it is accounting-only — walled; the
+licensed consumer is the word-oracle payment column.
 
 [[g1_tower/L428_shared_break_ledger/leads/cofactor_divides_carry/_index|cofactor_divides_carry/]]: The cofactor divides the carry: gcd(m, m') | 2^g − 1 at every
 anchor hop — one substitution from THEOREM U, with the general
@@ -37,6 +45,15 @@ mu-recursion and master identity, a defect flow with no break
 condition, supplying the transport L379 records the tight-hop
 recursion lacks).
 
+[[g1_tower/L428_shared_break_ledger/leads/finite_modulus_closure_wall/_index|finite_modulus_closure_wall/]]: Candidate bar on the adaptive-coset anti-correlation lane: no finite
+adaptive-congruence argument (mixed moduli, adaptive per depth) can
+establish demand-vs-payment anti-correlation along a divergent tail —
+joint prescriptions are inhabited with zero slack, the odd payment
+side is (seed, word)-deterministic, finite level is ghost-blind.
+Opt-ins: the pd suffix record, 2-adic integrality of the accumulated
+carry, or archimedean magnitude — the lane's remaining content is
+never congruential.
+
 [[g1_tower/L428_shared_break_ledger/leads/least_representative_floors/_index|least_representative_floors/]]: Finite-window freeness and the least-residue floors: no
 finite-modulus k-hop anchor window is obstructed at any k (the
 complete obstruction list is three k = 1 laws), so any demand-rate
@@ -50,9 +67,10 @@ windowed coset-minimum bound L568 names as missing. Serves g1.
 each: odd bank P = (x_k/x_e)·2^(k−e)/3^O, even bank
 Q = ((x_k+1)/(x_e+1))·2^(k−e)/3^O, and W-tameness holds iff the
 even bank clears Q_k ≥ (x_k+1)/(2^W (x_0+1)) — tameness IS a bank
-floor. The claimed common injection behind the H1 upper law and H2
-excursion law remains an unstated proof obligation; this entry
-holds the two verified dresses and names the missing theorem.
+floor. The common-injection obligation is DISCHARGED as a normal
+form (INJ(W,Ψ,C), both dresses literal projections, one-bit
+transfer exact on 59,624 windows) and REFUTED as a supplier: H2
+tameness is the even dress verbatim, H1 supplies no bank floor.
 
 [[g1_tower/L428_shared_break_ledger/leads/one_purchase_both_horns/_index|one_purchase_both_horns/]]:
 Open lead: the chain — five links make one windowed repulsion
@@ -71,6 +89,16 @@ v2(f(m) − m*) = v2(m − m*) − A. The (2,1) flagship is an exact
 sign-mortality exhibit (center −1 uninhabitable; twin center +1
 inhabited). No word-uniform O(1) prepayment: the constant grows
 40 → 58 from four- to eight-hop windows.
+
+[[g1_tower/L428_shared_break_ledger/leads/quantized_record_improvement/_index|quantized_record_improvement/]]: The Khintchine-transplant design for the demand rate law's missing
+frequency theorem: quantized supply per CF rung (QRI-1) plus a
+cluster-vs-spacing pigeonhole consuming TENDING (QRI-2). The literal
+QRI-1 census object is falsified by exact enumeration — the
+unconditioned entry-coset tree has a prefix-independent geometric
+exit law and an unbounded literal completion count — so the design's
+open obligations are the depth-only quotient's 2-adic rigidity
+bridge and QRI-2's consumption of the orbit-conditioned entry
+multiset.
 
 [[g1_tower/L428_shared_break_ledger/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]:
 Open lead: the named missing object — the divergent-side

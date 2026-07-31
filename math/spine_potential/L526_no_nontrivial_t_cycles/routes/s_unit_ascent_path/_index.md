@@ -93,7 +93,30 @@ toward a global moving-target gcd bound.
    [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|the
    lead]]. Both halves of this link now hold candidate uniform
    proofs at tier 0. The link flips to held when the repaired L576
-   and L587 both hold verified tiers.
+   and L587 both hold verified tiers. Verification state: the pooled
+   channel's report is ADJUDICATED — L576's repaired dossier survived
+   its refutation pass whole (keeper harness adopted at its
+   `evidence/verify/`); L587's three statement-surface refutations
+   are repaired in place with the wrap nu = -1 size estimate the
+   named open proof obligation (its analytic warrant at wrap seams is
+   the verifier's exhaustive 922-row scan until that estimate is
+   written) — pool #4 re-verification of the repaired L587 statement
+   is the remaining verify debt, and the link stays a gap until both
+   rows hold verified tiers. Instrument note (amended): the
+   endpoint-uniformity mechanism "margins grow with j" is FALSE —
+   exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,
+   factor-4 certificate passing at floor ratio 14 < the 24.99 of
+   j = 13) — so uniformity must ride the fixed coefficient
+   inequality itself: the binding comparison is (K1) with decision
+   number 1.3119622768538688 (the 197/60 display carries factor-5.26
+   slack), L328 enters exactly twice ((S) tail + Cond tail), and a
+   direct audit of that inequality is the theorem route. Audit
+   fence: the top-pair 32|D''| branch (e_2 = 3) first attains at ODD
+   a_j = 1 levels, which the j = 6 machine layer never exercised —
+   any audit range must contain an odd a_j = 1 level; and
+   q_{j+1} < 360 q_j at every known level, so instance sampling can
+   never audit the tail exponent — sampling-shaped tail audits are
+   rejected at design time.
 6. **Gap — area-3 ascent with the sign boundary explicit (owner:
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/new_arithmetic/_index|the
    new_arithmetic door]]).** What must exist: a faithful collapse and
@@ -111,7 +134,18 @@ toward a global moving-target gcd bound.
    silently extending a sign-uniform shell claim through area 4, and
    the twin-area convention (fixed 4 vs minimized 3) must be pinned
    first. Closing it tests whether the normalization instrument
-   scales beyond one stratum.
+   scales beyond one stratum. The exact three-component statement
+   now exists, with the r = 3 reduction
+   U_3(j) <== Cond_3(j) OR UC_mS(j,3) OR B_3(j) and the mixed
+   stratum's exact obligation (the two (M+)/(M-) families of Lemma
+   M21), all on the
+   [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+   door — the r = 3 executor; this gap's owner is unchanged. The
+   magnitude-3 partition being cycle-vacuous (L587's row) narrows
+   this gap's "what must exist" to the two live strata: the
+   three-unit component (the door's UC_mS obligation at
+   Cond_3-failing levels) and the mixed component (the door's bar
+   item 6).
 7. **Gap — convert bounded-defect ascent into a global word
    decomposition (owner:
    [[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|the
@@ -181,3 +215,25 @@ arbitrary cycle words have unbounded rank. L576's evidence records the
 concrete falsifier of the shortcut (the moving quotient and the generic
 five-monomial count), so link 7 is mandatory — without it this is a
 bare arrow-chain, not an end-to-end map.
+
+## Conditional pricing (the Vojta/moving-gcd overlay)
+
+What the strongest conditional hypotheses would and would not buy at
+links 7–9, priced so nobody re-buys the survey. The subspace-school
+moving-gcd family (Bugeaud–Corvaja–Zannier, Corvaja–Zannier, Levin;
+conditional completion = Vojta for blowups, Silverman 2005) is the ONLY
+conditional family in the published record aimed at this route's
+integrality channel `gcd(ρ, Δ)` — the channel that size estimates cannot
+fake. Even granting Vojta IN FULL: link 7 stands (the entire conditional
+inventory is RANK-BLIND — it prices fixed-rank families, and
+unbounded-rank decomposition is exactly what link 7 must supply — the
+lane's hardest mapped fact), and link 9 stands (there is no explicit
+Vojta; the BCZ genre's ineffectivity — its own Remark 5 — is inherited
+by every conditional completion, and its Remark 2 shows fixed-shape gcds
+infinitely often superpolynomial, so the slack is tight, not lazy).
+Unconditionally the family is mean-only at this site: the target height
+violates every `o(h)` moving-target hypothesis, and the anchor-zone
+windowed form is conditional and covers only the planted stratum.
+Direction of the overlay: weaker-but-informative; its bridge obligation
+is links 7 and 9 exactly — a conditional-hypothesis attack on this route
+that does not first pose those two links is pre-priced dead here.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T23:46:06Z
+updated: 2026-07-30T12:56:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -16,13 +16,23 @@ updated: 2026-07-29T23:46:06Z
 [[spine_potential/L527_g1_tower_kill/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate/]]: Open door (rank 1): the divergent-side demand rate law, with its
-fixed bar on the clearance currency. Clause 1 REPAIRED: the stated
-cost vocabulary is provably empty — candidates must inject
-arithmetic content. The exit question is measured (the census);
-its first candidate class is dead by theorem (the saturated flat
-family); the height column carries the threshold law's
-spacing-not-payment verdict. A fragment ledger, price displays,
-and obstruction records carry the rest.
+fixed bar on the clearance currency. Clause 1 REPAIRED, and its
+bar as a finite-window additive local-currency inequality is DEAD
+by three theorem walls (the corrected 3-adic dictionary, the
+cheap-window disproof, extended post-tape universality): surviving
+shapes are the per-orbit ineffective quantifier or an instrument
+consuming the infinite tail; the pinch re-aims at integrality
+itself (the tape_infinitude_form lead). The exit question is
+measured (two census blocks); the saturated flat family walls
+exit bars that must price the saturated coset (the universal CGN
+prohibition is withdrawn — disjoint-coset counting can force
+novelty, per L597's repaired card); the height column carries the
+threshold law's
+spacing-not-payment verdict; the menu-resolution law walls the
+rational-shift menu class and classifies every fixed polynomial
+2-adic observable as mu*depth + O(1); the J/over-depth column is
+closed by the auto-funding wall extension. A fragment ledger, price
+displays, and obstruction records carry the rest.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:
 Walled door: bounded-remainder / Kesten discrepancy machinery against the

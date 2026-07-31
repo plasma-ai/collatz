@@ -2,13 +2,13 @@
 name: spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill
 desc: |
   End-to-end map (open): L528 through the face split at the
-  cofinal-tameness clock, the DIV face killed directly as
-  {Div and CT and H2} empty -- without FLOOR -- via a non-finitary
-  commitment functional over the sign-repelled center family, then
-  the CARRY face under the mantissa design law. Two held links
+  cofinal-tameness clock. Post-FLOOR state: three held links
   (L315 tier 2; the freeze adopted at tier 0 with its clearance
-  contingency named), two gaps: entry 3 reduced to the H2 cap
-  SC_HIRC (clause ii is L581's theorem), entry 4 the CARRY face.
+  contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
+  both tier 1, its WITHOUT-FLOOR programme insurance only), one
+  gap: entry 4, the CARRY face, owned by this front, is the whole
+  remaining obligation and equals the unsplit {Div and H2} = empty
+  (the PF-H2-minus residual lead).
 tags: []
 sources: []
 status: open
@@ -57,10 +57,17 @@ that datum or it is wall-blind.
    with an independent verify cycle in flight on the G1 side; the CT leg
    ((1)-(3)) is self-contained at route level. The composed warrant of this map
    remains its contiguous held prefix at the LOWEST tier on the chain --
-   entry 1 is tier 2, this entry is tier 0.
+   entry 1 is tier 2, this entry is tier 0. **Post-FLOOR reading.** The split
+   survives as quantifier logic but is now degenerate: L683 + L325(e) put
+   every divergent orbit on the NT side, so FaceDIV = empty and
+   FaceCARRY = {Div and H2}. The split no longer buys independent
+   prosecution -- it buys only the vocabulary in which the closure of one
+   side is stated. The live obligation is the **unsplit** {Div and H2} = empty.
 
-3. GAP -- the DIV face killed directly: {Div and CT and H2} = empty, WITHOUT
-   FLOOR (owner: this front; the door program's bar object). What must
+3. HELD (empty by citation -- L683 + L325(e), both tier 1; the literal
+   WITHOUT-FLOOR programme survives as insurance only) -- the DIV face:
+   {Div and CT and H2} = empty, historically posed WITHOUT FLOOR
+   (owner: this front; the door program's bar object). What must
    exist: a functional Psi of the orbit's anchor-window data that is (i)
    non-finitary -- built from asymptotic/germ-scale word conditions no
    convergent orbit's initial segment satisfies -- with (ii) Div and CT
@@ -119,23 +126,77 @@ that datum or it is wall-blind.
    [[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]],
    and the saturating-schedule verdict there says word-level ledgers
    alone cannot close it: the next input is value-side (the center gate's
-   coset minima or the entropic bulk's rate pricing). The gap stays open;
-   the face is not killed.
+   coset minima or the entropic bulk's rate pricing).
+   **STATUS, post-FLOOR: this face is EMPTY BY CITATION.** With
+   [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) -- every
+   divergent positive T-orbit has convergent odd-point reciprocal sum -- the
+   hypothesis of
+   [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+   (tier 1) is discharged verbatim, so every divergent orbit has, for every
+   fixed W, only finitely many W-tame times from any fixed base. L581's tame
+   clock T_W = {N >= 1 : 3^{O(N)} <= 2^{N+W}} and L325(e)'s W-tame set at
+   s_0 = r are the **same set** -- same base, same width, same cleared
+   integer inequality, no off-by-one. Hence CT_W fails on every divergent
+   orbit and {Div and CT and H2} = empty for every depth bound, without
+   using the H2 conjunct and without any L393 clause. The advertised
+   WITHOUT-FLOOR programme is *not* proved and survives only as insurance
+   ([[g2_divergence/div/L581_supercritical_count_escape/doors/h2_cap_div/_index|h2_cap_div]],
+   retired to insurance at that door);
+   the unresolved mathematics has relocated to entry 4, not disappeared.
 
-4. GAP -- the CARRY face (owner: the root's design-law terrain on the freeze
-   route, out of this front's DIV docket). What must exist: a kill of
-   {Div and NT and H2} under the recorded design law -- no
-   finite-precision/residue-local instrument closes this face; H2 is spent
-   at the mantissa layer at unbounded precision (value growth, mass, size).
-   This map carries the face as a priced dependency of the recombination,
-   not as this front's pose; its prosecution order relative to entry 3 is
-   the captain's and the root's call.
+4. GAP -- **THE gap: the CARRY face is the whole remaining obligation**
+   (owner: THIS FRONT, adopted post-FLOOR; the root's design-law terrain on
+   the freeze route continues at its own altitude in parallel, coordinated
+   by radio -- the adoption is of this map's L528 obligation, never a
+   custody claim on the root's freeze-route pages). Post-FLOOR the face
+   equals the unsplit {Div and H2} = empty, stated at tier-1 warrant as
+   PF-H2-minus on the
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]]
+   lead: no n >= 1, V >= 0 with Div(n) and H2_V(n) and NT(n) and (F) --
+   equivalent to L528 on L683 + L325(e) alone (the added conjuncts are free
+   given Div). What must exist: a transfer from cofinally many
+   position-retaining bounded-depth pd cells of one fixed exact positive
+   orbit to (i) divergence of one of FLOOR's convergent ledgers, (ii)
+   failure of NT, or (iii) non-divergence -- and the instrument-shape
+   theorem on the residual lead proves out (i) is the dyadic-occupancy
+   obligation restated (any instrument dominated by the FLOOR series is a
+   notation for the occupancy bound), so the rank sits on (iii) FIRST and
+   (ii) second: out (ii)'s instrument space is narrowed by theorem to one
+   datum (the residual lead's mantissa-clock collapse — bounded-depth
+   mantissa bounds and absolute-value bounds are the clock in disguise;
+   the sole survivor is the Archimedean stabilization of the least
+   cylinder representatives, consumed through an orbit-level law), and
+   its program rides the
+   [[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge]]
+   door with the bar fixed. Out (ii)'s named missing object (the
+   band-to-digit transfer) is BUILT at tier 0 on
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
+   exact digit extraction, the lift-correct L568 weld, and the transfer
+   identity with its high/low-lift dichotomy. **The map does not
+   shorten**: the anchored engine hypothesis is an equivalent
+   formulation of the kill on the corner class (the interface identity
+   F_N = log_2(rbar_N + S_N)), so no separable arithmetic leg was
+   removed; what changed is the datum's coordinates — the branch
+   criterion states it as a mod-8 congruence demand on the
+   conductor-canonical representatives, with a modulus-2 sufficient
+   form (the parity criterion) as the cheapest live target — and the
+   out-(iii)-first rank now has a theorem behind it where it rested on
+   lead + map judgment. No finite-precision/residue-local instrument
+   closes this face (the finite-word fence, L582's brick; local residues
+   are word data by L265 RL1); H2 is spent at the mantissa layer at
+   unbounded precision (value growth, mass, size); the counting/word-level
+   route is closed against the full post-FLOOR hypothesis set by explicit
+   witness (the post_floor_counting_fence lead on this ladder), and
+   word-level consecutive-repetition arithmetic is fence-crossed (the
+   law-affordable member on repetition_length_rigidity).
 
-**Shorten-question.** The chain is four links; the only shortening visible
-from here would be a direct {Div and H2} = empty argument that never splits
-on CT/NT -- nothing in the corpus supplies one, and the freeze exists
-precisely because the split buys independent prosecution. Standing answer:
-no shorter path charted; revisit at each reconciliation.
+**Shorten-question.** Standing answer, post-FLOOR: **YES -- the chain
+shortens from four links to three.** The corpus now supplies exactly the
+reduction the question named: L683 + L325(e) empty one side of the split
+outright, so the remaining obligation *is* {Div and H2} = empty and the
+CT/NT case analysis is dead weight rather than a prosecution device. What
+the shortening does **not** do is make the remaining link easier: it is
+entry 4's face, unsplit and whole. Revisit at each reconciliation.
 
 **First cheap probe.** The weakest joint is entry 3's clause (ii)/(iii)
 compatibility -- that a single Psi can be simultaneously CT-forced upward

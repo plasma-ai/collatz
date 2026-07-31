@@ -12,6 +12,49 @@ updated: 2026-07-29T15:16:23Z
 
 ## Probe-first (no-launch) iteration shape — recorded
 
+- FOURTH recording, three-item mint-hardening + dock-re-pose queue (a
+  guard-boundary descent leg, an exhaustive twelve-rung floor scan
+  through a 1040-bit conductor, and a three-candidate sign-sensitive
+  dock probe with a pre-committed refutation-first null battery at two
+  full odd-seed domains plus a per-seam fibre census): EXPERIMENT line
+  ≈ $6.7 — far under the $20 line; the seat spent its slack on the
+  precommitted Q3 adversarial deepening instead of the below-line
+  exploratory item (correct per the plan's value order). All probe
+  scripts CLI-parameterized and fast at their registered domains
+  (0.1–7.6 s each) — filing them as evidence legs driven at FULL
+  registered domains cost nothing this time (driver total ~25 s).
+- SEAT BEHAVIOR (hardened lesson): the codex seat PURGES tmp/experiment/
+  WHOLE at step start — not just the dispatch copy: the PRIOR pass's
+  probe scratch (probes_cg, its MANIFEST, verification.log, SUMMARY)
+  was destroyed before the new queue ran. Nothing durable was lost
+  because the prior decisive artifacts were already FILED in-repo at
+  REVIEW the same iteration they were produced. LAW: never leave a
+  decisive artifact only in tmp/experiment/ across an iteration
+  boundary; quote wider-run numbers into route-page prose at the same
+  REVIEW that grades them. A falsified-as-probed probe script exits 1
+  by design — evidence drivers must accept the expected exit and
+  assert the JSON verdict fields.
+
+- THIRD recording, three-probe center-gate queue (a breadth+repair
+  descent-law probe, a floor probe plus a full 2^22-seed C++ dock scan
+  with an independent Python audit, an exhaustive S-unit enumeration
+  with an analytic deepening + refutation-first self-audit + two
+  extended exact scans): EXPERIMENT line $17.42 / 64 min wall. Front
+  line items: PREPARE 2.77 + SYNC 0.55 + PLAN 3.40 + SURVEY (no launch:
+  verify + manifest addendum) 3.43 = $10.15 through SURVEY. The plan's
+  $13-25 EXPERIMENT band held; whole-shape projection ~$55 with a heavy
+  REVIEW (three re-grades + a 6-file evidence dir + route-page folds +
+  gates + digest).
+- Seat behavior worth knowing (this recording): the seat writes
+  per-item PRECOMMIT.md files BEFORE examining output, HARD-GUARDS its
+  probe scripts against non-registered domains (a re-run with different
+  flags refuses — copy evidence legs at the registered domain), ships a
+  MANIFEST.sha256 + verify_run.py cross-check, and can produce
+  proof-grade analytic deepenings with self-run adversarial audits —
+  grade those as candidate proofs (audit owed), never as verified.
+  Registered-domain legs re-run FAST (all four this queue in ~3 s
+  total), so evidence drivers can carry the full registered domains.
+
 - SECOND recording, five-item queue (comparator probe with deepening
   census, escape-profile search, packing steps with word controls,
   conditioned-ratio statistic, hardening tail): EXPERIMENT line
@@ -43,7 +86,45 @@ updated: 2026-07-29T15:16:23Z
   the wider probe-bounds run is quoted in page prose as the wider
   deterministic run with its flags named.
 
-## Fan-out burn — width-4 theory-heavy recording (newest; price from this)
+## Fan-out burn — width-3 pincer-levers recording (NEWEST; price from this)
+
+- Width 3, opus-pinned/fable-served (pin defect SIXTH reproduction: calls
+  pinned model 'opus' + effort 'max', all four transcript files —
+  3 agents + 1 runtime auto-retry — recorded claude-fable-5 uniform),
+  theory+machine-check briefs, one literature-heavy: 48.5 min wall,
+  643,829 subagent tokens, 3/3 delivered, 0 errors, one runtime
+  auto-retry on angle 01 (interrupted mid-run, fresh agent restarted the
+  angle and delivered — the retry cost rides the recorded total).
+  SURVEY-step total ≈ $60–63 (launch + polls + 3 report reads + weave)
+  — the retry pushed a nominal ~$45–50 width-3 toward width-4 cost;
+  price width 3 at ~$50 clean / ~$63 with one retry. Poll windows again
+  metered the burn ($9.5 and $16 spikes as rounds landed); scratch dirs
+  appeared mid-run as the liveness signal.
+
+## Fan-out burn — width-4 moved-corner recording (superseded by the width-3
+## row above for forward pricing of small widths; keep for width-4)
+
+- Width 4, opus-pinned/fable-served (pin defect FIFTH reproduction: meta
+  'opus' ×4, 220 recorded rows claude-fable-5 uniform), theory+literature
+  mixed briefs with scratch compute: 36.75 min wall, 785K subagent tokens,
+  4/4 delivered, 0 errors — the FASTEST and cleanest width-4 run on record.
+  SURVEY-step total ≈ $76–78 (launch + polls + 4 report reads + weave).
+  Poll windows: two big burn spikes (~$21–23/window) as agents' completed
+  rounds landed; report files appear only at the very end (scratch dirs
+  appear mid-run — a good liveness signal that costs nothing to check).
+- SALVAGE-LINE LESSON: the plan's $70 hard salvage stop hit while all four
+  agents were mid-final-turn with ZERO reports on disk. Killing at the line
+  would have destroyed ~$60 of in-flight value to save ~$6. Judgment applied
+  (recorded in the weave): hold past the line when (a) the run tracks the
+  recorded healthy profile (not a runaway/retry), (b) scratch dirs show live
+  work, (c) the overage is bounded by one poll window. NEXT PLAN: set the
+  salvage line at $80 for width 4, OR line-item the report-read+weave tail
+  (~$3–5) separately so the stop threshold compares like with like.
+  Precedent that the $100/iter cap has grace: iteration 18.x closed at
+  $105.93 with all steps run.
+
+## Fan-out burn — width-4 theory-heavy recording (superseded by the row
+## above for forward pricing)
 
 - Width 4, opus-pinned/fable-served (pin defect FOURTH reproduction —
   meta.json 'opus' x5 incl. one runtime auto-retry, served rows

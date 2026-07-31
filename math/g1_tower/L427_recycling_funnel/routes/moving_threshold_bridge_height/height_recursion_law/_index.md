@@ -14,19 +14,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:00:00Z
-updated: 2026-07-29T20:17:48Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/height_recursion_law
 
 [[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/_index|..]]
 
-[[g1_tower/L427_recycling_funnel/routes/moving_threshold_bridge_height/height_recursion_law/evidence/_index|evidence/]]: Exact-integer evidence for the cross-window height recursion
-(H-REC)/(H-DROP), the derived caps (2.5)/(2.6), the certified
-threshold collisions in both currencies, and five planted mutation
-controls, over the full battery including the saturation skeletons.
-
 ***
+
+Minted as L592 (this page's laws and proofs are carried as L592's
+statement §3 and _proof.md) — see
+math/g1_tower/L592_moving_threshold_bridge_height/.
 
 **Standing: author-recorded (tier 0), candidate proof; the `u ≠ 1` face is
 conditional on the id-free linear-forms import draft exactly as the route's
@@ -140,7 +139,14 @@ to check `H = K_M(t_-)`. ∎
 `K_M(t) → ∞` effectively — linearly, slope `1/(22.5 C_M)` — and it is
 non-trivial from `t ≈ 200 C_M`; the evidence prints
 `K_M(200 C_M) = 3`, `K_M(1000 C_M) = 38` and `K_M(10^4 C_M) = 437` with the collision certified at
-`H = K_M` and at `H = floor(K_M/2)`.
+`H = K_M` and at `H = floor(K_M/2)`. HONESTY NOTE on those prints: the
+evidence computes on its frozen rational lower bound `C_M_lower`, so
+the printed arguments are `200·C_M_lower` etc., NOT the transcendental
+`200·C_M`; at the actual constant the exact value differs — at `M = 3`,
+elementary bounds (`5/3 < sqrt(3) < 2`, `1 < ln 3 < 2`,
+`2/3 < ln 2 < 1`) certify `2^48 < 200·C_3 + 1 < 2^57`, hence
+`K_3(200·C_3) = 2`, not `3`. The growth law is unaffected; only the
+labeling of the printed arguments is corrected here.
 
 ## 3b. The threshold indexed by the CURRENT clearance
 
@@ -266,8 +272,12 @@ an artifact of the astronomical `C_M`.)
 
 ## 6. Verification
 
+The evidence moved whole to L592 (the height_recursion_law leg —
+math/g1_tower/L592_moving_threshold_bridge_height/evidence/); from that
+directory:
+
 ```sh
-python3 evidence/main.py
+python3 height_recursion_law/main.py
 ```
 
 Exact integers and `Fraction` only. (H-REC), (H-DROP), (2.5), (2.6), the

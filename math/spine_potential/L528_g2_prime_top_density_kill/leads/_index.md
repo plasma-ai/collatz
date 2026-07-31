@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-30T02:23:11Z
+updated: 2026-07-31T01:12:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -26,6 +26,21 @@ finite completions, this records what a non-pointwise clearance
 budget cannot be derived from -- and, per the repetition-length
 rigidity lead, what its successor still may use.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: the band-to-digit transfer — the named missing object of the
+dual-completion demand law and the stabilization_bridge door —
+constructed at the exact layer. Digit extraction with exact tail
+valuation makes the corner seed's 2-adic digits computable from the
+finite carry rationals; the lift-correct zero-run/coset weld runs
+the long-division state on the +C coset with the integer lift
+load-bearing; the transfer identity's lift dichotomy and the
+interface identity prove the anchored-floor engine hypothesis is
+EQUIVALENT to the kill on the class (no importable engine exists
+below the kill's strength); the branch criterion restates the
+door's datum at modulus <= 8 on the corner and the parity
+criterion at modulus 2 (sufficient); an effective diagonal
+subclass with explicit escape rate is the first theorem on the
+datum. Tier 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
 (Lagarias's Theorem E excepts exactly the class minimum, and a fixed
@@ -35,26 +50,31 @@ of tame returns. One stall operationalization is probed: the
 integer-side association is word-determined; the missing piece is
 a realizer bridge.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/_index|cofinal_clearance_inventory_fence/]]: Lead: exact max-plus countermodel families fence the
+subsequence-to-density seam. Cofinal pd anchors with clearance at
+most four, or exactly zero, may have zero density while skipped
+clearance mass is quadratic, and selected-boundary slope excess
+can cross arbitrary finite thresholds. Thus H2 forces no density,
+skipped-mass, run-length, or one-sided slope law at the depth/gap
+ledger level. Escape needs the cofactor, S-unit, or
+word-arithmetic lane; any bank consumer must spend the plus sign.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
 exact and constant-free. Recovers the 1.7095 slope L544(c) records
-from its source registry as the single weakest case (maximal growth
-rate), proves it in-tree free of L544(e)'s rider, and grades the
-floor by the orbit's own growth rate, so that a depth ceiling A
-multiplies the slope to 1/((A/(A+1))log2 3 - 1). A fully finite
-form rides below: the even-step correction obeys
-1 <= Q_j <= sqrt(2 E_j + 1) (exponent-sharp), so the height is a
-word statistic to within sqrt(2j+1) and every floor statement has
-an explicit machine-checkable criterion with no asymptotics.
+as its single weakest case, grades the floor by the orbit's own
+growth rate (a depth ceiling A multiplies the slope), carries the
+exponent-sharp finite form 1 <= Q_j <= sqrt(2 E_j + 1), and states
+the corrected cap law as eventual finite localization only.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness
-(Evertse-Schlickewei-Schmidt) closes the recursive family
-qualitatively IF the consumer seam resolves anchored (bounded
-(m,s)); the five-term rank-two S-unit expansion is exact, and
-bounded m alone leaves s uncontrolled, so the seam cannot start
-in the generic zone. Standing obligations: the seam itself, the
-injectivity lemma, and the vanishing-subsum classification. Dies
-permanently if the seam resolves to the unbounded zone.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ess_rider/_index|ess_rider/]]: Open conditional lead: coefficient-uniform S-unit finiteness (ESS)
+closes the recursive family qualitatively IF the consumer seam
+resolves anchored (bounded (m,s)); the five-term rank-two expansion
+is exact. Obligations: the seam, injectivity, and the vanishing
+subsum classification -- now probed: plus/pure-plant split and twin
+emptiness survive exhaustively; the crude rule "degeneracy implies
+planted" is false with witness; open refinement = monomial-equality
+stratification.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
 (2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
@@ -67,6 +87,31 @@ Closes the ceiling's injection 2 in both directions at the ledger
 level, and identifies the surviving corner as L393's kill(FD)
 cell. Mechanism kin: L325(c)'s five-way dichotomy (tier 1).
 Machine-checked exact-integer.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/even_carry_corridor/_index|even_carry_corridor/]]: On every Div-and-CT germ the U-clock identity U_N 2^N = U_0 3^{O_N} Q_N
+forces the even-carry residual Q to infinity, while the unconditional
+cap Q_N^2 <= 2E_N+1 pins its rate below (1/2) log2(2N+1):
+divergence-with-CT lives in that corridor, log Q growth localizes at
+dips, and band values read Q as quasi-monotone integers -- the center
+gate's object from a third lane. The band-landing surrogate is false
+(recorded); the dip-localized form is what the evidence sustains.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law/]]: Lead: the imported reciprocal-sum FLOOR forces a finite even
+bank, convergent anchor-ledger and carry-mass series, and L325's
+odd-clock word laws on every divergent positive orbit, and
+discharges L325(e): no divergent positive orbit is cofinally
+tame, so NT is a theorem there, consuming no L393 clause. The
+old divergent-ledger CARRY corner is orbit-dead; a greedy band
+family with threshold at exactly c = 1 shows the surviving
+convergent-ledger corner abuts the sieve with no margin, its
+near-critical member witnessed at c = 2. The finite bank makes
+the directly derived mantissa-telescope error an orbit constant. At
+the mantissa layer the witness word's forced growth is exactly quadratic and
+consistent, its computable seed floor puts any realization above
+2^16297, the endpoint-coset route closes at every finite index by
+an exact identity, and an eventually periodic corner word has no
+divergent positive realization.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/g2p_rep_routing/_index|g2p_rep_routing/]]: Open lead: the shallow horn reaches the kernel-pointwise object
 directly (through the sign-datum consumption and the pinch),
@@ -85,6 +130,33 @@ implications close propositionally; the priced upgrade is the
 mint plus a bounded-length realizer census, which awaits a
 finite-word pd cylinder convention.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR — every divergent positive
+shortcut orbit has convergent odd-point reciprocal sum, via
+collision-free transversal embedding, the window-uniform bound GT(6),
+and exact dyadic summation. Survived a sealed independent six-rung
+verification (refutation-failed) and the commissioning grading. With
+L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
+consequence is dependency-held until then.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Reformulation-quarry lead, direction weaker-but-informative: the
+enemy orbit as a Borel-matrix path on the non-abelian S-arithmetic
+space PGL2(Z[1/6])\PGL2(R x Q2 x Q3); the unipotent coordinate
+b_k = rho_k/3^{a_k} survives as the +1's own coordinate, and
+integrality is finite-place smallness. The face's three defining
+properties transport to the hypotheses of positive-entropy measure
+classification; the priced bridge is two gap theorems (G1 entropy
+transport; G2 classification). Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Lead: one inequality -- 2^K + 2 <= Phi(p_w(K)) -- is the whole
+height/complexity collision on a distinct-value positive T-orbit,
+subsuming the escape-time floor, its 1.7095 slope corollary, and
+repetition rigidity. Conditional on the stated band/cylinder fragments,
+its exclusion law kills floor_forced_word_law's near-critical greedy
+witness and the theta-bracket middle row below
+theta* = (sqrt(13)-3)/2. The corrected cap law gives only eventual
+finite localization under memberwise exponential hypotheses; it does
+not fence off the post-FLOOR residual. Tier 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than
 1/6 bit — decided by exact sixth-power integer comparisons on
@@ -94,14 +166,25 @@ j = 16; the duplicate-values control breaks the cap. KILL-W itself
 (the summable shave under Div + CT + H2) remains untested: finite
 convergent realizers cannot satisfy its antecedent.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: the corpus holds one rigidity jaw (divergent
-orbits have irrational generating functions) beside published
-rationality dichotomies of Mahler/holonomic type; the missing jaw
-is a second, 3-structured functional constraint forced by
-BoundedDepth + Div. Cell (a) is the right first target (regular
-support, finite depth alphabet, Mersenne-offset affine weights);
-the 3-side structure is the named gap where every automaticity
-import died.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction casts the bounded-depth
+residual as two-base digit structure of one rational family at
+S-unit conductors — the object grammar of Shmerkin–Wu–Yu slicing,
+the two-base repulsion engine free of linear-forms input. Six
+links: two held, one held-as-source, three gaps with owners. The
+link-4 opening instantiation is executed and refuted (no
+three-rung pump; a rung-8/9 residue survives, evidence inlined);
+link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
+the profiles' dimension sum as the effectivity regime gate.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: one rigidity jaw held (divergent orbits have
+irrational generating functions) beside published Mahler/holonomic
+rationality dichotomies; the missing jaw is a second 3-structured
+functional constraint forced by BoundedDepth + Div. Cell (a) is the
+first target; the 3-side structure is where every automaticity
+import died. Jaw location and price now computed: the corner grammar
+sits at CDT fuel Sum_v log R_v = tau exactly (Polya–Carlson-critical);
+one epsilon of grammar-uniform 2-/3-adic overconvergence fires the
+published dichotomy on the band.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mantissa_center_dictionary/_index|mantissa_center_dictionary/]]: Lead: the 2-adic center frame for the DIV face -- checkpoint depth
 is commitment to the -1 core; every supercritical +1 center is
@@ -111,6 +194,22 @@ budget admits full-slope schedules, every finite transcript
 realized by convergent orbits. Orientation for the direct DIV
 kill's Psi functional; all clauses machine-checked.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/mechanism_reach_ceiling/_index|mechanism_reach_ceiling/]]: Lead: the floor/pinch transfer's reach is a two-sided window.
+Admissible rates are capped (h <= 1 binary, gamma <= log2(3/2) by
+the height envelope), so K_0 >= 3 for every admissible pair and
+the categorical residual fence cannot be recovered by
+strengthening rates. With the filed envelope Phi = M*H*_w + 1,
+every firing index lies in (log2(M*h_1 - 1), K_0(gamma,h)): the
+mechanism reaches only realizers of bounded scale, K_0 priced at
+O(h^-2 + h^-1 log(1/gamma)). Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/near_critical_sparse_selection_fence/_index|near_critical_sparse_selection_fence/]]: Lead: the near-critical corner admits zero-density H2 selection. An
+exact max-plus word has slope runaway at every anchor, divergent
+ledger series, and a pd-anchor set of density zero. So the cofinal
+bounded-clearance inventory forces no density law even on the
+kill(FD) face -- the one face L528 must cross. Escape needs the
+mantissa: all gaps are one, so L579(iv) forces an unbounded bank.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
 x' = Ax + B with B > 0 the +1 carry, so the critical
 random-difference-equation dichotomy imports as a light-payment
@@ -118,6 +217,41 @@ forced profile. The band-narrow stratum is decided: a complete
 finite certificate gives six exact carries, uniformly bounded with
 positive per-return dispersion for every phase — the comparator
 must be band-adaptive; the CLT-scale instantiation is dead there.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence/]]: Lead (fence, negative): an explicit periodic parity word satisfies
+the WHOLE post-FLOOR word conjunction — tame ratio diverging, NT,
+bounded dyadic occupancy, the forced package — while carrying
+depth-1 pd times at positive density ~0.35. No counting/density
+reading of H2 with FLOOR-side laws proves the residual; the
+positive-density upgrade is dead in advance. The fence is a
+positive-entropy family; the barrier behind it is the Terras
+bijection — the post-FLOOR laws are word properties, PF-H2-minus
+a property of the bijection. Local residues are word data (L265
+RL1), the depth-1 mantissa cocycle's accumulated correction is
+subsumed by the FLOOR ledger, and the witness set is restricted
+by the repetition law (survivors keep full entropy rate at a
+~0.55% fraction; an explicit infinite survivor exists).
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual/]]: Lead: PF-H2-minus, the post-FLOOR residual — no n, V with
+Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
+alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
+statement (tier-0 warrant); the instrument-shape theorem proves the
+FLOOR-series out is the dyadic-occupancy obligation restated; the
+mantissa-clock collapse narrows out (ii)'s datum space to the
+Archimedean stabilization survivor, so the rank sits on forcing
+non-divergence first, forcing NT to fail second. NT does not
+separate the L34 ghost; the twin duty is non-transport. The
+transfer consumption restates the residual as one firing
+statement with a single named gap (G-W1).
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
+for grading divergence-side leads. (a) Reciprocal sums along
+divergent trajectories: unposed/unproved before the Garcia–Tal
+window bound. (b) Krasikov–Lagarias systems: global x^0.84
+starter-density only, no per-orbit content. (c) Backward-tree
+ancestor exponents [1.302053, 1.358386] (1995), no per-block
+refinement since. (d) No published even-step product law along
+divergent windows.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a
@@ -135,15 +269,18 @@ the aggregate-clearance obstruction record's aperiodic enemy
 grammar as an infinite object, kills every equality-corner member
 with unbounded early squares, and re-aims the H2 enemy design
 space into word complexity, where a measured density wall pinches
-the corner against NT.
+the corner against NT. A density-2/9 candidate c survives the
+100,275-letter census with S0=906, but the proposed infinite
+inventory proof has a false gap-sum lemma. It is finite evidence,
+not an infinite law-affordable member.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
 max, its Archimedean form is the honest hop cubed (an identity on
 the local-demand branch), and the whole instrument reduces to
-L577(C) summed plus the even-bank slack. Names the four injections
-any continuation must supply and the exact H2 bridge through
-L577(E); machine-checked exact-integer.
+L577(C) summed plus the even-bank slack. Disposes of the former
+bank injection, names the three live injections, and states the
+exact H2 bridge through L577(E); machine-checked exact-integer.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/rozier_terracol_import/_index|rozier_terracol_import/]]: Rozier–Terracol's paradoxical windows (arXiv:2502.00948) are
 subcritical windows carry-financed; the bracket verified and
@@ -152,6 +289,15 @@ BOTH endpoints). The asymptotic Div-only exclusion instantiation is
 dead — no L326 consumption, and its o(1) slope needs unproved
 q = o(n). Surviving object: the exact finite tail-minimum bound,
 the sharpest priced form of the reset-chain funding-cap question.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
+whose entropy is capped by exact count -- A_300^10000 < 2^2358300
+with 3^3419 < 2^5419 gives parity entropy < 7861/27095, extending
+the entropy pinch's floor/cap contradiction from c < 3.1167 to
+every 1 < c <= 27095/7861 = 3.4467..., conditional on the route's
+other candidate links. Files beside band_escape_entropy_pinch.
+Posed: a fresh-context audit of the covering/code-transfer
+argument's three quantifiers. Tier 0.
 
 ***
 

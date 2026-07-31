@@ -109,3 +109,243 @@ updated: 2026-07-29T13:41:03Z
 - Detached seats honor the scratch-only fence; REVIEW's filing pen +
   RESOLVE's exact-edit manifest is an efficient handoff shape — keep
   it.
+
+## Iteration 5 observed (recorded rows)
+
+- ATTACK **$15.57** (codex, 59.0 min — low edge of the $18–40 band;
+  the sub-$15 novelty tripwire cleared by $0.57 and the anchor/rename
+  test was genuinely RUN, so no alarm; a RE-POSED composition pose
+  prices like a design pose, not a repair pose).
+- CONVERGE and RESOLVE both ran HEAVY with new-work surplus — CONVERGE
+  produced the iteration's lead finding (the depth coordinate + the
+  horizon inversion, §4/§10 of its record, with two of its own claims
+  retracted in-record), RESOLVE produced a 12-check independent
+  verifier + seven staged drafts. Third confirmation of the rule:
+  price CONVERGE/RESOLVE new-work headroom as the norm on
+  design/composition poses.
+- REVIEW heavy (audit + mint + door promotion + 10-file filing wave +
+  bar repairs + stamp scrubs): the manifest-driven handoff
+  (RESOLVE's 06_filing_manifest.md) is the efficient shape — keep it.
+- Steward docket #1 calibration point stands ($75.82/$150, 4 rows);
+  pool #2's 3-row docket priced $150.
+
+## Iteration 6 (2.6) observed
+
+- RESOLVE recorded its own seat spend ≈ $17 (inside the $15–30 line).
+- The node-ledger drop across the detached chain window (PLAN end
+  $3,440 → REVIEW start $3,021 ≈ $419) is DOMINATED by concurrent
+  child burn (five children active: the steward finished its $90
+  docket, corner + uck ran to completion, wms ran a full iteration,
+  scout ran 26.2–26.3) — own-chain seat costs are not separable from
+  this ledger; treat the plan's $58–105 detached-chain band as
+  unfalsified and keep reading child spend out of the node ledger
+  before grading own-thread lines.
+- REVIEW 2.6 ≈ $31 at the fold (top of the $20–35 band): a mint +
+  two new evidence homes (re-run fresh, ~6 min compute) + three-map
+  reconciliation + door amendments — the heaviest filing pass yet;
+  the band held.
+- Pattern (third occurrence): the detached chain OVERDELIVERS on
+  design-shaped poses — CONVERGE produced N1–N7 (two rigorous price
+  DPs, a no-finite-horizon theorem, a bar-repair finding) beyond the
+  posed verification, and RESOLVE added the mint package + two exact
+  corrections (D1/D2). Keep pricing CONVERGE/RESOLVE with new-work
+  headroom on instrument poses; the overrun is depth, not padding.
+
+## Seeding lesson (2.6 MANAGE, captain 4ECB5AA3)
+
+- Pool #3's spawn missed ONE seeding-tail surface: `scripts/test.sh`
+  was left as the package stub (steps/NODE.md/codex wiring all
+  verified clean). Operator-repaired 47s into the run (pool #2's
+  proven battery copied in; nothing voided — no product predated it).
+  BINDING for every future commission: populate scripts/ (the gate
+  battery) BEFORE `node start`, and add scripts/ to the spawn-check
+  list alongside steps, NODE.md, and .codex — the check list that
+  caught everything else must include the battery.
+
+## Iteration 7 (2.7) observed
+
+- ATTACK **$10.23** (codex, 46 min) — under the plan's $15 novelty
+  alarm; the alarm FIRED correctly and the mandatory rename test was
+  decisive: the mechanism IS L573's conductor test re-coordinatized
+  (the attack said so itself). Rule confirmed a third time: sub-band
+  ATTACK on a "new instrument" pose = transported mechanism.
+- CONVERGE ran VERY heavy and overdelivered its biggest surplus yet
+  (six staged drafts incl. the corrected obstruction, the s_1 cap,
+  the 340M-integer sweep, the adverse-selection repricing, plus an
+  in-pass self-correction withdrawing its own lens over-claim);
+  RESOLVE heavy (independent C re-implementation of the whole sweep,
+  250M-sample resample, docket staging). Fourth-plus confirmation:
+  price the detached chain's new-work headroom as the NORM on
+  design/obstruction poses.
+- REVIEW ~$55–65 (vs the $30–50 band): the heaviest filing pass yet —
+  pool #2 adjudication + 2-claim statement repairs + report/harness
+  relocation with 11 harness re-runs + a 10-item manifest + 2 new
+  evidence homes + door/census/map edits. Per the attack charge the
+  overrun is depth (verify verdicts + a six-draft wave landing in one
+  lap); price REVIEW at $40–65 whenever BOTH a verify docket's
+  verdicts and a multi-draft CONVERGE wave land together.
+- Divergence to carry: the plan priced "ATTACK $25–45"; actual $10.23.
+  Design poses that transport an existing mechanism price like repair
+  poses — the pre-derivation mechanism-name pass should gate the
+  pricing band choice at PLAN, not just the novelty test at CONVERGE.
+
+## Iteration 8 (2.8) observed
+
+- ATTACK **$16.32** (codex, 54.9 min) — above the sub-$15 alarm; the
+  rename test RUN and decisive in the right direction this time: the
+  coalescence-before-collapse step is genuinely new to the door (not
+  L576 renamed), and the price matched a real design pose. The
+  $18–40 design band held at its floor.
+- CONVERGE heavy with its biggest single new-work surplus to date:
+  the per-site certificate (IND-5, the strongest check in the whole
+  chain — 146,008 exact per-site certificates) AND the
+  adjacent-cluster transport lemma (a reusable generalization filed
+  as a lead). Fifth-plus confirmation: new-work headroom is the norm
+  on instrument poses.
+- RESOLVE manifest-heavy as priced ($20–35 band): five-file staging
+  wave, a mock filing test, two evidence repairs of its own
+  (kill_tests relocatability; the (W2)->(WM) rename catch).
+- REVIEW ~$30–40 at the fold (vs the $40–65 double-landing band —
+  under, because the manifests were execution-ready: the
+  exact-hunk manifest form is CONFIRMED as the efficient shape; keep
+  demanding it).
+- Pricing lesson: when RESOLVE stages exact hunks with pre-verified
+  cruxes, REVIEW's adjudication compresses to re-verification +
+  mechanical execution — price REVIEW $30–45 on manifest-driven
+  waves, reserving $40–65 for waves where REVIEW must author.
+
+## Seeding lesson (2.8 COMMIT, captain 51A2BE86)
+
+- Pool #4's init dropped explicit `--max-depth=0 --max-children=0`
+  (only `--max-descendants=0` was set — functionally locked, but the
+  fleet invariant wants explicit 0/0/0 for uniform greps).
+  Operator-fixed live, no restart, gate clean. BINDING for every
+  future lockdown-leaf commission: pass all three flags explicitly at
+  init — `--max-depth=0 --max-children=0 --max-descendants=0` — and
+  read all three back from config.json in the same read-back that
+  checks `local: true` and the cap.
+
+## Iteration 9 (2.9) observed
+
+- ATTACK **$28.40** (codex, 110 min) — top half of the $18–40 design
+  band, novelty alarm not fired; the composition pose (DE) priced
+  true. Seven claims delivered with an honest partial: the pose's OR
+  branch (exact obstruction with witness) is what landed, and the
+  spend matched a real design swing.
+- CONVERGE its BIGGEST surplus to date: beyond 7/7 verification
+  (five independent programs), it produced NEW-1 (Theorem R, 65–130×
+  reach), NEW-2 (DE(b) decided j ≤ 117 on 120 certified digits),
+  NEW-3 (the obstruction generalized to every finite prefix), NEW-4
+  (the 1-heavy-run residue shape), plus the certified-digit tool.
+  Sixth-plus confirmation: new-work headroom is the NORM on
+  design/composition poses — and on an obstruction-shaped outcome the
+  surplus lands as the next pose's ground, the most valuable shape yet.
+- RESOLVE ~$18 (under its $20–35 band) and closed rider R2 itself
+  (the (S2) exact leg) — a verification seat completing the pose's
+  named debt is the manifest-shape working as intended.
+- REVIEW (this seat, at the fold): the audit (own sixth implementation
+  of the wall + adjudication of the one chain disagreement) plus the
+  heaviest manifest execution yet (six new door pages, the H4 surgery
+  across nine reference sites, the full third-iteration map
+  reconciliation, four ruling edits, L576-SZ repair) — the exact-hunk
+  EDIT_MANIFEST again compressed adjudication; mechanical file
+  assembly delegated to one subagent under digest/read verification.
+- Chain-disagreement calibration point: CONVERGE recorded a "minor
+  defect" in C1's seam-range step that RESOLVE's re-derivation showed
+  sound as written (the classical 1/q_{j+1} ≤ 1/5 bracket vs the
+  loose |θ| < 1 pricing). REVIEW adjudicated for RESOLVE with its own
+  arithmetic (needs 2 − α ≈ 0.415). Lesson: "standard convergent
+  error" citations should display their bracket — one line prevents a
+  seat-hour of re-derivation.
+
+## Iteration 9 (2.9) recorded rows (COMMIT addendum)
+
+- PREPARE $4.67 · SYNC $0.77 · PLAN $7.34 · ATTACK $28.40 (110 min) ·
+  CONVERGE $14.45 (60 min — UNDER its $25–50 band despite the biggest
+  new-work surplus yet; the opus seat is cheap when the attack product
+  is clean and its own drivers are small exact programs) · RESOLVE
+  $18.81 (30 min, under band, including its own (S2) leg) · REVIEW
+  $58.20 (32 min — at the $40–65 band's top: the audit + the heaviest
+  manifest execution yet + subagent-assisted assembly; the subagent
+  route held fidelity under digest/read verification and is the shape
+  to keep for 6+-file filing waves) · MANAGE $26.05 (top of its $8–15
+  band, overrun priced as depth: a full steward commissioning with
+  seed surgery + three censuses + two steers — price MANAGE $15–30 on
+  commissioning iterations) · own-thread total ≈ $158.68 vs the
+  planned $125–219. Divergences: CONVERGE under band (clean-product
+  compression), MANAGE over (commissioning); both recorded above.
+
+## Iteration 10 (2.10) observed (MANAGE addendum)
+
+- Spawn-wave actual vs plan: plan priced $550 (P3 $300 + pool6 $250);
+  actual committed $590 — the +$40 scout top-up was forced by the
+  config race (the reserve-90 boundary ended the scout's run before
+  the pen landed; three hold seats burned the grant the plan assumed).
+  Lesson: a config-pen decision made at SYNC executes the SAME session
+  if the child's next gate can precede MANAGE — otherwise price the
+  race's hold-seat cost into the decision.
+- REVIEW's session ended at the step boundary before its filing
+  commit/fingerprint; MANAGE executed both (f5846e4a, token
+  9f9065e0...) — the audits entry records the seat handoff. Battery
+  fact: every gate green through display-gate; the run was cut in
+  OTHER areas' evidence legs (regenerate-on-demand poison rule now in
+  state.md).
+
+## Seeding lesson (2.10 COMMIT, captain 7FFAF0D9)
+
+- p3_asymptotic_bridge's seed block was TRUNCATED at commission (cut at
+  'tier the tree cannot warrant'; Mission did not open with the go) —
+  the paraphrase/truncation class the fence law voids product over.
+  Operator surgery in window (~2m in, pre-COMMIT, nothing voided).
+  ROOT CAUSE: my byte-compare was CIRCULAR — I extracted
+  heading→'Binding context' from my own NODE.md, wrote that extraction
+  into the child, then compared the two identical extractions; the
+  block's true extent and the go requirement sat outside the window.
+  BINDING for every future commission: (1) COPY MEANS COPY — the seed
+  block transfers as BYTES from NODE.md's start through '...the tier
+  the tree can warrant.' (the closing paragraphs included), never
+  re-derived; (2) the Mission opens with the sponsor's go VERBATIM
+  ('> (1) You have my go' through 'To sea we go, captain.');
+  (3) adopt the term-grep line the other fronts carry: grep the child
+  NODE.md for 'Whatever the sub-task', 'You have my go', 'go,
+  captain.', and the commit-authorization sentence — four greps, all
+  non-zero, before node start. (Second seed-fidelity slip of the
+  campaign: pool4 lockdown blanks first, this second — both now folded
+  rules.)
+
+## Iteration 11 (2.11) observed
+
+- ATTACK **$8.66** (codex, 39.2 min) — UNDER the sub-$15 novelty alarm
+  on a design pose; the alarm fired and was DISCHARGED correctly (the
+  first lemma is classical substrate assembled — the dossier itself
+  claimed no novelty; no frontier re-derivation). Rule refinement: an
+  invention/design pose whose FIRST BRICK is classical assembly
+  prices like a repair pose even when the design is new — the alarm's
+  discharge is the novelty-facts section, not the price.
+- CONVERGE'S BIGGEST OVERDELIVERY OF THE CAMPAIGN: beyond 5/5
+  verification with two label corrections, it produced Lemma A (the
+  92-variable reduction the dossier declared open), Lemma C, Lemma D
+  (the IFS interval-attractor argument — the iteration's
+  breakthrough-flagged object), the corner-cell occupancy
+  measurements, the P(n) census, the full-modulus congruence identity
+  (2.12's pose), AND the m=1 kill — three record extensions (§11–§16)
+  each superseding its own prior framing honestly. Eighth-plus
+  confirmation of new-work headroom on design poses; on an
+  OR-branch-shaped outcome the surplus IS the product.
+- RESOLVE closed both of CONVERGE's named audit targets itself (R1
+  min-rotation theorem + membership engine; R2 cylinder semantics
+  pinned from the dossier text) — the manifest-shape working at its
+  best; its F1 catch (engine range vs quoted rows) is the
+  committed-engine-must-reproduce-every-quoted-row rule, now folded.
+- REVIEW (this seat): audit engine (7th impl, exact-rational IFS) +
+  the heaviest regrade wave yet (4 rows re-scoped + M21-X gate + 3
+  new door pages + amendment + map edit + 8 engines installed).
+  In-flight catches: my own rho-convention bug (position vs
+  evens-before — the closure check caught it); the M21-X licensed
+  blanket gate wrong on the true baseline (pinned-baseline gate
+  filed instead); battery-poison recurrence from my own M21-X re-runs
+  (three output trees + wiki stubs, caught and cleaned pre-commit).
+- Pricing lesson: a regrade wave whose hunks are staged
+  execution-ready still costs REVIEW $50+ when it carries new-page
+  installs and engine verification beside it; the plan's $45–70 band
+  was right.

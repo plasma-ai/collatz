@@ -4,19 +4,15 @@ desc: |
   Lead: the subword complexity of a divergent orbit's shortcut parity
   word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
   exact and constant-free. Recovers the 1.7095 slope L544(c) records
-  from its source registry as the single weakest case (maximal growth
-  rate), proves it in-tree free of L544(e)'s rider, and grades the
-  floor by the orbit's own growth rate, so that a depth ceiling A
-  multiplies the slope to 1/((A/(A+1))log2 3 - 1). A fully finite
-  form rides below: the even-step correction obeys
-  1 <= Q_j <= sqrt(2 E_j + 1) (exponent-sharp), so the height is a
-  word statistic to within sqrt(2j+1) and every floor statement has
-  an explicit machine-checkable criterion with no asymptotics.
+  as its single weakest case, grades the floor by the orbit's own
+  growth rate (a depth ceiling A multiplies the slope), carries the
+  exponent-sharp finite form 1 <= Q_j <= sqrt(2 E_j + 1), and states
+  the corrected cap law as eventual finite localization only.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T02:11:11Z
-updated: 2026-07-30T02:11:11Z
+updated: 2026-07-31T01:12:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor
@@ -24,17 +20,17 @@ updated: 2026-07-30T02:11:11Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/evidence/_index|evidence/]]: Machine evidence for the escape-time complexity floor: the
-factor<->residue identification on 622k real prefix pairs (both
-directions, zero failures); tau(N) >= kappa-floor on 198 windows
-with the strict-dominance medians; the pole identity and Lemma Q
-on 10k prefixes with the two-sided exchange; the bounded-depth
-budget with equality witnesses; the A=1 extinction bound; the
-finite floor criterion certified end-to-end on 1,967 windows.
-Exact int/Fraction, stdlib only; the driver exits 0 = green.
+factor<->residue identification on 622k prefix pairs (zero
+failures); tau(N) floors on 198 windows; the pole identity and
+Lemma Q on 10k prefixes with the two-sided exchange; the
+bounded-depth budget with equality witnesses; the A=1 extinction
+bound; the finite floor criterion on 1,967 windows; corrected CAP,
+memberwise-transport, and G=0 convention controls. Exact
+int/Fraction, stdlib only; exit 0 = green.
 
 ***
 
-**Lead, tier 0 (author-recorded).** Rungs, per clause: Theorems A, B, C and
+**Lead, tier 0 (author-recorded).** Rungs, per clause: Theorems A and B and
 their corollaries are **candidate proofs awaiting adversarial audit**; the
 battery is **computational evidence**; the "what this buys" reading is
 **prose judgment**, labelled where it appears. No tier is asserted.
@@ -86,7 +82,8 @@ values. This is what makes the law machine-checkable on convergent orbits.
 
 The right-hand side is the complexity floor
 [[g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c) records
-at slope `1.7095` from its source registry — here proved in-tree, from
+at slope `1.7095` from its source registry — here derived at candidate
+strength, from
 L260(T1) and L29(i) alone. **L544(e)'s rider is not engaged**: no assertion
 or certified margin from L544(a)–(d) is consumed, and the source's
 undefined-in-tree `y*` is not identified with anything.
@@ -106,7 +103,8 @@ nonzero multiples of `2^N`.) This degenerates to Theorem A when `X_J < 2^N`.
 
 **Theorem B (the floor is growth-graded).** With
 `G := limsup_j log₂(x_j+1)/j ∈ [0, α]` on a divergent orbit,
-`liminf_N p_w(N)/N ≥ 1/G`. *Proof.* For `G' > G` and all large `j`,
+`liminf_N p_w(N)/N ≥ 1/G`, with the convention `1/0=+∞`.
+*Proof.* For `G' > G` and all large `j`,
 `x_j + 1 ≤ 2^{G'j}`; the finitely many earlier values are bounded by some
 `B`; so for large `N` every `i ≤ ⌊N/G'⌋` has `x_i + 1 ≤ max(B, 2^{N}) = 2^N`,
 whence `τ(N) > ⌊N/G'⌋`. Let `G' ↓ G`. ∎
@@ -114,15 +112,16 @@ whence `τ(N) > ⌊N/G'⌋`. Let `G' ↓ G`. ∎
 > **`κ` is the floor's value at the maximal growth rate — its single weakest
 > instance.** Every bit of growth-rate deficit multiplies the floor.
 
-This completes the growth-grading of the three readings that share the
-constant `κ`: the entry reading is already growth-graded on
+This places the third reading beside two related tier-0 surfaces. The entry
+route records a growth-graded candidate on
 [[spine_potential/L529_no_divergent_orbit/routes/bare_cell_deep_entry_budget/_index|bare_cell_deep_entry_budget]]
-(the floor `1/(log₂3 − 1 − g′)`), the repetition reading is already un-relaxed
-on
+(`1/(log₂3 − 1 − g′)`). The tier-0
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
-(`L(j−1) ≤ log₂max(x_k, x_{k+L})`), and this page supplies the third. **The
-common object is the archimedean growth budget, not a new identity**: the
-affine bookkeeping through which all three are read is already held —
+lead records `L(j−1) ≤ log₂max(x_k, x_{k+L})` at candidate strength; the same
+inequality is also a direct special case of this page's own equal-factor
+collision argument, so that lead is not a proof edge. This page supplies the
+third reading. **The common object is the archimedean growth budget, not a new
+identity**: the affine bookkeeping through which all three are read is held —
 [[wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)–(ii)
 (exact orbit algebra and log accounting, tier 1),
 [[g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 1), and
@@ -147,6 +146,33 @@ comparisons:
 The `A = 1` row re-derives, NT-free and from the growth budget alone, that a
 divergent orbit cannot have every excursion of depth 1 — an instance of
 [[wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii) (tier 1).
+
+**One inequality carries Theorem A, Corollary A1, and the repetition law.**
+With `Φ` any nondecreasing envelope satisfying `x_n + 1 ≤ Φ(n)` on a
+distinct-value positive `T`-orbit, the same pigeonhole gives
+`2^K + 2 ≤ Φ(p_w(K))` for every `K` — proof: among the `p_w(K)+1` positions
+`0…p_w(K)` two carry the same length-`K` factor, so L260(T1) makes their
+values congruent mod `2^K`, distinctness makes them differ, and both lie
+below `Φ(p_w(K))`. Theorem A is the case `Φ ≡ 2^K` below `τ(K)`;
+Corollary A1 is `Φ(n) = (x_0+1)2^{αn}`; `repetition_length_rigidity`'s law
+is the case of two consecutive block copies at `K = L(j−1)`. The
+**contrapositive is the exclusion law**: a word `w` with an envelope `Φ`
+admitting some `K` with `2^K + 2 > Φ(p_w(K))` has no such realizer. The tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
+page records the same comparison and its applications; it is context, not a
+proof edge. The corrected **cap law**, derived directly here, says: if a
+particular word/envelope has
+`Φ(n) ≥ 2^{γn}` and `p_w(K) ≥ 2^{hK}` with fixed memberwise
+`γ,h>0`, then only for all sufficiently large `K` does
+`Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K+2`. It confines any firing to a finite
+initial range; it does not show that range empty. Indeed
+`γ2^{hK}/(K+1)→∞`, so eventually `γ2^{hK}>K+1`, which gives the displayed
+strict inequality after exponentiation. The former claim for every
+`K` is refuted at `γ=1/4,h=1,K=1` by fourth powers `64<256`.
+Moreover, exponential cardinality of a finite-word family does not imply
+the memberwise complexity premise: the periodic member `(10)(110)^3` has
+positive drift `3^7>2^11` but complexity at most eleven. No categorical
+post-FLOOR consequence is claimed here.
 
 ## The finite form: an explicit correction bound
 
@@ -226,7 +252,7 @@ length explicit in `x₀`.
 - **No literature novelty.** The words↔residues bijection is folklore
   (parity-vector), as L260's own honesty clause records, and L544(c) already
   records the `1.7095` slope from an external source registry. What is new to
-  this tree is the in-tree proof, the constant-free escape-time form, and the
-  growth-grading. No priority is claimed.
+  this lead is the candidate in-tree derivation, the constant-free escape-time
+  form, and the growth-grading. No priority is claimed.
 - **Nothing is minted here** and no route is adopted or ranked: this page is a
   lead on the shelf, and adoption belongs to the front that owns the claim.

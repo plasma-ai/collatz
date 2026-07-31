@@ -1,0 +1,78 @@
+---
+name: spine_potential/L683_garcia_tal_floor
+desc: |
+  L683 (the Garcia-Tal FLOOR): every divergent positive shortcut-T
+  orbit has convergent reciprocal sum over its odd points, and in
+  fact the full actual-orbit reciprocal sum converges. Imported
+  composition on Garcia-Tal (1999); survived a sealed independent
+  six-rung verification and non-author grading (tier 1). No
+  downstream kill sentence is part of the claim. Proved; map: T.
+tags: []
+sources: []
+id: L683
+statement: |
+  Map convention T(x) = (3x+1)/2 for odd x, x/2 for even x, on
+  Z_{>=1}. Every divergent positive T-orbit has convergent
+  reciprocal sum over its odd points: sum_p 1/x_p < infinity — and
+  in fact the full actual-orbit reciprocal sum converges. This is
+  the statement the corpus's divergence chapters name FLOOR. No
+  further consequence is part of this claim: the downstream sentence
+  "hence kill(DIV) and kill(FD)" is dependency-held at L393(a)
+  (tier 0, no independent verification) and is asserted nowhere;
+  nothing here proves divergent orbits exist or decides
+  L526/L527/L528/L529. The 3n-1 twin has no counterpart claim: the
+  twin control in evidence is a finite computational control on the
+  method's machinery, not a proved twin statement. [map: T]
+status: proved
+tier: 1
+created: 2026-07-30T08:29:27Z
+updated: 2026-07-30T08:34:02Z
+---
+
+# spine_potential/L683_garcia_tal_floor
+
+[[spine_potential/_index|..]]
+
+[[spine_potential/L683_garcia_tal_floor/evidence/_index|evidence/]]: Runner for L683's canonical evidence: executes the aggregated
+verify legs held with the garcia_tal_floor_import record (exact
+dyadic summation, Chernoff constants, disjoint reverse-lift
+reproduction, 3n-1 twin control) and requires the aggregate
+verdict line. Exit 0 = every leg green.
+
+***
+
+## Provenance and warrant
+
+The claim is an imported composition: Garcia–Tal (1999), the published
+collision-free-transversal density theorem for generalized `3n+1` maps,
+composed with the collision-freedom embedding (an infinite orbit's values
+are pairwise non-equivalent, so the orbit embeds whole in a complete
+transversal) and exact dyadic summation of the window-uniform bound GT(6)
+at `(M, d) = (3, 2)`. The full composition, source custody (frozen PDF
+SHA-256), verification record, and dual reading live on the import record:
+[[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]].
+
+The tier-1 standing is warranted by that record's chain: an independent,
+sealed, fresh-context six-rung verification (verdict refutation-failed,
+sixteen-item checklist closed) on a custody-frozen dossier, followed by a
+non-author commissioning grading that re-ran the structurally disjoint
+reproduction leg and the dyadic-summation leg fresh with byte-matching
+verdict lines and confirmed the sealed-inbox independence record.
+
+## Scope, stated loud
+
+Conditional sparsity only: the claim quantifies over divergent positive
+T-orbits and is vacuously true if none exist. It kills no shell by itself.
+The identification of which L393 partition cells it empties is exactly the
+dependency-held sentence above — it waits on L393(a)'s own independent
+verification, which this claim neither supplies nor assumes.
+
+## Consumers
+
+- The FLOOR-consumption package
+  ([[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]):
+  finite even-factor bank, convergent anchor ledger and carry mass, the
+  one-coordinate word sieve, and the cofinal-tameness discharge through
+  L325(e) — the CARRY-face consequences that need no L393 clause.
+- The import record's own consumers section carries the assembly-level
+  reading (L529) and the open uniformity question.

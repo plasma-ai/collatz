@@ -1,0 +1,3 @@
+cap=400 reported_H0=400
+H=401 K_M(T(401,Q))=938461290553460971907534696471880726985 inequality_still_holds=True
+RESULT RED cap artifact returned as maximum

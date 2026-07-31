@@ -3,22 +3,66 @@ name: g2_divergence/L419_coset_minimum_reduction/routes/transport_window_inducti
 desc: |
   Bounded route evidence for transport_window_induction: exact
   conductor-step, descent-carry, Bezout-walk, anchored-floor,
-  anchor-zone, collapse-rung, 18-row prediction, and finite
-  telescoped-loss checks on the prescribed ladder through
-  (149,94), on both signs. Discrepancy of record: the ladder
-  omits spine rung (5,3) (steps (3,2)-(5,3), (5,3)-(8,5)
-  untested); canonical list unadjudicated (g2p front, at
-  adoption). Route evidence only: no claim, tier, adoption,
-  ranking, or missing minimum bound.
+  anchor-zone, collapse-rung, prediction, and telescoped-loss
+  checks through (149,94), both signs; sigma_itinerary.json
+  carries the per-pair orientation crossings. The formerly
+  untested spine steps are covered by the sibling
+  ladder_step_closure evidence leg. loss_law.py carries the
+  loss-law reconciliation, guarded census, anti-telescope,
+  redundancy, rigidity, and exponent checks.
+  drifted_transport.py carries the drifted-family identification,
+  sign-split floors, and the four workshop kills; three_twist.py
+  carries the conductor congruence and the 3-twist form;
+  beta_reentry.py defines and exhausts the one-sided predecessor
+  inventory, quoted cap-relative (36 cells at the declared cap
+  32, sweep 8..40 checked; only the beta=0 emptiness is
+  cap-robust). Exact phase orders are certified in the
+  sibling ladder_step_closure phase_orders.py leg. Route
+  evidence only: no claim, tier, adoption, ranking, or missing
+  minimum bound.
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-07-27T14:02:26Z
+updated: 2026-07-30T16:15:24Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|..]]
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/beta_reentry.py|beta_reentry.py]]:
+is a self-contained stdlib exact-integer exhaustion of the one-sided
+predecessor representation cells at the seven nonseed spine pairs. It
+defines the current and predecessor strict-window guards and the exact
+transported-base congruence, checks zero current-beta-zero cells, and
+checks the all-beta pair counts `(2,0,0,0,0,0,34)`, total 36, at the
+declared cap 32. It then sweeps the cap over {8,12,16,20,24,28,31,32,
+33,36,40}, checking the totals (74 down to 26), the middle-pair
+inhabitation at caps 8 and 12 only (8 and 4 cells at
+(27,17)->(46,29)), zero current-beta-zero cells at every cap, and the
+two structural-degeneracy identities behind the inhabited pairs
+(D_pp = 1 with e' = -1 at the first; e' = +D_pp at the last). It takes
+`--output-dir`, writes `beta_reentry.json`, prints every pair count and
+the sweep line, and exits nonzero on any inventory mismatch.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/drifted_transport.py|drifted_transport.py]]:
+is a self-contained stdlib exact-integer checker for the drifted-family
+identification and the workshop kills: the unimodular fan hypotheses, the
+range lemma at all 718 guarded cells, modes and drifts re-derived, the
+drifted carry equal to the predecessor hover element at offset t-Delta,
+the sign-split floors on all 704 nontrivial windows, the tight minus
+cycle-shadow cell, the erased-phase witness identities, and the K1-K4
+kills with their exact witnesses. 20 named checks; prints CHECKS/FAILURES
+and RESULT PASS, exit 0 = green.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/loss_law.py|loss_law.py]]:
+is a self-contained stdlib exact-integer check of the loss-law blocks on
+the route page: the rung-transfer dossier witness reconciliation
+s = r + lambda D_p, the beta-general guarded census (canonical range,
+zero lift, exact drift), fixed-window vacuity, the anti-telescope
+depths, the gcd(e', D_p) redundancy scan, the minimal-hypothesis floor,
+denominator rigidity, and the exponent census. Prints every check and
+exits 0 ending ROUTE_EVIDENCE_ALL_CHECKS_PASS.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/main.py|main.py]]:
 is a deterministic exact-integer/Fraction probe of the route mechanism. An
@@ -26,6 +70,16 @@ executed run prints all ten check families, a ten-rung table with both index
 conventions, the 18-row prediction artifact, and one terminal `tools.Checker`
 verdict. It exits nonzero after collecting every failed predicate; in
 particular, check 8 runs even if an earlier predicate fails.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/sigma_itinerary.json|sigma_itinerary.json]]: ...
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/three_twist.py|three_twist.py]]:
+is a self-contained stdlib exact-integer checker for the 3-power twist:
+the conductor congruence at every rung, the 3-TWIST form reproducing
+every guarded carry with no period-deep offset (shifts 0/+5/+27/+46),
+ladder-exponent shift bounds, and the two presentations agreeing at the
+telescope cell (450 = 450). 4 named checks; prints CHECKS/FAILURES and
+RESULT PASS, exit 0 = green.
 
 ***
 
@@ -59,11 +113,21 @@ route page, whose Rung-convention spine differs from this reconstruction and
 fixes no rung index; whether the two untested spine steps are a coverage gap
 turns on which list is canonical (see Discrepancy of record below).
 
-**Discrepancy of record.** The route's own Rung-convention section defines a
-transport spine that includes \((5,3)\); the reconstructed ladder above omits
-\((5,3)\) and adds \((1,1),(2,1)\), so spine steps \((3,2)\)–\((5,3)\) and
-\((5,3)\)–\((8,5)\) are untested here. Which list is canonical is
-unadjudicated — the g2p front rules it at adoption.
+**Discrepancy of record (coverage half closed).** The route's own
+Rung-convention section defines a transport spine that includes \((5,3)\);
+the reconstructed ladder above omits \((5,3)\) and adds \((1,1),(2,1)\), so
+spine steps \((3,2)\)–\((5,3)\) and \((5,3)\)–\((8,5)\) are untested by THIS
+probe. Both steps are now covered by the sibling evidence leg
+`math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/main.py`
+(its 228 + 228 spine cell census runs the strengthened transport lemma on
+every consecutive spine pair, those two included). Which list is canonical
+remains unadjudicated — the g2p front rules it at adoption.
+
+**Orientation data.** `sigma_itinerary.json` records, per consecutive spine
+pair, whether \(\sigma=+1\) transports to \(\sigma'=+1\) under the
+closed-form shift: 3 of 7 nonseed pairs are coherent, 4 cross to the twin's
+side — the datum behind the route page's one-anchor-bit orientation
+paragraph.
 
 **S2 — the carry sign-site.** For sign \(\sigma\), direct offset \(u\), and
 one consecutive pair, the program generates
@@ -241,3 +305,63 @@ L419's missing windowed coset-minimum bound. In particular, the loss sum does
 not prove that successively transported, shifted minima form one compatible
 all-rung chain. This page is route evidence only: it changes no claim tier,
 route status, adoption, or ranking.
+
+## The loss-law leg (loss_law.py)
+
+Fourteen printed checks, exact integers throughout, stdlib only, no
+inputs read: the four rung-transfer dossier witnesses at (5,3)->(8,5)
+print s = r + lambda D_p with guard status ((LIFT) and (COLL) t = 9
+unguarded with lambda = -8; (COLL) t = 1 and (CHAIN) guarded with
+lambda = 0); the 20544-offset-cell guarded census across 456
+(pair, beta, sign) cells; the 200000-offset vacuity at all seven
+non-seed pairs; the anti-telescope guarded descent depths (0 at every
+pair at the natural windows); the T <= 2 telescope bound at the
+smallest non-unit conductor; the 158686-pair gcd(e', D_p) redundancy
+scan (zero counterexamples); the 0/14 denominator-rigidity census; and
+the exponent census (floor exponent 1 - log D_{k-1}/log D_k, maximum
+recorded deficit 0.763). Independently implemented from the stated
+rules rather than derived from any other driver, so agreement with the
+sibling ladder_step_closure leg and the rung_transfer_break legs is a
+cross-check, not a re-run.
+
+## The drifted-family and 3-twist legs
+
+`drifted_transport.py` (20 checks) and `three_twist.py` (4 checks) are
+independent implementations written from the displayed definitions —
+the ladder spine re-derived by an exact Stern–Brocot walk, fan modes
+tested directly on u − r and u + r rather than by determinant
+comparison, no code shared with `main.py`, `loss_law.py`, or any prior
+driver. Both run in seconds, stdlib only, no inputs read, no writes.
+The K1 census check states its convention: the retained sheet
+orientation is fitted to the recorded erased-phase witnesses, and the
+count is asserted only in the form ≥ 327 of 704 under those
+representatives (the un-phased τ = +1 convention gives 435/704 with a
+six-pair failing set of which five coincide; the witness cell reproduces
+field-for-field under both conventions). Scratch-copy mutation audits (planted
+drift-off-by-one and twist-erasure mutants, killed at their named
+checks) ran at the staging pass; the committed checkers are never
+modified by any audit.
+
+## The beta-reentry leg
+
+`beta_reentry.py` reconstructs every inventory bound from the rung
+conductors and enumerates exponents from zero until the strict guard fails;
+there is no phase certificate, factoring input, or discrete-log search. From
+this evidence directory:
+
+```sh
+python3 beta_reentry.py --output-dir <scratch>
+```
+
+The exact finite scope is the seven cap-selected windows
+`T = min(32, bit_length(D)-1, bit_length(D_p)-1)`, both current signs, every
+current beta satisfying `3^beta 2^T < D`, and every predecessor
+sign/beta/phase satisfying `3^beta' 2^(phase+T) < D_p`. Because the census
+totals are artifacts of the declared cap, the same run sweeps the cap over
+{8,12,16,20,24,28,31,32,33,36,40} and checks every number the route page
+quotes cap-relative: totals 74/66/56/52/46/42/38/36/34/32/26, middle-pair
+cells 8 and 4 at caps 8 and 12, zero current-beta-zero cells at every cap,
+and the two degeneracy identities (first pair `D_pp = 1`, `e' = -1`; last
+pair `e' = +D_pp`, whose cells the base run checks to be exactly
+`sigma' = -sigma`, `q = 0`, `beta' = beta - 53`). Nothing asymptotic or
+all-rung follows.

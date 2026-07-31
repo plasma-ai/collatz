@@ -1,0 +1,143 @@
+---
+name: g0_cycles/L619_corner_prefix_budget_exclusion
+desc: |
+  L619 (corner-prefix budget exclusion): at the m = 92 corner cell, the
+  exact prefix carry budget B_k = b/3^f of any orbit that closes at the
+  cell from the window (T, X*] is capped by (D+1)/t_0, so the strict
+  integer class predicate b t_0 > (D+1) 3^f kills a whole shared-prefix
+  class of candidate cycle minima at once -- the census route's
+  class-level death certificate, unconditional at the cell, consuming
+  only L371(i), the L370(3)/L230 constants, and integer arithmetic.
+  The load-bearing step is the adjacent-swap exact tail minimum
+  R_min = (2^A - 2^{k+K-f})/3^K, which converts the archimedean corner
+  threshold into a per-parity-word predicate. Proved; map: shortcut T.
+tags: []
+sources: []
+id: L619
+statement: |
+  Map convention: the shortcut map T(x) = x/2 (x even), (3x+1)/2
+  (x odd). Corner cell: K = 205632218873398596256,
+  A = 325919355854421968365, Delta = 2^A - 3^K > 0, T = 3^K/Delta,
+  t_0 = floor(T) = 11235001691093021257301 (the certified corner floor,
+  as on L370(3)), X* = 17233559145553948757361 (L230's closing price),
+  D = X* - t_0 = 5998557454460927500060. For a length-k shortcut parity
+  prefix, let f_i be the number of odd steps among times 0..i-1, f = f_k,
+  and define the positive carry budget B_k = sum_{i<k, T^i(x) even}
+  2^i/3^{f_i} = b/3^f, the integer pair maintained exactly by
+  (f, b) -> (f+1, 3b) on an odd step and (f, b + 2^k) on an even step at
+  time k. THEOREM (unconditional at the cell): (i) for every odd
+  x in (T, X*] whose T-orbit closes at the cell -- T^A(x) = x with
+  exactly K odd steps among the A -- and every 2 <= k <= 122, the prefix
+  budget of x's own parity word obeys
+  B_k <= x/T - 1 + 2^{k-f}(2/3)^K < (D+1)/t_0, equivalently
+  b t_0 < (D+1) 3^f. Since B_k depends only on the parity word, the
+  strict integer predicate b t_0 > (D+1) 3^f on a shared-prefix class
+  therefore excludes the whole class: no member of the class intersected
+  with (T, X*] is the minimum of a T-cycle at the corner cell --
+  moreover, none is an ELEMENT of any T-cycle at the cell at all, since
+  the argument consumes only orbit closure, never minimality. Equality
+  b t_0 = (D+1) 3^f is deliberately not excluded. Mechanism:
+  Y_i = 2^i(x_i+1)/3^{f_i} is invariant on odd steps and gains
+  2^i/3^{f_i} on even steps, so 2^k(x_k+1)/3^f = x + 1 + B_k, and at
+  closure B_A = (x+1)Delta/3^K = (x+1)/T (L371(i)); the least tail
+  budget over completions with K-f odd and A-k-(K-f) even steps
+  remaining is R_min = (2^A - 2^{k+K-f})/3^K, by adjacent swaps (an
+  even,odd -> odd,even swap multiplies that even step's contribution by
+  2/3 and changes no later term, both orders exiting with the same time
+  and odd count); hence B_k <= B_A - R_min = x/T - 1 + 2^{k-f}(2/3)^K.
+  The cap: T > t_0 STRICTLY, because t_0 <= T is the certified floor and
+  T is not an integer (Delta == 2 mod 3 since A is odd, so
+  gcd(Delta, 3) = 1; Delta == 7 mod 8 since K is even and A >= 3, so
+  Delta > 1; hence Delta does not divide 3^K); x <= X* gives
+  x/T - 1 < D/t_0; and 2^{k-f}(2/3)^K < 2^{122 - floor(K/3)} <= 2^{-75}
+  < 2^{-74} < 1/t_0 from (2/3)^3 = 8/27 < 1/2, K > 591, t_0 < 2^74.
+  (ii, minimality residue) a nontrivial T-cycle minimum x > 1 is odd
+  with x == 3 (mod 4): odd x == 1 (mod 4), x > 1 has
+  T^2(x) = (3x+1)/4 < x; so the class enumeration over x == 3 (mod 4)
+  prefixes loses no corner-cell cycle minimum. NOT claimed: any
+  exclusion outside (T, X*] or at any other cell; any k > 122; the
+  word-descent branch 2^k > 3^f of the implemented sieve (its
+  cycle-minimum soundness at the implemented horizon k <= 25 rests on
+  the exhaustive threshold envelope, computational evidence on the
+  route's evidence pages, and its k <= 122 extension rides L588's OPEN
+  candidate frame -- recorded on the roadmap, not here); and no
+  verification tier. [map: shortcut T]
+status: proved
+tier: 0
+depends_on: [L2, L230, L370, L371]
+created: 2026-07-30T05:41:06Z
+updated: 2026-07-30T06:06:10Z
+---
+
+# g0_cycles/L619_corner_prefix_budget_exclusion
+
+[[g0_cycles/_index|..]]
+
+[[g0_cycles/L619_corner_prefix_budget_exclusion/_proof|_proof]]: Proof dossier for L619: part I the unconditional corner-prefix
+budget theorem (the Y-invariant identity, the adjacent-swap exact
+tail minimum, the safe rational cap, the mod-4 minimality residue);
+part II the L588-conditional coefficient branch, fenced; part III
+the k <= 25 exhaustive threshold envelope at computational-evidence
+standing.
+
+[[g0_cycles/L619_corner_prefix_budget_exclusion/evidence/_index|evidence/]]:
+Exact-integer checks for L619: derived corner-constant facts (residues
+of Delta via modular exponentiation -- 3^K is never formed), the budget
+and rho identities on all odd starts < 2^13 to depth 20, the (f,b)
+maintenance and the adjacent-swap tail minimum on all 32,764 binary
+words through length 14 (458,748 prefixes; 130,913 tail equality cases;
+odds-first attainment witnessed), the trivial-cycle closure, and the
+mod-4 minimality residue below 2^20.
+
+***
+
+**Significance.** This is the census route's class-level death
+certificate at the corner cell: the first filed instrument that excludes
+actual corner-window integers (whole shared-prefix classes of them) with
+a proof, rather than excluding pattern families of zero integer measure.
+The budget branch converts L371(i)'s archimedean threshold data into a
+per-parity-word integer predicate -- the exact transfer is the
+adjacent-swap tail minimum R_min. Consumed by the
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index|return_time_census_path]]
+map's gap r2 (the class-level instrument of its certified census) and by
+the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|corner_window]]
+door's bar accounting through that route's evidence. The novelty scope
+is honest: the shared-prefix class recursion, pathmerge, and mod-9
+sieves are prior art (V. Angeltveit, arXiv:2602.10466 -- and the
+pathmerge/mod-9 cuts are UNSOUND as cycle-minimum exclusions, per the
+route page's binding fence); B_k is the classical cycle-equation
+numerator rho_k reparametrised (rho_k = 3^f(1 + B_k) - 2^k); the new
+object is R_min and the class predicate it certifies at the named
+exponent pair.
+
+**Roadmap.**
+
+- Independent adversarial audit: FIRST CYCLE SURVIVED
+  (refutation-failed; pool4 lot 5,
+  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md` --
+  no counterexample, missing hypothesis, scope leak, or dependency
+  failure; frozen author evidence reproduced, 16 PASS rows).
+  Own-chain composable at tier 0 per the concentration ruling; the
+  SECOND cycle is the row's last audit before the kernel queue and
+  enters pool #7's docket first. No label promotion rides this
+  bullet.
+- The fixed-conductor fence on any residue extension of this
+  instrument: the demand a fixed prime p | Delta forces is x-free
+  (b_A - S = Delta identically), so counting against the admissible
+  completion set is its only lever and enumerative certificates are
+  dominated at every depth
+  ([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
+  fixed_conductor_class_demands lead]]); a residue-grade successor to
+  this row's budget predicate must be a structural omission proof.
+- The L588-conditional coefficient branch (proof dossier part II) files
+  as a conditional extension when L588's verification settles. Its
+  verification pass returned a statement-surface refutation of L588's
+  unqualified descent-index sentence (exact witness x = 1, outside the
+  corner window); the repair shape is the explicit x > X_w frame the
+  L588 proof itself derives, and every corner-window element satisfies
+  it -- adjudication and repair ride the L588 row, never this one.
+- The primary-source literature check on the budget cut at a named
+  exponent pair (recorded frontier: V. Angeltveit, arXiv:2602.10466;
+  also Simons-de Weger / Hercher / Eliahou-style deviation analyses) --
+  the one open novelty item; no primary-source pass has been run.

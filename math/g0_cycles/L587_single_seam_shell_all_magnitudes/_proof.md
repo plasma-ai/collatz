@@ -161,8 +161,12 @@ Throughout, by (S), `M/2 > 0.15 B_0 > B_0/9`, so it suffices to put each
 normalized term below `B_0/9`. Write `K := log_3(2^mu - 1) <= mu log_3 2`; note
 `c <= K`.
 
-**T (`t = 0`).** Here `nu = 0` (as `q-1-s+c >= 0` whenever `s <= q-1+c`, and the
-`s = q` case has `c >= 0`), and `lambda = V` since `V <= p < p+p'-2` for
+**T (`t = 0`).** Here `nu = 0` when `q-1-s+c >= 0`, which holds at every
+interior seam (`s <= q-1`); at the wrap (`s = q`) with `c = v_3(2^mu - 1) = 0`
+(every odd `mu`), the second 3-exponent is `-1` and normalization T takes
+`nu = -1`: the terms become `3·2^{p+p'-2-V}` and `(2^mu - 1)|D'|` (up to
+sign); the wrap block below closes that case. On interior seams
+`lambda = V` since `V <= p < p+p'-2` for
 `p' >= 3`. The terms are `X_0 = 2^{p+p'-2-V}` and
 `X_1 = N'|D'| 3^{q-1-s+c}`. By (V*) and `|theta| < 1/12`,
 
@@ -173,7 +177,7 @@ log_3 X_1 <= q' + (q-1-s) + K + log_3(0.8/q) < q+q'-s + K - 1 ,
 ```
 
 using `V >= s alpha - 1.1 - mu[delta<0]` from (V*) and
-`0.631 mu <= K + 0.631` from `K = log_3(2^mu - 1) >= (mu - 1) log_3 2`.
+`mu log_3 2 <= K + log_3 2` from `2^mu <= 2(2^mu - 1)`.
 
 Both are `< B_0/9 = 3^{q - Q - 2}` as soon as
 
@@ -183,6 +187,41 @@ Both are `< B_0/9 = 3^{q - Q - 2}` as soon as
 
 W2 fires: after dividing by `2^V`, term 1 has 2-exponent 0 and term 0 has
 `p+p'-2-V >= p'-2 >= 1`.
+
+**T at the wrap (`s = q`, `c = v_3(2^mu - 1) = 0`, `nu = -1`).** For
+`c >= 1` (i.e. `mu` even) the wrap's second 3-exponent is `c - 1 >= 0`
+and the `nu = 0` case above already covers it, so exactly the
+odd-`mu` wrap remains. Write `a = log_3 2` and `g = q - q'`. The wrap
+move sends
+`E_q = p` to `p + delta`, so `V = p` at `delta = +mu` and `V = p - mu`
+at `delta = -mu`, and after normalization (`lambda = V`, legitimate at
+the wrap since `V <= p <= p+p'-2`) the two magnitudes are
+
+    X_0 = 3·2^{p+p'-2-V} ,      X_1 = (2^mu - 1)|D'| .
+
+With `theta' = p' - q' alpha`, `|theta'| < 1/12`, and `a alpha = 1`,
+
+    (W0)   log_3 X_0 = 1 + a(p+p'-2-V)
+                     = 1 + q' + a(theta' - 2 + mu[delta<0])
+                     < q' + 1 + mu a ,
+
+since `theta' < 2` and `mu >= 1`; and by (S) at level `j-1`,
+
+    (W1)   X_1 < 2^mu · (4/5) 3^{q'}/q < 3^{q' + mu a} ,
+
+stronger by one factor of 3. The magnitude budget `mu <= mu_max(j)` is
+exactly
+
+    (WM)   g >= 2Q + 2 mu a + 7 ,
+
+so `g - (Q + mu a + 3) >= Q + mu a + 4 > 0`, i.e.
+`q' + 1 + mu a < q - Q - 2`, and (W0)/(W1)/(WM) put both terms strictly
+below `3^{q-Q-2} = B_0/9 < M/2`. Nonzero: `X_1 = (2^mu - 1)|D'|` is
+odd·odd, 2-exponent 0, while `X_0`'s 2-exponent is
+`p+p'-2-V >= p'-2 >= 1` (`p' >= 3` at every level in scope), so exactly
+one term is odd and **W2** fires; Lemma 5 gives `0 < |C_T| < M`. No
+finite scan, no rounded decimal, and no new magnitude hypothesis enters:
+(WM) is the stated `mu_max(j)` verbatim.
 
 **H (`t = 1`).** Now term 1's 3-exponent is `q-1-s+c-q = c-1-s < 0` for
 `s >= c`, so `nu = c-1-s` and term 1 becomes the unique 3-minimal term: **W3**
@@ -200,7 +239,7 @@ fired witness at every such row.) Two subcases by which term attains
   `X_0 = 2^{p'-2-V} 3^{s+1-c}`, `X_1 = N'|D'|`. By (V*),
   `log_3 X_0 = (p'-2-V)/alpha + (s+1-c)
   <= q' + 1 - c + (mu[delta<0] - 0.83)/alpha <= q' + K + 1.2` (the same
-  `0.631 mu <= K + 0.631` accounting as in T), and
+  `mu log_3 2 <= K + log_3 2` accounting as in T), and
   `log_3 X_1 <= q' + K + log_3(0.8/q) < q' + K`. Both below `B_0/9` when
   `q - q' >= Q + K + 4`.
 

@@ -96,5 +96,5 @@ The criterion is checked exactly (as `5X > 206·ℓ²` and
 `100X > 16447·O^w·H` in integers) on all 29,662 windows with
 `log2 x_e ≥ 100` of a 2,104-case battery including the saturation
 skeletons to N = 200, zero failures, inside the
-[pd_pair_three_log_exclusion route's evidence](../../../L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/main.py)
+[pd_pair_three_log_exclusion route's evidence](../../../L595_pd_pair_three_log_exclusion/evidence/main.py)
 (check `R1_criterion`), alongside the budget legs (2), (5) it consumes.

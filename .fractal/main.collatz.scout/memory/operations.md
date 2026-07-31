@@ -133,6 +133,101 @@ carries no model field — 6.3 precedent, disclosed each time.
   staged in the corpus library — check `math/library/` BEFORE fetching,
   and treat page-count mismatches as version questions, not record errors.
 
+## 24.2 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, well under price**: wf_c09c9b2c-43a,
+  launched 02:23:02Z, complete 02:46:39Z (23.6 min), 5/5 agents, 0 errors,
+  0 retries, ~771K subagent tokens. Billed to the SURVEY session: ~$41 for
+  the fan-out (launch → completion), ~$5 report verification, ~$4 weave —
+  step total ~$50 vs the plan's $72 nominal / $80 trigger. Next PLAN prices
+  width-5 SURVEY at ~$55 nominal with the retry contingency on top (~$65
+  worst case) — the 24.1 $86.81 row carried a retry double-bill and width 6;
+  it is not the clean-run baseline.
+- **Pin pattern confirmed again**: request meta.json `fable` x5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts. Request and service agree under ruling 6AEE2E31.
+- **Poll mechanics**: `while` loop with `sleep 30` inside one Bash call with
+  explicit `timeout: 600000` held the seat cleanly (~3 polls covered the
+  run); zsh emits "no matches found" noise on unmatched globs — use
+  `ls | grep -c` instead of bare globs in poll loops.
+- **Skill-tool name gap**: `Skill(workflow)` fails to resolve ("Unknown
+  skill: workflow. Did you mean workflows?") even though the seed directory
+  exists and the listing names it — followed the on-disk SKILL.md (read at
+  PLAN) instead; the fan-out complied with its call form. Not a defective
+  seed (directory + canonical bytes present); record for the operator.
+
+## 24.2 operational findings (REVIEW)
+
+- **Sharpen-before-probe earned its keep**: EXPERIMENT separated the A1
+  package's three advertised deductions before probing, so P3's kill (the
+  M_{3,47} cycle counterexample) did not falsely grade P1/P2 dead — book
+  this as a standing EXPERIMENT brief pattern: "separate the advertised
+  deductions so a bridge failure cannot kill a mechanism."
+- **Corpus-overlap dedupe in the probe caught a duplicate before filing**
+  (A2 vs L372/L568): a runnable grep-the-corpus check inside the probe is
+  cheap and prevented a duplicate carrier directory. Keep it in EXPERIMENT
+  briefs for any lead whose value claim is "missing warrant/new carrier".
+- **REVIEW funded and completed at ~$17** (grading + 2 corpus filings +
+  digest + lint loops) after SURVEY came in under plan — the protected-$15
+  REVIEW line is calibrated about right; the lint-fix loop on new corpus
+  entries (adopted pages need desc fills; .md link rows become duplicates
+  after wiki update adopts artifacts) costs ~$3 — price filings at ~$4
+  each including their lint loop.
+- **Iteration-cap discipline**: at REVIEW close the iteration stood at
+  ~$105 of the $120 cap; the 24.1 carry-debt items (iii)/(iv)/(v) were
+  deliberately CARRIED rather than spent into COMMIT's protected line.
+  Debt note: (iii)'s source report died with the 24.1 scratch reset —
+  future PLAN rule: filing debt that depends on tmp/ scratch must be
+  executed before the next SURVEY reset or re-scoped to ledger-inlined
+  content (this one is re-scoped; the ledger row carries the content).
+
+## 24.3 operational findings (SURVEY)
+
+- **Width-5 fable fan-out, clean run, on price**: wf_6e41d297-2a3, launched
+  04:44Z, complete 05:06Z (21.7 min), 5/5 agents, 0 errors, 0 retries,
+  778K subagent tokens, 187 tool uses. Billed to the SURVEY session:
+  ~$47 launch→completion (~$2.2/min at width 5 — hotter per-minute than
+  24.2's ~$1.7 but shorter; web-fetch-heavy angles bill hotter), step
+  total ~$54 including verification reads + weave. The $55 nominal /
+  $65 worst-case pricing from operations §24.2 held.
+- **Pin pattern held again**: request meta.json `fable` ×5; served
+  message.model `claude-fable-5` on every assistant row, all five
+  transcripts (ruling 6AEE2E31).
+- **Agent-side scratch leak**: agent 04 wrote its probe to `/tmp/qprobe.py`
+  (outside the node tmp) — harmless (additional working dir), but future
+  briefs should name a scratch directory under the node tmp explicitly if
+  probe artifacts are expected; noted on the weave entry so EXPERIMENT
+  re-runs in-tree.
+- **24.2 survey scratch archived** to `tmp/archive/survey_24_2/` before
+  this launch (graded whole at 24.2 REVIEW; nothing ungraded moved).
+
+## 24.3 operational findings (REVIEW)
+
+- **Window-regime trap, now a standing probe-brief rule**: two independent
+  24.3 probes died on the SAME regime error baked into their source
+  material — the lot-5 windowed table's W = 200000 vastly exceeds
+  log2 D (≤ 143 bits) at every nontrivial rung, so any statement of the
+  form "min over v ≤ 2^W" or "2^W < D" is vacuous or false there. RULE:
+  every future windowed-table probe pre-registers the regime check
+  W < log2 D as its first assertion, and any Euclid/lattice floor keeps
+  the SPARSE fiber (powers of 2 in window), never the all-multiplier
+  relaxation (v = D lands in range and zeros the floor).
+- **EXPERIMENT's sharpen-before-probe discipline paid again**: the
+  FORMULATION_AUDIT on the phase-residual lead (six missing conventions
+  named) let the crude kill land without touching the mechanism sketch —
+  and the AP probe separated the exact step-basis AP (survived) from the
+  advertised table-level inference (died). Keep the pattern.
+- **Corpus-overlap dedupe inside the probe prevented a duplicate mint
+  a second time** (collapse half already verbatim in L568
+  leads/ladder_step_closure) — the 24.2 pattern confirmed as standing.
+- **REVIEW budget shape**: seat opened at ~$42 after a ~$69 upstream
+  iteration spend; grading + 1 in-place map sharpening + digest + gates
+  fit in ~$15. The protected-$15 line remains calibrated.
+- **Ledger convention note**: iteration sections in leads.md are
+  chronological (PREPARE before grading notes per iteration); a grading
+  section appended mid-file was moved to the tail with a python block —
+  cheap and safe; keep appends at EOF.
+
 ## 24.1 standing constraints for the NEXT iteration (read at PREPARE/PLAN)
 
 - **CUSTODY FREEZE (captain, E95D85B4)**: `tmp/experiment/06_e5_garcia_tal/`
@@ -157,3 +252,202 @@ carries no model field — 6.3 precedent, disclosed each time.
 - **Garcia–Tal contingency touches five graded rows** (kill_w lane, corner
   weld, crash train, two-lane wedge, map deltas): the next PLAN reads the
   verdict radio FIRST — most 24.1 filing debt is verdict-gated by design.
+
+## 24.4 operational findings
+
+- **SURVEY hot-run pricing**: width-5 fable fan-out wf_81cff973-f2a,
+  29.7 min, 5/5, 0 retries, ~1.03M subagent tokens — but billed ~$67 vs
+  the $55 nominal: two web-fetch-heavy angles ran ~$2.7/min early. Rule:
+  price width-5 at $60 nominal / $70 worst when >= 2 angles are
+  literature-fetch angles.
+- **REVIEW thin seat, grade-first exercised**: seat opened ~$17 (< the
+  $25 threshold, ops 6.5). Grades completed whole (22 entries + 5 cuts),
+  digest sent, ALL corpus filings deferred to 24.5 with content
+  ledger-inlined. The rule worked; keep REVIEW's protected line at $20
+  when a filing wave is owed.
+- **EXPERIMENT self-escalation worked as designed**: the detached seat
+  radioed the root at p8 with the ramp candidate proof in-iteration (no
+  hops); root triaged to g1 and named the owed durable filing. The
+  escalation term in the seed earned its place.
+- **SCRATCH-MORTALITY WARNING for 24.5 (critical)**: the p8 evidence
+  lives ONLY in git-excluded `tmp/experiment/05_tschakaloff_ramp/`
+  (DERIVATION.md, AUDIT.md, probe artifacts) and EXPERIMENT purges
+  scratch at dispatch. 24.5 PREPARE/PLAN must STAGE that directory (copy
+  into the L527 lead filing's evidence/ tree, or archive) BEFORE any
+  scratch reset. Same for `tmp/pdftext/rozier2019.txt` (angle-01 full
+  text). Custody carve-out `06_e5_garcia_tal/` still in force.
+- **Workflow transcript layout note**: run dir now holds
+  `agent-<id>.jsonl` + `agent-<id>.meta.json` at top level (no per-agent
+  subdirs); meta.json carries the requested model (no effort field) —
+  the served-model pin check greps `"model":"..."` from the agent
+  jsonl's assistant rows. Poll pattern that held the seat: `for` loop
+  with `sleep 30` inside one Bash call, explicit timeout 600000.
+
+## 24.5 operational findings (SURVEY, no-launch)
+
+- **PREPARE staging misses root-level custody artifacts**: the 24.5
+  PREPARE stage of `tmp/experiment/` → `tmp/archive/24_4_stage/` copied
+  the five probe DIRS + rozier2019.txt but NOT the experiment-root
+  custody files (PROBE_REGISTER.md, SHA256SUMS, RERUN_ALL.sh +
+  rerun_all.*, SUMMARY.md, VERIFICATION.md, validators) — exactly the
+  read-back manifest the minting-law audit consumes. SURVEY caught and
+  repaired it pre-purge (96/96 checksums OK; staged dirs diff-identical
+  to live). Rule for any future stage: a probe-evidence stage copies the
+  scratch ROOT's register/checksum/rerun files alongside the probe dirs,
+  then verifies `shasum -c` from the staged copy.
+
+## 24.5 operational findings (REVIEW, filing wave)
+
+- **Filing-wave pricing (calibration)**: the five-filing wave + gates +
+  ledger ran ~$23–26 on the REVIEW seat (vs $25 nominal / $35 protected
+  ceiling priced at PLAN) — the protected line held. Whole-iteration
+  shape (no fan-out, EXPERIMENT stood down): well under the 6.6 $40.9
+  precedent through REVIEW.
+- **EXPERIMENT purge defect → hardened purge spec (binding on 24.6)**:
+  the detached seat's blanket `find -mindepth 1 -delete` ignored the
+  brief's carve-out and deleted the custody-frozen 06_e5_garcia_tal/;
+  it then stood down per plan and recorded the defect honestly. Rule:
+  every future EXPERIMENT brief specifies the purge as an explicit
+  per-directory allowlist (delete ONLY named dirs), requires a
+  pre-reset listing recorded into the summary, and orders
+  stand-down-before-delete on any ambiguity. Custody incident radioed
+  root p7 (26392EE3); freeze likely closed-as-overtaken (L683 t1
+  in-tree, package consumed) — await ruling.
+- **Survey-agent inline scripts are never contract legs**: scratch_03's
+  p7/p8b/probes.py are print-only (zero assertions) — a mint obligation
+  phrased "evidence re-running P1/P7/P8b" costs a fresh contract-grade
+  leg AUTHORED, not a copy. The hop_cancellation_chain entry cites
+  those figures as agent-inline evidence and names the re-run as its
+  upgrade; budget mints accordingly.
+- **Evidence re-packaging pattern that worked**: thin `main.py`
+  aggregator + byte-identical staged legs under `util/` + fresh run
+  compared JSON-equal (modulo elapsed_seconds) against the staged 24.4
+  results + one scratch-copy content mutation per new leg (law (iv)).
+  Reproduction-equality is a cheap, strong fidelity check — keep it in
+  every future filing wave.
+- **Mutation-direction pitfall**: loosening a bound is NOT a law-(iv)
+  mutation (a more permissive predicate still passes); falsify content
+  by TIGHTENING the asserted bound or perturbing the asserted constant
+  so genuine content must fail the check.
+
+## 24.8 operational findings (SURVEY)
+
+- **Width-7 fable fan-out pricing datum (first at this width)**:
+  wf_3c5c5bc1-81c, launched 16:34:16Z, complete 17:04 (28.0 min), 7/7,
+  0 errors, 0 retries, 1,302,008 subagent tokens, 173 tool uses. Billed
+  ~$72 to the SURVEY session launch->completion (vs $64.4 planned =
+  7 x $9.2) — ~$2.5/min at width 7 with two literature-heavy angles,
+  consistent with the ops §24.4 hot-rate rule. Next PLAN prices width-7
+  at ~$75 nominal / ~$85 with retry contingency, width-5 rules
+  unchanged.
+- **Pin pattern held again (ruling 6AEE2E31)**: request meta.json
+  `fable` x7; served message.model claude-fable-5 on all 7 transcripts.
+  The plan's §4 call form carried the skill-literal `model: 'opus'`;
+  launch correctly deviated per the standing ruling and the deviation is
+  recorded on the weave — future PLANs should write the call form with
+  `model: 'fable'` directly so plan and launch agree.
+- **Poll pattern**: seq-loop with `sleep 30` + explicit timeout 600000
+  held the seat over four windows; early 3-poll spawn check caught
+  nothing wrong (7 journal rows at T+2 min). Reports landed T+20 to
+  T+30 min under the 35/45-minute brief time budget.
+- **Iteration flex fired**: SURVEY close ≈ $90 of the $120 iter cap ->
+  EXPERIMENT flexed to ~$10/two probes on the weave handoff (plan §6
+  rule); REVIEW's $14 protected line untouched. The plan's backlog
+  probes carry to 24.9.
+
+## 24.9 operational findings + standing orders from parent 5CC22171
+
+- **CV1 STANDING ORDER (binds every future survey)**: anchored
+  effective-engine bodies (Stewart/Yu/Bugeaud-type anchored bounds) are
+  theorem-closed dead — buy only non-anchored/positional bodies
+  (BGK-class subgroup equidistribution, effective x2x3,
+  positional-Zsygmondy, wild-place structure). PLAN cuts any angle
+  built on an anchored engine; REVIEW cites CV1 on such rows.
+- **EXPERIMENT stand-down line (binding, from the parent)**: decisive
+  artifacts are filed or copied out BEFORE any stand-down. Goes in
+  every future EXPERIMENT brief verbatim.
+- **Audit-subject discipline (while root steward verify_pinch_bridge
+  runs, pin 363fde28)**: band_escape_entropy_pinch and
+  tape_anchor_bridge_package are pinned — scout filings touching those
+  routes land as NEW sections/leads only. Applied at 24.9; check the
+  audit's status at every PREPARE until the verdict lands.
+- **Purge defect recurred at the same seam**: the detached EXPERIMENT
+  seat purged tmp/experiment/ per its step-level start-clean contract
+  BEFORE reading the plan's hardened allowlist (24.5 rule) — second
+  occurrence of contract-vs-plan precedence. Nothing lost (deletable
+  set = staged 24.8 material, archives verified at SURVEY). RULE
+  SHARPENED: the allowlist must ride in the DISPATCH PROMPT's opening
+  lines (the text the seat reads before any action), never only in the
+  plan file; PLAN writes it into the EXPERIMENT brief directly.
+- **Filings-first iteration shape priced right**: six filings (one
+  flagship map ~2x a normal filing) + two evidence trees with
+  reproduction-equality + mutations + gates + ledger ran ~$11 on the
+  REVIEW seat through gates (vs $35 protected); whole iteration
+  tracking ~$45 vs $73 nominal. A pure filing wave is cheaper than the
+  24.5 calibration when evidence legs are staged read-back rather than
+  fresh probes.
+- **Two-probe detached docket**: both probes terminal in one detached
+  step; deterministic rerun + payload-equality again earned its line
+  (probe A's zsh read-only $status wrapper glitch was caught by the
+  rerun, not hidden). Keep reruns in every probe contract.
+- **Mission-text staleness recorded for the operator**: the seed's
+  "L528's map shelf is EMPTY" line is stale (board_composition_path
+  live since root 1.12; band_coordinate_end_to_end_map filed 24.9).
+  Canon-revision evidence, not a re-pin license.
+
+## 24.11 SURVEY operational findings
+
+- **Angle-01 failed a SECOND consecutive time, new failure mode data**: 24.11
+  re-posed the unbounded-gap floor angle WITH the chunked-write mandate
+  (multiple small writes, hard stop 40 min) — the agent (served fable-5,
+  full effort) still produced NOTHING: transcript froze at 453,093 bytes at
+  ~T+23 min mid-response (last row an assistant turn with an unflushed
+  giant response), never wrote report or scratch, killed at T+42. 24.10's
+  instance died on the 64k output cap at 71 min. Same shape both times:
+  deep-attack variational angles induce the agent to derive everything in
+  one enormous response REGARDLESS of the write discipline in the brief.
+  RULE for future deep-attack briefs: split the angle into 2+ bounded cells
+  (each a separate agent with a narrow deliverable), and put a STRUCTURAL
+  forcing in the brief — "write the report skeleton with empty sections as
+  your FIRST action, before any derivation" — not just an instruction to
+  write incrementally. Angle-01 statement ground re-poses at 24.12 as a
+  split brief; computational core routed to 24.11 EXPERIMENT (weave entry 2).
+- **No redo launched (fan-out law honored)**: at kill time the iteration
+  stood ≈ $63; a redo (~$12–15) plus EXPERIMENT + REVIEW's protected $28 +
+  COMMIT $7 would have breached the $120 cap or squeezed the completion
+  gate. 4/5 weave beats a dead-mid-grade iteration.
+- **Pin record (ruling 6AEE2E31 pattern, request=service)**: plan §4 wrote
+  `model: 'fable'` directly; meta.json request `fable` ×5; served
+  message.model claude-fable-5 on every assistant row, all 5 transcripts.
+  First iteration where plan text, launch call, and service all agree.
+- **Pricing datum (width-5 fable, one straggler killed)**: launch 23:28:55Z,
+  4 reports on disk T+13..T+21 (well inside the 30/40 brief budget — the
+  incremental-write discipline DID work for the four normal angles, each
+  report growing on disk from ~T+6); step billed ≈ $52 through the weave
+  (fan-out ≈ $44 incl. the dead agent's ~$8–10 burn, verification reads +
+  weave ≈ $8). The $62 nominal / $75 trigger line held with margin.
+- **Poll mechanics**: `sh -c` seq-loops with sleep 30 inside explicit
+  timeout-600000 Bash calls held the seat across five windows (~45 min);
+  journal result-row count + report-file count is the right two-signal
+  poll (transcript-size freeze distinguishes a hung agent from a
+  slow-writing one).
+
+## 24.10 SURVEY: pin resolution + overflow failure (recorded)
+
+- **'opus' pins are served by claude-fable-5 on the Workflow surface.**
+  All five 24.10 agent() calls pinned model:'opus' (meta.json rows show
+  the request registered); the transcripts' recorded API rows show every
+  call served by claude-fable-5 (upward swap, Mythos tier). Outputs
+  booked with the discrepancy recorded (weave manifest + radio 2E1C7EE1
+  to parent). Until the operator rules, treat recorded-row model checks
+  as: request must show 'opus', served model claude-fable-5 is the known
+  resolution — a served model BELOW opus still voids.
+- **64k-overflow death mode**: angle 01 (24.10) ran 71 min, 4 giant
+  responses, died on the per-response 64k output cap BEFORE writing its
+  report. Any future deep-attack brief must carry output discipline:
+  write the report file INCREMENTALLY in sections (multiple small
+  Write/Edit calls as work progresses), never hold results for one
+  end-of-run dump. Angle re-poses at 24.11 with this clause.
+- Pricing: fable-5 readers likely explain fan-out burn running ~$10-15
+  above the width-5 prior; recalibrate PLAN's SURVEY line from 24.10's
+  recorded step row.

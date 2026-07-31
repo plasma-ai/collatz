@@ -1,0 +1,5 @@
+L592_disjoint_green exit=0
+L592_disjoint_red_drop_carry exit=1
+L592_disjoint_red_threshold_denominator exit=1
+L592_disjoint_red_repair_km_note exit=1
+L592_disjoint_red_repair_h0_cap exit=1

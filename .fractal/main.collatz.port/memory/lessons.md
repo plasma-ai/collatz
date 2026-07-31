@@ -1,0 +1,56 @@
+---
+name: lessons
+desc: |
+  Durable method calibration for this node: the deep-regime pre-test,
+  the out-of-sample trap on structurally correlated rungs, and the
+  local gate conventions that bit once.
+tags: []
+sources: []
+created: 2026-07-30T21:23:55Z
+updated: 2026-07-30T21:23:55Z
+---
+
+# lessons
+
+- **Deep-regime pre-test before statement selection.** On the transport
+  spine, the fragile regime of any windowed-minimum statement is
+  2^v >~ P_k, and it is decidable at every rung through (149,94) by a
+  finite anchor-membership certificate — no coset enumeration, no
+  discrete log, seconds of compute. Any candidate statement gets this
+  test BEFORE selection. (The S2 selection ran two rungs exhaustively
+  and still missed the failure.)
+- **Out-of-sample means varying the controlling invariant.** The two
+  enumerated rungs (19,12) and (27,17) share unit-quotient index 4, which
+  is exactly the invariant that decides whether small chain heads at the
+  critical threshold are anchors. "Two-rung-checked" was not
+  out-of-sample; identify the controlling invariant and vary IT.
+- **Poisson benchmarks with slack-1 cells prove nothing.** Deepest cells
+  of an enumerated table can be structurally forced (anchor-locality is
+  built into the lattice definition: unit q*3^gamma values are Zone I by
+  construction), so apparent tightness there carries no evidential
+  weight.
+- **Display gate:** never file a truncated decimal (`a/b = 1.57107` is a
+  ROUND-DOWN offender). Use the exact rational alone, or bracket it by
+  exact rationals verified by cross-multiplication.
+- **Hand-prose counts drift.** The L568 leads/_index body carries a
+  hand-maintained lead count that upstream merges had already let drift;
+  when filing onto a shared ladder, recount and correct in the same pass.
+- **Evidence stays stdlib-only.** Scratch venvs (`tmp/keyhole-venv`)
+  never become filed dependencies; filed probes run on bare python3.
+- **A kernel landing forces a disclosure edit on the owner's card.**
+  `tools reflint` gates the manifest row's kernel `depends` against the
+  claim page's `depends_on` — "wiki view and kernel view are different
+  columns" is true of content but false at the gate: landing
+  `Collatz.L<id>.claim` whose manifest depends on L529 REQUIRES L529 in
+  the card's `depends_on` in the same commit. Budget the owner radio for
+  it; it is mechanical and gate-mandated, not a prose edit.
+- **Kernel scratch builds are cheap on this host.** APFS-clone a sibling
+  checkout's built `.lake` (`cp -Rc`) after byte-checking
+  `lake-manifest.json` + `lean-toolchain`; a full corpus build + audit
+  then completes in minutes. Never copy a scratch `Manifest.json` into
+  the tree — always `lake exe audit --emit` fresh where you gate.
+- **Lead-rung evidence follows the claim shape.** A lead's runnable
+  corroboration lands as `evidence/main.py` + `evidence/_index.md` under
+  the lead directory (zone_ii_statement and barrier_unification are the
+  precedents); `wiki update` generates the link rows — never hand-add
+  them.

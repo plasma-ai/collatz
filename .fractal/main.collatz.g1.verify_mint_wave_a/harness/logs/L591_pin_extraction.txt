@@ -1,0 +1,12 @@
+pin_resolve:
+commit
+extracted_file_count:
+250
+L591_tree:
+math/g1_tower/L591_linear_forms_import_row/_index.md
+math/g1_tower/L591_linear_forms_import_row/evidence/_index.md
+math/g1_tower/L591_linear_forms_import_row/evidence/assets/SHA256SUMS
+math/g1_tower/L591_linear_forms_import_row/evidence/main.py
+math/g1_tower/L591_linear_forms_import_row/evidence/results.json
+subject_sha256:
+c87402313567193017ccebdc4bfa448a1917fb987848fb858117d23fd49f1d81  /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_wave_a/.fractal/main.collatz.g1.verify_mint_wave_a/tmp/pin/math/g1_tower/L591_linear_forms_import_row/_index.md

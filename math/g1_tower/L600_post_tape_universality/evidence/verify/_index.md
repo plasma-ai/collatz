@@ -1,0 +1,58 @@
+---
+name: g1_tower/L600_post_tape_universality/evidence/verify
+desc: |
+  The keeper harness legs of the independent adversarial pass that
+  adjudicated the pre-repair statement refuted-as-stated -- THEOREM
+  2's part 3 claimed eventual pd/clearance constancy, and the
+  refutation leg constructs the unbounded-clearance witness family
+  behind the statement's CLEARANCE FENCE -- while THEOREM 1, LEMMA A
+  and zero post-tape access survived: the reproduction leg re-derives
+  them by a structurally disjoint route (backward closed-formula
+  cylinder residues, bitwise Hensel lifting of q). The repaired
+  statement on the card consumed those findings.
+tags: []
+sources: []
+created: 2026-07-30T15:57:27Z
+updated: 2026-07-30T16:13:53Z
+---
+
+# g1_tower/L600_post_tape_universality/evidence/verify
+
+[[g1_tower/L600_post_tape_universality/evidence/_index|..]]
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/README|README]]: The exact bounded rerun commands, the structural-disjointness
+rationale against the author route, and the named failing input of
+each leg.
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/l600_clearance_refutation.py|l600_clearance_refutation.py]]: The CLEARANCE FENCE's witness construction: for H = 2, w = (1,0),
+each prescribed prefix W_r = (1,0,0,1^r,0) is lifted to its unique
+compatible q_r mod 2^K inside the q ≡ 1 (mod 4) family, certifying
+Q_0 >= 3r - 4 on arbitrarily late representatives; a flipped top bit
+of the lifted q residue as the named failing input.
+
+[[g1_tower/L600_post_tape_universality/evidence/verify/l600_reproduction.py|l600_reproduction.py]]: Independent reproduction of the surviving parts: every odd-start
+word through H = 8 sent backward to its cylinder residue by the
+closed carry formula, q recovered bitwise by Hensel lifting through
+f(q) = (9^q-1)/8, forward T-iteration only as the final check; the
+boundary family 2^N-1, 2^N-3, 2^N-5 with every prefix and eta bit;
+a flipped first parity letter as the named failing input.
+
+***
+
+Exact bounded reruns from the repository root:
+
+```sh
+python3 math/g1_tower/L600_post_tape_universality/evidence/verify/l600_reproduction.py \
+  --max-h 8 --boundary-max-n 64
+python3 math/g1_tower/L600_post_tape_universality/evidence/verify/l600_clearance_refutation.py \
+  --max-depth 64
+```
+
+GREEN: the reproduction leg prints 255 THEOREM-1 words, all nine
+boundary seeds, `NEGATIVE CONTROL: flipped first parity letter
+rejected`, and ends `L600 INDEPENDENT REPRODUCTION PASS: ...` with
+exit code 0; the refutation leg prints compatible classes through
+depth 64 with largest certified lower bound `Q0>=188`, the arbitrary
+progressions `t = t_0 + s*2^(K-2)`, `NEGATIVE CONTROL: flipped q
+residue bit rejected at every depth`, and ends `L600 CLEARANCE
+REFUTATION PASS: ...` with exit code 0.

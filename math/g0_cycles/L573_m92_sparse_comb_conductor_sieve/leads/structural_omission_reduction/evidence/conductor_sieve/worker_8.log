@@ -1,0 +1,44 @@
+CONTROL known divisor p=17218217 divides Delta: 1 (expect 1)
+CONTROL planted nondivisor 17218219 divides Delta: 0 (expect 0)
+progress at 89004194303, primes tested 166193, hits 0
+progress at 89272629759, primes tested 10812650, hits 0
+progress at 89541065215, primes tested 21459376, hits 0
+progress at 89809500671, primes tested 32102498, hits 0
+progress at 90077936127, primes tested 42742805, hits 0
+progress at 90346371583, primes tested 53385100, hits 0
+progress at 90614807039, primes tested 64024771, hits 0
+progress at 90883242495, primes tested 74665112, hits 0
+progress at 91151677951, primes tested 85301075, hits 0
+progress at 91420113407, primes tested 95938818, hits 0
+progress at 91688548863, primes tested 106573228, hits 0
+progress at 91956984319, primes tested 117208197, hits 0
+progress at 92225419775, primes tested 127842624, hits 0
+progress at 92493855231, primes tested 138473666, hits 0
+progress at 92762290687, primes tested 149102953, hits 0
+progress at 93030726143, primes tested 159732300, hits 0
+progress at 93299161599, primes tested 170360201, hits 0
+progress at 93567597055, primes tested 180987572, hits 0
+progress at 93836032511, primes tested 191614848, hits 0
+progress at 94104467967, primes tested 202240584, hits 0
+progress at 94372903423, primes tested 212862461, hits 0
+progress at 94641338879, primes tested 223483652, hits 0
+progress at 94909774335, primes tested 234102719, hits 0
+progress at 95178209791, primes tested 244723417, hits 0
+progress at 95446645247, primes tested 255340965, hits 0
+progress at 95715080703, primes tested 265957964, hits 0
+progress at 95983516159, primes tested 276575814, hits 0
+progress at 96251951615, primes tested 287189530, hits 0
+progress at 96520387071, primes tested 297802745, hits 0
+progress at 96788822527, primes tested 308412751, hits 0
+progress at 97057257983, primes tested 319025082, hits 0
+progress at 97325693439, primes tested 329635731, hits 0
+progress at 97594128895, primes tested 340245196, hits 0
+progress at 97862564351, primes tested 350853341, hits 0
+progress at 98130999807, primes tested 361462859, hits 0
+progress at 98399435263, primes tested 372067130, hits 0
+progress at 98667870719, primes tested 382672499, hits 0
+progress at 98936306175, primes tested 393274642, hits 0
+progress at 99204741631, primes tested 403875406, hits 0
+progress at 99473177087, primes tested 414477079, hits 0
+progress at 99741612543, primes tested 425075557, hits 0
+DONE range [89000000000, 99999999999]: primes tested 435278688, divisors found 0

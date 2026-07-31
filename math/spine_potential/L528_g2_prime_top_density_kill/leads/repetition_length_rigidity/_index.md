@@ -8,12 +8,15 @@ desc: |
   grammar as an infinite object, kills every equality-corner member
   with unbounded early squares, and re-aims the H2 enemy design
   space into word complexity, where a measured density wall pinches
-  the corner against NT.
+  the corner against NT. A density-2/9 candidate c survives the
+  100,275-letter census with S0=906, but the proposed infinite
+  inventory proof has a false gap-sum lemma. It is finite evidence,
+  not an infinite law-affordable member.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:07:18Z
-updated: 2026-07-30T00:08:29Z
+updated: 2026-07-30T23:22:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity
@@ -25,14 +28,20 @@ on 97k real repetitions with a sharpness control firing on every
 case; the enemy grammar's prefixes obeying the law with the exact
 crossover table; the 8^j | x+5 form with saturation; the
 member-family checks on four words; the early-square demo; the
-scans of the four dead constructions; the density-wall windows.
-Exact int/Fraction, stdlib only; every driver exits 0 = green.
+scans of the four dead constructions; the density-wall windows;
+and the candidate-member census (survivor_word.py: T-A no
+early squares on the 100,275-letter prefix, guarded S0 = 906
+affordability ranking on 78,401 stretches with 33 near-binding
+exact checks, family membership, and the (F) gamma/rho closure).
+The census uses guarded float ranking plus exact controls; every
+driver exits 0 = green.
 
 ***
 
-**Lead, tier 0 (author-recorded).** Rungs, per clause: the law, its corollary
-and the early-square kill lemma are **proved statements** (the lemma at
-candidate-proof strength) with exact-integer certificates; the reach
+**Lead, tier 0 (author-recorded).** Rungs, per clause: this page's law,
+corollary, and early-square kill lemma are **candidate proofs awaiting
+adversarial audit** (the cited L11/L35 mechanisms retain their ledger
+standing); the reach
 measurements (four dead constructions, the density wall) are **computational
 evidence**; the currency judgment and the pinch conjecture are **heuristic**,
 labelled where they appear. No tier is asserted: nothing here has been through
@@ -187,16 +196,127 @@ for evasions).
   tested parameter.**
 - **The pinch conjecture (heuristic, precisely posed).** Every `{1,2}/g≡1`
   word with 1-density < `2 − 1/(L3−1)` has unbounded parity repetition
-  demand. If proved, this law alone kills the ENTIRE equality corner as
-  infinite honest realizations, and the surviving H2 design space needs
-  richer data (depths ≥ 3 or gaps ≥ 2). The constraint tree is finitely
-  branching, so the infinite-member question is equivalent to all finite
-  lengths being legal (König) — a finite combinatorial question per length.
+  demand. The intended kill needs the stronger demand-minus-supply
+  statement: unbounded `L(j−1) − log2 A(t)` over the word's stretches.
+  The word c below is a serious finite challenge—its run-power demands
+  are unbounded in the definition, while its entire 100,275-letter census
+  is affordable at `S0=906`—but the proposed proof of its infinite
+  affordability is invalid. The conjecture and its kill-consequence both
+  remain open.
 - **Test-relative honesty.** A bounded-demand member evades the law AS
   STATED (consecutive repetitions); it is not thereby realizable —
   non-consecutive recurrence arithmetic (L579/L580's face) is untouched by
   this page, and a WALL from a greedy 60k-backtrack search is evidence,
-  never proof.
+  never proof. **The wall's extrapolation is now scoped by the member
+  below**: the search's proxy predicate (no large squares ANYWHERE,
+  exponent < 5) is strictly stronger than law-affordability — late long
+  squares can be affordable — so the wall's measurement stands at its own
+  predicate. The density-2/9 candidate supplies finite counter-pressure,
+  not an infinite counterexample.
+
+## Candidate ceiling witness: a finite census and an open inventory
+
+**The word.** With `P = B_3B_4`, `Q = B_4B_3` (`B_m = 10(110)^m`), the
+{P,Q} code
+
+> **c = PQQQPQPPPPPP · P³ Q P⁴ Q P⁵ Q P⁶ Q …**
+
+— a machine-picked 12-code early-square-survivor start, then
+arithmetic P-runs of strictly increasing length separated by single Q
+defects. c's parity word is a `{1,2}/g≡1` d-word of 1-density exactly
+2/9 < 0.29048 (NT margin gaining ≥ 19/53 bits per macroletter,
+certificate `2^84 < 3^53`). At the level of the formal equality grammar
+(not an orbit-realizability assertion), its anchor and H2 membership is
+direct: if the scheduled anchor positions obey
+`p_{i+1}=p_i+d_i+1` and `B_i=3d_i−2p_i`, then
+
+> `B_i−B_{i+1}=5d_i+2−3d_{i+1} ≥ 1`
+
+for every adjacent pair in `{1,2}²`. Thus anchor scores strictly decrease.
+Inside the `i`th odd run the score drops by five per step, and its depth-one
+point exceeds the next anchor score by
+
+> `B_i−5(d_i−1)−B_{i+1}=7−3d_{i+1} ∈ {1,4}`.
+
+Consequently every formal block has a depth-one pd point, while the next
+anchor realizes positional clearance
+`Q_i=3d_{i+1}−2∈{1,4}`: H2 holds at `V=1` in this grammar model. This
+derivation is checked in `survivor_word.py` and consumes no conclusion of
+the tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/aggregate_clearance_is_ledger_visible/_index|aggregate-clearance lead]],
+which is linked only to identify the family vocabulary. Hence c is a
+candidate formal member of that joint NT∧H2 equality family and of its
+fixed-length `{P,Q}` sub-family (the counting fence's page), but no positive
+integer realization is asserted.
+
+**Finite census A (computational evidence).** On the generated
+100,275-letter prefix, c has no square of period `L > 25` starting at
+`t ≤ L`. This does not establish the assertion for every prefix.
+
+**Finite census B (computational evidence).** The same prefix has 78,401
+maximal periodic stretches. Float values rank their deficits; the 33
+stretches within a 50-bit guard of the proposed boundary are rechecked by the
+exact certificate
+`2^{L(j−1)+t} ≤ 2^{906}·3^{O_t}`. Thus `S0=906` is a guarded
+finite-prefix result, attained near `t≈60,500`, not a theorem about every
+stretch of the infinite word. The remaining 78,368 stretches are separated
+from the boundary only by the stated floating-point guard.
+
+**Why the proposed infinite proof fails.** (1) The marker
+lemma: in any {P,Q} parity word, "010" occurs exactly at segment
+boundaries (segments S3 = 10(110)³, S4 = 10(110)⁴; zeros are 3 apart
+within a segment, 2 apart across a boundary), so a parity square of
+period L ≥ 26 forces the segment-type word to repeat — with a REAL
+one-unit edge slop (S3 is both prefix-11 and suffix-11 of S4; P and Q
+differ at exactly parity positions {12,13} of the code), which is what
+killed naive starts. (2) The claimed gap rigidity is false: strictly
+increasing gaps do not make consecutive sums unique (`5+6+7=18`).
+Therefore a code window with multiple defects is not classified by the filed
+argument. The exact remaining obligation is a uniqueness theorem for the
+particular quadratic defect-position sequence, including edge-slop windows;
+the adjacent individual-gap comparison alone is insufficient. (3)
+Within-run rigidity: inside P-runs the d-word is
+(122212222)^g, 1-set at {0,4} mod 9, and {0,4}+ρ ≡ {0,4} (mod 9)
+forces ρ ≡ 0 (mod 9) — long within-run periodicities are exactly the
+run powers. (4) Inventory and budget: sub-code constants, run powers
+P^g (demand 25(g−1)), defect-pair squares (demand ≈ 25g), edge-slop
+variants — all at parity position ≈ 25g²/2 where the clock supply is
+0.3594·g²/2 + O(g) bits, so the deficit is bounded; and every
+period->25 item sits at `t ≫ L` in the observed prefix. Items not covered by
+the failed multi-defect classification remain unproved.
+
+**The sieve is not the law (standing correction).** The early-square
+sieve (kill iff a period-L square starts at t ≤ L) is the reach of the
+early-square KILL LEMMA above, not of the law: on this family the
+law's true supply is the clock (≈ 0.0144 bits/letter), so at seed S it
+kills every square of period `L > (S + 0.0144t)/(1 − 0.0144)` — at
+t = 10^5 roughly 66× more than the sieve. The survivor tree therefore
+mixes law-dead branches with law-affordable ones: every P-padded tail
+(`PQQQPQ P^k`, k → ∞) is sieve-clean yet realized by NO positive
+integer — divergent horn: demand 25(k−1) beats S + 0.3594k + log2 P_∞
+at an explicit k (k = 4 at S = 64); bounded horn: a bounded positive
+orbit is eventually periodic with a subcritical cycle word, while
+every rotation of P^∞ has (O, L) = (16k, 25k), supercritical by
+`3^16 > 2^25`. The tested prefix of c is both sieve-clean and
+law-affordable at the stated finite scope. No infinite conclusion follows.
+Sieve-survivorship must never be read as law-affordability.
+
+**Scope, stated loud.** c is NOT claimed realizable — realizability of
+an infinite word by one positive integer is PF-H2⁻'s own subject. Nor is c
+proved to defeat consecutive-repetition arithmetic at infinite depth: that
+claim is the open inventory obligation above. The orbit-level O(log N / N)
+density pinch on
+bounded-depth pd times already excludes every fence-family word — c
+included — as an actual orbit word; nothing here weakens that. What c
+establishes at present is a demanding finite test case for instrument
+inventory. The law's twin form is
+sign-blind (the same affine composition runs at v_2(x−1)), so c's
+evasion is twin-valid and no plus/twin separation is claimed. The L34
+ghost is not a {P,Q} word (it fails the exact odd-step relation at its
+first transition); the ghost duty is carried by the fence pages cited.
+`evidence/survivor_word.py` is the census driver (T-A, guarded S0 = 906
+ranking with 33 near-binding exact checks, family membership, and the
+(F) γ/ρ closure), ~3 minutes, exit 0 on its finite checks.
 
 ## How to verify
 
@@ -220,11 +340,8 @@ The reach-and-limits section is carried by two further standalone drivers
 member-family checks on four words (schedule, L577(C), NT margins, the lift,
 a completion each), the early-square demo, the occurrence scans of the four
 dead constructions, and the search with its density-free control — and
-`pinning.py` — the density-wall windows. An independent second
-implementation (different seeds, different corpus: all seeds < 3000, L ≤ 7,
-132,516 repetitions, sharpness 132,516/132,516) reproduced the law, the
-`8^j | x_t + 5` biconditional both directions, and all three N2 crossovers
-by pure-integer comparison.
+`pinning.py` — the density-wall windows. No second implementation is claimed
+without a filed driver.
 
 ## Scope, stated loud
 

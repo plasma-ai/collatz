@@ -56,9 +56,12 @@ single class `3^(-tau)(2^A - c_w)` modulo `2^(A+1)`, necessarily odd. The
 solution set is exactly that class, so its least positive representative `r_w`
 is the least positive exact follower, and `x_end = (3^tau r_w + c_w)/2^A`.
 
-## (b) SI
+## (b) SI (c = +1 throughout this clause)
 
-Shifting both odd values by 1 in `2^A x_end = 3^tau r_w + c_w` gives the exact
+The clause is scoped to the plus side: on the mirror `c = -1` the carry
+flips sign and the telescope below fails already at the one-letter word
+`(1)`, where `Q_w = -1 + 2 - 3 = -2 < 0`. At `c = +1`: shifting both odd
+values by 1 in `2^A x_end = 3^tau r_w + c_w` gives the exact
 integer identity `2^A(x_end + 1) = 3^tau(r_w + 1) + Q_w` with
 `Q_w = c_w + 2^A - 3^tau`; expanding and telescoping the carry sum gives
 `Q_w = sum_i 3^(tau-i)(2^(a_i) - 2) 2^(A_{i-1})`, visibly `>= 0` because
@@ -179,7 +182,7 @@ series with explicit tail remainders,
 
 ```
 Z <= 249997656895900844623021127653 / 250000000000000000000000000000
-   = 0.999990627583603... <= 1,
+   < 0.99999063 <= 1,
 ```
 
 so `theta* <= 0.3592`. The bound is essentially optimal for this alphabet: the

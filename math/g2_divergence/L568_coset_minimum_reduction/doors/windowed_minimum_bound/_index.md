@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-29T21:25:00Z
+updated: 2026-07-30T04:40:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound
@@ -70,6 +70,65 @@ clauses (ii) and (iii) carried by proof or by named proof obligations, and
 it is missed by any candidate a battery witness survives. Poses against
 this bar are sized to 90-minute-plus turns; a candidate's death is recorded
 on this door with its brick, never re-walked.
+
+**The program's port coordinate (named before any pricing).** The shared
+port is the sign/integrality bit of Δ = 2^A − 3^K at the wild places; this
+door's coordinate of it is the center gate itself — windowed ⟨2⟩-coset
+minima at S-unit conductors D = |2^A − 3^K|, where one lower-bound
+increment advances the deep funnel
+([[g2_divergence/L567_deep_funnel_identification/_index|L567]]), the
+kernel-pointwise program, and the CARRY residual
+([[g2_divergence/L566_carry_four_gap_reduction/_index|L566]])
+simultaneously. The priority object under this coordinate is the
+rung-transfer induction (the transport-recursion way-in below): an
+effective lower bound on the windowed minimum at conductor D_k derived
+from the bound at rung k−1 through the general ±3^b (D_{k−1})^{−1}⟨2⟩
+transport form, consuming sign through the one-sided residue window and
+twin-checked at every rung — uniform in the rung index by construction if
+it runs, closing the cycle-family question and the divergence center gate
+as one object. Its first probe is fixed: state the k→k+1 implication
+precisely at the transport-verified rung pairs and locate exactly what
+breaks; the break, named, is itself a door.
+
+**The first probe's outcome (executed; tier 0 throughout).** The k→k+1
+implication was stated in four pinned candidate shapes and instantiated in
+exact integers at every consecutive pair the independently recomputed
+18-row table supports. The break is located, NAMED, and proved binding —
+two components, each separately exhibited as the sole obstruction at some
+pair: the **integer lift of the transported carry** (the wrap-difference
+cocycle λ_{t+1} = 2λ_t + p_t − q_t, which the full-period law provably
+loses — minimal witness "5 ≥ 11" at (5,3)→(8,5)) and the **head/window
+re-anchoring failure** (membership of transported carries in the previous
+pinned window is 0/200000 at two pairs). The natural repairs are walled BY
+EXACT IDENTITY: any wrap-bit-run control or winding-repulsion hypothesis
+is the windowed-minimum target restated. The full dossier with runnable
+evidence is the
+[[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break
+lead]]. Consequences for this program: the transport-recursion way-in's
+probe family is EXHAUSTED (every shape dead by witness, identity, or 0-hit
+measurement); the route's single surviving interface is the dominance form
+("guarded minimizing carries ≥ the previous rung's pinned-window head
+minimum") — a lower bound on specific windowed-coset elements at O(log D)
+offsets, which even granted reaches only the guarded fragment, never the
+pinned-window minimum. The next pose at this door is NOT another transfer
+shape inside the probe family; it buys position/anchor content or a
+different repulsion species. One new seam the probe surfaced, binding on
+any sign-economy use: at a sign-blind conductor (−1 ∈ ⟨2⟩), twin data are
+free for FULL cosets only — the fixed anchored windows see disjoint
+stretches (minima 10214057 ≠ 19344295 at D = 1738366812781), so windowed
+twin data require transporting the anchor.
+
+**Post-FLOOR clause statuses (recorded at the h2_cap_div
+retirement).** With L683 + L325(e) (tier 1 both) every divergent
+orbit has finite tame sets at every base and width, so the program
+record's clause (ii) is VACUOUS on divergent orbits and clause (iii)
+closes ONLY in its instantiated SC_HIRC scope (the escaping-germ
+family is empty); the detached all-pd-times reading of the bar text
+stays OPEN and lives on the successor obligation
+([[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]]).
+The walled transfer family, the CIRC identities, and the dominance
+species records below are unchanged — they price the successor's
+value-side instruments.
 
 **The program record at the bar (tier 0 throughout; the ledger row is the
 only tier authority).** One exact candidate family is constructed and

@@ -29,7 +29,8 @@ statement: |
       itself the least positive exact follower, and the endpoint is
       x_end = (3^tau r_w + c_w)/2^A. Both signs.
 
-  (b) SLACK / END-DEFICIENCY (SI). With delta_2 = A + 1 - log_2 r_w,
+  (b) SLACK / END-DEFICIENCY (SI), at c = +1. With
+      delta_2 = A + 1 - log_2 r_w,
       delta_3 = tau log_2 3 + 1 - log_2(x_end + 1) and
       Q_w = c_w + 2^A - 3^tau, the exact integer identity
       2^A (x_end + 1) = 3^tau (r_w + 1) + Q_w holds, with
@@ -41,7 +42,9 @@ statement: |
       0 <= eps_w <= log_2(1 + tau) + 1. The enabling step
       Q_w <= 2 tau 3^tau is TIGHT: equality at tau = 1, a_1 = 3.
 
-  (c) END-CLASS INJECTION (EP). Every integer follower has
+  (c) END-CLASS INJECTION (EP), at c = +1 (the displayed peel is
+      sign-sensitive: on c = -1 it returns the wrong letter already at
+      the one-letter word (1)). Every integer follower has
       x_end == gamma_w := c_w 2^(-A) (mod 3^tau), and gamma_w is a
       unit. On the alphabet {1,2}, gamma_w determines w at fixed tau,
       by the forced backward step that peels the LAST letter:
@@ -61,12 +64,16 @@ statement: |
       k >= 1, q = (x + 5)/2^(3k+1), with departure classes L (q odd),
       X (q == 2 mod 8), x (q == 6 mod 8), S (q == 4 mod 8). CONDITIONAL
       ON the entry being 2-adically uniform on exactly the stratum
-      x == 3 (mod 8), P(k >= j) = 4 * 2^(-3j) and, at every fixed k,
-      the class law is (4/7, 1/7, 1/7, 1/7). The hypothesis is
-      IRREDUCIBLE, not merely necessary: on x == 11 (mod 32) the class
-      is L with probability 1, and on x == 27 (mod 32) it is
-      (0, 1/3, 1/3, 1/3) at k = 1, so the law survives no refinement of
-      the stratum.
+      x == 3 (mod 8), P(k >= j) = 4 * 2^(-3j) for every integer
+      j >= 1 and, at every fixed k, the class law is
+      (4/7, 1/7, 1/7, 1/7). The uniformity hypothesis is load-bearing
+      and the law does NOT survive the displayed modulo-32
+      refinements: on x == 11 (mod 32) the class is L with
+      probability 1, and on x == 27 (mod 32) it is (0, 1/3, 1/3, 1/3)
+      at k = 1. (No stronger irreducibility is asserted: proper
+      2-adic refinements preserving the kernel exist — e.g. refining
+      by the normalized odd part mod 8 halves every (k, class)
+      cylinder.)
 
   (f) WEAK DUALITY (Gibbs). On the B = 2 block alphabet consisting of
       G with (tau, A) = (2, 3), D1(a) with (tau, A) = (1, a) for
@@ -77,7 +84,7 @@ statement: |
       <= 449/1250 = 0.3592, certified by the rational witness
       lambda = 1997017/500000.
 
-  (g) SLACK TAILS AT GENERAL c_0 (LD / LD-X). Prefix
+  (g) SLACK TAILS AT GENERAL c_0 (LD / LD-X), at c = +1. Prefix
       drift-subcriticality at c_0 (A_i <= i log_2 3 + c_0 for every i)
       gives, letterwise from (b)'s carry telescope,
       Q_w/3^tau <= tau 2^(c_0) on every exponent alphabet, and
@@ -175,6 +182,17 @@ imports a grade.
 
 ## Roadmap
 
+- [x] Independent fresh-context adversarial verification ran
+  (verify pool, lot 4): refuted-as-stated — the sign-sensitive
+  telescope/peel of (b)/(c) fail on the mirror c = -1 (witness: the
+  one-letter word (1), Q_w = -2), (e)'s irreducibility sentence was
+  refuted by a proper kernel-preserving 2-adic refinement, and the
+  departure formula needed j >= 1; repaired in place — (b), (c)'s
+  peel, and (g) are scoped to c = +1, (e) claims only the displayed
+  modulo-32 refinement failures with j >= 1 quantified. Clauses (a),
+  (d), (f) and the plus-side content survived the independent
+  attacks. The REPAIRED statement's independent re-verification has
+  not run; the row stays tier 0.
 - [x] LD-X at general `c_0`: filed as clause (g). The letterwise carry bound
   proves `Q_w/3^tau <= tau 2^(c_0)` on every alphabet and `tau 2^(c_0-1)` on
   the binary one; the binary-strength bound is refuted on wider alphabets by

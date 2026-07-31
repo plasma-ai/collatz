@@ -86,7 +86,7 @@ statement: |
   depths would overlap L528's H2 and register false progress.
   [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L577, L521, L134, L29]
 created: 2026-07-29T14:45:00Z
 updated: 2026-07-29T14:32:03Z
@@ -137,16 +137,37 @@ every consumed row named at its consumption site, every constant carried by
 an integer certificate. `evidence/main.py` re-derives the machinery from the
 definitions and checks the certificates in exact integers on every seed in
 [1, 3000) plus 2^60 − 1, 2^101 − 1, 27, 703, 26623 (sections S2 and S7 are
-this claim's legs), with mutation controls; the checks were additionally
-reproduced on an independent implementation over a battery including the
-2^N − 1, 2^N − 3, 2^N − 5 saturation skeletons to N = 200.
+this claim's legs), with mutation controls; every S2/S7 check is
+exit-determining — in particular the record-margin pinch leg (eq21) checks
+the exact clause-(c) consequence 2^{Q + 5·tau}·6^{3O} <= 8·x_e^3·19^{3O}
+with Q written through the score drop (19), never a stronger rearrangement.
+The checks were additionally reproduced on an independent implementation
+over a battery including the 2^N − 1, 2^N − 3, 2^N − 5 saturation skeletons
+to N = 200.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded this front; walked and re-derived on two
-independent in-front implementations; no independent fresh-context pass yet
-(the pooled verify docket with L577, L579, L580, and the repaired L428 is
-staged at the commission's trigger).
+Proved, tier 1 — the repaired pinned statement survived an independent
+fresh-context adversarial verification charged to refute it: the pooled
+repair-wave docket (L600, L601, L599, L428, then the spare lot L578, L579,
+L580), an isolated verify vehicle reading only bytes at pin
+`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
+refutation-failed — the repaired eq21 leg is the actual clause-(c)
+consequence, has no bypass, and is exit-determining; the mathematical
+package and the O = 0 fence survived. The card directory is byte-identical
+to that pin at booking. The tier is asserted by the commissioning front on
+the steward's independent pass, never by the author seat.
+
+Earlier standing, kept for the record: author-recorded this front; walked
+and re-derived on two independent in-front implementations. The pooled independent docket pass
+adjudicated the pre-repair package refuted-as-stated on its
+evidence-coverage surface alone: the harness's eq21 pinch leg was
+decorative (its comparison was ORed with True) and its raw predicate —
+2^Q·19^{3·tau} <= 8·x_e^3·6^{3·tau}, the c_6 factor reversed — is false at
+seed 145; that leg now codes the actual clause-(c) consequence and is
+exit-determining. Clauses (a)–(f) survived that pass's independent
+re-derivation and structurally disjoint attack route. Tier stays 0 until
+the repaired package survives a fresh pass.
 
 **Scope note on leg (e) — the canonical witness is per-anchor, not
 H1-conditional.** At ANY pd anchor `r` with `Q_r > 0`, on ANY positive
@@ -161,7 +182,7 @@ because there it is combined with eventual positive clearance; H1 buys
 their own hypotheses hold, price the consecutive-pd window per-anchor.
 Machine-checked (with the "next anchor instead of next pd anchor" mutation
 control firing) in the
-[pd_pair_three_log_exclusion route's evidence](../L428_shared_break_ledger/routes/pd_pair_three_log_exclusion/evidence/main.py)
+[pd_pair_three_log_exclusion route's evidence](../L595_pd_pair_three_log_exclusion/evidence/main.py)
 and on the map's evidence (the canonical-witness check). Negative knowledge recorded beside the caps: the
 record-drop currency is the clock (the score identity S_n − S_{n+1} =
 2(delta_n + tau_n) + 3(delta_n − delta_{n+1}) makes descent 2 per elapsed
@@ -175,7 +196,19 @@ second bound. Both facts live as bar rationale on the rank-1 door.
 
 - [x] (a)–(f) proved and machine-checked; the even-step budget is the door
   bar's currency.
-- [ ] Independent fresh-context verification (the pooled docket; staged).
+- [x] The CG threshold collapse composes (a)/(b)/(e) with L577's clauses
+  into the clearance-grammar normal form — `CG(V)` ⟺ the threshold clause
+  alone — recorded on the
+  [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+  door and consumed by the
+  [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
+  lead.
+- [x] The evidence-coverage repair: the eq21 pinch leg checks the actual
+  clause-(c) consequence and is exit-determining (the decorative bypass and
+  reversed c_6 factor the pooled pass refuted are gone).
+- [ ] Independent fresh-context verification of the repaired package (the
+  pre-repair package's pooled pass returned refuted-as-stated on the
+  evidence-coverage surface only; clauses (a)–(f) survived it).
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this
@@ -183,7 +216,8 @@ second bound. Both facts live as bar rationale on the rank-1 door.
 
 **Next:**
 
-1. The pooled verify pass (with L577, L579, L580, and the repaired L428).
+1. The re-verification pass on the repaired package (pooled with the
+   docket's repaired rows: L577, L579, L580, and L428).
 2. The composition with
    [[g1_tower/L579_bounded_recycling_exclusion/_index|L579]]'s bank laws
    is filed: the per-anchor payment display and the exact increment

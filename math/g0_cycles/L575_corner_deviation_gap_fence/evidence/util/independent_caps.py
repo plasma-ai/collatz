@@ -1,7 +1,7 @@
-"""2.1  RESOLVE's independent verifier of the deviation-gap fence constants.
+"""Independent verifier of the deviation-gap fence constants.
 
-Written from this seat's own derivation, sharing no code with either
-gap_bound.py version.  Pure integer arithmetic: no Fraction, no float, no log.
+Uses a derivation and implementation independent of gap_bound.py.  Pure integer
+arithmetic: no Fraction, no float, no log.
 
 Derivation being checked (walked by hand first):
   - Syracuse odd-to-odd: x -> (3x+1)/2^a, a = v_2(3x+1).  Letters a_i.
@@ -164,10 +164,19 @@ for n in range(3, 200000, 2):
             m += 1
             s = i + 1
             x_true = xs[i + 1]
-            if x_true * 2 ** (s + m) >= 3 ** s * (n + 2 ** m) + 2 ** (s + m):
+            if x_true * 2 ** (s + m) >= 3 ** s * (n + 2 ** m):
                 bad.append((n, s, m))
 check("4b  the rigorous closed form x_{s+1} < 3^s (n + 2^m)/2^{s+m} never fails"
       " on the same sweep", not bad, "odd n < 2e5, first 40 letters")
+
+# A planted value which violates the displayed strict bound but passed the
+# predecessor's denominator-shifted guard.
+control_lhs = 9 * 2 ** (3 + 1)
+control_rhs = 3 ** 3 * (3 + 2 ** 1)
+check("4c  planted strict-bound violation flips the repaired predicate",
+      control_lhs >= control_rhs
+      and not (control_lhs >= control_rhs + 2 ** (3 + 1)),
+      f"lhs={control_lhs}, exact_rhs={control_rhs}, stale_rhs={control_rhs + 16}")
 
 print()
 if all(checks):

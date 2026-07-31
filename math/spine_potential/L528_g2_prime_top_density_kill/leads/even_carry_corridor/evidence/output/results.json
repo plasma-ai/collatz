@@ -1,0 +1,217 @@
+{
+  "actual_orbits": [
+    {
+      "band_counts": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cap_checks": 71,
+      "completed_dips": 16,
+      "dip_checks": 16,
+      "even_steps": 29,
+      "identity_checks": 71,
+      "log2_Q_final": 1.2091825483749967,
+      "logQ_over_band_reciprocal_sum": {
+        "0": 18.353393417739575,
+        "1": 21.506587871255228,
+        "2": 45.48817571838386
+      },
+      "seed": 27,
+      "steps": 70,
+      "stopped": "one"
+    },
+    {
+      "band_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 2
+      },
+      "cap_checks": 109,
+      "completed_dips": 24,
+      "dip_checks": 24,
+      "even_steps": 46,
+      "identity_checks": 109,
+      "log2_Q_final": 1.2728933366510018,
+      "logQ_over_band_reciprocal_sum": {
+        "0": 1109.0541513086512,
+        "1": 2217.2260001898494,
+        "2": 2112.873059180367
+      },
+      "seed": 703,
+      "steps": 108,
+      "stopped": "one"
+    },
+    {
+      "band_counts": {
+        "0": 6,
+        "1": 4,
+        "2": 2
+      },
+      "cap_checks": 195,
+      "completed_dips": 43,
+      "dip_checks": 43,
+      "even_steps": 81,
+      "identity_checks": 195,
+      "log2_Q_final": 1.1987977003682668,
+      "logQ_over_band_reciprocal_sum": {
+        "0": 4794.222919188577,
+        "1": 13720.458100227588,
+        "2": 68138.0067659944
+      },
+      "seed": 26623,
+      "steps": 194,
+      "stopped": "one"
+    },
+    {
+      "band_counts": {
+        "0": 6,
+        "1": 3,
+        "2": 9
+      },
+      "cap_checks": 222,
+      "completed_dips": 52,
+      "dip_checks": 52,
+      "even_steps": 92,
+      "identity_checks": 222,
+      "log2_Q_final": 1.3066671445881588,
+      "logQ_over_band_reciprocal_sum": {
+        "0": 15392.834785024646,
+        "1": 77168.78499344394,
+        "2": 43080.289125793046
+      },
+      "seed": 77031,
+      "steps": 221,
+      "stopped": "one"
+    },
+    {
+      "band_counts": {
+        "0": 5,
+        "1": 11,
+        "2": 7
+      },
+      "cap_checks": 330,
+      "completed_dips": 80,
+      "dip_checks": 80,
+      "even_steps": 134,
+      "identity_checks": 330,
+      "log2_Q_final": 1.2560660007333146,
+      "logQ_over_band_reciprocal_sum": {
+        "0": 210718.1312728143,
+        "1": 184292.04330251334,
+        "2": 546297.6550637778
+      },
+      "seed": 837799,
+      "steps": 329,
+      "stopped": "one"
+    }
+  ],
+  "arithmetic": "exact Python int/Fraction; float only for displayed logs/ratios",
+  "assertions": {
+    "all_actual_reached_one_before_cap": true,
+    "all_dip_checks_green": true,
+    "all_identity_and_cap_checks_nonempty": true,
+    "both_mutations_fired": true,
+    "synthetic_dips_green": true
+  },
+  "bounds": {
+    "actual_max_steps": 5000,
+    "mechanical_N": 4096,
+    "seeds": [
+      27,
+      703,
+      26623,
+      77031,
+      837799
+    ]
+  },
+  "elapsed_seconds": 0.14445629200781696,
+  "mutations": {
+    "drop_CT": {
+      "Q_stayed_one": true,
+      "U_grew": true,
+      "all_odd_steps": 64
+    },
+    "drop_distinctness": {
+      "Q_squared_gt_2E_plus_1": true,
+      "repeated_even_value": 2,
+      "repetitions": 8
+    }
+  },
+  "passed": true,
+  "probe": "even_carry_corridor",
+  "synthetic_CT": {
+    "N": 4096,
+    "O": 2584,
+    "checkpoints": [
+      {
+        "N": 16,
+        "O": 10,
+        "U_gt_1": true,
+        "even_letters": 6,
+        "log2_Q": 0.09968211398006462
+      },
+      {
+        "N": 32,
+        "O": 20,
+        "U_gt_1": true,
+        "even_letters": 12,
+        "log2_Q": 0.19634072066145958
+      },
+      {
+        "N": 64,
+        "O": 40,
+        "U_gt_1": true,
+        "even_letters": 24,
+        "log2_Q": 0.3697902770234268
+      },
+      {
+        "N": 128,
+        "O": 80,
+        "U_gt_1": true,
+        "even_letters": 48,
+        "log2_Q": 0.6669367739317371
+      },
+      {
+        "N": 256,
+        "O": 161,
+        "U_gt_1": true,
+        "even_letters": 95,
+        "log2_Q": 1.112583953276875
+      },
+      {
+        "N": 512,
+        "O": 323,
+        "U_gt_1": true,
+        "even_letters": 189,
+        "log2_Q": 1.7250970129719354
+      },
+      {
+        "N": 1024,
+        "O": 646,
+        "U_gt_1": true,
+        "even_letters": 378,
+        "log2_Q": 2.489091240667858
+      },
+      {
+        "N": 2048,
+        "O": 1292,
+        "U_gt_1": true,
+        "even_letters": 756,
+        "log2_Q": 3.355093132925748
+      },
+      {
+        "N": 4096,
+        "O": 2584,
+        "U_gt_1": true,
+        "even_letters": 1512,
+        "log2_Q": 4.282900827214287
+      }
+    ],
+    "completed_dips": 1512,
+    "dip_checks": 1512,
+    "even_letters": 1512,
+    "infinitary_argument": "If Q<=M, then U=U0*A*Q<=U0*M because A<=1. Every one of the infinitely many even letters multiplies Q by at least 1+1/(U0*M), contradiction. Hence Q->infinity; A>1/3 then gives U->infinity.",
+    "log2_Q_final": 4.282900827214287
+  }
+}

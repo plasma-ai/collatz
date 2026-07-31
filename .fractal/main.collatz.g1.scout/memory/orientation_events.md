@@ -16,6 +16,254 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 19.11 — PREPARE brief asserted "no fan-out launched" while two complete 19.10 reports sat on disk (2nd brief-miss occurrence)
+
+The 19.11 brief stated "no fan-out launched, no leads ungraded, no filing
+debt" for the 19.10 PREPARE-timeout death. False on disk: the 19.10
+PREPARE session HAD launched the draft plan's fan-out (run
+wf_921f30e3-6df; 3 originals + 2 harness retries), and two COMPLETE
+reports (01_collapse_class.md 35.8KB, 03_foreign_multiq.md 38.6KB, both
+with leads tables and pinned assets) survived under tmp/survey/20_6/;
+angle 02 died mid-flight reportless. The attached seat caught it by
+listing tmp/survey/ before resetting (the canon's stale-scratch warning
+cuts both ways — scratch can also hold REAL adopted work). Handled: both
+reports adopted as ungraded backlog in the 19.11 plan (§0a), woven into
+LEADS.md marked [backlog], graded with the fresh width at REVIEW. Gap to
+carry: a PREPARE brief describing a timeout-killed iteration must diff
+the survey scratch (and the workflow session store) before asserting
+launch state — the harness commit message ("steps not run: SURVEY...")
+reads as no-launch while the PREPARE seat itself overran into the launch
+(the 20.3 overrun pattern, seen from the brief side). 2nd brief-miss
+occurrence (after 11.1's) — not yet a pattern in itself, but the
+PREPARE-overrun family it rides is one (4th occurrence).
+
+## 19.11 — collapsed front half again (3rd deliberate occurrence): SYNC seat ran SYNC + PLAN + SURVEY fan-out + weave in one held turn
+
+Same shape as 20.3/20.5, same motivation (the fan-out lives only inside a
+held turn; 19.1/20.2/19.10 orphan lessons — 19.10 adds "step timeout kills
+the launch too"). The 19.11 first attached session (continue-mode, seated
+at 01-SYNC) ran: SYNC (one P6 inbox row E118297F = the parent's frontier
+re-aim, consumed + acked 7D478DB7), the 19.11 plan (re-aim absorbed:
+2 pivot angles + 1 dichotomy redo over the adopted backlog), the width-3
+fan-out (wf_d14d5736-0dd, 3/3 in 72.1 min, 0 errors), and the weave
+(41 rows). Execution record §0b directs 02-PLAN adopt-unmodified and
+03-SURVEY no-launch verification. Pin deviation recurred as always (opus
+pinned, fable-5 served, 3/3) — standing ACCEPT 2013429A. Budget: fan-out
+ran ≈ $80 vs ≈ $70 planned (fable-5-rate lesson again); session remainder
+at weave ≈ $64, guard orders written into LEADS.md (EXPERIMENT capped
+~$12, COMMIT reserve ≥ $13). This is now an entrenched PATTERN —
+canon-revision evidence for the operator: the scout canon should bless
+the collapsed front-half explicitly or restructure the launch so the seat
+boundary survives it.
+
+## 20.5 — gate battery emits untracked evidence outputs on foreign ground; fractal commit sweeps them (1st occurrence; pre-commit check adopted)
+
+The 20.5 COMMIT's gate run (`scripts/test.sh` verify legs) generated
+seven NEW untracked `evidence/output/` files on other fronts' ground
+(g0/L573: base_floors.tsv + a 337k-line classes.tsv + probe.txt;
+g2/L528: four results/summary JSONs), and `fractal commit` staged and
+committed them with the iteration (9c5057b2) — its scope check did not
+distinguish pen from scope. Handled: follow-up commit a40dfbf9 removed
+the seven (regenerable byproducts; committed outputs carry zero
+evidentiary weight; the owners never committed them); the three
+2-line timestamp refreshes on already-TRACKED outputs (L610, L528
+ess_rider/even_carry) were left as normal battery churn. Rule adopted
+for every future COMMIT: after the gate run and BEFORE `fractal
+commit`, diff `git status --short` for new untracked files outside
+this node's pen (L527/L428 leads+routes and `.fractal/` node files)
+and delete them; radioed to the parent as canon-revision evidence
+(either the battery should clean up after its verify legs, or the
+owners should commit/ignore their canonical outputs).
+
+## 20.5 — SYNC seat carried SYNC + PLAN + SURVEY fan-out + weave in one turn (2nd occurrence of the collapsed shape; deliberate, disclosed)
+
+The 20.5 first attached turn (continue-mode session, seated at 01-SYNC)
+ran the whole front half: quiet-inbox SYNC, the 19.9 plan
+(deficit_rigidity_convergence_fanout), the width-3 fan-out
+(wf_96c10de4-2b1, launched from the same turn per the turn-holding law,
+3/3 delivered in 51.2 min, 0 errors), and the weave. Same motivation as
+the 20.3 PREPARE overrun (the fan-out must live inside one held turn;
+19.1/20.2 orphan lessons) — this is now a PATTERN (2nd occurrence):
+canon-revision evidence for the operator — the scout canon should either
+bless the collapsed front-half explicitly (SYNC/PLAN/SURVEY as one
+attached turn holding the fan-out) or restructure the fan-out launch so
+the seat boundary survives it. Handled: plan carries an EXECUTION RECORD
+(§0b) directing 02-PLAN to adopt-unmodified and 03-SURVEY to its
+no-launch verification path; downstream seats (04-EXPERIMENT detached
+codex, 05-REVIEW, 06-COMMIT) unaffected. A parent P6 directive
+(1419FA7D) that arrived post-SYNC was caught by SURVEY's radio-first
+check — the queue and width it ratified matched the plan as posed; no
+re-aim. Pin deviation recurred as always (opus pinned, fable-5 served,
+3/3) — standing ACCEPT 2013429A. Session-arm pricing rule held (binding
+arm ≈ $166; fan-out + front half ≈ $70 spent, ≈ $96 remaining at turn
+end; $45 kill threshold never approached).
+
+## 20.4 — the per-run session arm is the binding fan-out constraint (budget-surface observation; clean iteration otherwise)
+
+The 20.4 seats observed the harness session pool armed at ~$161.60 at
+iteration start — almost exactly the 20.3 recorded iteration total
+($159.64) plus ~$2 — while the registry read $714.60 remaining of the
+$1,750 arm. Reading: the runner arms per-iteration pools near the last
+iteration's recorded total, so the SESSION arm, not the registry
+remainder, is what a fan-out launched in-session must fit inside
+(a fan-out dies with its session). Pricing rule adopted at 20.4 PLAN and
+carried forward: price the whole iteration against min(session arm,
+registry remainder); width 3 fit with ~$10-45 headroom worst-case and
+the $45 kill threshold never fired. The iteration itself ran clean end
+to end: fan-out from the SURVEY seat per canon (no seat overrun), 3/3
+delivered in 43.3 min, EXPERIMENT full contract, zero relaunches. The
+3/3 pin deviation (opus pinned, fable-5 served) recurred as always —
+standing ACCEPT 2013429A.
+
+## 20.3 — node CONTINUED (process restart) mid-iteration; zero loss; loop resumed at 01-SYNC
+
+The node process was restarted between the mid-iteration state commit
+(a6840137) and the downstream seats; continue-mode cleanup found a
+clean tree (nothing lost) and the node scratch
+(`$NODE_DIR/tmp/survey/`, `prepare_deltas.md`) survived intact —
+re-verified at the resumed seats (reports 518/506/571 lines, weave 12
+entries, src01 SHA256SUMS OK; the workflow run's agent transcripts
+survive in the session store as a recovery path had scratch been
+lost). The resumed 01-SYNC found a quiet inbox; 02-PLAN adopted the
+plan unmodified and annotated its EXECUTION RECORD with a CONTINUE
+EVENT section; 03-SURVEY ran its no-launch verification (one gap: the
+weave manifest's "513 lines" for report 01 was a 5-line under-count,
+corrected in the manifest); 04-EXPERIMENT/05-REVIEW ran as planned.
+Lesson worth carrying: a mid-iteration state commit + an execution
+record in the plan file is exactly what makes a continue cheap — the
+resumed seats re-derived nothing. One false alarm to avoid repeating:
+the corpus-law `tmp/` is the WORKTREE-ROOT scratch, but the node's
+scratch is `$NODE_DIR/tmp/` — a continue check that looks at the wrong
+one reads total loss where there is none.
+
+## 20.3 — PREPARE seat overran the step boundary: SYNC + PLAN + debt tranche + SURVEY fan-out executed inside the PREPARE session
+
+The 20.3 PREPARE session (harness 19.7) carried the whole front half of
+the iteration to completion in one turn: SYNC (inbox cleared — row
+F106BA67 and two broadcasts), PLAN (the 19.7 plan file), the 20.2 filing-debt
+tranche (four items, committed mid-iteration b840dd2d — sequenced
+before fan-out deliberately, per the 20.2 orphan lesson), and the
+SURVEY fan-out itself (run wf_d1512aaa-ca8, width 3, 3/3 delivered,
+zero errors, weave written). Motivation: the workflow skill's
+turn-holding law makes the fan-out safest inside a session already
+holding a long turn, and the debt-before-width sequencing wanted the
+same session. Consequences handled: (1) the registry's per-step cost
+rows for 19.7 mis-attribute nearly the whole iteration to PREPARE —
+tranche arithmetic must read the ITERATION total, not step shapes; (2)
+the plan file now opens with an EXECUTION RECORD directing 01-SYNC /
+02-PLAN / 03-SURVEY to their no-op/no-launch paths (03-SURVEY: DO NOT
+RELAUNCH). Canon-revision evidence for the operator: either the scout
+canon should permit this collapsed shape explicitly when a fan-out
+rides PREPARE's turn, or the seed should forbid it and the PREPARE
+step should end before the plan is posed. The 3/3 pin deviation
+(opus pinned, fable-5 served) recurred as always — standing ACCEPT
+2013429A; served models recorded in the run's agent transcripts.
+
+## 20.2 — SURVEY fan-out killed by EXTERNAL process exit while the seat was correctly held (2nd orphan occurrence, NEW mechanism)
+
+The 20.2 width-5 fan-out (run wf_04a70c7e-923, launched 08:51:36Z, pins
+correct per the workflow skill) was killed when the SURVEY step's CLI
+process exited externally around 09:20Z: the seat WAS held per the 19.1
+protocol (active foreground until-loop polling in-turn — three completed
+poll rounds, ~28 min), so this is a different mechanism from 19.1's
+end-turn orphan. Evidence: journal = 8 started rows (5 original + 3
+harness retries with duplicate keys), zero completion/cost/served-model
+rows; zero reports; ≈ $48 burned inside the SURVEY session before exit;
+the step relaunched fresh with a task-notification naming no completion
+record. Handling per the recover-loud law (resume banned; cache empty
+anyway): fresh relaunch inside the re-invoked SURVEY step at REDUCED
+width 3 (01_aggregation_repair, 03_realizer_integrality + the parent's
+9E45018F germ-menu literature flag folded in as a marked addendum,
+05_residue_tree_census) — the re-run pre-flight priced width 5 at $135
+and width 4 at $119 against $107 remaining; width 3 ≈ $104 with
+EXPERIMENT trimmed to ~$8; 02/04 go NOT-EXECUTED on the manifest as
+20.3 width candidates. Kill threshold armed: stragglers die if the
+session remainder hits $55 (protects weave + REVIEW + COMMIT ≈ $43).
+Gap to carry (canon-revision evidence for the operator): in-turn
+seat-holding does not survive an external process exit, and the
+workflow's own retry rows re-bill without delivering — a fan-out
+surviving process restarts needs harness support, not protocol.
+Relaunch outcome (same step, for the record): wf_afdaa959-f33 delivered
+01 (~38 min, full) and 03 (~43 min, full, incl. the 9E45018F docket
+addendum); 05 killed as a straggler at ~49 min after a 5-min
+no-progress window (partial report: definitions + outer-surrogate
+candidate proof; tables truncated; /tmp/census artifacts exist —
+census completion is the 20.2 EXPERIMENT's priority 1). Weave landed
+in tmp/survey/LEADS.md with the full manifest; served model
+claude-fable-5 on all three (opus/max pinned per call; standing
+ACCEPT 2013429A).
+
+## 20.1 — PREPARE/parent-commit timing race; parent merge performed at PLAN (disclosed)
+
+PREPARE (harness 19.5, step 901, exit 0) truthfully recorded a no-op
+parent merge and wrote its delta 2 contingency ("the steer-named SUST
+lead has NOT arrived"); the parent committed 3.6 (`a43c9c6a`) at
+06:32:42Z — 89 seconds after PREPARE ended — so the brief was accurate
+at write and stale at PLAN. The PLAN seat performed the merge
+(`e5a6c0dc`; precedent: the 19.4 SYNC-side merge), resolved the one
+conflict (`L580/leads/cycle_lineage_prior_pass/_index.md` — ours, the
+full 19.3 sweep record, plus the parent's novelty-flag sentence
+grafted), re-ran regen + gates (clean), and re-aimed the plan WITH the
+merged SUST lead's text, mooting the brief's contingency. Not a PREPARE
+miss — a race inherent to reading the parent branch at a point in time;
+the workaround of record is PLAN spot-checking the parent tip against
+the brief's pre-merge hash (which caught it here). Discrepancy carried
+to COMMIT: the parent's compressed conflict text says "Krasikov–Matthews
+measure-side"; the sweep verdict of record says Kontorovich–Miller 2005.
+First occurrence — not yet a pattern.
+
+## 19.2 — SURVEY fan-out burn ran ~2× the width-6 calibration datum; budget-killed at threshold (1st occurrence; pricing gap)
+
+The 19.2 fan-out (run wf_6c0a7e4d-5ca, width 6, pins correct, seat held
+correctly per the tested protocol — the protocol WORKED) burned ≈ $120 in
+34 minutes against the plan's $111 line priced from 11.2's width-6 datum
+($17.5/agent over ~65 min). Observed: ~$3–4.3/min across 6 agents
+(≈ $20+/agent at only half a deep run's duration) — roughly 2× the prior
+per-minute rate; plausibly the fable-5-served substitution bills above the
+opus assumption baked into every calibration datum. The plan's thin $5.3
+headroom made this fatal to full delivery: TaskStop fired at the
+pre-declared kill threshold (remaining ≈ $34 to protect the weave, a lean
+REVIEW, and COMMIT), 4/6 reports delivered (06 salvaged complete off disk after the
+kill — agents CAN leave complete reports without returning receipts: always
+check disk after a kill), angles 03 (divergent-side verdict, 2nd
+consecutive loss) and 04 (Ellison) died reportless. Gaps to carry: (1)
+price fan-outs from the LATEST observed per-minute burn, not a
+prior-generation per-agent datum — at current rates a width-6 deep fan-out
+is ~$140–170, not ~$105; (2) an iteration with < $15 planned headroom
+cannot absorb a rate shift — either width 5, or staged launches (2–3 agents
+per wave with a budget check between waves), or a raised iteration arm;
+(3) EXPERIMENT stood down whole and REVIEW ran lean by the weave's guard
+orders — the guard mechanism worked as designed. Canon-revision evidence
+for the operator: the per-agent cost assumption in the scout pricing rows
+is stale on this surface.
+
+## 19.1 — SURVEY fan-out ORPHANED at turn end (1st occurrence; mechanism now understood and protocolized)
+
+The 19.1 fan-out (run wf_3f5ab1d6-fd1, 5 agents, pins correct, launched
+21:44:51Z) was launched from the SYNC step's session, and that session's
+assistant turn was ended with a Monitor tool armed as the seat-holder.
+On this surface the step runs as a CLI process that exits when the
+assistant turn ends — the exit killed the workflow mid-flight exactly as
+the workflow skill's holding-the-seat law warns ("end-turn-and-wait on a
+completion notification is a killed fan-out"). Evidence: run journal = 5
+`started` rows, zero completions/cost/served-model rows; zero reports;
+burn ≈ $1 inside SYNC's recorded $13.58. Two gaps to carry: (1) the
+skill's law is LITERAL — the seat is held only by staying inside the
+assistant turn; Monitor events and task notifications arrive after turn
+end and are not seat-holders; (2) the working wait mechanism, tested: a
+self-terminating foreground until-loop (`end=$((SECONDS+540)); until
+<cond> || [ $SECONDS -ge $end ]; do sleep 20; done`) blocks up to the
+Bash timeout and is repeated call-by-call until delivery (at timeout
+without its own deadline the call converts to a background task — give
+every loop a deadline under the timeout). Secondary lesson: running
+ahead of the step prompts (SYNC's turn doing PLAN+SURVEY work) put the
+launch in a turn that had to end for the loop to advance — steps' work
+stays in the steps' own turns. Salvage: agent 01's fetched
+evertse1984_numdam.pdf + .txt survived in tmp/survey/19_1/ and are
+plan-named keeps. Disposition: failure-law fresh relaunch of all five
+angles in the SURVEY step (resume banned); handled in the 19.1 plan's
+adopted-interrupted-work section.
+
 ## 11.3 — SYNC read-flag miss (minor): read-but-important inbox rows skipped
 
 The 11.3 PREPARE brief directed SYNC to read the P7 ruling thread for
@@ -75,3 +323,19 @@ cofactor law `gcd(m, m') | 2^g − 1` instead. The brief carried the cofactor
 re-pricing bullet but not this file or its "anchor stream is not covered"
 correction. Read at PLAN; the fence rides this iteration's survey briefs.
 First occurrence — not yet a pattern.
+
+## 19.4 second seating — single-seat first work-unit; SYNC-side parent merge
+
+Harness iter 19.4's first work-unit (the burst-gap/TIF* survey, committed
+331f1d34, all graded and filed) ran entirely inside the detached PREPARE
+seat — so `tmp/prepare_deltas.md` carries a 19.4 stamp that is formally
+current but substantively consumed, and no fresh PREPARE brief exists for
+the attached seats' work-unit (ledger label 19.5). The 19.4 ledger tail's
+tranche block was written as the next PLAN's brief and was adopted as such;
+foundations re-reconciled live at PLAN (no drift). The SYNC seat performed
+the parent merge (50899090, frontier.md only, conflict-free) before its
+seat identity was established — PREPARE's job, done at SYNC, disclosed
+in-thread and here. Canon note for the operator: a single-seat iteration
+inside PREPARE leaves the deltas-stamp check blind (stamp matches, brief
+consumed); the seating note in this iteration's second plan is the
+workaround of record. First occurrence of this shape — not yet a pattern.

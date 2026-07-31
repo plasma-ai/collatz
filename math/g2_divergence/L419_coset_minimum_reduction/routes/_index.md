@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-29T17:27:51Z
+updated: 2026-07-30T13:27:09Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes
@@ -27,13 +27,22 @@ coset minimum. The A,K <= 8 survival is small-sample (few minima
 clear D/(8I) there at all). Brick: the probe's exact witnesses.
 Reopening condition on the card.
 
-[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|transport_window_induction/]]:
-Open route: the transport-recursion induction in its general form -- an exact
-descent identity moves offset-windowed coset minima between consecutive rungs
-with explicit affine loss, and elementary anchored-window floors supply the
-unconditional base, so fixed-window-all-rungs collapses to one finite certified
-computation plus the generic-offset residue. Tier-0 lead material; nothing here
-is a claim of record.
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index|transport_window_induction/]]: Open route: the strengthened (beta-general, canonical-range)
+transport lemma moves offset-windowed coset data between
+consecutive rungs with exact drift and asymmetric loss -- a
+strictly one-step mechanism (anti-telescope: the guarded
+same-offset recursion has depth one) whose floor has ceiling
+D_k/D_{k-1} (denominator rigidity); the scalar (beta-erased)
+forms are dead by exact bricks; sign, beta, and phase transport
+in closed form; the consumer attachment owes five separate
+clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
+POSITION/COHERENCE). The drifted-family identification is exact
+(fan modes, ladder-exponent drifts, no certificate input); its
+missing quantitative input IS L568's (MISSING) windowed coset
+minimum at the predecessor conductor (the 3-power twist removes
+the discrete log); four workshop scalar interfaces are dead by
+exact witnesses.
+Tier-0 lead material; nothing here is a claim of record.
 
 ***
 

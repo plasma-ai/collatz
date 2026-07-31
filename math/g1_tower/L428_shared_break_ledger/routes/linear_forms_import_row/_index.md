@@ -11,18 +11,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T19:00:00Z
-updated: 2026-07-29T20:17:48Z
+updated: 2026-07-30T02:57:02Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row
 
 [[g1_tower/L428_shared_break_ledger/routes/_index|..]]
 
-[[g1_tower/L428_shared_break_ledger/routes/linear_forms_import_row/evidence/_index|evidence/]]: Runnable exact-arithmetic checks for the id-free linear-forms
-import draft: source digests, specialization constants, certified
-near-convergent brackets, degeneracies, and planted false bounds.
-
 ***
+
+Minted as L591 — see math/g1_tower/L591_linear_forms_import_row/.
 
 **Standing: card-ready tier-0 draft; no claim id has been minted.**  The
 three imported theorems below are consumed as published.  The
@@ -325,10 +323,10 @@ which is bounded by (C.1) for the independent pair
    independence.  The dependent rational face is not discarded:
    (C.3), or its signed LTE analogue, evaluates it exactly.
 5. **Fixed type.**  In (I.5), `c > 0` makes the form in (I.6)
-   strictly positive.  If `c = 0`, the form vanishes exactly when the
-   fixed ratio is a `2,3`-power ratio and an infinite affine family
-   can occur; that case is outside the positive Mersenne-carry type
-   used by L579(i).
+   strictly positive.  If `c = 0`, the form can vanish at the matching
+   `⟨2,3⟩`-ratio, but for fixed `(μ, μ')` there is at most one exponent
+   pair (no infinite family of vanishing exponent pairs exists); that
+   case is outside the positive Mersenne-carry type used by L579(i).
 
 The common Collatz sign-site is the `+1`: it creates the positive odd
 Mersenne carry `c'`, which makes the endpoint form nonzero.  No
@@ -337,10 +335,11 @@ off-fiber selection and no per-hop error accounting is used.
 ## Source pins and provenance
 
 The three source files are frozen with these exact pins (the manifest is
-committed at `evidence/assets/SHA256SUMS`; the frozen PDFs themselves ride
-the mint packet until the parent places them on the library shelf).
-`python3 evidence/main.py` always checks the committed manifest against
-the pins and runs every display/degeneracy/bracket check;
+committed at L591's `evidence/assets/SHA256SUMS` — see
+math/g1_tower/L591_linear_forms_import_row/evidence/; the frozen PDFs
+themselves ride the mint packet until the parent places them on the library
+shelf). `python3 main.py` from that directory always checks the committed
+manifest against the pins and runs every display/degeneracy/bracket check;
 `--frozen <dir>` additionally verifies the source bytes:
 
 ```

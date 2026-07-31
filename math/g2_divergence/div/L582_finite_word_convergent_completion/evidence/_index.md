@@ -45,6 +45,15 @@ two `[PASS]` lines and `all L582 checks passed` = green.
   fence construction's own prefix scale): 2^{2·3^{O-1}} ≡ 1 and both
   maximal proper-divisor powers (3^{O-1} and 2·3^{O-2}) miss 1,
   mod 3^O.
+- **Independent verify leg (non-author, preserved runnable):**
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l582/verify_l582.py`
+  (rerun recipe in the adjacent `README.md`; exact witness table
+  `completion_table.jsonl`) — verdict refutation-failed on the whole
+  statement over a structurally disjoint harness (residue-first
+  parity-cylinder enumeration, BSGS discrete logs, closed-form D3-tail
+  maximum; 2,036 nonzero words through length 10, including the D3/pd
+  clause (iv) surface `main.py` leaves unexercised); steward report:
+  `.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (Lot 5).
 
 **Corroboration during authoring** (independent implementations, not
 committed here): 1,013 completions materialised through length 9

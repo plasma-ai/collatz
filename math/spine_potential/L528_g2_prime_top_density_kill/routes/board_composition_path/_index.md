@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-07-29T12:30:53Z
+updated: 2026-07-30T05:05:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path
@@ -33,8 +33,32 @@ the H2-scoped weakening). Adoption and ranking are the owning front's;
 this map ranks as the front's second live map, complementary to the direct
 DIV-face kill (`div_face_direct_kill`, the map of record) — the two share
 the CARRY face as their common hard core and differ on the DIV side (FLOOR
-here, at a strictly higher price than the target needs; the H2-spending
-strict candidate there).
+here; the H2-spending strict candidate there).
+
+**Two-lane wedge, adjudicated; and the post-FLOOR convergence.** The
+standing ranking question (the two maps named different last DIV objects)
+is settled: `div_face_direct_kill` stays the map of record, on hypothesis
+economy — its DIV side never priced FLOOR — and this map ranks second, not
+as a loser but as the value-side supply chain. Post-FLOOR the discriminating
+fact is moot in substance: FLOOR is minted
+([[spine_potential/L683_garcia_tal_floor/_index|L683]], tier 1), this map's
+DIV half is bought at corpus price, and BOTH maps converge on the same
+single residual — the CARRY face, PF-H2-minus on the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]]
+lead. This map's board composition (the g1–g9 gap chain below) is the
+standing inventory of value-side mechanisms that residual can consume.
+
+**The recomposed board composite (spine dependency list).** The board rows'
+honest conditional recomposition — the strongest composite the tree
+warrants, every unwarranted clause converted to a named hypothesis, twin
+and ghost answered, separator pricing stated — is graded at
+conditional/candidate-proof rung, with its consistency layer independently
+witnessed twice (a full verification pass and a second disjoint
+re-implementation at a later resolution seat). Its hypothesis normal form
+IS this spine's dependency list: the composite stands exactly on the
+re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
+their pages) plus the tier-1 band it cites; nothing in it leans on a
+refuted-as-stated clause.
 
 An end-to-end map on the G2' kill per the map form of `wiki/anatomy.md`; the
 map asserts navigation, never standing, and its composed warrant prices the
@@ -152,10 +176,21 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
     SAT — by the SAT ⊆ H2 clause held at entry 4, at either scoping.
 16. **HELD — L567 + L568 (tier 0), the funnel identification and the
     coset-minimum reduction.** Scope carried: identification is naming, no
-    bound anywhere; windowed table author-recorded; the 13-recurrence is
-    data, dying at the (149,94) rung.
+    bound anywhere; the windowed table now carries an independent
+    recomputation leg (`windowed_table_pass`, ruled reading on the door);
+    the 13-recurrence is data, dying at the (149,94) rung.
 17. **GAP g8 — the windowed coset-minimum bound (owner: L568's
-    `windowed_minimum_bound` door).** The widest gap. The H2-scoped
+    `windowed_minimum_bound` door).** The widest gap. Re-price record:
+    the quantified object is now RULED (the windowed_table_pass door's
+    pinned reading) and the rung-to-rung transfer structure is MEASURED
+    (the `rung_transfer_break` lead on L568: the probe family is
+    exhausted — the full-period law loses exactly the integer lift of
+    the transported carry, the natural repairs are circular by exact
+    identity, and the pinned-window membership interface is 0-hit dead
+    at two rungs; the surviving interface is the dominance form, a
+    position species at O(log D) offsets). The three-sided re-price of
+    this gap is sequenced behind the successor pose that structure
+    forces; no margin is spent on g8 until then. The H2-scoped
     weakening is legitimate for this target by entry 4's held seam: a pd
     time of depth
     ≤ V forces v2(T^{k+j}(n)+1) ≤ V + (2/3)j for all j ≥ 0 (from D3's max
