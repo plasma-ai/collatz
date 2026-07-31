@@ -78,6 +78,7 @@
   "Collatz.SpinePotential.L527_G1TowerKill.Statement",
   "Collatz.SpinePotential.L528_G2PrimeTopDensityKill.Statement",
   "Collatz.SpinePotential.L529_NoDivergentOrbit.Statement",
+  "Collatz.SpinePotential.L690_KeyholeLadderRigidity.KeyholeRigidityCore",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Fidelity",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Proof",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Statement",
