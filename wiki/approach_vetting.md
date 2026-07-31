@@ -144,10 +144,11 @@ bookkeeping cannot consume the defect Delta. Check (one-sided): if a proposed
 cycle-side instrument's deciding quantity has S-degree \<= 1 in the carries, it
 is PRE-KILLED — the collapse identity reduces it to endpoint data that every
 candidate already satisfies; otherwise the test is silent (degree >= 2
-instruments are not cleared, only not killed). Carried by the carry-collapse
-wall package on the corner_window door
-([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]],
-candidate rung). Calibration: validated four-for-four on that door's recorded
+instruments are not cleared, only not killed). Carrying record: the
+carry_collapse evidence page under the corner_window door on the G0 corner
+shell, at
+`math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/carry_collapse`
+(candidate rung). Calibration: validated four-for-four on that door's recorded
 dead ends — each prior dead-end instrument would have been killed at plan time
 by this test, before its profiles were built.
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T10:51:22Z
+updated: 2026-07-31T11:05:28Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,28 @@ Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
 deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
+
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
+anchor of every positive realized orbit obeys
+2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+Consequences: the 14/41 depth strip, the conductor-floor firing
+region, and every effective-irrationality-measure face for log2 3 are
+EMPTY at late times on a realized orbit, each inside an explicit
+O = O(log M) opening window; the clearance carries the cap
+Q_r <= 5(log2 3 - 1)O_r + 5 log2(M+1). Its product is the executable
+SUBSUMPTION TEST: a decision procedure that returns, for any
+upward-closed depth-demand region, the exact O-window in which the
+region can live at all. Scope stated loud: a fixed-orbit tail
+instrument (L600 route-(ii)), never a word-side one.
+
+[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/_index|clearance_carry_transport_obstruction/]]: Obstruction record: the exact lift-aware transport of the canonical
+carry residue across an anchor hop; its zero-tape specialization is
+exactly THEOREM U (circularity isolated). The conductor-headroom
+transport allows at most one late 14/41 depth-strip anchor — a
+verdict the free zone subsumes on the residual class. On the
+supercritical face L328 is quantitatively silent and the size floor
+has exponential room; the remaining object: correlating past carry
+residue with future-facing clearance.
 
 [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall/]]: The clearance-conditioned post-tape wall (candidate proof; tier 0):
 for every clearance threshold V, DIV-gauge threshold W, block length
@@ -132,9 +154,10 @@ rank-1 door (candidate proof; tier 0). (W1, cited from L601, never
 re-proved): some integer realizes w iff (R_N) is bounded iff
 nu(w) in Z>=0, so R_N -> infinity IS the target -- a demand law phrased
 as unbounded cylinder supply is never a reduction. (W2): a realizer M
-gives K(w|N) <= log2(M+1) + a log2 N, so every realizable word is
-computable with effective dimension 0 -- the dimension criterion is
-VACUOUS on L527's candidate set. (W3, the wall): L614's saturation word
+gives K(w|N) <= log2(M+1) + a log2 N + a (the constant absorbs into
+a log2 N for N >= 2), so every realizable word is computable with
+effective dimension 0 -- the dimension criterion is VACUOUS on L527's
+candidate set. (W3, the wall): L614's saturation word
 w* = 1^{d_0} 0 1^{d_0+1} 0 ... is a COMPUTABLE member of the fence's
 residual cell C_res (decreasing scores, growing clearances, DIV*,
 quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with
@@ -420,6 +443,25 @@ universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
 
+[[spine_potential/L527_g1_tower_kill/leads/reformulation_quarry_census/_index|reformulation_quarry_census/]]: The graded census of foreign reformulation candidates for the tower
+kill: what each printed problem family offers, why it does or does
+not transport, and the standing empties -- the Erdos-ternary
+difficulty bar, the conjugacy inventory pinned to primaries, the
+Furstenberg times-2-times-3 category void on Z_2 with its exact
+reopening condition (confirmed unfilled), the wrong-completion
+genres, and the re-confirmed absence of any foreign clause-(ii)
+supplier.
+
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
+exact witnesses settle every threshold through 25; K-path turns a
+safe rooted reverse path below 2^h into two post-tape compliant pd
+anchors; K-count gives the exact binomial count needed to force such
+a path.  The exit-register, ternary-digit-loss, and one-sided
+saturation obstructions pin the missing guarded three-lift theorem,
+and the width identity with the freeze theorem re-poses it as a
+positive pass-density demand: the guarded rooted reverse tree
+provably freezes at the probed root.  Tier 0 throughout.
+
 [[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (charge factor complexity
 to K^A times log positional height at the appearance horizon times
 2^{plus-lift weight}). Dead on two grounds. (1) False as stated: for
@@ -546,6 +588,15 @@ predicate realizable; height budget H < D is the priced reopening).
 The band-run obstruction survives with its sheets re-attributed via
 the zero-run sign lemma, and the band-vacuity theorem reclassifies
 the band route as a restatement of L527 on the integer slice.
+
+[[spine_potential/L527_g1_tower_kill/leads/termination_certificate_reading/_index|termination_certificate_reading/]]: The rewriting reformulation read against the demand bar: Collatz is
+published as termination of a mixed binary-ternary rewriting system
+(Yolcu-Aaronson-Heule), a termination certificate is exactly a
+Psi-form supplier with the bar's two clauses fused, and their printed
+exclusion of the matrix-interpretation class is a foreign echo of the
+(ii)-failure ledger; the bridge obligation is presenting the residual
+cell as a rewriting restriction, which is likely not finitely
+presentable.
 
 [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
 demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
