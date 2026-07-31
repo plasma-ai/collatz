@@ -3081,3 +3081,42 @@ seat.
   legs; gates green; remainder = prior-iteration foreign legs, ran-list
   at `tmp/review/battery_136_1_ran.txt`) — next warm seat re-runs the
   remainder per the chunked-battery handoff.
+
+## 136.2 PREPARE census (2026-07-31)
+
+- **Order of acts held** (rules read, `fractal node list` read, PRE_MERGE
+  `1d48d5e0` recorded before any merge). **Parent merge CLEAN**
+  (`fcff2d58`, 4 commits): L683 GT-FLOOR **booked TIER 2** (second full
+  kernel triple; our L647 floor row strengthens), band_deficit_partition
+  lead filed on L528's ladder (root 138.1, tier 0, driver-based — no
+  battery leg), fence extremal below-clause repaired at the regrade
+  steward's exact i=58 finding (19/10 floor unaffected), ledger Position
+  rewritten (outage record; +9,000 L527 realization concentration
+  executing; registry meters reset — cumulative positions ride
+  memory/helm). Zero conflicts, none parked. **Zero eligible child
+  merges** (13 terminal, zero unmerged; verify_wave7 ACTIVE, $2.85 of
+  $150, untouched). Read-only gates ALL GREEN post-merge (ledger --check,
+  reflint, display-gate 0 offenders, three lints exit 0). Outbox note
+  `DA386577`.
+- **136.1 battery handoff EXECUTED at this seat:** artifacts survived in
+  the NODE tmp (the worktree-root `tmp/` never existed — different dir).
+  Touched-legs list recomputed vs merge-base `40822e1a`: 77 legs, same
+  scope; zero ran-list legs invalidated by the merge (file-by-file
+  check); kill-point leg re-included → **40-leg remainder relaunched
+  nohup-detached** (runner/lists/log under `tmp/review/`, marker
+  `battery_136_2.done`, ran-list `battery_136_2_ran.txt`; log verified
+  live; no `setsid` on this host). Marker handoff: GREEN → cumulative
+  77/77, fold + deposit sweep BY GIT-STATUS OUTPUT ONLY (sweep-scar
+  rule); FAILED → foreign-row red = waiver candidate (9519E785
+  precedent), our-page red = repair at the warmest seat.
+- **Verified:** the 136.1 countersign request WAS SENT (`21DF43D7`, prio
+  6 to root, in the sent log) — nothing owed on that thread. The 136.1
+  cadence re-anchor was executed at 136.1 PLAN §0 — no debt.
+- **Docket unchanged by the merge:** wave-7 verdicts inbound (four
+  first-cycle lots W/K/D/E); wave-8 pool (repaired BARRIER/STEPCL,
+  new-literals rule) behind it; queue oversupplied (scout hold sixteenth,
+  revisit THIS MANAGE). Watch SYNC for the root-side sturmian-corridor
+  L527 route (awaiting integration upstream — may route to us).
+- **Budget:** registry `fractal node cost remaining` $4,369; harness
+  session pool ≈ $4,117. PLAN prices against the LOWER reading (136.1
+  rule). verify_wave7 cap outstanding: $150 (marks $75/$112.50).
