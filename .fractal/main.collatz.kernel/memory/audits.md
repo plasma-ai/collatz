@@ -14,6 +14,74 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.3
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T04:43:21Z
+
+- **Iteration:** 70.3
+
+- **Central claim:** the staged L393(a)+(b) kernel fragment at
+  `tmp/resolve/promote/l393/` (Definitions + recommended Factorization
+  with `l393_cells_pairwise_disjoint` + FakeDiv, 17 load-bearing
+  declarations) is a kernel-checked, statement-faithful hypothesis-form
+  rendering of the filed L393 clauses (a) and (b) (`math/lemmas.md:358`
+  and the claim page, read live) — complete on both sentences of (b),
+  sorry-free on the standard trio, zero claim surface, one-direction
+  fence intact, repaired clause-(b) attribution syntactically enforced.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  driver run2; CONVERGE's purged-clone re-gate + fidelity probe;
+  RESOLVE's third purged-clone reproduction with `RESULT.txt`
+  byte-identical, plus its own build+audit of the amended module). This
+  pass attacked the remaining failure mode — statement drift — by
+  hand-transcribing the filed sentences from the row at this seat with
+  every definition written out inline (never copied from module text)
+  and elaborating them against the staged declarations in RESOLVE's
+  verified clone: `tmp/review/ReviewProbe.lean`, output
+  `tmp/review/review_probe_output.log`, exit 0 — all five transcriptions
+  (the (a) factorization with NO fake-DIV premise in its type, the
+  first-axis disjointness, the (b) fake-DIV emptiness on the filed
+  Syracuse recurrence, the dip cost with the literal constant
+  `3 * Real.log 2` and `(d − W − log₂ x₀)` form on `j < p`, and the
+  whole-tame-side identification) unify definitionally, and all five
+  print axiom closure exactly `[propext, Classical.choice, Quot.sound]`.
+  Custody: the probed clone modules are `cmp`-equal to the staged
+  `promote/l393/` bytes; `shasum -c SHA256SUMS` all OK. Definitional
+  hunt at this seat found no break: `Real.log` is natural log so the
+  constant IS 3 ln 2; `l393Log2 = log/log 2`; mass direction `≥`;
+  `L393CofinallyTame` bridged to the filed `liminf R_p < ∞` by the
+  proved dichotomy; the `_syracuse` forms consume only positivity + the
+  exact filed recurrence (v arbitrary — safe-direction weakening); no
+  declaration anywhere concludes tameness from summability. The one
+  external identification (`L393Divergent` = odd points → ∞, licensed
+  by tier-1 L325(a) as prose) is disclosed in the correspondence note
+  and README — a fidelity-audit item, not drift found here.
+
+- **Tier language:** kernel content verified in scratch and filed this
+  seat as plain declarations (no claim surface — claim count 27
+  unchanged, machine-confirmed thrice + my probe run); no tier asserted
+  from this seat; the L393 row stays tier 0; never "kernel triple",
+  never "tier 2". CONVERGE §5's L683 target weakening
+  (`GT6Census`/`GT6DyadicEventual`) carries as proved-statement
+  reduction bookkeeping at author rung — hypotheses remain hypotheses;
+  nothing proves L683 or GT(6).
+
+- **Fingerprint (addendum, computed after all writes):**
+  `7b9c1120f263b3ff4878188d7bf69915d654b1a9`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 70.2
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
