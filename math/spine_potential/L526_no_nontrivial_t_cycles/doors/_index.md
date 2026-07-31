@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T11:26:27Z
+updated: 2026-07-31T14:30:59Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -49,6 +49,14 @@ lattice/box/Fourier-magnitude summary coexists with both distance
 verdicts, so the containment demand is phase-sensitive by theorem
 -- the surviving instrument must prove a quantity at the actual
 phase t = 0 (Fourier basis: arg f(xi), never |f(xi)|).
+The seventh amendment (padic_depth_wall) closes the local
+phase-reading family: mod 2^h is the forward orbit (the classical
+Terras-Everett parity-vector bijection in carry coordinates),
+priced at a certified >= 9.8155e19-bit one-block deficit; mod 3^m
+is the branching backward orbit, saturated below depth A/6; every
+invertible modulus below ~1.2e20 is covered by theorem -- the
+surviving object is the global oriented comparison at the full
+modulus, no absolute values, no p-adic decode.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying
