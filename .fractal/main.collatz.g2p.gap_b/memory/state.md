@@ -54,18 +54,21 @@ updated: 2026-07-31T15:24:42Z
 
 - wiki lint (math) 0 issues; tools ledger --check clean; tools reflint
   clean; route main.py green; all util probes green.
-- **`tools display-gate` RED — inherited, not this node's:** 2 offending
-  displays in `L527_g1_tower_kill/leads/corridor_family_dimension/_index.md`
-  lines 351/355 (root's 1.18 filing, arrived via the parent merge). The
-  node battery (`scripts/test.sh`) fails there before its evidence legs;
-  radioed to the parent as blocker 5B5978D4 with the one-char repairs.
-  No finish gate can read green until the root repairs it.
+- **`tools display-gate` GREEN — inherited RED resolved upstream:** the
+  L527 corridor_family_dimension offending displays were repaired on the
+  root mainline and arrived via the parent 4.16 merge (blocker 5B5978D4
+  discharged). The node battery (`scripts/test.sh`) is runnable
+  end-to-end again; it re-runs ~59 touched evidence legs vs merge-base
+  with main — schedule the full run deliberately (COMMIT/finish gates).
 
 ## Citations ground (read live every PREPARE; last-read state)
 
-- L315 proved/2; L260/L261 proved/2; L321, L683, L325, L146, L147, L582,
-  L577 proved/1; L565–L568, L647, L686 proved/0; L528 open. L582
-  tier-2-eligible per parent memo but the row says 1 — cite at 1.
+- L315 proved/2; L260/L261 proved/2; **L582 proved/2** (regraded on the
+  root mainline); L321, L683, L325, L146, L147, L577 proved/1 (L683 now
+  carries its kernel triple, tier still 1); L565–L568, L647, L686
+  proved/0; L528 open. Pool7 verdicts home: L647 and T7+P1 survived
+  first cycle (rows unmoved at 0); L645(T1) has an exact counterexample
+  (lot 6) — not cited by this route, no exposure.
 - Pool6 verdict shapes stand as recorded on the pages (M1
   refuted-readings inline; R3 twin display repaired to u⁻ = −1 − u; door
   bar clause 1 carries the caveat; M2 and PT survived whole).
