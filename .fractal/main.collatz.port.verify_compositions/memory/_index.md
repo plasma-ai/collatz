@@ -4,10 +4,12 @@ desc: Private brain of the verify_compositions steward — isolation baseline an
 tags: []
 sources: []
 created: 2026-07-31T18:20:39Z
-updated: 2026-07-31T18:27:17Z
+updated: 2026-07-31T19:29:17Z
 ---
 
 # memory
+
+[[audits|audits]]: The in-loop audit ledger — one verdict entry per iteration on the central product.
 
 [[isolation|isolation]]: Baseline isolation facts (four blind checks, inbox seal, artifact extraction) read from command output; later iterations compare against these literals.
 
