@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T06:36:26Z
+updated: 2026-07-31T09:59:35Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -70,8 +70,10 @@ makes the escape clock exponential in word length on log-bounded-rho
 corner words, and Theorem A forces factor complexity at least the
 escape clock -- so every subexponential-complexity corner word (the
 whole greedy band family) dies as an orbit word, fencing the corner's
-enemies to entropy-rich words. One owed leg: the subexponential
-ceiling for band words (measured saturated-linear; target O(N^3)).
+enemies to entropy-rich words. The once-owed leg is closed: the
+cubic ceiling O_c(N^3) is a candidate theorem (evidence
+e3_band_ceiling), so the stated band-family kill is a complete
+candidate-proof chain (tier 0 throughout).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
@@ -82,15 +84,14 @@ gap: entry 4, the CARRY face, owned by this front, is the whole
 remaining obligation and equals the unsplit {Div and H2} = empty
 (the PF-H2-minus residual lead).
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (lead; candidate proof, audit owed): the windowed coset
-minimum at consecutive S-unit ladder rungs is exactly a
-bounded-coefficient 5-monomial S-unit equation, and the ESS
-uniform-count import (L611) bounds all small-representative events
-over the entire ladder at once — minima forced to infinity in
-full-conductor form. A 43-rung exact leg reproduces the tracking.
-The statement-shape audit is ruled at the door (full-conductor
-consumption fires; reach capped at the guarded fragment); the
-open docket is audit items 1-3 and 5.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (conditional mechanism): a separately bounded-coefficient
+five-monomial S-unit equation has only finitely many events over the
+whole consecutive-rung ladder.  The complete degeneracy tree closes
+at author grade and an extended exact probe supports it.  A
+conductor-growth candidate supplies the repaired coefficient bound.
+Scope bar: the mechanism reaches initial-anchor windows only — at
+translated anchors its conclusion is false — and the orbit
+inventory remains open.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly

@@ -13,18 +13,42 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:10:00Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-07-31T09:59:35Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/_index|evidence/]]: The route's exact probe: walks the Stern-Brocot spine of log2(3)
-to K <= 200,000 and prints, at each consecutive rung pair, the
-windowed coset minimum's bit size against the conductor's over
-the bit-length + 16 offset window. Exit 0; 43 rungs; minima track
-bits(D) - O(log window) past rung 4.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/conductor_monotonicity_lemma|conductor_monotonicity_lemma]]: Candidate lemma (tier 0, route-resident, computer-assisted): the
+conductors D_j = |2^A_j - 3^K_j| strictly increase along the
+chronological Stern-Brocot spine of log2(3); consequently the route's
+window hypotheses imply the repaired uniform coefficient bound
+|s| < B(1+2^c), replacing the refuted B+2^c.  Finite half: 649 rungs
+by exact rational-interval certificates; infinite tail: L328 plus an
+exact base inequality and ratio induction.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/degenerate_tree_lemma|degenerate_tree_lemma]]: Candidate lemma (tier 0, route-resident): for the route's 5-monomial
+equation (E) under uniform bounds y <= B, |s| <= S, every s = 0 or
+ESS-degenerate solution lies in the explicit prefix K <= g(B,S); all
+ten vanishing pairs close via pair + complementary triple jointly;
+beyond the prefix the normalized equation is a nondegenerate 4-variable
+unit equation in one fixed rank-six subgroup, so L611's A(4,6) applies,
+giving at most 8BS·A(4,6) nondegenerate events.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/_index|evidence/]]: The route's multi-probe evidence: the preserved baseline b=0 leg, the
+signed indexed extension, the exact ten-branch degeneracy leg, the
+conductor-growth certificate with its independent crosscheck, the
+scale-relative powered kill test, and the anchor-barrier probe — each
+runnable separately and through one aggregator.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/kill_battery_and_effectivity|kill_battery_and_effectivity]]: Route audit detail (tier 0): the three-clause kill battery for item 3
+(convergent-realizer, creature/covariance, twin — two verdicts
+conditional on the inventory, stated as such) and the item-5
+effectivity audit (walled: no cited row maps H2's pd events to
+initial-anchor (E)-events; the FLOOR path consumes divergence at two
+proof sites; the reopening brick is the orbit-level inventory
+theorem).
 
 ***
 

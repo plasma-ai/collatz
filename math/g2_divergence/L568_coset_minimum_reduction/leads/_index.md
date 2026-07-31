@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T09:25:49Z
+updated: 2026-07-31T09:59:35Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -80,13 +80,15 @@ material, not probed; adoption reads the live probed copy on
 L419's ladder (L419 itself is refuted-as-written terrain:
 citable, never relied on).
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/effective_density_calibration/_index|effective_density_calibration/]]:
-Open lead: BLMV's effective x2x3 results are the only unconditional effective
-technology on the windowed object's 3-power analogue, L561's inverse-cube
-orbit: the headline triple-log density excludes N=3^n verbatim, but the
-prime-power machinery is tower-native -- Lemma 3.3 puts a full congruence
-subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates --
-fill-in lower bounds, the upper-bound side of repulsion, calibrating where a
+[[g2_divergence/L568_coset_minimum_reduction/leads/effective_density_calibration/_index|effective_density_calibration/]]: Open lead: effective x2x3 results are the unconditional
+effective technology on the windowed object's 3-power analogue,
+L561's inverse-cube orbit. BLMV's headline triple-log density
+excludes N=3^n verbatim, but its prime-power machinery is
+tower-native -- Lemma 3.3 puts a full congruence subgroup
+inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates
+-- and Gayfulin-Moshchevitin removes the coprimality exclusion
+outright, covering Q=3^n with explicit exponents. Fill-in lower
+bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
@@ -148,10 +150,13 @@ bound at the REDUCED conductors M_pi = |3^Delta-2^S|/gcd(C_pi,
 |3^Delta-2^S|); operative dominant case ord_{M_pi}(2^S) > 2^Delta
 * ceil(M_pi/2^S) (the power form 2^Delta * M_pi^{Delta/S} is
 unsatisfiable at every pattern -- the repair is proved on the
-page). The import is an OPEN obligation, honestly posed as a
-per-(pi, r) disjunction (phase cover OR corrected size demand OR
-projection capacity); the sub-family where a large divisor of S
-divides ord_{M_pi 3^r}(2) carries the entire size load.
+page). The repaired import is itself FALSE as a universal
+statement: the exact census through period 22 kills 41 of 115
+reduced-conductor classes on exact r-windows, 15 order-hopeless
+among them. Every surviving pose concedes the failing windows --
+the per-(pi, r) disjunction on this page (phase cover OR corrected
+size demand OR projection capacity) and the two-clause
+factor-aware re-pose on this claim's routes ladder.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
 inventory level: no Shparlinski 2014 prime-power paper exists; the
@@ -160,6 +165,14 @@ prime-power statement; the p = 3, k growing, full-index regime is
 Korobov's, all equidistribution (enemy direction). The one pointwise
 repulsion species at theorem level is the p-adic two-log floor
 (Bugeaud-Laurent 1996, Chim 2025) at anchored windows.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/relation_desert_reformulation/_index|relation_desert_reformulation/]]: Reformulation lead: the order import's dominant case is equivalent
+(candidate-proof, two-sided, loss O(log^2 M)) to a relation-lattice
+desert at M_pi -- no short relation 2^a 3^b == 1 mod M_pi off the
+line Z(S,-Delta). The UNIVERSAL constant-one desert is refuted by
+four exact off-line witnesses at period-15/16 classes; the
+Carmichael carve-out is a sound one-sided detector, not an exact
+classifier. Survives: the bridge and the restricted-regime ask.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/rho_coset_identification/_index|rho_coset_identification/]]: Open lead: the claim's ladder, reconstructed from the
 ladder_step_closure e'-sequence and its evidence's D_prev data,
@@ -210,14 +223,18 @@ nonzero digit against 18-bit window demands -- nothing priced at
 computed scales; the asymptotic value sits behind ST-ALIGN,
 ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/sub_period_convergence/_index|sub_period_convergence/]]:
-Open lead: g0 and g2 independently localize their residuals to one object,
-neither citing the other -- minima/zero-fibers of incomplete <2>-orbit segments
-below period scale. L85's corner-vs-box wall and L84's P_L(c) ask are the F_p
-read; windowed minima and L561's kernel leg the g2 read. L85's ray primes are
-the prime factors of D = |2^A - 3^K|; pricing and dead ground transport;
-itinerary, (d,T)-parity, d | K are unconsumed conditioning. One mechanism pays
-both. Tier-0 lead material.
+[[g2_divergence/L568_coset_minimum_reduction/leads/sub_period_convergence/_index|sub_period_convergence/]]: Open lead: g0 and g2 independently localize their residuals
+to one object, neither citing the other -- minima/zero-fibers
+of incomplete <2>-orbit segments below period scale. L85's
+corner-vs-box wall and L84's P_L(c) ask are the F_p read;
+windowed minima and L561's kernel leg the g2 read. L85's ray
+primes are the prime factors of D = |2^A - 3^K|; pricing and
+dead ground transport; itinerary, (d,T)-parity, d | K are the
+conditioning, tested vacuous at the smooth-index rung (84,53)
+where d = 1 at every ray prime, live only where d > 1. The
+per-prime position product law itself is verified exactly
+there (index 4). One mechanism pays both. Tier-0 lead
+material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/succinct_witness_form/_index|succinct_witness_form/]]: Dead lead (dead by shape): once an exact polynomial-time L568
 window/floor family is pinned, a violating offset is
