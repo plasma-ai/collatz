@@ -21,11 +21,18 @@ desc: |
   (deficit 23.85 bits to m >= 93 against the L2(c)-forced floor),
   so the residue half's budget is entirely on the closure
   congruence.
+  The fifth amendment decides the S-degree-<=2 carry-form class
+  (degree_two_carry_forms): no conditioning granularity yields a
+  mechanism -- universal forms are closure x linear, fixed and
+  locally-adaptive partitions reduce to pivot realizability of the
+  linear closure form or freeze, and word-measurable conditioning is
+  predicate-complete (degenerate) -- so the residue demand re-prices
+  to a proved small-residue containment for the linear closure form.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T06:39:31Z
+updated: 2026-07-31T09:14:19Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -56,6 +63,27 @@ inseparability witnesses do not exist and the walling form is
 proof-route-shaped); and the size wall Delta > (X*)^{c*},
 c* = 4404315619654350922, closing every small-expression route,
 with the no-pigeonhole count margin. Tier 0, rungs per result.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree_two_carry_forms]]: The complete decision of the S-degree-<=2 carry-form class as an
+instrument class for the closure congruence: (1) the universal
+quadratic collapse -- every quadratic vanishing on the closure
+hyperplane mod Delta is closure x linear, so the universal proof
+route is a re-encoding; (2) the fixed-partition trichotomy --
+re-encoding, pivot realizability, or frozen degeneration, with
+pivot realizability a small-residue condition on the LINEAR
+closure form; (3) the vacuity trap -- searching for
+nonzero-remainder witnesses at the corner is unfalsifiable;
+(4) locally adaptive cut rules change nothing; (5) word-measurable
+conditioning (adaptive coefficients or global cut rules at full
+granularity) is predicate-complete: the class degenerates, no wall
+or mechanism exists there, and all content is the conditioning
+predicate, which the class cannot prove; (6) residue factorization
+-- at every conditioning granularity, all mod-Delta content of any
+carry-form congruence factors through the single linear pivot
+congruence; closure is consumable exactly once, and linearly. No
+branch contains new arithmetic of Delta. The class's surviving
+Delta-consumption is the linear form's small-residue containment
+(the linear_form_kernel lead's object). Tier 0, rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|evidence/]]: Machine evidence for the corner_window door's pages — one
 subdirectory per page, stdlib-only exact engines, each page names

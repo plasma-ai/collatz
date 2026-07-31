@@ -1,0 +1,104 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend
+desc: |
+  The printed theta theorems are quantitative and the corpus imported
+  only the qualitative corollary: instantiating Vaananen-Wallisser's
+  printed exponent gives effective 2-adic irrationality measures on
+  both theta families (mu about 49 on the constant-gap ramp, mu about
+  5.71 on the growing-gap corridor flagship), and the ramp lead's own
+  exchange display converts a per-fiber measure into the deficit
+  ceiling delta_2 <= (1-1/mu)K + O(1) -- the deficit-weighted census
+  consumable, with no new mathematics between the print and the
+  ceiling.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T08:35:00Z
+updated: 2026-07-31T08:44:21Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/evidence/_index|evidence/]]: Exact-rational enclosure of the printed Vaananen-Wallisser exponent
+at the two theta-family instantiations and the deficit-ceiling
+conversion arithmetic; no floating point in the verdict path.
+
+***
+
+**Status: open route (tier 0; author-recorded). Map-gap service:
+independent of g1/g2 — it feeds the adopted deficit route (the
+deficit-weighted census's high-deficit sector) with per-fiber
+currency. Consumption discipline: the theta family pages
+([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]],
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]])
+are mint-gated on the standing outward literature docket; this route
+consumes their displays and the published theorems, and mints
+nothing.**
+
+## The dividend
+
+Väänänen–Wallisser, Manuscripta Math. 65 (1989) 199–212, is a MEASURE
+theorem: its Satz concludes `|L|_p > Λ·H^{−δ(p)−θ−ε}` with the
+explicit printed exponent
+
+> `θ(l,σ,γ) = (2l(σ+1) − 1 + √(1+4l²(σ+1)²)) /
+>            (2 − γ(2l(σ+1) + 1 + √(1+4l²(σ+1)²)))`
+
+and effective Λ; Väänänen–Wallisser, J. Number Theory 39 (1991)
+225–236 prints a D-point p-adic linear-independence measure at
+rational q under the identical threshold family (Γ(D,0)), via Stihl
+Padé approximants. The constant-gap closure and the growing-gap
+corridor on the ramp lead import only the qualitative corollaries.
+Instantiating the printed exponent at the ramp lead's own
+hypothesis-checked parameters:
+
+- constant-gap family (l = 1, σ = 0, γ = 1 − log2/log3):
+  θ ∈ (47.9253, 47.9254), so the seed has effective 2-adic
+  irrationality measure μ = 1 + θ + ε ≈ 49;
+- corridor flagship (c,h) = (2,1) (l = 2, σ = 0,
+  γ = 1 − (3/2)·log2/log3): θ ∈ (4.7143, 4.7144), so μ ≈ 5.71.
+
+Both enclosures are certified in exact rational arithmetic
+([evidence/util/vw_theta_enclosure.py](evidence/util/vw_theta_enclosure.py):
+continued-fraction convergent bounds on log2/log3 and the square
+roots; denominator positivity is exactly the already-certified
+γ < Γ check). Transport to the seed is one line: for the R1(a)/collapse
+linear form, `|ν − a/b|₂ = |L|₂/|b|₂ ≥ Λ'·max(|a|,|b|)^{−1−θ−ε}`
+(division by `|b·3^{d₀}|₂ ≤ 1` only helps).
+
+## The consumption (what it buys the kill)
+
+The ramp lead's exchange display prices exactly this currency: a
+finite 2-adic irrationality measure μ on a fiber family forces the
+sub-par deficit ceiling `δ₂(w,K) ≤ (1 − 1/μ)K + O_c(1)` — with
+μ ≈ 5.71 on the corridor flagship that is `δ₂ ≤ 0.825K + O(1)`
+(conversion arithmetic in the same evidence leg). This is per-fiber
+currency for the deficit-weighted operator's high-deficit sector —
+a TAIL/rate statement on named words, quantified per-fiber; the
+corridor's DIV\*∧H1 membership is the TENDING-form H1 reading via
+L577(E) (tier 1). It is not a cell-wide law and overlaps no horn.
+
+## The posed sub-problem (the route's rung)
+
+Extend the ramp lead's closure from the qualitative corollary to the
+printed measure form — a lead-level extension under the same import
+discipline (VW theorems imported, not re-proved; hypothesis fidelity
+for 1989 already checked at page-image level on the ramp lead;
+VW 1991 hypothesis-checked so far only through Philippon's zbMATH
+review — fetching its full text sharpens or replaces the 1989
+exponent at D = 2) — then hand the per-fiber ceiling to the
+deficit-weighted census owner to price consumption. The remaining
+audit obligation is the transport constant on the R1(a) form
+(coefficient height of the collapse identity's linear form in terms
+of a, b), an algebra check, not new mathematics.
+
+## Conditionality and fences
+
+Conditional on the published VW proofs exactly as the ramp lead's
+closure is; no novelty claim (the theorems are print; the
+instantiation and the ceiling conversion are the corpus's); fiber
+currency only — nothing here states a law on the whole residual
+cell; sign-site as on the ramp lead (the q-inhomogeneity constant 1
+and the Mersenne prefactor), ghost-opaque (integrality-consuming).

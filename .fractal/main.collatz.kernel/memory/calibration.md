@@ -11,6 +11,32 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.5 (odd-point extraction connector — fifth forced lift)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | — | $2.98 | detached; parent merge quiet on the docket |
+| SYNC | ~$0.5 | $0.43 | |
+| PLAN | ~$5 | $4.05 | |
+| ATTACK | $18 (2h cap) | $9.93 (28.7m) | 0.55× — fifth consecutive ~0.4–0.55× forced-lift point; 451-line connector, all seven required legs |
+| CONVERGE | jointly ~$20 | $17.67 | built FOUR modules beyond the pose (570 lines: full-orbit collapse, divergence bridge, L581 instance, L393 disclosures) |
+| RESOLVE | (joint) | ≈$18–19 | full-depth source walk of all 1021 lines + fresh-clone landing gate + 2 new negative controls; joint $36 vs $20 priced — attack-charge under the plan's own rule, and the new pricing law below |
+| REVIEW | ~$13 | ≈$12 at write time | own probe + landing (5 modules + manifest) + new staged surface + battery + fold + radio |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE expected |
+
+**Base rates, updated:**
+
+- Forced kernel lifts: ~0.4–0.55× priced ATTACK now holds for the
+  FIFTH time. Keep nominal at $15–20, 2h cap; do not drop below $15 —
+  the 0.55× point says the floor is real.
+- **New joint-line law:** price CONVERGE+RESOLVE by EXPECTED PRODUCT
+  SIZE, not pose size. When CONVERGE invents (as at 70.4 and now
+  70.5), RESOLVE's verify-at-depth scales with the invention: a
+  four-module CONVERGE invention drove the joint line to ~$36. If the
+  pose leaves obvious adjacent legs open (this one left two), expect
+  CONVERGE to take them and price the joint line at ~$30–36.
+- No spawns this iteration; `l683o3` tranche untouched by this ledger.
+
 ## 70.4 (L326 GLOBAL CAP discharge — first analytic-leg lift)
 
 | line item | priced | actual | note |

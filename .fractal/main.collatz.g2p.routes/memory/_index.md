@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:06:04Z
-updated: 2026-07-31T00:28:34Z
+updated: 2026-07-31T03:39:47Z
 ---
 
 # memory
@@ -16,9 +16,10 @@ iteration label, central claim, verdict (REFUTED/SURVIVED/UNRESOLVED/NO-OP)
 with concrete reason, and the audited-state fingerprint appended after all
 writes.
 
-[[working_state|working_state]]: The node's docket position: what stands per docket item, the gate
-audit's and lane-B probe's binding outcomes for the lanes, open
-questions at their frontiers, and the standing fences on citation
-and terrain.
+[[working_state|working_state]]: Terminal docket position: the lane A route kill landed at
+candidate-proof rung with green evidence (Completion Requirement 1,
+first disjunct), the gate audit's and lane-B probes' outcomes filed
+on the route pages, lane B's obligation pinned at its frontier, and
+the standing fences that bind any successor.
 
 ***

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""REVIEW 4.10 independent audit — fourth implementation, written from the
-dossier STATEMENTS alone (no code read from tmp/attack, tmp/converge,
-tmp/resolve). Exact integers / Fraction only.
+"""Independent audit — fourth implementation, written from the dossier
+STATEMENTS alone (no code shared with any of the three upstream
+implementations). Exact integers / Fraction only.
 
 Checks:
   R-A  true-orbit anchoring: hop law, C1 cylinder residues, b_N = m_N odd
@@ -14,7 +14,6 @@ Checks:
        all hops low lift, parity density of b_N, sign mutation (+C vs -C
        streams differ).
 """
-from fractions import Fraction
 
 def word_arrays(ds, gs):
     # D_N, H_N, C_N for N = 0..len(ds); H per H_{N+1} = H_N + g_N + d_{N+1}
@@ -155,12 +154,10 @@ ds, gs, ms = orbit_word(m0, d0, 40)
 D, H, C = word_arrays(ds, gs)
 low = evens = hops = 0
 sign_sep = True
-import math
 for N in range(1, 41):
     if H[N] > len(w) - 30:
         break
     P, Q = 3 ** D[N], 1 << H[N]
-    SN = Fraction(C[N], P)
     rbar = (-C[N] * pow(P, -1, Q)) % Q
     a = (P * rbar + C[N]) // Q
     b = (C[N] * pow(Q, -1, P)) % P
@@ -168,7 +165,6 @@ for N in range(1, 41):
         low += 1
         chk(a == b, f"low lift a=b N={N}")
     # CV1: F_best = floor(log2(rbar + S_N)) == H_N - ceil(log2(P/a))
-    lhs = math.floor(math.log2(rbar + float(SN))) if rbar > 0 else -1
     # exact integer form: 2^F <= (rbar*P + C)/P < 2^{F+1} with F from bitlen
     num = rbar * P + C[N]  # = Q*a
     Fb = (num // P).bit_length() - 1 if num // P > 0 else 0

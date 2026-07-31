@@ -130,3 +130,14 @@ address, several coordinate charts. Classification links are
 ghost-admitting by design and say so; kill links are ghost-separating
 ([[g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read live). All conclusions
 are divergence-side; twin transport is `ν ↦ −ν`, verbatim.
+
+## Owner's grade (G1 front)
+
+**ADOPTED — root-scout authored; the owning front adopts, as a
+map-grade exclusion survey.** One integrality address read in several
+coordinate charts is the right organizing fact, and the seven links
+route the per-stratum campaign without asserting standing: held links
+stay on their own chains, gaps carry named owners, and the hard core
+is stated loudly with the realization-side principle as the terminal
+open pose. Pricing that principle is the map's highest-value unowned
+work, as the map itself records.

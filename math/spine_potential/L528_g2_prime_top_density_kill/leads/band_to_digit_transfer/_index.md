@@ -116,9 +116,10 @@ and the 2-adic limit are never identified.
 
 ## (B) The lift-correct zero-run/coset weld — candidate proof
 
-For odd `P >= 3`, `gcd(C, P) = 1`, the lifted long-division state
-`s_0 = C`, `ε_i = s_i mod 2`, `s_{i+1} = (s_i + ε_i P)/2` produces the
-LSB-first binary digits of `−C/P`, with
+For odd `P >= 3` and `C > 0` with `gcd(C, P) = 1` — the corner
+specialization `C = C_N > 0` satisfies both — the lifted long-division
+state `s_0 = C`, `ε_i = s_i mod 2`, `s_{i+1} = (s_i + ε_i P)/2`
+produces the LSB-first binary digits of `−C/P`, with
 
 ```
 s_i ≡ +C 2^{−i} (mod P);
@@ -126,12 +127,18 @@ s_i ≡ +C 2^{−i} (mod P);
 ```
 
 (the forward direction is the literal halving; the converse is
-`s_{i+1} >= s_i/2` with equality iff `ε_i = 0`). Inside the canonical
-strip (`s_i < P`) the run-end point is `[C 2^{−(i+ℓ)}]_P` with
-`s_{i+ℓ}/P < 2^{−ℓ}` — zero runs are exactly coset-hugging events, the
-zero-run dictionary of
+`s_{i+1} >= s_i/2` with equality iff `ε_i = 0`; the digit identity
+and the zero-run biconditional hold even for signed `C` — only the
+strip clause below consumes the sign). With `C > 0` every state is
+positive, and inside the canonical strip (`0 < s_i < P`) the run-end
+point is `[C 2^{−(i+ℓ)}]_P` with `s_{i+ℓ}/P < 2^{−ℓ}` — zero runs are
+exactly coset-hugging events, the zero-run dictionary of
 [[g2_divergence/L568_coset_minimum_reduction/_index|L568]] with
-the state on the `+b` coset, as that row already has it.
+the state on the `+b` coset, as that row already has it. (Re-scoped
+at adjudication: the generic form — `gcd(C, P) = 1` alone, strip
+written `s_i < P` with no lower fence — is refuted; brick 6 below
+holds the signed counterexample. The corner object was never outside
+the surviving scope.)
 
 Two fences are load-bearing, each with a firing counterexample in
 evidence: **the state runs on `+C`, not `−C`** (the `−C` state
@@ -164,8 +171,17 @@ with `B = sup_N S_N` finite (real convergence of the positive carry
 series; on the corner class this is the post-FLOOR package of
 [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]],
 cited — on the fixed-length `{P,Q}` family it is certificate-backed
-per macroletter). Once `F_N = H_N − L_N >= 1` and `2^{F_N} >= 2B`,
-`bitlength(r̄_N) >= F_N`.
+per macroletter). The displayed lower bound holds for *every*
+exponent `L_N` satisfying its hypothesis `2^{L_N} a_N >= P_N`; the
+exponent of record is the **best** one,
+
+```
+L_N := min{L ∈ Z_{>=0} : 2^L a_N >= P_N},     F_N := H_N − L_N
+```
+
+(so `L_N = 0` on the high-lift branch, and on the low-lift branch
+minimality reads `2^{L_N − 1} a_N < P_N <= 2^{L_N} a_N`). Once
+`F_N >= 1` and `2^{F_N} >= 2B`, `bitlength(r̄_N) >= F_N`.
 
 *Overlap, stated as required:* `b_N` is the **filed** endpoint coset
 point of `floor_forced_word_law` (`m_N = b_N` once `m_N < 3^{D_N}`;
@@ -180,17 +196,43 @@ observed hop is LOW lift; the high-lift branch is the dichotomy's
 exhaustiveness leg, exercised only on synthetic affine cases, and is
 not an operative kill mechanism on the corner.
 
+*Cross-cite (adopted from the spine commons):*
+[[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]
+carries an exact anchor↔tape dictionary confining this page's
+high-lift branch to the boundary `a_N = P_N`, and
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](ii)
+(tier 1) empties that boundary inside that lead's own scope fence —
+**necessary, never sufficient**, and the scope fence rides the
+cross-cite: the confinement is a structural increment on the (C)
+dichotomy's exhaustiveness leg, not an operative kill on the corner.
+
 ## (D) The interface identity — proved statement
 
-`Q_N a_N / P_N = r̄_N + S_N` gives, up to one bit,
-`F_N = log_2(r̄_N + S_N)`; hence on the hypothesis class
+With `L_N` the best exponent of (C), multiplying its minimality
+bracket by `Q_N / P_N` and applying the exact identity
+`Q_N a_N / P_N = r̄_N + S_N` gives, on the low-lift branch,
+
+```
+2^{F_N} <= r̄_N + S_N < 2^{F_N + 1},   i.e.   F_N = ⌊log_2(r̄_N + S_N)⌋
+```
+
+exactly (on the high-lift branch `L_N = 0`, and `0 <= r̄_N < Q_N` with
+bounded `S_N` gives the same one-bit localization eventually); hence
+on the hypothesis class
 
 ```
 F_N → ∞   ⟺   r̄_N → ∞   ⟺   no positive-integer realization,
 ```
 
 and on a word realized by `m_0` the quantity is `log_2(m_0 + S_N)`,
-bounded. **Proving the anchored floor on a class IS proving the kill
+bounded. Minimality is load-bearing (re-anchored at adjudication):
+the anchored lower bound of (C) alone does not define `F_N` — every
+`L >= L_N` satisfies it, and at the word `(d_0, g_0, d_1) = (1, 1, 2)`
+(`r̄_1 + S_1 = 5 + 1/3 = 16/3`) the admissible choices `L_1 = 1` and
+`L_1 = 4` give `F_1 = 2` (the floor) and `F_1 = −1`; at sequence
+level `L'_N = L_N + H_N` is admissible at every index with
+`H_N − L'_N <= 0`, so the displayed equivalence fails for non-minimal
+choices. **Proving the anchored floor on a class IS proving the kill
 on that class**: no arithmetic engine blind to realizability can
 supply it, and the transfer is an equivalent formulation of the kill
 on the corner class, never a reduction to an importable lemma. This
@@ -261,9 +303,12 @@ setting.
 If `b_N` is **even** for infinitely many `N`, the word has no
 positive-integer realization; each even index certifies
 `m_0 + S_N >= 2^{H_N}`. (A positive realization has `b_N = m_N` past
-the onset, and mantissas are odd.) Sufficient, never necessary: 145
-indices of member c have `b_N` odd with the least representative
-already astronomical. Measured densities on live corner words:
+the onset, and mantissas are odd.) Sufficient, not claimed necessary:
+145 indices of member c have `b_N` odd with the least representative
+already astronomical — finite evidence against the pointwise converse
+only; no infinite word that is non-realizable with only finitely many
+even `b_N` is exhibited, so necessity is neither asserted nor
+refuted. Measured densities on live corner words:
 0.48–0.52 even; on the constant depth-two control
 `b_N = 3^{D_N} − 1` in closed form — it fires everywhere there,
 correctly (that word's seed is the integer `−1`).
@@ -294,7 +339,7 @@ The restatement chain, with standings:
 |---|---|---|
 | anchored floor with `f(N) → ∞` | `2^{H_N}` | equivalent to the kill on the class (D) |
 | branch exactness fails i.o. | `<= 8` on the corner | equivalent up to the pullback-sign clause (E) |
-| `b_N` even i.o. | `2` | sufficient, not necessary (E′) |
+| `b_N` even i.o. | `2` | sufficient, not claimed necessary (E′) |
 
 ## (E″) Failed: the greedy branch-violating construction
 
@@ -385,6 +430,17 @@ Caveats that travel with it:
    literal twin mantissas); the bounded graph to `k = 10,000` and the
    depth-word census to length 22 find only the constant control
    (finite evidence only).
+6. **The unsigned canonical strip** — stating (B)'s strip clause with
+   `gcd(C, P) = 1` alone and the strip written `s_i < P` admits
+   `P = 3, C = −2, i = 0, ℓ = 1`: the hypotheses hold, `ε_0 = 0` and
+   `s_1 = −1` give the zero-run equality `s_0 = 2 s_1`, and
+   `s_0 = −2 < 3` satisfies the written strip, yet
+   `[C 2^{−1}]_3 = 2 ≠ −1 = s_1` — the run-end point is not the least
+   residue. The surviving scope is `C > 0` (equivalently the strip
+   `0 < s_i < P`), which the corner object `C = C_N > 0` already
+   satisfies; the digit identity and zero-run biconditional need no
+   sign. Brick: an exact counterexample; the sign hypothesis or the
+   strip's lower fence is load-bearing.
 
 ## The demand-law flank (folded from the root front's independent construction)
 
@@ -937,6 +993,38 @@ outside the ruled `[0,200000)` window). The periodic-word case is not touched
 and does not need to be: `floor_forced_word_law`'s periodic closure
 (L268(a)'s sign criterion in anchor coordinates) already kills every periodic
 word outright, so the corner's live enemy set is aperiodic words only.
+
+## Verification record
+
+The exact layer's four sections were adjudicated on the report of
+verify steward main.collatz.g2p.verify_g2p_pool5 (report commit
+048ffdbd), one verdict per section, this page repaired to surviving
+strength:
+
+- **(A) digit extraction — refutation-failed.** Telescope, exact tail
+  valuation, both congruences, sharp cutoff, and the
+  general-`(d, g)` scope survived a structurally disjoint terminal-first recomputation.
+  One ancillary defect: an unused float computation in
+  `evidence/review_audit.py` falsified the evidence card's all-exact
+  description; the dead line is deleted and the description is exact
+  again. No mathematical clause moved.
+- **(B) zero-run/coset weld — refuted-as-stated.** The corner
+  specialization `C = C_N > 0` with all four fences (sign, lift,
+  zero-run, odd-`g`) survived; the generic hypotheses admitted the
+  signed counterexample `P = 3, C = −2` against the `s_i < P` strip
+  clause. Repair applied: (B) re-scoped to `C > 0` (strip
+  `0 < s_i < P`), the counterexample filed as brick 6.
+- **(D) interface identity — refuted-as-stated.** The frozen text
+  quantified `L_N` only by the anchored lower bound, which non-minimal
+  exponents also satisfy, breaking the one-bit identity and the
+  reverse implication. Repair applied: the best exponent is defined in
+  (C) and (D) is re-anchored on it — the repaired statement is the one
+  the steward's harness verified at every state.
+- **(E′) parity criterion — refutation-failed.** The sufficient
+  criterion, onset, and exact per-index certificate survived every
+  attack; "never necessary" is re-worded to "not claimed necessary" —
+  the 145 odd indices refute only the pointwise converse, and no
+  infinite-word counterexample to necessity is on file.
 
 ## Aiming
 

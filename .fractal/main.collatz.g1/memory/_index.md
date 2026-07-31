@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-31T07:05:17Z
+updated: 2026-07-31T09:52:40Z
 ---
 
 # memory
@@ -99,10 +99,16 @@ LIFTED at this grading; repair queue = 3.14 REVIEW; L600 unlock row
 L600 unlock row first, then the 3.13 lift-bit/theta wave (lift-bit
 law of record; surplus demand law; growing-gap theta kill R1/R2 +
 ramp Part A), the rows carried from dockets #7/#8, and
-band_return_seed_floors. Status: STAGING — prices at the PLAN after
-docket #8's grading; the root's pre-authorized independent cycle
-for R1 may pull the theta rows into the root's own wave. Deferral
-never becomes cancellation.
+band_return_seed_floors. Status: COMMISSIONED at MANAGE 3.14 —
+steward `verify_unlock_wave` ($150/$75/2h, 0/0/0, --no-sync
+--local), seed cloned from the #8 lineage with fills rewritten,
+spawn checklist green. START AT COMMIT 3.14: fill the FOUR
+PIN_FILLED_AT_COMMIT_3_14 placeholders (2 in NODE.md + 2 in
+00-PREPARE.md) with the fresh iteration commit hash, re-grep both
+files clean, then `fractal node start main.collatz.g1.verify_unlock_wave`.
+Row 4 (THETA) CONFIRMED staying (root B1091408); its verdict relays
+to the root the same iteration it lands. Deferral never becomes
+cancellation.
 
 ***
 

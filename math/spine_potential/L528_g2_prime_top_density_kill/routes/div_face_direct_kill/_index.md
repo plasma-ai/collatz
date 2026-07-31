@@ -196,10 +196,16 @@ that datum or it is wall-blind.
    law-affordable member on repetition_length_rigidity). Ground gained
    on the face's parity flank, banked but NOT shortening this entry:
    the eventually-periodic subclass of the corner grammar is dead
-   through period 14
+   through period 32
    ([[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
-   candidate rung), with the all-pattern successor reduced to one
-   multiplicative-order import in L568's vocabulary; the aperiodic bulk
+   candidate rung), carried mostly by the sign-blind phase-cover
+   mechanism at no order-size input; the advertised one-inequality
+   successor's displayed dominant case was proved unsatisfiable at
+   every pattern and repaired in place, and the surviving successor is
+   a disjunction whose genuinely open residual is a constant-factor
+   digit-fibre count bound
+   ([[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]],
+   spawn material); the aperiodic bulk
    -- this entry's obligation -- is untouched by it, and the parity
    program's class-level bar rides the
    [[spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program/_index|mod2_parity_program]]

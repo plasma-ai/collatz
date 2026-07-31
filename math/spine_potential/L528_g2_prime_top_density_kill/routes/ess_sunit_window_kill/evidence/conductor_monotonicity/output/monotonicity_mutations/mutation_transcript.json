@@ -1,0 +1,130 @@
+[
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_decimal_scale_digits_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam decimal_scale_digits differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_atanh_terms_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam atanh_terms differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_tail_K_bits_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam tail_K_bits differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_criterion_q_multiplier_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam criterion_q_multiplier differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_criterion_constant_bits_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam criterion_constant_bits differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_criterion_K_bit_coefficient_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam criterion_K_bit_coefficient differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_l328_denominator_constant_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam l328_denominator_constant differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_expected_spine_rungs_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam expected_spine_rungs differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_expected_direct_transitions_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam expected_direct_transitions differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_expected_last_A_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam expected_last_A differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_expected_last_K_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam expected_last_K differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "fixture_tamper_detector",
+    "mutation": "fixture_planted_nonmonotone_transition",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: pre-registered fixture seam planted_nonmonotone differs from the canonical run (tamper detector, not a content check)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "code_content_tooth",
+    "mutation": "code_l328_denominator_720_to_72",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: content: l328_denominator_constant is not 2*360 (the log2>1/2 step)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "code_content_tooth",
+    "mutation": "code_criterion_bits_120_to_12",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: content: 2^criterion_constant_bits does not cover (4*720)^10 exactly\n",
+    "stdout": ""
+  },
+  {
+    "kind": "code_content_tooth",
+    "mutation": "code_bit_coefficient_133_to_13",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: content: criterion_K_bit_coefficient is not 143-10 (the factor-K absorption)\n",
+    "stdout": ""
+  },
+  {
+    "kind": "code_content_tooth",
+    "mutation": "code_q_multiplier_10_to_1",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "MONOTONICITY CHECK FAILED: content: the criterion scale is not the tenth-power scale of 143/10\n",
+    "stdout": ""
+  }
+]
