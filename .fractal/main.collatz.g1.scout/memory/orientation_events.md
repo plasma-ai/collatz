@@ -388,3 +388,16 @@ commit label matches the current run.iter) or the canon should name the
 adopt-and-close tail as the standing shape. Cost of each tail: ≈$16–19
 of pure verification. Not an error path — no work was lost either time —
 but recurring spend the operator can remove.
+
+## Tranche exhausted at 19.15 COMMIT (binding on the next PLAN's recheck)
+
+Registry at 19.15 PREPARE: $229.33 remaining of $2,250 (reserve $85).
+The 19.15 session arm ($140.80) spent ≈$111 through COMMIT — registry
+remaining ≈$118, productive ≈$33: BELOW one full-width iteration
+($135–160 at 19.14/19.15 recorded prices). NO NEW FAN-OUT until the
+parent re-arms: the next iteration is grade-clean idle (ledger is
+0-ungraded; the 01/04 not-surveyed debt rows are survey material for
+the re-armed 20.11, not grading debt). Flagged P9 in the 19.15 digest.
+Pricing lesson recorded in the 19.15 plan post-mortem: a width-5
+full-width iteration needs ≥$160 arm at current context depth; the
+$140.80 arm cost angles 01/04.
