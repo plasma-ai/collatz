@@ -2365,3 +2365,61 @@ recorded run-130 spend ≈$32/$1025 at this seat.
 | 130.1 mark: 20.14 cut rows (all 5) | dead-at-plan plan records | stand untouched (no re-entry; reasons on the 20.14 rows) | n/a | per stated conditions | | plan record |
 | 130.1: experiment_record_absent_feeder | EXPERIMENT correctly reported SURVEY OUTPUT ABSENT and stood down per the plan's order; no prior archive treated as current | record engaged and sound — not a lead, a process verdict | n/a | | | this section |
 | 130.1: theta_filing_debt_fold | the ACTIVATED fold executed at REVIEW first slot: 20.12 trio (strip_verdict_no_coverage + its strip_window_arithmetic certified numbers, divstar_sunit_wall, general_word_transfer_absence) + 20.13 school_frontier_facts folded into L527/leads/tschakaloff_ramp_seed_irrationality as the "printed boundary at the strip and the corridor" census block (freeze-text absence verified live on the page before folding; timeless register; tier-0; L601 cited by row) | FILING DISCHARGED — the debt rows' recorded home received the fold; not a lead grade | n/a (filing act) | | | gates green after fold (tools ledger; wiki update+lint math; reflint); the 20.12/20.13 rows' FILING-DEBT marks are discharged by this entry (additive; original rows untouched) |
+
+## Reconciliation (130.2 PREPARE — the parent 134.1 wave absorbed: pivot_weld 72.7/72.8 weld)
+
+Merge `07611a9f` (PRE_MERGE `4de376de`): the parent's 134.1 iteration
+(3.18 ≡ 134.1 post-pause renumbering) carrying the pivot_weld 72.7/72.8
+weld — the parked substantive conflict resolved at the parent's PLAN.
+Additive marks (grades untouched; grading stays REVIEW's):
+
+- **20.6 `deficit_correlation_closure` (worth a node, FILED as the
+  route): the row's naive tail law is REFUTED upstream** — the row text
+  "append a descent tail 0^L (5L > 3X_0 − 7D − 1) and the no-hijack
+  event becomes a THEOREM of the word" carried the naive "tail buys
+  5/letter" reading, refuted theorem-grade at x_e=2, L=1 (D3(2)=1 vs
+  predicted 0; an even step sends x+1 to (x+2)/2). The owner corrected
+  the route in place (Reduction item 2 = LEMMA B-tail on
+  `L527/leads/rooted_growth_certificate`; the design-uniform
+  quantifier reading is dead, the site-local pd half survives per-site
+  via the 3.17 pd decision horizon, the Q half stays owed). The graded
+  row's POSED statement (conditional-deficit non-vanishing) survives —
+  only the tail-law carrier inside it is superseded by THEOREM H's
+  (HC2) two-anchor form. Corpus repaired by the owner; no filing debt
+  on this ledger. Additive mark only; the grade stands.
+- **20.14 debt rows (all 8): standing directive unchanged** — the
+  relaunch at width 4 (angles 1/2/5/8; hold-the-turn SURVEY orders per
+  the 130.1 kill-#2 fix) is this iteration's charge. The 134.1 wave is
+  clearance-mechanics-side (L527 designed-chain/no-hijack lane) and
+  adds no consumer evidence on the p-adic print angles; the 130.1
+  digit_forcing consumption thread in the briefs stands as recorded.
+- **20.14 cut rows: opt-in conditions checked, none met** — the
+  "fresh coset/anti-correlation" cut's re-pose condition (frontier
+  movement) was checked against the wave: the movement is on the
+  designed-chain lane, not the coset demand lane; the cut stands. The
+  other four cuts' conditions untouched by the wave.
+- **Oriented state, never re-proposable**: (1) THEOREM H + LEMMA Γ +
+  LEMMA B-tail + PROPOSITION C-tail + (FEAS) + W=V+6 filed on
+  `rooted_growth_certificate` (tier 0, candidate proofs); (2) C1-c on
+  `guarded_three_lift_system` narrowed, still open (THEOREM H
+  discharges check 1 + the clearance floor of check 2 for the two
+  designed anchors when (HC2) fires; supplies no V-uniform source, no
+  representative, no prior history); (3) the rigid terminal chain
+  priced out on the route (reopening: residual-freedom ansatz only);
+  (4) pivot_weld scratch, UNFILED and unaudited: THEOREM H FIRES at
+  n=1176298809, h=31, (D,m,L,V)=(2,3,14,1) — the corpus sentence
+  "exhibiting one orbit on which it fires is open" is stale; the
+  correction + witness filing belong to the pivot_weld/parent filing
+  pen (their frontier names it their successor pass's first order of
+  business), NOT to this scout; the earlier-history guard, not (HC2),
+  caps that instance at V=1. A survey angle re-hunting a small-V
+  firing instance would duplicate scratch-settled work — fenced.
+- **Ledger moves**: none — `math/lemmas.md` untouched by the wave; no
+  row this ledger consumes moved; no refuted-row repairs touching
+  graded leads.
+- **Registry note**: budgets per-run; run-130 recorded spend $36.45
+  after 130.1 (all seven step rows priced), arm $1025, reserve $85 —
+  remaining ≈$985 at this seat. The unrecorded-burn flag still rides
+  two kills (20.14 order $60–120 on run 93; 130.1 order $20–50 on run
+  130). Session arm $170 (max_iter_cost) is the binding fan-out
+  constraint per the 20.4 rule. GO verdict in `tmp/prepare_deltas.md`.
