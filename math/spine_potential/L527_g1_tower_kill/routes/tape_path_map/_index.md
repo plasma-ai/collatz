@@ -172,7 +172,7 @@ the two meet only at the war statement itself.
    cell; positive factor entropy does not force positive effective
    dimension). The demand law's surviving shape is the door's Ψ-form
    (arithmetic obstruction at finite scale, unbounded on the residual
-   cell — the bar and its three-supplier failure ledger on
+   cell — the bar and its four-supplier failure ledger on
    [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]),
    and its irreducible target is the LIFT-BIT TAIL: the cell's grammar
    must forbid an eventually-zero lift-bit sequence (tail-consuming,
@@ -200,12 +200,24 @@ the two meet only at the war statement itself.
    ([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]],
    conditional on the published import, H1-blind), and both explicit
    cell words' tapes are proved non-terminating. The residual face of
-   t2, named exactly: conductor arrives before the forced depth
-   modulus AND the past carry residue keeps hitting the zero-window
-   coset despite clearance → ∞ — the claim-sized lane is
-   `clearance_carry_digit_correlation` (couple the past-facing carry
-   state to L577's future-facing clearance; finite-window or size-only
-   statements repeat the walled branch).
+   t2 now carries its obstruction record
+   ([[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation]]:
+   the exact transport (T)/(A), the THEOREM U circularity split, the
+   headroom law (H)/(H*), and the 14/41 depth-strip verdict — tier 0,
+   candidate proof). The conductor-before-depth escape face is **not**
+   shortened by the transport pass: the `2^d <= 3^O < 2^{(55/41)d}`
+   stratum it deletes was already empty at late times on every
+   realized orbit (free zone;
+   [[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]],
+   tier 0), so GAP t2's object is unchanged. What the pass does settle
+   is a **currency**: the demand transport across an anchor hop is
+   exactly THEOREM U on the residual class (no new exclusion), the
+   conductor-headroom law (H*) is the size ledger in another
+   denomination, and every effective irrationality measure for
+   `log2 3` is silent at every late anchor with margin tending to 1.
+   GAP t2's remaining object is therefore digit avoidance on the
+   supercritical carry face, in a currency that is neither size, nor
+   rational approximation, nor the hop identity.
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's
