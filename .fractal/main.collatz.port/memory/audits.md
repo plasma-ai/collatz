@@ -51,6 +51,59 @@ updated: 2026-07-30T21:16:45Z
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
 
+## 61.3
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T02:44:58Z
+- **Iteration:** 61.3
+- **Central claim:** ladder rigidity — the keyhole surface's whole reading
+  (the residue family `(r_j)_j`, which the corrected information ledger
+  proves is the exact information content of labels, dlog data, and all
+  event streams) determines the 2-adic seed exactly up to an additive
+  integer translation ranging over an explicit interval of at most
+  `min_j ⌈2^{A_j}/D_j⌉` values — at most 7 on the pinned transport spine,
+  at most 20 on the certified convergents from (8,5) up — with the fiber a
+  run of consecutive integer translates, the deficit restored by the
+  canonical lift index at ONE rung, and the single-rung deep-window defect
+  exactly one carry bit (Proposition 4's criterion, 2020/7153 at (19,12)
+  s=8). Beside it: the posed L1/L2/L3/L5 ledger readings refuted with exact
+  witnesses, and RESOLVE's cylinder-inhabitation witness (an explicit
+  computable TIF*-class word in every cylinder, diagonal exclusion) closing
+  the plan's L4 clause at full finite granularity.
+- **Verdict:** SURVIVED — not refuted by this pass. This seat's own checks:
+  (1) a fresh independent implementation
+  (`tmp/review/review_rigidity_audit.py`, no code from any seat, printed
+  output read this session — ALL REVIEW AUDIT CHECKS PASS): exhaustive
+  fiber structure over all 2^8 and all 2^19 seeds (108,157 fibers —
+  consecutive runs, max 7, Lemma-1 predicted interval equals the actual
+  fiber for EVERY fiber), the Corollary-3 pin (residue family + lift index
+  at (8,5) is injective), Proposition 4's carry counts 4040/2020/1010 at
+  (19,12) s=7/8/9 by my own criterion, (LC) margins on the deep ladder
+  (25<2^5, 92<2^8, …), the 7 and 20 bounds, and a 60-sample big-integer
+  deep-ladder probe (5,3)…(149,94) with break-one-step-outside; (2) Lemma
+  1, Theorem 2, Corollary 3, and Proposition 4 hand-walked at this seat —
+  sound, including the (⇐) direction and the A_J→∞ upgrade; (3) the
+  witness construction's DIV* leg (zeros O(√N)), H1 leg (suffix-maximum pd
+  at run starts, the 5d ≥ 3j+9−2z_j pinch, tail zeros never pd), and
+  diagonal exclusion walked at this seat — sound. The chain's records are
+  consistent: CONVERGE independently verified all 8 ATTACK claims (own
+  implementations, own factorizations) and repaired the one proof gap
+  (general-A no-go), RESOLVE re-ran everything digest-verified and
+  spot-checked Claim 4 with its own route. Tier language: everything
+  author-recorded tier 0; the refuted posed readings carry their exact
+  witnesses on the staged page; no kill force, no TIF*/L527 progress
+  claimed anywhere, and the staged pages say so verbatim.
+- **Fingerprint (computed after all writes):** `d13919c7208eaef59ffcf95039c3d8352d9f6d9a`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 61.2
 
 - **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity

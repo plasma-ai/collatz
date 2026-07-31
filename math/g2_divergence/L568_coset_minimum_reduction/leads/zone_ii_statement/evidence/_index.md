@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T21:18:17Z
-updated: 2026-07-30T21:18:17Z
+updated: 2026-07-31T02:58:33Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence
@@ -18,6 +18,11 @@ updated: 2026-07-30T21:18:17Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/_index|..]]
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/main.py|main.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/_index|verify/]]: Grading record for the fresh-context adversarial verification of this
+lead's statement card, five-probe evidence tree, and the sibling
+dlog-boundary paragraph: per-component verdicts, the reproduced
+evidence-gating exhibit and its applied repair, and the graders.
 
 ***
 
