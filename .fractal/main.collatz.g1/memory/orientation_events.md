@@ -7,12 +7,34 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T11:20:00Z
-updated: 2026-07-31T20:25:00Z
+updated: 2026-07-31T20:35:00Z
 ---
 
 # orientation_events
 
-## PARKED: pivot_weld merge, substantive conflict (3.18 PREPARE; PLAN 3.18 reconciles)
+## Pause-window continuation: pre-pause 3.18 ≡ post-pause 134.1 (cadence re-anchor owed at PLAN)
+
+The operator paused the fleet after the 3.18 PREPARE (census ce11db01,
+canon adopt e468ccb9), deployed the 00-PREPARE order-of-acts canon
+fleet-wide, and relaunched this node in continue mode; the loop's
+iteration numbering changed (this node: 3.18 → 134.1; children carry
+their own counters — reach_wave 120.x, afs 109.x). Every iteration-keyed
+trigger memory states in 3.x terms binds the matching 134.x seat: the
+3.18 PLAN intake list (frontier), the pivot_weld attached reconciliation,
+docket #11's spawn gate, and the maps full-reconciliation cadence (last
+full pass = 3.16; every-third-iteration cadence makes THIS iteration the
+third). Per the new canon_friction credit-outage entry merged this seat,
+the first attached seat — PLAN 134.1 — re-anchors all iteration-keyed
+cadences explicitly and records the mapping. A second PREPARE ran at
+134.1 post-pause on top of the 3.18 census: parent wave 9531fab6/
+18ff18cf/c4d91cac merged clean (canon pages + L527 index link rows;
+zero conflicts), leads index mechanically regenerated (wiki update),
+no new commons-ladder directories, all three active children
+(reach_wave, afs, scout) freshly restarted with only canon-adopt/auto
+commits on their branches. Entry drops when PLAN 134.1 records the
+re-anchor.
+
+## PARKED: pivot_weld merge, substantive conflict (3.18 PREPARE; PLAN 3.18 ≡ 134.1 reconciles)
 
 `git merge main.collatz.g1.pivot_weld` aborted at 3.18 PREPARE on a
 substantive both-sides conflict in

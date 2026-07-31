@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T20:04:43Z
+updated: 2026-07-31T20:32:50Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -347,6 +347,16 @@ equal-composition de Bruijn class (Horn B): the (H) instrument is dead
 universally, alive exactly at forced superpolynomial complexity.
 Positional only; no integer realizer asserted; nothing here closes
 L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/_index|halving_realizer_correctness/]]: Candidate all-of-L_{3/2} correctness for the five-state
+division-by-two relation and a delay-optimal strict
+right-sequential realization: externally restricting both tapes to
+canonical words, the raw relation's graph is exactly
+{(<2n>, <n>)}, carried by the invariant N' = 2N + c and its
+accepting-split telescope [in] = 2[out]; the restricted function is
+a total 9-state sequential transduction with no final-output
+function and optimal delay 2. Canonical-language restrictions
+remain external; five and nine states are realization counts.
 
 [[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter/]]: The measured perimeter of the 2-adic cyclotomic-Hankel window
 (candidate proofs P1-P7): Rochev (1.13) covers the corridor iff
@@ -765,6 +775,23 @@ system. The band-to-digit collision cannot exclude L614's saturation
 word at ANY K (complexity x height for K >= 193, the exact cylinder
 R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/_index|transducer_carry_sustainability/]]: Candidate exact carry-sustainability restatement of L527 on the
+base-3/2 halving machine: tape length equals initial length plus
+printed odd writes minus terminal-carry offsets, and explicit scale
+bounds identify divergence with that deficit tending to infinity.
+The offset law has an exact length-class form (threshold test on the
+ceil(3x/2) recursion), making an exact height-indexed window relation
+computable; a sound freed-carry top-window NFA gives unconditional
+necessary structure on realized offset tails at height (11 forbidden
+from k=4 once outputs reach length four; the consecutive-halving
+exception set over all orbits is exactly {4}). The divergent-orbit
+mean offset is pinned to log_(3/2)(2), which kills mean-band poses at
+every window scale; the offset word is identified as the Sturmian coding of
+the rotation by 2 - log_(3/2)(2), with the window hierarchy computed
+to converge to that coding's factor structure through length 12 by
+scale k=13. The abstractions are ghost-admitting and leave the
+coherent-bottom/integrality (intercept/theta-jitter) channel open.
 
 [[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy
 (shell / strip / deep) crossed with increment periodicity and
