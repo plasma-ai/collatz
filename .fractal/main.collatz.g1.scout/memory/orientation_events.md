@@ -357,6 +357,19 @@ inside PREPARE leaves the deltas-stamp check blind (stamp matches, brief
 consumed); the seating note in this iteration's second plan is the
 workaround of record. First occurrence of this shape — not yet a pattern.
 
+## 19.14 tail — third consecutive occurrence of the tail re-deployment pattern (additive mark)
+
+The harness re-deployed 19.14's PLAN step after the attached session had
+run the full loop to COMMIT (f2945e09). Identical to the 19.12/19.13
+tails; the adopt-and-close shape handled it again (tail plan
+plans/2026-07-31T04:24:11.774Z-19.14-iteration_tail_adopt_and_close.md).
+The 19.14 plan of record's execution note pre-registered this answer —
+the tail is now routine. The standing canon-revision evidence holds:
+either the harness should detect a completed iteration (HEAD commit
+label matches the current run.iter) or the canon should name the
+adopt-and-close tail as the standing shape; each tail costs ≈$16–35 of
+pure verification.
+
 ## 19.13 tail — harness step re-deployment after a completed attached loop (SECOND occurrence: now a pattern)
 
 The harness re-deployed 19.13's PLAN step after the attached session had
