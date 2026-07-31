@@ -59,9 +59,9 @@ finite-change washout and exact conductor censuses, conditional F-TIF
 equivalence, exact natural-partial-sum facts, and the inverse-cylinder
 bijection survived that pass at their stated scopes. The re-scopes and the
 witness are author repairs and assert no verification tier; re-verification
-is owed. The owner's-grade section below predates this record and awaits the
-owning front's re-countersign (flagged by radio); the page's own obstruction
-statements are the scoped ones of §5.
+is owed. The owner's-grade section below carries the owning front's
+re-countersign against this record at the §5 scopes; the page's own
+obstruction statements are the scoped ones of §5.
 
 ## Setting
 
@@ -436,13 +436,19 @@ wide-margin sanity guards in `new_work.py`. Full run under ten seconds.
 
 ## Owner's grade (the front that owns this ladder)
 
-**ADOPTED — rank 2 of this intake, as an obstruction record.** The FLOOR
-branch of the weld dichotomy's surviving shape (f) is
-dead-with-obstruction, and the two obstruction theorems are the adopted
-assets: (VII) — the partial sums' reduced denominators are exactly
-`3^{p+1}` with zero Diophantine quality at the real place — and (VII′) —
-the 2-adic proximity data is a bijection, exactly one prefix per target
-per depth. Both enter this front's instrument-design fences: no size or
-approximation-quality comparison at either place. Consumption condition:
-an outside-subtree tier-0 record — it informs this front's aim and
-fences, never supports a proof step here.
+**ADOPTED — rank 2 of this intake, as a scoped obstruction record;
+re-countersigned against the postrepair record above.** The
+natural-partial-sum and levelwise-cylinder comparisons feeding the
+FLOOR branch of the weld dichotomy's surviving shape (f) are sterile at
+their stated scopes, and the two obstruction statements are the adopted
+assets: (VII) — the natural partial sums carry exact reduced
+denominators `3^{p+1}` and approximate the real limit worse than
+`1/q_p` — and (VII′) — the levelwise 2-adic proximity data is a
+bijection, exactly one prefix per target per depth. Both enter this
+front's instrument-design fences at exactly those scopes — no
+natural-partial-sum comparison at the real place, no levelwise
+cylinder-count comparison at the 2-adic place — while the general
+approximation-quality route stays open (the sparse `110/101` Liouville
+witness of §5). Consumption condition: an outside-subtree tier-0
+record — it informs this front's aim and fences, never supports a proof
+step here.

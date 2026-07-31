@@ -128,3 +128,15 @@ door's unconditioned baseline).
   even-density → 1/2) is whole-conjecture currency and carries the
   H2-OVERLAP flag if ever read as a horn statement.
 - No export into the Z-number problem; content flows inward only.
+
+## Owner's grade (G1 front)
+
+**ADOPTED — with the gate's probe verdict recorded.** The route stands
+as the only coordinate system on record where scale is height, and its
+fate rides entirely on the ÷2 tape lemma; on that gate the
+suffix-local branch is refuted-as-probed — edits to the second tape
+are global — so the dichotomy's wall branch is the live one, filed
+with its reopening condition ("any transducer class realizing ÷2 on
+`L_{3/2}`") and the lane import-structure-only as fenced. The Z-number
+calibration and the state-conditioned push-out ride as the lawful
+residue.

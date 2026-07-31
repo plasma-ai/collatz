@@ -21,11 +21,12 @@ desc: |
   Psi-form missing object — a functional Psi(w, K) with (i) an
   arithmetic obstruction at finite scale (every realizer
   M >= Psi(w, K)) and (ii) sup_K Psi = infinity on the residual cell —
-  with its three-supplier ledger (collision, description, LOCK) all
-  failing (ii), the height-arrival diagnosis (bind at scale K before
-  the height reaches 2^K), the lift-bit tail as the one irreducible
-  target, and lane pricing against spawning one-family linear-forms
-  kills. A fragment ledger, price displays, and obstruction records
+  with its four-supplier ledger (collision, description, LOCK,
+  per-fiber measure) all failing (ii), the height-arrival diagnosis
+  (bind at scale K before the height reaches 2^K), the lift-bit tail
+  as the one irreducible target (laws of record on the
+  lift_bit_law_of_record lead), and lane pricing against spawning
+  one-family linear-forms kills. A fragment ledger, price displays, and obstruction records
   carry the rest.
 tags: []
 sources: []
@@ -241,13 +242,14 @@ Why this and not a word-space property: by the descriptive-axis wall
 content is exactly the separate provability of (i) from arithmetic and
 (ii) from the cell. The Ψ-form makes that split explicit.
 
-**The Ψ-ledger of record (three suppliers, three (ii)-failures).**
+**The Ψ-ledger of record (four suppliers, four (ii)-failures).**
 
 | Ψ | (i) | (ii) on `C_res` | Verdict and warrant |
 |---|---|---|---|
 | `Θ_w(K) = (2^K+1)/H*_w(p_w(K))` — the collision mechanism | proved (the firing inequality `2^K + 2 ≤ M·H*_w(p_w(K)) + 1`, `positional_height_complexity_fence`) | **FALSE** | THEOREM N: `sup_K Θ_w ≤ 2^{64}+1` on an explicit positive-entropy member (`collision_firing_boundary`), memberwise, K-range closed at every `K ≥ 65` by T1/T2 and finitely below; the root's reach bounds price it numerically (rate ceiling `γ·2^h ≤ log₂(9/4) < 2` so `K_0 ≥ 3` always; firing window `(log₂(M·h_1 − 1), K_0(γ,h))`, so reach is `M < 2^{K_0}+1`) |
-| `Ψ_desc(w,N) = 2^{K(w↾N) − a·log₂N} − 1` — description length | proved (the coding inequality `K(σ) ≤ log₂(R_N(σ)+1) + a·log₂N`) | **FALSE** | the descriptive-axis wall (W3): L614's saturation word is a computable member of `C_res`, and computable words have `K(w↾N) = O(log N)` |
-| `Ψ_lock(w,r) = (2^{⌈Q_r/5⌉} − 1)/H_w(r)` — the LOCK in the clearance currency | proved (below) | **not new** | Observation Z (below): unbounded only where the mantissa bank stays bounded, the face L579 already excludes for divergent orbits |
+| `Ψ_desc(w,N) = 2^{K(w↾N) − a·log₂N − a} − 1` — description length | proved (the coding inequality `K(σ) ≤ log₂(R_N(σ)+1) + a·log₂N + a`; the additive constant is load-bearing — the constant-free display fails at `(N, R_N) = (1, 0)`, where its right side is zero while prefix-free universality forces `K(0) ≥ 1`; for `N ≥ 2` the constant absorbs into `a·log₂N`) | **FALSE** | the descriptive-axis wall (W3): L614's saturation word is a computable member of `C_res`, and computable words have `K(w↾N) = O(log N)` |
+| `Ψ_lock(w,r) = (2^{⌈Q_r/5⌉} − 1)/H_w(r)` — the LOCK in the clearance currency | proved (below) | **not new** | Observation Z (below): unbounded only where the mantissa bank stays bounded — an inventory of which L579 excludes only the consecutive bounded-gap face on divergent orbits |
+| the per-fiber 2-adic irrationality measure ([[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame]], reach widened by [[spine_potential/L527_g1_tower_kill/routes/qlane_fold_program/_index|qlane_fold_program]]) | proved-candidate on covered fibers, height-arrival PASSED (a tail-consuming instrument; certificates of height `2^{0.9796K} < 2^K`) | **fails by GRAMMAR-ARRIVAL** | the instrument requires exact-ladder words, and generic residual-cell members never arrive; a landed measure yields the per-fiber zero-run modulus `≤ (μ − 1)N + log₂(1/C)` — the lift-bit tail killed on the covered fibers; the integer-slice weakening `μ_Z` (denominators `A₁ = 1`) is all TIF* needs |
 
 **Ψ_lock, stated and proved (candidate proof, tier 0, own chain).**
 
@@ -263,20 +265,31 @@ run point) gives `5a_r ≥ Q_r`, so `a_r ≥ ⌈Q_r/5⌉`; and
 `x_r + 1 = 2^{a_r}m_r` by the definition of the depth, so
 `x_r ≥ 2^{a_r} − 1`. Divide. ∎
 
+**Dependency standing (disclosure).** The proof's first step consumes
+L601's cylinder identity — the bridge from `M + S_r` to the actual value
+`x_r`, load-bearing, not notation. L601's live ledger row is proved,
+tier 0 (author-recorded, own chain — no independent-verification rung);
+the lock rides that standing until L601 crosses it.
+
 > **Observation Z (prose judgment on the axis, not a theorem).** Since
 > `2^{⌈Q_r/5⌉} ≤ 2^{a_r} = (x_r+1)/m_r`, every realizer gives
 > `Ψ_lock(w,r) ≤ (x_r+1)/(m_r·H_w(r)) ≤ M/m_r + o(1)`. So
-> `sup_r Ψ_lock = ∞` requires anchors whose mantissa bank stays bounded —
-> exactly the face L579 excludes for divergent orbits (bounded gaps with
-> a bounded mantissa bank is impossible past an explicit depth `d*(G,M)`;
-> the surviving face is unbounded bank, unbounded gaps, or sparse
-> non-consecutive recurrences).
+> `sup_r Ψ_lock = ∞` requires anchors whose mantissa bank stays bounded.
+> Of that bounded-bank inventory, L579 excludes only the consecutive
+> bounded-gap face: an infinite CONSECUTIVE anchor tail satisfying both
+> `g_n ≤ G` and `m_n ≤ M₀` is impossible past an explicit depth
+> `d*(G,M₀)`. Bounded banks with unbounded gaps, and sparse
+> non-consecutive bounded-bank recurrences, are expressly outside that
+> conclusion and are not excluded here.
 
 **Consequence of record.** L578's financing cap and L579's bank
-exclusion are two faces of one functional: the cap is lethal exactly on
-the face L579 has already closed. This sharpens L578(f)'s "financing
-caps and not a contradiction" and closes the LOCK axis as a source of a
-NEW Ψ.
+exclusion are two faces of one functional on the consecutive
+bounded-gap bounded-bank face — the one face L579 has closed; the cap
+is lethal there. This sharpens L578(f)'s "financing caps and not a
+contradiction". On the remaining bounded-bank faces (unbounded gaps;
+sparse non-consecutive recurrences) L579 concludes nothing, so the LOCK
+axis is narrowed, not closed, as a source of a NEW Ψ: a new supplier
+would have to bind on those surviving faces.
 
 **Calibration (runnable evidence).** Because Ψ_lock consumes neither
 divergence nor H1, it is testable on ordinary convergent orbits. Over
@@ -296,10 +309,10 @@ reach. The same run re-verifies L601's cylinder identity exactly at all
 28,133 anchors.
 
 **The bar's diagnosis (prose judgment — the pattern, not a theorem).**
-Each Ψ above is `2^{(exponent the word supplies)} / (height the orbit
-has reached)`, and in every case the word-supplied exponent is capped
-at a fixed fraction of the log-height: `K` by the complexity address
-arriving after `n*(K)` (THEOREM N's T1/T2, on
+Each of the first three Ψs above is `2^{(exponent the word supplies)} /
+(height the orbit has reached)`, and in every case the word-supplied
+exponent is capped at a fixed fraction of the log-height: `K` by the
+complexity address arriving after `n*(K)` (THEOREM N's T1/T2, on
 [[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]
 — the height reaches `2^K` first), `K(w↾N)` by computability, `Q_r/5`
 by the mantissa bank. Hence the bar in one sentence:
@@ -307,10 +320,20 @@ by the mantissa bank. Hence the bar in one sentence:
 > **The instrument must bind at scale `K` BEFORE the orbit's height
 > reaches `2^K`.**
 
-Every filed failure on this terrain is an instance of the height
-getting there first. A candidate instrument that cannot say where it
-binds relative to `n*(K) = min{n : P_n ≥ 2^K}` has not been priced
-against this bar.
+Every filed failure on this terrain is an arrival race lost: the first
+three rows lose to the height getting there first; the fourth passes
+height-arrival and loses on the other axis — GRAMMAR-ARRIVAL, its input
+class (exact-ladder words) never arriving at generic residual-cell
+members. A candidate instrument that cannot say where it binds relative
+to `n*(K) = min{n : P_n ≥ 2^K}`, and on which words of the cell its
+hypotheses hold, has not been priced against this bar.
+
+**Bar clarification (free-zone subsumption).** A demand region with a
+finite free-zone window (see
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]])
+is subsumed at every late anchor of every realized orbit and does not
+open this door; a posed demand law must exhibit an infinite free-zone
+window before it is priced.
 
 **The one target both walls leave standing (measured).** By L601,
 `ν(w) ∈ Z≥0` iff its binary expansion terminates, i.e. iff the lift
@@ -347,14 +370,22 @@ instrument predicts — so that instrument has a named target and a
 baseline, and must deliver DETERMINISTIC avoidance along the clearance
 grammar rather than an ambient marginal.
 
+**Currency record.** The lift-bit tail demand's laws of record are
+carried on
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]
+— the door's irreducible target is the lift-bit tail; that lead carries
+the laws, this bar carries the pricing.
+
 **What this bar does to the two remaining named shapes.**
 
 - **Measure extraction on ramp fibers**
   ([[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame]],
-  audit-gated on the Tschakaloff base): must be read as a Ψ and its
-  `sup_K` behaviour on `C_res` computed. A finite 2-adic irrationality
-  measure is (i)-shaped; the open question is whether its (ii) survives
-  the height-arrival diagnosis.
+  audit-gated on the Tschakaloff base): read as a Ψ — the ledger's
+  fourth row. A finite 2-adic irrationality measure is (i)-shaped and
+  passes height-arrival; its (ii) fails by grammar-arrival, and the
+  surviving question is the fold/multiplier uniformization
+  ([[spine_potential/L527_g1_tower_kill/routes/qlane_fold_program/_index|qlane_fold_program]]'s
+  moving-comb fold lemma), not the height race.
 - **Carry correlation / one-bit past horizon** (Mauduit–Rivat shape):
   an ambient equidistribution bound supplies (i) at best in measure,
   and the descriptive-axis wall applies verbatim to any almost-all
@@ -403,7 +434,7 @@ terrain is the lift-bit target above.
 1. H1 enters ONLY in the TENDING form (L577's fence 2; the shell's
    do-not-weaken warning is load-bearing).
 2. Nothing here bounds any orbit or closes any cell: the bar is a
-   demand on future instruments, and the ledger's three rows are
+   demand on future instruments, and the ledger's four rows are
    negative results.
 3. Root-deck rows (the exclusion law, the fence's THEOREM 1 and
    Corollaries, the corrected CAP law and the reach bounds) INFORM;

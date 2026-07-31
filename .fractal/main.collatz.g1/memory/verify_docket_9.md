@@ -5,10 +5,16 @@ desc: |
   L600 unlock row first, then the 3.13 lift-bit/theta wave (lift-bit
   law of record; surplus demand law; growing-gap theta kill R1/R2 +
   ramp Part A), the rows carried from dockets #7/#8, and
-  band_return_seed_floors. Status: STAGING — prices at the PLAN after
-  docket #8's grading; the root's pre-authorized independent cycle
-  for R1 may pull the theta rows into the root's own wave. Deferral
-  never becomes cancellation.
+  band_return_seed_floors. Status: COMMISSIONED at MANAGE 3.14 —
+  steward `verify_unlock_wave` ($150/$75/2h, 0/0/0, --no-sync
+  --local), seed cloned from the #8 lineage with fills rewritten,
+  spawn checklist green. START AT COMMIT 3.14: fill the FOUR
+  PIN_FILLED_AT_COMMIT_3_14 placeholders (2 in NODE.md + 2 in
+  00-PREPARE.md) with the fresh iteration commit hash, re-grep both
+  files clean, then `fractal node start main.collatz.g1.verify_unlock_wave`.
+  Row 4 (THETA) CONFIRMED staying (root B1091408); its verdict relays
+  to the root the same iteration it lands. Deferral never becomes
+  cancellation.
 tags: []
 sources: []
 created: 2026-07-31T06:55:00Z
@@ -42,8 +48,13 @@ demand-law cluster a REPAIR queue before it is a re-verify queue.
    RESOLVE-authored, REVIEW-audited SURVIVED): conditional on VW 1989
    (statement fidelity page-image-checked at two seats; proof never
    audited — the verify cycle should decide how that conditionality is
-   pinned). May be superseded by the root's pre-authorized independent
-   cycle (A505F34E) — if root prices it, this row drops here.
+   pinned). CONFIRMED STAYING (root B1091408: this node's wake runs the
+   first independent cycle; two survived cycles trigger the root's
+   concentration escalation — radio the first-cycle verdict up when it
+   lands). Note for the steward's commissioning: the 3.14 label
+   corrections on the ramp lead (novelty narrowed to first-APPLIED
+   instance; the printed-slice contact) land BEFORE the freeze pin —
+   the steward verifies the corrected statements.
 5. **band_return_seed_floors** (scout 20.8, adopted 3.13): audit
    surface named on the page.
 6. **L610 re-verify** (clears through L591's repair, landed 3.13).

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T07:10:39Z
+updated: 2026-07-31T09:12:03Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,28 @@ Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
 deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
+
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
+anchor of every positive realized orbit obeys
+2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+Consequences: the 14/41 depth strip, the conductor-floor firing
+region, and every effective-irrationality-measure face for log2 3 are
+EMPTY at late times on a realized orbit, each inside an explicit
+O = O(log M) opening window; the clearance carries the cap
+Q_r <= 5(log2 3 - 1)O_r + 5 log2(M+1). Its product is the executable
+SUBSUMPTION TEST: a decision procedure that returns, for any
+upward-closed depth-demand region, the exact O-window in which the
+region can live at all. Scope stated loud: a fixed-orbit tail
+instrument (L600 route-(ii)), never a word-side one.
+
+[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation/]]: Obstruction record: the exact lift-aware transport of the canonical
+carry residue across an anchor hop; its zero-tape specialization is
+exactly THEOREM U (circularity isolated). The conductor-headroom
+transport allows at most one late 14/41 depth-strip anchor — a
+verdict the free zone subsumes on the residual class. On the
+supercritical face L328 is quantitatively silent and the size floor
+has exponential room; the remaining object: correlating past carry
+residue with future-facing clearance.
 
 [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall/]]: The clearance-conditioned post-tape wall (candidate proof; tier 0):
 for every clearance threshold V, DIV-gauge threshold W, block length
@@ -98,9 +120,10 @@ rank-1 door (candidate proof; tier 0). (W1, cited from L601, never
 re-proved): some integer realizes w iff (R_N) is bounded iff
 nu(w) in Z>=0, so R_N -> infinity IS the target -- a demand law phrased
 as unbounded cylinder supply is never a reduction. (W2): a realizer M
-gives K(w|N) <= log2(M+1) + a log2 N, so every realizable word is
-computable with effective dimension 0 -- the dimension criterion is
-VACUOUS on L527's candidate set. (W3, the wall): L614's saturation word
+gives K(w|N) <= log2(M+1) + a log2 N + a (the constant absorbs into
+a log2 N for N >= 2), so every realizable word is computable with
+effective dimension 0 -- the dimension criterion is VACUOUS on L527's
+candidate set. (W3, the wall): L614's saturation word
 w* = 1^{d_0} 0 1^{d_0+1} 0 ... is a COMPUTABLE member of the fence's
 residual cell C_res (decreasing scores, growing clearances, DIV*,
 quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with

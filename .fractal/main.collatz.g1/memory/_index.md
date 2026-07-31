@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-31T07:05:17Z
+updated: 2026-07-31T09:28:17Z
 ---
 
 # memory
@@ -99,10 +99,11 @@ LIFTED at this grading; repair queue = 3.14 REVIEW; L600 unlock row
 L600 unlock row first, then the 3.13 lift-bit/theta wave (lift-bit
 law of record; surplus demand law; growing-gap theta kill R1/R2 +
 ramp Part A), the rows carried from dockets #7/#8, and
-band_return_seed_floors. Status: STAGING — prices at the PLAN after
-docket #8's grading; the root's pre-authorized independent cycle
-for R1 may pull the theta rows into the root's own wave. Deferral
-never becomes cancellation.
+band_return_seed_floors. Status: PRICED at PLAN 3.14 ($150); spawns
+at MANAGE 3.14 after the REVIEW repair wave. Row 4 CONFIRMED staying
+(root B1091408: the first independent theta cycle prices from THIS
+node's wake; radio the first-cycle verdict to the root when it
+lands). Deferral never becomes cancellation.
 
 ***
 
