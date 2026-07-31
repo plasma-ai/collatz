@@ -7,10 +7,43 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T11:20:00Z
-updated: 2026-07-31T03:25:00Z
+updated: 2026-07-31T20:25:00Z
 ---
 
 # orientation_events
+
+## PARKED: pivot_weld merge, substantive conflict (3.18 PREPARE; PLAN 3.18 reconciles)
+
+`git merge main.collatz.g1.pivot_weld` aborted at 3.18 PREPARE on a
+substantive both-sides conflict in
+`math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index.md`,
+Reduction item 2 (merge base 846b9ea1; child branched before 3.17).
+OURS (3.17, baf35c21): base naive descent-tail text + my added
+parenthetical "the PD HALF is discharged at candidate rung by the pd
+decision horizon section below (3.17); the Q half stays owed".
+THEIRS (pivot_weld 72.7, c9b87c6f): full rewrite — the naive "during
+the tail Γ falls ≥ 5 per letter" law is FALSE (counterexample
+x_e = 2, L = 1: D3(2) = 1 against a predicted 0; an even step sends
+x+1 to (x+2)/2); corrected law LEMMA B-tail
+(H = D3(x_e) ≤ max(0, 3·log2(x_e + 2^L) − 5L), the tail buys exactly
+2 bits/letter against the odd part) and THEOREM H ((HC2) makes only
+the FIRST TWO designed anchors pd at the R2 threshold; earlier pd
+flags and clearances NOT word-decided; C1-c stays open) — both filed
+on `rooted_growth_certificate`, arriving only with the parked merge.
+NOT actually contradictory on inspection: the horizon lemma is
+site-local (window length W*(L,H) budgets in H, which the designed
+word does not determine), the child refutes design-uniform
+word-decidability — but the weld requires stating that quantifier
+distinction, and my 3.17 horizon-section PREAMBLE repeats the refuted
+"drops the score ceiling ≥ 5 per letter, closing the horizon inside
+the word" a-fortiori sentence in a non-conflicted region (a mechanical
+theirs-take would leave the file self-contradicting). Judgment never
+runs detached → parked per the PREPARE charter. Tree left
+committed-clean at be7aee06; parent radioed 21E0421E. PLAN 3.18: redo
+the merge attached, take the child's item 2, weld the quantifier
+distinction, repair the preamble, keep the horizon lemma + machine
+leg (they stand on the kernel clock, not the refuted law). Entry
+drops when the reconciled merge lands.
 
 ## Fleet-wide lean worker kill (MY CAUSE, PREPARE 3.13; fleet notified)
 

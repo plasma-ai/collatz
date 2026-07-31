@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-31T19:10:00Z
+updated: 2026-07-31T20:25:00Z
 ---
 
 # frontier
@@ -200,6 +200,78 @@ images at three seats] + R1(a) [frozen tier-0 carrier]):
   L527 exactly as open; entry 5 (general-word transfer) untouched —
   but the wall is now measured in both frames and the demand
   concentrates on the transfer with per-period prices stated.
+
+**Fleet state (3.18 PREPARE census):** parent MERGED (ab24c21e; two
+trivial `elapsed_seconds` conflicts in the tschakaloff ramp probe
+outputs resolved parent-side; upstream now gitignores
+`evidence/output` paths as "regenerate-on-demand rows" while the
+files stay tracked — staging the resolution needed `git add -f`;
+possible upstream intent to untrack outputs, worth a PLAN look).
+**pivot_weld merge PARKED** — substantive conflict in
+`routes/deficit_correlation_closure/_index.md` Reduction item 2: my
+3.17 side keeps the naive descent-tail text + the parenthetical
+claiming the pd half of word-decidability discharged by the pd
+decision horizon (site-local, H-budgeted window); pivot_weld 72.7
+refutes the naive `Γ falls ≥ 5 per letter` law theorem-grade
+(counterexample x_e = 2, L = 1; corrected LEMMA B-tail / THEOREM H on
+`rooted_growth_certificate`, which also arrives only with that merge)
+and asserts earlier pd flags/clearances NOT word-decided; the weld
+needs the site-local vs design-uniform quantifier distinction spelled
+out AND a repair of the 3.17 horizon section's preamble (it repeats
+the refuted ≥ 5 phrasing in a non-conflicted region) — PLAN's first
+order of business, radioed 21E0421E (full record:
+orientation_events.md). **Parent 1.20/1.21 wave onto MY ladder:**
+the `digit_forcing` DOOR now stands in L527's doors dir
+(sponsor-armed $3,000 root-side program, bar filed first;
+root child `main.collatz.door_digit_forcing` works it) +
+`digit_forcing_alignment_bridge` lead (420 lines, dictionary +
+N1/N1'/N2 + THEOREM R2 partition, audit SURVIVED) — coordination
+with the root program and grading/adoption on my ladder are MINE;
+`event_stream_cap` route heavily extended (+1,028-line evidence main,
+probe_residue_lock util); NEW L527 routes from the root scout —
+`complexity_amplification_floor`, `m_transport_lemma`,
+`sunit_alignment_bridge`, `transparent_collaboration_lemma`,
+`unified_pin_lemma`, `psi_shift_escape_display`,
+`reprice_by_s_discriminator`, `window_floor_strip_kill` — and lead
+`w_r_rent_witness`; grading/adoption MINE. **Ledger:** L647 tier
+0 → 1; L690–L692 minted (keyhole ladder rigidity/optimum/two-rung
+decoder, tier 0); L565/L619/L643/L645/L646 row edits at tier 0; NO
+foundation-row moves (L315/L527/L328/L305/L521/L378/L379/L381/
+L426–L428 unchanged). **helm/ledger.md:** g1 front re-armed
+9,000 → 15,000 with +6,000 EARMARKED to the realization lane (the
+chart's realization layer = L601's integrality of ν(w); terms ride
+radios 33CB3FC3/6431FFE8 — SYNC reads); the digit-forcing door
+program armed $3,000; a one-time sponsor-ordered push exception
+recorded, prohibition unchanged before/after. chart.md, orders.md,
+NODE.md, anatomy, vetting lens ALL UNCHANGED
+(wiki/lean_authoring.md +9 lines). **Children:**
+afs_transducer_kill 109.1–109.2 MERGED (82160817), ON TRACK
+$142.78/$450 = 32% (status active/stopping): filed
+`transducer_carry_sustainability` lead (carry-sustainability
+restatement of L527 on the halving machine — exact growth/deficit
+law, k=3..8 window NFAs with the 11-ban, exact length-class/offset
+laws, sturmian rotation identification) + `afs_tape_dichotomy` route
++ halving-realizer correctness lead at candidate rung; REVIEW refuted
+N4/N6 as staged via the terminal-cycle counterexample and filed
+corrected statements; flagged an L393 evidence write-home defect to
+me — grade the flag and the filings at REVIEW/MANAGE. pivot_weld
+EXITED on cost reserve ($424.93/$450): 72.7 corrected tail law +
+72.8 wind-down — theorem h FIRES, witness n = 1176298809
+(D2 m3 L14 V1) verified attack+converge+resolve in child scratch,
+REVIEW produced NO AUDIT, corpus filing DEFERRED, witness pinned in
+child memory; merge parked (above) — retirement, the deferred-filing
+custody, and the reconciled merge are MANAGE/PLAN work. scout
+93.4–93.5 MERGED (be7aee06), STOPPED: the 93.5 (20.14) fan-out
+KILLED at seat end with ZERO reports — 8 not-surveyed debt rows + 5
+dead-at-plan rows booked, null-cost step flag on the registry,
+envelope retune evidence radioed to me; RE-ARM CONSUMED $725 → $1,025
+($537.20 = 52%); relaunch 93.6 staged from the standing plan at
+reduced width — restart custody is MANAGE's. verify_reach_wave
+(docket #10) STOPPED at $21.49/$150 with recent activity (last ~3m)
+— started per the 3.17 trigger but not completed; MANAGE checks
+whether it needs restart or grading. Retired-quiet: sparse, supply,
+and all pre-#10 verify branches at zero new commits. wiki lint clean
+after merges; integration radios 21E0421E + AD56FAE3.
 
 **Fleet state (3.17 PREPARE census):** all four ready children MERGED
 clean (parent 9eccc51c + pivot_weld 94618dff + scout b519fceb +
