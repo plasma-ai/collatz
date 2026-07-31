@@ -1,0 +1,94 @@
+{
+  "all_pass": true,
+  "arithmetic": "integers and Fraction only",
+  "boundary": [
+    {
+      "N": 32,
+      "delta": 1,
+      "first_depth": 32,
+      "prefixes": 32
+    },
+    {
+      "N": 32,
+      "delta": 3,
+      "first_depth": 1,
+      "prefixes": 32
+    },
+    {
+      "N": 32,
+      "delta": 5,
+      "first_depth": 2,
+      "prefixes": 32
+    },
+    {
+      "N": 64,
+      "delta": 1,
+      "first_depth": 64,
+      "prefixes": 32
+    },
+    {
+      "N": 64,
+      "delta": 3,
+      "first_depth": 1,
+      "prefixes": 32
+    },
+    {
+      "N": 64,
+      "delta": 5,
+      "first_depth": 2,
+      "prefixes": 32
+    },
+    {
+      "N": 128,
+      "delta": 1,
+      "first_depth": 128,
+      "prefixes": 32
+    },
+    {
+      "N": 128,
+      "delta": 3,
+      "first_depth": 1,
+      "prefixes": 32
+    },
+    {
+      "N": 128,
+      "delta": 5,
+      "first_depth": 2,
+      "prefixes": 32
+    },
+    {
+      "N": 256,
+      "delta": 1,
+      "first_depth": 256,
+      "prefixes": 32
+    },
+    {
+      "N": 256,
+      "delta": 3,
+      "first_depth": 1,
+      "prefixes": 32
+    },
+    {
+      "N": 256,
+      "delta": 5,
+      "first_depth": 2,
+      "prefixes": 32
+    }
+  ],
+  "claim": "L601",
+  "critical": {
+    "DIV_lower_den": 2,
+    "DIV_lower_num": 83,
+    "O_N": 243,
+    "P_den": 39402006196394479212279040100143613805079739270465446667948293404245721771497210611414266254884915640806627990306816,
+    "P_num": 87189642485960958202911070585860771696964072404731750085525219437990967093723439943475549906831683116791055225665627,
+    "length": 384
+  },
+  "eventually_zero": true,
+  "negative_failing_input": {
+    "mutation": "carry injection 2^k -> 2^(k+1)",
+    "rejected_prefix": 1,
+    "seed": 3
+  },
+  "nu_zero": true
+}

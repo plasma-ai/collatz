@@ -152,5 +152,9 @@ portfolio duty holds: genuinely distinct maps and route studies are
 welcome beside them -- a map through the new-arithmetic door
 directly, or through a reformulation -- and the gap docket of the
 map of record is the front's posed sub-problem set until a rival
-shortens the path. The shelf grows by authored rivals, never by
+shortens the path. Beside the four, the conductor-discrepancy orbit
+reformulation stands as the strongest un-mapped route study on the
+shelf: the moving-modulus congruence form whose posed bridge (the
+geometric-sumset avoidance) would seed a fifth map if it lands. The
+shelf grows by authored rivals, never by
 imitation of the incumbent's shape.

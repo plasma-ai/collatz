@@ -239,3 +239,22 @@ gains weight from the S-unit/radical and coset closures on the
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
 door: with those currencies priced out, the integrality address
 carries the surviving injection load.
+
+## Re-price against the firing boundary, and the decision of record
+
+The collision instrument's residual on the supply class is
+entropy-indexed, not height-indexed
+([[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]),
+so this ramp family's claim to inhabit the residual re-prices against
+positive-entropy words. The ramp's own height/complexity profile is
+unverified prose judgment on this page's terrain — nothing here computes
+it against the entropy-indexed bar. And the canonical
+`d_{i+1} = d_i + 1` ray IS the saturation word of
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614]], which
+lies outside firing.
+
+**Decision of record (owner).** The ramp's mint is HELD. Conditions to
+lift, both required: the family mechanism reaching a second survived
+independent cycle — which routes to kernel verification under the
+standing concentration ruling — and the profile verified against the
+entropy-indexed bar.

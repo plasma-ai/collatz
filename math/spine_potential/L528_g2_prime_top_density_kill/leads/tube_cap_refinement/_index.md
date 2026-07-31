@@ -99,12 +99,14 @@ certified by anything on this page.
   (twin answer). The `+1` enters through the anchor telescope supplying
   the band and the polynomial height law.
 - **No cap-law wall**: the cap law on
-  [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
-  requires exponential height (`Φ(n) ≥ 2^{γ'n}`); the band envelope here
-  is polynomial — outside its hypothesis set. Separately, that card's
-  θ-bracket boundary `θ* = (√13−3)/2` is a HEIGHT exponent while this cap
-  is an ENTROPY rate: the two are dimensionally incomparable, and no
-  instant composition between them exists.
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
+  assumes an exponential height lower bound (`Φ(n) ≥ 2^{γ'n}`), whereas
+  the band envelope here is polynomial. Even under its own hypotheses the
+  corrected law gives only eventual finite localization, not a categorical
+  residual wall. Separately, that card's θ-bracket boundary
+  `θ* = (√13−3)/2` is a HEIGHT exponent while this cap is an ENTROPY rate:
+  the two are dimensionally incomparable, and no instant composition between
+  them exists.
 - **Non-uniformity inherited**: the transfer card's `c`-family carry
   constant satisfies `S_∞(c) → ∞` as `c ↓ 1` ("no statement here is
   uniform in `c`"); the pinch above is a fixed-`c` statement on the band

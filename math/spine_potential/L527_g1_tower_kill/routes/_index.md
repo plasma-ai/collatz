@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T17:56:36Z
+updated: 2026-07-31T01:41:15Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -33,6 +33,17 @@ and the demand fragments as held links; the demand rate law
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure/]]: The fused-pivot route: a descent tail makes the no-hijack event a
+theorem of the word (the ceiling kill), so the whole k >= 2
+whole-history repair reduces to one arithmetic statement — the
+conditional-deficit non-vanishing on designed words. The exact
+conditional deficit law (geometric below the prefix boundary, one
+atom per cylinder above) and the rigidity collapse make the atom
+question bijectively short-integer orbit statistics; constructed
+k = 2 witnesses at V = 5 and V = 7 supply the frontier; the
+ceiling-tail modular sieve names the first concrete instance.
+Lead language throughout.
+
 [[spine_potential/L527_g1_tower_kill/routes/deficit_weighted_census/_index|deficit_weighted_census/]]: The deficit-weighted census route on gap g1, aggregate form: for
 every theta in (0, 1/2) the gap-1 face of the horn is equivalent to
 the decay W_N(theta) = sum over class words of theta^bitlen(R_N) to
@@ -42,6 +53,19 @@ sector is branching-rigid by the window chain law with one-branch
 pruning under the lift. The posed missing input: a theta-weighted
 recurrent-exit law on class survivors. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/envelope_adaptive_reach/_index|envelope_adaptive_reach/]]: Route: the adaptive-envelope reach predicate A4 -- for aperiodic w
+with envelope E*_w(n) = max_{N<=n} P_N(1+S_N), the condition
+liminf_K (log2 E*_w(p_w(K)) - K) = -infinity forces no positive
+integer to realize w, hence nu(w) not in Z>=0: TIF*'s obligation
+discharged on every DIV*-and-H1 member it covers. One membership
+predicate unifying the collision mechanism's four filed kill
+instances; residual = the {exp-or-worse envelope} x
+{at-or-above-firing complexity} quadrant. Posed sub-problem: the
+six-line proof (collision + necessity via the L601 sandwich) plus
+analytic envelope/complexity bounds for the four named families.
+Exact finite classifier validated through 200,000-letter prefixes
+(three-versus-one split). Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often
 escape from ONE fixed residue class per depth bound — factoring
@@ -49,6 +73,15 @@ along the map's own docket (Fork B, the pd-anchor fixed-target
 face, sufficient with zero bridge; Fork C, the sparse-excursion
 complement, gap g2's territory). Serves g1. Posed: the
 word-functional truncated system with integer realizability.
+
+[[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame/]]: The measure-extraction endgame: the verified AP-ramp construction
+upgrades to a finite 2-adic irrationality measure mu ~ 48-49 by the
+standard two-consecutive-forms refinement, buying the sub-par
+deficit ceiling (1 - 1/mu)K ~ 0.98K on explicit fibers — the
+census route's currency — and the sparse-edit transport ring
+(edit-position ratio kappa > mu(1+L3)+1 ~ 127), the first covered
+family beyond eventual agreement. Gated on the tschakaloff base
+audit. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the
@@ -81,6 +114,15 @@ theorem-shaped motion of digit mass (the tape-infinitude currency)
 along the demand stream. A fragment route; its composition target is
 the reload law (digit-mass non-autarky), the door's frequency law in
 tape coordinates.
+
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: The strip closure at zero entropy: every DIV*-and-H1 word with
+margin O(log N) and zero factor-complexity entropy has no
+positive-integer realization — a one-page composition of the
+band-to-digit exclusion law with L601's cylinder identity and
+Fekete's lemma, upgrading the W-star single-word kill to a class
+statement and pinning the strip residual to the entropy cell
+h(1+c) >= 1. Rides the exclusion law's own audit gate. Lead
+language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
 the tape-infinitude equivalence (L601), the finite-window

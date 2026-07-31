@@ -218,3 +218,15 @@ the minrep sequence eventually locking onto THEOREM U with equality in
 `Z` — one address in five vocabularies (deficit rigidity / repulsion /
 exit rate / spectral subcriticality / minrep non-locking); an
 equivalent restatement, never a new reduction.
+
+## Owner's grade (the owning front)
+
+**ADOPTED (owner's pass).** The census equivalence — the gap-1 face
+holds iff `W_N(θ) → 0` for every `θ ∈ (0, 1/2)` — is instrument-grade
+on the counting face. Its posed missing input (the θ-weighted
+recurrent-exit law on class survivors; `Σ η_N = ∞` suffices) is
+genuinely distinct currency from the collision instrument's
+entropy-indexed residual: the census weight is the seed's bitlength at
+the same integrality address, so the two attack the address from
+different sides. No subsumption is claimed in either direction — per
+the duplicate-disposition rule, incomparability is recorded explicitly.

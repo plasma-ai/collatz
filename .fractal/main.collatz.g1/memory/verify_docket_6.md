@@ -6,12 +6,12 @@ desc: |
   (L600 -> L601 -> L599 -> L428 statement-level repairs, spares
   L578/L579/L580 surface re-checks) + the undercut-clearance
   dictionary transcription lot + L614. Priced at PLAN 3.9 ($150).
-  Status: SPAWNED + STARTED at COMMIT 3.10 (verify_repair_wave; freeze
-  pin 751891a6 = the 3.10 iteration commit; seed verified on the full
-  battery — steps diff vs canon = fills only, codex fence
-  byte-identical, config read-back green, test.sh populated;
-  commissioning radio 7069B892). Verdicts by radio; report grading at
-  the returning MANAGE.
+  Status: RETURNED + GRADED + RETIRED at MANAGE 3.11 (62.1 sign-off
+  7A13BA62; report merged at 33874eeb; $31.13/$150; zero unmerged
+  commits). Verdicts graded ACCEPTED: L600/L601/L599/L428
+  refuted-as-stated; spares L578/L579/L580 refutation-failed —
+  BOOKED proved|1 (L577 pattern, root countersign flagged). Repair
+  queue = 3.12 REVIEW; unreached spares inherited by docket #7.
 tags: []
 sources: []
 created: 2026-07-30T16:40:00Z
@@ -19,6 +19,59 @@ updated: 2026-07-30T16:40:00Z
 ---
 
 # verify_docket_6
+
+## Grading record (MANAGE 3.11 — the returning MANAGE)
+
+Report merged whole (33874eeb, node-dir only); all verdicts
+child-authored provisional, GRADED ACCEPTED at this seat:
+
+1. **L600 refuted-as-stated (evidence surface):** stale
+   clearance-stability docstring in extended_post_tape.py (ABF68F2E)
+   AND non-exit-determining checks — a +1-residue / access=1 mutation
+   still printed ALL CHECKS PASS with exit 0 (F8AE7EE2; preserved
+   output on the steward estate). T1/LEMMA A/zero-access mathematical
+   core unrefuted. **Repair (3.12 REVIEW, first):** make every check
+   exit-determining; fix the docstring; re-run the mutation controls.
+2. **L601 refuted-as-stated (evidence surface):**
+   divergence_is_positional.py asserts "rising without bound" from
+   four unasserted samples (C63FC8C0); reversed samples still pass
+   with exit 0 (8F4E0449) — the finite-template uniformity defect
+   reproduced in a second file. Core ν/TIF* equivalence + inline bank
+   derivation unrefuted. **Repair (3.12 REVIEW):** exit-gate the
+   template legs; scope the evidence-index prose to what is checked.
+3. **L599 refuted-as-stated on report-contract (e)** (its L578(a–d) +
+   L579(vi) imports sat at numeric tier 0 at the docket's binding
+   order position); plus-lane mathematics independently survived.
+   **Dual-reading classification (owner's call, made here):** the (e)
+   defect is CURED by this same grading's L578/L579 tier-1 bookings —
+   no statement edit owed; roadmap note + docket-#7-or-successor
+   re-check of the (e) reading. Card stays proved|0.
+4. **L428 refuted-as-stated on full-subject (e)** (consumes L579 for
+   its first-fragment-in-hand; binding order put L428 before the L579
+   spare); the H1↔clearance equivalence independently survived, and
+   the provisional-read gate is textually honest. **Same dual-reading
+   classification and cure as L599;** card stays open, roadmap note.
+5. **Spares L578, L579, L580: refutation-failed, whole repaired
+   statements** (report §L578/L579/L580 verdicts) — **BOOKED
+   proved|1** on the cards at pin 751891a6 (L578/L579 byte-identical
+   to pin; L580's sole post-pin delta = a regenerated committed
+   output JSON on a ladder lead, outside the statement, disclosed on
+   the card). Root countersign flag rides the COMMIT outbox.
+6. **L594 gate input:** with L577 and L579 both proved|1, L594's
+   docket-#4 tier gate condition is satisfiable — the gate re-check is
+   queued for 3.12 REVIEW (read the card's gate note then; not
+   executed here).
+7. **Unreached spares handed up by name:** the
+   undercut_clearance_dictionary transcription lot and L614 —
+   INHERITED into docket #7's spare list.
+
+Steward RETIRED: completed status, $31.13/$150, zero unmerged commits
+after the 33874eeb merge. The five priority-9 findings are all
+consumed above. Freeze on L600/L601/L599/L428 statement surfaces
+LIFTS when the 3.12 repairs land (evidence-surface repairs only;
+no statement edits owed anywhere in this docket's outcome).
+
+**Original commissioning spec below, kept for the record.**
 
 **Status: STAGED at MANAGE 3.9; spawn deferred to MANAGE 3.10.
 Recorded reason for the deferral:** the adjudication wave landed via

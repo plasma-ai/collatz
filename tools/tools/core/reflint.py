@@ -174,11 +174,14 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
                 if not target or '…' in target or '<' in target:
                     continue
                 # extensionless targets are pages and resolve as
-                # <target>.md; targets with one resolve as-is
+                # <target>.md; targets with one resolve as-is; an
+                # extensionless target naming a real artifact file
+                # (e.g. SHA256SUMS) resolves literally -- the wiki
+                # generator itself emits such link rows
                 name = target if pathlib.Path(target).suffix else f'{target}.md'
-                if (wiki_root / name).is_file():
+                if (wiki_root / name).is_file() or (wiki_root / target).is_file():
                     continue
-                if (path.parent / name).is_file():
+                if (path.parent / name).is_file() or (path.parent / target).is_file():
                     continue
                 issues.append(f'{relative}:{number}: dangling wikilink {target!r}')
     # return the findings

@@ -25,6 +25,7 @@ proves no asymptotic statement.
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from fractions import Fraction
@@ -178,12 +179,14 @@ def c2_error_upgrade() -> dict:
         "product_bound_failures": product_bound_failures,
         "superadditivity_failures": superadd_failures,
         "red_control_fires": red_fires,
+        "red_control_expected": hops - len(seeds),
         "max_u_times_next_anchor": [worst_ratio.numerator, worst_ratio.denominator],
         "pass": (
             hops > 0
             and bracket_failures == 0
             and product_bound_failures == 0
             and superadd_failures == 0
+            and red_fires == hops - len(seeds)
         ),
     }
 
@@ -283,6 +286,16 @@ def c3_sharp_threshold() -> dict:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "output_dir",
+        nargs="?",
+        type=Path,
+        default=Path(__file__).with_name("output"),
+    )
+    args = parser.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+
     c1 = c1_tame_ledger()
     c2 = c2_error_upgrade()
     c3 = c3_sharp_threshold()
@@ -297,7 +310,8 @@ def main() -> int:
         "sharp_threshold": c3,
         "overall_pass": overall,
     }
-    Path("converge_new_claims.json").write_text(
+    report_path = args.output_dir / "converge_new_claims.json"
+    report_path.write_text(
         json.dumps(out, indent=2, sort_keys=True) + "\n"
     )
 
@@ -328,6 +342,7 @@ def main() -> int:
         "fourth certificate follows from the third"
     )
     print(f"reverse-greedy red control: left the band at j={c3['reverse_greedy_first_failure']}")
+    print(f"wrote {report_path}")
     print("OVERALL PASS" if overall else "OVERALL FAIL")
     return 0 if overall else 1
 

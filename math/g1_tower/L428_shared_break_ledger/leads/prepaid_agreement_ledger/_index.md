@@ -63,3 +63,13 @@ affine law the break-ledger's consumers cite), or a prepayment bound in
 terms the schedule carries (e.g. paid digits) rather than a uniform
 constant. The center-negativity clause is the piece the supercritical
 financing lane can already cite.
+
+## Owner's grade (the owning front)
+
+**ADOPTED — instrument shelf, not a route: an exact sign-mortality
+exhibit and a fence record.** The `(2,1)` flagship's
+center-`−1` uninhabitability and the no-word-uniform-`O(1)`-prepayment
+fence stand as stated. Positioning note: any prepayment law is an
+envelope-class instrument unless it prices filler choice, so this
+exhibit's fence composes with the rank-1 door's entropy-side bar
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]).

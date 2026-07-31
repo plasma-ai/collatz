@@ -1,0 +1,5 @@
+PASS B1 the proved implication E=>R does not supply the open converse R=>E :: countermodel E=False, R=True, E=>R=True, R=>E=False
+PASS B2 pure period 1110 has the exact rational tape nu=-19/11 :: k=3, p=4, C_p=19, D=11, residues_match=True
+PASS B3 the exact-rational 1110 tape also satisfies periodic TIF* :: 3^k=27>2^p=16; high-band one-counts=[20, 20, 20, 20, 20, 20]
+CHECKS=3 FAILURES=0
+RESULT PASS

@@ -6,14 +6,14 @@ desc: |
   one-sided interval [0,L], eventually quantified) -- an equivalent
   formulation, never a reduction, and the fourth lane of one coordinate
   system. The band-to-digit collision cannot exclude L614's saturation
-  word at ANY K (complexity x height for K >= 261, the exact cylinder
-  R_512 > 2^511 for K <= 260), so DIV*+H1 supplies no class-uniform
+  word at ANY K (complexity x height for K >= 193, the exact cylinder
+  R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
   firing data. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-30T18:45:59Z
+updated: 2026-07-30T22:36:52Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction
@@ -28,7 +28,9 @@ two-zero factor families at K = 261/300/512, the R_512 witness,
 seven firing mutation classes); a direct 2-adic series audit with
 raw T replay and no lift/carry code; and a third implementation
 from the corpus pages' own word rules, finding every representative
-by running T and reading parities. Exit 0 = green.
+by running T and reading parities. Exit 0 = green. Beside them, the
+standalone c4_cutoff.py certifies the sharpened K >= 193
+complexity-x-height line in exact integers.
 
 ***
 
@@ -57,14 +59,27 @@ exclusion law needs one `K` with `2^K + 2 > Φ(p_w(K))`. For
 word `w = 1^4 0 1^5 0 1^6 0 ⋯` — which satisfies `DIV*` and `H1` — the reverse
 inequality is forced against **every** valid envelope at **every** `K ≥ 1`:
 
-- `K ≥ 261`: the word's zero spacings `6,7,8,…` give a two-zero factor family
-  of size `≥ K²/72 > K²/100` (measured true counts are ~25× larger:
-  `p_w(261) ≥ 17152`), and with `q ≤ √(2n)` zeros among the first
-  `n = p_w(K)` letters, `log_2P_n > n/2 − 2√(2n) > K²/200 − 3K/10 > K`, the
-  margin being exactly `K(K−260)/200`. So `x_{p_w(K)} ≥ P_{p_w(K)} > 2^K`.
-- `1 ≤ K ≤ 260`: the exact hop-by-hop cylinder gives `R_512 > 2^{511}`, so any
+- `K ≥ 193`: the word's zero spacings `6,7,8,…` give a two-zero factor family
+  of size `≥ K²/72` (2,576 at `K = 193`; measured true counts are ~18×
+  larger: `p_w(261) ≥ 17152`), and with `q ≤ √(2n)` zeros among the first
+  `n = p_w(K)` letters, `log_2P_n > n/2 − 2√(2n) ≥ K²/144 − K/3 > K`, the
+  margin being exactly `K(K−192)/144` — the chain fails at `K = 192` and
+  holds at every `K ≥ 193`, the certified line; the sharper zero-count
+  constant `(3/2)√(2n)` is available and would move the cutoff to 181,
+  unconsumed here. So `x_{p_w(K)} ≥ P_{p_w(K)} > 2^K`.
+- `1 ≤ K ≤ 192`: the exact hop-by-hop cylinder gives `R_512 > 2^{511}`, so any
   nonnegative realizer is `≥ R_512`, and `P_N ≥ 1` throughout puts
   `x_{p_w(K)} ≥ R_512 > 2^{511} > 2^K + 1`.
+
+In the formal-`M` supremum form — with
+`Θ_w(K) = min_{0≤n≤p_w(K)} ((2^K+1)/P_n − S_n)` the exact seed threshold of
+the collision test — `sup_K Θ_sat(K) ≤ R_512`: for `K ≤ 192`,
+`Θ_sat(K) ≤ (2^K+1)/P_0 − S_0 = 2^K + 1 ≤ 2^{192} + 1 < R_512`, and for
+`K ≥ 193` the `n = p_w(K)` term forces `Θ_sat(K) < 2`. The cutoff pair
+(`192` fails, `193` holds), the `K = 193` rectangle count, the carry-series
+recomputation of `R_512` with its raw-`T` replay, and `2^{192} + 1 < R_512`
+are certified standalone in exact integers by `evidence/c4_cutoff.py`
+(prints `CHECKS=10 FAILURES=0`, exit 0 = green).
 
 **Therefore `DIV* + H1` does not furnish the transfer's firing data
 class-uniformly.** Scope, exactly: this is a witness obstruction from the word's
