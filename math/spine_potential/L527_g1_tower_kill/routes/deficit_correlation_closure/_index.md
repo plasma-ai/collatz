@@ -192,30 +192,83 @@ The second-moment laws, row-ready:
 > L²-averaged 2-adic exponential-sum bound — mean-square cancellation
 > over `ξ`, a factor-`2^{cJ}` weaker demand than the sup-form below.
 
-> **SM-spec (candidate; the name of the proof).** The guard-conditioned
-> deficit transfer operator — finite-state via the exact backward
-> recursion `D3(x) = max(3·v₂(x+1), D3(Tx) − 2)`, with pd and clearance
-> functions of it — has a spectral gap uniform in `V`. THEOREM A is the
-> statement that the FREE operator is exactly flat (the η-bit process
-> is an exact fair coin in the prefix filtration); all difficulty is
-> the change of measure to the guard subshift — spectral, never
-> concentration (bounded-differences machinery is dead: the deficit is
-> not Lipschitz in the letters, triangularity rewrites all higher
-> bits). The rooted form (leading eigenfunction bounded below on the
-> design's residue class) closes Statement F outright; the global form
-> pays the ceiling route's aggregate exponent `2^{−(2/5)N}` exactly.
+> **SM-spec-W (candidate; the name of the proof — repaired form).** The
+> guard-conditioned deficit transfer operator — finite-state via the
+> exact backward recursion `D3(x) = max(3·v₂(x+1), D3(Tx) − 2)`, with
+> pd and clearance functions of it; the register core is `O(V)` states,
+> not `2^{Θ(V)}` — has a spectral gap on the sliding scale
+> `V ≤ κ·log₂N`. The ABSOLUTE `V`-uniform gap is false at shape: the
+> guard subshift's excursion pressure equals `3/5` exactly, pinching
+> the Perron root with `δ(V) ≍ 2^{−0.9V}`, and the sharpness family of
+> the ceiling law is the excursion family itself — any consumer written
+> against an absolute `δ > 0` must consume this sliding form instead
+> (both standing consumers do: the aggregate face runs in the lawful
+> sliding regime, and the rooted Statement-F lane needs no gap at all —
+> a Perron-vector inequality plus counting-matrix path positivity plus
+> primitivity suffice). THEOREM A is the statement that the FREE
+> operator is exactly flat (the η-bit process is an exact fair coin in
+> the prefix filtration); all difficulty is the change of measure to
+> the guard subshift — spectral, never concentration (bounded-
+> differences machinery is dead: the deficit is not Lipschitz in the
+> letters, triangularity rewrites all higher bits). What remains open
+> uniformly, exactly three objects: the operator-level identification
+> of the matrix rate with the count rate (per-V irreducibility/
+> aperiodicity — checkable); the uniform excursion ceiling (one page,
+> effective); and the regeneration Doeblin minorization with a
+> V-uniform constant (the one genuinely new estimate; its mechanism is
+> THEOREM A's fair coin, exact, and its failure mode is visible in a
+> `V = 1..8` second-eigenvalue sweep — an interval Collatz–Wielandt
+> computation of `|λ₂(V)|` decides the minted-vs-repaired form by
+> certificate). The global form pays the ceiling route's aggregate
+> exponent `2^{−(2/5)N}` exactly.
 
 Instruments:
 
-- the **rooted Krasikov–Lagarias certificate** (the buildable
-  instrument): pose the difference-inequality system on states
-  `(residue mod 3^k, parity window, guard register ≤ V + 2, truncated)`,
-  where truncation gives a sub-tree, hence a LOWER bound, which is all
-  Statement F needs — and certify a compliant reverse-tree growth rate
-  `ρ_V > 1` by interval-arithmetic Perron bounds; rooted at the design
-  residue class this lower-bounds `F_A` directly. Named gap:
-  `V`-uniformity of the certified rate (the supply-side heuristic says
-  `ρ_V → 2^{3/5}`; unproved — and that uniformity is again SM-spec);
+- the **class-rooted Krasikov–Lagarias certificate** (the buildable
+  instrument, in its repaired rooting): the difference-inequality
+  system on states `(residue mod 3^k, parity window, guard register)`
+  certifies a compliant reverse-tree growth rate by exact-rational
+  Perron/LP bounds — but rooted at a SINGLE integer the language is
+  rate-dead, and the register-cap truncation `≤ V + 2` certifies
+  nothing. Two exact lemmas: for `V ≤ 5` an anchor violates the guard
+  iff its clearance satisfies `Q ≤ V` (the pd condition is subsumed,
+  since `Q ≤ V ≤ 5 ≤ 5d` forces pd); and an even node with register
+  `≤ V` is permanently starved (no compliant launch above it — an odd
+  predecessor opens a run whose exit clearance is that register, pd by
+  the collapse, while pure even extensions decay the register
+  monotonically). So the single-rooted compliant language is one
+  doubling ray with doomed decorations — frontier `≤ 6` through reverse
+  depth 1200 at the sieve target, bounded at every threshold, layer
+  statistics with period `ord(2) mod 9 = 6` — and the growth the
+  certificate needs lives only at the CLASS rooting: pose the system
+  rooted at the design's residue class mod `3^k` with root multiplicity
+  carried (Krasikov–Lagarias's native form — their class-uniform
+  root-count theorem and `≤ x` size cut are exactly this discipline).
+  Class-rooted richness is measured: compliant density
+  `2^{−λ(V)·N₀}` with `λ(5) = 0.340` at `N₀ = 24` (kernel reproducing
+  the census table exactly), rich while the single rooting is thin at
+  the same `V`. The ceiling-tailed design family's asymptotic
+  feasibility inside the guarded wedge is the single integer inequality
+  `(9/25)·log₂3 < 3/5 ⟺ 3^9 = 19683 < 32768 = 2^15` (margin 0.0294 per
+  horizon bit; the same certificate class as L578's `2^5 > 3^3`).
+  Named gap: `V`-uniformity of the certified rate (the supply-side
+  heuristic says `ρ_V → 2^{3/5}`; unproved — and that uniformity is
+  again SM-spec). Two printed casings localize that gap and upgrade the
+  certificate beyond truncation, sharing one hard clause
+  (survival-ratio uniformity across states): the quasi-stationary
+  route — Champagnat–Villemonais (Probab. Theory Related Fields 164
+  (2016) 243–283) reduces conditioned ergodicity to a minorization
+  (A1) and survival-comparability (A2), both finite checks at fixed
+  `(V, k)` on the certificate's own matrix (primitivity; empirical
+  minorization constants swept in the horizon; stability in `k`) — and
+  the second-moment route — Lyons (Ann. Probab. 18 (1990) 931–958) /
+  Benjamini–Peres (Ann. Probab. 22 (1994) 219–243) tree second-moment
+  with the exact split-node sufficient statistic (branches splitting at
+  a node depend on the shared part only through its value data and
+  register — the telescoped backward recursion), where a bounded
+  pair-correlation ratio plus mean growth `> 1` fires Paley–Zygmund on
+  the TRUE untruncated tree with constant in the measured functional
+  range `[2.3, 6.1]`;
 - the **ceiling-tail modular sieve** (candidate lemma): for the V = 5,
   D = 3, m = 3 design, 4096z = 19683y + 26923 reduces each tail length L
   to one residue progression 2^{L+12}u ≡ 26923 (mod 3^9) plus the exact
@@ -243,12 +296,48 @@ Instruments:
   local-CLT input for `P(bitlength(x_{N_0}) = b)`, the proof-shaped
   form of the threshold location.
 
-First probe (concrete): build the rooted K–L system at `V = 3`,
-`k = 5..9`; certify `ρ_V > 1`; cross-check the predicted `|A|`-slope
-`λ(3) ≈ 0.11–0.15` against the guard census; then root at 175220174's
-class mod 3^9 and lower-bound `F_A` at `N_0 = 26–28` — one finite
-computation discharging the reverse-language classification AND turning
-Statement F at `V = 5` into a rate question.
+First probe (concrete, in the repaired rooting): build the K–L system
+at `V = 3`, `k = 5..9` rooted at the design's residue CLASS mod `3^k`
+with root multiplicity, register cap swept to saturation; certify
+`ρ_class > 1` by exact-rational Perron bounds and read the rooted floor
+from path positivity; run the single-integer rooting at 175220174's
+class as the CONTROL (expected `ρ ≤ 1` at every cap — certifying the
+control theorem-izes the thinness datum and closes single-integer
+rooting; a `ρ > 1` there falsifies the collapse/starvation lemmas
+instead, either arm decisive); cross-check the predicted `|A|`-slope
+`λ(3) ≈ 0.11–0.15` against the guard census; then lower-bound `F_A` at
+`N_0 = 26–28`. On the same matrix data: the primitivity check, the
+`|λ₂(V)|` sweep at `V = 1..8` (SM-spec-W's decisive certificate), and
+the pair-correlation ratio through splits (the second-moment casing's
+gate) — one finite computation discharging the reverse-language
+classification AND turning Statement F at `V = 5` into a rate question.
+
+**The pair chain (the mean-square closer, operator form).** SM-G's
+second moment is the hitting mass of the pair chain: two coupled
+orbits with the 2-adic proximity register `v₂(x_ℓ − x′_ℓ)`, whose
+dynamics are exact — while `v₂(δ) = m ≥ 1` the next `m` letters
+coincide and the register ticks down deterministically; at `v₂ = 0`
+the letters decouple and re-gluing is a fresh geometric event (the
+`+1`-driven renewal). SM-G is then verbatim: the pair chain's
+diagonal-excursion pressure stays below its bulk pressure throughout
+the wedge — one more countable-state pressure-comparison problem for
+the same machinery stack, with no per-character object anywhere (the
+sup-form route is priced out: `J` bits of sup-form flatness cost
+`N ≥ J·2^{0.9V}` — rigid excursions carry no twist decay). Coherence:
+the free pair chain reproduces the mean-square scaling; the diagonal
+excursion family is the measured variance carrier (0.81–0.97, the
+cycle fiber its extreme member); the bulk-vs-diagonal crossover
+reproduces the phase boundary at the drift line `θ*`. The residue
+supply this funds composes with the size-coordinate local CLT below
+into the two-coordinate statement (size marginal Gaussian-local; word
+layer pinned two-sided; residue-given-size flat in mean square) that
+pays Paley–Zygmund supply and the aggregate exponent at once — the
+per-instance tail stays the named unfunded hard core. Supply-side
+funding note for the residue tower: Korobov's mod-`p^k` exponential
+sums (Mat. Sb. 89 (1972); Math. USSR-Sb. 18 (1972) 659–676) give
+effective power-saving cancellation for `{a·2^j mod 3^k}` in ranges
+`N ≥ exp(c(k·log 3)^{2/3})` — the one effective printed survivor on
+the residue-ring axis; funds only `k ≤ (log N)^{3/2−ε}` faces.
 
 ## Kill tests / sign story
 

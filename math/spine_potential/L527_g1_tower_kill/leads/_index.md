@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T02:32:06Z
+updated: 2026-07-31T04:09:25Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -65,9 +65,12 @@ the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
 statements are un-upgradeable by theorem. The least-odd gap-1
-candidate family is excluded exhaustively through depth 512: any
-theta-to-1 family must be a correlated post-tape or reset-cycle
-construction.
+candidate family is excluded exhaustively through depth 512, and the
+theorem-fed post-tape family n = 2^{2q}−1 is closed too (rigid
+address walk + level bijection + effective linear-forms cap: one
+seed-length doubling per depth bit, zone sag floor, finiteness law) —
+the missing compact ceiling is sharpened to a height-uniform
+anti-Liouville statement for the orbit's own rigid address walk.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals

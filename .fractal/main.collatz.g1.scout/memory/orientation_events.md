@@ -16,6 +16,23 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 19.14 — codex EXPERIMENT dispatch served reasoning effort NONE against the effort pin (1st occurrence; caught at dispatch verify, relaunched)
+
+The 20.9 EXPERIMENT dispatch (codex CLI, gpt-5.6-sol) came up with the
+run header reading "reasoning effort: none" — the 20.8 record shows
+"high", and the canon pin is effort max. Mechanism: the bare
+`codex exec --model gpt-5.6-sol` invocation inherits no effort default
+on this surface; the effort must be pinned explicitly with
+`-c model_reasoning_effort="high"`. Handled: the none-effort run was
+killed ~1 minute in (before any probe work; both stdout logs preserved
+at tmp/experiment_20_9/) and relaunched with the config override —
+relaunch header verified "reasoning effort: high" before proceeding.
+Rule adopted: every codex dispatch verifies the run-header effort line
+before the seat is trusted, and the dispatch command carries the
+explicit `-c model_reasoning_effort` override. Canon-revision evidence
+for the operator: the EXPERIMENT step's pin (effort: max) does not
+propagate through the codex CLI default path.
+
 ## 19.11 — PREPARE brief asserted "no fan-out launched" while two complete 19.10 reports sat on disk (2nd brief-miss occurrence)
 
 The 19.11 brief stated "no fan-out launched, no leads ungraded, no filing
