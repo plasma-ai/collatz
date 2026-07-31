@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T00:38:28Z
+updated: 2026-07-31T03:37:04Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -70,8 +70,10 @@ makes the escape clock exponential in word length on log-bounded-rho
 corner words, and Theorem A forces factor complexity at least the
 escape clock -- so every subexponential-complexity corner word (the
 whole greedy band family) dies as an orbit word, fencing the corner's
-enemies to entropy-rich words. One owed leg: the subexponential
-ceiling for band words (measured saturated-linear; target O(N^3)).
+enemies to entropy-rich words. The once-owed leg is closed: the
+cubic ceiling O_c(N^3) is a candidate theorem (evidence
+e3_band_ceiling), so the stated band-family kill is a complete
+candidate-proof chain (tier 0 throughout).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links

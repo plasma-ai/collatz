@@ -114,7 +114,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (both tier 1 read live) and L577(C)(D) (tier 0): on every divergent
+   (both tier 1 read live) and L577(C)(D) (tier 1 read live): on every divergent
    orbit the forced package holds — finite bank `P_inf < infinity`, NT,
    convergent ledger — and the exact anchor factorisation
    `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to `P_inf`.
@@ -406,19 +406,50 @@ corner a fortiori (L577(C)/the freeze's transfer).
    rational partial sums converge 2-adically to the unique realizer. The
    target: this 2-adic limit admits no positive-integer value under
    NT + convergent ledger + H2_V — the face in adelic coordinates, no
-   discount claimed. A1's top-window boundary case and the many-log wrap
-   event `|Gamma_j - g| < 2^{-rho_j}` (`g` a positive integer) are the
-   SAME event — where RATE and SIGN-RIG meet (inherited from the
-   merge-side scout record; the identification is gate content and was
-   NOT re-verified with this filing). The first posable subface is
-   `d_j <= V` for every `j`, plus NT. Scope correction: H2_V bounds only
-   the clearance cone (`Q_r <= 5V`); it does NOT bound the deposit
-   exponents or imply a finite alphabet. Uniformity over an ADAPTIVELY
-   CHOSEN word from the NT-and-H2 class remains the species any
-   surviving lever must prove.
+   discount claimed. A1's top-window boundary case (`R_j = 3^{D_j} - 1`)
+   is exactly the EXACT wrap `Gamma_j + 2^{-rho_j} = g ∈ Z_{>0}`,
+   equivalently `3^{D_j} | c_j + 2^{N_j}`, equivalently
+   `n_min(j) = 2^{N_j} - g`; the tied distance is then
+   `|Gamma_j - g| = 2^{-rho_j}` exactly, and the strict inequality is
+   impossible on the tie
+   (`(g_top - Gamma_j)/2^{-rho_j} = 3^{D_j} - R_j >= 1` by A1). This is
+   where RATE and SIGN-RIG meet — but the meeting is not generic: on a
+   corner word the event recurs infinitely often only if
+   `Gamma_inf ∈ Z_{>0}` (an integer sequence with a limit is eventually
+   constant), so lever (d) owes the non-boundary case; "is `Gamma_inf`
+   an integer" is exactly the macro-series transcendence leg's species,
+   and the two legs meet here. The earlier bare-existential form
+   (`|Gamma_j - g| < 2^{-rho_j}` for an arbitrary positive integer `g`)
+   is REFUTED by the exact one-block countermodel `(d,g) = (2,1)`
+   (`Gamma = 5/9`, `2^{-rho} = 8/9`: the wrap fires with the unrelated
+   `g = 1` while `R = 4 ≠ 8`) and must not be restored
+   (`evidence/e1_top_window_same_event/`, five-way equivalence on
+   13,632 prefixes, strict tied event on none, rigidity calibration).
+   The first posable subface is `d_j <= V` for every `j`, plus the
+   corner hypotheses; its exact arithmetic target is now pinned. With
+   `n_min^+(j)` the augmented minimum from (U+) and
+   `Z_j = G_j 2^{-rho_j}`, (U+) reads
+   `2^{d_{j+1}} Z_j = n_min^+(j) + Gamma_j + 2^{-rho_j}`, and on the
+   globally bounded-depth corner subface a positive-integer realizer
+   exists IFF `Z_j` is bounded at infinitely many prefixes
+   (equivalently on a tail): bounded returns squeeze the monotone
+   `n_min` ladder, while a realizer makes both minima eventually equal
+   to the seed. Hence the exact repulsion obligation is
+   `Z_j -> infinity` for every adaptively chosen word — an equivalent
+   RATE form, not a discount on SIGN-RIG. On the separator family this
+   is also an exact affine survivor problem: for a `C`-anchor
+   `x = 128u + 79`, the branches are `u = 512a + 299 -> 729a + 426` and
+   `u = 1024a + 945 -> 2187a + 2019`; their domain is three classes
+   modulo 1024 and every output is `21 mod 27`. Emptiness of this
+   sparse survivor set is the pinned obstruction, not an established
+   kill (`evidence/e2_bounded_depth_sign_rig/`). Scope correction
+   stands: H2_V bounds only the clearance cone (`Q_r <= 5V`); it does
+   NOT bound the deposit exponents or imply a finite alphabet.
+   Uniformity over an ADAPTIVELY CHOSEN word from the NT-and-H2 class
+   remains the species any surviving lever must prove.
 6. HELD —
    [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]](5)
-   with the L577 contingency named (tier 0), frame
+   with the L577 contingency named (tier 1 read live), frame
    [[spine_potential/L315_reaching_one_iff_kills/_index|L315]] (proved,
    tier 2 read live): corner empty + the post-FLOOR DIV side gives
    kill(FaceCARRY) and kill(FaceDIV), hence L528. The composed warrant
@@ -430,6 +461,35 @@ corner a fortiori (L577(C)/the freeze's transfer).
 Exact-integer probe outcomes, recorded at their finite scope (tier-0
 observations; ensembles and horizons as stated, nothing asymptotic):
 
+- **Bounded-depth SIGN-RIG calibration (finite scope).** The full
+  `CA/CB` binary code tree was exhausted through 18 macros:
+  `2^18 = 262,144` terminal codes and 1,048,572 letter prefixes, exact
+  A1/(U+)/CLOSURE arithmetic throughout, plus 510 independent true
+  shortcut/bank-product CLOSURE checks through macro horizon 8. The
+  smallest terminal cylinder minimum is
+  `5232865939422905485557157476364108269441619407` (152 bits);
+  imposing the exact next-`C` anchor in the induced affine cylinders
+  strengthens the realizer floor to
+  `240581296654689464261141698613899986860422322383` (158 bits); the
+  smallest terminal `G 2^{-rho}` is about `2.08146e45`, stored exactly
+  in the evidence output; no branch kept `n_min` unchanged for more
+  than four letter extensions. This excludes a separator realizer
+  below the displayed integer through this horizon, but does not prove
+  a word-uniform asymptotic lower bound: the minimizing codes change
+  with the horizon. The exact open obligation is
+  `forall b ∈ {0,1}^N, Z_j(b) -> infinity`, equivalent to separator
+  nonrealizability (`evidence/e2_bounded_depth_sign_rig/`). Three
+  scoping facts recorded so no pass re-walks them: the induced 3-adic
+  constraint does not deepen with the macro index (each step forces
+  only `v ≡ 426 mod 3^6` or `v ≡ 2019 mod 3^7`, fixed depth), so no
+  CRT incompatibility accumulates against the fixed-depth 2-adic
+  domain condition (`3/1024` density); the counting bound
+  `#{n <= X realizing some r-macro word} <= X(3/1024)^r + 2^r` has a
+  `+1`-per-cylinder term that makes it powerless to lower-bound the
+  minimum; and a separator realizer would be a divergent orbit (`rho`
+  increases by `0.5098` per `CA` and `1.0947` per `CB` macro), so
+  emptiness is at least as hard as excluding a specific divergent
+  family.
 - **Bounded-width survival search** (beam width up to 1024 over 60-cell
   positive-entropy H2-class words, 239 offsets): the adaptive beam
   recovered six bits of offset relative to the periodic counting-fence
@@ -549,11 +609,18 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   at the deposit staircase's exponent pairs, degeneracy horn forced to
   exhibit realization) was the posed wedge on the dodging class. Its
   first increment, the exact `r = 2` determinant test, is run
-  (exact rational arithmetic, exit-determining): the literal
-  Palojärvi–Seppälä `m = 2, k = 1, t = 1` determinant is nonzero on all
-  4,032 ordered distinct regime pairs `1 ≤ d_i, g_i ≤ 8`, with ratio to
-  the powered alternant exactly `−1/24` throughout — nonvanishing is
-  free at `r = 2`. The probe isolates the real obstruction: every
+  (exact rational arithmetic, exit-determining;
+  `evidence/e3_pade_r2/`): the literal Palojärvi–Seppälä
+  `m = 2, k = 1, t = 1` determinant satisfies the polynomial identity
+  `det = −(1/24)(α_1 α_2 (α_1 − α_2))^3` (verified as an identity —
+  degree bound plus grid vanishing; the 4,032-pair regime sweep
+  `1 ≤ d_i, g_i ≤ 8` is a corollary), so nonvanishing at `r = 2` is
+  free for EVERY distinct pair of nonzero parameters — the degeneracy
+  horn cannot be forced at `r = 2` by any parameter choice. The
+  `−1/24` ratio is for the rational pre-denominator-clearing Lemma-4.2
+  matrix; clearing rows by `d_2, d_3, d_4 = (2, 6, 12)` multiplies the
+  determinant by 144, giving ratio `−6` — both normalizations checked.
+  The probe isolates the real obstruction: every
   `α = q − 1` with `q = 3^d/2^{d+g}` has `v_3(α) = 0` (identically —
   `v_3(q) > 0` forces it), and 266,240 bounded scalar-rescaling checks
   `α_s = 3^s(q−1), t_s = 3^{−s}` admit no exception, so the source's
@@ -565,7 +632,12 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   non-local functional target and a genuinely different analytic
   function system (or an interpolation scheme not expanding
   `log(1 + αt)` at `q − 1`) — those design obligations, not the
-  determinant, are the wedge's open first steps.
+  determinant, are the wedge's open first steps. And any Padé re-pose
+  states its metric on this card FIRST (front rider, binding): the
+  card's deviation metric is the 3-adic valuation in the `gamma`
+  coordinate as lever (c) defines it — never an Archimedean distance —
+  and no Padé-transplant material is attacked or funded until the
+  re-pose's target metric is stated here.
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate

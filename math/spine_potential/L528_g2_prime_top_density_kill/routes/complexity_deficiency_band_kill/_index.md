@@ -6,13 +6,15 @@ desc: |
   corner words, and Theorem A forces factor complexity at least the
   escape clock -- so every subexponential-complexity corner word (the
   whole greedy band family) dies as an orbit word, fencing the corner's
-  enemies to entropy-rich words. One owed leg: the subexponential
-  ceiling for band words (measured saturated-linear; target O(N^3)).
+  enemies to entropy-rich words. The once-owed leg is closed: the
+  cubic ceiling O_c(N^3) is a candidate theorem (evidence
+  e3_band_ceiling), so the stated band-family kill is a complete
+  candidate-proof chain (tier 0 throughout).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-30T13:22:11Z
+updated: 2026-07-31T03:37:04Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/complexity_deficiency_band_kill
@@ -30,10 +32,20 @@ check mutation-audited.
 
 ***
 
-**Status: open route (tier 0 throughout; a composition whose one owed
-proof leg is named). It kills witnesses, not the corner: the ledger-level
-fence stands — the corner's `(d,g)` projection remains satisfiable — and
-what dies is the designed-schedule habit.**
+**Status: open route (tier 0 throughout; the stated kill LANDED at
+candidate-proof rung — the kill sentence at mechanism item 5 — with the
+once-owed ceiling leg now a candidate theorem,
+`evidence/e3_band_ceiling/`, and the route's green leg
+`evidence/main.py`). It kills witnesses, not the corner: the
+ledger-level fence stands — the corner's `(d,g)` projection remains
+satisfiable — and what dies is the designed-schedule habit (now
+widened: every polylog band and power bands below `theta ≈ 0.3028`,
+`evidence/e5_general_band/`).
+The imported legs (value pin, Theorem A on L260(T1)/L29(i)) keep their
+live standing — the ceiling does not re-prove them; the kill is of the
+designed band families as ORBIT words, not the corner and not L528.
+The route stays `open` toward the corner via the widened fence and
+future tier promotion.**
 
 ## The mechanism
 
@@ -76,13 +88,32 @@ divergent orbit realizing a word whose anchor profile obeys
    `c >= 1/log2 lambda_A` is killed at bounded depth (`1.1375` at
    `A = 2`).
 
-**The one owed proof leg** (the posed sub-problem): the subexponential
-complexity ceiling for greedy band words as a proof — itineraries of a
-piecewise translation with one discontinuity and `O(N)`-quantized slope
-drift; measured saturated-linear here; target `p(N) = O(N^3)`. Every
-other leg stands on the cited rows. The weakest sufficient hypothesis is
-`p_w(N) 2^{-N/c} -> 0` plus the log-bounded profile; no margin beyond
-that is consumed.
+**The cubic ceiling is now a candidate theorem** (the once-owed leg,
+closed; proof at `evidence/e3_band_ceiling/band_complexity_proof.md`).
+Fix `c > 0`, put `lambda = log2(3/2)`, `beta = 1 - lambda`, and let
+`s_j` count the depth-two choices before `j`. The gap-one greedy rule
+is exactly `s_j < f(j)` for `f(x) = (beta x + c log2(x+2))/lambda`.
+Past the all-depth-two crossing, `0 < f(j+1) - f(j) < 1`, hence
+`s_j = ceil f(j-1)` and `d_j - 1 = ceil f(j) - ceil f(j-1)`. For an
+`N`-factor, the `N+1` phase thresholds are `A_t(x) = f(x+t) - f(x)`;
+their circular order changes only when `A_t(x) - A_s(x)` is integral
+(the `s = 0` case carries the integer-part changes, since `A_0 ≡ 0`);
+each difference is strictly decreasing, and summing its full range
+over all pairs gives `O_c(N^2)` crossings. Each order cell admits at
+most `N+1` phase words, so the depth word has `p(N) = O_c(N^3)`; the
+bounded-length morphism `d -> 1^d 0` preserves the cubic order for the
+parity word. Thus every logarithmic greedy band has subexponential
+complexity — meeting the weakest sufficient hypothesis
+`p_w(N) 2^{-N/c} -> 0` with room. This closes the route's only named
+owed leg: with the cited FLOOR value pin and escape-time complexity
+floor, the stated band-family kill is a candidate proof — no divergent
+positive plus-lane orbit realizes a logarithmic greedy-band word. It
+kills the designed family as orbit words, not the whole corner and not
+L528; the `+1` is spent in the plus-lane FLOOR bank/value pin, and the
+cubic word theorem is sign-independent — it does not transport that
+pin to the twin. The proof is elementary and imports no theorem; no
+fresh literature search has been run by any seat on this node, so no
+novelty is claimed for the ceiling's type.
 
 ## The complement: where this fences, the counting fence begins
 
@@ -98,16 +129,14 @@ factors with parity complexity `991` at `n = 36`, while its single
 periodic member stabilizes at `p = 11` — bounded complexity, and not a
 positive-integer orbit (`evidence/main.py`, exact at finite scale).
 
-**Kin/audit dependency on the owed leg.**
+**Kin note.**
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
-carries a tier-0 candidate proof of exactly the shape this route's
-missing ceiling needs: its greedy member has `p(N) = O_c(N^{kappa+2})`
-— polynomial, hence subexponential, factor complexity — at every
-target (rotation normal form, Matveev finite type, labelled
-boundary-order lemma). It INFORMS this route but is not load-bearing
-until its pooled fresh-context audit survives; this page therefore
-retains its sharper, self-contained `O(N^3)` target as the owed leg.
-The route is waiting on a named verification event, not walled.
+carries a tier-0 candidate proof of the same shape (its greedy member
+has `p(N) = O_c(N^{kappa+2})` at every target — rotation normal form,
+Matveev finite type, labelled boundary-order lemma). It INFORMS this
+route and is not load-bearing here: the ceiling leg above is
+self-contained and sharper (`O(N^3)`), so the route no longer waits on
+the kin's pooled audit for any leg of its own.
 
 **The saturating-sawtooth composition is now unblocked**: the cadence
 description alone supports no composition (probe outcome: two payloads
@@ -124,9 +153,29 @@ the legacy W4 miscount `(1,96)` as a negative control; both exit 0).
 The repair is W4-only: the source's loop multiplied the odd-step
 numerator by 3 before testing altitude, counting a strict subset of
 the L581 set at pre-step A(j). Scope stands: word-level countermodel
-only — no fixed realizer, (RES) not settled. The composition question
-(is the recovered schedule's complexity subexponential?) is now a
-runnable probe against this evidence.
+only — no fixed realizer, (RES) not settled.
+
+**Composition probe verdict: DEAD, by a profile-mismatch theorem
+rather than measured complexity**
+(`evidence/e4_res_composition/composition_proof.md`). Independent
+exact regeneration pins the 200,000-symbol schedule SHA; exact suffix
+automata give, at all three horizons 50,000/100,000/200,000,
+`p(8), p(16), p(24), p(32) = 26, 101, 190, 308`, and at horizon
+200,000 the powers-of-two continuation
+`p(64..8192) = 831, 1934, 4190, 8886, 18548, 37729, 77320, 131136` —
+finite measurements only, proving no asymptotic ceiling. Independently
+of them, the exact infinite generator fails this route's load-bearing
+log-bounded profile: with `T_r` its cycle target, `T_{r+1} >= 5T_r/4`,
+a cycle through target `T` costs `O((T+1)^2)` symbols, and the peak
+has `rho_r > T_r - 1`, hence `rho_r/log2(E_r+2) -> infinity` — no
+`c, K` give `rho_j <= c log2(j+2) + K`. The recovered sawtooth cannot
+compose with this route regardless of its eventual factor complexity.
+**Walling brick: the profile-mismatch theorem (candidate proof), not
+prose judgment. Reopening condition:** a differently generated `(RES)`
+schedule whose cycle targets grow only logarithmically in the symbol
+count — the present generator's `5/4` target update and quadratic
+per-cycle cost forbid exactly that. This does not weaken the
+sawtooth's word-level `(RES)` countermodel role.
 
 ## Battery
 
@@ -174,12 +223,16 @@ battery states.
 
 ## What would sharpen this
 
-(1) The owed subexponential ceiling as a proof (`O(N^3)` target) — with
-it, the band-family kill is a composition of cited rows plus one
-elementary lemma, and every constructible low-complexity witness dies
-as an orbit word. (2) The composition probe on the recovered schedule
-(`evidence/e2_res_schedule/`): measure the materialized word's factor
-complexity at the kill's horizons — subexponential decides the
-composition this page's cadence probe could not. (3) Any complexity lower bound forced by NT
-alone on corner words — it would convert the fence from "band family
-dead" to "slow-NT enemies need exponential entropy" as a theorem.
+(1) DELIVERED — the ceiling is a candidate theorem
+(`evidence/e3_band_ceiling/`); what would sharpen it now is the tier
+promotion of the chain (an isolated fresh-context verification of the
+ceiling proof and the composed kill). (2) DELIVERED as a wall — the
+recovered-schedule composition is dead by the profile-mismatch theorem
+(`evidence/e4_res_composition/`); its reopening condition is stated at
+the verdict above. (3) Any complexity lower bound forced by NT alone
+on corner words — it would convert the fence from "band family dead"
+to "slow-NT enemies need exponential entropy" as a theorem. (4) A
+sharper order-cell count for the generalized ceiling
+(`evidence/e5_general_band/`): each exponent `k < 3` in
+`O(N^{k+theta})` raises the power-band threshold toward
+`theta < (sqrt(k^2+4) - k)/2`.

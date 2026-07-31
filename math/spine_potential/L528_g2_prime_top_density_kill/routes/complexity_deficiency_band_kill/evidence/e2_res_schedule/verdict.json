@@ -25,7 +25,6 @@
   },
   "schedule_sha256": "72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e",
   "scope": "Word-level schedule only; no fixed integer realizer; (RES) is not settled.",
-  "source_sha256": "cbe2c2670eb4d20404b5f3f3107e2e3e32fdcdf9912089fcfa0365c7a54381c5",
   "w2_completed_cycles": 23,
   "windows_checked": 199966
 }
