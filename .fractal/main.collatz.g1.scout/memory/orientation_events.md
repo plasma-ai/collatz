@@ -408,3 +408,13 @@ The harness re-deployed 19.15's PLAN after the attached session ran
 the collapsed loop to COMMIT (766273cb + e922d24b). Adopt-and-close
 executed again (tail plan on file); all four occurrences handled
 cleanly. Standing canon-revision evidence for the operator.
+
+## 19.16: grade-clean idle executed (tranche still exhausted)
+
+Parent merge up to date, inbox empty, ledger 377 rows / 0 ungraded —
+nothing to grade, nothing to file. No fan-out, no EXPERIMENT, per the
+19.15 exhaustion marker. Session arm $9.14 (confirms: no full-width
+iteration fits; $135–160 needed at recorded prices). Idle COMMIT with
+liveness line and whole-tranche arithmetic posted. Awaiting the
+parent's re-arm or retirement call; the re-armed iteration (20.11)
+opens on the standing survey debt (the 01/04 ride rows).
