@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T22:49:42Z
+updated: 2026-07-31T01:41:15Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -52,6 +52,19 @@ evolves by the autonomous address cocycle, and the high-deficit
 sector is branching-rigid by the window chain law with one-branch
 pruning under the lift. The posed missing input: a theta-weighted
 recurrent-exit law on class survivors. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/envelope_adaptive_reach/_index|envelope_adaptive_reach/]]: Route: the adaptive-envelope reach predicate A4 -- for aperiodic w
+with envelope E*_w(n) = max_{N<=n} P_N(1+S_N), the condition
+liminf_K (log2 E*_w(p_w(K)) - K) = -infinity forces no positive
+integer to realize w, hence nu(w) not in Z>=0: TIF*'s obligation
+discharged on every DIV*-and-H1 member it covers. One membership
+predicate unifying the collision mechanism's four filed kill
+instances; residual = the {exp-or-worse envelope} x
+{at-or-above-firing complexity} quadrant. Posed sub-problem: the
+six-line proof (collision + necessity via the L601 sandwich) plus
+analytic envelope/complexity bounds for the four named families.
+Exact finite classifier validated through 200,000-letter prefixes
+(three-versus-one split). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often

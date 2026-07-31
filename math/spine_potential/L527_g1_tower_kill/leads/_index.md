@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T23:20:48Z
+updated: 2026-07-31T01:41:15Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -346,6 +346,17 @@ proof's algebra are parity-free in the increment, extending the
 covered family to every integer increment including the canonical
 L614 witness word, gated behind the same audit. Candidate only: the
 posed sub-problem is the non-author audit; novelty unresolved.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension/]]: Lead: the specialized 2-adic Tschakaloff lemma of
+tschakaloff_ramp_seed_irrationality applies verbatim to a strictly
+larger non-AP DIV*-and-H1 family than the AP ramps it was minted for --
+the resonant combs (one AP deep track, constant-depth fillers, periodic
+gaps), whose seed collapses exactly to one Tschakaloff value; includes
+the standard deep/shallow H1 witness shape. Companion rigidity
+dichotomy prices the collapse boundary: one value iff eventually a
+resonant comb; finite form iff quasi-linear depths + periodic gaps;
+otherwise impossible along exactly two axes (exponent stationarity;
+Mersenne prime support). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
 point, depth, and repay are exact clearance arithmetic (p = e_s − h,

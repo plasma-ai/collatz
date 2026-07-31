@@ -11,12 +11,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-31T01:08:32Z
+updated: 2026-07-31T01:41:15Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
 
 [[spine_potential/L529_no_divergent_orbit/_index|..]]
+
+[[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport/]]: The cylinder endpoint is always the canonical LOW representative:
+0 <= a_N < 3^{O_N} at every prefix. An exact anchor<->tape
+dictionary confines band_to_digit_transfer's high-lift branch to
+the boundary a_N = P_N; L582(ii) empties that boundary inside that
+page's scope fence (necessary, never sufficient). The endpoint
+gives the digit formula bit_N = (a_N + w_N) mod 2, whose w = 0 case
+is the filed fixed-modulus long division. A structural increment,
+no route. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/banach_tarski_mean_channel/_index|banach_tarski_mean_channel/]]: Dead lead: the Tarski-alternative bridge from paradoxical
 decompositions to no-divergence is severed unconditionally --
