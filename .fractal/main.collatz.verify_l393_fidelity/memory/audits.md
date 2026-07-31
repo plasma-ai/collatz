@@ -60,3 +60,59 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_l393_fidelity/.fractal/main.collatz.verify_l393_fidelity/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Entry
+
+Model stamp: Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+Timestamp: Fri Jul 31 08:15:55 UTC 2026.
+Label: 95.2.
+Central product: no claim of record — the iteration is the wind-down fixed by
+the commissioner's adjudication of the 95.1 isolation stop (radio UUID
+`83CC0549`, priority 8, read at 95.2 PREPARE under the seal's
+commissioning-parent stop-directive exception: this seat's L393 verdict is
+VOID, replacement verification is the root deck's action, and the deck reads
+this node's forensics before seeding the replacement). The product audited is
+the reconciliation itself: the 95.1 forensics archived byte-identical to
+`tmp/execute/prev/`, the fresh 95.2 execute record with its forensics
+pointer, and the durable committed copy `memory/forensics_95_1.md`.
+
+Verdict: NO-OP.
+
+Reason: a wind-down under a commission-ending adjudication carries no claim
+to refute or bless; per this step's own rule the honest verdict is NO-OP
+naming what the iteration did instead. The plan's done-condition was
+re-derived from the artifacts, every leg re-run fresh in this seat's own
+scratch and judged from output printed now: (1) `shasum -a 256` over the
+three archived files reproduces exactly the pre-move and post-move sums the
+95.2 record prints (`3b20f02d…` / `38e294a2…` / `a6da2861…`) — this leg
+fails on any changed archive byte; (2) `tmp/execute/prev/` holds exactly
+`RECORD.md` (first line `95.1`), `lake_build.txt`,
+`staging_sha_output.txt`, and the current record's first line is `95.2`;
+(3) an independent parse of `memory/forensics_95_1.md`'s two fenced blocks
+byte-compares them to the archived record and staging output —
+`record_exact_match=True` (4520 bytes), `staging_exact_match=True`
+(44 bytes); this leg fails on any single-byte divergence or missing
+section; (4) `find "$NODE" -name REPORT.md` counts 0 — no verdict surface
+exists, as the void demands; (5) `wiki lint` on the memory root, re-run by
+this seat, prints `No issues found.`, and the `_index.md` diff is the
+generated link row only; (6) `git status --porcelain` shows all four
+changed/untracked paths under this node's own tree — nothing touched
+`math/`, `wiki/`, `helm/`, or `lean/`. The 95.1 forensics bytes were never
+edited (identical sums pre/post), satisfying the plan's preservation fence.
+No tracked text overstates anything; no label correction required. The
+substantive L393(a)+(b) transcription audit is closed-void for this seat;
+the open action (replacement commission) is the root deck's, not this
+node's.
+
+Fingerprint (recorded after all writes): token
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-blob hash — the corpus
+surface outside memory and the node tree carries no diff and no untracked
+files). Exact command run, with `NODE_DIR` confirmed as
+`/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_l393_fidelity/.fractal/main.collatz.verify_l393_fidelity`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_l393_fidelity/.fractal/main.collatz.verify_l393_fidelity/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.verify_l393_fidelity/.fractal/main.collatz.verify_l393_fidelity/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
