@@ -42,6 +42,15 @@ output): SURVEY step ~$73 recorded (~$15/agent + ~$13 weave/poll). The
 lean cadence held the poll re-bill near the low end; the ~$72 width-4
 price stands confirmed as the planning number.
 
+Point 5 — width 4, synthesis/statement-design briefs, effort max, 49.0 min
+wall, lean 9.5-min poll cycles: SURVEY step ~$70–76 recorded at the seat
+(4 agents ~$60 + launch/weave/poll re-bill; re-bill grows with context —
+the mid-run poll cycle at peak burn billed ~$22). The Workflow tool now
+auto-backgrounds (a run_in_background arg is REJECTED as unexpected —
+launch plain, then hold the seat with the poll cycles as before; the
+completion arrives as a task notification). Width-4 planning number
+stands ~$73±4.
+
 ## Workflow runtime auto-retry (observed once; expect it)
 
 A fan-out agent that dies mid-run (transcript stops growing) is relaunched
