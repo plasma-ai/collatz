@@ -13,12 +13,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:20:35Z
-updated: 2026-07-31T05:20:35Z
+updated: 2026-07-31T08:02:37Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/evidence/_index|evidence/]]: Evidence home of the wrap_undershoot_stratification route: the
+m3_corner_pin directory carries the executable m = 3 corner-rung pin
+(deficit case-split checker and walk-record stratifier witness test).
 
 ***
 
@@ -121,3 +125,40 @@ kill is integer size), L118 respected (no local-profile inference:
 rotations are global rearrangements), L167 respected (no
 no-decrease certificate consumed). Counting-saturation wall: the
 route adds no counting; its censuses are exhaustive, not expected.
+
+## The m = 3 corner rung — exact standing
+
+The m = 3 instance of sub-problem (a) is subsumed at the corner:
+[[g0_cycles/L119_hercher_ladder_stall/_index|L119]] (tier 1, read live)
+carries m <= 91 there, and its `unconditional_corner_m_floor` lead
+(tier 0) reaches m >= 92 X*-free from L2 + the run law + Theta alone —
+so an elementary m = 3 undershoot kill purchases no live window minimum
+(the full_modulus lead's m = 2 precedent applies verbatim); its residual
+value is mechanism diversity: an exact-rational size argument independent
+of both the Hercher computation and the counting family. The candidate
+case split (complete deficit split forcing K < 7(W + log2 3), W < 74) is
+preserved as an executable checker at
+`evidence/m3_corner_pin/check_m3_corner_rung.py` — stdlib-only exact
+arithmetic. Expected terminal line: `RESULT PASS` (certified brackets;
+toy undershoot censuses 0/6, 117/126, 1386/1386, 197340/197340 with 0
+closures; twin honest; the corner 27-case deficit split infeasible at
+exact corner integers).
+
+**Kill-test answer (the route's burden under the corner_window door's
+carry_collapse wall).** The per-rotation grouped forms Sigma_r are
+contiguous-factor carries — S-degree-1 endpoint forms — so any mod-Delta
+congruence routing of them is pre-killed by the collapse wall. This
+route's live face is the outright integer inequality 0 < Sigma_r < Delta
+consumed as size arithmetic, never as a mod-Delta instrument; the
+mod-Delta face is conceded.
+
+**Walk-record stratifier (sharpening sub-problem (b)).** Writing a
+profile's deficit walk against its running records, the stratum the
+undershoot instrument cannot reach is exactly the profiles whose every
+odd-run k_p sits within c = W + log2 3 of its walk record (drift
+eta ~ 2^-72.7). Both preserved 184-block counting-admissible witness
+profiles (the corner_window door's carry_collapse witness data) inhabit
+it: 368/368 rotations survive, per-rotation exceedance counts 4..180.
+Checker: `evidence/m3_corner_pin/walk_record_witness_test.py`. The bulk
+instrument's enemy stratum is thereby named; the pose stays with the g0
+front.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:50:45Z
-updated: 2026-07-31T05:35:00Z
+updated: 2026-07-31T06:57:04Z
 ---
 
 # leads
@@ -121,6 +121,22 @@ fields per row below name the corpus paths.
   per-block terms; normalized window bit in (1, 1.5340]) is close kin to
   this row's per-rotation grouped forms — fold or sharply distinguish
   (rotations = the lift read at each block start), never duplicate.
+- merged-state mark 2 (additive): the parent's 2.13 landed the
+  carry_collapse wall package on the corner_window door — the carry of
+  every contiguous cyclic factor is the endpoint form
+  S(V) = 2^A(V) z - 3^K(V) y, so every Z-linear functional of factor
+  carries collapses to a Z-linear combination of {2^A z, 3^K y}, with a
+  one-sided kill test (S-degree <= 1 => pre-killed as a g1 congruence
+  instrument) that is now the pre-filter every future g1 pose runs
+  first. This row's per-rotation grouped forms Sigma_r are contiguous
+  factor carries, i.e. S-degree-1 endpoint forms — the route's next
+  pose must answer the kill test explicitly: its live face is the
+  outright size/undershoot inequality (0 < Sigma_r < Delta as integer
+  arithmetic, not mod-Delta routing), which the collapse wall does not
+  obviously price, but the distinction is now the route's burden to
+  state. The corrected walling bar names the smallest open object:
+  carry forms of S-degree >= 2 — a fresh pose target adjacent to this
+  row's stratifier vocabulary.
 
 ### opposite_symbol_reciprocity_ladder
 - idea: at the positive corner parity class, m=2 closure forces opposite
@@ -163,6 +179,13 @@ fields per row below name the corpus paths.
   m >= 92 — this row's m = 2 headline target is moot at the corner. The
   live target narrows to the two-term-reducible strata WITHIN m >= 92
   words; the filing poses there, citing the fourth amendment.
+- merged-state mark 2 (additive): 2.13's carry_collapse walls close
+  Z-linear carry functionals and small-expression mod-Delta routes;
+  Jacobi symbols are multiplicative, outside both named classes, but
+  any future pose of this route on the full_modulus lead now runs the
+  door's one-sided kill test first and states its exemption on the
+  page (the corrected walling bar binds every g1 pose; same mark rides
+  the stratum_kill_engine and small_order_strata_sieve rows).
 
 ### mixed_exponent_valuation_sum_audit
 - idea: compose Chim 2025 / Bugeaud–Laurent 1996 two-variable p-adic two-log
@@ -550,3 +573,154 @@ J(-1|Delta) sign-site on the page). No ungraded row exists. Filing
 pen boundaries held: no door edited (the fourth amendment and the
 full_modulus lead are cited, never touched), no claim card, no helm,
 no new claim id.
+
+***
+
+## Re-armed survey rows (surviving-class brief + m=3 pin; graded at REVIEW)
+
+Run record: parent re-arm FF65B0DA consumed whole — width-5 opus/max
+fan-out (run wf_a786f1e2-0c4, 5/5 delivered ~36 min, pins verified opus
+on all recorded meta rows), EXPERIMENT stood down per plan (standdown
+verification artifacts on record), terse-weave and lean-grade gates
+fired on budget. Cuts at plan, all via standing kills (no new dead
+rows): char-0 vanishing-sum closers (no_conjugation_wall),
+auxiliary-modulus shapes (auxiliary_modulus_vacuity), symbols on
+primitive m>=3 sums (character_one_bit_ceiling), pure-Archimedean
+instruments (L5 + second amendment + direction_asymmetry_wall),
+expected-count instruments (counting saturation +
+subgroup_equidistribution dead row), S-degree<=1/small-expression
+routes (carry_collapse kill test + size wall).
+
+### bilinear_gcd_strip
+- idea: gcd(Delta,|2^c-3^e|) = gcd(Delta,H_|Kc-Ae|) (and plus-form
+  quotient), two-line proof from the cell relation; corollary at zero
+  compute from the recorded d<=20000 scan: all two-term-reducible strata
+  with cell determinant 0<|D|<=1e4 (minus) / 2e4 (plus) are EMPTY mod
+  every divisor >1 of corner Delta. Reach cap honest: min witness-pair
+  determinant ~K~2^67.
+- grade: worth a node (as the sharpening of the small_order_strata_sieve
+  route it feeds — posed sub-problem: transcribe identity + control
+  script to evidence/, regenerate strip corollary, then the trichotomy
+  repair consumes it). Decisive evidence read from the survey report on
+  disk: 5,814 exact instances at five cells incl. (7,11) twin, zero
+  mismatches, corrupted-H verdict-flip control.
+- lens: divisibility face; gcd mechanism sign-blind, sign spent by
+  consumers (identical tag to the sieve row); twin answered (identity
+  holds verbatim at (7,11)).
+- filed: new section of routes/small_order_strata_sieve/_index.md.
+
+### m3_corner_rung_pin (delivered — the parent's ordered follow-through)
+- verdict: m=3 rung CLOSED at candidate rung, zero live-minima purchase
+  (L119 tier 1 m<=91 at the corner; m-floor lead adds X*-freedom;
+  elementary kill adds mechanism diversity only — m=2 precedent applies
+  verbatim). Checker reconstructed and re-certified: RESULT PASS, 44 s,
+  27/27 corner deficit cases infeasible at exact corner integers; toy
+  censuses reproduced (0/6, 117/126, 1386/1386, 197340/197340; 0
+  closures); twin honest. Scripts preserved at the wrap route's
+  evidence/m3_corner_pin/. Kill-test exemption written on the route page
+  (Sigma_r are S-degree-1 endpoint forms: mod-Delta face conceded; live
+  face = outright integer undershoot). Exact frontier: the bulk
+  instrument on m>=92 strata (sub-problem (b)), owner = the g0 front.
+- new sub-lead walk_record_stratifier: enemy stratum = profiles with
+  every k_p within c = W+log2(3) of its g-walk record (drift ~2^-72.7);
+  validated on both preserved 184-block witnesses (368/368 rotations,
+  exceedance 4..180). grade: worth a note (two-witness validation only;
+  upgrade: probe against admissible non-witness profiles). filed: on the
+  wrap route page + evidence script.
+
+### mfree_split_symbol_law
+- idea: closure forces J(S(U)|Delta) = -J(S(V)|Delta) at every proper
+  split of a closing corner word (corner constants J(2)=J(3)=+1,
+  J(-1)=-1); gcd events bank factors. Author-agent proof-in-place +
+  twin 17-cycle 7/7 splits (sign-adjusted).
+- grade: worth a note, not-probed independently. one_bit_ceiling
+  adjudication recorded: the law lives on the ALWAYS-two-term
+  concatenation carve-out in carry coordinates — inside the ceiling's
+  stated reach (two-term-reducible), so the dead row stands, sharpened
+  not reopened. Upgrade: the cyclic parity-budget enumeration at toy
+  cells (planted non-closure regression extends the symbol route's 58%
+  harness). Consumer merges with the opposite_symbol route's compression
+  bridge, m-free. lens: sign spent at J(-1|Delta) = -1 (Delta>0);
+  twin answer delivered. filed: ledger-only until probed (canon).
+
+### sunit_arity_degeneracy_ladder
+- idea: the corner closure is exactly ONE vanishing sum of
+  2m + 2*s_2(x+1) signed {2,3}-units; known cycles are its low-arity
+  nondegenerate solutions (arity 4 trivial; twin 17-cycle arity 6).
+  Provable-now: arity-2 subsums impossible; single-block partial
+  closures die by v_3 (kappa_j >= K-47) vs v_2 (P_{j-1}+k_j <= 74) — a
+  new kill coordinate (arity of degeneracy) extending m=1/m=2 kills.
+- grade: worth a note, not-probed independently. Upgrade: enumerate
+  vanishing-subsum shapes of arity <= 6 under corner pins and kill each
+  exactly. Fence check owed at any pose: fourth-amendment overlap (no
+  D(Q)-omission routing below m=92). lens: sign spent at both stated
+  sites (x+1 run law; Theta < 2^74); twin answered (17-cycle realizes
+  arity-6 — kill correctly fails there). filed: ledger-only until probed.
+
+### moment_hierarchy_sym2
+- idea: 3*Sigma_1 - e_2 = 3^K*Delta*x^2 and p_2 + 6*Sigma_1 =
+  Delta*(2^A+3^K)*x^2 (sym^2 shadow identities) — first named exactly
+  computable member of the door's surviving class (S-degree 2, size wall
+  passed). Author-verified on trivial + all three twin cycles + 56/56
+  words at (5,8).
+- grade: worth a note, not-probed. Upgrade: second-harmonic census
+  (G(u,2), G(u^2,4)) mod Delta at (5,8)/(41,65)/(306,485). NB: if the
+  principality wall (next row) holds, this instrument's CONGRUENCE
+  content is closure-trivial — its value would be the census's
+  non-polynomial residue. lens: sign site = three-layer positivity
+  (agent-stated); twin obligation dischargeable. filed: ledger-only.
+
+### closure_principality_wall
+- idea: every polynomially-forced quadratic congruence mod Delta
+  (Hankel/Gram/resultant/isotropy incl. the sym^2 identities) is
+  (Delta,S)-ideal-trivial on closure — the OPEN S-degree-2 class
+  reduces to quadratics with NON-polynomial divisibility premises.
+- grade: worth a note (candidate wall with proof sketch, unprobed).
+  Upgrade: formalize the principality lemma at (5,8)/(41,65) beds.
+  If it survives, it sharpens the door's smallest open object by one
+  cut — parent-relevant. filed: ledger-only until probed.
+
+### coppersmith_lattice_class
+- idea: the one published engine natively coupling the two completions —
+  Coppersmith/Howgrave-Graham/May small-solutions-of-modular-polynomials
+  with modulus of unknown factorization; report states the exact
+  degree/dimension demand vs the corner's c* exponent (gap astronomical
+  as posed). LTE/Newton-polygon pairwise demands = the exemption class.
+  Boehm-Sontacchi verdict: NO published bilinear/quadratic layer exists
+  on the cycle-equation numerators — lane (b) novelty space open.
+- grade: worth a note (frontier fact + demand gap). filed: ledger-only.
+
+### znorm_minus_relation
+- idea: Z[sqrt2] norm-form reading of the cell relation (corner-exact,
+  proved in place per the report); -1 not in <2,3> mod Delta (candidate,
+  sign-consuming); Rabin/QRP wall priced both ways (QR-decider mod Delta
+  would factor Delta: wall for algorithmic shapes, non-wall for
+  existence proofs); square-discriminant dictionary without class-group
+  data. grade: worth a note, not-probed. filed: ledger-only.
+
+### lane_a_frontier_inventory
+- idea: per-method demand-gap inventory of lane (a): ESS subspace counts
+  (exact char-0, LEGAL, non-effective at m=92), effectivity frontier at
+  2-3 terms (Baker school), Pillai/Bennett/Scott-Styer collisions,
+  Stewart divisor/primitive-divisor theory, Skolem local-global ladder,
+  wrap arithmetic mod 2^n-1 (closed with reasons), sparse double-base
+  counting, Bourgain-school harmonic analysis mod composites,
+  automata/decidability markers. grade: worth a note (inventory;
+  reusable fragments named per method in the report; the ledger row is
+  the durable digest). filed: ledger-only.
+
+### digit_frontier_inventory
+- idea: two-base digit results at full magnitude: Senge-Straus/Stewart
+  effective digit-sum bounds (position-consuming — partially outside
+  L5's fence, priced exactly in the report), Erdos ternary-digits line +
+  effective fragments, double-base minimal-term-count frontier vs the
+  m>=92 floor read digitally, Kummer-type carry theorems; the four-part
+  corner-as-digit-object dictionary as ground layer. grade: worth a
+  note. filed: ledger-only.
+
+## Filing state (this wave)
+
+Two in-place route sharpenings filed (wrap_undershoot pin section +
+evidence/m3_corner_pin scripts; small_order sieve gcd-strip section);
+all other graded rows are ledger-only per canon (not-probed notes await
+their probes). No door page, claim card, helm file, or claim id touched.

@@ -118,3 +118,27 @@ route consumes no equidistribution, no expected-count conclusion
 gcd certificates never name a factor). L5/L118/L167 respected: the
 instrument is exact divisibility arithmetic, no real relaxation, no
 local-profile inference.
+
+## The bilinear +/- gcd identity and the determinant strip
+
+For exponent pairs (c, e), c, e >= 1, with cell determinant
+D = Kc - Ae != 0, the survey record states (candidate rung, two-line
+proof from the cell relation by cross-power elimination):
+gcd(Delta, |2^c - 3^e|) = gcd(Delta, H_(|D|)) and
+gcd(Delta, 2^c + 3^e) = gcd(Delta, H_(2|D|)) / gcd(Delta, H_(|D|)),
+with H_d the route's succinct gcd certificate family (the G_d objects
+above; exact-form fidelity is part of the transcription probe below).
+Recorded verification protocol: exhaustive (c, e) boxes at five cells
+including the (7,11) twin — 5,814 instances, zero mismatches, both sign
+forms, plus a corrupted-H control flipping the verdict. Corollary at
+zero new compute from the recorded corner scan (G_d = 1 for all
+d <= 20000): no relation g^D = +-1 with 0 < |D| <= 10^4 (minus form;
+2 x 10^4 plus form) holds mod any divisor > 1 of the corner Delta — the
+two-term-reducible strata with reduction vector in that determinant
+strip are empty, in the handoff shape sub-problem (a)'s trichotomy
+repair consumes. Reach cap carried honestly: the minimal witness-pair
+determinant at the corner is ~ K ~ 2^67, so the strip covers
+small-determinant strata only. First probe: transcribe the identity and
+its planted-control script (~40 lines, exact arithmetic) into
+`evidence/` beside the succinct-identity scripts and regenerate the
+strip corollary from the recorded scan output.

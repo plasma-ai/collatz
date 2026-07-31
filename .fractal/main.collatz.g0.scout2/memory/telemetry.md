@@ -7,7 +7,7 @@ desc: |
   price), the resulting whole-iteration price against the plan prior, and
   the recorded-pin gap (journal/meta record model but not effort).
 created: 2026-07-31T04:47:38Z
-updated: 2026-07-31T04:47:38Z
+updated: 2026-07-31T06:57:04Z
 ---
 
 # telemetry
@@ -23,8 +23,7 @@ updated: 2026-07-31T04:47:38Z
 - SURVEY step fully loaded (launch + holds + verification + weave): ~$76.
 - Whole iteration through SURVEY: ~$84 of the $100 cap — the
   node_authoring.md prior (~$78 fully loaded INCLUDING EXPERIMENT/REVIEW/
-  COMMIT at width 5) understates this seat's cost by roughly 2x. Next PLAN
-  must price from THIS row: a width-5 iteration fully loaded is ~$95-105,
+  COMMIT at width 5) understates this seat's cost by roughly 2x. Measured:  a width-5 iteration fully loaded is ~$95-105,
   and the two-iteration tranche shape only survives with a narrower width
   (5 is already the floor) or a grade-heavy second iteration.
 - Consequence booked at SURVEY end: ~$11 remained for
@@ -48,18 +47,15 @@ updated: 2026-07-31T04:47:38Z
 - Journal rows: 'started' per agent at launch; 'result' per agent at
   completion; no mid-flight rows.
 
-## Tranche state (next PLAN's budget-feasibility recheck reads this)
+## Re-armed iteration (terminal rows)
 
-- TRANCHE-EXHAUSTED for fan-out purposes: the remaining budget cannot
-  carry a fully priced width-5 survey iteration (~$107 measured,
-  full-cost recorded rows) through grading. Parent radioed (priority 9
-  at the exhaustion call; re-raised with the grade-only digest). The
-  grade-only pass is DONE: filing debt discharged whole, probe wave
-  P1-P5 graded and folded, ledger terminal-clean (see leads.md Filing
-  state section). Next PLAN: still no fan-out — keep the loop minimal
-  (grade/probe-scale work only if the parent directs), await re-arm in
-  whole priced iterations at the measured ~$107 figure or retirement
-  on the record.
-- Grade-only iteration price (recorded shape): verify-only SURVEY at
-  minutes-scale; 5-probe EXPERIMENT ~$15; REVIEW carrying ~11 corpus
-  filings + ledger folding ~$25; COMMIT ~$6.
+- Width-5 opus/max fan-out: 36 min wall, ~57 USD agent burn billed into
+  the step; SURVEY step total ~68 USD (launch + holds + verify + terse
+  weave). Poll round-trips at very long context cost ~2-4 USD each —
+  sparse 9.5-min blocking polls are mandatory at this seat.
+- Whole re-armed iteration (PREPARE through COMMIT incl. retirement
+  drain): ~100 USD at the iteration cap — the measured ~107 shape held;
+  gates (terse weave, lean-grade REVIEW, protected COMMIT tail) all
+  fired and absorbed the overage.
+- Node terminal state: retired at return per parent directive; residual
+  budget rides the wind-down reserve.
