@@ -932,7 +932,8 @@ positive-side count with the all-sign count; and the broadened/drop-correction
 ((2,2)) witness.
 
 The frozen author command was separately rerun from archived bytes with a
-five-minute bound. It printed all 34 pass rows and
+five-minute bound. It printed all 34 pass rows [corrected by pool4:
+44 PASS rows — 24 theorem rows and ten depth-two rows twice] and
 `L574 EVIDENCE: ALL LEGS PASS`. The regenerated `depth2.tsv` was byte-identical
 to the committed 10,396-line file, SHA-256
 `3af2b455f2d112a1eef0ff1f1d508d17d9e03fd7e9d44fec22112a7c9f8efae5`; the summary

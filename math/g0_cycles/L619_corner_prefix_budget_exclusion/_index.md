@@ -113,9 +113,15 @@ exponent pair.
 
 **Roadmap.**
 
-- Independent adversarial audit -- the open act; enters the verify
-  pool's next docket (the pool at sea on L575/L573/L574/L618 does not
-  carry this row; it is new debt).
+- Independent adversarial audit: FIRST CYCLE SURVIVED
+  (refutation-failed; pool4 lot 5,
+  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md` --
+  no counterexample, missing hypothesis, scope leak, or dependency
+  failure; frozen author evidence reproduced, 16 PASS rows).
+  Own-chain composable at tier 0 per the concentration ruling; the
+  SECOND cycle is the row's last audit before the kernel queue and
+  enters pool #7's docket first. No label promotion rides this
+  bullet.
 - The fixed-conductor fence on any residue extension of this
   instrument: the demand a fixed prime p | Delta forces is x-free
   (b_A - S = Delta identically), so counting against the admissible
