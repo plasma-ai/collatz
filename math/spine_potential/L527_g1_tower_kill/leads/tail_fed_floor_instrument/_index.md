@@ -17,14 +17,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-31T02:24:18Z
+updated: 2026-07-31T09:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Six checkers: the interface, schedule, and critical
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Nine checkers: the interface, schedule, and critical
 c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
 structurally separate re-derivation with the reverse
 seed-to-parity census; a third derivation from L601's recursion

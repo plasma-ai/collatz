@@ -10,17 +10,15 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T07:10:39Z
-updated: 2026-07-31T07:11:56Z
+updated: 2026-07-31T09:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/_index|evidence/]]: Exact-integer checks for the finite weld certificate: main.py replays
-the named witnesses, six complete finite certificates, the special
-demand shapes through V = 200, and three firing controls sub-minute;
-full_frontier.sh recomputes the exhaustive C-search frontier (~45 min).
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/evidence/_index|evidence/]]: The sub-minute exact checker, the record-post-tape/cost-law leg, and
+the exhaustive C sweep drivers behind the executed frontier.
 
 ***
 

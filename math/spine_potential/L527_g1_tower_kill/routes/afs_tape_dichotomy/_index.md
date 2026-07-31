@@ -16,12 +16,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-07-31T06:10:00Z
+updated: 2026-07-31T09:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/evidence/_index|evidence/]]: The div-by-2 edit-profile probe behind the gate's dichotomy verdict:
+base-3/2 words computed by the EVG25 convention (append-1 law
+verified on odd controls), edit profiles of the halving action across
+size bands and orbit positions -- global edits, empty common
+suffixes.
 
 ***
 
