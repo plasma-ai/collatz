@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T11:35:38Z
+updated: 2026-07-31T13:50:52Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -70,8 +70,10 @@ makes the escape clock exponential in word length on log-bounded-rho
 corner words, and Theorem A forces factor complexity at least the
 escape clock -- so every subexponential-complexity corner word (the
 whole greedy band family) dies as an orbit word, fencing the corner's
-enemies to entropy-rich words. One owed leg: the subexponential
-ceiling for band words (measured saturated-linear; target O(N^3)).
+enemies to entropy-rich words. The once-owed leg is closed: the
+cubic ceiling O_c(N^3) is a candidate theorem (evidence
+e3_band_ceiling), so the stated band-family kill is a complete
+candidate-proof chain (tier 0 throughout).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
@@ -82,15 +84,14 @@ gap: entry 4, the CARRY face, owned by this front, is the whole
 remaining obligation and equals the unsplit {Div and H2} = empty
 (the PF-H2-minus residual lead).
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (lead; candidate proof, audit owed): the windowed coset
-minimum at consecutive S-unit ladder rungs is exactly a
-bounded-coefficient 5-monomial S-unit equation, and the ESS
-uniform-count import (L611) bounds all small-representative events
-over the entire ladder at once — minima forced to infinity in
-full-conductor form. A 43-rung exact leg reproduces the tracking.
-The statement-shape audit is ruled at the door (full-conductor
-consumption fires; reach capped at the guarded fragment); the
-open docket is audit items 1-3 and 5.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (conditional mechanism): a separately bounded-coefficient
+five-monomial S-unit equation has only finitely many events over the
+whole consecutive-rung ladder.  The complete degeneracy tree closes
+at author grade and an extended exact probe supports it.  A
+conductor-growth candidate supplies the repaired coefficient bound.
+Scope bar: the mechanism reaches initial-anchor windows only — at
+translated anchors its conclusion is false — and the orbit
+inventory remains open.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/event_stream_reload_floor/_index|event_stream_reload_floor/]]: The RC-floor face of the event-stream law, the corrected
 reload-frequency pose: DIV* plus finite support forces the
@@ -179,7 +180,7 @@ the converse leak is confined by a pd agreement-cap inequality to
 logarithmic-rate accumulation, isolating the aperiodic pointwise
 kernel as the single residual. Lead language throughout.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact per-state extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its conductor-side EXACT-channel closure, the fuel-stratified spectral pose dead as posed by a non-saturated negative-rail cycle exhibit, and reload-frequency pricing as the single named open gap.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|parity_quota_extinction/]]: The quota-tilted extinction route on the all-odd/parity coordinate: exact extinction of the plus-lane all-odd subtree, the fuel functional v_2(b+1) with its EXACT-channel closure, the spectral pose dead by a negative-rail cycle exhibit, the cone-aware finite operator dead at definition level for the existential-lift finite-cylinder class (cylinder lemma; inverse-Jacobian pricing twin-unfaithful), and reload-frequency pricing as the single named open gap.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary/]]: Open route: the two-line seam dictionary — checkpoint depth is the
 parity word's remaining-run-length functional — makes L527/L528's

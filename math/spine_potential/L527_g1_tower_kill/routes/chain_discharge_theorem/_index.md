@@ -22,10 +22,15 @@ updated: 2026-07-31T11:30:00Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded; the chain argument
-carries a complete candidate-level repair from a refutation-first audit —
-needing independent fresh-context verification before any stronger wording).
-Owner: g1 — posed as a corollary beside
+**Status: open route (tier 0 throughout, author-recorded; the repaired
+argument has survived one independent fresh-context verification — a full
+rebuild from the entries alone reproduced the statement, exponent, and case
+split; all four boundary repairs held; no fifth repair needed; new
+adversarial schedules targeting the constant from below (minimal-violation
+margins, seed-1 launch, 160-zero dives, under-threshold mixed clusters)
+plus 2,983 fuzz chains found no case-split escapee — stronger wording
+remains the owner's call, never this route's). Owner: g1 — posed as a
+corollary beside
 [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]]'s
 virtual LOCK criterion.**
 
@@ -80,12 +85,42 @@ pd-free case) rides the same audit surface.
 
 ## Posed sub-problem
 
-Independent fresh-context verification of the repaired chain argument
-(audit surface: chain-step exactness; the clock bound; the case split; the
-four boundary repairs above), then mint as a corollary beside
-surplus_demand_law's virtual LOCK with the note on
+Independent fresh-context verification of the repaired chain argument —
+EXECUTED once (status block above; the audit surface — chain-step
+exactness, the clock bound, the case split, the four boundary repairs —
+all held). Then mint as a corollary beside surplus_demand_law's virtual
+LOCK with the note on
 [[spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]'s card as the owner's owed
-action (tier read live at filing: L687 proved 0).
+action (tier read live at filing: L687 proved 0). Two sharpenings for the
+mint (improvements, not repairs): (s1) `nu = 0 ⟹ w = 0^∞` has a two-line
+elementary proof — if `w` has its first one at position `p`, the carry
+recursion gives `v2(C_N) = p` for all `N > p`, hence `v2(nu) = p < ∞`; the
+classical parity-vector citation confines to the `M >= 1` realization
+step. (s2) `(2^d − 1)/xhat <= x/xhat <= M` discharges the second supremum
+directly with constant `M`, skipping the `xhat >= 1/M` estimate; the `2M`
+form is sharp as stated (attained at `M = 1`). The exponent is
+order-exact: the only slack against `2^{alpha·ell}` is per-zero clock
+waste in `[log2(3/2), log2 3]` bits plus per-jump violation margins, both
+logarithmic-density on minimal-violation cascades — any strengthening
+needs a different clock, not tighter bookkeeping.
+
+## Corollary pose: the pd-anchor recurrence rate law
+
+The same chain + clock, run from an ARBITRARY launch `t` (no return
+hypothesis) on a REALIZED word with seed `M >= 1`: the `2M` control caps
+every chain point's quotient, hence the chain's elapsed length —
+`ell < log2(2M(xhat_t + 1))/alpha` — so every chain terminates at a pd
+point: **every time `t` has a pd anchor within
+`log2(2M(xhat_t + 1))/alpha` letters, `1/alpha = 3/(5 − 3·log2 3)`
+(≈ 12.24)** — a quantitative, deposit-currency, seed-dependent version of
+the kernel's rate-free pd-recurrence (machine-checked exact on 12,960
+launches over 405 realized orbits; worst site uses `2^{−7}` of the cubed
+cap). The composition it opens, for the exit-law species: any positive
+H1-composed law forcing pd-anchor gaps `>= c·log2(xhat_t)` with
+`c > 1/alpha` infinitely often would contradict the rate law on the
+realized DIV*∧H1 cell — L527 whole. Honest pricing: LOCK-family data alone
+cannot force such gaps (surplus_demand_law's wall); the gap law needs
+genuinely new H1-positive structure.
 
 ## Lens accounting
 

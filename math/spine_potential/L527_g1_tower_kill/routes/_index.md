@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T11:35:38Z
+updated: 2026-07-31T13:50:52Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -67,6 +67,16 @@ chain exponent (5 − 3 log2 3)/3. Four boundary repairs folded,
 constant doubled. Strategic scope: the discharged cell is already
 removable by finite-support localization; the DIV* cell is
 untouched.
+
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/_index|clearance_carry_digit_correlation/]]: The residual lane's first inhabitant record: the lane's kill is a
+BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
+coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
+the L614 schedule's integer slice; with the exact-law kit (forced
+3-adic residue, the per-hop 3-adic reset at the Mersenne carry, the
+two-hop composed congruence with exact defect), the obstruction
+perimeter proving the lane is exactly one theorem deep, and the
+priced print gap (slowly-moving versus fully-coupled subspace
+technology).
 
 [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,
@@ -142,6 +152,14 @@ type; the cap face states H1's schedule cannot be financed by a
 finite-support seed's digit ledger (= TIF*_min). The crude
 window-disjointness reading is dead, so the cap must quotient run
 clusters or prove an inter-event charge law.
+
+[[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition/]]: Map: L527 in the (-1)-accumulation coordinate. Via L601 and the
+finite-support freeze, L527 follows from: no positive integer orbit
+has -1 as a 2-adic accumulation point on the H1/L577 clearance
+schedule. Five links; every link held, cheap, or fenced except one —
+convert the 4^{-D} two-completion price of a depth-D return from
+measure to pointwise, consuming the D-bit carry-seed alignment. The
+excess census (E <= 1 at 2^24) is the gap statement's finite shadow.
 
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often
@@ -284,6 +302,16 @@ continuation IS the least representative's orbit word. Census:
 the pd-record excess E(M) has exhaustive maximum +1 over all odd
 M < 2^24 (witnesses 27, 31), zero rent violations — H1 demands
 E = +infinity.
+
+[[spine_potential/L527_g1_tower_kill/routes/vw_measure_dividend/_index|vw_measure_dividend/]]: The printed theta theorems are quantitative and the corpus imported
+only the qualitative corollary: instantiating Vaananen-Wallisser's
+printed exponent gives effective 2-adic irrationality measures on
+both theta families (mu about 49 on the constant-gap ramp, mu about
+5.71 on the growing-gap corridor flagship), and the ramp lead's own
+exchange display converts a per-fiber measure into the deficit
+ceiling delta_2 <= (1-1/mu)K + O(1) -- the deficit-weighted census
+consumable, with no new mathematics between the print and the
+ceiling.
 
 ***
 

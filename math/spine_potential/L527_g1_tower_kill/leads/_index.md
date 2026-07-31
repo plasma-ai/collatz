@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T11:34:36Z
+updated: 2026-07-31T13:50:52Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,28 @@ Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
 deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
+
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
+anchor of every positive realized orbit obeys
+2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+Consequences: the 14/41 depth strip, the conductor-floor firing
+region, and every effective-irrationality-measure face for log2 3 are
+EMPTY at late times on a realized orbit, each inside an explicit
+O = O(log M) opening window; the clearance carries the cap
+Q_r <= 5(log2 3 - 1)O_r + 5 log2(M+1). Its product is the executable
+SUBSUMPTION TEST: a decision procedure that returns, for any
+upward-closed depth-demand region, the exact O-window in which the
+region can live at all. Scope stated loud: a fixed-orbit tail
+instrument (L600 route-(ii)), never a word-side one.
+
+[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/_index|clearance_carry_transport_obstruction/]]: Obstruction record: the exact lift-aware transport of the canonical
+carry residue across an anchor hop; its zero-tape specialization is
+exactly THEOREM U (circularity isolated). The conductor-headroom
+transport allows at most one late 14/41 depth-strip anchor — a
+verdict the free zone subsumes on the residual class. On the
+supercritical face L328 is quantitatively silent and the size floor
+has exponential room; the remaining object: correlating past carry
+residue with future-facing clearance.
 
 [[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall/]]: The clearance-conditioned post-tape wall (candidate proof; tier 0):
 for every clearance threshold V, DIV-gauge threshold W, block length
@@ -83,6 +105,40 @@ seed-length doubling per depth bit, zone sag floor, finiteness law) —
 the missing compact ceiling is sharpened to a height-uniform
 anti-Liouville statement for the orbit's own rigid address walk.
 
+[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/_index|corridor_family_dimension/]]: The enemy class is positive-DIMENSIONAL, not just nonempty -- and its
+dimension is pinned on both sides. LEMMA A (Proved, own chain): the
+balanced corridor's certificates -- boundary band, P_N >= 1 everywhere,
+the pd whole-future calculus, the depth floor, DIV*, the
+polynomial-height ceiling -- are INDEPENDENT of which equal-composition
+cell each slot takes, because both cells contribute (length 3, ones 1)
+and both keep their ones isolated; so the block geometry (d_i, m_i) is
+control-blind and the entire Cantor family F = {w_c} lies in DIV* cap
+H1. THEOREM B with its closure (Proved, own chain): dim_H F =
+lambda/(2 log2 3) = 1/2 - 1/(2 log2 3) = 0.184535 EXACTLY
+(mass-distribution floor, cylinder-count ceiling). COROLLARY C (Proved;
+carrier L601's prefix-compatible cylinder residues): nu : {0,1}^N ->
+Z_2 is a bijective ISOMETRY, so the 2-adic seed set L601 reduces L527
+to has Hausdorff dimension >= 0.1845. DIV* DENSITY LAW (candidate
+proof): DIV* forces liminf O_N/N >= 1/log2 3 = log3 2 = 0.6309297...,
+sharp -- w_FE and w_FS sit on the floor -- and hence the DIMENSION
+CEILING dim_H(DIV*) <= H(log3 2) = 0.9499555 < 1 (ceiling half
+self-contained; equality remark conditional on Besicovitch--Eggleston
+as a named classical carrier): the class is entropy-maximal yet
+dimension-deficient. THEOREM D (candidate proof): the same scheme over
+the wider equal-composition alphabet A(l,c) is admissible exactly when
+c/l < rho* = (5 - 2 log2 3)/(3 log2 3) = 0.3848829 -- the binding
+constraint is NOT the height band but H1's own gap-domination
+inequality, gap < (3/2) x next anchor depth -- and dim_H and the
+entropy floor approach 0.576851 and H(rho*) = 0.961418, with the
+anchors forced to occupy exactly 2/5 of the tape. THEOREM E (Proved,
+own chain): every H1 word must re-anchor within 3/2 of its current
+depth, so its upper ones-density is >= 2/5 -- and the desert word w_D
+(candidate proof) shows E is sharp in BOTH constants and that H1 alone
+forces NO liminf density floor. Design-law consequence: the DIMENSION
+channel closes exactly where L66(5d)'s MEASURE channel does -- an
+obstruction, not a step. Positional only; nothing here closes L527 or
+Collatz.
+
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
 the orbit's archimedean deficit times its funding mass (an exact
@@ -98,9 +154,10 @@ rank-1 door (candidate proof; tier 0). (W1, cited from L601, never
 re-proved): some integer realizes w iff (R_N) is bounded iff
 nu(w) in Z>=0, so R_N -> infinity IS the target -- a demand law phrased
 as unbounded cylinder supply is never a reduction. (W2): a realizer M
-gives K(w|N) <= log2(M+1) + a log2 N, so every realizable word is
-computable with effective dimension 0 -- the dimension criterion is
-VACUOUS on L527's candidate set. (W3, the wall): L614's saturation word
+gives K(w|N) <= log2(M+1) + a log2 N + a (the constant absorbs into
+a log2 N for N >= 2), so every realizable word is computable with
+effective dimension 0 -- the dimension criterion is VACUOUS on L527's
+candidate set. (W3, the wall): L614's saturation word
 w* = 1^{d_0} 0 1^{d_0+1} 0 ... is a COMPUTABLE member of the fence's
 residual cell C_res (decreasing scores, growing clearances, DIV*,
 quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with
@@ -154,6 +211,38 @@ the source bank is exponential in the landing depth. Elementary +
 effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/_index|full_entropy_corridor/]]: The full-entropy balanced corridor w_FE: an explicit positional word in
+DIV* cap H1, non-vacuous (infinitely many pd times, all late pd depths
+divergent), with p_w(K) >= 2^(floor(K/3)) -- POSITIVE topological
+entropy, the first on this class. Anchors 1^(6q+24), separator, and
+equal-composition cells {100, 010}; plateau q presents all 2^q controls;
+an exact maximal cell count holds 1 <= P < 8/3 at every block boundary,
+so divergence is carried entirely by the +1 accumulation S_N and not by
+multiplicative drift. The pd whole-future lemma is exact: with
+a(n) = 3v(n) - 2n and v(n) = v2(x_n+1), anchor scores drop by
+delta_i = 5d+2+6m-3d' > 0, every gap position lies strictly below the
+next anchor, the pd set is exactly the anchor offsets j with
+5j <= delta_i, and the least pd depth on plateau q exceeds (3q+4)/5.
+Moreover H*_w(N) <= 2^16 (N+2)^(23/5) and R_w(K) < 288 K 4^K, so
+K^A log2 H*_w(R_w(K)+K)/p_w(K) -> 0 for every fixed A: the strongest
+arbitrary-polynomial cap (H_infty) holds at FULL exponential complexity
+(candidate proof). The ceiling is exact: a companion word w_FS in the
+same class has factor language equal to the FULL SHIFT -- p_w(K) = 2^K
+for every K, a disjunctive word -- with polynomial height
+H*_w(N) <= 2^16 (N+2)^6 and the same cap, so the corridor's entropy
+interval closes at [floor 2^(floor(K/3)) verified, ceiling 2^K
+attained] (candidate proof). This is the third row of the strata map --
+polynomial: no cap possible; 2^(Theta(sqrt K)): cap holds on W_dB;
+2^(Theta(K)): cap holds here -- and it makes
+positional_height_complexity_fence's SUBEXPONENTIAL hypothesis
+un-wideable. Mechanism honesty: this is the
+equal_composition_debruijn_class construction re-parameterised, not a
+new mechanism; the marginal content is the complexity exponent
+sqrt(K) -> K, the closed-form pd delta-identity, and the 288 K 4^K
+stabilization bound. Novelty owed, not asserted. Positional only: no
+integral realizer is asserted and nothing here closes L527, L529,
+TIF*, or Collatz.
 
 [[spine_potential/L527_g1_tower_kill/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Dead lead, kept for its obstruction: no gap-financed H1 word sits
 below the kappa complexity slope -- unbounded zero-gaps beside H1's
@@ -286,9 +375,11 @@ is EXACTLY the mechanism's M-uniform firing class. Now two-sided: the
 factor-height inequality (every factor's supercritical excess is under
 log2(H*+1)) and the positional-height dictionary
 (1/2) 2^E <= H* <= (1+O_N) 2^E identify the positional height with the
-maximal window excess up to the ones-count's log, so DIV* is a
-window-density condition up to log N, and any height envelope caps all
-runs -- hence all pd depths -- at O(log of the envelope). Two branches: any
+maximal window excess up to the ones-count's log, so H*-divergence is
+a window-density condition up to log N (DIV* implies the window form;
+the converse is refuted by an exhibited word), and any height envelope
+caps all runs -- hence all pd depths -- at O(log of the envelope). Two
+branches: any
 DIV* word of polynomial positional height and SUBEXPONENTIAL subword
 complexity has no nonnegative-integer realizer (the G = 0 branch the
 filed growth-grading skips -- there the complexity floor is 2^{N/D},
@@ -296,7 +387,9 @@ not linear); and any DIV* word with liminf p_w(K)/K < kappa = 1.7095
 has none either (the published slope, recovered positionally). Kills
 the whole polynomial-height zero-entropy stratum of L527's supply
 class, which contains W-star and the entire schedule family as
-slivers. States the residual exactly and records the open question
+slivers; the subexponential hypothesis cannot be widened to the
+full-exponential stratum (strata map, full_entropy_corridor witness).
+States the residual exactly and records the open question
 whether H1 forces superlinear complexity -- if it does, the sub-kappa
 branch is vacuous on L527. Candidate proof, tier 0.
 
@@ -349,6 +442,25 @@ Archimedean growth cap and the LOCK alone, no H1 input. DROP is
 universal, not one horn of a fork; any candidate that spends the
 record-drop account is spending an account the Archimedean cap
 already guarantees is unbounded.
+
+[[spine_potential/L527_g1_tower_kill/leads/reformulation_quarry_census/_index|reformulation_quarry_census/]]: The graded census of foreign reformulation candidates for the tower
+kill: what each printed problem family offers, why it does or does
+not transport, and the standing empties -- the Erdos-ternary
+difficulty bar, the conjugacy inventory pinned to primaries, the
+Furstenberg times-2-times-3 category void on Z_2 with its exact
+reopening condition (confirmed unfilled), the wrong-completion
+genres, and the re-confirmed absence of any foreign clause-(ii)
+supplier.
+
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
+exact witnesses settle every threshold through 25; K-path turns a
+safe rooted reverse path below 2^h into two post-tape compliant pd
+anchors; K-count gives the exact binomial count needed to force such
+a path.  The exit-register, ternary-digit-loss, and one-sided
+saturation obstructions pin the missing guarded three-lift theorem,
+and the width identity with the freeze theorem re-poses it as a
+positive pass-density demand: the guarded rooted reverse tree
+provably freezes at the probed root.  Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (charge factor complexity
 to K^A times log positional height at the appearance horizon times
@@ -476,6 +588,15 @@ predicate realizable; height budget H < D is the priced reopening).
 The band-run obstruction survives with its sheets re-attributed via
 the zero-run sign lemma, and the band-vacuity theorem reclassifies
 the band route as a restatement of L527 on the integer slice.
+
+[[spine_potential/L527_g1_tower_kill/leads/termination_certificate_reading/_index|termination_certificate_reading/]]: The rewriting reformulation read against the demand bar: Collatz is
+published as termination of a mixed binary-ternary rewriting system
+(Yolcu-Aaronson-Heule), a termination certificate is exactly a
+Psi-form supplier with the bar's two clauses fused, and their printed
+exclusion of the matrix-interpretation class is a foreign echo of the
+(ii)-failure ledger; the bridge obligation is presenting the residual
+cell as a rewriting restriction, which is likely not finitely
+presentable.
 
 [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
 demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},

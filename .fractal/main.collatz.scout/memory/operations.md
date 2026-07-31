@@ -631,3 +631,29 @@ carries no model field — 6.3 precedent, disclosed each time.
   + byte-identical rerun. Keep this brief shape.
 - **Probes ran ~$21-24 for 8 probes with deepening legs** (detached seat,
   vs $18 nominal booked +17% pad — within pad). SURVEY verify-only ~$4.
+
+## 24.16 SURVEY operational findings
+
+- **Width-5 fable fan-out, 5/5 clean, zero errors/retries — but billed HOT**:
+  wf_279a4a39-e13, launch 12:47:03Z, complete T+30.0 min, 922,810 subagent
+  tokens, 242 tool uses. Session spend ≈ $73 by weave open (fan-out ≈ $65
+  launch→completion, ~$2.2/min at width 5 — audit angles with heavy
+  exact-arithmetic scratch computation bill like literature angles; the 24.4 hot
+  rule generalizes: price width-5 at $65 nominal / $75 worst when ≥ 2 angles
+  carry mandatory machine-check legs). FLEX LAW FIRED at the $70 trigger:
+  EXPERIMENT cut to 2 probes/$10 (BRIEF.md composed at SURVEY with allowlist
+  in opening lines), REVIEW ordered grade-first thin-seat — both recorded in
+  the weave's flex-status block.
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×5; served claude-fable-5 on every assistant row, all five
+  transcripts. Sixth consecutive full-agreement iteration.
+- **Skeleton-first forcing: 5/5 compliance again** (skeletons on disk T+2,
+  incremental growth visible all run) — second consecutive fully-clean run
+  under the 24.11-designed forcing with no pure-derivation angle posed.
+- **Both 24.15 audit candidates SURVIVED their independent fresh-context
+  passes** (tracking dictionary: walked whole, one repair a3 —
+  identification with tape_bit_dictionary, same bit stream; chain-discharge:
+  no fifth repair, /3 exponent pointwise and order-exact). Four of five
+  agents independently converged on the same end-to-end gap (Strassmann/
+  hit-recurrence on the carry-seed alignment, census as finite shadow) —
+  convergence recorded on the weave, signal not verdict.
