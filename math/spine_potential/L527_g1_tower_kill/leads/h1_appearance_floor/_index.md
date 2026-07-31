@@ -174,20 +174,28 @@ to contradict any entropy bar. Filing note: this does not resurrect or retire
 SPI clauses 1–3, and it is a bound on what any future `(H)` theorem can say,
 not a proof about L527.
 
-**Consequence for the 1.17 `W_dB` construction.** C1 explains it. A
+**Consequence for the `W_dB` construction.** C1 explains it. A
 de-Bruijn-coded class satisfying `(H_∞)` cannot have polynomial complexity, so
 the coding that lifts `p_w(K)` from `Θ(K²)` to `2^{Θ(√K)}` at unchanged height,
 `DIV*`, `H1` and appearance is **forced, not chosen** — and the results
 together are the completed dichotomy: **Horn A holds as a theorem in every
 usable reading of the universal (H)** (C3), **and Horn B holds exactly where
 C1 says it must — at forced superpolynomial complexity — inhabited by
-`W_dB`** at `2^{Θ(√K)}` (the 1.17 candidate, at its own rung).
+`W_dB`** at `2^{Θ(√K)}` (candidate proof, at its own rung).
+
+**Successor at the full-exponential stratum.** The complexity floor C1 is
+not only met at `2^{Θ(√K)}`: equal-composition coding of every gap cell
+raises the construction to `2^{Θ(K)}` from below while preserving the greedy
+height band and H1, and the coordinate closes at the full shift
+`p_w(K) = 2^K` ([[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/_index|full_entropy_corridor]],
+candidate proof). At that stratum `log₂ H*(h_K) = O(K)`, so the `(H∞)` ratio
+still vanishes — Horn B is inhabited all the way up.
 
 ## Measured
 
 `evidence/main.py` (stdlib only, exact `Fraction`/integer comparisons; no float
 decides a verdict). On `W★ = W(D(1,20))`, `W(D(2,21))`, `W(D(1,24))` and the
-1.17 coded class, at `K = 4,8,12,16,20`: `1^K` verified present in `w[0..h_K)`
+`W_dB` coded class, at `K = 4,8,12,16,20`: `1^K` verified present in `w[0..h_K)`
 and `E_w(h_K) ≥ λK` verified exactly, with `E` carried as the integer pair
 `(a,b)` meaning `a log₂3 − b`. C1's necessary condition at `poly(K)=K` is
 verified to **fail** on the quadratic-complexity members and to hold for

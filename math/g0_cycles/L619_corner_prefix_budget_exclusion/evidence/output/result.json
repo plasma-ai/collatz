@@ -60,9 +60,9 @@
   "detail": ""
  },
  {
-  "name": "landing-time fact: no odd step between last prefix odd and k",
+  "name": "landing-time dictionary: odd-map schedule == word one-positions, (f+1)-th landing >= k at every prefix",
   "pass": true,
-  "detail": ""
+  "detail": "28672 orbit prefixes"
  },
  {
   "name": "odds-first completion attains R_min exactly (witness family)",

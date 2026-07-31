@@ -19,12 +19,36 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:21:05Z
-updated: 2026-07-30T13:21:05Z
+updated: 2026-07-31T03:37:04Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e1_top_window_same_event/_index|e1_top_window_same_event/]]: The repaired same-event leg: the five-way equivalence tying A1's
+top-window boundary (R_j = q_j - 1) to the EXACT wrap
+Gamma_j + 2^{-rho_j} in Z_{>0}, the impossibility of the strict
+tied event at every prefix, the one-block countermodel refuting the
+bare-existential sentence, and the rigidity corollary (the boundary
+recurs i.o. on a corner word only if Gamma_inf is a positive
+integer).
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/_index|e2_bounded_depth_sign_rig/]]: The bounded-depth SIGN-RIG leg: the E(V) equivalence proof record
+(realizer iff Z_j = G_j 2^{-rho_j} bounded i.o. iff bounded on a
+tail, with the forced valuation identity and fixed-depth limit) and
+the exhaustive CA/CB separator search through 18 macros -- 262,144
+terminal codes, 1,048,572 letter prefixes, exact A1/(U+)/CLOSURE
+arithmetic, +M mutation rejected at every node, realizer floors 152
+and 158 bits pinned.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e3_pade_r2/_index|e3_pade_r2/]]: The r=2 Pade determinant leg: the page's asserted machine results
+made re-runnable (4,032 regime pairs, raw ratio -1/24, cleared -6,
+266,240-triple rescaling sweep, v_3(alpha) = 0 identically), plus
+the sharpening -- the ratio is a polynomial identity
+det = -(1/24)(a1 a2 (a1-a2))^3, so r=2 nonvanishing is free at
+every distinct nonzero parameter pair and the finite sweep is a
+corollary.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/main.py|main.py]]: ...
 

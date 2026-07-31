@@ -47,9 +47,12 @@ in-stretch cylinder bound, factor counts to K = 512 on a
 the schedule family -- five exact members (a = 1/2, 1, 3/2, 7/3, 3,
 two offsets) built from the greedy rule, band and pd identities
 walked, factor counts under 256(K+1)^2 on 60,000-letter prefixes,
-exact exclusion-law firing depths at three seed scales, W-star head
-cross-pin letter-for-letter; 102 checks, 16 mutation controls, exit
-0. Exit 0 = green on every driver.
+formula-level unboundedness witnesses at explicit far indices per
+member (the D_i -> infinity clause is exit-determining: a b+5-capped
+bounded schedule is the always-run control that must and does fail
+them), exact exclusion-law firing depths at three seed scales, W-star
+head cross-pin letter-for-letter; 107 checks, 21 mutation controls,
+exit 0. Exit 0 = green on every driver.
 
 ***
 

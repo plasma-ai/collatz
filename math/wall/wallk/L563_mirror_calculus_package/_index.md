@@ -111,7 +111,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:31:08Z
-updated: 2026-07-27T12:56:44Z
+updated: 2026-07-31T08:33:57Z
 ---
 
 # wall/wallk/L563_mirror_calculus_package
@@ -145,6 +145,12 @@ named — the SBC criterion (no recoverable definition, fabrication
 risk flagged on unsourced candidate constants) and the departure
 chain behind clause (e)'s kernel (filed as a self-contained 2-adic
 lemma until the chain exists on paper).
+
+[[wall/wallk/L563_mirror_calculus_package/routes/_index|routes/]]: The claim's route folder: researched, actionable approaches on
+the mirror-calculus package's ground — currently the published
+re-base of the package's classical clauses onto their
+theorem-level homes. Tier-0 by construction; one directory per
+idea.
 
 ***
 

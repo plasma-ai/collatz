@@ -1,0 +1,274 @@
+TOOTH period-8 (1,1,2,2,2,2,2,2): Delta=14 S=22 F=588665 C_pi=49350364 gcd=7 C/F = 49350364/588665 -> 7050052/84095
+TOOTH PASS: page reduction 49350364/588665 = 7050052/84095 reproduced
+
+=== period-8 residual (d=2): Delta=14 S=22 d=2 (a,b)=(7,11) F=3^14-2^22=588665
+  Phi_1(3^7,2^11) = 139 = {139: 1}
+  Phi_2(3^7,2^11) = 4235 = {5: 1, 7: 1, 11: 2}
+  gcd(Phi_1,Phi_2) = 1
+  p=5^1: e(p)=2 ord2=4 ord3=4 ordB=2 (p-1)/ordB=2 v3(ordB)=0
+  p=7^1: e(p)=2 ord2=3 ord3=6 ordB=3 (p-1)/ordB=2 v3(ordB)=1
+  p=11^2: e(p)=2 ord2=10 ord3=5 ordB=5 (p-1)/ordB=2 v3(ordB)=0
+  p=139^1: e(p)=1 ord2=138 ord3=138 ordB=69 (p-1)/ordB=2 v3(ordB)=1
+  -- G=1: M=588665
+     M^(1)=139  omega_1=ord(2^S)=69  phi=138  index_e=2  v3(omega_1)=1  ord3(mod part)=138
+     M^(2)=4235  omega_2=ord(2^S)=30  phi=2640  index_e=88  v3(omega_2)=1  ord3(mod part)=60
+     full: ord_M(2^S)=690 phi(M)=364320 index=528 (page: None)  lcm-collision prod(w_e)/lcm=3  v3(omega)=1
+     sigma=0 a=v3(omega)=1 r0=35 failing r (STAR fails) = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+       r=0: count=16384 (k=1) ord=690 FAIL deficit=23.7x
+       r=1: count=16384 (k=1) ord=690 FAIL deficit=23.7x
+       r=2: count=32768 (k=1) ord=690 FAIL deficit=47.5x
+       r=3: count=65536 (k=1) ord=2070 FAIL deficit=31.7x
+       r=4: count=196608 (k=1) ord=6210 FAIL deficit=31.7x
+       r=5: count=573440 (k=1) ord=18630 FAIL deficit=30.8x
+       r=6: count=1687552 (k=1) ord=55890 FAIL deficit=30.2x
+       r=7: count=5029888 (k=1) ord=167670 FAIL deficit=30.0x
+       r=8: count=15089664 (k=1) ord=503010 FAIL deficit=30.0x
+       r=9: count=45268992 (k=1) ord=1509030 FAIL deficit=30.0x
+       r=10: count=135790592 (k=1) ord=4527090 FAIL deficit=30.0x
+       r=11: count=268435456 (k=2) ord=13581270 FAIL deficit=19.8x
+       r=12: count=268435456 (k=2) ord=40743810 FAIL deficit=6.6x
+       r=13: count=268435456 (k=2) ord=122231430 FAIL deficit=2.2x
+       r=14: count=268435456 (k=2) ord=366694290 PASS
+     subset E=(1,): lcm omega_E=69  failing r=[0, 1, 2, 3, 4, 5]...[22, 23, 24] (25 total)
+     subset E=(2,): lcm omega_E=30  failing r=[0, 1, 2, 3, 4, 5]...[23, 24, 25] (26 total)
+     subset E=(1, 2): lcm omega_E=690  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  -- G=7: M=84095
+     M^(1)=139  omega_1=ord(2^S)=69  phi=138  index_e=2  v3(omega_1)=1  ord3(mod part)=138
+     M^(2)=605  omega_2=ord(2^S)=10  phi=440  index_e=44  v3(omega_2)=0  ord3(mod part)=20
+     full: ord_M(2^S)=690 phi(M)=60720 index=88 (page: None)  lcm-collision prod(w_e)/lcm=1  v3(omega)=1
+     sigma=0 a=v3(omega)=1 r0=32 failing r (STAR fails) = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+       r=0: count=16384 (k=1) ord=690 FAIL deficit=23.7x
+       r=1: count=16384 (k=1) ord=690 FAIL deficit=23.7x
+       r=2: count=16384 (k=1) ord=690 FAIL deficit=23.7x
+       r=3: count=16384 (k=1) ord=2070 FAIL deficit=7.9x
+       r=4: count=32768 (k=1) ord=6210 FAIL deficit=5.3x
+       r=5: count=81920 (k=1) ord=18630 FAIL deficit=4.4x
+       r=6: count=245760 (k=1) ord=55890 FAIL deficit=4.4x
+       r=7: count=720896 (k=1) ord=167670 FAIL deficit=4.3x
+       r=8: count=2162688 (k=1) ord=503010 FAIL deficit=4.3x
+       r=9: count=6471680 (k=1) ord=1509030 FAIL deficit=4.3x
+       r=10: count=19398656 (k=1) ord=4527090 FAIL deficit=4.3x
+       r=11: count=58195968 (k=1) ord=13581270 FAIL deficit=4.3x
+       r=12: count=174587904 (k=1) ord=40743810 FAIL deficit=4.3x
+       r=13: count=268435456 (k=2) ord=122231430 FAIL deficit=2.2x
+       r=14: count=268435456 (k=2) ord=366694290 PASS
+     subset E=(1,): lcm omega_E=69  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+     subset E=(2,): lcm omega_E=10  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+     subset E=(1, 2): lcm omega_E=690  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+
+=== period-12 residual (d=2): Delta=22 S=34 d=2 (a,b)=(11,17) F=3^22-2^34=14201190425
+  Phi_1(3^11,2^17) = 46075 = {5: 2, 19: 1, 97: 1}
+  Phi_2(3^11,2^17) = 308219 = {308219: 1}
+  gcd(Phi_1,Phi_2) = 1
+  p=5^2: e(p)=1 ord2=4 ord3=4 ordB=2 (p-1)/ordB=2 v3(ordB)=0
+  p=19^1: e(p)=1 ord2=18 ord3=18 ordB=9 (p-1)/ordB=2 v3(ordB)=2
+  p=97^1: e(p)=1 ord2=48 ord3=48 ordB=24 (p-1)/ordB=4 v3(ordB)=1
+  p=308219^1: e(p)=2 ord2=308218 ord3=154109 ordB=154109 (p-1)/ordB=2 v3(ordB)=0
+  -- G=1: M=14201190425
+     M^(1)=46075  omega_1=ord(2^S)=360  phi=34560  index_e=96  v3(omega_1)=2  ord3(mod part)=720
+     M^(2)=308219  omega_2=ord(2^S)=154109  phi=308218  index_e=2  v3(omega_2)=0  ord3(mod part)=154109
+     full: ord_M(2^S)=55479240 phi(M)=10652014080 index=192 (page: None)  lcm-collision prod(w_e)/lcm=1  v3(omega)=2
+     sigma=0 a=v3(omega)=2 r0=41 failing r (STAR fails) = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+       r=0: count=4194304 (k=1) ord=55479240 PASS
+       r=1: count=12582912 (k=1) ord=55479240 PASS
+       r=2: count=33554432 (k=1) ord=55479240 PASS
+       r=3: count=96468992 (k=1) ord=55479240 FAIL deficit=1.7x
+       r=4: count=281018368 (k=1) ord=166437720 FAIL deficit=1.7x
+       r=5: count=843055104 (k=1) ord=499313160 FAIL deficit=1.7x
+       r=6: count=2529165312 (k=1) ord=1497939480 FAIL deficit=1.7x
+       r=7: count=7583301632 (k=1) ord=4493818440 FAIL deficit=1.7x
+       r=8: count=22749904896 (k=1) ord=13481455320 FAIL deficit=1.7x
+       r=9: count=68245520384 (k=1) ord=40444365960 FAIL deficit=1.7x
+       r=10: count=204728172544 (k=1) ord=121333097880 FAIL deficit=1.7x
+       r=11: count=614184517632 (k=1) ord=363999293640 FAIL deficit=1.7x
+       r=12: count=1842553552896 (k=1) ord=1091997880920 FAIL deficit=1.7x
+       r=13: count=5527660658688 (k=1) ord=3275993642760 FAIL deficit=1.7x
+       r=14: count=16582973587456 (k=1) ord=9827980928280 FAIL deficit=1.7x
+       r=15: count=17592186044416 (k=2) ord=29483942784840 PASS
+     subset E=(1,): lcm omega_E=360  failing r=[0, 1, 2, 3, 4, 5]...[37, 38, 39] (40 total)
+     subset E=(2,): lcm omega_E=154109  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+     subset E=(1, 2): lcm omega_E=55479240  failing r=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  -- G=5: M=2840238085
+     M^(1)=9215  omega_1=ord(2^S)=72  phi=6912  index_e=96  v3(omega_1)=2  ord3(mod part)=144
+     M^(2)=308219  omega_2=ord(2^S)=154109  phi=308218  index_e=2  v3(omega_2)=0  ord3(mod part)=154109
+     full: ord_M(2^S)=11095848 phi(M)=2130402816 index=192 (page: None)  lcm-collision prod(w_e)/lcm=1  v3(omega)=2
+     sigma=0 a=v3(omega)=2 r0=43 failing r (STAR fails) = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+       r=0: count=4194304 (k=1) ord=11095848 PASS
+       r=1: count=4194304 (k=1) ord=11095848 PASS
+       r=2: count=8388608 (k=1) ord=11095848 PASS
+       r=3: count=20971520 (k=1) ord=11095848 FAIL deficit=1.9x
+       r=4: count=58720256 (k=1) ord=33287544 FAIL deficit=1.8x
+       r=5: count=171966464 (k=1) ord=99862632 FAIL deficit=1.7x
+       r=6: count=507510784 (k=1) ord=299587896 FAIL deficit=1.7x
+       r=7: count=1518338048 (k=1) ord=898763688 FAIL deficit=1.7x
+       r=8: count=4550819840 (k=1) ord=2696291064 FAIL deficit=1.7x
+       r=9: count=13652459520 (k=1) ord=8088873192 FAIL deficit=1.7x
+       r=10: count=40948989952 (k=1) ord=24266619576 FAIL deficit=1.7x
+       r=11: count=122838581248 (k=1) ord=72799858728 FAIL deficit=1.7x
+       r=12: count=368511549440 (k=1) ord=218399576184 FAIL deficit=1.7x
+       r=13: count=1105534648320 (k=1) ord=655198728552 FAIL deficit=1.7x
+       r=14: count=3316595556352 (k=1) ord=1965596185656 FAIL deficit=1.7x
+       r=15: count=9949786669056 (k=1) ord=5896788556968 FAIL deficit=1.7x
+       r=16: count=17592186044416 (k=2) ord=17690365670904 PASS
+     subset E=(1,): lcm omega_E=72  failing r=[0, 1, 2, 3, 4, 5]...[38, 39, 40] (41 total)
+     subset E=(2,): lcm omega_E=154109  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+     subset E=(1, 2): lcm omega_E=11095848  failing r=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+=== period-14 residual (d=2): Delta=24 S=38 d=2 (a,b)=(12,19) F=3^24-2^38=7551629537
+  Phi_1(3^12,2^19) = 7153 = {23: 1, 311: 1}
+  Phi_2(3^12,2^19) = 1055729 = {131: 1, 8059: 1}
+  gcd(Phi_1,Phi_2) = 1
+  p=23^1: e(p)=1 ord2=11 ord3=11 ordB=11 (p-1)/ordB=2 v3(ordB)=0
+  p=131^1: e(p)=2 ord2=130 ord3=65 ordB=65 (p-1)/ordB=2 v3(ordB)=0
+  p=311^1: e(p)=1 ord2=155 ord3=155 ordB=155 (p-1)/ordB=2 v3(ordB)=0
+  p=8059^1: e(p)=2 ord2=2686 ord3=8058 ordB=1343 (p-1)/ordB=6 v3(ordB)=0
+  -- G=131: M=57646027
+     M^(1)=7153  omega_1=ord(2^S)=1705  phi=6820  index_e=4  v3(omega_1)=0  ord3(mod part)=1705
+     M^(2)=8059  omega_2=ord(2^S)=1343  phi=8058  index_e=6  v3(omega_2)=0  ord3(mod part)=8058
+     full: ord_M(2^S)=2289815 phi(M)=54955560 index=24 (page: None)  lcm-collision prod(w_e)/lcm=1  v3(omega)=0
+     sigma=0 a=v3(omega)=0 r0=36 failing r (STAR fails) = [0, 1, 2]
+       r=0: count=16777216 (k=1) ord=2289815 FAIL deficit=7.3x
+       r=1: count=16777216 (k=1) ord=2289815 FAIL deficit=7.3x
+       r=2: count=16777216 (k=1) ord=6869445 FAIL deficit=2.4x
+       r=3: count=16777216 (k=1) ord=20608335 PASS
+     subset E=(1,): lcm omega_E=1705  failing r=[0, 1, 2, 3, 4, 5]...[22, 23, 24] (25 total)
+     subset E=(2,): lcm omega_E=1343  failing r=[0, 1, 2, 3, 4, 5]...[22, 23, 24] (25 total)
+     subset E=(1, 2): lcm omega_E=2289815  failing r=[0, 1, 2]
+  -- G=23: M=328331719
+     M^(1)=311  omega_1=ord(2^S)=155  phi=310  index_e=2  v3(omega_1)=0  ord3(mod part)=155
+     M^(2)=1055729  omega_2=ord(2^S)=87295  phi=1047540  index_e=12  v3(omega_2)=0  ord3(mod part)=523770
+     full: ord_M(2^S)=2706145 phi(M)=324737400 index=120 (page: None)  lcm-collision prod(w_e)/lcm=5  v3(omega)=0
+     sigma=0 a=v3(omega)=0 r0=38 failing r (STAR fails) = [0, 1, 2]
+       r=0: count=16777216 (k=1) ord=2706145 FAIL deficit=6.2x
+       r=1: count=16777216 (k=1) ord=2706145 FAIL deficit=6.2x
+       r=2: count=16777216 (k=1) ord=8118435 FAIL deficit=2.1x
+       r=3: count=16777216 (k=1) ord=24355305 PASS
+     subset E=(1,): lcm omega_E=155  failing r=[0, 1, 2, 3, 4, 5]...[24, 25, 26] (27 total)
+     subset E=(2,): lcm omega_E=87295  failing r=[0, 1, 2, 3, 4, 5]
+     subset E=(1, 2): lcm omega_E=2706145  failing r=[0, 1, 2]
+
+=== period-15 K=12 (d=3): Delta=27 S=42 d=3 (a,b)=(9,14) F=3^27-2^42=3227550973883
+  Phi_1(3^9,2^14) = 3299 = {3299: 1}
+  Phi_3(3^9,2^14) = 978342217 = {61: 1, 3037: 1, 5281: 1}
+  gcd(Phi_1,Phi_3) = 1
+  p=61^1: e(p)=3 ord2=60 ord3=10 ordB=10 (p-1)/ordB=6 v3(ordB)=0
+  p=3037^1: e(p)=3 ord2=3036 ord3=1518 ordB=506 (p-1)/ordB=6 v3(ordB)=0
+  p=3299^1: e(p)=1 ord2=3298 ord3=1649 ordB=1649 (p-1)/ordB=2 v3(ordB)=0
+  p=5281^1: e(p)=3 ord2=2640 ord3=1320 ordB=440 (p-1)/ordB=12 v3(ordB)=0
+  -- G=1: M=3227550973883
+     M^(1)=3299  omega_1=ord(2^S)=1649  phi=3298  index_e=2  v3(omega_1)=0  ord3(mod part)=1649
+     M^(3)=978342217  omega_3=ord(2^S)=10120  phi=961804800  index_e=95040  v3(omega_3)=0  ord3(mod part)=30360
+     full: ord_M(2^S)=16687880 phi(M)=3172032230400 index=190080 (page: 190080)  lcm-collision prod(w_e)/lcm=1  v3(omega)=0
+     sigma=1 a=v3(omega)=0 r0=59 failing r (STAR fails) = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+       r=0: count=134217728 (k=1) ord=16687880 FAIL deficit=8.0x
+       r=1: count=402653184 (k=1) ord=16687880 FAIL deficit=24.1x
+       r=2: count=939524096 (k=1) ord=16687880 FAIL deficit=56.3x
+       r=3: count=2684354560 (k=1) ord=50063640 FAIL deficit=53.6x
+       r=4: count=8053063680 (k=1) ord=150190920 FAIL deficit=53.6x
+       r=5: count=24024973312 (k=1) ord=450572760 FAIL deficit=53.3x
+       r=6: count=71806484480 (k=1) ord=1351718280 FAIL deficit=53.1x
+       r=7: count=215419453440 (k=1) ord=4055154840 FAIL deficit=53.1x
+       r=8: count=646258360320 (k=1) ord=12165464520 FAIL deficit=53.1x
+       r=9: count=1938775080960 (k=1) ord=36496393560 FAIL deficit=53.1x
+       r=10: count=5816191025152 (k=1) ord=109489180680 FAIL deficit=53.1x
+       r=11: count=17448573075456 (k=1) ord=328467542040 FAIL deficit=53.1x
+       r=12: count=52345450790912 (k=1) ord=985402626120 FAIL deficit=53.1x
+       r=13: count=157036218155008 (k=1) ord=2956207878360 FAIL deficit=53.1x
+       r=14: count=471108386029568 (k=1) ord=8868623635080 FAIL deficit=53.1x
+       r=15: count=1413324889653248 (k=1) ord=26605870905240 FAIL deficit=53.1x
+       r=16: count=4239974668959744 (k=1) ord=79817612715720 FAIL deficit=53.1x
+       r=17: count=12719923738443776 (k=1) ord=239452838147160 FAIL deficit=53.1x
+       r=18: count=18014398509481984 (k=2) ord=718358514441480 FAIL deficit=25.1x
+       r=19: count=18014398509481984 (k=2) ord=2155075543324440 FAIL deficit=8.4x
+       r=20: count=18014398509481984 (k=2) ord=6465226629973320 FAIL deficit=2.8x
+       r=21: count=18014398509481984 (k=2) ord=19395679889919960 PASS
+     subset E=(1,): lcm omega_E=1649  failing r=[0, 1, 2, 3, 4, 5]...[44, 45, 46] (47 total)
+     subset E=(3,): lcm omega_E=10120  failing r=[0, 1, 2, 3, 4, 5]...[42, 43, 44] (45 total)
+     subset E=(1, 3): lcm omega_E=16687880  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  -- G=61: M=52910671703
+     M^(1)=3299  omega_1=ord(2^S)=1649  phi=3298  index_e=2  v3(omega_1)=0  ord3(mod part)=1649
+     M^(3)=16038397  omega_3=ord(2^S)=10120  phi=16030080  index_e=1584  v3(omega_3)=0  ord3(mod part)=30360
+     full: ord_M(2^S)=16687880 phi(M)=52867203840 index=3168 (page: 190080)  lcm-collision prod(w_e)/lcm=1  v3(omega)=0
+     sigma=1 a=v3(omega)=0 r0=52 failing r (STAR fails) = [0, 1, 2, 3]
+       r=0: count=134217728 (k=1) ord=16687880 FAIL deficit=8.0x
+       r=1: count=134217728 (k=1) ord=16687880 FAIL deficit=8.0x
+       r=2: count=134217728 (k=1) ord=16687880 FAIL deficit=8.0x
+       r=3: count=134217728 (k=1) ord=50063640 FAIL deficit=2.7x
+       r=4: count=134217728 (k=1) ord=150190920 PASS
+     subset E=(1,): lcm omega_E=1649  failing r=[0, 1, 2, 3, 4, 5]...[27, 28, 29] (30 total)
+     subset E=(3,): lcm omega_E=10120  failing r=[0, 1, 2, 3, 4, 5]...[25, 26, 27] (28 total)
+     subset E=(1, 3): lcm omega_E=16687880  failing r=[0, 1, 2, 3]
+
+=== period-11 residual (d=1): Delta=19 S=30 d=1 (a,b)=(19,30) F=3^19-2^30=88519643
+  Phi_1(3^19,2^30) = 88519643 = {193: 1, 458651: 1}
+  p=193^1: e(p)=1 ord2=96 ord3=16 ordB=16 (p-1)/ordB=12 v3(ordB)=0
+  p=458651^1: e(p)=1 ord2=91730 ord3=9173 ordB=9173 (p-1)/ordB=50 v3(ordB)=0
+  -- G=1: M=88519643
+     M^(1)=88519643  omega_1=ord(2^S)=146768  phi=88060800  index_e=600  v3(omega_1)=0  ord3(mod part)=146768
+     full: ord_M(2^S)=146768 phi(M)=88060800 index=600 (page: 600)  lcm-collision prod(w_e)/lcm=1  v3(omega)=0
+     sigma=1 a=v3(omega)=0 r0=38 failing r (STAR fails) = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+       r=0: count=524288 (k=1) ord=146768 FAIL deficit=3.6x
+       r=1: count=524288 (k=1) ord=146768 FAIL deficit=3.6x
+       r=2: count=524288 (k=1) ord=146768 FAIL deficit=3.6x
+       r=3: count=1572864 (k=1) ord=440304 FAIL deficit=3.6x
+       r=4: count=3670016 (k=1) ord=1320912 FAIL deficit=2.8x
+       r=5: count=11010048 (k=1) ord=3962736 FAIL deficit=2.8x
+       r=6: count=31981568 (k=1) ord=11888208 FAIL deficit=2.7x
+       r=7: count=94896128 (k=1) ord=35664624 FAIL deficit=2.7x
+       r=8: count=283639808 (k=1) ord=106993872 FAIL deficit=2.7x
+       r=9: count=850919424 (k=1) ord=320981616 FAIL deficit=2.7x
+       r=10: count=2552758272 (k=1) ord=962944848 FAIL deficit=2.7x
+       r=11: count=7657226240 (k=1) ord=2888834544 FAIL deficit=2.7x
+       r=12: count=22970630144 (k=1) ord=8666503632 FAIL deficit=2.7x
+       r=13: count=68910841856 (k=1) ord=25999510896 FAIL deficit=2.7x
+       r=14: count=206732001280 (k=1) ord=77998532688 FAIL deficit=2.7x
+       r=15: count=274877906944 (k=2) ord=233995598064 FAIL deficit=1.2x
+       r=16: count=274877906944 (k=2) ord=701986794192 PASS
+     subset E=(1,): lcm omega_E=146768  failing r=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+=== period-15 K=11 (d=1): Delta=26 S=41 d=1 (a,b)=(26,41) F=3^26-2^41=342842572777
+  Phi_1(3^26,2^41) = 342842572777 = {313249: 1, 1094473: 1}
+  p=313249^1: e(p)=1 ord2=6024 ord3=156624 ordB=6024 (p-1)/ordB=52 v3(ordB)=1
+  p=1094473^1: e(p)=1 ord2=273618 ord3=547236 ordB=273618 (p-1)/ordB=4 v3(ordB)=5
+  -- G=1: M=342842572777
+     M^(1)=342842572777  omega_1=ord(2^S)=274712472  phi=342841165056  index_e=1248  v3(omega_1)=5  ord3(mod part)=7142524272
+     full: ord_M(2^S)=274712472 phi(M)=342841165056 index=1248 (page: 1248)  lcm-collision prod(w_e)/lcm=1  v3(omega)=5
+     sigma=0 a=v3(omega)=5 r0=55 failing r (STAR fails) = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+       r=0: count=67108864 (k=1) ord=274712472 PASS
+       r=1: count=67108864 (k=1) ord=274712472 PASS
+       r=2: count=134217728 (k=1) ord=274712472 PASS
+       r=3: count=335544320 (k=1) ord=274712472 FAIL deficit=1.2x
+       r=4: count=872415232 (k=1) ord=274712472 FAIL deficit=3.2x
+       r=5: count=2550136832 (k=1) ord=274712472 FAIL deficit=9.3x
+       r=6: count=7650410496 (k=1) ord=274712472 FAIL deficit=27.8x
+       r=7: count=22884122624 (k=1) ord=824137416 FAIL deficit=27.8x
+       r=8: count=68652367872 (k=1) ord=2472412248 FAIL deficit=27.8x
+       r=9: count=205957103616 (k=1) ord=7417236744 FAIL deficit=27.8x
+       r=10: count=617871310848 (k=1) ord=22251710232 FAIL deficit=27.8x
+       r=11: count=1853479714816 (k=1) ord=66755130696 FAIL deficit=27.8x
+       r=12: count=5560372035584 (k=1) ord=200265392088 FAIL deficit=27.8x
+       r=13: count=16680981889024 (k=1) ord=600796176264 FAIL deficit=27.8x
+       r=14: count=50042945667072 (k=1) ord=1802388528792 FAIL deficit=27.8x
+       r=15: count=150128702783488 (k=1) ord=5407165586376 FAIL deficit=27.8x
+       r=16: count=450386041241600 (k=1) ord=16221496759128 FAIL deficit=27.8x
+       r=17: count=1351158056615936 (k=1) ord=48664490277384 FAIL deficit=27.8x
+       r=18: count=4053474035630080 (k=1) ord=145993470832152 FAIL deficit=27.8x
+       r=19: count=4503599627370496 (k=2) ord=437980412496456 FAIL deficit=10.3x
+       r=20: count=4503599627370496 (k=2) ord=1313941237489368 FAIL deficit=3.4x
+       r=21: count=4503599627370496 (k=2) ord=3941823712468104 FAIL deficit=1.1x
+       r=22: count=4503599627370496 (k=2) ord=11825471137404312 PASS
+     subset E=(1,): lcm omega_E=274712472  failing r=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+
+=== TOWER: quotient conductors as old classes
+  3^7-2^11 = 139 = {139: 1}  (Phi_1 of period-8 F)  ord(2^11) mod = 138
+  3^11-2^17 = 46075 = {5: 2, 19: 1, 97: 1}  (Phi_1 of period-12 F = period-6 class 46075)  ord(2^17) mod = 720
+  3^12-2^19 = 7153 = {23: 1, 311: 1}  (Phi_1 of period-14 F = period-7 class 7153)  ord(2^19) mod = 1705
+  3^9-2^14 = 3299 = {3299: 1}  (Phi_1 of period-15 d=3 F = (1,2,2,2,2) class 3299)  ord(2^14) mod = 1649
+
+=== TWIN realized cycles (T_minus)
+  seed 1: halving word e=(1,) L(triplings)=1 S(halvings)=1 F=3^1-2^1=1 C^-=1 check x*F=C: True  G=gcd=1 M=|F|/G=1 window free bits Delta_w=0 |Q|=2^0=1
+  seed 5: halving word e=(1, 2) L(triplings)=2 S(halvings)=3 F=3^2-2^3=1 C^-=5 check x*F=C: True  G=gcd=1 M=|F|/G=1 window free bits Delta_w=1 |Q|=2^1=2
+  seed 17: halving word e=(1, 1, 1, 2, 1, 1, 4) L(triplings)=7 S(halvings)=11 F=3^7-2^11=139 C^-=2363 check x*F=C: True  G=gcd=139 M=|F|/G=1 window free bits Delta_w=4 |Q|=2^4=16
+    RAW-factor draft at |F|=139: ord_F(2^11)=138 vs count(k=1)=16 -> raw draft would FALSE-KILL the realized cycle
+    C-reduced draft at M=1: ord=1 vs count>=1 -> correctly abstains (total cancellation G=|F|)
+done

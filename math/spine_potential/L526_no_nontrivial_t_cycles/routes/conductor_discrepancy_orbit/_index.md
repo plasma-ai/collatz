@@ -167,7 +167,7 @@ not apply while the quotient moves), so the genuinely new surface is
 the modular side -- multiplicative-order and sumset structure of G at
 fixed large prime divisors of the conductor, where the
 one-prime certificate above is the concrete exemplar. The
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/mixed_exponent_prime_frontier/_index|mixed-exponent
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index|mixed-exponent
 prime frontier]] records that no published theorem forces such a
 divisor uniformly.
 

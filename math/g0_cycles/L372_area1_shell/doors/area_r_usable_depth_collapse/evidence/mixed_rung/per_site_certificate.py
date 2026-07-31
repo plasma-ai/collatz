@@ -127,10 +127,17 @@ print()
 print(f"TOTAL letter-valid sites certified: {TOTAL['sites']} "
       f"(T={TOTAL['T']}, H={TOTAL['H']})")
 print(f"size failures: {TOTAL['size_fail']}   witness failures: {TOTAL['wit_fail']}")
-if ALL_FAILS == EXPECTED_FAILS:
-    print("FAILURE SET == CERTIFIED BASELINE (five base-level sites); exit 0")
+# The pinned baseline gates BOTH surfaces: the failure set AND the exact
+# per-run totals over levels 3..13 — a run that silently drops sites (or a
+# whole level) must exit 1 even when the five expected failures survive.
+EXPECTED_TOTALS = {"sites": 146008, "T": 64711, "H": 81297,
+                   "size_fail": 5, "wit_fail": 0}
+if ALL_FAILS == EXPECTED_FAILS and TOTAL == EXPECTED_TOTALS:
+    print("FAILURE SET == CERTIFIED BASELINE (five base-level sites) AND "
+          "TOTALS == PINNED (sites=146008, T=64711, H=81297); exit 0")
     sys.exit(0)
-print(f"FAILURE SET DEVIATES FROM CERTIFIED BASELINE: "
+print(f"DEVIATION FROM CERTIFIED BASELINE: "
       f"unexpected={sorted(ALL_FAILS - EXPECTED_FAILS)} "
-      f"missing={sorted(EXPECTED_FAILS - ALL_FAILS)}; exit 1")
+      f"missing={sorted(EXPECTED_FAILS - ALL_FAILS)} "
+      f"totals={TOTAL} vs pinned={EXPECTED_TOTALS}; exit 1")
 sys.exit(1)

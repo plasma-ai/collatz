@@ -1,6 +1,6 @@
 """Exact evidence for the positional height-complexity fence.
 
-Companion to ``../HEIGHT_COMPLEXITY_FENCE.md``.  Stdlib only; every verdict is
+Companion to the lead page (``../_index.md``).  Stdlib only; every verdict is
 an integer or Fraction comparison.  ``exit 0`` = green.  Each load-bearing leg
 carries a firing mutation control.
 
@@ -10,7 +10,8 @@ L1  H_w computed two independent ways agrees (and equals the seed-1 trajectory).
 L2  LEMMA 1's exact integer ceiling  3^{O_N} + C_N + 2^N <= 2*3^N.
 L3  inequality (2.1)  x_N <= M * H_w(N)  on real integer T-orbits.
 L4  COROLLARY 3 fires: exact least K for family members at three seed scales,
-    against the proved bounds; compared with FAMILY_THEOREM.md's own envelope.
+    against the proved bounds; compared with the schedule-family section's own
+    envelope (pd_ladder_and_h1_reach lead).
 L5  COROLLARY 4 fires on a Sturmian (Fibonacci) word at exact least K.
 L6  L614's saturation word REVERSE-fires (consistent with its filed all-K
     obstruction) -- the fence must not claim it.
@@ -67,7 +68,8 @@ def greedy_m(O, N, D):
 
 
 def family_word(a_num, a_den, b, length):
-    """The greedy word W(D(a,b)) of FAMILY_THEOREM.md section 1, built from the rule."""
+    """The greedy word W(D(a,b)) of the pd_ladder_and_h1_reach lead's
+    schedule-family section, built from the rule."""
     w = []
     N = O = i = 0
     depths = []
@@ -305,7 +307,7 @@ def fires_mine(K, M, c_exp, d):
 
 
 def fires_theirs(K, M, c_exp, d):
-    """FAMILY_THEOREM section 7's own envelope: C_B (n+2)^{A lambda}(M + n/3) + 1."""
+    """The schedule-family section's own envelope: C_B (n+2)^{A lambda}(M + n/3) + 1."""
     n = p_bound(K)
     lhs = Fraction(2 ** c_exp * (n + 2) ** d * (3 * M + n), 3) + 1
     return lhs < 2 ** K + 2
@@ -500,11 +502,11 @@ check(all(m <= 4 for _, m in maxrun_rows),
 # stated and the saturation is diagnosed rather than absorbed.
 fam30 = family_word(1, 1, 20, 30000)[0]
 pk = {K: complexity(fam30, K) for K in (16, 32, 64, 128, 256)}
-ratio = {K: round(pk[K] / K, 3) for K in pk}
+ratio = {K: Fraction(pk[K], K) for K in pk}
 check(all(ratio[b] > ratio[a] for a, b in ((16, 32), (32, 64), (64, 128))),
       "L8 the family word's p(K)/K is strictly increasing for K <= 128 on a "
       "30,000-letter prefix -- superlinear complexity",
-      f"p(K)/K = {ratio}")
+      f"p(K)/K = { {K: round(float(v), 3) for K, v in ratio.items()} }")
 fam120 = family_word(1, 1, 20, 120000)[0]
 p256_30, p256_120 = complexity(fam30, 256), complexity(fam120, 256)
 check(p256_120 > p256_30,

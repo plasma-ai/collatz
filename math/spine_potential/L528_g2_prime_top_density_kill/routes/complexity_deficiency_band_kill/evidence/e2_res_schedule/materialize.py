@@ -217,9 +217,6 @@ for name, passed in pins.items():
         fails.append(f"PIN:{name}")
 
 verdict = {
-    "source_sha256": hashlib.sha256(
-        (OUTDIR / "source_original.py").read_bytes()
-    ).hexdigest(),
     "schedule_sha256": schedule_sha256,
     "horizon": p,
     "peaks_constructed": len(peaks),
