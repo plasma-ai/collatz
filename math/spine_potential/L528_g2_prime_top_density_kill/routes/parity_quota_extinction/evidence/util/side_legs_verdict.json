@@ -1,0 +1,10 @@
+{
+  "compliant_classes": 12,
+  "elapsed_seconds": 0.10068895798758604,
+  "empty_classes": 0,
+  "implementation_checks_pass": true,
+  "primitive_supercritical_words": 76,
+  "rotation_classes": 12,
+  "saturation_pass": true,
+  "saturation_samples": 10000
+}

@@ -79,6 +79,53 @@ parity words (`List Bool`, `true` = odd, parity-before-step),
 it and added one bridge lemma. Never redefine; bridge conventions
 with a proved lemma and record it in the correspondence note.
 
+## Seam A epilogue — the pin grant protocol (70.2)
+
+Root grant `51FAA0B7` resolved Seam A: standing license for the
+one-line `lean:` pin + `tools ledger` regen, worth exactly the four
+priced applications (L582 consumed one). Per application, binding:
+(a) tier cell untouched — the pin records kernel existence, never a
+tier; (b) courtesy radio to the page's owning front in the SAME
+iteration as the edit; (c) full battery green before COMMIT. The grant
+applies only to scratch-verified, faithfulness-walked TRIPLES;
+fragments (L581-PI pattern) declare no surface, need no pin, land
+green on their own.
+
+## Gate rule (learned 70.2, bit GlobalCap.lean)
+
+**`lake env lean <module>` is NOT equivalent to `lake build`** in this
+project: the lakefile sets `autoImplicit = false` under `[leanOptions]`
+and `lake env lean` does not apply it — a module relying on an
+auto-bound implicit passes the bare invocation and fails the build.
+Always gate on `lake build`.
+
+## Verification method kit (carried from 70.2; transfers to L393)
+
+Three cheap probes that carried the fidelity weight: (i) independent
+hand re-derivation of the card's quantities (Python from the card
+text) compared against `#eval` of the Lean definitions on a concrete
+orbit; (ii) negative controls — ask the named theorem to prove WRONG
+statements (wrong width, non-strict inventory) and read the printed
+type mismatches; (iii) for `noncomputable` `max'`-style definitions
+where `decide` cannot reduce (`Classical.propDecidable`/`Rat`
+instances — a dead route, printed failure), pin the definition in both
+directions with an attainment lemma instead. Plus REVIEW's: transcribe
+the expected theorem type by hand from the card and elaborate it
+against the named theorem (`example : <transcription> := <theorem>`).
+
+## Hypothesis-form design defaults (validated 70.2)
+
+Expose the cited kernel-absent row at the altitude the TARGET card's
+own fence sentence names (weaker hypothesis = stronger conditional;
+the discharge direction must be filed-row ⇒ exposed-hypothesis, walked
+and ideally kernel-checked); prove definitional bridges (L325(c)
+pattern) inline, never hypothesize what elementary induction closes;
+derive guards (distinct values) rather than assume them; guard the
+exposed hypothesis by exactly the cited row's own hypothesis
+(odd-point injectivity, not whole-orbit). Weakening moves on constants
+ride the card's own certified rational brackets (`1552/1000` for
+`(10/9)e^{1/3}`), ninth roots cleared by raising both positive sides.
+
 ## Detached-seat hygiene (learned 70.1)
 
 - ATTACK/CONVERGE/RESOLVE write scratch only; REVIEW files. Attack

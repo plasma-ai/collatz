@@ -183,7 +183,9 @@ mutations fired.
   (section above); off 𝒮 the question stays open.
 - **Grammar-side, per the standing obstruction**:
   [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
-  closes the approximation-quality route at both places and steers:
+  closes the natural-partial-sum and levelwise-cylinder comparisons at
+  their scopes — the general approximation-quality route remains open
+  (the sparse Liouville witness on that lead) — and steers:
   "any surviving comparison must constrain the word grammar — the
   run/anchor structure — rather than the magnitudes." This page's
   mechanism is exactly grammar-side (factor counting against the escape

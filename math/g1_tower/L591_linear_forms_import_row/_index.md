@@ -397,8 +397,12 @@ every consumer cites an interface — never a bare invocation of "Matveev" or
 the `dlog_linear_forms_trichotomy` route via C2/(I.3)–(I.4); the
 `bounded_type_hop_ceiling` route via C3/(I.5)–(I.9); the moving-threshold
 bridge-height law ([[g1_tower/L592_moving_threshold_bridge_height/_index|L592]])
-via C1 with `C_M`. The row consumes no corpus claim: it is the import, and
-its "proof" is the frozen sources.
+via C1 with `C_M`. The row's corpus consumption is exactly its
+`depends_on`: [[g1_tower/L381_u2_collar/_index|L381]]'s pair ledger,
+consumed in degenerate-ledger item 3, and
+[[g1_tower/L328_rhin87_effective_measure/_index|L328]]'s equal-ratio
+`u = 1` slice, cited in degenerate-ledger item 1; otherwise it is the
+import, and its "proof" is the frozen sources.
 
 ## How to verify
 

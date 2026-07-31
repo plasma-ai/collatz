@@ -22,8 +22,8 @@ statement: |
   `B_W = exp((6(2W+1))^(3(2W+1)) * (2W+2))` as on L612; `B_1 = exp(4*18^9)`.
 
   Every count below is stated as an explicit conditional on three cited
-  carriers, read live at their rows (each tier 0), never a silent
-  citation: L580(b)'s endpoint-only bridge identity (cited, never
+  carriers, read live at their rows (standing the ledger's to state),
+  never a silent citation: L580(b)'s endpoint-only bridge identity (cited, never
   re-proved here), L611's coefficient-uniform ESS count with its `B_W`
   specialization (as repaired on that row), and L612's fixed-group
   normalization, rank, nondegeneracy transfer, and visit-once assembly
@@ -91,8 +91,11 @@ statement: |
   than `2*sqrt(N/B_1)`. The onset/rarity half of the ceiling is scoped to
   the FINITE EXTREMAL OBJECT: the finite word may be rotated freely, so
   within it the pair-multiplicity hypothesis pins no ordinal position, and
-  its symbol multiplicities may be taken equal, so within it the
-  hypothesis forces no symbol to be rare. No infinite-sequence onset or
+  its symbol multiplicities are near-equal — the circuit's shared
+  first-and-last symbol occurs `D B + 1` times and every other symbol
+  exactly `D B` times; exact equality is impossible for `D > 1`, the
+  length `D^2 B + 1` being `1 mod D` — so within it the hypothesis
+  forces no symbol to be rare. No infinite-sequence onset or
   rarity no-go is asserted: no infinite word over `D` symbols obeys a
   finite global cap on every ordered pair (some pair type recurs
   infinitely often), so the rotated finite word is not a model of an
@@ -226,8 +229,9 @@ L611 supplies the ESS theorem and its coefficient-uniformity; L612 supplies
 the normalization, the fixed rank-`2W+1` group, the nondegeneracy transfer
 and the visit-once assembly. Both edges, with L580(b)'s bridge identity,
 are explicit conditionals of the statement, never silent citations: all
-three carriers are tier 0, read live at their rows and consumed as
-repaired there; nothing here stands higher. L580's import scope stays
+three carriers are read live at their rows — their standing the ledger's
+to state — and consumed as repaired there; nothing here stands higher
+than its carriers. L580's import scope stays
 as its card states it — qualitative, ineffective finiteness — and no count
 clause is taken from it; the bridge identity alone is the cited
 mathematics. Where L591's card is used as a discipline model
@@ -290,8 +294,10 @@ under `evidence/verify/` (structurally disjoint: FKM Lyndon
 concatenation, valuation left-inverse rank, algebraic anchor
 generation, rational log-2 enclosure, fresh-symbol infinite extensions;
 six named failing inputs). The row stays proved, tier 0, as repaired;
-the pooled post-repair re-verification (docket #7: L610–L613 with
-L591's repaired clauses) is the named next gate. Statement-fidelity
+the pooled post-repair re-verification of that wave returned
+refuted-as-stated on card surfaces with the mathematics surviving —
+the surface repairs are on this card — and the standing gate is the
+next pooled re-verify pass over the repaired statement. Statement-fidelity
 pass run: every quantifier, hypothesis, and constant in the repaired
 statement traced to its proof or evidence line; no orphan claims.
 

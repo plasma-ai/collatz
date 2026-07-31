@@ -23,9 +23,11 @@ Four statements, each machine-checked exactly (integers / Fractions only):
   N3  DIOPHANTINE-QUALITY GAP (unconditional).  The p-th partial sum of the
       Bernstein series has denominator EXACTLY 3^{p+1}, and the real tail
       obeys T_p >= 2^{p+1}/3^{p+2}; hence T_p * 3^{p+1} >= 2^{p+1}/3 -> oo.
-      The partial sums approximate the real limit WORSE than 1/q, so no
-      irrationality-measure / Liouville / Thue-Siegel-Roth argument can be
-      driven by the real convergence of this series, for any word at all.
+      The NATURAL PARTIAL SUMS approximate the real limit WORSE than 1/q.
+      This says nothing about other approximant classes and does not
+      determine the Diophantine quality of the limit: a sparse 110/101
+      word (evidence/sparse_liouville_witness.py) has a Liouville real
+      value while satisfying this bound at every p.
 
   N4  BAND SEPARATION.  Normalize the deficit delta_p = p log2(3) - e_p, so
       2^{delta_p} = R_p = P_{e_p}, and read FLOOR as summability of
@@ -191,7 +193,9 @@ check("N3_liouville_margin",
       all(r > 1 for _, r in gap_ratio),
       "the ratio T_p/q_p^{-2} is at least 2^{p+1}3^{p} = 6^{p+1}/3, i.e. "
       + ", ".join(f"p={p}: >= {float(r):.3e}" for p, r in gap_ratio)
-      + " — the real side is super-exponentially short of Liouville quality")
+      + " — the natural partial sums are super-exponentially short of\n"
+      "Liouville quality (a statement about this approximant class, not\n"
+      "about the limit)")
 
 
 # --------------------------------------------- N4: the band separation
@@ -322,12 +326,15 @@ check("N5_two_adic_is_a_bijection", biject_ok,
 check("N5_two_adic_carries_no_inequality", count_ok,
       "for every integer target n in 1..399 and A in {8,12}, EXACTLY ONE length-A "
       "prefix achieves |S_A + n|_2 <= 2^{-A} — the 2-adic proximity data is a "
-      "bijection that treats every target alike, so it carries no inequality: "
-      "approximating a RATIONAL target 2-adically is Diophantine-free")
-print("NOTE N5_pinch_is_empty_at_both_places: with N3 (the real place has "
-      "provably no approximation quality) this closes the approximation-quality "
-      "route at BOTH places: a surviving comparison must constrain the word "
-      "GRAMMAR, not the sizes of the two limits")
+      "bijection that treats every target alike at each finite depth, so no "
+      "levelwise cylinder-counting inequality separates integer targets")
+print("NOTE N5_levelwise_pinch_is_empty: with N3 (the natural partial sums "
+      "carry no approximation quality) the natural-partial-sum comparison at "
+      "the real place and the levelwise cylinder count at the 2-adic place "
+      "are both sterile. This does NOT close the general "
+      "approximation-quality route: an explicit sparse 110/101 word has a "
+      "Liouville real value while satisfying the partial-sum bounds at "
+      "every p (evidence/sparse_liouville_witness.py)")
 
 print()
 print(f"{NCHECK} checks, {len(FAILS)} failures")

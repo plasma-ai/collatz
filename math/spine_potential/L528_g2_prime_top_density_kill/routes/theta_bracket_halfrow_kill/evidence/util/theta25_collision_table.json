@@ -1,0 +1,852 @@
+{
+  "rows": [
+    {
+      "X0_ceil": 17,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 36,
+        "crossings": 12,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 0,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 1,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 2,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 3,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 4,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 3,
+            "floor_start": 4,
+            "i": 0,
+            "k": 5
+          },
+          {
+            "crossings": 1,
+            "floor_end": 3,
+            "floor_start": 4,
+            "i": 1,
+            "k": 5
+          },
+          {
+            "crossings": 1,
+            "floor_end": 3,
+            "floor_start": 4,
+            "i": 2,
+            "k": 5
+          },
+          {
+            "crossings": 1,
+            "floor_end": 3,
+            "floor_start": 4,
+            "i": 3,
+            "k": 5
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 0,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 1,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 5,
+            "floor_start": 6,
+            "i": 0,
+            "k": 8
+          }
+        ],
+        "histogram": {
+          "0": 24,
+          "1": 12
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "96142cb4689145c7d2d92e86576cfe3b8f300d4ba57f1e13c4a9b7d7690a8f5d",
+        "pairs": 36
+      },
+      "p_prefix": 23,
+      "q": 8,
+      "smoke_bound": 133,
+      "smoke_pass": true,
+      "theorem_display_bound": 69
+    },
+    {
+      "X0_ceil": 54,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 136,
+        "crossings": 49,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 0,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 1,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 2,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 3,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 4,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 5,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 6,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 7,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 8,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 9,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 10,
+            "k": 4
+          },
+          {
+            "crossings": 1,
+            "floor_end": 2,
+            "floor_start": 3,
+            "i": 11,
+            "k": 4
+          }
+        ],
+        "histogram": {
+          "0": 87,
+          "1": 49
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "e1f0c5a17b2c5ed4a7ac66272474dfb16e08ae0b286489686ae9b9d6742955a4",
+        "pairs": 136
+      },
+      "p_prefix": 81,
+      "q": 16,
+      "smoke_bound": 286,
+      "smoke_pass": true,
+      "theorem_display_bound": 214
+    },
+    {
+      "X0_ceil": 172,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 528,
+        "crossings": 169,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 0,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 1,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 2,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 3,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 4,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 5,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 6,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 7,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 8,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 9,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 10,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 11,
+            "k": 7
+          }
+        ],
+        "histogram": {
+          "0": 359,
+          "1": 169
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "ed944ab4c57825ad50603d9c69fcc9b9bc24f845d67dc02134446f4471ec970c",
+        "pairs": 528
+      },
+      "p_prefix": 257,
+      "q": 32,
+      "smoke_bound": 828,
+      "smoke_pass": true,
+      "theorem_display_bound": 740
+    },
+    {
+      "X0_ceil": 544,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 2080,
+        "crossings": 669,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 0,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 1,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 2,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 3,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 4,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 5,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 6,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 7,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 8,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 9,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 10,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 11,
+            "k": 7
+          }
+        ],
+        "histogram": {
+          "0": 1411,
+          "1": 669
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "168fe4ad457338dc44789c2e24d8eaeb599dbd676269da185d856686e063dda1",
+        "pairs": 2080
+      },
+      "p_prefix": 822,
+      "q": 64,
+      "smoke_bound": 2816,
+      "smoke_pass": true,
+      "theorem_display_bound": 2696
+    },
+    {
+      "X0_ceil": 1726,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 8256,
+        "crossings": 2634,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 0,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 1,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 2,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 3,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 4,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 5,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 6,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 7,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 8,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 9,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 10,
+            "k": 7
+          },
+          {
+            "crossings": 1,
+            "floor_end": 4,
+            "floor_start": 5,
+            "i": 11,
+            "k": 7
+          }
+        ],
+        "histogram": {
+          "0": 5622,
+          "1": 2634
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "b6a3f5ccbb059ce424692609964dad25673d61bd53264fc65822cb075c0a126a",
+        "pairs": 8256
+      },
+      "p_prefix": 2721,
+      "q": 128,
+      "smoke_bound": 10302,
+      "smoke_pass": true,
+      "theorem_display_bound": 10118
+    },
+    {
+      "X0_ceil": 5478,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 32896,
+        "crossings": 9217,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 0,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 1,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 2,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 3,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 4,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 5,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 6,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 7,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 8,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 9,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 10,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 11,
+            "k": 38
+          }
+        ],
+        "histogram": {
+          "0": 23679,
+          "1": 9217
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "bc36bf0e0112ade421acff9861e7720290b055f03c17d17315255b36b0462590",
+        "pairs": 32896
+      },
+      "p_prefix": 9133,
+      "q": 256,
+      "smoke_bound": 38950,
+      "smoke_pass": true,
+      "theorem_display_bound": 38638
+    },
+    {
+      "X0_ceil": 17392,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 131328,
+        "crossings": 33192,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 0,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 1,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 2,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 3,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 4,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 5,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 6,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 7,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 8,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 9,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 10,
+            "k": 38
+          },
+          {
+            "crossings": 1,
+            "floor_end": 26,
+            "floor_start": 27,
+            "i": 11,
+            "k": 38
+          }
+        ],
+        "histogram": {
+          "0": 98136,
+          "1": 33192
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "33f5ed26cd1e82a23befebb6c9d3c37952df40f3b7b2cfae8a9282c5ec15ff15",
+        "pairs": 131328
+      },
+      "p_prefix": 27222,
+      "q": 512,
+      "smoke_bound": 149808,
+      "smoke_pass": true,
+      "theorem_display_bound": 149240
+    },
+    {
+      "X0_ceil": 55215,
+      "display_pass": true,
+      "events": {
+        "certified_pairs": 524800,
+        "crossings": 92152,
+        "first_crossing_examples": [
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 0,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 1,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 2,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 3,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 4,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 5,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 6,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 7,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 8,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 9,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 10,
+            "k": 69
+          },
+          {
+            "crossings": 1,
+            "floor_end": 48,
+            "floor_start": 49,
+            "i": 11,
+            "k": 69
+          }
+        ],
+        "histogram": {
+          "0": 432648,
+          "1": 92152
+        },
+        "max_per_pair": 1,
+        "pair_certificate_sha256": "18b43298d486d6f7b4e7c0ef33945cb2b545dbb73bbe6cd8dc33e786b635c1e5",
+        "pairs": 524800
+      },
+      "p_prefix": 51990,
+      "q": 1024,
+      "smoke_bound": 582127,
+      "smoke_pass": true,
+      "theorem_display_bound": 581047
+    }
+  ]
+}

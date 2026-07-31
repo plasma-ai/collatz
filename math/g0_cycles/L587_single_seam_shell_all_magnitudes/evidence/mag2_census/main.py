@@ -321,8 +321,15 @@ def main():
     args = ap.parse_args()
     out = args.output.resolve()
     if out.exists():
-        shutil.rmtree(out)
-    out.mkdir(parents=True)
+        # regenerate data files but preserve the committed wiki index stub
+        for child in out.iterdir():
+            if child.name == "_index.md":
+                continue
+            if child.is_dir():
+                shutil.rmtree(child)
+            else:
+                child.unlink()
+    out.mkdir(parents=True, exist_ok=True)
 
     transcript = ["mag2-census", "magnitude-2 exact probe", f"python={platform.python_version()}",
                   f"cf={CF}", f"convergents={CONV}"]

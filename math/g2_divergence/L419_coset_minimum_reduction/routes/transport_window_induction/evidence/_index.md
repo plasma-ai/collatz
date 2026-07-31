@@ -9,7 +9,11 @@ desc: |
   untested spine steps are covered by the sibling
   ladder_step_closure evidence leg. loss_law.py carries the
   loss-law reconciliation, guarded census, anti-telescope,
-  redundancy, rigidity, and exponent checks.
+  redundancy, and scanned-box rigidity/ratio checks;
+  denominator_census.py carries the exhaustive seven-pair
+  signed guard-admissible census (1,580,062 candidates, zero
+  improvements); floor_closed_form.py carries the exact
+  two-sheet window-floor closed form and brackets.
   drifted_transport.py carries the drifted-family identification,
   sign-split floors, and the four workshop kills; three_twist.py
   carries the conductor congruence and the 3-twist form;
@@ -23,7 +27,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-07-30T16:15:24Z
+updated: 2026-07-31T02:24:18Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
@@ -45,6 +49,15 @@ two structural-degeneracy identities behind the inhabited pairs
 `--output-dir`, writes `beta_reentry.json`, prints every pair count and
 the sweep line, and exits nonzero on any inventory mismatch.
 
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/denominator_census.py|denominator_census.py]]:
+is the exhaustive signed guard-admissible denominator census at the
+seven recorded pairs: every z = [delta 3^i 2^j D_p]_D with shifted
+witness 3^i 2^{t+j} < D, both multiplier signs, every admissible
+exponent (the strict guard makes the domain finite) — 1,580,062
+candidates, each asserted to represent the same section and to carry a
+genuine lower bound, zero aggregate window improvements in all
+fourteen (pair, sign) cells. Exits 0 ending DENOMINATOR_CENSUS_PASS.
+
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/drifted_transport.py|drifted_transport.py]]:
 is a self-contained stdlib exact-integer checker for the drifted-family
 identification and the workshop kills: the unimodular fan hypotheses, the
@@ -55,14 +68,21 @@ cycle-shadow cell, the erased-phase witness identities, and the K1-K4
 kills with their exact witnesses. 20 named checks; prints CHECKS/FAILURES
 and RESULT PASS, exit 0 = green.
 
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/floor_closed_form.py|floor_closed_form.py]]:
+checks the exact two-sheet closed form of the guarded-window floor —
+endpoint attainment, both integer brackets, guard inertness from D odd,
+and the impossibility of the exact-exponent identity F_sigma D_p = D —
+against brute-force window minima at all fourteen recorded cells.
+Exits 0 ending FLOOR_CLOSED_FORM_PASS.
+
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/loss_law.py|loss_law.py]]:
 is a self-contained stdlib exact-integer check of the loss-law blocks on
 the route page: the rung-transfer dossier witness reconciliation
 s = r + lambda D_p, the beta-general guarded census (canonical range,
 zero lift, exact drift), fixed-window vacuity, the anti-telescope
 depths, the gcd(e', D_p) redundancy scan, the minimal-hypothesis floor,
-denominator rigidity, and the exponent census. Prints every check and
-exits 0 ending ROUTE_EVIDENCE_ALL_CHECKS_PASS.
+the scanned-box rigidity comparison, and the bit-length ratio census.
+Prints every check and exits 0 ending ROUTE_EVIDENCE_ALL_CHECKS_PASS.
 
 [[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/main.py|main.py]]:
 is a deterministic exact-integer/Fraction probe of the route mechanism. An

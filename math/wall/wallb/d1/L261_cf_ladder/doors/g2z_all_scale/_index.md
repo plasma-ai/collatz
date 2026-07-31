@@ -5,7 +5,7 @@ desc: |
   integral orbit tail realizes any slope-1/L3 mechanical word) is
   proved at tier 1 by L362; the door's live content was the
   finite-window values form with effective per-rung ceilings, and
-  L584 now carries it at every scale and every intercept -- (R-a)
+  L583 now carries it at every scale and every intercept -- (R-a)
   and (R-b) both dissolved, not proved. What remains open here is
   refinement only; the enemy-space frontier moved to the band-wide
   half (h2_cap_div) and the entropic bulk.
@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:00:00Z
-updated: 2026-07-30T01:30:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # wall/wallb/d1/L261_cf_ladder/doors/g2z_all_scale
@@ -38,7 +38,7 @@ rows' fence texts carry it by this cross-reference until their next
 re-verification cycle can absorb the edit.
 
 **The values form is now carried by
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (tier 0, candidate proof, this front)**: at every supercritical
 convergent rung (h,q) with successor numerator h' ≥ 8, L261 Theorem A's
 cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)⌋
@@ -48,7 +48,7 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
 
 - **(R-a) RUNG AVAILABILITY — DISSOLVED, not proved.** Its recorded
   sufficient form h' ≥ max(h + b0 + 6 − ⌊log2 q'⌋, 2h − q + 6) is an
-  artefact of the shorter window h'−2; at L584's window h+h'−2 the
+  artefact of the shorter window h'−2; at L583's window h+h'−2 the
   requirement collapses to h' ≥ max(B+2, 8), which the ladder serves
   unconditionally (successor numerators are unbounded). No CF-growth
   hypothesis and no certified-ladder extension is needed.
@@ -61,7 +61,7 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
   values-form purpose (it may still serve a sharper single-window
   statement — fund only with that distinct goal named).
 - **The per-rung ceiling law is a theorem with an exact side
-  condition**, not a conjecture (L584 Lemma P + Theorem C; the lead
+  condition**, not a conjecture (L583 Lemma P + Theorem C; the lead
   [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
   carries the corrected exact form and the (3,2) brick: the advertised
   closed form ⌊L*′ − log2 D⌋ fails exactly at the two D = 1 rungs).

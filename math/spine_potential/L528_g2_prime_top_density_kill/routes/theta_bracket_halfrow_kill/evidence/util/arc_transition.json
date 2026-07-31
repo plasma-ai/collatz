@@ -1,0 +1,6 @@
+{
+  "q_max": 6,
+  "exact_transition_checks": 9205,
+  "max_new_labels_per_single_pair_event": 1,
+  "bad": []
+}

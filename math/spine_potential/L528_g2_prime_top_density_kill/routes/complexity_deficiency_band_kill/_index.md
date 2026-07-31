@@ -98,6 +98,17 @@ factors with parity complexity `991` at `n = 36`, while its single
 periodic member stabilizes at `p = 11` — bounded complexity, and not a
 positive-integer orbit (`evidence/main.py`, exact at finite scale).
 
+**Kin/audit dependency on the owed leg.**
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
+carries a tier-0 candidate proof of exactly the shape this route's
+missing ceiling needs: its greedy member has `p(N) = O_c(N^{kappa+2})`
+— polynomial, hence subexponential, factor complexity — at every
+target (rotation normal form, Matveev finite type, labelled
+boundary-order lemma). It INFORMS this route but is not load-bearing
+until its pooled fresh-context audit survives; this page therefore
+retains its sharper, self-contained `O(N^3)` target as the owed leg.
+The route is waiting on a named verification event, not walled.
+
 **The saturating-sawtooth composition is now unblocked**: the cadence
 description alone supports no composition (probe outcome: two payloads
 with identical one-per-35 metadata measured `p(14) = 16` and
@@ -172,3 +183,16 @@ complexity at the kill's horizons — subexponential decides the
 composition this page's cadence probe could not. (3) Any complexity lower bound forced by NT
 alone on corner words — it would convert the fence from "band family
 dead" to "slow-NT enemies need exponential entropy" as a theorem.
+
+## The recovered-schedule composition: dead as probed (rho obstruction)
+
+The composition probe (item 2 above) is settled NEGATIVELY on the
+recovered schedule: the materialized word (source recovered byte-exact,
+all pins passing, independent audit green — `evidence/e2_res_schedule/`)
+has LOW factor complexity through q = 8192, BUT its generator forces
+rho/log(E+2) UNBOUNDED along peaks — it cannot satisfy this route's
+log-bounded-rho premise. The composition on THIS schedule is dead; the
+word-level (RES) countermodel and the route on its intended family
+remain live. Reopen condition: a schedule variant with certified
+log-bounded rho — construct the variant first, never re-probe this
+schedule.
