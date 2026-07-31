@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T05:55:00Z
+updated: 2026-07-31T08:30:00Z
 ---
 
 # state
@@ -134,33 +134,76 @@ updated: 2026-07-31T05:55:00Z
   real):** full clean cycle on the activity rows (PREPARE→PLAN→EXECUTE
   28m→AUDIT 8m→COMMIT), report + runnable harness + RECORD.md committed
   on its branch at `1bc30468`, verdicts radioed (FDD03E21/2D7F604A),
-  blind isolation held, $27.87 of $150. **Merge deferred to 61.6
-  PREPARE** (its choreography owns merges; the grading REVIEW needs the
-  report bytes on our tree). Grading from the filed report at its
-  standing is the NEXT REVIEW's first order of business; the 61.6 PLAN
+  blind isolation held, $27.87 of $150. **Merged at 61.6 PREPARE
+  (`12834007`, `--no-ff`)** — REPORT.md (699 lines, eight-component
+  verdict under the report contract) + runnable harness
+  (`harness/run_all.py`, eight legs + negative controls) + RECORD.md
+  now on this tree at `.fractal/main.collatz.port.verify_rigidity/`.
+  Grading from the filed report at its
+  standing is THIS REVIEW's first order of business; the 61.6 PLAN
   prices the rigidity-lead repair pass it drives (C4 graded read; C7
   coverage repair; N1 dichotomy ruling in the same pass). Retirement
   decision rides MANAGE after the grading (verify_zone_ii precedent).
-- **Root instruments AT SEA (993C7F0C):** the L601 statement-fidelity
-  steward `verify_l601_fidelity` ($150, pin e6870cdc, six attack points
-  incl. the WordH1 vacuity seam); zone_ii root countersign BOOKED
-  (verdict ~2 root windows). Port asserts tier 0 everywhere until they
-  land. L684–L689 inherit the same non-author fidelity obligation —
-  note for the countersign-class queue after L601's verdict.
+- **Root instruments LANDED (61.6 PREPARE, parent merge):**
+  (i) `verify_l601_fidelity` RETURNED — verdict **fidelity-defect /
+  refuted-as-stated**: the pd-free-word vacuity convention is MATERIAL
+  AND UNDISCLOSED on L601's card (the statement file claims all-ones
+  depth is the only junk convention); the core equivalence itself is
+  semantically sound under the kernel's literal H1 convention, and the
+  ν / finite-digit / DIV* / realized-word-H1 / L527-left renderings +
+  both surface-reduction certificates + the H1⇒DIV* theorem all
+  SURVIVED under their offered names/types. Statement-correspondence
+  half only; no tier moved. Report at
+  `.fractal/main.collatz.verify_l601_fidelity/REPORT.md`; root grading
+  PENDING (merged at parent 1.18 PREPARE, root's REVIEW not yet run) —
+  the repair is the owner's, never port's. PORT IMPLICATIONS, for this
+  PLAN: (a) the WordH1 vacuity seam FIRED — check whether
+  `keyhole_shell_rendering`'s Φ_H1 (which consumes L601's H1(w))
+  discloses the same pd-free-word convention; (b) L684–L689's owed
+  fidelity audits now have a concrete defect class to pre-empt
+  (convention disclosure completeness). (ii) zone_ii root countersign
+  UPHELD (parent 1.17 of record: "zone_ii + l611 countersigned
+  upheld") — the 61.3-graded verdict now carries the root
+  countersign; open duty closed. (iii) L601's card now carries this
+  lane's H1⇒DIV* collapse in FULL-WORD form (g1's 3.13 integration):
+  TIF*'s hypothesis pair readable as H1 alone, archimedean leg
+  deletable from the statement — read the live card before any Φ_H1
+  build.
 - **NODE.md REPAIRED at the spawner's pen (root 993C7F0C, mid-61.4):**
   the foundations block now records L568 as repaired and live in the
   ledger (steward verdicts graded and consumed). Read the live row
   before any keyhole-side build; the ESS door ruling's guarded-fragment
   correction still travels with any statement on that surface.
-- **Scout health (61.5 MANAGE census):** alive and progressing — 64.4
+- **Scout health (61.5 MANAGE census; 64.4 MERGED at 61.6 PREPARE
+  `8eb7a69f`):** alive and progressing — 64.4
   committed (`4e5852155`, $112.56: the width retune took, back near the
   $110 cap after 64.3's $138 overrun), 64.5 started 08:00Z and in PLAN
   at census time. Spend $423.33 of $700 → $276.67 remaining ≈ 2.4
   iterations at the observed price. At least one fully priced iteration
   remains; no re-arm due this iteration — **the ~1-remaining decision
-  point arrives at the NEXT MANAGE or the one after** (re-read the
+  point arrives at THIS MANAGE or the one after** (re-read the
   per-iteration trend; re-arm is the default, tranche = whole priced
-  iterations, retune cadence/width 5–10 per telemetry).
+  iterations, retune cadence/width 5–10 per telemetry). 64.4's merged
+  product: the ESS PINNED-WINDOW survey (wf_d7997d40, width 5, 5/5
+  reports, VALIDATION PASS) — 21 new Q-rows in scout leads memory,
+  FIVE worth-a-node (Q-1 Ω-pair lemma w/ corrected 5-event base catalog
+  {5,7,481,42805,229857}; Q-2 coverage/diameter leg discharging ns-1
+  as restated; Q-4 rough-far purification SURVIVED-PROBE on the full
+  611-pair c=4 battery; Q-6 degenerate-tree injectivity + A(4,6) rank
+  correction; Q-11 inventory-negative — the door's translated-window
+  quantifier settled NEGATIVELY via L337's N5 anchor family, files on
+  L568 as design input for g2p, served never adopted); E-1 stays DEAD
+  with the corrected-coordinate gate FALSIFIED-AS-PROBED (zone
+  predicate factors through X̂ mod D — same-rung lift-index repairs
+  pre-killed by theorem). TRAJECTORY: on track, honest falsification
+  discipline; but **FILING DEBT NOT CLEARED a second pass and GROWN to
+  6 items** (P-2 re-pose, P-5 sharpening, E-4 route filing, Q-1 route,
+  Q-11 lead on L568, Q-6 hand-off note) — REVIEW's adopt/grade pass
+  weighs whether the debt gates the E-4 spawn decision another
+  iteration or the port files the highest-value items itself.
+  Pricing point 3 booked: width-5 SURVEY ≈ $80 regardless of brief
+  genre (reasoning depth dominates, not batteries); width 4 is the
+  lever if the iteration must fit $110 with a heavy REVIEW tail.
 - **Scout synthesis GRADED (61.5 REVIEW — adopt/amend executed):**
   E-4 `imprimitive_telescope` ADOPTED at worth-a-node; the spawn
   decision is DEFERRED to the PLAN after the scout's filing pass lands
