@@ -1,7 +1,7 @@
 {
   "advertised_crude_classification_survived": false,
   "arithmetic": "exact Python integers; exhaustive within explicit boxes",
-  "elapsed_seconds": 2.1770760840154253,
+  "elapsed_seconds": 2.117044916987652,
   "expanded_five_six_harness": {
     "examples": [
       {

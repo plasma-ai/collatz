@@ -57,7 +57,7 @@
     "steps": 256,
     "values_strictly_grow": true
   },
-  "elapsed_seconds": 13.863410291000037,
+  "elapsed_seconds": 13.541080083989073,
   "passed": true,
   "probe": "harmonic_mass_entry4",
   "templates": [

@@ -1572,3 +1572,112 @@ bounded). Run:
 `python3 newprime_rate_probe.py --output newprime_rate_results.json`;
 expect `RESULT GREEN` (JSON and log beside it). L580(a)/L611 standings
 are read live from the ledger, as stated above.
+
+## The CG threshold collapse — the grammar carries zero demand beyond its threshold (tier 0, author-recorded)
+
+Let `CG(V)` be the clearance-grammar normal form: eventually always along
+pd anchors, `Q_n > V`, `δ_n ≥ ⌈Q_n/5⌉`, `Q_n = 3δ_{n+1} − 2τ_n` with the
+next pd anchor as canonical attainer,
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]](C)'s inclusive
+carry/reset recursion at every anchor, and the R-A telescope with its
+pd-sparsity inequality.
+
+> **NOTE (the threshold collapse).** For every `V ≥ 1` and every positive
+> integer orbit,
+>
+> ```
+>         CG(V)   ⟺   [ ∃N ∀n ≥ N :  Q_n > V ] .
+> ```
+>
+> Every clause of `CG(V)` other than the threshold is an **unconditional
+> theorem about every positive orbit**, consuming nothing beyond `Q_n > 0`,
+> which the threshold itself supplies:
+>
+> - `δ_n ≥ ⌈Q_n/5⌉` is
+>   [[g1_tower/L578_clearance_financing_cap/_index|L578]](a),
+>   unconditional at pd anchors (pd gives `3δ ≥ Q − 2δ`);
+> - the canonical attainer *is* the next pd anchor whenever `Q > 0` — the
+>   earliest anchor attaining the closed maximum beats every anchor after
+>   it, hence is pd by L577(A), and every anchor strictly between has
+>   strictly smaller score, hence is not pd;
+> - the carry/reset recursion is L577(C) verbatim, at all anchors,
+>   unconditional;
+> - the R-A identity is the summation of
+>   `Q_h = 2δ_h + 3δ_{h+1} − 2(p_{h+1}−p_h)` and its cap is block
+>   disjointness — both unconditional. `(CG-thin)` is the identity plus
+>   the threshold.
+>
+> **Consequence for the door.** The clearance grammar carries **exactly
+> zero** demand beyond its threshold. An instrument consuming "`CG(V)`
+> for finitely many `V`" consumes precisely "`Q_n > max V` eventually
+> along pd anchors" — one tail statement with one parameter. So the
+> door's demand law cannot draw leverage from the grammar's shape; only
+> from its quantifier. Anything filed as "the grammar forces …" must name
+> which clause is doing work, and by this note the answer is always the
+> threshold.
+>
+> Corollary of the same kind, already on the ledger and cited not
+> re-proved: an orbit reaching `1` fails `CG(V)` for every `V ≥ 1`,
+> because every `1` of the terminal `1↔2` cycle is a pd anchor of depth 1
+> with clearance exactly `1`. (The general form — eventually periodic
+> orbits have bounded `Q`-streams — is recorded on
+> [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]'s
+> proof of (c) and
+> [[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]].)
+
+The B2 near-critical staircase (`d_{i+1} = ⌈d_i·log₂3⌉`) **saturates the
+record-drop bound** — `S_n ≈ −c·p_n` at exactly the universal rate
+`c = 5 − 3·log₂3` of
+[[spine_potential/L527_g1_tower_kill/leads/record_drop_is_free/_index|record_drop_is_free]]
+— which is why the near-critical schedule is the clearance-conditioned
+wall's extremal family. And after the collapse the quantifier's finite
+slices are the door's whole residual demand, and they are realizable
+link-by-link **except at exactly one place** — one consecutive-pd link
+past the seed horizon: the block-supported slices are realized on
+terminating tape-zero witnesses
+([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]),
+the whole-history slice is real on integers with a measured cost law
+([[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]),
+and its entry link is theorem-fed at every threshold with the pivot
+localized
+([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]).
+
+**Fence.** The note is an **equivalent formulation**, not a reduction —
+it makes the normal form's content precise and *smaller* than it reads.
+It bounds nothing and is not progress on H1.
+
+Runnable check: the clause set is checked clause by clause on live orbits
+(`threshold`, `depth_floor`, `two_thirds`, `canonical_attainer`,
+`reset_recursion`, `ra_identity`, `ra_cap`, `ra_thin`), 0 failures at two
+parameter sets, plus L577(E)'s finite face (608 pd-time-in-pd-block, 725
+five-`a`-criterion, 179 min-pd-depth checks), on the
+clearance_conditioned_wall lead's
+[evidence/main.py](../../leads/clearance_conditioned_wall/evidence/main.py).
+
+## The port coordinate — this door's orientation of the one-bit program (tier 0, author-recorded)
+
+The fleet's one-bit program reads every front's kill through a single
+bit: the sign/integrality bit of `Δ = 2^A − 3^K` at the wild places.
+**This door's coordinate of that bit is CONDITIONAL ACCESS TO THE
+UNREAD TAPE**: whether the conditional law of the seed's unread
+inverse-cylinder digits `η_N` — conditioned on the pd-history/clearance
+grammar the anchor stream exhibits — can be forced away from the
+terminating-tape point beyond every finite depth on the H1 class. In
+the door's own vocabulary this is exactly the residual demand after
+the threshold collapse (the note above): the quantifier's
+non-block-supported finite slices and their single localized pivot —
+one consecutive-pd link past the seed horizon
+([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]).
+The UNCONDITIONAL marginal law of unread-digit access is already exact
+— `P(Δ ≥ K) = 2^{−K}` on the length-`N` word family
+([[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]],
+Proposition Δ) — so the program's whole open content on this door is
+the CONDITIONAL refinement: the correlation between the deficit and
+the grammar shape. The door program orients on this coordinate: every
+future bar and pose on this door prices in the clearance-conditioned
+unread-digit currency — a statement about the conditional measure of
+unread digits, never window accounting.
+
+**Fence.** A coordinate is an aim, not progress: this block bounds
+nothing, reduces nothing, and asserts no tier. It fixes the currency
+in which the door's demand law must ultimately be paid.

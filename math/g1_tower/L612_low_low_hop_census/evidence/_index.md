@@ -19,6 +19,15 @@ updated: 2026-07-30T07:30:18Z
 
 [[g1_tower/L612_low_low_hop_census/evidence/results.json|results.json]]: ...
 
+[[g1_tower/L612_low_low_hop_census/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
+adversarial audit adjudicated the pre-repair card refuted-as-stated
+-- the density-onset note derived its scale from B_1 while the
+display's own K_epsilon = ceil(2/epsilon) >= 2 pulls
+B_2 = exp(6*30^15) into every N_epsilon -- while the fixed-span
+count, cumulative census, uniform upper-Banach-density-zero theorem
+with its actual B_{K_epsilon} modulus, return-gap quantile, and
+no-onset cut survived; the repaired card consumed those findings.
+
 ***
 
 The driver is deterministic, standard-library-only, and exact.  Full

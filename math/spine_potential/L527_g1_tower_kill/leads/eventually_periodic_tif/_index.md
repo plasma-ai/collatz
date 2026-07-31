@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:27:09Z
-updated: 2026-07-30T21:18:38Z
+updated: 2026-07-30T22:09:24Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif
@@ -150,3 +150,16 @@ witness word confirmed **outside** the `DIV*` class —
 the exact `1110` overlap witness. `evidence/mutation_audit.py` plants a
 wrong-sign conductor, reverses the implication, and corrupts `C_p` on
 scratch copies; each must exit nonzero at its named check.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — note grade, rank 4 of this intake.** TIF\* on the
+eventually-periodic class is classical and holds outright; the record's
+scope clause is carried into this grade verbatim: the record excludes
+eventually periodic words from the TIF\* class — "It does **not** bound
+anything on the aperiodic class, and it must never be cited as progress
+toward TIF\* itself." The value adopted is exactly the novelty framing
+the record fixes: any TIF\* fragment on a named word class must be
+beyond eventually-periodic to count — the framing the
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
+lead's novelty note already leans on. Tier 0.

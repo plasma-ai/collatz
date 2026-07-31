@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T16:29:00Z
+updated: 2026-07-30T19:39:54Z
 ---
 
 # memory
@@ -53,20 +53,35 @@ repairs ride the 3.9 adjudication wave; retirement check = MANAGE.
 steward (verify_supply_package): the supply crew's mint package
 L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
 staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-joint package). Priced at PLAN 3.8 ($150). Status: DISCHARGED at 3.9
-— all four rows refuted-as-stated by radio (child-authored
-provisional; grading = MANAGE 3.10 after the report merges); REPORT
-READY on the steward's branch. L613 carries a FLEET-CRITICAL but
-repairable scope gap. Freeze pin 837cce4d; freeze discipline stands
-until the report merges and repairs execute.
+joint package). Priced at PLAN 3.8 ($150). Status: CLOSED at MANAGE
+3.10 — 48.4 merged (report complete, all four rows), all four
+child-authored verdicts GRADED ACCEPTED (refuted-as-stated ×4,
+surviving cores as the verdicts name them), the four statement
+repairs landed per the quoted shapes (freeze LIFTED), keeper
+harnesses adopted under the cards' evidence/verify/, and the steward
+RETIRED at $111.20/$150 (zero unmerged commits). Post-repair
+re-verify = docket #7 (staged). Freeze pin was 837cce4d.
 
 [[verify_docket_6|verify_docket_6]]: The staged commissioning spec for this front's sixth pooled verify
 steward: post-repair re-verification of the 3.9 adjudication wave
 (L600 -> L601 -> L599 -> L428 statement-level repairs, spares
 L578/L579/L580 surface re-checks) + the undercut-clearance
 dictionary transcription lot + L614. Priced at PLAN 3.9 ($150).
-Status: STAGED, spawn DEFERRED to MANAGE 3.10 by judged decision —
-deferral never becomes cancellation.
+Status: SPAWNED + STARTED at COMMIT 3.10 (verify_repair_wave; freeze
+pin 751891a6 = the 3.10 iteration commit; seed verified on the full
+battery — steps diff vs canon = fills only, codex fence
+byte-identical, config read-back green, test.sh populated;
+commissioning radio 7069B892). Verdicts by radio; report grading at
+the returning MANAGE.
+
+[[verify_docket_7|verify_docket_7]]: The staged commissioning spec for this front's seventh pooled verify
+steward: post-repair re-verification of the docket-#5 repair wave
+(L610 -> L611 -> L612 -> L613 as repaired) plus L591's live (e)
+defect and the 3.10 weld leads as promotion candidates
+(post_tape_entry_theorem first). Status: STAGED at MANAGE 3.10;
+PLAN 3.11 prices it; spawn at the first MANAGE after docket #6
+returns (two stewards in flight on overlapping ground is a
+cross-contamination risk). Deferral never becomes cancellation.
 
 ***
 

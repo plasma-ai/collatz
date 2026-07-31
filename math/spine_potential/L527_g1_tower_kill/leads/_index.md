@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T21:41:57Z
+updated: 2026-07-30T22:09:24Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -24,6 +24,18 @@ Non-dropping strictly exceeds cascades (162 witnesses, 7 strictly
 deeper, seed 308443 audited). N5's drop demand self-audited down
 to an accounting display; two dead routes
 certified; the pose re-aimed at the J > 0 coset event.
+
+[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall/]]: The clearance-conditioned post-tape wall (candidate proof; tier 0):
+for every clearance threshold V, DIV-gauge threshold W, block length
+L and lateness bound A, a terminating positive seed carries L+3
+consecutive pd anchors past A satisfying every finite CG(V) clause
+and gauge > W with every tape digit zero across the block — so no
+finite sub-demand of DIV* ∧ CG supported on ONE late consecutive
+pd-anchor block forces an unread bit. The block-support restriction
+is load-bearing: the witnesses' own preludes are depth-1 pd anchors
+of clearance ≤ 4, violating the threshold clause. The surviving
+non-finitary input is ONE tail — H1's (L601's card note). Fills the
+hole L600's COROLLARY names.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -119,7 +131,14 @@ complexity (p(K) <= 13K^2, proved via an exact rotation coding of its
 boundary band), so the transfer's exclusion law fires: W-star has no
 nonnegative-integer realizer, and nu(W-star) has infinitely many nonzero
 binary digits -- a proved TIF* instance on L527's own supply class,
-at candidate-proof rung. Tier 0.
+at candidate-proof rung. The construction is not special to one
+schedule: the same greedy rule on any nondecreasing, unbounded,
+eventually unit-step, logarithmically bounded depth schedule yields a
+DIV*+H1 word of polynomial height with the uniform bound
+p(K) <= 256(K+1)^2 and no nonnegative-integer realizer, so W-star is
+one member of a continuum-sized family; the residual (bounded depths,
+L614's linear schedule, the positive-entropy CAP LAW region) is stated
+exactly. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary/]]: The 2-adic seed of a parity word is verbatim the published
 shift-conjugacy of the 3x+1 map, term by term; the tape-infinitude
@@ -127,6 +146,32 @@ form in published coordinates is a slice of the open half of the
 Periodicity Conjecture, and no published statement reads the binary
 digits of the conjugacy against word structure. Frontier map with
 hashed primaries, the exact dictionary, and the nearest-miss record.
+
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence/]]: Lead: the L528 exclusion mechanism's firing test, stated with no
+reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
+the positional height H_w(N) = P_N(1+S_N) makes the firing class the
+purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
+is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+DIV* word of polynomial positional height and SUBEXPONENTIAL subword
+complexity has no nonnegative-integer realizer (the G = 0 branch the
+filed growth-grading skips -- there the complexity floor is 2^{N/D},
+not linear); and any DIV* word with liminf p_w(K)/K < kappa = 1.7095
+has none either (the published slope, recovered positionally). Kills
+the whole polynomial-height zero-entropy stratum of L527's supply
+class, which contains W-star and the entire schedule family as
+slivers. States the residual exactly and records the open question
+whether H1 forces superlinear complexity -- if it does, the sub-kappa
+branch is vacuous on L527. Candidate proof, tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem/]]: The post-tape entry theorem (candidate proof; tier 0): 2-adic
+steering of the Mersenne exit depth (Lemma S) makes the FIRST link
+of the whole-history chain compliant at every threshold V on the
+zero-prelude family n = 2^{2q}−1 — a depth-D entry anchor, every
+later pd anchor post-tape, at log cost. Corollary C's conditional
+m-block chain constructs a k=2 witness at V=1 (q = 1183,
+n = 2^{2366}−1); the localization pins the open pivot to exactly
+one consecutive-pd link past the seed horizon. Nothing controls
+Q_{p_1}; no divergence statement; no H1 progress.
 
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_universality/_index|post_tape_universality/]]: Door-facing lead for post-tape universality, minted as L600: every
 finite word of positional anchor-stream data is realized on a
@@ -177,6 +222,15 @@ frequency question is the named open object — answered negatively for
 the display currency by L614, whose surviving address is the
 integrality lead.
 
+[[spine_potential/L527_g1_tower_kill/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill/]]: Lead: for every binary word satisfying DIV*,
+liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed
+nu(w) to have infinitely many nonzero binary digits -- TIF*'s
+obligation discharged on the sub-kappa stratum, H1 removed
+(carriers: L260(T1) tier 2, L29(i) tier 1). Grammar-side per
+tail_fed_floor_instrument's steer. The rotation join extends the
+kill to two-boundary rotation words at every drift s in (0, 1/2),
+conditional on the escape-floor's audit debt. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
 zero-threshold obstruction SUST(B,0) = ∞, and the strength
@@ -191,9 +245,12 @@ answer.
 realizing a V-sustainable pd-interval of clock length L bounded below
 by G_V(L) — any growing G_V finitises (S) with explicit F(B). The
 fixed-t rung is candidate-proved; the printed shelf holds no
-antecedent. Obstruction (a) is CLOSED by the relaxation wall; the
-counting face must fund G_V — census growth signal, the exact r_V
-selection threshold, the fixed-F ordered-residue mechanism open.
+antecedent. Obstruction (a) is CLOSED by the relaxation wall;
+obstruction (b) closes as a question (the pin-floor transfer is an
+identity — per-anchor pin floor = R_ell exactly); the counting face
+must fund G_V, re-priced to the dip-survival frontier (windows inert
+at the minimum), whose rateless form is termination-strength and
+whose needed rigidity strictly contains the pin route's posed gap.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
 dichotomy's surviving shape (f). FLOOR's word law is exactly
@@ -256,7 +313,10 @@ w = prod_i 1^{2ai+b} 0^g collapses to -1-(2/3)^b(2^g-1)T_Q(z_2),
 and a self-contained candidate proof (specialized 2-adic Tschakaloff
 lemma, certificate 3^89 < 2^144) gives irrationality for the whole
 even-AP family plus eventual-tail shifts -- the first explicit
-DIV*-and-H1 family carrying TIF*'s conclusion. Candidate only: the
+DIV*-and-H1 family carrying TIF*'s conclusion; the collapse and the
+proof's algebra are parity-free in the increment, extending the
+covered family to every integer increment including the canonical
+L614 witness word, gated behind the same audit. Candidate only: the
 posed sub-problem is the non-author audit; novelty unresolved.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
@@ -277,6 +337,18 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
+and positive-density grammar conditioning evade the block-support
+restriction, and the escape is REAL on integers — seed 1853211
+carries 13 post-tape compliant pd anchors at V=1, seed 655961 k=2 at
+V=10, seed 7429887 k=2 at V=12, found where the measured ≈1.5–1.6
+bits/V cost law predicted. The staircase route to it is dead
+(deficit Δ = 0–3 on all 28+9 staircase words vs requirements 6–540);
+PROPOSITION Δ makes the deficit law exact (P(Δ ≥ K) = 2^{−K} on the
+w_0 = 1 family, candidate proof), so only the Δ-vs-grammar
+correlation stays open; the claim-sized repair target is named
+spawn material.
 
 ***
 

@@ -274,3 +274,41 @@ updated: 2026-07-29T13:41:03Z
   commissioning iterations) · own-thread total ≈ $158.68 vs the
   planned $125–219. Divergences: CONVERGE under band (clean-product
   compression), MANAGE over (commissioning); both recorded above.
+
+## Iteration 10 (2.10) observed (MANAGE addendum)
+
+- Spawn-wave actual vs plan: plan priced $550 (P3 $300 + pool6 $250);
+  actual committed $590 — the +$40 scout top-up was forced by the
+  config race (the reserve-90 boundary ended the scout's run before
+  the pen landed; three hold seats burned the grant the plan assumed).
+  Lesson: a config-pen decision made at SYNC executes the SAME session
+  if the child's next gate can precede MANAGE — otherwise price the
+  race's hold-seat cost into the decision.
+- REVIEW's session ended at the step boundary before its filing
+  commit/fingerprint; MANAGE executed both (f5846e4a, token
+  9f9065e0...) — the audits entry records the seat handoff. Battery
+  fact: every gate green through display-gate; the run was cut in
+  OTHER areas' evidence legs (regenerate-on-demand poison rule now in
+  state.md).
+
+## Seeding lesson (2.10 COMMIT, captain 7FFAF0D9)
+
+- p3_asymptotic_bridge's seed block was TRUNCATED at commission (cut at
+  'tier the tree cannot warrant'; Mission did not open with the go) —
+  the paraphrase/truncation class the fence law voids product over.
+  Operator surgery in window (~2m in, pre-COMMIT, nothing voided).
+  ROOT CAUSE: my byte-compare was CIRCULAR — I extracted
+  heading→'Binding context' from my own NODE.md, wrote that extraction
+  into the child, then compared the two identical extractions; the
+  block's true extent and the go requirement sat outside the window.
+  BINDING for every future commission: (1) COPY MEANS COPY — the seed
+  block transfers as BYTES from NODE.md's start through '...the tier
+  the tree can warrant.' (the closing paragraphs included), never
+  re-derived; (2) the Mission opens with the sponsor's go VERBATIM
+  ('> (1) You have my go' through 'To sea we go, captain.');
+  (3) adopt the term-grep line the other fronts carry: grep the child
+  NODE.md for 'Whatever the sub-task', 'You have my go', 'go,
+  captain.', and the commit-authorization sentence — four greps, all
+  non-zero, before node start. (Second seed-fidelity slip of the
+  campaign: pool4 lockdown blanks first, this second — both now folded
+  rules.)

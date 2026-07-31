@@ -111,10 +111,15 @@ navigation, never standing.
    fixed-conductor certificate is dominated at every depth
    ([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
    fixed_conductor_class_demands lead]]; conductor uniqueness,
-   reach bound, crossover k ~ 48.3) -- the surviving shape on this
-   half is a STRUCTURAL OMISSION PROOF (a proof, never an
-   enumeration, that the candidate-realizable reach misses the
-   demanded residue), which is therefore g1's posed residue
+   reach bound, crossover k ~ 48.3) -- and the STRUCTURAL OMISSION
+   shape is DEAD AS POSED (closed in both frames: the word frame
+   refuted by an explicit 2^28-word candidate-legal family surjecting
+   Z/p, the point frame proven equivalent to the corner kill itself
+   via defect congruence + L240(3) -- no shortcut; the
+   structural_omission_reduction lead under L573). The residue
+   half's surviving shapes are exactly: one more prime of Delta
+   (threshold 3.33e8; sieve clean to 1e11) and mod-Delta
+   integrality, which is therefore g1's posed residue
    sub-problem. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
    computation owned by the operator, not this tree; L230 certifies
@@ -180,15 +185,23 @@ navigation, never standing.
    mechanism (adjacent_cluster_transport, candidate); the j = 8
    area-3 branch of the sibling quotient pipeline is closed by exact
    census (zero survivors in 390,339,040). What remains open on this
-   engine is exactly: the asymptotic depth-existence residue in its
-   sharp form -- a 1-heavy-run bound on the CF of log_2 3 against the
-   (G) ceiling plus the tail-gcd leg, with the
-   L328-plus-finite-prefix avenue WALLED (the door's new obituary;
+   engine is exactly: the asymptotic depth-existence residue,
+   restated 2.10 at its sharpest -- the exact three-clause demand set
+   HR ∧ WR ∧ CP (the demand_set page), with HR a ladder-GROWTH
+   demand (Lévy-type: more than one bit of q-growth per index, or a
+   geometric gap with sharp ratio c_phi = 3.2706 between large-digit
+   positions, scoped to the a_j <= 2 levels; the run-length sentence
+   was one horn of a disjunction, and the arithmetic-average form is
+   REFUTED by exact witness), WR an exponential renewal allowance,
+   and CP an effective gcd(2^d-1,3^d-1) demand that collides with
+   the ineffective BCZ frontier -- with the
+   L328-plus-finite-prefix avenue WALLED (the door's obituary;
    the walling brick is L328 used against itself) -- and the
    non-adjacent three-unit stratum; the Delta-consumption side's
    first uniform-in-m probe (one_defect_uck_rung) is at sea as a
    second probe cell. The surviving frontier re-aims at the
-   area-3 NON-adjacent three-unit stratum, the 1-heavy-run residue,
+   area-3 NON-adjacent three-unit stratum, the ladder-growth
+   residue,
    and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the

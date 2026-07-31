@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T15:48:08Z
+updated: 2026-07-30T17:56:36Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -33,6 +33,15 @@ and the demand fragments as held links; the demand rate law
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/deficit_weighted_census/_index|deficit_weighted_census/]]: The deficit-weighted census route on gap g1, aggregate form: for
+every theta in (0, 1/2) the gap-1 face of the horn is equivalent to
+the decay W_N(theta) = sum over class words of theta^bitlen(R_N) to
+zero — the weight is the lawful seed-bitlength currency, the state
+evolves by the autonomous address cocycle, and the high-deficit
+sector is branching-rigid by the window chain law with one-branch
+pruning under the lift. The posed missing input: a theta-weighted
+recurrent-exit law on class survivors. Lead language throughout.
+
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often
 escape from ONE fixed residue class per depth bound — factoring
@@ -47,8 +56,11 @@ exact drift identity gives certified per-word seed floors on the
 gap-1 face; telescoped, the floor is par minus the deficit, and the
 deficit dictionary (mantissa-side deficit = seed-side coset-minimum
 deficit to O(1)) compresses the horn's gap-1 face to one scalar
-sequence's growth. Two posed sub-problems: deficit rigidity under the
-lift cocycle, and the sqrt(log2 3)-shell occupation law. Lead
+sequence's growth. The lift recurrence is solved in closed form (the
+affine increment law — THEOREM U at address level) and the deficit
+dichotomy plus chain-lift pruning reduce the open sub-problem to the
+single-branch exit problem (deficit rigidity in steering-capacity
+form), with the sqrt(log2 3)-shell occupation law as companion. Lead
 language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/record_financing_map/_index|record_financing_map/]]: Map-lead toward the L527 kill: the held prefix (kernel two-horn
