@@ -7,10 +7,52 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T09:50:00Z
+updated: 2026-07-31T17:40:00Z
 ---
 
 # state
+
+## Children (state at 2.18 PREPARE census — supersedes 2.17 censuses)
+
+- **Merges executed at 2.18 PREPARE** (pre-merge
+  `0f002f8615dc6291916a5678952d6434e83be446`): NONE — parent
+  "Already up to date" (non-anomalous: `git log ..main.collatz`
+  EMPTY, root mid-wave), all 17 non-active child branches at 0
+  unmerged commits, the THREE ACTIVE children (r3_pushforward,
+  verify_pool9, scout3) identified at act (2) and untouched.
+  **FOURTH consecutive clean PREPARE under the spawner-amended
+  order.** HEAD unchanged at the pre-merge hash; tree clean; no
+  conflicts, nothing parked, no reconciliation commit, no
+  integration radio (no-noise rule).
+- **Child trajectories (judged from committed branches):**
+  r3_pushforward ACTIVE fresh ($5.13/$425, last ~3m, ZERO own
+  commits — mid-iteration-1; merge base = the spawn pin 205a1e80
+  exactly, the pin holds); verify_pool9 ACTIVE healthy
+  ($88.95/$250 = 35.6%, last ~3m, below marks $125/$187.50; branch
+  = seed + lot-verdict commits 108.1–108.3 matching the radioed
+  verdicts of record; ~$27–29/lot pace; lot 4
+  small_order_strata_sieve in flight, lot 5 remains; lots-2/3
+  merge-intake adjudication PENDS pool9 completion, not this
+  PREPARE); scout3 ACTIVE healthy on the scoped re-survey
+  ($277.63/$500 = 55.5%, last ~11s; branch intel, hypothesis until
+  merge: 100.6 = wind-down docket whole then re-arm consumed with
+  the scoped license + RETIRE AT RETURN recorded per EA98D48A;
+  100.5 = **carry_spectrum_order_gaps SURVIVED its filed kill
+  condition on the exhaustive 78-cell battery (nowhere
+  A-independent/x-blind/rank-determined) and sharpened to the
+  two-layer datum** — points AGAINST the R3 crew's named kill
+  condition firing, de-risks the funded crew; relay only after
+  merge or via scout3's own radio at SYNC).
+- **No external deltas:** no ledger movement, no door/route/map
+  change, no NODE.md/canon retune since the 2.17 iteration commit.
+  PLAN deepens standing work (the 2.17 standing-debt list below
+  rides whole: repair remainder BY NAME, pool10 staging under the
+  one-pool ceiling, mint from L620, NOVELTY + CONTROLS lessons
+  binding, map full pass at 2.18 REVIEW).
+- **Budget mark at this PREPARE:** spent ≈ $5,983 of $9,200 =
+  65.0%; 75% line ($6,900) ≈ $916 out — NOT this iteration.
+  Committed-unspent child caps ≈ $806 (scout3 ~$222 + pool9 ~$161
+  + R3 ~$420); armed reserve $500. No finish-gate pressure.
 
 ## Children (state at 2.17 PREPARE census — supersedes 2.16 censuses)
 
