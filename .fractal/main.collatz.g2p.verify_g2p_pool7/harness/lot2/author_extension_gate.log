@@ -1,0 +1,14 @@
+command: /Library/Developer/CommandLineTools/usr/bin/python3 -u .fractal/main.collatz.g2p.verify_g2p_pool7/tmp/artifact/math/spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence/extension_main.py
+sha256: be2e68d6232f2ca14c980047460032c8caf8dfb2a389998f13a963c8e47c5253
+python: Python 3.9.6
+started_utc: 2026-07-31T13:51:25Z
+gate 1+2: L=11 residual = K=8 layer, 165 rotations, M=88519643=193*458651, omega=146768, index=600, STAR fails exactly r=0..15, holds 16..37, integer tail from r0=38
+gate 2b: L=12 conductor 14201190425, gcd-5 cancellation class exists; L=13 conductor 572410702499
+gate 3: decisions KILLED on 8 L=6 pairs and L=11 r<=3 (hits {0: 15, 1: 54, 2: 189, 3: 589}); zero survivors
+tooth a: MITM hit count == direct two-digit enumeration at (1,2,2,2,2) r=0,1,2
+tooth b: high-table truncation drops hits (32 -> 18)
+tooth c: window 2^9 < 2^10 < ord 1649 < 2^11 — criterion holds honestly and with one freed separator bit, breaks with two
+gate 5: bridge forward-map agreement 600/600 at L=11
+extension evidence: ALL GATES GREEN (5 gate groups)
+runtime_seconds: 1
+exit_code: 0
