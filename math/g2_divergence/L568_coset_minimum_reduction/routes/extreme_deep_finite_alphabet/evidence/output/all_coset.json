@@ -1,0 +1,4670 @@
+{
+  "status": "FALSIFIED_AS_PROBED",
+  "formulation": "On each recorded rung, every <2>-coset among odd units in the minimal-deep interval has at most two roots after division by the least 3^s in <2>; thus designating any one root as an anchor leaves at most one nonanchor root.",
+  "scope": "all odd units in the minimal-deep interval on 8 recorded rungs",
+  "arithmetic": "exact Python integers; factor data imported from adjacent main.py",
+  "rows": [
+    {
+      "A": 5,
+      "K": 3,
+      "D": 5,
+      "order": 4,
+      "v": 2,
+      "H": 1,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 1,
+      "nonempty_coset_count": 1,
+      "maximum_root_count": 1,
+      "cosets": [
+        {
+          "members": [
+            1
+          ],
+          "roots": [
+            1
+          ]
+        }
+      ],
+      "multi_root_cosets": [],
+      "violating_two_root_cap_cosets": []
+    },
+    {
+      "A": 8,
+      "K": 5,
+      "D": 13,
+      "order": 12,
+      "v": 4,
+      "H": 0,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 0,
+      "nonempty_coset_count": 0,
+      "maximum_root_count": 0,
+      "cosets": [],
+      "multi_root_cosets": [],
+      "violating_two_root_cap_cosets": []
+    },
+    {
+      "A": 19,
+      "K": 12,
+      "D": 7153,
+      "order": 1705,
+      "v": 11,
+      "H": 3,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 2,
+      "nonempty_coset_count": 1,
+      "maximum_root_count": 1,
+      "cosets": [
+        {
+          "members": [
+            1,
+            3
+          ],
+          "roots": [
+            1
+          ]
+        }
+      ],
+      "multi_root_cosets": [],
+      "violating_two_root_cap_cosets": []
+    },
+    {
+      "A": 27,
+      "K": 17,
+      "D": 5077565,
+      "order": 1001140,
+      "v": 20,
+      "H": 4,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 2,
+      "nonempty_coset_count": 1,
+      "maximum_root_count": 1,
+      "cosets": [
+        {
+          "members": [
+            1,
+            3
+          ],
+          "roots": [
+            1
+          ]
+        }
+      ],
+      "multi_root_cosets": [],
+      "violating_two_root_cap_cosets": []
+    },
+    {
+      "A": 46,
+      "K": 29,
+      "D": 1738366812781,
+      "order": 36215055468,
+      "v": 36,
+      "H": 25,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 13,
+      "nonempty_coset_count": 7,
+      "maximum_root_count": 2,
+      "cosets": [
+        {
+          "members": [
+            1,
+            3,
+            9
+          ],
+          "roots": [
+            1
+          ]
+        },
+        {
+          "members": [
+            5,
+            15
+          ],
+          "roots": [
+            5
+          ]
+        },
+        {
+          "members": [
+            7,
+            21
+          ],
+          "roots": [
+            7
+          ]
+        },
+        {
+          "members": [
+            11,
+            19
+          ],
+          "roots": [
+            11,
+            19
+          ]
+        },
+        {
+          "members": [
+            13,
+            23
+          ],
+          "roots": [
+            13,
+            23
+          ]
+        },
+        {
+          "members": [
+            17
+          ],
+          "roots": [
+            17
+          ]
+        },
+        {
+          "members": [
+            25
+          ],
+          "roots": [
+            25
+          ]
+        }
+      ],
+      "multi_root_cosets": [
+        {
+          "members": [
+            11,
+            19
+          ],
+          "roots": [
+            11,
+            19
+          ]
+        },
+        {
+          "members": [
+            13,
+            23
+          ],
+          "roots": [
+            13,
+            23
+          ]
+        }
+      ],
+      "violating_two_root_cap_cosets": []
+    },
+    {
+      "A": 65,
+      "K": 41,
+      "D": 420491770248316829,
+      "order": 3433941554912820,
+      "v": 52,
+      "H": 93,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 43,
+      "nonempty_coset_count": 24,
+      "maximum_root_count": 3,
+      "cosets": [
+        {
+          "members": [
+            1,
+            3,
+            9,
+            27,
+            81
+          ],
+          "roots": [
+            1
+          ]
+        },
+        {
+          "members": [
+            5,
+            15,
+            45
+          ],
+          "roots": [
+            5
+          ]
+        },
+        {
+          "members": [
+            7,
+            21,
+            63
+          ],
+          "roots": [
+            7
+          ]
+        },
+        {
+          "members": [
+            11,
+            33,
+            47,
+            71
+          ],
+          "roots": [
+            11,
+            47,
+            71
+          ]
+        },
+        {
+          "members": [
+            13,
+            39,
+            59,
+            61
+          ],
+          "roots": [
+            13,
+            59,
+            61
+          ]
+        },
+        {
+          "members": [
+            17,
+            51
+          ],
+          "roots": [
+            17
+          ]
+        },
+        {
+          "members": [
+            23,
+            69
+          ],
+          "roots": [
+            23
+          ]
+        },
+        {
+          "members": [
+            25,
+            49,
+            75
+          ],
+          "roots": [
+            25,
+            49
+          ]
+        },
+        {
+          "members": [
+            31,
+            93
+          ],
+          "roots": [
+            31
+          ]
+        },
+        {
+          "members": [
+            35
+          ],
+          "roots": [
+            35
+          ]
+        },
+        {
+          "members": [
+            37
+          ],
+          "roots": [
+            37
+          ]
+        },
+        {
+          "members": [
+            41
+          ],
+          "roots": [
+            41
+          ]
+        },
+        {
+          "members": [
+            43
+          ],
+          "roots": [
+            43
+          ]
+        },
+        {
+          "members": [
+            53
+          ],
+          "roots": [
+            53
+          ]
+        },
+        {
+          "members": [
+            55
+          ],
+          "roots": [
+            55
+          ]
+        },
+        {
+          "members": [
+            65
+          ],
+          "roots": [
+            65
+          ]
+        },
+        {
+          "members": [
+            67
+          ],
+          "roots": [
+            67
+          ]
+        },
+        {
+          "members": [
+            73
+          ],
+          "roots": [
+            73
+          ]
+        },
+        {
+          "members": [
+            77
+          ],
+          "roots": [
+            77
+          ]
+        },
+        {
+          "members": [
+            79
+          ],
+          "roots": [
+            79
+          ]
+        },
+        {
+          "members": [
+            83
+          ],
+          "roots": [
+            83
+          ]
+        },
+        {
+          "members": [
+            85
+          ],
+          "roots": [
+            85
+          ]
+        },
+        {
+          "members": [
+            89
+          ],
+          "roots": [
+            89
+          ]
+        },
+        {
+          "members": [
+            91
+          ],
+          "roots": [
+            91
+          ]
+        }
+      ],
+      "multi_root_cosets": [
+        {
+          "members": [
+            11,
+            33,
+            47,
+            71
+          ],
+          "roots": [
+            11,
+            47,
+            71
+          ]
+        },
+        {
+          "members": [
+            13,
+            39,
+            59,
+            61
+          ],
+          "roots": [
+            13,
+            59,
+            61
+          ]
+        },
+        {
+          "members": [
+            25,
+            49,
+            75
+          ],
+          "roots": [
+            25,
+            49
+          ]
+        }
+      ],
+      "violating_two_root_cap_cosets": [
+        {
+          "members": [
+            11,
+            33,
+            47,
+            71
+          ],
+          "roots": [
+            11,
+            47,
+            71
+          ]
+        },
+        {
+          "members": [
+            13,
+            39,
+            59,
+            61
+          ],
+          "roots": [
+            13,
+            59,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "A": 84,
+      "K": 53,
+      "D": 40432553845953101497907,
+      "order": 1146192361748037144810,
+      "v": 70,
+      "H": 34,
+      "anchor_exponent": 1,
+      "anchor": 3,
+      "odd_unit_count": 15,
+      "nonempty_coset_count": 9,
+      "maximum_root_count": 2,
+      "cosets": [
+        {
+          "members": [
+            1,
+            3,
+            9,
+            27
+          ],
+          "roots": [
+            1
+          ]
+        },
+        {
+          "members": [
+            5,
+            15
+          ],
+          "roots": [
+            5
+          ]
+        },
+        {
+          "members": [
+            7,
+            21,
+            31
+          ],
+          "roots": [
+            7,
+            31
+          ]
+        },
+        {
+          "members": [
+            13
+          ],
+          "roots": [
+            13
+          ]
+        },
+        {
+          "members": [
+            17
+          ],
+          "roots": [
+            17
+          ]
+        },
+        {
+          "members": [
+            19
+          ],
+          "roots": [
+            19
+          ]
+        },
+        {
+          "members": [
+            23
+          ],
+          "roots": [
+            23
+          ]
+        },
+        {
+          "members": [
+            25
+          ],
+          "roots": [
+            25
+          ]
+        },
+        {
+          "members": [
+            29
+          ],
+          "roots": [
+            29
+          ]
+        }
+      ],
+      "multi_root_cosets": [
+        {
+          "members": [
+            7,
+            21,
+            31
+          ],
+          "roots": [
+            7,
+            31
+          ]
+        }
+      ],
+      "violating_two_root_cap_cosets": []
+    },
+    {
+      "A": 149,
+      "K": 94,
+      "D": 6658797337875234031939788887132653648015943,
+      "order": 2972579209075347833611109660239857759816,
+      "v": 132,
+      "H": 1223,
+      "anchor_exponent": 2,
+      "anchor": 9,
+      "odd_unit_count": 525,
+      "nonempty_coset_count": 416,
+      "maximum_root_count": 3,
+      "cosets": [
+        {
+          "members": [
+            1,
+            9,
+            81,
+            463,
+            729
+          ],
+          "roots": [
+            1,
+            463
+          ]
+        },
+        {
+          "members": [
+            3,
+            27,
+            243,
+            797
+          ],
+          "roots": [
+            3,
+            797
+          ]
+        },
+        {
+          "members": [
+            5,
+            45,
+            405
+          ],
+          "roots": [
+            5
+          ]
+        },
+        {
+          "members": [
+            11,
+            99,
+            891
+          ],
+          "roots": [
+            11
+          ]
+        },
+        {
+          "members": [
+            13,
+            117,
+            1053
+          ],
+          "roots": [
+            13
+          ]
+        },
+        {
+          "members": [
+            15,
+            135,
+            1215
+          ],
+          "roots": [
+            15
+          ]
+        },
+        {
+          "members": [
+            17,
+            153
+          ],
+          "roots": [
+            17
+          ]
+        },
+        {
+          "members": [
+            19,
+            171
+          ],
+          "roots": [
+            19
+          ]
+        },
+        {
+          "members": [
+            23,
+            207
+          ],
+          "roots": [
+            23
+          ]
+        },
+        {
+          "members": [
+            25,
+            225
+          ],
+          "roots": [
+            25
+          ]
+        },
+        {
+          "members": [
+            29,
+            239,
+            261,
+            1103
+          ],
+          "roots": [
+            29,
+            239,
+            1103
+          ]
+        },
+        {
+          "members": [
+            31,
+            279
+          ],
+          "roots": [
+            31
+          ]
+        },
+        {
+          "members": [
+            33,
+            297
+          ],
+          "roots": [
+            33
+          ]
+        },
+        {
+          "members": [
+            37,
+            333,
+            1065
+          ],
+          "roots": [
+            37,
+            1065
+          ]
+        },
+        {
+          "members": [
+            39,
+            351
+          ],
+          "roots": [
+            39
+          ]
+        },
+        {
+          "members": [
+            41,
+            61,
+            369,
+            549
+          ],
+          "roots": [
+            41,
+            61
+          ]
+        },
+        {
+          "members": [
+            43,
+            387
+          ],
+          "roots": [
+            43
+          ]
+        },
+        {
+          "members": [
+            47,
+            423,
+            699
+          ],
+          "roots": [
+            47,
+            699
+          ]
+        },
+        {
+          "members": [
+            51,
+            459
+          ],
+          "roots": [
+            51
+          ]
+        },
+        {
+          "members": [
+            53,
+            477,
+            557,
+            589
+          ],
+          "roots": [
+            53,
+            557,
+            589
+          ]
+        },
+        {
+          "members": [
+            55,
+            495
+          ],
+          "roots": [
+            55
+          ]
+        },
+        {
+          "members": [
+            57,
+            513
+          ],
+          "roots": [
+            57
+          ]
+        },
+        {
+          "members": [
+            59,
+            531
+          ],
+          "roots": [
+            59
+          ]
+        },
+        {
+          "members": [
+            65,
+            585,
+            597
+          ],
+          "roots": [
+            65,
+            597
+          ]
+        },
+        {
+          "members": [
+            67,
+            529,
+            603
+          ],
+          "roots": [
+            67,
+            529
+          ]
+        },
+        {
+          "members": [
+            69,
+            621
+          ],
+          "roots": [
+            69
+          ]
+        },
+        {
+          "members": [
+            71,
+            639
+          ],
+          "roots": [
+            71
+          ]
+        },
+        {
+          "members": [
+            73,
+            657
+          ],
+          "roots": [
+            73
+          ]
+        },
+        {
+          "members": [
+            75,
+            675
+          ],
+          "roots": [
+            75
+          ]
+        },
+        {
+          "members": [
+            79,
+            711
+          ],
+          "roots": [
+            79
+          ]
+        },
+        {
+          "members": [
+            83,
+            747,
+            1081
+          ],
+          "roots": [
+            83,
+            1081
+          ]
+        },
+        {
+          "members": [
+            85,
+            765
+          ],
+          "roots": [
+            85
+          ]
+        },
+        {
+          "members": [
+            87,
+            717,
+            783
+          ],
+          "roots": [
+            87,
+            717
+          ]
+        },
+        {
+          "members": [
+            89,
+            801
+          ],
+          "roots": [
+            89
+          ]
+        },
+        {
+          "members": [
+            93,
+            837
+          ],
+          "roots": [
+            93
+          ]
+        },
+        {
+          "members": [
+            95,
+            855
+          ],
+          "roots": [
+            95
+          ]
+        },
+        {
+          "members": [
+            97,
+            873
+          ],
+          "roots": [
+            97
+          ]
+        },
+        {
+          "members": [
+            101,
+            909
+          ],
+          "roots": [
+            101
+          ]
+        },
+        {
+          "members": [
+            103,
+            927
+          ],
+          "roots": [
+            103
+          ]
+        },
+        {
+          "members": [
+            107,
+            963
+          ],
+          "roots": [
+            107
+          ]
+        },
+        {
+          "members": [
+            109,
+            981
+          ],
+          "roots": [
+            109
+          ]
+        },
+        {
+          "members": [
+            111,
+            355,
+            999
+          ],
+          "roots": [
+            111,
+            355
+          ]
+        },
+        {
+          "members": [
+            113,
+            1017
+          ],
+          "roots": [
+            113
+          ]
+        },
+        {
+          "members": [
+            115,
+            1035
+          ],
+          "roots": [
+            115
+          ]
+        },
+        {
+          "members": [
+            121,
+            1089
+          ],
+          "roots": [
+            121
+          ]
+        },
+        {
+          "members": [
+            123,
+            183,
+            1107
+          ],
+          "roots": [
+            123,
+            183
+          ]
+        },
+        {
+          "members": [
+            125,
+            1125
+          ],
+          "roots": [
+            125
+          ]
+        },
+        {
+          "members": [
+            127,
+            1143
+          ],
+          "roots": [
+            127
+          ]
+        },
+        {
+          "members": [
+            129,
+            1067,
+            1161
+          ],
+          "roots": [
+            129,
+            1067
+          ]
+        },
+        {
+          "members": [
+            131,
+            1179
+          ],
+          "roots": [
+            131
+          ]
+        },
+        {
+          "members": [
+            137
+          ],
+          "roots": [
+            137
+          ]
+        },
+        {
+          "members": [
+            139
+          ],
+          "roots": [
+            139
+          ]
+        },
+        {
+          "members": [
+            141,
+            233
+          ],
+          "roots": [
+            141,
+            233
+          ]
+        },
+        {
+          "members": [
+            143,
+            755,
+            1011
+          ],
+          "roots": [
+            143,
+            755,
+            1011
+          ]
+        },
+        {
+          "members": [
+            145,
+            1195
+          ],
+          "roots": [
+            145,
+            1195
+          ]
+        },
+        {
+          "members": [
+            149
+          ],
+          "roots": [
+            149
+          ]
+        },
+        {
+          "members": [
+            151
+          ],
+          "roots": [
+            151
+          ]
+        },
+        {
+          "members": [
+            155
+          ],
+          "roots": [
+            155
+          ]
+        },
+        {
+          "members": [
+            157
+          ],
+          "roots": [
+            157
+          ]
+        },
+        {
+          "members": [
+            159
+          ],
+          "roots": [
+            159
+          ]
+        },
+        {
+          "members": [
+            163
+          ],
+          "roots": [
+            163
+          ]
+        },
+        {
+          "members": [
+            165
+          ],
+          "roots": [
+            165
+          ]
+        },
+        {
+          "members": [
+            167
+          ],
+          "roots": [
+            167
+          ]
+        },
+        {
+          "members": [
+            169
+          ],
+          "roots": [
+            169
+          ]
+        },
+        {
+          "members": [
+            173
+          ],
+          "roots": [
+            173
+          ]
+        },
+        {
+          "members": [
+            177
+          ],
+          "roots": [
+            177
+          ]
+        },
+        {
+          "members": [
+            179
+          ],
+          "roots": [
+            179
+          ]
+        },
+        {
+          "members": [
+            181
+          ],
+          "roots": [
+            181
+          ]
+        },
+        {
+          "members": [
+            185
+          ],
+          "roots": [
+            185
+          ]
+        },
+        {
+          "members": [
+            187,
+            461
+          ],
+          "roots": [
+            187,
+            461
+          ]
+        },
+        {
+          "members": [
+            191
+          ],
+          "roots": [
+            191
+          ]
+        },
+        {
+          "members": [
+            193,
+            1145
+          ],
+          "roots": [
+            193,
+            1145
+          ]
+        },
+        {
+          "members": [
+            195,
+            199
+          ],
+          "roots": [
+            195,
+            199
+          ]
+        },
+        {
+          "members": [
+            197
+          ],
+          "roots": [
+            197
+          ]
+        },
+        {
+          "members": [
+            201
+          ],
+          "roots": [
+            201
+          ]
+        },
+        {
+          "members": [
+            205,
+            305
+          ],
+          "roots": [
+            205,
+            305
+          ]
+        },
+        {
+          "members": [
+            209
+          ],
+          "roots": [
+            209
+          ]
+        },
+        {
+          "members": [
+            211
+          ],
+          "roots": [
+            211
+          ]
+        },
+        {
+          "members": [
+            213,
+            503
+          ],
+          "roots": [
+            213,
+            503
+          ]
+        },
+        {
+          "members": [
+            215
+          ],
+          "roots": [
+            215
+          ]
+        },
+        {
+          "members": [
+            219
+          ],
+          "roots": [
+            219
+          ]
+        },
+        {
+          "members": [
+            221
+          ],
+          "roots": [
+            221
+          ]
+        },
+        {
+          "members": [
+            223
+          ],
+          "roots": [
+            223
+          ]
+        },
+        {
+          "members": [
+            227
+          ],
+          "roots": [
+            227
+          ]
+        },
+        {
+          "members": [
+            229,
+            1123
+          ],
+          "roots": [
+            229,
+            1123
+          ]
+        },
+        {
+          "members": [
+            235
+          ],
+          "roots": [
+            235
+          ]
+        },
+        {
+          "members": [
+            237
+          ],
+          "roots": [
+            237
+          ]
+        },
+        {
+          "members": [
+            241
+          ],
+          "roots": [
+            241
+          ]
+        },
+        {
+          "members": [
+            247
+          ],
+          "roots": [
+            247
+          ]
+        },
+        {
+          "members": [
+            249
+          ],
+          "roots": [
+            249
+          ]
+        },
+        {
+          "members": [
+            251
+          ],
+          "roots": [
+            251
+          ]
+        },
+        {
+          "members": [
+            253
+          ],
+          "roots": [
+            253
+          ]
+        },
+        {
+          "members": [
+            255
+          ],
+          "roots": [
+            255
+          ]
+        },
+        {
+          "members": [
+            257
+          ],
+          "roots": [
+            257
+          ]
+        },
+        {
+          "members": [
+            263
+          ],
+          "roots": [
+            263
+          ]
+        },
+        {
+          "members": [
+            265
+          ],
+          "roots": [
+            265
+          ]
+        },
+        {
+          "members": [
+            267
+          ],
+          "roots": [
+            267
+          ]
+        },
+        {
+          "members": [
+            269
+          ],
+          "roots": [
+            269
+          ]
+        },
+        {
+          "members": [
+            271
+          ],
+          "roots": [
+            271
+          ]
+        },
+        {
+          "members": [
+            275
+          ],
+          "roots": [
+            275
+          ]
+        },
+        {
+          "members": [
+            277
+          ],
+          "roots": [
+            277
+          ]
+        },
+        {
+          "members": [
+            281
+          ],
+          "roots": [
+            281
+          ]
+        },
+        {
+          "members": [
+            283
+          ],
+          "roots": [
+            283
+          ]
+        },
+        {
+          "members": [
+            285
+          ],
+          "roots": [
+            285
+          ]
+        },
+        {
+          "members": [
+            289
+          ],
+          "roots": [
+            289
+          ]
+        },
+        {
+          "members": [
+            291
+          ],
+          "roots": [
+            291
+          ]
+        },
+        {
+          "members": [
+            293
+          ],
+          "roots": [
+            293
+          ]
+        },
+        {
+          "members": [
+            295
+          ],
+          "roots": [
+            295
+          ]
+        },
+        {
+          "members": [
+            299
+          ],
+          "roots": [
+            299
+          ]
+        },
+        {
+          "members": [
+            303
+          ],
+          "roots": [
+            303
+          ]
+        },
+        {
+          "members": [
+            307
+          ],
+          "roots": [
+            307
+          ]
+        },
+        {
+          "members": [
+            309
+          ],
+          "roots": [
+            309
+          ]
+        },
+        {
+          "members": [
+            311
+          ],
+          "roots": [
+            311
+          ]
+        },
+        {
+          "members": [
+            313
+          ],
+          "roots": [
+            313
+          ]
+        },
+        {
+          "members": [
+            317
+          ],
+          "roots": [
+            317
+          ]
+        },
+        {
+          "members": [
+            319
+          ],
+          "roots": [
+            319
+          ]
+        },
+        {
+          "members": [
+            321
+          ],
+          "roots": [
+            321
+          ]
+        },
+        {
+          "members": [
+            323
+          ],
+          "roots": [
+            323
+          ]
+        },
+        {
+          "members": [
+            325
+          ],
+          "roots": [
+            325
+          ]
+        },
+        {
+          "members": [
+            327
+          ],
+          "roots": [
+            327
+          ]
+        },
+        {
+          "members": [
+            331
+          ],
+          "roots": [
+            331
+          ]
+        },
+        {
+          "members": [
+            335
+          ],
+          "roots": [
+            335
+          ]
+        },
+        {
+          "members": [
+            337,
+            429
+          ],
+          "roots": [
+            337,
+            429
+          ]
+        },
+        {
+          "members": [
+            339
+          ],
+          "roots": [
+            339
+          ]
+        },
+        {
+          "members": [
+            341
+          ],
+          "roots": [
+            341
+          ]
+        },
+        {
+          "members": [
+            345
+          ],
+          "roots": [
+            345
+          ]
+        },
+        {
+          "members": [
+            347
+          ],
+          "roots": [
+            347
+          ]
+        },
+        {
+          "members": [
+            349
+          ],
+          "roots": [
+            349
+          ]
+        },
+        {
+          "members": [
+            353
+          ],
+          "roots": [
+            353
+          ]
+        },
+        {
+          "members": [
+            359
+          ],
+          "roots": [
+            359
+          ]
+        },
+        {
+          "members": [
+            361
+          ],
+          "roots": [
+            361
+          ]
+        },
+        {
+          "members": [
+            363
+          ],
+          "roots": [
+            363
+          ]
+        },
+        {
+          "members": [
+            365
+          ],
+          "roots": [
+            365
+          ]
+        },
+        {
+          "members": [
+            367
+          ],
+          "roots": [
+            367
+          ]
+        },
+        {
+          "members": [
+            373
+          ],
+          "roots": [
+            373
+          ]
+        },
+        {
+          "members": [
+            375
+          ],
+          "roots": [
+            375
+          ]
+        },
+        {
+          "members": [
+            377
+          ],
+          "roots": [
+            377
+          ]
+        },
+        {
+          "members": [
+            379
+          ],
+          "roots": [
+            379
+          ]
+        },
+        {
+          "members": [
+            381
+          ],
+          "roots": [
+            381
+          ]
+        },
+        {
+          "members": [
+            383
+          ],
+          "roots": [
+            383
+          ]
+        },
+        {
+          "members": [
+            389
+          ],
+          "roots": [
+            389
+          ]
+        },
+        {
+          "members": [
+            391
+          ],
+          "roots": [
+            391
+          ]
+        },
+        {
+          "members": [
+            393,
+            505
+          ],
+          "roots": [
+            393,
+            505
+          ]
+        },
+        {
+          "members": [
+            395
+          ],
+          "roots": [
+            395
+          ]
+        },
+        {
+          "members": [
+            397
+          ],
+          "roots": [
+            397
+          ]
+        },
+        {
+          "members": [
+            401
+          ],
+          "roots": [
+            401
+          ]
+        },
+        {
+          "members": [
+            403
+          ],
+          "roots": [
+            403
+          ]
+        },
+        {
+          "members": [
+            407
+          ],
+          "roots": [
+            407
+          ]
+        },
+        {
+          "members": [
+            409
+          ],
+          "roots": [
+            409
+          ]
+        },
+        {
+          "members": [
+            411
+          ],
+          "roots": [
+            411
+          ]
+        },
+        {
+          "members": [
+            415
+          ],
+          "roots": [
+            415
+          ]
+        },
+        {
+          "members": [
+            417
+          ],
+          "roots": [
+            417
+          ]
+        },
+        {
+          "members": [
+            419
+          ],
+          "roots": [
+            419
+          ]
+        },
+        {
+          "members": [
+            421
+          ],
+          "roots": [
+            421
+          ]
+        },
+        {
+          "members": [
+            425
+          ],
+          "roots": [
+            425
+          ]
+        },
+        {
+          "members": [
+            431
+          ],
+          "roots": [
+            431
+          ]
+        },
+        {
+          "members": [
+            433
+          ],
+          "roots": [
+            433
+          ]
+        },
+        {
+          "members": [
+            435
+          ],
+          "roots": [
+            435
+          ]
+        },
+        {
+          "members": [
+            437
+          ],
+          "roots": [
+            437
+          ]
+        },
+        {
+          "members": [
+            439
+          ],
+          "roots": [
+            439
+          ]
+        },
+        {
+          "members": [
+            443
+          ],
+          "roots": [
+            443
+          ]
+        },
+        {
+          "members": [
+            445
+          ],
+          "roots": [
+            445
+          ]
+        },
+        {
+          "members": [
+            447
+          ],
+          "roots": [
+            447
+          ]
+        },
+        {
+          "members": [
+            449,
+            697,
+            1037
+          ],
+          "roots": [
+            449,
+            697,
+            1037
+          ]
+        },
+        {
+          "members": [
+            451,
+            671
+          ],
+          "roots": [
+            451,
+            671
+          ]
+        },
+        {
+          "members": [
+            453
+          ],
+          "roots": [
+            453
+          ]
+        },
+        {
+          "members": [
+            457
+          ],
+          "roots": [
+            457
+          ]
+        },
+        {
+          "members": [
+            465
+          ],
+          "roots": [
+            465
+          ]
+        },
+        {
+          "members": [
+            467
+          ],
+          "roots": [
+            467
+          ]
+        },
+        {
+          "members": [
+            471
+          ],
+          "roots": [
+            471
+          ]
+        },
+        {
+          "members": [
+            473
+          ],
+          "roots": [
+            473
+          ]
+        },
+        {
+          "members": [
+            475
+          ],
+          "roots": [
+            475
+          ]
+        },
+        {
+          "members": [
+            479
+          ],
+          "roots": [
+            479
+          ]
+        },
+        {
+          "members": [
+            481
+          ],
+          "roots": [
+            481
+          ]
+        },
+        {
+          "members": [
+            485,
+            641
+          ],
+          "roots": [
+            485,
+            641
+          ]
+        },
+        {
+          "members": [
+            487
+          ],
+          "roots": [
+            487
+          ]
+        },
+        {
+          "members": [
+            489
+          ],
+          "roots": [
+            489
+          ]
+        },
+        {
+          "members": [
+            491
+          ],
+          "roots": [
+            491
+          ]
+        },
+        {
+          "members": [
+            493
+          ],
+          "roots": [
+            493
+          ]
+        },
+        {
+          "members": [
+            499
+          ],
+          "roots": [
+            499
+          ]
+        },
+        {
+          "members": [
+            501,
+            1157
+          ],
+          "roots": [
+            501,
+            1157
+          ]
+        },
+        {
+          "members": [
+            507
+          ],
+          "roots": [
+            507
+          ]
+        },
+        {
+          "members": [
+            509
+          ],
+          "roots": [
+            509
+          ]
+        },
+        {
+          "members": [
+            515
+          ],
+          "roots": [
+            515
+          ]
+        },
+        {
+          "members": [
+            517,
+            839
+          ],
+          "roots": [
+            517,
+            839
+          ]
+        },
+        {
+          "members": [
+            519
+          ],
+          "roots": [
+            519
+          ]
+        },
+        {
+          "members": [
+            521
+          ],
+          "roots": [
+            521
+          ]
+        },
+        {
+          "members": [
+            523,
+            1021
+          ],
+          "roots": [
+            523,
+            1021
+          ]
+        },
+        {
+          "members": [
+            527
+          ],
+          "roots": [
+            527
+          ]
+        },
+        {
+          "members": [
+            533,
+            793
+          ],
+          "roots": [
+            533,
+            793
+          ]
+        },
+        {
+          "members": [
+            535,
+            789
+          ],
+          "roots": [
+            535,
+            789
+          ]
+        },
+        {
+          "members": [
+            537
+          ],
+          "roots": [
+            537
+          ]
+        },
+        {
+          "members": [
+            541
+          ],
+          "roots": [
+            541
+          ]
+        },
+        {
+          "members": [
+            543
+          ],
+          "roots": [
+            543
+          ]
+        },
+        {
+          "members": [
+            545
+          ],
+          "roots": [
+            545
+          ]
+        },
+        {
+          "members": [
+            547
+          ],
+          "roots": [
+            547
+          ]
+        },
+        {
+          "members": [
+            551
+          ],
+          "roots": [
+            551
+          ]
+        },
+        {
+          "members": [
+            555
+          ],
+          "roots": [
+            555
+          ]
+        },
+        {
+          "members": [
+            559
+          ],
+          "roots": [
+            559
+          ]
+        },
+        {
+          "members": [
+            561
+          ],
+          "roots": [
+            561
+          ]
+        },
+        {
+          "members": [
+            563,
+            1077
+          ],
+          "roots": [
+            563,
+            1077
+          ]
+        },
+        {
+          "members": [
+            565
+          ],
+          "roots": [
+            565
+          ]
+        },
+        {
+          "members": [
+            569
+          ],
+          "roots": [
+            569
+          ]
+        },
+        {
+          "members": [
+            571
+          ],
+          "roots": [
+            571
+          ]
+        },
+        {
+          "members": [
+            573
+          ],
+          "roots": [
+            573
+          ]
+        },
+        {
+          "members": [
+            575
+          ],
+          "roots": [
+            575
+          ]
+        },
+        {
+          "members": [
+            577
+          ],
+          "roots": [
+            577
+          ]
+        },
+        {
+          "members": [
+            579
+          ],
+          "roots": [
+            579
+          ]
+        },
+        {
+          "members": [
+            583
+          ],
+          "roots": [
+            583
+          ]
+        },
+        {
+          "members": [
+            587
+          ],
+          "roots": [
+            587
+          ]
+        },
+        {
+          "members": [
+            591
+          ],
+          "roots": [
+            591
+          ]
+        },
+        {
+          "members": [
+            593
+          ],
+          "roots": [
+            593
+          ]
+        },
+        {
+          "members": [
+            599
+          ],
+          "roots": [
+            599
+          ]
+        },
+        {
+          "members": [
+            601,
+            643,
+            773
+          ],
+          "roots": [
+            601,
+            643,
+            773
+          ]
+        },
+        {
+          "members": [
+            605
+          ],
+          "roots": [
+            605
+          ]
+        },
+        {
+          "members": [
+            607
+          ],
+          "roots": [
+            607
+          ]
+        },
+        {
+          "members": [
+            611
+          ],
+          "roots": [
+            611
+          ]
+        },
+        {
+          "members": [
+            613
+          ],
+          "roots": [
+            613
+          ]
+        },
+        {
+          "members": [
+            615,
+            915
+          ],
+          "roots": [
+            615,
+            915
+          ]
+        },
+        {
+          "members": [
+            617
+          ],
+          "roots": [
+            617
+          ]
+        },
+        {
+          "members": [
+            619
+          ],
+          "roots": [
+            619
+          ]
+        },
+        {
+          "members": [
+            625
+          ],
+          "roots": [
+            625
+          ]
+        },
+        {
+          "members": [
+            627,
+            1093,
+            1201
+          ],
+          "roots": [
+            627,
+            1093,
+            1201
+          ]
+        },
+        {
+          "members": [
+            629
+          ],
+          "roots": [
+            629
+          ]
+        },
+        {
+          "members": [
+            631
+          ],
+          "roots": [
+            631
+          ]
+        },
+        {
+          "members": [
+            633
+          ],
+          "roots": [
+            633
+          ]
+        },
+        {
+          "members": [
+            635
+          ],
+          "roots": [
+            635
+          ]
+        },
+        {
+          "members": [
+            645
+          ],
+          "roots": [
+            645
+          ]
+        },
+        {
+          "members": [
+            647
+          ],
+          "roots": [
+            647
+          ]
+        },
+        {
+          "members": [
+            649
+          ],
+          "roots": [
+            649
+          ]
+        },
+        {
+          "members": [
+            653
+          ],
+          "roots": [
+            653
+          ]
+        },
+        {
+          "members": [
+            655
+          ],
+          "roots": [
+            655
+          ]
+        },
+        {
+          "members": [
+            659
+          ],
+          "roots": [
+            659
+          ]
+        },
+        {
+          "members": [
+            661
+          ],
+          "roots": [
+            661
+          ]
+        },
+        {
+          "members": [
+            663
+          ],
+          "roots": [
+            663
+          ]
+        },
+        {
+          "members": [
+            667
+          ],
+          "roots": [
+            667
+          ]
+        },
+        {
+          "members": [
+            669
+          ],
+          "roots": [
+            669
+          ]
+        },
+        {
+          "members": [
+            673
+          ],
+          "roots": [
+            673
+          ]
+        },
+        {
+          "members": [
+            677,
+            741
+          ],
+          "roots": [
+            677,
+            741
+          ]
+        },
+        {
+          "members": [
+            681
+          ],
+          "roots": [
+            681
+          ]
+        },
+        {
+          "members": [
+            683
+          ],
+          "roots": [
+            683
+          ]
+        },
+        {
+          "members": [
+            685
+          ],
+          "roots": [
+            685
+          ]
+        },
+        {
+          "members": [
+            687
+          ],
+          "roots": [
+            687
+          ]
+        },
+        {
+          "members": [
+            689
+          ],
+          "roots": [
+            689
+          ]
+        },
+        {
+          "members": [
+            691
+          ],
+          "roots": [
+            691
+          ]
+        },
+        {
+          "members": [
+            695
+          ],
+          "roots": [
+            695
+          ]
+        },
+        {
+          "members": [
+            701
+          ],
+          "roots": [
+            701
+          ]
+        },
+        {
+          "members": [
+            703
+          ],
+          "roots": [
+            703
+          ]
+        },
+        {
+          "members": [
+            705,
+            1165
+          ],
+          "roots": [
+            705,
+            1165
+          ]
+        },
+        {
+          "members": [
+            709
+          ],
+          "roots": [
+            709
+          ]
+        },
+        {
+          "members": [
+            713
+          ],
+          "roots": [
+            713
+          ]
+        },
+        {
+          "members": [
+            715
+          ],
+          "roots": [
+            715
+          ]
+        },
+        {
+          "members": [
+            719
+          ],
+          "roots": [
+            719
+          ]
+        },
+        {
+          "members": [
+            723
+          ],
+          "roots": [
+            723
+          ]
+        },
+        {
+          "members": [
+            725
+          ],
+          "roots": [
+            725
+          ]
+        },
+        {
+          "members": [
+            727
+          ],
+          "roots": [
+            727
+          ]
+        },
+        {
+          "members": [
+            731
+          ],
+          "roots": [
+            731
+          ]
+        },
+        {
+          "members": [
+            733
+          ],
+          "roots": [
+            733
+          ]
+        },
+        {
+          "members": [
+            737,
+            751
+          ],
+          "roots": [
+            737,
+            751
+          ]
+        },
+        {
+          "members": [
+            739
+          ],
+          "roots": [
+            739
+          ]
+        },
+        {
+          "members": [
+            743
+          ],
+          "roots": [
+            743
+          ]
+        },
+        {
+          "members": [
+            745
+          ],
+          "roots": [
+            745
+          ]
+        },
+        {
+          "members": [
+            753
+          ],
+          "roots": [
+            753
+          ]
+        },
+        {
+          "members": [
+            757
+          ],
+          "roots": [
+            757
+          ]
+        },
+        {
+          "members": [
+            759
+          ],
+          "roots": [
+            759
+          ]
+        },
+        {
+          "members": [
+            761
+          ],
+          "roots": [
+            761
+          ]
+        },
+        {
+          "members": [
+            767
+          ],
+          "roots": [
+            767
+          ]
+        },
+        {
+          "members": [
+            769
+          ],
+          "roots": [
+            769
+          ]
+        },
+        {
+          "members": [
+            771
+          ],
+          "roots": [
+            771
+          ]
+        },
+        {
+          "members": [
+            775
+          ],
+          "roots": [
+            775
+          ]
+        },
+        {
+          "members": [
+            779,
+            1159
+          ],
+          "roots": [
+            779,
+            1159
+          ]
+        },
+        {
+          "members": [
+            781
+          ],
+          "roots": [
+            781
+          ]
+        },
+        {
+          "members": [
+            785
+          ],
+          "roots": [
+            785
+          ]
+        },
+        {
+          "members": [
+            787
+          ],
+          "roots": [
+            787
+          ]
+        },
+        {
+          "members": [
+            795
+          ],
+          "roots": [
+            795
+          ]
+        },
+        {
+          "members": [
+            799
+          ],
+          "roots": [
+            799
+          ]
+        },
+        {
+          "members": [
+            803
+          ],
+          "roots": [
+            803
+          ]
+        },
+        {
+          "members": [
+            807
+          ],
+          "roots": [
+            807
+          ]
+        },
+        {
+          "members": [
+            809,
+            1009
+          ],
+          "roots": [
+            809,
+            1009
+          ]
+        },
+        {
+          "members": [
+            811
+          ],
+          "roots": [
+            811
+          ]
+        },
+        {
+          "members": [
+            813
+          ],
+          "roots": [
+            813
+          ]
+        },
+        {
+          "members": [
+            815
+          ],
+          "roots": [
+            815
+          ]
+        },
+        {
+          "members": [
+            817
+          ],
+          "roots": [
+            817
+          ]
+        },
+        {
+          "members": [
+            821
+          ],
+          "roots": [
+            821
+          ]
+        },
+        {
+          "members": [
+            823
+          ],
+          "roots": [
+            823
+          ]
+        },
+        {
+          "members": [
+            825
+          ],
+          "roots": [
+            825
+          ]
+        },
+        {
+          "members": [
+            827
+          ],
+          "roots": [
+            827
+          ]
+        },
+        {
+          "members": [
+            829
+          ],
+          "roots": [
+            829
+          ]
+        },
+        {
+          "members": [
+            831
+          ],
+          "roots": [
+            831
+          ]
+        },
+        {
+          "members": [
+            835
+          ],
+          "roots": [
+            835
+          ]
+        },
+        {
+          "members": [
+            841,
+            961
+          ],
+          "roots": [
+            841,
+            961
+          ]
+        },
+        {
+          "members": [
+            843
+          ],
+          "roots": [
+            843
+          ]
+        },
+        {
+          "members": [
+            845
+          ],
+          "roots": [
+            845
+          ]
+        },
+        {
+          "members": [
+            849
+          ],
+          "roots": [
+            849
+          ]
+        },
+        {
+          "members": [
+            851
+          ],
+          "roots": [
+            851
+          ]
+        },
+        {
+          "members": [
+            853
+          ],
+          "roots": [
+            853
+          ]
+        },
+        {
+          "members": [
+            857
+          ],
+          "roots": [
+            857
+          ]
+        },
+        {
+          "members": [
+            859
+          ],
+          "roots": [
+            859
+          ]
+        },
+        {
+          "members": [
+            863
+          ],
+          "roots": [
+            863
+          ]
+        },
+        {
+          "members": [
+            865
+          ],
+          "roots": [
+            865
+          ]
+        },
+        {
+          "members": [
+            867
+          ],
+          "roots": [
+            867
+          ]
+        },
+        {
+          "members": [
+            869
+          ],
+          "roots": [
+            869
+          ]
+        },
+        {
+          "members": [
+            871
+          ],
+          "roots": [
+            871
+          ]
+        },
+        {
+          "members": [
+            877
+          ],
+          "roots": [
+            877
+          ]
+        },
+        {
+          "members": [
+            879
+          ],
+          "roots": [
+            879
+          ]
+        },
+        {
+          "members": [
+            881
+          ],
+          "roots": [
+            881
+          ]
+        },
+        {
+          "members": [
+            883
+          ],
+          "roots": [
+            883
+          ]
+        },
+        {
+          "members": [
+            885
+          ],
+          "roots": [
+            885
+          ]
+        },
+        {
+          "members": [
+            887
+          ],
+          "roots": [
+            887
+          ]
+        },
+        {
+          "members": [
+            893
+          ],
+          "roots": [
+            893
+          ]
+        },
+        {
+          "members": [
+            895
+          ],
+          "roots": [
+            895
+          ]
+        },
+        {
+          "members": [
+            897
+          ],
+          "roots": [
+            897
+          ]
+        },
+        {
+          "members": [
+            899
+          ],
+          "roots": [
+            899
+          ]
+        },
+        {
+          "members": [
+            901
+          ],
+          "roots": [
+            901
+          ]
+        },
+        {
+          "members": [
+            905
+          ],
+          "roots": [
+            905
+          ]
+        },
+        {
+          "members": [
+            907
+          ],
+          "roots": [
+            907
+          ]
+        },
+        {
+          "members": [
+            911
+          ],
+          "roots": [
+            911
+          ]
+        },
+        {
+          "members": [
+            913
+          ],
+          "roots": [
+            913
+          ]
+        },
+        {
+          "members": [
+            919
+          ],
+          "roots": [
+            919
+          ]
+        },
+        {
+          "members": [
+            921
+          ],
+          "roots": [
+            921
+          ]
+        },
+        {
+          "members": [
+            923
+          ],
+          "roots": [
+            923
+          ]
+        },
+        {
+          "members": [
+            925
+          ],
+          "roots": [
+            925
+          ]
+        },
+        {
+          "members": [
+            929
+          ],
+          "roots": [
+            929
+          ]
+        },
+        {
+          "members": [
+            933
+          ],
+          "roots": [
+            933
+          ]
+        },
+        {
+          "members": [
+            935
+          ],
+          "roots": [
+            935
+          ]
+        },
+        {
+          "members": [
+            937
+          ],
+          "roots": [
+            937
+          ]
+        },
+        {
+          "members": [
+            939
+          ],
+          "roots": [
+            939
+          ]
+        },
+        {
+          "members": [
+            941
+          ],
+          "roots": [
+            941
+          ]
+        },
+        {
+          "members": [
+            943
+          ],
+          "roots": [
+            943
+          ]
+        },
+        {
+          "members": [
+            947
+          ],
+          "roots": [
+            947
+          ]
+        },
+        {
+          "members": [
+            949
+          ],
+          "roots": [
+            949
+          ]
+        },
+        {
+          "members": [
+            951
+          ],
+          "roots": [
+            951
+          ]
+        },
+        {
+          "members": [
+            953
+          ],
+          "roots": [
+            953
+          ]
+        },
+        {
+          "members": [
+            955
+          ],
+          "roots": [
+            955
+          ]
+        },
+        {
+          "members": [
+            957
+          ],
+          "roots": [
+            957
+          ]
+        },
+        {
+          "members": [
+            965
+          ],
+          "roots": [
+            965
+          ]
+        },
+        {
+          "members": [
+            967
+          ],
+          "roots": [
+            967
+          ]
+        },
+        {
+          "members": [
+            969
+          ],
+          "roots": [
+            969
+          ]
+        },
+        {
+          "members": [
+            971
+          ],
+          "roots": [
+            971
+          ]
+        },
+        {
+          "members": [
+            975,
+            995
+          ],
+          "roots": [
+            975,
+            995
+          ]
+        },
+        {
+          "members": [
+            977
+          ],
+          "roots": [
+            977
+          ]
+        },
+        {
+          "members": [
+            979
+          ],
+          "roots": [
+            979
+          ]
+        },
+        {
+          "members": [
+            983
+          ],
+          "roots": [
+            983
+          ]
+        },
+        {
+          "members": [
+            985
+          ],
+          "roots": [
+            985
+          ]
+        },
+        {
+          "members": [
+            989
+          ],
+          "roots": [
+            989
+          ]
+        },
+        {
+          "members": [
+            991
+          ],
+          "roots": [
+            991
+          ]
+        },
+        {
+          "members": [
+            993
+          ],
+          "roots": [
+            993
+          ]
+        },
+        {
+          "members": [
+            997
+          ],
+          "roots": [
+            997
+          ]
+        },
+        {
+          "members": [
+            1003
+          ],
+          "roots": [
+            1003
+          ]
+        },
+        {
+          "members": [
+            1005
+          ],
+          "roots": [
+            1005
+          ]
+        },
+        {
+          "members": [
+            1007
+          ],
+          "roots": [
+            1007
+          ]
+        },
+        {
+          "members": [
+            1013
+          ],
+          "roots": [
+            1013
+          ]
+        },
+        {
+          "members": [
+            1019
+          ],
+          "roots": [
+            1019
+          ]
+        },
+        {
+          "members": [
+            1023
+          ],
+          "roots": [
+            1023
+          ]
+        },
+        {
+          "members": [
+            1025
+          ],
+          "roots": [
+            1025
+          ]
+        },
+        {
+          "members": [
+            1027
+          ],
+          "roots": [
+            1027
+          ]
+        },
+        {
+          "members": [
+            1031
+          ],
+          "roots": [
+            1031
+          ]
+        },
+        {
+          "members": [
+            1033
+          ],
+          "roots": [
+            1033
+          ]
+        },
+        {
+          "members": [
+            1039
+          ],
+          "roots": [
+            1039
+          ]
+        },
+        {
+          "members": [
+            1041
+          ],
+          "roots": [
+            1041
+          ]
+        },
+        {
+          "members": [
+            1045
+          ],
+          "roots": [
+            1045
+          ]
+        },
+        {
+          "members": [
+            1047
+          ],
+          "roots": [
+            1047
+          ]
+        },
+        {
+          "members": [
+            1049
+          ],
+          "roots": [
+            1049
+          ]
+        },
+        {
+          "members": [
+            1051
+          ],
+          "roots": [
+            1051
+          ]
+        },
+        {
+          "members": [
+            1055
+          ],
+          "roots": [
+            1055
+          ]
+        },
+        {
+          "members": [
+            1059
+          ],
+          "roots": [
+            1059
+          ]
+        },
+        {
+          "members": [
+            1061
+          ],
+          "roots": [
+            1061
+          ]
+        },
+        {
+          "members": [
+            1063
+          ],
+          "roots": [
+            1063
+          ]
+        },
+        {
+          "members": [
+            1069
+          ],
+          "roots": [
+            1069
+          ]
+        },
+        {
+          "members": [
+            1073
+          ],
+          "roots": [
+            1073
+          ]
+        },
+        {
+          "members": [
+            1075
+          ],
+          "roots": [
+            1075
+          ]
+        },
+        {
+          "members": [
+            1079
+          ],
+          "roots": [
+            1079
+          ]
+        },
+        {
+          "members": [
+            1083
+          ],
+          "roots": [
+            1083
+          ]
+        },
+        {
+          "members": [
+            1087
+          ],
+          "roots": [
+            1087
+          ]
+        },
+        {
+          "members": [
+            1091
+          ],
+          "roots": [
+            1091
+          ]
+        },
+        {
+          "members": [
+            1095
+          ],
+          "roots": [
+            1095
+          ]
+        },
+        {
+          "members": [
+            1097
+          ],
+          "roots": [
+            1097
+          ]
+        },
+        {
+          "members": [
+            1101
+          ],
+          "roots": [
+            1101
+          ]
+        },
+        {
+          "members": [
+            1105
+          ],
+          "roots": [
+            1105
+          ]
+        },
+        {
+          "members": [
+            1109
+          ],
+          "roots": [
+            1109
+          ]
+        },
+        {
+          "members": [
+            1111
+          ],
+          "roots": [
+            1111
+          ]
+        },
+        {
+          "members": [
+            1115
+          ],
+          "roots": [
+            1115
+          ]
+        },
+        {
+          "members": [
+            1117
+          ],
+          "roots": [
+            1117
+          ]
+        },
+        {
+          "members": [
+            1119
+          ],
+          "roots": [
+            1119
+          ]
+        },
+        {
+          "members": [
+            1121
+          ],
+          "roots": [
+            1121
+          ]
+        },
+        {
+          "members": [
+            1129
+          ],
+          "roots": [
+            1129
+          ]
+        },
+        {
+          "members": [
+            1131
+          ],
+          "roots": [
+            1131
+          ]
+        },
+        {
+          "members": [
+            1133
+          ],
+          "roots": [
+            1133
+          ]
+        },
+        {
+          "members": [
+            1135
+          ],
+          "roots": [
+            1135
+          ]
+        },
+        {
+          "members": [
+            1137
+          ],
+          "roots": [
+            1137
+          ]
+        },
+        {
+          "members": [
+            1139
+          ],
+          "roots": [
+            1139
+          ]
+        },
+        {
+          "members": [
+            1147
+          ],
+          "roots": [
+            1147
+          ]
+        },
+        {
+          "members": [
+            1149
+          ],
+          "roots": [
+            1149
+          ]
+        },
+        {
+          "members": [
+            1151
+          ],
+          "roots": [
+            1151
+          ]
+        },
+        {
+          "members": [
+            1153
+          ],
+          "roots": [
+            1153
+          ]
+        },
+        {
+          "members": [
+            1163
+          ],
+          "roots": [
+            1163
+          ]
+        },
+        {
+          "members": [
+            1167
+          ],
+          "roots": [
+            1167
+          ]
+        },
+        {
+          "members": [
+            1171
+          ],
+          "roots": [
+            1171
+          ]
+        },
+        {
+          "members": [
+            1173
+          ],
+          "roots": [
+            1173
+          ]
+        },
+        {
+          "members": [
+            1175
+          ],
+          "roots": [
+            1175
+          ]
+        },
+        {
+          "members": [
+            1177
+          ],
+          "roots": [
+            1177
+          ]
+        },
+        {
+          "members": [
+            1181
+          ],
+          "roots": [
+            1181
+          ]
+        },
+        {
+          "members": [
+            1185
+          ],
+          "roots": [
+            1185
+          ]
+        },
+        {
+          "members": [
+            1187,
+            1199
+          ],
+          "roots": [
+            1187,
+            1199
+          ]
+        },
+        {
+          "members": [
+            1189
+          ],
+          "roots": [
+            1189
+          ]
+        },
+        {
+          "members": [
+            1191
+          ],
+          "roots": [
+            1191
+          ]
+        },
+        {
+          "members": [
+            1193
+          ],
+          "roots": [
+            1193
+          ]
+        },
+        {
+          "members": [
+            1203
+          ],
+          "roots": [
+            1203
+          ]
+        },
+        {
+          "members": [
+            1205
+          ],
+          "roots": [
+            1205
+          ]
+        },
+        {
+          "members": [
+            1207
+          ],
+          "roots": [
+            1207
+          ]
+        },
+        {
+          "members": [
+            1209
+          ],
+          "roots": [
+            1209
+          ]
+        },
+        {
+          "members": [
+            1213
+          ],
+          "roots": [
+            1213
+          ]
+        },
+        {
+          "members": [
+            1217
+          ],
+          "roots": [
+            1217
+          ]
+        },
+        {
+          "members": [
+            1219
+          ],
+          "roots": [
+            1219
+          ]
+        },
+        {
+          "members": [
+            1221
+          ],
+          "roots": [
+            1221
+          ]
+        },
+        {
+          "members": [
+            1223
+          ],
+          "roots": [
+            1223
+          ]
+        }
+      ],
+      "multi_root_cosets": [
+        {
+          "members": [
+            1,
+            9,
+            81,
+            463,
+            729
+          ],
+          "roots": [
+            1,
+            463
+          ]
+        },
+        {
+          "members": [
+            3,
+            27,
+            243,
+            797
+          ],
+          "roots": [
+            3,
+            797
+          ]
+        },
+        {
+          "members": [
+            29,
+            239,
+            261,
+            1103
+          ],
+          "roots": [
+            29,
+            239,
+            1103
+          ]
+        },
+        {
+          "members": [
+            37,
+            333,
+            1065
+          ],
+          "roots": [
+            37,
+            1065
+          ]
+        },
+        {
+          "members": [
+            41,
+            61,
+            369,
+            549
+          ],
+          "roots": [
+            41,
+            61
+          ]
+        },
+        {
+          "members": [
+            47,
+            423,
+            699
+          ],
+          "roots": [
+            47,
+            699
+          ]
+        },
+        {
+          "members": [
+            53,
+            477,
+            557,
+            589
+          ],
+          "roots": [
+            53,
+            557,
+            589
+          ]
+        },
+        {
+          "members": [
+            65,
+            585,
+            597
+          ],
+          "roots": [
+            65,
+            597
+          ]
+        },
+        {
+          "members": [
+            67,
+            529,
+            603
+          ],
+          "roots": [
+            67,
+            529
+          ]
+        },
+        {
+          "members": [
+            83,
+            747,
+            1081
+          ],
+          "roots": [
+            83,
+            1081
+          ]
+        },
+        {
+          "members": [
+            87,
+            717,
+            783
+          ],
+          "roots": [
+            87,
+            717
+          ]
+        },
+        {
+          "members": [
+            111,
+            355,
+            999
+          ],
+          "roots": [
+            111,
+            355
+          ]
+        },
+        {
+          "members": [
+            123,
+            183,
+            1107
+          ],
+          "roots": [
+            123,
+            183
+          ]
+        },
+        {
+          "members": [
+            129,
+            1067,
+            1161
+          ],
+          "roots": [
+            129,
+            1067
+          ]
+        },
+        {
+          "members": [
+            141,
+            233
+          ],
+          "roots": [
+            141,
+            233
+          ]
+        },
+        {
+          "members": [
+            143,
+            755,
+            1011
+          ],
+          "roots": [
+            143,
+            755,
+            1011
+          ]
+        },
+        {
+          "members": [
+            145,
+            1195
+          ],
+          "roots": [
+            145,
+            1195
+          ]
+        },
+        {
+          "members": [
+            187,
+            461
+          ],
+          "roots": [
+            187,
+            461
+          ]
+        },
+        {
+          "members": [
+            193,
+            1145
+          ],
+          "roots": [
+            193,
+            1145
+          ]
+        },
+        {
+          "members": [
+            195,
+            199
+          ],
+          "roots": [
+            195,
+            199
+          ]
+        },
+        {
+          "members": [
+            205,
+            305
+          ],
+          "roots": [
+            205,
+            305
+          ]
+        },
+        {
+          "members": [
+            213,
+            503
+          ],
+          "roots": [
+            213,
+            503
+          ]
+        },
+        {
+          "members": [
+            229,
+            1123
+          ],
+          "roots": [
+            229,
+            1123
+          ]
+        },
+        {
+          "members": [
+            337,
+            429
+          ],
+          "roots": [
+            337,
+            429
+          ]
+        },
+        {
+          "members": [
+            393,
+            505
+          ],
+          "roots": [
+            393,
+            505
+          ]
+        },
+        {
+          "members": [
+            449,
+            697,
+            1037
+          ],
+          "roots": [
+            449,
+            697,
+            1037
+          ]
+        },
+        {
+          "members": [
+            451,
+            671
+          ],
+          "roots": [
+            451,
+            671
+          ]
+        },
+        {
+          "members": [
+            485,
+            641
+          ],
+          "roots": [
+            485,
+            641
+          ]
+        },
+        {
+          "members": [
+            501,
+            1157
+          ],
+          "roots": [
+            501,
+            1157
+          ]
+        },
+        {
+          "members": [
+            517,
+            839
+          ],
+          "roots": [
+            517,
+            839
+          ]
+        },
+        {
+          "members": [
+            523,
+            1021
+          ],
+          "roots": [
+            523,
+            1021
+          ]
+        },
+        {
+          "members": [
+            533,
+            793
+          ],
+          "roots": [
+            533,
+            793
+          ]
+        },
+        {
+          "members": [
+            535,
+            789
+          ],
+          "roots": [
+            535,
+            789
+          ]
+        },
+        {
+          "members": [
+            563,
+            1077
+          ],
+          "roots": [
+            563,
+            1077
+          ]
+        },
+        {
+          "members": [
+            601,
+            643,
+            773
+          ],
+          "roots": [
+            601,
+            643,
+            773
+          ]
+        },
+        {
+          "members": [
+            615,
+            915
+          ],
+          "roots": [
+            615,
+            915
+          ]
+        },
+        {
+          "members": [
+            627,
+            1093,
+            1201
+          ],
+          "roots": [
+            627,
+            1093,
+            1201
+          ]
+        },
+        {
+          "members": [
+            677,
+            741
+          ],
+          "roots": [
+            677,
+            741
+          ]
+        },
+        {
+          "members": [
+            705,
+            1165
+          ],
+          "roots": [
+            705,
+            1165
+          ]
+        },
+        {
+          "members": [
+            737,
+            751
+          ],
+          "roots": [
+            737,
+            751
+          ]
+        },
+        {
+          "members": [
+            779,
+            1159
+          ],
+          "roots": [
+            779,
+            1159
+          ]
+        },
+        {
+          "members": [
+            809,
+            1009
+          ],
+          "roots": [
+            809,
+            1009
+          ]
+        },
+        {
+          "members": [
+            841,
+            961
+          ],
+          "roots": [
+            841,
+            961
+          ]
+        },
+        {
+          "members": [
+            975,
+            995
+          ],
+          "roots": [
+            975,
+            995
+          ]
+        },
+        {
+          "members": [
+            1187,
+            1199
+          ],
+          "roots": [
+            1187,
+            1199
+          ]
+        }
+      ],
+      "violating_two_root_cap_cosets": [
+        {
+          "members": [
+            29,
+            239,
+            261,
+            1103
+          ],
+          "roots": [
+            29,
+            239,
+            1103
+          ]
+        },
+        {
+          "members": [
+            53,
+            477,
+            557,
+            589
+          ],
+          "roots": [
+            53,
+            557,
+            589
+          ]
+        },
+        {
+          "members": [
+            143,
+            755,
+            1011
+          ],
+          "roots": [
+            143,
+            755,
+            1011
+          ]
+        },
+        {
+          "members": [
+            449,
+            697,
+            1037
+          ],
+          "roots": [
+            449,
+            697,
+            1037
+          ]
+        },
+        {
+          "members": [
+            601,
+            643,
+            773
+          ],
+          "roots": [
+            601,
+            643,
+            773
+          ]
+        },
+        {
+          "members": [
+            627,
+            1093,
+            1201
+          ],
+          "roots": [
+            627,
+            1093,
+            1201
+          ]
+        }
+      ]
+    }
+  ]
+}
