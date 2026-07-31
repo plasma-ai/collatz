@@ -18,8 +18,9 @@ desc: |
   independent construction: the firing condition
   2^K + 2 <= Phi(p_w(K)) with its exclusion law, the greedy-witness
   kill, the O(q^4) factor bound, the theta-bracket middle row dead
-  below theta* = (sqrt(13)-3)/2, and the cap law fencing the
-  positive-entropy residual. Tier 0.
+  below theta* = (sqrt(13)-3)/2, and the corrected cap law --
+  eventual finite localization only, not a post-FLOOR residual
+  fence. Tier 0.
 tags: []
 sources: []
 status: open
@@ -54,13 +55,20 @@ independent fresh-context seats and an audit re-derivation (four
 implementations total), which is chain hygiene, not a tier. The cited
 rows are consumed at their live `math/lemmas.md` standing.
 
-**Reconciliation note (discharged).** The fold landed at 4.11: the
-root front's independent 1.12 filing lives whole in the demand-law
-flank section below, at its stated rungs, its evidence at
-[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|evidence/demand_law_flank/]];
-the former
+**Reconciliation note (discharged by the fold).** The root front's
+independent filing formerly at
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]]
-entry is a link-target stub.
+lives whole in the demand-law flank section below, at its stated
+rungs, its evidence at
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|evidence/demand_law_flank/]];
+that entry is now a link-target stub. The flank's CAP comparison is
+the corrected cap law: under memberwise exponential complexity and
+exponential height it excludes a collision only for all sufficiently
+large `K` — eventual finite localization, **not** a categorical
+positive-entropy residual fence; family cardinality supplies no
+memberwise complexity bound. Neither page may infer from CAP that
+every refinement misses the residual; the adaptive pointwise
+nonavoidance obligation below remains open.
 
 ## Conventions
 
@@ -318,7 +326,7 @@ Caveats that travel with it:
   H2/occupancy leg is filed family-wide as **measurement**
   (`V_j <= 47` at `N = 600`,
   [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]])
-  (clause re-scoped at the 4.11 adjudication — the <= 47 cap is
+  (clause re-scoped at adjudication — the <= 47 cap is
   refuted, exact maximum 48 at that horizon; see that page's
   verification record);
 - it does **not** pass the
@@ -369,11 +377,10 @@ Caveats that travel with it:
    depth-word census to length 22 find only the constant control
    (finite evidence only).
 
-## The demand-law flank (folded from the root front's independent construction, 4.11)
+## The demand-law flank (folded from the root front's independent construction)
 
-The root front filed this construction on this ladder in its 1.12
-wave, built independently from the demand-law side (radio steer of
-record: message 6BC8EFC5); it is folded here whole, at its stated
+The root front filed this construction on this ladder independently
+from the demand-law side; it is folded here whole, at its stated
 rungs. Evidence:
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|evidence/demand_law_flank/]]
 — three exact-integer drivers (`main.py`, `middle_row_checks.py`,
@@ -388,18 +395,20 @@ range; the trichotomy reading is **prose judgment**, labelled where it
 appears. No tier is asserted; nothing here has been through an
 independent pass.
 
-**Reconciliation with (D): agreement at the corollary, not equivalence
-as stated — open reconciliation item.** The cap law below and the
-interface identity (D) above meet at one corollary — no refinement of
-this mechanism reaches the post-FLOOR positive-entropy residual,
-because the input it needs is priced at the kill itself — but they are
-not equivalent as stated, and neither implies the other. (D) is a
+**Reconciliation with (D): agreement in aim, not equivalence as
+stated — open reconciliation item.** The cap law below and the
+interface identity (D) above aim at the same post-FLOOR residual, but
+they do not meet at the once-claimed corollary: the corrected cap law
+yields only eventual finite localization (`K ≥ K_0`), so "no
+refinement of this mechanism reaches the post-FLOOR positive-entropy
+residual" is withdrawn. They are not equivalent as stated, and
+neither implies the other. (D) is a
 two-way pricing on the corner hypothesis class: the transfer's
 hypothesis, the anchored floor `F_N → ∞`, is *equivalent* to the kill,
 consuming the transfer identity and carry convergence and mentioning
 no complexity. The cap law is a one-way voiding on a growth-defined
-class: exponential envelope plus exponential complexity make the
-firing condition fail at every `K`, consuming
+class: memberwise exponential envelope plus memberwise exponential
+complexity make the firing condition fail for all `K ≥ K_0`, consuming
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]'s
 entropy count and the residual's linear `ρ`-drift, and mentioning no
 cylinder representative. The collision's own hypothesis is not its
@@ -408,10 +417,11 @@ never conversely — so "this mechanism's hypothesis is its conclusion"
 describes (D) alone, while the cap law's side is hypothesis-voiding,
 not hypothesis-pricing. Where they compose: a corner word on which the
 collision fires has `r̄_N → ∞`, so the collision is one engine
-supplying (D)'s floor; the cap law bounds where that engine runs; (D)
-prices every such engine at the kill. Open item: the discharged
-standing note read the two as one statement seen from two sides; as
-stated they are two statements with a shared corollary, and no bridge
+supplying (D)'s floor; the cap law localizes where that engine runs
+(to `K < K_0` under memberwise hypotheses); (D)
+prices every such engine at the kill. Open item: an older standing
+note read the two as one statement seen from two sides; as stated
+they are two statements aimed at the same residual, and no bridge
 deriving either from the other is filed on either side.
 
 Flank conventions: `T(x) = (3x+1)/2` at odd `x`, `x/2` at even. `w` is
@@ -594,24 +604,42 @@ because a lower target is crossed sooner. The non-uniformity is in the
 contradiction is exponential against polynomial — but the transfer's `S`
 constant is unbounded on the family, so no statement here is uniform in `c`.
 
-### The cap law: this mechanism cannot reach the residual
+### Corrected cap law: eventual finite localization
 
-> **Cap law.** If `Φ(n) ≥ 2^{γn}` for some `γ > 0` and `p_w(K) ≥ 2^{hK}` for
-> some `h > 0`, then `Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K + 2` for every `K ≥ 1`:
-> the firing condition never fires.
+> **Cap law (corrected).** If `Φ(n) ≥ 2^{γn}` and
+> `p_w(K) ≥ 2^{hK}` for fixed memberwise constants `γ,h > 0`, then there is
+> `K_0 = K_0(γ,h)` such that
+> ```
+> Φ(p_w(K)) ≥ 2^{γ 2^{hK}} > 2^K + 2       for every K ≥ K_0.
+> ```
 
-By
+*Proof.* Choose `K_0` with
+`γ2^{hK_0} > K_0+1` and
+`2^h ≥ (K_0+2)/(K_0+1)`. The latter ratio decreases, so induction gives
+`γ2^{hK} > K+1` for all `K ≥ K_0`; exponentiation gives the displayed
+inequality. ∎
+
+This is **eventual**, not an every-`K` statement. For the discarded
+quantifier take `h=1`, `γ=1/4`, `p_w(K)=2^K`, and
+`Φ(n)=2^{1+n/4}`. At `K=1`, fourth powers give
+`Φ(p_w(1))^4=64<256=(2^1+2)^4`, so the collision test fires. The simpler
+boundary `Φ(n)=2^n`, `γ=h=K=1`, gives equality `4=4`, also refuting the old
+strict inequality.
+
+Thus genuine memberwise exponential hypotheses reduce possible firing indices
+to the finite set `1 ≤ K < K_0`; they do not show that set empty. Nor can the
+finite-word cardinality statement in
 [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
-the post-FLOOR conjunction is realized by `2^{Ω(N)}` words of length `N`,
-including six independent pseudo-random schedules — positive entropy — and
-every member has linear `ρ`-drift, hence exponential height. Both hypotheses
-of the cap law hold there. **Consequently no sharpening of this transfer — no
-better complexity bound, no better band constant, no finite-depth refinement
-— can reach the post-FLOOR residual.** The mechanism's class boundary is
+be transported to each infinite member's subword complexity. Its period
+`(10)(110)^3` has seven ones in length eleven and hence positive drift
+`3^7>2^11`, but its memberwise complexity is at most eleven. The categorical
+post-FLOOR residual fence and the claim that no refinement can reach it are
+therefore withdrawn. The mechanism's class boundary is
 exactly the set of `(w, Φ)` admitting some `K` with `2^K + 2 > Φ(p_w(K))`.
-A boundary word is certified in the evidence: an aperiodic depth word with
-positive linear `ρ`-drift (exact: `3^{D_700} > 2^{D_700+700}`) and positive
-entropy, whose firing condition fails at every `K ≤ 25`.
+The evidence retains only a finite high-complexity prefix: it has positive
+finite-prefix drift and no firing at the tested `K < 24`. That is
+computational evidence, neither positive entropy nor an asymptotic boundary
+theorem.
 
 **Trichotomy (prose judgment).** `NT` forces `ρ_j → ∞`, so the corner grammar
 splits by the *rate*:
@@ -622,7 +650,9 @@ splits by the *rate*:
 | `j^θ`, `0 < θ < 1` | `2^{Θ(j^θ)}` | up to `≈ (K/γ)^{1/θ}` |
 | `Θ(j)` — the counting fence | `2^{Θ(j)}` | below slope `κ` only |
 
-The low row is now dead; the high row is untouchable here; the middle row is
+The low row is dead on the conditional fragments above; the high row
+receives only the corrected finite-localization statement when memberwise
+hypotheses are separately supplied; the middle row is
 charted on both ends in the next subsection — inhabited at every rate, and
 dead below the explicit boundary exponent `θ* = (√13−3)/2`.
 
@@ -855,8 +885,10 @@ shape the bracket-word literature (Adamczewski–Konieczny,
 arXiv:2203.10814) makes plausible but is **not** here checked to cover
 (the measured census exponent is a window-truncation artifact and
 supports no specific degree) — would kill the entire middle row. That named question, not a new mechanism, is the honest next
-target on this ladder; the high row stays untouchable by the cap law
-regardless. New in the extension (tier 0 throughout): the `θ`-family
+target on this ladder. The corrected cap law only localizes high-row
+firing to finitely many `K` under separate memberwise exponential
+hypotheses; it does not establish untouchability. New in the extension
+(tier 0 throughout): the `θ`-family
 construction, the exact-identity strip (no greedy induction needed),
 corner-conjunction membership at every rate, the kill below the explicit
 boundary `θ*`, and the exact-arithmetic generation method for
@@ -886,8 +918,8 @@ they bind digit counts of known integers across two bases, and `m_*` is a
 
 ### Scope of the flank
 
-Nothing here proves L528, G2′, or Collatz, and the cap law says why this
-mechanism cannot. No claim id is minted. No L596, L594, L577 or L568 clause
+Nothing here proves L528, G2′, or Collatz; the corrected cap law does not
+say that this mechanism cannot reach the residual. No claim id is minted. No L596, L594, L577 or L568 clause
 is consumed: the conclusion is absolute seed escape, strictly weaker than
 L568's windowed positive-proportion conclusion, and L568's own row records
 that its unwindowed form is false (witness `39/3 = 13` at offset 202742,

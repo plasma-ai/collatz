@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T19:39:54Z
+updated: 2026-07-30T23:09:05Z
 ---
 
 # memory
@@ -67,12 +67,12 @@ steward: post-repair re-verification of the 3.9 adjudication wave
 (L600 -> L601 -> L599 -> L428 statement-level repairs, spares
 L578/L579/L580 surface re-checks) + the undercut-clearance
 dictionary transcription lot + L614. Priced at PLAN 3.9 ($150).
-Status: SPAWNED + STARTED at COMMIT 3.10 (verify_repair_wave; freeze
-pin 751891a6 = the 3.10 iteration commit; seed verified on the full
-battery — steps diff vs canon = fills only, codex fence
-byte-identical, config read-back green, test.sh populated;
-commissioning radio 7069B892). Verdicts by radio; report grading at
-the returning MANAGE.
+Status: RETURNED + GRADED + RETIRED at MANAGE 3.11 (62.1 sign-off
+7A13BA62; report merged at 33874eeb; $31.13/$150; zero unmerged
+commits). Verdicts graded ACCEPTED: L600/L601/L599/L428
+refuted-as-stated; spares L578/L579/L580 refutation-failed —
+BOOKED proved|1 (L577 pattern, root countersign flagged). Repair
+queue = 3.12 REVIEW; unreached spares inherited by docket #7.
 
 [[verify_docket_7|verify_docket_7]]: The staged commissioning spec for this front's seventh pooled verify
 steward: post-repair re-verification of the docket-#5 repair wave

@@ -88,12 +88,15 @@ navigation, never standing.
    [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
    the prime-free generalisation and
    [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
-   design fence, stand REPAIRED IN PLACE at proved|0 after their
-   commissioned refutations, statement-strength hardened, with their
-   pooled independent verification at sea alongside
-   [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]]; the
-   residue purchase prices from the repaired rows, pending that
-   channel). Those rows' honesty clauses were never the exposure:
+   design fence, stand as RE-SCOPED tier-0 successors per pool4's
+   licensed repairs — the pooled verification returned
+   refuted-as-stated on narrow prose/provenance surfaces on all of
+   L573/L574/L575 and
+   [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]] while
+   every math core survived exact reproduction; the rows' roadmaps
+   carry the verdicts and the re-scope provenance, and the residue
+   purchase prices from the re-scoped rows at their provisional
+   standing). Those rows' honesty clauses were never the exposure:
    every pattern-family exclusion subtracts zero of the
    2999134612042387894158 live odd minima. The first instrument that
    DOES bite window integers is filed:
@@ -120,7 +123,25 @@ navigation, never standing.
    half's surviving shapes are exactly: one more prime of Delta
    (threshold 3.33e8; sieve clean to 1e11) and mod-Delta
    integrality, which is therefore g1's posed residue
-   sub-problem. The second
+   sub-problem. The mod-Delta residue shape was DESIGNED at 2.11
+   (the signed residual-carry collider on
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|the
+   door's signed_residual_carry page]]: the design survived all four
+   pre-kill gates, first lemma at candidate proof) and its covering
+   mechanism is PRICED OUT at the door's bar, unconditionally for
+   interval closure (Lemma C + Lemma D on
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression|block_compression]]:
+   >= 2^67.09 leaves against the 2^64.44 census ceiling) and at the
+   already-booked census order for parity-cylinder closure. The
+   residue half's surviving shape is the full-modulus
+   exponential-congruence reformulation (92 blocks, 184 exponents in
+   (Z/Delta)^x with the cell relation u^K 2^{A-K} == 1; the
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
+   lead]]; m = 1 killed outright there by the size relation
+   1 < 2^{A-K} < Delta) — no covering statement, no fixed
+   conductor, therefore neither wall reaches it. The door's ranked
+   purchase branches (floor buy / census bracket) move up
+   accordingly against any further covering-mechanism construction. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
    computation owned by the operator, not this tree; L230 certifies
    the price both ways). A third purchase is priced by measurement:

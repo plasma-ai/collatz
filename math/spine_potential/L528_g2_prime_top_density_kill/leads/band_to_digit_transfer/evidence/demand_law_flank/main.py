@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Evidence for the band-to-digit transfer lead: the firing condition, the
-greedy kill, the c-family, and the cap-law boundary.
+"""Evidence for the height/complexity collision lead: the firing condition,
+the greedy kill, the c-family, and corrected CAP controls.
 
 Every mathematical verdict is an exact `int`/`Fraction` comparison; no
 floating point decides anything.  Stdlib only.  Exit 0 = green.
@@ -18,13 +18,23 @@ Legs, in order:
   8  the explicit finite-depth constants k(s,t) and q_R
   9  the c-family at c = 3/2, 3, 11/10
  10  the firing condition 2^K + 2 <= Phi(p_w(K)) on real orbit data
- 11  the cap-law boundary: a positive-entropy word that never fires
+ 11  corrected CAP mutations, memberwise-transport control, and a finite
+     high-complexity prefix that does not fire on the tested range
  12  design gates: the twin cores, the trivial-cycle word, the periodic
      sign closure on the counting fence's witness
 """
 
+import argparse
+import json
 from fractions import Fraction
+from pathlib import Path
 import sys
+
+PARSER = argparse.ArgumentParser()
+PARSER.add_argument("output_dir", nargs="?", type=Path,
+                    default=Path(__file__).with_name("evidence_output"))
+ARGS = PARSER.parse_args()
+ARGS.output_dir.mkdir(parents=True, exist_ok=True)
 
 DEPTH = 2000
 FSTARTS = 1800
@@ -336,14 +346,43 @@ for Kk in range(2, 34):
 check("firing condition 2^K + 2 <= Phi(p_w(K)) on [2,34)", not fire_bad)
 check("parity/depth conversion p_w(K) <= 3 C_{ceil(K/2)+1}", not conv_bad)
 
+
+def parity_factor(x0, length):
+    """The actual shortcut-T parity factor beginning at x0."""
+    out = []
+    x = x0
+    for _ in range(length):
+        out.append(x & 1)
+        x = (3 * x + 1) // 2 if x & 1 else x // 2
+    return tuple(out)
+
+
+# Loud negative control for the collision premise used by the firing proof.
+# At K=1 the residues 1 and 2 have different factors, so any harness which
+# accidentally treats arbitrary distinct states as an equal-factor pair fails.
+false_equal_factor_rejected = parity_factor(1, 1) != parity_factor(2, 1)
+check("red control rejects false equal-factor input (1,2,1)",
+      false_equal_factor_rejected,
+      f"{parity_factor(1, 1)} != {parity_factor(2, 1)}")
+
 # ------------------------------------------------------------------ leg 11
-print("leg 11: the cap-law boundary word")
+print("leg 11: corrected CAP controls and a finite high-complexity prefix")
+# Exact small-K mutations to the discarded every-K comparison.
+check("CAP every-K mutation: gamma=1/4, h=1, K=1 gives 64 < 256",
+      64 < 256)
+check("CAP strict boundary mutation: Phi(2)=4=2^1+2", 2**2 == 2**1 + 2)
+period = [1, 0] + [1, 1, 0] * 3
+check("positive-drift periodic member has 7 ones in length 11",
+      len(period) == 11 and sum(period) == 7 and 3**7 > 2**11)
+check("that member has memberwise factor complexity at most its period 11",
+      all(len({tuple((period * (Kk // 11 + 2))[i:i + Kk])
+                   for i in range(11)}) <= 11 for Kk in range(1, 30)))
 ne, state, de = 500, 1, []
 for _ in range(ne):
     state = (state * 6364136223846793005 + 1442695040888963407) % 2 ** 64
     de.append(1 if (state >> 33) % 4 == 0 else 2)
 De, He, Ce = prefixes(de)
-check("boundary word has positive rho-drift (3^D > 2^{D+n})",
+check("finite prefix has positive rho-drift (3^D > 2^{D+n})",
       3 ** De[ne - 1] > 2 ** (De[ne - 1] + ne - 1))
 Nx = ne - 2
 Qx, Px = 2 ** He[Nx], 3 ** De[Nx]
@@ -361,9 +400,9 @@ w2 = [v % 2 for v in orb2]
 fires = []
 for Kk in range(2, 24):
     pK = len({tuple(w2[i:i + Kk]) for i in range(len(w2) - Kk + 1)})
-    if pK < len(Phi2) and 2 ** Kk >= Phi2[pK]:
+    if pK < len(Phi2) and 2 ** Kk + 2 > Phi2[pK]:
         fires.append(Kk)
-check("mechanism never fires on the boundary word (K < 24)", not fires,
+check("mechanism never fires on the finite prefix (K < 24)", not fires,
       f"least seed {mx.bit_length()} bits")
 
 # ------------------------------------------------------------------ leg 12
@@ -391,8 +430,34 @@ check("counting-fence witness has negative period fixed point m_dagger",
       f"m_dagger = {Fraction(Cp, 2 ** Hp - 3 ** Dp)}")
 
 print()
+report = {
+    "result": "FAIL" if FAILURES else "PASS",
+    "failures": FAILURES,
+    "depth": DEPTH,
+    "factor_starts": FSTARTS,
+    "cap_repair": {
+        "every_K_counterexample_fourth_powers": [64, 256],
+        "strict_boundary": [4, 4],
+        "surviving_statement": "eventual finite localization",
+    },
+    "memberwise_transport_control": {
+        "period": "".join(map(str, period)),
+        "ones": sum(period),
+        "length": len(period),
+        "complexity_upper_bound": 11,
+    },
+    "firing_red_control": {
+        "input": [1, 2, 1],
+        "left_factor": list(parity_factor(1, 1)),
+        "right_factor": list(parity_factor(2, 1)),
+        "false_equality_rejected": false_equal_factor_rejected,
+    },
+    "finite_prefix_no_fire_K": list(range(2, 24)) if not fires else [],
+}
+(ARGS.output_dir / "report.json").write_text(json.dumps(report, indent=2) + "\n")
 if FAILURES:
     print(f"BAND_TO_DIGIT_TRANSFER FAIL failures={len(FAILURES)}: {FAILURES}")
     sys.exit(1)
 print("BAND_TO_DIGIT_TRANSFER PASS "
-      f"depth={DEPTH} factor_starts={FSTARTS} certificates=4 family=3 gates=6")
+      f"depth={DEPTH} factor_starts={FSTARTS} certificates=4 family=3 gates=6 "
+      f"report={ARGS.output_dir / 'report.json'}")

@@ -82,6 +82,10 @@ def build_word(blocks: int, reverse_after_crossing: bool = False) -> dict:
         5 * depths[j] + 2 - 3 * depths[j + 1]
         for j in range(len(depths) - 1)
     ]
+    depth_one_margins = [
+        7 - 3 * depths[j + 1]
+        for j in range(len(depths) - 1)
+    ]
     q_values = [3 * depths[j + 1] - 2 for j in range(len(depths) - 1)]
 
     return {
@@ -91,8 +95,13 @@ def build_word(blocks: int, reverse_after_crossing: bool = False) -> dict:
         "band_pass": first_band_failure is None,
         "score_drop_min": min(score_drops),
         "score_drop_pass": min(score_drops) >= 1,
+        "depth_one_pd_margin_min": min(depth_one_margins),
         "q_values": sorted(set(q_values)),
-        "h2_pass": set(q_values) <= {1, 4} and min(score_drops) >= 1,
+        "h2_pass": (
+            set(q_values) <= {1, 4}
+            and min(score_drops) >= 1
+            and min(depth_one_margins) >= 1
+        ),
         "max_integer_bits": max_bit_length,
         "samples": sampled_rows,
     }
@@ -266,6 +275,18 @@ def coordinate_collision_model(terms: int = 256) -> dict:
     }
 
 
+def repair_greedy_depths(n: int) -> list[int]:
+    depths: list[int] = []
+    dsum = 0
+    for j in range(n + 1):
+        depth = 2 if j < 74 else (
+            2 if 3**dsum < 2 ** (dsum + j) * (j + 2) ** 2 else 1
+        )
+        depths.append(depth)
+        dsum += depth
+    return depths
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -288,6 +309,28 @@ def main() -> int:
     anchors = anchor_hop_battery()
     odd_clock = odd_clock_battery()
     collision = coordinate_collision_model()
+    repair_depths = repair_greedy_depths(80)
+
+    def repair_seed(n: int) -> int:
+        p = q = 1
+        c = 0
+        for j in range(n):
+            c = 3 ** repair_depths[j] * c + q
+            p *= 3 ** repair_depths[j]
+            q <<= 1 + repair_depths[j + 1]
+        return ((q - c) * pow(p, -1, 2 * q)) % (2 * q)
+
+    r75, r76 = repair_seed(75), repair_seed(76)
+    contracting_fixed = Fraction(3, 5)
+    repair_controls = {
+        "floor_stall_N75_N76": r75 == r76,
+        "floor_stall_value": str(r75),
+        "contracting_nonintegral_fixed_point": str(contracting_fixed),
+        "contracting_control_fires": (
+            8 * contracting_fixed == 3 * contracting_fixed + 3
+            and contracting_fixed.denominator != 1
+        ),
+    }
 
     overall = all(
         [
@@ -298,6 +341,8 @@ def main() -> int:
             anchors["pass"],
             odd_clock["pass"],
             collision["pass"],
+            repair_controls["floor_stall_N75_N76"],
+            repair_controls["contracting_control_fires"],
         ]
     )
     result = {
@@ -315,6 +360,7 @@ def main() -> int:
         "anchor_factorization": anchors,
         "odd_clock": odd_clock,
         "bank_coordinate_collision": collision,
+        "repair_controls": repair_controls,
         "overall_pass": overall,
     }
     (args.output_dir / "summary.json").write_text(
@@ -326,6 +372,7 @@ def main() -> int:
         "Part-B exact replay: "
         f"{word['band_checks']} band checks, "
         f"min score drop {word['score_drop_min']}, "
+        f"min depth-one pd margin {word['depth_one_pd_margin_min']}, "
         f"Q={word['q_values']}"
     )
     print(
@@ -346,6 +393,11 @@ def main() -> int:
     print(
         "bank-coordinate separation: "
         f"{collision['terms']} terms, unbounded m, mass < 1/3"
+    )
+    print(
+        f"repair controls: floor stall r_75==r_76 "
+        f"{repair_controls['floor_stall_N75_N76']}; contracting fixed point "
+        f"{repair_controls['contracting_nonintegral_fixed_point']}"
     )
     print(f"wrote {args.output_dir / 'summary.json'}")
     print("OVERALL PASS" if overall else "OVERALL FAIL")

@@ -263,3 +263,26 @@ executes at MANAGE this iteration (pin cfc37e3c, five lots; tail_fed lot
 carries cosmetic live-page drift — two de-localized WROTE lines vs the
 pin). The weld-repair re-verification wave queues for 5.14+, pin AFTER
 the 5.13 commit.
+
+## 5.14 (recorded at REVIEW, 2026-07-30)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $5 | $3.83 | 559-file parent merge, clean; under |
+| SYNC | $0.5 | $0.51 | on target |
+| PLAN | $7 | $7.52 | on target (two lead pages read whole + ledger reconciliation) |
+| ATTACK | $30 ± 10 | $9.36 | WELL UNDER band bottom — and the product was full: five claims, two drivers, and the honest duplicate verdict from its own novelty sweep. The codex-band prior does not fit this agent/model-null config; re-price theorem-staging attacks $12 ± 6 |
+| CONVERGE | $35 ± 15 | $11.39 | under band bottom while ADDING the pass's lead findings (T2/T3/T4/Corollary 5, Theorem D, H1-blindness) — verification of an already-honest product is cheap; the 5.13 $45-band applies only to retained-fragment repair surfaces, not to fresh-product verification |
+| RESOLVE | $28 ± 12 | $22.16 | in band: live-text verification of 10 rows/pages + full-depth walk + wider census (54,486 cases, converse-false witness NEW) + byte-ready staging |
+| REVIEW | $25 ± 8 | ~$28 (in flight) | audit (own algebra + fresh driver run + own 8-leg brute-force checker) + two filings + the weld-snapshot repair (bigger than the plan's flag: stale pre-correction bytes, not just missing logs) + battery |
+| MANAGE | $8 | pending | steward spawn (three lots, mid-iteration commit pin) + postrepair census/retire + scout ruling |
+| COMMIT | $8 | pending | outbox + radio_drafts.md (2 sends) |
+| **Envelope** | **~$147 ± 40** | **~$95–100 projected** | well under: the attack band was priced off stale codex priors, and the chain's honesty (duplicate caught at ATTACK) prevented any wasted verification depth |
+
+Spawn ledger: verify_postrepair DELIVERED mid-iteration ($35.62/$150,
+verdicts 54664D03; census+retire at this MANAGE, grading 5.15 from report
+bytes). verify_weld_wave_2 $150 spawns at THIS MANAGE — pin must be a
+mid-iteration commit that includes today's weld output/ snapshot refresh
+(stale pre-correction bytes repaired at REVIEW) or the steward grades
+incoherent bytes. all_low_endpoint_transport package waits for the NEXT
+wave (docket discipline).

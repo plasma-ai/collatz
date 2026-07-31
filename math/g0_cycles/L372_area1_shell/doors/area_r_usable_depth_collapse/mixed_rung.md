@@ -380,8 +380,18 @@ conventions are stated separately:
    \(2(q-2)\) formal configurations; rotations are not multiplied in.
 
 The evidence lives in `evidence/mixed_rung/`, four independent exact
-programs (stdlib only, deterministic; each exits 0 iff all its checks
-pass):
+programs (stdlib only, deterministic). Exit contract, repaired per
+pool4 lot 6 (`.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`,
+which exhibited the archived per-site checker exiting 0 under a
+mutation creating 104 analytic size failures): `census.py`,
+`independent_audit.py`, and `kill_tests.py` exit 0 iff all their
+checks pass; `per_site_certificate.py` exits 0 iff its failure set
+equals EXACTLY the certified baseline — the five base-level size
+failures named in section 3, nothing else — so any analytic-level
+failure, any witness failure, and any deviation at the base levels
+flips it to exit 1 (fresh runs of all four recorded green at 2.11
+REVIEW; `kill_tests.py` in its tracked-layout mode
+`--proof ../../mixed_rung.md`):
 
 - `census.py` independently certifies the continued-fraction prefix by
   integer power comparisons, constructs the standard words, enumerates

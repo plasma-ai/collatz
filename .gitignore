@@ -249,3 +249,10 @@ __marimo__/
 # Regenerate-on-demand evidence artifacts (declared on their evidence pages)
 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv
 math/g1_tower/L610_two_run_hop_ceiling/evidence/output/
+# Evidence-driver run outputs are regenerate-on-demand fleet-wide (the
+# 25.4 settlement / g0 2.10 standing rule): drivers write output trees
+# beside themselves, and battery runs must never sweep them into wiki
+# link rows or commits. Already-tracked outputs stay tracked; an
+# intentional new committed output uses `git add -f`.
+**/evidence/output/
+**/evidence/aggregate_output/

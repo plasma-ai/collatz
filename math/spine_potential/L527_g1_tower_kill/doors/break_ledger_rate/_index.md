@@ -1681,3 +1681,43 @@ unread digits, never window accounting.
 **Fence.** A coordinate is an aim, not progress: this block bounds
 nothing, reduces nothing, and asserts no tier. It fixes the currency
 in which the door's demand law must ultimately be paid.
+
+## The bar, sharpened by the firing boundary (tier 0, author-recorded)
+
+The collision instrument's reach on the supply class is measured
+exactly (the
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]
+lead, tier-0 candidate): it proves TIF\* on every rigid greedy word at
+every height row `θ ∈ (0, 1]`, and it is defeated by positive-entropy
+words at every height row (`sup_K Θ_w < ∞` on explicit witnesses, tail
+closed). Consequences for this door's missing object — the
+divergent-side rate law — judged against the fixed bar above, which
+stands unchanged:
+
+1. **The rate law cannot lean on height anywhere.** Height decides
+   nothing in either direction on the block-family terrain:
+   capped-complexity words die even at exponential height; entropy
+   words survive even as the height exponent tends to 0.
+2. **The surviving bar shape acquires an address: entropy-side
+   integrality.** The surviving residual of the collision instrument is
+   exactly the positive-entropy stratum of `DIV* ∧ H1` — at every row.
+   So a candidate in the shape clause 1's verdict left standing (the
+   per-orbit ineffective quantifier, or an instrument consuming the
+   infinite tail) must couple the bank/record currencies to the
+   plus-lane residues (`R_N`) ON WORDS OF POSITIVE ENTROPY, where the
+   exact-cylinder growth (`R_512`-type obstructions) is the live enemy,
+   not the envelope.
+3. **What would clear the bar** (unchanged in kind, sharpened in
+   scope): a tail-sensitive law forcing infinitely many nonzero
+   plus-lane lift bits from the infinite high-clearance bank tail,
+   stated so that it survives the free-filler witnesses — which have
+   the SAME clearance ladder, the SAME pd structure, the SAME bank
+   profile as the killed rigid words; entropy is the ONLY axis
+   separating them from proved-TIF\* words.
+
+Point 3's final clause is the sharpest current statement of why this
+door is rank 1: the wall witnesses and the killed family are
+indistinguishable in every currency this area currently owns
+(clearance, depth floor, gap, bank growth, record drop) and differ only
+in subword entropy — so any rate law that ignores entropy is already
+refuted by the pair.

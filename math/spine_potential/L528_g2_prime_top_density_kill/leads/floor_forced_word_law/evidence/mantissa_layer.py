@@ -368,12 +368,14 @@ def section_h(period_limit: int) -> dict[str, object]:
                 assert c % 2 == 1                     # carry odd
                 assert (1 << h) != 3 ** d             # no critical case
                 fixed = Fraction(c, (1 << h) - 3 ** d)
+                integral = fixed.denominator == 1
                 if 3 ** d > (1 << h):
                     assert fixed < 0
                     expanding_killed += 1
                 else:
                     assert fixed > 0
-                    contracting_cycles += 1
+                    if integral:
+                        contracting_cycles += 1
                 # the 2-adic forcing: cylinder residues converge to `fixed`
                 reps = []
                 for k in (1, 2, 3, 6):
@@ -391,6 +393,7 @@ def section_h(period_limit: int) -> dict[str, object]:
                     rows.append({"depths": depths, "gaps": gaps,
                                  "H": h, "D": d, "C": c,
                                  "fixed_point": str(fixed),
+                                 "integral": integral,
                                  "expanding": 3 ** d > (1 << h)})
     # the constant corner word is the p=1 expanding instance
     h, d, c = carry([2, 2], [1])
@@ -402,10 +405,16 @@ def section_h(period_limit: int) -> dict[str, object]:
     assert f1 == 1
     ds1, gs1 = word_of(1, 1, 4)
     assert ds1 == [1] * 5 and gs1 == [1] * 4      # x=1 is the trivial cycle
+    # Mutation control: contracting does not imply integral.  This period has
+    # 8m' = 3m + 3 and positive rational fixed point 3/5.
+    hn, dn, cn = carry([1, 1], [2])
+    nonintegral = Fraction(cn, (1 << hn) - 3 ** dn)
+    assert (hn, dn, cn, nonintegral) == (3, 1, 3, Fraction(3, 5))
     return {
         "periodic_words_tested": tested,
         "expanding_words_killed": expanding_killed,
-        "contracting_words_are_cycles": contracting_cycles,
+        "contracting_integral_cycles": contracting_cycles,
+        "contracting_nonintegral_control": str(nonintegral),
         "sample": rows,
         "constant_corner_is_p1_expanding": True,
         "trivial_cycle_word": "d=1,g=1 repeated, m=1, x=1",
@@ -445,7 +454,7 @@ def section_i(check_len: int, count_len: int, count_bound: int) -> dict[str, obj
         "count_len": count_len,
         "odd_x0_below": count_bound,
         "observed_corner_prefix_seeds": observed,
-        "bound": float(bound),
+        "bound_fraction": [bound.numerator, bound.denominator],
         "exponent": "corner seeds below M number at most 2 M^(1/2.41504) = 2 M^0.41407",
     }
 
@@ -614,10 +623,13 @@ def main() -> None:
         f"{report['G_endpoint_coset']['rows'][-1]['3^D_bits']}",
         f"H  periodic words tested {report['H_periodic_words']['periodic_words_tested']}: "
         f"expanding killed {report['H_periodic_words']['expanding_words_killed']}, "
-        f"contracting are cycles {report['H_periodic_words']['contracting_words_are_cycles']}",
+        f"contracting integral cycles {report['H_periodic_words']['contracting_integral_cycles']}; "
+        f"nonintegral control {report['H_periodic_words']['contracting_nonintegral_control']}",
         f"I  seed identity 2(3/8)^N verified to N=8; corner seeds below M are "
         f"O(M^0.4141); observed {report['I_seed_counting']['observed_corner_prefix_seeds']} "
-        f"<= bound {report['I_seed_counting']['bound']:.1f}",
+        f"<= exact bound "
+        f"{report['I_seed_counting']['bound_fraction'][0]}/"
+        f"{report['I_seed_counting']['bound_fraction'][1]}",
         "J  rationality kill: REFUTED (m_* rational does not force periodicity)",
         f"K  sign mutations fired per word: "
         f"{report['K_sign_mutation']['sign_mutations_fired']}",

@@ -316,3 +316,13 @@ only — no positional or finite-window instrument may consume this route
 `m' ≥ minrep((2^g − 1)·2^{−(g+d')} mod 3^d)` with its `ρ = √(log2 3)`
 shell boundary (link 6) is adopted as an instrument-shelf entry;
 consumption is gated on this route's rank.
+
+**ADOPTED (owner's pass) — the sharpened ladder.** The closed-form lift
+recurrence (the affine increment law — THEOREM U at address level), the
+deficit dichotomy (super-ceiling deficit is exact integer borrowing,
+unbankable), and the chain-lift pruning stand as filed at their stated
+rungs. The route's open sub-problem is now exactly the single-branch
+exit problem in steering-capacity form — a uniform contraction/exit
+estimate for the one surviving high-deficit branch per window, or an
+aiming-witness refutation — spawn-sized, held at the owner's pen for
+commissioning decisions.

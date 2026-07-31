@@ -183,9 +183,12 @@ PACED at `--sleep` 45m with step-timeouts at the ~2h manager-rank ceiling
 (both terms verbatim in the seed — sponsor-ruled), workflow skill staged
 into its seed before start, seat-holding law (foreground holds the seat),
 search-hygiene fence, leaf lockdown 0/0/0. Tranche: a whole number of
-fully priced iterations from your own cap — 6 iterations at the measured
-$78 price ($468) is the opening arm; retune cadence and width (5–10) per
-its telemetry at each renewal. Its survey buys ONLY the non-anchored
+fully priced iterations from your own cap — the SPONSOR'S FIGURE is $700
+(nine iterations at the measured $78 price, rounded to the sponsor's
+stated arm; captain's correction of record, root radio D224DF2A/5E24D44C
+— an earlier draft of this seed said $468, which is superseded); retune
+cadence and width (5–10) per its telemetry at each renewal, and never
+re-arm this lane's parent below its $4,000 cap. Its survey buys ONLY the non-anchored
 bodies per CV1 above. Its filing pen follows the scout canon: leads and
 sketch-maps onto the ladders, your REVIEW adopts or grades.
 
@@ -206,9 +209,14 @@ building; the ledger row always wins; cite, never re-prove:
 
 - L315 (spine_potential, tier 2) — the kernel-certified decomposition the
   iff chain builds on.
-- L568 / L419 (g2_divergence, tier 0) — the windowed coset minimum and
-  its sibling reduction; the Zone II leads live on their ladders. L568 is
-  under root-commissioned audit now; consume the verdict when it files.
+- L568 (g2_divergence, tier 0) — the windowed coset minimum; the Zone II
+  leads live on its ladder. Root-commissioned audit RETURNED
+  REFUTED-AS-STATED (steward candidate verdict; root grading pending —
+  read the report from the merged tree before building on the row, and
+  treat the row as under repair at its owner's pen). L419 is REFUTED-AS-STATED
+  (refuted | 0, `_refutation.md` on its card — the live ledger row wins):
+  do not build on the row; its `leads/window_zone_localization` survives
+  on the ladder and Phase-1 work proceeds from the lead, not the row.
 - L260/L261 (wall, tier 2) — the separators any keyhole reading must
   price.
 - L601 (g1_tower, tier 0) — the tape bridge's G1-side form (Phase 2's

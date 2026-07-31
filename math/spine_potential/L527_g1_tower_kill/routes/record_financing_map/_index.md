@@ -128,7 +128,16 @@ their cited rows' tiers, and every unproved entry is a gap.
    the input site to the residue position of
    [[g1_tower/L381_u2_collar/_index|L381]]'s LEMMA-LOCK function against
    the minus-one coset at recurring absolute scales
-   ([[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]).
+   ([[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]);
+   (iii) **entropy-blindness** — the collision measurement
+   ([[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]])
+   exhibits word pairs identical in every currency this map prices
+   (clearance ladder, depth floor, gap, bank profile, record drop) of
+   which one side is proved-TIF* and the other defeats universal
+   exclusion — so an upper law reading only the owned record/financing
+   currencies cannot be the whole instrument: it must compose with
+   input that separates the pair (subword entropy, or the door's
+   entropy-side integrality bar).
    Candidate arithmetic teeth, in order of cheapness: the mod-8 gate
    composition (a finite computation); the freshness rows
    ([[g1_tower/L378_consecutive_germ_empty/_index|L378]],

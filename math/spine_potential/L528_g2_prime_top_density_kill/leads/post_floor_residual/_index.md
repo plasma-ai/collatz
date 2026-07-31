@@ -19,7 +19,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T11:25:00Z
-updated: 2026-07-30T22:02:45Z
+updated: 2026-07-31T02:01:22Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
@@ -286,21 +286,27 @@ SOME K. Any strengthening to "infinitely many K" (e.g. from
 unboundedness of (r_bar_N) across scales) is a separate one-line
 obligation, not carried here.
 
-**What the closure does NOT buy, on its face.** The transfer's cap law
-fences the kill direction: on positive-entropy words realized at
-positive exponential growth
-(the [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
-witness family inhabits exactly that class), Phi(p_w(K)) >= 2^{gamma
-2^{hK}} and the exclusion NEVER fires — so no sharpening of the
-transfer mechanism itself closes the residual. The closure is a
+**What the closure does NOT buy, on its face.** There is no categorical
+cap fence.  For one fixed word with the two *memberwise* lower bounds
+`Phi(n) >= 2^(gamma n)` and `p_w(K) >= 2^(hK)`, the corrected calculation
+gives `Phi(p_w(K)) > 2^K + 2` only for all sufficiently large `K`.
+Exclusion may still fire at one of the finitely many earlier indices,
+which is all the transfer asks.  Nor does exponential cardinality of the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
+witness family imply positive memberwise entropy for its members.  The
+former assertion that this family inhabits an honest residual beyond
+every refinement is therefore withdrawn.  The closure remains a
 reformulation lens: it converts PF-H2-minus into one named gap.
 
 > **G-W1 (the single named gap).** A per-orbit entropy floor for
 > exponential-growth H2 enemies: on the R side alone, force every
 > residual enemy's envelope/complexity pair (Phi, p_w) into the firing
-> region at some K. The Z_2 side carries no obligation (the cylinder
-> bijection is exact — the demand-law lane closure); the R side is
-> where the whole residual now sits.
+> region at some finite K.  An asymptotic entropy lower bound by itself
+> localizes the search but does not supply this index; memberwise
+> complexity control must be paired with a finite-prefix check or with
+> positional/H2 data.  The Z_2 side carries no obligation (the cylinder
+> bijection is exact — the demand-law lane closure); the R side is where
+> the whole residual now sits.
 
 **Positionality contact (pre-registered for this card's grading).**
 The requirement list above ("What any proof must do", item 2) demands
