@@ -2172,3 +2172,27 @@ super-critical definition sharpened to the limsup form.
    the cheap-re-audit intent is DISCHARGED by this check — no steward.
    L393(a)+(b) fidelity standing: transcription-repaired, kernel-next
    (audit ceiling unchanged — no third audit priced).
+
+**Fingerprint addendum (computed last, after all writes and the
+mid-iteration commit).** The filing wave is COMMITTED at
+`7840f2ce30cbd07cdf88029c005e29590e612c18` (the pin MANAGE uses for the
+two fidelity stewards, the docket #5 steward, and the door crew); the
+gate battery ran green end-to-end before it (`gate battery: all green`,
+exit 0 — full touched-leg pass post-wave, ~30 min; lint.sh clean;
+memory wiki lint clean). Audited-state token over the post-commit
+surface: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-surface
+token — tracked diff empty, no untracked project files; the commit hash
+above pins the claim-bearing content). Battery-churn note: tschakaloff
+probe jsons churn only elapsed_seconds; wave_minima probe_output and
+escape_time main.out are battery-generated files that rode this commit
+(benign; owners' durable fix flagged in orchestration). Exact command
+run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

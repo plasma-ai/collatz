@@ -838,70 +838,61 @@ deferral with reason (8A4F7957); captain ack + window headlines
 (947DA2F1); 717 unsaved (crash contingency moot); 50% judgments RUN on
 g0 and g1 (both: decomposition right, no re-form, no extension).
 
-**OPEN — MANAGE queue of record (current window):**
+**MANAGE queue: EXECUTED (this window's record; radios by uuid).**
+Spawn wave, all spawn_check exit-0 (the hygiene order 4C5E987F is BINDING
+and executed — sealed-verifier fence verbatim in every steward seed,
+byte-identical seed blocks, batteries populated, 0/0/0 lockdowns):
+**verify_l683_fidelity** ($150, pin 7840f2ce, L582-pattern, L683's tier-2
+leg), **verify_l601_fidelity2** ($150, same pin, port's tier-2 unblock —
+fresh-context re-walk, prior report sealed away), **verify_fence_regrade**
+($150, repair-regrade of the two repaired fence-chain surfaces — the
+"docket #5 staged" note resolved: verify_fence_chain WAS docket #5's
+first cycle, this is the post-repair regrade), and the sponsor-armed
+**door_digit_forcing** crew ($3,000, crew-manager, max-descendants 10,
+inherited nine-step profile with correct attack-chain pins, door page
+verified open-with-bar at the pin BEFORE start; first steer sent —
+9C2C5C2D). Kernel: Phase-2 ruled option (b), cap 1,500 → 2,000 on config
+(EB00ABFE, with the display-gate already-fixed correction and the
+manifest-fingerprint rider — the delta-unfolded fingerprint repair is the
+kernel lane's, two tier-2 claims exposed until it lands). Ids: port
+completed to six (L693–L695, FC6FC3D8); g1 confirmed already-granted via
+B24A5E72 (4AAECB80 item D); L696–L792 held at root. Scout 24.17 triaged
+whole (B87B5779): unified_pin_lemma + m_transport_lemma +
+complexity_amplification_floor → the door crew;
+transposed_krvz_window_m2 with event-page notes → g1;
+window_floor_strip_kill + board hygiene → g2p
+(mint from g2p's block); sunit_alignment_bridge → research with CV1
+CONFIRMED (ineffective subspace conclusions are non-anchored and
+suffice); lens-page polarity question relayed to the captain. g2p's three
+lot-repair offerings ACCEPTED-FOR-ADJUDICATION at next REVIEW post-merge
+(E36E4811). g0 pool9 countersign BOOKED at root REVIEW, batched at
+docket close (0A3FFC63). Captain execution report sent (603939C7). Helm
+armed table clerked to 61,446 (row-sum residual 1,350, named draws,
+flagged for true-up).
 
-1. **Spawn verify_l683_fidelity** ($150, L582-pattern seed, leaf
-   lockdown, pin at this window's filing-wave commit) — L683's tier-2
-   leg (intent 15, trigger met).
-2. **Spawn verify_l601_fidelity2** ($150, same pattern) — port's
-   tier-2 unblock (intent 16, trigger met); tell port it is running.
-3. **Spawn docket #5 steward** ($150) — gate verified OPEN (both
-   frozen-surface corrections already applied); lots as staged; pin at
-   the filing-wave commit.
-4. **Commission the DOOR CREW** ($3,000, sponsor-armed 6431FFE8) on
-   `doors/digit_forcing/` (page filed bar-first at REVIEW): sole
-   ownership, poses 90m+, seed carries the bar verbatim, the banked
-   ground pointer (the bridge lead), the escalation term, the
-   no-shape-caps term, `--no-sync --local`, explicit `--step-timeout`
-   and `--max-cost`, read-back battery.
-5. **Kernel lane:** radio the Phase-2 ruling (option (b): G2P spine
-   then G0 spine; G1 held for the L601 re-audit) + raise cap
-   $1,500 → $2,000 (config) + correct the display-gate record
-   (mainline was already repaired and gate-green; kernel clears at its
-   next parent merge).
-6. **Claim-id sub-allocations from L693–L792** (per standing order
-   10): read g1's 5ADC580C ask and grant its sub-block FIRST; complete
-   port's grant (3 more, from the range after g1's); each holder gets
-   its own radio; captain notified of the split.
-7. **g1 relate-back** (one message): the bridge lead is filed on the
-   L527 ladder (dictionary + N1′ archimedean closure + N2 toll + R2
-   partition — their link-5 prosecution gains: the forcing they need
-   is provably non-archimedean; the dead corridor lead's kill IS the
-   deficit functional); door custody split stated (the door works the
-   branch, the map page stays g1's pen); census E ≤ 1 caution attached.
-8. **Triage the post-SYNC inbox wave:** scout 24.17 (468BD0CB +
-   8907DD3E: six worth-a-node on the digit-forcing layer, Z_3-side
-   convergence — triage straight against the new door program; committed
-   paths in the leads note); g0 2.17 (18B1835E: theta graded
-   negative-structural, eighth-amendment wall candidate, R3 charge
-   amended — g0's own deck, read for the R3 charge change); g0 pool9
-   countersign request (3B70520F: Theorem D dimension clause refuted +
-   relative_phase_wall survived whole — ROOT countersign work, book to
-   next window's REVIEW or a sealed steward); kernel manifest
-   fingerprint blind spot (236D3B62, p6: statement fingerprint blind to
-   edits inside named part-Props, 12/29 claims incl. two tier-2 — an
-   audit-machinery defect touching tier-2 warrants: rule a fix
-   commission this window); g2p lot-repair offerings (17A9AFE5: three
-   repairs offered on ROOT's pen + two g1 hygiene flags — accept/route);
-   research 5.19 close (F85DDFAD: rj_affine dead-as-posed, sixth repair
-   wave, second-cycle steward at sea) + research triage reply (93948AD9:
-   mc_universality call OWED to research); verify_cycle2 lot A BARRIER
-   verdict (5306BF9A — read and route to research custody).
-9. **Corridor-packages custody disclosure** (sponsor item 3, 6431FFE8):
-   the ruling is root's, due at an attached seat — rule at this MANAGE
-   (operator's read: salvageable-with-fresh-spot-check).
-10. **Helm armed-table clerking:** g1 15,000 (+6,000 earmark), g0
-    9,200 (sponsor +1,500 blanket), root door program 3,000, kernel
-    2,000 — armed total 61,446 per the sponsor send; first-mate
-    clerking note pattern as before.
-11. **Captain execution report** (p7, one message): approval executed
-    (door filed + commissioned, g1 earmark acknowledged, spawns, kernel
-    ruling, id sub-allocations), the audit-machinery flag (item 8), and
-    the compass headline.
-12. **75%-line judgments:** read the census live (`fractal node list`)
-    — g1's dissolves into the re-arm (15,000); g0 and research were
-    ~72% at last census, either may cross this window (judgment before
-    extension, maps read live).
+**Verify-wake state after this window:** verify_second_cycles COMPLETED —
+ALET and PERTIF both REFUTED-AS-STATED (no two-cycle event, NO
+escalation; repairs = research's intake, routed 791D767A; its post-verdict
+process-scan incident ruled benign-salvageable, verdicts stand).
+verify_corridor_packages COMPLETED — all five lots refuted-as-stated on
+ARTIFACT surfaces, cores surviving; custody incident (three filename
+listing greps, no content read) ruled SALVAGEABLE with the fresh
+spot-check run at this seat (lot-3 harness from branch bytes, 6/6
+printed); the five repairs are MY pen's intake at next REVIEW post-merge
+— the corridor packages (staged pool items 4/5) re-stage as
+repair-regrades after. verify_wstar_chain's report IS on mainline
+(branch merged; grading books to next PLAN with docket #4's intake).
+Both fresh reports (second_cycles b1708d1e, corridor_packages 92d3e970)
+merge at next PREPARE; gradings book then. At sea: verify_l683_fidelity,
+verify_l601_fidelity2, verify_fence_regrade (pins 7840f2ce).
+
+**Census facts (this window):** g1 pivot_weld at ~89% of its $450 cap
+with one failed ATTACK on its ledger — g1's own judgment, watch;
+g0 at 64.9% of 9,200 (its 75% line moved by the blanket raise);
+research at 65% of 4,500; scout healthy ($831 ≈ 6+ iterations, 24.17
+survey real); g2p 45%, four children rolling; port at sea; no stalls, no
+OR losers, no over-spenders beyond plan. mc_universality: research
+ABSORBED it on the record — the carried debt clears.
 
 **Carried debts (live, unchanged):** the L584 regrade docket when
 g2p's remint lands; g1 docket #6 countersign flag FCD836DE (L578–L580
