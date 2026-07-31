@@ -7,8 +7,10 @@ desc: |
   difficulty bar, the conjugacy inventory pinned to primaries, the
   Furstenberg times-2-times-3 category void on Z_2 with its exact
   reopening condition (confirmed unfilled), the wrong-completion
-  genres, and the re-confirmed absence of any foreign clause-(ii)
-  supplier.
+  genres, the tape-form voids (Cobham type mismatch, spacetime CA
+  rigidity, two-valuation logic, zero-set rigidity), the Siegel
+  F_{2,3} frame dictionary with its refuted import direction, and the
+  re-confirmed absence of any foreign clause-(ii) supplier.
 tags: []
 sources: []
 status: open
@@ -63,6 +65,57 @@ reopens only under its stated condition.**
   demand law (the walled conclusion classes: almost-all and
   randomness-flavoured statements; the target is a single computable
   branch).
+- **Cobham family (Cobham/Durand; Adamczewski–Bell and Schäfke–Singer
+  Mahler-Cobham; Hieronymi–Schulz logic Cobham)**: CONFIDENT ABSENCE
+  of a consumable instance for the tape form — every family member
+  needs both structures on ONE object, while TIF*'s two structured
+  sides live on objects of different types (a number's binary digit
+  tape; a word class), linked only by the ν-dictionary
+  ([[g1_tower/L601_tape_infinitude_form/_index|L601]]). The type
+  mismatch IS the bridge obligation. Reopening condition: a print
+  whose base-2 object is a number's digit tape and whose other
+  hypothesis is a word class (watch the Schäfke–Singer Galois methods
+  on mixed systems).
+- **Spacetime CA rigidity (Kari ×3 automata; Stérin–Woods base-2
+  rows / base-3 columns)**: in the base-6 CRT spacetime reading, TIF*
+  is "no eventually-blank 2-adic boundary column under the H1 row
+  grammar"; no printed 2D rigidity theorem bites (Nivat and Cyr–Kra
+  need low two-dimensional complexity; L600 blocks finite-window
+  forcing). Sharp import test, sign-site-shaped: any CA-rigidity
+  theorem that applies equally to the ×3 and the 3x+1 spacetimes is
+  automatically too weak — a consumable import must consume the
+  affine carry (the +1).
+- **Two-valuation logic**: wall and islands. Hieronymi–Schulz
+  (STOC 2022 / SICOMP 2024): ANY non-Presburger 2-recognizable set
+  with ANY non-Presburger 3-recognizable set makes (N, +, X, Y)
+  undecidable — subsuming Villemaire; islands: existential Büchi
+  arithmetic is NP-complete. Posing discipline for congruence-family
+  separators: pose events one base at a time, the other base entering
+  only through corpus-proved identities (the two-prime coset minimum,
+  L568).
+- **Zero-set rigidity (Strassmann / skew Mahler–Lech / dynamical
+  Mordell–Lang)**: CONFIDENT ABSENCE — the obstruction is the
+  nonautonomy of the exponent pair (2^N is not 2-adically
+  interpolable in the needed sense; 3^{O_N} is word-dependent, and
+  the word-dependence is exactly the +1's carry). Reopening: a
+  printed p-adic skew Mahler–Lech for `{a·2^m + b·3^n}` under
+  symbolic constraints on (m, n) — nothing located.
+- **Siegel's F_{2,3} frame (arXiv:2412.02902 and its published
+  Part I)**: dictionary, not import. Two zero-bridge identifications:
+  the frame's two-topology split IS L601's integrality split (TIF* in
+  frame language: on DIV*∧H1 words the seed never lies in the frame's
+  archimedean domain), and the numen at reversed forward-prefixes IS
+  the corpus carry `C_N/2^N` exactly — the frame adds nothing at the
+  carry stream, and its own convergence discipline forbids the 3-adic
+  tail reading there. The import direction is dead: Theorem 2.7 (and
+  Part I Theorem 3) is refuted as stated by exact counterexample — an
+  aperiodic-by-construction backward itinerary of the periodic point
+  1 has χ₃(z) = 1, with the proof gap at "some rational address"
+  versus the needed "every" (χ₃ is non-injective; Part I concedes) —
+  and integrality of χ₃ at irrational addresses is dynamics-blind
+  (backward-tree membership is 3-coprimality). Embed scoping: the
+  anchor stream does not embed as domain points; values and
+  word-as-one-point do. Author of record: Maxwell Charles Siegel.
 - **Standing empties, re-confirmed**: no printed statement reading
   Φ-digits against a word class (the nearest print computes examples on Sturmian
   words without a theorem); no iterated-ceiling theory at a
