@@ -1,0 +1,10 @@
+{
+  "counterexample": {
+    "r": 1,
+    "valuation": 3,
+    "x": 107,
+    "y": 91
+  },
+  "mutation": "replace odd sustaining valuation by even",
+  "verdict": "mutation fired"
+}

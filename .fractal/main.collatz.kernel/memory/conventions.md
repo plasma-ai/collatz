@@ -167,6 +167,36 @@ exposed hypothesis by exactly the cited row's own hypothesis
 ride the card's own certified rational brackets (`1552/1000` for
 `(10/9)e^{1/3}`), ninth roots cleared by raising both positive sides.
 
+## Staged-surface temporal custody (learned 70.9, five instances)
+
+**Staged correspondence bytes freeze while the corpus moves under
+them** — every authoring-time coordinate in `staged/**` decays as
+later landings change the referent. Five instances found and repaired
+at 70.9 (all `E53E3EA2`'s custody class; two mechanisms — authentic
+historical blobs gone stale, and prose assertions consumed by
+landings), in four sub-classes:
+
+1. **Stale digest of a mutable referent** — never pin the global
+   generated `lean/Manifest.json` (or any regenerating view) in a
+   checksum manifest; pin only the claim-local module bytes.
+2. **Stale negative assertion** — "there is no `Collatz.X`" is false
+   the moment the lift lands; write negatives as authoring-time
+   statements ("as authored there was no …") with the landing named.
+3. **Stale line anchor** — `math/lemmas.md:NNN` decays when any claim
+   sorts above the target (generated view). Cite the `| L<id> |` ROW,
+   never a line number, in every staged note.
+4. **Consumed procedure precondition / expected output** — landing
+   procedures and expected audit counts ("must stay 25") are
+   authoring-time measurements; after execution, retitle EXECUTED and
+   state which invariant survives (claim-count deltas, not totals).
+
+Positive-existence sweeps (digest match, path/name resolution) are
+structurally blind to 2–4 — a staleness pass over staged surfaces
+must also grep negatives (`there is no`/`does not exist`/`not yet`),
+`path:line` anchors, and procedure sections. Standing-gate linter
+proposal (CONVERGE 70.9 §8) is a PLAN pricing candidate, home
+`<node_dir>/scripts/`.
+
 ## Detached-seat hygiene (learned 70.1)
 
 - ATTACK/CONVERGE/RESOLVE write scratch only; REVIEW files. Attack

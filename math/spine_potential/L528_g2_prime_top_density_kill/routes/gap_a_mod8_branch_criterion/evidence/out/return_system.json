@@ -1,0 +1,485 @@
+{
+  "C1_C2_return_census": {
+    "admitted_return_endpoints": 4364,
+    "affine_edges": 2897,
+    "census_bits": 18,
+    "chain_cap": 64,
+    "depth_two_anchors_seen_with_multiplicity": 26209,
+    "even_q_anchors": 17459,
+    "first_return": {
+      "candidate": 31,
+      "r": 0,
+      "u": 5,
+      "x": 27
+    },
+    "first_sustaining": {
+      "left_valuation": 3,
+      "r": 1,
+      "r_next": 0,
+      "x": 107,
+      "y": 91
+    },
+    "max_chain_hops": 12,
+    "max_window_edges": 4,
+    "multiplicative_windows": 2897,
+    "nontrivial_chains_hitting_cap": 0,
+    "odd_seeds_scanned": 131071,
+    "sustaining_C2_edges": 2897
+  },
+  "C3_exit_table": {
+    "q_classes_checked": 30,
+    "q_range": [
+      2,
+      31
+    ],
+    "rows": [
+      {
+        "d": 3,
+        "g": 1,
+        "next": 13,
+        "q": 2,
+        "verdict": "depth >= 3 exit",
+        "y": 7
+      },
+      {
+        "d": 2,
+        "g": 3,
+        "next": 1,
+        "q": 3,
+        "verdict": "gap >= 2 exit",
+        "y": 3
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 31,
+        "q": 4,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 27
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 13,
+        "q": 5,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 11
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 121,
+        "q": 6,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 107
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 49,
+        "q": 7,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 43
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 481,
+        "q": 8,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 427
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 193,
+        "q": 9,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 171
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 1921,
+        "q": 10,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 1707
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 769,
+        "q": 11,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 683
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 7681,
+        "q": 12,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 6827
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 3073,
+        "q": 13,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 2731
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 30721,
+        "q": 14,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 27307
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 12289,
+        "q": 15,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 10923
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 122881,
+        "q": 16,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 109227
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 49153,
+        "q": 17,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 43691
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 491521,
+        "q": 18,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 436907
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 196609,
+        "q": 19,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 174763
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 1966081,
+        "q": 20,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 1747627
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 786433,
+        "q": 21,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 699051
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 7864321,
+        "q": 22,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 6990507
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 3145729,
+        "q": 23,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 2796203
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 31457281,
+        "q": 24,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 27962027
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 12582913,
+        "q": 25,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 11184811
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 125829121,
+        "q": 26,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 111848107
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 50331649,
+        "q": 27,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 44739243
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 503316481,
+        "q": 28,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 447392427
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 201326593,
+        "q": 29,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 178956971
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 2013265921,
+        "q": 30,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 1789569707
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 805306369,
+        "q": 31,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 715827883
+      }
+    ],
+    "scope_counterexample": {
+      "candidate_admissible": false,
+      "lesson": "even q admits the current V=1 anchor and preserves odd V; it does not alone admit the endpoint",
+      "next_V1_candidate": 31,
+      "q_even": 4,
+      "r": 0,
+      "u": 5,
+      "x": 27
+    }
+  },
+  "D_drift_sharpness": {
+    "abstract_period_values": [
+      "16",
+      "1393387/65536",
+      "913782786107/34359738368",
+      "576470160266016907/18014398509481984",
+      "4534482521637461822227932676265524108683519272038230966780967797623387/53919893334301279589334030174039261347274288845081144962207220498432"
+    ],
+    "exact_mutated_comparison": "3^241 < 2^382, hence c < 41/100 and c-1/100 < 2/5",
+    "exact_supercritical_certificate": "3^12 > 2^19",
+    "finite_integer_cylinder_witnesses": [
+      {
+        "cylinder_modulus_exponent": 24,
+        "mean": "2/5",
+        "period_repeats": 1,
+        "reset_count": 5,
+        "seed": 7743355
+      },
+      {
+        "cylinder_modulus_exponent": 43,
+        "mean": "2/5",
+        "period_repeats": 2,
+        "reset_count": 10,
+        "seed": 5228098627451
+      },
+      {
+        "cylinder_modulus_exponent": 62,
+        "mean": "2/5",
+        "period_repeats": 3,
+        "reset_count": 15,
+        "seed": 2495390847801370491
+      }
+    ],
+    "mean_reset": "2/5",
+    "period": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "period_multiplier": "531441/524288",
+    "scope": "sharpness for the affine drift and actual finite prefixes; not an infinite admissible integer trajectory"
+  },
+  "E_DICT_spot_checks": {
+    "constant_depth_2_killed_skeleton": {
+      "Phi_strictly_increasing": true,
+      "first_n_min": 3,
+      "last_n_min": 144115188075855867,
+      "prefixes": 19
+    },
+    "fixed_realizer": {
+      "last_Phi": "17179869184/129140163",
+      "last_Z": "17179869184/129140163",
+      "n_min_constant": true,
+      "prefixes": 17,
+      "seed": 1
+    },
+    "nontrivial_realizer_prefix": {
+      "blocks": 15,
+      "last_Phi": "123154965987328/43046721",
+      "last_Z": "61578019864576/43046721",
+      "prefixes_after_n_min_stabilizes": 5,
+      "seed": 2860929
+    },
+    "scope": "finite DICT identity spot-checks only; Theorem E consumes the filed tier-0 DICT/L647 statements"
+  },
+  "bounded_reset_obstruction": {
+    "B_range": [
+      0,
+      3
+    ],
+    "all_inhabited": true,
+    "counts_by_B": {
+      "0": 4,
+      "1": 30,
+      "2": 120,
+      "3": 340
+    },
+    "examples": [
+      {
+        "B": 0,
+        "modulus_exponent": 8,
+        "resets": [
+          0
+        ],
+        "seed": 123
+      },
+      {
+        "B": 0,
+        "modulus_exponent": 11,
+        "resets": [
+          0,
+          0
+        ],
+        "seed": 1019
+      },
+      {
+        "B": 0,
+        "modulus_exponent": 14,
+        "resets": [
+          0,
+          0,
+          0
+        ],
+        "seed": 8187
+      },
+      {
+        "B": 0,
+        "modulus_exponent": 17,
+        "resets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "seed": 65531
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 8,
+        "resets": [
+          0
+        ],
+        "seed": 123
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 10,
+        "resets": [
+          1
+        ],
+        "seed": 619
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 11,
+        "resets": [
+          0,
+          0
+        ],
+        "seed": 1019
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 13,
+        "resets": [
+          0,
+          1
+        ],
+        "seed": 6011
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 13,
+        "resets": [
+          1,
+          0
+        ],
+        "seed": 3179
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 15,
+        "resets": [
+          1,
+          1
+        ],
+        "seed": 26219
+      }
+    ],
+    "largest_least_representative": 2027352295083,
+    "length_range": [
+      1,
+      4
+    ],
+    "reset_words_checked": 494,
+    "scope": "finite-prefix cylinder fullness; no infinite positive realizer is inferred"
+  },
+  "mutations": {
+    "demand_parity": {
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/demand_parity.log",
+      "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/demand_parity.json",
+      "returncode": 1
+    },
+    "deposit_sign": {
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/deposit_sign.log",
+      "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/deposit_sign.json",
+      "returncode": 1
+    },
+    "drift_constant": {
+      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/drift_constant.log",
+      "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/drift_constant.json",
+      "returncode": 1
+    }
+  },
+  "standing": "finite author-side exact evidence; no verification tier",
+  "status": "PASS"
+}

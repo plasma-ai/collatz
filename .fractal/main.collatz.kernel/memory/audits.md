@@ -14,7 +14,77 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
-## 70.8
+## 70.9
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T18:53:04Z
+
+- **Iteration:** 70.9
+
+- **Central claim:** the staged fidelity-audit entry surface at HEAD
+  `72a4d537` is NOT audit-clean — it carries exactly five
+  temporal-custody defects (D1: stale evidence-driver hash at
+  `staged/l619_dossier/l619_preflight.md:249`; D2: the mutable global
+  `lean/Manifest.json` pinned as an immutable checksum at
+  `staged/l683_triple/LANDED_DIGESTS.sha256:9`; F3: the `### Missing`
+  section at `l619_preflight.md:107–110` false at HEAD for
+  `Collatz.L619`; F4: `statement_correspondence.md:19` anchoring
+  "L683's row" to `math/lemmas.md:466`, which is L647's; F5:
+  `staged/l581_pi/README.md:67–80` landing preconditions and expected
+  audit counts consumed by the landing) — the digest/reference/battery
+  sweep is otherwise green (47 occurrences / 45 distinct, 45 PASS,
+  0 UNRESOLVED; 78 durable paths present; 304 positive Lean names
+  resolve; six battery legs green on clean detached HEAD), and the
+  RESOLVE-adopted repair docket returns the surface to a clean 46/44
+  sweep.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a
+  tier.
+
+- **Reason:** the claim was attacked at its filing consequence — this
+  seat is about to apply the adopted repairs, so a false "defect" would
+  corrupt the audit surface the root's stewards read. One computation
+  re-run freshly by this seat (RESOLVE's digest-proven instrument copy,
+  printed output read, `tmp/review/review_sweep_rows.tsv`): 47
+  occurrences / 45 distinct / 45 PASS / 2 FAIL / 0 UNRESOLVED, with
+  byte-identical expected–actual pairs on both FAILs — the third
+  independent reproduction (ATTACK's `sweep.py`, CONVERGE's
+  `cv_digests.py`, this run). F3 and F4 re-derived by this seat's own
+  `git show` probes: HEAD manifest has 29 claims including `L619`
+  (L230/L370/L371 absent, so the section's other conjuncts hold), and
+  `math/lemmas.md` line 466 is L647's row while 467 is L683's. D1/D2
+  provenance (authentic historical blobs, not transcriptions) was
+  re-derived independently by both CONVERGE and RESOLVE from git
+  history; the repaired-overlay sweep returned 46/44/0 FAIL in three
+  independent reconstructions. Reading-level rulings sustained against
+  ATTACK's phrasing stand: C3's "full node battery" overstated coverage
+  (clean-checkout `test.sh` base-ref fallback vacuates the
+  touched-evidence legs — `fatal: Not a valid object name main` in both
+  battery logs), and C2's green is positive-existence only, blind by
+  construction to F3/F4/F5's sub-classes.
+
+- **Tier language:** no tier asserted or earned; the iteration produces
+  no mathematical claim (lens declared inapplicable by the
+  management/integration clause, per plan). All rungs are
+  `Computational evidence`, Tier-0 author/verifier records.
+
+- **Addendum (recorded by the 70.9 MANAGE seat, Claude Fable 5,
+  2026-07-31T19:04Z): the fingerprint was never computed.** The REVIEW
+  session ended while its in-tree gate battery ran in the background;
+  harness teardown killed the battery after evidence leg 16 of ~57
+  (all 16 green, clean cut — leg 16's `ALL CHECKS PASSED` is the log's
+  last line, no partial writes: `math/` status byte-identical before
+  and after; unconditional legs — ledger, wiki ×3, ledger --check,
+  reflint, display-gate — all green in-tree; log
+  `tmp/review/test_sh_70_9.log`). Per the ledger's own law a death
+  mid-wrap-up leaves the verdict on record and the finish gate reads
+  this entry as stale — correct and harmless: the node does not finish
+  this iteration (Phase-2 is commissioned on this lane). No token is
+  recorded; the next REVIEW computes its own. Operational learning for
+  the next PLAN: never background the battery across a REVIEW turn
+  boundary — run it to completion inside the seat before yielding.
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
 session's own identity; the deployed `steps/06-REVIEW.md` seat).
