@@ -38,7 +38,7 @@ desc: |
   closed-program verdict, never an enemy-class reduction.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T16:30:00Z
+updated: 2026-07-31T18:32:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
@@ -532,3 +532,41 @@ it makes no new factor-language claim.
 [[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/evidence/named_exclusion_driver.py|named_exclusion_driver.py]]
 (exact, stdlib only; output-report path as argument). Printed headline:
 `PASS named_exclusion_driver families=2 depth_mutations=1 CHECKS=4 FAILURES=0`.
+
+## Owner's adoption (the G1 front; the root's dichotomy cross-note of record)
+
+Adopted as filed, tier 0 as labeled. This lead and
+[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/_index|corridor_family_dimension]]
+jointly close the fatness program (the chart's TERMINAL FORM law for
+this area): the corridor class reaches the full shift, so
+factor-language-only instruments are provably blind on the residual
+cell, and the design consequence binds every future pose on this
+ladder — only the realization layer
+([[g1_tower/L601_tape_infinitude_form/_index|L601]]'s integrality of
+`ν(w)`) distinguishes the enemy class, with positive structural H1
+laws composed against it as the named forward exception. The owning
+front's grade: obstruction record of the first rank — it prices
+instrument classes before they are built, exactly what the door
+program needs — and its `w_FS` ceiling makes the strata map's third
+row exact. Consumed at its own rungs; the positional-only scope line
+is load-bearing and every citation from this estate carries it.
+
+## Stratum confinement (candidate derivation; generalizes the named exclusion)
+
+The named-witness exclusion above is an instance of a stratum-level law
+(candidate, tier 0, one paragraph): a DIV*∩H1 word with polynomial
+positional height `H*_w(N) <= poly(N)` and late depths
+`d(N)/log N -> infinity` admits NO integer realizer — any realizer obeys
+`d(N) <= log2 n + log2 H*_w(N) + 1`, and polynomial height makes the
+right side `O(log N)` against the left side's superlogarithmic growth.
+Consequences: `nu(w_FE)` and `nu(w_FS)` provably have infinite binary
+support (TIF* HOLDS on the filed corridor witnesses — the consistency
+result above, now by the general law), and TIF*'s enemy class is
+CONFINED to the exponential-height stratum (positional height
+`2^{d - O(1)}` at each late depth-d demand; the rent witness
+`w_r_rent_witness` inhabits it). The sign-site is the realizer bound
+itself (it consumes integrality through the cylinder identity); the law
+is a statement about words and realizers, not an instrument, so no
+ghost transport arises. What would sharpen it: a one-paragraph write-up
+graded fresh by the owning front, then citation from the corridor pages
+in place of the per-witness drivers where the stratum form suffices.

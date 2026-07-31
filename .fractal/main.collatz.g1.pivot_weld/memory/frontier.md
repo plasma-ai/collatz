@@ -2,98 +2,108 @@
 name: frontier
 desc: |
   The node's working frontier state and instrument facts: settled V-range,
-  the V=27 obstruction, dead routes and devices, the live search levers,
+  the V=28 obstruction, dead routes and devices, the live search levers,
   and seat calibration.
 tags: []
 sources: []
 created: 2026-07-31T08:05:00Z
-updated: 2026-07-31T10:55:00Z
+updated: 2026-07-31T15:25:00Z
 ---
 
 # frontier
 
-## State of the charge (as filed through 72.4)
+## State of the charge (as filed through 72.6)
 
-- **Settled: V ≤ 26**, by exact rooted witnesses on
-  `math/spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/`
-  (n26 = 116243230214582271, 57 bits, ALONE settles every V in 1..26;
-  n25 independent second instance V ≤ 25; n24 third V ≤ 24). All tier 0;
-  evidence green from committed homes (n26 verified 4×: attack staged
-  checker, CONVERGE a1_independent, RESOLVE rs_verify streaming, REVIEW
-  rv72_4_frontier direct attained-max).
-
-- **V = 27 first unresolved.** n26's blocker at V = 27/28 is its own seed
-  anchor (0,12,27), clearance exactly 27 — one seed's failure, no
-  refutation. The (1^11 0)^3 design's anchors carry Q = 3D−2 = 31, so ONE
-  D = 11 design serves every V ≤ 30: a hit at V = 30 settles 27–30 at
-  once. 15 beam runs at V ∈ {27,28,30} all dry (size_candidates = 0
-  everywhere).
-- **The uniform pivot, localized (72.4's sharpest product):** by the
-  run-sequence calculus (filed on the rooted lead), the whole pivot is the
-  single inequality **Q ≤ 5D at a designed post-tape anchor** (pd-ness =
-  the no-hijack event). The guarded three-lift lower operator
-  (`leads/guarded_three_lift_system/`, undercount at candidate rung,
-  enclosures certified) fails to close it for an exact reason: every
-  pass-carrying SCC subcritical at every tested cap, bounds RISING with R
-  (0.686→0.811 at R=12..40, (V,k,dmax)=(5,3,50)) — the missing term is an
-  R→∞ lower bound on mass entering saturated high-exit-clearance strata
-  (equivalently a size-coordinate source) coupled without breaking the
-  lower-bound direction.
-- **Mersenne k=2 members V ∈ {1,5,7} all non-author-verified** (V=7 for
-  the first time, streaming). V = 10 member sized ~2.6 CPU-h, unrun — the
-  cheapest supply-frontier extension.
+- **Settled: V ≤ 27**, by ONE seed: n27 = 14083839511624275732040723641
+  (94 bits, convergence clock 742) on
+  `leads/rooted_growth_certificate/` — k(V) ≥ 2 for every V ∈ [1,27]
+  (k = 4 for V ≤ 3, else 2). Verified SIX ways across 72.5/72.6 (beam
+  recheck, direct, streaming, CONVERGE fresh, RESOLVE fifth, REVIEW
+  sixth). Tier 0; evidence green from committed home
+  (`PASS certificates=8`).
+- **V = 28 first unresolved.** n27's blocker is its own first pd anchor
+  (54,39,28): Q = 28 fails Q > 28 by EQUALITY — one seed's failure, no
+  refutation. FILED with the V27 row.
+- **The frontier moves in jumps of 3**: a depth-D rooted certificate
+  settles every V ≤ 3D−3 (designed Q = 3D−2). D=11 → V ≤ 30, D=12 →
+  V ≤ 33. Past V=27 every recorded envelope failure is the guard-legal
+  tape gap alone (never compliance); best recorded deficit **+2 bits at
+  D=12** (`beam_v28_D12_seed3_b40k`, in the filed beam assets).
+- **THEOREM A (attenuation, filed 72.6, tier 0):** on a designed chain
+  (1^D 0)^m the anchors i ≤ m−2 have Q = max(3D−2, H̃−(m−1−i)(2D+2)),
+  H̃ = max(0, D3(exit)−2) — the no-hijack event collapses to ONE scalar
+  (NH): H̃ ≤ 5D+(m−2)(2D+2). The unbounded-future pd quantifier is
+  ELIMINATED on the designed chain. Filed on the rooted lead with
+  `evidence/util/attenuation.py` (needs util/fresh_witness.py beside it).
+- **LEMMA S1 + supply counts (filed 72.6, tier 0):** one deep pd run
+  (depth Δ at clock s) shields all earlier anchors within ~1.5Δ clocks
+  (harmless via non-pd, never needing compliance); shielded pre-history
+  supply is 0.90–0.98 bits/clock, saturating at 2^(r−1) for r ≤ 1.5Δ.
+  Witness size is LINEAR in V (~2V bits) across the whole settled range;
+  the scout's 2^{−0.68V} picture is about random sampling, NOT the
+  rooted construction. The binding cost is SEARCH ≈ 2^(V+6) for blind
+  enumeration — the beam (width 4e4 found n27) vastly beats it.
+- **COMPOSE C1 (filed 72.6 on `guarded_three_lift_system`, conditional
+  tier 0):** source × THEOREM-W entry. Interface (b)
+  placement/transport CLOSED at modulus 27 (Lemma T: forced word 1^D 0
+  from residue 10 ends at 13 for all D ≥ 3; shortest continuation 0010;
+  v2(q−u*) = D preserved — the tempting short word `10` is 2-adically
+  INCOMPATIBLE, v2 = 1). Interfaces (a) V-uniform source and (c)
+  whole-history selection OPEN; (a) currently has evidence AGAINST it
+  (all pass-component bounds < 1, rising 0.686→0.811 at R=12..40).
+  L600 THEOREM 1/2 + LEMMA C + CLEARANCE FENCE are tier-0 load-bearing
+  throughout (docket #10's verify lot).
 
 ## Dead routes and devices (do not re-run)
 
-- Guarded rooted reverse at root a = 873957452025164307455, V = 26:
-  frozen from depth 68 (unchanged; now moot for V=26 — witness exists).
-- **Descent-tail no-hijack device on the Mersenne carrier: DEAD** (filed
-  on `routes/deficit_correlation_closure`). Exact tolerance
-  q ≤ 0.53L + 0.39D + 1.8 vs address cost one bit per tail letter; 50
-  pairs, zero firings. Loophole named: atypically small least address
-  unproved-impossible, merely never observed.
-- **Periodic word (1^D 0)^m as witness source: dead** (computational,
-  44 (D,m) pairs): bitlength(n) tracks word length, last compliant
-  designed anchor always ≈2(D+1) clocks short of the horizon, independent
-  of m. Evidence in scratch only (`tmp/converge/mine/periodic_word_seeds.py`,
-  archived at prev/ next iteration) — file it if the corpus ever needs the
-  brick; the filed fence sentence on the rooted lead carries the
-  mathematical caveat.
-- Single-cap finite Perron computation as a uniform-gap proof: cannot work
-  (bounds rise with R; no cap-stability theorem) — the exact-obstruction
-  section of the new lead is the record.
-- COROLLARY-C-from-D1 "unconditional construction": a false alarm CONVERGE
-  ran down — it silently assumes no-hijack; it IS COROLLARY C, already
-  filed as conditional. Do not re-derive.
+- **"Lengthen the designed chain" toward (NH): DEAD** (PROPOSITION C,
+  filed with the attenuation section): per added block, gain 2D+2 vs
+  cost 3D·log2(3) = 4.755D — factor 2.377 shortfall at every D ≥ 2, any
+  m. Heuristic input (root ≈ 2^{m(D+1)}) measured over 27 words, δ ≤ 9.
+- **Two-block and every shortest-return-to-h_d grammar: DEAD at every
+  d ≥ 6** (filed kill, max row sum 4/3^(d−2) < 1). NOT killed: longer
+  returns to h_d, multi-stratum returns (e.g. EO^d reaches (1,d,R,R−2)
+  in d+1 moves, mass 3^(3−d)) — that is the re-posed (Source) problem.
+- Descent-tail no-hijack device on the Mersenne carrier: DEAD (72.4,
+  `routes/deficit_correlation_closure`). Periodic word (1^D 0)^m as
+  witness source: dead (72.4). Guarded rooted reverse at the n25 root:
+  frozen from depth 68. Single-cap Perron as uniform-gap proof: cannot
+  work. COROLLARY-C-from-D1 false alarm: do not re-derive.
 
-## Live levers for the V = 27..30 push
+## Live levers (next iteration's board)
 
-- **Beam instrument repair first (D4, radioed ED0439D6):**
-  `best_bits_minus_h` mixes guard-legal and guard-illegal states; record
-  `min(bitlength−h over states with cp_count_after_root ≥ 2)` and key any
-  width-vs-floor decision on that. No width-vs-floor verdict is warranted
-  from existing artifacts (width 600k runs died at depth 27 — width never
-  tested where it matters).
-- Root minimisation / lift diversification: 10000 lifts scanned qualify;
-  five D=11 roots reverse-probed dry to 500 (best gaps 12,37,17,13,39);
-  short D=22 root dry to 1000 (gap 23).
-- Hash-seed diversity is nearly free but buys little while retained_good
-  is at cap (identical trajectories at saturation).
-- For the uniform statement: the R→∞ mass-source obligation above is the
-  named missing theorem — the three-lift program's next construction step.
+- **The named next MATH step: descent-tail bound on H composed with
+  THEOREM A** — (NH) needs H strictly better than LEMMA B's
+  3·log2(x_e+1) (witness has H = 6 vs bound 309; descending tails have
+  shallow early runs); the fusion finding's Γ = 3log2(x+1) − 2k is the
+  named tool. This is the C1-(c) attack lane.
+- **V=28 instance push (was fenced this iteration):** (1) re-run the
+  D=12 envelope around beam_v28_D12_seed3 (+2-bit outlier) at larger
+  width — D=12 settles V ≤ 33; (2) SEED the beam with the shielded
+  structure (depth Δ ≈ (2/3)r run immediately before the root — LEMMA
+  S1 makes the earlier window free; a beam that must discover the
+  shield wastes its width); (3) enumeration only with the 2^(V+6) price
+  in hand.
+- The (Source) re-pose: multi-stratum/longer-return grammars, V-uniform.
+- Mersenne V=10 member: dropped 72.6 without regret (n27 subsumes all
+  V ≤ 27 frontier info).
 
 ## Instrument and calibration notes
 
-- `rs_verify.py` (streaming two-pass D3) now FILED at
-  `leads/rooted_growth_certificate/evidence/util/`; m7 case ≈5 min.
-  `guarded_three_lift_system/evidence/main.py` ≈20 min from committed
-  home; `mersenne_witnesses.py` (ptet util) ≈30 min; run these in
-  background at verification seats.
-- Beam probes (`evidence/util/` of the rooted lead) remain location-bound
-  scripts staged for scratch copies; the 72.3 note stands.
-- Seat spend 72.4: ATTACK $15.20/2808s completed retry (a first attempt
-  died exit 143 unpriced; a dead CONVERGE predecessor $1.50 likewise
-  archived); plan lines held otherwise. Detached-seat overruns carrying
-  the problem further remain attack-charged calibration.
-- Budget: cap $450 on disk; parent census (radio E1FD461D) records
-  $185.23 spend through 72.3; extension ask closed as withdrawn.
+- Beam decision statistic REPAIRED AND FILED (D4): lawful floor
+  min(bitlength−h | cp_count_after_root ≥ 2); mutation fixture −2 vs +2;
+  recomputed on all 28 pinned beam records
+  (`evidence/assets/beam_records/`). No structural width-vs-floor
+  verdict is warranted from the recorded envelopes (filed sentence).
+- Committed-home runtimes: rooted `evidence/main.py` ≈ 40 s
+  (certificates=8); guarded `evidence/main.py` ≈ 15–20 min; the three
+  new utils (attenuation, shield_entropy, validate_shield_dp) seconds
+  each — attenuation.py and validate_shield_dp.py IMPORT
+  `util/fresh_witness.py` (installed beside them; keep together).
+- 72.6 seat spend: ATTACK $14.87/2933s completed exit 0 (no model
+  column in activity ledger — attribution unestablished, recorded).
+  72.5's harness death (exec-tool rejections + timeout at recheck
+  aggregation): mitigated by aggregation-first ordering; keep.
+- Budget: cap $450, reserve $30; parent census $244 through 72.5
+  (D1179DF2); 75% judgment line ~$337. Extension ask deferred to 72.7
+  PLAN with the post-filing frontier pinned.

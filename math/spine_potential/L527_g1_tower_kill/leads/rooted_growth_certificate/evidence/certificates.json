@@ -202,6 +202,75 @@
           31
         ]
       ]
+    },
+    {
+      "V": 27,
+      "expected_V28_blocker": [
+        54,
+        39,
+        28
+      ],
+      "expected_bitlength": 94,
+      "expected_compliant_prefix": [
+        [
+          54,
+          39,
+          28
+        ],
+        [
+          94,
+          10,
+          28
+        ],
+        [
+          105,
+          10,
+          28
+        ]
+      ],
+      "expected_convergence_clock": 742,
+      "expected_post_tape": [
+        [
+          94,
+          10,
+          28
+        ],
+        [
+          105,
+          10,
+          28
+        ]
+      ],
+      "expected_terminator": [
+        116,
+        10,
+        4
+      ],
+      "n": 14083839511624275732040723641,
+      "name": "new-rooted-V27",
+      "rooted_path": {
+        "design_parities": "111111111101111111111011111111110",
+        "expected_floor_log3_root": 64,
+        "expected_odd_edges": 65,
+        "expected_root_targets": [
+          [
+            0,
+            10,
+            28
+          ],
+          [
+            11,
+            10,
+            28
+          ]
+        ],
+        "prefix_parities": "1011010011101100101001010101010101101101010110000010001111111111111111111111111111111111111110",
+        "reverse_depth": 94,
+        "root": 7324585146089280581463179893759,
+        "root_modulus_bits": 33,
+        "root_parameter": 852693937030769952277,
+        "root_residue": 4788427775
+      }
     }
   ]
 }

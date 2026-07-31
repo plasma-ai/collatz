@@ -257,7 +257,29 @@ context, not consumption.
   hypothesis: an exhaustive bidirectional map from a precisely stated
   class of residual orbit geometries onto signed, indexed, anchored
   windows, carrying lift and anchor across every rung, with the
-  2/3-prime identification.
+  2/3-prime identification. Two port-lane results bear on it, both
+  outside this subtree at tier 0 (they inform, never support). BRICK:
+  the naive identification -- reading H1 depth off the unanchored
+  numerator residue/coset -- is refuted with five-conductor witnesses
+  ((D,b) = (13,1), (5,1), (7,1), (11,3), (25,9); valuation pairs
+  (0,2), (0,2), (0,1), (0,3), (0,4)): the valuation is not a class
+  function of the coset, so any inventory map must carry the integer
+  lift at the correct window anchor (the
+  [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/_index|keyhole_shell_rendering]]
+  lead's sharpened L568 coordinate-gap section; what is proved is that
+  this particular map fails, not that no identification exists).
+  SERVICE: a reading-only cross-rung lift filter (E_{J+1} = top-rung
+  lifts filtered by reduction into E_J, exact seed fibers on any (LC)
+  spine, machine-certified exhaustively to 2^19 on the transport
+  prefix and on twenty fresh ladders -- the port lane's
+  bare_spine_composition lead on L315's ladder, recorded there at
+  tier 0 and not present in this tree) supplies exactly the
+  lift-carrying step the
+  [[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break]]
+  lead records the period-reduced transfer as losing. NOT supplied,
+  and unchanged as this hypothesis's obligations: window-anchor
+  selection, bidirectional exhaustivity of the residual-geometry
+  class, and the 2/3-prime identification.
 
 **Next:**
 

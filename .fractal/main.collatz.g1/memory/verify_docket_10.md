@@ -58,15 +58,57 @@ after cloning).
    (instrument-grade adoption checks); inherited spares from #9's
    report.
 
+## 3.16 refresh (REVIEW seat)
+
+- Rows 3–4 RETARGETED: the reach-cell core and the no-cancellation
+  theorem were minted at 3.16 REVIEW as **L602**
+  (`math/g1_tower/L602_quasi_affine_reach_package`) and **L603**
+  (`math/g1_tower/L603_collapse_no_cancellation`) — the docket verifies
+  the CARDS (statement fidelity against the lead included); the F3/F4
+  families stay on the lead, unminted pending this docket.
+- NEW 3.16 rows (overflow — stage for a **docket #11** rather than
+  swelling #10 past 6 claims):
+  a. `leads/hankel_window_period_perimeter` — P6 FIRST (the H1
+     boundary `3c > 2h`, unconditional, RESOLVE-authored, one
+     non-author pass at REVIEW), then P1–P5/P7 (conditional on the
+     Rochev import in the stated directions; P2 import-free).
+  b. `routes/cyclotomic_hankel_2adic_window` — the computed window
+     section (the exact-rational chain `τ₀ < 116/189 < 5/8 < 1/log₂3`;
+     the whole-quadrant robustness note; the orientation warning).
+  c. Import-fidelity row: Rochev 2011 Thm 1.1 STATEMENT fidelity
+     (page-image reads at three seats recorded; the (1.9)
+     stacked-fraction hazard; the Corollary-1.1/Remark-1.2
+     self-validation) — the audit verifies the transcription, never
+     the 44-page proof; W3.2 is load-bearing on it (RESOLVE's named
+     verify-wake debt). VW 1989 SATZ statement fidelity likewise
+     (retrieved at RESOLVE 3.16, digest recorded in RESOLUTION.md W4).
+
 ## Notes
 
-- Rows 3–4 are the 3.15 REVIEW's staged promotion candidates
-  (post-mortem list, plan 3.15); the mint question for F3/F4 and the
-  AP-ramp family rides the id block L602–L609/L615–L617 BEHIND the
-  fidelity gate — minting is not this docket's business.
-- The LS-2021 audit steward (`verify_ls2021_audit`, at sea from MANAGE
-  3.15, $120) is SEPARATE — external-paper audit, no corpus rows; its
-  verdict gates the Hermite–Padé lane decision at 3.16 PLAN, not this
-  docket.
+- The mint question for F3/F4 and the AP-ramp family rides the id
+  block (remaining unspent after 3.16: L604–L609 + L615–L617) BEHIND
+  the fidelity gate — minting is not this docket's business.
+- The LS-2021 audit steward RETURNED its verdict at 3.16
+  (GAP-AT-REAL-TO-2-ADIC-APERIODICITY; relayed to root 0192464B):
+  external-paper audit, no corpus rows here; grading at MANAGE.
 - If this node reaches a finish gate before spawn: this staged docket
-  hands up as a named intake item per completion requirement 2.
+  (and the #11 overflow list above) hands up as a named intake item
+  per completion requirement 2.
+
+## Spawned (MANAGE 3.16) — NOT STARTED; the pin/start debt
+
+`verify_reach_wave` initialized and seed-verified at MANAGE 3.16
+($150 cap, 90m step timeout, 0/0/0, --no-sync --local; steps cloned
+from the #9 battery-verified lineage, byte-diff = exactly the two
+lawful fills: pin placeholder + spares rewrite; NODE.md fresh with the
+five rows L602CARD/L603CARD/FREEZONE/CARRYSTRIP/WELDLOT + the #9
+handed-up spares; codex wiring byte-equal). **START DEBT, two moves,
+owner COMMIT 3.16 or failing that 3.17's first seat:** (1) replace
+BOTH `PIN_FILLED_AT_COMMIT_3_16` literals in `steps/00-PREPARE.md` AND
+the two in `NODE.md` with the 3.16 iteration commit hash (grep the
+whole node dir for the placeholder after filling — the stale-pin trap
+is the known lineage defect), then (2)
+`fractal node start main.collatz.g1.verify_reach_wave`. The 3.14
+COMMIT start-miss is the named precedent — do not repeat it: this debt
+is recorded here, in the 3.16 plan's MANAGE record, and in
+frontier.md's carried block.

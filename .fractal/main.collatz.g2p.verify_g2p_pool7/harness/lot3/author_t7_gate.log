@@ -1,0 +1,8 @@
+PASS leg 1: (T7) census L=15: classes=129 phase_killed=116 (patterns=1935, Moebius cross-check OK)
+PASS leg 1: (T7) census L=16: classes=155 phase_killed=19 (patterns=2480, Moebius cross-check OK)
+PASS leg 2: Lemma P1 at p=1971023 l^e=19 S=38 Delta=25: hypotheses re-verified, 3^((p-1)/19) == 1 (mod p)
+PASS leg 2: Lemma P1 at p=458651 l^e=5 S=30 Delta=19: hypotheses re-verified, 3^((p-1)/5) == 1 (mod p)
+PASS leg 2: Lemma P1 at p=59783440459 l^e=7 S=35 Delta=23: hypotheses re-verified, 3^((p-1)/7) == 1 (mod p)
+PASS leg 2: T7-prime layer L=15 K=11 S=41: 91 classes, no p == 1 (mod 41) in any M_pi, 41^2 in none, gcd(41, ord_M(2)) = 1 on all -- g_r = 1 at every r
+PASS leg 3: period-15 boundary row: patterns=1935 classes=129 phase=116 finite_r=756 criterion=506 exact=250 orbits=4176 max_escape_depth=1 second_anchor_rechecks=4176 survivors=0 unresolved=0
+t7 evidence: ALL GATES GREEN (3 legs)

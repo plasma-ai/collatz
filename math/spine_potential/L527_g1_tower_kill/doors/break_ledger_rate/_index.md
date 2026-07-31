@@ -1960,3 +1960,25 @@ This entropy bar is superseded as operative — a positive-entropy
 residual-cell word can be computable, so the surviving axis is not
 description/entropy but the height-arrival diagnosis — and the
 operative bar is the section "The bar, Ψ-form (operative)" above.
+
+## The rate-currency gap opened by the corridor closure (tier 0, author-recorded)
+
+The 2-adic Hankel closure of the R1 family
+([[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|the route]],
+candidate, conditional) trades measure strength for coverage, and the
+trade prices a demand in exactly this door's currency. Rochev 2011
+Theorem 1.1's quantitative part gives
+`|L|_2 >= |eta|_2 exp(-(C_0 + eps)(log H)^{3/2})` — weaker than EVERY
+polynomial bound — while the Väänänen–Wallisser SATZ that already held
+the `h/c > theta*` half gives the polynomial `|L|_2 > Lambda H^{-1-theta-eps}`
+(both conclusion shapes now primary-verified at statement level; both
+proofs unaudited imports). Consequence: on the low sub-corridor
+`0 < h/c <= theta*` the corpus now holds irrationality of the R1 seeds
+with NO usable linear-independence measure. Any chain that needs a RATE
+on that band — this door's missing object is precisely the
+divergent-side rate law — has a named, quantified gap: supply a
+polynomial (or any sub-`(log H)^{3/2}`-exponent) measure there, or route
+the rate demand around the theta flank entirely. **Fence:** this block
+bounds nothing and asserts no tier; it names a currency gap the closure
+created, so no future pose books the corridor closure as rate-side
+coverage.

@@ -17,7 +17,10 @@ destination is configurable and defaults under evidence/output/.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import subprocess
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -246,6 +249,17 @@ def check_certificate(cert: dict[str, Any]) -> dict[str, Any]:
         all(r >= profile["bitlength"] and q > V for r, _d, q in expected),
         f"{name}: declared row violates a strict inequality",
     )
+    if "expected_compliant_prefix" in cert:
+        require(
+            profile["leading_compliant_pd"]
+            == cert["expected_compliant_prefix"],
+            f"{name}: full compliant prefix mismatch",
+        )
+    if "expected_terminator" in cert:
+        require(
+            profile["first_noncompliant_pd"] == cert["expected_terminator"],
+            f"{name}: terminator mismatch",
+        )
 
     rooted = None
     if "rooted_path" in cert:
@@ -400,11 +414,47 @@ def check_frontier(payload: dict[str, Any]) -> dict[str, Any]:
             len(full_anchor_profile(v26["n"], threshold)["post_tape"]) >= 2,
             f"V=26 seed fails the all-thresholds sweep at V={threshold}",
         )
+
+    v27 = by_name["new-rooted-V27"]
+    p27w = full_anchor_profile(v27["n"], 27)
+    p28w = full_anchor_profile(v27["n"], 28)
+    require(
+        p27w["leading_compliant_pd"]
+        == [[54, 39, 28], [94, 10, 28], [105, 10, 28]],
+        "V=27 full compliant prefix mismatch",
+    )
+    require(
+        p27w["post_tape"] == [[94, 10, 28], [105, 10, 28]],
+        "V=27 witness failed",
+    )
+    require(
+        p27w["first_noncompliant_pd"] == [116, 10, 4],
+        "V=27 terminator mismatch",
+    )
+    require(p28w["post_tape"] == [], "V=27 seed unexpectedly passes V=28")
+    require(
+        p28w["first_noncompliant_pd"] == v27["expected_V28_blocker"],
+        "V=27 seed's V=28 blocker mismatch",
+    )
+    sweep = {
+        threshold: len(full_anchor_profile(v27["n"], threshold)["post_tape"])
+        for threshold in range(1, 31)
+    }
+    require(
+        all((sweep[V] >= 2) == (V <= 27) for V in range(1, 31)),
+        "V=27 all-threshold sweep mismatch",
+    )
+    require(
+        sum(r >= 95 for r, _d, _q in p27w["leading_compliant_pd"]) == 1,
+        "tape-boundary mutation did not leave exactly one target",
+    )
     return {
-        "settled_by_monotonicity": [1, 26],
+        "settled_by_monotonicity": [1, 27],
+        "first_unsettled_threshold": 28,
         "V24_seed": v24["n"],
         "V25_seed": v25["n"],
         "V26_seed": v26["n"],
+        "V27_seed": v27["n"],
         "V25_seed_at_V26": {
             "post_tape_compliant_count": len(p26["post_tape"]),
             "blocking_pd_anchor": p26["first_noncompliant_pd"],
@@ -415,6 +465,181 @@ def check_frontier(payload: dict[str, Any]) -> dict[str, Any]:
             "blocking_pd_anchor": p27["first_noncompliant_pd"],
             "scope": "failure of this seed only; not nonexistence at V=27",
         },
+        "V27_seed_at_V28": {
+            "post_tape_compliant_count": len(p28w["post_tape"]),
+            "blocking_pd_anchor": p28w["first_noncompliant_pd"],
+            "scope": "failure of this seed only; not nonexistence at V=28",
+        },
+        "V27_threshold_sweep_1_to_30": sweep,
+    }
+
+
+def check_v27_independent_legs(output_dir: Path) -> dict[str, Any]:
+    """Run three structurally separate V=27 replays from the staged home."""
+    n = 14_083_839_511_624_275_732_040_723_641
+    util = HERE / "util"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    jobs = [
+        (
+            "direct",
+            [
+                sys.executable,
+                str(util / "direct_attained_replay.py"),
+                "--n", str(n), "--V", "27", "--sweep-max", "30",
+                "--output", str(output_dir / "v27_direct.json"),
+            ],
+            output_dir / "v27_direct.json",
+        ),
+        (
+            "streaming",
+            [
+                sys.executable,
+                str(util / "streaming_witness_replay.py"),
+                "--n", str(n), "--V", "27", "--sweep-max", "30",
+                "--output", str(output_dir / "v27_streaming.json"),
+            ],
+            output_dir / "v27_streaming.json",
+        ),
+        (
+            "run_sequence",
+            [
+                sys.executable,
+                str(util / "rs_verify_v27.py"),
+                "--cases", "v27",
+                "--output", str(output_dir / "v27_run_sequence.json"),
+            ],
+            output_dir / "v27_run_sequence.json",
+        ),
+    ]
+    reports: dict[str, Any] = {}
+    printed_pass: dict[str, bool] = {}
+    for name, command, destination in jobs:
+        proc = subprocess.run(command, text=True, capture_output=True)
+        require(proc.returncode == 0, f"{name} verifier failed: {proc.stderr}")
+        require(destination.exists(), f"{name} verifier wrote no report")
+        reports[name] = json.loads(destination.read_text())
+        printed_pass[name] = (
+            "PASS" in proc.stdout or "RESULT: ALL OK" in proc.stdout
+        )
+        require(printed_pass[name], f"{name} printed no success verdict")
+    direct = reports["direct"]
+    streaming = reports["streaming"]
+    run_sequence = reports["run_sequence"]
+    require(direct["status"] == streaming["status"] == "PASS", "replay status")
+    require(run_sequence["all_ok"] is True, "run-sequence verifier status")
+    expected_prefix = [[54, 39, 28], [94, 10, 28], [105, 10, 28]]
+    expected_post = [[94, 10, 28], [105, 10, 28]]
+    require(
+        [[r["r"], r["d"], r["Q"]] for r in direct["compliant_pd_prefix"]]
+        == expected_prefix,
+        "direct independent prefix",
+    )
+    require(
+        [[r["r"], r["d"], r["Q"]] for r in streaming["compliant_pd_prefix"]]
+        == expected_prefix,
+        "streaming independent prefix",
+    )
+    require(
+        [[r["r"], r["d"], r["Q"]] for r in direct["post_tape"]]
+        == expected_post,
+        "direct independent post-tape rows",
+    )
+    require(
+        direct["sweep_post_tape_k"] == streaming["sweep_post_tape_k"],
+        "independent threshold sweeps disagree",
+    )
+    return {
+        "status": "PASS",
+        "reports": {name: path.name for name, _cmd, path in jobs},
+        "printed_pass": printed_pass,
+    }
+
+
+def check_auxiliary_instruments(
+    output_dir: Path, witness_report: Path
+) -> dict[str, Any]:
+    """Run the D4 repair, pinned beam-ledger audit, and exact calibration."""
+    util = HERE / "util"
+    assets = HERE / "assets" / "beam_records"
+    beams = sorted(assets.glob("beam_*.json"))
+    require(len(beams) == 28, "expected 28 pinned beam records")
+    manifest = json.loads((assets / "MANIFEST.json").read_text())
+    require(
+        manifest["schema"] == "pinned-heuristic-beam-assets-v1",
+        "bad beam asset manifest schema",
+    )
+    manifest_rows = {row["file"]: row for row in manifest["files"]}
+    require(set(manifest_rows) == {path.name for path in beams}, "beam manifest set")
+    for path in beams:
+        payload = path.read_bytes()
+        row = manifest_rows[path.name]
+        require(len(payload) == row["bytes"], f"{path.name}: byte count")
+        require(
+            hashlib.sha256(payload).hexdigest() == row["sha256"],
+            f"{path.name}: checksum",
+        )
+    jobs = [
+        (
+            "d4_repaired_floor",
+            [
+                sys.executable,
+                str(util / "test_repaired_floor.py"),
+                *sum((["--beam-output", str(path)] for path in beams), []),
+                "--output", str(output_dir / "d4_repaired_floor.json"),
+            ],
+            output_dir / "d4_repaired_floor.json",
+        ),
+        (
+            "v28_boundary",
+            [
+                sys.executable,
+                str(util / "compile_v28_boundary.py"),
+                "--witness-report", str(witness_report),
+                "--beam-dir", str(assets),
+                "--output", str(output_dir / "v28_boundary.json"),
+            ],
+            output_dir / "v28_boundary.json",
+        ),
+        (
+            "free_zone_calibration",
+            [
+                sys.executable,
+                str(util / "free_zone_calibration.py"),
+                "--output", str(output_dir / "free_zone_calibration.json"),
+            ],
+            output_dir / "free_zone_calibration.json",
+        ),
+    ]
+    reports: dict[str, Any] = {}
+    for name, command, destination in jobs:
+        proc = subprocess.run(command, text=True, capture_output=True)
+        require(proc.returncode == 0, f"{name} failed: {proc.stderr}")
+        require("PASS" in proc.stdout, f"{name} printed no PASS verdict")
+        require(destination.exists(), f"{name} wrote no report")
+        reports[name] = json.loads(destination.read_text())
+        require(reports[name]["status"] == "PASS", f"{name} report status")
+    return {
+        "status": "PASS",
+        "beam_asset_count": len(beams),
+        "beam_asset_manifest": "MANIFEST.json",
+        "d4_fixture": reports["d4_repaired_floor"]["fixture"],
+        "d4_audited_beam_count": len(
+            reports["d4_repaired_floor"]["audited_beam_outputs"]
+        ),
+        "v28_boundary": {
+            "first_unsettled_threshold": reports["v28_boundary"][
+                "first_unsettled_threshold"
+            ],
+            "completed_heuristic_envelopes": len(
+                reports["v28_boundary"]["completed_heuristic_envelopes"]
+            ),
+            "fixed_checkpoints": len(
+                reports["v28_boundary"]["fixed_checkpoints"]
+            ),
+        },
+        "calibration_cases": [
+            row["name"] for row in reports["free_zone_calibration"]["cases"]
+        ],
     }
 
 
@@ -437,6 +662,10 @@ def main() -> None:
     payload = json.loads(args.certificates.read_text())
     require(payload["schema"] == "rooted-growth-certificate-v2", "bad schema")
     checked = [check_certificate(cert) for cert in payload["certificates"]]
+    independent = check_v27_independent_legs(args.report.parent)
+    auxiliary = check_auxiliary_instruments(
+        args.report.parent, args.report.parent / "v27_direct.json"
+    )
     report = {
         "arithmetic": "exact Python integers",
         "certificates": checked,
@@ -444,6 +673,8 @@ def main() -> None:
         "exit_register_obstruction": check_exit_register_obstruction(),
         "ternary_digit_loss": check_ternary_digit_loss(),
         "saturation_obstruction": check_saturation_obstruction(),
+        "v27_independent_legs": independent,
+        "auxiliary_instruments": auxiliary,
         "status": "PASS",
     }
     args.report.parent.mkdir(parents=True, exist_ok=True)
