@@ -3368,3 +3368,313 @@ first-class exhibit), 2 OWED/registered evidence legs DELIVERED
 certified (P2 collision table; P1 certified corridor DP), 1
 equivalence audit PASS (F1), 1 calibrator with scope finding (P4),
 2 filing remainders PAID, 0 hollow items. Ledger state: GRADED-WHOLE.
+
+### PREPARE reconciliation marks (parent 4.12 wave + routes crew 60.2 +
+### pool5 71.3 + root 1.15, fast-forward absorption in two pulls;
+### additive beside the grades above — no re-grades)
+
+- **Consumed — the 23.14/23.13 worth-a-node five** [mark, additive]:
+  parent steer 19D095B8 places U-prime, theta_bracket_halfrow_kill,
+  fuel_functional_weld (+re-grade), exact_channel_conductor_carrier,
+  and complexity_lane_closure into the parent's 4.13 ADOPTION DOCKET.
+  Marked consumed-into-docket (final adoption is the parent's pen);
+  standing instruction: hold stable, NO self-expansion of these rows.
+- **stratum_dichotomy_kills** [mark, additive — CONSUMED]: the routes
+  crew (lane B, moved_corner_residue_pincer) resolved the posed child:
+  constructive dodging enemy BUILT (separator family, 3-adic deviation
+  <= 4, aperiodic; bounded dodging generic by g-parity separation),
+  strata proved NON-exhaustive (middle-band witness), hugging stratum
+  emptied off the near-critical face, lever (c) WALLED AS FRAMED with
+  theorem brick + reopening condition. Surviving route levers: the
+  mantissa RATE statement and the adelic sign-rigidity target. The
+  worth-a-node is consumed; its ground is the routes crew's — do not
+  re-survey absent the recorded reopening condition.
+- **pooled_identity_audit_plus_ladder_conversion** [mark, additive]:
+  same wave — the pincer pair remains the routes crew's (standing cut
+  reaffirmed by their lane B landing).
+- **Psi/family-cut fan-out (fenced rows, standing hold F-A/F-B/F-C)**
+  [mark, additive — RE-AIM RECORDED, hold unchanged]: the map-of-record
+  rewrite names the face's single residual gap **G-W1: a per-orbit
+  entropy floor for exponential-growth H2 enemies** (the residual
+  lead's transfer-consumption closure restates the whole face as one
+  firing statement). When the hold lifts, the Psi hunt grades against
+  G-W1's shape, not the older instrument-shape frame — out (i)
+  equivalences are REFUTED (only the one-way domination fence stands),
+  and the Archimedean stabilization datum is DISTINGUISHED, not sole.
+- **Next-lap queue cuts** [mark, additive]: item 2 (ess audit items
+  1–2 probes) is TAKEN — the parent spawned an ess child on the ruled
+  route's open docket (items 1–3 + 5; the statement-shape audit is
+  ruled at the windowed_minimum_bound door: full-conductor consumption
+  fires). Items live after cuts, parent-ranked by 19D095B8: (a) the
+  order-import hunt (periodic_conductor_order_import —
+  composite-conductor multiplicative-order lower bounds + the gcd(Delta,S)>1
+  cyclotomic sub-family refinement), (b) mod2_parity_program door
+  flanks (pointwise avoidance at fixed moduli; GAP A mod-8 adaptive
+  classes, GAP B density at p*), (c) the APPROVED cone-aware-operator
+  definition probe (one shape).
+- **Ledger sanity this wave**: L571 grading record refuted-as-stated
+  by pool5 (keeper-leg + disjointness) but the ROW holds tier 1; L302
+  proved(stale) t0; statement-level repairs without tier moves on
+  L573/L574/L578–L581/L601; foundation rows all hold (L260/L261/L315
+  t2; wall band t1; L565–L568 t0; L528 open). L584→L583 renumber
+  absorbed upstream (canonical word values form).
+
+### Order-import + mod-2 flank fan-out grades (width 4, run wf_d10f81c2-cc3,
+### 4/4 delivered, 0 errors; EXPERIMENT STOOD DOWN WHOLE by the plan's $66
+### gate — SURVEY end row $83.08, gate artifact tmp/experiment/gate/ with
+### reproducible gate_check.py; ALL new rows not-probed; pin defect TENTH
+### reproduction ('opus' x4 requested, claude-fable-5 served 231 recorded
+### rows), graded on merits per 782EB5AF)
+
+Provenance: reports tmp/survey/order_import/01..04_*.md + LEADS.md while
+scratch survives; decisive numbers inlined below per the ledger law.
+PROCESS RECORD, honest: the REVIEW step was cut by the iteration cap
+(SURVEY consumed $83 of the $100/iter cap; REVIEW's pool ~$3) and died
+before writing — this grading block was executed at COMMIT under the
+cap's grace, reading the decisive sections from the report artifacts on
+disk (01 §6/§7/strongest-lead, 02 §0/§7, 03 §0/§10, 04 §6/§7 + the
+LEADS.md weave). Pricing failure named in the plan's post-mortem.
+
+- **import_false_as_stated** — grade: DEAD (the import AS STATED — the
+  displayed statement, not the program; the periodic-core hunt lives on
+  in the re-poses below). Bricks, three independent: (i) the dominant
+  display ord_{M_pi}(2^S) > 2^Delta * M_pi^{Delta/S} is INFEASIBLE for
+  every pattern (demands ord > phi(M) always; smooth envelope of the
+  true min-k criterion (STAR), 03 §2); (ii) against (STAR), exhaustive
+  census through period 22 falsifies at 41 of 115 reduced-conductor
+  classes (10,974 of 252,959 rotations), INCLUDING gcd(Delta,S)=1
+  classes at periods 6,7,11,13,15,16,21 — the lead page's gcd>1 clause
+  under-names the failure set (03 s1_census_orders.py); (iii) 15
+  failing classes are LAMBDA-HOPELESS: the r=0 count bar exceeds
+  lambda(M_pi), so NO multiplicative-order fact — not even a primitive
+  root — can discharge (STAR) there (03 §5; independently 01 Finding 2A
+  with a decidable infeasibility certificate). Failure set NAMED (03
+  §5): (F0) Baker-finite near-convergent core (complete, decided); (F1)
+  algebraic towers (see even_11_17_tower row); (F2) sporadic gcd=1
+  smooth-conductor classes, drivers poly(L)-sized, plausibly finite,
+  unprovably so pointwise. refine: the surviving re-poses are the
+  factor-aware two-clause draft (next row), the lambda-carve-out (01
+  L-a row), and the relation-desert form (01 L-b row) — the IDEA of a
+  periodic-core arithmetic import is alive, its stated single
+  inequality is not. lens: the death is sign-legible — the falsifying
+  data is plus-side; twin data (M=1 total cancellation) is where the
+  statement empties, see the sign-site row. Hand-back to the lead page
+  (filing debt 1). consumed: pending (rides this digest, high).
+- **factor_aware_two_clause_repose** — grade: WORTH A NODE (not-probed;
+  decisive evidence read from 02 §0/§7 on disk). The 02 agent's verdict,
+  theorem-shaped: NO pure per-factor order statement recovering (STAR)
+  at all r < r_0 exists — obstruction 4-part, named exactly: (STAR)
+  false at calibration classes for exact windows (deficits 1.7x-56.3x
+  tabulated); the count side CANNOT descend to factor moduli (3-step
+  argument, 02 §2.2); the order side descending only loses; and the
+  small orders are FORCED — the exponent-share collapse FA-L1 (every
+  primitive prime p of Phi_e has e | p-1 and e | d | S, so 2^S kills
+  the e-part of the order at EVERY prime of the factor simultaneously;
+  at the d=3 conductor per-prime order health is essentially PERFECT —
+  2 primitive root at two of three primes — and the factor index is
+  still 95040 = 432 forced x 220 lcm-collapse FA-L2). The only viable
+  re-pose is the drafted two-clause FACTOR-AWARE IMPORT (02 §7.1):
+  (FA-I) arithmetic tail — for r >= R(pi), (STAR) holds, with the
+  per-factor demand floor lcm_e omega_e >= phi(M_pi)/(X_d * prod_e
+  e^{nu_e}) (FA-L1 conceded up front; X_d caps residual indices +
+  collisions); (FA-II) finite window — r < R(pi) by exact decision with
+  certified theta-cost budget. Calibrated: d=3 class R=21 (true failing
+  window exactly r=0..20), d=2 classes R<=16, G=61 cancellation shrinks
+  window 21->4. Posed sub-problem (child-shaped): mint FA-L1/FA-L2 as
+  claim-grade lemmas + the R(pi) onset formula, then attack the X_d cap
+  — the SOLE open arithmetic content. What landing buys: all-pattern
+  PP-COS-ESC on the whole gcd>1 sub-family as arithmetic + certified
+  sweep. lens: completion pair (T,T_-) per L146/L147 t1; sign-site =
+  the C_pi-reduction clause EXACTLY — executed twin test with numbers
+  (02 §5): raw-factor draft asserts ord_139(2^11) = 138 > 16 = count
+  and FALSE-KILLS the realized twin 17-cycle; the C_pi-reduced draft
+  sees M^{(e)} = 1 and abstains; realized twin cycles are total
+  cancellation G = |F| at all three seeds (1,5,17). Dead end recorded
+  with witness (02 §7.2): no G-lower-bound clause can replace (FA-II)
+  (G=1 occurs at decided d>1 classes: period-12, 48 rotations; the
+  period-15 K=12 class). Scope honest: periodic-core boundary; not
+  L260/L261 bulk, not L528. consumed: pending.
+- **relation_desert_reformulation** — grade: WORTH A NODE (not-probed;
+  decisive evidence read from 01 §6/§7/strongest-lead on disk).
+  Reformulation-entry per anatomy: direction FOREIGN => import; the
+  import's dominant case is equivalent (elementary, two-sided, loss
+  O(log^2 M); agent's R1-R3, candidate-proof level — the bridge audit
+  is part of the pose) to: the relation lattice Lambda_{M_pi} = {(a,b):
+  2^a 3^b == 1 mod M_pi} contains no point of length <~ 2^Delta/S off
+  the line Z(S,-Delta). This is the exact object of Varju
+  arXiv:2104.04367 [SRC] — the ONLY published pointwise-all-Q supply:
+  lambda_2 = omega(log Q), ineffective (explicit-exponent repulsion
+  engine Thm 4, alpha = 7eps^2/512). Posed sub-problem (child-shaped):
+  (i) audit the R1-R3 bridge; (ii) lambda_2 census over period-15/16
+  classes (one dlog per prime factor; machine-verified at 15 ground
+  classes already: lambda_2 at 10^5-10^10 with lambda_1 = +-(S,-Delta)
+  exactly); (iii) the sized-down theory ask — a Baker-effective bound
+  for gcd(2^a 3^b - 1, 3^Delta - 2^S) in the bounded regime ||(a,b)||
+  <= K*Delta (stateable per-relation, NOT behind fence 2's factoring
+  wall). Kill-or-confirm: any census class with a short off-line
+  relation kills the re-posed import before more is invested. Must
+  absorb the census falsification: the desert re-pose carries the
+  lambda-carve-out routing (next row) for the infeasible classes.
+  lens: sign-site = the +1 enters through M_pi (twin: lattice
+  degenerates to Z^2 at M=1, statement correctly empty; verified in 01
+  §1 twin protocol). consumed: pending.
+- **lambda_carveout_repose** — grade: WORTH A NOTE (re-pose spec +
+  decidable routing rule; upgrade = fold into whichever re-pose the
+  parent adopts). 01 L-a: refine the import with the feasibility
+  certificate lambda(M_pi*3^r) > min_k 2^{k*Delta}*ceil(M_pi*3^r/B^k)
+  routing infeasible classes to the decision engine (decidable, cost
+  O(M^theta) per class), plus the r-tail compressed to one
+  3-free-part inequality (01 §0.2). Twin: certificate fails at M=1,
+  statement goes vacuous — consumes gcd(C,F) correctly. Probe: run the
+  certificate over the period-15/16 census; check it isolates exactly
+  the criterion-losing classes.
+- **yah_termination_certificates** — grade: WORTH A NODE (not-probed;
+  decisive evidence read from 04 §2.5/§6/§7 extracts + weave). The one
+  published, kill-direction, pointwise, fence-legal mechanism found at
+  the door's exact statement shape: Yolcu-Aaronson-Heule exact-string
+  rewriting termination certificates (SAT-searched natural/arctic
+  matrix interpretations; their Thm 6 is a machine-certified "every
+  nonconvergent trajectory hits {2,3,4,6} mod 8", i.o. free by
+  tail-invariance; their unary-negative theorem is the creature test
+  in print; [SRC] per the report). Dock at the b_N level: encode the
+  corner all-odd/low-lift quota system and the mod-8 demand-restricted
+  system as nondeterministic exact rewriting. Posed sub-problem
+  (child-shaped, staged): (a) encoding driver (parity_transfer_law as
+  rule schema; faithfulness harness vs the report's LEG1); (b) the
+  encoding lemma (termination <=> the door statement's sufficient
+  form) at candidate-proof rung; (c) SAT interpretation search dims
+  2-6, both semirings, negative branching, on the RESTRICTED systems
+  (~days CPU); (d) any certificate ships with exact stdlib verifier +
+  five mutation teeth (deposit flip / twin UNSAT / separator bit /
+  matrix perturbation / repunit pricing); search failure ships the
+  failure geometry as a brick and re-aims at reload_frequency_pricing.
+  What landing buys: GAP A/GAP B door-bar-legal kill or bar-legal
+  partial credit (a fixed-credit-slack quota system). Fence-legal per
+  the report: repunit brick evaded by full-string state (no
+  fixed-modulus closed dynamics); no equidistribution step;
+  margin-covariant certificates respect the 450/465 knife-edge. lens:
+  sign-site = the margin account m_0 + S_N >= 2^{H_N} (door bar item
+  3); twin dies by soundness (twin encoding must be UNSAT — mutation
+  tooth 2); creature answered by the published unary-negative theorem.
+  Door bar items 1-5 answered in the report's §2.5/§3.5 — REVIEW notes
+  the encoding-faithfulness lemma as the honest first obstacle.
+  consumed: pending.
+- **even_11_17_tower** — grade: WORTH A NOTE (the probe IS the upgrade;
+  TOP of the next probe queue). 03 L-B: the tower (D,S) = (22,34)*m
+  has ord_F(2^S) pinned at 2^{Delta+O(1)} for ALL six computed members
+  m=1..6 (conductors 2^35..2^187), every member failing (STAR) on a
+  Theta(Delta)-long r-window. Probe: test m=7,8 by factoring the
+  cyclotomic parts — persistence = the import dies as posed on an
+  INFINITE family (re-aims the whole hunt at the two-clause re-pose);
+  breakage = the failure set plausibly finite. sign-site: inherited
+  from the family frame (C_pi reduction).
+- **near_primitive_root_reframing** — grade: WORTH A NOTE. 03 L-A: the
+  import <=> near-primitive-root of 3 at M_pi up to gcd(ord_3, Delta)
+  <= Delta; identities verified on 114 classes. Reframing coordinate
+  for any re-pose work.
+- **frozen_window_law** — grade: WORTH A NOTE. 03 L-C: failing
+  r-windows are [onset, ~Delta/log2(3)], onset controlled by
+  (1+sigma+a); exact on all 41 failing classes. Feeds (FA-II) window
+  budgets and any shape-aware count.
+- **lambda_hopelessness** — grade: WORTH A NOTE (hand-back datum,
+  rides the digest). 03 L-D: count_0 >= lambda(M_pi) at 15 classes —
+  the import is unsatisfiable there by ANY order statement; only
+  decisions or a shape-aware count close them. CONVERGENCE: 01
+  Finding 2A arrived at the same fact independently with a decidable
+  certificate.
+- **necklace_cancellation_invariant** — grade: WORTH A NOTE. 03 L-E:
+  G = gcd(C_pi, F) is a necklace invariant; cancellation is
+  NON-MONOTONE for the criterion — can CREATE failures ((24,38),
+  (38,60), (35,55) at G=139). Kills the naive "more cancellation =
+  easier" heuristic; converges with 02's finding that count scales
+  down with G while omega is G-insensitive.
+- **twin_full_cancellation_sign_site** — grade: WORTH A NOTE
+  (sign-site datum, two agents independently). 03 §7 + 02 §5: all
+  three realized twin cycles (seeds 1, 5, 17) have TOTAL cancellation
+  G = |F|, hence M = 1 — the import's statement is empty exactly at
+  realized cycles, its truth elsewhere is sign-blind, and the entire
+  sign-awareness of the periodic program lives in the M_pi = 1 cell
+  (integral traveling point = realized cycle); plus-side M_pi = 1
+  empty through L = 14 except pattern (2). This is the executable
+  twin test made a reusable datum.
+- **reload_frequency_pricing** — grade: WORTH A NOTE (the door's
+  cheapest genuinely-open lemma per the 04 agent; no published dock —
+  shrinking targets are measure-typical, games prove the dodger's
+  side). LEG4 dyadic rigidity (3^D == c mod 2^k solvable only on one
+  coset of 2^{k-2}Z) as skeleton vs the {1,2}-walk positioning cost.
+  A found YAH certificate would BE this inequality in closed form.
+- **entropy_compression_shape** — grade: WORTH A NOTE (shape, not
+  probe). 04 LEAD C: H2(1/2) = 1 explains the measured 0.50 all-odd
+  ceiling as information-critical; missing lemma = per-hop
+  incompressibility of the parity transcript against adaptive
+  steering (3-bits-per-hop skeleton). No published instance at a
+  deterministic critical carrier.
+- **species_map_absence** — grade: WORTH A NOTE (durable fence
+  extension; future surveys never re-walk). 01 §3/§7: nine species
+  graded with unconditional/GRH/a.e. split; the strongest published
+  pointwise supply AT THIS FAMILY is ord = omega(log M), |<2,3>| =
+  omega(log^2 M) (Hernandez-Luca, Corvaja-Zannier 2005, Varju [SRC
+  via Varju's recap]) — log factors above trivial, nothing more; the
+  absence above is STRUCTURED (a.e. thin-family / all-Q APR
+  quasi-polylog ceiling / density-in-p wrong variable / effective
+  wrong quantity-direction).
+- **gap_ab_graded_absences** — grade: WORTH A NOTE (graves extension,
+  door-facing — the door page is the parent's pen, rides the digest).
+  04 §6: eight lanes graded absent with named deaths: covering
+  systems (static-input; growing-moduli measure escape); unavoidable
+  sets/return words (fixed-automaton species; depth-symmetry empties
+  the word shadow); odometer/profinite (covariance break named: one
+  adversarial letter steps phase and sample clocks at once; content
+  collapses onto the order import); S-unit congruence conclusions
+  (relation-consuming; docks only on the periodic core); digit
+  statements on structured reals (member-wise algebraic relations
+  needed); hostile sampling (direction theorem: source-good =>
+  sample-good — wrong direction); constrained-expansion blocks
+  (anti-automaticity); scale-recursion paradigms (closedness
+  disqualifier; scale invariance FORBIDDEN by the margin-linear
+  450/465 knife-edge).
+- **sibling_audit_flag** — grade: WORTH A NOTE (audit flag,
+  hand-back). 03 L-G: the import lead page's twin clause "can change
+  gcd(C_pi, F)" is NOT realized by the bare deposit flip (C^- = -C_pi
+  exactly, gcd unchanged); any change must come from re-anchoring —
+  the page's twin paragraph needs its own audit. Parent's read at
+  adoption.
+
+CUT-AT-PLAN rows this pass (plan 23.15, reasons never merits):
+windowed-coset-minima re-fan (graded ground; parent's pen);
+Psi/family-cut fan-out (standing hold F-A/F-B/F-C; G-W1 re-aim
+recorded); cone-aware operator as survey angle (the approved
+EXPERIMENT probe — carried UNRUN, spec complete in plan 23.15, next
+probe-first pass); fifth agent / separate GAP B angle (width pricing
+under the $100 cap); dedicated a.e./GRH order-bounds agent (fence 7;
+folded into 01 as the stated split).
+
+NOT-PROBED remainder (EXPERIMENT stand-down, gate artifact on disk):
+every row above is not-probed. Next probe queue, value order: (P-a)
+even_11_17_tower m=7,8; (P-b) lambda_2 census period-15/16 (+
+lambda-carve-out certificate over the same sweep); (P-c) the carried
+cone-aware-operator definition probe (plan 23.15 spec, K-a/K-b/K-c
+battery); (P-d) YAH encoding driver first leg (cheap faithfulness
+harness before any SAT spend).
+
+NAMED FILING DEBT (next iteration's first order, before any new
+fan-out): (1) hand-back sharpening of
+math/g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/
+(falsification set + infeasible display + lambda-hopelessness +
+sibling_audit_flag + pointer to the FA re-pose; scout pen, claim-level
+lead); (2) route/lead filings per anatomy for the three worth-a-node
+rows (factor_aware_two_clause_repose; relation_desert_reformulation;
+yah_termination_certificates) with decisive evidence copied in-repo
+(census table + tower data + twin table + 02 calibration) at filing;
+(3) korobov x sampled_seed_digit x parity_transfer_law compose mark +
+funding_even_bank change-of-variables note (standing carry-overs,
+cheap folds).
+
+Iteration product summary: 3 worth-a-node (two import re-poses + the
+YAH door dock), 11 worth-a-note, 1 dead-as-stated with three
+independent bricks and refine named (the headline: the parent's ONE
+arithmetic import is falsified as displayed, with the weakened
+two-clause re-pose drafted and calibrated), 5 cut-at-plan, 0 hollow
+agents, 0 ungraded remainder. Ledger state: GRADED-WHOLE; corpus
+filing debt named above (REVIEW step died at the cap before filing —
+process record at the top of this block).

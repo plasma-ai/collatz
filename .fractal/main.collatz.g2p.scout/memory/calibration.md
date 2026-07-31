@@ -392,3 +392,24 @@ updated: 2026-07-29T15:16:23Z
   zero slack; the filing remainder (an atlas section + one lead page)
   was named rather than crammed. A 5-item debt + fresh grading is the
   ceiling for one $20 REVIEW.
+
+## Fan-out burn — width-4 order-import recording (NEWEST width-4 row;
+## supersedes the moved-corner row for pricing dense mixed briefs)
+
+- Width 4, opus-pinned/fable-served (pin defect TENTH reproduction),
+  two literature-heavy + two theory+compute briefs with venv/sympy
+  scratch: 51.6 min wall, 802,022 subagent tokens, 4/4 delivered, 0
+  errors. SURVEY-step total $83.08 (launch + 5 poll windows + lead
+  -section reads + weave executed in-step under a draining pool). The
+  $80 salvage line was correctly held through (healthy profile, live
+  scratch); the weave-first triage under the draining pool worked —
+  LEADS.md landed before the last agent returned, then was corrected.
+- CONSEQUENCE (binds the next PLAN): width 4 at this brief density +
+  in-step weave leaves REVIEW ~$3 under the $100/iter cap — REVIEW
+  died unwritten and the grading ran at COMMIT on the cap's grace.
+  Price width 4 SURVEY at $76-84, and either drop to width 3, get the
+  cap raised (~$120), or explicitly budget the grading at COMMIT.
+- EXPERIMENT gate pattern that worked: the plan's binary $66 gate was
+  executed by the codex seat as a reproducible artifact
+  (gate_check.py + captured activity row) — zero-dispatch stand-down
+  now leaves an auditable record instead of a bare claim.
