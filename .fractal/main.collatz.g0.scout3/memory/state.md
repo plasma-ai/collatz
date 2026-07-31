@@ -54,15 +54,28 @@ updated: 2026-07-31T11:54:24Z
 - Ground served: the relative_phase_wall (sixth corner_window
   amendment) — phase-blind summaries at full modulus cannot decide the
   corner containment; surviving demand is phase-sensitive at t = 0
-  (Fourier: arg f(xi), never |f(xi)|). NOTE: the wall page is pending in
-  the parent's uncommitted 2.15 working tree — not citable until it
-  merges; NODE.md carries its content as directive.
+  (Fourier: arg f(xi), never |f(xi)|). The wall page is COMMITTED and
+  citable (`doors/corner_window/relative_phase_wall.md` + evidence dir);
+  the door index carries it as the sixth amendment, and
+  `leads/linear_form_kernel/` now states the bridge obligation as
+  forced by theorem (a usable bound must consume the inhomogeneous
+  phase itself).
 - g1's named object: proved small-residue containment for the LINEAR
   closure form at full modulus (`leads/linear_form_kernel/` = the
   standing pose shape).
-- Two pre-filters gate every candidate before depth: carry_collapse
-  one-sided kill (S-degree <= 1; degree-<=2 closed whole by
-  degree_two_carry_forms) and the translation-invariance pre-kill.
+- THREE pre-filters gate every candidate before depth, all now named
+  lens sections or wall pages: (a) carry_collapse one-sided kill
+  (S-degree <= 1; degree-<=2 closed whole by degree_two_carry_forms;
+  formalized in `wiki/approach_vetting.md`), (b) the
+  translation-invariance pre-kill (the wall page), (c) the
+  cover-pricing kill test (`wiki/approach_vetting.md`: any
+  cover-and-exclude instrument is priced occupancy-floor vs
+  census-ceiling BEFORE construction).
+- Published-frontier note on the bilinear layer (degree_two_carry_forms
+  §8, from scout2's Böhm–Sontacchi brief): no published
+  bilinear/quadratic layer exists on the cycle-equation numerators —
+  survey angles hunting published machinery at that exact layer are
+  low-yield by record.
 - Tranche: $300, $100/iter cap, ~$100–115 measured per width-5
   iteration, $20 wind-down reserve => ~two fully priced survey
   iterations. PLAN prices each iteration whole as go/no-go.
