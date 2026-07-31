@@ -477,3 +477,128 @@ export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 55.6
+
+**Model:** Claude Fable 5 (`claude-fable-5`, attached AUDIT seat)
+**Timestamp:** 2026-07-31T00:20:07Z
+**Central product:** the lot-6 (L618 size-law addendum) verdict section of
+`report/report.md` — verdict `refuted-as-stated` (false base-window
+consequence, false perfect-matching/odd-term sentence, 75-of-135 sandwich
+coverage against an all-135 claim, ungated exception lists, a checksum
+manifest naming three absent files, the undefined F-cap inventory, and a
+strict part (e) failure on the declared tier-0 L618(ii) premise; the central
+Dirichlet-only two-sided law, rescaled dual, valuation law, 135-pair finite
+arithmetic, and both fixtures surviving the independent exact route) — plus
+the `harness/lot6/` exhibit and the RECORD.md/independence-section updates
+closing the six-lot docket.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from fresh artifacts, never the record's self-assessment:
+
+- **Contract check (verify.md, clause by clause).** Parts (a)–(e) all
+  substantive: (a) restates the T-form law, valuation law, conductor
+  estimate, rescaled dual, F-cap, M-formula, and fixtures — each display
+  verified against the frozen page this pass; (b) carries all sixteen
+  canonical checklist rows with per-row verdicts, not-applicable filed as
+  verdicts, and the evidence-tests-its-own-clauses discipline checked at its
+  home; (c) re-derives the three weakest steps in the verifier's own words —
+  this seat re-checked each: the telescoping 3-exponent/2-slip matching
+  argument with the stronger `c_{r,j} < 3` tail (two parity tails of
+  `1/q_k` under `q_{k+2} >= 2q_k`), the rescaled-digit perturbation bound
+  `|log2(a*_n/a_n)| <= |delta_n| + a_n|delta_{n-1}|` summing under
+  `7/q_{r+1}`, and the two-base valuation induction with strict ultrametric
+  minima — each sound; (d) exhibits every attack with stated rerun commands;
+  (e) is filed dual-reading — strict FAIL on the page's express derivation of
+  its law from tier-0 L618(ii) (honestly labeled, no silent promotion),
+  pending same-filing reading recorded for the commissioner's ordering.
+  Verdict words spelled in full throughout. No `NOT YET AUDITED` text
+  remains anywhere in the report (grep count 0).
+- **Refutation witnesses verified at source with this seat's own third
+  route** (`tmp/audit/55_6/audit_witness_check.py` — CF digits extracted by
+  exact Moebius power comparisons, disjoint from the author's hard-coded
+  list and the harness's atanh intervals; transcript
+  `tmp/audit/55_6/audit_witness_check.out`, ends `ALL AUDIT WITNESSES
+  VERIFIED`):
+  (1) the frozen page's "Base honesty" bullet asserts the `j = 4, 5` windows
+  are "EMPTY by the law", derived from failure of the sufficient pass
+  condition — an invalid converse whose conclusion is exactly false: this
+  seat's own enumeration gives the depth->=2 windows `j=5: {3}` raw
+  (`4·K_{3,5} = 812529386124876 < |D_5| = 420491770248316829`) and
+  `j=4: {2}` stripped (`4·T_{2,4} = 1996 < 7153`), matching the report's
+  table digit-for-digit (a first enumeration by this seat that naively
+  included the vacuous depth-1 pairs also breaks the EMPTY sentence — the
+  refutation is convention-robust);
+  (2) the frozen derivation-of-(2) paragraph calls the unique perfect
+  matching at odd m "the unique odd term" — false: at `(0,3)`,
+  `B_3 = 64` is even, the unique odd term is the all-unmatched
+  `A_3·A_2 = 153`, `K_{0,3} = 217` (own arithmetic);
+  (3) the O(3) hard reading of the M-formula is false at `(11,13)`:
+  `b_11 = 301992`, `M = 125764`, `p_11 − M = −21`, and
+  `2^24·q_12 < q_13·q_14 < 2^25·q_12` puts the main-term excess strictly in
+  (3,4) bits (own arithmetic);
+  (4) evidence at source: frozen `probe.py:14` defines
+  `TARGET_JS = {6,8,10,11,12,13,15}` gating the sandwich (75 = 6+8+10+11+12
+  +13+15); the frozen `pairs.tsv` counts 135 rows with exactly 75 nonblank
+  `sandwich_checked` (this seat's own awk count) against the page's "all
+  135 rows" sentence; the three exception lists are serialized but never
+  exit-determining (sole hard gate: the factor-two `AssertionError`);
+  `SHA256SUMS.txt` names `SUMMARY.md`, `run.stdout`, `run.stderr`, all
+  absent from the frozen archive;
+  (5) "configuration"/`m2`/`m3` have no definition anywhere in the frozen
+  L618 subtree (grep of `_index.md`/`_proof.md`).
+- **Load-bearing evidence re-run fresh**
+  (`tmp/audit/55_6/harness_rerun.txt`, printed output read this pass):
+  `tmp/venv/bin/python harness/lot6/run_all.py --frozen-root
+  tmp/frozen/lot6` ended `LOT6 HARNESS PASSED: 5/5 independent/finding legs
+  passed and 5/5 planted controls/repairs flipped to nonzero`, 10/10 RUNNER
+  VERDICT rows PASS, exit 0. The (14,11) wall fixture reproduces exactly in
+  the rerun output (bits 16,609,676 / 16,911,668 / 16,785,897, excess
+  125,771, unit-depth excess 46, gcd 1), as do the j=11 ladder
+  `[24706, 1514, 459, 120, 36, -4]`, the raw-K −14 slack, and the exact
+  deviation maximizer `(11,13)`.
+- **No decorative leg.** The runner read at source fails any control that
+  does not flip (`failures` list; the `n/n` sentence prints only on the
+  all-pass path where it is true by construction). Each leg has a nameable
+  failing input: the independent leg's factor-one strengthening control
+  fails at the real factor-two boundary; the parity leg detects the actual
+  frozen sentence and its control repairs that sentence through the same
+  detection path; the coverage control widens `TARGET_JS` through the real
+  probe run; the exit-gate control installs the missing gate on the real
+  mutant; the manifest control rewrites the receipt to present-only files
+  through the real hash-verification path. The verifier's exact legs carry
+  no float calls (`log2_three_bounds` returns Fractions); the frozen-root
+  bytes the harness ran against byte-match this seat's own `git archive`
+  pin extraction (`diff -r`, sole extra file `lemmas.md`, itself
+  pin-matching).
+- **Part (e) re-read this pass** from
+  `git show main.collatz.g0:math/lemmas.md`: L375 tier 2; L372, L328, L5,
+  L118, L167 tier 1; L337, L618 tier 0; the only stale marks sit on
+  unrelated L302/L303 — identical to the report's claims, and the frozen
+  ledger agrees on every consulted row.
+- **Fences held.** `git status` lists only node-local paths (RECORD.md,
+  memory, report.md modified; harness/lot6 and the 55.6 plan untracked);
+  no tracked corpus file touched; no merge; inbox `0 unread (0 total)`;
+  subscriptions header-only. RECORD.md is current: lot 6 filed with a
+  faithful summary separating the surviving mathematics from the refuted
+  consequence/proof-sentence/evidence surfaces, and the Open section names
+  no remaining lot — the six-lot docket is complete pending the
+  COMMIT/completion tail.
+
+No tracked-text correction needed: no overstated label found — the report,
+RECORD.md, and the execute record state exactly what the reruns and this
+seat's own arithmetic support, and no tier or door-bar motion was made
+anywhere.
+
+**Audited-state fingerprint (recorded last, after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-input hash, as
+expected: every 55.6 change lives under the node's own tree, which the token
+excludes; the corpus surface is untouched. Exact command run:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5"; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_de_pool5/.fractal/main.collatz.g0.verify_de_pool5/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

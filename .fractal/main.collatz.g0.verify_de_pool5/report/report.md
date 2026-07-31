@@ -3,7 +3,7 @@
 **Vehicle:** `main.collatz.g0.verify_de_pool5` (isolated verify steward)  
 **Commissioning branch:** `main.collatz.g0`  
 **Frozen commit:** `89b835b86671272d3df6294079cd1d5f69274f8f`  
-**Batch state:** pre-adjudication; five of six lots audited. No tier or door-bar
+**Batch state:** pre-adjudication; all six lots audited. No tier or door-bar
 motion is asserted here.
 
 The frozen artifact was extracted with:
@@ -14,7 +14,7 @@ git archive 89b835b86671272d3df6294079cd1d5f69274f8f |
   tar -x -C .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
 ```
 
-The frozen read set through lot 5, always under that extracted root, was:
+The frozen read set through lot 6, always under that extracted root, was:
 
 - `wiki/nodes/verify.md`;
 - `math/lemmas.md`;
@@ -56,7 +56,12 @@ The frozen read set through lot 5, always under that extracted root, was:
 - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/mixed_rung.md`,
   read because the lead expressly delegates its proof to sections 2--3; and
 - `math/g0_cycles/L372_area1_shell/_proof.md`, at the named (S), (V), and
-  Cond+ carrier sites consumed by lot 5.
+  Cond+ carrier sites consumed by lot 5;
+- `math/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum.md`; and
+- the complete frozen
+  `math/g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/`
+  directory: `_index.md`, `probe.py`, `pairs.tsv`, `result.json`, and
+  `SHA256SUMS.txt`.
 
 The sole live-parent read was
 `git show main.collatz.g0:math/lemmas.md`, for part (e). No live working tree
@@ -83,10 +88,13 @@ or other branch content was read.
   `NO_NEW_MERGE_COMMITS`. At iteration 55.5 PREPARE the worktree was clean.
   Lot-5 extraction then listed only the expected node-local PREPARE memory edit
   and 55.5 plan; `MERGE_HEAD` was absent and
-  `git log --merges main.collatz.g0..HEAD` again printed nothing.
+  `git log --merges main.collatz.g0..HEAD` again printed nothing. Iteration
+  55.6 PREPARE began from a clean worktree; lot-6 extraction then listed only
+  the expected node-local PREPARE memory edit, plan, and new harness. No
+  `MERGE_HEAD` or new merge commit appeared.
 - **Invariant base.** `git merge-base HEAD main.collatz.g0` printed
   `89b835b86671272d3df6294079cd1d5f69274f8f` both before the audit and at
-  each verdict filing, including lot 5.
+  each verdict filing, including the lot-6 PREPARE and extraction checks.
 - **Pin.** `git cat-file -t
   89b835b86671272d3df6294079cd1d5f69274f8f` printed `commit`.
 - **Committed-byte intake.** `git archive` extracted the pin. The check
@@ -100,7 +108,11 @@ or other branch content was read.
   compared each extraction digest with `git show <pin>:<path>` and printed six
   `BYTES_MATCH` rows. Lot 5 made a fresh whole-commit extraction under
   `tmp/frozen/lot5/`; its transcript records the complete six-file lead
-  inventory, exact line counts, and SHA-256 digests.
+  inventory, exact line counts, and SHA-256 digests. Lot 6 freshly extracted
+  the complete L618 claim subtree. A corrected blob-fidelity loop printed
+  `BYTE_MATCH` for the addendum and all five `size_law_135` files; its first
+  attempt is also recorded because a zsh variable shadowed `PATH` before any
+  comparison was made.
 - **Subscriptions.** The first-plan check found two automatic subscriptions,
   `main.collatz.g0/public` and `main.collatz.g0/outbox`. Neither feed had been
   read. Both were removed; `fractal radio subs --json` then printed `[]` and
@@ -110,10 +122,12 @@ or other branch content was read.
   contamination. At iteration 55.3 PREPARE, extraction, and lot-3 filing it
   again printed `[]`. At the first 55.4 PLAN and lot-4 extraction it again
   printed `[]`; the final lot-4 gate did too. It printed `[]` again at 55.5
-  PREPARE and lot-5 extraction. No subscription was added.
+  PREPARE and lot-5 extraction. The mandatory 55.6 first-PLAN and lot-6
+  extraction checks again printed `[]`. No subscription was added.
 - **Inbox.** Passive listings printed `0 unread (0 total)` and `[]`. There
   were no arrival UUIDs, including at the final 55.4 gate and at lot-5
-  extraction. The inbox remained sealed.
+  extraction. Iteration 55.6 again printed `0 unread (0 total)`, so there are
+  no lot-6 arrival UUIDs to record. The inbox remained sealed.
 - **Single-mind fence.** Lots 1--3 neither read nor consumed NEW-1/NEW-3/NEW-4.
   Lot 4 necessarily read those commissioned target surfaces and attacked them
   first, but no leg consumed any of them as support. The NEW-4 consequence was
@@ -121,7 +135,9 @@ or other branch content was read.
   generalization was rejected at its first unsupported quantifier. Lot 5's
   target, evidence, and independent legs contain no reference to NEW-1,
   NEW-3, NEW-4, `renewal_reach`, the obstruction generalization, or the
-  residue-shape/1-heavy-run material.
+  residue-shape/1-heavy-run material. Lot 6 likewise uses only the L618
+  addendum, elementary continued-fraction facts, and its own frozen evidence;
+  it neither reads nor consumes any single-mind lot-4 material.
 - **Disjoint reproduction.** The frozen S1 checker starts from a pinned CF
   prefix certified by power comparisons, uses cumulative products, and uses
   floating logarithms. The frozen S2 intake checker derives digits by an
@@ -161,7 +177,15 @@ or other branch content was read.
   and evaluated finite sites by changed-monomial modular sums and exact power
   comparisons. The mathematical leg imports no target source. Separate
   behavioral legs intentionally mutate or inspect the frozen programs to test
-  exit and coverage claims.
+  exit and coverage claims. For lot 6, the frozen program starts from a
+  hard-coded digit list, builds convergents and \(K\) by scalar recurrences,
+  and evaluates \(H_n\) by quotient. The verifier instead enclosed
+  \(\log_2 3\) by rational atanh series with proved tails, extracted the common
+  interval-Euclid prefix, formed convergents by matrix products, formed
+  moderate \(H_n\) by a binary geometric-polynomial identity, and formed
+  \(K\) by transfer-matrix action. Integers and rational intervals alone
+  decide that leg. `evidence_attack.py` intentionally executes or mutates the
+  frozen source only for separate coverage, exit-policy, and receipt attacks.
 - **L618 consumption.** Lot 1 used only the recurrence restated on its page.
   Lot 2's target proof does consume L618(i)'s transfer determinant and the
   recurrence/valuation consequences of L618(ii); those clauses remain tier-0
@@ -178,7 +202,14 @@ or other branch content was read.
   sign-site paragraph. The independent H4 leg directly enumerates finite
   matchings but does not re-audit L618's universal identity; every such
   consumption is flagged in the corresponding part (e). Lot 5 does not cite
-  or consume L618.
+  or consume L618. Lot 6 audits only the addendum's size law. Its independent
+  finite leg consumes the recurrence and coefficient definitions restated on
+  the addendum and reconstructs their 135 instances; the prose derivation
+  separately proves the matching expansion from that recurrence. It does not
+  re-audit L618(i)'s transfer determinant, L618(iii)'s gcd law, or any other
+  core-identity clause. The target page's own express appeal to tier-0
+  L618(ii) is nevertheless load-bearing under the strict part-(e) reading and
+  is flagged there rather than silently promoted.
 
 ## Lot 1 — `s1_size_lemma`
 
@@ -2095,24 +2126,326 @@ support.
 
 ## Lot 6 — L618 size-law addendum
 
-**NOT YET AUDITED — no verdict.**
+**Verdict: refuted-as-stated.**
+
+The central Dirichlet-only size law and the exact valuation law survived
+independent derivation. The filed page nevertheless contains an exact false
+consequence: its claimed empty \(j=5\) base window contains \(r=3\), since
+\[
+ K_{3,5}=203132346531219,\qquad
+ 4K_{3,5}=812529386124876
+ <|D_5|=420491770248316829.
+\]
+Its valuation proof also identifies the wrong matching as the unique odd term.
+The evidence surface independently falls: the cited checker tests the c=4
+sandwich on only 75 of 135 rows, none of its three exception lists determines
+its exit status, and its checksum receipt names three absent files. These are
+pre-adjudication findings on the addendum only; they neither re-audit nor move
+the standing of L618's core identity.
 
 ### (a) Restatement
 
-NOT YET AUDITED.
+Put \(\alpha=\log_2 3\), let \(p_n/q_n\) be its convergents, and put
+\(\delta_n=p_n-\alpha q_n\). For \(0\le r<j\), the page uses
+\[
+ K_{r,r}=0,\quad K_{r,r+1}=1,\quad
+ K_{r,n}=A_nK_{r,n-1}+B_nK_{r,n-2},
+\]
+where
+\[
+\begin{aligned}
+A_n&=3^{q_{n-2}}\sum_{t=0}^{a_n-1}
+       3^{(a_n-1-t)q_{n-1}}2^{tp_{n-1}},\\
+B_n&=2^{a_np_{n-1}}.
+\end{aligned}
+\]
+Let \(N_{r,j}\) be the ordinary continuant of
+\((a_{r+2},\ldots,a_j)\), so that
+\[
+q_j=N_{r,j}q_{r+1}+N'_{r,j}q_r,\qquad
+\frac{q_j}{q_{r+1}+q_r}\le N_{r,j}\le\frac{q_j}{q_{r+1}}.
+\]
+With the intended finite-window meaning
+\[
+c_{r,j}=\sum_{n=r+2}^{j}a_n|\delta_{n-1}|,
+\]
+the statement of record is
+\[
+3^{q_j-q_{r+1}}2^{-c_{r,j}}
+\le K_{r,j}\le
+N_{r,j}2^{c_{r,j}}3^{q_j-q_{r+1}},
+\qquad c_{r,j}\le4.                                      \tag{20}
+\]
+It also claims
+\[
+v_2(K_{r,j})=0,\qquad
+v_3(K_{r,j})=
+\begin{cases}
+q_r,&j-r\ \text{even},\\
+0,&j-r\ \text{odd}.
+\end{cases}                                               \tag{21}
+\]
+The corresponding valuation-stripped cofactor is
+\(T_{r,j}=K_{r,j}/3^{q_r[j-r\ {\rm even}]}\).
+
+The conductor estimate on the page is
+\[
+\log_2|D_j|=\alpha q_j-\log_2q_{j+1}+\theta_j,
+\qquad -2.6<\theta_j<0.                                  \tag{22}
+\]
+It gives sufficient pass and fail conditions for \(4K_{r,j}<|D_j|\),
+claims that the passing \(r\)'s form an upper interval ending at \(j-2\),
+and asserts that the \(j=4,5\) base windows are empty.
+
+The proposed dual rescales
+\(\kappa_{r,j}=K_{r,j}2^{p_{r+1}-p_j}\) and claims
+\[
+\log_2K_{r,j}
+=(p_j-p_{r+1})+\log_2\frac{q_j}{q_{r+1}}+\vartheta,
+\qquad
+|\vartheta|\le1+\frac7{q_{r+1}\ln2}.                      \tag{23}
+\]
+The page then introduces a depth-free “configuration,” common mass
+\(F=m_2+\alpha m_3\), and asserts \(F\le b_r=p_{r+1}+p_r-2\), followed by
+the two-column display
+\[
+M(r,j)=\operatorname{bits}(2^{b_r}K_{r,j})
+       -\operatorname{bits}|D_j|
+=p_r+\log_2q_j-\log_2q_{r+1}+\log_2q_{j+1}+O(3).          \tag{24}
+\]
+
+Finally, the page records the valuation-stripped \(j=11\) slack ladder
+\[
+24706,\ 1514,\ 459,\ 120,\ 36,\ -4
+\]
+for depths \(3,\ldots,8\), the raw-\(K\) m=8 slack \(-14\), and the
+\((r,j)=(11,14)\) wall with shifted excess \(125771\) bits. It says its
+checker verifies the factor-two rescaled bracket, splitting, sandwich, and
+valuation predicates with zero exceptions on all 135 pairs
+\(0\le r<j\le16,\ j\ge2\).
 
 ### (b) Audit-checklist verdicts
 
-NOT YET AUDITED.
+| Failure mode | Verdict |
+| --- | --- |
+| “Almost all” upgraded to “all” | No density argument occurs. There is, however, a literal finite all-row overclaim: only 75 of the advertised 135 rows execute the sandwich predicate. |
+| Induction presupposes termination | Absent. Both continuant and valuation inductions have explicit bases and advance through a finite index interval. |
+| Probabilistic/averaging heuristic as proof | Absent. The mathematical argument is deterministic and positive-term. |
+| Circular use of a Collatz-equivalent statement | Absent. The size and valuation laws concern continued fractions and a specified recurrence. |
+| Exceptional sets dropped from density reasoning | Not applicable; there is no density reasoning. |
+| 2-adic conjugacy misuse | Absent. The 2-adic statements are ordinary integer valuations and powers of two modulo an odd conductor. |
+| Finite verification cited beyond its scope | The symbolic proof, not the 135 rows, is offered for the universal law. **Finding on the evidence scope:** `probe.py` evaluates its sandwich only when \(j\in\{6,8,10,11,12,13,15\}\), hence on 75 rows, while the page expressly says “all 135 rows.” |
+| Relaxed/averaged convergence substituted for an orbit | Not applicable. |
+| Model-class transport instead of entailment | Absent. No certificate-class classification is used. |
+| Infinite-family uniformity inferred from finite instances | The \(c\le4\) bound is a genuine summable-tail argument, not finite extrapolation. The separate \(F\)-cap says “every configuration” without defining its inventory or proving the bound; it is unsupported rather than a valid uniformity argument. |
+| Consequence sentences | **Refuted.** `size_law_addendum.md:113-115` says the \(j=4,5\) windows are empty. The exact \(j=5,r=3\) witness above satisfies the page's raw clause \(4K<|D_5|\); under the page's stripped convention, \(j=4,r=2\) also passes because \(T_{2,4}=499\) and \(4T_{2,4}=1996<7153=|D_4|\). Failure of a sufficient pass condition cannot be reversed to infer failure of the clause. |
+| Sequence quantifiers lack an inventory bound | **Finding.** The intended range of \(\sum_na_n|\delta_{n-1}|\) can be recovered as \(r+2\le n\le j\), but “every configuration,” \(m_2\), \(m_3\), admissibility, and the ledger's shift inventory are not defined anywhere in the frozen L618 subtree. Thus the displayed \(F\le b_r\) is not a checkable quantified claim as filed. |
+| Reproducibility notes | **Refuted.** The all-135 sandwich sentence is false; the three computed exception lists do not control process status; and `SHA256SUMS.txt` lists absent `SUMMARY.md`, `run.stdout`, and `run.stderr`. The three present targets do hash correctly. |
+| Verdict words abbreviated | Absent. This report spells `refuted-as-stated`. |
+| Certified bracket silently returned at a cap | Absent in the verifier leg: interval endpoints must share all 18 requested CF digits or the leg raises. The frozen default run checks the exact sign and unimodularity conditions through its advertised index 17. |
+| Decorative harness leg | **Present in the frozen evidence policy.** A temporary source mutant produced 135 split, 75 sandwich, and 135 valuation exceptions while still returning zero/status complete. The verifier harness is nondecorative: all five planted controls or repairs returned nonzero. |
+
+The neighbouring disciplines were checked at their homes. Ensemble
+deduplication is not applicable. Evidence-tests-its-own-clauses fails: the
+factor-two bracket is protected by an assertion, but the splitting, sandwich,
+and valuation exception lists are merely serialized.
 
 ### (c) Weakest steps re-derived
 
-NOT YET AUDITED.
+1. **T-form matching law and the constant.** Expanding an unmatched \(A_n\)
+   term at index \(t\) gives exactly
+   \[
+   3^{q_{n-2}+(a_n-1-t)q_{n-1}}2^{tp_{n-1}}
+   =3^{q_n-q_{n-1}}2^{t\delta_{n-1}}.                    \tag{25}
+   \]
+   A matched edge \((n-1,n)\) contributes
+   \[
+   B_n=3^{q_n-q_{n-2}}2^{a_n\delta_{n-1}}.               \tag{26}
+   \]
+   Any partition of the path into unmatched vertices and matched adjacent
+   pairs makes the 3-exponents in (25)--(26) telescope to
+   \(q_j-q_{r+1}\). Its total 2-slip has absolute value at most
+   \(c_{r,j}\). The number of fully expanded positive terms satisfies the
+   ordinary continuant recurrence and is exactly \(N_{r,j}\). In fact this
+   proves the stronger lower edge
+   \[
+   N_{r,j}3^{q_j-q_{r+1}}2^{-c_{r,j}}
+   \le K_{r,j}
+   \le N_{r,j}3^{q_j-q_{r+1}}2^{c_{r,j}},
+   \]
+   so (20) follows.
+
+   The only analytic input is
+   \[
+   a_n|\delta_{n-1}|<\frac{a_n}{q_n}<\frac1{q_{n-1}}.
+   \]
+   Since \(q_{k+2}\ge2q_k\), the two parity tails give
+   \(\sum_{k\ge1}q_k^{-1}\le3\). Hence every window has
+   \(c_{r,j}<3\), stronger than both the page's 3.3 display and its safe
+   integer slot 4. This derivation survives.
+
+2. **Rescaled dual, and where the claimed equivalence stops.** Directly
+   rescaling the recurrence gives
+   \[
+   \kappa_{r,n}=a_n^*\kappa_{r,n-1}+\kappa_{r,n-2},
+   \quad
+   a_n^*=2^{\delta_{n-1}-\delta_n}
+          \sum_{t=0}^{a_n-1}2^{t\delta_{n-1}}.            \tag{27}
+   \]
+   Therefore
+   \[
+   \left|\log_2\frac{a_n^*}{a_n}\right|
+   \le|\delta_n|+a_n|\delta_{n-1}|.
+   \]
+   Summing from \(r+2\) onward and again splitting the reciprocal-denominator
+   tail by parity gives a bound \(<6/q_{r+1}<7/q_{r+1}\). Comparing
+   corresponding positive continuant monomials yields
+   \[
+   2^{-7/q_{r+1}}N_{r,j}\le\kappa_{r,j}
+   \le2^{7/q_{r+1}}N_{r,j}.                              \tag{28}
+   \]
+   Combining (28) with the displayed bounds on \(N_{r,j}\) proves (23),
+   with the slightly stronger error \(1+7/q_{r+1}\). Thus the rescaled
+   continuant and its conversion survive.
+
+   They do not imply the filed \(F\)-cap. No definition relates
+   \(m_2,m_3\), a “configuration,” or admissible lattice shifts to the
+   monomials in (25)--(28), and no argument for \(F\le b_r\) is supplied.
+   Likewise, if \(O(3)\) in (24) is intended as a hard three-bit error, it
+   is false: at \((r,j)=(11,13)\), \(M=125764\), while
+   \[
+   2^{24}q_{12}<q_{13}q_{14}<2^{25}q_{12}
+   \]
+   and \(p_{11}-M=-21\), so the main term in (24) exceeds \(M\) by strictly
+   between 3 and 4 bits. If `O(3)` is only informal scale notation, it supplies
+   no certificate constant. The weaker \(O(1)\) asymptotic follows from
+   (22)--(23).
+
+3. **Valuations.** Each \(A_n\) is odd with exact
+   \(v_3(A_n)=q_{n-2}\), while each \(B_n\) is even and prime to 3.
+   Induction in the recurrence therefore makes every \(K_{r,n}\) odd:
+   \(A_nK_{r,n-1}\) is odd and \(B_nK_{r,n-2}\) is even. For 3-adic
+   valuation, the bases are \(v_3(K_{r,r+1})=0\) and
+   \(v_3(K_{r,r+2})=q_r\). At odd depth the \(B_nK_{r,n-2}\) term has
+   valuation 0 and the \(A_nK_{r,n-1}\) term has positive valuation; at even
+   depth the respective valuations are \(q_r\) and \(q_{n-2}>q_r\).
+   Strict minima prevent cancellation and prove (21).
+
+   The page's matching sentence is nevertheless false. At the smallest odd
+   depth \((r,j,m)=(0,3,3)\), the unique perfect matching contributes
+   \(B_3=64\), which is even. The unique odd term is instead the all-unmatched
+   term \(A_3A_2=51\cdot3=153\), and \(K_{0,3}=217\). The perfect matching is
+   separately the unique 3-adic-minimal term. The conclusions survive only
+   after separating those two arguments.
 
 ### (d) Strongest attack
 
-NOT YET AUDITED.
+The frozen checker was rerun from the archive under its printed finite bounds:
+
+```sh
+.fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6/math/g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/probe.py \
+  --max-j 16 --certify-through 17 --sign-through 16 \
+  --timeout-seconds 600 \
+  --out .fractal/main.collatz.g0.verify_de_pool5/tmp/execute/author_probe_out
+```
+
+After installing the scratch-only pinned dependency `gmpy2==2.2.1`, it printed
+17 certified conductors, `pair_count: 135`, empty reported exception lists,
+the stated fixtures, and returned zero. That clean result is true for the
+predicates the script actually evaluates; it does not cure the coverage and
+exit-policy findings.
+
+The disjoint reconstruction and attacks are preserved at
+`.fractal/main.collatz.g0.verify_de_pool5/harness/lot6/`. The aggregate rerun
+is:
+
+```sh
+.fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python \
+  .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/run_all.py \
+  --frozen-root \
+  .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6
+```
+
+The complete read output is preserved at
+`.fractal/main.collatz.g0.verify_de_pool5/harness/lot6/transcripts/independent_run.txt`.
+Its printed terminal line was:
+
+```text
+LOT6 HARNESS PASSED: 5/5 independent/finding legs passed and 5/5 planted controls/repairs flipped to nonzero.
+```
+
+The mathematical leg certified 18 CF digits from rational atanh intervals,
+formed convergents and continuants by matrices, and checked all 135 pairs. It
+found no factor-two, c=4, splitting, or valuation failure and independently
+reproduced the exact maximum-deviation location \((11,13)\), all TSV
+bit-length rows, the six-entry \(j=11\) ladder, and
+\[
+\begin{array}{c|r}
+\operatorname{bits}K_{11,14}&16609676\\
+b_{11}&301992\\
+\operatorname{bits}(2^{b_{11}}K_{11,14})&16911668\\
+\operatorname{bits}|D_{14}|&16785897\\
+\text{excess}&125771\\
+\text{unit-depth excess at }r=2&46.
+\end{array}
+\]
+The planted factor-one strengthening fails immediately, proving that this
+leg is sensitive at the actual factor-two boundary.
+
+The strongest attack on the core law therefore failed, but the consequence
+attack on the page succeeded. Exact enumeration gives the passing sets
+\[
+\begin{array}{c|c|c}
+j&\{r:4K_{r,j}<|D_j|\}&
+\{r:4T_{r,j}<|D_j|\}\\ \hline
+4&\varnothing&\{2\}\\
+5&\{3\}&\{3\}.
+\end{array}
+\]
+The \(j=5\) values in the verdict are a direct counterexample to the page's
+base sentence under even its raw-\(K\) reading. The page obtained emptiness by
+noting that a sufficient pass inequality fails; that converse is invalid.
+
+Three independent evidence attacks also succeeded:
+
+- `probe.py:14,88-92` restricts the sandwich to seven \(j\)-levels. Exactly
+  75 TSV rows carry a Boolean `sandwich_checked` value and 60 are blank.
+  Expanding the target set to all \(2\le j\le16\) removes the finding and
+  makes the planted-control leg return nonzero.
+- `probe.py:78,92,96,137-148` accumulates split, sandwich, and valuation
+  exceptions but never gates them. A temporary computation mutant that made
+  those predicates fail produced exception counts \(135,75,135\) and still
+  returned zero/status complete. Installing the missing exit gate makes that
+  same input return nonzero.
+- Standard SHA-256 verification returned nonzero: `probe.py`, `pairs.tsv`, and
+  `result.json` match their recorded hashes, but `SUMMARY.md`, `run.stdout`,
+  and `run.stderr` are absent. A temporary present-files-only receipt validates
+  and flips the finding leg.
 
 ### (e) Dependency check
 
-NOT YET AUDITED.
+The frozen and sanctioned live-parent ledgers agree on the relevant standings:
+L375 is tier 2; L372, L328, L5, L118, and L167 are tier 1; L337 and L618 are
+tier 0. No relevant row is marked stale. L328 is expressly not consumed by
+this page. L5/L118/L167 are fence checks, not proof premises. L337 is lineage,
+not load-bearing. The standard CF facts used above need no stronger
+irrationality input than the page declares.
+
+Under the **current strict reading, part (e) fails**. The page explicitly
+derives (20) from L618(ii)'s universal positive matching expansion, and the
+live parent ledger still records L618 at tier 0. The page labels that standing
+honestly; there is no silent promotion. Honesty does not make a tier-0 premise
+load-bearing under the verification contract.
+
+Under the seed's **pending same-filing reading**, if the separate pool-4
+verifier's audit of L618's core identity is graded first and L618 is promoted
+to tier 1, the dependency condition for this addendum would pass. The
+commissioner must use that ordering if it applies. It cannot rescue this
+page's independent mathematical, proof-sentence, and reproducibility
+refutations.
+
+No lot-1--5 candidate result and no single-mind NEW-1/NEW-3/NEW-4 material is
+consumed as support. This verifier reconstructed the recurrence's finite
+instances and proved its elementary matching expansion, but did not re-audit
+L618's transfer determinant or gcd identity.

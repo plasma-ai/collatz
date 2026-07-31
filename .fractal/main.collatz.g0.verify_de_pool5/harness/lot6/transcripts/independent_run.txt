@@ -1,0 +1,2038 @@
+==============================================================================
+CASE: Independent 135-pair exact reconstruction
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/independent_math.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6
+CERTIFIED CF: 18 common digits from rational atanh intervals; width numerator bits=1014, denominator bits=1014
+FINITE CORE: 135/135 matrix-built pairs pass the factor-two bracket, the c=4 T sandwich, splitting, v2=0, and the exact v3 law
+EXACT DEVIATION MAXIMIZER: (r,j)=(11,13), exact rational factor is certified in [31607346597269803837/2^64, 31607346597269803838/2^64)
+ARTIFACT AGREEMENT: 135 TSV rows agree on (r,j), bits(K), and v3
+FINITE UPPER-INTERVAL CHECK:
+  j=2: raw=[], stripped=[]
+  j=3: raw=[], stripped=[]
+  j=4: raw=[], stripped=[2]
+  j=5: raw=[3], stripped=[3]
+  j=6: raw=[3, 4], stripped=[3, 4]
+  j=7: raw=[3, 4, 5], stripped=[3, 4, 5]
+  j=8: raw=[4, 5, 6], stripped=[4, 5, 6]
+  j=9: raw=[4, 5, 6, 7], stripped=[4, 5, 6, 7]
+  j=10: raw=[4, 5, 6, 7, 8], stripped=[4, 5, 6, 7, 8]
+  j=11: raw=[4, 5, 6, 7, 8, 9], stripped=[4, 5, 6, 7, 8, 9]
+  j=12: raw=[4, 5, 6, 7, 8, 9, 10], stripped=[4, 5, 6, 7, 8, 9, 10]
+  j=13: raw=[4, 5, 6, 7, 8, 9, 10, 11], stripped=[4, 5, 6, 7, 8, 9, 10, 11]
+  j=14: raw=[4, 5, 6, 7, 8, 9, 10, 11, 12], stripped=[4, 5, 6, 7, 8, 9, 10, 11, 12]
+  j=15: raw=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13], stripped=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  j=16: raw=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], stripped=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+BASE-WORDING ATTACK: the claimed empty j=5 window is false: (r,j)=(3,5) has K=203132346531219, 4K=812529386124876, and |D5|=420491770248316829. Also, the valuation-stripped convention passes at (2,4): T=499 and 4T=1996<|D4|=7153.
+FIXTURES: ladder=[24706, 1514, 459, 120, 36, -4]; raw-4K=-14; wall={'bits_K_11_14': 16609676, 'b11': 301992, 'bits_shifted_K_11_14': 16911668, 'bits_abs_D14': 16785897, 'excess_11_14': 125771, 'unit_depth_excess_2_14': 46, 'gcd_K2_14_D14': 1}
+INDEPENDENT MATH VERDICT: PASS
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Strengthened factor-one control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/independent_math.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --control tight_factor_one
+CERTIFIED CF: 18 common digits from rational atanh intervals; width numerator bits=1014, denominator bits=1014
+INDEPENDENT MATH VERDICT: FAIL — factor bracket failures: [(0, 2), (0, 3), (1, 3), (0, 4), (1, 4)]
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Perfect-matching parity-sentence finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/parity_surface.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6
+PARITY-SURFACE FINDING: at (r,j,m)=(0,3,3), the perfect-matching term is B3=64 (even), while the unique odd term is the all-unmatched term A3*A2=51*3=153; K=217. The page's quoted sentence is false, although its v2 and v3 conclusions follow from two different terms.
+PARITY-SURFACE VERDICT: PASS (finding exhibited)
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Parity-sentence repair control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/parity_surface.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --control repair_matching_sentence
+PARITY-SURFACE VERDICT: FAIL — the false perfect-matching sentence is absent (the planted repair flipped the detector)
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Sandwich-coverage finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/evidence_attack.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --mode coverage
+certified conductor 0
+certified conductor 1
+certified conductor 2
+certified conductor 3
+certified conductor 4
+certified conductor 5
+certified conductor 6
+certified conductor 7
+certified conductor 8
+certified conductor 9
+certified conductor 10
+certified conductor 11
+certified conductor 12
+certified conductor 13
+certified conductor 14
+certified conductor 15
+certified conductor 16
+{
+  "status": "complete",
+  "elapsed_seconds": 7.9846985829935875,
+  "pair_count": 135,
+  "exceptions": {
+    "split": [],
+    "sandwich": [],
+    "valuation": []
+  },
+  "global_worst_display": {
+    "j": 13,
+    "r": 11,
+    "deviation_bits_display": 0.776893730489635
+  },
+  "fixture": {
+    "bits_K_11_14": 16609676,
+    "b11": 301992,
+    "bits_shifted_K_11_14": 16911668,
+    "bits_abs_D14": 16785897,
+    "excess_11_14": 125771,
+    "unit_depth_excess_2_14": 46,
+    "gcd_K2_14_D14": 1,
+    "j11_slack_ladder": [
+      {
+        "m": 3,
+        "r": 8,
+        "raw_bits_D_minus_bits_K": 24706,
+        "normalized_bits_D_minus_bits_T": 24706,
+        "literal_4K_slack_bits": 24704,
+        "v3_stripped": 0
+      },
+      {
+        "m": 4,
+        "r": 7,
+        "raw_bits_D_minus_bits_K": 1029,
+        "normalized_bits_D_minus_bits_T": 1514,
+        "literal_4K_slack_bits": 1027,
+        "v3_stripped": 306
+      },
+      {
+        "m": 5,
+        "r": 6,
+        "raw_bits_D_minus_bits_K": 459,
+        "normalized_bits_D_minus_bits_T": 459,
+        "literal_4K_slack_bits": 457,
+        "v3_stripped": 0
+      },
+      {
+        "m": 6,
+        "r": 5,
+        "raw_bits_D_minus_bits_K": 55,
+        "normalized_bits_D_minus_bits_T": 120,
+        "literal_4K_slack_bits": 53,
+        "v3_stripped": 41
+      },
+      {
+        "m": 7,
+        "r": 4,
+        "raw_bits_D_minus_bits_K": 36,
+        "normalized_bits_D_minus_bits_T": 36,
+        "literal_4K_slack_bits": 34,
+        "v3_stripped": 0
+      },
+      {
+        "m": 8,
+        "r": 3,
+        "raw_bits_D_minus_bits_K": -12,
+        "normalized_bits_D_minus_bits_T": -4,
+        "literal_4K_slack_bits": -14,
+        "v3_stripped": 5
+      }
+    ]
+  }
+}
+EVIDENCE COVERAGE FINDING: probe.py produces 135 rows but evaluates the c=4 sandwich on only 75 (j in {6,8,10,11,12,13,15}); 60 rows carry a blank sandwich_checked field although the page says all 135 rows have zero sandwich exceptions.
+EVIDENCE COVERAGE VERDICT: PASS (finding exhibited)
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: All-row sandwich repair control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/evidence_attack.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --mode coverage --control all_sandwich_rows
+certified conductor 0
+certified conductor 1
+certified conductor 2
+certified conductor 3
+certified conductor 4
+certified conductor 5
+certified conductor 6
+certified conductor 7
+certified conductor 8
+certified conductor 9
+certified conductor 10
+certified conductor 11
+certified conductor 12
+certified conductor 13
+certified conductor 14
+certified conductor 15
+certified conductor 16
+{
+  "status": "complete",
+  "elapsed_seconds": 13.837315208977088,
+  "pair_count": 135,
+  "exceptions": {
+    "split": [],
+    "sandwich": [],
+    "valuation": []
+  },
+  "global_worst_display": {
+    "j": 13,
+    "r": 11,
+    "deviation_bits_display": 0.776893730489635
+  },
+  "fixture": {
+    "bits_K_11_14": 16609676,
+    "b11": 301992,
+    "bits_shifted_K_11_14": 16911668,
+    "bits_abs_D14": 16785897,
+    "excess_11_14": 125771,
+    "unit_depth_excess_2_14": 46,
+    "gcd_K2_14_D14": 1,
+    "j11_slack_ladder": [
+      {
+        "m": 3,
+        "r": 8,
+        "raw_bits_D_minus_bits_K": 24706,
+        "normalized_bits_D_minus_bits_T": 24706,
+        "literal_4K_slack_bits": 24704,
+        "v3_stripped": 0
+      },
+      {
+        "m": 4,
+        "r": 7,
+        "raw_bits_D_minus_bits_K": 1029,
+        "normalized_bits_D_minus_bits_T": 1514,
+        "literal_4K_slack_bits": 1027,
+        "v3_stripped": 306
+      },
+      {
+        "m": 5,
+        "r": 6,
+        "raw_bits_D_minus_bits_K": 459,
+        "normalized_bits_D_minus_bits_T": 459,
+        "literal_4K_slack_bits": 457,
+        "v3_stripped": 0
+      },
+      {
+        "m": 6,
+        "r": 5,
+        "raw_bits_D_minus_bits_K": 55,
+        "normalized_bits_D_minus_bits_T": 120,
+        "literal_4K_slack_bits": 53,
+        "v3_stripped": 41
+      },
+      {
+        "m": 7,
+        "r": 4,
+        "raw_bits_D_minus_bits_K": 36,
+        "normalized_bits_D_minus_bits_T": 36,
+        "literal_4K_slack_bits": 34,
+        "v3_stripped": 0
+      },
+      {
+        "m": 8,
+        "r": 3,
+        "raw_bits_D_minus_bits_K": -12,
+        "normalized_bits_D_minus_bits_T": -4,
+        "literal_4K_slack_bits": -14,
+        "v3_stripped": 5
+      }
+    ]
+  }
+}
+EVIDENCE COVERAGE VERDICT: FAIL — the planted all-row repair eliminated the 60-row coverage gap
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Missing exception-exit-gate finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/evidence_attack.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --mode nongating
+certified conductor 0
+certified conductor 1
+certified conductor 2
+certified conductor 3
+certified conductor 4
+certified conductor 5
+certified conductor 6
+certified conductor 7
+certified conductor 8
+certified conductor 9
+certified conductor 10
+certified conductor 11
+certified conductor 12
+certified conductor 13
+certified conductor 14
+certified conductor 15
+certified conductor 16
+{
+  "status": "complete",
+  "elapsed_seconds": 7.135387375019491,
+  "pair_count": 135,
+  "exceptions": {
+    "split": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "sandwich": [
+      [
+        0,
+        6,
+        false,
+        true
+      ],
+      [
+        1,
+        6,
+        false,
+        true
+      ],
+      [
+        2,
+        6,
+        false,
+        true
+      ],
+      [
+        3,
+        6,
+        false,
+        true
+      ],
+      [
+        4,
+        6,
+        false,
+        true
+      ],
+      [
+        5,
+        6,
+        false,
+        true
+      ],
+      [
+        0,
+        8,
+        false,
+        true
+      ],
+      [
+        1,
+        8,
+        false,
+        true
+      ],
+      [
+        2,
+        8,
+        false,
+        true
+      ],
+      [
+        3,
+        8,
+        false,
+        true
+      ],
+      [
+        4,
+        8,
+        false,
+        true
+      ],
+      [
+        5,
+        8,
+        false,
+        true
+      ],
+      [
+        6,
+        8,
+        false,
+        true
+      ],
+      [
+        7,
+        8,
+        false,
+        true
+      ],
+      [
+        0,
+        10,
+        false,
+        true
+      ],
+      [
+        1,
+        10,
+        false,
+        true
+      ],
+      [
+        2,
+        10,
+        false,
+        true
+      ],
+      [
+        3,
+        10,
+        false,
+        true
+      ],
+      [
+        4,
+        10,
+        false,
+        true
+      ],
+      [
+        5,
+        10,
+        false,
+        true
+      ],
+      [
+        6,
+        10,
+        false,
+        true
+      ],
+      [
+        7,
+        10,
+        false,
+        true
+      ],
+      [
+        8,
+        10,
+        false,
+        true
+      ],
+      [
+        9,
+        10,
+        false,
+        true
+      ],
+      [
+        0,
+        11,
+        false,
+        true
+      ],
+      [
+        1,
+        11,
+        false,
+        true
+      ],
+      [
+        2,
+        11,
+        false,
+        true
+      ],
+      [
+        3,
+        11,
+        false,
+        true
+      ],
+      [
+        4,
+        11,
+        false,
+        true
+      ],
+      [
+        5,
+        11,
+        false,
+        true
+      ],
+      [
+        6,
+        11,
+        false,
+        true
+      ],
+      [
+        7,
+        11,
+        false,
+        true
+      ],
+      [
+        8,
+        11,
+        false,
+        true
+      ],
+      [
+        9,
+        11,
+        false,
+        true
+      ],
+      [
+        10,
+        11,
+        false,
+        true
+      ],
+      [
+        0,
+        12,
+        false,
+        true
+      ],
+      [
+        1,
+        12,
+        false,
+        true
+      ],
+      [
+        2,
+        12,
+        false,
+        true
+      ],
+      [
+        3,
+        12,
+        false,
+        true
+      ],
+      [
+        4,
+        12,
+        false,
+        true
+      ],
+      [
+        5,
+        12,
+        false,
+        true
+      ],
+      [
+        6,
+        12,
+        false,
+        true
+      ],
+      [
+        7,
+        12,
+        false,
+        true
+      ],
+      [
+        8,
+        12,
+        false,
+        true
+      ],
+      [
+        9,
+        12,
+        false,
+        true
+      ],
+      [
+        10,
+        12,
+        false,
+        true
+      ],
+      [
+        11,
+        12,
+        false,
+        true
+      ],
+      [
+        0,
+        13,
+        false,
+        true
+      ],
+      [
+        1,
+        13,
+        false,
+        true
+      ],
+      [
+        2,
+        13,
+        false,
+        true
+      ],
+      [
+        3,
+        13,
+        false,
+        true
+      ],
+      [
+        4,
+        13,
+        false,
+        true
+      ],
+      [
+        5,
+        13,
+        false,
+        true
+      ],
+      [
+        6,
+        13,
+        false,
+        true
+      ],
+      [
+        7,
+        13,
+        false,
+        true
+      ],
+      [
+        8,
+        13,
+        false,
+        true
+      ],
+      [
+        9,
+        13,
+        false,
+        true
+      ],
+      [
+        10,
+        13,
+        false,
+        true
+      ],
+      [
+        11,
+        13,
+        false,
+        true
+      ],
+      [
+        12,
+        13,
+        false,
+        true
+      ],
+      [
+        0,
+        15,
+        false,
+        true
+      ],
+      [
+        1,
+        15,
+        false,
+        true
+      ],
+      [
+        2,
+        15,
+        false,
+        true
+      ],
+      [
+        3,
+        15,
+        false,
+        true
+      ],
+      [
+        4,
+        15,
+        false,
+        true
+      ],
+      [
+        5,
+        15,
+        false,
+        true
+      ],
+      [
+        6,
+        15,
+        false,
+        true
+      ],
+      [
+        7,
+        15,
+        false,
+        true
+      ],
+      [
+        8,
+        15,
+        false,
+        true
+      ],
+      [
+        9,
+        15,
+        false,
+        true
+      ],
+      [
+        10,
+        15,
+        false,
+        true
+      ],
+      [
+        11,
+        15,
+        false,
+        true
+      ],
+      [
+        12,
+        15,
+        false,
+        true
+      ],
+      [
+        13,
+        15,
+        false,
+        true
+      ],
+      [
+        14,
+        15,
+        false,
+        true
+      ]
+    ],
+    "valuation": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        3,
+        4,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        1,
+        5,
+        1
+      ],
+      [
+        2,
+        5,
+        0
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        1,
+        6,
+        0
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        3,
+        6,
+        0
+      ],
+      [
+        4,
+        6,
+        12
+      ],
+      [
+        5,
+        6,
+        0
+      ],
+      [
+        0,
+        7,
+        0
+      ],
+      [
+        1,
+        7,
+        1
+      ],
+      [
+        2,
+        7,
+        0
+      ],
+      [
+        3,
+        7,
+        5
+      ],
+      [
+        4,
+        7,
+        0
+      ],
+      [
+        5,
+        7,
+        41
+      ],
+      [
+        6,
+        7,
+        0
+      ],
+      [
+        0,
+        8,
+        1
+      ],
+      [
+        1,
+        8,
+        0
+      ],
+      [
+        2,
+        8,
+        2
+      ],
+      [
+        3,
+        8,
+        0
+      ],
+      [
+        4,
+        8,
+        12
+      ],
+      [
+        5,
+        8,
+        0
+      ],
+      [
+        6,
+        8,
+        53
+      ],
+      [
+        7,
+        8,
+        0
+      ],
+      [
+        0,
+        9,
+        0
+      ],
+      [
+        1,
+        9,
+        1
+      ],
+      [
+        2,
+        9,
+        0
+      ],
+      [
+        3,
+        9,
+        5
+      ],
+      [
+        4,
+        9,
+        0
+      ],
+      [
+        5,
+        9,
+        41
+      ],
+      [
+        6,
+        9,
+        0
+      ],
+      [
+        7,
+        9,
+        306
+      ],
+      [
+        8,
+        9,
+        0
+      ],
+      [
+        0,
+        10,
+        1
+      ],
+      [
+        1,
+        10,
+        0
+      ],
+      [
+        2,
+        10,
+        2
+      ],
+      [
+        3,
+        10,
+        0
+      ],
+      [
+        4,
+        10,
+        12
+      ],
+      [
+        5,
+        10,
+        0
+      ],
+      [
+        6,
+        10,
+        53
+      ],
+      [
+        7,
+        10,
+        0
+      ],
+      [
+        8,
+        10,
+        665
+      ],
+      [
+        9,
+        10,
+        0
+      ],
+      [
+        0,
+        11,
+        0
+      ],
+      [
+        1,
+        11,
+        1
+      ],
+      [
+        2,
+        11,
+        0
+      ],
+      [
+        3,
+        11,
+        5
+      ],
+      [
+        4,
+        11,
+        0
+      ],
+      [
+        5,
+        11,
+        41
+      ],
+      [
+        6,
+        11,
+        0
+      ],
+      [
+        7,
+        11,
+        306
+      ],
+      [
+        8,
+        11,
+        0
+      ],
+      [
+        9,
+        11,
+        15601
+      ],
+      [
+        10,
+        11,
+        0
+      ],
+      [
+        0,
+        12,
+        1
+      ],
+      [
+        1,
+        12,
+        0
+      ],
+      [
+        2,
+        12,
+        2
+      ],
+      [
+        3,
+        12,
+        0
+      ],
+      [
+        4,
+        12,
+        12
+      ],
+      [
+        5,
+        12,
+        0
+      ],
+      [
+        6,
+        12,
+        53
+      ],
+      [
+        7,
+        12,
+        0
+      ],
+      [
+        8,
+        12,
+        665
+      ],
+      [
+        9,
+        12,
+        0
+      ],
+      [
+        10,
+        12,
+        31867
+      ],
+      [
+        11,
+        12,
+        0
+      ],
+      [
+        0,
+        13,
+        0
+      ],
+      [
+        1,
+        13,
+        1
+      ],
+      [
+        2,
+        13,
+        0
+      ],
+      [
+        3,
+        13,
+        5
+      ],
+      [
+        4,
+        13,
+        0
+      ],
+      [
+        5,
+        13,
+        41
+      ],
+      [
+        6,
+        13,
+        0
+      ],
+      [
+        7,
+        13,
+        306
+      ],
+      [
+        8,
+        13,
+        0
+      ],
+      [
+        9,
+        13,
+        15601
+      ],
+      [
+        10,
+        13,
+        0
+      ],
+      [
+        11,
+        13,
+        79335
+      ],
+      [
+        12,
+        13,
+        0
+      ],
+      [
+        0,
+        14,
+        1
+      ],
+      [
+        1,
+        14,
+        0
+      ],
+      [
+        2,
+        14,
+        2
+      ],
+      [
+        3,
+        14,
+        0
+      ],
+      [
+        4,
+        14,
+        12
+      ],
+      [
+        5,
+        14,
+        0
+      ],
+      [
+        6,
+        14,
+        53
+      ],
+      [
+        7,
+        14,
+        0
+      ],
+      [
+        8,
+        14,
+        665
+      ],
+      [
+        9,
+        14,
+        0
+      ],
+      [
+        10,
+        14,
+        31867
+      ],
+      [
+        11,
+        14,
+        0
+      ],
+      [
+        12,
+        14,
+        111202
+      ],
+      [
+        13,
+        14,
+        0
+      ],
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        1,
+        15,
+        1
+      ],
+      [
+        2,
+        15,
+        0
+      ],
+      [
+        3,
+        15,
+        5
+      ],
+      [
+        4,
+        15,
+        0
+      ],
+      [
+        5,
+        15,
+        41
+      ],
+      [
+        6,
+        15,
+        0
+      ],
+      [
+        7,
+        15,
+        306
+      ],
+      [
+        8,
+        15,
+        0
+      ],
+      [
+        9,
+        15,
+        15601
+      ],
+      [
+        10,
+        15,
+        0
+      ],
+      [
+        11,
+        15,
+        79335
+      ],
+      [
+        12,
+        15,
+        0
+      ],
+      [
+        13,
+        15,
+        190537
+      ],
+      [
+        14,
+        15,
+        0
+      ],
+      [
+        0,
+        16,
+        1
+      ],
+      [
+        1,
+        16,
+        0
+      ],
+      [
+        2,
+        16,
+        2
+      ],
+      [
+        3,
+        16,
+        0
+      ],
+      [
+        4,
+        16,
+        12
+      ],
+      [
+        5,
+        16,
+        0
+      ],
+      [
+        6,
+        16,
+        53
+      ],
+      [
+        7,
+        16,
+        0
+      ],
+      [
+        8,
+        16,
+        665
+      ],
+      [
+        9,
+        16,
+        0
+      ],
+      [
+        10,
+        16,
+        31867
+      ],
+      [
+        11,
+        16,
+        0
+      ],
+      [
+        12,
+        16,
+        111202
+      ],
+      [
+        13,
+        16,
+        0
+      ],
+      [
+        14,
+        16,
+        10590737
+      ],
+      [
+        15,
+        16,
+        0
+      ]
+    ]
+  },
+  "global_worst_display": {
+    "j": 13,
+    "r": 11,
+    "deviation_bits_display": 0.776893730489635
+  },
+  "fixture": {
+    "bits_K_11_14": 16609676,
+    "b11": 301992,
+    "bits_shifted_K_11_14": 16911668,
+    "bits_abs_D14": 16785897,
+    "excess_11_14": 125771,
+    "unit_depth_excess_2_14": 46,
+    "gcd_K2_14_D14": 1,
+    "j11_slack_ladder": [
+      {
+        "m": 3,
+        "r": 8,
+        "raw_bits_D_minus_bits_K": 24706,
+        "normalized_bits_D_minus_bits_T": 24706,
+        "literal_4K_slack_bits": 24704,
+        "v3_stripped": 0
+      },
+      {
+        "m": 4,
+        "r": 7,
+        "raw_bits_D_minus_bits_K": 1029,
+        "normalized_bits_D_minus_bits_T": 1514,
+        "literal_4K_slack_bits": 1027,
+        "v3_stripped": 306
+      },
+      {
+        "m": 5,
+        "r": 6,
+        "raw_bits_D_minus_bits_K": 459,
+        "normalized_bits_D_minus_bits_T": 459,
+        "literal_4K_slack_bits": 457,
+        "v3_stripped": 0
+      },
+      {
+        "m": 6,
+        "r": 5,
+        "raw_bits_D_minus_bits_K": 55,
+        "normalized_bits_D_minus_bits_T": 120,
+        "literal_4K_slack_bits": 53,
+        "v3_stripped": 41
+      },
+      {
+        "m": 7,
+        "r": 4,
+        "raw_bits_D_minus_bits_K": 36,
+        "normalized_bits_D_minus_bits_T": 36,
+        "literal_4K_slack_bits": 34,
+        "v3_stripped": 0
+      },
+      {
+        "m": 8,
+        "r": 3,
+        "raw_bits_D_minus_bits_K": -12,
+        "normalized_bits_D_minus_bits_T": -4,
+        "literal_4K_slack_bits": -14,
+        "v3_stripped": 5
+      }
+    ]
+  }
+}
+EVIDENCE EXIT-GATE FINDING: a real-computation mutant returned 0 with nonempty exception lists {'split': 135, 'sandwich': 75, 'valuation': 135}. The script appends these failures but never makes any of the three lists exit-determining.
+EVIDENCE EXIT-GATE VERDICT: PASS (finding exhibited)
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Installed exception-exit-gate control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/evidence_attack.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --mode nongating --control install_exit_gate
+certified conductor 0
+certified conductor 1
+certified conductor 2
+certified conductor 3
+certified conductor 4
+certified conductor 5
+certified conductor 6
+certified conductor 7
+certified conductor 8
+certified conductor 9
+certified conductor 10
+certified conductor 11
+certified conductor 12
+certified conductor 13
+certified conductor 14
+certified conductor 15
+certified conductor 16
+EVIDENCE EXIT-GATE VERDICT: FAIL — planted exit gate caught the computed exceptions (return code 7)
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Incomplete checksum-manifest finding
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/evidence_attack.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --mode manifest
+EVIDENCE MANIFEST FINDING: the three present targets hash exactly, but SHA256SUMS.txt also names absent SUMMARY.md, run.stdout, and run.stderr; a standard checksum verification necessarily fails.
+EVIDENCE MANIFEST VERDICT: PASS (finding exhibited)
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Present-only checksum-manifest repair control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot6/evidence_attack.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen/lot6 --mode manifest --control present_only_manifest
+EVIDENCE MANIFEST VERDICT: FAIL — the planted present-only manifest repair validates completely
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+LOT6 HARNESS PASSED: 5/5 independent/finding legs passed and 5/5 planted controls/repairs flipped to nonzero.
+HARNESS_COMMAND_RETURN=0

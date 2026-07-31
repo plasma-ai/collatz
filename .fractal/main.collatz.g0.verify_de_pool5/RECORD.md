@@ -3,7 +3,7 @@
 Frozen artifact:
 `89b835b86671272d3df6294079cd1d5f69274f8f` on `main.collatz.g0`.
 
-Last completed execute pass: `55.5`.
+Last completed execute pass: `55.6`.
 
 ## Filed
 
@@ -102,10 +102,27 @@ Last completed execute pass: `55.5`.
    Runnable exhibit:
    `.fractal/main.collatz.g0.verify_de_pool5/harness/lot5/run_all.py`.
 
+6. `L618` size-law addendum — **refuted-as-stated**. Its central
+   Dirichlet-only two-sided law, rescaled continuant, valuation law, 135-pair
+   finite arithmetic, \(j=11\) ladder, and \((14,11)\) fixture survived the
+   independent exact route. The page's base consequence is false:
+   \(K_{3,5}=203132346531219\) and
+   \(4K_{3,5}<|D_5|=420491770248316829\), so the claimed empty \(j=5\)
+   window is nonempty. The matching proof also calls the even perfect-matching
+   term the unique odd term. Its evidence checks the c=4 sandwich on only
+   75/135 rows, does not make three exception lists exit-determining, and
+   ships a checksum manifest naming three absent files. The F-cap's
+   configuration inventory and variables are undefined on the frozen claim
+   subtree. Current strict part (e) additionally fails on the declared tier-0
+   L618(ii) premise; the pending same-filing reading is recorded separately.
+   Verdict and derivations:
+   `.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 6.
+   Runnable exhibit:
+   `.fractal/main.collatz.g0.verify_de_pool5/harness/lot6/run_all.py`.
+
 ## Open
 
-The next and sole remaining binding lot is:
-
-6. `L618` size-law addendum.
+No docket lot remains open. Attached AUDIT, COMMIT, completion radio, and node
+finish remain commissioning-loop acts rather than mathematical audit work.
 
 No tier or door-bar motion has been made.
