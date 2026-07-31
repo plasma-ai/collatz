@@ -1,0 +1,266 @@
+{
+  "F1_prime_mod9_rigidity": {
+    "conclusion": "u mod 9 is free (3 values) at a general even-q depth-2 anchor and pinned to one value by r mod 3 at every return image; the rigidification is automatic, so the 3-adic side levies no demand",
+    "general_anchors": 10922,
+    "predicted": {
+      "0": 8,
+      "1": 2,
+      "2": 5
+    },
+    "return_images": 1820,
+    "u_mod9_at_general_anchors": {
+      "0": [
+        2,
+        5,
+        8
+      ],
+      "1": [
+        2,
+        5,
+        8
+      ],
+      "2": [
+        2,
+        5,
+        8
+      ]
+    },
+    "u_mod9_at_return_images": {
+      "0": [
+        8
+      ],
+      "1": [
+        2
+      ],
+      "2": [
+        5
+      ]
+    }
+  },
+  "F_census": {
+    "admitted_next_anchors": 2730,
+    "admitted_rate": "2730/10922 = 0.249954 (exact 1/4)",
+    "admitted_u_mod_24": {
+      "r_even": [
+        23
+      ],
+      "r_odd": [
+        5
+      ]
+    },
+    "census_bits": 18,
+    "counts": {
+      "r_even_u1": 2184,
+      "r_even_u3": 2185,
+      "r_even_u5": 2185,
+      "r_even_u7": 2184,
+      "r_odd_u1": 546,
+      "r_odd_u3": 546,
+      "r_odd_u5": 546,
+      "r_odd_u7": 546
+    },
+    "even_q_depth_two_anchors": 10922,
+    "exit_table_r_mod2_x_u_mod8": {
+      "r_even_u1": "depth_exit",
+      "r_even_u3": "gap_exit",
+      "r_even_u5": "depth_exit",
+      "r_even_u7": "admitted",
+      "r_odd_u1": "gap_exit",
+      "r_odd_u3": "depth_exit",
+      "r_odd_u5": "admitted",
+      "r_odd_u7": "depth_exit"
+    },
+    "min_z_at_r0": 40,
+    "min_z_at_r_ge_1": 160,
+    "sustaining_rate": "1820/10922 = 0.166636 (exact 1/6)",
+    "sustaining_returns": 1820,
+    "u_residues_mod_6": [
+      5
+    ]
+  },
+  "F_residue_proof": {
+    "minus_3_inv_mod8": {
+      "0": 7,
+      "1": 5
+    },
+    "table_from_congruences": {
+      "r_even_u1": "depth_exit",
+      "r_even_u3": "gap_exit",
+      "r_even_u5": "depth_exit",
+      "r_even_u7": "admitted",
+      "r_odd_u1": "gap_exit",
+      "r_odd_u3": "depth_exit",
+      "r_odd_u5": "admitted",
+      "r_odd_u7": "depth_exit"
+    }
+  },
+  "F_twin_transport": {
+    "conclusion": "the realized twin cycle occupies the twin's admitted cell (r even, u = 1 mod 8), which is an EXIT cell for the plus criterion -- F spends the sign exactly",
+    "minus_admitted_cells": [
+      "r_even_u1",
+      "r_odd_u3"
+    ],
+    "plus_admitted_cells": [
+      "r_even_u7",
+      "r_odd_u5"
+    ],
+    "twin_cycle": [
+      5,
+      7,
+      10,
+      5
+    ],
+    "twin_return_coordinates": {
+      "r": 0,
+      "u": 1,
+      "z_minus": 8
+    }
+  },
+  "G1_descent": {
+    "conclusion": "r_k >= 1 for all k >= k0 makes z_k a strictly decreasing sequence of positive integers bounded below by 160 -- impossible; so zero resets recur, unconditionally",
+    "descent_threshold_z": "32/5",
+    "expanding_resets": [
+      0
+    ],
+    "lambda_1": "27/32",
+    "z_floor_all_returns": 40,
+    "z_floor_r_ge_1": 160
+  },
+  "G2_unconditional_price": {
+    "alpha": "0.1699250014",
+    "beta": "0.4150374993",
+    "c": "0.4094208397",
+    "conditional_comparison": "divergent case (Theorem D): floor 0.5905791603, cap 0.4094208397",
+    "eta0_log2_40_39": "0.0365258760",
+    "eta1_log2_160_159": "0.0090451396",
+    "scope": "holds on every infinite corner-confined orbit, cycles included; no divergence hypothesis",
+    "unconditional_reset_mean_cap": "0.4974270465",
+    "unconditional_zero_reset_density_floor": "0.5334635710"
+  },
+  "G3_rate_dictionary": {
+    "checks": [
+      {
+        "R": 0,
+        "gamma": "0.1906923040",
+        "gamma+beta*rho-alpha": "2.077e-02",
+        "k": 8,
+        "ledger_log2_prod_corr_over_k": "2.077e-02",
+        "rho": "0.0000000000",
+        "stream": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "R": 6,
+        "gamma": "-0.0030175833",
+        "gamma+beta*rho-alpha": "3.458e-02",
+        "k": 12,
+        "ledger_log2_prod_corr_over_k": "3.458e-02",
+        "rho": "0.5000000000",
+        "stream": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "R": 4,
+        "gamma": "0.0572128335",
+        "gamma+beta*rho-alpha": "2.563e-02",
+        "k": 12,
+        "ledger_log2_prod_corr_over_k": "2.563e-02",
+        "rho": "0.3333333333",
+        "stream": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "R": 4,
+        "gamma": "0.0357662442",
+        "gamma+beta*rho-alpha": "3.186e-02",
+        "k": 10,
+        "ledger_log2_prod_corr_over_k": "3.186e-02",
+        "rho": "0.4000000000",
+        "stream": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "identity": "gamma + beta*rho = alpha + (1/k) log2 prod (z_i/(z_i-1))",
+    "limit_form": "on a divergent orbit the ledger term is o(1), so gamma = alpha - beta*rho exactly in the limit"
+  },
+  "cycle_lead": {
+    "c_is_irrational": "c = (2log2 3 - 3)/(2 - log2 3); c rational would make log2 3 rational",
+    "exact": "on a corner cycle of return period p:  R_p/p - c = (1/(p*beta)) * sum log2(z_i/(z_i-1)),  strictly positive",
+    "standing": "LEAD ONLY -- literature-adjacent (Steiner; Simons-de Weger are the cycle-side classics) and OFF GAP A's charge, which poses only the divergent case",
+    "windows": [
+      {
+        "max_reset_mean_minus_c": "8.800621e-02",
+        "z_min": 40
+      },
+      {
+        "max_reset_mean_minus_c": "3.477799e-03",
+        "z_min": 1000
+      },
+      {
+        "max_reset_mean_minus_c": "3.476061e-06",
+        "z_min": 1000000
+      },
+      {
+        "max_reset_mean_minus_c": "3.476060e-09",
+        "z_min": 1000000000
+      }
+    ]
+  },
+  "mutations": {
+    "descent_threshold": {
+      "log": "MUTATION REFUTED descent_threshold: lambda(1) = 27/32 = 27/32 < 1, so every r >= 1 contracts and the descent closes",
+      "returncode": 1
+    },
+    "mod8_swap": {
+      "log": "MUTATION REFUTED mod8_swap: {'x': 27, 'r': 0, 'u': 5, 'y': 31, 'why': 'u=5 mod 8 at even r EXITS'}; and no even-r u=5 (mod 8) admission exists in the census (bad=None)",
+      "returncode": 1
+    },
+    "u_mod3_free": {
+      "log": "MUTATION REFUTED u_mod3_free: every even-q depth-2 anchor in the census has u = 2 (mod 3); the mod-24 refinement is forced",
+      "returncode": 1
+    }
+  },
+  "standing": "CONVERGE-side exact evidence; tier 0, candidate rung; finite census is corroboration, the congruences are the proof"
+}

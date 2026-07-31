@@ -1,0 +1,92 @@
+{
+  "arithmetic": "exact Python integers",
+  "base_a_range": [
+    0,
+    4
+  ],
+  "control_failures": [],
+  "k_range": [
+    0,
+    4
+  ],
+  "rows": [
+    {
+      "block_tests": 25,
+      "cell": [
+        5,
+        8
+      ],
+      "first_scalar_mismatch": {
+        "a": 1,
+        "k": 2,
+        "l1_difference": 2
+      },
+      "m": 13,
+      "no3_and_deformed_control_failures": 0,
+      "nonidentity_affine_stabilizers": [],
+      "ord2": 12,
+      "ord3": 3,
+      "scalar_mismatches": 11,
+      "zero_fiber_count": 0
+    },
+    {
+      "block_tests": 25,
+      "cell": [
+        7,
+        11
+      ],
+      "first_scalar_mismatch": {
+        "a": 1,
+        "k": 2,
+        "l1_difference": 2
+      },
+      "m": 139,
+      "no3_and_deformed_control_failures": 0,
+      "nonidentity_affine_stabilizers": [],
+      "ord2": 138,
+      "ord3": 138,
+      "scalar_mismatches": 12,
+      "zero_fiber_count": 11
+    },
+    {
+      "block_tests": 25,
+      "cell": [
+        3,
+        7
+      ],
+      "first_scalar_mismatch": {
+        "a": 1,
+        "k": 2,
+        "l1_difference": 2
+      },
+      "m": 101,
+      "no3_and_deformed_control_failures": 0,
+      "nonidentity_affine_stabilizers": [],
+      "ord2": 100,
+      "ord3": 100,
+      "scalar_mismatches": 12,
+      "zero_fiber_count": 0
+    },
+    {
+      "block_tests": 25,
+      "cell": [
+        4,
+        9
+      ],
+      "first_scalar_mismatch": {
+        "a": 1,
+        "k": 2,
+        "l1_difference": 72
+      },
+      "m": 431,
+      "no3_and_deformed_control_failures": 0,
+      "nonidentity_affine_stabilizers": [],
+      "ord2": 43,
+      "ord3": 43,
+      "scalar_mismatches": 12,
+      "zero_fiber_count": 0
+    }
+  ],
+  "scalar_probe_failures": [],
+  "twin_positive": true
+}

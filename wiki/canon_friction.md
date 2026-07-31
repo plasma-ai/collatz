@@ -204,3 +204,14 @@ it. Resolution: a duplicate disposition names the implication's direction and
 its witness (which hypothesis of the covering statement subsumes the discarded
 one), or records incomparability; a disposition that cannot say which is a claim
 surface and grades as one.
+
+- **Credit-outage crash class (infrastructure, not work).** A step failure that
+  is instant (< 60s), zero-spend, and exit-1 is an API-credit outage, not a work
+  failure: the loop books empty iterations through it (~13s each, no backoff)
+  and iteration-keyed cadence law (compass-every-third, per-iteration budget
+  judgments) skews silently. Interim resolution: the operator's checkpoint
+  carries a circuit-breaker leg (three consecutive zero-spend instant failures
+  at any node queue a fleet-wide stop + page the operator); the harness-native
+  ask (loop auto-pause / exponential backoff on consecutive zero-spend failures)
+  is filed for plasma-fractal. After any outage, each node's first attached seat
+  re-anchors its iteration-keyed cadences explicitly.

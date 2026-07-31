@@ -1,0 +1,360 @@
+{
+  "arithmetic": "80-digit Decimal with directed pi endpoints and analytic tail",
+  "failures": [],
+  "models": [
+    {
+      "N": 101,
+      "actual_phase_hit": false,
+      "cell": [
+        3,
+        7
+      ],
+      "chosen_avoid": 0,
+      "chosen_avoid_certified_scales": 3,
+      "chosen_hit": 1,
+      "coefficients": [
+        44
+      ],
+      "dimension": 1,
+      "hit_phases": 18,
+      "label": "corner-format",
+      "source_size": 6,
+      "tail_upper_at_s2": "1.795578576666271864E-55",
+      "target_size": 3,
+      "values": [
+        {
+          "Q_interval": [
+            "7.628712738172320076E-50",
+            "7.628712738172320076E-50"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 19,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "1.000000000000000000E+0",
+            "1.000000000000000000E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 1,
+          "residues": 18,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "5.255485176006448555E-13",
+            "5.255485176006448555E-13"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 19,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "1.000003487343407306E+0",
+            "1.000003487343407306E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 1,
+          "residues": 18,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "8.514383428051580359E-4",
+            "8.514383428051580359E-4"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 19,
+          "s": "2"
+        },
+        {
+          "Q_interval": [
+            "1.044920282291738794E+0",
+            "1.044920282291738794E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 1,
+          "residues": 18,
+          "s": "2"
+        }
+      ]
+    },
+    {
+      "N": 431,
+      "actual_phase_hit": false,
+      "cell": [
+        4,
+        9
+      ],
+      "chosen_avoid": 0,
+      "chosen_avoid_certified_scales": 3,
+      "chosen_hit": 3,
+      "coefficients": [
+        94
+      ],
+      "dimension": 1,
+      "hit_phases": 59,
+      "label": "corner-format",
+      "source_size": 10,
+      "tail_upper_at_s2": "1.795578576666271864E-55",
+      "target_size": 6,
+      "values": [
+        {
+          "Q_interval": [
+            "3.487342356208995492E-6",
+            "3.487342356208995492E-6"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 60,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "1.000000000000000000E+0",
+            "1.000000000000000000E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 3,
+          "residues": 59,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "4.321391826429779829E-2",
+            "4.321391826429779829E-2"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 60,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "1.000000000000525549E+0",
+            "1.000000000000525549E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 3,
+          "residues": 59,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "4.567930564209401489E-1",
+            "4.567930564209401489E-1"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 60,
+          "s": "2"
+        },
+        {
+          "Q_interval": [
+            "1.000854928655469480E+0",
+            "1.000854928655469480E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 3,
+          "residues": 59,
+          "s": "2"
+        }
+      ]
+    },
+    {
+      "N": 1967,
+      "actual_phase_hit": false,
+      "cell": [
+        4,
+        11
+      ],
+      "chosen_avoid": 0,
+      "chosen_avoid_certified_scales": 3,
+      "chosen_hit": 25,
+      "coefficients": [
+        653,
+        1598
+      ],
+      "dimension": 2,
+      "hit_phases": 72,
+      "label": "corner-format",
+      "source_size": 24,
+      "tail_upper_at_s2": "7.383558348245740958E-55",
+      "target_size": 3,
+      "values": [
+        {
+          "Q_interval": [
+            "2.784940221455880436E-186",
+            "2.784940221455880436E-186"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 73,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "1.000000000000000000E+0",
+            "1.000000000000000000E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 25,
+          "residues": 72,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "4.085112013686756783E-47",
+            "4.085112013686756783E-47"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 73,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "1.000006974698450626E+0",
+            "1.000006974698450626E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 25,
+          "residues": 72,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "2.528139256517773083E-12",
+            "2.528139256517773083E-12"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 0,
+          "residues": 73,
+          "s": "2"
+        },
+        {
+          "Q_interval": [
+            "1.090968711151129094E+0",
+            "1.090968711151129094E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 25,
+          "residues": 72,
+          "s": "2"
+        }
+      ]
+    },
+    {
+      "N": 139,
+      "actual_phase_hit": true,
+      "cell": [
+        7,
+        11
+      ],
+      "chosen_avoid": 3,
+      "chosen_avoid_certified_scales": 2,
+      "chosen_hit": 0,
+      "coefficients": [
+        80
+      ],
+      "dimension": 1,
+      "hit_phases": 104,
+      "label": "c=-1 twin",
+      "source_size": 10,
+      "tail_upper_at_s2": "1.795578576666271864E-55",
+      "target_size": 15,
+      "values": [
+        {
+          "Q_interval": [
+            "3.000010462027068627E+0",
+            "3.000010462027068627E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 0,
+          "residues": 104,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "1.046202706862698677E-5",
+            "1.046202706862698677E-5"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 3,
+          "residues": 105,
+          "s": "0.5"
+        },
+        {
+          "Q_interval": [
+            "3.129645242134198507E+0",
+            "3.129645242134198507E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 0,
+          "residues": 104,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "1.296487294770802643E-1",
+            "1.296487294770802643E-1"
+          ],
+          "avoidance_certificate": true,
+          "hit": false,
+          "phase": 3,
+          "residues": 105,
+          "s": "1"
+        },
+        {
+          "Q_interval": [
+            "4.411886714590329672E+0",
+            "4.411886714590329672E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": true,
+          "phase": 0,
+          "residues": 104,
+          "s": "2"
+        },
+        {
+          "Q_interval": [
+            "1.455952077135421073E+0",
+            "1.455952077135421073E+0"
+          ],
+          "avoidance_certificate": false,
+          "hit": false,
+          "phase": 3,
+          "residues": 105,
+          "s": "2"
+        }
+      ]
+    }
+  ],
+  "truncation_linf": 12
+}

@@ -11,6 +11,35 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.9 (staged-surface pre-audit sweep — first verification-only, hold iteration)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$1.5 | $1.27 | detached; "already up to date" steady state |
+| SYNC | $0.5 | $0.42 | |
+| PLAN | ~$3 | $3.24 | |
+| ATTACK | $12 floor | $13.36 (37.9m) | 1.11× booked; one prior attempt died exit 143 at 32.7m UNPRICED (rm-rf/re-run loop under its scratch venv) — the retry law (size for one retry) holds a second time |
+| CONVERGE | $5 | $8.59 (23.7m) | 1.72× — over line carrying the problem further: found F3/F4/F5 (the iteration's lead finding, three sub-classes the pose's legs cannot see), walked+upgraded R1, ran its own clean-clone battery, caught the test.sh base-ref vacuation |
+| RESOLVE | $3 | $7.29 (15.3m) | 2.43× — full-depth re-derivation of every adopted byte fact + mid-swing Phase-2 ruling intake/adjudication (`EB00ABFE`, unpriced arrival) + steward heads-up radio |
+| REVIEW | $6 | ≈$9 at write time | audit probe (third sweep reproduction) + 9-edit docket application + post-apply sweep + disclosure radio + folds + battery |
+| MANAGE + COMMIT | $1.5 + $1 | pending | census-only MANAGE expected (both children completed) |
+
+**Base rates, updated:**
+
+- **Verification-only sweep iteration: ~$45 end-to-end vs ~$33.5
+  priced (1.35×).** The under-pricing sat in CONVERGE/RESOLVE: a
+  "confirm-and-close" pricing assumed the sweep finds little; a sweep
+  that FINDS things converts downstream seats into finders/adjudicators
+  at attack-charge depth. Next verification pose: price the joint
+  CONVERGE+RESOLVE line at ~2× the confirm-and-close floor unless the
+  surface is already known-clean.
+- Mid-swing unpriced arrivals for the third time (Phase-2 ruling at
+  RESOLVE, cf. 70.6 L601 repairs, 70.7 l393 directive): they execute
+  inside the receiving seat's line when disclosure/adjudication-scoped;
+  keep the ~10% slack.
+- ATTACK retry law reconfirmed (second exit-143 death, unpriced;
+  cf. 70.3).
+
 ## 70.8 (L619 stage-2 rigid triple — second assembly-class iteration)
 
 | line item | priced | actual | note |

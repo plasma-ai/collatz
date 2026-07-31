@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T20:10:04Z
+updated: 2026-07-31T20:36:19Z
 ---
 
 # memory
@@ -21,12 +21,12 @@ the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
 [[state|state]]: Current position of the keyhole mission: hatch 4 decided both sides
-(orbit_selection_functional boundary + endpoint_height_reach, open
-remainder = the mandatory-visit census question), L690-L692 minted
-with the kernel core landed, the carriage and rigidity estate
-beneath, the D1-D9 grades consumed, the scout grading records, the
-61.15 PREPARE census (61.9 salvage pointer: CONVERGENCE.md finished,
-three HELD verdicts unfiled in tmp), and the still-open 61.9
-REVIEW/MANAGE queues.
+(open remainder = the mandatory-visit census question), L690-L692
+minted with the kernel core landed, the carriage and rigidity estate
+beneath, the 61.9 salvage pointer (CONVERGENCE.md finished, unfiled
+in tmp), the still-open 61.9 REVIEW/MANAGE queues, and the 137.1
+PREPARE census (parent 1.28 wave: L647 tier 1, g2p adopted the
+served pincer, L601 re-audit fidelity-defect; children active, none
+merged).
 
 ***
