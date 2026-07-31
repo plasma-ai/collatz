@@ -1,0 +1,14 @@
+{
+  "exclude": {
+    "patterns": [
+      "harness/**",
+      "merge_base.txt"
+    ]
+  },
+  "naming": {
+    "validate": [
+      "ascii",
+      "identifier"
+    ]
+  }
+}

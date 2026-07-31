@@ -67,6 +67,15 @@ attribution, with the zero-run sign lemma and the exhaustive `(19,12)`
 census as its warrant. This fold and the repairs below are author-side
 adjudication and assert no verification tier.
 
+**Second independent grading fold (candidate; frozen pin `22514317`).**
+The disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses
+(a)--(g), the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom,
+the `H≥D` boundary, band vacuity, the integer-slice restatement, and the
+null-set fence. It refuted only the post-`(19,12)` principal-sheet forcing
+consequence, by the exact `(65,41)` certificate recorded below. The repair is
+author-side and awaits re-verification; the candidate package verdict on the
+frozen bytes was `refuted-as-stated`.
+
 ## Setting
 
 Rung `(A,K)`, `D = |2^A − 3^K|`, `1 < D < 2^A` (true at every
@@ -274,11 +283,19 @@ is all-zero (exactly those with `ν mod 2^{19} < 2^8`, by Lemma 0),
 `−⟨2⟩ = −13^{−1}⟨2⟩` and 74 in non-unit classes. The plus sheet
 `13^{−1}⟨2⟩` **is** `⟨2⟩` (minimum 1) and the minus sheet minimum is 11,
 so for `X̂ ∈ ⟨2⟩` words the governing orbit is `−⟨2⟩` and
-`z_max = ⌊log₂(7153/11)⌋ = 9 < 11`: **the escape hatch sits on the minus
-sheet, and the plus/principal-sheet words are the forced ones** — at
-rung 4 by the census above, from rung 5 on by the law directly (sampled
-pre-periods 10, 12, 14, 22 against band starts 19, 65, 84, 485). A
-witness pair, digits read off the parity words by the carry recurrence:
+`z_max = ⌊log₂(7153/11)⌋ = 9 < 11`: **at this exhaustive rung**
+the escape hatch sits on the minus sheet and the plus/principal-sheet
+words are forced. The former extrapolation “from rung 5 on” is false:
+at `(65,41)`, `D=420491770248316829` and the inverse residue `ν=5704`
+give
+`X̂=408327914157482536 ≡ 2^{2401340274730607} (mod D)`, so `X̂` lies
+in the principal sheet while the entire band `[19,65)` is zero.
+The periodic state at digit 19 is `−65·2^46`, with
+`65·2^46<D`; this is the exact minimum obstruction. The 40 sampled
+pre-periods at the later rungs (observed maxima `10,12,14,22` against
+band starts `19,65,84,485`) remain finite observations only and support
+no universal conclusion. A rung-4 witness pair, digits read off the parity
+words by the carry recurrence:
 the word with `ν mod 2^{19} = 349525` has `X̂ ∈ ⟨2⟩` and band digits
 `10101010101`; the word with `ν mod 2^{19} = 217` has `X̂ ∈ −⟨2⟩` and an
 all-zero band — each observed band agreeing with the orbit(`−X̂`) reading
