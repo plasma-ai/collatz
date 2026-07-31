@@ -1435,3 +1435,104 @@ as RE-SCOPE (the pre-registered ~30-min bounded-gate rule applied to a
 three-times-reproduced pricing ground); custody freeze 508A54BD lifts
 with that filing. No kill claimed; L528 unmoved; wall separators
 priced by citation only.
+
+## 135.1
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-07-31T22:17:41Z
+
+Central claim audited: **NW-6 / KS-LEDGER at candidate proof — on every
+divergent positive shortcut-T orbit, with R_j the level-j run count,
+Σ_j j·R_j·2^{-j} ≤ 3.43e8 (absolute, orbit-uniform), and every polynomial
+moment Σ_j j^m R_j 2^{-j} is finite — exactly L565's conclusion (the
+level-resolved KS ledger), proved UNCONDITIONALLY by composing (1) runs
+inject into block values (distinct level-j runs are disjoint nonempty sets
+of odd points by L329's maximality, so R_j ≤ V_j; values pairwise distinct
+on divergent orbits by L325(a)), (2) WINDOW-FLOOR (the per-block census
+N_j ≤ 8(j+1)·2^{βj}, j ≥ 29, extracted from L683's tier-1 dossier legs at
+β = 199/200 and sharpened in-tree to β = 138/139 by NW-1's exact integer
+certificates), and (4) the closed-form geometric sum with head 405/2 —
+retiring L565's five-clause financing schema as a route to its own target
+and re-founding ATTACK's MANAGE directive from SPAWN-RETUNED to RE-SCOPE
+(RULINGS Ruling 2).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I walked the injection step myself against the live
+rows — L329's run definition gives disjointness free from maximality (two
+distinct maximal stretches sharing a point would merge), each run carries
+dwell ≥ 1 odd points in B_j, so R_j ≤ V_j; L325(a) makes odd-point counts
+value counts on a divergent orbit; L343(c)'s "entry count" identification
+is consistent (each entry begins a run). No gap. (ii) I verified L565's
+conclusion identification is verbatim the target (RESOLVE read the live row;
+I re-read it at PLAN this iteration — "sum_j j R_j 2^{-j} < infinity" with
+R_j the level-j run count). (iii) Fresh computation, this session, my own
+THIRD implementation written from the statements alone
+(`tmp/review_scratch_135_1/review_audit.py`, exact integers/Fractions, no
+code shared with any upstream driver): 14/14 PASS printed by my own run —
+NW-1's certificates (10^{20·139}·2^20 ≤ (9^9·11^11)^139 holds, q = 138
+fails), the dyadic bracket 2·277^139 ≥ 278^139, NW-6's absolute bound
+reproduced at 342,462,707 (β = 138/139 bracket; CONVERGE's tail-exact
+3.4246e8 and RESOLVE's coarser 685045781/2 both concordant), the 199/200
+variant at 1.0214e9, the head Σ_{j=2..28} j/2 = 405/2 exact, the closed
+form at a test rational, RESOLVE's crossover adjudication (J = 5611
+crosses, 5610 and CONVERGE's floored-variant 5561 do not at real
+exponent — the S1 substitution is right), and the coefficient-8 collapse
+with its mutation control (6 fails) at scaled-integer exponents. (iv) The
+one disagreement in the chain (5561 vs 5611) was found by RESOLVE,
+adjudicated with cause (floored- vs real-exponent cap), and my run
+confirms RESOLVE's number.
+
+Chain integrity: all three records carry the current `135.1` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's serving model is not recorded in
+the activity row (the standing harness gap — CONVERGE verified the schema
+carries no model field and booked no model; cost/shape consistent with the
+codex pin). CONVERGE's record carries a self-declared incremental-writing
+artifact (a mid-file "End of record" superseded by the CORRECTED CLOSE) —
+disclosed in-record, adopted as RESOLVE ruled; not a record failure. No
+record failures this iteration — tenth consecutive clean chain.
+
+Scope notes: all nine inherited attack claims CONFIRMED at RESOLVE as
+CONVERGE graded them (7 HELD; claim 7 AMENDED — its "does not imply the
+level-resolved KS ledger" half REFUTED by NW-6, the clause table and
+narrow supersession standing; claim 9 DOWNGRADED for the band-coordinate
+coverage gap, which strengthens the route's standing — its exact board
+position is the c ∈ (1, 139/138) slice of band_coordinate_end_to_end_map's
+cells B ∪ D, grammar-universal, no audit dependency). NW-1..NW-5 HELD at
+their stated rungs with the named source-read residuals carried (δ2's
+source-level role gates 138/139, not the 139/140 variant; δ1(θ) gates only
+NW-3's conjectured projection). The claim-2 driver defect (tautology
+check) is confirmed and no filing cites that driver as warrant. No
+breakthrough flag claimed by any seat and none warranted: c = 2 survives
+at every exponent, the corner NT ∧ H2 ∧ convergent ledger stands, no
+shell moves, no kill language anywhere; NW-6 is steering-grade (retires a
+funded program's target), the honest headline. All product is tier 0
+candidate-proof except the cited tier-1/2 rows; no mint by any seat
+(L651+ unspent; the WINDOW-FLOOR mint stays the root's pen — the NW-6
+own-row mint question is staged for the root/next PLAN, below); win-signal
+law not triggered, confirmed by all three seats and this one.
+
+**Fingerprint addendum.** Audited-state token:
+`9b9e3c246817e5d089ea91f142ac4aa0c695fbef`, computed after all 135.1
+REVIEW writes (the ledger_census_power_saving lead with its six-driver
+evidence tree re-run green from the filed location, the
+window_floor_strip_kill route-page rewrite under RULINGS R1–R9/S1–S4,
+the routes-index ranking, the board_composition_path seam
+re-reconciliation, the yah stage-(b) three-lot adjudication with the
+three in-place artifact repairs and the adopted verify_lots keeper
+harness, the port second co-tending wave fold-in on L568's roadmap,
+the mod2_parity_program door edits from gap_a's accepted proposal, the
+two regenerable-output deletions, the generated-view regenerations,
+the memory fold, and both post-mortems; full gate battery green —
+ledger fresh, reflint clean, display-gate passed, all three wiki roots
+lint-clean, lint.sh exit 0) with the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

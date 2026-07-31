@@ -9,10 +9,18 @@ desc: |
   omega_core_reformulation and 6: pd_word_class_dictionary, live,
   unadopted. 7: occupancy_capacity_squeeze, survey-filed, held.
   8: forced_window_reduction, dead with certificates.
+  window_floor_strip_kill: GRADED+ADOPTED (135.1) as a census
+  instrument — below the H2 pinch, board_composition_path, F3,
+  DIV-CLOSE; above D2; closes the c in (1, 139/138) slice of the
+  band map's cells B and D grammar-universally (see
+  ledger_census_power_saving on the leads shelf).
+  event_stream_reload_floor: open, UNADOPTED, below the census
+  instrument until an inter-event cluster charge law is posed
+  theoremically; above D2.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T20:01:40Z
+updated: 2026-07-31T22:32:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -278,13 +286,17 @@ lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
-N_J <= 8(J+1)*2^{J*199/200} orbit points per dyadic block, constants
-map-level and orbit-uniform, J >= 29, zero new mathematics. Composed
-with the corner's height law (L146 P3 deposit positivity) it empties
-every growth exponent in (1, 200/199) and all regularly-varying
-index-1 profiles from the post-FLOOR corner, reversing the "sieve
-buys no margin" verdict. Source fidelity re-read confirmed exactly;
-the mint of WINDOW-FLOOR as its own row is the root's decision.
+N_J <= 8(J+1)*2^{J*delta2} orbit points per dyadic block, constants
+map-level and orbit-uniform, J >= 29; the sharp in-tree exponent is
+delta2 = 138/139 (the recorded 199/200 is a nats-to-bits rounding).
+Composed with the realized height law through MASTER (L10(a')/L115(i),
+tier 1) it empties every growth exponent in (1, 139/138) and every
+eventual envelope under the little-o criterion from the post-FLOOR
+corner — graded and adopted by the owning front as a census
+instrument (a forced-law supplier), not a kill. The census also
+discharges L565's conclusion outright (see
+ledger_census_power_saving). The mint of WINDOW-FLOOR as its own row
+is the root's decision.
 
 ***
 

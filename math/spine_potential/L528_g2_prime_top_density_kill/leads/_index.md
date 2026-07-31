@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T19:45:37Z
+updated: 2026-07-31T22:32:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -198,6 +198,23 @@ link-4 opening instantiation is executed and refuted (no
 three-rung pump; a rung-8/9 residue survives, evidence inlined);
 link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
 the profiles' dimension sum as the effectivity regime gate.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/_index|ledger_census_power_saving/]]: Lead: the per-window census upgrades the FORCED convergent ledger from
+exponent 1 to a power saving — on every divergent positive T-orbit,
+sum_j (2^{N_j}/3^{D_j})^s < infinity for every s > delta2, where
+delta2 = 138/139 is the sharp Chernoff exponent at the dossier's own
+parity threshold (the recorded 199/200 is a nats-to-bits rounding).
+Carried by MASTER (L10(a')/L115(i), tier 1) + FLOOR (L683, tier 1) only
+— it does not consume L647's tier-0 FORCED-PACKAGE bank. Strictly
+stronger than the envelope/profile-sieve reading: it excludes ledger
+words with no envelope at all. In the band coordinate: no divergent
+positive T-orbit is band-locked at any c < 139/138, in any grammar.
+STRONGEST CONSEQUENCE (KS-LEDGER section): runs inject into block values
+by maximality alone, so sum_j j R_j 2^{-j} <= 3.43e8 absolutely on every
+divergent positive T-orbit — L565's CONCLUSION, unconditionally and with
+no L565 hypothesis, retiring its five-clause financing schema as a route
+to its own target. Tier 0, author-recorded; c = 2 survives, no kill
+language, no shell moves.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: one rigidity jaw held (divergent orbits have
 irrational generating functions) beside published Mahler/holonomic
