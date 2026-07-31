@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T22:56:12Z
+updated: 2026-07-31T06:22:17Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -82,13 +82,14 @@ gap: entry 4, the CARRY face, owned by this front, is the whole
 remaining obligation and equals the unsplit {Div and H2} = empty
 (the PF-H2-minus residual lead).
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (lead; candidate proof, audit owed): the windowed coset
-minimum at consecutive S-unit ladder rungs is exactly a
-bounded-coefficient 5-monomial S-unit equation, and the ESS
-uniform-count import (L611) bounds all small-representative events
-over the entire ladder at once — minima forced to infinity in
-full-conductor form. A 43-rung exact leg reproduces the tracking.
-Decisive open audit: full-conductor vs per-prime consumption.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (conditional mechanism): a separately bounded-coefficient
+five-monomial S-unit equation has only finitely many events over the
+whole consecutive-rung ladder.  The complete degeneracy tree closes
+at author grade and an extended exact probe supports it.  A
+conductor-growth candidate supplies the repaired coefficient bound.
+Scope bar: the mechanism reaches initial-anchor windows only — at
+translated anchors its conclusion is false — and the orbit
+inventory remains open.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
