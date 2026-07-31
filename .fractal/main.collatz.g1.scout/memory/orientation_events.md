@@ -16,6 +16,15 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## Tail-redeployment pattern: SEVENTH occurrence (93.1 tail)
+
+The harness re-deployed 93.1's PLAN after the attached session ran
+the collapsed loop to COMMIT (6866f2e5 + dded8018). Adopt-and-close
+executed again: position verified from disk (tree clean, inbox 0
+unread, ledger 0-ungraded), tail plan on file with verify-only orders
+for the re-deployed steps, no fan-out, no duplicate radio. Standing
+canon-revision evidence for the operator; tail cost bounded ~$20.
+
 ## 93.1 — PREPARE/parent-commit timing race RECURRED (2nd occurrence); merge performed at the SYNC seat
 
 The parent's 3.13 commit e3e52a65 landed 07:08:06Z — about three
