@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:16:56Z
-updated: 2026-07-30T22:09:24Z
+updated: 2026-07-31T00:55:11Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence

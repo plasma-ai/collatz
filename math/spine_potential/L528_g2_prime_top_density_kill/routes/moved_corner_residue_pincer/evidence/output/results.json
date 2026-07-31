@@ -13,5 +13,21 @@
     3
   ],
   "a1_max_len": 5,
-  "a1_prefixes_checked": 323847
+  "a1_prefixes_checked": 323847,
+  "mantissa_words_checked": 22140,
+  "closure_blocks": 147,
+  "b1_display_blocks": 140,
+  "wrap_prefixes_checked": 734,
+  "max_wrap_proximity": [
+    1594208,
+    1594323
+  ],
+  "bridge_words": 20,
+  "localization_hops": 8609,
+  "enemy_chain_K": [
+    4,
+    3236
+  ],
+  "enemy_next_depth": 6543101591,
+  "twin_cycle_blocks": 9
 }

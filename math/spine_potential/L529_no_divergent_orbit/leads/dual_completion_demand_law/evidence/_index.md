@@ -28,8 +28,8 @@ leg is seconds long; the lead's filed measurements are at `--max-n 6000`, which
 the same driver reproduces.
 
 ```sh
-python main.py --max-n 600      # default leg
-python main.py --max-n 6000     # the filed range
+python main.py rerun-default --max-n 600
+python main.py rerun-filed --max-n 6000
 ```
 
 The mutations convicted (each must fail, or the leg exits nonzero):
@@ -53,5 +53,9 @@ The mutations convicted (each must fail, or the leg exits nonzero):
 8. extend the all-ones segment past the seam (claim `r̄_75 = Q_75 − 1`) —
    refuted by the exact certificate at `N = 75`.
 
-Every number the lead states is printed or written to `report.json` by this
-driver; nothing is carried from a committed output.
+At `--max-n 6000`, `report.json` writes the complete measurement payload used
+by the lead: high-lift count, both digit histograms and their exact rational
+chi-square values, the four `r_bar/Q` bins, the exact minimum ratio and its
+index, and the terminal bit lengths. Thus the prose is reproducible from the
+driver rather than a committed output. The finite calculation is computational
+evidence only; it proves no asymptotic nonavoidance claim.

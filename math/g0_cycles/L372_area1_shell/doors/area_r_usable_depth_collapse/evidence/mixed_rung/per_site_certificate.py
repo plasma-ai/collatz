@@ -24,6 +24,15 @@ for j in range(2, 15):
     WD[j] = WD[j - 1] * CF[j] + WD[j - 2]
 
 TOTAL = {"sites": 0, "T": 0, "H": 0, "size_fail": 0, "wit_fail": 0}
+# The certified baseline (mixed_rung.md section 3): exactly these five
+# base-level size failures, all closed by the exact finite scans; zero
+# failures of any kind at the analytic levels 7 <= j <= 13.
+EXPECTED_FAILS = {
+    (3, "P", -1, "H", "size"), (3, "N", 5, "H", "size"),
+    (4, "P", 9, "H", "size"), (4, "N", 10, "H", "size"),
+    (6, "P", 50, "H", "size"),
+}
+ALL_FAILS = set()
 
 for j in range(3, 14):
     p, q = CONV[j]
@@ -108,6 +117,7 @@ for j in range(3, 14):
     TOTAL["H"] += hsites
     TOTAL["size_fail"] += szf
     TOTAL["wit_fail"] += wf
+    ALL_FAILS.update((j,) + tuple(f) for f in fails)
     print(f"  j={j:2d} q={q:6d} thr(s>=T)={thr:6d} valid_sites={sites:6d} "
           f"(T={tsites:6d} H={hsites:6d}) size_fail={szf} wit_fail={wf} "
           f"{fails[:6]}")
@@ -117,3 +127,10 @@ print()
 print(f"TOTAL letter-valid sites certified: {TOTAL['sites']} "
       f"(T={TOTAL['T']}, H={TOTAL['H']})")
 print(f"size failures: {TOTAL['size_fail']}   witness failures: {TOTAL['wit_fail']}")
+if ALL_FAILS == EXPECTED_FAILS:
+    print("FAILURE SET == CERTIFIED BASELINE (five base-level sites); exit 0")
+    sys.exit(0)
+print(f"FAILURE SET DEVIATES FROM CERTIFIED BASELINE: "
+      f"unexpected={sorted(ALL_FAILS - EXPECTED_FAILS)} "
+      f"missing={sorted(EXPECTED_FAILS - ALL_FAILS)}; exit 1")
+sys.exit(1)

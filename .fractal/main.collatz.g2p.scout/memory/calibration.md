@@ -2,8 +2,9 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed at continue with a fresh $700 cap; the
-  graded-lead ledger carried forward terminal-clean.
+  tranche state: re-armed mid-run to a $1000 cap (third re-arm,
+  config edit, no radio); the graded-lead ledger carried forward
+  terminal-clean.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -34,6 +35,15 @@ updated: 2026-07-29T15:16:23Z
   REVIEW that grades them. A falsified-as-probed probe script exits 1
   by design — evidence drivers must accept the expected exit and
   assert the JSON verdict fields.
+- PURGE CONFIRMED ON STAND-DOWN (the law fired): a ZERO-DISPATCH
+  stand-down step still purges tmp/experiment/ whole — the
+  E2_res_schedule artifacts (schedule.bin, W1–W6 verdicts, the
+  repaired materialization script, L581_ESCAPE_DERIVATION.md, the
+  trough-failure record) were destroyed at the hold pass despite no
+  probe running. Preservation must happen BEFORE any EXPERIMENT step
+  runs at all — copy out at PLAN/SURVEY, or file at the same REVIEW.
+  Verdicts survive in ledger rows; recovery = the parent's archived
+  RESOLVE package (source SHA cbe2c267…) + the recorded W4 repair.
 
 - THIRD recording, three-probe center-gate queue (a breadth+repair
   descent-law probe, a floor probe plus a full 2^22-seed C++ dock scan
@@ -86,7 +96,20 @@ updated: 2026-07-29T15:16:23Z
   the wider probe-bounds run is quoted in page prose as the wider
   deterministic run with its flags named.
 
-## Fan-out burn — width-3 pincer-levers recording (NEWEST; price from this)
+## Fan-out burn — width-3 clean recording (NEWEST; price width 3 from this)
+
+- Width 3, opus-pinned/fable-served (pin defect SEVENTH reproduction: meta
+  'opus' x3, recorded rows claude-fable-5 uniform 69/120/48), two
+  literature-heavy briefs + one theory+scratch brief: 32.8 min wall,
+  685,014 subagent tokens, 3/3 delivered, 0 errors, 0 retries — the
+  cleanest width-3 run on record. SURVEY-step total ≈ $56 (launch + 4 poll
+  windows + weave); poll windows again metered the burn ($7–22 spikes as
+  rounds landed). Reports 31–45KB each, all on-angle. The $63 retry-worst
+  line was never approached; price width 3 at ~$50–56 clean, keep ~$63
+  as the one-retry figure.
+
+## Fan-out burn — width-3 pincer-levers recording (superseded by the row
+## above for forward pricing; keep for the retry shape)
 
 - Width 3, opus-pinned/fable-served (pin defect SIXTH reproduction: calls
   pinned model 'opus' + effort 'max', all four transcript files —
@@ -269,6 +292,23 @@ updated: 2026-07-29T15:16:23Z
   L581 row) — re-read it before the next fan-out.
 - Fan-out pricing unchanged: fable rates (~$13–15/agent) unless the
   workflow pin defect is fixed upstream.
+
+## Tranche state: RE-ARMED mid-run, THIRD time (config edit, no radio; CURRENT)
+
+- Mid-run working-tree config edit: `max_cost` 700 → 1000 (+$300),
+  reserve unchanged at $70, $100/iter cap and 2h step timeout
+  unchanged; the edit was uncommitted at PREPARE and rides this
+  iteration's COMMIT. Remaining at the PREPARE read: $371.68 →
+  usable ≈ $302 above reserve — three full-shape iterations at the
+  recorded $98 whole-iteration figure, more at probe-first shapes.
+- No radio directive accompanied it. Latest parent message
+  (346D6A62) ACKs the graded digest and says "steer follows at
+  MANAGE"; the 572CF18C hold was by its own terms pending the re-arm
+  decision, so the re-arm landing lifts the hold — SYNC re-checks the
+  inbox for a late steer, which would govern.
+- 782EB5AF terms stand: unpaced; width ≤ 4 is the honest fan-out
+  maximum at fable rates under the $100/iter cap until the workflow
+  pin defect is fixed upstream.
 
 ## Tranche state: RE-ARMED at continue, SECOND time (fresh counter)
 

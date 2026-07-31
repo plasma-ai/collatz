@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 4.9 leg 3 — the law-affordable infinite member (the construction).
+"""Finite census for the candidate law-affordable member.
 
 THE WORD.  c = <start> P^3 Q P^4 Q P^5 Q P^6 Q ...  — arithmetic P-runs
 separated by single Q defects, strictly increasing run lengths, with a short
@@ -8,26 +8,21 @@ prefix-11 AND suffix-11, differing exactly at positions {12,13}, so word-edge
 cuts can hide the difference window; a start tweak removes the exploit).
 
 Why THIS word:
-  * strictly increasing gaps: any code-level square of period r whose span
-    holds >= 3 defects (>= 2 in the left copy) forces a repeated
-    consecutive-gap sum — impossible;
-  * a span with exactly one defect kills (its r-mirror is a P);
-  * the ONLY surviving repetitions are the run powers P^g (period 25, j = g)
-    and the single defect-pair squares (period 25 g_{j+1} spanning defects
-    p_j, p_j + g_{j+1} only), plus sub-code constants;
+  * WARNING: the former claim that strictly increasing gaps make consecutive
+    gap sums unique is false (5+6+7=18).  This driver checks only its finite
+    prefix and does not certify the infinite repetition inventory;
+  * the designed, explicitly classified repetition families are run powers
+    P^g (period 25, j = g), single defect-pair squares, and sub-code
+    constants; no completeness claim is made for that list;
   * their demand 25(g-1) resp. 25g sits at parity position ~ 25 g^2/2, so
-    the law deficit 25g - 0.3594*(g^2/2) is BOUNDED (max ~870 bits near
-    g = 70) and -> -infinity for g > 139: bounded law-demand, S0 finite;
-  * absolute demand is UNBOUNDED (the run powers grow) — c separates the
-    pinch conjecture's literal statement (unbounded demand: TRUE on c) from
-    its kill-consequence (the law rejects c: FALSE for every seed with
-    log2 x_0 > S0 + log2 P_infty).
+    the observed law deficit is bounded on the generated prefix;
+  * absolute run-power demand grows in the definition, but no claim about all
+    other infinite stretches is made here.
 
 Claims machine-checked on the prefix (proofs staged separately):
 
   T-A (sieve leg / CONVERGE open question 1): the parity word of c has NO
-      square of period L > 25 starting at t <= L — c is an explicit infinite
-      branch of the recorded survivor tree (checked here on the full prefix).
+      square of period L > 25 starting at t <= L in this prefix.
 
   T-B (law leg / the pinch adjudication): EVERY maximal periodic stretch
       (t, L, j full copies) of the parity word satisfies
@@ -36,13 +31,15 @@ Claims machine-checked on the prefix (proofs staged separately):
 
       for an explicit S0 printed below, with certificate
       2^{L(j-1)+t} <= 2^{S0} 3^{O_t} verified in exact integers for every
-      stretch of the prefix.  Hence the repetition law 2^{L(j-1)} | x_{t+L}-x_t
-      obstructs NO seed x_0 >= 2^{S0} * P_infty-slack on any divergent
-      realization: the law ALONE does not close the {P,Q} corner.
+      near-binding stretch of the prefix.  The remaining stretches are
+      separated by a 50-bit floating-point guard; this is mixed-arithmetic
+      finite evidence, not an infinite theorem.
 
-  T-C (family membership): c is a {1,2}/g==1 d-word at density exactly 2/9
-      (NT with linearly growing margin; certificate per macroletter), all
-      anchors pd, H2 at V = 1 — a full equality-corner member.
+  T-C (formal family membership): c is a {1,2}/g==1 d-word at density
+      exactly 2/9 (NT with linearly growing margin; certificate per
+      macroletter).  Direct score inequalities make every scheduled anchor
+      a suffix record and every block's depth-one point pd, so the grammar
+      has H2 at V = 1.  This is not an integer-orbit realizability claim.
 
   T-D ((F) gamma/rho closure, family-wide): every {P,Q} member has gamma == 1
       identically, and rho gains per macroletter (L3-1)*16 - 9 > 19/53
@@ -190,7 +187,9 @@ for L in range(1, N // 2 + 1):
         slack = Ot * L3 - t0 - demand      # log2 A(t0) - demand, float ranking
         stretches.append((-slack, t0, L, j, demand, Ot))
         seen_until = t0 + rho - 1
-check(True, f"T-B census: {len(stretches)} maximal periodic stretches with a full square, max period {maxL_seen}")
+check(len(stretches) == 78401,
+      f"T-B census: {len(stretches)} maximal periodic stretches with a full "
+      f"square, max period {maxL_seen}")
 
 stretches.sort(reverse=True)
 print("INFO  ten worst stretches by demand - log2 A(t):")
@@ -198,11 +197,13 @@ print("INFO    deficit(bits)      t      L    j   demand")
 for d, t, L, j, dem, Ot in stretches[:10]:
     print(f"INFO    {d:12.2f} {t:8d} {L:6d} {j:4d} {dem:8d}")
 
-# global certificate: S0 = ceil(max deficit) + 1.  Exact big-int verification
-# for every stretch within 50 bits of binding; the rest are float-bounded with
-# a 40-bit guard (float error on these magnitudes is < 1e-6 bits).
+# Guarded finite certificate: S0 is selected by float ranking. Exact big-int
+# verification is performed for every stretch within 50 bits of binding; the
+# rest retain that 50-bit floating-point separation.
 S0 = max(1, math.ceil(stretches[0][0]) + 1) if stretches else 1
 near = [s for s in stretches if s[0] > S0 - 50]
+check(S0 == 906 and len(near) == 33,
+      f"T-B guarded boundary inventory: S0={S0}, near-binding={len(near)}")
 bad = 0
 for d, t, L, j, dem, Ot in near:
     if 2 ** (dem + t) > 2 ** S0 * 3 ** Ot:
@@ -239,7 +240,7 @@ while i < N:
         while i < N and w[i] == "0":
             i += 1
         dword.append(r)
-        if i < N and (i - g0) != 1:
+        if (i - g0) != 1:
             gs_ok = False
     else:
         i += 1
@@ -248,6 +249,21 @@ check(gs_ok, "T-C: gaps g == 1 throughout")
 from fractions import Fraction
 dens = Fraction(dword.count(1), len(dword))
 check(dens == Fraction(2, 9), f"T-C: d-word 1-density exactly 2/9 (got {dens})")
+# Direct formal anchor/H2 calculation, so this evidence does not consume the
+# aggregate-clearance lead.  With p_{i+1}=p_i+d_i+1 and
+# B_i=3d_i-2p_i, the anchor-score drop is 5d_i+2-3d_{i+1}.
+adjacent_depths = tuple((a, b) for a in (1, 2) for b in (1, 2))
+anchor_drops = tuple(5 * a + 2 - 3 * b for a, b in adjacent_depths)
+depth_one_margins = tuple(7 - 3 * b for _, b in adjacent_depths)
+clearances = {3 * b - 2 for b in (1, 2)}
+check(min(anchor_drops) == 1,
+      f"T-C: every formal anchor is a strict suffix record "
+      f"(anchor-score drops {anchor_drops})")
+check(min(depth_one_margins) == 1,
+      f"T-C: every block's depth-one point is pd "
+      f"(future-anchor margins {depth_one_margins})")
+check(clearances == {1, 4},
+      f"T-C: next-anchor positional clearances are exactly {sorted(clearances)}")
 check(2 ** 84 < 3 ** 53, "T-C/T-D rate certificate: 2^84 < 3^53 (L3 > 84/53)")
 # NT margin: (L3-1) D_n - n with D per macroletter 16, blocks 9:
 # margin gain per macroletter >= (31/53)*16 - 9 = 19/53 > 0
@@ -272,8 +288,11 @@ mono = all(b - a == Fraction(19, 53) for a, b in zip(rho_lb, rho_lb[1:]))
 check(mono, f"T-D: rho lower bound gains EXACTLY 19/53 per macroletter on c "
             f"({len(rho_lb)} macroletters checked)")
 check(rho_lb[0] == Fraction(31, 53) * 16 - 9, "T-D: first macroletter rho lower bound = 19/53")
-# geometric tail bound: sum_j 2^{-rho_j} <= sum_j 2^{-(19/53) j} < 1/(1 - 2^{-19/53}) < 5
-check(2 ** 19 > 1, "T-D: sum 2^(-rho_j) dominated by a geometric series of ratio 2^(-19/53) < 1")
+# Geometric tail bound.  The exact integer certificate
+# 2^125 > 5^53 is equivalent to 2^(-19/53) < 4/5, hence the geometric
+# series is < 5.
+check(2 ** 125 > 5 ** 53,
+      "T-D: exact 2^125 > 5^53 gives ratio 2^(-19/53) < 4/5 and series < 5")
 
 print()
 if FAIL == 0:

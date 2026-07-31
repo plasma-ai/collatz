@@ -972,3 +972,134 @@ the run was cut by the session boundary mid-way through OTHER areas'
 merged evidence legs. The two regenerate-on-demand output trees it
 re-created were removed before the filing commit per the standing
 rule.
+
+## 2.11 — the pricing wall (Lemma C + Lemma D + R1) and the mod-Δ collider design
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 00:22:33 UTC 2026. **Iteration:** 2.11.
+
+**Central claim audited:** the iteration's lead finding — the pricing
+wall on the mod-Δ collider's covering mechanism: any RC92 certificate
+whose leaves close by lattice-disjoint rational intervals (dossier
+operation 5, first mode) carries at least ⌈N_occ/2⌉ total intervals
+(Lemma C), and N_occ ≥ 2^70.02 is PROVED for the m=92 class (Lemma D:
+the descending-comb family's residual closure is the full interval
+I = [1995/601, 633/115] via the Hutchinson attractor of the rational
+IFS f_{(k,e)}(x) = c_k + r_{(k,e)}x, 4δ-dense at depth 91; R1 closing
+membership — no held predicate prunes the family), so the floor
+≥ 2^67.09 leaves (depth-20-compliant) stands against the door's
+2^64.44 census finishing ceiling: over the finish by 6.3–24×,
+unconditionally for interval closure. Audited beside it: the signed
+residual-carry first lemma (the design's brick), the four pre-kill
+gates with CONVERGE's gate-4 downgrade, the horn-2 (parity-cylinder)
+pricing at mixed rungs, and the full-modulus exponential-congruence
+lead with its m=1 kill.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh audit in this seat's own hands
+(`tmp/review_rerun_211/review_audit.py` — SEVENTH methodologically
+distinct implementation; printed output read, `REVIEW AUDIT PASS: 0
+failures`): the IFS covering step upgraded to EXACT RATIONALS — the
+maps are rational (r_{(k,e)} = 2^{k+e}/3^k, c_k = 3(1−(2/3)^k)), the
+extreme fixed points are exactly 1995/601 and 633/115, and the four
+images of I cover I with strictly positive exact overlaps
+(0.223894/0.152333/0.316101 as floats) — both prior implementations
+used high-precision Decimal; this closes the covering step exactly.
+N_cells = (X*−t₀)/4 = 1499639363615231875015 by exact integer
+arithmetic; floor(T) reproduces the ledger t₀ at Decimal precisions
+160 AND 320 from the L229 cell data (read live, tier 1);
+log₂T = 73.25041842919433851; band top 1.53391691602650261472;
+depth-91 truncation error 2^−83.03 ≪ 4δ = 2^−71.25; N_occ bound
+2^70.0242, occupied fraction 80.06%, threshold 2·2^64.44 = 2^65.44
+cleared by 4.58 bits. Lemma A verified exactly against a from-scratch
+rational-orbit simulator on ALL 15 block words of the (5,8) cell —
+definitional budget = block closed form = δ(x+1) at the true fixed
+point (my own first ρ used 2^(evens-before) where the T convention
+needs 2^(position); the bug was mine, caught by the closure check and
+fixed — identity (10) is x₀-independent and correctly passed both
+ways). The m=1 corollary's size relation verified
+(A−K = 1.2e20 < log₂Δ ≈ 3.259e20). (b) The certificate-semantics
+reading verified against the dossier's own schema text
+(`design_dossier.md` ~:200): RC92's root is "the full
+R⁹²_corner ∩ (1,2) state" — the cover must contain every class word's
+residual, integral or not, so Lemma C is correctly aimed. (c) The
+regrade premise verified in current bytes: all four corner rows carry
+`status: proved` (L573:68, L574:81, L575:76, L618:57) while pool4's
+refuted surfaces sit verbatim in the tree (L575's false twin-duty
+sentence at `_index.md:135-137`; M21-X's
+`per_site_certificate.py` has ZERO `sys.exit` occurrences and falls
+off the end after printing failures — exactly pool4's lot-6 finding).
+(d) RESOLUTION.md spot-checked per protocol: R1's engine re-run fresh
+in my hands (`comb_membership.py` → `COMB MEMBERSHIP PASS: 0
+failures`, planted control 64/64 displaced); its F1/F2 findings and
+the staged manifest's hunks each verified against named bytes.
+
+**Nit recorded, no defect:** my independent N_occ bound
+(1200537821090292873156.6) differs from ifs_interval.py's printed
+1200537821090292886602 at the 14th significant digit (relative
+1.1e−14; an endpoint/rounding convention difference). Both equal
+2^70.0242 and clear the threshold by the same 4.58-bit margin; the
+filed page carries the engine's printed value as that engine's output
+and this entry records the independent agreement to 13 digits.
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's claim-1
+HELD (with its elementary injectivity repair — the argument that v₂
+reads the first even symbol, which I re-walked and endorse), gates
+1–3 HELD,
+gate 4 DOWNGRADED (demand-inhabitedness, not a spend certificate —
+the adverse table is right: every stated ingredient is inhabited on
+the twin's realized 17-cycle in mirror form, so the twin-spend
+obligation transfers whole to any future kill content on the
+full-modulus lead), claims 3–4 HELD at computational evidence,
+headline HELD; RESOLVE's R1 (min-rotation theorem for ascending
+combs — hand-walked: block starts ascend strictly by
+2^{λk_j−e_j} > 2^0.5, interiors exceed their block starts, block 92's
+even run descends by exact halvings to x₀ itself), R2 (per-class
+cylinder reading is the textual one — the dossier's operation-5 text
+read directly), R3, and F2's direction correction (ψ ascends; minimum
+at MINIMAL excess — conclusion unchanged). The horn-2 rungs adopted
+as labelled: candidate proof for the depth-n floor P(n),
+computational evidence for the extrapolated P(73) ≈ 2^60.8, prose
+judgment for the L619-sweep identification — either reading kills the
+bar claim. ATTACK's activity: $8.66, 39.2 min — UNDER the plan's
+sub-$15 novelty alarm; the alarm fired and was DISCHARGED correctly
+by CONVERGE (the first lemma is classical material assembled, the
+dossier itself claims no novelty, and no published-frontier result
+was re-derived; the design pose's cheapness reflects reuse of
+Böhm–Sontacchi-era substrate, said so honestly).
+
+**Also of record:** the plan's done-condition is MET on the OR branch
+by economics — branch (a)'s dossier is complete (design exact, four
+gate artifacts printed, first lemma green with five flipping mutants,
+bar paragraph honestly scoring zero) AND the construction path is
+priced out (both horns), which is the OR branch's obstruction outcome
+with the walling brick Lemma C + Lemma D. The re-rank of map gap g1
+onto its purchase branches files this pass. 2.12's pose candidate of
+record: the full-modulus exponential-congruence lead (m ≥ 2), whose
+m=1 instance is killed by the size relation at the full modulus —
+exactly the Δ-consumption mode the redirect demands, unreachable by
+door amendment 3 (no fixed conductor) and by this pass's pricing wall
+(no covering statement).
+
+**Fingerprint addendum (computed after all writes; seat note: the
+REVIEW session ended at its step boundary before the filing commit —
+the 2.10 precedent — so MANAGE commissioned pool #7 and COMMIT
+executed the filing commit 95fc8d11302a29f2171f09b9a0c0d9e8fedb5c4d
+and this token; the gate battery's full run was boundary-cut twice
+with ZERO leg failures observed across 42+ legs, all g0-relevant
+gates re-verified green individually, and p3's isolated-copy runs
+confirm the L644 and display gates green — the touched-set scope debt
+is 2.12's):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash: the
+claim-bearing surface was filed and committed at 95fc8d11, leaving no
+uncommitted claim-bearing diff), from the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

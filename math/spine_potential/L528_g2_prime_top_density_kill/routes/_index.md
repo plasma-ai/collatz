@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-30T22:09:24Z
+updated: 2026-07-30T22:56:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -82,6 +82,14 @@ gap: entry 4, the CARRY face, owned by this front, is the whole
 remaining obligation and equals the unsplit {Div and H2} = empty
 (the PF-H2-minus residual lead).
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (lead; candidate proof, audit owed): the windowed coset
+minimum at consecutive S-unit ladder rungs is exactly a
+bounded-coefficient 5-monomial S-unit equation, and the ESS
+uniform-count import (L611) bounds all small-representative events
+over the entire ladder at once — minima forced to infinity in
+full-conductor form. A 43-rung exact leg reproduces the tracking.
+Decisive open audit: full-conductor vs per-prime consumption.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
 (same W) to anchor boundaries, where it is a slope condition in
@@ -115,6 +123,14 @@ for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
 the exceptional-set shape counting methods natively produce; priced
 one named exponent beyond Tao 2019's log-density zero.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/korobov_repetend_reformulation/_index|korobov_repetend_reformulation/]]: Open route (lead; reformulation, equivalence): by Korobov's
+identity, the windowed ⟨2⟩-coset minimum at any odd conductor D
+is the first-occurrence position of a designated bit-block in the
+binary repetend of a/D — with an explicit two-sided published
+frontier whose open gap contains exactly the door's poly-scale
+windows. Bridge obligation: window-alignment bookkeeping. First
+probe: floor-vs-ceiling first-hit tracking on certified rungs.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer
 realizing an enemy prefix with given supercritical count. The
@@ -129,12 +145,10 @@ residue at power-of-three conductors is pinned two-sidedly -- hop
 integrality below, FLOOR's finite bank at the 2^rho scale above --
 making the corner kill EQUIVALENT to a computable word law. The
 anchored T=0 repulsion form collapses to the face statement by an
-exact storage identity, and the collapse extends to every window
-offset (candidate lemma W1: the windowed forms read tree-neighbor
-cylinder minima). The surviving leverage: the mantissa rate statement
-(RATE) at unbounded anchor depth, the stratum-dichotomy kills with
-the dodging class as the delimited enemy, and the adelic
-sign-rigidity target (SIGN-RIG) for the deposit stream.
+exact storage identity; the windowed forms carry no residue
+information beyond the endpoint (dead by sigma-algebra equality);
+the surviving levers are the mantissa rate statement and the
+many-log pose on the deposit recursion.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
