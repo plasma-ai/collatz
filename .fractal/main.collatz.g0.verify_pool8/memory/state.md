@@ -9,7 +9,8 @@ updated: 2026-07-31T07:15:58Z
 
 # state
 
-The pooled docket advances next to lot 3, the L588 repaired-dossier regrade.
+The pooled docket advances next to lot 4, the m=2 kill section together with
+the adjacent-cluster width-three re-scope.
 
 Lot 1 is filed **refuted-as-stated** in `report/report.md`: its corrected
 \(m\ge92\) computation survived, but the pinned proof falsely states
@@ -37,6 +38,24 @@ surfaces remain:
 The lot-2 repair shapes are to make the keeper tree explicitly historical and
 page-coupled, and either remove/qualify the \(j=22\) sentence or preserve its
 actual exact engine.
+
+Lot 3 is filed **refuted-as-stated** narrowly on L588’s repaired dossier, not
+on its word-faithfulness mathematics. The four-control repair landed and the
+author, adopted-keeper, and disjoint 24,309-word runs all close. Two licensed
+scope surfaces remain:
+
+- the keeper README still calls \(x=1\) a current consequence-surface
+  counterexample and says it attacks the card, although the repaired card
+  expressly assumes \(x>X_w\) and uses \(x=1\) only to show that qualifier is
+  necessary;
+- pool6 required both a historical relabel and a current-statement
+  first-descent leg. Only `frame_scope.py` prose changed; no keeper script
+  reads the current card, and no new current-statement leg exists.
+
+The L588 repair shapes are to make every keeper description historical where
+appropriate, add a page-coupled current qualifier/first-descent leg, and narrow
+the \(j=123\) consequence to the proved chain/realisability-cap family rather
+than asserting residue-class information is universally necessary.
 
 Each lot harness lives at `harness/lot<N>_<slug>/`, has one `run.sh`, extracts
 the frozen commit itself, reruns author evidence, runs a disjoint attack, and

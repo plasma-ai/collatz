@@ -4,10 +4,107 @@ desc: The attached-seat audit ledger — one verdict entry per iteration on the 
 tags: [audit]
 sources: []
 created: 2026-07-31T07:29:54Z
-updated: 2026-07-31T08:12:32Z
+updated: 2026-07-31T09:01:35Z
 ---
 
 # audits
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T09:01:35Z — 91.3
+
+**Central product:** the lot-3 verdict in `report/report.md` — the L588
+repaired-dossier regrade adjudicated **refuted-as-stated** (the repaired
+mathematics, the four-count repair, and the license-bounded repair breadth
+all survived; the residual refutation surfaces are the stale keeper README
+still presenting x = 1 as a current counterexample, the pool6-licensed
+current-statement leg never added, and — secondary — the unqualified
+residue-necessity sentence), with the preserved harness
+`harness/lot3_l588_regrade/` and six planted controls.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from artifacts re-derived and re-run fresh (auditor scratch
+`tmp/audit/`, own extraction `tmp/audit/frozen_91.3/`, capture
+`tmp/audit/harness_rerun_91.3.log`):
+
+- **Contract check, clause by clause:** lot 3 (a)–(e) complete —
+  restatement with verdict, four named repair shapes, and the pool6 license
+  quoted at its exact lines; all 8 canonical modes + all 8 named patterns
+  item-by-item with not-applicable filed as verdicts; three weakest steps
+  re-derived (the auditor independently re-derived the word-descent
+  threshold identity, the unimodular lattice-lemma sign argument, and the
+  (123,195) carry inequality — `3^122(1+2^73) − 2^195 ≥
+  11235001691093021257303(2^195 − 3^123)` and `3^123 < 2^195` both True by
+  exact integer arithmetic); strongest attack exhibited with the rerun
+  command; dependency check dual-read. Verdict word spelled in full. Lot-3
+  PENDING stub gone; lots 4–6 PENDING intact. Nothing missing → not void.
+- **All witnesses verified against frozen bytes, auditor's own
+  extraction:** README `evidence/verify/README.md:26-29` ("exhibits the
+  exact consequence-surface counterexample at `x = 1`") and `:62-64` ("Its
+  `x = 1` witness attacks the card's consequence sentence") are present
+  tense with NO historical disclaimer anywhere in the README (auditor read
+  its full header), while the card `_index.md:40-48` expressly qualifies
+  the consequence to x > X_w and records x = 1 as the non-removable
+  boundary; `_index.md:65-73` asserts "frame deletion past 122 needs
+  residue-class information" while `:248-261` proves only the caps-family
+  wall and marks the general question **open**; the roadmap `:356-363`
+  ends "Both surfaces repaired in place." Pool6 license lines
+  (`.fractal/main.collatz.g0.verify_pool6/report.md:706-724, 745-752`)
+  match the report's quotes verbatim, including the "relabel … **and add a
+  current-statement leg**" repair shape.
+- **Repair breadth verified from the frozen artifact's own history:**
+  exactly one dossier-touching commit (`fbee6358`) in
+  `f5846e4a..5204a79c`, touching exactly `_index.md` (14+/2−), keeper
+  `_index.md` ("three flipping controls" → "four flipping controls"), and
+  `frame_scope.py` (docstring + comment lines only — the auditor read every
+  hunk; no executable line changed, no new file added). The licensed "add"
+  half therefore did not land — the report's central missing-leg witness
+  holds; `_proof.md` and the author engine untouched — license breadth
+  holds. (An initial empty-diff scare was the auditor's own cwd error —
+  pathspec resolved relative to a deep cd; re-run from the worktree root
+  produced the three-file diff.)
+- **Load-bearing evidence re-run fresh:** `bash
+  harness/lot3_l588_regrade/run.sh` exit 0 — AUTHOR_REPRO PASS with
+  summary SHA-256 `babad860…` reproduced; adopted suite four ordinary
+  `VERDICT=PASS` + four controls `VERDICT=FAIL` + `SUITE=PASS`;
+  `RUNNER_RUN_FAIL_ROWS=4`; all six `CONTROL_FLIP … observed`
+  (count_regression, readme_page_copy_repair, current_leg_added,
+  caps_narrowed, history_core_change, word_modulus) with failing outputs
+  visible; disjoint word-first `WORD_ROWS=24309/24309`,
+  `PREDICATE_COUNTS=ascent=953 framed=922 first_descent=609`;
+  `VERDICT_SURFACE refuted-as-stated`; `LOT3_RESULT PASS`.
+- **Report-killer hunt:** both residual attacks are exhibited, not
+  asserted — every quoted sentence re-read at its stated frozen location
+  from the auditor's own extraction. No tautological leg: each detector's
+  failing input is demonstrated in the fresh run — the stale-README leg
+  flips on an on-disk page-copy repair (the 91.1 page-mutation calibration
+  honored literally), the missing-leg detector flips when a page-coupled
+  current leg is planted, the caps detector flips when the sentence is
+  narrowed, the breadth leg flips on an injected proof change, the word
+  leg flips on a wrong modulus. `surface_audit.py` reads extracted page
+  bytes (`read_text`), so post-repair reruns will flip.
+- **Dependency dual-read re-run by the auditor:** frozen and live
+  (`git show main.collatz.g0:math/lemmas.md`, parent at `cb8b2a14…`) agree
+  on all seven rows — L1/L2 proved tier 2, L369–L371 proved tier 1 with
+  zero stale marks, L588 open with empty tier, L619 proved tier 0 with the
+  verbatim fence "L588's OPEN candidate frame — recorded on the roadmap,
+  not here".
+- **No tracked-text correction needed:** the corpus surface is untouched
+  (`git status`: all changes under the node's own tree); the verdict
+  refutes nothing that tracked files assert.
+
+**Fingerprint (recorded after all writes):** token
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-blob hash: the
+claim-bearing corpus surface has no tracked diff and no untracked files
+outside the excluded node tree and memory). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
 
 ## Claude Fable 5 (claude-fable-5) — 2026-07-31T08:12:32Z — 91.2
 

@@ -38,15 +38,38 @@ older pool-2 vehicle and pin. The actual pool6 report above was therefore
 extracted from the same frozen commit; no plan, memory, or live sibling
 material was substituted.
 
-Lots 3–6 remain pending and have not been adjudicated.
+For lot 3 the rooted frozen paths read were:
+
+- the complete 13-file tree
+  `math/g0_cycles/L588_corner_window_word_faithfulness/`, including the
+  claim card, proof, author evidence/output, and every adopted keeper file;
+- `.fractal/main.collatz.g0.verify_pool6/report.md`, lines 390–790 (the
+  actual pool6 L588 license, verdict, survivor scope, and repair shapes);
+- the pool6 base tree for the same dossier at
+  `f5846e4a723a0204af3de740b1ea7deb75f726ec`, used only for the bytewise
+  repair-breadth comparison; and
+- the pool6 survivor-fence consumer inventory:
+  `math/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/report.md`,
+  `math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/report.md`,
+  `math/g0_cycles/L619_corner_prefix_budget_exclusion/{_index.md,_proof.md}`,
+  `math/g0_cycles/_index.md`,
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/_index.md`,
+  that route’s `evidence/corner_block_tiling/census_port.py`, and
+  `math/lemmas.md`.
+
+The prior verifier’s adopted `evidence/verify/report.md` was read as a
+historical pool-2 report, not as the pool6 repair license. Lots 4–6 remain
+pending and have not been adjudicated.
 
 ## Independence
 
 - **Subscriptions:** `fractal radio subs` printed only
-  `sub_id,node,target,channel,created_at`: zero rows. No subscription was added.
+  `sub_id,node,target,channel,created_at`: zero rows at first PLAN and again
+  at the lot-3 verdict check. No subscription was added.
 - **Inbox:** the first check printed `0 unread (0 total)` and `[]`; the
   verdict-filing check `fractal radio messages --all --json --body` printed
-  `[]`. There were no arrival UUIDs. The inbox remained sealed.
+  `[]`. The lot-3 passive `--all --json` listing also printed `[]`. There were
+  no arrival UUIDs. The inbox remained sealed.
 - **Committed-clean/no-merge condition:** the second PREPARE began from a
   committed-clean worktree at node commit `0ff6bf43`. At the lot-2 verdict
   check, `git status --short --branch` printed only changes under
@@ -55,6 +78,9 @@ Lots 3–6 remain pending and have not been adjudicated.
   printed `none`; no corpus path was modified.
   `git rev-parse -q --verify MERGE_HEAD` printed no hash (recorded as `none`);
   `git log --merges --oneline main.collatz.g0..HEAD` printed nothing.
+  The lot-3 verdict check again printed only this node’s report, memory,
+  plan, and new harness; the explicit outside-node status filter printed
+  `none`, `MERGE_HEAD` printed `none`, and the merge log remained empty.
 - **Invariant merge base:** `git merge-base HEAD main.collatz.g0` printed
   `5204a79cc259b282121763f233f2bc7486dde708`, equal to the first-PREPARE
   baseline.
@@ -66,6 +92,11 @@ Lots 3–6 remain pending and have not been adjudicated.
   .fractal/main.collatz.g0.verify_pool8/tmp/frozen/91.2_lot2_fresh`.
   A final path-specific archive listing printed the claim page, proof, and
   aggregate driver. No working-tree copy of a lot was read.
+  Lot 3 was independently re-extracted at
+  `.fractal/main.collatz.g0.verify_pool8/tmp/frozen/91.3_lot3_restart` by
+  `git archive 5204a79c…`; the printed inventory contains exactly the 13
+  dossier files. The preserved lot-3 harness performs its own fresh
+  extraction on every run.
 - **Seed-pin discrepancy:** the deployed PREPARE profile names the older
   ancestor `f5846e4a723a0204af3de740b1ea7deb75f726ec`, whereas the mission and
   docket pin the 2.13 filing `5204a79c…`. Both resolve, the former is an
@@ -81,6 +112,7 @@ Lots 3–6 remain pending and have not been adjudicated.
   `git show main.collatz.g0:math/lemmas.md`.
 - **Process containment:** the final process census for the lot-2 harness and
   extraction paths printed `none`; no launched computation remained alive.
+  The corresponding lot-3 census also printed `none`.
 
 ## Lot 1(a) — Restatement
 
@@ -620,9 +652,369 @@ is load-bearing. There is no batch-internal premise or citation cycle.
 Contract part (e) passes under both ledger readings, but cannot cure the
 **refuted-as-stated** dossier surfaces.
 
-## Lot 3 — PENDING
+## Lot 3(a) — Restatement
 
-The L588 repaired-dossier regrade has not yet been adjudicated.
+For an odd positive \(x=x_0\), define its odd Syracuse orbit by
+
+\[
+a_{i+1}=v_2(3x_i+1),\qquad
+x_{i+1}=\frac{3x_i+1}{2^{a_{i+1}}},\qquad
+c_j=\sum_{h=1}^{j}a_h,
+\]
+
+and
+
+\[
+\rho_j=\sum_{i<j}3^{j-1-i}2^{c_i}.
+\]
+
+Then \(2^{c_j}x_j=3^jx+\rho_j\). A word descent at \(j\) means
+\(2^{c_j}>3^j\), a word ascent means \(2^{c_j}<3^j\), and an integer
+descent means \(x_j<x\). With
+
+\[
+X_w=8320000000000000000000,\qquad J=137528045312,
+\]
+
+the repaired candidate asserts:
+
+1. every word ascent is an integer ascent;
+2. below \(J\), word and integer descent agree whenever every proper-prefix
+   orbit value exceeds \(X_w\), with a certified threshold
+   \(\Theta^*<8.3185621513\cdot10^{21}<X_w\);
+3. consequently, **for \(x>X_w\)** the first word- and integer-descent
+   indices agree below \(J\), while \(x=1\) is explicitly recorded as the
+   boundary showing this qualifier cannot be deleted;
+4. the odd corner window is exactly
+   \[
+   11235001691093021257303\le x\le
+   17233559145553948757361;
+   \]
+   and
+5. on this window the frame may be deleted for \(1\le j\le122\), by the
+   stated realisable-word envelope. That envelope first fails at
+   \((j,c)=(123,195)\).
+
+This regrade also asserts that pool6’s two refuted dossier surfaces were
+repaired. The actual pool6 license says:
+
+- the exact refutation was “the pinned keeper index’s count of three
+  controls” versus the runner, README, and fresh count of four, together
+  with stale adopted prose misdescribing the repaired frame
+  (`.fractal/main.collatz.g0.verify_pool6/report.md:745-752`);
+- the repairs were to change three to four, **and** to relabel
+  `frame_scope.py` as historical **and add a current-statement leg** checking
+  the \(x>X_w\) qualifier and first-descent derivation
+  (`ibid.:715-721`); and
+- the \(j=123\) wall was to remain expressly caps-only, not a necessity
+  theorem for every frame-deletion proof (`ibid.:722-724`).
+
+Pool6’s survivor fence states that “the author driver, every adopted ordinary
+leg and control, the exact \(x=1\) scope check, all eight consumer files, and
+the disjoint word-first reproduction found no counterexample,” with the latter
+covering 24,309 compositions and \(953/922/609\)
+ascent/framed/first-descent checks (`ibid.:706-713`). Those eight external
+files were freshly archive-extracted and read in this pass. None consumes the
+old unqualified sentence: L619 fences its candidate part out of its minted
+claim, the return-time route and engine retain the above-\(X_w\)/corner-window
+and \(j\le122\) restrictions, and the remaining hits are historical reports
+or generated navigation.
+
+**Verdict: refuted-as-stated.** The repaired mathematical statement survived,
+and the control count really is four everywhere it is counted. The repaired
+dossier nevertheless retains an exact stale-scope contradiction:
+
+- the current card expressly assumes \(x>X_w\) and says \(x=1\) lies outside
+  that frame (`_index.md:40-48`);
+- the adopted keeper README still says that the first leg exhibits “the exact
+  consequence-surface counterexample at `x = 1`”
+  (`evidence/verify/README.md:26-29`) and that its \(x=1\) witness “attacks
+  the card’s consequence sentence” (`ibid.:62-64`).
+
+Those README sentences describe the repaired card falsely. Moreover, the
+pool6 “relabel **and add**” repair was only half executed. The base-to-frozen
+diff changes the `frame_scope.py` docstring/comments but no executable line;
+no keeper Python file reads the current card, and no new current-statement
+first-descent leg exists. Thus the card’s roadmap sentence “Both surfaces
+repaired in place” (`_index.md:356-363`) is false as a whole-dossier claim.
+
+A secondary statement-strength defect remains in the canonical statement.
+After proving that every envelope using only the displayed chain and
+realisability caps fails at \((123,195)\), it says without that qualifier that
+frame deletion past \(122\) “needs residue-class information”
+(`_index.md:65-73`). The scope section correctly leaves general frame deletion
+open and proves only the caps-family wall (`_index.md:248-261`). The universal
+necessity wording is therefore stronger than its proof. This secondary finding
+is not needed for the verdict above.
+
+**Repair shapes (not executed):**
+
+1. describe the README’s \(x=1\) run as a historical boundary regression that
+   demonstrates why the current qualifier is necessary, never as a
+   counterexample to the current card;
+2. add the promised page-coupled current-statement leg: it should read the
+   frozen card, require the \(x>X_w\) qualifier, and separately check the
+   first-descent derivation; keep the historical \(x=1\) leg distinct;
+3. replace the residue-necessity sentence by the exact conclusion that the
+   displayed cap-only envelope needs information beyond those two caps, with
+   residue classes offered as a route rather than asserted as necessary; and
+4. retain the successful four-control count and all mathematical engines
+   unchanged.
+
+## Lot 3(b) — Audit-checklist verdicts
+
+### Canonical modes
+
+1. **“Almost all” upgraded to “all”: survived on the mathematical
+   statement.** The below-\(J\) conclusion uses a complete 44-stretch
+   partition and a symbolic lattice lemma; clause (iv) is a finite exact
+   rectangle.
+2. **Induction presupposing termination: not applicable.** All inductions are
+   over finite prefix identities or carry bounds.
+3. **Probabilistic/averaging heuristic as proof: survived.** The estimate for
+   the possible scale of a frame-free witness is explicitly called heuristic
+   and is not used.
+4. **Circular use of a Collatz-equivalent statement: survived.** The expansion,
+   threshold, lattice lemma, and finite envelope are derived within the
+   dossier. Contextual references to L1/L2 and L369–L371 are not premises.
+5. **Exceptional sets dropped: survived in the repaired claim, but the keeper
+   README is refuted-as-stated.** The card now excludes \(x=1\) from the
+   first-descent consequence and records it explicitly. The README still
+   describes that excluded point as a current counterexample.
+6. **2-adic conjugacy misuse: not applicable.** The word-first check solves
+   literal odd residue classes modulo \(2^{c+1}\) and verifies them by the
+   positive integer map.
+7. **Finite verification overreach: survived on the mathematical claim.** The
+   finite 44-row certificate is the exact finite residue after the symbolic
+   partition lemma; the million-denominator scan is expressly redundant.
+   Missing current-statement keeper coverage is a reproducibility defect, not
+   support for the uniform theorem.
+8. **Relaxed/averaged dynamics replacing actual dynamics: survived through
+   \(j=122\).** The \(\mathrm{RHO}\) object is a proved coordinatewise upper
+   envelope and is transferred back through the exact threshold. It is not
+   claimed to characterize realisable words. Only the prose necessity beyond
+   its cap family overreaches.
+
+### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No
+   axiom-system extension or model classification appears.
+2. **Uniformity over an infinite family from finitely many instances:
+   survived.** Constants are uniform on the explicitly bounded inventory
+   \(1\le j<J\); the continued-fraction partition proves coverage of every
+   member, rather than extrapolating from samples.
+3. **Consequence sentences are claim surfaces: refuted-as-stated.** The README
+   calls \(x=1\) a counterexample to a current sentence that expressly excludes
+   it. The unqualified residue-necessity sentence is also stronger than the
+   cap-only wall proved immediately before it.
+4. **Sequence quantifiers carry inventory bounds: survived on the theorem.**
+   The card distinguishes \(j<J\), \(j\le122\), \(123\le j<J\), and
+   \(j\ge J\), and states the frame and corner-window inventories.
+5. **Reproducibility notes are claims: refuted-as-stated.** The count repair
+   reproduces exactly—four ordinary legs, four controls—but the keeper README
+   still misstates the current scope and the specifically promised
+   current-statement leg was not added.
+6. **Verdict words spelled in full: survived.** The verdict here is
+   `refuted-as-stated`.
+7. **Certified-bracket functions fail loudly: survived.** The continued
+   fraction is accepted only when both interval endpoints have the same floor;
+   the optional scaled anchor aborts on a comparison inside its certified
+   margin. The fresh default run completed all deciding brackets.
+8. **A harness leg with no failing input: survived.** The adopted suite visibly
+   flipped four mathematical controls. The preserved lot-3 harness additionally
+   flips six independent inputs: regressed control count, repaired README,
+   added current-statement leg, narrowed caps sentence, forbidden proof change,
+   and wrong word modulus.
+
+The neighbouring ensemble-deduplication discipline is not applicable. The
+evidence-tests-its-own-clauses discipline fails on the repaired current-scope
+surface: no adopted keeper reads the current page or goes red when the
+\(x>X_w\) qualifier is removed.
+
+## Lot 3(c) — Weakest steps re-derived
+
+### 1. Sign, frame, and the repaired first-descent consequence
+
+The exact recurrence gives
+
+\[
+2^{c_j}x_j=3^jx+\rho_j,\qquad
+\rho_{j+1}=3\rho_j+2^{c_j},\qquad \rho_j>0.
+\]
+
+Thus word ascent implies
+
+\[
+x_j-x=\frac{(3^j-2^{c_j})x+\rho_j}{2^{c_j}}>0.
+\]
+
+At a word descent,
+
+\[
+x_j<x\iff x>\frac{\rho_j}{2^{c_j}-3^j}.
+\]
+
+Writing \(r_i=\rho_i/3^i\), \(\varepsilon_i=c_i-i\log_2 3\), and
+\(\mu=\min_{i<j}x_i\) yields
+
+\[
+r_{i+1}=r_i+\frac13\,2^{\varepsilon_i},\qquad
+2^{\varepsilon_i}=\frac{x+r_i}{x_i}\le\frac{x+r_i}{\mu},
+\]
+
+and hence
+
+\[
+r_j\le\frac{xj}{3\mu}\,
+\exp\!\left(\frac{j-1}{3\mu}\right).
+\]
+For \(\mu>X_w\), \(j<J\), the certified multiplier is below
+\(1+6\cdot10^{-12}\). Before the first word descent all indices are word
+ascents, so every prior \(x_i>x\). Therefore \(x>X_w\) supplies the entire
+proper-prefix frame at that first descent. At \(x=1\) the premise fails; the
+current card’s repair is mathematically sound.
+
+### 2. Complete ladder and the threshold envelope
+
+Let \(\alpha=\log_2 3\) and
+\(\delta(n)=\lceil n\alpha\rceil-n\alpha\). For unimodular upper and lower
+lattice points
+
+\[
+U=(q,p),\quad L=(s,r),\quad
+d=p-q\alpha>0,\quad \lambda=s\alpha-r>0,
+\]
+
+write \(P=(n,\lceil n\alpha\rceil)=uU+vL\). Then
+\(\delta(n)=ud-v\lambda\). If \(0<\delta(n)<d\), positivity forces
+\(u,v\ge1\), hence \(n=uq+vs\ge q+s\). Thus
+
+\[
+1\le n<q+s\implies\delta(n)\ge d.
+\]
+
+The same sign argument with \(k=\lceil n/q\rceil\) gives the refined
+\(\delta(n)\ge kd\). Consecutive upper semiconvergents differ by their lower
+partner and have determinant one, so their half-open denominator stretches
+meet without gaps. The fresh engines independently printed 44 stretches
+partitioning \([1,J)\).
+
+At a word descent,
+\(\varepsilon_j\ge\delta(j)\), and \(2^z-1\ge z\log2\). Combining this with
+the carry bound gives on a stretch
+
+\[
+\frac{\rho_j}{2^{c_j}-3^j}
+<
+\frac{x}{\mu}\,
+\frac{(q_{\rm next}-1)M}{3d\log2}.
+\]
+
+The exact outward-rational comparisons printed a maximum
+\(8.318562151294\cdot10^{21}<X_w\), and the refined version printed
+\(4.358487209841\cdot10^{21}\). No failed inequality was found.
+
+### 3. Frame-free envelope and the \((123,195)\) cap wall
+
+For a realised word of length \(j\), total weight \(c\), and
+\(x\le X^*\), positivity and the transfer recurrence imply
+
+\[
+c_i\le c-(j-i),\qquad 2^{c_i}\le4^ix.
+\]
+
+Therefore
+
+\[
+\rho_j\le
+3^{j-1}+\sum_{i=1}^{j-1}3^{j-1-i}
+\min\!\left(2^{c-(j-i)},4^iX^*\right)
+=\mathrm{RHO}(j,c).
+\]
+
+The exact checker verified
+
+\[
+\mathrm{RHO}(j,c)<
+11235001691093021257303(2^c-3^j)
+\]
+
+for every admissible \(c\) through \(j=122\), with first failure
+\((123,195)\). At that cell the cap-feasible letter vector
+\((73,1,\ldots,1)\) has carry
+
+\[
+3^{122}(1+2^{73})-2^{195}
+\ge
+11235001691093021257303(2^{195}-3^{123}).
+\]
+
+So every envelope required to dominate all vectors satisfying only those two
+caps fails there. This proves the cap-family limitation and no broader
+necessity theorem.
+
+## Lot 3(d) — Strongest refutation attack
+
+The strongest repaired-dossier attack cross-read every present-tense keeper
+description against the repaired card, compared the complete base and frozen
+trees byte-for-byte, reran both evidence engines, and required each alleged
+repair to have a verdict-flipping page mutation. It succeeded:
+
+- the README still presents the historical \(x=1\) witness as an attack on the
+  current qualified card;
+- only `frame_scope.py` prose changed, so the pool6-required current-statement
+  leg is absent; and
+- fixing the two README sentences makes the refutation detector fail exactly,
+  while planting a page-coupled current leg makes the missing-leg detector
+  fail exactly.
+
+The attack failed against the repaired mathematics and the count repair:
+
+- the author driver printed `ALL 40 CHECKS PASSED` and reproduced the committed
+  summary SHA-256
+  `babad86067a7f010c64560d568fe1d8892ef4f252eb696f031b1df6262f87d7d`;
+- the adopted aggregate printed four ordinary PASS results, four expected
+  controlled failures, and `SUITE=PASS`;
+- the repair changed exactly `_index.md`,
+  `evidence/verify/_index.md`, and `evidence/verify/frame_scope.py`, never the
+  proof or author engine; and
+- the disjoint word-first reproduction covered all 24,309 compositions and
+  exactly reproduced the \(953/922/609\) ascent/framed/first-descent counts
+  with zero failures.
+
+The author’s route starts from integers, iterates prefixes, and constructs a
+continued-fraction/logarithm certificate. The verifier’s disjoint route starts
+from positive exponent compositions, solves their unique odd classes modulo
+\(2^{c+1}\), and invokes literal iteration only as a cross-check. These routes
+cannot share a starting-value enumeration bug.
+
+The preserved runner is
+`harness/lot3_l588_regrade/run.sh`. Rerun:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot3_l588_regrade/run.sh
+```
+
+Its fresh run printed all six `CONTROL_FLIP ... observed` rows,
+`VERDICT_SURFACE refuted-as-stated`, and
+`LOT3_RESULT PASS (verdict witnesses reproduced: refuted-as-stated)`.
+
+## Lot 3(e) — Dependency check
+
+The frozen card declares `depends_on: []`, and its proof re-derives the
+transfer identity, lattice lemma, threshold bounds, and corner arithmetic.
+Contract part (e) therefore passes vacuously. L1/L2 and L369–L371 are
+orientation/cross-check rows, not consumed premises; L588 is the target, not
+a premise.
+
+The frozen and sanctioned-live ledger readings agree that L588 is open with no
+tier and no declared dependency. At the verdict check, the live parent commit
+was `cb8b2a14b3f0c8103a5d09a42f691c15b41345bc`; its rows for L1 and L2 remain
+proved at tier 2, while L369–L371 remain proved at tier 1 with no stale mark.
+L619 is a downstream consumer, not a premise; its live row remains at tier 0
+and expressly fences L588’s open candidate frame out of its minted theorem.
+There is no batch-internal citation or dependency cycle. The vacuous
+dependency result cannot cure the **refuted-as-stated** dossier surfaces.
 
 ## Lot 4 — PENDING
 
