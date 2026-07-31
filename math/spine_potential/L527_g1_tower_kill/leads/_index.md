@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T07:13:04Z
+updated: 2026-07-31T07:49:59Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -76,9 +76,12 @@ the probe-design correction of record (the realized eight-level
 staircase has θ < 0.277, not θ ~ 1), and the eventually-always-hitting
 shelf verdict: no per-orbit variant exists in print, and the a.e.
 statements are un-upgradeable by theorem. The least-odd gap-1
-candidate family is excluded exhaustively through depth 512: any
-theta-to-1 family must be a correlated post-tape or reset-cycle
-construction.
+candidate family is excluded exhaustively through depth 512, and the
+theorem-fed post-tape family n = 2^{2q}−1 is closed too (rigid
+address walk + level bijection + effective linear-forms cap: one
+seed-length doubling per depth bit, zone sag floor, finiteness law) —
+the missing compact ceiling is sharpened to a height-uniform
+anti-Liouville statement for the orbit's own rigid address walk.
 
 [[spine_potential/L527_g1_tower_kill/leads/cut_criterion_wall/_index|cut_criterion_wall/]]: Type-(19) two-completion cut criteria are unsatisfiable on
 positive orbits: the quantity the criterion needs to vanish equals
@@ -216,6 +219,15 @@ and the clearance budget, the conductor-room display exhausting the
 L596-to-L568 transport on the near-critical face, and the missing
 resource named once. Negative knowledge on gap g1; door-docket
 candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
+lift-bit/endpoint/parity dictionary; the grammar windows pinning
+every run, exit, gap and anchor-hop lift block to an explicit
+coset; the all-zero hop identified as THEOREM U; a deterministic
+H1-blind forcing fragment (conductor before depth); and the H1
+tail demand the eventually-zero tape must meet at late pd anchors.
+Bounds nothing, proves no divergence statement; the demand is
+satisfiable.
 
 [[spine_potential/L527_g1_tower_kill/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: The Mahler/Flatto-Lagarias-Pollington quarry: the L34 ghost's size
 recursion is exactly Mahler's decoupled Z-number integer-part map
@@ -383,6 +395,16 @@ tail_fed_floor_instrument's steer. The rotation join extends the
 kill to two-boundary rotation words at every drift s in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.
 
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law/]]: The block-height criterion (candidate; tier 0) —
+sup_J 2^{e_J}/(3^{A_J}H_J) = infinity forces an irrational seed —
+kills every bounded-gap ratio ray above log2(3), the 8/5 DIV*-H1
+word, and the STRATA-2 strip word whole-tail; the height integer
+is the anchor mantissa, giving the surplus demand law
+Delta_J >= d_J - c (c seed-bitlength-dependent; L614's route-(ii)
+branch) with its binding LOCK self-audit; plus the ceil-3d/2
+barrier and the wall: a cell-word tool that cannot close L527 by
+itself.
+
 [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
 zero-threshold obstruction SUST(B,0) = ∞, and the strength
@@ -413,7 +435,9 @@ every finite-rung census stays uniform: washout, not vacuity. The
 residual target is equivalent to L527; the natural-partial-sum
 and levelwise-cylinder comparisons are sterile at their stated
 scopes, while the general approximation-quality route is open
-(sparse Liouville witness on the page). Tier 0.
+(sparse Liouville witness on the page); the truncate-and-periodize
+sub-route reduces, by the compression law (IX), to one
+sign-structure tail bound. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
@@ -512,6 +536,12 @@ policy: the axis lawfully yields fragments and calibrations, never
 the kill; the missing foreign object is a single-orbit recurrence
 statement, which no published field prices. Carries the graded
 foreign-sweep record and the designed import targets.
+
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
+weld demand (candidate proof), correcting the non-complete
+all-anchors-pd block grammar; the exact linear deficit demand on that
+special subgrammar; the Mersenne-tail cost obstruction; and exact
+integer witnesses through threshold 21. Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
 and positive-density grammar conditioning evade the block-support
