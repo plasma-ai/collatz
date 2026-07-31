@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T16:59:34Z
+updated: 2026-07-31T22:00:10Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -53,6 +53,17 @@ abc-radical, published p-adic two-log, GRH/Artin order, and
 effective S-unit counting remain live with named bridge
 obligations. The market is weaker-but-informative, never a
 Collatz reduction.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency/]]: Tier-0 conditional-sufficiency lead. The strengthened orbit-free condition
+K^s combines a two-fifths cyclic spread floor for affine carries modulo
+subcritical conductors 2^p-3^k with geometric persistence of the binary
+digits of the 2-adic tape seed on the DIV* class. It weakens to the base
+nonvanishing/infinite-support pair K. A self-contained cylinder argument
+and L260/L315 at tier 2 give the author-recorded candidate certificate
+K^s => K => Collatz. Exact finite evidence and mutation controls accompany
+the page. Repetition invariance gives an explicitly attained 15/37 upper
+bound on any universal spread-floor constant, while the universal 15/37 floor and
+the truth of both strengthened prongs remain open and are not asserted.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_coordinate_intrinsics/_index|keyhole_coordinate_intrinsics/]]: Tier-0 lead: what the tight keyhole coordinate is, intrinsically. The set of
 valid tight coordinate sequences is cut out of the raw product of residue

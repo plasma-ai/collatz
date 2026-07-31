@@ -1,0 +1,771 @@
+---
+name: spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency
+desc: |
+  Tier-0 conditional-sufficiency lead. The strengthened orbit-free condition
+  K^s combines a two-fifths cyclic spread floor for affine carries modulo
+  subcritical conductors 2^p-3^k with geometric persistence of the binary
+  digits of the 2-adic tape seed on the DIV* class. It weakens to the base
+  nonvanishing/infinite-support pair K. A self-contained cylinder argument
+  and L260/L315 at tier 2 give the author-recorded candidate certificate
+  K^s => K => Collatz. Exact finite evidence and mutation controls accompany
+  the page. Repetition invariance gives an explicitly attained 15/37 upper
+  bound on any universal spread-floor constant, while the universal 15/37 floor and
+  the truth of both strengthened prongs remain open and are not asserted.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T00:00:00Z
+updated: 2026-07-31T22:00:10Z
+---
+
+# spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/_index|..]]
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/_index|evidence/]]: Exact standard-library base and rigidity censuses, cylinder checks,
+signed-cycle controls, integer-power sign battery, and fail-closed
+planted-mutation audit for the integrality-floor sufficiency lead.
+
+***
+
+**Status: open; tier 0. Outcome: Candidate proof awaiting adversarial audit.**
+The conditional implication is the asset. Neither strengthened prong is
+proved. The exhaustive census is finite evidence only, and no sentence below
+promotes it to a universal statement.
+
+## 1. Map, carry, and residue notation
+
+Use the shortcut map
+
+\[
+T(x)=\begin{cases}(3x+1)/2,&x\text{ odd},\\x/2,&x\text{ even}.
+\end{cases}
+\]
+
+A finite binary word is time ordered,
+\(w=(w_0,\ldots,w_{p-1})\in\{0,1\}^p\). Put
+
+\[
+k=|w|_1,\qquad
+c_w=\sum_{\substack{0\le i<p\\w_i=1}}
+3^{\#\{j:i<j<p,\ w_j=1\}}2^i .
+\tag{1}
+\]
+
+Thus the formal composite along \(w\) is
+
+\[
+A_w(x)=\frac{3^k x+c_w}{2^p}.
+\tag{2}
+\]
+
+This is L260(T1)'s convention (tier 2). Call the profile **subcritical**
+when
+
+\[
+\Delta=\Delta(p,k):=2^p-3^k>0.
+\tag{3}
+\]
+
+All sign decisions use the integer comparison \(2^p\gtrless3^k\); a decimal
+for \(\log_2 3\) is never a deciding input.
+
+Let \(\sigma\) be cyclic left rotation. For \(0\le j<p\), define the canonical
+carry residue
+
+\[
+r_j(w):=[c_{\sigma^j w}]_\Delta\in\{0,1,\ldots,\Delta-1\}
+\tag{4}
+\]
+
+and its cyclic spread
+
+\[
+\operatorname{spr}_\Delta(w)
+:=\max_{0\le j<p}r_j(w)-\min_{0\le j<p}r_j(w).
+\tag{5}
+\]
+
+A word is **trivial** when it is a rotation of a positive power of \(10\).
+This is a word property, not an orbit predicate.
+
+For an infinite word \(w=(w_0,w_1,\ldots)\), put
+
+\[
+O_N=\sum_{i<N}w_i,\qquad C_0=0,\qquad
+C_{N+1}=3^{w_N}C_N+w_N2^N,
+\tag{6}
+\]
+
+\[
+R_N(w):=[-C_N3^{-O_N}]_{2^N},\qquad
+\nu(w)=\lim_N R_N(w)\in\mathbb Z_2,
+\tag{7}
+\]
+
+and
+
+\[
+P_N=\frac{3^{O_N}}{2^N},\qquad
+S_N=\frac{C_N}{3^{O_N}}
+=\sum_{i<N}w_i2^i3^{-O_{i+1}}.
+\tag{8}
+\]
+
+The residues in (7) are compatible: reducing the \(N+1\) expression modulo
+\(2^N\) deletes \(w_N2^N\) and cancels \(3^{w_N}\). Define the positional
+condition
+
+\[
+\operatorname{DIV}^*(w):\Longleftrightarrow
+P_N(1+S_N)\longrightarrow+\infty.
+\tag{9}
+\]
+
+Equations (6)--(9) use notation displayed on L601 (tier 0), but no assertion
+of L601 is consumed. The needed algebra is reproved in Section 5.
+
+## 2. The base keyhole condition \(K\)
+
+The base condition is \(K=K_0\wedge K_1\), where:
+
+**\(K_0\), cycle-carry nonvanishing.** For every \(p\ge1\), every \(k\ge1\)
+with \(2^p>3^k\), and every nontrivial word
+\(w\in\{0,1\}^p\) with \(k\) ones,
+
+\[
+\Delta(p,k)\nmid c_w.
+\tag{K0}
+\]
+
+**\(K_1\), tape integrality obstruction.** For every infinite binary word
+\(w\),
+
+\[
+\operatorname{DIV}^*(w)\quad\Longrightarrow\quad
+\nu(w)\text{ has infinitely many nonzero binary digits}.
+\tag{K1}
+\]
+
+Equivalently in \(\mathbb Z_2\), the conclusion says
+\(\nu(w)\notin\mathbb Z_{\ge0}\). Precisely the nonnegative rational integers
+have terminating binary expansions in \(\mathbb Z_2\).
+
+These are equivalence-grade base statements, not proposed simplifications.
+\(K_0\) is the Böhm--Sontacchi cycle equation in carry notation. \(K_1\) is
+the unrestricted DIV* tape statement already rendered on the
+tape-coordinate lead. Their role here is to make the weakening and the
+sufficiency certificate explicit without relying on the tier-0 tape bridges.
+
+## 3. The strengthened condition \(K^{\mathrm s}\)
+
+The candidate condition is
+\(K^{\mathrm s}=\mathrm{KH1}\wedge\mathrm{KH2}\).
+
+**KH1, two-fifths cyclic carry-spread floor.** Under exactly the quantifiers
+of \(K_0\),
+
+\[
+5\operatorname{spr}_\Delta(w)\ \ge\ 2\Delta.
+\tag{KH1}
+\]
+
+This is deliberately an integer-exact normalized floor. It asks the finite
+rotation window of the carry ensemble to occupy at least two fifths of its
+conductor. No logarithm, real approximation, or anchored effective bound
+occurs in it. Lemma R below exhibits an infinite family with normalized spread
+exactly \(15/37\), placing the staged constant \(2/5\) exactly \(1/185\) below
+that explicit obstruction value. It does not prove that \(15/37\) is the universal
+infimum; the corresponding sharp floor remains open.
+
+**KH2, eventual geometric-window digit persistence.** If
+\(\nu(w)=\sum_{j\ge0}\epsilon_j2^j\), with
+\(\epsilon_j\in\{0,1\}\), then for every infinite word \(w\),
+
+\[
+\operatorname{DIV}^*(w)\quad\Longrightarrow\quad
+\exists N_0\ge1\ \forall N\ge N_0\ \exists j\
+(N\le j<2N\ \wedge\ \epsilon_j=1).
+\tag{KH2}
+\]
+
+The onset \(N_0=N_0(w)\) is a witness carried by any truth certificate; no
+uniform onset is assumed. The assertion is intentionally stronger than
+nontermination: it forbids arbitrarily late multiplicatively large zero gaps
+in the binary support. Its truth is open and may be false.
+
+## 3a. Repetition invariance and an attained upper bound for a universal floor
+
+Write
+
+\[
+\rho(w):=\frac{\operatorname{spr}_\Delta(w)}{\Delta}\in[0,1)
+\]
+
+for the normalized cyclic carry spread of a subcritical word \(w\), so that
+KH1 reads \(\rho(w)\ge2/5\).
+
+**Lemma R (repetition invariance).** Let \(b\) be a word of profile \((q,a)\)
+with \(2^q>3^a\), let \(m\ge1\), and put
+\(\Delta_1=2^q-3^a\) and \(\Delta_m=2^{qm}-3^{am}\). Then
+\(\Delta_1\mid\Delta_m\) and, for every \(0\le j<qm\),
+
+\[
+r_j(b^m)=\frac{\Delta_m}{\Delta_1}\,r_{j\bmod q}(b),
+\qquad\text{hence}\qquad
+\rho(b^m)=\rho(b).
+\tag{R}
+\]
+
+*Candidate proof.* The multiplier of \(A_b\) is
+\(\lambda=3^a/2^q\in(0,1)\), so both \(A_b\) and \(A_b^m\) have unique fixed
+points. The affine identity \(A_{b^m}=A_b^m\) shows that these fixed points
+coincide:
+
+\[
+\frac{c_{b^m}}{\Delta_m}=\frac{c_b}{\Delta_1}=:x_0.
+\]
+
+For each \(j\), \(\sigma^j(b^m)=(\sigma^{j\bmod q}b)^m\), so the same
+identity applies to the corresponding rotated fixed points. Also
+\(\Delta_1\mid\Delta_m\), since \(X-Y\mid X^m-Y^m\). If
+\(x_j=\lfloor x_j\rfloor+f_j\), its canonical carry residue at conductor
+\(\Delta_1\) is \(\Delta_1f_j\), while that at conductor \(\Delta_m\) is
+\(\Delta_mf_j\). Thus the residues, and then their max-minus-min spread,
+scale by \(\Delta_m/\Delta_1\); normalization cancels the scale. \(\square\)
+
+Every nonempty finite word is \(b^m\) for a unique primitive word \(b\), and
+Lemma R is blind to \(m\). Therefore KH1 holds if and only if it holds for
+primitive nontrivial subcritical words. A primitive-necklace census through
+period \(P\), together with Lemma R, covers all words through period \(P\).
+
+The block \(b=001101\) has \((p,k,\Delta)=(6,3,37)\) and
+\(\rho(b)=15/37\). Hence the infinite family \((001101)^m\) has
+\(\rho=15/37\) for every \(m\ge1\). For \(m=1,\ldots,6\), the exact margins
+
+\[
+5\operatorname{spr}-2\Delta=\Delta/37
+\]
+
+are respectively
+\(1,91,6553,439075,28632241,1846812331\). Consequently every universal
+KH1-style floor \(\rho(w)\ge c\) with \(c>15/37\) is false. This proves the
+explicit attained **upper bound** \(c\le15/37\) for any valid universal
+constant; it does not prove that equality is universally valid.
+
+The natural sharp candidate is
+
+\[
+\mathrm{KH1}^{\sharp}:\qquad
+37\operatorname{spr}_\Delta(w)\ \ge\ 15\Delta
+\tag{KH1\(^\sharp\)}
+\]
+
+under exactly \(K_0\)'s quantifiers. Since \(15/37>2/5\),
+\(\mathrm{KH1}^{\sharp}\Rightarrow\mathrm{KH1}\), so this is a numerically
+stronger candidate rung in the weakening ladder. It is tight on the displayed
+infinite family if true. No realized word separating KH1 from
+\(\mathrm{KH1}^{\sharp}\) is known, so strictness on the actual word domain is
+not asserted. Its truth is open; calling \(15/37\)
+the actual universal infimum would require precisely the missing proof of
+\(\mathrm{KH1}^{\sharp}\).
+
+Exact finite evidence extends the KH1 census through \(p\le22\): the primitive
+nontrivial subcritical necklaces were scanned, including 163,293 at \(p=22\),
+with no violation and finite-census infimum \(15/37\). Lemma R closes every
+nonprimitive word through the same cap. Each enumerated representative is
+checked canonical and unique, and each period's count is independently matched
+against the exact fixed-weight primitive-necklace formula
+
+\[
+\frac1p\sum_{d\mid\gcd(p,k)}\mu(d)\binom{p/d}{k/d}.
+\]
+
+Here \(\mu\) is the Möbius function; the eligible fixed-weight counts are
+summed over the subcritical \(k\)'s, with the trivial \((10)\) necklace removed.
+
+Two residue engines were cross-checked on every word through \(p\le14\): the
+definition \(r_j=c_{\sigma^jw}\bmod\Delta\), and the recurrence
+
+\[
+r_{j+1}=3^{w_j}r_j2^{-1}\pmod\Delta
+\]
+
+induced by (12).
+
+## 4. Orbit-free vocabulary audit
+
+The four displayed conditions (K0), (K1), (KH1), and (KH2) quantify only over
+finite or infinite binary words and integer parameters.
+
+- \(K_0\) and KH1 use only the size of the S-unit conductor
+  \(2^p-3^k\), divisibility of the affine carry, canonical residues modulo the
+  conductor, and a finite window spread. This is the conductor/coset side of
+  the keyhole vocabulary. L568's unconditional dictionary (tier 0) explains
+  why such residues are digit ledgers; its conditional inventory clause is
+  not used and supplies no warrant here.
+- \(K_1\) and KH2 use only the 2-adic seed determined by a word and the
+  support of its binary digits. L690--L692 (each tier 0) show that, on their
+  stated admissible ladders, residue readings determine the seed up to the
+  recorded translate fibers and that the two-rung decoder recovers each
+  finite residue outside \(\{0,1\}\). This licenses a keyhole-coordinate
+  rendering of the digit statement; the implication certificate does not
+  consume those tier-0 rows.
+
+No orbit appears in a quantifier of \(K\) or \(K^{\mathrm s}\). Orbits enter
+only in the contraposition proving sufficiency.
+
+## 5. Self-contained cylinder lemmas
+
+**Lemma 1 (finite word and residue).** If an integer \(n\) realizes the first
+\(N\) letters of \(w\), and \(x_N=T^N(n)\), then
+
+\[
+2^Nx_N=3^{O_N}n+C_N.
+\tag{10}
+\]
+
+Conversely, every integer congruent to \(R_N(w)\pmod{2^N}\) realizes that
+length-\(N\) word.
+
+*Candidate proof.* Formula (10) follows by induction. If its \(N\)-th
+letter is \(b=w_N\), multiplication by the next branch gives
+
+\[
+2^{N+1}x_{N+1}
+=3^b(3^{O_N}n+C_N)+b2^N
+=3^{O_{N+1}}n+C_{N+1}.
+\]
+
+For the converse, induct on \(N\). Compatibility of \(R_{N+1}\) with \(R_N\)
+gives the earlier letters. Divisibility of
+\(3^{O_{N+1}}n+C_{N+1}\) by \(2^{N+1}\), after (10) is divided by \(2^N\),
+says \(3^b x_N+b\) is even. For \(b=0\) this forces \(x_N\) even; for \(b=1\)
+it forces \(x_N\) odd. Hence the prescribed next branch is legal. \(\square\)
+
+**Lemma 2 (exact scale and squeeze).** On any positive integer seed \(n\)
+realizing \(w\),
+
+\[
+x_N=P_N(n+S_N),\qquad
+P_N(1+S_N)\le x_N\le nP_N(1+S_N).
+\tag{11}
+\]
+
+*Candidate proof.* Induction in (6) also gives
+\(C_N=3^{O_N}S_N\), so (10) gives the identity. Since \(n\ge1\) and
+\(S_N\ge0\),
+\(1+S_N\le n+S_N\le n(1+S_N)\); multiply by \(P_N>0\). \(\square\)
+
+**Lemma 3 (actual seed equals the 2-adic seed).** If the positive integer
+\(n\) realizes all of \(w\), then \(\nu(w)=n\) in \(\mathbb Z_2\).
+
+*Candidate proof.* Reducing (10) modulo \(2^N\) gives
+\(n\equiv-C_N3^{-O_N}=R_N(w)\pmod{2^N}\) for every \(N\). Equality follows
+in the inverse limit. \(\square\)
+
+These lemmas are not an invocation of L601. The executable evidence checks
+the recurrence and both directions of the prefix construction on exact finite
+instances; the displayed induction is the universal argument.
+
+## 6. The implication certificate
+
+The certificate factors through L315 exactly.
+
+### CERT-A: \(K_0\Longrightarrow\mathrm{kill}(L526)\)
+
+Assume \(K_0\), and let \(n\ge1\) satisfy \(T^p(n)=n\). Let \(w\) be the first
+\(p\) parity letters and \(k=|w|_1\).
+
+1. If \(k=0\), then \(T^p(n)=n/2^p\ne n\), so \(k\ge1\).
+2. L260(T2), tier 2, says that no positive integer realizes a supercritical
+   periodic schedule, and equality \(3^k=2^p\) is impossible. Hence
+   \(2^p>3^k\), exactly the sign side quantified by \(K_0\).
+3. L260(T1), tier 2, gives the unique fixed point
+   \(n=c_w/(2^p-3^k)=c_w/\Delta\). Thus \(\Delta\mid c_w\).
+4. If \(w\) is not trivial, this contradicts \(K_0\). If it is a rotation of
+   \((10)^m\), L260(T1)'s unique 2-adic realizer of the infinite word is \(1\)
+   in the \(10\) phase and \(2\) in the \(01\) phase. Thus \(n\in\{1,2\}\).
+
+Therefore every positive \(T\)-periodic point is \(1\) or \(2\), exactly
+L526's statement.
+
+### CERT-B: \(K_1\Longrightarrow\mathrm{kill}(L527)\wedge\mathrm{kill}(L528)\)
+
+Assume \(K_1\), and suppose a positive seed \(n\) had a divergent orbit in the
+kernel's sense \(x_N\to+\infty\). Let \(w\) be its parity word. Lemma 2 gives
+
+\[
+P_N(1+S_N)\ge x_N/n\longrightarrow+\infty,
+\]
+
+so \(\operatorname{DIV}^*(w)\) holds. Lemma 3 gives
+\(\nu(w)=n\in\mathbb Z_{\ge1}\), whose binary expansion has finite support.
+This contradicts \(K_1\). Hence no divergent positive orbit exists at all.
+In particular there is neither a divergent orbit of the L527 horn nor one of
+the L528 horn, so both kills hold. No predicate about pd times or checkpoint
+depths is needed: the certificate proves the stronger no-divergence statement.
+
+### CERT-C: \(K^{\mathrm s}\Longrightarrow K\) (weakening certificate)
+
+First, divisibility of the carry is invariant under rotation. Directly from
+(1), if \(b=w_0\),
+
+\[
+2c_{\sigma w}=3^b c_w+b\Delta.
+\tag{12}
+\]
+
+Because \(\Delta\) is odd, (12) shows that
+\(\Delta\mid c_w\) implies \(\Delta\mid c_{\sigma w}\). Iterating this
+forward implication around the finite cycle of rotations
+(\(\sigma^p w=w\)) shows that \(\Delta\mid c_{\sigma^j w}\) for every
+\(j\). If \(\Delta\mid c_w\), every \(r_j(w)\) is therefore zero and
+\(\operatorname{spr}_\Delta(w)=0\), contradicting KH1 because
+\(\Delta>0\). Thus KH1 implies \(K_0\).
+
+Second, KH2 supplies a nonzero digit in \([N,2N)\) for every
+\(N\ge N_0(w)\). Taking unbounded \(N\) gives nonzero digits at unbounded
+positions, so the support is infinite. Thus KH2 implies \(K_1\). The
+weakening is genuine on the ambient digit space: support at
+\(2^{2^m}\), \(m\ge0\), is infinite but has arbitrarily late empty dyadic
+windows. Whether the DIV* restriction admits such sparse support is precisely
+part of KH2's open truth question.
+
+Together, \(K^{\mathrm s}\Rightarrow K\).
+
+### Pillar conclusion
+
+L315 (tier 2, kernel declaration Collatz.L315.claim) states
+
+\[
+\mathrm{CollatzConjectureC}
+\Longleftrightarrow
+\mathrm{kill}(L526)\wedge\mathrm{kill}(L527)\wedge\mathrm{kill}(L528).
+\]
+
+CERT-A, CERT-B, and CERT-C therefore give the conditional chain
+
+\[
+\boxed{K^{\mathrm s}\Longrightarrow K
+\Longrightarrow\mathrm{CollatzConjectureC}.}
+\tag{13}
+\]
+
+This is an author-recorded candidate proof. Its load-bearing corpus rows are
+only L260 and L315, both at tier 2. L568 and L690--L692 are coordinate
+context at tier 0; L601 supplies notation only. L419, refuted as stated, is
+not used. No Stewart/Yu/Bugeaud-type anchored effective bound is imported.
+
+## 7. Completion pair, transfer, and the \(+1\) sign-site
+
+The completion pair is the Archimedean size of residues in
+\([0,\Delta)\) against the 2-adic binary support of \(\nu(w)\). The conductor
+also carries the \(2\)-versus-\(3\) congruence. KH1 prices a finite cyclic
+window on the Archimedean side; KH2 prices every geometric digit window on
+the 2-adic side.
+
+The cycle transfer is L260(T1)'s exact identity
+\(x_w=c_w/(2^p-3^k)\). The divergence transfer is Lemma 1's cylinder identity
+\(2^Nx_N=3^{O_N}n+C_N\). Both preserve the additive carry rather than
+discarding it.
+
+The \(+1\) enters at each odd letter in \(c_w\) and \(C_N\). More explicitly,
+for the signed odd branch \((3x+c)/2\), \(c\in\{+1,-1\}\),
+L260(T2-sigma), tier 2, gives
+
+\[
+x_w(c)=\frac{c\,c_w}{2^p-3^k}.
+\tag{14}
+\]
+
+Thus positive periodic cores for \(c=+1\) can occur only on the subcritical
+side, precisely where KH1 is stated; positive cores for \(c=-1\) occur only
+on the supercritical side. The implication mechanism is algebraically
+sign-uniform, but the truth of the condition is not: the sign selects the
+criticality side on which the residue floor must hold.
+
+The exact twin control makes this material. For the \(3n-1\) cycles
+
+\[
+\{1\},\qquad \{5,7,10\},\qquad
+\{17,25,37,55,82,41,61,91,136,68,34\},
+\]
+
+the profiles and supercritical conductors are respectively
+\((1,1,1)\), \((3,2,1)\), and \((11,7,139)\), where the triple is
+\((p,k,3^k-2^p)\). At the displayed starting phases the carries are
+\(1,5,2363=139\cdot17\); every rotation is likewise zero modulo its
+conductor. Therefore the verbatim supercritical twin of KH1 is false. The
+evidence verifies all fifteen rotations and the signed dynamics exactly.
+
+The sign battery also carries the corner
+\((p,k)=(1054,665)\): exact powers give \(3^{665}>2^{1054}\), while the
+truncation \(1.5849=15849/10000\) would give the wrong inequality
+\(15849\cdot665<10000\cdot1054\). The truncation is a control only.
+
+## 8. A proved truth stratum for the base \(K_1\)
+
+The eventually-periodic part of \(K_1\) follows from L260(T2), rather than
+from the finite census.
+
+Let \(w\) have an eventually periodic tail of period \(q\) with \(a\) ones.
+The formal scale \(G_N=P_N(1+S_N)\) obeys
+
+\[
+G_{N+1}=\begin{cases}G_N/2,&w_N=0,\\(3G_N+1)/2,&w_N=1.
+\end{cases}
+\]
+
+Across one tail period this is an affine map with multiplier \(3^a/2^q\)
+and nonnegative intercept. If \(3^a<2^q\), every period phase is bounded;
+equality is impossible. Hence DIV* forces \(3^a>2^q\).
+
+If \(\nu(w)\) were a nonnegative integer, Lemma 1 would make \(w\) its actual
+parity word. The seed cannot be zero because its all-zero word fails DIV*.
+L260(T2), tier 2, excludes a positive integer realizing an eventually
+supercritical periodic schedule. Therefore \(\nu(w)\) is not a nonnegative
+integer. It is nevertheless a rational 2-adic integer: the eventually
+periodic word has a rational fixed-point tail, and a finite prefix applies
+inverse affine branches. Binary long division for a rational with odd
+denominator is eventually periodic. Since its expansion does not terminate,
+the eventual binary period contains a \(1\), so its zero gaps are bounded.
+Choosing \(N_0\) larger than the preperiod and the maximum zero gap proves
+KH2 as well as \(K_1\) on the eventually-periodic DIV* stratum. Nothing here
+touches the aperiodic stratum where the open truth problem lives.
+
+## 8a. A proved stratum for KH1 and the circle-coordinate reading
+
+**Lemma S (the \(k=1\) stratum).** For every \(p\ge3\), every word of profile
+\((p,1)\) satisfies KH1 and even \(\mathrm{KH1}^{\sharp}\).
+
+*Candidate proof.* Such a word is a rotation of \(1\,0^{p-1}\), with
+\(\Delta=2^p-3\), and its rotated carries are
+\(\{2^j:0\le j<p\}\). Since \(2^{p-1}<2^p-3\) for \(p\ge3\), these are
+already the canonical residues. Hence
+
+\[
+\operatorname{spr}_\Delta=2^{p-1}-1
+\]
+
+and
+
+\[
+5\operatorname{spr}_\Delta-2\Delta
+=5(2^{p-1}-1)-2(2^p-3)=2^{p-1}+1>0.
+\]
+
+For the sharp candidate,
+
+\[
+37(2^{p-1}-1)-15(2^p-3)=7\cdot2^{p-1}+8>0.
+\]
+
+Thus both inequalities hold. \(\square\)
+
+Lemma R closes this stratum under repetition, so the same conclusions hold on
+every \((0^{p-1}1)^m\). Along the primitive \(k=1\) stratum,
+\(\rho\to1/2\).
+
+**Circle-coordinate reading (equivalent formulation, not a reduction).** Put
+\(t_j=r_j(w)/\Delta\in[0,1)\). Dividing (12) by \(\Delta\), and then reducing
+modulo one, gives
+
+\[
+2t_{j+1}\equiv3^{w_j}t_j\pmod1.
+\tag{C}
+\]
+
+Thus the normalized carry ensemble is a finite cyclic path of the inverse
+branches of multiplication by \(2\), with optional multiplication by \(3\),
+at rational points whose denominators divide \(\Delta=2^p-3^k\). In the
+distinguished representatives \([0,1)\), KH1 says that the coordinate range
+\(\max_jt_j-\min_jt_j\) is at least \(2/5\), and
+\(\mathrm{KH1}^{\sharp}\) replaces \(2/5\) by \(15/37\). “Coordinate range”
+is essential here: this is not the intrinsic quotient-metric diameter on
+\(\mathbb R/\mathbb Z\). Indeed, for \(w=100\), \(\Delta=5\) and the residue
+set is \(\{1,2,4\}\): its canonical coordinate range is \(3/5\), whereas its
+intrinsic circle diameter is only \(2/5<15/37\). Thus the unqualified sharp
+circle-diameter reading is false even though the coordinate statement holds.
+
+Equation (C) is an equivalent reformulation of the same residue data, not a
+weakening and not a proved reduction. It identifies a possible truth domain in
+the \(\times2,\times3\) dynamics of torsion points on
+\(\mathbb R/\mathbb Z\), while retaining the canonical cut needed by the
+spread. Exact evidence checks (C) on all 6,409 subcritical nonzero words with
+\(p\le12\). Whether existing circle-dynamics results imply a uniform
+coordinate-range floor for these particular finite paths remains open.
+
+No priority is claimed. Fixed-point invariance under repetition is classical
+in the Böhm--Sontacchi cycle-rational setting, and (C) is elementary. Lemma R's
+residue scaling, the attained \(15/37\) upper bound, and Lemma S are recorded
+here only as author-recorded tier-0 candidate mathematics relative to this
+page's surveyed frontier.
+
+## 9. Truth domains
+
+The two prongs are independently decidable research targets.
+
+- **KH1 / K0:** exponential Diophantine arithmetic, subgroup-coset
+  distribution modulo the S-unit conductors \(2^p-3^k\), and equivalently
+  the \(\times2,\times3\) circle-coordinate dynamics in Section 8a. The
+  concrete object is the finite carry ensemble
+  \(\{[c_{\sigma^j w}]_\Delta:0\le j<p\}\); KH1 asks for a uniform lower bound
+  on its canonical-coordinate spread. This is a min-gap/spread problem, not
+  an orbit predicate.
+- **KH2 / K1:** 2-adic digit combinatorics of the inverse parity map
+  \(w\mapsto\nu(w)\) restricted to the positional DIV* subshift. KH2 asks
+  whether every sufficiently late geometric binary window meets the support.
+  A truth certificate must carry the word-dependent onset \(N_0(w)\). Through the
+  L690--L692 decoder rows at tier 0, finite digit windows can also be
+  expressed in keyhole residues, but those rows are not support for (13).
+
+KH1 and KH2 may be attacked separately. Falsity of either does not affect
+the certificate (13); it only falsifies this particular sufficient premise.
+
+## 10. Published-frontier survey and exact delta
+
+No novelty is claimed for the base conditions, cylinder algebra, or the fact
+that a stronger premise can imply the conjecture. The possible new object is
+the particular cyclic-spread/digit-window pair; no priority claim is made.
+
+1. **Korec--Znám sufficient residue classes.** Korec and Znám,
+   *A Note on the 3x+1 Problem*, Amer. Math. Monthly 94 (1987), 771--772,
+   prove sufficiency of classes \(a\pmod{p^n}\) when \(p\) is an odd prime
+   and \(a\) is a primitive root modulo \(p^2\); these have density \(p^{-n}\),
+   arbitrarily small. A later survey records an announced density-zero set
+   without supplied details, so it is not counted as a published theorem.
+   Their hypothesis is orbit-shaped: proving convergence on a set whose
+   orbits merge with all others suffices. \(K^{\mathrm s}\) instead has no
+   restricted-orbit premise and speaks only about conductor residues and
+   2-adic digits.
+
+2. **Monks sufficient sets.** Kenneth M. Monks,
+   *The Sufficiency of Arithmetic Progressions for the 3x+1 Conjecture*,
+   Proc. Amer. Math. Soc. 134 (2006), proves every nonconstant arithmetic
+   progression \(A+B\mathbb N\), \(B\ne0\), is sufficient; the paper gives
+   analogous divergence and cycle sufficiency. This subsumes the
+   arbitrary-small-density progression phenomenon. It is still an orbit
+   intersection/merging theorem. The present condition changes domain:
+   its truth cell is a residue/digit theorem, not verification on starting
+   integers.
+
+3. **Böhm--Sontacchi cycle equations.** Corrado Böhm and Giovanna Sontacchi,
+   *On the existence of cycles of given length in integer sequences like ...*,
+   Atti Accad. Naz. Lincei, Rend. 64 (1978), 260--264, give the rational
+   fixed-point/cycle criterion obtained from parity exponents. \(K_0\) is
+   essentially that criterion rewritten as \(\Delta\nmid c_w\), and no
+   novelty is claimed for it. KH1 adds a quantitative lower bound on the
+   spread of all cyclic carry residues; it is more than mere nonintegrality.
+
+4. **Simons--de Weger and the finite \(m\)-cycle frontier.** Simons and de
+   Weger, Acta Arith. 117 (2005), 51--70 (held 2010 update), exclude
+   nontrivial \(m\)-cycles for \(m\le75\) using Archimedean linear forms and
+   computational Diophantine approximation. The strongest published rung
+   recorded in the library is Hercher's 2023 extension to \(m\le91\).
+   KH1, if true, covers every word length and number of local minima at once.
+   No anchored Baker/Stewart/Yu/Bugeaud estimate enters its statement,
+   certificate, or evidence; those works are survey frontier only under CV1.
+
+5. **Berg--Meinardus functional equations.** Berg and Meinardus,
+   *Functional Equations Connected with the Collatz Problem*, Results Math.
+   25 (1994), 1--12, give two exact analytic equivalents involving forward
+   generating functions and a linear functional equation; their follow-up
+   develops the same frame. Meinardus's Dirichlet-series version states an
+   equivalent one-dimensional-nullspace condition generated by \(\zeta\).
+   These are exact reformulations, not easier sufficient premises.
+   \(K^{\mathrm s}\) is a stronger arithmetic/digit condition with a direct
+   pillar-factored implication; it makes no function-space claim.
+
+6. **Bernstein and Bernstein--Lagarias.** Bernstein, Proc. AMS 121 (1994),
+   gives a non-iterative 2-adic statement; Bernstein--Lagarias, Canad. J.
+   Math. 48 (1996), gives the full conjugacy of \(T\) on \(\mathbb Z_2\) to
+   the Bernoulli shift and the explicit parity-vector map. This is the
+   closest published body to \(K_1\). The base statement uses their classical
+   seed coordinate on the restricted DIV* class; KH2 strengthens exclusion
+   of nonnegative integers to one nonzero digit in every dyadic window. The
+   conjugacy alone cannot prove this because \(\mathbb Z_{\ge0}\) is Haar-null
+   in \(\mathbb Z_2\).
+
+Primary or catalogued source locations used for this survey include
+math/library/collatz/analytic/bernstein_1994_noniterative_2adic.pdf,
+math/library/collatz/analytic/bernstein_lagarias_1996_conjugacy_map.pdf,
+math/library/diophantine/linear_forms/simons_de_weger_2010_mcycles_bounds.pdf,
+and math/library/collatz/cycles/hercher_2023_no_mcycles_91.pdf. Bibliographic
+cross-checks: [Korec--Znám DOI](https://doi.org/10.1080/00029890.1987.12000716),
+[Monks author PDF](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf),
+[Böhm--Sontacchi primary scan](https://www.bdim.eu/item?id=RLINA_1978_8_64_3_260_0),
+and [Berg--Meinardus DOI](https://doi.org/10.1007/BF03323136).
+
+## 11. Delta from neighboring corpus leads
+
+- tape_coordinate_spine and keyhole_shell_rendering give equivalence-grade
+  renderings. This lead does not re-derive them: it files a stronger
+  sufficient premise and proves its implication without consuming their
+  tier-0 bridge rows.
+- bare_spine_composition enumerates exact reading fibers and preserves all
+  shell difficulty. KH1/KH2 instead assert new truth on residue/digit
+  coordinates; the fiber enumeration is neither assumed nor needed.
+- keyhole_coordinate_intrinsics and L690--L692 describe fidelity of the
+  coordinate. Here they provide only the optional reading of KH2 in keyhole
+  coordinates.
+- conditional_routes_market prices possible theorem suppliers. KH1 is the
+  deliverable a subgroup-coset truth theorem would have to decide, not an
+  import of any market channel.
+- L568's orbit_selection_functional and endpoint_height_reach concern
+  anchored completion windows and integer-lift/height data. KH1 is a finite
+  cyclic carry-residue spread with no completion inventory, lift, or orbit
+  height. order_coupling_law is explicitly \(+1\)-blind; KH1 contains the
+  affine carry and its sign-site.
+
+Thus the lead is not another coordinate equivalence, not the refuted L419
+inventory, and not an anchored effective-engine import.
+
+## 12. Exact evidence scope and limitation
+
+The full driver exhausts every nonzero word of length \(p\le18\):
+
+- 453,148 subcritical words, of which exactly 18 are rotations of powers of
+  \(10\), and exactly those 18 have \(\Delta\mid c_w\);
+- 453,130 nontrivial subcritical words and 26,902 nontrivial cyclic necklaces;
+- per-\((p,k)\) minimum nonzero residues, recorded in output/results.json;
+- KH1 on every censused necklace, with smallest recorded margin
+  \(5\operatorname{spr}-2\Delta=1\), attained at
+  \(p=4,k=2,\Delta=7,w=1100\).
+
+It also checks 453,148 instances of the exact carry-rotation identity (12),
+512 actual-seed cylinder prefixes, 152 constructed arbitrary
+word prefixes, 653 2-adic compatibility reductions, 512 exact DIV* squeeze
+instances, all fifteen rotations of the three signed twin cycles, and seven
+integer-power sign corners. A fifth rigidity block separately checks Lemma R
+on five explicit blocks through six repetitions and on every subcritical base
+word through period 10 at repetitions two and three, the \((001101)^m\) family,
+the primitive KH1 census through \(p\le22\), both residue engines through
+\(p\le14\), Lemma S through \(p\le24\), and the circle congruence through
+\(p\le12\), together with the exact `100` coordinate-versus-metric control.
+Thirteen planted mutations cover every top-level check and are required to die.
+
+These computations establish only their declared finite instances. They do
+not prove KH1 beyond \(p=22\), do not prove
+\(\mathrm{KH1}^{\sharp}\) beyond that cap, do not sample the universal
+quantifier in KH2, and do not prove the Collatz conjecture. The exact open
+obligations are the truth of KH1 for all nontrivial subcritical words and KH2
+for all DIV* words. Conditional on those two statements, (13) is the claimed
+implication.
+
+## How to verify
+
+From the evidence directory run
+
+~~~sh
+python main.py
+~~~
+
+or, without writing into the preserved output snapshot,
+
+~~~sh
+python main.py /tmp/integrality-floor-check
+~~~
+
+Exit zero means every standard check and every mutation-death requirement
+passed in that run.
