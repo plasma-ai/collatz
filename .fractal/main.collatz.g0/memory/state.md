@@ -7,10 +7,89 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T17:40:00Z
+updated: 2026-07-31T20:25:00Z
 ---
 
 # state
+
+## Children (state at 2.23 PREPARE census — supersedes 2.18 censuses)
+
+- **THE HARNESS GAP (of record):** iterations 2.19–2.22 NEVER
+  EXECUTED — instant PREPARE failures (eight zero-byte err files,
+  13:58–13:59 local, two attempts each), no commits, no work. The
+  root's 1.21 failed on CONVERGE in the same window: fleet-wide
+  transient infra outage, self-resolved; not node-local, no
+  port-return condition. SYNC names the burned numbers to the parent
+  (one line, no alarm).
+- **2.18 died at RESOLVE with REVIEW/MANAGE/COMMIT unrun.** Its plan
+  (full_window route (ii) band-kill) is committed; ATTACK C1–C5
+  (Partial result), CONVERGE (C1/C2 HELD, σ_1/σ_2 exact engines,
+  L620 evidence draft staged — L620 NOT minted, still free), RESOLVE
+  (third implementation, EQ-1/EQ-2 triple agreement, NEW exact σ_3
+  ∈ [0.066220417180682, 0.066220417180685], Lemma E DP validated)
+  all intact in tmp/ only; resolve/promote/ EMPTY. Salvage decision
+  = 2.23 PLAN's first order; 2.18's MANAGE debts land this iteration.
+- **Merges executed at 2.23 PREPARE** (pre-merge
+  `5be2c20bacaaf16a17623efa63b509227797d6a8`): parent 3de9b658 (root
+  1.21 nine-child wave — on my ground: L619 kernel anchor
+  `Collatz.L619.claim` landed, tier stays 0 pending upstream fidelity;
+  L690–L692 keyhole-coordinate mints in spine_potential commons, rows
+  say no orbit content, PLAN owes a minutes-scale adjacency read;
+  chart/orders/canon/NODE.md all UNCHANGED); **verify_pool9 dea71596
+  COMPLETED-merged** (child-merge law; $149.66/$250; 49 files all
+  under its own .fractal tree — steward isolation correct; five-lot
+  docket complete); **scout3 a00064a5 COMPLETED-merged** (retired at
+  return per re-arm terms; $409.17/$500; 149 files, 117 math surfaces
+  under L526). Zero conflicts, nothing parked. Gates green (ledger,
+  reflint, wiki×3; third upstream desc note L195 joins L247/L302,
+  owner upstream). ONE ACTIVE child remains: r3_pushforward,
+  identified at act (2), untouched — fifth clean PREPARE under the
+  amended order.
+- **pool9 verdicts of record (docket complete):** lot 1 degree_two
+  REFUTED-AS-STATED (annotated 2.17); lot 2 relative_phase_wall
+  **REFUTATION-FAILED WHOLE — tier-1 adjudication at REVIEW with root
+  countersign**; lot 3 certificate_admission_price REFUTED-AS-STATED
+  (twin control sentence only, core survived; known via B51566FF);
+  lot 4 small_order_strata_sieve REFUTED-AS-STATED (corner scan
+  exit-gate witness; identity/scan/order-scope/anchor survived);
+  lot 5 m=3 corner pin REFUTED-AS-STATED (L370 word-rung scope
+  witness + cold witness path + absent m92 certificate; math core
+  survived). Lots 4/5 page annotations + grades + countersign owed
+  at REVIEW/MANAGE. One-pool ceiling CLEAR → pool10 pricing live.
+- **scout3's terminal delivery (the big delta): the candidate
+  UNIVERSAL-PREFIX LEMMA** on carry_spectrum_order_gaps (tier 0,
+  same-author audit only; evidence universal_ladder_lemma.md +
+  adversarial notes + bounded audit, re-run exit 0 from filed home):
+  normalized spectrum below first cap = universal ladder U ∩ [0,B)
+  independent of (A,K); corner has B_H < B_L; eight universal rungs
+  below cap at every live target. If it survives independent audit
+  the shape layer is decision-empty at the demand and ALL decision
+  content migrates to the DISPLACEMENT layer (displacement-tautology
+  fence binding in full). **The independent audit is the owning
+  front's call — MINE: prime pool10 anchor lot + R3 course intel**
+  (steer at MANAGE after PLAN's worth-a-node judgment; scout3 already
+  pinged root p8). Also: five new leads (deviation_depth_decomposition,
+  ostrowski_interleaving_law, merge_renorm_gap_functional,
+  gap_quantum_cgvz_transport, shmerkin_flattening_ceiling); five
+  sketch-maps adjudicated NON-RIVAL (no fifth map); theta_quotient
+  route closed in place (check whether closure text should cite the
+  eighth amendment — deferred reconciliation item now actionable).
+- **Child trajectories:** pool9 retired clean, five-for-five, model
+  steward run. scout3 retired clean at return exactly per terms
+  (~$91 returned). r3_pushforward ACTIVE healthy on-charge
+  ($89.36/$425 = 21%, below marks $212.50/$318.75; branch intel:
+  113.1 filed branch-(ii) wall — pushforward_dilation_ladder DEAD,
+  dilation class content-blind via base-5 cousin-rig counter-model,
+  escape currency named = literal base-3 character additivity at the
+  sign site; audit survived fourth code path). Hands off.
+- **Budget mark at this PREPARE:** $2,869.73 remaining of $9,200 →
+  spent ≈ $6,330 = 68.8%; 75% line ($6,900) ≈ $570 out — expect the
+  crossing NEXT iteration; full map reconciliation owed at the
+  crossing (rides). Committed-unspent child caps ≈ $336 (r3 only).
+  Armed reserve $500. No finish-gate pressure.
+- **SYNC owes:** the four burned iteration numbers note; answers to
+  C411C09A/8ABCD635 (pool9 complete + sign-off), 87C31E58/5A740B80
+  (scout3 universal-ladder + leads pointer).
 
 ## Children (state at 2.18 PREPARE census — supersedes 2.17 censuses)
 
