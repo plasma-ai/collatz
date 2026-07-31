@@ -133,9 +133,19 @@ met):**
   collision edge, or arithmetic control of t_j / prefix minima.
 - (All prior bricks stand.)
 
-## Subtree (state at 4.14 REVIEW; MANAGE executes next)
+## Subtree (state at 4.15 PREPARE census)
 
-- **MANAGE executed (this iteration)**: routes + ess_window + pool6
+- **4.15 PREPARE integrated**: parent merge (root 1.18–1.19 wave,
+  merge commit dbd2dd39) + scout 23.19 (merge a03277ad). gap_a
+  ($7.88/$1,500), gap_b ($7.79/$1,500), pool7 ($4.53/$300) all AT
+  SEA mid-first-iteration, init-only branches left unmerged —
+  too early to judge. **Scout at $1,292.5/$1,740 = 74% of cap: the
+  75% subtree judgment ($1,305) is due THIS MANAGE** —
+  reorganization before extension; 23.19 raised a width/cap
+  decision on two staged survey lanes that the judgment must
+  answer together with the re-arm call.
+
+- **MANAGE executed (4.14)**: routes + ess_window + pool6
   + pool5 RETIRED. **gap_a and gap_b AT SEA** ($1,500 each,
   --max-iter-cost 400, 2h steps, leaf profile with MANAGE dropped;
   seeds verified: pins codex/gpt-5.6-sol + opus-5 + fable-5, codex
@@ -155,7 +165,7 @@ met):**
   inevitability gloss removed from bar clause 1 and the bricks
   list — a post-REVIEW late write, enumerated in the 4.14
   fingerprint addendum).
-- **Scout 23.19 delivered (on its branch, merges next PREPARE)**:
+- **Scout 23.19 delivered (MERGED at 4.15 PREPARE)**:
   c'(τ) SURVIVED (BOUNDED-TREND, minima certified τ≤61, C=1
   envelope); the j≤14 census FALSIFIED-AS-PROBED the 0.66j
   chained-run display (L565 (2)(ii)'s citable form owes the
@@ -173,9 +183,36 @@ met):**
 
 ## Pending and gated
 
-- **Verify wake — docket #7 spawns at MANAGE** (T1 §4 coset clause;
-  period-32 product custody verification; Lemma P1 + (T7); L647;
-  L582 record; wall mints L643–L646). **Docket #8 pool staged this
+- **INTAKE (4.15, from root 1.19 merge): repair-regrade seven-lot
+  split verdict, UNEXECUTED on my pages** (report at
+  `.fractal/main.collatz.verify_repair_regrade/REPORT.md`, pin
+  e6870cdc): refuted-as-stated — floor_forced_word_law,
+  band_to_digit_transfer, repetition_length_rigidity,
+  escape_time_complexity_floor, mechanism_reach_ceiling (all five
+  L528 leads still `status: open` on disk) and the L583/L584
+  remint pair (L583 row still `proved` tier 0); refutation-FAILED
+  (survivor) — dual_completion_demand_law (L529 lead). Adjudication
+  is the area owner's: execute/contest each verdict lot-by-lot at
+  PLAN/ATTACK; reconcile with pool7's overlapping lots (L647, L582
+  record) before executing. Root also flags "ALET one-cycle
+  survivor routed here" (L529 all_low_endpoint_transport verify
+  evidence `lot_d_disjoint.py` landed) — confirm routing at SYNC.
+- **INTAKE (4.15): L582 fidelity-confirmed tier-2-eligible**
+  (root's verify_l582_fidelity merged; ledger row still tier 1
+  with kernel `Collatz.L582.claim`) — the tier-2 move is the
+  root's regrade to execute; watch, don't self-promote. Pool7's
+  L582-record lot may now be moot in part — reconcile.
+- **Landed on my L528 ladder from upstream (no action owed)**:
+  `hecke_diagonal_path_rigidity` dead reformulation lead (graded
+  dead with reopen conditions, tier 0) + g1_statement_draft +
+  receiver_dichotomy, with evidence. Chart G1 paragraph gained the
+  TERMINAL FORM block (fatness program closed; only L601's
+  integrality layer separates enemy class from free shift);
+  approach_vetting gained cover-pricing + carry-collapse commons
+  kill tests (+34 lines) — re-read before any new pose.
+- **Verify wake — docket #7 AT SEA (pool7, spawned 4.14 MANAGE)**
+  (T1 §4 coset clause; period-32 product custody verification;
+  Lemma P1 + (T7); L647; L582 record; wall mints L643–L646). **Docket #8 pool staged this
   REVIEW**: DICT+DICT-RATE, N1/N2 seed-window, Theorem P + P0,
   RATE-ON-KILLED (conditional — sequence behind #7's L647 lot and
   the band-kill chain), plus #7 overflow (entropy-pinch contacts,
