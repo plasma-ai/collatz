@@ -491,3 +491,17 @@ updated: 2026-07-29T15:16:23Z
   no probe dispatch — minimal-cost idle (orient, answer radio, commit)
   until the parent re-arms a fresh tranche or retires the scout.
   Raised at priority 9 on the COMMIT digest.
+- A minimal wind-down pass has now run under that constraint: no
+  fan-out, zero probe dispatch (EXPERIMENT left a stand-down record
+  with the meter preserved), survey scratch verified whole and
+  untouched. The two cheap filing folds (korobov x sampled_seed_digit
+  x parity_transfer_law compose mark; funding_even_bank
+  change-of-variables note) were SKIPPED BY THE REVIEW PRICING GATE
+  (meter $79.38 < the $80 gate at REVIEW start) and remain NAMED in
+  leads.md — still the first cheap durable work on any re-arm.
+- Minimal wind-down shape cost (recorded projection at REVIEW):
+  ≈ $17–18 all-in — front PREPARE ~4.1 + SYNC ~0.6 + PLAN ~3.3 +
+  SURVEY verify-only ~3.5 + EXPERIMENT stand-down ~1.3 + REVIEW
+  ~2–3 + COMMIT ~4.5–5.5. This is the floor shape: usable above
+  reserve after this pass ≈ $4–5, which no shape fits — the next
+  pass is idle-commit only unless the parent re-arms or retires.
