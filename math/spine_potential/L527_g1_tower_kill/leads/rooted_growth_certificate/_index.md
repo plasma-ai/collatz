@@ -299,6 +299,203 @@ at a clock past their own bitlength — the tape inequality is untouched,
 and by PROPOSITION C the attenuation mechanism does not buy it.  No
 uniform-in-\(V\) statement, no positive density, no divergence claim.
 
+## The forced-tail certificate: the no-hijack event as one integer comparison
+
+**Candidate proof awaiting adversarial audit; tier 0**, inheriting THEOREM
+A's and the run calculus's own tier-0 standing (load-bearing, flagged per
+rung).  The finite verifications are exact computational evidence, tier 0.
+Nothing here is a divergence statement, a uniform witness theorem, or an H1
+statement; the TENDING horn binds every H1-adjacent reading.
+
+Write \(\Gamma_k=3\log_2(x_k+1)-2k\).
+
+> **LEMMA Γ (descent potential, candidate proof).** \(\Gamma_{k+1}<\Gamma_k\)
+> along every positive shortcut-\(T\) orbit.
+
+**Proof.** At an odd step \(x_{k+1}+1=\tfrac32(x_k+1)\), so the increment is
+\(3\log_2\tfrac32-2<0\), the strict sign being exactly \(3^3=27<32=2^5\). At an
+even step \((x_{k+1}+1)/(x_k+1)=(x_k+2)/(2x_k+2)<1\) for \(x_k>0\), and the
+clock contributes a further \(-2\). \(\square\)
+
+LEMMA Γ re-proves LEMMA B in one line — \(d(y)\le\log_2(y+1)\) and every
+discounted future logarithm is bounded by its clock-zero value — and it is the
+tool the tail bound needs.
+
+Let \(x_e\) be divisible by \(2^L\) (equivalently: the parity word at
+\([e,e+L)\) is \(0^L\)), and put \(H=D_3(x_e)\).
+
+> **LEMMA B-tail (exact forced-tail bound, candidate proof).**
+> \[
+> H\le\max\bigl(0,\ 3\log_2(x_e+2^L)-5L\bigr),
+> \tag{BT}
+> \]
+> equivalently, for every integer \(K\ge0\), the exact integer certificate
+> \((x_e+2^L)^3\le2^{K+5L}\) implies \(H\le K\).
+
+**Proof.** The forced letters give \(x_{e+j}=x_e/2^{j}\) for \(j\le L\); for
+\(j<L\) that value is even, so \(d(x_{e+j})=0\) and its score is \(-2j\le0\)
+(the \(j=0\) score is exactly \(0\), which is the outer maximum). Past the tail,
+with \(y=x_e/2^L\), every score is at most
+\(D_3(y)-2L\le3\log_2(y+1)-2L=3\log_2(x_e+2^L)-5L\), by LEMMA B at \(y\) and
+\(y+1=(x_e+2^L)/2^L\). \(\square\)
+
+In fact the tail step is exact: for \(L\ge1\) with \(2^L\mid x_e\),
+\(H=\max\bigl(0,\ D_3(x_e/2^L)-2L\bigr)\) — the \(j=0\) score is exactly
+\(0\) and the post-tail scores' maximum is exactly \(D_3(y)-2L\) — and (BT)
+is this identity followed by LEMMA B at \(y\).
+
+The additive \(2^L\) is not cosmetic and cannot be replaced by \(1\): the naive
+form \(H\le\max(0,3\log_2(x_e+1)-5L)\) — "the tail buys five per letter" — is
+**false**, at \(x_e=2,L=1\), where \(D_3(2)=1\) while
+\(3\log_2 3-5<0\) because \(27<32\). The even branch of the \(x+1\)
+coordinate is \((x+2)/2\), not \((x+1)/2\); that is the whole correction, and
+(BT) is tight at that instance.
+
+An equivalent and more usable reading: with \(L=v_2(x_e)\) maximal and
+\(y=x_e/2^L\) the odd part, \(x_e+2^L=2^L(y+1)\) exactly, so (BT)'s certificate
+is **a ceiling on the odd part alone**,
+\((y+1)^3\le2^{K+2L}\). In particular the maximal tail is always the best
+choice, so no tail-length search is needed.
+
+### THEOREM H (the certificate = LEMMA B-tail ∘ THEOREM A)
+
+Fix \(D\ge2\), \(m\ge3\), \(L\ge0\). Suppose \(h\) is an anchor clock
+(\(x_{h-1}\) even) and the parity word on \([h,h+m(D+1)+L)\) is
+\((1^D0)^m0^L\); put \(e=h+m(D+1)\) and \(R_2=5D+(m-2)(2D+2)\). The word forces
+\(d(x_h)=D\) exactly, so THEOREM A applies.
+
+> **THEOREM H (two-anchor certificate, candidate proof).** If
+> \[
+> (x_e+2^L)^3\le2^{R_2+2+5L},
+> \tag{HC2}
+> \]
+> then the designed anchors \(r_0=h\) and \(r_1=h+D+1\) are pd with
+> \(Q_{r_0},Q_{r_1}\ge3D-2\); hence each is compliant at every threshold
+> \(V\le3D-3\). If moreover \(h\ge\operatorname{bitlength}(n)\) they are
+> post-tape, and if in addition every anchor before \(h\) is harmless at \(V\)
+> (non-pd, or pd with clearance \(>V\)), then they lie in the leading compliant
+> pd prefix and \(n\) is a weld witness at \(V\) with two post-tape compliant pd
+> anchors.
+
+**Proof.** (BT) with \(K=R_2+2\) gives \(H\le R_2+2\), so
+\(\widetilde H=\max(0,H-2)\le R_2\). THEOREM A's pd criterion at index \(i\) is
+\(\widetilde H\le5D+(m-1-i)(2D+2)\); at \(i=1\) the right side is exactly
+\(R_2\) and at \(i=0\) it is larger. THEOREM A's clearance formula gives the
+floor \(3D-2>V\). The last two hypotheses place the anchors past the seed
+horizon and keep the compliant prefix open up to them. \(\square\)
+
+If instead \((x_e+2^L)^3\le2^{7D+4+5L}\) then \(\widetilde H\le7D+2\), the
+condition at the tight index \(i=m-2\), and all of \(r_0,\dots,r_{m-2}\) are pd
+and compliant at every \(V\le3D-3\).
+
+Two cautions, both exact. The threshold at \(i=1\) is **not** an all-anchor
+threshold: for \(D=3,m=4,\widetilde H=29\), THEOREM A's thresholds are
+\(39,31,23\), so anchors \(0,1\) are pd and anchor \(2\) is not. And individual
+compliance is **not** membership in the compliant prefix: the earlier-history
+hypothesis is required, not decorative.
+
+### THEOREM H at the start clock
+
+Since one designed block sends \(u=x+1=2^DM\) (\(M\) odd) to
+\((3^DM+1)/2\le A_Du\) with \(A_D=(3^D+1)/2^{D+1}\), iterating gives
+\(x_e+1\le A_D^m(x_h+1)\) exactly. Hence the integer condition
+\[
+\bigl((3^D+1)^m(x_h+1)+(2^L-1)2^{(D+1)m}\bigr)^3
+\le2^{R_2+2+5L+3(D+1)m}
+\tag{HC2-h}
+\]
+implies (HC2), and therefore implies THEOREM H's conclusion. Every hypothesis
+of THEOREM H is then decided **at the chain's start clock \(h\)** — the same
+clock as the anchor-boundary and post-tape hypotheses — which is the form a
+supply argument can use, because a supply argument selects \(x_h\).
+
+### PROPOSITION C-tail: the accounting, and exactly how far the certificate reaches
+
+Per additional designed block, (HC2)'s budget gains \(2D+2\) while the value
+cost is exactly \(3\log_2A_D=3(D\log_23-D-1)\), so the net gain per block is
+\((2D+2)-3\log_2A_D\approx0.245D+5>0\): **(HC2) is monotone in \(m\)**. This is
+the exact sign-flip of PROPOSITION C's dead chain-lengthening, whose \(2.377\)
+shortfall was measured against LEMMA B rather than against (BT). At the
+depth-forced minimum start value \(x_h=2^D-1\), (HC2) is therefore satisfiable
+exactly when
+\[
+m\bigl((2D+2)-3\log_2A_D\bigr)+5L\ \ge\ 2D+2 .
+\tag{FEAS}
+\]
+
+Minimising the pinned word length \(W=m(D+1)+L\) subject to (FEAS) gives the
+word cost of a THEOREM-H witness at \(V=3D-3\). For every \(D\le10\) the
+optimum is \(m=3,L=0\) and
+\[
+W=3(D+1)=V+6 .
+\]
+This meets THEOREM FC's placement law
+\(\Delta(w)\ge3D(V)+3\ge V+6\) on
+[[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
+**exactly**, and the reason is an identity rather than a coincidence: FC's
+\(D(V)=\min\{d:3d-2>V\}=\lfloor(V+5)/3\rfloor\) equals \(D\) at \(V=3D-3\), so
+\(3D(V)+3\) is the same expression as \(m(D+1)\) at \(m=3\) — both count three
+consecutive depth-\(D\) anchors with unit gaps. Since FC's figure is a
+*necessary* placement floor and \(W\) is a *sufficient* word, the content is
+that **THEOREM H's word cost is optimal against the known floor for every
+\(V\le27\)**. Past \(D=10\) it exceeds the floor by the forced tail
+\(\lceil(1.265D-13)/5\rceil\), and the slope rises from FC's \(1.0\) to a
+measured \(1.076\) bits of pinned word per unit \(V\) — still below the
+\(\approx1.5\) bits/\(V\) figure on
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/_index|whole_history_weld_escape]].
+
+**What the certificate does not reach.** (HC2) forces the exit value's odd part
+below \(2^{(R_2+2+2L)/3}\), whereas a witness whose chain sits at \(h\approx\beta\)
+has an exit value larger than its own seed, because the chain's \(mD\) odd steps
+each multiply \(x+1\) by \(3/2\). Measured on the filed frontier, (HC2) misses
+by \(164,176,169\) and \(280\) bits at \(n_{24},n_{25},n_{26},n_{27}\)
+respectively. Exhaustively over seeds \(1\le n\le4\times10^6\), **no** integer
+satisfies all of THEOREM H's hypotheses with \(h\ge\beta\): among the \(9\,462\)
+post-tape designed chains with \(m\ge3,L\ge1\) below \(1.2\times10^6\), (HC2)
+fires on \(14\) and the earlier-history guard holds on \(20\), never both. So
+THEOREM H's present contribution is the reduction — the no-hijack half of the
+pivot link becomes one integer comparison read at the chain's start clock — and
+**not** a witness; exhibiting one orbit on which it fires is open, and is the
+concrete next instance to hunt. In the generic cylinder model the residual
+demand's raw expected count is \(2^{\beta-W}\) per pool of \(\beta\)-bit seeds
+(the pinned word costs \(2^{-W}\)), multiplied by the unproved earlier-guard
+survival fraction — a heuristic counting law only (L600 informs it, tier 0,
+load-bearing where cited); any cover-and-exclude instrument aimed at this
+non-emptiness is priced first by the cover-pricing kill test of the
+approach-vetting page.
+
+**Relation to THEOREM FC.** FC is a complete finite certificate language: it
+displays every needed finite suffix record and clearance attainer and seals the
+unseen suffix with a potential endpoint, and it is an iff. THEOREM H is neither
+a replacement nor a second completeness theorem; it is a specialised analytic
+compression on the designed-chain class that replaces FC's displayed seal with
+one integer comparison on one value, and takes its clearances from THEOREM A's
+exact recursion rather than from crossing bookkeeping. It remains only
+sufficient, and it still requires an inhabited post-tape cylinder and the
+earlier-history guard — which is where FC's \(V+6\) law and (FEAS) meet.
+
+**Fences.** THEOREM H says nothing about which seeds realize the chain past
+their own bitlength: the tape inequality is untouched, and by the paragraph
+above the certificate does not currently supply any post-tape instance. No
+uniform-in-\(V\) statement, no positive density, no divergence claim. C1-c on
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system]]
+remains open: (HC2) discharges only the future no-hijack test for the two
+displayed anchors when it fires, and supplies neither a \(V\)-uniform source,
+nor a representative satisfying (HC2), nor prior history.
+
+**Verification.** `evidence/util/descent_tail.py` (standard library, exact
+integers) checks LEMMA Γ on 60,000 consecutive orbit edges; LEMMA B in the
+integer form \(2^{D_3(x)}\le(x+1)^3\) on \(1\le x\le20\,000\); (BT) and the
+exact tail identity \(H=\max(0,D_3(x_e/2^L)-2L)\) on all
+8,191 pairs \((x_e,L)\) with \(x_e\) even at most 8192 and \(1\le L\le v_2(x_e)\);
+the \(x_e=2,L=1\) refutation of the naive five-per-letter form; the odd-part
+rewrite on 12,285 cases; THEOREM A's depths, clearances and pd flags against 80
+2-adically realized cylinders, with (HC2) and (HC2-h) fired and their
+conclusions measured; (FEAS) against the certificate's actual firing table over
+\(D\le40\), \(m\le9\), \(L\le24\); and the four filed witnesses' (HC2) misses.
+Run `python3 evidence/util/descent_tail.py`; every printed row must read
+`PASS` and the last line must read `OVERALL: PASS`.
+
 ## Exact finite frontier
 
 Exact shortcut-\(T\) iteration gives

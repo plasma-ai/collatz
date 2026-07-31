@@ -63,22 +63,37 @@ cofinality clause; nothing here is a divergence statement or H1 progress.
    consumed by one monotone functional. Worst-case closure lag
    τ* = [3(log2(z+1) − D) − 4(D+1)]/(5 − 3·L3) ≈ 12.24·(log2 z − D)
    (candidate proof; measured actual closures ≈ 1.15·log2 z).
-2. **The descent tail.** Append 0^L to the designed word
-   w_d = 0·(1^D 0)^m·0^L with 5L > 3X_0 − 7D − 1 (X_0 = log2 of the
-   window-end value + 1): during the tail Γ falls ≥ 5 per letter, so the
-   ceiling kills the entire future INSIDE the word — every designed
-   anchor A_1..A_{m−1} is pd and every earlier pd flag and clearance is
-   word-decided, unconditionally (candidate proof; the one-page
-   pd/Q-word-decidability writeup is the route's first proof obligation —
-   the PD HALF is discharged at candidate rung by the pd decision
-   horizon section below (3.17); the Q half stays owed).
-   The no-hijack condition of post_tape_entry_theorem COROLLARY C is
-   thereby not a second open problem: options (a) and (c) of that lead's
-   localization merge into the single statement below. Feasibility:
-   L ≈ (3/5)X_0, demand J = 1 + m(D+1) + L ≤ N_0 − 1 gives N_0 linear in
-   the demand (≈ 2.5·m(D+1) height-conditioned).
+2. **The descent tail (corrected exact law).** Append 0^L to the
+   designed word w_d = 0·(1^D 0)^m·0^L. The naive reading "during the
+   tail Γ falls ≥ 5 per letter" is FALSE — refuted at x_e = 2, L = 1,
+   where D3(2) = 1 against a predicted 0: an even step sends x + 1 to
+   (x + 2)/2, not (x + 1)/2. The corrected law is LEMMA B-tail on
+   [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]:
+   H = D3(x_e) ≤ max(0, 3·log2(x_e + 2^L) − 5L), and against the odd
+   part y = x_e/2^L the tail buys exactly 2 bits per letter, never 5.
+   What survives, exactly (THEOREM H there): (HC2)
+   (x_e + 2^L)^3 ≤ 2^{R2+2+5L} with R2 = 5D + (m−2)(2D+2) makes the
+   FIRST TWO designed anchors pd with clearance ≥ 3D−2 (the all-anchor
+   form needs the exponent 7D+4+5L) — never "every designed anchor" at
+   the R2 threshold, and earlier pd flags and clearances are NOT
+   word-decided: the earlier-history guard stays a separate hypothesis
+   (C1-c on
+   [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system]]
+   remains open). Feasibility at the depth-minimal start value:
+   m((2D+2) − 3·log2 A_D) + 5L ≥ 2D+2 with A_D = (3^D+1)/2^{D+1}
+   (FEAS there); the minimal pinned word is W = m(D+1) + L = V+6 at
+   every D ≤ 10.
+   The route's first proof obligation (the one-page
+   pd/Q-word-decidability writeup) therefore splits by quantifier: the
+   DESIGN-UNIFORM reading — all anchors and all earlier flags decided
+   from the word alone at the R2 threshold — is dead per THEOREM H
+   above, while the SITE-LOCAL pd half stays discharged at candidate
+   rung by the pd decision horizon section below (3.17): each integer
+   site's pd-ness individually is decided inside an H-budgeted window
+   `< 12.24·log₂H`, a per-site decision procedure that neither asserts
+   nor needs word-uniformity. The Q half stays owed in both readings.
 3. **STATEMENT F (the fused link, the route's target).** For every V ≥ 1
-   there are D = O(V), m = 3, N_0 = O(V), L per the inequality, and an
+   there are D = O(V), m = 3, N_0 = O(V), L and exit value per (HC2), and an
    odd n < 2^{N_0} whose continuation word at clock N_0 is 0(1^D 0)^m 0^L
    with every prefix pd anchor compliant at V. Any such n carries ≥ 2
    post-tape compliant pd anchors — the repair — with no-hijack
@@ -166,12 +181,16 @@ must be tested against realization).
 The descent-tail proposal turns the no-hijack event into a statement
 about the word: after the designed block \((1^D0)^3\), append a tail of
 \(L\) even letters and use the unconditional ceiling to force the
-designed anchor to stay pd.  The implication is real and the ceiling is
-the one filed on
+designed anchor to stay pd.  The ceiling is real and is the one filed on
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
 (W1): the potential \(\Gamma_k=3\log_2(x_k+1)-2k\) strictly decreases —
-an odd step moves it by \(3\log_23-5<0\), an even step by
-\(1-3\log_23<0\) — so \(D_3(x)\le3\log_2(x+1)\) everywhere.
+an odd step moves it by exactly \(3\log_23-5<0\), an even step by
+\(3\log_2\frac{x+2}{2x+2}-2<0\) — so \(D_3(x)\le3\log_2(x+1)\)
+everywhere.  The naive per-letter reading of the tail is false (the
+corrected LEMMA B-tail in Reduction item 2 above carries the exact law);
+the obstruction below prices the device's address cost and survives the
+correction unchanged, since it only lower-bounds the ceiling
+contribution.
 
 Write \(X_0=\log_2(x_{e_1}+1)\) at the designed anchor's even exit.  An
 odd step multiplies \(x+1\) by exactly \(3/2\) and an even step sends
@@ -235,6 +254,45 @@ occurs; carrier-specific (the obstruction uses the Mersenne address
 book's pricing — another family with cheaper post-tape word realization
 would need the computation redone); no divergence statement, no H1
 progress, L527 untouched, the TENDING horn untouched.
+
+## The rigid terminal chain is priced out (failed approach, named obstruction)
+
+A second construction ansatz forces the whole word to terminate:
+\((1^D0)^B0^L\to1\), so the seed is determined by exact affine algebra
+rather than searched.  In \(u=x+1\) coordinates one depth-\(D\) block is
+\(u\mapsto(au+b)/c\) with \(a=3^D,b=2^D,c=2^{D+1}\), \(B\) blocks give
+\(u_B=(a^Bu_0+bS_B)/c^B\) with \(S_B=\sum_{t<B}a^{B-1-t}c^t\), and a tail
+landing on \(x=1\) means \(u_B=2^L+1\); solving,
+\[
+u_0=\frac{c^B(2^L+1)-bS_B}{a^B},\qquad n=u_0-1,
+\]
+and integrality is exactly the congruence
+\[
+2^L\equiv bc^{-B}S_B-1\pmod{3^{DB}} .
+\]
+Since \(2\) is a primitive root modulo every \(3^k\), \(L\) lies in ONE
+residue class modulo \(2\cdot3^{DB-1}\) — the tail length is not a free
+parameter but a single address in an exponentially large modulus, while
+the tape bound \(n<2^h\) caps the admissible window of \(L\)-values
+linearly in \(DB\).  The window-to-modulus ratio
+\(\sim DB\cdot3^{-(DB-1)}\) vanishes so fast that the expected number of
+hits over the entire scanned range is far below one, and no extension of
+the ansatz can escape the ratio — the construction is priced out, not
+merely unfound.  An exact scan (positive fixture and divisibility
+mutation included) over \(2\le D\le10\), \(4\le B\le60\), \(m=3\) checks
+144,571 triples to the exact real-valued tape boundary: zero instances.
+
+```sh
+timeout 900 python3 evidence/terminal_chain_scan.py
+```
+
+The congruence is exact algebra (candidate proof, tier 0); the pricing
+is a prose judgment riding an exact window/modulus computation, not a
+theorem.  Reopening condition: a family with \(u_0\) NOT determined by
+the full word — i.e. a terminal ansatz with residual freedom (partial
+tails, non-terminal welds) — is outside this kill; only the rigid
+fully-terminated word is priced out.  No claim of pivot nonexistence is
+made or implied.
 
 ## The open statement, instruments, and first probe
 
@@ -502,9 +560,12 @@ any spawn.
 otherwise.** This is the general, exact-integer form of the ceiling
 kill's closure-lag clause, and it discharges this route's named first
 proof obligation ("the one-page pd/Q-word-decidability writeup") for the
-pd half, at every integer site; the designed-word case follows a
-fortiori (its `0^L` tail drops the score ceiling ≥ 5 per letter,
-closing the horizon inside the word).
+pd half in its SITE-LOCAL form only: each integer site's pd-ness is
+decided per-site, inside the window below. No designed-word a-fortiori
+is claimed — the naive "`0^L` tail drops the score ceiling ≥ 5 per
+letter" reading is refuted (Reduction item 2; the corrected tail law is
+LEMMA B-tail on rooted_growth_certificate), and the lemma stands on the
+kernel clock alone, never on that law.
 
 **LEMMA (pd decision horizon).** Let `y ≥ 1` be an integer,
 `y + 1 = 2^L H` with `H` odd. If `k ≥ 1` and
