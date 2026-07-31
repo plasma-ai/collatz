@@ -72,19 +72,182 @@ For lot 4 the rooted frozen paths read were:
 - `math/lemmas.md`, plus the adjacent page’s cited `mixed_rung.md` carrier
   located in the same frozen tree for dependency classification.
 
-The sanctioned live read was limited to L119, L328, and L372 in
-`main.collatz.g0:math/lemmas.md`. Lots 5–6 remain pending and have not been
-adjudicated.
+For lot 5 the rooted frozen paths read were:
+
+- the complete 20-file tree
+  `math/g0_cycles/L618_depth_m_collapse_identity/`, including
+  `size_law_addendum.md`, the claim/proof/author-evidence/adopted-keeper
+  context, and all five files under `evidence/size_law_135/`;
+- `.fractal/main.collatz.g0.verify_de_pool5/report/report.md`, lot 6, as the
+  frozen repair license and survivor record;
+- `wiki/nodes/verify.md`, as the frozen report contract; and
+- `math/lemmas.md`.
+
+For lot 6 the rooted frozen paths read were:
+
+- `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse.md`;
+- the complete five-file evidence tree beside it,
+  `evidence/carry_collapse/{_index.md,main.py,profile.json,profile_B.json,resolution_addendum.py}`;
+- the full-modulus lead
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index.md`,
+  including its named profile-checker debt;
+- the corner-window door `_index.md`, `wiki/nodes/verify.md`, and
+  `math/lemmas.md`.
+
+All six lots are adjudicated below. Across the docket, sanctioned live reads
+were limited to the per-lot dependency reads of
+`main.collatz.g0:math/lemmas.md` and, for lot 1 only, the L2 and L3 claim pages
+named above. No live surface replaced a frozen lot artifact.
+
+## Verdicts and repair shapes (docket summary)
+
+### Lot 1 — unconditional corner m-floor lead
+
+**Verdict: refuted-as-stated.** The corrected \(m\ge92\) computation and the
+saturation obstruction to \(m\ge93\) survived. The deciding surfaces are the
+false inequality \(\log_2(1+2^{-73})<2^{-73}\), omission of positive
+recurrence slack from the displayed climb cap without an absorption lemma,
+and the reversed lower-bound logic in the “bare floor” \(m=91\) label.
+
+**Repair shapes:** use a valid logarithm bound; carry
+\(\operatorname{cap}_{\varepsilon}\) through the proof while reserving the
+smaller cap only where conservative; relabel the bare-floor row and point the
+exclusion to the full scan; and couple slack and bound-direction mutations to
+the exit gate. Preserved harness: `harness/lot1_corner_m_floor/run.sh`, with
+five planted controls. Run from the worktree root:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot1_corner_m_floor/run.sh
+```
+
+### Lot 2 — L587 repaired-dossier regrade
+
+**Verdict: refuted-as-stated.** The single-seam divisibility exclusion, the
+index-preserving magnitude-two rerun, and the honest Decimal docstring
+survived. The keeper index nevertheless calls a historical 922-row scan the
+“current warrant” while its script reads no current page bytes, and the card's
+exact-through-\(j=22\) sentence has no matching engine.
+
+**Repair shapes:** make the keeper explicitly historical and pin-scoped, add
+a page-coupled current-repair leg, and delete/qualify the \(j=22\) sentence or
+preserve an exact supporting engine; retain the two successful repairs.
+Preserved harness: `harness/lot2_l587_regrade/run.sh`, with six planted
+controls. Run:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot2_l587_regrade/run.sh
+```
+
+### Lot 3 — L588 repaired-dossier regrade
+
+**Verdict: refuted-as-stated.** The repaired word-faithfulness mathematics,
+the four-control count, and the bounded word engines survived. The adopted
+README still calls \(x=1\) a counterexample to the now-qualified current card;
+the licensed current-statement first-descent leg was never added; and the
+\(j=123\) caps-family wall is overstated as universal residue necessity.
+
+**Repair shapes:** relabel the \(x=1\) leg as historical boundary regression;
+add a page-coupled current qualifier/first-descent leg; narrow the \(j=123\)
+sentence to the proved cap family; retain the control-count and mathematical
+engines. Preserved harness: `harness/lot3_l588_regrade/run.sh`, with six
+planted controls. Run:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot3_l588_regrade/run.sh
+```
+
+### Lot 4 — m=2 kill and adjacent-cluster re-scope
+
+**Verdict: refuted-as-stated.** The two-block contradiction and the expressly
+width-three (\(k=2\)) adjacent-cluster computation, including the two-way exit
+gate, survived. The m=2 prose confuses largest start with largest valuation;
+the first wider witness row splices \(j=7\) values into \(j=8\); present-tense
+frontmatter/prose/code still claim arbitrary-width verbatim transport; and the
+proof delegates a load-bearing step to the ungraded `mixed_rung.md` candidate.
+
+**Repair shapes:** say “largest valuation”; restore one internally consistent
+wider witness; restrict transport surfaces to \(k=2\) while retaining only
+arbitrary-width coalescence; and inline the mixed-rung step or first obtain an
+admissible grade for it. Preserved harness:
+`harness/lot4_m2_adjacent_rescope/run.sh`, with six planted controls. Run:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot4_m2_adjacent_rescope/run.sh
+```
+
+### Lot 5 — repaired L618 size-law addendum
+
+**Verdict: refuted-as-stated.** The two-sided size law, rescaled law,
+valuation/base statements, all 135 exact rows, manifest, backend receipt, and
+planted-exception exit survived. The F-cap still quantifies undefined
+configurations and \(m2,m3\); the proof explicitly consumes the inadmissibly
+graded L618(ii) row; and “default reproduces the artifact” is false
+byte-for-byte because `elapsed_seconds` is volatile. The displayed `O(3)` is
+also not a hard three-bit certificate.
+
+**Repair shapes:** define and prove or remove the F-cap inventory; derive the
+matching expansion locally or wait for an admissible L618 grade; canonicalize
+the receipt or state a tested normalization; and replace `O(3)` by a proved
+hard error or honest \(O(1)\). Preserved harness:
+`harness/lot5_l618_size_law/run.sh`, with six planted controls. Run:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot5_l618_size_law/run.sh
+```
+
+### Lot 6 — carry-collapse wall package
+
+**Verdict: refuted-as-stated.** The collapse and bilinear identities,
+2-adic decoder, fixed-unit coupling, one-sided kill direction,
+\(\Delta>2^{A-74}\), entropy/count margin, terminal exhibit, and two-profile
+pricing survived. Deciding surfaces are the undocumented `[:900]` cap omitting
+2,722,322 advertised factor pairs; false \(c^*\) maximality because \(c^*+1\)
+still satisfies the actual size inequality; a degree-only polynomial
+corollary missing its magnitude premise; the false universal cylinder iff at
+\(M=R=2\); a five-versus-four control inventory plus nonexistent rerun
+filename; and an untested all-equalities classification with an explicit
+\(q=5\) endpoint-product counter-instance.
+
+**Repair shapes:** remove/scope the factor cap; narrow and rename the exponent
+claim/control; restore coefficient and term-inventory magnitude bounds; weaken
+the cylinder iff to a sufficient condition with endpoint conventions; correct
+the control count and filename; and define plus test the equality
+classification or remove it. Preserved harness:
+`harness/lot6_carry_collapse_wall/run.sh`, with six planted controls. Run:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot6_carry_collapse_wall/run.sh
+```
+
+### Named debts and wrap checks
+
+- The full-modulus lead records the absence of a standalone checker for the
+  lot-6 witness profiles. The package also leaves the normalization of its
+  printed minimum-R1-margin numerator undefined. This audit independently
+  checked the semantic profile inequalities and did not use either absence as
+  a new verdict witness.
+- The deployed PREPARE profile names ancestor `f5846e4a…` while the mission
+  pins `5204a79c…`; the mission pin governed. The deployed EXECUTE charge names
+  the old `verify_corner_pool4` seed; canonical containment to this
+  `verify_pool8` seed governed and the old seed was untouched.
+- The 91.7 radio-first listing mistakenly repeated `--json --body` instead of
+  staying metadata-only, passively re-exposing the same procedural parent
+  acknowledgement for a second time. The row remained unread, supplied no
+  artifact or proof fact, and was unused in every verdict. This process lapse
+  is disclosed rather than treated as a mathematical witness.
+- Every lot body records a final fresh harness run with its planted controls.
+  The wrap adds only a six-script parse check and the full steward gate; no
+  staged-but-unrun check remains.
 
 ## Independence
 
 - **Subscriptions:** `fractal radio subs` printed only
   `sub_id,node,target,channel,created_at`: zero rows at first PLAN and again
   at the lot-3 verdict check. No subscription was added.
-- **Inbox:** the first check printed `0 unread (0 total)` and `[]`; the
+- **Inbox through lot 3:** the first check printed `0 unread (0 total)` and `[]`; the
   verdict-filing check `fractal radio messages --all --json --body` printed
   `[]`. The lot-3 passive `--all --json` listing also printed `[]`. There were
-  no arrival UUIDs. The inbox remained sealed.
+  no arrival UUIDs at those checks. The inbox remained sealed.
 - **Committed-clean/no-merge condition:** the second PREPARE began from a
   committed-clean worktree at node commit `0ff6bf43`. At the lot-2 verdict
   check, `git status --short --branch` printed only changes under
@@ -122,9 +285,10 @@ adjudicated.
   active plan and actual node identity name `verify_pool8`. Under the canonical
   containment rule, every write stayed inside
   `.fractal/main.collatz.g0.verify_pool8/`; the old seed was untouched.
-- **No integration:** no merge, checkout, pull, or upstream artifact read
-  occurred. The sole live read was the sanctioned dependency command
-  `git show main.collatz.g0:math/lemmas.md`.
+- **No integration:** no merge, checkout, or pull occurred. Live upstream
+  reads were limited to the per-lot sanctioned dependency command
+  `git show main.collatz.g0:math/lemmas.md` and the lot-1 L2/L3 claim-page
+  reads named in the header; no live artifact replaced frozen lot bytes.
 - **Process containment:** the final process census for the lot-2 harness and
   extraction paths printed `none`; no launched computation remained alive.
   The corresponding lot-3 census also printed `none`.
@@ -155,6 +319,48 @@ adjudicated.
   remained empty, and the merge base remained exactly `5204a79c…`. The final
   census over the author probe, disjoint engine, planted-exception probe, and
   lot-5 scratch printed `none`.
+- **Lot-6 continuation of the blind:** the execute-start listing was
+  metadata-only and showed only UUID `28612D68`, priority 3, still unread;
+  `fractal radio subs --json` printed `[]`. The page, complete evidence tree,
+  full-modulus context, corner-window index, frozen ledger, and frozen verify
+  charter were extracted from `5204a79c…` into
+  `tmp/execute/frozen_91_6/`; the ten-file inventory, line counts, and hashes
+  were printed before either engine ran. No subscription was added and no
+  message was opened or sent.
+- **Lot-6 committed-byte/process containment:** the final dirty-path filter
+  showed only this node's report, memory, harness, and plan; the merge base was
+  exactly `5204a79c…`, the merge log was empty, and subscriptions were `[]`.
+  The final census over lot-6 harness/extraction patterns printed `none`.
+- **Iteration-6 PREPARE fence:** committed-clean; `MERGE_HEAD` absent; no merge
+  commit after the parent; merge base exactly `5204a79c…`; both seed and
+  artifact pins resolved; subscriptions zero. The sole arrival was logged
+  unread as UUID `28612D68`, priority 3, not a KILL/STOP; the earlier passive
+  body exposure is disclosed in the lot-5 row above.
+- **Iteration-7 PREPARE fence:** the same clean/no-merge/base/pin/subscription
+  checks passed. The same UUID was the only arrival and remained unread; there
+  were no new arrivals.
+- **91.7 execute-start radio disclosure:** the required radio-first passive
+  listing used `--json --body` rather than metadata-only output and therefore
+  re-exposed UUID `28612D68`'s already-known procedural body. This was the
+  second passive exposure. It wrote no read receipt, changed no instruction,
+  and supplied no mathematical or artifact information; the lapse is recorded
+  in `tmp/execute/RECORD.md` and was not used in the wrap.
+- **Verdict-time fence (91.7):** the fresh transcript
+  `tmp/execute/fence_91.7.log` prints outside-node dirty paths `none`,
+  `MERGE_HEAD=none`, no merge commits after the parent, literal merge base
+  `5204a79cc259b282121763f233f2bc7486dde708`, pin type `commit`,
+  subscriptions `[]`, and a metadata-only default-unread listing containing
+  exactly UUID `28612D68` with no body field. It ends `FENCE_RESULT PASS`.
+- **End-to-end attestation:** the isolation fence held across all seven
+  iterations. No merge, checkout, pull, or push occurred; no live upstream
+  read occurred beyond the per-lot sanctioned ledger dependency reads and the
+  lot-1 L2/L3 page reads named above. Subscriptions stayed empty and the sole
+  inbox arrival remained unread. Its procedural body was nonetheless
+  passively exposed twice (at the lot-5 and 91.7 execute starts), a fully
+  disclosed metadata-discipline lapse; neither exposure supplied evidence or
+  entered any verdict. Every docket lot was read from committed bytes
+  extracted by `git archive 5204a79c…`; all writes stayed under
+  `.fractal/main.collatz.g0.verify_pool8/`.
 
 ## Lot 1(a) — Restatement
 

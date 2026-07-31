@@ -9,10 +9,10 @@ updated: 2026-07-31T07:15:58Z
 
 # state
 
-All six pooled-verification lots are filed. The docket pointer is **WRAP**:
-assemble the independence section, run the full node gate from committed
-bytes, file the completion radio, and do not reopen a lot absent a concrete
-audit finding.
+All six pooled-verification lots are filed. The docket pointer is
+**COMPLETE**: the self-standing report is finalized, the full steward gate is
+green, and the completion radio is drafted for the authorized COMMIT step.
+Do not reopen a lot absent a concrete audit finding.
 
 Lot 1 is filed **refuted-as-stated** in `report/report.md`: its corrected
 \(m\ge92\) computation survived, but the pinned proof falsely states

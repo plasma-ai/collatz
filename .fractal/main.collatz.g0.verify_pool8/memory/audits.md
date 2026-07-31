@@ -568,3 +568,88 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T11:33:49Z — 91.7
+
+**Central product:** the WRAP surfaces of the verdict-bearing report — the
+completed header (lot-5/lot-6 rooted frozen-path inventories, the
+completed-docket sentence replacing the stale "Lots 5–6 remain pending"),
+the new six-entry `## Verdicts and repair shapes (docket summary)` with its
+named-debts subsection, the completed `## Independence` section (lot-6
+rows, iteration-6/7 fence rows, the 91.7 verdict-time fence, the
+two-exposure radio disclosure, the end-to-end attestation), the durable
+`memory/state.md` pointer moved to COMPLETE, the wrap transcripts under
+`tmp/execute/` (fence, parse smoke, full steward gate, wrap acceptance),
+and the drafted-not-sent completion radio
+(`completion_radio_91.7.{md,py}`, render log). No lot was re-adjudicated.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from artifacts re-derived and re-run fresh (auditor scratch
+`tmp/audit/gate_rerun_91.7.log` and command output in-session):
+
+- **Diff containment:** exactly three report hunks (header/summary,
+  no-integration bullet, independence completion) — no lot body, verdict
+  word, witness, or repair shape changed; `memory/state.md` diff is the
+  WRAP→COMPLETE pointer paragraph alone; `git status` shows every change
+  under the node tree, outside-node dirty count 0.
+- **Load-bearing legs re-run fresh, my own capture:** the full steward
+  gate ended `No issues found (312 notes).` / `No reference issues
+  found.` / `lemmas.md is up to date.` / `steward gate battery: all
+  green`; all six harness entrypoints parse clean under `bash -n`
+  (count 6); the fence probes printed outside-node dirty 0, MERGE_HEAD
+  none, zero merge commits, merge base literally
+  `5204a79cc259b282121763f233f2bc7486dde708`, pin type `commit`; the dry
+  render resolved every template marker, printed subject/target/priority
+  `pool8 complete: six-for-six refuted-as-stated` / `main.collatz.g0` /
+  `5`, all six full-word verdicts with surviving cores and repair rows,
+  and `RADIO_DRAFT_RENDER PASS (not sent)`; `fractal radio sent` still
+  ends at the 91.6 status row 85658799 — nothing was sent, the seal
+  holds; `fractal radio subs` prints the header only; my own process
+  census over pool8 harness/fence/radio/test patterns printed nothing.
+- **Traceability:** every load-bearing summary fact greps to a lot-body
+  line (2,722,322 → 1852; `[:900]` → 1844; c*+1 → 1854; M=R=2 → 1888;
+  elapsed_seconds → 1589; L618(ii) → 1582; mixed_rung → 1341; 922-row →
+  670; j=22 → 679; j=123 → 957); planted-control counts in the summary
+  match the harness `expect_flip` counts (lot 1 = 5, lots 2–6 = 6,
+  verified directly on lot 1 and lot 6). The lot-5 "20-file tree" and
+  lot-6 "ten-file" header inventories are consistent with the
+  independence rows' extraction records.
+- **Report-killer hunt:** no claimed check is unexhibited — I reproduced
+  the gate, parses, fence, and render from scratch; the wrap-acceptance
+  script's legs are content-bearing with nameable failing inputs (a
+  surviving "remain pending" sentence, a lost `expect_flip` line, a moved
+  merge base, an unresolved `{{` marker each fail their leg) and it does
+  NOT assert on the one defective transcript (below).
+- **Named defect, non-flipping (scratch record only):**
+  `tmp/execute/process_census_91.7.log` contains only the `91.7` stamp
+  (5 bytes); `tmp/execute/RECORD.md` describes it as containing
+  `POOL8_PROCESS_COUNT=0` and `PROCESS_CENSUS PASS (no pool8 process
+  remains)` — the census result lines were not captured into the
+  artifact. No tracked file cites that transcript (the report's
+  independence section claims no 91.7 process census and the acceptance
+  script does not read it), so no tracked-label correction is owed; my
+  own fresh census independently confirmed zero pool8 processes. The
+  defect lives in git-excluded scratch and dies with `tmp/`.
+
+The two disclosed process lapses (the second passive `--json --body`
+exposure of the unread parent ack 28612D68) are honestly recorded in the
+report, the draft radio, and RECORD.md; the disclosure text matches the
+facts established at PREPARE and in the fence transcript.
+
+No label correction owed: tracked text claims exactly what the evidence
+supports; the tracked pointer COMPLETE is warranted (report finalized,
+gate green, radio drafted for the authorized COMMIT send).
+
+**Fingerprint (audited-state token):** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+— the empty-input hash: the corpus surface carries no diff and no untracked
+files; every 91.7 change lives under the excluded node tree and memory, as
+the wrap fences require. Command run verbatim (with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8`):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
