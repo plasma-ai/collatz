@@ -1704,3 +1704,93 @@ rows above; probe 1's design is superseded in part by the sharper
 clearance-conditioned push-out spec (znumber_calibration_pushout).
 20.11 probe queue: push-out window statistics, de Weger lattices, AFS
 ÷2 edit profiles.
+
+## Reconciliation (93.1 PREPARE — RE-ARMED per F5121707; docket #8 intake absorbed)
+
+Continue-mode restart: operator re-armed the node (config `max_cost`
+$725 fresh-run cap, reserve $85; lifetime authorization ≈$2,896 per
+the parent's F5121707). Parent merge "Already up to date" (pre-merge
+`e6e716c97e3209555d72c6f60f56fc581b775539`); the docket #8 /
+verify_demand_cluster intake (3b23dfc2) arrived via the continue-time
+merge 9bbaf69e AFTER the 19.17 wind-down, so this PREPARE absorbs it.
+No math/wiki/helm/lean changes since the 19.15 COMMIT (766273cb is an
+ancestor; path-scoped diff empty) — docket #8 verdicts live only in
+the verifier's report; the parent grades them at 3.13 MANAGE, and its
+corpus repairs have NOT yet landed on the merged branch. Inbox: one
+P7 row F5121707 (the re-arm + 20.11 priorities), body consumed at
+PREPARE, ack owed at SYNC. Additive marks (originals stand as
+graded):
+
+- **t_growth_obstruction_a**: 93.1 mark — **STRUCK by parent ruling**
+  (F5121707: 8th deferral, content unrecoverable on any durable
+  surface; the deferral record is the obituary, do not restate). The
+  20.9/20.10 restate-or-strike contingency resolves as STRIKE; the
+  row leaves every future queue.
+- **deficit_ceiling_reformulation (20.7, worth-a-node)**: 93.1 mark —
+  CONSUMED: the parent's 3.13 grading ADOPTED it as the whole-kill
+  route of record, with the 20.8 digest's E3′(ii)-R re-aim honored
+  (F5121707). CAUTION: docket #8's THMQ leg falls as filed (theorem Q
+  on the strip witness) — the row's 19.15 "read theorem Q beside it"
+  ground note now points at a refuted-as-stated card; read the
+  parent's repair before any E1-leg pose.
+- **e3ii_repaired_grammar (20.8, worth-a-node)**: 93.1 mark —
+  CONSUMED: the re-aim warning to the parent was honored in the 3.13
+  grading (F5121707).
+- **band_return_seed_floors (20.8, worth-a-node) + acceptance mark**:
+  93.1 mark — CONSUMED: adopted by the parent and staged as docket #9
+  (F5121707; the posed adversarial audit becomes the owner's staged
+  verify). CAUTION: docket #8's s2 leg refutes L614 as stated; the
+  row cites L614 in negative scope only ("words untouched"), so the
+  pose survives, but re-verify against the repaired card before
+  consumer spend.
+- **q_agg_stratified (20.8, regraded 20.9)**: 93.1 mark — DS1 noted
+  by the parent (F5121707); no further consumer action visible yet.
+- **01_lift_bit_evolution_law (20.10, not-surveyed)**: 93.1 mark —
+  TARGET MOVED: the lift-bit evolution law LANDED in the parent's pen
+  (`leads/lift_bit_law_of_record`, per F5121707 — not yet on the
+  merged branch; the radio text is the only spec available). The
+  re-pose re-aims at the residual lane
+  **clearance_carry_digit_correlation** (printed art coupling a
+  past-facing carry/coset state to a future-tail condition —
+  Mauduit–Rivat-adjacent but grammar-conditioned; walled faces =
+  finite-window and size-only forms). Debt discharged by the 20.11
+  survey, priority (b).
+- **04_strip_residual_class (20.10, not-surveyed)**: 93.1 mark —
+  re-pose licensed as named (F5121707 priority (b)); the claim-sized
+  open p_w = 2^{o(K)} + margin ⟹ (F)? stands unattacked.
+- **coefficient_absorption_ak_retrieval (20.10, worth-a-node)**: 93.1
+  mark — ELEVATED: F5121707 priority (c) orders the day-sized
+  Amou–Katsurada JNT 77/104 retrieval this iteration (the merged
+  Hermite–Padé lane: escape strip 1≤h, h/c≤θ* +
+  pade_threshold_below_log2_3).
+- **print_docket_verdict (20.10, worth-a-note)**: 93.1 mark —
+  consumption extended: F5121707 priority (a), BINDING, orders a NEW
+  outward literature docket for the parent's 3.13 wave (the VW-based
+  theta kills: constant-gap + growing-gap corridor at modulus
+  3^c/2^(c+h), first two-value instance; the block-height/LOCK
+  criterion; the lift-bit digit laws η_N = (α_N + ω_N) mod 2 +
+  grammar-window cosets) on the same six-axis discipline as the
+  settled W2/W3 docket; the parent's mints
+  (lift_bit_law_of_record / surplus_demand_law / ramp extensions) all
+  gate on it.
+- **measure_psi_fourth_row (20.10, worth-a-note) +
+  demand_door_bar_sharpened (20.9, worth-a-note)**: 93.1 mark —
+  CAUTION: docket #8 refutes as stated the door bar's PSILOCK
+  evidence (psi_lock_on_real_orbits) and the descriptive_axis_wall
+  W1/W2 chain (C0CHAIN leg, additive-code-constant defect at the
+  displayed all-N inequalities); the Ψ-ledger/bar-clause citations in
+  both rows point at cards in the owner's repair scope — read the
+  repaired door before any consumer spend or fourth-row transcription.
+- **znumber_calibration_pushout (20.10, worth-a-note)**: 93.1 mark —
+  CAUTION: docket #8's s4 leg refutes clearance_conditioned_wall as
+  stated; the queued push-out probe extends that card's
+  clearance-conditioned baseline — re-read the repaired card before
+  the probe runs.
+- **theta_to_1_sag family rows (20.4–20.9)**: 93.1 mark — CAUTION:
+  docket #8's s3 leg refutes post_tape_entry_theorem as stated; the
+  standing post-tape/reset-cycle opt-in face rides a refuted card
+  until the owner's repair.
+- **Docket #8 survivals (ground note)**: the fidelity-transcription
+  leg and s1 (undercut_clearance_dictionary) SURVIVED refutation;
+  PROPW and THMACD fell (fleet-critical radios 6C27FD67/8591C46C/
+  5635BC27) — no scout row cites PROPW/THMACD load-bearing.
