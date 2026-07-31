@@ -369,3 +369,11 @@ Spawn ledger: none fired (as planned, §5). verify_wave5 active
 Next-wave note: 13F5D9E0's pooled second-cycle steward + the (xiii)/(xiv)
 candidates share the same gate — price ONE pooled docket at 5.19/5.20
 MANAGE when the wave5 verdicts land (4–6 claim economics).
+
+5.18 actuals recorded at COMMIT: REVIEW $14.23 (under band — the audit
+was a clean-win read; the battery moved to MANAGE), MANAGE $25.19 (vs $10
+priced — the overrun IS the REVIEW-boundary recovery: the 36-leg battery
+held in-turn plus sweep plus fingerprint; not census growth), COMMIT ~$8.
+Own-thread envelope ≈ $120 vs ~$100 priced — the divergence is the
+boundary incident, recorded in the census note; price MANAGE $10 still,
+and price the battery into whichever seat HOLDS it in-turn.
