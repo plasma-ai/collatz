@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T15:21:56Z
+updated: 2026-07-31T18:03:15Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -73,7 +73,9 @@ whole greedy band family) dies as an orbit word, fencing the corner's
 enemies to entropy-rich words. The once-owed leg is closed: the
 cubic ceiling O_c(N^3) is a candidate theorem (evidence
 e3_band_ceiling), so the stated band-family kill is a complete
-candidate-proof chain (tier 0 throughout).
+candidate-proof chain (tier 0 throughout); via L647 the killed
+class converts to anchor-coordinate currency (Phi_j -> infinity,
+and Z_j -> infinity at globally bounded depth).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
@@ -110,12 +112,14 @@ on convergent realizers. Reopening condition: a non-finitary,
 divergence-only family cut. The exact dictionary and the design
 rule survive as instruments.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, and the capital decision boundary it
-exposes. The exact fuel ledger separates strict depth-2 rides from
-nonexact 22 resets and welds M2 to a reload-work demand of 3(2p*-1);
-the two-rail capital coordinate then decides every hop of the all-odd
-game except one cell -- the depth-2 continuation at capital 2 -- and
-GAP B is exactly that cell. The banked pure-2 cylinders live in it.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
+seed-window transfer. The exact fuel ledger welds M2 to a reload-work
+demand; the two-rail capital coordinate decides every all-odd hop
+except the capital-2 depth-2 cell -- exactly GAP B. The (T6) identity
+reads that cell off the fixed 2-adic seed (b_N even iff the next
+gap-window digit is 1), (T8) prices the target (supp(nu) infinite, two
+window disjuncts), (T9) measures the seed cost of all-odd survival.
+GAP B stays open: bar clause 1 is unmet by everything here.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
@@ -161,7 +165,11 @@ the deposit-flow stratum frame is walled as framed (the deviation
 is prefix-local and its hugging stratum is empty off the
 near-critical face); the surviving levers are the mantissa RATE
 statement -- with explicit unrealized members by macro-series
-transcendence -- and the adelic sign-rigidity target.
+transcendence -- and the adelic sign-rigidity target, whose
+bounded-depth subface carries the DICT dictionary (the exact
+augmented-minimum shift t_j, welding the Phi- and Z-laws into one
+lever at bounded depth) with its digit-wise seed-window reading
+and the periodic-class t-certificate.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
