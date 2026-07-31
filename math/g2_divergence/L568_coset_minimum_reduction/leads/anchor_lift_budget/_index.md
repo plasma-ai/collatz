@@ -7,13 +7,15 @@ desc: |
   produces anchors with growing lifts and a moving-coefficient
   diagonal law no fixed-coefficient count sees.  Any composed
   window theorem must carry an anchor-lift budget as an explicit
-  hypothesis.  Design input for the window-demand owner, exact
+  hypothesis, in the exact floor/ceil pair form of the budget law
+  B(k,t) = ceil(2^t/(D_k D_{k-1})), boundary-attained at both
+  licensed rungs.  Design input for the window-demand owner, exact
   witnesses at both licensed rungs.  Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:30:00Z
-updated: 2026-07-31T09:30:00Z
+updated: 2026-07-31T13:10:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget
@@ -35,10 +37,28 @@ offset t* = A_k + A_{k-1} - 2, and this family is exact at both rungs
 where its licensing conditions hold on the recorded ladder:
 
 - (19,12): t* = 25, anchor value y* = 3279 (odd, 2y* < D, zone
-  distance 14), coefficient s = -4685, lift lambda = -361;
+  distance 14), coefficient s = -4685, lift lambda = -361 -- exactly
+  the ceil of the budget pair 360/361 at this rung;
 - (84,53): t* = 147 (rho = 134), y* a 73-bit odd value with 2y* < D,
-  72-bit coefficient, lift lambda = -10494, matching the exact scale
-  law |lambda| ~ 2^{t*}/(D_k D_{k-1}) (= 10493 at this rung).
+  72-bit coefficient, lift lambda = -10494 -- exactly the ceil of the
+  budget pair 10493/10494 at this rung.
+
+**The budget law, exact floor/ceil pair form.**  The demand quantifier
+is B(k, t) = ceil(2^t / (D_k D_{k-1})): Zone I and Zone II are its
+{B <= 1} and {B > 1} level sets, and the level-set reading is
+twin-safe.  Every recorded row divides with NONZERO remainder, so
+ceil = floor + 1 exactly.  The N5 family ATTAINS the ceil at both
+licensed rungs (361 and 10494 above) -- the budget is
+boundary-attained, not slack -- with t* +- 3 mutation controls
+bracketing it in ceil form: 46/361/2887 at (19,12) and
+1312/10494/83949 at (84,53).  The extension rows price the demand in
+ceil form at 12818 for (149,94) over (84,53), 3691 for (233,147) over
+(149,94), 117058 for (485,306) over (84,53), and 5604990 for
+(1054,665) over (485,306); N5 licensing at the extension rungs is NOT
+ESTABLISHED -- these are demand prices, never attainment witnesses.
+Any statement quoting these rows quotes the PAIR, never a bare floor:
+the recorded attainments sit at the ceil, and a floor-quoted budget
+silently under-prices the demand by exactly one lift everywhere.
 
 The lifts GROW along the ladder (|lambda| ~ q'q'/4 in the CF
 convergent's denominators), and the coefficient obeys the exact moving
@@ -58,8 +78,9 @@ windowed demand on this claim's ladder -- served from claim level,
 never adopted into the door.
 
 **What would sharpen it.**  (i) The N5 diagonal traced along the
-ladder to (1054,665): whether the lift law |lambda| ~ q'q'/4 holds at
-every licensed rung or breaks; (ii) whether the N5 anchor value is
+ladder to (1054,665): whether the family's licensing conditions hold
+at any extension rung, where the exact ceil-form demand prices above
+are already pinned; (ii) whether the N5 anchor value is
 systematically a chain head of the deep census (a five-minute exact
 check per rung with mutation control t* +- 3); (iii) a second
 corpus-internal family beyond N5 consuming the budget at a different

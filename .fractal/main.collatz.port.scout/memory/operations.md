@@ -150,31 +150,50 @@ and protect a >= $25 REVIEW tail; at width 5 (~$80 SURVEY) that does NOT
 fit $110 — either the filing pass moves to a grade-only follow-on
 iteration (the proven pattern) or the fan-out poll cadence gets leaner.
 
+## Filing-first iteration pricing (calibration point)
+
+A no-fan-out filing iteration (SURVEY verify-only + EXPERIMENT under a
+$12 hard cap + REVIEW authoring four corpus filings) runs well under
+the $110 iteration cap — the REVIEW seat comfortably carries four
+pages plus evidence adaptation plus ledger work when no fresh grading
+backlog competes for it. The proven cadence stands: heavy fan-out and
+heavy filing do not share an iteration.
+
+## EXPERIMENT source-restore mechanic (observed; reuse)
+
+The detached line, told the archive order and given the filing
+manifest, RESTORED the destroyed horn-sweep sources into
+tmp/archive_horn_sweep/ from the node's preserved tool-call record and
+reran every original executable to its own VALIDATION PASS (55-file
+manifest) — so filings can stand on both fresh drivers and restored
+originals. When a filing pass cites a reset scratch, ask the detached
+line for restoration alongside the fresh drivers; do not assume the
+record is gone.
+
 ## Standing state
 
 Graded ledger current in memory/leads.md through the horn-composition
 sweep (R-rows; 4 worth-a-node: R-1 battery, R-7 no-go, R-13 DSL, R-17
 order-coupling). Both previously queued poses are CONSUMED by that
-sweep. FILING DEBT LIVE: F1 horn-(b) settlement route on L568 (R-7
-scoped to certified design cells + R-8 corrected floor/ceil budget law +
-R-9 species law + R-11 partial-inventory spec), F2 DSL lead on L568
-(R-13 + R-14 + R-16), F3 order-coupling lead on L568 (R-17 + R-21's
-ord_D(2) > 10^7 one-cell certificate at (1054,665)), F4
-anchor_lift_budget sharpen-in-place to the floor/ceil pair form — the
-leads.md provenance block carries full specs. Re-arm of record: cap
-$1,045 (read back from config), width 5 retune, sleep 45m stands; the
-REVIEW-tail arithmetic above governs how width 5 fits. On L568's ladder
-stand: routes extreme_deep_finite_alphabet, structured_strata_closure,
-imprimitive_telescope, omega_pair_lemma; lead anchor_lift_budget (F4
-pending). E-5's epsilon lemma re-committal still owed (rides the next
-P-5 route touch). Still-live licensed probes: Q-2 re-posed joint probe
-(diameter + bad-head distance at (149,94)), R-1's engine delivery +
-selection-blind slice, the R-5 word-membership test, the R-12
-across-rung fiber-product test, the 11-cell R-21 sweep. Archives:
-tmp/archive_deep_regime_sweep/ (first sweep), tmp/archive_ess_sweep/
-(ESS sweep); tmp/survey/ + tmp/experiment/ hold the horn-composition
-sweep's reports and probe record — the ledger inlines or cites
-everything decisive, so a reset loses nothing durable beyond
-this-iteration provenance. EXPERIMENT needs a hard cost cap in its own
-brief (calibrated: ~+17% overshoot on the codex line; a HARD cap is
-honored — see the cap-behavior section).
+sweep. FILING DEBT F1–F4 CLEARED — see the FILING RECORD block in
+leads.md; the next PLAN is free to fan out on the queued poses recorded
+there. Re-arm of record: cap $1,045 (read back from config), width 5
+retune, sleep 45m stands; the REVIEW-tail arithmetic above governs how
+width 5 fits. On L568's ladder stand: routes
+extreme_deep_finite_alphabet, structured_strata_closure,
+imprimitive_telescope, omega_pair_lemma, full_class_inventory_no_go,
+deep_stratum_self_lift; leads anchor_lift_budget (pair-form sharpened),
+order_coupling_law. E-5's epsilon lemma re-committal still owed (rides
+the next P-5 route touch). Still-live licensed probes: the
+height-weighted (149,94) joint probe (pre-registered on
+full_class_inventory_no_go), R-1's engine delivery + selection-blind
+slice, the R-5 word-membership test, the R-12 across-rung fiber-product
+test, the 11-cell R-21 sweep. Archives: tmp/archive_deep_regime_sweep/,
+tmp/archive_ess_sweep/, tmp/archive_synthesis_sweep_*/, and
+tmp/archive_horn_sweep/ (restored, VALIDATION PASS); tmp/survey/ holds
+the horn-composition reports, tmp/experiment/ the fresh PR-1/PR-2/PR-3
+filing-readiness record — the ledger inlines or cites everything
+decisive, so a reset loses nothing durable beyond this-iteration
+provenance. EXPERIMENT needs a hard cost cap in its own brief
+(calibrated: ~+17% overshoot on the codex line; a HARD cap is honored —
+see the cap-behavior section).

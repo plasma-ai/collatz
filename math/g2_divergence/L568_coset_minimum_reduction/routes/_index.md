@@ -6,12 +6,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T11:38:42Z
+updated: 2026-07-31T13:31:05Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
 
 [[g2_divergence/L568_coset_minimum_reduction/_index|..]]
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/deep_stratum_self_lift/_index|deep_stratum_self_lift/]]: Deep-stratum self-lift: an offset-carried window event at deep
+threshold (2^v at least the fiber length) has backward fiber at
+most one through the keyhole reading, so L568's inventory
+integer-lift clause is theorem-shaped on the deep stratum, while
+the shallow stratum is generically 7-ambiguous and forces the
+master-ladder reading.  Exhaustive finite probe record with exact
+sharpness controls; the general-rung statement is the posed
+sub-problem.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/descend_to_base_sampling/_index|descend_to_base_sampling/]]: Open route on the missing windowed bound: the transport descent
 preserves normalized minima while translating window anchors by
@@ -39,6 +48,15 @@ r >= R(pi) with the exponent-share collapse conceded up front via a
 per-factor demand floor, and (FA-II) a certified finite-window
 decision for r < R(pi). Calibrated onsets; the sole open arithmetic
 content is the X_d cap. Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/_index|full_class_inventory_no_go/]]: The full-class inventory question of L568's conditional clause is
+settled no-go at every certified design cell: four walls each break
+a named contract clause on a recorded member, and the one open cell
+is closed by a pre-registered exhaustion at (149,94).  The surviving
+pose is the partial-inventory rescue on the lattice-born subclass,
+under the offset-graded budget law in exact floor/ceil pair form,
+with the cover-pricing check a standing obligation.  Lead language
+throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/imprimitive_telescope/_index|imprimitive_telescope/]]: Open route on the composite-cell structure of the deep-regime
 census: at imprimitive S-unit conductors the diagonal subgroup
