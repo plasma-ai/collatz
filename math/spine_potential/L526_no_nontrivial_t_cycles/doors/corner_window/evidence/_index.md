@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T14:40:49Z
+updated: 2026-07-31T23:24:34Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence
@@ -71,6 +71,18 @@ controls, per the page's section 10 honesty note).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/_index|full_modulus_m2/]]: ...
 
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/moving_cofactor_saturation_wall/_index|moving_cofactor_saturation_wall/]]: The moving_cofactor_saturation_wall page's engines (stdlib, exact
+integers): main.py -- the concatenation identity exhaustively, the
+moving-modulus target equivalence, Result 2 on every in-hypothesis
+cell with a <= 15 and odd u < 48 (114 cells) plus b = 1..4 cells, both
+ingredients re-derived, the beyond-bar non-cover at (8,5,13), the
+joint-conductor form, Result 5 on real trajectories (600 rotation rows,
+5,808 endpoint equivalences, 5,000 adjacent-collision rows), and every
+corner constant of Result 4 recomputed from K, A, X*; expected terminal
+line RESULT: PASS. profile_family.py -- the 68-profile real witness
+family re-derived from the block rule (t = 4..71; the t = 3 boundary
+excluded by the window cap alone); expected terminal line RESULT: PASS.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/padic_depth_wall/_index|padic_depth_wall/]]: The padic_depth_wall page's engines (stdlib, exact; each takes an
 output directory, prints one line per check, terminal line
 status=pass): main.py — 19 checks: the corner side conditions from
@@ -109,5 +121,19 @@ the defining rule to length 12, checks lift/dynamics/terminal on
 47 closed orbits, all 15 twin cycle representatives from the
 integers, and the corner comparisons at Decimal 300/500. Expected:
 "INDEPENDENT RECHECK PASS: 0 failures" (21 checks).
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/universal_crossing_collision/_index|universal_crossing_collision/]]: The universal_crossing_collision page's engines (stdlib, exact
+integers): main.py -- N1 on 1,309,404 real crossing pairs (557,053
+sharing a factor), N2's bounds and adjacent specialisation, N3's
+run-length identity, N4 on 3,000 conductor vectors, N6's parity
+criterion on 963,487 pairs; controls `defect` and `n4` each exit 1;
+expected terminal line RESULT: PASS. third_check.py -- a fully
+independent second battery (own harness and RNG): N1/N6 on 250,075
+fresh pairs, the v_3(L_r) formula on 400 trajectories, an independent
+lcm-waste implementation, the exact corner pricing arithmetic; expected
+terminal line RESULT: PASS. p1_multiplicity_check.py -- the
+completion-side constant on 16 toy cells (3-free C in [1.002, 1.091];
+3-part C up to 2.83). lcm_waste_check.py -- the Mertens waste table,
+three populations x five values of r (~3 min).
 
 ***

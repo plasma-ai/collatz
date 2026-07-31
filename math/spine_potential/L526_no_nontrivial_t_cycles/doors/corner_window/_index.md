@@ -62,7 +62,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T16:57:07Z
+updated: 2026-07-31T23:29:32Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -126,6 +126,21 @@ its expected printed terminal line.
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
 filed at the rung its artifacts support.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]: The first-crossing cofactor is a moving, value-sensitive modulus -- it is not
+killed by carry-collapse and it is not the tautological prefix congruence --
+and it is still blind. For odd u = 3^b M with gcd(M,6) = 1, the tail cell's
+carry set covers every residue mod u when 3 does not divide u and exactly the
+residues nonzero mod 3 otherwise, provided a >= 6b, k >= b, a - k >= 5b and
+M <= min(k-b, a-k-5b)+1; at the corner those margins hold with slack at least
+5.29e19, so for every deep first crossing (s >= 8) some formal completion
+satisfies the full moving-modulus closure target. The same argument, applied to
+a joint conductor, walls every finite collection of same-tail cofactor readings
+below the bar. Across rotations the whole vector collapses: for an actual
+prefix, 2^n D_n = 3^f D, so every moving-cofactor congruence in the crossing
+sequence is one divisibility lcm_nu c_nu | D of a single scalar defect, and
+adjacent conductors share at most 2^d - 1. What survives is one named
+obligation: growth of that actual moving lcm. Tier 0, rungs per result.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]: The carry target's local structure is exactly the dynamics. Modulo 2^h the
 cell's carry set has an exact support-and-multiplicity law whose decode is
 the forward Collatz orbit (the classical Terras-Everett parity-vector
@@ -155,7 +170,9 @@ Delta - |S|, so the triangle-inequality count bound is never below 1.
 Survives the all-block-profiles union (Vandermonde) and the
 non-wrapping restriction (an m = 2 split closes that crack; the
 canonical 92-block partition does not). Carries a one-sided
-translation-invariance pre-filter. Tier 0, rungs per result.
+translation-invariance pre-filter. Tier 1: survived independent
+fresh-context adversarial verification whole (isolated verify
+steward, refutation-failed), rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
 lift, its two-branch dynamics, the exact tail carry language with
@@ -164,6 +181,22 @@ odd-letter block event map, and the corner one-bit anchor
 1 < H_0 = (x+1)/T < 2. Candidate proof awaiting adversarial
 audit; the injectivity sub-proof is the elementary 2-adic
 argument. Tier 0.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]: Conductor sharing between any two crossings of a hypothesised cycle is one
+exact divisibility. For odd endpoints separated by a block U of length n with f
+ones, put N(U) = S(U) + 2^n - 3^f -- the image of -1 under the block map --
+then gcd of the two crossing conductors divides the odd part of N(U); the
+adjacent case U = 1^s 0^d gives N = 2^s(2^d - 1) and recovers the recorded
+adjacent bound. N(U) vanishes exactly for all-ones blocks, so between distinct
+crossings the constraint is never vacuous, and 2^n - 2^f <= N(U) < 2^z 3^f +
+2^n bounds a shared prime by the gap that carries it. With the window floor,
+at most K/S crossings can have conductor below t_0/2^S, and lcm growth obeys
+log L >= (sum log c)/max_p |I_p| with (|I_p| - 1)(log_2 p - 1) <= 1.585 A. The
+moving-conductor decay obligation reduces to one moment bound on the actual
+conductors, and that moment has a Mertens ceiling: the instrument's yield is
+about log_2 cbar - log_2 r bits per crossing (measured), which at the corner
+leaves a margin of only ~1.5-1.9 bits per crossing over the door's 46-fold
+growth, sensitive to the measured additive constant. Tier 0, elementary.
 
 ***
 

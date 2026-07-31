@@ -12,6 +12,82 @@ updated: 2026-07-31T20:45:00Z
 
 # state
 
+## Iteration 133.1 — filed this REVIEW (audit SURVIVED §133.1; the residual-tail decision + the 2.18 salvage landed whole)
+
+- **The pose's done-condition MET at exit (c) with a real partial (b),
+  all three seats + this audit concurring.** The Global residual-tail
+  lemma is NOT proved and NOT walled whole; the decision reduced it to
+  **MCLD** (moving-conductor lcm decay lemma) — further split by the
+  verified chain into P1 (completion-side multiplicity bound) + P2
+  (moment bound E_x[1/L_r] <= C theta^r), with the analytic instrument
+  named exactly (N9: main-term moment + spectral gap of the twisted
+  carry transfer operator) and the corner priced at ≈ 1.5–1.9
+  bits/crossing of heuristic margin (constant-sensitive; λ-hypothesis
+  4.4–5.10 stated). **MCLD is the named open frontier: spawn-sized,
+  the natural next door program.** Sector walls proved (tier 0): deep
+  single moving-cofactor congruences (Theorem A/Cor B saturation, all
+  s >= 8), finite same-tail collections below the bar (Cor A1, bar
+  clause load-bearing), independent-fibre products (Theorem C: every
+  rotated moving-cofactor conjunction = lcm_ν c_ν | D, ONE scalar).
+- **FILED:** L620 MINTED (`g0_cycles/L620_corner_crossing_survival_density/`
+  — the survival-density law, σ_1/σ_2 exact rationals, σ_3 bracketed
+  [0.066220417180682, 0.066220417180685], Lemma E DP validated,
+  depth-3 pricing 46σ_3 <= 3.046; evidence main.py + sigma3_exact.py
+  green from filed home, mutate exit 1); two corner_window door pages
+  (`moving_cofactor_saturation_wall.md` Theorems A/A1/B/C/D with exact
+  corner margins; `universal_crossing_collision.md` N1–N9 with
+  RESOLVE's two verified corrections: v_3(L_r) = max_ν(b_ν−f_ν)^+ <= 41
+  + honest margin range); `two_crossing_band_kill.md` lead (worked
+  instance, 77.09% of the exact depth-2 kill — calibration);
+  **route (ii) bar INSTALLED on the full_window door** (the standing
+  2.18 debt, verbatim); door re-priced both routes (H1–H3, H7:
+  exact census law + measured DP exchange rate + sector narrowing);
+  map g1 from-below sentence (H5); L369 roadmap re-price (H6).
+- **Breakthrough flags (tier 0, at their rungs):** Theorem C — the
+  rotation-defect collapse (structurally NEW kind: a product of
+  value-sensitive congruences collapsed to one divisibility of one
+  scalar); the MCLD repricing (unspecified aggregate → one lcm
+  divisibility → one moment + one spectral gap). Win channel correctly
+  NOT triggered — MCLD open, L526 untouched.
+- **pool9 adjudication EXECUTED (countersign radioed 8952D598 p6):**
+  relative_phase_wall **tier 0→1 on the page** (lot 2
+  refutation-failed WHOLE; strengthened epsilon certificate is the
+  load-bearing leg, W6f insufficient in isolation — noted on page);
+  small_order_strata_sieve annotated (refuted-as-stated on the scan
+  exit-gate surface ONLY, math core survived; repair = one-line exit
+  gate, regrade is commissioner's call); wrap_undershoot_stratification
+  annotated (three surfaces: profile-count ≠ L370 word-rung, cold-run
+  path defect, unpreserved 92-rotation record; three fragments
+  survived by name).
+- **Repair slice executed:** theta_quotient closure now cites the
+  eighth amendment (one-line, scout3-merge follow-up). **Remainder BY
+  NAME:** comb_membership depth-4 count, signed_residual_carry
+  inventories + bad_v2, demand_set/HR-pair engine gating, 2.12 items
+  2/3/4, finite-net lemma + 5b extendability (attack-sized), L588
+  wrap ν=−1 obligation, r3 fold requests (at r3-merge intake),
+  sieve exit-gate one-liner + m3 repair shapes (regrade calls),
+  L620 roadmap debts (rigorous decay rate; σ_4+ = remainder),
+  **novelty of N1–N7 vs published literature NOT VERIFIED** (cheap
+  scout-grade pass before any tier motion on N1 — scout4 ground).
+- **Map reconciliation (full pass, re-anchored trigger discharged):**
+  corner_integrality_path stands three gaps (g1/g2/g3), none closes;
+  g1's from-below branch narrowed by theorem a THIRD consecutive
+  iteration. **Shorten answer for COMMIT: NOT shortened — g1's
+  crossing-language sector is now exactly ONE named open lemma
+  (MCLD).** Ladder still one map row; a genuinely distinct second map
+  is scout4-survey material (displacement layer).
+- **Pool10 staging: docket 4 lots** (universal_ladder ANCHOR;
+  padic_depth_wall Th 1–7; theta_phase_certificate; **L620** — now
+  filed); freeze = the 133.1 REVIEW filing commit (hash in the
+  audits.md fingerprint addendum note; MANAGE reads it from git log).
+  NEXT-POOL candidates (pool11, named): moving_cofactor_saturation_wall
+  + universal_crossing_collision (the route now leans on both).
+- **Gates at this REVIEW:** ledger --check + reflint clean; wiki math
+  update+lint clean (my surfaces; upstream desc notes stand); all 11
+  manifest evidence commands green from filed locations (incl. defect/
+  n4/mutate controls exit 1); staged TBD timestamps filled (6 files —
+  note for RESOLVE staging: stamp real timestamps, not TBD).
+
 ## Children (state at 133.1 PREPARE census — supersedes 2.23; FIRST post-pause-window iteration)
 
 - **THE OPERATOR PAUSE-WINDOW (of record):** 2.23 completed ONLY

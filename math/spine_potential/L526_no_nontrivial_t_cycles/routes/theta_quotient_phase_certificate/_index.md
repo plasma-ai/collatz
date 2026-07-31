@@ -38,7 +38,10 @@ below; the probe record and the mechanism prose stand as delivered.
 
 ## Closure: why the quotient cannot beat emptiness
 
-Three exact facts close the route as an independent decider:
+Three exact facts close the route as an independent decider; at the
+door level this closure is the corner_window door's eighth amendment
+(the theta-certificate genre is a re-encoding of the corner cell's
+question — carried there by the theta_phase_certificate record):
 
 1. **The normalization identity.** With the Gaussian weight normalized
    so that F_s(0) = 1, every actual source residue sitting in the

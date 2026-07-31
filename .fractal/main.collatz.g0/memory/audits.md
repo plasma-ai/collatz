@@ -1839,3 +1839,97 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 133.1 — the residual-tail decision (the moving-cofactor collapse package + the salvaged σ/law ground)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 23:19:41 UTC 2026. **Iteration:** 133.1.
+
+**Central claim audited:** the residual-tail decision package — the
+moving-cofactor collapse: Theorem A (mixed 3-part/invertible-part
+saturation of the carry image C(a,k) mod u = 3^bM under a ≥ 6b, k ≥ b,
+a−k ≥ 5b, M ≤ min{k−b, a−k−5b}+1), Corollary A1 (the finite same-tail
+residue language walled below its bar), Corollary B (the corner's deep
+first crossing formally blind at every s ≥ 8, with the three exact
+margins), Theorem C (rotation-defect collapse: 2^nD_n = 3^fD, the
+moving-cofactor test at any rotation ⟺ c_n | D, every finite
+conjunction = lcm_ν c_ν | D), Theorem D + N1 (the universal
+crossing-collision law gcd(u_ν,u_μ) | oddpart(N(U))), and the salvaged
+2.18 σ/law package (L620 parts (A)–(D), σ_1/σ_2 exact, σ_3 bracket)
+they stand beside — with MCLD isolated as the sole open frontier.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh engine in this seat's own hands
+(`tmp/review_rerun_1331/audit_1331.py` — fourteenth methodologically
+distinct implementation lineage: own trajectory harness from the
+shortcut-map definition, own carry sums from L2's sum, direct
+combination enumeration for Theorem A, own crossing-pair harvest at
+gap 8): **20/20 checks PASS, exit 0, printed output read** — Theorem
+C's identity on 600 fresh rows (actual orbit prefixes, random tails,
+both Δ signs) with the cofactor equivalence exact in both directions
+and inhabited; Theorem A's image exactly as predicted on two fresh
+in-hypothesis cells ((14,5,15) → the 10 units-mod-3 residues,
+(12,6,7) → all 7) plus (12,2,9), and the beyond-bar (8,5,13) omission
+REAL (12 of 13 — the bar is not decorative); every corner constant
+exact (H = A−K, max s = 73, u8_max = 67318590412320112333, worst
+3^s⌊(X*+1)/2^s⌋−1 at 116 bits so d ≤ 115, 3^41 ≤ u8_max < 3^42, and
+all three margins digit-for-digit: slack 52968546568703259450, ones
+138313628461078483761, positions 325919355854421967875); N1 verified
+on 6,822 fresh crossing pairs (3,330 with nontrivial gcd, largest
+46736562542985) — gcd | oddpart(N(U)) at every one; RESOLVE's
+Disagreement-1 correction v_3(L_r) = max_ν(b_ν−f_ν)^+ confirmed on
+120 fresh trajectories (48 with nontrivial 3-part) — the staged
+collision page carries the corrected sentence; L620 part (A)'s
+telescope and the census constant 42.7847. Mutation control: --mutate
+flips exactly its two named checks (3^f transport factor; beyond-bar
+coverage), exit 1 — the detection paths are live. (b) Hand
+re-derivations this seat: Theorem C's cancellation — the S(U) terms
+collect to (2^A − 3^K − Δ)S(U) = 0, which is the definition of Δ;
+the cofactor bookkeeping u_n | 3^fD ⟺ c_n | D via
+c_n = 3^{(b_n−f)^+}m_n; S(1^s0^d) = 3^s − 2^s by geometric sum;
+N(U) as the affine image of −1 (reduce 2^nx_μ = 3^fx_ν + S(U) mod the
+gcd). All sound. (c) Record integrity: all three records current
+(`133.1` first lines); CONVERGENCE.md stamp claude-opus-5 matches the
+deployed 04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches
+05-RESOLVE; both detached seats archived the 2.18 leftovers before
+writing; ATTACK's activity row carries no model column (recorded
+operator fact; $15.07/60.6m — at the sub-$15 alarm line, discharged by
+the anchor test's honest answer: the construction's novelty is the
+MOVING modulus and the collapse, and the attack itself declared its
+band table route-(i) aggregation). (d) The salvage-confirm leg ran
+three independent times this iteration (ATTACK S0, CONVERGE §2,
+RESOLVE §3) with zero scalar/byte divergence against the 2.18
+records; my audit leans on those printed outputs plus my own
+L620-part-(A)/census spot-checks — the σ chain itself carries three
+prior independent implementations in triple exact agreement.
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's six
+HELD verdicts (S0–S5) with its A1 bar-scope correction (kept verbatim
+in the staged Result 3 — verified present); RESOLVE's two
+disagreements, both verified in my own hands: (1) N8's unconditional
+"L_r is 3-free" REFUTED-as-stated (37% of trajectories carry a
+3-part; exact law = the max-deficit formula, bounded by 41 at the
+corner, salvaged via the 3-free sub-lcm L′ with survivors(L) ⊆
+survivors(L′)) — the staged page carries the correction; (2) the
+corner pricing refined to ≈ 1.5–1.9 bits/crossing margin
+(log_2 t_0 = 73.25 exact; r ≤ H rigorous vs K/2 estimate;
+λ-threshold 4.4–5.10 stated as hypothesis) — the staged page carries
+the honest range. Breakthrough flags concur (Theorem C the
+structurally new object; the MCLD repricing to one moment + one
+spectral gap) at candidate proof / reduction rungs, tier 0; the win
+channel correctly NOT triggered — MCLD remains OPEN and nothing
+touches L526's status.
+
+**Done-condition check (the plan's, on disk):** exit (c) MET — the
+decision reduced to ONE named checkable sub-lemma (MCLD, fully
+quantified in residual_tail_frontier.md §6, further split by the
+verified chain into P1 completion-side multiplicity + P2 moment
+bound, analytic instrument named); partial (b) real — three
+dead-route sectors closed by theorem (single moving-cofactor deep
+strata; finite same-tail collections below the bar; independent-fibre
+products). Salvage-confirm printed outputs on disk in all cases. No
+prose-only exit.
+
