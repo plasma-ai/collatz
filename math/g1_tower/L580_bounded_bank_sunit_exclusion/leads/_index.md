@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-07-30T16:13:53Z
+updated: 2026-07-31T00:39:57Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads
@@ -39,6 +39,18 @@ coefficient-uniform COUNT -- an explicit closed form for the number
 of bounded-bank anchor pairs on any divergent orbit. Counts, does
 not locate: heights, moving banks, and pd transfer stay open.
 Tier-0 lead material; candidate proof awaiting adversarial audit.
+
+[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/est_uniform_count_check/_index|est_uniform_count_check/]]: Lead: the Erdos-Stewart-Tijdeman many-solutions check and the
+Evertse-1984 fidelity/novelty redo, as facts about printed statements.
+The EST/EGST lower bounds do not contact L611's uniform-count import
+as used (fixed dimension and rank, fixed group, coefficient-uniform at
+fixed group -- the blocked class-uniformity statement is one the corpus
+never makes). The nine-row printed-vs-card comparison for Evertse 1984
+meets on every row with the card under-claiming; the novelty perimeter
+stands, with one new contact of record (the EGST Theorem-1 proof
+pattern -- same instrument and consumption seam on non-orbit data) and
+one version-drift correction owed upstream. Both 1988 primaries are
+now fetched with hashes. Tier 0; facts only.
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
 Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,

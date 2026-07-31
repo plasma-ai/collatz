@@ -152,12 +152,70 @@ N_0 = 22/24 with the compliance filter shows zero V = 5 representatives
 at tight horizons WITH subunit independence expectations — no
 adverse-correlation evidence either way at reachable scale.
 
+**The overdispersion, decomposed (exact census; fiber statistics of
+`Φ: n ↦ T^{N_0}(n) mod 2^J` on odd seeds).** The var/mean 12–17 is
+multiplicative, not additive: `var/mean² ≈ 0.38` at `(20,14)` — `F ≈
+mean·W` with a mean-one bounded-variance weight — and the variance is
+small-value-carried: fibers whose class contains an integer `< 2^J`
+(64–66% of fibers below threshold) carry 0.81–0.88 of it, rising to
+0.97 at tight slack, with the largest fiber the cycle class `(10)^*` —
+the collapsed/terminating mass. There is a sharp threshold at the
+archimedean drift line `θ* = log₂3/2 = 0.7925`: at fixed `θ = J/N_0`
+the ratio `var/mean²` decays below `θ*`, is flat near it, and grows
+above it — the collision law's phase boundary IS the drift line, the
+prong-3 pairing (size against 2-adic residue) as measured mechanism.
+The Paley–Zygmund functional stays bounded below throughout the
+sub-threshold wedge (guard-conditioned: `var_A/mean_A² = 1.3–5.1`,
+improving with room), and the design × compliance correlation is
+POSITIVE in every cell with expectation ≥ 1 (measured up to 1.9× the
+independence expectation; candidate mechanism: the designed staircase
+finances the late prefix anchors' clearances via L577(C)'s reset
+branch). The sparse-family gap is a proof gap, not a truth gap.
+
+**Unification (exact).** The design family `{0(1^D 0)^m 0^L}_L` has
+fiber targets `R_{J(L)} = trunc_{J(L)}(−C′·3^{−mD})` — the 2-adic digit
+filtration of ONE 3-smooth rational; the mod-3^9 sieve progression
+below is the same rational's 3-adic face and the ceiling inequality its
+archimedean face. Family selection is a shrinking-target statement
+along one 2-adic direction.
+
+The second-moment laws, row-ready:
+
+> **SM-G (candidate).** With `A(N_0, V)` the guard-legal seeds
+> (clearance `> V` at every pd anchor before the horizon; L577(B)/(E))
+> and `λ(V, N_0) = 1 − log₂|A|/N_0`: there is an absolute `C` with
+> `Σ_w F_A(w)² ≤ C·|A|²/2^J` for all `J ≤ N_0(1 − λ) − 2` — uniformly
+> in `(N_0, J)` along the wedge AND in `V` (the hard axis: `|A|` decays
+> in `V` and no proof may spend `2^{o(V)}` per unit of floor).
+> Paley–Zygmund then puts a `1/C` fraction of all length-`J` words on
+> guard-legal seeds at every level. By Parseval this is exactly an
+> L²-averaged 2-adic exponential-sum bound — mean-square cancellation
+> over `ξ`, a factor-`2^{cJ}` weaker demand than the sup-form below.
+
+> **SM-spec (candidate; the name of the proof).** The guard-conditioned
+> deficit transfer operator — finite-state via the exact backward
+> recursion `D3(x) = max(3·v₂(x+1), D3(Tx) − 2)`, with pd and clearance
+> functions of it — has a spectral gap uniform in `V`. THEOREM A is the
+> statement that the FREE operator is exactly flat (the η-bit process
+> is an exact fair coin in the prefix filtration); all difficulty is
+> the change of measure to the guard subshift — spectral, never
+> concentration (bounded-differences machinery is dead: the deficit is
+> not Lipschitz in the letters, triangularity rewrites all higher
+> bits). The rooted form (leading eigenfunction bounded below on the
+> design's residue class) closes Statement F outright; the global form
+> pays the ceiling route's aggregate exponent `2^{−(2/5)N}` exactly.
+
 Instruments:
 
-- the **second-moment collision object** ΣF² = collisions of
-  n ↦ T^{N_0}(n) mod 2^J on the odd subcube — finite, computable;
-  var/mean = O(1) uniformly would put most suffixes within O(1) slack
-  by Cauchy–Schwarz;
+- the **rooted Krasikov–Lagarias certificate** (the buildable
+  instrument): pose the difference-inequality system on states
+  `(residue mod 3^k, parity window, guard register ≤ V + 2, truncated)`,
+  where truncation gives a sub-tree, hence a LOWER bound, which is all
+  Statement F needs — and certify a compliant reverse-tree growth rate
+  `ρ_V > 1` by interval-arithmetic Perron bounds; rooted at the design
+  residue class this lower-bounds `F_A` directly. Named gap:
+  `V`-uniformity of the certified rate (the supply-side heuristic says
+  `ρ_V → 2^{3/5}`; unproved — and that uniformity is again SM-spec);
 - the **ceiling-tail modular sieve** (candidate lemma): for the V = 5,
   D = 3, m = 3 design, 4096z = 19683y + 26923 reduces each tail length L
   to one residue progression 2^{L+12}u ≡ 26923 (mod 3^9) plus the exact
@@ -166,20 +224,31 @@ Instruments:
   ([evidence/probe.cpp](evidence/probe.cpp),
   [evidence/deepening_reverse_tree.py](evidence/deepening_reverse_tree.py):
   238,074 odd size-qualified preimages tested through depth 50, no full
-  witness — finite computational evidence only);
+  witness — finite computational evidence only; the design fiber's
+  class has no small realizer, so the rooted RATE, not a walk, is where
+  the value is);
 - the **minimal instance**: P(T^β(n) odd, n < 2^β) → 1/2 — one carry
   bit past the horizon, defect measured ~2^{−β/2}
   ([evidence/one_bit_past_horizon.py](evidence/one_bit_past_horizon.py));
-  named toolbox: Mauduit–Rivat carry truncation [as recalled], and the
-  2↔3-dualized Syracuse Fourier decay (a proof of
-  sup_ξ |E e(ξ x_β/2^s)| ≤ 2^{−cs} uniformly in β ≥ C·s would, with
-  THEOREM C and the measured atom-flatness, carry the counting form at
-  V < V*).
+  the 2↔3-dualized Syracuse Fourier decay is provable-by-transplant
+  shaped at polynomial rate (the DS1 statement on
+  [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation]];
+  the sup-form `≤ 2^{−cs}` is calibrated by the census — false above
+  the drift line unless `β ≥ 1.27·s`, and strictly stronger than
+  Paley–Zygmund needs: carry SM-G's mean-square form instead);
+- the **size-coordinate local CLT** (the archimedean half): the
+  log-value walk is i.i.d. plus an `O(log)`-summable perturbation
+  (L599(d) carry tax + L579(vi), cited at their tiers), and the carry
+  positivity `ε_i > 0` is what makes it non-lattice — Berry–Esseen /
+  local-CLT input for `P(bitlength(x_{N_0}) = b)`, the proof-shaped
+  form of the threshold location.
 
-First probe (concrete): classify the reverse-T language of 175220174
-under the rule that every pre-design pd clearance exceeds 5, or
-construct its first accepted word; independently, the designed-family
-census at N_0 = 26–28 restricted to the compliant family.
+First probe (concrete): build the rooted K–L system at `V = 3`,
+`k = 5..9`; certify `ρ_V > 1`; cross-check the predicted `|A|`-slope
+`λ(3) ≈ 0.11–0.15` against the guard census; then root at 175220174's
+class mod 3^9 and lower-bound `F_A` at `N_0 = 26–28` — one finite
+computation discharging the reverse-language classification AND turning
+Statement F at `V = 5` into a rate question.
 
 ## Kill tests / sign story
 
@@ -209,3 +278,24 @@ merely-unbounded depths.
   (u_m = c·2^{−pm} mod B, word-end value (3^{om}u_m − c)/B) is the
   second steering coordinate for constructions outside the Mersenne
   family.
+
+## Owner's grade (the owning front)
+
+**ADOPTED (owner's pass) — pivot-serving.** The fusion is the route's
+value: with the no-hijack event a theorem of the word on descent tails,
+the whole-history pivot's k ≥ 2 repair concentrates in ONE arithmetic
+statement (conditional-deficit non-vanishing on designed words), and the
+constructed k = 2 witnesses at V = 5 and V = 7 move the frontier past
+the entry theorem's k = 1 floor. Routing of record: the pivot statement
+itself is the pivot-weld leaf's charge, so construction-facing
+increments here route to that leaf through the owning front's pen —
+this page's ground informs the leaf's poses, never a parallel attack.
+The exact conditional law + rigidity package (the dictionary/atom
+cluster) is one independent adversarial cycle from mint maturity; that
+cycle is staged in the owning front's verify pool, and the mint waits
+on it — no rung above lead language is asserted meanwhile. Instrument
+discipline: any demand object graduating from this route prices against
+the door's Ψ-form bar on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+(clause (ii) on the residual cell — the height-arrival diagnosis) before
+any spawn.
