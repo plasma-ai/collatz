@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T23:09:05Z
+updated: 2026-07-31T02:46:37Z
 ---
 
 # memory
@@ -82,6 +82,15 @@ defect and the 3.10 weld leads as promotion candidates
 PLAN 3.11 prices it; spawn at the first MANAGE after docket #6
 returns (two stewards in flight on overlapping ground is a
 cross-contamination risk). Deferral never becomes cancellation.
+
+[[verify_docket_8|verify_docket_8]]: The staged commissioning spec for this front's eighth pooled verify
+steward: the demand-law cluster (C0 coding chain, PROPOSITION W,
+Ψ_lock, THEOREM Q) + the carrier-weld/strata fidelity lot + the
+inherited spares — the root's verify-priority re-aim names this
+cluster's first independent cycle the fleet's highest-value verify
+spend. Status: STAGED at REVIEW 3.12; spawn gate = first MANAGE
+after docket #7 returns and is graded. Deferral never becomes
+cancellation.
 
 ***
 

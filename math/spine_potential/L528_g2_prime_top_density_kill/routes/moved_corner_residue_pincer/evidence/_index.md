@@ -1,15 +1,21 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence
 desc: |
-  Exit-determining leg for the pincer's arithmetic and the pooled
-  identity audit: (MASTER), the deposit recursion, the anchor
-  factorisation and the pinch on all 147/140 transient blocks; A1 with
-  the Gamma law and strict Phi-monotonicity on 323,847 prefixes; the
-  projected mantissa display (U) with its exact-cylinder
+  Exit-determining leg for the pincer's arithmetic, the pooled identity
+  audit, and the lane-B probe: (MASTER), the deposit recursion, the
+  anchor factorisation and the pinch on all 147/140 transient blocks;
+  A1 with the Gamma law and strict Phi-monotonicity on 323,847
+  prefixes; the projected mantissa display (U) with its exact-cylinder
   counterexample; CLOSURE, the B1 display, the jaw; the wrap-proximity
   pin; the cylinder bridge; defect localization; the coherence-enemy
-  chain; the 3x-1 twin break-site exhibit. Exit 0 = green; every check
-  count-pinned and mutation-audited.
+  chain; the 3x-1 twin break-site exhibit; the g-parity separation
+  criterion (930 pairs) with 1,296 alternating dodgers; the height
+  ceiling h_j <= D_j and the exact hugging-domain verdict; the counting
+  kill on both macro families; the constructed separator enemy
+  exhaustive to 20,480 prefixes (max deviation 4); the middle band
+  (h unbounded, ratio decaying); the unified display (U+) with the weld
+  on 199,287 words; the locality identities (RUN)/(SWITCH). Exit 0 =
+  green; every check count-pinned and mutation-audited.
 tags: []
 sources: []
 created: 2026-07-30T13:21:05Z
@@ -47,6 +53,27 @@ mutation was run on a scratch copy and its nonzero exit read from the printed
 - C10 coherence enemy: perturb `d_2 = 17` → `18` → `FAIL C10-G`.
 - C11 twin break site: use the plus-lane bank on the twin →
   `FAIL C11-signs`.
+
+The lane-B probe extension (C12–C19) was mutation-audited the same way,
+one constant flip per check, each run on a scratch copy with the nonzero
+exit read from the printed `FAIL` line:
+
+- C12 separation criterion: negate the parity predicate (`% 2 == 1` →
+  `% 2 == 0`) → `FAIL C12-shared`.
+- C13 alternation dodge: replace the odd-`g` letter `(4,3)` by the
+  even-`g` `(4,2)` (breaking alternation) → `FAIL C13-h` (`h 8 != d 4`).
+- C14 height ceiling: tighten the ceiling by one (`h > D` → `h > D - 1`)
+  → `FAIL C14-ceiling` (the ceiling is attained — sharpness is what the
+  mutation confirms).
+- C15 counting kill: perturb the pinned macro carry `3500387` → `3500388`
+  → `FAIL C15-digits`.
+- C16 separator enemy: swap the half-macro to `AC` (making adjacent
+  letters repeat across boundaries) → `FAIL C16-h` (`max h 8 != 4`).
+- C17 middle band: lengthen the `C`-stage by one → `FAIL C17-endB`.
+- C18 unified display: flip the weld sign (`c_L - (3^D - 2^N)` →
+  `c_L + (3^D - 2^N)`) → `FAIL C18-weld`.
+- C19 locality: scale the (RUN) identity (`3^d M_prev` → `2 · 3^d
+  M_prev`) → `FAIL C19-run`.
 
 The pre-audit checks C1–C4 keep their original teeth: every count in
 `main()` is pinned against an independently recomputed expectation, and the

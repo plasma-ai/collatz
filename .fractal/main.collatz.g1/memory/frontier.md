@@ -7,12 +7,122 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-30T19:40:45Z
+updated: 2026-07-30T23:16:11Z
 ---
 
 # frontier
 
-## Where the war stands after 3.11 (read this first)
+## Where the war stands after 3.12 (read this first)
+
+**The demand law's currency question is ANSWERED — negatively for every
+descriptive axis — and the door's bar is restated in the one surviving
+form.** The 3.12 chain (audit SURVIVED, audits.md 3.12; all rungs
+candidate/tier 0 unless a live tier is named):
+
+- **C5, the cylinder-supply law:** `K(w↾N) ≤ log₂(R_N+1) + O(log N)`
+  (the coding inequality through L260(T1)/L601's bijection), so
+  positive lower constructive dimension forces `R_N ≥ 2^{⌊cN⌋}`
+  eventually — no realizer; measure/ML-random companion; a
+  derandomized computable positive-entropy branch satisfying the
+  demand. **AND PROPOSITION W:** the residual cell contains a
+  COMPUTABLE zero-effective-dimension positive-entropy word (de Bruijn
+  choices in growing fillers), so counting/dimension/measure/randomness
+  instruments provably cannot close the cell — an integer orbit is
+  allowed to be exactly exceptional. Filed: NEW lead
+  `descriptive_axis_wall` (W1 cited from L601; W2 vacuity; W3 the
+  wall; novelty graded known-in-spirit-unlocated-in-print, scout
+  docket owed before any mint).
+- **The door bar, Ψ-form (operative, replaces the 3.11 entropy bar —
+  the entropy axis was the WRONG NAME):** find Ψ with (i) every
+  realizer `M ≥ Ψ(w,K)` (arithmetic, finite scale) and (ii)
+  `sup_K Ψ = ∞` on the residual cell. Three-supplier ledger all fail
+  (ii): Θ (THEOREM N + root's corrected window/reach bounds), Ψ_desc
+  (the wall), Ψ_lock (Observation Z: unbounded only on the
+  bounded-bank face L579 excludes — L578's cap and L579's exclusion
+  are two faces of one functional). **The unifying diagnosis: the
+  instrument must bind at scale K BEFORE the orbit's height reaches
+  2^K.** Irreducible target: the LIFT-BIT TAIL (grammar must forbid an
+  eventually-zero lift-bit sequence; tail-consuming,
+  height-arrival-immune; measured density 1/2 baseline at both
+  explicit cell words) — the 3.13 pose candidate of record. Lane
+  priced DO-NOT-SPAWN: "kill one explicit family" as linear-forms
+  (seed-window smallness vacuous; late-window misses by C·log d; the
+  family's bank is unbounded, exactly the bounded-bank exclusions'
+  antecedent).
+- **Strata of record (on collision_firing_boundary):** the exact
+  partition is `liminf F_w(K) = 0` vs `> 0` — the named killed cells
+  (Cor 3/4/5) are overlapping sufficient subsets, NOT a partition (the
+  plan's proposed prose was wrong, corrected before filing). Carrier
+  weld two-level: Π-subfamily through Cor 3; M⁺'s geometric members
+  have exponential height and their kill factors through (F) directly
+  ((3/2)λ < 0.877 — the mismatch radioed, root confirmed + corrected
+  its every-K CAP to eventual-only with firing window
+  `(log₂(M·h_1−1), K_0)`). Explicit inhabitants: C_res has L614's
+  computable saturation word; C_fire has the greedy strip witness —
+  **THEOREM Q** (rotation-coding/Sturmian mechanism, p(K) ≤ 25K²)
+  proves its placement, knife-edge discharged.
+- **The strip route (scout 20.6) graded refuted-as-proof, NOT
+  disproved:** `S_N ≤ N/3` silently needs a `P_k ≥ 1` floor the
+  one-sided margin does not supply; inhabited counterexample on the
+  route's own terrain; non-shrinking repair = restate the proof step
+  as (F) at the complexity address (two-sided/poly repairs shrink it
+  into Cor 3). Open claim-sized: `p(K) = 2^{o(K)}` + one-sided margin
+  ⟹ (F)?
+- **κ_H1 (B3): open, deduped** (no scout row, no corpus row; root's
+  19/10 exact on single-zero class only; fence measured LINEAR
+  complexity on DIV*∧H1 words). Claim-sized pose named on the map.
+- **L594 BOOKED proved|1** — the gate cleared (L577 tier 1 + L579
+  tier 1 via docket #6; its own independent pass had survived) — root
+  countersign flagged. **Docket #6 repairs LANDED** (L600/L601
+  evidence surfaces per the steward's shapes; freeze LIFTED; both
+  aggregates green with real assertions now). Scout 20.6 grades
+  filed: deficit_correlation_closure ADOPTED pivot-serving (increments
+  route to pivot_weld through my pen), measure_extraction_endgame
+  ADOPTED-GATED (+ Ψ-form (ii) test binding at graduation),
+  transfer_gap_complement_atlas ADOPTED instrument-shelf (enemy
+  battery of record).
+
+**Fleet state (3.12, MANAGE executed):** docket #7 GRADED + steward
+RETIRED ($55.20/$150, merged this seat; verdicts ACCEPTED ×5:
+**L611 refutation-failed → BOOKED proved|1** (root countersign flagged
+with L594's, riding the 3.12 outbox); L591/L612/L613 refuted-as-stated
+on card surfaces with mathematics surviving — **repair queue = 3.13
+REVIEW first items** (L591 dependency contradiction + false
+reproducibility note; L612/L613 false L580-standing sentences; L613's
+equal-multiplicity side sentence is a REAL defect to excise); L610
+falls on the batch rule ALONE (no card edit owed — clears via L591's
+repair + a docket-#9 re-verify row). Freeze on L610–L613/L591(e)/weld
+leads LIFTED. **Docket #8 COMMISSIONED** (steward
+`verify_demand_cluster`, $150/2h/0/0/0, seed cloned from the
+battery-verified #7 lineage, spawn battery green — divergence exactly
+the two fill surfaces; sub_kappa row MOVED to docket #9 staging to
+avoid colliding with research's owed :142-145 repair; **START AT
+COMMIT 3.12**: fill both PIN_FILLED_AT_COMMIT_3_12 placeholders
+(NODE.md + 00-PREPARE.md) with the fresh iteration commit hash, then
+`fractal node start main.collatz.g1.verify_demand_cluster`). pivot_weld at
+sea (72.1 pose: weld certificate + deficit demand law + V>12 push).
+Scout ran 20.7 + 20.8 on the corrected budget read: **my M⁺/N mint gate
+DISCHARGED** (novelty_pass_mn_family on its branch: Dubickas 2009 is
+THE published mechanism — bare uncountability NOT novel, Thm 5 covers
+sub-κ; supply-class reach + address-local geometry + entropy wall +
+dichotomy NOVEL; honest mint sentence drafted) + **E3′(ii)-as-stated
+REFUTED by its own adversarial leg (survives sharp at 3/5 as
+E3′(ii)-R)** — re-aim any consumer before spawn + **ramp is OUTSIDE
+the collision firing class** ((F) fails on all three ramp words:
+p = Θ(K²), zero entropy, exp height — mint-hold condition 2 datum).
+Research: the carry-split transport is **H1-BLIND** (an L529-lane fact
+wearing L527's label — instruments here must consume H1; bounded-carry
+TIF* is the surviving obstruction; digit formula
+`bit_N(ν(w)) = (a_N + ω_N) mod 2` — reconcile with my lift-bit
+`η_N = bit_N(A_N) ⊕ σ_N` at 3.13 intake). Port: **L601 is a kernel
+triple** (author-recorded, `Collatz.L601.claim`, lands via their
+branch) + two card-note strengthenings offered for my pen (n ≥ 1 free;
+DIV* droppable — `l527_iff_tifStarMinimal`). Root: reflint fix landed
+on root's branch (the 11 = false positives; `tools reflint` red
+everywhere until root→main merge — judge net of the 11); id block ask
+rides root MANAGE.
+
+## Where the war stood after 3.11 (superseded by the above; kept for the collision record and instrument inventory)
 
 **The collision instrument is measured EXACTLY on the G1 class — both
 sides, every height row — and the residual is ENTROPY-INDEXED plus the
@@ -706,7 +816,40 @@ evidence/verify/; the sparse pages' LaTeX→plaintext style pass.
 
 ## Debts
 
-- **NEW (3.11) — the 3.12 intake queue:** (1) MANAGE 3.11 outcomes to
+- **NEW (3.12) — the 3.13 intake queue:** (1) MANAGE 3.12 outcomes to
+  verify landed: docket #7 graded (report A09A3071; freeze lifts on
+  grading), docket #8 spawn if the gate cleared (else it stays staged
+  — never dropped), pivot_weld steer radio sent (the
+  deficit_correlation_closure adoption + fusion ground), the L594
+  booking countersign flag on the outbox. (2) Scout 20.7/20.8 intake
+  on merge: novelty_pass_mn_family (consume into the mint map — the
+  honest mint sentence is drafted on that lead), the E3′(ii)→E3′(ii)-R
+  re-aim (re-aim ANY consumer before spawn; the old form is refuted),
+  band_return_seed_floors (claims an unconditional fast-face kill of
+  the whole collision family — challenge/adopt at owner's pen),
+  TARGET-Q/deficit_ceiling_reformulation route, certified CF step law
+  (F(D) ≥ ln2/(114D) to 1.31e106 — import retired), SM_G spectral
+  object, Q_AGG stratification. (3) Research intake: the H1-blindness
+  kill test joins the lens battery (any L527 instrument must consume
+  H1); reconcile research's digit formula
+  `bit_N(ν(w)) = (a_N+ω_N) mod 2` with the door's lift-bit identity —
+  same object, two coordinates; their all-low endpoint theorem is
+  L529-ladder ground (informs). (4) Port intake: L601 kernel row lands
+  on merge (ledger row gains the kernel cell); radio port for the two
+  staged strengthening texts (n ≥ 1 free; DIV* droppable /
+  `l527_iff_tifStarMinimal`) and file them at owner's pen. (5) The
+  3.13 pose candidate of record: the LIFT-BIT TAIL program on the
+  door (deterministic avoidance along the clearance grammar;
+  baseline measured; escapes both walls) — with the H1-consumption
+  test binding from (3). (6) Ids: grant pending at root MANAGE —
+  mint map on verify_docket_8.md fires when ids land + gates clear.
+  (7) Standing: L599 PROP-block queue item; W6/EST checks now partly
+  discharged by scout 20.7 (version-drift correction owed on prior
+  sweep — intake with (2)); Corollary S literature question;
+  docket-#8 spawn-gate discipline; root countersign flow for
+  L578/L579/L580 + L594.
+- **SUPERSEDED (3.11) — the 3.12 intake queue as staged (all items
+  executed or carried above):** (1) MANAGE 3.11 outcomes to
   verify landed: docket #6 graded per the docket-#5 pattern (L600
   evidence repair FIRST in the staged wave; freeze lifts when repairs
   land), pivot_weld spawned + battery-verified, scout 75% judgment
@@ -1188,6 +1331,63 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
   computed at THIS seat after all claim-bearing writes (the addendum on
   the 3.8 audits entry carries the honesty note).
 
+## Subtree observations (PREPARE 3.12)
+
+- **Scout: MERGED (19.11 + its 19.10/19.11 state commits), ON TRACK,
+  cap $2,250 (the 3.11 re-arm).** Committed diff matches feed claims:
+  20.6 tranche graded (pivot fusion + the exact conditional law + K2
+  witnesses V5/V7); 3 NEW routes filed on L527's ladder
+  (`deficit_correlation_closure` with a 10-file evidence suite incl. a
+  C++ probe; `measure_extraction_endgame`; `strip_zero_entropy_closure`)
+  plus NEW lead `transfer_gap_complement_atlas` (the margin trichotomy
+  classified, with probe_complement.py); scout memory carries the
+  19.10 transfer_gap_survey and 19.11 pivot_correlation_and_dichotomy_redo
+  reports. Process note: 19.10 failed on PREPARE and 19.11
+  self-recovered — no content loss visible in the diff. Grading /
+  adoption of the three routes and the atlas lead is MINE (REVIEW).
+- **verify_regrade_wave (docket #7): ACTIVE, init-only commit, $150
+  cap, at sea off freeze pin 73184aba.** No committed product — no
+  judgment basis; verdicts expected next PREPARE. **Freeze discipline
+  binds me: do not edit L610–L613 (as repaired), L591's (e) defect
+  row, or the 3.10 weld-lead promotion candidates
+  (post_tape_entry_theorem first) while it runs.**
+- **pivot_weld: ACTIVE, init-only commit (seed + steps configured,
+  $300 cap), mid-first-iteration.** No committed product — no judgment
+  basis.
+- **Retired-quiet confirmed:** sparse, supply, verify_clearance_chain,
+  verify_mint_wave_a/b, verify_repair_wave, verify_spine_pass,
+  verify_supply_package, verify_tape_pair — zero new commits.
+- **Merge conflicts: six content conflicts, all committed
+  `evidence/output/` re-run noise (five `elapsed_seconds` jitter, one
+  log whose parent side de-machine-pathed WROTE lines) — resolved to
+  the parent side mechanically, no substantive park.** The one real
+  anomaly is the INHERITED REFLINT RED (11 dangling `SHA256SUMS`
+  wikilinks in g0's L573 aggregate_output estate; generator↔linter
+  disagreement at reflint.py:178) — parked in orientation_events.md,
+  radio to the root owed at SYNC 3.12.
+- **Parent wave notes for PLAN (details in the 3.12 deltas brief):**
+  root 1.14 filed on MY L527 ladder: NEW lead
+  `positional_height_complexity_fence` (the w-star schedule-family
+  theorem's fence with a PROVED 19/10 slope floor; 440-line filing +
+  full evidence suite incl. slope_floor_probe and vacuity_probe), NEW
+  lead `sub_kappa_stratum_kill`, `pd_ladder_and_h1_reach` extended
+  (+family_certificate.py), `tape_weld_dichotomy` heavily extended
+  (lift_freedom_and_band_sign.py, repair_checks.py). Adoption /
+  challenge / grading is mine. Sibling context: L528 gained
+  hecke_diagonal_path_rigidity + tube_cap_refinement (+certificates)
+  leads and a band_coordinate_end_to_end_map route;
+  moved_corner_residue_pincer extended; L529 gained
+  three_shell_no_go_convergence. No lemmas.md row changes (my
+  foundation rows unchanged), helm unchanged, tools unchanged; L573
+  committed evidence outputs removed upstream (hygiene sweep). Root
+  1.14 message flags: l393 two-cycle surge gate fired with a
+  concentration escalation to the captain; a kernel lane spawned at
+  the root (four targets) — bears on kernelization routing for any
+  two-cycle survivor of mine.
+- **Standing tripwire (carried):** any repair touching L577(C)'s max
+  entries or (D)'s hop form re-opens the root's chain base — radio the
+  root in the same iteration.
+
 ## Subtree observations (PREPARE 3.11)
 
 - **Scout: MERGED (19.9), ON TRACK, $1,299.66/$1,750 (74%) — crosses
@@ -1246,61 +1446,3 @@ burn, min 4 whole iterations (sponsor directive 301335FA).
 - **Standing tripwire (carried):** any repair touching L577(C)'s max
   entries or (D)'s hop form re-opens the root's chain base — radio the
   root in the same iteration.
-
-## Subtree observations (PREPARE 3.9)
-
-- **All three completed children MERGED whole; retirement checks are
-  MANAGE 3.9's** (zero-unmerged-commits verification at retire time).
-  - **Supply (38.3, final): COMPLETED-strong confirmed on the committed
-    diff, $238.16/$450.** L614 minted in-sub-block (supply-side
-    positional saturation: DIV*+H1 word whose banks rise at every hop
-    for every mantissa, realizations above every floor; COROLLARY 2
-    collapses L600's trichotomy to the seed-bitlength/integrality
-    branch for bank-level conclusions); `integrality_sole_address` lead
-    filed on L527's ladder (finite-window exchange-rate no-go —
-    realized-word counting = positional counting); both doors wired
-    (break_ledger_rate supply lane CLOSED at display level;
-    unexplored_leads_tower stall explained). Diff matches feed claims.
-  - **verify_spine_pass (docket #4): COMPLETED, $62.81/$150.** Report
-    at `.fractal/main.collatz.g1.verify_spine_pass/REPORT.md` (+
-    `report/verdict_report.md`); disjoint harnesses ADOPTED under all
-    five rows' `evidence/verify/` (L577/L578/L579/L580/L428). Verdicts
-    as intaken at 3.8 (L577 refutation-failed; other four
-    refuted-as-stated, surface defects).
-  - **verify_tape_pair (docket #3): COMPLETED, $33.69/$150.** Report at
-    `.fractal/main.collatz.g1.verify_tape_pair/REPORT.md`; harnesses
-    live in ITS estate (`memory/report/harness/`), NOT adopted under
-    L599/L600/L601 — adoption or pointer is the adjudication wave's
-    call.
-- **Scout: ACTIVE mid-20.3, $1,000.89/$1,750 (57%) — past the 50%
-  point; the 3.8 judgment (continue-without-extension) covers it.**
-  Merged committed state: 20.2 filing debt CLEARED on the corpus (rdx
-  sharpened: steering lemma S1–S3 + frontier identity + graded floor
-  pair; residue-floor lead sharpened: obstruction (a) CLOSED by the
-  relaxation wall, candidates A/B corrected, ACCEPT census + growth
-  signal; Rozier 2019 A8 pin adopted on phi_conjugacy_dictionary —
-  argument-doubling type, q-difference fence untouched; p8 Tschakaloff
-  transposition filed as `qdiff_tschakaloff_transposition` on L601's
-  ladder, 30/30 exact checks); 20.3 survey fan-out delivered 3/3 +
-  woven; a seat-overrun process event recorded on its branch. On track.
-- **verify_supply_package (docket #5): ACTIVE, $2.54/$150, just at
-  sea** off freeze pin 837cce4d (L610→L613). No committed product — no
-  judgment basis; verdicts expected next PREPARE. **Do not edit
-  L610–L613 statements while it runs** (freeze discipline, binds me).
-- **Merge conflict record (resolved, no park):** scout's sharpened
-  "What would sharpen this" on `sustainable_class_residue_floor` vs my
-  3.8 owner's-grade section — additive union taken (scout's newer
-  sharpen list + my grade block), both intents preserved.
-- **Retired-quiet confirmed:** sparse, verify_clearance_chain,
-  verify_mint_wave_a/b — zero new commits.
-- **Parent wave notes for PLAN:** helm unchanged (chart/orders stand);
-  L575 repaired (s1 ≤ 72 + corner floor t_0; s2 ≤ 186) and L588
-  sharpened at g0 — no G1 exposure; two NEW ungraded root-scout leads
-  on MY L527 ladder (`tschakaloff_ramp_seed_irrationality` — candidate
-  proof, ramp-family TIF* instances, root-owed action discharged,
-  audit routed to ROOT POOL per 3.8; `hop_cancellation_chain` —
-  Mersenne block-match re-coordinatization); g0's fixed-conductor wall
-  names the mod-Delta demand "g1's real target, untouched" —
-  cross-front echo of the integrality address, no new charge;
-  research's transport weld + L527 display waiver rode the parent
-  merge.

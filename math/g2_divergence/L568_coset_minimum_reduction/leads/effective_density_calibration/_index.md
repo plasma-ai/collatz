@@ -1,15 +1,16 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/effective_density_calibration
 desc: |
-  Open lead: BLMV's effective x2x3 results are the only
-  unconditional effective technology on the windowed object's
-  3-power analogue, L561's inverse-cube orbit: the headline
-  triple-log density excludes N=3^n verbatim, but the prime-power
-  machinery is tower-native -- Lemma 3.3 puts a full congruence
-  subgroup inside <2> mod 3^r, Lemma 3.5 L2-equidistributes
-  <2>-translates -- fill-in lower bounds, the upper-bound side of
-  repulsion, calibrating where a floor can live. Tier-0 lead
-  material.
+  Open lead: effective x2x3 results are the unconditional
+  effective technology on the windowed object's 3-power analogue,
+  L561's inverse-cube orbit. BLMV's headline triple-log density
+  excludes N=3^n verbatim, but its prime-power machinery is
+  tower-native -- Lemma 3.3 puts a full congruence subgroup
+  inside <2> mod 3^r, Lemma 3.5 L2-equidistributes <2>-translates
+  -- and Gayfulin-Moshchevitin removes the coprimality exclusion
+  outright, covering Q=3^n with explicit exponents. Fill-in lower
+  bounds, the upper-bound side of repulsion, calibrating where a
+  floor can live. Tier-0 lead material.
 tags: []
 sources: []
 status: open
@@ -54,12 +55,18 @@ length against conductor computationally and names a proved
 two-sided bound for B(n,L) as its upgrade]] -- the upper bound
 being exactly what prices any segment-based approach.
 
-**What the paper supplies.** The only effective unconditional
-technology on exactly this orbit family. The headline Theorem
+**What the paper supplies.** Effective unconditional technology
+on exactly this orbit family. The headline Theorem
 1.10 -- triple-log-rate effective density for the x2,x3-orbits
 {2^k 3^l (m/N)} of rationals -- carries the hypothesis
-(N, ab) = 1 and so excludes N = 3^n verbatim. The
-tower-conductor-native part is the paper's prime-power machinery:
+(N, ab) = 1 and so excludes N = 3^n verbatim; that exclusion is
+closed at the published frontier by Gayfulin-Moshchevitin
+(arXiv:2301.08212), which removes the coprimality
+hypothesis, covers Q = 3^n with explicit exponent 1/8 - eps, and
+at a = 1 gives (log Q)^{-0.243+eps} density for the principal
+orbit -- enemy-direction (fill-in) throughout, so it extends the
+calibration technology below, never a floor. The
+tower-conductor-native part is BLMV's prime-power machinery:
 Lemma 3.3, at coprime (a,b) = (3,2), shows <2> mod 3^r contains
 the full congruence subgroup 1 + 3^{alpha_1}; Lemma 3.5 gives
 L2-equidistribution of <2>-translates of measures on
@@ -102,9 +109,12 @@ programs]], on the terrain
 zone-localization lead splits into an anchor-local zone and a
 generic-offset zone where the repulsion actually lives]].
 
-**Upgrade.** Extract BLMV's explicit exponents at q = 3^n and
-check consistency against this claim's windowed table (18/18
-rung/sign points, author-recorded only, the table pass owed) and
+**Upgrade.** Extract the explicit exponents at q = 3^n -- now
+supplied directly by Gayfulin-Moshchevitin's 1/8 - eps and
+(log Q)^{-0.243+eps} statements, where BLMV's headline excluded
+the conductor -- and check consistency against this claim's
+windowed table (18/18 rung/sign points, author-recorded only,
+the table pass owed) and
 against L561's proper-segment fence plus the executed B(n,L)
 table: any window length above the effective-density threshold is
 provably repulsion-dead, and the surviving statement designs

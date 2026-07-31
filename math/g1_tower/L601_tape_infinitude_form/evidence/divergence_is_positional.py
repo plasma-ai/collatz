@@ -87,7 +87,11 @@ for name, w in tmpl.items():
         vals.append((N + 1, v.numerator.bit_length() - v.denominator.bit_length()))
     print(f"    {name:20s} DIV* = P_N(1+S_N), log2 magnitude at "
           f"N = {[m for m, _ in vals]}: {[b for _, b in vals]}")
-print("    (log2 of DIV* rising without bound  =>  divergent, positionally)")
+    bits = [b for _, b in vals]
+    assert all(bits[i] < bits[i + 1] for i in range(len(bits) - 1)), \
+        f"{name}: sampled log2 magnitudes must strictly increase, got {bits}"
+print("    (log2 of P_N(1+S_N) strictly increasing across the four sampled")
+print("     positions of each K=40 template -- a finite check, no unbounded claim)")
 
 for n in [27, 703, 26623, 99999]:
     word, x = [], n

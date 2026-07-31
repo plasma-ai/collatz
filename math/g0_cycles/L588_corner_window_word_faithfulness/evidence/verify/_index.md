@@ -30,7 +30,7 @@ re-verified independently.
 the batched area-2 shell docket): verdict refuted-as-stated on the
 unqualified first-descent sentence, framed theorem surviving.
 
-[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/run_all.sh|run_all.sh]]: Driver: all four legs plus the three flipping controls in one pass.
+[[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/run_all.sh|run_all.sh]]: Driver: all four legs plus the four flipping controls in one pass.
 
 [[g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/theta_star.py|theta_star.py]]: The Theta* certificate chain re-derived in exact arithmetic.
 

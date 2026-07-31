@@ -21,9 +21,10 @@ Since |D_{j-1}| < (4/5) 3^{q_{j-1}}/q_j by L372(S), (ii) is implied by
 
 This script proves the coalescence and the budget for the area-3
 three-consecutive-unit stratum -- the door's remaining three-distinct-unit
-component, restricted to adjacent support -- at every sign pattern, every local
-letter pattern, and every level j = 3..13, and checks the exclusion two ways
-(direct perturbed-word rho at j <= 8, and the coalesced formula at all levels).
+component, restricted to adjacent support -- at every sign pattern and every
+local letter pattern, and checks the exclusion by direct perturbed-word rho
+and by the coalesced formula at the levels its loops actually enter
+(j = 3..8; levels j >= 9 are covered by the envelope program only).
 """
 
 CF = [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55]

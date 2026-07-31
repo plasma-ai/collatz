@@ -52,12 +52,15 @@ capped ~$5 (probes P-1/P-2 of tmp/survey/LEADS.md preferred), REVIEW ~$8,
 COMMIT ~$4. The plan's $12+pad EXPERIMENT line superseded by the LEADS.md
 budget note.
 
-## Standing state (wind-down record)
+## Standing state
 
-Graded ledger current in memory/leads.md (survey wf_e0ffe4ce-88b + probe
-record tmp/experiment/SUMMARY.md). FILING DEBT open: no corpus filings yet
-— worth-a-node P-2/P-5 and durable notes await filing into L568's ladder;
-grade-only-plus-filing is the next iteration's first order unless the
-parent redirects. tmp/survey/ and tmp/experiment/ hold this sweep's
-artifacts — the next SURVEY launch resets tmp/survey/, so filing must
-precede any new fan-out. EXPERIMENT needs a hard cost cap in its own brief.
+Graded ledger current in memory/leads.md, filing state in its provenance
+block: P-2/P-5 filed as routes on L568's ladder (evidence green), notes
+batch landed (P-23 fold-in, P-20 certificate, P-3 outcome), named
+deferrals recorded with reasons. The deep-regime sweep's artifacts are
+archived at tmp/archive_deep_regime_sweep/ (SURVEY's byte-verified copy);
+tmp/experiment/ holds the filing-evidence probe record. A fresh fan-out
+launch may reset tmp scratch freely — everything durable is filed or
+archived. EXPERIMENT needs a hard cost cap in its own brief (the $12 cap
+briefed against the ~+17% codex overshoot landed ~$12.4 — calibrated).
+The queued survey pose lives in the leads ledger's provenance block.

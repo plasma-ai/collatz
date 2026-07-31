@@ -1,8 +1,9 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/evidence
 desc: |
-  Three independent exact-integer legs for the identification and the
-  L614 obstruction: the primary cylinder driver (unique lift at every
+  Three independent legs for the identification and the L614
+  obstruction, every verdict-determining comparison exact integer
+  (cross-multiplied counts, no float verdicts): the primary cylinder driver (unique lift at every
   hop of three word families to 4,096 hops, closed cylinder formula,
   affine iterate identity, both signs of the affine-square bridge,
   two-zero factor families at K = 261/300/512, the R_512 witness,

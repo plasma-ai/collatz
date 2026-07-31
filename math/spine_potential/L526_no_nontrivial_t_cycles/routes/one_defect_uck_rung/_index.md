@@ -101,8 +101,9 @@ word families are essentially disjoint even where cells coincide -- at
 convergent cells `gcd(p_j, q_j) = 1` forces `m = 1`, and the families
 differ in letter-validity outright -- and no statement subsumes the other:
 they share only the collapse TEMPLATE (multiply by an auxiliary conductor,
-regime-split the defect position, close large parameters by
-[[g1_tower/L328_rhin87_effective_measure/_index|L328]]), which is the
+regime-split the defect position, aim the large-parameter closure at
+[[g1_tower/L328_rhin87_effective_measure/_index|L328]] — prospective,
+not yet a proved closure on either home), which is the
 s-unit ascent architecture itself. This route is that template's
 bottom-band instantiation; the shell is its top-band one.
 
@@ -111,8 +112,11 @@ coordinates this route is the one-defect instance of the
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
 door's collapse template: D(C) plays D_{j−1}, the six-monomial relation
 plays the depth continuant's collapse, the regime split over b0 plays
-the door's seam-spread frames, and L328 closes large parameters on both
-sides. The door's 2.9 machinery does NOT transport as theorems (its
+the door's seam-spread frames, and the posed large-parameter
+inequalities on both sides are INTENDED to be L328-closable — a
+prospective closure, unproved: no committed leg on either home yet
+consumes L328, and the wording is candidate-strength until the cover
+predicates and their implications are proved. The door's 2.9 machinery does NOT transport as theorems (its
 selector consumes the convergent ladder's (W)/(G) data, which has no
 comb analogue yet); what transports is the battery ORDER — size first,
 valuation second, gcd last — and the door's normalization lesson (the
