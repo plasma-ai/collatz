@@ -24,16 +24,20 @@ updated: 2026-07-30T15:45:00Z
 
 **Reformulation lead, tier 0 (author-recorded).** Two layers, each with
 its implication direction and bridge obligation stated per the
-reformulation contract. Consumed rows at live tiers: L601 (tape seed
+reformulation contract. Inputs are named at live standing: L601 (tape seed
 identity, tier 0),
 [[spine_potential/L528_g2_prime_top_density_kill/routes/tape_anchor_bridge_package/_index|the
 tape/anchor bridge package]] (tier 0 route; its mint is a standing
 obligation, not an assumption),
+the explicit greedy-rule/band/cylinder fragments recorded on
 [[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]
-(tier 0), [[g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+(tier 0, not the page as a held edge),
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]
 (tier 0), L268(a)/L440(c) (tier 1), and — the consistency anchor —
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
-(tier 0).
+(tier 0). Only the tier-1 rows are held proof edges; every tier-0 input is an
+explicit bridge debt, conditional fragment, or context pointer as stated
+below.
 
 ## The object
 
@@ -86,11 +90,12 @@ digit rigidity) address the functional directly in these coordinates.
 
 ## Layer 2 — MI, the master instrument (instrument layer)
 
-No single non-tautological **theorem** of the common schema serves all
-three kill shells — the regime split is exact and final, and
-`dual_completion_demand_law` proves the sibling fact at content level
-(one normal form, three different filters, three refuting witnesses for
-any one-instrument class). What one statement CAN serve is the
+No single non-tautological **held theorem** of the common schema currently
+serves all three kill shells. The tier-0 `dual_completion_demand_law` records a
+candidate regime split at content level: one normal form, different proposed
+filters, one self-contained class-uniform counterexample, and two conditional
+fence reports. It does not prove that every possible common instrument is
+impossible. What one statement could serve is the
 **instrument**:
 
 > **MI.** A windowed lower bound for least representatives of the named
@@ -104,8 +109,12 @@ the single pinned `m = 92` conductor (finite, priced by the corner
 door's own bar); **L528's corner** needs polylog(`D`)-window escape
 infinitely often along log-band ladders (the band pins
 `Δ_N/2^{H_N} = Θ(N²)`, so tape termination at offset `t` needs
-`m(coset_N) ≤ N²·2^t` forever); **L527** needs the same ladder statement
-on quadratic-drift schedules. Calibration honesty, carried verbatim: the
+`m(coset_N) ≤ N²·2^t` forever). The filed tier-0 band-to-digit page records
+candidate exact digit and lift coordinates but leaves this adaptive pointwise
+nonavoidance gate open; those coordinates are not a proof edge here. Corrected
+CAP gives only finite localization and no categorical residual fence.
+**L527** needs the same ladder statement on
+quadratic-drift schedules. Calibration honesty, carried verbatim: the
 polylog middle band is Borel–Cantelli-critical — the random model
 predicts the kill with convergent margin, zero slack, the same `c = 1`
 boundary as the ledger sieve — so no counting or measure argument closes
@@ -121,7 +130,8 @@ dead on arrival.
 ## Lens
 
 Completion pair: Z₂ depth (the non-terminating digit tape) against R
-smallness (the `O(N²)` multiplier window the band supplies). The `+1`
+smallness (the `O(N²)` multiplier window supplied conditionally by the band).
+The `+1`
 enters as the terminating-expansion demand on the multiplier `M` — and
 the covariance answer is exact: at lane `c` the demand becomes "`M/c`
 terminates", false unless `c | M`, so the statement reads the lane

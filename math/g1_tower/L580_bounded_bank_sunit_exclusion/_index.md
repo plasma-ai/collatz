@@ -77,7 +77,7 @@ statement: |
   signed S-unit terms and the parity nondegeneracy); the +1 of v_2(x+1)
   enters through the anchor coordinates themselves. [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
 updated: 2026-07-30T06:38:15Z
@@ -153,8 +153,22 @@ finiteness is not a finite check).
 
 ## Current standing
 
-Proved, tier 0 — author-recorded this front, conditional on the cited
-Evertse import; the assembly was independently re-derived twice in-front
+Proved, tier 1 — conditional on the cited Evertse import, exactly as
+stated: the repaired pinned statement survived an independent fresh-context
+adversarial verification charged to refute it — the pooled repair-wave
+docket (L600, L601, L599, L428, then the spare lot L578, L579, L580), an
+isolated verify vehicle reading only bytes at pin
+`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
+refutation-failed: both repaired notes are accurate, the finite assembly
+reproduces, and the S-unit theorem's hypotheses are met. The card statement
+and proof are byte-identical to that pin at booking (the sole post-pin
+delta in the directory is a regenerated committed output JSON on a ladder
+lead's evidence, outside the statement; committed outputs carry no
+evidentiary weight). The tier is asserted by the commissioning front on the
+steward's independent pass, never by the author seat.
+
+Earlier standing, kept for the record: author-recorded this front,
+conditional on the cited Evertse import; the assembly was independently re-derived twice in-front
 (both nondegeneracy arguments, the place sets, the ratio recovery, the
 L29(i) step) and its checkable legs re-run from digest-verified copies
 with byte-identical outputs. The pooled independent docket pass (this

@@ -1,20 +1,24 @@
 {
-  "naming": {
-    "validate": [],
-    "allow": "",
-    "deny": "",
-    "pattern": null,
-    "min_length": null,
-    "max_length": null,
-    "leading_digits": true,
-    "reserved": []
-  },
-  "exclude": {
-    "patterns": [
-      "**/evidence/util",
-      "**/evidence/output",
-      "**/evidence/assets",
-      "**/__pycache__"
-    ]
-  }
+ "naming": {
+  "validate": [],
+  "allow": "",
+  "deny": "",
+  "pattern": null,
+  "min_length": null,
+  "max_length": null,
+  "leading_digits": true,
+  "reserved": []
+ },
+ "exclude": {
+  "patterns": [
+   "**/evidence/util",
+   "**/evidence/output",
+   "**/evidence/assets",
+   "**/__pycache__",
+   "**/evidence/aggregate_output",
+   "**/mixed_rung_output",
+   "**/independent_output",
+   "**/kill_test_output"
+  ]
+ }
 }

@@ -154,3 +154,17 @@ manager.
    locate its excess steps against the budget law.
 2. Re-run a fresh-context whole-statement verification against the
    narrowed scope and let the area manager grade the result.
+
+## Verification record (root docket #1, grade of record)
+
+The root's verify steward pass on this row returned
+**refuted-as-stated against its pinned statement**: the exact
+bit-budget premise and the committed exhibit SURVIVE; the pinned
+version's two vacuity consequences omitted the sporadic singleton
+inventory. The repair the verdict orders is already implemented by
+the statement as it now stands (the wall-estate repair pass, prior to
+the grade): sporadic singleton classes and symbolic responses along
+sporadic families are excluded from neither vacuity consequence,
+in-statement. Status stays proved, tier stays 0; the row is ready for
+regrade against the current statement — the regrade docket is the
+root's.

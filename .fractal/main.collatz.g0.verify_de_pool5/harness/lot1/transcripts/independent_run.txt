@@ -1,0 +1,124 @@
+==============================================================================
+CASE: S1 clean
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/s1_exact.py
+[PASS] atanh interval independently certifies a_0..a_14 — terms=24, digits=[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55]
+[PASS] recursive matching enumeration equals the stated K recurrence — pairs=78, first_problem=None
+[PASS] empty matching gives prod A <= K
+[PASS] all edge subsets dominate the matching sum
+[PASS] P <= q_j/q_(r+1) <= 2^(m-1)P
+[PASS] x_n <= 8/(a_(n-1)a_n), n=3..13
+[PASS] S1 logarithmic window by directed rational enclosures — pairs=78, first failing pair=None
+[PASS] claimed maximum residual occurs uniquely at (11,13) — certified residual=[0.7768937, 0.7768938]
+[PASS] claimed residual rounds to 0.7769 bits — [0.7768937, 0.7768938]
+[PASS] standard-word length/height identities through j=13
+[PASS] standard-word prefix property through j=13
+[PASS] exact horizon discrepancy alpha-2 < E_s-alpha*s < alpha-1 — seams=429614, first failing seam=None
+ARITHMETIC MODEL: Python integers/Fraction; CF and logarithms certified by directed rational atanh bounds; no floats.
+SUMMARY: pairs=78, failures=[]
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: S1 planted control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/s1_exact.py --control x_constant_1
+[PASS] atanh interval independently certifies a_0..a_14 — terms=24, digits=[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55]
+[PASS] recursive matching enumeration equals the stated K recurrence — pairs=78, first_problem=None
+[PASS] empty matching gives prod A <= K
+[PASS] all edge subsets dominate the matching sum
+[PASS] P <= q_j/q_(r+1) <= 2^(m-1)P
+[FAIL] x_n <= 1/(a_(n-1)a_n), n=3..13 — first failing n=4
+[PASS] S1 logarithmic window by directed rational enclosures — pairs=78, first failing pair=None
+[PASS] claimed maximum residual occurs uniquely at (11,13) — certified residual=[0.7768937, 0.7768938]
+[PASS] claimed residual rounds to 0.7769 bits — [0.7768937, 0.7768938]
+[PASS] standard-word length/height identities through j=13
+[PASS] standard-word prefix property through j=13
+[PASS] exact horizon discrepancy alpha-2 < E_s-alpha*s < alpha-1 — seams=429614, first failing seam=None
+ARITHMETIC MODEL: Python integers/Fraction; CF and logarithms certified by directed rational atanh bounds; no floats.
+SUMMARY: pairs=78, failures=['x_n <= 1/(a_(n-1)a_n), n=3..13']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: S2 clean
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/s2_interval.py
+[PASS] atanh interval independently certifies a_0..a_15 — terms=24
+[PASS] q_(j+1) >= q_3 = 5 for every j>=2 in sweep
+[PASS] alpha < 8/5 by 3^5 < 2^8
+[PASS] upper MVT constant: log2(ln2)+1/5 < -3/100 — ln2<3/4 and alpha<8/5 give the stronger upper bound -1/5
+[PASS] lower MVT constant: log2(ln2)-1/5 > -103/100 — ln2>2/3 and alpha<8/5 give the stronger lower bound -4/5
+[PASS] S2 exact interval sweep — rows=13
+ARITHMETIC MODEL: Python integers/Fraction; direct directed rational log intervals, not 100th-power or floating-point tests.
+SUMMARY: rows=13, failures=[]
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: S2 planted control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/s2_interval.py --control upper_offset_1
+[PASS] atanh interval independently certifies a_0..a_15 — terms=24
+[PASS] q_(j+1) >= q_3 = 5 for every j>=2 in sweep
+[PASS] alpha < 8/5 by 3^5 < 2^8
+[PASS] upper MVT constant: log2(ln2)+1/5 < -3/100 — ln2<3/4 and alpha<8/5 give the stronger upper bound -1/5
+[PASS] lower MVT constant: log2(ln2)-1/5 > -103/100 — ln2>2/3 and alpha<8/5 give the stronger lower bound -4/5
+[FAIL] S2 row j=2 — lower_ok=True, upper_ok=False, log2|D|=[0.000000, 0.000000]
+[FAIL] S2 row j=3 — lower_ok=True, upper_ok=False, log2|D|=[3.700439, 3.700440]
+[FAIL] S2 row j=4 — lower_ok=True, upper_ok=False, log2|D|=[12.804332, 12.804333]
+[FAIL] S2 row j=5 — lower_ok=True, upper_ok=False, log2|D|=[58.544855, 58.544856]
+[FAIL] S2 row j=6 — lower_ok=True, upper_ok=False, log2|D|=[75.097935, 75.097936]
+[FAIL] S2 row j=7 — lower_ok=True, upper_ok=False, log2|D|=[475.065211, 475.065212]
+[FAIL] S2 row j=8 — lower_ok=True, upper_ok=False, log2|D|=[1039.516508, 1039.516509]
+[FAIL] S2 row j=9 — lower_ok=True, upper_ok=False, log2|D|=[24711.253855, 24711.253856]
+[FAIL] S2 row j=10 — lower_ok=True, upper_ok=False, log2|D|=[50490.929386, 50490.929387]
+[FAIL] S2 row j=12 — lower_ok=True, upper_ok=False, log2|D|=[176232.916516, 176232.916517]
+[FAIL] S2 row j=13 — lower_ok=True, upper_ok=False, log2|D|=[301970.114042, 301970.114043]
+[FAIL] S2 row j=14 — lower_ok=True, upper_ok=False, log2|D|=[16785896.811400, 16785896.811401]
+S2 first failing witness: (2, True, False)
+ARITHMETIC MODEL: Python integers/Fraction; direct directed rational log intervals, not 100th-power or floating-point tests.
+SUMMARY: rows=13, failures=['S2 row j=2', 'S2 row j=3', 'S2 row j=4', 'S2 row j=5', 'S2 row j=6', 'S2 row j=7', 'S2 row j=8', 'S2 row j=9', 'S2 row j=10', 'S2 row j=12', 'S2 row j=13', 'S2 row j=14']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Corollary D clean
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/corollary_d.py
+[PASS] Corollary D lower bound on all 78 pairs — first failing pair=None
+[PASS] Corollary D symmetric upper bound on all 78 pairs — first failing pair=None
+[PASS] r=j-2 gives m=2, K=A_j, and (m-2)_+=0 — first failing j=None
+[PASS] epsilon_(j-2) < 8 — first failing (j,epsilon)=None
+PAIR (6, 8): bound=[185.3415, 185.3416], delta=[186.0142, 186.0143], 2Delta/alpha=[234.7238, 234.7239], window-threshold=[5.7238, 5.7239], row_ok=True
+PAIR (8, 10): bound=[11818.6763, 11818.6764], delta=[11819.4293, 11819.4294], 2Delta/alpha=[14914.4592, 14914.4593], window-threshold=[5.4592, 5.4593], row_ok=True
+PAIR (8, 11): bound=[11813.4136, 11813.4137], delta=[11817.1201, 11817.1202], 2Delta/alpha=[14911.5454, 14911.5455], window-threshold=[5.5454, 5.5455], row_ok=True
+PAIR (8, 12): bound=[11809.0933, 11809.0934], delta=[11816.6091, 11816.6092], 2Delta/alpha=[14910.9005, 14910.9006], window-threshold=[4.9005, 4.9006], row_ok=True
+PAIR (8, 13): bound=[11799.9874, 11799.9875], delta=[11810.0290, 11810.0291], 2Delta/alpha=[14902.5974, 14902.5975], window-threshold=[4.5974, 4.5975], row_ok=True
+[PASS] five displayed bound/exact/window rows reproduce at stated rounding
+ARITHMETIC MODEL: Python integers/Fraction; every logarithm and alpha is a directed rational atanh enclosure; no floats.
+SUMMARY: cf_terms=24, pairs=78, failures=[]
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Corollary D planted control
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/corollary_d.py --control eps_cap_5
+[PASS] Corollary D lower bound on all 78 pairs — first failing pair=None
+[PASS] Corollary D symmetric upper bound on all 78 pairs — first failing pair=None
+[PASS] r=j-2 gives m=2, K=A_j, and (m-2)_+=0 — first failing j=None
+[FAIL] epsilon_(j-2) < 5 — first failing (j,epsilon)=(2, Fraction(6, 1))
+PAIR (6, 8): bound=[185.3415, 185.3416], delta=[186.0142, 186.0143], 2Delta/alpha=[234.7238, 234.7239], window-threshold=[5.7238, 5.7239], row_ok=True
+PAIR (8, 10): bound=[11818.6763, 11818.6764], delta=[11819.4293, 11819.4294], 2Delta/alpha=[14914.4592, 14914.4593], window-threshold=[5.4592, 5.4593], row_ok=True
+PAIR (8, 11): bound=[11813.4136, 11813.4137], delta=[11817.1201, 11817.1202], 2Delta/alpha=[14911.5454, 14911.5455], window-threshold=[5.5454, 5.5455], row_ok=True
+PAIR (8, 12): bound=[11809.0933, 11809.0934], delta=[11816.6091, 11816.6092], 2Delta/alpha=[14910.9005, 14910.9006], window-threshold=[4.9005, 4.9006], row_ok=True
+PAIR (8, 13): bound=[11799.9874, 11799.9875], delta=[11810.0290, 11810.0291], 2Delta/alpha=[14902.5974, 14902.5975], window-threshold=[4.5974, 4.5975], row_ok=True
+[PASS] five displayed bound/exact/window rows reproduce at stated rounding
+ARITHMETIC MODEL: Python integers/Fraction; every logarithm and alpha is a directed rational atanh enclosure; no floats.
+SUMMARY: cf_terms=24, pairs=78, failures=['epsilon_(j-2) < 5']
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+CASE: Evidence-clause gap
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/evidence_gate_gap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen
+[PASS] frozen weak-gate carrier found at math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/s1_size_lemma_check.py
+[PASS] weak gate accepts d=9/10
+[PASS] exact claimed upper edge rejects d=9/10, because alpha-1<3/5
+[PASS] evidence-clause gap is exhibited
+ARITHMETIC MODEL: source-byte carrier check plus exact rational and integer-power comparisons; no floats.
+RUNNER VERDICT: PASS — return code 0, expected zero
+==============================================================================
+CASE: Evidence-clause planted repair
+COMMAND: .fractal/main.collatz.g0.verify_de_pool5/tmp/venv/bin/python .fractal/main.collatz.g0.verify_de_pool5/harness/lot1/evidence_gate_gap.py --frozen-root .fractal/main.collatz.g0.verify_de_pool5/tmp/frozen --control exact_gate
+[PASS] frozen weak-gate carrier found at math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/s1_size_lemma_check.py
+[FAIL] simulated exact gate accepts d=9/10
+[PASS] exact claimed upper edge rejects d=9/10, because alpha-1<3/5
+[FAIL] evidence-clause gap is exhibited
+ARITHMETIC MODEL: source-byte carrier check plus exact rational and integer-power comparisons; no floats.
+RUNNER VERDICT: PASS — return code 1, expected nonzero
+==============================================================================
+LOT1 HARNESS PASSED: 4/4 clean/finding legs passed and 4/4 planted controls/repairs flipped to nonzero.

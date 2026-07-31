@@ -248,3 +248,21 @@ link 4's ramp separation — construct a band word whose ramp-window
 factors are NOT `O_c(N)` — and re-derive the enclosure of `c_*`
 independently; the evidence driver (`evidence/main.py`, exit 0 = green,
 ~15 s) re-certifies every finite leg from this directory.
+
+## Adoption note (owning front, 4.11)
+
+ADOPTED into the ladder's reading order at the pincer's flank, graded
+on merits: candidate proofs with runnable exact-arithmetic legs,
+consumed rows read at live tiers, no closure claimed. The three
+mandatory audit contacts stated above are the adoption condition —
+the audit obligation is pooled-verification material (docket #6
+intake at this front). One composition contact, found at adoption
+and load-bearing for ranking: this page's `γ = (2−λ)/(λ−1)` IS the
+depth-2 density floor `p*` of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
+(the same formula) — the balance point this route's entropy cap
+prices is exactly the density threshold an all-odd low-lift tail
+must sustain to stay supercritical. The two instruments meet on the
+same grammar at the same constant from opposite sides (entropy
+above, parity below); a pose that composes them is charted next-lap
+material at this front.

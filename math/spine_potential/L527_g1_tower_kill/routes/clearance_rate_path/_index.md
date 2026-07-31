@@ -157,7 +157,16 @@ front's kill as its first gap in chain order is accepted as accurate.
    strict per-event form is dead in vivo — recharge runs to 13 on the
    forced substream), which solution counting cannot supply (ESS is
    exponential in rank), or a distinct-prime cap `s_N ≤ c·ln N`,
-   `c < 1/(2·18^9)`, opposite in direction to the exclusion itself. The
+   `c < 1/(2·18^9)`, opposite in direction to the exclusion itself.
+   And the bar is sharpened from the tape side by the collision
+   measurement
+   ([[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]):
+   the positive-entropy wall witnesses match the proved-killed rigid
+   family in every currency this map prices — clearance ladder, depth
+   floor, gap, bank profile, record drop — differing only in subword
+   entropy, so a candidate rate law that spends nothing on entropy is
+   pre-refuted by the pair, and height/envelope-admitting forms are
+   closed class-wide as a route to the bar. The
    tight face (`g = 1`) collapses to a three-term form with
    `Λ = log(1 + 1/(3^d m))`, so linear-forms effectivity prices depth
    in mantissa height — the bank currency again (route-class judgment:

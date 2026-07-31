@@ -1,0 +1,78 @@
+{
+  "status": "pass",
+  "arithmetic": "Python exact integers",
+  "cell": {
+    "j": 7,
+    "r": 5,
+    "p_j": 485,
+    "q_j": 306
+  },
+  "identity": {
+    "state": "z_s = q_r E_s - p_r s",
+    "reason": "equal z implies boundary-coordinate difference is an integer multiple of (p_r,q_r), and 2^p_r == 3^q_r (mod |D_r|)",
+    "bezout": {
+      "a": 46,
+      "b": 29,
+      "identity": "q_r*a - p_r*b = 1"
+    },
+    "geometric_orbit": {
+      "generator_G_mod_Dr": 218582928794300119,
+      "scale_C_mod_Dr": 106603072326570493,
+      "formula": "3^(q_j-1-s) 2^E_s == C G^z_s (mod |D_r|)"
+    },
+    "normalized_pin": {
+      "endpoint_delta": -5,
+      "formula": "x == 3^-1 (sum_s G^z_s + sum_i lambda_c_i G^z_i) / (G^endpoint_delta - 1) (mod |D_r|)",
+      "base_orbit_sum_mod_Dr": 197005260154072714,
+      "state_triple_checks": 32444,
+      "mismatches": 0
+    },
+    "factorization_checks": 305,
+    "factorization_mismatches": 0
+  },
+  "state_space": {
+    "interior_boundaries": 305,
+    "z_state_count": 46,
+    "z_min": -22,
+    "z_max": 23,
+    "term_residue_count": 46,
+    "allowed_signed_state_count": 57,
+    "max_site_multiplicity": 8,
+    "realized_signed_state_triples": 32444,
+    "distinct_pins_from_state_triples": 31939,
+    "site_configurations_per_state_triple": "7295302/32444"
+  },
+  "state_dp": {
+    "method": "left-to-right nonadjacency automaton keyed by sorted signed-z multiset",
+    "realized_triples": 32444,
+    "weighted_configurations": 7295302,
+    "matches_direct_factored_enumeration": true
+  },
+  "factored_census": {
+    "raw_signed_configurations": 36724408,
+    "letter_valid_configurations": 7295302,
+    "in_window_survivors": 0,
+    "window_misses": 7295302,
+    "zero_pin_count": 0,
+    "min_positive_pin": 64070629209548,
+    "min_positive_pin_configuration": [
+      5,
+      17,
+      94,
+      1,
+      -1,
+      -1
+    ],
+    "nearest_above_window_pin": 64070629209548,
+    "nearest_above_window_margin": 64070629006058,
+    "nearest_above_window_configuration": [
+      5,
+      17,
+      94,
+      1,
+      -1,
+      -1
+    ]
+  },
+  "seconds": 7.512990416988032
+}

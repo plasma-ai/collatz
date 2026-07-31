@@ -86,7 +86,7 @@ statement: |
   depths would overlap L528's H2 and register false progress.
   [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L577, L521, L134, L29]
 created: 2026-07-29T14:45:00Z
 updated: 2026-07-29T14:32:03Z
@@ -147,8 +147,19 @@ to N = 200.
 
 ## Current standing
 
-Proved, tier 0 — author-recorded this front; walked and re-derived on two
-independent in-front implementations. The pooled independent docket pass
+Proved, tier 1 — the repaired pinned statement survived an independent
+fresh-context adversarial verification charged to refute it: the pooled
+repair-wave docket (L600, L601, L599, L428, then the spare lot L578, L579,
+L580), an isolated verify vehicle reading only bytes at pin
+`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
+refutation-failed — the repaired eq21 leg is the actual clause-(c)
+consequence, has no bypass, and is exit-determining; the mathematical
+package and the O = 0 fence survived. The card directory is byte-identical
+to that pin at booking. The tier is asserted by the commissioning front on
+the steward's independent pass, never by the author seat.
+
+Earlier standing, kept for the record: author-recorded this front; walked
+and re-derived on two independent in-front implementations. The pooled independent docket pass
 adjudicated the pre-repair package refuted-as-stated on its
 evidence-coverage surface alone: the harness's eq21 pinch leg was
 decorative (its comparison was ORed with True) and its raw predicate —

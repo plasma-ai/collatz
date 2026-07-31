@@ -1,0 +1,14 @@
+{
+  "exclude": {
+    "patterns": [
+      "harness/*.py",
+      "harness/__pycache__/"
+    ]
+  },
+  "naming": {
+    "validate": [
+      "ascii",
+      "identifier"
+    ]
+  }
+}

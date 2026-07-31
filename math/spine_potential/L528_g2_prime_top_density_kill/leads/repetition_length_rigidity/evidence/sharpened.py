@@ -113,7 +113,7 @@ for nblocks in (8, 16, 32, 64, 128, 256, 512):
         f"  {nblocks:8d} | {best_j:5d} | {3*best_j:11d} | {v2:9d} |"
         f" {xs[t].bit_length():8d} | {supply.bit_length():17d}"
     )
-print("  v2(x_t+5) matches 3j on the nose: the rigidity is SATURATED, not slack —")
+print("  v2(x_t+5) equals or exceeds 3j; observed excess is at most 3 bits —")
 print("  the enemy's cylinder spends essentially its whole 2-adic budget on this")
 print("  one repetition, which is why no infinite realization can exist.")
 

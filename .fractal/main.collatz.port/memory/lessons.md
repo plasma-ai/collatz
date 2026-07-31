@@ -54,3 +54,15 @@ updated: 2026-07-30T21:23:55Z
   the lead directory (zone_ii_statement and barrier_unification are the
   precedents); `wiki update` generates the link rows — never hand-add
   them.
+- **A verdict printed but not bound to the exit is invisible to every
+  green run.** The zone_ii C4/C5 refutation: two probes computed their
+  verdicts (`CERTIFICATE VALID: False` printable) while `main.py` read
+  only their exit codes — so the harness said ALL PROBES PASS over a
+  falsified certificate. The two defective probes were exactly the two
+  without mutation coverage: every filed probe gets a planted mutation
+  that must flip the harness exit, no exceptions — printed PASS rows are
+  not the check inventory.
+- **Never commit evidence outputs, even staged ones.** A staging pass can
+  carry `output/`/`mutation_results.json` beside the drivers; strip them
+  at the filing pen (the hygiene state commits no outputs; in-place runs
+  regenerate them untracked).
