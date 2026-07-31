@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:33:11Z
-updated: 2026-07-31T13:38:54Z
+updated: 2026-07-31T14:24:11Z
 ---
 
 # memory
@@ -13,7 +13,7 @@ updated: 2026-07-31T13:38:54Z
 [[audits|audits]]: The attached AUDIT seat's per-iteration verdicts on this node's central
 products, with fingerprint tokens.
 
-[[report|report]]: Verdict-bearing draft for the frozen G1 verification docket, with the
+[[report|report]]: Verdict-bearing report for the frozen G1 verification docket, with the
 isolation record, per-row checklist, attacks, dependencies, and ordering.
 
 [[state|state]]: Durable current state of the frozen G1 five-row verification docket.

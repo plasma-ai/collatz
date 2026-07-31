@@ -1,7 +1,7 @@
 ---
 name: report
 desc: |
-  Verdict-bearing draft for the frozen G1 verification docket, with the
+  Verdict-bearing report for the frozen G1 verification docket, with the
   isolation record, per-row checklist, attacks, dependencies, and ordering.
 tags: []
 sources: []
@@ -19,28 +19,53 @@ updated: 2026-07-31T13:23:41Z
 - **Committed-byte rooted paths read for L600UNLOCK:** `math/g1_tower/L600_post_tape_universality/_index.md`, `math/g1_tower/L600_post_tape_universality/_proof.md`, and the complete `math/g1_tower/L600_post_tape_universality/evidence/` tree.
 - **Committed-byte rooted paths read for LIFTBIT:** `math/spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index.md` and its complete `evidence/` tree.
 - **Committed-byte rooted paths read for SURPLUS:** `math/spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index.md` and its complete `evidence/` tree.
+- **Committed-byte rooted paths read for THETA:**
+  `math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index.md`,
+  `derivation.md`, `literature.md`, `audit.md`, and the complete `evidence/`
+  tree.  The cited 1989 publication's pages 200–201 were separately checked
+  through the public GDZ primary-scan carrier; source and rendition hashes are
+  preserved in the verifier harness.
+- **Commissioned BANDFLOOR rooted path:**
+  `math/spine_potential/L527_g1_tower_kill/leads/band_return_seed_floors/`.
+  The pin contains no object at this path, hence no page, proof, or code tree
+  was available to read.
+- **Commissioned L610 spare rooted path:**
+  `math/g1_tower/L610_smooth_hop_exclusion_import/`.  The pin likewise
+  contains no object at this path.  The differently named pinned L610 ledger
+  link was recorded only to establish that it was not a permissible
+  substitute; none of that card's page, proof, or code bytes was read.
 - **Ledger context:** `math/lemmas.md` from the pin; dependency standing is checked separately against `git show main.collatz.g1:math/lemmas.md` at each verdict filing.
 - **Preserved verifier harness:**
   `.fractal/main.collatz.g1.verify_unlock_wave/harness/`.
 
 ## Independence
 
-- `git status --short --branch` printed only the verifier node seed as
-  untracked; `MERGE_HEAD` was absent. `git log --merges
-  main.collatz.g1..HEAD` printed no merge commit.
+- PREPARE recorded a committed-clean boundary before PLAN wrote its brief.
+  EXECUTE's fresh `git status --short --branch` then printed exactly one
+  expected untracked file, the current `101.2` plan, and no tracked change;
+  `MERGE_HEAD` was absent. `git rev-list --merges
+  f4816b2f15ec147d54bce68bf83b4954917bea10..HEAD` printed `<none>`.
 - `git merge-base HEAD main.collatz.g1` printed
   `f4816b2f15ec147d54bce68bf83b4954917bea10`, identical to the baseline
   recorded before the claim reads.
 - `git cat-file -e
   02207a9aca110aeca5ac89d8998ac1cb7b52a886^{commit}` resolved the literal
   pin.
-- The three rows and ledger were read only through `git archive` of that pin.
-  The resulting 39-entry tar archive has SHA-256
+- The first three rows and ledger were read only through `git archive` of that
+  pin; their 39-entry tar archive has SHA-256
   `2c2586861de92cc5d782825451dbf687593d996dac490c0646a4a1903184ad4e`.
+  THETA and the named spare paths were extracted afresh by the same pin-only
+  route.  Its 55-file manifest and per-file SHA-256 inventory have digests
+  `c0d593794dc61a15accd1d5ff29cacf970441ca93760253c20b9446aedcc9f7f`
+  and `bf4dae4d5cc6cdcdcb6ad509c2a25e1d3f0cba581475acf2bcb748c970b8e87f`.
+  BANDFLOOR was not silently omitted: exact-path object and archive probes both
+  printed that it is absent.
+
 - At the initial isolation check, two automatically created subscriptions to
   the parent public/outbox channels were removed before any message was
   consumed. `fractal radio subs` now prints only its header: the subscription
   table is empty, and no subscription was added.
+
 - Initial inbox metadata printed `0 unread (0 total)` and `[]`. A later
   metadata-only check listed one arrival, UUID `7244BD29`, from the
   commissioning parent at priority 10 with subject
@@ -516,9 +541,8 @@ criterion are silent on both.  The page separately fences the broader
    `d_J>=ceil(Q_{r_J}/5)` only on late pd anchors and only in TENDING form.
    On realized words, `x_{r_J}=P_{r_J}(M+S_{r_J})` and the LOCK
    `2^{d_J}<=x_{r_J}+1` reproduce the same demand. The law and the admission
-   that it adds no realized-orbit purchase survived as one object.
-4. **Wall witnesses versus wall rhetoric.** Put
-   `Y_J=2^{e_J}/3^{A_J}`, so `Phi_J<=Y_J`. On the linear ray,
+   that it adds no realized-orbit purchase survived as one object.  For the
+   wall witnesses put `Y_J=2^{e_J}/3^{A_J}`, so `Phi_J<=Y_J`. On the linear ray,
    `Y_{J+1}/Y_J=2^{d_J+2}/3^{d_J}<1` from `2^6<3^4`, and the ratio decays.
    On the `ceil(3d/2)` ray its square is bounded by
    `8(8/9)^{d_J}<1` from `8^19<9^18`, and tends to zero. This proves silence
@@ -601,57 +625,443 @@ parent at priority 8 (UUID `9AC70E51`).
 
 ## THETA (a) Restatement
 
-Pending-101.2; untouched under the current plan.
+The subject is the pinned lead's **“proof route and literature closure”** and
+**“growing-gap two-value extension”**, including their conditions, scope
+sentences, boundary, novelty/contact labels, and the complete named evidence
+tree.  The imported publication is part of the condition, not something this
+report purports to prove.
+
+Part A takes the constant-gap word
+
+\[
+v=1^{d_0}0^g1^{d_0+c}0^g1^{d_0+2c}0^g\cdots
+\]
+
+and, with \(q=(3/2)^c\),
+\(\xi=2^{d_0+g}/3^{d_0}\), and
+\(f_q(x)=\sum_{n\ge0}q^{-n(n+1)/2}x^n\), states the exact identity
+
+> **`ν(v) = −1 − (1 − 2^{−g}) ξ f_q(ξ)`.**
+
+Conditional on the Väänänen–Wallisser theorem quoted below, its one-point
+specialization makes \(f_q(\xi)\) irrational, hence so is the seed and every
+finite-prefix/eventual-shift transport.  The reusable face is that for every
+integer \(c\ge1\) and nonzero rational \(z\),
+\(T_{(3/2)^c}(z)\notin\mathbb Q\).  This is H1-blind: membership in the quarry is
+separate from the irrationality argument.
+
+For the growing-gap family
+
+\[
+v(d_0,g_0,c,h)=1^{d_0}0^{g_0}1^{d_0+c}0^{g_0+h}
+1^{d_0+2c}0^{g_0+2h}\cdots,
+\]
+
+put \(q=3^c/2^{c+h}\),
+\(\rho=2^{d_0+g_0}/3^{d_0}\), with all four parameters positive.  The
+statements of record are:
+
+> **R1(a).** In \(\mathbb Z_2\),
+> \(\nu(v)=-1-\rho[f_q(\rho)-2^{-g_0}f_q(\rho2^{-h})]\).
+
+> **R1(b), conditional.** If
+> \(h/c>\theta_*:=((\sqrt{17}-1)/4)\log_2 3-1\), then
+> \(\nu(v)\notin\mathbb Q\), with the same finite-prefix and eventual-shift
+> conclusion.
+
+> **R1(c).** If also \(h/c<\log_2 3-1\), then the word satisfies DIV* and H1
+> in the eventually-always TENDING form.  Thus the open corridor between the
+> two thresholds is a seed-irrational family inside the residual cell.
+
+> **R2.** Splitting the ladder into residue classes modulo \(k\) replaces
+> \(q\) by \(q^{k^2}\), leaves the Väänänen–Wallisser parameter \(\gamma\)
+> invariant, changes two points into \(2k\) points, and strictly worsens the
+> admissible threshold.  Hence subladder regrouping does not cross
+> \(\theta_*\).
+
+The boundary is part of the subject: \(1\le h\) and \(h/c\le\theta_*\) is an
+open strip for this method; super-linear schedules and general H1 words remain
+open; the row proves a family statement, not L527.  The filed novelty/contact
+labels say “the first APPLIED two-value 2-adic Tschakaloff instance,” while
+acknowledging the two-value theorem mechanism in the 1989 paper and a 1991
+measure-strength contact.
+
+**Conditionality decision:** import-conditional with the exact statement
+checked.  The 1989 SATZ says that for reduced \(q=r/s\), \(|r|>1\), \(s\ge1\),
+nonzero rational points distinct modulo \(q^{\mathbb Z}\), and
+
+\[
+\gamma=\delta(p)+\frac{\log|s|_p}{\log\max(|r|,s)}
+ <\Gamma(\ell,\sigma),\qquad
+\Gamma(\ell,\sigma)=
+\frac{2\ell(\sigma+1)+1-\sqrt{1+4\ell^2(\sigma+1)^2}}
+     {2\ell(\sigma+1)},
+\]
+
+every nonzero integer linear form in \(f(0)\) and
+\(f^{(\tau)}(\alpha_j)\), \(0\le\tau\le\sigma\), has a positive
+\(p\)-adic lower bound; \(\delta(p)=1\) for prime \(p\).  The page-image
+statement and substitutions were checked independently, but the published
+proof was not audited or reproduced.
 
 ## THETA (b) Checklist
 
-Pending-101.2; untouched under the current plan.
+1. **"almost all" quietly upgraded to "all";** **not triggered.**  The family
+   quantifiers are proved symbolically for every positive parameter tuple; the
+   finite grids are separately labelled machine checks.
+2. **induction that presupposes termination;** **not applicable.**  No orbit
+   termination induction occurs.
+3. **probabilistic or averaging heuristics presented as proofs;** **not
+   applicable.**
+4. **circular use of a statement equivalent to Collatz;** **not triggered.**  The
+   irrationality implication is a published theta-series input plus exact
+   algebra; DIV*/H1 membership is checked separately.
+5. **exceptional sets dropped from density arguments;** **not applicable.**
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers;**
+   **not triggered.**  The conclusion is expressly seed irrationality and the
+   finite-prefix transport has a nonzero rational multiplier.  It is not
+   promoted to a general integer-orbit conclusion.
+7. **finite verification (~2^71) cited as more than base-case coverage;** **not
+   triggered in the mathematical proof.**  The uniform conclusions follow
+   from displays, not the sampled grid.  A false coverage sentence is filed
+   below under reproducibility.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit.** **not triggered.**  R1(a) is an exact identity in \(\mathbb Z_2\), and
+   the DIV* check is on the actual word.
+9. **Model-class transport instead of entailment** (an instance of circular
+   use on the classification side): **not applicable.**
+10. **Uniformity over an infinite family asserted from finitely many
+    instances** (an instance of finite verification overreach): **not
+    triggered in R1/R2.**  No publication constant uniform in
+    \((d_0,g_0,c,h)\) is needed; the theorem is applied separately to each
+    tuple.  The finite checker does not establish the theorem.
+11. **Consequence sentences are claim surfaces**: **triggered.**  The
+    globally-worded “first APPLIED” novelty sentence has no exhaustive
+    literature warrant and conflicts with the pinned literature page's
+    explicit “novelty unresolved” standing.  A corpus-internal reading would
+    need to say so; the filed sentence does not.
+12. **Sequence quantifiers carry inventory bounds in the claim text**: **passes.**
+    The inventories are the four positive parameters, arithmetic run/gap
+    schedules, the open half-line/corridor, and residue modulus \(k\); H1 is
+    used only in its TENDING form.
+13. **Reproducibility notes are claims**: **triggered twice.**  The page calls ten
+    sampled \((c,h)\) pairs “corridor pairs,” but the checker list contains
+    \((2,2),(1,1),(3,2)\), whose ratios are outside the corridor.  Also the
+    checker docstring says all checks use exact integer/rational arithmetic,
+    while D2 makes an exit-relevant Boolean comparison with `math.sqrt` and
+    `math.log2` floats (D1 also prints a float).  Fresh reruns otherwise matched
+    the stated counts and printed `CHECKS=10 FAILURES=0`.
+14. **Verdict words spelled in full**: **passes in this report.**
+15. **Certified-bracket functions fail loudly**: **not applicable.**  The author
+    route has no capped enclosure routine; the verifier's power brackets are
+    exact and uncapped inside the declared finite search.
+16. **A harness leg with no failing input is decoration**: **triggered.**  Leg E2
+    calls `report(..., True, "by construction")`; no input or mutation can make
+    that claimed structural-silence leg fail.  It therefore does not evidence
+    its own clause.
 
 ## THETA (c) Weakest steps
 
-Pending-101.2; untouched under the current plan.
+1. **Two-value collapse.**  Let \(E_j=2^{r_j}3^{-A_j}\) at the start of block
+   \(j\).  Summing the geometric one-run gives
+   \(-E_j(1-(2/3)^{d_j})\).  Since
+   \(E_{j+1}=E_j(2/3)^{d_j}2^{g_j}\), summing and shifting yields
+
+   \[
+   \nu=-1-\sum_{j\ge1}(1-2^{-g_{j-1}})E_j.
+   \]
+
+   Here \(E_{j+1}/E_j=\rho q^{-j}\), hence
+   \(E_j=\rho^j q^{-\binom j2}\).  Splitting
+   \(1-2^{-g_0-h(j-1)}\) produces exactly the two points
+   \(\rho\) and \(\rho2^{-h}\), with no independence or sign term hidden.
+   For a finite number of blocks the omitted endpoint is exactly
+   \(E_J2^{-g_{J-1}}\), whose 2-adic valuation tends to infinity.
+
+2. **Publication threshold and clearing.**  At
+   \((\ell,\sigma,p)=(2,0,2)\),
+   \(\Gamma=(5-\sqrt{17})/4\).  If \(3^c>2^{c+h}\),
+   \(\gamma=1-(1+h/c)\log 2/\log3\), and elementary rearrangement gives
+   \(\gamma<\Gamma\) exactly when
+   \(h/c>\theta_*\).  If the denominator is larger, \(\gamma=0\).  The point
+   ratio is \(2^h\), never a \(q\)-power: its 3-adic valuation forces exponent
+   zero, then \(2^h\ne1\).  Assuming \(\nu=a/b\), multiplying R1(a) by
+   \(b3^{d_0}\) gives the nonzero-coefficient integer form
+
+   \[
+   (a+b)3^{d_0}f_q(0)+b2^{d_0+g_0}f_q(\rho)
+   -b2^{d_0}f_q(\rho2^{-h})=0,
+   \]
+
+   contradicting the imported statement.
+
+3. **Cell membership and regrouping.**  Once
+   \(2(d_j+g_j)\ge3c\), every later-anchor pd inequality follows termwise.
+   The clearance lower bound is
+   \((3c-2h)j+3d_0+3c-2g_0\to\infty\), so the cited H1 equivalence is used
+   only in TENDING form.  At run starts,
+   \(\log_2P_N=((c/2)(\log_2 3-1-h/c))J^2+O(J)\), proving DIV* in the
+   corridor.  For residue \(s\pmod k\), writing \(n=s+km\) gives
+   \(q^{k^2}\) and transformed point
+   \(\alpha^kq^{-k(2s+1-k)/2}\).  Thus the height and 2-adic logarithms in
+   \(\gamma\) both scale by \(k^2\), while the \(2k\) transformed points stay
+   distinct modulo \(q^{k^2\mathbb Z}\); the threshold strictly decreases.
 
 ## THETA (d) Strongest attack
 
-Pending-101.2; untouched under the current plan.
+I first attacked the imported theorem at its highest-risk seam.  A public
+primary scan of article pages 200–201 was independently fetched and visually
+read.  It confirms the exact reduced-fraction, point-coset, \(p\)-adic
+\(\gamma\), \(\Gamma(\ell,\sigma)\), and integer-linear-form statement used by
+the lead.  The page hashes, source carrier, exact paraphrase, and substitution
+audit are preserved in `harness/logs/theta/vw_statement_audit.txt`.  This checks
+statement fidelity only; the verdict keeps the import conditional on the
+published proof.
+
+The structurally disjoint program `harness/theta/attack.py` then used whole
+geometric blocks with the exact terminal term, not the author's letter
+generation/per-one series/cylinder residue; searched new logarithm brackets by
+descending-denominator integer-power comparisons, not the fixed `41/65` and
+`12/19`; and derived subladders explicitly by residue classes.  It printed five
+PASS lines and `CHECKS=5 FAILURES=0`, covering 1,008 finite identities, 6,400
+threshold pairs, 490 regrouped terms, 448 gamma-invariance cases, 23,744 point
+pair checks, 288 clearing specializations, and the six standing seeds
+`2^N-1,2^N-3,2^N-5` at `N=32,64`.  The named failing inputs include
+`(d0,g0,c,h,J)=(1,1,2,1,5)` for all three collapse mutations,
+`(c,h)=(2,1),(5,1),(1,1)` for threshold/corridor mutations, and
+`q=9/8, alpha=4/3, k=2, s=0, m=2` for replacing \(k^2\) by \(k\).
+
+The conditional mathematics survived those attacks.  The pinned subject as a
+whole did not.  The exact-arithmetic claim is false, the advertised ten
+corridor samples include three non-corridor points, and E2 is an unconditional
+`True` decoration.  These are direct source/code observations, not objections
+to style.  The “first APPLIED” label is also not warranted by the pinned
+literature audit, which says novelty remains unresolved.  Fresh author logs and
+the independent transcript are under `harness/logs/theta/`.
 
 ## THETA (e) Dependencies
 
-Pending-101.2; untouched under the current plan.
+The parent ledger was re-read from committed bytes at filing time.  L577 is the
+load-bearing corpus premise for pd, clearance, and the H1 TENDING equivalence;
+it meets the required dependency standing and has no stale mark.  The published
+Väänänen–Wallisser theorem is an external source rather than a ledger row; its
+statement and all substitutions were checked as described above, while its
+proof remains the explicit condition.
+
+Primary reading: references to L601 provide the name/definition of the 2-adic
+seed, DIV*, and the integer-realization target.  R1(a), the finite-prefix
+transport, and the DIV* estimate are re-derived on the subject page and again
+independently here, so the validity of R1/R2 does not ride on L601's full claim.
+L614 is a coverage target (“covers the linear saturation ray”), not a premise;
+the comb, SURPLUS, and L600 references delimit prior methods.  Under that
+classification clause (e) passes.
+
+Dual reading: if the filed phrases “tape never terminates (L601)” and “L601's
+DIV* display” are classified as consumption of L601's full equivalence rather
+than quoted, independently checked definitional material, clause (e) fails,
+because L601 does not meet the live dependency-standing threshold.  The
+commissioning chain must classify that boundary; the present verdict does not
+depend on choosing the stricter reading.
 
 ## THETA Verdict
 
-Pending-101.2; untouched under the current plan.
+**ROOT-TRIGGER ROW — THETA VERDICT: refuted-as-stated.**  The core R1(a),
+conditional R1(b), R1(c), and R2 derivations survived independent exact
+reproduction.  Conditionality is pinned as **import-conditional with the exact
+1989 SATZ stated and hypothesis-checked; the published proof is not audited**.
+The row nevertheless falls as filed because its named evidence makes a false
+exact-arithmetic claim, calls three outside points part of a ten-point corridor
+sample, contains a no-failing-input E2 leg, and carries an unsupported global
+novelty consequence.  The surviving conditional mathematics must be detached
+from those false audit surfaces before it can support a stronger verdict.
 
 ## BANDFLOOR (a) Restatement
 
-Pending-101.2; untouched under the current plan.
+The commissioning sentence makes the subject entirely referential:
+
+> **BANDFLOOR — the audit surface named on
+> `math/spine_potential/L527_g1_tower_kill/leads/band_return_seed_floors/`
+> itself (the page states its own audit surface; verify exactly that, at the
+> pin).**
+
+In my words, I was to quote and audit exactly the statement, displayed
+derivation, scopes, fences, and evidence named by that pinned page, without
+substituting a neighboring floor lead.  There is no such page at commit
+`02207a9aca110aeca5ac89d8998ac1cb7b52a886`: the directory, `_index.md`, and
+`evidence/` subtree are all absent.  Consequently the referent has no claim
+text to restate.  Inventing one from orientation prose or reading a later
+branch would violate the freeze.
 
 ## BANDFLOOR (b) Checklist
 
-Pending-101.2; untouched under the current plan.
+1. **"almost all" quietly upgraded to "all";** **not applicable.**  No pinned
+   mathematical sentence exists.
+2. **induction that presupposes termination;** **not applicable.**
+3. **probabilistic or averaging heuristics presented as proofs;** **not
+   applicable.**
+4. **circular use of a statement equivalent to Collatz;** **not applicable.**
+5. **exceptional sets dropped from density arguments;** **not applicable.**
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers;**
+   **not applicable.**
+7. **finite verification (~2^71) cited as more than base-case coverage;** **not
+   applicable.**
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit.** **not applicable.**
+9. **Model-class transport instead of entailment** (an instance of circular
+   use on the classification side): **not applicable.**
+10. **Uniformity over an infinite family asserted from finitely many
+    instances** (an instance of finite verification overreach): **not
+    applicable.**
+11. **Consequence sentences are claim surfaces**: **not applicable.**  There is no
+    page from which a consequence sentence can be read.
+12. **Sequence quantifiers carry inventory bounds in the claim text**: **not
+    applicable.**
+13. **Reproducibility notes are claims**: **triggered.**  The frozen-artifact
+    instruction says this rooted page and evidence tree exist at the pin; two
+    independent Git primitives show that instruction is false.
+14. **Verdict words spelled in full**: **passes in this report.**
+15. **Certified-bracket functions fail loudly**: **not applicable.**
+16. **A harness leg with no failing input is decoration**: **passes for the
+    verifier leg.**  Both absence algorithms must reject the neighboring
+    present THETA path; that named negative control passed.  No author harness
+    exists to audit.
 
 ## BANDFLOOR (c) Weakest steps
 
-Pending-101.2; untouched under the current plan.
+1. **Resolve the subject.**  `git cat-file -e
+   <pin>:math/spine_potential/L527_g1_tower_kill/leads/band_return_seed_floors`
+   returns nonzero.  The same call succeeds on the THETA control path.
+2. **Read and restate the page's own audit surface.**  This step cannot start:
+   `git archive --format=tar <pin> -- <BANDFLOOR path>` fails with “pathspec
+   ... did not match any files,” while the control archive has 29 members.
+3. **Re-run named evidence.**  There is no `evidence/main.py` or any other
+   evidence byte under the commissioned path, hence no author command to run or
+   printed result to read.
 
 ## BANDFLOOR (d) Strongest attack
 
-Pending-101.2; untouched under the current plan.
+`harness/bandfloor/attack.py` checks the literal pin through two different Git
+primitives: direct object lookup and archive pathspec resolution followed by
+tar-member inspection.  Both report BANDFLOOR absent.  Both report the pinned
+THETA neighbor present, so an always-absent implementation is the named failing
+input.  The transcript prints four PASS lines and `CHECKS=4 FAILURES=0` at
+`harness/logs/bandfloor/independent.txt`.  This is not an orbit-touching leg—the
+missing artifact supplies no orbit statement—so the standing saturation seeds
+are expressly inapplicable.
+
+This attack is stronger than searching for an algebraic counterexample: it
+shows that the only authorized artifact contains no proposition to judge.  No
+working-tree or later-commit substitute was opened.
 
 ## BANDFLOOR (e) Dependencies
 
-Pending-101.2; untouched under the current plan.
+There are no citations to classify because there are no subject bytes.  Clause
+(e) therefore cannot pass: no dependency list can be extracted, and no proof
+can be shown to rest only on claims meeting the live dependency-standing
+threshold.  This is not a failure caused by another batch row; it is the
+undefined frozen subject itself.
 
 ## BANDFLOOR Verdict
 
-Pending-101.2; untouched under the current plan.
+**refuted-as-stated.**  The commissioned assertion that the pinned path names
+its own audit surface is false: the path does not exist at the literal pin.
+Because the page and evidence tree are absent, no mathematical BANDFLOOR
+verdict can be inferred beyond this artifact-level refutation.  A replacement
+cycle must name a commit that actually contains the page; this verifier will
+not silently read a different world.
+
+## L610 (a) Restatement
+
+The spare commissions a re-verification of the card at
+`math/g1_tower/L610_smooth_hop_exclusion_import/`, specifically whether its
+batch-rule dependency standing reads clean against L591's landed repair at the
+pin.  No such rooted card exists at the pin.  The pinned ledger does contain an
+L610 row, but it links to the differently named
+`math/g1_tower/L610_two_run_hop_ceiling/`; substituting that card would change
+the frozen subject and is forbidden.  Thus there is no commissioned statement,
+proof page, evidence, or L591 citation to restate.
+
+## L610 (b) Checklist
+
+1. **"almost all" quietly upgraded to "all";** **not applicable.**  The named card
+   has no pinned bytes.
+2. **induction that presupposes termination;** **not applicable.**
+3. **probabilistic or averaging heuristics presented as proofs;** **not
+   applicable.**
+4. **circular use of a statement equivalent to Collatz;** **not applicable.**
+5. **exceptional sets dropped from density arguments;** **not applicable.**
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers;**
+   **not applicable.**
+7. **finite verification (~2^71) cited as more than base-case coverage;** **not
+   applicable.**
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit.** **not applicable.**
+9. **Model-class transport instead of entailment** (an instance of circular
+   use on the classification side): **not applicable.**
+10. **Uniformity over an infinite family asserted from finitely many
+    instances** (an instance of finite verification overreach): **not
+    applicable.**
+11. **Consequence sentences are claim surfaces**: **not applicable.**
+12. **Sequence quantifiers carry inventory bounds in the claim text**: **not
+    applicable.**
+13. **Reproducibility notes are claims**: **triggered.**  The spare instruction
+    names a frozen card path that does not exist.
+14. **Verdict words spelled in full**: **passes in this report.**
+15. **Certified-bracket functions fail loudly**: **not applicable.**
+16. **A harness leg with no failing input is decoration**: **passes for the
+    verifier leg.**  The same two absence algorithms must find the pinned L614
+    control path, and both did.  No author harness exists at the commissioned
+    L610 path.
+
+## L610 (c) Weakest steps
+
+1. Direct object lookup of `<pin>:math/g1_tower/L610_smooth_hop_exclusion_import`
+   returns nonzero.
+2. Archive pathspec resolution fails with “did not match any files,” while the
+   L614 control archive has eight members.
+3. The L591 dependency edge cannot be inspected: no commissioned card contains
+   it.  The differently named ledger card was not substituted.
+
+## L610 (d) Strongest attack
+
+The generic exact-path verifier at `harness/bandfloor/attack.py` was rerun on
+the L610 path with L614 as the present negative control.  Direct Git object
+lookup and independent archive/tar inspection agreed on absence; both control
+checks found L614.  `harness/logs/l610/independent.txt` prints four PASS lines
+and `CHECKS=4 FAILURES=0`.  This artifact leg is not orbit-touching and therefore
+does not consume the saturation seed family.
+
+## L610 (e) Dependencies
+
+Clause (e) cannot pass for the commissioned subject.  Without card bytes there
+is no L591 edge to classify, no proof whose premises can be enumerated, and no
+author evidence.  The live ledger's differently named L610 row is not evidence
+for a nonexistent frozen card.
+
+## L610 Verdict
+
+**refuted-as-stated.**  The spare's rooted card is absent at the literal pin, so
+the requested “reads clean against L591” assertion has no referent.  This is an
+artifact-level verdict only; it says nothing about the differently named L610
+card that was outside the commissioned path.
 
 ## Batch ordering
 
 The batch is adjudicated strictly in dependency order: L600UNLOCK, LIFTBIT,
-SURPLUS, THETA, BANDFLOOR. L600UNLOCK, LIFTBIT, and SURPLUS are complete in the
-current pass. THETA and BANDFLOOR remain named for the next pass. Spares
-remain, in order and unreached: L610; the sub_kappa
-terminating-tape quantifier audit; the M-plus/N promotion lot; the
-undercut-clearance dictionary transcription; L614.
+SURPLUS, THETA, BANDFLOOR.  Every docket row is discharged, with verdicts in
+that order: L600UNLOCK **refuted-as-stated**; LIFTBIT
+**refuted-as-stated**; SURPLUS **refuted-as-stated**; THETA
+**refuted-as-stated** (the root-trigger verdict, with its surviving
+import-conditional core stated separately); BANDFLOOR
+**refuted-as-stated** at the artifact level.  There is no batch-internal
+citation cycle.  L600UNLOCK was checked before all later rows; the later rows'
+references to one another were classified as premises, definitions, targets,
+or orientation in their respective dependency sections.
+
+The first spare, L610, was reached next and is **refuted-as-stated** at the
+artifact level: its commissioned path is absent.  Capacity is reserved for the
+independent audit and commit stages rather than starting another mathematical
+surface.  The following four spares are therefore handed up explicitly, in
+their mandated order: the `sub_kappa` terminating-tape quantifier audit; the
+M-plus/N promotion lot; the `undercut_clearance_dictionary` transcription lot;
+and the L614 surface re-check.  None has been adjudicated in this report.

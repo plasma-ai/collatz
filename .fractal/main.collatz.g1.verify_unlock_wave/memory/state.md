@@ -18,7 +18,7 @@ The radio subscription table remains empty and the inbox has not been opened.
 Metadata lists one sealed arrival, UUID `7244BD29`; its non-KILL/STOP body was
 not read.
 
-The first dependency-ordered tranche is discharged:
+The dependency-ordered docket is discharged:
 
 - L600UNLOCK: **refuted-as-stated** because two advertised primary-evidence
   legs are not exit-gating. The mathematical package survived the executed
@@ -33,8 +33,28 @@ The first dependency-ordered tranche is discharged:
   dependency standing. The criterion, mantissa identity, paired LOCK
   self-audit, and named wall arithmetic survived. Finding radio UUID:
   `9AC70E51`.
+- THETA: **refuted-as-stated** because the filed evidence's exact-arithmetic
+  scope is false, three advertised corridor samples are outside the corridor,
+  one method-reality leg is hard-coded true, and the global-looking novelty
+  label conflicts with the pinned novelty-unresolved audit. The conditional
+  R1/R2 mathematics survived. The external theorem is pinned only as an
+  import-conditional exact statement whose proof is not audited. Root-trigger
+  radio UUID: `57276B1F`.
+- BANDFLOOR: **refuted-as-stated** at the artifact level because the
+  commissioned lead path is absent at the literal pin. Two disjoint Git
+  primitives establish absence and find the neighboring present control.
+  Finding radio UUID: `93E710F3`.
 
-THETA and BANDFLOOR remain open in that order for the next plan. No spare row
-has been reached. The detailed report is [[report]]; exact reruns and preserved
-logs are under `../harness/`. The execution ledger is
-`../tmp/execute/RECORD.md`.
+The first spare, L610, is **refuted-as-stated** at the artifact level because
+its commissioned card path is absent at the pin; the differently named L610
+ledger card is not substituted. Finding radio UUID: `C3C0DD0D`. Four spares
+are explicitly handed up, in order: the `sub_kappa` terminating-tape
+quantifier audit, the M-plus/N promotion lot, the
+`undercut_clearance_dictionary` transcription lot, and the L614 surface
+re-check.
+
+The report-ready parent signal is UUID `44C93431`; its subject carries all five
+docket verdicts and the THETA root-trigger flag.
+
+The detailed report is [[report]]; exact reruns and preserved logs are under
+`../harness/`. The execution ledger is `../tmp/execute/RECORD.md`.
