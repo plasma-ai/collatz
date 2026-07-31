@@ -32,7 +32,7 @@ def conductor(a: int, k: int) -> int:
 
 
 def admissible(a: int, k: int) -> bool:
-    return 1 < conductor(a, k) < 2**a
+    return k >= 1 and 1 < conductor(a, k) < 2**a
 
 
 def residue(v: int, a: int, d: int) -> int:

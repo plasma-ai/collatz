@@ -37,8 +37,8 @@ or used.
 
 ## Setting
 
-Fix a family of rungs \((A_j,K_j)\), \(j=1,\ldots,J\) (possibly \(J=\infty\)),
-with \(A_1<A_2<\cdots\), and put
+Fix a family of rungs \((A_j,K_j)\), \(K_j\ge1\), \(j=1,\ldots,J\) (possibly
+\(J=\infty\)), with \(A_1<A_2<\cdots\), and put
 
 \[
  D_j=\lvert 2^{A_j}-3^{K_j}\rvert,\qquad 1<D_j<2^{A_j},
@@ -180,13 +180,24 @@ This replaces the ledger's design ruling. Read together:
 4. and the minimal repair is the canonical lift index at a single rung, not
    lift data at unbounded rungs.
 
-The translation ambiguity is real, and on this ladder it is fatal to a *bare*
-iff: Collatz-truth is not invariant under \(\nu\mapsto\nu+\Delta\), so a
-`Collatz ⟺ keyhole` statement posed on the transport spine with the
-residue/event family alone as its keyhole side is ill-posed — by up to three
-bits, with the repair named. The defect is a property of the ladder, not of
-the reading: Question 3 below exhibits an admissible ladder on which the
-ambiguity is one pair of seeds and the bare iff is well-posed.
+The translation ambiguity is real, structural, and harmless for statement
+formation. Structural: by (i) below no admissible ladder removes the
+\(\{0,1\}\) collision, so no retreat — tight or lossy — yields an injective
+coordinate. Harmless: the readings, with the fixed rung data, enumerate the
+exact fiber by a cross-rung lift filter, the fiber is a run of consecutive
+ordinary-integer translates, and infinite binary support is constant on it
+with an empty exceptional census; hence the tape iff-components admit
+bare-spine forms quantifying over every enumerated member (the sibling
+`bare_spine_composition` lead), and no lift index is needed for statement
+formation — only for faithfulness. The member quantifier is load-bearing,
+not decorative: in the exact fiber \(\{-6,\ldots,-1\}\), H1 holds at \(-6\)
+and fails at \(-5\), so a representative-only rendering is a different, and
+false, statement. No claim is made that reach-one truth differs inside any
+fiber — the pinned zero fiber's positive members \(1,\ldots,6\) all reach
+one — and noninjectivity alone entails no such difference. Question 3 below
+exhibits ladders on which the ambiguity is the one unavoidable pair; the
+lossy-regime composition prices it with the finite member quantifier
+instead.
 
 ## Question 3, closed: the exact minimum of the translation group
 
@@ -306,7 +317,14 @@ with the tight rungs \((A,1)\) inserted at heights \(A\) exceeding every spine
 rung already used, so that \(A_1<A_2<\cdots\) and infinitely many tight rungs
 occur. Then \(L^{**}\) is admissible, satisfies (LC), **contains the whole
 pinned transport spine**, and has the same conclusion as \(L^{*}\): its only
-non-singleton residue fiber is \(\{0,1\}\).
+non-singleton residue fiber is \(\{0,1\}\). An explicit such object is the
+finite pinned spine followed by all \((A,1)\), \(A\ge150\). Evidence scope,
+stated exactly: the executable certificate exhausts a finite both-roles
+ladder containing the transport-spine prefix through \((19,12)\) at modulus
+\(2^{21}\), and prints its containment and omission lists from the imported
+spine — the five deeper pinned rungs are not in that finite object; the
+whole-spine \(L^{**}\) is the displayed infinite ladder, its proof above,
+never the finite computation.
 
 *Proof.* The proof of (iv) uses only (a) that infinitely many rungs are of the
 form \((A,1)\), which forces \(-3\nu\in\{0,1,2\}\) exactly, and (b) the single
@@ -418,10 +436,15 @@ numerator/residue inversion — is re-proved above.
 
 ```sh
 python3 evidence/main.py
+python3 evidence/question3_sharp.py
+python3 evidence/question3_impossibility.py
+python3 evidence/mutation_audit.py
 ```
 
 Exact integers throughout; no third-party dependency; exhaustive where
-exhaustion is possible.
+exhaustion is possible. The sharp driver prints the finite both-roles
+ladder's spine containment and omission lists from the imported spine
+assignment, never a retyped one.
 
 ## What would upgrade it
 
