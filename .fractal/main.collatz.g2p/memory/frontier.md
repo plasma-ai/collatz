@@ -119,6 +119,54 @@ defect booked):**
   (extended_levels package; the peak-record floor mechanism).
 - (All prior bricks stand.)
 
+## 4.16 PREPARE census (pre-merge 6eccdd60)
+
+- **Merged**: parent 1.20 wave (one trivial display conflict on g1's
+  corridor_family_dimension resolved parent-side), gap_a 103.1,
+  gap_b 104.1, scout 23.20+23.21, pool7 105.1–105.3 (the deferred
+  merge executed). Indexes reconciled; math lint, ledger --check,
+  reflint all clean. No parked conflicts.
+- **Ledger moves landed**: L582 tier 2 ON MAINLINE (row verified in
+  merged lemmas.md; 652-line fidelity_report.md on the claim's
+  verify surface) — pool7 lot 5's "record refuted-as-stated" verdict
+  predates this record and needs reconciliation at adjudication, not
+  a repair. **L683 kernel triple landed** (`Collatz.L683.claim`,
+  tier 1) — FLOOR is now kernel-certified. L580 citation-form touch,
+  no tier move. Root docket #1 (L195/L196/L200) NOT in this wave —
+  L571 → L302 chain stays gated.
+- **New on my ladders from the parent wave** (verify-before-consume):
+  L528: pd_predecessor_closure lead (research 5.18, 310 lines) +
+  event_stream_reload_floor route; L568: anchor_transport_inventory
+  + anchor_lift_budget + order_coupling_law leads,
+  deep_stratum_self_lift + full_class_inventory_no_go routes (port
+  61.7 co-tending); L393: wave_minima_sunit_count lead (with L683
+  supersession note); L529: residual_region_map route. Research's
+  Verger-Gaugry venue KILLED (clone-site DOI, never-cite rider) —
+  closes the standing Verger-Gaugry debt line.
+- **Pool7 verdicts now on mainline** (report at the steward's
+  .fractal report.md): lots 3 (T7+P1) and 4 (L647)
+  refutation-failed; lot 1 (T1 coset clause+bridge) refuted-as-stated
+  (bridge rides an out-of-batch tier-0 premise); lot 2 (period-32
+  boundary) refuted-as-stated (heavy finite computations absent from
+  committed evidence); lot 5 (L582 record) refuted-as-stated but
+  likely MOOTED by the root's landed tier-2 record — reconcile; lot 6
+  (L643–L646) refuted-as-stated with an EXACT INTEGER COUNTEREXAMPLE
+  to L645(T1) on the first post-event transition + an independent
+  L247 strict-reading failure. Adjudication = this iteration's top
+  intake; custody freeze 508A54BD's period-32 pin now has its
+  verdict.
+- **Child trajectories, judged from committed diffs**: gap_a ON TRACK
+  (route gap_a_mod8_branch_criterion filed on L528, 764-line index +
+  corner-law evidence package); gap_b ON TRACK (route
+  gap_b_parity_bit_event filed on L528, exact reload ledger +
+  zero-gain obstruction, evidence green per its gate); scout ON TRACK
+  (23.20/23.21 graded two fan-outs whole: st import fails-as-posed
+  verdict lead on L565, fibre_lattice_repulsion_svp route on L568
+  with 13/14 falsification certificates, psi_shift_escape_display +
+  reprice_by_s_discriminator on L528, terras-constants g3 decode =
+  mintable candidate at its queue top); pool7 COMPLETE — retire at
+  MANAGE.
+
 ## Subtree (state at 4.15 REVIEW)
 
 - **Scout**: 23.20 delivered 3 worth-a-node leads (reprice_by_s;
