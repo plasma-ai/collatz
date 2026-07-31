@@ -5,8 +5,10 @@ desc: |
   orbit has convergent reciprocal sum over its odd points, and in
   fact the full actual-orbit reciprocal sum converges. Imported
   composition on Garcia-Tal (1999); survived a sealed independent
-  six-rung verification and non-author grading (tier 1). No
-  downstream kill sentence is part of the claim. Proved; map: T.
+  six-rung verification; kernel triple Collatz.L683.claim plus
+  non-author whole-statement fidelity audit fidelity-confirmed
+  (tier 2). No downstream kill sentence is part of the claim.
+  Proved; map: T.
 tags: []
 sources: []
 id: L683
@@ -24,7 +26,7 @@ statement: |
   twin control in evidence is a finite computational control on the
   method's machinery, not a proved twin statement. [map: T]
 status: proved
-tier: 1
+tier: 2
 lean: Collatz.L683.claim
 created: 2026-07-30T08:29:27Z
 updated: 2026-07-30T08:34:02Z
@@ -53,12 +55,30 @@ at `(M, d) = (3, 2)`. The full composition, source custody (frozen PDF
 SHA-256), verification record, and dual reading live on the import record:
 [[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]].
 
-The tier-1 standing is warranted by that record's chain: an independent,
-sealed, fresh-context six-rung verification (verdict refutation-failed,
-sixteen-item checklist closed) on a custody-frozen dossier, followed by a
-non-author commissioning grading that re-ran the structurally disjoint
-reproduction leg and the dyadic-summation leg fresh with byte-matching
-verdict lines and confirmed the sealed-inbox independence record.
+**Tier 2.** All three legs of the tier-2 warrant stand on this tree.
+(i) The named kernel declaration `Collatz.L683.claim` exists and passes
+the universal axiom audit (standard trio, no sorry, no native_decide) —
+the eight modules under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`.
+(ii) Whole-statement fidelity is confirmed by a non-author statement
+audit: the fresh-context steward `main.collatz.verify_l683_fidelity`,
+auditing at pinned commit `7840f2ce30cbd07cdf88029c005e29590e612c18`,
+returned **fidelity-confirmed** — the declaration's type renders the
+complete ledger statement whole (positive universal domain, exact
+shortcut map, actual-clock divergence, both reciprocal-series
+conclusions, quantifier order and constants), with no material
+omission, weakening, strengthening, undisclosed convention, or hidden
+definitional vacuity; the full audit report is adopted at
+`evidence/verify/fidelity_report.md`. The four author-record defects
+that report names are stale-locator/historical-rerun genre on the
+kernel lane's staging records, not on the frozen theorem type.
+(iii) The adversarial history beneath it: an independent, sealed,
+fresh-context six-rung verification (verdict refutation-failed,
+sixteen-item checklist closed) on a custody-frozen dossier, followed by
+a non-author commissioning grading that re-ran the structurally
+disjoint reproduction leg and the dyadic-summation leg fresh with
+byte-matching verdict lines and confirmed the sealed-inbox independence
+record. The warrant is the stewards' verification, never
+self-promotion.
 
 ## Scope, stated loud
 
