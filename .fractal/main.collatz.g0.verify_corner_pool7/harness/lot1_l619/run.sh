@@ -45,6 +45,34 @@ PY
     exit 1
   fi
   echo "CONTROL FIRED  author evidence rejects K+1 mutation (exit=$author_control_rc)"
+
+  MOD4_CONTROL_DIR="$NODE_DIR/tmp/lot1_mod4_control"
+  rm -rf -- "$MOD4_CONTROL_DIR"
+  mkdir -p "$MOD4_CONTROL_DIR"
+  cp "$FROZEN/$LOT_REL/evidence/main.py" "$MOD4_CONTROL_DIR/main.py"
+  "$PY" - "$MOD4_CONTROL_DIR/main.py" <<'PY'
+from pathlib import Path
+import sys
+
+path = Path(sys.argv[1])
+text = path.read_text()
+old = "(3 * x + 1) % 4 == 0"
+new = "(3 * x + 1) % 4 == 2"
+if text.count(old) != 1:
+    raise SystemExit("control setup failed: mod-4 conjunct carrier not unique")
+path.write_text(text.replace(old, new))
+PY
+  set +e
+  "$PY" "$MOD4_CONTROL_DIR/main.py" >"$MOD4_CONTROL_DIR/output.txt" 2>&1
+  mod4_control_rc=$?
+  set -e
+  cat "$MOD4_CONTROL_DIR/output.txt"
+  if [[ "$mod4_control_rc" -eq 0 ]]; then
+    echo "CONTROL MISSED  author evidence accepted mod-4 residue mutation"
+    exit 1
+  fi
+  echo "CONTROL FIRED  author evidence rejects mod-4 residue mutation (exit=$mod4_control_rc)"
+
   "$PY" "$SCRIPT_DIR/audit.py" \
     --root "$FROZEN" \
     --tail-max "$TAIL_MAX" \
@@ -52,7 +80,7 @@ PY
     --samples "$SAMPLES" \
     --word-gate-max "$WORD_GATE_MAX" \
     --controls
-  echo "CONTROL SUMMARY  7/7 checking-leg controls fired"
+  echo "CONTROL SUMMARY  8/8 checking-leg controls fired"
   exit 0
 fi
 

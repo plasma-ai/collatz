@@ -91,3 +91,77 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`.
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T02:55:07Z — 77.2
+
+**Central product:** the lot 2 (block_compression, cover-pricing walling
+brick) verdict-bearing section of `report/report.md` (§Lot 2, verdict
+**refuted-as-stated**) plus the preserved harness
+(`harness/lot2_block_compression/`) and Piece 0's lot-1 harness repair
+(`harness/lot1_l619/audit.py` summary split, `run.sh` mod-4 planted control,
+report §Lot 1 label updates).
+
+**Verdict: SURVIVED** — not refuted by this pass. Every load-bearing leg
+re-ran fresh under my own commands and every reported count, constant, and
+witness reproduced exactly.
+
+**What I re-ran and re-derived (fresh, from `tmp/audit/lot2/`):**
+
+- Adjudicating driver `audit.py --root tmp/frozen --scratch <own scratch>`:
+  exit 0, `SUMMARY 6/6 independent attack legs adjudicated`, identical
+  findings to the report — FINDING finite_closure (4^91 =
+  6.13e54-point family, finite closure ≠ nondegenerate interval), FINDING
+  truncation_bound (all-(5,2) prefix, c_k92 < 3 < 1995/601), PASS
+  corrected_finite_net (N_occ >= 1200537821090292873155, leaves >=
+  600268910545146436578), FINDING decimal_precision (T60−T0 =
+  −48605.299…, T80−T0 = +0.4388…), FINDING horn_floor_direction (P(4)=6
+  vs one-word actual language), FINDING evidence_gate_mutations (4 rc=0
+  sites), FINDING membership_reproducibility (docstring 65,536 vs loop 256).
+- Controls `controls.sh`: 8/8 CONTROL FIRED, each with a concrete failing
+  assertion — every survivor leg has a demonstrated failing input (the
+  lot-1 vacuity catch applied and passed).
+- Lot-1 repaired harness both modes: run prints the corrected split
+  (`4/4 independent attack legs; 1/1 fence-documentation row`), controls
+  print 8/8 including `author evidence rejects mod-4 residue mutation
+  (exit=1)`; the mutation runs on a copy with a uniqueness guard — frozen
+  bytes untouched.
+- Gate battery `scripts/test.sh`: exit 0, `steward gate battery: all green`.
+- Dependency check re-executed myself: `git show main.collatz.g0:math/lemmas.md`
+  at tip `019f03137a4d3ed1b31b8a8a7550edd2dd9689b9` (same tip the report
+  records) — L118/L229/L230/L370/L371 proved tier 1 no stale mark, L526
+  open, L573/L574/L575 and L619 proved tier 0, matching report (e) including
+  its two filed readings of the L619 mention.
+
+**Hand-checked mathematics the verdict rides:** the four exact map constants
+(r = 64/243, 128/243, 128/729, 256/729; c = 211/81, 665/243), both extreme
+fixed points ((211/81)/(115/243) = 633/115; (665/243)/(601/729) = 1995/601),
+the counter-witness inequality (c_k92 = 3(1−(2/3)^k92) < 3 < 1995/601, so the
+all-(5,2) error strictly exceeds r_max^91|I|), and the horn-2 countermodel's
+logic (subset premise yields an upper envelope, not a floor). All correct.
+
+**Witness fidelity at the frozen bytes (my own reads):** page lines 128–145
+(Lemma D's closure identification + r_max^91|I| corollary) and 190–192 (the
+P(n) floor sentence) say what the report claims; `comb_membership.py:40`
+(65,536) vs its `range(4**4)` loop; `full_modulus_congruence.py:91` prints
+FAIL without a failing exit; restatement (a) items 1–5 match the frozen
+Lemma A identity, Lemma C union-pieces floor, IFS system, scope paragraph,
+and the census's own prose-judgment label. Independence item 3's pin-parent
+fact verified: `95fc8d11^` = `af14b436…` = the merge-base.
+
+**Coverage note (not a defect):** I did not re-run the nine author-engine
+invocations myself; I read the captured `tmp/execute/lot2_rerun_77.2.out`
+(stamp 77.2, `AUTHOR RERUN SUMMARY 9/9`) and independently reproduced the
+load-bearing constants through the adjudicating driver, which the verdict
+actually rides. Bounded-audit judgment.
+
+**Audited-state fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-input hash — corpus surface untouched). Exact command run:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_corner_pool7/.fractal/main.collatz.g0.verify_corner_pool7`.

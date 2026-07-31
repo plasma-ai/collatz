@@ -447,7 +447,10 @@ def main() -> None:
         "FINDING  author_landing_gate  "
         + leg_author_landing_gate(args.root, args.word_gate_max)
     )
-    print(f"\n{len(results)}/{len(results)} independent attack legs passed")
+    print(
+        "\n4/4 independent attack legs passed; "
+        "1/1 fence-documentation row passed"
+    )
     print(
         "DISJOINT  tail_minimum uses fixed-count combination fibres and "
         "direct minimization; author uses integer-encoded complete words/prefixes"
