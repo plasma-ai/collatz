@@ -104,12 +104,15 @@ it at block \(j\) and then \(e_j\) halvings,
 equivalently \(v_{j+1} = 3^{k_j} v_j / 2^{k_j + e_j} + 1 - 2^{-e_j}\).
 Since \(3^{k_j} v_j / 2^{k_j+e_j} = v_{j+1} - 1 + 2^{-e_j} > y_{j+1} \ge
 x > 2^{73}\) by (R0), the additive term costs at most
-\(\log_2(1 + 2^{-73}) < 2^{-73}\) bits, and with (R1),
+\(\log_2(1 + 2^{-73}) < 2^{-72}\) bits (from \(\ln(1+u) < u\) and
+\(1/\ln 2 < 2\); the doubled constant is forced — \(\log_2(1+u) > u\)
+for \(u > 0\), so \(2^{-73}\) itself is not a valid budget), and with
+(R1),
 
-> \(W_{j+1} \le \delta\,W_j - e_j + 2^{-73}\), \(\quad\delta = \log_2 3\).
+> \(W_{j+1} \le \delta\,W_j - e_j + 2^{-72}\), \(\quad\delta = \log_2 3\).
 
 (The evidence engine budgets the slack at \(2^{-70}\) per step —
-conservative threefold headroom; accumulated over a 92-block cycle the
+conservative fourfold headroom; accumulated over a 92-block cycle the
 inflation is \(6.24\times10^{-3}\) bits against a 5.26 % margin.)
 
 **(R3) \(\Sigma_j k_j = K\)** — the odd steps partition into the \(m\) runs.
@@ -153,15 +156,21 @@ cycle minimum, so \(\nu \ge 1\) and in particular block 1 is small.
 > denominator is positive.
 
 *The climb.* Iterating (R2) from a start \(w\) gives, for a run of \(n\)
-consecutive blocks with no small block after the first,
+consecutive blocks with no small block after the first and per-step
+slack budget \(\varepsilon\) (any \(\varepsilon \ge 2^{-72}\) is valid
+per (R2)),
 
-> \(\Sigma\) of the run's \(W\)'s \(\le \mathrm{cap}(w, n) := w\,G_n -
-> (G_n - n)/(\delta-1)\), \(\quad G_n = (\delta^n - 1)/(\delta-1)\).
+> \(\Sigma\) of the run's \(W\)'s \(\le \mathrm{cap}_\varepsilon(w, n)
+> := w\,G_n - (1-\varepsilon)(G_n - n)/(\delta-1)\),
+> \(\quad G_n = (\delta^n - 1)/(\delta-1)\)
 
+— the slack is not absorbable: already at \(n = 2\) the slack-free
+display undercounts the stated recursion's yield by exactly
+\(\varepsilon\). The evidence runs \(\varepsilon = 2^{-70}\).
 The \(\nu\) small blocks cut the cycle into exactly \(\nu\) such runs; the
 run containing the minimum starts at \(W_1 = \log_2(x+1)\), the others at
 \(\le \log_2(Y+1)\). By (R1) and (R3),
-\(K \le \Sigma_j W_j \le \Sigma_{\text{runs}} \mathrm{cap}(start_r,
+\(K \le \Sigma_j W_j \le \Sigma_{\text{runs}} \mathrm{cap}_\varepsilon(start_r,
 len_r)\).
 
 *Evaluation.* At \(m = 91\) and \(Y = 2^{84} - 1\) every
@@ -180,14 +189,19 @@ evaluation.
 ## Saturation — the same instrument cannot reach m ≥ 93
 
 Rung: candidate proof (the floor leg) plus measurement. The family's
-inequality is \(K \le \mathrm{cap}(W_1, m)\), and by (R0) every admissible
-\(W_1 \ge \log_2(t_0+1) = 73.2504\); but
-\(\mathrm{cap}(92, 73.2504)/K = 1.49997 > 1\), so \(m = 92\) is never
-excluded, whatever cap on the minimum is supplied — excluding it would
-need \(W_1 \le 49.4044\) bits (\(x \le 7.45\times10^{14}\)), 23.85 bits
-below the forced floor (24.46 bits below the window top
-\(\log_2(X^*+1) = 73.8676\)). Conversely \(\mathrm{cap}(91, 73.2504)/K =
-0.9464 < 1\): the family's output is pinned at exactly \(m \ge 92\). The
+inequality is \(K \le \mathrm{cap}_\varepsilon(W_1, m)\), and by (R0)
+every admissible \(W_1 \ge \log_2(t_0+1) = 73.2504\); but already the
+slack-free \(\mathrm{cap}_0\) — a lower bound on every
+\(\mathrm{cap}_\varepsilon\), so evaluating it here is conservative —
+gives \(\mathrm{cap}_0(92, 73.2504)/K = 1.49997 > 1\), so \(m = 92\) is
+never excluded, whatever cap on the minimum is supplied — excluding it
+would need \(W_1 \le 49.4044\) bits (\(x \le 7.45\times10^{14}\)), 23.85
+bits below the forced floor (24.46 bits below the window top
+\(\log_2(X^*+1) = 73.8676\)). Conversely \(\mathrm{cap}_0(91, 73.2504)/K =
+0.9464 < 1\) — a best-case capacity comparison at the floor (the cap is
+increasing in \(W_1\), so this row alone excludes nothing; the \(m \le 91\)
+exclusion is the full \(\nu\)-split scan above): the family's output is
+pinned at exactly \(m \ge 92\). The
 consequences for the corner door are priced on
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|the
 corner_window door]]'s bar block.

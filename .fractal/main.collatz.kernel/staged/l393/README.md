@@ -28,7 +28,7 @@ landed green on its own (no grant application consumed).
 Tracked modules and their digests at filing (70.3):
 
 - `Definitions.lean`
-  `1e4fa2498422a6adfd45efec3b7009583e698d925683b16c33246ecf87ba3787`
+  `1e4fa2492ca57fccb70922f084c9e93d561febc45ae7a17eb6638e796bab3787`
   — the filed coordinates (`e_p`, `R_p = 3^p/2^{e_p}`, partial
   reciprocal mass, the L325 product `P_N`, `y_p`), the axis predicates
   (`L393Divergent`, `L393RatioDrifts`, `L393CofinallyTame`,
@@ -46,7 +46,7 @@ Tracked modules and their digests at filing (70.3):
   — the repaired attribution syntactically enforced), and clause (b)'s
   sole logical use, `l393_killDIV_iff_wholeTameSideEmpty_of_fakeDIV`.
 - `FakeDiv.lean`
-  `91113b98577677afea979efcbd51fce20de923e419a48ec8546563ee1194981b`
+  `91113b98802a056b2efed50c12c9c1e4b7add4c580e551449366f03bdd68981b`
   — clause (b), both filed sentences: `l393_fakeDIV_empty[_syracuse]`
   (the fake-DIV cell is empty; **one direction only** — no declaration
   concludes tameness from summability),

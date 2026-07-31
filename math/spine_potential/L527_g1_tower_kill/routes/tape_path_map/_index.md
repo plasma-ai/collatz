@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:28:00Z
-updated: 2026-07-30T06:28:00Z
+updated: 2026-07-31T15:20:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/tape_path_map
@@ -244,7 +244,25 @@ the two meet only at the war statement itself.
    demand now has a price: any general-word instrument must either
    leave the named move grammar (variable modulus / infinite points /
    higher-dimensional Mahler) or strengthen the approximation theorem
-   below Γ(ℓ,0).
+   below Γ(ℓ,0). PRICED EXACTLY — the threshold lever is now spent:
+   the strongest located print (Rochev 2011 Thm 1.1, p-adic m-point
+   cyclotomic-Hankel, statement primary-verified) buys exactly the
+   period-1 (two-point) quasi-affine fibers — whole-corridor, indeed
+   whole-quadrant — and no more in ANY encoding; each further period
+   costs a measured factor in the cyclotomic-dividend exponent
+   (2.2239 at period 2), and the uncovered set, drawn against the
+   DIV\*-free tape target, is a LOW band in `H/C` that fills the
+   corridor as the period grows
+   ([[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]],
+   tier 0, candidate; P1–P5 conditional on the Rochev import in the
+   safe direction, P6 unconditional). The corridor frame itself was a
+   category error against this map's own link 2: the corridor is
+   DIV\*, which the tape form does not consume — the R1 family's H1
+   boundary is `3c > 2h` (P6), and TIF\*_min restricted to the WHOLE
+   R1 family holds (P7, candidate, conditional on Rochev + R1(a)),
+   closing the R1 slice everywhere it meets the tape form's
+   hypothesis, including the off-corridor band
+   `log₂3 − 1 < h/c < 3/2` where H1 holds without DIV\*.
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's
@@ -262,7 +280,13 @@ DIV\*∧H1 family with `ν(w)` proved-candidate irrational — the first
 object of the exact kind t2's strengthened wall demands (consuming
 `ν(w)`-integrality). It kills a slice, never L527: the transfer gap
 from eventual-AP schedules to arbitrary DIV\*∧H1 words is the whole
-remaining distance and is named on the lead.
+remaining distance and is named on the lead. EXTENDED — the slice is
+now the whole R1 family at every positive parameter (P7 on
+[[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]],
+candidate, conditional on Rochev 2011 Thm 1.1 + R1(a)): every R1 word
+satisfying the tape form's H1 hypothesis (exactly `3c > 2h`, P6) has
+non-terminating seed — the low sub-corridor R1(b) never reached, and
+the off-corridor H1 band, included.
 
 **Second inhabitant asset (navigational, tier 0):** the post-tape
 entry theorem
@@ -309,4 +333,12 @@ at once: the proved-TIF\* territory expanded from one word to an
 uncountable all-rows family, and the whole envelope/complexity
 instrument class closed as a class-wide route — the surviving demand
 is exactly entropy-side integrality plus the pivot's second link.
-Navigation improved; distance did not.
+The corridor closure narrowed it a fourth time: the theta flank's
+threshold lever is SPENT (the strongest located print buys period 1
+in any encoding, and the whole R1 slice is closed at candidate rung
+wherever it meets the tape form's hypothesis), the corridor frame is
+corrected to the DIV\*-free tape frame, and the uncovered ground is a
+measured low band that fills the corridor as the schedule period
+grows — so the demand load concentrates yet again on the general-word
+transfer, now with the price of each further period stated as a
+number. Navigation improved; distance did not.

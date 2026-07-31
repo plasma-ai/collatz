@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T14:07:15Z
+updated: 2026-07-31T17:05:47Z
 ---
 
 # memory
@@ -20,12 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Current position of the keyhole mission: the anchor-carriage layer
-settled (three-field bijection iff-component, decided collision
-census, reading dichotomy, budget-reach pincer -- open hatch = a
-non-lift selection functional), S-dominance refuted cofinally on
-greedy L(6) (R1's keeper irreducibly conditional), the bare-spine
-and rigidity estate beneath, the scout 64.5 grading record, the
-L647 relate-back, and the 61.8 duties.
+[[state|state]]: Current position of the keyhole mission: hatch 4 decided both sides
+(orbit_selection_functional boundary + endpoint_height_reach's
+height collar, mandatory dyadic visits, rung-scale residue law --
+open remainder = the mandatory-visit census question), L690-L692
+minted with the kernel core landed, the carriage and rigidity
+estate beneath, the D1-D9 grades consumed with D7 repaired, the
+scout 64.7/64.8 grading records, the precision sweep, and the
+61.8/61.9 duties.
 
 ***
