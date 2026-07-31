@@ -38,7 +38,7 @@ desc: |
   closed-program verdict, never an enemy-class reduction.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T15:25:00Z
+updated: 2026-07-31T18:32:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
@@ -570,4 +570,3 @@ is a statement about words and realizers, not an instrument, so no
 ghost transport arises. What would sharpen it: a one-paragraph write-up
 graded fresh by the owning front, then citation from the corridor pages
 in place of the per-witness drivers where the stratum form suffices.
-
