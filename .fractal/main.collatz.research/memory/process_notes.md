@@ -2907,3 +2907,38 @@ seat.
   on the armed ledger; (6) evidence outputs are now fleet-wide
   gitignored (`**/evidence/output/`, regenerate-on-demand; tracked
   outputs stay tracked, new intentional commits use `git add -f`).
+
+## 136.1 PREPARE census (2026-07-31)
+
+- **Label aliasing, third jump:** the harness stamps this iteration
+  136.1 (continued run after the operator's pause-window deploy; prior
+  label 5.29). The 5.29 iteration ended AT its PREPARE — no PLAN ever
+  consumed the 5.29 deltas brief, so the 136.1 brief carries all its
+  mission-relevant deltas forward verbatim-in-substance. Nothing was
+  skipped; no iterations exist between 5.29 PREPARE and 136.1.
+- **Parent merge (`8634ac64`, one commit `9088cef5`, clean):** the
+  pause-window canon repairs. (1) `crew__00_prepare` canon page gains
+  the PREPARE order-of-acts paragraph (memory rules, then
+  `fractal node list`, before any merge — this branch's deployed steps
+  already carry it via `3c726976`; canon page and steps now agree).
+  (2) `steward__profiles` gains the fill-sheet seeding law — explicit
+  0/0/0 lockdown on the spawn line, battery populated byte-for-byte AT
+  seeding (stub battery = defective seed), seed gate exit-0 recorded
+  before start — **binds every future steward seed this node authors**
+  (extends the 5.3 checklist). (3) `canon_friction` gains the
+  credit-outage crash class: after any outage, **each node's first
+  attached seat re-anchors its iteration-keyed cadences explicitly** —
+  this iteration's PLAN owes that re-anchor (compass cadence,
+  per-iteration budget judgments) given the 5.29 → 136.1 jump.
+- **Children: all 13 terminal, zero unmerged commits on every branch,
+  no reconciliation debt.** No child merges this seat; trajectories
+  stand as judged in the 5.20/5.29 censuses.
+- **Standing docket unchanged by the merge:** top intake = grade the
+  verify_cycle2 steward report on the merged artifacts (root
+  countersigns; both lots refuted-as-stated — barrier_unification and
+  ladder_step_closure promotion candidates revert to awaiting-repair).
+  Scout hold (fifteenth) revisits at THIS iteration's MANAGE.
+- **Budget authority:** `helm/ledger.md` research row = 4,500 (matches
+  the state block); the harness session pool prints 4,250. PLAN runs
+  `fractal node cost remaining` attached and prices against the lower
+  reading until reconciled.
