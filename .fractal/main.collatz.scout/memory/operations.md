@@ -580,3 +580,33 @@ carries no model field — 6.3 precedent, disclosed each time.
   integer-realized words" inverts pin_deficit_ledger (full-par tails are
   the integer-realized ones). Agent 03 flagged it and let the card
   govern. REVIEW marks the ruelle row at grading.
+
+## 24.14 SURVEY operational findings
+
+- **Width-6 fan-out (2 audit + 4 survey), zero errors, zero retries**: run
+  wf_9027d9ef-721, launch 08:27:07Z, complete T+25.5 min, 992,188 subagent
+  tokens, 226 tool uses, 6/6 reports 35–51KB. Cost: SURVEY step ≈ $80 through
+  the weave (fan-out ≈ $67 by completion notice, weave/verification reads the
+  rest) — ABOVE the plan's $60+5.5 worst line and the $65 flex threshold.
+  Audit angles did NOT run cheaper than survey angles (both ~166k tokens avg);
+  price width-6 fan-outs at ≈ $67 + $12 weave from now on. FLEX LAW FIRED:
+  EXPERIMENT stood down whole (P-A/P-B carried to 24.15), REVIEW ordered
+  thin-seat — recorded in tmp/survey/LEADS.md's flex-status block.
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; meta.json
+  fable ×6; served claude-fable-5 on every assistant row, all six transcripts
+  (62–80 rows each). Fifth consecutive full-agreement iteration.
+- **Workflow surface change noted**: the Workflow tool now runs harness-tracked
+  in background and survives across turns (completion arrives as a
+  task-notification). The seat still held the turn with journal polls per the
+  skill; both signals (result-row count + report byte growth) worked as at
+  24.13. Poll-loop portability bug found and fixed: `$(grep -c ... || echo 0)`
+  emits TWO lines when grep exits 1 (count 0 + echo), breaking `[ -lt ]` —
+  capture grep -c output directly (it prints 0 itself). Also: long foreground
+  polls MUST pass the Bash tool's `timeout` parameter (default 120s moves the
+  command to background otherwise).
+- **Session-budget shape**: SURVEY seat opened ~$105; fan-out burn billed live
+  mid-flight (~$60 during the 25-min window). Six 35–51KB reports read whole
+  at deep context cost ~$3–4 each and were worth it (the weave's 13 entries +
+  convergence detection needed full reads). REVIEW seat opens with the
+  iteration at ≈ $95 spent of the $120 cap — grade-first is forced arithmetic,
+  not judgment.

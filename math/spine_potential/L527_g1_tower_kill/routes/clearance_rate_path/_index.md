@@ -47,7 +47,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    no tier rides the open shells.
 
 2. **HELD — [[g1_tower/L577_anchor_clearance_reduction/_index|L577]], the
-   anchor-clearance reduction (tier 0, read live; adopted from the root's
+   anchor-clearance reduction (tier 1, read live; adopted from the root's
    opening swing, minted this front).** H1 holds iff the clearance
    `Q_r → ∞` along pd anchors (TENDING); pd is positional on the anchor
    stream; the clearance obeys the one-block carry/reset recursion; the
@@ -60,7 +60,7 @@ front's kill as its first gap in chain order is accepted as accurate.
    repair of record).
 
 3. **HELD — the price board:
-   [[g1_tower/L578_clearance_financing_cap/_index|L578]] (tier 0, read
+   [[g1_tower/L578_clearance_financing_cap/_index|L578]] (tier 1, read
    live) over [[g1_tower/L521_lock_pinch_package/_index|L521]],
    [[wall/drift/L134_depth_capacity_ledger/_index|L134]],
    [[wall/drift/L63_quantified_drift_floor/_index|L63]], and
@@ -75,7 +75,19 @@ front's kill as its first gap in chain order is accepted as accurate.
    L305's stretch meter is the clearance identity in last-pd/next-pd
    coordinates, not a second bound; L328's per-hop deficit
    `1/(360·d^{13.3})` sums convergently along geometric depths, so the
-   measure does not price the moving mantissa target per hop.
+   measure does not price the moving mantissa target per hop. The board
+   now carries a supply-side ceiling in the odd-step clock: at every pd
+   anchor of a fixed orbit,
+   `Q_r ≤ 5(log₂3 − 1)·O_r + 5·log₂(M+1)` (L578(a) composed with the
+   anchor free zone
+   [[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]])
+   — clearance supply is at most linear in the odd-step count, slope
+   `< 2.925`, so any demand rate law requiring super-linear clearance
+   growth in `O_r` is refuted before pricing; and every effective
+   irrationality measure for `log₂3` is silent at every late anchor
+   (the anchor ratio `d_r/O_r` is bounded away from `log₂3` with margin
+   tending to 1 — the free zone's dead-route certificate; walling brick
+   L308(TL3) + L521's LOCK, both tier 1).
 
 4. **HELD — the demand fragments (tier 0, read live).** Freshness is
    priced, never free: `gcd(m, m') | 2^g − 1` per hop
@@ -341,15 +353,12 @@ that never reads one of these sites has not engaged this map.
 
 ## Composed-warrant honesty
 
-Links 2 and 4 (and L578 in link 3) are tier 0. The pooled verify pass
-has landed: all five docket rows (L577, L578, L579, the repaired L428,
-L580) came back refuted-as-stated with the load-bearing fragments
-surviving — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
-L579(i)–(iv)/(vi), the H1 ⟺ clearance equivalence, and L580's
-conditional reduction all held; the refutations hit the exclusivity
-wording, the O = 0 boundary, the inventory-free asymptotic and its
-missing constant, the schedule-vs-orbit separation overclaim, and the
-frozen-source claim — repairs filed on the rows. Grading per the
-commissioning contract is the owning front's; the held prefix warrants
-NAVIGATION ONLY, and tier is read live at every use. Tier is read live at every use;
-nothing here strengthens a row.
+The pooled verify passes have landed and the repaired rows are booked:
+L577, L578, L579, L580 hold at tier 1 (whole repaired statements,
+refutation-failed at isolated blind passes), L428's repaired
+equivalence survived at its row, and the load-bearing fragments this
+map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
+L579(i)–(iv)/(vi), L580's conditional reduction — are the repaired
+forms now on the ledger. The composed warrant through links 2–4 is
+the minimum over the held links; the held prefix warrants NAVIGATION
+ONLY. Tier is read live at every use; nothing here strengthens a row.

@@ -1,15 +1,18 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence
 desc: |
-  Evidence legs for stage (a): the end-marked encoding driver
-  (encoding_driver.py) and the disjoint regeneration audit
-  (independent_audit.py) over the registered 2,360-transition domain,
-  compact verdict records (result.json, audit.json), and the
-  nonregularity note fencing stage (b) (locality_boundary.md).
+  Stage-(a) legs: the end-marked encoding driver and the disjoint
+  regeneration audit over the registered 2,360-transition domain,
+  verdict records, and the nonregularity note fencing stage (b)
+  (locality_boundary.md). stage_b/ carries the stage-(b) legs:
+  the digit schema, the literal/typed smokes, the 223-rule compact
+  system with the binary quota tape, the controller audit, the
+  encoding-lemma and bridge-scope notes, and the quota-gap
+  certificate.
 tags: []
 sources: []
 created: 2026-07-31T06:35:17Z
-updated: 2026-07-31T06:36:26Z
+updated: 2026-07-31T11:35:58Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence
@@ -30,4 +33,16 @@ load-bearing obligations.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/result.json|result.json]]: ...
 
+[[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/_index|stage_b/]]: Stage-(b) legs: the pre-registered formulations, the 72-rule
+digit schema (RULE_SCHEMA.md), the literal and typed rewrite
+smokes, the 223-rule compact typed system with the binary quota
+tape, the static controller audit, the encoding-lemma /
+bridge-scope / malformed-factoring notes, the integer-exact
+quota-gap certificate, and the fresh stage-(a) rerun wrapper
+with the source hash. Verdict JSONs beside each leg.
+
 ***
+
+Stage-(a) legs live at this level; the drafted-and-deepened
+stage-(b) legs live under stage_b/. The route page carries the
+summarized records for both stages.
