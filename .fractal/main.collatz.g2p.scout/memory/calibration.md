@@ -2,9 +2,9 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed to a $1740 cap (fifth re-arm, inbox
-  95BED2A3, +$440 = 4 priced iterations, reserve $70); the
-  graded-lead ledger carried forward terminal-clean.
+  tranche state: re-armed at continue with a fresh counter (sixth
+  re-arm, post-pause relaunch; cap $1740, reserve $70, ~15-16 priced
+  iterations); the 23.23 probe-verdict debt is cleared and filed.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -12,6 +12,32 @@ updated: 2026-07-29T15:16:23Z
 # calibration
 
 ## Probe-first (no-launch) iteration shape — recorded
+
+- EIGHTH recording (NEWEST; price grade-first-with-audit-queue from
+  this), grade-first shape clearing a four-verdict debt with a
+  three-item pre-registered audit queue (Q1 candidate-proof 4-leg
+  adversarial audit; Q2 fixed-weight benchmark with three deepening
+  pushes — lemma + generalisation + factorisation; Q3 dodge-budget
+  calibration): front PREPARE+SYNC ~8.2 + PLAN ~5.1 + SURVEY
+  (no launch: archive shasum verify + 2 pre-flight reads + manifest
+  block) ~4.7 = $18.2 through SURVEY (the EXPERIMENT gate read it
+  exactly). EXPERIMENT line ~$6.5 — three items, all with
+  FORMULATION-first discipline, verdict JSONs, deepening pushes
+  inside the line (fast: everything exact-arithmetic, no compile).
+  REVIEW ≈ $17-20 carrying: verdict verification from disk, 33-file
+  evidence adoption across TWO route dirs (byte-exact .txt for memos
+  — the sha trick — .py/.json/.tsv unlinted), two main.py temp-copy
+  dispatchers (write + run + one field-type fix), two route-page
+  folds, 5 ledger rows, 4 desc trims for the 500-char lint line,
+  gates, digest. COMMIT ~4.5 projected. Whole shape ≈ $51-56 —
+  the plan's $44-60 band held. Lessons: (a) temp-copy dispatcher
+  main.py (copy dir → run → assert JSON fields) keeps evidence dirs
+  byte-stable across re-runs — REUSE; (b) verdict JSON field types
+  are strings sometimes (gap_ratio_exact="1") — assert str(); (c) a
+  seat that archives its own outputs (audit_2323 archive copy) makes
+  the purge law free.
+
+## Probe-first (no-launch) iteration shape — recorded (prior)
 
 - SEVENTH recording (NEWEST; price probe-first-with-heavy-filing from
   this), three-item parent-docket queue (c'(tau) exact census with
@@ -600,3 +626,23 @@ updated: 2026-07-29T15:16:23Z
   journal reads worked cleanly (three ~9-min polls, ~$1–2 each at long
   context; the SESSION meter includes live subagent burn — the $63/$70
   thresholds read correctly mid-flight).
+
+## Tranche state: RE-ARMED at continue, SIXTH time (fresh counter; CURRENT)
+
+- The sponsor-ordered full pause (credit outage) stopped the run
+  mid-23.23-EXPERIMENT; the operator relaunched this node as a
+  continue with a FRESH spend counter: cap $1740, remaining ~$1738.75
+  at first PREPARE, reserve $70, max_iter_cost still $100 (the
+  parent's mooted 100→130 width remedy NOT applied). Effectively a
+  whole re-armed tranche: ~15–16 fully priced iterations at the
+  observed ~$100–110 band. The parent frontier's "re-arm decision is
+  NOW (+$400 or retire)" was OVERTAKEN by this relaunch; say so in the
+  first COMMIT digest so the parent's MANAGE stops carrying it.
+- 23.23 partial-iteration recording: front (PREPARE+SYNC+PLAN) ≈
+  $14.44 at EXPERIMENT dispatch (gate_verdict.json, recorded);
+  EXPERIMENT ran detached and was killed by the pause AFTER writing
+  all four verdicts + SUMMARY.md (its own step cost NULL — killed
+  before flush; treat the $14.44 front figure as the floor of 23.23's
+  true cost). No REVIEW/COMMIT ran; the debt was cleared by the
+  grade-first-with-audit pass recorded at the top of this page
+  (grades in leads.md, evidence filed on both route pages).

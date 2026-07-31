@@ -1,0 +1,85 @@
+{
+  "item": "D",
+  "driver_assertions": "PASS",
+  "outcome": "survived-probe",
+  "V": 2,
+  "ensembles": {
+    "all_blocks_d1to4_g1to2_len1to5": {
+      "words": 37448,
+      "prefixes": 144448,
+      "h2": 144448,
+      "t_nonzero": 115408,
+      "intersection": 115408,
+      "nonzero_outside_h2": 0,
+      "display_checks": 115408,
+      "mutation_rejections": {
+        "drop_epsilon": 144448,
+        "flip_deposit": 144448,
+        "halve_scale": 144448
+      },
+      "nonzero_h2_fraction": 1.0
+    },
+    "separator_codes_macros1to8": {
+      "words": 510,
+      "prefixes": 6662,
+      "h2": 6662,
+      "t_nonzero": 6064,
+      "intersection": 6064,
+      "nonzero_outside_h2": 0,
+      "display_checks": 6064,
+      "mutation_rejections": {
+        "drop_epsilon": 6662,
+        "flip_deposit": 6662,
+        "halve_scale": 6662
+      },
+      "nonzero_h2_fraction": 1.0
+    },
+    "separator_deep_40macros_three_words": {
+      "words": 3,
+      "prefixes": 237,
+      "h2": 237,
+      "t_nonzero": 218,
+      "intersection": 218,
+      "nonzero_outside_h2": 0,
+      "display_checks": 218,
+      "mutation_rejections": {
+        "drop_epsilon": 237,
+        "flip_deposit": 237,
+        "halve_scale": 237
+      },
+      "nonzero_h2_fraction": 1.0
+    },
+    "greedy_bands_c2_c1p5_60blocks": {
+      "words": 2,
+      "prefixes": 118,
+      "h2": 118,
+      "t_nonzero": 94,
+      "intersection": 94,
+      "nonzero_outside_h2": 0,
+      "display_checks": 94,
+      "mutation_rejections": {
+        "drop_epsilon": 118,
+        "flip_deposit": 118,
+        "halve_scale": 118
+      },
+      "nonzero_h2_fraction": 1.0
+    }
+  },
+  "total": {
+    "words": 37963,
+    "prefixes": 151465,
+    "h2": 151465,
+    "t_nonzero": 121784,
+    "intersection": 121784,
+    "nonzero_outside_h2": 0,
+    "display_checks": 121784,
+    "mutation_rejections": {
+      "drop_epsilon": 151465,
+      "flip_deposit": 151465,
+      "halve_scale": 151465
+    },
+    "nonzero_h2_fraction": 1.0
+  },
+  "elapsed_seconds": 1.47956691600848,
+  "scope": "Exact finite e4 ensemble species; no inference about the infinite tail condition."
+}

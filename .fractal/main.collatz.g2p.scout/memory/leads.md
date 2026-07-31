@@ -4587,6 +4587,14 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   whole); the entry-6 scope debt (Lemma-ST source statement + window
   quantifier) stays named on the financing route page. The filed lead page
   itself stands untouched.]
+  [mark, PREPARE reconciliation, later wave: consumption DEEPENED — the
+  parent's board now carries the lemma_st_scope door (G3) RE-PRICED
+  import → MINT, citing this verdict by name ("no reachable ST
+  statement exists anywhere — scout's lemma_st_import_verdict,
+  adopted"), with g*(j) declared definable in-tree as the census
+  capacity crossing (the st_mint_census_dwell decode, adopted
+  alongside) and L538(ii) quantifiers ruled non-importable (orthogonal
+  basis).]
 - **st_mint_census_dwell** — grade: WORTH A NOTE (the probe IS the
   upgrade; NEW TOP of the probe queue; not-probed — EXPERIMENT was
   plan-committed to the SVP probe this pass). Constants decode exactly
@@ -4625,6 +4633,10 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   a non-census instrument is required. Probe-queue TOP clears; the
   (DECAY) instrument hunt is a named survey-aim candidate in the 23.22
   deltas brief.]
+  [mark, PREPARE reconciliation, later wave: consumption DEEPENED — the
+  g*(j)-definable-in-tree decode (census capacity crossing) is adopted
+  on the parent's board as part of the G3 lemma_st_scope door re-price
+  (import → MINT).]
 - **orbit_prefix_fair_share** — grade: WORTH A NODE (probed THIS pass by
   the SVP sub-probe below; folds into the fibre_lattice_repulsion_svp
   route entry — same repulsion object, one idea one directory). Idea
@@ -4808,6 +4820,20 @@ archimedean scale 2^j read through L568(1)'s zero-run dictionary.
   reduction shrinks the demand to order-21 at ONE archimedean scale, the
   first finite target this wall has had on the route.
   FILED: routes/carry_flatness_instrument/ on L565's ladder.
+  [mark, PREPARE reconciliation: CONSUMED — 23.22 merged to the
+  mainline; the route is IN TREE on L565's ladder; the parent's board
+  reconciliation notes it at the board_composition seam ("inform,
+  never support"), and the parent's UNEXECUTED 4.16 MANAGE docket
+  names carry-flatness as the primary target of the mooted
+  decay_confinement seed retune ($800 leaf). FLAG, bears directly: the
+  23.23 kill-first probe (queue #2, g=18..22) FIRED on disk —
+  falsified-as-probed with a CANDIDATE-PROOF obstruction
+  (prefix-code/Hamming-tail collision excess 2^{(0.0528+o(1))g} on
+  canonical near-critical fibres; tmp/experiment/SUMMARY.md item A) —
+  UNGRADED; this iteration's REVIEW audits the clipped-code converse,
+  rotation multiplicity, and entropy asymptotics, grades, and the
+  COMMIT digest must reach the parent BEFORE the decay_confinement
+  spawn consumes the route as-stated.]
 - **within_budget_transfer** — grade: WORTH A NODE (cheap: one page +
   one exact evidence harness). Terras partition is EXACT within the
   digit budget (word prob 2^(-E_t) = uniform-B_j frequency +-1 while
@@ -4823,6 +4849,9 @@ archimedean scale 2^j read through L568(1)'s zero-run dictionary.
   sign-site = tilt around the drift log2 3 - 1; ghost answer = consumes
   the uniform 2-adic digit law. FILED: routes/within_budget_transfer/
   on L565's ladder.
+  [mark, PREPARE reconciliation: CONSUMED — 23.22 merged to the
+  mainline; the route is IN TREE on L565's ladder; noted at the
+  parent's board_composition seam ("inform, never support").]
 - **l341v_union_bound_anatomy** — grade: WORTH A NOTE (mechanism frame;
   folded into the flatness route's mechanism section, ledger row here).
   The growing term 2^(4.768+1.50658g) enters L341(v) as the union bound
@@ -4937,3 +4966,167 @@ zero reports), fresh relaunch delivered 3/3 (620,706 subagent tokens,
 claude-fable-5 uniform); iteration overruns the $100 cap (~$107-110
 projected) — cause: orphaned launch + double-session front; EXPERIMENT
 stand-down was the recorded mitigation.
+
+## PREPARE reconciliation — post-pause continue, parent 4.24 wave merged
+
+Standing state after the sponsor-ordered full pause (credit outage;
+operator stop cascaded root → parent → children mid-23.23-EXPERIMENT)
+and the operator relaunch as a continued node with a FRESH counter
+(tranche state: calibration's sixth re-arm section; effectively a
+whole re-armed tranche, $1740 cap, reserve $70). The parent's re-arm
+decision recorded in its frontier ("+$400 or retire, decision NOW")
+was OVERTAKEN by the relaunch.
+
+**UNGRADED DEBT — CLEARED (grades in the "23.23 probe-verdict grades"
+section at the end of this file; evidence filed in-repo on both route
+pages):** the 23.23 EXPERIMENT COMPLETED all four
+first probes and wrote verdicts to tmp/experiment/SUMMARY.md (+ four
+item dirs, archived copy at tmp/survey_archive/experiment_2323/), but
+23.23's REVIEW never ran; the four verdicts as they stood ungraded:
+
+- Item A (queue #2, g=18..22 depth-collision flatness, KILL-FIRST for
+  carry_flatness_instrument): falsified-as-probed — old ≤3.46 band
+  broke (ratios to 6.3 at g=22, 7.25 at g=23, DP-exact to 265,465 at
+  g=200); PLUS a candidate proof (prefix-code/Hamming-tail): collision
+  excess ≥ 2^{(0.0528+o(1))g} — kills the route's required
+  rho(g)=2^{o(g)} on the (F-2adic) leg as stated; specific to
+  (F-2adic), does NOT disprove (DECAY) or the archimedean moment leg.
+  REVIEW must audit clipped-code converse + rotation multiplicity +
+  entropy asymptotics before filing/grading.
+- Item B (queue #3, LTE k=2 near-collision): falsified-as-probed —
+  two-defect pairs are 0.03–0.09% of b=12 collision pairs (miss
+  >99.9%); quoted LTE identity wrong for odd u (correct split
+  recorded). Kills the LTE-only instantiation; locates the missing
+  multi-defect combinatorics.
+- Item C (queue #4, ±1-twisted band automaton): falsified-as-probed —
+  exact gauge coboundary T_j = (-1)^j D A_j D, ratio exactly 1 at
+  every W; only the literal (-1)^v twist dies, phase-aware carry
+  character (mirror-Tao mint) untouched.
+- Item D (queue TOP, psi2 display + H2-intersection): survived-probe —
+  D3 identity exact on 151,465 prefix checks, all 121,784 nonzero
+  shifts on the H2 skeleton, three mutations rejected everywhere;
+  beam negative control (d≤16) shows 100% H2-intersection is a
+  bounded-alphabet artifact (finite dodge witness with 3 non-H2
+  shifts, but log2 Z 33–142 on H2 indices — NOT a Psi2
+  counterexample); the infinite tail condition remains the owed leg.
+
+**Consumption marks made this pass (inline on rows above):**
+carry_flatness_instrument + within_budget_transfer (23.22 merged;
+routes IN TREE on L565; board seam "inform, never support";
+carry-flatness named primary target of the parent's mooted, still
+unexecuted decay_confinement leaf — the Item A verdict must reach the
+parent's pen before that spawn); lemma_st_import_verdict +
+st_mint_census_dwell (G3 lemma_st_scope door RE-PRICED import → MINT
+on the parent's board, verdict adopted by name, g*(j) = in-tree
+census capacity crossing adopted alongside).
+
+**New merged ground standing (survey against it, never re-propose):**
+window_floor_strip_kill route NOW on L528's ladder (root's pen:
+window-floor N_J ≤ 8(J+1)·2^{J·199/200} per dyadic block, J ≥ 29, one
+step before L683's dyadic summation; L146 P3 empties (1, 200/199)
+growth exponents from the post-FLOOR corner); L690–L692 keyhole
+commons rows minted (rigidity / ladder optimum / two-rung decoder,
+spine_potential); root L568 leads endpoint_height_reach +
+orbit_selection_functional (hatch 4 closed both sides; Psi-adjacent —
+orbit-selection is a functional-shaped object, read before any Psi
+re-aim); gap_a 103.3 return-system theorem package on
+gap_a_mod8_branch_criterion (reopening condition 1 WALLED at theorem
+grade, condition 1' = word-uniform cylinder-minimum bound installed —
+ADJACENT to the windowed-coset-minima hunt; theorem H: convergent
+ledger + 2-adic realizer = two completions of ONE rational seed
+series — lens-carrying frame); gap_b 104.2 seed-window transfer on
+gap_b_parity_bit_event (b_n parity = a seed gap-window digit, T6;
+door target repriced to supp(nu) infinite, T8); verify_yah_stage_b
+verdicts on L568's yah_termination_certificates (lot 1
+refuted-as-stated artifact-fidelity only, lots 2–3 refutation-failed);
+L645 drift threshold event-law drivers (wallb d2_d3, after the L645(T1)
+exact counterexample).
+
+### 23.23 probe-verdict grades (grade-first pass: no fan-out launched, no
+### angles cut; EXPERIMENT ran the pre-registered Q1/Q2/Q3 audit queue —
+### Q1 candidate-proof audit, Q2 fixed-weight benchmark, Q3 dodge-budget
+### calibration — all three delivered; grades below clear the whole
+### 23.23 debt; evidence FILED in-repo same pass, both drivers exit 0)
+
+- **carry_flatness_instrument / (F-2adic) depth-flatness leg** — regrade,
+  additive beside the WORTH A NODE row above (route IN TREE on L565):
+  the registered kill-first probe (i) FIRED — falsified-as-probed WITH a
+  machine-audited candidate obstruction. Numerics (read from
+  evidence at grading): old ≤3.46 band broke (peaks 4.779→6.305 at
+  g=18..22, 7.249 at (23,37) on 250,945,398 words; DP-exact 265,465.11
+  at g=200); obstruction memo (prefix-code/Hamming-tail, Cauchy–Schwarz
+  excess ≥ 2^{(0.0528248796...+o(1))g}) survived the independent 4-leg
+  adversarial audit (converse+rotation exhaustive g≤14, 80-digit entropy
+  recomputation, DP zero mismatches to g=200, mutation battery all
+  distinguished; refutation_found=false — q1_verdict.json). WHAT DIED:
+  the uniform all-weight 2-adic flatness input AS STATED — at any
+  fidelity (the obstruction is structural, not a rough-cut artifact).
+  WHAT LIVES: (DECAY) itself, the archimedean/moment leg, and the exact
+  repair fork Q2 isolated. grade: WORTH A NODE (on the repair fork).
+  Posed sub-problem: the weight-tilted completion bridge — a
+  short-interval completion inequality relative to a tilted /
+  Johnson-scheme weight law whose main term still implies (DECAY) —
+  armed with the candidate fixed-weight lemma (exact conditional
+  identity P_{d,k}=K²/F with polynomial support loss ≤ d−1−k; DP-audited
+  811,543 cells to g=200 + brute g≤12 + 224,273-cell E-fibre
+  generalisation) and the exact weight-divergence factorisation (log
+  all-code multiplier = D_2(mu||nu) + O(log d)). refine: the bridge IS
+  the open math; weight-alone conditioning proved insufficient (ambient
+  slope 0.1251 bits/g). Landing buys: (DECAY) via one finite counting
+  theorem again — the route's original promise with the false input
+  replaced by the exact one. lens: unchanged on the route page (Fourier
+  completion pair on Z/2^{E+1}, L568(1) zero-run dictionary carrier,
+  sign-site the carry recursion r(vw)=(2^v r(w)−1)/3); count fate-blind,
+  ghost answered by the carry-digit law. Evidence: FILED at
+  math/g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/evidence/
+  (main.py reproduces all five verdicts, exit 0 at filing). consumed:
+  pending — HIGH CONSEQUENCE for the parent: the mooted decay_confinement
+  leaf must NOT consume the (F-2adic) leg as stated; the repair fork is
+  the correct target.
+- **lte_two_defect_reconstruction** (route probe (ii)) — grade: dead AS
+  INSTANTIATED (the LTE-only two-defect skeleton): two-defect pairs
+  15/16851 and 139/420114 of b=12 collision pairs (miss >99.9%), and the
+  quoted identity v2(3^u−1)=2+v2(u) is FALSE for every odd u (correct:
+  1 for odd u, 2+v2(u) for even u — machine-checked 1≤u≤14). WHAT DIED:
+  the two-term/LTE-only instantiation. The multi-defect recursion idea
+  survives with its missing combinatorics located precisely; it is
+  folded into the repair-fork row above, not a separate hunt. Evidence:
+  lte_verdict.json + match table in the route evidence dir.
+- **twisted_band_parity_twist** (route probe (iii)) — grade: dead (the
+  idea at any fidelity, for the literal twist): exact gauge coboundary
+  T_j=(−1)^j D A_j D at every registered W, ratio exactly 1 — a
+  structural identity, not a numerical miss. opt-in: an automaton whose
+  state carries the accumulated residue phase (the mirror-Tao mint,
+  explicitly untouched by this kill). Evidence: twist_verdict.json + gap
+  table in the route evidence dir.
+- **psi2_shift_escape** — probe marks + regrade, additive beside its
+  WORTH A NODE row above: posed sub-problem (i) DISCHARGED-AS-PROBED —
+  the display holds exactly at all 151,465 inhabited prefixes over the
+  four e4 ensembles (37,963 words; 121,784 nonzero shifts ALL on the
+  H2_2 skeleton; three mutations rejected everywhere). Beam control:
+  pre-registered d≤16 adversary found a finite dodge witness (27 H2
+  indices, 0 nonzero on H2, 3 non-H2 nonzero) — the 100% finite
+  intersection is a bounded-alphabet ARTIFACT and the intersection
+  frequency cannot carry the tail condition; NOT a Ψ2 counterexample
+  (log2 Z on the witness's H2 indices runs 33.30–142.01). Q3
+  calibration: the gap-bill inequality needs least uniform integer
+  C=92 at V=2 on the witness's non-H2 sites — finite-horizon, outside
+  the H2/t=0 hypothesis; decides nothing uniform. grade: WORTH A NODE
+  (unchanged, sharpened): the posed sub-problem is now EXACTLY the
+  unbounded-depth dodge-budget inequality (route item (iii)) — the
+  whole openness in one leg. Citation refresh at filing: L647 now
+  tier 1, L582 now tier 2 (live ledger rows). Evidence: FILED at
+  math/spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/evidence/
+  (main.py reproduces all three verdicts, exit 0 at filing). consumed:
+  pending.
+
+Angle manifest for this pass: no fan-out angles planned, none cut —
+manifest empty by design (tmp/survey/LEADS.md no-launch record). The two
+Psi-adjacent pre-flight reads (orbit_selection_functional boundary
+witness; gap_a Theorem H two-completion frame) are PATH NOTES for the
+next Ψ fan-out (tmp/survey/preflight_notes.md while scratch survives;
+key facts: any Ψ candidate reading only finite current-rung anchor-window
+data is pre-killed by the terminating perfect-local-match witness — briefs
+must demand a global admissibility gate or all-rung coherence law; the
+Theorem H frame gives a canonical two-completion, sign-sited, non-finitary
+shape with the shift-invariance fence).

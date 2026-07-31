@@ -6,15 +6,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-31T11:38:48Z
+updated: 2026-07-31T21:34:35Z
 ---
 
 # memory
 
 [[calibration|calibration]]: Recorded burn calibration for pricing fan-outs, and the current
-tranche state: re-armed to a $1740 cap (fifth re-arm, inbox
-95BED2A3, +$440 = 4 priced iterations, reserve $70); the
-graded-lead ledger carried forward terminal-clean.
+tranche state: re-armed at continue with a fresh counter (sixth
+re-arm, post-pause relaunch; cap $1740, reserve $70, ~15-16 priced
+iterations); the 23.23 probe-verdict debt is cleared and filed.
 
 [[leads|leads]]: The scout's graded-lead ledger: every lead this scout has issued, one
 row per lead, with its grade, lens-tag, death/refine conditions, and

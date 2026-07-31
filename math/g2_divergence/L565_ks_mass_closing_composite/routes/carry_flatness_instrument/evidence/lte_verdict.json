@@ -1,0 +1,118 @@
+{
+  "item": "B",
+  "driver_assertions": "PASS",
+  "outcome": "falsified-as-probed",
+  "stated_lte_failures": [
+    {
+      "u": 1,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    },
+    {
+      "u": 3,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    },
+    {
+      "u": 5,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    },
+    {
+      "u": 7,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    },
+    {
+      "u": 9,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    },
+    {
+      "u": 11,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    },
+    {
+      "u": 13,
+      "actual": 1,
+      "stated_rhs": 2,
+      "stated_holds": false,
+      "corrected_rhs": 1
+    }
+  ],
+  "correct_lte": "v2(3^u-1)=1 for odd u; =2+v2(u) for even u",
+  "two_defect_90pct_failure": true,
+  "cases": [
+    {
+      "g": 13,
+      "E": 21,
+      "K": 11433,
+      "buckets": [
+        {
+          "b": 8,
+          "unordered_bucket_pairs": 252934,
+          "two_defect_pairs": 708,
+          "two_defect_share": 0.002799149185162928,
+          "chi": 0.9908199760836203
+        },
+        {
+          "b": 10,
+          "unordered_bucket_pairs": 64001,
+          "two_defect_pairs": 45,
+          "two_defect_share": 0.0007031140138435337,
+          "chi": 1.0028461067207695
+        },
+        {
+          "b": 12,
+          "unordered_bucket_pairs": 16851,
+          "two_defect_pairs": 15,
+          "two_defect_share": 0.0008901548869503294,
+          "chi": 1.0561684813894587
+        }
+      ]
+    },
+    {
+      "g": 14,
+      "E": 23,
+      "K": 58040,
+      "buckets": [
+        {
+          "b": 8,
+          "unordered_bucket_pairs": 6562246,
+          "two_defect_pairs": 4924,
+          "two_defect_share": 0.0007503528517522811,
+          "chi": 0.9974132724200554
+        },
+        {
+          "b": 10,
+          "unordered_bucket_pairs": 1640771,
+          "two_defect_pairs": 1755,
+          "two_defect_share": 0.001069619099801252,
+          "chi": 0.9975406422751764
+        },
+        {
+          "b": 12,
+          "unordered_bucket_pairs": 420114,
+          "two_defect_pairs": 139,
+          "two_defect_share": 0.000330862575396202,
+          "chi": 1.0216679582678958
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 1.3994459999958053,
+  "scope": "LTE-only two-defect reconstruction; general multi-defect k=2 count not tested."
+}

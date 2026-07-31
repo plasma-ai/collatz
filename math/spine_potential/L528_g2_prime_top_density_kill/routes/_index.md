@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T20:01:40Z
+updated: 2026-07-31T21:31:29Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -225,11 +225,12 @@ immediately above the mechanical threshold, so comparator-shaped
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor-coordinate currency.
 Exact display: at every H2_V index with nonzero DICT shift,
-log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — so
-"t_j ≠ 0 at infinitely many H2_V indices" is a Ψ-shaped sufficient
-kill with an exact escape rate, equivalent to the face at bounded
-depth by the weld. The openness concentrates in one tail condition
-plus the unbounded-depth dodge profile, priced as a gap bill.
+log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — a
+Ψ-shaped sufficient kill with an exact escape rate. The display is
+machine-checked exactly (151,465 prefix checks, mutations
+rejected); a beam adversary shows finite H2-intersection stats are
+a bounded-alphabet artifact. The openness is one tail condition —
+the unbounded-depth dodge budget.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
 primes and its empirical discriminator. Lemma P1 verifies at theorem

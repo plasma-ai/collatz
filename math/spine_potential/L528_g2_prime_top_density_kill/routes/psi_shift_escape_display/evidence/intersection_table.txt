@@ -1,0 +1,6 @@
+ensemble words prefixes h2 t_nonzero intersection nonzero_outside_h2 fraction
+all_blocks_d1to4_g1to2_len1to5 37448 144448 144448 115408 115408 0 1.000000000
+separator_codes_macros1to8 510 6662 6662 6064 6064 0 1.000000000
+separator_deep_40macros_three_words 3 237 237 218 218 0 1.000000000
+greedy_bands_c2_c1p5_60blocks 2 118 118 94 94 0 1.000000000
+mutations {"drop_epsilon": 151465, "flip_deposit": 151465, "halve_scale": 151465}
