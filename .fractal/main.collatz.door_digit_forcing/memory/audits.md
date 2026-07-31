@@ -95,9 +95,13 @@ Superseded intermediate token `786f92be50997d7e7e27549f97c819e82dc5037e`
 (computed pre-commit, before the battery exposed the driver repair) is
 recorded here only so no other record's mention of it dangles.
 
-FINISH-GATE NOTE FOR COMMIT: the node battery (`scripts/test.sh`) was
-relaunched in the background after the repair; its log lands at
-`tmp/review_122_1/battery_rerun.log` ending with its exit line. The
-battery's own final line must read `gate battery: all green` (and exit 0)
-before `fractal node finish` — requirement #2. Its first run failed ONLY
-on the now-repaired NT argv crash; every other leg printed green.
+FINISH-GATE NOTE FOR COMMIT: the node battery (`scripts/test.sh`) must
+end `gate battery: all green` with `test.sh exit: 0` before
+`fractal node finish` — requirement #2. Its first full run failed ONLY on
+the now-repaired NT argv crash; every other leg printed green. The first
+re-run (REVIEW's background task, log `tmp/review_122_1/battery_rerun.log`)
+was orphaned by the session teardown and died mid-run — that log is
+PARTIAL, do not gate on it. MANAGE relaunched the battery detached
+(nohup, survives seat transitions); the authoritative log is
+`tmp/review_122_1/battery_rerun2.log`, ending with the appended
+`test.sh exit:` line. COMMIT waits for that line and gates on it.
