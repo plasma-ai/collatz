@@ -1,0 +1,106 @@
+{
+  "cells": [
+    {
+      "path": "survivors_j5.tsv",
+      "rows": 4032,
+      "valid_count": 12752,
+      "survival_fraction": "252/797",
+      "uniform_residue_baseline_window_fraction": "2173/7153",
+      "uniform_residue_baseline_expected_survivors": "27710096/7153",
+      "survivor_key_sha256": "ee7e56f224a63b4202af04fc4efb47b3699e6c661d31f198e9045b69c56adaa1",
+      "sign_pattern_counts": {
+        "(-1,-1,-1)": 635,
+        "(-1,-1,1)": 528,
+        "(-1,1,-1)": 519,
+        "(-1,1,1)": 482,
+        "(1,-1,-1)": 483,
+        "(1,-1,1)": 452,
+        "(1,1,-1)": 413,
+        "(1,1,1)": 520
+      },
+      "distinct_gap_pairs": 610,
+      "most_common_gap_pairs": [
+        {
+          "pair": "(4,4)",
+          "count": 32
+        },
+        {
+          "pair": "(5,3)",
+          "count": 28
+        },
+        {
+          "pair": "(4,3)",
+          "count": 27
+        },
+        {
+          "pair": "(3,5)",
+          "count": 27
+        },
+        {
+          "pair": "(4,5)",
+          "count": 26
+        },
+        {
+          "pair": "(3,4)",
+          "count": 26
+        },
+        {
+          "pair": "(5,4)",
+          "count": 25
+        },
+        {
+          "pair": "(8,8)",
+          "count": 24
+        },
+        {
+          "pair": "(5,2)",
+          "count": 22
+        },
+        {
+          "pair": "(7,5)",
+          "count": 22
+        },
+        {
+          "pair": "(2,5)",
+          "count": 21
+        },
+        {
+          "pair": "(3,9)",
+          "count": 20
+        }
+      ],
+      "s1_min": 1,
+      "s1_max": 34,
+      "s1_distinct": 34,
+      "s2_min": 3,
+      "s2_max": 38,
+      "s2_distinct": 36,
+      "s3_min": 7,
+      "s3_max": 40,
+      "s3_distinct": 34,
+      "x_min": 8,
+      "x_max": 2164,
+      "x_distinct": 167,
+      "rho_mod_min": 14,
+      "rho_mod_max": 7100,
+      "rho_mod_distinct": 167,
+      "rho_prime_min": 511515744179051731637,
+      "rho_prime_max": 577537449876954171317,
+      "rho_prime_distinct": 4032,
+      "equality_count": 0
+    },
+    {
+      "path": "survivors_j7.tsv",
+      "rows": 0,
+      "valid_count": 7295302,
+      "survival_fraction": "0",
+      "uniform_residue_baseline_window_fraction": "10710/22131145802542991",
+      "uniform_residue_baseline_expected_survivors": "78132684420/22131145802542991",
+      "survivor_key_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sign_pattern_counts": {},
+      "distinct_gap_pairs": 0,
+      "most_common_gap_pairs": [],
+      "equality_count": 0
+    }
+  ]
+}

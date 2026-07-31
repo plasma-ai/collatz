@@ -13,8 +13,10 @@ Sections
   5  liveness: the whole covered family sits in (F + 2^58, 3T/2) c (F+2^58, X*]
   6  the saturation fixture: at c* = Delta the base is an exact integer
   7  exhaustive small-cell control: the certificate never fires on an
-     integral x (it would prove a falsehood), over every word of every cell
-     with K <= 8, both signs
+     integral x (it would prove a falsehood), over the 2,014,585
+     positive-Delta words of the full 2,015,538-word cube with K <= 8;
+     the 953 nonpositive-Delta words are skipped, where the
+     certificate's hypotheses are not posed
   8  subsumption: every sparse-comb (SC) word with r >= 150 is covered, so the
      conductor prime is load-bearing only for r <= 149
   9  coverage: a rigorous lower bound on the covered family's size

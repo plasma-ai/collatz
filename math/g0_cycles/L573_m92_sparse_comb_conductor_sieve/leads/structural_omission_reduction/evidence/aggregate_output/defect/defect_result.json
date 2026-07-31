@@ -1,0 +1,119 @@
+{
+  "outcome_label": "Candidate proof",
+  "claim": "S=Delta*x+2^A*nu, hence S == 3^K*nu mod p; at the corner the +1 carry forces nu>=-1",
+  "checks_passed": 14,
+  "checks_total": 14,
+  "checks": [
+    {
+      "name": "closure-free identity b_A-S=2^A-3^K",
+      "pass": true,
+      "detail": "32766 words"
+    },
+    {
+      "name": "planted +1 mutation flips the identity",
+      "pass": true,
+      "detail": "32766/32766 rejected"
+    },
+    {
+      "name": "actual-orbit affine and +1-carry identities",
+      "pass": true,
+      "detail": "28672 positive odd-start segments"
+    },
+    {
+      "name": "defect congruence at every small determinant prime",
+      "pass": true,
+      "detail": "37013 prime-divisor cases"
+    },
+    {
+      "name": "planted nu+1 mutation flips every congruence",
+      "pass": true,
+      "detail": "37013/37013 rejected"
+    },
+    {
+      "name": "defect floor nu>=-1 under 0<Delta(x+1)/2^A<2",
+      "pass": true,
+      "detail": "19 cases"
+    },
+    {
+      "name": "defect floor is sharp",
+      "pass": true,
+      "detail": "[{'x': 3, 'A': 4, 'K': 2, 'Delta': 7}, {'x': 5, 'A': 2, 'K': 1, 'Delta': 1}, {'x': 11, 'A': 5, 'K': 3, 'Delta': 5}]"
+    },
+    {
+      "name": "corner sign-site ratio is strictly below two",
+      "pass": true,
+      "detail": "X*+1=17233559145553948757362 < 2*t0=22470003382186042514602"
+    },
+    {
+      "name": "same-window realization has |nu|<1",
+      "pass": true,
+      "detail": "if x and y=S/Delta both lie in (T,X*], then |nu|=(Delta/2^A)|y-x|<(X*-t0)/t0<1"
+    },
+    {
+      "name": "planted doubled-window mutation destroys |nu|<1 certificate",
+      "pass": true,
+      "detail": "the strict-sub-octave width is load-bearing"
+    },
+    {
+      "name": "corner p is coprime to 3 and divides Delta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "(7,11) twin closes at defect zero",
+      "pass": true,
+      "detail": "[1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0]"
+    },
+    {
+      "name": "(7,11) twin attains the demanded residue",
+      "pass": true,
+      "detail": "S=2363=17*139"
+    },
+    {
+      "name": "planted twin-word mutation flips closure data",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "floor_equality_examples": [
+    {
+      "x": 3,
+      "A": 4,
+      "K": 2,
+      "Delta": 7
+    },
+    {
+      "x": 5,
+      "A": 2,
+      "K": 1,
+      "Delta": 1
+    },
+    {
+      "x": 11,
+      "A": 5,
+      "K": 3,
+      "Delta": 5
+    }
+  ],
+  "twin": {
+    "K": 7,
+    "A": 11,
+    "p": 139,
+    "plus_signed_x": -17,
+    "minus_positive_x": 17,
+    "bits": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "S": 2363
+  }
+}

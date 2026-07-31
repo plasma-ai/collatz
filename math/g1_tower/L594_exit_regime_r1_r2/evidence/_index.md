@@ -48,7 +48,6 @@ Both probes are carried from the rank-1 door
 their home of origin, where the door's census block still runs them
 together with its independent re-implementations); this claim's copies are
 the claim's own runnable record, and `main.py` is the claim's gate. The
-statement's 152,980-hop wild sub-corpus stratification is a recorded
-census fact of the 3.4 exit census; its corpus generation is not part of
-the committed probes, and `main.py` pins the full-corpus counts instead.
-Expected runtime: minutes, dominated by the census sweep.
+statement's census clause asserts exactly what `main.py` regenerates at
+its default census bounds — the pinned full-corpus counts — and nothing
+beyond it. Expected runtime: minutes, dominated by the census sweep.

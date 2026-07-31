@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-30T21:19:31Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -235,9 +235,18 @@ the anchored windows -- the center gate splits into an anchor-local zone
 controlled unconditionally by size forcing and transport, and a generic-offset
 zone where the missing repulsion actually lives. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/_index|zone_ii_statement/]]: Open lead: the dlog-anchor lattice makes the Zone-I/Zone-II
+boundary exact on the pinned transport spine, and all three
+posed statement shapes are then refuted -- the bare floor by
+exact base-rung witnesses, the spacing form by an elementary
+gap theorem holding at every rung, and the factor-two counting
+form at every spine rung beyond the two enumerated.  Records
+the exact witnesses, the killing lemmas, and the surviving
+head-count question.  Tier-0 refutation record.
+
 ***
 
-Seventeen leads stand on this claim, sixteen open and one dead.
+Twenty-five leads stand on this claim, twenty-two open and three dead.
 Two localize the missing object: the zone-localization entry
 splits the center gate into an anchor-local zone covered
 unconditionally by floors and transport and a generic-offset zone

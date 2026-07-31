@@ -5,12 +5,14 @@ desc: |
   steward (verify_supply_package): the supply crew's mint package
   L610 -> L611 -> L612 -> L613 in dependency order — the crew's own
   staged promotion candidates (38.1: L610; 38.2: the L611+L612+L613
-  joint package). Priced at PLAN 3.8 ($150). Status: DISCHARGED at 3.9
-  — all four rows refuted-as-stated by radio (child-authored
-  provisional; grading = MANAGE 3.10 after the report merges); REPORT
-  READY on the steward's branch. L613 carries a FLEET-CRITICAL but
-  repairable scope gap. Freeze pin 837cce4d; freeze discipline stands
-  until the report merges and repairs execute.
+  joint package). Priced at PLAN 3.8 ($150). Status: CLOSED at MANAGE
+  3.10 — 48.4 merged (report complete, all four rows), all four
+  child-authored verdicts GRADED ACCEPTED (refuted-as-stated ×4,
+  surviving cores as the verdicts name them), the four statement
+  repairs landed per the quoted shapes (freeze LIFTED), keeper
+  harnesses adopted under the cards' evidence/verify/, and the steward
+  RETIRED at $111.20/$150 (zero unmerged commits). Post-repair
+  re-verify = docket #7 (staged). Freeze pin was 837cce4d.
 tags: []
 sources: []
 created: 2026-07-30T09:58:00Z
@@ -151,3 +153,17 @@ breakthrough candidate … radios the root directly at priority ≥ 8 …").
 Run the captain's spawn gate (`scripts/spawn_check.sh <child-branch>
 <profile>`) before `node start`; read `local: true` and the armed cap
 back from the child's config.json between init and start.
+
+**CLOSED at MANAGE 3.10 (the grading of record).** The 48.4 merge
+completed the report (batch ordering + L613's six sections + label
+correction). Grading: all four verdicts ACCEPTED as this front's
+grading — the minting-rule/fidelity gate ran at intake (each repair
+quotes the report's shape on the card; per-card mechanical
+statement-fidelity pass recorded). Repairs landed at the MANAGE seat
+per tmp/review_3_10/docket5_repair_staging.md with the REPORT as
+authority; rows stay proved|0 as repaired; re-verification is docket
+#7's charge (memory/verify_docket_7.md). Steward retired:
+completed status, $111.20/$150 final spend, zero unmerged commits
+after the 48.4 merge. Its harness/ estate stays on its node directory
+of record; the per-row disjoint harnesses were adopted as keepers
+under each card's evidence/verify/.
