@@ -9,9 +9,14 @@ DEST="$NODE_DIR/tmp/frozen/$PIN"
 
 mkdir -p "$DEST"
 git -C "$ROOT" archive "$PIN" \
+  math/lemmas.md \
   wiki/nodes/verify.md \
   math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms.md \
   math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/degree_two_carry_forms \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall \
+  math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe \
   | tar -x -C "$DEST"
 
 printf 'pin=%s\n' "$PIN"

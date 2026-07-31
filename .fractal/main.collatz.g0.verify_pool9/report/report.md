@@ -16,6 +16,19 @@
   (`_index.md`, `main.py`, `adaptive.py`, `granularity.py`,
   `crosscheck.py`, `corner_sign_certificate.py`, `quadratic_wall.py`, and
   `independent_division_check.py`).
+- Lot-2 claim page read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md`.
+- Lot-2 code tree read, file by file:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall/`
+  (`_index.md`, `main.py`, `run_all.py`, `phase_wall.py`,
+  `independent_wall_check.py`, `converge_independent.py`,
+  `phase_wall_extension.py`, `resolve_independent.py`, and
+  `rerun_exemplar_75.py`).
+- Lot-2 comparison and executable dependency inputs read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md`
+  and
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe/`.
+- Frozen claim ledger read: `math/lemmas.md`.
 
 Every listed artifact was extracted from the pin with `git archive`; no lot
 byte was read from a working tree.
@@ -65,6 +78,23 @@ The four isolation facts, read from command output, are:
    path-limited extraction printed the pin, the frozen destination, and
    `status=archive-extracted`. The full harness repeats that extraction before
    every author or verifier leg.
+
+Lot 2 repeated the same four checks before judgment. PREPARE again found the
+tree committed-clean, no `MERGE_HEAD`, no merge hash, the literal merge-base
+`1e851280c914a128a068a7a82fccfd129f5d9e4b`, a resolving pin, a successful
+archive extraction, and an empty subscription table. EXECUTE's recheck, after
+the authorized plan and harness edits existed, printed only node-local changed
+paths, followed by:
+
+```text
+NO_MERGE_HEAD
+1e851280c914a128a068a7a82fccfd129f5d9e4b
+PIN_RESOLVES
+ARCHIVE_PROBE_READ
+```
+
+`fractal radio subs` remained header-only. The sealed inbox remained at zero
+arrivals, so there is still no UUID or message body to record.
 
 ## Lot 1 — (a) Claim restated in the verifier's own words
 
@@ -332,13 +362,392 @@ collapse, fiber separability, Hamming-slice classification under its printed
 hypotheses, predicate-completeness, residue factorization, or the empty-(Z)
 vacuity warning; those survived the attacks recorded above.
 
-## Lot 2 — relative_phase_wall
+## Lot 2 — (a) Claim restated in the verifier's own words
 
-Pending. Docket order forbids beginning this lot in the present EXECUTE pass.
+At the fixed corner
+
+\[
+(K,A)=(205632218873398596256,325919355854421968365),\qquad
+\Delta=2^A-3^K>0,
+\]
+
+let \(C(a,k)\) be the exact integer carry set and let
+\(S=C(A,K)\). The page asserts the following related wall statements.
+
+1. For every fixed admissible block-cell partition, the closure congruence
+   reduces to one surjective map
+   \(\phi:\mathbb Z^{m-1}\to\mathbb Z/\Delta\). Its kernel lattice has
+   determinant \(\Delta\), and its full dual is
+   \(\mathbb Z^{m-1}+\mathbb Z a/\Delta\), not merely a lattice containing
+   that cyclic subgroup. If \(P=\prod_{i<m}C_i\), then the phases at which the
+   translated target is hit are exactly
+   \(\mathcal T=\phi(P)-C_m\). There is a hit phase, but at most
+   \(\prod_i|C_i|<\Delta\) hit phases, so an avoiding phase also exists.
+   Therefore a bound invariant under translating \(C_m\) cannot uniformly
+   prove either \(d(0)<1\) or \(d(0)>0\).
+2. The corner scarcity chain, the canonical 92-block arithmetic, and the
+   tracked \((7,5)\) instance instantiate that wall exactly. In particular,
+   the latter has 31,939 source residues, target width 203,490, and at least
+   38,336,110,289 avoiding phases modulo 44,835,377,399.
+3. The same obstruction has a partition-free form and, for each fixed
+   composition of \(A\), an all-\(K\)-profiles form by Vandermonde. The union
+   of hit phases has density below \(2^{-1.6\times10^{19}}\).
+4. Fourier magnitudes are translation-invariant. For a nonempty proper set
+   \(S\subset\mathbb Z/N\), Theorem 6 asserts
+   \(\sum_{\xi\ne0}|\widehat{1_S}(\xi)|\ge N-|S|\), so the ordinary
+   absolute-value triangle bound for a single residue is never below one.
+5. The phase-sensitive no-wrap restriction is not silently ignored. For the
+   specified \(m=2\), \(2/3:1/3\) split, the page asserts both a hit and an
+   avoiding phase inside its canonical non-wrapping subfamily. The hit follows
+   because \(\binom{A_1}{K_1}\) exceeds the wrapping-window bound by more than
+   \(5.6\times10^{19}\) bits; the avoid follows from the strengthened exact
+   certificate
+   \(\Delta>2^{A-74}+2^{A-100}\).
+6. The pre-filter kills only instruments invariant under every target
+   translation. It is expressly one-sided, proves no actual-phase exclusion,
+   and leaves any argument consuming the literal arithmetic origin of the
+   carry set outside the wall.
+
+The page's candidate rungs (§§1–3) and elementary rungs (§§4–8) form one
+conjunction for this whole-page verdict.
+
+## Lot 2 — (b) Audit checklist verdicts
+
+### Canonical and named failure modes
+
+| checklist mode | verdict |
+|---|---|
+| “almost all” upgraded to “all” | **Not found.** The all-profile conclusion is a finite union bound followed by exact Vandermonde, not a density extrapolation. The phase statements quantify over all \(\Delta\) translations. |
+| induction presupposing termination | **Not applicable.** No trajectory induction occurs. |
+| probabilistic/averaging heuristic as proof | **Not found.** The “miss by about \(1.6\times10^{19}\) bits” sentence is explicitly called heuristic; the wall itself follows from exact set cardinalities. |
+| circular use of a Collatz-equivalent statement | **Not found.** L526 is not assumed. L2 identifies the closure demand, after which the arguments are finite set, lattice, and character algebra. |
+| exceptional sets dropped from density | **Not found.** The union over every \(K\)-profile of a fixed \(A\)-composition is written explicitly. The page does not upgrade that fixed-composition statement to a union over every composition. |
+| 2-adic conjugacy misuse | **Not applicable.** No shift-conjugacy transport is used. |
+| finite verification presented as universal proof | **Not found.** The giant-corner inequalities have exact rational/power certificates; finite models test implementations and signs. The universal lattice and Fourier statements have symbolic proofs. |
+| relaxed/averaged system substituted for an orbit | **Not applicable.** Translates are method counterinstances, not asserted orbit words, and §9 says so explicitly. |
+| model-class transport instead of entailment | **Not applicable.** No axiom-system extension is classified. |
+| finite instances promoted to an infinite-family uniform bound | **Not found.** The determinant/dual proof is algebraic for every modulus with a unit pivot. The “every balanced \(m\ge2\)” no-wrap claim follows from the uniform worst case \((\lceil A/2\rceil,\lceil K/2\rceil)\), not the checked 92-block instance. |
+| consequence sentences as independent claim surfaces | **Attacked and survived.** A common phase-blind upper bound must be at least one because an avoiding phase has integral distance at least one; a common lower bound must be at most zero because a hit phase has distance zero. Theorem 6's “never certifies zero” sentence follows because the displayed triangle bound is at least one. W6 supplies both verdicts inside the restricted phase family rather than importing §1's uncontrolled hit. |
+| sequence quantifier missing an inventory bound | **Not applicable.** The only unbounded index is balanced \(m\ge2\), whose block-size inventory is explicitly dominated by the \(m=2\) ceiling. |
+| reproducibility note | **Passed.** The six mathematical engines printed (23+11+17+19+19+6=95) checks with zero failures. The four primary and four RESOLVE mutations all produced named failures and the expected nonzero result. `main.py` printed ten `[OK]` orchestration lines and `status=pass`. |
+| verdict words abbreviated ambiguously | **Satisfied here.** The verdict below is written `refutation-failed` in full. |
+| capped bracket routine fails silently | **Passed.** The exact atanh tails are explicit geometric upper bounds. `truncated_log` and `bad_window` flip the sign and W6 legs rather than returning a cap artifact. No search cap is reported as a certificate. |
+| harness leg has no failing input | **Passed.** Five verifier mutations each turn exactly one named leg red; the values are listed below. |
+
+The neighbouring orbit-statistics discipline is not triggered: no significance
+claim over an orbit ensemble occurs. Clause-to-evidence coverage was checked at
+the points where it matters; in particular, the frozen extension engine's
+original W6f check is not accepted as the a-fortiori proof by itself. The
+pinned page's strengthened certificate and RESOLVE M6/M17 supply the missing
+epsilon comparison.
+
+### Commissioned high-risk surfaces
+
+| surface | verdict |
+|---|---|
+| dual-lattice **equality** | **Survived.** The verifier proved containment and equal covolume separately. Exact Smith invariants were \([1,1,N]\) at composite \(N=9,15,25,35,49,77\). Perturbing the proposed dual generator destroys the pairing and is detected. |
+| W6 entropy floor and wrapping-window exponent | **Survived.** An independent entropy floor gives \(\log_2\binom{A_1}{K_1}>2.0640592900771237\times10^{20}\), while the window exponent is below \(1.4873806796512005\times10^{20}\), a margin \(5.766786104259232\times10^{19}\) bits. |
+| W6 a-fortiori avoiding count | **Survived, with a repaired-evidence caution.** Merely knowing \(\Delta>2^{A-74}\) and the window \(<2^{A-100}\) would not suffice after subtracting the hit bound. The pinned prose explicitly uses the stronger \(\Delta>2^{A-74}+2^{A-100}\); RESOLVE M6 and the verifier's fourth log decomposition certify it. |
+| Theorem 6 Parseval/max chain | **Survived.** Exact autocorrelation, with no complex floats, gives the normalization \(N|S|\), off-zero energy \(N|S|-|S|^2\), and \(x^2\le |S|x\) termwise. Dropping the factor \(N\) makes the verifier leg fail. |
+| \((7,5)\) fidelity to `linear_form_kernel` | **Survived.** A state-first feasibility census gives 32,444 signed-state triples; a separate residue automaton gives 31,939 residues modulo 44,835,377,399 and zero residues in \([1,203490]\). The union-bound remainder is exactly 38,336,110,289, or 85.504154337%. |
+| “phase-blind” quantification and Theorem 1's consequence | **Survived within the page's stated class.** The consequence is uniform over the whole translation orbit and does not claim that translated targets are carry sets. The page explicitly excludes a theorem using the target's absolute arithmetic origin. |
+| no-wrap subtlety | **Survived.** §7 does not reuse an arbitrary §1 hit. It constructs a new non-wrapping hit and counts non-wrapping avoids. With canonical \(t\in[0,\Delta)\), its wrapping window means the literal lift \(C_m+t\) leaves \([0,\Delta)\). Under the narrower convention that only a partially wrapped cyclic set “straddles” zero, the actual bad window is smaller, so the page's larger window is conservative and every conclusion remains valid. |
+| per-partition scope | **Survived.** §1 is per fixed partition; §5 is all \(K\)-profiles for one fixed \(A\)-composition; §4 alone is partition-free. No sentence turns the fixed-composition union into an all-compositions theorem. |
+| hit-set identity and boundary cases | **Survived.** On the page's admissible cells, every carry set is nonempty, so \(\mathcal T\) is nonempty. A definition-level scan at \(N=1967\) found exactly 72 hit and 1,895 avoiding phases and agreed with \(\phi(P)-C_m\). Here \(\phi\) is the page's pivot map, not Euler's totient. |
+| exact scarcity and canonical arithmetic | **Survived.** \(3^{12}>2^{19}\), \(5^{16}>2^{37}\), and \(35K-20A-3552=678740543480511498108\) were recomputed as integers. The quotient/remainder data are \((3542601694069804003,89)\) and \((2235132813841289089,68)\); the scaled balanced no-wrap margin is \(20562450781348378940624\). |
+| eight author controls and engine count | **Survived exactly.** All eight controls flipped. There are seven files serving as engines/wrappers besides `main.py`; six carry the 95 mathematical checks, while `run_all.py` exit-gates the primary engine and its controls. |
+
+### Whole-page section inventory
+
+| pinned section | whole-section verdict |
+|---|---|
+| Setting | The carry formula, integer injectivity, parity/unit facts, and scarcity chain survived. Successive \(2\)-adic valuations recover the increasing positions, so \(|C(a,k)|=\binom ak\). |
+| §1 wall | The kernel determinant, full cyclic dual, hit-set equality, and both phase-blind bound consequences survived. |
+| §2 canonical instantiation | The 92-block quotient/remainder, dimension, pivot, and uniform balanced-block no-wrap inequality survived. |
+| §3 \((7,5)\) upgrade | All quoted figures match the lead and an independent prime-modulus census. The lead's tier-0 standing is not consumed as proof. |
+| §4 partition-free | The nonempty/proper translate orbit contains both membership verdicts. The statement is method indistinguishability, not actual-phase exclusion. |
+| §5 all profiles | Exact Vandermonde proves the fixed-composition union bound. The \(2^{-1.6\times10^{19}}\) density claim has an exact entropy certificate. |
+| §6 Fourier | Translation invariance and Theorem 6 survived, including the normalization at composite cyclic groups. Reading \(S\) as the distinct residue set gives the printed proof; retaining word multiplicities also gives the same lower bound from \(\sum m_r^2\ge\sum m_r\). |
+| §7 non-wrap | Both non-wrapping verdicts survived. The extension engine's weak W6f line is non-load-bearing because the pinned strengthened certificate closes precisely that gap. |
+| §8 pre-filter | Every listed blind datum is translation-invariant; every listed control changes on some translation. The filter remains explicitly necessary, never sufficient. |
+| §§9–10 scope/fences | No actual corner word, L526, fixed-conductor, descent, or twin conclusion is claimed. The qualifications match the proof's real scope. |
+| §11 evidence | The frozen orchestrator, all 95 checks, the exemplar replay, and all eight advertised verdict-flipping controls reproduced. |
+
+## Lot 2 — (c) Weakest steps re-derived
+
+### 1. Kernel index and full dual equality
+
+Put \(n=m-1\) and regard
+\(\phi(z)=a\cdot z\pmod\Delta\). Since every \(a_i\) is a unit, \(\phi\)
+is surjective, so
+
+\[
+[\mathbb Z^n:\Lambda]=\Delta,\qquad \det\Lambda=\Delta.
+\]
+
+Choose \(a_1\) as pivot. The columns
+
+\[
+\Delta e_1,\qquad
+e_j-r_je_1\quad(2\le j\le n),\qquad
+r_j\equiv a_1^{-1}a_j\pmod\Delta,
+\]
+
+lie in \(\Lambda\) and form a matrix of determinant \(\Delta\). Containment
+plus the already known kernel index therefore proves that these columns span
+all of \(\Lambda\); no field or primality assumption is used.
+
+Let \(H=\mathbb Z^n+\mathbb Z a/\Delta\). For \(z\in\Lambda\),
+\((a/\Delta)\cdot z\in\mathbb Z\), hence \(H\subseteq\Lambda^*\). The class
+of \(a/\Delta\) has exact order \(\Delta\) modulo \(\mathbb Z^n\), since one
+coordinate of \(a\) is a unit. Thus \(H\) and \(\Lambda^*\) both have
+covolume \(1/\Delta\). Their containment and equal covolume prove
+
+\[
+\Lambda^*=\mathbb Z^n+\mathbb Z a/\Delta.
+\]
+
+For a phase \(t\), distance zero is equivalent to some
+\(p\in P,c\in C_m\) satisfying \(\phi(p)=c+t\). Therefore
+\(\{t:d(t)=0\}=\phi(P)-C_m\) exactly. Nonemptiness follows by choosing one
+pair; the product bound follows by counting pairs. If \(t\) is not in that
+set, two integer point sets are disjoint and their finite integral
+\(\ell^\infty\)-distance is at least one.
+
+### 2. The W6 hit and avoiding counts
+
+For every carry cell,
+
+\[
+\max C(a,k)=2^{a-k}(3^k-2^k)
+ <2^{a+(\log_2 3-1)k}.
+\]
+
+For the displayed split, \(a_1=\lfloor2A/3\rfloor\),
+\(k_1=\lfloor2K/3\rfloor\), and the complementary \(a_2,k_2\), the exact
+power inequality \(3^{200}<2^{317}\) gives both blocks no-wrap and gives the
+target-window exponent
+
+\[
+w<a_2+\frac{117}{200}k_2<A-100.
+\]
+
+The binomial mode inequality
+
+\[
+\binom nk\ge \frac{2^{nH(k/n)}}{n+1}
+\]
+
+follows because the \(k\)-term is a mode of the
+\(\operatorname{Bin}(n,k/n)\) distribution and the \(n+1\) terms sum to one.
+Exact log intervals give
+
+\[
+\log_2\binom{a_1}{k_1}>2.0640592900771237\cdot10^{20}
+ >w+5.766786104259232\cdot10^{19}.
+\]
+
+Fixing one \(c\in C_2\), the unit map \(x\mapsto a_1x\) is injective on the
+unwrapped \(C_1\), so \(|\mathcal T|\ge|C_1|\). Since this exceeds the entire
+canonical wrapping window, some hit phase is non-wrapping.
+
+For avoids, pair counting and Vandermonde give
+\(|\mathcal T|<2^{A-74}\). A fourth, independently implemented identity
+
+\[
+2=(5/3)(6/5),\qquad 3=(5/3)(5/4)(6/5)^2
+\]
+
+with positive atanh series and exact geometric tails proves
+
+\[
+\Delta>2^{A-74}+2^{A-100}.
+\]
+
+Explicitly, for (g=A\log 2-K\log 3) and
+(\varepsilon=2^{-74}+2^{-100}), the rational enclosures give
+(g>\varepsilon/(1-\varepsilon)). Since
+(e^g>1+g>1/(1-\varepsilon)), it follows that
+(1-e^{-g}>\varepsilon), which is exactly the displayed inequality after
+multiplication by (2^A).
+
+Consequently the number of phases that are both avoiding and outside the
+canonical wrapping window is greater than
+
+\[
+\Delta-2^{A-74}-2^w
+>2^{A-100}-2^w>0.
+\]
+
+This is the load-bearing epsilon comparison; the two weaker inequalities
+alone would not imply the first strict positivity.
+
+### 3. Theorem 6's normalization and max step
+
+For \(M=|S|\), character orthogonality gives
+
+\[
+\sum_{\xi\in\mathbb Z/N}|f(\xi)|^2
+=N\#\{(s,t)\in S^2:s=t\}=NM.
+\]
+
+The zero frequency contributes \(M^2\). For every other frequency,
+\(0\le |f(\xi)|\le M\), so
+\(|f(\xi)|^2\le M|f(\xi)|\). Hence
+
+\[
+\sum_{\xi\ne0}|f(\xi)|
+\ge\frac{NM-M^2}{M}=N-M.
+\]
+
+Adding the zero-frequency term in the usual triangle bound gives at least
+\(M/N+(N-M)/N=1\). Translation multiplies each \(f(\xi)\) by a unit complex
+phase and therefore preserves every magnitude. The verifier checked the same
+normalization through exact difference-multiset autocorrelation on all 156
+nonempty proper subsets at moduli 5 and 7, with no complex arithmetic.
+
+## Lot 2 — (d) Strongest refutation attempted
+
+The strongest apparent break was the a-fortiori sentence in W6. The frozen
+`phase_wall_extension.py` check W6f only verifies a hit bound below
+\(2^{A-74}\), a window below \(2^{A-74}\), and
+\(\Delta>2^{A-74}\). Those three facts alone do **not** imply that subtracting
+both exceptional sets leaves a phase. Had the pinned claim stopped there, its
+non-wrapping avoiding conclusion would have been unsupported.
+
+That refutation attempt fails against the pinned page as a whole. The page
+contains the stronger, separately stated certificate
+
+\[
+\Delta>2^{A-74}+2^{A-100},\qquad w<A-100,
+\]
+
+and `resolve_independent.py` M6/M17 checks exactly those two inequalities.
+The verifier re-established them with a fourth log decomposition and exact
+rational tails. Thus the older W6f leg is insufficient evidence in isolation,
+but it is not the pinned proof's load-bearing final leg.
+
+The other strongest attacks also failed:
+
+- Composite moduli did not enlarge or shrink the claimed dual. Smith
+  invariants, containment, and quotient order close equality without a field.
+- Reversing the sign in \(\phi(P)-C_m\) disagreed with a scan of the original
+  closure congruence; the page's minus sign agreed at all 1,967 phases.
+- The \((7,5)\) replay's own underlying enumerator works first modulo the full
+  conductor. To hunt a smuggled reduction-to-prime premise, the verifier
+  recomputed directly modulo the quoted prime by a different algorithm. It
+  still obtained 32,444 realized signed-state triples, 31,939 residues and no
+  in-window residue. Replacing that prime by the other conductor factor gives
+  31,906 residues and 682 distinct in-window hits, so this leg is sensitive to
+  exactly the modulus-fidelity bug being tested.
+- Reading “straddle” as only partial cyclic wrapping makes the bad phase
+  window smaller than the page's canonical-lift window. It cannot invalidate
+  either existence result.
+
+No exact counterexample, false quantified consequence, or unsupported
+load-bearing step remains. The strongest refutation therefore failed.
+
+## Lot 2 — (e) Dependency check
+
+The dependency reading for this lot is the frozen ledger at the pin, as
+required by the iteration plan; the final pooled filing will repeat the
+sanctioned live-parent reading.
+
+- **Consumed premise:** L2, `proved`, tier 2, kernel
+  `Collatz.L2.claim`. It supplies the closure equation and the interpretation
+  of the carry congruence. It has no stale mark.
+- **Re-derived rather than consumed:** the unit-pivot reduction, lattice
+  determinant/dual, carry injectivity, scarcity inequalities, Vandermonde,
+  Fourier lemma, corner numerical certificates, and W6 entropy floor are all
+  proved inside the page/evidence and independently above.
+- **Not consumed:** L371 is context for the corner threshold, but none of the
+  phase-wall implications rests on its theorem. L5, L118, L167, L370 and L372
+  are fences or terminology. L526 is the open target. L573, L618 and L619 are
+  tier-0 successors/context and support no step.
+- **Tier-0 comparison input:** `linear_form_kernel` supplies the location and
+  terminology of the \((7,5)\) exemplar, but its numerical facts were rerun by
+  the frozen author engine and independently recomputed by the verifier. The
+  page's proof therefore does not ride on that lead's standing.
+- **Batch-internal lot 1:** §7 names “Corollary C's no-wrap hypothesis,” but
+  consumes it only as identification of the restriction being tested. Lot 2
+  proves both of its own no-wrap inequalities and both phase counts from
+  scratch; it does not use Lot 1's refuted Theorem D or any unverified
+  consequence of the lot-1 page. Thus Lot 2 is not a dependent of the failed
+  lot-1 conjunction.
+
+Part (e) therefore passes. There is no tier-0 load-bearing citation and no
+batch citation cycle.
+
+## Lot 2 — harness, route disjointness, and rerun
+
+Author routes: direct congruence/covolume checks and sampled Hermite bases;
+site-first orbit enumeration followed by signed-state compression; floating
+Fourier models beside the symbolic Parseval proof; and three particular exact
+log decompositions. Verifier routes: determinantal-divisor Smith invariants at
+composite moduli; direct scans of the unreduced closure equation; a fourth
+factorization of 2 and 3 with independent rational series; exact
+autocorrelation tables; and a state-multiset-first feasibility census paired
+with a residue-valued adjacency automaton. The exemplar verifier never builds
+the author's signed-state-triple-to-pin table. These routes do not share the
+determinant-only, phase-sign, Fourier-normalization, log-window, or
+site-enumeration bug classes under attack.
+
+Durable harness: `harness/lot2_relative_phase_wall/`. From the repository root
+run:
+
+```sh
+PYTHON=python3 bash .fractal/main.collatz.g0.verify_pool9/harness/lot2_relative_phase_wall/rerun.sh
+```
+
+The executed CPython 3.13.12 / standard-library-only run printed:
+
+```text
+author_checks=95 failures=0
+author_controls=8 detected=8
+author_status=pass
+checks=5 failures=0
+status=pass
+controls=5 detected=5
+status=pass
+frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+status=pass
+```
+
+Named verifier failing inputs:
+
+1. `dual_generator_perturbed`: replace the numerator \(a\) of the proposed
+   cyclic dual generator by \(a+e_1\); it no longer pairs integrally with the
+   kernel basis.
+2. `hitset_sign_reversed`: replace \(\phi(P)-C_m\) by \(\phi(P)+C_m\); it
+   disagrees with the original closure scan.
+3. `window_exponent_inflated`: add \(10^{20}\) to the W6 window exponent; the
+   hit-over-window margin becomes negative.
+4. `parseval_normalization_dropped`: replace the Parseval factor \(N\) by
+   \(N-1\); exact autocorrelation rejects it.
+5. `exemplar_wrong_factor`: use 9,378,571 instead of 44,835,377,399; the
+   source has 31,906 residues and 682 distinct window hits, so the quoted
+   exemplar verdict flips.
+
+Every mutation printed its target leg `pass=false` and
+`status=control-detected` while the other four legs remained green.
+
+## Lot 2 — verdict
+
+**Verdict: refutation-failed.** The determinant statement is accompanied by
+the missing containment and equal-covolume argument; the W6 crack is closed by
+the strengthened epsilon certificate; the Fourier normalization and max step
+are correct; the tracked exemplar figures reproduce at the stated prime; and
+the phase-blind conclusions stay within their explicit uniform-translation
+scope. The legacy W6f check is inadequate alone, but the pinned page does not
+rely on it alone.
+
+This verdict moves no tier. It does not determine the actual phase, exclude a
+corner word, or prove L526; it says only that the whole pinned phase-wall page
+survived this refutation-first audit.
 
 ## Lot 3 — conductor_orbit admission price and state-interval law
 
-Pending. Docket order forbids beginning this lot before lot 2 is filed.
+Pending. This is the next docket lot and was not begun in the lot-2 pass.
 
 ## Lot 4 — small_order_strata_sieve succinct identity and corner elimination
 
@@ -351,22 +760,24 @@ Pending. Docket order forbids beginning this lot before lot 4 is filed.
 ## Verification ordering and batch-internal citations
 
 The binding order is lots 1, 2, 3, 4, 5. Lot 1 consumes no batch-internal
-claim. Later lots will treat earlier lot results only at the standing earned in
-this same report; no citation cycle is permitted.
+claim. Lot 2 was verified after Lot 1 and re-derived the only lot-1 fragment it
+names, so it does not depend on Lot 1's refuted conjunction. Later lots will
+treat earlier results only at the standing earned in this same report; no
+citation cycle is permitted.
 
 ## Pooled verdict summary
 
 | lot | artifact | verdict |
 |---:|---|---|
 | 1 | degree-two carry-form decision page | **refuted-as-stated** |
-| 2 | relative_phase_wall | pending |
+| 2 | relative_phase_wall | **refutation-failed** |
 | 3 | conductor_orbit admission price | pending |
 | 4 | small-order strata sieve | pending |
 | 5 | m=3 corner pin | pending |
 
 ## Debts
 
-Lots 2–5 remain to be verified, one per subsequent EXECUTE pass. The final
+Lots 3–5 remain to be verified, one per subsequent EXECUTE pass. The final
 filing must repeat the live parent-ledger dependency read, run the steward gate
 battery, post the whole-docket verdict/spend table, and finish the node in that
 same final iteration.

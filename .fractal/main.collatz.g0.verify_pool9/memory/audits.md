@@ -60,3 +60,68 @@ updated: 2026-07-31T15:25:27Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## Fable 5 (claude-fable-5) — 2026-07-31T16:26 UTC — 108.2
+
+- **Central product:** the lot-2 verdict filing — `report/report.md` Lot 2
+  parts (a)–(e) + harness section + verdict **refutation-failed** for the
+  relative_phase_wall page, whole; updated `RECORD.md`; the disjoint harness
+  `harness/lot2_relative_phase_wall/` (audit.py, controls.sh, rerun.sh,
+  requirements.lock); `extract.sh` extended for lot-2 inputs.
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason:** every load-bearing surface reproduced fresh in `tmp/audit/`.
+  (1) The stated rerun command
+  (`PYTHON=python3 bash .../lot2_relative_phase_wall/rerun.sh`) exited 0
+  from my own invocation: `author_checks=95 failures=0`,
+  `author_controls=8 detected=8` (four primary rc=1: delta_sign,
+  count_power, saturate_target, exemplar_count; four RESOLVE rc=1 per the
+  transcript), verifier `checks=5 failures=0`, `controls=5 detected=5`,
+  each control flipping EXACTLY its named leg (dual_generator_perturbed →
+  dual-lattice leg; hitset_sign_reversed → hit-set leg;
+  window_exponent_inflated → W6 leg; parseval_normalization_dropped →
+  Theorem-6 leg; exemplar_wrong_factor → exemplar leg printing the claimed
+  31,906 residues / 682 window hits), final `status=pass` with the pin
+  echoed. Baseline exemplar leg printed the claimed 32,444 signed-state
+  triples, 31,939 residues mod 44,835,377,399, zero in-window. (2) My own
+  independent arithmetic (not the harness): 3^12>2^19, 5^16>2^37,
+  35K−20A−3552 = 678740543480511498108, the W6 split
+  (a1,k1) = (217279570569614645576, 137088145915599064170), 3^200<2^317 —
+  all confirmed; the strengthened certificate Δ > 2^{A−74}+2^{A−100}
+  cross-checked by a route disjoint from BOTH the page's atanh series and
+  the verifier's log decomposition: Δ = 2^A/(T+1) with T+1 < t_0+2 =
+  11235001691093021257303 < 1/ε ≈ 1.889×10^22 (t_0 the L370(3) certified
+  corner floor). (3) The (c) re-derivations verified algebraically in my
+  own derivation: dual equality (containment + covolume 1/Δ both sides;
+  unit-pivot kernel basis with det = index = Δ), Theorem 6
+  (Parseval NM; |f̂|² ≤ M|f̂| off zero ⇒ Σ ≥ N−M), and the epsilon chain
+  (g > ε/(1−ε) ⇒ e^g > 1+g > 1/(1−ε) ⇒ 1−e^{−g} > ε ⇒ Δ > 2^A ε) — each
+  step sound. (4) Statement fidelity from frozen bytes: the pinned page
+  carries the strengthened certificate (lines 207, 291) and the minus-sign
+  hit-set identity T = φ(P)−C_m (line 98) — the report's (d) analysis (the
+  legacy W6f leg insufficient alone but not load-bearing) matches the
+  pinned text. (5) (e) re-checked against the LIVE parent ledger
+  (`git show main.collatz.g0:math/lemmas.md`): L2 proved, tier 2, kernel
+  `Collatz.L2.claim`, zero `standing: stale` marks — agrees with the frozen
+  filing. (6) Contract sweep: all 8 canonical modes + 8 named patterns
+  verdicted item-by-item in (b) with n/a filed as verdicts, both
+  neighbouring disciplines addressed, verdict word in full, no tier move
+  asserted, lots 3–5 honest pending stubs, RECORD.md current.
+  (7) Fence check: all writes under the node dir; the `extract.sh`
+  addition of `conductor_discrepancy_orbit/evidence/orbit_probe` is a
+  genuine lot-2 input (the frozen author engine `rerun_exemplar_75.py`
+  references orbit_probe). Cosmetic only: the (c) epsilon-certificate
+  paragraph (report lines ~567–572) uses bare parentheses where the
+  surrounding text uses `\( \)` math delimiters — same non-claim-affecting
+  class as lot 1's dropped backslashes.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+  empty-stream hash — the whole product lives under the node tree, which
+  the token excludes by design; no corpus surface changed; same token as
+  the lot-1 pass for the same reason). Exact command run, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

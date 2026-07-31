@@ -3,7 +3,7 @@
 - Vehicle: `main.collatz.g0.verify_pool9`
 - Pin: `fcd08fb40b8834aa267eda51b37269f495dc6fba`
 - Frozen merge-base: `1e851280c914a128a068a7a82fccfd129f5d9e4b`
-- Last completed EXECUTE pass: `108.1`
+- Last completed EXECUTE pass: `108.2`
 - Report: `report/report.md`
 
 ## Filed
@@ -16,10 +16,19 @@
    (mathbb Z/175mathbb Z)-module. The exact witness and limitations are in
    `report/report.md` under “Lot 1 — (d)”. Runnable exhibit:
    `harness/lot1_degree_two_carry_forms/rerun.sh`.
+2. **relative_phase_wall — refutation-failed.** The full cyclic dual follows
+   from containment plus equal covolume; the hit set is exactly
+   `phi(P)-C_m`; the exact corner scarcity, density, canonical partition,
+   Fourier normalization, and strengthened W6 epsilon certificate survive;
+   and a disjoint state-first/residue-automaton replay gives 32,444 realized
+   signed-state triples, 31,939 residues modulo 44,835,377,399, and zero
+   residues in the width-203,490 window. Five verifier controls and all eight
+   author controls flip their intended legs. Full audit:
+   `report/report.md` under “Lot 2 — (a)” through “Lot 2 — verdict”. Runnable
+   exhibit: `harness/lot2_relative_phase_wall/rerun.sh`.
 
 ## Pending
 
-2. `relative_phase_wall.md` plus its frozen evidence tree.
 3. `leads/certificate_admission_price/` admission criterion and state-interval
    law.
 4. `routes/small_order_strata_sieve/` succinct identity and corner

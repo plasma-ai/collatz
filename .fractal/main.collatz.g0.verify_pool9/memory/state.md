@@ -69,6 +69,12 @@ updated: 2026-07-31T15:25:27Z
   seed dir at spawn, committed same step), NO_MERGE_HEAD, merges log empty,
   subs table empty (nothing auto-wired, nothing consumed), inbox 0 total —
   zero arrivals to log.
+- Every PREPARE since: all four checks re-run GREEN, base hash a literal
+  match, subs still empty, inbox still 0 total (seal never tested).
+- Archive-check syntax note: the extraction check is
+  `git archive <pin> | tar -t` (exit codes via pipestatus) —
+  `git archive <pin> --list` is malformed and a trailing `head` masks the
+  failure in an `&&` chain.
 
 ## Docket position
 
@@ -77,8 +83,8 @@ updated: 2026-07-31T15:25:27Z
   universal wall, Lemma A, E/E', F, G/H, empty-Z vacuity all survived
   attack). Report section complete; harness
   `harness/lot1_degree_two_carry_forms/rerun.sh` green; AUDIT verdict
-  SURVIVED (see memory/audits.md). COMMIT owes the lot-1 completion note
-  to the parent.
+  SURVIVED (see memory/audits.md). Completion note SENT to the parent
+  (outbox msg 1805, uuid 701D6590, priority 7) — no obligation outstanding.
 - Lot 2 (relative_phase_wall page): not started — NEXT.
 - Lot 3 (certificate_admission_price criterion + state-interval law): not
   started.
