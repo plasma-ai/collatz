@@ -1523,3 +1523,86 @@ export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.16 — the SPI program's death as an L527 route (disproof + inertness pincer)
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-31T04:17:20Z. Iteration label: 1.16.
+
+**Central claim audited:** the SPI program is dead as an L527 route, on two
+independent legs — (a) C1: no absolute finite `A, C` satisfy the universal
+Signed Presentation Inequality on DIV* ∩ H1 (candidate proof; witness family
+`w_K` with `p_{w_K}(K) = 2^K`, `B⁺ = 2`, `H* ≤ 2L_K^6` at the presentation
+horizon, `L_K = K(K+4)2^K`); (b) CONVERGE Finding B/D: the whole price shape
+`p ≤ C·K^A·f(H*_w(h_K))·2^{B⁺}` (any monotone `f` comparable to `log₂` in
+either direction) is INERT for L527 at every `K ≥ K₀ = ⌈(1.70951/(C·2^B))^{1/A}⌉`
+— eventual form, honoring the corrected cap law; the categorical form is not
+claimed. Replacement obligation named: a positional-height ceiling at the
+appearance horizon (window-excess cap (H) to within `log₂(1+O)` slack; F1-face
+identification is prose judgment).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, fresh to this seat:
+
+1. Computational: the staged dead-lead driver re-run by MY OWN invocation
+   (`tmp/review16/`, venv python 3.13.12), printed output read:
+   `CHECKS=90 FAILURES=0`, closing collision lines match the record (starts
+   406/476, both key conventions).
+2. Analytical: Finding B's chain re-derived at this seat — the constant pair
+   (`log₂(3/2) = 0.58496…` ceiling slope; threshold `1/0.58497 = 1.70951`),
+   the chain `RHS ≥ C·2^B·K^A·0.58497·h_K ≥ h_K ≥ R_w(K) ≥ p_w(K)` for
+   `K ≥ K₀`, with `p ≤ R` the definitional first-occurrence bound; C1's
+   counting walked structurally (per-factor miss `< 2^{-(K+4)}`, union
+   `2^K` factors → `< 1/16`; the `{3^q+1}` quarter-density via order of 3
+   mod `2^L` = `2^{L-2}` and L260(T1)'s tier-2 bijection; intersection
+   `1/4 + 7/8 − 1 = 1/8 > 0`).
+3. The break I hunted and did not find: an `H*`-underflow reading that makes
+   SPI contentful below the ceiling (the staged page states the qualifier
+   honestly — the theorem is exactly "the ceiling is all DIV* ∩ H1
+   provides"); an R-convention mismatch between the disproof's display (11)
+   and Finding B (RESOLVE pinned `R := 1 + max first-occurrence start`;
+   both exact under it; the convention rides the filed page).
+
+Chain-integrity note booked as calibration: RESOLVE's independent walk caught
+TWO proof-text defects in CONVERGE's all-green staged drafts (THEOREM D′'s
+lower-bound localization argued backwards — statement true, proof re-routed
+through FHI with a `0^m 1` regression control; clause 6's false
+"equivalently" — implication direction fixed to the excess-cap form). Drivers
+check statements, not proofs; the walk caught what 107 green checks could
+not. Filed from RESOLVE's staged copies (`tmp/resolve/promote/`), per its
+supersession note; ATTACK's `OBSTRUCTION_FILING.md` not installed (reopening
+conditions individually insufficient).
+
+**Docket #4 grading (this seat, from the steward's report bytes):** lot 1
+(demand-law fourth-lane section) refutation-failed — graded ASSERTED, no
+repair; lot 2 (`tif_demand_law_reduction`) refuted-as-stated — evidence
+surfaces repaired (verdict-exact divisions, float display dropped, phantom
+`P2_OBSTRUCTION.md` citations repointed, desc re-scoped), mathematical all-K
+core stands at its filed rung; lot 3 (`pd_ladder_and_h1_reach`)
+refuted-as-stated — LEMMA C's swallowing parenthetical replaced with the
+steward's repaired localization, "proved instance" corrected to
+candidate-proof language, the false termwise-harmonic evidence leg replaced
+with an exact C_N carry-recursion computation, ratio-trend check demoted to a
+reading note, every-K CAP sentence corrected to eventual localization (FROZEN
+item 1); cross-lot composition NOT accepted as filed (the frozen three-lot
+artifact does not compose; the repaired one-word theorem is untouched). Both
+aggregates re-run green by this seat (45 and 14 checks). Docket #4 is
+CLOSED-CONSUMED; docket #5 pins on the post-repair commit and its lot 2
+covers the fence page whole, FHI insertion included — the stated scope
+choice.
+
+**Fingerprint addendum (computed last, after all writes):** audited-state
+token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-surface hash,
+correct by construction: the claim-bearing surface (docket-#4 repairs, FROZEN
+corrections, fence sharpening, the dead lead, display fixes) was committed
+mid-iteration at `e6870cdc` (on `df741b74`, the graft merge) so MANAGE's
+docket pins land on the corrected bytes; the residual tracked diff is the
+memory wiki and the node tree, both excluded. Exact command run, from the
+worktree root:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
