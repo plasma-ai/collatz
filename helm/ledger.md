@@ -193,17 +193,19 @@ record; caps re-set via `node config set`, confirmed old → new):
 | scout (crow's nest)                 | 2,496      |
 | steward opening docket #1           | 150        |
 | root own-deck allowance             | 3,500      |
-| root verify pool (standing)         | 2,900      |
+| root verify pool (standing)         | 3,300      |
 | port-program lane (the keyhole)     | 5,000      |
 | port scout (sponsor-authorized)     | 700        |
 | kernel lane (KERNEL-NEXT lifts)     | 1,500      |
-| **armed total (root `--max-cost`)** | **42,746** |
+| **armed total (root `--max-cost`)** | **43,146** |
 
-Tabled, never armed: the re-arm margin (6,900) and the captain's reserve (50,354
-— the remainder, up to the ceiling). Re-arms price the remainder above the last
-exit spend, never at or below it; scout re-arms in whole priced iterations;
-manager closeouts priced backward from the closeout. The port-program lane's
-pre-charter (~2,500) is payable from the margin only on its arming triggers.
+Tabled, never armed: the re-arm margin (6,500 — 400 drawn to the verify pool
+under the KERNEL-NEXT policy, the two-cycle survivor fidelity audits) and the
+captain's reserve (50,354 — the remainder, up to the ceiling). Re-arms price the
+remainder above the last exit spend, never at or below it; scout re-arms in
+whole priced iterations; manager closeouts priced backward from the closeout.
+The port-program lane's pre-charter (~2,500) is payable from the margin only on
+its arming triggers.
 
 ## Position
 

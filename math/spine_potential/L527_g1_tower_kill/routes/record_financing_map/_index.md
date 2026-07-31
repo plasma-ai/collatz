@@ -137,7 +137,15 @@ their cited rows' tiers, and every unproved entry is a gap.
    exclusion — so an upper law reading only the owned record/financing
    currencies cannot be the whole instrument: it must compose with
    input that separates the pair (subword entropy, or the door's
-   entropy-side integrality bar).
+   entropy-side integrality bar);
+   (iv) **the free-zone window** — on a fixed orbit the ceiling
+   `2^{d_r+O_r} ≤ 3^{O_r}(M+1)`
+   ([[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]];
+   walling brick L308(TL3) + L521's LOCK, both tier 1) empties every
+   upward-closed depth-demand region with a finite window once the
+   odd-step count clears `O(log M)` — an upper-law candidate whose
+   demand region has a finite free-zone window is subsumed before
+   pricing and must exhibit an infinite window to be priced at all.
    Candidate arithmetic teeth, in order of cheapness: the mod-8 gate
    composition (a finite computation); the freshness rows
    ([[g1_tower/L378_consecutive_germ_empty/_index|L378]],
@@ -151,8 +159,8 @@ their cited rows' tiers, and every unproved entry is a gap.
    sufficient-not-equivalent (the sandwich on
    [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]);
    the tape lane is walled past bitlength
-   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
-   + [[g1_tower/L600_post_tape_universality/_index|L600]]); every
+   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]] +
+   [[g1_tower/L600_post_tape_universality/_index|L600]]); every
    fixed-integer-shift germ — this map's currency included — is
    residency-blind per L331's THEOREM FS (fences on the rank-1 door's
    routing block; the row is open/untiered); and any candidate law in

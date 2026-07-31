@@ -248,9 +248,13 @@ start.
    its cycle word (`0^j1^{D_j−1}` or `0^j1^{D_j}`), and the offset places
    the window. By (Q1)+(Q2) the count is at most
    `(L_j^- + L_j^+)·2m_j ≤ ((38/7)j + 2)·2m_j` (using
-   `D_j ≤ (12/7)j + 1` from `1/λ < 12/7`). Summing over `4 ≤ j < K`:
-   the `K/j`-part telescopes to `≈ (76·3/56)K² ≈ 4.1K²` and the `j`-part to
-   `≈ 16.3K²`; with cases 1–2 the total is `< 25K²` for `K ≥ 8`. ∎
+   `D_j ≤ (12/7)j + 1` from `1/λ < 12/7`). For `j ≥ 4`,
+   `m_j ≤ 3K/(7j) + 3` (because `8j − 3 ≥ 7j` and `⌈y⌉ ≤ y + 1`), so
+   `Σ_{j=4}^{K−1} ((38/7)j + 2)·2m_j ≤ (1047/49)K² + 12K`. Adding
+   cases 1–2 gives `p_w(K) ≤ (1096/49)K² + 13K + 2 < 25K²` for every
+   `K ≥ 8`: the gap `25K² − ((1096/49)K² + 13K + 2)` has numerator
+   `129K² − 637K − 98`, positive at `K = 8` and strictly increasing
+   thereafter. ∎
 
 (Finite shadow: measured `p(K)/K² = 0.359 → 0.730` over `K = 8..64` on the
 `N = 471 092` prefix — far inside the bound, rising sub-quadratically
@@ -264,8 +268,13 @@ exactly as the transient boundary terms predict.)
 > (F)-kill is), by PROOF rather than by measurement.
 
 *Proof.* `H*` is nondecreasing, so (Q3) at `N = p_w(K) ≤ 25K²` gives
-`log₂H*_w(p_w(K)) ≤ 1.04·(25K²)^{1/3} + (1/3)log₂(25K²) + O(1)
-= 3.05K^{2/3} + (2/3)log₂K + O(1)`; subtract `K`. ∎
+`log₂H*_w(p_w(K)) ≤ ((9/8)·25K²)^{1/3} + (1/3)log₂(25K²) + O(1)
+= (225/8)^{1/3}·K^{2/3} + (2/3)log₂K + O(1)`, and
+`(225/8)^{1/3} < 61/20 = 3.05` because `225·20³ < 8·61³` (exact integer
+certificate: `1 800 000 < 1 815 848`); subtract `K`. (Anti-re-buy note:
+`1.04` is NOT an upper coefficient for `(9/8)^{1/3}` — `(26/25)³ < 9/8` —
+and the deficit is a positive constant times `K^{2/3}`, absorbable by
+neither the `O(1)` nor the `O(log K)` remainder.) ∎
 
 **Scope, loud.** Nothing here touches TIF* or realizes any word: this is a
 complexity statement about one explicit witness word, feeding the grade of

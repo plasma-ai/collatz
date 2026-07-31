@@ -1,0 +1,3 @@
+parent_tip	1a6475f4f402b8044b5a38bc4a40260f64daa56f
+L328	proved	1	not_stale	CF-denominator interface q_(k+1) < 360 * q_k^(133/10) for all k >= 0
+L372	proved	1	not_stale	identification/sign-site target only; not used as an unproved premise

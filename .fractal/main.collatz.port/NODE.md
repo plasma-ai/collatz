@@ -123,9 +123,10 @@ Phased, honestly:
   the wall separators' witnesses). The naive transport transfer was
   REFUTED at the workshop (verify_transport_bundles: drifted-surface lots
   refuted-as-stated) — do NOT seed on a 'workshop-verified' label; the
-  posed form must survive its own docket first. A root-commissioned
-  steward (`verify_l568_coset`) is auditing the L568 row NOW — its
-  verdict is your Phase-1 input, consumed at its filed standing.
+  posed form must survive its own docket first. The root-commissioned
+  steward (`verify_l568_coset`) has RETURNED and its verdicts are graded
+  and consumed — the repaired L568 row in the live ledger is your
+  Phase-1 input, at its filed standing.
 - **PHASE 2 (kernel-next machinery): the EQUIVALENCE CHAIN at kernel
   grade**, building on L315 (already tier-2 kernel: Collatz ⟺ kill(L526)
   ∧ kill(L527) ∧ kill(L528/9)): per-shell reductions shell-residue ⟺
@@ -210,10 +211,11 @@ building; the ledger row always wins; cite, never re-prove:
 - L315 (spine_potential, tier 2) — the kernel-certified decomposition the
   iff chain builds on.
 - L568 (g2_divergence, tier 0) — the windowed coset minimum; the Zone II
-  leads live on its ladder. Root-commissioned audit RETURNED
-  REFUTED-AS-STATED (steward candidate verdict; root grading pending —
-  read the report from the merged tree before building on the row, and
-  treat the row as under repair at its owner's pen). L419 is REFUTED-AS-STATED
+  leads live on its ladder. The row is REPAIRED and live in
+  `math/lemmas.md` (unconditional elementary coset dictionary +
+  explicitly conditional reduction, proved | 0; the root-commissioned
+  steward's verdicts are graded and consumed) — read the live row and
+  build at its stated standing. L419 is REFUTED-AS-STATED
   (refuted | 0, `_refutation.md` on its card — the live ledger row wins):
   do not build on the row; its `leads/window_zone_localization` survives
   on the ladder and Phase-1 work proceeds from the lead, not the row.

@@ -1606,3 +1606,122 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.17 — the (H)-satisfiability dichotomy
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-31T07:01:44Z. Iteration label: 1.17.
+
+**Central claim audited:** COROLLARY C3 with its premises W53-M and W53-C
+(RESOLVE's own chain — the least-scrutinized `Proved` in the product): the
+universal window-excess cap (H) is FALSE on DIV* ∩ H1 at every denominator
+with liminf > 2.5/λ = 4.2738 (hence every constant ≥ 5, every unbounded
+denominator, every nonconstant monotone polynomial), witnessed by the
+single-zero word W_{5/3} (d_0 = 21, d_{i+1} = ⌊(5d_i+2)/3⌋), riding
+COROLLARY F″ (CONVERGE's chain, walked by RESOLVE) on Proved tier-0 fence
+carriers (R′, D′).
+
+**Verdict: SURVIVED** — not refuted by this pass. Basis:
+
+1. Fresh re-run of `w53_cap_kill.py` from digest-verified bytes
+   (sha256 5aae58b9…, matches RESOLUTION.md's manifest) in my own scratch
+   (`tmp/review/w53/`): printed `CHECKS=17 FAILURES=0`, all five denominator
+   kills exact, ratio range [1.0457, 1.354], three mutation controls firing —
+   byte-for-byte what the record claims.
+2. My own independent code, written from the stated rules alone
+   (`tmp/review/w53/review_indep.py`, printed output read): brute suffix-max
+   pd set == anchors exactly (17 pd times, 300k-letter guarded prefix, zero
+   discrepancies); depths = d_i strictly increasing to 75,929 (H1); exact
+   3^O ≥ 2^pos at every block end (DIV*); brute-force factor counts
+   p(8,21,23,36,60,100,168) = 9,22,24,37,83,159,289 all under the W53-C
+   bound 2.5K + 2log₂K, and p(168) = 289 agrees exactly with the driver's
+   independent row; C3's denominator-5 kill 3^{5K} > 2^{5K+p+5} exact at
+   K = 60,100,168.
+3. Proof walks at this seat: W53-C's type-3 counting (factor determined by
+   (j,a); run-value strict monotonicity makes value ↦ index injective;
+   geometric telescoping Σd_{j−1} ≤ 1.5(K−2) from d_{j−1} ≤ (3/5)d_j exact);
+   W53-M's anchor algebra (B_i − B_{i+1} = (5d_i+2) mod 3 ∈ {0,1,2};
+   interior run points need 5j ≤ 2 — impossible); C3's composition
+   (cap + F″ floor ⟹ p(K) > poly(K)(λK−1), contradicting W53-C for
+   liminf poly > 2.5/λ); F″ itself (H1 ⟹ unbounded 1-runs ⟹ 1^K factor
+   ⟹ excess λK at h_K via the appearance-horizon definition, floor through
+   R′/D′). Tie-handling in pd (attained max) checked consistent between
+   definition, driver, and my brute force. Both cap readings (for-all-K and
+   eventual) die by the same asymptotic contradiction.
+4. The break I hunted and did not find: a quantifier slip between (H)'s
+   posed form and C3's kill (none — the posed p_w(K)/poly(K) reading is
+   exactly what C3 negates per denominator class); a hidden consumption of
+   the fence's EXTREMAL block at Candidate rung (none — W53-M/W53-C are
+   own-chain re-proofs; the fence's 19/10 exact-count formula is corroborated,
+   never consumed); an H1 failure on W_{5/3} via non-attained suffix maxima
+   (A_k → −∞ makes maxima attained; verified by construction and brute
+   force).
+
+**Chain integrity noted (calibration, no defect):** CONVERGE downgraded
+ATTACK's Claim-2 label (SUMMARY overstated FORCING_ANALYSIS's own honest
+header — `Candidate proof` → `Partial result`); RESOLVE corrected one
+sentence in CONVERGE's remainder (C1 is necessary, not sufficient — a
+full-exponential word does NOT trivially satisfy (H∞)); RESOLVE's own first
+pass mis-specified one of its checks (pd-depth monotonicity — not claimed
+by the construction) and two thresholds in CONVERGE's first driver draft
+were corrected by its own re-run (438K uniform → O(K); 1024 → 16384). The
+seats are catching each other's overstatements in the right direction:
+labels only ever moved DOWN or got scoped, never up.
+
+**Also consumed as verified inputs (CONVERGE's walks + RESOLVE's spot
+checks, sampled here):** the HORN-B candidate W_dB HELD at `Candidate
+proof` (CONVERGE's full §2–§6 walk + independent rederivation of every
+probe table + its own synthetic-depth attack on §6, the highest-risk
+clause); N1 (the posed cap's weak fixed-polynomial reading was already
+inhabited by W★ — the 1.17 purchase is the arbitrary-polynomial margin,
+and C1 proves the de Bruijn complexity lift was forced); the missed
+prior-art contact Laarhoven–de Weger arXiv:1209.3495 recorded as nearest
+precedent, not a collision.
+
+**Fingerprint addendum:** (appended after wrap-up writes land.)
+
+**Countersigns booked at this seat (root grading acts, same session):**
+
+1. **port zone_ii grading — COUNTERSIGNED, grading upheld.**
+   Seed-exclusion re-check: the steward's NODE.md is a clean blind
+   refutation charge (no leaked verdicts; C4/C5 appear only as report-contract
+   structure); the report's independence record is solid (sealed inbox
+   0 total, merge-base unmoved at pin 8c826aa4, pin resolves). Report
+   re-grade from bytes: contract parts (a)-(e) present per component, verdict
+   inventory coherent; per-component verdicts consumed at filed standing
+   (C1-C3, C6, C7 refutation-failed; C4/C5 refuted-as-stated on evidence
+   gating with mathematics corroborated). The C4/C5 exhibit re-tested at
+   this seat on a scratch copy of the LIVE tree: clean `main.py --quick`
+   exits 0; the steward's exact WITNESS[5] 7→1 mutation now exits 1 with
+   `CERTIFICATE VALID: False` surfaced — port's repair holds as recorded.
+   grading_record.md's pending-mark cleared at this pass. No tier language
+   attaches beyond the record's own (one survived independent cycle at the
+   fleet's flow; the countersign confirms the grade, not a tier).
+2. **g1 L611 booking — COUNTERSIGNED, tier-1 booking upheld.** Import-row
+   fidelity walk: the ESS bound verified against the published record this
+   session (Evertse–Schlickewei–Schmidt, Annals 155 (2002) 807–836:
+   A(n,r) = exp((6n)^{3n}(r+1)) — row transcription exact; the row's
+   "every nonempty left-hand subsum nonzero" differs from the paper's
+   "no proper subsum vanishes" only on the full sum, which equals 1);
+   E–G Compositio 66 (1988) Thm 1 qualitative/uniform reading consistent;
+   B_W specialization arithmetic re-derived exactly (n = r = 2W+1;
+   B_1 = exp(4·18⁹) ✓); the count-bounds-only honesty clause is the correct
+   reading of both theorems. **L594's countersign is NOT this window's**
+   (census-heavy; staged for the next countersign docket per the steering
+   plan).
+
+**Fingerprint addendum (computed last, after all writes):** audited-state
+token `531bce153ac8c4f314c00e838c7dcdc81b0224c7`. The claim-bearing surface:
+the two new L527 leads (`h1_appearance_floor`, `equal_composition_debruijn_class`,
+pages + proofs + evidence, all drivers re-run green in place), the SPI §6
+retirement + desc, the chart G1 design law, the pd_ladder typo repair, the
+zone_ii grading-record countersign completion, and the regenerated math index
+rows; the L583 battery timing-noise output was restored to HEAD before
+computing. Exact command run, from the worktree root:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

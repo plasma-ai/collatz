@@ -189,9 +189,41 @@ def deep_ladder_probe() -> None:
           worst, 1)
 
 
+def question3_impossibility() -> None:
+    """Corroborate the universal proof that seeds 0 and 1 always collide."""
+    checked = 0
+    bad = 0
+    for a in range(2, 25):
+        for k in range(1, 25):
+            d = conductor(a, k)
+            if not (1 < d < 2**a and d % 2 == 1):
+                continue
+            ru = Rung(a, k)
+            r0, i0, ell0 = ru.read(0)
+            r1, i1, ell1 = ru.read(1)
+            checked += 1
+            if not (r0 == r1 == 0 and i0 == 0 and i1 == 1
+                    and ell0 >= 2 and ell1 >= 2
+                    and (2**a + d - 1) // d >= 2):
+                bad += 1
+    check("Question 3: 0/1 collision, lift indices, and bound floor on "
+          f"{checked} admissible rungs", bad, 0)
+
+    ladder = [Rung(5, 3), Rung(8, 5), Rung(19, 12)]
+    top = 2 ** ladder[-1].a
+    zero_key = tuple(ru.read(0)[0] for ru in ladder)
+    zero_fiber = [
+        nu for nu in range(top)
+        if tuple(ru.read(nu)[0] for ru in ladder) == zero_key
+    ]
+    check("Question 3: pinned small-ladder zero fiber", zero_fiber, list(range(7)))
+
+
 def main() -> int:
     print("== ladder condition ==")
     check_ladder_condition()
+    print("\n== rigidity Question 3: universal collision ==")
+    question3_impossibility()
     print("\n== exhaustive fiber tests ==")
     exhaustive_fiber_test([Rung(5, 3), Rung(8, 5)], "ladder {(5,3),(8,5)} over 2^8 seeds")
     exhaustive_fiber_test([Rung(8, 5), Rung(19, 12)], "ladder {(8,5),(19,12)} over 2^19 seeds")

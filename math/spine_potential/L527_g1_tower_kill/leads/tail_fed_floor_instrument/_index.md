@@ -10,19 +10,21 @@ desc: |
   residual target is equivalent to L527; the natural-partial-sum
   and levelwise-cylinder comparisons are sterile at their stated
   scopes, while the general approximation-quality route is open
-  (sparse Liouville witness on the page). Tier 0.
+  (sparse Liouville witness on the page); the truncate-and-periodize
+  sub-route reduces, by the compression law (IX), to one
+  sign-structure tail bound. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-31T02:24:18Z
+updated: 2026-07-31T09:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Six checkers: the interface, schedule, and critical
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Nine checkers: the interface, schedule, and critical
 c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
 structurally separate re-derivation with the reverse
 seed-to-parity census; a third derivation from L601's recursion
@@ -59,9 +61,9 @@ finite-change washout and exact conductor censuses, conditional F-TIF
 equivalence, exact natural-partial-sum facts, and the inverse-cylinder
 bijection survived that pass at their stated scopes. The re-scopes and the
 witness are author repairs and assert no verification tier; re-verification
-is owed. The owner's-grade section below predates this record and awaits the
-owning front's re-countersign (flagged by radio); the page's own obstruction
-statements are the scoped ones of §5.
+is owed. The owner's-grade section below carries the owning front's
+re-countersign against this record at the §5 scopes; the page's own
+obstruction statements are the scoped ones of §5.
 
 ## Setting
 
@@ -306,6 +308,44 @@ approximant-class scope.
 > infinite prefix chain satisfying the global `H1`, real-convergence,
 > grammar, and non-negative-integrality conditions.
 
+> **(VII″) The exact cross-place carry identity (candidate; tier 0).**
+> Suppose the real series converges to `B` and the 2-adic limit of the same
+> partial sums is a non-negative integer `n`. With
+> `T_p = Σ_{q>p}2^{e_q}/3^{q+1}` and `R_m = 3^m/2^{e_m}` (the
+> Setting's deficit coordinate `2^{delta_m}`, whose display already
+> writes the real series and (VIII)'s FLOOR series as one object),
+> then
+>
+>     B − n − T_p = k_p/R_{p+1},        k_p ∈ Z.
+>
+> Indeed, if `S^{(p)} = N_p/3^{p+1}`, 2-adic convergence gives the integer
+> divisibility `2^{e_{p+1}} | (N_p − n3^{p+1})`; divide its quotient by
+> `3^{p+1}` and use `S^{(p)} = B − T_p`.
+>
+> Since `T_p → 0`, the exact asymptotic statement is
+>
+>     k_p/R_{p+1} → B − n.
+>
+> Because the positive real series converges, its terms
+> `1/(3R_{p+1})` tend to zero, so `R_{p+1} → ∞` (and (I) separately
+> gives `DIV*`); hence `B ≠ n` forces
+> `|k_p|/R_{p+1} → |B−n|` and `|k_p| → ∞`. A bounded carry is sufficient
+> for `B=n`, but the exact criterion is `k_p/R_{p+1} → 0`, not boundedness.
+> Thus a surviving cross-place comparison must control the carry relative
+> to the deficit scale.
+>
+> On a real-convergent eventually-periodic word the two completions give
+> the same rational closed form. Integrality therefore forces `B=n`, so
+> `−k_p=R_{p+1}T_p` is a positive integer and
+>
+>     T_p ≥ 1/R_{p+1}.
+>
+> This is three times (VII)'s positivity-only bound. It corrects (VII′)'s
+> levelwise scope without re-broadening the deleted universal.
+> On the period-`110` covariance control, `B=n=5`,
+> `k_p∈{−7,−5}`, and `R_{p+1}T_p∈{5,7}`. The `+1` enters through the
+> page's imported FLOOR input; this integrality algebra adds no sign force.
+
 Taken together, (VII) and (VII′) close the **natural-partial-sum
 comparison at the real place and the levelwise cylinder-size comparison
 at the 2-adic place**, at exactly those scopes. **The general
@@ -326,6 +366,64 @@ its general approximation-quality reach is open, not dead. The grammar
 kind (L580/L379's THEOREM U anchor data) is not touched by this
 argument. That is a steer, not a promotion: nothing here prices the
 anchor branch.
+
+> **(VII‴) The truncate-and-periodize compression counterexample
+> (candidate disproof; tier 0).** The literal proposed closure for
+> “growing runs” in the stated sense `d_i → ∞` is false. Put
+>
+>     A_j = 1^{2j}0^j,  rho_j = (8/9)^j,  j ≥ 2,
+>     h_2 = 0, H_j = h_j + 2j, N_j = 12H_j,
+>     h_{j+1} = h_j + 2jN_j,
+>     w = A_2^{N_2} A_3^{N_3} ...
+>
+> and `v_j = A_2^{N_2}...A_{j-1}^{N_{j-1}}A_j^∞`. Both the one-run and
+> zero-run lengths of `w` tend to infinity. The block identity
+> `B_R(A_jz)=a_j+rho_j B_R(z)`, with
+> `a_j=1−(4/9)^j`, has the strictly decreasing fixed points
+> `F_j=a_j/(1−rho_j)`: after factoring the two geometric sums,
+> their quotient is the `(8/9)^t`-weighted mean of `(1/2)^t`, and
+> adding its strictly smaller next term lowers that mean. It gives
+> rational `r_j=B_R(v_j)` whose reduced
+> denominator divides `3^{h_j}(3^{2j}−2^{3j})`, hence `q_j<3^{H_j}`,
+> and, after peeling the common prefix,
+>
+>     0 < r_j − B_R(w) < 4 rho_j^{N_j} < 3^{−jH_j} < q_j^{−j}.
+>
+> The left inequality is strict: writing `W_{j+1}` for the tail of
+> `w` past stage `j`, the peeled difference is a positive multiple
+> of `F_j − B_R(W_{j+1})`, and one peel gives
+> `B_R(W_{j+1}) = a_{j+1} + rho_{j+1}·B_R(W′) ≤ F_{j+1}(1−rho_{j+1})
+> + rho_{j+1}·F_j < F_j`, since finite prefixes of the remainder
+> `W′` keep values below `F_j` and `F_{j+1} < F_j`.
+> The middle inequality is exact:
+> `3(8/9)^12 < 3/4` and `jH_j ≥ 8`. The nonzero errors tend to zero, so
+> the reduced denominators are unbounded along a subsequence
+> (bounded `q_j ≤ Q` would confine the `r_j ∈ (0, 4)` to a finite
+> set, whose finitely many nonzero errors could not tend to `0`); if `B_R(w)`
+> were `a/b`, the rational-separation bound `|a/b−c/q| ≥ 1/(bq)` would
+> contradict the display. Thus `B_R(w)` is irrational and Liouville via
+> this truncate-and-periodize family.
+>
+> Moreover all anchor scores decrease and the next-anchor clearance is
+> at least `4j → ∞`, giving `H1`. Finite tails are increasing and bounded
+> by `F_2=65/17`, giving FLOOR. At block boundaries `P_N` is multiplied
+> by `rho_j^{-1}>1`, and its within-block minimum is the incoming boundary
+> value, giving `DIV*`. Thus the word lies in the page's word-coordinate
+> `DIV* ∧ H1 ∧ FLOOR` class.
+>
+> The defeating mechanism is a finite but rapidly lengthening periodic
+> plateau: the period reproduces `N_j` future blocks at description cost
+> only `2j` ones, so the unmatched-tail difference carries the factor
+> `rho_j^{N_j}`. This refutes the sketch's inference that `d_i→∞` forbids
+> a period from reproducing a long prefix. What fails is the
+> description-cost step alone — the tail does not cancel: at `j = 2`
+> the exact difference `9.324106e−06` EXCEEDS its leading term
+> `2.4265699e−06` (ratio `3.8425`), so the tail-bound question of
+> (IX)(d) is untouched by this witness. If “growing” is strengthened to
+> strict increase at every individual run, this family no longer applies,
+> but the original leading-term bound still lacks a quantitative
+> anti-cancellation hypothesis. No integer realization or 2-adic
+> integrality is asserted.
 
 > **(VIII) Band separation (candidate; tier 0).** In the deficit coordinate,
 > FLOOR is summability of `2^{−δ}` over block starts, i.e. `Σ_i 1/R_i < ∞`. The
@@ -348,6 +446,120 @@ grows so as to track `log₂3` with sublinear but summable deficit. That an
 integer-linear-form height race has no margin against polynomial term decay is
 **prose judgment about a method class, not a theorem here** — the decay rates
 are proved, the non-existence of every possible race is not.
+
+> **(IX) The compression law, and the carry price on the critical band
+> (candidate; tier 0).** For a truncate-and-periodize approximant
+> `v = u·π^∞` of a word `w`, agreeing with `w` through the one of index
+> `P` (maximal) and diverging after it, let `H(v) = #ones(u) + #ones(π)`
+> be its description cost and define the **compression ratio**
+> `κ(v) := (P+1)/H(v)`.
+>
+> **(a) The compression bound (proved, unconditional).** If the matched
+> region consists of `u` followed by exactly `m` complete copies of `π`
+> (the last copy possibly followed by a partial one), then `κ(v) ≤ m+1`,
+> and `w` contains the factor `π^m`. *Proof:* the matched region is `u`
+> followed by at most `m+1` copies of `π`, so
+> `P+1 ≤ #ones(u) + (m+1)·#ones(π) ≤ (m+1)H(v)`. ∎
+>
+> **(b) What this corrects.** The naive pricing bound
+> `μ ≤ (log₂3 − 1)·log2/log3 = 0.36907…` for truncate-and-periodize
+> approximants is exactly the `κ ≤ 1` case, and `κ ≤ 1` is FALSE in
+> general: (VII‴)'s witness has `κ(v_j) ≥ 48, 72.97, 97, 121, 145, …` —
+> the plateau `A_j^{N_j}` reproduces `N_j` future blocks at description
+> cost `2j` ones. A finite but lengthening periodic plateau is a
+> compression mechanism, and no hypothesis of the form "run lengths tend
+> to infinity" excludes it. The sparse `110/101` witness above is the
+> same mechanism at bounded run lengths: `κ ≥ 66.7, 297, 400, 500, …`.
+> Both of this page's Liouville witnesses are unbounded-`κ` witnesses.
+>
+> **(c) The all-ones period is bounded inside the class (proved).** The
+> only other compression mechanism is a period repeating inside a single
+> run, `π = 1`, giving `κ(u_i1^∞) = (D_i+d_i)/(D_i+1)` at run `i` (with
+> `D_i` the one-count before run `i`). For `w = ∏_i 1^{d_i}0^{g_i}`
+> satisfying FLOOR and possessing at least one pd anchor,
+>
+>     limsup_i d_i/D_i ≤ (2/3)·log₂3 = 1.05664…,   so eventually κ(u_i1^∞) < 2.06.
+>
+> *Proof:* at a pd anchor `r`, L577(A)/(B) give `B_r ≥ B_i` for every
+> later anchor `i`, i.e. `3d_i ≤ 3d_r + 2(E_i − E_r) ≤ 3d_r + 2E_i` with
+> `E_i = D_i + G_i`; FLOOR forces `R_i = 3^{D_i}/2^{E_i} → ∞`, hence
+> eventually `E_i ≤ D_i·log₂3`, so `d_i ≤ d_r + (2/3)(log₂3)D_i`, and
+> `D_i ≥ i → ∞`. ∎ Sharp one-step form: anchor `i` can be pd only if
+> `3d_{i+1} ≤ 5d_i + 2g_i` (this is exactly `B_i ≥ B_{i+1}`); when gaps
+> obey `g_i ≤ d_i`, run growth above ratio `7/3` kills pd at that anchor.
+> The bound is nearly attained: (IV)'s critical word `w_2` reaches
+> `d_1/D_1 = 21/20 = 1.0500` against `1.05664…`.
+>
+> **(d) The residual, named exactly.** By (a) and (c) the
+> truncate-and-periodize route reduces to a single obligation: a lower
+> bound on `|B_R(w) − B_R(v)|` in terms of the first differing term.
+> Under the added grammar hypothesis "bounded mixed-plateau multiplicity
+> `M`" — no factor `π^m` with `m > M` for any period `π` containing both
+> a one and a zero (all-ones periods need no hypothesis: (c) prices them
+> inside the class, and all-zero periods leave `v` with finitely many
+> ones) — `κ` is bounded over ALL truncate-and-periodize approximants of
+> `w`, so, **conditional on that lower bound alone**, `μ` is bounded and
+> no such family makes `B_R(w)` Liouville. The tail bound is NOT
+> supplied here, and it is not what (VII‴)'s witness defeats: on that
+> witness the exact difference at `j = 2` is `9.324106e−06` against a
+> leading term of `2.4265699e−06` — ratio `3.8425`, the tail REINFORCING
+> the leading term; on the sparse witness the difference has its leading
+> term as first positive summand (ratio ≥ 1). Neither known Liouville
+> witness exhibits any cancellation; both defeat the description-cost
+> step. The cancellation gap is exactly as open as (VII‴) found it — and
+> (f) prices how hard it is.
+>
+> **(e) The carry price on the critical band (proved).** Let `w` obey
+> clause (IV)'s exact bracket `((i+2)/2)^c ≤ R_i < 2((i+2)/2)^c` with
+> `c > 1` — the FLOOR-critical band, (VIII)'s residual quarry. If `w`
+> meets the two-completion demand with `B = n ∈ Z_{≥0}`, then (VII″)'s
+> carry obeys, at the one-index `p` just before block `I`,
+>
+>     |k_p| = R_{p+1}·T_p ≥ ((I+2)^c/6)·Σ_{i≥I}(i+2)^{−c} > (I+2)/(6(c−1)) → ∞.
+>
+> *Proof:* `B = n` in (VII″) gives `−k_p = R_{p+1}T_p` exactly. Inside
+> block `i` the ones are consecutive, so `R` multiplies by `3/2` per one
+> and block `i` contributes `θ_i/R_i` to `Σ_q 1/R_q` with
+> `θ_i = Σ_{s<d_i}(2/3)^s ∈ [1,3)`. With `p+1` the block-`I` start,
+> `R_{p+1} = R_I` and `R_I·T_p = (1/3)Σ_{i≥I}θ_i·R_I/R_i ≥
+> (1/3)Σ_{i≥I}R_I/R_i ≥ ((I+2)^c/6)·Σ_{i≥I}(i+2)^{−c} >
+> ((I+2)^c/6)·∫_{I+2}^∞x^{−c}dx`. ∎ **Consequence:** a bounded carry is
+> sufficient for `B = n` (by (VII″)) but FALSE on the target class — on
+> the critical band the carry grows at least linearly in the block index
+> even in the enemy's own `B = n` configuration. A surviving cross-place
+> comparison must run on (VII″)'s exact criterion `k_p/R_{p+1} → 0` and
+> nothing coarser; the "bound the carry" formulation is retired. This
+> pricing statement is a theorem, not prose judgment: its only
+> ingredients are clause (IV)'s bracket and (VII″).
+>
+> **(f) The tail bound is not reachable by an absolute-value estimate
+> (proved).** With `t_q = 2^{e_q}/3^{q+1}`, every word obeys
+> `t_{q+1}/t_q = 2^{e_{q+1}−e_q}/3 ≥ 2/3`, hence the tail past `m` obeys
+> `T_m ≥ (2/3)·t_m`. If `w` and `v` first differ at one-index `P+1` with
+> `Δ = |e_{P+1}(v) − e_{P+1}(w)| ≥ 1`, the leading difference is
+> `(2^Δ−1)·t` with `t` the smaller of the two `(P+1)`-th terms, while
+> the two omitted tails already total at least `(2/3)(1+2^Δ)·t`. A
+> triangle-inequality estimate can therefore conclude anything only when
+> `ρ(Δ) = (2/3)(1+2^Δ)/(2^Δ−1) < 1`, i.e. only from `Δ ≥ 3`:
+> `ρ(1) = 2.0000`, `ρ(2) = 1.1111`, `ρ(3) = 0.8571`. **Both Liouville
+> witnesses on this page sit at `Δ ∈ {1,2}`** — the sparse `110/101`
+> word at `Δ = 1`, (VII‴)'s witness at `j = 2` at `Δ = 2` — so on the
+> cases that matter the absolute-value route is dead: any proof of (d)'s
+> residual must use the sign structure of the term-by-term difference.
+> The residual is therefore not a small bookkeeping step: it is the sole
+> remaining obligation of this approximant route, and it is known not to
+> be reachable by any absolute-value estimate in the regime where both
+> known witnesses live.
+>
+> Runnable checks for (a)–(f): `evidence/compression_and_carry.py` (18
+> exit-determining checks, exact `Fraction`/integer arithmetic, floats
+> confined to report strings). Nothing in (IX) touches L527's truth,
+> asserts positive-integer realizability of any displayed word, or
+> claims 2-adic integrality for (VII‴)'s witness. (a), (c), (e), (f) are
+> unconditional at candidate rung; (d)'s closure is conditional on the
+> un-supplied tail bound and is not a theorem here. The `+1` sign-site
+> is unchanged — it enters at the imported FLOOR and L577's `v_2(x+1)`
+> run law; (IX) is sign-covariant word algebra and adds no sign force.
 
 ## Relation to the existing entries
 
@@ -398,7 +610,7 @@ are proved, the non-existence of every possible race is not.
 
 ## Evidence
 
-`evidence/main.py` runs six checkers beside it and requires all
+`evidence/main.py` runs nine checkers beside it and requires all
 green with zero FAIL lines, the recorded check-count floors, and every required
 named check present: `floor_tape_probe.py` (218 checks — the interface, the
 schedule, the critical pair, the complete `2^8` and `2^19` censuses, the sign
@@ -414,9 +626,18 @@ natural partial sum, the exact reduced denominators, both Liouville
 bounds by integer cross-multiplication, and the all-j margin), and
 `mutation_control.py` (six planted content mutations on scratch
 copies of the two independent checkers, each required to exit nonzero at its
-named check). Every load-bearing comparison is exact — integer
+named check), `cross_place_identity.py` (exact integer/`Fraction`
+divisibility checks for (VII″), four integer-valued periodic
+controls), `growing_run_periodization_counterexample.py` (exact
+recurrence, fixed-point, denominator, anchor-score, and
+Liouville-inequality checks for (VII‴)), and
+`compression_and_carry.py` (18 checks — clause (IV)'s bracket,
+(IX)(e)'s carry lower bound against its closed form, the compression
+ratios on both Liouville witnesses with their no-cancellation
+ratios, the all-ones-period bound on the critical word, and the
+`Δ ≥ 3` triangle threshold). Every load-bearing comparison is exact — integer
 cross-multiplication or `Fraction`; floats appear only in report strings and two
-wide-margin sanity guards in `new_work.py`. Full run under ten seconds.
+wide-margin sanity guards in `new_work.py`. Full run under a minute.
 
 ## What would sharpen this
 
@@ -436,13 +657,19 @@ wide-margin sanity guards in `new_work.py`. Full run under ten seconds.
 
 ## Owner's grade (the front that owns this ladder)
 
-**ADOPTED — rank 2 of this intake, as an obstruction record.** The FLOOR
-branch of the weld dichotomy's surviving shape (f) is
-dead-with-obstruction, and the two obstruction theorems are the adopted
-assets: (VII) — the partial sums' reduced denominators are exactly
-`3^{p+1}` with zero Diophantine quality at the real place — and (VII′) —
-the 2-adic proximity data is a bijection, exactly one prefix per target
-per depth. Both enter this front's instrument-design fences: no size or
-approximation-quality comparison at either place. Consumption condition:
-an outside-subtree tier-0 record — it informs this front's aim and
-fences, never supports a proof step here.
+**ADOPTED — rank 2 of this intake, as a scoped obstruction record;
+re-countersigned against the postrepair record above.** The
+natural-partial-sum and levelwise-cylinder comparisons feeding the
+FLOOR branch of the weld dichotomy's surviving shape (f) are sterile at
+their stated scopes, and the two obstruction statements are the adopted
+assets: (VII) — the natural partial sums carry exact reduced
+denominators `3^{p+1}` and approximate the real limit worse than
+`1/q_p` — and (VII′) — the levelwise 2-adic proximity data is a
+bijection, exactly one prefix per target per depth. Both enter this
+front's instrument-design fences at exactly those scopes — no
+natural-partial-sum comparison at the real place, no levelwise
+cylinder-count comparison at the 2-adic place — while the general
+approximation-quality route stays open (the sparse `110/101` Liouville
+witness of §5). Consumption condition: an outside-subtree tier-0
+record — it informs this front's aim and fences, never supports a proof
+step here.

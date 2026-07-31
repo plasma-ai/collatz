@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-30T08:34:02Z
+updated: 2026-07-31T05:19:38Z
 ---
 
 # spine_potential
@@ -133,6 +133,36 @@ fact the full actual-orbit reciprocal sum converges. Imported
 composition on Garcia-Tal (1999); survived a sealed independent
 six-rung verification and non-author grading (tier 1). No
 downstream kill sentence is part of the claim. Proved; map: T.
+
+[[spine_potential/L684_tape_form_cycle_shell/_index|L684_tape_form_cycle_shell/]]: L684: the G0 cycle shell in tape coordinates. The orbit statement L526 is
+equivalent to saying that every periodic parity word with a positive
+integral 2-adic seed has seed 1 or 2. Equivalent, never a reduction; the
+coordinate is the tape coordinate, not the keyhole coordinate. Map: T.
+
+[[spine_potential/L685_tape_form_divergence_shell/_index|L685_tape_form_divergence_shell/]]: L685: the no-divergence shell L529 in tape coordinates. L529 is equivalent
+to saying that every parity word satisfying DIV* has a 2-adic seed with
+infinitely many nonzero binary digits. Equivalent, never a reduction; the
+coordinate is the tape coordinate, not the keyhole coordinate. Map: T.
+
+[[spine_potential/L686_tape_form_g2p_horn/_index|L686_tape_form_g2p_horn/]]: L686: the G2-prime horn L528 in tape coordinates. L528 is equivalent to
+saying that every DIV* parity word whose 2-adic seed has finite binary
+support satisfies the positional H1 condition. Equivalent, never a
+reduction; tape coordinate, not keyhole coordinate. Map: T.
+
+[[spine_potential/L687_tape_form_g1_horn_minimal/_index|L687_tape_form_g1_horn_minimal/]]: L687: the minimal G1 tape form. L527 is equivalent to TIF*_min: every parity
+word satisfying positional H1 has a 2-adic seed with infinitely many
+nonzero binary digits. The DIV* hypothesis is absent. Equivalent, never a
+reduction; tape coordinate, not keyhole coordinate. Map: T.
+
+[[spine_potential/L688_tape_form_horn_partition/_index|L688_tape_form_horn_partition/]]: L688: the divergence tape form partitions exactly into the minimal G1 tape
+horn and the G2-prime tape horn. DivStarTapeForm is equivalent to
+TIF*_min and L528TapeForm. Equivalent, never a reduction; tape coordinate,
+not keyhole coordinate. Map: T.
+
+[[spine_potential/L689_tape_form_conjecture/_index|L689_tape_form_conjecture/]]: L689: the charter conjecture entirely in tape coordinates. It is equivalent
+to L526TapeForm and DivStarTapeForm, and equivalently to the split conjunction
+L526TapeForm, TIF*_min, and L528TapeForm. Equivalent, never a reduction;
+tape coordinate, not keyhole coordinate. Map: C/T.
 
 [[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
 L92 (renormalized value identity): along any Syracuse orbit the renormalized

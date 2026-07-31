@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T07:10:39Z
-updated: 2026-07-31T08:01:12Z
+updated: 2026-07-31T09:46:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate
@@ -514,3 +514,15 @@ wall time is about 45 minutes.
 Every statement here is finite/positional. No divergence statement, no H1
 progress, no use of the weak unbounded horn, and no novelty claim against the
 classical parity-vector literature.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — a finite-construction instrument record.** The page
+self-fences correctly — it proves nothing about H1, kills nothing, and
+leaves L527 open — and the adopted assets are THEOREM FC's complete
+finite certificate language, the exact special-subgrammar demand, and
+the replayed witness frontier. It serves the pivot lane: the correct
+correlation question it isolates is the finite grammar behind
+[[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map]]'s
+localized pivot (the second consecutive-pd link past the seed
+horizon).
