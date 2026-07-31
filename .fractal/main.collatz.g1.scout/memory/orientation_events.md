@@ -459,3 +459,13 @@ uncommitted; re-arm or retirement is the parent's MANAGE call, and
 the re-armed iteration opens on the standing 01/04 ride survey
 debt. No self-finish: the charter has no solve-condition of its own
 — retirement stays the parent's call.
+
+## Tail-redeployment pattern: SIXTH occurrence (19.17 reserve tail)
+
+The harness re-deployed 19.17's PLAN with Reserve Mode active after
+the attached session ran this window's reserve wind-down at the
+01-SYNC seat (036be5d5; parent report 230A0BCA). Adopt-and-close
+executed again: tail plan on file with verify-only orders for the
+re-deployed steps, no fan-out, no duplicate radio. Registry $83.35
+remaining of the $2,250 cap, below the $85 reserve → $0 productive.
+Standing canon-revision evidence for the operator.
