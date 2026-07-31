@@ -66,6 +66,24 @@ demands depth-2 density > p* − o(1), p* = (2−log₂3)/(log₂3−1).
   is withdrawn as a search artifact, and the sufficiency theorem is
   untouched by that withdrawal).
 
+**Race-risk asymmetry (recorded beside the OR terms).** The two gaps
+are not symmetric in risk. On the corner class GAP A is a HARD
+EQUIVALENT of the kill: GAP A on the corner holds if and only if
+there is no corner-confined divergent positive integer — both
+directions proved at candidate rung on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]].
+("Only 1 confined" is strictly stronger — it also excludes
+nontrivial subcritical corner cycles, objects GAP A does not pose;
+and the valuation form is the INVARIANT: confinement forces
+v₂(xₙ − 1) odd at every n — chains can exit at odd valuation, so
+"hits an even value" is one exit mode of three, sufficient, never
+necessary.) So GAP A cannot be false while the kill holds and cannot
+be closed more cheaply than the kill. GAP B is recorded on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+(E′) as SUFFICIENT, not claimed necessary — it could be cheaper if
+true, or unprovable because false. The OR race prices this
+asymmetry, not just mechanism.
+
 ## The bar (fixed before pricing)
 
 A candidate passes this door only if ALL of:
@@ -115,10 +133,21 @@ Banked (tier-0 candidate rungs unless the ledger says otherwise, read
 live): PT's 160-row carrier; (M1) exact criticality + exact depth
 symmetry; (M2) the p* density floor; R3 (no all-odd tail is
 eventually constant depth 2); the period ≤ 14 periodic-pattern kill;
-the 465-extinction of the exhaustive margin tree. Bricks already on
-record (never re-walked): mod-2^k relaxed automata (bound exactly 1
-at every k); consecutive-run caps (the repunit family); R4's capital
-ledger as stated (Δκ unbounded under depth-1); bounded-horizon local
-forcing at a fixed onset (the 450-hop sustain witness); the
-equidistribution route (L545(d)). Candidate deaths and new bricks file HERE with their
+the 465-extinction of the exhaustive margin tree; the two-rail
+capital decision boundary — the all-odd game is DECIDED by
+(d, D′ mod 2, v₂(b+1), v₂(b−1)) everywhere except the depth-2
+continuation at capital exactly 2 (b ≡ 3, 5, 11, 13 mod 16), with
+exact successor capital, localizing GAP B to one cell of a finite
+exact table
+([[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]]).
+Bricks already on record (never re-walked): mod-2^k relaxed automata
+(bound exactly 1 at every k); consecutive-run caps (the repunit
+family); R4's capital ledger as stated (Δκ unbounded under depth-1);
+bounded-horizon local forcing at a fixed onset (the 450-hop sustain
+witness); the equidistribution route (L545(d)); capital-conditioned
+forcing (no capital-conditioned forcing or dead-cylinder law closes
+GAP B — the zero-gain family, φ ≡ 1, j ≡ 2, X = n, W = 3n, pays the
+whole M2 demand by correction steering at zero fuel and sits INSIDE
+the undecided capital-2 cell; exact witness on
+gap_b_parity_bit_event). Candidate deaths and new bricks file HERE with their
 witnesses.

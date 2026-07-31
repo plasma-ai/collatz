@@ -295,3 +295,19 @@ context, not consumption.
    corollary must now be written against the lead's exact loss law, or the
    fence redrawn; it is the first construction step toward the inventory
    theorem the conditional reduction assumes.
+3. The co-tending wave, ranked into the inventory obligation (adoption
+   recorded; CONSUMPTION fenced behind the pooled verify-before-consume
+   pass now staged):
+   [[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
+   (the carriage layer's three-field bijection and budget-reach pincer --
+   read with
+   [[g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget/_index|anchor_lift_budget]]
+   it poses the Zone-II non-lift selection functional as the open hatch),
+   order_coupling_law, deep_stratum_self_lift +
+   full_class_inventory_no_go, and the SVP refinement on
+   [[g2_divergence/L568_coset_minimum_reduction/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp]]
+   (the absence heuristic falsified 13/14 with exact certificates; the
+   surviving obstruction is LOCATION/ANCHORING -- the refine is
+   zero-anchor coupling or the frequency-side h <= 2^{2S}/q). The
+   E-4/imprimitive_telescope spawn ruling (the non-coprime compatibility
+   fiber) rests at this front's pen, ranked into the next spawn wave.

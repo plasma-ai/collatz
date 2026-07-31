@@ -314,3 +314,32 @@ Previous picture (through iteration 2's REVIEW):
   (the verification doubled as adjudication evidence + upward
   offerings), but NEXT PLAN on a shared-docket intake checks the
   radio for a root grading race BEFORE posing execution scope.
+
+## 4.16
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $349 by budget
+  delta vs the $35 + $80 + $60 = $175 envelope — over-envelope ~2x,
+  and again DEPTH per the attack charge, not padding**: the
+  adjudication pose uncovered NEW mathematics (the event-pair law:
+  carrier pair, alternation theorem, persistence criterion, corrected
+  head-free recurrence T9, quarter-cut reduction) and BOTH
+  verification seats ran full-depth on it (CONVERGE produced the lead
+  finding + a 1,185-line record; RESOLVE hand-walked every proved
+  clause + re-ran every machine leg from digest-verified copies +
+  caught the caps/gate defect that would have shipped). LESSON: the
+  4.15 "adjudication docket ≈ $80–100 window" rule holds ONLY for
+  pure verdict-execution dockets; an adjudication whose core is a
+  claim REPAIR on live mathematics invites lead-finding depth — price
+  that shape at the heavy band (CONVERGE ≤ $200, RESOLVE ≤ $100),
+  keep the light band for verdict-execution-only dockets.
+- **ATTACK $?? (codex pin deployed)** — recorded row pending COMMIT
+  read-back; the six-lot + law-derivation pose fit one codex window
+  per the 4.15 pattern.
+- **REVIEW at quadruple filing width**: four parallel subagent
+  packages (L645 core + event-pair; L646/L644/L643; the criterion
+  page three-lot manual edit; L647+L582) + own pen (door edits ×2,
+  ST door re-price, map reconciliation ×3 edits, L568 ranking entry,
+  audit, fold). The 4.13 five-package precedent held; RULINGS.md as
+  the package contract (exact substitutions pre-ruled by RESOLVE)
+  is the cleanest handoff shape yet — keep commissioning RESOLVE to
+  write the executable ruling sheet.

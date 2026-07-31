@@ -1,24 +1,26 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 desc: |
-  GAP B reload-frequency pricing, and the capital decision boundary it
-  exposes. The exact fuel ledger separates strict depth-2 rides from
-  nonexact 22 resets and welds M2 to a reload-work demand of 3(2p*-1);
-  the two-rail capital coordinate then decides every hop of the all-odd
-  game except one cell -- the depth-2 continuation at capital 2 -- and
-  GAP B is exactly that cell. The banked pure-2 cylinders live in it.
+  GAP B reload-frequency pricing, the capital decision boundary, and the
+  seed-window transfer. The exact fuel ledger welds M2 to a reload-work
+  demand; the two-rail capital coordinate decides every all-odd hop
+  except the capital-2 depth-2 cell -- exactly GAP B. The (T6) identity
+  reads that cell off the fixed 2-adic seed (b_N even iff the next
+  gap-window digit is 1), (T8) prices the target (supp(nu) infinite, two
+  window disjuncts), (T9) measures the seed cost of all-odd survival.
+  GAP B stays open: bar clause 1 is unmet by everything here.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-07-31T15:21:56Z
+updated: 2026-07-31T18:03:15Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate (stdlib exact integers, Fraction bracketing for log2 3, ~35 s): the exact reload ledger recomputed from its definitions on the independently regrown 465/2,683 all-odd trees with every representative cross-checked against the carry recurrence, the demand constant c* bracketed by exact rationals, the capital decision boundary swept over 786,408 states with explicit capital-2 undecided witnesses, the zero-gain family regrown from its congruence through n = 128, the twin-rail mirror ledger, and four in-process mutations that must fire; exit 0 = green. util/ carries the capital-2 phase-compression checker -- a third disjoint code path for the (T3b) reading, three mutations via --mutation, run on demand.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate (stdlib exact integers, ~35 s): the reload ledger, the demand constant, the capital decision boundary with capital-2 witnesses, the zero-gain family, the twin-rail mirror, four in-process mutations; exit 0 = green. util/ carries the on-demand standalone probes: the (T3b) phase-compression checker, the (T6) transfer driver and its orbit-native auditor seed_window_audit (four mutations; also the (T9) census), the (T6b) red-fixture domain driver, the (T7) transport probe, extra_probes for the (T3)/(R2)/(C-cage) clauses and (T4) reachability, and the (T8) criticality-weld check.
 
 ***
 
@@ -285,6 +287,377 @@ to contradict lies on the depth-2 traffic. And on the zero-gain family
 `N11 = 0` outright: the mirror ledger is **empty** on exactly the object that
 kills the route. Recorded so the probe is not re-walked.
 
+## (T6) The parity bit is a seed digit: the DICT/GAP-B window transfer
+
+**Ladder rung: candidate proof awaiting adversarial audit.**
+
+On a gap-one block word `1^{d_0} 0 1^{d_1} 0 ...` put
+`D_N = sum_{i<N} d_i`, `L_N = sum_{i<N}(d_i+1)`, `P_N = 3^{D_N}`, and let
+`c_N` be the shortcut carry (`c_0 = 0`,
+`c_{N+1} = 3^{d_N} c_N + 2^{L_N}(3^{d_N} - 2^{d_N})`), so that the endpoint at
+tape time `L_N` of a seed `n` in the prefix cylinder is `(P_N n + c_N)/2^{L_N}`. Let
+`n_N` be DICT's plain cylinder minimum, `n_N^+ = n_N + t_N 2^{L_N}` its augmented
+minimum, `x_N^min` the plain endpoint, and `G_N = (P_N n_N^+ + c_N + 2^{L_N})
+/ 2^{L_N + d_N}` the augmented endpoint mantissa
+([[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
+item 5, DICT/N1, tier 0). Then, with the band clock of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/_index|parity_transfer_law]]:
+
+```text
+(clock weld)   L_N + d_N = d_0 + H_N
+(carry weld)   c_N = P_N + 2^{d_0} C_N - 2^{L_N}
+(transfer)     b_N = G_N = (x_N^min + 1 + P_N t_N) / 2^{d_N}
+(parity)       b_N even  <=>  s_N = bit_{L_N + d_N}(nu) = 1
+```
+
+where `s_N in {0,1}` is the seed's single digit in the gap window immediately
+following the odd-run window that codes `t_N` (N1's window split
+`u_N = t_N + 2^{d_N} s_N`). The proof is four elementary steps, each pointwise on
+arbitrary adaptive words: the two welds by induction (the carry weld's step is
+exactly the clock weld); the augmented congruence reduced by the carry weld gives
+`G_N = C_N 2^{-H_N} (mod P_N)`; the no-wrap step is the all-low endpoint bound
+`0 <= a_k < 3^{o_k}` at `k = L_N + d_N` together with `3` not dividing `C_N`,
+giving `0 < G_N < P_N` and hence `b_N = G_N`; and the parity step reads the
+endpoint `3^{d_N}(G_N + P_N s_N) - 1` of the next cylinder minimum, which is even
+because the odd run ends there.
+
+**What it is not.** It is an identity, not a frequency theorem. It reconstructs
+every `b_N`, hence the rail valuations `phi_N`, `psi_N` and every (T1) counter
+`R, X, K, L, W = K + 3X`, and supplies no upper bound on `W`. An all-odd tail
+(`b_N` odd eventually) becomes exactly a fixed-origin digit-avoidance tail
+(`s_N = 0` eventually): the parity event is relocated, not priced.
+
+**Prior art, stated plainly.** The parity half is a specialization of the filed
+tier-0 THEOREM D of
+[[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]
+(`bit_N(nu(w)) = (a_N + omega_N) mod 2`, candidate proof) at a gap letter. The
+increment on this page is the DICT/GAP-B weld — the two welds, `b_N = G_N` in
+DICT's augmented-mantissa coordinate, and the `t_N`/`s_N` window bookkeeping that
+names which digit decides. No priority is claimed.
+
+**Sign, twin, ghost, wall.** The `+1` of `3x+1` enters as `x_N^min + 1`; the
+zero-shift locus is `x_N^min = -1 (mod 2^{d_N})`. The `3x-1` twin uses
+`x_N^min - 1` and moves the locus to `+1`: the identity does not survive the sign
+flip (the `flip_plus_to_minus` and `twin_minus_one` mutations both break at
+`b_N = G_N`), so nothing transports unchanged to the twin's realized cycles.
+Before parity reduction `G_N` is one affine endpoint/carry quotient, so its
+cycle-side `S`-degree is at most 1: the carry-collapse test of
+`wiki/approach_vetting.md` pre-kills any cycle-exclusion use, and the statement is
+deliberately a nonclosed fixed-origin digit identity making no cycle-side claim.
+The L34 ghost has no integral shortcut carry, hence no augmented minimum and no
+`nu` window — it exits before the first congruence. The identity is pointwise and
+uses no averaging, fixed modulus, or periodic profile, so the L260/L261 aperiodic
+bulk is left wholly to the unproved support statement below; no periodic-core
+conclusion is advertised.
+
+**The exact remaining obligation.** GAP B is now: *every residual enemy seed has a
+`1`-digit at infinitely many gap positions* — equivalently, an all-odd dodger has
+`supp(nu)` eventually inside its own parity-1 positions. No banked theorem
+excludes that self-aligned class; N5's obstruction on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
+(digit geometry alone cannot close it; a proof must consume NT) applies verbatim.
+See (T8) for what this costs the door's target.
+
+**The page's own clauses, reconfirmed on this coordinate.** (T3), (R2) and
+(C-cage) are derived on this page by `v_2` algebra on the rail recurrence. Reading
+every child parity instead as a gap digit — this section's identity — and asserting
+the two answers equal at every state, all fixed-origin `{1,2}` words to 12 blocks
+(8,188 states) satisfy every clause with no exception: 242 rides with
+`phi' = phi - 3` and even depth-1 child, 271 dead cells, 265 `d=1, phi>=4` states
+with the depth-1 child odd exactly at `M` odd and `phi' = 1`, 515 `psi`-side states,
+984 inhabited caged 22 continuations with `phi >= 4` or `v_2(b^2-1) in {3,4}`, and
+1,965 capital-2 rows obeying (R2) including the conductor-phase cell. Mutations
+`ride_drop_is_two` and `cage_valuation_five` fire. Two disjoint derivations of the
+same clause set is chain hygiene, not a tier; it rules out a misalignment between
+this coordinate and the rail coordinate it welds to.
+(`evidence/util/extra_probes.py`.)
+
+**Evidence.** `evidence/util/parity_window_transfer.py`: 5,732 exact prefix states
+on 562 words, 728 adaptive all-odd states, 1,130 capital-2 states, three mutations
+firing (break the augmented congruence, shift the window offset left, flip
+`x+1` to the twin's `x-1`); exit 0. Independent fourth path
+`evidence/util/seed_window_audit.py`: 1,225 orbit-native states on 505 integer and
+2-adic seeds (408 of them with `b_N` even, so both parities are exercised) plus
+952 states on eight prescribed words to 120 blocks, and 120,800 tape positions of
+the endpoint law with the all-low bound; four mutations firing
+(`window_offset_left`, `twin_minus_one`, `parity_not_complemented`,
+`t_window_bit`); exit 0.
+
+## (T6b) The zero-gain family is domain-decoupled from the seed coordinate
+
+**Ladder rung: candidate proof awaiting adversarial audit** (a domain verdict).
+
+(T4)'s zero-gain family specifies a local PT state `(D, b_0 mod 2^{K0})` and a
+finite future; DICT's `nu` requires a fixed-origin prefix, the clocks `H, C`, and
+a whole-word completion. The family supplies none of these — (T4) itself does not
+assert reachability from the corner origin — so the fixture has no `nu` and no
+`t`-window support to read: it is neither `t`-visible nor `t`-invisible, it is
+outside the coordinate's domain. Consequently **the capital-blindness brick is not
+extended by this leg**, and the family remains a valid red fixture for
+local-capital mechanisms only.
+
+Regrown from congruence (13) (`s = n+2`, `q_r = (8^r-1)/7`, `K0 = 3s+1`, least `D`
+with `3^D > 2^{K0}`, `b_0 = -1 - 2*3^D q_s mod 2^{K0}`): `n = 8` gives `D = 20`,
+`K0 = 31`, `b_0 = 382657357`; `n = 64` gives `D = 126`, `K0 = 199`,
+`b_0 = 259510285020820795287347877893488978095341424008398642211709`. Both sit at
+`b = 13 (mod 16)`, `phi = 1`, `psi = 2` — (R4)'s cell — and every prescribed local
+hop has `b` odd, `phi = 1`, `j = 2`.
+
+The tempting substitution of the canonical pure-depth-2 completion changes the
+object: the fixed-origin word `(110)^infinity` is realized by `nu = -5` (the
+`-5 -> -7 -> -10` cycle) and has `b_N = 3^{D_N} - 1`, **even** at every `N >= 1`,
+not (T4)'s odd target. That is banked R3 read in one line of the new coordinate:
+`-5 = ...1111011` carries a `1`-digit at every gap position, so the parity event
+fires at every stage of the constant-depth-2 word.
+
+**Reopening condition, quantified (computational evidence).** An
+origin/reachability certificate for the family. (T4) admits ANY `D` with
+`3^D > 2^{K0}`; sweeping every fixed-origin `{1,2}` word at the least admissible
+`D`, and at the two `D` above it for `n <= 10`, over `n = 2..12` gives **0 hits in
+1,346,557 words across 29 `(n,D)` cells**, testing the congruence
+`b = b_0 (mod 2^{K0})` and not merely equality (at `n = 8`, `D = 20` that is all
+`F_21 = 10,946` compositions of 20, reproducing the (T6b) driver). Each cell
+carries a positive control — a genuinely reachable `b` re-found by the same sweep —
+and the red-control mutation `sweep_target_reachable` fires, so the zeros are not a
+search that finds nothing.
+
+The limit is exact and says where a resurrection must look: the word supply
+`F_{D+1} ~ phi^D` covers `2^{K0}` residue classes only once
+`D >= K0 / log2(phi) = 1.440 K0`, while the family needs only
+`D > K0 / log2(3) = 0.631 K0`. Every cell swept lies in the window
+`0.631 K0 < D < 1.440 K0` where counting forbids a hit and the sweep confirms
+none; above `1.440 K0` counting no longer forbids one and nothing here tests it.
+**Consequence:** a local-capital mechanism is still walled by (T4), but a
+fixed-origin/seed-coordinate mechanism is not walled by it in that window — the
+family is not blind to the new coordinate, it is out of its range.
+
+## (T7) R3's coset symmetry does not transport to (C-cage)
+
+**Ladder rung: failed approach and the obstruction it revealed** (witness plus
+mechanism); the universal form is **prose judgment**.
+
+The exact fixed-origin all-odd prefix with depths `(1,1,1,1,2,2,1)` has band
+representatives `1, 1, 1, 41, 593, 4615`. Its `41 -> 593` hop is a non-ride 22 hop
+with `v_2(41^2 - 1) = 4`, so it sits inside (C-cage); with
+`u = -(3^d b + 1)/3^{D+d}` and `y = (u - 8*3^{-M})/2`, that hop obeys R3's radix
+shift `y' = (y - sigma)/8` exactly, `sigma = 3`. The following depth-1 hop
+`593 -> 4615` instead obeys
+
+```text
+y' = y/4 - 3^{-M}/2 - r/8,      r = u mod 4 = 2,
+```
+
+and the false base-8 step leaves the exact nonzero defect `-4619/26244`
+(`26244 = 4*3^8`). The mechanism is structural: a depth-1 hop changes the radix
+from 8 to 4 and injects a prefix-dependent source term, and (C-cage) constrains
+only indices with `d_i = d_{i+1} = 2`, so it neither removes nor prices depth-1
+hops. **No subclass is killed.** The stronger sentence "no eventually periodic
+base-8 tail or fixed-denominator coset survives" is recorded as prose judgment,
+not proved by this witness: a different normalization is the reopening condition.
+
+**Evidence.** `evidence/util/c_cage_transport_probe.py`, exit 0; all five exact
+facts above independently recomputed with `Fraction` arithmetic on a second code
+path at CONVERGE.
+
+## (T8) What GAP B's target costs, measured against what the kill needs
+
+**Ladder rung: proved, at the rung of its weakest input** — (T6)'s identity
+(candidate proof, this page) and DICT's realizability IFF (tier 0, candidate
+proof, on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
+item 5, read live). The underlying 2-adic parity-vector bijection is classical
+(Bernstein-Lagarias) and is cited, not claimed.
+
+Let `w` be a residual enemy word and `nu` its 2-adic seed; `supp(nu)` its 1-digit
+positions, `supp(w)` its parity-1 (odd-run) positions, the gap positions their
+complement inside the tape.
+
+```text
+(a)  (T6):   b_N even at infinitely many N   <=>  supp(nu) meets the GAP positions i.o.
+(b)  DICT:   w has a positive-integer realizer  <=>  supp(nu) is finite
+(c)  a,b:    b_N even i.o.  =>  supp(nu) infinite  =>  w carries no orbit
+(d)  N1:     t_j != 0 at some j  <=>  supp(nu) meets supp(w)
+```
+
+Three consequences, each exact:
+
+- **(T8a) The banked sufficiency certificate has a second, disjoint proof.** (c)
+  derives it with no Archimedean step: no margin account, no `S_N`, no
+  `m_0 + S_N >= 2^{H_N}`. The door's one-line certificate and this one share no
+  step, so the certificate no longer rests on a single derivation. Corroboration,
+  not a new theorem.
+- **(T8b) The minimal sufficient target is `supp(nu)` infinite, and GAP B is one
+  of its two window disjuncts.** By (a) GAP B is the GAP-window disjunct; by (d)
+  the pincer's open `t_j != 0` i.o. lead is the ODD-RUN-window disjunct. Either
+  disjunct closes the door on `w`; the disjunction is strictly weaker than either.
+  The two lanes are therefore not alternatives to be raced — they are the two
+  halves of one criterion, and the criterion itself is the cheapest true target.
+- **(T8c) GAP B's own statement is not necessary for the kill, and which stronger
+  thing it is depends on a class reading the door has not fixed.** A seed with
+  infinitely many 1-digits all inside its odd-run windows kills `w` by (b) while
+  leaving `b_N` odd at every `N`: on such a word the door's "i.o." form is FALSE
+  while L528's kill on that word is already achieved, and if that word's depth-2
+  density additionally reaches `p*` — the density form's own hypothesis, not
+  automatic — the density form is false as well. Hence:
+  - read over WORDS (the door's literal phrasing, realization being what is
+    refuted), GAP B is a priori strictly stronger than the kill, with the excess
+    exactly the self-aligned non-integral class. Inhabitedness of that class at
+    density `>= p*` is OPEN — (T9)'s exhaustive census exhibits no witness — so
+    "strictly" is conditional and "not necessary" is unconditional;
+  - read over REALIZABLE words only, every member has `nu` a nonnegative integer,
+    so `supp(nu)` is finite, so by (a) `b_N` is odd for all large `N` on every
+    member: GAP B's statement is false pointwise on its own class and is provable
+    only by proving the class empty. In that reading GAP B *is* the kill, and the
+    parity phrasing adds only a harder-looking surface.
+
+**What this does not say.** It does not make GAP B false — no ghost word at
+density `>= p*` is exhibited, and none may exist. It does not weaken (T6): the
+identity is untouched. It does not touch GAP A, whose mod-8 branch criterion is a
+different instrument on the same representatives.
+
+### The criticality weld (exact, per-index)
+
+**Ladder rung: proved (elementary algebra).** Honesty: the first
+equivalence is very likely implicit in M2's own derivation of `p*` on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
+(it is where `p*` comes from); the tightness against N3's constant is on
+no page (the constant `0.3690702...` appears only on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]],
+where `p*` never appears). Recorded as packaging, not discovery.
+
+**The criticality weld (exact, per-index).** On gap-one words with
+depths in {1,2}, with `k_j` the number of depth-2 blocks among the first
+`j`, `D_j = j + k_j` and `N_j = 2j + k_j`, so for every block index `j`,
+writing `λ = log₂3`:
+
+```text
+N_j < λ D_j   ⟺   k_j/j > p* = (2−λ)/(λ−1)   ⟺   j/N_j < 1 − 1/λ = 0.3690702…
+```
+
+(`N_j < λD_j ⟺ j(2−λ) < k_j(λ−1)`; `j/N_j = 1/(2 + k_j/j)` with
+`2 + p* = λ/(λ−1)`; irrationality of `λ` excludes equality.) So the
+door's density form, the NT clock condition, and N3's gap-position
+tape-density constant are ONE inequality in three coordinates on this
+grammar. Two consequences: N3's conclusion adds ZERO constraint against
+the supercritical enemy — the enemy's gap tape density is below
+`1 − 1/λ` automatically, and any pose "squeezing" M2's floor against
+N3's bound is squeezing a tautology; and the density form of GAP B
+translates into the seed coordinate with no slack — the enemy must place
+its gap windows at tape density approaching `1 − 1/λ` from below while
+its seed's 1-digits eventually avoid every one of them, i.e. the
+avoidance set of the self-aligned class has explicit positive tape
+density `≈ 0.369`.
+
+(Exact check: `evidence/util/criticality_weld_check.py`, exit 0 -- the
+equivalence is an identity in `lambda`, so the check exercises both ends
+of the certified bracket `1054/665 < log2 3 < 485/306`.)
+
+### Door-edit proposal (the parent's pen; staged here, radioed with this filing)
+
+1. **Retune the door's posed target to the seed-support criterion with its two
+   window disjuncts.** Replace "prove `b_N` is even infinitely often on every
+   residual enemy word" as the *sole* target with: "prove `supp(nu)` is infinite
+   on every residual enemy word — sufficient by DICT's realizability IFF — of
+   which the GAP-window disjunct is GAP B (`b_N` even i.o., by the seed-window
+   identity) and the odd-run-window disjunct is the pincer's `t_j != 0` i.o.
+   lead." Both current lanes remain fundable; the disjunction becomes the bar's
+   quantifier target, and a candidate proving either window passes clause 1.
+2. **Fix the class reading in the bar.** State whether "residual enemy word"
+   ranges over words (2-adic seeds included) or over realizable words only. In the
+   seed coordinate the two readings differ sharply (see (T8c)), and the door's
+   bar currently does not say which it means. This is a clarity defect the
+   identity exposes, not a defect the identity creates.
+3. **Record beside the 450-hop sustain brick that the sustain witnesses are
+   seed-growing.** The brick's witnesses obstruct the parity form; with the
+   realizability axis attached they are not near-enemies: in an exhaustive
+   fixed-origin census to 400 blocks no all-odd stretch of 16+ blocks realized by
+   a single integer carries a depth-2 letter ((T9)). The brick stands; what the
+   note adds is that it walls the parity form and not the seed-support criterion.
+4. **No brick is proposed for retirement, and nothing here is bar-passing.** GAP
+   B stays OPEN; clause 1 is unmet by everything filed this iteration.
+
+## (T9) The seed cost of all-odd survival: an exhaustive fixed-origin census
+
+**Ladder rung: computational evidence** — exhaustive at ONE onset over a BOUNDED
+horizon. By bar clause 1 this files as ground gained, never as progress toward the
+quantifier; the brick that no fixed-horizon forcing lemma can be true class-level
+(every finite all-odd word has its own integer realizer) applies to it in full.
+
+(T6) makes the all-odd game a digit game: at a block-closing gap letter the seed
+must spend a `1`-digit exactly when the least-residue endpoint is odd — exactly
+when `b_N` is even. So the all-odd words are precisely the branches that never
+spend a gap digit, and each branch carries its own running minimal realizer, so
+the seed cost of survival is measured rather than estimated. Growing the
+fixed-origin tree (`d in {1,2}`, gap one, corner origin) with no beam truncation
+(maximum width 632 against a 5,000 cap, so every frontier below is the complete
+set of all-odd words at that depth):
+
+```text
+blocks           50   100   150   200   250   300   350   400
+surviving words  55   166   294   424   533   518   744   632
+max depth-2    0.460 0.520 0.533 0.475 0.480 0.493 0.491 0.500
+```
+
+(width series from `--sample-every 50`; the width count is non-monotone — 744 at
+350 against 632 at 400 — which is critical branching, not growth, and agrees with
+(M1)'s exact "mean offspring 1")
+
+- **Exact depth-2 ceiling.** Because each frontier is complete, the maximum
+  depth-2 density over ALL all-odd words at each depth is exact: it stays in
+  `[0.46, 0.534]` through 400 blocks (1,000 tape positions) and is 0.500 at 400 —
+  never within 0.20 of `p* = 0.70951`. This reproduces the banked ~0.50 all-odd
+  ceiling of
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
+  (M2) on an independent code path and in a new coordinate. The census carries no
+  margin constraint, so it neither reproduces nor contradicts the margin tree's
+  465-extinction; the tree here does not die.
+- **Density costs seed bits.** The deepest high-density survivors have minimal
+  realizers of 999 bits at tape length 1,000 (slope 0.999) with ~300 one-digits,
+  all inside odd-run windows by construction; odd-run window occupancy is ~0.60,
+  i.e. `t_j != 0` at about 60% of blocks.
+- **The two enemy demands are measurably exclusive.** A `t`-free run of `r` blocks
+  is `r` consecutive all-odd blocks realized by ONE fixed integer (the minimal
+  realizer stands still), so `(r, local depth-2 density)` is the exact finite
+  approximation to the enemy: an integer orbit staying all-odd at high depth-2
+  density. Over the complete frontier at the sample depth (runs are counted on
+  branches alive at that depth), the densest such run at each length:
+
+  | integer-realized run length | densest local depth-2 density |
+  |---|---|
+  | `>= 8` blocks | 0.500 |
+  | `>= 16` blocks | 0.000 |
+  | `>= 32` blocks | 0.000 |
+  | `>= 64` blocks | 0.000 |
+  | `>= 128` blocks | 0.000 |
+
+  Identical at all eight 50-block samples from 50 to 400 (the `>= 8` entry varies
+  in `[0.0, 0.5]`; every longer entry is 0.0): **no stretch of 16 or more
+  consecutive all-odd blocks realized by a single integer contains even one
+  depth-2 letter.** Among survivors at density `>= 0.45`, the longest `t`-free
+  tail is 3 to 7 blocks. The one long-quiet branch is the depth-1 corridor — the
+  trivial cycle (`nu = 1`, `b_N = 1` forever).
+
+- **The integer side, directly.** All 150,000 odd seeds below 300,000: all-odd
+  gap-one run lengths are `0: 124795, 1: 16657, 2: 6211, 3: 1549, 4: 509, 5: 170,
+  6: 52, 7: 35, 8: 6, 9: 6, 10: 6, 12: 1, 13: 2`, plus one outlier at 199 blocks —
+  the seed `1`, depth-2 density 0. The densest run of at least 2 blocks is density
+  1.0 over 2 blocks (seed 38,655).
+
+**Reading, stated so it is not over-read.** The census says the enemy's two
+demands — depth-2 density above `p*` (M2's supercriticality) and a minimal
+realizer that stops growing (realizability) — do not co-occur anywhere in an
+exhaustive fixed-origin census to 400 blocks, and it puts numbers on the
+trade-off. It proves nothing class-level: one onset, one horizon, and the
+finite-word realizer brick forbids promoting it. Its use is directional — it
+locates the axis on which the class visibly pays as the **seed-growth axis**
+(`t_j != 0` at ~60% of blocks on exactly the words whose gap digit is silent by
+construction), which is (T8b)'s other disjunct.
+
+**Anchors verified by the same probe** (both exact, both banked ground restated):
+the trivial word (`nu = 1`, gap digits all 0, `b_N` odd forever) and the
+constant-depth-2 word (`nu = -5`, gap digits all 1, `b_N = 3^{D_N} - 1` even at
+every `N >= 1` — R3 in one line of the seed coordinate).
+
 ## Posed sub-problem
 
 Prove, pointwise on the adaptive aperiodic all-odd class, an infinite
@@ -299,6 +672,18 @@ fuel refills and nonexact 22 resets, and by (T4) it must reach the undecided
 capital-2 cell: a bound on `K` alone leaves the three-bit steering channel
 untouched, and no capital-conditioned law reaches it at all. An alternative
 reopening is `X_n = o(n)` together with an independent cap on `K_n`.
+
+**The sharpest current coordinate is (T6)'s.** The same open statement, in
+the seed coordinate: *on every residual enemy word the fixed seed `nu` has a
+`1`-digit at infinitely many gap positions* — or the density form via the
+criticality weld: no seed whose `1`-digits eventually avoid its own gap
+windows sustains `k_j/j >= p*`, where the avoidance set has tape density
+approaching `1 - 1/log2(3) ~= 0.369` from below. By (T8) the minimal
+sufficient target is weaker than either lane alone: `supp(nu)` infinite, of
+which GAP B is the gap-window disjunct and the pincer's `t_j != 0` i.o. lead
+the odd-run-window disjunct. N5's obstruction stands verbatim — digit
+geometry alone cannot exclude the self-aligned class; a proof must consume
+NT or the margin account.
 
 ## Evidence stood on
 
@@ -316,6 +701,13 @@ reopening is `X_n = o(n)` together with an independent cap on `K_n`.
   carries the fuel table, the cone cap, and the standing reload-pricing gap.
 - [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
   carries the (E') sufficiency clause.
+- [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
+  item 5 carries DICT (the augmented-minimum shift and the realizability IFF)
+  and N1's seed-window split, the (T6)/(T8) seed side; tier 0, composed at
+  tier 0.
+- [[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]
+  carries THEOREM D, whose gap-letter specialization is (T6)'s parity half;
+  prior art, cited not re-claimed.
 - L260/L261, L321, L146/L147, read live in `math/lemmas.md`, are wall and sign
   context; they are not silently promoted into proof edges.
 
@@ -371,10 +763,21 @@ theorem.
 
 ## What would sharpen this
 
-1. Test whether R3's coset-symmetry mechanism transports to (C-cage): R3 kills
-   the infinite pure-2 tail through the digit window and `-1 in <8> mod 3^v`,
-   and (C-cage) is a new hard constraint on exactly that game.
+1. A growth law for the minimal realizer `n_min(j)` on words holding
+   `k_j/j >= p*` — the odd-run-window disjunct of (T8), exactly the axis
+   where (T9) measures the class paying (`t_j != 0` at ~60% of blocks, seed
+   bit-length slope ~1, and no integer-realized stretch of 16+ blocks
+   carrying a single depth-2 letter). The sign site is the same
+   `x^min + 1`; the wall pricing is inherited from (T6)'s pointwise form.
+   (The R3-to-(C-cage) transport is dead as posed — (T7); reopening only
+   with a normalization that survives depth-1 hops.)
 2. Otherwise prove `X_n = o(n)` on the residual class and then price literal
    positive fuel gain below `c*`.
-3. Re-run the exchange driver on any candidate inequality before theorem spend;
-   the zero-gain family is the first mandatory red fixture.
+3. Re-run the exchange driver on any candidate inequality before theorem
+   spend. The zero-gain family red fixture is for local-capital mechanisms
+   only: it is outside the seed coordinate's domain ((T6b)), so a
+   fixed-origin candidate's mandatory red fixtures are the trivial word
+   (`nu = 1`) and the constant-depth-2 word (`nu = -5`) instead.
+4. Deciding inhabitedness of the self-aligned non-integral class at density
+   `>= p*` would settle which reading of the door's target is live ((T8c));
+   it is an infinite-horizon question the census cannot touch.
