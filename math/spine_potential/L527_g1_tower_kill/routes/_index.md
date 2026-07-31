@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T02:49:32Z
+updated: 2026-07-31T03:12:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -26,12 +26,41 @@ an exact one-block carry/reset recursion — the full statement,
 proof, and evidence now live at L577. This entry keeps the route's
 posed sub-problem and its falsification condition.
 
+[[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
+M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
+from THEOREM U and the band alone -- so sup F_i = infinity excludes
+every positive-integer realizer: an unconditional, entropy-blind
+TIF*-shaped kill of the whole family (rigid and rich wall words alike)
+on every schedule with limsup(D_i - log2 r_i) = infinity. The residual
+demand concentrates onto the lingering face D_i <~ log2 r_i, where
+the block-composed S-unit identity and the Corvaja-Zannier
+free-integer-multiplier import are the standing instruments.
+Candidate pending adversarial audit; audit surface named. Tier 0
+throughout.
+
 [[spine_potential/L527_g1_tower_kill/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,
 and the demand fragments as held links; the demand rate law
 (rank-1 door) and the recycling composition (rank-2 door) as the
 ordered gap docket. Adopts the G1 leg of the root's cross-horn
 live board onto L527's own ladder. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
+Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
+H1 word -- implies TIF* on the whole class, hence L527 whole via L601,
+every stratum at once. Two jaws fix the currency: the H1-guard class is
+exponentially small in its one true form -- the pd-terminated witnessed
+window count G_V, sharp at 3/5 (candidate lemma E3'(ii)-R; the
+extendable-prefix and fixed-V readings are refuted with machine
+certificates and kept as fences) -- while factor entropy is FULL on the
+class (the de Bruijn-gap staircase
+W_dB certifies entropy 1 inside DIV* AND H1), so no
+subword-complexity instrument can carry the law -- and the counting instruments
+saturate exactly at the break-even h(1+c) = 1 (occupancy closure E2).
+The published prototype is Rozier's lower bound hypothesis (LBH), which
+implies Q at rho = 0.951; its proved zone is disjoint from the
+divergence window. The residue-richness form (RICH) is the same missing
+object in dual coordinates. Tier 0 throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure/]]: The fused-pivot route: a descent tail makes the no-hijack event a
 theorem of the word (the ceiling kill), so the whole k >= 2
@@ -52,6 +81,19 @@ evolves by the autonomous address cocycle, and the high-deficit
 sector is branching-rigid by the window chain law with one-branch
 pruning under the lift. The posed missing input: a theta-weighted
 recurrent-exit law on class survivors. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/envelope_adaptive_reach/_index|envelope_adaptive_reach/]]: Route: the adaptive-envelope reach predicate A4 -- for aperiodic w
+with envelope E*_w(n) = max_{N<=n} P_N(1+S_N), the condition
+liminf_K (log2 E*_w(p_w(K)) - K) = -infinity forces no positive
+integer to realize w, hence nu(w) not in Z>=0: TIF*'s obligation
+discharged on every DIV*-and-H1 member it covers. One membership
+predicate unifying the collision mechanism's four filed kill
+instances; residual = the {exp-or-worse envelope} x
+{at-or-above-firing complexity} quadrant. Posed sub-problem: the
+six-line proof (collision + necessity via the L601 sandwich) plus
+analytic envelope/complexity bounds for the four named families.
+Exact finite classifier validated through 200,000-letter prefixes
+(three-versus-one split). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/routes/fixed_target_escape/_index|fixed_target_escape/]]: The per-V reformulation of the kill: H1 is 2-adic convergence of
 the pd-time trace to −1, so the kill is per-orbit infinitely-often

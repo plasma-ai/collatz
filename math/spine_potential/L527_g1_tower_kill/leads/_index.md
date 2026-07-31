@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T02:49:32Z
+updated: 2026-07-31T03:12:34Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -112,6 +112,17 @@ terminates. Hence every TIF* counterexample word is aperiodic.
 The former exact-rational disjointness claim is false; the converse
 rational-to-periodic implication is an open Periodicity Conjecture.
 
+[[spine_potential/L527_g1_tower_kill/leads/family_seed_cantor_avoidance/_index|family_seed_cantor_avoidance/]]: Lead: the free-filler family's 2-adic seed set is an explicitly
+addressed positive-dimension self-affine Cantor set, and the demanded
+entropy-side integrality law, restricted to one schedule, IS the
+digit-avoidance statement "the family seed set avoids the nonnegative
+integers". The choice-tree embedding is isometric by the parity-vector
+bijection; the seed map is the address map of the affine IFS
+{2x, (2x-1)/3}; the only printed computational handle for exact seeds
+on structured word classes is the Lopez-Stoll series. A three-step
+test program is posed, opening with a census that would produce the
+first subword-entropy-axis realizer-floor data. Tier 0.
+
 [[spine_potential/L527_g1_tower_kill/leads/flat_face_bank_price/_index|flat_face_bank_price/]]: The flat face is priced: a hop with zero score drop (the maximal
 clearance face Q = 5d) pays from the mantissa bank — per hop
 (2m)^15 > 2^(d+25g), so no Mersenne-type anchor hops flat; per run
@@ -119,6 +130,15 @@ the source bank is exponential in the landing depth. Elementary +
 effective (THEOREM U + 3^5 < 2^8 + L579(vi)'s telescope). Surviving
 complement named: the drop rail, which the Archimedean clock funds
 for free. Bounds nothing about L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Dead lead, kept for its obstruction: no gap-financed H1 word sits
+below the kappa complexity slope -- unbounded zero-gaps beside H1's
+unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
+factors), so the would-be sub-kappa witness class of long-gap
+constructions is empty and the unbounded-gap face of the multi-zero
+floor question resolves at floor 2, above the 19/10 single-zero
+floor. Reopens only for bounded-gap multi-zero shapes, which are a
+different idea. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/hop_cancellation_chain/_index|hop_cancellation_chain/]]: Tape termination re-coordinatized as an infinite chain of exact
 binary block matches: nu is a series of Mersenne deposits (2^g-1)
@@ -164,6 +184,18 @@ times, published decoupling needs every step), whose yield would be
 an explicit O(x^gamma) count of H1-prefix realizers — finitisation
 currency, an instrument ceiling, never the kill. Reformulation entry
 with the bridge priced.
+
+[[spine_potential/L527_g1_tower_kill/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family/]]: Lead: the literature verdict on the assembled M+/N family statement
+(collision_firing_boundary), component by component. The collision
+mechanism itself is published -- Dubickas 2009, whose Theorem 5 with
+orbit determinism already gives an uncountable sub-kappa exclusion
+family in substance -- so bare uncountability is never the novelty
+claim. What no published or citation-record contact reaches: exclusion
+INSIDE the supply class (H1 membership, every height row, complexity
+slopes above kappa), the address-local firing geometry, and the
+entropy-indexed dichotomy. Nearest contacts, the honest mint sentence,
+discrepancy flags, and the residual exposures are recorded. Facts as
+printed with locators; tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index|pd_ladder_and_h1_reach/]]: Lead: the pd times are the suffix maxima of the score A_k = 3 v_k - 2k,
 and along consecutive pd times the depth increment is pinned to within
@@ -373,6 +405,17 @@ proof's algebra are parity-free in the increment, extending the
 covered family to every integer increment including the canonical
 L614 witness word, gated behind the same audit. Candidate only: the
 posed sub-problem is the non-author audit; novelty unresolved.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension/]]: Lead: the specialized 2-adic Tschakaloff lemma of
+tschakaloff_ramp_seed_irrationality applies verbatim to a strictly
+larger non-AP DIV*-and-H1 family than the AP ramps it was minted for --
+the resonant combs (one AP deep track, constant-depth fillers, periodic
+gaps), whose seed collapses exactly to one Tschakaloff value; includes
+the standard deep/shallow H1 witness shape. Companion rigidity
+dichotomy prices the collapse boundary: one value iff eventually a
+resonant comb; finite form iff quasi-linear depths + periodic gaps;
+otherwise impossible along exactly two axes (exponent stationarity;
+Mersenne prime support). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary/]]: The undercut/clearance dictionary: at K-local Φ-anchors the last-pd
 point, depth, and repay are exact clearance arithmetic (p = e_s − h,
