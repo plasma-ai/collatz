@@ -232,9 +232,20 @@ the twin/loophole fixtures).
   hypothesis); the verifier's 922-row exact scan is now corroboration,
   not the warrant. Enters the next pooled verification with the
   dossier.
-- [ ] Re-verification of the repaired statement and the wrap block in
-  the next pooled verification cycle (verify debt, priced with the
-  pool).
+- [x] Second pooled adversarial cycle run: verdict refuted-as-stated on
+  three dossier surfaces — the open/discharged wrap-status contradiction
+  between this card and the frozen keeper index, the stated green rerun
+  deleting the committed census output index, and a fixed-precision
+  Decimal route under an exact-arithmetic label — with NO counterexample
+  to the central divisibility exclusion (the disjoint exact census
+  reproduced every finite statement count and the wrap estimate closed).
+  All three surfaces repaired in place: keeper index brought current,
+  the census rerun made index-preserving, the cover docstring made
+  honest about its Decimal seeds.
+- [ ] Regrade of the repaired dossier in the next pooled verification
+  cycle (verify debt, priced with the pool); under the concentration
+  ruling a survival there routes to the kernel queue, not a third
+  audit.
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

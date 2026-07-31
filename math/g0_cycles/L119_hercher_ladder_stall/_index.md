@@ -48,7 +48,7 @@ status: proved
 tier: 1
 depends_on: [L183]
 created: 2026-07-23T17:40:00Z
-updated: 2026-07-23T17:40:15Z
+updated: 2026-07-31T03:39:09Z
 ---
 
 # g0_cycles/L119_hercher_ladder_stall
@@ -78,6 +78,9 @@ the m = 92 stall at 2^71 - 1 with the strategy-independent certificate, the
 ceiling enclosure and semiconvergent rung anatomy, the by-product fixpoints, the
 floor ladder with the sharp 2^74 - 1 exclusion, and the Cor-24 line-3
 defective-print certificate. Exact arithmetic only.
+
+[[g0_cycles/L119_hercher_ladder_stall/leads/_index|leads/]]: Leads attached to the Hercher ladder stall -- one directory per idea,
+filed at the rung its artifacts support.
 
 ***
 
@@ -263,6 +266,12 @@ C8 input]].
   [[g0_cycles/L119_hercher_ladder_stall/doors/conditional_ladder_formalization/_index|conditional_ladder_formalization]]
   -- mint the conditional ladder ("floor >= 2^71 - 1 -> no m-cycles with
   m <= 91", plus per-m floor-price conditionals) at kernel grade.
+- [ ]
+  [[g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor/_index|unconditional_corner_m_floor]]
+  -- the stall row's m >= 92 conclusion re-derived at the corner cell from
+  L2 + the run law + Theta alone (candidate, tier 0): drops the floor and
+  both literature legs at the one cell the corner map needs; saturates at
+  exactly m = 92.
 
 **Next:**
 

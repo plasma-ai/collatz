@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T00:38:52Z
+updated: 2026-07-31T03:39:09Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -31,6 +31,11 @@ only lever) -- and the third amendment: the interval-cover route
 priced out (Lemma C + Lemma D on the block_compression page,
 >= 2^67.09 intervals against the 2^64.44 ceiling), with the
 full-modulus exponential congruence the surviving residue shape.
+The fourth amendment measures the counting route out: the
+run-length family is pinned at exactly m >= 92 at the cell
+(deficit 23.85 bits to m >= 93 against the L2(c)-forced floor),
+so the residue half's budget is entirely on the closure
+congruence.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

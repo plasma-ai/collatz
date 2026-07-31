@@ -16,6 +16,11 @@ desc: |
   priced out (Lemma C + Lemma D on the block_compression page,
   >= 2^67.09 intervals against the 2^64.44 ceiling), with the
   full-modulus exponential congruence the surviving residue shape.
+  The fourth amendment measures the counting route out: the
+  run-length family is pinned at exactly m >= 92 at the cell
+  (deficit 23.85 bits to m >= 93 against the L2(c)-forced floor),
+  so the residue half's budget is entirely on the closure
+  congruence.
 tags: []
 sources: []
 status: open
@@ -226,6 +231,35 @@ lead]]). Rungs: Lemma C and Lemma D candidate proofs
 (machine-checked, the covering step in exact rationals, not yet
 adversarially audited); the analogue-cell saturation and corner
 separation data computational evidence, corroboration only.
+
+FOURTH AMENDMENT (the counting route above m = 92 measured out at the
+corner; recorded with its warrant, the blocks above stay the record).
+The run-length counting family at the corner cell -- every argument
+built from k_j = v_2(y_j + 1), sum k_j = K, the block recursion
+W_{j+1} <= delta W_j - e_j + eps, and any cap on the cycle minimum --
+outputs m >= 92 and CANNOT output m >= 93, whatever cap is supplied:
+with cap(W, m) = W G_m - (G_m - m)/(delta - 1), G_n the Hercher
+S(n)-sum, excluding m = 92 needs W_1 <= 49.4044 bits (minimum below
+7.45e14), while L2(c) forces every corner cycle minimum above
+Theta = 2^73.2504 (x >= ceil((3^K - 2^K)/Delta) = t_0 + 1 > Theta,
+unconditional) -- a deficit of 23.85 bits, factor 1.5e7 in the minimum
+(24.46 bits / 2.3e7 against the window top log2(X*+1) = 73.8676).
+cap(92, 73.2504)/K = 1.49997 > 1 and cap(91, 73.2504)/K = 0.9464 < 1:
+the family's output is pinned at exactly m >= 92, and the m = 92 word
+class is NOT counting-tight (slack factor 1.50 in sum k_j -- no
+near-extremal rigidity to exploit). This is not a new barrier: it is
+the corner-cell quantification of the Archimedean layer's blindness
+([[g0_cycles/L5_real_relaxation_barrier/_index|L5]];
+[[g0_cycles/L118_joint_local_blindness/_index|L118]](C) locates the
+coupling), and its consequence prices this door's residue half: the
+size window alone is exhausted at the corner, so g1's whole remaining
+budget is on the closure congruence at the full modulus (the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
+lead]]). The instrument and its saturation live on
+[[g0_cycles/L119_hercher_ladder_stall/leads/unconditional_corner_m_floor/_index|L119's
+unconditional_corner_m_floor lead]] (candidate proof + measurement,
+tier 0, green engine). Rungs: the floor leg and the per-m exclusions
+candidate proofs; the saturation table computational evidence.
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])
