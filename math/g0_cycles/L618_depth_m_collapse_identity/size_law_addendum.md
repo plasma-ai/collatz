@@ -31,8 +31,13 @@ the false empty-base-window sentence (repaired below with the exact
 (3,5) and (2,4) witnesses), the wrong unique-odd-term attribution in
 the matchings argument (repaired: the 2-adic and 3-adic minima are
 different terms), and checker-surface findings (75/135 sandwich
-coverage, ungated exception lists, three absent manifest files) that
-remain open evidence debts recorded on L618's roadmap. The non-author
+coverage, ungated exception lists, three absent manifest files, an
+unreproducible default sign range) -- all repaired on the evidence
+surface: the sandwich is now checked on 135/135 pairs (zero
+exceptions), the exception lists gate the exit code, the manifest
+lists exactly the committed files, the default reproduces the
+committed artifact, and the arithmetic backend version rides the
+receipt. The non-author
 audit of the repaired page is the open act before any tier motion.
 
 The size law for the normalized depth-m cofactor `K_{r,j}` of
