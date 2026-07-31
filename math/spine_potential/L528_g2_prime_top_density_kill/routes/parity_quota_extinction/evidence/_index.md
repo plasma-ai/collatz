@@ -10,13 +10,24 @@ desc: >
 tags: []
 sources: []
 created: 2026-07-31T00:44:42Z
-updated: 2026-07-31T00:44:42Z
+updated: 2026-07-31T06:36:26Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/_index|..]]
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/cylinder_obstruction|cylinder_obstruction]]: The cylinder lemma: every negative strict-EXACT rail edge has a
+positive exact lift realizing the same finite cylinder, so no
+existential-lift finite-cylinder state space excludes the rails;
+with the exhaustive 608-pair, 4,240-edge verification record.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/probe_cylinder_obstruction.py|probe_cylinder_obstruction.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/weight_candidate.json|weight_candidate.json]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/parity_quota_extinction/evidence/weight_candidate_kill.py|weight_candidate_kill.py]]: ...
 
 ***

@@ -228,3 +228,33 @@ Previous picture (through iteration 2's REVIEW):
   own judgment work (grading, door bar, map reconciliation) — the
   4.11 pattern held; the filing pen stays attached, agents execute
   specs verbatim with conventions read from neighbors.
+
+## 4.13
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $550 by budget
+  delta vs the $35 + $150 + $120 = $305 envelope — the first
+  over-envelope window since 4.4, and again DEPTH per the attack
+  charge, not padding**: ATTACK $32.48 recorded (codex retry; the
+  first launch died at exit 143, unpriced burn); CONVERGE ran the
+  campaign's heaviest verification (12 byte-identical gate re-runs +
+  a from-scratch HNF implementation + the boundary EXTENDED 26 → 32
+  including period 30's 233M orbit walks + findings A–I′); RESOLVE
+  ran twice (first session died mid-step — its spend bills with no
+  record; second re-verified from scratch + Lemma P1). NEXT heavy
+  chain: price CONVERGE ≤ $250 when the pose invites extension
+  compute, and note seat-death re-run risk as a real cost line
+  (two seat deaths this iteration; both re-runs honest).
+- **REVIEW at the campaign's widest filing docket** (nine staged
+  drafts + pool5 six-lot adjudication + mint + adoption docket +
+  maps + fold): FIVE parallel filing packages (~670k subagent
+  tokens) + own pen ≈ $85–100 at the fingerprint point vs the $110
+  line — the subagent pattern held at quintuple width; package
+  contracts written from PROMOTE_E/R0 routing maps filed clean on
+  first pass.
+- **Cap event**: earmark released mid-iteration (9,500 → 13,500);
+  the release fence (first draw = GAP A/GAP B crews at 4.14 PLAN)
+  binds the next spawn wave's pricing.
+- **Process rule priced in**: period-walk compute must be priced
+  BEFORE launching (period 33 ran 64 min of CPU and was killed;
+  period 30 cost 29× the whole 15–26 range) — the g-value pricing
+  probe is minutes and predicts the split.

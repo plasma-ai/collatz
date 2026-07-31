@@ -1475,3 +1475,124 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fracta
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.15 — the relative-phase wall at the corner's full modulus
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 11:19:32 UTC 2026. **Iteration:** 2.15.
+
+**Central claim audited:** the relative-phase wall (branch (b) of the
+posed OR; staged as `tmp/resolve/promote/relative_phase_wall.md`) —
+at the corner cell (K, A), the corner carry census S = C(A,K) has at
+most C(A,K) residues mod Δ with the exact scarcity chain
+Π_i|C_i| ≤ C(A,K) ≤ 2^{3A}/(3^{A−K}5^K) < 2^{A−74} < Δ, so a hit
+phase and an avoiding phase coexist with every phase-blind summary
+held fixed (complete kernel/dual lattices, covering radius,
+successive minima, short-vector data, Fourier magnitudes), walling
+the phase-blind CVP/covering-radius/transference class AND the
+absolute-value circle method (Σ_{ξ≠0}|f(ξ)| ≥ N − |S| makes the
+triangle count bound ≥ 1 unconditionally) at the full modulus —
+with the canonical 92-block instantiation (C2), the exact surplus
+(C3), the partition-free form (W1), the all-profiles union (W2), the
+density (W3), the Fourier form (W4), the pre-filter (W5), and the
+non-wrap crack + closure (W6, CONVERGE's — the no-wrap hypothesis is
+phase-sensitive and an m = 2 split at (⌊2A/3⌋, ⌊2K/3⌋) restores the
+wall, exact a-fortiori count off RESOLVE's strengthened certificate
+Δ > 2^{A−74} + 2^{A−100}).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a
+tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_215/review_audit.py` — TENTH methodologically
+distinct implementation: census built directly from position subsets;
+exhaustive wall models at cells NO prior engine used — (10,5) with
+N = 781 = 11·71 composite at both an m=2 and an m=3 split, and (13,8)
+with N = 1631 = 7·233; the block-decomposition identity verified
+STRUCTURALLY (union over all K-profiles of the u-weighted block sums
+equals the whole census as exact integers, disjointly — 252/252 and
+1287/1287) rather than re-deriving exponent bookkeeping; margins by my
+own scaled-fraction reductions; libmpdec corroboration at precision
+200 with the K-amplification error account): **44/44 checks PASS,
+exit 0, printed output read.** The decisive audit exhibit the prior
+seats did not produce: at (13,8) the ACTUAL phase t = 0 MISSES (no
+formal closure) while t = 1 HITS, and at (10,5) the actual phase
+HITS — two fresh cells, opposite actual-phase verdicts, identical
+translation-invariant data (difference multisets verified equal,
+target shapes equal) — the wall's content demonstrated live at cells
+where both outcomes occur. Wrap analysis at all three models shows
+wrapping hit phases AND non-wrap hits coexisting (7/93, 1/53, 71/391),
+consistent with W6's crack and its closure. (b) Hand re-derivations
+this seat: the pivot equivalence (u_m a unit ⟹ Δ | Σu_ix_i ⟺
+x_m ≡ φ(x') with φ = −u_m^{-1}Σ_{i<m}u_ix_i — cross-checked
+end-to-end by the d(0)-verdict == census-verdict checks); the hit-set
+identity T = φ(P) − C_m from the definition with the off-T integer
+disjointness giving d ≥ 1; the weighted-binomial reduction
+C(A,K) ≤ (1+x)^A/x^K at x = 5/3 → 76(A−K)+111K > 96A+3552 ⟺
+35K−20A−3552 > 0 (my arithmetic reproduces 678740543480511498108
+exactly); RESOLVE's 1484-scaled route (1093K−616A−109816 =
+23989692022300733085152 > 0, my arithmetic); the balanced no-wrap
+scaled margin (20562450781348378940624, my arithmetic, off
+3^200 < 2^317 verified exact); the canonical 92-block divmods with
+admissibility (A_i − K_i − 1 ≥ 1.3e18); the (7,5) surplus
+44835377399 − 31939·203490 = 38336110289 (my integers); Theorem 6's
+proof (Parseval + max bound) walked whole. (c) Staged evidence
+re-run from a fresh copy this step: `main.py` battery **10/10 engine
+expectations, status=pass** — including all eight verdict-flipping
+controls across the three independent engines (4 attack + 4 RESOLVE)
+rejecting correctly. PROMOTE.SHA256SUMS verified OK (all rows).
+(d) Record integrity: all three records current (`2.15` first
+lines); CONVERGENCE.md stamp claude-opus-5 matches the deployed
+04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches
+05-RESOLVE; both detached seats archived the 2.14 leftovers before
+writing (`tmp/converge/prev/2.14_run/`, `tmp/resolve/prev/2.14_run/`);
+ATTACK's activity row carries no model field (recorded operator fact;
+pinned codex/gpt-5.6-sol; $6.52, 24.9 min — fired the plan's sub-$15
+novelty alarm, adjudicated at CONVERGE §4 on the mathematics: NOT a
+re-encoding, all four anchors tested — the first non-re-encoding
+branch verdict in five swings on this door; cheap because the
+mathematics is elementary, not because it was recycled).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's
+C1/C2/C3 HELD at candidate-proof rung and its two record corrections
+(the author audit's "54 cells" typo — engine's 55 is right; the
+"independent" overreach on the I1 Δ-certificate — same mathematics in
+second code, with CONVERGE's J-legs and the tracked degree-two
+engine's 80-digit route supplying the genuinely distinct
+confirmations); CONVERGE's depth-honesty finding (the lattice
+apparatus is packaging for branch (a), NOT load-bearing for the wall —
+W1 proves the wall partition-free; recorded on the staged page §4
+verbatim); W6 as a REAL crack in the attack's central claim, found
+and closed same-chain (the SUMMARY's "even given the complete kernel
+and dual lattices" is short one datum — the no-wrap hypothesis —
+until Theorem 7 supplies it; the staged page carries the repaired
+form); RESOLVE's 9/9 HELD table, its RM1 strengthening (verified in
+my R11 corroboration), and both rider verdicts — R3: L684 tape-form
+ruled a RE-ENCODING of the cycle-equation stratum (ν(w) = ρ_p/(2^p−3^k)
+IS L2's closure identity solved in Z₂; genuine value =
+orbit-quantifier elimination for landing, not a rival map; one
+sentence for the routes index, no new row) and R2: the
+closure_principality_wall name RESOLVED to scout2's memory-ledger
+lead, reconciled CONVERGENT-SUBSUMED under the degree-two decision's
+Theorem F. R1 (CONVERGE): novelty re-check CONVERGENT with a filing
+gap — the decision page carries no published-frontier line; the F5
+hunk supplies it.
+
+**Breakthrough flag: NONE** — all four seats concur and this seat
+concurs against inflation: every result is elementary (a union bound,
+an entropy/binomial estimate, a rational-log certificate, Parseval);
+the value is decisive route-closing at the corner's own full modulus
+— the front's first wall proved AT Δ rather than at a toy prime or a
+fixed conductor (RESOLVE's under-sold fact, recorded plainly here) —
+plus the exact surviving obligation: a phase-sensitive quantity
+proved at t = 0 (Fourier basis: arg f(ξ), never |f(ξ)|).
+
+**Also of record:** the staged FILING_MANIFEST's link verification
+was spot-checked against the live tree — all OLD anchors present
+(F6's wraps one word earlier than staged; executed against the actual
+wrapping). The staged page's §3 exemplar figures verified against the
+live linear_form_kernel lead page. No claim in the product leans on
+any outside tier-0 row; the page's consumed identities cite L2
+(tier 2) and the door's own standing certificates.

@@ -122,22 +122,37 @@ Bernstein-Lagarias, The 3x+1 Conjugacy Map (1996) — the conjugacy on `Z_2`
 with an explicit inverse formula for the parity-vector map — and Rozier,
 Parity sequences of the 3x+1 map on the 2-adic integers (arXiv:1805.00133),
 which proves an inverse-transform formula; the exact-reversal statement here
-reads as a finite canonical instance of that machinery. What targeted
-searches did NOT find: the always-minimal-exponent path selection studied as
-a single deterministic system, the identity between its survival records and
-a census minimum (basin-of-fixed-point framing, one-sentence residual), or
-the cycle/divergence equivalence; and the derived record sequence 4, 10, 91,
+reads as a finite canonical instance of that machinery. CORRECTION on the
+prior-art record: the always-minimal-exponent path selection IS studied as a
+single deterministic system in print — Banerji, "Some properties of the 3n+1
+function", Cybernetics and Systems 27 (1996) 473-486, per Lagarias's
+bibliography 1 entry 14, whose gloss makes the branches explicit
+(`g^{-1}(6n+1) = 8n+1`, `g^{-1}(6n+5) = 4n+3` — arithmetically identical to
+`W` on odd inputs, both directions checked), states the death conjecture
+(every iterate chain reaches a multiple of 3 — half of this lead's residual
+equivalence), asserts a ternary-automaton computability (carried at the
+bibliography's own hedge), and is annotated with the Mahler Z-number analogy
+(Mahler 1968, on the corpus's diophantine shelf) — the published name for
+the one-prescribed-orbit wall this lead already records. The Banerji primary
+is UNVERIFIED-AT-SOURCE (paywalled); any use beyond conjecture priority
+needs the paper. Any filing that poses the walk-death question must cite
+Banerji. What the theorem-level docket reading (see
+[[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_prior_art_docket/_index|walk_prior_art_docket]])
+still did NOT find anywhere: the identity between the walk's survival
+records and a census minimum (basin-of-fixed-point framing, one-sentence
+residual), the cycle/divergence equivalence, the mod-3^tau
+least-representative census, or clause (2)'s monotone-pruning completeness;
+and the derived record sequence 4, 10, 91,
 103, 155, 175, 263, 334, 6922, 15148, 16606, 24394, ... is absent from the
 OEIS (probed with and without multiplicities; the empty result validated by
-a control probe). There is a real chance the equivalence is a re-dress of
-known conjugacy facts: no novelty is claimed, and a deeper reading pass over
-the two annotated bibliographies and Wirsching's monograph is owed before
-any part of this files as new. The neighbouring both-parity scan already
-named on this claim's roadmap may overlap it.
+a control probe). The equivalence packaging carries the estate's novelty
+weight; the walk map and its death question do not. The neighbouring
+both-parity scan already named on this claim's roadmap may overlap it.
 
 **What would upgrade it.** Three things, in order. (i) Prove the reverse-reading
 identity for all `tau` directly from clause (1), which turns the equivalence from
-conditional into a theorem. (ii) Settle the prior-art question at reading-pass
-depth. (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
+conditional into a theorem. (ii) Prior-art largely settled at theorem level
+(the docket lead beside this one; residue: the Banerji primary and the three
+named completeness-neighbour checks recorded there). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
 no non-dying divergent orbit — which is where the estate's pointwise gap now
 lives.

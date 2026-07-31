@@ -217,9 +217,12 @@ def main():
     ck("regression: the H*-form dictionary still holds on 0^m 1 "
        "(min ratio 2/3 at m = 2)", star_still_ok)
 
-    # DIV* sandwich: E_suf -> infinity implies DIV*, and DIV* implies
-    # E_suf + log2(1+O_N) -> infinity.  Measured on the L614 word (DIV*) and
-    # on (10)^n (not DIV*).
+    # DIV* sandwich, read at the H*-level: E -> infinity forces H* -> infinity
+    # (the lower half), and DIV* implies E + log2(1+O_N) -> infinity (the
+    # upper half).  E -> infinity does NOT imply DIV*: E is a prefix maximum
+    # and survives any later collapse of H -- the consequence control below
+    # pins the counterexample.  Measured on the L614 word (DIV*) and on
+    # (10)^n (not DIV*).
     sandwich = []
     for name in ("L614 d0=4 x30", "(10)^150", "1^100"):
         w = words[name]
@@ -240,6 +243,35 @@ def main():
         sandwich.append({"word": name, "points": pts})
         print(f"  sandwich {name}: {[(p['N'], p['log2_H_floor'], p['log2_2E_floor']) for p in pts]}")
     ck("sandwich table produced for three reference words", len(sandwich) == 3)
+
+    # CONSEQUENCE CONTROL (the one-way reading is load-bearing).  On the word
+    # w = prod_{i>=1} 1^i 0^{2i+2}, the prefix through block i contains the
+    # factor 1^i, so 2^{E(N)} >= (3/2)^i -> infinity; yet the exact height at
+    # each block end obeys H <= (1/2)(3/8)^i -> 0, so H_w has a subsequence
+    # tending to 0 and DIV*(w) is FALSE.  Hence E_w(N) -> infinity forces only
+    # H*_w(N) -> infinity (the dictionary's lower half), never DIV*(w); the
+    # sharper implication must stay out of the dictionary's consequences.
+    ok_collapse = ok_star = True
+    per_block = []
+    y = Fraction(1)
+    Hstar = Fraction(1)
+    for i in range(1, 21):
+        for _ in range(i):                       # the block's 1^i run
+            y = (3 * y + 1) / 2
+            Hstar = max(Hstar, y)
+        for _ in range(2 * i + 2):               # its 0^{2i+2} gap
+            y = y / 2
+            Hstar = max(Hstar, y)
+        mult = Fraction(3, 2) ** i               # 1^i is a factor: 2^E >= (3/2)^i
+        ok_collapse &= y <= Fraction(1, 2) * Fraction(3, 8) ** i
+        ok_star &= Hstar + 1 > mult              # FHI at the 1^i factor
+        if i <= 4:
+            per_block.append((i, str(mult), str(y)))
+    ck("consequence control: on prod 1^i 0^{2i+2} the window excess is unbounded "
+       "(2^E >= (3/2)^i) yet block-end H <= (1/2)(3/8)^i -> 0 -- so E -> infinity "
+       "does NOT imply DIV*; it forces only H* -> infinity",
+       ok_collapse and ok_star,
+       {"(i, 2^E lower bound, H at block end)": per_block})
 
     print(f"CHECKS={len(checks)} FAILURES={fails}")
     if len(sys.argv) > 1:
