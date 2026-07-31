@@ -7,10 +7,49 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T08:05:00Z
-updated: 2026-07-31T15:25:00Z
+updated: 2026-07-31T18:55:00Z
 ---
 
 # frontier
+
+## Wind-down state (final, 72.8 — read this first)
+
+- **THEOREM H FIRES — DC-1 met in scratch, UNFILED.** Witness
+  n = 1176298809, h = 31, (D,m,L,V) = (2,3,14,1): all four THEOREM H
+  hypotheses hold jointly (designed word (1^2 0)^3 0^14 at anchor
+  clock 31, (HC2), post-tape h ≥ bitlength(n) = 31, earlier history
+  harmless at V = 1) and the conclusion is observed — the certificate
+  is an INSTRUMENT, not a vacuous implication. Verification chain this
+  tree ran: ATTACK exhibited + checked; CONVERGE (opus-5, pin matched)
+  held Claims A/B/C; RESOLVE (fable-5, pin matched) re-verified at
+  full depth with an independent re-run (byte-identical checker
+  hashes, replay green). **REVIEW NEVER RAN** — budget exhausted
+  before the audit movement — so no audit verdict exists, and NOTHING
+  was filed to the corpus: the staged filing delta and evidence util
+  (`theorem_h_witness.py`) died in git-excluded scratch. The witness
+  integers above suffice to reconstruct the full check from the
+  definitions on `leads/rooted_growth_certificate/` alone. Tier 0,
+  author-chain-recorded, unaudited.
+- CONVERGE's two scratch findings (tier 0): the post-tape margin of
+  this instance is zero and rigid by a mod-3 reverse-ray argument; it
+  is the earlier-history guard, not (HC2), that caps this instance at
+  V = 1.
+- **Corpus debt for any successor pass:** the lead's "exhibiting one
+  orbit on which it fires is open" sentence is now known-false in
+  scratch but stands uncorrected in the corpus; the correction + the
+  witness filing are the first order of business for a REVIEW-seat
+  pass (the filing pen). The D = 11–12 lift of the same construction
+  (would bear on V ≤ 30–33) is the parent's lever — flag, never fire
+  (C56ADA98).
+- **Finish gates: BLOCKED, node not finished.** No 72.8 audit entry
+  exists (REVIEW dead) and 72.7's fingerprint token was never appended
+  to `memory/audits.md` — the stale-review gate holds. The branch is
+  otherwise clean: V ≤ 27 + the V = 28 blocker are pinned on filed
+  leads (72.6/72.7), gates were green at 72.7 REVIEW, and the
+  claim-bearing surface is byte-unchanged since (this cycle's tracked
+  delta is the 72.8 plan file + this memory fold only). Merge-ready as
+  it stands; a one-light-iteration relaunch (REVIEW-only) would file
+  the witness and formally finish.
 
 ## State of the charge (as filed through 72.7)
 
