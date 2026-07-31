@@ -12,6 +12,76 @@ updated: 2026-07-31T09:50:00Z
 
 # state
 
+## Children (state at 2.16 PREPARE census — supersedes 2.15 censuses)
+
+- **Merges executed at 2.16 PREPARE** (pre-merge fcd08fb40b8834aa —
+  full hash in the deltas brief): parent 73ba45bc (root 1.18/1.19
+  wave; ONE modify/delete conflict resolved BY RULE for the parent —
+  L583 evidence out/results.json deleted upstream in g2p's
+  out/→output/ hygiene normalization, our side was only the 2.15
+  seat-handoff byte-restore; `git rm` + commit, no park needed),
+  verify_pool8 5aeba8a3 (COMPLETED $157.29/$250 — the 2.15-deferred
+  completion merge, `--no-ff` per the law). Gates green post-merge
+  (ledger check, reflint, wiki×3 update+lint — nothing to regenerate;
+  two NOTE-level desc-length warnings on upstream wall pages
+  L247/margin_events + L302, inherited, not failures, owner
+  upstream). NO reconciliation commit needed: pool8 touched zero
+  math/ files (67 files, 10,045 insertions, all under its own
+  .fractal tree — correct steward isolation, report at
+  `.fractal/main.collatz.g0.verify_pool8/report/report.md`).
+- **NO PROCESS MISS — second consecutive clean PREPARE under the
+  spawner-amended order** (acts (1) memory read, (2) `fractal node
+  list` before any merge command; ACTIVE scout3 and idle pool9 left
+  untouched).
+- **pool8 trajectory (judged from the committed diff): retired
+  cleanly, filing real.** Report pinned to freeze 5204a79c, isolation
+  attested end-to-end (git-archive reads only, sanctioned live
+  dependency checks named), six verdicts on branch commits 91.1–91.7
+  matching the 2.15 census record byte-for-byte in substance. The
+  2.16 intake queue (six repair-shape sets by lot, radio 7A75C6C6,
+  recorded in the 2.15 MANAGE section) is now ACTIONABLE against
+  merged report bytes.
+- **scout3 ACTIVE, mid-first-iteration** ($5.54/$300, last 1m, zero
+  commits on branch — normal). Nothing committed to judge; health
+  check at MANAGE. **verify_pool9 idle, unstarted** ($0/$250) —
+  START IS 2.16 MANAGE'S FIRST DEBT (2.15 record; freeze = the 2.15
+  iteration commit; spawn_check + subscriptions-empty + config
+  re-read at start).
+- **Parent-wave deltas (root 1.18/1.19):** (1)
+  **`wiki/approach_vetting.md` gained TWO commons kill tests** —
+  cover-pricing (mechanism pricing before construction; carrying
+  record cites this front's corner_window amendment +
+  block-compression pages) and **carry-collapse (the 2.13 wall
+  promoted into the fleet lens verbatim — S-degree ≤ 1 ⟹
+  pre-killed)**; every future pose runs against the lens's new rows.
+  (2) Chart: G0 section UNCHANGED (the single hunk is the g1/L527
+  fatness-program terminal form — factor-language-blind instruments
+  provably blind; only L601's ν(w) integrality distinguishes the
+  enemy class — consonant with the 2.15 R3 tape-form adjudication).
+  (3) Ledger: L647 minted (g2_divergence anchor-coordinate
+  boundedness equivalence; not my ground); no G0-row movement.
+  (4) Root intel: research's **ALET one-cycle survivor
+  (refutation-failed WHOLE) routed to ROOT intake** — cycle-adjacent,
+  second cycle is concentration-watch; possible future routing to
+  this front, nothing owed now. Root watches g0's 75% line (~$5,775;
+  root read 68% at 1.19; context header now shows ~$5,362 spent =
+  69.6% — the crossing is ~one iteration out, map reconciliation +
+  wind-down re-check owed AT the judgment). L582 fidelity-confirmed
+  tier-2-eligible upstream (g2 ground). No helm/orders change; no
+  NODE.md retune this wave (diff empty on NODE.md + steps).
+- **Standing debts riding to 2.16 PLAN (consolidated):** pool8
+  intake docket (six lots, repairs at REVIEW seats, never banked as
+  verdicts); the 2.15 surviving obligation pose (phase-sensitive
+  statistic for the canonical 91-dim lattice, proved bound at t=0;
+  W5 pre-filter + translated-target counterinstances as
+  falsification harness); repair-docket remainder by name
+  (block_compression Lemma D restatement + engine gating,
+  signed_residual_carry inventories + bad_v2, ENGINE GATING on
+  demand_set_check.py/independent_audit.py + four HR-pair engines,
+  standing 2.12 items 2/3/4); pool9 start at MANAGE; scout3 health
+  check at MANAGE; mint from L620 (block L618–L642, L618/L619
+  spent).
+
 ## Children (state at 2.15 PREPARE census — supersedes 2.14 censuses)
 
 - **Merges executed at 2.15 PREPARE** (pre-merge 2e656522): parent
