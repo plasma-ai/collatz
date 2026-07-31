@@ -39,7 +39,7 @@ tier: 1
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z
-updated: 2026-07-29T21:15:00Z
+updated: 2026-07-30T22:05:39Z
 ---
 
 # g2_divergence/div/L582_finite_word_convergent_completion
@@ -51,12 +51,13 @@ order induction (with the evenness step displayed), the
 bijection step through L260(T1), and the tail-score preservation
 of displayed pd certificates.
 
-[[g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]:
-Machine evidence for L582: exhaustive materialisation over all 502
-nonzero words of length 1..8 -- carry, discrete log over the 3-smooth
-order, realizer n_E, true T-orbit run with parity-word match,
-power-of-two endpoint, and convergence to 1 -- plus the primitive-root
-certificate at O = 3039. Exact integer arithmetic; exit 0 = green.
+[[g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]: Machine evidence for L582: exhaustive materialisation over all
+502 nonzero words of length 1..8 -- carry, discrete log over the
+3-smooth order, realizer n_E, true T-orbit run with parity-word
+match, power-of-two endpoint, and convergence to 1 -- plus the
+primitive-root certificate at O = 3039. verify/ holds the adopted
+independent verify legs and their in-repo rerun recipes. Exact
+integer arithmetic; exit 0 = green.
 
 ***
 
@@ -93,12 +94,15 @@ pin `dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
 parity-cylinder enumeration, baby-step/giant-step discrete logarithms, and
 a closed-form evaluation of the infinite D3 tail — covering all 2,036
 nonzero words through length 10, including the clause (iv) surface the
-author leg does not exercise. The steward's report is
-`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (Lot 5); the
-preserved runnable harness is listed as a leg on the evidence page. The
-commissioning node's review seat graded that non-author record and
-adjudicated the move; the warrant is the steward's verification, never
-self-promotion.
+author leg does not exercise. The adopted keeper leg, its exact witness
+table, and the self-contained in-repo rerun recipe live under
+`evidence/verify/` — the durable record of that verification. The
+grading record is incomplete: the adjudication was recorded only as
+"the commissioning node's review seat" — the second grader is unnamed,
+and no durable pass/void grading record accompanies the move (found by
+verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7); annotated
+here, not repaired by invention — see the verification record below).
+The warrant is the steward's verification, never self-promotion.
 
 ## Roadmap
 
@@ -110,3 +114,34 @@ self-promotion.
   function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —
   and Lagarias's surveys) read before any novelty language is added
   here or at any consumer.
+
+## Verification record (4.11)
+
+The L582 verification RECORD — this card's tier paragraph, the
+evidence page's verify-leg entry, and the cited pooled report/harness
+— was adjudicated **refuted-as-stated** at the 4.11 REVIEW on the
+report of verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7).
+Record defects only: the row's mathematics and its ledger standing
+were not re-adjudicated and are untouched. Defects found:
+
+- the corpus-local adoption bundle was missing — no `evidence/verify/`
+  tree existed, and the keeper leg was cited only at a
+  teardown-sensitive node path (repaired: the bundle now lives at
+  `evidence/verify/`);
+- the second grader was unnamed — "the commissioning node's review
+  seat" names no vehicle and carries no durable pass/void grading
+  record (annotated honestly in the tier paragraph; no name is
+  invented);
+- the advertised literal rerun recipe depended on uncommitted runtime
+  paths (a node-local venv and frozen tree) and exited 127 from
+  committed bytes (repaired: the `evidence/verify/` recipes use only
+  in-repo artifacts).
+
+What survives: the pooled harness reconstructs green from committed
+bytes — 9/9 grouped checks over 2,036 words, the regenerated table
+byte-identical to the committed one, the negative control red — and
+the steward's independent record audit replayed all 2,036 certificates
+by a third route (last-letter-first reconstruction plus direct integer
+replay), confirming the stated author/verifier structural
+disjointness. The defects are adoption-surface defects, not
+mathematical ones.
