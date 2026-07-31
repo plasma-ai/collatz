@@ -1,6 +1,6 @@
 ---
 name: isolation
-desc: PREPARE isolation ledger — blind checks recorded per iteration, first recorded 84.1
+desc: PREPARE isolation ledger — blind checks recorded per iteration, first recorded 84.1.
 tags: []
 sources: []
 created: 2026-07-31T05:00:00Z
@@ -57,3 +57,27 @@ printed nothing (exit 1). No unfilled slots.
 
 **Budget read-back from `config.json`:** max_cost 250.0, max_iter_cost 60.0,
 reserve_budget 25.0, step_timeout 90m, blind true, max_children 0.
+
+## Iteration 84.2 PREPARE results
+
+1. **Committed-clean / no merge:** initial `git status --short` printed only
+   the current node-local 84.2 plan; `MERGE_HEAD absent`; the merge-commit
+   query above the base printed nothing. PASS.
+2. **Base unmoved:** `git merge-base HEAD main.collatz` printed
+   `e6870cdc2986eeecde8f1314de3e7c2674313b85`, equal to the first-iteration
+   baseline. PASS.
+3. **Mission pin/archive:** `git rev-parse e6870cdc` printed the same full
+   hash. The scoped archive listed the schedule-family page and
+   `family_certificate.py`, the positional-fence page, the named firing and
+   cylinder dependencies, and pinned `math/lemmas.md`. All frozen reads came
+   from that pin. PASS.
+4. **Subscription table empty:** `fractal radio subs` printed its header and
+   no rows. PASS.
+
+**Inbox seal:** the mandated radio-first check printed zero unread messages.
+The one historical message was the already-disclosed procedural pin
+resolution from the commissioner; it carried no author proof, sibling
+verdict, or attack narrative.
+
+**Live-ledger read:** the read-only parent was
+`5b452fa9fb5e61463189df82519fdd0ab2ec0603`. No merge followed.

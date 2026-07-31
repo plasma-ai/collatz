@@ -6,22 +6,35 @@
 **Freeze:** `e6870cdc2986eeecde8f1314de3e7c2674313b85`  
 **Research outcome label:** **Disproved**  
 **Verification order:** lot 2 first, because the pinned lot-1 exclusion cites
-lot 2's Corollary 3; lot 1 is pending a later iteration.  
+lot 2's Corollary 3; then lot 1.  
 **Lot-2 verdict:** **refuted-as-stated**. This is a whole-page verdict. It does
 not say that the core height-complexity exclusion is false: that core survived
 the attacks below, but two mathematical claim surfaces, multiple
 reproducibility claims, and one rung-label surface of the frozen page did not.
+**Lot-1 verdict:** **refuted-as-stated**. The schedule-family theorem's
+mathematics survived the attacks below; the frozen evidence leg nevertheless
+accepts a bounded schedule while claiming to test unboundedness and H1
+divergence, and its proof pointer names a nonexistent frozen file. Thus this is
+an evidence/reproducibility refutation of the pinned lot, not a counterexample
+to the analytic family theorem.
 
 All frozen material was read from the committed bytes at the freeze, not from a
-working tree. The rooted frozen surfaces read for lot 2 were:
+working tree. The rooted frozen surfaces read were:
 
 - `math/spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index.md`;
 - its complete code tree
   `math/spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/`;
+- the schedule-family section of
+  `math/spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index.md`;
+- its evidence leg
+  `math/spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/family_certificate.py`
+  and evidence card;
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index.md`;
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index.md`;
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index.md`;
 - `math/spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index.md`;
 - `math/g1_tower/L601_tape_infinitude_form/_index.md`;
+- `math/g1_tower/L614_supply_side_positional_saturation/_index.md`;
 - the cited-row context in `math/lemmas.md` at the freeze.
 
 The sole live surface was the dependency ledger
@@ -30,7 +43,9 @@ The sole live surface was the dependency ledger
 `main.collatz` to `5b452fa9fb5e61463189df82519fdd0ab2ec0603`.
 The verifier harnesses are
 `.fractal/main.collatz.verify_fence_chain/harness/lot2/verify_lot2.py` and
-`.fractal/main.collatz.verify_fence_chain/harness/lot2/mutation_teeth.py`.
+`.fractal/main.collatz.verify_fence_chain/harness/lot2/mutation_teeth.py`,
+and `.fractal/main.collatz.verify_fence_chain/harness/lot1/verify_lot1.py`
+and `.fractal/main.collatz.verify_fence_chain/harness/lot1/mutation_teeth.py`.
 
 ## Lot 2 — (a) Restatement
 
@@ -696,7 +711,7 @@ search”; remove “least”, “smallest”, and “true least”.
 ### Reproducibility counterexample: verdicts are not exact-only
 
 The source audit preserved at
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/float_verdict_audit.out`
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/float_verdict_audit.out`
 exhibits pass/fail predicates that contradict the frozen card's
 “every verdict an integer or Fraction comparison” claim. Examples include:
 
@@ -771,7 +786,7 @@ Rerun from the repository root:
 ```
 
 Printed output, read from
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/lot2_reproduction.out`:
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/lot2_reproduction.out`:
 
 ```text
 == R1: exhaustive height/factor dictionary ==
@@ -842,7 +857,7 @@ CHECKS=10 FAILURES=0
 
 The output also printed both D′ bounds, the failed per-time \(0^m1\) control,
 and the surviving \(H^*\) control. Full output:
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/fhi_dictionary.out`.
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/fhi_dictionary.out`.
 A printed `FAIL`, any nonzero failure count, or loss of either routing control
 would falsify this leg.
 
@@ -860,7 +875,7 @@ CHECKS=9 FAILURES=0
 ```
 
 Full output:
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/fhi_main.out`. The rows
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/fhi_main.out`. The rows
 themselves satisfy the richness/height checks, but the output's
 “least_good_q” interpretation is
 refuted by the independent smaller inputs \(q=4,15,27,63\) at
@@ -881,7 +896,7 @@ ALL LEGS GREEN
 ```
 
 Full output:
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/main.out`. A failing
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/main.out`. A failing
 height identity, ceiling, realizer envelope, family/Sturmian firing row, or an
 internal mutation not firing would falsify the leg.
 
@@ -900,7 +915,7 @@ ALL LEGS GREEN
 ```
 
 Full output:
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/vacuity_probe.out`. The
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/vacuity_probe.out`. The
 sampled rates pass, but a rounded \(5/3\)-boundary recurrence with an equality
 score transition is the missing input that refutes the page's global
 “exactly when \(<\)” gloss.
@@ -920,7 +935,7 @@ ALL LEGS GREEN
 ```
 
 Full output:
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/slope_floor_probe.out`.
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/slope_floor_probe.out`.
 A feasible mass profile below \(9/10\), factor-count disagreement,
 non-extremal boundary schedule, or silent mutation would falsify this leg;
 none was printed. The source audit nevertheless refutes the separate
@@ -959,7 +974,7 @@ MUTATION_TEETH=all-fired
 
 For each row, the failing input is the named mutation returning zero or
 printing no `FAIL`; none did. Full output:
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/mutation_teeth.out`.
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/mutation_teeth.out`.
 Harness SHA-256:
 `faa0bc0ee12f3e71a1aa7c3e81c842b7973e239141e5215afd1a95facab70f20`.
 
@@ -1020,7 +1035,7 @@ as a proof dependency.
 ## Lot 2 — Independence
 
 The attack list was fixed first at
-`.fractal/main.collatz.verify_fence_chain/tmp/execute/attack_list.md`. No
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/prev/84.1_lot2/attack_list.md`. No
 `audit.md` was read. No `.fractal` directory other than this verifier's own
 directory was read, and no subscription was created.
 
@@ -1093,29 +1108,823 @@ of the mission's explicit freeze `e6870cdc...` and instructed this verifier
 to proceed. No author argument, sibling verdict, or route narrative was
 received. The inbox otherwise remained sealed.
 
+## Lot 1 — (a) Restatement
+
+### Schedule inventory and greedy construction
+
+The frozen family section fixes
+\[
+\lambda=\log_2(3/2),\qquad \gamma=3-\log_2 3
+\]
+and lets \(\Pi\) be the class of all integer sequences
+\(D=(D_i)_{i\geq0}\) satisfying all three inventory fences:
+
+1. \(D_i\geq21\) for every \(i\), \(D_i\) is nondecreasing, and
+   \(D_i\to\infty\);
+2. there is an \(I=I(D)\) such that
+   \(D_{i+1}-D_i\in\{0,1\}\) for every \(i\geq I\);
+3. there exist finite, member-dependent \(A,B>0\) such that
+   \(D_i\leq A\log_2(i+2)+B\) for every \(i\).
+
+For each \(D\in\Pi\), start with \(N_0=O_0=0\). At block \(i\), take
+\[
+m_i=\max\{m\in\mathbb Z_{\geq0}:
+ 3^{O_i+D_i+m}\geq2^{N_i+D_i+1+3m}\},
+\]
+append
+\[
+1^{D_i}0(100)^{m_i},
+\]
+and update length and one-count to obtain \(N_{i+1},O_{i+1}\). The resulting
+infinite word is \(W(D)\). The positive decrease
+\(\gamma=3-\log_2 3>0\) makes the displayed maximum finite, while
+\(D_i\geq21\) and the maintained boundary band make its set nonempty.
+
+The map convention is the shortcut map
+\[
+T(x)=
+\begin{cases}
+(3x+1)/2,&x\text{ odd},\\
+x/2,&x\text{ even}.
+\end{cases}
+\]
+The positional predicates \(\mathrm{DIV}^*\), \(H1\), the pd score, and
+\(\nu(W)\) are inherited from L601/L527 as explicitly stated vocabulary.
+The sign site is \(v_k=v_2(x_k+1)\), using
+\(T(x)+1=3(x+1)/2\) on an odd step; the page expressly does not identify this
+with the \(3x-1\) twin.
+
+### The family theorem and its uniformity fences
+
+The **SCHEDULE-FAMILY THEOREM**, labelled *Candidate proof, tier 0, own
+chain*, quantifies over every \(D\in\Pi\) and asserts:
+
+\[
+\mathrm{DIV}^*(W(D))\wedge H1(W(D)),
+\]
+\[
+H^*_{W(D)}(n)\ \text{is bounded by a polynomial in }n,
+\qquad
+p_{W(D)}(K)\leq256(K+1)^2\quad(K\geq1),
+\]
+and no \(M\in\mathbb Z_{\geq0}\) realizes \(W(D)\) under \(T\). Equivalently,
+the compatible least cylinder representatives are unbounded and
+\(\nu(W(D))\) has infinitely many nonzero binary digits.
+
+Only the complexity constant \(256\) and its exponent \(2\) are uniform over
+\(\Pi\). If \(A,B\) witness clause 3, the displayed height proof uses
+\[
+C_B=2^{\gamma+\lambda B},\qquad
+P_n\leq C_B(n+2)^{A\lambda},
+\]
+so the height constant and exponent depend on the member. The first
+contradictory firing depth also depends on \(A,B\) and on the hypothetical
+realizer \(M\). The theorem explicitly disclaims a parameter-uniform firing
+depth.
+
+The proof extends the page's *Proved (own chain), tier 0* rotation/complexity
+lemmas as follows.
+
+- **Lemma A, band/rotation.** At a block boundary,
+  \(\beta_i=\log_2(3^{O_i}/2^{N_i})\), \(c_d=\lambda d-1\), and
+  \[
+  m_i=\left\lfloor\frac{\beta_i+c_{D_i}}{\gamma}\right\rfloor,\qquad
+  \beta_{i+1}=(\beta_i+c_{D_i})\bmod\gamma.
+  \]
+  With \(q_d=\lfloor c_d/\gamma\rfloor\) and
+  \(\xi_d=(q_d+1)\gamma-c_d\in(0,\gamma)\), a constant-depth stretch is the
+  two-arc coding
+  \(m_i=q_d+[\beta_i\geq\xi_d]\) of one fixed rotation. Unlike the special
+  W-star schedule, general schedules may put stretch transitions
+  arbitrarily.
+- **Lemma B, cylinders.** On one constant-\(d\) stretch, at most \(2\ell\)
+  distinct length-\(\ell\) \(m\)-words occur, independently of phase and
+  stretch length.
+- **Lemma C, spanning trichotomy.** A length-\(K\) window meeting at least
+  three alternating run/gap segments contains a complete middle segment.
+  The resulting complete run or gap implies a relevant depth
+  \(d\leq K+5\).
+- **Lemma D, local windows.** Across the entire word, factors meeting at most
+  two segments contribute at most \(2K+3\).
+- **Lemma E, uniform spanning count.** Transition-crossing windows contribute
+  at most \(K(K+5)\). For each constant depth \(d\leq K+5\), same-stretch
+  windows contribute at most \(32K+126\), even at a stretch end: the fixed
+  rotation may be continued only to name a tuple, while every letter of the
+  actual window remains pre-transition. Consequently
+  \[
+  p_{W(D)}(K)
+  \leq2K+3+K(K+5)+(K+5)(32K+126)
+  =33K^2+293K+633
+  \leq256(K+1)^2.
+  \]
+
+For height and class membership, the theorem states that \(P_n\geq1\) at
+every position, each block contributes more than
+\(1/(3\cdot2^\gamma)=1/8\) to the nondecreasing sum \(S_n\), and therefore
+\(S_n\to\infty\) and \(\mathrm{DIV}^*\) holds. The exact power comparisons
+\(3^7>2^{11}\) and \(3^{17}<2^{27}\) give
+\[
+\frac{2d}{5}-2<m_i<\frac{5d}{12}+1.
+\]
+On the eventual unit-step tail, with block start \(s_i\),
+\[
+B_i=3D_i-2s_i,\qquad
+h_i=3D_{i+1}-6m_i-2,
+\]
+the anchor scores \(B_i\) strictly decrease, no gap position is pd, and
+\[
+s_i+j\text{ is pd}
+\iff
+5j\leq5D_i-3D_{i+1}+6m_i+2
+\quad(0\leq j<D_i).
+\]
+Since \(h_i>D_i/2-8\) and \(D_i\to\infty\), the least pd depth
+\(\lceil h_i/5\rceil\) tends to infinity, proving \(H1\).
+
+For exclusion, \(M=0\) is rejected because \(W(D)\) begins with a one. If
+\(M\geq1\) realized the word, \(\mathrm{DIV}^*\) would make the orbit
+unbounded and hence pairwise distinct, while
+\[
+\Phi_M(n)=C_B(n+2)^{A\lambda}(M+n/3)+1
+\]
+would be a nondecreasing height envelope. The positional
+height-complexity fence would require
+\[
+2^K+2\leq\Phi_M(p_{W(D)}(K))
+\]
+for every \(K\), contrary to exponential-versus-polynomial growth for large
+\(K\). The cylinder equivalence supplies the two tape formulations. The page
+explicitly says that it does not use “rational tape implies eventually
+periodic.”
+
+### Continuum clause, retained residual, and rung labels
+
+For \(a>0\) and integer \(b\geq20\), the page defines
+\[
+D_i(a,b)=b+\lceil a\log_2(i+2)\rceil.
+\]
+Every such schedule lies in \(\Pi\), and
+\(W^\star=W(D(1,20))\). If \(a<a'\), then for large \(i\),
+\((a'-a)\log_2(i+2)>1+|b-b'|\), so the schedules differ; equal \(a\) and
+unequal \(b\) differ everywhere. The word determines the ordered schedule
+because its maximal runs of at least two ones are exactly the \(1^{D_i}\)
+runs; the gap ones are isolated. Thus \((a,b)\mapsto W(D(a,b))\) is
+injective and its image has cardinality continuum. The page correctly fences
+cardinality as weak coverage and instead claims the structural coverage:
+every greedy rotation-coded word whose long-run schedule belongs to \(\Pi\),
+including arbitrary allowed stretch-transition positions.
+
+The retained residual says precisely what is not covered: \(a=0\) has bounded
+run depths and fails \(H1\); L614 has linear depths, single-zero gaps, and
+exponential height, so it is not in this family; genuine memberwise
+exponential lower bounds only localize possible firing to finitely many
+\(K<K_0\) under the corrected cap law, not to no \(K\); and there is no claim
+about all quadratic-complexity words, all of
+\(\mathrm{DIV}^*\wedge H1\), L527 map-gap closure, class density, or a
+reduction.
+
+The rung inventory is internally honest. The original named Lemmas A--E and
+W-star complexity calculation are labelled *Proved (own chain)* only at tier
+0; their extension uniformly over arbitrary schedules is part of the
+*Candidate proof* schedule-family theorem, not a separately promoted lemma.
+The family class membership and exclusion are likewise *Candidate proof*,
+tier 0; finite tables and driver rows are *Computational evidence* only at
+their stated ranges; the coverage/residual interpretation is read as a
+tier-0 *prose judgment*. The analytic theorem deserves no promotion from this
+verifier because the frozen evidence and reproducibility claims fail below.
+
+## Lot 1 — (b) Checklist verdicts
+
+The pinned lot-1 verdict is **refuted-as-stated**. The decisive defects are
+not a mathematical counterexample to the family theorem: they are a false
+frozen proof pointer and an exhibited bounded-schedule mutation that the
+frozen driver reports as passing its named unboundedness/H1 checks.
+
+### Canonical failure modes
+
+1. **“Almost all” upgraded to “all” — pass.** The universal quantifier is
+   analytic over the explicitly fenced class \(\Pi\). Eventual unit steps
+   are used only after a member-dependent threshold; finite exceptions are
+   retained.
+2. **Induction presupposes termination — pass.** The band induction is over
+   finite block indices. The greedy maximum exists because its affine
+   log-score decreases by \(\gamma>0\), not because an orbit terminates.
+3. **Probability or averaging as proof — not applicable.** Rotation
+   partitions and factor counts are deterministic; no probability statement
+   is used.
+4. **Circular Collatz-equivalent premise — pass.** The construction proves
+   properties of prescribed words and then conditionally excludes integer
+   realizers. It does not assume the nonexistence of divergent Collatz
+   orbits or L527's target.
+5. **Exceptional sets dropped from density — not applicable.** No
+   measure/density conclusion carries the family theorem. The eventual tail
+   and its finite prefix are separated explicitly.
+6. **2-adic conjugacy misuse — pass.** The least-representative argument is
+   the compatible-cylinder criterion, not shift-space transport to ordinary
+   integers, and no rational/eventually-periodic converse is invoked.
+7. **Finite verification overreach — fail on the evidence surface.** The
+   analytic proof does not infer family uniformity from samples, but the
+   frozen driver calls a finite test
+   `D_i nondecreasing and unbounded on certificate` when its predicate is
+   merely “nondecreasing on the built prefix and last depth exceeds first.”
+   Capping the schedule at \(b+5\) leaves all five schedules bounded yet
+   prints 102 passes. Its separately named “H1 divergent schedule lower
+   envelope” check also passes the bounded mutation.
+8. **Relaxed or averaged system substituted for the orbit — not
+   applicable.** Every parity word and firing comparison is for the shortcut
+   map itself.
+
+### Named patterns
+
+1. **Model-class transport instead of entailment — not applicable.** No
+   axiomatic extension is classified.
+2. **Infinite-family uniformity from finitely many instances — pass for the
+   mathematics, fail for the evidence warrant.** Lemmas A--E produce the
+   uniform \(256(K+1)^2\) analytically and state all
+   member-dependent constants. The five frozen samples are not the proof.
+   Nevertheless, the driver overstates which infinite-inventory property its
+   finite checks monitor.
+3. **Consequence sentences are claim surfaces — pass mathematically, fail
+   reproducibly.** The no-realizer, cylinder, continuum, and residual
+   consequences survive re-derivation. The driver consequence “proof is in
+   `FAMILY_THEOREM.md`” is false in the scoped frozen tree, and its named
+   unboundedness consequence is not entailed by the predicate it executes.
+4. **Sequence inventory bounds in claim text — pass.** All three defining
+   conditions of \(\Pi\), including unboundedness, eventual unit increments,
+   and memberwise logarithmic witnesses, precede the universal quantifier.
+5. **Reproducibility notes are claims — fail.** The exact frozen command does
+   print `checks=102 failures=0`, but the proof file named in the driver's
+   opening docstring does not exist at the freeze, and the bounded-schedule
+   mutation is an input on which the claimed clause coverage remains green.
+6. **Verdict words spelled in full — pass.** This report uses
+   **refuted-as-stated** for the pinned lot and
+   **refutation-failed** for the analytic theorem's mathematical attack.
+7. **Certified-bracket functions fail loudly — pass/not applicable.** The
+   only capped search relevant here, the firing-depth loop, raises when its
+   cap is exhausted. No numerical bracket is returned as certified.
+8. **Harness leg with no failing input — fail for two frozen clause legs,
+   pass for the independent harness.** A bounded schedule is the concrete
+   input that should turn the frozen unboundedness and H1-divergence rows red
+   but does not. Every independent leg prints its own falsifying input.
+
+### Pointed-home disciplines
+
+The dedupe-before-testing rule is not applicable: no orbit-ensemble statistic
+is used. The evidence-tests-its-own-clauses discipline **fails** at
+`family_certificate.py` lines 206--209 and 282--285: finite growth of a prefix,
+plus one remote finite comparison, does not test \(D_i\to\infty\). The repair
+is either to rename both rows as finite consistency probes and leave
+unboundedness explicitly analytic, or add a formula-level certificate and a
+bounded-cap mutation that must fail. The proof pointer at line 4 must name the
+parent `_index.md` schedule-family section (or the promised file must actually
+be committed).
+
+## Lot 1 — (c) Weakest steps re-derived
+
+### Lemma A: family-uniform band and rotation
+
+At a block boundary write
+\[
+\beta_i=O_i\log_2 3-N_i\in[0,\gamma).
+\]
+After \(1^{d}0(100)^m\), the log-height change is
+\[
+c_d-\gamma m,\qquad c_d=\lambda d-1.
+\]
+Thus the greedy inequality is exactly
+\(\beta_i+c_d-\gamma m\geq0\). Since \(\gamma>0\), its largest integer
+solution is
+\[
+m_i=\left\lfloor\frac{\beta_i+c_d}{\gamma}\right\rfloor
+\]
+and maximality gives
+\[
+0\leq\beta_{i+1}=\beta_i+c_d-\gamma m_i<\gamma.
+\]
+This proves the band by induction for every schedule; transition locations
+never enter. Because \(\beta_i\in[0,\gamma)\), the floor is \(q_d\) or
+\(q_d+1\), separated at
+\(\xi_d=(q_d+1)\gamma-c_d\). If \(\xi_d\) were an endpoint then
+\(c_d/\gamma\in\mathbb Q\), which rearranges to
+\(\log_2 3\in\mathbb Q\), impossible because \(2^r=3^s\) has no positive
+integer solution. Hence the two-arc rotation model is uniform.
+
+### Lemma B: family-uniform \(2\ell\) cylinders
+
+On a maximal constant-\(d\) stretch, a length-\(\ell\) \(m\)-tuple is
+determined by which sides of the two arc endpoints
+\(0,\xi_d\) contain
+\(\beta,R_d\beta,\ldots,R_d^{\ell-1}\beta\). Pulling all endpoints back to
+the initial phase yields at most the \(2\ell\) points
+\[
+R_d^{-j}(0),\ R_d^{-j}(\xi_d),\qquad0\leq j<\ell.
+\]
+Their left-closed cells make the coding constant, so there are at most
+\(2\ell\) tuple names. No equidistribution, stretch length, initial phase, or
+schedule parameter is used.
+
+### Lemma C: family-uniform depth localization
+
+A window meeting three alternating \(U,V,U\) or \(V,U,V\) segments contains
+the middle segment completely. A complete run \(U_j=1^{D_j}\) gives
+\(D_j\leq K\). A complete gap
+\(V_j=0(100)^{m_j}\) gives \(1+3m_j\leq K\). The exact lower estimate
+\[
+m_j>\frac25D_j-2
+\]
+then gives
+\[
+D_j<\frac52(m_j+2)
+\leq\frac56(K+5)<K+5.
+\]
+Monotonicity transfers this bound to any earlier starting block that lies in
+the same no-transition case. For a transition-crossing case, if the complete
+middle block is after the transition, its monotonic pre-depth is bounded by
+\(K+5\); if before, the window must swallow the transition block, giving the
+stronger \(D_t\leq K\). This is the precise step that prevents an
+arbitrarily late transition from multiplying the count.
+
+### Lemma D: family-uniform local factors
+
+A factor meeting at most two segments is one of: \(1^K\); one of at most four
+gap-interior phases (including the leading zero convention); a run-to-gap
+factor fixed by the run suffix length \(a\in\{1,\ldots,K-1\}\); or a
+gap-to-run factor fixed by the gap suffix length
+\(\ell\in\{1,\ldots,K-1\}\). For \(\ell\leq3m\), that suffix is a suffix of
+\((100)^\infty\); for \(\ell=3m+1\), its length determines \(m\). Hence the
+union over all depths and schedules has at most
+\[
+1+4+(K-1)+(K-1)=2K+3
+\]
+names.
+
+### Lemma E: family-uniform spanning count
+
+There is at most one depth transition with a given pre-depth because \(D\) is
+nondecreasing and its eventual increments are \(0\) or \(1\). Lemma C shows
+only pre-depths \(d\leq K+5\) are reachable, and a fixed transition can occur
+in at most \(K\) length-\(K\) windows. This gives \(K(K+5)\).
+
+In a no-transition stretch of depth \(d\leq K+5\), the power comparison
+\(\lambda<\gamma\) implies \(m_i\leq d\), so block lengths are between
+\(d+1\) and \(4d+1\). A window meets fewer than
+\[
+\ell=\left\lceil\frac K{d+1}\right\rceil+2
+\]
+blocks. Its first-block offset has at most \(4d+1\) values and Lemma B gives
+at most \(2\ell\) tuple names. If the stretch ends too early, continuing the
+same rotation only supplies a name for the actual tuple prefix; it supplies
+no post-transition letter. Thus
+\[
+2(4d+1)\left(\left\lceil\frac K{d+1}\right\rceil+2\right)
+\leq32K+126.
+\]
+Summing over at most \(K+5\) depths, then adding Lemma D and transition
+windows, gives \(33K^2+293K+633\). Finally
+\[
+256(K+1)^2-(33K^2+293K+633)
+=223K^2+219K-377,
+\]
+which is \(65\) at \(K=1\) and strictly increases for \(K\geq1\).
+
+### Height, DIV*, and H1 uniformity
+
+Inside a `100` group, if \(y\) is the incoming log-height, the three
+successive values are
+\(y+\lambda,y+\lambda-1,y-\gamma\); since
+\(\lambda+\gamma=2\), the group end is its minimum. Therefore the boundary
+band proves \(P_n\geq1\) everywhere. The block peak satisfies
+\[
+\log_2P_{\rm peak}=\beta_i+\lambda D_i
+<\gamma+\lambda(A\log_2(i+2)+B),
+\]
+and \(N_i\geq i\) gives the asserted memberwise polynomial envelope.
+At each block start, a one contributes
+\[
+\frac1{3P_{N_i}}>\frac1{3\cdot2^\gamma}=\frac18
+\]
+to \(S\). Infinitely many blocks therefore force \(S_n\to\infty\), and
+\(P_n(1+S_n)\to\infty\).
+
+For the pd step, \(3^7>2^{11}\) is equivalent to
+\(\lambda/\gamma>2/5\), while \(3^{17}<2^{27}\) is equivalent to
+\(\lambda/\gamma<5/12\). Applying the floor in Lemma A yields
+\[
+\frac25d-2<m_i<\frac5{12}d+1.
+\]
+On the unit-step tail,
+\[
+B_i-B_{i+1}=5D_i-3D_{i+1}+6m_i+2
+\geq2D_i-1+6m_i>0.
+\]
+The next anchor beats the first gap-one and gap-zero by respectively
+\(h_i-1\) and \(h_i\), where
+\[
+h_i=3D_{i+1}-6m_i-2>D_i/2-8\geq5/2.
+\]
+The run score drops by five per step, yielding the displayed exact pd
+criterion. Moreover
+\[
+A_k=3v_k-2k\leq3(A\log_2(k+2)+B)-2k\to-\infty,
+\]
+so each suffix maximum is attained even though run lengths are unbounded.
+Thus no hidden existence assumption enters, no gap point is pd eventually,
+and \(\lceil h_i/5\rceil\to\infty\).
+
+### Exclusion and injectivity
+
+If \(M\geq1\) realizes \(W(D)\), then
+\(x_n\geq P_n(1+S_n)\to\infty\); a repeated orbit value would make the
+subsequent orbit periodic and bounded, so the values are distinct. Also
+\(S_n\leq n/3\), giving the stated polynomial envelope. The surviving
+lot-2 firing lemma (or directly L260 plus the local four-line pigeonhole
+argument) would require
+\[
+2^K+2\leq\Phi_M(p(K))
+\leq\Phi_M(256(K+1)^2)
+\]
+for all \(K\), impossible because the right side is a fixed polynomial for
+that \(D,M\). This is memberwise and makes no uniform-\(K\) assertion.
+
+For injectivity, suppose \((a,b)\ne(a',b')\). Equal slopes and unequal
+offsets differ at every index. If \(a<a'\), choose \(i\) with
+\((a'-a)\log_2(i+2)>1+|b-b'|\); the ceiling errors are each less than one, so
+the two depths differ. Finally, each gap \(0(100)^m\) has only isolated ones,
+whereas \(D_i\geq21\); therefore the maximal one-runs of length at least two
+recover \(D_0,D_1,\ldots\) in order. Distinct schedules give distinct words,
+so the continuum assertion is exact.
+
+## Lot 1 — (d) Strongest attack
+
+### Decisive frozen evidence counterexample
+
+The frozen driver defines the sampled schedules solely through:
+
+```python
+def schedule_depth(i: int, p: int, q: int, b: int) -> int:
+    return b + ceil_rational_log2(i + 2, p, q)
+```
+
+Its row named `D_i nondecreasing and unbounded on certificate` actually checks
+only that the built finite prefix is nondecreasing and its last value exceeds
+its first. Its H1 row checks finite \(h_i\) inequalities and one comparison at
+\(i=10^6\). To test whether those legs have teeth for the asymptotic clauses,
+the verifier changed a copied source, never the pin, to
+
+```python
+return min(b + ceil_rational_log2(i + 2, p, q), b + 5)
+```
+
+Every resulting schedule is bounded by \(b+5\), so it is not in \(\Pi\), and
+the proof's \(h_i\to\infty\) conclusion is unavailable. Yet the frozen driver
+returned zero, emitted no `FAIL`, and wrote `PASS`. The independent mutation
+harness below reproduces the result. Its exact printed decisive line is:
+
+```text
+REFUTATION SILENT MUTATION schedule formula capped at b+5; replacement_count=1; returncode=0; json_result=PASS; json_checks=102; printed_FAIL_count=0; D_head_tail=[[21, 25], [21, 25], [22, 25], [28, 30], [23, 25]]
+```
+
+The failing input is exactly the copied capped schedule function returning
+zero and reporting `PASS`. This refutes the frozen evidence leg's named
+unboundedness/H1 clause coverage. It does not refute the family theorem,
+because the theorem assumes unboundedness and proves H1 analytically from it.
+
+### Decisive proof-pointer counterexample
+
+The frozen driver's line 4 says:
+
+```text
+The mathematical proof is in FAMILY_THEOREM.md.
+```
+
+The path-scoped probe was:
+
+```sh
+git ls-tree -r --name-only e6870cdc -- \
+  math/spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach
+```
+
+The complete scoped result is preserved at
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/family_theorem_path_probe.out`;
+its filename search printed:
+
+```text
+MATCHES FOR FAMILY_THEOREM.md WITHIN THE FROZEN LOT:
+<none>
+```
+
+The proof is instead in the schedule-family section of the parent
+`_index.md`. The repair is a one-line pointer correction, not a mathematical
+change.
+
+### Mathematical counterexample hunt that failed
+
+Before either defect was used as a verdict carrier, the verifier tried to
+break the analytic statement with seven schedules:
+
+- the shallow ray \(a=1/32,b=20\);
+- W-star \(a=1,b=20\);
+- \(a=3/2,b=20\);
+- a 512-block plateau followed by logarithmic growth;
+- irregular, non-dyadic transition locations;
+- an unbounded log-log schedule designed to remain nearly flat on long
+  prefixes;
+- an allowed finite jump \(21\to502\) followed by unit-step logarithmic
+  growth.
+
+For each word it attacked the greedy maximum, boundary band, two-valued
+coding, both exact \(m\)-bounds, the \(P\)-floor, block contribution to
+\(S\), memberwise height envelope, pd equality boundary, gap exclusion,
+actual rotation cylinders, schedule recovery, and the exclusion
+exponential/polynomial comparison. It used a suffix automaton to count every
+factor length \(K=1,\ldots,1024\) on each 50,000+-letter prefix. No
+schedule, factor/window, pd boundary, or injectivity counterexample was found.
+
+### Structurally disjoint reproduction leg
+
+**Author route:** incremental greedy-\(m\) walking, materialized substring
+sets at six selected \(K\)'s, and five rational-log rays.  
+**Verifier route:** doubling plus bisection for the exact greedy maximum, a
+suffix automaton for all \(K\leq1024\), seven schedules including arbitrary
+transition locations and a finite giant jump, and a direct residue-to-parity
+dictionary. These routes do not share the author's incremental-search,
+substring-set, or schedule-selection bug classes. There is no randomness:
+“seeds” below means the seven explicit exact schedules, not a pseudorandom
+seed.
+
+Rerun from the repository root:
+
+```sh
+.fractal/main.collatz.verify_fence_chain/tmp/venv/bin/python \
+  .fractal/main.collatz.verify_fence_chain/harness/lot1/verify_lot1.py
+```
+
+The full 151-line output was read at
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/lot1_reproduction.out`.
+Its verdict-determining printed summary is:
+
+```text
+PASS power certificates and generic combinatorial arithmetic -- difference=223K^2+219K-377 has value 65 at K=1 and then increases
+PASS independent residue-to-parity dictionary -- rows=[(1, 2), (2, 4), (3, 8), (4, 16), (5, 32), (6, 64), (7, 128), (8, 256), (9, 512), (10, 1024)]
+PASS boundary_ray_a=1/32_b=20: Pi inventory certificate -- unit_from=0 D0=21 far=[21, 21, 22, 24] reason=ceil((1/32)log2(i+2)) is unbounded
+PASS W-star_ray_a=1_b=20: Pi inventory certificate -- unit_from=0 D0=21 far=[41, 52, 84, 148] reason=ceil(log2(i+2)) is unbounded
+PASS ray_a=3/2_b=20: Pi inventory certificate -- unit_from=0 D0=22 far=[51, 68, 116, 212] reason=ceil((3/2)log2(i+2)) is unbounded
+PASS constant_then_late_growth: Pi inventory certificate -- unit_from=0 D0=21 far=[41, 53, 85, 149] reason=the post-512 ceil-log staircase is unbounded
+PASS irregular_transition_locations: Pi inventory certificate -- unit_from=0 D0=21 far=[40, 52, 84, 148] reason=threshold r is finite for every r and tends to infinity
+PASS near_flat_loglog_growth: Pi inventory certificate -- unit_from=0 D0=22 far=[25, 26, 27, 28] reason=floor(log2(floor(log2(i+4)))) is unbounded
+PASS allowed_finite_giant_jump: Pi inventory certificate -- unit_from=1 D0=21 far=[521, 532, 564, 628] reason=the tail 500+ceil(log2(i+2)) is unbounded
+PASS boundary_ray_a=1/32_b=20: independent finite-prefix factor hunt -- letters=50010 sam_states=74789 selected=[(8, 17), (16, 33), (32, 54), (64, 86), (128, 150), (256, 278), (512, 534), (1024, 1046)]
+PASS W-star_ray_a=1_b=20: independent finite-prefix factor hunt -- letters=50001 sam_states=99936 selected=[(8, 17), (16, 33), (32, 122), (64, 599), (128, 1639), (256, 3337), (512, 6059), (1024, 9763)]
+PASS ray_a=3/2_b=20: independent finite-prefix factor hunt -- letters=50006 sam_states=99919 selected=[(8, 17), (16, 33), (32, 108), (64, 724), (128, 2308), (256, 4738), (512, 8480), (1024, 14499)]
+PASS constant_then_late_growth: independent finite-prefix factor hunt -- letters=50009 sam_states=85443 selected=[(8, 17), (16, 33), (32, 132), (64, 630), (128, 1703), (256, 3375), (512, 5994), (1024, 10348)]
+PASS irregular_transition_locations: independent finite-prefix factor hunt -- letters=50027 sam_states=99965 selected=[(8, 17), (16, 33), (32, 132), (64, 622), (128, 1737), (256, 3359), (512, 6103), (1024, 10033)]
+PASS near_flat_loglog_growth: independent finite-prefix factor hunt -- letters=50051 sam_states=99793 selected=[(8, 17), (16, 33), (32, 79), (64, 253), (128, 593), (256, 1239), (512, 2087), (1024, 3623)]
+PASS allowed_finite_giant_jump: independent finite-prefix factor hunt -- letters=50886 sam_states=101706 selected=[(8, 17), (16, 33), (32, 73), (64, 150), (128, 278), (256, 534), (512, 1070), (1024, 4030)]
+PASS W-star first six blocks match letter-for-letter -- head=[(21, 7), (22, 9), (22, 8), (23, 9), (23, 9), (23, 9)]
+PASS continuum subfamily parameter injectivity
+checks_failed=0
+LOT1_MATHEMATICAL_ATTACK_VERDICT=refutation-failed
+```
+
+Every printed PASS in the full output is immediately followed by the exact
+kind of input that would make that leg fail. In particular, a raw
+tuple/suffix-automaton disagreement or any \(K\leq1024\) exceeding either
+quadratic bound fails the factor leg; a schedule descent, bad tail increment,
+or violated power-form logarithmic bound fails an inventory leg; and distinct
+parameter pairs without a separation witness fail injectivity. The harness
+uses integers and `Fraction` only. Its SHA-256 at filing is
+`7785f1472e64f60aa962e2345c74b0a1a6c40bdea75ced0c56e56d8a7c2bcaca`.
+
+### Frozen evidence rerun
+
+The frozen lead and evidence were extracted from the pin by the scoped archive
+recorded in Independence. The exact rerun was:
+
+```sh
+.fractal/main.collatz.verify_fence_chain/tmp/venv/bin/python \
+  .fractal/main.collatz.verify_fence_chain/tmp/frozen_lot1/pd_ladder/evidence/family_certificate.py \
+  .fractal/main.collatz.verify_fence_chain/tmp/execute/family_certificate.json
+```
+
+The command printed 102 PASS rows and ended:
+
+```text
+PASS sampled parameters produce distinct words
+PASS W-star head cross-pin -- [(21, 7), (22, 9), (22, 8), (23, 9), (23, 9), (23, 9)]
+
+checks=102 failures=0 output=.fractal/main.collatz.verify_fence_chain/tmp/execute/family_certificate.json
+```
+
+The JSON was then read, not inferred from the process code. It printed
+`result=PASS`, `checks=102`, `failures=[]`, `mutation_controls=16`, and
+`all_mutations_rejected=True`. Full stdout is
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/family_certificate.out`.
+An ordinary identity error, bad finite factor row, or non-firing internal
+mutation would print `FAIL`; the bounded schedule is the exhibited false input
+that does not.
+
+### Mutation teeth
+
+The verifier mutated copied source only. Exact rerun:
+
+```sh
+.fractal/main.collatz.verify_fence_chain/tmp/venv/bin/python \
+  .fractal/main.collatz.verify_fence_chain/harness/lot1/mutation_teeth.py \
+  --source \
+  .fractal/main.collatz.verify_fence_chain/tmp/frozen_lot1/pd_ladder/evidence/family_certificate.py \
+  --work .fractal/main.collatz.verify_fence_chain/tmp/execute/mutations
+```
+
+Printed output:
+
+```text
+PASS MUTATION boundary lower inequality >= replaced by >; replacement_count=1; returncode=1; first_failure=FAIL a=1/2,b=20: boundary band 1 <= P < 8/3 -- 1279 boundaries
+  failing input: this named copied-source mutation returning zero or printing no FAIL/exception
+PASS MUTATION generic quadratic constant 256 replaced by 32; replacement_count=1; returncode=1; first_failure=FAIL generic combinatorial count <= 256(K+1)^2
+  failing input: this named copied-source mutation returning zero or printing no FAIL/exception
+PASS MUTATION eventual unit-step inventory {0,1} replaced by {0}; replacement_count=1; returncode=1; first_failure=FAIL a=1/2,b=20: eventual unit-step threshold is exact -- I=0
+  failing input: this named copied-source mutation returning zero or printing no FAIL/exception
+PASS MUTATION pd boundary comparison <= replaced by <; replacement_count=1; returncode=1; first_failure=FAIL a=1/2,b=20: exact pd run criterion at every certified tail block -- 1277 blocks
+  failing input: this named copied-source mutation returning zero or printing no FAIL/exception
+REFUTATION SILENT MUTATION schedule formula capped at b+5; replacement_count=1; returncode=0; json_result=PASS; json_checks=102; printed_FAIL_count=0; D_head_tail=[[21, 25], [21, 25], [22, 25], [28, 30], [23, 25]]
+  failing input: a copied exact schedule_depth capped at b+5 still returning zero and reporting PASS for the driver's claimed unbounded-schedule and H1-divergence checks
+caught_mutations=4 silent_clause_mutations=1 audit_failures=0
+MUTATION_TEETH=refutation-confirmed
+LOT1_FROZEN_EVIDENCE_VERDICT=refuted-as-stated
+```
+
+Thus the ordinary mutation teeth fire, while the clause-directed mutation
+exhibits the missing tooth. Full output is
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/mutation_teeth.out`.
+Harness SHA-256:
+`a4c11170a9c3fa5c070b92723982754b8b86e9baa73d8de3a4f455e71c3e1eb8`.
+
+## Lot 1 — (e) Dependency check
+
+The sanctioned live read was:
+
+```sh
+git rev-parse main.collatz
+git show main.collatz:math/lemmas.md
+```
+
+It resolved the parent to
+`5b452fa9fb5e61463189df82519fdd0ab2ec0603`. The named rows, copied to
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/live_dependency_rows.out`,
+were:
+
+| row | live status | live tier | use in this lot |
+|---|---|---:|---|
+| L260 | proved | 2 | parity-word/residue bijection and one-step cylinder lift; the only surviving load-bearing external edge under the local-proof reading |
+| L261 | proved | 2 | shared shortcut-map convention/context; no theorem from L261 is consumed |
+| L527 | open | none | target and binding pd definition, not a truth premise |
+| L601 | proved | 0 | names \(\mathrm{DIV}^*\), \(H1\), \(\nu\), and the positional coordinates; its global L527/TIF* equivalence is not adjudicated or consumed |
+| L614 | proved | 0 | retained residual/boundary exhibit only, not a premise |
+
+No named row carried `standing: stale`.
+
+There are two dependency readings, and they must be separated.
+
+**Literal citation reading — fails (e).** The family exclusion says that the
+firing condition of the tier-0
+`height_complexity_collision` lead forces the key inequality, then identifies
+the step as an instance of the same-batch positional
+height-complexity fence. The former is only a stub pointing to another tier-0
+lead. The latter receives a whole-page **refuted-as-stated** verdict in this
+report. Under the verify charter's literal claim-edge and batch-internal rules,
+neither is an eligible tier-\(\geq1\) premise. On this reading the analytic
+family claim also fails dependency audit independently of its evidence defect.
+
+**Local proof-content reading — the mathematical core survives.** The only
+needed firing fragment can be derived directly from L260's tier-2
+prefix-residue bijection. Put \(P=p_w(K)\). Among positions
+\(0,\ldots,P\), two have the same length-\(K\) factor; L260 makes their orbit
+values congruent modulo \(2^K\). Pairwise distinctness gives
+\(2^K\leq|x_j-x_i|\), while positivity, monotonicity of \(\Phi\), and
+\(j\leq P\) give
+\[
+|x_j-x_i|\leq\max(x_i,x_j)-1\leq\Phi(P)-2.
+\]
+This is exactly \(2^K+2\leq\Phi(p_w(K))\). The cylinder equivalence is likewise
+re-derived locally: compatibility gives
+\(R_{N+1}\in\{R_N,R_N+2^N\}\), so boundedness is equivalent to eventual
+constancy and hence to a nonnegative integer realizer. On this reading L601
+supplies only well-defined notation, L527 is the target, and the proof edge is
+L260 at tier 2. This reading does not rescue the pinned evidence/reproducibility
+surface, so the lot verdict remains **refuted-as-stated**.
+
+The corrected cap law was checked against its pinned carrier
+`band_to_digit_transfer`, not remembered from the residual prose. Its exact
+scope is eventual finite localization: memberwise exponential lower bounds
+imply non-firing for every \(K\geq K_0(\gamma,h)\), leaving
+\(1\leq K<K_0\) unresolved. The family residual repeats precisely that scope;
+it does not assert every-\(K\) non-firing or transport finite-word cardinality
+to memberwise complexity.
+
+No novelty theorem is consumed. The family section makes no novelty claim,
+and this pass performed no literature adjudication beyond checking the pinned
+dependency chain.
+
+## Lot 1 — Independence
+
+The independent attack list was fixed before any grading surface was read at
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/attack_list.md`. The
+frozen lot contains no `audit.md`, so none was read. No `.fractal` directory
+other than this verifier's own directory was read, no subscription was
+created, no merge occurred, and every corpus/archive search was scoped to the
+two lot paths, their named dependencies, or `math/lemmas.md`.
+
+The four PREPARE isolation facts, copied from
+`.fractal/main.collatz.verify_fence_chain/tmp/execute/isolation_output.txt`,
+are:
+
+1. **Committed-clean / no merge.**
+
+   ```text
+   --- committed-clean/corpus fence ---
+   ?? .fractal/main.collatz.verify_fence_chain/plans/2026-07-31T06:01:39.922Z-84.2-lot1_schedule_family_verdict.md
+   --- merge head ---
+   MERGE_HEAD absent
+   --- merge commits after base ---
+   ```
+
+   The only initial status entry was this node's own current plan. There was
+   no tracked corpus diff, `MERGE_HEAD`, or merge commit above the base.
+
+2. **Merge-base unchanged.**
+
+   ```text
+   --- merge-base ---
+   e6870cdc2986eeecde8f1314de3e7c2674313b85
+   ```
+
+   The node's sole commit above that base was its prior lot-2 report commit;
+   no parent bytes entered the blind branch.
+
+3. **Pinned commit resolves.**
+
+   ```text
+   --- governing pin ---
+   e6870cdc2986eeecde8f1314de3e7c2674313b85
+   ```
+
+4. **Artifact read by archive from the pin.**
+
+   ```text
+   --- archive listing from governing pin ---
+   math/lemmas.md
+   math/spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/_index.md
+   math/spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/_index.md
+   math/spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/family_certificate.py
+   math/spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index.md
+   math/spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index.md
+   math/spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index.md
+   ```
+
+   The complete archive listing, including the evidence and dependency
+   members, is in the cited isolation artifact. The extraction was from
+   `e6870cdc...`, never a working tree.
+
+The subscription probe printed:
+
+```text
+sub_id,node,target,channel,created_at
+```
+
+so there were zero subscriptions. The mandated radio-first check printed
+`0 unread (1 total; --all shows everything)` and an empty unread JSON list.
+The sole historical commissioner message had already been disclosed in the
+lot-2 section: it resolved the governing freeze only and contained no author
+argument, sibling verdict, or attack narrative. The inbox otherwise remained
+sealed.
+
 ## Cross-lot composition
 
-The verification ordering is lot 2 before lot 1. As pinned, lot 1's family
-section is supposed to provide, for every eligible schedule \(D\), a word
-\(W(D)\) with:
+The batch order is lot 2 before lot 1 because the family section identifies
+its exclusion as an instance of the positional height-complexity fence. The
+exact interface supplied by the family proof, for each \(D\in\Pi\), is:
 
 \[
 \mathrm{DIV}^*(W(D)),\qquad H1(W(D)),\qquad
-H^*_{W(D)}(n)=O(n^{A\lambda+1}),\qquad
-p_{W(D)}(K)\leq256(K+1)^2.
+H^*_{W(D)}(n)=O_D(n^{A\lambda+1}),\qquad
+p_{W(D)}(K)\leq256(K+1)^2=2^{o(K)}.
 \]
 
-Polynomial complexity is \(2^{o(K)}\), so those four outputs match lot 2's
-Corollary 3 interface and would yield no nonnegative realizer. The kill step
-does not consume D′'s false \(E\to\mathrm{DIV}^*\) consequence, the strict
-\(5/3\) gloss, the least-\(q\) table, or the \(19/10\) section. Thus the
-specific Corollary-3 interface survived this pass, but the whole lot-2 page
-cannot be promoted as pinned. Lot 1's four family outputs and their
-uniformity remain unadjudicated until its own later pass; nothing here
-prejudges them.
+Those are precisely the hypotheses of lot 2's Corollary 3 exclusion
+interface, so that fragment would conclude that \(W(D)\) has no nonnegative
+realizer. The family proof does **not** consume lot 2's false
+\(E_w(N)\to\infty\Rightarrow\mathrm{DIV}^*(w)\) sentence, its false strict
+\(5/3\) gloss, its nonminimal \(q\)-table, the \(19/10\) floor, or the
+corrected cap law as a positive firing theorem. Its residual consumes only the
+cap law's surviving eventual-finite-localization wording.
 
-## Lot 1 — pending
-
-The schedule-family lot is pending the next dependency-ordered iteration.
-This report records only its pinned interface to lot 2 and makes no lot-1
-verdict.
+Both whole pinned lots are **refuted-as-stated**, for different reasons:
+lot 2 has mathematical and reproducibility counterexamples; lot 1 has the
+bounded-schedule evidence counterexample and missing proof pointer. At the
+fragment level, the positional height-complexity exclusion and all four
+family outputs survived independent mathematical attack. Under literal
+batch-dependency grading, however, a surviving fragment of a refuted page is
+not a passing whole-claim edge. Under the local-proof reading, the same
+interface is re-derived from L260 and does not consume the failed lot-2
+surfaces. This report records that interface and the two readings; it does not
+promote either pinned lot.

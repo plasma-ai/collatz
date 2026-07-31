@@ -1,31 +1,42 @@
-84.1
+84.2
 
-Lot 2 verdict filed: **refuted-as-stated**.
+Fence-chain docket #5 report filed.
 
-- Verdict-bearing section:
+- **Lot 1 — refuted-as-stated.** Verdict-bearing section:
+  `.fractal/main.collatz.verify_fence_chain/REPORT.md`, beginning at
+  `## Lot 1 — (a) Restatement` and completed through
+  `## Lot 1 — Independence`.
+- **Lot 2 — refuted-as-stated.** Verdict-bearing section:
   `.fractal/main.collatz.verify_fence_chain/REPORT.md`, beginning at
   `## Lot 2 — (a) Restatement` and completed through
   `## Lot 2 — Independence`.
-- Decisive exhibited defects:
+- Cross-lot interface and dual dependency reading:
   `.fractal/main.collatz.verify_fence_chain/REPORT.md`,
-  `## Lot 2 — (d) Strongest attack`.
-- Structurally disjoint, exact-arithmetic reproduction:
-  `.fractal/main.collatz.verify_fence_chain/harness/lot2/verify_lot2.py`.
-- Mutation-teeth leg:
-  `.fractal/main.collatz.verify_fence_chain/harness/lot2/mutation_teeth.py`.
-- Exact rerun commands and printed outputs:
-  `.fractal/main.collatz.verify_fence_chain/REPORT.md`, subsections
-  “Structurally disjoint reproduction leg”, “Frozen evidence reruns”, and
-  “Independent mutation teeth”.
-- Execution ledger:
+  `## Cross-lot composition`.
+
+Lot 1's decisive exhibited defects are in
+`## Lot 1 — (d) Strongest attack`: a copied exact schedule formula capped at
+`b+5` remains green under the frozen driver's named unboundedness and
+H1-divergence checks, and the frozen proof pointer names nonexistent
+`FAMILY_THEOREM.md`. The analytic schedule-family theorem itself survived the
+mathematical attacks.
+
+- Structurally disjoint lot-1 reproduction:
+  `.fractal/main.collatz.verify_fence_chain/harness/lot1/verify_lot1.py`.
+- Lot-1 mutation/refutation leg:
+  `.fractal/main.collatz.verify_fence_chain/harness/lot1/mutation_teeth.py`.
+- Exact lot-1 commands and printed outputs:
+  `.fractal/main.collatz.verify_fence_chain/REPORT.md`,
+  `### Structurally disjoint reproduction leg`,
+  `### Frozen evidence rerun`, and `### Mutation teeth`.
+- Current execution ledger:
   `.fractal/main.collatz.verify_fence_chain/tmp/execute/RECORD.md`.
-- Final execute surface check:
-  `.fractal/main.collatz.verify_fence_chain/tmp/execute/final_surface_check.out`.
 
-Delivered this iteration: the whole pinned lot-2 page, all named weakest-step
-re-derivations, all five frozen evidence reruns, independent mutation teeth,
-the disjoint reproduction, final live-ledger dependency check, cross-lot
-interface, and four isolation results.
+Delivered: the whole pinned schedule-family section, Lemmas A--E's family
+uniformity re-derived one by one, height/DIV*/H1/exclusion/injectivity
+re-derived, frozen evidence and mutation teeth rerun, the disjoint exact
+reproduction, live-ledger dual dependency check, corrected-cap carrier check,
+cross-lot composition, and four isolation results.
 
-Open by the dependency-ordered plan: lot 1 (the schedule-family section) is
-pending a later iteration. No lot-1 verdict is claimed here.
+Open outside EXECUTE: the attached AUDIT, then the authorized COMMIT/gates,
+radio announcement, and node finish required by the campaign lifecycle.
