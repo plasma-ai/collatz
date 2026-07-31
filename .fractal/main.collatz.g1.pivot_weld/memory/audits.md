@@ -52,3 +52,44 @@ Model stamp (this session's own identity): Claude Fable 5
   ```
   { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.pivot_weld/.fractal/main.collatz.g1.pivot_weld/memory" ":(exclude).fractal/main.collatz.g1.pivot_weld"; git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.pivot_weld/.fractal/main.collatz.g1.pivot_weld/memory" ":(exclude).fractal/main.collatz.g1.pivot_weld" | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 72.3
+
+Model stamp (this session's own identity): Claude Fable 5
+(`claude-fable-5`), Claude Code, REVIEW seat.
+
+- Timestamp: 2026-07-31T07:52:59Z (`date -u`)
+- Iteration: 72.3
+- Central claim: the V ≤ 25 frontier — n25 = 1023186548584017913 (60
+  bits) has ≥ 2 post-tape compliant pd anchors at every V ∈ 1..25
+  (post-tape pair (60,10,28), (71,10,28)), with V = 26 first unresolved
+  (n25's earlier pd anchor (33,25,26) terminates the compliant prefix
+  at V = 26 before any post-tape anchor) — plus THEOREM K-path/K-count
+  (candidate proofs) and CONVERGE's lead finding (width identity +
+  freeze theorem: the guarded rooted reverse tree at the n25 root
+  freezes from depth 68; K-count unsatisfiable at that root).
+- Verdict: **SURVIVED** — not refuted by this pass. Fresh refutation
+  attempt `tmp/review/rv_frontier.py`, my own fourth implementation
+  from the definitions only (D3 by the DIRECT attained-max formula,
+  never the shared backward recursion; own anchor/prefix logic),
+  judged on printed output produced now: prefix at V = 25 is exactly
+  [(33,25,26), (60,10,28), (71,10,28)] with the two post-tape anchors;
+  prefix at V = 26 empty; monotonicity sweep over V ∈ 1..25 has empty
+  failure list; n24 at V = 24 reproduces (56,9,25), (66,9,25).
+  RV-FRONTIER: PASS, exit 0, 0.13 s. The freeze theorem's most
+  load-bearing argued step (pd-ness of every new odd node in the frozen
+  regime: D3(q) = max(3d(q), 3d(x)−2) = 3d(q) both parity cases, and
+  clearance inherited 0) re-derived by hand — sound given hypotheses
+  measured at m0 = 68. Stamps: all three records carry 72.3;
+  CONVERGE stamp claude-opus-5 and RESOLVE stamp claude-fable-5 match
+  the deployed step pins. ATTACK activity row: completed, exit 0,
+  $18.08. Three prior independent reproductions (ATTACK, CONVERGE,
+  RESOLVE) agree with mine.
+
+### Fingerprint addendum (72.3)
+
+- Token: `d3c664474b4abf14b012e391860dbc5c465bed00`
+- Command (run from worktree root, NODE_DIR=.fractal/main.collatz.g1.pivot_weld/x so ${NODE_DIR%/*} excludes the node tree):
+  ```
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.pivot_weld/.fractal/main.collatz.g1.pivot_weld/memory" ":(exclude).fractal/main.collatz.g1.pivot_weld"; git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.pivot_weld/.fractal/main.collatz.g1.pivot_weld/memory" ":(exclude).fractal/main.collatz.g1.pivot_weld" | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

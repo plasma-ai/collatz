@@ -27,7 +27,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-07-31T02:24:18Z
+updated: 2026-07-31T08:31:05Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence
@@ -98,8 +98,11 @@ is a self-contained stdlib exact-integer checker for the 3-power twist:
 the conductor congruence at every rung, the 3-TWIST form reproducing
 every guarded carry with no period-deep offset (shifts 0/+5/+27/+46),
 ladder-exponent shift bounds, and the two presentations agreeing at the
-telescope cell (450 = 450). 4 named checks; prints CHECKS/FAILURES and
-RESULT PASS, exit 0 = green.
+telescope cell (450 = 450). 5 named checks -- N2(i), N2(i-b),
+N2(ii), N2(iii), and N2(iv); prints CHECKS/FAILURES and RESULT PASS,
+exit 0 = green.
+
+[[g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/verify/_index|verify/]]: Preserved disjoint verifier legs and candidate package verdicts for TRANSPORT2 and DRIFT2.
 
 ***
 
@@ -346,7 +349,7 @@ cross-check, not a re-run.
 
 ## The drifted-family and 3-twist legs
 
-`drifted_transport.py` (20 checks) and `three_twist.py` (4 checks) are
+`drifted_transport.py` (20 checks) and `three_twist.py` (5 checks) are
 independent implementations written from the displayed definitions —
 the ladder spine re-derived by an exact Stern–Brocot walk, fan modes
 tested directly on u − r and u + r rather than by determinant

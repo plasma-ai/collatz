@@ -44,7 +44,9 @@ exit, or a check count below the recorded floor makes this driver exit nonzero.
 Deterministic, stdlib only; every load-bearing comparison is exact (floats
 appear only in report strings and two wide-margin sanity guards in
 new_work.py). Mutation scratch copies go to a system temp directory, never
-under this tree. Full run is the default, well under a minute.
+under this tree. Full run is the default and executes all nine
+checkers; it may take several minutes depending on the environment. No
+environment-independent runtime ceiling is asserted.
 
 Usage:  main.py [output_dir]
 """
