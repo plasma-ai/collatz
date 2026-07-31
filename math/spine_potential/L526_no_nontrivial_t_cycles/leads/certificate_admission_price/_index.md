@@ -130,7 +130,7 @@ signed-state count itself grows along the ladder — 57 at (7, 5), 563 at (9, 5)
 where the z-states number 299, not the diagonal law's 46 — so |S| and the
 price grow polynomially fast in the cell data; no superpolynomial claim
 is made.) The
-[[spine_potential/L526_no_nontrivial_t_cycles/leads/mixed_exponent_prime_frontier/_index|mixed-exponent
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index|mixed-exponent
 prime frontier]] records that no published theorem forces D_r's largest
 prime factor to keep pace; this lead supplies the exact size it would
 have to reach, cell by cell.
