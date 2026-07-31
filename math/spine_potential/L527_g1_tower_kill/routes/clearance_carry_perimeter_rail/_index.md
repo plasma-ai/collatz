@@ -31,7 +31,7 @@ trailing-ones/floor-height ratios on the L614 deep ray.
 **Naming.** Filed by the scout under the obstruction record's own name
 and renamed at the ladder owner's pen (one slug per ladder). Distinct
 from that record,
-[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|leads/clearance_carry_digit_correlation]]:
+[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/_index|leads/clearance_carry_transport_obstruction]]:
 that page is the settled record of the exact lift-aware transport —
 THEOREM U on the enemy class, no new exclusion — which this route
 consumes and must never re-derive; this page is the attack route on
@@ -207,6 +207,6 @@ priced (the standing fence-shape law on
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]),
 and it must not re-derive the settled transport of the same-named
 obstruction record
-([[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|leads/clearance_carry_digit_correlation]])
+([[spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/_index|leads/clearance_carry_transport_obstruction]])
 — on the enemy class the anchor-to-anchor transport IS THEOREM U and
 carries no new exclusion.

@@ -19,18 +19,19 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T12:46:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/evidence/_index|evidence/]]: The div-by-2 edit-profile probe behind the gate's dichotomy verdict:
-base-3/2 words computed by the EVG25 convention (append-1 law
-verified on odd controls), edit profiles of the halving action across
-size bands and orbit positions -- global edits, empty common
-suffixes.
+[[spine_potential/L527_g1_tower_kill/routes/afs_tape_dichotomy/evidence/_index|evidence/]]: The div-by-2 probes behind the gate's state: the edit-profile probe
+(base-3/2 words by the EVG25 convention, append-1 law verified on
+odd controls; global edits, empty common suffixes) and the
+five-state rational halving relation (carry closure {0,1,2},
+transition tables, exact replay on the same corpus) that meets the
+wall branch's reopening condition at probe level.
 
 ***
 

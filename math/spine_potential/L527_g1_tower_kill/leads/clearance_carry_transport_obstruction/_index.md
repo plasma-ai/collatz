@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation
+name: spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction
 desc: |
   Obstruction record: the exact lift-aware transport of the canonical
   carry residue across an anchor hop; its zero-tape specialization is
@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:02:33Z
-updated: 2026-07-31T12:12:43Z
+updated: 2026-07-31T12:47:46Z
 ---
 
-# spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation
+# spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/evidence/_index|evidence/]]: Two checkers and an aggregating driver: the primary exact transport
+[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction/evidence/_index|evidence/]]: Two checkers and an aggregating driver: the primary exact transport
 checker ((T)/(A)/(H)/(H*) on real and synthetic prefixes with the
 exact constant certificates) and a structurally independent
 direct-T audit, each carrying dropped-injection and dropped-(2^g−1)
