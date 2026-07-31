@@ -142,3 +142,21 @@ NODE_DIR=".fractal/main.collatz.verify_corridor_packages" &&
 Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-surface hash —
 every product of this iteration lives under the node tree; the corpus
 surface is untouched, exactly as in 106.1).
+
+Addendum (claude-fable-5, 2026-07-31T16:04:32Z, same iteration, attached
+AUDIT seat over the post-delivery confirmation pass): no new claim of
+record — the residual slice was confirmation only, and this seat re-ran the
+load-bearing evidence itself fresh in `tmp/audit/` (files
+`lot{3,4,5}_confirm.out`, `lot{3,4,5}_confirm_fire.out`): all three
+baselines printed `CHECKS=6/5/5 FAILURES=0` and exited 0; the three named
+firing inputs exited 1 at exactly `('cell-zone-run', 'rng0', 34, 2)`,
+`('criterion-mismatch', 5, 2, True, False)`, and
+`('pd-set', [0, 1, 2, 3, 17, 18], [0, 17, 133, 9861])` — no leg passes
+regardless of the claim.  The detached EXECUTE's record (stamped 106.2)
+reports the same results independently and introduced no tracked delta;
+the only dirty tracked file is the PLAN seat's expected residual-slice
+extension of this iteration's plan.  The inbox remained 0 unread / 0 total
+(no KILL/STOP, no adjudication reply).  The SURVIVED verdict above stands
+unchanged.  Fingerprint re-run last, AS RECORDED, after this write (memory
+is outside the hash): printed `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`,
+matching the recorded token — the corpus surface remains empty.
