@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T05:06:27Z
+updated: 2026-07-31T06:54:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -362,8 +362,10 @@ Archimedean convergence of the Bernstein series whose 2-adic limit
 IS nu(w); nonvacuous inside DIV*-and-H1 (an exact aperiodic
 critical pair), yet the narrowed class realizes every prefix --
 every finite-rung census stays uniform: washout, not vacuity. The
-residual target is equivalent to L527; the comparison is
-Diophantine-free at both places. Tier 0.
+residual target is equivalent to L527; the natural-partial-sum
+and levelwise-cylinder comparisons are sterile at their stated
+scopes, while the general approximation-quality route is open
+(sparse Liouville witness on the page). Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary/]]: The exact tape-bit dictionary: a new inverse-cylinder bit is
 written exactly when the demanded parity disagrees with the read
