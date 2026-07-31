@@ -1,3 +1,0 @@
-LEMMA D: 1092 legal branch slopes, 0 with denominator not dividing p**e; 336464 compositions, 0 with a non-p-power denominator
-FAIL: 480 masking rows; failures=360; one-digit-shallower splits=437; slope-collision forced on every row=True; injected_fault=True
-first failure: m=2 L=2 pinned=True Q=1 C=1: split at step 1
