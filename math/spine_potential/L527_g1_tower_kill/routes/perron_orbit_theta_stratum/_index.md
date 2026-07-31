@@ -1,0 +1,144 @@
+---
+name: spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum
+desc: |
+  Several-variable Mahler carrier for a genuinely non-quasi-affine
+  stratum of the collapse complement: block schedules whose exponent
+  streams ride orbits of a primitive integer matrix (Perron
+  schedules, dimension >= 3, 1 < rho < lambda*density) collapse onto
+  regular singular T-Mahler systems whose Adamczewski-Faverjon
+  admissibility condition IS DIV*; the archimedean value theory is
+  printed, and the single missing leg for TIF* on the stratum is a
+  2-adic transposition of the analytic lemma chain. Carries the
+  strata map of the collapse complement and the exact truncation
+  boundary law. Lead language throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T15:40:00Z
+updated: 2026-07-31T15:26:45Z
+---
+
+# spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum
+
+[[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum/evidence/_index|evidence/]]: Exact-integer witness driver for the x^5 = x + 1 Perron schedule:
+the per-one seed series equals the block telescope modulo 2^2048,
+anchor scores strictly decrease, clearances positive and growing;
+stdlib only, exit 0 = green.
+
+***
+
+**Status: open. Tier 0 — a designed import with candidate checks on
+their own chain. Consumed at live tiers:
+[[g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0 — the
+telescope), the tape form (proved, tier 0 — L687's iff on the ledger),
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1 — H1
+membership via (E));
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]]
+(cite-only) is the boundary this route extends.**
+
+## The stratum and the carrier
+
+Let `S` be an n×n primitive non-negative integer matrix (n ≥ 3),
+`v₀ ∈ Z₊ⁿ`, `v_{k+1} = S v_k`. The orbit theta `F(z) = Σ_k z^{v_k}`
+satisfies exactly `F(Tz) = F(z) − z^{v₀}` with `T = Sᵗ` — the pair
+`(1, F)` solves a rank-2 REGULAR SINGULAR T-Mahler system with
+`A(0) = I` (the n-dimensional sibling of Fredholm's
+`f(z^d) = f(z) − z`). A block schedule whose joint exponent stream
+`(N_k, W_k)` embeds in one S-orbit (a PERRON schedule, ratio
+`ρ = ρ(S)`) collapses L601's telescope, after the same Mersenne split
+the reach boundary uses, onto two orbit-theta values:
+`−ν = 1 + F₁(α) − F₂(α)`, `α` the {2,3}-unit point with 2 in the
+N-slot and 1/3 in the W-slot. The +1's sites survive intact: the
+telescope constant −1; the Mersenne carry as the DIFFERENCE of the two
+orbit streams; the q-inhomogeneity as the inhomogeneous monomial
+`−z^{v₀}`.
+
+## The hypothesis check (the load-bearing computation)
+
+Against Adamczewski–Faverjon's regular singular lifting theory
+(arXiv:1809.04823; Theorem 2.1/Corollary 2.2, Definitions 1.1/1.2/3.1/
+3.3 transcribed on the survey record): admissibility condition (b) —
+all coordinates of `T^k α → 0` geometrically — holds iff the
+schedule's ones-density exceeds `1/λ`, i.e. **AF-admissibility at the
+archimedean place IS the DIV\* condition**; class M is satisfiable by
+design (irreducible non-cyclotomic characteristic polynomial +
+primitivity), T-independence is designable (irreducibility of powers
+against the {2,3}-unit annihilator lattice), and regularity is free
+(unipotent polynomial `A(z)`). AF Corollary 2.2 then delivers
+archimedean linear independence of `1, F₁(α), F₂(α)` — true and
+unusable alone: realization constrains only the 2-ADIC value, and the
+archimedean form is bounded away from 0 on integer-realized words (the
+Borel–Dwork conclusion-type failure in a new costume).
+
+## The import (the route's rung)
+
+**2-adic AF lifting for regular singular systems**: Theorem
+2.1/Corollary 2.2 over C₂ — convergence on the 2-adic polydisc,
+condition (b) in `|·|₂`. The arithmetic legs (heights, Siegel lemma,
+T-independence, the Masser/Corvaja–Zannier vanishing theorems) are
+place-free or algebraic; the analytic leg has the standard C₂
+maximum-principle analogue; precedents: Adams (Amer. J. Math. 88
+(1966), the one-variable p-adic Mahler method) and BDGP's p-adic run.
+2-adic bonus: condition (b) at v = 2 reads `|α^{v_k}|₂ = 2^{−N_k} → 0`
+— free for every schedule — and the Mahler method's geometric gain
+carries no height-split window (the corridor's γ-disease is a
+quadratic-exponent disease; the Perron stratum is not quadratic).
+Landing gives TIF* (through L601 and the tape form) on every Perron
+schedule in the band — the first beyond-quasi-affine stratum carried
+by printed-method mathematics.
+
+Obligations, priced and never assumed: (i) the transposition audit —
+list the analytic-leg lemmas against the C₂ maximum principle; draft
+the transposed chain or name the first genuinely failing lemma;
+(ii) functional linear independence of `1, F₁, F₂` over `Q̄(z)`
+(elementary exponent-set argument, owed); (iii) per-family DIV\* and
+H1 membership in the TENDING form via L577(E) — the reach card's
+membership currency, re-proved off-class per family.
+
+## The witness
+
+`x⁵ = x + 1` (irreducible, Perron ρ = 1.16721…, no root-of-unity
+factors), `W = (30,35,41,48,56)`, `N = (40,47,55,64,75)`: depths
+5, 6, 7, 8, 9, 11, … increasing, gaps increasing, density
+→ 0.747 > log₃2, and the elementary-Liouville margins tend to −∞ —
+genuinely past the truncation boundary below. Machine record
+(evidence): the per-one seed series equals the exact block telescope
+modulo `2^2048` over 27 recurrence blocks; every generated anchor
+score strictly decreases (each anchor pd); clearances positive and
+growing 14 → 675.
+
+## The truncation boundary and the strata map
+
+Raw p-adic Liouville truncation kills iff `ρ > λ·dens` — NOT
+`ρ > λ`; the golden-ratio near-miss (`φ = 1.6180 > λ = 1.58496`)
+makes every 2×2-orbit schedule truncation-free, so the genuine band
+opens at dimension 3 (plastic 1.3247 and supergolden 1.4656 sit below
+λ); one-variable Mahler (`T = (d)`, `d ≥ 2`) is entirely
+truncation-dead — several variables is the only Mahler regime that
+reaches anything new.
+
+The collapse complement fragments (the route's frame): S0 eventually
+quasi-affine (the reach boundary's measured cell); S1 super-geometric
+(free — elementary truncation); S2 Perron (this route — one import
+from TIF*); S3 Sturmian/Hecke–Mahler (VACUOUS against H1: Sturmian
+exponent graphs have bounded runs, and H1 forces unbounded runs — a
+one-line closure of the only printed linear-growth Mahler shelf);
+S4 sector-quadratic value streams (identity-only: the census's
+Hickerson–Mortenson entry); S5 polynomial super-affine and S6 generic
+(the desert — no printed instrument at any place; the
+ν(w)-integrality mechanisms alone read them). The Perron stratum is
+countable and measure-zero: reach extension, never the kill —
+consistent with the chart's terminal form.
+
+## Fences / lens
+
+TENDING horn only — the per-family H1 proofs ride L577(E)'s tending
+criterion and are priced in obligation (iii), never assumed.
+Ghost-immune: a ν(w)-integrality consumer through L601 and the tape
+form. Independence from the map of record's gaps (g1, g2) stated:
+perimeter completion of the reach boundary, the same service class as
+the fiber currency, composing with it and substituting for nothing.
+Construction data `(S, v₀, initials)` explicit — the chart's design
+law is satisfied by construction.

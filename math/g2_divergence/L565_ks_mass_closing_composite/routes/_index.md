@@ -8,12 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-31T15:47:06Z
+updated: 2026-07-31T18:40:17Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes
 
 [[g2_divergence/L565_ks_mass_closing_composite/_index|..]]
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/_index|carry_flatness_instrument/]]: Route: prove (DECAY) via flatness of the Lemma-T carry ensemble — k-fold energy/depth-collision non-concentration at scale 2^j through L568(1)'s zero-run dictionary; one finite counting theorem (k = 21 suffices), with exact small-scale probes and a decisive failure mode.
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/_index|plus_side_linear_cone_occupancy/]]:
 Open route: an in-strip plus-side ride is pinched into an exact linear value
@@ -38,6 +40,8 @@ so the corridor restriction is census-undecidable; leg (i)
 (weighted summation of L341(iii)) is GRAVED by theorem-grade
 horizon/saturation bricks; the live residue is (DECAY) — the
 exit-side confinement estimate.
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/within_budget_transfer/_index|within_budget_transfer/]]: Route: the within-budget confined-walk bound — Terras partition exactness up to the digit budget plus a supermartingale tilt gives an unconditional class bound closing the exit-side census pose at its stated j^-4 target; g-constant, so the weighted leg stays open.
 
 ***
 

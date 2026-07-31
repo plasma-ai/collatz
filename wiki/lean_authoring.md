@@ -278,3 +278,12 @@ inside them honest.
   fix the clustered mechanical errors (def-unfold, Fin literals, omega
   nonlinearity, pin renames); factor analytic cores into small `have`s with
   explicit positivity facts — those compile essentially first-try.
+- **The manifest's `statementSha` is BLIND inside named parts**: the audit
+  fingerprints `ppExpr` of the `statement` body without delta-unfolding, so for
+  the named-parts shape (`statement := partA ∧ partB ∧ ...`) the digest renders
+  only the part names and is invariant under ANY edit inside a part — a
+  part-body edit ships a byte-identical manifest (executed evidence: a
+  one-conjunct `partB` repair left the whole emitted `Manifest.json` unchanged).
+  Never cite manifest identity as statement-fidelity evidence for a named-parts
+  claim; the Fidelity pins and hand-transcription probes are the actual defence.
+  Repair pending at the audit machinery's pen (root-owned `lean/Audit/`).

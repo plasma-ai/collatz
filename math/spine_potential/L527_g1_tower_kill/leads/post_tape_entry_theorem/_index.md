@@ -272,6 +272,13 @@ carries the closure this buys.
   collapse recorded there: CG(V) ⟺ threshold clause), and the
   quantifier's finite slices are realizable link-by-link except at
   exactly one place.
+- The source-to-entry composition, including the THEOREM-W-compatible
+  mod-27 transport and the exact open whole-history selection interface,
+  is recorded on
+  [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system]]'s
+  **COMPOSE C1** section.  That conditional composition consumes L600
+  THEOREM 1/2, LEMMA C, and the CLEARANCE FENCE at tier 0; their
+  verification debt is load-bearing there.
 - The k = 2 frontier of record lives on
   [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
   (the complete finite certificate, the demand laws, the exhaustive

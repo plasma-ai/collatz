@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-07-31T14:17:28Z
+updated: 2026-07-31T18:32:44Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence
@@ -28,6 +28,8 @@ directories.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/receiver_dichotomy_probe.py|receiver_dichotomy_probe.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/thick_phase_length.py|thick_phase_length.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/verify/_index|verify/]]: Preserved Wave 5 disjoint verifier and candidate DICHOTOMY verdict.
 
 ***
 
@@ -66,11 +68,12 @@ PGL2(Z[1/2])) while the right/lattice cosets differ, and verifies the
 shadow-increment identity exactly (6881 checks; success ends
 `RESULT LEFT_RIGHT_SEPARATION_PASS`).
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/thick_phase_length.py|thick_phase_length.py]]: measures the last
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/thick_phase_length.py|thick_phase_length.py]]: finite demonstration of the last
 time with m^R >= 1/2 — exact sup-norm lambda_1, squared rational
-comparisons — on seven seeds spanning three decades of n, against the
-strict O(log n) bound of receiver_dichotomy (7 checks; success ends
-`RESULT THICK_PHASE_IS_O_LOG_N`).
+comparisons — on seven terminating seeds. Its seven checks certify only
+that each displayed thick time precedes termination; they do not test a
+uniform asymptotic bound and say nothing about a divergent orbit. Success
+ends `RESULT THICK_PHASE_DEMONSTRATION_ONLY`.
 
 Run each from the repository root with `python3 <path>`; all are
 stdlib-only and exact (integers and `fractions.Fraction`; floats only in
