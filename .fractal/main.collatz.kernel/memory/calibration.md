@@ -11,6 +11,32 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.2 (L581-PI lift + L582 triple landing)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $2.28 | detached |
+| SYNC | ~$0.7 | $0.49 | |
+| PLAN | ~$8 | $4.58 | deeper ground reads than 70.1 |
+| ATTACK | ~$35 (2h cap) | $14.51 (50.6m) | codex gpt-5.6-sol; full 938-line hypothesis-form lift |
+| CONVERGE | ~$15 | $14.66 (36.5m) | re-gate + walk + TWO new kernel modules (Clause326iii, GlobalCap) + L393 feasibility read — construction folded in at ~1× |
+| RESOLVE | ~$8 | ≈$7 | adjudication + measured L393(b) exp-bound probe |
+| REVIEW | ~$18 | ≈$11 at write time | audit probe + BOTH landings (L581-PI modules + L582 triple/pin) + battery + fold |
+| MANAGE + COMMIT | $5 + $5 | pending | |
+
+**Base rates, updated:**
+
+- Forced-conditional (hypothesis-form) lift ≈ **$45 own-thread
+  end-to-end** at ~0.4× priced ATTACK — statement design did NOT run
+  hot; the section-4 binding defaults (hypothesis at the card's
+  fence-sentence altitude, bridges proved inline) are what kept it
+  cheap. Price L393(a)+(b) ATTACK at ~$20–30, own-thread, no leaf.
+- Landing a staged triple under the pin grant ≈ **$3–5 of REVIEW time**
+  (copy + one-line edit + ledger + one build/audit cycle + battery).
+- Spawn ledger: l683 $200 committed; leaf reports $32.79 spent at its
+  dossier verdict — the wall verdict cost ~$35, not $200; unspent
+  tranche returns at wind-down.
+
 ## 70.1 (L582 lift, first iteration)
 
 | line item | priced | actual | note |

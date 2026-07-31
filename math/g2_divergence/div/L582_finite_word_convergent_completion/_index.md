@@ -36,6 +36,7 @@ statement: |
   coordinates; the bijection step cites L260(T1), tier 2]
 status: proved
 tier: 1
+lean: Collatz.L582.claim
 depends_on:
   - L260
 created: 2026-07-29T21:15:00Z

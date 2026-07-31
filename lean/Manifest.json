@@ -27,8 +27,14 @@
   "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Fidelity",
   "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Proof",
   "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Statement",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.Clause326iii",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.Content",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCap",
   "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Content",
   "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.D3Bridge",
+  "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Fidelity",
+  "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Proof",
+  "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Statement",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Fidelity",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Proof",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Statement",
@@ -151,7 +157,9 @@
   "Collatz.L526.statement",
   "Collatz.L527.statement",
   "Collatz.L528.statement",
-  "Collatz.L529.statement"],
+  "Collatz.L529.statement",
+  "Collatz.L582.statement",
+  "Collatz.L582.claim"],
  "claims":
  [{"statement":
    {"sha256": "1f1213eaf5c938803169bae131978522d62b5b044c747aa21d90566ba8c89512",
@@ -416,4 +424,15 @@
    "id": "L529",
    "depends": [],
    "decls": [{"role": "statement", "name": "Collatz.L529.statement"}],
-   "axioms": ["propext", "Quot.sound"]}]}
+   "axioms": ["propext", "Quot.sound"]},
+  {"statement":
+   {"sha256": "94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b",
+    "pretty":
+    "Collatz.L582.partI ∧ Collatz.L582.partII ∧ Collatz.L582.partIII ∧ Collatz.L582.partIV"},
+   "module": "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Statement",
+   "id": "L582",
+   "depends": ["L260"],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L582.statement"},
+    {"role": "claim", "name": "Collatz.L582.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]}]}
