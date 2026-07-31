@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T00:26:36Z
+updated: 2026-07-31T00:38:28Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -26,6 +26,15 @@ a.e./all crossing device. All three battery steps are probed and
 survived (machine evidence); step (ii)'s domination is termwise given
 the envelope, so the route stands or falls on the clock-coupling/
 summability residual alone.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map/]]: Open end-to-end map: L528 in the band coordinate. Held prefix at
+tier 1 (L315; PF-H2-minus on L683 + L325(e)); the anchor-height
+dictionary makes the band parameter c a height coordinate, so a
+five-cell partition of anchor words partitions residual orbits.
+Cell A dies on FLOOR (every grammar); cell B (1 < c < c_*) on the
+entropy pinch behind one audit gap; face C carries three named
+arms with the transfer arm the edge-supplier; cells D/E carry
+structured gaps with owners. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch/]]: Route: two candidate compositions on the band-locked corner subface.
 (I) A gap-one depth-{1,2} word band-locked at target 1 < c < c_*
@@ -73,6 +82,14 @@ gap: entry 4, the CARRY face, owned by this front, is the whole
 remaining obligation and equals the unsplit {Div and H2} = empty
 (the PF-H2-minus residual lead).
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (lead; candidate proof, audit owed): the windowed coset
+minimum at consecutive S-unit ladder rungs is exactly a
+bounded-coefficient 5-monomial S-unit equation, and the ESS
+uniform-count import (L611) bounds all small-representative events
+over the entire ladder at once — minima forced to infinity in
+full-conductor form. A 43-rung exact leg reproduces the tracking.
+Decisive open audit: full-conductor vs per-prime consumption.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
 (same W) to anchor boundaries, where it is a slope condition in
@@ -105,6 +122,14 @@ MASS-TaoCC -- some B has finite reciprocal S_B-sum -- empties FaceDIV
 for every W and reduces L528 to FaceCARRY. Deliberately unwindowed:
 the exceptional-set shape counting methods natively produce; priced
 one named exponent beyond Tao 2019's log-density zero.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/korobov_repetend_reformulation/_index|korobov_repetend_reformulation/]]: Open route (lead; reformulation, equivalence): by Korobov's
+identity, the windowed ⟨2⟩-coset minimum at any odd conductor D
+is the first-occurrence position of a designated bit-block in the
+binary repetend of a/D — with an explicit two-sided published
+frontier whose open gap contains exactly the door's poly-scale
+windows. Bridge obligation: window-alignment bookkeeping. First
+probe: floor-vs-ceiling first-hit tracking on certified rungs.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/least_realizer_stewart_floor/_index|least_realizer_stewart_floor/]]: Open route (lead): SC_HIRC in least-realizer normal form — the cap
 is equivalent to divergence (any rate) of the least integer

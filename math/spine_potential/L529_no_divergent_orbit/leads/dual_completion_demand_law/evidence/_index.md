@@ -19,8 +19,6 @@ updated: 2026-07-30T19:02:01Z
 
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|..]]
 
-[[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/evidence/evidence_output/_index|evidence_output/]]: ...
-
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/evidence/main.py|main.py]]: ...
 
 ***

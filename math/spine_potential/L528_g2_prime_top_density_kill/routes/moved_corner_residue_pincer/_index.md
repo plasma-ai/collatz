@@ -582,7 +582,7 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   plus shortcut map, which preserves the nonpositive half-line, and equality is
   excluded because `c_j` is odd and `c_j = -2^{N_{j-1}+d_j} mod 3`, so
   `3^{D_j}` never divides it. The margin is thin: an engineered shrinking word
-  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999279` at
+  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999278...` at
   `N_j = 233`. No size argument can prove A1 — the orbit-positivity step is
   load-bearing, and it needs the finite-word cylinder bijection (the
   divisibility class *is* the parity cylinder, and the parity vector of the
