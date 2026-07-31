@@ -2237,3 +2237,49 @@ Additive marks (originals stand as graded):
   (GAP-AT-REAL-TO-2-ADIC-APERIODICITY — reformulation-quarry arsenal
   state). No dead row's opt-in met by this merge; walled lanes
   unchanged; znumber stays GATED (docket-#8 s4 repair not landed).
+
+## Ledger (20.14 — the digit-forcing retrieval sweep; harness 93.5): FAN-OUT KILLED AT SEAT END — zero reports, eight debt rows
+
+Survey 20.14 (the 76EA47FE charge: q = 2/3 Q_2 Tschakaloff/Mahler print
+vs the 1/log2(3) boundary; k-regular + AF-transposition prints; Yu
+citable; staged queue): width 8 planned and priced GO ($502.86/$1025 at
+the PLAN seat), launched 19:19:04Z (run wf_9dda158c-2a9, opus pinned +
+effort max on all 8 calls, briefs literal, artifact paths
+pre-registered). INFRASTRUCTURE FAILURE, not a survey result: the
+SURVEY seat's session ended with the fan-out in flight — journal 8
+`started` rows, ZERO completions, all 8 transcripts cut at 20:33Z (~74
+min, same minute), zero report files (deep agents write reports at run
+end). EXPERIMENT (detached, correct behavior): SURVEY OUTPUT ABSENT,
+nothing probed, nothing invented, "No verified progress". REVIEW
+verdict on the iteration: NOTHING TO GRADE from the fan-out — the 8
+angles enter below as NOT-SURVEYED DEBT rows (never grades), the 5
+plan-time cuts as dead-at-plan rows with the plan's recorded reasons.
+Envelope evidence for the retune (parent radioed, see 93.5 records):
+20.13's width-4 fan-out finished all reports in <67 min with the
+orchestrator holding the seat; 20.14's width-8 at fleet load had zero
+completions at ~74 min — width 8 x effort max does not fit the SURVEY
+seat envelope as deployed. Registry flag: the killed seat's step row is
+NULL-cost ("1 unpriced step excluded" on the registry read) — the
+burned fan-out spend (order $60–120 by the 93.3 recorded aggregate) is
+NOT in the recorded $523.68/$1025; MANAGE arithmetic must carry the
+flag. The plan stands adopted for the relaunch: fresh Workflow call
+from the persisted script (failure law: fresh agents, never
+resumeFromRunId), width per the retune answer — inside current canon
+the only lever is width (the opus+max pins are fixed), and the
+recorded fit is width ~4–5.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 20.14 debt: tschakaloff_padic_print | Tschakaloff-series p-adic shelf vs the ray target (charge item 1 primary) | NOT SURVEYED — debt (agent killed mid-flight, no report; manifest in tmp/survey/LEADS.md this iteration) | n/a — nothing produced | | | relaunch first slot |
+| 20.14 debt: qseries_measure_exponent | quantitative q-series measures at the 2-adic place vs the 1/log2(3) boundary (charge item 1 primary) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: kregular_mahler_automatic | the automatic slice's rung: p-adic Mahler/k-regular prints for nu(w) of the five-state witness (charge item 2) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: af_2adic_transposition | AF 1809.04823 analytic-leg inventory vs the C_2 maximum principle (charge item 2; the perron route's priced obligation (i)) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: yu_padic_baker_citable | citable Yu p-adic Baker statement for the dlog_linear_forms_trichotomy vacuity pricing (charge item 3) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: naive_boundary_dimension_method | derive the 1/log2(3) boundary exactly + split-height window existence + the dimension_method re-pose test under the 93.4 RETARGET terms (charge item 4) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: wf_recurrent_stream_citations | W_F gap (a): uniformly recurrent 2^{Theta(sqrt(n))}-complexity stream citations (charge item 4; staged 20.13 queue) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: integer_exclusion_genre | weaker-than-irrationality genre: printed routes to nu not in Z_{>=0} (Strassmann/Borel–Dwork/Polya 2-adic; the mu_Z slice) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 cut: records/extreme-value analogues | random-walk record analogues for the D3 process | dead-at-plan — outside the 76EA47FE charge (69EB1286 retarget) | n/a | re-poses on parent movement | | plan record |
+| 20.14 cut: fresh coset/anti-correlation | re-pose of the graded 20.x coset object | dead-at-plan — graded territory, parent state unmoved | n/a | frontier movement | | plan record |
+| 20.14 cut: Sturmian/Hecke–Mahler retrievals | the S3 stratum shelf | dead-at-plan — S3 VACUOUS against H1 (bounded runs vs unbounded-run demand; perron strata map) | n/a | | | plan record |
+| 20.14 cut: znumber probe | the staged znumber item | dead-at-plan — GATED on docket-#8 s4 (standing gate, not a new verdict) | n/a | docket-#8 s4 repair lands | | plan record |
+| 20.14 cut: one-variable Mahler orbit-series retrieval | raw Liouville truncation on T=(d) systems | dead-at-plan — truncation-dead (perron boundary law); live entries are the k-regular and several-variable lanes | n/a | | | plan record |

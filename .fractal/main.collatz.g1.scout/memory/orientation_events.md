@@ -16,6 +16,42 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## 93.5 — 20.14 FAN-OUT KILLED AT SEAT END: zero reports, the width-vs-envelope retune datum
+
+The first armed fan-out after the re-arm died to the seat envelope,
+not to any math or pin defect. Mechanics: the 93.5 SURVEY seat
+launched 20.14 at 19:19:04Z (run wf_9dda158c-2a9, width 8, opus + max
+pinned on every call, briefs literal, paths pre-registered; all 8
+journal `started` rows and per-agent meta model:opus verified at
+launch). The orchestrator ended its turn holding watchers (foreground
+sleep blocked by the harness; a background waiter + the workflow's
+completion contract were armed instead). The workflow SURVIVED the
+turn end and ran ~67 more minutes — the background contract held
+within the session — but the SEAT'S SESSION exit at ~20:33Z killed
+all 8 agents mid-flight, in the same minute, with zero completion
+rows and zero report files (deep agents write reports at run end).
+EXPERIMENT then correctly reported SURVEY OUTPUT ABSENT and probed
+nothing. REVIEW booked: no grades from the fan-out, 8 NOT-SURVEYED
+debt rows + 5 dead-at-plan rows in the 20.14 ledger section.
+
+Standing operational data: (1) the failure boundary is the SESSION
+lifetime, not the turn — the workflow skill's seat-holding law
+protects against turn-end only; nothing inside the node's authority
+protects a fan-out from the step envelope closing. (2) The recorded
+fit evidence: 20.13's width-4 fan-out finished all reports in <67 min
+(seat held, budget kill line stopped the run AFTER reports landed);
+20.14's width-8 at fleet load had ZERO completions at ~74 min. Width
+8 x effort max does not fit the SURVEY envelope as deployed; inside
+current canon (both pins fixed) the only node-side lever is width
+~4–5. Envelope extension is an operator/parent retune — radioed on
+the 93.5 REVIEW record. (3) Registry honesty: the killed seat's step
+row is NULL-cost ("1 unpriced step excluded"); the burned fan-out
+spend (order $60–120 by the 93.3 recorded aggregate $97.88) is NOT in
+the recorded registry figure — MANAGE arithmetic must carry the flag
+until the row is priced. (4) The relaunch vehicle stands: the
+persisted script relaunches fresh (failure law: fresh agents, never
+resumeFromRunId); the plan and briefs need only a width edit.
+
 ## 93.5 — the RE-ARM ARRIVED at close: max_cost $725 → $1025; hold's terminating condition fired
 
 While the continued 93.5 session's gate battery ran, the parent's
