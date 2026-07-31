@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T19:45:37Z
+updated: 2026-07-31T22:16:15Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -33,6 +33,17 @@ and EXACTLY depth-symmetric (finite exhaustion); supercriticality
 forces density > p* = 0.70951 asymptotically (elementary). Measured
 all-odd ceiling ~0.50. Replaces the door's renewal-law target with a
 density inequality carrying 0.18 of slack.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_deficit_partition/_index|band_deficit_partition/]]: The bridge's archimedean deficit transferred to L528's coordinates
+(delta_j = floor(rho_j + log2(1+Gamma_j)) - d_{j+1} at L647 block
+boundaries; R2's kill restated in the frame), and the pd-shadow dichotomy
+it opens: THEOREMs A-D (bounded runs or bounded depth-<=V pd gaps imply
+archimedean immunity; the channel fires only across Omega(rho)-sparse pd
+gaps), THEOREM S (the sparse stratum also holds immune words), the witness
+table with exactly three non-empty cells, and the RULING: on corner words
+the channel's kill set is exactly the super-critical ones, so every route
+through the partition carries a non-archimedean obligation
+(Phi_j -> infinity) on a non-empty word class. All candidate/tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer/]]: Lead: the band-to-digit transfer — the named missing object of the
 dual-completion demand law and the stabilization_bridge door —
