@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T05:07:58Z
-updated: 2026-07-31T07:55:46Z
+updated: 2026-07-31T18:13:22Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence
@@ -34,6 +34,18 @@ updated: 2026-07-31T07:55:46Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/renderings_mutations.py|renderings_mutations.py]]: ...
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/spread_ladders_exist.py|spread_ladders_exist.py]]: ...
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/_index|verify/]]: The renderings steward's independent verification instruments, adopted
+whole as the keeper legs: main.py runs the four structurally disjoint
+independent verifiers (algebraic decoder/intrinsics, spread NatKR,
+positional predicates, finite-reading impossibility -- no author code
+imported or executed; exact integers and Fractions only, no floating
+logs). report.md is the docket report of record (components D1-D9
+over this lead and keyhole_coordinate_intrinsics at the frozen pin;
+D1-D5, D8, D9 refutation-failed; D6/D7 refuted-as-stated, both
+adjudicated and repaired by the owning lane); attack_notes.md carries
+the full audit matrix. The pin grades the steward's freeze, not the
+working tree.
 
 ***
 

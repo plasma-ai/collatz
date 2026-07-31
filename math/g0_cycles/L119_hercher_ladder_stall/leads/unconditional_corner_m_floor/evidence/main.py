@@ -145,6 +145,25 @@ def cap(w, n, eps=EPS):
     return w * G(n) - (G(n) - n) * (1 - eps) / C
 
 
+# exit-determining controls on the proof's slack constant and directions:
+# (a) the page's per-step budget is valid and the tighter 2^-73 is NOT --
+#     log2(1 + 2^-73) lies strictly in (2^-73, 2^-72);
+u73 = Decimal(2) ** -73
+log2_1p = (1 + u73).ln() / LN2
+check("log2(1+2^-73) in (2^-73, 2^-72): budget valid, 2^-73 is not",
+      u73 < log2_1p < Decimal(2) ** -72)
+# (b) the slack enters the cap with positive sign and its exact n=2 weight
+#     (a zeroed or sign-flipped slack mutation flips this check);
+slack_gap = cap(Decimal(84), 2, EPS) - cap(Decimal(84), 2, 0)
+slack_expect = EPS * (G(2) - 2) / C
+check("slack sign and exact n=2 weight in cap_eps",
+      slack_gap > 0 and abs(slack_gap - slack_expect) < Decimal(10) ** -280)
+# (c) cap is increasing in W1 -- why a floor-evaluated row is a best-case
+#     capacity comparison, never an exclusion by itself.
+check("cap increasing in W1 (floor row is best-case only)",
+      cap(Decimal(74), 91, 0) > cap(Decimal(73), 91, 0))
+
+
 M_MAX = 93
 WS = Decimal(84)
 Y = Decimal(2) ** 84 - 1
@@ -216,7 +235,8 @@ print(f"     W1 to exclude m=92: {w_needed:.6f} bits; floor is {w_floor:.6f}"
 print(f"     at (Theta-1)/2: cap(92)/K = {r92h:.6f}, cap(91)/K = {r91h:.6f}")
 check("saturation: m = 92 unexcludable at the forced floor",
       r92 > 1 and Decimal("1.4999") < r92 < Decimal("1.5001"))
-check("m = 91 excluded even at the bare floor", r91 < Decimal("0.9464"))
+check("m = 91 capacity below K at the forced floor (best-case row; "
+      "the exclusion is the full scan)", r91 < Decimal("0.9464"))
 check("m >= 93 threshold 23.8+ bits under the floor",
       Decimal("23.8") < w_floor - w_needed < Decimal("23.9"))
 check("verdicts robust at the weaker self-contained floor",

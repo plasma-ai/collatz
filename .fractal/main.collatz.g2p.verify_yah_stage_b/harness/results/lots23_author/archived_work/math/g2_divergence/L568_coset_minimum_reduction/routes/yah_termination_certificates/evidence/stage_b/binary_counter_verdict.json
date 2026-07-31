@@ -1,0 +1,20 @@
+{
+  "counter_values_checked": 20201,
+  "elapsed_seconds": 0.7414994160062633,
+  "exhaustive_range": [
+    0,
+    20000
+  ],
+  "fixed_constants": {
+    "add": 581,
+    "conditional_subtract": 1419
+  },
+  "large_256_bit_controls": 200,
+  "max_lhs_tokens": 2,
+  "max_rhs_tokens": 3,
+  "max_steps": 18,
+  "rules": 91,
+  "subtraction_accepts_iff_ge_1419": true,
+  "tape_unbounded": true,
+  "verdict": "BINARY-COUNTER-COMPRESSION-PASS"
+}

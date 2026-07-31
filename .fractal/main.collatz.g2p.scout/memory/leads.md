@@ -4516,6 +4516,11 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   residue class per prefix, seed, t-stream; ghost exits before N1).
   FILED: routes/psi_shift_escape_display/ on L528's ladder. consumed:
   pending.
+  [mark, PREPARE reconciliation: additive strengthening — L582 regraded
+  TIER 2 on the mainline (the row's non-finitary citation now stands at
+  tier 2, not 1); L647 (the weld carrier) survived the pool7 verify
+  cycle with an independent harness (still tier 0 pending the parent's
+  adjudication). Route filing untouched by the parent; adoption pending.]
 - **psi6_automatic_certificates** — grade: WORTH A NOTE (mintable pose;
   not-probed — ledger-only placeholder until probed, per the filing
   law). Theorem P's per-class decision extended to automatic/k-regular
@@ -4576,6 +4581,12 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   rides the digest (door = parent's pen). RIDES DIGEST AT PRIORITY —
   breaks the composite's citation path, re-prices the fallback
   financing's two legs (gap-weighted census mint or D3-weld expansion).
+  [mark, PREPARE reconciliation: CONSUMED — the digest ride was acted on:
+  L565 clause 2 rewritten on the mainline as the ST-priority/LOW/HIGH
+  three-way split ("resolve's four amendments"; ledger row diff read
+  whole); the entry-6 scope debt (Lemma-ST source statement + window
+  quantifier) stays named on the financing route page. The filed lead page
+  itself stands untouched.]
 - **st_mint_census_dwell** — grade: WORTH A NOTE (the probe IS the
   upgrade; NEW TOP of the probe queue; not-probed — EXPERIMENT was
   plan-committed to the SVP probe this pass). Constants decode exactly
@@ -4597,6 +4608,23 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   candidate whose proof obligation becomes G3's residual. Either
   outcome priced; touches no tier. Converts G3 unexecutable-import →
   mintable in-tree candidate.
+  [mark, PREPARE reconciliation: CONSUMED-EXECUTED — the parent ran
+  exactly this census (j=10/12/14 FORMULATION-pinned first probe + a
+  j=16–30 extension, two agreeing instruments, one byte-equal to
+  probe.py) and the FAILURE BRANCH FIRED: the 0.66j chained-run display
+  fails at j=10 and at every level 16–30 (violation share 25–40%; max
+  chain 92 vs bound 20.8 at j=30) — the plain-reading ST mint is dead at
+  small j; the corridor dip-filter excludes nothing at any enumerable
+  level. Beyond the probe's own spec, the parent GRAVED leg (i) on
+  theorem-grade horizon/saturation bricks (census financing horizon below
+  the class threshold at every j; no g-nondecreasing per-gap bound can
+  close) and posed the live residue exactly: (DECAY) — N_j(g,
+  non-dipping, cheap) ≤ 2^{j−cg} above the capacity crossing =
+  L341(v)'s Chernoff branch continuing above the crossing — proven
+  UNREACHABLE BY ANY WORD CENSUS (exit cap saturated at 2 on the class);
+  a non-census instrument is required. Probe-queue TOP clears; the
+  (DECAY) instrument hunt is a named survey-aim candidate in the 23.22
+  deltas brief.]
 - **orbit_prefix_fair_share** — grade: WORTH A NODE (probed THIS pass by
   the SVP sub-probe below; folds into the fibre_lattice_repulsion_svp
   route entry — same repulsion object, one idea one directory). Idea
@@ -4676,6 +4704,15 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   Beatty dual toolset supplies NO constant-factor upper bound at the
   exact fibre form; the lane's positive yield is the fair-share
   reduction, the M1 display, and this mis-aim fence.
+  [mark, PREPARE reconciliation: the parent's wave landed no edit on the
+  digit_fibre page; the port lane's new L568 filings
+  (anchor_transport_inventory, order_coupling_law, omega_pair_lemma,
+  imprimitive_telescope, full_class_inventory_no_go, deep_stratum_self_lift)
+  all live on the ANCHOR/INVENTORY clause — distinct objects from this
+  digit-fibre/repulsion ground; imprimitive_telescope is
+  relation-desert-adjacent (primitivity gcd(A,K)=1 hypothesis; Poisson
+  no-inventory calibration to 393-bit conductors) — REVIEW watch item for a
+  compose cross-cite, not filing debt.]
 - **b2_beatty_digit_dual** [closure mark on the DEFERRED-BY-PRICING row
   above] — EXECUTED this pass as lane 01 at width 3. The steer's
   width-5–6/$125 license was MECHANICALLY UNEXERCISABLE (registry
@@ -4690,6 +4727,9 @@ CARRY-COLLAPSE (carriers on wiki/approach_vetting.md) — results inline.
   _sweep — spawnable compute-heavy probe, not survey (stays on the named
   probe list); yah_hostile_audit — HELD-BY-PARENT (steer E7E677C9(3),
   do-not-fan; stage (c) gated on parent adoption).
+  [mark, PREPARE reconciliation: yah_hostile_audit RELEASED/CONSUMED —
+  the parent spawned and verified a YAH hostile-audit steward (its 4.15
+  commit line); off this scout's spawnable list.]
 
 Probe queue after this pass, in cost order: TOP st_mint_census_dwell
 (minutes, exact integers, FORMULATION-first); psi2 display machine
@@ -4698,6 +4738,11 @@ full-window fair-share sums at 84095/588665 (compiled, hours); F4
 order-recovery (residual_constructibility row); minima legs 2–3
 (unchanged standing); prime-S discriminator sweep + YAH audit
 (spawnable/held — parent's call).
+[mark, PREPARE reconciliation: st_mint_census_dwell EXECUTED by the
+parent (failure branch fired — see its row mark) and YAH audit
+parent-handled; queue TOP is now the psi2 display machine check +
+H2-intersection statistic. Full reconciled queue in the 23.22 deltas
+brief.]
 
 Filing notes (durable material, this pass): prior filing remainder
 CLEARED — routes/reprice_by_s_discriminator/ (L528 ladder),
@@ -4713,3 +4758,182 @@ verdict engaged on its record (formulation → artifacts → verdict
 fields; no re-run — the record tested what it claims); manifest rows
 entered (3 completed, 3 CUT-AT-PLAN); zero FAILED/NOT-EXECUTED; zero
 ungraded remainder.
+
+## Graded sweep — the (DECAY) instrument hunt (width-3 fan-out + gate stand-down)
+
+Question: what non-census instrument proves (DECAY) — N_j(g,nd,cheap) <=
+2^(j-cg) above the capacity crossing — or kills it? Reports (this-iteration
+provenance while scratch survives): tmp/survey/01_exit_side_instrument.md,
+02_chernoff_spectral.md, 03_decay_kill_wall.md; EXPERIMENT stood down on the
+plan's conjunctive gate (spend $85.88 > $68 at dispatch; gate_verdict.json).
+CONVERGENCE, recorded: all three agents landed on ONE object from disjoint
+directions — flatness/non-collision statistics of the Lemma-T carry family at
+archimedean scale 2^j read through L568(1)'s zero-run dictionary.
+
+- **carry_flatness_instrument** — grade: WORTH A NODE (the convergence
+  object; three instrument shapes on one target, filed as one route).
+  Posed sub-problem: prove k-fold energy flatness / depth-collision
+  flatness of the Lemma-T carry ensemble at scale 2^j — ONE finite
+  counting theorem (k = 21 suffices at the certified deficit, k = 13 at
+  the measured corridor strip; elementary domination N_j(g,E)^k <=
+  #{k-tuples of class words pairwise within 2^j}), no exceptional-window
+  set, no scale-linking; far tail g > ~13j splits off as a
+  least-representative repulsion leg. Decisive evidence read from
+  reports: exact full-modulus probes g=13/14/15 — zero-run dictionary
+  validated with ZERO exceptions against the true forward census; counts
+  fair to g/j = 1.56; depth-collision flatness within <= 3.46x random at
+  every depth; energy alone finances (Theta_eps j, ~0.675j), full
+  flatness pair to ~1.33j; k=2 chi ~ 1.000 tables measured. Fourier-side
+  shape: band-conditioned word-tree cancellation, anchored Tao
+  arXiv:1909.03562 Prop 1.17/eq (1.28) — superpolynomial, insufficient
+  as-is; exponential upgrade must come from band-truncation (named mint
+  O2a-3); Parseval/L4 provably lose. First probes (queued, not-probed —
+  gate stand-down): (i) g=18..22 depth-collision flatness (kill-first),
+  (ii) exact k=2 near-collision count via LTE + defect-position
+  combinatorics on r(vw) = (2^v r(w) - 1)/3 vs the chi~1.000 tables,
+  (iii) +-1-twisted band-automaton gap. Failure mode decisive: a proved
+  k-fold near-collision excess LOCATES the kill the adversarial pass
+  could not construct. Lens: completion pair = 2-adic depth collisions
+  vs archimedean near-collisions of the carry rationals; transfer
+  identity = L568(1) zero-run dictionary (tier 0, row cited); sign-site
+  = the -1 in the self-affine carry recursion r(vw) = (2^v r(w) - 1)/3;
+  twin: count is census-layer and fate-blind, twin analogue not fatal
+  (divergence-financing — priced by ghost, not twin); ghost answer: the
+  instrument consumes the actual 2-adic digit law of carry rationals,
+  which L34's ghost class lacks. What landing buys: (DECAY) => financing
+  closure of L565's ST-free leg => board_composition_path item 9.
+  Hardest obstruction (named): multi-term 2-adic near-vanishing at
+  exponential precision — unconditional tools are two-term/logarithmic
+  (LTE; Stewart two-base doubly-log vs linear demand); the moment
+  reduction shrinks the demand to order-21 at ONE archimedean scale, the
+  first finite target this wall has had on the route.
+  FILED: routes/carry_flatness_instrument/ on L565's ladder.
+- **within_budget_transfer** — grade: WORTH A NODE (cheap: one page +
+  one exact evidence harness). Terras partition is EXACT within the
+  digit budget (word prob 2^(-E_t) = uniform-B_j frequency +-1 while
+  E_t <= j; budget edge t* = j/log2 3 = 0.631j) + supermartingale tilt
+  (I(0) = 0.079319 bits/step, theta* = 0.43803) => unconditional class
+  bound N_class(j) <= 2^(0.94996 j + O(log j)) — closes route section
+  (E)'s j^(-4) count pose AS LITERALLY WRITTEN (dip channel via
+  L341(vii)); g-constant, so by the route's own brick (B) it cannot
+  close the weighted leg. Consequence for the parent (digested): the
+  route's "one claim-sized object" sentence is mis-sized — the owed
+  object is the beyond-budget tail, not the confined-walk estimate.
+  Lens: within-budget iid frame under the uniform digit measure;
+  sign-site = tilt around the drift log2 3 - 1; ghost answer = consumes
+  the uniform 2-adic digit law. FILED: routes/within_budget_transfer/
+  on L565's ladder.
+- **l341v_union_bound_anatomy** — grade: WORTH A NOTE (mechanism frame;
+  folded into the flatness route's mechanism section, ledger row here).
+  The growing term 2^(4.768+1.50658g) enters L341(v) as the union bound
+  over admissible cheap words, each charged the +1 half of the
+  AP-ceiling 2^(max(j-E,0))+1; it stops at the crossing because above
+  word saturation the per-word AP count degenerates from an exact
+  equidistribution identity (2^(j-E-1) +- 1) to the ceiling 1. Minimal
+  strengthening: family-level short-interval count |A_(g,E) ∩ B_j| =
+  zero-run digit condition of length E-j at offset j+1 on carry
+  rationals -c(w)/3^g (independently derived in two reports).
+- **convergent_prefix_fate_blindness** — grade: WORTH A NOTE (standing
+  plan-time fence; digested to parent). (DECAY) is fate-blind finite
+  arithmetic (per-(j,g) residue-in-interval count); the
+  convergent-realizer battery does NOT fire ((DECAY) excludes no
+  transcript; L341(ii) caps realization <= 2 exits/word regardless of
+  fate; L582 tier 2 makes realizers of any aligned family convergent, so
+  divergence-scarcity cannot save it either). SHARPENING: any proof of
+  (DECAY) must be valid for the convergent bulk — H2/depth-cap/tameness
+  financing is disqualified at plan time (orbit layer, not census
+  layer).
+- **carry_digit_bias_kill_wall** — grade: WORTH A NOTE (the unique
+  surviving kill mechanism). Bias scanned ABSENT to conspiracy exponent
+  ~0.03 at genuine scale (flat profiles g=120/240; thinning slopes
+  -0.13..-0.20 at j <= 30); kill-side wall priced as a checklist in the
+  report. Upgrade: the flatness probes double as deeper bias scans.
+- **mirror_tao_character_mint** — grade: WORTH A NOTE (not-probed;
+  named mint, no published carrier). 3 maximal mod 2^E mirrors 2
+  primitive root mod 3^n; measured band decay 0.35-0.45
+  bits/depth-digit supports the mint.
+- **escape_rate_reformulation** — grade: WORTH A NOTE (not-probed;
+  ledger-only). Open-system/escape-rate form of (DECAY): equivalent;
+  bridge definitional per the reformulation contract.
+- **furstenberg_transversality_bridge** — grade: WORTH A NOTE
+  (not-probed; ledger-only). Effective x2,x3 transversality
+  (Shmerkin/Wu exact statements): STRONGER than (DECAY); bridge heavy
+  and open — the one genuine foreign-field bridge candidate sighted.
+- **motif_identity_l568_bridge** — grade: WORTH A NOTE as bridge, DEAD
+  as kill (brick: motif-level (X3) + effective two-term bound). Exact
+  periodic/motif identity as an L568 bridge; E3's periodic S-unit grid
+  is the mandatory red fixture for any flatness induction.
+- **within_budget_imports_constants** — grade: WORTH A NOTE (flag for
+  the parent's evidence reading, digested). Ballot/Kemperman and
+  conditioned-walk fluctuation theory import ONLY within the digit
+  budget (iid frame); and the parent's fitted confinement ranges at
+  j=60,100 lie entirely BEYOND t* (fits sit in the drift-to-floor
+  crossover, understating the asymptotic cost I(0) + 6.60/K^2 — the
+  measured 0.053-0.065 bits/step is a crossover artifact, not the
+  asymptotic rate). Exact probe rows: no knee at the budget edge;
+  deep-tail rate 0.117-0.120 >= predicted 0.098; count hits integer
+  ZERO at 10.2-11.0 t*; absolute j^(-4) displays bite only j >~ 700-800.
+- **markov_perron_quotient** — grade: DEAD (brick: route section (D) —
+  the unweighted eigenvalue IS the word census; the measure-level
+  analogue is true for the formal system at all t, so no finite quotient
+  sees the count freeze — the ghost answer recorded). Opt-in: an
+  operator whose states carry exit-address data rather than words.
+- **tao2019_direct_transfer** — grade: DEAD (brick: moduli sub-capacity
+  by construction; almost-all localized at Prop 1.11's log^(-c)x TV +
+  Section-3 iteration — the almost-all/all fence). Opt-in: the
+  mirror-Tao mint row above.
+- **transfer_operator_standalone** — grade: DEAD (brick: word-side =
+  (D); L536 already in-tree including its own ceiling theorem;
+  exit-side operator has NO published carrier). Opt-in: minting the
+  exit-side carrier (= the flatness route, effectively).
+- **conditioned_ldp_tilting** — grade: DEAD as instrument (brick:
+  measure side already banked in shape; the gap is measure-to-count).
+  Opt-in: a count-level concentration input.
+- **word_pressure_band** — grade: DEAD (brick: (D), self-graded by the
+  surveying report; any restricted word-operator spectral radius is
+  nondecreasing-in-g word counting).
+- **deep_tail_sunit_repulsion** — grade: DEAD at current published
+  technology (bricks: Parseval floor 2^(0.753g) beyond g ~ 1.33j;
+  LTE two-term only; Stewart two-base doubly-logarithmic vs linear
+  demand; subspace regime ineffective). Opt-in/absorption: the far-tail
+  leg of the flatness route (moment reduction shrinks the demand).
+- **decay_kill_families** — grade: DEAD (idea-level: the constructible
+  kill space is emptied; the sole surviving mechanism is carry-digit
+  bias, see its note row). Bricks by family: banked pure-2 cylinders
+  (cheapness excess 0.415n + descent); ghost-guided constant-stride at
+  genuine addresses (L341(i) + climb bound); periodic/motif ((X3) +
+  two-term bound); steering/defect-decorated (steering-deficit display).
+- **CUT-AT-PLAN rows** (plan-recorded reasons, dead at plan time): gap_a
+  adaptive aperiodic bulk (width pricing; sibling owns; germ-scale tie
+  to Psi hunt stays a named candidate); gap_b capital-2 own lane (folded
+  into the adversarial angle and killed there); fresh Psi lane (psi2
+  probe rode EXPERIMENT's queue instead); seed survey items 2-4 (probe
+  queue / consumed / queued behind the financing residue).
+- **NOT-PROBED backlog** (gate stand-down; EXPERIMENT SUMMARY.md):
+  psi2 display machine check + H2-intersection statistic (queue TOP,
+  unchanged); g=18..22 flatness measurement (new queue #2).
+
+Probe queue after this pass, cost order: TOP psi2 display check +
+H2-intersection statistic (hours, e4 harness); #2 g=18..22
+depth-collision flatness (kill-first, exact); #3 exact k=2
+near-collision count via LTE vs chi~1.000 tables; #4 +-1-twisted
+band-automaton gap; then exact full-window fair-share sums at
+84095/588665; F4 order-recovery; minima legs 2-3 (unchanged).
+
+Filing notes (durable, this pass): NEW routes/carry_flatness_instrument/
+and NEW routes/within_budget_transfer/ on L565's ladder
+(math/g2_divergence/L565_ks_mass_closing_composite/routes/). Route
+re-size flag + L683 re-price flag + fate-blindness fence + constants
+reconciliation DIGESTED to parent (not filed on the parent's route
+page — its pen).
+
+Ledger sanity this pass: three lane reports graded whole; EXPERIMENT
+verdict engaged on its record (gate stand-down, both items not-probed);
+manifest rows entered (3 completed, 4 CUT-AT-PLAN, 2 not-probed
+backlog); zero FAILED/NOT-EXECUTED; zero ungraded remainder. Fan-out
+operational record: first launch orphaned by session interrupt (~$7,
+zero reports), fresh relaunch delivered 3/3 (620,706 subagent tokens,
+54.8 min); pin defect EIGHTH reproduction (meta 'opus' x3, served rows
+claude-fable-5 uniform); iteration overruns the $100 cap (~$107-110
+projected) — cause: orphaned launch + double-session front; EXPERIMENT
+stand-down was the recorded mitigation.

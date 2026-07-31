@@ -41,6 +41,23 @@ class State:
     first_bad_clock: int
 
 
+def all_floor(states: dict[int, State], h: int) -> int | None:
+    """Legacy diagnostic floor; NOT sound for width-vs-floor decisions."""
+    if not states:
+        return None
+    return min(s.x0.bit_length() - h for s in states.values())
+
+
+def guard_legal_floor(states: dict[int, State], h: int) -> int | None:
+    """Minimum tape gap among states with the required compliant prefix."""
+    gaps = [
+        s.x0.bit_length() - h
+        for s in states.values()
+        if s.cp_count_after_root >= 2
+    ]
+    return min(gaps) if gaps else None
+
+
 def good_profile(
     n: int, V: int, h: int
 ) -> tuple[int, int, list[tuple[int, int, int]], int]:
@@ -140,16 +157,29 @@ def main() -> None:
         default="minimal",
         help="'equal' uses (1^D 0)^3 instead of depths d0,D,D",
     )
+    ap.add_argument(
+        "--D",
+        type=int,
+        help="optional explicit depth for --design equal",
+    )
     ap.add_argument("--good-small-pct", type=int, default=30)
     ap.add_argument("--good-hash-pct", type=int, default=30)
     ap.add_argument("--hash-seed", type=int, default=0)
-    ap.add_argument("--output", type=Path, required=True)
+    ap.add_argument(
+        "--output",
+        type=Path,
+        default=Path(__file__).with_name("exact_good_beam.json"),
+    )
     args = ap.parse_args()
     assert 0 <= args.good_small_pct <= 60
     assert 0 <= args.good_hash_pct <= 60
     assert args.good_small_pct + args.good_hash_pct <= 60
 
     d0, D, word = designed_word(args.V)
+    if args.D is not None:
+        assert args.design == "equal"
+        assert 3 * args.D - 2 > args.V
+        D = args.D
     if args.design == "equal":
         word = ([1] * D + [0]) * 3
     J = len(word)
@@ -240,7 +270,12 @@ def main() -> None:
             }
             break
 
-        best_gap = min(s.x0.bit_length() - h for s in layer.values())
+        # D4 repair: the old ``best_bits_minus_h`` mixed
+        # exact-good and guard-illegal representatives.  It is retained only
+        # as a diagnostic.  Every tape-crossing / width-vs-floor decision is
+        # keyed to the minimum over exact-good (hence guard-legal) states.
+        best_gap = all_floor(layer, h)
+        best_guard_legal_gap = guard_legal_floor(layer, h)
         row = {
             "h": h,
             "odd_attempts": odd_attempts,
@@ -251,6 +286,7 @@ def main() -> None:
                 s.cp_count_after_root >= 2 for s in layer.values()
             ),
             "best_bits_minus_h": best_gap,
+            "best_guard_legal_bits_minus_h": best_guard_legal_gap,
             "size_candidates": len(candidates),
         }
         rows.append(row)
@@ -264,6 +300,7 @@ def main() -> None:
                 "root_residue": residue,
                 "root_rows": root_rows,
                 "design": args.design,
+                "D": D,
                 "max_depth": args.max_depth,
                 "beam": args.beam,
                 "good_small_pct": args.good_small_pct,
@@ -289,7 +326,8 @@ def main() -> None:
                 f"h={h} odd_good={odd_good}/{odd_attempts} "
                 f"gen={len(generated)} keep={len(layer)} "
                 f"exact_good={row['retained_exact_good']} "
-                f"best={best_gap} candidates={len(candidates)}"
+                f"best_all={best_gap} best_guard_legal={best_guard_legal_gap} "
+                f"candidates={len(candidates)}"
             )
         if witness:
             print("WITNESS", json.dumps(witness, sort_keys=True))
@@ -303,6 +341,7 @@ def main() -> None:
             "root_residue": residue,
             "root_rows": root_rows,
             "design": args.design,
+            "D": D,
             "max_depth": args.max_depth,
             "beam": args.beam,
             "good_small_pct": args.good_small_pct,

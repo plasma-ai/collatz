@@ -98,10 +98,15 @@ not a pd anchor (\(Q>5\Delta\)) or is compliant (\(Q>V\)). \(\square\)
 
 Three consequences worth stating.
 
-- For the designed word \((1^D0)^m\) every run has gap \(1\), so
-  \(Q=3D-2\) and \(N=3D\) at every designed anchor: **the designed chain is
-  compliant at every threshold \(V<3D-2\), for every \(m\),
-  unconditionally.**  Compliance is therefore not the difficulty in the
+- For the designed word \((1^D0)^m\) every run except the last has gap
+  \(1\), so \(Q=3D-2\) and \(N=3D\) at every designed anchor
+  \(i\le m-2\): **those anchors are compliant at every threshold
+  \(V<3D-2\), for every \(m\), whatever the tail does.**  The last
+  designed anchor's gap is the distance to the tail's next run, which the
+  word does not fix; its exact clearance is the attenuated tail scalar of
+  the attenuation law below (the \(V=27\) witness's third designed
+  anchor \((116,10,4)\) shows the unpinned reading fails).  Compliance
+  at the anchors \(i\le m-2\) is therefore not the difficulty in the
   weld demand.
 - By the pd criterion, a designed anchor of depth \(D\) is pd **iff its
   true clearance is at most \(5D\)**.  This is the no-hijack event of
@@ -147,6 +152,152 @@ timeout 600 python3 evidence/util/rs_verify.py --cases small \
 timeout 3600 python3 evidence/util/rs_verify.py --cases m7 \
   --output evidence/output/rs_verify_m7.json
 ```
+
+## Designed-chain attenuation: the no-hijack event as one scalar
+
+**Candidate proof awaiting adversarial audit; tier 0.**  The finite
+verifications are exact computational evidence, tier 0.  Nothing here is a
+divergence statement, a uniform witness theorem, or an H1 statement; the
+TENDING horn binds every H1-adjacent reading.
+
+Fix \(D\ge2\) and \(m\ge2\).  Say \(n\) **carries the designed chain
+\((1^D0)^m\) at clock \(h\)** when \(x_h=T^hn\) is odd with
+\(v_2(x_h+1)=D\) and the parity word of \(x_h,\ldots,x_{h+m(D+1)-1}\) is
+\((1^D0)^m\).  Then the chain's anchors sit at clocks \(h+i(D+1)\),
+\(i=0,\ldots,m-1\), each of depth exactly \(D\), the gaps between
+consecutive designed anchors are \(1\), and the chain's **exit clock** is
+\(e=h+m(D+1)\).  Write \(H=D_3(x_e)\).
+
+> **THEOREM A (attenuation, candidate proof).** With the notation above,
+> write \(\widetilde H=\max(0,H-2)\).  Then the designed clearances are
+> exactly
+> \[
+> Q_{m-1}=\widetilde H,\qquad
+> Q_i=\max\bigl(3D-2,\ \widetilde H-(m-1-i)(2D+2)\bigr)
+> \quad(0\le i\le m-2).
+> \]
+> Consequently, for \(0\le i\le m-2\):
+> 1. \(Q_i\ge3D-2\), so anchor \(i\) is **compliant at every threshold
+>    \(V<3D-2\)**, whatever the tail does;
+> 2. anchor \(i\) is **pd** \(\iff\widetilde H\le5D+(m-1-i)(2D+2)\).
+
+**Proof.**  The \(m\)-th designed run exits at clock \(e-1\), which is
+even, so \(d(x_{e-1})=0\) and
+\(Q_{m-1}=D_3(x_{e-1})=\max(0,D_3(x_e)-2)=\widetilde H\).  For
+\(i\le m-2\) the gap is \(g_i=1\) and the next run has depth \(D\), so the
+calculus gives
+\[
+Q_i=\max(0,N_{i+1}-2),\qquad N_{i+1}=\max(3D,Q_{i+1}-2D),
+\]
+hence \(Q_i=\max\bigl(0,\max(3D,Q_{i+1}-2D)-2\bigr)
+=\max(3D-2,\,Q_{i+1}-2D-2)\), the outer \(\max(0,\cdot)\) being inactive
+because \(3D-2\ge4\).  Unrolling this from \(i=m-2\) down, with
+\(Q_{m-1}=\widetilde H\), gives the displayed formula: the floor \(3D-2\)
+absorbs the recursion whenever the attenuated tail term falls below it.
+Item 1 is immediate.  Item 2 is the calculus's pd criterion
+\(Q_i\le5D\) combined with \(3D-2\le5D\), so only the tail branch can
+break pd. \(\square\)
+
+**Reading.**  Each additional designed block attenuates the tail's
+contribution by exactly \(2D+2\), and the designed floor \(3D-2\) is
+untouched by the tail.  The no-hijack event at the weld's two anchors is
+therefore **not** an unbounded-future condition: it is the single
+inequality
+\[
+\widetilde H\le5D+(m-2)(2D+2)\qquad(\hbox{binding at }i=1,\ m\ge3),
+\tag{NH}
+\]
+and \(\widetilde H\) is one number read at the chain's exit clock.  L600's
+CLEARANCE FENCE (tier 0, load-bearing where cited) says a future-reading
+flag is not determined by finite positional data in general; THEOREM A
+says that on the designed chain the whole dependence collapses to
+\(\widetilde H\).  The last designed anchor is the tail's: the \(V=27\)
+witness (\(D=10\), \(m=3\), \(h=94\)) has designed rows
+\((94,10,28),(105,10,28),(116,10,4)\) — the third has
+\(Q=\widetilde H=4\) from \(H=D_3(x_{127})=6\), exactly the law.
+
+### The tail bound, and exactly how far it falls short
+
+> **LEMMA B (unconditional tail bound, candidate proof).**
+> \(H\le3\log_2(x_e+1)\).
+
+**Proof.**  \(x+1\) is multiplied by \(3/2\) at an odd step and does not
+increase at an even step (\(x/2+1\le x+1\) for \(x\ge0\)), so
+\(x_{e+j}+1\le(3/2)^j(x_e+1)\).  Since \(v_2(y+1)\le\log_2(y+1)\),
+\[
+3d(x_{e+j})-2j\le3\log_2(x_e+1)+3j\log_2\tfrac32-2j
+=3\log_2(x_e+1)-(2-3\log_2\tfrac32)j,
+\]
+and \(3\log_2(3/2)=1.7548\ldots<2\), so the \(j\)-term is negative and the
+maximum is attained at \(j=0\). \(\square\)
+
+Along one designed block \(x+1\mapsto\) at most
+\(\tfrac{3^D}{2^{D+1}}(x+1)+1\), so
+\(\log_2(x_e+1)\le\log_2(x_h+1)+m(\gamma(D)+\tfrac13)\) with
+\(\gamma(D)=D\log_23-D-1\).
+
+**The exact shortfall.**  Per added block, (NH) gains \(2D+2\) of budget.
+The cost side has two parts: the orbit grows, adding
+\(3\gamma(D)=1.7549D-3\) to LEMMA B's bound, and — because a designed
+chain of length \(m(D+1)\) pins \(x_h\) modulo \(2^{m(D+1)}\) — the root
+itself needs about \(D+1\) more bits per block, adding a further
+\(3(D+1)\).  Netting:
+\[
+\underbrace{2D+2}_{\hbox{gain}}\ \hbox{versus}\
+\underbrace{3(D+1)+3\gamma(D)}_{\hbox{cost}}=3D\log_23=4.7549D .
+\]
+The cost exceeds the gain by a factor \(\to 4.7549/2=2.377\).  Hence:
+
+> **PROPOSITION C (accounting; exact part + one heuristic input).**
+> Lengthening the designed chain cannot make (NH) hold via LEMMA B alone.
+> For a root of size \(\log_2x_h\approx m(D+1)\), LEMMA B gives
+> \(H\lesssim3mD\log_23=4.755mD\) against a budget
+> \(5D+(m-2)(2D+2)\approx2mD\), short by the factor above at every \(m\)
+> and every \(D\ge2\).
+
+The gain \(2D+2\), the orbit-growth cost \(3\gamma(D)\) and LEMMA B are
+exact.  The **root-size input is heuristic**: a chain of length
+\(m(D+1)\) pins \(x_h\) modulo \(2^{m(D+1)}\) (the parity word of the
+first \(W\) shortcut steps pins \(x\) modulo \(2^W\) uniquely), and the
+least element of that class is \(\approx2^W\) generically but need not
+be.  Measured over \(D\in\{4,6,10\}\), \(m=2,\ldots,10\) — 27 words,
+\(W\) from 10 to 110 — the least realizer's bitlength is \(W-\delta\)
+with \(\delta\in[0,9]\) and no growth of \(\delta\) with \(W\) (ratio
+\(\hbox{bits}/W\in[0.786,1.000]\), the small ratios occurring only at
+small \(W\)).  So the heuristic input is \(\log_2x_h=m(D+1)-O(1)\), the
+factor-\(2.377\) shortfall survives the correction, and the conclusion is
+a well-supported heuristic obstruction rather than a theorem.  A root
+family with \(\log_2x_h\ll m(D+1)\) would evade it; exhibiting one —
+equivalently, a periodic-word class whose least element is a constant
+*fraction* of its modulus — is a concrete open question this proposition
+poses, and the measurement above is evidence against it.
+
+So the obstruction is named exactly: **(NH) needs a bound on \(H\)
+strictly better than "the tail's first run can be as deep as the value is
+long".**  In practice the gap is enormous — the \(V=27\) witness has
+\(H=6\) against LEMMA B's \(309\) — because a descending tail has shallow
+early runs.  That is precisely the object the descent-tail potential
+\(\Gamma=3\log_2(x+1)-2k\) of
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
+is built to control, and it is where a proof of (NH) must come from; a
+longer designed chain is not a substitute.
+
+**Verification.**  `evidence/util/attenuation.py` (standard library,
+exact integers) checks THEOREM A against the \(V=27\) witness (predicted
+\((Q_0,Q_1,Q_2)=(28,28,4)\) and the pre-root anchor at clock 54 predicted
+at \(N_1-2=28\), both matching the measured rows) and against 12 fresh
+designed instances built by solving the parity word 2-adically for
+\(D\in\{4,6,10\}\), \(m\in\{2,3,4,5\}\) — every designed anchor's depth,
+exact clearance and pd flag matches the formula — plus LEMMA B on all
+thirteen instances and the per-block margin tables behind PROPOSITION C.
+Run `python3 evidence/util/attenuation.py`; every printed row must read
+`OK` and the summary line `ALL (A)-(D) AGREE: True`.
+
+**Fences.**  THEOREM A and LEMMA B are statements about the designed
+chain and its tail.  They say nothing about which seeds realize the chain
+at a clock past their own bitlength — the tape inequality is untouched,
+and by PROPOSITION C the attenuation mechanism does not buy it.  No
+uniform-in-\(V\) statement, no positive density, no divergence claim.
 
 ## Exact finite frontier
 
@@ -211,10 +362,38 @@ second instance for \(V\le25\), and \(n_{24}\) a third for \(V\le24\).
 The same integer does **not** settle \(V=27\) or \(V=28\): its own seed
 anchor \((0,12,27)\) has clearance exactly \(27\), so strictness
 terminates the prefix at once.  Again a failure of one seed, not a
-nonexistence statement.  Thus \(V=27\) is the first threshold not settled
-by the exact frontier recorded here.
+nonexistence statement.  A fourth exact rooted witness settles \(V=27\):
+\[
+n_{27}=14\,083\,839\,511\,624\,275\,732\,040\,723\,641,\qquad
+\operatorname{bitlength}(n_{27})=94.
+\]
+Its complete leading compliant pd-anchor prefix at threshold \(27\) is
+\[
+(r,d,Q)=(54,39,28),\ (94,10,28),\ (105,10,28),
+\]
+so the latter two anchors are post-tape with strict clearance \(28>27\).
+The next pd anchor \((116,10,4)\) terminates the compliant prefix.
+These are actual pd anchors with checked strict clearances; no
+pd-free/vacuous convention is used.  The rooted construction has reverse
+depth \(94\) with \(65\) odd reverse edges, root
+\[
+T^{94}(n_{27})=7\,324\,585\,146\,089\,280\,581\,463\,179\,893\,759
+=4\,788\,427\,775+2^{33}\cdot852\,693\,937\,030\,769\,952\,277,
+\]
+and the next thirty-three parity letters are \((1^{10}0)^3\).  Exact
+replay gives convergence clock \(742\).
 
-The evidence checker iterates both seeds to \(1\), uses the exact terminal
+At threshold \(28\), this seed's first pd anchor \((54,39,28)\) fails
+the strict condition \(Q>V\) by equality, so its compliant prefix at
+\(V=28\) is empty — a blocker for this seed only, not a nonexistence
+claim.  The witness \(n_{27}\) alone settles every threshold
+\(1\le V\le27\): its exact sweep has \(k(V)\ge2\) for all
+\(1\le V\le27\) (\(k=4\) for \(V\le3\), \(k=2\) for
+\(4\le V\le27\)).  Thus the exact finite frontier recorded here is
+settled through \(V\le27\), and the first unsettled threshold is
+\(V=28\).
+
+The evidence checker iterates every witness seed to \(1\), uses the exact terminal
 value \(D_3(1)=3\), propagates
 \[
 D_3(x)=\max\{3v_2(x+1),D_3(Tx)-2\},                 \tag{1}
@@ -358,6 +537,162 @@ degree-\(L\) polynomial in \(h\).  The finite conclusion still requires an
 explicit \(h\) at which the exact integer inequality is checked; the slogan
 "\(\rho>1\)" alone is not a certificate.
 
+## Shielded pre-history supply: the frontier is search-bound, not supply-bound
+
+**Exact computational evidence, tier 0**, for the word counts and the
+scaling table; **candidate proof awaiting adversarial audit, tier 0** for
+the shielding lemma; **heuristic (supply/demand accounting), tier 0** for
+the existence prediction.  No divergence statement, no uniform witness
+theorem, no H1 statement; the TENDING horn binds every H1-adjacent
+reading.
+
+> **LEMMA S1 (shielding, candidate proof).**  Let a run of depth
+> \(\Delta\) sit at clock \(s\) and be pd, so \(N=D_3(x_s)=3\Delta\).
+> Then for every earlier clock \(s-t\), the inherited clearance satisfies
+> \(D_3(x_{s-t})\ge3\Delta-2t\), and an anchor of depth \(\delta\) at
+> clock \(s-t\) is **harmless at threshold \(V\)** (i.e.
+> \(Q>\min(5\delta,V)\), the calculus's harmlessness criterion) as soon
+> as \(3\Delta-2t>\min(5\delta,V)\).
+
+**Proof.**  \(D_3(x_j)=\max(3d(x_j),D_3(x_{j+1})-2)\ge D_3(x_{j+1})-2\),
+so induction backward from \(s\) gives \(D_3(x_{s-t})\ge3\Delta-2t\).  An
+anchor's clearance is \(D_3\) at its own even exit, which lies at a clock
+\(\le s\), so the same bound applies to it; the criterion is then the
+calculus's. \(\square\)
+
+So one deep run buys a **shielded window** of roughly
+\(t<\tfrac32\Delta\) clocks in which anchors are harmless *without being
+compliant* — they are non-pd, which the guard accepts on its first
+alternative.  This is exactly the \(V=27\) witness's structure: a
+depth-39 run at clock 54, gap 1 before the root at clock 94,
+\(3\cdot39=117\) of clearance covering all 54 earlier clocks.
+
+### The supply count
+
+Define, for a shielding depth \(\Delta\), a window length \(r\) and a
+threshold \(V\),
+\[
+\mathcal N(r,\Delta,V)=\#\{w\in\{0,1\}^r:\ w_{r-1}=0,\ \hbox{every anchor
+of }w\hbox{ is harmless at }V,\ \hbox{given }D_3=3\Delta\hbox{ at clock }
+r\}.
+\]
+`evidence/util/shield_entropy.py` computes \(\mathcal N\) exactly by a
+backward dynamic program over the calculus (state: the inherited
+\(D_3\), and while inside a run its exit clearance and depth so far),
+keyed additionally by the number of odd letters.
+
+Measured at \(V=27\) (exact integers, no sampling):
+
+| \(\Delta\) | \(r=30\) | \(r=40\) | \(r=54\) | \(r=80\) |
+|---:|---:|---:|---:|---:|
+| 10 | \(2^{16.1}\) | \(2^{19.2}\) | \(2^{24.3}\) | \(2^{33.8}\) |
+| 20 | \(2^{26.2}\) | \(2^{29.5}\) | \(2^{37.9}\) | \(2^{51.6}\) |
+| 30 | \(2^{29.0}\) | \(2^{38.8}\) | \(2^{44.0}\) | \(2^{59.6}\) |
+| 39 | \(2^{29.0}\) | \(2^{39.0}\) | \(2^{52.7}\) | \(2^{64.7}\) |
+| 50 | \(2^{29.0}\) | \(2^{39.0}\) | \(2^{53.0}\) | \(2^{72.2}\) |
+
+The saturated entries are the point: with \(r\le\tfrac32\Delta\) the
+count is \(2^{r-1}\) exactly — **every** word is legal
+(\(\Delta=50,r=54\): \(9007199254740992=2^{53}\)).  At the witness's own
+parameters (\(\Delta=39,r=54\)) the count is \(2^{52.7}\), i.e. \(93\%\)
+of all \(2^{53}\) words.  Supply per clock is \(0.90\)–\(0.98\) in the
+useful regime, not a small entropy.
+
+### Supply against demand
+
+The construction has one 2-adic demand: \(x_h\) must realize the designed
+chain \((1^D0)^m\), which pins \(W=m(D+1)\) bits, plus \(L\) more if a
+descent tail is used to control \(H\) (the attenuation section above).
+Each legal pre-history word instead pins \(x_h\) *3-adically*, modulo
+\(3^a\) with \(a=\Delta+o\), and K-count's criterion \(x_h\le3^a\) leaves
+about one candidate per word.  So the expected number of witnesses at
+parameters \((r,\Delta,D,m)\) is
+\(\mathcal N(r,\Delta,V)\cdot2^{-(W+L)}\).
+
+At the \(V=27\) parameters: \(2^{52.7}\cdot2^{-33}=2^{19.7}\approx
+8\times10^5\) expected witnesses at \(h=94\) — and one exists.  At
+\(D=11\) (which by the calculus settles **every** \(V\le30\), since
+\(Q=3D-2=31\)) with \(W=36\): the accounting is marginal at \(r=38\) and
+comfortable at \(r=60,\Delta=40,h\approx101\), where it predicts
+\(2^{0.95\cdot60-36}=2^{21}\) witnesses.
+
+**Scaling.**  \(W\approx V+6\), so demand is linear in \(V\); the
+shielded window needs \(r\gtrsim1.05(V+6)\) and
+\(\Delta\gtrsim0.7(V+6)\), giving \(h\approx1.75(V+6)\).  Against the
+witness seeds of `evidence/certificates.json`:
+
+| \(V\) | 1 | 13 | 19 | 22 | 24 | 25 | 26 | 27 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| seed bitlength | 23 | 28 | 36 | 55 | 55 | 60 | 57 | 94 |
+| bitlength\(/(V+6)\) | 3.29 | 1.47 | 1.44 | 1.96 | 1.83 | 1.94 | 1.78 | 2.85 |
+
+The ratio is bounded in \([1.4,3.3]\) across the whole settled range:
+**witness size is linear in \(V\)**, at roughly \(2V\) bits, exactly as
+the accounting predicts.
+
+### What this says about the frontier
+
+The recorded supply picture for *random* seeds is
+\(P(Q>V)\approx2^{-0.68V}\) with a soft critical
+\(V^\ast\approx13\!-\!14\).  That is a statement about sampling, and the
+rooted construction is not sampling: its cost is linear in \(V\), and the
+shielded window's word supply exceeds the 2-adic demand by tens of bits.
+So the frontier's crawl past \(V=27\) is **not** a supply barrier.  The
+beam evidence agrees: at \(D=11\) and \(D=12\) every envelope has
+compliant designed rows, and the only failing quantity is the guard-legal
+tape gap, whose best recorded value is a \(+2\)-bit deficit at \(D=12\) —
+a near miss, not a wall.
+
+The obstruction is the *search*, priced exactly as follows.  The parity
+word of the first \(k\) shortcut steps determines \(n\) modulo \(2^k\),
+one bit per letter.  So the tape condition \(n<2^h\) says: **\(n\) is
+determined by the first \(h\) letters alone**, i.e. by the pre-history
+and the shielding run.  Once those are chosen, \(n\) is the unique
+residue below \(2^h\), and the word at clocks \(h,\ldots,h+W-1\) is
+*forced* — there is no freedom left to make it the designed chain.
+Matching it is a \(2^{-W}\) coincidence per candidate, so a construction
+that enumerates shielded \((\hbox{pre-history},\hbox{shield})\) prefixes
+and tests the forced continuation needs about
+\(2^{W}=2^{3(D+1)}\approx2^{V+6}\) candidates — \(2^{33}\) at \(V=27\),
+\(2^{36}\) at \(D=11\).  Exponential in \(V\), and the same count arrives
+from the supply side: expected yield \(\mathcal N\cdot2^{-W}\ge1\) is
+exactly the statement that \(\mathcal N\) has to reach \(2^W\).
+
+**What this does and does not say about the beam.**  The \(V=27\) witness
+was found by a beam of width \(4\times10^4\) — nine orders of magnitude
+below \(2^{33}\).  So the beam's size-guided pruning is *enormously*
+better than blind enumeration, and nothing here says it is the wrong
+instrument.  \(D=11\) raises the demand by a factor \(8\) only, which
+makes the observed \(+5\)-bit floor the interesting datum: it is repeated
+across all nine seeds at that width and depth, and the \(+2\) at
+\(D=12\) shows the deficit is not monotone in \(D\).  A beam that grows
+reverse paths and prunes by size must *discover* the shielding run — a
+stretch of \(\Delta\approx40\) consecutive odd inverses, a class of
+3-adic density \(3^{-40}\) — before that run's clearance can pay for
+anything, so a beam not seeded with the shield spends its width on states
+that cannot pay; a beam that starts from it does not.
+
+**Verification.**  `evidence/util/shield_entropy.py` — standard library,
+exact integer counts, no sampling — prints the supply table, the demand
+column, and the witness calibration row (\(\Delta=39,r=54,V=27\):
+\(7407597695649225\) words \(=2^{52.7}\), supply/clock 0.976, and
+\(817794281061328\) words at the witness's own odd-count \(o=26\)).
+`evidence/util/validate_shield_dp.py` validates the dynamic program two
+independent ways: against brute-force evaluation of every word
+(\(\Delta\in\{6,10,15,20\}\), \(r=2..14\)) and against 128 exact integer
+orbits built by 2-adic word-solving, whose pd/compliance is read off the
+\(D_3\) field from the definitions — it must print `OVERALL: PASS`.
+
+**Fences.**  LEMMA S1 is a one-line consequence of the calculus and is a
+candidate proof.  The counts are exact.  The **existence prediction is a
+heuristic accounting**: it assumes the 3-adic class of a pre-history word
+and the 2-adic class of the designed chain are equidistributed against
+each other, which is standard practice for such counting but is not
+proved here, and it is exactly the assumption K-count's "the growth is
+not free" caution warns about.  Nothing here proves a witness exists at
+any \(V\ge28\); it predicts one and gives the construction to test the
+prediction.
+
 ## Two exact closure obstructions
 
 ### One ternary digit is lost
@@ -453,6 +788,58 @@ timeout 600 python3 evidence/util/exact_good_beam.py \
   --good-small-pct 50 --good-hash-pct 10 --hash-seed 0 \
   --output evidence/output/beam_v26_small.json
 ```
+
+## Repaired beam floor and the exact V=28 boundary
+
+**Computational evidence; tier 0.**
+
+For a reverse depth \(h\), the beam's tape-crossing decision uses the
+lawful floor
+\[
+F_h=\min\{\operatorname{bitlength}(x_0)-h:
+          \texttt{cp\_count\_after\_root}\geq2\}.
+\tag{D4}
+\]
+The minimum over *all* retained states is only a search diagnostic: it
+mixes states that do not carry the required compliant prefix and
+therefore cannot support a width-versus-floor decision.  A mutation
+fixture makes the distinction exact at \(h=10\): the mixed minimum is
+\(-2\), created solely by a guard-illegal state, while (D4) is \(+2\).
+The evidence driver also recomputes (D4) on all 28 pinned beam records.
+
+The exact V=27 certificate leaves \(V=28\) as the first unsettled
+threshold.  At \(V=28\), fifteen heuristic beams completed their
+requested envelopes without finding a witness:
+
+- nine depth-140, width-40000, equal-\(D=11\) runs, each with final and
+  minimum lawful floor \(5\);
+- four depth-120, width-40000, equal-\(D=12\) runs, with lawful floors
+  \(7,10,2,10\);
+- two depth-140, width-40000, minimal-design runs, each with lawful floor
+  \(23\).
+
+Two wider runs are fixed checkpoints only: equal-\(D=11\), width 240000,
+through depth \(47\) with lawful floor \(11\); and equal-\(D=12\), width
+160000, through depth \(42\) with lawful floor \(16\).  They are not
+completed envelopes.  Beam pruning is heuristic.  Therefore these dry
+records prove neither nonexistence at \(V=28\) nor any structural
+width-versus-floor bound.
+
+The exact fixed-orbit calibration on \(n_{24},n_{25},n_{26},n_{27}\)
+checks the integer clearance and depth ceilings independently of the beam
+search.  It does not turn those ceilings into a word-side exclusion and
+performs no search beyond the settled frontier.
+
+The evidence driver invokes `evidence/util/test_repaired_floor.py` on the
+mutation fixture and all 28 pinned beam records
+(`evidence/assets/beam_records/`, bytes checked against the manifest),
+`evidence/util/compile_v28_boundary.py` for the fifteen completed
+envelopes, the two checkpoints, the strict V=28 blocker and the
+no-nonexistence scope, and `evidence/util/free_zone_calibration.py` for
+the four exact fixed-orbit cases.  The beam JSON files are immutable
+search inputs, not evidence by their presence: the driver revalidates
+their row indices, parameters, lawful floor statistic, completion status,
+and witness field on every invocation.
 
 ## Uniformity pin
 
