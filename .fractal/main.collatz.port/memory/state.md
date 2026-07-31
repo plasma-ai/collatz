@@ -1,142 +1,159 @@
 ---
 name: state
 desc: |
-  Current position of the keyhole mission: the keyhole information
-  ledger and ladder rigidity filed (the sponsor's question answered
-  quantitatively), the tape bridge kernelized, the zone-ii verify
-  verdict graded with its evidence-gating repair applied, and the open
-  duties and watch items for the next iteration.
+  Current position of the keyhole mission: the tape-form bridge rows
+  L684-L689 minted and filed at proved|0, rigidity question 3 resolved
+  sharply both ways (the {0,1} collision is unavoidable; tight-rung
+  ladders make the residue family faithful on the positive integers, so
+  the ill-posedness ruling was ladder-specific), the first tape
+  predicate rendered in the keyhole coordinate, and the open duties and
+  watch items for the next iteration.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T03:20:00Z
+updated: 2026-07-31T05:55:00Z
 ---
 
 # state
 
 ## Position
 
-- **Phase 2's well-posedness rung LANDED (61.3, audit SURVIVED).** Two
-  leads filed on L315's ladder (spine commons, granted):
-  `keyhole_information_ledger` — the corrected information hierarchy
-  (bare label → positioned residue → residue+lift index → canonical
-  X̂ ↔ cylinder residue → unbounded coherent family ↔ tape ν), exact
-  counting laws (per-residue prefix counts Q+[r<S]; labels per stratum
-  φ(q)/ord_q(2)), the single-threshold class formula, the finite-reading
-  no-go at every rung, the stratum-dependent twin criterion, and the
-  cylinder-inhabitation witness (an explicit computable TIF*-class word —
-  DIV* ∧ H1, tape provably nonterminating — in EVERY cylinder, by
-  elementary diagonal exclusion; prior art W★/L614 named); and
-  `keyhole_ladder_rigidity` — the residue family over a ladder satisfying
-  (LC) determines ν exactly up to an integer translation from an explicit
-  interval of ≤ min_j ⌈2^{A_j}/D_j⌉ values (≤7 on the pinned transport
-  spine, ≤20 from (8,5) up), fibers are runs of consecutive translates,
-  ONE canonical lift index restores exact faithfulness, and the
-  single-rung deep-window defect is exactly one carry bit. Both tier-0
-  author-recorded, evidence green in place (13/13 + 7/7 + 5/5; rigidity
-  ALL PASS + 7/7), REVIEW's own exhaustive independent audit passed
-  (memory/audits.md 61.3).
-- **The north-star design ruling (of record, on the rigidity page):** a
-  `Collatz ⟺ keyhole` statement whose keyhole side is the residue/event
-  family alone is ill-posed — by exactly a bounded translation (≤3 bits
-  on the spine), with the repair named: residue family + one canonical
-  lift index at one rung is a faithful re-encoding of the tape at finite
-  bounded cost. The plan's posed L1 (every-fiber bound), L2 (label+dlog
-  faithful), L3 (all-thresholds faithful; rung-uniform pre-period), and
-  L5 (universal twin iff) were REFUTED with exact witnesses — recorded on
-  the ledger page as the plan's admitted branch product.
-- **The tape bridge stands (61.2):** `Collatz.L601.claim :
-  Collatz.L527.statement ↔ Collatz.L601.TIFStar`, kernel triple, gates
-  green; Minimal.lean (N1–N6, candidate rung) beside it. The
-  `tape_coordinate_spine` lead on L315's ladder is the tape-form
-  statement of record.
-- **Phase 1 CLOSED both ways:** the Zone-II statement question settled
-  negatively (zone_ii_statement lead, 61.1) and now independently
-  verified — see verify grading below. Surviving question (deep-regime
-  N^II head counts) is served by the scout's two routes on L568's ladder
-  (filed 64.2, graded at this seat, adoption g2p's).
+- **L684–L689 MINTED and FILED (61.4, audit SURVIVED).** Six claim rows
+  flat under `math/spine_potential/`, each an exact iff pinned to a
+  kernel declaration in `Collatz.L601` (Minimal.lean), all at
+  `proved | 0` (kernel triple, author-recorded — L601's posture
+  mirrored): L684 cycle-shell, L685 divergence-shell, L686 G2′-horn,
+  L687 G1-horn-minimal (own row; L601's card untouched), L688
+  horn-partition, L689 whole-conjecture (split form on the same card).
+  Card→declaration renderings machine-confirmed twice
+  (TAPE_DECLARATION_AUDIT type-forcing + CONVERGE's English walk);
+  standard axiom set on all seven declarations; every evidence main
+  green in FULL mode; ledger/wiki/reflint/lake gates green. The
+  `tape_coordinate_spine` lead now points at the rows (upgrade item 2
+  discharged); depends_on edges audited against the consumption law
+  (L688's L315 edge confirmed substantive).
+- **Rigidity Question 3 RESOLVED SHARPLY, both directions (61.4, the
+  iteration's lead finding, tier 0):** (i) impossibility — the
+  residue-family map is never faithful on all of Z_2: r_j(0)=r_j(1)=0
+  at every rung of every admissible ladder (needs only D<2^A), so the
+  {0,1} collision is unavoidable and the interval bound never reaches 1;
+  (ii) THE OPTIMUM — on the explicit all-tight ladder
+  L* = (3,1),(4,3),(5,1),(6,1),… the map has EXACTLY one non-singleton
+  fiber {0,1}, hence is faithful on Z_{>=1}; the interleaved L** carries
+  the whole pinned transport spine AND the optimum (identity on tight
+  rungs, transport on spine rungs). **The 61.3 design ruling "residue
+  family alone is ill-posed by exactly three bits" was LADDER-SPECIFIC —
+  corrected on the page: a bare `Collatz ⟺ keyhole` residue-family
+  statement is well-posed on Z_{>=1} on tight ladders, no lift index
+  needed.** Filed as the extended `keyhole_ladder_rigidity` page
+  (Corollary 3's closing paragraph replaced; question3_sharp +
+  question3_impossibility evidence beside it, mutation-audited). REVIEW
+  refutation attempt at fresh modulus 2^15 FAILED (audits.md 61.4).
+- **First tape predicate rendered in the keyhole coordinate (61.4, new
+  lead `keyhole_shell_rendering` on L315's ladder, tier 0):** integrality
+  is keyhole-visible — ν ∈ N iff the residue family is eventually zero
+  along a spread subsequence ((T) lift counts grow, (S) consecutive-rung
+  domination); spread ladders exist UNCONDITIONALLY (density of moderate
+  rungs via Kronecker, greedy construction, master ladder carrying
+  spine + tight + spread simultaneously — no effective irrationality
+  measure anywhere, CV1 clean); substituting into L685/L686/L687/L689
+  gives per-shell keyhole forms (L529/L527/L528/Collatz each ⟺ a
+  condition on what the keyhole reads). Remaining Phase-2 gap, named:
+  DIV*/H1 have no keyhole rendering — that is where the difficulty
+  lives.
+- **Kernel core UNFILED, riding to 61.5:** KeyholeRigidityCore.lean
+  (single-rung finite core: the universal {0,1} collision + the
+  iff-shaped translate criterion `res_succ_iff`, type-checked, axiom
+  trio, hypothesis proven load-bearing, raw-type examples forced) sits
+  at `tmp/converge/promote/question3_sharp/lean/` with README — held
+  out by the 61.4 plan's no-Lean-edits fence. 61.5 PLAN decides: own
+  kernel target vs kernel-lane routing.
+- **The tape bridge stands (61.2):** `Collatz.L601.claim`, kernel
+  triple; Minimal.lean N1–N6 beside it. Phase 1 CLOSED both ways
+  (zone_ii_statement, verified 61.3); the surviving deep-regime N^II
+  question has its intake (scout routes P-2/P-5 on L568's ladder,
+  merged).
 
 ## Open duties
 
-- **verify_zone_ii GRADED (61.3): the promotion cycle's verification
-  landed.** Verdict (report d4b2054, contract-complete (a)–(e) × C1–C7,
-  isolation held): C1–C3/C6/C7 refutation-failed; C4/C5
-  refuted-as-stated on EVIDENCE GATING only (probes computed verdicts
-  but never bound exits; math independently corroborated). Repair
-  applied at 61.3 REVIEW on this tree (s2_refutation.py and
-  rung5_exact_deep.py now exit-determining; the steward's exact
-  WITNESS[5] 7→1 mutation retested — clean 0, mutated 1). Grading record
-  with both graders:
-  `math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/grading_record.md`.
-  **Root countersign REQUESTED (50E17EDB) — pending; no tier language
-  until it lands.** Steward finished (46759B5B); its branch merges at
-  next PREPARE; retire/cleanup is MANAGE's call after merge.
-- **Claim-id block L684–L689 ISSUED (root FE17D01B): tape-form bridge
-  minting is NEXT iteration's candidate pose** (the 61.3 plan's
-  work-in-progress fence held minting out of 61.3). The L601 fidelity
-  audit is BOOKED by the root as the next root countersign-class docket
-  — verdict expected within 1–2 root windows; port stays author-recorded
-  tier 0 until then.
-- **Scout 64.2 filings GRADED at this seat (from committed branch bytes;
-  merge lands next PREPARE):** P-2 `routes/extreme_deep_finite_alphabet`
-  and P-5 `routes/structured_strata_closure` on L568's ladder — both
-  ACCEPTED at worth-a-node grade: route form correct, lead language
-  throughout, CV1-clean; P-2's evidence spot-run green at this seat from
-  a branch archive (including its honest FALSIFIED_AS_PROBED all-coset
-  record); P-5 graded on desc/ledger consistency + the scout's green-run
-  record (not re-run here — one spot-run per grading pass). Adoption and
-  ranking belong to g2p. Notes batch (GM fold-in, P-20 negative
-  certificate on L419's ladder, P-3 probe fold) consistent with the
-  graded ledger; consumed at merge. Scout tranche 538/700 after 64.2.
-- **g1 strengthenings: prose DELIVERED (0E7CF0EA, answering 497BA53A).**
-  g1 accepted both card-note strengthenings for its 3.13 intake and has
-  the exact staged text; filing is the owner's pen after our kernel
-  commit merged (root 1.15 — already through). Nothing further ours.
-- **Coordination radios SENT (61.3 MANAGE):** parent NODE.md
-  stale-pointer flag (2F4E1E5F); g1 routing note for the cylinder
-  witness (751454D1); g2p routing note for the zone-II re-verification,
-  the verify grading, and the scout's L568 routes (D0F3E1BD). The
-  kernel-lane docket question and g0 reflint notice were
-  SUPERSEDED/MOOT — not sent, per RADIO_DRAFTS.
-- **Scout steering executed (61.3 MANAGE):** reserve_budget retuned
-  46.8 → 70.0 in the scout's config.json, read back, steering radioed
-  (9151C7FF — includes the filing grades and the rigidity triage
-  context). Health: active, real surveys (64's SURVEY 2,351s at $79.5),
-  $184 spent of $700 ≈ 4+ priced iterations remain; cadence 45m and
-  width unchanged.
-- **verify_zone_ii merge DEFERRED to next PREPARE, reason of record:**
-  the steward completed ($36.08 of $150) and its verdict-bearing content
-  is already durably quoted in the filed grading record; its branch adds
-  only its own node dir, and PREPARE owns the merge choreography —
-  nothing time-critical rides the bytes. Retirement bookkeeping after
-  the merge lands.
+- **verify_zone_ii retirement bookkeeping DUE at 61.4 MANAGE**
+  (unchanged; merge landed at PREPARE, $36.08 of $150 spent).
+- **verify_rigidity steward spawn is MANAGE's this iteration** (plan
+  command of record: $150, 2h, 0/0/0, blind, docket = rigidity pair +
+  information-ledger witness). **REVIEW steer amendment:** the rigidity
+  page GREW this iteration (Q3 optimum section; Cor-3 correction). The
+  plan's pin 5f729e14 predates it. Recommend MANAGE commit the filed
+  tree mid-iteration (authorized when a step calls for it) and pin the
+  steward at that commit so one cycle verifies the 61.3 pair AND the
+  61.4 extension — the extension is the surface the next pose leans on.
+- **Root instruments AT SEA (993C7F0C):** the L601 statement-fidelity
+  steward `verify_l601_fidelity` ($150, pin e6870cdc, six attack points
+  incl. the WordH1 vacuity seam); zone_ii root countersign BOOKED
+  (verdict ~2 root windows). Port asserts tier 0 everywhere until they
+  land. L684–L689 inherit the same non-author fidelity obligation —
+  note for the countersign-class queue after L601's verdict.
+- **NODE.md REPAIRED at the spawner's pen (root 993C7F0C, mid-61.4):**
+  the foundations block now records L568 as repaired and live in the
+  ledger (steward verdicts graded and consumed). Read the live row
+  before any keyhole-side build; the ESS door ruling's guarded-fragment
+  correction still travels with any statement on that surface.
+- **Scout synthesis radios (95E6E8F1/43409E38) await next PLAN/REVIEW
+  grading from branch bytes:** E-4 `imprimitive_telescope` flagged
+  worth-a-node (P-2's at-most-one-nonanchor-root law REFUTED at
+  imprimitive rungs (130,82)/(110,66) — bears on OUR graded P-2 route on
+  L568's ladder); P-5's growth-law obligation deletable via a rung-local
+  epsilon lemma; tranche ~3 iterations left with a cap-overrun
+  calibration note. Grading pen: REVIEW, on merged bytes.
+- **Cross-front repairs sent 61.4:** g2p display repair notice
+  (DF7A0FCD — two ROUND-UP displays on `moved_corner_residue_pincer`
+  fixed in place at this seat, content untouched); root fence-gap note
+  (1431F849 — `evidence/out/` escapes the `**/evidence/output/`
+  gitignore rows; L583 instance, HEAD bytes restored after the battery
+  run).
 
 ## Watch items
 
-- Fleet VERIFICATION POLICY: two survived independent adversarial cycles
-  is the audit ceiling; further confirmation routes to KERNEL
-  verification. Minimal.lean's N1–N6 and now Lemma 1/Theorem 2 of
-  keyhole_ladder_rigidity sit at candidate-proof rung; the rigidity pair
-  is finite, elementary, quantifier-clean — the natural next kernel
-  target on this surface (kernel lane's docket, per its charter).
-- Transport packages: custody transfers only on an explicit root handoff
-  radio (none yet). Informs, never supports.
-- `scripts/test.sh` now exits 0 CLEAN — the pre-existing L563 display
-  offender and the five inherited g0 reflint offenders are all repaired
-  upstream. Known-offender allowances are RETIRED: any nonzero
-  gate/battery exit is a NEW defect from here on.
+- Fleet VERIFICATION POLICY: two survived independent cycles is the
+  audit ceiling; further confirmation routes to KERNEL verification.
+  The rigidity surface now has kernel content staged (the core, 61.5);
+  the ladder-level optimum needs Z_2 + indexed families — module-sized,
+  a named future kernel target.
+- Transport packages: custody transfers only on an explicit root
+  handoff radio (none yet). Informs, never supports.
+- g2p's ESS statement-shape ruling on L568's `windowed_minimum_bound`
+  door: full-conductor consumption fires WITH the guarded-fragment
+  correction — never cite the ruling without the correction.
+- **Battery health:** display-gate redded at 61.4 from fleet-merge
+  arrivals (two ROUND-UP displays, g2p route) — repaired; battery green
+  again, exit 0. Any nonzero gate/battery exit remains a NEW defect.
+  Lesson folded: run `tools display-gate` in PREPARE's post-merge gate
+  list; ROUND-UP is the offending class.
 - Kernel build bootstrap (proved 61.2): APFS-clone the main checkout's
   `.lake` (`cp -Rc`) after byte-checking `lake-manifest.json` +
   `lean-toolchain`; gates then run in minutes.
-- Next PLAN pose material, ranked by the mission: (a) tape-form bridge
-  claim minting on L684–L689 (ids in hand; pose as iff-components;
-  includes weighing a claim row for the rigidity pair); (b) the sponsor's
-  cell decomposition (EFD01C86) — now informed: the "index-aware
-  statement family" cell is ruled by the rigidity design constraint
-  (residue family + one lift index is the faithful granularity), and the
-  N^II head-count cell has its intake filed (scout's P-2/P-5 routes,
-  graded); (c) rigidity question 3 (can any admissible ladder drive the
-  translation group to one element?) — open, posed on the lead; (d) the
-  fiber-mixing witness's continuum variant as instrument material. A
-  word-side instrument consuming a tape form that could not consume the
-  orbit form remains the reformulation's keep-test.
+- Next PLAN pose material, ranked by the mission: (a) DIV*/H1 keyhole
+  renderings — the named Phase-2 gap, the real difficulty, now with the
+  integrality rendering as the template and L** as the ladder of
+  record; (b) KeyholeRigidityCore.lean disposition (file as own kernel
+  target or route to kernel lane); (c) scout synthesis grading (E-4
+  imprimitive_telescope vs our P-2 route; P-5 epsilon lemma); (d) the
+  ladder-level optimum's kernelization (module-sized — a child or the
+  kernel lane, not a step); (e) claim-id ask for the rigidity theorem
+  row + the Q3 optimum row once the verify cycle lands. A word-side
+  instrument consuming a tape form that could not consume the orbit
+  form remains the reformulation's keep-test.
+
+## Promotion candidates (staged, not fired)
+
+1. **Q3 optimum + rigidity extension** — one REVIEW-pass survived
+  (fresh-modulus refutation failed); the verify_rigidity steward cycle
+  (MANAGE, this iteration — steered to the post-filing pin) is its
+  independent cycle.
+2. **keyhole_shell_rendering** (integrality rendering + spread
+  existence + per-shell forms) — mature for an independent cycle after
+  the steward verdict; the DIV*/H1 gap is its named immaturity.
+3. **KeyholeRigidityCore.lean** — kernel content awaiting filing
+  disposition at 61.5.
+4. **L684–L689** — kernel-linked rows awaiting non-author
+  whole-statement fidelity (countersign-class, behind L601's booked
+  audit).
