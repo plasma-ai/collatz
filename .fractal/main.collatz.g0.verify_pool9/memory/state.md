@@ -1,3 +1,13 @@
+---
+name: state
+title: verify_pool9 — node state
+desc: ...
+tags: []
+sources: []
+created: 2026-07-31T15:25:27Z
+updated: 2026-07-31T15:25:27Z
+---
+
 # verify_pool9 — node state
 
 ## Standing rules (read first every PREPARE)
@@ -62,13 +72,27 @@
 
 ## Docket position
 
-- Lot 1 (degree_two_carry_forms decision page): NOT STARTED — next.
-- Lot 2 (relative_phase_wall page): not started.
+- Lot 1 (degree_two_carry_forms decision page): FILED — verdict
+  **refuted-as-stated** (Theorem D composite-modulus witness at N=175;
+  universal wall, Lemma A, E/E', F, G/H, empty-Z vacuity all survived
+  attack). Report section complete; harness
+  `harness/lot1_degree_two_carry_forms/rerun.sh` green; AUDIT verdict
+  SURVIVED (see memory/audits.md). COMMIT owes the lot-1 completion note
+  to the parent.
+- Lot 2 (relative_phase_wall page): not started — NEXT.
 - Lot 3 (certificate_admission_price criterion + state-interval law): not
   started.
 - Lot 4 (small_order_strata_sieve succinct gcd identity + corner
   elimination): not started.
 - Lot 5 (m=3 corner pin): not started.
-- Report skeleton / RECORD.md: not yet created.
-- Subscription self-check at first PLAN: pending (mandatory; PREPARE already
-  observed subs empty — PLAN re-runs and records it for the report).
+- Report skeleton: `report/report.md` live (header + independence filled,
+  lots 2–5 honest pending stubs); root `RECORD.md` current.
+- Subscription self-check at first PLAN: DONE — `fractal radio subs` printed
+  header only (`sub_id,node,target,channel,created_at`), zero rows, nothing
+  auto-wired, nothing consumed; inbox 0 unread / 0 total at the same read.
+  Record verbatim in the report's independence section.
+- Report home decided (prior-pool precedent read from the pin's committed
+  bytes): `report/report.md` (pool7 heading skeleton), `RECORD.md` at node
+  root (de_pool5 format), `harness/extract.sh` + `harness/lot<N>_<name>/`
+  legs. Frozen-geometry fact: fork point `1e851280` is the pin's direct
+  parent (pin = fork + 1, the 2.15 auto commit).
