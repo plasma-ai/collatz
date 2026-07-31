@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T09:38:42Z
+updated: 2026-07-31T15:11:55Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -96,6 +96,23 @@ instrument reaches exactly the two-term-reducible strata (one bit
 per stratum). Bounds the opposite-symbol route. Reopen for a
 reduction making the target class two-term-reducible, or an
 additive-multiplicative bridge with a named sign-site.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/franklin_involution_closure_fibers/_index|franklin_involution_closure_fibers/]]: Open lead (wild-card lane): a Franklin-style sign-reversing
+involution on enriched closure fibers targeting N_0 = 0 by the
+pentagonal mechanism. The necklace-local instantiation is exactly
+falsified: every necklace size divides the odd corner A, so any
+necklace-preserving involution has a fixed point — at the twin AND
+at the forward corner alike. Any surviving version must mix
+necklaces or carry signed states whose orientation consumes the +1.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/gamma_fixed_point_quantization/_index|gamma_fixed_point_quantization/]]: Open lead: the Bezout generator's cyclic action Gamma = <g> on
+Z/N quantizes hit counts at the distinguished phase 0 — counts on
+free equations are Gamma-orbit-constant with |Gamma| dividing F(0),
+and the closure-word fiber at 0 is rotation-invariant with A
+dividing the admissible hit count. Exact lemma survived toy
+exhaustion; the dihedral (reversal) upgrade is killed by an exact
+twin witness. Upgrade path: a phase-specific upper bound beating the
+quantum.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]:
 Open lead: L153(d), kernel-held, proves a non-root closed +1 backward-chain
@@ -187,6 +204,15 @@ cell merges two. Three partial translations and two impossibility checkpoints
 price the gap; "one Banach-Tarski invariant" becomes four typed constructions
 plus three bridge theorems.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/polynomial_value_divisibility_at_two/_index|polynomial_value_divisibility_at_two/]]: Open lead (reformulation, equivalent, zero-cost bridge): with
+f(x) = x^A - (x+1)^K and F_w(x) = sum_j (x+1)^(K-j) x^(q_j), the
+corner closure demand is exactly "f(2) | F_w(2) for some admissible
+w" — divisibility of one polynomial value by another at the single
+point x = 2, the +1 being the substitution 3 = 2 + 1 itself. No
+published theorem forces structure from divisibility at one point;
+filed as the clean frame and natural home for any future
+polynomial-abc-at-a-point progress.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/purchase_band_ladder/_index|purchase_band_ladder/]]: Open lead: the purchase economics of the corner ground as measured law
 -- the three purchase artifacts (class census, window sweep, floor
 raise) nest strictly in strength in the reverse order of price, the
@@ -220,6 +246,14 @@ T-components. That exactness is also the obstruction: the orbit partition IS
 the component partition, and descent statistics project to undirected T-paths,
 so neither supplies an invariant the dynamics does not already carry.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/small_m_exact_cvp_compressions/_index|small_m_exact_cvp_compressions/]]: Dead lead: exact CVP via structured classes at small-m compressions.
+The monomial hope is exactly falsified — canonical Gauss reduction
+of the m = 3 kernel basis leaves the signed 2-3-monomial class in
+111/111 toy splits (first kill at (3,7): remainder primes 11, 17).
+The unreduced monomial basis formula itself is verified and kept.
+Reopen only with a non-monomial exact form (piecewise
+continued-fraction or symbolic-Gauss) proved at toys first.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/split_support_three_frame_rung/_index|split_support_three_frame_rung/]]: Lead (tier 0): on the area-3 split-support stratum the defect is two
 carry monomials with stripped coefficients in {1,5,7}; three shift
 frames close all 979,308 interior configurations at j = 7, 8
@@ -231,6 +265,15 @@ cyclic coverage at constant 20; through j = 20 the corridor fails
 exactly at the a_j = 1 negative-margin levels {12, 13, 15, 18, 19}.
 Independent adversarial acceptance open. The three-singleton residue
 is a dense-comparability wall, not coefficient growth.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/staircase_descent_theorem/_index|staircase_descent_theorem/]]: Open lead (designed, missing mathematics): a descent theorem for
+vanishing sums of the closure lift's staircase shape — every
+vanishing signed 2-3-monomial sum of the step-2 shape decomposes
+into cell-relation applications plus relations from an explicitly
+bounded family. The naive form (no staircase constraint) is FALSE
+by the binary-expansion-of-3^k counterexample; the theorem must
+consume the staircase. First step: the toy-cell decomposition
+census.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/straddle_class_frontier/_index|straddle_class_frontier/]]: The multi-seam shell frontier is the STRADDLE class: seams on
 opposite sides of the T/H window, where no single unit shift
@@ -248,6 +291,14 @@ generate an inverse monoid of partial injections, and the Paterson universal /
 Exel tight groupoid localizes it keeping the domains as idempotents. CGH's
 pseudogroup Folner/Tarski theory makes the amenability fence well-posed; the
 tight C*-algebra houses Mori's isometries.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/two_base_exact_evaluation/_index|two_base_exact_evaluation/]]: Open lead: a q-Lucas-style exact-evaluation program for the
+(2,3)-deformed binomial structure of the closure sum, consuming only
+the cell relation. The channelized congruence law survived exact
+probing; the scalar and visible-affine instantiations are falsified
+(47/100 block tests, both exact controls passing). The named
+obstruction every re-entry must control: the 3^l suffix-count
+channel.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/window_minimum_sweep/_index|window_minimum_sweep/]]: Lead (pricing, measured): g1's cheapest known purchase is the
 window-restricted minimum sweep -- the 2999134612042387894158

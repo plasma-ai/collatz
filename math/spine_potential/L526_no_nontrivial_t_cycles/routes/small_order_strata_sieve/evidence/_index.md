@@ -7,12 +7,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:34:56Z
-updated: 2026-07-31T06:39:55Z
+updated: 2026-07-31T15:15:12Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/_index|bcz_gcd_mass_ledger/]]: The extended corner scan and radical-mass ledger: probe.py finds
+G_d = 1 for all d <= 100000 (reproducing the committed 20000-prefix
+digest); aggregate_audit.py independently confirms via one gcd
+against the exact 2,084,082-bit product of all H_d, with a
+planted-conductor control. Exit 0 = green.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip/_index|bilinear_gcd_strip/]]: The bilinear plus-minus gcd identity probe: exact identity checks
+over exhaustive (c, e) boxes at five cells plus the twin, the
+planted corrupted-H control, and the |D| <= 10000 determinant-strip
+corollary regenerated from the committed corner scan.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/mann_cj_dz_trichotomy_transport/_index|mann_cj_dz_trichotomy_transport/]]: The trichotomy-skeleton probe: exhausts all 106,854 residual
+supports at d in {6,18,28}, checks every exact rational relation
+space equals the span of contained signed prime polygons, and
+certifies the rank over Q (Hadamard 216 < 1000003). Exit 0 = green.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/succinct_identity/_index|succinct_identity/]]: The succinct-identity scan: succinct_gcd_identity.py proves and
 checks gcd(Delta, cleared(g^d-1)) = gcd(Delta, 2^d-1, 3^d-1) at six

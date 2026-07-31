@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-31T06:40:36Z
+updated: 2026-07-31T15:17:06Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -143,11 +143,24 @@ window, no per-m ladder. Lead language throughout.
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/_index|small_order_strata_sieve/]]: Open route: factorization-free small-order elimination at the full
 modulus via the proved identity gcd(Delta, cleared(g^d-1)) =
 gcd(Delta, 2^d-1, 3^d-1), O(d)-bit per order. Corner scan: G_d = 1
-for all d <= 20000, so every prime of the corner modulus has
-ord_p(g) > 20000. The two-branch transfer dichotomy is false: the
-third branch (Phi_d | R_d != 0) is inhabited, half-turn symmetric,
-routing to the two-term-reducible strata. Posed: repair the branch;
-extend the scan.
+for all d <= 100000, so every prime of the corner modulus has
+ord_p(g) > 100000; radical-mass ledger certified at
+2,084,081 <= sum log2 H_d < 2,084,082 bits, below 6.5e-15 of A-74.
+The two-branch transfer dichotomy is false: the third branch
+(Phi_d | R_d != 0) is inhabited, half-turn symmetric, routing to the
+two-term-reducible strata; the Mann/Conway-Jones/Dvornicich-Zannier
+vanishing-sums classification is the recorded published repair
+skeleton. Posed: rebuild the word-level R_d harness, repair the
+branch on the CJ/DZ skeleton; extend the scan.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate/_index|theta_quotient_phase_certificate/]]: Open route: the discrete-Gaussian theta quotient (Banaszczyk /
+Aharonov-Regev) evaluated AT the literal avoiding phase t = 0 -- the
+one published quantitative technology whose deciding quantity
+consumes the target coset. Toy-scale rational Q < 1 certificate
+computed exactly at a 46-dim (7,5) exemplar with planted-hit and
+twin controls. Posed: the per-translate overlap lemma (<= 1,730 source
+residues per signed coordinate translate) that would make the
+certificate non-enumerative.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is

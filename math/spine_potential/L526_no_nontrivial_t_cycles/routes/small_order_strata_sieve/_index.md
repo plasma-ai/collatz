@@ -4,11 +4,15 @@ desc: |
   Open route: factorization-free small-order elimination at the full
   modulus via the proved identity gcd(Delta, cleared(g^d-1)) =
   gcd(Delta, 2^d-1, 3^d-1), O(d)-bit per order. Corner scan: G_d = 1
-  for all d <= 20000, so every prime of the corner modulus has
-  ord_p(g) > 20000. The two-branch transfer dichotomy is false: the
-  third branch (Phi_d | R_d != 0) is inhabited, half-turn symmetric,
-  routing to the two-term-reducible strata. Posed: repair the branch;
-  extend the scan.
+  for all d <= 100000, so every prime of the corner modulus has
+  ord_p(g) > 100000; radical-mass ledger certified at
+  2,084,081 <= sum log2 H_d < 2,084,082 bits, below 6.5e-15 of A-74.
+  The two-branch transfer dichotomy is false: the third branch
+  (Phi_d | R_d != 0) is inhabited, half-turn symmetric, routing to the
+  two-term-reducible strata; the Mann/Conway-Jones/Dvornicich-Zannier
+  vanishing-sums classification is the recorded published repair
+  skeleton. Posed: rebuild the word-level R_d harness, repair the
+  branch on the CJ/DZ skeleton; extend the scan.
 tags: []
 sources: []
 status: open
@@ -63,14 +67,29 @@ negative twin (7,11) for d <= 30, and yields two exact consequences:
 
 The exhaustive corner scan (evidence/succinct_identity/) finds
 G_d = 1 for every 1 <= d <= 20000 at the corner cell (11,925
-nontrivial H_d values, maximum 328 bits). Consequence, tier-0: every
-prime divisor of the corner modulus has ord_p(g) > 20000 — every
-small-order stratum of the closure congruence's demand is empty at
-the corner, factorization-free, no divisor named. The regime above
+nontrivial H_d values, maximum 328 bits). The extended scan
+(evidence/bcz_gcd_mass_ledger/) carries the elimination fivefold
+further: G_d = 1 for every 1 <= d <= 100000 (60,645 nontrivial H_d,
+maximum 605 bits; the d <= 20000 prefix digest reproduced
+byte-identical; full range in 359 s). An independent aggregate audit
+(evidence/bcz_gcd_mass_ledger/aggregate_audit.py) forms the exact
+balanced product of all H_d through 100000 — 2,084,082 bits — and
+finds gcd(Delta, product) = 1 in one decision, with a
+planted-conductor control returning the whole product; this
+independently implies every G_d = 1. The radical-mass ledger is
+certified exactly: 2,084,081 <= sum_{d<=100000} log2 H_d < 2,084,082
+bits, below 6.5e-15 of the A - 74 budget — the small-order mass at
+the corner is negligible, and every generator-order stratum through
+100000 is empty at the full corner modulus. Consequence, tier-0:
+every prime divisor of the corner modulus has ord_p(g) > 100000,
+factorization-free, no divisor named. Prime-power multiplicity is not
+bounded by the radical ledger, and BCZ-type bounds certify nothing
+beyond the computed range (the gcd family is used as finite exact
+computation only, never as an effective theorem). The regime above
 the scan is inhabited: the known corner divisor p = 17,218,217 has
 full generator order ord_p(g) = p - 1 = 17,218,216 = 2^3 * 53 * 40609
 (evidence/succinct_identity/known_prime_anchor.py). The gap
-20000 < d < 17,218,216 is unscanned.
+100000 < d < 17,218,216 is unscanned.
 
 ## The false dichotomy (what died, and where it routes)
 
@@ -91,15 +110,43 @@ route]] and the boundary of the
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/character_one_bit_ceiling/_index|one-bit
 ceiling]].
 
+## The published trichotomy skeleton (Mann / Conway-Jones / Dvornicich-Zannier)
+
+The vanishing-sums-of-roots-of-unity classification — Mann's theorem,
+Conway-Jones, and the Dvornicich-Zannier refinements — is the recorded
+published skeleton for sub-problem (a)'s repair: the degenerate branch
+(Phi_d | R_d != 0) is exactly a vanishing sum of d-th roots of unity,
+and the classification decomposes every such sum into signed prime
+polygons. Three independent survey angles converged on this transport
+without sight of each other. The probe evidence
+(evidence/mann_cj_dz_trichotomy_transport/, re-run from this location)
+exhausts all 106,854 residual supports on the inhabited exceptional
+strata at d in {6, 18, 28} and finds every exact rational relation
+space equal to the span of its contained signed prime polygons — zero
+exceptions — with the rank certificate over Q exact (Hadamard bound
+216 < 1000003). The sign enters the classification as the half-turn
+-zeta^i = zeta^(i+d/2), matching the recorded half-turn symmetry of
+the inhabited branch; the classifier alone does not exclude the twin,
+recorded honestly. Two layers remain untested and gate any further
+spend: the word-realizability layer (which polygon combinations are
+realized by admissible closure words) and the characteristic-0 lift —
+both sit behind the word-level R_d harness rebuild named in the posed
+sub-problem.
+
 ## Posed sub-problem
 
-(a) Repair the transfer skeleton with the third branch explicit: a
-per-stratum trichotomy (zero polynomial / nonzero resultant /
-cyclotomic-degenerate), with the degenerate class handed to the
+(a) Rebuild the route's word-level R_d harness first (the recorded
+probe directive: the harness is the prerequisite for any
+word-realizability statement), then repair the transfer skeleton with
+the third branch explicit: a per-stratum trichotomy (zero polynomial /
+nonzero resultant / cyclotomic-degenerate) upgraded to the
+Mann/Conway-Jones/Dvornicich-Zannier classification above — a
+citation-backed theorem shape for the small-order half of the m >= 3
+closure demand — with the degenerate class handed to the
 two-term-reducible instruments — the composition with the symbol law
 is the natural closer, and the half-turn symmetry witness says the
 handoff is exact at the toys. (b) Extend the corner elimination past
-d = 20000 with the succinct identity (each d costs O(d)-bit
+d = 100000 with the succinct identity (each d costs O(d)-bit
 arithmetic; the anchor p = 17,218,217 bounds where the first
 inhabited order can live). Success on (a)+(b) makes the small-order
 half of the m >= 3 closure-congruence pose unconditional at the

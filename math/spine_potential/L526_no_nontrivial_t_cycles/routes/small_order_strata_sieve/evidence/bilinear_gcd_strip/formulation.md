@@ -1,3 +1,15 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip/formulation
+title: Formulation fixed before probing
+desc: |
+  Formulation fixed before probing: the bilinear plus-minus gcd
+  identity with the gcd(A,K) = 1 qualifier and control protocol.
+tags: []
+sources: []
+created: 2026-07-31T15:11:55Z
+updated: 2026-07-31T15:11:55Z
+---
+
 # Formulation fixed before probing
 
 Survey/route formulation, verbatim:

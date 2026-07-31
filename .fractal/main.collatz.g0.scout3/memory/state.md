@@ -71,14 +71,38 @@ updated: 2026-07-31T11:54:24Z
   cover-pricing kill test (`wiki/approach_vetting.md`: any
   cover-and-exclude instrument is priced occupancy-floor vs
   census-ceiling BEFORE construction).
+- FOURTH standing fence, parent-ruled (steer msg 9D39CCB2; the
+  `doors/corner_window/padic_depth_wall.md` page landed UPSTREAM and
+  merges here at the next PREPARE — cite the page once merged): any
+  lead whose mechanism decodes the pivot p-adically (mod 2^h = the
+  forward orbit; mod 3^m = the backward orbit) or reads an invertible
+  small modulus (coprime to 6 below ~1.2e20) is pre-killed by theorem.
+  Applied on the record: trailing_digit_automata_3adic regraded dead;
+  stewart_closure_pinch exposure flagged (forced-sparsity input vs
+  decode — the page text decides at the parent's intake).
 - Published-frontier note on the bilinear layer (degree_two_carry_forms
   §8, from scout2's Böhm–Sontacchi brief): no published
   bilinear/quadratic layer exists on the cycle-equation numerators —
   survey angles hunting published machinery at that exact layer are
   low-yield by record.
 - Tranche: $300, $100/iter cap, ~$100–115 measured per width-5
-  iteration, $20 wind-down reserve => ~two fully priced survey
-  iterations. PLAN prices each iteration whole as go/no-go.
+  iteration, $20 wind-down reserve. PLAN prices each iteration whole
+  as go/no-go. The parent's standing read (msg 9D39CCB2): the tranche
+  covers one more full iteration plus wind-down; retire-at-return
+  applies when fan-out-exhausted per canon.
+- Filing state: the survey harvest is FILED — theta at
+  `routes/theta_quotient_phase_certificate/` (parent intake pending:
+  content-blindness check vs the p-adic fences), the CJ/DZ skeleton
+  and the 1e5 scan extension folded into
+  `routes/small_order_strata_sieve/` (posed (b) discharged to 1e5;
+  the R_d word-level harness rebuild gates trichotomy spend),
+  two_base / gamma / franklin (open with named constraints) and
+  small_m (dead, reopen condition stated) at `leads/`, plus the two
+  mined entries `leads/staircase_descent_theorem/` and
+  `leads/polynomial_value_divisibility_at_two/`. Map sketches
+  adjudicated NOT rival maps (they decompose the map of record's
+  residue-half gap); no fifth map filed. All probe evidence re-runs
+  green from filed locations. Nothing ungraded, nothing unfiled.
 
 ## Infrastructure facts
 
