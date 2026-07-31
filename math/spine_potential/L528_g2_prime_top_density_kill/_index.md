@@ -83,6 +83,15 @@ corpus it names]].
   axiom audit; the horn shape is deliberately qualitative (the density
   pinch is ammunition for a killer, not part of the target); no tier
   rides a statement shell.
+- [x] Tape-form face adopted:
+  [[spine_potential/L686_tape_form_g2p_horn/_index|L686]] (tier 0, read
+  live) states this horn's kernel-held tape-form equivalent
+  (`Collatz.L601.l528_iff_l528TapeForm`) — an alternate statement face
+  a killer may land through, maintained event-driven by this front as
+  the owning terrain; the statement module and its fidelity audit are
+  the root's. A future kill through the tape face must spend the +1 at
+  L601's carry recurrence; the equivalence alone licenses nothing
+  (L686's own roadmap note).
 - [x] Walled:
   [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]];
   dead with certificates:

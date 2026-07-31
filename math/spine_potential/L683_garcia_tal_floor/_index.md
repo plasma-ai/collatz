@@ -25,6 +25,7 @@ statement: |
   method's machinery, not a proved twin statement. [map: T]
 status: proved
 tier: 1
+lean: Collatz.L683.claim
 created: 2026-07-30T08:29:27Z
 updated: 2026-07-30T08:34:02Z
 ---

@@ -1596,3 +1596,111 @@ wrapping). The staged page's §3 exemplar figures verified against the
 live linear_form_kernel lead page. No claim in the product leans on
 any outside tier-0 row; the page's consumed identities cite L2
 (tier 2) and the door's own standing certificates.
+
+## 2.16 — the p-adic depth wall (Theorem 4's price + Theorem 3's identification) and the phase-decoder package
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 14:27:52 UTC 2026. **Iteration:** 2.16.
+
+**Central claim audited:** the iteration's load-bearing pair after the
+chain's own re-aim (CONVERGE's handoff guidance, adopted): **Theorem 4's
+certified price of the 2-adic depth family** (one-block strength ≤ a =
+3.5426e18 bits against a source side ≥ 2^{91k/2}, union-bound deficit
+(91k−2a)/2 with RESOLVE's safe brackets 9.8155e19 < deficit < 9.8156e19,
+shortfall 28.70 < 91k/(2a) < 28.71) and **Theorem 3's identification**
+(the twisted peel decoding the carry code IS the forward shortcut orbit —
+the classical Terras 1976/Everett 1977 parity-vector bijection in carry
+coordinates), with the surrounding staged package (Theorems 1/2
+support-multiplicity laws, Theorem 5 backward-orbit mirror, Theorem 6
+saturation, RESOLVE's Theorem 7 covering) audited beside them.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh engine in this seat's own hands
+(`tmp/review_rerun_216/review_audit.py` — TWELFTH methodologically
+distinct implementation: the peel run LITERALLY with modular inverses
+3^{-j} mod 2^N where all four prior engines avoided them; a
+largest-first rank-descent enumerator for the multiplicity law; my own
+level-DP for Theorem 6; exact integer brackets for every constant):
+**36 checks, 0 failures, status=pass, printed output read** — the peel
+equals the orbit's odd times on 1000 fresh rows (x in 401..799, N in
+{4,7,11,16,23}), is bijective mod 2^n (n ≤ 10) with the G-inverse
+identity; the multiplicity law at 46 fresh (cell,depth) pairs; the
+Theorem-1 spine at the fresh cell (12,8) (mult-1 set, c_s formula,
+J(0) ≡ −3^{k−1}); Theorem 4's every constant re-derived exactly (block
+decomposition A = 92a+89, K = 92k+68; (6) = 2558389371806087854029259416928767809;
+35k−20a; 35K−20A−3552; both power certificates; both binomial bounds
+n ≤ 25) and both RESOLVE safe-form brackets pinned in integers; Theorem
+6's saturation at the A = 6m boundary (m ≤ 5) with a too-small-A strict
+control; Theorem 7's covering at 5 fresh (cell,M) instances with the
+growth lemma exhaustive at M ≤ 13 and the (8,5)@13 non-covering
+control; C4's scope correction confirmed ((3,2) degenerates J_+ = J_−,
+(5,3) splits, corner has H < k). (b) Hand re-derivations this seat:
+Theorem 3's substitution chain (u_j = 3^j w_j gives u_j = 3u_{j−1} −
+2^{r_j}; on u = 2^v m the step is 2^v m ↦ 2^v(3m−1) so the odd part
+runs the negative Syracuse orbit; u_0 = −x forces u_j = −2^{σ_j}x_{j+1}
+and r_{j+1} = σ_j = the (j+1)-st odd time) — sound, no gap; Theorem 7's
+growth lemma (S ∪ (S+v) smaller than min(M,|S|+1) forces S + v = S,
+unit-translation invariance, S = Z/M) — sound; Theorem 4's strength
+logic (support nonempty at every depth ⟹ allowed density ≥ 2^{−h} ⟹
+strength ≤ h ≤ a) — sound, and the support-nonemptiness inequality
+checked exhaustively at small cells. (c) All three STAGED evidence
+engines re-run from the promote/ copies this step: main.py 19/19,
+resolve_check.py 12/12, sieve_calibration.py status=pass with the
+printed 15-cell table read (tail=cycles on all printed rows,
+head/tail-synergy list empty). (d) Record integrity: all three records
+current (`2.16` first lines); CONVERGENCE.md stamp claude-opus-5
+matches the deployed 04-CONVERGE pin; RESOLUTION.md stamp
+claude-fable-5 matches 05-RESOLVE; both detached seats archived the
+2.15 leftovers before writing; ATTACK's activity row carries no model
+column (recorded operator fact, pinned codex/gpt-5.6-sol; $9.94,
+35.4 min — in the design band's lower half, novelty alarm not fired;
+and the classical-identification finding shows the alarm would have
+been the WRONG instrument here anyway: the attack's central bijection
+priced as new-feeling work and was classical — the anchor test's
+five-point slate also missed it; only CONVERGE's literature check
+caught it. Lesson recorded in the steer: add a "named classical
+object?" pass to the anchor test.)
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's four
+HELD-as-arithmetic verdicts with C3 DOWNGRADED content-blind (my own
+R10-analogue not re-run — RESOLVE's fresh-cell reproduction accepted on
+its printed record plus CONVERGE's V7; the downgrade's crux — only
+1 ≤ c < Δ2^{−E} is consumed — is visible in the proof text itself, read
+this seat); the SUMMARY's anchor-test verdict 3 OVERTURNED to FAILED
+(adopted — the (7,5) vacuity is content-blindness, and C3 has it);
+C4 reduced to the sign-of-Δ fact with the twin test relocated to the
+inhabited cells (adopted; my engine confirms the (3,2) degeneracy that
+forces RESOLVE's 2 ≤ H < k scope correction); CONVERGE's Theorem A′
+dominance over C2 (~10^17 bits, from the same bijection); RESOLVE's
+constant corrections (my brackets agree exactly); the 15-for-15
+tail-sufficiency reading verified from report.json semantics by
+RESOLVE and reproduced in my sieve re-run's printed table.
+
+**Also of record:** the done-condition is MET by both branches
+(verified on disk by RESOLVE, spot-confirmed here — J defined, proved
+at t = 0, violated on named translates, translated-target control
+among 4/4 rejected mutations; walling theorems at the corner's exact
+constants with green engines). The first-dip rule does NOT fire.
+The iteration's value is branch (b): the phase-reading instrument
+space, opened by the 2.15 wall, is now three families smaller by
+theorem (2-adic decode = forward orbit + priced; 3-adic = backward
+orbit + saturated; invertible moduli ≤ 1.2e20 = covered), and the
+surviving object is exactly ONE: the global oriented comparison at the
+full modulus between the pivot target's Fourier coefficient and the
+91-block source push-forward, no absolute values, no p-adic decode —
+attacked from both the Fourier side (CONVERGE) and the sumset side
+(RESOLVE), unmoved both times, obstructions exact on both records.
+
+**Fingerprint addendum (computed after all writes):**
+`cd9194bf09937883264fb3df1c36091235f7e93d`, from the worktree root via
+exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

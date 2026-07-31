@@ -377,14 +377,43 @@ def check_frontier(payload: dict[str, Any]) -> dict[str, Any]:
         p26["first_noncompliant_pd"] == [33, 25, 26],
         "V=25 seed's V=26 blocker mismatch",
     )
+
+    v26 = by_name["new-rooted-V26"]
+    p26w = full_anchor_profile(v26["n"], 26)
+    p27 = full_anchor_profile(v26["n"], 27)
+    p28 = full_anchor_profile(v26["n"], 28)
+    require(
+        p26w["post_tape"] == [[57, 11, 31], [69, 11, 31]],
+        "V=26 witness failed",
+    )
+    require(p27["post_tape"] == [], "V=26 seed unexpectedly passes V=27")
+    require(p28["post_tape"] == [], "V=26 seed unexpectedly passes V=28")
+    for profile in (p27, p28):
+        require(
+            profile["first_noncompliant_pd"] == [0, 12, 27],
+            "V=26 seed's V=27/28 blocker mismatch",
+        )
+    # n26 alone carries the whole settled range: >= 2 post-tape compliant
+    # pd anchors at every integer threshold 1 <= V <= 26.
+    for threshold in range(1, 27):
+        require(
+            len(full_anchor_profile(v26["n"], threshold)["post_tape"]) >= 2,
+            f"V=26 seed fails the all-thresholds sweep at V={threshold}",
+        )
     return {
-        "settled_by_monotonicity": [1, 25],
+        "settled_by_monotonicity": [1, 26],
         "V24_seed": v24["n"],
         "V25_seed": v25["n"],
+        "V26_seed": v26["n"],
         "V25_seed_at_V26": {
             "post_tape_compliant_count": len(p26["post_tape"]),
             "blocking_pd_anchor": p26["first_noncompliant_pd"],
             "scope": "failure of this seed only; not nonexistence at V=26",
+        },
+        "V26_seed_at_V27": {
+            "post_tape_compliant_count": len(p27["post_tape"]),
+            "blocking_pd_anchor": p27["first_noncompliant_pd"],
+            "scope": "failure of this seed only; not nonexistence at V=27",
         },
     }
 

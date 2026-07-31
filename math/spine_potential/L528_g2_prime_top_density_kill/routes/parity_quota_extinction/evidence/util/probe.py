@@ -110,7 +110,8 @@ def main():
          'twin':tw,'completed_by_slack':completed,'internal_time_bound':INTERNAL,'stopped':stop,
          'rows':rows,'censored':[r for r in rows if not r['extinct']],
          'scope':'exact completed rows only; censored means finite cap, never an infinite-path certificate'}
- (HERE/'results.json').write_text(json.dumps(result,indent=2)+'\n')
+ out=HERE.parent/'output';out.mkdir(exist_ok=True)
+ (out/'results.json').write_text(json.dumps(result,indent=2)+'\n')
  ds=sorted(r['depth'] for r in rows if r['extinct'])
  summ={'completed':len(rows),'completed_by_slack':completed,'censored':len(result['censored']),'twin':tw,
        'ext_depth_min':ds[0] if ds else None,'ext_depth_median':ds[len(ds)//2] if ds else None,'ext_depth_max':ds[-1] if ds else None}

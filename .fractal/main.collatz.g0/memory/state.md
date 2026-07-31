@@ -12,6 +12,75 @@ updated: 2026-07-31T09:50:00Z
 
 # state
 
+## Children (state at 2.17 PREPARE census — supersedes 2.16 censuses)
+
+- **Merges executed at 2.17 PREPARE** (pre-merge
+  `c05dfcf05b461baf6ff7215e20b130404cafc045`): parent b8cc031a ONLY (root 1.19/1.20
+  wave — the root's nine-child merge wave; clean, zero conflicts,
+  nothing parked). NO child merges due: every completed child
+  already merged; ACTIVE scout3 + verify_pool9 identified at act (2)
+  and left untouched. **THIRD consecutive clean PREPARE under the
+  spawner-amended order.** Gates green post-merge (ledger check,
+  reflint, wiki×3 update+lint — nothing to regenerate; the two
+  inherited NOTE-level desc warnings L247/margin_events + L302
+  stand, owner upstream). No reconciliation commit needed.
+  Integration radioed FFFDB1DF p3.
+- **Child trajectories (judged from committed diffs):** scout3
+  ACTIVE healthy ($140.02/$300 = 47%, last ~35m — mid-iteration-3
+  detached work; branch carries the 100.2 grading commit matching
+  the 2.16 intel record; 100.1 records a survey fan-out killed at a
+  seat boundary with debt booked + seat-holding rule folded — the
+  100.2 re-pose then delivered, consistent). verify_pool9 ACTIVE
+  fresh ($2.78/$250, last ~1m; seed + first-iteration isolation
+  record committed: merge-base 1e851280 recorded, pin fcd08fb4
+  resolves, subs empty, inbox sealed at zero — exactly the staged
+  start). Both on track, hands off; pool9 judgment marks
+  $125/$187.50; scout3 re-arm decision due this iteration (2.16
+  steer: against graded-and-consumed leads).
+- **Parent-wave deltas (root 1.19/1.20):** (1) **L582 tier 1 → 2**
+  (g2_divergence; kernel `Collatz.L582.claim` + fidelity-confirmed
+  non-author audit — the fleet's first tier-2 on divergence ground;
+  ledger row moved this wave). (2) **L683 Garcia–Tal FLOOR
+  kernel-anchored** (`Collatz.L683.claim`, spine_potential commons,
+  tier 1) — divergence-side; row states explicitly it decides
+  nothing on L526. (3) L580 row-text citation-policy edit (imported
+  theorem now "cited by locator only, no frozen copy"; g1_tower).
+  (4) **helm/ledger.md reconciled to the captain-side raises: g0
+  6,200 → 7,700** (the armed cap this node already runs under —
+  now in the ledger doc), g1 → 9,000, g2p → 13,500, root armed
+  total 50,246. (5) **Root ratio-corridor TIF kill candidate
+  SURVIVED independent refutation** (verify_ratio_corridor2,
+  refutation-failed; tier-0 candidate on L527/L601 g1_tower ground,
+  scout-authored, root-audited) — cycle-adjacent WATCH only, not
+  L526 intake; the R3 tape-form adjudication (L684 = re-encoding of
+  the cycle-equation stratum) still governs any G0-side read.
+  (6) NOTHING ELSE on my ground: chart G0 section unchanged
+  (helm/chart.md untouched), no helm/orders change, no NODE.md
+  retune, no canon/lens change (anatomy, approach_vetting,
+  wiki/nodes/ untouched), no new mints, no G0 ledger movement.
+- **Budget mark at this PREPARE:** spent $5,623.38 of $7,700 =
+  73.0%; the 75% line ($5,775) is ~$152 out — expect the crossing
+  DURING this iteration; the 2.16 wind-down arithmetic + the
+  75%-crossing map reconciliation (done at 2.16) stand; MANAGE
+  re-checks the arithmetic at census and COMMIT reports the
+  crossing honestly if it lands.
+- **Standing debts riding to 2.17 PLAN (consolidated from 2.16):**
+  R3 leaf-crew spawn charge (draft at
+  `tmp/resolve/R3_spawn_charge_draft.md` — the 2.16 REVIEW steer's
+  DEFAULT shape for the remaining budget); scout3 intake grading
+  (theta_quotient_phase_certificate vs the padic_depth_wall fences;
+  bilinear_gcd_strip needs gcd(A,K)=1 in the statement;
+  mann_cj_dz_trichotomy_transport) + scout3 re-arm decision; repair
+  remainder BY NAME (block_compression Lemma D restatement + engine
+  gating, signed_residual_carry inventories + bad_v2, ENGINE GATING
+  on demand_set_check.py/independent_audit.py + four HR-pair
+  engines, standing 2.12 items 2/3/4); pool10 promotion staging
+  (padic_depth_wall Theorems 1–7 as one lot) rides until pool9
+  completes — one-pool ceiling; mint from L620 (block L618–L642,
+  L618/L619 spent); NOVELTY LESSON binding on every pose (add the
+  "is the mechanism a NAMED published object?" pass to every anchor
+  test).
+
 ## Children (state at 2.16 PREPARE census — supersedes 2.15 censuses)
 
 - **Merges executed at 2.16 PREPARE** (pre-merge fcd08fb40b8834aa —
@@ -81,6 +150,167 @@ updated: 2026-07-31T09:50:00Z
   standing 2.12 items 2/3/4); pool9 start at MANAGE; scout3 health
   check at MANAGE; mint from L620 (block L618–L642, L618/L619
   spent).
+
+## Iteration 16 (2.16) — filed this REVIEW (audit SURVIVED; my 36-check twelfth-implementation engine)
+
+- **The pose's done-condition MET on BOTH branches — the first-dip rule
+  does NOT fire at 2.17.** Branch (a): the exact phase-sensitive
+  statistic J landed (2-adic singleton-spine decoder: multiplicity-one
+  residues of C+t mod 2^H sum to J(t) ≡ −3^{k−1} + Ht, H odd recovers
+  t; proved at t = 0, violated on every t ≢ 0, translated-target
+  control among 4/4 rejected mutations). Branch (b) is the SUBSTANCE:
+  the p-adic depth wall — CONVERGE identified the attack's central
+  bijection as the CLASSICAL Terras (1976)/Everett (1977)
+  parity-vector bijection in carry coordinates (Theorem 3: the 2-adic
+  decode IS the forward orbit; my hand re-derivation of the u_j = 3^j
+  w_j chain confirms), priced the whole 2-adic depth family (Theorem
+  4: one-block strength ≤ a against source ≥ 2^{91k/2}; deficit
+  (91k−2a)/2, safe brackets 9.8155e19–9.8156e19 bits, shortfall
+  28.70–28.71 — my exact-integer brackets agree), proved the 3-adic
+  mirror is the branching backward orbit saturated below depth A/6
+  (Theorems 5/6 — zero exclusion at every feasible depth incl. the
+  m = 47 pinning depth), and RESOLVE proved the covering theorem
+  (Theorem 7: every M coprime to 6 below min(K,A−K)+1 ≈ 1.2e20 is
+  fully covered — the fixed-conductor fence's content proved in that
+  regime). Endpoints: h = A across all blocks IS the floor-raise door.
+- **FILED:** `doors/corner_window/padic_depth_wall.md` (Theorems 1–7,
+  rungs per result, tier 0) + evidence (main.py 19 checks +
+  resolve_check.py 12 + sieve_calibration.py — all re-run green from
+  staged homes AND my own 36-check twelfth implementation in
+  tmp/review_rerun_216/); route g1 re-priced with the R1 pincer
+  sentence (instrument space = phase-reading constructions; the 2.16
+  landing removes the local families; surviving object = the GLOBAL
+  oriented comparison at the full modulus, no absolute values, no
+  p-adic decode); door SEVENTH AMENDMENT + desc mirror; L619 roadmap
+  depth-extension flag (k ≤ 122 is scope, not barrier; binding cost is
+  enumeration).
+- **Chain corrections of record:** ATTACK's anchor-test verdict 3
+  OVERTURNED (C3 is content-blind — consumes only 1 ≤ c < Δ2^{−E};
+  filed as design-record row, never an instrument); C4 reduced to the
+  sign-of-Δ fact (no positive twin cycle at the corner cell at all;
+  twin tests belong at (2,3)/(7,11); RESOLVE's scope fix: the J-split
+  needs 2 ≤ H < k, counter-instance (3,2) — my engine confirms); C2
+  dominated ~10^17 bits by Theorem 2 at h = a (filed as A′, not C2).
+  **NOVELTY LESSON (steer, binding on future poses):** the anchor
+  test's five-point slate MISSED a named classical theorem — only
+  CONVERGE's literature check caught Terras/Everett. Add a "is the
+  mechanism a NAMED published object?" pass to every anchor test.
+- **The surviving g1 object, attacked twice, unmoved:** the oriented
+  push-forward comparison (Fourier side at CONVERGE — exact
+  cancellation demanded, wall §6 forbids estimates; sumset side at
+  RESOLVE — additive growth ~2^{5.7e18} against multiplicative demand
+  ~2^{3.26e20}). R3's sharpened leaf-crew spawn charge is drafted at
+  `tmp/resolve/R3_spawn_charge_draft.md` for 2.17 PLAN.
+- **Repair docket EXECUTED whole (pool8 lots 6 + 1):** lot 6
+  carry_collapse — [:900] cap REMOVED (engine now checks ALL 5,980,768
+  ordered pairs, 2.4 s), c* maximality → coarse-template scope (the
+  finer bracket proves c*+1 also passes: X* < 15·2^70), polynomial
+  corollary gained its ℓ¹ magnitude premise (NB(X*)^d < Δ), cylinder
+  iff → sufficient condition with the M=R=2 endpoint note, five→four
+  controls + resolve_wall.py → resolution_addendum.py, equality
+  classification REMOVED (q=5 counter-instance recorded); lot 1
+  m-floor — log bound corrected (log₂(1+u) > u; valid budget 2^{−72}),
+  cap_ε displayed with the (1−ε) slack term (not absorbable, exact ε
+  gap at n=2), bare-floor row relabeled best-case capacity comparison,
+  three exit-determining controls added (log-bracket, slack
+  sign/weight, cap monotonicity). Both engines green; both preserved
+  steward harnesses re-run — exit 0, verdicts reproduced, lot-6
+  harness detects the repaired cap on the live tree. **Remainder rides
+  to 2.17 BY NAME:** lots 2/3/4/5 repair shapes + engine-gating
+  remainder (block_compression Lemma D + gating, signed_residual_carry
+  inventories + bad_v2, demand_set/HR-pair engine gating, 2.12 items
+  2/3/4).
+- **Map (75%-crossing full reconciliation done):** g2/g3 current as
+  written; g1 moved (event-driven edit filed). Docket three gaps,
+  length unchanged. **Shorten answer for COMMIT: NOT shortened —
+  NARROWED a second consecutive iteration by theorem; g1's demand is
+  now exactly ONE named global object.**
+- **Battery: red ONLY on two inherited g1 offenders**
+  (corridor_family_dimension _index.md:351 ROUND-DOWN no-ellipsis,
+  :355 ROUND-UP — the root's 1.18 filing; radioed root 66B8ECA9 p4,
+  fire-and-forget). All g0-owned gates green (wiki×3, ledger, reflint,
+  every touched evidence engine re-run green).
+- **Breakthrough flag: NONE (all three seats + this audit concur)** —
+  the reverse is the finding: the iteration's central instrument is
+  classical (1976). The durable value is the wall + the price + the
+  endpoint identification.
+- **scout3 intel (radio 77799E4E, 2.17 intake):** 3 worth-a-node —
+  bilinear_gcd_strip CONFIRMED + FILED on its branch (needs
+  gcd(A,K)=1 in the statement); mann_cj_dz_trichotomy_transport;
+  **theta_quotient_phase_certificate (rational Q<1 avoidance AT the
+  literal phase at (7,5)) — CONVERGES with the surviving g1 object;
+  grade against the padic_depth_wall fences at 2.17.** Pin deviation
+  recorded (opus pinned, fable served — router upgrade, adopted).
+  Tranche ~$178 ≈ one more iteration + wind-down.
+- **Promotion staging (pool10 draft; pool9 at sea with five lots):**
+  (1) padic_depth_wall page whole (Theorems 1–7 verify together —
+  engines shared, one lot); (2) the repaired carry_collapse + m-floor
+  surfaces ride their existing rows' next pool, not a fresh lot.
+- **MANAGE owes this iteration:** pool9 START (first debt, staged
+  checklist in the 2.15 record); scout3 health check; the 75%
+  wind-down arithmetic re-check + census for COMMIT's outbox.
+
+## MANAGE record (2.16) — pool9 STARTED (two seed-pin defects found and fixed pre-start), scout3 healthy, the 75% arithmetic
+
+- **Census:** verify_pool9 STARTED this step (active, $0.57 burning,
+  start row + max_cost $250 recorded); scout3 ACTIVE healthy
+  ($140.02/$300 = 47%, last activity ~30m — mid-iteration-3 detached
+  work, normal); all other rows terminal (pool8 merged at this
+  PREPARE). No stalls, no OR-losers, nothing to merge since PREPARE.
+- **pool9 START — TWO SEED-PIN DEFECTS FOUND AND FIXED PRE-START
+  (the folded grep-every-step-file rule caught both):**
+  (1) NODE.md:175 carried an UNFILLED `FREEZE_HASH_PLACEHOLDER` — the
+  binding mission pin, the surface that saved pool8, was empty;
+  (2) steps/00-PREPARE.md:51–52 still carried pool6's stale
+  `f5846e4a` (the seed-template slot pool8's sign-off warned about).
+  The 2.15 staging deferred the pin fill to "COMMIT once the freeze
+  hash exists" and that fill NEVER EXECUTED — the 2.15 COMMIT seat
+  missed it. **LESSON (third occurrence of the stale-pin class,
+  folded): never defer a pin fill across seats — the fill lands at
+  MANAGE's pre-start battery, which is the seat that runs the grep
+  anyway.** Both slots filled with the staged freeze
+  fcd08fb40b8834aa267eda51b37269f495dc6fba (verified = the 2.15
+  iteration commit; resolves; all five docket pages exist there).
+- **pool9 seed battery (all green before `node start`):** steps 5/5
+  with pins (EXECUTE codex/gpt-5.6-sol, rest claude/fable-5);
+  byte-diff vs pool8's fence-verified set = exactly the lawful fills
+  (pin slot + five-lot docket sentence + verify_pool9 write paths);
+  battery 11-line steward base; math_prompt byte-identical to parent;
+  config.toml key above first [section] (line 3 vs 9); NODE.md seed
+  block byte-EQUAL (lines 48–129) + all four term greps; config
+  read-back $250 cap / $25 reserve_budget / 90m / local / no-sync /
+  0-0-0 (config byte-equivalent to pool8's except title).
+  Subscriptions EMPTIED post-start (2 auto-wired rows removed, table
+  confirmed empty — the seal holds). Judgment marks $125/$187.50.
+  CLI note: `fractal radio subs/unsub --path=<child worktree>
+  --node=<target> --channel=<ch>` is the working syntax; there is no
+  `spawn-check` CLI command — the battery above IS the check.
+- **scout3 health:** alive, delivering (100.2: 3 worth-a-node incl.
+  the theta phase certificate; 6 debt rows cleared; evidence filed on
+  branch with planted control caught). One fully priced iteration +
+  wind-down remaining ($160 left vs ~$105/iter + $20 reserve). Pin
+  deviation (fan-out pinned opus, served fable — router upgrade)
+  ruled ADOPTED-NOT-VOIDED: survey fan-out is not a tier-critical
+  surface; ruling radioed. Steer sent (9D39CCB2 p5): padic_depth_wall
+  fences bind future grading (p-adic decode + invertible-moduli leads
+  pre-killed by the page); theta lead graded at 2.17 intake; filing
+  debt (leads 2+3) next lap; re-arm decision at 2.17 against
+  graded-and-consumed leads.
+- **The 75% wind-down arithmetic (census actuals):** spent $5,589.96
+  of $7,700 = 72.6% at this census; the 75% line ($5,775) is ~$185
+  out — the crossing lands by next PREPARE (report honestly at
+  COMMIT: at the line, not yet across). Committed-unspent child caps
+  ≈ $409 (scout3 $160 + pool9 $249). Uncommitted ≈ $1,701; wind-down
+  reserve ~$250 held out → productive ≈ $1,450 ≈ 6–7 own iterations
+  OR 2–3 iterations + the R3 leaf crew (~$400–450) + one more pool
+  ($250) — 2.17 PLAN picks the shape with the R3 spawn as default
+  per the REVIEW steer. Last productive iteration plans against
+  (cap − reserve) = $7,450. No finish-gate pressure this iteration.
+- **Charter check:** persistent scout at sea (scout3); verify wake
+  covered (pool9 at sea on the five-lot staged docket; one-pool
+  ceiling respected — pool8 completed and merged before pool9
+  started); no OR-losers; no stalls; the one spawn this iteration
+  verified before booking (battery above); no unverified spawns.
 
 ## Children (state at 2.15 PREPARE census — supersedes 2.14 censuses)
 

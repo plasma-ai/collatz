@@ -27,7 +27,7 @@ updated: 2026-07-30T23:33:03Z
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/family_and_evasion.py|family_and_evasion.py]]: The member-family checks, the early-square demo, the four dead constructions, the bounded-demand search with its density-free control.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/main.py|main.py]]: Orchestrates the three law legs; exits 0 only if all pass.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/main.py|main.py]]: Orchestrates the four legs (law, enemy, sharpened, repair controls); exits 0 only if all pass.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/pinning.log|pinning.log]]: Printed output of pinning.py, fresh run.
 

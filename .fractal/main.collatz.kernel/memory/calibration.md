@@ -11,6 +11,36 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 70.6 (L683 triple promotion — first verification/assembly iteration)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$3–4 | $3.95 | detached; 596-file parent merge + child package merge |
+| SYNC | ~$0.5 | $0.51 | |
+| PLAN | ~$4–5 | $5.74 | includes one $3.36 interrupted attempt (turn cut mid-write; plan file survived, second attempt closed at $2.38) |
+| ATTACK | $15 (2h cap) | $16.16 (47.1m) | **1.08× — verification/assembly ATTACKs run at PAR, not the 0.4–0.55× of fresh lifts.** New class base: price verify+assemble at nominal, no discount |
+| CONVERGE | jointly $34 | $11.31 (incl. one $3.19 dead seat, exit 1 at 446s) | joint 0.87× |
+| RESOLVE | (joint) | $18.30 (24.6m) | ran a SECOND full landing gate on its comment-fix byte-set — attack-charge depth, inside the joint line |
+| REVIEW | $15 | ≈$12 at write time | probe + landing (8 modules + manifest + pin + ledger) + L601 repairs (root directive, unpriced arrival) + staging + battery + folds + radios |
+| MANAGE + COMMIT | $3 + $5 | pending | census-only MANAGE expected (l683o3 closeout) |
+
+**Base rates, updated:**
+
+- **New class — verification/assembly ATTACK: ~1× priced.** The 0.4–0.55×
+  forced-lift discount does NOT apply when the pose is verify-from-digests +
+  assemble: the seat spends its time on gates, custody, and integration
+  rather than proof search, and gates cost what they cost. Five-point
+  forced-lift base (0.4–0.55×) still stands for fresh lifts.
+- Joint CONVERGE+RESOLVE law held at 0.87× on a $34 line sized to product
+  weight (~2,230 landing lines): sizing by expected product size is the
+  right rule; keep it.
+- One dead CONVERGE seat (exit 1 at 7.4m, $3.19) and one interrupted PLAN
+  turn ($3.36): ~$6.5 of the iteration was re-run overhead — budget ~10%
+  slack for seat deaths at this iteration size.
+- Mid-iteration directive arrivals (the L601 repairs) execute inside
+  REVIEW's line when disclosure-scoped; anything proof-scoped would need
+  its own line next time.
+
 ## 70.5 (odd-point extraction connector — fifth forced lift)
 
 | line item | priced | actual | note |

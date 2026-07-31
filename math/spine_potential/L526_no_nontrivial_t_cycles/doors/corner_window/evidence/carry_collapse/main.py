@@ -152,7 +152,7 @@ def identities(bed, mode: str) -> None:
     for q, cyc in bed:
         n = len(cyc)
         facs = [factor(cyc, q, i, ln) for i in range(n)
-                for ln in range(1, n + 1)][:900]
+                for ln in range(1, n + 1)]
         for ku, au, su, du, yu, zu in facs:
             for kv, av, sv, dv, yv, zv in facs:
                 rhs = ((1 << (au + av)) * (zv - zu)

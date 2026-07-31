@@ -255,7 +255,11 @@ counting over finitely many adaptive cosets).
 **What would sharpen this map.** The entry-6 package filing (mechanical;
 L599 reserved); an entry-7 candidate that names its non-schedule input,
 survives the executable witness test recorded on
-[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]],
+[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]
+(that battery now includes the quasi-affine H1-failure census — 219
+DIV\*-with-bounded-clearance slope classes with the exact signature
+`σ*(s) ≤ 0` at an eventually-pd residue, decidable per candidate;
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]]),
 and clears the saturated-flat-family wall
 ([[g1_tower/L597_saturated_flat_family/_index|L597]]) — AND, per the
 design-outcome obstruction record now on

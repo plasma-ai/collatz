@@ -143,9 +143,14 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    `up_window_tail` door).** The only financing segment with no
    exact-integer certificate; any exponent c < 1 with polynomial headroom
    suffices. The sharpest single DIV purchase.
-9. **GAP g3 — Lemma ST's beyond-Theta scope (owner: L565's `lemma_st_scope`
-   door)**, with the ST-free fallback already financed — comfort margin,
-   not a single point of failure.
+9. **GAP g3 — the Lemma ST statement import (owner: L565's `lemma_st_scope`
+   door).** A missing-statement gap, not a scope read: ST has no statement
+   in-tree, so the leg needs the source statement filed (window-class
+   quantifier explicit) and the L358/L383 provenance fork settled — until
+   then the composite consumes ST as a named hypothesis on the crossing
+   class. The ST-free fallback is not yet financed: its chain factor
+   ~0.66j is unsourced, an open item on L565's `st_free_charge_financing`
+   route — a live dependency, not a comfort margin.
 10. **GAP g4 — the threshold/convention pin (owner: L565's
     `threshold_pinning` door).** Bookkeeping, closed with g1. After g1–g4:
     FLOOR held, every hypothetical H2 realization pushed onto the CARRY

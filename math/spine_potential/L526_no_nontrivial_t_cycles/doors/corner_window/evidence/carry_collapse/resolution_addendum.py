@@ -17,8 +17,8 @@ Verdicts print as [OK]/[FAIL] lines; exit 0 iff status=pass (or a planted
 control is detected under --control, which prints status=control-detected).
 
 Usage:
-  python3 resolve_wall.py                 # full run
-  python3 resolve_wall.py --control NAME  # planted-control run; NAME in
+  python3 resolution_addendum.py                 # full run
+  python3 resolution_addendum.py --control NAME  # planted-control run; NAME in
       drop-k-in-decoder | fake-collision | h-slack | c-star-plus | unit-wrong
 """
 
@@ -371,7 +371,7 @@ def main():
     c_star = (A_C - 74) // 74
     if CONTROL == 'c-star-plus':
         c_probe = c_star + 1
-        control_hit("c-star-plus: c*+1 fails the exponent inequality",
+        control_hit("c-star-plus: c*+1 fails the coarse 74-bit template comparison 74c <= A-74 (not a maximality certificate)",
                     not (74 * c_probe <= A_C - 74),
                     f"74*(c*+1) = {74 * c_probe} > A-74 = {A_C - 74}")
     else:

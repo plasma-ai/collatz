@@ -34,11 +34,19 @@ desc: |
   verdicts, so the containment demand is phase-sensitive by theorem
   -- the surviving instrument must prove a quantity at the actual
   phase t = 0 (Fourier basis: arg f(xi), never |f(xi)|).
+  The seventh amendment (padic_depth_wall) closes the local
+  phase-reading family: mod 2^h is the forward orbit (the classical
+  Terras-Everett parity-vector bijection in carry coordinates),
+  priced at a certified >= 9.8155e19-bit one-block deficit; mod 3^m
+  is the branching backward orbit, saturated below depth A/6; every
+  invertible modulus below ~1.2e20 is covered by theorem -- the
+  surviving object is the global oriented comparison at the full
+  modulus, no absolute values, no p-adic decode.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T11:26:27Z
+updated: 2026-07-31T14:30:59Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -97,6 +105,22 @@ its expected printed terminal line.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
 filed at the rung its artifacts support.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]: The carry target's local structure is exactly the dynamics. Modulo 2^h the
+cell's carry set has an exact support-and-multiplicity law whose decode is
+the forward Collatz orbit (the classical Terras-Everett parity-vector
+bijection in carry coordinates); modulo 3^m it reads only the top m
+exponents and its decode is the branching backward orbit. Both directions
+are therefore orbit simulation, and both are closed: the 2-adic one is
+priced (union-bound deficit at least 9.8e19 bits at every depth), and the
+3-adic one is empty by theorem below depth A/6 -- its reachable set is
+exactly the residues coprime to 3 -- leaving only the depth where it is the
+whole problem. Every invertible modulus is blind by theorem as well: for
+gcd(M,6) = 1 up to the slack bound min(K,A-K)+1 ~ 1.2e20 the carry set
+covers all of Z/M, so no such modulus excludes anything. With L573's fixed-prime fence, L5 and the relative-phase wall, every
+local direction at the corner is dynamics, fenced or walled -- what survives
+for the containment demand is a global oriented comparison at the full
+modulus. Tier 0, rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|relative_phase_wall]]: The corner's closure demand is a membership question for a single
 residue, and the whole translation-invariant instrument family cannot
@@ -325,6 +349,25 @@ lead]]). The instrument and its saturation live on
 unconditional_corner_m_floor lead]] (candidate proof + measurement,
 tier 0, green engine). Rungs: the floor leg and the per-m exclusions
 candidate proofs; the saturation table computational evidence.
+
+SEVENTH AMENDMENT (the p-adic depth family closed at the cell;
+recorded with its warrant, the blocks above stay the record). The
+local instrument family is the dynamics: reading the pivot carry
+mod 2^h is the forward orbit (the classical Terras-Everett
+parity-vector bijection in carry coordinates, with the exact
+support/multiplicity law at every depth), priced at a certified
+union-bound deficit >= 9.8155e19 bits at every one-block depth;
+mod 3^m is the branching backward orbit, saturated by theorem
+below depth A/6 (zero exclusion at every feasible depth); and
+every modulus coprime to 6 below the slack min(K, A-K)+1 ~ 1.2e20
+is fully covered by theorem -- no invertible local congruence
+carries any information at the cell. The endpoints are already on
+the chart (h = A across all blocks IS the floor raise). What
+survives for g1's residue half is the global oriented comparison
+at the full modulus (no absolute values, no p-adic decode). The
+page:
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]
+(rungs per result, tier 0).
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])
