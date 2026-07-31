@@ -1,0 +1,347 @@
+{
+  "formulation": "FORMULATION.md",
+  "mu_interval": [
+    "2894197/1826035",
+    "301994/190537"
+  ],
+  "N": 60000,
+  "XCAP": 200000,
+  "theta_rows": [
+    {
+      "theta": [
+        1,
+        4
+      ],
+      "J0": 3,
+      "N": 60000,
+      "twos": 42596,
+      "sam_states": 119990,
+      "word_sha256": "f47e535a8eeccf6712c696e55900a07c62aad96f66219f7c26c72dfdc26af95c",
+      "rows": [
+        {
+          "q": 8,
+          "X0_ceil": 6,
+          "p_prefix": 18,
+          "theorem_display_bound": 55,
+          "smoke_bound": 122,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 36,
+            "crossings": 8,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 28,
+              "1": 8
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 16,
+          "X0_ceil": 13,
+          "p_prefix": 48,
+          "theorem_display_bound": 170,
+          "smoke_bound": 245,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 136,
+            "crossings": 43,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 93,
+              "1": 43
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 32,
+          "X0_ceil": 33,
+          "p_prefix": 125,
+          "theorem_display_bound": 598,
+          "smoke_bound": 689,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 528,
+            "crossings": 140,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 388,
+              "1": 140
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 64,
+          "X0_ceil": 83,
+          "p_prefix": 378,
+          "theorem_display_bound": 2232,
+          "smoke_bound": 2355,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 2080,
+            "crossings": 585,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 1495,
+              "1": 585
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 128,
+          "X0_ceil": 208,
+          "p_prefix": 1240,
+          "theorem_display_bound": 8597,
+          "smoke_bound": 8784,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 8256,
+            "crossings": 2478,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 5778,
+              "1": 2478
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 256,
+          "X0_ceil": 524,
+          "p_prefix": 3931,
+          "theorem_display_bound": 33681,
+          "smoke_bound": 33996,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 32896,
+            "crossings": 9195,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 23701,
+              "1": 9195
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 512,
+          "X0_ceil": 1319,
+          "p_prefix": 11264,
+          "theorem_display_bound": 133164,
+          "smoke_bound": 133735,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 131328,
+            "crossings": 37872,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 93456,
+              "1": 37872
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 1024,
+          "X0_ceil": 3323,
+          "p_prefix": 26676,
+          "theorem_display_bound": 529152,
+          "smoke_bound": 530235,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 524800,
+            "crossings": 150129,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 374671,
+              "1": 150129
+            },
+            "bad": []
+          }
+        }
+      ],
+      "seconds": 11.59627914428711
+    },
+    {
+      "theta": [
+        2,
+        5
+      ],
+      "J0": 6,
+      "N": 60000,
+      "twos": 42709,
+      "sam_states": 119981,
+      "word_sha256": "69c50f5adc1de0fe7109c8245c4d0e9aa799543ead6a531a91d605db41345b0b",
+      "rows": [
+        {
+          "q": 8,
+          "X0_ceil": 17,
+          "p_prefix": 23,
+          "theorem_display_bound": 69,
+          "smoke_bound": 133,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 36,
+            "crossings": 12,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 24,
+              "1": 12
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 16,
+          "X0_ceil": 54,
+          "p_prefix": 81,
+          "theorem_display_bound": 214,
+          "smoke_bound": 286,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 136,
+            "crossings": 49,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 87,
+              "1": 49
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 32,
+          "X0_ceil": 172,
+          "p_prefix": 257,
+          "theorem_display_bound": 740,
+          "smoke_bound": 828,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 528,
+            "crossings": 169,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 359,
+              "1": 169
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 64,
+          "X0_ceil": 544,
+          "p_prefix": 822,
+          "theorem_display_bound": 2696,
+          "smoke_bound": 2816,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 2080,
+            "crossings": 669,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 1411,
+              "1": 669
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 128,
+          "X0_ceil": 1726,
+          "p_prefix": 2721,
+          "theorem_display_bound": 10118,
+          "smoke_bound": 10302,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 8256,
+            "crossings": 2634,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 5622,
+              "1": 2634
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 256,
+          "X0_ceil": 5478,
+          "p_prefix": 9133,
+          "theorem_display_bound": 38638,
+          "smoke_bound": 38950,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 32896,
+            "crossings": 9217,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 23679,
+              "1": 9217
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 512,
+          "X0_ceil": 17392,
+          "p_prefix": 27222,
+          "theorem_display_bound": 149240,
+          "smoke_bound": 149808,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 131328,
+            "crossings": 33192,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 98136,
+              "1": 33192
+            },
+            "bad": []
+          }
+        },
+        {
+          "q": 1024,
+          "X0_ceil": 55215,
+          "p_prefix": 51990,
+          "theorem_display_bound": 581047,
+          "smoke_bound": 582127,
+          "display_pass": true,
+          "smoke_pass": true,
+          "events": {
+            "pairs": 524800,
+            "crossings": 92152,
+            "max_per_pair": 1,
+            "hist": {
+              "0": 432648,
+              "1": 92152
+            },
+            "bad": []
+          }
+        }
+      ],
+      "seconds": 11.772597074508667
+    }
+  ],
+  "all_display_bounds_pass": true,
+  "all_smoke_bounds_pass": true,
+  "all_pair_crossing_caps_pass": true,
+  "root_cache_entries": 6144
+}

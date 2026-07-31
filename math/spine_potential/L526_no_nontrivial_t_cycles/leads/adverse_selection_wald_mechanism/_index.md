@@ -6,21 +6,26 @@ desc: |
   Cramer-tilted meanders at the corner's own density 1/log2(3), their
   kill price obeys an exact Wald first-passage identity, and five
   recorded production numbers reproduce from the two-parameter
-  fluctuation model with zero fitted constants. An instrument offer to
-  the return-time census route's owner: the posed one-page
-  optional-stopping note plus the monotone (v,B)-grid sandwich would
-  upgrade the census price curve -- the corner's purchase bar of record
-  -- from sampled to theorem-grade. Lead language throughout.
+  fluctuation model with zero fitted constants. The (v,B)-grid half of
+  the instrument offer is adjudicated: no multiplicative bridge of
+  either sign exists (exact integer witnesses), and the census growth
+  exponent has a candidate exact determination H_2(log_3 2) with
+  certified band 1.9318130 < mu < 1.9318132 (evidence landed under
+  evidence/). The one-page optional-stopping note remains the missing
+  half for a theorem-grade census price curve. Lead language
+  throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-07-30T13:25:00Z
+updated: 2026-07-31T00:01:17Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/adverse_selection_wald_mechanism/evidence/_index|evidence/]]: ...
 
 ***
 
@@ -109,32 +114,170 @@ measured correction into a mechanism with an exact pricing formula.
 (i) **The one-page optional-stopping note**: the Wald clause (iii) at
 proof grade, unconditional. (ii) **The monotone (v,B)-grid sandwich
 certificate**: two-sided PROVED bounds on the surviving-class growth
-rate (measured 1.8113 -> 1.823). One line is already rigorous: ballot
-words of length h number <= 1.931888^h (Chernoff at theta* = 0.4881).
-The toy certificate is RUN and sound: keeping the ballot pair
-(k, f) exact and gridding ONLY the budget coordinate, the
-downward/upward budget-rounding operators bracket the exact dynamics
-(order sandwich verified: the live budget set is downward closed), the
-depth-25 anchor 111,623 reproduces exactly, and at resolution
-R = 65536, depth h = 40 the certified one-step ratio enclosure is
-N_40/N_39 in [921637746/500674187, 921887483/500542349] =
-[1.8407934..., 1.8417771...], exact width below 10^-3. Two
-consequences, both honest: grid RESOLUTION is not the obstruction at
-toy depth, and the certified local ratio lies wholly ABOVE the
-previously proposed 1.84 asymptotic ceiling -- the target band needs
-re-estimation upward, and the one named remaining obstruction is the
-finite-to-asymptotic bridge (a submultiplicativity/renormalization
-theorem for the grid counts). The entropy-cone cap corrects on exact
-evaluation to 2^{0.8477509...h} < 2^{0.8570255...h} (the latter =
-log2(1.8113) scale) -- margin stands. The fugacity-weighted (z > 1)
-cocycle instantiation at R = 4096 FAILED its own drift-width bar
-(certified width 0.0157614... > drift 0.01176) while its
-renormalization matrix identity passed exactly at all seven tested
-levels: an implementation-level negative -- z > 1 rounded partition
-functions lack an ordering theorem, and high-resolution weighted runs
-wait on the bridge. Together the Wald note and the bridged grid would
-make the census price curve theorem-grade and de-risk the operator's
-purchase decision (census vs floor buy vs integrality swing).
+rate (measured 1.8113 -> 1.823).
+
+The grid-sandwich clause is adjudicated: the finite-to-asymptotic
+bridge it waited on is dead in both directions, with exact integer
+witnesses, and the asymptotic growth exponent has instead a candidate
+exact determination that needs no bridge at all. Sign-neutral
+bookkeeping throughout -- no cycle-exclusion claim of any kind, at any
+strength (Lens below). Evidence for every certified number in this
+clause: evidence/main.py (anchor, grid sandwich, band, h = 2000
+certificate, planted control), evidence/bridge_horns.py (both
+witnesses, the violation scan, the h = 70-72 wall enclosures, the
+finite-size-shape refutation, an independent band re-certification),
+evidence/uniform_c.py (the uniform-constant cells) -- all three exit 0,
+each with a planted control that exits nonzero.
+
+**The bridge is obstructed in both directions -- exact witnesses.**
+Write M_n = N_{n+2} for the number of n-letter continuations after the
+forced prefix (production words begin 11, the L619(ii) x == 3 (mod 4)
+cylinder; under this convention the exact recursion reproduces the
+111,623 anchor). In (v, B) coordinates an odd letter sends
+(v, B) -> (v + log2(3) - 1, B) and an even letter sends
+(v, B) -> (v - 1, B + 2^{-v}) -- the even-step payment at time k is
+exactly 2^k/3^{f_k} = 2^{-v_k}, a function of the current height alone
+-- so the state order v >= v', B <= B' monotonically enlarges every
+continuation set. Scalar submultiplicativity fails: exact enumeration
+gives M_4 = 5 and M_8 = 31 > 25 = M_4^2 -- the all-odd four-letter
+endpoint alone buys 14 of the 31 continuations against 5 from the
+start state; accumulated height is continuation credit a scalar
+product discards. Supermultiplicativity fails too: M_2 = 3 < 4 =
+M_1^2; and it must fail, since M_1 = 2 under a supermultiplicative law
+would force rate >= 1 bit per letter against the ceiling below, whose
+exponent H_2(p*) = 0.9499555... is below 1. An exact scan of all
+pairs a + b <= 27 finds 43 violations of one sign and 139 of the
+other (smallest by depth: (1,1) and (4,4)). One fact read twice: the
+budget B is a consumed, non-renewable resource (concatenation adds
+consumption -- two separately surviving halves can each spend most of
+(D+1)/t_0), while the height v is accumulated credit (concatenation
+adds credit); a scalar count carrying one resource of each kind is
+multiplicative in neither direction. Fekete's lemma is therefore
+unavailable in both directions. The uniform-constant variant
+N_{a+b} <= C N_a N_b -- the one remaining shape that would still
+bridge -- has certified lower bounds on any valid C climbing
+6.56 -> 190.9 across a + b = 20 -> 120 (computational evidence of
+unboundedness, not a theorem: the proved brackets below are too loose
+to decide it).
+
+**The asymptotic rate needs no bridge -- candidate exact
+determination.** With p* = log_3(2) = 1/log2(3) and H_2 binary
+entropy, mu = 2^{H_2(p*)}:
+
+    lim_{h} (1/h) log2 N_h = H_2(p*),  and  N_h <= (h+1) mu^h for
+    every h >= 2 (an all-depth ceiling, not only a limit).
+
+Upper leg: terminal survival alone forces 3^{f_h} >= 2^h, i.e.
+f_h >= ceil(p* h) (no positive powers of 2 and 3 coincide); binomial
+coefficients decrease beyond p* h > h/2, and C(h,k) <= 2^{h H_2(k/h)}
+follows from a single term of the binomial theorem -- exact, no
+Stirling, no local-limit step, no relaxation of the integer count.
+Lower leg (the one new device -- the exact budget cut is
+RATE-TRANSPARENT): prepend an all-odd climb of m = O(log h) letters,
+m least with h (2/3)^m < (D+1)/t_0, to a cyclic rotation, taken after
+the last minimum, of any length-(h-m) word with ceil(p* (h-m)) odd
+letters. Every tail prefix then has positive height, so every
+even-step payment is (2/3)^m 2^{-(tail height)} <= (2/3)^m and the
+exact integer budget predicate holds strictly at every prefix; the
+rotation and the matching type bound
+C(n,f) >= 2^{n H_2(f/n)}/(n+1) cost only polynomial factors. The
+classical ingredients (cycle-lemma rotation, exact finite-n type
+bounds, Chernoff-tilt shape at the zero-drift density p*) are
+re-derived in exact form, none of them new; the load-bearing new step
+is the climb's rate-transparency, which prices the budget cut -- the
+constraint that made this census look asymptotically intractable --
+at a subexponential factor.
+
+**The corrected band (CERTIFIED), replacing the dead 1.84 proposal.**
+Exact rational interval arithmetic certifies
+
+    9659065/5000000 < mu < 9659066/5000000,
+    i.e. 1.9318130 < mu < 1.9318132.
+
+Every proposed asymptotic ceiling below mu is dead outright -- the
+1.84 proposal included: the h = 2000 climb certificate below already
+has 2000-th root > 19/10 by pure integer comparison. The ballot line
+previously recorded here (words of length h number <= 1.931888^h,
+Chernoff at theta* = 0.4881) stays valid as a rounded ceiling --
+1.931888 exceeds mu by 7.49 x 10^-5 -- but it is not the exact rate.
+
+**The finite grid remains the tight instrument, and its certified
+ratios climb.** The directed budget grid is sound as a finite
+enclosure: the ceil-rounded grid over-charges every payment and so
+counts a subset of true survivors (lower bound), the floor-rounded
+grid under-charges and retains every true survivor (upper bound),
+height and odd count exact in both. At R = 65536, depth 40, the
+certified one-step enclosure is N_40/N_39 in
+[921637746/500674187, 921887483/500542349] =
+[1.8407934..., 1.8417771...] -- the four production integers of
+record, reproduced -- the depth-25 anchor reproduces exactly, and a
+word-by-word audit of all 573,162 descent-surviving depth-25 words
+confirms both rounding directions. At R = 16384 the certified
+one-step enclosure rises above 1.85 at h = 60 and above 1.90 at
+h = 120; at the census route's own wall,
+
+    475079066376554891 <= N_72 <= 476122401436096733
+
+(a 0.0032-bit window), with N_72/N_71 certified above 1.88. The
+separate exact climb certificate at h = 2000 (m = 21, n = 1979,
+f = 1249) has 2000-th root > 19/10. So the certified finite local
+ratios UNDER-estimate the eventual rate and are still climbing at
+h = 120 -- the old re-estimation direction ("upward") was right and
+terminates at mu. The stretched-exponential finite-size shape
+N_h ~ C mu^h 2^{-c sqrt(h)} is refuted: at c = 0.87 it predicts
+one-step ratios 1.8617 at h = 60 and 1.8803 at h = 120, both strictly
+below the certified lower endpoints 1.8745 and 1.9003, and the proved
+lower bound forces a polynomial, not stretched-exponential,
+prefactor. (The prefactor's exact order is open; nothing here is a
+monotonicity claim about per-level ratios, which are not monotone:
+M_1 = 2 exceeds mu.)
+
+**The entropy-cone sentence is withdrawn.** The exponent 0.8477509
+cannot cap total N_h: H_2(p*) > 0.9499555 (certified), and the
+h = 2000 certificate is a finite contradiction (its root exceeds
+19/10 and log2(19/10) > 0.8477509, certified). Nor is it repairable
+as written: 2^{0.8477509} = 1.7997... is a growth-rate-scale base at
+the low end of this page's own measured band, while 2^{0.8570255} =
+1.8113... is the log2(1.8113) scale it was compared against -- read
+as a cap the sentence sat below the page's own measured growth (the
+"margin stands" ran backwards), and read as an estimate the margin
+comparison was vacuous. No restricted subcount carrying 0.8477509 is
+defined anywhere in math/; a restricted referent may return only once
+defined and proved.
+
+**Fugacity: a scoped weighted theorem, and the two exact gaps.** The
+proof extends to the terminal-height partition function
+W_h(z) = sum_{survivors} z^{v_h}: for z >= z*, where z*^{log2 3} =
+p*/(1 - p*) (log2 z* = 0.488077..., the recorded saddle theta* =
+0.4881), its rate is log2(z^{log2 3 - 1} + z^{-1}), equal to
+log2(mu) at z = z*. This does NOT instantiate the R = 4096 cocycle
+above: that experiment's fugacity marks budget mass, not terminal
+height, and no weight definition or executable probe for it exists
+under this lead. The two exact gaps are (1) a weight-identification
+theorem tying the cocycle's weight to a precise partition function
+and (2) the ordering theorem for z > 1 rounded partition functions
+(the unweighted inclusion order does not automatically order
+cell-dependent weights). The recorded drift-width failure therefore
+stays an implementation-level negative; no structural-void conclusion
+is drawn.
+
+**What the adjudication buys, priced.** Candidate-theorem-grade
+control of the survivor-count exponent, an all-depth ceiling, and the
+death of every sub-mu target -- and an honest measure of what it does
+NOT buy at production depth: log2 of the certified enclosure on N_h
+against the ceiling log2((h+1) mu^h) runs [29.7796, 29.7800] vs
+43.3558 / [58.7209, 58.7241] vs 74.5866 / [103.1091, 103.1147] vs
+120.9135 at h = 40 (R = 65536) / 72 / 120 (R = 16384) -- slack
++13.58 / +15.86 / +17.80 bits, where the grid pins log2 N_72 to a
+0.0032-bit window. The census route's purchase bracket is
+growth-rate-free by construction (both ends exact word-DPs, its
+optimum horizon set by the window width independently of the growth
+rate), so this adjudication moves that bracket in neither direction.
+What died is the hope that a sub-mu asymptotic ceiling could certify
+the price curve; what the instrument offer still needs is unchanged
+and now isolated: clause (i)'s Wald note -- uniform conditional
+height/overshoot pricing. The grid stays the exact local enclosure
+engine; it is no longer asked to supply a bridge that cannot exist.
 
 **Companion measurement riding the filing**: racing the exact
 per-integer budget certificate (sound for excluding cycle elements by
@@ -179,12 +322,19 @@ amendment.
 
 ## What would upgrade this
 
-The one-page Wald note filed and audited; the (v,B)-grid sandwich run
-with its two rounding-direction DPs as the evidence leg (probe code
-homes under this entry's evidence/ when it lands); the route owner's
-adjudication of the transfer_matrix_import reading. Literature
-anchors: tilt + meander theory is known (Iglehart; Bolthausen;
-Bertoin-Doney); the published Collatz stochastic literature (Terras;
-Everett; Lagarias-Weiss; Kontorovich-Sinai) prices stopping times of
-random inputs, never the conditional remainder of a class census --
-the exact Wald pricing identity in census currency appears new.
+The one-page Wald note filed and audited; independent verification of
+the candidate rate theorem (its evidence is landed and re-runnable:
+evidence/main.py, evidence/bridge_horns.py, evidence/uniform_c.py,
+each exit 0 with a planted control exiting nonzero); the two fugacity
+gaps (the cocycle weight-identification theorem; the z > 1 ordering
+theorem); the route owner's adjudication of the
+transfer_matrix_import reading. Literature anchors: tilt + meander
+theory is known (Iglehart; Bolthausen; Bertoin-Doney); the rate
+proof's rotation step is the classical cycle lemma (Dvoretzky-Motzkin;
+Spitzer) and its type bounds are the standard exact finite-n forms --
+the load-bearing new step is the budget cut's rate-transparency under
+an O(log h) all-odd climb; the published Collatz stochastic
+literature (Terras; Everett; Lagarias-Weiss; Kontorovich-Sinai)
+prices stopping times of random inputs, never the conditional
+remainder of a class census -- the exact Wald pricing identity in
+census currency appears new.

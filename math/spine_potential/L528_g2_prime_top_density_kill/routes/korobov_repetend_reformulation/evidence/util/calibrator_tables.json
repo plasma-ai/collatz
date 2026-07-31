@@ -1,0 +1,2189 @@
+{
+  "accessible_divisor_order_rows": [
+    {
+      "D": 5,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              5,
+              1
+            ]
+          ],
+          "m_prime": 5,
+          "ord_2": 4,
+          "ratios": {
+            "0.1": 3.4053596900831384,
+            "0.25": 2.674961219905688,
+            "0.5": 1.7888543819998317
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": true,
+        "last_trial_candidate": 1,
+        "original": 5,
+        "prime_factors_certified": [
+          [
+            5,
+            1
+          ]
+        ],
+        "residual_certified_prime": true,
+        "residual_unfactored": 1,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "D": 13,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              13,
+              1
+            ]
+          ],
+          "m_prime": 13,
+          "ord_2": 12,
+          "ratios": {
+            "0.1": 9.285106956733221,
+            "0.25": 6.319684654175119,
+            "0.5": 3.328201177351375
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": true,
+        "last_trial_candidate": 3,
+        "original": 13,
+        "prime_factors_certified": [
+          [
+            13,
+            1
+          ]
+        ],
+        "residual_certified_prime": true,
+        "residual_unfactored": 1,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          5
+        ]
+      ]
+    },
+    {
+      "D": 7153,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              23,
+              1
+            ]
+          ],
+          "m_prime": 23,
+          "ord_2": 11,
+          "ratios": {
+            "0.1": 8.03933084268526,
+            "0.25": 5.022971640464044,
+            "0.5": 2.2936585546278225
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              311,
+              1
+            ]
+          ],
+          "m_prime": 311,
+          "ord_2": 155,
+          "ratios": {
+            "0.1": 87.30832557427739,
+            "0.25": 36.9097922649233,
+            "0.5": 8.789243645418011
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              23,
+              1
+            ],
+            [
+              311,
+              1
+            ]
+          ],
+          "m_prime": 7153,
+          "ord_2": 1705,
+          "ratios": {
+            "0.1": 701.9005146124944,
+            "0.25": 185.39683980212885,
+            "0.5": 20.15952387602125
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": true,
+        "last_trial_candidate": 23,
+        "original": 7153,
+        "prime_factors_certified": [
+          [
+            23,
+            1
+          ],
+          [
+            311,
+            1
+          ]
+        ],
+        "residual_certified_prime": true,
+        "residual_unfactored": 1,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          8,
+          5
+        ],
+        [
+          19,
+          12
+        ]
+      ]
+    },
+    {
+      "D": 5077565,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              5,
+              1
+            ]
+          ],
+          "m_prime": 5,
+          "ord_2": 4,
+          "ratios": {
+            "0.1": 3.4053596900831384,
+            "0.25": 2.674961219905688,
+            "0.5": 1.7888543819998317
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              71,
+              1
+            ]
+          ],
+          "m_prime": 71,
+          "ord_2": 35,
+          "ratios": {
+            "0.1": 22.852946844773044,
+            "0.25": 12.057394126789877,
+            "0.5": 4.153735803678487
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              71,
+              1
+            ]
+          ],
+          "m_prime": 355,
+          "ord_2": 140,
+          "ratios": {
+            "0.1": 77.82250398480276,
+            "0.25": 32.25306170228153,
+            "0.5": 7.4304284940798535
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              14303,
+              1
+            ]
+          ],
+          "m_prime": 14303,
+          "ord_2": 7151,
+          "ratios": {
+            "0.1": 2746.781186836744,
+            "0.25": 653.8979764229006,
+            "0.5": 59.79339443014462
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              14303,
+              1
+            ]
+          ],
+          "m_prime": 71515,
+          "ord_2": 28604,
+          "ratios": {
+            "0.1": 9353.77793113257,
+            "0.25": 1749.151728706063,
+            "0.5": 106.96167564100854
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              71,
+              1
+            ],
+            [
+              14303,
+              1
+            ]
+          ],
+          "m_prime": 1015513,
+          "ord_2": 250285,
+          "ratios": {
+            "0.1": 62772.044457002725,
+            "0.25": 7884.305620441267,
+            "0.5": 248.36596326796155
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              71,
+              1
+            ],
+            [
+              14303,
+              1
+            ]
+          ],
+          "m_prime": 5077565,
+          "ord_2": 1001140,
+          "ratios": {
+            "0.1": 213761.38985798377,
+            "0.25": 21090.211780564845,
+            "0.5": 444.2905417315023
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": true,
+        "last_trial_candidate": 119,
+        "original": 5077565,
+        "prime_factors_certified": [
+          [
+            5,
+            1
+          ],
+          [
+            71,
+            1
+          ],
+          [
+            14303,
+            1
+          ]
+        ],
+        "residual_certified_prime": true,
+        "residual_unfactored": 1,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          19,
+          12
+        ],
+        [
+          27,
+          17
+        ]
+      ]
+    },
+    {
+      "D": 1738366812781,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              39409,
+              1
+            ]
+          ],
+          "m_prime": 39409,
+          "ord_2": 9852,
+          "ratios": {
+            "0.1": 3419.517744319211,
+            "0.25": 699.2388493304061,
+            "0.5": 49.62799110971481
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              44110909,
+              1
+            ]
+          ],
+          "m_prime": 44110909,
+          "ord_2": 44110908,
+          "ratios": {
+            "0.1": 7587372.337415743,
+            "0.25": 541264.4399911527,
+            "0.5": 6641.604248974793
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              39409,
+              1
+            ],
+            [
+              44110909,
+              1
+            ]
+          ],
+          "m_prime": 1738366812781,
+          "ord_2": 36215055468,
+          "ratios": {
+            "0.1": 2162096195.0458217,
+            "0.25": 31539427.016906686,
+            "0.5": 27467.456385197096
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": true,
+        "last_trial_candidate": 39409,
+        "original": 1738366812781,
+        "prime_factors_certified": [
+          [
+            39409,
+            1
+          ],
+          [
+            44110909,
+            1
+          ]
+        ],
+        "residual_certified_prime": true,
+        "residual_unfactored": 1,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          27,
+          17
+        ],
+        [
+          46,
+          29
+        ]
+      ]
+    },
+    {
+      "D": 420491770248316829,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              19,
+              1
+            ]
+          ],
+          "m_prime": 19,
+          "ord_2": 18,
+          "ratios": {
+            "0.1": 13.409023287189369,
+            "0.25": 8.621525257984343,
+            "0.5": 4.129483209670111
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              29,
+              1
+            ]
+          ],
+          "m_prime": 29,
+          "ord_2": 28,
+          "ratios": {
+            "0.1": 19.994853734666084,
+            "0.25": 12.065866944849368,
+            "0.5": 5.199469468957452
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              19,
+              1
+            ],
+            [
+              29,
+              1
+            ]
+          ],
+          "m_prime": 551,
+          "ord_2": 252,
+          "ratios": {
+            "0.1": 134.0557296760414,
+            "0.25": 52.01308831224861,
+            "0.5": 10.735560935626085
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              17021,
+              1
+            ]
+          ],
+          "m_prime": 17021,
+          "ord_2": 17020,
+          "ratios": {
+            "0.1": 6424.821238961077,
+            "0.25": 1490.0927024676303,
+            "0.5": 130.45688965612723
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              19,
+              1
+            ],
+            [
+              17021,
+              1
+            ]
+          ],
+          "m_prime": 323399,
+          "ord_2": 153180,
+          "ratios": {
+            "0.1": 43075.288804628966,
+            "0.25": 6423.435935531412,
+            "0.5": 269.3597677103819
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              29,
+              1
+            ],
+            [
+              17021,
+              1
+            ]
+          ],
+          "m_prime": 493609,
+          "ord_2": 119140,
+          "ratios": {
+            "0.1": 32115.840236100714,
+            "0.25": 4494.815070866362,
+            "0.5": 169.57665369554618
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              19,
+              1
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              17021,
+              1
+            ]
+          ],
+          "m_prime": 9378571,
+          "ord_2": 1072260,
+          "ratios": {
+            "0.1": 215321.02480676392,
+            "0.25": 19376.080831721512,
+            "0.5": 350.1319720939005
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": false,
+        "last_trial_candidate": 99999,
+        "original": 420491770248316829,
+        "prime_factors_certified": [
+          [
+            19,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            17021,
+            1
+          ]
+        ],
+        "residual_certified_prime": false,
+        "residual_unfactored": 44835377399,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          46,
+          29
+        ],
+        [
+          65,
+          41
+        ]
+      ]
+    },
+    {
+      "D": 40432553845953101497907,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              11,
+              1
+            ]
+          ],
+          "m_prime": 11,
+          "ord_2": 10,
+          "ratios": {
+            "0.1": 7.867934421967722,
+            "0.25": 5.4910048677611245,
+            "0.5": 3.015113445777636
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              467,
+              1
+            ]
+          ],
+          "m_prime": 467,
+          "ord_2": 466,
+          "ratios": {
+            "0.1": 252.03115437915358,
+            "0.25": 100.24360961923902,
+            "0.5": 21.563908303636033
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              11,
+              1
+            ],
+            [
+              467,
+              1
+            ]
+          ],
+          "m_prime": 5137,
+          "ord_2": 2330,
+          "ratios": {
+            "0.1": 991.4822974740016,
+            "0.25": 275.2190741905937,
+            "0.5": 32.508814934904514
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": false,
+        "last_trial_candidate": 99999,
+        "original": 40432553845953101497907,
+        "prime_factors_certified": [
+          [
+            11,
+            1
+          ],
+          [
+            467,
+            1
+          ]
+        ],
+        "residual_certified_prime": false,
+        "residual_unfactored": 7870849493080222211,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          65,
+          41
+        ],
+        [
+          84,
+          53
+        ]
+      ]
+    },
+    {
+      "D": 6658797337875234031939788887132653648015943,
+      "accessible_divisors": [
+        {
+          "factorization": [
+            [
+              7,
+              1
+            ]
+          ],
+          "m_prime": 7,
+          "ord_2": 3,
+          "ratios": {
+            "0.1": 2.4695137619791327,
+            "0.25": 1.8443644588537933,
+            "0.5": 1.1338934190276817
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              7,
+              2
+            ]
+          ],
+          "m_prime": 49,
+          "ord_2": 21,
+          "ratios": {
+            "0.1": 14.229829181410098,
+            "0.25": 7.937253933193771,
+            "0.5": 3.0
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              7,
+              3
+            ]
+          ],
+          "m_prime": 343,
+          "ord_2": 147,
+          "ratios": {
+            "0.1": 81.99510431957717,
+            "0.25": 34.1581077956535,
+            "0.5": 7.937253933193771
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              30809,
+              1
+            ]
+          ],
+          "m_prime": 30809,
+          "ord_2": 15404,
+          "ratios": {
+            "0.1": 5479.813143875891,
+            "0.25": 1162.6904609493586,
+            "0.5": 87.75961490409192
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              7,
+              1
+            ],
+            [
+              30809,
+              1
+            ]
+          ],
+          "m_prime": 215663,
+          "ord_2": 46212,
+          "ratios": {
+            "0.1": 13532.473971875648,
+            "0.25": 2144.424962823331,
+            "0.5": 99.51004979615348
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              7,
+              2
+            ],
+            [
+              30809,
+              1
+            ]
+          ],
+          "m_prime": 1509641,
+          "ord_2": 323484,
+          "ratios": {
+            "0.1": 77976.80498339978,
+            "0.25": 9228.569434257175,
+            "0.5": 263.27884471227577
+          },
+          "source": "divisor of certified trial-factor part"
+        },
+        {
+          "factorization": [
+            [
+              7,
+              3
+            ],
+            [
+              30809,
+              1
+            ]
+          ],
+          "m_prime": 10567487,
+          "ord_2": 2264388,
+          "ratios": {
+            "0.1": 449317.8503838938,
+            "0.25": 39715.30609808624,
+            "0.5": 696.5703485730743
+          },
+          "source": "divisor of certified trial-factor part"
+        }
+      ],
+      "bounded_factorization": {
+        "factorization_complete": false,
+        "last_trial_candidate": 99999,
+        "original": 6658797337875234031939788887132653648015943,
+        "prime_factors_certified": [
+          [
+            7,
+            3
+          ],
+          [
+            30809,
+            1
+          ]
+        ],
+        "residual_certified_prime": false,
+        "residual_unfactored": 630121176195933246186135728118960889,
+        "trial_division_cap": 100000
+      },
+      "pair": [
+        [
+          84,
+          53
+        ],
+        [
+          149,
+          94
+        ]
+      ]
+    }
+  ],
+  "elapsed_seconds": 12.87364441700629,
+  "gamma_edition_discrepancy_unresolved": [
+    "1/(2*10^6)",
+    "1/(3*10^6)"
+  ],
+  "gamma_values": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "prime_power_rows": [
+    {
+      "D": 9,
+      "a": 7,
+      "alpha": 2,
+      "curves": {
+        "general_sqrtD_logD_proxy": 6.591673732008658,
+        "korobov_ceiling_proxy": 5.420104880460165,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 1.6901151659027405,
+        "log_D": 2.1972245773362196,
+        "vandehey_ceiling_proxy": 4.305606613677023,
+        "vandehey_denominator": 1.505032831686298,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 1.4599180370532931
+      },
+      "exact_order": 6,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 5,
+          "16": 0,
+          "4": 0,
+          "64": 0
+        },
+        "1": {
+          "1": 2,
+          "16": 0,
+          "4": 2,
+          "64": 0
+        }
+      },
+      "last_t": 5,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260732,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 9,
+        "density_numerator": 6,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 9
+      },
+      "scan_cap": 6,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 2,
+        "16": 0,
+        "4": 0,
+        "64": 0
+      }
+    },
+    {
+      "D": 27,
+      "a": 17,
+      "alpha": 3,
+      "curves": {
+        "general_sqrtD_logD_proxy": 17.125670716134227,
+        "korobov_ceiling_proxy": 9.158454008991786,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 2.214677388130774,
+        "log_D": 3.295836866004329,
+        "vandehey_ceiling_proxy": 143.00092253923822,
+        "vandehey_denominator": 0.664101503720057,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 4.962851081562442
+      },
+      "exact_order": 18,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 12,
+          "16": 0,
+          "4": 12,
+          "64": 0
+        },
+        "1": {
+          "1": 3,
+          "16": 1,
+          "4": 3,
+          "64": 0
+        }
+      },
+      "last_t": 17,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260674,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 27,
+        "density_numerator": 18,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 27
+      },
+      "scan_cap": 18,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 3,
+        "16": 0,
+        "4": 3,
+        "64": 0
+      }
+    },
+    {
+      "D": 81,
+      "a": 58,
+      "alpha": 4,
+      "curves": {
+        "general_sqrtD_logD_proxy": 39.55004239205195,
+        "korobov_ceiling_proxy": 14.627313846078112,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 2.682890592301418,
+        "log_D": 4.394449154672439,
+        "vandehey_ceiling_proxy": 1939948.1123834928,
+        "vandehey_denominator": 0.3035223797648785,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 14.478171784487749
+      },
+      "exact_order": 54,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 43,
+          "16": 2,
+          "4": 43,
+          "64": 0
+        },
+        "1": {
+          "1": 16,
+          "16": 16,
+          "4": 16,
+          "64": 0
+        }
+      },
+      "last_t": 53,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260702,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 81,
+        "density_numerator": 54,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 81
+      },
+      "scan_cap": 54,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 16,
+        "16": 2,
+        "4": 16,
+        "64": 0
+      }
+    },
+    {
+      "D": 243,
+      "a": 209,
+      "alpha": 5,
+      "curves": {
+        "general_sqrtD_logD_proxy": 85.62835358067113,
+        "korobov_ceiling_proxy": 22.493328491601147,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 3.113218753757759,
+        "log_D": 5.493061443340548,
+        "vandehey_ceiling_proxy": 4.1862098762686295e+22,
+        "vandehey_denominator": 0.10545597871243695,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 52.088667806301665
+      },
+      "exact_order": 162,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 128,
+          "16": 36,
+          "4": 128,
+          "64": 0
+        },
+        "1": {
+          "1": 47,
+          "16": 6,
+          "4": 47,
+          "64": 6
+        }
+      },
+      "last_t": 161,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260394,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 243,
+        "density_numerator": 162,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 243
+      },
+      "scan_cap": 162,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 47,
+        "16": 6,
+        "4": 47,
+        "64": 0
+      }
+    },
+    {
+      "D": 729,
+      "a": 316,
+      "alpha": 6,
+      "curves": {
+        "general_sqrtD_logD_proxy": 177.9751907642338,
+        "korobov_ceiling_proxy": 33.63547170765831,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 3.5155812156889756,
+        "log_D": 6.591673732008658,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.017260713370121694,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 486,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 105,
+          "16": 13,
+          "4": 105,
+          "64": 4
+        },
+        "1": {
+          "1": 348,
+          "16": 145,
+          "4": 348,
+          "64": 22
+        }
+      },
+      "last_t": 485,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260826,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 729,
+        "density_numerator": 486,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 729
+      },
+      "scan_cap": 486,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 105,
+        "16": 13,
+        "4": 105,
+        "64": 4
+      }
+    },
+    {
+      "D": 2187,
+      "a": 1580,
+      "alpha": 7,
+      "curves": {
+        "general_sqrtD_logD_proxy": 359.6390850388188,
+        "korobov_ceiling_proxy": 49.209374763379245,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 3.8960841493181886,
+        "log_D": 7.690286020676768,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.09882964724808785,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 1458,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 1054,
+          "16": 365,
+          "4": 1054,
+          "64": 128
+        },
+        "1": {
+          "1": 325,
+          "16": 171,
+          "4": 325,
+          "64": 38
+        }
+      },
+      "last_t": 1457,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20259752,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 2187,
+        "density_numerator": 1458,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 2187
+      },
+      "scan_cap": 1458,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 325,
+        "16": 171,
+        "4": 325,
+        "64": 38
+      }
+    },
+    {
+      "D": 6561,
+      "a": 3526,
+      "alpha": 8,
+      "curves": {
+        "general_sqrtD_logD_proxy": 711.9007630569351,
+        "korobov_ceiling_proxy": 70.72671378279615,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 4.2588233485348574,
+        "log_D": 8.788898309344878,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.1555122718490285,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 4374,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 59,
+          "16": 59,
+          "4": 59,
+          "64": 59
+        },
+        "1": {
+          "1": 2246,
+          "16": 325,
+          "4": 2246,
+          "64": 74
+        }
+      },
+      "last_t": 4373,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260182,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 6561,
+        "density_numerator": 4374,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 6561
+      },
+      "scan_cap": 4374,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 59,
+        "16": 59,
+        "4": 59,
+        "64": 59
+      }
+    },
+    {
+      "D": 19683,
+      "a": 4508,
+      "alpha": 9,
+      "curves": {
+        "general_sqrtD_logD_proxy": 1387.1793280068725,
+        "korobov_ceiling_proxy": 100.1545615575967,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 4.606714608329667,
+        "log_D": 9.887510598012987,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.19604949087289025,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 13122,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 10728,
+          "16": 59,
+          "4": 10728,
+          "64": 59
+        },
+        "1": {
+          "1": 4167,
+          "16": 4167,
+          "4": 4167,
+          "64": 111
+        }
+      },
+      "last_t": 13121,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20269216,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 19683,
+        "density_numerator": 13122,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 19683
+      },
+      "scan_cap": 13122,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 4167,
+        "16": 59,
+        "4": 4167,
+        "64": 59
+      }
+    },
+    {
+      "D": 59049,
+      "a": 22540,
+      "alpha": 10,
+      "curves": {
+        "general_sqrtD_logD_proxy": 2669.6278614635066,
+        "korobov_ceiling_proxy": 140.03980795427915,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 4.941926724722194,
+        "log_D": 10.986122886681096,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.2255614870481133,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 39366,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 34519,
+          "16": 2289,
+          "4": 34519,
+          "64": 59
+        },
+        "1": {
+          "1": 14836,
+          "16": 14836,
+          "4": 14836,
+          "64": 902
+        }
+      },
+      "last_t": 39365,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20279754,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 59049,
+        "density_numerator": 39366,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 59049
+      },
+      "scan_cap": 39366,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 14836,
+        "16": 2289,
+        "4": 14836,
+        "64": 59
+      }
+    },
+    {
+      "D": 177147,
+      "a": 112700,
+      "alpha": 11,
+      "curves": {
+        "general_sqrtD_logD_proxy": 5086.324202691866,
+        "korobov_ceiling_proxy": 193.66467261073075,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 5.26612817180066,
+        "log_D": 12.084735175349207,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.24724520288077745,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 118098,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 110798,
+          "16": 7674,
+          "4": 110798,
+          "64": 7674
+        },
+        "1": {
+          "1": 51749,
+          "16": 14836,
+          "4": 51749,
+          "64": 14836
+        }
+      },
+      "last_t": 118097,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20243704,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 177147,
+        "density_numerator": 118098,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 177147
+      },
+      "scan_cap": 118098,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 51749,
+        "16": 7674,
+        "4": 51749,
+        "64": 7674
+      }
+    },
+    {
+      "D": 531441,
+      "a": 209206,
+      "alpha": 12,
+      "curves": {
+        "general_sqrtD_logD_proxy": 9610.660301268625,
+        "korobov_ceiling_proxy": 265.2405950834912,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 5.580637320064321,
+        "log_D": 13.183347464017316,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.2631977490504993,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 354294,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 265809,
+          "16": 110798,
+          "4": 265809,
+          "64": 18693
+        },
+        "1": {
+          "1": 88662,
+          "16": 66103,
+          "4": 88662,
+          "64": 12833
+        }
+      },
+      "last_t": 354293,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20668134,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 531441,
+        "density_numerator": 354294,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 200000
+      },
+      "scan_cap": 354294,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 88662,
+        "16": 66103,
+        "4": 88662,
+        "64": 12833
+      }
+    },
+    {
+      "D": 1594323,
+      "a": 1046030,
+      "alpha": 13,
+      "curves": {
+        "general_sqrtD_logD_proxy": 18033.33126408934,
+        "korobov_ceiling_proxy": 360.14935352642726,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 5.886518816321758,
+        "log_D": 14.281959752685426,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.27484997578498316,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 1062882,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 775114,
+          "16": 81500,
+          "4": 775114,
+          "64": 66255
+        },
+        "1": {
+          "1": 243673,
+          "16": 221114,
+          "4": 243673,
+          "64": 103636
+        }
+      },
+      "last_t": 1062881,
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20093108,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 2,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 1594323,
+        "density_numerator": 1062882,
+        "expected_float_orientation_only": 2.0,
+        "max_relative_discrepancy_float_orientation_only": 0.0,
+        "search_cap": 200000
+      },
+      "scan_cap": 1062882,
+      "species": "prime power",
+      "symmetric_hits": {
+        "1": 243673,
+        "16": 81500,
+        "4": 243673,
+        "64": 66255
+      }
+    }
+  ],
+  "probe": "P4_korobov_ceiling_calibrator",
+  "registered_bounds": {
+    "anchor_seed": 20260731,
+    "anchors": 64,
+    "onset_W_cap": 200000,
+    "rung_step_cap": 2000000,
+    "trial_division_cap": 100000
+  },
+  "rung_rows": [
+    {
+      "D": 5,
+      "a": 1,
+      "curves": {
+        "general_sqrtD_logD_proxy": 3.5988125777680025,
+        "korobov_ceiling_proxy": 3.9485760366574856,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 1.373355016869611,
+        "log_D": 1.6094379124341003,
+        "vandehey_ceiling_proxy": 1.8135559060014816,
+        "vandehey_denominator": 2.7036221765208373,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 0.5952895069477531
+      },
+      "exact_order": 4,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 2,
+          "16": 0,
+          "4": 0,
+          "64": 0
+        },
+        "1": {
+          "1": 0,
+          "16": 0,
+          "4": 0,
+          "64": 0
+        }
+      },
+      "last_t": 3,
+      "pair": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": 3,
+        "anchor_seed": 20260732,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 3,
+        "count_min": 2,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 5,
+        "density_numerator": 4,
+        "expected_float_orientation_only": 2.4,
+        "max_relative_discrepancy_float_orientation_only": 0.25000000000000006,
+        "search_cap": 5
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": 0,
+        "16": 0,
+        "4": 0,
+        "64": 0
+      }
+    },
+    {
+      "D": 13,
+      "a": 8,
+      "curves": {
+        "general_sqrtD_logD_proxy": 9.248056427295984,
+        "korobov_ceiling_proxy": 6.512885358248247,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 1.8737825774207475,
+        "log_D": 2.5649493574615367,
+        "vandehey_ceiling_proxy": 9.848381916091597,
+        "vandehey_denominator": 1.1213838665776699,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 2.2873071692117857
+      },
+      "exact_order": 12,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": 3,
+          "16": 0,
+          "4": 3,
+          "64": 0
+        },
+        "1": {
+          "1": 9,
+          "16": 0,
+          "4": 1,
+          "64": 0
+        }
+      },
+      "last_t": 11,
+      "pair": [
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": 4,
+        "anchor_seed": 20260710,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 4,
+        "count_min": 3,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 13,
+        "density_numerator": 12,
+        "expected_float_orientation_only": 3.6923076923076925,
+        "max_relative_discrepancy_float_orientation_only": 0.18750000000000006,
+        "search_cap": 13
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": 3,
+        "16": 0,
+        "4": 1,
+        "64": 0
+      }
+    },
+    {
+      "D": 7153,
+      "a": 2201,
+      "curves": {
+        "general_sqrtD_logD_proxy": 750.6310489517061,
+        "korobov_ceiling_proxy": 72.72501150239022,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 4.286685362544061,
+        "log_D": 8.875287128108384,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.1592015158835256,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 1705,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": null,
+          "16": 820,
+          "4": null,
+          "64": 145
+        },
+        "1": {
+          "1": 370,
+          "16": 89,
+          "4": 370,
+          "64": 89
+        }
+      },
+      "last_t": 1704,
+      "pair": [
+        [
+          8,
+          5
+        ],
+        [
+          19,
+          12
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": 175,
+        "anchor_seed": 20262328,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 52,
+        "count_min": 35,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 7153,
+        "density_numerator": 1705,
+        "expected_float_orientation_only": 41.7132671606319,
+        "max_relative_discrepancy_float_orientation_only": 0.2466057813154588,
+        "search_cap": 7153
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": 370,
+        "16": 89,
+        "4": 370,
+        "64": 89
+      }
+    },
+    {
+      "D": 5077565,
+      "a": 4758132,
+      "curves": {
+        "general_sqrtD_logD_proxy": 34792.42277810695,
+        "korobov_ceiling_proxy": 493.07459074429875,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 6.200660462282223,
+        "log_D": 15.440342373930315,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.2835857256548091,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": 1001140,
+      "full_period_scanned": true,
+      "hits": {
+        "-1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        },
+        "1": {
+          "1": null,
+          "16": 202742,
+          "4": null,
+          "64": 52692
+        }
+      },
+      "last_t": 1001139,
+      "pair": [
+        [
+          19,
+          12
+        ],
+        [
+          27,
+          17
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": 203,
+        "anchor_seed": 32074158,
+        "anchors_sampled_with_replacement": 64,
+        "censored": false,
+        "count_max": 50,
+        "count_min": 31,
+        "definition": "least sampled W with every one of 64 cyclic additive windows within 25 percent of (order/D)*W; not a stable-for-all-larger-W onset",
+        "density_denominator": 5077565,
+        "density_numerator": 1001140,
+        "expected_float_orientation_only": 40.025370428542026,
+        "max_relative_discrepancy_float_orientation_only": 0.24920767664763654,
+        "search_cap": 200000
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": null,
+        "16": 202742,
+        "4": null,
+        "64": 52692
+      }
+    },
+    {
+      "D": 1738366812781,
+      "a": 519421462646,
+      "curves": {
+        "general_sqrtD_logD_proxy": 37159754.446805745,
+        "korobov_ceiling_proxy": 10521.935815631301,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 9.261217482256114,
+        "log_D": 28.183967175037395,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.27803912390356755,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": null,
+      "full_period_scanned": false,
+      "hits": {
+        "-1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        },
+        "1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        }
+      },
+      "last_t": 1999999,
+      "pair": [
+        [
+          27,
+          17
+        ],
+        [
+          46,
+          29
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": null,
+        "censored": true,
+        "reason": "exact order did not close within rung cap",
+        "search_cap": 0
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": null,
+        "16": null,
+        "4": null,
+        "64": null
+      }
+    },
+    {
+      "D": 420491770248316829,
+      "a": 414090631060079507,
+      "curves": {
+        "general_sqrtD_logD_proxy": 26314368201.955143,
+        "korobov_ceiling_proxy": 134443.66435634048,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 11.80890053791166,
+        "log_D": 40.58020130278452,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.22437668429120006,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": null,
+      "full_period_scanned": false,
+      "hits": {
+        "-1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        },
+        "1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        }
+      },
+      "last_t": 1999999,
+      "pair": [
+        [
+          46,
+          29
+        ],
+        [
+          65,
+          41
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": null,
+        "censored": true,
+        "reason": "exact order did not close within rung cap",
+        "search_cap": 0
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": null,
+        "16": null,
+        "4": null,
+        "64": null
+      }
+    },
+    {
+      "D": 40432553845953101497907,
+      "a": 16854272867862873712112,
+      "curves": {
+        "general_sqrtD_logD_proxy": 10466923389549.605,
+        "korobov_ceiling_proxy": 1134008.158407158,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 13.941268957606528,
+        "log_D": 52.05392220163516,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": -0.1705978473834473,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": null
+      },
+      "exact_order": null,
+      "full_period_scanned": false,
+      "hits": {
+        "-1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        },
+        "1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        }
+      },
+      "last_t": 1999999,
+      "pair": [
+        [
+          65,
+          41
+        ],
+        [
+          84,
+          53
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": null,
+        "censored": true,
+        "reason": "exact order did not close within rung cap",
+        "search_cap": 0
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": null,
+        "16": null,
+        "4": null,
+        "64": null
+      }
+    },
+    {
+      "D": 6658797337875234031939788887132653648015943,
+      "a": 1845748237289742013099725012444037239327766,
+      "curves": {
+        "general_sqrtD_logD_proxy": 2.5444545057716068e+23,
+        "korobov_ceiling_proxy": 1859261892.9405327,
+        "korobov_gamma_editions": [
+          "1/(2*10^6)",
+          "1/(3*10^6)"
+        ],
+        "korobov_log_ceiling_proxy": 21.343445414160563,
+        "log_D": 98.60451279409709,
+        "vandehey_ceiling_proxy": null,
+        "vandehey_denominator": 0.018746961383195426,
+        "vandehey_formula_reading": "exp(log D/(log_2 D-3 log_3 D))",
+        "vandehey_log_ceiling_proxy": 5259.759743383539
+      },
+      "exact_order": null,
+      "full_period_scanned": false,
+      "hits": {
+        "-1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        },
+        "1": {
+          "1": null,
+          "16": null,
+          "4": null,
+          "64": null
+        }
+      },
+      "last_t": 1999999,
+      "pair": [
+        [
+          84,
+          53
+        ],
+        [
+          149,
+          94
+        ]
+      ],
+      "sampled_onset": {
+        "W_star": null,
+        "censored": true,
+        "reason": "exact order did not close within rung cap",
+        "search_cap": 0
+      },
+      "scan_cap": 2000000,
+      "species": "S-unit rung",
+      "symmetric_hits": {
+        "1": null,
+        "16": null,
+        "4": null,
+        "64": null
+      }
+    }
+  ],
+  "scope": "finite calibration only; sampled first-pass onsets are not anchor-uniform theorems and every cited ceiling is enemy-direction",
+  "smooth_2a3b_comparables": [
+    {
+      "a": 2,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 1,
+      "comparison_to_3_power_alpha": 2,
+      "gcd_base2_modulus": 4,
+      "modulus": 12,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 3
+    },
+    {
+      "a": 3,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 1,
+      "comparison_to_3_power_alpha": 3,
+      "gcd_base2_modulus": 8,
+      "modulus": 24,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 3
+    },
+    {
+      "a": 3,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 2,
+      "comparison_to_3_power_alpha": 4,
+      "gcd_base2_modulus": 8,
+      "modulus": 72,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 9
+    },
+    {
+      "a": 5,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 2,
+      "comparison_to_3_power_alpha": 5,
+      "gcd_base2_modulus": 32,
+      "modulus": 288,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 9
+    },
+    {
+      "a": 5,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 3,
+      "comparison_to_3_power_alpha": 6,
+      "gcd_base2_modulus": 32,
+      "modulus": 864,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 27
+    },
+    {
+      "a": 6,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 3,
+      "comparison_to_3_power_alpha": 7,
+      "gcd_base2_modulus": 64,
+      "modulus": 1728,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 27
+    },
+    {
+      "a": 6,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 4,
+      "comparison_to_3_power_alpha": 8,
+      "gcd_base2_modulus": 64,
+      "modulus": 5184,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 81
+    },
+    {
+      "a": 8,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 4,
+      "comparison_to_3_power_alpha": 9,
+      "gcd_base2_modulus": 256,
+      "modulus": 20736,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 81
+    },
+    {
+      "a": 8,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 5,
+      "comparison_to_3_power_alpha": 10,
+      "gcd_base2_modulus": 256,
+      "modulus": 62208,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 243
+    },
+    {
+      "a": 10,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 5,
+      "comparison_to_3_power_alpha": 11,
+      "gcd_base2_modulus": 1024,
+      "modulus": 248832,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 243
+    },
+    {
+      "a": 10,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 6,
+      "comparison_to_3_power_alpha": 12,
+      "gcd_base2_modulus": 1024,
+      "modulus": 746496,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 729
+    },
+    {
+      "a": 11,
+      "applicable_to_binary_multiplicative_coset": false,
+      "b": 6,
+      "comparison_to_3_power_alpha": 13,
+      "gcd_base2_modulus": 2048,
+      "modulus": 1492992,
+      "reason": "2 is not a unit modulo 2^a*3^b; reducing the binary rational strips 2^a and duplicates the 3^b row",
+      "reduced_odd_denominator": 729
+    }
+  ]
+}

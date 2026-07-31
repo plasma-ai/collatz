@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:05:00Z
-updated: 2026-07-30T07:55:52Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/center_gate_descent_transfer
@@ -232,7 +232,7 @@ to a per-rung statement at one explicit arc per rung:
    rung through the step identity, so composition pays two-log prices
    per rung, never n-log per reset. The isolated remainder: the Λ = 0
    branch lands in
-   [[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+   [[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]'s
    dead terrain (tier 0 per the ledger); the band-wide many-term branch
    is the (RES) obligation restated as a p-adic many-log problem whose
    missing ingredient is a constant polynomial in the reset count.

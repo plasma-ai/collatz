@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Attack L588's frame scopes and its unqualified first-descent consequence."""
+"""Attack L588's frame scopes and the historical unqualified first-descent sentence (the current card carries the x > X_w frame qualifier; this leg preserves the old x = 1 boundary attack as a control)."""
 
 from __future__ import annotations
 
@@ -94,9 +94,9 @@ def main() -> int:
                         )
                         break
 
-    # Consequence-surface attack.  The frozen statement says, without an x>1
-    # or above-floor qualifier, that the first strict integer-descent index
-    # equals the first word-descent index whenever either is below J.
+    # Consequence-surface attack against the HISTORICAL unqualified sentence
+    # (the current card qualifies the consequence to x > X_w; x = 1 sits
+    # outside that frame and this leg documents why the qualifier is needed).
     x = 1
     first_word: int | None = None
     first_integer: int | None = None

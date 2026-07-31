@@ -1,0 +1,27 @@
+{
+  "probe": "P5_F1_quantifier_audit",
+  "verdict": "PASS",
+  "equivalence_holds": true,
+  "some_K_to_infinitely_many_K_smuggle": false,
+  "some_K_to_all_K_smuggle": false,
+  "recorded_wall_seconds": 145.744,
+  "directions": {
+    "kill_implies_cap": "vacuous implication; no K selected",
+    "cap_implies_kill": "one K from CAP contradicts FIRE at that same K"
+  },
+  "notation_qualification": {
+    "required_for_clean_filing": true,
+    "direct_form": "Phi(p_w(K)) < 2^K+2",
+    "inverse_form_valid_if": "Phi^{-1}(y)=min{n:Phi(n)>=y}, infinity if empty"
+  },
+  "scope_qualification": {
+    "fixed_envelope_or_actual_envelope_pairs": true,
+    "do_not_switch_envelope_quantifiers": true,
+    "permanent_lane_closure_is_route_judgment_not_logical_corollary": true
+  },
+  "imports": {
+    "L260_T1": "proved tier 2; length-K parity words biject with residues mod 2^K",
+    "L29_i": "proved tier 1; divergent charter orbit has pairwise distinct values, transferred to shortcut subsequence"
+  },
+  "memo": "P5_f1_verdict.md"
+}

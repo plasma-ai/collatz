@@ -36,5 +36,7 @@ Adopted keeper legs of the pool #2 steward (`verify_area2_shell`),
 relocated from its commit surface per the verify canon's harness
 requirement; all three legs re-run green at adoption with controls
 flipped. The three witnessed surfaces are repaired on the claim page;
-the wrap `nu = -1` size estimate stands as the named open proof
-obligation on the roadmap.
+the wrap `nu = -1` size estimate has since been discharged at
+candidate by the proof's section-5 wrap block ((W0)/(W1)/(WM)) and
+enters the next pooled verification with the dossier -- the roadmap
+carries that verify debt, not an open derivation.

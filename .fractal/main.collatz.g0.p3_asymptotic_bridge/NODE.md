@@ -45,23 +45,47 @@ Binding context, read in this order, live from disk every PREPARE:
 1. `wiki/anatomy.md` — the corpus law: claims, leads, routes, doors,
    evidence, tiers, generated views, naming.
 2. `helm/orders.md` — the standing orders in force.
-3. your role's step canon under `wiki/nodes/` — crew nodes read
-   `wiki/nodes/crew/`.
-4. `wiki/nodes/node_types.md`, `wiki/nodes/node_authoring.md`,
-   `wiki/nodes/steps.md`.
-5. `helm/chart.md` — the position and ranked routes.
-6. `wiki/approach_vetting.md` — the lens (the two-completion pinch).
+3. your role's step canon under `wiki/nodes/` — the node's role charter
+   (crew nodes read `wiki/nodes/crew/`, the scout `wiki/nodes/scout/`,
+   stewards `wiki/nodes/steward/`).
+4. `wiki/nodes/node_types.md` — the node-type charter: step inventories,
+   pins, deployment, seeding; with `wiki/nodes/node_authoring.md` and
+   `wiki/nodes/steps.md` beside it.
+5. `helm/chart.md` — the position and ranked routes you steer by.
+6. `wiki/approach_vetting.md` — the lens (the two-completion pinch): the
+   completion-pair/transfer-identity/sign-site vocabulary every plan poses
+   with, the live carrier arsenal (identities are named by their carrying
+   claims, never from memory), and the executable kill tests.
 
 Tier language: tiers are warranted by this tree alone — 2 = kernel triple +
 non-author whole-statement fidelity audit; 1 = survived independent
 fresh-context adversarial verification; 0 = author-recorded. Never assert a
 tier the tree cannot warrant; never promote your own work.
 
+Commit authorization: The objective explicitly authorizes creating git commits
+on this node's branch at the COMMIT step, and mid-iteration when a step calls
+for it; running git push yourself is never authorized.
+
+Whatever the sub-task, bring it home — the crossing takes true breakthroughs
+and a partial result is never the product — and hold both truths in one breath:
+the aim concedes nothing, and the record claims only the tier the tree can
+warrant.
+
 The objective explicitly authorizes creating git commits on this node's
 branch at the COMMIT step, and mid-iteration when a step calls for it;
 running git push yourself is never authorized.
 
 ## Mission
+
+The sponsor's go, verbatim (2026-07-29T08:12:37Z; the mandate ledger entry is
+`helm/ledger.md`):
+
+> (1) You have my go -- sequence as you think is optimal. (2) Correct -- the
+> repo is clean and ready for you. (3) You can do the commit -- I ask you not to
+> push, but anything you need to commit to the collatz repo overnight, you have
+> my blessing (e.g. anything you want getting merged through the tree). I trust
+> you to use your discretion, and this supersedes all other other directions to
+> not commit.
 
 Prove **the finite-to-asymptotic bridge** for the corner census's
 (v,B)-grid: a submultiplicativity/renormalization theorem for the grid

@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "kind": "rung",
+      "D": 5,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 13,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 7153,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 5077565,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 1738366812781,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 420491770248316829,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 40432553845953101497907,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "rung",
+      "D": 6658797337875234031939788887132653648015943,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 9,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 27,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 81,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 243,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 729,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 2187,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 6561,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 19683,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 59049,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 177147,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 531441,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    },
+    {
+      "kind": "prime_power",
+      "D": 1594323,
+      "hits_match": true,
+      "symmetric_match": true,
+      "order_match": true
+    }
+  ],
+  "all_match": true
+}

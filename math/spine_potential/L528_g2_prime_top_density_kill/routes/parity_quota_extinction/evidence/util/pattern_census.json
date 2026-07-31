@@ -1,0 +1,2815 @@
+{
+  "compliant_classes": 12,
+  "compliant_patterns": [
+    [
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  ],
+  "empty_classes": 0,
+  "empty_patterns": [],
+  "implementation_checks_pass": true,
+  "period_cap": 8,
+  "primitive_supercritical_words_before_rotation_quotient": 76,
+  "registered_examples": {
+    "2221_minus7256_over139": true,
+    "constant_two_minus8": true
+  },
+  "rotation_classes": 12,
+  "rows": [
+    {
+      "Delta": 2,
+      "E": 3,
+      "canonical_pattern": [
+        2
+      ],
+      "length": 1,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-8",
+          "intercept": "1",
+          "pattern": [
+            2
+          ],
+          "slope": "9/8",
+          "valuation_demand": [
+            3
+          ],
+          "valuation_trace": [
+            3
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 7,
+      "E": 11,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "length": 4,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-9860/139",
+          "intercept": "2465/512",
+          "pattern": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "2187/2048",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-8888/139",
+          "intercept": "1111/256",
+          "pattern": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "2187/2048",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-8024/139",
+          "intercept": "1003/256",
+          "pattern": [
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "2187/2048",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-7256/139",
+          "intercept": "907/256",
+          "pattern": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "2187/2048",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 9,
+      "E": 14,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 5,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-105124/3299",
+          "intercept": "26281/4096",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "19683/16384",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-96376/3299",
+          "intercept": "12047/2048",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "19683/16384",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-88600/3299",
+          "intercept": "11075/2048",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "19683/16384",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-81688/3299",
+          "intercept": "10211/2048",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "19683/16384",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-75544/3299",
+          "intercept": "9443/2048",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "19683/16384",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 11,
+      "E": 17,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 6,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-1077188/46075",
+          "intercept": "269297/32768",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "177147/131072",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-998456/46075",
+          "intercept": "124807/16384",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "177147/131072",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-928472/46075",
+          "intercept": "116059/16384",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "177147/131072",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-866264/46075",
+          "intercept": "108283/16384",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "177147/131072",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-810968/46075",
+          "intercept": "101371/16384",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "177147/131072",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-761816/46075",
+          "intercept": "95227/16384",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "177147/131072",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 12,
+      "E": 19,
+      "canonical_pattern": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 7,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-5017340/7153",
+          "intercept": "1254335/131072",
+          "pattern": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3755852/7153",
+          "intercept": "938963/131072",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-4466216/7153",
+          "intercept": "558277/65536",
+          "pattern": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3976328/7153",
+          "intercept": "497041/65536",
+          "pattern": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3540872/7153",
+          "intercept": "442609/65536",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3153800/7153",
+          "intercept": "394225/65536",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-2809736/7153",
+          "intercept": "351217/65536",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 12,
+      "E": 19,
+      "canonical_pattern": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 7,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-4702412/7153",
+          "intercept": "1175603/131072",
+          "pattern": [
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3952460/7153",
+          "intercept": "988115/131072",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-4186280/7153",
+          "intercept": "523285/65536",
+          "pattern": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3519656/7153",
+          "intercept": "439957/65536",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3727496/7153",
+          "intercept": "465937/65536",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3319688/7153",
+          "intercept": "414961/65536",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-2957192/7153",
+          "intercept": "369649/65536",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 12,
+      "E": 19,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "length": 7,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-4422476/7153",
+          "intercept": "1105619/131072",
+          "pattern": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-4173644/7153",
+          "intercept": "1043411/131072",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3937448/7153",
+          "intercept": "492181/65536",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3716264/7153",
+          "intercept": "464533/65536",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3506312/7153",
+          "intercept": "438289/65536",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3309704/7153",
+          "intercept": "413713/65536",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3123080/7153",
+          "intercept": "390385/65536",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "slope": "531441/524288",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 13,
+      "E": 20,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 7,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-10743268/545747",
+          "intercept": "2685817/262144",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-10034680/545747",
+          "intercept": "1254335/131072",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-9404824/545747",
+          "intercept": "1175603/131072",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-8844952/545747",
+          "intercept": "1105619/131072",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-8347288/545747",
+          "intercept": "1043411/131072",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-7904920/545747",
+          "intercept": "988115/131072",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-7511704/545747",
+          "intercept": "938963/131072",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "1594323/1048576",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 14,
+      "E": 22,
+      "canonical_pattern": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 8,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-7050052/84095",
+          "intercept": "12337591/1048576",
+          "pattern": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-5203444/84095",
+          "intercept": "9106027/1048576",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-6341464/84095",
+          "intercept": "5548781/524288",
+          "pattern": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-5711608/84095",
+          "intercept": "4997657/524288",
+          "pattern": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-5151736/84095",
+          "intercept": "4507769/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-4654072/84095",
+          "intercept": "4072313/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-4211704/84095",
+          "intercept": "3685241/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-3818488/84095",
+          "intercept": "3341177/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 14,
+      "E": 22,
+      "canonical_pattern": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 8,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-46516012/588665",
+          "intercept": "11629003/1048576",
+          "pattern": [
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-37996972/588665",
+          "intercept": "9499243/1048576",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-41870824/588665",
+          "intercept": "5233853/524288",
+          "pattern": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-34298344/588665",
+          "intercept": "4287293/524288",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-37741768/588665",
+          "intercept": "4717721/524288",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-34071496/588665",
+          "intercept": "4258937/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-30809032/588665",
+          "intercept": "3851129/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-27909064/588665",
+          "intercept": "3488633/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 14,
+      "E": 22,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 8,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-43996588/588665",
+          "intercept": "10999147/1048576",
+          "pattern": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-39766444/588665",
+          "intercept": "9941611/1048576",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-39631336/588665",
+          "intercept": "4953917/524288",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-35871208/588665",
+          "intercept": "4483901/524288",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-35751112/588665",
+          "intercept": "4468889/524288",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-32408776/588665",
+          "intercept": "4051097/524288",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-32302024/588665",
+          "intercept": "4037753/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-29236168/588665",
+          "intercept": "3654521/524288",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "slope": "4782969/4194304",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    },
+    {
+      "Delta": 15,
+      "E": 23,
+      "canonical_pattern": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "length": 8,
+      "rotations": [
+        {
+          "compliant": true,
+          "fixed_point": "-105078020/5960299",
+          "intercept": "26269505/2097152",
+          "pattern": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-98700728/5960299",
+          "intercept": "12337591/1048576",
+          "pattern": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-93032024/5960299",
+          "intercept": "11629003/1048576",
+          "pattern": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-87993176/5960299",
+          "intercept": "10999147/1048576",
+          "pattern": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-83514200/5960299",
+          "intercept": "10439275/1048576",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-79532888/5960299",
+          "intercept": "9941611/1048576",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-75993944/5960299",
+          "intercept": "9499243/1048576",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        {
+          "compliant": true,
+          "fixed_point": "-72848216/5960299",
+          "intercept": "9106027/1048576",
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "slope": "14348907/8388608",
+          "valuation_demand": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "valuation_trace": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        }
+      ],
+      "strict_channel_compliant": true
+    }
+  ]
+}

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:20:00Z
-updated: 2026-07-30T01:40:48Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization
@@ -206,3 +206,12 @@ SC_HIRC(V, W+1) through L581; the factorization itself is definitional
 estimate — what makes divergence-with-cofinal-tameness push xi_N above
 the carry — is the route's standing open obligation, stated here, never
 assumed.
+
+## Adoption note (owning front)
+
+ADOPTED into the ladder's reading order, graded on merits: a
+sharpening at its stated rungs — the factorization/realizer
+equivalence layer with its runnable exact legs — consumed rows read
+at live tiers, no closure claimed. The audit obligations — the
+identity layer's mint and the estimate's clause-(ii)-side forcing —
+are pooled-verification material (the front's verify-docket intake).
