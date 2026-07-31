@@ -3,7 +3,10 @@
 Lot A's pinned package is **refuted-as-stated**. The displayed tape-residue
 and endpoint identities survive, but Lemma 2's explicit identification of the
 canonical transported value with the seed's \(N\)-th anchor mantissa is false.
-Lot B is not adjudicated in this iteration.
+Lot B's pinned package is also **refuted-as-stated**. Its three displayed
+periodic-tape rungs survive, but the final owner-grade consequence says the
+record excludes eventually periodic words from the `TIF*` class, contradicting
+both the theorem and the exact pure-period `1110` witness on the same page.
 
 ## Header block
 
@@ -13,7 +16,7 @@ Lot B is not adjudicated in this iteration.
 - **Map:** \(T(x)=(3x+1)/2\) for odd \(x\), and \(T(x)=x/2\) for even \(x\).
 - **Artifact custody:** every mathematical artifact below was read from an
   exact-path 'git archive' of the pinned commit into verifier-owned scratch.
-  No Lot A mathematical file was read from a working tree.
+  No mathematical file from either lot was read from a working tree.
 
 The frozen Lot A artifact was:
 
@@ -25,6 +28,25 @@ math/spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/ev
 math/spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence/verify/README.md
 math/spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence/verify/_index.md
 math/spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/evidence/verify/lot_d_disjoint.py
+math/lemmas.md
+~~~
+
+The frozen Lot B artifact was:
+
+~~~
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/_index.md
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/main.py
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/periodic_tif.py
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/consequence_check.py
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/mutation_audit.py
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/consequence_check.json
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/consequence_check.py.log
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/periodic_tif.py.log
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/results.json
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/README.md
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/_index.md
+math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/lot_b_disjoint.py
 math/lemmas.md
 ~~~
 
@@ -46,8 +68,8 @@ was 'README.md', 'wiki/anatomy.md', 'helm/orders.md',
 'wiki/nodes/verify.md', 'wiki/nodes/node_types.md',
 'wiki/nodes/node_authoring.md', 'wiki/nodes/steps.md', 'helm/chart.md', and
 'wiki/approach_vetting.md'. No proof page or code tree other than those listed
-above and this vehicle's own files was read. Nothing in Lot B's package was
-read; only its commissioned name appears below.
+above, the cited primary literature in Lot B's classical-contact check, and
+this vehicle's own files was read.
 
 ## Independence
 
@@ -122,6 +144,92 @@ $ fractal radio messages --json
 0 unread (0 total; --all shows everything)
 []
 ~~~
+
+### Iteration 107.2 isolation supplement (Lot B)
+
+The verify PREPARE ran the same four controls before any Lot B mission write.
+The command output recorded there was:
+
+1. **Committed-clean and no merge.** `git status` ended with
+   `nothing to commit, working tree clean`; no `MERGE_HEAD` existed, and
+   `git log --merges main.collatz..HEAD` printed nothing. The later intended
+   report/harness writes do not retroactively replace this boundary check.
+
+2. **Merge-base unmoved.** PREPARE and the verdict-time recheck both printed:
+
+   ~~~
+   $ git merge-base HEAD main.collatz
+   009a3af42b189bd38eb6cf0a99a102c5c69b9313
+   $ git log --merges --oneline main.collatz..HEAD
+   [no output]
+   ~~~
+
+   This is literal-hash equal to the first-iteration value and the freeze pin.
+
+3. **Pin still resolves.** PREPARE's `git cat-file -e` succeeded; the
+   verdict-time typed check printed:
+
+   ~~~
+   $ git cat-file -t 009a3af42b189bd38eb6cf0a99a102c5c69b9313
+   commit
+   ~~~
+
+4. **Lot B came from the pin.** The fresh extraction used `git archive`, and
+   the later listing of the same exact command printed:
+
+   ~~~
+   $ git archive 009a3af42b189bd38eb6cf0a99a102c5c69b9313 \
+       math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif \
+       math/lemmas.md | tar -tf -
+   math/
+   math/lemmas.md
+   math/spine_potential/
+   math/spine_potential/L527_g1_tower_kill/
+   math/spine_potential/L527_g1_tower_kill/leads/
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index.md
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/_index.md
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/consequence_check.py
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/main.py
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/mutation_audit.py
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/consequence_check.json
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/consequence_check.py.log
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/periodic_tif.py.log
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/output/results.json
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/periodic_tif.py
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/README.md
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/_index.md
+   math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/evidence/verify/lot_b_disjoint.py
+   ~~~
+
+The subscription and inbox controls remained empty:
+
+~~~
+$ fractal radio subs
+sub_id,node,target,channel,created_at
+$ fractal radio messages --json
+0 unread (0 total; --all shows everything)
+[]
+~~~
+
+There were no inbox arrival UUIDs and no KILL/STOP directive. The attack list
+was frozen before the first-cycle `evidence/verify/` files were opened; its
+SHA-256 is
+`dea242edb3f003cc43d0395340793a7de8ee03c518611e1acf4ccb5cd827b0f8`.
+
+**Prior process-listing exposure, restated.** During COMMIT after Lot A's
+verdict and audit, that step's mandated process listing printed one sibling
+node's shell command line. It included the sibling branch label
+`main.collatz.g2p.verify_g2p_pool7` and a fragment of its own `RECORD.md` about
+an L582 adoption record. This was not an archive/corpus search; the content was
+custody metadata about a Lot A dependency already classified from the live
+ledger, and it disclosed no Lot A proof method, no Lot B artifact, and no Lot B
+first-cycle method. It was recorded immediately, reported to the commissioner,
+and no further sibling surface was opened or acted on. The 107.2 attack was
+therefore fresh with respect to PERTIF.
 
 ## Lot A — ALET (L529 lead all_low_endpoint_transport)
 
@@ -648,4 +756,524 @@ refutation or proof of L529.
 
 ## Lot B — PERTIF (L527 lead eventually_periodic_tif)
 
-PENDING — next iteration.
+### (a) Restatement
+
+The package is an open lead and labels every rung Tier 0. Let `w` be a binary
+parity word consisting of a prefix of length `L >= 0`, followed forever by a
+block of positive period `p` containing `k` ones. Write `O_L` and `C_L` for
+the prefix one-count and conductor and `C_p` for the conductor of the period in
+tail coordinates. The three displayed rungs are:
+
+1. for every such word, `DIV*(w)` holds exactly when `3^k > 2^p`;
+2. in that regime, `D := 3^k - 2^p > 0` and
+   `nu(w) = -(2^L C_p + D C_L)/(D 3^{O_L}) < 0`; for `L = 0`,
+   `nu(w) = -C_p/D`;
+3. a 2-adic integer has finitely many nonzero binary digits exactly when it is
+   a nonnegative ordinary integer; a negative rational element of `Z_2` is
+   therefore nonterminating.
+
+The displayed consequence is universal on this inventory and carries no `H1`
+hypothesis: every eventually periodic word on the `DIV*` rung satisfies
+`TIF*`, so every `TIF*` counterexample is not eventually periodic (the page
+calls it aperiodic).
+
+The structured-numerator consequence is explicitly narrower. Eventually
+periodic parity implies a rational 2-adic seed, but the reverse implication is
+the Bernstein--Lagarias Periodicity Conjecture and is not imported. Hence the
+page obtains no unconditional rational-seed classification and no
+unconditional L568 weld. It also refutes bare rational/`TIF*` disjointness with
+the pure period `1110`:
+
+~~~
+k = 3, p = 4, C_p = 19, D = 27 - 16 = 11, nu = -19/11.
+~~~
+
+This word is exact-rational, eventually periodic, in `DIV*`, and in `TIF*`.
+Only the exclusion of eventually periodic words from the **`TIF*`
+counterexample class** survives. Any extension to all rational seeds is
+conditional on the open converse.
+
+The classical-contact fence claims no novelty for the conjugacy, fixed-point,
+or sign formulas. The primary Bernstein--Lagarias paper confirms the
+implication direction and formulates equality as the Periodicity Conjecture.
+L601 supplies vocabulary only: the page directly proves its finite-support
+fact and does not consume L601's Tier-0 equivalence theorem.
+
+The whole package contains one additional consequence surface. Its final owner
+grade, while saying that the scope clause is carried “verbatim,” instead says
+that the record excludes eventually periodic words from the **`TIF*` class**.
+That sentence is part of this restatement and is not silently corrected. It is
+the sentence refuted below. The package's evidence claims eight named author
+checks (five plus three), three author mutations, and one preserved first-cycle
+leg; all are bounded evidence and were rerun.
+
+### (b) Checklist verdicts
+
+Canonical modes:
+
+1. **“Almost all” upgraded to “all” — not applicable / no violation.** The
+   universal eventually-periodic result has an exact block proof and no
+   density premise.
+2. **Induction presupposing termination — no violation.** The only induction
+   implicit in the conductor identity is on finite word length.
+3. **Probabilistic or averaging heuristic as proof — not applicable.**
+4. **Circular use of a Collatz-equivalent statement — no violation.** The
+   Tier-0 L601 equivalence is not consumed. `nu`, `DIV*`, and `TIF*` are
+   definitional vocabulary, and the needed digit criterion is reproved.
+5. **Exceptional sets dropped from density arguments — not applicable.**
+6. **2-adic conjugacy misuse — no violation in the three theorem rungs.** The
+   page derives a 2-adic rational and does not infer positive-integer
+   realizability. It expressly leaves rational-to-periodic open.
+7. **Finite verification overreach — no such inference.** The six author
+   periods, 24 prefix cases, finite high bands, 254 second-cycle pure systems,
+   and 1,922 prefix/period systems are all stated as bounded checks; the
+   universal theorem rests on the symbolic proof below.
+8. **Relaxed or averaged convergence substituted for the orbit — no
+   violation.** `DIV*` is handled through the exact `P_N(1+S_N)` expression,
+   not an averaged orbit.
+
+Named patterns:
+
+1. **Model-class transport instead of entailment — not applicable.**
+2. **Uniformity over an infinite family from finite instances — no
+   violation.** The all-word statement follows from a phase-wise geometric
+   identity; the finite scripts are not offered as uniform proof.
+3. **Consequence sentences are claim surfaces — violation, decisive.** Frozen
+   `_index.md:156-161` excludes eventually periodic words from `TIF*`, whereas
+   `_index.md:69-71` says all such `DIV*` words satisfy `TIF*` and
+   `_index.md:103-111` supplies the exact member `1110`. The later owner-grade
+   sentence is false as written.
+4. **Sequence quantifiers carry inventory bounds — no separate violation.**
+   The prefix/period inventory is explicit; `p >= 1` and `L >= 0` are the
+   standard meanings of period and prefix. The refuting word is inside it.
+5. **Reproducibility notes are claims — author and first-cycle run claims
+   reproduce, but page-clause coverage fails.** All advertised counts and
+   mutations reran. No author or first-cycle leg reads the false owner-grade
+   sentence, so their passing output cannot warrant that consequence.
+6. **Verdict words spelled in full — satisfied here.** The only verdict below
+   is `refuted-as-stated`.
+7. **Certified-bracket functions fail loudly — satisfied / otherwise not
+   applicable.** The first verifier's capped Brent routine raises on cap
+   exhaustion; no author bracket routine exists.
+8. **Harness leg with no failing input — satisfied for every runnable leg.**
+   The author mutations die at N1(i), B1, and B2; the first verifier dies on
+   `--expect-period 5`; the new legs die on `--expect-cp 20`,
+   `--expect-witness-num -18`, and `--expect-identical 0`.
+
+The neighbouring dedupe-before-testing discipline is not applicable. The
+neighbouring evidence-tests-its-own-clauses discipline **fails**: changing the
+owner-grade class noun leaves the author driver's console and JSON byte-for-byte
+unchanged. The commission's all-block checker term is not applicable to any
+firing-certificate loop here; the new exhaustive loops have no early break and
+visit every tuple inside their stated bounds.
+
+An additional corpus-law finding does not drive the mathematical verdict:
+`_index.md:36-39` cites a prior `.fractal/.../memory/verification_report.md`
+path. That is a forbidden other-world/session reference under the anatomy.
+Repair shape: replace it with the durable pinned commit and adopted corpus
+keeper path, or remove the node-memory path; do not cite a node branch as the
+load-bearing verification record.
+
+### (c) Weakest steps re-derived
+
+The attack families were fixed before first-cycle disclosure in
+`verify/lot_b/attack_list_prefreeze.md`, SHA-256
+`dea242edb3f003cc43d0395340793a7de8ee03c518611e1acf4ccb5cd827b0f8`.
+
+**1. The `DIV*` dichotomy, with every prefix and phase.** Let the period block
+be `b_0,...,b_(p-1)`, let `o_r` count its first `r` ones, and put
+`q = 3^k/2^p`, `Q = 1/q`. For `N = L + mp + r`, `0 <= r < p`, exact counting
+gives
+
+~~~
+P_N = (3^(O_L+o_r)/2^(L+r)) q^m.
+~~~
+
+If
+
+~~~
+B   = sum_(j<p, b_j=1) 2^j / 3^(ones through j),
+B_r = the corresponding partial sum through phase r,
+~~~
+
+then splitting `S_N` into period copies gives the exact identity
+
+~~~
+S_N = S_L + (2^L/3^O_L) [B sum_(t=0)^(m-1) Q^t + Q^m B_r].
+~~~
+
+If `q > 1`, `P_N` tends to infinity on every phase, while `1+S_N >= 1`, so
+`DIV*` holds. If `q < 1`, multiplying the displayed geometric sum by
+`P_N` cancels `q^m Q^m = 1`; every phase of `P_N(1+S_N)` is bounded, and there
+are only `p` phases. Equality would give `3^k = 2^p`, impossible for `p >= 1`
+by unique factorization. Thus rung (1) is exact; the prefix changes constants,
+not the dichotomy. This all-phase derivation is absent from the first-cycle
+leg, which checks the multiplier and finite pure blocks.
+
+**2. The periodic/prefixed seed formula.** For a finite bit word `v` of length
+`m`, define its conductor directly by
+
+~~~
+C(v) = sum_(j: v_j=1) 2^j 3^(number of ones strictly after j).
+~~~
+
+Finite induction on the shortcut branches gives
+`2^m x_m = 3^(O_m) x_0 + C(v)`. Closing the period at tail value `y` gives
+
+~~~
+(2^p - 3^k)y = C_p,
+y = -C_p/D  when D = 3^k - 2^p > 0.
+~~~
+
+Pulling this value back through the prefix identity
+`2^L y = 3^O_L nu + C_L` gives exactly
+
+~~~
+nu = -(2^L C_p + D C_L)/(D 3^O_L).
+~~~
+
+On the divergent rung, `k >= 1`, hence `C_p > 0`; also `C_L >= 0`, and every
+denominator factor is positive and odd. Thus `nu < 0`. The third-route global
+linear-system harness independently reproduces this without conductor
+recursion, modular inverses, affine-map composition, inverse branches, or
+orbit iteration.
+
+**3. Finite support and the fatal class noun.** A finite 2-adic binary support
+is literally a finite sum of nonnegative powers of two and hence a nonnegative
+ordinary integer; conversely, every nonnegative integer has finite binary
+support. A negative rational in `Z_2` cannot equal such an integer, so the seed
+above has infinitely many nonzero bits. Therefore the correct consequence is
+
+~~~
+eventually periodic DIV* word  =>  member of TIF*
+                                =>  not a TIF* counterexample.
+~~~
+
+It is the opposite of “excluded from the TIF* class.” The first cycle attacked
+the affine fixed point, exact witness, finite pure blocks, and five prefixes,
+but it never bound the owner-grade prose. The frozen comparison is
+`verify/lot_b/first_cycle_comparison.md`; the semantic and page-mutation
+families above are absent from that record.
+
+### (d) Strongest attack
+
+#### Exact contradiction
+
+The false sentence is at frozen `_index.md:156-161`; the correct theorem is at
+`:69-71`, the exact witness at `:103-111`, and the faithful scope clause at
+`:134-138`. For period `1110`, direct polynomial evaluation gives
+
+~~~
+C_p = 3^2 2^0 + 3^1 2^1 + 3^0 2^2 = 9 + 6 + 4 = 19,
+D = 3^3 - 2^4 = 27 - 16 = 11,
+nu = -19/11.
+~~~
+
+The word is purely periodic. Since `27 > 16`, it is in `DIV*`. Its seed is a
+negative rational 2-adic integer (denominator 11 is odd), so it cannot be a
+finite nonnegative binary sum and is in `TIF*`. It is therefore a direct member
+of the very class from which the owner-grade sentence excludes every
+eventually periodic word.
+
+All Lot B rerun blocks below use this fresh frozen-byte prelude from the
+repository root:
+
+~~~
+PIN=009a3af42b189bd38eb6cf0a99a102c5c69b9313
+LOT=math/spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif
+ROOT=$(mktemp -d .fractal/main.collatz.verify_second_cycles/tmp/lot_b_report.XXXXXX)
+git archive "$PIN" "$LOT" math/lemmas.md | tar -xf - -C "$ROOT"
+~~~
+
+The keeper leg is `verify/lot_b/semantic_contradiction.py` (SHA-256
+`9ca190d65ad502b7ccdd5cbebb89ea0c5290775a74ab1ec514f0a0b47b7eabcc`).
+From a fresh archive extraction `ROOT`, the exact rerun and printed output are:
+
+~~~
+$ python3 .fractal/main.collatz.verify_second_cycles/verify/lot_b/semantic_contradiction.py \
+    --root "$ROOT" --output-dir "$ROOT/reruns/second_cycle_semantic/output"
+PASS S1 frozen page binds both theorem and owner-grade consequence :: sha_match=1 theorem=1 aperiodicity=1 correct_scope=1 false_grade=1
+PASS S2 exact pure-period 1110 data :: p=4 k=3 C_p=19 expected_C_p=19 D=11 nu_num=-19 nu_den=11
+PASS S3 1110 is eventually periodic, in DIV*, and in TIF* :: eventually_periodic=1 three_power=27 two_power=16 negative_rational=1 finite_support_impossible=1 TIF_star=1
+PASS S4 owner-grade exclusion from the TIF* class is refuted :: owner_excludes_eventual_from_TIF_star=1 eventual_member_of_TIF_star=1 contradiction=1
+CHECKS=4 FAILURES=0
+RESULT PASS
+~~~
+
+Its named failing input is the wrong conductor `--expect-cp 20`:
+
+~~~
+$ python3 .fractal/main.collatz.verify_second_cycles/verify/lot_b/semantic_contradiction.py \
+    --root "$ROOT" --output-dir "$ROOT/reruns/second_cycle_semantic_negative/output" \
+    --expect-cp 20
+PASS S1 frozen page binds both theorem and owner-grade consequence :: sha_match=1 theorem=1 aperiodicity=1 correct_scope=1 false_grade=1
+FAIL S2 exact pure-period 1110 data :: p=4 k=3 C_p=19 expected_C_p=20 D=11 nu_num=-19 nu_den=11
+PASS S3 1110 is eventually periodic, in DIV*, and in TIF* :: eventually_periodic=1 three_power=27 two_power=16 negative_rational=1 finite_support_impossible=1 TIF_star=1
+PASS S4 owner-grade exclusion from the TIF* class is refuted :: owner_excludes_eventual_from_TIF_star=1 eventual_member_of_TIF_star=1 contradiction=1
+CHECKS=4 FAILURES=1
+RESULT FAIL
+SEMANTIC_NEGATIVE_RC=1
+~~~
+
+Repair shape: at `:158-159`, insert `counterexample` so the object is the
+`TIF* counterexample class`; reconcile the surrounding quotation to the actual
+scope clause and only then retain “carried verbatim.” This verifier did not
+repair the frozen page.
+
+#### Structurally disjoint reproduction
+
+The author route recursively computes cylinder conductors and compares modular
+2-adic residues. The first verifier composes scalar affine maps over
+`Fraction`, constructs inverse prefixes, iterates the rational shortcut orbit,
+and uses Brent cycle detection. The second-cycle reproduction instead places
+all states in one cyclic system
+
+~~~
+2 x_(i+1) - 3^(bit_i) x_i = bit_i,   x_(L+p) = x_L,
+~~~
+
+and solves the global matrix by exact row reduction; an independent Bareiss
+determinant checks the period divisor. It uses no modular inverse, conductor
+recurrence, affine-map composition, inverse-branch walk, orbit iteration, or
+cycle detector. Shared exact rational arithmetic is only the coefficient
+domain, not the algorithmic primitive. This is structurally disjoint from both
+earlier routes.
+
+The leg is `verify/lot_b/linear_system_reproduction.py` (SHA-256
+`84e4053661184627f8758e77a7d63817aacbeff001a1ad0123e6a73a39f2c5d9`).
+It covers the retained fragments, not only the false passage: the one-way
+logical bridge, `1110`, all pure blocks through length 7, every prefix through
+length 4 crossed with every period through length 5, the prefixed formula and
+sign, the gcd-23 out-of-`DIV*` word, and exact-rational/`TIF*` overlap.
+
+~~~
+$ python3 .fractal/main.collatz.verify_second_cycles/verify/lot_b/linear_system_reproduction.py \
+    --root "$ROOT" --output-dir "$ROOT/reruns/second_cycle_linear/output" \
+    --max-period 7 --max-prefix 4
+PASS R1 frozen-page binding :: sha_match=1
+PASS R2 eventual-to-rational does not entail its converse :: eventual=0 rational=1 forward=1 converse=0
+PASS R3 global cyclic-system solution for pure period 1110 :: seed_num=-19 expected_num=-19 seed_den=11 determinant=11 parities_match=1
+PASS R4 lexicographic pure-period linear-system census :: max_period=7 systems=254 expected_systems=254 divergent=68 contracting=186 bad=0
+PASS R5 exhaustive prefix-period global-system reproduction :: max_prefix=4 period_cap=5 systems=1922 expected_systems=1922 divergent=527 bad=0
+PASS R6 gcd-23 witness lies outside DIV* :: p=11 k=2 three_power=9 two_power=2048 D=-2039 seed_num=20 seed_den=2039
+PASS R7 retained TIF* and exact-rational-overlap fragment :: eventually_periodic=1 exact_rational=1 negative_Z2=1 finite_binary_support=0 TIF_star=1
+CHECKS=7 FAILURES=0
+RESULT PASS
+~~~
+
+The wrong expected witness numerator is its failing input:
+
+~~~
+$ python3 .fractal/main.collatz.verify_second_cycles/verify/lot_b/linear_system_reproduction.py \
+    --root "$ROOT" --output-dir "$ROOT/reruns/second_cycle_linear_negative/output" \
+    --max-period 7 --max-prefix 4 --expect-witness-num -18
+PASS R1 frozen-page binding :: sha_match=1
+PASS R2 eventual-to-rational does not entail its converse :: eventual=0 rational=1 forward=1 converse=0
+FAIL R3 global cyclic-system solution for pure period 1110 :: seed_num=-19 expected_num=-18 seed_den=11 determinant=11 parities_match=1
+PASS R4 lexicographic pure-period linear-system census :: max_period=7 systems=254 expected_systems=254 divergent=68 contracting=186 bad=0
+PASS R5 exhaustive prefix-period global-system reproduction :: max_prefix=4 period_cap=5 systems=1922 expected_systems=1922 divergent=527 bad=0
+PASS R6 gcd-23 witness lies outside DIV* :: p=11 k=2 three_power=9 two_power=2048 D=-2039 seed_num=20 seed_den=2039
+PASS R7 retained TIF* and exact-rational-overlap fragment :: eventually_periodic=1 exact_rational=1 negative_Z2=1 finite_binary_support=0 TIF_star=1
+CHECKS=7 FAILURES=1
+RESULT FAIL
+LINEAR_NEGATIVE_RC=1
+~~~
+
+#### Evidence-clause mutation
+
+`verify/lot_b/page_mutation_blindness.py` (SHA-256
+`49b7ab4b1857b6edef7ace59c2902ddb34d321abb6ecdff417f753c5be1a8b90`)
+changes exactly the false owner-grade class noun on a scratch page, runs the
+unchanged author driver on false and repaired variants, and compares both
+outputs.
+
+~~~
+$ python3 .fractal/main.collatz.verify_second_cycles/verify/lot_b/page_mutation_blindness.py \
+    --root "$ROOT" --output-dir "$ROOT/reruns/second_cycle_page_mutation/output"
+PASS M1 frozen page and unique repair anchor :: sha_match=1 anchor_count=1 page_changed=1
+PASS M2 author driver passes both false and repaired page variants :: false_page_rc=0 repaired_page_rc=0 false_page_pass=1 repaired_page_pass=1
+PASS M3 owner-grade class noun is invisible to author evidence :: expected_identical=1 console_identical=1 results_identical=1 actual_identical=1
+CHECKS=3 FAILURES=0
+RESULT PASS
+~~~
+
+The leg itself fails on an instruction that wrongly expects different output:
+
+~~~
+$ python3 .fractal/main.collatz.verify_second_cycles/verify/lot_b/page_mutation_blindness.py \
+    --root "$ROOT" --output-dir "$ROOT/reruns/second_cycle_page_mutation_negative/output" \
+    --expect-identical 0
+PASS M1 frozen page and unique repair anchor :: sha_match=1 anchor_count=1 page_changed=1
+PASS M2 author driver passes both false and repaired page variants :: false_page_rc=0 repaired_page_rc=0 false_page_pass=1 repaired_page_pass=1
+FAIL M3 owner-grade class noun is invisible to author evidence :: expected_identical=0 console_identical=1 results_identical=1 actual_identical=1
+CHECKS=3 FAILURES=1
+RESULT FAIL
+PAGE_MUTATION_NEGATIVE_RC=1
+~~~
+
+#### Frozen author evidence: `periodic_tif.py`
+
+Exact rerun:
+
+~~~
+$ (cd "$ROOT/$LOT/evidence" && python3 periodic_tif.py)
+PASS N1(i) purely periodic: nu(w) = -C_p/D exactly, D = 3^k - 2^p :: p=11 k=8 div=True D=4513 C_p=50440; p=11 k=8 div=True D=4513 C_p=8065; p=5 k=5 div=True D=211 C_p=211; p=7 k=6 div=True D=601 C_p=1330; p=3 k=3 div=True D=19 C_p=19; p=13 k=9 div=True D=11491 C_p=306736
+PASS N1(ii) DIV* holds iff 3^k > 2^p on purely periodic words :: p=11,k=8: 3^k>2^p=True P(1+S)@30p=1.798e+16; p=11,k=8: 3^k>2^p=True P(1+S)@30p=4.115e+15; p=5,k=5: 3^k>2^p=True P(1+S)@30p=5.185e+26; p=7,k=6: 3^k>2^p=True P(1+S)@30p=1.487e+23; p=3,k=3: 3^k>2^p=True P(1+S)@30p=1.410e+16; p=13,k=9: 3^k>2^p=True P(1+S)@30p=7.302e+12
+PASS N1(iii) divergent-regime periodic words have nu < 0 and a nonzero bit in every high band checked :: p=11,k=8: nu=-11.176601 <0, ones in bits[250,300)=26; p=11,k=8: nu=-1.787060 <0, ones in bits[250,300)=24; p=5,k=5: nu=-1.000000 <0, ones in bits[250,300)=50; p=7,k=6: nu=-2.212978 <0, ones in bits[250,300)=18; p=3,k=3: nu=-1.000000 <0, ones in bits[250,300)=50; p=13,k=9: nu=-26.693586 <0, ones in bits[250,300)=24
+PASS N1(iv) eventually periodic: nu = -(2^L C_p + D C_L)/(D 3^{O_L}) < 0, matching the raw residue at every depth checked :: 24 cases, all nu < 0
+PASS N1(v) the gcd-23 witness word fails DIV* (2 ones per 11 letters) :: 3^2 = 9 < 2^11 = 2048; P(1+S) at N=110,220,330 = ['0.0098', '0.0098', '0.0098']
+
+CHECKS=5 FAILURES=0
+RESULT PASS
+~~~
+
+The content input that makes it fail is the mutation `D = 3^k + 2^p` in its
+periodic conductor; the mutation audit below makes N1(i) fail first.
+
+#### Frozen author evidence: `consequence_check.py`
+
+~~~
+$ python3 "$ROOT/$LOT/evidence/consequence_check.py" \
+    "$ROOT/reruns/consequence_check/output"
+PASS B1 the proved implication E=>R does not supply the open converse R=>E :: countermodel E=False, R=True, E=>R=True, R=>E=False
+PASS B2 pure period 1110 has the exact rational tape nu=-19/11 :: k=3, p=4, C_p=19, D=11, residues_match=True
+PASS B3 the exact-rational 1110 tape also satisfies periodic TIF* :: 3^k=27>2^p=16; high-band one-counts=[20, 20, 20, 20, 20, 20]
+CHECKS=3 FAILURES=0
+RESULT PASS
+~~~
+
+Reversing the implication makes B1 fail; adding one to the conductor makes B2
+fail. B3 is also the author leg that directly contradicts the false owner
+grade.
+
+#### Frozen author evidence: `main.py`
+
+~~~
+$ python3 "$ROOT/$LOT/evidence/main.py" "$ROOT/reruns/main/output"
+PASS periodic_tif.py :: checks=5 failures=0
+PASS consequence_check.py :: checks=3 failures=0
+PASS
+~~~
+
+The generated `results.json` was read back: both return codes were zero,
+failure counts zero, required-substring lists empty, and the child hashes were
+`6e73403aa5db7fa50eef823a91cf6d0b7c3b3de01d429d9fdd5893a1f84da5b2`
+and
+`979c2f409e5ebafd615bb91f0ba5c5c9fa1aff989e1c9d3ac58a538cfe7f5fe2`.
+A nonzero child, missing `RESULT PASS`, positive failure count, too few checks,
+or missing required label makes this driver fail.
+
+#### Frozen author evidence: `mutation_audit.py`
+
+~~~
+$ python3 "$ROOT/$LOT/evidence/mutation_audit.py" \
+    "$ROOT/reruns/mutation_audit/output"
+PASS periodic_conductor: rc=1; failed=['FAIL N1(i) purely periodic: nu(w) = -C_p/D exactly, D = 3^k - 2^p :: (11, 2040, 22, 2836472, 3852280)']
+PASS reverse_implication: rc=1; failed=['FAIL B1 the proved implication E=>R does not supply the open converse R=>E :: countermodel E=False, R=True, E=>R=True, R=>E=True']
+PASS witness_conductor: rc=1; failed=['FAIL B2 pure period 1110 has the exact rational tape nu=-19/11 :: k=3, p=4, C_p=20, D=11, residues_match=True']
+PASS
+~~~
+
+All three teeth fired nonzero at their intended named first checks. None passed
+only through the mutation driver's permissive crash fallback. A surviving
+mutation, duplicate/missing anchor, or zero mutant return is its failing input.
+
+#### Frozen first-cycle evidence
+
+Positive control:
+
+~~~
+$ python3 "$ROOT/$LOT/evidence/verify/lot_b_disjoint.py" \
+    "$ROOT/reruns/first_cycle_positive/output"
+PASS B1 affine fixed-point derivation of the 1110 witness :: map(x)=27/16*x+19/16; fixed=-19/11
+PASS B2 Brent detection and forward-orbit word :: mu=0, period=4, expected_period=4, bits=[1, 1, 1, 0]
+PASS B3 exact witness states, divergent multiplier, and nontermination sign :: states=['-19/11', '-23/11', '-29/11', '-38/11'], multiplier=27/16, fixed=-19/11<0
+PASS B4 finite affine-composition cross-check :: blocks=502, divergent=105, contracting=397, bad=0
+PASS B5 inverse-branch eventually-periodic construction :: prefixes=5, negative_seeds=['-19/11', '-38/11', '-49/33', '-623/297', '-5050/891'], bad=0
+CHECKS=5 FAILURES=0
+RESULT PASS
+~~~
+
+Required negative control:
+
+~~~
+$ python3 "$ROOT/$LOT/evidence/verify/lot_b_disjoint.py" \
+    "$ROOT/reruns/first_cycle_negative/output" --expect-period 5
+PASS B1 affine fixed-point derivation of the 1110 witness :: map(x)=27/16*x+19/16; fixed=-19/11
+FAIL B2 Brent detection and forward-orbit word :: mu=0, period=4, expected_period=5, bits=[1, 1, 1, 0]
+PASS B3 exact witness states, divergent multiplier, and nontermination sign :: states=['-19/11', '-23/11', '-29/11', '-38/11'], multiplier=27/16, fixed=-19/11<0
+PASS B4 finite affine-composition cross-check :: blocks=502, divergent=105, contracting=397, bad=0
+PASS B5 inverse-branch eventually-periodic construction :: prefixes=5, negative_seeds=['-19/11', '-38/11', '-49/33', '-623/297', '-5050/891'], bad=0
+CHECKS=5 FAILURES=1
+RESULT FAIL
+NEGATIVE_CONTROL_RC=1
+~~~
+
+The first-cycle method attacked affine mathematics but never read the owner
+grade. That is precisely the unshared attack family exploited here.
+
+#### Committed-output cross-check
+
+Committed output carried zero evidentiary weight and was opened only after the
+fresh runs. Exact `cmp` of the regenerated periodic log, consequence log,
+`results.json`, and `consequence_check.json` printed:
+
+~~~
+COMMITTED_SNAPSHOT_CROSSCHECK exact-byte agreement on 4 regenerated files
+~~~
+
+### (e) Dependency check
+
+The live tier authority was captured only from parent committed bytes:
+
+~~~
+$ git show main.collatz:math/lemmas.md > "$ROOT/live_math_lemmas_main_collatz.md"
+$ sha256sum "$ROOT/live_math_lemmas_main_collatz.md"
+44d5b9cda1b636e42ec37f5a7e54358227f6382d6d32910d787c91749e43bb92
+~~~
+
+The path-scoped row query printed the following classifications:
+
+- L260 and L261: proved, Tier 2, no stale mark; they carry the map convention
+  and periodic-schedule formulas.
+- L527, L528, and L529: open shells with no tier. L527 is the identification
+  target and L528/L529 are commission foundations, not proved premises.
+- L601: proved, Tier 0. The page uses definitions and directly proves the digit
+  fact; it does **not** consume L601's equivalence theorem. Importing that
+  theorem would fail item (e), but the pinned proof does not.
+- L568: proved, Tier 0, cited as the weld target/currency; the page expressly
+  denies that a weld theorem follows.
+- L337: proved, Tier 0, named only in a kill-test inventory.
+
+There is no batch-internal dependency and no citation cycle. Item (e) passes
+under the verify charter's definitional-material reading. The exact
+classification is preserved in `verify/lot_b/dependency_check.md`.
+
+**Cross-lot check — not applicable by docket.** Lot A and Lot B are
+independent, the Lot B page cites no Lot A result, and no cross-lot verification
+ordering is required.
+
+**Literature/chain fidelity.** Bernstein and Lagarias, [“The 3x + 1 Conjugacy
+Map”](https://doi.org/10.4153/CJM-1996-060-x), pp. 1155–1156, state the known
+one-way rationality inclusion and formulate equality as the Periodicity
+Conjecture. This confirms the page's direction and embargo. A targeted later
+primary-literature search found no resolution; that absence search is reported
+cautiously, not treated as proof. Details are in
+`verify/lot_b/literature_check.md`.
+
+### Verdict
+
+**refuted-as-stated.** The false owner-grade consequence at
+`_index.md:156-161` is refuted by the exact eventually periodic `1110` member
+of `TIF*`, already displayed at `:103-111` and independently reconstructed by
+the semantic and global-linear-system legs. The first cycle missed this because
+its executable leg never bound the page prose.
+
+The following retained fragments survived: the all-phase `DIV*` dichotomy; the
+pure and prefixed seed formulas; negativity on the divergent periodic rung;
+finite-support equivalence; the correct exclusion from the `TIF*`
+**counterexample** class; eventual-periodic-to-rational without its converse;
+the `-19/11` exact-rational/`TIF*` overlap; the out-of-`DIV*` gcd-23 witness;
+and the conditional, non-weld structured-numerator conclusion. This fragment
+inventory does not change the whole-package verdict. It is a verdict on the
+Tier-0 PERTIF lead package, not a refutation or proof of L527.
