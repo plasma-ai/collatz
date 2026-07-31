@@ -113,8 +113,10 @@ updated: 2026-07-31T15:25:27Z
   exit gate falls because line 142 ignores `corner_nontrivial_G_d`, and the
   exact `CORNER_A + 1`, `d = 6` witness prints `G_6 = 7` with exit 0). Report
   section complete; harness
-  `harness/lot4_small_order_strata_sieve/rerun.sh` green. Completion note is
-  a COMMIT-step obligation.
+  `harness/lot4_small_order_strata_sieve/rerun.sh` green; AUDIT verdict
+  SURVIVED (see memory/audits.md). Completion note SENT to the parent
+  (uuid 07477085, priority 7) plus outbox status post (CFD53489) — no
+  obligation outstanding.
 - Lot 5 (m=3 corner pin): not started — NEXT.
 - Report skeleton: `report/report.md` live (header + independence filled,
   lots 1–4 complete, lot 5 honest pending); root `RECORD.md` current (lots
