@@ -53,13 +53,31 @@ strength on the node's own chain, audited SURVIVED (see [[audits|audits]]):
   seats) + the three filed engines. Independent non-author verification
   is exactly what "What would upgrade this" now names.
 
-## Open duties (COMMIT)
+## Open duties (the wind-down swing — all that stands between here and finish)
 
-- Fold the spawner's uncommitted NODE.md retune into the iteration commit;
-  commit the filing + memory + plan post-mortem; never push.
-- Re-run the fingerprint command byte-for-byte as recorded in
-  [[audits|audits]] before the commit; send the completion radio to
-  `--parent` with the composition note, the fence-2 no-change proposal,
-  the fugacity item-(iv) OR-branch gaps, the cross-pointers (L498
-  limit_existence door; L529 unexplored_leads_cross_gap door), and the
-  attribution/location deviations. Then finish — no re-arms.
+The filing, audit verdict (SURVIVED), and commit are LANDED (everything is
+in the tree). Finish was lawfully deferred: a session teardown killed the
+gate battery four legs from green (it died on the L644 wall leg; every leg
+through this lead's own ran green first) and orphaned the fingerprint
+addendum — [[audits|audits]] carries the verdict but no token, and the
+finish gate reads a missing token as a stale review. Remaining, in order:
+
+- Gate battery to green: `bash <node_dir>/scripts/test.sh` run to its
+  final `gate battery: all green` line (it re-runs every touched evidence
+  leg; expect ~40 minutes; do not let the session end while it runs).
+- A REVIEW pass over the FINAL committed text: verdict entry in
+  [[audits|audits]] plus the audited-state fingerprint command and token,
+  computed LAST after all writes. No new mathematics is owed; the pose is
+  confirm-and-close.
+- COMMIT: re-run the fingerprint AS RECORDED (must match), commit, then
+  `fractal node finish`; send the completion radio to `--parent` with the
+  composition note (candidate-theorem-grade survivor-count exponent +
+  all-depth ceiling; NOT the whole price curve — the Wald note is the
+  isolated missing half), the fence-2 no-change proposal for the census
+  route's bar paragraph, the fugacity item-(iv) OR-branch gaps, the
+  cross-pointers (L498 limit_existence door; L529
+  unexplored_leads_cross_gap door), the withdrawn-sentence provenance
+  note (scout P3 grid_sandwich entry), and the deviations (ATTACK's
+  repo-root tmp/attack location; ATTACK's serving model unrecoverable
+  from the activity row). No staged-but-unrun check remains from the
+  filing swing — the battery's final legs are the one named debt.
