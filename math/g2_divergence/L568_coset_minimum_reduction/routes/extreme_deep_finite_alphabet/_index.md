@@ -5,10 +5,12 @@ desc: |
   depth: on the principal/twin cosets of the recorded spine rungs,
   the deep-regime census below D/ord reduces to at most one nonanchor
   root per sign after division by the least 3^s anchor chain --
-  verified exactly through 393-bit conductors -- while two exact
-  S-unit killers and an exhaustive arbitrary-coset scan pin the two
-  obligations any theorem must discharge: the near-critical
-  hypothesis and the coset-inventory fiber.  Lead language throughout.
+  verified exactly through 393-bit conductors -- refuted at two
+  imprimitive cells, so primitivity gcd(A,K)=1 enters the hypothesis;
+  the coset-inventory fiber is priced no-inventory by an exact
+  Poisson calibration, and an accident-budget null prices the whole
+  record as consistent with noise, naming the finite battery that
+  would decide it.  Lead language throughout.
 tags: []
 sources: []
 status: open
@@ -60,13 +62,31 @@ inferred-continuation data, not certified rows of L568's pinned table.
 generic S-unit structure, and it does NOT transport coset-blind; any
 theorem on this route must carry both hypotheses.
 
-- *Near-critical hypothesis.*  The exact killers: the conductor pair
-  (16,17) has principal roots {35,119} and (29,8) has twin roots {19,21}
-  -- two nonanchor roots on one sign at generic coprime S-unit
-  conductors.  The ladder's near-critical structure is load-bearing.
-  The O(1) alphabet is genuinely extreme-deep: at depth c below the
-  period scale the counts grow like 2^{c-1} and the law is gone by
-  c = 8.
+- *Primitivity and near-criticality.*  The exact coprime killers: the
+  conductor pair (16,17) has principal roots {35,119} and (29,8) has
+  twin roots {19,21} -- two nonanchor roots on one sign at generic
+  coprime S-unit conductors.  The ladder's near-critical structure is
+  load-bearing.  And the law FAILS at imprimitive near-critical cells:
+  at (130,82) = 2*(65,41) the plus census below D/2^v is exactly the
+  anchor chain {3^0..3^5} together with TWO nonanchor roots 21903 and
+  91171 (twin empty; exhaustive 47,532-value scan), and at
+  (110,66) = 22*(5,3) the plus census carries roots {180999, 294849}
+  beside the trivial chain (exhaustive 1,023,613-value scan) -- so
+  primitivity gcd(A,K) = 1 must enter the hypothesis explicitly or the
+  law downgrades to finite data.  The generalized-CRT compatibility leg
+  is mutation-verified load-bearing at the doubled cell: dropping it
+  admits 2,476 of the first 2,500 scanned values.  The restriction of
+  the failure to the imprimitive shell is consistent with every
+  recorded primitive cell (the certified doubled and gA <= 200
+  batteries recorded on the census run); both refutation witnesses are
+  imprimitive, so the primitive/near-critical retreat is OPEN, not
+  established.  The re-runnable witness censuses live in the sibling
+  route
+  [[g2_divergence/L568_coset_minimum_reduction/routes/imprimitive_telescope/_index|imprimitive_telescope]],
+  whose fiber-product identity is the exact surviving statement at
+  composite cells.  The O(1) alphabet is genuinely extreme-deep: at
+  depth c below the period scale the counts grow like 2^{c-1} and the
+  law is gone by c = 8.
 - *Coset-inventory fiber.*  The generous bridge "every <2>-coset among
   odd units in the minimal-deep interval has at most one further
   nonanchor root after designating any one root as its anchor chain" is
@@ -77,7 +97,17 @@ theorem on this route must carry both hypotheses.
   extends to exactly those cosets an inventory names, and L568's
   conditional clause states that inventory theorem as missing, not
   asserted -- the fiber statement is this route's load-bearing bridge,
-  not an automatic transport.
+  not an automatic transport.  The fiber leg is PRICED NO-INVENTORY by
+  a recorded exact calibration: the root-count distribution over cosets
+  is Poisson(roots/index)-exact through index 30,720 including the
+  extreme tail (4-root classes: 13 observed vs 14.1 expected; 5-root:
+  1 observed vs 1.0 expected at (317,200)), with no separating
+  invariant on the tested axes and no subgroup structure; and
+  visited-class avoidance is KILLED by exact multi-root hits at (46,29)
+  and at (317,200)'s canonical minus-hover class -- the descent-walk
+  shrinkage this page's earlier probe posed is answered in the
+  negative.  A structured invariant below the tested axes is not
+  excluded; naming one is the leg's only open form.
 
 **What landing buys.**  A proved finite-alphabet law with its fiber
 statement caps N^II at the deepest cells of every inventoried coset --
@@ -88,25 +118,33 @@ extreme-deep fragment of the windowed-minimum demand on L528's center
 gate; no kill is claimed, and the inventory clause stays exactly as
 L568's row fences it.
 
-**Posed sub-problem.**  (i) The fixed-fiber statement behind the ESS
-pattern half: fix which of (y_1, y_2, Delta, m) is quantified in the
-bounded-excess fiber (the distinct-K argument closes the degenerate
-M < 0 family on the ladder; far-gap fresh heads remain open), and prove
-the at-most-one-nonanchor-root law on principal/twin cosets at
-near-critical rungs with the killers as the boundary of the hypothesis.
-(ii) The fiber inventory: characterize the cosets carrying two or more
-nonanchor roots (the (65,41) witness class above), or prove the
-transport spine's visited cosets avoid them -- the descended-coset walk
-of
-[[g2_divergence/L568_coset_minimum_reduction/routes/descend_to_base_sampling/_index|descend_to_base_sampling]]
-names which cosets the ladder actually visits.
+**Calibration fence -- the null any theorem must beat.**  The expected
+number of nonanchor chain roots per sign in the deepest census cell is
+H*P/2D in (1/4 - o(1), 1/2] -- scale-free in rung, conductor, and index
+-- so O(1) root counts are the null's own prediction, not yet structure.
+The recorded 13-cell census has Binomial-null probability 0.573; a
+fresh pre-registered 10-cell battery gave prior violation probability
+0.585, expected accidents 6.38, observed 7, with exactly one law
+violation.  The null predicts the census law also fails on the
+primitive ladder within roughly 15-30 further sign-cells; survival past
+about 40 would be the first genuine structure evidence.  Until that
+battery runs, the entire recorded census is consistent with accident.
 
-**First probe.**  Run the arbitrary-coset scan restricted to the
-descent-visited cosets at (65,41) and (84,53) (the delta-ledger of the
-descent route computes them without factoring): if the visited cosets
-avoid the multi-root classes, the fiber obligation shrinks to a walk
-statement; if not, the route needs the full inventory.  Exact, stdlib,
-no discrete log beyond the base-rung pins.
+**Posed sub-problem.**  (i) Prove the at-most-one-nonanchor-root law on
+principal/twin cosets at PRIMITIVE (gcd(A,K) = 1) near-critical rungs,
+with the coprime killers and the two imprimitive witnesses as the
+boundary stones of the hypothesis; the fixed-fiber statement behind the
+ESS pattern half (which of (y_1, y_2, Delta, m) is quantified in the
+bounded-excess fiber) rides inside it.  (ii) The fiber inventory in its
+only surviving form: name a structured invariant below the tested axes
+that separates multi-root cosets, or concede the fiber leg to the
+sibling fiber-product route at composite cells.
+
+**First probe.**  The calibration battery the fence pre-registers: run
+the census on the next 15-30 primitive sign-cells along the certified
+ladder (the sibling route's engine re-runs it cell by cell); the law
+failing there kills the route's law half cleanly, and survival past ~40
+sign-cells is the first evidence the null cannot explain.
 
 **Lens.**  Completion pair on L568's zero-run/valuation-exchange
 dictionary; the +1 enters as the non-S-unit defect terms of the
@@ -123,5 +161,15 @@ anchored effective engine anywhere on the route.
 finite data on the recorded cells only, with the three continuation
 cells labelled inferred; the embedded large factorizations are checked
 arithmetically but their prime factors are not re-certified by a
-primality proof in the evidence; no windowed minimum, inventory
-theorem, divergence statement, or Collatz implication.
+primality proof in the evidence; the Poisson and accident-budget
+figures are recorded exact computations quoted here with their census
+conventions stated -- their sweep scripts are regenerate-on-demand
+from those conventions, not committed under this entry -- and the
+imprimitive witness censuses re-run from the sibling fiber-product
+route's evidence; the smooth-from-anchors stratum is empty at the only
+fully-enumerable base rung (the recorded Zone-II heads there have no
+smooth presentation from any coset anchor through beta <= 40 --
+the scope datum lives on
+[[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/_index|structured_strata_closure]]);
+no windowed minimum, inventory theorem, divergence statement, or
+Collatz implication.

@@ -1,12 +1,14 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence
 desc: |
-  Two exact stdlib probes: the exhaustive class/run/head quotient
-  audit on all unit cosets at the three base rungs (6,836 orbit
-  states, K1-K3 checked exactly), and the exact-power verification
-  that the anchor-relative Zone-II radius clears the dimension-2
-  inequality's height thresholds on every recorded spine cell.
-  main.py pins both recorded verdicts.
+  Exact stdlib probes: the exhaustive class/run/head quotient audit
+  on all unit cosets at the three base rungs (6,836 orbit states,
+  K1-K3 checked exactly) and the height-threshold verification run
+  by main.py, beside standalone regenerate-on-demand batteries --
+  the (19,12) anchor/lemma/no-smooth spot checks and the
+  coverage-diameter and head-attribution probe pair with their
+  byte-copied certified engines.  main.py pins the two recorded
+  verdicts it runs.
 tags: []
 sources: []
 created: 2026-07-31T01:10:00Z
@@ -38,3 +40,22 @@ decides any verdict; machine tables land under `output/`.
   Evertse-Ferretti large-height thresholds (eps = 1/5, threshold
   max(D^{1/9}, 2^10)) at every recorded target spine cell (19,12)
   through (149,94).
+- `util/spot_19_12.py` -- standalone exact spot battery at (19,12)
+  (full dlog table, P = 1705): certifies the order, the anchor
+  inventory (36/12/36/12 on the four cosets), the recorded Zone-II
+  head zone distances {22, 27, 22, 22}, the anchor-origin lemma
+  against every (head, anchor) pair (zero violations), the exhaustive
+  beta <= 40 no-smooth-presentation result on all four heads, and the
+  non-anchor-origin i = 1 witnesses.  Regenerate-on-demand; not run by
+  main.py.
+- `util/q2_probes/` -- the coverage/attribution probe pair (standalone,
+  regenerate-on-demand, minutes to tens of minutes): 
+  `coverage_diameter_probe.py` (+ its independent
+  `coverage_diameter_verify.py` and the byte-copied certified
+  `quotient_engine.py`) computes the anchored-coset coverage profile
+  and exact symmetric Cayley diameters 4, 5, 3 at (46,29), (65,41),
+  (84,53) with the dlog-mutation and (19,12) controls;
+  `attribution_probe.py` (+ the byte-copied `membership_engine.py`)
+  attributes every recorded Zone-II bad head to a forward-anchor-empty
+  coset and the three deep census roots to anchored cosets by
+  exhaustive anchor-triple enumeration.  Outputs are never committed.
