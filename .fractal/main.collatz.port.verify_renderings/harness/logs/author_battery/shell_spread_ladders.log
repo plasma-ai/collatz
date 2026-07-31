@@ -1,0 +1,17 @@
+cwd=.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering
+command=python3 evidence/spread_ladders_exist.py
+--- stdout+stderr ---
+[1] least K with Q in [n, 4n] exists for every n in 2..64 (max K used: 41)
+    first rows (n: K, A, Q): 2: (2, 4, 2); 3: (3, 5, 6); 5: (3, 5, 6); 8: (5, 8, 19); 13: (5, 8, 19); 21: (17, 27, 26); 34: (29, 46, 40); 55: (41, 65, 87); 64: (41, 65, 87)
+[2] n = 7 recurs: first 8 rungs with Q in [7, 28]: [(5, 8, 19), (10, 16, 10), (17, 27, 26), (22, 35, 11), (27, 43, 7), (34, 54, 13), (39, 62, 8), (46, 73, 16)]
+[3] greedy spread ladder (A, K, Q): [(4, 2, 2), (5, 3, 6), (13, 8, 5), (16, 10, 10), (24, 15, 6), (27, 17, 26), (35, 22, 11), (54, 34, 13), (73, 46, 16), (92, 58, 20), (111, 70, 27), (130, 82, 44)]
+    admissible: True; A strictly increasing: True; (T)-growth Q_m >= m+1: True; (S): True; (LC): True
+[4] master prefix: [(3, 1), (4, 3), (5, 3), (8, 5), (19, 12), (20, 1), (21, 1), (24, 15), (27, 17), (28, 1)]
+    admissible: True; A strictly increasing: True; (LC) at every junction: True (worst: (5, 25, 32))
+    spread rungs [(24, 15), (27, 17)]: (S) on the tail: True; natural seeds with all-zero residues in 0..15 = 0..6 (min Q = 6)
+[5] approximation records K <= 700 (K, A, Q): [(1, 2, 4), (2, 3, 8), (5, 8, 19), (12, 19, 73), (41, 65, 87), (53, 84, 478), (306, 485, 978), (665, 1054, 22906)]
+    (T) inequality Q > q_next/2 - 1 at every admissible record with a known successor: True
+PASS spread ladders exist: density windows inhabited, greedy ladder spread, master prefix carries all three readings
+WROTE <worktree>/.fractal/main.collatz.port.verify_renderings/tmp/execute/artifact_reextract/math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/output/spread_ladders_exist.json
+--- status ---
+exit_code=0

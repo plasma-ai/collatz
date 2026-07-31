@@ -24,14 +24,19 @@ dependency:
      exhaustively, over every seed mod 2^M;
   3. dropping the single rung (4,3) leaves exactly THREE non-singleton
      fibers, so that rung is load-bearing, not decoration;
-  4. the pinned transport spine (5,3),(8,5),(19,12) has fibers of size up
-     to 7 -- the ladder choice, not the method, is what buys faithfulness;
+  4. the transport-spine prefix (5,3),(8,5),(19,12) -- the nondegenerate
+     pinned rungs with A <= 19 -- has fibers of size up to 7: the ladder
+     choice, not the method, is what buys faithfulness;
   5. the exceptional-seed identification: the three fibers of (3) are
      {0,1}, {-1/3, 2/3}, {-2/3, 1/3} read in Z_2;
-  6. ONE ladder carries BOTH roles: the interleaved ladder
-     L** = (3,1),(4,3),(5,3),(8,5),(19,12),(20,1),(21,1),...  contains the
-     whole pinned transport spine AND still has exactly one non-singleton
-     fiber, {0,1};
+  6. ONE ladder carries BOTH roles: the finite certificate ladder
+     (3,1),(4,3),(5,3),(8,5),(19,12),(20,1),(21,1) contains the
+     transport-spine prefix through (19,12) AND still has exactly one
+     non-singleton fiber, {0,1}, exhaustively mod 2^21.  The five deeper
+     pinned rungs are NOT in this finite object -- the whole-spine L** is
+     the card's displayed infinite ladder, its proof there, not this
+     computation; containment and omission are printed from the spine list
+     imported from main.py, never retyped;
   7. (4,3) is the least-A admissible tight rung whose conductor is not of
      the form 2^A - 3.
 """
@@ -39,8 +44,19 @@ dependency:
 from __future__ import annotations
 
 import argparse
+import ast
 import json
 from pathlib import Path
+
+
+def load_imported_spine() -> list[tuple[int, int]]:
+    """Read the SPINE assignment from main.py by AST -- never retyped."""
+    src = Path(__file__).with_name("main.py").read_text()
+    for node in ast.walk(ast.parse(src)):
+        if isinstance(node, ast.Assign) and any(
+                isinstance(t, ast.Name) and t.id == "SPINE" for t in node.targets):
+            return [tuple(v) for v in ast.literal_eval(node.value)]
+    raise AssertionError("SPINE assignment not found in main.py")
 
 
 def rung(a: int, k: int) -> tuple[int, int, int]:
@@ -198,8 +214,16 @@ def main() -> int:
     assert all(ok for *_, ok in lc), lc
     bb = fibers(both, top2)
     bbig = sorted((sorted(v) for v in bb.values() if len(v) > 1))
-    print(f"[8] L** = {[(a, k) for a, k, _ in both]} contains the whole pinned "
-          f"transport spine (5,3),(8,5),(19,12)")
+    spine = load_imported_spine()
+    nondeg = [(a, k) for (a, k) in spine if abs(2**a - 3**k) > 1]
+    both_ak = [(a, k) for a, k, _ in both]
+    contained = [c for c in nondeg if c in both_ak]
+    omitted = [c for c in nondeg if c not in both_ak]
+    print(f"[8] finite both-roles ladder {both_ak}: contains the "
+          f"transport-spine prefix {contained} (imported, never retyped); "
+          f"pinned rungs NOT in this finite object: {omitted} -- the "
+          f"whole-spine L** is the card's displayed infinite ladder, its "
+          f"proof there, not this computation")
     print(f"    (LC) holds at every consecutive pair (worst case per pair: "
           f"{[(f'{a}->{a2}', lhs, m) for a, a2, lhs, m, _ in lc]})")
     print(f"    exhaustive over all {2**top2} seeds mod 2^{top2}: "
@@ -212,6 +236,8 @@ def main() -> int:
         "modulus_exp": top2,
         "non_singleton_fibers": bbig,
         "ladder_condition_worst_case": lc,
+        "spine_prefix_contained": contained,
+        "pinned_rungs_omitted": omitted,
     }
 
     # --- 9. Proposition 4 on a tight rung: the window is [1, A) -----------
@@ -237,7 +263,8 @@ def main() -> int:
 
     result["scope"] = (
         "Exhaustive over seeds mod 2^19 (mod 2^21 for the both-roles ladder) "
-        "and over truncations A <= 19 only; the universal statements for the "
+        "and over truncations A <= 19 only; the finite both-roles object "
+        f"omits the pinned rungs {omitted}; the universal statements for the "
         "infinite ladders are the displayed proofs, not this computation."
     )
     args.output.parent.mkdir(parents=True, exist_ok=True)

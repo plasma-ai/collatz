@@ -19,8 +19,6 @@ updated: 2026-07-31T13:33:49Z
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/evidence/main.out|main.out]]: ...
-
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/evidence/main.py|main.py]]: The whole battery in one driver behind one `OVERALL=PASS`: factor/escape, counting form, pole identity, bounded-depth table, Lemma Q + exchange + budget + extinction prefix legs, worst-case sharpness, finite floor criteria, and repair controls. The repair leg records `64<256`, the strict boundary `4=4`, the period-11 positive-drift/bounded-complexity member, and `1/0=+infinity`. Default bounds reproduce the quoted counters; every check is an `assert`, so a violated identity exits non-zero.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/evidence/run.log|run.log]]: Printed output of a fresh run (committed output carries no evidentiary weight — re-run `main.py` to verify; it exits 0 and reprints these counters).
