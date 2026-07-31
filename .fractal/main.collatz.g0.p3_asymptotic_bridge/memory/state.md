@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:12:19Z
-updated: 2026-07-31T00:12:19Z
+updated: 2026-07-31T02:56:00Z
 ---
 
 # state
@@ -40,8 +40,12 @@ strength on the node's own chain, audited SURVIVED (see [[audits|audits]]):
 
 - ATTACK's artifacts live at repo-root `tmp/attack/` (git-excluded), not
   `$NODE_DIR/tmp/attack/` — location deviation, recorded; stamps and
-  digests verified. ATTACK's serving model is not recoverable from the
-  activity row (codex agent per disk evidence).
+  digests verified. ATTACK 66.1's serving model was not recovered
+  (activity rows carry no model column). The standing recovery method,
+  proved at 66.3: read the codex seat's own rollout under
+  `$NODE_DIR/.codex/sessions/…/rollout-*.jsonl` (`session_meta` timestamp
+  ties it to the step row; per-turn `"model"` field). ATTACK 66.3
+  recovered: `gpt-5.6-sol`, matching the pin.
 - The census route page (parent's surface): the fence-2 proposal is NO
   change — its purchase bracket is growth-rate-free by construction
   (verified live). Rides the completion radio, never an edit from here.
@@ -53,31 +57,23 @@ strength on the node's own chain, audited SURVIVED (see [[audits|audits]]):
   seats) + the three filed engines. Independent non-author verification
   is exactly what "What would upgrade this" now names.
 
-## Open duties (the wind-down swing — all that stands between here and finish)
+## Close-out (all duties discharged)
 
-The filing, audit verdict (SURVIVED), and commit are LANDED (everything is
-in the tree). Finish was lawfully deferred: a session teardown killed the
-gate battery four legs from green (it died on the L644 wall leg; every leg
-through this lead's own ran green first) and orphaned the fingerprint
-addendum — [[audits|audits]] carries the verdict but no token, and the
-finish gate reads a missing token as a stale review. Remaining, in order:
+The wind-down duties are executed; nothing remains open on this node.
 
-- Gate battery to green: `bash <node_dir>/scripts/test.sh` run to its
-  final `gate battery: all green` line (it re-runs every touched evidence
-  leg; expect ~40 minutes; do not let the session end while it runs).
-- A REVIEW pass over the FINAL committed text: verdict entry in
-  [[audits|audits]] plus the audited-state fingerprint command and token,
-  computed LAST after all writes. No new mathematics is owed; the pose is
-  confirm-and-close.
-- COMMIT: re-run the fingerprint AS RECORDED (must match), commit, then
-  `fractal node finish`; send the completion radio to `--parent` with the
-  composition note (candidate-theorem-grade survivor-count exponent +
-  all-depth ceiling; NOT the whole price curve — the Wald note is the
-  isolated missing half), the fence-2 no-change proposal for the census
-  route's bar paragraph, the fugacity item-(iv) OR-branch gaps, the
-  cross-pointers (L498 limit_existence door; L529
-  unexplored_leads_cross_gap door), the withdrawn-sentence provenance
-  note (scout P3 grid_sandwich entry), and the deviations (ATTACK's
-  repo-root tmp/attack location; ATTACK's serving model unrecoverable
-  from the activity row). No staged-but-unrun check remains from the
-  filing swing — the battery's final legs are the one named debt.
+- Gate battery: `gate battery: all green` at the full 93-leg FULL-mode
+  scope (log `$NODE_DIR/tmp/battery_66_3.log`, 5,121 lines / 316,908
+  bytes, SHA-256 `509ec8ae…8ac44e`; marker stream byte-identical to the
+  predicted list). Independently re-verified at CONVERGE and RESOLVE 66.3.
+  Note for any future seat: `main` advanced twice while the battery ran,
+  so the current touched-leg rule yields 1 leg ⊂ 93 — the log is the sole
+  artifact of record for the 93-leg scope; a re-run certifies the smaller
+  current scope only.
+- REVIEW over the final committed text: the 66.3 entry in
+  [[audits|audits]] with the audited-state fingerprint token computed last
+  (supersedes 66.2's teardown-orphaned addendum).
+- COMMIT/finish/radio: the completion commit carrying this text is the
+  node's final commit; `fractal node finish` and the completion radio to
+  the parent (composition note, fence-2 no-change proposal, fugacity
+  gaps, cross-pointers, provenance note, deviations, battery line,
+  promotion candidate, intake note) execute at its close.

@@ -112,3 +112,99 @@ commit); C4 triggers on the repair (full battery re-run below); C1
 reserved for a different foreign leg reddening on the re-run. The
 post-repair battery's final line and the audited-state token land in the
 fingerprint addendum below, computed last after all writes.
+
+Addendum (closed at 66.3): the post-repair battery and the token were
+killed by the 66.2 session teardown before landing — the debt was named
+on the record and discharged by the 66.3 battery of record and the 66.3
+entry's fingerprint below.
+
+## 66.3 — confirm-and-close: the 93-leg battery of record and the deferred finish
+
+model: Claude Fable 5 (claude-fable-5) — REVIEW seat, attached
+date: Fri Jul 31 02:54:39 UTC 2026
+iteration: 66.3
+
+**Central claim audited:** the close-out adjudication — (a) the full node
+gate battery (93 evidence legs in FULL mode plus the ledger/wiki/reflint/
+display gates) ran green over exactly this tree, terminal line
+`gate battery: all green`, log of record
+`$NODE_DIR/tmp/battery_66_3.log` (5,121 lines, 316,908 bytes, SHA-256
+`509ec8aed290035748d134f2908cc72f6a48159dcf18134c65bda4c68e8ac44e`);
+(b) the 66.1 mathematics of record on the lead
+`adverse_selection_wald_mechanism` is byte-intact since the SURVIVED
+audit; (c) the staged close-out (10 tracked-output restores, the churn
+classification, the memory drafts) accurately mirrors the tree — jointly
+licensing the deferred finish.
+
+**Verdict: SURVIVED** (not refuted by this pass — hygiene, not a tier).
+
+Reason, concrete, every check my own run: (1) Log integrity re-verified
+fresh: byte count and SHA-256 reproduce bit-for-bit; final line literal
+with clean newline; 93 `=== evidence leg:` markers, marker stream
+byte-identical to the predicted `tmp/legs_66_3.txt` (my diff empty).
+(2) The tree the log certifies is the tree on disk NOW: my fresh
+`git status --porcelain` digest `8fce3b8c…b736` and `git diff` digest
+`1d9c1141…b1f6` both equal the values ATTACK recorded at classification
+and CONVERGE and RESOLVE re-measured — and they are UNCHANGED after my
+own fresh engine run, which observes first-hand that the lead engine is
+byte-deterministic. Index empty; HEAD `5b523e22`. (3) The one fresh
+computation: I re-ran the mission lead's `evidence/main.py` whole
+(exit 0, printed output read): 44 `[PASS]` rows counted by grep, the
+obstruction witness row `M_8=31 > M_4^2=25`, the planted control firing
+with returncode 1, the exact band
+`[1931813/1000000, 4829533/2500000] = [1.9318130, 1.9318132]`, terminal
+`[PASS] all requested full-scope checks completed`; my output diffs
+empty against log lines 2,889–2,960 modulo the marker header. (4) My own
+failure sweep over all 5,121 lines with fresh patterns (killed/aborted/
+segfault/command not found/No such file/ModuleNotFoundError/timeout):
+one hit, log line 802, a mathematical `PASS` sentence ("killed by the
+conductor prime") read in context — benign. (5) Own-lead byte-intactness:
+`git diff 178bc77a..HEAD -- <lead>` = 0 lines, third consecutive
+measurement across 66.2/CONVERGE/me. (6) Chain intake: all three records
+stamped `66.3`; CONVERGENCE.md's model stamp matches the 04-CONVERGE pin
+(claude-opus-5), RESOLUTION.md's matches the 05-RESOLVE pin
+(claude-fable-5); ATTACK's serving model recovered from the codex rollout
+(`gpt-5.6-sol`, matches plan pin) — the 66.1/66.2 "unrecoverable" record
+is corrected by method, not contradicted (the activity row indeed carries
+no model column; the rollout does). Record failures: NONE.
+
+Absorbed from the chain, checked for load-bearing weight: CONVERGE's
+claim-1a finding — main advanced twice mid-run (`7794e60b` → `6b7f35fd`
+01:57:02Z → `bdb90e5f` 02:00:44Z), so the enumeration base-identity
+sub-claim is NOT VERIFIED and the 93-leg scope is a strict superset of
+what the rule yields today (1 leg). Operational consequence, binding on
+COMMIT: the 93-leg green line cannot be re-earned by a re-run; the log is
+the sole artifact of record, and no leg re-runs are licensed between the
+fingerprint token and the commit. CONVERGE's (d)(4) downgrade (script
+digest, not log hash) and its foreign stale-digest finding
+(`tape_weld_dichotomy` HEAD output misreports its own script's digest,
+introduced by foreign `7947da8f`) are recorded: gate-invisible, another
+node's surface, rides the completion radio as a courtesy flag — flag
+first, fix never.
+
+Wrap-up of record: the 10 staged restores applied by this seat (tracked
+math/ modifications now 0; the only tracked diff is this memory page);
+`tools reflint`, `tools ledger --check`, `tools display-gate` re-run
+green post-restore; state.md drained (duties → close-out; the
+model-attribution method correction applied); post-mortem appended to
+the 66.3 plan; memory wiki lint clean; `scripts/lint.sh` exit 0. The
+full battery was deliberately NOT re-run at this seat: a re-run would
+certify only the 1-leg drifted scope and re-inject the convention-8
+churn the restores cleaned — the judged deviation is named in the
+post-mortem, never silent.
+
+Fingerprint addendum (computed LAST, after all writes). Command, run
+byte-for-byte with
+`export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/.fractal/main.collatz.g0.p3_asymptotic_bridge`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/.fractal/main.collatz.g0.p3_asymptotic_bridge/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/.fractal/main.collatz.g0.p3_asymptotic_bridge/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `99ebf47453bef6c01278c50c0ad385e6b653f9af`
+
+No writes of any kind after this token; COMMIT re-runs the command as
+recorded and stops on mismatch.
