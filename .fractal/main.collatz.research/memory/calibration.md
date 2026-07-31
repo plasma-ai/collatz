@@ -399,3 +399,16 @@ mid-iteration filing commit. Outstanding child caps: none (all 12 terminal).
 Battery note for future pricing: the touched-legs window vs merge-base with
 `main` now sweeps 47 legs (~30–60 min wall) after the ten-branch parent
 merge — price the battery's wall-clock into REVIEW and start it FIRST.
+
+5.19 actuals recorded at COMMIT: REVIEW $69.61 (vs $18±8 priced — the
+divergence IS the 47-leg battery held in-turn plus the L583
+contention-chase plus the polling to keep the turn alive; depth, not
+decoration — the battery-window note above is the fix: start it FIRST and
+price REVIEW's line to include it), MANAGE $40.44 (vs $14 — the steward
+spawn battery ran THREE times: the four-lot seed, the FE80F4E8-driven
+re-seed to two lots, and the seam-fix verification; the re-seed was the
+correct call caught at $1.15 of child spend, but the full-text-radio
+lesson would have made it one battery). COMMIT ~$11. Own-thread envelope
+≈ $174 vs ~$105 priced — both divergences named, neither padding; next
+plan prices REVIEW ~$35±15 when a full battery rides it and keeps MANAGE
+$14 with the full-text-radio rule now binding.
