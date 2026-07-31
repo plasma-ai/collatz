@@ -4,15 +4,15 @@ desc: Exact forensic record and one-command recheck for the foreign test.sh resi
 tags: [independence]
 sources: []
 created: 2026-07-31T03:04:30Z
-updated: 2026-07-31T03:04:30Z
+updated: 2026-07-31T03:18:53Z
 ---
 
 # breach_test_sh_forensics
 
-The worktree contains a commissioning-side edit to
+The worktree contained a commissioning-side edit to
 `.fractal/main.collatz.g2p.verify_g2p_pool6/scripts/test.sh` that is absent from
 the node's init commit. The verifier did not alter, stage, restore, or commit
-this file. Verification work remains parked while this residue is present.
+this file. See "Resolution" below for how the residue left the working tree.
 
 ## Exact diff
 
@@ -124,3 +124,23 @@ else
   exit 3
 fi
 ```
+
+## Resolution (iteration 80.2)
+
+The residue is no longer uncommitted. The fractal harness's end-of-iteration
+auto-commit `cfd03d9c560ed0481882fc13284c3906ac9c95e6` ("iteration 80.1
+(auto)", 2026-07-31T03:16:31Z) swept the working-tree `test.sh` bytes into the
+node's branch — a mechanical harness sweep, not a keystroke of this node (the
+node's own 80.1 commit `0a512cae` was seed pages only). The recheck above now
+prints `committed_now=9faa1797a2ffc8150be9a474cee733ab63a288b6` =
+`working_now` and exits at "REFERENCE MOVED": `HEAD:$P` is the former breach
+blob, and the working tree matches HEAD.
+
+Disposition at 80.2: every PREPARE blind check is green (committed-clean, no
+merges, merge-base unmoved at the pin, pin resolves, archive extracts,
+subscriptions empty, inbox 0 total), and cause probes show only the harness
+sweep of commissioning-side seed bytes confined to this node's own scripts
+dir. Recorded and proceeded through; informational update radioed to the
+commissioning parent, which retains the KILL/STOP lever. The committed battery
+itself is inert for the blind: read-only gate checks, no adjudication content,
+and all lot reads go through the pin, never any working tree.

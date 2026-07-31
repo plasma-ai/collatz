@@ -4,7 +4,7 @@ desc: Current blind-verification state, isolation checks, and breach forensics.
 tags: []
 sources: []
 created: 2026-07-31T02:56:02Z
-updated: 2026-07-31T03:12:27Z
+updated: 2026-07-31T03:46:35Z
 ---
 
 # memory
@@ -15,7 +15,9 @@ updated: 2026-07-31T03:12:27Z
 
 [[prepare_blind_checks|prepare_blind_checks]]: PREPARE isolation-check results per iteration (blind honesty across iterations).
 
-[[state|state]]: Current verifier state and the condition required to unpark the audit.
+[[report|report]]: Frozen-commit adversarial verification report for the four-lot G2-prime docket.
+
+[[state|state]]: Current verifier state and what the next step owes.
 
 ***
 
