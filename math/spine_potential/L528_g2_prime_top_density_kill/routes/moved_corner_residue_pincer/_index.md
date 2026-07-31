@@ -17,22 +17,28 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-30T22:47:55Z
+updated: 2026-07-31T06:00:45Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic and the pooled
-identity audit: (MASTER), the deposit recursion, the anchor
-factorisation and the pinch on all 147/140 transient blocks; A1 with
-the Gamma law and strict Phi-monotonicity on 323,847 prefixes; the
-projected mantissa display (U) with its exact-cylinder
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic, the pooled identity
+audit, and the lane-B probe: (MASTER), the deposit recursion, the
+anchor factorisation and the pinch on all 147/140 transient blocks;
+A1 with the Gamma law and strict Phi-monotonicity on 323,847
+prefixes; the projected mantissa display (U) with its exact-cylinder
 counterexample; CLOSURE, the B1 display, the jaw; the wrap-proximity
 pin; the cylinder bridge; defect localization; the coherence-enemy
-chain; the 3x-1 twin break-site exhibit. Exit 0 = green; every check
-count-pinned and mutation-audited.
+chain; the 3x-1 twin break-site exhibit; the g-parity separation
+criterion (930 pairs) with 1,296 alternating dodgers; the height
+ceiling h_j <= D_j and the exact hugging-domain verdict; the counting
+kill on both macro families; the constructed separator enemy
+exhaustive to 20,480 prefixes (max deviation 4); the middle band
+(h unbounded, ratio decaying); the unified display (U+) with the weld
+on 199,287 words; the locality identities (RUN)/(SWITCH). Exit 0 =
+green; every check count-pinned and mutation-audited.
 
 ***
 
