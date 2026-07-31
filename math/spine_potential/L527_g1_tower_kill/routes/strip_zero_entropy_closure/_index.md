@@ -295,3 +295,22 @@ H1 enters in the TENDING form via L577(E); nothing here is quantified
 against merely-unbounded depths. Failure mode on record: if the
 exclusion law's audit falls, this route falls with it — the dependency
 is the gate, never assumed.
+
+## Sharpening: the zero-entropy hypothesis is slack, and the cell boundary is exact
+
+The composition consumes `h = 0` only at its last step, and nothing
+else changes under positive entropy: for `w ∈ DIV*` with margin
+exponent `c(w) < ∞` and `liminf_K log₂ p_w(K)/K < 1/(1 + c(w))`, the
+same envelope-collision fires along the liminf subsequence and no
+nonnegative integer realizes `w` (candidate lemma E1 on
+[[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation]],
+riding this route's same audit gate — the exclusion law's rung). On the
+complementary cell `h(1+c) ≥ 1` the mechanism is closed for the cap
+law's counting reason in polynomial dress: the occupancy inequality
+`N + 1 ≤ p_{w,N}(K)·(Φ(N)/2^K + 1)` is satisfiable at every `(N, K)`
+there (candidate lemma E2, same route) — so this route's residual
+sentence is a theorem-shaped boundary, liminf-sharp, not a judgment.
+Carrier note: this composition consumes the SAME filed exclusion law as
+the collision instruments (its carrier is height_complexity_collision);
+the band-to-digit exclusion is a different instrument and is not what
+fires here.
