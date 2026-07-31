@@ -184,24 +184,34 @@ The solve campaign — the fleet at the conjecture itself, under the crew canon.
 The armed decomposition (the operator checklist's P6 table is the itemized
 record; caps re-set via `node config set`, confirmed old → new):
 
-| lane                                | cap (USD)  |
-| ----------------------------------- | ---------- |
-| g0 front                            | 6,200      |
-| g1 front                            | 7,000      |
-| g2p front (incl. converted tranche) | 9,500      |
-| research (chartroom)                | 3,800      |
-| scout (crow's nest)                 | 2,496      |
-| steward opening docket #1           | 150        |
-| root own-deck allowance             | 3,500      |
-| root verify pool (standing)         | 3,300      |
-| port-program lane (the keyhole)     | 5,000      |
-| port scout (sponsor-authorized)     | 700        |
-| kernel lane (KERNEL-NEXT lifts)     | 1,500      |
-| **armed total (root `--max-cost`)** | **43,146** |
+| lane                                                         | cap (USD)  |
+| ------------------------------------------------------------ | ---------- |
+| g0 front                                                     | 7,700      |
+| g1 front                                                     | 9,000      |
+| g2p front (incl. converted tranche + released mod-2 earmark) | 13,500     |
+| research (chartroom)                                         | 3,800      |
+| scout (crow's nest)                                          | 2,496      |
+| steward opening docket #1                                    | 150        |
+| root own-deck allowance                                      | 3,500      |
+| root verify pool (standing)                                  | 3,300      |
+| port-program lane (the keyhole)                              | 5,000      |
+| port scout (sponsor-authorized)                              | 700        |
+| kernel lane (KERNEL-NEXT lifts)                              | 1,500      |
+| **armed total (root `--max-cost`)**                          | **50,246** |
+
+The g0/g1/g2p rows and the root total above are reconciled to the live registry
+read-backs (`fractal node list` caps; root `config.json` max_cost) — the
+captain-side raises (g0 6,200 → 7,700; g1 7,000 → 9,000; g2p 9,500 → 13,500 on
+the released mod-2 earmark; root 43,146 → 46,246 → 50,246) executed via
+`node config set` ahead of this table. RESIDUAL FOR THE CAPTAIN'S TRUE-UP: the
+row-sum reads 50,646 — 400 above the armed root cap — matching the verify pool's
+400 margin draw; whether that draw rides inside a lane row or the margin note is
+the captain's pen to fix. First-mate clerking only; no cap was changed by this
+edit.
 
 Tabled, never armed: the re-arm margin (6,500 — 400 drawn to the verify pool
 under the KERNEL-NEXT policy, the two-cycle survivor fidelity audits) and the
-captain's reserve (50,354 — the remainder, up to the ceiling). Re-arms price the
+captain's reserve (the remainder, up to the ceiling). Re-arms price the
 remainder above the last exit spend, never at or below it; scout re-arms in
 whole priced iterations; manager closeouts priced backward from the closeout.
 The port-program lane's pre-charter (~2,500) is payable from the margin only on

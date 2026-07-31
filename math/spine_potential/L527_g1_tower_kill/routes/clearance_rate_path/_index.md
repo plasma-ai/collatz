@@ -242,7 +242,14 @@ front's kill as its first gap in chain order is accepted as accurate.
    beyond its threshold quantifier — `CG(V) ⟺ Q_n > V`
    eventually-always; every other grammar clause is an unconditional
    theorem of every positive orbit — so g1's demand law cannot be
-   sourced from grammar SHAPE at all, only from the quantifier; and
+   sourced from grammar SHAPE at all, only from the quantifier — and
+   on the eventually quasi-affine word class the quantifier's verdict
+   is now a DECIDABLE integer criterion in the slope data (H1 ⟺ the
+   clearance slope `σ*(s) > 0` at every eventually-pd residue;
+   [[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]],
+   tier 0, candidate proof), a new executable kill test for door
+   poses: a candidate demand law that cannot reproduce σ*-positivity
+   on that class is pre-refuted at pricing; and
    the quantifier's finite slices are walled or realizable except at
    exactly one localized link
    ([[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],

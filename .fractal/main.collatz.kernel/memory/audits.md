@@ -14,6 +14,109 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.6
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T11:16:07Z
+
+- **Iteration:** 70.6
+
+- **Central claim:** the candidate L683 kernel triple (eight modules at
+  `candidate/Collatz/SpinePotential/L683_GarciaTalFloor/`, RESOLVE's
+  comment-fixed byte-set recommended and probed here) is a
+  kernel-checked, statement-faithful rendering of the filed L683 row
+  (`math/lemmas.md` row 466, GT-FLOOR): `Collatz.L683.statement` /
+  `Collatz.L683.claim` build sorry-free on the standard trio with
+  `depends: []` (Seam B), the statement IS the filed sentence, the
+  integration seam over the 70.5 connector is pure
+  deletion+import+rename, and the package is ready to land under grant
+  `51FAA0B7`.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** four independent gate chains already stood (ATTACK's
+  verification_run3 purged-clone gate at HEAD `830b9788`; CONVERGE's
+  own re-gate from byte-proven copies + its blind transcription with
+  `rfl` statement identity + three negative controls at its own sites +
+  full-depth walk of O3dFundamental/CensusAssembly/CensusCore-Chernoff;
+  RESOLVE's landing gate #1 (canonical bytes) and gate #2 (fixed
+  bytes) with byte-identical emitted manifests across all three gate
+  runs (`9d97bf40…`), comment-only-edit proof 8/8, 120-declaration
+  axiom sweep all within the trio, and full-depth walk of
+  Dyadic/QualitativeTarget/Statement/Proof/Fidelity — the walk union
+  covers every landing line). This pass attacked the remaining failure
+  mode — statement drift — by hand-transcribing at this seat, from the
+  live row read at PLAN (never from candidate module text), the whole
+  filed sentence with all vocabulary unfolded to primitives
+  (`Collatz.collatzT`, iterate, `Tendsto atTop atTop`, the odd-time
+  subtype, real inverses): the claim inhabits the transcription AND
+  `Collatz.L683.statement` equals the transcription by kernel `rfl`
+  (`tmp/review/ReviewProbe706.lean`, run in RESOLVE's gate-2 clone,
+  exit 0, output read: `tmp/review/review_probe_output.log`). The map
+  convention was checked by fresh `#eval` against the row's T
+  (printed `[0, 2, 1, 5, 2, 8, 3, 11, 4, 14]`, matching the values
+  this seat precomputed from the row), and the claim's printed axiom
+  closure is exactly `[propext, Classical.choice, Quot.sound]`. My own
+  negative control at a seventh, previously unused site (quantifier
+  guard `1 ≤ n` perturbed to `2 ≤ n`) fails elaboration with the
+  printed mismatch showing the true statement
+  (`tmp/review/review_negative_output.log`, exit 1) — the probe
+  discriminates. Custody at this seat: the eight fixed-set candidate
+  modules are `cmp`-identical to the gate-2 clone's installed copies
+  (8/8); the tracked tree carries no L683 module and `git status`
+  shows only the PREPARE-owned plan file — all three detached write
+  fences held. Definitional hunt found no break: the odd-point
+  rendering rides the odd-time subtype with the REINDEX pin
+  (`summable_oddTimes_iff_oddPointValues`, the landed 70.5 connector)
+  tying it to the filed odd-point-value series — honest, disclosed in
+  the correspondence note; the row's fence sentences are scope
+  disclosures, correctly NOT conjuncts; CONVERGE's downgrade of the
+  "independent routes" sub-claim (the dyadic route imports and calls
+  the same census core) is confirmed and its wording repair is
+  comment-only, machine-proven elaboration-invisible (byte-identical
+  emitted manifests). Known quantitative caveat carried, not a defect:
+  the census constant is ~8.2e8 with bite threshold j ≈ 8209 — the
+  row's claim is qualitative convergence, unaffected; consumers
+  wanting explicit bounds get ~963,229 via the dyadic packaging's
+  floorBound (RESOLVE's amended Draft 4).
+
+- **Tier language:** kernel triple to be landed this seat under grant
+  `51FAA0B7` (application #2) — "kernel triple landed", never
+  "tier 2" (the root-commissioned non-author fidelity audit is the
+  other half and has not run); the L683 row's tier cell untouched by
+  this lane. No breakthrough claim (concurring with CONVERGE §5 and
+  RESOLVE §9: a careful kernel formalization of an imported published
+  composition — Garcia–Tal 1999 — with two modest local novelties; the
+  hypothesis has no known witness; nothing bears on the conjecture).
+  The "first formalization of Garcia–Tal" note stays NOT VERIFIED — no
+  priority claim rides any filing or radio. ATTACK's model attribution
+  stays a recorded gap (no sanctioned source exposes it); its product
+  is booked under no model name.
+
+- **Fingerprint (addendum, computed after all writes):**
+  `c8a4a6977d73e7b65ddb97211ea906cf3568eba9`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Addendum note, honestly attributed: the REVIEW session was torn down
+  while `scripts/test.sh` ran detached in its background, before the
+  battery closed and before this token could be computed. The MANAGE
+  seat (same model, `claude-fable-5`) re-ran the battery to completion
+  — `gate battery: all green`, exit 0, all 33 touched evidence legs
+  PASS — verified the claim surface unchanged since the audit except
+  the battery's own deterministic evidence-output re-runs (L583
+  `results.json` + two L527 lead probe outputs, timing fields only,
+  every check `ok: true`), and computed this token after those writes
+  settled. No claim-bearing text moved after the audit.
+
 ## 70.5
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW

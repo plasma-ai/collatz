@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:30:00Z
-updated: 2026-07-30T18:40:36Z
+updated: 2026-07-31T12:21:32Z
 ---
 
 # g2_divergence/L393_exact_factorization/leads
@@ -28,5 +28,14 @@ in two lines from L325's own transfer identity 2^{e_p} x_p = 3^p x_0
 P_p together with L325(c), with no dip-cost quantification. Same
 argument runs in the dual (x+1)-clock off an even-step bank. Grants
 no tier; may cheapen (b)'s verification or kernel lift.
+
+[[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/_index|wave_minima_sunit_count/]]: Tier-0 lead: bounded-depth present-dominated checkpoints admit a
+conditional ESS finite-prime exclusion when infinitely many
+consecutive checkpoint intervals have bounded maximal-odd-run
+count. The exact affine mechanism and first full-orbit probe are
+recorded; bounded depth does not supply the run-count bridge,
+and the desired dyadic-block count additionally lacks an
+aggregation injection. Weaker-but-informative for L528 and the
+count-shape programs; no longer a FLOOR route after L683.
 
 ***

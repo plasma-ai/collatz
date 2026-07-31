@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-31T09:52:40Z
+updated: 2026-07-31T12:39:37Z
 ---
 
 # memory
@@ -23,6 +23,17 @@ the pricing calibration — pruned in place each iteration.
 [[orientation_events|orientation_events]]: Orientation anomalies and their resolutions — races, brief misses,
 and merge events settled outside PREPARE's normal pass. Pruned in
 place; an entry drops when its lesson is absorbed or moot.
+
+[[verify_docket_10|verify_docket_10]]: The staged commissioning spec for this front's tenth pooled verify
+steward: the 3.14 wave (anchor_free_zone; the correlation lead's
+14/41 strip theorem), the 3.15 reach-boundary core (Lemmas A-C +
+Theorem R + density corollary; the no-cancellation theorem; the
+census checker), the pivot_weld verify lot (weld fpt FACT A/B +
+dichotomy + seed-cost law; K-path/K-count + freeze theorem), and
+the docket-#8 repaired surfaces unlocked by #9 row 1. Status:
+STAGED at MANAGE 3.15; spawn at the FIRST MANAGE after docket #9
+(verify_unlock_wave) RETURNS. Priced $150. Deferral never becomes
+cancellation.
 
 [[verify_docket_2|verify_docket_2]]: The staged commissioning spec for this front's second pooled verify
 steward — rows, dependency order, freeze procedure, cap, and

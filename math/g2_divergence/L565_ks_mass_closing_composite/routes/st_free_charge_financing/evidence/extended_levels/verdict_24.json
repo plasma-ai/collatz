@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "error": null,
+  "levels_complete": [
+    24
+  ],
+  "definition_note": "proxy thresholds and registered chained-run convention; exact Theta unpinned",
+  "summary": [
+    {
+      "j": 24,
+      "m": 5,
+      "dip_floor": 32,
+      "windows": 1136303,
+      "slope_A": {
+        "qualifying_count": 57570,
+        "gap_weighted_sum": 1400974,
+        "Q_num": 18913149,
+        "Q_den": 16384,
+        "Q_decimal": 1154.3670043945312,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 50,
+        "max_chain_witness": {
+          "exit": 19587229,
+          "return": 17927831,
+          "gap": 75,
+          "E": 119,
+          "chain_runs": 50,
+          "nondipping": true,
+          "min_interior": 60583
+        },
+        "raw_0p66j_violations": 19500,
+        "plus1_violations": 16511,
+        "first_plus1_witness": {
+          "exit": 16777425,
+          "return": 20709593,
+          "gap": 33,
+          "E": 52,
+          "chain_runs": 25,
+          "nondipping": true,
+          "min_interior": 319231
+        }
+      },
+      "ceiling_B": {
+        "qualifying_count": 50783,
+        "gap_weighted_sum": 1292382,
+        "Q_num": 17447157,
+        "Q_den": 16384,
+        "Q_decimal": 1064.8899536132812,
+        "coefficient_one_bound": false,
+        "max_chain_runs": 50,
+        "max_chain_witness": {
+          "exit": 19587229,
+          "return": 17927831,
+          "gap": 75,
+          "E": 119,
+          "chain_runs": 50,
+          "nondipping": true,
+          "min_interior": 60583
+        },
+        "raw_0p66j_violations": 19500,
+        "plus1_violations": 16511,
+        "first_plus1_witness": {
+          "exit": 16777425,
+          "return": 20709593,
+          "gap": 33,
+          "E": 52,
+          "chain_runs": 25,
+          "nondipping": true,
+          "min_interior": 319231
+        }
+      }
+    }
+  ],
+  "verdict": "DISPLAY-FAILS-AT-j",
+  "first_failure": {
+    "j": 24,
+    "proxy": "slope_A",
+    "kind": "chain-runs",
+    "witness": {
+      "exit": 16777425,
+      "return": 20709593,
+      "gap": 33,
+      "E": 52,
+      "chain_runs": 25,
+      "nondipping": true,
+      "min_interior": 319231
+    }
+  }
+}

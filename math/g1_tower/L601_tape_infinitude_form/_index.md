@@ -187,6 +187,16 @@ No class restriction: the hypothesis of L527's horn — divergence *and*
 H1 — is positional in full, and the single non-positional input in the
 problem is integrality of `ν(w)`.
 
+**Convention on pd-free words.** `WordH1(w)` uses the literal
+implication-form quantifiers
+`∀ V, ∃ K, ∀ k ≥ K, WordIsPd w k → V < runDepth w k`; consequently it
+is vacuously true when pd positions are eventually absent. This differs
+from a recurrence-presupposing reading of "tends to infinity along pd
+times." TIF\* deliberately uses the vacuous reading on every Boolean
+stream. The choice cannot change TIF\*'s truth: a violation of its
+finite-support conclusion yields a natural realizer, and the
+realized-word transfer pins recover L527, where pd times recur.
+
 ## The hypothesis pair collapses (H1 implies DIV*)
 
 Card note — tier 0, author-recorded; rung `Proved` on the math-layer

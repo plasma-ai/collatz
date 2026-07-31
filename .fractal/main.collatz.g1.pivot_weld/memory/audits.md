@@ -93,3 +93,40 @@ Model stamp (this session's own identity): Claude Fable 5
   ```
   { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.pivot_weld/.fractal/main.collatz.g1.pivot_weld/memory" ":(exclude).fractal/main.collatz.g1.pivot_weld"; git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.pivot_weld/.fractal/main.collatz.g1.pivot_weld/memory" ":(exclude).fractal/main.collatz.g1.pivot_weld" | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 72.4
+
+Model stamp (this session's own identity): Claude Fable 5
+(`claude-fable-5`), Claude Code, REVIEW seat.
+
+- Timestamp: 2026-07-31T10:42:16Z (`date -u`)
+- Iteration: 72.4
+- Central claim: the V ≤ 26 frontier — n26 = 116243230214582271 (57
+  bits) has ≥ 2 post-tape compliant pd anchors at V = 26 (post-tape
+  pair (57,11,31), (69,11,31)); n26 ALONE settles every V ≤ 26 (k = 3
+  for V ≤ 10, k = 2 for 11 ≤ V ≤ 26); V = 27/28 blocked on this seed
+  by the clock-0 anchor of clearance exactly 27 (no refutation); first
+  unsettled threshold V = 27 — with the iteration's substantive object
+  beside it: B1 (guarded three-lift lower operator, undercount at
+  candidate-proof rung, CONVERGE walked all nine steps and held it)
+  and B2 (exact validation + certified rational CW enclosures: global
+  ρ = [1,1], every pass-carrying SCC strictly subcritical, cap sweep
+  rising 0.686→0.811 at R = 12..40).
+- Verdict: **SURVIVED** — not refuted by this pass. Fresh refutation
+  attempt `tmp/review/rv72_4_frontier.py`, my own fourth architecture
+  from the tracked lead's Setting only (DIRECT attained-max D3, no
+  backward recursion, no attack/converge/resolve code), judged on
+  printed output produced now: n26 V=26 prefix exactly
+  [(0,12,27),(33,23,31),(57,11,31),(69,11,31)] with post-tape pair
+  (57,11,31),(69,11,31) and terminator (81,11,11); V=27/28 prefix
+  empty with first noncompliant (0,12,27); k(V) sweep zero failures
+  vs the claimed 3/2/0 pattern over V = 1..30; T^57 and the 36-letter
+  designed word (1^11 0)^3 match; controls n25 (V=25 prefix + V=26
+  blocker (33,25,26)) and n24 (post-tape pair (56,9,25),(66,9,25))
+  reproduce the filed data. RV-FRONTIER-72.4: PASS, exit 0, 0.03 s.
+  Stamps: all three records carry 72.4; CONVERGE claude-opus-5 and
+  RESOLVE claude-fable-5 match the deployed pins; ATTACK activity row
+  completed exit 0 (retry row, $15.20; no model column exists on the
+  row — attribution unavailable, recorded by CONVERGE). Three prior
+  independent implementations (attack staged checker, CONVERGE
+  a1_independent, RESOLVE rs_verify streaming) agree with mine.

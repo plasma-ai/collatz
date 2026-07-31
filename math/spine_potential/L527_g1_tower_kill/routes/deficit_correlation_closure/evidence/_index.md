@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:46:36Z
-updated: 2026-07-30T22:49:42Z
+updated: 2026-07-31T10:51:37Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence
@@ -20,6 +20,8 @@ updated: 2026-07-30T22:49:42Z
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/atom_correlation.py|atom_correlation.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/deepening_reverse_tree.py|deepening_reverse_tree.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/descent_tail_budget.py|descent_tail_budget.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/hunt.py|hunt.py]]: ...
 

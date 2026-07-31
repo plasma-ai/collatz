@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T09:14:19Z
+updated: 2026-07-31T11:26:27Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -43,6 +43,12 @@ locally-adaptive partitions reduce to pivot realizability of the
 linear closure form or freeze, and word-measurable conditioning is
 predicate-complete (degenerate) -- so the residue demand re-prices
 to a proved small-residue containment for the linear closure form.
+The sixth amendment (relative_phase_wall) walls the phase-blind
+instrument family at the full modulus: every translation-invariant
+lattice/box/Fourier-magnitude summary coexists with both distance
+verdicts, so the containment demand is phase-sensitive by theorem
+-- the surviving instrument must prove a quantity at the actual
+phase t = 0 (Fourier basis: arg f(xi), never |f(xi)|).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index|d1_d3_orbit_partition_enrichment/]]: Door (open, under funded work): close or kill the D1-D3 cell of
 the one-object reduction -- an orbit-partition enrichment carrying

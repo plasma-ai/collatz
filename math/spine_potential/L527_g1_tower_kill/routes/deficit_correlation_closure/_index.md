@@ -134,7 +134,10 @@ must be tested against realization).
   and V = 7 at n = 2^{360686} − 1 (q = 180343) — first members of their
   Lemma-S steering classes, verified un-hijacked by full-orbit exact
   computation ([evidence/mersenne_k2_construct.py](evidence/mersenne_k2_construct.py));
-  V = 10 is sized (~2.6 CPU-h) and unrun.
+  V = 10 is sized (~2.6 CPU-h) and unrun. Both members are also verified
+  by an independent streaming two-pass D_3 implementation that never
+  materializes the orbit (`rs_verify.py`, documented with its commands on
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]).
 - The steering bijection: on the Mersenne progression q_s = q_0 + 2^H s,
   the window-end value satisfies s ↦ z_s mod 2^t bijectively for every t
   (candidate proof, LTE; 65536/65536 verified) — post-window letters are
@@ -153,6 +156,81 @@ must be tested against realization).
   0.4207 (G1 at V = 10), 0.4338 (G2 at V = 5) and 2.1553 (GW at V = 5);
   exact check at G2, V = 5: the maximum over β = 12..21 is
   33303/76777 > 1/20, attained at β = 12.
+
+## The descent tail cannot pay for itself (failed approach, named obstruction)
+
+The descent-tail proposal turns the no-hijack event into a statement
+about the word: after the designed block \((1^D0)^3\), append a tail of
+\(L\) even letters and use the unconditional ceiling to force the
+designed anchor to stay pd.  The implication is real and the ceiling is
+the one filed on
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
+(W1): the potential \(\Gamma_k=3\log_2(x_k+1)-2k\) strictly decreases —
+an odd step moves it by \(3\log_23-5<0\), an even step by
+\(1-3\log_23<0\) — so \(D_3(x)\le3\log_2(x+1)\) everywhere.
+
+Write \(X_0=\log_2(x_{e_1}+1)\) at the designed anchor's even exit.  An
+odd step multiplies \(x+1\) by exactly \(3/2\) and an even step sends
+\(x+1\) to \((x+1)/2+1/2\ge(x+1)/2\), so at the far end of the tail the
+ceiling contribution to \(D_3(x_{e_1})\) is at least
+\[
+3\bigl(X_0+2D\log_2(3/2)-L-2\bigr)-2\bigl(2D+1+L\bigr).
+\]
+The device requires this to fall to the pd threshold \(5D\) of the
+run-sequence calculus (on
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]).
+On the Mersenne carrier \(n=2^{2q}-1\), where
+\(\log_2(y+1)\ge2q\log_23-3\) at the post-tape entry, that requirement is
+exactly
+
+> **Tolerance.**
+> \[
+> q\le\frac{9D+17+5L-9D\log_2(3/2)}{6\log_23}\approx0.53\,L+0.39\,D+1.8 .
+> \]
+
+> **Obstruction.** The tail is part of the post-tape word, and the
+> address book makes post-tape words of length \(H\) correspond
+> bijectively to \(q\bmod2^H\).  Each tail letter therefore buys about
+> \(0.53\) of tolerance while costing one bit of address — doubling
+> \(q\).  The gain is linear in \(L\) and the cost is exponential in
+> \(L\), so the device cannot fire.
+
+This is the quantified form of the localization's clause (b) on
+`post_tape_entry_theorem` ("ceiling dominance at linear word-cost —
+information-impossible past the horizon on any family"): the clause is
+prose there, an exact tolerance and a decidable test here.
+
+**Named loophole, so this is an obstruction and not a theorem.** Nothing
+proves the least address realizing some particular \((1^D0)^30^L\)
+cannot be atypically small.  It merely is not: over fifty tested
+parameter pairs the forced address has bit-length \(H\) or \(H-1\) in
+every case.
+
+[evidence/descent_tail_budget.py](evidence/descent_tail_budget.py)
+builds the word residue of \((1^D0)^30^L\) one bit at a time, solves
+\(9^q\equiv8c+1\pmod{2^{H+3}}\) with a 2-adic discrete logarithm, and
+compares the forced \(q\) with the tolerance, for \(D\in\{3,4,5,8,12\}\)
+and \(L\in\{0,1,2,4,8,16,32,64,128,256\}\): **fifty pairs, zero
+firings**; at \(D=12,L=256\) the forced address has \(295\) bits against
+a tolerance of \(141\).  Arithmetic is exact integers throughout, with
+\(\log_23\) and \(\log_2(3/2)\) entered as rationals truncated downward
+so the tolerance is an upper bound.  Two self-checks tie the script to
+the filed objects: the discrete logarithm returns \(599\pmod{2^{16}}\)
+for \(9^q\equiv-7\), reproducing LEMMA S's recorded \(u^*\); and for
+\(L=0\) the word condition alone forces \(v_2(q_0-u^*)=D\) at
+\(D=3,4,5,8,12\) — LEMMA S and THEOREM W (W3) confirmed by a route those
+statements do not use.
+
+```sh
+timeout 900 python3 evidence/descent_tail_budget.py
+```
+
+Fences: a statement about a proof device, not about orbits — it shows
+the ceiling cannot *certify* pd at a designed anchor, never that hijack
+occurs; carrier-specific (the obstruction uses the Mersenne address
+book's pricing — another family with cheaper post-tape word realization
+would need the computation redone); no divergence statement, no H1
+progress, L527 untouched, the TENDING horn untouched.
 
 ## The open statement, instruments, and first probe
 

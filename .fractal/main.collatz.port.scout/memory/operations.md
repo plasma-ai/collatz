@@ -91,17 +91,109 @@ files exist in `plans/` — reconcile PLAN pricing from `fractal node
 activity` rows plus this page's measured figures, and read plans directly
 from the `plans/` directory.
 
+## PREPARE-brief calibration (spot-check misses)
+
+One recorded miss class: "route named, outsized evidence payload unnamed" —
+a deltas brief covered a new upstream route (L528
+`parity_quota_extinction`, 208-line page) but not its 167,433-line
+committed `evidence/util/results.json`, the largest single file of that
+merge. Upstream terrain (g2p's pen; util-classified, not `out/`), so no
+scout action — but the spot-check should keep sizing evidence payloads
+separately from the pages that carry them. Radioed to the parent at
+priority 3 when found. A recurring pattern here is canon-revision evidence
+for the operator, never a license to re-pin mid-run.
+
+Second recorded miss class: "other-lane door delta wholly unnamed" — a
+deltas brief lumped a ~3,000-line L526 `doors/corner_window/carry_collapse`
+delta (new door page + evidence tree, g0 cycle lane) under "the wider
+fleet's fronts" without naming it, while naming the L527 bulk. Judged
+non-load-bearing for the keyhole lane on read (closed-word cycle door), with
+one salvage: the carry-collapse identity S(V) = 2^A(V) z − 3^K(V) y holds
+for ANY realized word, so it rides survey briefs as foreign-tool material.
+Spot-check rule going forward: name every multi-thousand-line delta even
+when other-lane, one line each. Calibration note rides the COMMIT outbox.
+
+## Evidence re-derivation from ledger figures (worked; reuse)
+
+When filing debt cites scratch artifacts a later sweep's reset destroyed,
+the ledger's inlined figures suffice to re-author evidence from scratch —
+the census convention lives in the committed engine (deep-regime domain =
+odd y <= (D-1)/2^ceil(log2 ord_D(2)); diagonal membership = local
+membership + pairwise reduced-dlog compatibility, the committed
+membership_engine pattern), and a reproduction that matches the recorded
+figures exactly confirms the convention. Both E-4 witness censuses
+reproduced EXACTLY this way (47,532 and 1,023,613 values). CAVEAT: one
+recorded figure (the 2,476/2,500 mutation count) used a convention that
+did NOT survive — when that happens, supersede with a reproducible
+mutation carrying the same verdict and record the supersession in the
+ledger, never file an unreproducible number. Fresh factorizations via
+scratch Pollard rho + embedded PM1 tables, product- and order-checked in
+the committed script.
+
+## EXPERIMENT cap behavior (calibration point)
+
+A HARD dollar cap written into the plan is honored by the codex line: the
+Q-2 A/B probe pair ran with independent verification and a deterministic
+full rerun, and the optional probe C was dropped with an explicit
+not-probed block rather than risk the guard — cap-honoring confirmed as
+the observed behavior, with the summary written probe-by-probe as the
+canon demands.
+
+## REVIEW-tail envelope (calibration point)
+
+Under the $110 iteration cap, a hot SURVEY squeezes REVIEW: with SURVEY
+at ~$72 actual (agent burn ~$50 + orchestrator poll re-bill ~$22 at long
+context — a line the pricing table must carry separately), REVIEW's
+session envelope landed ~$17 and corpus filings became declared debt.
+PLAN law going forward: price an explicit poll re-bill line (~$15-25)
+and protect a >= $25 REVIEW tail; at width 5 (~$80 SURVEY) that does NOT
+fit $110 — either the filing pass moves to a grade-only follow-on
+iteration (the proven pattern) or the fan-out poll cadence gets leaner.
+
+## Filing-first iteration pricing (calibration point)
+
+A no-fan-out filing iteration (SURVEY verify-only + EXPERIMENT under a
+$12 hard cap + REVIEW authoring four corpus filings) runs well under
+the $110 iteration cap — the REVIEW seat comfortably carries four
+pages plus evidence adaptation plus ledger work when no fresh grading
+backlog competes for it. The proven cadence stands: heavy fan-out and
+heavy filing do not share an iteration.
+
+## EXPERIMENT source-restore mechanic (observed; reuse)
+
+The detached line, told the archive order and given the filing
+manifest, RESTORED the destroyed horn-sweep sources into
+tmp/archive_horn_sweep/ from the node's preserved tool-call record and
+reran every original executable to its own VALIDATION PASS (55-file
+manifest) — so filings can stand on both fresh drivers and restored
+originals. When a filing pass cites a reset scratch, ask the detached
+line for restoration alongside the fresh drivers; do not assume the
+record is gone.
+
 ## Standing state
 
-Graded ledger current in memory/leads.md; both sweeps' provenance and the
-open FILING DEBT (P-2 sharpening, P-5 sharpening, E-4 route filing) live
-in its provenance blocks — the ledger is the source of truth for what is
-filed vs owed. P-2/P-5 stand as routes on L568's ladder (evidence green)
-with fresh consequential marks (law refuted at imprimitive cells;
-growth-law obligation deletable). The first sweep's artifacts are
-archived at tmp/archive_deep_regime_sweep/ (byte-verified); tmp/survey/
-and tmp/experiment/ hold the synthesis sweep's reports and probe record
-until the next launch resets them — the ledger inlines or cites
-everything decisive, so a reset loses nothing durable beyond
-this-iteration provenance. EXPERIMENT needs a hard cost cap in its own
-brief (calibrated: ~+17% overshoot on the codex line).
+Graded ledger current in memory/leads.md through the horn-composition
+sweep (R-rows; 4 worth-a-node: R-1 battery, R-7 no-go, R-13 DSL, R-17
+order-coupling). Both previously queued poses are CONSUMED by that
+sweep. FILING DEBT F1–F4 CLEARED — see the FILING RECORD block in
+leads.md; the next PLAN is free to fan out on the queued poses recorded
+there. Re-arm of record: cap $1,045 (read back from config), width 5
+retune, sleep 45m stands; the REVIEW-tail arithmetic above governs how
+width 5 fits. On L568's ladder stand: routes
+extreme_deep_finite_alphabet, structured_strata_closure,
+imprimitive_telescope, omega_pair_lemma, full_class_inventory_no_go,
+deep_stratum_self_lift; leads anchor_lift_budget (pair-form sharpened),
+order_coupling_law. E-5's epsilon lemma re-committal still owed (rides
+the next P-5 route touch). Still-live licensed probes: the
+height-weighted (149,94) joint probe (pre-registered on
+full_class_inventory_no_go), R-1's engine delivery + selection-blind
+slice, the R-5 word-membership test, the R-12 across-rung fiber-product
+test, the 11-cell R-21 sweep. Archives: tmp/archive_deep_regime_sweep/,
+tmp/archive_ess_sweep/, tmp/archive_synthesis_sweep_*/, and
+tmp/archive_horn_sweep/ (restored, VALIDATION PASS); tmp/survey/ holds
+the horn-composition reports, tmp/experiment/ the fresh PR-1/PR-2/PR-3
+filing-readiness record — the ledger inlines or cites everything
+decisive, so a reset loses nothing durable beyond this-iteration
+provenance. EXPERIMENT needs a hard cost cap in its own brief
+(calibrated: ~+17% overshoot on the codex line; a HARD cap is honored —
+see the cap-behavior section).
