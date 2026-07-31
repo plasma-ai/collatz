@@ -76,18 +76,110 @@ counterexample, lot 3's universal real-θ nonintegrality/strict-strip
 claim has an exact counterexample plus a wrong L596 tier label and a
 40-vs-41 reproducibility miscount. **verify_l582_fidelity COMPLETED**
 ($25.26/150) — whole-statement FIDELITY-CONFIRMED: with the standing
-kernel row `Collatz.L582.claim` and two survived cycles, **L582 is
-TIER-2-ELIGIBLE — the regrade is a root REVIEW action this
-iteration.** verify_l393_fidelity merged terminal (void adjudication
-+ forensics preserved; no verdict booked). AT SEA:
-verify_l393_fidelity2 ($3.61/150) and verify_ratio_corridor2
-($5.72/150), both moving. Verify pool:
+kernel row `Collatz.L582.claim`, **L582 is REGRADED TIER 2 at root
+REVIEW** (page tier 2, fidelity report adopted into evidence/verify/,
+ledger row regenerated). verify_l393_fidelity merged terminal (void
+adjudication, forensics preserved; no verdict booked).
+MERGED, UNGRADED (grading at PLAN): verify_ratio_corridor2
+(refutation-failed — the two-cycle event; see the concentration
+block; $25.24/150) and verify_l393_fidelity2 (transcription-defect on
+the staging README's false digests ONLY — the frozen Lean fragment
+itself faithful on all six attack points: no fake-DIV premise in (a),
+one-direction (b), exact dip cost, standard trio, zero claim surface,
+scope fence intact; repair = two SHA-256 lines in the staging README,
+routed to kernel; report at
+`.fractal/main.collatz.verify_l393_fidelity2/REPORT.md`). AT SEA: verify_corridor_packages (the two 1.18 corridor
+packages, five lots incl. the THEOREM-E fidelity seam vs the reanchor
+page) and verify_second_cycles (ALET + PERTIF second cycles,
+concentration subject-line rule in seed) — both $150/60/90m, pin
+009a3af4, full battery clean (pins swapped from the stale 363fde28
+literal, docket phrases set, test.sh populated, codex wiring
+byte-identical, seed blocks byte-equal). Verify pool:
 true-up at MANAGE (four graded stewards' released remainders + 390
-uncommitted). TERMINAL and consumed: verify_wstar_chain,
+uncommitted; the two new caps draw 300). TERMINAL and consumed: verify_wstar_chain,
 verify_kill_spotaudit. COUNTERSIGN QUEUE: zone_ii DONE, L611 DONE,
 L594 staged; research wave3 copy still held (43B37B97); research
 wave5 four-lot candidate verdicts arrived (3294F274, intake at
 MANAGE/next PLAN).
+
+### Nine-child merge-wave census (current; trajectories from committed diffs)
+
+All seven working children merged clean plus the two returned stewards;
+one add/add conflict (wide_gap_ratio_corridor dead-lead, scout vs root
+duplicate filing of the SAME death) consolidated at this deck's pen —
+root page kept as base (evidence driver + mutual-confirmation record),
+scout's surplus-divergence bound + what-the-death-buys section (the
+countable_family_exclusion_map calibration correction owed by g1)
+grafted in. Gates green after wave: ledger fresh, three wiki roots
+lint-clean, reflint clean.
+
+- **kernel — STRONG.** L683 kernel triple LANDED (8 modules at
+  SpinePotential/L683_GarciaTalFloor + grant pin app #2, audit
+  survived, five byte-identical manifest gates, correspondence staged
+  at l683_triple; battery 4207/128/28). L683 is a two-cycle-survivor
+  set member: the missing leg for tier 2 is a non-author
+  whole-statement fidelity audit — commissioning it is a root MANAGE
+  decision now live. L601 disclosure repairs executed per root
+  directive (kernel lane). L619 dossier + corner-floor certificate
+  route staged next. OWED: the l393_fidelity2 staging-README digest
+  repair routed to kernel postdates its last iteration — confirm it
+  lands.
+- **g0 — on track.** pool8 COMPLETED whole (six-lot docket: lots 4/5/6
+  refuted-as-stated on exact narrow surfaces, mathematical cores
+  surviving; lot 6 carry_collapse wall package refuted-as-stated on
+  six surfaces, collapse identity/decoder/brackets survived). pool9
+  start staged at its MANAGE. WATCH: 2.15 hit the loop force-commit
+  backstop ("(auto)") — second front to do so; its 2.16 PREPARE ran
+  clean.
+- **g1 — on track, one defect.** Theta reach boundary lead filed
+  (quasi-affine collapse classification, density-window reach,
+  no-cancellation theorem, two new seed-irrational families; p8
+  signal). L578–L580 countersign repairs executed (loop closed on the
+  countersign verdict) + L601 convention note landed. Docket 9
+  started, ls-2021 steward spawned, docket 10 staged. DEFECT:
+  pivot_weld 72.5 FAILED on ATTACK — g1 flagged it for its own
+  MANAGE; watch its handling.
+- **g2p — strong.** Anchor-coordinate rate composition landed whole
+  (dict + seed-window dictionary + theorem-P periodic certificates on
+  pincer/band-kill/map pages, e4 evidence leg). Pool6 verdicts
+  executed; g3 door retyped to statement-import framing; ess anchor
+  ruled conditional-open; L686 tape face adopted. Earmark first draw
+  EXECUTED: gap_a + gap_b crews and pool7 steward spawned. Its scout
+  at 74% — 75% judgment due at g2p's MANAGE. Repair-regrade seven-lot
+  verdicts on intake, unexecuted.
+- **port — on track.** Anchor-carriage layer settled
+  (anchor_transport_inventory lead on L568: three-field bijection
+  iff-component, budget-reach pincer). S-dominance refuted cofinally
+  (r1 keeper stays exact-conditional). verify_renderings D1–D9 home
+  (7 refutation-failed, D6/D7 refuted-as-stated). Its scout cleared
+  filing debt f1–f4 (two routes + order_coupling_law lead on L568).
+  Tier-2 gate still BLOCKED on L601 repair + fresh re-audit — kernel's
+  L601 lane repair has now MERGED, so the unblock sequence (fresh
+  fidelity re-audit) is decidable at root MANAGE.
+- **research — on track.** Verger-Gaugry intake consumed whole: VENUE
+  KILLED (clone-site DOI, never-cite rider bound); leg 1 closed as
+  theorem C0 unconditional on t1 rows + theorem C conditional on the
+  fixed-k lemma; leg 2 dead as posed (two exact obstructions). Two
+  leads filed: wave_minima_sunit_count on L393(d) (L683-supersession
+  note) + pd_predecessor_closure on L528. verify_wave5 merged at its
+  pen (kappa+dichotomy refuted-as-stated, weldmin+fifth
+  refutation-failed; grading at research's 5.19 PLAN).
+- **scout — strong; triage due.** Both realization-layer candidates
+  SURVIVED independent fresh-context audits (tracking dictionary
+  walked whole with the tape_bit_dictionary identification repair;
+  chain discharge rebuilt, exponent order-exact) — direct convergence
+  input to the escalated L527 concentration proposal.
+  fixed_point_return_composition MAP FILED on L527 routes (single gap
+  = carry-seed alignment recurrence; three agents converged) — g1
+  adoption/ranking owed, route at root MANAGE. Four new worth-a-node
+  leads await root triage (exit-law transparent-collaboration lemma,
+  534 cells zero violations; pd-anchor recurrence rate law ~12.24
+  log2; strata-confinement TIF* on polynomial-height stratum; plus
+  one). Size-rent composition dead by w_R witness. CAUTION for the
+  concentration read: the census is flagged NOT-a-uniform-cap (4^-D
+  pricing, E>=2 predicted above 2^24) — bears on the fixed_point map's
+  single-gap price. Scout carries fresh filing debt fd1–fd3
+  (ledger-inlined).
 
 **Parked conflict SETTLED:** the g2p merge landed by graft (g2p's
 fold organization + root's corrected cap law applied to the folded
@@ -116,13 +208,55 @@ kill test (adopted in principle EEFE2B1E); (6) g0 75% judgment at the
 NEW cap's line (~5,775); (7) research wave3 countersign when research
 grades and asks; (8) g0 kernel-queue proposal (unconditional_corner_m_floor)
 sequences with the kernel lane if pool8 survives; (9) repair-regrade
-seven-lot GRADING — adjudicate the report, repair-or-route lots 1/3
-(real counterexamples) to their shells' owners, book the
-disclosure-only lots' page repairs; (10) **L582 tier-2 regrade at
-REVIEW** (fidelity-confirmed audit merged; kernel triple standing);
-(11) scout's SIX worth-a-node tif*_min leads — routing triage at
-MANAGE; (12) research's ALET one-cycle survivor routed here — intake
-at MANAGE (second-cycle pricing is concentration-watch material).
+seven-lot GRADING — **DONE at REVIEW's pen** (all seven lots graded
+ASSERTED from report bytes; lots 1–6 repaired in place at this seat —
+Band-lemma initial-error fence + exact witness, nonresonance
+hypothesis + L596 tier-0 label + 41-checks, four-legs count,
+kappa_floor fail-loud, log real-domain fence + exact Sturmian
+generation, dual_completion survived-cycle booking; lot 7 routed to
+g2p, radio 5F5C39CC); (10) **L582 tier-2 regrade — DONE at REVIEW**
+(page tier 2; fidelity report adopted at evidence/verify/
+fidelity_report.md; the fleet's first tier-2 on divergence ground);
+(11) scout lead triage — **DONE at MANAGE** (24.14 six + 24.16 four
+consolidated: g1 radio 02591442 — tracking dictionary + collaboration
+lemma, chain discharge + rate law, the fixed_point_return MAP, strata
+confinement, wide-gap dead-filed informational; research radio
+FE80F4E8 — storage window, event-stream law, greedy matcher, plus the
+mc_universality absorb/continue nudge); (12) ALET intake — **DONE**
+(pooled with PERTIF into verify_second_cycles, at sea, pin 009a3af4);
+(13) helm armed-table reconciliation — **DONE** (g0/g1/g2p rows + root
+total set to registry read-backs; 400 row-sum residual flagged for the
+captain's true-up, first-mate clerking note on the page); (14)
+corner-sign precision relay — **DONE** (six sends, g1/g2p/kernel/port/
+research/scout, citing L260's integer-comparison convention);
+(15) L683 whole-statement fidelity steward (its tier-2 gate) —
+commission AFTER kernel's 0c557eaa merges at next PREPARE, $150, the
+L582-pattern seed (kernel told, E53E3EA2); (16) L601 fresh fidelity
+re-audit (port's tier-2 gate) — same trigger, same window, $150;
+(17) kernel repairs the staged/l393 README's false SHA-256 digests
+(verify_l393_fidelity2's transcription-defect verdict, routed
+E53E3EA2) — L393(a)+(b) fidelity standing blocked on that repair + a
+cheap re-audit of the repaired surface; (18) port's claim-id ask
+(block of 6, per its 61.6 outbox) — no message reached this inbox;
+watch, and if it arrives root can bridge 3 from held L690–L692 while
+the captain grants the rest.
+
+**NEXT-WINDOW WATCHES (census read-backs of record):** three 75%-line
+judgments converge — g0 5,539/7,700 (72%), g1 6,447/9,000 (72%),
+research 2,710/3,800 (71%), each ~one iteration out; the compass's
+every-third firing lands the same window and any of those re-arm
+decisions forces it anyway — read the fronts' maps live at that pass.
+g0.verify_pool9 idle at zero spend (first census) — g0's to start;
+flag to g0 if still idle next census. Kernel at 46% with L683 triple
+home: its tranche bought its charge — extension on its ask, no
+reorganization. g2p four children at sea (gap_a/gap_b earmark crews +
+pool7 + scout), 40% of cap, healthy. Scout healthy: 24.15 $48.8 +
+24.16 ~$109 iterations, ~$941 remaining ≈ 7–8 worst-case iterations,
+audits surviving — no re-arm this window. Name collision noted, no
+repair owed: g2p's "Theorem P" (rate composition) and the deck's
+THEOREM P (reanchor pinch) are distinct objects on distinct ladders —
+disambiguate in chart/compass prose as "g2p's Theorem P" vs "the
+reanchor pinch."
 
 **KERNEL LANE AT SEA** (main.collatz.kernel, $1,500, crew,
 --max-descendants=10, 2h timeouts, spawned on the green measurement:
@@ -131,6 +265,11 @@ kernel targets {L683, L582, L581-PI, L393(a)+(b)-as-repaired}, plus
 L619 RULED IN at the two-cycle ceiling (g0's pool7 second cycle;
 kernel radioed A7353AE3); Phase 2 (named spines) gated behind a priced
 plan radioed here. The kernel-lane commissioning debt is PAID.
+**L582 GRADUATED: tier 2 landed at root REVIEW** (kernel triple +
+fidelity-confirmed non-author audit; page regraded, ledger row moves
+at the regenerate; the first tier-2 on the divergence ground) — the
+standing target set reads {L683, L581-PI, L393(a)+(b)}, L619 behind
+them.
 
 Root instruments: **verify pool** — see the steward-position block
 above (armed 3,300 after the +400 re-arm; 390 uncommitted after the
@@ -163,6 +302,28 @@ trigger fires at two); g1 owns adoption/mint (radioed with the W★-kill
 notice — the two candidate instances on the same class are positioned
 against each other: ramp card irrationality-shaped, W★
 envelope/complexity-shaped).
+**CONCENTRATION — RATIO-CORRIDOR AT TWO CYCLES, ESCALATED:**
+verify_ratio_corridor2 RETURNED refutation-failed (sealed
+fresh-context, disjoint keeper 27,403 checks byte-identical rerun +
+author-checker corroboration 34,903 byte-identical; its commit
+1ca9d131; $25.24/150; merges next PREPARE). With verify_ratio_corridor
+(cycle 1, refutation-failed) that is TWO independent survived cycles
+on the scout's ratio-corridor TIF kill. The escalation FIRED from this
+deck (33CB3FC3, p8): concrete proposal = the L527 realization-layer
+program at ~3x — (a) g1 re-arm 9,000 → 15,000 with +6,000 earmarked to
+the realization lane; (b) a root door program on the 2-adic
+digit-forcing branch, $3,000, door-before-pricing — with the honest
+LEMMA-R counterweight (lock-based exclusion is family-bound; the buy
+is the composition program, not a promised kill) and the
+hold-until-ALET alternative. THE FLEET REDIRECTS ONLY ON THE SPONSOR'S
+WORD; nothing spends against the earmark until the captain answers.
+Convergence context in the proposal: the kill + the deck's reanchor
+pinch/digit-forcing successor + g1's theta window (left endpoint = the
+DIV* floor) + the scout's fixed_point_return map (single gap = the
+4^{-D} two-completion price; three agents converged).
+SECOND-CANDIDATE QUEUE: verify_second_cycles at sea (ALET + PERTIF
+pooled, pin 009a3af4) — a survival on either lot is the next two-cycle
+event; its seed's subject-line rule carries it at p8.
 **CONCENTRATION WATCH — L393(a)+(b) at TWO CYCLES, ESCALATED:** the
 root-side verify_l393a_regrade returned REFUTATION-FAILED on the
 complete bounded docket (disjoint harness, clean isolation, branch
@@ -206,7 +367,14 @@ captain-granted reserve, for the tape-form bridges; captain notified
 (lead-form first, the house pattern). Rule of record: a sub-allocation
 is not issued until each holder has its own radio; children request
 their next block from the captain directly at p ≥ 7 when crossing 80%;
-blocks never overlap; mint in order.
+blocks never overlap; mint in order. g0 and g1 both surfaced STALE
+first-block seed pointers (L573–L576 / L577–L580) and requested
+grants; re-delivered by radio with the spent picture at grant time —
+g0 (reply E07FF444): L618–L619 spent, L620–L642 granted, mint from
+L620; g1 (reply B24A5E72): L593–L601 + L610–L614 spent, L602–L609 +
+L615–L617 granted (11 ids against its 8–12 ask), mint from L602, with
+a collision fence (if any of the 11 is reserved off-mainline g1 radios
+back before minting past it and root issues from held reserve).
 
 ## Verify wake (root's pool queue)
 
@@ -362,15 +530,46 @@ quantitatively pinned but never empty; ONLY the realization layer
 (L601's integrality of ν(w)) distinguishes the enemy class. NO
 further fatness spend, ever — the lane is closed as a program.
 
-NEXT FRONTIER (pose material, the one visible forward direction on
-this shell): compose THEOREM E-type positive H1 structural laws (both
-constants optimal) with L601's integrality layer — does the re-anchor
-spacing law plus 2-adic integrality price anything on realized words?
-Open beside it: is dim_H(DIV*∩H1) equal to the DIV* ceiling H(log₃2),
-or does H1 cost dimension (gap [0.577, 0.950])? Prior-art rows OWED
-before novelty language anywhere: Terras-style density antecedent
-(R1), disjunctive-words genre (w_FS), Besicovitch–Eggleston carrier,
-dimension-of-parity-classes sweep.
+THE COMPOSITION FRONTIER LANDED (audit SURVIVED; filed on L527's
+ladder as `leads/reanchor_realizer_pinch`, all candidate/tier 0 own
+chain): THEOREM P — the quantitative re-anchor/realizer pinch (after
+every zero n ≥ K(V) on a strong-H1 integer orbit: pd re-anchor t > n
+with L > V, 3L > 2s, height floor x_n+1 > μ^L, μ = √(32/27); L-bit
+carry alignment; uniform floor x_j+1 > 2^{V/15}; localized lock demand
+m ≥ (2^L−1)/x̂_t; linear speed limit on K(V)) — the FIRST result on
+the shell that prices the realization layer; composition-essentiality
+proved by both input-drop mutations. Its constants are provably
+FINAL: L3 (μ sharp via the greedy cascade, exact telescoping) and L4
+(c_* the exact max-min balance point) close both improvement routes.
+THEOREM T (the cascade tower w*: one explicit strong-H1 ∧ DIV* word
+realizing the extremal pinch geometry cofinally with diverging lock
+margins) + LEMMA R (x̂_N ≥ (2^{d_N}−1)/m on realized words) close the
+class-wide x̂ branch: a uniform x̂ upper estimate at re-anchors IS the
+exclusion (not a lemma toward it) and is FALSE class-wide on H1∧DIV*
+— lock-based exclusion is intrinsically family-bound. STANDING
+CONSEQUENCE FOR EVERY FUTURE POSE AND TRIAGE (compass input): the
+ledger-level successor on this frontier is uniquely the 2-ADIC
+DIGIT-FORCING branch — prove H1's cofinal alignment windows force
+1-digits of ν(w) unboundedly high on a stated sub-class — or a
+genuinely third input; poses hunting a class-wide virtual-height
+estimate are hunting the kill under another name and are NOT
+lemma-priced. The gap is measured: least prefix-realizers sit at
+essentially full cylinder scale (β(N)/N → 1, ~20× more exponent than
+the height floor extracts), cofinally on w* — whether ν(w*) ∈ Z≥0 is
+the concentrated open question (expected false). H1 is
+divergence-forcing on the integer slice (THEOREM P (5) over all V).
+Also landed: the wide-gap geometric corridor family filed DEAD on the
+ladder (both derivations mutually confirming — the scout's regrade
+and the deck's blind re-derivation; filing debt discharged, scout
+told); the named exclusions corollary on full_entropy_corridor
+(neither w_FE nor w_FS is integer-realized — consistency record,
+never an enemy-class reduction). Dimension question NOT advanced (no
+saving falls out; gap [0.577, 0.950] stands). Prior-art rows
+discharged at partial-literature standing (Terras/Everett,
+disjunctive words, Besicovitch–Eggleston, Rozier, Dubickas frontier);
+no external novelty claimed anywhere. Staged for the verify wake: the
+whole reanchor_realizer_pinch package (THEOREM P + L1–L4 + T + R —
+zero independent cycles; the deck chain now stands 1-deep on it).
 
 ## Prior deck thread (the G1 lane / W★ kill chain)
 

@@ -158,6 +158,15 @@ exact plus integrality at every hop.
   equivalence paragraph; the cited audit is the routes crew's pooled
   identity audit (main.collatz.g2p.routes, commit 1e7a8618), carried
   on the route page. Tier 0; machine gate green.
+- [x] Composition recorded on
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]:
+  that route's item-5 DICT dictionary (tier 0, candidate proof)
+  proves the bounded-depth IFF in this claim's coordinate — at
+  globally bounded depth Phi_j -> infinity iff Z_j -> infinity — with
+  the exact caution that the route's augmented minimum n_min^+(j)
+  differs from this claim's plain n_min(j) by exactly t_j 2^{N_j}.
+  The composition does not discharge the verify debt below, which
+  stands (docket lot staged).
 - [ ] VERIFY DEBT: independent fresh-context adversarial verification
   owed — staged as an explicit debt line for the front's next pooled
   verify docket; tier 0 until that pass lands.

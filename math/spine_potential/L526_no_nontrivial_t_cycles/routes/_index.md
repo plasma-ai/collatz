@@ -193,4 +193,14 @@ reformulation stands as the strongest un-mapped route study on the
 shelf: the moving-modulus congruence form whose posed bridge (the
 geometric-sumset avoidance) would seed a fifth map if it lands. The
 shelf grows by authored rivals, never by
-imitation of the incumbent's shape.
+imitation of the incumbent's shape. The tape-form reformulation
+([[spine_potential/L684_tape_form_cycle_shell/_index|L684]]) was
+anchor-tested at 2.15 and ruled a re-encoding of the
+cycle-equation stratum, not a rival: for periodic words the
+2-adic seed identity is L2's closure identity solved in Z_2
+(nu(w) = rho_p/(2^p - 3^k), odd denominator), so the tape demand
+"nu(w) a positive integer" is the same congruence-times-window
+demand cell by cell at the same cylinder-carry sign-site; its
+genuine value is orbit-quantifier elimination — the kernel
+transport surface for landing a kill won by other means — and it
+seeds no fifth map.

@@ -262,6 +262,19 @@ this bridge.
    carry — and, by the anchor barrier above, it must land at the
    initial anchor.
 
+**The anchor read (ruling of record, the owning front's pen).** L568's
+reduction pins no anchor: its conditional clause is anchor-generic —
+the supposed inventory theorem must itself "carry the integer lift and
+window anchor across every rung" — and the only pinned window data on
+the claim (the 18-cell anchored table: b = 0, doubling, [0, 200000))
+sits at the initial anchor. No door-side reading pins the family at a
+translated anchor, so the translated-anchor kill condition does not
+fire and the route stays conditional-open. The barrier binds forward
+as a sharpened obligation instead: any inventory theorem serving the
+reopening above must deliver its windows anchored within O(log D) of
+t = 0 — a translated-anchor inventory is unusable here regardless of
+its other strengths.
+
 ## Kill conditions
 
 An infinite degenerate family (a subtorus translate meeting the

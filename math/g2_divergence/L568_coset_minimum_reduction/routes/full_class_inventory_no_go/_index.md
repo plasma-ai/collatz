@@ -1,0 +1,149 @@
+---
+name: g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go
+desc: |
+  The full-class inventory question of L568's conditional clause is
+  settled no-go at every certified design cell: four walls each break
+  a named contract clause on a recorded member, and the one open cell
+  is closed by a pre-registered exhaustion at (149,94).  The surviving
+  pose is the partial-inventory rescue on the lattice-born subclass,
+  under the offset-graded budget law in exact floor/ceil pair form,
+  with the cover-pricing check a standing obligation.  Lead language
+  throughout.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T13:10:00Z
+updated: 2026-07-31T13:10:00Z
+---
+
+# g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/_index|..]]
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/evidence/_index|evidence/]]: One exact driver: the six budget-law quotient rows with
+their t*±3 mutation controls, the species riders (defect witnesses
+and non-defect congruence proofs), the planted harness control, and
+a predeclared 12-cell full-cap slice of the recorded exhaustion
+grid.  main.py exits 0 only on the recorded figures.
+
+***
+
+**Status: open.**  A route on the conditional-inventory clause of
+[[g2_divergence/L568_coset_minimum_reduction/_index|L568]]: what any
+inventory theorem for the full residual class must carry, why every
+certified design cell fails it, and the exactly-priced partial-inventory
+pose that survives.
+
+**The contract.**  L568's conditional clause requires an inventory
+theorem to carry four clauses: (C1) an exhaustive bidirectional map from
+the stated class of residual orbit geometries to signed, indexed,
+anchored windows in the recursive family, (C2) the integer lift carried
+across every rung, (C3) the window anchor carried compatibly with the
+ladder transport law, and (C4) the 2/3-prime identification, with
+sidedness of each anchor a live coordinate.  A concrete design picks
+anchor species (forward / inverse / both), anchor word radius d in the
+S-unit Cayley graph, a lift budget (none / constant / offset-graded),
+and an alphabet (spine-only or defect-enriched).
+
+**The kill map — every certified cell fails a named clause.**  Composed
+from the recorded refutation record, never re-derived:
+
+- forward-only species (any d, any budget) break C3 + C4: the transport
+  law's own anchors are the inverse species, and hover origins are
+  themselves Zone II in the forward lattice (minimum distance 39 against
+  rho = 17 at (19,12)) — "anchored" is ill-posed until sidedness is
+  pinned per anchor;
+- constant budgets (any species, initial t = 0 family) break C1 + C2:
+  the N5 anchor family at offset t* = A_k + A_{k-1} - 2 is a lawful
+  class member with growing lift and a moving-coefficient diagonal no
+  fixed-coefficient box contains — the
+  [[g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget/_index|anchor_lift_budget]]
+  lead carries the witnesses;
+- in-coset anchors only (d = 0, both species, any budget) break C1: all
+  four recorded Zone-II bad heads sit in forward-anchor-EMPTY cosets
+  (0/348, 0/574, 0/848, 0/1692 anchor triples) while the deep census
+  roots are anchored (18/18 controls) — at d = 0 no anchored window
+  exists for the bad-head events at all, the coverage face of
+  [[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/_index|structured_strata_closure]];
+- the remaining open cell — both species, word radius d >= 1,
+  offset-graded budget — is closed by the anchored-coset lift
+  independence (root 463 at (149,94), in an anchored coset, has no
+  certificate with lift <= 2000 at any offset of its no-wrap block)
+  together with the recorded exhaustion: zero certificates for root 463
+  across all 1,206 offset/leg cells (134 offsets x 9 legs), over the
+  radius-3 enriched alphabet of exactly 46,530 odd elements, at lifts
+  to 2^17 = 10.2x the N5 budget at that rung, with the planted control
+  recovered exactly and 12 direct-enumeration cross-checks passing.
+
+The full-class consequence: transport for the whole class is forced
+onto subsequence-faithfulness ground, whose one live consumer is
+carried by
+[[g2_divergence/L568_coset_minimum_reduction/routes/deep_stratum_self_lift/_index|deep_stratum_self_lift]].
+
+**The species law (why alphabet enrichment cannot rescue the full
+class).**  Every base-rung obstruction member is defect-alphabet-born
+(7, 11, 25, 47, 73 are defects |2^a - 3^b|, 75 = 3 x 25 is 3-decorated),
+while the deep census roots are systematically NON-defects: 463 and
+17787 admit unbounded congruence proofs excluding both signed defect
+equations at every exponent, and 4571 is excluded on the 2^a - 3^b side
+by mod 8 (the 3^b - 2^a side remains OPEN, deliberately).  Alphabet
+enrichment saturates at the base rung; no enrichment absorbs the deep
+roots.
+
+**The budget law, exact floor/ceil pair form.**  The offset-graded
+demand is B(k, t) = ceil(2^t / (D_k D_{k-1})); Zone I and Zone II are
+its {B <= 1} and {B > 1} level sets.  The recorded rows, each with
+nonzero remainder (so ceil = floor + 1 exactly):
+
+- licensed attainment: (19,12) over (8,5), t* = 25, pair 360/361; the
+  N5 lift is exactly 361.  (84,53) over (65,41), t* = 147, pair
+  10493/10494; the N5 lift is exactly 10494.  Mutation controls at
+  t* +- 3: 46/361/2887 and 1312/10494/83949 in ceil form.
+- extension rows, ceil form: 12818 at (149,94) over (84,53), 3691 at
+  (233,147) over (149,94), 117058 at (485,306) over (84,53), 5604990
+  at (1054,665) over (485,306).  N5 licensing at the extension rungs
+  is NOT ESTABLISHED — these are demand prices, not attainment
+  witnesses.
+
+**The surviving pose — the route's sub-problem.**  The partial-inventory
+rescue, design input for the owner of the windowed demand on this
+claim's ladder (served from claim level, never adopted): the
+lattice-born subclass (defect-decorated words plus the N5/transport
+family) admits an inventory meeting C1–C4 with the budget law as
+explicit hypothesis — anchors of both species with a sidedness bit, the
+defect-complete alphabet Q^H at H(k) = D_{k-1}, the N5 diagonal admitted
+as a lawful anchor family — transferring windowed-minimum lower bounds
+to exactly that subclass and naming the rough roots as the residual
+enemy: the same residual structured_strata_closure reaches from the
+smooth side.  The transfer stays priced: a budget of this size costs
+log2 B = t - rho_k bits in the consumer's union bound, polylog(D_k) at
+every certified rung, while 2^{eps A} budgets void the transfer.
+Either prove the subclass inventory, or kill it and shrink the spec's
+domain honestly.
+
+**Standing obligation (cover-pricing).**  Any certificate built from
+the rescue spec is a cover-and-exclude instrument: before construction,
+its occupancy floor must be priced against its census ceiling per the
+cover-pricing kill test of the approach-vetting commons, and a
+certificate priced above the ceiling kills the mechanism
+unconditionally.  This obligation rides the pose, not the fences.
+
+**First probe.**  The (149,94) joint probe in the HEIGHT-WEIGHTED word
+metric (generator weight log2 height): enriched-family Cayley diameter
+of J_8 (index 1920) and bad-head weighted distance, pre-registered — a
+bad-head weighted distance <= 20 bits keeps the partial inventory's
+coverage claim; >= 60 bits moves the bad heads into the rough class and
+shrinks the spec's domain.
+
+**Lens.**  The +1 is carried explicitly by the budget hypothesis: the
+exact lift lambda rides each window, and the sign-site sits at the
+carry floor on the anchor-lift m-ledger; the level-set reading of
+B(k,t) is twin-safe, declared.
+
+**What is not claimed.**  No inventory theorem exists here, on any
+subclass; the no-go is scoped strictly to the certified design cells
+and the exhaustion's recorded finite scope (radius 3, lifts <= 2^17,
+the recorded 1,206 cells); the species law is probe-backed finite data
+(4571's second side open); N5 licensing beyond the two licensed rungs
+is open; L337's family is cited at its tier-0 row standing with the
+adversarial pass owed, never treated as license.

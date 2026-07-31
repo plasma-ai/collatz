@@ -13,6 +13,72 @@ updated: 2026-07-30T21:16:45Z
 
 # audits
 
+## 61.7
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T13:52:59Z (`date -u`).
+- **Iteration:** 61.7.
+- **Central claim:** the anchor-carriage settlement (staged
+  `anchor_transport_inventory` card, the root the other products stand on):
+  the posed four-field record (y, t, λ, σ) is NOT a well-defined transport —
+  at the (8,5)→(19,12) transition the labels (q,β)=(1,0)/(1,3) collapse at
+  the source (3³≡1 mod 13) to one record per sign, (8,0,0,+1)/(5,0,0,−1),
+  all lifts 0 (surviving every budget B≥0), yet continue to distinct
+  targets (2201,2203)/(4952,4950) at relative offsets 0 and 431 — while the
+  three-field coordinate (y, r, λ) is an exact bijection
+  {u : gcd(u,D)=1} ↔ (Z/D)^* × [0,D_p) × Z with t=v₂(u), σ=sign(u)
+  recovered, making the carriage layer iff-shaped; collisions are decidable
+  (2^t ≤ D_k·D_{k−1}/|w₁−w₂|) and the recorded ladder is decided (2
+  obstructions at (8,5), zero at (19,12)…(84,53), where no two distinct
+  licensed anchors are even congruent mod D_k); and beside it the
+  S-dominance refutation (ADDENDUM): S_{i+1} ≥ 2^{A_i} fails on greedy
+  L(6) at the consecutive pair (450229,284063)→(450248,284075), cofinally
+  (window (H), Dirichlet only, CV1-clean), first four violations exactly
+  {284075, 474612, 665149, 855686} for K ≤ 3·10⁶.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: own-code
+  refutation attempt at this seat (`tmp/review61.7/audit_refute.py`, written
+  from the staged cards' statements alone, bare python3, exact integers,
+  printed output read this session — `AUDIT PASS (0 failures)`, 34 checks):
+  (1) the collision witness recomputed from scratch (source fields
+  (y,s,r,λ) for all four anchors, target sections via 13⁻¹ mod 7153, 2⁴³¹≡27
+  with dlog uniqueness walked over the full 1705-orbit, sign-site both ways:
+  2⁶≡−1 mod 13, 7152 ∉ ⟨2⟩ mod 7153); (2) the three-field bijection at the
+  FRESH pair (27,17)→(46,29) no prior seat used for this test — 120,000
+  exact round-trip cells + 192 anchor cells with t/σ recovery, zero
+  mismatches; (3) the census re-derived from zone_ii_statement's own Q_k
+  definition (my Q-sets match: {1,5}, {1,5,13,139}, minus-q=5 at (27,17)):
+  label counts 10/48/68/174 reproduced, 4 congruent w-pairs and EXACTLY 2
+  genuine obstructions at (8,5) exhaustive in t, all-distinct residues mod
+  D_k at (19,12)/(27,17)/(46,29); (4) both first S-dominance violation
+  pairs verified whole (band sandwich, 11 empty interiors each, divmod Q=6
+  with S the remainder, S bits 450227/752222 below A_prev), the
+  banded⇒K+1-not-banded lemma spot-confirmed, and the two adversarial
+  probes — the AP's fifth member K=1046223 and screen-rejected K=1046211 —
+  both FAIL window (H) exactly as the "first four, none other ≤ 3·10⁶"
+  sentence requires (the fifth member misses by one bit: S bits 1658206 vs
+  A−19 = 1658205); (5) both staged batteries re-run in place at this seat
+  (ALL CHECKS PASS / DONE deep_violations / DONE s_dominance_screen_3e6,
+  exit 0 each). Records consistent: ATTACK refuted both posed statements
+  (each a licensed done-condition branch of the plan), CONVERGE held both
+  and added N1–N5 with its own independent code paths, RESOLVE re-verified
+  everything (six attack legs re-run, ten planted faults killed on the
+  staged batteries, six wording/gating defects D1–D6 found and repaired in
+  overlay — no mathematical claim fell), and RESOLVE's independent
+  firstness screen matches CONVERGE's. SURVIVED is hygiene, not a tier:
+  everything files tier-0 author-recorded (candidate proofs + exact
+  computation), refutations carried as the products they are, and the
+  cards' "what is not claimed" blocks say so verbatim.
+- **Fingerprint (computed after all writes):** `7181b0c6e9a51e06cb26207ed7bed36a1dad246d`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 61.5
 
 - **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
@@ -235,6 +301,68 @@ updated: 2026-07-30T21:16:45Z
   tier-0 author-recorded (candidate proof awaiting adversarial audit) and
   files at exactly that rung.
 - **Fingerprint (computed after all writes):** `8add28a9085f2207c4ad34981542e39367e2aa36`
+  — exact command as run, from the worktree root:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+## 61.6
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-07-31T10:39:56Z (`date -u`).
+- **Iteration:** 61.6.
+- **Central claim:** the conditional bare-spine composition chain (staged
+  under `tmp/resolve/promote/bare_spine_composition/`): (1) on any cofinal
+  nondegenerate (LC) spine, the keyhole reading family determines the exact
+  seed fiber by reading-only reconstruction (top-rung lifts filtered by
+  reduction into the previous level; inverse limit = a run of ≤ min_j ℓ_j
+  consecutive integer translates); (2) finite binary support is constant on
+  every reading fiber, with EMPTY exceptional census (a straddling fiber
+  would need −1 and 0 to share a reading, but r(0)=0 ≠ S=r(−1) at every
+  admissible rung); (3) `CollatzConjectureC ⟺ G0_L ∧ G1_L ∧ G2P_L` on any
+  such spine — no lift index, no tight-rung retreat — conditional
+  in-statement on tier-0 rows (L601/L684–L689 fidelity, rigidity Lemma
+  1/Theorem 2); (4) the hypothesis is dischargeable: L(6), an explicitly
+  constructed cofinal all-scale-(LC) spine wholly inside the lossy band
+  (Q≡6), proved by band selection + Dirichlet, so the composition on L(6)
+  is conditional only on the tier-0 corpus rows.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: (1) own-code
+  refutation attempt at this seat (`tmp/review61.6/audit_refute.py`,
+  written from the stated formulas only, bare python3, exact integers) at
+  FRESH parameters no prior seat used — band-vs-divmod identity on the
+  fresh window K ∈ (2000,2600] (0 mismatches, 19 six-banded); L(6)
+  regenerated from my own band test (recorded 12 rungs = exact prefix),
+  Q≡6/nondegeneracy/(LC)/spread verified per pair in exact integers;
+  separation r(0)=0 ≠ S=r(−1) at all 8 transport cells, every L(6) rung,
+  and 300 fresh random admissible rungs; EXHAUSTIVE
+  reconstruction-vs-direct-grouping at fresh height 20 on a fresh ladder
+  (7,3),(12,7),(16,10),(20,12): 1,048,576 residues, 994,421 readings, 0
+  mismatches, partition total exact; the −6/−5 witness words re-walked by
+  my own orbit code (0100 1^∞ and (110)^∞ confirmed); R1's keeper decided
+  by my own arithmetic at the (41,26)→(125,79) junction (c=80338388389 <
+  S', keeper shares the depth-1 reading, top-rung lift count 7) — the
+  printed output is `AUDIT PASS (0 failures)`, refutation FAILED on every
+  prong; (2) the census argument and the partition/substitution logic
+  re-derived at this seat (fiber members differ by ordinary integers ⇒
+  integrality fiber-constant; straddle forces −1,0 into one fiber, killed
+  by separation; the six substitution rows were read verbatim from the
+  live ledger by RESOLVE this iteration and the G1_L mapping re-checked
+  here against L687's no-DIV*-hypothesis clause). One audit-side
+  correction to my own driver recorded: the recorded 12 L(6) rungs are a
+  display PREFIX of the scan, not its entirety — my initial full-equality
+  expectation was the defect, not the product. Records: all three stamps
+  current (61.6); CONVERGE (claude-opus-5) and RESOLVE (claude-fable-5)
+  model stamps match their deployed step pins; ATTACK's codex/gpt-5.6-sol
+  pin corroborated by CONVERGE from the session rollout. SURVIVED is
+  hygiene, not a tier: everything is tier-0 author-recorded candidate
+  proof (conditional where stated) and files at exactly that rung; the
+  chain's own fresh-context verification steward is a future spawn.
+- **Fingerprint (computed after all writes):** `f1ba26a731441bcd26db5238ec24543c02f029b2`
   — exact command as run, from the worktree root:
 
   ```bash

@@ -348,11 +348,11 @@ committed outputs carry no evidentiary weight.
 - `evidence/h1_density.py` — THEOREM E's two conclusions audited on both
   filed `H1` witnesses. On `w_FE` (plateau `≤ 8`, 60,000 zero positions) the
   re-anchoring witness always exists and the worst distance/length ratio is
-  `61/48 = 1.2708…` — below the `3/2` ceiling and close to it: the corridor
+  `61/48 = 1.2708...` — below the `3/2` ceiling and close to it: the corridor
   runs near-extremal for this law, which is exactly why `ρ*` binds THEOREM D.
   On `W_{5/3}` (the fence page's extremal single-zero word; own-chain
   membership at `h1_appearance_floor` LEMMA W53-M; 40,278 zero positions) the
-  witness always exists with worst ratio `1/35 = 0.0285…`, ones-density
+  witness always exists with worst ratio `1/35 = 0.02857...`, ones-density
   `0.9997`. Both words clear the `2/5` floor (`0.6309` and `0.9997`). The
   audits are finite-prefix audits — the truncated last block has no future to
   witness with and is excluded; the theorem is proved above, not measured.

@@ -1,0 +1,472 @@
+{
+  "arithmetic": "Python arbitrary-precision integers; no floats",
+  "candidate_total": 1580062,
+  "enumeration": "global 3-smooth witnesses first, then reverse distribution over all offset/exponent splits",
+  "mutation_controls": {
+    "false_first_plus_argmin_zero_rejected": true
+  },
+  "rows": [
+    {
+      "candidate_count": 58,
+      "current": [
+        8,
+        5
+      ],
+      "invariant_count": 58,
+      "previous": [
+        5,
+        3
+      ],
+      "sheets": {
+        "-1": {
+          "T": 3,
+          "argmin": [
+            3
+          ],
+          "baseline_aggregate": 1,
+          "optimized_aggregate": 1,
+          "t0_baseline": 3,
+          "t0_optimized": 5,
+          "y0": 5
+        },
+        "1": {
+          "T": 3,
+          "argmin": [
+            1
+          ],
+          "baseline_aggregate": 3,
+          "optimized_aggregate": 3,
+          "t0_baseline": 3,
+          "t0_optimized": 8,
+          "y0": 8
+        }
+      }
+    },
+    {
+      "candidate_count": 1304,
+      "current": [
+        19,
+        12
+      ],
+      "invariant_count": 1304,
+      "previous": [
+        8,
+        5
+      ],
+      "sheets": {
+        "-1": {
+          "T": 12,
+          "argmin": [
+            12
+          ],
+          "baseline_aggregate": 236,
+          "optimized_aggregate": 236,
+          "t0_baseline": 551,
+          "t0_optimized": 551,
+          "y0": 4952
+        },
+        "1": {
+          "T": 12,
+          "argmin": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "baseline_aggregate": 551,
+          "optimized_aggregate": 551,
+          "t0_baseline": 551,
+          "t0_optimized": 551,
+          "y0": 2201
+        }
+      }
+    },
+    {
+      "candidate_count": 5880,
+      "current": [
+        27,
+        17
+      ],
+      "invariant_count": 5880,
+      "previous": [
+        19,
+        12
+      ],
+      "sheets": {
+        "-1": {
+          "T": 22,
+          "argmin": [
+            22
+          ],
+          "baseline_aggregate": 124,
+          "optimized_aggregate": 124,
+          "t0_baseline": 710,
+          "t0_optimized": 710,
+          "y0": 319433
+        },
+        "1": {
+          "T": 22,
+          "argmin": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "baseline_aggregate": 710,
+          "optimized_aggregate": 710,
+          "t0_baseline": 710,
+          "t0_optimized": 710,
+          "y0": 4758132
+        }
+      }
+    },
+    {
+      "candidate_count": 32128,
+      "current": [
+        46,
+        29
+      ],
+      "invariant_count": 32128,
+      "previous": [
+        27,
+        17
+      ],
+      "sheets": {
+        "-1": {
+          "T": 40,
+          "argmin": [
+            40
+          ],
+          "baseline_aggregate": 125820,
+          "optimized_aggregate": 125820,
+          "t0_baseline": 342363,
+          "t0_optimized": 342363,
+          "y0": 1218945350135
+        },
+        "1": {
+          "T": 40,
+          "argmin": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "baseline_aggregate": 342363,
+          "optimized_aggregate": 342363,
+          "t0_baseline": 342363,
+          "t0_optimized": 342363,
+          "y0": 519421462646
+        }
+      }
+    },
+    {
+      "candidate_count": 92328,
+      "current": [
+        65,
+        41
+      ],
+      "invariant_count": 92328,
+      "previous": [
+        46,
+        29
+      ],
+      "sheets": {
+        "-1": {
+          "T": 58,
+          "argmin": [
+            58
+          ],
+          "baseline_aggregate": 76084,
+          "optimized_aggregate": 76084,
+          "t0_baseline": 241889,
+          "t0_optimized": 241889,
+          "y0": 6401139188237322
+        },
+        "1": {
+          "T": 58,
+          "argmin": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "baseline_aggregate": 241889,
+          "optimized_aggregate": 241889,
+          "t0_baseline": 241889,
+          "t0_optimized": 241889,
+          "y0": 414090631060079507
+        }
+      }
+    },
+    {
+      "candidate_count": 191268,
+      "current": [
+        84,
+        53
+      ],
+      "invariant_count": 191268,
+      "previous": [
+        65,
+        41
+      ],
+      "sheets": {
+        "-1": {
+          "T": 75,
+          "argmin": [
+            75
+          ],
+          "baseline_aggregate": 6311,
+          "optimized_aggregate": 6311,
+          "t0_baseline": 96156,
+          "t0_optimized": 96156,
+          "y0": 23578280978090227785795
+        },
+        "1": {
+          "T": 75,
+          "argmin": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "baseline_aggregate": 96156,
+          "optimized_aggregate": 96156,
+          "t0_baseline": 96156,
+          "t0_optimized": 96156,
+          "y0": 16854272867862873712112
+        }
+      }
+    },
+    {
+      "candidate_count": 1257096,
+      "current": [
+        149,
+        94
+      ],
+      "invariant_count": 1257096,
+      "previous": [
+        84,
+        53
+      ],
+      "sheets": {
+        "-1": {
+          "T": 142,
+          "argmin": [
+            142
+          ],
+          "baseline_aggregate": 26800459905923973378,
+          "optimized_aggregate": 26800459905923973378,
+          "t0_baseline": 164689011810756884633,
+          "t0_optimized": 164689011810756884633,
+          "y0": 4813049100585492018840063874688616408688177
+        },
+        "1": {
+          "T": 142,
+          "argmin": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "baseline_aggregate": 164689011810756884633,
+          "optimized_aggregate": 164689011810756884633,
+          "t0_baseline": 164689011810756884633,
+          "t0_optimized": 164689011810756884633,
+          "y0": 1845748237289742013099725012444037239327766
+        }
+      }
+    }
+  ],
+  "runtime_sentence_hedged": true,
+  "three_twist_named_checks": [
+    "N2(i)",
+    "N2(i-b)",
+    "N2(ii)",
+    "N2(iii)",
+    "N2(iv)"
+  ],
+  "three_twist_top_level_check_count": 5,
+  "verdict": "PASS"
+}

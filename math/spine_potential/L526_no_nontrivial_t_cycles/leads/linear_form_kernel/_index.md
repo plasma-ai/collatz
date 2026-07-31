@@ -94,6 +94,17 @@ separating the box from W = 203,490 cosets in dimension 46 is a tight regime,
 not a soft one. A usable bound has to beat that, and no bound is claimed
 here.
 
+**Upgraded at 2.15 from observation to theorem, at the corner's own
+modulus.** The vacuity is no accident of (7, 5): the door's
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|relative_phase_wall
+page]] proves every phase-blind summary — covering radius, successive
+minima, short-vector saturation, Fourier magnitudes, even the complete
+kernel and dual lattices — coexists with both distance verdicts at the
+full modulus Delta (and already at P = 44,835,377,399: at least
+38,336,110,289 phases avoid while a phase hits, on identical lattice
+data). A usable bound here must consume the inhomogeneous phase itself
+— exactly this lead's bridge obligation, now forced by theorem.
+
 **Ranking.** The corner door's
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms|degree-two
 decision]] routes the whole surviving Delta-consumption of the
