@@ -6,12 +6,30 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T19:07:27Z
+updated: 2026-07-31T22:44:18Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/carry_spectrum_gap_instrument/_index|carry_spectrum_gap_instrument/]]: Open lead: an exact oriented successor instrument for the carry
+spectrum at the literal full modulus, and the class boundary it runs
+into. F1a/F1b give the exact G presentation rho(w) = 3^(K-1) sum_s
+G^(K q_(s+1) - A s) mod Delta with its exact single-site alphabet;
+F1c derives the standard-word phase law from an adjacent-fraction
+floor factorization, on-chain, replacing an outside-surface
+dependency; F2 is the certificate reduction (positivity of every
+oriented upper gap on the certified window implies no corner
+closure); F3 is the half-spectrum theorem -- a unique exponent cut
+answers exact successor/predecessor queries at every target with at
+most 2^floor(A/2) + 2^ceil(A/2) stored states and no Cartesian
+product, which is classical meet-in-the-middle transported to this
+spectrum, still exponential at rate A/2 and far above the census
+ceiling. F4 walls the quotient-blind kernel-phase compression class:
+a query reading only the half list's full-modulus residue/Fourier
+data and the target's characters is Delta-periodic, so it cannot
+answer an integer successor query. Tier 0, author-recorded.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion/]]: Closed lead (survey negative of record): the published shelf at the
 corner's distinguished point is EMPTY, and the emptiness is
@@ -52,6 +70,31 @@ live-minima purchase; the mechanism is the +1 run law
 re-encoded). Carries the exact m-term integer lift on the (x+1)
 side (92 terms at the corner) as the working form. The successor
 object for the mod-Delta residue half of map gap g1. Tier 0.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/_index|g_deviation_jump_filtration/]]: Open lead: an exact full-modulus normal form for corner carries in
+which the geometric progression is fixed and all word-dependence is a
+vector of powers of two -- rho(w) = 2^(A-2) sum_(m<K) 2^(d_m) G^m mod
+Delta, where (d_m) is the word's deviation from the standard
+(Sturmian) word read in standard order and G^K = 2, G^A = 3.
+Equivalently a corner closure is exactly a vanishing at X = G of a
+degree-<K polynomial with power-of-two coefficients, and since
+1,...,X^(K-1) is a Z-basis of Z[X]/(X^K-2) no such polynomial
+vanishes for polynomial reasons. Grading by the jump count J(w) of
+(d_m) collapses the K-term congruence to J+1 terms; grading instead
+by the run count of the superlevel sets collapses it to a single
+congruence sum_j 2^(j-1) sum_i (G^(b_ji) - G^(a_ji)) = -1 whose only
+free data are run boundaries. The J <= 1 strata are proved
+closure-free unconditionally, by admissibility geometry that exists
+only because K < A < 2K, and the single-run classification leaves
+exactly one open row: a closure with one raised run exists iff
+G^a = 1 + G^b (mod Delta) for some 1 <= a < b <= A-K. Carries the
+integer lift, so it sits outside the quotient-blind kernel-phase
+class. The Archimedean half (the window mass collapse) pins every
+corner-window closure's deviation mass sum_m 2^(d_m) into the
+corridor (2 - 1e-22, 6.136): at most 6 sites at or above the standard word,
+max deviation 2, a forced valley of depth >= 65, and the whole
+two-level layer (including the open S-unit row) is corner-window
+closure-free. Tier 0, author-recorded.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder/]]: Walled lead: the oriented push-forward comparison at the full
 modulus, attacked through the dilation ladder of the canonical

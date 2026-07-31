@@ -47,15 +47,44 @@ updated: 2026-07-31T20:35:00Z
   literal base 3 at the literal Δ, coupled at the sign site).
 - The audit ledger (`audits.md`) carries the SURVIVED verdict for that
   central claim, with the independent fourth-code-path basis.
-- THE SURVIVING ESCAPE (next pose's ground): an instrument consuming the
-  corner's quantitative count margin binom(A,K) < 2^(A-74) < Δ, spent
-  ORIENTED at t = 0 and coupled to the sign site (Δ > 0, the L371 window
-  x ≥ t_0 + 1 > Θ). The average/kernel spend of that margin is pre-barred
-  (eighth amendment; Σ_t N(t) = Π binom(A_i,K_i) gives mean-below-1 for
-  free). The calibration-scale precedent that a census-free oriented
-  coupling is possible is the theta lead's (7,5) spacing certificate; the
-  open problem is that mechanism at corner scale with the margin as its
-  currency.
+- TWO MORE LEADS FILED under the corner_window door, both tier-0,
+  audit-ledger verdict SURVIVED on the composed central claim:
+  - `carry_spectrum_gap_instrument` (F1–F4): the exact G presentation
+    ρ(w) ≡ 3^(K−1)·Σ G^(Kq_(s+1)−As) mod Δ with its site alphabet; the
+    standard-word phase law derived on-chain (adjacent-fraction floor
+    factorization — the outside-surface dependency is CLEARED); the
+    certificate reduction (all oriented upper gaps positive on the window
+    ⟹ no corner closure); the half-spectrum MITM theorem (exact successor
+    queries, ≤ 2^⌊A/2⌋ + 2^⌈A/2⌉ states — classical Horowitz–Sahni shape,
+    honesty line on the page, moves no price); F4 walls the quotient-blind
+    kernel-phase class (Δ-periodic queries cannot answer integer successor
+    questions; DISTINCT from relative_phase_wall §8 — §8 kills phase-blind
+    summaries, F4 kills lift-blind queries).
+  - `g_deviation_jump_filtration` (rungs 1–8, the thread's live object):
+    normal form ρ(w) ≡ 2^(A−2)·Σ_m 2^(d_m)·G^m mod Δ (all
+    word-dependence in a power-of-two vector against a fixed
+    G-progression); admissibility = (C1) d_(m−α) ≥ d_m, (C2)
+    d_(m+β) ≥ d_m − 1, (C3) d_β ≥ 0, d_0 ≤ 1; the jump filtration
+    (K-term congruence collapses to J+1 terms); J ≤ 1 strata closure-free
+    UNCONDITIONALLY (the thread's first unconditional exclusion of a
+    nonempty corner stratum); the superlevel-run criterion (one congruence
+    in run boundaries); the window mass collapse: every corner-window
+    closure has mass M(w) = Σ 2^(d_m) in (2 − 1e-22, 6.136) — ≤ 6 sites
+    at level ≥ 0, ≤ 3 at ≥ 1, ≤ 1 at 2, forced valley ≤ −65 — and the
+    ENTIRE two-level stratum is corner-window closure-free (margin
+    ~1.7e19), making the single-run S-unit row G^a = 1 + G^b demand-moot.
+    New two-sided modulus size: 2^(A−74) < Δ < 2^(A−73).
+- THE RE-PRICED FRONTIER (next pose's ground): the superlevel-run
+  congruence Σ_j 2^(j−1)·Σ_i (G^(b_ji) − G^(a_ji)) ≡ −1 mod Δ RESTRICTED
+  to the mass corridor — profiles with ≤ 6 elevated sites at levels ≤ 2
+  riding a valley of depth ≥ 65, total mass in (2 − 1e-22, 6.136), the
+  valley's own run structure mass-capped. Candidate machinery for the
+  bounded-term vanishing sums: the Mann / Conway-Jones /
+  Dvornicich-Zannier skeleton already recorded on the
+  small_order_strata_sieve route. Completion Requirement 1 is NOT met
+  (the F4 class is narrower than the requirement's branch-(ii)
+  oriented-comparison class; no seat claims branch (i)); the thread
+  continues from the corridor.
 - Named risks that killed this thread's hoped instrument, never to re-buy:
   the common-G shift (mismatch certificate), orbit sums / covariance
   identities (universal reindexing), the carry bit-recursions and the 2-3
@@ -105,3 +134,13 @@ updated: 2026-07-31T20:35:00Z
   CONVERGE + RESOLVE + attached seats) ran far under the $150 cap; the
   gate battery (test.sh) takes >10 minutes wall-clock (tools ledger + three
   wiki sweeps + touched evidence legs run FULL).
+- Filed-evidence run convention: every engine under the two new leads'
+  `evidence/` runs bare from its filed location and writes to the
+  gitignored `evidence/output/` (the window-mass engine's default outdir
+  was repointed there at filing — the only post-verification edit to any
+  engine; one-word path change, no check content touched). Expected
+  terminal line of each: `status=pass`.
+- Detached-seat scratch protocol observed working: each seat archives a
+  stale predecessor record under its dir's `prev/` before writing; the
+  attack surface carries SHA256SUMS.txt and downstream seats verify it
+  untouched (`shasum -c`) before standing on it. Keep both habits.

@@ -48,3 +48,74 @@ derivations consuming the corner's quantitative count margin — that is the
 stated surviving escape, not a defect. RESOLVE's two draft corrections (the
 "pinned minima" misreading, twice) were verified real by my own computation
 and are applied at filing.
+
+## Entry: half-spectrum salvage + G-deviation filtration + window mass corridor (121.1)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — REVIEW seat, attached.
+Timestamp: Fri Jul 31 22:40:36 UTC 2026. Label: 121.1.
+
+**Central claim audited (the load-bearing composition the next pose leans
+on):** in the G-deviation coordinate (rung 1 normal form
+ρ(w) ≡ 2^(A−2)·Σ 2^(d_m)·G^m mod Δ), every corner-window closure has
+deviation mass M(w) = Σ 2^(d_m) in the corridor (2 − 10⁻²², 6.136) — hence
+at most 6 sites at level ≥ 0, at most 3 at ≥ 1, at most 1 at 2, a forced
+valley ≤ −65 — and the entire two-level stratum is corner-window
+closure-free (margin ~1.7e19), with the J ≤ 1 strata closure-free
+UNCONDITIONALLY; the frontier re-prices to the superlevel-run congruence
+restricted to that corridor.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis: (1) fresh re-run of RESOLVE's N8 engine from a
+digest-verified copy (`tmp/review/rerun/n8_window_mass.py`, digest
+90effeaf… = original), exit 0, 43/43 [PASS], 0 [FAIL], printed
+`status=pass` this step, all five rung-8 controls persisted COMPUTED
+values (fire-perturbed/silent-real shown in-run). (2) Independent
+hand-walk this seat: the sandwich is definitional given the term identity
+(ρ(w) = Σ_s W_s·2^(δ_s) exactly); my own back-of-envelope reproduces both
+corridor endpoints (M_low ≈ 3·2^(1−log₂3) = 2.0; M_high ≈
+(X*/t₀)·4·X*Δ/3^K-form ≈ 6.14 vs the filed 6.136); the two-level kill
+mechanism re-derived ((C3) forces d_β ≥ 0, so a two-level word has
+c ≥ −1 and M ≥ K/2 ≈ 1.03e20 ≫ 6.136 — margin (K/2)/6.136 ≈ 1.68e19,
+matching the filed 1.7e19); the ≤6/≤3/≤1 site corollaries and valley
+≤ −65 re-derived from M < 6.136 (K·2^min ≤ M forces min ≤ −65 at
+K ≈ 2.06e20); rung 5's e = +1 admissibility kill walked in both cases
+(m₁ ≤ α: (C1) fails at m = α via d_0 = c < c+1 = d_α; m₁ > α: fails at
+m = m₁), with α ≤ K−1 exactly K < A < 2K. (3) The 17-digit agreement
+t₀ vs 2^A/Δ verified by direct digit comparison this seat (the draft's
+"five digits" line is a typo — corrected at filing). Chain support
+beneath: the five inherited F1–F4 claims were HELD at CONVERGE via a
+fresh 27-check implementation plus byte-identicalthree-way report
+reproduction (digest 840738de…), and RESOLVE independently re-implemented
+the definitional layer and walked N1/N3/N6a before building N8; the
+control-literal defect CONVERGE named was repaired at RESOLVE with a
+byte-identical report proving the literals truthful. Known limits ON the
+record, not discovered here: F4's wall is near-definitional (class
+boundary is its content; adjudicated this seat as DISTINCT from
+relative_phase_wall §8 — §8 kills target-translation-invariant summaries,
+F4 kills lift-blind Δ-periodic queries; relation sentence added at
+filing); novelty of the N1/N4/N5/N8 composition NOT verified (no
+literature search any seat); rungs are candidate proofs, tier-0
+author-recorded throughout; Completion Requirement 1 NOT met (all seats
+concur; the F4 class is narrower than the requirement's branch-(ii)
+oriented-comparison class) — thread continues at the corridor frontier.
+
+**Fingerprint addendum (provenance note).** The REVIEW seat's session ended
+at its step boundary while waiting on the gate battery, before computing the
+token; no tracked-path write occurred between REVIEW's last filing edit and
+this computation at the COMMIT seat (verified: the COMMIT seat performed
+reads and the read-only gates `tools ledger --check` / `tools reflint` only,
+both clean). Token over the claim-bearing surface, computed from the worktree
+root with NODE_DIR set to the node dir:
+
+```
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token: `ac1f5da6f2297d5466144e8723814b6696d73bd4`. The gate battery's
+interrupted run recorded 20 evidence legs green and zero failures before the
+boundary kill; the commit-binding gates were re-run clean at COMMIT (ledger,
+reflint; wiki lint math/memory and lint.sh were clean at REVIEW; all four
+touched evidence legs ran green from their filed locations at REVIEW).
