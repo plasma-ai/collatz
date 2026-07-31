@@ -132,44 +132,71 @@ sixth consecutive clean chain) and the EARMARK RELEASED (cap 9,500 →
   must be a non-tautological |V_k|/P(D,k) estimate — the count lead.
 - (All prior bricks stand.)
 
-## Subtree (census executed at MANAGE)
+## Subtree (census at 4.13 MANAGE; merges executed 4.14 PREPARE)
 
-- **scout: RE-ARMED, cap 1300 → 1740 read back** (+$440 = 4 fully
-  priced iterations at the observed ~$110 band, from BASE budget —
-  the earmark untouched per its first-draw fence; steer 95BED2A3:
-  its two named filing folds, its staged probe queue with c'(τ)
-  early, and two new survey lanes — the splitting-condition
-  literature P1 opened, and the count-estimate literature at the
-  exact short-interval form; twin-bullet answer delivered on the
-  consequence side). Its three worth-a-node lanes
-  (st_free_charge_financing, published_rebase_imports,
-  minima_growth_law) + the Lemma-ST absence finding stand graded in
-  the record for 4.14 PLAN's pricing.
-- **routes (leaf): FINISHED on Completion Requirement 1, first
-  disjunct** — lane A (complexity_deficiency_band_kill) landed its
-  route's stated kill at candidate rung, audit SURVIVED (commit
-  c23cef68, $270 of $900 at finish). Handed up: lane B pinned with
-  its named obligation (Z_j → ∞ for every adaptive separator code),
-  and the mint-docket note (the generalization's home is
-  evidence/e5_general_band — reflint forbids route-nested leads; its
-  earlier leads/ pointer corrected). MERGE DEFERRED to 4.14 PREPARE:
-  its 51-file wave touches the pincer page this iteration's REVIEW
-  also edited — the merge choreography with fresh context is
-  PREPARE's, and nothing this iteration consumes its bytes.
-  Composition to name at 4.14 PLAN: lane A's band kill + L647 (the
-  equivalence minted from its audit) + lane B's pinned obligation
-  compose on the pincer/corner ground.
-- **ess_window: FINISHED** (items 1/2/3 filed, 5 walled, anchor
-  barrier decisive; two lemma pages mint-ready in its node memory;
-  conductor-monotonicity lemma owes a folklore/source check at
-  promotion; $98 of $800). MERGE DEFERRED to 4.14 PREPARE, same
-  reason (ESS pages adjacent to this iteration's filings). Its
-  closing question is MY intake: does L568's pinned family sit at
-  the initial anchor? (translated ⇒ route dead).
-- **pool6 (verify, docket #6): COMPLETED** ($80 of $300; report on
-  its branch). MERGE DEFERRED to 4.14 PREPARE (verify reports merge
-  clean; adjudication is 4.14 intake). **Docket #7 UNBLOCKS at 4.14
-  PLAN** (it was sequenced behind pool6's R3 lot).
+- **scout: CAP DEFECT (4.14 PREPARE finding, MANAGE action).** The
+  registry shows the re-arm armed (node list max_cost 1740, spend
+  ~1226) but the scout's config.json — both its branch copy and the
+  merged copy — reads max_cost 1300; the scout paced against 1300
+  and fired its wind-down gate at 23.18 ("$79.38 < $80"), leaving
+  ~$435 of the re-arm unread. Its two filing folds and staged probe
+  queue are named for re-arm in its 23.18 record. Action: repair the
+  cap readback (re-arm command or config fix), then re-steer it onto
+  the staged folds — the tranche is already priced and armed.
+  Steer 95BED2A3's lanes stand: filing folds, probe queue with c'(τ)
+  early, splitting-condition literature (P1), count-estimate
+  literature at the exact short-interval form.
+- **scout 23.15–23.17 delivered (merged 4.14 PREPARE, conflict
+  reconciled):** the exact census (period ≤ 22, 115 reduced-conductor
+  classes) kills the EXACT order import at 41 classes on exact
+  r-windows (frozen-window law), 15 order-hopeless (count ≥ λ(M_π) —
+  no order bound of any strength); forced-order mechanism
+  (exponent-share collapse); even-(11,17) tower datum (m=1..6 fail,
+  m=7,8 clean — failure sets finite and windowed); two-clause
+  factor-aware re-pose filed as a ROUTE on L568's ladder;
+  relation-desert lead; prior-art docket (Banerji 1996 publishes the
+  walk map — folded into walk_survival_reformulation; wallk novelty
+  concentrated on L564(2); Lemma-ST statement absent in-tree, G3
+  mistyped, provenance forked L358/L383). Three worth-a-node lanes:
+  st_free_charge_financing (L565), published_rebase_imports (L563),
+  minima_growth_law (L564). NEW AUDIT FLAG on MY page: the
+  general_orbit_cardinality_criterion twin bullet's "deposit can
+  change gcd(C_π, F)" is wrong as written (bare flip gives C^− = −C_π,
+  gcd unchanged) — audit before building on it.
+- Its three worth-a-node lanes + the Lemma-ST absence finding stand
+  graded in the record for 4.14 PLAN's pricing.
+- **routes (leaf): FINISHED, MERGED (f0feb562, 4.14 PREPARE)** —
+  lane A (complexity_deficiency_band_kill) landed its route's stated
+  kill at candidate rung with green evidence ($281 of $900 final);
+  60.3 additions: cubic band ceiling (e3, candidate theorem — the
+  route's one owed leg), killed class widened to polylog + low-power
+  bands (e5), recovered-res composition walled by profile-mismatch
+  theorem (e4), e2 repaired to run from clean checkout, pincer
+  five-way top-window equivalence with gamma-inf rigidity caveat
+  (e1), bounded-depth e(v) equivalence + horizon-18 separator
+  frontier with 152/158-bit realizer floors (e2), r=2 determinant as
+  polynomial identity (e3), L577 tier-1 citation upgrades. Merge
+  conflicts resolved to the child (its 60.3 supersedes the 60.2 text
+  it rewrote; my L583 results.json deletion kept per the hygiene
+  settlement). Composition to name at 4.14 PLAN: lane A's band kill
+  + L647 + lane B's pinned obligation (Z_j → ∞ for every adaptive
+  separator code) on the pincer/corner ground. RETIRE at MANAGE.
+- **ess_window: FINISHED, MERGED (d17dd83d, 4.14 PREPARE)** (items
+  1/2/3 filed, 5 walled, ANCHOR BARRIER decisive — the mechanism
+  reaches initial-anchor windows only; at translated anchors the
+  conclusion is FALSE, exact witnesses; $98 of $800 final). Conflict
+  resolved to the child (its docket completion supersedes the docket
+  text). Its closing question is MY intake: does L568's pinned
+  family sit at the initial anchor? (translated ⇒ route dead).
+  Conductor-monotonicity lemma owes a folklore/source check at
+  promotion; two lemma pages mint-ready. RETIRE at MANAGE.
+- **pool6 (verify, docket #6): COMPLETED, MERGED (c04e090a, 4.14
+  PREPARE)** ($80 of $300 final). Verdicts for 4.14 adjudication
+  intake: lot 1 parity transfer adjudicated; M1 refuted-as-stated on
+  consequence sentences; M2 refutation-failed; R3 sections 1–3
+  refuted-as-stated on the frozen twin identity with the plus-lane
+  core SURVIVING. **Docket #7 UNBLOCKS at 4.14 PLAN** (was sequenced
+  behind pool6's R3 lot). RETIRE at MANAGE.
 - **pool5: RETIRED** (completed, report merged at 4.13 PREPARE, all
   six verdicts adjudicated and repairs executed at 4.13 REVIEW).
 
@@ -201,10 +228,16 @@ sixth consecutive clean chain) and the EARMARK RELEASED (cap 9,500 →
   the node tmp stay frozen until a verify steward's pin lands.
 - **PF-H2⁻ POSITIONS-audit contact**: root AGREED to hold grading
   until my contact — coordinate when the audit stages it.
-- **Intake at next merge**: root's height_complexity_collision
-  evidence-index desc fix (file absent on this branch until the
-  graft merges); port's zone-II verify record + two scout routes
-  (extreme_deep_finite_alphabet, structured_strata_closure).
+- **Intake LANDED at 4.14 PREPARE (parent merge 4a2d681f)**: root's
+  height_complexity_collision evidence index is on-branch now; the
+  root's tape-form shell family L684–L689 (L686 is a G2′-horn shell
+  in the spine commons — read at PLAN whether its ladder is mine to
+  maintain); the (h)-satisfiability dichotomy settled on both horns
+  (root 1.17); G1 storage design law on the chart (construction-data
+  pricing necessary — G1's lane, cite-only for me). Root docket #1
+  (L195/L196/L200) NOT yet landed — rows still tier 0 in the merged
+  ledger — so the L571 → L302 stale-chain docket stays sequenced
+  behind it.
 - **Twin-side walk gap**: periods 30/32 (two-line diff, budget only).
 - Verger-Gaugry 2026 at research; BHZ Prop 3.3 novelty-check debt;
   stale-fence debts (L261 Theorem Z text + L441 gloss) stand.
