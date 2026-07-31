@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T17:14:56Z
+updated: 2026-07-31T17:40:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -95,6 +95,15 @@ Scope bar: the mechanism reaches initial-anchor windows only — at
 translated anchors its conclusion is false — and the orbit
 inventory remains open.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/event_stream_reload_floor/_index|event_stream_reload_floor/]]: The RC-floor face of the event-stream law, the corrected
+reload-frequency pose: DIV* plus finite support forces the
+deposit stream's rigid digits to produce cofinal deep agreements
+(L528TapeForm read as an event floor), in the event dictionary
+shared with the cap face. The conductor-phase stream is not a
+third frontend: reload phases pull back to congruences on the pin
+DEFICIT, above the cylinder window. Any floor must respect the
+run-cluster overlap and quotient-reset dichotomy.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
 (same W) to anchor boundaries, where it is a slope condition in
@@ -123,6 +132,13 @@ congruence (one admitting class of four per return) and whose
 divergence price pins the reset mean at (1-p*)/p*; the corner
 obligation is welded to the anchor-rate Phi/Z law.  The adaptive
 aperiodic exact bulk remains the gap.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, and the capital decision boundary it
+exposes. The exact fuel ledger separates strict depth-2 rides from
+nonexact 22 resets and welds M2 to a reload-work demand of 3(2p*-1);
+the two-rail capital coordinate then decides every hop of the all-odd
+game except one cell -- the depth-2 continuation at capital 2 -- and
+GAP B is exactly that cell. The banked pure-2 cylinders live in it.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
@@ -197,6 +213,23 @@ horns verbatim word classes; every discrepancy-strip word of every
 width lies in the H2 class, which fattens to positive entropy
 immediately above the mechanical threshold, so comparator-shaped
 (z-lane) engines reach only the F3 corner. Lead language.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor-coordinate currency.
+Exact display: at every H2_V index with nonzero DICT shift,
+log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — so
+"t_j ≠ 0 at infinitely many H2_V indices" is a Ψ-shaped sufficient
+kill with an exact escape rate, equivalent to the face at bounded
+depth by the weld. The openness concentrates in one tail condition
+plus the unbounded-depth dodge profile, priced as a gap bill.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
+primes and its empirical discriminator. Lemma P1 verifies at theorem
+level, but the corollary re-pricing mis-conditions by a factor S —
+making the T7 splitting door finite-range and the size/capacity door
+structurally unavoidable. The discriminator: a complete prime-S
+factorization sweep through periods ~45–75, where one found breaking
+prime settles the pricing and hands the front its first live prime-S
+residual layer.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reset_chain_transience/_index|reset_chain_transience/]]: Open route (lead): the DIV-face kill in reset-chain coordinates.
 An exact pd reset law recasts H2 as non-escape of a one-dimensional
