@@ -216,13 +216,17 @@ contains, together with `c'_0 = c'`, also `3^v - c'`. Both lie in
   set's offset changes and the positivity step (iii) fails — the mutation
   evidence of the parity_transfer_law driver (857 parity flips) carries the
   oriented read (L146/L147 engaged at the same site as (PT)).
-- *Twin:* the twin's deposit is `-1` (`2^e b^- = 3^d b^- - 1 + j^- P'`), so
-  the twin shift coordinate is stated precisely as:
-  `A^- = 3^d b^- - 1 = 3^d(P_N - b_N) - 1`, giving
-  `u^- ≡ -u - 2/P_{N+1}`, and the twin sustaining constant becomes
-  `8·3^{-M}` shifted by that offset, with the opposite boundary
-  orientation; the plus-lane argument does not transport unchanged, and no
-  twin claim is made (plus-lane-only, per the FLOOR calibration).
+- *Twin:* the twin's deposit is `-1` (`2^e b^- = 3^d b^- - 1 + j^- P'`),
+  with `A^- = 3^d b^- - 1 = 3^d(P_N - b_N) - 1 = P_{N+1} - A_N`, so the
+  twin shift coordinate is exactly `u^- = -A^-/P_{N+1} = -1 - u`; the
+  plus-lane argument does not transport unchanged, and no twin claim is
+  made (plus-lane-only, per the FLOOR calibration). The formula
+  `u^- ≡ -u - 2/P_{N+1}`, with the twin sustaining constant read as
+  `8·3^{-M}` shifted by that offset, is refuted as stated: it differs
+  from the true `u^-` by the odd 2-adic unit `(2 - P_{N+1})/P_{N+1}`
+  and already disagrees modulo 2 (word `(1,1)`: `u = -4/9`,
+  `u^- = -5/9`, formula `2/9`). Nothing else on this page consumes a
+  twin coordinate.
 - *Ghost L34:* the ghost has no integral carry (`2·6 ≠ 3·4 + 1`), hence no
   `A_N`, no exact `u`, and (i) already fails: the proof consumes exact
   integrality at the first congruence.

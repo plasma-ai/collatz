@@ -1,0 +1,8 @@
+ratio-corridor independent audit: exact integers/Fraction only
+PASS leg_controls [7 checks]: controls: e_i=i gives Q2=-3, real ratio=4/3>1, gap sign 2^2>3; e_i=2i gives Q2=real=9, ratio=8/9<1, gap sign 2^3<3^2
+PASS leg_whole_run_and_prefix [14 checks]: whole-run: 7 exact Fraction identities; bitwise/compressed agreement and two-completion prefix stability through N=65 bits
+PASS leg_tail_valuation [46 checks]: tail valuation: 11 tails, direct 2048-bit expansion = symbolic unique minimum = Fraction v2
+PASS leg_corridor_and_h1 [26626 checks]: corridor: perturbed-13/8: H1 formula from block 5, 15555 direct positions; fibonacci-irregular-gaps: H1 formula from block 0, 10981 direct positions; DIV* factors exact
+PASS leg_endpoint_mutations [34 checks]: edges: lower endpoint exact W-gap in (-n-1,-n), n=1..15; upper endpoint anchor descent fails from block 2; 3/2 lower tooth from block 6; 17/10 upper tooth from block 0
+PASS leg_counterexample_hunt [670 checks]: hunt: 222 backward-generated interior schedules; 0 rational matches for |a|<=4096, odd b<=31 at 192 bits; all Arch/valuation bounds separated by block 3; hostile lower-endpoint prefix recovered after permanent 13/8 switch
+PASS total_checks=27403

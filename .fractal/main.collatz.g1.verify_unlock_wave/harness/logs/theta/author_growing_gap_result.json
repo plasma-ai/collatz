@@ -1,0 +1,157 @@
+{
+  "checks": {
+    "A1 identity nu = -1 - rho[f_q(rho) - 2^-g0 f_q(rho/2^h)] (direct AND residue routes)": true,
+    "A2 mutation controls fire (wrong second point / dropped 2^-g0 / wrong q)": true,
+    "B0 integer facts 2^65 > 3^41 and 2^19 < 3^12 and 17 < 25": true,
+    "B1 VW (l,sigma,p)=(2,0,2) certificates on the corridor sample": true,
+    "B2 q = 3^c/2^{c+h} reduced with |r| = 3^c > 1, s = 2^{c+h} >= 1, |q|_2 = 2^{c+h} > 1": true,
+    "C1 corridor instances: pd positional + Q recursion growth + DIV* via P_N": true,
+    "D1 escape strip witness (c,h)=(5,1): VW l=2 threshold certified to FAIL": true,
+    "D2 numeric corridor (orientation): theta* ~ 0.2375013 < h/c < 0.5849625": true,
+    "E1 C7-height quotient upper bound 2^e/3^A -> 0 on the corridor (silence of the LOCK family)": true,
+    "E2 structural silence: gaps unbounded (C7 sec.3 needs bounded), d_{j+1}/d_j -> 1 (sec.4 needs > log2 3), C6/ramp needs h = 0": true
+  },
+  "checks_total": 10,
+  "failures": 0,
+  "identity_cases": 54,
+  "membership": {
+    "(1,1,3,1)": {
+      "Q_first_mid_last": [
+        10,
+        283,
+        556
+      ],
+      "Q_growth": true,
+      "Q_lower_bound_3d'-2g": true,
+      "divstar_log2P_first_mid_last": [
+        1,
+        1311,
+        5250
+      ],
+      "jstar": 1,
+      "pd_eventual_from_jstar": true
+    },
+    "(2,2,7,2)": {
+      "Q_first_mid_last": [
+        23,
+        686,
+        1349
+      ],
+      "Q_growth": true,
+      "Q_lower_bound_3d'-2g": true,
+      "divstar_log2P_first_mid_last": [
+        3,
+        3657,
+        14608
+      ],
+      "jstar": 1,
+      "pd_eventual_from_jstar": true
+    },
+    "(3,1,5,2)": {
+      "Q_first_mid_last": [
+        22,
+        451,
+        880
+      ],
+      "Q_growth": true,
+      "Q_lower_bound_3d'-2g": true,
+      "divstar_log2P_first_mid_last": [
+        5,
+        1682,
+        6582
+      ],
+      "jstar": 1,
+      "pd_eventual_from_jstar": true
+    },
+    "(4,1,2,1)": {
+      "Q_first_mid_last": [
+        16,
+        172,
+        328
+      ],
+      "Q_growth": true,
+      "Q_lower_bound_3d'-2g": true,
+      "divstar_log2P_first_mid_last": [
+        4,
+        381,
+        1352
+      ],
+      "jstar": 0,
+      "pd_eventual_from_jstar": true
+    }
+  },
+  "mutations": {
+    "drop_coeff": 6,
+    "second_point": 6,
+    "wrong_q": 6
+  },
+  "silence": {
+    "(3,1,5,2)": {
+      "log2_2^e/3^A_first_mid_last": [
+        -22,
+        -1082,
+        -3950
+      ]
+    },
+    "(4,1,2,1)": {
+      "log2_2^e/3^A_first_mid_last": [
+        -13,
+        -283,
+        -891
+      ]
+    }
+  },
+  "theta_star": 0.23750132559881942,
+  "vw_certificates": {
+    "c=1,h=1": {
+      "case_hq_3c": false,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=2,h=1": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=2,h=2": {
+      "case_hq_3c": false,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=3,h=1": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=3,h=2": {
+      "case_hq_3c": false,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=4,h=1": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=5,h=2": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=7,h=2": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=7,h=3": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    },
+    "c=9,h=4": {
+      "case_hq_3c": true,
+      "gamma_lt_Gamma20_certified": true,
+      "pairwise_2h_not_qpower": true
+    }
+  }
+}

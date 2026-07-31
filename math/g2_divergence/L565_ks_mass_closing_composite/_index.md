@@ -44,17 +44,17 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-27T12:52:50Z
+updated: 2026-07-31T12:32:45Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite
 
 [[g2_divergence/_index|..]]
 
-[[g2_divergence/L565_ks_mass_closing_composite/doors/_index|doors/]]: The
-composite's honest gaps as doors: the composed write-up (G1), the up-window tail
-past the exact-certificate range (G2), Lemma ST's scope (G3), and the
-threshold/convention pin (G4).
+[[g2_divergence/L565_ks_mass_closing_composite/doors/_index|doors/]]: The composite's honest gaps as doors: the composed write-up
+(G1), the up-window tail past the exact-certificate range (G2),
+the Lemma ST statement import (G3), and the threshold/convention
+pin (G4).
 
 [[g2_divergence/L565_ks_mass_closing_composite/evidence/_index|evidence/]]:
 Machine evidence for L565: the composition's convergence arithmetic verified

@@ -51,7 +51,7 @@ def lifts0(A, K):
 
 def admissible(A, K):
     D = abs(2**A - 3**K)
-    return D % 2 == 1 and 1 < D < 2**A
+    return K >= 1 and D % 2 == 1 and 1 < D < 2**A
 
 
 def main():
