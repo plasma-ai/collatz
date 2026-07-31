@@ -1,0 +1,1 @@
+closing_status_fail_EXIT=0

@@ -17,6 +17,9 @@
   `math/g1_tower/L603_collapse_no_cancellation/` whole, including
   `_index.md` and `evidence/` (`main.py`,
   `no_cancellation_proof.py`, and the evidence index).
+- **Third frozen subject:**
+  `math/spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/` whole,
+  namely `_index.md`, `evidence/_index.md`, and `evidence/main.py`.
 - **Frozen mint-fidelity baseline:**
   `math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index.md`,
   `math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation.md`,
@@ -25,6 +28,13 @@
 - **Frozen R2 citation read for L603:**
   `math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index.md`
   and its `derivation.md`, extracted separately from the same pin.
+- **Frozen and verdict-time citation cards read for FREEZONE:**
+  `math/g1_tower/L308_tower_ledger/_index.md`,
+  `math/g1_tower/L521_lock_pinch_package/_index.md`,
+  `math/g1_tower/L577_anchor_clearance_reduction/_index.md`,
+  `math/g1_tower/L578_clearance_financing_cap/_index.md`,
+  `math/g1_tower/L328_rhin87_effective_measure/_index.md`, and
+  `math/g1_tower/L600_post_tape_universality/_index.md`.
 - **Frozen ledger context:** `math/lemmas.md` at the pin.
 - **Governing audit pages read:** `wiki/nodes/verify.md` (report contract and
   canonical checklist), `wiki/approach_vetting.md` (dedupe-before-testing),
@@ -40,6 +50,11 @@
   exact Step-2 counterexample, author-driver blindness probe, full-box
   structurally disjoint oracle, mutation tests, rerun commands, and captured
   outputs.
+- **Third independent harness:**
+  `.fractal/main.collatz.g1.verify_reach_wave/harness/FREEZONE/`, containing
+  the exact cap counterexample, per-family mutation gates, a downward-search
+  reproduction, the independent census, the saturation family, scope audit,
+  boundary control, exact rerun commands, and captured outputs.
 
 ## Independence
 
@@ -59,6 +74,9 @@ The four isolation facts were read from command output, not inferred.
    extraction. For L603's cited R2 paragraph, a second path-scoped `git
    archive` from the same pin extracted the ramp lead's seven committed files;
    no working-tree mathematical page was read.
+   For FREEZONE a further fresh path-scoped `git archive` extracted exactly its
+   three committed files into `tmp/execute/pin_freezone_124_2`; the citation
+   cards were read only with path-specific `git show` at the pin and parent tip.
 4. **Radio isolation.** Before any feed read, auto-wired subscription rows 365
    and 366 were removed. At first PLAN and again at EXECUTE,
    `fractal radio subs --json` printed `[]`. The inbox metadata printed
@@ -77,6 +95,13 @@ dependency), `D829163B` (whole-card clause coverage), `1CDCD68B` (the exact
 Step-2 valuation counterexample), and `39B6F321` (the frozen driver's blindness
 to that counterexample). The alternate 2-adic repair of the bare theorem was
 sent as `4FB115E8`.
+FREEZONE findings were sent outbound as `4EDD0B84` (the capped exact-window
+counterexample), `727936C6` (ungated computed results), `86B52039` (missing
+census coverage), `5E3DFFFA` (the zero odd-clock consequence boundary), and
+`62607109` (the advertised anchor-count scope error).
+The driver-local usage-path finding was sent as `16736927`.
+The inbox remained `0 unread (0 total)` with no arrival UUIDs, and the
+subscription table remained `[]` throughout the row.
 
 ## L602CARD (a) Restatement
 
@@ -690,10 +715,374 @@ that input, and the explicit L601 premise separately fails dependency part
 (e); an alternate 2-adic argument appears to repair only the bare
 noncancellation conclusion, not the pinned card whole.
 
+## FREEZONE (a) Restatement
+
+The subject is the whole `anchor_free_zone` lead and its sole evidence leg.
+Let (x_k=T^k(M)) be a positive shortcut orbit, where
+(T(x)=(3x+1)/2) at odd (x) and (T(x)=x/2) at even (x), and let
+(O_k) count odd steps in ([0,k)). An anchor (r) is the start of a
+maximal odd run and has depth (d_r=v_2(x_r+1)). Write
+(L3=log_2 3).
+
+The elementary ceiling lemma says, for every (k),
+
+\[
+2^{O_k}(x_k+1)\le 3^{O_k}(M+1).
+\]
+
+The page also cites L308(TL3)(a)'s sharper elapsed-clock form
+
+\[
+(x_k+1)2^{2k-O_k}\le (M+1)3^k.
+\]
+
+Combining the first display with the depth-value LOCK gives the free-zone
+theorem at every anchor:
+
+\[
+2^{d_r+O_r}\le 3^{O_r}(M+1),\qquad
+d_r\le (L3-1)O_r+\log_2(M+1),
+\]
+
+and the elapsed form is
+
+\[
+d_r\le O_r-(2-L3)r+\log_2(M+1).
+\]
+
+Thus every point above either applicable line is unreachable. The additive
+constant is claimed sharp: at the first anchor of (M=1),
+((d_0,O_0)=(1,0)) and equality holds. The near-critical staircase is recorded
+as approaching the odd-clock slope.
+
+For a predicate (P(O,d)) upward-closed in (d), the page defines
+
+\[
+\operatorname{window}(P,M)=
+\max\{O:\exists d\ge1, P(O,d), 2^{d+O}\le3^O(M+1)\},
+\]
+
+with value zero for an empty set and an extended value infinity when the set is
+unbounded. It says the exact decision procedure need test only
+
+\[
+d_{\max}(M,O)=\operatorname{bitlength}(3^O(M+1))-1-O,
+\]
+
+and that a finite window confines (P) to (O_r) at most that value on every
+orbit whose odd count grows, including every divergent orbit and the residual
+H1 class.
+
+At (M=2^b-1) for (b=10,20,40,100), the five recorded window rows are,
+respectively,
+
+\[
+\begin{array}{c|rrrr}
+ &10&20&40&100\\ \hline
+3^{41O}<2^{55d}&16&33&66&166\\
+2^d>3^O&9&19&39&99\\
+d/O>L3-1/10&10&21&43&110\\
+d/O>L3-1/2&19&38&79&199\\
+d/O>L3-9/10&96&197&397&997.
+\end{array}
+\]
+
+For the strip, the page derives the closed implication
+
+\[
+2^{55O}<3^{14O}(M+1)^{55},\qquad
+O<\frac{55\log_2(M+1)}{55-14L3},
+\]
+
+and records
+
+\[
+\frac{275000}{164057}<\frac{55}{55-14L3}
+ <\frac{2750000}{1640521}\subset(1.6762,1.6763)
+\]
+
+from (2^{15849}<3^{10000}) and
+(2^{158497}>3^{100000}).
+
+The page then records three dead-route consequences: the L328
+rational-approximation face is empty at late anchors; the 14/41 strip is empty
+late without an exception clause; and the conductor region (2^d>3^O) never
+fires late on a realized orbit. Its census sentences say that, over seeds
+1 through 6000, every late strip anchor has (O_r\le8) and (r\le14), and
+that seeds 200001 through 240000 carry exactly 123 such anchors, all with
+(O_r\le11), with no seed carrying two. The conductor census is recorded as
+zero hits.
+
+At a pd anchor the cited L578(a) inequality (Q_r\le5d_r) yields the
+clearance cap
+
+\[
+Q_r\le5(L3-1)O_r+5\log_2(M+1),
+\]
+
+whose slope is stated to be below (2.925). Consequently a superlinear demand
+for clearance in the odd clock is ruled out on a fixed orbit.
+
+The four fences are part of the subject: this is a fixed-orbit, seed-dependent
+tail instrument in L600's route-(ii) class, never a uniform word-side one; it
+does not close L527 because it is a depth ceiling, not an H1-killing floor; it
+claims no new mathematics beyond the cited inputs; and its (x+1) coordinate
+is the same carry sign-site used elsewhere on the ladder.
+
+Finally, the evidence pages represent one exact-arithmetic checker as
+re-verifying 600,000 ceiling instances and 149,941 LOCK instances, all twenty
+table entries, the exact power/rational certificates, equality at the first
+anchor of (M=1), and zero late conductor hits. The lead separately carries
+the two finite-seed census sentences above. The advertised rerun is
+`python3 evidence/main.py OUTPUT_DIR`; both pages say exit 0 occurs only when
+every assertion/printed result is green and the JSON status is `PASS`.
+The frozen driver's own docstring separately advertises
+`python3 free_zone_test.py [OUTPUT_DIR]`.
+
+## FREEZONE (b) Checklist
+
+Each checklist label below is quoted from the canonical checklist.
+
+1. **“almost all” quietly upgraded to “all” — no density upgrade found.** The
+   free-zone inequalities are pointwise. The false “at every anchor” ratio
+   sentence is instead an omitted (O_r>0) boundary, addressed under the
+   consequence-sentence item.
+2. **induction that presupposes termination — not applicable.** The shifted
+   one-step inequalities compose over a fixed finite prefix, and neither proof
+   inducts on termination of an orbit.
+3. **probabilistic or averaging heuristics presented as proofs — not
+   applicable.** The proof is exact algebra and the censuses are labelled
+   finite observations.
+4. **circular use of a statement equivalent to Collatz — no instance found.**
+   The theorem gives a necessary half-plane condition on realized orbits and
+   explicitly says it cannot close L527.
+5. **exceptional sets dropped from density arguments — not applicable.** No
+   density-one or measure-zero argument carries a conclusion.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers
+   — no instance found.** Every theorem claim is derived on an actual positive
+   integer orbit; the word-side comparison is expressly fenced away.
+7. **finite verification (~2^71) cited as more than base-case coverage — no
+   overreach in the core theorem, but the reproducibility surface fails.** The
+   pointwise theorem has an algebraic proof. The finite checks are not called a
+   proof, but two filed census clauses have no leg in the sole checker and the
+   advertised anchor count is actually an odd-point count.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit — not applicable.** No relaxed dynamics or averaged recurrence is
+   substituted for (T).
+9. **Model-class transport instead of entailment — not applicable.** No
+   axiom-system extension is classified, and the fixed-orbit/word-side fence
+   prevents the nearby transport error.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — finding.** The page advertises an exact procedure for *any*
+    upward-closed (P) over the unbounded odd-count inventory, but the frozen
+    function silently searches only (1\le O\le3000). For the natural family
+    (P(O,d)\equiv d\ge O), the error appears at the explicit finite parameter
+    (M=2^{2000}-1).
+11. **Consequence sentences are claim surfaces — two findings.** First, “At
+    every anchor” the displayed (d_r/O_r) inequality is undefined at the
+    page's own (M=1) equality anchor, where (O_0=0). Second, “main.py exits
+    0 only” on green output is false: a mutant writing `status: FAIL` exits 0.
+    The clearance cap and the three repaired late-(O>0) consequences survive
+    direct algebra.
+12. **Sequence quantifiers carry inventory bounds in the claim text —
+    finding.** The mathematical window ranges over all (O), whereas the
+    executable implementation introduces an undocumented finite inventory cap
+    of 3000 and neither proves the true maximum lies below it nor signals that
+    the inventory remains open.
+13. **Reproducibility notes are claims — finding.** The unmodified rerun does
+    print 600,000, 149,941, the twenty table values, the brackets, equality, and
+    a `PASS` status. But 149,941 counts every odd point, whereas only 134,021
+    points in that box are anchors; mutations of each advertised result family
+    remain green; and the checker never enumerates seeds 1..6000 or
+    200001..240000. Its local Usage line also names `free_zone_test.py`, which
+    does not exist in the frozen archive (the page-level `main.py` command does).
+14. **Verdict words spelled in full — not applicable to the frozen lead.** It
+    carries no verifier verdict; this report uses the full mandated word.
+15. **Certified-bracket functions fail loudly — finding.** The rational power
+    certificates themselves are exact and correct, but the named
+    `free_zone_window` returns its iteration-cap artifact as though it were the
+    exact finite window. It has no infinity result and raises no cap-exhaustion
+    error.
+16. **A harness leg with no failing input is decoration — finding on the author
+    gate, passes on the independent harness.** Adding one to a computed count,
+    window, bracket, or attainability result leaves the author run green, and
+    even a printed `FAIL` status returns zero. By contrast, the independent
+    window oracle has the below-cap (b=1000) non-refuting input, the
+    saturation leg fails when (M+1) is replaced by (M), the census fails
+    when every odd point is misclassified as an anchor, the scope-count leg's
+    same all-odd control makes its refutation disappear, and the planted false
+    integer certificate makes the author code red.
+
+Pointed-elsewhere checks (not substituted for checklist items): the
+dedupe-before-testing rule is not triggered—no significance claim is made from
+an orbit ensemble. The evidence-tests-its-own-clauses rule fails: neither filed
+finite-seed census is present, the printed aggregate values are not gated, and
+the stated anchor scope does not match the counted inventory.
+Generalizing the cap catch across every row-owned routine found one capped
+certification function, `free_zone_window`, and found no other iteration cap;
+generalizing the mutation catch across every output family produced the five
+green mutations listed above. The exact-arithmetic scope itself survives: AST
+inspection found no float literal/call or unsafe division.
+
+## FREEZONE (c) Weakest steps
+
+1. **The two clock inequalities (survive re-derivation).** With (y=x+1), an
+   odd shortcut step gives (y'=3y/2) exactly, while an even step gives
+   (y'=(y+1)/2\le y) for (y\ge1). Composition yields
+   (y_k\le(3/2)^{O_k}y_0). At an anchor,
+   (2^{d_r}\mid x_r+1), hence (2^{d_r}\le x_r+1), and multiplication by
+   (2^{O_r}) proves the odd-clock line. Substitution into
+   L308(TL3)(a) gives
+   (d_r+2r-O_r\le rL3+\log_2(M+1)), exactly the elapsed-clock line. The
+   (k=0), all-even-prefix, and (O_r=0) integer forms are valid.
+2. **The subsumption computation (false as an executable claim).** For fixed
+   (O), upward closure makes testing (d_{\max}) sound. It does *not* bound
+   the search in (O). The mathematical implication “if the true window is
+   finite, no later (O_r) inhabits (P)” is valid, but a scan ending at 3000
+   cannot decide that true window. For (P:d\ge O) and
+   (M=2^{2000}-1), feasibility is exactly
+   (2^{2O}\le3^O2^{2000}); its last solution is (O=4818), not 3000.
+3. **The consequence and evidence boundaries.** For the strip, raising the
+   ceiling to the 55th power and using
+   (3^{41O}<2^{55d}) gives
+   (2^{55O}<3^{14O}(M+1)^{55}), so the recorded coefficient and rational
+   brackets are correct. Similarly, (2^d>3^O) forces
+   (2^O<M+1), and L578(a) gives the clearance cap. These conclusions require
+   (O>0) before division by (O). Separately, printing a computed value is
+   not a check of that value; the hardcoded status and unconditional return
+leave every aggregate clause ungated.
+
+## FREEZONE (d) Strongest attack
+
+The decisive mathematical/API counterexample uses an ordinary depth-demand
+region, not a pathological callback:
+
+\[
+M=2^{2000}-1,qquad P(O,d)\iff d\ge O.
+\]
+
+This (P) is upward-closed in (d). A demanded depth exists under the
+free-zone ceiling exactly when its least candidate (d=O) does, namely when
+
+\[
+2^{2O}\le3^O2^{2000}.
+\]
+
+The independent oracle binary-searches this monotone inequality on
+([0,6000]), whose upper endpoint is certified infeasible by
+(64^{2000}>54^{2000}). It finds (O=4818) feasible and (O=4819)
+infeasible. The frozen `free_zone_window` returns 3000 because that is its
+default loop cap. Thus the page's exact-decision-procedure claim and its
+fail-loud requirement are false. With (M=2^{1000}-1), the true window is
+2409 and the two routes agree; that control makes the refutation leg exit 1.
+
+An independent audit-surface attack also lands. Five full frozen-source mutants
+change, respectively, the 600,000 counter, a ladder-window entry, a reported
+rational bracket, the late conductor count, and the closing status. Every
+mutant exits 0. The first four still report `PASS`; the fifth writes `FAIL` and
+still exits 0. Mutating an asserted integer certificate makes the child exit 1,
+so the attack is not merely observing an inert test wrapper.
+
+The advertised inventory is also wrong. Frozen `verify_rows` increments
+`lock_checks` whenever (x) is odd. An independent transition test on the same
+1500 seeds and 200 steps counts 149,941 odd points but only 134,021 starts of
+maximal odd runs. Thus the printed integer is reproducible while both pages'
+description of it as “149,941 anchors” is false. The all-odd control deliberately
+uses the author's classification, recovers 149,941, and makes the refutation
+leg exit 1.
+
+One narrower reproducibility attack also lands: the code-local Usage line names
+`free_zone_test.py`, absent from the three-file archive. Invoking the page's
+separate `evidence/main.py` path works, so this finding is confined to the
+driver's own docstring rather than overstated as failure of the page rerun.
+
+The second statement-level counterexample is the page's own tightness input:
+at (M=1,r=0), (d_0=1) and (O_0=0). The integer ceiling is valid, but the
+later claim that (L3-d_r/O_r\ge1-\log_2(M+1)/O_r) holds “at every anchor”
+has two divisions by zero. Restricting that consequence to (O_r>0) repairs
+this local boundary but not the other findings.
+
+The attacks that did not land delimit the verdict. The frozen author run exited
+0 and printed 600,000 and 149,941 under its actual counter labels, all twenty table
+integers, the two rational endpoints, equality at `(1,0,0,1)`, zero late
+conductor hits, and `PASS`. A structurally disjoint route—downward odd-count
+search from exact no-hit bounds plus binary search for the least demanded
+depth—reproduced every table entry and both huge power comparisons. A separate
+transition-based orbit walker reproduced the finite-seed census: 73 small-range
+hits with max (O=8), max time 14; 123 large-range hits on 123 seeds with max
+(O=10\le11), at most one each; and zero conductor hits. Those census facts
+are true but absent from the author checker.
+
+The standing saturation family was included. Over 512 steps for each of
+(2^N-1,2^N-3,2^N-5), (N=96,128), the independent leg made 6,144 two-clock
+checks and 667 anchor checks, all passing; (2^N-1) attained first-anchor
+equality. Replacing (M+1) by (M) fails at that boundary and exits 1.
+
+The preserved harness is
+`.fractal/main.collatz.g1.verify_reach_wave/harness/FREEZONE/`. Its README
+freshly extracts the pin, states the integer/Fraction-only discipline, gives
+exact commands for the author rerun and every independent leg, and names every
+failing input. Captured outputs are under `harness/FREEZONE/out/`.
+
+## FREEZONE (e) Dependencies
+
+The verdict-time command was `git show main.collatz.g1:math/lemmas.md`; the
+filing read used parent tip
+`c2693449b58b9efa2416ae4c698240e7d786e93f`. The pinned and live bytes of all
+six named citation STATEMENT PAGES (`_index.md`) are identical, and none has
+a stale mark; over the six card directories whole, the sole pin-to-tip delta
+is six lines of live-added assert-hardening in
+`math/g1_tower/L600_post_tape_universality/evidence/extended_post_tape2.py`,
+which touches no cited text and no tier column.
+
+- **L308(TL3)(a) is load-bearing for the elapsed-clock face.** Its live row
+  reads `proved|1`, and its shortcut-(T) conventions and exact display
+  ((x_k+1)2^{2k-O_k}\le(x_0+1)3^k) match the lead exactly.
+- **L521's LOCK is load-bearing for the free-zone theorem as cited.** Its live
+  row reads `proved|1` and states (2^{v(x)}\mid x+1), hence
+  (2^{v(x)}\le x+1), under the same (v_2(x+1)) convention. This is also
+  independently definitional once (d_r=v_2(x_r+1)) is fixed.
+- **L578(a) is load-bearing for the clearance consequence.** Its live row
+  reads `proved|1` and says exactly (Q_r\le5d_r) at a pd anchor, with no
+  divergence hypothesis. L577's live row also reads `proved|1`; its H1
+  definition is the tending form used by the lead, not a merely-unbounded
+  substitute.
+- **L328 supports only the named effective-measure example.** Its live row
+  reads `proved|1` and carries the stated strict two-sided bound. The core
+  free-zone theorem does not consume it, but the sentence naming that example
+  has qualifying support.
+- **L600 is scope taxonomy, not a premise.** Its live row reads `proved|0`, but
+  the lead invokes route-(ii) only to label its seed-bitlength dependence; no
+  theorem step consumes post-tape universality. The reference therefore does
+  not fail part (e).
+- **`lift_bit_law_of_record` and `surplus_demand_law` are scope-only lead
+  references.** The first identifies the complementary word-side firing
+  region; the second is cited for an already-recorded self-audit analogy.
+  Neither is used to derive a displayed inequality. Reading either as a premise
+  would create an unnecessary dependency, but the proof as filed does not.
+
+Part (e) therefore passes under the lead's actual proof graph. The row fails on
+its own executable, consequence, and evidence claims, not on a load-bearing
+ledger edge.
+
+## FREEZONE Verdict
+
+**refuted-as-stated.** The advertised exact subsumption procedure silently
+returns a 3000-cap artifact when the true finite window is 4818; every
+advertised aggregate result can be mutated without a red exit; the two filed
+census clauses are absent from the sole checker; 149,941 is an odd-point count,
+not the advertised anchor count; the driver-local Usage filename is absent;
+and the “at every anchor” ratio is undefined
+at the page's own equality anchor. The elementary free-zone
+inequalities, table values, rational certificates, clearance cap, and finite
+census facts survived independent exact reproduction, but they do not repair
+the whole pinned lead.
+
 ## Batch ordering
 
 Binding order is L602CARD, L603CARD, FREEZONE, CARRYSTRIP, WELDLOT. L602CARD was
-adjudicated first and L603CARD second; both are refuted-as-stated. L603 treats
-L602 only as contextual identification, while any broader load-bearing reading
-would fail on the earlier verdict; there is no citation cycle. The remaining
-three rows are deliberately untouched in this pass.
+adjudicated first, L603CARD second, and FREEZONE third; all three are
+refuted-as-stated. L603 treats L602 only as contextual identification, while
+any broader load-bearing reading would fail on the earlier verdict; FREEZONE
+has no batch-internal premise, so there is no citation cycle. CARRYSTRIP and
+WELDLOT remain deliberately untouched in this pass.

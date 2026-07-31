@@ -188,3 +188,110 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 (run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)
+
+***
+
+## Entry
+
+Model stamp: Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+Timestamp: Fri Jul 31 22:13:43 UTC 2026
+Label: 124.2
+Central product: `REPORT.md` FREEZONE row (verdict refuted-as-stated on the
+capped window procedure, ungated result families, missing census coverage,
+odd-point/anchor inventory, usage path, and the zero odd-clock consequence
+boundary) + preserved harness `harness/FREEZONE/` — the detached EXECUTE
+seat's cold work.
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+from artifacts and fresh re-runs in `tmp/audit/freezone_124_2/`, printed
+output read:
+
+- Contract check clause-by-clause: all six `## FREEZONE …` anchors present
+  exactly once, in order, between the L603CARD block and `## Batch
+  ordering`; (b) carries the 16 canonical/named items with labels matching
+  `wiki/nodes/verify.md` verbatim plus both pointed-elsewhere disciplines
+  and the generalize-the-catch paragraph; verdict word spelled in full;
+  Header/Independence updated with the third subject, third harness, the
+  fresh path-scoped archive fact, and all six FREEZONE UUIDs.
+- Source-level confirmation of every code fact the verdict rides, read at
+  AUDIT from a fresh `git archive` of the pin (main.py SHA-256
+  `968cc128…2559f`): `o_cap: int = 3000` default with no infinity result
+  and no cap-exhaustion raise (`free_zone_window`, lines 91–107); hardcoded
+  `"status": "PASS"` (line 228) and unconditional `return 0` (line 236);
+  `lock_checks` incremented at every odd point (lines 73–76) while both
+  pinned pages label the count "anchors"; `main()` calls only
+  `verify_rows(1500,200)`, `ladder_table`, `closed_form_checks()`,
+  `attainability(4000,200)` — neither filed census range exists in the
+  checker; docstring `Usage: python3 free_zone_test.py` names a file absent
+  from the three-file archive.
+- Independent AUDIT-authored derivations (not the harness's code): exact
+  integer boundary check `2^7636 <= 3^4818` TRUE and `2^7638 <= 3^4819`
+  FALSE, fixing the true window at 4818 for `P: d>=O`, `M=2^2000-1`; an
+  independent parity-transition recount of the 1500-by-200 box giving
+  149,941 odd points and 134,021 anchors. Both agree with the report.
+- Fresh re-runs, exit codes captured directly (an earlier piped attempt
+  swallowed exit codes and was discarded and re-run unpiped):
+  author `main.py` fresh from frozen bytes → exit 0, 10s, printed 600,000 /
+  149,941 / all twenty window integers / brackets `275000/164057`,
+  `2750000/1640521` / equality at `(1,0,0,1)` / zero late conductor hits /
+  `PASS`. `window_cap_counterexample.py` → author answer 3000, true window
+  4818, `REFUTED=True` exit 0; `--bits 1000` control → 2409 both routes,
+  exit 1. Mutation battery fresh → five advertised-result mutants all
+  EXIT=0 (four print PASS; `closing_status_fail` prints FAIL and still
+  exits 0), planted-assertion control EXIT=1. `anchor_count_scope.py` →
+  exit 0; all-odd control exit 1. `zero_odd_clock_boundary.py` → exit 0;
+  `--odd-count 1` control exit 1. `usage_path_audit.py` → exit 0;
+  `--filename main.py` control exit 1. `scope_audit.py` → exit 0 with all
+  expectations true; `--require-advertised-gate` control exit 1.
+  `disjoint_reproduction.py` → all twenty table integers match, brackets
+  exact, 6,144 saturation checks + 667 anchor checks (N=96,128 skeletons),
+  exit 0; `--rhs-minus-one-control` exit 1. `independent_census.py` → 73
+  small-range hits (max O=8, max time 14), 123 large-range hits on 123
+  seeds (max O=10, max one per seed), zero conductor hits, exit 0; all-odd
+  control exit 1. No leg is decoration; every failing input named and
+  exercised.
+- (e) re-read at AUDIT: parent tip `c2693449…` (same as the report's filing
+  read); L308/L328/L521/L577/L578 `proved|1`, L600 `proved|0`, standing
+  columns empty. The load-bearing/scope-only split is sound: the theorem
+  consumes the in-page ceiling lemma, the LOCK (definitional plus L521 as
+  cited at L578(a)), and L308(TL3)(a); L600/lift-bit/surplus-demand are
+  taxonomy. All six statement pages byte-identical pin-vs-live.
+- Radio trail verified from `fractal radio sent` metadata: 4EDD0B84 (p10,
+  capped window), 727936C6 (p10, ungated results), 62607109 (p10,
+  anchor-count scope), 86B52039 (p9, census coverage), 5E3DFFFA (p9, zero
+  odd-clock boundary), 16736927 (p9, usage path) — all outbound; inbox
+  remains 0 total, subscriptions empty.
+- RECORD.md stamped `124.2`, preflight accepted, closed with
+  delivered-vs-open; remaining rows restated (CARRYSTRIP, WELDLOT; spares
+  after). Aborted zsh wrappers (`status`, `path` variables) were discarded
+  and re-run — protocol-correct, booked in the record.
+
+**Label correction (defect + correction, this seat's pen):** the report's
+(e) sentence and the record's dependency paragraph claimed "the pinned and
+live bytes of all six named citation cards are identical." AUDIT's
+`git diff` of the pin against the parent tip over the six card DIRECTORIES
+shows one delta: `L600_post_tape_universality/evidence/extended_post_tape2.py`
+gains 6 lines of assert-hardening at the live tip. What EXECUTE actually
+compared (its `tmp/execute/deps/*.pin.md`/`*.live.md` captures) are the six
+STATEMENT PAGES, which are byte-identical. The sentence overstated the
+compared surface; corrected in `REPORT.md` and `RECORD.md` to name the
+statement-page identity and the L600 evidence-script delta explicitly. The
+delta touches no cited text and no tier column; the (e) adjudication and
+the row verdict are unaffected.
+
+SURVIVED means "not refuted by this pass", never "verified" — grading is
+the commissioning parent's.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+hash — the corpus surface outside the node tree carries no diff and no
+untracked file, as required; the report/harness live under the node tree,
+outside this hash by design). Exact command run:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)

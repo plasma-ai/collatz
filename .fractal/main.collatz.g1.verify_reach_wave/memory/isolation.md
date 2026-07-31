@@ -30,9 +30,10 @@ never recollection. Re-run each PREPARE and compare literal hashes.
    `git cat-file -e 954d33f7f03e144c53c212891828b36ecd614985` → exit 0.
    Artifact extracted from committed bytes via
    `git archive 954d33f7f03e144c53c212891828b36ecd614985 <docket paths> | tar -x`
-   into `$NODE_DIR/tmp/pin/` (52 files: L602/L603 cards + evidence, the five
+   into `$NODE_DIR/tmp/pin/` (79 files: L602/L603 cards + evidence, all six
    L527 lead dirs incl. the rows-1-2 fidelity source `theta_reach_boundary`,
-   and `math/lemmas.md` at the pin). Never read from any working tree.
+   and `math/lemmas.md` at the pin; the count grows as later rows' paths are
+   extracted from the same pin). Never read from any working tree.
 4. **Subscription table EMPTY.** `fractal radio subs` initially showed two
    auto-wired subscriptions (sub_id 365 outbox, 366 public, both to
    `main.collatz.g1`); both removed via `fractal radio unsub` before any feed
