@@ -200,7 +200,6 @@ closed-form sign/beta/phase transport at every rung; and the 19-check
 evidence leg `evidence/main.py` as filed.
 
 ## Role, method, and write surface
-## Role, method, and write surface
 
 - The audit checklist you hunt is `wiki/nodes/verify.md`, section "Audit
   checklist — the canonical failure modes" — every bulleted mode and every
