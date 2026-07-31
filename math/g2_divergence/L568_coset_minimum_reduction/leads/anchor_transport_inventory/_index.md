@@ -198,7 +198,14 @@ grow to the size of the coset -- the same degeneration); a statement serving
 Zone I only (sound, but that zone is already covered unconditionally); and a
 **non-lift selection functional** deciding which anchors are licensed, which
 this lemma does not touch and which is the concrete place a route-B successor
-should look.
+should look.  Read beside
+[[g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/_index|full_class_inventory_no_go]],
+the class-side no-go on this ladder (full-class inventory killed, the
+lattice-born-subclass rescue posed with its cover-pricing obligation):
+complementary shapes, never duplicates — that route shrinks the class, this
+item prices the lift budget, and
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/_index|endpoint_height_reach]]
+prices the fourth hatch in the height coordinate.
 
 **Lens.**  Completion pair `R x Z_2` with `Z_3` entering through the two-prime
 cap; the transfer identity is L568's zero-run/coset dictionary at its live
