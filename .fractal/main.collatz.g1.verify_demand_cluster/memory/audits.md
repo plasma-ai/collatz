@@ -9,7 +9,90 @@ updated: 2026-07-31T04:06:24Z
 
 # audits
 
-## Claude (Fable 5) — 2026-07-31T04:06:24Z — 81.1
+## Claude (Fable 5) — 2026-07-31T05:28:54Z — 81.2
+
+**Central product:** the wave-2 completion of the verdict-bearing report
+`report/report.md` (rows FIDELITY refutation-failed; THMACD
+refuted-as-stated; spares S1-UNDERCUT refutation-failed, S2-L614,
+S3-POSTTAPE, S4-CLEARWALL, S5-WELDESCAPE refuted-as-stated) with the
+extended harness (`harness/leg_fidelity_transcription.py`,
+`leg_thmacd.py`, `leg_s1..s5`), 33 preserved author-rerun outputs, the
+findings/correction radios, and the report-ready radio `C877F812`.
+
+**Verdict: REFUTED** — one count sentence in the tracked report is
+contradicted by the rerun; everything else survived.
+
+The defect, precisely: report.md, THMACD (c) item 4, says the disjoint
+leg "exhausted all 1,275 nonempty unions of r=4 cylinders at N=8". The
+leg's own enumeration (masks over 8 distinct odd 4-prefixes at N=8)
+exhausts all 2^8 − 1 = 255 nonempty unions, checking each at the five
+values K = 0..4; 1,275 = 255 × 5 is the number of union×K CHECKS (the
+leg prints `exhaustive_union_checks=1275` correctly). There are not
+1,275 nonempty unions; the numeral is attached to the wrong noun. The
+exhaustion claim itself is true and the coverage is as stated elsewhere.
+No verdict, attack, or dependency reading is affected.
+
+What survived my attacks, from fresh artifacts (scratch `tmp/audit/`):
+
+- Contract check clause by clause: all 11 rows carry the exact six-part
+  skeleton in binding order; 176 checklist items (16 per row) quoting the
+  pinned canon verbatim with n/a filed as verdicts; Header and
+  Independence updated with the 81.2 boundary facts matching command
+  output; Batch ordering names every spare's disposition; verdict words
+  in full; zero occurrences of the word "tier" anywhere in the report.
+- Fresh pin re-extraction (`git archive 879fe71b…` into `tmp/audit/pin`)
+  confirms every attacked display: the THMACD page's "Conditioned on ANY
+  event" (line 91) with no positive-probability fence anywhere on the
+  page; the unqualified "≤ 5% relative deviation" summary (line 140);
+  R_N defined through "the dictionary residue (L600)" (line 87); the
+  collision page's every-K CAP formula appearing once in withdrawn
+  grammar (lines 249–250), the labeled h_1 ≥ 1 relaxation (line 261),
+  the B1-only partition sentences (lines 228–233), and the W★/D∈Π
+  subsumption scope (lines 67–69).
+- Load-bearing evidence re-run fresh by me:
+  `timeout 1500 python3 harness/run_all.py` printed `LEGS=11 FAILURES=0`
+  (full stdout `tmp/audit/run_all_audit_81_2.out`), each leg printing its
+  named failing inputs — no decoration legs; leg_thmacd reproduced the
+  empty-event counterexample, the exact 33303/76777 > 1/20 G2@V=5
+  deviation, the D=1 corner necessity, and the 9 boundary-family
+  controls at exponents 24/32/40.
+- Author-rerun outputs verified: `atom_correlation.out` contains exactly
+  the cited 0.4207/0.4338/2.1553 deviations; `thmA_exact.out` ends
+  "THEOREM A: exhaustively verified at N=16."; all five collision
+  drivers and all three fence drivers end with their cited CHECKS/
+  ALL LEGS GREEN lines.
+- Live parent-ledger re-read at audit time: L577/L578 proved|1,
+  L600/L601 proved|0, L260 proved|2 — matching every (e) section; the
+  81.2 THMACD read is appended in `harness/live_dependency_snapshot.txt`.
+- Radio ledger verified: `fractal radio sent` shows 5635BC27 (p10 THMACD),
+  0D5F2251/B8D04648/D4A9E948/F760C756 (p8 spare findings),
+  F0B17E7C/E9D532EB (p8 corrections), C877F812 (p7 report-ready, all six
+  core verdicts in the subject, spare dispositions in the body) — every
+  UUID the report names exists with matching subject and priority.
+
+**Correction extension (same pass):** the defective sentence in
+`report/report.md` THMACD (c) item 4 now reads "exhausted all 255
+nonempty unions of r=4 cylinders at N=8 (1,275 union-by-K checks, five
+K values per union)" — corrected to what the leg's enumeration and
+printed `exhaustive_union_checks=1275` support. Sole tracked-text
+correction of this pass; no verdict, attack sentence, or radio needed
+correction (the sent radios never carried the miscount). The same
+conflation in `tmp/execute/RECORD.md` is untracked scratch and left
+as-is. Nothing else was repaired, extended, or finished by this seat.
+
+**Fingerprint (last, after all writes):**
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-stream hash: the
+whole 81.2 product lives under the excluded node tree, so the token
+certifies the corpus surface (tracked diff plus untracked project
+files, memory and node tree excluded) is empty. Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_demand_cluster/.fractal/main.collatz.g1.verify_demand_cluster/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
 
 **Central product:** the wave-1 verdict-bearing report
 `report/report.md` (rows C0CHAIN, PROPW, PSILOCK, THMQ, each filed

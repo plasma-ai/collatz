@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run all four independent wave-1 verifier legs."""
+"""Run every independent demand-cluster verifier leg."""
 
 from __future__ import annotations
 
@@ -10,18 +10,29 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 LEGS = (
-    "leg_c0chain.py",
-    "leg_propw.py",
-    "leg_psilock.py",
-    "leg_thmq.py",
+    ("leg_c0chain.py", False),
+    ("leg_propw.py", False),
+    ("leg_psilock.py", False),
+    ("leg_thmq.py", False),
+    ("leg_fidelity_transcription.py", True),
+    ("leg_thmacd.py", True),
+    ("leg_s1_undercut.py", True),
+    ("leg_s2_l614.py", True),
+    ("leg_s3_posttape.py", True),
+    ("leg_s4_clearwall.py", True),
+    ("leg_s5_propdelta.py", True),
 )
 
 
 def main() -> int:
     failures = 0
-    for leg in LEGS:
+    root = Path.cwd().resolve()
+    for leg, needs_root in LEGS:
         print(f"=== {leg} ===", flush=True)
-        completed = subprocess.run([sys.executable, str(HERE / leg)], check=False)
+        command = [sys.executable, str(HERE / leg)]
+        if needs_root:
+            command.extend(("--root", str(root)))
+        completed = subprocess.run(command, check=False)
         if completed.returncode:
             failures += 1
             print(f"LEG_FAILURE {leg} returncode={completed.returncode}", flush=True)

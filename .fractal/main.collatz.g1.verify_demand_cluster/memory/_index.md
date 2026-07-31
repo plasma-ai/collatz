@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-31T03:00:13Z
-updated: 2026-07-31T04:07:02Z
+updated: 2026-07-31T05:19:00Z
 ---
 
 # memory
@@ -13,6 +13,6 @@ updated: 2026-07-31T04:07:02Z
 
 [[isolation|isolation]]: Isolation-check record across iterations — merge-base, pin, blind status, subscriptions; the report's independence section reads from here.
 
-[[state|state]]: Current verification state — wave-1 verdicts, preserved attack legs, and the binding wave-2 queue.
+[[state|state]]: Final verification state — six-row docket and all five spares discharged, with preserved attacks and radio UUIDs.
 
 ***

@@ -1,0 +1,37 @@
+========================================================================
+PART A: Mersenne Corollary-C family, full no-hijack certification
+  q=1183 (s=0): log2(z+1)~3750, closure lag=4353, closure/log2z=1.16
+    A scores (rel target = B_A2): [8, 0, -8]; hijacks vs A_2: 0; best late (lag, B - B_A2): (7, -36)
+  q=5279 (s=1): log2(z+1)~16734, closure lag=19119, closure/log2z=1.14
+    A scores (rel target = B_A2): [8, 0, -8]; hijacks vs A_2: 0; best late (lag, B - B_A2): (0, -10)
+  q=9375 (s=2): log2(z+1)~29718, closure lag=34091, closure/log2z=1.15
+    A scores (rel target = B_A2): [8, 0, -8]; hijacks vs A_2: 0; best late (lag, B - B_A2): (1, -12)
+========================================================================
+PART B: exact affine bijection s -> z_s mod 2^t (t=16) on q=1183+4096s
+  bijection: 65536 distinct residues out of 65536  -> EXACT
+PART C: in-zone hijack census (events [(0, 9), (1, 10), (2, 10), (3, 11), (4, 12)]):
+  family count = 216, direct residue count = 216  (equal iff bijection); fraction = 0.003296 ~ 2^-D-ish bound 1.4*2^-9=0.002734
+========================================================================
+PART D: dictionary family - conditional deficit for designed suffixes
+  N0=20, J=14: seeds=524288, mean count=32.00, empirical var=388.09 (Poisson => ~mean)
+    (1^3 0)^3 0^2 (V=1 window + descent 2): count=17  (z=-0.76)
+    (1^6 0)^2           (deep double): count=81  (z=+2.49)
+    1^13 0              (max single run): count=36  (z=+0.20)
+    (1 0)^7             (shallow): count=143  (z=+5.63)
+    0^14                (pure descent): count=43  (z=+0.56)
+    (1^4 0)^2 0^4       (window+descent): count=27  (z=-0.25)
+    zero-count buckets: 0 of 16384 (Poisson predicts 0)
+  D-2: realizers of (1^3 0)^3 at clock N0=20; are they k>=2 witnesses at V=1?
+    realizers: 133; with >=2 post-tape compliant pd anchors at V=1: 11
+    sample (n, post-tape compliant count): [(13185, 0), (25697, 0), (25705, 0), (39557, 0), (39559, 0), (39563, 0), (64815, 0), (77089, 0)]
+========================================================================
+PART E: measured witnesses through the closure lens
+  n=655961 (bits=20, V=10): compliant prefix len=3, post-tape=2
+    compliant rows (clock, depth, Q, post?): [(7, 7, 21, False), (20, 11, 11, True), (33, 5, 19, True)]
+    letters from clock 33: 11111011111110000100001000100100001011001111000001
+  n=7429887 (bits=23, V=12): compliant prefix len=5, post-tape=2
+    compliant rows (clock, depth, Q, post?): [(0, 8, 13, False), (9, 5, 14, False), (16, 6, 18, False), (28, 10, 13, True), (39, 5, 14, True)]
+    letters from clock 39: 11111001111110100101011001010001100000101011001010
+  n=1853211 (bits=21, V=1): compliant prefix len=14, post-tape=13
+    compliant rows (clock, depth, Q, post?): [(3, 12, 14, False), (23, 10, 5, True), (35, 3, 4, True), (39, 2, 3, True), (47, 5, 6, True), (61, 8, 14, True), (71, 6, 2, True), (82, 4, 10, True), (87, 4, 6, True), (94, 4, 6, True), (101, 4, 5, True), (110, 5, 7, True), (116, 3, 8, True), (121, 4, 3, True)]
+    letters from clock 121: 11110101001111100000111001010011111110000100001000

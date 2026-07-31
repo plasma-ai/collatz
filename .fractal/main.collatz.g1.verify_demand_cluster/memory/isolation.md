@@ -4,7 +4,7 @@ desc: Isolation-check record across iterations — merge-base, pin, blind status
 tags: []
 sources: []
 created: 2026-07-31T03:11:25Z
-updated: 2026-07-31T03:11:25Z
+updated: 2026-07-31T05:17:38Z
 ---
 
 # isolation
@@ -42,5 +42,23 @@ independence section carries them.
   (inbox 0 total, no `feed`/`read --feed` invocation preceded the check).
   Both removed via `fractal radio unsub --node=main.collatz.g1`
   ("Removed 2 subscriptions."); table re-listed EMPTY.
+
+## Iteration 81.2 (PREPARE, 2026-07-31T04:11Z)
+
+- Seed integrity: `grep -rn '{{' .fractal/.../steps/` printed nothing
+  (exit 1) — no unfilled slots.
+- Committed-clean: `git status` → "nothing to commit, working tree clean";
+  `git rev-parse -q --verify MERGE_HEAD` exit 1 (no merge in progress); no
+  conflict markers.
+- No merge commits: `git log --merges main.collatz.g1..HEAD` printed nothing.
+- Merge-base re-run: `b40581bb2e675df61fb426d9d386d31a85b0c12b` — MATCHES the
+  81.1 invariant reference. Base unmoved.
+- Pin resolves: `git cat-file -e 879fe71b...` exit 0.
+- Inbox: `fractal radio messages` — 0 unread, 0 total. No arrival UUIDs to
+  log; no KILL/STOP. Seal holds.
+- Subscriptions: `fractal radio subs` — table EMPTY (header row only).
+- Final verdict-filing recheck: `fractal radio subs --json` printed `[]`;
+  `fractal radio messages --json` printed `0 unread (0 total)` and `[]`.
+  No inbox-arrival UUID exists.
 
 ***

@@ -61,4 +61,65 @@ PASS the final 3.05 coefficient is independently safe after repair -- {'exact_co
 PASS wrong 0.7K^2 census bound is rejected -- {'failing_input': 'K=64, replace 25 by 0.7', 'p(64)': 2988, '0.7K^2_num_over_10': 28672}
 PASS standing boundary controls are rejected as substitutions for the witness -- {'rows': [{'seed': '2^12-1', 'differs_from_greedy': True}, {'seed': '2^12-3', 'differs_from_greedy': True}, {'seed': '2^12-5', 'differs_from_greedy': True}, {'seed': '2^16-1', 'differs_from_greedy': True}, {'seed': '2^16-3', 'differs_from_greedy': True}, {'seed': '2^16-5', 'differs_from_greedy': True}], 'failing_input': 'replace the greedy witness by the 2^16-3 orbit word'}
 CHECKS=13 FAILURES=0
-LEGS=4 FAILURES=0
+=== leg_fidelity_transcription.py ===
+PASS carrier scope is exactly W-star plus D-in-Pi
+PASS withdrawn every-K CAP occurs only as a withdrawal
+PASS corrected firing window and h1 relaxation are exact
+PASS B1 alone is a partition; named cells explicitly overlap
+PASS tier-0 candidate conditionality is explicit
+PASS MUTATION scope broadened to M-plus
+PASS MUTATION withdrawal changed to a live CAP assertion
+PASS MUTATION sharp lower endpoint deleted
+PASS MUTATION overlapping cells changed into a partition
+PASS MUTATION candidate conditionality deleted
+FAILING_INPUTS: broaden carrier to all M+; change 'withdrawn' to 'holds'; delete log2(M*h1-1); call named cells a partition; delete tier-0 conditionality
+CHECKS=5 MUTATIONS=5 FAILURES=0
+=== leg_thmacd.py ===
+PASS algebraic carry enumeration: levels 4..15 contain exactly 32760 odd words; every cylinder is an AP
+PASS positive-event conditional law: cylinder_checks=65508 exhaustive_union_checks=1275
+FILED_COUNTEREXAMPLE empty first-r event: probability-zero conditioning makes P(Delta>=K | event) undefined; the page says ANY event and carries no positive-probability fence
+PASS rigidity collapse by set equality: checks=72
+PASS staircase rational identity/capacity for D>=2: identities=55 capacities=2816
+PASS repaired D=1 corner is necessary: word (10)^m is the positive 1<->2 cycle and Delta=2m-1
+PASS standing boundary controls: 9 cases at exponents 24,32,40 for offsets 1,3,5
+PASS wrong-sign mutation is rejected by realization; first failing skeleton=2^24-1
+FILED_COUNTEREXAMPLE atom summary: exact G2@V=5 maximum relative deviation=33303/76777 at beta=12, which is >1/20
+FAILING_INPUTS: empty conditioning event; wrong dictionary sign on 2^24-1; delete D>=2 at D=1,m=2; replace 2^-K by 2^(-K-1); assert <=5% for G2@V=5
+CHECKS=8 EXPECTED_FILED_DEFECTS=2 FAILURES=0
+=== leg_s1_undercut.py ===
+PASS pinned L332/L334/L336 convention transcription
+PASS exact delta_13 certificate: 40^24=281474976710656000000000000000000000000 < 13^24*2^39=298407879296195459704416306334760173568
+PASS ceiling/slack/saturation algebra: checks=10400 saturated=320
+PASS standing boundary controls: checks=9; wrong-sign first failure=2^24-1
+FAILING_INPUTS: delta_13->beta at x=13,J=1; x>=13->x>=12; delete K>=p+h-1; revive EARLY; delete Q>0; wrong carry sign on 2^24-1
+CHECKS=4 MUTATIONS=6 FAILURES=0
+=== leg_s2_l614.py ===
+PASS symbolic rays: linear_hops=95 variant_hops=23
+PROOF_GAP finite/global quantifier splice: clause (e) proves forall W forall M exists n realizing W blocks, but the corollary uses the global DIV* and H1 of w on that n
+WITNESS finite realizer leaves w at next letter: prefix_length=26 seed>1000000000000000000000000000000 is 1000000000000000000000109201647; target_next=1
+The page itself records that integrality of nu(w), exactly the missing single full positive-integer realization, is open
+PASS standing boundary controls=9; wrong-sign first failure=2^24-1
+FAILING_INPUTS: exchange forall-W/exists-n to exists-n/forall-W; linear d0=3; variant d0=17; wrong carry sign on 2^24-1
+CHECKS=4 EXPECTED_PROOF_GAPS=1 FAILURES=0
+=== leg_s3_posttape.py ===
+PASS Lemma S via exponent-bit lifting: checks=4481
+PASS Theorem W modular members: [(3, 15), (3, 15), (4, 7), (6, 23), (9, 87), (14, 16983), (19, 918103), (36, 34387395159)]
+PASS q=1183 compressed-anchor witness: anchors_traversed=4779 rows=[(2369, 3, True, 7), (2373, 3, True, 7), (2377, 3, True, 0)]
+PASS standing boundary controls=9; wrong-sign first failure=2^24-1
+FAILING_INPUTS: floor((V+7)/3) at V=4; even q=2; delete no-hijack condition; wrong carry sign on 2^24-1
+CHECKS=4 MUTATIONS=4 FAILURES=0
+=== leg_s4_clearwall.py ===
+PASS Lemma 1 reverse census: checks=3334 table={1: [2, 4], 5: [3, 5], 7: [4, 6], 2: [3, 7], 4: [2, 6], 8: [5, 7]}
+PASS Lemma 2 smallest-exponent transplants: checks=10
+PASS symbolic wall schedule/gauge: checks=252 minimum_gain=195/32
+PASS brute-force bank completion: E=8828 m0_bits=8821 m1_bits=8822
+PASS standing boundary controls=9; wrong-sign first failure=2^24-1
+FAILING_INPUTS: d0=2 for strict score decrease; delete block-support; use cheap completion as post-tape; reverse carry sign on 2^24-1
+CHECKS=5 MUTATIONS=4 FAILURES=0
+=== leg_s5_propdelta.py ===
+PASS reverse-direction bijection: levels=18 tail_equalities=171
+PASS last-letter conditioning reconciliation: checks=40 deviations=25
+PASS standing boundary controls=9; wrong-sign first failure=2^24-1
+FAILING_INPUTS: extend K through N at N=8; include even residues; claim a conditional grammar law; reverse carry sign on 2^24-1
+CHECKS=3 MUTATIONS=4 FAILURES=0
+LEGS=11 FAILURES=0
