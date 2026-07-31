@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T12:32:45Z
+updated: 2026-07-31T14:31:18Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -94,6 +94,15 @@ conductor-growth candidate supplies the repaired coefficient bound.
 Scope bar: the mechanism reaches initial-anchor windows only — at
 translated anchors its conclusion is false — and the orbit
 inventory remains open.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/event_stream_reload_floor/_index|event_stream_reload_floor/]]: The RC-floor face of the event-stream law, the corrected
+reload-frequency pose: DIV* plus finite support forces the
+deposit stream's rigid digits to produce cofinal deep agreements
+(L528TapeForm read as an event floor), in the event dictionary
+shared with the cap face. The conductor-phase stream is not a
+third frontend: reload phases pull back to congruences on the pin
+DEFICIT, above the cylinder window. Any floor must respect the
+run-cluster overlap and quotient-reset dichotomy.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly

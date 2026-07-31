@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T13:33:49Z
+updated: 2026-07-31T14:31:18Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -257,6 +257,17 @@ floor question resolves at floor 2, above the 19/10 single-zero
 floor. Reopens only for bounded-gap multi-zero shapes, which are a
 different idea. Tier 0.
 
+[[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system/]]: A finite pass-density lower operator for guarded reverse Collatz
+trees, rooted at a residue class mod 3^k: the three-lift device
+keeps the ternary digit the single-integer rooting loses, the
+saturated D3/exit registers undercount the exact guarded forest
+(candidate proof), and exact rational Collatz-Wielandt certificates
+enclose every finite truncation -- global rho = 1 carried only by
+pass-free doubling components, every pass-carrying component
+subcritical at every tested cap, with the caps rising in R.  The
+exact obstruction to a uniform theorem: an R-to-infinity source of
+high exit-clearance register mass.  Tier 0 throughout.
+
 [[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/_index|h1_appearance_floor/]]: The H1 appearance-horizon height floor and the (H)-cap dichotomy floor.
 COROLLARY F'' (Proved, own chain): H1 alone -- pd depths to infinity --
 supplies the 1^K factor for every K, so log2 H*_w(R_w(K)+K) exceeds
@@ -495,11 +506,13 @@ not transport, and the standing empties -- the Erdos-ternary
 difficulty bar, the conjugacy inventory pinned to primaries, the
 Furstenberg times-2-times-3 category void on Z_2 with its exact
 reopening condition (confirmed unfilled), the wrong-completion
-genres, and the re-confirmed absence of any foreign clause-(ii)
-supplier.
+genres, the tape-form voids (Cobham type mismatch, spacetime CA
+rigidity, two-valuation logic, zero-set rigidity), the Siegel
+F_{2,3} frame dictionary with its refuted import direction, and the
+re-confirmed absence of any foreign clause-(ii) supplier.
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
-exact witnesses settle every threshold through 25; K-path turns a
+exact witnesses settle every threshold through 26; K-path turns a
 safe rooted reverse path below 2^h into two post-tape compliant pd
 anchors; K-count gives the exact binomial count needed to force such
 a path.  The exit-register, ternary-digit-loss, and one-sided
@@ -643,6 +656,21 @@ exclusion of the matrix-interpretation class is a foreign echo of the
 (ii)-failure ledger; the bridge obligation is presenting the residual
 cell as a rewriting restriction, which is likely not finitely
 presentable.
+
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary/]]: The q-ladder reach boundary (candidate proof; kills nothing): the
+named theta moves — block telescope, Mersenne split, residue
+regrouping, q-difference merge — reach exactly the eventually
+quasi-affine block schedules, at one modulus q = 3^A/2^(A+C); on
+that class BOTH cell-membership conditions are closed integer
+criteria in the slope data alone (DIV* iff 3^A > 2^(A+C); H1 iff
+the clearance slope sigma*(s) > 0 at every eventually-pd residue),
+and the VW hypothesis gamma < Gamma(ell,0) is exactly a
+DIVERGENCE-RATE CEILING rate < Gamma/(1-Gamma), i.e. a 1-density
+window log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width
+O(1/ell) hugging the sharp DIV* density floor. Two new
+seed-irrational families (ell=3 and ell=4, arbitrary positive
+intercepts) inhabit the cell, conditional on Vaananen-Wallisser
+1989. Records the exact currency of chain link 4.
 
 [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
 demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
