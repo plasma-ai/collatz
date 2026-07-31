@@ -44,6 +44,22 @@ Slot mechanics, binding on the commissioner:
   `agent: claude` / `model: claude-fable-5` / `effort: xhigh` in the other four.
   The node re-runs the brace grep at every PREPARE -- a backstop, never a
   substitute for this check.
+- Seed the node SHAPE with the seed text, in the same authoring pass, before
+  `fractal node start` (the four canonical-element drops of the 100K campaign
+  all lived here):
+  1. **Lockdown on the spawn line**: every steward (and every leaf) inits with
+     explicit `--max-depth 0 --max-children 0 --max-descendants 0` — unset shape
+     caps on a sealed node are an escape hatch, and config blanks were the
+     fleet's most-repeated seeding defect.
+  2. **Battery populated AT seeding**: copy `scripts/test.sh` byte-for-byte from
+     the spawner's last steward (or the profile battery); a stub battery
+     (`grep -q 'No-op by default' scripts/test.sh`) means the node's gates run
+     no checks — the seed is DEFECTIVE until replaced.
+  3. **Gate before start**: run the spawner's seed gate (term greps: sentinel
+     heading, masthead, Kafka clause, go opening, escalation term,
+     pre-adjudication term, search + process-diagnostics fences, seed-block
+     byte-compare) with exit 0 recorded in the MANAGE record. A start before a
+     clean gate is a canon breach.
 
 ## {{PREPARE_PROFILE}}
 
