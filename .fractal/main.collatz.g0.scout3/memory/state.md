@@ -1,0 +1,74 @@
+---
+name: state
+desc: |
+  Standing rules and current position for this scout node. PREPARE's
+  FIRST act every iteration is to read this file's standing rules,
+  BEFORE any git command beyond recording the PRE_MERGE hash.
+created: 2026-07-31T11:54:24Z
+updated: 2026-07-31T11:54:24Z
+---
+
+# state
+
+## Standing rules (PREPARE reads these first, every iteration)
+
+1. **Merge order**: (1) read this file's standing rules; (2) run
+   `fractal node list` and identify ACTIVE child branches — both BEFORE
+   any git command beyond recording `PRE_MERGE=$(git rev-parse HEAD)`.
+   An active child's branch is never merged. The merge sweep (parent
+   `main.collatz.g0` first, then finished children) begins only after
+   acts (1) and (2) are on the record.
+2. **Ledger conflicts**: `math/lemmas.md` is a generated view — take
+   upstream, regenerate; a scout-side ledger conflict is itself a defect
+   to record. Substantive conflicts outside the ledger: abort that
+   merge, radio the parent with paths named, proceed on stale upstream
+   with the escalation in memory and in `tmp/prepare_deltas.md`.
+3. **Dead stays dead** unless its recorded opt-in condition is met;
+   "rough version failed — refine" is a licensed re-entry; a graded lead
+   is never re-surveyed from scratch; ungraded leads from an earlier
+   iteration are debt REVIEW clears before new fan-out output lands.
+4. **Tier language**: everything this node files is tier 0 — leads
+   inform, never support. No claim-card edits, no door-status edits, no
+   `helm/` edits, no id minting (ids come from the parent's block by
+   radio).
+5. **SURVEY seat-holding (validated the hard way)**: a launched fan-out
+   dies the moment the orchestrator's assistant turn ends — the
+   background workflow is killed with the step session, before deep
+   agents write anything (they write reports at the END of their runs).
+   Monitor events / task notifications do NOT keep it alive:
+   end-turn-and-wait = killed fan-out, exactly as the workflow skill
+   states. HOLD THE SEAT: after launching, keep the same assistant turn
+   open with repeated cheap in-turn tool calls (shell reads of the
+   report dir and the run's `journal.jsonl`) until every report file is
+   on disk; only then verify and weave. Evidence of the failure mode:
+   run `wf_2a95d52a-865` — journal 5 `started` rows, zero cost rows,
+   `tmp/survey/` empty; killed agents billed ~$0. A killed fan-out is an
+   infrastructure event recorded as NOT-SURVEYED debt rows in
+   `leads.md`, never a survey verdict.
+
+## Position
+
+- Commission: G0 scout (third commission), parent/consumer
+  `main.collatz.g0`. Target front: L526 (no nontrivial T-cycles,
+  tier 2), the corner_window door's residue half.
+- Ground served: the relative_phase_wall (sixth corner_window
+  amendment) — phase-blind summaries at full modulus cannot decide the
+  corner containment; surviving demand is phase-sensitive at t = 0
+  (Fourier: arg f(xi), never |f(xi)|). NOTE: the wall page is pending in
+  the parent's uncommitted 2.15 working tree — not citable until it
+  merges; NODE.md carries its content as directive.
+- g1's named object: proved small-residue containment for the LINEAR
+  closure form at full modulus (`leads/linear_form_kernel/` = the
+  standing pose shape).
+- Two pre-filters gate every candidate before depth: carry_collapse
+  one-sided kill (S-degree <= 1; degree-<=2 closed whole by
+  degree_two_carry_forms) and the translation-invariance pre-kill.
+- Tranche: $300, $100/iter cap, ~$100–115 measured per width-5
+  iteration, $20 wind-down reserve => ~two fully priced survey
+  iterations. PLAN prices each iteration whole as go/no-go.
+
+## Carriers
+
+- `memory/leads.md` — the graded-lead ledger (legend inside).
+- `tmp/prepare_deltas.md` — the PREPARE->PLAN brief, stamped per
+  iteration; the only cross-step carrier.
