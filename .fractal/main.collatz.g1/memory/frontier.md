@@ -119,25 +119,39 @@ byte-identical across three seats plus a fresh REVIEW-seat range):
   the theta A/B conclusions; gap located at its (15)/(16)
   two-completion bridge; NO consumption before audit).
 
-**Fleet state (3.14, MANAGE pending):** docket #9 PRICED $150, spawns
-at MANAGE 3.14 (rows: L600 unlock; lift_bit_law_of_record;
-surplus_demand_law; theta R1/R2 + ramp Part A — CONFIRMED staying per
-root B1091408, first-cycle verdict radioed up when it lands, TWO
-survived cycles trigger the root's concentration escalation;
-band_return_seed_floors; spares). FREEZE from the COMMIT-3.14 spawn to
-the steward's grading, all five row homes: the L600 card,
-lift_bit_law_of_record, surplus_demand_law,
-tschakaloff_ramp_seed_irrationality, band_return_seed_floors. 3.14 wave (free zone, strip
-theorem, obstruction lead) stages for docket #10. Scout at sea on
-$725 (20.11 graded: mint-gate docket settled; 04_strip_residual 3rd
-budget death + 05_ak_retrieval = wave-1 slots next arm, scout's own
-recommendation). pivot_weld: V ≤ 27 frontier by exact witnesses; 72.3
-extension ask WITHDRAWN-PENDING (its CONVERGE's own correction:
-$185.63 remaining); cap-on-disk reconciliation ($450 grant vs $300
-read) = MANAGE. Id-block ask + armed-ledger flag (helm table $7,000
-vs live $9,000) ride MANAGE's radio. ATTACK pacing calibration: the
-seat spent $10.20 of a $60–75 line in 30.6 min of a 2h step — the
-narrow product is the calibration row, not a defect row.
+**Fleet state (3.15 PREPARE census; 3.14 MANAGE executed):** docket
+#9 steward `verify_unlock_wave` AT SEA (spawned at MANAGE 3.14; idle
+at census, $150 cap, zero commits — nothing to merge or judge yet).
+Rows: L600 unlock; lift_bit_law_of_record; surplus_demand_law; theta
+R1/R2 + ramp Part A — CONFIRMED staying per root B1091408, first-cycle
+verdict radioed up when it lands, TWO survived cycles trigger the
+root's concentration escalation; band_return_seed_floors; spares.
+FREEZE stands until the steward's grading, all five row homes: the
+L600 card, lift_bit_law_of_record, surplus_demand_law,
+tschakaloff_ramp_seed_irrationality, band_return_seed_floors. 3.14
+wave (free zone, strip theorem, obstruction lead) stages for docket
+#10. Scout ON TRACK at $146.11/$725 (93.1 = 7th tail redeployment,
+verify-only orders; 20.11 filings MERGED at 3.15 PREPARE — the
+perimeter route `routes/clearance_carry_digit_correlation` now
+coexists with my same-named lead, naming tangle to resolve at intake;
+vw_measure_dividend + afs wall-branch resolution on tree; LS-2021
+arXiv:2101.12747 commissioned-audit pose live, NO consumption before
+audit; 04_strip_residual 3rd budget death + 05_ak_retrieval = wave-1
+slots next arm, scout's own recommendation). pivot_weld ON TRACK at
+$187.88/$450 (72.3 salvage-and-file MERGED: rooted_growth_certificate
+V ≤ 25 frontier + freeze theorem; weld fpt/ leg — FACT A/B +
+record-post-tape dichotomy + seed-cost law; extension ask stays
+WITHDRAWN-PENDING; the cap-on-disk flag RESOLVED, $450 reads back).
+3.15 PREPARE parent merge (root 1.15–1.18): L684–L689 tape-form
+family on the ledger (L687 = tape_form_g1_horn_minimal, kernel
+`Collatz.L601.l527_iff_tifStarMinimal` — MY kill's tape form, intake
+item); chart G1 design law added (construction-data pricing NECESSARY
+on the storage/height lane — (H)-shape universal cap dead, filed on my
+ladder as h1_appearance_floor + equal_composition_debruijn_class);
+root verify pool +400. Id-block ask + armed-ledger flag: check inbox
+at SYNC. ATTACK pacing calibration: the seat spent $10.20 of a $60–75
+line in 30.6 min of a 2h step — the narrow product is the calibration
+row, not a defect row.
 
 ## Where the war stood after 3.13 (superseded by the above; kept for the lift-bit record and instrument inventory)
 
