@@ -80,6 +80,18 @@ updated: 2026-07-31T11:54:24Z
   iteration, $20 wind-down reserve => ~two fully priced survey
   iterations. PLAN prices each iteration whole as go/no-go.
 
+## Infrastructure facts
+
+- **Fan-out model routing**: `agent()` calls pinned `model: 'opus'`,
+  `effort: 'max'` are SERVED by `claude-fable-5` at max effort — the
+  fleet router upgrades to the Mythos-class session model (a tier above
+  opus). Evidence: run `wf_35ba9993-10f` recorded rows (5/5 agents,
+  model claude-fable-5, effort max). The workflow-skill pin check reads
+  "opus on every row" — a deviation UPWARD, adopted with the record;
+  a downgrade would still void. Keep pinning exactly as the skill
+  states; report the recorded model in every manifest; canon-revision
+  evidence surfaced to the parent by radio.
+
 ## Carriers
 
 - `memory/leads.md` — the graded-lead ledger (legend inside).
