@@ -3,7 +3,7 @@
 - Vehicle: `main.collatz.g0.verify_pool9`
 - Pin: `fcd08fb40b8834aa267eda51b37269f495dc6fba`
 - Frozen merge-base: `1e851280c914a128a068a7a82fccfd129f5d9e4b`
-- Last completed EXECUTE pass: `108.2`
+- Last completed EXECUTE pass: `108.3`
 - Report: `report/report.md`
 
 ## Filed
@@ -26,11 +26,19 @@
    author controls flip their intended legs. Full audit:
    `report/report.md` under “Lot 2 — (a)” through “Lot 2 — verdict”. Runnable
    exhibit: `harness/lot2_relative_phase_wall/rerun.sh`.
+3. **certificate_admission_price + state-interval law — refuted-as-stated.**
+   The mathematical core survived: direct gap scans confirm
+   `SUM_i max(0,d_i-W)`, exhaustive bit-mask matching reproduces the
+   (7,5)/(9,5)/(9,6) figures, and the `r >= 1` interval proof closes. The exact
+   refutation is the page's claim of four planted verdict-flipping author
+   controls: `--control twin` changes no mathematical payload and merely maps
+   the clean `all_inhabited=true` fact to `control_detected=true`; after removing
+   only mode/status fields its JSON equals the clean JSON. Full audit:
+   `report/report.md` under “Lot 3 — (a)” through “Lot 3 — verdict”. Runnable
+   exhibit: `harness/lot3_certificate_admission_price/rerun.sh`.
 
 ## Pending
 
-3. `leads/certificate_admission_price/` admission criterion and state-interval
-   law.
 4. `routes/small_order_strata_sieve/` succinct identity and corner
    elimination.
 5. `routes/wrap_undershoot_stratification/` m=3 corner pin.

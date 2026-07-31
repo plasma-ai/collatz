@@ -85,14 +85,32 @@ updated: 2026-07-31T15:25:27Z
   `harness/lot1_degree_two_carry_forms/rerun.sh` green; AUDIT verdict
   SURVIVED (see memory/audits.md). Completion note SENT to the parent
   (outbox msg 1805, uuid 701D6590, priority 7) — no obligation outstanding.
-- Lot 2 (relative_phase_wall page): not started — NEXT.
-- Lot 3 (certificate_admission_price criterion + state-interval law): not
-  started.
+- Lot 2 (relative_phase_wall page): FILED — verdict **refutation-failed**
+  (whole page survived: dual-lattice equality via containment + covolume,
+  W6 strengthened certificate closes the window arithmetic, Theorem 6
+  Parseval chain, (7,5) exemplar reproduced disjointly — 32,444 triples,
+  31,939 residues, zero in the width-203,490 window; author 95/0 + 8/8
+  controls, verifier 5 legs/0 + 5/5 controls). Report section complete;
+  harness `harness/lot2_relative_phase_wall/rerun.sh` green; AUDIT verdict
+  SURVIVED (see memory/audits.md). Completion note SENT to the parent
+  (outbox msg 1848, uuid 8BF77C3F, priority 7) — no obligation outstanding.
+- Lot 3 (certificate_admission_price criterion + state-interval law):
+  FILED — verdict **refuted-as-stated** (the page's evidence-contract
+  sentence "four planted controls flip its verdicts" falls on the
+  `--control twin` no-mutation witness: the frozen engine assigns the
+  clean `all_inhabited=true` fact to `control_detected` with payload
+  byte-equal to clean after removing only mode/status fields; the
+  mathematical core — gap identity, admission iff, r>=1 state-interval
+  law, (7,5)/(9,5)/(9,6) figures — survived attack). Report section
+  complete; harness `harness/lot3_certificate_admission_price/rerun.sh`
+  green; AUDIT verdict SURVIVED (see memory/audits.md). Completion note
+  owed to the parent at COMMIT this pass.
 - Lot 4 (small_order_strata_sieve succinct gcd identity + corner
-  elimination): not started.
+  elimination): not started — NEXT.
 - Lot 5 (m=3 corner pin): not started.
 - Report skeleton: `report/report.md` live (header + independence filled,
-  lots 2–5 honest pending stubs); root `RECORD.md` current.
+  lots 1–3 complete, lots 4–5 honest pending stubs); root `RECORD.md`
+  current (lots 1–3 under Filed, 4–5 under Pending).
 - Subscription self-check at first PLAN: DONE — `fractal radio subs` printed
   header only (`sub_id,node,target,channel,created_at`), zero rows, nothing
   auto-wired, nothing consumed; inbox 0 unread / 0 total at the same read.

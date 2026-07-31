@@ -15,8 +15,11 @@ git -C "$ROOT" archive "$PIN" \
   math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/degree_two_carry_forms \
   math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md \
   math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall \
+  math/spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price \
   math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md \
+  math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index.md \
   math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe \
+  math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier \
   | tar -x -C "$DEST"
 
 printf 'pin=%s\n' "$PIN"

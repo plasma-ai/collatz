@@ -28,6 +28,16 @@
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md`
   and
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe/`.
+- Lot-3 claim page and complete code tree read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/`
+  (`_index.md`, `evidence/_index.md`, and `evidence/main.py`).
+- Lot-3 state-interval derivation and comparison inputs read:
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index.md`,
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe/derivation.md`,
+  the orbit-probe evidence index,
+  `math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md`,
+  and
+  `math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index.md`.
 - Frozen claim ledger read: `math/lemmas.md`.
 
 Every listed artifact was extracted from the pin with `git archive`; no lot
@@ -95,6 +105,24 @@ ARCHIVE_PROBE_READ
 
 `fractal radio subs` remained header-only. The sealed inbox remained at zero
 arrivals, so there is still no UUID or message body to record.
+
+Lot 3 repeated the same four checks before judgment. PREPARE printed a clean
+committed state, no `MERGE_HEAD`, no merge hash, the unchanged merge-base
+`1e851280c914a128a068a7a82fccfd129f5d9e4b`, a resolving pin, and a successful
+archive probe. `fractal radio subs` again printed its header and no rows.
+EXECUTE's sealed-inbox metadata read printed:
+
+```text
+0 unread (0 total; --all shows everything)
+[]
+```
+
+Thus there was no KILL/STOP directive and still no arrival UUID or opened
+message body. EXECUTE extended the path-limited archive extractor, ran it, and
+read `status=archive-extracted`; every Lot-3 input listed above came from that
+archive. The only pre-existing working-tree changes were the authorized
+node-local PLAN/state files recorded by PREPARE; no mathematical or upstream
+artifact was read from the working tree.
 
 ## Lot 1 — (a) Claim restated in the verifier's own words
 
@@ -745,9 +773,313 @@ This verdict moves no tier. It does not determine the actual phase, exclude a
 corner word, or prove L526; it says only that the whole pinned phase-wall page
 survived this refutation-first audit.
 
-## Lot 3 — conductor_orbit admission price and state-interval law
+## Lot 3 — (a) Claim restated in the verifier's own words
 
-Pending. This is the next docket lot and was not begun in the lot-2 pass.
+Let \(S\ne\varnothing\) be a support in the cyclic group
+\(\mathbb Z/\ell\mathbb Z\), write its positive cyclic gaps as
+\(d_1,\ldots,d_{|S|}\), and let \(W\ge1\). A phase \(t\) is certifying when
+
+\[
+  \bigl(t+\{1,\ldots,W\}\bigr)\cap S=\varnothing.
+\]
+
+The page makes the following mathematical claims.
+
+1. The number of certifying phases is exactly
+   \(\sum_i\max(0,d_i-W)\). Therefore at least one exists if and only if
+   \(\max_i d_i>W\). In particular, \(\ell>|S|W\) suffices, while
+   \(\ell\le W\) forbids a certifying phase.
+2. At conductor
+   \(D_5=19\cdot29\cdot17021\cdot44835377399\), the \((7,5)\) and
+   \((9,5)\) cells use the same
+   \((P,G,\operatorname{ord}_P(G),[\mathbb F_P^\times:\langle G\rangle])\),
+   but their real phases have opposite one-prime verdicts: \((7,5)\) is a
+   MISS in width 203,490, whereas \((9,5)\) is a HIT in width 497,157,067.
+   Thus those four fixed-divisor data cannot by themselves force the real-phase
+   miss.
+3. At \((9,6)\), the only prime factor of \(D_6\) above the realized window
+   has maximum support gap below the window. Hence no translation at that
+   prime certifies, even though the full-conductor window still misses.
+4. The state data used by these censuses descend from the standard-word law:
+   for every \(r\ge1\), the interior discrepancy states of \(s_{r+2}\) form
+   an interval of exactly \(q_r+a_{r+2}\) integers. The endpoint \(r=0\) is
+   expressly excluded and expressly false.
+
+The pinned page also makes a reproducibility claim: `evidence/main.py` has
+four **planted** controls which flip its verdict-bearing checks. That sentence
+is part of the whole-page claim surface, independently of the mathematical
+statements above.
+
+## Lot 3 — (b) Audit checklist verdicts
+
+### Canonical and named failure modes
+
+| checklist mode | verdict |
+|---|---|
+| “almost all” upgraded to “all” | **Not found in the mathematical core.** The gap identity partitions every phase; the \((9,5)\) full-conductor zero is checked on all 29,900,930 state multisets, a superset of the legal ones; and the \((9,6)\) support contains all 620,620 legal multisets. |
+| induction presupposing termination | **Not applicable.** Standard words are finite recursive objects; no orbit-termination induction occurs. |
+| probabilistic/averaging heuristic as proof | **Not found.** Pigeonhole is used only for the displayed sufficient condition. Every cell count and gap is exact. |
+| circular use of a Collatz-equivalent statement | **Not found.** The page never assumes L526 or cycle nonexistence. It studies a finite congruence support and its translations. |
+| exceptional sets dropped from density | **Not found.** At \((9,5)\), 330,814 raw prime-window state multisets include nine site-illegal ones; the page's 330,805 count is exactly the result after filtering those nine. For the full-conductor zero, checking the raw superset is sufficient. |
+| 2-adic conjugacy misuse | **Not applicable.** No shift-to-integers transport occurs. |
+| finite verification presented as universal proof | **Not found.** The universal gap criterion is proved by a gap partition, and the universal \(r\ge1\) state-interval law has a symbolic standard-word proof. Finite ladders are labeled checks, not their logical basis. |
+| relaxed/averaged system substituted for an orbit | **Not found.** Free translations are used to classify certificate availability, not asserted to be actual cell phases. The real-phase rows are computed separately. |
+| model-class transport instead of entailment | **Not applicable.** No axiom extension is classified. |
+| finite instances promoted to an infinite-family uniform bound | **Not found.** The fixed-conductor horizon follows from the exact implication \(\ell\le W\), and the state-interval statement follows from the recurrence and balancedness, not the checked levels. |
+| consequence sentences as independent claim surfaces | **Mostly survived.** The same-tuple MISS/HIT pair defeats any decision depending only on \((P,G,\operatorname{ord},\text{index})\); the per-conductor horizon follows because every conductor prime is at most its largest prime factor. The reproducibility consequence failed separately, as recorded below. |
+| sequence quantifier missing an inventory bound | **Not found.** The horizon fixes \(D_r\) before varying the cell, and the state law quantifies over the explicitly defined standard-word ladder with \(r\ge1\). |
+| reproducibility note | **Refuted.** `--control twin` plants no defect and flips no mathematical datum or expected value. After removing only `control`, `control_detected`, and `status`, its JSON payload is identical to the clean payload. Nevertheless it reports `status=control-detected`. Thus the advertised “four planted controls flip its verdicts” statement is false. |
+| verdict words abbreviated ambiguously | **Satisfied here.** The verdict below is written `refuted-as-stated` in full. |
+| capped bracket routine fails silently | **Not applicable.** The engine uses exact finite loops and no capped enclosure routine. |
+| harness leg has no failing input | **Failed for the author's `twin` leg.** Its “control” merely assigns the already-true clean fact `all_inhabited` to `control_detected`. The verifier harness itself has five actual failing inputs, each isolated to one leg. |
+
+No orbit-ensemble significance claim occurs. Clause-to-evidence coverage was
+also checked directly: the mathematical rows have effective negative controls,
+but the author's fourth advertised control does not. That reproducibility
+failure is a claim-surface refutation under the frozen verifier charter.
+
+### Commissioned high-risk surfaces
+
+| surface | verdict |
+|---|---|
+| counting identity and both endpoints | **Survived for nonempty support.** A direct translation scan over 22,448 cases, moduli 2 through 10 and windows through \(\ell+2\), had zero disagreements. A gap of length \(d\) contributes starts \(a,\ldots,b-W-1\), hence exactly \(\max(0,d-W)\). |
+| empty support and large windows | **Scope clarified, no counterexample.** “Cyclic gaps to the next support point” presupposes \(S\ne\varnothing\); for \(S=\varnothing\) that datum is undefined and all \(\ell\) starts avoid. For nonempty \(S\), every gap is at most \(\ell\), so \(W\ge\ell\) gives zero. |
+| admission iff and strict boundary | **Survived.** Positive total is equivalent to some \(d_i-W>0\). At \(d_i=W\) the contribution is exactly zero. The sufficient condition uses the strict inequality \(\ell>|S|W\); the forbidding condition correctly allows equality \(\ell=W\). |
+| state-interval law | **Survived.** All ten available standard rows and 972 rows from the distinct adversarial family \((a_2,\ldots,a_6)\in\{1,2,5\}^5\) were consecutive with the predicted cardinality. The proof was re-derived below. The planted \(r=0\) widening fails with actual count 1 versus false prediction 2. |
+| shared conductor/orbit data | **Survived.** Exact arithmetic gives \(G=17,331,241,152\pmod P\), order 22,417,688,699, and index 2. The order factors as \(7^3\cdot953\cdot68581\); testing each prime cofactor proves exactness. |
+| \((7,5)\) MISS and exact admission count | **Survived disjoint reproduction.** A bit-mask state census and a separate site-first residue automaton agree on 32,444 legal signed-state triples and 31,939 residues. There are no residues in \([1,203490]\), the maximum gap is 15,529,759, and the exact number of certifying phases is 38,793,475,555. |
+| union-bound reconciliation | **Survived.** \(P-|S|W=44,835,377,399-31,939\cdot203,490=38,336,110,289\). The exact gap count exceeds it by 457,365,266, precisely the overlap surplus the union bound discards. |
+| \((9,5)\) same-prime witness | **Survived disjoint site legality.** Of 29,900,930 multisets, 330,814 lie in the prime window before legality; exhaustive bit-mask matching rejects nine and leaves exactly 330,805. The least legal residue is 2,212, realized by states \(({-152},+1),({-146},-1),({-35},-1)\) at pairwise nonadjacent sites 8,179, 8,845, and 2,142. |
+| \((9,5)\) full-conductor complement | **Survived.** No one of the 29,900,930 raw multisets lies in the width-497,157,067 full-conductor window, and the least positive full-conductor pin is 14,809,323,195. |
+| \((9,6)\) impossibility | **Survived.** \(D_9=2^{24727}-3^{15601}>0\). The complete prime factorization of \(D_6\) is \(11\cdot467\cdot11,979,433\cdot657,030,219,467\), with exactly the last prime above \(W_9=497,157,067\). All 620,620 state multisets are legal; they give 586,526 prime residues, 453 real-phase window hits, maximum gap 16,390,447, and zero certifying phases. There are zero full-conductor window hits. |
+| author exit gating | **Interface survived; advertised mutation honesty did not.** Clean returns `status=pass`; all four named modes return `status=control-detected`. The wrong-criterion, altered-witness, and same-prime modes mutate checked quantities. The twin mode does not: it simply calls normal inhabitedness “detected.” |
+| fences and scope | **Survived.** Every verdict combines a window and congruence support; the twin remains inhabited at pin 17 on all eleven tested divisors; every computation is cell-stamped; no all-\(j\), well-founded descent, S-unit, or equidistribution conclusion is claimed. |
+
+### Whole-page and lineage inventory
+
+| pinned section | whole-section verdict |
+|---|---|
+| Standing/ranking | Tier-0 and obstruction-only language is honest; no ledger change or Collatz exclusion is claimed. |
+| “Where it points” | The counting identity, exact admission iff, and phase-blind interpretation survived. |
+| measured table | Every printed row was reproduced by the frozen author engine. The docket's load-bearing \((7,5)\), \((9,5)\), and \((9,6)\) rows were also independently reproduced. |
+| two consequences | The same-conductor opposite verdicts and the no-phase \((9,6)\) failure survived. The \((9,5)\) full-conductor miss was checked on the entire raw multiset inventory. |
+| fixed-conductor horizon | Survived: once \(W\) reaches the largest conductor prime, every prime factor satisfies \(\ell\le W\), so the one-prime mechanism is impossible. No claim that such a large prime is uniformly absent or present is made here. |
+| fences/sign and upgrade list | The L5/L118/L167 fences and phase-consuming escape route are stated as limitations, not conclusions. |
+| state-interval lineage | The \(r\ge1\) proof survived; the excluded \(r=0\) endpoint is genuinely false. The gap identity is not derived from this law: the law supplies the finite support/window lineage, while the identity is self-contained cyclic combinatorics. |
+| evidence section | **Refuted.** The clean computation and three real mutation controls reproduce, but the claimed fourth planted control is not a mutation. |
+
+## Lot 3 — (c) Weakest steps re-derived
+
+### 1. The translated-window counting identity
+
+Choose cyclic lifts of consecutive support points \(a<b\) with
+\(d=b-a\). Assign a start \(t\) to the unique gap whose left endpoint is the
+last support point at or before \(t\). The window
+\(t+\{1,\ldots,W\}\) remains inside that gap precisely when
+
+\[
+ a\le t\le b-W-1.
+\]
+
+There are \(d-W\) such integers if \(d>W\), and none otherwise. The gap
+assignment is unique for every avoiding start, so summing gives
+
+\[
+ \#\{t:(t+[1,W])\cap S=\varnothing\}
+   =\sum_i\max(0,d_i-W).
+\]
+
+This handles the endpoints correctly: a start at \(a\) is allowed because
+the window begins at \(a+1\), while \(b-W\) is forbidden because its window
+contains \(b\). For a singleton support the only gap is \(\ell\); for full
+support all gaps are one. Empty support is outside the premise “with cyclic
+gaps to the next support point.”
+
+### 2. The iff and both pigeonhole corollaries
+
+Every summand is nonnegative. Hence a certifying phase exists exactly when
+some summand is positive, equivalently when \(\max_i d_i>W\). Since there are
+\(|S|\) positive gaps summing to \(\ell\),
+
+\[
+ \max_i d_i\ge \frac{\ell}{|S|}.
+\]
+
+If \(\ell>|S|W\), this lower bound is strictly greater than \(W\), proving
+admission. Conversely, every gap is at most \(\ell\). Thus
+\(\ell\le W\) implies \(d_i\le W\) for every \(i\), so no phase certifies.
+The strict inequality is load-bearing: \(d_i=W\) contributes zero, not one.
+
+### 3. The \(r\ge1\) state-interval law
+
+For prefixes of \(s_r\), put
+
+\[
+ P_r=\{q_rE_s-p_rs:0\le s<q_r\}.
+\]
+
+If two values agree, coprimality of \(p_r,q_r\) forces their prefix positions
+to agree modulo \(q_r\), hence to agree. L372's balanced-word property gives
+diameter strictly below \(q_r\). Therefore \(P_r\) consists of \(q_r\)
+distinct integers in a span of length below \(q_r\), so it is an interval of
+\(q_r\) consecutive integers.
+
+A whole \(s_r\) block changes discrepancy by zero. A whole \(s_{r+1}\)
+block changes it by
+
+\[
+ \varepsilon=q_rp_{r+1}-p_rq_{r+1}\in\{-1,+1\}.
+\]
+
+The prefix-state set of \(s_{r+1}\) is still \(P_r\): copies of \(s_r\)
+repeat it, and the final \(s_{r-1}\) prefixes already occur in \(s_r\). At
+\(r=1\), where \(s_0\) is not a prefix of \(s_1\), the final one-letter
+block has only the empty proper prefix, which contributes the already present
+state zero.
+
+Using \(s_{r+2}=s_{r+1}^{a_{r+2}}s_r\), the full prefix-state set is therefore
+
+\[
+ \bigcup_{h=0}^{a_{r+2}}(P_r+h\varepsilon),
+\]
+
+an interval of \(q_r+a_{r+2}\) integers. Deleting the initial empty prefix
+does not delete state zero for \(r\ge1\): after the first complete \(s_r\)
+subblock, the interior site \(s=q_r\) has discrepancy zero. This is exactly
+the step that fails at \(r=0\), where the actual interior count is one rather
+than \(q_0+a_2=2\).
+
+## Lot 3 — (d) Strongest refutation attempted
+
+The strongest attacks on the **mathematical** core failed.
+
+- The off-by-one attack was tested at \(\max d=W-1,W,W+1\), on singleton
+  and full supports, at \(W=\ell\), and exhaustively on 22,448 additional
+  finite cases. The stated \(d-W\) count, not \(d-W+1\), agrees throughout.
+- The state law was widened to \(r=0\); that widening immediately fails, but
+  the pinned statement already carries precisely the necessary \(r\ge1\)
+  fence and the proof uses it at the repeated-zero step.
+- The \((9,5)\) count was attacked without the author's six-order greedy.
+  Exhaustive bit-mask matching found nine raw in-window multisets that are not
+  site legal, but after removing exactly those nine the claimed 330,805 remain.
+- The \((9,6)\) factorization, primality, sign, complete multiset census,
+  support gaps, and full-conductor zero all reproduce independently.
+
+The strongest whole-page attack **succeeded**, however, on the evidence
+contract. In frozen `main.py`, lines 461--464 do not perturb the twin input or
+the expected inhabitedness verdict. They execute the equivalent of
+
+```python
+if args.control == "twin":
+    report["control_detected"] = report["twin_control"]["all_inhabited"]
+```
+
+The clean and twin runs both have
+`twin_control = {all_inhabited: true, divisors_above_W_7: 11, pins: [17]}`.
+After deleting only the three mode/status fields, their complete JSON payloads
+are equal and have the same SHA-256 digest
+`e99f259a7839137aa609d3684f4d5a72de8debc354e2ce600c69f02fa014221b`.
+Yet the twin mode prints `status=control-detected`. It therefore has no failing
+input and does not flip a verdict-bearing quantity. This is an exact witness
+against the pinned page's two assertions that four controls are planted and
+that all four flip verdicts.
+
+## Lot 3 — (e) Dependency check
+
+The sanctioned live-parent ledger read at verdict filing reports:
+
+- **Consumed premise:** L372, `proved`, tier 1, no stale mark. Its balanced
+  standard-word property is the sole external premise of the state-interval
+  proof. The recurrence, determinant sign, repeated-zero step, and endpoint
+  fence are re-derived above.
+- **Fences/context, not consumed as proof:** L5, L118, and L167 are each
+  `proved`, tier 1, with no stale mark. The actual congruence/window pairing,
+  the twin's eleven divisor values, and every cell stamp were recomputed, so
+  those rows are not substitutes for an evidence leg.
+- **Tier-0 identifications, not load-bearing:** `conductor_discrepancy_orbit`
+  supplies the audited definition/lineage itself; `linear_form_kernel` names a
+  possible phase-consuming successor; and `mixed_exponent_prime_frontier`
+  records literature context. No admission identity, cell count, factorization,
+  or verdict is inferred from their standing.
+- **Open target:** L526 is never assumed. No earlier lot in this batch is used
+  as a premise, so Lot 1's refuted conjunction creates no batch-internal
+  dependency and there is no citation cycle.
+
+Part (e) therefore passes. The page falls on its own reproducibility claim, not
+on a tier-0 dependency.
+
+## Lot 3 — harness, route disjointness, and rerun
+
+Author census route: site scanning at \((7,5)\), followed at the large cells by
+state-multiset enumeration and a six-order earliest-first greedy test for site
+realizability. Verifier route: state-first enumeration with exhaustive bit-mask
+matching, plus a separate site-first residue/adjacency automaton at \((7,5)\).
+The latter never constructs the author's signed-state triple table, and the
+former cannot share the six-order greedy's completeness bug class. At
+\((9,5)\), only the 330,814 arithmetic candidates are site-matched; at
+\((9,6)\), all 620,620 multisets are matched. The state-law verifier uses the
+distinct directive family \(\{1,2,5\}^5\) and the proof above. The small gap
+scan is corroboration of the hand derivation, not claimed as a disjoint route
+from the author's similar brute-force sanity check.
+
+Durable harness: `harness/lot3_certificate_admission_price/`. From the
+repository root run:
+
+```sh
+PYTHON=python3 bash .fractal/main.collatz.g0.verify_pool9/harness/lot3_certificate_admission_price/rerun.sh
+```
+
+The executed CPython 3.13.12 / standard-library-only cold run printed, among
+its full receipts:
+
+```text
+author_controls_interface=4 detected=4
+author_actual_mutations=3
+author_twin_payload_equal_after_mode_fields_removed=true
+page_four_planted_controls_claim_refuted=true
+checks=7 failures=0
+page_verdict=refuted-as-stated
+status=pass
+verifier_controls=5 detected=5
+status=pass
+frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+lot3_verdict=refuted-as-stated
+status=pass
+```
+
+Here `checks=7 failures=0` means that six mathematical verifier legs passed and
+the seventh successfully detected the exact author-control refutation; it does
+not recast the page as having survived.
+
+Named verifier failing inputs:
+
+1. `gap_off_by_one`: replace each positive contribution \(d-W\) by
+   \(d-W+1\); 7,942 direct-scan cases reject it.
+2. `state_interval_include_r0`: widen the law to \(r=0\); actual count 1
+   disagrees with the false prediction 2.
+3. `drop_75_support_endpoint`: delete the endpoint following the largest
+   \((7,5)\) gap; the exact support size and gap receipts turn red.
+4. `mutate_95_hit_count`: subtract one from the legal \((9,5)\) hit count;
+   the 330,805 anchor rejects it.
+5. `wrong_d6_factor`: replace 657,030,219,467 by 657,030,219,469 in the
+   asserted \(D_6\) factorization; exact multiplication rejects it.
+
+Each mutation printed only its named target `pass=false`, every other leg
+`pass=true`, and `status=control-detected`.
+
+## Lot 3 — verdict
+
+**Verdict: refuted-as-stated.** The counting identity, admission iff,
+state-interval law, same-conductor witness pair, exact \((7,5)\) phase count,
+and \((9,6)\) all-phase impossibility all survived fresh attacks. The pinned
+page nevertheless asserts that its author engine has four planted,
+verdict-flipping controls. The exact `--control twin` witness disproves that
+assertion: it changes no mathematical payload and merely relabels the clean
+inhabitedness fact as detection.
+
+This verdict moves no tier and does not refute the surviving mathematical
+fragments. The commissioner decides whether to repair the evidence sentence
+and regrade those fragments.
 
 ## Lot 4 — small_order_strata_sieve succinct identity and corner elimination
 
@@ -761,9 +1093,10 @@ Pending. Docket order forbids beginning this lot before lot 4 is filed.
 
 The binding order is lots 1, 2, 3, 4, 5. Lot 1 consumes no batch-internal
 claim. Lot 2 was verified after Lot 1 and re-derived the only lot-1 fragment it
-names, so it does not depend on Lot 1's refuted conjunction. Later lots will
-treat earlier results only at the standing earned in this same report; no
-citation cycle is permitted.
+names, so it does not depend on Lot 1's refuted conjunction. Lot 3 consumes no
+earlier lot: it re-derives its state law and census data from the frozen
+definitions. Later lots will treat earlier results only at the standing earned
+in this same report; no citation cycle is permitted.
 
 ## Pooled verdict summary
 
@@ -771,13 +1104,13 @@ citation cycle is permitted.
 |---:|---|---|
 | 1 | degree-two carry-form decision page | **refuted-as-stated** |
 | 2 | relative_phase_wall | **refutation-failed** |
-| 3 | conductor_orbit admission price | pending |
+| 3 | conductor_orbit admission price and state-interval law | **refuted-as-stated** |
 | 4 | small-order strata sieve | pending |
 | 5 | m=3 corner pin | pending |
 
 ## Debts
 
-Lots 3–5 remain to be verified, one per subsequent EXECUTE pass. The final
+Lots 4–5 remain to be verified, one per subsequent EXECUTE pass. The final
 filing must repeat the live parent-ledger dependency read, run the steward gate
 battery, post the whole-docket verdict/spend table, and finish the node in that
 same final iteration.

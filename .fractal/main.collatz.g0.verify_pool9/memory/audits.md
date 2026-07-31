@@ -61,7 +61,90 @@ updated: 2026-07-31T15:25:27Z
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
 
-## Fable 5 (claude-fable-5) — 2026-07-31T16:26 UTC — 108.2
+## Fable 5 (claude-fable-5) — 2026-07-31T17:13 UTC — 108.3
+
+- **Central product:** the lot-3 verdict filing — `report/report.md` Lot 3
+  parts (a)–(e) + harness section + verdict **refuted-as-stated** for the
+  certificate_admission_price lead (the page's evidence-contract sentence
+  "four planted controls flip its verdicts" falls on the `--control twin`
+  no-mutation witness; the mathematical core survived); updated `RECORD.md`;
+  the disjoint harness `harness/lot3_certificate_admission_price/`
+  (audit.py, controls.sh, rerun.sh, requirements.lock); `extract.sh`
+  extended for lot-3 inputs.
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason:** every load-bearing surface reproduced fresh. (1) The stated
+  rerun command
+  (`PYTHON=python3 bash .../lot3_certificate_admission_price/rerun.sh`)
+  exited 0 from my own invocation: author clean `status=pass`, four author
+  control modes `status=control-detected`,
+  `author_twin_payload_equal_after_mode_fields_removed=true`, verifier
+  baseline `checks=7 failures=0`, `verifier_controls=5 detected=5` with
+  each control flipping EXACTLY its named leg (gap_off_by_one → identity
+  leg; state_interval_include_r0 → state-law leg, actual 1 vs false 2;
+  drop_75_support_endpoint → (7,5) leg; mutate_95_hit_count → (9,5) leg
+  printing 330,804; wrong_d6_factor → (9,6) leg with factor_input
+  657,030,219,469), final `status=pass` with the pin echoed. (2) The
+  decisive refutation exhibit verified DOUBLY my own way, bypassing the
+  harness: the frozen `main.py` twin branch read from pin bytes is
+  literally `report["control_detected"] = report["twin_control"]
+  ["all_inhabited"]` with the twin data computed identically in all modes
+  (no input perturbed, no expected value changed — no counterfactual
+  failure distinct from clean), and my own Python comparison of the
+  rerun's `author-clean.json` vs `author-control-twin.json` after removing
+  only control/control_detected/status gives dict equality and identical
+  SHA-256. Statement fidelity: the pinned evidence `_index.md` asserts
+  "four planted controls flip its verdicts" and the page says "Controls
+  that must flip it" — the refutation targets real pinned sentences, and
+  the commissioned audit brief explicitly poses the exit-gating question.
+  (3) A finding my own comparison added: `wrong-criterion`'s payload is
+  ALSO clean-equal — but its plant is genuine (the frozen source negates
+  the criterion predicate in the check, `max(gaps) <= w`, with a real
+  control-missed pathway; failures are cleared post-detection, so payload
+  equality is expected). The report's wording ("mutates checked
+  quantities") is accurate on exactly this distinction, and rerun.sh's
+  `author_actual_mutations=3` receipt is backed by explicit asserts
+  (altered-witness 15→14, same-prime 330,805→330,804, the negated
+  predicate string in source). (4) My own independent arithmetic (not the
+  harness): D5 = 19·29·17021·44,835,377,399 = 420,491,770,248,316,829;
+  D6 = 11·467·11,979,433·657,030,219,467 = 40,432,553,845,953,101,497,907;
+  all ten factors prime by deterministic Miller–Rabin; ord exactness
+  G^order = 1 with all proper cofactor powers ≠ 1, order = 7³·953·68581 =
+  22,417,688,699, index exactly 2; union bound 44,835,377,399 −
+  31,939×203,490 = 38,336,110,289 and surplus 38,793,475,555 − bound =
+  457,365,266; C(565,3) = 29,900,930 and C(156,3) = 620,620. (5)
+  Statement fidelity of the state-interval restatement checked against
+  the frozen route page (the r ≥ 1 law with the r = 0 kill, count 1 vs
+  q_0+a_2 = 2); the verifier's adversarial family {1,2,5}^5 is genuinely
+  distinct from the author's {1,2,3,4}^5. (6) (e) re-checked against the
+  LIVE parent ledger (`git show main.collatz.g0:math/lemmas.md`): L372
+  proved tier 1 (sole consumed premise), L5/L118/L167 tier 1 fences, L2
+  tier 2, L526 open, zero `standing: stale` marks — agrees with the
+  filing. (7) Contract sweep: (a)–(e) complete, canonical modes + named
+  patterns verdicted item-by-item, verdict word in full, no tier move,
+  independence section extended with lot-3's four PREPARE checks and the
+  sealed-inbox read, RECORD.md moved lot 3 to Filed, pooled summary and
+  debts honest, lots 4–5 pending stubs intact. (8) Fence check: all
+  writes under the node tree (report/, harness/, RECORD.md, memory/,
+  plans/) — no corpus surface touched. Quality note, not a defect: five
+  of the seven verifier legs have demonstrated planted controls; the
+  shared-data leg (whose exact quantities this audit re-verified
+  independently) and the author-honesty leg (falsifiable by construction —
+  it fails exactly when the twin payloads differ or the direct-assign
+  branch is absent, i.e. in the world where the page's claim is true)
+  have no planted control; the report claims only "five actual failing
+  inputs, each isolated to one leg," which is accurate.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+  empty-stream hash — the whole product lives under the node tree, which
+  the token excludes by design; no corpus surface changed; same token as
+  the lot-1 and lot-2 passes for the same reason). Exact command run, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool9/.fractal/main.collatz.g0.verify_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
 
 - **Central product:** the lot-2 verdict filing — `report/report.md` Lot 2
   parts (a)–(e) + harness section + verdict **refutation-failed** for the
