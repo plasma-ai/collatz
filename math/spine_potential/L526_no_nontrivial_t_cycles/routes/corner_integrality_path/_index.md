@@ -88,12 +88,15 @@ navigation, never standing.
    [[g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
    the prime-free generalisation and
    [[g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
-   design fence, stand REPAIRED IN PLACE at proved|0 after their
-   commissioned refutations, statement-strength hardened, with their
-   pooled independent verification at sea alongside
-   [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]]; the
-   residue purchase prices from the repaired rows, pending that
-   channel). Those rows' honesty clauses were never the exposure:
+   design fence, stand as RE-SCOPED tier-0 successors per pool4's
+   licensed repairs — the pooled verification returned
+   refuted-as-stated on narrow prose/provenance surfaces on all of
+   L573/L574/L575 and
+   [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]] while
+   every math core survived exact reproduction; the rows' roadmaps
+   carry the verdicts and the re-scope provenance, and the residue
+   purchase prices from the re-scoped rows at their provisional
+   standing). Those rows' honesty clauses were never the exposure:
    every pattern-family exclusion subtracts zero of the
    2999134612042387894158 live odd minima. The first instrument that
    DOES bite window integers is filed:
@@ -111,11 +114,34 @@ navigation, never standing.
    fixed-conductor certificate is dominated at every depth
    ([[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/_index|the
    fixed_conductor_class_demands lead]]; conductor uniqueness,
-   reach bound, crossover k ~ 48.3) -- the surviving shape on this
-   half is a STRUCTURAL OMISSION PROOF (a proof, never an
-   enumeration, that the candidate-realizable reach misses the
-   demanded residue), which is therefore g1's posed residue
-   sub-problem. The second
+   reach bound, crossover k ~ 48.3) -- and the STRUCTURAL OMISSION
+   shape is DEAD AS POSED (closed in both frames: the word frame
+   refuted by an explicit 2^28-word candidate-legal family surjecting
+   Z/p, the point frame proven equivalent to the corner kill itself
+   via defect congruence + L240(3) -- no shortcut; the
+   structural_omission_reduction lead under L573). The residue
+   half's surviving shapes are exactly: one more prime of Delta
+   (threshold 3.33e8; sieve clean to 1e11) and mod-Delta
+   integrality, which is therefore g1's posed residue
+   sub-problem. The mod-Delta residue shape was DESIGNED at 2.11
+   (the signed residual-carry collider on
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|the
+   door's signed_residual_carry page]]: the design survived all four
+   pre-kill gates, first lemma at candidate proof) and its covering
+   mechanism is PRICED OUT at the door's bar, unconditionally for
+   interval closure (Lemma C + Lemma D on
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/block_compression|block_compression]]:
+   >= 2^67.09 leaves against the 2^64.44 census ceiling) and at the
+   already-booked census order for parity-cylinder closure. The
+   residue half's surviving shape is the full-modulus
+   exponential-congruence reformulation (92 blocks, 184 exponents in
+   (Z/Delta)^x with the cell relation u^K 2^{A-K} == 1; the
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus
+   lead]]; m = 1 killed outright there by the size relation
+   1 < 2^{A-K} < Delta) — no covering statement, no fixed
+   conductor, therefore neither wall reaches it. The door's ranked
+   purchase branches (floor buy / census bracket) move up
+   accordingly against any further covering-mechanism construction. The second
    purchase is the floor buy to X* = 17233559145553948757361 (a
    computation owned by the operator, not this tree; L230 certifies
    the price both ways). A third purchase is priced by measurement:
@@ -180,15 +206,23 @@ navigation, never standing.
    mechanism (adjacent_cluster_transport, candidate); the j = 8
    area-3 branch of the sibling quotient pipeline is closed by exact
    census (zero survivors in 390,339,040). What remains open on this
-   engine is exactly: the asymptotic depth-existence residue in its
-   sharp form -- a 1-heavy-run bound on the CF of log_2 3 against the
-   (G) ceiling plus the tail-gcd leg, with the
-   L328-plus-finite-prefix avenue WALLED (the door's new obituary;
+   engine is exactly: the asymptotic depth-existence residue,
+   restated 2.10 at its sharpest -- the exact three-clause demand set
+   HR ∧ WR ∧ CP (the demand_set page), with HR a ladder-GROWTH
+   demand (Lévy-type: more than one bit of q-growth per index, or a
+   geometric gap with sharp ratio c_phi = 3.2706 between large-digit
+   positions, scoped to the a_j <= 2 levels; the run-length sentence
+   was one horn of a disjunction, and the arithmetic-average form is
+   REFUTED by exact witness), WR an exponential renewal allowance,
+   and CP an effective gcd(2^d-1,3^d-1) demand that collides with
+   the ineffective BCZ frontier -- with the
+   L328-plus-finite-prefix avenue WALLED (the door's obituary;
    the walling brick is L328 used against itself) -- and the
    non-adjacent three-unit stratum; the Delta-consumption side's
    first uniform-in-m probe (one_defect_uck_rung) is at sea as a
    second probe cell. The surviving frontier re-aims at the
-   area-3 NON-adjacent three-unit stratum, the 1-heavy-run residue,
+   area-3 NON-adjacent three-unit stratum, the ladder-growth
+   residue,
    and the
    bounded-area-to-global bridge -- charted with owners on
    [[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/_index|the

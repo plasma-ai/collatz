@@ -2,7 +2,8 @@
 """Machine evidence for the minimal-programmable-extension gap object.
 
 Self-contained: exact Python integers and ``Fraction`` only, no imports beyond
-the standard library, no input files. Every check prints its claim and the
+the standard library. Section 14 reads ``data/u2_machine.json``; other tables
+are derived. Every check prints its claim and the
 numbers it read. Exit 0 = green.
 
 What is checked, in order:
@@ -44,7 +45,7 @@ What is checked, in order:
     and four detection-power controls.
 12. The bound is attained: every two- and three-state program compiles at
     Q = b(P) with labels equal to the bisimulation class, so the least modulus
-    in the discipline is exactly 6 b(P).
+    in the coupled m = 6Q discipline is exactly 6 b(P).
 13. The grade boundary: unrestricted cross-type sharing is impossible (the
     360 full-profile joint systems are all inconsistent), reachability
     profiles open 6,126 of 27,000 genuine cross-type escapes
@@ -558,7 +559,7 @@ def section_criterion() -> None:
 
 
 def section_axis() -> None:
-    print("8. The modulus axis: no decidable floor above m = 1 (result N2)")
+    print("8. The repaired modulus axis: m=1 decidable; even-m exact-map obstruction")
     for name, rule in (
         ("Conway form  n/2 | 3n+1", {0: (1, 0, 2), 1: (3, 1, 1)}),
         ("Syracuse form n/2 | (3n+1)/2", {0: (1, 0, 2), 1: (3, 1, 2)}),
@@ -592,14 +593,22 @@ def section_axis() -> None:
         all(a >= 0 and a + b >= 1 for a, b in survivors),
         f"survivors in [-4,4]^2: {survivors}",
     )
-    witness = [(n, n + 3) for n in (1, 2) if (n % 2) != ((n + 3) % 2)]
+    inputs = (4, 7, 10)  # one class mod 3; even, odd, even
+    outputs = tuple(n // 2 if n % 2 == 0 else 3 * n + 1 for n in inputs)
+    even_slope = Fraction(outputs[2] - outputs[0], inputs[2] - inputs[0])
+    interpolated_odd = outputs[0] + even_slope * (inputs[1] - inputs[0])
     check(
-        "GCF(2) is not contained in GCF(3): integers congruent mod 3 can differ "
-        "in parity, so a parity-keyed rule is not a function of n mod 3 -- hence "
-        "m = 3 is the least modulus in the open band whose class avoids the "
-        "exact instance",
-        len(witness) == 2,
-        f"witnesses (n, n+3) of opposite parity: {witness}",
+        "GCF(2) is not contained in GCF(3): on the class 1 mod 3, two even "
+        "exact-map inputs force slope 1/2 but the intervening odd input "
+        "does not lie on that affine rule -- "
+        "m = 3 is the least modulus greater than 1 whose residue partition does not refine "
+        "the exact parity partition",
+        outputs == (2, 22, 5)
+        and even_slope == Fraction(1, 2)
+        and interpolated_odd == Fraction(7, 2)
+        and outputs[1] != interpolated_odd,
+        f"inputs {inputs}, outputs {outputs}; even slope {even_slope}, "
+        f"odd interpolation {interpolated_odd}",
     )
 
 
@@ -873,7 +882,7 @@ def quotient_program(prog: tuple, blocks: tuple[int, ...]) -> tuple:
 
 
 def section_exact_modulus() -> None:
-    print("12. The bound is attained: least modulus exactly 6*b(P), labels = class")
+    print("12. The coupled m=6Q bound is attained: minimum 6*b(P), labels = class")
     expected = {
         2: (169, {1: 41, 2: 128}),
         3: (15_625, {1: 1_513, 2: 3_132, 3: 10_980}),
@@ -1053,6 +1062,18 @@ def section_decision() -> None:
     root = Path(__file__).resolve().parent
     table = root / "data" / "u2_machine.json"
     runs = [
+        ("repair_check.py", [str(OUTPUT / "repair_check")]),
+        ("repair_mutation_audit.py", [str(OUTPUT / "repair_mutation")]),
+        ("microcode_masking_probe.py", ["--output-dir", str(OUTPUT / "microcode_masking")]),
+        ("radical_fence_probe.py", ["--output-dir", str(OUTPUT / "radical_fence")]),
+        ("bounded_microcode_repair_check.py",
+         [str(OUTPUT / "bounded_microcode_repair")]),
+        ("bounded_microcode_mutation_audit.py",
+         [str(OUTPUT / "bounded_microcode_mutation")]),
+        ("two_adic_island_probe.py",
+         ["--output-dir", str(OUTPUT / "two_adic_island")]),
+        ("two_adic_island_mutation_audit.py",
+         [str(OUTPUT / "two_adic_island_mutation")]),
         ("b_of_u2_from_table_check.py", [str(table)]),
         ("five_class_decidable_check.py", []),
         ("leg_b_orbit_check.py", []),
@@ -1095,8 +1116,8 @@ def main() -> int:
         f"{fence_rows} prime-power tuples, the arithmetic criterion matched "
         "against brute force with no disagreement, modulus-axis facts checked, "
         "the DEC-edge state-sharing gap closed by the six-phase table and "
-        "re-derived by exact elimination, the least modulus attained at "
-        "exactly 6*b(P), and the closure's grade boundary certified"
+        "re-derived by exact elimination, the coupled m=6Q minimum attained "
+        "at exactly 6*b(P), and the closure's grade boundary certified"
         + (" (--quick: minute-scale sweeps skipped)." if QUICK else
            " with the whole-compiler sweep and the witness census green.")
     )

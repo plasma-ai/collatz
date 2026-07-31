@@ -274,3 +274,78 @@ updated: 2026-07-29T13:41:03Z
   commissioning iterations) · own-thread total ≈ $158.68 vs the
   planned $125–219. Divergences: CONVERGE under band (clean-product
   compression), MANAGE over (commissioning); both recorded above.
+
+## Iteration 10 (2.10) observed (MANAGE addendum)
+
+- Spawn-wave actual vs plan: plan priced $550 (P3 $300 + pool6 $250);
+  actual committed $590 — the +$40 scout top-up was forced by the
+  config race (the reserve-90 boundary ended the scout's run before
+  the pen landed; three hold seats burned the grant the plan assumed).
+  Lesson: a config-pen decision made at SYNC executes the SAME session
+  if the child's next gate can precede MANAGE — otherwise price the
+  race's hold-seat cost into the decision.
+- REVIEW's session ended at the step boundary before its filing
+  commit/fingerprint; MANAGE executed both (f5846e4a, token
+  9f9065e0...) — the audits entry records the seat handoff. Battery
+  fact: every gate green through display-gate; the run was cut in
+  OTHER areas' evidence legs (regenerate-on-demand poison rule now in
+  state.md).
+
+## Seeding lesson (2.10 COMMIT, captain 7FFAF0D9)
+
+- p3_asymptotic_bridge's seed block was TRUNCATED at commission (cut at
+  'tier the tree cannot warrant'; Mission did not open with the go) —
+  the paraphrase/truncation class the fence law voids product over.
+  Operator surgery in window (~2m in, pre-COMMIT, nothing voided).
+  ROOT CAUSE: my byte-compare was CIRCULAR — I extracted
+  heading→'Binding context' from my own NODE.md, wrote that extraction
+  into the child, then compared the two identical extractions; the
+  block's true extent and the go requirement sat outside the window.
+  BINDING for every future commission: (1) COPY MEANS COPY — the seed
+  block transfers as BYTES from NODE.md's start through '...the tier
+  the tree can warrant.' (the closing paragraphs included), never
+  re-derived; (2) the Mission opens with the sponsor's go VERBATIM
+  ('> (1) You have my go' through 'To sea we go, captain.');
+  (3) adopt the term-grep line the other fronts carry: grep the child
+  NODE.md for 'Whatever the sub-task', 'You have my go', 'go,
+  captain.', and the commit-authorization sentence — four greps, all
+  non-zero, before node start. (Second seed-fidelity slip of the
+  campaign: pool4 lockdown blanks first, this second — both now folded
+  rules.)
+
+## Iteration 11 (2.11) observed
+
+- ATTACK **$8.66** (codex, 39.2 min) — UNDER the sub-$15 novelty alarm
+  on a design pose; the alarm fired and was DISCHARGED correctly (the
+  first lemma is classical substrate assembled — the dossier itself
+  claimed no novelty; no frontier re-derivation). Rule refinement: an
+  invention/design pose whose FIRST BRICK is classical assembly
+  prices like a repair pose even when the design is new — the alarm's
+  discharge is the novelty-facts section, not the price.
+- CONVERGE'S BIGGEST OVERDELIVERY OF THE CAMPAIGN: beyond 5/5
+  verification with two label corrections, it produced Lemma A (the
+  92-variable reduction the dossier declared open), Lemma C, Lemma D
+  (the IFS interval-attractor argument — the iteration's
+  breakthrough-flagged object), the corner-cell occupancy
+  measurements, the P(n) census, the full-modulus congruence identity
+  (2.12's pose), AND the m=1 kill — three record extensions (§11–§16)
+  each superseding its own prior framing honestly. Eighth-plus
+  confirmation of new-work headroom on design poses; on an
+  OR-branch-shaped outcome the surplus IS the product.
+- RESOLVE closed both of CONVERGE's named audit targets itself (R1
+  min-rotation theorem + membership engine; R2 cylinder semantics
+  pinned from the dossier text) — the manifest-shape working at its
+  best; its F1 catch (engine range vs quoted rows) is the
+  committed-engine-must-reproduce-every-quoted-row rule, now folded.
+- REVIEW (this seat): audit engine (7th impl, exact-rational IFS) +
+  the heaviest regrade wave yet (4 rows re-scoped + M21-X gate + 3
+  new door pages + amendment + map edit + 8 engines installed).
+  In-flight catches: my own rho-convention bug (position vs
+  evens-before — the closure check caught it); the M21-X licensed
+  blanket gate wrong on the true baseline (pinned-baseline gate
+  filed instead); battery-poison recurrence from my own M21-X re-runs
+  (three output trees + wiki stubs, caught and cleaned pre-commit).
+- Pricing lesson: a regrade wave whose hunks are staged
+  execution-ready still costs REVIEW $50+ when it carries new-page
+  installs and engine verification beside it; the plan's $45–70 band
+  was right.

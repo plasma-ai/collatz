@@ -1301,3 +1301,225 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 1.14 — the W★ schedule-family theorem and the positional height–complexity fence
+
+**Model stamp: Claude Fable 5 (`claude-fable-5`), the REVIEW seat's session
+identity. Timestamp: 2026-07-30T21:25:40Z. Iteration label: `1.14`.**
+
+**Records:** all three current (`1.14` first lines); CONVERGENCE.md stamped
+`claude-opus-5` matching the 04-CONVERGE pin; RESOLUTION.md stamped
+`claude-fable-5` matching the 05-RESOLVE pin; ATTACK model attribution
+UNAVAILABLE from the step row (CONVERGE's finding, recorded there). No record
+failures.
+
+**Central claim audited:** NEW-1, the positional height–complexity fence —
+Theorem 1 (DIV* + condition (F): liminf_K H*_w(p_w(K))/2^K = 0 ⟹ no
+nonnegative integer realizes w) with Corollary 3 (polynomial positional
+height + subexponential complexity ⟹ no realizer) and Corollary 6 (TIF*'s
+conclusion on the whole polynomial-height subexponential-complexity stratum
+of L527's supply class) — the class statement the schedule-family theorem
+(Claims 1–3) is a sliver of, and the result the rest of the iteration's
+product leans on.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+- Re-derived Theorem 1 whole, own derivation: x_N = P_N(M+S_N) ≤ M·H_w(N)
+  for M ≥ 1 (S(M−1) ≥ 0); DIV* forces x_N ≥ H_w(N) → ∞, hence pairwise
+  distinct values (a repeat makes the orbit periodic and bounded); envelope
+  Φ_M = M·H*_w + 1 nondecreasing; the imported firing condition — checked
+  against its FILED carrier `height_complexity_collision/_index.md`, not
+  from memory — gives H*_w(p_w(K))/2^K ≥ 1/M for all K, contradicting (F).
+  M = 0 realizes only the all-even word. Corollary 3's arithmetic
+  (c·p(K)^D = 2^{o(K)}) checked. No break found.
+- Fresh THIRD re-run of the fence evidence in `tmp/review/` (digest chain
+  verified: staged = work = review copy, `771e9c25…00b07d26`): printed
+  `checks=76 mutations=6 failures=0`, `ALL LEGS GREEN`, exit 0 — the L614
+  (F)-failure leg (log₂ ratio rising −3 → 65), the Sturmian sub-κ
+  inhabitation leg, and all six mutation controls fired, read from my own
+  output.
+- Supporting set spot-checked via RESOLVE's independent third runs (family
+  certificate byte-identical JSON `25d9123a…`; vacuity probe 25/2/0): its
+  records were themselves audited for stamps and digests above.
+- Composition finding (this pass's own): g1's 3.11 THEOREM M (P8 radios, its
+  own pen, outside chain) closes its kill through the same fence — its words
+  have p = O(K² log K) and height exponent θ < 1/2, so H*(p(K))/2^K → 0,
+  i.e. (F) holds; the natural common form is c·θ < 1. Noted for the steer
+  and the g1 reply; THEOREM M itself is g1's product, unaudited here,
+  provisional.
+
+**Scope fences confirmed held:** Bernstein–Lagarias open converse consumed
+nowhere (CONVERGE's dependency walk re-read; distinctness comes from
+divergence, not aperiodicity); L614 stays out (its own filed all-K
+obstruction, re-measured); the CAP LAW's residual untouched; no map-row
+edits; no mint; cardinality's coverage weight recorded as negligible
+(CONVERGE's framing correction adopted — the structural characterization is
+the content).
+
+**Rungs at filing:** family theorem + coverage + fence chain = Candidate
+proof / Computational evidence, tier 0, own chain, per the records; RES-1
+Lemma A elementary Proved (own chain); RES-2 19/10 slope floor on 𝒮 =
+Candidate proof, tier 0, own chain. Nothing exceeds the rung of the filed
+firing condition it imports. No tier asserted anywhere.
+
+**Audited-state fingerprint (computed after all writes):**
+`1c8a5c463a4fcc38c67048bed8dffe78fb0f179d`, by exactly this command from the
+worktree root:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz" && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 1.15 — the transfer-ladder repair wave, the corrected CAP law, and the fence's death
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-07-31T01:07:28Z. Iteration label: 1.15.
+
+**Records:** all three current (`1.15` first lines); CONVERGENCE.md stamped
+`claude-opus-5` matching the 04-CONVERGE pin; RESOLUTION.md stamped
+`claude-fable-5` matching the 05-RESOLVE pin; ATTACK served-model verified by
+CONVERGE from the codex rollout (`gpt-5.6-sol`, matching the 03-ATTACK pin).
+No record failures.
+
+**Central claim audited:** the composite the iteration's product leans on —
+(a) the corrected CAP law (eventual finite localization only: `Φ(n) ≥ 2^{γn}`
+and `p_w(K) ≥ 2^{hK}` give `Φ(p_w(K)) > 2^K + 2` for `K ≥ K_0(γ,h)`, NOT for
+every K); (b) the death of the categorical post-FLOOR residual fence
+("positive entropy + exponential height beyond every refinement") on two
+obstructions — the unchecked finite range `1 ≤ K < K_0`, and the
+family→member complexity conflation whose counterexample is the counting
+fence's OWN witness word; (c) N1/N2, the walling bricks (rate ceiling
+`γ2^h ≤ log₂(9/4) < 2` foreclosing every-K at any admissible rate, hence
+`K_0 ≥ 3`; the firing window bounding the mechanism's reach to realizer
+scale `M < (2^{K_0}+1)/h_1`); and (d) the five-lot repair package at
+surviving strength.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, mine this session:
+
+1. Hand re-derivations, my own: C1's four-link chain including the K₀
+   induction (`cond2`'s decreasing ratio `(K+2)/(K+1)` closes it); the
+   every-K mutation from the stated rule (`Φ(2)^4 = 2^6 = 64 < 256 = 4^4` at
+   `(γ,h,K)=(1/4,1,1)`; boundary `Φ(n)=2^n` gives `4=4` killing strictness);
+   the period-11 witness decoded from the counting fence's own schedule
+   (`(1,1)+(2,1)×3 → 10110110110`, length 11, weight 7, drift
+   `3^7=2187 > 2048=2^{11}`, `p_w(K) ≤ 11` — the memberwise hypothesis fails
+   on the class's own inhabitant); N1's arithmetic (`h ≤ 1` binary,
+   `γ ≤ λ = log₂(3/2)` via the envelope ceiling with the `(1+S_N)` input
+   NAMED, best-case table `(3/2)^{2^K}` vs `2^{K+1}` false/false/true at
+   K=1/2/3); N2's two edges (Morse–Hedlund lower, corrected-CAP upper,
+   crossing at `M·h_1 = 2^{K_0}+1`).
+2. Computational, fresh: the hardened `mechanism_reach_ceiling` evidence
+   (RESOLVE's F2-fixed copy — I am its first non-author runner) re-run from
+   my own copies in `tmp/review/rerun/mrc/`: RATE_CEILING PASS,
+   FIRING_WINDOW PASS (Morse–Hedlund leg + periodic control firing),
+   MECHANISM_REACH PASS legs=19 best_case_K0=3 — printed computed values
+   read this session, exit 0.
+3. My own overclaim sweep of the full resolve staging (`every
+   refinement`/`at every K`/`never fires`): zero surviving overclaims. The
+   two flagged passages adjudicated sound — post_floor_residual's "every
+   K ≥ 1" is the firing condition applied to a hypothetical realizer
+   (legitimately universal; exclusion correctly at SOME K; categorical fence
+   explicitly disclaimed four lines below), and dual's "never fires at any
+   N ≥ 75" is a downward-nesting certificate theorem (all-ones truncations
+   nest, one exact `r̄_75 ≠ Q_75 − 1` computation kills all N ≥ 75).
+4. The audit-subject fence verified byte-exact: the fourth-lane section is
+   4952 bytes with equal sha256 live↔staged (docket #4's subject untouched);
+   `pd_ladder_and_h1_reach` and `positional_height_complexity_fence` absent
+   from the staging as the plan requires.
+
+The break I hunted and did not find: a rate strengthening making `K_0 = 1`
+(N1 forecloses it — cond1 fails at K=1,2 for EVERY admissible pair); an
+overclaim surviving in staged text (sweep clean); a decorative check in the
+filed evidence layer (F1a/F1b/F2 all fixed and my re-run prints computed
+values); a quantifier confusion between the firing condition (sound
+universal) and the CAP law (corrected eventual).
+
+**Chain findings adopted:** CONVERGE F1a/F1b (evidence-gating defects —
+fixed by RESOLVE, mutation-verified); RESOLVE F2 (five decorative checks +
+one float decision in CONVERGE's own draft — the finding that the
+dogfooding claim was true of the design and false of five check bodies;
+fixed, mutation-verified); C2's sharpening (the counterexample is the
+fence's own witness — a category error, not a near-miss, propagated to nine
+pointer surfaces + two frozen pages + the compass); C4's reflint
+adjudication (11 pre-existing G0 `SHA256SUMS` dangling wikilinks, root
+cause `tools/tools/core/reflint.py:178`, none in a package path).
+
+**Not verified, held at stated standings:** SPI
+(`ENTROPY_PRICED_MISSING_OBJECT.md`) stays scratch at conjecture — the
+injection gap is the whole proof obligation and the prior-art pass is owed
+(the conditional derivation itself walked sound by both detached seats and
+the sign/twin answer is explicit); lot 4's infinite repetition inventory
+(census horizon 100,275 only); the finite range `1 ≤ K < K_0` (open, now
+priced by N1 and scale-bounded by N2); the frozen-page stale consequences
+(`pd_ladder_and_h1_reach:423-424`, `positional_height_complexity_fence:192-195`
+— FROZEN_SURFACE_DEBT.md is the executable correction, blocked on dockets
+#4/#5 by design); g1's THEOREM M+/3.12 chain (its pen, unaudited here —
+compass inputs at candidate rung only).
+
+**Compass consequence (steer, MANAGE consumes):** the ENTROPY-INDEXED
+reading of the G1 residual loses this deck's brick — it now stands only on
+g1's own chain (M+ as corrected, the 3.12 coding law closing the
+positive-constructive-dimension portion) with g1's OWN computable de Bruijn
+branch (P8 558695A5) as the exact residue witness. The reading survives but
+its warrant is g1-side and candidate-rung; the deck-side replacement bar is
+N2's: supply an absolute realizer-scale bound, or change mechanism.
+
+Fingerprint: appended after wrap-up writes land.
+
+### Addendum — the L577 countersign (g1's request, same session)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), REVIEW seat.
+Timestamp: 2026-07-31T01:07:28Z (session continuing past it). Label: 1.15.
+
+**Countersign verdict on g1's booking (L577 proved|0 → proved|1): ASSERTED.**
+The grading chain stands as recorded. Legs, each executed at this seat:
+
+1. The docket identified from the reports themselves, not the radio: g1's
+   docket #4 is `verify_spine_pass` (pin `3b0c8dd0…27e6`, five lots), the
+   REGRADE of the repaired L577 after `verify_clearance_chain` refuted the
+   pre-repair card as-stated (the reset/carry tie at seed 27, anchor 18 —
+   the exclusive dichotomy clause); the repaired card states the inclusive
+   max with the tie explicit, and the regrade's strongest attack (6,912
+   abstract four-anchor ledgers + 512 seeds incl. 2^N−1/−3/−5 for
+   N=32..256, structurally disjoint from the author's step-transition and
+   reverse-recurrence primitives) returned REFUTATION-FAILED — the docket's
+   only whole-row pass.
+2. Isolation record clean, read from the report: no merge, pin =
+   merge-base = HEAD, frozen bytes via `git archive`, sealed inbox
+   discipline printed.
+3. Keeper leg re-run fresh at this seat (`harness/l577_disjoint.py`, exact
+   recorded flags): printed output equal to the recorded
+   `runs/disjoint/L577/stdout.txt` (sole diff: the runner's appended
+   `exit_status=0` wrapper line); `results.json` EXACTLY equal by JSON
+   comparison. Exit 0, PASS line read this session.
+4. Card byte-stability vs the pin verified honestly: `_proof.md` and
+   `evidence/` byte-identical; `_index.md` differs ONLY by the booking
+   ceremony (tier line, Current-standing rewrite recording the pass, two
+   roadmap items incl. one consumer cross-note) — the STATEMENT block is
+   untouched. g1's "card byte-stable" phrase is accurate in substance
+   (statement-stable; edits confined to standing/roadmap).
+5. Non-author cure: g1 authored the claim AND commissioned the steward
+   (the L585-precedent defect shape); this root countersign is the
+   non-author confirmation that closes it.
+
+**What it licenses, exactly:** the tree warrants tier 1 on L577 as the row
+now reads; no further root action. NOT covered: L578/L579/L580's tier-1
+bookings (g1's docket #6, radioed today with a countersign flag) — a
+separate countersign docket, booked to the next window's steering.
+
+Fingerprint (computed after all wrap-up writes, covering both the 1.15
+entry and the countersign addendum): `dc3679c22f35fc7a5a4ef638abd6797f330936ef`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz" && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

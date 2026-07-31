@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-07-30T19:39:54Z
+updated: 2026-07-31T02:46:37Z
 ---
 
 # memory
@@ -67,12 +67,12 @@ steward: post-repair re-verification of the 3.9 adjudication wave
 (L600 -> L601 -> L599 -> L428 statement-level repairs, spares
 L578/L579/L580 surface re-checks) + the undercut-clearance
 dictionary transcription lot + L614. Priced at PLAN 3.9 ($150).
-Status: SPAWNED + STARTED at COMMIT 3.10 (verify_repair_wave; freeze
-pin 751891a6 = the 3.10 iteration commit; seed verified on the full
-battery — steps diff vs canon = fills only, codex fence
-byte-identical, config read-back green, test.sh populated;
-commissioning radio 7069B892). Verdicts by radio; report grading at
-the returning MANAGE.
+Status: RETURNED + GRADED + RETIRED at MANAGE 3.11 (62.1 sign-off
+7A13BA62; report merged at 33874eeb; $31.13/$150; zero unmerged
+commits). Verdicts graded ACCEPTED: L600/L601/L599/L428
+refuted-as-stated; spares L578/L579/L580 refutation-failed —
+BOOKED proved|1 (L577 pattern, root countersign flagged). Repair
+queue = 3.12 REVIEW; unreached spares inherited by docket #7.
 
 [[verify_docket_7|verify_docket_7]]: The staged commissioning spec for this front's seventh pooled verify
 steward: post-repair re-verification of the docket-#5 repair wave
@@ -82,6 +82,15 @@ defect and the 3.10 weld leads as promotion candidates
 PLAN 3.11 prices it; spawn at the first MANAGE after docket #6
 returns (two stewards in flight on overlapping ground is a
 cross-contamination risk). Deferral never becomes cancellation.
+
+[[verify_docket_8|verify_docket_8]]: The staged commissioning spec for this front's eighth pooled verify
+steward: the demand-law cluster (C0 coding chain, PROPOSITION W,
+Ψ_lock, THEOREM Q) + the carrier-weld/strata fidelity lot + the
+inherited spares — the root's verify-priority re-aim names this
+cluster's first independent cycle the fleet's highest-value verify
+spend. Status: STAGED at REVIEW 3.12; spawn gate = first MANAGE
+after docket #7 returns and is graded. Deferral never becomes
+cancellation.
 
 ***
 

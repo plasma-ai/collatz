@@ -11,12 +11,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-30T18:45:59Z
+updated: 2026-07-31T01:41:15Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
 
 [[spine_potential/L529_no_divergent_orbit/_index|..]]
+
+[[spine_potential/L529_no_divergent_orbit/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport/]]: The cylinder endpoint is always the canonical LOW representative:
+0 <= a_N < 3^{O_N} at every prefix. An exact anchor<->tape
+dictionary confines band_to_digit_transfer's high-lift branch to
+the boundary a_N = P_N; L582(ii) empties that boundary inside that
+page's scope fence (necessary, never sufficient). The endpoint
+gives the digit formula bit_N = (a_N + w_N) mod 2, whose w = 0 case
+is the filed fixed-modulus long division. A structural increment,
+no route. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/banach_tarski_mean_channel/_index|banach_tarski_mean_channel/]]: Dead lead: the Tarski-alternative bridge from paradoxical
 decompositions to no-divergence is severed unconditionally --
@@ -51,10 +60,13 @@ lattice) bridged by the affine-square identity -- G0 corner, CARRY
 seed, port centre gate, and the G1 tape lane (TIF* on DIV*+H1 is
 the epsilon=2 instance, an equivalent formulation). Reductions
 exact, but the shared object is a coordinate system, not an
-instrument (three refuting witnesses). On the CARRY corner
+instrument (one self-contained refuting witness and two further
+conditional fence reports). On the CARRY corner
 (C-Delta) is proved exactly equivalent to non-realization: no
 further coordinate change is progress; height/Liouville pinches
-have zero margin. Missing object: a band-to-digit transfer. Tier 0.
+have zero margin. The exact digit/branch coordinates and a diagonal
+subclass are now filed; the remaining adaptive anchored-floor demand is
+equivalent to the original corner kill, not yet an instrument. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master: every
 non-eventually-periodic anchor word with rho_N -> infinity has
@@ -104,6 +116,15 @@ composed record pairs -- the disjunctive transition-invariant
 form, one piece held free (depth descent), plus the tag-system
 sharpening: the divergence fragment is space-boundedness where
 the full conjecture is termination.
+
+[[spine_potential/L529_no_divergent_orbit/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence/]]: Lead: one routing law proved independently on three shells --
+informative welds are tape-tail-fed (L527), no coordinate change
+is progress on the CARRY corner (L529), the surviving supply-side
+instrument is infinitary and tail-coherent (L527) -- composed with
+the filed band-to-digit transfer, whose firing condition is a tail
+complexity functional. The filter: a candidate reading only
+prefixes, finite windows, or re-coordinatizations is rejectable
+at posing time on any front. Tier 0.
 
 ***
 

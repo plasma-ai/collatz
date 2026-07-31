@@ -354,3 +354,100 @@ carries no model field — 6.3 precedent, disclosed each time.
   EXPERIMENT flexed to ~$10/two probes on the weave handoff (plan §6
   rule); REVIEW's $14 protected line untouched. The plan's backlog
   probes carry to 24.9.
+
+## 24.9 operational findings + standing orders from parent 5CC22171
+
+- **CV1 STANDING ORDER (binds every future survey)**: anchored
+  effective-engine bodies (Stewart/Yu/Bugeaud-type anchored bounds) are
+  theorem-closed dead — buy only non-anchored/positional bodies
+  (BGK-class subgroup equidistribution, effective x2x3,
+  positional-Zsygmondy, wild-place structure). PLAN cuts any angle
+  built on an anchored engine; REVIEW cites CV1 on such rows.
+- **EXPERIMENT stand-down line (binding, from the parent)**: decisive
+  artifacts are filed or copied out BEFORE any stand-down. Goes in
+  every future EXPERIMENT brief verbatim.
+- **Audit-subject discipline (while root steward verify_pinch_bridge
+  runs, pin 363fde28)**: band_escape_entropy_pinch and
+  tape_anchor_bridge_package are pinned — scout filings touching those
+  routes land as NEW sections/leads only. Applied at 24.9; check the
+  audit's status at every PREPARE until the verdict lands.
+- **Purge defect recurred at the same seam**: the detached EXPERIMENT
+  seat purged tmp/experiment/ per its step-level start-clean contract
+  BEFORE reading the plan's hardened allowlist (24.5 rule) — second
+  occurrence of contract-vs-plan precedence. Nothing lost (deletable
+  set = staged 24.8 material, archives verified at SURVEY). RULE
+  SHARPENED: the allowlist must ride in the DISPATCH PROMPT's opening
+  lines (the text the seat reads before any action), never only in the
+  plan file; PLAN writes it into the EXPERIMENT brief directly.
+- **Filings-first iteration shape priced right**: six filings (one
+  flagship map ~2x a normal filing) + two evidence trees with
+  reproduction-equality + mutations + gates + ledger ran ~$11 on the
+  REVIEW seat through gates (vs $35 protected); whole iteration
+  tracking ~$45 vs $73 nominal. A pure filing wave is cheaper than the
+  24.5 calibration when evidence legs are staged read-back rather than
+  fresh probes.
+- **Two-probe detached docket**: both probes terminal in one detached
+  step; deterministic rerun + payload-equality again earned its line
+  (probe A's zsh read-only $status wrapper glitch was caught by the
+  rerun, not hidden). Keep reruns in every probe contract.
+- **Mission-text staleness recorded for the operator**: the seed's
+  "L528's map shelf is EMPTY" line is stale (board_composition_path
+  live since root 1.12; band_coordinate_end_to_end_map filed 24.9).
+  Canon-revision evidence, not a re-pin license.
+
+## 24.11 SURVEY operational findings
+
+- **Angle-01 failed a SECOND consecutive time, new failure mode data**: 24.11
+  re-posed the unbounded-gap floor angle WITH the chunked-write mandate
+  (multiple small writes, hard stop 40 min) — the agent (served fable-5,
+  full effort) still produced NOTHING: transcript froze at 453,093 bytes at
+  ~T+23 min mid-response (last row an assistant turn with an unflushed
+  giant response), never wrote report or scratch, killed at T+42. 24.10's
+  instance died on the 64k output cap at 71 min. Same shape both times:
+  deep-attack variational angles induce the agent to derive everything in
+  one enormous response REGARDLESS of the write discipline in the brief.
+  RULE for future deep-attack briefs: split the angle into 2+ bounded cells
+  (each a separate agent with a narrow deliverable), and put a STRUCTURAL
+  forcing in the brief — "write the report skeleton with empty sections as
+  your FIRST action, before any derivation" — not just an instruction to
+  write incrementally. Angle-01 statement ground re-poses at 24.12 as a
+  split brief; computational core routed to 24.11 EXPERIMENT (weave entry 2).
+- **No redo launched (fan-out law honored)**: at kill time the iteration
+  stood ≈ $63; a redo (~$12–15) plus EXPERIMENT + REVIEW's protected $28 +
+  COMMIT $7 would have breached the $120 cap or squeezed the completion
+  gate. 4/5 weave beats a dead-mid-grade iteration.
+- **Pin record (ruling 6AEE2E31 pattern, request=service)**: plan §4 wrote
+  `model: 'fable'` directly; meta.json request `fable` ×5; served
+  message.model claude-fable-5 on every assistant row, all 5 transcripts.
+  First iteration where plan text, launch call, and service all agree.
+- **Pricing datum (width-5 fable, one straggler killed)**: launch 23:28:55Z,
+  4 reports on disk T+13..T+21 (well inside the 30/40 brief budget — the
+  incremental-write discipline DID work for the four normal angles, each
+  report growing on disk from ~T+6); step billed ≈ $52 through the weave
+  (fan-out ≈ $44 incl. the dead agent's ~$8–10 burn, verification reads +
+  weave ≈ $8). The $62 nominal / $75 trigger line held with margin.
+- **Poll mechanics**: `sh -c` seq-loops with sleep 30 inside explicit
+  timeout-600000 Bash calls held the seat across five windows (~45 min);
+  journal result-row count + report-file count is the right two-signal
+  poll (transcript-size freeze distinguishes a hung agent from a
+  slow-writing one).
+
+## 24.10 SURVEY: pin resolution + overflow failure (recorded)
+
+- **'opus' pins are served by claude-fable-5 on the Workflow surface.**
+  All five 24.10 agent() calls pinned model:'opus' (meta.json rows show
+  the request registered); the transcripts' recorded API rows show every
+  call served by claude-fable-5 (upward swap, Mythos tier). Outputs
+  booked with the discrepancy recorded (weave manifest + radio 2E1C7EE1
+  to parent). Until the operator rules, treat recorded-row model checks
+  as: request must show 'opus', served model claude-fable-5 is the known
+  resolution — a served model BELOW opus still voids.
+- **64k-overflow death mode**: angle 01 (24.10) ran 71 min, 4 giant
+  responses, died on the per-response 64k output cap BEFORE writing its
+  report. Any future deep-attack brief must carry output discipline:
+  write the report file INCREMENTALLY in sections (multiple small
+  Write/Edit calls as work progresses), never hold results for one
+  end-of-run dump. Angle re-poses at 24.11 with this clause.
+- Pricing: fable-5 readers likely explain fan-out burn running ~$10-15
+  above the width-5 prior; recalibrate PLAN's SURVEY line from 24.10's
+  recorded step row.

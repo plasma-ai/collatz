@@ -969,3 +969,137 @@ cd "$(git rev-parse --show-toplevel)" &&
   `90d179405cbe775ada3afb6cca305ffe95401760`
 - **Command as run:** identical to the first addendum's, byte for byte,
   from the worktree root.
+
+## 3.11
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-30T22:21:06Z (`date -u`).
+- **Iteration:** 3.11.
+- **Record stamps:** all three records current (`3.11`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session). ATTACK's activity row
+  carries no model column (standing schema gap); attribution recorded as
+  "pinned codex/gpt-5.6-sol, unconfirmable from the step row" (CONVERGE
+  §0's honest reading, adopted). No record failures.
+- **Central claim audited:** RESOLVE's finishing cluster — the
+  least-passed load-bearing object the staged lead and the door bar both
+  lean on: **R1, the position bound** (for every (3.1)-admissible
+  schedule and K ≥ 22: p_w(K) ≤ r_{i_K} + 2K + 3; deep-only factors
+  ≤ 2K + 3; D_{i_K} ≤ max(D_0, ⌊3(K−1)/2⌋)), **THEOREM M⁺** (the
+  whole-family kill: every admissible schedule's rigid greedy word has
+  sup_K Θ_w(K) = ∞, hence — conditional on the filed exclusion law
+  (`height_complexity_collision`, tier-0 candidate, root's deck) — no
+  positive-integer realizer and TIF* at every height row θ ∈ (0,1],
+  critical face included with NO constant gap), and **R3/LEMMAS T1–T2**
+  (THEOREM N's tail closed: n*(K) ≤ F(K) < 2^{⌊(K−2)/3⌋} for K ≥ 65, so
+  the entropy wall has no argued-not-tabulated remainder).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) the position bound's skeleton walked myself — blocks past
+  i_K are nondecreasing in depth, so every window starting at position
+  ≥ r_{i_K} lies wholly in depth-≥K blocks, and those windows take at
+  most 2K + 3 shapes (the four local forms: 1^K, run-prefix+boundary,
+  filler-phase, filler-suffix+run — none depends on the block index);
+  the depth cap D_{i_K} ≤ (3/2)(K−1) is exactly the increment
+  hypothesis at the first crossing; the closure constant
+  (3/2)λ = 0.8774 < 1 reduces to 27 < 32; and the one-position
+  spillover repair (RESOLVE's own §4 defect, (H) restated as the peak
+  cap with the ≤ 3/2 factor) is the right shape — the old form was
+  false at the K ≈ 22 boundary exactly as RESOLVE records. (2) Fresh
+  re-run from digest-verified bytes in my own scratch
+  (`tmp/review_3_11/`; sha256 a4f521f2…/36ec2627… both matching
+  RESOLUTION §5): `m_plus_family_kill.py` printed CHECKS=118
+  FAILURES=0 including the decisive rows — GEO (θ = 1, exponential
+  height) covers p_w(200) = 892, FIRES at K = 200 for every seed
+  M ≤ 2^90 by the all-blocks peak certificate, exact Θ_w(200) > 2^90
+  (104-bit max fired seed); the θ = 2/3 member fires the same way —
+  rows no prior harness had built, certifying the "every height row"
+  extension beyond THEOREM M's θ < 1/2. `n_tail_lemma.py` re-run
+  landed beside it (background task, log in tmp/review_3_11/). (3) The
+  conditionality is honest everywhere it must be: every
+  exclusion-shaped sentence in the staged drafts inherits the filed
+  exclusion law's tier-0 candidate rung, and the two RESOLVE
+  refutations of CONVERGE material (the Ω(K²)-sketch consequence
+  "escapes above θ = 1/2" — killed by the executable SUPERLIN/GEO
+  firings; the `firing_certificate` peak-loop shape skipping the block
+  containing p) are both evidence-backed and correctly scoped (no HELD
+  verdict overturned; margins dominate the ≤ ~4-bit slack).
+- **Upstream chain state:** ATTACK delivered the pose whole (C1 exact
+  threshold, C2 composite boundary, C3 the H1-side intermediate-row
+  family — the package's real product, C4 saturation-word sharpening
+  261 → 193, C5 bank-side completion, leg 4 positioning; three drivers,
+  50742 + 13 + 101 checks). CONVERGE held all seven verdicts with two
+  honest downgrades (C2/C4 already filed; C5's wall subsumed by this
+  front's own `clearance_conditioned_wall` — with the SOURCE_PROVENANCE
+  miss recorded), refuted two of its own first readings by harness
+  (critical face fires; the K ≥ 13 constant), and added THEOREM
+  M/THEOREM N. RESOLVE closed both named gaps (M⁺; the N tail),
+  self-caught its own (H) defect, and staged one lead + one door block
+  + manifest. Three mid-iteration P8/P7 radios consumed by the root;
+  root's replies endorse the composition and route the C4 sharpening
+  to my pen.
+- **Audited-state fingerprint (the entry's one addendum):**
+  `174a34c3447329ed11582c59ad15fbf8ae8336aa` — computed at the opening
+  of MANAGE 3.11 over the surface exactly as REVIEW left it (verified:
+  no tracked or untracked project-surface change between REVIEW's last
+  write and this computation; REVIEW's session ended while its
+  backgrounded `test.sh` gate was still running, so the token lands
+  here — lint.sh, `tools ledger --check`, `tools reflint`, and the
+  math/memory wiki lints all ran green inside REVIEW; `test.sh`
+  re-runs at MANAGE with its verdict recorded in the MANAGE record).
+  Command as run, from the worktree root, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+## 3.12
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-31T02:28:03Z (`date -u`).
+- **Iteration:** 3.12.
+- **Record stamps:** all three records current (`3.12`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session). No record failures.
+- **Central claim audited:** the demand-law pair the new door bar and the
+  descriptive-axis wall lead both stand on — **C5, the cylinder-supply
+  law** (the coding inequality K(w↾N) ≤ log₂(R_N+1) + O(log N) through
+  L260(T1)/L601's word↔residue bijection, so positive lower constructive
+  dimension d forces R_N ≥ 2^{⌊cN⌋} eventually for every c < d, hence no
+  nonnegative-integer realizer; measure/ML-random companion) together
+  with **PROPOSITION W** (a computable, zero-lower-effective-dimension,
+  positive-factor-entropy branch inside the exact free-filler target
+  residual — so counting/dimension/measure instruments provably cannot
+  close the cell).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) the decoder step re-derived myself from the stated rule
+  (parity at step k < N depends only on x₀ mod 2^N — the cylinder
+  ground; self-delimiting (N, R_N) cost; realizer M bounds R_N ≤ M so
+  d = 0); (2) fresh re-run of the C5 core driver at this seat with my
+  own output path: `entropy_supply_driver.py` printed
+  `CHECKS=55 FAILURES=0` (log read, not exit code), including the two
+  zero-carry mutations — the +1 sign-site is load-bearing exactly as the
+  lens requires; (3) W's dimension-zero step (computable ⟹ K = O(log N))
+  and entropy step (embedded de Bruijn choices) walked at this seat;
+  W(2)/(W3) additionally hand-walked by RESOLVE against live L577/L614
+  rows with one benign off-by-one recorded; (4) the failed first
+  independent audit is preserved and tested an overstrong condition not
+  asserted by the proof (CONVERGE §6.2 accounting checked); (5) RESOLVE's
+  independent 143-check re-run from digest-proved copies, zero
+  disagreements. Conditionality honest throughout: W's residual
+  membership rides THEOREM N's choice-independent package (tier 0, own
+  chain); C5 advances the positive-dimension fragment and provably NOT
+  the whole cell (C6/W is the obstruction record, filed as such).
+- **Audited-state fingerprint (computed after ALL 3.12 writes):**
+  `1a0b67677d85e5a4f26c665bbf8723fceb6e8c4d`, via, from the worktree
+  root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

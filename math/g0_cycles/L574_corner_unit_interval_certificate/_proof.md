@@ -131,7 +131,11 @@ literal proved meanings: every covered word at a LIVE-TESTED pair
 lies above F+2^58, while every covered word at a NONLIVE-TESTED pair
 lies in the cleared bottom slice.
 
-Finally, budgeting each of the 89 remaining terms against the least
+Finally — under the hypothesis J = 91 (the 92-block minimal-excess
+word class; for general J the term count 89 must be replaced by a
+budget depending on J-2, and pool4's witness J=1,335,003, s_1=5,
+s_2=119, s_m=P_m thereafter shows the unfenced sentence false) —
+budgeting each of the 89 remaining terms against the least
 certified distance gives the uniform sufficient staircase
 P_3=163,...,P_91=313. Therefore every word in the stated outer-box
 portion that meets this staircase is excluded, without a conductor

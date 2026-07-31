@@ -85,45 +85,28 @@ root-pen ground). Pattern note: the brief's wiki scan names the four
 binding-context pages; small non-binding wiki deltas can slip — the
 spot-check catches them, no canon revision warranted yet.
 
-## Standing steer in force (parent MANAGE, saved radio C667093D)
+Most recent spot-check: clean PASS — the brief's five deltas (DE wave,
+d2_d3 L643–L646 + L614, root wallk/ledger rows, structural_omission
+closure, canon_friction twin-transportability rule) accounted for every
+load-bearing change in the 812-file merge; no miss to record.
 
-ONE final survey iteration is approved — this run's LAST — re-aimed at
-three angles: (1) published state of gcd(2^d−1, 3^d−1) (Ailon–Rudnick
-and effective kin: proved vs conditional vs open; feeds DE(c), the
-door's tail-gcd leg); (2) published CF digit-statistics/run-length
-results usable against the 1-heavy-run residue (named target: no run
-averaging digit < 3/2 may outlive the (G) ceiling ≈ 3.27·log2 q_{r+1})
-plus S-unit/3-monomial effective bounds for the non-adjacent stratum —
-large-prime-factors-of-2^A−3^K literature legitimate here (the leaf's
-finding killed g1's word-frame residue route; surviving shapes there:
-one more prime factor of Delta, threshold 3.33e8 / sieve clean to
-1e11, or mod-Delta integrality); (3) the scout's own backlog rank 1
-(one more bounded depth on the standing top lead). Terms: ceiling
-$110, width 5–6, COMMIT must land with >= $35 still in tranche; the
-residue after it is wind-down ground (final grading + outbox handoff);
-the parent's next census takes retire-vs-re-arm. P3 grid-sandwich
-spawn DEFERRED to the parent (grade stands). Tranche-history question
-answered: lifetime $932.60 = prior chained runs via parent_run_id,
-budgets per-run, no breach — discharged.
+## Terminal state (run retired on the parent's order)
 
-NUMBERING NOTE: the directive names the final survey "26.9" but was
-written before the probe pass (which IS 26.9) reported; the approved
-final survey is therefore the NEXT iteration. ACK with this correction
-and the feasibility arithmetic radioed at the probe pass's COMMIT.
-
-FEASIBILITY STATE the next PLAN must read (empirically confirmed: each
-seat's granted budget = tranche remaining − $90, seen at three seats):
-under the current loop config (reserve $90, max $130/iter), the
-granted next-iteration ceiling is ~remaining−90 ≈ $40 — below the
-cheapest recorded whole iteration ($53.61 probe shape) and far below
-the approved survey. AND at recorded prices the width-5 fan-out shape
-($122.9–124.5 all-in) violates the directive's own >= $35 residue
-floor at ~$130 remaining; the shape that fits the directive's floor is
-the probe/no-launch execution of the three angles (~$55–75 all-in)
-IF the loop reserve is lowered to ~$35. Decision radioed to the
-parent; next PLAN executes whatever config/answer stands at its gate —
-no launch that cannot be carried through grading, under either
-constraint set.
+The re-arm directive 796F5664 (cap 790 / reserve 35) ordered ONE final
+survey -- dispatch P1->P2->P3 per the staged briefs with P2 re-aimed at
+Levy-type lower bounds on log_2 q_j for log_2 3 -- and retirement at
+return. Executed whole: the three-probe detached pass completed under
+its $36 cap (receipt gpt-5.6-sol; AUDIT: PASS), all returns graded
+(1 worth-a-node: conductor_discrepancy_orbit; 3 worth-a-note), durable
+material filed at claim level (L526 routes/leads + L372_area1_shell
+leads; x0_pin_sieve folded in place), ledger terminal-clean, handoff
+posted. The j = 8 exceptional-subtorus fund-or-kill was never funded
+(PENDING at retirement -- the parent's docket). Tranche discrepancy
+surfaced to the parent: the config re-arm gave this run a FRESH $790
+counter, so the residue reclaimed at retirement is ~$730, not the ~$35
+the grant arithmetic assumed. The consumed briefs live under
+tmp/probes/ (git-ignored); their content is reproducible from the plan
+of record and the filed entries.
 
 ## Step-budget doctrine applied
 
@@ -317,3 +300,28 @@ one as a pass.
   cells was mechanism demonstration, not plus-side exclusion). The
   even/odd-j conductor-side alternation in the standard indexing is
   the one-line check.
+
+## Three-probe pass telemetry (final-survey dispatch; current pricing)
+
+A three-probe detached pass (two literature + one compute census with
+a registered deepening) completed whole in ~41 min under a $36 cap
+with full contract compliance — receipt line, pre-registered
+FORMULATIONS incl. a mid-pass deepening extension REGISTERED BEFORE
+computation (the orbit factorization), SUMMARY verdicts, AUDIT: PASS,
+all kill tests fired. The registered-deepening pattern is the
+probe-shape's demonstrated upside: the pass's strongest object (a
+node-grade reformulation) came from the deepening, not the staged
+work items — keep licensing bounded registered deepenings in probe
+briefs. Grade+file REVIEW seat at four corpus entries (2 new leads,
+1 new route, 1 in-place fold, with evidence dirs and lint repairs)
+lands ~$18–20 in one seat — price future one-seat grade+file passes
+at that, or split drafting to SURVEY per the five-entry precedent.
+
+## Filing-home rule (canon overrides plan text)
+
+A plan that names door-resident filing homes is corrected at REVIEW:
+the scout's corpus pen is CLAIM-level leads/ and routes/ only — the
+whole doors/ subtree (a door's own leads/ included) is out of pen;
+approach-specific leads file at claim level with consumer pointers,
+and the parent folds door-side rows at its own pen. Disclose the
+deviation in the digest when a plan mis-names the home.

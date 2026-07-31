@@ -10,11 +10,14 @@ desc: |
   the CV1 interface identity, the CV2 branch criterion, the CV4
   parity criterion, the diagonal escape class with the coordinate
   weld, the failed-approach witnesses, and the adaptive stress
-  (macro and NT-guarded letter adversaries, four objectives).
+  (macro and NT-guarded letter adversaries, four objectives). The
+  demand-law flank's three exact-integer drivers (the root front's
+  independent construction, folded into this lead) live under
+  demand_law_flank/ with their own card.
 tags: []
 sources: []
 created: 2026-07-30T18:50:00Z
-updated: 2026-07-30T18:38:25Z
+updated: 2026-07-30T22:00:59Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence
@@ -28,6 +31,20 @@ updated: 2026-07-30T18:38:25Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/cv3_branch_escape.py|cv3_branch_escape.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/cv4_parity_criterion.py|cv4_parity_criterion.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|demand_law_flank/]]: Exact-integer evidence for the demand-law flank (the root front's
+independent construction, folded into this lead). main.py
+(no arguments, exits 0 = green): the greedy word from its threshold
+rule, formula (11) agreement, band/strip/carry, the cylinder tower
+walked on T itself, factor counts against the O(q^4) bound, four
+c = 2 collision certificates, three c-family certificates, the
+firing condition on real orbit data, and the positive-entropy
+boundary word. middle_row_checks.py (writes its report to the
+output directory named by its first argument; run with a scratch
+path) and mutation_controls.py: the theta = 1/4 bracket word
+generated exactly, strip, corner membership, four collision
+certificates, six mutation controls. Stdlib only; every verdict an
+integer or Fraction comparison.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/diagonal_escape.py|diagonal_escape.py]]: ...
 
@@ -125,5 +142,14 @@ Fourth implementation (audit seat):
 43,740 exhaustive tail-valuation checks; the constant word's closed
 forms; the PQ-alternating corner word with CV1's F-best identity in
 integer bit arithmetic and sign separation at every hop).
+
+The demand-law flank
+([[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|demand_law_flank/]]):
+the root front's independent exact-integer drivers for the lead's
+demand-law flank — the greedy word and its kill, the `c`-family, the
+firing condition on real orbit data, the cap-law boundary word, and
+the `θ = 1/4` middle-row certificates with mutation controls. Run
+commands and green lines on its own card; its legs run standalone and
+are not part of this directory's `main.py` gate.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/requirements.lock|requirements.lock]]: no third-party dependency (stdlib only, Python 3.13).
