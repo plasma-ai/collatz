@@ -12,8 +12,8 @@ audit is the other and has not run.
 `Statement.lean`.** `RowStatement.lean` (stage 1) states row 461's own
 sentences with the row's own hypothesis sets; `Statement.lean` (this
 stage) assembles them into the named-parts claim surface the manifest
-carries. The live source of truth is `math/lemmas.md:461` — always the
-row, never module text or these notes.
+carries. The live source of truth is the `| L619 |` row of
+`math/lemmas.md` — always the row, never module text or these notes.
 
 ## Shape
 

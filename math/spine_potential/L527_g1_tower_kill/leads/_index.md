@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T18:32:44Z
+updated: 2026-07-31T20:04:43Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads

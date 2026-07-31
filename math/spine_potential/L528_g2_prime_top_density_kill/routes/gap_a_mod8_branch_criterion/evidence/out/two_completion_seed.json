@@ -1,0 +1,183 @@
+{
+  "DISP_corner_sharp": {
+    "block_transitions": 2816,
+    "dict_values_by_next_depth": {
+      "1": [
+        0,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "min_slack": "3527560040/3486784401",
+    "nonzero_shift_events": 2040,
+    "pass": true,
+    "psi_page_weak_form_also_holds": true,
+    "sharp_bound": "t_j != 0  =>  Z_j > 2^{N_j - d_{j+1}}",
+    "word_length": 8
+  },
+  "PER_sign_law": {
+    "eventually_periodic": [
+      {
+        "period": [
+          0
+        ],
+        "prefix": [
+          1
+        ],
+        "v2_residual_last": 80,
+        "v2_strictly_increasing": true,
+        "z0_2adic_seed": "-32/3"
+      },
+      {
+        "period": [
+          0,
+          0,
+          1
+        ],
+        "prefix": [
+          1,
+          1
+        ],
+        "v2_residual_last": 277,
+        "v2_strictly_increasing": true,
+        "z0_2adic_seed": "-25184/417"
+      },
+      {
+        "period": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "prefix": [
+          0,
+          1,
+          1
+        ],
+        "v2_residual_last": 472,
+        "v2_strictly_increasing": true,
+        "z0_2adic_seed": "-2423303432/5214537"
+      }
+    ],
+    "pass": true,
+    "periodic": [
+      {
+        "Delta_P_positive": true,
+        "is_affine_fixed_point": true,
+        "period": [
+          0
+        ],
+        "z0_2adic_seed": "-8"
+      },
+      {
+        "Delta_P_positive": false,
+        "is_affine_fixed_point": true,
+        "period": [
+          1
+        ],
+        "z0_2adic_seed": "32/5"
+      },
+      {
+        "Delta_P_positive": false,
+        "is_affine_fixed_point": true,
+        "period": [
+          0,
+          1
+        ],
+        "z0_2adic_seed": "472/13"
+      },
+      {
+        "Delta_P_positive": true,
+        "is_affine_fixed_point": true,
+        "period": [
+          0,
+          0,
+          1
+        ],
+        "z0_2adic_seed": "-5720/139"
+      },
+      {
+        "Delta_P_positive": false,
+        "is_affine_fixed_point": true,
+        "period": [
+          0,
+          1,
+          1
+        ],
+        "z0_2adic_seed": "20936/1631"
+      },
+      {
+        "Delta_P_positive": true,
+        "is_affine_fixed_point": true,
+        "period": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "z0_2adic_seed": "-63256/3299"
+      },
+      {
+        "Delta_P_positive": true,
+        "is_affine_fixed_point": true,
+        "period": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "z0_2adic_seed": "-2644040/7153"
+      },
+      {
+        "Delta_P_positive": true,
+        "is_affine_fixed_point": true,
+        "period": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "z0_2adic_seed": "-251572232/9492289"
+      }
+    ]
+  },
+  "VAL_SER_two_completion": {
+    "ledger_terms_equal_seed_series_terms": true,
+    "lowbit_recursion": "A_{K+1} = 3^{r_K+2} A_K + 2^{v2(A_K)}, letter from odd part mod 8",
+    "lowbit_recursion_holds": true,
+    "odd_part_is_u_K": true,
+    "pass": true,
+    "returns_checked": 248,
+    "valuation_law": "v2(P_K z_0 + C_K) = 3K + 2R_K + 2r_K + 3"
+  },
+  "arithmetic": "exact integers and Fractions; no floating point decides anything",
+  "mutations": {
+    "deposit_sign": {
+      "log": "MUTATION REFUTED: deposit_sign \u2014 the twin's -1 breaks A_K = Q_K z_K and the valuation law with it",
+      "returncode": 1
+    },
+    "dict_plus_one": {
+      "log": "MUTATION REFUTED: dict_plus_one \u2014 the shift is read off x^min + 1, the -1-core commitment congruence, not x^min",
+      "returncode": 1
+    },
+    "sharp_bound": {
+      "log": "MUTATION REFUTED: sharp_bound \u2014 2^{N_j - d_{j+1}} is attained to within about 1.2%, so no further constant is available",
+      "returncode": 1
+    },
+    "sign_law": {
+      "log": "MUTATION REFUTED: sign_law \u2014 subcritical periodic words have NEGATIVE 2-adic seeds, never positive",
+      "returncode": 1
+    }
+  },
+  "standing": "CONVERGE-side exact evidence; tier 0, candidate rung; the finite censuses are corroboration, the identities are the proof"
+}

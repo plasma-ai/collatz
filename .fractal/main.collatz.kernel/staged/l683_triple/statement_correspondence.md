@@ -16,7 +16,7 @@ must not ride any filing or radio).
 
 Ground truth read for this transcription:
 
-- `math/lemmas.md:466` (L683's generated ledger row);
+- `math/lemmas.md`, the `| L683 |` row (a generated view — cite the row, not a line number);
 - `math/spine_potential/L683_garcia_tal_floor/_index.md` (the source card);
 - `lean/Collatz/Core/Maps.lean:34` (the frozen shortcut map);
 - `lean/Collatz/G2Divergence/OddPointExtraction.lean` (the landed

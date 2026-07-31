@@ -1,0 +1,35 @@
+{
+  "mutations": [
+    {
+      "mutation": "l315_filter",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l315_stopping_boundary",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l568_inverse_sign",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l568_collision_label",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l568_reach_count",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    }
+  ],
+  "all_killed": true
+}
