@@ -4,7 +4,7 @@ desc: |
   Current verification state for the six-lot frozen G2P docket: filed
   verdicts, exact findings, and the next unopened lot.
 created: 2026-07-31T13:33:46Z
-updated: 2026-07-31T13:33:46Z
+updated: 2026-07-31T14:51:55Z
 ---
 
 # state
@@ -13,7 +13,7 @@ The frozen source is commit
 `9b36b5b9bea603d9a4b19902368e6f029dd66905`. The verifier remains isolated:
 no merge, no subscriptions, and no inbox body read.
 
-Lots 1 and 2 are filed in `report.md`.
+Lots 1--4 are filed in `report.md`.
 
 - Lot 1's T1 cancellation/coset algebra and corrected reverse bridge survived
   exact rederivation and 10,108 enumerated reachable-form checks. Its strict
@@ -30,6 +30,25 @@ The strongest preserved instruments are
 `harness/lot2/independent_period15_boundary.py`; both have explicit negative
 controls and exact rerun commands in their READMEs.
 
-The next open docket item is lot 3, the T7 phase-cover lemma, structural
-ceiling, prime-S corollary, and Kummer P1 splitting claim. Lots 4--6 remain
-unopened and their report sections contain only pending markers.
+- Lot 3's T7 phase cover, structural ceiling, prime-S corollary, and P1
+  Kummer-splitting claim survive audit, so its verdict is
+  `refutation-failed`. A direct aperiodic-necklace generator reproduces every
+  T7 column through period 32; a separate order computation reproduces the
+  four no-exact rows; a finite-field root census attacks the P1 residue
+  criterion. The proof separately derives the Kummer degree
+  \(S\varphi(S)\), rather than inferring density from the finite census.
+- Lot 4's L647 anchor-coordinate boundedness equivalence survives audit, so
+  its verdict is `refutation-failed`. The no-wrap leg has a symbolic
+  negative-translate proof, and a disjoint parity-prefix/actual-orbit harness
+  checks 526,287 words plus long fixed-seed samples. Bounded minima in nested
+  one-class cylinders force stabilization, closing the apparent 2-adic-only
+  limit risk. Its live dependencies are all non-stale tier-1 rows.
+
+The strongest new instruments are `harness/lot3/independent_t7_cover.py`,
+`harness/lot3/independent_no_exact_rows.py`,
+`harness/lot3/independent_p1_splitting.py`, and
+`harness/lot4/independent_anchor_coordinate.py`; their READMEs give bounded
+exact rerun commands and mutation teeth.
+
+The next open docket item is lot 5, the L582 grading-record re-verification.
+Lot 6 remains unopened. Their report sections contain only pending markers.

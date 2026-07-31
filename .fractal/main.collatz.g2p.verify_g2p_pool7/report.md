@@ -11,6 +11,9 @@ Frozen bytes read by `git archive`:
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/evidence/` (`_index.md`, `main.py`, `extension_main.py`, `t7_main.py`)
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/_index.md` and its `evidence/main.py`
 - `math/g2_divergence/L568_coset_minimum_reduction/leads/periodic_conductor_order_import/_index.md` and its `evidence/main.py`
+- `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md`
+- `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_proof.md`
+- `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/` (`_index.md`, `main.py`)
 
 The plan named the last page as lot 1's sibling "section 5" bridge, but that
 page has no such numbered section. The frozen criterion's own Dependencies
@@ -313,51 +316,325 @@ batch-internal dependency chain does not pass at this filing.
 
 ## Lot 3 (goc_T7_phase_cover_P1) — restatement
 
-PENDING — attacked in a later iteration.
+Write (f_i=s_{i+1}-1), let (q) be odd,
+(o=\operatorname{ord}_q(2)), and (g=\gcd(S,o)).  The phase-cover
+lemma says that if the (L) forced-zero positions cover every class modulo
+(g), then no nonzero residue modulo (q) can have a base-(2^S) digit
+stream in (Q_\pi).  For (q=M_\pi3^r), it is enough to check
+(0\le r\le1+v_3(S)).  Its structural ceiling says (g>L) forces
+(g=S), or (g=S/2) when (S>2L), and hence makes phase cover impossible;
+a cyclic run of at least (g) depth-two blocks is sufficient when
+(3\nmid g).  The frozen table gives the resulting class counts through
+period 32 and says periods 27, 28, 29, and 31 leave no exact-decision pairs.
+
+For prime (S>3), absence from (M_\pi) of both a prime factor
+(p\equiv1\pmod S) and an (S^2) factor forces (g=1), so the cover is
+vacuous.  Lemma P1 supplies the obstruction behind this: if
+(m=\ell^e\mid S), (ell\nmid\Delta), (p\equiv1\pmod m), and
+(p\mid3^\Delta-2^S), then (3^{(p-1)/m}\equiv1\pmod p).  Equivalently,
+such unramified (p) splits completely in
+(\mathbb Q(\zeta_m,3^{1/m})), whose degree is (m\varphi(m)); for prime
+(S) the completely split rational primes therefore have density
+(1/(S(S-1))).  The later expectation about factors of the exponential
+sequence is expressly heuristic, not part of the proof.
 
 ## Lot 3 (goc_T7_phase_cover_P1) — checklist
 
-PENDING — attacked in a later iteration.
+Canonical modes:
+
+1. **Almost all upgraded to all:** absent.  T7 is pointwise in every nonzero
+   residue, and Chebotarev is used only to price a class of rational primes.
+2. **Induction presupposes termination:** absent.  The binary expansion is a
+   direct geometric series; the finite-(r) reduction is stabilization of an
+   explicit gcd.
+3. **Probabilistic/averaging heuristic as proof:** the only expected-factor
+   calculation is labeled heuristic and is not used for T7-prime or P1.
+4. **Circular Collatz-equivalent input:** absent.  T7 uses only (Q_\pi)'s
+   forced bits; P1 is finite-field algebra.
+5. **Exceptional sets dropped:** no.  The zero residue is excluded explicitly,
+   (r=0) is checked separately, and ramified primes are outside the splitting
+   density exactly as Chebotarev requires.
+6. **2-adic conjugacy misuse:** absent.  The repeated (o)-bit block is an
+   exact expansion of the rational (-n/q), not an integer-realizability
+   inference.
+7. **Finite verification overreach:** absent from the universal proofs.  The
+   period census is fenced at 32 and the P1 sample is presented as validation.
+8. **Relaxed/averaged system substituted:** absent; killing every nonzero
+   residue is a sound strengthening of killing the reachable subset.
+
+Named patterns:
+
+9. **Model-class transport instead of entailment:** not applicable.
+10. **Infinite-family uniformity from finite cases:** attacked symbolically.
+    Stabilization follows from the exact order formula, not the census.
+11. **Consequence sentences:** the ceiling, cyclic-run criterion, prime-(S)
+    corollary, splitting degree, density denominator, and four no-exact rows
+    were each attacked separately.  No false consequence was found.
+12. **Sequence inventory bounds:** (i<L), all (r\ge0), and the period
+    census ranges are explicit; the page does not export the finite census to
+    unbounded periods.
+13. **Reproducibility notes:** the pinned author gate reran; independent FKM
+    generation reproduced every T7 table column through 32, and a no-walk leg
+    reproduced the four zero-exact rows.
+14. **Verdict-word discipline:** conforming; the disposition occurs only in
+    the verdict section below.
+15. **Certified-bracket functions:** not applicable.  Factorizations,
+    multiplicative orders, root counts, and inequalities are exact and fused
+    computations fail loudly.
+16. **Decoration/no failing input:** each independent leg has an executed
+    mutation: 116 changed to 117, zero exact pairs changed to one, and the P1
+    residue changed from one to two; each exits 1 at the named assertion.
+
+Merged-orbit deduplication is inapplicable.  The evidence-tests-its-own-clauses
+discipline is met by the three independent mutations and the pinned gate's own
+teeth.
 
 ## Lot 3 (goc_T7_phase_cover_P1) — weakest steps
 
-PENDING — attacked in a later iteration.
+1. Put (a=n(2^o-1)/q).  Then (0<a<2^o) and in (\mathbb Z_2)
+
+   \[
+   -n/q=a/(1-2^o)=\sum_{j\ge0}a2^{jo}.
+   \]
+
+   The summands occupy disjoint (o)-bit blocks.  Thus the forced positions
+   are exactly \(\bigcup_i(f_i+\langle S\rangle)\) modulo (o).  Since
+   (\langle S\rangle=g\mathbb Z/o\mathbb Z), phase cover forces every bit
+   of (a) to zero, contradicting (a>0).
+2. For (r\ge1),
+   (o_r=\operatorname{lcm}(\operatorname{ord}_{M_\pi}(2),2\cdot3^{r-1})).
+   Only its 3-part changes with (r), and
+   (v_3(\gcd(S,o_r))) saturates at (r=1+v_3(S)); all other prime parts are
+   fixed.  Also (g\mid S\le3L).  If (g>L), writing (S=kg) gives
+   (k=1), or (k=2) and (S>2L); (k\ge3) would give (g\le S/3\le L).
+3. In a generator (gamma) of (\mathbb F_p^*), write
+   (2=\gamma^a), (3=\gamma^b).  The conductor divisibility gives
+   (b\Delta\equiv aS\pmod{p-1}), hence (m\mid b), proving P1.  For the
+   density, (x^m-3) is irreducible over (K=\mathbb Q(\zeta_m)): for
+   (ell\ne3), a prime of (K) above 3 has valuation one, while for
+   (ell=3) a cube root of 3 in the abelian field (K) would put the
+   non-Galois field (\mathbb Q(\sqrt[3]{3})) inside an abelian extension;
+   Capelli's (4\mid m) exceptional form is likewise excluded by the
+   valuation at 3.  Therefore the splitting field has degree
+   (m\varphi(m)), and complete splitting has Chebotarev density its
+   reciprocal.
 
 ## Lot 3 (goc_T7_phase_cover_P1) — strongest attack
 
-PENDING — attacked in a later iteration.
+The main counterexample search deliberately shared neither the author's class
+generation nor its deposit evaluation.  It generated aperiodic necklaces
+directly by FKM recursion, evaluated (C_\pi) by a closed suffix sum, split
+composites with Brent rho, and certified large probable primes by the
+complete-factor Lucas criterion.  It reproduced every pattern, class, and T7
+class count for (15\le L\le32), including 92,671/70,081 through 26.  A second
+leg with no exact-walk implementation checked all 1,914; 59,587; 1,523,320;
+and 456,064 finite-(r) pairs at periods 27, 28, 29, and 31 and independently
+found zero pairs needing exact decision.
+
+The P1 attack checked the three frozen instances from raw modular arithmetic,
+then sieved all primes through 20,000 for (ell=5,7,11,19) and exhaustively
+counted roots of (x^\ell-3) in each finite field.  Prime by prime, complete
+factorization agreed with the power-residue criterion.  The exact split counts
+were 115, 51, 17, and 7 among 2,260 unramified primes, consistent with (but not
+used to prove) the stated all-prime density.  The fresh exponent was 11.
+
+The strongest logical attack was the possible missing degree factor in the
+Kummer sentence.  The irreducibility derivation above restores the full
+(m\varphi(m)), including the ramified-base case (ell=3); no degree collapse
+was found.  All attacks therefore failed.  Runnable artifacts and printed
+records are under `harness/lot3/`; exact commands are in its `README.md`.
 
 ## Lot 3 (goc_T7_phase_cover_P1) — dependency check
 
-PENDING — attacked in a later iteration.
+At filing, the parent ledger was read from commit
+`612956f914b9df5efccc34c33508f15a4df57634`.  The T7 implication and its
+all-(r) reduction consume no claim: (Q_\pi)'s forced-bit description is a
+definition on the frozen page.  The ceiling is elementary divisor arithmetic.
+T7-prime consumes T7 within this lot plus the elementary divisor bound on
+multiplicative orders.  P1 and the Kummer splitting calculation are classical
+finite-field/cyclotomic arguments re-derived above.  Thus there is no external
+tier-0 or stale load-bearing ledger row.
+
+Dual reading of the earlier batch wounds: lot 1's bridge and lot 2's full
+period-32 product both failed their own filings, so neither may support this
+lot.  They are not needed for the standalone T7/P1 statements.  The four
+"no exact decision" rows use only the displayed T2--T4 inequality as an
+accounting classification; the independent no-walk leg re-evaluated every
+inequality and count.  Reading the phrase instead as a claim that the entire
+plus-lane boundary theorem is closed would consume the failed bridge/product
+and does **not** pass (e); that stronger theorem remains lot 2 and is not
+promoted by this verdict.  On the lot-of-record reading—T7, its stated
+structural consequences and numeric columns, T7-prime, and P1—(e) passes.
 
 ## Lot 3 (goc_T7_phase_cover_P1) — verdict
 
-PENDING — attacked in a later iteration.
+**refutation-failed** — the phase-cover proof, stabilized-(r) reduction,
+structural ceiling, prime-(S) corollary, Kummer splitting derivation, every
+T7 table column through 32, and the four zero-exact rows survived independent
+exact rederivation.  This verdict does not revive the failed period-32 boundary
+product or its bridge.
 
 ## Lot 4 (L647) — restatement
 
-PENDING — attacked in a later iteration.
+For a plus-lane block word ((d_j,g_j)), the claim defines the standard
+affine data (D_j,N_j,c_j), the one prefix cylinder modulo (2^{N_j}),
+its least positive seed (n_{\min}(j)), and
+
+\[
+\Phi_j=
+ \frac{\operatorname{rep}_{3^{D_j}}(c_j2^{-N_j})}{2^{\rho_j}},
+ \qquad 2^{\rho_j}=\frac{3^{D_j}}{2^{N_j}}.
+\]
+
+A1 identifies this coordinate exactly as
+(\Phi_j=n_{\min}(j)+c_j/3^{D_j}), with strictly positive increments in
+the second term.  Nested cylinders make (n_{\min}) nondecreasing.  Hence a
+uniform bound on (\Phi_j) along infinitely many prefixes stabilizes the
+integer ladder to one positive seed lying in every cylinder.  If the word is a
+corner word—NT, convergent ledger, and (H2_V)—the realized seed is divergent.
+Conversely, the finite-bank package and B1 identify the conductor
+representative with the actual anchor on any divergent orbit in the kill set
+and give (\Phi_j<(n+1)P_\infty) eventually.  Thus, for each fixed (V),
+emptiness of the plus-lane set
+({\mathrm{Div},\mathrm{NT},H2_V,\sum2^{-\rho_j}<\infty}) is equivalent
+to the absence of a corner word whose (\Phi_j) is bounded on a subsequence.
+Moreover (\Phi_j) is strictly increasing on every word, so there is no
+infinitely-often/eventually slack.  The claim is expressly plus-lane only.
 
 ## Lot 4 (L647) — checklist
 
-PENDING — attacked in a later iteration.
+Canonical modes:
+
+1. **Almost all upgraded to all:** absent.  Both directions quantify over the
+   exact corner-word and realized-orbit classes.
+2. **Induction presupposes termination:** absent.  Stabilization is an order
+   argument on nested finite-prefix cylinders, not orbit termination.
+3. **Probabilistic/averaging heuristic as proof:** absent.
+4. **Circular Collatz-equivalent input:** absent.  The claim is a conditional
+   equivalence of a face kill with a word law, not an assertion that either is
+   true.
+5. **Exceptional sets dropped:** the first finitely many B1 prefixes are
+   discarded explicitly; a tail bound is all the subsequence conclusion needs.
+6. **2-adic conjugacy misuse:** attacked.  Membership in every nested cylinder
+   yields one ordinary positive integer, not merely a 2-adic point, because the
+   integer minima eventually stabilize.
+7. **Finite verification overreach:** the gate says explicitly that it does not
+   prove the infinite statement.  The proof, not the samples, carries the
+   universal quantifiers.
+8. **Relaxed/averaged system substituted:** absent; direct shortcut orbits and
+   exact parity cylinders are used.
+
+Named patterns:
+
+9. **Model-class transport instead of entailment:** not applicable.
+10. **Infinite-family uniformity from finite cases:** attacked by a symbolic
+    no-wrap and nesting derivation; the finite gate is corroboration only.
+11. **Consequence sentences:** A1, strict monotonicity, NT-to-divergence, the
+    B1 bound, the fixed-(V) rendering, and the twin exclusion were attacked
+    separately.  None exceeded its hypotheses.
+12. **Sequence inventory bounds:** the block, prefix, fixed (V), corner-word,
+    and divergent-orbit inventories are all stated.  The claim does not assert
+    repulsion or boundedness on a larger word class.
+13. **Reproducibility notes:** the five-leg pinned gate reran from its SHA-pinned
+    bytes.  The independent parity-prefix route checked 526,287 words and all
+    reported counts are in a printed log.
+14. **Verdict-word discipline:** conforming; the disposition occurs only in
+    the verdict section.
+15. **Certified-bracket functions:** not applicable; all representatives and
+    inequalities are exact.
+16. **Decoration/no failing input:** changing the first deposit by one makes the
+    independent leg fail at the direct-carry comparison.  The author gate also
+    executes two central mutations.
+
+Merged-orbit deduplication is inapplicable.  Every finite gate clause has a
+named failing mutation; the infinite stabilization step is proved rather than
+claimed from the sample.
 
 ## Lot 4 (L647) — weakest steps
 
-PENDING — attacked in a later iteration.
+1. **A1/no wrap.**  For a prefix of (N) parity letters with (D) odd
+   letters, write (M=2^N,q=3^D) and
+   (Mx=qn+c).  The cylinder minimum (m\in[1,M]) is nonzero modulo (M);
+   in fact (m<M) because the plus carry (c) is odd.  The translated seed
+   (m-M<0) follows the same first (N) parity letters: before time (k<N)
+   its value differs by (3^{D_k}2^{N-k}), an even integer.  Its endpoint is
+   (x-q).  The plus shortcut map preserves strict negativity, so (x-q<0),
+   while the positive seed gives (x>0).  Thus (0<x<q), and (x), not a
+   wrapped translate, is the least positive representative of (cM^{-1})
+   modulo (q).  Multiplying by (M/q) gives A1.  The deposit recursion also
+   gives
+
+   \[
+   \Gamma_{j+1}-\Gamma_j
+   =2^{-\rho_j}\bigl(1-(2/3)^{d_{j+1}}\bigr)>0.
+   \]
+2. **Nesting/stabilization.**  Every ((j+1))-prefix cylinder is contained in
+   the (j)-prefix cylinder, so its least positive member cannot decrease.
+   If (\Phi_j\le B) cofinally along a subsequence, A1 gives
+   (n_{\min}(j)<B) there.  A nondecreasing integer sequence bounded on an
+   unbounded set of indices is globally bounded and eventually constant.  Its
+   stable value belongs to every late cylinder and, by nesting, every early
+   one; hence it realizes the entire word.  Adding the strictly increasing
+   (\Gamma_j) proves strict (\Phi_j) monotonicity.
+3. **The two directions.**  On the stabilized realizer (m), the exact anchor
+   factorization
+   (x_{r_j}+1=(m+1)2^{\rho_j}P_j), with (P_j\ge1), makes NT force
+   unbounded anchors and hence divergence.  Conversely, for an orbit in the
+   kill set, (P_j\le P_\infty<\infty) and eventually
+   ((n+1)P_j<2^{N_j}).  B1 then gives (0<x_{r_j}<3^{D_j}), so A1's
+   representative is the actual anchor and
+   (\Phi_j=(n+1)P_j-2^{-\rho_j}<(n+1)P_\infty).
 
 ## Lot 4 (L647) — strongest attack
 
-PENDING — attacked in a later iteration.
+The A1 attack avoided the author's block-product enumeration.  It exhaustively
+enumerated every binary parity prefix starting odd and ending even through 20
+letters, decoded the runs into blocks, solved both modular equations by a
+handwritten extended-Euclid routine, and ran the actual shortcut map on the
+cylinder seeds.  A fixed-seed family added 2,000 words of up to 40 blocks with
+(1\le d,g\le12).  Across 526,287 words, 2,662,854 block prefixes, and
+10,501,048 parity letters, it found no wrap, equality, decrease, nesting
+failure, MASTER failure, or disagreement between the representative and
+storage definitions of (\Phi).  Three translates in every terminal cylinder
+were simulated directly.  The one-unit deposit mutation failed immediately.
+
+The hardest noncomputational attack was the limit step: a nested sequence of
+single residue classes can converge only 2-adically in general.  Here the
+additional bounded-minimum hypothesis changes the conclusion: it forces the
+least positive integer representatives themselves to stabilize, so their
+common integer lies in every cylinder.  The suspected subsequence artifact is
+therefore absent.  The B1 converse reduces to the displayed strict threshold
+and exact factorization; no limiting interchange occurs.
+
+The pinned gate independently printed all five advertised legs.  Its finite E2
+ledger is only a calibration and cannot prove convergence, but the page does
+not use it that way.  Exact commands and the structurally disjointness record
+are in `harness/lot4/README.md`.
 
 ## Lot 4 (L647) — dependency check
 
-PENDING — attacked in a later iteration.
+At filing, `git show main.collatz.g2p:math/lemmas.md` at parent commit
+`612956f914b9df5efccc34c33508f15a4df57634` records L10, L115, L325,
+L379, L577, and L683 all `proved`, tier 1, with no stale mark.  MASTER and the
+one-class parity cylinder use L10/L115.  L683 plus L325 supplies finite
+(P_\infty) and the convergent reciprocal/anchor ledger on every divergent
+orbit; L379/L577 supply the exact plus-lane anchor coordinates and factorization.
+A1 and B1 are local algebraic mechanisms of this claim and were re-derived
+above, not external tier-0 premises.
+
+Dual reading: the frozen L647 prose calls L577(C)(D) "tier 0", but the ledger
+at the pin and the live parent ledger both give the whole L577 row tier 1.  The
+sentinel rule makes the ledger authoritative, so this is a conservative prose
+understatement, not a missing premise.  The in-flight downstream anchor-rate
+composition consumes L647 but does not serve as a premise for it; it therefore
+does not enter (e).  Under both freeze and live-ledger readings, every consumed
+claim passes (e).
 
 ## Lot 4 (L647) — verdict
 
-PENDING — attacked in a later iteration.
+**refutation-failed** — A1's wrap condition, the nesting/stabilization limit,
+strict (\Phi) monotonicity, both implications, the plus-lane scope, the
+five-leg gate, and every load-bearing dependency survived the attacks.
 
 ## Lot 5 (L582_record) — restatement
 
@@ -409,6 +686,8 @@ PENDING — attacked in a later iteration.
 
 ## Independence
 
+- **Seed integrity at PREPARE 105.2:** the placeholder grep over this node's
+  step files printed no matches; the commissioned seed has no unfilled slot.
 - **Committed-clean/no-merge at PREPARE:** `git status` printed a clean tree;
   there was no `MERGE_HEAD`; `git log --merges main.collatz.g2p..HEAD` printed
   nothing. All later writes are confined to this verifier's seed.
@@ -463,6 +742,75 @@ All decision arithmetic is exact. The Python legs use stdlib integers and
 
   ```sh
   /bin/sh -c '/usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot2/independent_period15_boundary.py --expect-l15-patterns 1934 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot2/mutation_bad_count.log 2>&1; test "$?" -eq 1'
+  ```
+
+- Lot 3's disjoint cover census is documented in `harness/lot3/README.md`.
+  Its source and two printed records are
+  `harness/lot3/independent_t7_cover.py`,
+  `harness/lot3/independent_t7_cover.log`, and
+  `harness/lot3/independent_t7_cover_L32.log`:
+
+  ```sh
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover.py --max-period 32 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover_L32.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover_L32.log
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover.py --max-period 26 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover.log
+  ```
+
+- Lot 3's independent no-exact-row source and printed record are
+  `harness/lot3/independent_no_exact_rows.py` and
+  `harness/lot3/independent_no_exact_rows.log`:
+
+  ```sh
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_no_exact_rows.py --periods 27,28,29,31 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_no_exact_rows.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_no_exact_rows.log
+  ```
+
+- Lot 3's finite-field splitting source and printed record are
+  `harness/lot3/independent_p1_splitting.py` and
+  `harness/lot3/independent_p1_splitting.log`:
+
+  ```sh
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_p1_splitting.py --prime-bound 20000 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_p1_splitting.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_p1_splitting.log
+  ```
+
+- Lot 3's three expected-failure teeth are
+  `harness/lot3/mutation_bad_count.log`,
+  `harness/lot3/mutation_no_exact.log`, and
+  `harness/lot3/mutation_p1_residue.log`:
+
+  ```sh
+  /bin/sh -c '/usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_t7_cover.py --max-period 15 --mutate-count > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/mutation_bad_count.log 2>&1; test "$?" -eq 1'
+  /bin/sh -c '/usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_no_exact_rows.py --periods 27 --mutate-zero > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/mutation_no_exact.log 2>&1; test "$?" -eq 1'
+  /bin/sh -c '/usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/independent_p1_splitting.py --prime-bound 100 --mutate-p1 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/mutation_p1_residue.log 2>&1; test "$?" -eq 1'
+  ```
+
+- Lot 3's pinned author driver, hash record, and printed gate are
+  `harness/lot3/pinned/t7_main.py`, `harness/lot3/pinned/SHA256.txt`, and
+  `harness/lot3/author_t7_gate.log`:
+
+  ```sh
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/pinned/t7_main.py > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/author_t7_gate.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot3/author_t7_gate.log
+  ```
+
+- Lot 4's disjoint parity-prefix attack is documented in
+  `harness/lot4/README.md`. Its source and printed record are
+  `harness/lot4/independent_anchor_coordinate.py` and
+  `harness/lot4/independent_anchor_coordinate.log`:
+
+  ```sh
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/independent_anchor_coordinate.py --max-exhaustive-bits 20 --random-words 2000 --max-random-blocks 40 > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/independent_anchor_coordinate.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/independent_anchor_coordinate.log
+  ```
+
+- Lot 4's expected-failure tooth is `harness/lot4/mutation_deposit.log`:
+
+  ```sh
+  /bin/sh -c '/usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/independent_anchor_coordinate.py --max-exhaustive-bits 2 --random-words 0 --max-random-blocks 1 --mutate-deposit > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/mutation_deposit.log 2>&1; test "$?" -eq 1'
+  ```
+
+- Lot 4's pinned author driver, hash record, and printed gate are
+  `harness/lot4/pinned/main.py`, `harness/lot4/pinned/SHA256.txt`, and
+  `harness/lot4/author_gate.log`:
+
+  ```sh
+  /usr/bin/python3 .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/pinned/main.py > .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/author_gate.log && cat .fractal/main.collatz.g2p.verify_g2p_pool7/harness/lot4/author_gate.log
   ```
 
 - `harness/rerun_pinned_author_gates.py` regenerates

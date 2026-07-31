@@ -101,3 +101,92 @@ updated: 2026-07-31T13:53:04Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 105.2 — report.md lots 3–4 (filed verdicts) — SURVIVED
+
+- Model stamp: Claude Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- Timestamp: 2026-07-31T15:05:48Z
+- Iteration label: 105.2
+- Central product: the verdict-bearing report at
+  `.fractal/main.collatz.g2p.verify_g2p_pool7/report.md` — lot 3
+  (`goc_T7_phase_cover_P1`) and lot 4 (`L647`) filed
+  `refutation-failed`, lots 5–6 pending with no verdict tokens — plus
+  the new harness trees `harness/lot3/` and `harness/lot4/`.
+- Verdict: **SURVIVED** — not refuted by this pass, never "verified".
+- Reason, from fresh artifacts and re-runs (all printed output produced
+  this AUDIT, under `tmp/audit/`):
+  1. Contract check clause by clause: the 38-heading skeleton intact;
+     exactly one full-spelled verdict token per lot 1–4, zero in lots
+     5–6; checklists 1–16 per filed lot covering the contract's
+     canonical modes + named patterns with n/a filed as verdicts; (a)
+     restatements verified FAITHFUL against the frozen bytes read this
+     seat — §9b's (T7) statement, the all-`r` stabilization at
+     `r = 1 + v_3(S)`, the ceiling (`g | S ≤ 3L`; `g > L` ⇒ `g = S` or
+     `S/2` when `S > 2L`), Lemma P1 at `m = ℓ^e` with degree `mφ(m)`
+     and density its reciprocal (`1/(S(S−1))` at prime `S`), the
+     expected-breaking-primes paragraph correctly classified as the
+     page's own express heuristic; L647's conventions/hypotheses-bank/
+     mechanisms/monotonicity/two-directions restated whole. Weakest
+     steps re-derived with actual algebra (Z_2 block expansion; order
+     lcm formula; generator argument + `x^m − 3` irreducibility incl.
+     `ℓ = 3` and the Capelli `4 | m` case; A1 negative-translate
+     no-wrap; nesting/stabilization; both directions). Mechanical
+     checker re-run fresh: 4 PASS lines. The checker's diff inspected:
+     only the FILED_LOTS 2→4 bump, not weakened.
+  2. Load-bearing legs re-run fresh by this seat, exit 0 with the exact
+     claimed summaries: lot 3 `independent_t7_cover.py --max-period 26`
+     (subtotal 92,671 classes / 70,081 (T7)-killed, per-period counts
+     matching the frozen §1 table), `independent_p1_splitting.py
+     --prime-bound 20000` (three frozen P1 instances residue 1; split
+     counts 115/51/17/7 among 2,260 unramified for ℓ = 5,7,11,19 with
+     exact-Fraction density comparisons), `independent_no_exact_rows.py
+     --periods 27,31` (1,914 and 456,064 pairs, zero exact-needed),
+     pinned `t7_main.py` (129/116, the 91-class prime-S layer, full
+     period-15 row); lot 4 pinned `main.py` (exit 0, five legs) and
+     `independent_anchor_coordinate.py` (526,287 words / 2,662,854
+     block prefixes / 10,501,048 parity letters, all mechanisms). All
+     four mutation teeth re-run fresh and exit 1 at their named failure
+     points (116→117 census; 0→1 exact pairs; P1 residue 1→2 expected;
+     one-unit deposit) — every leg is exit-determining and compares
+     independent computation against FROZEN constants.
+  3. Custody verified: both pinned drivers' SHA-256 match
+     `git show 9b36b5b9:<path>` exactly (`2f228a11…` for `t7_main.py`,
+     `7ba63303…` for L647's `main.py`). The preserved
+     `independent_t7_cover_L32.log` rows for L = 27–32 match the frozen
+     table column-for-column (patterns/classes/(T7) classes), so the
+     verdict's "every T7 table column through 32" is backed by a
+     preserved 501 s run whose shared rows this seat reproduced fresh
+     through 26.
+  4. (e) legs verified: live parent ledger read at commit
+     `612956f914b9df5efccc34c33508f15a4df57634`; L10/L115/L325/L379/
+     L577/L683 all tier 1 as the report states; the frozen L647 prose's
+     "L577(C)(D) tier 0" vs the ledger's tier-1 row is a real dual
+     reading resolved conservatively per the sentinel; lot 3's (e)
+     honestly fences the failed lots 1–2 (no revival of the period-32
+     boundary product; the stronger reading is explicitly filed as NOT
+     passing (e)). Verdict-word logic sound: both `refutation-failed`
+     tokens rest on exhibited attacks that failed, with real
+     structurally disjoint legs (FKM necklaces + suffix-sum + Brent rho
+     vs the author's method; parity-prefix enumeration + extended
+     Euclid + direct T simulation vs block products; a no-walk leg for
+     the zero-exact rows).
+  5. Fence check: tracked diff touches only node-tree files
+     (`check_report_contract.py`, `report_contract_check.log`,
+     `memory/`, `report.md`); untracked additions all under
+     `harness/lot3/`, `harness/lot4/`, `plans/`; no `math/`, `wiki/`,
+     `helm/` writes; subscriptions empty; inbox 0 total, seal intact;
+     Independence section carries the four 105.2 isolation results +
+     empty UUID log consistent with `memory/isolation_log.md`.
+- Fingerprint (audited-state token, recorded after all writes):
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-stream hash,
+  correct here: every product of this iteration lives under the node
+  tree, which the token excludes by design, so the corpus
+  claim-bearing surface is certified untouched. Exact command run from
+  the worktree root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool7/.fractal/main.collatz.g2p.verify_g2p_pool7/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

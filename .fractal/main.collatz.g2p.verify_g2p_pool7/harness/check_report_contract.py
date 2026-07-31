@@ -26,6 +26,7 @@ PARTS = (
     "verdict",
 )
 VERDICTS = ("refutation-failed", "refuted-as-stated")
+FILED_LOTS = 4
 
 
 def main() -> None:
@@ -47,12 +48,12 @@ def main() -> None:
         )
         body = text[start:end]
         count = sum(body.count(word) for word in VERDICTS)
-        assert count == (1 if number <= 2 else 0), (
+        assert count == (1 if number <= FILED_LOTS else 0), (
             number,
             "wrong verdict-token count",
             count,
         )
-        if number <= 2:
+        if number <= FILED_LOTS:
             checklist_start = body.index(
                 f"## Lot {number} ({lot_id}) — checklist"
             )
@@ -88,8 +89,8 @@ def main() -> None:
     assert actual <= indexed, ("unindexed harness files", sorted(actual - indexed))
 
     print("PASS report skeleton: 38 exact H2 headings")
-    print("PASS filed verdict tokens: lots 1-2 exactly one; lots 3-6 zero")
-    print("PASS checklist numbering: 1..16 for lots 1-2")
+    print("PASS filed verdict tokens: lots 1-4 exactly one; lots 5-6 zero")
+    print("PASS checklist numbering: 1..16 for lots 1-4")
     print("PASS every harness file is indexed and every indexed path exists")
 
 

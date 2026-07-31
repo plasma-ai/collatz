@@ -39,3 +39,23 @@ the report's `## Independence` section verbatim.
   issued).
 
 No isolation breach. No parked defects.
+
+## Iteration 105.2 (2026-07-31T13:55:47Z) — PREPARE
+
+- **Seed integrity**: `grep -rn '{{' .fractal/main.collatz.g2p.verify_g2p_pool7/steps/`
+  printed nothing (exit 1, no matches). No unfilled slots.
+- **Committed-clean / no-merge**: `git status --porcelain` printed nothing;
+  no `MERGE_HEAD`; `git log --merges main.collatz.g2p..HEAD` printed nothing.
+- **Merge-base**: `git merge-base HEAD main.collatz.g2p` →
+  `9b36b5b9bea603d9a4b19902368e6f029dd66905` — identical to the
+  iteration-105.1 record. Base unmoved.
+- **Seed pin**: `git cat-file -e 9b36b5b9bea603d9a4b19902368e6f029dd66905`
+  exit 0 (pin resolves).
+  `git archive 9b36b5b9bea603d9a4b19902368e6f029dd66905 | tar -tf -` streams
+  the tree (pipe status 0 0 0) — artifact readable from committed bytes.
+- **Subscriptions**: `fractal radio subs` → header row only, table EMPTY.
+- **Inbox UUID log**: `fractal radio messages` → 0 unread (0 total). No
+  arrivals to log. Inbox remains sealed (metadata listing only; no `read`
+  issued).
+
+No isolation breach. No parked defects.
