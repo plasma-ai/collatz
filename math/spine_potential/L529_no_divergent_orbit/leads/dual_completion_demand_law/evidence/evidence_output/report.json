@@ -1,0 +1,53 @@
+{
+  "lead": "dual_completion_demand_law",
+  "scope": "exact integers; finite N -- computational evidence only",
+  "max_n": 600,
+  "checks": 19,
+  "mutations_convicted": 8,
+  "scan": {
+    "scan": {
+      "first": 74,
+      "last": 600,
+      "zero_digits": 84
+    },
+    "seam": {
+      "N": 74,
+      "z_bits": 235,
+      "twin_residue": 1,
+      "circular_residue": 1
+    },
+    "cylinder_bits": 1658
+  },
+  "twin": {
+    "cores": {
+      "(1,)": 1,
+      "(1, 1, 0)": 5,
+      "(1, 0, 1)": 7,
+      "(0, 1, 1)": 10
+    }
+  },
+  "trivial_word": {
+    "trivial_word_seed_floor": 1
+  },
+  "lane_closure": {
+    "allones_segment": [
+      1,
+      74
+    ],
+    "certificate": {
+      "rbar75_bits": 224,
+      "H75": 224,
+      "is_allones": false
+    }
+  },
+  "mutation_names": [
+    "reverse the sign of delta*r in the affine square",
+    "read the greedy test with the inequality reversed",
+    "drop the endpoint-parity clause from the cylinder (divisibility modulo Q only, keeping both lifts)",
+    "use the sign-blind circular representative in the law",
+    "assert a sign-blind universal exclusion of zero conductor residue",
+    "claim a seed-floor lower bound uniform over the gap-one depth-{1,2} alphabet",
+    "drop the high-lift hypothesis from the odd-jump law (claim the jump multiplier is odd at every index)",
+    "extend the all-ones segment past the seam (claim r_bar_75 = Q_75 - 1)"
+  ]
+}

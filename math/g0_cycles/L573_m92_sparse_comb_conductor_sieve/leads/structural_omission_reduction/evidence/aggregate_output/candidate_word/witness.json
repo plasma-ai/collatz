@@ -1,0 +1,130 @@
+{
+  "standing": "computational evidence supporting a graded obstruction",
+  "scope": "word-grade necessary filters only; integer-orbit realizability and Delta|S are not asserted",
+  "corner": {
+    "K": 205632218873398596256,
+    "A": 325919355854421968365,
+    "L": 120287136981023372109,
+    "T0": 11235001691093021257301,
+    "Xstar": 17233559145553948757361
+  },
+  "conductor": {
+    "p": 17218217,
+    "Delta_mod_p2": 167629587334115,
+    "v_p_Delta": 1
+  },
+  "family": {
+    "s1": 30,
+    "s2": 116,
+    "recurrence": "s1=30; s_(m+1)=floor(84*s_m/53)+70-m",
+    "first_excess": 4,
+    "nonfinal_blocks": 91,
+    "nonfinal_excess": 94,
+    "last_nonfinal_level": 144062514742485083173,
+    "final_letter": 120287136981023372016,
+    "word_rung": 92,
+    "all_odd_ancestor_depth": 20,
+    "depth20_window_population": 5720670179806640,
+    "assignments": 268435456,
+    "distinct_residues": 17218217,
+    "zero_residue_assignments": 16,
+    "base_residue": 5643540,
+    "selected_deviation_indices": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "zero_witness": {
+    "mask_decimal": 5406935,
+    "mask_hex": "0x5280d7",
+    "shifted_deviation_indices": [
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      35,
+      37,
+      40,
+      42
+    ],
+    "shifted_positions": [
+      {
+        "m": 20,
+        "position": 908385
+      },
+      {
+        "m": 21,
+        "position": 1439753
+      },
+      {
+        "m": 22,
+        "position": 2281921
+      },
+      {
+        "m": 24,
+        "position": 5732136
+      },
+      {
+        "m": 26,
+        "position": 14398817
+      },
+      {
+        "m": 27,
+        "position": 22820809
+      },
+      {
+        "m": 35,
+        "position": 908572616
+      },
+      {
+        "m": 37,
+        "position": 2282267221
+      },
+      {
+        "m": 40,
+        "position": 9086084047
+      },
+      {
+        "m": 42,
+        "position": 22823570397
+      }
+    ],
+    "S_mod_p": 0
+  },
+  "certificates": {
+    "least_gap_margin": 106,
+    "least_ballot_margin": 718,
+    "least_tail_margin": 34,
+    "least_budget_slack": 53987017090148347500549,
+    "least_budget_slack_k": 2
+  },
+  "control": "none"
+}

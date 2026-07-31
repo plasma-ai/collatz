@@ -1,0 +1,107 @@
+{
+  "outcome_label": "Partial result",
+  "result": "candidate defect reduction and demand-exactness inputs, the margin-deficit brackets, and a reproduced word-frame obstruction; actual integer realizability remains unproved",
+  "pass": true,
+  "processes": [
+    {
+      "name": "defect",
+      "command": [
+        "<external:python>",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/defect_reduction.py",
+        "--output-dir",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/defect"
+      ],
+      "returncode": 0,
+      "stdout_nonempty": true,
+      "pass": true
+    },
+    {
+      "name": "candidate_word",
+      "command": [
+        "<external:python>",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/candidate_legal_word_probe.py",
+        "--output-dir",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/candidate_word"
+      ],
+      "returncode": 0,
+      "stdout_nonempty": true,
+      "pass": true
+    },
+    {
+      "name": "independent_word",
+      "command": [
+        "<external:python>",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/independent_word_verify.py",
+        "--construction-output",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/candidate_word",
+        "--output-dir",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/independent_word"
+      ],
+      "returncode": 0,
+      "stdout_nonempty": true,
+      "pass": true
+    },
+    {
+      "name": "mutation",
+      "command": [
+        "<external:python>",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/mutation_audit.py",
+        "--driver",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/candidate_legal_word_probe.py",
+        "--output-dir",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/mutation"
+      ],
+      "returncode": 0,
+      "stdout_nonempty": true,
+      "pass": true
+    },
+    {
+      "name": "exactness",
+      "command": [
+        "<external:python>",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/exactness_and_margin.py",
+        "--output-dir",
+        "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/exactness"
+      ],
+      "returncode": 0,
+      "stdout_nonempty": true,
+      "pass": true
+    }
+  ],
+  "reports": [
+    {
+      "name": "defect",
+      "report": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/defect/defect_result.json",
+      "pass": true,
+      "detail": "14/14"
+    },
+    {
+      "name": "candidate_word",
+      "report": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/candidate_word/result.json",
+      "pass": true,
+      "detail": "22/22"
+    },
+    {
+      "name": "independent_word",
+      "report": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/independent_word/verify_result.json",
+      "pass": true,
+      "detail": "16/16"
+    },
+    {
+      "name": "mutation",
+      "report": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/mutation/mutation_result.json",
+      "pass": true,
+      "detail": "6/6"
+    },
+    {
+      "name": "exactness",
+      "report": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.p3_asymptotic_bridge/math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/structural_omission_reduction/evidence/aggregate_output/exactness/result.json",
+      "pass": true,
+      "detail": "20/20"
+    }
+  ],
+  "witness_check": {
+    "pass": true,
+    "detail": "reach=17218217, hits=16, mask=0x5280d7"
+  }
+}
