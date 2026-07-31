@@ -2469,3 +2469,15 @@ negative with unusual redundancy.
 | 130.2 bookkeeping: 20.14 debt rows 1/2/5/8 | surveyed and graded this iteration | DEBT CLEARED (grades above; additive — the 20.14/130.1 rows stand as history) | | | | this section |
 | 130.2 bookkeeping: 20.14 debt rows 4/3/6/7 | queued behind width 4, never launched | NOT SURVEYED — debt carried (af_2adic_transposition first slot of the next relaunch, then kregular_mahler_automatic, naive_boundary_dimension_method, wf_recurrent_stream_citations); NEW queue candidates from this sweep's grades: SV 2007 pull, BV IJNT 2011 pull (cheap R1-closures) | n/a | | | next relaunch order |
 | 130.2 bookkeeping: 20.14 cut rows (all 5) | dead-at-plan plan records | stand untouched (opt-in conditions checked at 130.2 PREPARE, none met) | n/a | per stated conditions | | plan record |
+
+Additive mark (130.2 tail REVIEW seat): the detached EXPERIMENT tail
+seat purged `tmp/experiment/` per its scratch-reset rule before reading
+the tail plan's stand-down order — the two probe directories
+(FORMULATION.md + MANIFEST.sha256) no longer exist on disk; the seat's
+SUMMARY.md documents the purge and the rule conflict honestly. The two
+probe rows above stand UNCHANGED: their decisive evidence is the inlined
+integer certificates (3^89 < 2^144, 199² < 5·89², 3^11 < 2^18), re-run
+and re-verified PASS at this seat, and quoted inline in the corpus
+filings — the tmp paths were provenance, never load-bearing citations.
+Canon-friction note for the operator: the detached EXPERIMENT scratch
+purge and tail redeployment interact destructively (orientation_events).

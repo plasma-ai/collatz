@@ -718,3 +718,15 @@ file with verify-only orders and a no-duplicate-radio clause
 Standing canon-revision evidence for the operator: the runner should
 detect a completed iteration (HEAD commit label matches the current
 run.iter) before re-deploying the per-step seats.
+
+## Tail friction: detached EXPERIMENT purge deletes completed probe scratch (130.2 tail)
+
+The re-deployed detached EXPERIMENT seat correctly stood down per the
+tail plan but FIRST executed its unconditional scratch-purge rule,
+deleting the completed 130.2 probe directories (manifests included);
+its SUMMARY.md documents the conflict. No loss — decisive certificates
+are inlined in ledger + corpus filings and were re-verified at the tail
+REVIEW seat — but the pattern is standing operator evidence: the
+EXPERIMENT purge rule needs a completed-iteration guard (same class as
+the tail-redeployment detection), and future tail plans should note
+that probe scratch does NOT survive the detached tail seat.
