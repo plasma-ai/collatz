@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:47:20Z
-updated: 2026-07-31T16:46:37Z
+updated: 2026-07-31T17:19:47Z
 ---
 
 # memory
@@ -20,7 +20,7 @@ verdict.
 [[isolation|isolation]]: Current isolation facts for the blind second-cycle BARRIER/STEPCL vehicle.
 
 [[report|report]]: Second-independent-cycle adversarial report for the frozen BARRIER and
-STEPCL docket, with Lot A complete and Lot B explicitly pending.
+STEPCL docket, with contract-complete candidate verdicts on both lots.
 
 ***
 

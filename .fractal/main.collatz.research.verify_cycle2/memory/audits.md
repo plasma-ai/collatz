@@ -62,3 +62,63 @@ updated: 2026-07-31T16:46:37Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_cycle2/.fractal/main.collatz.research.verify_cycle2/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## Claude (Fable 5, claude-fable-5) — 2026-07-31T17:28:17Z — 111.2
+
+- **Central product:** the completed two-lot report `memory/report.md` — Lot B
+  claim STEPCL, candidate package verdict **refuted-as-stated** (docketed
+  strengthened transport theorem carried only by the external tier-0 sibling
+  route; the page's 10-turn/6-straight exact-verification claim exceeds the
+  sole runnable carrier's 3+3 fixed-spine scope; `prune_census.py` exits zero
+  after deletion of every deep census row), with the three preserved Lot B
+  harness legs under `memory/harness/` and the two priority-6 verdict
+  deliveries (parent UUID `4023E2FB`, root copy UUID `B3EBE1AA`, verdicts
+  spelled in full, report and harness paths named).
+- **Verdict: SURVIVED** — not refuted by this pass.
+- **Reason, from my own re-runs and reads:** (1) Contract complete — all ten
+  mandated headings in docket order, Lot B (a)–(e) with all 8 canonical modes
+  and 8 named patterns as explicit verdicts, the two pointed-elsewhere
+  disciplines filed separately per contract, header block extended with the
+  Lot B six-file tree and both digests, independence section carrying the
+  four isolation facts plus a distinct Lot B second-cycle separation
+  paragraph, verdict words in full throughout, Lot A sections preserved (the
+  diff removes only the pending stubs and superseded isolation phrasing).
+  (2) The decisive findings reproduced on MY OWN fresh `git archive`
+  extraction at `tmp/audit/pin_b_audit`: both SHA-256 digests match; the page
+  states no canonical-range/exact-drift/asymmetric-bounds theorem while
+  `evidence/_index.md` lines 38–41 attribute the strengthened transport
+  lemma to the sibling `transport_window_induction` route; page lines
+  206–207 claim "Verified exactly on 10 turns and 6 straight steps" while my
+  own independently written eligibility counter over `main.py`'s nine-rung
+  `SPINE` returns exactly 3 turns + 3 straights (36 cells); `main.py` line
+  200 labels bounded loops (`A<=12, K<=8, r<=12, S<=8, n in [-3,4]`) as
+  "every fan step". (3) All three legs re-ran green from the report's exact
+  commands against my extraction, and every negative control fails for the
+  stated reason with status 1 (cyclic leg: `bad_q`/`bad_divisor`/`bad_twist`;
+  carrier leg: `inject_transport`/`repair_shift_scope`; mutation leg:
+  `add_gate` turns the zero-exit 7-row mutant into `FAIL census row count:
+  7 != 38`) — no leg is decoration. (4) The (e) read matches the live parent
+  ledger row-for-row (L315/L261/L375 tier 2; L34/L146/L580 tier 1;
+  L337/L545/L568/L600/L601 tier 0; L419 refuted; none stale), and the dual
+  readings are filed exactly where the tier-0 rows would be consumed beyond
+  coordinates. (5) The (c)(1) conductor-splitting identity and (c)(2)
+  parallel-vector reduction re-derived by hand and correct. (6) Radio
+  sent-log shows both Lot B deliveries; memory wiki update/lint clean;
+  `git diff --quiet HEAD -- math wiki helm` confirms no corpus write.
+- **Nits (not defects):** the report's Lot B code-tree bullet lists the five
+  evidence files without restating that the sixth inventory file is the claim
+  page itself — recoverable one line above; the cyclic leg's normal run
+  prints per-witness `PASS` lines only for a fixed witness list, but its
+  controls prove the checks are live.
+- **Fingerprint** (recorded after all writes): token
+  `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` — the empty-blob hash: the
+  claim-bearing corpus surface carries no changes (every write of this pass
+  sits under the excluded memory/node trees; the tracked project diff and
+  untracked project files outside them are empty). Exact command run:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_cycle2/.fractal/main.collatz.research.verify_cycle2/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research.verify_cycle2/.fractal/main.collatz.research.verify_cycle2/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

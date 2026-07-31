@@ -3,7 +3,7 @@ name: report
 title: Second-cycle verification report
 desc: |
   Second-independent-cycle adversarial report for the frozen BARRIER and
-  STEPCL docket, with Lot A complete and Lot B explicitly pending.
+  STEPCL docket, with contract-complete candidate verdicts on both lots.
 tags: []
 sources: []
 created: 2026-07-31T16:35:40Z
@@ -50,40 +50,72 @@ updated: 2026-07-31T16:36:27Z
   `wiki/nodes/verify.md`; the dependency ledger was read only as the parent
   branch's committed bytes with
   `git show main.collatz.research:math/lemmas.md`.
+- **Lot B claim page:**
+  `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
+- **Lot B code tree:**
+  `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/`
+  (`_index.md`, `main.py`, `phase_orders.py`, `prune_census.json`, and
+  `prune_census.py`).
 
-Lot B's frozen page and code tree were deliberately not read in this pass. Its
-headings below are the plan-mandated pending stubs, not a verdict.
+- **Lot B context pages:**
+  `math/g2_divergence/L568_coset_minimum_reduction/_index.md`,
+  `math/wall/sign_datum/L146_additive_sign_datum/_index.md`, and
+  `math/spine_potential/L315_reaching_one_iff_kills/_index.md`.
+- **Lot B pinned dependency/context cards read:** L261
+  (`math/wall/wallb/d1/L261_cf_ladder/_index.md`), L337
+  (`math/g0_cycles/L337_necklace_gcd_package/_index.md`), L545
+  (`math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md`),
+  L600/L601 (their claim folders under `math/g1_tower/`), and the cited sibling
+  route
+  `math/g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index.md`.
+  The sibling route was read only to determine whether it, rather than the
+  frozen STEPCL tree, carried the docketed strengthened transport lemma.
+- **First-cycle record read, not evidence:** the page names verifier report
+  commit `2d729e2a`; its STEPCL section at
+  `.fractal/main.collatz.research.verify_postrepair/memory/verify_report.md`
+  was read solely to fence off its preserved algorithms.
+
+- **Lot B artifact authentication:** the claim-page SHA-256 is
+  `0a543e28d630ca4f0a3a473627ade149a9fdc244ce311a4f42134c046a52aaee`;
+  `evidence/main.py` is
+  `6a1849e252fc859ba822c9862a2ad2fd6e61bd5ed8e4de1cd68df1c8a4b44a43`.
+- **Filing-time ledger authentication:** the parent-branch ledger SHA-256 is
+  `44d5b9cda1b636e42ec37f5a7e54358227f6382d6d32910d787c91749e43bb92`.
 
 ## Independence
 
 - **Committed-clean/no-merge boundary.** PREPARE printed a committed-clean
   worktree, absent `MERGE_HEAD`, and no merge commit in
-  `main.collatz.research..HEAD`. The later node-owned plan, isolation record,
-  report, and harness writes are the expected current-pass changes; no corpus
-  path was edited.
+  `main.collatz.research..HEAD`. The Lot B boundary recheck again printed
+  `MERGE_HEAD absent` and no merge commit; it showed only the current `111.2`
+  plan as an untracked post-PLAN item. The later node-owned report, harness,
+  and plan writes are the expected current-pass changes; no corpus path was
+  edited.
 - **Merge-base and the pre-adjudicated outward merge.** The original isolation
   base was the frozen pin
-  `481aa091a36a0ab7c77f9bca3de595b024b3ff88`. The current command output gives
-  `HEAD = 4c69f8d4f45e328317ef40b72778a0330c900804`, parent
+  `481aa091a36a0ab7c77f9bca3de595b024b3ff88`. The Lot B command output gives
+  `HEAD = c58c8283f47598ad4ba2ec89de5094e87e646b2c`, parent
   `c064fd443687931d1646484f950c58c7d221922e`, and merge-base
   `4c69f8d4f45e328317ef40b72778a0330c900804`. The cause is exactly the standing
-  pre-adjudicated case: `git merge-base --is-ancestor HEAD
-  main.collatz.research` returned yes; the reverse returned no; the parent
-  contains merge `5f2b16df` of this node; `main.collatz.research..HEAD` is
-  empty; and no parent commit or merge entered this worktree. The new literal
-  base is therefore recorded and the blind proceeds.
+  pre-adjudicated outward-integration case recorded at the first pass: the
+  parent contains merge `5f2b16df` of this node through commit `4c69f8d4` and
+  no parent byte entered the worktree. After Lot A's own commit, neither tip is
+  an ancestor of the other and `main.collatz.research..HEAD` contains exactly
+  this node's Lot A commit `c58c8283`; the literal base remains `4c69f8d4`.
 - **Pin resolution.** `git cat-file -t
   481aa091a36a0ab7c77f9bca3de595b024b3ff88` printed `commit`.
 - **Archive read.** `git archive` at that pin produced the L315 context card
-  and exactly four Lot A files. Every target byte was read from that extracted
-  archive, never from a working tree. `git ls-tree -r --name-only` independently
-  printed the same four-file Lot A inventory.
+  and exactly four Lot A files in the first pass. A fresh, separate Lot B
+  extraction produced exactly six STEPCL files plus the commissioned context
+  cards; `git ls-tree -r --name-only` independently printed the same six-file
+  lead inventory. Every target byte was read from those extracted archives,
+  never from a working tree.
 - **Subscriptions.** `fractal radio subs --json` printed `[]`. No subscription
   was created.
 - **Inbox seal.** `fractal radio messages --json` printed `[]` (0 unread, 0
   total). There are no inbox-arrival UUIDs to log, and no body was opened.
-- **No delegation or cross-docket read.** This leaf spawned nothing. It did not
-  read Lot B, PERTIF, or ALET.
+- **No delegation or cross-docket read.** This leaf spawned nothing. It read
+  Lot B only after Lot A's filed pass and did not read PERTIF or ALET.
 - **Second-cycle separation.** The author's route is the frozen driver's ledger
   parser, direct forward ghost/cycle iteration, two-atom truth table, forward
   offset-product enumeration, and k-step forward-feedback construction. The
@@ -96,6 +128,16 @@ headings below are the plan-mandated pending stubs, not a verdict.
   described below, and its decisive artifact attack is a digest-authenticated
   complete-tree carrier census. Neither is a rerun or paraphrase of either
   prior route.
+- **Lot B second-cycle separation.** The first-cycle record's STEPCL harness
+  used determinant-normal fan generation, breadth-first subgroup closure and
+  cardinality ratios, exhaustive lane residues/CRT reconstruction, and
+  Miller--Rabin plus order-cofactor tests. The author uses a fixed
+  Stern--Brocot spine, forward subgroup cycling, iterative CRT merge, and
+  complete trial division. Those routes were off-limits. This pass instead
+  used primitive-root coordinates with baby-step/giant-step discrete logs and
+  a bulk smallest-prime-factor sieve, together with a digest-authenticated
+  carrier census and mutation audit. The referenced first-cycle report was
+  record only and supplied no evidence for any verdict.
 - **Ordering.** Lot A precedes Lot B only because the docket says so. The lots
   share no files and cite neither one another; there is no batch dependency.
 
@@ -321,16 +363,278 @@ not the disjoint mathematical leg.
 
 ## Lot B claim STEPCL — (a)–(e)
 
-Pending — next iteration. Lot B's frozen page and evidence were not read, no
-part (a)--(e) judgment was attempted, and no verdict is filed here.
+**(a) Restatement in my own words.** As docketed, STEPCL says that one frozen
+lead tree carries: the exact recurrence of consecutive conductors as a
+bilinear step identity; a beta-general transport theorem with canonical carry,
+exact normalized drift, and asymmetric sign bounds; determinant-mode formulas
+for every positive unimodular fan, with the projection lemma and the exact
+turn-quotient criterion; seven named deep conductors with quotient order
+greater than two and one explicit turn outside both signed `<2>` cosets;
+automatic closure after adjoining the beta generator 3; and closed-form
+orientation, beta, and phase transport at every admissible fan rung. The whole
+filing also carries its finite C1/C2/C3 scopes, seven phase/order certificates,
+the bounded PRUNE census, the premise-fenced stride collapse, and the 19-check
+`main.py` leg as filed.
+
+**Frozen-package findings.** Three attacks succeeded.
+
+1. The docketed strengthened transport theorem is not carried by the complete
+   six-file STEPCL tree. The claim page neither states nor proves its canonical
+   range, exact drift, or asymmetric bounds. The only substantive Markdown
+   mention is on `evidence/_index.md`, which expressly says that the sibling
+   `transport_window_induction` route carries the lemma; `main.py` performs a
+   finite check. The cited sibling page does contain the candidate theorem and
+   proof, but it is outside the frozen STEPCL tree and is tier-0 route material.
+   The first-cycle report itself treated that transport package as a sibling,
+   not as a STEPCL premise. Thus the current one-claim, all-parts docket has a
+   missing carrier; reading the cross-link as a premise instead fails part (e).
+2. The page says its closed-form shift was verified exactly on 10 turns and 6
+   straight steps of a continued spine. In the complete target tree,
+   `main.py` is the only source containing that check; its fixed nine-rung
+   `SPINE` reaches only 3 eligible turns and 3 eligible straights (36
+   sign/beta cells). `phase_orders.py` certifies seven recorded beta-zero
+   phases, while `prune_census.py` computes incidence data and does not verify
+   the generic shift. The stated 10+6 reproduction has no runnable carrier in
+   the package.
+3. `prune_census.py` is a generator, not an exit-determining certificate for
+   the claimed full census. Deleting every deep report in a scratch mutation
+   changed 38 rows/14 nontrivial rows to 7/0, removed all six later C1 rows, and
+   still produced `done; JSON written` with status zero. Adding a 38-row
+   read-back gate made the same mutation fail. This is the generated-artifact
+   defect class named by the corpus's evidence-gating law.
+
+**(b) Audit-checklist verdicts, item by item.**
+
+- **"almost all" quietly upgraded to "all": not applicable.** No density-one
+  argument occurs. The fan theorems quantify algebraically over their stated
+  unimodular inventory.
+- **induction that presupposes termination: not applicable.** The conductor and
+  fan arguments are identities. The depth-46 Stern--Brocot reconstruction is a
+  bounded generator and is not used to assume Collatz termination.
+- **probabilistic or averaging heuristics presented as proofs: not triggered.**
+  Every load-bearing calculation is in an exact finite unit group or follows
+  from determinant algebra.
+- **circular use of a statement equivalent to Collatz: not triggered.** L568 is
+  the coordinate/target setting and its missing minimum remains explicitly
+  open. STEPCL proves no Collatz kill.
+- **exceptional sets dropped from density arguments: not applicable.** There is
+  no density argument or exceptional set.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:
+  not applicable.** The claims concern conductor unit groups and do not infer
+  an integer orbit from a symbolic shift.
+- **finite verification (~2^71) cited as more than base-case coverage:
+  triggered on the evidence surfaces.** C1 is honestly seven-conductor data and
+  C3 is expressly evidence plus inference. The universal fan/BETA formulas
+  have valid page proofs. But `main.py` labels a bounded loop
+  `x lies in +/-<2,3> at every fan step`, and the page's 10-turn/6-straight
+  exact-verification sentence exceeds the only shift-checking source's 3+3
+  fixed-spine scope. Those reproducibility claims are finite-coverage
+  overreach even though the underlying symbolic theorem survives.
+- **convergence of a relaxed or averaged system standing in for the actual
+  orbit: not applicable.** No convergence statement is used.
+- **Model-class transport instead of entailment: not applicable.** No
+  axiom-system or certificate-class extension is classified.
+- **Uniformity over an infinite family asserted from finitely many instances:
+  triggered in the `main.py` BETA-CL label, not in the theorem.** Its loops are
+  `2 <= A <= 12`, `1 <= K <= 8`, similarly bounded `r`, and
+  `-3 <= n <= 4`. The page's determinant proof supplies the actual universal
+  result; the finite run alone does not.
+- **Consequence sentences are claim surfaces: decisive findings.** The current
+  all-parts sentence includes a transport theorem absent from the target tree,
+  and the exact 10+6 verification sentence has no carrier there. By contrast,
+  attacks on “the closure obligation dissolves” failed: the text dissolves only
+  the `<2,3>` class obstruction and retains DL-POSITION, orientation attachment,
+  and the consumer-window weld.
+- **Sequence quantifiers carry inventory bounds in the claim text: otherwise
+  satisfied.** The arbitrary-fan theorem states positivity, determinant-one,
+  unit, and conductor hypotheses; C1, C2, and C3 are separated; PRUNE states
+  depth and divisor bounds. The strengthened transport theorem's own `D,D_p>1`
+  inventory appears only on the sibling page, reinforcing rather than curing
+  the missing-carrier finding.
+- **Reproducibility notes are claims: partly refuted.** Fresh archived reruns
+  produced exactly 19 `ok` rows and `all checks passed`, seven complete phase
+  certificates, and a byte-identical 38-row PRUNE JSON with 14 nontrivial rows.
+  The 10+6 shift assertion did not reproduce from any target source, the
+  universal BETA output label exceeds its loops, and the census generator exits
+  zero after its claimed deep rows are deleted.
+- **Verdict words spelled in full: satisfied.** The frozen record and this
+  report use `refutation-failed` and `refuted-as-stated` in full.
+- **Certified-bracket functions fail loudly: not applicable.** No capped
+  numerical enclosure is returned as a certificate. The bounded divisor search
+  reports only divisors it actually finds.
+- **A harness leg with no failing input is decoration: failed for the full
+  PRUNE census.** The mutated seven-row output remains a successful author run,
+  so the advertised 38-row/six-deep-witness content is not exit-determining.
+  The other finite components do have red inputs: a wrong q, divisor, twist,
+  phase, factor, mode, carry, or orientation sign makes their relevant check
+  fail. The preserved second-cycle controls exhibit several of these.
+
+**Pointed-elsewhere disciplines.** Merged-orbit deduplication is not applicable;
+there is no orbit ensemble. The evidence-tests-every-clause discipline fails at
+the 10+6 shift-verification and full-census claims. The anatomy's evidence-home
+law is also violated as filed: `phase_orders.py`, `prune_census.py`, and the
+generated `prune_census.json` sit loose at `evidence/` root, and `main.py` does
+not aggregate the other two runs.
+
+**(c) Three weakest steps re-derived.**
+
+1. **Conductor and strengthened transport algebra.** Put
+   `e=2^A-3^K`, `e_p=2^{A_p}-3^{K_p}`,
+   `e'=2^{A-A_p}-3^{K-K_p}`. Direct expansion gives
+
+   `e = 2^{A-A_p} e_p + 3^{K_p} e'`.
+
+   Under the sibling theorem's explicit hypotheses, let
+   `D=|e|`, `D_p=|e_p|>1`, `epsilon=sign(e)`,
+   `u=3^beta 2^t<D`, and choose `1<=y_t<D` with
+   `y_t D_p = sigma u (mod D)`. Then
+   `s_t=(y_tD_p-sigma u)/D` is integral. For `sigma=+1`, its numerator
+   lies strictly between `-D` and `D D_p`; for `sigma=-1`, it lies
+   between `0` and `D(D_p+1)`. The excluded endpoints `s_t=0,D_p`
+   would force `D_p|u`, impossible because `gcd(D_p,6)=1`. Hence
+   `1<=s_t<=D_p-1`. Reducing the step identity modulo `D_p` gives
+
+   `s_t = -sigma epsilon 3^{beta-K_p}(e')^{-1}2^t (mod D_p)`.
+
+   Division gives the exact drift
+   `y_t/D=s_t/D_p+sigma u/(D D_p)`. If `B=min_t s_t` and the offset
+   interval has endpoints `t_-,t_+`, monotonicity of `u` yields exactly
+   the displayed plus ceiling and minus floor. Thus the theorem is true, with
+   the `D_p>1` boundary essential; what fails is its inclusion in this package.
+2. **Fan closed form, quotient criterion, and PROJ.** If
+   `det(v,u)=det(v,r)`, primitivity of `v=(A,K)` gives `u=r+nv`; modulo
+   `D=|2^A-3^K|`, this yields `E(u)=2^{nA}E(r)`. If the determinants
+   have opposite sign, `u+r=nv` and
+   `3^S E(u)=-2^aE(r)`, so `xH=-3^{-S}H`. Since
+   `|det(v,r)|=1`, `gcd(S,K)=1`; since `3^K in H`, the quotient order
+   `q` divides `K`, hence `gcd(S,q)=1`. Therefore the turn closes in
+   `{H,-H}` exactly when `q=1`, or `q=2` and `3H=-H`. For `m|D`, the
+   reduction on units is surjective and carries `H_D` onto `H_m`; its induced
+   quotient map proves `q_m|q_D`. The negative-`n` straight edge case also
+   survives, with `2^{nA}` read as a modular inverse.
+3. **BETA absorption and closed-form sign/beta/phase shift.** The two fan
+   formulas put every twist in `+/-<2,3>` immediately. Writing
+   `e_{pp}=eta D_{pp}` gives
+   `e'^{-1}=eta x^{-1}D_{pp}^{-1}` modulo `D_p`, hence
+   `gD_{pp}=-sigma epsilon eta 3^{beta-K_p}x^{-1}`. Substitution gives
+   precisely
+
+   `TURN: sigma'=+sigma epsilon eta, beta'=beta+S, phase=-(A_p+a)`
+
+   and
+
+   `STRAIGHT: sigma'=-sigma epsilon eta, beta'=beta,
+   phase=-(1+n)A_p`.
+
+   Independently, primitive-root coordinates and baby-step/giant-step logs
+   reproduced all nine C1 small-divisor q values over the seven conductors and
+   the C2 twists `886` and `2979`, outside both signs, with local lcm 40. The
+   premise-fenced stride collapse is also valid: when
+   `gcd(K,phi(D))=1`, the K-power map is bijective on the unit group and on
+   `<2>`, so `3^K in <2>` forces `3 in <2>` and
+   `s=A K^{-1} mod ord_D(2)`; `(1,2,7)` correctly kills the unpremised form.
+
+**(d) Strongest attacks.** The strongest successful attack was the
+digest-authenticated complete-tree/source-coverage census, followed by the
+PRUNE mutation. It distinguishes a theorem from a sibling-link/check, proves
+the 10+6/3+3 mismatch, and demonstrates a zero-exit seven-row mutant.
+
+The strongest unsuccessful mathematical attack targeted the turn criterion,
+projection direction, negative straight coefficient, BETA nonnegativity, and
+orientation signs. It failed under the derivations in (c) and the structurally
+new cyclic-coordinate run. An attempted overreading of BETA-CL as satisfying
+the index window also failed because the page explicitly retains
+`3^{beta'}2^{r+T}<D_p` as DL-POSITION. The C3 “next” language likewise resists
+overreach: it is expressly inference and not used by C1/C2.
+
+**(e) Dependency check against the live parent ledger.** At filing time L315
+and L261 are proved at tier 2; L34 and L146 at tier 1; L375 at tier 2; and L580
+at tier 1, all without stale marks. L337, L545, L568, L600, and L601 are proved
+at tier 0; L419 is refuted at tier 0; none of these rows is stale.
+
+On the narrow filed reading, L261's certified convergents and L146's orientation
+atoms are coordinate vocabulary, L568 is the home/target setting, L545 names a
+condition on the still-open DL-POSITION route, L600/L601 are unused conditions,
+and L580 is expressly disclaimed. The conductor, fan, projection, beta, shift,
+and stride formulas are re-derived on the STEPCL page, so L337 is only their
+named general home. That reading would pass (e) for the mathematical core.
+
+The required dual readings fail. If L337, L545, L568, L600, or L601 supplies a
+substantive premise rather than coordinates/conditions, its tier is 0; consuming
+the superseded L419 statement is worse, since it is refuted. For the docketed
+strengthened transport lemma specifically, there are only two readings:
+internal-to-STEPCL leaves no statement/proof carrier, while supplied by the
+explicit sibling link consumes tier-0 route material with no live ledger claim.
+The latter fails (e) outright. Lot A and Lot B cite neither one another and
+share no files, so there is no batch-internal dependency or cycle.
 
 ## Lot B — disjoint reproduction leg
 
-Pending — next iteration. No Lot B harness exists yet.
+The preserved harness is under
+`.fractal/main.collatz.research.verify_cycle2/memory/harness/`.
+
+The author obtains q by cycling powers until 3 enters `<2>`, walks a fixed
+Stern--Brocot spine, merges PRUNE congruences iteratively, and uses complete
+trial division. The first-cycle harness instead generated determinant-normal
+fans, computed subgroup cardinalities by breadth-first closure, enumerated all
+lane residues, and used Miller--Rabin plus cofactor tests. My finite
+reproduction places each small prime-power witness in a primitive-root cyclic
+coordinate, obtains logs of 2 and 3 by baby-step/giant-step, and reduces q and
+signed membership to exponent congruences; a bulk smallest-prime-factor sieve
+certifies the small group orders. It cannot share a forward-power stopping,
+BFS-closure, CRT-lane, fan-generation, Miller--Rabin, or per-value
+trial-division bug.
+
+Rerun with stdlib-only Python 3.13.12 and exact integers, no floats:
+
+```sh
+.fractal/main.collatz.research.verify_cycle2/tmp/venv/bin/python -B \
+  .fractal/main.collatz.research.verify_cycle2/memory/harness/lot_b_cyclic_q
+
+.fractal/main.collatz.research.verify_cycle2/tmp/venv/bin/python -B \
+  .fractal/main.collatz.research.verify_cycle2/memory/harness/lot_b_docket_presence \
+  --artifact-root .fractal/main.collatz.research.verify_cycle2/tmp/pin_b
+
+.fractal/main.collatz.research.verify_cycle2/tmp/venv/bin/python -B \
+  .fractal/main.collatz.research.verify_cycle2/memory/harness/lot_b_prune_mutation \
+  --artifact-root .fractal/main.collatz.research.verify_cycle2/tmp/pin_b \
+  --scratch-dir .fractal/main.collatz.research.verify_cycle2/tmp/execute
+```
+
+The cyclic leg reports seven conductors, nine q witnesses, both C2 residues,
+and lcm 40. Its failing inputs are `--control bad_q`, `bad_divisor`, and
+`bad_twist`; each printed `RESULT=FAIL` and returned nonzero. The carrier leg's
+opposite-side inputs are `--control inject_transport` and
+`repair_shift_scope`; both remove the corresponding finding and make the leg
+fail. The mutation leg's `--control add_gate` inserts the missing count gate and
+makes the seven-row mutant nonzero.
 
 ## Lot B — verdicts
 
-Pending — next iteration. No candidate verdict has been issued.
+- Exact conductor step identity and recorded gcd riders:
+  **refutation-failed**.
+- Strengthened beta-general transport lemma as mathematics:
+  **refutation-failed** under its `D,D_p>1` hypotheses; as a filed component of
+  this frozen STEPCL package: **refuted-as-stated**, because its carrier is the
+  external sibling route, not this tree, and the cross-link reading fails (e).
+- Fan closed form, (PROJ), turn criterion, seven C1 q witnesses, explicit C2
+  failure, and C3 at its stated evidence/inference grade:
+  **refutation-failed**.
+- BETA-CL and all-admissible-rung sign/beta/phase transport:
+  **refutation-failed**.
+- Seven phase/order certificates and the premise-fenced stride collapse:
+  **refutation-failed**.
+- The literal 19-row `main.py` run: **refutation-failed** at its actual finite
+  scope. Its universal BETA label, the page's uncarried 10+6 verification, and
+  the exit-insensitive full PRUNE census: **refuted-as-stated** as evidence and
+  reproducibility claims.
+- **Candidate package verdict: refuted-as-stated.** The missing docketed
+  theorem carrier is independently fatal to the one-claim all-parts package;
+  the reproduction-scope and evidence-gating defects supply two further fatal
+  filed-part errors. The universal mathematical conductor/fan/BETA core itself
+  survived.
+- **Verdict delivery:** parent inbox UUID `4023E2FB`; root countersigner copy
+  UUID `B3EBE1AA`, both priority 6 with this report and harness paths named.
 
 ## Attacks that failed
 
@@ -350,6 +654,23 @@ Pending — next iteration. No candidate verdict has been issued.
 - The fixed-constant continuity attack failed: the first control is one, so
   finite-modulus drift genuinely costs order `2^k`, while unbounded exactness at
   fixed drift forces zero error.
+- The STEPCL conductor-recurrence attack failed by direct expansion; all eight
+  recorded gcd riders also survived exact Euclidean checks.
+- The straight/turn formula attack, including a negative straight coefficient,
+  failed because determinant one forces the exact parallel-vector normal form
+  and negative powers are legitimate units modulo the conductor.
+- The projection-direction attack failed: reduction on unit groups is
+  surjective for every divisor and induces the required quotient map, so local
+  q orders divide the global one.
+- The seven-conductor/C2 counterexample search failed under the independent
+  primitive-root/BSGS computation: all nine local q values, both twists, and
+  the lcm-40 obstruction reproduced exactly.
+- The BETA sign/phase attack failed after substitution into the transported-base
+  equation. The attempted window overreading also failed because the page keeps
+  DL-POSITION as a separate open restriction.
+- The attempt to refute the filed stride formula with `(1,2,7)` failed because
+  that witness violates `gcd(K,phi(D))=1`; it kills only the unpremised form,
+  which the page already disclaims. The premised form survived.
 
 ## Verdict summary
 
@@ -358,4 +679,9 @@ Pending — next iteration. No candidate verdict has been issued.
   Lot A file. The mathematical mechanism, direction law, censuses, Type-M
   ceiling, ray, collapse, and classification otherwise survived; the evidence
   driver also leaves the exact census clauses unwatched.
-- **Lot B / STEPCL:** pending — next iteration; untouched in this pass.
+- **Lot B / STEPCL:** candidate verdict **refuted-as-stated**. The current
+  one-claim docket includes a strengthened transport theorem whose only carrier
+  is an external tier-0 sibling route; the frozen STEPCL tree additionally
+  lacks its claimed 10-turn/6-straight verification and its PRUNE generator
+  accepts a seven-row deletion with status zero. The conductor/fan/PROJ/C1/C2/
+  BETA/phase/stride mathematics otherwise survived the attacks recorded here.

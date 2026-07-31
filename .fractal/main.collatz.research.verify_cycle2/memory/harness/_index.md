@@ -6,21 +6,27 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:35:40Z
-updated: 2026-07-31T16:37:37Z
+updated: 2026-07-31T17:19:47Z
 ---
 
 # harness
 
 [[_index|..]]
 
-[[harness/README|README]]: Bounded rerun commands and disjointness notes for the exact Lot A scaling,
-missing-carrier, and evidence-coverage mutation legs.
+[[harness/README|README]]: Bounded rerun commands and disjointness notes for the exact BARRIER and
+STEPCL reproduction, carrier, and evidence-mutation legs.
 
 [[harness/lot_a_coverage_mutation|lot_a_coverage_mutation]]: ...
 
 [[harness/lot_a_docket_presence|lot_a_docket_presence]]: ...
 
 [[harness/lot_a_scaling|lot_a_scaling]]: ...
+
+[[harness/lot_b_cyclic_q|lot_b_cyclic_q]]: ...
+
+[[harness/lot_b_docket_presence|lot_b_docket_presence]]: ...
+
+[[harness/lot_b_prune_mutation|lot_b_prune_mutation]]: ...
 
 ***
 
