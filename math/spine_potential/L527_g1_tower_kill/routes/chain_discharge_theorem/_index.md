@@ -130,3 +130,16 @@ The `+1` is spent at the `(xhat + 1)` clock bound (both branches need
 `nu(w) = M >= 1` integrality at the LOCK; ghost sizes are decreed, not
 cylinder-computed. Twin: rides `x − 1`, no cycle claim. Consumption is
 H_K-only (reading-indifferent).
+
+## Cross-reference: the pd decision horizon (3.17)
+
+The pd-anchor recurrence rate law above (forward existence within
+`12.24·log₂(2M(x̂_t+1))` letters, seed-dependent budget) has a decision
+companion in the same `1/α = 3/(5 − 3log₂3)` certificate family:
+pd-ness of an integer site `y + 1 = 2^L H` is DECIDED within
+`K*(H) − 1 < 12.24·log₂H` steps, seed-free and site-local — the pd
+decision horizon on
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
+(candidate rung; exact integer certificate `2·32^k ≤ 27^k H³`).
+Distinct statements: that one decides a flag, this one guarantees an
+anchor exists ahead; neither subsumes the other.

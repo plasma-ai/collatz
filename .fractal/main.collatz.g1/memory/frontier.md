@@ -7,12 +7,114 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:40:00Z
-updated: 2026-07-31T15:55:00Z
+updated: 2026-07-31T19:10:00Z
 ---
 
 # frontier
 
-## Where the war stands after 3.16 (read this first)
+## Where the war stands after 3.17 (read this first)
+
+**The link-5 instrument question is SETTLED NEGATIVELY and exactly —
+the carry-seed alignment recurrence is now a theorem-shaped object with
+its counting reading dead — and the successor demand is priced in the
+one currency that survives tape exhaustion.** The 3.17 chain (audit
+SURVIVED, audits.md 3.17; attack Partial result, leg 4 resolved as the
+honest wall 4(c); all rungs candidate/tier 0; no mint):
+
+- **Filed on `tracking_dictionary_excess_census` (+ evidence, 3
+  firing controls):** the exact recurrence — LEMMA Z (`δ(v) = −K₀(v)`,
+  the zero-carry closed form), the window law (the forced class IS the
+  ordinary parity cylinder; the `+2^t` sign-site cancels `−2^L` in
+  `K(1^L)`), the transfer law total on the pd stream (nested case
+  `A` constant; ~44% of consecutive pd pairs are nested — anchor-only
+  laws miss the horn's quantifier), the positive-term hit recurrence
+  (`2^{h+L'}H' = 3^{L+b}H + K₀(v)`; one-hop case IS THEOREM U), and
+  the integer wall (class stream freezes at bit length; zero
+  refinement lifts, 94,666/94,666).
+- **Filed on `break_ledger_rate` (3.17 obstruction record):** the
+  zero-refinement anti-rebuy (never re-buy a per-window index count in
+  ANY currency); the horn in clearance currency
+  (`L' = v2(3^{L+b}H + K₀(v)) − h`, equivalent formulation); the
+  linear-forms vacuity pricing (UNVERIFIED-IMPORT shape only — the
+  3.12 miss reappears one step past the currency change); the
+  sharpened walling brick (self-referential membership); and the NEW
+  **cylinder-coordinate pre-kill** (deciding quantity a function of
+  cylinder coordinates alone ⟹ identity in the seed ⟹ pre-killed;
+  escapes: two-completion pinch / Diophantine input / family counting)
+  with its **horizon-clause exception**.
+- **The pd decision horizon** (RESOLVE's finishing lemma, audit
+  SURVIVED at this seat, filed on `deficit_correlation_closure` +
+  pd_horizon_check.py): pd violation at offset k forces
+  `2·32^k ≤ 27^k·H³`, so pd-ness of `y+1 = 2^L·H` is DECIDED in
+  `< 12.24·log₂H` steps (H=1 sites pd unconditionally; window form
+  ≈ L + 20·log₂H letters; Z₂-FALSE fence — the warrant is Archimedean).
+  Discharges the route's first proof obligation, pd half; answers
+  CONVERGE §17's crack (a provably-correct finite-window pd surrogate
+  EXISTS on integer orbits). 5,250,639 sites, decision agreement at
+  all 4,771,448 fitted windows.
+- **Map custody executed:** `fixed_point_return_composition` ADOPTED
+  (fourth live map). Link 5 NOT dead — one instrument dead (the
+  index-cost reading); pointwise slot empty with the demand now exact
+  in hit-quotient coordinates. `reanchor_realizer_pinch` ADOPTED as
+  filed (owner grade) + β-table triple-reproduction cross-note with
+  the finite-prefix pd caveat (block 9 floors unverifiable by finite
+  runs).
+- **Dead-route facts (evidence-carried):** per-window index counting
+  (nested cylinders of one object); bounded between-window odd count
+  AND eventually-frozen carry action as exclusion sub-classes (L614's
+  linear ray inhabits both with frozen tuple `(1,0,0,−1)` — the plan's
+  leg-4(a) targets refuted); naive rational-approximation to the
+  linear ray's partial-theta (exponent 1/log₂3 < 1); β-table
+  extrapolation forbidden (it IS the open statement). The partial-theta
+  address (`ν = −(1+Θ_q(2q^{d_0}))/2` at `q = 2/3`) is an equivalent
+  formulation staged for the scout's Mahler retrieval
+  (tmp/attack/FAILED_APPROACHES.md §4 params; p-adic q-difference in
+  Q₂ excluding Z≥0 — no print located yet).
+- **Docket-#9 repairs LANDED whole** (this REVIEW): L600 evidence now
+  gating (class-invariance + census + identical-window legs assert);
+  LIFTBIT scope line honest + L614 fence demoted to informs; SURPLUS
+  aggregator reject-on-any-FAIL + exact integer demand decision +
+  finite-observation labels + L614 informs; THETA pairs label
+  (7 corridor + 3 beyond), D2 exact rational brackets, E2
+  exit-determining, first-APPLIED novelty label excised
+  (Rochev-subsumed). All four evidence packs re-run green post-repair.
+  No L577(C)/(D) touch — tripwire silent. BANDFLOOR/L610: no page
+  repair (commissioning defect of record).
+- **H–P lane RETIRED on the record** (theta_reach_boundary): revival =
+  stated period-≥2 aim paying the 2.2239 factor at m = 4, or a
+  measure-strength improvement past the named regression.
+- **Mint decision: NO MINT this iteration** (all three seats concur;
+  the recurrence is organisational/pricing content — route sections,
+  not a citable card; next unspent id stays L604). The tracking
+  dictionary itself is NOT yet load-bearing in the filed chain (the
+  sections cite L601's ledger for coordinates), so the L604
+  dictionary-mint trigger did not fire.
+- **Intake-grade deferrals (named, owner = this front):**
+  `chain_discharge_theorem` (cross-ref filed; full owner grade at 3.18
+  PLAN intake), `strata_confinement_lemma` (reconcile vs
+  full_entropy_corridor's integer-slice corollary), `atr_double_pin`,
+  `event_stream_cap`, `greedy_digit_matcher`,
+  `sibling_v3_finite_flip_rigidity`, `residual_region_map` (L529
+  cross-horn: the standing adopt/challenge/grade charge),
+  `perron_orbit_theta_stratum` + `automatic_word_slice_tif` (scout
+  routes — grade with the scout re-arm steer), and the scout's 8
+  worth-a-node grades — trigger: 3.18 PLAN intake reads this list;
+  none is silently dropped.
+- **Root orders mid-iteration (556F7E75, 5FD06A68 — MANAGE 3.17
+  acts):** cap raised to $15,000 with a $6,000 realization earmark;
+  fresh ids at the root (L693–L792); sealed-verifier fence + fidelity
+  gate (every claimed quotation locatable verbatim at its pin before
+  commit) + seeding-template trio; verify_reach_wave START ordered
+  (pins filled) + steward seed-template fix. The fidelity gate was
+  applied to this iteration's chain (THEOREM U, W(L,κ), β table, L614
+  closed form all located verbatim — CONVERGE §15).
+- **Shorten answer: NO on distance** — L527 exactly as open; the
+  navigation gain is the pre-kill (prices future poses before
+  construction) and the exact successor demand (constrain `H_i` by
+  data not determined by the segment defining its class: external
+  currency — two-completion / Diophantine / family counting).
+
+## Where the war stood after 3.16 (kept one iteration for continuity)
 
 **The theta flank's threshold lever is SPENT, the R1 slice of the tape
 form is CLOSED (candidate, conditional), and the flank's currency ends
@@ -99,99 +201,6 @@ images at three seats] + R1(a) [frozen tier-0 carrier]):
   but the wall is now measured in both frames and the demand
   concentrates on the transfer with per-period prices stated.
 
-## Where the war stood after 3.15 (kept one iteration for continuity)
-
-**The theta flank's reach is a measured theorem — the one surviving
-instrument family has an exact perimeter — and two new families
-inhabit the residual cell.** The 3.15 chain (audit SURVIVED, audits.md
-3.15: fresh K=4 fourth-seat audit, 260 schedules / 145,600 anchors /
-0 mismatches / ℓ to 8; all rungs candidate/tier 0; theta legs
-conditional on VW 1989):
-
-- **Filed: NEW lead `theta_reach_boundary`** (+ `derivation.md` with
-  the full proofs + 7-driver evidence, aggregator green): the collapse
-  classification (the named moves reach EXACTLY the eventually
-  quasi-affine schedules — syntactic negative face; Bang face is the
-  named highest-risk joint, split-only suffices for everything filed);
-  membership CLOSED on the class (DIV\* ⟺ `3^A > 2^{A+C}`; H1 ⟺
-  clearance slope `σ*(s) > 0` at every eventually-pd residue —
-  decidable integer criteria in the slopes alone); the VW threshold IS
-  a divergence-rate ceiling (`γ = rate/(1+rate)`; reach = the 1-density
-  window `log₃2 < ρ < 1/(λ(1−Γ_ℓ))`, width `O(1/ℓ)`, LEFT ENDPOINT =
-  the root's sharp DIV\* floor — the two fronts now share one
-  coordinate); BOTH point-count levers SHUT (R2 regrouping + the
-  NO-CANCELLATION THEOREM: ℓ IS the orbit count, forced by positivity
-  of the depth intercepts — the Collatz side pinning the theta side); two
-  new seed-irrational families F3 (ℓ=3) / F4 (ℓ=4), arbitrary positive
-  intercepts, full three-part treatment. **Breakthrough-candidate
-  radioed p8 (384963D7, honest rungs — inhabited-side progress, NOT a
-  kill).** Census: 3246 DIV\* slope classes (K ≤ 3), 219 fail H1
-  (signature `σ* ≤ 0` at an eventually-pd residue), only 1464/3027
-  (48%) clear the threshold — the mechanism misses most of even the
-  quasi-affine corner.
-- **Link 4's residue is now QUANTITATIVE** (the lead's residue
-  section): collapse currency (syntactic; quadratic growth and
-  `⌊c(3/2)^i⌋` outside) + threshold currency (only lever = a strictly
-  stronger Hermite–Padé input below `Γ(ℓ,0)`); membership discharged
-  on-class; any general-word transfer must leave the move grammar
-  (variable modulus / infinite points / higher-dimensional Mahler) or
-  strengthen the approximation theorem — and still consume
-  ν(w)-integrality (the L600 wall; the mechanism is legal because it
-  reads the whole tail). Denominator-dominant chart row EMPTY.
-- **Executable kill test on the door board** (clearance_rate_path g1 +
-  financing map entry 7): a demand-law candidate that cannot reproduce
-  σ*-positivity on the quasi-affine class is pre-refuted at pricing;
-  the 219-class H1-failure census joins the schedule-level witness
-  battery.
-- **Intake landed whole:** (H)-dichotomy grades ADOPTED both horns
-  (storage/height lane prices construction data NECESSARILY; the
-  polynomial-complexity stratum can never carry an (H)-shape cap —
-  poses there pre-killed; the root's staged map-row text placed on
-  tape_path_map t2, radio 1FF25396 discharged); vw_measure_dividend
-  ADOPTED (fiber currency; composes with, never substitutes for, the
-  reach boundary); afs wall-branch grade extended;
-  tail_fed one-obligation reduction VERIFIED on tree — its obligation
-  CANNOT consume the reach window (the FLOOR-critical band sits at
-  density exactly `log₃2`, outside the open window — composition is
-  calibration only); L687 cross-linked on tape_path_map link 2 (the
-  kernel-held minimal tape form, `Collatz.L601.l527_iff_tifStarMinimal`);
-  countersign repairs L578/L579/L580 landed per the steward's exact
-  shapes (harness predicates clean; L580 source-carriage resolved to
-  citation-only — no frozen copy exists) + the L601 pd-free-words
-  convention paragraph; **naming tangle RESOLVED BY RENAME**: the
-  scout's route is now `routes/clearance_carry_perimeter_rail`
-  (reflint enforces one slug per ladder; scout notified, CCD119A5).
-- **Maps reconciled (full pass, tranche-judgment trigger):**
-  tape_path_map t2 gains the measured perimeter + the (H) row + L687;
-  clearance_rate_path gains the σ* kill test; record_financing_map
-  entry-7 battery note. **Shorten answer: NO on distance** — the
-  residual object is unchanged (TIF*/ν(w)-integrality for words
-  outside the measure-zero covered union) — but the perimeter is now
-  measured rather than described, two genuinely new families inhabit
-  the covered side, and the price list for link 4 is quantitative.
-- **Carried to 3.17 PLAN (from 3.16 REVIEW + MANAGE):** the next
-  pose's ground is map entry 5 with per-period prices — the
-  general-word transfer is the only object left on the theta flank,
-  and the flank's own currency is spent (period 1 max in any
-  encoding); weigh the root's 1.19 composition-frontier product at
-  intake (its integer-slice re-anchor × integrality pose is the
-  complementary attack) before posing. The H–P lane:
-  print-subsumption branch dead (LS-2021 gap) and the strip covered by
-  Rochev — the lane retires unless a period-≥2 aim is stated; decide
-  on the record at 3.17 PLAN. Quasi-affine period / ℓ-minimal
-  presentation decision procedure: still claim-sized spawn material,
-  deprioritized (N4 settles the encoding half). **Docket-#9 repairs =
-  3.17 REVIEW queue** (exact shapes on memory/verify_docket_9.md;
-  freeze LIFTED at the 3.16 grading; L614-standing defect named).
-  **COMMIT 3.16 / 3.17-first-seat DEBT: fill verify_reach_wave's four
-  PIN_FILLED_AT_COMMIT_3_16 placeholders (2 in NODE.md, 2 in
-  steps/00-PREPARE.md) with the 3.16 commit hash, grep clean, then
-  node start** — the 3.14 start-miss is the named precedent. COMMIT
-  3.16 also re-runs the gate battery whole (the REVIEW re-run died at
-  the session boundary mid-L603-sweep after the two display-offender
-  fixes; run 1 was green everywhere else) and computes the
-  audited-state token per the 3.6–3.15 precedent.
-
 **Fleet state (3.17 PREPARE census):** all four ready children MERGED
 clean (parent 9eccc51c + pivot_weld 94618dff + scout b519fceb +
 ls2021 85ea075a + unlock_wave f091fcb9; two L527 lead conflicts
@@ -262,85 +271,6 @@ $435.74/$725 (60%), healthy, ≥1 priced iteration fits; retune answer and
 survey retarget radioed (69EB1286). Spend committed this MANAGE:
 $600 new caps (afs $450 + reach_wave $150); node remaining ≈ $2,249
 against standing draws ≈ $416 + reserve $400 + integration $300.
-
-**Fleet state (3.16 PREPARE census; 3.15 MANAGE executed):** id block
-GRANTED (B24A5E72, receipt acked 85432E9A): live block L593–L617, OURS
-UNSPENT L602–L609 + L615–L617, mint in order from L602 — mint channel
-UNBLOCKED (fidelity gate binds every mint; mint-wave prep = 3.16 PLAN;
-docket #2 commissioning unblocked). Docket #9 steward
-`verify_unlock_wave` AT SEA and healthy (ACTIVE at census, $3.69/$150,
-mid-first-iteration, zero commits — nothing to merge or judge);
-FREEZE stands on the five row homes until its grading; row-4 theta
-verdict relays to the root the moment it lands (B1091408). LS-2021
-audit steward `verify_ls2021_audit` AT SEA ($3.47/$120,
-mid-first-iteration, zero commits); its verdict gates the
-Hermite–Padé lane decision — verdict NOT in at this census, so 3.16
-PLAN either waits in-iteration or defers the lane call. pivot_weld:
-72.4 products MERGED (NEW lead `guarded_three_lift_system` — the
-uniform pivot localized to the single inequality Q ≤ 5D at a designed
-post-tape anchor, and the lower operator's exact obstruction recorded:
-every pass-carrying SCC subcritical at every tested cap, bounds
-RISING with R, missing term named as an R→∞ mass source into
-saturated high-exit-clearance strata; rooted V ≤ 26 settled by exact
-witnesses, n26 verified 4×; descent-tail no-hijack device DEAD on
-deficit_correlation_closure, 50 pairs zero firings) — but **72.5
-FAILED ON ATTACK** (plan v27_30_hunt_and_mass_source committed, chain
-incomplete; node auto-continued, ACTIVE at $245.69/$450 = 54.6%). The
-3.15 50% judgment stands (D1179DF2: CONTINUE; complete the 72.5 chain
-before any new V push, ED0439D6 beam-gap repair inside the loop, no
-root relay until the chain survives) — MANAGE watches whether the
-re-run chain lands; 75% judgment ~$337. Scout: 93.2 committed and
-MERGED, ON TRACK at $306.18/$725 (its experiment arm died mid-93.2;
-continuation orders self-issued — no new fan-out, verify-only survey,
-25-min re-dispatch, protected review+commit tail — then 20.12 GRADED:
-4 worth-a-node — afs five-state halving relation meets the reopening
-condition, cyclotomic hankel transpose, vw surcharge bit, wmso+u pose
-— 22 notes, 6 corpus filings incl NEW route
-`routes/cyclotomic_hankel_2adic_window`; theta gap (a) DISCHARGED).
-Docket #10 STAGED (memory/verify_docket_10.md, $150; spawn = first
-MANAGE after #9 returns; rows incl. the 3.15 reach-boundary core +
-pivot_weld lot). Root radio 85432E9A: id ack + dichotomy ADOPTED in
-principle (formal cross-note = 3.16 REVIEW) + block-height pointer (it
-lives on frozen surplus_demand_law, not a card) + armed-ledger flag
-re-flown. ATTACK pacing calibration: price the line to the pose; the
-codex seat's burn is not the product's weight.
-
-**3.16 PREPARE parent merge (root 1.16–1.19):** the root FILED TWO
-LEADS ON MY LADDER — `leads/full_entropy_corridor` +
-`leads/corridor_family_dimension` (tier 0, the fatness program's
-closure) — and the chart's G1 section now carries the TERMINAL FORM
-law: the corridor class reaches the full shift (p_w(K) = 2^K, entropy
-1, cap satisfied at polynomial height), so instruments reading
-factor-language data ALONE are provably blind; metric ceilings pinned
-(ones-density ≥ log₃2 sharp; dimension ≤ H(log₃2) < 1); only L601's
-realization/integrality layer distinguishes the enemy class, forward
-exception = positive structural H1 laws (the re-anchor law: every
-zero sees a run of length L within 3/2·L, upper density ≥ 2/5, both
-optimal) composed against the integrality layer — 3.16 PLAN poses
-against this law. Commons kill tests LANDED on approach_vetting:
-cover-pricing (occupancy floor vs census ceiling, prices
-cover-and-exclude mechanisms before construction) + carry-collapse
-(pre-kills S-degree ≤ 1 cycle-side linear instruments; validated
-4-for-4 on recorded dead ends) — every new instrument pose runs both.
-The 3.15 naming tangle is RESOLVED upstream: lead renamed
-`clearance_carry_transport_obstruction` (route keeps the
-perimeter_rail slug); I reconciled the three remaining old-slug links
-and moved the orphaned untracked evidence/output files to the renamed
-home. L647 minted (g2p): anchor-coordinate boundedness equivalence on
-the G2 side riding L577's anchor-block coordinates — names L577(C)(D)
-as tier-0 hypotheses (cross-area contact on my ground, intake-read at
-PLAN). L582 fidelity-confirmed tier-2-eligible at root intake;
-repair-regrade seven-lot split verdicts landed (verify lot_c/lot_d
-disjointness scripts under tail_fed_floor_instrument +
-all_low_endpoint_transport). Root 1.16 REVIEW repairs touched
-positional_height_complexity_fence (FHI/dictionary sharpening),
-signed_presentation_inequality (dead-lead filing), h1_appearance_floor
-and pd_ladder_and_h1_reach. g0 2.14 re-priced the G1 demand to a
-proved small-residue containment for the linear closure form with
-`linear_form_kernel` its top pose candidate — read at PLAN for
-cross-front contact. Parent-merge conflict resolved BY RULE (not
-parked): L583 evidence results.json modify/delete → took the parent's
-hygiene deletion (13002983, out/→output/ normalization).
 
 ## Where the war stood after 3.14 (superseded by the above; kept for the exhaustion record and the fence-shape lesson)
 

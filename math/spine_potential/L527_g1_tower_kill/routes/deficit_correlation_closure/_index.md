@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-07-30T22:49:42Z
+updated: 2026-07-31T18:53:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure
@@ -27,7 +27,9 @@ law's exhaustive checker, the periodic deficit law and staircase
 exclusion, the constructed k = 2 witnesses at V = 5 and V = 7, the
 no-hijack/steering census, the pd-anchor clearance census, the
 atom-flatness measurement, the one-bit-past-horizon defect decay,
-and the ceiling-tail modular sieve with its reverse-tree deepening.
+the ceiling-tail modular sieve with its reverse-tree deepening, and
+the pd-decision-horizon decision-agreement harness (5,250,639 sites,
+three firing mutation controls).
 
 ***
 
@@ -67,7 +69,9 @@ cofinality clause; nothing here is a divergence statement or H1 progress.
    ceiling kills the entire future INSIDE the word — every designed
    anchor A_1..A_{m−1} is pd and every earlier pd flag and clearance is
    word-decided, unconditionally (candidate proof; the one-page
-   pd/Q-word-decidability writeup is the route's first proof obligation).
+   pd/Q-word-decidability writeup is the route's first proof obligation —
+   the PD HALF is discharged at candidate rung by the pd decision
+   horizon section below (3.17); the Q half stays owed).
    The no-hijack condition of post_tape_entry_theorem COROLLARY C is
    thereby not a second open problem: options (a) and (c) of that lead's
    localization merge into the single statement below. Feasibility:
@@ -491,3 +495,76 @@ the door's Ψ-form bar on
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
 (clause (ii) on the residual cell — the height-arrival diagnosis) before
 any spawn.
+
+## The pd decision horizon, exact integer form (3.17; discharges the pd half of the first proof obligation)
+
+**Tier 0 (author-recorded); every clause Candidate proof unless labeled
+otherwise.** This is the general, exact-integer form of the ceiling
+kill's closure-lag clause, and it discharges this route's named first
+proof obligation ("the one-page pd/Q-word-decidability writeup") for the
+pd half, at every integer site; the designed-word case follows a
+fortiori (its `0^L` tail drops the score ceiling ≥ 5 per letter,
+closing the horizon inside the word).
+
+**LEMMA (pd decision horizon).** Let `y ≥ 1` be an integer,
+`y + 1 = 2^L H` with `H` odd. If `k ≥ 1` and
+`3·v2(T^k(y)+1) − 2k > 3L` (a pd violation at offset `k`), then
+**`2·32^k ≤ 27^k·H³`** — so `k < 3·log₂H / log₂(32/27) =
+12.2394…·log₂H`. *Proof.* Put `a = v2(T^k(y)+1)`, so `2^a ≤ T^k(y)+1`.
+The kernel-held clock (`two_pow_mul_iterate_add_one_le` in
+`lean/Collatz/SpinePotential/L527_G1TowerKill/Statement.lean`) gives
+`2^k(T^k(y)+1) ≤ 3^k(y+1) = 3^k 2^L H`, hence `2^{a+k} ≤ 3^k 2^L H`.
+Cube; the violation is the integer inequality `3a ≥ 3L + 2k + 1`; so
+`2^{3L+5k+1} ≤ 27^k 2^{3L} H³`, and cancelling `2^{3L}` gives
+`2·32^k ≤ 27^k H³`. ∎ The certificate is the kernel's own `3³ < 2⁵`
+localized at the present term; the budget is `H` alone, never the size
+of `y`.
+
+**Corollaries (each one line).** (a) *Pure-tower sites are pd*: at
+`H = 1` the certificate `2·32^k ≤ 27^k` is unsatisfiable for every
+`k ≥ 1` — `y = 2^L − 1` is pd unconditionally, at every depth. (b)
+*Decision form*: with `K*(H) = min{k ≥ 1 : 2·32^k > 27^k H³}`
+(exact-integer computable, `K*(1) = 1`), `y` is pd ⟺ no violation at
+any offset `1 ≤ k < K*(H)` — pd-ness decided by a look-ahead of
+`< 12.24·log₂H` steps. (c) *Word-window form*: every consulted depth is
+clock-bounded (`a ≤ bitlen(2^L H·3^k) − 1 − k`), so pd-ness of `y` is a
+function of the first `W* + 1` parity letters, `W*` an explicit integer
+function of `(L, H)`, numerically `≈ L + 20·log₂H`. On the H1 anchor
+stream this budgets the `i`-th anchor's pd certificate at
+`L_i + O(log₂H_i)` letters — the same `H_i` that carries the 3.17
+valuation law (the carry-seed recurrence section on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]).
+(d) *The two-completion fence, load-bearing*: on `Z₂` the surrogate is
+FALSE — any finite window followed by `1^M` violates at the window's
+edge, so no finite window certifies pd-ness of a general 2-adic point;
+the warrant is positivity + the Archimedean clock (escape (i) of the
+door bar's cylinder-coordinate pre-kill), NOT any cylinder identity.
+Never quote (b)/(c) without the integrality/positivity hypothesis.
+
+**Machine leg.** [evidence/pd_horizon_check.py](evidence/pd_horizon_check.py)
+(stdlib, exact integers; decision-agreement harness): seeds 1..8191 +
+deep witnesses (6375, 5673, 3831) — 5,250,639 sites; 2,675,491
+violations, every one satisfying the exact certificate; 4,771,448
+fitted `K*`-windows with window decision ≡ full-prefix decision at ALL
+(2,464,599 pd / 2,306,849 non-pd); 2,403,962 `H = 1` sites all pd; max
+`K*` 265; measured slack — actual horizons ≈ `1.26·log₂H` against the
+proven `12.24·log₂H` (consistent with this route's measured
+`≈ 1.15·log₂z`; tightening needs a better clock, not better
+bookkeeping). Three mutation controls fire at their named laws
+(`m_certificate_flip`, `m_zero_horizon`, `m_h1_forbidden`); a
+modest-shrink (`H²`) mutation does not fire on this data — recorded as
+the slack measurement, not a gating defect.
+
+**Prior art inside the corpus (cite-for-shape; no novelty claimed).**
+Item 1's ceiling kill is the same instrument in real (log) form at a
+designed launch; this section adds the exact integer certificate
+(kernel-composable, no logs), the seed-free site-local statement, the
+decision/window forms, the `Z₂` fence, and the `H`-currency weld to the
+recurrence stream.
+[[spine_potential/L527_g1_tower_kill/routes/chain_discharge_theorem/_index|chain_discharge_theorem]]'s
+rate law is the same certificate family as forward existence
+(seed-dependent budget); this is a decision law with a seed-free
+site-local budget. Kernel: `d3Term_le_bound` is the global bound; this
+is its localization. Verification state: 3.17 chain (RESOLVE-authored;
+attached-audit SURVIVED per the owning front's audits.md — a rung
+confirmation, never a tier).
