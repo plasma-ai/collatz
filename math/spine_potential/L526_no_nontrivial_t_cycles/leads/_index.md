@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-07-31T00:01:17Z
+updated: 2026-07-31T01:28:15Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -93,6 +93,15 @@ exactly that. Piecewise translations of a Cantor set are the habitat of
 Juschenko-Monod extensive amenability, so "amenable or paradoxical, for the
 three-involution group itself" is a well-posed first probe with named machinery
 on both sides.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier/]]: No published effective theorem forces a large prime factor of
+2^A - 3^K uniformly at mixed near-critical exponents: fixed-form
+rows (Shorey; Bugeaud) carry constants degrading in the fixed
+exponent K, Stewart's Lucas/Lehmer bound covers only same-recurrence
+terms, and effective S-unit theory (Bajpai-Bennett, five terms over
+{inf, 2, 3}) needs fixed coefficients the moving quotient denies.
+Exemplar: the single prime 44,835,377,399 | D_5 certifies the (7, 5)
+census's total window miss.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/monks_ap_sufficiency/_index|monks_ap_sufficiency/]]: Reformulation lead (literature import): the conjecture — and
 separately the nontrivial-cycle and divergent-orbit conjectures —
