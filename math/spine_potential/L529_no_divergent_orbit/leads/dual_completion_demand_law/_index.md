@@ -357,6 +357,30 @@ growth constraint on a valuation-forced depth schedule into unboundedness of
 the induced 2-adic seed residues. No published row supplies it. That statement,
 and not a further coordinate change, is the corner's centre gate.
 
+**Status of the missing object (cross-reference, tier 0).** The band-to-digit
+transfer named above has since been constructed on L528's ladder
+([[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
+tier 0), and its interface identity closes the gate rather than opening it:
+with `B = sup_N S_N < ∞` the anchored floor `Q_N a_N / P_N → ∞` is EQUIVALENT
+to `r̄_N → ∞`, so on the bounded-carry class proving the floor IS proving the
+kill — the CAP LAW read from the other side. The same collapse transports to
+the **fourth lane** (TIF\* on `DIV* ∧ H1`), and there it is total: in tape
+coordinates `2^N a_N / 3^{O_N} = R_N + S_N` exactly with
+`a_N = (3^{O_N} R_N + C_N)/2^N ∈ Z_{≥0}`, so bounded carry gives
+floor ⟺ `R_N → ∞` ⟺ no positive realizer, while on the unbounded-carry half
+[[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) already
+excludes every realizer — the composition filed at
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
+§1(III). The lane therefore has **no unresolved residual**: every hypothetical
+counterexample has bounded carry, and there the transported floor is an
+equivalent formulation of TIF\*, never an importable engine. Two consequences
+are worth carrying here. The collapse is **H1-blind** — every step of it holds
+with `H1` deleted — so it is an L529-lane fact and cannot separate L527's horn
+from L529's; an instrument aspiring to L527 on this lane must consume `H1`.
+And the surviving obstruction is exactly **bounded-carry TIF\***: the
+transport supplies no constraint forcing the eventually nonzero 2-adic
+cylinder digits.
+
 ## Scope
 
 No L393 clause is consumed. No claim is made about `Δ`'s own integrality — the

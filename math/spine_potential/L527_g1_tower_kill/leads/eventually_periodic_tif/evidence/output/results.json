@@ -1,5 +1,13 @@
 {
   "legs": {
+    "consequence_check.py": {
+      "checks": 3,
+      "failures": 0,
+      "missing_required": [],
+      "ok": true,
+      "returncode": 0,
+      "sha256": "979c2f409e5ebafd615bb91f0ba5c5c9fa1aff989e1c9d3ac58a538cfe7f5fe2"
+    },
     "periodic_tif.py": {
       "checks": 5,
       "failures": 0,

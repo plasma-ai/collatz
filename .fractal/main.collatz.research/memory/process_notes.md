@@ -1612,3 +1612,112 @@ BX open cells close).
 - **Budget:** this census read ~$1,607 session-remaining mid-MANAGE;
   child caps outstanding: $150 (verify_postrepair). Reserve discipline
   intact — integration iteration held before any further wave.
+
+## 5.14 fold (REVIEW, 2026-07-30)
+
+- **The 5.14 pose came home in CONVERGE §4's modified form (audit
+  SURVIVED, audits.md 5.14).** The posed route (`carry_corridor_split`)
+  died honestly as a DUPLICATE at the attack seat's own novelty sweep:
+  `tail_fed_floor_instrument` §2(IV) already exhibits the exact critical
+  pair (both carry halves inhabited inside `DIV* ∧ H1`), §1(III) already
+  composes L683 (tier 1) into the carry bound `B_R(w) ≤ n(e^{F/3}−1)` (so
+  the unbounded-carry half is walled by theorem), §4(VI) already prices
+  the bounded half as equivalent-in-truth-value to L527. The duplicate
+  lead was NOT filed — the plan's done-condition executed as modified by
+  the chain's own verdict, the corpus-law disposition.
+- **What DID file (all tier 0, audit SURVIVED):** (i) the
+  `all_low_endpoint_transport` lead (L529 ladder) — THEOREM 1 (all-low
+  endpoint: `0 ≤ a_N < A_N` always; the high branch of the endpoint
+  dichotomy is never dynamically inhabited), LEMMA 2 (exact anchor↔tape
+  dictionary), THEOREM 3 (`a^a_N ≤ P^a_N`), THEOREM 4 (boundary forces
+  `2·3^{d_{N−1}−1} | g_{N−1}`, even, via L582(ii)), COROLLARY 5 (inside
+  `band_to_digit_transfer`'s own `g`-odd scope fence its high-lift branch
+  is EMPTY — the page's "outright kill" marginal item fires on no admitted
+  word), THEOREM D (`bit_N(ν(w)) = (a_N+ω_N) mod 2` — the moving-modulus
+  extension of that page's fixed-modulus long division), the
+  converse-false census; evidence leg green from the tracked home
+  (17 checks, 4 mutation classes), verified by FOUR seat-independent
+  computational passes + this audit's own brute-force checker (8/8).
+  (ii) The demand-law Aiming cross-reference paragraph (the plan's
+  licensed one-paragraph edit, pure insertion, byte-equal to audited
+  staging): the missing object is constructed and COLLAPSES the gate;
+  the collapse transports whole to the fourth lane via L683; the lane has
+  no residual; it is H1-BLIND (an L529-lane fact — an instrument aspiring
+  to L527 on this lane must consume H1); the surviving obstruction is
+  bounded-carry TIF*.
+- **Iteration lead findings (for the fronts, radioed at CONVERGE):**
+  Corollary 5 + Theorem D went to g2p at prio 7/6 (01AA6638, 886674F0)
+  with the root copied (90ED97F9). H1-blindness and the no-residual
+  collapse are the chartroom's structural steer: the fourth-lane/demand-law
+  coordinate system is settled ground — no instrument on it separates
+  L527 from L529, and the only live target it leaves is bounded-carry
+  TIF* (per CONVERGE §8: the Diophantine re-dressing is the same
+  collapse; do not re-walk).
+- **Weld snapshot repair (REVIEW's pen, beyond the plan's flag):** the
+  committed `tape_weld_dichotomy/evidence/output/` was BOTH incomplete
+  (missing `repair_checks.py.log` + `lift_freedom_and_band_sign.py.log`)
+  AND STALE — `band_run_route.py.log` and `results.json` carried
+  pre-5.13-correction bytes (old sheet-attribution text, no
+  lift_freedom entry). Refreshed whole from one coherent green run of the
+  corrected checkers (5 logs + results.json, 41/41). Critical because the
+  weld re-verification steward pins on these bytes at THIS MANAGE.
+- **Runtime-pollution recurrence (structural, fix owed):**
+  `repair_checks.py` deposits `repair_output/` beside itself on EVERY
+  run (it ignores main.py's output-dir argument), and `wiki update`
+  then indexes the deposit — the exact dangling structure PREPARE
+  pruned re-created itself this iteration and was pruned again at this
+  seat. Named repair for a future hygiene pass: give `repair_checks.py`
+  an output-path argument honored by `main.py` (same class as the 5.8
+  `--bundle` rule). Until then: after ANY run of the weld leg, sweep for
+  and delete `evidence/repair_output/` before `wiki update`.
+- **Novelty-sweep miss, graded (the 5.3/5.8 rule fired late AGAIN):**
+  ATTACK's dead-stays-dead sweep missed that the L63 charter-cut index
+  transport (`p_N = N+O_N, k=O_N, e=N`) is already filed on OUR OWN
+  ladder (`dissipative_skew_product_frame`, with evidence). CONVERGE's
+  object-term sweep caught it. The pattern is now three-for-three:
+  every technique-term sweep misses an object-term hit. PLAN must put
+  the object-synonym grep INTO the attack contract text, not just the
+  plan prose.
+- **Mint map: NO MINT (verify-gate discipline held).** RESOLVE §3.1
+  confirmed the NODE.md mission block's "L585–L586 allocated" line is
+  STALE — both ids are consumed rows on the live ledger (filed at 5.5 by
+  this node; the mint map here has carried them SPENT since then). Live
+  grant L668–L682 intact, zero minted. Flag (never fire): the
+  Theorem 1 + Theorem D pair as a claim-id package IF g1/g2p adopt the
+  per-prefix forms into live instruments.
+- **Radio intake carried to 5.15 (nothing silently dropped):**
+  (i) 54664D03 — `verify_postrepair` five-lot verdicts: A TRANSPORT /
+  D DRIFT / E FLOOR refuted-as-stated; B BARRIER / C STEPCL
+  refutation-failed; report committed on the steward's branch. MANAGE
+  this iteration: census + retire motion; grading is 5.15 PLAN's FROM
+  REPORT BYTES (census law). Expect a THIRD repair wave (transport/
+  drift/floor pages) contending with the queue. (ii) C9B0F607 —
+  `hecke_diagonal_path_rigidity` routed to the chartroom, "act on
+  merge": 5.15 PREPARE merges it, 5.15 PLAN grades intake. (iii)
+  E774E0D1 — ack only. Standing queue items unchanged: Verger-Gaugry
+  probe (head of discretionary queue), beatty_hecke_mahler inbound,
+  L580 grading blocked on g1, expanding-word routing root's call.
+- **Promotion candidates staged (flag, never fire):** (x) NEW: the
+  `all_low_endpoint_transport` package at the 5.14 pin — candidate
+  proofs walked ×3 seats + this audit's own algebra, evidence green ×4
+  independent passes; natural gate the NEXT verify wave (NOT this
+  MANAGE's weld steward — its three-lot docket is already sized; the
+  file-what-is-complete valve rides its seed). (ix)/(viii)/(vii)/(iii)
+  update: the weld-repair bundle rides THIS MANAGE's steward (pin must
+  be a mid-iteration commit including today's output/ snapshot refresh);
+  the transport/drift/floor lots now carry refuted-as-stated verdicts
+  (54664D03) — repairs first, re-verification after, mints stay HELD.
+- **Gate battery: ALL GREEN, exit 0 (full uninterrupted foreground-equivalent
+  sweep, ~50 min background with the close read).** The foreign L371:108
+  display offense is GONE (repaired upstream in the 1.14 wave) — the first
+  fully green test.sh since 5.11. The battery's leg re-runs refreshed EIGHT
+  stale committed snapshots (results.json/probe logs on eventually_periodic_tif
+  incl. the new consequence_check leg, hop_cancellation_chain, tail_fed's
+  probe log, tschakaloff probes, ess_rider, even_carry_corridor,
+  harmonic_mass_reformulation) — every one verified GREEN before keeping;
+  the stale-snapshot disease was corpus-wide after the 5.12/5.13 repair
+  waves, not weld-specific. Battery runtime deposits swept before the
+  fingerprint (root results.json, weld repair_output/ AGAIN, eight
+  minimal_gap output subdirs, one foreign aggregate_output) — the
+  sweep-after-battery step is now structural: battery → git status → sweep
+  never-committed deposits → fingerprint.
