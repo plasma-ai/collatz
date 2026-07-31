@@ -36,6 +36,12 @@ not batteries, dominated. PLAN guidance updated: price width 5 at ~$80
 SURVEY regardless of brief genre; width 4 is the lever if the iteration
 must fit $110 with a heavy REVIEW tail.
 
+Point 4 — width 4, design+literature briefs, effort max, 36.3 min wall,
+LEAN poll cadence (4 bounded ~9.5-min foreground cycles, count-only
+output): SURVEY step ~$73 recorded (~$15/agent + ~$13 weave/poll). The
+lean cadence held the poll re-bill near the low end; the ~$72 width-4
+price stands confirmed as the planning number.
+
 ## Workflow runtime auto-retry (observed once; expect it)
 
 A fan-out agent that dies mid-run (transcript stops growing) is relaunched
@@ -172,12 +178,19 @@ record is gone.
 
 ## Standing state
 
-Graded ledger current in memory/leads.md through the horn-composition
-sweep (R-rows; 4 worth-a-node: R-1 battery, R-7 no-go, R-13 DSL, R-17
-order-coupling). Both previously queued poses are CONSUMED by that
-sweep. FILING DEBT F1–F4 CLEARED — see the FILING RECORD block in
-leads.md; the next PLAN is free to fan out on the queued poses recorded
-there. Re-arm of record: cap $1,045 (read back from config), width 5
+Graded ledger current in memory/leads.md through the non-lift selection
+sweep (S-rows; 1 worth-a-node: S-1 nonlift_congruence_cover, survived an
+exact full-period probe at its second rung, demand layer re-posed
+special-family-only after the generic law died on 475 exact argmins).
+The non-lift hatch pose is CONSUMED. FILING DEBT FD-1..FD-4 stands
+DECLARED (S-1 route filing; S-2/S-10 floors and S-6 r-shadow fold beside
+anchor_transport_inventory under the parent's dedupe directive A338F812;
+S-11's corrected import bar) — a filing-first iteration clears it; R-1's
+corpus deferral is recorded with reason (engine never delivered
+runnable). Queued poses standing, preference order: (i) P-2×P-5
+synthesis (deep-regime N^II bound); then the survey's own unprobed kill
+tests as pose material (KT1/O2 for S-7, T2/T3 for S-9, E3 for S-12, T1
+for S-8) ride EXPERIMENT shortlists rather than new fan-out width. Re-arm of record: cap $1,045 (read back from config), width 5
 retune, sleep 45m stands; the REVIEW-tail arithmetic above governs how
 width 5 fits. On L568's ladder stand: routes
 extreme_deep_finite_alphabet, structured_strata_closure,
