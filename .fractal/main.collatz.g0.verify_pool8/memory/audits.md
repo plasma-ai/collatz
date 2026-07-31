@@ -461,3 +461,110 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Claude Fable 5 (claude-fable-5) — 2026-07-31T11:05:25Z — 91.6
+
+**Central product:** the lot-6 verdict in `report/report.md` (lines
+1601–1913) — the carry_collapse wall package (the 2.13 filing) adjudicated
+**refuted-as-stated** on six exact surfaces (the `[:900]` factor-pair cap
+vs the page's "all ordered factor pairs" with 2,722,322 omitted pairs; the
+false c* non-slack/maximality gloss — c*+1 provably still satisfies
+Δ > (X*)^{c*+1}; the degree-only polynomial corollary missing its
+magnitude premise, constant witness E = Δ; the false cylinder necessity
+"exactly when M > R" at M = R = 2 on (0,2]∩Z; the five-vs-four control
+inventory plus the nonexistent `resolve_wall.py` rerun filename; the
+untested "all orbit-product coincidences" equality classification with
+the q=5 endpoint-product counter-instance), while the collapse identity,
+bilinear identity, decoder injectivity, coupling unit, one-sided kill
+direction, Δ > 2^{A−74} bracket, entropy direction/margin, terminal
+exhibit, and two-profile pricing scope all survived — with the preserved
+harness `harness/lot6_carry_collapse_wall/` and six planted controls.
+
+**Verdict: SURVIVED** — not refuted by this pass.
+
+Reason, from artifacts re-derived and re-run fresh (auditor scratch
+`tmp/audit/`, own extraction `tmp/audit/frozen_91.6/`, capture
+`tmp/audit/harness_rerun_91.6.log`):
+
+- **Contract check, clause by clause:** lot 6 (a)–(e) complete —
+  restatement with full-word verdict and six named repair shapes; all 8
+  canonical modes + all 8 named patterns item-by-item with not-applicable
+  filed as verdicts; three weakest steps re-derived; strongest attack
+  exhibited with its rerun command; dependency check dual-read (frozen +
+  my own sanctioned `git show main.collatz.g0:math/lemmas.md`, SHA-256
+  `c043e327...1000` matching the report's; L2 proved/2, L229 proved/1,
+  L526 open target — all three rows agree with the report's (e) table).
+  No PENDING stub remains anywhere in the report. Nothing missing → not
+  void.
+- **All witnesses verified against frozen bytes, auditor's own
+  extraction:** the `[:900]` slice sits at `main.py:153-154` directly
+  above the check labeled "W2 bilinear collapse for all ordered factor
+  pairs"; the page's Evidence section (`carry_collapse.md:325-331`)
+  advertises "all contiguous cyclic factors, all ordered factor pairs...
+  five controls" while exactly four modes exist in the code and the
+  index's own command list; `resolution_addendum.py:20-22` names
+  `resolve_wall.py`, absent from the extraction; the `c-star-plus`
+  control (`:370-381`) tests only `74*c <= A-74`; the equality branch
+  (`:473-476`) increments a counter storing `zu*zv` and the identical
+  `zv*zu`, comparing no start products, then prints "(all orbit-product
+  coincidences)"; the page carries "exactly when M>R" (`:162-164`), the
+  |E|<Δ dichotomy (`:246-249`), "the exponent is not slack" (`:265-266`),
+  and the unqualified "any polynomial of degree <c*" (`:267-270`).
+- **Independent re-derivations (own code, disjoint routes):** the c*+1
+  chain re-proved by a bit-counting route different from the report's
+  (15/16)^120 route — A−74 = 74c*+63, X*/2^70 = 14.597... < 15,
+  15^(c*+1) < 2^17207220694427583622 vs 2^17617262478617403681 available,
+  so Δ > 2^{A−74} > (X*)^{c*+1} exactly; the omitted-pair arithmetic
+  (961² − 900² = 113,521; 1849² − 900² = 2,608,801; sum 2,722,322 =
+  5,980,768 − 3,258,446); the q=5 cycle (23,37,58,29,46) closes under
+  T_5 with carries 5/25/5, equal carry products 125 at scale (3,3), start
+  products 529 ≠ 851, end products 2146 ≠ 3364; H(1261/2000) =
+  0.9502874056181416609... < 0.950288 at Decimal precisions 60 and 120;
+  K·2000 > A·1261 exact.
+- **Load-bearing evidence re-run fresh:** the preserved harness at its
+  stated command printed PIN, both author `status=pass` terminals, all
+  nine implemented author-control detections (4 main.py + 5 addendum),
+  the six REFUTATION rows with computed witnesses (including the
+  independent no-pruning traversal reproducing 40 cycles / 6,568 factors /
+  5,980,768 full pairs / 2,722,322 omitted at exactly the two capped
+  cycles), the PROFILE_PASS rows with the exact drift numerator
+  245875282659861121781 in both profiles, the R1 named-debt row (debt
+  recorded, not used as witness — per the docket fence), six
+  `CONTROL_FLIP ... observed` rows with visible failure lines (entropy
+  threshold, 74→73 bracket, kill-gate inversion, profile-numerator
+  off-by-one, one-sided prose mutation, pair-cap repair — the last
+  proving the coverage leg reads frozen bytes), `VERDICT_SURFACE
+  refuted-as-stated`, `LOT6_RESULT PASS`; exit 0.
+- **Report-killer hunt:** every claimed attack is exhibited (each of the
+  six witnesses reproduced from my own extraction or arithmetic); every
+  leg has a named failing input (the six planted controls plus the author
+  controls). Charitable readings checked and dismissed: "five controls"
+  cannot count the kill-test regression (the page lists it separately
+  with "plus"); the closed-interval convention does not rescue the
+  cylinder iff (the witness interval (0,2] has length exactly R = 2);
+  "this bound's shape" is graded charitably — the refutation rests on
+  the unambiguous "the exponent is not slack" and the index's "c*
+  maximality". The verdict is measured: it preserves the true
+  Δ > (X*)^{c*} bound and the surviving cores, and the report asserts no
+  tier anywhere.
+
+Docket memory (`state.md`) advanced to WRAP consistently with the report.
+The isolation fence held: subscriptions `[]`, base unmoved at
+`5204a79c...`, no merge commits, inbox arrival `28612D68` logged unread
+(metadata-only listing this iteration — the 91.5 calibration was
+followed). Calibration for WRAP: none — proceed to independence assembly,
+full-report gate, and the completion radio.
+
+**Fingerprint (recorded after all writes):** token
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-blob hash: the
+claim-bearing corpus surface has no tracked diff and no untracked files
+outside the excluded node tree and memory). Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool8/.fractal/main.collatz.g0.verify_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

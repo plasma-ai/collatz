@@ -9,7 +9,10 @@ updated: 2026-07-31T07:15:58Z
 
 # state
 
-The pooled docket advances next to lot 6, the carry-collapse wall package.
+All six pooled-verification lots are filed. The docket pointer is **WRAP**:
+assemble the independence section, run the full node gate from committed
+bytes, file the completion radio, and do not reopen a lot absent a concrete
+audit finding.
 
 Lot 1 is filed **refuted-as-stated** in `report/report.md`: its corrected
 \(m\ge92\) computation survived, but the pinned proof falsely states
@@ -101,6 +104,39 @@ canonicalize the receipt by excluding timing or state an exact normalization;
 and replace the ambiguous `O(3)` display by a proved hard error or honest
 \(O(1)\). The preserved runner is
 `harness/lot5_l618_size_law/run.sh`.
+
+Lot 6 is filed **refuted-as-stated** on the carry-collapse wall package,
+although its collapse identity, bilinear identity, 2-adic decoder,
+fixed-unit coupling, one-sided kill direction, \(\Delta>2^{A-74}\) bracket,
+entropy direction and margin, terminal exhibit, and two-profile pricing all
+survive independent reconstruction. The preserved author defaults and all
+nine implemented controls close.
+
+Six exact surfaces decide the whole:
+
+- main.py silently truncates each cycle's factors to 900 while the page
+  advertises all ordered factor pairs: it checks 3,258,446 of 5,980,768 and
+  omits exactly 2,722,322;
+- the page/index advertise five main.py controls, but exactly four are
+  implemented, and the addendum prints a nonexistent rerun filename;
+- the claimed \(c^*\) non-slack/maximality interpretation is false:
+  \(c^*+1\) still satisfies the actual size inequality by the exact
+  \(15/16\) comparison, although it fails the coarser 74-bit template;
+- the degree-only polynomial corollary omits its magnitude premise, with
+  constant witness \(E=\Delta\);
+- the universal cylinder “exactly when \(M>R\)” fails at \(M=R=2\) on
+  \((0,2]\cap\mathbb Z\);
+- the bounded equality branch never tests its “all orbit-product
+  coincidences” classification; its own \(q=5\) cycle supplies equal
+  scale/carry pairs with unequal endpoint products.
+
+The profile checker's recorded absence remains a named debt, not a new
+verdict witness; the semantic profile inequalities and stated drift numerator
+were recomputed. Repair by removing/scoping the factor cap, narrowing and
+renaming the exponent claim/control, restoring coefficient and term-inventory
+bounds, weakening the cylinder iff to a sufficient condition, correcting
+control/filename prose, and defining plus testing the equality classification.
+The preserved runner is harness/lot6_carry_collapse_wall/run.sh.
 
 Each lot harness lives at `harness/lot<N>_<slug>/`, has one `run.sh`, extracts
 the frozen commit itself, reruns author evidence, runs a disjoint attack, and

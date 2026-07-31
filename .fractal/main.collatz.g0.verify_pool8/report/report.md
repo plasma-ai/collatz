@@ -1598,6 +1598,316 @@ or change its ledger standing. A future admissible L618 grade would clear this
 dependency obstruction but would not define the page's F-cap or repair its
 receipt-normalization wording.
 
-## Lot 6 — PENDING
+## Lot 6 — refuted-as-stated
 
-The carry-collapse wall package has not yet been adjudicated.
+### Lot 6(a) — Statement in the verifier's words and verdict
+
+The package fixes a closed shortcut-map word \(w\) in the corner cell and
+claims, for every realized cyclic factor \(V:y\to z\),
+
+\[
+S(V)=2^{A(V)}z-3^{K(V)}y.
+\]
+
+It expands this identity to a bilinear factor-pair formula and a wall for every
+integer-linear carry instrument; supplies a one-sided pre-kill test for terms
+of carry degree at most one; classifies the terminal cylinder as a per-suffix
+enumeration with \(n_0=46\), \(a_0=73\), and the exact \(r=1\) hit
+\(x_1=15505637205963202947134\); and prices interior cylinders only on the two
+committed witness profiles. It then claims that \(S\) is injective at fixed
+\((K,A)\), that the full-modulus block residue is
+\(-3^{-K}S\pmod\Delta\), and that the residue-plus-exact-window coupling has
+full word resolution. Finally it gives the smallness dichotomy, the corner
+bound
+
+\[
+\Delta>2^{A-74}>(X^*)^{c^*},\qquad
+c^*=4404315619654350922,
+\]
+
+the entropy/count margin, and a bounded quadratic-carry probe.
+
+**Verdict: refuted-as-stated.** The main algebra, one-sided kill direction,
+corner inequalities, entropy direction, terminal exhibit, and two-profile
+pricing survived. The package nevertheless fails on independently decisive
+mathematical and reproducibility surfaces.
+
+1. **The advertised all-factor-pairs evidence is not all-factor-pairs.** The
+   page says `main.py` checks “all contiguous cyclic factors, all ordered factor
+   pairs” at `carry_collapse.md:325-330`, and the engine labels W2 the same way.
+   But `main.py:154-165` truncates each cycle's factor list with `[:900]`.
+   The 40-cycle inventory has 6,568 factors and
+
+   \[
+   \sum_w (A(w)^2)^2=5,980,768
+   \]
+
+   ordered within-cycle factor pairs. The engine checks 3,258,446 and omits
+   2,722,322: 113,521 at the \(q=17\), length-31 cycle based at 23, and
+   2,608,801 at the \(q=23\), length-43 cycle based at 41.
+2. **The \(c^*+1\) control does not flip the actual size inequality.** The
+   page says the exponent is “not slack” at `carry_collapse.md:258-266`, its
+   evidence description calls this “\(c^*\) maximality” at lines 333–338, and
+   `resolution_addendum.py:370-381` labels the control as failure of the
+   exponent inequality. In fact, exactly,
+
+   \[
+   X^*<15\cdot2^{70}=\frac{15}{16}2^{74},\quad
+   74(c^*+1)=A-74+11,
+   \]
+
+   \(c^*+1\ge120\), and \(2^{11}15^{120}<16^{120}\). Hence the independently
+   certified \(\Delta>2^{A-74}\) gives
+
+   \[
+   (X^*)^{c^*+1}
+   <2^{A-74+11}(15/16)^{c^*+1}
+   \le2^{A-74+11}(15/16)^{120}
+   <2^{A-74}<\Delta.
+   \]
+
+   The control flips only the coarse sufficient comparison
+   \(74c\le A-74\), exactly as the page's narrower phrase “this bound's shape”
+   permits; it does not establish the ensuing maximality/non-slack claim.
+3. **The universal polynomial consequence drops its magnitude hypothesis.**
+   The dichotomy at `carry_collapse.md:245-253` is correct under
+   \(|E|<\Delta\). Lines 267–276 then call *any* polynomial of degree
+   \(<c^*\) in window-bounded quantities an instance, with no coefficient or
+   monomial-count bound. The constant polynomial \(E=\Delta\) has degree
+   \(0<c^*\), satisfies \(\Delta\mid E\), and does not satisfy \(E=0\). Degree
+   alone therefore does not imply the needed magnitude premise. This refutes
+   the unqualified “in particular,” not the preceding smallness dichotomy.
+4. **The cylinder criterion is not an iff as written.** Lines 162–164 say a
+   modulus-\(M\) residue pins an integer in an interval of length \(R\)
+   “exactly when \(M>R\).” Take \(M=R=2\) and
+   \((0,2]\cap\mathbb Z=\{1,2\}\): each residue modulo 2 occurs once, so the
+   residue pins although \(M>R\) is
+   false. The strict inequality is a safe sufficient condition and suffices
+   for the actual corner thresholds; necessity needs endpoint/uniformity
+   conventions and is false in the displayed generality.
+5. **Two evidence/reproduction descriptions are literally false.** The page
+   and evidence index say `main.py` has five controls
+   (`carry_collapse.md:325-331`, evidence `_index.md:4-18`), while the committed
+   command list at evidence `_index.md:49-52` and implementation expose exactly
+   four: `shift-endpoint`, `swap-endpoints`, `twin-sign`, `alter-period`.
+   Separately, `resolution_addendum.py:19-23` tells the reader to run
+   `python3 resolve_wall.py`; no such committed sibling exists—the file is
+   `resolution_addendum.py`.
+6. **The bounded-probe equality classification is not tested and has an exact
+   counter-instance under its natural endpoint-product reading.** The page
+   says all 2,309 exact equalities are orbit-product coincidences at lines
+   315–320. At `resolution_addendum.py:462-485` the equality branch merely
+   increments a counter; it never compares orbit products (the tuple even
+   stores `zu*zv` and the identical `zv*zu`). In the engine's own \(q=5\)
+   cycle \((23,37,58,29,46)\), let \(U:23\to37\) have carry 5 and scale
+   \((1,1)\), \(V:23\to58\) carry 25 and scale \((2,2)\), and
+   \(W:37\to58\) carry 5 and scale \((1,1)\). The pairs \((U,V)\) and
+   \((V,W)\) both have scale \((3,3)\) and carry product 125, but their
+   start products are \(529\ne851\) and their end products are
+   \(2146\ne3364\). At minimum, the printed “all” classification lacks the
+   claimed evidence leg.
+
+The profile page also prints a “minimum R1 margin numerator”
+`3444377820496411293106` without defining that numerator's normalization in
+the committed package. The full-modulus lead already records the standalone
+profile checker as a named debt, so this audit does not use the missing checker
+or undefined normalization as a fresh verdict witness. It did independently
+check the semantic R1 inequalities and every other stated profile invariant it
+could reconstruct.
+
+**Repair shapes (not executed):** remove the `[:900]` cap or scope the pair
+coverage to the exact checked subset/count; call \(c^*\) the exponent delivered
+by the coarse 74-bit template and rename its control, deleting “maximality/not
+slack,” or certify a genuinely maximal exponent; restore an explicit
+\(\ell^1\)-coefficient/monomial magnitude hypothesis to the polynomial
+corollary; replace the cylinder iff by the sufficient \(M>R\) statement with
+endpoint conventions; correct the 4-control inventory and rerun filename; and
+either define and test “orbit-product coincidence” or remove the all-equalities
+classification. Preserve the surviving identities, brackets, count margin,
+one-sidedness, and profile scope.
+
+### Lot 6(b) — Audit-checklist verdicts
+
+#### Canonical modes
+
+1. **“Almost all” upgraded to “all”: refuted-as-stated on evidence coverage.**
+   The page's “all ordered factor pairs” drops 2,722,322 pairs behind an
+   undocumented per-cycle cap. No density-to-universal upgrade occurs in the
+   mathematical carry lemma itself.
+2. **Induction presupposing termination: survived.** The injectivity induction
+   strips one known odd term at a time for exactly \(K\) steps; no orbit
+   termination is assumed.
+3. **Probabilistic/averaging heuristic as proof: survived.** The birthday
+   expectation is expressly labeled heuristic. The entropy and count bounds
+   use exact inequalities, not the heuristic.
+4. **Circular use of a Collatz-equivalent statement: survived.** L526 is the
+   target, not a premise. The factor identities are conditional on a realized
+   closed word and make no existence or exclusion inference.
+5. **Exceptional sets dropped from density arguments: not applicable.** There
+   is no deciding density argument; the bounded \(q\)-probe is scoped.
+6. **2-adic conjugacy misuse: survived.** The decoder is an ordinary finite
+   integer valuation argument. Strictly increasing exponents give one minimal
+   valuation at every subtraction step.
+7. **Finite verification overreach: refuted-as-stated on the evidence prose.**
+   Exhaustion through length 18 is correctly corroborative for injectivity
+   because a symbolic decoder proof is also present. In contrast, the W2
+   all-pairs label and the 2,309-equality classification exceed what their code
+   checks.
+8. **Relaxed/averaged dynamics replacing actual dynamics: survived.** The
+   \(q\)-shortcut cycles corroborate word algebra only; the universal
+   identities are proved algebraically for the actual (+1) map.
+
+#### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.** No
+   axiom-system extension is classified.
+2. **Uniformity over an infinite family from finitely many instances:
+   refuted-as-stated on the polynomial corollary.** Degree \(<c^*\) does not
+   uniformly bound a polynomial without coefficient and inventory bounds. The
+   profile interior numbers are, by contrast, honestly limited to two named
+   profiles.
+3. **Consequence sentences are claim surfaces: refuted-as-stated.** The
+   cylinder iff, polynomial “in particular,” exponent non-slack sentence, and
+   equality classification each fail independently of the preceding true
+   display.
+4. **Sequence quantifiers carry inventory bounds: refuted-as-stated.** “Any
+   polynomial” omits coefficient/monomial inventory; “all ordered factor
+   pairs” disagrees with the executable factor inventory.
+5. **Reproducibility notes are claims: refuted-as-stated.** The pair count is
+   partial while labeled all, the main engine has four controls rather than
+   five, and the addendum's printed rerun filename does not exist.
+6. **Verdict words spelled in full: survived.** The verdict is
+   `refuted-as-stated`.
+7. **Certified-bracket functions fail loudly: survived for the actual
+   brackets, refuted for the control description.** Exact positive-series and
+   atanh routes agree on the 74-bit and entropy bounds; a 74→73 mutation fails.
+   The `c-star-plus` control detects failure of a proof template, not of the
+   size inequality it names.
+8. **A harness leg with no failing input: survived in the verifier harness.**
+   Six controls visibly failed: entropy threshold, bracket exponent,
+   kill-gate direction, profile numerator, one-sided page prose, and removal of
+   the factor cap. All nine author controls that actually exist also printed
+   `status=control-detected`; the problem is the claimed tenth control.
+
+The neighbouring ensemble-deduplication discipline is not applicable.
+Evidence-tests-its-own-clauses fails for the all-pairs, maximality, polynomial,
+and equality-classification sentences.
+
+### Lot 6(c) — Weakest steps re-derived
+
+1. **Injectivity and coupling unit.** With one-positions
+   \(p_1<\cdots<p_K\),
+
+   \[
+   S=\sum_{j=1}^{K}3^{K-j}2^{p_j-1}.
+   \]
+
+   In the remainder beginning at \(j\), the \(j\)-term has the unique least
+   2-valuation \(p_j-1\). Thus \(v_2\) identifies \(p_j\); subtracting the
+   known term \(3^{K-j}2^{p_j-1}\) strictly reduces the remaining term count.
+   Fixed \(A\) supplies the trailing-zero inventory. For the block residue,
+   summing a run geometrically gives a factor \((u^{k_j}-1)/(u-1)\), and
+   \(u-1\equiv-3^{-1}\pmod\Delta\). Multiplication by the outer
+   \(3^{K-1}\) therefore gives exactly \(-3^K\) times the block sum, i.e.
+   block residue \(\equiv-3^{-K}S\pmod\Delta\). The independent formal-word
+   route checked 131,070 words, 1,200 constructed realizations, 6,000 bilinear
+   pairs, and 1,673 small-cell unit words.
+
+2. **The corner and entropy directions.** A positive Taylor series for
+   \(-\log(1-t)\), with its geometric tail, independently brackets
+   \(\log 2\), \(\log(3/2)\), and hence
+   \(d=A-K\log_2 3>0\). Writing \(x=d\log 2\), the elementary bounds
+   \(x<e^x-1<x/(1-x)\) prove
+   \(\Delta>2^{A-74}\) and disprove the planted 73-bit strengthening. For
+   \(q=1261/2000>1/2\),
+   \(H'(q)=\log_2((1-q)/q)<0\); exact series give
+
+   \[
+   H(q)=0.9502874056181416609\ldots<0.950288.
+   \]
+
+   Since \(K/A>q\) by integer cross-multiplication, the monotonicity direction
+   is correct, and the resulting conservative margin exceeds
+   \(1.620210\times10^{19}\) bits, stronger than the printed
+   \(1.6166\times10^{19}\).
+
+3. **Terminal and profile pricing.** Solving
+   \(2^{30}x\equiv-1\pmod{3^{48}}\) directly gives the unique window residue
+   \(x_1=15505637205963202947134\), with
+   \(z_1=208722497\) and \(y_1=58750159982064966828031\). Both JSON profiles
+   have 184 positive blocks, total exactly \((K,A)\), terminal suffix
+   \((48,30)^2\), normalized sums
+   \(1.3335837543\ldots\) and \(1.3335849132\ldots\), and formal fixed points
+   inside \((t_0,X^*]\). Using the neighboring convergent
+   \((q_{42},p_{42})\) and
+   \(Aq_{42}-Kp_{42}=1\), the least strict proper-prefix drift numerator is
+   exactly `245875282659861121781` in both. Their maximum prefix drift is
+   \(7.850503\times10^{19}\) bits, giving approximately
+   \(4.953116\times10^{19}\) odd letters and the stated
+   \(1.075411\times10^{18}\) boundary ratio. The page's two-profile scope
+   limit is honest.
+
+### Lot 6(d) — Strongest refutation attack
+
+The attack first targeted decoder uniqueness, the \(\Delta\) bracket, entropy
+direction, kill-test one-sidedness, and profile numerators. Those all survived.
+It then applied the pool-wide formula/prose-drift query to the engine's own
+inventory. The literal `[:900]` cap immediately contradicted “all ordered
+factor pairs”; an independent no-global-pruning functional-graph traversal
+reproduced the same 40 cycles and fixed the omitted count at 2,722,322.
+
+The strongest mathematical consequence attack separated the true bound
+\(\Delta>(X^*)^{c^*}\) from its false maximality gloss. The exact
+\(15/16\) comparison above proves \(c^*+1\) still works, so the built-in
+control's printed interpretation is wrong even though its coarser arithmetic
+test flips. The coefficient-free constant-polynomial witness and the
+\(M=R=2\) interval witness then independently refuted two universal consequence
+sentences. Finally, the explicit \(q=5\) factor-pair witness showed why the
+bounded-probe equality classification cannot be trusted.
+
+The author defaults still printed `status=pass`: 40 words, 6,568 factors,
+3,258,446 selected pairs, the exact terminal exhibit, zero decoder collisions
+through length 18, all three unit cells, the brackets, and the 3,641/2,309
+bounded probe counts. Every one of the four plus five implemented author
+controls printed `status=control-detected`.
+
+The preserved command is:
+
+```sh
+bash .fractal/main.collatz.g0.verify_pool8/harness/lot6_carry_collapse_wall/run.sh
+```
+
+The final fresh run printed all six `CONTROL_FLIP ... observed` rows and ended
+`VERDICT_SURFACE refuted-as-stated` and
+`LOT6_RESULT PASS (verdict witness reproduced: refuted-as-stated)`.
+
+Disjointness is structural. The author discovers bounded \(q\)-shortcut
+cycles, calls its own position-sum/factor helpers, and uses atanh brackets. The
+verifier exhausts arbitrary formal words, constructs realizations from the
+opposite parity-cylinder congruence, uses a separate affine accumulator, and
+brackets logarithms with the positive \(-\log(1-t)\) series. The profile leg
+parses only JSON block data and recomputes rotations at two Decimal precisions;
+the coverage leg follows every bounded start without the author's global
+`seen` pruning. Agreement cannot share the target's factor cap, cycle-pruning,
+position-sum, or atanh-tail bug classes.
+
+### Lot 6(e) — Dependency check
+
+The sole sanctioned verdict-time upstream read was
+`git show main.collatz.g0:math/lemmas.md`. Its SHA-256 was
+`c043e3278164b2deaee0271ccf42725418f1af5dc452ef94394430dc09c51000`;
+the frozen ledger's was
+`322cb92fb07db62851c9132e2c8a29c27411502f78cd47e99b14ad2bdd72f66b`.
+No relevant row carries a stale marker.
+
+| Row | Use | Frozen standing | Live standing |
+| --- | --- | --- | --- |
+| L2 | Affine cycle/carry equation and positive-cell sign; also re-derived locally | proved, tier 2 | proved, tier 2 |
+| L229 | Conservative provenance for the corner cell and \(X^*\) used by the evidence comments | proved, tier 1 | proved, tier 1 |
+| L526 | Identification target of the door, not a proof premise | open, no tier | open, no tier |
+
+The full-modulus lead is a lead at candidate standing, not a ledger claim. Its
+one load-bearing line for this package—the block residue/unit algebra—was
+re-derived above rather than accepted as an external premise. Part (e)
+therefore passes; it does not rescue the false consequence and reproducibility
+surfaces deciding the whole-lot verdict.

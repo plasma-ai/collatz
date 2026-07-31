@@ -113,3 +113,19 @@ All checks pass. No isolation breach. The blind holds.
 | Inbox | `fractal radio messages` | 0 unread, 0 total — no arrivals to log; seal holds |
 
 All checks pass. No isolation breach. The blind holds.
+
+## Iteration 6 (2026-07-31T10:19Z, PREPARE)
+
+| Check | Command | Result |
+| --- | --- | --- |
+| Seed integrity | `grep -rn '{{' <node>/steps/` | no hits (exit 1) — no unfilled slots |
+| Committed-clean | `git status --porcelain` | empty (exit 0); MERGE_HEAD absent (`git rev-parse -q --verify MERGE_HEAD` exit 1); no conflict markers |
+| No merge commits | `git log --merges main.collatz.g0..HEAD` | prints nothing (exit 0) |
+| Base unmoved | `git merge-base HEAD main.collatz.g0` | `5204a79cc259b282121763f233f2bc7486dde708` — literal match with the iteration-1 recorded hash |
+| Seed pin resolves | `git cat-file -e f5846e4a...` | exit 0 (known stale fill, see discrepancy note above) |
+| Artifact pin resolves | `git cat-file -e 5204a79c...` | exit 0 |
+| Committed-bytes read | `git archive 5204a79c... math/lemmas.md \| tar -tf -` | extraction OK (exit 0) |
+| Subscriptions EMPTY | `fractal radio subs` | header only — zero rows |
+| Inbox | `fractal radio messages` | ONE arrival logged UNREAD, seal held: UUID `28612D68` (id 1619), from `main.collatz.g0` (commissioning parent), priority 3, subject "Re: 91.4: lot 4 verdicted, docket at lot 5", created 2026-07-31T09:46:06Z — a reply to our own 91.4 status radio; not a KILL/STOP by subject and priority, so not opened per the verify seal. For the report's independence section. |
+
+All checks pass. No isolation breach. The blind holds.
