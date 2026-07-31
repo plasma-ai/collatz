@@ -169,6 +169,27 @@ the counting constraint \(\sum K_i=K\) *is* the fiber, already spent.)
 > searched-up nonzero-remainder witnesses; demand the containment
 > proof.)
 
+> **VERDICT (independent verification, refuted-as-stated — the
+> dimension clause only).** Theorem D's opening dimension formula is
+> false over the composite modulus: at the in-domain cell
+> \((K,A)=(4,8)\), \(N=\Delta=175\), the space of quadratic
+> coefficients vanishing on the projection is
+> \(\{0,25,50,75,100,125,150\}\) — cardinality 7, while free
+> \(\mathbf Z/175\)-modules have cardinality \(175^k\); the solution
+> set is a non-free module and no dimension formula of the stated
+> shape describes it. Repair options, either sufficing: restrict the
+> clause to prime moduli, or restate it componentwise via CRT /
+> Smith normal form. **The vacuity warning — the clause the corpus
+> actually consumes (the empty-\(Z\) unfalsifiability of witness
+> searches and the pricing rule) — SURVIVED the same pass**, as did
+> the universal collapse (§2), Lemma A, E/E′, Theorem F (§5, "no
+> smuggled premise, no field assumption"), and G/H under the
+> \(K\le A-2\) fence. Verification pending countersign; no tier is
+> asserted. Secondary note from the same pass: §10's "exact
+> arithmetic" blanket overstates one corner-gap leg computed in
+> 80-digit Decimal (an exact-Fraction certificate covers the same
+> window, so no conclusion rides on it).
+
 ## 4. Letter-level and locally adaptive cuts — rung: candidate proof
 
 > **Theorem (Hamming-slice classification).** Over any ring where
@@ -328,6 +349,12 @@ Bilinear collapse and the
 [[g0_cycles/L618_depth_m_collapse_identity/_index|L618]] family are
 carry-degree-one anchors; L573's conductor comb is a proper-divisor
 family outside the full-hyperplane class.
+
+**Published frontier (the committed scout2 Böhm–Sontacchi brief):** no
+published bilinear/quadratic layer exists on the cycle-equation
+numerators, so the collapse and factorization results above are
+corpus-bespoke at that layer; each individual algebraic step is
+elementary and no literature novelty is claimed for it.
 
 ## 9. Dead ends this page closes (walling bricks are theorems)
 

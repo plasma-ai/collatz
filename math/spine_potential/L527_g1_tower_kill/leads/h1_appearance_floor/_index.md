@@ -234,3 +234,27 @@ plus run identity `v_k = v_2(x_k+1)` inherited from the pd predicate; the
 `3x−1` twin reads `v_2(x_k−1)` and the two are not identified. The
 denominator-1..4 regime on `W_{5/3}` is computational evidence at exactly its
 probed range, nothing more.
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — onto the ladder as the settled (H)-gap record, universal
+horn.** The universal (H) cap is dead in every usable reading, on this
+page's own chain: COROLLARY C3 (carriers F″ + W53-M + W53-C, all
+Proved-rung here) refutes every denominator with `liminf ≥ 5` — every
+unbounded denominator, every nonconstant monotone polynomial —
+witnessed by `W_{5/3}`; COROLLARY C2 independently refutes superlinear
+denominators (conditional on the schedule-family theorem's rung); and
+the denominator-1 reading fails at every probe (computational evidence
+at its stated range). The chain carries two independent countersigns
+on the authoring node's own verification chain, recorded as data,
+never as a tier — the entry stays tier 0, and rung language above is
+exactly what its carriers warrant. Consequence, binding on every future pose: the
+storage/height lane on this shell prices construction data
+NECESSARILY — the design law of record — because by COROLLARY C1
+class-local (H)-survival forces superpolynomial language supply, so
+the polynomial-complexity stratum can never carry an (H)-shape cap and
+poses there are pre-killed. Verification wake: the `W_dB` candidate
+([[spine_potential/L527_g1_tower_kill/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class]],
+the class-local horn) and this page's F″/C1/C3 chain stand staged for
+the pooled verify docket, under the audit-ceiling law — no
+self-promotion; tiers move only by that docket's pass.

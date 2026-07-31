@@ -1,0 +1,32 @@
+[
+  {
+    "j": 26,
+    "n_low": 132619,
+    "n_high": 46308,
+    "c_low_sum": 1774373,
+    "c_high_sum": 1142084,
+    "low_count_shape_j4": "903.066",
+    "high_weighted_shape_j3": "299.115",
+    "seconds": 78.0
+  },
+  {
+    "j": 28,
+    "n_low": 486314,
+    "n_high": 172574,
+    "c_low_sum": 6853797,
+    "c_high_sum": 4555421,
+    "low_count_shape_j4": "1113.548",
+    "high_weighted_shape_j3": "372.531",
+    "seconds": 341.8
+  },
+  {
+    "j": 30,
+    "n_low": 1758276,
+    "n_high": 587554,
+    "c_low_sum": 26091358,
+    "c_high_sum": 16062640,
+    "low_count_shape_j4": "1326.393",
+    "high_weighted_shape_j3": "403.906",
+    "seconds": 1444.4
+  }
+]

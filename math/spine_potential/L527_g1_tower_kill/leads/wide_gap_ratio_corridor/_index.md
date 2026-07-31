@@ -17,8 +17,8 @@ desc: |
   rise while a (3/2,0) control falls. Does NOT exclude irregular nongeometric
   schedules for which d_i/A_i has no positive lower limit.
 status: dead
-created: 2026-07-31T13:20:00Z
-updated: 2026-07-31T13:33:49Z
+created: 2026-07-31T11:35:00Z
+updated: 2026-07-31T14:35:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/wide_gap_ratio_corridor
@@ -117,6 +117,23 @@ card's index directly (12 blocks, the actual word built from the cylinder
 recursion, plus the all-tail integer certificate above) — and the tables
 agree exactly where they overlap (121/120 at block 1 through
 10,560/10,559 at block 11). The two derivations are mutually confirming.
+
+The surplus instrument dies with the others: with `Q_i = 5d_i − 3A_i`, the
+recurrence along the primary schedule diverges, giving the certified lower
+bound `5(d − Δ) > 141,416` by block 13 — no fixed seed constant satisfies
+the surveyed surplus inequality either.
+
+## What the death buys
+
+The pd-cone calibration inventory extends past gap-1 words with a signed
+verdict: on geometric wide-gap ground the existing instruments (block
+height; virtual LOCK; surplus) are NOT blind — the gap-1 conflation in the
+staircase spec suggested blindness that is not real. The spec correction on
+the consuming route
+([[spine_potential/L527_g1_tower_kill/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map]]'s
+calibration inventory and the exit-law kill battery) is the owner's owed
+action, recorded here so the enemy family is never re-derived from the
+conflated cone.
 
 ## Boundary
 

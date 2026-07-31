@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 4.4: Corollary U' (defect-tolerant form of Theorem U).
+"""Corollary U-prime (defect-tolerant form of Theorem U).
 
 Claim: if an orbit window's parity word is within Hamming distance d of a
 factor of a slope-beta mechanical word, then deleting the d defect positions
@@ -8,10 +8,12 @@ contains an occurrence of the plateau factor W[1:1+N), so Theorem U applies to
 that run.  Hence a window of length L with L >= (d+1)*Lambda always contains a
 defect-free rung window.
 
-Tested by construction: take W_gamma, inject d defects at random positions,
-and check (i) the longest clean run is >= L/(d+1), (ii) every clean run of
-length >= Lambda contains the plateau factor, (iii) the pigeonhole bound
-L >= (d+1)*Lambda really forces one.
+Sampled by construction at twelve deterministic seeded placements: take
+W_gamma, inject d defects, and check (i) the longest clean run is >= L/(d+1),
+(ii) every sampled clean run of length >= Lambda contains the plateau factor,
+(iii) the pigeonhole bound L >= (d+1)*Lambda forces one in each sample.  This
+is not an exhaustive enumeration of defect placements; the universal
+pigeonhole implication is the elementary argument on the claim page.
 """
 from __future__ import annotations
 import decimal, random

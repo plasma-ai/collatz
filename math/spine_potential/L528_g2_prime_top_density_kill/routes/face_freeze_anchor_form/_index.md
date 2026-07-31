@@ -381,7 +381,9 @@ cofinally many bounded-depth pd anchors — that is, may consume the clearance
 bound `Q_r <= 5V` of (4) alongside (3)'s cofinal slope dips — and is attacking a
 smaller cell with one more hypothesis in hand. No such argument is posed anywhere
 in this corpus. The contrast in prices is what makes this worth posing: FLOOR's
-converse is fenced by L393(c), and L565 carries four open debts, while an
+converse is fenced by L393(c), and L565 carries its slate of open debts
+(the clause-(2) split's two uncarried count hypotheses, the Lemma-ST
+source scope, threshold pinning, allocation, tail, domination), while an
 H2-restricted DIV argument is subject to neither.
 
 A corollary for the owning front's ranking, not for this entry's: if FLOOR does

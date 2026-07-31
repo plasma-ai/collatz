@@ -28,11 +28,41 @@ desc: |
   linear closure form or freeze, and word-measurable conditioning is
   predicate-complete (degenerate) -- so the residue demand re-prices
   to a proved small-residue containment for the linear closure form.
+  The sixth amendment (relative_phase_wall) walls the phase-blind
+  instrument family at the full modulus: every translation-invariant
+  lattice/box/Fourier-magnitude summary coexists with both distance
+  verdicts, so the containment demand is phase-sensitive by theorem
+  -- the surviving instrument must prove a quantity at the actual
+  phase t = 0 (Fourier basis: arg f(xi), never |f(xi)|).
+  The seventh amendment (padic_depth_wall) closes the local
+  phase-reading family: mod 2^h is the forward orbit (the classical
+  Terras-Everett parity-vector bijection in carry coordinates),
+  priced at a certified >= 9.8155e19-bit one-block deficit; mod 3^m
+  is the branching backward orbit, saturated below depth A/6; every
+  invertible modulus below ~1.2e20 is covered by theorem -- the
+  surviving object is the global oriented comparison at the full
+  modulus, no absolute values, no p-adic decode.
+  The eighth amendment (theta_phase_certificate) closes the
+  normalized-kernel aggregate family: any kernel K >= 0 on Z/Delta with
+  K(0) = 1 -- the normalization a soft indicator needs to detect a hit
+  at all -- gives A(t) = sum_{x,c} K(x-c-t) >= N(t) identically, so
+  proving A(t) < 1 is never easier than proving the cell empty, and no
+  parameter of K can soften the diagonal, whose weight is exactly 1 at
+  every parameter value.  For the discrete-Gaussian family the two
+  natural expansions both degenerate inside the certificate's valid
+  range: the primal one has N(t) as its v = 0 term by construction, and
+  the dual one has weight T(k) = 1 to parts in 10^3 there, so it is
+  exact Fourier inversion of N(t).  The exemplar's overlap docket item
+  is struck rather than discharged -- the smoothing parameter is free,
+  and at any s <= 0.4588 the trivial support bound closes the aggregate
+  with no overlap bound at all.  The surviving object is unchanged: the
+  global oriented comparison at the full modulus, now also barred from
+  being an aggregate of a normalized kernel.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T09:14:19Z
+updated: 2026-07-31T16:57:07Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -43,9 +73,13 @@ updated: 2026-07-31T09:14:19Z
 collider's certificate mechanism: the exact m-block compression of
 the corner residual (the 92-variable reduction, obtained), and the
 lattice-resolution floor on any interval-closure certificate --
-N_occ >= 2^70.02 proved via the IFS interval attractor, so
->= 2^67.09 leaves against the door's 2^64.44 census ceiling. The
-parity-cylinder mode is priced at the census order. Tier 0, rungs
+N_occ >= 2^70.02 as the IFS interval's cell count, CONDITIONAL on
+the open finite-net transfer from the finite family to the
+attractor (the absorbing-tail bound was refuted as stated; the
+named open act is the finite-net lemma), so >= 2^67.09 leaves
+against the door's 2^64.44 census ceiling under mode 5a once the
+transfer lands. The parity-cylinder mode's P(n) floor is demoted
+to a measurement (necessary-condition reversal). Tier 0, rungs
 per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse|carry_collapse]]: One identity and the route wall it gives on the corner_window door's
@@ -91,6 +125,37 @@ its expected printed terminal line.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
 filed at the rung its artifacts support.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]: The carry target's local structure is exactly the dynamics. Modulo 2^h the
+cell's carry set has an exact support-and-multiplicity law whose decode is
+the forward Collatz orbit (the classical Terras-Everett parity-vector
+bijection in carry coordinates); modulo 3^m it reads only the top m
+exponents and its decode is the branching backward orbit. Both directions
+are therefore orbit simulation, and both are closed: the 2-adic one is
+priced (union-bound deficit at least 9.8e19 bits at every depth), and the
+3-adic one is empty by theorem below depth A/6 -- its reachable set is
+exactly the residues coprime to 3 -- leaving only the depth where it is the
+whole problem. Every invertible modulus is blind by theorem as well: for
+gcd(M,6) = 1 up to the slack bound min(K,A-K)+1 ~ 1.2e20 the carry set
+covers all of Z/M, so no such modulus excludes anything. With L573's fixed-prime fence, L5 and the relative-phase wall, every
+local direction at the corner is dynamics, fenced or walled -- what survives
+for the containment demand is a global oriented comparison at the full
+modulus. Tier 0, rungs per result.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall|relative_phase_wall]]: The corner's closure demand is a membership question for a single
+residue, and the whole translation-invariant instrument family cannot
+answer it. The corner carry set S(A,K) has at most C(A,K) residues
+modulo Delta and C(A,K) < 2^(A-74) < Delta, so both a hit phase and an
+avoiding phase exist with every phase-blind summary held fixed. Walls
+the phase-blind CVP / covering-radius / transference class at the full
+modulus (strictly upgrading the recorded (7,5) covering-radius
+vacuity), and -- by the same token -- the absolute-value circle
+method, for which the exact constant is sum_{xi != 0} |f(xi)| >=
+Delta - |S|, so the triangle-inequality count bound is never below 1.
+Survives the all-block-profiles union (Vandermonde) and the
+non-wrapping restriction (an m = 2 split closes that crack; the
+canonical 92-block partition does not). Carries a one-sided
+translation-invariance pre-filter. Tier 0, rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
 lift, its two-branch dynamics, the exact tail carry language with
@@ -304,6 +369,102 @@ lead]]). The instrument and its saturation live on
 unconditional_corner_m_floor lead]] (candidate proof + measurement,
 tier 0, green engine). Rungs: the floor leg and the per-m exclusions
 candidate proofs; the saturation table computational evidence.
+
+SEVENTH AMENDMENT (the p-adic depth family closed at the cell;
+recorded with its warrant, the blocks above stay the record). The
+local instrument family is the dynamics: reading the pivot carry
+mod 2^h is the forward orbit (the classical Terras-Everett
+parity-vector bijection in carry coordinates, with the exact
+support/multiplicity law at every depth), priced at a certified
+union-bound deficit >= 9.8155e19 bits at every one-block depth;
+mod 3^m is the branching backward orbit, saturated by theorem
+below depth A/6 (zero exclusion at every feasible depth); and
+every modulus coprime to 6 below the slack min(K, A-K)+1 ~ 1.2e20
+is fully covered by theorem -- no invertible local congruence
+carries any information at the cell. The endpoints are already on
+the chart (h = A across all blocks IS the floor raise). What
+survives for g1's residue half is the global oriented comparison
+at the full modulus (no absolute values, no p-adic decode). The
+page:
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]
+(rungs per result, tier 0).
+
+EIGHTH AMENDMENT (the normalized-kernel aggregate family walled; recorded
+with its warrant, the blocks above stay the record). Let `K >= 0` be any
+kernel on `Z/Delta` normalized so that `K(0) = 1` -- the normalization
+every soft indicator needs in order to register a hit -- and let
+
+    A(t) = sum_{x in S, c in C} K(x - c - t)
+
+be the aggregate over the cell's source residues `S` and target coset `C`.
+Because each zero-difference pair contributes exactly `K(0) = 1` and every
+other term is nonnegative,
+
+    A(t) >= N(t) = #(S cap (t + C))     identically,
+
+so `A(t) < 1` implies `N(t) = 0` unconditionally: **any proof that the
+aggregate is below 1 is already a proof that the cell is empty.** The
+family can therefore only raise the price of the containment demand, never
+lower it, and no parameter of `K` reaches the obstruction -- the diagonal
+term's weight is exactly 1 at every parameter value.
+
+For the discrete-Gaussian instance `K = F_s`, with
+`F_s(r) = rho_s(Lambda + t_r)/rho_s(Lambda)` and `Lambda = ker phi`, both
+of its natural expansions degenerate inside the range where the aggregate
+can be below 1 at all:
+
+- **Primal** (Poisson over `Z^n`): `A(t) rho_s(Lambda) = sum_v N(phi(v)+t)
+  exp(-pi |v|^2/s^2)`, whose `v = 0` term is `N(t)` with weight 1. The
+  certificate is thus *equivalent* to the emptiness count whenever the
+  non-diagonal mass is below 1 -- and such an `s` exists for every finite
+  `|S|` and every finite `n`, since the non-diagonal mass drops below 1 as
+  soon as `s^2 < pi/ln(2n |S|)`. At the corner (`n = 92`) that is
+  `s < 2.42e-1` for `|S| <= 2^70` and `s < 2.13e-9` even for
+  `|S| <= 2^(10^18)`. Consequently **the corner's aggregate reduces, with
+  no overlap or counting lemma of any kind, to "is the corner cell
+  empty?"**, and any docket item asking for unit-shift overlap bounds at
+  the corner is off the critical path.
+- **Dual** (finite Fourier inversion of the congruence indicator): with
+  `T(k) = prod_j theta(k a_j/Delta)`, the `k = 0` mode is the density
+  `|S||C|/Delta`, not `N(t)`, and the expansion carries `e(-kt/Delta)`, so
+  it is phase-sensitive and passes the sixth amendment's filter. This is
+  the family's only non-circular shape. It dies on a parameter squeeze:
+  truncating the `k`-sum requires `T(k)` small for most `k`, while validity
+  requires the non-diagonal mass below 1, and the two regimes are disjoint.
+  Measured at the `(7,5)` exemplar over 4,000 sampled `k`: at `s <= 0.7`
+  the mass is `<= 0.024` (valid) with median `T = 0.9997`; at `s = 0.9` the
+  mass is 0.79 (valid) with median `T = 0.978`; at `s = 1.0` the mass is
+  already 6.42 (invalid) and at `s = 1.2` it is 1707 with median
+  `T = 0.543`. Wherever the aggregate can be below 1, the dual sum is
+  exact Fourier inversion of `N(t)` to parts in `10^3` -- nothing to
+  truncate.
+
+Scope, stated exactly: this is a **no-free-lunch** wall, not an
+impossibility theorem. It does not prove `A(t) < 1` unprovable; it proves
+that any such proof is a proof of emptiness, that the family's parameter
+freedom buys nothing at the diagonal, and that the Gaussian instance's two
+expansions both collapse to the emptiness count. What it removes is the
+family's motivation -- "certify emptiness without enumerating the source
+set" -- and the pricing that rested on it. Reviving the analytic route
+requires first exhibiting a kernel whose dual weight decays in `k` while
+its aggregate stays below 1; that is a question about kernels, not about
+Collatz.
+
+Consequence for this door's residue half: unchanged in shape and one genre
+narrower. The sixth amendment requires the surviving instrument to prove a
+quantity at the actual phase `t = 0` (arg, never `|f(xi)|`); the seventh
+bars every invertible modulus below ~1.2e20; this bars normalized-kernel
+aggregates. The surviving object remains the global oriented comparison at
+the full modulus. The one forward artifact the exemplar leaves is the
+source factor's closed form in the dual expansion -- `h_3(A_1, A_2, A_3)`,
+the complete homogeneous symmetric cubic in exponential sums over a
+geometric progression, which is the Heath-Brown-Konyagin /
+Bourgain-Konyagin surface rather than a bespoke one
+([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index|the
+theta_phase_certificate lead]]). Rungs: the two identities and the
+reduction are proved statements (elementary, exact arithmetic); the
+weight-concentration measurement and the corner threshold table are
+computational evidence.
 
 **What it rides.** The corner-cell structure already filed: the
 ladder stall ([[g0_cycles/L119_hercher_ladder_stall/_index|L119]])

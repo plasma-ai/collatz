@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T17:22:40Z
+updated: 2026-07-31T18:32:39Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -116,6 +116,25 @@ outright, covering Q=3^n with explicit exponents. Fill-in lower
 bounds, the upper-bound side of repulsion, calibrating where a
 floor can live. Tier-0 lead material.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/_index|endpoint_height_reach/]]: The non-lift selection hatch is priced, not opened: within the
+completion-reading semantics, reading a v-zero-run closer at
+inverse endpoint h forces the reading word's 2-adic seed to carry
+a one bit at position h, so a word of height l reads only inside
+ONE one-sided interval anchored at the word's own dlog phase -- a
+forward collar with |Lambda| = 1 and radius the orbit's archimedean
+height.  The height and lift budgets are provably incomparable
+(exact witnesses both ways); the reading splits into a
+residue-FORCED band inside the rung block and a surgically FREE
+band above it; and the readable catalog equals the v-bad states of
+the initial completion window, with nonemptiness decided by the
+ODD-restricted window minimum (boundary counterexamples pinned).
+Window continuity of the T-map makes dyadic-scale visits MANDATORY
+for every divergent orbit at every rung at or above its minimum
+height, and at those visits the whole read set is determined by
+the rung residue alone -- no functional, no selection freedom --
+with an exhaustive residue census at the base rung.  Tier-0
+author-recorded.
+
 [[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
 2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE
 class mod 2^(g−2); on 2-tame source anchors with 2^g > m the
@@ -177,6 +196,21 @@ substitution rule; the transfer is a certificate FORMAT, hunting a
 substitution law along the mediant recursion. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
 material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional/_index|orbit_selection_functional/]]: A canonical non-lift completion-reading relation for L568 anchored
+events, and its exact boundary.  A word seed's inverse-cylinder
+tape is compared with the periodic L568 digit completion at the
+carriage/dlog phase; the resulting nonnegative score vanishes
+exactly on local completion-reading, and the score uses the
+carriage lift only to recover event identity, never as a
+threshold.  At (19,12) one positive word selects exactly the four
+recorded Zone-II v=6 closers, and that zero set is disjoint from
+the anchor lattice, from cyclic Zone I, and from the forward
+budget collar at radius rho -- so a sublevel set of a non-lift
+selector need not be budget-reachable.  The same word reaches 1,
+and current-rung sheet scores fail cross-rung coherence, so local
+completion-reading is not residual-orbit reading: a global
+admissibility gate remains necessary.  Tier-0 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/order_coupling_law/_index|order_coupling_law/]]: Candidate order-coupling lemma with short proof: for every divisor
 m > 1 of |2^A - 3^K| coprime to 6, the reduced orders P/g and R/g

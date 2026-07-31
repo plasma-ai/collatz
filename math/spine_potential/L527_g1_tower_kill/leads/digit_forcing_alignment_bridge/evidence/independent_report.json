@@ -1,0 +1,602 @@
+{
+ "checks": [
+  {
+   "detail": {
+    "bad": 0,
+    "nmax": 14,
+    "one_runs": 114688,
+    "words": 32766
+   },
+   "name": "exhaustive:theoremA_eq6_eq7_digitreading",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "exhaustive:eq11_strict_past_xor",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "exhaustive:corollaryB_equivalence",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "NEW exhaustive:N1a_lower_bound_and_N1b_forcing",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "nmax": 9,
+    "words": 1022
+   },
+   "name": "exhaustive:least_representative_vs_bruteforce",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "exhaustive:corollaryB_tracking_leg_by_forward_T",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "exhaustive:alignment_index_exactly_2^D",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "exhaustive:with_exit_zero_index_exactly_2^(D+1)",
+   "ok": true
+  },
+  {
+   "detail": {
+    "01": {
+     "C_t": 2,
+     "F": 1,
+     "O_t": 1,
+     "R_t": 2,
+     "realizer": 6,
+     "y_t": 2
+    },
+    "10": {
+     "C_t": 1,
+     "F": 0,
+     "O_t": 1,
+     "R_t": 1,
+     "realizer": 1,
+     "y_t": 1
+    }
+   },
+   "name": "witness:same_(t,D,O_t)=(2,1,1)_gives_F=0_and_F=1",
+   "ok": true
+  },
+  {
+   "detail": {
+    "even_t_checked": 198,
+    "nu": 1
+   },
+   "name": "witness:M1_depth_one_returns_all_zero_lift",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": [
+     64,
+     190,
+     470,
+     1061,
+     2282,
+     4772,
+     9807,
+     19945,
+     40302
+    ],
+    "len": 40302,
+    "t": [
+     32,
+     126,
+     342,
+     805,
+     1770,
+     3748,
+     7759,
+     15849,
+     32110
+    ]
+   },
+   "name": "wstar:rebuilt_from_corpus_rule_matches_published_N_and_t",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "block_ends": 9
+   },
+   "name": "wstar:incremental_stream_equals_closed_form_at_block_ends",
+   "ok": true
+  },
+  {
+   "detail": {
+    "beta": [
+     63,
+     189,
+     464,
+     1058,
+     2281,
+     4771,
+     9806,
+     19943,
+     40300
+    ]
+   },
+   "name": "wstar:beta_table_matches_corpus_table",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 40302
+   },
+   "name": "wstar:least_representative_realizes_prefix_forward_T",
+   "ok": true
+  },
+  {
+   "detail": {
+    "anchors": 9,
+    "bad": 0
+   },
+   "name": "wstar:theoremA_at_all_9_anchors",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "runs": 55
+   },
+   "name": "wstar:theoremA_at_every_maximal_one_run",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "blocks": 9,
+    "packets": [
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 16,
+      "F_top": 31,
+      "F_v2": 1,
+      "i": 1
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 33,
+      "F_top": 63,
+      "F_v2": 0,
+      "i": 2
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 59,
+      "F_top": 122,
+      "F_v2": 2,
+      "i": 3
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 103,
+      "F_top": 253,
+      "F_v2": 3,
+      "i": 4
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 251,
+      "F_top": 511,
+      "F_v2": 0,
+      "i": 5
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 501,
+      "F_top": 1023,
+      "F_v2": 1,
+      "i": 6
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 1035,
+      "F_top": 2047,
+      "F_v2": 1,
+      "i": 7
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 2085,
+      "F_top": 4094,
+      "F_v2": 3,
+      "i": 8
+     },
+     {
+      "A_nonzero": 1,
+      "F_nonzero": 1,
+      "F_popcount": 4017,
+      "F_top": 8190,
+      "F_v2": 1,
+      "i": 9
+     }
+    ]
+   },
+   "name": "wstar:theoremC_block_decomposition_eq16_and_ranges",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_N_bits": 40301,
+    "n": 40302
+   },
+   "name": "NEW series:mine_and_ATTACK_lacunary_both_equal_R_N (wstar)",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_N_bits": 5892,
+    "n": 5892
+   },
+   "name": "NEW series:mine_and_ATTACK_lacunary_both_equal_R_N (wR)",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_N_bits": 3,
+    "n": 80
+   },
+   "name": "NEW series:mine_and_ATTACK_lacunary_both_equal_R_N (M7_orbit)",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "run_triples": 10397,
+    "seeds": 200
+   },
+   "name": "NEW N2:run_coordinate_congruence_on_integer_orbits",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "final_run_note": [
+     {
+      "dn": 8192,
+      "truncated_final_run": true,
+      "v2_z_next": 8193
+     }
+    ],
+    "run_triples": 54
+   },
+   "name": "NEW N2:run_coordinate_congruence_on_wstar_prefix",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "run_triples": 24
+   },
+   "name": "NEW N2:run_coordinate_congruence_on_wR_prefix",
+   "ok": true
+  },
+  {
+   "detail": {
+    "delta": [
+     -17,
+     1,
+     57,
+     192,
+     491,
+     1125,
+     2435,
+     5105,
+     10505
+    ]
+   },
+   "name": "NEW N1:wstar_deficit_reproduces_corpus_T5_lock_margins",
+   "ok": true
+  },
+  {
+   "detail": {
+    "rows": [
+     {
+      "L": 32,
+      "delta": -17,
+      "size_lane_positive": true,
+      "t": 32
+     },
+     {
+      "L": 64,
+      "delta": 1,
+      "size_lane_positive": false,
+      "t": 126
+     },
+     {
+      "L": 128,
+      "delta": 57,
+      "size_lane_positive": false,
+      "t": 342
+     },
+     {
+      "L": 256,
+      "delta": 192,
+      "size_lane_positive": false,
+      "t": 805
+     },
+     {
+      "L": 512,
+      "delta": 491,
+      "size_lane_positive": false,
+      "t": 1770
+     },
+     {
+      "L": 1024,
+      "delta": 1125,
+      "size_lane_positive": false,
+      "t": 3748
+     },
+     {
+      "L": 2048,
+      "delta": 2435,
+      "size_lane_positive": false,
+      "t": 7759
+     },
+     {
+      "L": 4096,
+      "delta": 5105,
+      "size_lane_positive": false,
+      "t": 15849
+     },
+     {
+      "L": 8192,
+      "delta": 10505,
+      "size_lane_positive": false,
+      "t": 32110
+     }
+    ]
+   },
+   "name": "NEW N1:size_lane_vacuous_at_every_wstar_anchor_with_delta>=0",
+   "ok": true
+  },
+  {
+   "detail": {
+    "cases": 64
+   },
+   "name": "NEW N1:bound_attained_on_0^t1^L_family",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "NEW N1c:delta>=0_implies_size_lane_bound_at_most_1",
+   "ok": true
+  },
+  {
+   "detail": {
+    "argmax_zero_position": 31,
+    "gap_first_8": [
+     12,
+     14,
+     19,
+     -9,
+     -6,
+     0,
+     -73,
+     -70
+    ],
+    "gap_last_5": [
+     -11438,
+     -11384,
+     -11296,
+     -11150,
+     -10908
+    ],
+    "sup_all_J": 19,
+    "zeros": 55
+   },
+   "name": "NEW N1:lacunary_lane_dead_on_wstar (sup_J gap_J bounded, gap_J -> -infinity)",
+   "ok": true
+  },
+  {
+   "detail": {
+    "anchors_tested": 8,
+    "bad": 0
+   },
+   "name": "NEW N1d:lacunary_gap_at_anchor_pair_equals_minus_delta_hat_exactly",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "nmax": 12
+   },
+   "name": "NEW N1b:pinned_constant_beta>=-delta-3_for_delta<=-2_and_L>=2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "nmax": 12
+   },
+   "name": "NEW N1c2:delta_hat>=1_implies_bound_below_2 (no bit forced)",
+   "ok": true
+  },
+  {
+   "detail": {
+    "bad": 0
+   },
+   "name": "NEW pre-kill:3-adic_channel_empty (C_n never 0 mod 3 after a one step)",
+   "ok": true
+  }
+ ],
+ "failures": [],
+ "wstar_beta": [
+  63,
+  189,
+  464,
+  1058,
+  2281,
+  4771,
+  9806,
+  19943,
+  40300
+ ],
+ "wstar_deficits": [
+  {
+   "L": 32,
+   "delta": -17,
+   "size_lane_positive": true,
+   "t": 32
+  },
+  {
+   "L": 64,
+   "delta": 1,
+   "size_lane_positive": false,
+   "t": 126
+  },
+  {
+   "L": 128,
+   "delta": 57,
+   "size_lane_positive": false,
+   "t": 342
+  },
+  {
+   "L": 256,
+   "delta": 192,
+   "size_lane_positive": false,
+   "t": 805
+  },
+  {
+   "L": 512,
+   "delta": 491,
+   "size_lane_positive": false,
+   "t": 1770
+  },
+  {
+   "L": 1024,
+   "delta": 1125,
+   "size_lane_positive": false,
+   "t": 3748
+  },
+  {
+   "L": 2048,
+   "delta": 2435,
+   "size_lane_positive": false,
+   "t": 7759
+  },
+  {
+   "L": 4096,
+   "delta": 5105,
+   "size_lane_positive": false,
+   "t": 15849
+  },
+  {
+   "L": 8192,
+   "delta": 10505,
+   "size_lane_positive": false,
+   "t": 32110
+  }
+ ],
+ "wstar_packets": [
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 16,
+   "F_top": 31,
+   "F_v2": 1,
+   "i": 1
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 33,
+   "F_top": 63,
+   "F_v2": 0,
+   "i": 2
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 59,
+   "F_top": 122,
+   "F_v2": 2,
+   "i": 3
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 103,
+   "F_top": 253,
+   "F_v2": 3,
+   "i": 4
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 251,
+   "F_top": 511,
+   "F_v2": 0,
+   "i": 5
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 501,
+   "F_top": 1023,
+   "F_v2": 1,
+   "i": 6
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 1035,
+   "F_top": 2047,
+   "F_v2": 1,
+   "i": 7
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 2085,
+   "F_top": 4094,
+   "F_v2": 3,
+   "i": 8
+  },
+  {
+   "A_nonzero": 1,
+   "F_nonzero": 1,
+   "F_popcount": 4017,
+   "F_top": 8190,
+   "F_v2": 1,
+   "i": 9
+  }
+ ]
+}

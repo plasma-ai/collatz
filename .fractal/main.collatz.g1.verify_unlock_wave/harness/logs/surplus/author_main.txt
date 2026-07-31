@@ -1,0 +1,244 @@
+== block_height_check.py
+{
+  "checks": {
+    "all_variable_block_congruences": true,
+    "eight_fifths_height_ratio_eventually_above_one_in_sample": true,
+    "eight_fifths_scores_decrease": true,
+    "exact_threshold_certificate_2_pow_8_gt_3_pow_5": true,
+    "strata_E_height_bounds": true,
+    "strata_depths_exceed_gap_levels": true,
+    "strata_endpoint_band": true,
+    "strata_height_criterion_ratio_above_one_at_last_sample": true,
+    "strata_independent_constructions_agree": true,
+    "three_halves_height_ratio_below_one_at_last_sample": true,
+    "wrong_telescoping_sign_fires": true
+  },
+  "congruence_cases": 560,
+  "description": "Finite exact audit of the variable-block seed telescoping and boundary rays; infinite irrationality is proved in the markdown.",
+  "eight_fifths_ray": {
+    "all_scores_decrease": true,
+    "depths": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      88,
+      141,
+      226,
+      362,
+      580,
+      928,
+      1485,
+      2376,
+      3802,
+      6084,
+      9735
+    ],
+    "height_ratio_above_one_at_last": true,
+    "last_five_e_minus_eight_A": 127,
+    "score_decrements": [
+      -2,
+      -3,
+      -3,
+      -4,
+      -5,
+      -7,
+      -13,
+      -19,
+      -29,
+      -46,
+      -72,
+      -118,
+      -187,
+      -299,
+      -476,
+      -760,
+      -1217
+    ]
+  },
+  "failures": 0,
+  "mismatches": [],
+  "random_seed": "0xB10C8E17",
+  "strata_greedy_word": {
+    "all_E_terms_bounded_by_2_pow_level": true,
+    "all_endpoint_multipliers_in_unit_band": true,
+    "all_noninitial_depths_exceed_levels": true,
+    "block_and_bit_constructions_agree": true,
+    "last_depth": 31,
+    "last_height_criterion_ratio_gt_one": true,
+    "last_height_ratio_denominator_bits": 5652,
+    "last_height_ratio_numerator_bits": 5678,
+    "max_level": 18,
+    "run_count": 166
+  },
+  "three_halves_ray": {
+    "all_scores_decrease": true,
+    "depths": [
+      18,
+      27,
+      41,
+      62,
+      93,
+      140,
+      210,
+      315,
+      473,
+      710,
+      1065,
+      1598,
+      2397,
+      3596,
+      5394,
+      8091,
+      12137,
+      18206
+    ],
+    "height_ratio_above_one_at_last": false,
+    "last_five_e_minus_eight_A": -17986,
+    "score_decrements": [
+      -11,
+      -14,
+      -21,
+      -33,
+      -47,
+      -72,
+      -107,
+      -158,
+      -237,
+      -357,
+      -533,
+      -801,
+      -1199,
+      -1800,
+      -2699,
+      -4046,
+      -6069
+    ]
+  }
+}
+ok: block_height_check.py -> block_height_run.log
+== strata_and_rays.py
+
+=== E'. STRATA-2 height quotient, exact, through level 22 ===
+      level : log2(min quotient at that level)
+          4  :      +5
+          5  :      +6
+          6  :      +7
+          7  :      +9
+          8  :     +10
+          9  :     +11
+         10  :     +13
+         11  :     +14
+         12  :     +16
+         13  :     +18
+         14  :     +19
+         15  :     +21
+         16  :     +22
+         17  :     +24
+         18  :     +25
+         19  :     +27
+         20  :     +29
+         21  :     +30
+         22  :     +32
+PASS STRATA-2 per-level MINIMUM height quotient is strictly increasing in the level
+PASS STRATA-2 sup_J 2^{e_J}/(3^{A_J} H_J) is unbounded (running max grows) -- log2(max)=34, log2(first-quarter max)=17
+PASS STRATA-2 (24): 2^{e_i}/3^{A_i} >= 2*3^level at every noninitial run
+PASS STRATA-2 (23)->H: H_i <= level^2 * 2^level (the O(l^2 2^l) cap, with C=1)
+PASS STRATA-2 (25): min quotient at level l >= 2*(3/2)^l / l^2
+
+=== F'. the 8/5 ray and the ceil(3d/2) ray, in logs ===
+PASS 8/5: anchor scores B_{r_i}=3d_i-2r_i strictly decrease (=> every anchor pd, L577(A)) -- deltas[0:5]=[-2, -3, -3, -4, -5]
+PASS 8/5: score delta = 3d_{j+1}-5d_j-2 exactly (L614(a) form, g=1)
+PASS 8/5: L577(C) reset branch dominates the carry branch, so Q_j = 3d_{j+1}-2
+PASS 8/5: Q_j -> infinity (H1 in TENDING form, L577(E) iff) -- Q_last=1446242674
+PASS 8/5: pd demand 5d_j >= Q_j at every anchor
+PASS 8/5: block multiplier 3^{d_j}/2^{d_j+1} > 1 (DIV* ingredient)
+PASS 8/5: e_j log2 - A_j log3 -> +infinity (height hypothesis 3) -- h[3]=4.6 h[mid]=713.1 h[last]=8.375e+06
+PASS 8/5: lambda = 8/5 > log2 3 -- 1.600000 > 1.584963
+PASS ceil(3d/2): e_j log2 - A_j log3 -> -infinity (the criterion genuinely misses it) -- h[3]=10.2 h[last]=-2.407e+07
+PASS ceil(3d/2): lambda = 3/2 < log2 3 -- 1.500000
+
+=== G'. the L614 linear ray slack (C4's escape) ===
+PASS L614: D_i = d_0 + i
+PASS L614: O_{r_i} = i d_0 + i(i-1)/2
+PASS L614: log2(3^{O_r}) - D_r grows (quadratic vs linear: unbounded conductor slack) -- i=1:1.3  i=200:32927.1  i=399:1.280e+05
+PASS L614: Q_i = 3 D_{i+1} - 2 -> infinity (H1 TENDING) -- Q_last=1207
+PASS L614 linear ray: height score DECREASES, so C7 does NOT cover it (only C6 does) -- h[3]=0.8 h[last]=-3.229e+04
+
+FAILURES=0
+ok: strata_and_rays.py -> strata_and_rays.log
+== mantissa_identity.py
+PASS Z_J = 2^{e_J} m_J on real orbits (the height integer IS the mantissa) -- 21989 (seed,J) pairs
+PASS m_J = (M - P_J) / (2^{d_J} E_J) -- 21989
+PASS Phi_J <= 3(M+1) for every realized word -- worst observed Phi_J/(M+1) = 0.5378
+
+  Reading: C7's criterion sup_J 2^{e_J}/(3^{A_J} H_J) = infinity is exactly
+  the failure of the mantissa ceiling  m_J <= C(M) H_J 2^{Delta_J - d_J},
+  with Delta_J = A_J log2(3) - r_J the accumulated divergence surplus.
+
+FAILURES=0
+ok: mantissa_identity.py -> mantissa_identity.log
+== surplus_demand.py
+=== the surplus demand on REAL (hence realized) orbits ===
+PASS SURPLUS DEMAND Delta_J >= d_J - c holds on every real orbit block -- 38987 blocks; tightest Delta_J - d_J = -18.395 at seed=5461 J=13 (c=33.361)
+      C4 (3.5) leaves slack A_J log2(3) - d_J : median 18.0
+      new law leaves slack Delta_J     - d_J : median -6.5
+      the new law is stronger by exactly r_J at every block (by definition of Delta_J).
+
+=== the law's failure IS C7's firing, on the two boundary rays ===
+  8/5 (killed by C7)
+     Delta_J - d_J   : first=-4.25  mid=-1.761e+02  last=-1.099e+05
+     Delta_J - Q_J/5 : first=-3.65  last=+4.089e+04
+     C7 fires (Delta_J - d_J -> -infinity)? True
+  ceil(3d/2) (survivor)
+     Delta_J - d_J   : first=-17.47  mid=+2.021e+03  last=+6.020e+05
+     Delta_J - Q_J/5 : first=-14.67  last=+6.376e+05
+     C7 fires (Delta_J - d_J -> -infinity)? False
+  L614 linear (survivor of C7; killed by C6)
+     Delta_J - d_J   : first=-3.66  mid=+2.984e+03  last=+1.170e+04
+     Delta_J - Q_J/5 : first=-1.86  last=+1.167e+04
+     C7 fires (Delta_J - d_J -> -infinity)? False
+PASS 8/5 ray violates the surplus demand (so C7 kills it) while the two survivors satisfy it -- see the three rows above
+
+FAILURES=0
+ok: surplus_demand.py -> surplus_demand.log
+== virtual_lock.py
+PASS Phi_J = 2^{d_J} / (P_{r_J} H_J) exactly -- 540 blocks
+PASS (1 + S_{r_J}) / H_J is bounded ABOVE by 2 but NOT below -- observed range [0.019761, 1.478827] over 540 blocks
+PASS xhat_J = P_{r_J}(M + S_{r_J}) = x_{r_J} exactly on real orbits -- 3949 blocks
+PASS the LOCK 2^{d_J} <= x_{r_J}+1 holds (this is what Phi_J measures the failure of) -- max 2^d/(x+1) = 1.000000
+
+FAILURES=0
+
+=== N6(b) virtual LOCK vs C7 height quotient, on the named words ===
+  8/5 ray (C7 kills it)
+     J= 16  log2 Phi_J =    +176   log2 (2^d/xhat) =    +175
+     J= 17  log2 Phi_J =    +269   log2 (2^d/xhat) =    +268
+     J= 18  log2 Phi_J =    +416   log2 (2^d/xhat) =    +416
+     C7 fires: True    virtual LOCK fires: True
+  ceil(3d/2) ray (the named survivor)
+     J=  9  log2 Phi_J =     -87   log2 (2^d/xhat) =     -88
+     J= 10  log2 Phi_J =    -146   log2 (2^d/xhat) =    -147
+     J= 11  log2 Phi_J =    -235   log2 (2^d/xhat) =    -236
+     C7 fires: False    virtual LOCK fires: False
+  L614 linear ray (C6 kills it; C7 does not)
+     J= 42  log2 Phi_J =    -514   log2 (2^d/xhat) =    -515
+     J= 43  log2 Phi_J =    -539   log2 (2^d/xhat) =    -540
+     J= 44  log2 Phi_J =    -564   log2 (2^d/xhat) =    -565
+     C7 fires: False    virtual LOCK fires: False
+  STRATA-2 greedy strip (C7 kills it)
+     J= 83  log2 Phi_J =     +18   log2 (2^d/xhat) =     +18
+     J= 84  log2 Phi_J =     +18   log2 (2^d/xhat) =     +18
+     J= 85  log2 Phi_J =     +19   log2 (2^d/xhat) =     +19
+     C7 fires: True    virtual LOCK fires: True
+PASS virtual LOCK fires wherever C7 fires (8/5 and STRATA-2), and neither fires on the two survivors -- 8/5=(True, True), ceil3d2=(False, False), L614lin=(False, False), STRATA2=(True, True)
+
+FAILURES=0
+ok: virtual_lock.py -> virtual_lock.log
+all legs green
+real 24.70
+user 24.62
+sys 0.06

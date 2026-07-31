@@ -610,3 +610,90 @@ carries no model field — 6.3 precedent, disclosed each time.
   convergence detection needed full reads). REVIEW seat opens with the
   iteration at ≈ $95 spent of the $120 cap — grade-first is forced arithmetic,
   not judgment.
+
+## 24.15 filing-seat process facts
+
+- **First zero-debt close**: filing debt, probe debt, and ungraded debt all
+  zero at REVIEW close — the no-fan-out consolidation shape (PREPARE's
+  brief + parent 230ED899 file-first approval) did exactly what it priced.
+- **Corpus filing mechanics learned**: tape-family claim dirs are
+  `L686_tape_form_g2p_horn`, `L687_tape_form_g1_horn_minimal`,
+  `L688_tape_form_horn_partition`, `L689_tape_form_conjecture`; L402 is at
+  `wall/wallb/connector/`; L614 is `L614_supply_side_positional_saturation`
+  — guessing slugs from claim nicknames produced 6 stale links, all caught
+  by `wiki lint --path math` (run it BEFORE booking the seat done). Descs
+  must be < 500 chars (lint note); frontmatter descs overwrite index link
+  rows on `wiki update`.
+- **EXPERIMENT seat contract worked**: BRIEF.md composed at SURVEY
+  (complete-at-dispatch, carve-out first line, absolute paths, per-probe
+  specs in row language) → 8/8 probed, zero custody incidents, mandatory
+  SUMMARY.md with one headline number per probe, REPRODUCE.sh + SHA256SUMS
+  + byte-identical rerun. Keep this brief shape.
+- **Probes ran ~$21-24 for 8 probes with deepening legs** (detached seat,
+  vs $18 nominal booked +17% pad — within pad). SURVEY verify-only ~$4.
+
+## 24.16 SURVEY operational findings
+
+- **Width-5 fable fan-out, 5/5 clean, zero errors/retries — but billed HOT**:
+  wf_279a4a39-e13, launch 12:47:03Z, complete T+30.0 min, 922,810 subagent
+  tokens, 242 tool uses. Session spend ≈ $73 by weave open (fan-out ≈ $65
+  launch→completion, ~$2.2/min at width 5 — audit angles with heavy
+  exact-arithmetic scratch computation bill like literature angles; the 24.4 hot
+  rule generalizes: price width-5 at $65 nominal / $75 worst when ≥ 2 angles
+  carry mandatory machine-check legs). FLEX LAW FIRED at the $70 trigger:
+  EXPERIMENT cut to 2 probes/$10 (BRIEF.md composed at SURVEY with allowlist
+  in opening lines), REVIEW ordered grade-first thin-seat — both recorded in
+  the weave's flex-status block.
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×5; served claude-fable-5 on every assistant row, all five
+  transcripts. Sixth consecutive full-agreement iteration.
+- **Skeleton-first forcing: 5/5 compliance again** (skeletons on disk T+2,
+  incremental growth visible all run) — second consecutive fully-clean run
+  under the 24.11-designed forcing with no pure-derivation angle posed.
+- **Both 24.15 audit candidates SURVIVED their independent fresh-context
+  passes** (tracking dictionary: walked whole, one repair a3 —
+  identification with tape_bit_dictionary, same bit stream; chain-discharge:
+  no fifth repair, /3 exponent pointwise and order-exact). Four of five
+  agents independently converged on the same end-to-end gap (Strassmann/
+  hit-recurrence on the carry-seed alignment, census as finite shadow) —
+  convergence recorded on the weave, signal not verdict.
+
+## 24.17 SURVEY operational findings
+
+- **Width-5 fable fan-out, 5/5 clean, zero errors/retries, billed HOT at the
+  top of the priced band**: wf_8330c483-7d8, launch 14:59:13Z, complete
+  15:41Z (40.3 min), 973,424 subagent tokens, 203 tool uses. Fan-out ≈ $72
+  launch→completion (~$1.8/min at width 5; all five angles carried mandatory
+  machine legs — the 24.16 hot rule held at its worst edge). SURVEY close
+  through the weave ≈ $82-84. FLEX LADDER TOP RUNG FIRED (> $80): EXPERIMENT
+  stood down WHOLE (docket P-A..P-G carried in the weave), REVIEW ordered
+  grade-first thin-seat with fd1-fd3 only, new filings deferred
+  ledger-inlined. Stand-down order written as tmp/survey/BRIEF.md with the
+  empty-allowlist purge rule in the opening lines (the 24.9 seam rule).
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×5; served claude-fable-5 on every assistant row, all five
+  transcripts (78/58/91/60/97 rows). Seventh consecutive full-agreement
+  iteration.
+- **Skeleton-first forcing: 5/5 compliance** (skeletons on disk T+2 min,
+  incremental growth visible all run; reports complete T+27..T+42). Third
+  consecutive fully-clean run under the forcing.
+- **Pricing note for the next PLAN**: five machine-heavy angles at width 5
+  bill ≈ $72 fan-out + ≈ $10 weave/verification — when ALL angles carry
+  mandatory machine legs, price width-5 SURVEY at $80 nominal / $90 worst,
+  or drop one machine leg to hold the $65/$75 band. The flex ladder's $80
+  stand-down rung fired for the first time; the two-rung design (cut at $70
+  / stand down at $80) worked as intended — no mid-grade death risk.
+- **24.16 survey scratch archived** to tmp/archive/survey_24_16/ before
+  launch, copy diff-verified (COPY-VERIFIED) pre-delete.
+
+## Filing rung is graded, not quoted (24.18)
+
+The 24.18 PREPARE brief and plan both carried "leads/ entries" as the fd4
+destination shorthand; the step canon's rung rule (worth-a-note → leads/,
+worth-a-node → routes/) is what actually governs, and all five fd4 rows
+were worth-a-node → filed at routes/. Rule for future briefs: name the
+TARGET LADDER only (claim + fd item), never the rung — REVIEW reads the
+rung off the grade at filing time. Also: wiki CLI must run from the
+worktree root (a cwd inside math/ errors with "Path is inside the wiki");
+and new-entry cross-links need the /_index suffix on folder targets or
+lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).

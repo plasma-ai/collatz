@@ -99,6 +99,47 @@ and `lake env lean` does not apply it — a module relying on an
 auto-bound implicit passes the bare invocation and fails the build.
 Always gate on `lake build`.
 
+## Astronomic-literal rule (learned 70.7, twice-reproduced)
+
+**Never `def` a Nat expression whose normal form is astronomically
+large** (e.g. `def d : ℕ := 2 ^ A - 3 ^ K` at ~1e20-bit scale): the
+kernel evaluates the generated equation lemma (`….eq_1`) and dies with
+`(kernel) deep recursion detected`. Reproduced independently by ATTACK
+(codex) and CONVERGE (opus) at 70.7. Repair: keep the carrier in ℚ
+(`(2:ℚ)^A − (3:ℚ)^K` — symbolic, never normalized) and bridge to the
+filed natural with one cast lemma (`cornerDelta_eq_natCast` pattern);
+prove all inequalities on the ℚ carrier via exact rational brackets.
+Same family: `norm_num [pow_succ]` on large powers (`(2/3)^592`) hits
+the recursion ceiling — group exponents in blocks (`(2/3)^3 < 1/2`,
+`592 = 3·197 + 1`) and keep every large exponent symbolic.
+
+## Manifest-fingerprint blind spot (found 70.8, triple-confirmed)
+
+**The manifest's per-claim `statementSha` supplies NO statement-drift
+detection for named-parts claims.** `lean/Audit/Main.lean` fingerprints
+`ppExpr` of the `statement` BODY without delta-unfolding — for the
+house pattern `statement := partA ∧ partB ∧ partC ∧ partD` the rendered
+string is just the four part names, so the digest is invariant under
+ANY edit inside a part. Executed evidence: the 70.8 chain-middle repair
+changed `partB` and every emitted manifest stayed byte-identical
+(`6ee7e0bf…`). Exposure at 716487cb: 12/29 claims fully
+part-referential, incl. tier-2 L2 and L582. Consequences for this lane:
+(1) NEVER cite manifest byte-identity as fidelity evidence for a
+named-parts claim — the Fidelity.lean pins + transcription probes are
+the defence, and they are mandatory, not decorative; (2) the fix is
+root's (`lean/Audit/` is shared machinery) — radioed `236D3B62`, p6.
+
+## Corner-sign convention (fleet relay F6384CB9, complied 70.7)
+
+Corner-cell sign decisions need ~40 digits of `log2(3)` — any
+truncated-float surrogate gets the sign of Δ backwards. The standing
+convention (L260's row): `log2(3)` in DISPLAYS only; every committed
+sign decision is an integer power comparison or exact rational
+arithmetic. This lane's surfaces comply: the L619 kernel certificate
+decides `Δ > 0` by exact rational atanh brackets (kernel-checked); the
+demo/verification scripts use `fractions.Fraction`; no lane instrument
+decides a corner sign through a floating log.
+
 ## Verification method kit (carried from 70.2; transfers to L393)
 
 Three cheap probes that carried the fidelity weight: (i) independent

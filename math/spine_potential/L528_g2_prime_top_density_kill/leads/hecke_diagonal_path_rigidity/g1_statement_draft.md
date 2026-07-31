@@ -69,7 +69,7 @@ Equivalently for this convergent subsequence,
 This order of limits is load-bearing; a large finite \(H_{12}\) is only a
 probe statistic and does not imply it.
 
-## Literal diagonal G1-D (refuted)
+## Literal diagonal G1-D (conclusion impossible; implication unresolved)
 
 Let
 \[
@@ -99,10 +99,15 @@ an even step.  The literal statement suggested by the lead is:
 > converges to a probability with positive entropy in the \(X\)-coordinate
 > and quantitative \(\mathbb Q_2\)-recurrence.
 
-**Refutation.**  [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/receiver_dichotomy|receiver_dichotomy]] (Theorem B(i)) proves
+**Receiver obstruction, not a refutation of the implication.**
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/receiver_dichotomy|receiver_dichotomy]] (Theorem B(i)) proves
 \(g_k\in GL_2(R)\), hence \(\Gamma\Delta(g_k)=\Gamma\) for every \(k\).
-Every \(\mu_N\) has Dirac \(X\)-marginal and zero \(X\)-entropy.  Thus G1-D is
-false even if all of its orbit hypotheses happen to hold.
+Every \(\mu_N\) therefore has Dirac \(X\)-marginal and zero \(X\)-entropy,
+so the conclusion is impossible for this receiver.  But no divergent orbit
+satisfying the antecedent is known.  Without an inhabited antecedent this does
+not refute the universal implication G1-D; it proves only that the proposed
+receiver cannot establish it.  Establishing or excluding such an antecedent is
+exactly part of the open Collatz problem.
 
 ## Repaired G1-A (the precise statement a rebuilt route would have to prove)
 
@@ -256,5 +261,6 @@ only**:
 * the diagonal receiver itself was killed exactly.
 
 Therefore the scalar statistics do not pre-kill a future asymmetric G1-A, but
-they provide no evidence for it.  The present route is dead on G1-D and remains
-unbuilt on G1-A.
+they provide no evidence for it.  The diagonal receiver cannot establish G1-D;
+the implication itself is unresolved because its antecedent may be empty.  The
+route remains unbuilt on G1-A.
