@@ -80,11 +80,15 @@ kernel row `Collatz.L582.claim`, **L582 is REGRADED TIER 2 at root
 REVIEW** (page tier 2, fidelity report adopted into evidence/verify/,
 ledger row regenerated). verify_l393_fidelity merged terminal (void
 adjudication, forensics preserved; no verdict booked).
-RETURNED, merge next PREPARE: verify_ratio_corridor2
+MERGED, UNGRADED (grading at PLAN): verify_ratio_corridor2
 (refutation-failed — the two-cycle event; see the concentration
-block) and verify_l393_fidelity2 (transcription-defect on the staging
-README's false digests; repair routed to kernel, its commit
-9ea6ecc2). AT SEA: verify_corridor_packages (the two 1.18 corridor
+block; $25.24/150) and verify_l393_fidelity2 (transcription-defect on
+the staging README's false digests ONLY — the frozen Lean fragment
+itself faithful on all six attack points: no fake-DIV premise in (a),
+one-direction (b), exact dip cost, standard trio, zero claim surface,
+scope fence intact; repair = two SHA-256 lines in the staging README,
+routed to kernel; report at
+`.fractal/main.collatz.verify_l393_fidelity2/REPORT.md`). AT SEA: verify_corridor_packages (the two 1.18 corridor
 packages, five lots incl. the THEOREM-E fidelity seam vs the reanchor
 page) and verify_second_cycles (ALET + PERTIF second cycles,
 concentration subject-line rule in seed) — both $150/60/90m, pin
@@ -97,6 +101,85 @@ verify_kill_spotaudit. COUNTERSIGN QUEUE: zone_ii DONE, L611 DONE,
 L594 staged; research wave3 copy still held (43B37B97); research
 wave5 four-lot candidate verdicts arrived (3294F274, intake at
 MANAGE/next PLAN).
+
+### Nine-child merge-wave census (current; trajectories from committed diffs)
+
+All seven working children merged clean plus the two returned stewards;
+one add/add conflict (wide_gap_ratio_corridor dead-lead, scout vs root
+duplicate filing of the SAME death) consolidated at this deck's pen —
+root page kept as base (evidence driver + mutual-confirmation record),
+scout's surplus-divergence bound + what-the-death-buys section (the
+countable_family_exclusion_map calibration correction owed by g1)
+grafted in. Gates green after wave: ledger fresh, three wiki roots
+lint-clean, reflint clean.
+
+- **kernel — STRONG.** L683 kernel triple LANDED (8 modules at
+  SpinePotential/L683_GarciaTalFloor + grant pin app #2, audit
+  survived, five byte-identical manifest gates, correspondence staged
+  at l683_triple; battery 4207/128/28). L683 is a two-cycle-survivor
+  set member: the missing leg for tier 2 is a non-author
+  whole-statement fidelity audit — commissioning it is a root MANAGE
+  decision now live. L601 disclosure repairs executed per root
+  directive (kernel lane). L619 dossier + corner-floor certificate
+  route staged next. OWED: the l393_fidelity2 staging-README digest
+  repair routed to kernel postdates its last iteration — confirm it
+  lands.
+- **g0 — on track.** pool8 COMPLETED whole (six-lot docket: lots 4/5/6
+  refuted-as-stated on exact narrow surfaces, mathematical cores
+  surviving; lot 6 carry_collapse wall package refuted-as-stated on
+  six surfaces, collapse identity/decoder/brackets survived). pool9
+  start staged at its MANAGE. WATCH: 2.15 hit the loop force-commit
+  backstop ("(auto)") — second front to do so; its 2.16 PREPARE ran
+  clean.
+- **g1 — on track, one defect.** Theta reach boundary lead filed
+  (quasi-affine collapse classification, density-window reach,
+  no-cancellation theorem, two new seed-irrational families; p8
+  signal). L578–L580 countersign repairs executed (loop closed on the
+  countersign verdict) + L601 convention note landed. Docket 9
+  started, ls-2021 steward spawned, docket 10 staged. DEFECT:
+  pivot_weld 72.5 FAILED on ATTACK — g1 flagged it for its own
+  MANAGE; watch its handling.
+- **g2p — strong.** Anchor-coordinate rate composition landed whole
+  (dict + seed-window dictionary + theorem-P periodic certificates on
+  pincer/band-kill/map pages, e4 evidence leg). Pool6 verdicts
+  executed; g3 door retyped to statement-import framing; ess anchor
+  ruled conditional-open; L686 tape face adopted. Earmark first draw
+  EXECUTED: gap_a + gap_b crews and pool7 steward spawned. Its scout
+  at 74% — 75% judgment due at g2p's MANAGE. Repair-regrade seven-lot
+  verdicts on intake, unexecuted.
+- **port — on track.** Anchor-carriage layer settled
+  (anchor_transport_inventory lead on L568: three-field bijection
+  iff-component, budget-reach pincer). S-dominance refuted cofinally
+  (r1 keeper stays exact-conditional). verify_renderings D1–D9 home
+  (7 refutation-failed, D6/D7 refuted-as-stated). Its scout cleared
+  filing debt f1–f4 (two routes + order_coupling_law lead on L568).
+  Tier-2 gate still BLOCKED on L601 repair + fresh re-audit — kernel's
+  L601 lane repair has now MERGED, so the unblock sequence (fresh
+  fidelity re-audit) is decidable at root MANAGE.
+- **research — on track.** Verger-Gaugry intake consumed whole: VENUE
+  KILLED (clone-site DOI, never-cite rider bound); leg 1 closed as
+  theorem C0 unconditional on t1 rows + theorem C conditional on the
+  fixed-k lemma; leg 2 dead as posed (two exact obstructions). Two
+  leads filed: wave_minima_sunit_count on L393(d) (L683-supersession
+  note) + pd_predecessor_closure on L528. verify_wave5 merged at its
+  pen (kappa+dichotomy refuted-as-stated, weldmin+fifth
+  refutation-failed; grading at research's 5.19 PLAN).
+- **scout — strong; triage due.** Both realization-layer candidates
+  SURVIVED independent fresh-context audits (tracking dictionary
+  walked whole with the tape_bit_dictionary identification repair;
+  chain discharge rebuilt, exponent order-exact) — direct convergence
+  input to the escalated L527 concentration proposal.
+  fixed_point_return_composition MAP FILED on L527 routes (single gap
+  = carry-seed alignment recurrence; three agents converged) — g1
+  adoption/ranking owed, route at root MANAGE. Four new worth-a-node
+  leads await root triage (exit-law transparent-collaboration lemma,
+  534 cells zero violations; pd-anchor recurrence rate law ~12.24
+  log2; strata-confinement TIF* on polynomial-height stratum; plus
+  one). Size-rent composition dead by w_R witness. CAUTION for the
+  concentration read: the census is flagged NOT-a-uniform-cap (4^-D
+  pricing, E>=2 predicted above 2^24) — bears on the fixed_point map's
+  single-gap price. Scout carries fresh filing debt fd1–fd3
+  (ledger-inlined).
 
 **Parked conflict SETTLED:** the g2p merge landed by graft (g2p's
 fold organization + root's corrected cap law applied to the folded
