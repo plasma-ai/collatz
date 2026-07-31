@@ -1,0 +1,267 @@
+---
+name: spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map
+desc: |
+  Open end-to-end map: L528 in the band coordinate. Held prefix at
+  tier 1 (L315; PF-H2-minus on L683 + L325(e)); the anchor-height
+  dictionary makes the band parameter c a height coordinate, so a
+  five-cell partition of anchor words partitions residual orbits.
+  Cell A dies on FLOOR (every grammar); cell B (1 < c < c_*) on the
+  entropy pinch behind one audit gap; face C carries three named
+  arms with the transfer arm the edge-supplier; cells D/E carry
+  structured gaps with owners. Tier 0.
+tags: []
+sources: []
+status: open
+created: 2026-07-30T19:29:52Z
+updated: 2026-07-30T19:29:52Z
+---
+
+# spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+***
+
+**Map-lead, tier 0 (author-recorded).** An end-to-end chain from the spine
+decomposition to the G2′ kill, organized by the band coordinate — the target
+exponent `c` in `ρ_j ≈ c·log₂(j+2)` of the anchor ledger. A chain with open
+gaps warrants nothing about L528; every held link is labeled with the live
+tier of its carrying row, every gap with its owner. Conventions as on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/floor_forced_word_law/_index|floor_forced_word_law]]:
+`ρ_j = λD_j − j` on gap-one anchor schedules, general anchor ledgers per the
+dictionary in link 3.
+
+## Relation to the shelf's other maps
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/board_composition_path/_index|board_composition_path]]
+composes the live g2 board (L565/L566/L567/L568 with L343/L393/L396 beneath)
+to the kill along claim rows;
+[[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill]]
+splits the face at the cofinal-tameness clock. This map's split axis is
+different from both: the band parameter `c` — a HEIGHT coordinate by link 3
+— so its cells stratify the enemy by growth envelope, and its kill links are
+the word-side floor/cap mechanisms. Its cell C contact is
+div_face_direct_kill's entry 4 (the CARRY face): the two maps name the same
+residual there and this map's gap g2 is one instrument menu for it.
+
+## The chain
+
+1. **HELD —
+   [[spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2).** The charter
+   conjecture is equivalent to the conjunction of the three kills; L528 is
+   the top-density horn. The link buys the frame: a proof of everything
+   below lands one of the three conjuncts.
+
+2. **HELD —
+   [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) +
+   [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+   (tier 1), normalized as PF-H2-minus on
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]].**
+   L528 is equivalent to: no `n ≥ 1`, `V ≥ 0` with `Div(n)`, `H2_V(n)`,
+   `NT(n)` and `(F)`. Every downstream link attacks a residual orbit
+   carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
+   filing rule on that page — the forced package stays OUT of the residual's
+   statement; a link consuming it yields L528 modulo tier-0 composition and
+   says so. The composed warrant of the held prefix ends here at tier 1.
+
+3. **HELD at card-recorded state — the anchor chart and the post-FLOOR
+   height dictionary (tier-0 compositions; carriers:
+   floor_forced_word_law's forced package and
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]'s
+   factorization, resting on L683 tier 1,
+   [[g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L325(c)
+   tier 1; the chart itself
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
+   with L10(a')/L115(i) tier 1 and L577 tier 0 cross-front).** On a residual
+   orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
+   `Σ_j 2^{−ρ_j} < ∞`, convergent carry mass, and the exact identity
+   `x_{r_j} + 1 = (x_{r_0} + 1)·2^{ρ_j}·P^ev_j`. What the link buys: anchor
+   height IS the ledger exponent up to a convergent factor, at EVERY anchor
+   grammar — the band coordinate is a height coordinate, so the partition in
+   link 4 partitions orbits, not merely words.
+
+4. **HELD — the five-cell partition (pure logic on link 3's objects; no
+   tier consumed).** For the residual orbit's anchor word, exactly one of:
+   **(A)** ledger-divergent (`Σ_j 2^{−ρ_j} = ∞`) — contains every word
+   band-locked at any `c ≤ 1`, any grammar; **(B)** ledger-convergent,
+   band-locked in the gap-one depth-{1,2} grammar at some `c ∈ (1, c_*)`;
+   **(C)** the same grammar at some `c ≥ c_*`; **(D)** ledger-convergent
+   with polynomial anchor envelope but not in B/C (richer alphabets;
+   non-band drift); **(E)** superpolynomial anchor envelope (intermediate
+   growth through exponential height). Exhaustive by construction.
+
+5. **HELD at card-recorded state — cell A dies, grammar-universal (tier-0
+   composition on floor_forced_word_law, resting on L683 tier 1 + L379
+   tier 1 through link 3).** A divergent positive realization forces the
+   ledger series to converge, so every ledger-divergent word is the tail
+   word of no divergent positive orbit: FLOOR takes `c ≤ 1`, with NO grammar
+   restriction and NO band lock. Scope carried: the sieve is sharp — the
+   band family reaches arbitrarily close to the convergence boundary — so
+   this link buys no margin for its successors.
+
+6. **HELD at card-recorded state — cell B dies: chain (I) of
+   [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
+   (tier-0 candidate composition; consumed rows at live tiers:
+   [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) tier 2,
+   [[wall/foundations/L29_divergence_dichotomy/_index|L29]](i) tier 1;
+   plus the tier-0 leads escape_time_complexity_floor and
+   floor_forced_word_law), CONDITIONAL on gap g1.** The two jaws: distinct
+   states (L29(i)) + the cylinder bijection (L260(T1)) force
+   `p_w(N) ≥ τ(N)`, and the gap-one telescope under the band at `c > 1`
+   caps heights polynomially, so `h_w ≥ 1/c`; the band's window balance
+   forces the binomial cap `h_w ≤ h_0`. Contradiction exactly on
+   `1 < c < c_*` (`3.11670 < c_* < 3.11671` on the route card). Chain (II)
+   rides here: the greedy member of every band has polynomial complexity at
+   every target, so the greedy family dies at every `c`. Note, explicit
+   here because the card leaves it implicit: the floor+telescope jaws
+   alone, same audit condition, also kill the sub-face
+   `{c ≥ c_*, h_w < 1/c}` — a realized grammar-corner band word at ANY
+   `c > 1` has `h_w ≥ 1/c`. This is what makes cell C's survivor carry
+   FORCED positive entropy.
+   **Candidate extension of this cell's reach (tier 0, additive beside the
+   route card, which is under independent audit and is not modified
+   here).** A translated-tube covering argument caps the pinch grammar's
+   anchor entropy by exact count: with `A_n(W)` counting the
+   length-`n` anchor words whose `q`-path oscillation stays below `W`
+   (`q_t = (λ−1)(d_1+…+d_t) − t`), subadditivity
+   `A_{m+n}(W) ≤ A_m(W)·A_n(W)` and the exact dynamic-programming counts
+   `A_155(101/50) = 20124560854871099915942051379054768249` with
+   `A_155^5 < 2^{620}`, and
+   `A_300(401/200) = 97874595907040324930341428660317266888766834904823806227422065271385190`
+   with `A_300^10000 < 2^{2358300}`, give anchor entropy `≤ 7861/10000`;
+   with `3^{3419} < 2^{5419}` (so `γ > 1419/2000`) the parity conversion
+   yields `h_parity < 7861/27095`, extending the floor/cap contradiction to
+   every `1 < c ≤ 27095/7861 = 3.4467624…` — CONDITIONAL on the same audit
+   gap g1 and on the covering/code-transfer argument (see
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement]],
+   which carries the certificate and the posed audit). If it certifies,
+   `c_*` moves to `27095/7861` and cell C's face shrinks toward the corner.
+
+7. **GAP g1 (live audit link; owner: the pinch card's posed sub-problem in
+   the pooled verification queue).** The independent fresh-context audit of
+   chain (I) as one statement and chain (II)'s boundary-order lemma. The
+   card's two named seams: the imported telescope against the T-clock, and
+   the counting quantifiers. Until this survives, cell B's kill — and the
+   forced-entropy floor on cell C — are candidate-strength.
+
+8. **GAP g2 — the successor face: cell C, band-locked gap-one depth-{1,2}
+   words at `c ≥ c_*` with FORCED `h_w ∈ [1/c, h_0]` (owner: the g2p
+   front).** What must exist: an instrument separating REALIZABLE band
+   words from the full band language at entropy above `1/c` — pure counting
+   cannot (the binomial cap is sharp on the full language), so any
+   improvement must consume realization data. Three named arms, none held:
+   **Arm D (digit).**
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]'s
+   firing condition `2^K + 2 ≤ Φ(p_w(K))` is, on polynomial height
+   `Φ(n) ≍ n^c`, exactly the statement `h_w ≥ 1/c`: **the transfer arm is
+   the supplier of the face's lower complexity edge, and it saturates
+   there** — at or above the edge the necessary condition holds and no
+   exclusion fires, so the transfer is not a kill arm on this face. Its
+   conclusion shape elsewhere lands on the demand-law's named target (the
+   least representatives `(r_N)` unbounded). Two boundary records fence
+   this arm: the transfer's cap law does NOT fence this face (it requires
+   exponential height `Φ(n) ≥ 2^{γn}`; this face's envelope is polynomial)
+   — so refined caps on the realizable subfamily remain nominally open
+   beside arms M/R; and the θ-bracket boundary exponent
+   `θ* = (√13−3)/2` on the transfer card is a HEIGHT exponent while the
+   tube cap of link 6 is an ENTROPY rate — the two are dimensionally
+   incomparable and no numerical comparison between them composes.
+   **Arm M (Mahler/holonomic).**
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer]]
+   cell (a): bounded-depth alphabet is exactly this face's grammar; the jaw
+   is priced at CDT fuel exactly Polya–Carlson-critical. Tier 0.
+   **Arm R (positive-entropy rigidity).** The face's forced entropy
+   `h_w ≥ 1/c_* > 0.3208` (or `≥ 7861/27095`-adjacent under link 6's
+   extension) is exactly the hypothesis positive-entropy two-prime
+   rigidity needs; see
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity]]
+   for the boarded frame and its two priced gap theorems. Creature-safe by
+   the face's own entropy floor (bounded integer orbits are periodic,
+   hence zero-entropy).
+
+9. **GAP g3 — cell D (owner: the g2p front).** Two sub-fronts:
+   (a) *general-alphabet band words* — link 3's dictionary gives
+   polynomial anchor heights at any grammar and depths automatically
+   logarithmic under the band, so the escape-time floor generalizes with
+   at worst a `log₂3` loss (forced entropy `≥ 1/(c·log₂3)`); what must
+   exist is the general cap: the balance-constrained composition entropy
+   at richer alphabets, with the kill window nonempty exactly where
+   `cap(alphabet, c) < 1/(c·log₂3)`. First construction step: compute the
+   constrained entropy for the depth-{1,2,3} gap-one alphabet; if the
+   window is already empty at three letters this sub-front is an
+   obstruction lead, and says so. (b) *non-band polynomial words* — the
+   standing obstruction: post-FLOOR lower control on `ρ_j` is AGGREGATE
+   (summable dips) while the balance law needs POINTWISE `O(1)` tracking,
+   and pointwise-ization from summability alone is impossible. What must
+   exist: an enemy-census witness (a non-band polynomial-envelope word
+   satisfying every filed constraint) or a drift-robust windowed cap.
+   Until one exists, cell D(b) is the map's least-charted ground.
+
+10. **GAP g4 — cell E, the superpolynomial face (owner: the g2p front; its
+    one named instrument, the middle-row complexity lever
+    `p_w(q) = O(q^γ)` with `γ < 1/θ*`, is routed ground).** The floor
+    mechanism is fenced against this cell by the corpus's own record:
+    every available complexity upper bound is exponential, and the
+    transfer's cap law closes every refinement of the floor/pinch
+    mechanism against the positive-entropy + exponential-height residual.
+    What this map records without pricing the lever: the H2 conjunct is
+    the unspent hypothesis here — the pd sawtooth cap (one line from
+    L527's pd definition) confines every deep entry powering the growth to
+    the gaps between bounded-depth pd returns, so cell E's enemy is a
+    BURST word: sparse recurrent present-domination with depth spikes
+    linear in the pd gaps. Bursts are complexity-expensive in exactly the
+    coin a complexity ceiling would spend.
+
+**Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
+tier 2 and L683/L325(e) tier 1). Links 3–6 are tier-0 compositions at their
+card-recorded states; link 6 additionally conditional on gap g1. The
+ordered gap docket g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
+the posed sub-problem of record — the cheapest link to move, gating two
+cells at once.
+
+**Weakest joint and first cheap probe.** The weakest joint is the seam
+between link 3's dictionary and link 5's grammar-universal reading — that
+the filed identities compose at general gaps. The probe (one script run):
+(i) re-derive `2^{−ρ_j} ≤ (x_{r_0}+1)·P^ev_∞/(x_{r_j}+1)` from
+even_bank_ledger_cap's identity on honest mixed-gap orbit prefixes in exact
+integers; (ii) check the anchor subseries comparison
+`Σ_j 1/x_{r_j} ≤ Σ_p 1/z_p` termwise on the same prefixes; (iii) confirm
+the five cells partition a zoo of synthetic words (band at
+`c = 1/2, 2, 4`; a drifting non-band word; an exponential-height word)
+with no word landing in two cells or none.
+
+**Sign-site (once for the whole map).** The `+1` enters at three sites and
+each kill link names its consumption: link 5 consumes FLOOR's plus-lane
+import and the positive factors `1 + u_j`; link 6 consumes the Mersenne
+carry through the telescope (at gap one literally `+1`:
+`2^{1+d_{j+1}}m_{j+1} = 3^{d_j}m_j + 1`) and the `−1` center through the
+cylinder bijection (`x + 1 = 2^d m`); the digit arm consumes the
+carry/seed-residue channel that makes L568's `−b/D` digit ledger
+non-degenerate.
+
+**Twin answer.** Cycles are not divergent, and the map does not transport:
+link 2's normalization has no twin counterpart (L683 is plus-lane), and the
+periodic-word closure inside link 6's neighborhood flips sign exactly (the
+`5 → 7 → 10 → 5` witness realizes the twin rung the plus lane forbids). The
+map breaks on the twin at precisely its sign-consuming links.
+
+**Ghost answer.** The L34 ghost (tier 1) SATISFIES NT
+(post_floor_residual's standing fence), so link 2 does not separate it. It
+dies at links 3 and 6: no mantissa stream, so the anchor chart's cylinders,
+the exact dictionary, and the L260(T1) bijection all lack their input.
+
+**Creature answer.** The creature's word is periodic with subcritical
+drift, so the aperiodicity closure inside floor_forced_word_law routes it
+to the closes-into-a-cycle branch — correctly not excluded. Every kill link
+passes through distinctness (L29(i)) or aperiodicity; arm R is
+creature-safe by theorem (positive word entropy of an integer orbit
+already implies unboundedness).
+
+## What would sharpen this
+
+The gap docket in order: g1 (the pooled audit — gates cells B and C's
+floor at once); g2's three arms (the face's owner adopts, ranks, or grades
+dead); g3(a)'s three-letter entropy computation (one bounded session);
+g3(b)'s census witness; g4's burst-word census against the routed lever's
+consumer side. The weakest-joint probe above is one exact-arithmetic
+session and would harden links 3/5 out of the seam list.

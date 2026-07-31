@@ -11,7 +11,11 @@ Checks (exit 0 = every check passes; runtime well under a second):
                         the (e) identity 2^e M_n(k) = 1 + 3^n t verified at
                         e = 3k+1, t = rep_{2^e}(-3^{-n}); the proper-segment
                         minimum event checked by direct enumeration:
-                        min_{0<=j<=4} M_6(j) = 59, attained exactly at j = 4
+                        min_{0<=j<=4} M_6(j) = 59, attained exactly at j = 4;
+                        the stated-segment minimum for the large exhibit:
+                        min_{7<=j<=9} M_16(j) = 1768513, attained at j = 9,
+                        with M_16(6) = 1497515 < 1768513 (the segment is
+                        maximal: it does not extend to j = 6)
   R2_event              R2(6,1,12) = 663 recomputed from the windowed
                         least-representative definition R2(d,g,d') = least
                         positive rep of 3^{-d}(1 - 2^g) mod 2^{d'+g}
@@ -25,8 +29,13 @@ Checks (exit 0 = every check passes; runtime well under a second):
                         [1, 2000): THEOREM U m'*2^{d'+g} = 3^d*m + (2^g - 1);
                         the plus-side event m = +3^{-d} (mod 2^g), not mod
                         2^{g+1} (exactly the gap); and at every g = 1 hop
-                        the minus-side event m = -3^{-d} (mod 2^{d'+1})
-                        (exactly the g = 1 depth demand)
+                        the minus-side event m = -3^{-d} (mod 2^{d'+1}),
+                        not mod 2^{d'+2} (exactly the g = 1 depth demand,
+                        both next-modulus exclusions checked)
+  floor_form_stream     at every g = 1 hop of the same stream, the exact
+                        floor form m' = r + q*3^d with r the least positive
+                        representative of 2^{-(d'+1)} mod 3^d and q >= 0 an
+                        integer, and the genuine iff (m' = r) <=> (m' < 3^d)
 """
 
 import sys
@@ -66,6 +75,9 @@ for (n, k, t_expect) in [(6, 4, 663), (16, 9, 11028287)]:
     ok = ok and t == t_expect and 2 ** e * M(n, k) == 1 + 3 ** n * t
 segment = [M(6, j) for j in range(5)]
 ok = ok and min(segment) == 59 and segment.index(59) == 4
+segment16 = [M(16, j) for j in range(10)]
+ok = ok and min(segment16[7:]) == 1768513 and segment16[9] == 1768513
+ok = ok and segment16[6] == 1497515 and segment16[6] < 1768513
 check("M_events", ok)
 
 # R2_event (windowed least-representative definition)
@@ -86,8 +98,9 @@ for _ in range(g):  # exactly g halvings
 ok = ok and x == 2 ** dp * mp - 1
 check("hop_replay", ok)
 
-# two_sign_stream (every consecutive anchor hop, odd seeds in [1, 2000))
-hops, gap1_hops, ok = 0, 0, True
+# two_sign_stream and floor_form_stream (every consecutive anchor hop,
+# odd seeds in [1, 2000))
+hops, gap1_hops, ok, floor_ok = 0, 0, True, True
 for seed in range(1, 2000, 2):
     x, k = seed, 0
     prev = 0
@@ -111,7 +124,14 @@ for seed in range(1, 2000, 2):
             gap1_hops += 1
             mod = 2 ** (db + 1)
             ok = ok and ma % mod == (-pow(3 ** da, -1, mod)) % mod
+            mod2 = 2 ** (db + 2)
+            ok = ok and ma % mod2 != (-pow(3 ** da, -1, mod2)) % mod2  # exactly
+            r = pow(2, -(db + 1), 3 ** da)  # floor form, genuine iff
+            q, rem = divmod(mb - r, 3 ** da)
+            floor_ok = floor_ok and rem == 0 and q >= 0
+            floor_ok = floor_ok and (mb == r) == (mb < 3 ** da)
 check("two_sign_stream", ok and hops > 10000 and gap1_hops > 1000)
+check("floor_form_stream", floor_ok and gap1_hops > 1000)
 print(f"work: two_sign hops={hops} gap1_hops={gap1_hops}")
 
 sys.exit(1 if failures else 0)

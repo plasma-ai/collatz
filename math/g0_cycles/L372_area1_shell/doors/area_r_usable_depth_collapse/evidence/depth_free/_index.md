@@ -25,12 +25,23 @@ desc: |
   h4_level_free_check.py (h4_level_free), adjacent_selector_check.py,
   two_step_selector_check.py and fixed_horizon_selector_check.py
   (fixed_horizon_selector), renewal_reach.py (renewal_reach; stdout),
-  residue_shape.py (the residue-shape measurement; stdout). Every
-  planted control must exit nonzero (list in the footer).
+  residue_shape.py (the residue-shape measurement; stdout). The 2.10
+  demand-set wave adds five more: demand_set_check.py (the
+  three-clause certificate incl. conductor coprimality at all 110
+  levels; writes demand_set_output.json; run with a scratch output
+  path) with independent_audit.py (second implementation over the
+  same payload), hr_geometric_gap.py (the ladder-free HR reduction,
+  exact-Perron threshold sweep, two-regime ceilings; controls
+  n1_ratio_too_big/n2_threshold_half/n3_linear_reach),
+  norm_bound_check.py (the norm-bound theorem legs; controls
+  cert_break/k_proxy), cp_witness_periods.py (clause CP's
+  witness-period condition; control fake_period), cond3_scope.py (the
+  Cond_3 iff a_j <= 2 scope theorem; control assume_all_levels).
+  Every planted control must exit nonzero (list in the footer).
 tags: []
 sources: []
 created: 2026-07-30T02:25:00Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-07-30T21:15:53Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free
@@ -39,9 +50,25 @@ updated: 2026-07-30T17:46:02Z
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/adjacent_selector_check.py|adjacent_selector_check.py]]: ...
 
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/cond3_scope.py|cond3_scope.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/cond3_scope_output.json|cond3_scope_output.json]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/cond3_scope_run.log|cond3_scope_run.log]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/cp_witness_output.json|cp_witness_output.json]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/cp_witness_periods.py|cp_witness_periods.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/cp_witness_run.log|cp_witness_run.log]]: ...
+
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/de_b_certificate.py|de_b_certificate.py]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/delta_bound_check.py|delta_bound_check.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/demand_set_check.py|demand_set_check.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/demand_set_output.json|demand_set_output.json]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/depth_reach_check.py|depth_reach_check.py]]: ...
 
@@ -51,7 +78,21 @@ updated: 2026-07-30T17:46:02Z
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/horizon_rule_prove.py|horizon_rule_prove.py]]: ...
 
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/hr_geometric_gap.py|hr_geometric_gap.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/hr_geometric_gap_output.json|hr_geometric_gap_output.json]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/hr_geometric_gap_run.log|hr_geometric_gap_run.log]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/independent_audit.py|independent_audit.py]]: ...
+
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/main.py|main.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_check.py|norm_bound_check.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_output.json|norm_bound_output.json]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_run.log|norm_bound_run.log]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/output/_index|output/]]: Regenerable transcripts of the depth-free frame run and the
 frame-rule checkers (machine reports and per-leg logs). Committed
