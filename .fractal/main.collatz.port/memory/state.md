@@ -76,16 +76,24 @@ updated: 2026-07-31T05:55:00Z
 
 ## Open duties
 
-- **verify_zone_ii retirement bookkeeping DUE at 61.4 MANAGE**
-  (unchanged; merge landed at PREPARE, $36.08 of $150 spent).
-- **verify_rigidity steward spawn is MANAGE's this iteration** (plan
-  command of record: $150, 2h, 0/0/0, blind, docket = rigidity pair +
-  information-ledger witness). **REVIEW steer amendment:** the rigidity
-  page GREW this iteration (Q3 optimum section; Cor-3 correction). The
-  plan's pin 5f729e14 predates it. Recommend MANAGE commit the filed
-  tree mid-iteration (authorized when a step calls for it) and pin the
-  steward at that commit so one cycle verifies the 61.3 pair AND the
-  61.4 extension — the extension is the surface the next pose leans on.
+- **verify_zone_ii RETIRED (61.4 MANAGE, `fractal node retire`):**
+  branch and history kept, verdict graded 61.3, branch merged 61.4
+  PREPARE, $36.08 of $150 spent. Root countersign (50E17EDB → booked
+  per 993C7F0C) still pending at the root's pen.
+- **verify_rigidity steward AT SEA (61.4 MANAGE):** spawned per plan
+  with REVIEW's steer executed — mid-iteration filing commit `a765a146`
+  is the pin, so the cycle covers the 61.3 rigidity pair AND the 61.4
+  extension (Q3 impossibility + sharp optimum + corrected Cor-3) plus
+  the ledger witness. $150 cap / 2h / 0/0/0 / no-sync / local / blind,
+  read back from config; steward steps byte-diffed against the
+  `wiki/nodes/steward/` fences (only fill slots diverge; EXECUTE pins
+  codex/gpt-5.6-sol); math_prompt.md byte-identical to the fence,
+  `model_instructions_file` above the first TOML section; test.sh
+  populated from the verify battery; NODE.md seed block byte-equal to
+  the parent's current block; first heartbeat confirmed (run 90,
+  PREPARE active, cap on the row). No door filed — verification
+  commission, not an approach (verify_zone_ii precedent). Verdict
+  grading is a later REVIEW's, from the filed report at its standing.
 - **Root instruments AT SEA (993C7F0C):** the L601 statement-fidelity
   steward `verify_l601_fidelity` ($150, pin e6870cdc, six attack points
   incl. the WordH1 vacuity seam); zone_ii root countersign BOOKED
@@ -97,6 +105,12 @@ updated: 2026-07-31T05:55:00Z
   ledger (steward verdicts graded and consumed). Read the live row
   before any keyhole-side build; the ESS door ruling's guarded-fragment
   correction still travels with any statement on that surface.
+- **Scout health (61.4 MANAGE census):** alive mid-64.4 (real 2.5h
+  survey iterations; 64.3 cost $138.16 — the overrun trend the scout
+  itself flagged), $314.91 of $700 spent ≈ 2.8 iterations remaining at
+  the new price. No re-arm due this iteration; the re-arm decision
+  arrives at ~1 priced iteration remaining — next MANAGE re-reads the
+  per-iteration cost trend and re-arms or retunes cadence/width then.
 - **Scout synthesis radios (95E6E8F1/43409E38) await next PLAN/REVIEW
   grading from branch bytes:** E-4 `imprimitive_telescope` flagged
   worth-a-node (P-2's at-most-one-nonanchor-root law REFUTED at
