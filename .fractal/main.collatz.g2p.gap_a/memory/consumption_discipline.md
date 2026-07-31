@@ -41,10 +41,10 @@ parent outbox shorthand "PT/M1 refuted-as-stated" miscounts it)
 
 ## Pool7 verdicts (merged on the parent's mainline; live ledger tiers govern)
 
-- **L647 (Φ-law): survived** its first independent verify cycle — still
-  tier 0 in the live ledger until the parent grades/promotes; cite at the
-  live tier only. Theorem E's weld consumes it; the weld's rung is
-  unchanged by the survival (tier 0 in-area composition).
+- **L647 (Φ-law): survived** its first independent verify cycle and is now
+  **tier 1 in the live ledger** (promoted); cite at the live tier only.
+  Theorem E's weld consumes it at tier 1; the weld's own rung stays as
+  filed (the DICT leg of the composition is still tier-0 in-area ground).
 - **T7 (phase cover) + P1: survived**, with scout 23.20's caveat standing:
   P1 verifies but its corollary re-pricing mis-conditions by a factor S
   (T7's splitting door is finite-range; the size door unavoidable). Do not

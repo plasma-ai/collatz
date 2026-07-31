@@ -16,23 +16,33 @@ desc: |
   walled at theorem grade (every single-horizon size-versus-valuation
   coupling reduces to u_K >= 1 plus the two-sided height comparison),
   and a nonzero DICT shift buys mantissa escape at the corner-sharp
-  rate log2 Z_j > N_j - 2.  The adaptive aperiodic exact bulk remains
-  the gap, now posed as (1'): a word-uniform lower bound on the
-  augmented cylinder minimum.
+  rate log2 Z_j > N_j - 2.  COVER identifies the survivor dodge with
+  finite seed support (the cylinder minimum necessarily stabilizes);
+  RATE-OCC transports WINDOW-FLOOR to a per-word occupancy cap whose
+  SLOW-KILL closes the entire at-most-logarithmic Delta-band below
+  exponent 200/199 at the (TAIL-KILL) quantifier, while the
+  chronological-rate inference from occupancy is dead by explicit
+  countermodel; OCC-FLOOR/OCC-DICHOTOMY price the whole occupancy
+  instrument family to its exact frontier; and the (RUN2) x+5
+  coordinate reads the depth-2 run and a mod-3 confinement invariant
+  off one fresh valuation per return.  The adaptive aperiodic exact
+  bulk remains the gap, now posed as the paired-demand valuation
+  question and (1'): a word-uniform lower bound on the augmented
+  cylinder minimum.
 tags: []
 sources:
   - https://doi.org/10.1080/00029890.1985.11971528
   - https://doi.org/10.4153/CJM-1996-060-x
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-07-31T19:37:23Z
+updated: 2026-07-31T23:00:31Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Six independent exact-arithmetic drivers for the route's candidate
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Eleven independent exact-arithmetic drivers for the route's candidate
 theorems: the valuation/renewal identities, forced-letter law, series
 identity and all-period census legs (main.py); the corner valuation
 laws with the exhaustive confinement census (corner_law.py); the
@@ -40,10 +50,16 @@ depth-2 return system, divergence price, DICT readings and
 bounded-reset cylinders (return_system.py); the mod-8 return
 criterion with its eight-cell exit table and the unconditional
 descent/price/rate corollaries (mod8_return_criterion.py); the two
-dead-route probes (dead_route_probes.py); and the two-completion seed
+dead-route probes (dead_route_probes.py); the two-completion seed
 legs — W′'s valuation law, H's ledger/series term identity, B″'s
-periodic sign law, E′'s sharp display (two_completion_seed.py).
-Deterministic, stdlib only, byte-identical JSON across runs.
+periodic sign law, E′'s sharp display (two_completion_seed.py); the
+COVER window-partition census (digit_cover.py); RATE-OCC's weld and
+occupancy transport with the sharp-cap crossing certificate
+(window_rate_floor.py); the occupancy floor, BLOCK-MEET, profile
+dictionary and reach ladder (occ_reach.py); the (RUN2) depth-2 run
+law and mod-3 confinement invariant (y_coordinate.py); and the
+general-r paired demand (probe_paired_demand.py).  Deterministic,
+stdlib only, byte-identical JSON across runs.
 
 ***
 
@@ -448,6 +464,78 @@ preceding `n)`.
 Proofs of ADM/LET/DROP/RUN/V3 are one-paragraph exact congruence and
 valuation computations; the evidence driver re-derives every one against the
 literal shortcut map (see the evidence card).
+
+**(RUN2) The depth-2 run law and the mod-3 confinement invariant (the `x+5`
+coordinate).**  Ladder rung: proved (each clause is a two-line valuation
+computation); tier 0.  (RUN) reads the depth-1 run off `v_2(x-1)`.  The
+depth-2 run — the number of consecutive `r = 0` returns of the return system
+below — is read off the shifted coordinate `Y = X + 5` at a depth-2 return
+anchor `X` (`-5` is letter 2's fixed point):
+
+```
+(Y1)  X = 11 (mod 16)          iff  v_2(Y) >= 4.
+(Y2)  r_K = 0                  iff  v_2(Y_K) >= 5.
+(Y3)  r = 0:  Y' = 9Y/8,       so   v_2(Y') = v_2(Y) - 3   exactly.
+(Y4)  r = 1:  Y' = (27Y+48)/32 = 3(9w+1)/2,  w = Y/16 odd.
+(Y5)  On a corner-confined chain: v_2(Y_K) is never 5 or 6; the consecutive
+      r = 0 run out of X_K has length exactly (v_2(X_K+5) - 4)/3; hence
+      v_2(X_K + 5) = 1 (mod 3) at every depth-2 return anchor.
+```
+
+*Proofs.*  (Y1) is `X+5 = 0 (mod 16)`.  (Y2): `3X - 1 = 3Y - 16`, so
+`v_2(Y) >= 5` forces `v_2(3X-1) = 4`, i.e. `r = 0` by C1's `q = 2r+4`; and
+`v_2(Y) = 4` gives `3Y - 16 = 16(3w-1)` with `v_2(3w-1) >= 1`, i.e.
+`q >= 5`.  (Y3): `9` is odd.  (Y4): substitute `X' = (27X+23)/32`.  (Y5):
+while `v_2(Y) >= 5` the letter is `r = 0` and the valuation drops by exactly
+3; an anchor with `v_2(Y) in {5,6}` has a successor with
+`v_2(Y') in {2,3}`, which (Y1) excludes from the corner, so a confined
+chain's descent lands exactly on 4.  ∎
+
+**Scope, stated so the law is not over-read.**  The size consequence — a run
+of `L` needs `v_2(X+5) = 3L+4`, i.e. `X >= 2^{3L+4} - 5` — is a
+single-horizon size-versus-valuation trade and is therefore **walled by
+Theorem W′'s corollary** (below).  The mod-3 condition is a sieve of relative
+density `4/7` among admissible anchors which C4's cylinder fullness keeps
+non-empty, so the mod-`2^k` brick applies exactly as it does to (ODD): it
+cuts the enemy's state space without terminating chains.  Twin: with deposit
+`-1` the letter-2 fixed point is `+5`, so the twin coordinate is `X - 5` and
+the law transports in form — no separation.  Ghost: L34 has no corner anchor
+or return system and exits before (Y1).  L260/L261 untouched — the law is
+aperiodicity-blind.
+
+**The paired demand (general `r`, one fresh valuation per return).**  At a
+`v_2(Y) = 4` anchor the reset `r >= 1` is determined by `w = Y/16`
+(`r = v_2(3w-1)/2`; admission made it even), and with the fresh odd part
+`u = (3w-1)/2^{2r}` the ENTIRE next run block is governed by the single
+fresh valuation `v := v_2(1 + 3^r u)`:
+
+```
+next anchor admitted        iff  v >= 3          (Y' = 6(1+3^r u), so
+                                                  v_2(Y') = 1 + v exactly);
+next depth-2 run completes  iff  v = 0 (mod 3)   (v = 1 (mod 3) dies at
+                                                  valuation 5, v = 2 (mod 3)
+                                                  at valuation 6);
+completed run length        =    (v - 3)/3 .
+```
+
+The door's own odd-valuation demand reads the SAME valuation through the
+exact difference `(1+3^{r+2}u) - (1+3^r u) = 8·3^r u` (valuation exactly 3):
+`v < 3` gives `v_2(1+3^{r+2}u) = v`; `v = 3` leaves `v_2(1+3^{r+2}u) >= 4`
+free (the next reset `r' >= 1` when odd); `v > 3` forces
+`v_2(1+3^{r+2}u) = 3`, i.e. `r' = 0`.  A display in terms of `v_2(9w+1)`
+(thresholds 5 and `= 2 (mod 3)`) is the `r = 1` case only
+(`v_2(9w+1) = v + 2`) and must not be applied at `r >= 2`.  Heuristic
+density of the pair per `r >= 1` return: `{v >= 3, v = 0 (3)}` has density
+`2^{-3}/(1-2^{-3}) = 1/7` for EVERY `r` (a `1/28` figure would additionally
+count the chance that the current reset is exactly 1).  So a candidate
+instrument against the door's demand has ONE fresh valuation per return
+carrying both a bit count and a congruence — and it bears on the
+maximal-slope band (`R_K = o(K)`), which the occupancy dichotomy below shows
+no occupancy instrument can reach.  Evidence: `y_coordinate.py` (census,
+exhaustive under `2·10^7`) and `probe_paired_demand.py` (exhaustive over all
+208,329 admitted `v_2 = 4` anchors under `2·10^7`, resets to `r = 9`; run
+outcomes 29,761 completed / 14,883 die-at-5 / 7,440 die-at-6; the density
+bookkeeping exact on `2^{19}` odds).
 
 ### What this makes of GAP A
 
@@ -1001,7 +1089,7 @@ a positive-integer realizer exists
 The exact shift `n_min^+(j)=n_min(j)+t_j2^N_j` remains part of the
 composition; no stepwise identification of `Phi_j` and `Z_j` is made.
 [[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-strict monotonicity of `Phi_j` (tier 0, read live) removes the subsequence
+strict monotonicity of `Phi_j` (tier 1, read live) removes the subsequence
 slack.  Composing `(E-DICT)` with the already filed corner equivalence gives
 
 ```
@@ -1365,7 +1453,8 @@ state always consumes the full integer, so no fixed-modulus closure is
 asserted (F4 proves the opposite).  M1's admission census is not used.  The
 repunit, relaxed-automaton, 450/465, R4, and N7 bricks are not re-walked;
 the mod-`2^k` brick is confirmed at the return coordinate, not re-walked.
-DICT and L647 are cited at tier 0 and not promoted.  Nothing is minted.
+DICT is cited at tier 0 and L647 at its live ledger tier (tier 1 at this
+filing), neither promoted by this route.  Nothing is minted.
 
 **The fixed-modulus face is exhausted at 8 (24 with the 3-adic
 constraint).**  F3 says one class of four continues; F4 says the rest of
@@ -1373,6 +1462,230 @@ the demand is not a congruence at any modulus.  So no refinement of the
 modulus adds quantifier strength — a theorem-grade wall on the
 "raise the modulus" family of poses, and the exact reason the door's own
 bar forbids a fixed-modulus closed-dynamics premise.
+
+### COVER — the survivor dodge is exactly finite seed support
+
+**Ladder rung: candidate proof awaiting adversarial audit (tier 0; the rung
+is inherited from N1's own tier-0 candidate standing).**
+
+For the N1 clocks put `O_j = [N_j, N_j + d_{j+1})` and
+`G_j = [N_j + d_{j+1}, N_{j+1})`.  The clock recurrence
+`N_{j+1} = N_j + d_{j+1} + g_{j+1}` partitions every tail:
+`[N_J, infinity) = disjoint_union_{j >= J} (O_j union G_j)`.  N1
+(`moved_corner_residue_pincer`, item 5, tier 0 candidate) says the seed
+digits on `O_j` code DICT's single-letter shift `t_j` and those on `G_j`
+code the gap lift `s_j` (one bit at gap one).  Therefore
+
+```
+nu has finite binary support
+  iff  t_j = 0 and s_j = 0 for all sufficiently large j.        (COVER)
+```
+
+**Standing, stated so the page does not over-read it:** COVER is an
+*immediate corollary of N1 as filed* — N1 already identifies the odd-run and
+gap window digits and already draws the sibling conclusion "`t_j != 0` at
+some `j` IFF `supp(nu)` meets `supp(w)`".  What COVER adds is the tail form
+of that bookkeeping and the consequence below; it is not a new theorem, and
+this route cites it as a corollary.
+
+This does not repair N5's failed upgrade: `t_j = 0` eventually alone leaves
+every `G_j` free and is strictly weaker than stabilization.  COVER
+identifies the **joint** dodge.  It is the same coordinate fact GAP B's
+(T6)/(T8) reach independently — (T6) reads the `s_j` gap digit as the parity
+of `b_j`, E′ reads `t_j` on the odd-run half: same partition, different
+instruments, free corroboration rather than collision.
+
+**The load-bearing consequence.**  Because a survivor has a positive
+realizer, its canonical seed is that integer, so **the cylinder minimum
+necessarily stabilizes** and GAP A's corner obligation is exactly
+
+```
+every corner NT word has  t_j != 0 infinitely often  OR  s_j != 0
+infinitely often.
+```
+
+The `t = 7` coordinate warning remains literal: on the constant-reset word
+the single-letter values are `t = 3`, `s = 1`, and only the stacked
+return-window lift is `3 + 4·1 = 7`.  Census: all `2^10` reset words, 15,360
+block transitions, 15,360 finite-tail equivalences, coordinate mutations
+fired (`digit_cover.py`).
+
+In the compact return recursion `A_{K+1} = 3^{r_K+2}A_K + 2^{v_2(A_K)}`, W′
+gives `v_2(A_K) = N_{K+1}`: the affine `+1` deposit is the literal one-bit
+deposit at the next return-boundary coordinate.  This aligns clocks; it does
+not create a forbidden local reset-to-`t` law (the filed width-3
+non-locality witness still applies).
+
+Sign/twin/ghost/wall: the imported shift is
+`t_j = -(x_j^min + 1)3^{-D_j} mod 2^{d_{j+1}}`; its `+1` does not survive
+the twin sign flip.  L34 has no MASTER cylinder or seed and exits before N1.
+COVER names the aperiodic bulk's finite-support condition and kills nothing.
+
+### RATE-OCC — WINDOW-FLOOR in return coordinates
+
+**Ladder rung: candidate proof awaiting adversarial audit (tier 0;
+conditional on `window_floor_strip_kill`'s tier-0 pose over the tier-1 L683
+dossier).**  On a hypothetical positive realizer put `B = z_0 + S_infinity`,
+`H = ceil(log2 B)`, `a = 199/200`.  For every integer `J >= 29`,
+
+```
+F(J) := #{K : Delta_K <= J}  <=  32(H+1)2^{199H/200}(J+1)2^{aJ} + 2^29 .
+                                                            (RATE-OCC)
+```
+
+The constant is `32(H+1)2^{199H/200}`, **not** `32(H+1)2^H`: with `M = J+H`
+one has `2^{aM} = 2^{aJ}2^{aH}` exactly (`199M = 199J + 199H`), so replacing
+`2^{aH}` by `2^H` discards a factor `2^{H/200}`.  (At `H = 4000` the
+`c = 251/250` crossing certificate first fires at `m = 15749` with the sharp
+constant against `m = 15949` with the discarded one.)
+
+Indeed W′ gives `z_K = 2^{Delta_K}(z_0 + S_K)` with `0 < S_K <= S_infinity`
+(D′, off L683's tier-1 row) and `z_K - X_K = (X_K-1)/2 >= 0`; hence
+`Delta_K <= J` puts the distinct orbit point `X_K` below `2^{J+H}`.  Summing
+the one-orbit WINDOW-FLOOR cap through that block and using `2^{-a} <= 3/4`
+(which reduces to the exact integer fact `3^{200} >= 2^{201}`) gives the
+display.  Constants are explicit but orbit-dependent through `z_0`;
+`S_infinity` is word data, so `H` is the only non-word-uniform ingredient
+and the contrapositive below is free of it.
+
+**Correction to the posed chronological rate.**  RATE-OCC bounds the
+increasing rearrangement, `Delta^up_n >= (200/199)log2 n - O_H(log log n)`,
+and the running record,
+`max_{i<=K} Delta_i >= (200/199)log2 K - O_H(log log K)`.  It does **not**
+imply the chronological form: an explicit staged reset profile with sparse,
+arbitrarily late valleys keeps `NT`, `Delta_k -> infinity` and a convergent
+ledger while spending only `O(J^2)` visits below height `J`, and has
+`Delta ≈ log2 log2 k` at its valleys.  The precise verdict: **the derivation
+is refuted by countermodel; the chronological statement itself is
+undetermined** (no realizer is exhibited for the countermodel, so its
+conclusion is not shown false — only unprovable from occupancy).  The sorted
+form is the same statement the strip route already files as its byproduct
+("the k-th smallest orbit point `>= c(k/log^2 k)^{200/199}`").
+
+**The surviving word-only kill.**
+
+```
+limsup_J  F(J) / ((J+1)2^{199J/200})  =  infinity
+                                  ==>  no positive realizer.    (SLOW-KILL)
+```
+
+It kills every eventual profile `Delta_k <= c log2(k+M) + O(1)` with
+`1 < c < 200/199`.  It kills every **suffix** too:
+`Delta_{k_0+k} - Delta_{k_0} = c log2(k + (M+k_0)) + O(1)` is again a band
+profile, so the kill meets `(TAIL-KILL)`'s "no positive integer realizes any
+suffix" — without this step the kill does not connect to the door's form.
+Combined with the convergent ledger (which excludes `c <= 1`), **the entire
+at-most-logarithmic band below the L683 exponent is now closed**, and the
+surviving logarithmic rate starts exactly at `200/199`.
+
+The band is inhabited by an explicit corner word: `c = 251/250`, `M = 16`,
+`f_k = c log2(1+k/M)`, `r_k = 0` when `Delta_k <= f_k` else `1`.  The
+decision is the exact integer comparison
+`(3^{2k+R_k}/2^{3k+2R_k})^{250} <= ((M+k)/M)^{251}`; the tracking induction
+gives `-b-d < Delta_k - f_k <= alpha` with `d = c log2(17/16) < min(alpha,
+b)`, `b = log2(32/27)` (both by exact integer powers); so
+`Delta_k = c log2(1+k/M) + O(1)`, the ledger converges, and
+`R_k/k -> alpha/beta`, irrational — hence the word is aperiodic with
+critical mean, `NT` (the Delta-coordinate lemma below), and every finite
+prefix is inhabited by C4.  SLOW-KILL says its 2-adic seed is not a positive
+integer.
+
+Fence/W′/wall duties: the count is pointwise on one word and one
+hypothetical orbit — no averaging, Weyl step, or closed fixed-modulus
+dynamics.  Its currency is the occupancy function `F(J)`, which F's bit
+count, C4's exponent and the D/G3/D′ ledger do not bound, so it lies outside
+W′'s walled input set.  The `+1` enters through positivity of `S_K` and, on
+the external carrier, through `x+1 = 2^d m` / L146(P3).  There is no twin
+WINDOW-FLOOR: the realized `3x-1` cycles stay unpriced.  L34 lacks the
+genuine-T residue census and the realized height law.  The kill reaches only
+the named slow-profile band, never L260/L261's adaptive bulk.
+
+Evidence: `window_rate_floor.py` — 75 realized return edges on 24 fresh
+corner orbits check the weld and the `z`-to-`X` occupancy transfer exactly;
+256 exact controller decisions with both tracking bounds at every sample;
+and the crossing certificate at `H = 64`, `J = 87600`, `K = 16(2^{87250}−1)`
+is decided against the SHARP cap `32(H+1)2^{199H/200}(J+1)2^{199J/200} +
+2^{29}` by exact 200th-power integer comparison (the previous
+certificate-family member `m = 149` is verified NOT to cross — the
+certificate is tight, not slack; the integer weak bound `32(H+1)2^H` is
+recorded beside it, margin floor 1).  Four discriminating mutations refuted;
+exit 0.
+
+### The occupancy floor and the reach of every rate instrument
+
+**Ladder rung: the three lemmas are elementary and proved; the
+dichotomy/ladder composition is a candidate proof awaiting adversarial
+audit.  Tier 0.**
+
+**(NT in the Delta coordinate — proved.)**  For the corner code
+`N_K = 3K + 2R_K`, `D_K = 2K + R_K`, so
+`D_K log2 3 - N_K = alpha K - beta R_K = Delta_K`.  Hence the word is `NT`
+iff `Delta_K > 0` for all large `K`; inside return `k` the block values of
+`rho` are `Delta_k + alpha - beta i` (`i = 0..r_k`), all
+`>= min(Delta_k, Delta_{k+1})`, so endpoint positivity gives `NT` at every
+block with no bound on the resets; and `sum_j 2^{-rho_j}` and
+`sum_K 2^{-Delta_K}` converge together, the block sum inside return `k`
+being `2^{-Delta_k-alpha}(2^{beta(r_k+1)}-1)/(2^beta-1)`.
+
+**(OCC-FLOOR — proved.)**  For every corner word and every `J >= 0`,
+
+```
+F(J) = #{K : Delta_K <= J}  >=  floor(J/alpha) + 1 ,             (FLOOR)
+```
+
+because `Delta_K = alpha K - beta R_K <= alpha K`; the constant-reset word
+`r = 0` attains equality.  `1/alpha = 5.88495...`, bracketed by the exact
+integer certificates `9^{5884} < 2^{3·5884+1000}` and
+`9^{5885} > 2^{3·5885+1000}`.  No realizer, orbit, or divergence hypothesis
+is used.
+
+**(BLOCK-MEET — proved.)**  If a corner NT word has a positive realizer then
+every dyadic block above `z_0` contains a return anchor: `z_K >= 8` and
+`z_{K+1} = lambda(r_K)z_K + 1 <= (10/8)z_K < 2z_K`, while the anchor heights
+are unbounded (a bounded anchor set on a deterministic integer orbit forces
+a repeated anchor, hence a cycle, which Theorem E's cycle exclusion bars on
+an NT word), so `z_K -> infinity` and a least `K` with `z_K >= 2^q` exists
+for every `2^q > z_0`.  Hence any valid per-block cap has `g(q) >= 1` on the
+blocks a realizer occupies.  The ratio bound survives deposit `-1`, so this
+lemma transports to the twin and separates nothing — it is used only as a
+floor on what a cap may claim.
+
+**(OCC-DICHOTOMY — candidate proof.)**  Call `g` a per-block cap if every
+divergent shortcut-T orbit has at most `g(q)` points in `[2^q, 2^{q+1})`;
+its summed corner instrument is
+`I_g: F(J) > G_g(J) := 2^29 + sum_{q=29}^{J+H} g(q)` i.o. `==>` no positive
+realizer (WINDOW-FLOOR is `I_g` at `g(q) = 8(q+1)2^{199q/200}`).  Then:
+
+* if `G_g(J) < floor(J/alpha)+1` infinitely often, `I_g` fires on **every**
+  corner word — proving such a cap proves the corner obligation itself;
+  inside this family a sub-floor cap is the target restated, not an
+  instrument for it;
+* otherwise `I_g` never fires on `r = 0`, and its reach is exactly
+  `{F > G_g` i.o.`}`, computed by the profile dictionary
+  `c log2 K -> F ≈ 2^{J/c}`, `K^theta -> F ≈ J^{1/theta}`,
+  `gamma K -> F ≈ J/gamma`.
+
+**Reach ladder.**  WINDOW-FLOOR's exponential cap reaches exactly the
+logarithmic band `c < 200/199` and nothing with
+`Delta_K/log2 K -> infinity`; a degree-`m` polynomial cap reaches exactly
+`theta < 1/(m+1)` (at the boundary the constants decide — degree 1 does kill
+`theta = 1/2`); a constant cap `C > 1/alpha` reaches every sublinear profile
+— the whole critical `gamma = 0` band — plus the linear slopes
+`gamma < 1/C`.
+
+**Frontier witness, already on this page.**  The aperiodic square-index
+reset word (`R_K = O(sqrt K)`, `Delta_K = alpha K - O(sqrt K)`) has
+`F(J) = J/alpha + Theta(sqrt J)`: measured excess over (FLOOR) 46, 88, 171
+at `J = 50, 200, 800`.  So any occupancy instrument reaching the
+maximal-slope aperiodic band must come within an additive `O(sqrt J)` of the
+universal floor, where WINDOW-FLOOR's cap is a factor `2^{199J/200}` away.
+
+**Consequence for this route's next pose.**  Rate/occupancy instruments are
+priced: nothing more is available from them until a per-block cap becomes
+polynomial in `q`, and even then the near-maximal-slope aperiodic band stays
+out of reach.  This is a fence with a proof; it kills no word and claims no
+bar credit.  Evidence: `occ_reach.py` (four legs, five discriminating
+mutations).
 
 ## End-to-end chain and open gap
 
@@ -1419,10 +1732,14 @@ bar forbids a fixed-modulus closed-dynamics premise.
    lifts eventually zero (E′'s kill forces both on any survivor); **the
    reset word is not eventually periodic** (Theorem B, with A3 supplying
    its exactness hypothesis from the realizer; B″'s independent second
-   proof concurs); and the cylinder minimum may still stabilize.  By W′'s
-   corollary, no single-horizon size-versus-valuation coupling reaches this
-   class — the live shapes are (1′) and reopening condition 2 in the
-   stretch subsection.
+   proof concurs); and the cylinder minimum **necessarily stabilizes**
+   (COVER: the survivor's canonical seed is a positive integer).  The
+   `Delta`-profile is not at-most-logarithmic — every profile with
+   `Delta_k <= c log2 k + O(1)`, `c < 200/199`, is dead (SLOW-KILL, at the
+   `(TAIL-KILL)` quantifier), while `c <= 1` was already dead by the
+   ledger.  By W′'s corollary, no single-horizon size-versus-valuation
+   coupling reaches this class — the live shapes are (1′) and reopening
+   condition 2 in the stretch subsection.
 
 The contiguous held/candidate prefix warrants only the periodic-subclass and
 even-valuation-subclass kills.  The open gap carries the whole adaptive
@@ -1522,7 +1839,7 @@ quantifier, so this map warrants no claim about L528.
    restated in sharper coordinates, and D/G price its necessary reset mean,
    but no contradiction on the bulk is supplied.  The creature test is
    survived at the theorems' actual scope.
-5. **Runnable evidence: PASS for the candidate results.** Six exact
+5. **Runnable evidence: PASS for the candidate results.** Eleven exact
    drivers, below.  Each mutation tooth exhibits an exact refuting witness,
    and the return-system, mod-8 and two-completion drivers' gates
    discriminate — a tooth whose mutated statement survives exits 0 and
@@ -1614,6 +1931,41 @@ Add to the banked GAP-A ground:
 > cylinder; fixed-horizon and fixed-modulus routes remain dead.  See
 > `routes/gap_a_mod8_branch_criterion/`.
 
+Add to the door's partial-credit ground:
+
+> **COVER and the slow-band kill (tier-0 candidate).** COVER identifies the
+> two seed-window survivor conditions with finite support exactly (a
+> corollary of N1, and it upgrades the residual profile's "the cylinder
+> minimum may still stabilize" to "must"); RATE-OCC transports WINDOW-FLOOR
+> to an explicit per-word occupancy cap with constant `32(H+1)2^{199H/200}`
+> and kills, at the `(TAIL-KILL)` quantifier, every critical-edge profile
+> growing globally slower than `(200/199)log2 K`, including an explicit
+> aperiodic critical-mean word — which, with the convergent ledger, closes
+> the entire at-most-logarithmic band below the L683 exponent.  See
+> `routes/gap_a_mod8_branch_criterion/`.
+
+Add two bricks, never to be re-walked:
+
+> **The chronological-rate inference is dead.** A per-height occupancy cap
+> controls the increasing rearrangement and the running record only; sparse
+> late valleys defeat any chronological `Delta_K` floor.  Reopening needs an
+> inter-event charge law (the `event_stream_reload_floor` obstruction), not
+> an occupancy refinement.  Countermodel explicit — theorem-grade.
+
+> **Occupancy instruments are priced to their frontier (OCC-FLOOR +
+> OCC-DICHOTOMY).** Every corner word has `F(J) >= floor(J/alpha)+1`; a cap
+> summing below that floor is the corner obligation restated, and every cap
+> above it reaches exactly the band its strength buys.  Rate work below
+> polynomial-in-`q` per-block caps buys nothing new.
+
+Also worth a line in the banked-ground list: the depth-2 run law and mod-3
+confinement invariant in the `x+5` coordinate ((RUN2) above) — the depth-2
+companion to the corner's filed (RUN) law, with its size half walled by W′
+and its congruence half subject to the mod-`2^k` brick, so it is a
+coordinate and a sieve, not a kill.  Its forward value is that it splits the
+door's per-return demand into a bit count (`v >= 3`) and a congruence
+(`v = 0 (mod 3)`) on the ONE fresh valuation `v = v_2(1+3^r u)` per return.
+
 Do not change the door status or bar.
 
 ## Evidence and reproduction
@@ -1641,6 +1993,28 @@ python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/two_completion_seed.py \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/out/two_completion_seed.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/digit_cover.py --reset-depth 10 \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/digit_cover.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/window_rate_floor.py \
+  --certificate-h 64 \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/window_rate_floor.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/occ_reach.py \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/occ_reach.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/y_coordinate.py --limit 20000000 \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/y_coordinate.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/probe_paired_demand.py \
+  --limit 20000000 \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/probe_paired_demand.json
 ```
 
 Both drivers are deterministic, standard-library-only, exact-arithmetic, and
@@ -1714,6 +2088,61 @@ transitions (min slack `3527560040/3486784401` — the bound is tight to about
 1.2%).  Four mutation teeth (`deposit_sign`, `sign_law`, `dict_plus_one`,
 `sharp_bound`), discriminating gate.
 
+`digit_cover.py` (expected final line begins `COVER CENSUS PASS`) checks
+COVER on all 1,024 reset words in `{0,1}^10`: 15,360 expanded block
+transitions, 15,360 finite-tail equivalences, DICT's
+`t_j = -(x^min+1)3^{-D}` with its literal `+1`, and the partition
+`covered == range(N_first, N_full)` asserted literally.  Teeth: the stacked
+return-window lift confused with the DICT shift (executed witness); the gap
+window started one bit left (executed witness); a zero-width gap window (a
+would-fail witness — it records the position the mutated partition misses
+rather than executing the mutant).
+
+`window_rate_floor.py` (expected final line begins `WINDOW RATE FLOOR
+PASS`) checks RATE-OCC: 75 exact return edges on 24 freshly walked realized
+corner orbits (the weld and the `z`-to-`X` occupancy transfer), 256 exact
+controller decisions for the `c = 251/250` word with both tracking bounds at
+every step, and the crossing certificate at `H = 64`, `J = 87600`,
+`K = 16(2^{87250}-1)` decided against the sharp cap by exact 200th-power
+integer comparison (previous family member `m = 149` verified not to
+cross).  Four teeth: deposit `+1 -> -1`; `3X+1` in the `z` coordinate;
+omission of the orbit constant `H` (a cylinder lifted by direct
+re-extraction to `X_0 = 4295072875` with `z_1 = 5435951608 > 2^{29}` at
+`J = 29`); exponent `1` in place of `199/200` (refuted against both cap
+forms).
+
+`occ_reach.py` (expected final line begins `OCC-REACH PASS`) checks
+BLOCK-MEET on 12 realized corner prefixes (6/6 spanned blocks met; observed
+maximum 5 returns in one dyadic block), the profile dictionary on exact
+20,000-step feedback words (logarithmic/power/linear/extremal — the `r = 0`
+word attains (FLOOR) exactly: 589, 2354, 9416 at `J = 100, 400, 1600`), the
+universal floor with `1/alpha`'s exact integer bracket certificates, the
+square-index frontier excesses 46/88/171, and the reach ladder as exact
+integer inequalities.  Five teeth, each discriminating.
+
+`y_coordinate.py` (expected final line begins `Y-COORDINATE PASS`) checks
+(Y1)–(Y5) exhaustively under `2·10^7`: 138,888 corner chains, 166,657
+depth-2 anchors, 20,831 + 5,210 transfers, 12,888 completed runs obeying
+the run law and the mod-3 invariant, and all 468,750 anchors with
+`v_2(X+5) in {5,6}` shown to have inadmissible successors.  Teeth: the
+rival coordinates `x-1`/`x+3` carry no run information; run divisor 3 not
+2; invariant mod 3 not mod 2.  Two card notes: the driver's internal JSON
+keys swap the (Y4)/(Y5) numbering (every assertion tests the right law; do
+not match counts to clause numbers by key name), and `valuation_histogram`
+is a visit tally over overlapping walked chains, not a residue-class
+density.
+
+`probe_paired_demand.py` (expected final line begins `PAIRED DEMAND PROBE
+PASS`) checks the general-`r` paired demand exhaustively on all 208,329
+admitted `v_2(X+5) = 4` anchors under `2·10^7` (resets to `r = 9`):
+`Y' = 6(1+3^r u)` with `v_2(Y') = 1 + v` exactly, admission iff `v >= 3`,
+the `8·3^r u` valuation-3 interlock with the door's demand (cases
+156,245 / 26,040 / 26,044), completion iff `v = 0 (mod 3)` with length
+`(v-3)/3` (29,761 / 14,883 / 7,440), the `r = 1` display
+`v_2(9w+1) = v + 2`, and the exact density bookkeeping on `2^{19}` odds
+(pair `74,898/524,288 ≈ 1/7`; reset-1 exactly `1/4`).  Three teeth, each
+with an exact witness.
+
 The finite censuses corroborate the symbolic all-period proof; they are not
 its warrant.
 
@@ -1724,7 +2153,7 @@ survey and the Bernstein-Lagarias 2-adic conjugacy.  No novelty is claimed for
 that core.  The corner laws are elementary 2-adic/3-adic valuation identities
 on a `{1,2}`-depth gap-one restriction of the shortcut map; C, D, F and G are
 elementary exact consequences of those laws; E is explicitly a composition of
-the moved-corner DICT dictionary and L647 at their live tier-0 standing.  No
+the moved-corner DICT dictionary (tier 0) and L647 (tier 1, read live).  No
 published theorem is load-bearing and none is claimed.  The filing's
 contribution is the explicit composition with the mod-8 branch criterion, the
 forced `u`-coordinate, the pullback-safe suffix form, the value-coordinate
@@ -1736,6 +2165,16 @@ route's own `(SER)` in return coordinates, with the new observation that its
 partial sums are W′'s carries; B″ corroborates Theorem B (Bernstein-Lagarias
 territory, already declared); W′'s trade lemma and E′'s corner-sharp display
 are, as far as the corpus pages read at filing show, stated nowhere else.
+The occupancy stratum states its own precedents inline: COVER is an
+immediate corollary of N1 as filed on the pincer's item 5 (novel only as
+the explicit tail equivalence plus the must-stabilize sharpening); RATE-OCC
+is a transport of the strip route's filed cap, and its sorted-form
+corollary is that route's own byproduct in return coordinates — the
+genuinely new parts are the sorted-versus-chronological refutation, the
+word-data SLOW-KILL at the `(TAIL-KILL)` quantifier with its explicit
+inhabiting word, OCC-FLOOR/OCC-DICHOTOMY (no page states a universal lower
+bound on the corner occupancy function or prices the instrument family),
+and the (RUN2)/paired-demand valuation laws.
 
 The bounded-reset stretch's mandatory verdicts, settled: the Ψ-display
 composition is **exact at `V = 2`** — every corner index is `H2_2`, the two
@@ -1750,6 +2189,18 @@ chain with no `n_min` term in it.
 
 The next posed problem is chain item 4, in priority order:
 
+0. The paired-demand valuation question ((RUN2), the sharpest per-return
+   statement of the door's demand now on record): whether the pair
+   `v >= 3` **and** `v = 0 (mod 3)` on the ONE fresh valuation
+   `v = v_2(1 + 3^r u)` per return fails infinitely often on every corner
+   NT word.  This IS GAP A's corner obligation in the `x+5` coordinate —
+   not a cheaper surrogate — but it concentrates the whole demand in one
+   valuation per return, and it bears on the maximal-slope band
+   (`R_K = o(K)`) that the occupancy dichotomy proves no rate instrument
+   can reach.  Standing obstructions, exactly: the mod-`2^k` brick (no
+   fixed-modulus close), W′'s wall (no single-horizon size coupling), and
+   the parent-owned inter-event charge law (run-cluster overlap / quotient
+   reset, `event_stream_reload_floor`).
 1. Condition (1′) — the replacement of the walled reopening condition 1
    (Theorem W′'s corollary): a word-uniform pointwise lower bound on the
    augmented cylinder minimum (RATE's object), equivalently a word-uniform
@@ -1784,7 +2235,14 @@ The next posed problem is chain item 4, in priority order:
    couplings of F + C4 + the height ledger (walled by W′'s corollary —
    reopened only by a lower bound on `u_K` beyond positivity);
    realized-chain odd-part growth bounds (automatic by W′'s closed form,
-   kill-less — see (1′)'s precision guard).
+   kill-less — see (1′)'s precision guard); chronological `Delta_K` floors
+   derived from occupancy (dead by explicit countermodel — sparse late
+   valleys; reopening needs an inter-event charge law, the parent's
+   `event_stream_reload_floor` obstruction, never an occupancy refinement);
+   occupancy/rate refinements below polynomial-in-`q` per-block caps
+   (fenced by OCC-FLOOR + OCC-DICHOTOMY — a cap summing below the universal
+   floor is the corner obligation restated, and WINDOW-FLOOR's exponential
+   cap already reaches its entire band `c < 200/199`).
 
 A theorem for one automatic or substitutive code is useful subclass ground
 only; it cannot be promoted to the adaptive quantifier.  Words with

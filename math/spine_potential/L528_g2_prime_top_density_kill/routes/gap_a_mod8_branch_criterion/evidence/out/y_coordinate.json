@@ -1,0 +1,79 @@
+{
+  "arithmetic": "exact Python integers and Fractions; no floating point",
+  "census": {
+    "chains_walked": 138888,
+    "checks": {
+      "Y1_v2_at_least_4": 166657,
+      "Y2_letter_reads_valuation": 166657,
+      "Y3_zero_branch_transfer": 20831,
+      "Y4_run_law_and_mod3": 12888,
+      "Y5_one_branch_transfer": 5210
+    },
+    "depth2_anchors": 166657,
+    "forbidden_valuation_anchors_checked": 468750,
+    "forbidden_valuation_witness": {
+      "X": 27,
+      "successor": 31,
+      "successor_mod_16": 15,
+      "v2_X_plus_5": 5,
+      "v2_successor_plus_5": 2
+    },
+    "limit": 20000000,
+    "max_completed_zero_run": 4,
+    "mutations_refuted": {
+      "modulus_two_instead_of_three": {
+        "X": 6059,
+        "mod2": 0,
+        "mod3": 1,
+        "v2_X_plus_5": 4
+      },
+      "run_divisor_two": {
+        "X": 11259,
+        "mutated_run": 3,
+        "true_run": 2,
+        "v2_X_plus_5": 10
+      },
+      "x_minus_1_does_not_read_the_run": {
+        "anchor_a": 6059,
+        "anchor_b": 1915,
+        "coordinate": "v2_x_minus_1",
+        "run_a": 0,
+        "run_b": 1,
+        "shared_valuation": 1
+      },
+      "x_plus_3_does_not_read_the_run": {
+        "anchor_a": 6059,
+        "anchor_b": 1915,
+        "coordinate": "v2_x_plus_3",
+        "run_a": 0,
+        "run_b": 1,
+        "shared_valuation": 1
+      }
+    },
+    "pass": true,
+    "return_edges": 27769,
+    "valuation_histogram": {
+      "4": 41659,
+      "7": 31256,
+      "8": 46871,
+      "9": 23436,
+      "10": 11719,
+      "11": 5859,
+      "12": 2929,
+      "13": 1466,
+      "14": 733,
+      "15": 366,
+      "16": 184,
+      "17": 90,
+      "18": 46,
+      "19": 22,
+      "20": 11,
+      "21": 6,
+      "22": 2,
+      "23": 1,
+      "24": 1
+    }
+  },
+  "claim": "v2(x+5) reads the depth-2 run length; confinement forces v2(x+5) = 1 (mod 3) at every depth-2 return anchor",
+  "pass": true
+}

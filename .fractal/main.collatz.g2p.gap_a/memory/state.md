@@ -96,6 +96,46 @@ computational). Its standing content:
   one firing forces `(n+1)P_∞ > 2^{N_j−1}`; the subclass kill consumes
   pincer-N1 ALONE (no finite bank). Bound tight to ~1.2% (min slack
   3527560040/3486784401).
+- **COVER** (candidate, an N1-corollary — novelty trimmed on the page):
+  the odd-run and gap windows partition every seed tail, so
+  `t_j = 0` and `s_j = 0` eventually ⟺ finite seed support; a survivor's
+  cylinder minimum NECESSARILY stabilizes (chain item 4 upgraded from
+  "may"); GAP A's corner obligation = every corner NT word has `t_j ≠ 0`
+  i.o. OR `s_j ≠ 0` i.o. Same partition gap_b's T6/T8 reach (they read
+  the gap digit, E′ the odd-run half) — cross-lane corroboration recorded.
+- **RATE-OCC + SLOW-KILL** (candidate, conditional on the strip route's
+  tier-0 cap over the tier-1 L683 dossier): on a hypothetical realizer
+  `F(J) = #{K: Δ_K ≤ J} ≤ 32(H+1)2^{199H/200}(J+1)2^{199J/200} + 2^{29}`,
+  `J ≥ 29` (sharp constant); contrapositive kills every word with eventual
+  profile `Δ_k ≤ c·log₂(k+M)+O(1)`, `1 < c < 200/199`, at the (TAIL-KILL)
+  suffix quantifier — with the ledger excluding `c ≤ 1`, the entire
+  at-most-logarithmic band is closed; explicit inhabiting aperiodic
+  critical-mean word at `c = 251/250` (exact integer decision rule). The
+  CHRONOLOGICAL rate inference from occupancy is DEAD by explicit
+  countermodel (sparse late valleys, `Δ ≈ log₂log₂k` at valleys); the
+  chronological statement itself is undetermined. NT ⟺ `Δ_K > 0`
+  eventually (proved; `ρ` at the K-th return anchor IS `Δ_K`).
+- **OCC-FLOOR + OCC-DICHOTOMY** (floor/BLOCK-MEET proved, composition
+  candidate — the instrument-family pricing, flagged as the lead finding):
+  every corner word has `F(J) ≥ ⌊J/α⌋+1` (constant-reset word attains it);
+  a per-block cap summing below that floor IS the corner obligation
+  restated; above it the reach is exactly the band its strength buys
+  (WINDOW-FLOOR: the log band `c < 200/199` and nothing faster; degree-m
+  polynomial caps: `θ < 1/(m+1)`; constant caps: all sublinear + slopes
+  `γ < 1/C`). Frontier witness: the square-index word sits `Θ(√J)` above
+  the floor. Rate instruments are priced; the maximal-slope aperiodic band
+  (`R_K = o(K)`) is out of reach for the whole family.
+- **(RUN2) + the paired demand** (proved): at a depth-2 anchor, `Y = X+5`
+  reads everything — `r = 0 ⟺ v₂(Y) ≥ 5`, `r=0` hop is `Y' = 9Y/8`
+  (valuation −3 exactly), corner chains never stand on `v₂(Y) ∈ {5,6}`,
+  `v₂(X_K+5) ≡ 1 (mod 3)` at every anchor, run length `(v₂−4)/3`. General
+  `r ≥ 1`: ONE fresh valuation `v = v₂(1+3^r u)` governs admission
+  (`v ≥ 3`), completion (`v ≡ 0 mod 3`), and length (`(v−3)/3`); the
+  door's demand reads the same `v` through the `8·3^r u` (valuation
+  exactly 3) interlock. The `9w+1` display is the r=1 case ONLY. Honest
+  pair density 1/7 per return (1/28 double-counted reset-1). Size half
+  walled by W′; congruence half subject to the mod-2^k brick — a
+  coordinate and a sieve, not a kill.
 - **Settled verdicts**: Ψ-composition EXACT at V=2 (every corner index is
   H2_2; the `t = 7` of dead_route_probes is the return-window lift
   `3 + 4·1`, NOT DICT's shift; does not reopen condition 2 — the dodge
@@ -110,11 +150,18 @@ computational). Its standing content:
   (1′) precision guard); Liouville/Roth/S-unit/third-completion all dead in
   (SER-ret) coordinates (CONVERGE's Diophantine dead-end census); the
   residual is Z-number SHAPED but not a Z-number condition (correction term
-  unbounded — FLP does not apply as stated).
-- **Evidence**: six deterministic stdlib drivers green at the filed
+  unbounded — FLP does not apply as stated); the chronological-rate
+  inference from occupancy dead by explicit countermodel (theorem-grade
+  brick proposed to the door); the occupancy instrument family priced to
+  its exact frontier (OCC-FLOOR/OCC-DICHOTOMY — sub-floor caps restate the
+  target; the maximal-slope aperiodic band is unreachable by the family).
+- **Evidence**: eleven deterministic stdlib drivers green at the filed
   location (main.py, corner_law.py, return_system.py,
-  mod8_return_criterion.py, dead_route_probes.py, two_completion_seed.py —
-  four teeth, discriminating gate); carded outputs under evidence/out/.
+  mod8_return_criterion.py, dead_route_probes.py, two_completion_seed.py,
+  digit_cover.py, window_rate_floor.py — the sharp-cap certificate form,
+  occ_reach.py, y_coordinate.py, probe_paired_demand.py); carded outputs
+  under evidence/out/. y_coordinate's card notes: internal JSON keys swap
+  the (Y4)/(Y5) numbering; the histogram is a visit tally, not a density.
 
 GAP A is OPEN. Bar clauses 1 (full quantifier) and 4 (L260/L261 aperiodic
 bulk) FAIL/OPEN; 2, 3, 5 PASS for the partial theorems. All ground gained,
@@ -129,6 +176,15 @@ odd-valuation demand forever while diverging; equivalently `Φ_j → ∞` on
 every corner NT word. Next-pose material, in the route page's priority
 order:
 
+0. **The paired-demand valuation question** ((RUN2), the sharpest
+   per-return statement of the door's demand on record): whether
+   `v ≥ 3 ∧ v ≡ 0 (mod 3)` on the ONE fresh valuation `v = v₂(1+3^r u)`
+   per return fails i.o. on every corner NT word. This IS the corner
+   obligation in the x+5 coordinate — not a surrogate — but it
+   concentrates the whole demand in one valuation per return and bears on
+   the maximal-slope band (`R_K = o(K)`) that no occupancy instrument can
+   reach. Standing obstructions exactly: mod-2^k brick, W′ wall, and the
+   parent-owned inter-event charge law (event_stream_reload_floor).
 1. **Condition (1′)** (the replacement of the walled condition 1): a
    word-uniform pointwise lower bound on the augmented cylinder minimum
    (RATE's object `n_min^+`) — equivalently, by (SER-ret), a word-uniform
@@ -157,7 +213,14 @@ order:
    the CONVERGE record); FLP/Z-number imports (the residual is Z-number
    shaped, not a Z-number condition); per-word substitution/Mahler kills
    (non-promotable subclass ground — words with reset mean above
-   (1−p*)/p* already die free by (V3), Thue–Morse included).
+   (1−p*)/p* already die free by (V3), Thue–Morse included);
+   chronological Δ_K floors derived from occupancy (dead by explicit
+   countermodel — reopening needs an inter-event charge law, the parent's
+   pen, never an occupancy refinement); occupancy/rate refinements below
+   polynomial-in-q per-block caps (fenced by OCC-FLOOR/OCC-DICHOTOMY);
+   the parent's event_stream_reload_floor counting sub-problem
+   (run-cluster overlap / quotient reset — the collapse probe stalls
+   exactly there; ownership boundary, radio findings up instead).
 
 Off-charge lead routed to the parent: the cycle-side Diophantine window
 (`R_p/p − c` pinned in `(0, ~2.1/z_min]` on a corner cycle of return period
@@ -190,9 +253,12 @@ pose the cycle case; no rung).
   real trajectory.
 - Foundation tiers moved: **L582 is tier 2** (kernel + fidelity-confirmed
   non-author audit — first tier-2 on divergence ground); L683 now carries
-  its Lean kernel name (`Collatz.L683.claim`), tier 1 unchanged. L647
-  survived its first verify cycle, still tier 0 live (see
-  consumption_discipline for the pool7 verdicts and the L645(T1) flag).
+  its Lean kernel name (`Collatz.L683.claim`), tier 1 unchanged. **L647 is
+  tier 1** in the live ledger (promoted after surviving pool7's verify
+  cycle) — Theorem E's weld consumes it at that tier; a promotion, not a
+  refutation, so no stale-pointer radio flag owed (the 103.3/L582
+  precedent). See consumption_discipline for the pool7 verdicts and the
+  L645(T1) flag.
 - New L528-adjacent pages worth a priced skim before the next pose:
   `routes/psi_shift_escape_display` (Ψ-slot exact escape-rate display over
   the DICT/moved-corner frame — possibly a lever for Theorem E's Φ/Z form),
@@ -207,4 +273,7 @@ pose the cycle case; no rung).
   read at PLAN, judged informative only (its region R cites our aperiodic
   reload bulk; nothing load-bearing for the depth-2 return thread). A
   single miss is calibration; recurring misses surface to the parent as
-  canon-revision evidence.
+  canon-revision evidence. A second calibration note: a later brief echoed
+  this memory's then-stale "L647 tier 0" line instead of reading the live
+  ledger row (tier 1, moved before that merge — a stale-memory echo, not a
+  merge-delta miss; memory now corrected).

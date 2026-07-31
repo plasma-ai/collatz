@@ -1,0 +1,48 @@
+{
+  "arithmetic": "exact Python integers; no floating point",
+  "block_transitions": 15360,
+  "claim_checked": "odd-run and gap windows partition every seed tail; t=s=0 on a tail iff that tail has no 1-digits",
+  "constant_reset_coordinate_trap": {
+    "block": 2,
+    "clock": 6,
+    "dict_shift": 3,
+    "gap_digit": 1,
+    "stacked_return_lift": 7
+  },
+  "dict_shift_values": {
+    "1": [
+      0,
+      1
+    ],
+    "2": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "finite_tail_equivalences": 15360,
+  "mutations_refuted": {
+    "gap_window_has_zero_width": {
+      "block": 1,
+      "mask": 0,
+      "missing_position": 5
+    },
+    "gap_window_starts_one_bit_left": {
+      "block": 1,
+      "mask": 1,
+      "mutated_s": 1,
+      "true_s": 0
+    },
+    "stacked_return_lift_is_dict_shift": {
+      "block": 1,
+      "mask": 0,
+      "s": 1,
+      "stacked_lift": 7,
+      "t": 3
+    }
+  },
+  "pass": true,
+  "reset_depth": 10,
+  "reset_words": 1024
+}

@@ -222,3 +222,107 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 125.1
+
+Model: Claude Fable 5 (`claude-fable-5`) — this REVIEW session's own identity.
+Timestamp: Fri Jul 31 22:51:53 UTC 2026.
+
+**Central claim audited:** the iteration's load-bearing product — the
+RATE-OCC/SLOW-KILL package: RATE-OCC (WINDOW-FLOOR transported to return
+coordinates: on a hypothetical positive realizer,
+`F(J) = #{K : Δ_K ≤ J} ≤ 32(H+1)2^{199H/200}(J+1)2^{199J/200} + 2^{29}` for
+`J ≥ 29`, `H = ⌈log₂(z_0+S_∞)⌉` — the sharp constant, RESOLVE-corrected) with
+its word-data contrapositive SLOW-KILL (every corner word with an eventual
+profile `Δ_k ≤ c·log₂(k+M) + O(1)`, `1 < c < 200/199`, has no positive
+realizer, at the (TAIL-KILL) suffix quantifier) and the explicit inhabiting
+aperiodic critical-mean word (`c = 251/250`, exact integer decision rule) —
+together with the flagged lead finding riding it (OCC-FLOOR
+`F(J) ≥ ⌊J/α⌋+1` universal over corner words + OCC-DICHOTOMY's
+instrument-family reach ladder), COVER (the N1-corollary tail equivalence:
+`t_j = s_j = 0` eventually ⟺ finite seed support, with the "cylinder minimum
+necessarily stabilizes" consequence), and the (RUN2)/(Y1)–(Y5) depth-2 run
+law + mod-3 confinement invariant with RESOLVE's general-`r` paired-demand
+form. All tier 0, candidate/proved rungs as marked in the staged drafts.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, my own work this seat: (i) hand-walked RATE-OCC's full chain —
+the weld (`log₂λ(r) = α−βr` re-derived, product `= 2^{Δ_K}`), the coordinate
+step (`z − X = (X−1)/2 ≥ 0`, so `Δ_K ≤ J ⟹ X_K ≤ B2^J ≤ 2^{J+H}`),
+distinctness (divergent orbit repeats no point; anchors inject into blocks),
+the block sum with `Σ2^{−ai} ≤ 4 ⟺ 3^{200} ≥ 2^{201}`, `(M+1) ≤ (J+1)(H+1)`,
+and the exact factorization `2^{aM} = 2^{aJ}2^{aH}` behind the sharp constant;
+(ii) hand-walked SLOW-KILL's contradiction (`F(J_K) ≥ K−O(1)` vs
+`O(log K · K^{199c/200})`, `199c/200 < 1 ⟺ c < 200/199`), the ledger
+exclusion of `c ≤ 1` (divergence of `Σ2^{−Δ}` against D′/L683), the
+tracking induction's constants, and the aperiodicity step (`α/β ∈ Q` would
+force `log₂3 = (3q+2p)/(2q+p) ∈ Q`); (iii) hand-walked COVER's partition
+(clock recurrence ⟹ `[N_J,∞) = ⊔(O_j ⊔ G_j)`), OCC-FLOOR (`Δ_K ≤ αK`),
+BLOCK-MEET (`(9/8)z+1 < 2z` at `z ≥ 8`, unboundedness by the
+no-repeat/cycle-exclusion argument), and all of (Y1)–(Y5) plus the
+general-`r` paired-demand identities (`Y' = 6(1+3^ru)`, the `8·3^ru`
+valuation-3
+interlock, completion `⟺ v ≡ 0 mod 3`, length `(v−3)/3`) from the return
+maps re-derived myself; (iv) four independent exact-integer certificate
+checks in my own scratch code (`3^{200} ≥ 2^{201}`;
+`17^{251}8^{250} < 16^{251}9^{250}`; `17^{251}27^{250} < 16^{251}32^{250}`;
+`(1−p*)/p* = α/β` as a symbolic identity at random rationals) — all pass;
+(v) the H=64 SHARP-cap crossing recomputed from the stated rule alone with
+my own shapes (count bits 87,254; 200th-power comparison TRUE at `m = 349`;
+`m = 149` does NOT cross) — matching the drivers and both records;
+(vi) fresh re-run of the staged patched driver `window_rate_floor.py`
+(byte-verified copy, sha256 `1d9a5f33…089`, into `tmp/review/`): printed
+`WINDOW RATE FLOOR PASS: 75 realized return edges on 24 bounded-reset orbits
+satisfy the exact weld and z-to-X occupancy transfer; the feedback word
+crosses the H=64 SHARP cap 32(H+1)2^(199H/200) at J=87600 (200th-power exact
+decision; weak-cap margin floor 1); 4/4 mutations refuted.`, exit 0, JSON
+crossing block internally consistent with RESOLVE's record (this doubles as
+the RESOLUTION.md spot-check — its verdict 10, confirmed on the artifact).
+
+Records: all three valid (SUMMARY.md `# 125.1`; CONVERGENCE.md `125.1`,
+model stamp `claude-opus-5` matches its step pin; RESOLUTION.md `125.1`,
+stamp `claude-fable-5` matches its pin). Chain verdicts: the attack's three
+claims HELD by CONVERGE (COVER with the novelty downgrade to N1-corollary;
+claim 2 split — occupancy HELD, chronological derivation FAILED by
+countermodel with CONVERGE's correction that the conclusion is undetermined
+rather than "false as stated", SLOW-KILL HELD with the TAIL-KILL suffix
+strengthening; collapse probe HELD as failed-approach); CONVERGE's own new
+work (OCC family, x+5 coordinate) VERIFIED by RESOLVE's full-depth
+third-implementation audit; RESOLVE's one substantive scope fix (the staged
+`9w+1` display is the `r = 1` case only; general-`r` form proved and probed
+exhaustively; density corrected `1/28 → 1/7`) honored in the staged drafts.
+No claim-level disagreement anywhere in the chain. GAP A remains OPEN — bar
+clause 1 and the L260/L261 half of clause 4 untouched; everything filed is
+subclass ground, coordinates, or instrument pricing (partial credit per the
+door's rule). Plan done-conditions: all three arms MET on the artifacts
+(COVER settled Outcome A; RATE-FLOOR resolved as the split verdict with the
+four mandatory verdicts; the collapse probe's obstruction named at its exact
+stall point).
+
+Gate state at REVIEW close, each run individually with printed output read
+(the full test.sh battery's evidence-leg loop would run 70 merge-inherited
+legs measured in tens of minutes — per-gate confirmations run instead, the
+103.1/103.2/103.3 precedent; no finish gate this iteration): tools ledger
+--check (up to date), tools reflint, tools display-gate (offending: 0),
+wiki lint math/wiki/helm (no issues), memory lint clean (one hyphen-dangle
+my entry introduced, repaired this seat), lint.sh exit 0; the five NEW
+drivers run fresh at their filed locations (printed `COVER CENSUS PASS`,
+`WINDOW RATE FLOOR PASS`, `OCC-REACH PASS`, `Y-COORDINATE PASS`,
+`PAIRED DEMAND PROBE PASS`, each exit 0, outputs carded under
+evidence/out/); the six prior drivers untouched by this iteration and green
+per the 103.1/103.2/103.3 records. Filed-driver digests match the chain's
+recorded values (digit_cover `4758…97d6`, window_rate_floor `1d9a5f33…089`
+patched sharp-cap form, occ_reach `f4fb925b…1fea`, y_coordinate
+`e8ea…7a9c`). Radio: results + door proposal posted to the parent
+(`74008E10`, p6).
+
+Fingerprint token (computed after all writes, from the worktree root):
+`5a194b2554ea2210f432ae2d38e8e413ead76822`
+Command as run (NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

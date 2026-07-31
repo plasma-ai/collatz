@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T20:01:40Z
+updated: 2026-07-31T23:02:09Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -136,9 +136,19 @@ rational seed series (W'/H), the coercive height-inequality shape is
 walled at theorem grade (every single-horizon size-versus-valuation
 coupling reduces to u_K >= 1 plus the two-sided height comparison),
 and a nonzero DICT shift buys mantissa escape at the corner-sharp
-rate log2 Z_j > N_j - 2.  The adaptive aperiodic exact bulk remains
-the gap, now posed as (1'): a word-uniform lower bound on the
-augmented cylinder minimum.
+rate log2 Z_j > N_j - 2.  COVER identifies the survivor dodge with
+finite seed support (the cylinder minimum necessarily stabilizes);
+RATE-OCC transports WINDOW-FLOOR to a per-word occupancy cap whose
+SLOW-KILL closes the entire at-most-logarithmic Delta-band below
+exponent 200/199 at the (TAIL-KILL) quantifier, while the
+chronological-rate inference from occupancy is dead by explicit
+countermodel; OCC-FLOOR/OCC-DICHOTOMY price the whole occupancy
+instrument family to its exact frontier; and the (RUN2) x+5
+coordinate reads the depth-2 run and a mod-3 confinement invariant
+off one fresh valuation per return.  The adaptive aperiodic exact
+bulk remains the gap, now posed as the paired-demand valuation
+question and (1'): a word-uniform lower bound on the augmented
+cylinder minimum.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
 seed-window transfer. The exact fuel ledger welds M2 to a reload-work
