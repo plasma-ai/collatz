@@ -2,17 +2,17 @@
 name: state
 desc: |
   Current position of the keyhole mission: hatch 4 decided both sides
-  (orbit_selection_functional boundary + endpoint_height_reach, open
-  remainder = the mandatory-visit census question), L690-L692 minted
-  with the kernel core landed, the carriage and rigidity estate
-  beneath, the D1-D9 grades consumed, the scout grading records, the
-  61.15 PREPARE census (61.9 salvage pointer: CONVERGENCE.md finished,
-  three HELD verdicts unfiled in tmp), and the still-open 61.9
-  REVIEW/MANAGE queues.
+  (open remainder = the mandatory-visit census question), L690-L692
+  minted with the kernel core landed, the carriage and rigidity estate
+  beneath, the 61.9 salvage pointer (CONVERGENCE.md finished, unfiled
+  in tmp), the still-open 61.9 REVIEW/MANAGE queues, and the 137.1
+  PREPARE census (parent 1.28 wave: L647 tier 1, g2p adopted the
+  served pincer, L601 re-audit fidelity-defect; children active, none
+  merged).
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T20:07:00Z
+updated: 2026-07-31T20:34:57Z
 ---
 
 # state
@@ -303,6 +303,56 @@ requirement on g2p)
   ledgers of ONE rational) — the corner-word kill would become a
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
+
+## 137.1 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read, then `fractal node list` —
+  **all three children ACTIVE** (continue-mode relaunch; session spends
+  reset to ~$0.5–0.6) — then the merge sweep. **No child merged.**
+  Retired stewards (verify_renderings/rigidity/zone_ii) clean ancestors.
+- **Parent 1.28 wave merged (0dd596cf; pre-merge 50be88bc):** clean, no
+  conflicts, nothing parked, no NODE.md retune (the order-of-acts canon
+  paragraph is now on `crew__00_prepare.md` itself; steward profiles
+  gained the fill-sheet seeding law). Contents at this altitude:
+  (1) **L647 tier 0→1** — the L647×keyhole composition sketch (the
+  relate-back section above) now rests on a tier-1 row; (2) **g2p
+  ADOPTED + ranked the served material** on L568's index:
+  anchor_transport_inventory × anchor_lift_budget as the pincer posing
+  the Zone-II non-lift selection functional, order_coupling_law,
+  deep_stratum_self_lift + full_class_inventory_no_go; CONSUMPTION
+  fenced behind a pooled verify-before-consume pass staged at g2p; the
+  E-4/imprimitive_telescope spawn ruling rests at g2p's pen, ranked
+  into their next spawn wave; (3) **L601 re-audit RETURNED
+  fidelity-defect**
+  (verify_l601_fidelity2, one compound seam; tier-2 gate stays blocked
+  at owner's pen; L684–L689 countersign class still queued behind it);
+  L683 fidelity-confirmed; fence_regrade lot1 refutation-failed / lot2
+  refuted-as-stated; (4) new root spearhead `door_digit_forcing`
+  initialized (digit-forcing door on L527 — serve, never absorb);
+  (5) `helm/*`, `lean/Manifest.json`, L568 row, L690–L692 rows all
+  UNCHANGED; ledger churn only L643/L645/L646 + L647's tier move.
+  Gates green after merge (ledger --check, reflint, wiki update+lint
+  ×3; wiki update produced no changes — no reconcile commit). One
+  non-blocking lint warning: L302_tao_mechanism desc 646 chars
+  (upstream wall page, owner's surface, flagged not fixed).
+- **Child trajectories (from committed diffs; treat feeds as
+  hypotheses):** scout ACTIVE again — 61.15's "restart or retire"
+  MANAGE decision is OVERTAKEN by the relaunch; 64.10 SURVEY products
+  still unfiled/uncommitted; four 64.9 filings still ungraded (REVIEW
+  intake). upstream_hunter ACTIVE — 119.8 committed only a 65-line
+  status note; slow start, not off-task. verify_compositions ACTIVE,
+  ON TRACK — 118.2 committed the `repose_c4_file_verdict` plan + a
+  major report/harness rework (C1–C8 per-component checklists,
+  verify_l315.py +211 lines); the C4 re-pose is IN FLIGHT; no grading
+  until RETURN.
+- **61.9 salvage estate CONFIRMED INTACT on disk** (tmp/ survived the
+  continue cleanup): tmp/converge/CONVERGENCE.md (61.9, three HELD) +
+  full tmp/attack/ (THEOREM.md, FILING_NOTES.md, OBSTRUCTION_LOG.md,
+  drivers). Salvage path live.
+- **Budget line:** config read-back max_cost 5000 (of record); session
+  envelope this relaunch $4,750. Pre-relaunch position ~45.4% of cap
+  spent — the 50% decomposition judgment stays due this iteration or
+  next.
 
 ## 61.15 PREPARE census (integration + trajectories)
 
