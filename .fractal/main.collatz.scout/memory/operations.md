@@ -432,6 +432,103 @@ carries no model field — 6.3 precedent, disclosed each time.
   poll (transcript-size freeze distinguishes a hung agent from a
   slow-writing one).
 
+## 24.12 SURVEY operational findings
+
+- **Angle-01 failed a THIRD consecutive time — decisive new data**: the
+  24.11-designed structural fix (skeleton-first forcing) was COMPLIED
+  WITH (skeleton on disk at T+6, all sections "(pending)") and the agent
+  still hit the per-response 64k output cap at T+17 mid-derivation
+  (frozen transcript signature: last row assistant message with
+  output_tokens: 64000, exactly the 24.10 mode). Angles 04/05 under the
+  SAME forcing complied fully with incremental fills. CONCLUSION: the
+  failure tracks the angle CONTENT (open-ended variational/LP
+  derivation with nothing to read or run early), not the write
+  discipline — a survey agent is the wrong vehicle for pure-derivation
+  deep attacks. Escalated to parent (1AA4E796) per the plan's
+  third-failure rule; NO fourth pose without a ruling. The 05/F4
+  win-win lead also shrinks the ground's mathematical stake
+  (self-closing dichotomy).
+- **Pricing datum (width-5 fable, one straggler killed)**: launch
+  02:29:15Z; 4 reports complete T+6..T+21 (skeleton-first made growth
+  visible from T+6 — the incremental-write pattern held for all
+  compliant agents); straggler killed T+38 via TaskStop on the workflow
+  task id (wb01yxkp1) after 25 min frozen. SURVEY step ≈ $56-60 through
+  the weave (fan-out ≈ $48 incl. the dead agent, verification reads +
+  weave ≈ $10) — inside the $58 nominal / $72 worst line. Flex law NOT
+  triggered ($65 threshold); EXPERIMENT keeps $15/cap-4.
+- **Pin record (ruling 6AEE2E31)**: plan §4 wrote `model: 'fable'`;
+  request meta.json fable ×5; served claude-fable-5 on every assistant
+  row, all 5 transcripts. Third consecutive iteration with plan, launch,
+  and service in full agreement.
+- **Two-signal poll pattern confirmed again**: journal result-row count
+  + report-file byte growth; the frozen-transcript check (last-row
+  output_tokens + mtime) distinguished the hung agent from a
+  slow-writing one in one read. TaskStop on the workflow's task id
+  cleanly killed the straggler without orphaning the landed results.
+
+## 24.12 STANDING CONSTRAINT: candidate-proof custody freeze (binds every future PREPARE/PLAN/EXPERIMENT until lifted)
+
+- **CUSTODY FREEZE (root order 2481662D, answering the EXPERIMENT p8
+  D415F976)**: `tmp/experiment/04_fibonacci_mahler_ray/` — specifically
+  `depth/CANDIDATE_PROOF.md` + `depth/output.json`, but treat the whole
+  tree as frozen — must NOT be edited, moved, or purged until the sealed
+  fresh-context audit steward's verdict returns. The root's steward is
+  PINNED to those paths. Every future EXPERIMENT dispatch brief carves
+  this tree out of its purge allowlist EXPLICITLY (in the prompt's
+  opening lines, per the 24.9 rule); any future SURVEY/PREPARE staging
+  copies AROUND it, never through it. Sharpenings land as NEW files
+  beside the frozen ones. Precedent: the 24.1 Garcia–Tal freeze
+  (E95D85B4) and its 24.5 purge defect — do not repeat that defect.
+- Lift condition: the steward's verdict lands in a merge or radio; then
+  the artifacts stage into the corpus filing the root routes (24.6
+  tschakaloff precedent) and the freeze note drops from this page.
+
+## 24.12 REVIEW operational findings
+
+- **The p8 loop worked end-to-end at one hop**: detached EXPERIMENT
+  escalated the corridor candidate directly to root (escalation term),
+  root answered same-iteration with a priced steward + freeze order +
+  framing facts (adjacent instruments filed on the fence page TODAY —
+  the fleet moved on the same coordinates within hours). The seed's
+  escalation term has now fired twice (24.4 ramp, 24.12 corridor) and
+  earned its place both times.
+- **Filing-wave shape this seat**: ledger (18 rows) + digest + 2 route
+  filings (one with a staged two-leg evidence tree + sha-pinned runner +
+  tighten-restore mutation check) + gates ran ≈ $12 — inside the $17
+  protected line. The runner pattern (subprocess the staged probes,
+  sha-pin stdout, re-assert decisive fields from parsed payloads) is
+  cheap and gives law-(iv) teeth; keep it.
+- **wiki update side effect to expect after graft merges**: `wiki
+  update --path math` ADOPTED a leftover `__pycache__` dir on g2p's
+  height_complexity_collision lead and minted a stub evidence index
+  (desc `...`) — the card's own prose expects the stub ("preserves the
+  link target"), lint tolerates it, `__pycache__` is git-ignored. Left
+  unedited (outside my pen), flagged on the COMMIT radio for g2p's
+  desc fill.
+- **EXPERIMENT purge stand-down worked as designed** (third seam test):
+  the seat found no 24.11-named dirs (SURVEY had archived them),
+  applied stand-down-on-ambiguity, deleted nothing, and rebuilt its
+  verdicts from preserved artifacts. The 24.9 opening-lines rule held.
+
+## 24.12 PLAN finding: prepare-brief split carrier (partial miss)
+
+- The 24.12 `tmp/prepare_deltas.md` accounted for every load-bearing math
+  delta EXCEPT the `L528 routes/moved_corner_residue_pincer` rework
+  (+378 index / +442 evidence — pooled identity audit filed upstream,
+  surviving levers = mantissa rate statement + many-log pose). PREPARE
+  DID record it, but in leads.md's 24.12 reconciliation instead of the
+  deltas brief — the PLAN-binding orientation was split across two
+  carriers. PLAN read the change itself (card head, live). Not a full
+  miss; watch for recurrence — a second split-carrier is canon-revision
+  evidence for the operator (the deltas brief is PREPARE's ONLY carrier
+  per the step canon), never a re-pin license. Surfaced to the parent on
+  the 24.12 COMMIT radio.
+- Same check confirmed the parked g2p conflict (BC3DD5A9) is RESOLVED in
+  this tree: HEAD df741b74 is the graft merge itself — the brief's
+  "mid-flight, do not survey as settled" caution is superseded by its
+  own merge line; band_to_digit_transfer / height_complexity_collision
+  read live as settled ground from 24.12 on.
+
 ## 24.10 SURVEY: pin resolution + overflow failure (recorded)
 
 - **'opus' pins are served by claude-fable-5 on the Workflow surface.**

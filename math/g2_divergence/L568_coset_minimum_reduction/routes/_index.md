@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-29T12:32:01Z
+updated: 2026-07-31T01:24:26Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -20,6 +20,24 @@ minimum at every rung samples ONE base rung's coset value profile
 along a twist-dlog walk. Repulsion becomes finite per-block
 avoidance of the base's low-value offsets, headed by the pole at
 the dlog of the previous conductor. Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/extreme_deep_finite_alphabet/_index|extreme_deep_finite_alphabet/]]: Open route on the surviving Zone-II head-count question at extreme
+depth: on the principal/twin cosets of the recorded spine rungs,
+the deep-regime census below D/ord reduces to at most one nonanchor
+root per sign after division by the least 3^s anchor chain --
+verified exactly through 393-bit conductors -- while two exact
+S-unit killers and an exhaustive arbitrary-coset scan pin the two
+obligations any theorem must discharge: the near-critical
+hypothesis and the coset-inventory fiber.  Lead language throughout.
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/_index|structured_strata_closure/]]: Open route purifying Zone II to its rough core: deep smallness
+events with 2-3-smooth Bezout cofactor reduce, after chain dedup,
+to an exact dimension-2 product inequality whose proper subspaces
+are precisely the class = maximal-run = one-chain-head quotient
+verified exhaustively at the base rungs, so the quantitative
+Subspace count caps the smooth stratum rung-uniformly with no
+order or factoring input.  Two named bridge obligations remain.
+Lead language throughout.
 
 ***
 
