@@ -14,6 +14,153 @@ updated: 2026-07-30T23:54:35Z
 
 # audits
 
+## 70.4
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T06:29:02Z
+
+- **Iteration:** 70.4
+
+- **Central claim:** the staged L326 GLOBAL CAP discharge package at
+  `tmp/resolve/promote/l326_cap/` (GlobalCapDischarge + GlobalCapSharp +
+  SharpHeadroom, nine load-bearing declarations) is a kernel-checked,
+  statement-faithful discharge of the filed `L581GlobalCap` hypothesis
+  from `hpos + hT` alone — no `hinf`, no premise beyond the plan §3
+  set — making the L581 PI core a kernel theorem under exactly its four
+  filed premises, with the sharp variant (40/27) and the certified
+  headroom (40/27 < (10/9)e^{1/3}) sound beside it, all sorry-free on
+  the standard trio with zero claim surface.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  driver run1; CONVERGE's fresh-clone re-gate + extremal/counter-probes
+  + non-vacuity control; RESOLVE's own re-gate in the exact landing
+  shape — all three modules installed, 115 modules / 3840 constants /
+  27 claims AUDIT PASS — plus hand pins and a line-by-line source
+  walk). This pass attacked the remaining failure mode — statement
+  drift — by hand-transcribing at this seat, from the live card prose
+  and resident vocabulary (never from the candidate theorem text), six
+  statements: the filed GLOBAL CAP display ninth-power-cleared on the
+  orbit product under the injectivity guard (proved by the discharge
+  theorem THROUGH the `L581GlobalCap` defeq unfold), the sharp 40/27
+  form, the via-sharp recovery of the same filed statement, the PI core
+  under exactly the four filed premises with the card's three escapes
+  as conclusion, the headroom inequality, and the strict constant
+  ordering (4/3)⁹ < (40/27)⁹ < (1552/1000)⁹ — all elaborate in
+  RESOLVE's verified clone (`tmp/review/ReviewProbe.lean`, output
+  `tmp/review/review_probe_output.log`, exit 0, this seat's own run),
+  and all nine new declarations print axiom closure exactly
+  `[propext, Classical.choice, Quot.sound]`. My own negative control
+  (linear term perturbed to `3k−1`, a design distinct from the
+  attack's and RESOLVE's controls) fails elaboration with the printed
+  mismatch showing the true `3k−2` — the probe discriminates
+  (`tmp/review/review_negative_output.log`, exit 1). Custody: the
+  probed clone's three new modules are `cmp`-identical to the staged
+  `promote/l326_cap/` bytes AND its three resident modules
+  `cmp`-identical to tracked HEAD; the package's own `SHA256SUMS`
+  checks clean. Definitional hunt at this seat found no break: the
+  polynomial identity is kernel-checked by `ring` (the coefficient
+  vector cannot be silently wrong); the telescoping step's arithmetic
+  ((3n−2)·M/(M−3) ≤ 3n+1 ⟺ M ≥ 3n+1) is exactly the resident counting
+  floor with no slack; the 3∣x₀ branch's (10/9)(4/3) = 40/27 is an
+  equality; the injectivity guard lives inside the filed definition
+  (fidelity, not a smuggled premise); the guard's emptiness on
+  convergent orbits matches L326's filed scope ("pairwise distinct
+  values (e.g. any divergent orbit)").
+
+- **Tier language:** kernel content verified in scratch, to be filed
+  this seat as plain declarations (zero claim surface — claims 27
+  unchanged, machine-confirmed on all three chains + my probe clone);
+  no tier asserted from this seat; the L326 and L581 rows' tier cells
+  untouched; never "kernel triple", never "tier 2". The sharp-constant
+  finding (40/27, true constant exactly 4/3 by bounded extremal
+  search) is Tier-0 author-recorded language for the owning front —
+  NOT a breakthrough (concurring with CONVERGE and RESOLVE: a constant
+  sharpened on a filed sub-lemma by a route in hand; no priority-≥8
+  radio owed).
+
+- **Fingerprint (addendum, computed after all writes):**
+  `71a073ce495dd0a249c72d98dce4f74adf019d97`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+## 70.3
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-07-31T04:43:21Z
+
+- **Iteration:** 70.3
+
+- **Central claim:** the staged L393(a)+(b) kernel fragment at
+  `tmp/resolve/promote/l393/` (Definitions + recommended Factorization
+  with `l393_cells_pairwise_disjoint` + FakeDiv, 17 load-bearing
+  declarations) is a kernel-checked, statement-faithful hypothesis-form
+  rendering of the filed L393 clauses (a) and (b) (`math/lemmas.md:358`
+  and the claim page, read live) — complete on both sentences of (b),
+  sorry-free on the standard trio, zero claim surface, one-direction
+  fence intact, repaired clause-(b) attribution syntactically enforced.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent gate chains already stood (ATTACK's
+  driver run2; CONVERGE's purged-clone re-gate + fidelity probe;
+  RESOLVE's third purged-clone reproduction with `RESULT.txt`
+  byte-identical, plus its own build+audit of the amended module). This
+  pass attacked the remaining failure mode — statement drift — by
+  hand-transcribing the filed sentences from the row at this seat with
+  every definition written out inline (never copied from module text)
+  and elaborating them against the staged declarations in RESOLVE's
+  verified clone: `tmp/review/ReviewProbe.lean`, output
+  `tmp/review/review_probe_output.log`, exit 0 — all five transcriptions
+  (the (a) factorization with NO fake-DIV premise in its type, the
+  first-axis disjointness, the (b) fake-DIV emptiness on the filed
+  Syracuse recurrence, the dip cost with the literal constant
+  `3 * Real.log 2` and `(d − W − log₂ x₀)` form on `j < p`, and the
+  whole-tame-side identification) unify definitionally, and all five
+  print axiom closure exactly `[propext, Classical.choice, Quot.sound]`.
+  Custody: the probed clone modules are `cmp`-equal to the staged
+  `promote/l393/` bytes; `shasum -c SHA256SUMS` all OK. Definitional
+  hunt at this seat found no break: `Real.log` is natural log so the
+  constant IS 3 ln 2; `l393Log2 = log/log 2`; mass direction `≥`;
+  `L393CofinallyTame` bridged to the filed `liminf R_p < ∞` by the
+  proved dichotomy; the `_syracuse` forms consume only positivity + the
+  exact filed recurrence (v arbitrary — safe-direction weakening); no
+  declaration anywhere concludes tameness from summability. The one
+  external identification (`L393Divergent` = odd points → ∞, licensed
+  by tier-1 L325(a) as prose) is disclosed in the correspondence note
+  and README — a fidelity-audit item, not drift found here.
+
+- **Tier language:** kernel content verified in scratch and filed this
+  seat as plain declarations (no claim surface — claim count 27
+  unchanged, machine-confirmed thrice + my probe run); no tier asserted
+  from this seat; the L393 row stays tier 0; never "kernel triple",
+  never "tier 2". CONVERGE §5's L683 target weakening
+  (`GT6Census`/`GT6DyadicEventual`) carries as proved-statement
+  reduction bookkeeping at author rung — hypotheses remain hypotheses;
+  nothing proves L683 or GT(6).
+
+- **Fingerprint (addendum, computed after all writes):**
+  `7b9c1120f263b3ff4878188d7bf69915d654b1a9`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
 ## 70.2
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW

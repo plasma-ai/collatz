@@ -1055,3 +1055,51 @@ cd "$(git rev-parse --show-toplevel)" &&
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 3.12
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-31T02:28:03Z (`date -u`).
+- **Iteration:** 3.12.
+- **Record stamps:** all three records current (`3.12`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session). No record failures.
+- **Central claim audited:** the demand-law pair the new door bar and the
+  descriptive-axis wall lead both stand on — **C5, the cylinder-supply
+  law** (the coding inequality K(w↾N) ≤ log₂(R_N+1) + O(log N) through
+  L260(T1)/L601's word↔residue bijection, so positive lower constructive
+  dimension d forces R_N ≥ 2^{⌊cN⌋} eventually for every c < d, hence no
+  nonnegative-integer realizer; measure/ML-random companion) together
+  with **PROPOSITION W** (a computable, zero-lower-effective-dimension,
+  positive-factor-entropy branch inside the exact free-filler target
+  residual — so counting/dimension/measure instruments provably cannot
+  close the cell).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) the decoder step re-derived myself from the stated rule
+  (parity at step k < N depends only on x₀ mod 2^N — the cylinder
+  ground; self-delimiting (N, R_N) cost; realizer M bounds R_N ≤ M so
+  d = 0); (2) fresh re-run of the C5 core driver at this seat with my
+  own output path: `entropy_supply_driver.py` printed
+  `CHECKS=55 FAILURES=0` (log read, not exit code), including the two
+  zero-carry mutations — the +1 sign-site is load-bearing exactly as the
+  lens requires; (3) W's dimension-zero step (computable ⟹ K = O(log N))
+  and entropy step (embedded de Bruijn choices) walked at this seat;
+  W(2)/(W3) additionally hand-walked by RESOLVE against live L577/L614
+  rows with one benign off-by-one recorded; (4) the failed first
+  independent audit is preserved and tested an overstrong condition not
+  asserted by the proof (CONVERGE §6.2 accounting checked); (5) RESOLVE's
+  independent 143-check re-run from digest-proved copies, zero
+  disagreements. Conditionality honest throughout: W's residual
+  membership rides THEOREM N's choice-independent package (tier 0, own
+  chain); C5 advances the positive-dimension fragment and provably NOT
+  the whole cell (C6/W is the obstruction record, filed as such).
+- **Audited-state fingerprint (computed after ALL 3.12 writes):**
+  `1a0b67677d85e5a4f26c665bbf8723fceb6e8c4d`, via, from the worktree
+  root:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

@@ -166,7 +166,19 @@ front's kill as its first gap in chain order is accepted as accurate.
    floor, gap, bank profile, record drop — differing only in subword
    entropy, so a candidate rate law that spends nothing on entropy is
    pre-refuted by the pair, and height/envelope-admitting forms are
-   closed class-wide as a route to the bar. The
+   closed class-wide as a route to the bar. RESTATED — the operative
+   bar is now the Ψ-form on the door itself (find `Ψ(w,·)` with (i)
+   every realizer `M ≥ Ψ(w,K)` at every scale, an arithmetic
+   obstruction, and (ii) `sup_K Ψ = ∞` provable on the residual cell):
+   the entropy axis was the wrong name — the descriptive axis is
+   walled by a computable residual-cell inhabitant
+   ([[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall]]),
+   the LOCK axis is not new (Observation Z on the door: unbounded
+   only on the bounded-bank face L579 already excludes), and the
+   diagnosis unifying every failed supplier is height-arrival: the
+   instrument must bind at scale `K` BEFORE the orbit's height reaches
+   `2^K`. The irreducible target is the lift-bit tail (the cell's
+   grammar must forbid an eventually-zero lift-bit sequence). The
    tight face (`g = 1`) collapses to a three-term form with
    `Λ = log(1 + 1/(3^d m))`, so linear-forms effectivity prices depth
    in mantissa height — the bank currency again (route-class judgment:

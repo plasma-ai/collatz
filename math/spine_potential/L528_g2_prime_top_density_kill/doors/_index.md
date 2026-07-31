@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T15:29:00Z
+updated: 2026-07-31T02:44:26Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/doors
@@ -32,6 +32,14 @@ highest-leverage single purchase on the front.
 Open door (rank 1, DIV face): the KS-mass closing composite is kill(S)'s single
 remaining object -- landing it closes the DIV face on all divergent orbits, and
 through the exact factorization the same purchase pays the kill(FD) cell.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program/_index|mod2_parity_program/]]: Open door, the mod-2/parity program: force the parity event on the
+residual enemy class — the mod-8 branch criterion (GAP A) or the
+one-parity-bit event b_N even infinitely often (GAP B, with its
+quantitative density form at p*). One parity bit per hop refutes
+realization; the banked ground is PT, the exact criticality and
+budget theorems, the constant-2 kill, and the periodic-pattern
+kill through period 14. Bar fixed before pricing.
 
 [[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
 tier-1 theorem on divergent orbits, L683 + L325(e)) from H2. The

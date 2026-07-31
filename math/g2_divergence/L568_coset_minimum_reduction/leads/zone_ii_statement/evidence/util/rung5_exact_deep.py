@@ -15,6 +15,7 @@ both the posed S2 bound and the repaired candidate
 at the third rung.  Stdlib only; exact integers.
 """
 
+import sys
 from math import gcd, isqrt
 
 A5, K5 = 46, 29
@@ -82,6 +83,7 @@ def main():
     print()
 
     vmax = D.bit_length() - 1
+    found_s2 = found_s2p = False
     for v in range(vmax, 33, -1):
         thr_ok = lambda x: x * (1 << v) < D
         heads = [x for x in range(1, 1 + D // (1 << v)) if x % 2 == 1
@@ -137,17 +139,24 @@ def main():
             print(f"       class {sorted(cl)}: {zc} of {len(cl)} heads in"
                   f" Zone II; ceil(P/2^v) = {-(-P // (1 << v))}")
             if worst2:
+                found_s2 = True
                 print(f"          S2  VIOLATED: W={worst2[0]} M={worst2[1]}"
                       f" > bound {worst2[3]}   (margin {worst2[2]})")
             else:
                 print("          S2  holds on every W = 1..rho")
             if worst2p:
+                found_s2p = True
                 print(f"          S2' VIOLATED: W={worst2p[0]} M={worst2p[1]}"
                       f" > bound {worst2p[3]}   (margin {worst2p[2]})")
             else:
                 print("          S2' holds on every W = 1..rho")
         print()
 
+    # exit-determining decision: this probe's claim is that BOTH the posed S2
+    # bound and the repaired S2' candidate are violated at deep rung-5 cells
+    print(f"exit decision: S2 violated = {found_s2}, S2' violated = {found_s2p}")
+    return 0 if (found_s2 and found_s2p) else 1
+
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

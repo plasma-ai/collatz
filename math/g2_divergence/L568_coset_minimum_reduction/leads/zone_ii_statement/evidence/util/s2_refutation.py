@@ -23,6 +23,7 @@ It needs NO discrete logarithm, NO coset enumeration, and no floating point.
 Stdlib only.  Writes nothing.
 """
 
+import sys
 from math import gcd
 
 SPINE = [(3, 2), (5, 3), (8, 5), (19, 12), (27, 17), (46, 29),
@@ -235,7 +236,8 @@ def main():
         print("over beyond the two that were enumerated (k = 5, 6, 7, 8).")
     else:
         print("at least one certificate did not validate -- see above")
+    return 0 if all(results.values()) else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

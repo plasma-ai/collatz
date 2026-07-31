@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T00:38:52Z
+updated: 2026-07-31T03:39:09Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence
@@ -25,6 +25,8 @@ checks with planted control (comb_membership.py), and the
 full-modulus congruence identity on 252,568 words over four cells
 (full_modulus_congruence.py) — the last is the check of the
 full_modulus_exponential_congruence lead.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2/_index|full_modulus_m2/]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/signed_residual_carry/_index|signed_residual_carry/]]: The signed_residual_carry page's check: independent_recheck.py
 (stdlib, takes an output-dir argv) rebuilds the carry language from

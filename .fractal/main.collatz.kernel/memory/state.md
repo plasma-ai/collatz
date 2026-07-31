@@ -8,38 +8,47 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:06:47Z
-updated: 2026-07-31T00:06:47Z
+updated: 2026-07-31T04:43:21Z
 ---
 
 # state
 
-## Phase-1 target board (as of 70.2 REVIEW)
+## Phase-1 target board (as of 70.4 REVIEW)
 
 | target | status | detail |
 | --- | --- | --- |
-| L582 | **KERNEL TRIPLE LANDED** | Full rigid triple surfaced at `lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/` (Statement/Proof/Fidelity beside the 70.1 Content + D3Bridge) under root grant `51FAA0B7`; `lean: Collatz.L582.claim` pin applied (tier cell untouched), `tools ledger` regenerated, gates green (3117 jobs; 3539 constants / 105 modules / **26 claims**, AUDIT PASS; manifest row `depends: ["L260"]`, trio axioms, statement sha `94df5eb0…`). g2p courtesy radio sent (`58926425`). Remaining for tier 2: the root-commissioned non-author fidelity audit — auditor reads `staged/l582/l582_correspondence.md` + tracked `Fidelity.lean`. Never say "tier 2" from this lane. |
-| L581-PI | **KERNEL CONTENT LANDED (hypothesis-form fragment, permanent plain decls)** | Three modules at `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/`: `Content.lean` (the named PI theorem `Collatz.l581_pi_supercritical_count_escape` — card hypotheses + `L581RatioEscape`, all three conclusions at W+1; inline-proved L325(c) bridge), `Clause326iii.lean` (filed L326(iii) ⇒ H326, kernel-checked), `GlobalCap.lean` (L326 GLOBAL CAP ⇒ clause (iii); mod-3 lemma + packing floor `max ≥ 3p−5` proved outright). Zero claim surface by design (a `Collatz.L581.*` triple would be statement drift — the filed statement includes the corollary). Audit verdict SURVIVED (audits.md 70.2). Correspondence notes at `staged/l581_pi/`. Discharge chain machine-checked down to L326's own statement; the remaining lift is L326 itself (a separate pose, not Phase 1). |
-| L683 | **leaf WALLED at O3 (report in; lane disposition = next PLAN)** | Leaf radio `7F17C622` (p6): dossier decomposed the lift into O1–O6; O3 (Garcia–Tal window estimate GT(6) + Heppner census) has no Mathlib coverage, bespoke price $215 vs ~$145 remaining tranche — structural wall, not merely priced out. Sharpening staged at `.fractal/main.collatz.kernel.l683/staged/l683/`: `garciaTalFloor_of_gt6` certifies O3 as the ONLY gap (O1 eliminated, O2/O4–O6 + assembly proved, ~$70 of tree built); O3.c binomial-tail core and O3.a/O3.b affine/carry base proved. Leaf recommends a dedicated O3 construction pose over filing L683 settled. Next PLAN decides: O3 pose vs lane-level WALL (which requires the p6+ radio to root + owning front per NODE.md). |
-| L393(a)+(b) | next pose (own-thread, (b) before (a)) | Feasibility read at CONVERGE 70.2 §8 + RESOLVE §6: (a) is pure definitional/logical partition (no number theory); (b) reduces to `Σ < ∞ ⇒ P_∞ < ∞`, and that exp-bound reduction is now MEASURED (kernel-checked probe `l393probe_prod_bounded_of_sum_bounded`, staged at `tmp/resolve/promote/l393_feas/`) — expect (b) unconditional, importing the L581 modules. Clause (c) stays out permanently (metamathematical). Row tier 0 unmoved; page = pin `363fde28`. Re-check the live row before building. |
+| L582 | **KERNEL TRIPLE LANDED** (70.2) | `lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/` under root grant `51FAA0B7`, `lean: Collatz.L582.claim` pin applied. Remaining for tier 2: the root-commissioned non-author fidelity audit — auditor reads `staged/l582/`. Never say "tier 2" from this lane. |
+| L581-PI | **KERNEL CONTENT LANDED + CAP DISCHARGED** (70.2 fragment; 70.4 unconditional) | Six modules at `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/` (70.2's three + 70.4's GlobalCapDischarge/GlobalCapSharp/SharpHeadroom); zero claim surface by design. 70.4 discharged the exposed L326 input in the kernel: `l581_globalCap_of_orbit` proves `L581GlobalCap` from `hpos + hT` alone (no `hinf`), and `l581_pi_supercritical_count_escape_of_orbit` states the PI core with exactly its four filed premises — no exposed mathematical hypothesis remains. Sharp constant 40/27 + kernel-certified headroom (40/27 < (10/9)e^{1/3}) landed beside it; audit PASS 3840/115/27. Audits SURVIVED (audits.md 70.2, 70.4). Correspondence at `staged/l581_pi/` (incl. `l326_global_cap_correspondence.md`). Remaining for the row: the root-commissioned fidelity audit. |
+| L393(a)+(b) | **KERNEL CONTENT LANDED** (70.3, hypothesis-form fragment) | Three modules at `lean/Collatz/G2Divergence/L393_ExactFactorization/` (Definitions/Factorization/FakeDiv, 17 load-bearing decls, trio axioms, zero claim surface — clauses (c)+(d) permanently out of fragment scope, no `lean:` pin, no grant application consumed). Both (b) sentences exact (fake-DIV emptiness one-direction-only; dip cost `3 * Real.log 2 * (d − W − log₂ x₀)`); (a)'s factorization has NO fake-DIV premise in its type. Audit SURVIVED (audits.md 70.3: hand-transcription probe + three prior purged-clone reproductions). Correspondence at `staged/l393/`. g2p courtesy radio `E94A9BF8`. Remaining for the row: the root-commissioned fidelity audit. g2p's grading LANDED (70.4 parent merge): the (a)+(b) two-cycle verification record is filed on the claim page ("staged for kernel formalization"; pool4 lot 1 + root regrade at 6b3e19e1 both cited); the row's tier is held at 0 by (c)+(d) alone; statement text unchanged from pin 363fde28 — fragment fidelity unaffected. |
+| L683 | **open — l683o3 construction leaf AT SEA** (commissioned 70.3 MANAGE; observed 70.4 PREPARE mid-iteration 1: own prepare brief written, nothing committed beyond init — too early to judge from committed diff) | 70.3 PLAN disposition: SPAWN `l683o3` ($260 tranche) rather than lane-level WALL. CONVERGE 70.3 §5 (RESOLVE-adjudicated ADOPT, staged at `tmp/resolve/promote/l683o3_seed_amendment/`) amended the charter: mission = discharge ANY of **`GT6Census` (recommended)** / `GT6DyadicEventual` / `GT6Dyadic` — all three reductions to `GarciaTalFloor` are machine-proved (`L683QualitativeTarget.lean`, sha `154a5c0e…68bb`, compiles in two independent clones, trio axioms). Pre-flight facts for the seed: staged l683 drafts have NO ROT vs current HEAD; the synchronized-pigeonhole checkpoint is the leaf's FIRST checkpoint (merge-free-only pigeonholes are an architectural dead end — the reduction needs synchronized collisions on the orbit range); `GT6Dyadic`'s explicit form is vacuous for `29 ≤ j ≤ 4032` (bite threshold j = 4033) — the qualitative `GT6Census` avoids ~4000 vacuous cases and all explicit-constant analysis. After the leaf: assembly + triple conversion under a grant application is this lane's REVIEW work, from staged bytes only. |
 
 ## Live blockers
 
-- **Seam A: RESOLVED by root grant `51FAA0B7`** — standing license for
-  the one-line `lean:` pin + `tools ledger` regen, worth exactly the
-  four priced applications (L582 used one). Conditions, binding per
-  application: (a) tier cell untouched; (b) courtesy radio to the
-  owning front in the same iteration as the edit; (c) full battery
-  green before COMMIT. Applies only when a target has a
-  scratch-verified, faithfulness-walked TRIPLE — fragments (L581-PI)
-  need no pin and land green on their own.
-- **The dependency fence (Seam B):** unchanged — manifest `depends`
-  records ANY `Collatz.L<m>.*` constant in a claim's closure
-  (definitions too); reflint gates it against the page's `depends_on`.
-  L581-PI landed within it (plain decls, no surface); L393 expects the
-  same shape.
+- **Root grant `51FAA0B7`:** applications remain; only TRIPLES consume
+  one (L683's future conversion will; L393 consumed none). Conditions
+  per application: tier cell untouched; courtesy radio to the owning
+  front same iteration; full battery green before COMMIT.
+
+- **The dependency fence (Seam B):** unchanged — plain decls only, no
+  `Collatz.L<m>.*` constants in any closure (L393 landed within it;
+  import allowlist machine-checked).
+
+## Standing notes
+
+- **L326 sharp-constant finding (70.4, Tier-0, radioed to g2p):** the
+  filed GLOBAL CAP constant `(10/9)e^{1/3}` is provably not sharp —
+  `40/27` kernel-certified with the headroom itself a kernel theorem;
+  true constant exactly `4/3` (computational evidence, extremal
+  search); the 40/27 → 4/3 kernel-proof obstruction is recorded inline
+  in `staged/l581_pi/l326_global_cap_correspondence.md` (self-contained
+  — no scratch-record pointers). Owner action is the g2 front's; tier
+  cells untouched.
 
 ## Calibration headline
 
-Forced-conditional lifts run at ~0.4× priced ATTACK (L581-PI: $14.51
-vs $35; L582: $17.62 vs $55). L393 prices own-thread with confidence —
-see calibration.md.
+Forced kernel lifts keep running ~0.4× priced ATTACK (L326 cap: $11.23
+vs $25; L393: $12.48 vs $30); the first analytic-leg lift priced no
+differently than vocabulary-resident ones — the exact-rational
+telescoping route avoided `Real.log` entirely; RESOLVE overruns its
+line when it full-depth-verifies a sibling seat's new work
+(attack-charge spend, not padding). See calibration.md.

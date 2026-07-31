@@ -158,7 +158,32 @@ the two meet only at the war statement itself.
    consecutive-pd link past the seed horizon
    ([[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]:
    the entry link is theorem-fed at every threshold; the second link
-   is where provability currently dies).
+   is where provability currently dies). SHARPENED — the entropy
+   re-aim named the wrong axis: the strata of record on
+   [[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]
+   give the exact two-cell partition (the firing functional's
+   `liminf F_w(K) = 0` versus `> 0` — the named killed cells are
+   overlapping sufficient subsets, not a partition), and the
+   descriptive axis is WALLED
+   ([[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall]]:
+   the residual cell contains a COMPUTABLE word, so
+   complexity/effective-dimension/randomness demands all fail on the
+   cell; positive factor entropy does not force positive effective
+   dimension). The demand law's surviving shape is the door's Ψ-form
+   (arithmetic obstruction at finite scale, unbounded on the residual
+   cell — the bar and its three-supplier failure ledger on
+   [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]),
+   and its irreducible target is the LIFT-BIT TAIL: the cell's grammar
+   must forbid an eventually-zero lift-bit sequence (tail-consuming,
+   height-arrival-immune; measured density 1/2 at both explicit cell
+   words). Boundary question carried here: does DIV*∧H1 force
+   `liminf p_w(K)/K ≥ κ_H1` for some `κ_H1 > κ = 1.7095…`
+   (candidate `19/10`)? A proof makes the sub-κ cell vacuous on this
+   class; a counterexample is killed by the fence's Corollary 4 at
+   its rung — either answer sharpens the strata, neither moves L527;
+   the single-zero class holds `19/10` exactly (root-deck tier 0,
+   informs) and no universal floor above κ is established on the
+   corpus.
 
 **Assembly.** t1 (or t2 composed with the trivial implication), joined
 with links 5 and 2, closes H1's horn; link 1 assembles the crossing's

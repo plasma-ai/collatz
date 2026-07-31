@@ -1,0 +1,17 @@
+{
+  "all_integer_certificates_pass": true,
+  "checks": {
+    "R_gt_1__3pow19_gt_2pow30": true,
+    "R_lt_4over3__3pow57_lt_2pow91": true,
+    "alpha_gt_1over8": true,
+    "four_thirds_pow8_lt_10": true
+  },
+  "orientation_only_not_used_as_certification": {
+    "F_theta_10": 9.000000000000004,
+    "J0": 2,
+    "R": 1.1142875137019672,
+    "alpha": 0.16992500144231237,
+    "theta": 0.046997264000765634,
+    "x0": 0.25959029576667486
+  }
+}

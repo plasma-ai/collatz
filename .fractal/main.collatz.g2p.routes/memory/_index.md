@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:06:04Z
-updated: 2026-07-30T21:12:31Z
+updated: 2026-07-31T00:28:34Z
 ---
 
 # memory
@@ -17,7 +17,8 @@ with concrete reason, and the audited-state fingerprint appended after all
 writes.
 
 [[working_state|working_state]]: The node's docket position: what stands per docket item, the gate
-audit's binding outcomes for the lanes, open questions at their
-frontiers, and the standing fences on citation and terrain.
+audit's and lane-B probe's binding outcomes for the lanes, open
+questions at their frontiers, and the standing fences on citation
+and terrain.
 
 ***

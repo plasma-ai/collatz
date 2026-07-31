@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T18:43:38Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape/_proof
@@ -121,7 +121,7 @@ mechanical word is not realizable as an infinite positive integer orbit.
 Carried by the values-form exclusion, not by a carry-growth argument: a
 fixed realizer `x_0` realizes every prefix of the canonical slope-1/L3
 mechanical word, but
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]'s
 Theorem C (tier 0, cited) excludes every positive integral orbit window
 with entering value `<= 2^B` from realizing the canonical prefix at each
 supercritical rung with `h' >= 8` and `B <= B_safe`, and `B_safe >= h' - 2`

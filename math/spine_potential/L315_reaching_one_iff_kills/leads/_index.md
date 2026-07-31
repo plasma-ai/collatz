@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-30T23:52:34Z
+updated: 2026-07-31T03:01:14Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -40,6 +40,22 @@ abc-radical, published p-adic two-log, GRH/Artin order, and
 effective S-unit counting remain live with named bridge
 obligations. The market is weaker-but-informative, never a
 Collatz reduction.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_information_ledger/_index|keyhole_information_ledger/]]: Tier-0 candidate correction of the keyhole ledger.  A positioned label
+determines only the numerator modulo D, so the all-threshold state
+stream can miss the tape window; the faithful hierarchy runs label,
+positioned residue, residue plus lift index, canonical numerator,
+coherent tape.  The twin criterion is stratum-dependent.  The
+finite-reading no-go holds at every rung: a diagonal construction puts
+a verified TIF*-class word in EVERY cylinder.  Tables executable beside.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/_index|keyhole_ladder_rigidity/]]: Tier-0 sharpening of the keyhole information ledger.  The residue family
+read by the keyhole surface at every rung of a ladder determines the
+2-adic seed exactly up to an additive integer translation from an
+explicitly computable interval of at most min_j ceil(2^{A_j}/D_j) values
+-- at most 7 on the pinned transport spine -- and the canonical lift
+index at ONE rung restores exact faithfulness.  Exhaustive fiber tables
+and a deep-ladder probe are executable beside the page.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/_index|tape_coordinate_spine/]]: Open lead (reformulation, direction EQUIVALENT): the charter conjecture with
 no orbit quantifier anywhere. Every shell of L315's kernel-certified

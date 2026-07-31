@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T04:40:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/doors/windowed_minimum_bound
@@ -171,7 +171,7 @@ thin-funding dichotomy recorded on the
 [[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]
 lead: band-narrow (width <= L3) countermodels are mechanical by L320(c)
 and are DEAD in the values form at every scale, intercept, and rung
-([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+([[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 superseding the earlier 2^24699 certified-rung frontier); band-wide
 countermodels buy entropy but pay the F-D graded altitude budget. The
 exact surviving obligation — the (RES) statement, with the
