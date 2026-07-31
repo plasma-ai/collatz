@@ -186,8 +186,43 @@ def main():
               + (", ".join(f"m={m} q={q} {'CONSISTENT' if okc else 'VIOLATED'}"
                            for m, q, okc in verdicts) or "no divisors in bound"))
 
-    (out / "prune_census.json").write_text(json.dumps(reports, indent=1))
-    print("\ndone; JSON written")
+    artifact = out / "prune_census.json"
+    artifact.write_text(json.dumps(reports, indent=1), encoding="utf-8")
+    readback = json.loads(artifact.read_text(encoding="utf-8"))
+    nontrivial = sum(
+        any(divisor["q"] > 1 for divisor in row["divisors"])
+        for row in readback
+    )
+    deep_c1 = {
+        "(3647, 2301)->(4701, 2966)": {(601, 3)},
+        "(6809, 4296)->(7863, 4961)": {(961, 6)},
+        "(13133, 8286)->(14187, 8951)": {(8719, 6)},
+        "(22619, 14271)->(23673, 14936)": {(43, 3), (5953, 3)},
+        "(25781, 16266)->(50508, 31867)": {(5167, 6)},
+        "(125743, 79335)->(176251, 111202)": {(42937, 3)},
+    }
+    indexed = {row["pair"]: row for row in readback}
+    deep_ok = all(
+        pair in indexed
+        and required.issubset(
+            {(entry["m"], entry["q"]) for entry in indexed[pair]["divisors"]}
+        )
+        for pair, required in deep_c1.items()
+    )
+    if len(readback) != 38 or nontrivial != 14 or not deep_ok:
+        print(
+            "FAIL read-back gate: "
+            f"rows={len(readback)} (expected 38), "
+            f"nontrivial={nontrivial} (expected 14), "
+            f"deep_C1={sum(pair in indexed for pair in deep_c1)}/6, "
+            f"witnesses_ok={deep_ok}"
+        )
+        sys.exit(1)
+    print(
+        "\nPASS read-back gate: 38 rows, 14 nontrivial rows, "
+        "and all six deep C1 witness rows"
+    )
+    print("done; JSON written and read back")
 
 if __name__ == "__main__":
     main()

@@ -2029,3 +2029,115 @@ token, certifying the surface is EMPTY (everything claim-bearing is
 committed; nothing uncommitted or untracked remains). Read together:
 the 5.20 audited state is `d5c8340d`'s tree, its evidence battery is
 59/59 green, and no claim-bearing byte moved uncommitted since.
+
+## 136.1 (REVIEW, 2026-07-31)
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), REVIEW seat.
+**Timestamp:** 2026-07-31T22:59:16Z. **Iteration:** 136.1.
+
+**Record stamps established first:** `tmp/attack/SUMMARY.md` line 1 = `136.1`;
+`tmp/converge/CONVERGENCE.md` line 1 = `136.1`, model stamp claude-opus-5
+matching the deployed `steps/04-CONVERGE.md` pin; `tmp/resolve/RESOLUTION.md`
+line 1 = `136.1`, model stamp claude-fable-5 matching the `steps/05-RESOLVE.md`
+pin. All three are audit subjects.
+
+**Central claim audited:** the seventh repair wave's post-state as staged for
+filing (attack `PROMOTION.patch` + RESOLVE's recommended `upgrade_full`) —
+every docket defect from the graded verify_cycle2 verdicts repaired on the
+two lead trees (A1 Π⁰₂ preamble authored as known-context syntactic placement;
+A2 exact 2M/2R/5C census exit-determining; A3/B6 dependency fences explicit;
+B1 the strengthened transport theorem rescoped to its sibling carrier with no
+content loss; B2 shift sentence and executable carrier agreeing at exactly
+10 turns/6 straights/96 cells/3637-bit deepest modulus; B3 PRUNE 38/14/six-deep
+read-back gate; B4 `main.py` aggregating both auxiliary legs; B5 BETA-CL label
+scoped to its printed loop bounds), the verify_cycle2 verdicts adopted on both
+leads with the two pinned surfaces kept separate — PLUS the upgrade's two new
+proved paragraphs: the closed-form transport shift proved outright
+(self-contained from unimodularity + the conductor congruence; discrete logs
+removed from sign/beta/phase transport at every rung) with a 702-cell
+aggregated corroboration leg, and the mode word = continued fraction of
+log₂ 3 in run lengths.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Grounds, all first-hand this step: (1) the transport-shift proof re-derived by
+my own algebra BEFORE reading the staged text — unimodularity forces
+gcd(A,K)=1, the turn relation A(S+c)=K(R+a) forces the single multiplier n
+with u = nv − r (straight: u = r + nv); D | 2^A−3^K with D odd and prime to 3
+gives 2^{jA} ≡ 3^{jK} (mod D); hence straight E(u) = 2^{R+nA} − 3^{S+nK} ≡
+2^{nA}E(r) and turn E(u) = 2^{nA−R} − 3^{nK−S} ≡ −2^a 3^{−S}E(r) — my rows
+match the staged face exactly, including the sign story (the leading minus in
+g cancels against x^{-1}'s minus at turns, survives at straights). (2) The A1
+Π⁰₂ paragraph walked by hand: C primitive recursive by parity cases, C^t p.r.
+by recursion on t, decidable matrix, ∀∃ = Π⁰₂ syntactic placement; the face
+asserts membership only, with hardness/completeness/independence explicitly
+disclaimed. (3) The mode-word theorem's (iii) walked at all four cases: equal
+adjacent directions make det(r_i, r_{i−1}) and det(r_i, u_{i+1}) opposite in
+sign (turn); mixed directions make u_{i+1} = r_{i−1} literally (straight);
+the CF run-length reading labeled classical, not claimed novel. (4) One
+computation re-run fresh by me with my own output path, judged on printed
+output: a pristine overlay built by me from `git archive HEAD` (27137c35)
+outside the repo, the patch applied at overlay root (digest re-verified
+9316bc59…), `upgrade_full` overlaid, the 21-file STAGE_UP manifest verified
+21/21 OK by my own shasum run — then the wave's acceptance battery
+(driver digest 5a41b6ff… re-verified) → `RESULT=PASS checks_passed=30
+failures=0`, 30 PASS lines counted, all six mutation controls firing (A2
+false-census, A2 duplicate-row, B2 11/6 page-scope, B2 false cell-count, B3
+deep-row deletion caught by the read-back gate, B4 missing-phase-leg caught
+by the aggregate entry point), each with its mutation-site-unique guard
+(`tmp/review/acceptance_136_1_run.log`). (5) Label honesty checked on the
+staged faces: "proved" paragraphs carry tier-0 author-recorded standing per
+house convention with their corroboration scopes stated ("nothing here is
+finite" honesty note; the deep sweep recorded as opt-in); the verify records
+state that repaired bytes inherit neither frozen verdict; no mint (L585/L586
+and L668–L682 untouched), no tier above 0, no door/chart/foreign-page edit
+(ATTACK's 71-check integrity audit + CONVERGE's greps + my acceptance re-run's
+fence checks concur).
+
+Chain provenance: ATTACK (pin gpt-5.6-sol; CONVERGE read the step row —
+empty metadata, pin + NOT VERIFIED per the standing attribution rule),
+CONVERGE (claude-opus-5, matches pin; 9/9 claim groups HELD; contributed the
+two proved paragraphs + the V6 git-apply-cwd hazard), RESOLVE (claude-fable-5,
+matches pin; settled A1=AUTHOR, B2=EXTEND, upgrade=FILE `upgrade_full`; closed
+the Edits-1-2 end-to-end gap on its own pristine overlay; findings F1
+battery-anchored print, F2 uncarried-figures trim). The acceptance battery has
+now run green under three seats plus this seat's fresh overlay run; the
+grading (both lots CONCUR refuted-as-stated at package level, cores
+refutation-failed) was executed at 136.1 PLAN from report bytes with two
+decisive findings independently confirmed against HEAD at that seat.
+
+**Fingerprint addendum (the entry's one addendum; computed at the 136.1
+COMMIT seat — the REVIEW and MANAGE sessions each ended at their step
+boundary while the 77-leg gate battery ran nohup-detached, the 5.18/5.20
+species; the battery survived both teardowns).** Battery disposition,
+honest: gates (ledger, wiki×3, ledger --check, reflint, display-gate) green,
+then KILLED-PARTIAL at this seat per the COMMIT compute-kill law — 37 of 77
+touched legs completed, every one exit-0 by fail-fast semantics (`set -e`
++ headers printed past each), **including BOTH of this iteration's filed
+legs** (`ladder_step_closure` log line 1181 with the 228+228 census ok;
+`barrier_unification` line 1927), which had already run green at the REVIEW
+seat from tracked homes and on two byte-verified overlays. The 40-leg
+remainder is prior-iteration foreign legs (green at the 5.20 cumulative
+59/59 sweep; untouched by this filing) — ran-list at
+`tmp/review/battery_136_1_ran.txt`, marker `tmp/review/battery_136_1.done`
+reads KILLED-PARTIAL, remainder = the touched-legs list minus the ran-list,
+next warm seat's re-run per the standing chunked-battery handoff. Deposit
+sweep executed (gitignored `evidence/output/` + `__pycache__` species);
+zero tracked-file drift (git status = exactly the filing); the 21-file
+STAGE_UP manifest re-verified 21/21 OK immediately before hashing — the
+battery moved no filed byte. Platform note on the record: this host has no
+`setsid`; `nohup bash -c '…' & disown` is the working detach.
+
+Token `24dadde09f892e6d68702a4cb43726ebf2a707a4`, from the worktree root,
+exact command as run (NODE_DIR = this node's dir):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)$NODE_DIR/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)$NODE_DIR/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+The mid-iteration commit has NOT yet landed at token time; the 136.1 COMMIT
+lands immediately after this addendum, so a post-commit re-run hashes an
+emptied surface (`e69de29b…`) by design — the commit hash recorded in the
+outbox line is the byte-exact handle for the audited state.

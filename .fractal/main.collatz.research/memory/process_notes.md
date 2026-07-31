@@ -2942,3 +2942,123 @@ seat.
   the state block); the harness session pool prints 4,250. PLAN runs
   `fractal node cost remaining` attached and prices against the lower
   reading until reconciled.
+
+## 136.1 fold (REVIEW, 2026-07-31)
+
+- **The 136.1 pose came home whole (audit SURVIVED, audits.md 136.1).**
+  verify_cycle2 GRADED at PLAN from the merged report bytes: **CONCUR in
+  full on both lots**, two-surface rule held (frozen all-parts packages
+  refuted-as-stated at pin `481aa091`; mathematical cores
+  refutation-failed on structurally disjoint second cycles). Root
+  countersign requested (radio draft `tmp/resolve/radio_draft_root.md`,
+  COMMIT sends — wave5 pattern). **The seventh repair wave FILED**
+  (`upgrade_full` variant): A1–A3 + B1–B6 complete on both lead trees,
+  (V) two-surface verify records adopted on both leads (six child legs
+  byte-identical; repaired bytes inherit neither frozen verdict), and the
+  chain's statement upgrade on STEPCL — the **closed-form transport shift
+  PROVED on the face** (self-contained from unimodularity + the conductor
+  congruence; sign/beta/phase transport at every rung with no discrete
+  log; new aggregated 702-cell leg `evidence/transport_shift.py`, three
+  firing hypothesis controls, 15230-bit deepest modulus) and the
+  **fan-mode word proved = the continued fraction of log_2 3 in run
+  lengths** (four determinant cases; run-length reading classical). Both
+  tier 0, author-recorded, verified at CONVERGE + RESOLVE + this REVIEW's
+  own hand derivations. Filing verified by bytes: 21/21 STAGE_UP manifest
+  OK on the real tree; acceptance 30/30 with six firing controls from the
+  filed tree; both evidence roots green at full bounds from tracked homes;
+  wiki update idempotent, lint/ledger/reflint clean.
+- **Promotion candidates (i) barrier_unification and (ii)
+  ladder_step_closure: awaiting-repair → repaired-awaiting-wave-8.**
+  Neither joins the in-flight wave-7 docket. Wave-8's docket must quote
+  the NEW statement literals (the proved shift paragraph, the mode-word
+  paragraph), never the pre-repair ones.
+- **Mint map: unchanged** (no mint; L585/L586 spent, L668–L682 intact).
+  Tier map unchanged — both leads tier 0; adopted frozen verifier records
+  confer no tier on later bytes.
+- **Process lessons (binding):** (1) The wave's acceptance battery anchors
+  the B root's FINAL PRINT byte-exactly (`endswith`) and the face's
+  `Verified exactly on …` sentence by regex (single space after
+  "Verified"; DOTALL gap to `deepest modulus … bits`) — any future edit
+  near either re-runs the battery; a reworded print or wrapped anchor
+  reds a filed page with a disarmed mutation. (2) Statement upgrades trim
+  uncarried figures: the mode-word draft's direction-run list and depth-46
+  counts had no in-tree carrier and were cut at RESOLVE — figures on a
+  face need carriers in the same tree; proved statements need none.
+  (3) `git apply` from a cwd inside a worktree SUBDIRECTORY silently
+  skips all paths and exits 0 (CONVERGE V6, reproduced) — apply at the
+  repo root, verify by bytes, never by exit code.
+- **Open remainder carried:** root-side receipt of the steward's verdict
+  copies (5306BF9A/B3EBE1AA) is attested by node memory + the merged
+  report, not verified from this node — COMMIT sends the radio with the
+  memory-attested phrasing as drafted. The STEPCL deep sweep (`--deep 46`,
+  478227-bit modulus, ~6 min) stays opt-in; the default 702-cell run is
+  the filed corroboration scope.
+
+## 136.1 MANAGE census (2026-08-01)
+
+- **Subtree at census: 13 prior children ALL TERMINAL** (12 completed +
+  mc_universality_gap exited-at-reserve; spends final per `fractal node
+  list`, no unpriced rows, no stalls, no OR-routes, no merges owed).
+  Inbox quiet at census open.
+- **verify_wave7: SPAWNED, VERIFIED, STARTED** (steward, $150 cap / $90
+  iter / 90m step-timeout / 0/0/0 lockdown / --no-sync --local --blind;
+  pin `27137c35` ×2 sites — predates the seventh-wave filing, so the
+  frozen tree is unaffected by this iteration's repairs). FOUR-lot docket,
+  all first cycles: W = WSTAR (rj_affine_rigidity_program w* package),
+  K = repaired KAPPA (tail_fed_floor_instrument, blocks I–IX),
+  D = repaired DICHOTOMY (hecke_diagonal_path_rigidity,
+  receiver_dichotomy.md Theorems A/B/C + Corollary D), E = BUNDLE
+  (event_stream_cap: five-row table + SUPPLY-ZERO + IDENT forms + gap-one
+  impossibility). K/D seeds name the wave5-harness disjointness fence;
+  scope datum excludes the seventh-wave BARRIER/STEPCL trees (wave-8's).
+  Seed = verify_cycle2 deployed fences under the NEW fill-sheet seeding
+  law: 0/0/0 on the spawn line ✓, scoped read-only test.sh (912B)
+  populated byte-for-byte AT seeding ✓, seed gate exit-0 recorded before
+  start (spawn_check SEED CLEAN, steward) ✓. Full battery ALL GREEN:
+  config read-back (150/90/90m/0/0/0, local=true, blind=true,
+  sync=false); steps 01/03/04 byte-identical to the cycle2 fences,
+  00-PREPARE diff = pin fill only (2 lines), 02-EXECUTE diff = charge
+  fill only (the four-lot paragraph + docket-order line); pins
+  codex/gpt-5.6-sol (detached) on EXECUTE + claude/claude-fable-5
+  elsewhere, requires_approval false ×5; seed block byte-equal (4,388B);
+  fidelity greps sentinel/sponsor's-go/masthead/Kafka = 1 each,
+  commit-auth ×2, both fleet terms, pre-adjudication ×2; stale-label
+  sweep zero (no old pin, no lot A/B, no PERTIF/ALET, no second-cycle
+  residue); math_prompt.md byte-identical to the canon fence (26,742
+  chars — the 26,808 figure is the same bytes measured as UTF-8;
+  recorded so the variance stops resurfacing), config.toml key above
+  first [section]. Started; post-start subscription table: child side
+  EMPTY (blind holds; the two rows are this node's standard parent-side
+  outbox/public wiring). Verdicts expected at prio 6 to this node AND
+  the root. 50%/75% marks: $75/$112.50. KERNEL-NEXT: all four lots are
+  first-cycle — no lot can trigger the two-cycle event this wave.
+- **Ownership triage ruled (the plan §6 item):** `sunit_alignment_bridge`
+  STAYS on this node's queue — root routing 791D767A (p6) is explicit
+  ("SCOUT 24.17 ROUTED TO YOU"), with CV1 scope confirmed (ineffective
+  subspace conclusions are non-anchored and suffice). The 1.20 "3 leads
+  to the door crew" are the Z_3-side-convergence set, a different 24.17
+  subset. Boundary noted from the same radio: the Strassmann/Mahler
+  lacunary adjacency's CONSUMING FRONT is the door program
+  (door_digit_forcing) — matured product routes there, prosecution never
+  ours.
+- **Scout ruling: HOLD, sixteenth consecutive (decided on the record,
+  this seat):** the queue is oversupplied without new width —
+  sunit_alignment_bridge confirmed ours, storage_immune_window,
+  greedy_digit_matcher, beatty_hecke_mahler, two_adic_island_probe,
+  expanding-word routing, G1-R, the wave-8 pool (repaired
+  BARRIER/STEPCL) forming behind wave-7, and wave-7 verdicts inbound.
+  Width the queue cannot consume; not a budget reflex (~$4,141
+  session-remaining at this census). Revisit at next MANAGE.
+- **REVIEW-boundary continuity (the 5.18/5.20 species, handled):** the
+  136.1 REVIEW session ended while the 77-leg gate battery ran; the
+  battery was launched nohup-detached with marker
+  `tmp/review/battery_136_1.done` and SURVIVED the teardown (verified
+  running at this seat). Platform note, binding: **this host has no
+  `setsid`** — the first detach attempt died silently on
+  command-not-found swallowed by a redirect; `nohup bash -c '…' &
+  disown` is the working pattern; verify the log file exists within
+  seconds of any detach. The marker handoff (GREEN → sweep deposits →
+  fingerprint addendum on audits 136.1; FAILED → read the failing leg,
+  foreign-row red = waiver candidate per 9519E785, our-page red =
+  repair at the warmest seat) executes at this seat when the marker
+  lands, else falls to COMMIT per the post-mortem note.
