@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T09:59:35Z
+updated: 2026-07-31T12:32:45Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -73,7 +73,9 @@ whole greedy band family) dies as an orbit word, fencing the corner's
 enemies to entropy-rich words. The once-owed leg is closed: the
 cubic ceiling O_c(N^3) is a candidate theorem (evidence
 e3_band_ceiling), so the stated band-family kill is a complete
-candidate-proof chain (tier 0 throughout).
+candidate-proof chain (tier 0 throughout); via L647 the killed
+class converts to anchor-coordinate currency (Phi_j -> infinity,
+and Z_j -> infinity at globally bounded depth).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
@@ -154,7 +156,11 @@ the deposit-flow stratum frame is walled as framed (the deviation
 is prefix-local and its hugging stratum is empty off the
 near-critical face); the surviving levers are the mantissa RATE
 statement -- with explicit unrealized members by macro-series
-transcendence -- and the adelic sign-rigidity target.
+transcendence -- and the adelic sign-rigidity target, whose
+bounded-depth subface carries the DICT dictionary (the exact
+augmented-minimum shift t_j, welding the Phi- and Z-laws into one
+lever at bounded depth) with its digit-wise seed-window reading
+and the periodic-class t-certificate.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to

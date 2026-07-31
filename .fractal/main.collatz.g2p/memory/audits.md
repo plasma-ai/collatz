@@ -1107,3 +1107,130 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 4.14
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: Fri Jul 31 12:04:15 UTC 2026
+
+Central claim audited: **the anchor-coordinate rate composition at
+candidate proof — (DICT, D1–D5) the exact dictionary between the pincer's
+(U+) coordinate and L647's anchor coordinate: n⁺_j = n_j + t_j·2^{N_j}
+with t_j ≡ −(x_j^min+1)·3^{−D_j} (mod 2^{d_{j+1}}), 0 ≤ t_j < 2^{d_{j+1}},
+hence 2^{d_{j+1}}Z_j = Φ_j + t_j·2^{N_j} + 2^{−ρ_j}, minima coinciding iff
+x_j^min ≡ −1 (mod 2^{d_{j+1}}) (unconditional equality FALSE, exact witness
+15 vs 207 = 15 + 3·64), and at globally bounded depth Φ_j → ∞ ⟺ Z_j → ∞ —
+so lane B's item-5 obligation is NOT an independent lever at bounded depth;
+(RATE-ON-KILLED) on every corner word with eventually log-bounded ρ and
+subexponential complexity, Φ_j → ∞, exact corner intersection c > 1;
+(RESIDUAL) the open enemy class named in one sentence with the CA/CB
+separator family placed on the superlogarithmic side regardless of
+individual complexity (drifts log2(729/512), log2(2187/1024) exact);
+(STRETCH) the collision mechanism obstruction — its pigeonhole consumes
+low complexity as its resource, so it prices no Φ-rate on entropy-rich
+words — TOGETHER WITH the chain's companion products: CONVERGE's
+seed-window dictionary (N1: t_j is exactly the 2-adic seed's digits in the
+odd-run window [N_j, N_j+d_{j+1}); the parity-support reading), the Z
+blind-spot closed form (N2), the NT density bound 1 − 1/log₂3 on gap
+positions (N3), N4/N5 (the digital route cannot reach the bulk alone),
+the N6 lead (on every NT block word t_j ≠ 0 i.o. — anti-clustered in
+~6.1M prefixes, N8), and RESOLVE's Theorem P (the periodic t-criterion
+trichotomy INT/COVERED/DIGIT with Lemma P0's seed law ξ = c_P/(2^N−3^D);
+all 15,812 periodic NT block words at N ≤ 18 certified t_j ≠ 0 i.o.,
+0 NONE, 0 SKIP; N9's three undecided words decided COVERED).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I walked the load-bearing algebra myself — D1's
+reduction mod 2^{N_j} (the +M_j term dies, q_j odd keeps one class), D2's
+rearrangement q_j n⁺ + c_j + M_j = M_j(x^min + q_j t + 1) making the
+augmented divisibility exactly 2^d | x^min + q_j t + 1, and the flagship
+exemplar by hand (17n+1 ≡ 0 mod 64 → n_min = 15, orbit
+15→23→35→53→80→40→20 confirming the endpoint; 81n+129 ≡ 0 mod 256 →
+n⁺ = 207; t = 3 = −21·1 mod 4; D3 as one exact Fraction identity
+5632/27 = 16896/81). (ii) Fresh computation, this session, my own
+implementation written from the statements alone
+(`tmp/review_scratch_4_14/review_audit.py`, no code shared with any
+upstream driver): DICT (D1)–(D5) + orbit realization + N1's digit-window
+reading at every proper prefix of three 12-code separator words (all-CA,
+all-CB, Thue–Morse), a 24-block c=2 greedy band word, and 128 exhaustive
+3-block words including non-NT (the identity is word-generic); three
+mutation teeth (omit +M, sign-flip D2, drop the 2^{−ρ} term) all rejected
+on inhabited cases; the Theorem P instance on (CA)^∞ end-to-end — c_P =
+905, seed −905/217, ord_{217}(2) = 15, g = 3, window coverage of Z/3,
+Lemma P0's ladder link n_min(j) ≡ ξ (mod 2^{N_j}) at five depths, 61/61
+nonzero shifts, tail t-period exactly 10 matching a rotation of
+[3,3,10,3,10,2,9,2,7,1] — printed `failures=0`, `REVIEW-AUDIT PASS`,
+exit 0, judged from my own output. (iii) I spot-checked RESOLUTION.md's
+map: its A1 adjudication re-verified against the live pincer page this
+session (grep confirms line ~436 is the only minima-equality prose and it
+is realizer-conditioned — CONVERGE right, ATTACK's replace-instruction
+targetless); its E3 replication (probe-record bound 4 attained) and the
+2,372,088-check count are consistent with my own independent sweep's
+shape.
+
+Chain integrity: all three records carry the current `4.14` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's attribution: CONVERGE read the
+activity row (empty metadata, no model_drop event — contrast 4.13's
+recorded drop) and concluded the pinned codex/gpt-5.6-sol seat served;
+adopted. No record failures this iteration — the chain is clean end to
+end (intakes archived predecessors properly; containment honoured by
+both verification seats; zero surviving disagreements beyond the
+adjudicated A1 and RESOLVE's cosmetic N9 units erratum, both booked).
+
+Scope notes: the pose's MINIMUM, TARGET, and STRETCH are all met at their
+stated rungs (STRETCH as the obstruction branch, dual-labelled per
+CONVERGE). The strategic content is NEGATIVE in the useful direction:
+DICT-RATE removes an apparent degree of freedom (lane B's bounded-depth
+obligation collapses into L647's Φ-law — do not fund it as a separate
+attack), and N5/N7 close two upgrade routes with exact obstructions. The
+genuinely new forward object is the N6 lead (t_j ≠ 0 i.o. on NT words —
+would give the kill at EVERY depth via N1) with Theorem P deciding its
+periodic class whole and naming the refutation shape (DIGIT-class, all
+eventual 1-digits off the window classes mod g); the automatic-sequence
+frontier is named as leaf-sized spawn material. Honest boundaries carried
+in every draft: plus-lane only (twin break exhibited: the 3x−1 cycle
+5→7→10 realizes NT + convergent ledger with bank < 1), the L34 ghost has
+no MASTER cylinder hence no seed and no t_j, and NOTHING touches
+L260/L261's aperiodic bulk — the separator family itself survives the
+whole composition untouched (V3's placement is negative and says so).
+No breakthrough flag claimed by any seat and none warranted. All product
+tier 0 except cited tier-1/2 rows; no mint (L648–L667 untouched); the
+composed inputs' verify debts stand exactly as filed (L647 = docket #7
+lot 4; the band-kill chain's staged debt).
+
+**Fingerprint addendum.** Audited-state token:
+`c805f44674ec7a6c9ef69e52896de76f6644437c`, computed after all 4.14
+claim-bearing writes with the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Circumstance, recorded honestly (the 4.8 precedent): the REVIEW
+session ended after the verdict, the filings, the label corrections,
+the memory fold, and both post-mortems, but before its test-battery
+background run completed — the run died with the session (twice: at
+REVIEW's end and again at MANAGE's), so this token was computed at
+COMMIT, before the iteration commit, by the same seat lineage. The
+token therefore certifies the state COMMIT commits. Claim-bearing
+writes after REVIEW's verdict, enumerated: REVIEW's own movement-two
+writes (the three filing packages' pages + evidence leg, the ESS
+anchor ruling, the L686 adoption row, the pool6 repairs incl. the
+stabilization_bridge echo, the G3 retype + doors index + board item
+9, the stale twin-audit-flag retirement, the new e4 output index
+desc), and MANAGE's two door-page corrections on
+`doors/mod2_parity_program/_index.md` (the M1-refuted inevitability
+gloss removed from bar clause 1 and the bricks list — the pool6
+verdict's consequence, applied before commissioning the GAP crews
+against that bar). Test-battery state at token time: every completed
+leg green in both partial runs (evidence legs and grids, 90+ checks
+visible, zero failures); ledger/wiki/reflint/lint gates all clean;
+the full battery's green is owed at any finish gate and was not
+consumed by any verdict this iteration.
