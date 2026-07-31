@@ -123,6 +123,36 @@ reopens only under its stated condition.**
   (ii) — every candidate found is averaged, wrong-completion, or
   bounded-complexity.
 
+- **The Tate-curve reading of the one-sidedness wall (quarry entry;
+  stronger-but-informative; bridge unpriced — two open problems per
+  the reformulation contract)**: the corridor modulus in the
+  2-adically small direction is `q′ = 2^M/3^A` — an honest Tate-curve
+  parameter over Q₂, and BDGP's p-adic Mahler–Manin theorem
+  (Invent. Math. 124 (1996) 1–9; the p-adic case is recorded in
+  Gramain, JTNB 11 (1999), p. 74) pins `j(q′)` transcendental at it —
+  unconditional, variable-modulus, at the corridor's own modulus. The
+  telescope value is the FUTURE half of the Tate theta; the entire
+  distance between the corridor and the printed 2-adic
+  elliptic/modular shelf (Bertrand's p-adic Schneider line; BDGP) is
+  the one-sided/two-sided defect — the tape's missing past, which is
+  the +1's arrow of time (erase the +1 and the telescope constant and
+  Mersenne weights vanish). A printed or provable identity
+  controlling the completion defect would move collapse values onto
+  the curve where that shelf operates; nothing in print does, and the
+  false/mock-theta completion technology (p-adic mock-modular
+  coupling) has produced zero Diophantine output at interior points.
+- **The sector-quadratic identity crossing (census entry)**:
+  Hickerson–Mortenson (Proc. LMS 109 (2014)) is the one printed
+  identity family rewriting genuinely non-quasi-affine exponent words
+  (sector-restricted binary quadratic form value streams on one
+  modulus ray) — into Appell–Lerch sums plus theta. The bridge dies
+  at the value layer at every place (mock/false theta interior
+  values: no irrationality theory anywhere; the Lambert grammar it
+  lands in is poorer than theta even at integer q). Standing side
+  question, open: does any DIV*∧H1 word match the sector class? (A
+  bounded search over 55 normalized forms × 256 small schedules found
+  zero matches — scope far too weak to close it.)
+
 ## What would sharpen it
 
 Any print meeting the Furstenberg reopening condition verbatim; a

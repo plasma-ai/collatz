@@ -124,6 +124,32 @@ heights, integer-q with place and band, S-unit streams, ladder-only
 windows, geometric exponents, unit weights at the archimedean
 place) — priced as genuinely new mathematics, never assumed.
 
+**The bit, answered at derivation-audit level: YES — δ(p) = 1 is
+structural at finite places** for the whole integer-form endgame
+family. Grounds, each checkable in the cached primaries: (a) at a
+finite place the floor comes from the product formula, which charges
+the target row's archimedean height `max(|A₀|, H)` exactly once — the
+archimedean fight's `|nonzero integer| ≥ 1` floor is the only free
+one; (b) Rochev's own printed finite-place endgame (arXiv:1102.2014,
+proof of Thm 1) carries the `(H_w(L)·H(A))^{−1}` factor verbatim;
+(c) the p-adic Dirichlet floor is `H^{−(m+1)}` against `H^{−m}`
+archimedean. Consequently μ = 1 + θ at finite places; at the corridor
+flagship μ ∈ (5.7143, 5.7144) — the mirror of the certified θ
+enclosure above — the 0.825K ceiling stands, and the docket-B door
+closes confirmatory; the sharpening branch (δ₂ ≤ 0.7879K + O(1))
+would need an endgame that never pays the A-row's archimedean height,
+against the product formula. Scope: a derivation-audit verdict on the
+method family (VW 1991's Stihl–Padé proof is one member), not a
+page-image of the Satz — the one-fetch confirmation target stays
+SV 2007. Companion mechanism law, machine-checked at the flagship
+modulus (exact 2-adic Hankel valuations `3n²(n+1)/2`; ultrametric
+dividend cashing `|Φ_l(q)|₂ = |q|₂^{φ(l)}`): for two-place-big
+rational q the transposed 2-adic window and exponent are the exact
+γ → 1−γ mirror of the printed archimedean ones — verified
+term-by-term on the 1006.5413 M-window, the VW Γ(ℓ,0) lane identity,
+and the KRVZ A/B/C ledger; a mechanism-family statement, never a
+general principle.
+
 ## Conditionality and fences
 
 Conditional on the published VW proofs exactly as the ramp lead's

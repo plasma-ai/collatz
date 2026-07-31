@@ -55,3 +55,17 @@ python3 math/g2_divergence/L419_coset_minimum_reduction/routes/transport_window_
 Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
+
+## Wave 5 / FIFTH frozen verdict
+
+At frozen commit `078a0492eb6911dc3263b4f392ff34aa1f0e526e`, the independent
+candidate verdict was **refutation-failed**. Backwards generation of each
+global 3-smooth witness reproduced the repaired denominator/binder surfaces
+without sharing the author's per-offset enumeration order.
+
+```sh
+python3 math/g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/evidence/verify/wave5_lot_c_disjoint.py \
+  --artifact-root "$ARTIFACT_ROOT" --output /tmp/wave5_lot_c.json
+```
+
+This records a candidate frozen-pin verdict and makes no tier promotion.

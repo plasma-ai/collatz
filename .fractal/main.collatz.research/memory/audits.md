@@ -1822,3 +1822,126 @@ export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 5.19 — rj_affine maturation + sixth repair wave
+
+**Model stamp:** Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached
+thread. **Timestamp:** Fri Jul 31 15:06:33 UTC 2026. **Iteration:** 5.19.
+
+**Records:** all three stamped `5.19` and accepted — ATTACK (codex pin,
+in-body preflight), CONVERGENCE (claude-opus-5, matches 04-CONVERGE pin),
+RESOLUTION (claude-fable-5, matches 05-RESOLVE pin). Full audit subject.
+
+**Central claim audited:** the w* guarded-corridor construction and its
+corollary (CONVERGE §7.3, RESOLVE-integrated onto the staged
+`rj_affine_rigidity_program` lead): an explicit word
+w* = Π_j 1^{D_j} 0 u_j 0 (D_1=1, D_{j+1}=2q_j+2j+2, u_j the
+every-word-infinitely-often enumeration) whose realizer ξ* = Q^{-1}(w*)
+satisfies positional H1 (L577(E) tending form) while entering every nonempty
+finite-level 2-adic cylinder infinitely often — hence NO nonempty event
+decided at any finite 2-adic level satisfies "hits E i.o. ⟹ ¬H1" on the
+positional/2-adic universe. This is the load-bearing surface: the O-NEW
+kill, the dead-as-posed verdict on the lead, and the breakthrough flag all
+rest on it.
+
+**Refutation attempt (this seat's own):** all four claims re-derived by
+hand against the LIVE L577 row — Claim 1's display re-derived
+(B_{r_{j+1}} − B_k ≥ 3D_{j+1} − 5q_j − 4 = q_j + 6j + 2 > 0, using
+a_k ≤ q_j and r_{j+1} − k ≤ q_j + 2); Claim 2's pinch re-derived
+(pd(k) at depth a in guard j forces 5a ≥ 3D_{j+1} − 2q_j − 4 = 4q_j+6j+2);
+Claim 3's assembly checked (blocks tile from the position-0 anchor, so the
+initial-segment fence is trivially met; (6J+2)/5 > V picks the horizon);
+Claim 4's enumeration counted (Σ_{m=1..6}(2^{m+1}−2) = 240 = the harness's
+words). Transport walked independently: L577(A) is pure word combinatorics
+(B decreases by exactly 5 per step inside a 1-run, equals −2j at zeros, so
+the future max is attained at anchors); the run law is a Z_2 identity;
+L260(T1) (tier 2) carries words↔residues; w* is not eventually all-ones so
+every depth is finite. Corollary logic checked: a nonempty finite-level
+event contains a word class u; Claim 4 puts u at infinitely many positions;
+each such position is an orbit hit of E; H1 holds by Claims 1–3. NO BREAK
+FOUND. Scope honesty verified on the staged face: ξ* is NOT shown to be a
+positive integer; the integer-restricted O-NEW variant is correctly left
+open (unrefutable without disproving L527 itself — vacuous truth); the
+CONVERGE DOWNGRADE (the "proves … must consume nonlocal coherence" sentence
+→ theorem/prose-judgment split) is applied on the filed bytes.
+
+**Fresh computation (this seat, printed output):**
+`guarded_corridor_check.py` run from the STAGED package bytes at passes=6
+into `tmp/review/rerun519/`: printed `CHECKS=11 FAILURES=0`, CLAIM1
+violations=0, CLAIM2 violations=0, CLAIM3 True with minima matching the
+record, CLAIM4 `p(K)=2^K for K=1..6: OK` with the out-of-horizon K=7
+reported as scope (128/128 present, not counted), short-guard mutation
+FIRES 235/238. Matches CONVERGE §7.5/§7.8 and RESOLVE §3 line for line.
+The decorative-line defect CONVERGE found in its own first harness is gone
+from the staged copy.
+
+**Secondary surfaces spot-checked on staged bytes:** D1 iff scoped to
+3 ∉ S with the two-failure-modes summary (collapse when 3 ∈ S, escape when
+3 ∉ S); D2 "Receiver obstruction, not a refutation of the implication"
+with the inhabitation sentence; D3's non-uniform display
+k ≤ [log₂n + log₂(1+(A(n)/3)e^{A(n)/3}) + 1]/(1−½log₂3) with A(n)
+pointwise-finite by L683 and no uniformity claim; the lead face carries
+the five-part record, dead-as-posed status, AIR+ four-bridge price, and
+reopening condition. C3's countermodel algebra walked at RESOLVE and
+re-checked here at the summary level (Bernoulli-p pullback: T_+-invariant,
+ergodic, h = H(p) > 0, odd-mass ≠ 1/2 ⟹ non-Haar, satisfies the split
+balance — the naive rigidity statement is false as stated).
+
+**Verdict: SURVIVED** — not refuted by this pass. Rungs as claimed and
+verified honest: everything tier 0; the w* theorem + corollary carry
+"candidate proof awaiting independent adversarial audit" on their face;
+C2 computational evidence; C3 disproof-by-countermodel with exact finite
+shadow; C5's 12 repair parts verified by the acceptance driver (9/9,
+A1 mutation firing) at three seats including a retargeted run on the FINAL
+package. Known honest limits carried: the w* DIV* bonus is computational
+evidence + sketch only (corridor P ≥ 1 band fails on opening blocks as
+written — recorded as open increment, not folded into the theorem); N5b
+literal-vs-literal residual named for a future wave; ATTACK attribution
+pin gpt-5.6-sol + NOT VERIFIED (standing gap).
+
+**Fingerprint addendum (the entry's one addendum; computed at this REVIEW
+after all filings, corrections, folds, and the post-mortem — battery held
+in-turn per the 5.18 structural note).** Filing: the RESOLVE package applied
+by cp, 27/27 manifest digests OK, live-tree cmp 0 mismatches; wiki update
+regenerated exactly the predicted rows; lot-B verdict collision
+disambiguated on the filed bytes (tape_weld verify `_index.md` + README —
+two verdicts, two pinned surfaces); `wave5_` verifier naming KEPT (recorded
+decision). Gates: ledger, wiki update/lint ×3 roots, ledger --check,
+reflint ALL GREEN; `tools display-gate` red on exactly TWO FOREIGN rows —
+`corridor_family_dimension/_index.md:351` (`61/48 = 1.2708`, round-down
+without marker) and `:355` (`1/35 = 0.0286`, round-up) — g1's pen,
+byte-identical at pre-filing HEAD, arrived in the 5.19 parent merge; SCOPED
+WAIVER per the 5.16/9519E785 precedent, root radioed (15B23016), not
+edited. Touched-legs battery (47 legs vs merge-base, full mode, printed
+output read): ALL GREEN — first sweep 8 legs green then aborted at L583;
+L583 re-run standalone EXIT 0 (all four sub-legs; the initial failure was
+machine contention — a sibling node ran the identical heavy leg
+concurrently, both processes observed); remaining 38 legs EXIT 0
+(`tmp/review/legs_5_19.log`, `l583_full.log`, `legs_rest_5_19.log`).
+Aggregates from tracked homes at this seat: rj_affine
+`RJ_AFFINE_ALL_EVIDENCE_LEGS_PASSED`, KAPPA nine checkers green (18/0),
+DICHOTOMY 7222/0 five mutations caught; acceptance driver retargeted at
+the LIVE tree: `CHECKS 9 FAILURES 0`, A1 mutation fires. Post-battery
+sweep per the structural rule: two tschakaloff probe JSONs restored to
+HEAD bytes (`elapsed_seconds`-only drift, verified), two runtime deposit
+dirs removed (the wave leg's `wave_minima_probe_output/` AGAIN and the
+hecke leg's `probe_output/` AGAIN — regenerate-on-demand), pycache swept;
+`wiki update` then idempotent, lint 0 issues.
+
+Token `d75def88e0d0da6bd089b524d83951b531c22f4c`, from the worktree root,
+exact command as run:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research && cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.research/.fractal/main.collatz.research/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Token computed IMMEDIATELY BEFORE the mid-iteration filing commit
+`481aa091` (the whole math/ surface; MANAGE pins the second-cycle steward
+HERE). Post-commit residual token, same command re-run after the commit:
+`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty surface — everything
+claim-bearing is committed). COMMIT verifies against the RESIDUAL token;
+the only post-token writes are this addendum and the memory folds, both
+inside the hash's exclusions (verified by re-running the command).

@@ -77,3 +77,42 @@ demand-law cluster a REPAIR queue before it is a re-verify queue.
   waits on it), PSILOCK/THMQ/THMACD repairs per #8's quoted shapes —
   all owed at 3.14 REVIEW after MANAGE 3.13 grades; the frozen homes
   un-freeze at that grading.
+
+## Graded (MANAGE 3.16)
+
+**ACCEPTED whole — all six verdicts adopted** (REPORT.md on the
+steward's branch, read at this seat; steward completed at $63.67/$150):
+L600UNLOCK, LIFTBIT, SURPLUS, THETA (root-trigger row), BANDFLOOR, and
+spare L610 all **refuted-as-stated**. Pattern: the MATHEMATICS survived
+in every adjudicated row (L600's theorem package; LIFTBIT laws (A)-(E) plus
+fences; SURPLUS's demand law with its realized-orbit admission;
+THETA's R1(a)/(b)/(c)/R2 core, import-conditional with the exact 1989
+SATZ pinned) — the refutations land on AUDIT SURFACES: non-gating
+evidence (L600), false exact-arithmetic scope lines (LIFTBIT, SURPLUS,
+THETA), an aggregator accepting an explicit failure (SURPLUS), a
+finite observation labeled an infinite supremum (SURPLUS), L614
+consumed below dependency standing (LIFTBIT, SURPLUS), a
+no-failing-input E2 leg + unsupported novelty consequence (THETA), and
+two commissioned paths ABSENT at the pin (BANDFLOOR, L610 — an
+artifact-level verdict and a COMMISSIONING DEFECT of this front's
+docket authoring: the paths were never checked against the pin; owner
+of record: this node, MANAGE 3.16).
+
+**Consequences executed/routed:**
+
+- The five row-home FREEZE is LIFTED (grading done).
+- Repairs = 3.17 REVIEW queue, exact shapes per the report: L600
+  evidence gating (main.py consumes extended_post_tape2.py results as
+  gating assertions); LIFTBIT scope line + L614 standing (demote to
+  informs or price L614 verify); SURPLUS aggregator + scope + supremum
+  label + L614 standing; THETA evidence scope line + corridor-sample
+  count + E2 leg + novelty consequence (the novelty half already fell
+  corpus-side with the 3.16 Rochev finding; the lead's audit surface
+  still repairs). NO re-verification before repairs land; re-cycle
+  rows ride docket #11.
+- BANDFLOOR re-commissions at a pin that contains the page (locate the
+  actual band_return_seed_floors home first); L610 spare likewise.
+- The four handed-up spares (sub_kappa quantifier audit; M-plus/N
+  promotion lot; undercut_clearance_dictionary transcription lot; L614
+  surface re-check) ride verify_reach_wave's spare list (docket #10).
+- Steward retired (completed); branch merges at 3.17 PREPARE.

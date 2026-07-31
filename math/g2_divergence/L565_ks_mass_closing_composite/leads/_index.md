@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-31T08:33:57Z
+updated: 2026-07-31T16:08:17Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/leads
@@ -24,6 +24,16 @@ sub-duplication-rate statements for the inverse branching; the
 published engine of this shape is the Krasikov-Lagarias
 difference-inequality method. Tier-0 lead material, not probed;
 adoption reads the sharpened copy on L416's ladder.
+
+[[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict/]]: Lead (verdict-shaped): the Lemma-ST statement import fails as posed —
+no reachable statement exists in-repo, in git history, or in the
+published literature (Terras 1976 read whole at source; the
+distinctive-string hunt logged), so the source-registry fork cannot
+be settled by lookup and the door's fallback financing is
+load-bearing. The displayed constant family decodes exactly into
+Terras's admissible-word count, defining g*(j) in-tree as the census
+capacity crossing — converting the import act into a mintable,
+census-testable ST candidate.
 
 [[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence/]]: Open lead: Lemma ST has no statement anywhere in the corpus —
 L536(vi) is a one-sentence charge quote whose own fences decline

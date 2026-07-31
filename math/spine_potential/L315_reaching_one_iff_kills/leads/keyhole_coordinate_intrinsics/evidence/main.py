@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """CONVERGE's own new results, beyond the inherited attack.
 
-N1  Single-rung optimum.  The rung (A,0) -- admissible under the rigidity
-    lead's own stated definition (A_j strictly increasing, 1 < D_j < 2^{A_j},
-    D_j = |2^{A_j} - 3^{K_j}|) -- has, BY ITSELF, fibers = singletons plus the
-    universal pair {0,1}.  Closed form: r_{A,0}(R) = 0 for R in {0,1} and
-    2^A - R otherwise.  No anchor rung, no cofinal family, no chaining.
+N1  Single-rung optimum.  The rung (A,0) -- satisfying the RAW WINDOW
+    constraints (A_j strictly increasing, 1 < D_j < 2^{A_j},
+    D_j = |2^{A_j} - 3^{K_j}|) but NOT admissible under the rung definition
+    of record, which carries K_j >= 1 -- has, BY ITSELF, fibers = singletons
+    plus the universal pair {0,1}.  Closed form: r_{A,0}(R) = 0 for R in
+    {0,1} and 2^A - R otherwise.  A bookkeeping exhibit outside the
+    admissible class; no anchor rung, no cofinal family, no chaining.
 
 N2  Intrinsic compatibility.  The set K_T of valid tight coordinates is cut
     out of the raw product of residue rings by conditions each involving at
@@ -47,11 +49,19 @@ def r_of(z: int, A: int, K: int) -> int:
 # ------------------------------------------------------------------ N1
 
 def n1_single_rung_optimum() -> None:
-    # admissibility exactly as the rigidity lead states it
+    # raw window constraints only; official admissibility carries K >= 1
     adm = all(1 < D_of(A, 0) < (1 << A) and D_of(A, 0) % 2 == 1
               for A in range(2, 40))
-    check("N1_rung_A0_admissible_by_the_lead_s_own_definition", adm,
+    check("N1_rung_A0_satisfies_raw_window_constraints", adm,
           "1 < 2^A-1 < 2^A and odd, for A = 2..39")
+    def official_admissible(A: int, K: int) -> bool:
+        # the rung definition of record: K_j >= 1 AND the window constraints
+        return K >= 1 and 1 < D_of(A, K) < (1 << A) and D_of(A, K) % 2 == 1
+
+    check("N1_rung_A0_NOT_admissible_of_record_K_must_be_positive",
+          all(not official_admissible(A, 0) for A in range(2, 40))
+          and official_admissible(19, 12) and official_admissible(8, 5),
+          "K = 0 excluded by the K_j >= 1 ruling; (19,12), (8,5) still pass")
     tight = all((1 << (A - 1)) < D_of(A, 0) < (1 << A) for A in range(2, 40))
     check("N1_rung_A0_is_tight_Q_equals_1", tight,
           "2^{A-1} < 2^A-1 < 2^A, so Q = floor(2^A/D) = 1")

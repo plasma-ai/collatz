@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:21:32Z
-updated: 2026-07-31T16:46:19Z
+updated: 2026-07-31T17:34:26Z
 ---
 
 # g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence
