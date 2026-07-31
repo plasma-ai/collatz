@@ -7,10 +7,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T11:20:00Z
-updated: 2026-07-29T11:20:00Z
+updated: 2026-07-30T23:16:11Z
 ---
 
 # orientation_events
+
+## Inherited reflint red from upstream (PARKED at PREPARE 3.12; PLAN/SYNC to route)
+
+The 3.12 parent merge (71e6c756) brought in g0's L573
+`structural_omission_reduction/evidence/aggregate_output/` estate, and
+with it 11 `tools reflint` dangling-wikilink errors: every `_index.md`
+there links its directory's `SHA256SUMS` file, the files exist and are
+git-tracked, but `reflint.py:178` resolves extensionless targets as
+`<target>.md` — a generator↔linter disagreement, deterministic, so the
+root's own tree carries the same red. Not ours to fix unilaterally
+(g0's terrain plus the shared tools package). Routed: radio the root a
+defect report at SYNC 3.12; until upstream repairs it, our gate runs
+carry these 11 as a known inherited red — named, counted, and excluded
+from any pass/fail judgment on OUR writes. Entry drops when a parent
+merge brings the fix.
 
 ## PREPARE 3.8 brief omission (benign, recorded at PLAN 3.8)
 

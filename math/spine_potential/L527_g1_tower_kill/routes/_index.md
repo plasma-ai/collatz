@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-30T22:49:42Z
+updated: 2026-07-31T02:49:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -102,14 +102,21 @@ along the demand stream. A fragment route; its composition target is
 the reload law (digit-mass non-autarky), the door's frequency law in
 tape coordinates.
 
-[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: The strip closure at zero entropy: every DIV*-and-H1 word with
-margin O(log N) and zero factor-complexity entropy has no
-positive-integer realization — a one-page composition of the
-band-to-digit exclusion law with L601's cylinder identity and
-Fekete's lemma, upgrading the W-star single-word kill to a class
-statement and pinning the strip residual to the entropy cell
-h(1+c) >= 1. Rides the exclusion law's own audit gate. Lead
-language throughout.
+[[spine_potential/L527_g1_tower_kill/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure/]]: The strip closure at zero entropy: would deliver that every
+DIV*-and-H1 word with margin O(log N) and zero factor-complexity
+entropy has no positive-integer realization, upgrading the W-star
+single-word kill to a class statement and pinning the strip
+residual to the entropy cell h(1+c) >= 1. GRADE OF RECORD: the
+proof shape as displayed is REFUTED -- S_N <= N/3 needs a P-floor
+the one-sided margin does not supply, and the defect is inhabited
+by an explicit zero-entropy strip word with S_N > N/3 and
+superpolynomial height; the route stays open and the would-deliver
+is NOT withdrawn. The surviving repair restates the proof step as
+(F) at the complexity address, where the fence's THEOREM 1 does
+the killing; THEOREM Q proves the witness's quadratic complexity
+p_w(K) = O(K^2) by rotation coding, so its C_fire placement is a
+candidate proof, not a measurement. Rides the exclusion law's own
+audit gate. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
 the tape-infinitude equivalence (L601), the finite-window

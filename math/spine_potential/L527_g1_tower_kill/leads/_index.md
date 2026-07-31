@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-30T23:20:48Z
+updated: 2026-07-31T02:49:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -50,10 +50,21 @@ complexity-constant condition. W-star's singleton extends to an
 uncountable all-rows family. WALL SIDE (THEOREM N, tail closed): free
 {100,010}-filler variants with positive entropy defeat universal
 exclusion at every row (sup_K Theta_w <= 2^64 + 1 on the sqrt witness,
-no argued remainder). The residual is ENTROPY-INDEXED: height decides
-nothing in either direction; the door bar for break_ledger_rate is an
-entropy-side integrality law. L614's saturation word and the post-tape
-pivot are untouched; L527 stays exactly as open.
+no argued remainder). CARRIER, two levels: the fence's THEOREM 1/(F)
+is THE carrier of the family kill -- Corollary 3 covers only the Pi
+subfamily and fails on M+'s geometric members; M+'s own position and
+peak estimates prove (F) directly ((3/2)lambda < 0.87745 < 1). STRATA
+OF RECORD: the only exact partition of DIV*-and-H1 is C_fire vs C_res
+by liminf H*(p(K))/2^K; Corollaries 3/4/5 are overlapping sufficient
+killed cells, the exponential-height/positive-entropy cell has the
+mechanism defeated memberwise with reach bounded numerically and NO
+categorical fence (the every-K CAP consequence is withdrawn), the
+critical faces stay open; C_res holds L614's computable saturation
+word, C_fire the greedy strip witness by THEOREM Q. The residual is
+ENTROPY-INDEXED: height decides nothing in either direction; the door
+bar for break_ledger_rate is an entropy-side integrality law. L614's
+saturation word and the post-tape pivot are untouched; L527 stays
+exactly as open.
 
 [[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|compactified_sag_gauge/]]: The CF-skeleton transport of the only per-orbit eventually-always
 exclusion in print (the dimension-one singularity exclusion): its
@@ -77,6 +88,22 @@ the funding product from returning to 1. The criterion's whole
 reach is the density-deficient regime L63(iii) already excludes;
 its residue is irrationality over Q and an exact block-margin
 identity.
+
+[[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall/]]: The wall on descriptive-axis instruments: no complexity-,
+effective-dimension- or randomness-flavoured demand law can serve the
+rank-1 door (candidate proof; tier 0). (W1, cited from L601, never
+re-proved): some integer realizes w iff (R_N) is bounded iff
+nu(w) in Z>=0, so R_N -> infinity IS the target -- a demand law phrased
+as unbounded cylinder supply is never a reduction. (W2): a realizer M
+gives K(w|N) <= log2(M+1) + a log2 N, so every realizable word is
+computable with effective dimension 0 -- the dimension criterion is
+VACUOUS on L527's candidate set. (W3, the wall): L614's saturation word
+w* = 1^{d_0} 0 1^{d_0+1} 0 ... is a COMPUTABLE member of the fence's
+residual cell C_res (decreasing scores, growing clearances, DIV*,
+quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with
+f(N)/log N -> infinity fails at a residual-cell word: no complexity-type
+demand law follows from residual membership. Bounds nothing, kills no
+word; L527 stays exactly as open.
 
 [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif/]]: Tier-0 record: TIF* holds outright on the eventually-periodic
 parity-word class, with no H1 hypothesis -- the divergent regime

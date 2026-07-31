@@ -1,0 +1,154 @@
+{
+  "checks": 26,
+  "failures": [],
+  "polynomial_witnesses": {
+    "1": {
+      "D": 22,
+      "bit_margin_lower_bound": 8,
+      "block": 0,
+      "exponent": 1,
+      "peak_n": 22
+    },
+    "10": {
+      "D": 244,
+      "bit_margin_lower_bound": 41,
+      "block": 6,
+      "exponent": 10,
+      "peak_n": 1242
+    },
+    "11": {
+      "D": 244,
+      "bit_margin_lower_bound": 30,
+      "block": 6,
+      "exponent": 11,
+      "peak_n": 1242
+    },
+    "12": {
+      "D": 244,
+      "bit_margin_lower_bound": 20,
+      "block": 6,
+      "exponent": 12,
+      "peak_n": 1242
+    },
+    "13": {
+      "D": 244,
+      "bit_margin_lower_bound": 10,
+      "block": 6,
+      "exponent": 13,
+      "peak_n": 1242
+    },
+    "14": {
+      "D": 366,
+      "bit_margin_lower_bound": 62,
+      "block": 7,
+      "exponent": 14,
+      "peak_n": 1909
+    },
+    "15": {
+      "D": 366,
+      "bit_margin_lower_bound": 51,
+      "block": 7,
+      "exponent": 15,
+      "peak_n": 1909
+    },
+    "16": {
+      "D": 366,
+      "bit_margin_lower_bound": 40,
+      "block": 7,
+      "exponent": 16,
+      "peak_n": 1909
+    },
+    "17": {
+      "D": 366,
+      "bit_margin_lower_bound": 29,
+      "block": 7,
+      "exponent": 17,
+      "peak_n": 1909
+    },
+    "18": {
+      "D": 366,
+      "bit_margin_lower_bound": 18,
+      "block": 7,
+      "exponent": 18,
+      "peak_n": 1909
+    },
+    "19": {
+      "D": 366,
+      "bit_margin_lower_bound": 7,
+      "block": 7,
+      "exponent": 19,
+      "peak_n": 1909
+    },
+    "2": {
+      "D": 22,
+      "bit_margin_lower_bound": 4,
+      "block": 0,
+      "exponent": 2,
+      "peak_n": 22
+    },
+    "20": {
+      "D": 549,
+      "bit_margin_lower_bound": 91,
+      "block": 8,
+      "exponent": 20,
+      "peak_n": 2912
+    },
+    "3": {
+      "D": 33,
+      "bit_margin_lower_bound": 1,
+      "block": 1,
+      "exponent": 3,
+      "peak_n": 80
+    },
+    "4": {
+      "D": 73,
+      "bit_margin_lower_bound": 11,
+      "block": 3,
+      "exponent": 4,
+      "peak_n": 300
+    },
+    "5": {
+      "D": 73,
+      "bit_margin_lower_bound": 2,
+      "block": 3,
+      "exponent": 5,
+      "peak_n": 300
+    },
+    "6": {
+      "D": 109,
+      "bit_margin_lower_bound": 11,
+      "block": 4,
+      "exponent": 6,
+      "peak_n": 500
+    },
+    "7": {
+      "D": 109,
+      "bit_margin_lower_bound": 2,
+      "block": 4,
+      "exponent": 7,
+      "peak_n": 500
+    },
+    "8": {
+      "D": 163,
+      "bit_margin_lower_bound": 19,
+      "block": 5,
+      "exponent": 8,
+      "peak_n": 796
+    },
+    "9": {
+      "D": 163,
+      "bit_margin_lower_bound": 10,
+      "block": 5,
+      "exponent": 9,
+      "peak_n": 796
+    }
+  },
+  "scope": {
+    "claim": "finite witnesses only; the asymptotic statement is the page's carrier note",
+    "geometric_blocks": 26,
+    "polynomial_exponents": [
+      1,
+      20
+    ]
+  }
+}
