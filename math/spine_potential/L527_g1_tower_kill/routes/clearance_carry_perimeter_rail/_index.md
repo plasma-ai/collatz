@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation
+name: spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail
 desc: |
   The residual lane's first inhabitant record: the lane's kill is a
   BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
@@ -14,19 +14,28 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T08:30:00Z
-updated: 2026-07-31T08:44:21Z
+updated: 2026-07-31T12:12:43Z
 ---
 
-# spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation
+# spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_digit_correlation/evidence/_index|evidence/]]: Verification scripts for the exact-law kit and the route's computed
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/evidence/_index|evidence/]]: Verification scripts for the exact-law kit and the route's computed
 ratios: per-hop laws A-D with mutation controls on 12,871 anchor
 hops, the spacing check closing the weld transfer, and the
 trailing-ones/floor-height ratios on the L614 deep ray.
 
 ***
+
+**Naming.** Filed by the scout under the obstruction record's own name
+and renamed at the ladder owner's pen (one slug per ladder). Distinct
+from that record,
+[[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|leads/clearance_carry_digit_correlation]]:
+that page is the settled record of the exact lift-aware transport —
+THEOREM U on the enemy class, no new exclusion — which this route
+consumes and must never re-derive; this page is the attack route on
+the carry-digit rail.
 
 **Status: open route (tier 0 throughout, author-recorded leads — no
 claim of record). Map-gap service: g1, the demand rate law — this is
@@ -187,3 +196,17 @@ with LAW D as the induction germ; any partial result (one infinite
 pd-sub-schedule killed on the integer slice) is claim-sized progress.
 Sanity anchor for candidate exact laws: they must degenerate to
 lifting-the-exponent (`v_2(3^n−1) = 2 + v_2(n)`, n even) at m = 1.
+
+## Owner's grade (G1 front)
+
+**ADOPTED — a perimeter route, ranked below the theta flank
+([[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]).**
+Consumption conditions, both binding: any exclusion this route
+proposes must exhibit an infinite free-zone window before it is
+priced (the standing fence-shape law on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]),
+and it must not re-derive the settled transport of the same-named
+obstruction record
+([[spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation/_index|leads/clearance_carry_digit_correlation]])
+— on the enemy class the anchor-to-anchor transport IS THEOREM U and
+carries no new exclusion.

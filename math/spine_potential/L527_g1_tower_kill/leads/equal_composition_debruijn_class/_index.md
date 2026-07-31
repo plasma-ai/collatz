@@ -150,3 +150,24 @@ combination remains owed.
 | Berthé–Carton–Chevallier–Steiner–Yassawi, arXiv:2405.08532 (low-discrepancy codings) | low discrepancy + controlled complexity coexist; no horizon pricing |
 | Cassaigne–Gheeraert–Restivo–Romana–Sciortino–Stipulanti, JCTA 208 (2024) (string-attractor complexities) | attractor geometry, not weighted discrepancy — no (H)-shape implication |
 | Laarhoven–de Weger, arXiv:1209.3495, Indag. Math. 24 (2013) (Collatz and de Bruijn graphs) | nearest de Bruijn ∩ Collatz precedent: there the de Bruijn graph IS the mod-2^k dynamics; here a de Bruijn cycle is a coding device pumping factor complexity of a positional word — not a collision |
+
+## Owner's grade (the front that owns this ladder)
+
+**ADOPTED — onto the ladder as the settled (H)-gap record, class-local
+horn.** `W_dB` inhabits the (H) cap exactly where
+[[spine_potential/L527_g1_tower_kill/leads/h1_appearance_floor/_index|h1_appearance_floor]]'s
+COROLLARY C1 says survival is possible at all — forced
+superpolynomial complexity — at candidate-proof rung, one hostile walk
+survived (`evidence/adversarial_check.py`: brute suffix-score pd flags
+against the analytic criterion, 139,815 positions, zero mismatches)
+and the independent adversarial audit still owed. Together with the
+universal horn's kill there, the (H) gap is settled on both horns:
+universal dead in every usable reading, class-local alive exactly at
+forced superpolynomial complexity. Consequence, binding on every
+future pose: the storage/height lane on this shell prices construction
+data NECESSARILY — the design law of record — so the
+polynomial-complexity stratum can never carry an (H)-shape cap, and
+poses there are pre-killed. Verification wake: this `W_dB` candidate
+and the F″/C1/C3 chain stand staged for the pooled verify docket,
+under the audit-ceiling law — no self-promotion; rungs move only by
+that docket's pass.

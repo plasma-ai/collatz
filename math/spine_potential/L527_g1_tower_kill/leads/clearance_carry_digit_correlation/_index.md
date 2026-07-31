@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:02:33Z
-updated: 2026-07-31T09:10:59Z
+updated: 2026-07-31T12:12:43Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/clearance_carry_digit_correlation
@@ -28,6 +28,14 @@ mutation controls; main.py runs both into the output directory and
 exits 0 only if both exit 0 and print status PASS.
 
 ***
+
+**Naming.** Distinct from the scout's perimeter route
+[[spine_potential/L527_g1_tower_kill/routes/clearance_carry_perimeter_rail/_index|routes/clearance_carry_perimeter_rail]]
+(an attack route on the carry-digit rail, originally filed under this
+page's name and renamed at the ladder owner's pen): this page is the obstruction
+RECORD of the settled pose — the exact lift-aware transport, the 14/41
+strip verdict, and the composed frontier — which any attack consumes,
+never re-derives.
 
 **Standing, stated before the displays.** The transport identities (T)/(A)
 are exact and the circularity split is correct: on the residual (zero-tape)

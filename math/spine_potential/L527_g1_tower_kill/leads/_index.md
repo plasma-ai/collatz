@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T09:46:08Z
+updated: 2026-07-31T12:15:54Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -527,6 +527,21 @@ exclusion of the matrix-interpretation class is a foreign echo of the
 (ii)-failure ledger; the bridge obligation is presenting the residual
 cell as a rewriting restriction, which is likely not finitely
 presentable.
+
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary/]]: The q-ladder reach boundary (candidate proof; kills nothing): the
+named theta moves — block telescope, Mersenne split, residue
+regrouping, q-difference merge — reach exactly the eventually
+quasi-affine block schedules, at one modulus q = 3^A/2^(A+C); on
+that class BOTH cell-membership conditions are closed integer
+criteria in the slope data alone (DIV* iff 3^A > 2^(A+C); H1 iff
+the clearance slope sigma*(s) > 0 at every eventually-pd residue),
+and the VW hypothesis gamma < Gamma(ell,0) is exactly a
+DIVERGENCE-RATE CEILING rate < Gamma/(1-Gamma), i.e. a 1-density
+window log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width
+O(1/ell) hugging the sharp DIV* density floor. Two new
+seed-irrational families (ell=3 and ell=4, arbitrary positive
+intercepts) inhabit the cell, conditional on Vaananen-Wallisser
+1989. Records the exact currency of chain link 4.
 
 [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction/]]: Lead: TIF* on the DIV*-and-H1 class is exactly the dual-completion
 demand law's epsilon=2 instance (numerator -C_N 3^{-O_N}, offset {0},
