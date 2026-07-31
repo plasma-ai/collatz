@@ -16,6 +16,18 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## Tail-redeployment pattern: EIGHTH occurrence (93.4 tail)
+
+The harness re-deployed 93.4's PLAN after the resumed attached
+session ran the loop to COMMIT (423b3b48). Adopt-and-close executed
+again: position verified from disk (HEAD carries the 93.4 label,
+tree clean, inbox 0 unread, feed quiet, ledger terminal-clean), tail
+plan on file with verify-only orders for the re-deployed steps, no
+fan-out, no duplicate radio. Standing canon-revision evidence for
+the operator; this occurrence rode a same-iteration continue event
+(see the 93.4 continue entry below), so the window carried BOTH
+standing patterns at once.
+
 ## 93.4 — node CONTINUED (process restart) between PLAN and the downstream seats; zero loss
 
 The node process restarted ~9 minutes after the 93.4 minimal-shape
