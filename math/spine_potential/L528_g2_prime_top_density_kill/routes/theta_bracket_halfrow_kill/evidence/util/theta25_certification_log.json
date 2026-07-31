@@ -1,0 +1,30 @@
+{
+  "mu_certificate": {
+    "hi": "301994/190537",
+    "lo": "2894197/1826035",
+    "lower_integer_power_orientation": true,
+    "upper_integer_power_orientation": true,
+    "width": "1/347927230795"
+  },
+  "pair_digests": {
+    "1024": "18b43298d486d6f7b4e7c0ef33945cb2b545dbb73bbe6cd8dc33e786b635c1e5",
+    "128": "b6a3f5ccbb059ce424692609964dad25673d61bd53264fc65822cb075c0a126a",
+    "16": "e1f0c5a17b2c5ed4a7ac66272474dfb16e08ae0b286489686ae9b9d6742955a4",
+    "256": "bc36bf0e0112ade421acff9861e7720290b055f03c17d17315255b36b0462590",
+    "32": "ed944ab4c57825ad50603d9c69fcc9b9bc24f845d67dc02134446f4471ec970c",
+    "512": "33f5ed26cd1e82a23befebb6c9d3c37952df40f3b7b2cfae8a9282c5ec15ff15",
+    "64": "168fe4ad457338dc44789c2e24d8eaeb599dbd676269da185d856686e063dda1",
+    "8": "96142cb4689145c7d2d92e86576cfe3b8f300d4ba57f1e13c4a9b7d7690a8f5d"
+  },
+  "root_bits": 160,
+  "uncertified_anchors_with_exact_gaps": [],
+  "word": {
+    "length": 60000,
+    "oracle_comparisons": 359970,
+    "oracle_false": 299975,
+    "oracle_true": 59995,
+    "sha256": "69c50f5adc1de0fe7109c8245c4d0e9aa799543ead6a531a91d605db41345b0b",
+    "suffix_automaton_states": 119981,
+    "twos": 42709
+  }
+}

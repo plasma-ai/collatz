@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:50:00Z
-updated: 2026-07-29T21:30:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill
@@ -115,7 +115,7 @@ that datum or it is wall-blind.
    ([[g2_divergence/L568_coset_minimum_reduction/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]):
    band-narrow enemies are mechanical by L320(c) and DEAD in the values
    form at every scale, intercept, and rung
-   ([[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
+   ([[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
    tier 0 candidate proof — (R-a)/(R-b) dissolved, the deviation-rate
    fence the lane's exit product); band-wide enemies pay the F-D graded
    altitude budget. The route frontier is the missing implication, now
@@ -157,16 +157,21 @@ that datum or it is wall-blind.
    given Div). What must exist: a transfer from cofinally many
    position-retaining bounded-depth pd cells of one fixed exact positive
    orbit to (i) divergence of one of FLOOR's convergent ledgers, (ii)
-   failure of NT, or (iii) non-divergence -- and the instrument-shape
-   theorem on the residual lead proves out (i) is the dyadic-occupancy
-   obligation restated (any instrument dominated by the FLOOR series is a
-   notation for the occupancy bound), so the rank sits on (iii) FIRST and
-   (ii) second: out (ii)'s instrument space is narrowed by theorem to one
-   datum (the residual lead's mantissa-clock collapse — bounded-depth
-   mantissa bounds and absolute-value bounds are the clock in disguise;
-   the sole survivor is the Archimedean stabilization of the least
-   cylinder representatives, consumed through an orbit-level law), and
-   its program rides the
+   failure of NT, or (iii) non-divergence -- out (i) carries only the
+   ONE-WAY domination fence (a currency dominated by the FLOOR series
+   cannot diverge under (F); the former instrument-shape equivalences
+   are refuted on the residual lead -- block-regrouping and
+   dominated-series countermodels, and non-summable cell mass does not
+   force order-2^j occupancy), so out (i) is open instrument space, and
+   the rank (iii) FIRST, (ii) second is the residual lead's recorded
+   author judgment: out (ii)'s exact two-sided mantissa/clock bound ties
+   fixed-anchor bounded-depth mantissa ratios to the tame clock, with
+   the Archimedean stabilization of the least cylinder representatives a
+   DISTINGUISHED -- not proved sole -- surviving datum, consumed through
+   an orbit-level law; the residual's transfer-consumption closure
+   restates the whole face as ONE firing statement with the single named
+   gap G-W1 (a per-orbit entropy floor for exponential-growth H2
+   enemies). Out (ii)'s program rides the
    [[spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge/_index|stabilization_bridge]]
    door with the bar fixed. Out (ii)'s named missing object (the
    band-to-digit transfer) is BUILT at tier 0 on
@@ -188,7 +193,17 @@ that datum or it is wall-blind.
    route is closed against the full post-FLOOR hypothesis set by explicit
    witness (the post_floor_counting_fence lead on this ladder), and
    word-level consecutive-repetition arithmetic is fence-crossed (the
-   law-affordable member on repetition_length_rigidity).
+   law-affordable member on repetition_length_rigidity). Ground gained
+   on the face's parity flank, banked but NOT shortening this entry:
+   the eventually-periodic subclass of the corner grammar is dead
+   through period 14
+   ([[spine_potential/L528_g2_prime_top_density_kill/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
+   candidate rung), with the all-pattern successor reduced to one
+   multiplicative-order import in L568's vocabulary; the aperiodic bulk
+   -- this entry's obligation -- is untouched by it, and the parity
+   program's class-level bar rides the
+   [[spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program/_index|mod2_parity_program]]
+   door.
 
 **Shorten-question.** Standing answer, post-FLOOR: **YES -- the chain
 shortens from four links to three.** The corpus now supplies exactly the

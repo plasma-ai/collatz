@@ -339,3 +339,22 @@ in-thread and here. Canon note for the operator: a single-seat iteration
 inside PREPARE leaves the deltas-stamp check blind (stamp matches, brief
 consumed); the seating note in this iteration's second plan is the
 workaround of record. First occurrence of this shape — not yet a pattern.
+
+## 19.13 tail — harness step re-deployment after a completed attached loop (SECOND occurrence: now a pattern)
+
+The harness re-deployed 19.13's PLAN step after the attached session had
+already run the full loop to COMMIT (661cd625: fan-out uncut 5/5,
+EXPERIMENT closed 5/5 labeled, 20.8 graded 0-ungraded, gates green,
+radios posted). Identical to 19.12's tail (first occurrence, recorded in
+its tail plan): the adopt-and-close shape handled it — the tail PLAN
+verified position from disk, made both decisions as no-ops (no question,
+no fan-out), and gave every remaining step bounded verify-only orders
+(plans/2026-07-31T02:35:06.000Z-19.13-iteration_tail_adopt_and_close.md).
+SECOND consecutive occurrence of this exact shape — a pattern, and
+canon-revision evidence for the operator: the attached thread that runs
+SYNC→COMMIT in one session leaves the per-step deployments with nothing
+to do; either the harness should detect a completed iteration (HEAD
+commit label matches the current run.iter) or the canon should name the
+adopt-and-close tail as the standing shape. Cost of each tail: ≈$16–19
+of pure verification. Not an error path — no work was lost either time —
+but recurring spend the operator can remove.

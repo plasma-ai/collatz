@@ -174,3 +174,15 @@ text answered on the record) — all carried with their gaps as the
 covered strata's supporting instruments. The superquadratic wall
 (d_u = u^κ, κ > 1: no finite-order ladder at any blocking) stands as
 (III-d) evidence beside W_E.
+
+## Owner's grade (the owning front)
+
+**ADOPTED — instrument-shelf (enemy battery of record).** The atlas's
+W_S/W_E enemy words with their exact failure tables are the standing
+negative controls for every demand-law candidate on this terrain: the
+strip-entropy enemy W_S is the mandatory battery leg demand-law attacks
+run (alongside the free-filler variants on
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]
+and L614's saturation word, the computable residual-cell inhabitant on
+[[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall]]).
+A candidate that has not been executed against this shelf is unpriced.

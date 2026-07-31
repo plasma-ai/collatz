@@ -1,0 +1,194 @@
+---
+name: spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall
+desc: |
+  The wall on descriptive-axis instruments: no complexity-,
+  effective-dimension- or randomness-flavoured demand law can serve the
+  rank-1 door (candidate proof; tier 0). (W1, cited from L601, never
+  re-proved): some integer realizes w iff (R_N) is bounded iff
+  nu(w) in Z>=0, so R_N -> infinity IS the target -- a demand law phrased
+  as unbounded cylinder supply is never a reduction. (W2): a realizer M
+  gives K(w|N) <= log2(M+1) + a log2 N, so every realizable word is
+  computable with effective dimension 0 -- the dimension criterion is
+  VACUOUS on L527's candidate set. (W3, the wall): L614's saturation word
+  w* = 1^{d_0} 0 1^{d_0+1} 0 ... is a COMPUTABLE member of the fence's
+  residual cell C_res (decreasing scores, growing clearances, DIV*,
+  quadratic complexity, log2 F(K) -> +infinity), so "K(w|N) >= f(N)" with
+  f(N)/log N -> infinity fails at a residual-cell word: no complexity-type
+  demand law follows from residual membership. Bounds nothing, kills no
+  word; L527 stays exactly as open.
+tags: []
+sources: []
+status: open
+created: 2026-07-31T02:30:00Z
+updated: 2026-07-31T02:49:32Z
+---
+
+# spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall
+
+[[spine_potential/L527_g1_tower_kill/leads/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/evidence/_index|evidence/]]: One stdlib-only driver, no arguments needed, exit 0 = green: main.py
+(33 checks) — the residue-map brute-force confirmation for N <= 12
+(bijection plus the closed formula R_N = -C_N 3^{-O_N} mod 2^N),
+R_N = M stabilisation for every integer seed 1..256 with the
+exponential supply demand exhibited failing at integer-realised
+words, and the W3 witness certifications: L614's saturation word has
+strictly decreasing anchor scores, growing clearances, endpoint P
+growth (exact integer certificates), quadratic factor complexity and
+rising log2 F(K) (residual cell), against the greedy strip witness
+whose log2 F(K) falls (firing class).
+
+***
+
+**Status: open lead. Tier 0 — candidate proof, own chain, not a claim of
+record.** Consumed at live tiers:
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, fenced —
+its initial-segment and TENDING-form fences carried verbatim),
+[[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 2, inside
+the cylinder bijection),
+[[g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
+chain — the seed/terminating-expansion equivalence is L601's, cited never
+re-proved).
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
+*construction* is used as a witness; none of L614's own clauses is
+consumed — the two membership clauses are re-proved inline below, so this
+page does not inherit L614's tier or its open docket items.
+
+## What this lead settles
+
+The rank-1 door's demand law cannot be a statement about the description
+complexity of the word. Any demand law must be TRUE at every word of the cell
+it covers; the fence's residual cell contains an explicitly computable word;
+and computable words have prefix complexity `O(log N)`. So every
+complexity-, effective-dimension- or randomness-flavoured demand fails on the
+cell before it is even tested against integrality.
+
+## Notation
+
+For a positional word `w` write `P_N = 3^{O_N}/2^N`,
+`S_N = C_N/3^{O_N}` with `C_0 = 0`, `C_{k+1} = 3^{w_k}C_k + w_k 2^k`,
+`H_w(N) = P_N(1 + S_N)`, `H*_w(N) = max_{n ≤ N} H_w(n)`, and `p_w(K)` for
+factor complexity. `R_N(w↾N) = (−C_N 3^{−O_N}) mod 2^N` is the least plus-lane
+cylinder representative and `ν(w) = lim_N R_N ∈ Z₂` the 2-adic seed;
+`M realizes w` means `M ∈ Z≥0` whose shortcut-T parity word is `w`. `K(·)` is
+prefix-free Kolmogorov complexity and `dim(w) = liminf_N K(w↾N)/N`. The fence's
+firing functional is `F_w(K) = H*_w(p_w(K))/2^K`, its condition (F) is
+`liminf_K F_w(K) = 0`, and `C_res = {w : liminf_K F_w(K) > 0}`.
+
+## (W1) The cylinder-supply currency is the target, not a demand on it — CITED, NOT CLAIMED
+
+> **(W1) — L601's card, cited verbatim in substance, not a clause of this
+> page.** L601 (proved, tier 0, own chain) already states
+> `ν(w) := lim_N(−C_N3^{−O_N})`, `C_N = 3^{O_N}S_N`, `x_N = P_N(n + S_N)`, and
+> "`ν(w) ∈ Z_{≥0}` iff its binary expansion terminates", with the COROLLARY
+> that L527 is exactly TIF\* — the 2-adic seed has infinitely many nonzero
+> binary digits. The monotone nested-cylinder law
+> (`R_{N+1} = R_N + η_N2^N`, so `(R_N)` unbounded iff infinitely many lift bits)
+> is quoted inside
+> [[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]'s
+> proof of (T). Hence: some
+> `M ∈ Z≥0` realizes `w` ⟺ `(R_N)` eventually constant ⟺ `(R_N)` bounded ⟺
+> `ν(w) ∈ Z≥0`, and `R_N → ∞` is EQUIVALENT to TIF\*'s conclusion on `w`.
+
+**Scope observation this page adds (prose judgment, not a theorem):** because
+the weakest word-space property implying non-realizability is already
+equivalent to the target, a "demand law" phrased as unbounded cylinder supply
+(`R_N → ∞`, `R_N ≥ 2^{cN}`) is never a reduction — all content lies in what
+implies it. This is what licenses the Ψ-form bar on the
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]
+door.
+
+**Consequence for the door:** a "demand law" phrased as unbounded cylinder
+supply (`R_N → ∞`, or `R_N ≥ 2^{cN}`) is not a reduction of the target — the
+weakest such statement IS the target. All content sits in what implies it.
+
+## (W2) Positive effective dimension excludes no candidate
+
+> **(W2) (candidate proof, tier 0.)** If `M` realizes `w` then
+> `K(w↾N) ≤ log₂(M+1) + a·log₂N` for a machine constant `a`, so `dim(w) = 0`.
+> Hence `{w : dim(w) > 0}` contains no realizable word.
+
+*Proof.* By (W1), `R_N = M` once `2^N > M`; a self-delimiting code for
+`(N, R_N)` has length `log₂(R_N+1) + O(log N)` and the decoder iterates the
+shortcut-T map `N` times from `R_N`, recovering `w↾N` by the cylinder
+bijection. (Equivalently and with no cylinder machinery: the orbit of `M` is
+computable, so `K(w↾N) ≤ K(N) + O_M(1)`.) ∎
+
+**Scope, loud.** (W2) says the effective-dimension criterion is VACUOUS on
+L527's candidate set — every counterexample to L527 is a divergent integer
+orbit, hence a computable word. It does not say the criterion is false.
+
+**Novelty, honest.** (W2)'s ingredients are classical: the parity-vector /
+residue bijection is L260(T1)'s classical row, "an integer's parity word is
+computable" is immediate, and "computable sequences have zero effective
+dimension" is textbook algorithmic information theory — the assembly is new
+to this corpus only. The wall reading (no effective-dimension/randomness
+criterion can exclude a divergent integer orbit — the algorithmic-information
+analogue of the almost-all/all wall) is graded *known in spirit, unlocated in
+print*; the scout's literature docket settles the print question before any
+mint from this page.
+
+## (W3) The wall
+
+> **(W3) (candidate proof, tier 0.)** Let `d_0 ≥ 4` and
+> `w* = 1^{d_0} 0 1^{d_0+1} 0 1^{d_0+2} 0 …` (L614's saturation word). Then
+> `w*` is computable, `DIV*(w*) ∧ H1(w*)` holds with H1 in the TENDING form,
+> and `F_{w*}(K) → +∞`, so `w* ∈ C_res`. Consequently, for every `f` with
+> `f(N)/log N → ∞`, the demand "`K(w↾N) ≥ f(N)` eventually" fails at a
+> residual-cell word; no complexity-, effective-dimension- or
+> randomness-type demand law can be implied by residual-cell membership.
+
+*Proof.* Anchors are the 1-run starts `r_i` (`r_0 = 0`,
+`r_{i+1} = r_i + d_i + 1`), depths `d_i = d_0 + i`, gaps `g_i = 1`.
+
+- *H1, TENDING form.* L577's scores `B_i = 3d_i − 2r_i` satisfy
+  `B_{i+1} − B_i = 3(d_i+1) − 3d_i − 2(d_i+1) = 1 − 2d_i < 0`, so scores
+  strictly decrease and every anchor is pd by L577(A)/(B). The suffix maximum
+  sits at the next anchor, so L577(C)'s reset branch gives
+  `Q_i = 3d_{i+1} − 2 → ∞`, and L577(E) (an iff) gives H1 in the TENDING form.
+- *DIV\*.* At block endpoints `P = ∏_{j<i} 3^{d_j}/2^{d_j+1}`; each factor
+  exceeds 1 because `d_j ≥ 4 > 1/(log₂3 − 1)`, and `P` inside a block exceeds
+  its endpoint value, so `P_N → ∞` and `H_w(N) = P_N(1+S_N) → ∞`.
+- *Height.* Each factor contributes `d_j log₂3 − d_j − 1 > 0.33 d_j` at
+  `d_j ≥ 4`, and `Σ_{j<i} d_j = N_i(1 − o(1))`, so `log₂H*_{w*}(N) > 0.3N` for
+  large `N`.
+- *Complexity, both sides.* A length-`K` factor starting in a block with
+  `d_i ≥ K` is `1^K`, `01^{K−1}` or `1^a01^{K−1−a}` (`d_{i+1} > d_i ≥ K` bars a
+  second 0): `O(K)` shapes. Starts in the blocks with `d_i < K` number
+  `Θ(K²)`, so `p_{w*}(K) = O(K²)`. Conversely each block with `2d_i + 2 ≤ K`
+  contributes `d_i+1` starts whose factors contain two 0s at a spacing that
+  determines the block and the offset, so those factors are pairwise distinct
+  and `p_{w*}(K) > K²/8` for large `K`.
+- *Residual placement.* `H*` is nondecreasing, so
+  `log₂F_{w*}(K) > 0.3·K²/8 − K = K²/26.7 − K → +∞`.
+- *Computability.* `w*` is generated by `d ← d+1` plus one 0 between runs, so
+  `K(w*↾N) ≤ K(N) + O(1) = O(log N)`. ∎
+
+## Evidence
+
+`evidence/main.py` (33 checks, zero failures; stdlib only; exact integer
+arithmetic except the height exponents, which are log-space floating point
+and labelled as such in the script's docstring). It (i) rebuilds the residue
+map by brute force for `N ≤ 12` and confirms the closed formula,
+(ii) confirms `R_N = M` for every integer seed `1..256` and that the
+exponential supply demand fails at every integer-realised word,
+(iii) certifies `w*`'s decreasing scores, growing clearances, endpoint `P`
+growth, quadratic complexity ratio (`p(K)/K² = 0.1875…0.2565` at `K = 8..48`)
+and rising
+`log₂F(K) = −2.634, 2.140, 10.934, 24.408, 42.561, 65.809, 94.492, 163.557,
+251.340`.
+
+The printed table is the shadow; the warrant is the displayed proof with its
+constants.
+
+## Fences
+
+1. Every quantifier reads past the first anchor (L577's initial-segment fence).
+2. H1 appears ONLY in the TENDING form (L577's fence 2 / the shell's
+   do-not-weaken warning). Nothing here is a rate statement against
+   merely-unbounded depths.
+3. This lead BOUNDS NOTHING and kills no word: it is a wall on instrument
+   currencies, and it leaves L527 exactly as open as it found it.
+4. It does not assert that `C_res` contains a REALIZABLE word (that would be
+   `¬L527`); it asserts `C_res` contains a COMPUTABLE word, which is what caps
+   descriptive demands.

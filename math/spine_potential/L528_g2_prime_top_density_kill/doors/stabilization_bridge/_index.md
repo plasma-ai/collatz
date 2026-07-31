@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:40:00Z
-updated: 2026-07-30T15:40:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge
@@ -165,15 +165,19 @@ pass bars 1 or 4. The frontier after it:
 3. **The minimal-modulus form (aim the next pose here).** b_N even
    infinitely often is SUFFICIENT for non-realization, one parity bit
    per hop, certificate m_0 + S_N >= 2^{H_N} per even index; measured
-   even-density 0.48–0.52 on every live corner word. First
-   adversarial hunt run: an adaptive macroblock dodger could not push
-   the even density below 0.3886 over 404 hops on the filed class,
-   and the NT-guarded letter-level dodger managed only 0.4333 (the NT
-   guard consuming 215/300 of its choices) — computational evidence
-   that the modulus-2 target has no cheap adaptive counterexample; a
-   proof remains exactly as far as the kill on the class. Not
-   necessary, so a failed attempt at modulus 2 does not close the
-   door.
+   even-density 0.48–0.52 on every live corner word. Adversarial
+   hunts certify no floor here: freed of the search harness's choice
+   budget, the adaptive macroblock dodger reaches even density 0.052
+   on the filed class — the 0.3886 plateau over 404 hops is a
+   choice-budget artifact of the harness, and the NT-guarded
+   letter-level dodger's 0.4333 (the NT guard consuming 215/300 of
+   its choices) is a bounded-search datum, not a floor — so the
+   computational no-cheap-counterexample evidence at modulus 2 is
+   withdrawn at that strength; the parity event still fires
+   infinitely often in every measured run, and the sufficiency
+   theorem is untouched; a proof remains exactly as far as the kill
+   on the class. Not necessary, so a failed attempt at modulus 2 does
+   not close the door.
 
    **The target now has a quantitative form with slack** (the
    [[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]

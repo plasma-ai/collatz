@@ -1,14 +1,16 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence
 desc: |
-  Five independent checkers: the interface, schedule, and critical
+  Six checkers: the interface, schedule, and critical
   c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
   structurally separate re-derivation with the reverse
   seed-to-parity census; a third derivation from L601's recursion
   and L577(A)/(E); the obstruction record (bounded distortion,
   Abel-Dini ceiling, Diophantine gap, band separation); a
-  six-mutation scratch-copy control. Load-bearing comparisons
-  exact; floats only in report strings and two wide-margin guards.
+  six-mutation scratch-copy control; the sparse 110/101 witness
+  (natural partial sums obey (VII), the limit is Liouville).
+  Load-bearing comparisons exact; floats only in report strings
+  and two wide-margin guards.
 tags: []
 sources: []
 created: 2026-07-30T15:30:05Z
@@ -40,9 +42,9 @@ length-8 grafts, and both rung censuses computed forward AND
 reverse — 38 exit-determining checks (plus two NOTE consequence
 lines).
 
-[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/main.py|main.py]]: Exit-determining driver: runs the five checkers, requires exit 0,
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/main.py|main.py]]: Exit-determining driver: runs the six checkers, requires exit 0,
 zero FAIL/ERROR lines, the recorded PASS-count floors (200 / 250 /
-38 / 11 / 6) and every required named check present. Exit 0 = green.
+38 / 11 / 12 / 6) and every required named check present. Exit 0 = green.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/mutation_audit.py|mutation_audit.py]]: The interface checker's own three-mutation control (weld count,
 twin sign, convergence threshold), each required to exit nonzero at
@@ -65,5 +67,15 @@ its Liouville margin, the AP-ramp/critical band separation with
 the constant-gap forcing, and the 2-adic side's bijectivity (exactly
 one length-A prefix per integer target) — 11 exit-determining checks
 (plus three NOTE consequence lines).
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/sparse_liouville_witness.py|sparse_liouville_witness.py]]: The sparse `110/101` witness: `101` blocks at M_1 = 1,
+M_(j+1) = 100(j+1)M_j, `110` elsewhere — a valid parity word whose
+natural partial sums all satisfy (VII)'s bounds (exact reduced
+denominator 3^(p+1), tail floor) while its real Bernstein value is
+Liouville via the periodic-tail approximants r_j with exact reduced
+denominator 9^(M_j+1) and 0 < B - r_j < q_j^(-j), both bounds checked
+by integer cross-multiplication — 12 exit-determining checks. Not
+asserted to satisfy H1; refutes only the partial-sum-to-limit
+inference.
 
 ***

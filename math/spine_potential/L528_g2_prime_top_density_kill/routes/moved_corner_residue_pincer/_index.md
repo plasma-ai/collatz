@@ -8,28 +8,37 @@ desc: |
   anchored T=0 repulsion form collapses to the face statement by an
   exact storage identity; the windowed forms carry no residue
   information beyond the endpoint (dead by sigma-algebra equality);
-  the surviving levers are the mantissa rate statement and the
-  many-log pose on the deposit recursion.
+  the deposit-flow stratum frame is walled as framed (the deviation
+  is prefix-local and its hugging stratum is empty off the
+  near-critical face); the surviving levers are the mantissa RATE
+  statement -- with explicit unrealized members by macro-series
+  transcendence -- and the adelic sign-rigidity target.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-07-30T22:47:55Z
+updated: 2026-07-31T06:00:45Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic and the pooled
-identity audit: (MASTER), the deposit recursion, the anchor
-factorisation and the pinch on all 147/140 transient blocks; A1 with
-the Gamma law and strict Phi-monotonicity on 323,847 prefixes; the
-projected mantissa display (U) with its exact-cylinder
+[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic, the pooled identity
+audit, and the lane-B probe: (MASTER), the deposit recursion, the
+anchor factorisation and the pinch on all 147/140 transient blocks;
+A1 with the Gamma law and strict Phi-monotonicity on 323,847
+prefixes; the projected mantissa display (U) with its exact-cylinder
 counterexample; CLOSURE, the B1 display, the jaw; the wrap-proximity
 pin; the cylinder bridge; defect localization; the coherence-enemy
-chain; the 3x-1 twin break-site exhibit. Exit 0 = green; every check
-count-pinned and mutation-audited.
+chain; the 3x-1 twin break-site exhibit; the g-parity separation
+criterion (930 pairs) with 1,296 alternating dodgers; the height
+ceiling h_j <= D_j and the exact hugging-domain verdict; the counting
+kill on both macro families; the constructed separator enemy
+exhaustive to 20,480 prefixes (max deviation 4); the middle band
+(h unbounded, ratio decaying); the unified display (U+) with the weld
+on 199,287 words; the locality identities (RUN)/(SWITCH). Exit 0 =
+green; every check count-pinned and mutation-audited.
 
 ***
 
@@ -39,7 +48,11 @@ is verdicted (the jaw and pinch lemmas carry candidate proofs, the
 coherence lemma is refuted as stated with its surviving repairs beside
 it), the storage identity and its extension family carry candidate
 proofs with boundary cases classified, and gap 5's lever list matches
-the audit's verdicts.**
+the audit's verdicts. The lane-B first probe is also filed: the
+bounded-dodging enemy is CONSTRUCTED (a continuum of corner words, two
+explicit members unrealized by macro-series transcendence), the
+deposit-flow stratum frame is walled as framed with its brick, and
+gap 5's surviving levers are (b) RATE and (d) SIGN-RIG.**
 
 ## The object
 
@@ -233,15 +246,175 @@ corner a fortiori (L577(C)/the freeze's transfer).
    new estimate on the deterministic power-of-two orbit of one datum, never
    interior information. The statement that A1 pins only the `t = N_j`
    endpoint is false in the information-theoretic sense and is withdrawn.
-   (b) The mantissa-`G` normalization survives **only as a rate statement**:
-   its endpoint depth factor `2^{d_0 - d_N}` cannot separate the criteria,
-   since the anchor and mantissa word laws are both equivalent to the kill
-   and hence to each other. What is open is whether an unbounded-rate
-   repulsion, uniform over adaptively chosen corner words, is easier to prove
-   in the mantissa clock. (c) The p-adic many-log pose on the deposit
-   recursion (H2 consumed as the finite deposit alphabet at resets),
-   unchanged; the windowed statement is still its target form. Uniformity
-   over an ADAPTIVELY CHOSEN word from the NT-and-H2 class is the species any
+   (b) **Mantissa RATE, in a normalization-safe display.** Its endpoint
+   depth factor `2^{d_0 - d_N}` cannot separate the criteria (the anchor
+   and mantissa word laws are both equivalent to the kill and hence to
+   each other); what survives is the rate question, now pinned without
+   endpoint-depth ambiguity. For depths `(delta_0, ..., delta_L)`,
+   complete-block anchor clock `N_L`, anchor carry `c_L`, and endpoint
+   depth `delta_L`, let `s_L` be the least positive member of the
+   projected mantissa cylinder and `n_min^+(L) = 2^{delta_0} s_L - 1` —
+   equivalently the least positive solution of
+   `3^{D_L} n + (c_L + 2^{N_L}) = 0 (mod 2^{N_L + delta_L})`. The
+   audited weld `2^{delta_0} C_L = c_L - (3^{D_L} - 2^{N_L})` and the
+   projected display (U) give exactly the **unified display**
+   `G_L 2^{N_L + delta_L} = 3^{D_L} n_min^+(L) + (c_L + 2^{N_L})` —
+   algebra over the gate's weld, carrying no more weight than the weld
+   (candidate proofs with the audit; `evidence/main.py` checks it on all
+   199,287 mantissa words at letters `<= 3`, length `<= 5`). The open
+   statement is (RATE): `limsup_L [log2 n_min^+(L) - delta_L] =
+   +infinity` for every corner word. It restates the face wherever
+   endpoint depths are bounded cofinally and carries genuine
+   letter-indexed content when `delta_L -> infinity`, which the corner
+   hypotheses admit (scout calibration: the extremal word
+   `delta_L = L + 1` with tolls at the powers of two, exact through 64
+   blocks — no asymptotic claim). No pointwise rate uniform in the clock
+   alone exists: the seed-1 diagonal `(10)^k` attains the subcritical
+   floor `n_min(N_L) >= 2^{-rho_L} - Gamma_L` with equality, so the
+   living species is ledger-calibrated and uniform over ADAPTIVELY
+   CHOSEN corner words. **Explicit members satisfy RATE with a limit, by
+   macro-series transcendence** — for a macro-coded word the realizer is
+   the 2-adic value of a power series at a rational argument, so
+   transcendence theory applies. On the Thue-Morse code over
+   `R_0 = CACB`, `R_1 = CBCA` (letters `A = (2,1)`, `B = (3,1)`,
+   `C = (4,2)`; common totals `(D, N) = (13, 19)`, digits
+   `a_0 = 3500387/3^13`, `a_1 = 3092579/3^13`, base `x = 2^19/3^13`),
+   the unique 2-adic realizer is `-S`,
+   `S = a_0/(1-x) + (a_1 - a_0) F(x)` with `F` the Thue-Morse generating
+   series. Bugeaud-Yao, Ann. Mat. Pura Appl. 196 (2017), 929-946 — **the
+   Remark following their Theorem 3.1** (transcendence at rational
+   argument `b = r p^w / s`, attributed there to Wang-Xu; NOT
+   Theorem 1.1, which is stated only for `b = p^w`) — gives `F(x)`
+   transcendental in `Q_2` at `(p, w, r, s) = (2, 19, 1, 3^13)`. Hence
+   no rational realizer; the monotone cylinder ladder gives
+   `n_min(j), Phi_j -> infinity` and
+   `log2 n_min^+(j) - delta_j -> infinity` on that word, with a limit
+   rather than a limsup. The same Remark's irrationality-exponent clause
+   (stated there with its verification omitted, so this leg is
+   CONDITIONAL) gives `mu <= 38/(38 - log2 1594323) < 9/4`, hence
+   eventually `log2 n_min(j) >= (4/9) N_j`; the refined form
+   `log2 n_min^+(j) >= (4/9)(N_j + delta_j)` additionally uses
+   `v_2(a_i - 1) = 4 >= delta_L` — an alphabet-specific coincidence with
+   zero margin that must be rechecked if the alphabet changes; without
+   it the unrefined form already gives RATE. Measured growth is
+   `log2 n_min ~ N_j`, so the proved floor is about a factor `9/4` off
+   and is not sharp. The catalogue has a second proved member: the
+   regular-paperfolding code (`u_{4n} = 1`, `u_{4n+2} = 0`,
+   `u_{2n+1} = u_n`), whose generating series is the paper's `G_{0,2}`
+   with Mahler equation `G = 1/(1-z^4) + z G(z^2)` (their (4.6) at
+   `(alpha, beta) = (0, 2)`) and the mod-2 Hankel route (their
+   Theorem 4.4 via 4.1(i)); the same Remark applies with the same
+   `(p, w, r, s)` and the same conditional `mu` bound, and the word is
+   an aperiodic bounded dodger in the same separator family. Thue-Morse
+   and paperfolding have genuinely different structure (letter-1 density
+   `1/2` vs `2/3`; overlap-free vs Toeplitz), so the instrument is not
+   tuned to one combinatorial type: any binary code with a two-term
+   Mahler equation of the paper's form (3.1) and the mod-2 Hankel route
+   qualifies — `s_2 mod 2`, the `F/G_{alpha,beta}` families
+   (`beta != alpha + 1`), Stern and twisted Stern are the named next
+   members, each needing only its equation and mod-2 irrationality
+   checked. And with no imported theorem at all: since
+   `v_2(a_0 - a_1) = 8 < 19`, the map (code) `-> S` is injective, so at
+   most countably many codes are realized and **all but countably many
+   members of the family satisfy `n_min(j), Phi_j -> infinity`** — an
+   elementary counting fact (sign-blind, so never itself progress toward
+   the kill; the same argument runs on the twin). Conversely the code is
+   a function of any realizer (`T_0 = -n`,
+   `3^13 T_m = A_{eps_m} + 2^19 T_{m+1}`, one admissible letter among
+   `2^19` residues), so the family-wide statement "no member is
+   realized" is Collatz-hard, not a write-up gap — do not price it as
+   one. The instrument reaches inside the bounded-run face where
+   negativity and two-log cannot; it does NOT reach the middle band
+   (fixed equal-total macro alphabets force bounded runs), and it gives
+   no uniformity over adaptively chosen words — which is what L528
+   needs.
+   (c) **Deposit-flow strata — WALLED AS FRAMED, kept as descriptive
+   vocabulary.** On a fixed finite alphabet `t = (d_t, g_t)` put
+   `gamma_j = c_j/2^{N_j}`, `q_t = 3^{d_t}/2^{d_t+g_t}`,
+   `gamma*_t = (3^{d_t} - 2^{d_t})/(2^{d_t+g_t} - 3^{d_t})`, so
+   `gamma_{j+1} - gamma*_t = q_t (gamma_j - gamma*_t)`. The deviation is
+   the **3-adic valuation** `h_j = v_3(gamma_j - gamma*_{t_j})` — not an
+   Archimedean distance, and not the gate coordinate
+   `Gamma_j = c_j/3^{D_j}` (`gamma_j = 2^{rho_j} Gamma_j`). Separation
+   criterion: `gamma*_t = -(-1)^{g_t} (mod 3)`, so
+   `v_3(gamma*_s - gamma*_t) = 0` exactly when `g_s, g_t` have opposite
+   parity — any corner word alternating in `g`-parity has
+   `h_j = d_{t_j} <= d_max`, so **bounded dodging is generic over every
+   alphabet carrying both parities**. When adjacent separations vanish,
+   `h_j = d_{t_j} r_j` with `r_j` the current run length: bounded
+   deviation IS bounded runs. The three named strata (eventually
+   periodic, killed by plus-lane fixed-point negativity
+   `c_P/(2^{N_P} - 3^{D_P}) < 0`; Bugeaud-hugging, killed by two-log at
+   threshold `~2.9e3 rho_j`; bounded dodging) are neither disjoint nor
+   exhaustive, and the frame fails as a KILL decomposition on four
+   independent grounds, each a brick:
+   1. **No two-log domain here (height ceiling).** With
+      `M_j = Q_t c_j - P_t 2^{N_j}` (`gamma*_t = P_t/Q_t` lowest terms,
+      `v_3(Q_t) = 0`), `M_j != 0` on the plus lane because
+      `gamma_j > 0 > gamma*_t`, and the convergent ledger gives
+      `c_j < L 3^{D_j}`; hence `h_j <= D_j + O_alphabet(1)`, sharp
+      (attained by constant words). Hugging (`h_j > kappa rho_j` i.o.,
+      `kappa ~ 2.9e3`) then forces `rho_j/D_j < 1/kappa` i.o. —
+      near-criticality. On this route's alphabets
+      `min rho_j/D_j >= 21/250` (per-letter minimum, exact, both
+      alphabets), and the middle-band word itself attains `>= 136/875` —
+      against `1/2900`: **the hugging stratum is empty here**, and
+      two-log applies only on the near-critical face (e.g. the letter
+      `(53, 31)`, `3^53/2^84 = 1.0021`), disjoint from every alphabet
+      this route uses.
+   2. **Not exhaustive (the middle band).** `B^1 C^1 B^2 C^2 ...` is an
+      aperiodic corner word with `H2_2` at every index, `h = 3k` and
+      `4k` at the ends of stage `k` (unbounded), and
+      `h_j/rho_j -> 0`: outside periodic, outside bounded dodging, and
+      eventually below every fixed linear hugging threshold.
+   3. **Nonempty inside the full corner package (the constructed
+      enemy).** Every concatenation of `Q_0 = CA`, `Q_1 = CB` is NT with
+      a convergent ledger, satisfies `H2_2` at every index, and has
+      `h_j <= 4`; non-eventually-periodic codes give aperiodic words —
+      a continuum of bounded dodgers, so "corner meets bounded dodging
+      trivially" is dead at the word level. Finite-alphabet coherence
+      from the pooled audit still binds: a member keeping the anchored
+      `Phi_j` bounded would be a realized divergent orbit; the explicit
+      members instead have `Phi_j -> infinity`, as lever (b) proves.
+   4. **Not a repulsion instrument (locality).** Inside a run
+      `M_{j+1} = 3^{d_t} M_j` exactly, and at a switch `s -> t` at the
+      same index `Q_s M_j^{(t)} = Q_t M_j^{(s)} +
+      Q_s Q_t 2^{N_j} (gamma*_s - gamma*_t)`; hence
+      `h_j = d_{t_j} r_j + min(h_before, sigma_last-switch)` whenever
+      those two valuations differ — `h_j` sees only the current letter,
+      the current run length, and the previous letter, outside the
+      resonance case `h_before = sigma` at a switch, where only the
+      inequality `h_j >= d_t r_j + sigma` holds locally (the height
+      ceiling caps resonance excess globally, so the consequences are
+      unaffected). Gap 5 needs a functional that grows with the whole
+      prefix; `h_j` is determined by bounded local data, and its growth
+      inside a run is automatic — a multiplication by `3^d` carrying no
+      information about any realizer. The two-log kill's translated
+      content ("runs no longer than `~kappa rho_j/d`") is supplied for
+      free by the corner package.
+   **Reopening condition:** a stratification whose defining functional
+   is not prefix-local — one that changes when the prefix changes at
+   fixed current run and letter. `Phi_j`, `n_min(j)`, lever (b)'s
+   `log2 n_min^+(j) - delta_j`, and lever (d)'s sign target all qualify;
+   `h_j` and every function of it do not. The staircase-Padé wedge is
+   orphaned with this lever — its stated target was a valuation bound on
+   the same deviation — and must be re-posed on a non-local functional
+   before it is priced again; the pre-Padé probe (see the probe record)
+   found no cheap kill of the wedge either.
+   (d) **SIGN-RIG (adelic sign rigidity).** The positive `+1` deposits
+   make the real limit of `-Gamma_J` strictly negative, while the same
+   rational partial sums converge 2-adically to the unique realizer. The
+   target: this 2-adic limit admits no positive-integer value under
+   NT + convergent ledger + H2_V — the face in adelic coordinates, no
+   discount claimed. A1's top-window boundary case and the many-log wrap
+   event `|Gamma_j - g| < 2^{-rho_j}` (`g` a positive integer) are the
+   SAME event — where RATE and SIGN-RIG meet (inherited from the
+   merge-side scout record; the identification is gate content and was
+   NOT re-verified with this filing). The first posable subface is
+   `d_j <= V` for every `j`, plus NT. Scope correction: H2_V bounds only
+   the clearance cone (`Q_r <= 5V`); it does NOT bound the deposit
+   exponents or imply a finite alphabet. Uniformity over an ADAPTIVELY
+   CHOSEN word from the NT-and-H2 class remains the species any
    surviving lever must prove.
 6. HELD —
    [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]](5)
@@ -285,6 +458,45 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   `6,543,101,591`); 17,918 random hops obey the three-term defect bound and the
   localization implication with no exception, and the H2 constant chain is
   clean on 17,632 grid points.
+- **Window collapse, wrap census** (additive to the pooled audit, which
+  supersedes the old identity verdicts): the exhaustive wrap census was
+  reproduced — 323,847 prefixes, 2,839,993 offsets, 6,286 wraps, all at
+  `t - N = -4`, none at or right of the endpoint. Finite ensemble only.
+- **Adversarial corridor beam** (scout record, not rerun here): a
+  width-256 search with forced depth growth reached about quadratic
+  growth in `log2 n_min^+ - delta`, 452 bits at 40 blocks, saturating
+  its information floor `~ N_j - 2j`. Calibration; width pruning forbids
+  an asymptotic conclusion.
+- **Re-entry sharpening**: the exact identity
+  `log2 G_j - rho_j = log2((n+1) P_j) - delta_j` explains why every
+  realized corner orbit eventually re-enters at every index; only
+  returns at growing depth remain informative.
+- **Greedy dodge**: the scout's deterministic greedy adversary on
+  `{(2,1), (3,1), (4,2)}` was reproduced through 300 blocks with maximum
+  3-adic deviation 4. The merge-side scout record also reports 1,022
+  forced two-term reductions with zero failures; that separate count was
+  not rerun here.
+- **Infinite dodge (the constructed enemy)**: the separator-code
+  construction turns the finite signal into a proof-level infinite
+  enemy — maximum deviation 4 for every binary code, one free bit per
+  two blocks. Exhaustive finite exercise: all `CA/CB` codes through 10
+  half-macros (`evidence/main.py`: 1,024 length-10 codes, 20,480 letter
+  prefixes, maximum exactly 4; the probe run also censused 2,046
+  all-length words at 18,434 half-macro prefixes and the 510 balanced
+  words at 3,586 macro prefixes). The older `BC/CB` construction remains
+  only as the secondary valuation stress family (2,046 words, 18,434
+  pair prefixes, maximum deviation 8).
+- **Valuation-cost probe (pre-Padé)**: on the Thue-Morse member, 1,280
+  exact `(j, C, t)`-forms at `j = 8, 16, ..., 512`,
+  `C in {1, 4, 16, 64}`, `|t - N_j| <= 2`, had no full-conductor hit;
+  the maximum excess above the height capacity
+  `floor(log3(C 3^{D_j}/2^{N_j}))` was 6. A deterministic pair-code beam
+  (width 256, exhaustive only through 8 pairs) found maximum excess 9 at
+  110 pairs and no full hit through 128 pairs — on the secondary `BC/CB`
+  family, not the separator family. Calibration data, not a valuation
+  theorem: the wedge survives this probe, and a cheap kill would need an
+  explicit asymptotic family with full-depth valuation at sub-two-log
+  height.
 
 ## Fences
 
@@ -295,21 +507,32 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   fixed-integer-at-unbounded-precision demand of
   [[spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual/_index|post_floor_residual]]
   is met structurally: one integer sits in every cylinder.
-- **EMPTY-II as stated does not suffice**: family mismatch — the
-  enemy's conductors `3^{D_j}` (kernel face) and
-  `Delta_j = 3^{D_j} - 2^{N_j}` (near-critical S-units at calibrated
-  distance `rho_j`) are outside the CF-ladder rung family, and
-  L557(c) (tier 1 read live) forbids transport — the two-prime coset
-  minimum operates within ONE conductor, never across families. (L596,
-  which carried the same fence beside a duality lemma, is refuted on
-  the live ledger (tier-1 mark off); the fence here stands on L557(c)
-  alone and consumes nothing from L596.) Opt-in: re-cut the
-  family specification to the enemy-anchored family with the deposit
-  recursion as its native transport law.
-- **Baker/two-log is an order short** (`B^2 log y` against the needed
-  `nu_3 >= D_j`), with the mechanism now exact: two-log reaches only
-  the fixed-point-hugging stratum (threshold `~2.9e3 · rho_j`), and the
-  deviation cocycle shows the dodge is constructive and generic. The
+- **EMPTY-II as stated does not suffice**: family mismatch — its
+  CF-ladder family does not contain the enemy conductors `3^{D_j}`
+  (kernel face) or the near-critical S-unit gaps
+  `Delta_j = 3^{D_j} - 2^{N_j}` (at calibrated distance `rho_j`).
+  L557(c) (proved, tier 1 read live) establishes only the exact
+  conductor disjointness: among positive powers of three the sole
+  S-unit conductor is `3`, so the `3^q` faces with `q >= 2` are outside
+  the S-unit family; it explicitly supplies no transport theorem, and
+  it forbids an identification of the printed conductor families, not
+  every conceivable future transport. L596 stands repaired on the live
+  ledger (proved, tier 0) and carries the same L557(c) wall internally;
+  this fence rests on L557(c) alone and consumes nothing from L596.
+  Opt-in/reopening condition: construct a native
+  transport into the enemy-anchored family with the deposit recursion
+  preserved; a family resemblance or slot renaming does not suffice.
+- **Baker/two-log has no domain on this route's alphabets** (and is an
+  order short — `B^2 log y` against the needed `nu_3 >= D_j` — on the
+  near-critical face where it does apply): two-log reaches only the
+  fixed-point-hugging stratum (threshold `~2.9e3 · rho_j`), and the
+  height ceiling `h_j <= D_j + O(1)` makes that stratum EMPTY unless
+  `rho_j/D_j < 1/kappa` infinitely often — near-criticality, excluded
+  exactly on both route alphabets (`min rho_j/D_j >= 21/250` per
+  letter; the middle-band word attains `>= 136/875`) and live only on
+  near-critical letters such as `(53, 31)`. The dodge is moreover
+  constructive and generic (the separator family, lever (c) brick
+  3). The
   species "p-adic many-log with constant polynomial in the reset count"
   is graded against the published frontier at theorem level: the record
   product-form constant is super-exponential in the number of logs (Yu,
@@ -324,8 +547,8 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   family is exactly the orbit-word family). What transfers is the Padé
   MACHINERY, not any theorem: the staircase-Padé program (interpolation
   at the deposit staircase's exponent pairs, degeneracy horn forced to
-  exhibit realization) is the posed wedge on the dodging class, its
-  first increment the exact `r = 2` determinant test. That test is run
+  exhibit realization) was the posed wedge on the dodging class. Its
+  first increment, the exact `r = 2` determinant test, is run
   (exact rational arithmetic, exit-determining): the literal
   Palojärvi–Seppälä `m = 2, k = 1, t = 1` determinant is nonzero on all
   4,032 ordered distinct regime pairs `1 ≤ d_i, g_i ≤ 8`, with ratio to
@@ -336,10 +559,13 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   `α_s = 3^s(q−1), t_s = 3^{−s}` admit no exception, so the source's
   Taylor-log system is out of its p-adic convergence domain on this
   family at every parameter. The literal Taylor-log transplant is dead
-  as an all-parameter algebraic obstruction; the surviving program owes
-  a genuinely different analytic function system or an interpolation
-  scheme not expanding `log(1 + αt)` at `q − 1` — that design
-  obligation, not the determinant, is the wedge's open first step.
+  as an all-parameter algebraic obstruction. The wedge is moreover
+  ORPHANED with lever (c)'s wall, since its stated target was a
+  valuation bound on the prefix-local deviation. A re-pose owes BOTH a
+  non-local functional target and a genuinely different analytic
+  function system (or an interpolation scheme not expanding
+  `log(1 + αt)` at `q − 1`) — those design obligations, not the
+  determinant, are the wedge's open first steps.
 - **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate
@@ -356,7 +582,7 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   plus shortcut map, which preserves the nonpositive half-line, and equality is
   excluded because `c_j` is odd and `c_j = -2^{N_{j-1}+d_j} mod 3`, so
   `3^{D_j}` never divides it. The margin is thin: an engineered shrinking word
-  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999279` at
+  reaches `(n_min + Gamma_j)/2^{N_j} = 1594208/1594323 = 0.9999278...` at
   `N_j = 233`. No size argument can prove A1 — the orbit-positivity step is
   load-bearing, and it needs the finite-word cylinder bijection (the
   divisibility class *is* the parity cylinder, and the parity vector of the
@@ -389,7 +615,10 @@ never duplicate: a repulsion statement proved for either face's residue
 transfers its content through (MASTER), and the (RES)-family object of
 the retired door program is this object with the CT hypothesis swapped
 for NT. The two faces are moreover WELDED through the bank (candidate
-identities, audit owed, exact at every checked block):
+identities audited at the pooled gate, tier 0 author record: the weld,
+its boundary cases, and the displayed consequences survived that audit
+and remain exact identities — this promotes nothing and proves no
+repulsion):
 `2^{delta_0} C_j = c_j - Delta_j` (the mantissa carry is the value
 carry minus the S-unit gap — the two ledgers are one object at
 L557(c)'s conductor family) and, on realized orbits,
@@ -405,7 +634,7 @@ reading.
 
 ## Evidence
 
-`evidence/main.py` (exit 0 = green, ~2 seconds) checks exactly: the
+`evidence/main.py` (exit 0 = green, a few seconds) checks exactly: the
 per-step carry law against the deposit recursion and (MASTER) on all
 147 blocks of the four honest transients; the anchor factorisation with
 the exact even-step bank product; the pinch identity on all 140
@@ -424,11 +653,30 @@ nonpositive); defect localization and the three-term bound on 8,609
 deterministic hops; the coherence-enemy chain (`K = 4, 3236`, next
 depth `6,543,101,591` held modularly, `ord_{3^k}(2) = 2*3^{k-1}`); and
 the `3x-1` twin 3-cycle break-site exhibit (negative deposits, bank
-`(8/9)^j < 1`, minus-lane closure exact). Every check is
-exit-determining, count-pinned, and mutation-audited (the record is in
-`evidence/_index.md`). What the leg cannot do is seek the falsifier
-that matters — a divergent orbit; it exists to stop a wrong identity,
-recursion, or normalization from being built on.
+`(8/9)^j < 1`, minus-lane closure exact). The lane-B probe extension
+checks exactly: the separation criterion on all 31 supercritical
+letters at `d, g <= 9` (930 ordered pairs, `v_3 = 0` iff opposite
+`g`-parity); `h_j = d_{t_j}` on all 1,296 four-letter-period
+parity-alternating words; the height ceiling `h_j <= D_j` on the
+separator Thue-Morse word, a `C^120` run, the middle band, and
+`(53,31)^40`, with the exact hugging-domain verdict
+(`3^{2900 d} > 2^{2900(d+g)+d}` for the route letters, reversed for the
+supercritical near-critical `(53,31)`); the counting kill on both macro
+families (common totals, `v_2(a_0 - a_1) < N`, zero collisions over all
+`2^12` codes, the first-difference law on all 4,032 ordered length-6
+pairs); the constructed enemy exhaustively (all 1,024 length-10 `CA/CB`
+codes, 20,480 letter prefixes, maximum deviation exactly 4, plus the
+Thue-Morse member's full corner package); the middle band through 20
+stages (`h = 3k/4k` at stage ends, ratio bound strictly decaying); the
+unified display `(U+)` with the weld and the `n_min^+` congruence
+identification on all 199,287 mantissa words at letters `<= 3`, length
+`<= 5`; and the locality identities (RUN)/(SWITCH) with the
+`h_j = d r_j + min(h_before, sigma)` formula on five words including
+the `(A^5 B^7)^6` resonance-adjacent run word (max `h = 23 = 3*7 + 2`).
+Every check is exit-determining, count-pinned, and mutation-audited
+(the record is in `evidence/_index.md`). What the leg cannot do is seek
+the falsifier that matters — a divergent orbit; it exists to stop a
+wrong identity, recursion, or normalization from being built on.
 
 ## Lens
 
@@ -443,15 +691,23 @@ cannot enter.
 
 ## What would sharpen this
 
-The posed sub-problem, in order: (1) the rate statement on the
-mantissa-`G` normalization at any unbounded rate, uniform over adaptively chosen corner
-words — the only surviving content of lever (b), since the normalizations are
-equivalent as criteria; (2) the many-log pose on the deposit recursion at the
-enemy-anchored family, for which the S-unit weld
-`c_j = Delta_j + sum 3^{D_j-D_i} 2^{N_{i-1}+d_i}(2^{g_i}-1)` is the native
-transport and supplies no descent by itself; (3) gap-4 lemma (iii) for the
-corner class, where the only surviving enemy shape is defects at infinitely
-many non-H2 indices, each paying a depth jump past the elapsed hop count — an
-H2-to-all-indices theorem would close it, and a cofinal reset clause will not;
-(4) the windowed pose only if a new estimate on the deterministic
-power-of-two orbit appears. A theorem of shape (1) or (2) closes gap 5.
+The posed sub-problem, in order: (1) attack SIGN-RIG on the
+bounded-depth subface (`d_j <= V` for all `j`, plus NT) — the only
+surviving lever with a posable finite-parameter first instance; (2)
+prove RATE uniformly over adaptively chosen corner words (the explicit
+transcendence members calibrate but do not bound the adaptive
+adversary); (3) build an instrument for the middle band (growing-run
+words, `h_j` unbounded, `h_j/rho_j -> 0`): it survives fixed-point
+negativity, it is outside the two-log domain (height ceiling), and no
+macro-series argument reaches it (fixed equal-total macro alphabets
+force bounded runs) — the only enemy face with NO current instrument;
+(4) the staircase-Padé wedge only after it is re-posed on a
+non-prefix-local functional (its stated target was a valuation bound on
+the deviation, which is prefix-local); only then price the `r = 2`
+determinant test — reopening the "wedge dies cheaply" branch requires
+an explicit asymptotic family achieving full-depth valuations at
+sub-two-log height, not a larger finite excess; (5) gap-4 lemma (iii)
+for the corner class, unchanged: an H2-to-all-indices theorem would
+close it, and a cofinal reset clause will not; (6) the windowed pose
+only if a new estimate on the deterministic power-of-two orbit appears.
+A theorem of shape (1) or (2) closes gap 5.

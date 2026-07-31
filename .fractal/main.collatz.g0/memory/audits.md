@@ -1103,3 +1103,121 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 2.12 — the unconditional corner m-floor (NEW-A + the L2 floor chain) and the saturation measurement
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 03:19:56 UTC 2026. **Iteration:** 2.12.
+
+**Central claim audited:** the staged lead of record
+(`tmp/resolve/promote/unconditional_corner_m_floor/`) — the
+unconditional corner m-floor: every T-cycle at the corner cell
+(K, A) = (q₄₃, p₄₃) has m ≥ 92 local minima, derived from L2's cycle
+equation (tier 2), the +1 run law, and Θ computed at the cell ALONE —
+no verification floor, no Hercher Thm 21/21′, no printed SdW 3(d), no
+X* (whose consumption would be circular) — together with its
+saturation half: the same counting family provably cannot output
+m ≥ 93 at any admissible floor (threshold 49.4044 bits, deficit 23.85
+bits against the L2(c)-forced floor x ≥ ⌈F⌉ = t₀+1 > Θ). Audited
+beside it: the attack's Claim A (the m = 2 two-block kill, conditional
+on the window) with CONVERGE's oddpart re-reading and RESOLVE's a ≤ 72
+amendment, the D-identity family, the twin certificate, and the door
+FOURTH AMENDMENT + map g1 text the manifest stages.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh computation in this seat's own hands
+(`tmp/review_rerun_212/audit_212.py` — implementation sharing no code
+with the three prior seats; own Decimal chain at precisions 120 AND
+260, own CF reconstruction, own cap formula, own exact DP allocator,
+own twin orbit in exact rationals): **REVIEW AUDIT PASS, 0 failures,
+23 checks, printed output read.** Highlights: t₀ =
+11235001691093021257301 at both precisions; frac(Θ) = 0.43887,
+log₂(Θ−F) = −1.2029e20 (so ⌈F⌉ = t₀+1 > Θ — the floor chain is valid);
+(K, A) = (q₄₃, p₄₃) by unique hit at index 43 in my own convergent
+rebuild; the scan at Y = 2^84−1, ε = 2^−70: every m ∈ [1, 91] excluded
+at every ν, m = 92 survivors exactly ν ∈ {1, 2} (RESOLVE's correction
+confirmed against CONVERGE's ν = 1 prose), printed ratios reproduced
+(0.947400 at m=91/ν=1; 1.501612 at m=92/ν=1); saturation table
+1.499970 / 0.946375 / threshold 49.404414 / deficit 23.846 forced,
+24.463 window-top (RESOLVE's relabeling confirmed); both verdicts
+robust at the weaker (Θ−1)/2 floor (1.479003/0.933147); the twin's
+mirrored product EXACTLY 2048/2187 = 2^11/3^7 in Fractions on my own
+(3n−1)/2 orbit of 17 with run law v₂(x−1) at both block starts; (R2)
+exact on 3,000 random segments. (b) Hand re-derivations this seat: the
+run law (T(u)+1 = 3(u+1)/2 for odd u, so the run is v₂(u+1)); (R2)
+from the run law plus e_j halvings; (R4) by multiplying (R2) around
+the cycle (3^K Π z_j Π(1+ε_j) = 2^A Π z_j); the climb-cap iteration
+W_{j+i} ≤ δ^i W − (1−ε)(δ^i−1)/(δ−1) summed to cap(w,n) = wG_n −
+(G_n−n)(1−ε)/(δ−1); ρ_min = Σ 3^{K−i}2^{i−1} = 3^K − 2^K by geometric
+sum, matching L2(c)'s equality clause read live (tier 2, all-odds-first);
+the ν-split soundness (every assignment conservative: W₁ < log₂(x_cap+1),
+other run starts ≤ log₂(Y+1), runs ≥ 1 summing to m); the threshold
+guard Y ≥ m/ln(1+1/Θ) making ν ≥ 1; no circularity in the 2^{−73}
+per-step slack (it consumes (R0)'s floor, which is climb-independent);
+negative cycles impossible at the cell (Δ > 0 with ρ > 0 forces
+x₀ > 0), so "every T-cycle" is warranted. (c) The cited rows read
+live: L2(c)+(d) state exactly what (R0) consumes (3^k − 2^k ≤ ρ with
+the equality shape; minimum rotation x = ρ/Δ) at tier 2; L3(i) is the
+product identity the page honestly credits its (R4) to (regrouped by
+block); L4's row carries "m ≥ 92 unconditional at the published floor
+… m ≥ 93 is not free" and L119's row carries the three conditional
+legs (floor, Thm 21/21′ via L183's gap record, printed SdW 3(d)) —
+the hypothesis-reduction value claim is exactly right. (d) The
+RESOLUTION spot-check (one verdict re-run): the staged evidence
+engine copied to my scratch printed `RESULT PASS` exit 0 fresh this
+session — the record says what the artifact says. (e) Record
+integrity: all three records current (`2.12` first lines);
+CONVERGENCE.md stamp claude-opus-5 matches the deployed 04-CONVERGE
+pin; RESOLUTION.md stamp claude-fable-5 matches 05-RESOLVE; both
+detached seats archived the 2.11 leftovers before writing; ATTACK's
+activity row ($5.13, 26.7 min) fired the plan's sub-$15 novelty alarm
+and CONVERGE ran the mandatory anchor test with the right answer (not
+a bare m = 1 re-coordinatization, but the same shape; the honest
+mechanism reading — the +1 run law re-encoded — is CONVERGE's §Claim A
+disagreement, which I endorse after checking R = Δ·oddpart(y+1) on the
+one existing integral closure via RESOLVE's leg 2 sweep).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's five
+per-claim verdicts (Claim A HELD at candidate; Claim B identities HELD
+with the scaling diagnosis DOWNGRADED — confirmed wrong by RESOLVE's
+DP and by my C-legs: the counting family alone kills every m ≤ 91, so
+the D(Q) route is dominated below 92 and saturated at 92; twin HELD
+strengthened; engine HELD; bar split — zero purchase HELD, "new lift"
+DOWNGRADED); RESOLVE's three defect findings with exact fixes (NEW-A's
+bare "x > 2^73" repaired by the L2(c)+(d) floor chain; NEW-B's
+defective floor derivation replaced; the 24.46/23.85 deficit
+relabeling) — all three verified in my own arithmetic; the manifest's
+supersession (Item 1's staged page replaces CONVERGE's NEW_A/NEW_B
+drafts with the fixes folded). Novelty facts of record: Claim A's
+conclusion and NEW-A's conclusion are already published
+(Simons 2005/Hercher 2023) and in-tree (L119/L4 tier 1); the
+contribution is the hypothesis list at the one cell the corner map
+needs, and both records say so plainly. Breakthrough flag: NONE,
+concurred by all three seats and this one.
+
+**Also of record:** the two walling bricks are theorem-grade — the
+counting/climb route to m ≥ 93 at the corner is DEAD (Θ < x forced by
+L2(c), cap(92, 73.2504)/K = 1.49997 > 1), and any m ≥ 92 derivation
+consuming X* is CIRCULAR at this cell (X* = L240's
+ceil(1/(Λ−wsum(q'))), computed under the m = 92 hypothesis — read
+live). p3_asymptotic_bridge COMPLETED mid-iteration (32B0120C, p7):
+MANAGE-of-record already provisioned; its FENCE-2 item proposes no
+text change on this node's surface.
+
+**Fingerprint addendum (computed after all writes — the filings from
+both promote trees, the intake wave (a)–(d) repairs, the map
+reconciliation edits, the memory fold, and the post-mortem; the full
+gate battery ran to completion green before this token, paying the
+2.11 boundary-cut debt, and the regenerate-on-demand trees were
+verified absent):** `16ee025107f6e572b68158edcdc7524d42fc6863`, from
+the worktree root via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

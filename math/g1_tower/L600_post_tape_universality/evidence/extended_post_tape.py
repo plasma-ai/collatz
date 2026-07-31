@@ -7,7 +7,10 @@ especially transient bank-rise exits".  This script tests the extension:
   On the Mersenne post-tape family, q may be taken ANYWHERE in its residue
   class mod 2^H (q -> q + t*2^H, still odd, still solving f(q) = R(w)).
   As t grows, y = (9^q-1)/8 -> infinity while its length-H parity word (hence
-  every depth, gap, pd flag and clearance inside the window) is FIXED.
+  every depth and every gap COMPLETED inside the window) is FIXED.  pd flags
+  and clearances read data beyond the window and are NOT claimed fixed
+  across the class (the card's CLEARANCE FENCE); this script checks the
+  completed in-window data only, at the t-values it enumerates.
   THEOREM U's window then pins the bank comparison:
 
       m' <= m   <==>   (2^{d'+g} - 3^d) * m >= 2^g - 1,

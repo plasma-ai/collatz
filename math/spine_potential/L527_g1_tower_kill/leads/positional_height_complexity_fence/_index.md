@@ -5,7 +5,13 @@ desc: |
   reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
   the positional height H_w(N) = P_N(1+S_N) makes the firing class the
   purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
-  is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+  is EXACTLY the mechanism's M-uniform firing class. Now two-sided: the
+  factor-height inequality (every factor's supercritical excess is under
+  log2(H*+1)) and the positional-height dictionary
+  (1/2) 2^E <= H* <= (1+O_N) 2^E identify the positional height with the
+  maximal window excess up to the ones-count's log, so DIV* is a
+  window-density condition up to log N, and any height envelope caps all
+  runs -- hence all pd depths -- at O(log of the envelope). Two branches: any
   DIV* word of polynomial positional height and SUBEXPONENTIAL subword
   complexity has no nonnegative-integer realizer (the G = 0 branch the
   filed growth-grading skips -- there the complexity floor is 2^{N/D},
@@ -20,14 +26,27 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:28:07Z
-updated: 2026-07-30T21:30:09Z
+updated: 2026-07-31T04:31:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/_index|evidence/]]: Exact evidence for the positional height-complexity fence. main.py (no
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/_index|evidence/]]: Exact evidence for the positional height-complexity fence.
+fhi_main.py (no arguments, exit 0 = green, CHECKS=9): LEMMA 2' against
+every window of every length on seven structurally different words;
+LEMMA 1' on the same; COROLLARY R' at t in {4,8,16,32,64}; the exact
+suffix-multiplier identity at 18 sample N per word; the least-good-q
+table rows (the no-argument gate covers 2 <= K <= 7; the K = 8 row
+reproduces via fhi_main.py <out.json> 8, ~6 min, deliberately not the
+gate). fhi_dictionary.py (no arguments, exit 0 = green, CHECKS=10):
+THEOREM D' both bounds at every N over every factor on ten words, no
+floating-point log2(3) -- every comparison an exact Fraction
+comparison -- with four controls pinning the statement's shape (the
+half-coefficient mutation, the (1+O_N) mutation, the per-time
+all-window regression on 0^m 1 words, the H*-form control).
+main.py (no
 arguments, exit 0 = green): three independent computations of the
 positional height H_w agree (cylinder carry, P(1+S), seed-1 trajectory);
 LEMMA 1's exact integer ceiling on five structured and pseudorandom
@@ -98,6 +117,113 @@ This is
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
 `U`-ledger read positionally: the same `3/2`-per-odd-step accounting applied to
 the seed-`1` trajectory rather than to a hypothetical realizer.
+
+## The factor–height inequality and the positional-height dictionary
+
+Rungs per clause: LEMMA 1′, LEMMA 2′, THEOREM D′, COROLLARY R′, and
+COROLLARY F′ are **Proved** (own chain, tier 0); the F1-face reading at the
+end is **prose judgment**, labelled. Evidence: `evidence/fhi_main.py` and
+`evidence/fhi_dictionary.py` (run commands on the evidence card).
+
+> **LEMMA 1′ (ceiling, ones-count form).** For every word and every `N`,
+> ```
+> H*_w(N) + 1 <= 2 (3/2)^{O_N},
+> ```
+> hence `1 + log₂(H*_w(N)+2) ≤ 3 + O_N·log₂(3/2)`.
+
+*Proof.* Exactly LEMMA 1's proof, keeping the ones-count: with `U_j = H_w(j)+1`,
+`U` is multiplied by `3/2` on each one and satisfies `U_{j+1} = (U_j+1)/2 ≤ U_j`
+on each zero (as `U_j ≥ 1`), so `U_j ≤ (3/2)^{O_j}U_0 ≤ 2(3/2)^{O_N}` for every
+`j ≤ N`. ∎
+
+This is LEMMA 1 with `N` replaced by `O_N`; it bites only on zero-heavy words and
+is recorded because Corollary F′ below reads the ones-count.
+
+> **LEMMA 2′ (FACTOR–HEIGHT INEQUALITY, the lower-bound companion).** For every
+> word `w`, every `N`, and every factor `v` of `w[0..N)`,
+> ```
+> H*_w(N) + 1 > 3^{O(v)} / 2^{|v|},
+> ```
+> where `O(v)` is `v`'s ones-count. Equivalently, writing
+> `E_w(N) := max{ O(v)·log₂3 − |v| : v a factor of w[0..N), the empty factor
+> included }` for the maximal supercritical window excess (so `E_w(N) ≥ 0`),
+> `log₂(H*_w(N)+1) > E_w(N)`.
+
+*Proof.* Let `v` occur at `[i, i+|v|) ⊆ [0,N)`. With `U_j = H_w(j)+1`: `U` is
+multiplied by exactly `3/2` on each of `v`'s `O(v)` ones and by more than `1/2`
+on each of its `|v| − O(v)` zeros (`U_{j+1} = (U_j+1)/2 > U_j/2`, as `U_j > 1`
+because `H_w > 0` throughout from `H_w(0) = 1`). So
+`U_{i+|v|} ≥ (3/2)^{O(v)}2^{−(|v|−O(v))}U_i = (3^{O(v)}/2^{|v|})U_i > 3^{O(v)}/2^{|v|}`
+(the first comparison is an equality when `v` has no zeros; the final strictness
+is `U_i > 1` either way), and `H*_w(N)+1 ≥ U_{i+|v|}`. For the empty factor the
+claim is `H*_w(N)+1 > 1`, i.e. `H*_w(N) > 0`, immediate from `H_w(0) = 1`. ∎
+
+> **COROLLARY R′ (runs).** If `1^t` is a factor of `w[0..N)` then
+> `H*_w(N) > (3/2)^t − 1`.
+
+> **COROLLARY F′ (full language forces height).** Let `R_w(K)` be the appearance
+> horizon (`1 +` the largest first-occurrence start of a length-`K` factor —
+> under this convention `p_w(K) ≤ R_w(K)` for every word, since distinct factors
+> have distinct first-occurrence starts, all `< R_w(K)`) and `h_K := R_w(K)+K`.
+> If `p_w(K) = 2^K` then `1^K` occurs inside `w[0..h_K)`, so
+> ```
+> H*_w(h_K) > (3/2)^K − 1     and     1 + log₂(H*_w(h_K)+2) > 1 + K·log₂(3/2).
+> ```
+> More generally, for any `K` and any factor `v` of `w[0..h_K)`,
+> `log₂(H*_w(h_K)+1) > O(v)log₂3 − |v|`.
+
+> **THEOREM D′ (POSITIONAL-HEIGHT DICTIONARY — LEMMA 2′ made two-sided).** Write
+> `ε(i,j) := (O_j − O_i)log₂3 − (j − i)` for the supercritical excess of the
+> window `[i,j)`, so `E_w(N) = max{ε(i,j) : 0 ≤ i ≤ j ≤ N}` (the empty factor
+> included, `E_w(N) ≥ 0`). Then for every word and every `N`,
+> ```
+> (1/2)·2^{E_w(N)}  <=  H*_w(N)  <=  (1 + O_N)·2^{E_w(N)},
+> ```
+> i.e. `log₂H*_w(N) = E_w(N) + θ` with `−1 ≤ θ ≤ log₂(1+O_N)`.
+
+*Proof.* L601's `C_N = Σ_{k<N, ω_k=1}3^{O_N−O_{k+1}}2^k` divided by `2^N` and
+added to `P_N` gives the exact expansion
+
+> `H_w(j) = 2^{ε(0,j)} + ½·Σ_{k<j, ω_k=1} 2^{ε(k+1,j)}` — **the `½` is
+> load-bearing** — whose window-starts are `0` and the one-successors.
+
+*Upper:* at each `j ≤ N` the expansion has `1 + O_j` terms, each at most
+`2^{ε(i,j)} ≤ 2^{E_w(N)}` and all but the first carrying the coefficient `½`, so
+`H_w(j) ≤ (1 + O_j/2)·2^{E_w(N)} ≤ (1+O_N)·2^{E_w(N)}`; take the max over `j`.
+*Lower:* by LEMMA 2′ at a maximising factor, `H*_w(N) + 1 > 2^{E_w(N)}`. If
+`2^{E_w(N)} ≥ 2` this gives `H*_w(N) > 2^{E_w(N)} − 1 ≥ ½·2^{E_w(N)}`; if
+`2^{E_w(N)} < 2` then already `H*_w(N) ≥ H_w(0) = 1 > ½·2^{E_w(N)}`. ∎
+
+The lower half is deliberately **not** argued from the expansion: a maximising
+window absorbs ones leftward (extending across a one raises the excess by
+`log₂3 − 1 > 0`), so its start is `0` or a zero-successor — and zero-successor
+windows are exactly the ones the expansion does not carry. Per-time the
+expansion cannot give the bound at all: on `0^m1` (`m ≥ 3`),
+`H_w(m+1) = 3/2^{m+1} + ½ < ¾ = ½·2^{E_w(m+1)}`. The two-sided statement is
+about `H*`, and its lower half is LEMMA 2′; `evidence/fhi_dictionary.py` pins
+this with a regression control.
+
+**Consequences.**
+
+- **`DIV*` is a window-density condition up to `log N`:**
+  `E_w(N) → ∞ ⟹ DIV*(w) ⟹ E_w(N) + log₂(1+O_N) → ∞`.
+- **A height envelope caps every window:** `H*_w(N) ≤ Φ(N)` gives
+  `O(v)log₂3 ≤ |v| + 1 + log₂Φ(N)` for every factor `v` of `w[0..N)`, and every
+  `1`-run in the prefix has length `< κ·(1 + log₂Φ(N))`, `κ = 1.70951`.
+  **Polynomial positional height caps all runs — hence all pd depths — at
+  `O(log N)`.** So an L527 counterexample of polynomial positional height has H1
+  depths growing no faster than logarithmically. This reaches the
+  positive-entropy polynomial-height case that this page's COROLLARY 3 does not
+  (COROLLARY 3 needs `p_w(K) = 2^{o(K)}`).
+
+**Contrapositive reading, which is the usable direction.** A height ceiling
+forbids supercritical windows: if `H*_w(N) ≤ B` then **every** factor `v` of
+`w[0..N)` obeys `O(v)·log₂3 ≤ |v| + log₂(B+1)` — a uniform per-window density
+ceiling with additive slack `log₂(B+1)/log₂3`, positional, with no realizer and
+no per-orbit constant. In L261's face vocabulary: a bounded-height prefix has no
+`F2` (supercritical) window at all beyond that slack, so it lives entirely on the
+`F1` side. **Prose judgment** on the face identification; the inequality itself is
+*Proved*.
 
 ## The fence
 
@@ -188,11 +314,15 @@ Neither branch consumes `H1`; it enters only to place the statement inside
 L527's supply class.
 
 > **RESIDUAL (exact).** TIF\* remains open exactly on
-> `{w : DIV*(w) ∧ H1(w), liminf_K H*_w(p_w(K))/2^K > 0}`, and on the sub-part
-> of that set with exponential height and positive complexity entropy **no
-> refinement of this mechanism can ever fire** — the CAP LAW of
-> `height_complexity_collision` fences it (`Φ(n) ≥ 2^{γn}` with
-> `p_w(K) ≥ 2^{hK}` gives `Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K+2` at every `K`).
+> `{w : DIV*(w) ∧ H1(w), liminf_K H*_w(p_w(K))/2^K > 0}`. On the sub-part of
+> that set with memberwise exponential height and memberwise exponential
+> complexity, the corrected CAP law carried by
+> `height_complexity_collision` (its content now lives in
+> `band_to_digit_transfer`'s demand-law flank) localizes this mechanism's
+> possible firing to the finite range `1 ≤ K < K_0(γ,h)` — eventual finite
+> localization, **not** a fence: the finite range is undischarged, a fixed
+> hypothetical realizer can still be killed at one small `K`, and no broad
+> entropy/height class is thereby placed beyond every refinement.
 
 Nothing here closes L527, closes a map gap, or licenses a "reduction" label:
 the fourth-lane identification of L527's demand with the dual-completion normal

@@ -45,7 +45,7 @@ statement: |
   a finite computation warranting no infinite assertion by itself.)
   And w is not realizable as an infinite positive integer orbit:
   every fixed entering value is excluded at some prefix length by
-  L584's Theorem C (tier 0, cited; all-scale values-form exclusion;
+  L583's Theorem C (tier 0, cited; all-scale values-form exclusion;
   B_safe >= h'-2 unbounded along the rung ladder), the tail
   sentence being L362's. [map: T, shortcut clock; tail-window
   coordinates; the width increment W -> W+1 is load-bearing in
@@ -56,9 +56,9 @@ depends_on:
   - L325
   - L326
   - L362
-  - L584
+  - L583
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T18:43:38Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # g2_divergence/div/L581_supercritical_count_escape

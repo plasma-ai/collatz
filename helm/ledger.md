@@ -18,10 +18,13 @@ captain; present state only — history is git's job. Figures in USD.
 ## Ceiling
 
 Program: **100,000**, sponsor-committed for the full campaign. The solve
-campaign sails under the full program ceiling. **The goal is to solve for under
-50,000** — the ceiling is the wall, never the aim. Captain-side orchestration
+campaign sails under the full program ceiling. **The objective function is
+singular: maximize the probability of solving the conjecture inside the 100,000
+— no hedging.** The sub-50K figure is an aspiration, never a binding aim: it
+yields wherever it conflicts with win probability. Captain-side orchestration
 (sub-agents, panels) is sponsor-covered separately and does not draw on this
-ledger.
+ledger; interview spend (`fractal chat`) is untracked unless it approaches 5,000
+over the campaign.
 
 ## Mandates
 
@@ -151,6 +154,30 @@ the audit ceiling — further confirmation routes to KERNEL verification (Lean),
 never a third audit; the verify pool re-aims at repair regrades, new mints, and
 kernelization support; two-cycle survivors become kernel targets.
 
+**The no-hedging ruling, the sponsor's words verbatim:**
+
+> The goal should be to solve the conjecture inside $100K -- whatever maximizes
+> that probability is what we do -- no hedging. I leave it to you to decide what
+> that best move is. I also recommend doing what I just did more often -- i.e.
+> interviewing sessions via the chat command (I think interviewing the attached
+> Fable session after REVIEW is over is the best)
+
+Scope: the objective function is singular (the Ceiling section carries the
+reframe); the captain owns the best-move decision. Interview practice standing:
+attached sessions interviewed via `fractal chat`, best immediately after REVIEW;
+interview spend untracked below the ~5,000 campaign mark. Rider directives in
+force: priority stays on taking down G0, G1, and G2' (insight from one may
+generalize; they may be easier in isolation than together); a pillar toppled
+without reference to the keyhole is taken and related to the keyhole later; the
+north star once the keyhole is understood is a kernel-verified iff theorem
+(collatz \<-> keyhole); the port lane holds its own scout; decomposition is
+encouraged where it makes sense (this applies to G0 and G1 as well). BREAKOUT
+PROTOCOL (pre-authorized under the budget discretion): any surviving kill
+mechanism triggers an immediate margin-funded wave — parallel verification,
+kernel lift, and hostile stress — without deliberation. Sponsor budget grant
+standing: the captain monitors budgets and adds on as needed (additive top-ups
+at judgment; whole-work-unit re-arms).
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
@@ -167,25 +194,31 @@ record; caps re-set via `node config set`, confirmed old → new):
 | steward opening docket #1           | 150        |
 | root own-deck allowance             | 3,500      |
 | root verify pool (standing)         | 2,900      |
-| port-program lane (the keyhole)     | 4,000      |
-| **armed total (root `--max-cost`)** | **39,546** |
+| port-program lane (the keyhole)     | 5,000      |
+| port scout (sponsor-authorized)     | 700        |
+| kernel lane (KERNEL-NEXT lifts)     | 1,500      |
+| **armed total (root `--max-cost`)** | **42,746** |
 
-Tabled, never armed: the re-arm margin (10,100 — armed + margin held under the
-50K goal) and the captain's reserve (50,354 — the remainder, up to the ceiling).
-Re-arms price the remainder above the last exit spend, never at or below it;
-scout re-arms in whole priced iterations; manager closeouts priced backward from
-the closeout. The port-program lane's pre-charter (~2,500) is payable from the
-margin only on its arming triggers.
+Tabled, never armed: the re-arm margin (6,900) and the captain's reserve (50,354
+— the remainder, up to the ceiling). Re-arms price the remainder above the last
+exit spend, never at or below it; scout re-arms in whole priced iterations;
+manager closeouts priced backward from the closeout. The port-program lane's
+pre-charter (~2,500) is payable from the margin only on its arming triggers.
 
 ## Position
 
-Fleet spend stands near 9,450 of the 34,996 armed (about 27% of armed, 9.5% of
-the ceiling); twenty-eight nodes on the water. Twelve independent verification
-dockets have run with zero false survivals; six objects stand at one survived
-cycle each (the FLOOR at a graded tier-1 warrant, L582, L581's principal
-implication, the repaired SZ bridge, L594, L596), and the L393(a) equivalence is
-certified both directions pending a one-sentence repair — the kill(DIV)+kill(FD)
-landing waits on that regrade. Remint waves queue at all three fronts; the
-second-cycle docket program is the verify pool's first charge. All door programs
-orient on the one-bit port; the rung-transfer lemma is in posing at the
-chartroom.
+Fleet spend stands near 19,500 of the 42,746 armed (about 46% of armed, 19.5% of
+the ceiling); nineteen vehicles live of fifty-five commissioned. The
+verification economy is calibrated on both edges: twenty-plus independent
+dockets with zero false survivals, and the refutation spot-audit measured the
+false-kill rate at 0/5. Four objects stand at the audit ceiling (two survived
+cycles) and are kernel targets — L683/GT-FLOOR, L582, L581's principal
+implication, and the L393(a)+(b) equivalence; the kernel lane is at sea with its
+first lift child on L683. The keyhole — the sign/integrality bit of Delta = 2^A
+− 3^K at the wild places — now has named coordinates in every frame: g0's
+integer lift S(w)/Delta at the corner cells, g2p's multiplicative-order
+inequality at the conductors |3^Delta − 2^S|, g1's zero-effective-dimension
+residual (the entropy demand law localizes the enemy to explicit computable
+structured branches), and the port lane's zone-II coset-minimum coordinate. The
+port crew and its scout work the keyhole directly; screened merge-ups #1 and #2
+have landed the tree on main.

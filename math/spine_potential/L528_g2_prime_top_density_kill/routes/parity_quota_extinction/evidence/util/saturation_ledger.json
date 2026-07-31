@@ -1,0 +1,191 @@
+{
+  "D_cap": 96,
+  "K_range": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "all_ride_formulas_and_bounds_pass": true,
+  "failures": [],
+  "rows_by_K": {
+    "10": {
+      "extremal_witness": {
+        "D": 87,
+        "b": 261336857795280739939871698507597986398207,
+        "bound": "27979/600",
+        "full_ride_hops": 45,
+        "full_ride_predicted": 45,
+        "phi": 136,
+        "saturation_hops": 43,
+        "saturation_predicted": 43,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9221201615497338,
+      "max_hops": 45,
+      "max_phi": 143,
+      "ordinary_exits": 1140,
+      "samples": 1140
+    },
+    "11": {
+      "extremal_witness": {
+        "D": 95,
+        "b": 1427247692705959881058285969449495136382746623,
+        "bound": "2021/40",
+        "full_ride_hops": 49,
+        "full_ride_predicted": 49,
+        "phi": 150,
+        "saturation_hops": 47,
+        "saturation_predicted": 47,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9302325581395349,
+      "max_hops": 47,
+      "max_phi": 150,
+      "ordinary_exits": 1147,
+      "samples": 1147
+    },
+    "12": {
+      "extremal_witness": {
+        "D": 94,
+        "b": 178405961588244985132285746181186892047843327,
+        "bound": "14899/300",
+        "full_ride_hops": 48,
+        "full_ride_predicted": 48,
+        "phi": 147,
+        "saturation_hops": 46,
+        "saturation_predicted": 46,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9262366601785355,
+      "max_hops": 46,
+      "max_phi": 149,
+      "ordinary_exits": 1116,
+      "samples": 1116
+    },
+    "13": {
+      "extremal_witness": {
+        "D": 94,
+        "b": 356811923176489970264571492362373784095686655,
+        "bound": "4933/100",
+        "full_ride_hops": 49,
+        "full_ride_predicted": 49,
+        "phi": 148,
+        "saturation_hops": 46,
+        "saturation_predicted": 46,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9324954388810055,
+      "max_hops": 46,
+      "max_phi": 148,
+      "ordinary_exits": 1085,
+      "samples": 1085
+    },
+    "14": {
+      "extremal_witness": {
+        "D": 81,
+        "b": 340282366920938463463374607431768211455,
+        "bound": "25277/600",
+        "full_ride_hops": 42,
+        "full_ride_predicted": 42,
+        "phi": 128,
+        "saturation_hops": 39,
+        "saturation_predicted": 39,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9257427701072121,
+      "max_hops": 45,
+      "max_phi": 148,
+      "ordinary_exits": 1084,
+      "samples": 1084
+    },
+    "15": {
+      "extremal_witness": {
+        "D": 91,
+        "b": 22300745198530623141535718272648361505980415,
+        "bound": "28247/600",
+        "full_ride_hops": 47,
+        "full_ride_predicted": 47,
+        "phi": 144,
+        "saturation_hops": 44,
+        "saturation_predicted": 44,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9346125252239176,
+      "max_hops": 44,
+      "max_phi": 146,
+      "ordinary_exits": 1092,
+      "samples": 1092
+    },
+    "16": {
+      "extremal_witness": {
+        "D": 91,
+        "b": 11150372599265311570767859136324180752990207,
+        "bound": "9349/200",
+        "full_ride_hops": 47,
+        "full_ride_predicted": 47,
+        "phi": 143,
+        "saturation_hops": 43,
+        "saturation_predicted": 43,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9198844796234892,
+      "max_hops": 44,
+      "max_phi": 145,
+      "ordinary_exits": 1110,
+      "samples": 1110
+    },
+    "8": {
+      "extremal_witness": {
+        "D": 90,
+        "b": 5575186299632655785383929568162090376495103,
+        "bound": "2933/60",
+        "full_ride_hops": 47,
+        "full_ride_predicted": 47,
+        "phi": 142,
+        "saturation_hops": 45,
+        "saturation_predicted": 45,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9205591544493692,
+      "max_hops": 47,
+      "max_phi": 148,
+      "ordinary_exits": 1127,
+      "samples": 1127
+    },
+    "9": {
+      "extremal_witness": {
+        "D": 93,
+        "b": 178405961588244985132285746181186892047843327,
+        "bound": "10027/200",
+        "full_ride_hops": 48,
+        "full_ride_predicted": 48,
+        "phi": 147,
+        "saturation_hops": 47,
+        "saturation_predicted": 47,
+        "terminal_v2_A": 3
+      },
+      "fire_exits": 0,
+      "max_bound_usage": 0.9374688341478009,
+      "max_hops": 47,
+      "max_phi": 148,
+      "ordinary_exits": 1099,
+      "samples": 1099
+    }
+  },
+  "samples": 10000,
+  "seed": 20260731
+}
