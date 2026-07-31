@@ -31,9 +31,13 @@ parent outbox shorthand "PT/M1 refuted-as-stated" miscounts it)
   > p* − (m₀+2)/((log₂3−1)n), p* = (2−log₂3)/(log₂3−1) ≈ 0.70951.
 - **R3 (shift_coordinate_constant2_kill §§1–3), lot 4: refuted-as-stated on
   the twin display ONLY** — plus-lane core (u-coordinate, renewal (U),
-  sustaining sets, no-eventually-constant-2) survived. The page's twin
-  display is FALSE; the correct twin coordinate is **u⁻ = −1 − u** (pool6's
-  harness, 8,188 states). Never cite the page's twin display.
+  sustaining sets, no-eventually-constant-2) survived. The correct twin
+  coordinate is **u⁻ = −1 − u** (from `A⁻ = P_{N+1} − A_N`; pool6's harness,
+  8,188 states), and the source page NOW carries it — the parent corrected
+  the display upstream. The OLD display `u⁻ ≡ −u − 2/P_{N+1}` remains
+  REFUTED (off by an odd unit, disagrees mod 2 at word (1,1)); never
+  resurrect it from stale copies. Route-page spot-check done: the filing
+  cites only the corrected relation.
 
 ## Corrections of our own chain's scratch (RESOLVE, both proved)
 
@@ -48,14 +52,27 @@ parent outbox shorthand "PT/M1 refuted-as-stated" miscounts it)
   box is on the filed route page; correction radioed as `A069B3DC` (p6).
   Never re-consume the scratch versions.
 
-## Stale seed pointer (flagged to parent, `45C6D798` + PLAN-seat flag)
+## Seed pointer RESOLVED (was flagged as stale, `45C6D798`)
 
-NODE.md's banked-ground item "moved_corner_residue_pincer item 5: DICT
-dictionary / seed-window digit reading / Theorem P periodic certificates"
-does not match the page. Item 5 actually holds: the storage identity (A1),
-the unified display, (RATE), the Bugeaud–Yao 2-adic transcendence catalogue
-(Thue–Morse + paperfolding), plus L647 minted from item 4. Consume what the
-page holds; only the spawner repairs NODE.md.
+The parent's anchor-rate filing landed the DICT dictionary, the seed-window
+dictionary (N1–N7), the open t_j-lead, and Theorem P on
+`routes/moved_corner_residue_pincer` item 5 — NODE.md's banked-ground
+pointer now matches the page. Consume at tier 0 (in-area parent-chain
+rows). Key rows for this lane: the DICT bounded-depth IFF applies to the
+corner with V = 2 (realizer ⟺ Φ_j bounded ⟺ Z_j bounded — the corner
+gap and L647's Φ-law are one lever); N5's obstruction (digit geometry
+alone cannot remove the bounded-depth hypothesis; a proof must consume
+NT); N7's dead lever (greedy max-odd-run = trivial cycle) — do not
+resurrect.
+
+## Evidence-hygiene ruling (upstream decommit precedent considered)
+
+Upstream decommitted a 167k-line results.json ("committed outputs carry
+zero evidentiary weight"). This route's `evidence/out/*.json` (24K total,
+four files) are KEPT: each is wiki-carded with its red-mutation reading,
+regeneration is byte-identical by the card's commands, and the census
+JSON is the cross-run identity check. The precedent targets bulk
+regenerable dumps, not small curated carded reports.
 
 ## Operator note (inherited from CONVERGE, standing)
 

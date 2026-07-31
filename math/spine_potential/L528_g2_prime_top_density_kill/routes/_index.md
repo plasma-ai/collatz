@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T15:17:28Z
+updated: 2026-07-31T17:14:56Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -117,8 +117,12 @@ deterministic tail in the u-coordinate, its eventually periodic
 subclass is excluded at every period by an odd-denominator affine
 return argument, and in value coordinates the corner obeys exact
 2/3-adic valuation laws that kill the even-valuation subclass with
-an exact exit time.  The adaptive aperiodic exact bulk remains the
-gap.
+an exact exit time.  The depth-2 return system closes the corner
+into one exact recurrence whose mod-8 face is the door's own
+congruence (one admitting class of four per return) and whose
+divergence price pins the reset mean at (1-p*)/p*; the corner
+obligation is welded to the anchor-rate Phi/Z law.  The adaptive
+aperiodic exact bulk remains the gap.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning

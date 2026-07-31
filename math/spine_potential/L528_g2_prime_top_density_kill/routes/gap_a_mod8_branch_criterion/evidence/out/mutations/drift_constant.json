@@ -1,0 +1,15 @@
+{
+  "counterexample_reset_period": [
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "mean": "2/5",
+  "mutated_failure_certificate": "3^241 < 2^382, so c-1/100 < 2/5 < c",
+  "mutation": "replace c=alpha/beta by c-1/100",
+  "scope": "sharpness of the affine drift coefficient, not existence of an infinite integer return trajectory",
+  "supercritical_certificate": "3^12 > 2^19",
+  "verdict": "mutation fired"
+}
