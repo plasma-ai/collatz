@@ -14,7 +14,7 @@ updated: 2026-07-30T22:28:53Z
 
 # operations
 
-## Fan-out pricing (measured; two calibration points)
+## Fan-out pricing (measured; three calibration points)
 
 Point 1 — width 6, literature-heavy briefs, ~30 min wall: fan-out + weave
 ~$74 (~$11–12/agent + polling overhead); iteration fully loaded ~$105–110.
@@ -26,6 +26,24 @@ iteration cap; REVIEW then runs under reserve. PLAN guidance: under a $110
 cap, width 4 at current brief depth (~$72–78 SURVEY, ~$105 iteration) or
 width 5 with per-agent compute explicitly bounded in the brief. Brief
 compute-intensity is the dominant per-agent cost lever, not width alone.
+
+Point 3 — width 5, theorem-shaped briefs WITH an explicit ~10-min compute
+bound and no-census fence written into every brief, effort max, ~53 min
+wall: SURVEY step ~$80 (~$14/agent + weave/poll overhead; burn accelerates
+as agents deepen — ~$4 in the first 10 min, ~$20/10min at peak with 5-6
+live). The compute bound did NOT buy the point-1 price: reasoning depth,
+not batteries, dominated. PLAN guidance updated: price width 5 at ~$80
+SURVEY regardless of brief genre; width 4 is the lever if the iteration
+must fit $110 with a heavy REVIEW tail.
+
+## Workflow runtime auto-retry (observed once; expect it)
+
+A fan-out agent that dies mid-run (transcript stops growing) is relaunched
+by the workflow runtime itself as a FRESH agent on the same brief key —
+journal shows two `started` rows sharing one key; both meta rows carry the
+requested pin. No orchestrator action needed; the retry landed its report
+~20 min behind the pack. Count results by `"type":"result"` rows, never by
+transcript count.
 
 ## SURVEY salvage-floor mechanic (worked; reuse)
 
