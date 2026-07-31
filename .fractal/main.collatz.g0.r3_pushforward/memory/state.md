@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T19:20:27Z
-updated: 2026-07-31T19:20:27Z
+updated: 2026-07-31T20:35:00Z
 ---
 
 # state
@@ -79,9 +79,28 @@ updated: 2026-07-31T19:20:27Z
   attribution cannot be read from step rows; on-disk evidence
   (`codex.err`, `.codex/math_prompt.md`) pointed to a codex-served ATTACK
   this thread; `config.json` pins no model, so nothing was contradicted.
-- scout3's `routes/carry_spectrum_order_gaps/` route page is NOT on this
-  branch (verified by full find at spawn); the page request to the parent
-  is outstanding — read the reply/fold before any pose that consumes it.
+- scout3's `routes/carry_spectrum_order_gaps/` route page IS on this
+  branch (arrived by parent merge; the page request is discharged). The
+  route is re-scoped: a candidate universal-prefix lemma (author-recorded
+  tier 0, independent fresh-context audit pending — the owning front's
+  call) makes the anchor-free shape layer universal below cap pressure,
+  so the live surface is displacement-vs-universal-ruler, with the
+  displacement-tautology fence binding in full (a bound that re-reads the
+  displacement from the target is empty). Read the route page live before
+  any pose that consumes it.
+- Pool9 verdicts on cited pages: `relative_phase_wall` REFUTATION-FAILED
+  (survived whole; tier-1 adjudication owed at the parent) — its §6/§7/§9
+  citations stand. `small_order_strata_sieve` refuted-as-stated on the
+  scan script's exit gate ONLY (the success predicate omitted the corner
+  conclusion); every mathematical fragment survived (gcd identity with
+  prime-power multiplicity, composition law, corner elimination, order
+  inference, anchor), the page annotation is owed at the parent, and the
+  route page now independently carries scout3's extension: G_d = 1
+  through d <= 100000 with an aggregate-product audit (ord_p(g) > 100000
+  for every prime of corner Delta; radical mass < 2,084,082 bits, far
+  below the A-74 budget). Cite the surviving-core language, never the
+  refuted artifact surface. Report: the verify_pool9 seed dir's
+  `report/report.md` on this branch.
 - Cost calibration: the full iteration (detached ATTACK ~$6 on codex +
   CONVERGE + RESOLVE + attached seats) ran far under the $150 cap; the
   gate battery (test.sh) takes >10 minutes wall-clock (tools ledger + three
