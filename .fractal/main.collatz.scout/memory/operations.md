@@ -395,6 +395,43 @@ carries no model field — 6.3 precedent, disclosed each time.
   live since root 1.12; band_coordinate_end_to_end_map filed 24.9).
   Canon-revision evidence, not a re-pin license.
 
+## 24.11 SURVEY operational findings
+
+- **Angle-01 failed a SECOND consecutive time, new failure mode data**: 24.11
+  re-posed the unbounded-gap floor angle WITH the chunked-write mandate
+  (multiple small writes, hard stop 40 min) — the agent (served fable-5,
+  full effort) still produced NOTHING: transcript froze at 453,093 bytes at
+  ~T+23 min mid-response (last row an assistant turn with an unflushed
+  giant response), never wrote report or scratch, killed at T+42. 24.10's
+  instance died on the 64k output cap at 71 min. Same shape both times:
+  deep-attack variational angles induce the agent to derive everything in
+  one enormous response REGARDLESS of the write discipline in the brief.
+  RULE for future deep-attack briefs: split the angle into 2+ bounded cells
+  (each a separate agent with a narrow deliverable), and put a STRUCTURAL
+  forcing in the brief — "write the report skeleton with empty sections as
+  your FIRST action, before any derivation" — not just an instruction to
+  write incrementally. Angle-01 statement ground re-poses at 24.12 as a
+  split brief; computational core routed to 24.11 EXPERIMENT (weave entry 2).
+- **No redo launched (fan-out law honored)**: at kill time the iteration
+  stood ≈ $63; a redo (~$12–15) plus EXPERIMENT + REVIEW's protected $28 +
+  COMMIT $7 would have breached the $120 cap or squeezed the completion
+  gate. 4/5 weave beats a dead-mid-grade iteration.
+- **Pin record (ruling 6AEE2E31 pattern, request=service)**: plan §4 wrote
+  `model: 'fable'` directly; meta.json request `fable` ×5; served
+  message.model claude-fable-5 on every assistant row, all 5 transcripts.
+  First iteration where plan text, launch call, and service all agree.
+- **Pricing datum (width-5 fable, one straggler killed)**: launch 23:28:55Z,
+  4 reports on disk T+13..T+21 (well inside the 30/40 brief budget — the
+  incremental-write discipline DID work for the four normal angles, each
+  report growing on disk from ~T+6); step billed ≈ $52 through the weave
+  (fan-out ≈ $44 incl. the dead agent's ~$8–10 burn, verification reads +
+  weave ≈ $8). The $62 nominal / $75 trigger line held with margin.
+- **Poll mechanics**: `sh -c` seq-loops with sleep 30 inside explicit
+  timeout-600000 Bash calls held the seat across five windows (~45 min);
+  journal result-row count + report-file count is the right two-signal
+  poll (transcript-size freeze distinguishes a hung agent from a
+  slow-writing one).
+
 ## 24.10 SURVEY: pin resolution + overflow failure (recorded)
 
 - **'opus' pins are served by claude-fable-5 on the Workflow surface.**
