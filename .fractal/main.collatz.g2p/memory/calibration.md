@@ -283,3 +283,63 @@ Previous picture (through iteration 2's REVIEW):
 - **Spawn-wave iteration shape**: SYNC+PLAN ≈ $8 (plans written from
   a fully-oriented PREPARE brief; no re-derivation) — the brief-quality
   dividend is real and repeatable.
+
+## 4.15
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $58.3 recorded
+  ($16.81 + $14.24 + $27.29) vs the $220 + $80 + $80 = $380 envelope —
+  a ~6.5x underrun, the largest yet, and again NOT thin product**: the
+  seven-lot adjudication + L565 split is exactly the
+  verification-docket shape 4.14's rule flagged as
+  compute-heavy/token-light, and
+  BOTH verification seats overdelivered lead findings (CONVERGE:
+  findings A–F incl. the leg-(i) grave and the exit-side re-pose;
+  RESOLVE: the pen reconciliation + the extended census to j = 30
+  with 72.8M-window exhaustive walks for cents). NEXT
+  adjudication/verification-docket pose: price the whole detached
+  window at ≈ $80–100; keep heavy lines ONLY for literature-adjacent
+  prose poses. ATTACK's $220 line was a 13x overestimate — a
+  seven-lot breadth docket is still one codex window (~$17).
+- **REVIEW own-pen** (no filing subagents this iteration — the pen
+  docket was judgment-dense, not mechanical: pen-ruling execution,
+  four amendments, evidence-card rewrites, display-gate triage)
+  ≈ $25–37 at the fingerprint point vs the $110 line. When the
+  filing set is amendment-shaped (edits inside staged text), own-pen
+  beats subagent packages; keep subagents for 3+ mechanical package
+  backlogs.
+- **Mid-iteration pen reconciliation is a real planning line**: the
+  root's 5F5C39CC arrived AFTER PLAN and re-divided the docket; the
+  chain worked all seven lots and six of seven repairs were then
+  lawfully not executable. Cost of the un-executed work ≈ $0 extra
+  (the verification doubled as adjudication evidence + upward
+  offerings), but NEXT PLAN on a shared-docket intake checks the
+  radio for a root grading race BEFORE posing execution scope.
+
+## 4.16
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $349 by budget
+  delta vs the $35 + $80 + $60 = $175 envelope — over-envelope ~2x,
+  and again DEPTH per the attack charge, not padding**: the
+  adjudication pose uncovered NEW mathematics (the event-pair law:
+  carrier pair, alternation theorem, persistence criterion, corrected
+  head-free recurrence T9, quarter-cut reduction) and BOTH
+  verification seats ran full-depth on it (CONVERGE produced the lead
+  finding + a 1,185-line record; RESOLVE hand-walked every proved
+  clause + re-ran every machine leg from digest-verified copies +
+  caught the caps/gate defect that would have shipped). LESSON: the
+  4.15 "adjudication docket ≈ $80–100 window" rule holds ONLY for
+  pure verdict-execution dockets; an adjudication whose core is a
+  claim REPAIR on live mathematics invites lead-finding depth — price
+  that shape at the heavy band (CONVERGE ≤ $200, RESOLVE ≤ $100),
+  keep the light band for verdict-execution-only dockets.
+- **ATTACK $?? (codex pin deployed)** — recorded row pending COMMIT
+  read-back; the six-lot + law-derivation pose fit one codex window
+  per the 4.15 pattern.
+- **REVIEW at quadruple filing width**: four parallel subagent
+  packages (L645 core + event-pair; L646/L644/L643; the criterion
+  page three-lot manual edit; L647+L582) + own pen (door edits ×2,
+  ST door re-price, map reconciliation ×3 edits, L568 ranking entry,
+  audit, fold). The 4.13 five-package precedent held; RULINGS.md as
+  the package contract (exact substitutions pre-ruled by RESOLVE)
+  is the cleanest handoff shape yet — keep commissioning RESOLVE to
+  write the executable ruling sheet.

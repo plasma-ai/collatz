@@ -20,20 +20,34 @@ statement: |
   g*(j) + 1 is Lemma ST's per-window dwell charge, and R_j is the
   level-j run count. (CONDITIONAL KS-MASS CASHING LEMMA): fix a
   distinct-values positive T-orbit and one pinned corridor/window
-  convention. Assume: (1) the orbit's level-j entries admit an
+  convention. For a returned window W let c(W) be its pinned number
+  of chained run segments, and put C_j = floor((66j+100)/100), so
+  c(W) <= C_j is exactly c(W) <= 0.66j+1. Assume: (1) the orbit's
+  level-j entries admit an
   exhaustive disjoint allocation into the stated window classes,
-  with the stated visit-to-run multiplicities; (2) every
-  non-dipping beyond-threshold class satisfies either (i) the
-  Lemma-ST O(j) charge and an eventual O(2^j/j^3) count, or (ii)
-  the ST-free O(j^2) charge and an eventual O(2^j/j^4) count; (3)
+  with the stated visit-to-run multiplicities; (2) writing the
+  non-dipping beyond-threshold windows as the free priority
+  trichotomy (i) the pinned Lemma-ST class / (ii) outside (i) with
+  c(W) <= C_j / (iii) outside (i) with c(W) > C_j — the trichotomy
+  itself is definitional (complementary inequalities) and carries
+  no hypothesis content; the priced hypotheses are the three
+  count/charge bounds — (i) O(j) charge and an eventual O(2^j/j^3)
+  count; (ii) charge at most (2L*(j)-1)c(W)=O(j^2) and an eventual
+  O(2^j/j^4) count; (iii) the same per-run factor 2L*(j)-1=O(j)
+  and weighted count sum_W c(W)=O(2^j/j^3). Clause (iii)'s
+  weighted count is a named hypothesis, not a filed theorem — and
+  no filed row carries clause (ii)'s j^-4 count either (the
+  graved-leg section on the financing route records that the
+  L341(iii) census cannot supply either count shape on this
+  class); (3)
   the up-exit class satisfies such a bound at ALL sufficiently
   large levels, not merely through 10^5; (4) the exact threshold
   functions and the pinned convention route every relevant window
   into one of these classes; and (5) the resulting charged-window
-  sum dominates sum_j j R_j 2^{-j}. Then
-  sum_j (g*(j) + 1) N^bT_j 2^{-j} < infinity in the primary case
-  (and the corresponding ST-free charged sum is finite in case
-  (ii)). Consequently sum_j j R_j 2^{-j} < infinity, so L343(c)
+  sum dominates sum_j j R_j 2^{-j}. Then every one of (2)(i)--(iii)
+  contributes O(j^-2) to the level-j charged mass after multiplication
+  by 2^-j, so the total charged-window sum is finite. Consequently
+  sum_j j R_j 2^{-j} < infinity, so L343(c)
   and L330(a) imply finite run mass and the reciprocal-sum floor
   on this orbit. This is a conditional theorem schema, not an
   unconditional claim about any Collatz orbit.
@@ -44,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-31T12:32:45Z
+updated: 2026-07-31T15:47:06Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite
@@ -56,12 +70,13 @@ updated: 2026-07-31T12:32:45Z
 the Lemma ST statement import (G3), and the threshold/convention
 pin (G4).
 
-[[g2_divergence/L565_ks_mass_closing_composite/evidence/_index|evidence/]]:
-Machine evidence for L565: the composition's convergence arithmetic verified
-exactly with the financing caps as named hypotheses -- threshold comparison,
-both charge routes' summability (termwise integer bounds + telescoping closed
-forms), the analytic tail's geometric domination via integer certificates, and
-the below-threshold constant. Exit 0 = green.
+[[g2_divergence/L565_ks_mass_closing_composite/evidence/_index|evidence/]]: Machine evidence for L565: the composition's convergence
+arithmetic verified exactly with the financing caps as named
+hypotheses -- threshold comparison, the ST and low-chain routes'
+summability (termwise integer bounds + telescoping closed
+forms), the analytic tail's geometric domination via integer
+certificates, and the below-threshold constant. The high-chain
+weighted interface is not separately instantiated by this driver.
 
 [[g2_divergence/L565_ks_mass_closing_composite/leads/_index|leads/]]: The claim's
 lead folder: durable graded observations on the KS-mass composite and its
@@ -106,11 +121,12 @@ carried is the re-scoped warranted clause set: a conditional cashing lemma
 whose five hypotheses name exactly what the refutation showed missing. The
 original statement is superseded -- retained in git and quoted whole in the
 report's lot-1 restatement -- and, per the L416--L419 precedent, a superseded
-statement stays citable, never relied on. What survives, warranted: the primary
-arithmetic implication (if g(j) + 1 <= C j and N_j <= C' 2^j/j^3 for all
-sufficiently large j, then sum_j (g(j) + 1) N_j 2^{-j} < infinity, by
-comparison with C C' sum j^{-2}); the ST-free implication (charge at most
-C j^2 per charged window against eventual counts N_j <= C' 2^j/j^4); the proxy
+statement stays citable, never relied on. What survives, warranted: the
+primary arithmetic implication (O(j) charge against an eventual
+O(2^j/j^3) count); the low-chain ST-free implication (O(j^2) charge against
+an eventual O(2^j/j^4) count); the high-chain weighted implication
+((2L*(j)-1)=O(j) against sum_W c(W)=O(2^j/j^3)); in all three cases the
+normalized level mass is O(j^-2). Also surviving: the proxy
 threshold arithmetic 0.6637 j > 0.6309 j + 1 <=> j >= 31 for integral j -- a
 statement about the rounded leading slopes only, NOT a comparison of the exact
 functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
@@ -123,6 +139,54 @@ the caps as named hypotheses) and the independent pool2 leg both support the
 surviving arithmetic; the pool2 leg additionally supplies logical
 countermodels proving that finite certification plus quoted slopes does not
 entail the universal orbit assertion.
+
+**Three-way clause-(2) adjudication (candidate proof, tier 0).** Give the
+Lemma-ST class priority, and partition its complement by the exact integer
+test `100c(W)<=66j+100`. This is disjoint and exhaustive by trichotomy, with
+no asymptotic inference. On the low side,
+`c(W)<=C_j<=0.66j+1=O(j)` and L343(a)'s per-run cap
+`2L*(j)-1=O(j)` give O(j^2) charge per window; the filed j^-4 count
+hypothesis makes its normalized level contribution O(j^-2). On the high
+side no pointwise chain-factor bound survives. Its exact replacement is the
+explicit weighted-count hypothesis
+`sum_W c(W)=O(2^j/j^3)`; multiplying by the same O(j) per-run cap and by
+`2^-j` again gives O(j^-2). The ST side is the original O(j) by j^-3
+calculation. Summing `sum_j O(j^-2)` proves the conditional cashing
+conclusion once hypotheses (1), (3)--(5) route and dominate the same windows.
+The high-chain hypothesis is the unfinanced residue, not a result smuggled
+from the census.
+
+The exact finite census that forced this split is deliberately weaker than
+an asymptotic theorem. Under proxy A, its low/high counts at j=10,12,14 are
+`8/38`, `16/0`, `86/17`; under proxy B they are `5/38`, `10/0`, `70/17`.
+The corresponding HIGH chain-weighted sums are `578,0,217` under either
+proxy (the HIGH sets coincide at these sampled levels).
+The first high-chain witness is j=10, exit 1029, return 1079, gap 29,
+valuation sum 46, with 18 chained segments >7.6. Exact Theta_eps is unpinned,
+so these are only the two registered proxy classes. In particular the data
+neither prove nor refute either asymptotic count hypothesis. Scope of the
+forcing, two-sided (the extended census on the financing route,
+evidence/extended_levels): the registered non-dipping filter excludes
+nothing at any enumerable level (the operational corridor class coincides
+with the unfiltered class there, proven by exhaustive enumeration through
+j = 30, where the display fails at every level 16-30 with 25-40%
+violation share), while the asymptotic corridor restriction itself is
+untestable by any feasible census — the census decides the display
+question on the operational class and cannot engage the corridor
+hypothesis beyond it.
+
+This high-chain residue is distinct from the narrow **threshold sliver**
+`Theta_eps(j)<gap<g*(j)` recorded on the route: that threshold sliver has a
+definitional `runs<=gap` financing once its exact thresholds are pinned. The
+new residue is classified by actual chain count after the ST-priority split.
+The source-level statement and scope of Lemma ST (cross-horn entry 6) remain
+an explicit dependency debt.
+
+**Sign-site.** This bookkeeping preserves the charged identity's quartet:
+the movable convention `+1` at the charge/share endpoint, and the three
+nonmovable theorem signs `2^{E+1}>3^g` (positive affine carry from `3x+1`),
+L330(c)'s `#up=#down+1`, and carry positivity. The split provides no
+sign-blind kill; it is only a conditional financing schema.
 
 **Defect record (pool2, lot 1).** The exact defects of the superseded
 statement, each with the audit's witness or missing-warrant citation:

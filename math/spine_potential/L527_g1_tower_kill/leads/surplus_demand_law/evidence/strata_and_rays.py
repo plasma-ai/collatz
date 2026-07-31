@@ -69,7 +69,9 @@ def section_E(max_level: int = 22) -> None:
     # PER-LEVEL minimum already grows like (3/2)^l / O(l^2)
     grow = all(mins[lvls[i]] < mins[lvls[i + 1]] for i in range(len(lvls) - 1))
     check("STRATA-2 per-level MINIMUM height quotient is strictly increasing in the level", grow)
-    check("STRATA-2 sup_J 2^{e_J}/(3^{A_J} H_J) is unbounded (running max grows)",
+    # docket-#9 label repair: a finite prefix certifies growth over the tested
+    # range only; sup = infinity is the page's ANALYTIC claim, never this check's
+    check("STRATA-2 height quotient running max grows >= 2^10 over the tested prefix (finite observation)",
           max(quots) == quots[-1] or lg(max(quots)) > lg(quots[len(quots) // 4]) + 10,
           f"log2(max)={lg(max(quots)):.0f}, log2(first-quarter max)={lg(max(quots[:len(quots)//4])):.0f}")
     # the lead page's two displayed ingredients, checked directly
@@ -147,11 +149,12 @@ def section_G(n: int = 400) -> None:
     check("L614: O_{r_i} = i d_0 + i(i-1)/2",
           all(rows[i]["A"] == i * d0 + i * (i - 1) // 2 for i in range(n)))
     slack = [rows[i]["A"] * L3 / L2 - ds[i] for i in range(1, n)]
-    check("L614: log2(3^{O_r}) - D_r grows (quadratic vs linear: unbounded conductor slack)",
+    check("L614: log2(3^{O_r}) - D_r grows across the tested prefix (finite observation of the quadratic-vs-linear slack)",
           slack[-1] > slack[n // 2] > slack[1] > 0,
           f"i=1:{slack[0]:.1f}  i={n//2}:{slack[n//2]:.1f}  i={n-1}:{slack[-1]:.3e}")
     Q = [3 * ds[i + 1] - 2 for i in range(n - 1)]
-    check("L614: Q_i = 3 D_{i+1} - 2 -> infinity (H1 TENDING)", Q[-1] > Q[0], f"Q_last={Q[-1]}")
+    check("L614: Q_i = 3 D_{i+1} - 2 strictly grows over the prefix (finite observation; TENDING is L614(b)'s analytic claim)",
+          Q[-1] > Q[0], f"Q_last={Q[-1]}")
     h = [rows[i]["e"] * L2 - rows[i]["A"] * L3 for i in range(n)]
     check("L614 linear ray: height score DECREASES, so C7 does NOT cover it (only C6 does)",
           h[-1] < h[n // 2] < h[3], f"h[3]={h[3]:.1f} h[last]={h[-1]:.3e}")

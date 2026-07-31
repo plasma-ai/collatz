@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T15:43:54Z
+updated: 2026-07-31T19:18:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -49,14 +49,6 @@ realized point is the least nonnegative residue of 2^{-N}C_N mod
 Buys adversary removal and the Omega-closure bridge; the
 tail-exclusion stays outside; the sharp constant sits unnamed in
 L218's proof step (a).
-
-[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The automatic slice of TIF* made concrete: an explicit five-state
-2-automatic word satisfying DIV* and H1 in the TENDING form — the
-first word class where the seed series' exponent staircase is
-k-regular, opening the printed Mahler-method/k-regular shelf on the
-exact object. Capped by the chart's design law (automatic sits
-inside polynomial complexity): the value is the foreign-method
-beachhead, never the kill alone. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
 M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
@@ -105,19 +97,15 @@ candidate); and the hard core stated loudly, the realization-side
 principle its terminal open pose. A map asserts navigation, never
 standing. Tier 0.
 
-[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The 2-adic cyclotomic-Hankel window: the instrument is a LOCATED
-PRINT -- Rochev 2011 Theorem 1.1 (Izv. Math. 75:1, 177-221) is
-already p-adic and m-point, so nothing remains to transpose -- and
-the window is computed: the lower threshold tau > tau_0 ~ 0.5835
-sits below the corridor start 0.6309, so the window contains the
-whole corridor. Candidate rung, conditional on the Rochev import
-(statement primary-verified, proof unaudited) and the frozen R1(a)
-carrier. The closure in fact covers the whole positive quadrant --
-the corridor is DIV*, which the tape-form target does not consume.
-The wall is now the measured period perimeter (the perimeter
-lead). Measure honesty: Rochev's measure is weaker than every
-polynomial bound, so the extension over R1(b)'s half is
-qualitative only.
+[[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window/]]: The transposed cyclotomic-Hankel instrument: the KRVZ/Bezivin
+Hankel-determinant method's algebraic core is place-free, and its
+cyclotomic dividend homogenizes at q = 3^c/2^(c+h) to 2-adic units
+of full archimedean size, so the dividend transposes to the 2-adic
+fight undiminished; the printed archimedean window already overlaps
+the escape strip's band, and the posed sub-problem is to compute the
+transposed window -- reach 0.780776 closes the whole corridor, any
+partial reach closes a named sub-strip. Day-one falsifier at
+(c,h) = (30,1). Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation/]]: Route: the entropy-side integrality law in its correct currency. TARGET
 Q -- a deficit ceiling Delta_N <= rho N (some rho < 1) on every DIV* AND
@@ -169,14 +157,16 @@ analytic envelope/complexity bounds for the four named families.
 Exact finite classifier validated through 200,000-letter prefixes
 (three-versus-one split). Tier 0.
 
-[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index|event_stream_cap/]]: The RC-cap face of the event-stream law: the exact event
-dictionary v2(x_N+1) >= Lambda iff k_N = -q_N 3^{-O_N} mod
-2^Lambda, with supply ledger 2^N k_N = n + h_N, makes H1's depth
-demands, the pin-deficit ledger, and the reload phases one event
-type; the cap face states H1's schedule cannot be financed by a
-finite-support seed's digit ledger (= TIF*_min). The crude
-window-disjointness reading is dead, so the cap must quotient run
-clusters or prove an inter-event charge law.
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index|event_stream_cap/]]: The event-stream RC-cap reading, closed after exact run-cluster
+maturation. The fatal obstruction is SUPPLY-ZERO: the supply
+coordinate k_N reaches the absorbing value zero by
+bit_length(n+1)+2 on every positive seed, so every supply-side
+cap is vacuous past that clock — for any quotient or transport
+law, not one. Both cluster quotients are kept as word-level
+records; h_N is identified with the tracking dictionary's
+representative stream by an exact criterion; the residue is the
+pin/address obligation in the 2-adic coordinate, with the
+archimedean size count proved unable to close it.
 
 [[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition/]]: Map: L527 in the (-1)-accumulation coordinate. Via L601 and the
 finite-support freeze, L527 follows from: no positive integer orbit
@@ -220,17 +210,6 @@ restriction to score-bounded words, where the pd machinery is
 total. Names the kernel-vs-prose H1 convention seam. Posed
 sub-problem: mint the corollary and trichotomy; add L601's
 vacuity-convention note. Tier 0.
-
-[[spine_potential/L527_g1_tower_kill/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Several-variable Mahler carrier for a genuinely non-quasi-affine
-stratum of the collapse complement: block schedules whose exponent
-streams ride orbits of a primitive integer matrix (Perron
-schedules, dimension >= 3, 1 < rho < lambda*density) collapse onto
-regular singular T-Mahler systems whose Adamczewski-Faverjon
-admissibility condition IS DIV*; the archimedean value theory is
-printed, and the single missing leg for TIF* on the stratum is a
-2-adic transposition of the analytic lemma chain. Carries the
-strata map of the collapse complement and the exact truncation
-boundary law. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: The pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin m_u = (C_N + 2^N)·2^(−(N+d_u)) mod 3^(O_N) composed with the

@@ -1,0 +1,457 @@
+{
+  "admission_and_letter_law": {
+    "admissible_classes_mod_16": [
+      1,
+      9,
+      11
+    ],
+    "law": "admissible <=> x = 1 (mod 8) or x = 11 (mod 16)",
+    "letter_law": "v_2(x-1) >= 3 => d=1;  v_2(x-1) = 1 => d=2;  v_2(x-1) = 2 => dead",
+    "modulus": 4096,
+    "odd_residues_checked": 2048
+  },
+  "arithmetic": "CPython arbitrary-precision integers and Fraction; no floats",
+  "confinement_census": {
+    "bits": 24,
+    "cap": 64,
+    "capped_forever": [
+      1
+    ],
+    "counting_law": {
+      "0": {
+        "exact": true,
+        "measured_plus_x_1": 8388608,
+        "predicted": 8388608
+      },
+      "1": {
+        "exact": true,
+        "measured_plus_x_1": 3145728,
+        "predicted": 3145728
+      },
+      "10": {
+        "exact": false,
+        "measured_plus_x_1": 468,
+        "predicted_float_only": 461.3203125
+      },
+      "11": {
+        "exact": false,
+        "measured_plus_x_1": 184,
+        "predicted_float_only": 172.9951171875
+      },
+      "12": {
+        "exact": false,
+        "measured_plus_x_1": 67,
+        "predicted_float_only": 64.8731689453125
+      },
+      "13": {
+        "exact": false,
+        "measured_plus_x_1": 23,
+        "predicted_float_only": 24.327438354492188
+      },
+      "14": {
+        "exact": false,
+        "measured_plus_x_1": 5,
+        "predicted_float_only": 9.12278938293457
+      },
+      "15": {
+        "exact": false,
+        "measured_plus_x_1": 3,
+        "predicted_float_only": 3.421046018600464
+      },
+      "2": {
+        "exact": true,
+        "measured_plus_x_1": 1179648,
+        "predicted": 1179648
+      },
+      "3": {
+        "exact": true,
+        "measured_plus_x_1": 442368,
+        "predicted": 442368
+      },
+      "4": {
+        "exact": true,
+        "measured_plus_x_1": 165888,
+        "predicted": 165888
+      },
+      "5": {
+        "exact": true,
+        "measured_plus_x_1": 62208,
+        "predicted": 62208
+      },
+      "6": {
+        "exact": true,
+        "measured_plus_x_1": 23328,
+        "predicted": 23328
+      },
+      "7": {
+        "exact": false,
+        "measured_plus_x_1": 8748,
+        "predicted_float_only": 8748.0
+      },
+      "8": {
+        "exact": false,
+        "measured_plus_x_1": 3280,
+        "predicted_float_only": 3280.5
+      },
+      "9": {
+        "exact": false,
+        "measured_plus_x_1": 1231,
+        "predicted_float_only": 1230.1875
+      }
+    },
+    "counting_law_statement": "#{odd x < 2^K corner-confined for n steps} = 2^{K-1}(3/8)^n whenever 4n <= K; AGGREGATE \u2014 fenced out of every kill step",
+    "least_witness_per_length": {
+      "0": 3,
+      "1": 9,
+      "10": 32363,
+      "11": 69025,
+      "12": 61355,
+      "13": 322667,
+      "14": 2145697,
+      "15": 2860929,
+      "2": 33,
+      "3": 57,
+      "4": 379,
+      "5": 505,
+      "6": 673,
+      "7": 897,
+      "8": 24171,
+      "9": 22443
+    },
+    "max_length_excluding_x_1": 15,
+    "odd_x_scanned": 8388608,
+    "survivor_counts_by_step": {
+      "0": 8388607,
+      "1": 3145727,
+      "10": 467,
+      "11": 183,
+      "12": 66,
+      "13": 22,
+      "14": 4,
+      "15": 2,
+      "2": 1179647,
+      "3": 442367,
+      "4": 165887,
+      "5": 62207,
+      "6": 23327,
+      "7": 8747,
+      "8": 3279,
+      "9": 1230
+    }
+  },
+  "e1_effective_onset": {
+    "conclusion": "(E1)'s hypothesis 2^{H_N} > m_0 + S_N holds at every N > log_3 m_0, for every positive-integer realization, with no bounded-S_N hypothesis",
+    "contraction_ratio": "1/3",
+    "law": "R_{N+1} = R_N (1 + (2^{g_N}-1)/(m_N 3^{d_N})) and R_{N+1}/2^{H_{N+1}} <= (1/3) R_N/2^{H_N}",
+    "rows": [
+      {
+        "first_index_with_2^H_gt_R_N": 1,
+        "hops": 12,
+        "log_3_m0_onset_bound": 1,
+        "m_0": 1,
+        "seed_anchor": 1
+      },
+      {
+        "first_index_with_2^H_gt_R_N": 1,
+        "hops": 12,
+        "log_3_m0_onset_bound": 2,
+        "m_0": 7,
+        "seed_anchor": 27
+      },
+      {
+        "first_index_with_2^H_gt_R_N": 1,
+        "hops": 12,
+        "log_3_m0_onset_bound": 3,
+        "m_0": 21,
+        "seed_anchor": 41
+      },
+      {
+        "first_index_with_2^H_gt_R_N": 2,
+        "hops": 12,
+        "log_3_m0_onset_bound": 3,
+        "m_0": 23,
+        "seed_anchor": 91
+      },
+      {
+        "first_index_with_2^H_gt_R_N": 3,
+        "hops": 12,
+        "log_3_m0_onset_bound": 6,
+        "m_0": 521,
+        "seed_anchor": 1041
+      },
+      {
+        "first_index_with_2^H_gt_R_N": 8,
+        "hops": 12,
+        "log_3_m0_onset_bound": 10,
+        "m_0": 32769,
+        "seed_anchor": 65537
+      }
+    ],
+    "tight_hops": 12
+  },
+  "fixed_point_facts": {
+    "consequence_i": "a corner-confined orbit other than the constant orbit at 1 never reaches 1",
+    "consequence_ii": "no corner-confined positive orbit has an eventually constant code",
+    "corner_preimages_of_1_below_2^14": [
+      1
+    ],
+    "letter_1_fixed_point": 1,
+    "letter_2_fixed_point": -5
+  },
+  "mod9_letter_readout": {
+    "law": "for n >= 1: letter 1 => x_{n+1} = 1 (mod 9); letter 2 => x_{n+1} = 4 (mod 9)",
+    "letter_readouts": 456,
+    "scope": "both need v_3(x_n - 1) >= 1, which fails only at the seed anchor n = 0",
+    "v3_law": "after the first depth-2 letter, v_3(x_n - 1) = 1 + (depth-1 run length immediately preceding n)",
+    "v3_run_identities": 205
+  },
+  "mutations": {
+    "adm_law": {
+      "returncode": 1,
+      "stdout": "MUTATION FIRED adm_law: 4 anchors at 3 mod 16 have gap != 1, first {'x': 3, 'd': 2, 'g': 3}",
+      "witness": {
+        "counterexamples": [
+          {
+            "d": 2,
+            "g": 3,
+            "x": 3
+          },
+          {
+            "d": 2,
+            "g": 2,
+            "x": 19
+          },
+          {
+            "d": 2,
+            "g": 4,
+            "x": 35
+          },
+          {
+            "d": 2,
+            "g": 2,
+            "x": 51
+          }
+        ],
+        "expected_failure": "x = 3 (mod 16) has gap g >= 2, so it is not a gap-one anchor",
+        "mutation": "admit x = 3 (mod 16) as a corner anchor"
+      }
+    },
+    "odd_law": {
+      "returncode": 1,
+      "stdout": "MUTATION FIRED odd_law: ('mutation refuted', 17, 4, 1, 1)",
+      "witness": {
+        "expected_failure": "the odd-valuation law is load-bearing",
+        "mutation": "assert even v_2(x-1) survives the corner",
+        "refutation": "('mutation refuted', 17, 4, 1, 1)"
+      }
+    },
+    "onset": {
+      "returncode": 1,
+      "stdout": "MUTATION FIRED onset: ('contraction bound violated', 1, 0, Fraction(1, 3), Fraction(1, 4))",
+      "witness": {
+        "expected_failure": "the 1/3 contraction is tight -- the trivial cycle attains it",
+        "mutation": "sharpen the contraction of R_N/2^{H_N} from 1/3 to 1/4",
+        "refutation": "('contraction bound violated', 1, 0, Fraction(1, 3), Fraction(1, 4))"
+      }
+    }
+  },
+  "nt_subcritical_leg": {
+    "law": "3^Delta < 2^E => 3^{O_r(kE)} <= 2^{kE+W} for every k and every W >= 0, so T_{r,W} is infinite and NT(n) fails without any realizer",
+    "max_period": 10,
+    "subcritical_patterns": 1857,
+    "supercritical_patterns": 189,
+    "tame_membership_checks": 9285
+  },
+  "odd_valuation_law": {
+    "corollary": "corner-confined forever => v_2(x_n - 1) odd for every n",
+    "even_valuation_anchors_checked": 682,
+    "law": "admissible x with v_2(x-1) even leaves the corner after exactly (v_2(x-1)-2)/2 steps",
+    "least_witness_per_even_valuation": {
+      "10": 1025,
+      "12": 4097,
+      "4": 17,
+      "6": 65,
+      "8": 257
+    },
+    "sample_witnesses": [
+      {
+        "exit_anchor": 13,
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 17
+      },
+      {
+        "exit_anchor": 37,
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 49
+      },
+      {
+        "exit_anchor": 37,
+        "steps_survived": 2,
+        "v2_x_minus_1": 6,
+        "x": 65
+      },
+      {
+        "exit_anchor": 61,
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 81
+      },
+      {
+        "exit_anchor": 85,
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 113
+      },
+      {
+        "exit_anchor": 109,
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 145
+      },
+      {
+        "exit_anchor": 133,
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 177
+      },
+      {
+        "exit_anchor": 109,
+        "steps_survived": 2,
+        "v2_x_minus_1": 6,
+        "x": 193
+      }
+    ],
+    "synthetic_2_pow_V_plus_1": [
+      {
+        "steps_survived": 1,
+        "v2_x_minus_1": 4,
+        "x": 17
+      },
+      {
+        "steps_survived": 2,
+        "v2_x_minus_1": 6,
+        "x": 65
+      },
+      {
+        "steps_survived": 3,
+        "v2_x_minus_1": 8,
+        "x": 257
+      },
+      {
+        "steps_survived": 4,
+        "v2_x_minus_1": 10,
+        "x": 1025
+      },
+      {
+        "steps_survived": 5,
+        "v2_x_minus_1": 12,
+        "x": 4097
+      },
+      {
+        "steps_survived": 6,
+        "v2_x_minus_1": 14,
+        "x": 16385
+      },
+      {
+        "steps_survived": 7,
+        "v2_x_minus_1": 16,
+        "x": 65537
+      },
+      {
+        "steps_survived": 8,
+        "v2_x_minus_1": 18,
+        "x": 262145
+      },
+      {
+        "steps_survived": 9,
+        "v2_x_minus_1": 20,
+        "x": 1048577
+      },
+      {
+        "steps_survived": 10,
+        "v2_x_minus_1": 22,
+        "x": 4194305
+      },
+      {
+        "steps_survived": 11,
+        "v2_x_minus_1": 24,
+        "x": 16777217
+      },
+      {
+        "steps_survived": 12,
+        "v2_x_minus_1": 26,
+        "x": 67108865
+      },
+      {
+        "steps_survived": 13,
+        "v2_x_minus_1": 28,
+        "x": 268435457
+      },
+      {
+        "steps_survived": 14,
+        "v2_x_minus_1": 30,
+        "x": 1073741825
+      },
+      {
+        "steps_survived": 15,
+        "v2_x_minus_1": 32,
+        "x": 4294967297
+      },
+      {
+        "steps_survived": 16,
+        "v2_x_minus_1": 34,
+        "x": 17179869185
+      },
+      {
+        "steps_survived": 17,
+        "v2_x_minus_1": 36,
+        "x": 68719476737
+      },
+      {
+        "steps_survived": 18,
+        "v2_x_minus_1": 38,
+        "x": 274877906945
+      },
+      {
+        "steps_survived": 19,
+        "v2_x_minus_1": 40,
+        "x": 1099511627777
+      }
+    ]
+  },
+  "twin_control": {
+    "plus_lane_constant_two_attempt": {
+      "dies_immediately": true,
+      "next": 13,
+      "v2_next_minus_1": 2,
+      "x": 11
+    },
+    "twin_corner_cycle": [
+      {
+        "d": 2,
+        "g": 1,
+        "next": 5,
+        "twin_anchor": 5,
+        "v2_x_plus_1": 1
+      },
+      {
+        "d": 1,
+        "g": 1,
+        "next": 5,
+        "twin_anchor": 7,
+        "v2_x_plus_1": 3
+      }
+    ],
+    "verdict": "ODD transports in form to 3x-1 and is SATISFIED by the twin's realized cycle 5 -> 7 -> 10 -> 5; it is a necessary condition, never a kill"
+  },
+  "valuation_transfer": {
+    "block_transfer_closed_form": "at a letter-2 anchor, v_2(x'-1) = v_2(3x-1) - 3, so survival (odd v_2(x'-1)) <=> v_2(3x-1) is EVEN",
+    "depth_1_hops_checked": 2047,
+    "depth_1_transfer": "w -> 3w/4, so v_2 drops by exactly 2 and v_3 rises by exactly 1",
+    "depth_2_hops_checked": 1024,
+    "depth_2_transfer": "w -> (9w+6)/8, v_2(w') = 1 + v_2(3s+2) with s=(x-11)/16, v_3(w')=1"
+  },
+  "verdict": "PASS"
+}

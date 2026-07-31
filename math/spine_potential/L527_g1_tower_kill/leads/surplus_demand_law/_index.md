@@ -40,8 +40,13 @@ tier 1; the barrier flag is a failed approach with its obstruction, and
 its walling-brick candidate is prose judgment, not a theorem. Mint gated:
 any mint waits on the standing outward literature docket — this entry is
 a lead and mints no id.** Runnable check:
-[evidence/main.py](evidence/main.py) — exact integer/rational arithmetic,
-mutation controls firing, no third-party imports.
+[evidence/main.py](evidence/main.py) — integer/rational arithmetic on
+every claim-bearing decision (the surplus-demand comparison decides by
+the exact integer form `3^{A+1}(M+1)H ≥ 2^{r+d}`); floating point
+appears in report lines only (docket-#9 scope repair: the earlier
+unqualified "exact integer/rational arithmetic" was false — one
+exit-bearing float comparison and a stale-green aggregator gate were
+repaired); mutation controls firing, no third-party imports.
 
 ## The block-height criterion (the foundation)
 
@@ -319,9 +324,12 @@ linear ray. Therefore:
 whenever the word is realized, so the criterion is exactly a
 **realizability test**: firing certifies non-realizability. To close L527
 it would have to fire on EVERY word of the residual cell. It does not:
-both of L614's rays lie in that cell (L614(b),(c) give H1 in TENDING form
-via L577(E)'s iff, and DIV\* via the endpoint multipliers) and on both
-`Φ_J → 0` exponentially — `ceil(3d/2)`: `log₂Φ_J = −87, −146, −235` at
+both of L614's rays are silence witnesses — their residual-cell
+membership is INFORMED by L614(b),(c) (tier 0, read live — below
+dependency standing; the schedule inequalities were independently
+re-derived at the docket-#9 verify pass, but the citation supports
+nothing until L614 clears its verify cycle, a standing docket row) — and
+on both `Φ_J → 0` exponentially — `ceil(3d/2)`: `log₂Φ_J = −87, −146, −235` at
 `J = 9,10,11`; `L614 linear`: `−514, −539, −564` at `J = 42,43,44`. The
 stronger virtual-LOCK quotient tracks these to within 1 bit, so it is
 silent on the same witnesses. ∎

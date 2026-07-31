@@ -1,0 +1,979 @@
+{
+  "definition_file": "DEFINITION.md",
+  "formulation_file": "FORMULATION.md",
+  "base_input_hashes": "probe.py and run.log used in place (no copies)",
+  "cell_count": 7,
+  "word_count": 205174,
+  "closure_count": 18,
+  "criteria": {
+    "C1_uniform": true,
+    "C2_explicit_B": true,
+    "C3_twin_routed": true,
+    "C4_binary_priced": true,
+    "C5_filed_census_reproduced": true
+  },
+  "cells": [
+    {
+      "cell": {
+        "K": 1,
+        "A": 2,
+        "signed_delta": 1
+      },
+      "words": 2,
+      "closures": 2,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 2,
+      "Q": 2,
+      "B": 2,
+      "routed": [
+        {
+          "positions": [
+            0
+          ],
+          "x": 1,
+          "start_l1": 3,
+          "cell_moves": 1,
+          "expected_popcount_x": 1,
+          "terminal_l1": 1,
+          "terminal_ledger": -1,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0
+            ],
+            "Q": 2,
+            "B": 2,
+            "height": 1
+          }
+        },
+        {
+          "positions": [
+            1
+          ],
+          "x": 2,
+          "start_l1": 3,
+          "cell_moves": 1,
+          "expected_popcount_x": 1,
+          "terminal_l1": 1,
+          "terminal_ledger": -2,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              1
+            ],
+            "Q": 2,
+            "B": 2,
+            "height": 2
+          }
+        }
+      ]
+    },
+    {
+      "cell": {
+        "K": 2,
+        "A": 4,
+        "signed_delta": 7
+      },
+      "words": 6,
+      "closures": 2,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 6,
+      "Q": 2,
+      "B": 4,
+      "routed": [
+        {
+          "positions": [
+            0,
+            2
+          ],
+          "x": 1,
+          "start_l1": 4,
+          "cell_moves": 1,
+          "expected_popcount_x": 1,
+          "terminal_l1": 2,
+          "terminal_ledger": -1,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              2
+            ],
+            "Q": 2,
+            "B": 4,
+            "height": 3
+          }
+        },
+        {
+          "positions": [
+            1,
+            3
+          ],
+          "x": 2,
+          "start_l1": 4,
+          "cell_moves": 1,
+          "expected_popcount_x": 1,
+          "terminal_l1": 2,
+          "terminal_ledger": -2,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              1,
+              3
+            ],
+            "Q": 2,
+            "B": 4,
+            "height": 4
+          }
+        }
+      ]
+    },
+    {
+      "cell": {
+        "K": 5,
+        "A": 8,
+        "signed_delta": 13
+      },
+      "words": 56,
+      "closures": 0,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 56,
+      "Q": 129,
+      "B": 8,
+      "routed": []
+    },
+    {
+      "cell": {
+        "K": 8,
+        "A": 13,
+        "signed_delta": 1631
+      },
+      "words": 1287,
+      "closures": 0,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 1287,
+      "Q": 123,
+      "B": 13,
+      "routed": []
+    },
+    {
+      "cell": {
+        "K": 13,
+        "A": 21,
+        "signed_delta": 502829
+      },
+      "words": 203490,
+      "closures": 0,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 203490,
+      "Q": 807,
+      "B": 21,
+      "routed": []
+    },
+    {
+      "cell": {
+        "K": 2,
+        "A": 3,
+        "signed_delta": -1
+      },
+      "words": 3,
+      "closures": 3,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 3,
+      "Q": 10,
+      "B": 4,
+      "routed": [
+        {
+          "positions": [
+            0,
+            1
+          ],
+          "x": 5,
+          "start_l1": 6,
+          "cell_moves": 2,
+          "expected_popcount_x": 2,
+          "terminal_l1": 2,
+          "terminal_ledger": 5,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              1
+            ],
+            "Q": 10,
+            "B": 4,
+            "height": 3
+          }
+        },
+        {
+          "positions": [
+            0,
+            2
+          ],
+          "x": 7,
+          "start_l1": 8,
+          "cell_moves": 3,
+          "expected_popcount_x": 3,
+          "terminal_l1": 2,
+          "terminal_ledger": 7,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              2
+            ],
+            "Q": 10,
+            "B": 4,
+            "height": 3
+          }
+        },
+        {
+          "positions": [
+            1,
+            2
+          ],
+          "x": 10,
+          "start_l1": 6,
+          "cell_moves": 2,
+          "expected_popcount_x": 2,
+          "terminal_l1": 2,
+          "terminal_ledger": 10,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              1,
+              2
+            ],
+            "Q": 10,
+            "B": 4,
+            "height": 4
+          }
+        }
+      ]
+    },
+    {
+      "cell": {
+        "K": 7,
+        "A": 11,
+        "signed_delta": -139
+      },
+      "words": 330,
+      "closures": 11,
+      "filed_census_reproduced": true,
+      "pre_invariant_staircase_supports": 330,
+      "Q": 237,
+      "B": 11,
+      "routed": [
+        {
+          "positions": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "x": 17,
+          "start_l1": 11,
+          "cell_moves": 2,
+          "expected_popcount_x": 2,
+          "terminal_l1": 7,
+          "terminal_ledger": 17,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 8
+          }
+        },
+        {
+          "positions": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            10
+          ],
+          "x": 25,
+          "start_l1": 13,
+          "cell_moves": 3,
+          "expected_popcount_x": 3,
+          "terminal_l1": 7,
+          "terminal_ledger": 25,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        },
+        {
+          "positions": [
+            0,
+            1,
+            2,
+            6,
+            7,
+            8,
+            9
+          ],
+          "x": 41,
+          "start_l1": 13,
+          "cell_moves": 3,
+          "expected_popcount_x": 3,
+          "terminal_l1": 7,
+          "terminal_ledger": 41,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              1,
+              2,
+              6,
+              7,
+              8,
+              9
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 10
+          }
+        },
+        {
+          "positions": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9,
+            10
+          ],
+          "x": 37,
+          "start_l1": 13,
+          "cell_moves": 3,
+          "expected_popcount_x": 3,
+          "terminal_l1": 7,
+          "terminal_ledger": 37,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              9,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        },
+        {
+          "positions": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "x": 61,
+          "start_l1": 17,
+          "cell_moves": 5,
+          "expected_popcount_x": 5,
+          "terminal_l1": 7,
+          "terminal_ledger": 61,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              1,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        },
+        {
+          "positions": [
+            0,
+            2,
+            3,
+            4,
+            8,
+            9,
+            10
+          ],
+          "x": 55,
+          "start_l1": 17,
+          "cell_moves": 5,
+          "expected_popcount_x": 5,
+          "terminal_l1": 7,
+          "terminal_ledger": 55,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              2,
+              3,
+              4,
+              8,
+              9,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        },
+        {
+          "positions": [
+            0,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "x": 91,
+          "start_l1": 17,
+          "cell_moves": 5,
+          "expected_popcount_x": 5,
+          "terminal_l1": 7,
+          "terminal_ledger": 91,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              0,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        },
+        {
+          "positions": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "x": 34,
+          "start_l1": 11,
+          "cell_moves": 2,
+          "expected_popcount_x": 2,
+          "terminal_l1": 7,
+          "terminal_ledger": 34,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 9
+          }
+        },
+        {
+          "positions": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10
+          ],
+          "x": 82,
+          "start_l1": 13,
+          "cell_moves": 3,
+          "expected_popcount_x": 3,
+          "terminal_l1": 7,
+          "terminal_ledger": 82,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        },
+        {
+          "positions": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "x": 68,
+          "start_l1": 11,
+          "cell_moves": 2,
+          "expected_popcount_x": 2,
+          "terminal_l1": 7,
+          "terminal_ledger": 68,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 10
+          }
+        },
+        {
+          "positions": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "x": 136,
+          "start_l1": 11,
+          "cell_moves": 2,
+          "expected_popcount_x": 2,
+          "terminal_l1": 7,
+          "terminal_ledger": 136,
+          "family": {
+            "in_family": true,
+            "reasons": [],
+            "recovered_qs": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ],
+            "Q": 237,
+            "B": 11,
+            "height": 11
+          }
+        }
+      ]
+    }
+  ],
+  "twin": {
+    "closure_count": 11,
+    "x": [
+      17,
+      25,
+      34,
+      37,
+      41,
+      55,
+      61,
+      68,
+      82,
+      91,
+      136
+    ]
+  },
+  "binary_witnesses": [
+    {
+      "k": 1,
+      "test_cell": {
+        "K": 1,
+        "A": 2
+      },
+      "relation_length": 3,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 2,
+      "test_cell": {
+        "K": 2,
+        "A": 3
+      },
+      "relation_length": 3,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound"
+      ]
+    },
+    {
+      "k": 3,
+      "test_cell": {
+        "K": 3,
+        "A": 4
+      },
+      "relation_length": 5,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 4,
+      "test_cell": {
+        "K": 4,
+        "A": 5
+      },
+      "relation_length": 4,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 5,
+      "test_cell": {
+        "K": 5,
+        "A": 6
+      },
+      "relation_length": 7,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 6,
+      "test_cell": {
+        "K": 6,
+        "A": 7
+      },
+      "relation_length": 7,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 7,
+      "test_cell": {
+        "K": 7,
+        "A": 8
+      },
+      "relation_length": 6,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 8,
+      "test_cell": {
+        "K": 8,
+        "A": 9
+      },
+      "relation_length": 7,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 9,
+      "test_cell": {
+        "K": 9,
+        "A": 10
+      },
+      "relation_length": 9,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 10,
+      "test_cell": {
+        "K": 10,
+        "A": 11
+      },
+      "relation_length": 10,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 11,
+      "test_cell": {
+        "K": 11,
+        "A": 12
+      },
+      "relation_length": 14,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 12,
+      "test_cell": {
+        "K": 12,
+        "A": 13
+      },
+      "relation_length": 11,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 13,
+      "test_cell": {
+        "K": 13,
+        "A": 14
+      },
+      "relation_length": 12,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 14,
+      "test_cell": {
+        "K": 14,
+        "A": 15
+      },
+      "relation_length": 15,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 15,
+      "test_cell": {
+        "K": 15,
+        "A": 16
+      },
+      "relation_length": 16,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 16,
+      "test_cell": {
+        "K": 16,
+        "A": 17
+      },
+      "relation_length": 12,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 17,
+      "test_cell": {
+        "K": 17,
+        "A": 18
+      },
+      "relation_length": 15,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 18,
+      "test_cell": {
+        "K": 18,
+        "A": 19
+      },
+      "relation_length": 15,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 19,
+      "test_cell": {
+        "K": 19,
+        "A": 20
+      },
+      "relation_length": 18,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    },
+    {
+      "k": 20,
+      "test_cell": {
+        "K": 20,
+        "A": 21
+      },
+      "relation_length": 18,
+      "excluded": true,
+      "checkable_staircase_failures": [
+        "not_all_positive_unit_multiplicities",
+        "not_K_terms",
+        "not_one_term_at_each_3_grade",
+        "ledger_sign_or_Q_bound",
+        "B_height_bound"
+      ]
+    }
+  ],
+  "tautology_diagnostic": {
+    "pre_invariant_support_count_equals_original_word_count_every_cell": true,
+    "invariant_reimposes_original_equation": "ev(M)+d*Delta=0 with d=-sign(Delta)*x is exactly S(w)=x*abs(Delta)",
+    "consumer_shrinkage_obtained": false
+  },
+  "decision": "definition-contract-survived; descent-mechanism-not-obtained"
+}

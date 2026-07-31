@@ -1,0 +1,37 @@
+{
+  "arithmetic": "exact Python integers",
+  "caps": [
+    44,
+    80
+  ],
+  "cases": 5814,
+  "determinant_strip": {
+    "determinant_bound": 10000,
+    "minus_required_scan_index": 10000,
+    "plus_required_scan_index": 20000,
+    "regenerated": true
+  },
+  "equalities_checked": 11628,
+  "failures": [],
+  "per_cell_cases": {
+    "13,21": 272,
+    "306,485": 3520,
+    "41,65": 1804,
+    "5,8": 39,
+    "7,11": 76,
+    "8,13": 103
+  },
+  "planted_control": {
+    "correct": 1,
+    "mutated": 13,
+    "mutation_detected": true,
+    "row": [
+      5,
+      8,
+      1,
+      1,
+      -3
+    ]
+  },
+  "scan_sha256": "00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218"
+}

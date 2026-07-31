@@ -17,6 +17,8 @@ mutation inputs for the preserved disjoint verification legs.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/lot_c_disjoint.py|lot_c_disjoint.py]]: Preserved closed multiplicity and sparse-series verifier.
 
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/wave5_lot_a_disjoint.py|wave5_lot_a_disjoint.py]]: Preserved Wave 5 KAPPA verifier at frozen pin `078a0492`; candidate verdict **refuted-as-stated**.
+
 ***
 
 This is a preserved candidate verifier record.  The verdict text and scopes

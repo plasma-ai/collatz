@@ -18,10 +18,11 @@ than 1e-60 from an integer, so no letter is decided by rounding).
      the plateau factor at six intercepts x three rungs, the value bound
      x_t <= 3x_0+t+1 on 2-adically constructed orbits, and the composed
      intercept-uniform ceiling. ~1 s.
-  4. defect_tolerant.py    -- Corollary U': injecting d defects into a
-     mechanical word always leaves a clean run >= L/(d+1), and every clean run
-     of length >= Lambda contains the plateau factor; plus the per-rung
-     Lambda/B_safe table (the deviation-rate fence). ~1 s.
+  4. defect_tolerant.py    -- twelve deterministic seeded samples for
+     Corollary U': injected defects leave a clean run >= L/(d+1), and sampled
+     clean runs of length >= Lambda contain the plateau factor; plus the
+     per-rung Lambda/B_safe table (the deviation-rate fence). ~1 s.  The
+     universal pigeonhole inequality is prose, not exhaustive computation.
 """
 
 import subprocess

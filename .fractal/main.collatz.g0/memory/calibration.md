@@ -434,3 +434,38 @@ updated: 2026-07-29T13:41:03Z
 - Steward-pricing note for pool9: the wall page is ONE lot
   (candidate §1–§3 + proved §4–§8 verify together — the engines are
   shared); price the 5-lot docket at the pool8 shape ($250).
+
+## 2.17 (the theta overlap lemma; the genre closed)
+
+- ATTACK **$7.03** (codex, 21.6 min) — less than half the sub-$15
+  alarm on a proof pose; the alarm fired and was discharged with the
+  honest answer (named published frame, textbook pigeonhole counting
+  step, bespoke content = a COMPUTED finite spacing certificate). New
+  calibration fact: a proof pose whose core is a finite computed
+  certificate prices like a repair pose — the depth lives in the
+  verification chain, exactly as the plan's $15–35 floor anticipated
+  low. Note the CONVERGE caveat: codex-seat spend may bill outside
+  this ledger, so the number is weak evidence alone.
+- CONVERGE overdelivered its most consequential surplus yet: N1–N3
+  INVERTED the product's grading (proved lemma → genre closed by the
+  zero-mode identity). Strongest instance of the standing pattern —
+  the verification seats are the closers; on grading-question poses
+  price CONVERGE as the product's real engine.
+- RESOLVE full-depth as priced ($15–30): 79-check own engine, six
+  staged drafts incl. two numeric emendations (D2/D3) that the filing
+  consumed verbatim, and an execution-ready manifest — the
+  staged-complete + exact-hunk shape held again (one live-wrapping
+  divergence in the map hunk, adapted at filing per the 2.15 lesson).
+- REVIEW ≈ $30–35 at the fold (band $35–60): 47-check thirteenth
+  implementation + staged-engine fresh run + pool9 lot-1 harness
+  re-run + 4 filings + the Lemma D repair slice (3 engines re-gated,
+  mutation-verified) + 2 radios. The manifest again compressed
+  adjudication; the repair slice's mechanical half fit REVIEW, and its
+  mathematical half (the finite-net lemma) was correctly LEFT as a
+  named open act — repair slices split by license, not by effort.
+- Chain-disagreement calibration: CONVERGE's 1,729-vs-1,730 framing
+  correction was confirmed independently by RESOLVE and by my own
+  rationals — three seats, zero discrepancies. The "printed decimal
+  cites only in the safe direction" rule (D2) is now binding prose
+  law; it cost one grep to catch and would have cost a refutation
+  later.

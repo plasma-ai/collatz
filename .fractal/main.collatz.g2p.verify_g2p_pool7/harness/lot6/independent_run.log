@@ -1,0 +1,4 @@
+[FINDING] L645 T1 is false after its first margin event: head=137, l=2, j=6 has eta_6=561/512, a_6=0 and e_7=11; the stated recurrence predicts 6535/6144, but direct normalization gives eta_7=-30655/2048
+[GAP] L645 T4 does not follow from T3 on eta<0: its interval is 0<m<=-eta (non-strict); for the abstract recurrence a_0=0,e_1=-2 gives eta_1=-1 and m=1 meets T3. Additional realizability algebra would be needed for strictness.
+[PASS] surviving local fragments: 69904 exact recurrence words; 501 legal forward event-state prefixes with 55 genuine events; 12 direct m=-1 family members
+LOT6_FORWARD_FIRST_AUDIT_PASS

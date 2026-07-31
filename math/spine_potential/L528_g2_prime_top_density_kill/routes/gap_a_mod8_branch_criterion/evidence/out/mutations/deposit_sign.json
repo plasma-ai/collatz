@@ -1,0 +1,21 @@
+{
+  "mutation": "+1 -> -1 in the return recurrence",
+  "plus_counterexample": {
+    "r": 1,
+    "x": 107,
+    "y": 91,
+    "z": 160,
+    "z_next": 136
+  },
+  "twin_control": {
+    "cycle": [
+      5,
+      7,
+      10,
+      5
+    ],
+    "recurrence": "z'=(9/8)z-1",
+    "z_minus": 8
+  },
+  "verdict": "mutation fired"
+}

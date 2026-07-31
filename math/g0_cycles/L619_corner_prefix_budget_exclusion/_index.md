@@ -64,6 +64,7 @@ statement: |
   verification tier. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
 updated: 2026-07-30T06:06:10Z
@@ -137,6 +138,16 @@ exponent pair.
   corner window); the repair shape is the explicit x > X_w frame the
   L588 proof itself derives, and every corner-window element satisfies
   it -- adjudication and repair ride the L588 row, never this one.
+- Depth extension k > 122 is soundness-free on the theorem side: the
+  row's own error term needs only k - f < A - K - 74 (~1.2e20), and
+  k - f <= A - K for any closing word regardless -- k <= 122 is a
+  stated scope choice, not a barrier. The binding cost of any deep
+  extension is enumeration, not soundness (heuristic search waist
+  ~2^68.7 near k ~ 72, an estimate, not a certificate -- the
+  ballot-constrained surviving-prefix count grows ~2^0.9499k against
+  the ~2^72.3-integer window; see the
+  [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall|padic_depth_wall]]
+  page). Any extension pose must beat enumeration.
 - The primary-source literature check on the budget cut at a named
   exponent pair (recorded frontier: V. Angeltveit, arXiv:2602.10466;
   also Simons-de Weger / Hercher / Eliahou-style deviation analyses) --

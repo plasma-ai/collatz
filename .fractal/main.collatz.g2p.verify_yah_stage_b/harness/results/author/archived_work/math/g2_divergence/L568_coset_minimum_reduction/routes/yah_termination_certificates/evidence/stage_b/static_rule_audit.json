@@ -1,0 +1,30 @@
+{
+  "controller_symbols": 84,
+  "failures": [],
+  "families": {
+    "accept": 4,
+    "add_carry_clear": 1,
+    "add_carry_propagate": 1,
+    "add_extend": 1,
+    "add_finish": 1,
+    "add_fixed": 40,
+    "affine_append": 4,
+    "append_sweep": 12,
+    "back_sweep": 14,
+    "depth_choice": 4,
+    "division_digit": 72,
+    "initial_carry": 12,
+    "odd_to_binary_quota": 2,
+    "return_sweep": 6,
+    "round_handoff": 2,
+    "sub_borrow_clear": 1,
+    "sub_borrow_propagate": 1,
+    "sub_finish": 1,
+    "sub_fixed": 44
+  },
+  "marker_counts_preserved": true,
+  "one_controller_each_side": true,
+  "rules_checked": 223,
+  "scope": "syntactic premises only; mathematical arbitrary-string factorization remains a proof obligation",
+  "verdict": "STATIC-CONTROLLER-FACTORIZATION-PASS"
+}
