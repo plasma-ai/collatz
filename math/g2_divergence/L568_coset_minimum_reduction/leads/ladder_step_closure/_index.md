@@ -53,6 +53,16 @@ phase-order minimality fell. The present page assigns each finite statement to
 the script that actually checks it, and `phase_orders.py` supplies the missing
 complete certificates. This is author repair and asserts no verification tier.
 
+**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
+report commit `2d729e2a`).** The independent fresh-context pass returned
+**refutation-failed** for the whole filed package: conductor step
+identity/gcd riders, fan closed form, PROJ and signed-closure criterion;
+seven C1 conductors, the explicit C2 turn and C3 at its stated grade;
+BETA-CL and all-rung sign/beta/phase transport; seven phase/order
+certificates, the bounded PRUNE census, and premised stride collapse. This
+records one independent adversarial cycle. The lead remains tier 0; no
+promotion is asserted here.
+
 **Dependency fence.** L568 is the home setting and L337 names the general
 identity; the exact step and fan formulas are re-derived on this page. No L580
 statement is consumed. Reading L337 as a load-bearing premise rather than a
