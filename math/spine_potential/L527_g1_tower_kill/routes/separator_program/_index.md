@@ -134,3 +134,15 @@ hypothesis fails here, the construction discipline transfers).
    lemmas are walls and dictionaries, not demand laws.
 3. The route consumes the threshold quantifier, never grammar shape
    (the CG collapse binds).
+
+## Owner's grade (G1 front)
+
+**ADOPTED — spawn-board candidate.** The route is claim-sized: one
+opening dichotomy — ω-regular inseparability of `W_{DIV*∧H1}` from INT
+(a permanent wall subsuming the finite-window and finite-V kills in one
+statement) versus separability (L527 in two lines through
+[[g1_tower/L601_tape_infinitude_form/_index|L601]]) — and it carries a
+machine-testable criterion, the stated kill harness (accept the
+saturation word, the c-sweep words, the staircases; reject every word
+of the integer census). Either outcome files; the class walls and
+placement lemmas ride as candidate proofs on their own chain, tier 0.

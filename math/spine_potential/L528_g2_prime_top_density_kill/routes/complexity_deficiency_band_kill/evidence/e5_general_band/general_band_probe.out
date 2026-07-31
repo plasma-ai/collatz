@@ -1,0 +1,32 @@
+== polylog band, phi = 2*log2(j+2)^2 ==
+  blocks=20000 first crossing J=1245 min |rho_j - phi(j)| margin = 3.071e-5
+  ceiling normal form s_(j+1)=ceil f(j) held on 18755 indices (worst bracket margin 5.250e-5)
+  rho at last block = 408.5868  phi(last) = 408.2816
+  parity length 54888  p(8,16,24,32) = [9, 26, 50, 85]
+  depth p_v(10,20,40,80,160) = [20, 90, 544, 2804, 8990]
+  N=16: measured p_w(N)=26  vs escape demand tau(N) >= 7.10299
+  N=24: measured p_w(N)=50  vs escape demand tau(N) >= 11.0357
+  N=32: measured p_w(N)=85  vs escape demand tau(N) >= 16
+
+== power band, phi = 2*(j+2)^(1/4) ==
+  blocks=20000 first crossing J=28 min |rho_j - phi(j)| margin = 7.482e-7
+  ceiling normal form s_(j+1)=ceil f(j) held on 19972 indices (worst bracket margin 1.279e-6)
+  rho at last block = 24.2664  phi(last) = 23.7844
+  parity length 54231  p(8,16,24,32) = [9, 26, 56, 91]
+  depth p_v(10,20,40,80,160) = [21, 62, 221, 724, 2354]
+  N=16: measured p_w(N)=26  vs escape demand tau(N) >= 4096
+  N=24: measured p_w(N)=56  vs escape demand tau(N) >= 20736
+  N=32: measured p_w(N)=91  vs escape demand tau(N) >= 65536
+
+== power band, phi = 2*(j+2)^(1/2) ==
+  blocks=20000 first crossing J=141 min |rho_j - phi(j)| margin = 7.890e-6
+  ceiling normal form s_(j+1)=ceil f(j) held on 19859 indices (worst bracket margin 1.349e-5)
+  rho at last block = 283.4048  phi(last) = 282.8498
+  parity length 54674  p(8,16,24,32) = [9, 26, 63, 116]
+  depth p_v(10,20,40,80,160) = [31, 144, 741, 2645, 8610]
+  N=16: measured p_w(N)=26  vs escape demand tau(N) >= 64
+  N=24: measured p_w(N)=63  vs escape demand tau(N) >= 144
+  N=32: measured p_w(N)=116  vs escape demand tau(N) >= 256
+
+mutation control (anti-greedy, theta=1/4): breaks at j=28
+PASS generalized band calibration

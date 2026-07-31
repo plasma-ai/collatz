@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:10:38Z
-updated: 2026-07-27T14:10:38Z
+updated: 2026-07-31T09:25:49Z
 ---
 
 # wall/wallb/d4_d5/L571_affine_collapse_repair/evidence
@@ -26,6 +26,14 @@ definition-scan, the parameter-versus-member regression, the 36 exclusion cells,
 the K = 1 five-family census, twin transport, the six distinct per-(q, c)
 bijections and anchors, CRT shares, AP-tail instances; exit 0 iff all
 checks pass.
+
+[[wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|verify/]]: The adopted keeper legs of the independent verification whose
+refutation-failed pass carries this row's tier: word-first backward
+solution of the branch equations with signed affine tests and
+invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
+and positive-CRT-slice leg, and a complete-period predicate census
+(a shared-primitive reproduction, not a disjoint route). Every leg
+pin-bound, exact-arithmetic, mutation-controlled.
 
 ***
 

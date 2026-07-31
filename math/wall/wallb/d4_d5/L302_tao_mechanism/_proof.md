@@ -58,6 +58,16 @@ negative at q = 3 (the mechanism's fuel), positive at q = 5 and
 q = 9. The discriminator reads the MULTIPLIER q only -- c does not
 appear.
 
+(Adjudication note: the exact step identity is log2(Syr(n)/n) =
+log2 q - a(n) + log2(1 + c/(q n)); the geometric law fixes the
+distribution of a(n) only, and the omitted last term's census product
+is strictly greater than 1 at c = +1 and strictly inside (0, 1) at
+c = -1, so the displayed drift is not an exact equality of the actual
+logarithmic ratio without a limiting formulation, which this row
+neither states nor proves -- the card's verification record. The
+partial-sum identity and the sign discriminator above survive
+unconditionally.)
+
 ## M5: the conjugation identity
 
 As integers, q(-n) + 1 = -(q n - 1). Since v_2(-y) = v_2(y),
@@ -114,6 +124,16 @@ MECHANISM-LEVEL claim; whether the full argument's exceptional-set
 fine structure could host a sigma reader is not decided by this and
 is fenced in the statement (see
 [doors/sigma_variant_refinement/](doors/sigma_variant_refinement/_index.md)).
+
+(Adjudication note: twin-identical declared inputs do not by
+themselves entail that every joint reader of valuation, magnitude,
+and offset data commutes with negation -- an exact counter-model
+preserves every named marginal while an admitted joint reader changes
+sign, and the finite-window fence of L571 (i) supplies no
+infinite-horizon bridge to the propagation core -- so the sigma leg's
+"transports verbatim" conclusion awaits that joint-invariance bridge;
+the card's verification record holds the counter-model and the
+surviving legs.)
 
 **Consequence for the door.** The strongest known measure-relaxed
 decrease consumes no sign-of-c content at mechanism level. Family
