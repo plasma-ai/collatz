@@ -2576,3 +2576,56 @@ held with real work + until-loop waits (orientation_events entry).
 | 130.3 experiment: design_freedom_lever | rigid schedules (6/5,3/10) + (4/3,1/4), d = 24..4000 exact: zero failures of ρ ≥ g + c·d′ at every c ≤ 1/2 (min margin 0.8667 → 0.9969, deepening); zero failures at c = 17/20; at c = 7/8, 9/10: 1–2 failures per shape, design window W ≤ 5 recovers all; adversarial 16-option greedy design cannot push margin below 0.725 (30 blocks to d = 255K); zero-run excess over log₂d′ ≤ 12.9 bits; zero adjacent joint failures | survived-probe (computational evidence; the demand's empirical robustness is not an artifact of benign design) | measures the (*) event's statistics only — proves nothing | | | certificates inlined here + in routes/pair_rigidity_saturation evidence |
 | 130.3 bookkeeping: cut rows | original coset object (cut condition met-in-adjacent-form; the licensed re-pose IS angles 1–2 — plan record); records/extreme-value, S3, znumber, one-variable Mahler cuts stand | dead-at-plan per plan record | n/a | per stated conditions | | plan record |
 | 130.3 bookkeeping: queue rows 6/7 | naive_boundary_dimension_method, wf_recurrent_stream_citations | NOT SURVEYED — debt carried (width 4 binding; queue order stands; SV 2007 + BV IJNT 2011 pulls behind) | n/a | | | next relaunch order |
+
+## Reconciliation (130.4 PREPARE — the verify_reach_wave verdicts absorbed; corpus unchanged)
+
+Merge `dc5e1a3f` (PRE_MERGE `9cb07cde`): the parent's integration of its
+blind verify steward `verify_reach_wave` (terminal), 203 files, ALL under
+the wave's `.fractal/` directory — zero corpus changes (math/, helm/,
+wiki/, lean/ untouched; L600–L605, L614 all still tier 0 in the live
+ledger). Tree clean, no conflicts, no children, no MERGE_HEAD.
+Order-of-acts honored (no `state.md` — the known 130.1 canon friction;
+index + orientation log head substituted). Additive marks only; grading
+stays REVIEW's:
+
+- **The reach-package refutation shadow (the load-bearing delta).** The
+  wave's five verdicts — L602CARD, L603CARD, FREEZONE, CARRYSTRIP,
+  WELDLOT — are ALL refuted-as-stated, every audit SURVIVED. L601 is
+  named failing (dependency standing in L602CARD; part-(e) failure in
+  L603CARD); FREEZONE/CARRYSTRIP/WELDLOT fail dependency checks on
+  L600. Verdicts are steward findings routed by radio; adjudication and
+  any tier action are the parent's alone — nothing has moved in the
+  corpus yet. SHADOW MARK (additive) on rows whose filing home consumes
+  L601's telescope/staircase (`automatic_word_slice_tif`):
+  130.3 automatic_witness_mahler_cast, 130.3
+  no_automatic_representation_kill, 130.3 padic_ab_trail_confirmed —
+  grades stand; the mark is consumption-risk pending the parent's
+  ruling, and the survey fence is "pose no new lead consuming
+  L600–L603 until ruled; TIF* as a statement stays legitimate." Older
+  TIF-lane rows citing L601 (20.12/20.13 era) carry the same shadow by
+  reference. Zero ledger rows cite the three lots (grep 0) — no row's
+  own content is refuted by the wave.
+- **backward_toll_window caution flag (additive).** The wave handed the
+  parent four unreached spares (radio 60E7F063), including an L614
+  surface re-check — the row's L614-family successor-wall note now sits
+  beside a pending re-check; no grade movement.
+- **L604/L605 unaffected** — not in the wave's docket; the 130.3 twin
+  routes (pair_rigidity_saturation, backward_toll_window) stand on
+  unshadowed ground.
+- **Consumption: none new.** The 8 staged worth-a-node grades (parent's
+  134.2 intake) remain not-visibly-consumed — the parent's only
+  movement since 134.1 is the wave merge (aca633b3); no new parent work
+  iteration landed. The 130.3 twin-route posed sub-problems remain the
+  parent's named spawn material; SYNC checks the 134.2 intake before
+  any width is aimed at them.
+- **Debt carried:** queue rows 6/7 (naive_boundary_dimension_method,
+  wf_recurrent_stream_citations; SV 2007 + BV IJNT 2011 pulls behind).
+  0 ungraded rows otherwise; no filing debt from the merge; no dead-row
+  opt-in conditions met (the coset-cut record's licensed re-pose was
+  consumed at 130.3).
+- **Registry note:** run-130 recorded $319.45 through 130.3 ($36.45 +
+  $146.86 + $136.14, all rows priced) against arm $1025/reserve $85 →
+  ≈$705.55 gross / ≈$620.55 productive. GO — at least four full
+  iterations fit at the recorded $136–147 shapes. The prior-runs
+  unrecorded-burn flag rides unchanged. Full brief in
+  tmp/prepare_deltas.md (stamp 130.4).
