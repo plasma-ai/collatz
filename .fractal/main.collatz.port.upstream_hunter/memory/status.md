@@ -105,12 +105,15 @@ parent as canon-revision evidence.
 
 ## Foundations check (last read live from `math/lemmas.md`)
 
-L315 tier 2; L260/L261 tier 2; L325 tier 1; L683 tier 1; L647 tier 1;
-L568 tier 0; L690/L691/L692 tier 0; L601 tier 0 (fidelity-defect
-re-audit merged; informs-never-supports in force). Kill shells
-L526/L527/L528/L529 open, consumed as statements only. Family 1's
-load-bearing set: {L260, L315}. Family 2's: {L260, L315, L325, L683,
-L647-MASTER}.
+L315 tier 2; L260/L261 tier 2; L683 tier 2 (kernel triple
+`Collatz.L683.claim` + non-author fidelity audit, statement unchanged);
+L325 tier 1; L647 tier 1; L568 tier 0; L690/L691/L692 tier 0; L601
+tier 0 (fidelity-defect re-audit merged; informs-never-supports in
+force). Kill shells L526/L527/L528/L529 open, consumed as statements
+only. Family 1's load-bearing set: {L260, L315}. Family 2's: {L260,
+L315, L325, L683, L647-MASTER}. Family 2's filed page still cites L683
+at tier 1 — a cite-at-standing touch-up (strict strengthening) is
+available and pending.
 
 ## Upstream context relevant to candidate-building
 

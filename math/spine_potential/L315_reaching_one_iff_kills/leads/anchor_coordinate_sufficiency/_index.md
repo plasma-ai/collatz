@@ -147,7 +147,7 @@ opening does not change divergence. Its anchor stream is infinite: a finite
 positive value permits only finitely many consecutive odd steps
 (\(v_2(x+1)<\infty\)), while a positive integer orbit cannot remain even
 forever. L325(a), tier 1, gives pairwise distinct
-odd points. L683, tier 1, gives convergence both of the reciprocal sum over
+odd points. L683, tier 2, gives convergence both of the reciprocal sum over
 odd points and of the full actual-orbit reciprocal sum. L325(c), tier 1, then
 gives convergence of \(\sum_{p\ge0}(R_p^{\rm odd})^{-1}\), where
 \(R_p^{\rm odd}=3^p/2^{e_p}\) is its Syracuse scale.
@@ -252,7 +252,7 @@ CERT-E therefore give the author-recorded candidate proof
 \tag{5}
 \]
 
-The load-bearing proved rows are L260 and L315 (tier 2), L325 and L683
+The load-bearing proved rows are L260, L315, and L683 (tier 2), L325
 (tier 1), and L647's MASTER identity (tier 1 through L10/L115). The forced
 package and B1 composition are reproved in Section 3 at this page's own tier-0
 candidate standing rather than imported from L647's tier-0 bank. L379 and
