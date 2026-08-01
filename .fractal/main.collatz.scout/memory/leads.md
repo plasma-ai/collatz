@@ -4942,3 +4942,31 @@ page — owner: flagged in-entry for the L528 front / g1 front; (c) B3
 verifier cycle — owner: root MANAGE (commission priced above, gated
 by the drain); (d) two unfilled complement flags — in FD4's table for
 the L528 front. Estate terminal-clean pending COMMIT.
+
+## 129.6 PREPARE reconciliation (marks are additive; grades untouched)
+
+Merge: **"Already up to date"** — the parent (main.collatz) has not moved
+since 129.5's merge (tip a0193444, the root's 138.4 PREPARE census; root
+intake still HELD for closeout). No children (registry empty). Radio: zero
+unread on inbox and feed. The corpus is byte-identical to this node's own
+129.5 close (pre-merge hash 93da62a256f1cdebe435b6fd33eb8bb310dc5955 =
+post-merge HEAD). Full brief: tmp/prepare_deltas.md (stamp 129.6).
+
+Reconciliation result — NOTHING TO MARK: no new consumption (root MANAGE
+triage of the 129.1–129.5 filings has not landed; the 129.5 state stands),
+no corpus leads/ or routes/ entries changed by others, no duplicated
+slugs, no opt-in condition of any dead row met, no graded row disturbed.
+Filing debt ZERO and ungraded debt ZERO carried in from the 129.5 close.
+
+Open obligations carried (owners unchanged from the 129.5 debt position):
+(a) FD3 finiteness-upgrade hostile grading — owner THIS NODE, the one
+live in-lane work item; (b) FD4 E-U obligations + TAIL TRANSPORT — L528/g1
+front; (c) B3 verifier commission — root MANAGE, drain-gated; (d) two
+complement flags in FD4's table — L528 front. Drain (fleet-wide p9;
+directive 3650B098) still bars fan-out width, spawns, re-arms.
+
+Tranche check (recorded rows only, no NULLs): iteration 129.5 totaled
+$48.1948 (PREPARE 8.8715, SYNC 0.5136, PLAN 2.3906, SURVEY 2.5355,
+EXPERIMENT 5.1808, REVIEW 19.7876, COMMIT 8.9153). Remaining tranche
+$2,127.92 → ~18 fan-out-priced / ~44 consolidation-priced iterations fit
+with headroom. PROCEED — consolidation-or-smaller shape under drain.
