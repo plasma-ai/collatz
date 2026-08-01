@@ -1690,3 +1690,101 @@ cd "$(git rev-parse --show-toplevel)" &&
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 134.2
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-08-01T02:31:30Z (`date -u`).
+- **Iteration:** 134.2.
+- **Record stamps:** all three records current (`134.2`); CONVERGENCE.md
+  stamp Claude Opus 5 and RESOLUTION.md stamp Claude Fable 5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's summary carries the
+  iteration stamp; its step pin is `codex / gpt-5.6-sol` (the summary
+  itself bears no model field — the standing schema shape, recorded by
+  both detached seats). No record failures.
+- **Central claim audited:** the iteration's least-passed load-bearing
+  object — **RESOLVE's settled L601 filing texts** (zero non-author
+  passes on the settled deltas: the cross-note's seed-0 exclusion, the
+  card's H1-alone Consequences display) **together with the kernel
+  package they stand on** (ATTACK's family-(10) pins `wB_not_pd`/
+  `wB_wordH1`/`wB_divStar`/`wB_injective`; CONVERGE's N1–N5 in
+  `VacuityHarmless.lean`, headlined by
+  `l527_iff_tifStarRecurrent` — the convention-inertness discharge the
+  F12 directive's repair list gates on).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) I re-derived the seed-0 exclusion independently at this
+  seat — `ν(w) = −Σ_{w_k=1} 2^k 3^{−O_{k+1}}` with every 3-power a
+  2-adic unit, so a first one-letter at `k` gives that term valuation
+  exactly `k` and every later term valuation `> k`; the ultrametric pins
+  `v₂(ν(w)) = k < ∞`, the empty sum is the only zero (the all-even
+  word), and the all-even word fails DIV* (`P_N = 2^{−N}`) and every
+  corner hypothesis — the cross-note's nonnegative-vs-positive bridge is
+  sound and the (★) wording matches L601's actual
+  `¬ HasFiniteBinarySupport` conclusion. (2) The card's Consequences
+  passage read in the settled bytes: the H1-alone form is introduced as
+  an EQUIVALENCE ("TIF* is equivalent to the H1-alone form"),
+  kernel-pinned to `l527_iff_tifStarMinimal`, with the false
+  arbitrary-word implication explicitly fenced by the family-(11)
+  witness and the natural-realizer spend named at the right step —
+  never presented as a held theorem. (3) Fresh computation, my own
+  hands: `ReviewCheck134_2.lean` (written fresh this seat, NOT
+  CvVacuityCheck/RsCheck) in the settled-bytes clone
+  `tmp/resolve/work/rs_lean` — five restatements elaborate (the
+  L527 ⟺ recurrent-TIF* bridge with the hypothesis class fully
+  unfolded; the definitional inertness iff; the Cantor certificate as
+  one term; outright pd-freeness; N4's boundary rigidity), exit 0, and
+  all 11 `#print axioms` rows print exactly
+  `[propext, Classical.choice, Quot.sound]`. (4) Subject integrity: the
+  clone's four Lean files byte-match the promote tree and FILING_MAP's
+  recorded digests (4/4). (5) The vacuous-nontriviality trap checked:
+  the iff's right side is equivalent to the OPEN `Collatz.L527.
+  statement` (claim count 29 unchanged across every gate run), and the
+  recurrent hypothesis class is inhabited (all-ones word: every
+  position depth `⊤`, pd outright) — the equivalence is between two
+  live statements.
+- **Upstream chain state:** ATTACK delivered the pose whole (A1–A4
+  candidate proofs + computational leg with firing mutation; B1 the
+  two-shell grade at ADOPT-GATED with the stronger same-quantifier
+  reading honestly FAILED); CONVERGE held every attack claim (A3
+  reproduced byte-identically; the fidelity gate walked verbatim) and
+  authored N1–N5 with its own adversarial self-check and the
+  subsumption honesty note (enemy-class content strictly weaker than
+  `tifStar_iff_canonical` — the value is fidelity pins, not reduction);
+  RESOLVE verified everything its filing texts stand on at full depth
+  (kernel restatements via RsCheck, line-by-line walks of both modules,
+  gate re-runs with all mutations firing), executed both CONVERGE
+  repair recommendations, ruled NO MINT with the consumption trigger
+  recorded, and closed the seam pre-audit (manifest delta = exactly two
+  module lines; audit PASS in clone). Zero unresolved disagreements
+  between any two seats. Breakthrough flags: NONE at all three seats,
+  concurred here — this is a gate repair (the fidelity2 defect's repair
+  list answered clause by clause), not a mathematical advance on L527;
+  filing it louder would be inflation.
+
+### Fingerprint addendum (134.2 — computed at MANAGE; honesty note)
+
+- **Operational record:** the REVIEW session ended with the gate battery
+  running in background (the 3.6–134.1 precedent); the battery died at
+  the seat teardown at 28/82 legs. MANAGE completed it in foreground
+  chunks: **82/82 touched evidence legs green, zero failures**
+  (REVIEW's log through leg 28 including both new legs; MANAGE's
+  legs_manage.log for the remaining 54 — 134.1's ess_sunit battery debt
+  cleared in course), global gates green at the battery head and re-run
+  at REVIEW post-filing. Foreign-estate leg byproducts removed before
+  this token per the 134.1 precedent (tschakaloff output churn ×2,
+  L528 hecke probe_report churn reverted; untracked L315 keyhole
+  mutation_results.json deleted). MANAGE's claim-bearing writes: NONE
+  (steering, spawns, memory, radio only; the verify_reach_wave merge
+  brought only its own node estate, outside this token's surface). The
+  token covers the surface the 134.2 commit lands.
+- **Audited-state token:** `27eaa19d991ce691d4c41dc76495f63a071b2ff1`
+- **Command as run** (from the worktree root, `NODE_DIR` set to this
+  node):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

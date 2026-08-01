@@ -150,9 +150,15 @@ example : WordH1 (fun _ => true) := by
 /-- The pd-free vacuity boundary: `WordH1` is the literal implication-form
 predicate, so it is vacuously true on any word whose pd positions are
 eventually absent — the deliberate reading on every Boolean stream, distinct
-from a recurrence-presupposing reading (the fidelity report's `w_b` family
-exhibits a continuum-sized pd-free stratum inside the DIV*–H1 hypothesis
-class). -/
+from a recurrence-presupposing reading (the durable source at
+`math/g1_tower/L601_tape_infinitude_form/leads/pdfree_vacuity_stratum/`,
+kernel-pinned in
+`PdFreeStratum.lean`, exhibits a continuum-sized pd-free stratum inside the
+DIV*–H1 hypothesis class). `VacuityHarmless.lean` proves this boundary rigid
+— the `∃ K₀` below buys nothing (`eventually_not_wordIsPd_iff`) — and
+harmless: no eventually-pd-free word is realized, so `TIFStar`'s conclusion
+already holds on the whole boundary
+(`not_hasFiniteBinarySupport_of_eventually_not_pd`). -/
 example (w : Word) (K₀ : ℕ) (h : ∀ k, K₀ ≤ k → ¬ WordIsPd w k) : WordH1 w :=
   fun _ => ⟨K₀, fun k hk hpd => absurd hpd (h k hk)⟩
 
