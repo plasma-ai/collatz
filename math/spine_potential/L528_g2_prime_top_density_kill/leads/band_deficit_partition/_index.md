@@ -327,6 +327,11 @@ Two fences stay live. Counting admissible paths against seed supply is
 `J`-block realizers below `X` is recorded as a **heuristic** and is not progress.
 And a class-wide virtual-height estimate is not retried.
 
+The residual's digit form — the exact deposit ledger, the carry-annihilation
+criterion, the genre pricing, and the first digit-forcing classes on this
+family — is developed on the sibling lead
+[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]].
+
 ## 9. Evidence
 
 `evidence/pd_shadow_driver.py` (this lead's driver, stdlib only, exact
