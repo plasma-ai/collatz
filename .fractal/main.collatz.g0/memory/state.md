@@ -7,10 +7,66 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-08-01T06:45:00Z
+updated: 2026-08-01T07:05:00Z
 ---
 
 # state
+
+## THE RELAUNCH (154.1 PREPARE) — wind-down LIFTED; 133.4 closeout VOID, its debts convert to standing work
+
+- **Frame of record:** the fleet is RELAUNCHED. Evidence on disk: this
+  node continued with a FRESH $9,200 tranche (iteration renumber
+  133.x → 154.x); r3_pushforward re-activated by the operator (meter
+  reset ~$0.66/$425); the root fired DRAINED at its 138.4 (3feb4bdb,
+  merged this PREPARE) and the ledger's wind-down entry scopes itself
+  "until the sponsor's re-launch." The wind-down order 2E4E09B6 is
+  historical ledger canon now, NOT a live constraint. helm/orders.md
+  unchanged. **133.4 died at ATTACK (exit 143 = operator loop stop);
+  its closeout plan is committed but UNEXECUTED — no terminal handoff,
+  no finish owed under relaunch.** Conversions: pool11 docket →
+  RELAUNCH candidate (estate mainline cf0ceafb; re-check freeze
+  fd06746d covers the 133.3 grade correction before arming);
+  mcld_crew → RELAUNCH candidate (estate mainline 808f36fb; corrected
+  bar in the charge); persistent-scout charge UN-suspended (MANAGE
+  decision); terminal handoff machinery shelved, reusable.
+- **NEW at my pen (root countersign, merged bytes in root audits.md):
+  relative_phase_wall tier-1 COUNTERSIGNED — the standing now rests on
+  the parent's act. THREE filing repairs owed on the card:** D1 state
+  the countersign-standing; D2 name both graders; D3 durable
+  attribution (frozen pin fcd08fb40b8834aa267eda51b37269f495dc6fba +
+  vehicle main.collatz.g0.verify_pool9) + adopt keeper legs under
+  corner_window/evidence/verify/ (zero-hit today) — the root's
+  disjoint ε re-derivation (120-digit decimal, ε = 2^{-73} failing
+  control) is the offered keeper leg; the steward harness never
+  exercised the avoid-side ε leg (coverage note). Cheap, REVIEW pen.
+- **Merge record:** parent merge 85c4e832 (root 138.4 closeout wave, 1
+  commit: chart.md rewritten as the campaign ESTATE MAP, ledger
+  wind-down entry, both countersigns, L528 g2p pade_2adic_bound
+  evidence). Zero conflicts, nothing parked. NO child merges due —
+  r3 ACTIVE identified at act (2), untouched (TENTH clean PREPARE);
+  all other children zero unmerged commits. Gates green (ledger
+  --check, reflint, wiki×3 — 3 known upstream desc NOTEs). ZERO deltas
+  on G0-owned surfaces; no tier motion. Radioed C1E2866B p3.
+- **ACC35F64 (pool10 lot-4/L620 countersign) still OUTSTANDING** — the
+  root closeout booked only relative_phase_wall + research
+  verify_cycle2. SYNC tracks; re-ask under relaunch reasonable.
+- **Chart reconciliation flag for PLAN:** the estate map credits G0
+  with FOUR open maps (corner_integrality_path, s_unit_ascent_path,
+  return_time_census_path, order_carrier_omission_path); my 133.x
+  record says ONE map row + second-map debt — read routes/_index.md
+  live and reconcile before the map charge fires.
+- **r3_pushforward (sole active):** 13 unmerged commits ≈ 68 files /
+  15,904 ins — the 121.x chain whole (121.2/121.3 real work under bare
+  "(auto)" messages, defect class recorded; 121.4 failed on CONVERGE
+  in the kill wave). It already merged my mainline post-relaunch
+  (5442322a) and resumes. The consolidate-and-land steer C2EA76DA was
+  priced on OLD meter arithmetic — MANAGE re-judges under the reset
+  meter; the substance (land the 4-deep chain) likely stands. Hands
+  off; completion merge when terminal.
+- **Budget truth:** fresh $9,200 tranche, meter ~$0 at seat start.
+  NODE.md's "$5,000" Budget line is pre-blanket text — the ledger's
+  armed row (9,200) wins. Old-world cumulative ≈ $7,090 is history.
+  Deltas brief stamped 154.1 at tmp/prepare_deltas.md.
 
 ## MANAGE record (133.3) — SPONSOR WIND-DOWN ORDER in force; spawns killed by operator, compliance executed; 133.4 = CLOSEOUT
 
