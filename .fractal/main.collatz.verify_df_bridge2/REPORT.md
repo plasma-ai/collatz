@@ -1,7 +1,8 @@
 # First independent verification of `digit_forcing_alignment_bridge`
 
-**Outcome so far:** Partial result. Lots 1--3 are verified in dependency order;
-this file is filled one closed lot at a time. No tier assertion is made here.
+**Outcome:** Disproved. Lots 1, 2, 4, and 6 closed `refutation-failed`; lots 3
+and 5 closed `refuted-as-stated`, all in dependency order. This vehicle makes
+no tier assertion.
 
 ## Header block
 
@@ -14,29 +15,33 @@ this file is filled one closed lot at a time. No tier assertion is made here.
   `math/spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/_index.md`.
 - **Frozen code tree read:**
   `math/spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/`
-  (for lots 1--3: `_index.md`, `bridge_driver.py`,
-  `dictionary_deficit_driver.py`, `deficit_trend.py`, and their pinned JSON
-  reports). No proof page exists in the package.
+  (`_index.md`, `bridge_driver.py`, `dictionary_deficit_driver.py`,
+  `deficit_trend.py`, `r2_wedge_driver.py`, and all three pinned JSON reports).
+  No proof page exists in the package.
 - **Frozen row context read:** `math/lemmas.md` at the pin. The only live
   branch artifact read is `main.collatz:math/lemmas.md`, solely for the
   dependency checks.
 - **Extraction:** all package and pinned-ledger bytes came from
   `git archive 402c91c37b7f9d86a5c41494dc53ab07a8dabaae`; no package byte was
   read from a working tree.
-- **Batch order:** 1, then 2, then 3. Lot 2 may consume lot 1; lot 3 may
-  consume lots 1--2. There is no forward citation and no citation cycle.
+- **Batch order:** 1, then 2, then 3, then 4, then 5, then 6. Each lot may
+  consume only earlier closed lots. There is no forward citation and no
+  citation cycle.
 
 ## Independence
 
-The four isolation facts were re-read from command output before adjudication.
+The four isolation facts were re-read from command output before adjudication
+in both iterations.
 `git status --porcelain=v1 --untracked-files=no` printed nothing: the tracked
 tree was committed-clean (the only ordinary-status entry was this node's own
 untracked seed surface). `git rev-list --merges PIN..HEAD` printed nothing, so
 there was no merge commit on the branch. `git merge-base HEAD main.collatz`
 printed `402c91c37b7f9d86a5c41494dc53ab07a8dabaae`, unchanged from the blind
-baseline. `git rev-parse PIN^{commit}` printed the same hash. The frozen
-inventory and nine SHA-256 values printed after the `git archive` extraction
-are preserved in `tmp/execute/frozen_inventory.txt`.
+baseline. `git rev-parse PIN^{commit}` printed the same hash. A fresh
+second-iteration `git archive` extraction listed the same nine frozen files;
+its printed paths and SHA-256 values are preserved in
+`tmp/execute2/frozen_inventory_paths.txt` and
+`tmp/execute2/frozen_inventory_sha256.txt`.
 
 At PREPARE, two automatically wired subscriptions (`main.collatz` public and
 outbox) were removed before any feed or message consumption. During EXECUTE,
@@ -46,11 +51,18 @@ is no inbound UUID to record. One outbound priority-9 seed-defect notice,
 `C1B21083`, reports that the frozen page explicitly consumes L577 although the
 seed's row-context list omitted it. No reply was sought or read.
 
-The independent attack list was fixed at `tmp/attack_list.md` after the frozen
-page was read and before any evidence source/report was read or run. No
+The first attack list was fixed at `tmp/attack_list.md`; the lots 4--6 list was
+fixed independently at `tmp/attack_list_146_2.md`. Each was written after the
+frozen page was read and before any evidence source/report was read or run. No
 `audits.md`, grading record, sibling node directory, or contaminated predecessor
 surface was read. Every search named an allowed file or path. No merge, push,
 unfiltered process listing, or out-of-scope write occurred.
+
+The closing recheck printed subscriptions `[]`, inbox metadata `0 unread (0
+total)` and `[]`, no merge commit since the pin, the same merge-base, and the
+pin resolving to itself. No anomalous inbound UUID exists. All second-iteration
+predecessor scratch was archived unread under this node's own `tmp/execute/prev/`;
+no result was adopted from it.
 
 ## Lot 1 — THEOREM A: exact two-coordinate dictionary
 
@@ -637,3 +649,531 @@ survived the attacks reported here, and the OPEN `-delta-1` sharpening remains
 undecided; the aggregate lot falls because COROLLARY N1′ conflates two
 sign-changing scalars and because its trend leg's reproducibility claim is
 false. No tier action is taken by this verifier.
+
+## Lot 4 — THEOREM N2: the run-coordinate toll
+
+### (a) Restatement
+
+**Named check 1 — whole statement.** Let an infinite word with infinitely many
+maximal alternating runs be written
+
+\[
+w=1^{d_1}0^{g_1}1^{d_2}0^{g_2}\cdots,
+\qquad d_i,g_i\ge1,
+\]
+
+and let (p_i) start its (i)-th one-run. For any realizer (m), put
+(z_i=T^{p_i}(m)+1). Then (v_2(z_i)=d_i) exactly, so
+(a_i=z_i/2^{d_i}) is odd, and for every (i)
+
+\[
+a_i\equiv3^{-d_i}(1-2^{g_i})
+ \pmod {2^{g_i+d_{i+1}}},\qquad
+a_{i+1}=\frac{3^{d_i}a_i-1+2^{g_i}}
+ {2^{g_i+d_{i+1}}}.
+\]
+
+The right side of the congruence is a function of the local schedule; the
+state remains in (a_i). Including the required oddness of (a_{i+1}), the
+toll has exact relative index (2^{g_i+d_{i+1}}) in the odd (a_i)-states.
+Back-solving determines (a_1), hence the 2-adic seed, through at least
+(K_i=\sum_{j\le i}(g_j+d_{j+1})\to\infty) bits. Thus a fixed infinite
+schedule leaves no independent residual seed population against which its
+successive tolls can be multiplied. This is a **Candidate proof** statement;
+it asserts neither integer realizability nor a kill of L527.
+
+### (b) Checklist verdicts
+
+1. **Almost all upgraded to all — clear.** The derivation is per run triple.
+2. **Induction presupposing termination — not applicable.** Precision uses
+   finite-prefix induction and the explicitly infinite run schedule, not orbit
+   termination.
+3. **Probabilistic/averaging heuristic as proof — clear.** No probability is
+   used.
+4. **Circular Collatz-equivalent premise — clear.** Neither L527 nor TIF* is a
+   premise.
+5. **Exceptional set dropped — not applicable.** No density argument occurs.
+6. **2-adic conjugacy misuse — clear.** The seed conclusion is explicitly
+   2-adic; no arbitrary schedule is promoted to an ordinary integer orbit.
+7. **Finite verification overreach — clear.** The finite run triples are
+   evidence; the arbitrary-run statement follows from the exact branch laws.
+8. **Relaxed/averaged convergence substituted — not applicable.**
+9. **Model-class transport instead of entailment — not applicable.**
+10. **Finite instances asserted uniform — clear.** All constants are exact and
+    independent of the tested run-length bounds.
+11. **Consequence sentences — clear after attack.** The factor-two ambiguity
+    in “index” disappears only after the next quotient's oddness is included;
+    with that stated condition the exact index and accumulated precision are
+    correct.
+12. **Sequence inventory bounds — clear.** The (K_i\to\infty) conclusion is
+    for the displayed infinite maximal-run schedule, where every summand is at
+    least two. Ultimately finite run decompositions are not silently included.
+13. **Reproducibility notes — clear for N2.** The frozen second engine reran all
+    10,397 integer-orbit, 54 `w*`, and 24 `w_R` run triples with zero bad rows.
+14. **Verdict words — clear.** The full word appears below.
+15. **Certified brackets — not applicable.** There is no numerical enclosure.
+16. **Harness with no failing input — clear.** The verifier's
+    `--delete-two-power` input produced 135 recurrence failures and status 1;
+    the frozen N2 sign mutation produced three failed named checks and status 1.
+
+### (c) Weakest steps re-derived
+
+**Named check 2 — exact branch and index derivation.** Through (d_i) odd
+steps, the (z=x+1) coordinate changes by (z\mapsto(3/2)z), hence the state
+at the run exit is (3^{d_i}a_i). Through (g_i) even steps,
+(z\mapsto(z+1)/2), so
+
+\[
+z_{i+1}=\frac{3^{d_i}a_i-1+2^{g_i}}{2^{g_i}}.
+\]
+
+Writing (z_{i+1}=2^{d_{i+1}}a_{i+1}) gives both displayed formulas. Exact
+maximality adds (a_{i+1}) odd. If (k=g_i+d_{i+1}), then among the (2^k)
+odd classes modulo (2^{k+1}), exactly one has
+(v_2(3^{d_i}a-1+2^{g_i})=k). The weaker congruence modulo (2^k) alone has
+two lifts modulo (2^{k+1}); quotient oddness selects one. Thus the claimed
+relative index is exactly (2^k), not (2^{k-1}) or (2^{k+1}).
+
+For accumulation, solve the first toll as
+(a_i=r_i+2^{k_i}b_i). Substitution makes
+(a_{i+1}=c_i+3^{d_i}b_i), an affine map with odd linear coefficient. Hence a
+constraint on (a_{i+1}) modulo (2^h) uniquely constrains (a_i) modulo
+(2^{k_i+h}). Induction fixes (a_1) modulo
+(2^{1+\sum_{j\le i}k_j}), stronger than the page's stated (2^{K_i})
+precision. Since (m+1=2^{d_1}a_1), the seed is fixed to the corresponding
+nested cylinder. The word supplies one point, never a fresh population at each
+run.
+
+The scalar seam is absent: N2 defines and uses neither \(\delta\) nor
+\(\widehat\delta\), so no interchange occurs.
+
+### (d) Strongest attack
+
+**Named check 3 — exhibited attack.** I attacked the factor-two index seam and
+the accumulated-precision claim on a Cartesian box (1\le d,g,d'\le5) and on
+four alternating-extreme multi-run words, including the direct-cylinder seed
+235711 with word `111111010000111110`. These seeds exceed the frozen driver's
+integer range 1--200 and the words are neither its `w*` nor `w_R` family. The
+leg obtains each cylinder by testing its two next direct \(T\)-lifts, reads
+valuations from the resulting orbit, and exhausts odd (a)-states for the
+index; it never uses a closed carry/toll formula to generate the word. Exact
+rerun:
+
+```sh
+.fractal/main.collatz.verify_df_bridge2/tmp/venv1462/bin/python \
+  .fractal/main.collatz.verify_df_bridge2/harness/lot4/reproduce.py
+```
+
+Printed output:
+
+```text
+DIRECT_LIFT_WORDS=129 RUN_TRIPLES=135
+RECURRENCE_BAD=0
+INDEX_CASES=125 CONGRUENCE_ONLY_LIFTS=250 EXACT_TOLL_LIFTS=125 INDEX_BAD=0
+PRECISION_ROWS=[(13, 8192, 1), (11, 2048, 1), (19, 524288, 1), (12, 4096, 1)] PRECISION_BAD=0
+AMBIENT=odd_a_mod_2^(g+d_next+1); exact quotient oddness included
+TOTAL_BAD=0
+FAIL_INPUT=--delete-two-power
+```
+
+The attack did not refute N2. With `--delete-two-power`, the same leg printed
+`RECURRENCE_BAD=135` and `TOTAL_BAD=135`, then returned status 1.
+
+**Named check 4 — frozen evidence and mutation teeth.** The fresh frozen
+second-engine run printed
+`NEW N2:run_coordinate_congruence_on_integer_orbits` with
+`seeds=200, run_triples=10397, bad=0`, the `w*` row with 54 triples and zero
+bad, the `w_R` row with 24 triples and zero bad, and finally
+`CHECKS=32 FAILURES=0`. Changing only the toll's `1-2^g` to `1+2^g` in a
+scratch copy printed bad counts 549, 54, and 24 on those three rows,
+`CHECKS=32 FAILURES=3`, and status 1. All four package drivers were rerun from
+the fresh archive; their printed outputs and generated-report comparisons are
+preserved under `tmp/execute2/runs/`.
+
+**Named check 6 — scalar guard.** There is no deficit symbol in N2's statement,
+derivation, index, or ledger paragraph. Neither scalar is imported from N1.
+
+### (e) Dependency check
+
+**Named check 5 — live ledger and batch order.** L260 is live tier 2 and fixes
+the shortcut-map/pre-step-parity convention. Lot 4 may lawfully consume the
+already-passed lot-1 cylinder dictionary, but its run derivation is independent
+of it. L601 is live tier 0; only its well-defined notation for the 2-adic seed
+is echoed, while uniqueness follows here from the nested precision calculation,
+not from L601's TIF* equivalence. L527 is the open target, not a premise. L577
+is unused. No external tier-0 assertion bears the proof.
+
+### Independence
+
+The shared Independence section applies unchanged. The attack list preceded all
+evidence reads, and the direct-lift leg used only the frozen statement and
+ordinary integer \(T\)-dynamics. **Verdict: refutation-failed.** This is lot 4's
+first survived independent cycle; this verifier asserts no tier.
+
+## Lot 5 — THEOREM R2: endpoint wedge and deficit partition
+
+### (a) Restatement
+
+**Named check 1 — whole statement.** Call a word super-critical when, over its
+all-one windows, (limsup_i[-\delta(t_i,L_i)]=+\infty), where the partition
+uses the exact carry-aware
+\(\delta=\lfloor\log_2(3^{O_t}+C_t)\rfloor-t-L\). N1(2) then makes the
+nondecreasing seed top bit unbounded on a subsequence, excluding every
+nonnegative-integer realizer. If that limsup is (<+\infty), N1(2) supplies
+only a bounded top-bit floor.
+
+For (A=64), define `w**` by the prefix (1^{A-1}0) and, from (t_1=A),
+blocks (1^{L_i}0), where
+(L_i=\lceil5t_i/8\rceil), (N_i=t_i+L_i), and
+(t_{i+1}=N_i+1). The theorem asserts:
+
+1. Every nonnegative integer matching through (N_i) obeys
+   ((m+1)3^{O_{t_i}}\ge2^{L_i+O_{t_i}}), hence
+   (log_2(m+1)>t_i/26>(N_i-1)/43), using
+   (3^{104}<2^{165}). Thus
+   \(\beta(N_i)>(N_i-1)/43-1\) and the seed is unrealized at a linear digit
+   rate. Deleting either occurrence of the (+1) destroys the argument.
+2. The anchor scores (s_i=3L_i-2t_i) strictly descend. The pd positions are
+   exactly an initial portion of the prefix run, every anchor, and precisely
+   those anchor-tail positions (t_i+j) satisfying
+   (5j\le s_i-s_{i+1}). No zero is pd; every block-(i) pd depth is at least
+   (39t_i/64-2), giving strong H1 with the stated linear threshold
+   (K(V)\le8(V+1)/3+2). The word also satisfies DIV*, the re-anchor law, and
+   aperiodicity. Its displayed lower deficit has
+   \(\widehat\delta/t_i\to\log_2 3-13/8<0\).
+3. For geometric schedules with (d_{i+1}/d_i\to R) and
+   (g_i/d_i\to b), the page annexes the wedge
+   (R+b>\log_2 3, 3R-5-2b<0, b<\log_2 3-1), calling it respectively
+   super-critical, H1, and DIV*. It cites a prior wide-gap corridor for an
+   interior slice and `w**` for the (b=0,R=13/8) endpoint, while expressly
+   leaving the general interior pd inventory a “named routine gap.”
+4. It calls the archimedean channel—described as every argument to which N1(4)
+   applies—a sign test for exact \(\delta\), says it kills exactly the
+   super-critical portion of H1 \(\wedge\) DIV* and is empty on the rest “by
+   N1(3),” and names the complement the sub-critical region. It places `w*`
+   there.
+5. As finite **Computational evidence**, `w_R` has
+   \(\widehat\delta\le0\) through block 9, positive and increasing from block
+   10 through 44, with stated limiting slope
+   (5\log_2 3-15/2).
+
+The rung is **Candidate proof awaiting adversarial audit**; the 12-block
+endpoint and 44-block `w_R` tables remain finite evidence only.
+
+### (b) Checklist verdicts
+
+1. **Almost all upgraded to all — failure.** Two proved cells and an admitted
+   general-interior pd gap are described as the “whole wedge.”
+2. **Induction presupposing termination — not applicable.**
+3. **Probabilistic/averaging heuristic as proof — clear.** The asymptotic
+   schedule calculations are deterministic.
+4. **Circular Collatz-equivalent premise — clear.** Unrealizability is derived,
+   not assumed from L527.
+5. **Exceptional set dropped — clear for the endpoint.** Its zero count and
+   every pd position are explicit.
+6. **2-adic conjugacy misuse — clear in the endpoint kill.** An unbounded seed
+   top bit excludes finite binary support; it does not assert a finite prefix
+   is integer-realized.
+7. **Finite verification overreach — clear for the endpoint tables, but the
+   full-wedge prose remains unproved.** The tables are labeled finite.
+8. **Relaxed/averaged convergence substituted — not applicable.**
+9. **Model-class transport instead of entailment — not applicable.**
+10. **Finite instances asserted uniform — failure.** The general interior
+    H1 inventory is named as a gap in the same paragraph that asserts the whole
+    wedge.
+11. **Consequence sentences — failure.** R2(4) changes N1(3)--(4)'s
+    \(\widehat\delta\) into the partition's \(\delta\). Those functionals can
+    have opposite signs and unbounded separation.
+12. **Sequence inventory bounds — failure for the interior wedge, clear for
+    `w**`.** The endpoint suffix inventory is complete; the general wedge's is
+    not.
+13. **Reproducibility notes — R2-specific driver clear.** It reproduced 20
+    checks and its content mutation failed loudly. The package-wide statement
+    about `deficit_trend.py` already failed under lot 3 and is not repaired by
+    this lot.
+14. **Verdict words — clear.** The full verdict appears below.
+15. **Certified brackets — clear.** Power comparisons decide every sign;
+    decimal ratios are display only.
+16. **Harness with no failing input — clear.** `--erase-carry-gap` produced 71
+    failures and status 1; a frozen sign-site mutation produced two failed
+    checks and status 1.
+
+### (c) Weakest steps re-derived
+
+**Named check 2 — endpoint forcing constants.** At anchor (t_i), the next
+(L_i) odd steps give (v_2(T^{t_i}(m)+1)\ge L_i). The envelope
+(T^t(m)+1\le(3/2)^{O_t}(m+1)) therefore yields
+
+\[
+\log_2(m+1)\ge L_i-O_{t_i}(\log_2 3-1)
+ \ge t_i(13/8-\log_2 3)>t_i/26.
+\]
+
+Here (L_i\ge5t_i/8), (O_{t_i}\le t_i), and
+(3^{104}<2^{165}) gives (13/8-\log_2 3>1/26). Also
+(N_i-1=t_i+\lceil5t_i/8\rceil-1<13t_i/8), and
+(1/26>13/(8\cdot43)). Since (R_{N_i}+1\le2^{\beta(N_i)+1}), the strict
+logarithmic lower bound gives the pinned strict beta inequality.
+
+For the named **R2(b) pd-inventory seam**, a run-tail position (t_i+j) has
+depth (L_i-j) and score (s_i-5j). Every future within-run score is smaller;
+every future zero score is smaller; and strict descent of anchor scores makes
+(s_{i+1}) the only competing future maximum. Hence the suffix-maximum
+definition gives exactly (5j\le s_i-s_{i+1}), including equality. Direct
+ceiling arithmetic gives
+(s_{i+1}-s_i\le-5t_i/64+19/4<0) for (t_i\ge61) and
+(s_i-s_{i+1}\le5t_i/64+13/4). Therefore every such pd tail has depth at least
+(39t_i/64-2). More sharply, the same displayed difference gives
+(d\ge39t_i/64-13/20). If a pd point has depth (d\le V), then
+(k=t_i+L_i-d\le5V/3+313/120); hence its successor is strictly below
+(8(V+1)/3+2). This gives the stated exact linear (K(V)) inequality; the
+finite prefix is checked separately. No zero can be a suffix maximum because
+the next anchor has the larger score.
+
+The endpoint really is super-critical for exact \(\delta\), although the pinned
+display states only \(\widehat\delta\). Writing
+(C_t=3^{O_t}S_t), the single-zero geometric growth gives
+(Z(t)=O(\log t)), hence every summand of (S_t) is bounded by
+(C t^c(2/3)^t) for fixed (C,c). Thus (S_t) is uniformly bounded and
+\(\delta-\widehat\delta=O(1)\); the linear negative
+\(\widehat\delta\) forces exact \(\delta\to-\infty\). This repairs that local
+omission but cannot repair R2(4)'s global scalar identification.
+
+For the **limsup boundary**, the extended-real alternatives
+\(\limsup(-\delta)=+\infty\) and \(<+\infty\) do partition sequences. On the
+second side N1(2) yields only a bounded beta floor. N1(3), however, proves
+literal vacuity only where \(\widehat\delta\ge1\); it does not identify that
+region with the whole exact-\(\delta\) complement.
+
+### (d) Strongest attack
+
+**Named check 3 — exhibited refutation.** The exact pinned bytes define both
+scalars on one line, use `δ̂(t,L) ≥ 1` in N1(3), use `−δ̂(t,L)` in N1(4), but
+define R2's partition by `limsup_i −δ(t_i,L_i) = +∞`. R2(4) nevertheless says
+“every argument N1(4) reduces to the sign of `δ`” and cites N1(3) for emptiness
+of the exact-\(\delta\) complement.
+
+For every \(t\ge10\), take strict past \(0^{t-8}1^7 0\), the maximal window
+`11`, and exit `0`. Then
+
+\[
+O_t=7,\quad C_t=2059\,2^{t-8},\quad
+\widehat\delta(t,2)=9-t,\quad \delta(t,2)=1.
+\]
+
+This lies on N1(4)'s own zero-flanked domain and makes the alleged one
+functional have opposite signs with unbounded gap \(t-8\). The error occurs in
+the frozen `_index.md`, THEOREM R2(4), and in the summary's “same deficit
+functional” sentence. Repair requires two named channels: N1(2)'s exact
+\(\delta\) channel and N1(3)--(4)'s lower-form \(\widehat\delta\) channel, plus a
+separate bound on \(\delta-\widehat\delta\) wherever a transfer is desired.
+“Empty on the rest” must be weakened to “supplies no unbounded beta floor” for
+the exact partition. Separately, the “whole wedge” must be narrowed to its two
+proved cells or supplied with the admitted uniform pd-inventory proof.
+
+The verifier leg uses quadratic all-future score comparisons rather than the
+frozen driver's suffix recurrence, then independently generates analytic pd
+intervals. It adds \(3/5\) and \(2/3\) threshold schedules with alternating
+one/two-zero gaps, absent from the frozen c=1/2 and c=5/8 families. Exact rerun:
+
+```sh
+.fractal/main.collatz.verify_df_bridge2/tmp/venv1462/bin/python \
+  .fractal/main.collatz.verify_df_bridge2/harness/lot5/reproduce.py
+```
+
+Printed output:
+
+```text
+PD_HORIZON=3209 PD_COUNT=123 PD_SYMDIFF=0
+ANCHORS_BAD=0 ZEROS_PD=0 THRESHOLD_BAD=0
+ENDPOINT_ROWS=[(64, 40, -5, -4), (105, 66, -8, -7), (172, 108, -13, -12), (281, 176, -18, -17), (458, 287, -28, -27), (746, 467, -41, -40), (1214, 759, -60, -59), (1974, 1234, -92, -91)] ENDPOINT_BAD=0
+PERTURBED_LAST_DEFICITS=[('1/2', (79, 80)), ('3/5', (-45, -44)), ('5/8', (-98, -97)), ('2/3', (-213, -212))] PERTURB_BAD=0
+SCALAR_ROWS=[(10, 7, 8236, -1, 1, 2), (20, 7, 8433664, -11, 1, 12), (40, 7, 8843337662464, -31, 1, 32), (80, 7, 9723352588228599495000064, -71, 1, 72)] SCALAR_FAMILY_BAD=0
+PINNED_DEFINITION_FOUND=1 VACUITY_USES_HAT_DELTA=1 PARTITION_USES_DELTA=1 SAME_SCALAR_BYTE_FOR_BYTE=0 MISMATCH_EXHIBITED=1
+REFUTING_R2_ONE_FUNCTIONAL_CLAIM=1
+TOTAL_BAD=0
+FAIL_INPUT=--erase-carry-gap
+```
+
+With `--erase-carry-gap`, it printed `SCALAR_FAMILY_BAD=71 TOTAL_BAD=71` and
+status 1.
+
+**Named check 4 — frozen evidence and mutation teeth.** The exact frozen R2
+run printed all 20 PASS rows, including `pd_count=605, sym_diff=0`, 12 anchors,
+no pd zero, endpoint beta values through 22387, sign-site rejection 12/12, and
+`CHECKS=20 FAILURES=0`. Its generated JSON was semantically identical to the
+pinned report. Replacing only the run-law's `v2(x+1)` by `v2(x)` in a scratch
+copy made the forcing and sign-site checks fail, printed
+`CHECKS=20 FAILURES=2`, and returned status 1. The 20-block trend, both bridge
+engines, and their reports were also rerun fresh; this does not cure the prose
+scalar mismatch.
+
+**Named check 6 — cross-lot scalar verdict.** N1′'s vacuity region and R2's
+partition do **not** use the same scalar byte-for-byte. The former is
+\(\widehat\delta\); the latter is exact \(\delta\). Their difference is not a
+bounded floor artifact in general: the displayed family makes it \(t-8\).
+This is the precise cross-lot failure, not a verdict transferred merely because
+lot 3 fell.
+
+### (e) Dependency check
+
+**Named check 5 — live ledger and batch order.** L260 is live tier 2 and fixes
+the map convention. L577 is live tier 1 and supplies the suffix-maximum/pd/H1
+interpretation; the endpoint inventory was also re-derived directly. L601 is
+live tier 0, but R2 uses only its explicit definitions of DIV*, H1 terminology,
+and the 2-adic seed, proving the endpoint properties without consuming L601's
+unverified L527 \(\Leftrightarrow\) TIF* assertion. L527 is the open target.
+Lots 1 and 4, both already closed `refutation-failed`, may be consumed backward;
+lot 3's failed N1′ ruling is not used to validate the surviving endpoint
+calculation. R2 does, however, cite N1(2), which sits inside aggregate lot 3.
+Because aggregate lot 3 is `refuted-as-stated`, that backward citation cannot
+by itself satisfy the batch rule. The exact N1(2) inequality was independently
+re-derived above and in lot 3, so the endpoint calculation is mathematically
+self-contained; the pinned citation still requires the repair to split the
+surviving theorem from the failed corollary or inline its proof. The paragraph's
+reliance on the tier-0
+`wide_gap_ratio_corridor` lead for the general interior slice is not an
+admissible external premise for a whole-wedge theorem and reinforces the
+required narrowing.
+
+### Independence
+
+The shared Independence section applies unchanged. The scalar family and
+threshold attacks were fixed before evidence code was read and were recomputed
+from frozen definitions by a disjoint leg. **Verdict: refuted-as-stated.** The
+endpoint family's forcing, suffix inventory, strong H1, DIV*, aperiodicity, and
+exact super-criticality survived. The lot falls on its own R2(4) scalar
+interchange and its unproved whole-interior-wedge assertion. No tier action is
+taken here.
+
+## Lot 6 — package-head equivalence and forcing-additional claim
+
+### (a) Restatement
+
+**Named check 1 — whole statement.** On every all-one window ([t,t+D)), the
+successor digit packet
+(F_{t,D}=(R_{t+D}-R_t)/2^t\in[0,2^D)) and link-5's residue demand
+
+\[
+R_{t+D}\equiv-(C_t+2^t)3^{-O_t}\pmod {2^{t+D}}
+\]
+
+are equivalent coordinates for the same unique cylinder lift; equivalently,
+(F_{t,D}\equiv-(y_t+1)3^{-O_t}\pmod {2^D}). Applied pointwise to L577's
+cofinal anchor windows, the successor demand and map link 5 therefore ask for
+the same data in two coordinate systems. The bridge itself supplies no theorem
+that this packet is nonzero: (F_{t,D}\ne0), or “the packet contains a new
+1,” is a strictly additional predicate. This narrow package-head statement is
+**Candidate proof** language, not a forcing theorem and not a closure of L527.
+
+### (b) Checklist verdicts
+
+1. **Almost all upgraded to all — clear.** The identity is pointwise for every
+   stated window.
+2. **Induction presupposing termination — not applicable.**
+3. **Probabilistic/averaging heuristic as proof — clear.**
+4. **Circular Collatz-equivalent premise — clear.** Link 5 is identified as the
+   open demand, not assumed solved.
+5. **Exceptional set dropped — not applicable.**
+6. **2-adic conjugacy misuse — clear.** Coordinate equivalence is not promoted
+   to integer realizability.
+7. **Finite verification overreach — clear.** The universal bridge is algebraic;
+   the finite family is only an adversarial reproduction.
+8. **Relaxed/averaged convergence substituted — not applicable.**
+9. **Model-class transport instead of entailment — not applicable.**
+10. **Finite instances asserted uniform — clear.** The unit cancellation is
+    uniform in (t,D,O_t,C_t).
+11. **Consequence sentences — clear under the pinned narrow reading.** “Same
+    wound” means equivalent requested coordinates, not that alignment forces
+    nonvanishing; “strictly additional” is witnessed by bridge-valid zero
+    packets.
+12. **Sequence inventory bounds — clear.** Cofinality belongs to live tier-1
+    L577; the local bridge does not manufacture it.
+13. **Reproducibility notes — clear for this claim.** Both frozen bridge engines
+    reran with zero failures and their generated reports matched the pin.
+14. **Verdict words — clear.** The full verdict appears below.
+15. **Certified brackets — not applicable.**
+16. **Harness with no failing input — clear.** `--force-nonzero` produced
+    15,903 failures and status 1; the frozen `+1` deletion produced four failed
+    named checks and status 1.
+
+### (c) Weakest steps re-derived
+
+**Named check 2 — coordinate and quantifier audit.** Substituting
+(R_{t+D}=R_t+2^tF) into the residue demand, multiplying by the odd unit
+(3^{O_t}), and using
+(3^{O_t}R_t+C_t=2^ty_t) gives
+(3^{O_t}F+y_t+1\equiv0\pmod {2^D}). Every operation is reversible, so this is
+an equivalence, not merely an implication. Applying it separately at every
+L577 anchor preserves the cofinal quantifier but adds no cross-window
+independence.
+
+Nonvanishing is not a consequence: the congruence has the legitimate solution
+(F=0) exactly when (2^D\mid y_t+1). Conversely, nonzero packets also occur,
+including in the same ((t,D,O_t)) cells. Thus the only valid head conclusion
+is additionality relative to the bridge identities. It does not say that no
+extra H1, residue, or finiteness input could force nonvanishing.
+
+Lot 3's refutation and lot 5's refutation do not enter these equivalences. The
+narrow head assertion neither names nor uses a deficit scalar, so no
+\(\delta/\widehat\delta\) interchange occurs.
+
+### (d) Strongest attack
+
+**Named check 3 — exhibited attack.** I tried to break both directions and the
+additionality fence on strict pasts of lengths 15--18, beyond the frozen
+engine's exhaustive length-14 box. Representatives were reconstructed from
+inverse endpoint branches
+\(x\leftarrow2x\) and \(x\leftarrow(2x-1)/3\), not from a forward carry or
+seed enumeration, and were then checked by direct \(T\). All 24 coarse
+((t,D,O_t)) groups contained both a zero and nonzero packet. Exact rerun:
+
+```sh
+.fractal/main.collatz.verify_df_bridge2/tmp/venv1462/bin/python \
+  .fractal/main.collatz.verify_df_bridge2/harness/lot6/reproduce.py
+```
+
+Printed output:
+
+```text
+ENDPOINT_FIRST_ROWS=98304 MIN_TOTAL_LENGTH=16 MAX_TOTAL_LENGTH=24
+EQ6_EQ7_BAD=0
+ZERO_PACKETS=15903 NONZERO_PACKETS=82401
+COARSE_GROUPS=24 MIXED_ZERO_NONZERO_GROUPS=24
+MIXED_EXAMPLES=[((15, 1, 7), '111111100000000', '111111001000000'), ((15, 2, 7), '111111100000000', '111111001000000'), ((15, 3, 7), '111110000001100', '111111100000000'), ((15, 4, 7), '111101010001000', '111111100000000'), ((15, 5, 7), '111101001000100', '111111100000000'), ((15, 6, 7), '111100011001000', '111111100000000'), ((16, 1, 8), '1111111010000000', '1111111100000000'), ((16, 2, 8), '1111111010000000', '1111111100000000')]
+BRIDGE_HOLDS_WHILE_FORCING_FAILS=1
+FORCED_STRENGTHENING_BAD=0
+TOTAL_BAD=0
+FAIL_INPUT=--force-nonzero
+```
+
+The attack did not refute the narrow head claim. With `--force-nonzero`, the
+same leg printed `FORCED_STRENGTHENING_BAD=15903 TOTAL_BAD=15903` and status 1.
+
+**Named check 4 — frozen evidence and mutation teeth.** The primary frozen
+driver printed `CHECKS=15 FAILURES=0`, 2,764 abstract and 23,739 integer-orbit
+runs; the second printed 32 PASS rows and `CHECKS=32 FAILURES=0`. Both generated
+JSON reports matched the pin. Deleting the (+1) from the primary packet
+prediction in a scratch copy printed four named failures,
+`CHECKS=15 FAILURES=4`, and status 1.
+
+**Named check 6 — scalar guard.** The package-head dictionary/additionality
+claim contains neither deficit scalar. Its validity is independent of the false
+one-functional N1′/R2 prose.
+
+### (e) Dependency check
+
+**Named check 5 — live ledger and batch order.** The claim consumes lot 1,
+already closed `refutation-failed`, in the lawful backward direction. L577 is
+live tier 1 and supplies only the cofinal anchor inventory. L260 is live tier 2
+and supplies the map convention. L601's cylinder/seed notation is definitional
+and re-established by the bridge; its tier-0 TIF* equivalence is not a premise.
+L527 is the open target. Neither the refuted N1′ consequence nor R2(4) is used,
+so their failure does not propagate to this narrow head claim.
+
+### Independence
+
+The shared Independence section applies unchanged. The hidden-quantifier and
+forcing attacks were fixed before evidence reads and the endpoint-first leg is
+structurally disjoint from both frozen engines. **Verdict: refutation-failed.**
+This is lot 6's first survived independent cycle; no tier promotion is asserted.

@@ -11,26 +11,29 @@ updated: 2026-08-01T00:39:05Z
 
 The frozen commit is `402c91c37b7f9d86a5c41494dc53ab07a8dabaae`.
 Isolation remains intact: no merge, no subscription, no inbox body read, and
-all package reads come from `git archive` of that pin. The parent branch may
-move without moving this branch's merge-base; the merge-base itself remains the
-frozen commit.
+all package reads came from `git archive` of that pin. The merge-base remains
+the frozen commit.
 
-Lots 1 (THEOREM A) and 2 (COROLLARY B plus the M=1 witness) are closed
-`refutation-failed`. Lot 3 (THEOREM N1 plus COROLLARY N1′) is closed
-`refuted-as-stated`: N1(1)--(5) survived, but N1′ conflates the exact deficit
-with the lower-form deficit on a zero-flanked family where their signs differ,
-and `deficit_trend.py` is not exit-determining. The independent legs are
-`harness/lot1/reproduce.py`, `harness/lot2/reproduce.py`, and
-`harness/lot3/reproduce.py`; `REPORT.md` carries all three full contracts. Lots
-4--6 remain for the following pass.
+The six-lot docket is closed in dependency order. Lots 1 (THEOREM A), 2
+(COROLLARY B plus the M=1 witness), 4 (THEOREM N2), and 6 (the narrow
+package-head dictionary/additionality claim) are `refutation-failed`. Lots 3 (THEOREM
+N1 plus COROLLARY N1′) and 5 (THEOREM R2) are `refuted-as-stated`. `REPORT.md`
+carries the complete per-lot contracts; the structurally disjoint legs are
+`harness/lot1/reproduce.py` through `harness/lot6/reproduce.py`.
 
-The exact scalar line parked for the cross-lot check is
-`δ̂(t,L) = ⌊O_t log₂3⌋ − t − L , δ(t,L) = ⌊log₂Λ_t⌋ − t − L ≥ δ̂(t,L)`.
-For strict past `0^(t-8)1^7 0` followed by the maximal window `11` and exit
-`0`, `δ=1` while `δ̂=9-t`; the gap is unbounded. Lot 5 must compare its
-partition scalar against these exact bytes before adjudication.
+Lot 3 falls because N1′ conflates exact
+`δ(t,L) = floor(log2 Λ_t)-t-L` with lower-form
+`δ̂(t,L) = floor(O_t log2 3)-t-L`, and because `deficit_trend.py` is not
+exit-determining. Lot 5 independently repeats the scalar error: N1(3)--(4) use
+`δ̂`, while R2's limsup partition uses exact `δ`, yet R2(4) calls them one
+functional. On strict past `0^(t-8)1^7 0` followed by maximal `11` and exit
+`0`, `δ=1`, `δ̂=9-t`, and their gap is unbounded. R2 also asserts a whole
+interior wedge while conceding its general pd inventory as a routine gap. The
+endpoint `w**` forcing, suffix inventory, strong H1, DIV*, aperiodicity, and
+exact super-criticality survived.
 
 The frozen page explicitly consumes L577 although the seed's row-context list
-omitted it. Live L577 is tier 1, unstaled, and byte-equal to pin; radio
-`C1B21083` reports the seed defect. The package's L601 material is definitional
-for the audited lots; no tier-0 TIF* assertion is used as a premise.
+omitted it. Live L577 is tier 1, unstaled, and byte-equal to the pin; radio
+`C1B21083` records the seed defect. L260 is live tier 2. L601 is live tier 0,
+but only its self-contained definitions are used; no TIF* equivalence is a
+premise.
