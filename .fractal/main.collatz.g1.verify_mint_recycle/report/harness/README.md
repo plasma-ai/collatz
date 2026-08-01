@@ -1,0 +1,72 @@
+# Verify-mint-recycle independent harness
+
+All decisions in these checkers use Python integers or `fractions.Fraction`.
+Floating point is not used.  Use the pinned interpreter:
+
+```sh
+PY=/Users/aturner/.pyenv/versions/plasma/bin/python3
+ROOT=.fractal/main.collatz.g1.verify_mint_recycle
+$PY "$ROOT/report/harness/recurrence/check_recurrence.py"
+$PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py"
+```
+
+The RECURRENCE reproduction is structurally disjoint from the author's route:
+the author starts from positive seeds, advances whole orbits, finds pd pairs,
+and then evaluates them.  `check_recurrence.py` enumerates words in reverse
+lexicographic order, constructs their cylinders by the closed inverse residue,
+and checks rational transfer identities before realizing selected cylinders.
+Its integer-wall leg includes `2^N-1`, `2^N-3`, and `2^N-5` for
+`N = 32, 64, 96`.
+
+The PDHORIZON reproduction is also disjoint: it enumerates states directly
+rather than sites discovered along seed orbits, certifies the disputed decimal
+with giant integer-power comparisons, and constructs the Z2 fence backwards
+from finite parity cylinders.  It includes the same three saturation families
+at `N = 32, 64, 96`.
+
+Each mathematical leg has a named failing input.  The RECURRENCE sign control
+uses the one-letter word `(0)`, which refutes the false sign `delta = +K0`.
+The PDHORIZON certificate control uses `(y,k)=(2,1)`, for which the correct
+certificate is `64 <= 729`.  Both controls deliberately exit nonzero:
+
+```sh
+! $PY "$ROOT/report/harness/recurrence/check_recurrence.py" --negative-control
+! $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py" --negative-control
+```
+
+The RECURRENCE scope counterexample alone is rerunnable with:
+
+```sh
+$PY "$ROOT/report/harness/recurrence/check_recurrence.py" --scope-probe
+```
+
+The exact PDHORIZON constant bracket alone is rerunnable with:
+
+```sh
+$PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py" --constant-only
+```
+
+To re-extract the author's frozen evidence and reproduce both evidence-gating
+defects:
+
+```sh
+PIN=aca633b3f2da7d2e677e98f97ccf10bf3372f157
+FROZEN="$ROOT/tmp/frozen"
+mkdir -p "$FROZEN"
+git archive "$PIN" \
+  math/spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census \
+  math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure \
+  | tar -x -C "$FROZEN"
+
+$PY "$ROOT/report/harness/recurrence/audit_author_gating.py" \
+  "$FROZEN/math/spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence"
+$PY "$ROOT/report/harness/pdhorizon/audit_author_gating.py" \
+  "$FROZEN/math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/pd_horizon_check.py"
+```
+
+The first mutation changes the computed boundary-pair increment from `+1` to
+`+2`; the author's aggregator nevertheless prints its terminal all-checks-pass
+line.  The second changes the computed site increment from `+1` to `+2`; the
+author checker nevertheless prints `PASS`.  These defect reproducers exit zero
+only while the pinned defect actually reproduces; if either author gate is
+repaired, the corresponding reproducer goes red.
