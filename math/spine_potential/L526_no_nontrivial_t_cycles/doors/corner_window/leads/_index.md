@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-08-01T05:18:22Z
+updated: 2026-08-01T11:26:42Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads
@@ -103,15 +103,21 @@ the two-run {beta, 2beta-alpha} at (0,0), {0,beta} at (1,0) -- so every
 corner-window closure satisfies 27(valley sum) + C = 0 mod Delta with
 C in {36, 63, 68, 90}. Rung 13 grades both completion halves of the
 single-run crowns by one jump ladder (budgeted subset-sum over the
-(2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-15 close the ladder
+(2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-16 close the ladder
 base: all four vertex rows are dead (oriented reduction 3^K -> 2^A plus
-a strict integer sandwich under Delta > 2^(A-74)), the fourth crown's
-ladder form is derived (one frozen one-site arc, constants (39,16,3),
-floor 13/3 - 4.9e-42, horizon 5), the whole one-jump stratum is
-closure-free at every depth, and every surviving ladder obeys the m-cut
-recursion: first jump in a K-FREE window (ceiling 76/78/77/79 per
-crown), last jump past 0.6309K, at least 90 jumps; the sub-T sliver is
-empty and the demand window collapses back to (T, X*]. Rung 10 walls
+a strict integer sandwich under Delta > 2^(A-74)); the fourth crown has
+one frozen one-site arc and one ladder with constants (39,16,3), floor
+13/3 - 4.9e-42 and horizon 5; the whole one-jump stratum is
+closure-free; and every surviving ladder obeys the m-cut recursion and
+adjacent-cut transfer. Its first jump lies in a K-independent window
+(ceiling 76/78/77/79 by crown), its last jump lies past 0.6309K, every
+internal quotient is even, and it has at least 91 jumps. The m-cut
+rows form one monotone telescope orbit; the internal-unit-quotient
+instrument and the valuation envelope past J = 91 are spent, leaving
+the odd parts of the quotients as the priced object. The corrected
+constant certificate proves floor(T) = t_0 exactly, and the bottom
+233,899 integers of the demand window are closure-free, shrinking the
+live window to (Y, X*]. Rung 10 walls
 universal unit-gap telescopes (no bounded-term reduction of the valley
 below 6.8e19 terms). Tier 0, author-recorded.
 

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T17:14:38Z
-updated: 2026-07-31T19:20:27Z
+updated: 2026-08-01T11:27:04Z
 ---
 
 # memory
@@ -17,8 +17,8 @@ central claim, exactly one verdict (REFUTED / SURVIVED / UNRESOLVED /
 NO-OP) with its concrete reason, and the audited-state fingerprint
 addendum.
 
-[[state|state]]: Standing rules and current position for the R3 pushforward leaf:
-what stands on the thread, the named risks, the harness discipline,
-and the operational quirks future seats must know.
+[[state|state]]: Terminal estate map for the R3 pushforward leaf: the filed claim
+frontier, exact open obstruction, artifact homes, conditional
+handoff, harness discipline, and operational quirks.
 
 ***

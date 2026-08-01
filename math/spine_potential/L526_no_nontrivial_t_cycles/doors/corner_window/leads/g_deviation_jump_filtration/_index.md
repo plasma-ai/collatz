@@ -33,22 +33,28 @@ desc: |
   corner-window closure satisfies 27(valley sum) + C = 0 mod Delta with
   C in {36, 63, 68, 90}. Rung 13 grades both completion halves of the
   single-run crowns by one jump ladder (budgeted subset-sum over the
-  (2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-15 close the ladder
+  (2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-16 close the ladder
   base: all four vertex rows are dead (oriented reduction 3^K -> 2^A plus
-  a strict integer sandwich under Delta > 2^(A-74)), the fourth crown's
-  ladder form is derived (one frozen one-site arc, constants (39,16,3),
-  floor 13/3 - 4.9e-42, horizon 5), the whole one-jump stratum is
-  closure-free at every depth, and every surviving ladder obeys the m-cut
-  recursion: first jump in a K-FREE window (ceiling 76/78/77/79 per
-  crown), last jump past 0.6309K, at least 90 jumps; the sub-T sliver is
-  empty and the demand window collapses back to (T, X*]. Rung 10 walls
+  a strict integer sandwich under Delta > 2^(A-74)); the fourth crown has
+  one frozen one-site arc and one ladder with constants (39,16,3), floor
+  13/3 - 4.9e-42 and horizon 5; the whole one-jump stratum is
+  closure-free; and every surviving ladder obeys the m-cut recursion and
+  adjacent-cut transfer. Its first jump lies in a K-independent window
+  (ceiling 76/78/77/79 by crown), its last jump lies past 0.6309K, every
+  internal quotient is even, and it has at least 91 jumps. The m-cut
+  rows form one monotone telescope orbit; the internal-unit-quotient
+  instrument and the valuation envelope past J = 91 are spent, leaving
+  the odd parts of the quotients as the priced object. The corrected
+  constant certificate proves floor(T) = t_0 exactly, and the bottom
+  233,899 integers of the demand window are closure-free, shrinking the
+  live window to (Y, X*]. Rung 10 walls
   universal unit-gap telescopes (no bounded-term reduction of the valley
   below 6.8e19 terms). Tier 0, author-recorded.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T21:30:42Z
-updated: 2026-08-01T01:37:39Z
+updated: 2026-08-01T11:26:42Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration
@@ -72,22 +78,28 @@ arcs both orientations, two controls). crown_census_audit.py: rung 12
 independent audit path (fourth-crown floor 13/3, brute-force ground
 truth at two cells, the 68/27 constant). weighted_verify.py: the
 weighted sandwich literal on analogue words. arc_ladder.py: rung 13
-(arc-ladder factorization, horizons, sliver, vertex rows, 32 checks).
+(arc-ladder factorization, horizons, sliver, vertex rows, 31 checks).
 vertex_and_one_jump.py + vertex_and_one_jump_audit.py: rung 14 (vertex
-rows dead, fourth crown, one-jump kill; 25 + 6 checks, two code paths).
-mcut_recursion.py + mcut_recursion_audit.py: rung 15 (m-cut family,
-K-free first-jump ceiling, jump-count floor; 12 + 14 checks, two code
-paths). mcut_battery.py: rung 15 on every real analogue ladder
-(2,501,389 words, 221,818 cut instances). sliver_collapse.py: the
-sub-T sliver corollary (7 checks).
+rows dead, fourth crown, one-jump kill; 25 + 6 checks, two code
+paths). mcut_recursion.py + mcut_recursion_audit.py: rung 15 (m-cut
+family, K-free first-jump ceiling, jump-count floor; 12 + 14 checks,
+two code paths). mcut_battery.py: rung 15 on every real analogue
+ladder (2,501,389 words, 221,818 cut instances). mcut_transfer.py:
+rung 16 (adjacent-cut transfer, parity/valuation, J >= 91 and
+telescope; 64 checks). q_enclosure.py: corrected constant certificate
+(7 checks). sliver_collapse.py: corrected bottom-window corollary
+(8 checks).
 All exit 0 bare from this location; outputs land in the gitignored
 output/; expected terminal line status=pass.
 
 ***
 
 **Status: open.** A **lead**, not a claim. **Tier: 0** (author-recorded; every
-rung below is a candidate proof awaiting adversarial audit). No corner
-exclusion, no corner gap bound, and no movement of the census price is claimed.
+rung below is a candidate proof awaiting adversarial audit). No full corner
+exclusion is claimed. The exact partial movements claimed at tier 0 are the
+zero/one-jump exclusions, the floor J >= 91, and the exclusion of the bottom
+233,899 target integers; no gap bound is claimed on the surviving window
+(Y, X*], and no movement of the census price is claimed.
 
 ## Setting
 
@@ -728,7 +740,7 @@ stratum; the only mass-side kill is `X*` falling below `1.5 t_0 =
 three single-run crowns explicitly, and their completeness clauses read
 "every corner-window closure with a single-run crown" — the fourth census
 crown's ladder form, horizons, and vertex row are open. Engine:
-`evidence/arc_ladder.py` (32 checks: the telescoped congruence identity exact
+`evidence/arc_ladder.py` (31 checks: the telescoped congruence identity exact
 on 94,228 words across five cells; weighted factorization to `< 1e-45`;
 horizons, envelope, sliver and localization at Decimal-60; vertex-row
 reductions inside literal `(Z/N)^*` at two positive-`Delta` cells including
@@ -1288,6 +1300,29 @@ recurrence.
    structure in those residues, never their scarcity (the vacuity trap and
    the no-witness-search fence bind). This is a full-modulus quotient read —
    not a pivot-depth read and not a normalized aggregate.
+
+   **Exact local odd-part form (candidate proof).** At a cut where
+   `g > t = v2(b delta_(m+1))` (this `t` is the display above's
+   `v2(b) + E_m`), write `x_m = 2^t u_m` and `b delta_(m+1) = 2^t w_m`
+   with `u_m, w_m` odd. Dividing (Q) by `2^t` gives
+
+   \[
+    x_{m+1}=\frac{3^h u_m+w_m}{2^{g-t}},\qquad
+    3^h u_m\equiv-w_m\pmod{2^{g-t}}.
+   \]
+
+   The size bound `x_m < 2^(eps_m)` also gives `1 <= u_m < 2^(eps_m-t)`, so
+   the exact range-to-modulus ratio is `2^(eps_m-g)`. Equivalently
+   `eps_m - g = c + lambda j_m - j_(m+2)`, so the ratio falls below 1
+   exactly on rows with `j_(m+2) > lambda j_m + c`; on rung 16(d)'s
+   complementary branch `g <= t_m` the page already proves
+   `j_(m+2) < lambda j_m + c`, and the rows with `t_m < g <= t` are in
+   neither branch. This is the local integrality form of the odd-part
+   orbit; no uniform uniqueness or density consequence is claimed. The
+   derivation is one line from (Q). Its analogue evidence is thin (one
+   equality-branch cut met at the analogue cells, no uniqueness-scale
+   instance), so it remains tier-0 candidate-proof ground rather than a
+   promoted claim.
 2. **`x`-localizations times the corrected jump floors.** Rung 13(f)'s crown
    intervals now compose with `J >= 91` on every crown.
 3. **The bounded first pair `(j_1, delta_1)`.** It now carries the exact
@@ -1316,8 +1351,26 @@ exactly, so `(t_0, T]` is integer-free — `evidence/q_enclosure.py`; an
 earlier reading of this corollary as removing "integers below `floor(T)`"
 rode the refuted rung-8 enclosure.)
 
-The two vertex rows are no longer base points — they are resolved. Rung
-13(g)'s "OPEN" annotation on them should be updated when this lands.
+The vertex rows are no longer open base points: rung 13(g)'s annotations are
+resolved by rungs 14(a)-(b).
+
+## Open items: verification and kernel handoff
+
+These are verification obligations, not additional mathematical conclusions.
+
+1. **Corrected four-crown census (rung 12): fresh-context verification.** A
+   commissioned verifier should reconstruct the one-/two-/three-run screen in
+   both orientations from the statement, reproduce the exact short-arc prices
+   and the `(12,7)`/`(16,9)` brute-force ground truth, and preserve a runnable
+   independent leg under `evidence/verify/`. Until that pass lands, the rung
+   remains tier 0.
+2. **Kernel-target candidates.** The rung-16 package (T/Q/E/V/TEL and the
+   rational endpoint computation proving `J >= 91`) and
+   `evidence/q_enclosure.py`'s exact interval certificate are candidates for a
+   statement-faithful Lean split. Under the standing verification policy,
+   material that reaches the two-independent-cycle ceiling routes to kernel
+   verification rather than a third adversarial audit. No tier movement or
+   kernel warrant is asserted here.
 
 ## Fences and sign
 
@@ -1383,6 +1436,18 @@ provably-disjoint slab translate, planted-shallow vs deep-witness exclusion
 pair, planted enclosure) — every control's computed values persisted, none
 literal.
 
+`evidence/t0_side_check.py` (rung 8, the corridor floor's side) — decides
+`t_0(1 - nu) - 1` NEGATIVE at certified depth by exact-`Fraction` series
+enclosures (atanh series for `ln 2` and `ln(3/2)`, a three-term exponential
+bound) and confirms the corridor-floor bracket `2 - 1e-22 < floor < 2`;
+its verdicts are asserts, so it prints decided lines and `status=pass` with
+no `[PASS]` lines. Display caveat: its printed `2^A/Delta in [...]` line
+renders exact endpoints through float64 — at magnitude `~1.1e22` the double
+spacing is `~2.1e6`, so the printed digits `...491200` are one-ULP rounding
+noise that happens to coincide with the refuted historic pin; the exact
+value is `evidence/q_enclosure.py`'s
+`floor(2^A/Delta) = 11235001691093021257302`.
+
 `evidence/crown_normal_form.py` (rung 9, with `crown_normal_form_audit.py`
 as an independent second path) — all 647,787 admissible words at the 62
 cells: (C1)-(C3) and the local crown implications on every word; the `R,T`
@@ -1401,7 +1466,7 @@ equation as an exact integer identity with a sign-site control that drops
 the `+1` and leaves residue exactly `-Delta`; the corner family's side
 conditions at `n = 1, 13, 10^3, 10^6, 10^12, n_max`.
 
-`evidence/corner_arc_floor.py` (rung 11) — 17 checks: the slope
+`evidence/corner_arc_floor.py` (rung 11) — 26 checks: the slope
 inequalities, the `g` table, `Phi`, the tail bound, the mass minimum against
 the independent `sum_s 2^(-L_s)` formula to `2^-100`, the ten-row `E = 4`
 census, the six corner witnesses, five discriminating controls, and a
@@ -1425,7 +1490,7 @@ constant in a literal `(Z/N)^*` with a wrong-constant control.
 (weight-shift control firing 401/401) and the census constants through the
 `G`-power machinery.
 
-`evidence/arc_ladder.py` (rung 13) — 32 checks as listed at the rung.
+`evidence/arc_ladder.py` (rung 13) — 31 checks as listed at the rung.
 
 `evidence/vertex_and_one_jump.py` (rung 14) — 25 checks: exact-Fraction
 re-certification of `Delta > 2^(A-74)`; 2,501,389 words at all 15 reachable
@@ -1455,6 +1520,15 @@ sandwich, and the removal of the window's bottom 233,899 integers.
 `evidence/q_enclosure.py` — the exact-`Fraction` fourth-route interval
 certificate for `2^A/Delta` (7 checks: `floor(T) = t_0`; the historic pin
 and the historic `delta*` digits excluded; firing sensitivity control).
+
+`evidence/mcut_transfer.py` (rung 16) — 64 checks in five blocks: the exact
+corner accounting (per crown, the `J = 90` forced-transition minimum, its DP
+endpoint, and an all-internal-cuts-unforced `J = 91` profile with gaps `>= 4`
+inside the weighted budget), the analogue-cell battery, six verdict-flipping
+controls (translated target, structure-blind coefficient family, inhabited
+twin under sign mutation, RHS coefficient mutation, sharp-constant inflation,
+odd-`b` parity), the nonvacuous `(E)`/`(V)` population count, and the
+corrected-`Q` invariance of every rung-16 integer under the rung-8 repair.
 
 Expected terminal lines of every engine (all run bare from this directory;
 outputs land in the gitignored `output/`):

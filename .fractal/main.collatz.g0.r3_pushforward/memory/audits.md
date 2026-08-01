@@ -376,3 +376,66 @@ state (log: node tmp/review/battery_160_1.log); wiki lint math "No issues
 found" after one hyphen-dangle repair; memory lint clean; tools ledger
 --check, tools reflint, and tools display-gate clean re-run after all edits;
 all four touched evidence legs green bare from their filed locations.
+
+## Entry: the closeout estate cross-check and terminal reconciliation (160.2)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — REVIEW seat, attached.
+Timestamp: Sat Aug 1 11:23:31 UTC 2026. Label: 160.2.
+
+**Central claim audited (the closeout composition the wind-down files on):**
+the filed estate matches its map and the terminal surfaces are reconciled —
+concretely: (a) the lead page carries exactly rungs 1–16 + one Frontier at
+tier-0/open language with the audit-ledger verdicts it claims; (b) all 22
+filed engines run green bare from their filed homes, with exactly the
+documentary count/coverage defects the packet names (D01–D08 from ATTACK,
+C7/C8 new from CONVERGE, C9 the float-display trap, C1 a corpus-law break in
+the staged instructions caught before application); (c) the staged terminal
+texts (`page_edits_final.md` E1–E9, `state_terminal.md`) are exact against
+disk; and (d) the one mathematical item — the exact local odd-part form
+(candidate proof): at a cut with `g > t = v2(b delta_(m+1))`, dividing (Q) by
+`2^t` gives `3^h u_m = -w_m (mod 2^(g-t))` with range-to-modulus ratio
+exactly `2^(eps_m - g) = 2^(c + lambda j_m - j_(m+2))` — is a sound one-line
+consequence of the filed (Q)/(V)/rung-15 size bound.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, this seat's own work: (1) fresh bare run of
+`corner_arc_floor.py` from its filed home this step (my own printed output:
+26 `[PASS]` lines, `failures=0`, `status=pass`, rc=0) — confirming C8, the
+one repair no prior packet instrument covered; direct count of the evidence
+directory (22 engines — D01); my own python re-run of the float-artifact
+arithmetic (`int(float(11235001691093021257302)) = 11235001691093021491200`
+= the refuted pin exactly; one ULP at this magnitude = 2,097,152;
+`Y = t_0 + 233,899` = the pin — C9/E8a verified independently). (2) The E5
+odd-part derivation re-derived by hand against the filed identities read
+live at their anchors ((Q) ~:1063 with `g,h` defined; (V) equality branch
+:1103; (V') :1113; `eps_m = c + lambda j_m - j_(m+1)` :1123; the
+complementary-branch inequality `j_(m+2) < lambda j_m + c` :1136; the
+`>= 2 of 90 cuts` non-vacuity pricing in the Not-claimed passage; the
+Frontier odd-part display :1286): the division by `2^t` is exact under
+`g > t`, the congruence follows from integrality of `x_(m+1)` with `3^h` a
+unit mod `2^(g-t)`, and `eps_m - g = c + lambda j_m - j_(m+2)` is one line.
+(3) Every edit anchor verified live on the page this step (:36–44 abstract,
+:88–90 status, :731/:1428 stale `32`, :1319–1320 fulfilled promise, :1404
+stale `17`, the card `desc:` with sliver `(7 checks)` and no
+transfer/enclosure entries). (4) One defect found by this audit and
+corrected at filing: the staged E5 parenthetical cited "the archived pinning
+probe" — a scratch/session artifact — on a tracked corpus page (corpus-law
+rule 8); rephrased at application to state the fact itself (analogue
+support: one equality-branch cut, no uniqueness-scale instance) with no
+artifact reference. Chain beneath: ATTACK (codex gpt-5.6-sol, verified by
+CONVERGE from the rollout) produced the packet (17/0 estate checks + 7
+discrepancies; 22-engine inventory; full battery exit 0); CONVERGE
+(claude-opus-5, pin matched) reproduced every computation from
+digest-verified copies, re-ran the FULL battery independently (79 legs / 8
+`status=pass` / 1 green line, leg multiset identical), ran ALL 22 engines
+green across its two count-audit passes, walked E5, and found C1/C7/C8/C9;
+RESOLVE (claude-fable-5, pin matched) re-verified every fact the final texts
+embed, caught and fixed E8a's `t_0` vs `floor(2^A/Delta)` pointer defect,
+and settled the apply manifest. Known limits ON the record: this is an
+integration/wind-down product — no branch-(i)/(ii) mathematics, no tier
+movement, no mint (L621 unspent); the E5 insert is tier-0 candidate proof
+inheriting (Q)/(V)'s tier-0 standing; count-audit coverage is 10 of 22
+engines machine-audited for stated page counts (2 stale, both repaired; 12
+state composite or no counts — all 22 nonetheless ran green); the gate
+battery exercises exactly ONE of this lead's 22 engines (`main.py`), so
+"gates green" alone understates what this pass verified by hand.

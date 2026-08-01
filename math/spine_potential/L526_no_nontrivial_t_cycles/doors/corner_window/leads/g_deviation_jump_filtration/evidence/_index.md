@@ -18,14 +18,17 @@ desc: |
   independent audit path (fourth-crown floor 13/3, brute-force ground
   truth at two cells, the 68/27 constant). weighted_verify.py: the
   weighted sandwich literal on analogue words. arc_ladder.py: rung 13
-  (arc-ladder factorization, horizons, sliver, vertex rows, 32 checks).
+  (arc-ladder factorization, horizons, sliver, vertex rows, 31 checks).
   vertex_and_one_jump.py + vertex_and_one_jump_audit.py: rung 14 (vertex
   rows dead, fourth crown, one-jump kill; 25 + 6 checks, two code
   paths). mcut_recursion.py + mcut_recursion_audit.py: rung 15 (m-cut
   family, K-free first-jump ceiling, jump-count floor; 12 + 14 checks,
   two code paths). mcut_battery.py: rung 15 on every real analogue
-  ladder (2,501,389 words, 221,818 cut instances). sliver_collapse.py:
-  the sub-T sliver corollary (7 checks).
+  ladder (2,501,389 words, 221,818 cut instances). mcut_transfer.py:
+  rung 16 (adjacent-cut transfer, parity/valuation, J >= 91 and
+  telescope; 64 checks). q_enclosure.py: corrected constant certificate
+  (7 checks). sliver_collapse.py: corrected bottom-window corollary
+  (8 checks).
   All exit 0 bare from this location; outputs land in the gitignored
   output/; expected terminal line status=pass.
 tags: []

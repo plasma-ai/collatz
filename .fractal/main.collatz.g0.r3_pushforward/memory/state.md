@@ -1,9 +1,9 @@
 ---
 name: state
 desc: |
-  Standing rules and current position for the R3 pushforward leaf:
-  what stands on the thread, the named risks, the harness discipline,
-  and the operational quirks future seats must know.
+  Terminal estate map for the R3 pushforward leaf: the filed claim
+  frontier, exact open obstruction, artifact homes, conditional
+  handoff, harness discipline, and operational quirks.
 tags: []
 sources: []
 created: 2026-07-31T19:20:27Z
@@ -53,8 +53,8 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
   (audits.md) — the WAF short-arc lesson is recorded on the page.
 - Rung 13 (arc-ladder normal form, budgeted subset-sum congruence,
   horizons 1/3/8, sub-T sliver, x-localizations, vertex rows): standing;
-  its two "OPEN" vertex rows and its sub-T stratum sentence are now
-  annotated resolved (by rungs 14-15).
+  its former open vertex rows and its bottom-window stratum are
+  annotated resolved (by rungs 14-15 and the corrected Frontier corollary).
 - Rung 14 (ALL FOUR vertex rows closure-free by the oriented reduction
   3^K -> 2^A + strict integer sandwich, baseline doubly via L371(iii)/(iv)
   tier 1; the fourth crown's ladder form (39,16,3), floor 13/3 - 4.9e-42,
@@ -90,7 +90,7 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
   routes; the historic pin ...491200 +- 1 refuted, too large by 233,898;
   delta* digits also wrong at digit 7). Repaired on the page at eight
   sites; evidence/q_enclosure.py is the exact-Fraction certificate;
-  sliver_collapse.py (8 checks) and arc_ladder.py (32 checks) corrected.
+  sliver_collapse.py (8 checks) and arc_ladder.py (31 checks) corrected.
   Every rung-16 integer invariant under the corrected constant. L619's
   t_0 row was always correct — the ledger row wins. Parent swept its own
   chain on our flag (07E7CD35): zero hits their side.
@@ -112,9 +112,11 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
    while (V') is tight — never re-buy "a sharper E_m"). The priced
    object now: the ODD-PART ORBIT — wherever g > t the valuation is
    exact, x_m = 2^(v2(b)+E_m)·u_m with u_m odd, and by (TEL) the u_m are
-   one orbit determined by x_0; at each cut integrality pins u_m inside
-   a window ~2^(-lambda·h) of its residue class (Observation P in the
-   160.1 CONVERGENCE record). An instrument must exploit STRUCTURE in
+   one orbit determined by x_0; at each cut integrality puts u_m in an exact
+   residue class mod 2^(g-t), with range-to-modulus ratio exactly
+   2^(eps_m - g) = 2^(c + lambda j_m - j_(m+2)) — below 1 only on rows with
+   j_(m+2) > lambda j_m + c (the ~2^(-lambda·h) window is a HEURISTIC scale,
+   not proved). An instrument must exploit STRUCTURE in
    those residues, never scarcity (vacuity trap, no-witness-search).
    NO attack has run on it. Composition note (parent tier-0 ground,
    informs): the mcld_program door's clause 2 is now collapse
@@ -148,49 +150,38 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
 
 - The claim surface: the lead page (path above), rungs 1-16 + Frontier
   (re-priced: unit candidate dead, odd-part orbit priced).
-- Machine checks: the lead's evidence/ — eighteen engines, all bare-run,
-  outputs to gitignored evidence/output/, terminal line status=pass.
+- Machine checks: the lead's evidence/ — twenty-two top-level Python engines,
+  all bare-run, outputs to gitignored evidence/output/, terminal line
+  status=pass.
   Rung 14: vertex_and_one_jump.py (+_audit). Rung 15: mcut_recursion.py
   (+_audit), mcut_battery.py. Rung 16: mcut_transfer.py (64 checks).
   Constant certificate: q_enclosure.py. Corollary: sliver_collapse.py
-  (corrected, 8 checks); arc_ladder.py corrected (32 checks).
+  (corrected, 8 checks); arc_ladder.py corrected (31 checks).
 - The audit ledger: memory/audits.md (SURVIVED / REFUTED-and-corrected /
-  SURVIVED chain with fingerprints; the latest entry carries the
-  transfer/parity/J>=91 verdict and the rung-8 refutation record).
-- Verification trail (scratch, git-ignored, survives until cleaned):
-  tmp/attack/ (SUMMARY.md, DERIVATION.md, AUDIT.md, main.py 52 checks,
-  FRONTIER_REPRICE_DRAFT.md, SHA256SUMS), tmp/converge/ (CONVERGENCE.md,
-  nine-claim verdict map + seven own engines incl. telescope.py and
-  corrected_constants.py + promote/ the rung-16 and constant-correction
-  drafts), tmp/resolve/ (RESOLUTION.md + mine/resolve_verify.py 56
-  checks + promote/ the applied filing copies + CHANGES.md),
-  tmp/review/ (rung16_final.md, the fresh 64-check re-run, battery log).
-  Earlier-chain records archived under each dir's prev/.
-- Prior-iteration post-mortems: the plan files under plans/.
+  SURVIVED chain with fingerprints); the adjacent-cut-transfer entry carries
+  the parity/J>=91 verdict and the rung-8 refutation record.
+- Verification trail (scratch, git-ignored): the final chain is partitioned
+  by seat under `tmp/attack/`, `tmp/converge/`, `tmp/resolve/`, and
+  `tmp/review/`; predecessor records are archived under each directory's
+  `prev/`. The tracked lead page and its evidence directory, not scratch,
+  are the durable mathematical record.
+- Planning records and their post-mortems live under `plans/`.
 
-### Start here (the next leg)
+### Terminal state and conditional handoff
 
-THE STANDING STEER OF RECORD (parent 3D732203, p7, supersedes EEA352DF
-and C2EA76DA): land the 121.x/160.x chain whole, file it, close
-roadmaps, wind down cleanly toward completion, and HOLD — do not plan
-against a re-arm (the wind-down's no-new-spawns term is back in force;
-the operator killed the parent's 154.1 relaunch spawns; THIS lane is
-operator-sanctioned and survived that kill wave untouched). The chain's
-mathematical product (rung 16 + the constant repair + the re-priced
-Frontier) is FILED. What landing whole still means here: gates green on
-the filed state, the estate map current (this page), roadmaps/narrative
-surfaces reconciled to delivered content, radio debt zero — then the
-completion adjudication (Completion Requirement 1's wind-down branch)
-against the steer's HOLD clause, adjudicated at the next PLAN with the
-inbox live. Note the tension to adjudicate: EEA352DF said "do NOT
-node-finish into the reserve; re-arm decision is the parent MANAGE's";
-its correction says "wind down cleanly toward completion" + HOLD — read
-both messages before firing anything.
+The orderly wind-down branch is the governing terminal disposition. The
+mathematical chain is filed whole: rung 16, the exact constant repair, the
+re-priced Frontier, and their runnable evidence live at the paths above. The
+closeout record consists of the reconciled estate map, narrative surfaces, and
+filed-state battery; the registry and radio carry the completion signal. No
+re-arm is assumed, no new instrument is funded, and no future research is
+assigned to this node.
 
-If a re-arm IS granted: the priced next object is the odd-part orbit
-u_m (ranked question 1 above — no attack has run on it), composed with
-rung 13(f)'s x-localizations and (TEL)'s first-last coupling; the mcld
-band-criterion bridge is the uncharted map material beside it.
+If an operator later authorizes a fresh leg, its conditional start point is
+ranked question 1: the odd-part orbit `u_m`, composed with rung 13(f)'s
+`x`-localizations and (TEL)'s first-last coupling; the MCLD band-criterion
+bridge is the adjacent uncharted map material. This is an estate-map pointer,
+not a forward plan or authorization.
 
 - Named risks that killed instruments on this thread, never to re-buy:
   the common-G shift (mismatch certificate), orbit sums / covariance
@@ -241,7 +232,7 @@ band-criterion bridge is the uncharted map material beside it.
   below the A-74 budget). Cite the surviving-core language, never the
   refuted artifact surface. Report: the verify_pool9 seed dir's
   `report/report.md` on this branch.
-- Cost calibration: the full iteration (detached ATTACK ~$6 on codex +
+- Cost calibration: the full seat chain (detached ATTACK ~$6 on codex +
   CONVERGE + RESOLVE + attached seats) ran far under the $150 cap; the
   gate battery (test.sh) takes >10 minutes wall-clock (tools ledger + three
   wiki sweeps + touched evidence legs run FULL).
@@ -258,7 +249,7 @@ band-criterion bridge is the uncharted map material beside it.
 - PREPARE's strategic calls never see the inbox (charter); a standing
   p9-class order outranks a brief's proceed recommendation. Read the
   inbox before acting on any brief's strategic pointer.
-- A dead iteration's backstop can commit battery side-effects on OTHER
+- A dead loop backstop can commit battery side-effects on OTHER
   fronts' tracked machine outputs (e.g. the L315 keyhole lead's
   mutation_results.json) — benign, zero evidentiary weight (standing
   order 05), other branches rewrite the same files; do not revert, do
