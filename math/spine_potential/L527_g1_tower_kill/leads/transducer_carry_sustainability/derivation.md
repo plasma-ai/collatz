@@ -1612,7 +1612,15 @@ The exponent is sharp for this `lambda`: `(200/199)^80 < 3/2 < (200/199)^81`
 by exact integer comparison, so 81 is the least admissible integer exponent.
 The rate itself is not optimal — the no-dip term caps `lambda` only by
 `lambda^2 > 197/200`, so `lambda = 993/1000` (`eta > 1/58`) also clears it,
-at a larger but still explicit threshold that is not computed here.
+at the computed least threshold `K2 = 5209`; the midpoint
+`lambda = 497/500` clears at `K2 = 4088` with `eta > 1/68`. Both are the
+same four-piece 50-period closure as `K2 = 4078`, certified in exact
+rational arithmetic by `lambda_push_check.py` (positive control: the same
+code finds `4078` at `lambda = 199/200`; sharpness pairs
+`(500/497)^68 > 3/2 > (500/497)^67` and
+`(1000/993)^58 > 3/2 > (1000/993)^57` as bare integer comparisons;
+mutations `lambda_99_100` — the no-dip cap is real — `eta_mid_67`, and
+`radio_4087` each rebuilding and failing a named predicate).
 
 **Fence on N24/N24.1.** `n_4078` is astronomical, so both statements have
 content only asymptotically. That is not vacuity — a divergent orbit is
@@ -1634,6 +1642,61 @@ comparison at exact `L_k`, and the four-piece closure at exact
 interior, and the onset region where the induction tier turns nonempty)
 with the sharpened exponent booleans
 `(200/199)^80 < 3/2 < (200/199)^81` (R8).
+
+## N24.2. Superlinear running maximum
+
+With `r = 3/2`, `lambda = 199/200`, `q = r lambda = 597/400` and
+`gamma = log r / log q`:
+
+> **CANDIDATE COROLLARY N24.2 (candidate proof, tier 0).** Let `(x_t)` be a
+> divergent positive shortcut orbit and `X_T = max_(0<=t<=T) x_t`. Whenever
+> `T + 1 > n_4078`,
+>
+> ```
+> X_T >= (2/3) ((197/796)(T + 1 - n_4078))^gamma,
+> ```
+>
+> and consequently `liminf_T log X_T / log T >= gamma > 81/80`. The lifetime
+> image below `V` has relative density `O(V^(-1/81))`.
+
+*Proof.* Put `K = ell(X_T)`, so `n_K <= X_T < n_(K+1)`. Every one of the `T+1`
+times `t <= T` has `x_t <= X_T < n_(K+1)`, so filed N24.1 gives
+`T + 1 <= n_4078 + (796/197) q^K`. Inverting,
+`q^K >= (197/796)(T + 1 - n_4078)`; `q^gamma = r` by definition of `gamma`, and
+`X_T >= n_K >= r^(K-1) = (2/3) r^K`. Composing the three gives the display.
+Dividing by `log T` and letting `T -> infinity` gives the liminf, since
+`log(T+1-n_4078)/log T -> 1`. Finally
+
+```
+gamma > 81/80  iff  80 log r > 81 log(r lambda)  iff  (200/199)^81 > r,
+```
+
+the exact certificate filed with N24.1, and `(200/199)^80 < r` shows 81 is the
+least admissible integer exponent for this `lambda`. The density statement is
+filed N24.1's `O(V^(1-eta))` occupation with `eta > 1/81`, divided by `V`. ∎
+
+**Fences (carry verbatim).** The additive `n_4078` is compulsory: the statement
+is asymptotic and no finite computation exhibits it, and the `O`-constant in the
+density clause absorbs `n_4078`. The divergence hypothesis is load-bearing — the
+terminal cycle `1 <-> 2` has running maximum 2 and refutes the unconditional
+form. The coefficient is `197/796`, the reciprocal of N24.1's filed `796/197`,
+and the offset is `T + 1 - n_4078` (a prefix through time `T` has `T+1` values):
+the shapes `197/398` and `T + 2 - n_4078` are **not** licensed by the cited
+chain. Injectivity (filed N17) is needed only to identify lifetime occupation
+with image count in the density clause, not for the count inequality itself,
+which is over times.
+
+**Exact finite support.** `running_max_check.py` (10 predicates: the sharp
+exponent certificate and its `(200/199)^80 < r` sharpness pair, N24.1's
+coefficient as `(4/3)(597/197)`, the class floor `n_k >= r^(k-1)`, the exact
+inversion grid, a synthetic positive control forcing the additive constant, the
+terminal-cycle rejection; mutations `exponent_80`, `wrong_reciprocal`,
+`drop_additive` each rebuild the object and fail a named predicate) and,
+independently written, `n24_n27_recheck.py` part A (A1-A7) (the certificate as bare
+integer comparisons; `n_k >= r^(k-1)` for all `k <= 5000` with the record that
+`n_k >= r^k` fails at `k = 1`; and the ASSEMBLED inequality at exact rationals
+over `K in [4078, 4102)` — both `(197/796)(T+1-n_4078) <= q^K` and
+`(2/3) r^K <= n_K`, whose composition is the display itself).
 
 ## N23.1. Consequence cascade
 
@@ -2178,7 +2241,253 @@ is `~ (m_0+1) beta + O(log(1/||(m_0+1) alpha||))`.
 Arm 1 survives, walled at the Z-wall question; this arm-2 result does not
 close (G3).
 
-## Relation and supersession (N25–N26)
+## N27.0. Exact affine form of the schedule correction
+
+N26 notation. Put `H_j = sum_(i<j) h_i`, `q_j = 2^j r^(-H_j)`, and
+`C_j = sum_(i<j) 2^(i+1) r^(-H_i)(1 - r^(-h_i))`.
+
+> **CANDIDATE LEMMA N27.0 (candidate proof, tier 0).** Along every printed
+> finite pass schedule,
+>
+> ```
+> x_j = r^(H_j) 2^(-j) (n_a + C_j),     y_j = (n_a + C_j)/(2 q_j),
+> F = 1 + C_m/n_a,                      C_m = 2 + sum_(1<=j<m) q_j - q_m.
+> ```
+>
+> Equivalently `n_a + C_j = q_j x_j`, so `F = q_m x_m / n_a`.
+
+*Proof.* One pass is `x_(j+1) = r^(h_j)(x_j/2 + 1) - 1 = r^(h_j) x_j/2 +
+(r^(h_j) - 1)`. The closed form's increment is
+`r^(H_(j+1)) 2^(-(j+1)) * 2^(j+1) r^(-H_j)(1 - r^(-h_j)) = r^(h_j) - 1`, so
+induction from `x_0 = n_a` gives the first display; dividing by `2` gives the
+second. Comparing at `j = m` with N26.0's endpoint display
+`x_m = n_a r^o F/2^m` gives `F = 1 + C_m/n_a`. The `j`-th summand of `C_m` is
+`2^(j+1) r^(-H_j) - 2^(j+1) r^(-H_(j+1)) = 2 q_j - q_(j+1)`, which telescopes to
+`2 q_0 + sum_(1<=j<m) q_j - q_m` with `q_0 = 1`. ∎
+
+**What this sharpens.** N26.1(i) bounded the product `F`; N27.0 evaluates it.
+The `+1` enters here and only here: deleting it makes every summand of `C_m`
+zero, so `F = 1` identically and N26.0 degenerates to the slackless
+exponential-Diophantine equation. A pass with `h_j = 0` contributes **exactly**
+zero, not a worst-case positive error. The identity `F = q_m x_m/n_a` makes the
+ascending jaw `K(m,D) <= F` an integer test,
+`2^(D+2) 3^o n_a <= 3^(D+1) x_m 2^o`, and — with `o >= D+2` — collapses to
+`n_a <= x_m r^(D+1-o)/2 <= x_m/3`: the ascending jaw says exactly that the
+`m`-pass excursion at least triples.
+
+**Terminal cycle.** N27.0 holds on `1 <-> 2`; it is an identity, not an
+orbit-quantified estimate.
+
+**Exact finite support.** `schedule_relaxation_wall.py` predicates
+`AFFINE_RECURRENCE_IDENTITY`, `AFFINE_DRIFT_F_EQUALS_ONE_PLUS_C_OVER_N`,
+`AFFINE_COEFFICIENT_TELESCOPE` over 5460 (schedule, seed) pairs with mutation
+`drop_affine_sign` failing the named affine predicate; and, independently
+written, `n24_n27_recheck.py` part B (B1-B5) (orbit simulated from the sign-site
+rule versus a closed form built from the `C_j`/`q_j` definitions, over every
+schedule in `{0..4}^m` for `m <= 5` at seeds `17`, `1024`, `7/3`).
+
+## N27.1. Near-base-two ghost family for the size-shadow schedule pricing
+
+Define the **size-shadow schedule relaxation** to consist of the exact N27.0
+recurrence together with only
+
+```
+m <= D <= 2m,      sum h_j >= D+2,      y_j >= 2^(h_j) - 1,
+K(m,D) > 1,        K(m,D) <= F,         K(m,D) = 2^(m+1) r^(-(D+1)).      (R)
+```
+
+`K > 1` is the branch of N26.1(iii)/N26.2 that yields a bound on `n_a` at all;
+the `K < 1` branch bounds the height `a` instead, and there `K <= F` is
+automatic because `F >= 1`. The clause `y_j >= 2^(h_j) - 1` is the **size
+shadow** of the real per-pass accept condition, which is the divisibility
+`2^(h_j) | (y_j + 1)`. (R) imposes neither that divisibility nor N25.4's two
+endpoint accepts.
+
+> **CANDIDATE NO-GO THEOREM N27.1 (candidate proof, tier 0).** For every real
+> `theta < 2`, (R) has infinitely many data with pass-gap `m` and size parameter
+> `n` satisfying `n > theta^m`. Hence (R) alone implies neither a polynomial
+> bound nor any bound `n <= C theta^m` with fixed `C` and `theta < 2`.
+
+*Proof.* `beta = log_r 2` is irrational (`beta = p/q` forces `2^(p+q) = 3^p`).
+Infinitely many continued-fraction convergents approach `beta` from below with
+`0 < beta - p/q < 1/q^2`. For such a convergent set `m = q-1`, `D = p-1`,
+`o = p+1 = D+2`; then `m <= D <= 2m` for all large `q` since `1 < beta < 2`, and
+`K = 2^q r^(-p) > 1` with `0 < log K = q log r (beta - p/q) < log r / q`, so
+`K -> 1`.
+
+Fix an integer `H >= 2` and print the schedule with `Z = m - ceil(o/H)` leading
+zeros, then the block `o mod H` if nonzero, then `floor(o/H)` blocks of `H`. It
+has length `m`, total `o`, and every entry at most `H`. Over the zero prefix
+`q_j = 2^j`, so `Q := 2^Z` is its end value; a remainder block multiplies `q_j`
+by `2 r^(-h) <= 4/3` and every `H`-block by `2 r^(-H) <= 8/9 < 1`, so
+`max_j q_j <= (4/3) Q`. Choose an integer `n` within one of `(8/3) Q (2^H - 1)`.
+Since `C_j >= 0`, N27.0 gives
+`y_j = (n + C_j)/(2 q_j) >= n/(2 max_j q_j) >= 2^H - 1 >= 2^(h_j) - 1`. The
+first nonzero block contributes at least `(2/3) Q` to `C_m`, so
+`F - 1 = C_m/n` is bounded below by a positive constant depending only on `H`,
+and `K -> 1` makes `K <= F` for all large convergents. Every clause of (R)
+holds. Finally `Z/m -> 1 - beta/H` and `n^(1/m) -> 2^(1 - beta/H)`, whose limit
+as `H -> infinity` is `2`; given `theta < 2` choose `H` with
+`2^(1-beta/H) > theta`, and on that subfamily `n/theta^m -> infinity`, defeating
+every fixed prefactor. ∎
+
+**Exact scope, and the two ingredients it does NOT price.** N27.1 is a theorem
+about a ghost-admitting relaxation. It is not an ascending-boundary witness and
+not a counterexample to a desired `A(m)`. It shows that the printed schedule,
+the total `D`, the ascending jaw, and the **size shadow** `y_j >= 2^(h_j) - 1`
+cannot yield a polynomial or fixed-base sub-2 exponential residual. Two distinct
+inputs remain unspent, and a surface must name both:
+
+1. the **per-pass accept congruences** `2^(h_j) | (y_j + 1)` beyond their size
+   shadow. The exhibited witness violates them: at `(p,q,H) = (306,179,8)` the
+   pass `j = Z = 139` has `y_139 = 340` and `h_139 = 3`, but `v_2(341) = 0`.
+   This input is pure integrality and carries no endpoint condition.
+2. N25.4's two **endpoint accepts** — that the seed is the special boundary
+   integer `n_a` and the endpoint is `2 n_b`.
+
+Claiming that a successful sub-2 bound must use (2) is therefore not licensed by
+N27.1; (1) alone is a live alternative, and N27.2 records what it does.
+
+**Presentation rider.** The exhibited `(306,179,8)` datum is a **finite**
+control: `2^(1 - beta/8) < 7/4`, so the `H = 8` curve drops below `(7/4)^m` from
+`m = 412` on, and the theorem's own subfamily for `theta = 7/4` needs `H >= 9`
+(where `2^(1-beta/9) > 7/4`, and the `H = 9` instance at the same convergent
+also satisfies every (R) clause and exceeds `(7/4)^178`). Never pair the `H = 8`
+datum with the words "for every `theta < 2`" without this rider.
+
+**Riders (carry verbatim).** Any `A(m)`-side result is a LOWER-bound-side
+narrowing of arm 2, never the (G3) upper bound on pass-gaps. Arm 1 survives,
+walled at the Z-wall question. No effective irrationality measure for `alpha` is
+asserted or consumed. Neither H1 nor divergence is consumed. The schedule is
+printed throughout. Terminal cycle: N27.1 makes no orbit-wide or
+divergence-conditioned claim.
+
+**Exact finite support.** `schedule_relaxation_wall.py` (16 predicates: three
+from-below convergent certificates by cleared integer comparison, the witness's
+schedule/valuation structure, its ascent jaw, and its `(7/4)^178` excess;
+mutations `drop_affine_sign`, `bad_convergent`, `cap_H_at_two`,
+`shift_target_index` each firing a named predicate) and, independently written,
+`n24_n27_recheck.py` part C (C1-C8) (the convergents recertified; the witness
+rebuilt from the stated rule; the verified rational bracket
+`1709/1000 < beta < 171/100`; `2^(1-beta/8) < 7/4 < 2^(1-beta/9)` at both
+bracket ends; the `H = 9` instance; the `H = 8` crossover at `m = 412`; and the
+computed failure of the per-pass divisibility at `j = 139`).
+
+## N27.2. The integral schedule pricing: what the accept congruences do alone
+
+N27.1 walls the size-shadow relaxation. Replace its shadow clause by the accept
+condition itself and change nothing else:
+
+```
+(R')  =  N27.0 recurrence,   m <= D <= 2m,   sum h_j >= D+2,
+         K(m,D) > 1,         K(m,D) <= F,
+         n is a positive EVEN INTEGER whose own shortcut orbit realizes the
+         schedule, so 2^(h_j) | (y_j + 1) for every j.
+```
+
+(R') still omits both N25.4 endpoint filters: `n` is an arbitrary even integer,
+not a boundary value, and `x_m` is not required to be `2 n_b`. So (R') isolates
+exactly the ingredient (R) drops and nothing else.
+
+> **COMPUTATIONAL EVIDENCE N27.2 (tier 0; no theorem claimed).**
+>
+> 1. N27.1's own exhibited ghost schedule is not integrally realizable inside
+>    the filed jaw. For `(p,q,H) = (306,179,8)` (`m = 178`, `o = 307`,
+>    `Z = 139`, parity word length `485`) the least integer whose orbit runs
+>    that schedule has `484` bits, while N26.2's residual cap
+>    `K(2^(m+1)-2)/(K-1)` has `189` bits: the realizer overshoots the cap by
+>    `295` bits and fails the jaw. The relaxation's own `n` has `149` bits and
+>    does sit inside the cap — it is admitted only because it is not an integer
+>    orbit.
+> 2. Exhaustively over **every** even integer below the exact `max_D` N26.2 jaw
+>    cap, at **every** pass-gap `m in [3, 20]`: (R') is EMPTY at the fifteen
+>    pass-gaps `m in {3..8, 10..15, 17, 18, 20}`. The three nonempty pass-gaps
+>    are `m = 9` (16 data, largest `n = 294` against a cap of `27015`),
+>    `m = 16` (94 data, largest `n = 1524` against a cap of `5305687`), and
+>    `m = 19` (exactly the three data `n in {54, 108, 216}` against a cap of
+>    `14125929`). No truncation remains anywhere in the range.
+> 3. The nonempty pass-gaps are exactly the three smallest `K-1` in range
+>    (`m=16`: `0.02533`; `m=9`: `0.03932`; `m=19`: `0.08018`, against a range
+>    `0.02533..0.47981` over `m in [3,20]`), so data appear where the jaw is
+>    loosest — but the data do not track the cap: `m=16` admits at most `1524`
+>    against a cap of `5305687`, and `m=19` at most `216` against `14125929`.
+>    Every datum found anywhere has `n < 2^m`: the realized `n^(1/m)` values
+>    are `1.880` (`m=9`), `1.581` (`m=16`), `1.327` (`m=19`) — falling with
+>    `m`, the opposite direction from N27.1's `2^(1-beta/H) -> 2`.
+
+**Exact scope.** This is data, not a proof. It does not establish emptiness or
+any `A(m)` for a single `m` beyond those searched, it asserts no trend as a
+theorem, and it is not the (G3) upper bound on pass-gaps. It is consistent with
+the filed replay: `294` is not a boundary value, so N26.3's boundary-seeded
+replay correctly reports no ascending thin hit at `m = 9` — the endpoint filter
+removes what (R') admits.
+
+**What it relocates.** N26.2's residual degrades as `K -> 1`, and N26.2 records
+that a bound uniform in `m` would need an effective irrationality measure for
+`alpha`, which the route forbids asserting. The (R') data carry no `1/(K-1)`
+factor at all, at pass-gaps whose `K - 1` varies over orders of magnitude. If
+that survives as a theorem it is a residual bound reached without a Diophantine
+measure — by per-pass integrality alone. The named open problem:
+
+> **(Q-INT).** Is there `A(m) = o(2^(m+1)/(K-1))`, ideally polynomial, with
+> `n <= A(m)` for every (R') datum? Equivalently, does
+> {`2^(h_j) | (y_j+1)` for all `j`} + {`o >= D+2`} + {`K > 1`} + {`K <= F`}
+> bound `n` uniformly in `m`?
+
+Two footholds. First, N27.0's `F = q_m x_m/n` turns the jaw into
+`n <= x_m r^(D+1-o)/2 <= x_m/3`, so (Q-INT) asks how large an even integer can
+be whose `m`-pass excursion at least triples while spending `o >= m+2` odd
+steps. Second, the accounting that kills the ghost: a leading zero-run of length
+`Z` forces `v_2(n) = Z+1`, each pass spends `h_j` further bits through
+`2^(h_j) | (y_j+1)`, totalling the `N = m + o` bits of the parity word, against
+`C_m <= 2^m`. Turning that accounting into an inequality on `n` is the whole of
+(Q-INT).
+
+**Riders (carry verbatim).** Lower-bound-side narrowing of arm 2 only, never the
+(G3) upper bound. Arm 1 survives, walled at the Z-wall question. Arm-2 wall text
+is NOT moved on this — only a theorem may move wall text. No effective
+irrationality measure asserted or consumed. Neither H1 nor divergence consumed.
+Ghost verdict: the ghost admitted by the accept condition's size shadow is
+destroyed by the congruence itself, with no endpoint input consumed; the
+declared non-positional input is realized-orbit integrality at the per-pass
+accepts. Schedule printed throughout.
+
+**Exact finite support.** Two independently written legs, no shared code:
+
+- `integral_relaxation.py` (11 predicates, integer-only; the minimal realizer
+  built by 2-adic lifting of the parity word — L601's cylinder residue, filed
+  N25.3's `R(h)`, computed independently of N25.1's `C(w)`; the jaw applied as
+  the cleared integer test `2^(D+2) 3^o n <= 3^(D+1) x_m 2^o`; every `D` in the
+  band with `K > 1` tried; coverage reported per row, never hidden; the
+  realizer is checked by REPLAYING the orbit of the produced seed against the
+  prescribed schedule). Three subprocess-isolated mutations rebuild their
+  objects and each fails a NAMED predicate: `use_shadow_n` (substituting
+  N27.1's freely chosen `n` for the integral realizer) fails
+  `Q1_GHOST_SCHEDULE_REALIZER_EXCEEDS_JAW_CAP`; `drop_k_gt_1` (admitting the
+  `K<1` branch, where `K <= F` is automatic) fails
+  `Q2_MOST_UNTRUNCATED_M_ARE_EMPTY`; `realizer_off_by_one` (perturbing the
+  2-adic lift) fails `Q1_REALIZER_REPLAYS_THE_SCHEDULE`.
+- `integral_sweep_recheck.py` (independent re-implementation from the filed
+  N26/N26.0/N26.2 definitions and N27.0's closed form only; exhaustive per
+  pass-gap by N26.1(i)'s crude drift cap, re-derived in its header). Default
+  run sweeps `m in [3, 12]` in seconds; the documented
+  `--m-lo 3 --m-hi 20` run reproduces every number above, including the
+  `m = 19` completion to its exact cap `14125929`. Six computed predicates pin
+  the claims (`IS1_M9_SET_EXACT` — the exact 16-element `m = 9` set;
+  `IS2_M16_COUNT_AND_MAX`; `IS3_M19_SET_EXACT_AT_FULL_CAP` — the set
+  `{54, 108, 216}` at the full cap; `IS4_EMPTY_GAPS_IN_RANGE`;
+  `IS5_ALL_DATA_BELOW_2_POW_M`; `IS6_M20_EMPTY`). Three subprocess-isolated
+  mutations rebuild the sweep and each fails a NAMED predicate: `flip_jaw`
+  (reversed jaw direction fills the empty gaps) fails
+  `IS4_EMPTY_GAPS_IN_RANGE`; `drop_o_constraint` (schedule law removed) fails
+  `IS1_M9_SET_EXACT`; `endpoint_sign_flipped` (the sign-site's final `-1`
+  flipped — the N4 lesson) fails `IS1_M9_SET_EXACT`.
+
+Every boolean in both legs is computed, no aggregator can pass on mutated
+results, and the mutation receipts carry `returncode` and the observed named
+predicate.
+
+## Relation and supersession (N25–N27)
 
 - N25.5 (`m = 1`) and N25.6 (`m = 2`) are the first two instances of N26.2.
   Its residuals are `a <= 6` (`n_a <= 12`) at `m = 1`, and `a <= 11`
@@ -2198,7 +2507,12 @@ close (G3).
   superseded by a candidate proof; the grid reaches no further in `m` than
   N26.3 does.
 
-## Terminal-cycle and quantifier audit (N25–N26)
+N27.0, N27.1, and N27.2 sit strictly inside the N26 bridge formalism:
+N27.0 is an exact identity on N26.0's telescope, N27.1 walls the
+size-shadow relaxation of N26.2's jaw, and N27.2 records what the accept
+congruences alone do inside the same jaw.
+
+## Terminal-cycle and quantifier audit (N25–N27)
 
 The terminal bridge `2 -> 1 -> 2` is not divergence-conditioned and satisfies
 the cylinder laws; it is excluded from N20's guard only at thin-hit height 2.
@@ -2209,6 +2523,9 @@ divergence — N25.3 quantifies over finite integer witnesses, not over one
 orbit, and N26.2/N26.3 are orbit-free statements about single bridges. H1
 appears only as the ambient TENDING-form charge and supplies no rate; the
 printed `1^d` schedule stays printed; no parity is read off the tape.
+
+N27.0 holds on the terminal cycle `1 <-> 2` (an exact identity along every
+printed schedule); N27.1 and N27.2 make no orbit-quantified claim.
 
 ## Evidence and adversarial checks
 
@@ -2338,3 +2655,50 @@ The computer-assisted part of N26.3 is exactly the finite residual
 maximization and its replay, complete by N26.2's proved per-pair bounds; the
 computer-assisted parts of N25 are the finite exhaustions and the census,
 each capped exactly at its computed scale.
+
+The N24.2/N27 package adds six further legs under `evidence/util/`; every
+exit-determining decision is exact integer/`Fraction` arithmetic.
+
+- `running_max_check.py` — the N24.2 leg (10 predicates: the sharp exponent
+  certificate with its `(200/199)^80 < 3/2` pair, N24.1's coefficient as
+  `(4/3)(597/197)`, the class floor `n_k >= r^(k-1)`, the exact inversion
+  grid, a synthetic positive control forcing the additive constant, the
+  terminal-cycle rejection; mutations `exponent_80`, `wrong_reciprocal`,
+  `drop_additive` each rebuilding and failing a named predicate).
+- `schedule_relaxation_wall.py` — the N27.0/N27.1 leg (16 predicates:
+  `AFFINE_RECURRENCE_IDENTITY`, `AFFINE_DRIFT_F_EQUALS_ONE_PLUS_C_OVER_N`,
+  `AFFINE_COEFFICIENT_TELESCOPE` over 5460 (schedule, seed) pairs; three
+  from-below convergent certificates by cleared integer comparison; the
+  ghost witness's schedule/valuation structure, ascent jaw, and `(7/4)^178`
+  excess; mutations `drop_affine_sign`, `bad_convergent`, `cap_H_at_two`,
+  `shift_target_index` each firing a named predicate; the definitive run is
+  `--m0 1000`, ~13 min).
+- `n24_n27_recheck.py` — independently written second implementation, 26
+  predicates in three parts: A (A1–A7, the assembled N24.2 inequality
+  end-to-end at exact rationals over `K in [4078, 4102)`), B (B1–B5, N27.0's
+  closed form against a sign-site-rule simulation over every schedule in
+  `{0..4}^m`, `m <= 5`, at seeds 17, 1024, and the rational control `7/3`),
+  C (C1–C8, N27.1's convergents recertified, the witness rebuilt from the
+  stated rule, the rational bracket `1709/1000 < beta < 171/100`, the
+  `H = 8` crossover at `m = 412`, the `H = 9` instance, and the computed
+  per-pass divisibility failure at `j = 139`).
+- `integral_relaxation.py` — the N27.2 (R') leg (11 predicates, integer-only:
+  the minimal realizer by 2-adic lifting of the parity word — L601's cylinder
+  residue, N25.3's `R(h)` — the jaw applied as the cleared integer test
+  `2^(D+2) 3^o n <= 3^(D+1) x_m 2^o`, every `D` in the band with `K > 1`
+  tried, coverage reported per row, the realizer checked by replaying the
+  produced seed's orbit against the prescribed schedule; three
+  subprocess-isolated mutations rebuilding and failing named predicates).
+- `integral_sweep_recheck.py` — independently written (R') sweep (6
+  predicates; exhaustive over every even integer below the exact per-(m,D)
+  jaw cap at every pass-gap `m in [3, 20]`, including `m = 19` to its exact
+  cap 14125929; mutations incl. the sign-site control
+  `endpoint_sign_flipped` firing by name; full range ~9 min, default
+  `[3, 12]` ~40 s).
+- `lambda_push_check.py` — the N24.1 lambda-push leg (12 predicates: the
+  four-piece 50-period closure re-run at `lambda in {497/500, 993/1000}`
+  with computed least thresholds `4088`/`5209`, the positive control `4078`
+  at the filed `lambda = 199/200`, sharpness pairs as bare integer
+  comparisons, period-monotonicity and far spot checks; mutations
+  `lambda_99_100`, `eta_mid_67`, `radio_4087` each rebuilding and failing a
+  named predicate; ~6 min).

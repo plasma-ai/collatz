@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:28:20Z
-updated: 2026-07-31T16:54:21Z
+updated: 2026-08-01T06:39:36Z
 ---
 
 # memory
@@ -16,6 +16,11 @@ updated: 2026-07-31T16:54:21Z
 timestamp, iteration label, central claim, verdict
 (REFUTED/SURVIVED/UNRESOLVED/NO-OP) with the concrete reason, and the
 audited-state fingerprint addendum.
+
+[[estate|estate]]: Terminal estate map for this node's branch (wind-down closeout): every
+claim and card with rung and one-line status, ranked open questions with
+named walls, artifact locations, and the start-here paragraph for the
+next reader.
 
 [[orientation|orientation]]: Standing orientation for this node: the commission, the route state,
 the foundations as last reconciled, the filing homes, and the binding

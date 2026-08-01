@@ -507,3 +507,114 @@ export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_tr
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Entry: running-max mint gap + schedule-aware no-go/integral relaxation (123.5)
+
+Model stamp: Claude (Fable 5) — `claude-fable-5`, this session's stated
+identity. Timestamp: 2026-08-01T06:33:26Z. Label: `123.5`.
+
+**Central claim audited:** the staged 123.5 package — N24.2 (superlinear
+running maximum: `X_T >= (2/3)((197/796)(T+1-n_4078))^gamma`, `gamma > 81/80`,
+divergence-conditioned, density `O(V^(-1/81))` — the mint-gap closure at
+corrected constants), N27.0 (exact affine correction/foothold identities on
+the N26.0 bridge), N27.1 (candidate no-go THEOREM, repaired statement: the
+size-shadow schedule relaxation (R) — WITH the `K > 1` clause — admits ghost
+data with `n > theta^m` for every `theta < 2`, killing plan grades (a)/(b) on
+the size-shadow ingredient list), N27.2 (the record's lead finding,
+computational evidence: the per-pass accept congruences ALONE collapse the
+ascent residual — exhaustive over every even integer below the exact jaw cap
+at EVERY pass-gap `m in [3,20]`, empty at fifteen, nonempty exactly
+`{9,16,19}` with max data 294/1524/216 against caps 27015/5305687/14125929,
+every datum `n < 2^m`), and the lambda-push closure (4088/5209, the dead
+radio's 4087 REFUTED).
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Refutation attempts at this seat: (i) N24.2's proof re-walked whole by hand —
+the K-class trap (`n_K <= X_T < n_(K+1)`), the N24.1 inversion (coefficient
+exactly the reciprocal `197/796`, offset exactly `T+1`), `q^gamma = r` by
+definition, the composition through `X_T >= n_K >= (2/3) r^K`, the liminf
+step, the certificate chain `gamma > 81/80 iff (200/199)^81 > 3/2` (the
+filed N24.1 certificate verbatim), terminal-cycle necessity (running max 2),
+density division — all hold; the dead-predecessor radio's shape
+(`197/398`, `T+2`) is confirmed unlicensed by the cited chain; (ii) N27.1's
+proof re-walked whole by hand at this seat: beta irrationality
+(`3^p = 2^(p+q)` impossible), the from-below convergent family with
+`0 < log K = q log r (beta - p/q) < log r/q`, the schedule bookkeeping
+(length `Z + ceil(o/H) = m`, total `o`, entries `<= H`), the `q_j` envelope
+(`2 r^(-h) <= 4/3` once, `2 r^(-H) <= 8/9 < 1` per H-block, so
+`max q_j <= (4/3) 2^Z`), the `y_j >= 2^H - 1 >= 2^(h_j) - 1` floor from
+`n ~ (8/3) 2^Z (2^H - 1)`, the first-nonzero-block `(2/3) 2^Z` floor on
+`C_m` making `F - 1` bounded below while `K -> 1`, and the exponent limit
+`n^(1/m) -> 2^(1 - beta/H) -> 2` — every step composes; the repaired `K > 1`
+clause and the two-omitted-inputs scope paragraph (witness `y_139 = 340`,
+`341` odd, violating `2^3 | y+1` — checked: 341 = 11·31) are in the filing
+text; (iii) ONE fresh computation at this seat: `running_max_check.py`
+re-run from the attack copy (digest matching RESOLVE's recorded
+`da2ff674...`) to `tmp/review/rerun_123_5/` — printed output read:
+`{"failed": [], "predicate_count": 10, "status": "PASS"}`, and all three
+mutation receipts read raw: `exponent_80 -> EXPONENT_81_SHARP`,
+`wrong_reciprocal -> INVERSION_CONSTANT_EXACT`, `drop_additive ->
+ADDITIVE_CONSTANT_POSITIVE_CONTROL`, each `fired: true`, real subprocess
+`returncode: 1`, named predicate observed false — no hardcoded boolean;
+(iv) N27.2's exhaustiveness logic re-derived at the record level (the crude
+drift bound gives the per-(m,D) cap, so an even-n sweep to `max_D cap` is
+exhaustive per pass-gap; two independent implementations agree on every
+comparable number; RESOLVE's fresh leg closed m=19 to its exact cap
+14125929 finding exactly {54,108,216}); the scope text claims data only —
+no emptiness beyond [3,20], no A(m), not the (G3) upper bound; (v) stamps:
+all three records carry `123.5` line 1; CONVERGE model `claude-opus-5` =
+pin; RESOLVE model `claude-fable-5` = pin; ATTACK's serving model
+unrecorded (the standing attribution-gap shape, carried). The chain
+beneath: ATTACK (N24.2 + N27.0 + N27.1 grade (c) + grid consistency;
+lambda-push declared NOT RUN — honest debt) → CONVERGE (opus-5; all four
+HELD; two statement repairs on N27.1; N27.2 authored — the lead finding) →
+RESOLVE (independent (R') re-implementation confirming every number +
+closing m=19; lambda-push debt CLOSED with the 4087 refutation;
+digest-pinned spot-check; N27.0 hand-walk). No disagreement with any
+inherited verdict. Two counting-word slips in CONVERGENCE.md noted by
+RESOLVE (final draft states fifteen over [3,20]; no data affected).
+
+**Breakthrough handling:** N27.2 is flagged loud as the lead finding at
+computational-evidence rung (tier 0) — the integrality input alone, both
+endpoint filters omitted, collapses the residual at every searched pass-gap
+with the data decoupled from the `1/(K-1)` Diophantine term. NOT a theorem,
+NOT an `A(m)`, NOT the (G3) upper bound: NO root win-signal (the plan
+licensed none for any §4 outcome; concur with all three seats). (Q-INT)
+is the posed frontier, handed to the parent in the drain radio.
+
+**Wind-down order (04204C1F, p9, read at this seat):** this is the closeout
+iteration — filings + mint + estate map land now; the DRAINED signal is
+COMMIT's.
+
+Fingerprint addendum: audited-state token
+`d413bba8d7e4865c123f3f64bda52dcb61906a74`, computed after ALL filings (the
+five derivation inserts incl. the N24.1 lambda-push amendment and the two
+retitled sections, six evidence legs byte-copied from the verified staged
+copies, the L608/L609 cards with regenerated proved|0 rows and link rows,
+the lead closer, the route N27.1 sentence, six evidence-index rows), the
+memory fold (orientation + the terminal estate map `estate.md`), and the
+post-mortem landed. Battery state at token time, stated exactly: the
+tracked-writing phases completed green in the log
+(`tmp/review/test_battery.log`: `lemmas.md is up to date` — the L608/L609
+rows present, `No reference issues found`, display extinction passed with
+offending: 0, wiki roots updated); the final phase (touched evidence-leg
+FULL replay) had completed 28 legs, every one green (all FAIL strings in
+the log sit inside `[ok ] control` mutation receipts), and was TERMINATED
+at this seat mid-leg-29 before the step boundary (the standing precedent;
+exit 144 = the kill). Under the WIND-DOWN ORDER the remaining leg replays
+are handed up as the NAMED INTAKE ITEM in the drain radio (recorded in
+`estate.md` §Debts) rather than deferred to a finish gate this drained node
+will not hold. Two foreign-estate write-home strays the replay created
+(`math/g1_tower/L601_.../leads/{convention_inertness,pdfree_vacuity_stratum}/evidence/main.out`,
+untracked) were DELETED before the token (the L393 precedent; flagged in
+the drain radio); the tracked surface was re-verified quiescent after the
+termination. This iteration's own six new legs were each fresh-run green
+across the chain (the primary re-run whole at this seat, verdict body item
+iii). Exact command text as run:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill"; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

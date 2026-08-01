@@ -171,6 +171,42 @@ structurally off).
   under the lead's `evidence/util/`, six subprocess-isolated mutations
   firing by name incl. the ascent-search positive control.
 
+- **The running-max + schedule-relaxation package (N24.2, N27.0, N27.1,
+  N27.2) is FILED at its stated rungs (audit SURVIVED, `audits.md`)**:
+  N24.2 superlinear running maximum
+  (`X_T >= (2/3)((197/796)(T+1-n_4078))^gamma`, `gamma > 81/80`, certificate
+  `(200/199)^81 > 3/2`, divergence-conditioned, density `O(V^(-1/81))`);
+  N27.0 exact affine form of the schedule correction (foothold identities
+  `F = q_m x_m/n`, `K <= F iff n <= x_m r^(D+1-o)/2`); **N27.1 candidate
+  no-go THEOREM — the size-shadow schedule relaxation (R) (printed schedule,
+  band, `o >= D+2`, `y_j >= 2^(h_j)-1`, both jaws, `K > 1`) admits ghost
+  data `n > theta^m` for every `theta < 2`** (CF from-below convergent
+  family; plan grades (a)/(b) on the size-shadow ingredient list are DEAD by
+  this brick); **N27.2 the lead finding (computational evidence): the
+  per-pass accept congruences ALONE — both endpoint filters omitted —
+  collapse the ascent residual at every pass-gap `m in [3,20]`, exhaustive,
+  empty at fifteen, nonempty exactly {9,16,19} (max data 294/1524/216
+  against caps 27015/5305687/14125929), every datum `n < 2^m`, decoupled
+  from the `1/(K-1)` Diophantine term** — (Q-INT) is the posed frontier:
+  does integrality alone yield an `A(m)` (or emptiness) at every `m`? The
+  N24.1 lambda-push remark now carries computed thresholds
+  (`497/500 -> K2 = 4088`, `eta > 1/68`; `993/1000 -> K2 = 5209`,
+  `eta > 1/58`). Six new legs under the lead's `evidence/util/`.
+- **Claim ids MINTED: L608 (occupancy_residue_pincer, N22–N23**/N23.1) and
+  L609 (lifetime_occupancy_density, N24/N24.1/N24.2 + lambda-push clause)**
+  — grant executed per conditions; cards at `math/spine_potential/L608_...`
+  and `L609_...`; the lead's closer points at all three cards
+  (L607/L608/L609); both route to the parent front's verify pool. The
+  grant's "N25" running-max = filed N24.2 (label mapping disclosed; the
+  dead-predecessor radio's `197/398`/`T+2`/`4087` claims REFUTED by the
+  fresh chain; disclosure radioed).
+- **WIND-DOWN executed (parent order, controlled drain)**: this branch is
+  drained — everything valuable filed, estate map at `memory/estate.md`,
+  DRAINED signal at the closing commit. No children ever spawned; no
+  staged-but-unrun work remains (the only standing debt is the battery's
+  full evidence-leg replay, discharged at the node-finish gate or handed
+  up as named intake).
+
 ## The next frontier (pinned)
 
 The (G3) theorem in closed coordinates, after the pincer (route page
@@ -212,8 +248,10 @@ carries the durable copy; this is the working digest):
    longer the bottleneck; the intercept dynamics is. New standing
    instrument: the exact rational bridge ratio (N26.0) — every
    (exit, m-th even source) pair is decidable in exact `Fraction`
-   arithmetic with no logarithm. **Sole live thread toward raising the
-   N26.3 ceiling `m_0 = 1000`: the schedule-aware drift bound** — the
+   arithmetic with no logarithm. **The schedule-aware drift thread is RESOLVED by theorem (N27.1):
+   size-shadow ingredients alone can never beat `theta^m` for any
+   `theta < 2` — the live successor question is (Q-INT)** (integrality
+   alone; N27.2's exhaustive [3,20] data support it) — the
    two exact ingredients are `h_j = 0 ⟹ factor 1` and
    `y_j >= 2^(h_j) - 1`, measured slack tens-to-hundreds of orders of
    magnitude on all 65 real bridges, plus the verified observation

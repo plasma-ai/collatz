@@ -401,6 +401,14 @@ endpoint-specific; the exact boundary endpoint filter remains open. Arm 1
 survives, walled at the Z-wall question; this arm-2 package does not close
 (G3).
 
+The size-shadow schedule relaxation — printed schedule, band
+`m <= D <= 2m`, `o >= D+2`, `y_j >= 2^(h_j)-1`, and both jaws with `K > 1` —
+provably admits near-`2^m` ghost data at every `theta < 2` (lead N27.1, a
+candidate no-go theorem), so no polynomial or fixed-base sub-2 ascent
+residual can come from those ingredients alone; the omitted inputs are the
+per-pass accept congruences beyond their size shadow and N25.4's endpoint
+accepts, and the lead's N27.2 records what the congruences alone do.
+
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
 Mahler's Z-number problem is the bridge's difficulty gauge, via the

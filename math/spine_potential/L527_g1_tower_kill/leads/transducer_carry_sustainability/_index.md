@@ -72,8 +72,14 @@ intercept-pinning/master-relation checks).
 
 **Status: open. Tier 0 — candidate proof awaiting independent
 adversarial audit. The claim of record for this package is
-[[spine_potential/L607_transducer_carry_sustainability/_index|L607]];
-this lead remains the derivation home.**
+[[spine_potential/L607_transducer_carry_sustainability/_index|L607]].
+The claim of record for the occupancy-residue pincer package
+(N22–N23\*\*, N23.1) is
+[[spine_potential/L608_occupancy_residue_pincer/_index|L608]]; for the
+occupancy bootstrap, lifetime density, and running maximum (N24, N24.1,
+N24.2) it is
+[[spine_potential/L609_lifetime_occupancy_density/_index|L609]]. This lead
+remains the derivation home for all three.**
 
 Put `ell(x)=len ⟨x⟩`. Along a positive shortcut orbit, let `O(t)` be the number of odd source times below `t`; enumerate the even passes and let `c_i in {1,2}` be their terminal carries. Set `delta_i=len ⟨c_i⟩ in {1,2}`. The candidate theorem is
 
