@@ -57,7 +57,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--output-dir", type=Path,
-        default=Path(__file__).with_name("final_output"),
+        default=Path(__file__).with_name("output"),
         help="fresh verifier output destination",
     )
     args = parser.parse_args()

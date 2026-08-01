@@ -1,16 +1,15 @@
 ---
 name: g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply
 desc: |
-  At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A, exactly where
-  zero_read_depth_persistence's no-dip lemma dies — the local supply law
-  still fails: a universal principal-sheet boundary ray has zero reads
-  at its designated height-A state and at every actual orbit visit, for
-  every odd conductor, so near-criticality plus principal-sheet local
-  admissibility does not force a read, and any surviving supply law
-  needs a genuinely orbit-global gate.  Beside the refutation, an exact
-  classification of every lowest-endpoint read: head/carry coordinate
-  (h, B, j), converse parametrisation, exact multiplicity, and the
-  weighted keyhole mass identity.  Tier-0 author-recorded.
+  At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A — the local
+  supply law fails: a universal boundary ray reads nowhere, so a supply
+  law needs an orbit-global gate.  That gate is now sieved: R1-R3 are
+  jointly satisfiable (the first-upcross component) yet carry zero R4
+  mass; every natural globalization collapses onto divergence; the
+  surviving obligation R4-U is capped — lowest-endpoint read density
+  below 2^-13 uniformly, so near-criticality buys no mass.  Beside
+  these, the exact (h, B, j) lowest-endpoint read classification.
+  Tier-0 author-recorded.
 tags: []
 sources: []
 status: open
@@ -110,7 +109,7 @@ near-critical rungs with `K <= 1000` (coprime pairs; clause 4) begin
 `(84,53), (233,147), (317,200)`, with margins `2^A/D` = `478.397...`,
 `137.738...`, `192.863...` — all in the band `2^{v+1} < 2^A/D < 2^{v+3}`.
 With `D_84 = 3^53 - 2^84 = 40432553845953101497907` and
-`D_233 = 2^233 - 3^147` (a 227-bit integer), the class theorem's counting
+`D_233 = 2^233 - 3^147` (a 226-bit integer), the class theorem's counting
 formula gives, before any sheet restriction:
 
 | rung | endpoint | reading height-`A` residues | per-head multiplicity |
@@ -248,6 +247,215 @@ The aggregate head-density route is a lossless reformulation, not a bound:
 extrapolating the exponent-window fractions would merely rename the missing
 windowed-coset repulsion.
 
+**6. The natural-gate sieve: R1–R3 are jointly satisfiable and jointly empty.**
+Clause 5's obligation asks for an orbit-global predicate `G` meeting R1
+(derivability from the enemy class), R2 (independent nonvacuity), R3 (structural
+exclusion of the terminating boundary ray) and R4 (forcing the weighted
+small-odd-head mass along actual mandatory visits). The four named natural
+families each fail, and they fail in a pattern.
+
+**(a) The dyadic first-upcross component satisfies R1–R3.** At height `A` call a
+state `m` an *upcross landing* when `T(q) = m >= 2^A` for some `q < 2^A`. Then
+
+```
+    upcross landing at height A   <=>   2^A <= m < 3*2^(A-1)  and  m = 2 (mod 3),
+```
+
+the landing count is `ceil(2^(A-1)/3)`, and the odd predecessor is
+`n = (2m-1)/3`. *Proof.* An even `q` gives `T(q) < 2^(A-1)`, so `q` is odd and
+`2m = 3q+1`, whence `m = 2 (mod 3)` and `m <= 3*2^(A-1) - 1` (the upper endpoint
+is strict). Conversely `m = 2 (mod 3)` makes `(2m-1)/3` an odd positive integer
+below `2^A` mapping to `m`. The count follows from `2^A = 2 (mod 3)` for odd `A`
+and `1 (mod 3)` for even `A`; both cases give `ceil(2^(A-1)/3)`. [] The
+dictionary direction (`m` has an odd `T`-predecessor iff `m = 2 (mod 3)`, namely
+`(2m-1)/3`) is classical predecessor-tree material; what is new is the windowed
+packaging as an R1–R3 gate component with the exact inhabitation below.
+
+R1: every orbit with `x_t -> infinity` supplies such a landing at every `A` with
+`2^A > x_0`, and lands strictly above `2^A` (landing *on* `2^A` halves to 1).
+R2: the component is independently inhabited by **terminating** positive-offset
+witnesses `m_A^0 = 11*2^(A-3)` (`A` odd), `10*2^(A-3)` (`A` even), whose
+predecessors reach 1 through `11 -> 17 -> 26 -> 13 -> 20 -> 10 -> 5 -> 8 -> 4 ->
+2 -> 1`. R3: the boundary `3*2^(A-1)` is `0 (mod 3)`, so it has no odd
+predecessor at all — a structural exclusion, with no nontermination inserted.
+
+**(b) R4 fails on the component, pointwise, uniformly in the conductor.** For
+every `A >= 9` and every odd `D >= 3`, the witness `m_A^0` has **no** `v = 6`
+read. For even `A` the offset `R = 2^(A-2)` has one set bit, `L = 4`,
+`x = [D]_4 in {1,3}`, and the head `[-x]_D` is even or zero. For odd `A`,
+`R = 3*2^(A-3)` has set bits `A-2` and `A-3`; the bit at `A-2` has the set bit
+`A-3` inside its six-position window, so only `h = A-3` is tape-eligible, where
+`L = 8` and `x = [3D]_8 in {1,3,5,7}` is odd, making `B = D - x` even except at
+`D = 5`, where `B = 3` is odd but fails `64B < D`. The boundary endpoint `h = A`
+is not tape-eligible either, since `R >= 2^(A-3) > 2^(A-6)`. Hence no read. []
+
+The failure is not an artifact of leaving the keyhole. At the near-critical rung
+`(84,53)`, `D = 3^53 - 2^84 = 40432553845953101497907` with `127 D < 2^84`, four
+exact terminating pins with lowest endpoint `h = 6` occupy all four
+principal-sheet cells:
+
+| sheet/outcome | landing `m` | `(B, j)` at `h=6` | sheet certificate | reads | steps to 1 |
+|---|---:|---|---|---|---:|
+| plus / zero | 19342813113834066795300032 | 38407155963971166382390, 5 | `b = 2^85 mod D` | none | 388 |
+| twin / zero | 19416613870764430478268608 | 40432553845953101497875, 4 | `-b = 2^11 mod D` | none | 288 |
+| plus / read | 25385135938253138803737152 | 1, 4 | `b = 2^6 mod D` | 6, 35, 57 | 317 |
+| twin / read | 22374903516170496857582912 | 401083000670626941219, 6 | `-b = 2^299 mod D` | 6 | 358 |
+
+The two zero pins fail for **different** reasons — head parity (`j` odd) for the
+plus pin, head size for the twin pin — so no single clause of the read criterion
+can be dropped without changing the conclusion. Both sides of the two-completion
+pinch occur at one rung and one endpoint scale.
+
+**(c) Every natural globalization collapses onto the enemy.** For positive
+shortcut orbits, with `F` = convergence of the full actual-orbit reciprocal sum,
+`U_inf` = cofinal existence of upcrosses, `P_inf` = cofinal last-exit upcrosses:
+
+```
+    F(n)      <=>  x_t -> infinity        (<= is L683, proved | 2; => elementary)
+    U_inf(n)  <=>  sup_t x_t = infinity   (elementary)
+    P_inf(n)  <=>  x_t -> infinity        (elementary)
+```
+
+Hence FLOOR and last-exit persistence fail R2 outright — inhabiting them *is*
+exhibiting a divergent positive orbit — and cofinal-upcross fails it one notch
+weaker, at a positive **unbounded** orbit (itself a counterexample to
+all-orbits-home, since reaching 1 enters the bounded cycle `1, 2`). Their ray
+exclusion is therefore formal, not admissible under R3's no-insertion rule.
+Moreover, for **any** selection of one height-`A` state `m_A >= 2^A`,
+`sum_{A >= A_0} 1/m_A <= 2^(1-A_0)`: one mandatory visit per height is
+geometrically summable before any carry or tape condition is read, and the
+read-free family of (b) realizes that ledger with zero reads at every odd
+conductor. Scalar reciprocal data is provably not the missing arithmetic.
+
+**(d) Bare all-rung coherence admits the wrong inverse-limit point.** The
+compatible residues `n_A = 2^A - 1` are the 2-adic point `-1`, a fixed point of
+the plus shortcut. Their landings `T(n_A) = 3*2^(A-1) - 1` have offset
+`R = 2^(A-1) - 1`, whose bits `0 .. A-2` are all set: every endpoint has a set
+bit immediately below it, the lowest endpoint is `h = 0 < v`, and the boundary
+endpoint fails `R < 2^(A-v)`. So the family has **no read for any odd
+conductor**, and inverse-limit consistency plus upcross geometry does not force
+R4. Under sign conjugation `-1` becomes the *inhabited* positive fixed point
+`+1` of the `3n-1` shortcut: any sign-blind coherence-to-read argument
+transports to a real twin countermodel.
+
+**The pattern.** R1–R3 are satisfiable — (a) does it — and satisfying them
+carries **no R4 mass at all**: R3 excludes the ray while the ray's kin
+(`3*2^(A-1) - 1`, and the whole `m_A^0` family) sit inside the gate and never
+read. The entire weight of clause 5's obligation therefore rests on R4, which is
+the open statement of clause 7.
+
+**7. R4-U, the surviving obligation (open).** *For every positive orbit with
+`x_t -> infinity`, infinitely many near-critical rungs `(A,K)` have the orbit's
+actual first-upcross landing `m_A = 2^A + R_A` in a lowest-endpoint class
+`h_A = v_2(R_A) >= v` whose head satisfies `B_A in H u (-H)`, `B_A` odd, and
+`2^v B_A < D` — equivalently, the lowest endpoint reads, with `j_A` even.* A
+single divergent orbit with only finitely many such selected cells falsifies it.
+Clause 6 shows it is not a rung-local consequence and that scalar and
+coherence data cannot supply it; neither decides it.
+
+**8. The lowest-endpoint read supply: closed form, and a cap that near-criticality
+cannot beat.**
+
+*Setting.* Rung `(A,K)`, `D = |2^A - 3^K|` odd, margin `M = 2^A/D`, `v >= 1`.
+Write `N_v(A,D)` for the number of height-`A` residues `R in (0, 2^A)` that read
+at their own lowest endpoint `h = v_2(R)` — the cells clause 7's R4-U is about.
+
+**(a) Two-block collapse (closed form).** With `L = 2^(A-h)`,
+`Bmax = floor(D/2^v)`, and `L - 1 = q_h D + r_h` (`0 <= r_h < D`), the
+multiplicity index `J_h(B) = floor((L+B-1)/D)` of clause 1 equals `q_h` for
+`B <= D-1-r_h` and `q_h + 1` above, and takes no other value on `[1, Bmax]`.
+Hence
+
+```
+  N_v(A,D) = sum_{h=v}^{A-1} [ n_lo(h)*floor(q_h/2) + n_hi(h)*floor((q_h+1)/2) ],
+```
+
+`n_lo(h)`, `n_hi(h)` counting the odd `B` in `[1, min(D-1-r_h, Bmax)]` and
+`(D-1-r_h, Bmax]`. *Proof.* `L+B-1 = q_h D + r_h + B` and `B` sweeps an interval
+of width `Bmax < D`, so `r_h + B` crosses `D` at most once, at `B = D - r_h`. []
+
+This makes the count evaluable at any rung: the naive form needs `~D/2^(v+1)`
+terms — impossible at `D ~ 2^76` — while the closed form needs `<= A` terms.
+
+*Validation.* At all three rungs of clause 2's table the closed
+form returns exactly the recorded values: at `(84,53)`,
+`947637980764525816356` reading residues at `h = 6` with per-head
+multiplicity `3`, `315879326921508605452` at `h = 7` with multiplicity `1`,
+and `0` for `h >= 8`; at `(233,147)` and `(317,200)`, the recorded `h = 6`
+counts with multiplicity `1` and `0` for `h >= 7`.  It also agrees with
+residue-by-residue brute force for every odd `D < 400` with `127 D < 2^A`,
+`A in [8, 20]`, and (independent implementation) on 1,939 cells
+`A in [8, 18]` including every non-near-critical cell, where it returns `0`
+in the no-dip regime exactly as
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]
+clause 1 requires.
+
+**(b) Supply cap.** For every rung, with `bitlen(M) = floor(log2 M) + 1`,
+
+```
+  N_v(A,D) / 2^A  <  2^-(2v+1)  +  2^-(v+1)/D  +  bitlen(M) / (2^(2v+2) M).
+```
+
+*Proof.* `floor(J_h(B)/2) <= (2^(A-h) + B - 1)/(2D)`, and `floor(J_h/2) = 0`
+unless `J_h >= 2`, i.e. unless `2^(A-h) > 2D - B >= D`; so only the
+`<= bitlen(M)` scales `h < log2 M` contribute. Summing `2^(A-h)/(2D)` over
+`h >= v` gives `2^(A-v)/D`, and the number of odd `B <= Bmax` is at most
+`D/2^(v+1) + 1/2`; the product is `2^(A-2v-1)` plus the two stated corrections,
+the second collecting the `(B-1)` terms over the contributing `h`. []
+
+At `v = 6` the leading term is `2^-13`. Exactly, over **all 67** near-critical
+rungs (`127 D < 2^A`) with `K <= 3000`: every density is `<= 2^-13`, the
+largest being `1.200514e-04 = 0.9834... * 2^-13` at `(1054, 665)` and the
+smallest `3.120040...e-05 = 0.2555... * 2^-13` at `(4048, 2554)`.
+
+**(c) Consequence — near-criticality is a dead route for R4.** A larger margin
+does **not** buy read supply. `(1054,665)` has margin `22,906.8...` —
+`47.8...` times `(84,53)`'s `478.397...` — yet its read density is under
+double `(84,53)`'s and still sits beneath `2^-13`. The two effects cancel by
+construction: a larger margin admits more endpoint scales `h` (gaining `~M`),
+while the small-head clip `2^v B < D` is a fixed fraction `2^-v` of a conductor
+that shrinks like `1/M`. **Any programme that hopes to reach R4 by selecting
+ever more near-critical rungs is refuted by (b).**
+
+**(d) Scope caution: which censuses measure this.** By
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]
+clause 1, whenever `(2^(v+1) - 1) D >= 2^A` no
+height-`A` state reads at its own lowest set bit; so at any rung that is **not**
+near-critical, `N_v(A,D) = 0` identically and an all-endpoint read census at
+that rung measures a different population. Concretely at `(19,12)`
+(`D = 7153`, `127 D = 908,431 >= 524,288 = 2^19`): `N_6 = 0` by the lemma, by
+the closed form, and by brute force over all `2^19` residues; the `2,242`
+reading principal-sheet states there are `1,587` interior-endpoint and `655`
+boundary-endpoint (`h = A`) reads and **zero** lowest-endpoint reads. Any
+`(19,12)` read fraction is therefore an all-endpoint diagnostic and is **not** a
+calibration of the clause-1 weighted mass.
+
+**(e) Calibration (HEURISTIC — recorded as such, and load-bearing for nothing).**
+Near-critical heights have heuristic density
+`2/((2^(v+1)-1) ln2 * log2 3) = 0.0143...` in `A`; measured over this range,
+`67/4701 = 0.01425...` — within `0.6%`.  The mean lowest-endpoint density
+over the 67 rungs is `6.38...e-05 = 0.5228... * 2^-13`, so
+`sum_{A <= X} N_6(A,D_A)/2^A` grows linearly: the measured slope is
+`9.0961...e-07` per unit `A`, and the heuristic product (density x mean)
+predicts `9.14...e-07`, again within `0.6%`. The series **diverges**. If —
+and only if — an orbit's selected landing behaved like a uniform residue, the
+divergent half of Borel–Cantelli would give infinitely many reads, i.e. R4-U.
+That independence is exactly what R4-U asserts, so this is calibration and
+never support. What it does establish, without any heuristic: the first read
+is expected near `A ~ 1.099...e+06`, a height whose landing has `~330,000`
+decimal digits, so **no census at any computable rung can exhibit a
+lowest-endpoint read along an actual orbit** — and every zero-mass census in
+this corpus is exactly what a `2^-13`-density event looks like from close
+range, evidence neither for R4-U nor against it.
+
+**(f) What a proof of R4-U must now beat.** Infinitely many hits of an
+adaptively selected sequence into a target of density below `2^-13` that does
+not grow with near-criticality, at heights beyond `10^6`. This closes, with a
+stated reason, every route that works by counting at one rung, by increasing the
+margin, or by finite evidence; it leaves the equidistribution-flavoured imports
+(the non-anchored bodies) as the only families with a target of the right shape,
+and gives them a quantified target for the first time.
+
 **Lens.**  Completion pair: the tape (bit positions, the `0^v 1` block) is
 the archimedean side, the carry `B_s` the 2-adic side; the ray fails on the
 2-adic side (`D-1` even) at the unique tape-eligible endpoint, while the
@@ -258,13 +466,24 @@ takes the odd carry at head `B = 1`, the ray's sole endpoint declines it at
 heuristic.  Kill tests: the L34 constant-stride ghost has no positive
 integer window state and cannot instantiate the ray; affine covariance has
 no scaling variable in the exact residue/carry equations.  Plus and twin
-sheets are computed separately throughout.
+sheets are computed separately throughout.  Clause 6 spends the sign-site
+twice more: the `+1` of `2m = 3q + 1` puts upcross landings at `2 (mod 3)`
+where the twin's sit at `1 (mod 3)`, and the read pinch reads it again in
+the parity of `j`; the coherence ghost's sign conjugation (clause 6(d))
+lands on the twin's inhabited fixed point, so no clause-6 verdict is
+sign-blind.
 
 **What is not claimed.**  No divergence, cycle,
 residual-class-membership, shell-kill or Collatz implication; no asymptotic
-density and no equidistribution; no statement about divergent orbits — the
+density and no equidistribution; no statement about divergent orbits beyond
+clause 6(c)'s elementary equivalences (each an exact restatement of
+divergence or unboundedness, carrying no new orbit information) — the
 ray terminates, and it refutes only the stated local law while proving a
-nonlocal gate indispensable.  The exact counts are exact finite censuses.
+nonlocal gate indispensable.  Clause 7's R4-U is posed, not decided, in
+either direction; clause 8(e)'s calibration is heuristic and load-bearing
+for nothing.  The exact counts are exact finite censuses; clause 8's exact
+densities are computed for the 67 near-critical rungs with `K <= 3000`
+(the cap inequality itself is proved for every rung).
 Clause 4's enumeration is of coprime pairs (the stated scope); the
 non-coprime extension is recorded beside it.  The general-endpoint
 extension of clause 1's coordinate (every endpoint, not only the lowest) is
@@ -279,13 +498,23 @@ rather than the three-rung family.  Cross-link
 [[g2_divergence/L568_coset_minimum_reduction/leads/window_zone_localization/_index|window_zone_localization]]
 only as the posed Zone-II question; refuted L419 is never cited as support.
 
-**Evidence** (`evidence/`): stdlib-only dispatcher `main.py` binding five
+**Evidence** (`evidence/`): stdlib-only dispatcher `main.py` binding twelve
 drivers — near-critical rung enumerator, lowest-endpoint census,
 mandatory-visit thread census, independent no-import boundary verifier, and
 mutation controls (five planted mutations, each measured to move content and
-exit nonzero) — plus the shared module `keyhole_common.py`.  The boundary
-verifier recomputes the deciding facts from the statements alone, importing
-nothing from the census drivers; every advertised number above is reproduced
-by at least two independent implementations inside this package.  Run
-`python3 evidence/main.py` (bare python3; outputs land under
-`evidence/output/`, regenerate-on-demand).
+exit nonzero) for clauses 1–5, plus the shared module `keyhole_common.py`;
+and for clauses 6–8: the gate-sieve battery (`upcrossing_gate.py` — the
+Theorem U dictionary and count, the witness grid, the `(84,53)` pins, the
+exhaustive `(19,12)` census), its shared-nothing replay
+(`independent_gate_verify.py`), the collapse-equivalence ray and
+counterledger certificates (`gate_family_obstructions.py`), seven further
+planted mutations (`gate_mutation_controls.py`), the clause-8 closed form
+with the `(19,12)` read-kind split (`read_supply_density.py`), the supply
+cap at all 67 near-critical rungs (`cap_bound.py`), and an independent
+third-pass replay of the closed form and cap (`supply_cap_replay.py`).
+The boundary and gate verifiers recompute the deciding facts from the
+statements alone, importing nothing from the census drivers; every
+advertised number above is reproduced by at least two independent
+implementations inside this package.  Run `python3 evidence/main.py`
+(bare python3; outputs land under `evidence/output/`,
+regenerate-on-demand).

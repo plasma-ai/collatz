@@ -183,3 +183,25 @@ restore the index's HEAD bytes, then re-lint.
   block, fill the slot lines, byte-diff the rest) before `node start`;
   a frontmatter glance is not the check — the generic seed has no pins
   at all.
+
+- **`git check-ignore` consults the index — use `--no-index` for rule
+  coverage.** A path holding tracked files reports "not ignored" even
+  when a rule matches it; the naive sweep answers "does this hold
+  committed content", not "do the rules cover this" (they disagree on
+  112 of 130 output dirs fleet-wide; hunter 04C87BC6). Rule-coverage
+  questions always pass `--no-index`.
+- **Evidence output homes: `output/` (or probe-subdir `output/`) only.**
+  `final_output`/`independent_output`/`mutation_output`-style names are
+  illegal homes (anatomy.md:251-256) AND escape the fleet ignore rule —
+  the two-stage trap: the driver writes the residue, the next
+  `wiki update --path math` ADOPTS it (frontmatter + minted _index.md
+  inside tracked paths), the next commit sweeps both in. Defuse by
+  deleting residue BEFORE lint/update, never by updating on top of it;
+  fix driver defaults to `with_name("output") / "<probe>"`. Three
+  instances fixed at this pen (137.3): mandatory_visit's final_output,
+  bare_spine's independent_output + mutation_output.
+- **A secondary driver with `--output-dir required=True` breaks a
+  bare-dispatcher leg.** Card dispatchers that invoke source-lead
+  drivers pass an explicit dir under the lead's gitignored
+  `evidence/output/` (L694's spine_existence leg); only the canonical
+  `main.py` is guaranteed bare-runnable.
