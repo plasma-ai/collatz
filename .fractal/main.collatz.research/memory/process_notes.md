@@ -3222,3 +3222,47 @@ seat.
 - **Steering radios: none owed** — no child running, no re-aim, no
   re-price, no wind-down. Escalations: none (COMMIT fires the g1
   adoption radio + outbox one-liner per the post-mortem).
+
+## 136.3 PREPARE census (2026-08-01)
+
+- **Order of acts held** (rules read, node list read — 14/14 children
+  terminal, PRE_MERGE `2da930b5` recorded before any merge). **Parent
+  merge CLEAN** (`5cdcc97e`, 3 commits): root filed
+  confinement_digit_ledger on L528's ladder (root pen, tier 0, Theorems
+  I/G/C/A + D/E/E0/E.1, six drivers, audit SURVIVED at root);
+  digit_forcing_alignment_bridge repaired at root pen (conditional-H1
+  wording, sharpness label — witness attains β = −δ−1 so the −3 constant
+  is not witnessed sharp, 4log2(3)−5 limit, deficit_trend exact floor);
+  df_bridge killed contaminated, df_bridge2 at sea on pin `402c91c3`;
+  root census reads us "process-only WATCH" (predates the 136.2 sunit
+  filing — no action owed). **Child merge: verify_wave7** (`2ed2ff05`,
+  --no-ff; the outward merge deferred from 136.2 MANAGE): +3,726 lines
+  all under its node dir — per-lot harnesses + the 804-line report the
+  wave-7 grading consumes. Zero conflicts, none parked. Outbox
+  `CF2BFD39`.
+- **Gates post-merge:** ledger --check OK, reflint OK, display-gate
+  0/176; wiki+helm lints clean; math lint had ONE issue (L527
+  leads/_index link-row drifted by the upstream digit_forcing repair) —
+  `wiki update --path math` regenerated 1 desc, re-lint clean (533
+  notes; 531 → 533 = upstream's two new lead pages, advisory).
+- **No debts ride in:** battery handoff closed at 136.2 (77/77 GREEN;
+  relaunched full battery stopped at that seat per the compute-kill law,
+  justification on the audits addendum). Verified in the sent log: the
+  g1 adoption radio went out at 136.2 COMMIT (`73DF8423`; root copy
+  `B3C1C0A6`; outbox `AD64DEB7`). No NODE.md/helm/canon retunes in the
+  merge window.
+- **Child trajectory:** verify_wave7 ON TRACK → CLOSED, judged from the
+  committed diff ($40.56 of $150, one clean iteration, disjoint keeper
+  legs preserved). Subtree 14/14 terminal, all merged — zero unmerged
+  child work outstanding.
+- **Docket for PLAN (unblocked by this merge):** (1) wave-7 grading +
+  repair wave — K/D/E refuted-as-stated on THIS node's filed pages,
+  audits-law priority, reports now on-branch at
+  `.fractal/main.collatz.research.verify_wave7/memory/report.md`;
+  (2) CS-R intake (root `332F9085`); (3) wave-8 pool behind the grading;
+  standing queue unchanged (storage_immune_window, greedy_digit_matcher,
+  beatty_hecke_mahler, two_adic_island_probe, expanding-word routing,
+  G1-R). Scout hold seventeenth — revisit at THIS MANAGE.
+- **Budget:** registry $4,245.69; harness session pool ≈ $3,994. PLAN
+  prices against the LOWER reading (136.1 rule). No child cap
+  outstanding.
