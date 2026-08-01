@@ -748,3 +748,28 @@ lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).
   the seat) — canonical sheet at tmp/survey/LEADS.md, pointer stub at
   tmp/survey/129_4/LEADS.md (plan-registered path). REVIEW must read the
   five reports whole from its own fresh seat.
+
+## 129.5 consolidation seat record (pricing recalibration, per the 129.4 note)
+
+- **Corrected priors (recorded rows, both shapes now twice-measured):**
+  full fan-out iteration at width-5 all-fable effort-max = ~$115-120
+  (129.2 $103+, 129.4 $116.12 — the seed's $78 prior is STALE for this
+  mix); SURVEY alone ~$85-98 nominal / $105 worst. Consolidation
+  iteration (no fan-out, filing-heavy REVIEW) = ~$45-55 (129.3 $47.79;
+  129.5 tracking ~$45-50 at REVIEW close). At width 5 all-max,
+  EXPERIMENT never fits the $120 cap alongside the fan-out — a future
+  PLAN prices it out explicitly or caps two angles at effort high.
+- **This iteration's shape held its plan**: PREPARE 5.42 + SYNC 0.42 +
+  PLAN ~2.2 + SURVEY(verify-only) ~1.8 + EXPERIMENT(detached 03-P5)
+  ~$6 + REVIEW (3 filings + B3 + folds + gates) ~$16-20 — inside the
+  $28 REVIEW line with floor protected. The detached probe (gpt-5.6-sol,
+  cap $10 booked $12) came in under cap with a six-leg artifact set and
+  its own audit chain — the cover-pricing kill-test-before-construction
+  brief shape earned its keep; reuse it for any covering/census probe.
+- **Filing-wave datum**: 1 flagship map (route, ~330 lines) + 2 leads
+  (~160 lines each, evidence trees with re-run legs) + 1 open-item
+  block + ledger + gates ran ~$14 of the REVIEW seat — the 24.12
+  runner pattern (copy probe as evidence/main.py, re-run at the seat,
+  quote decisive numbers in prose) held; wiki desc <500 chars and
+  non-empty evidence-index bodies are the two recurring lint notes to
+  pre-empt when filing.

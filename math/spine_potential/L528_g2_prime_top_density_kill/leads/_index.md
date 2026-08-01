@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T03:22:09Z
+updated: 2026-08-01T05:32:05Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -229,6 +229,15 @@ six-part asymmetric-receiver condition. Tier 0.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer; this stub preserves the link
 target.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation/]]: Open reformulation lead (equivalent): the canonical-cell kill is
+equivalent to the attractor V of the 2-adic IFS {(8z-4)/9,
+(16z-8)/27} meeting Z_{>=1} finitely — the one-paragraph upgrade
+makes INEFFECTIVE finiteness sufficient. Opens the Erdos-ternary
+finiteness genre. Covering certificates exist at bounded range
+(324,156 leaves through 2^60, independently audited); the 3-adic
+joint leg is exact but vacuous for pruning, so the missing input
+is a uniform cross-rung finiteness statement. Tier 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than
 1/6 bit — decided by exact sixth-power integer comparisons on
@@ -417,6 +426,15 @@ every 1 < c <= 27095/7861 = 3.4467..., conditional on the route's
 other candidate links. Files beside band_escape_entropy_pinch.
 Posed: a fresh-context audit of the covering/code-transfer
 argument's three quantifiers. Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/uss_j0_unified_join/_index|uss_j0_unified_join/]]: Open lead: one hypothesis-free seed-support statement (USS-J0)
+over the unit-gap depth>=2 grammar U — even values all 6 mod 8 —
+is exactly [L527 and L528 restricted to U-tail orbits], with the
+confinement dictionary free at unbounded depths. Carries the exact
+shell-signature separation, the valuation-ladder form (VL), the
+collar threshold reproduced on the unit-gap slice, THEOREM E-U
+(candidate transfer) with a certified H1-shaped family, and the
+complement census with owners. Tier 0.
 
 ***
 

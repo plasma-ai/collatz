@@ -152,6 +152,18 @@ DISCHARGED-CANDIDATE: an independent fresh-context adversarial
 verification (including convention fidelity against L577's card) is
 owed before any consumer treats B3 as met.
 
+**Open item — the owed verification, commissioned.** The commission
+shape: one independent fresh-context adversarial verifier cycle — a
+non-author seat that re-derives identities 1–4 blind from this page's
+statement, re-checks the witness cell's sign certificates, audits
+convention fidelity against L577's card (tier read live at the audit),
+and re-runs both machine faces from the committed scripts — sized as a
+standard single-seat verify pass, the fleet pool's smallest
+verification commission. Until that cycle survives, B3 stays
+DISCHARGED-CANDIDATE and same-chain-only: no consumer outside this
+route's own chain treats B3 as met, and the route's consumer clause
+stays gated exactly as posed above.
+
 ## The drifted-class correction (retarget clause, corrected)
 
 The pure balanced Sturmian critical words — placements
