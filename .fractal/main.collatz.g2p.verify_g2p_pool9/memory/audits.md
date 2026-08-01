@@ -193,3 +193,133 @@ updated: 2026-08-01T03:00:24Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 148.3
+
+- **Model stamp:** Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-08-01T04:05:15Z
+- **Label:** 148.3
+- **Central product:** the lot (c) adjudication in
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/report.md` — all six Lot 3
+  sections filed, lot verdict `refuted-as-stated` with per-lead verdicts
+  (c1 `anchor_transport_inventory` refuted-as-stated; c2
+  `pd_predecessor_closure` refuted-as-stated) and per-labelled-result lines —
+  plus the two preserved structurally disjoint legs under
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/`.
+- **Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+  from artifacts or reproduced fresh in `tmp/audit/`, never from the record's
+  self-assessment:
+  - Contract check clause by clause: header block extended with both c1/c2
+    page and evidence-tree paths; (a) restatements checked against the full
+    pinned pages (read whole from `git show d89c1ec9:` bytes at this node's
+    PLAN seat, decisive sentences re-confirmed byte-level at this seat:
+    the iff-component sentence at frozen line 76, the Zone-I sentence at
+    lines 175–176, the "Two corpus facts are consumed"/L241 (W2i) line at 63,
+    the "every bounded return" clause at line 236); (b) 18 checklist items =
+    8 canonical modes + 8 named patterns + 2 pointed-elsewhere disciplines,
+    every one an explicit per-lead verdict, same format the 148.1/148.2
+    filings used; (c) three weakest steps re-derived; (d) strongest attack
+    exhibited, not asserted; (e) dependency check matches this seat's own
+    live re-read; exactly one lot-3 verdict word, spelled in full; lots 4–5
+    remain PENDING with no verdict word; Independence and Harness index
+    updated for lot (c).
+  - Fresh re-runs (my own scratch, printed output judged):
+    `c1_independent.py` → GREEN exit 0, all six census rows
+    `(10,4,2),(48,0,0),(68,0,0),(174,0,0),(287,0,0),(424,0,0)`, reach table
+    `176/211/386/962/1582/1705`, zones `957/549`, witness bits
+    `{261:21, 779:53, 973:22, 1690:29}` — every count matching the frozen
+    page — and the `u=243` witness printed; `--tamper` → RED exit 1 naming
+    the perturbed census row (genuine data-path discrimination).
+    `c2_forward_definition.py --seed-max 5001 --orbit-cap 10000` → GREEN
+    exit 0 over 94,971 states / 56,620 consecutive pd pairs, 27,617 Lemma-P
+    equality rows, 7,808 C0 equation rows; `--tamper` → RED exit 1.
+  - The strongest attack re-derived by hand at this seat, independently of
+    both author code and the verifier leg: `u = 243 = 3^5` has source
+    coordinate `(7,4,-4)` (rebuilds `5·7 − 13·4 + 4·65 = 243`), target
+    coordinate `(5521,10,0)` (rebuilds `13·5521 − 7153·10 = 243`),
+    `gcd(243,13) = gcd(243,7153) = 1`, source lift `|−4| ≤ B=4`, transferred
+    bound `ceil(5·5/7153) = 1 ≥ 0`; every conductor `q` is coprime to 3
+    (`|2^a − 3^k| ≢ 0 mod 3`), so any licensed representation of 243 forces
+    `q=1, t=0, beta=5`, which `K=5` excludes at rung `(8,5)` and `K=12`
+    admits at `(19,12)` — the iff's reverse direction fails as stated, with
+    the ambient bijection intact. The Zone-I finding is the page's own
+    arithmetic: reach `1705` of `1705` at `B = 2^128−1` covers Zone I
+    (957 ⊂ 1705), contradicting the unqualified bolded sentence, and the
+    page's own "the reach bound is vacuous at that rung" concedes the
+    substance. The c2 quantifier finding checks: the fixed-`k` premise
+    removes, per fixed pd-distance `J`, all but finitely many odd-carrying
+    bounded returns — an eventual statement — while the frozen clause says
+    "every bounded return", strictly stronger than what the proof yields.
+  - Dependency check re-verified live at this seat:
+    `git show main.collatz.g2p:math/lemmas.md` gives L29=1, L34=1, L241=0,
+    L296=0, L393=0, L427=open, L527/L528=open, L568=0, L582=2, L592=0,
+    L611=1 — identical to the report's (e) section; the c2 page's own
+    "consumed" declaration of L241 (W2i) at live tier 0 makes the strict
+    contract-(e) failure a correct filing, and the redundant-definition
+    dual reading (W2i re-derives in one line by splitting the defining
+    maximum at `k=0`, confirmed by the forward leg's per-step recurrence
+    check) is filed beside it, never in place of it.
+  - L611 bookkeeping verified against the live row: `A(n,r) =
+    exp((6n)^{3n}(r+1))` at `n=2` is `exp(12^6(2|S|+1))` with rank `2|S|`;
+    nondegeneracy for `2X − 3Y = 1` is automatic (both subsums nonzero).
+    Lemma P's chain (`3d_{t'} ≥ 3(d_t−1) + 2(d_t−1) = 5d_t−5` hence
+    `d_t ≤ d_{t'}+1`), Lemma C's odd-step clause (backward odd-free chain
+    strictly decreases time, crosses any `T_0`, bounds infinitely many
+    values against L29(i)), and Lemma H's two-threshold pinch
+    (`2L ≥ 3d_{t'}` from the left endpoint pd, `2(L−1) < 3d_{t'}` from
+    no intervening depth-0 pd time) each re-derived and found sound —
+    consistent with their refutation-failed lines.
+  - Report-killer hunt: both claimed attacks are exhibited and reproduce
+    fresh; the c1 leg fails on any count mismatch (tamper proves the
+    comparison path); the c2 leg's checks sit on genuine boundaries
+    (27,617 P-equality rows, C0 rows at the S boundary), so a tightened
+    constant fires — not decoration.
+- **Notes (no correction executed):**
+  - The c2 `--tamper` appends a synthetic failure rather than perturbing a
+    checked quantity: it demonstrates the exit path, not the checks'
+    sensitivity. The leg's discrimination rests on the boundary-contact
+    counts above, which the run prints; the README's "failing input" line
+    is literally true. A future leg should tamper a checked constant
+    instead. Not consumed by the verdict.
+  - The c1 fence verdict line ("refuted-as-stated insofar as it does not
+    fence the rung-dependent license sets") stretches the verdict word onto
+    an omission — the fence asserts nothing false; the defect it fails to
+    fence is item 1's, already filed. Hedged in place ("insofar as", with
+    the surviving disclaimers named), and the lot verdict rides on the
+    item 1 and item 5 findings independently, so left as the EXECUTE
+    seat's judgment call within the fences-are-adjudicated-surfaces canon.
+  - The Independence section again writes empty metadata listings as "[]"
+    where this seat's CLI prints an empty CSV table; substance (0 total,
+    zero UUIDs, empty subscription table) re-confirmed at this seat.
+  - Author-gate rerun artifacts under git-ignored `tmp/` are scratch by
+    construction (as at 148.1/148.2); both verdict-bearing legs are
+    preserved under `harness/lot_c/` and the harness index says the
+    author reruns "are targets, not disjoint legs".
+
+### Correction extension (label-level, this seat's pen)
+
+- **Defect:** `memory/docket.md` and `memory/state.md` still carried the
+  148.2 state ("Lots (c)–(e) remain unadjudicated"; "Next work is lot (c)")
+  — tracked text contradicted by the lot (c) sections now filed in
+  `report.md`. EXECUTE updated the report and harness but not the memory
+  docket pages this iteration.
+- **Correction:** both pages rewritten to what the evidence supports —
+  lot (c) filed `refuted-as-stated` with its per-lead grounds and harness
+  path recorded, lots (d)–(e) remaining, next work lot (d). No report or
+  harness text needed correction; the verdict above is unchanged.
+
+### Fingerprint (last, after all writes)
+
+- **Token:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-stream
+  hash again: the claim-bearing corpus surface outside the node tree and
+  memory is untouched — the sealed verifier wrote only its own report,
+  harness, memory, and plan, all under the node tree and excluded from
+  this hash; their post-audit integrity is the commissioner's to grade).
+- **Exact command run:**
+
+  ```bash
+  export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9" && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

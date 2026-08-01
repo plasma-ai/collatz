@@ -16,6 +16,10 @@ Frozen subject paths read for the completed lots:
 - `math/wall/wallb/d2_d3/L645_drift_threshold/_index.md`
 - `math/wall/wallb/d2_d3/L645_drift_threshold/_proof.md`
 - `math/wall/wallb/d2_d3/L645_drift_threshold/evidence/` (the entire frozen tree)
+- `math/g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/_index.md`
+- `math/g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/` (the entire frozen tree)
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/_index.md`
+- `math/spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/evidence/` (the entire frozen tree)
 
 The artifact was extracted with `git archive` from the pin. The filing-time
 dependency reading is the committed parent-branch `math/lemmas.md`, obtained by
@@ -528,27 +532,236 @@ Per asserted result:
 
 ## Lot 3 (c) — restatement
 
-PENDING — not yet adjudicated; outside this iteration's sealed read fence.
+This lot contains two tier-0 leads, not claims of record.
+
+**c1, anchor transport.**  For consecutive coprime conductors
+`D_p,D`, item 1 asserts that every integer `u` coprime to `D` has the unique
+coordinate `(y,r,lambda)`, with inverse
+`u=D_p y-D r-lambda D D_p`; `v_2(u)` and its sign recover the other two
+fields.  It further calls this an iff transport between successive *licensed
+record sets*, and gives the lift and transferred-budget bounds.  Item 2 says
+the four-field record `(y,t,lambda,sigma)` loses label information at `(8,5)`:
+the two labels `(1,0),(1,3)` collide at `D=13` but split at `D'=7153`, on both
+sign sheets and across the twin separator.  Item 3 makes collisions finite and
+decidable by the congruence in `w=q3^beta` and the bound
+`2^t |w_1-w_2|<D_kD_{k-1}`, and records the six-rung census
+`(labels, congruent pairs, collisions) = (10,4,2),(48,0,0),(68,0,0),
+(174,0,0),(287,0,0),(424,0,0)`.  Item 4 changes the third field to a
+canonical coset offset: below the disclosed `2^40` cap it records 19, 16 and
+114 obstructing records on the first three rungs, including the stated
+`(-3^5*139,-2^11*13)` witness, and expressly decides nothing later.  Item 5
+proves a one-sided budget-reach upper bound, records the six exact reach counts
+at `(19,12)`, the 957/549 Zone-I/collar counts and four minimal lift bits, then
+claims that a budgeted anchored inventory cannot serve generic offsets without
+a coset-sized budget.  The Lens denies a kill, and the fence denies orbit-family
+exhaustiveness and all rungs beyond `(84,53)`.
+
+**c2, pd predecessor closure.**  With the shortcut map `T`,
+`d_t=v_2(x_t+1)`, `D3(x_t)=max_{k>=0}(3d_{t+k}-2k)`, and `t` pd when the
+maximum occurs at `k=0`, S bounds consecutive pd spacing by
+`2(t'-t)<=3d_{t'}+2`; R propagates pd backward through an odd run; the case
+split says `t'=t+1` or `t'>=t+d_t`; and P says
+`d_t<=d_{t'}+1`.  C attaches to each depth-`<=V` pd time its immediate pd
+predecessor, which lies in `A_{V+1}`, is consecutive there, and is at distance
+at most `floor((3V+2)/2)`; on a divergent orbit with infinite `A_V`, infinitely
+many attached intervals contain an odd step.  Candidate C0 uses the resulting
+one-step pairs at `V=0`, the equation `2X-3Y=1`, and the S-unit theorem to get
+infinite prime support.  Candidate C states the analogous `B_V` conclusion
+conditional on the separately labelled fixed-`k` selected-checkpoint lemma.
+F and N give fresh primes and the displayed ESS census.  H says an odd-free
+consecutive `A_V` return is one pd hop, a pure halving relation, of length
+exactly `max(1,ceil(3d_{t'}/2))`.  The conditional excursion paragraph makes
+odd-carrying bounded-pd-distance returns asymptotically impossible under finite
+support; the final forward reading says pd depths can fall only one level per
+pd step.  The scope fence declares the elementary laws unconditional and names
+the two uses of divergence.
 
 ## Lot 3 (c) — checklist
 
-PENDING — not yet adjudicated.
+Each canonical mode, named pattern, and pointed-elsewhere discipline is filed
+for both leads.
+
+1. **“Almost all” upgraded to “all”.** c1: **refuted-as-stated** for item
+   5's unqualified sentence “a budgeted inventory does not even cover Zone I”:
+   the same preceding table says `B=2^128-1` reaches all 1705 offsets.  c2:
+   **refuted-as-stated** at “every bounded return”; the argument only removes
+   all sufficiently late bounded odd-carrying returns and retains finite
+   exceptions.
+2. **Induction presupposes termination.** c1: not applicable.  c2:
+   **refutation-failed**; C's backward predecessor walk strictly decreases
+   time and therefore crosses every fixed `T_0` after finitely many steps.
+3. **Probabilistic/averaging heuristic as proof.** c1:
+   **refutation-failed**; `>~` is presented only as scale language after an
+   exact bound.  c2: **refutation-failed**; “about half” reports equality
+   frequency and carries no inference.
+4. **Circular Collatz-equivalent premise.** c1: not applicable.  c2: not
+   applicable; neither lead derives a kill, and C is explicitly conditional.
+5. **Exceptional sets dropped from density.** c1:
+   **refutation-failed** for the canonical census because its `2^40` cap and
+   vacuous later rungs are loud.  c2: **refutation-failed**; the finite battery
+   says all test orbits converge and does not test the divergent clauses.
+6. **2-adic shift-to-integers misuse.** c1: not applicable (finite modular
+   cosets).  c2: not applicable (positive integral orbits).
+7. **Finite verification overreach.** c1: **refutation-failed** on the six
+   explicitly recorded rungs, but its two consequence failures are independent
+   of the census.  c2: **refutation-failed** for S/R/P/C/H because proofs, not
+   the convergent battery, supply universality.
+8. **Relaxed/averaged convergence for the orbit.** c1: not applicable.  c2:
+   not applicable.
+9. **Model-class transport instead of entailment.** c1: not applicable.  c2:
+   not applicable.
+10. **Finite instances asserted uniform in an infinite family.** c1:
+    **refutation-failed** under its explicit rung fence.  c2:
+    **refutation-failed** for the algebraic lemmas; Theorem C keeps the
+    fixed-`k` hypothesis conditional.
+11. **Consequence sentences are claim surfaces.** c1:
+    **refuted-as-stated** twice: the ambient integer bijection does not imply
+    the licensed-record iff, and full reach at the largest displayed budget
+    contradicts the unqualified Zone-I consequence.  c2:
+    **refuted-as-stated** for “every bounded return”: the proof establishes
+    only that, for each bound `J`, all *sufficiently late* bounded returns are
+    H-hops; finitely many early odd-carrying bounded returns are not removed.
+12. **Sequence quantifiers carry inventory bounds.** c1:
+    **refuted-as-stated** at the iff sentence, which silently identifies two
+    different licensed label inventories.  c2: **refuted-as-stated**; S/R/P/C/H
+    are properly quantified, but the excursion consequence omits its necessary
+    tail qualifier.
+13. **Reproducibility notes are claims.** c1/c2:
+    **refutation-failed** at the printed finite scopes: both frozen author
+    gates reran and printed their advertised counts and terminal green lines.
+14. **Verdict words spelled in full.** c1: satisfied.  c2: satisfied.
+15. **Certified-bracket functions fail loudly.** c1: not applicable.  c2:
+    **refutation-failed**;
+    the orbit cap raises; the cycle relaxation uses a structurally sufficient
+    finite number of sweeps, while the independent forward leg closes the
+    infinite `1,2` tail analytically.  No returned cap artifact was observed.
+16. **Harness leg with no failing input.** c1: **refutation-failed**.  c2:
+    **refutation-failed**.  Both preserved legs discriminate: their documented
+    `--tamper` runs print `RESULT RED` and exit 1.
+17. **Dedupe before ensemble significance.** c1: not applicable.  c2: not
+    applicable.  No ensemble significance is inferred; counts are
+    occurrence-level exhaustive checks at stated bounds.
+18. **Evidence tests its own clauses.** c1: **refuted-as-stated** because its
+    author evidence does not test the
+    licensed-record iff or the overbroad Zone-I consequence; both went red in
+    the independent leg/text check.  c2: **refuted-as-stated** because its
+    author evidence deliberately omits divergence clauses; the proof was
+    audited by hand and its asymptotic quantifier defect filed rather than
+    hidden behind finite evidence.
 
 ## Lot 3 (c) — weakest steps
 
-PENDING — not yet adjudicated.
+1. **c1's ambient-to-licensed transport.**  The inverse formula proves a
+   bijection between *all* integers coprime to one conductor and coordinate
+   triples.  It says nothing about equality of the rung-dependent label sets
+   `q in Q_k, 0<=beta<K_k`.  That is exactly where the iff fails.
+2. **c2's closure/S-unit chain.**  P re-derives as
+   `3d_{t'} >= 3(d_t-1)+2(d_t-1)=5d_t-5`, hence
+   `d_t<=d_{t'}+1`.  C's odd-step clause is valid: an eventually odd-free
+   predecessor chain lies in `A_V`, strictly decreases the values forward by
+   halving, and bounds infinitely late values by a fixed finite head, contrary
+   to L29(i).  At `V=0`, an odd attached step gives `d_u=1` and
+   `2x_{t'}=3x_u+1`; nondegeneracy is automatic for two nonzero terms, and
+   L611 at `n=2`, rank `2|S|`, gives exactly
+   `exp(12^6(2|S|+1))`.
+3. **c2's excursion quantifier.**  H is pinned by the two thresholds
+   `2L>=3d_{t'}` (the left endpoint is pd) and
+   `2(L-1)<3d_{t'}` (no intervening depth-0 pd time), yielding
+   `L=max(1,ceil(3d_{t'}/2))`.  The fixed-`k` premise removes only infinitely
+   late odd-carrying returns at any fixed pd-distance; it cannot turn the
+   resulting eventual statement into “every bounded return.”
 
 ## Lot 3 (c) — strongest attack
 
-PENDING — not yet adjudicated.
+The c1 disjoint leg gives a concrete counterexample to item 1's strongest
+sentence.  At the source rung `(8,5)`, `K=5`, while at `(19,12)`, `K=12`.
+For
+
+    u = 3^5 = 243
+
+the source has no licensed representation, whereas the target has label
+`(q,beta)=(1,5)`.  Yet `gcd(243,13)=gcd(243,7153)=1`, its source coordinate is
+`(7,4,-4)`, its target coordinate is `(5521,10,0)`, and source budget `B=4`
+transfers to target bound `ceil(5*5/7153)=1`, which the target satisfies.
+Thus every explicit unit and budget filter in the iff sentence holds, while
+licensed membership holds only at the target.  The correct statement is an
+ambient coordinate bijection plus a one-way/label-inventory qualification, not
+the filed iff.  Independently, forward generation reproduced the reach table;
+in particular the recorded `1705/1705` at `B=2^128-1` directly falsifies the
+unqualified “does not even cover Zone I” consequence.
+
+For c2 the structurally disjoint leg used 1,665 odd nonmultiples of 3 excluded
+from the author's bulk family, evaluated each D3 by its forward defining
+maximum through the first `1`, and closed the infinite `1,2` tail analytically.
+Across 94,971 states and 56,620 consecutive pd pairs it found no failure of
+S/R/the case split/P/C's first three clauses/H, checked 7,808 C0 equations,
+and reproduced the excursion depth/length bound.  The attack instead located
+the exact proof strength mismatch above and the live tier-0 L241 consumption
+below.  These are proof-surface failures; the finite arithmetic lemmas survived.
 
 ## Lot 3 (c) — dependency check
 
-PENDING — not yet adjudicated.
+At filing, `git show main.collatz.g2p:math/lemmas.md` gives L29 tier 1, L34
+tier 1, L241 tier 0, L296 tier 0, L393 tier 0, L427 open, L527/L528 open, L568
+tier 0, L582 tier 2, L592 tier 0, and L611 tier 1.  These standings agree with
+the pinned ledger; no dual-reading delta exists.
+
+For c1, the linked neighboring leads and L568 Lens are positioning/context;
+the item 1--5 arithmetic is self-contained and does not consume L568's
+conditional reduction.  Hence no external tier-0 premise is needed for the
+surviving arithmetic.  This does not repair the two direct statement errors.
+
+For c2, L29(i) is consumed in C's divergence clause and the injection, and
+L611 is consumed for C0/N; both stand at tier 1.  L527 supplies quoted,
+well-defined vocabulary; L528 is the identification target.  L34, L296,
+L582, L427 and L592 are scope/comparison rows, not proof premises.  The
+fixed-`k` lead is not silently consumed: C and the excursion are expressly
+conditional on it.  **Strict artifact reading:** the page itself says L241
+(W2i) is “consumed”; its live tier is 0, so contract part (e) fails.  **Redundant
+definition reading:** W2i follows in one line by splitting the defining maximum
+at `k=0`, as the forward harness confirms, so a repaired self-contained proof
+could delete the consumption.  The frozen page did not do so; under its own
+declared dependency, c2 fails the live-ledger gate.
 
 ## Lot 3 (c) — verdict
 
-PENDING — no verdict filed.
+**Lot-level verdict: refuted-as-stated.**
+
+Per-lead verdicts:
+
+- **c1 anchor_transport_inventory: refuted-as-stated.**
+  - Item 1 ambient coordinate bijection, inverse, recovered sign/valuation and
+    lift inequalities: **refutation-failed**; licensed-record iff component:
+    **refuted-as-stated** by `u=243`.
+  - Item 2 base four-field collision/twin split: **refutation-failed**.
+  - Item 3 decidability, six label/congruence/collision rows, sufficient
+    beta-shift criterion and non-head-to-head result: **refutation-failed**.
+  - Item 4 capped canonical-offset counts, witness and disclosed later-rung
+    vacuity: **refutation-failed** at the stated cap.
+  - Item 5 budget lemma, measured counts and lift bits:
+    **refutation-failed**; its unqualified Zone-I consequence:
+    **refuted-as-stated** because the displayed largest budget reaches all
+    offsets.
+  - Lens/what-is-not-claimed fence: **refuted-as-stated** insofar as it does
+    not fence the rung-dependent license sets used by item 1; its orbit and
+    beyond-rung disclaimers otherwise hold.
+- **c2 pd_predecessor_closure: refuted-as-stated.**
+  - S: **refutation-failed**. R: **refutation-failed**. Case split:
+    **refutation-failed**. P and sharpness: **refutation-failed**.
+  - C membership/consecutiveness/distance and odd-step clause:
+    **refutation-failed** mathematically; the frozen proof's declared L241
+    consumption fails dependency part (e).
+  - C0: **refutation-failed** mathematically. Conditional C:
+    **refutation-failed** at its expressly conditional strength.
+  - F: **refutation-failed**. N and its constant: **refutation-failed**.
+  - H: **refutation-failed**.
+  - Excursion flight core (“odd-carrying distances tend to infinity”):
+    **refutation-failed** conditionally; “every bounded return” without an
+    eventual qualifier: **refuted-as-stated**.
+  - Forward depth-descent reading: **refutation-failed**.
+  - Scope fence: **refutation-failed**; its twin/ghost/divergence locations
+    survived.  The earlier declared L241 consumption fails the separate
+    dependency gate.
 
 ## Lot 4 (d) — restatement
 
@@ -600,23 +813,26 @@ PENDING — no verdict filed.
 
 ## Independence
 
-- **Committed-clean/no merge:** PREPARE printed HEAD at the pin; the only
-  initial status entry was this node's own untracked seed. No `MERGE_HEAD` was
-  present and `git log --merges main.collatz.g2p..HEAD` printed no commit.
+- **Committed-clean/no merge:** iteration 148.3 PREPARE printed HEAD
+  `bf72d22e9bd0ce24a3c178eddc80b5d1ebef45fb` and an empty
+  `git status --porcelain=v1`; the current iteration plan was created
+  afterward. No `MERGE_HEAD` was present and
+  `git log --merges main.collatz.g2p..HEAD` printed no commit.
 - **Merge-base:** `git merge-base HEAD main.collatz.g2p` printed
   `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`, unchanged from the recorded first
   isolation check.
 - **Pin resolution:** `git cat-file -e <pin>^{commit}` completed successfully.
-- **Frozen read:** the lot paths were extracted by `git archive <pin> ... |
-  tar -xf -` into node scratch, including the complete L645 claim/evidence
-  tree. Mathematical working-tree bytes were not used.
+- **Frozen read:** each completed lot path was extracted by
+  `git archive <pin> ... | tar -xf -` into node scratch.  Iteration 148.3
+  printed the complete c1/c2 file inventories and SHA-256s after extraction.
+  Mathematical working-tree bytes were not used.
 - **Subscriptions:** PREPARE found two auto-wired parent rows before any feed
   consumption, removed both, and printed an empty table. The first PLAN and
   verdict-filing rechecks also printed an empty table. No subscription was
   created.
-- **Inbox UUID log:** zero arrivals at PREPARE, first PLAN, EXECUTE start, and
-  both completed-lot verdict boundaries; the metadata listings were `[]`. No
-  body was opened and there are no UUIDs to list.
+- **Inbox UUID log:** zero arrivals at PREPARE, each PLAN/EXECUTE start, and
+  all three completed-lot verdict boundaries; the iteration-148.3 metadata
+  listings were again `[]`. No body was opened and there are no UUIDs to list.
 
 ## Harness index
 
@@ -665,6 +881,42 @@ PENDING — no verdict filed.
   python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_law_driver.py --head-bits 13 --forward-t-max 14 --post-event-rows 4 --output .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/event_law.json
   python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_law_driver.py --head-bits 13 --forward-t-max 14 --post-event-rows 4 --mutate-omit-drop --output .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/event_law_mutation.json
   python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_main.py
+  ```
+
+- Preserved Lot (c), c1 structurally disjoint exact leg and discipline record:
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/c1_independent.py`
+  and `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/README.md`.
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/c1_independent.py
+  ```
+
+  Failing input:
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/c1_independent.py --tamper
+  ```
+
+- Preserved Lot (c), c2 forward-definition disjoint exact leg:
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/c2_forward_definition.py`.
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/c2_forward_definition.py --seed-max 5001 --orbit-cap 10000
+  ```
+
+  Failing input:
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_c/c2_forward_definition.py --seed-max 5001 --orbit-cap 10000 --tamper
+  ```
+
+- Frozen Lot (c) author gates (printed outputs under
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/`; these
+  reruns are targets, not disjoint legs):
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/pinned/math/g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/main.py
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/pinned/math/spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/evidence/main.py
   ```
 
 The preserved harness READMEs state exact-arithmetic discipline, algorithmic

@@ -24,8 +24,21 @@ The frozen docket pin is
   consequence, T8(a)'s post-event sign, and T8'(iii)'s Case-A margin
   consequence. T0/T2/T3/T7 and the exact persistence test survive on the same
   row. L644(I), consumed by T8'(iv), is independently disallowed at tier 0.
-- Lots (c)–(e) remain unadjudicated and outside the completed lots' read fence.
+- Lot (c) is filed `refuted-as-stated` in `report.md`, per-lead: c1
+  `anchor_transport_inventory` refuted-as-stated (the licensed-record
+  cross-rung iff falls to the `u=243` witness — licensed at `(19,12)`, no
+  licensed representation at `(8,5)`, every named filter satisfied — and the
+  unqualified "does not even cover Zone I" sentence is contradicted by the
+  page's own `1705/1705` reach row; the ambient bijection, census, capped
+  canonical counts, and budget-reach lemma all survived); c2
+  `pd_predecessor_closure` refuted-as-stated (the excursion clause "every
+  bounded return" overstates the proof's eventual statement, and the page's
+  own declared consumption of L241 (W2i) at live tier 0 fails strict
+  contract-(e), filed with the redundant-definition dual reading; S, R, the
+  case split, P, C, C0, conditional C, F, N, H, and the scope fence all
+  survived attack). Harness: `harness/lot_c/`.
+- Lots (d)–(e) remain unadjudicated and outside the completed lots' read fence.
 
-Next work is lot (c), preserving the sealed-inbox/subscription discipline and
-adjudicating the two co-tending lead pages from the frozen pin with a separate
-structurally disjoint exact reproduction for each lead mechanism.
+Next work is lot (d), the repaired yah stage-(b) lot-1 fidelity
+re-verification, from the frozen pin per NODE.md, preserving the
+sealed-inbox/subscription discipline.

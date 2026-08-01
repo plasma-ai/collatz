@@ -55,7 +55,7 @@ updated: 2026-08-01T02:34:29Z
 - Seed integrity: `grep -rn '{{' <node>/steps/` printed nothing
   at the latest PREPARE check.
 - Docket pin: commit `d89c1ec9aba791c8e7fdc355204e46a030fc7fde` on
-  `main.collatz.g2p`; five lots per NODE.md. Lots (a) and (b) are filed
-  `refuted-as-stated`; lots (c)–(e) remain (see `docket.md`).
+  `main.collatz.g2p`; five lots per NODE.md. Lots (a), (b), and (c) are
+  filed `refuted-as-stated`; lots (d)–(e) remain (see `docket.md`).
 
 ***
