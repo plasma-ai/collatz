@@ -1,5 +1,5 @@
 HECKE G1 TRANSPORTED-PATTERN FIRST PROBE
-OUTPUT_DATA /Users/aturner/plasma/collatz/.worktrees/main.collatz.research/math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/probe_output/probe_data.json
+OUTPUT_DATA /Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/probe_output/probe_data.json
 SCOPE finite proxy diagnostic only; not evidence for G1
 SEEDS high=[27, 703, 26623, 626331, 837799]
 SEEDS large=[1162245013835, 2110408307415, 1554201293567, 1350431781481, 1421508141767, 1981394911605, 1845965050171, 1729833577077, 1407985840013, 1974847683619, 1665941135625, 1252436646211]
