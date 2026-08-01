@@ -1536,3 +1536,89 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 135.2
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), the attached REVIEW seat.
+
+Timestamp: 2026-08-01T01:46:48Z (date -u)
+
+Central claim audited: **the iteration's lead finding — the exact
+depth-two zero-run law (NW-A/NW-E: the number of consecutive depth-2
+zero-lift extensions from terminal z is exactly max(0, floor(v2(z+4)/3)),
+via the fixed point −4 of z ↦ (9z+4)/8), claim 8's steering family
+(prefix 2^J,3 at J_r = 2^{3r−1}−1 with least representative 12·8^{J_r}−5,
+terminal (9^{J_r+2}−25)/4 ≡ −4 (mod 8^r), admitting exactly r zero-lift
+depth-2 extensions), and the universality upgrade (⟨9⟩ = 1+8ℤ₂ makes the
+steering terminals dense in the even 2-adic integers, so every finite
+{2,3} depth word is a zero-lift continuation of an honest positive
+prefix) — jointly: every P5 instrument whose decisive premise is a
+uniform or o(K) prefix-length-dependent bound on the wait to a nonzero
+cylinder lift is dead, with an explicit witness against every proposed
+bound, and the wait is Θ(K) (NW-C evidence below, NW-I theorem above).**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I re-derived the load-bearing steps independently
+— the fixed point −4 (8z = 9z+4), the exact 3-per-block valuation drop
+(v2(z_i+4) = v2(z_0+4)−3i), admissibility v2(z)=2 ⟺ v2(z+4) ≥ 3, LTE
+v2(9^m−1) = 3+v2(m), and the group-theory core of universality
+(|⟨9⟩| = 2^{L−3} = |{a ≡ 1 mod 8}| in (ℤ/2^L)*, so ⟨9⟩ IS that
+subgroup). All sound. (ii) Fresh re-run, this session, my own script
+sharing no code with any chain seat
+(`tmp/review_scratch/review_audit_1352.py`): printed
+`REVIEW-1352 AUDIT: 3306 checks, 0 failures` — including LITERAL T-orbit
+walks of the claim-8 family at r = 1,2,3 (r=3 is a 778-block walk on
+~800-bit integers: word exactly 2^J,3, gap-one throughout, closed-form
+terminal, ≡ −4 mod 8^r, run exactly r, representative below both
+moduli), the run laws at depths 2 and 3 against ~6,000
+engineered-spread terminals, NW-B's least-J map {1:3, 2:31, 3:255} by
+brute force, a FRESH universality witness (J = 1357 for word (3,2,2,3))
+found by my own modular search and confirmed by exact walk with the
+literal prefix, and least-representative-ness by my own affine cylinder
+composition (unique class mod 2^N equals 12·8^31−5 at r=2). (iii) My
+audit's first run produced 4 failures — all four were defects in MY
+script (an over-strict gap-one demand on the final extension block,
+which the run-exactly-r verdict itself predicts must leave the alphabet;
+and a buggy redundant bit-refinement) — fixed and re-run; the product's
+claims were never the failing party. (iv) The chain's own labels are
+honest: candidate rung throughout, ingredients flagged classical
+(Everett/Terras, Bernstein–Lagarias 1996, textbook 2-adic units),
+composite unpublished on present evidence with the prior-art reading
+still explicitly owed, no novelty language filed.
+
+Chain integrity: all three records carried the current `135.2` stamp;
+CONVERGE's and RESOLVE's model stamps match the deployed step pins
+(claude-opus-5, claude-fable-5); CONVERGE recorded ATTACK model
+attribution as UNATTESTED at the activity layer (schema carries no model
+field) with artifact-side corroboration of the codex lane — recorded as
+a fact, not a defect. No record failures this iteration. RESOLVE
+verified the root's radioed confinement_digit_ledger THEOREM D
+(off-branch, commit 402c91c3) as the A1-standing upgrade path — consumed
+at candidate standing, plain-text cross-reference until merge.
+
+### 135.2 addendum — audited-state fingerprint
+
+Token: `720e8597b79e051760d5a0d0b9131c766ed25c4c`
+
+Command, exactly as run (from the worktree root):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p`).
+
+Timing note, honest: computed at MANAGE-start, not at REVIEW's close — the
+REVIEW session ended while the gate battery ran in background (killed at the
+step boundary, 25/77 evidence legs green, every pre-leg gate green: ledger,
+wiki x3, ledger --check, reflint, display-gate). The claim-bearing surface
+is byte-unchanged between REVIEW's last write and this computation (same 19
+git-status entries, no tracked writes in between). A mid-iteration commit
+for the pool9 pin follows this token — COMMIT's re-run will therefore hash
+an emptied surface; the token above certifies the exact pre-commit state
+that commit captures. Battery debt: evidence legs 26–77, re-running in
+background this step; outcome recorded in the plan post-mortem.

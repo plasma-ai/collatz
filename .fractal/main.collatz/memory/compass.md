@@ -32,6 +32,20 @@ COLLAPSE step), L683 BOOKED tier 2 (kernel triple + fidelity-confirmed),
 kernel's L325 stage-1 core surviving its clean-clone gate (own chain),
 g1's afs realized-factor candidate (pre-CONVERGE) and g0.scout3's
 universal carry-ladder candidate (ungraded, g0's call).
+Event-driven annotation (not a rewrite; cadence lands next window): the
+deck's confinement_digit_ledger filing sharpens the shared-crux reading
+in both directions at tier 0 — THEOREM G prices the named Mahler genre
+on L528's bounded-gap family at exactly the L260-dead periodic ground
+(the aperiodic bulk escapes the named syntax — a door re-aim input),
+and THEOREM E fixes the L260 defect-floor mechanism's exact endpoint
+(linear-length repetitions and no further; bounded-repetition enemies
+need a genuinely new global input — a pointwise non-stabilisation
+principle for the carry criterion, now the named object on both
+divergence shells); THEOREM D hands g2p the Φ ↔ digit-support
+dictionary unconditional on unit-gap depth-≥2 words. The bridge
+package's first independent cycle was VOIDED by the verify_df_bridge
+isolation breach — the two verify cycles the previous reading waited on
+are now: the replacement bridge steward, and the staged Mahler verify.
 
 **G0 (L526, no nontrivial cycles) — HELD in length; the kernel path under
 it keeps shortening.** The corner thread stays the sole live route by

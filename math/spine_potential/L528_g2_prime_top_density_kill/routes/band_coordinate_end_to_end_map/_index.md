@@ -6,14 +6,19 @@ desc: |
   dictionary makes the band parameter c a height coordinate, so a
   five-cell partition of anchor words partitions residual orbits.
   Cell A dies on FLOOR (every grammar); cell B (1 < c < c_*) on the
-  entropy pinch behind one audit gap; face C carries three named
-  arms with the transfer arm the edge-supplier; cells D/E carry
+  entropy pinch behind one audit gap, with the census slice
+  1 < c < 139/138 closed transversely on B and band-locked D; face C
+  carries its named arms behind the deficit-partition fence (the
+  N1/R2 deficit-sign family is vacuous on all of B/C, which are
+  frequency-pinned thin); cell E splits into an archimedean-immune
+  bounded-run steady face (the restricted Phi -> infinity kill) and
+  an unbounded-run deep face with burst geometry; cells D/E carry
   structured gaps with owners. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-07-31T02:20:00Z
+updated: 2026-08-01T01:55:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/band_coordinate_end_to_end_map
@@ -136,6 +141,15 @@ residual there and this map's gap g2 is one instrument menu for it.
    [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement]],
    which carries the certificate and the posed audit). If it certifies,
    `c_*` moves to `27095/7861` and cell C's face shrinks toward the corner.
+   **Census transverse slice (tier-0 candidate composition).**
+   `ledger_census_power_saving` excludes every divergent positive realization
+   band-locked at `1 < c < 139/138`, in any grammar.  Hence it removes the open
+   subslice of B in that interval and the band-locked subslice of D there,
+   independently of gap g1 and independently of deficit sign.  The endpoint
+   `c=139/138` is not included: the census quantifies `s>138/139`, for which a
+   boundary band has `sc>1`.  The word strata remain nonempty; this is an
+   orbit-realization exclusion, not a language count.  It leaves the c=2
+   flagship, all of C, non-band D, and E untouched.
 
 7. **GAP g1 (live audit link; owner: the pinch card's posed sub-problem in
    the pooled verification queue).** The independent fresh-context audit of
@@ -174,6 +188,24 @@ residual there and this map's gap g2 is one instrument menu for it.
    θ-bracket boundary exponent `θ* = (√13−3)/2` is a HEIGHT exponent
    while the tube cap of link 6 is an ENTROPY rate — dimensionally
    incomparable, no numerical comparison composes.
+   **Deficit-partition fence (tier-0 candidate, owning-front composition).**
+   Every word on cells B/C has the gap-one depth-{1,2} grammar, hence run bound
+   M=2.  On the corner scope NT gives
+   `hat_delta_j = floor(rho_j)-d_{j+1} -> +infinity`; deposit positivity gives
+   `delta_j >= hat_delta_j`.  Thus the N1/R2 family -- instruments whose only
+   input beyond alignment is deficit sign -- is eventually vacuous on the whole
+   face.  This does not kill any of the four arms below: D-fire consumes
+   individual complexity and height (and saturates at the lower edge), D-crit
+   consumes canonical-representative parity, M consumes analytic/functional
+   structure, and R would consume positive entropy plus a noncollapsed receiver.
+   The fence is theorem-backed by `band_deficit_partition` THEOREM B, not an
+   arm-by-arm heuristic.
+   Every B/C word is band-locked, so `ρ_j = λ·s_j − β·j` with
+   `λ = log₂(3/2)`, `β = log₂(4/3)` forces depth-two frequency
+   `s_j/j → β/λ = 0.709511…`, hence `D_j/j → 1.709511…` and
+   `N_j/j → 2.709511…`. Most gap-one depth-{1,2} words are therefore not
+   corner words at all (the alternating word has `ρ_j → −∞`): cells B/C
+   are a thin, frequency-pinned sub-language of their own grammar.
    **Arm D-crit (criticality / mod-2 channel; live).** Cell C's grammar
    is the corner grammar, where the branch quantity `b_N` is TOTAL (gap
    one: last gap odd always holds), so the landed criticality card's
@@ -237,6 +269,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    exist: an enemy-census witness (a non-band polynomial-envelope word
    satisfying every filed constraint) or a drift-robust windowed cap.
    Until one exists, cell D(b) is the map's least-charted ground.
+   (Transverse exclusion, recorded at entry 6's slice note: the census
+   removes band-locked D realizations at `1 < c < 139/138`, any grammar.)
    PARTIAL CLOSE, recorded: the SUB-ENTROPY half of D(b) is unrealizable
    by the fire mechanism alone — polynomial height with complexity below
    the firing edge collides via L260(T1) (tier 2) + L29(i) (tier 1),
@@ -291,18 +325,29 @@ residual there and this map's gap g2 is one instrument menu for it.
     family supplies neither lower bound for any one member.  Thus the
     former positive-entropy + exponential-height “residual above every
     refinement” is withdrawn rather than promoted to a wall.
-    What this map records without pricing the lever: the H2 conjunct is
-    the unspent hypothesis here — the pd sawtooth cap (one line from
-    L527's pd definition) confines every deep entry powering the growth to
-    the gaps between bounded-depth pd returns, so cell E's enemy is a
-    BURST word: sparse recurrent present-domination with depth spikes
-    linear in the pd gaps.  The live g4 task is therefore either to obtain
-    the named memberwise complexity control, or to use those absolute
-    burst positions/H2 returns to force one finite firing index directly.
-    Bursts are complexity-expensive in exactly the
-    coin a complexity ceiling would spend. Boundary record: the cell's
-    genuinely uncovered face is POLYNOMIAL complexity × EXPONENTIAL
-    height — the witness word sits on
+    **Corrected E split (tier-0 candidate).** The recorded burst-only
+    picture of cell E is unsupported: its derivation (pd sawtooth cap ⟹
+    deep entries power all growth) is invalid, and the characterization is
+    false at word level — exponential height is reachable at maximum depth
+    three through many shallow blocks. No statement about a realized enemy
+    is made or needed here.  It splits first by run depth.  (E-steady)
+    Eventual bounded run depth is archimedean-immune by
+    `band_deficit_partition` THEOREM B and contains every word
+    `(d_j,g_j)=(2+epsilon_j,1)`: its rho increments are at least
+    `log2(9/8)`, so its height coordinate is exponential, while its maximum
+    depth is three.  On this full binary family the restricted kill is
+    exactly `forall epsilon, Phi_j(W_epsilon) -> infinity` at L647's tier-0
+    A1/mechanism-(a)/(b) standing.  (E-deep) On the unbounded-run face,
+    THEOREM A does give burst geometry: a run of depth R bracketed by
+    depth-<=V pd returns forces a straddling gap at least `(3/2)(R-V)`.
+    THEOREM D adds its rho-dependent sparsity threshold only on the
+    super-critical subface; sparse sub-critical E-deep words exist, so D is
+    not universal here.  The live g4 task must therefore split steady/deep:
+    supply non-Archimedean least-realizer/mantissa pressure on E-steady,
+    and use burst positions or memberwise complexity on E-deep.  No
+    family-cardinality statement supplies individual complexity.  Boundary
+    record: one genuinely uncovered E-deep face is POLYNOMIAL complexity ×
+    EXPONENTIAL height — the witness word sits on
     [[spine_potential/L527_g1_tower_kill/leads/tif_demand_law_reduction/_index|tif_demand_law_reduction]]
     (L614's saturation word, height at complexity index `2^{Θ(K²)}`) —
     and no filed cap or floor reaches it; instruments priced against
