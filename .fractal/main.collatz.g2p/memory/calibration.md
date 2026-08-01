@@ -480,3 +480,38 @@ Previous picture (through iteration 2's REVIEW):
   kill, read the process CWD (`lsof -p <pid> | grep cwd`) and kill
   only processes rooted in THIS node's worktree — pattern-match on
   command line alone is not ownership.
+
+## 155.2 (the closeout intake adjudication)
+
+- **Iteration total tracked well inside the plan's $85–140 band** at the
+  detached seats (ATTACK $16.05 recorded on its activity row; CONVERGE and
+  RESOLVE in the same class judged from their scope) — grading-shaped
+  chains stay cheap; the plan's pricing rule (size CONVERGE/RESOLVE to the
+  verdict load) held with no padding either direction.
+- **Adopted from gap_b's ATTACK claim-5 downgrade (FCF4BD13), booked as a
+  rule**: a "battery side effects exactly classified" census is only
+  accurate at its measurement moment — the classification MUST include the
+  SECOND-ORDER effect of the next gate run over the leftovers (gap_b's
+  leftover JSON made the next `wiki update` rewrite a tracked index while
+  the census predicted "expected: none"). Side-effect censuses end with a
+  clean-tree fixpoint check: run the gate battery TWICE conceptually — the
+  second run over the first run's leftovers is part of the effect surface.
+- **Audit-angle lesson (this seat's find)**: three independent
+  implementations all verified the same ABSOLUTE quantities (slack margins,
+  counts, exit codes) and unanimously missed an inverted inf/sup claim
+  about a RATIO (`z/2^{3h}`: page said "inf 128/9 never attained"; the
+  truth is min `455/32` ATTAINED at X=38827). When auditing a sharpness or
+  extremal claim, compute the extremum IN THE CLAIM'S OWN UNITS
+  (exact-rational ratios here), not the neighboring absolute quantity —
+  redundant re-verification of the same coordinates adds no eyes.
+- **Process-kill error REPEATED at 155.2 COMMIT, new form — rule sharpened**:
+  the 155.1 rule said "kill only processes rooted in THIS node's worktree",
+  and my sweep read each PID's CWD as required — but matched it with the
+  prefix glob `*/.worktrees/main.collatz.g2p*`, which ALSO matches the
+  CHILDREN's worktrees (`…g2p.gap_a`, `…g2p.gap_b`). Three child evidence
+  processes SIGTERMed mid-ceremony (gap_a PIDs 5315/97029, gap_b 72681);
+  apology + re-run notes radioed (BF1637A2, 99F03926). SHARPENED RULE: the
+  CWD test is `cwd == "$WORKTREE"` or `cwd` starts with `"$WORKTREE/"` —
+  a trailing slash or exact equality, NEVER a bare prefix; sibling and
+  child worktrees share the parent's name as a prefix by fractal's own
+  naming convention, so a bare prefix ALWAYS overmatches here.

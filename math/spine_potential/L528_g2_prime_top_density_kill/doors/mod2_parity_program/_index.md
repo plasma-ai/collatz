@@ -202,6 +202,37 @@ congruence at NO fixed modulus; divergence prices the reset mean at
 recurring; DICT welds the corner's GAP-A obligation to Φ_j → ∞ on
 every corner NT word — pricing and re-coordinating the adaptive bulk,
 not killing it).
+
+**EVENT-FLOOR — logarithmic inter-event reset floor (tier-0 candidate;
+partial credit only).**  On every infinite corner-confined plus-lane chain,
+write `z_k=(3X_k-1)/2`, let `K_i` be the reset-event indices
+(`r_(K_i) >= 1`), and put `R_K = sum_(k<K) r_k`.  With
+`alpha=log2(9/8)`,
+`q_star=1+alpha/3`, `C=log2((z_0+8)/10)`, and
+`B=K_0+C/alpha`, the exact return and completion identities give
+`K_(i+1)<=q_star K_i+C/3`, hence
+`R_K>=log_(q_star)(K/B)-1` and
+`liminf R_K/log2 K>=1/log2(q_star)=12.5807991235...`.
+This excludes the named adaptive aperiodic subclass
+`R_K=o(log K)`, including the filed maximal-factor-complexity creature,
+but leaves the general maximal-slope band `R_K=o(K)` and profiles such as
+`R_K` of order `sqrt(K)` untouched.  The `+1` is used in
+`1+3^r u` and in the positive event deposit; the twin and L34 do not carry
+this event clock.  Full statement, proof, and evidence:
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|gap_a_mod8_branch_criterion]].
+
+**Recurrence-saturation brick.**  If a nondecreasing auxiliary floor
+`R_K>=phi(K)`, `phi(K)=o(K)`, is used through the corrected event-time
+recurrence, its extremal multiplicative ratio still tends to `q_star`;
+inversion of that recurrence retains the leading logarithmic coefficient
+`1/log2(q_star)`, although its lower-order correction may be unbounded.
+This prices only refinements of the same value-cap/event-charge recurrence:
+it does not cap direct use of `phi` itself (a floor such as `sqrt(K)` already
+dominates the logarithmic conclusion), and no claim that total improvement
+requires `Omega(K)` is adopted.  This is banked subclass ground, not a bar
+clause, not the separate
+quotient-coordinate `RC-floor`, and not a change to the door status.
+
 Bricks already on record (never re-walked): mod-2^k relaxed automata
 (bound exactly 1 at every k); consecutive-run caps (the repunit
 family); R4's capital ledger as stated (Δκ unbounded under depth-1);

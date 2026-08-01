@@ -175,6 +175,27 @@ diagonal. The brick is triple-witnessed: the same construction runs
 unchanged at denominator bases `5^h` (targeting `√2`) and `7^h`
 (targeting `√5`).
 
+**Route-local corroboration and extension (tier-0 candidate; T15).**  The
+audit on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]]
+independently locates the earlier parity failure in López--Stoll Lemma 24:
+from `Phi_R(v) in Q_odd` the manuscript treats the prescribed word `v` as
+that rational's parity vector.  Exact threshold-coded gap-one low-lift
+words refute that implication inside this door's residual grammar.  For
+the five named values `-16/3,-34/5,-44/7,-62/11,-6`, the prescribed word
+is aperiodic and strictly supercritical with that exact real Phi-value,
+while its genuine T-orbit is finite.  More generally, for every
+`delta>0`, T15-REACH constructs aperiodic words whose entire depth-2
+block-density accumulation set lies in `(p*,p*+delta)`, where
+`p*=(2-log2(3))/(log2(3)-1)`, and whose real
+Phi-values contain dense subsets of both `Q_odd` and `Q\Q_odd`.  This
+`Q_odd` subfamily is even-over-odd, so its prescribed initial `1` is already
+a parity mismatch.  This corroborates and strengthens the grave's
+real-to-2-adic completion brick;
+it does not disprove Theorem 1.  No claim is made of realizing every exact
+density in `(p*,1)`, of finiteness for every member of the dense rational
+family, or that every Archimedean property is information-free.
+
 **Reopen only on** (1) a proof that a rational 2-adic `Φ(v)` forces the
 convergent real series `Φ_ℝ(v)` to equal that same rational under the
 manuscript's hypotheses, or (2) a direct `ℚ₂` proof of the liminf

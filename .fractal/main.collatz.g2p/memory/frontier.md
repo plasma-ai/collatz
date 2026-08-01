@@ -251,3 +251,48 @@ at it; reconcile my larger pool10 list with that shape at PLAN).
   the None-guard path** — `check(cond and x/y, f"{x/y}")` evaluates
   the message before the guard; write the message conditionally. Found
   by a type diagnostic on census_horizon's gate after filing; fixed.
+
+## 155.2 deltas (the closeout intake adjudication)
+
+- **Three staged-intake verdicts, chain-clean (zero disagreements across
+  three seats + this audit)**: EVENT-FLOOR **ADOPTED** onto
+  `mod2_parity_program`'s banked ground (tier-0 candidate; kills the
+  adaptive aperiodic subclass `R_K = o(log K)` incl. the
+  maximal-factor-complexity creature; leaves `o(K)` and `sqrt(K)` bands
+  untouched; the two wording overreaches corrected at adoption); COVER-Q
+  **PINNED AS ESTATE** (not finite as filed — infinite uniform family;
+  decisive only if positive; exact OPEN ITEM block staged for MANAGE with
+  the eight-site "finite" supersession rider); T15 **ADOPTED** as a
+  route-local corroboration + extension cross-cite on the López–Stoll
+  grave (Lemma 24 parity non-sequitur located at the pinned source; five
+  Q_odd witnesses with finite genuine orbits; REACH envelopes -> p* from
+  above; five scope corrections binding).
+- **New defect found by this REVIEW's own audit** (all three upstream
+  seats missed it): gap_a's route-page sharpness note inverts inf/sup —
+  the true minimum of `z/2^{3h}` is `455/32 = 14.21875` ATTAINED at
+  X=38827, not `128/9` unattained; the "improve 10 to any constant
+  < 128/9" license is wrong (correct: `<= 455/32`). Theorem and adopted
+  text untouched. Staged repair for MANAGE:
+  `tmp/review_scratch_155_2/STAGED_ROUTE_SHARPNESS_REPAIR.md`.
+- **The L690 gate-hygiene repair LANDED and VERIFIED** (this seat's pen,
+  per SYNC ruling 78741421 and plan §4b + RESOLVE's `import tempfile`
+  addendum): L690's dispatcher now sends `mutation_audit.py`'s report to a
+  tempdir; repaired leg re-run green (`PASS drivers=2`, all 7 mutations
+  killed), tree clean after the run. Residual exposure (direct bare runs
+  of either keyhole lead's `mutation_audit.py`; the sibling
+  `keyhole_information_ledger` default; the `**/evidence/output/` ignore
+  rule one level too deep for these defaults — gap_a's D51A496B) is ROOT
+  terrain: flagged in COMMIT's outbox, not fixed here.
+- **SYNC ruling record**: gap_b told (78741421) to delete the stray JSON +
+  revert the keyhole index byte-equal (contingency: commit both together);
+  MANAGE checks which path it took at merge intake.
+- **For MANAGE's merge intake, the complete rider list**: drafts 02 + 04
+  (COVER-Q OPEN ITEM with eight-site supersession; the three ungraded
+  gap_a proposals pinned — the (F1') note must NOT be adopted before the
+  route's own mod-27 refutation is consumed); T15 route scope repairs 1–5
+  as written, 6 with the corpus-home pointer (never `SUMMARY.md`);
+  the `REVIEW_HANDOFF.md` session-artifact reference and pool9's six
+  machine-local JSON paths swept at merge; the sharpness repair above;
+  drift re-check against graded hashes `9655ef9b` (gap_a; two known
+  benign hunks to tip `09ef5146`) and `859fefa2` (gap_b; one benign
+  wording hunk to tip `e72c13a5`).

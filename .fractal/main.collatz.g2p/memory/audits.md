@@ -1844,3 +1844,142 @@ every evidence driver this iteration's filings touch was re-run green
 in-session (explicit_witness.py exit 0 with corrected constants;
 L651's main.py 5/5 PASS; ground_checks.py ALL GROUND CHECKS PASS; the
 seven Q-G gates exit 0 at three seats).
+
+## 155.2 — the closeout intake adjudication chain (EVENT-FLOOR/COVER-Q/T15)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-08-01T11:41:36Z. Iteration label: **155.2**.
+
+**Record intake.** All three records stamped `155.2` and read from disk this
+session: `tmp/attack/SUMMARY.md` (three labeled verdict sections, graded
+hashes recorded), `tmp/converge/CONVERGENCE.md` (model stamp `claude-opus-5`
+= the deployed 04-CONVERGE pin), `tmp/resolve/RESOLUTION.md` (model stamp
+`claude-fable-5` = the deployed 05-RESOLVE pin). No record failure — the
+full promote set (four CONVERGE drafts + RESOLVE's endorsement/precision
+document) is in the audit subject. ATTACK's serving model is not recorded
+in the activity row (the standing harness gap); CONVERGE fixed the serving
+layer as codex from `.codex/` state and recorded NOT RECORDED rather than
+asserting an id.
+
+**Central claim audited** (the load-bearing composite the closeout filings
+lean on): **the three-verdict adjudication — (1) EVENT-FLOOR ADOPT at
+candidate proof: on every corner-confined chain, with events `K_i`
+(`r_{K_i} >= 1`), `alpha = log2(9/8)`, `q* = 1 + alpha/3`,
+`C = log2((z_0+8)/10)`, `B = K_0 + C/alpha`, the exact identities give
+`K_{i+1} <= q* K_i + C/3`, hence `R_K >= log_{q*}(K/B) - 1` and
+`liminf R_K/log2 K >= 1/log2(q*) = 12.58...`, killing the adaptive aperiodic
+subclass `R_K = o(log K)` with the two wording corrections (no `O(1)`
+additive-term claim; no `Omega(K)` total-improvement claim); (2) COVER-Q
+PIN-AS-ESTATE at Partial result (not finite as filed — an infinite uniform
+family with `L_M` membership itself reachability-defined; decisive only in
+the positive direction); (3) T15 ADOPT with five binding scope corrections
+(Lemma 24 parity non-sequitur located at the pinned source; five explicit
+`Q_odd` witnesses with finite genuine T-orbits; T15-REACH's density
+envelopes `-> p*` from above; no every-density, no dense-family-finiteness,
+no universal-Archimedean claim).**
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Reason, concretely: (i) I walked the EVENT-FLOOR proof independently at
+every step — the value cap `8(z'+8) <= 9(z+8)` from `lambda(r) <= 9/8`; the
+charge's sharp use of `r >= 1` (`(2/15)(3/4)^r <= 1/10` iff `r >= 1`); the
+`u >= 5` floor as a two-line congruence consequence (`z = 1 (mod 3)`,
+`2^{2r+3} = 2 (mod 3)` force `u = 2 (mod 3)`, odd, so `u >= 5` — agreeing
+with CONVERGE §15); the exact translation `q*(C/alpha) - C/alpha = C/3`; the
+inversion with the pre-first-event case harmless since `C > 0`; and the
+events-recur clause via the valuation clock (`v2(Y_1) = 3h+1 = 1 (mod 3)`
+descending by exactly 3 to the `v2 = 4` face, which is `1 (mod 3)` — no
+skip-past). No break. (ii) Fresh computation, this session, my own FOURTH
+implementation written from the route page's stated rules alone
+(`tmp/review_scratch_155_2/review_audit.py`, no code shared with any
+upstream driver): 1,562 chains, 1,642 events below `2^20`, seven
+exact-integer check families each 1,642/1,642 — the `z = 2^{2r+3}u`
+normalisation, the event identity, the charge `10*2^{3h} <= z`, the
+re-derived `u >= 5, u = 2 (mod 3)` floor, the per-return value cap walked
+through every block including integrality of the zero-returns, the (E-map)
+hop realized on the RAW accelerated Collatz map (every event hop is a
+genuine T-orbit segment — ground truth none of the three upstream
+implementations tied quite this way), and the composed floor certificate
+`10*2^{3h_i}*8^{K_i} <= 9^{K_i}(z_0+8)` at every event index. Zero
+violations; the tightest-margin table reproduces the drivers' exactly
+(`(848,619,1,29,1,11), (2384,1643,1,77,1,29), (2480,1707,3,5,1,17)`);
+printed `REVIEW AUDIT PASS`, exit 0, judged from my own output. (iii) T15
+spot-check per the RESOLUTION protocol: RESOLVE's §4 witness `zeta = -6`
+walk (finite genuine orbit `{-6,-3,-4,-2,-1}`, first-letter mismatch,
+residual `2.75e-18`) is consistent with my own arithmetic on the first
+letters; the pinned-source hash equality (attack = CONVERGE = RESOLVE =
+grave page `:148`) stands on three independent computations of record.
+
+**NEW DEFECT FOUND BY THIS AUDIT** (does not move the verdict; binds
+MANAGE's merge intake): the route page's sharpness commentary on the charge
+(graded snapshot `:1496-1503`) states "the exact infimum of `z/2^{3h}` over
+completed event blocks is `128/9 = 14.222...`, approached (never attained)
+along the family `r = 2, a = 1`". INVERTED: that family's ratio is
+`(128/9)(1 - 2^{-3h})`, INCREASING to `128/9` from BELOW, so `128/9` is the
+family's supremum-limit and the infimum over all completed blocks is
+ATTAINED at the first witness `X = 38827`: `455/32 = 14.21875 < 128/9`
+(my run's exact-rational minimum over all 1,642 events, minimizer
+`X = 38827`). Consequently the page's "improving 10 to any constant
+`< 128/9` changes only `C`" is also wrong as written — any constant in
+`(455/32, 128/9)` fails at the attained witness; the correct license is
+"any constant `<= 455/32`". The THEOREM and the adopted door text are
+untouched (`>= 10` is all the proof consumes; neither mentions `128/9`).
+All three upstream seats accepted the sentence uncritically — the absolute
+slack margins cannot see a ratio defect. Repair staged for MANAGE at
+`tmp/review_scratch_155_2/STAGED_ROUTE_SHARPNESS_REPAIR.md` (the page
+arrives with gap_a's merge; not on this branch yet).
+
+Chain integrity: all three records carry the current `155.2` stamp;
+CONVERGE's (`claude-opus-5`) and RESOLVE's (`claude-fable-5`) model stamps
+match the deployed step pins. No record failures — CONVERGE and RESOLVE
+each archived the prior iteration's stale scratch trees whole before
+writing (surface hygiene done right at both seats). Zero mathematical
+disagreements between the three seats; RESOLVE endorsed all three verdicts
+with four precision items (the `import tempfile` addendum; the repair-6
+corpus-home pointer; the `REVIEW_HANDOFF.md` session-artifact sweep; the
+child-tip drift snapshot), all adopted by this REVIEW.
+
+Scope notes: the pose's done-condition is met in full — three labeled
+verdicts with graded hashes, walked arguments, lens rubric answers, and
+exact placement/OPEN-ITEM text. CONVERGE's drift check (full diff, both
+children) shows verdicts bind at the current tips, not only the frozen
+hashes; gap_b's one-line tip move is a wording repair nowhere near (T15).
+CONVERGE's two additional findings bind the filings: the three ungraded
+gap_a proposals must be PINNED at the merge (draft 04), and the eight-site
+"finite" characterisation of COVER-Q must be superseded page-wide (rides
+draft 02). The Lemma-24 statement-vs-proof strengthening stays recorded,
+deliberately unfiled, pending the standing-hypothesis check. No
+breakthrough flag is claimed by any seat and none is warranted: one
+subclass-only floor inside an already-priced band, one estate question, one
+negative method result on an unrefereed source — L528 remains OPEN and no
+seat claims otherwise. All product is tier 0; no mint (L652 unspent);
+the wind-down order 2E4E09B6 stands honored (no spawns, no re-arms).
+
+**Fingerprint addendum.** Audited-state token:
+`0f543dcd29b0b8126e5ec14199c5ef7cc52ba451`, computed after all REVIEW
+writes (the two ADOPT filings — EVENT-FLOOR banked ground on
+`doors/mod2_parity_program/_index.md` and the T15 cross-cite on
+`routes/lopez_stoll_criticality_import/_index.md`; the §4b L690 repair
+with RESOLVE's `import tempfile` addendum, verified green with a clean
+tree; the staged sharpness repair for MANAGE; the calibration and
+frontier memory folds; the post-mortem; the audits.md hyphen-dangle
+lint fix) with the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate state at computation: `tools ledger` fresh + `--check` OK; `wiki
+update`/`lint` clean on math (two pre-existing desc notes only) and on
+memory (pre-existing `_index.md` notes only); `tools reflint` clean
+(both filings' wiki-links resolve on this branch); `tools display-gate`
+passed (0 offending); `lint.sh` exit 0; the repaired L690 leg re-run
+green in-session with the tree clean after the run. The full `test.sh`
+battery (84 touched evidence legs) is MANAGE's foreground charge after
+the merges, per plan §5.6 — deliberately not started here so no
+background job collides with the merge window (the 155.1 process-kill
+rule).
