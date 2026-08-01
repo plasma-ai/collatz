@@ -223,3 +223,157 @@ package bytes, the sanctioned live-ledger rows, and its endpoint-first verifier
 leg. **Verdict: refutation-failed.** This is the package's first survived
 independent cycle for lot 1, and no tier promotion is asserted by this vehicle.
 
+## Lot 2 — COROLLARY B and the `M=1` amortization witness
+
+### (a) Restatement
+
+**Named check 1 — whole statement.** For every all-one window covered by lot 1,
+the following four predicates are equivalent:
+\[
+F_{t,D}=0;\qquad R_{t+D}=R_t;\qquad 2^D\mid y_t+1;\qquad
+R_t\text{ itself tracks the next }D\text{ one-steps}.
+\]
+Consequently, if a fixed positive integer \(M\) realizes the entire infinite
+word and \(t>\lfloor\log_2M\rfloor\), then \(R_t=M\), and every all-one
+window starting at or after that \(t\) has zero packet. The concrete positive
+integer \(M=1\) has parity word \((10)^\infty\); at every even \(t\ge2\) its
+depth-one alignment class recurs while \(F_{t,1}=0\). Thus recurring alignment
+classes do not imply recurring new seed 1-digits, and multiplying the nominal
+window indices treats nested cylinders falsely as independent.
+
+The statement is deliberately an amortization obstruction, not a wall. The
+`M=1` word has bounded checkpoint depth and is not H1. The pinned conditional
+is only this: if some positive-integer orbit had pd-anchor depths
+\(L_i\to\infty\), then
+\(v_2(T^{t_i}(M)+1)\ge L_i\) would imply
+\(T^{t_i}(M)\ge2^{L_i}-1\to\infty\), so that integer orbit would be divergent.
+Nonexistence of such an H1 integer witness is precisely open ground; it is not
+assumed or proved. The pinned rung is **Candidate proof**, and the stated
+conclusion is “insufficient input,” never “digit forcing is impossible.”
+
+### (b) Checklist verdicts
+
+1. **Almost all upgraded to all — clear.** The equivalence is pointwise and the
+   finite-seed conclusion is for every late window of the stated realizer.
+2. **Induction presupposing termination — not applicable.** No induction or
+   termination claim appears.
+3. **Probabilistic/averaging heuristic as proof — clear.** No probability is
+   used.
+4. **Circular Collatz-equivalent premise — clear after attack.** The H1 clause
+   proves only `integer H1 witness => divergent`; it does not assume L527 or
+   convert the open nonexistence assertion into a premise.
+5. **Exceptional set dropped — not applicable.** No density conclusion occurs.
+6. **2-adic conjugacy misuse — clear.** The positive integer \(M\) is assumed
+   explicitly in the finite-seed clause; no arbitrary 2-adic word is declared
+   integer-realized.
+7. **Finite verification overreach — clear.** The author seed sweep and my
+   \(2^k\) sweep are evidence only; the universal late-support sentence follows
+   from \(M<2^t\) and cylinder uniqueness.
+8. **Relaxed/averaged convergence substituted — not applicable.** The orbit is
+   the actual shortcut orbit.
+9. **Model-class transport instead of entailment — not applicable.**
+10. **Finite instances asserted uniform — clear.** The all-\(M\) result is
+    algebraic; no constant is inferred from `M<=128` or `k<=512`.
+11. **Consequence sentences — clear after attack.** “Every later packet zero,”
+    “indices cannot be multiplied,” and “not a wall” were each attacked. The
+    conditional H1 fence prevents the stronger false reading.
+12. **Sequence inventory bounds — clear.** The witness inventory is exactly
+    even starts \(t\ge2\); the H1 sentence explicitly ranges over pd-anchor
+    depths tending to infinity.
+13. **Reproducibility notes — clear for this lot.** The author runs reproduced
+    23,510 late windows with zero nonzero packets, 128 `M=1` windows, and the
+    second engine's 198 even starts, all without failure.
+14. **Verdict words — clear.** The full verdict appears below.
+15. **Certified brackets — not applicable.**
+16. **Harness with no failing input — clear.** The verifier leg names
+    `--perturb-representative`; it produced 36 zero-equivalence failures and
+    terminated unsuccessfully.
+
+### (c) Weakest steps re-derived
+
+**Named check 2 — weakest-step derivation.** By definition
+\(R_{t+D}=R_t+2^tF\) with \(0\le F<2^D\), so equality of the two
+representatives is equivalent to \(F=0\). Lot 1 gives
+\(3^{O_t}F\equiv-(y_t+1)\pmod {2^D}\); because \(3^{O_t}\) is a unit modulo
+\(2^D\), \(F=0\) is equivalent to \(2^D\mid y_t+1\). Finally the length-
+\(t+D\) cylinder has one residue and \(R_t\) already lies in the length-
+\(t\) cylinder, so \(R_t\) tracks the additional \(D\) bits exactly when it
+equals \(R_{t+D}\). This includes \(D=1\) and \(t=0\).
+
+If \(M\) realizes the infinite word and \(t>\lfloor\log_2M\rfloor\), then
+\(0\le M<2^t\) and \(M\equiv R_t\pmod {2^t}\); least nonnegative uniqueness
+forces \(R_t=M\). The same holds at \(t+D\), so every later packet vanishes.
+For \(M=1\), direct iteration is \(1\mapsto2\mapsto1\); hence its pre-step
+parities are exactly `10`, the even starts have \(y_t=1\), and
+\(2\mid y_t+1\).
+
+For the H1 fence, the run law supplies
+\(2^{L_i}\mid T^{t_i}(M)+1\). Positivity gives the exact lower bound
+\(T^{t_i}(M)\ge2^{L_i}-1\). Therefore depths tending to infinity force orbit
+values tending to infinity along those anchors. No converse and no
+nonexistence assertion was used.
+
+### (d) Strongest attack
+
+**Named check 3 — exhibited attack.** The author sweep stops at seed 128. I
+used the unbounded symbolic family \(M=2^k\): after \(k\) actual even steps it
+enters the exact `1,2` cycle, and for every later odd start \(t>k\),
+\(M<2^t\) makes \(M\) the least representative at both ends. The executable
+leg tested 513 members through \(k=512\), but the displayed derivation is for
+arbitrary \(k\). Its route is direct integer dynamics and support, not either
+author's carry/residue engine. Exact rerun:
+
+```sh
+.fractal/main.collatz.verify_df_bridge2/tmp/venv/bin/python \
+  .fractal/main.collatz.verify_df_bridge2/harness/lot2/reproduce.py \
+  --kmax 512 --cycle-windows 64
+```
+
+Printed output:
+
+```text
+POWER_OF_TWO_SEEDS=513 MAX_EXPONENT=512
+LATE_WINDOWS=32832 ZERO_EQUIVALENCE_BAD=0
+TRACKING_BAD=0 SUPPORT_BAD=0
+DEPTH_ONE_BAD=0
+M1_ANCHORS=1024 M1_BAD=0
+NOMINAL_INDEPENDENT_INDEX_PRODUCT=2^1024
+NOMINAL_PRODUCT_EXACT=179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216
+ACTUAL_NESTED_POINTS=1
+TOTAL_BAD=0
+FAIL_INPUT=--perturb-representative
+```
+
+The family strengthens rather than breaks the amortization exhibit. Its
+bounded mutation printed `ZERO_EQUIVALENCE_BAD=36 TOTAL_BAD=36` and status 1.
+
+**Named check 4 — frozen evidence reruns.** The exact frozen primary driver
+printed 15 checks and zero failures; its late-support row was
+`late_runs=23510, late_nonzero=0`, and its `M=1` row was
+`windows=128, zero_lifts=128, largest_start=256`. The frozen second driver
+printed `even_t_checked=198, nu=1` and zero Corollary-B failures inside its
+32-check, zero-failure run. Generated JSON from both drivers matched their
+pinned reports. The primary driver's sign/carry/shift mutation checks fired
+9/9 each.
+
+**Named check 6 — cross-lot scalar guard.** Lot 2 uses no deficit scalar. Its
+only valuation is \(v_2(y_t+1)\), so neither \(\delta\) nor
+\(\widehat\delta\) can be silently substituted.
+
+### (e) Dependency check
+
+**Named check 5 — live ledger and batch order.** Lot 2 consumes lot 1's exact
+dictionary, already closed `refutation-failed` above, so the backward
+batch-internal citation is lawful. L260 contributes only its live tier-2 map
+convention. The cylinder definitions also occur in live tier-0 L601, but they
+are quoted definitional material and are well-defined and re-derived without
+L601's unverified TIF* equivalence. L527 is the open refutation/identification
+target: the conditional says what an H1 integer witness would be, without
+assuming L527. No other external premise carries the proof.
+
+### Independence
+
+The shared Independence section applies unchanged. This lot used the frozen
+page and drivers, the passed lot-1 dictionary, the sanctioned ledger read, and
+its direct-integer leg. **Verdict: refutation-failed.** This is the package's
+first survived independent cycle for lot 2; this vehicle makes no tier claim.

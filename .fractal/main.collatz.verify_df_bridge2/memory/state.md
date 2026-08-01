@@ -15,10 +15,11 @@ all package reads come from `git archive` of that pin. The parent branch may
 move without moving this branch's merge-base; the merge-base itself remains the
 frozen commit.
 
-Lot 1 (THEOREM A) is closed `refutation-failed`. Its independent endpoint-first
-leg is `harness/lot1/reproduce.py`, and `REPORT.md` carries the full contract.
-Lots 2 and 3 are mathematically attacked and their legs exist, but their report
-sections are the current open work. Lots 4--6 remain for the following pass.
+Lots 1 (THEOREM A) and 2 (COROLLARY B plus the M=1 witness) are closed
+`refutation-failed`. Their independent legs are `harness/lot1/reproduce.py` and
+`harness/lot2/reproduce.py`, and `REPORT.md` carries both full contracts. Lot 3
+is mathematically attacked and its leg exists, but its report section is the
+current open work. Lots 4--6 remain for the following pass.
 
 The exact scalar line parked for the cross-lot check is
 `δ̂(t,L) = ⌊O_t log₂3⌋ − t − L , δ(t,L) = ⌊log₂Λ_t⌋ − t − L ≥ δ̂(t,L)`.
