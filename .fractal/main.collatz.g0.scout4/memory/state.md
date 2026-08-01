@@ -5,7 +5,7 @@ desc: |
   PREPARE reads the standing rules as its FIRST act every iteration;
   telemetry here is what the next PLAN prices from.
 created: 2026-08-01T01:50:00Z
-updated: 2026-08-01T01:50:00Z
+updated: 2026-08-01T02:10:00Z
 ---
 
 # state
@@ -39,14 +39,41 @@ updated: 2026-08-01T01:50:00Z
   $15 + overshoot), REVIEW ~$20, SYNC+PLAN ~$7 — iteration ~$140-145
   against the $150 cap. Width 7 does NOT leave comfortable margin;
   width 5-6 (~$105-120) is the sustainable shape at the current cap.
+- Registry-recorded first-iteration step costs (the tranche-check
+  surface, whole — no NULL rows): PREPARE 1.91, SYNC 0.99, PLAN 4.18,
+  SURVEY 100.90 failed + 7.32 rerun, EXPERIMENT 9.45, REVIEW 11.50,
+  COMMIT 9.88 = $146.13.
 - The $9.5/agent prior from node_authoring is stale for opus at max
   effort on literature angles: use ~$13/agent.
 - Detached EXPERIMENT honored its trimmed cap; its step contract puts
   artifacts under `tmp/experiment/` (plan sentence naming
   `tmp/survey/experiment/` was overridden — use `tmp/experiment/` in
   future plans).
+- SURVEY orphan mode (recorded twice now): a fan-out dies with ZERO
+  reports if the launching session's process exits mid-flight (deep
+  agents write reports only at the end) — the burn is a total loss
+  (~$26 observed). Failure law: relaunch FRESH via the persisted
+  scriptPath; resumeFromRunId is banned. Guard: nothing interactive
+  mid-fan-out; hold the seat to completion inside one turn.
+- Seat-holding at long context re-bills heavily: ~$6-9 per poll call
+  regardless of interval (cache misses dominate). Budget ~$20-30 of
+  seat-holding per fan-out at PLAN time; use maximum-length (10-min)
+  quiet polls, minimal output, no mid-wait reads.
+- Width-5 relaunch measured: 32.4 min wall, 1.16M subagent tokens,
+  5/5 completed, reports 39-49KB each. Meta rows record model=opus but
+  NOT effort — pin verification reads model from meta, effort only from
+  the persisted script (surface gap to note in manifests).
 
 ## Current working state
+
+- FILING DEBT + SCRATCH GUARD: the map candidate
+  universal_ruler_displacement_path (ledger row) has its full numbered
+  map text ONLY in tmp/survey/05_second_map_assembly.md section 3
+  Assembly I — do NOT reset tmp/survey/ before that filing is discharged
+  to the L526 ladder; corpus filings for this survey's rows were
+  deferred on budget exhaustion (EXPERIMENT stood down, REVIEW ran on
+  the tail) — not-probed rows are legally ledger-only, the map filing is
+  the one named debt.
 
 - First survey (displacement layer + MCLD feeder + L645 port + N1
   novelty) is fully graded into `memory/leads.md`: 1 worth-a-node
@@ -63,6 +90,15 @@ updated: 2026-08-01T01:50:00Z
   mcld_start_moment_stratification row and filing) — any next MCLD-side
   survey question should pose the QUENCHED/stratified object, never the
   plain moment.
-- Budget: ~$163 of the $300 tranche remaining after this iteration
-  (incl. $30 reserve) — one more full iteration at width 5-6 fits;
-  re-arm is the parent's MANAGE decision.
+- Parent-state watch-items: L683 stands at tier 2 (kernel triple;
+  divergence-side, decides nothing on L526 — quote tier 2 read live if
+  any lead ever touches FLOOR); r3_pushforward has two corner_window
+  leads on its unmerged branch (carry_spectrum_gap_instrument,
+  g_deviation_jump_filtration) — collision-check any FLP/displacement
+  filing against those slugs when they merge; verify_pool10's ANCHOR
+  verdict still pending (rule 5 stands).
+- Budget: ~$152.6 of the $300 tranche remaining (incl. $30 reserve →
+  ~$122.6 usable); last full iteration recorded $146.13 at width 7 with
+  a failed+rerun SURVEY. ONE more full iteration fits at width 5 only
+  (projected ~$115–120); after it the tranche is exhausted to reserve —
+  COMMIT radios the parent for re-arm/retirement (its MANAGE call).

@@ -513,6 +513,236 @@ Filed corpus entries live under
 - grade: worth a note (status row so the hunt's state is on the record).
 - consumed:
 
+## Rows — two-flank payers survey (wf_ff74c9ca-a6d; reports tmp/survey/01..05, weave LEADS.md; EXPERIMENT STOOD DOWN per plan kill-switch, tmp/experiment/SUMMARY.md; first launch wf_698c60f9 orphaned by process exit with zero reports, ~$26 lost, relaunched fresh same-step per failure law — infrastructure record, no ledger debt)
+
+### survivor_qsd_diffusive_repose [02 Leads 1+2+4, Leads 3+5 support; DELIVERS mcld_start_moment_stratification's licensed refine — cites that row]
+- idea: survivor conditioning IS quasi-stationarity, and the tilt CENTERS the
+  log-multiplier at exactly zero (the cycle equation is the centering
+  identity, verified to 8.9e-23) — so the conditioned mod-p walk sits in
+  Hildebrand's diffusive Theta((log p)^2) class and the recorded
+  "spectral gap uniform in p" demand is FALSE-SHAPED and UNNECESSARY
+  (Renyi-2 ceiling 1.118 bits/odd-step: no gap carries the door's bits).
+  The flank's true open lemma re-poses as statement (R): cone-tilted
+  equidistribution P_cone(p | N(U)) <= C/p on middle-lag blocks (between
+  the N1/N2 deterministic fence ~0.63 log2 p ones and the diffusive
+  horizon (log2 p)^2), uniform outside an UNCONDITIONALLY Mertens-thin
+  set E_delta (Baker-free divisor-count lemma), with the 1/p null a
+  THEOREM-shape of the QSD skew-product pose (probe: p(1-lambda_1) = 1.00
+  at 14/14 primes; P5's lag-1 zeros predicted = large-ord_p(2)
+  adjacent-collision channel) and the bridge/local-limit pinning making
+  per-block statements provable against tilted i.i.d. (factor
+  1 + O(10^-17) at middle-lag scales vs K ~ 2.06e20).
+- grade: **worth a node**. Posed sub-problem: prove (R) + the
+  centered-multiplier block-Doeblin lemma powering the
+  Champagnat-Villemonais (A1)/(A2) import (uniform QSD convergence at
+  horizon C(log p)^2, all p outside E_delta) — landing delivers the
+  stratified start-side law P_x(log2 L_r <= yr) <= 2^(-g(y)r) modulo the
+  smooth-moduli multiplicity input (03's hole) and the divisor-sum
+  assembly (04). First act = the report's closing triple probe, all
+  exact with stated decision criteria: (a) tilted-vs-untilted mixing
+  scaling (log p)^2 vs log p at p ~ 1e3..1e5; (b) exact-rational
+  sub-Markov eigendata at P5's 12 primes vs the theta_p formula +
+  ord-anatomy of lag-1 zeros; (c) tilted-word enumeration of
+  p*P_cone(p|N(U_n)) across the middle window at p <= 200 with planted
+  control p = 127 where (R) must VISIBLY fail. Caveat inline: the
+  in-session probe was float sanity-only (numpy; kernel verified against
+  ord-folding + row sums + theta table); the exact version is the node's
+  first act. Citations agent-verified: CV PTRF 164 (2016), CV EJP 28
+  (2023), Eberhard-Varju PTRF 179 (2021); block-Doeblin has NO published
+  citation covering random unbounded multipliers — proved not cited
+  (named bridge obligation).
+- lens: sign-site = N(U), the image of -1 (hole at x = -1 verbatim); twin:
+  algebra symmetric at x-1 — pricing layer, licensed (the assembly
+  consumes T; no exclusion claimed by this flank alone). Conditionality:
+  none (does not ride the universal ladder).
+- evidence: report 02 sections 7-8 read from disk this step (decisive
+  numbers quoted above); probe script recorded in report appendix.
+- consumed:
+
+### finite_depth_flp_two_walk_assembly [01 Lead 1; refines flp_forbidden_carry_pattern — cites that row, which stays live]
+- idea: the FLP disjointness machine splits in two; the CLOSER leg is
+  claimed paid unconditionally (pure-3-power denominators forbid ANY
+  eventual period of the base-3/2 carry stream — 3^P - 2^P never
+  divisible by 3, elementary-exact; state budget 2^66.5 with A^c passing
+  at c ~ 0.95), leaving the ANCHORED FORCING leg as the sole open gap —
+  measured directly by the sharpened probe design: Nerode-index growth
+  PLUS Marsault-Sakarovitch BFS-signature periodicity PLUS out-degree
+  profile at A <= 18 (prediction: Nerode-wild but signature-tame). Gated
+  by the Eliahou-Verger-Gaugry 2025 PUBLISHED Collatz/base-3/2 dictionary
+  (odd T-step = append digit 1 in base 3/2).
+- grade: worth a note, not-probed (EXPERIMENT stood down — P-1 defers to
+  re-arm carrying this sharpened design; TOP probe candidate standing).
+- lens: sign-site = the alphabet itself (the +1 makes the odd step
+  append digit 1; the twin needs forbidden digit -1) — the sharpest twin
+  answer this genus has produced. Conditionality: rides the tier-0
+  universal-ladder lemma (pool10 ANCHOR audit pending) for universality;
+  the closer leg's algebra does not.
+- evidence: report 01 sections 4-5, 7 (receipt quoted; titles/structure
+  verified from disk).
+- consumed:
+
+### flp_support_leads_fold [01 Leads 2-5; not probed]
+- ladder_signature_periodicity_import (Marsault-Sakarovitch signature
+  calculus on a Nerode-wild language); evg_append_dictionary_port (the
+  2025 published dictionary as coordinate system — citation to verify at
+  probe time); anchored_forbidden_prefix_design_law (the
+  Morgenbesser-Steiner-Thuswaldner pattern-equidistribution
+  anti-theorem plus Marsault
+  walls = design constraints the forbidden factor must satisfy);
+  pascal_adic_value_order_identification (adic/Bratteli-Vershik home for
+  the wild branch). All worth a note, not-probed; all fold naturally into
+  the two-walk assembly row above if the probe goes tame-side.
+- lens: inherit the assembly row's. Report 01 section 4.
+- consumed:
+
+### sadic_three_gap_optin_recheck [01 Lead 6; datum on a dead row]
+- the dead three_gap_rotation_port row's opt-in (a published S-adic
+  three-gap/Slater theorem for expanding alphabets) re-checked against
+  2026 literature by agent 01: UNMET. The dead row stands dead.
+- grade: worth a note (opt-in-check record; prevents a third re-check).
+- consumed:
+
+### smooth_fibre_law_and_cascade [03 Leads 1+2; agent's own exact in-session DP battery]
+- idea: (a) smooth_column_fibre_law — exact DP (state = residue x
+  ones-used) computes full fibre vectors; measured contraction 0.42-0.48
+  bits/position UNIFORM across prime, smooth, Mersenne-collapsed, and
+  prime-power moduli; signed targets Poisson-null at BOTH signs (no
+  omission repair available there); the recorded beyond-bar omission
+  exhibit (8,5,13) decodes as a divisor-of-Delta artifact (door-prose
+  datum — parent's pen, radioed in digest). (b)
+  component_budget_escape_cascade (Graham-Ringrose grammar) — allocate
+  the in-tree (4/3)-orbit escape per CRT component (Sum 32*b_i^2 <= s),
+  extending the two-sided fibre law ~3e7-fold in modulus bits exactly on
+  the annealed-floor stratum; named toy verification: cascade identity at
+  L = 341*127.
+- grade: worth a note (strong recorded evidence, probes not independently
+  re-run — EXPERIMENT stood down). refine: re-run the DP battery on
+  REALIZED conductor data; toy-verify the cascade identity.
+- lens (agent's own, read from report): two-sided density law, sign-blind
+  BY DESIGN as a reduction (allowed mode — pricing, not exclusion);
+  sign-site downstream via the realized modulus and signed target.
+  Conditionality: none.
+- evidence: report 03 sections 3, 5 (Leads 1-2 text read from disk).
+- consumed:
+
+### conductor_flank_repointing_convergence [03 Lead 5 + 05 Lead 2 + 02 re-pose; CONVERGENCE of three blind agents]
+- idea: the stratified program's live point RE-POINTS — the completion
+  side's payable deliverable is the two-sided constant (cascade +
+  k-section bridge), while the program's life moves to the
+  survivor-conditioned START side; independently, 05's conductor_depth_dial
+  negative shows the depth dial's dense end IS charted MCLD and its
+  sparse end is diagonal-walled (the eighth amendment is
+  modulus-independent), leaving 03's above-bar omission hole as the whole
+  conductor-flank prize; 02's re-pose names what that start side must
+  prove. Three blind agents moved the same point the same way —
+  convergence signal recorded, not a verdict.
+- grade: worth a note (decision datum for the parent's door program).
+- consumed:
+
+### smooth_support_leads_fold [03 Leads 3+4+6; not probed]
+- tL_stratified_monomial_floor (Mann-with-size + covering-radius
+  two-sidedness); dispersion_over_moving_conductor_family (the right
+  aggregate for N7(v)'s bilinear assembly); smooth_energy_void
+  (reformulation quarry: the quotable void — multiplicative energy of
+  {2^a 3^b} mod smooth L — with its exact boundary stated). All worth a
+  note, not-probed. Report 03 section 5.
+- consumed:
+
+### lte_sublattice_depth_chain [04 Lead 2; agent-computed]
+- idea: LTE/p-adic-log sublattice depth chain pays the PRIME-POWER layer
+  outright on two-term collision strata at a computed 0.326
+  bits/crossing — inside the door's 1.5-1.9 bits/crossing margin.
+  Testable by a minutes-scale integer-exact extension of chain_probe.py
+  at the three filed cells (5,8)/(7,12)/(12,20).
+- grade: worth a note, not-probed (the named probe never ran — stand-down);
+  top-three probe candidate at re-arm alongside P-1 and 02's triple.
+- lens: sign-site = conductor source (inherits the chain reduction row's);
+  twin verified on the inhabited (7,11) cycle per the parent row.
+- evidence: report 04 sections 2.3, 4 (receipt + structure from disk).
+- consumed:
+
+### padic_lfl_priced_out [04 Lead 3; REGRADES adjacent_crossing_padic_lfl and the LFL half of thin_block_recycling_caps — new entry citing both, per the additive rule]
+- verdict: **dead as posed** — Bugeaud-Laurent two-log's hypothesis
+  log A_i >= log p loses to N2's size cap by 3-10 orders EVERYWHERE on
+  the stratum (agent-verified in-report); the p-adic-LFL import cannot
+  fire on the thin-block/adjacent stratum. The Bang-Zsygmondy/Stewart
+  half of thin_block_recycling_caps SURVIVES (04 Lead 4: ord-lattice
+  completeness, unconditional structure) — that row stays live on its
+  surviving half.
+- opt-in: a p-adic two-log bound free of the log A_i >= log p hypothesis.
+- consumed:
+
+### joint_prime_assembly_fold [04 Leads 1+4+5+6+7]
+- assembled stratified MCLD moment bound stated with three paid layers
+  (Lead 1, the deliverable frame); adjacent-stratum ord-lattice
+  completeness (Lead 4); beta-sieve cross-prime decoupler with the N1
+  short-range zero as its own free carrier (Lead 5); Mertens-thin
+  exceptional primes by elementary 2-3 covolume counting, Baker-free
+  (Lead 6 — CONVERGES with 02's E_delta ingredient, independently
+  derived); mid-support honest residual under the hard-bounds constraint
+  (Lead 7 — DISCHARGES prime_support_union_bound's refine; cites that
+  row). All worth a note; Leads 5-6 not-probed; Lead 7 is the delivered
+  re-derivation the old row asked for.
+- lens: sign-site = conductor source (N(U)); assembly claims pricing at
+  both signs (licensed reduction mode).
+- evidence: report 04 sections 2.5-2.10, 4 (titles/receipt from disk).
+- consumed:
+
+### universal_ruler_displacement_path [05 Assembly I; THE map candidate — the hunt's standing prize]
+- idea: a genuinely-distinct second end-to-end map: pinning stack ->
+  universal ladder (CONDITIONAL on the tier-0 universal-ladder lemma,
+  WITH a stated fallback) -> FLP disjointness gap with the depth pincer
+  as its bar — fence-legal by name per the agent's own adversarial pass
+  (the only one of five assemblies to survive it; the other four are
+  recorded negatives, see fold row below). Distinctness from
+  corner_integrality_path argued in-report (different closing mechanism:
+  displacement/language disjointness, not integrality residue/floor).
+- grade: worth a note as map-lead — not-probed and double-conditional
+  (universal-ladder audit pending at pool10 ANCHOR; anchored-forcing leg
+  awaits the P-1 probe). refine: the FLP probe decides the forcing leg;
+  the ANCHOR verdict decides the conditionality; EITHER landing upgrades
+  this row to the ladder filing in full map grammar. FILING DEBT (named):
+  the full numbered map text lives in report 05 section 3 Assembly I —
+  tmp provenance; ladder filing deferred on budget exhaustion this
+  iteration; the scratch-preservation guard in memory/state.md bars any
+  tmp/survey reset before this filing is discharged.
+- lens: inherits the FLP assembly row's sign-site (the alphabet itself);
+  the map's conductor links carry N(U). Conditionality: as stated.
+- consumed:
+
+### map_assembly_negatives_fold [05 Leads 2-5; recorded so nobody re-walks them]
+- conductor_depth_dial (negative theorem + concentration corollary: dense
+  end IS charted MCLD; sparse end diagonal-walled — eighth amendment is
+  modulus-independent); survivor_conditioning_identity (Assembly III
+  re-derives the chart — dedupe record); structure_purchase_price_fence
+  (Assembly IV price-dominated — a pricing rule for future assemblies);
+  full_period_degeneracy_note (Assembly V: moving-cofactor full-period
+  degeneracy closes that flank). All worth a note (negative records).
+  Report 05 sections 3, 6.
+- consumed:
+
+### CUT-AT-PLAN rows — two-flank payers survey (plan's recorded reasons, entered per the manifest rule)
+- l645_reread_angle: cut — chartered charge discharged in the prior
+  survey; no new L645 surface in the merge (divergence-side wave only).
+- ostrowski_counting_only_angle: cut — the cylinder floor rules out
+  alpha-only closes exactly (base >= 1/8 vs theta < 1/46); counting
+  re-aims only WITH the conductor layer (carried by angles 03/04).
+- n1_novelty_repass: cut — discharged (n1_novelty_verdict row).
+- tape_coordinate_angle: cut — L684 adjudicated a re-encoding; routes
+  index bars tape-side entries absent new content.
+- dead_row_reposes: cut — opt-ins unmet (three-gap re-check landed
+  anyway via 01, see sadic_three_gap_optin_recheck: still unmet).
+
+### experiment_standdown_record
+- the plan's kill-switch tripped at SURVEY end (remaining minus reserve
+  < $35 after the orphaned-launch loss): EXPERIMENT stood down, zero
+  probes run (tmp/experiment/SUMMARY.md). Deferred probe queue for
+  re-arm, in order: P-1 the sharpened FLP automaton triple (Nerode +
+  signature + out-degree, A <= 18); 02's exact triple probe; 04's
+  chain_probe.py extension; 03's realized-data DP battery + cascade toy;
+  P-2 below_cap_saturation_check (standing).
+- consumed:
+
 ### CUT-AT-PLAN rows (dead at plan time, plan's recorded reasons)
 - baker_sharpening: dead — L5 tier 1 (no family of true Archimedean
   lower bounds closes cells uniformly; angle consumes no
