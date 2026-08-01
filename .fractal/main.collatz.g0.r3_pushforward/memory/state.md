@@ -46,7 +46,9 @@ updated: 2026-07-31T20:35:00Z
   in both directions (an escape must consume character additivity in the
   literal base 3 at the literal Δ, coupled at the sign site).
 - The audit ledger (`audits.md`) carries the SURVIVED verdict for that
-  central claim, with the independent fourth-code-path basis.
+  central claim, with the independent fourth-code-path basis; its latest
+  entry is the census REFUTED-and-corrected verdict (see the audit
+  lesson below).
 - TWO MORE LEADS FILED under the corner_window door, both tier-0,
   audit-ledger verdict SURVIVED on the composed central claim:
   - `carry_spectrum_gap_instrument` (F1–F4): the exact G presentation
@@ -74,17 +76,54 @@ updated: 2026-07-31T20:35:00Z
     ENTIRE two-level stratum is corner-window closure-free (margin
     ~1.7e19), making the single-run S-unit row G^a = 1 + G^b demand-moot.
     New two-sided modulus size: 2^(A−74) < Δ < 2^(A−73).
-- THE RE-PRICED FRONTIER (next pose's ground): the superlevel-run
-  congruence Σ_j 2^(j−1)·Σ_i (G^(b_ji) − G^(a_ji)) ≡ −1 mod Δ RESTRICTED
-  to the mass corridor — profiles with ≤ 6 elevated sites at levels ≤ 2
-  riding a valley of depth ≥ 65, total mass in (2 − 1e-22, 6.136), the
-  valley's own run structure mass-capped. Candidate machinery for the
-  bounded-term vanishing sums: the Mann / Conway-Jones /
-  Dvornicich-Zannier skeleton already recorded on the
-  small_order_strata_sieve route. Completion Requirement 1 is NOT met
-  (the F4 class is narrower than the requirement's branch-(ii)
-  oriented-comparison class; no seat claims branch (i)); the thread
-  continues from the corridor.
+- THE LEAD NOW CARRIES RUNGS 9–13 (all tier-0 candidate proofs, filed):
+  rung 9 crown normal form (σ-walk unified admissibility, exit shape,
+  deep-arc mass ≥ 11/8 − 2^-75 via the arc-start ≥ β repair, six level
+  signatures, R⊔(α+T) positions, exact load screen); rung 10 the
+  unit-gap telescope wall (an explicit corridor family with n+2 collected
+  monomials for every n ≤ 6.85e19 on one fixed crown — no universal
+  bounded-term telescope; the oriented (x+1)Δ identity carries the sign);
+  rung 11 the arc floor Φ = 1.42913…, the unweighted corridor floor is
+  INERT at the corner (admissibility alone forces M ≥ 2Φ = 2.858), the
+  E=4 six-crown census by position pinning; rung 12 THE EXACT WEIGHTED
+  COORDINATE M_w = Σ 2^(d_m)·2^((m−β)/K) with ceiling 3X*/t0 = 4.6018 —
+  E ≤ 3, and the corrected census: exactly FOUR crowns survive ({β}@0
+  floor 3.0; {0,β}@(0,0) 3.75; the TWO-RUN {β,2β−α}@(0,0) at exactly-ish
+  13/3 = 4.333 with one valley site at 2β; {0,β}@(1,0) 4.5), so every
+  corner-window closure satisfies 27·(valley sum) + C ≡ 0 mod Δ,
+  C ∈ {36, 63, 68, 90}; rung 13 the arc-ladder normal form (both
+  completion halves graded by one jump ladder per arc; budgeted
+  subset-sum over the (2/3)-orbit; first-jump horizons 1/3/8 for the
+  single-run crowns; the sub-T sliver forces crown {β} and jump depth
+  ≥ 238; x-localizations 53.2%/16.8%/6.35%; two OPEN vertex S-unit rows
+  Δ | 3^K − 2^K (shared by two crowns, a live demand instance) and
+  Δ | 5·3^(K−1) − 2^(K+1)).
+- THE AUDIT LESSON THAT CORRECTED THE CENSUS (never re-buy): a
+  400-site-truncated arc floor (WAF) is NOT a floor for a SHORT arc —
+  pricing every arc of a multi-run crown at WAF hides two-run crowns
+  with a one-site gap. The chain's three-crown census fell exactly
+  there (audits.md: REFUTED, corrected in-pass to four crowns; both
+  engines carry the discriminating controls). Short arcs must be priced
+  exactly, per configuration, in both orientations.
+- THE RE-PRICED FRONTIER (next pose's ground): (1) the budgeted
+  subset-sum congruence 3C' + 8(1−r^L) + 8Σδ_k(r^(j_k)−r^L) ≡ 0 mod Δ
+  on the three single-run crowns, with the Archimedean budget and
+  horizons as hard constraints — modulus-specific treatment is open,
+  only universal endpoint telescopes are walled; (2) the fourth crown's
+  arc-ladder form, horizons, and vertex row (named open work — it
+  carries TWO ladders); (3) the two vertex rows as two-term S-unit
+  demands in <2,3> mod Δ. Mass-side facts: emptiness by mass alone is
+  impossible (the corridor floor is attained by the baseline word, a
+  live demand instance); the (1,0) crown dies iff X* falls 2.21% (the
+  arc-floor route to it is closed); the fourth crown's ladder budget is
+  0.2684. Word-side valuation probe recorded non-excluding (v_2(x) =
+  d_β, v_3(ρ) = 0) — do not re-buy. Mann/Conway-Jones/Dvornicich-Zannier
+  skeleton still the recorded published repair shelf on the sieve route.
+  Completion Requirement 1 is NOT met (no branch-(i) corner-scale
+  coupling claimed by any seat — the four-constant congruence is an
+  exact oriented statement but its valley side is unresolved; rung 10's
+  wall is narrower than branch-(ii) strength); the thread continues from
+  the budgeted ladder.
 - Named risks that killed this thread's hoped instrument, never to re-buy:
   the common-G shift (mismatch certificate), orbit sums / covariance
   identities (universal reindexing), the carry bit-recursions and the 2-3

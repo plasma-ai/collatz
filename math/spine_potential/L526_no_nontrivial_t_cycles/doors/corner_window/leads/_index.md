@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T22:44:18Z
+updated: 2026-08-01T01:37:39Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads
@@ -94,7 +94,18 @@ corner-window closure's deviation mass sum_m 2^(d_m) into the
 corridor (2 - 1e-22, 6.136): at most 6 sites at or above the standard word,
 max deviation 2, a forced valley of depth >= 65, and the whole
 two-level layer (including the open S-unit row) is corner-window
-closure-free. Tier 0, author-recorded.
+closure-free. Above the corridor the crown collapses: rung 9's normal
+form and deep-arc bound give six level signatures; rung 12's exact
+weighted coordinate M_w = sum 2^(d_m) 2^((m-beta)/K) (the term identity
+with nothing thrown away; corridor ceiling 3X*/t0 = 4.6018) forces
+E <= 3 and exactly FOUR surviving crowns -- {beta}, {0,beta} at (0,0),
+the two-run {beta, 2beta-alpha} at (0,0), {0,beta} at (1,0) -- so every
+corner-window closure satisfies 27(valley sum) + C = 0 mod Delta with
+C in {36, 63, 68, 90}. Rung 13 grades both completion halves of the
+single-run crowns by one jump ladder (budgeted subset-sum over the
+(2/3)-orbit; first-jump horizons 1/3/8; two open two-term S-unit vertex
+rows). Rung 10 walls universal unit-gap telescopes (no bounded-term
+reduction of the valley below 6.8e19 terms). Tier 0, author-recorded.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder/]]: Walled lead: the oriented push-forward comparison at the full
 modulus, attacked through the dilation ladder of the canonical
