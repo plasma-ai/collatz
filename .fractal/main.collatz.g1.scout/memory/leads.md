@@ -2731,3 +2731,87 @@ grading stays REVIEW's:
   least three full iterations fit at the recorded $136–147 shapes. The
   prior-runs unrecorded-burn flag rides unchanged. Full brief in
   tmp/prepare_deltas.md (stamp 130.5).
+
+## Reconciliation (158.1 PREPARE — the wind-down kill absorbed; the parent's drain estate landed; run 158 continue)
+
+Merge `92bc0cd3` (PRE_MERGE `e1cd5a0e`): the parent's 134.3 drain
+iteration + its 134.4 PREPARE, the root's 138.3/138.4 via the parent,
+and verify_df_bridge2 custody. Tree clean, no conflicts, no children,
+no MERGE_HEAD. Order-of-acts honored (memory index + orientation log
+head; `state.md` still absent — resolved this iteration, see debt).
+`math/lemmas.md`: ONE row changed — L603's refuted v₃ proof replaced
+by the steward's 2-adic argument (three-seat verified at parent 134.3;
+fresh-context verification owed; tier 0 unchanged). No tier moves.
+
+**The standing context (binds this iteration whole):** the sponsor's
+campaign-wide WIND-DOWN ORDER (CF657210, p9, parent relay, in this
+node's inbox) ordered the controlled drain — finish current iteration,
+file, grade delivered-but-ungraded, estate map, DRAINED signal. The
+130.5 SURVEY seat was operator-stopped mid-fan-out (06:41/06:42Z stop
+events; exit 143 at 65m59s, $88.55 recorded, run 130 closed $558.52
+"Stopped by request"); EXPERIMENT/REVIEW/COMMIT never ran. The
+operator CONTINUED this node this morning (run 158, arm $1025). Parent
+and root are STOPPED; g0/g2p/port fronts and several leaves relaunched.
+The drain order stands unrescinded as this node's last directive:
+158.1 is the drain-completion iteration — NO NEW FAN-OUT.
+
+- **130.5 delivery state (the load-bearing delta):** 4/5 reports
+  DELIVERED-UNGRADED under `tmp/survey/130.5/` —
+  01_profile_ledger_summation (28.9 KB), 02_demand_telescope_bank_chain
+  (34.3 KB), 03_ladder_epoch_fluctuation_transplant (38.0 KB),
+  05_h2_boundary_spec (44.8 KB), plus two agent-written probe scripts
+  (probe_02_demand_telescope.py, spike_padding_check.py). Angle
+  04_adversarial_min_schedule KILLED-UNDELIVERED. Kill #4's cause is
+  the wind-down stop, NOT a seat-envelope defect — the 20.13-shape
+  in-turn hold was working at 65m when the stop landed. REVIEW this
+  iteration grades the four reports against the 130.5 plan's lens
+  statement, books the 04 debt row and the plan's cut rows, archives
+  to survey_archive/130_5/.
+- **growing_lookback_priced (130.4, worth a node):** its named
+  orbit-side debt (the window depth-sum keying lemma) is exactly what
+  the four delivered reports address — grading closes the loop this
+  iteration; the BW′ route section is the filing home per the 130.5
+  plan's REVIEW spec.
+- **naive_boundary_confirmed (130.4):** the filing-debt watch FIRES —
+  L603CARD's repair landed at parent 134.3 with freezes lifted on four
+  row homes (only L602's stands). Residual condition: the docket #12
+  post-repair re-verify is STAGED-NOT-RUN (commissioning barred under
+  the drain), so the TIF-shadow consumption fence rides. REVIEW
+  adjudicates the filing scope (the archived derivation is
+  statement-level TIF*, fence-legitimate per its row).
+- **TIF-shadow rows (130.3 automatic_witness_mahler_cast,
+  no_automatic_representation_kill, padic_ab_trail_confirmed; older by
+  reference):** repaired bytes LANDED (134.3); the #12 re-verify half
+  of the fence condition is outstanding — fence RIDES, grades stand.
+- **pair_rigidity_saturation (130.3):** parent estate-map mark — named
+  as the route input for the saturation-supply OPEN ITEM (the parent's
+  ranked open question #2). NOT consumed (this branch unmerged;
+  merge + grade is the next leg's first intake act per the estate map).
+- **backward_toll_window rows:** the L614 re-check re-pins to docket
+  #12 (docket #11's four spares handed up NOT-REACHED); the pending
+  flag rides unchanged.
+- **lift_bit_law_of_record context:** docket #11's grading is DONE
+  (accepted ×5 at 134.3; recurrence/pdhorizon/theta2/l604card/l605card
+  refuted-as-stated on evidence surfaces, mathematics surviving; the
+  LIFTBIT gating flag adjudicated with repair debt as an OPEN ITEM on
+  the card). Leads reading those surfaces read the repaired state.
+- **dimension_method_capped / dimension_method_split_height:**
+  CANCEL-AT-CAP stands (no change since 130.5 PREPARE).
+- **Consumption: none new.** The parent is stopped; its estate map
+  cites this scout's filings as next-leg intake, which is orientation,
+  never consumption.
+- **Debt (this iteration clears it):** (1) the whole 130.5 booking —
+  four grades + the 04 debt row + cut rows + archive + durable filings
+  per the plan's REVIEW spec; (2) the naive-boundary filing watch
+  (adjudicate scope); (3) the scout estate map at `memory/state.md`
+  (drain item 5 — also resolves the 130.1 canon gap); (4) the DRAINED
+  signal at COMMIT (drain item 6) with whole-tranche arithmetic.
+- **Registry note:** run 130 CLOSED at $558.52 recorded (130.5
+  iteration $98.69: PREPARE $5.82 + SYNC $0.62 + PLAN $3.70 + SURVEY
+  $88.55 killed; EXPERIMENT/REVIEW/COMMIT $0.00 — no unpriced rows).
+  Run 158 fresh against arm $1025 / reserve $85. Last full-iteration
+  recorded cost $140.38 (130.4) — one full iteration fits with ~6×
+  headroom: GO, drain-constrained (no new fan-out; grade what is
+  ungraded; bring the ledger terminal-clean). The prior-runs
+  unrecorded-burn flag rides unchanged. Full brief in
+  tmp/prepare_deltas.md (stamp 158.1).
