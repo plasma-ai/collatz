@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-31T16:59:34Z
+updated: 2026-07-31T22:16:15Z
 ---
 
 # spine_potential
@@ -131,8 +131,10 @@ violation on a realized window). Residual gaps stated on-page. Proved; map: Syr.
 orbit has convergent reciprocal sum over its odd points, and in
 fact the full actual-orbit reciprocal sum converges. Imported
 composition on Garcia-Tal (1999); survived a sealed independent
-six-rung verification and non-author grading (tier 1). No
-downstream kill sentence is part of the claim. Proved; map: T.
+six-rung verification; kernel triple Collatz.L683.claim plus
+non-author whole-statement fidelity audit fidelity-confirmed
+(tier 2). No downstream kill sentence is part of the claim.
+Proved; map: T.
 
 [[spine_potential/L684_tape_form_cycle_shell/_index|L684_tape_form_cycle_shell/]]: L684: the G0 cycle shell in tape coordinates. The orbit statement L526 is
 equivalent to saying that every periodic parity word with a positive
