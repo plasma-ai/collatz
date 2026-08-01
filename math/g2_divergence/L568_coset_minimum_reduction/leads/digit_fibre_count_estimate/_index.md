@@ -12,17 +12,29 @@ desc: |
   want the hard lower-bound half of the same Maynard-template
   instrument, this lead the easy upper-bound half. Measured margins
   43x-1e8 at fourteen decided hard rows say the ask is loose.
-  Claim-sized spawn material.
+  The folding fence |F_2 mod ord_q(2)| = 2L is mandatory beyond the
+  conductor family (two measured fold exhibits at q = 2^S - 1;
+  fourteen-row audit green; exhaustive L <= 8 census, zero full-fold
+  reduced conductors). Claim-sized spawn material.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:04:08Z
-updated: 2026-07-31T09:04:08Z
+updated: 2026-08-01T01:39:29Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/evidence/_index|evidence/]]: One driver plus a separate verifier for the folding fence: the two
+artificial-modulus fold exhibits (V_1 = V_2 = 2047 = 2^Delta - 1 at
+q = 2^17 - 1; V_1 = V_2 = 16383 at q = 2^22 - 1 with factor-local
+condition counts 2, 6, 6, 8 at local orders 2, 11, 11, 22), the
+exhaustive census of all 75 primitive supercritical {1,2}-patterns
+of length <= 8 with M > 1 (zero full-fold reduced conductors), and
+the fold audit |F_2 mod ord_q(2)| = 2L at all fourteen decided rows
+with order certificates.
 
 ***
 
@@ -290,6 +302,35 @@ the executed probe, its certificates, and the location-aware successor
 statement live on
 [[g2_divergence/L568_coset_minimum_reduction/routes/fibre_lattice_repulsion_svp/_index|routes/fibre_lattice_repulsion_svp]],
 which now carries this lead's upper-bound campaign.
+
+**The folding fence (measured; an ord-gated hypothesis is mandatory
+for any statement beyond the conductor family).**  The displayed k = 2
+ask, posed over arbitrary odd `q`, is FALSE without an order
+hypothesis: at `pi = 122222` with the artificial modulus
+`q = 2^17 − 1` (where `ord_q(2) = 17 = S`), the second block of forced
+conditions collapses onto the first and exactly
+`|V_1| = |V_2| = 2047 = 2^Δ − 1` — the count exceeds the budget
+`C·q·2^{−2L}` by an unbounded factor.  A second exhibit,
+`pi = 12122222` at `q = 2^22 − 1 = 3·23·89·683`, folds globally at
+`ord_q(2) = 22` with `|V_1| = |V_2| = 16383 = 2^Δ − 1` while its prime
+factors carry DISTINCT local condition counts 2, 6, 6, 8 at local
+orders 2, 11, 11, 22 — the enemy is graded factor-locally by folded
+pairs, not all-or-nothing.  The mandatory fence is
+`|F_2 mod ord_q(2)| = 2L` (no two forced positions congruent modulo
+the order).  Measured standing of the fence: it holds at all fourteen
+decided rows with order certificates (power check plus prime-divisor
+minimality), and an exhaustive census of all 75 primitive
+supercritical patterns of length ≤ 8 with `M_π > 1` finds ZERO
+full-fold reduced conductors (neither `M_π | gcd(2^S − 1, 3^Δ − 1)`
+nor `ord_{M_π}(2) | S` ever holds) — the conductor family itself shows
+no fold at these lengths.  No all-length exclusion is claimed: partial
+folds and longer-pattern full folds remain live enemies, and any
+statement over odd `q` beyond the conductor family carries the fence
+as a hypothesis.  The `u = ±1` unit-falsity calibration transports to
+the modulus side here: at `q = 2^S − 1`, `−q ≡ 1 (mod 2^S)` — the
+sign degeneracy and the folding degeneracy are the same `g ≡ 1`
+stratum.  The 3-tail, where present, supplies the fence wholesale:
+`ord_{3^r}(2) = 2·3^{r−1}` kills all folding once `2·3^{r−1} > 2S`.
 
 **The Ostrowski mis-aim datum (fences the dual's literature home).**
 At every measured row the continued-fraction-convergent frequencies

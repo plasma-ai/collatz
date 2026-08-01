@@ -10,8 +10,12 @@ desc: |
   load-bearing.  The surviving statement is the fiber-product
   identity itself; the posed sub-problem is uniform control of its
   compatibility fiber on the doubled/multiples family, or the
-  primitive-rung law with the witnesses as boundary stones.  Lead
-  language throughout.
+  primitive-rung law with the witnesses as boundary stones.  Also
+  carries the pairing-gcd lemma (which primes two cells can share,
+  a priori) and the across-rung genesis record: value-inheritance
+  of rough roots is refuted at recorded scope (freshness of every
+  informative root prime + a 0-of-9 membership battery at
+  predecessor conductors).  Lead language throughout.
 tags: []
 sources: []
 status: open
@@ -93,6 +97,69 @@ theorem controlling the compatibility fiber on the doubled/multiples
 family controls the band event's arithmetic by the same mechanism; the
 door itself is owned elsewhere and nothing here edits it.
 
+**The pairing-gcd lemma -- coprimality is a theorem, not a check.**
+For any two cells (A,K), (A',K') on the map's frame and any odd prime
+p dividing both D = |2^A - 3^K| and D' = |2^{A'} - 3^{K'}|: reducing
+both relations mod p gives 2^A === 3^K and 2^{A'} === 3^{K'}, so
+ord_p(2) divides |AK' - A'K| whenever the 3-sides are eliminated
+against each other -- five lines of order bookkeeping pin exactly
+which primes CAN be shared between two cells a priori, from
+(A,K), (A',K') alone.  Consequences carried here: (i) the block
+decompositions this route works over are coprime by LAW ladder-wide,
+not by per-cell inspection -- in particular every across-rung
+composite D_k * D_j on the certified spine is a lawful coprime
+fiber-product modulus, upgrading the boundary assertion below from an
+evidence check to a theorem; (ii) the lemma lawfully predicts the
+recorded shared-structure phenomena (7^3 dividing D at (149,94)
+against 7 | D_7) and forbids others (no common factor of D_8 and
+7153).  It is +1-blind order bookkeeping, declared, in the same genre
+as the order-import frame of
+[[g2_divergence/L568_coset_minimum_reduction/leads/order_coupling_law/_index|order_coupling_law]]
+(cited, not duplicated).
+
+**The across-rung genesis question -- settled at recorded scope.**
+Whether the census law's measured failures INHERIT their values from
+earlier rungs is decided negatively on the whole recorded record, by
+two complementary exact results:
+
+- *Freshness.*  Every informative prime factor (> 31) of every
+  recorded rough root -- 463, 653, 149, 173, 181 -- is tower-fresh
+  over the entire recorded direction inventory: it divides no recorded
+  conductor, no complement block 2^{A_i} + 3^{K_i}, and no tower layer
+  <= 42 over any recorded direction strictly below its cell (exact
+  minimum depths 154, 163, 37, 43, 12).  Small-prime coincidences
+  (65 = D_1 * D_2; the defect-letter presentations of 17787 and
+  180999) are carried entirely by primes <= 31, whose lattices have
+  index <= 30 in Z^2 and hit some recorded cell with near-certain
+  null probability -- no informative bornness anywhere.
+- *Membership.*  The last live across-rung mechanism -- rough roots as
+  compatible members of <2> at predecessor conductors, +-y*3^a in <2>
+  at D_j, the fiber-product identity read at the across-rung composite
+  D_k * D_j (coprime by the lemma above) -- is refuted at recorded
+  scope: the pre-registered 3x3 battery (463 at (149,94) against its
+  three predecessors; 4571 at (233,147); 17787 at (317,200); both
+  signs, all a below the predecessor's anchor exponent, exact
+  Pohlig-Hellman local dlogs at committed factorizations) returns 0
+  events in all 9 root-by-predecessor cells, with planted-member and
+  planted-non-member controls passing at all five predecessor
+  conductors and seeded 20-unit null cohorts at rates 0,0,0,1,1
+  (sparse, consistent with the certified-outside controls).  The
+  driver re-runs from util/across_rung_genesis_probe.py; outputs are
+  never committed.
+
+Together: rough-root genesis is PATTERNLESS at recorded scope -- the
+across-rung reading of this route's identity is bookkeeping, not a
+value-inheritance mechanism, and any residual-count consumer must
+carry an exceptional-rung tolerance rather than a genesis cap.  What
+alone would reopen the question: battery riders on fresh censuses
+(per-root factorization, depth vectors, defect-word status,raw
+membership at predecessors) beating the pinned null rates
+(fresh-fraction ~75% for root primes near the recorded size,
+membership ~2*s_3/index per conductor), or a pre-registered
+dlog-alignment predicate read off the committed transport-multiplier
+evidence -- raw membership demands are now known too coarse AND too
+rare simultaneously to carry genesis.
+
 **What landing buys.**  Either branch of the posed sub-problem caps
 census failures at composite cells: (i) uniform control of the
 compatibility fiber on the doubled/multiples family turns the
@@ -136,7 +203,10 @@ effective engine.
 **What is not claimed.**  No theorem on any family; the two censuses
 are exact finite data at two cells; the embedded prime factors are
 product- and order-checked, not re-certified by a primality proof; the
-fiber-product identity is stated at coprime block decompositions (the
-recorded cells' blocks are coprime -- the evidence asserts it) and
-nothing is claimed at non-coprime splits; no windowed minimum,
-inventory theorem, divergence statement, or Collatz implication.
+fiber-product identity is stated at coprime block decompositions
+(coprimality now carried by the pairing-gcd lemma ladder-wide) and
+nothing is claimed at non-coprime splits; the genesis refutation is a
+recorded-scope statement -- nine cells, five witnesses, the stated
+scan bounds -- never an all-rung theorem, and the freshness scan
+covers a <= 400, b <= 252; no windowed minimum, inventory theorem,
+divergence statement, or Collatz implication.

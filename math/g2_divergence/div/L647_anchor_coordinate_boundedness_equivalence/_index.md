@@ -86,7 +86,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-07-31T09:11:32Z
+updated: 2026-08-01T05:42:25Z
 ---
 
 # g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -109,6 +109,14 @@ blocks) with the stabilized integer in every prefix cylinder; the
 B1 converse display on all 147/140 transient blocks; two mutation
 controls, all counts pinned. Exact int/Fraction arithmetic; stdlib
 only; exit 0 = green.
+
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/_index|leads/]]: The approach ladder of the anchor-coordinate boundedness
+equivalence: the nu-integrality bridge to L601's tape coordinate,
+the assembled eventually-periodic class kill on L260's sign law,
+the W_TM single-word transcendence kill (first aperiodic member of
+the immune family decided), and the letter-level truncation digit
+law with its designed run-exit density lead.  All entries tier 0,
+lead language throughout, each with an executable evidence tree.
 
 ***
 

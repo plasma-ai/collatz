@@ -39,3 +39,14 @@ values (9 rejected by the compatibility leg), and the (110,66) members
   (110,66) (regenerate-on-demand, minutes of exact arithmetic): asserts
   the plus census is exactly {1, 180999, 294849} with the twin census
   empty.  Outputs are never committed.
+- `util/across_rung_genesis_probe.py` -- the across-rung membership
+  battery (regenerate-on-demand, minutes): decides +-y*3^a in <2> at
+  every pre-registered root-by-predecessor cell (463, 4571, 17787
+  against three predecessors each; both signs; a below the
+  predecessor's anchor exponent) by exact Pohlig-Hellman local dlogs
+  over the certified factorizations (loaded from the strata-closure
+  route's byte-copied certified membership engine), with planted-member,
+  planted-non-member, seeded null-cohort, and anchored controls; the
+  recorded verdict is 0 events in all 9 cells,
+  REFUTES_AT_RECORDED_SCOPE under the pre-registered grammar.
+  Outputs are never committed.

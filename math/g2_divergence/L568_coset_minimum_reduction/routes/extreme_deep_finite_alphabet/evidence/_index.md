@@ -42,3 +42,20 @@ floating-point value decides any verdict; machine tables land under
   among odd units in the minimal-deep interval at the recorded rungs,
   one designated anchor chain allowed; records the (65,41) and
   (149,94) multi-root witnesses.
+- `util/battery_engine/` -- the pre-registered census battery's
+  runnable instrument pair (standalone, regenerate-on-demand):
+  `battery_engine.py` runs deep censuses at named cells with exact
+  arithmetic, a Jacobi/quadratic-signature pre-screen and its
+  deterministic census ceiling, per-cell exact Poisson lambda,
+  planted-control and mutation modes, and a census-blind
+  supply/margin enumerator (`--selftest` reproduces the recorded
+  spot battery at rungs <= (46,29), exit 0; `--cells` reproduces the
+  committed nonanchor root rows -- ([],[65]) at (65,41), ([],[]) at
+  (84,53), ([463],[]) at (149,94) -- with anchor exponents 1, 1, 2);
+  `projection.py` computes the exact per-sign-cell null ledger of the
+  entire committed factorized frontier (18 sign-cells: SUM p_ge2 =
+  0.9363, P(zero violations | null) = 0.3485), the calibration
+  showing the 0.05 structure-flip line unreachable on the committed
+  ladder -- the battery is an asymmetric instrument (kill-switch plus
+  ledger), and cells with zero effective slots are named unfalsifiable
+  census-blind.  Outputs are never committed.
