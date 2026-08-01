@@ -143,9 +143,59 @@ current-gap carry `e_i` at L604's own site.
   orientations: it resists the forward ceiling and the backward pinch
   alike. Successor wall to draw (owner: the front): no
   fixed-look-back window instrument, any prime, any orientation,
-  reaches schedules with `δ̂_i / max(d_{i−1}, d_{i+1}) → ∞`. Growing
-  look-back `m(i) ≈ 0.2·d_i` is possible-and-unpriced, flagged, not
-  coverage.
+  reaches schedules with `δ̂_i / max(d_{i−1}, d_{i+1}) → ∞`.
+
+## The growing-window extension (BW′), priced
+
+Growing look-back `m(i) = ⌈c·d_i⌉ ∧ i` — the flag the first filing left
+unpriced — is now priced exactly (scout survey, lead language, tier 0
+by inheritance from L604 and the deficit criterion's bracket):
+
+- **Coverage law replacing `m*(R, β)`.** With shapes parametrized by
+  `θ` (`d_{i+1} = d_i + ⌈d_i^θ⌉`, `g ≡ 1`; `θ → 1` the geometric
+  boundary, `θ = 0` the staircase) and `c` the fraction of history
+  consumed, the backward pinch fires iff the withheld-history factor
+  beats `1/α` (`α = log₂3`): `(1−c)^{(2−θ)/(1−θ)} < 1/α`. Thresholds:
+  `c*(geom) = 0` (any positive fraction; the `m → ∞` limit recovers
+  `m*(R, β)` exactly), `c*(θ) = 1 − α^{−(1−θ)/(2−θ)}`,
+  `c*(staircase) = 1 − α^{−1/2} = 0.2056891329…`.
+- **The staircase constant fight, exact.** Deficit constant `(α−1)/2`
+  per `d_i²` (derived from the criterion's definitions and the exact
+  `O_i` identity — pinned nowhere else in the corpus); supply constant
+  `c(1 − c/2)` per `d_i²`; pinch margin
+  `((1 − α(1−c)²)/2)·d_i² + O(d_i)`. Any rational `c` is decided by one
+  integer power comparison: `c = 1/5` FAILS (`3^{16} > 2^{25}`; margin
+  `−0.0071880·d²`, measured sign flip at `d ≈ 334`) — the original
+  flag's `0.2` figure is below threshold — while `c = 21/100` and
+  `c = 1/4` fire (`3^{6241} < 2^{10000}`; `3^9 < 2^{16}`).
+- **What survives unchanged.** The congruence family is a consistent
+  nested tower (`ε_i^{(m)}` determines `ε_i^{(m′)}` mod `3^{D′}`,
+  `m′ < m`); (KC) never touches the window parameter; the minimal open
+  quantum stays one bit per anchor — but the growing-`m` parity bit is
+  NOT the fixed-`m` parity bit (nested refinement moves the least
+  representative by multiples of `3^{D′}` of free parity), so any
+  digit-lane pose must be parametrized by the window law. Sign-site at
+  growing `m`: the carry valuations `σ_k + v₃(e_{i−k})` are strictly
+  separated on `g ≡ 1` ground (every `e_j = 1`, a 3-adic unit), so
+  `v₃(E) = 0` at every window size — no cancellation; on general words
+  the `a = b` collision face returns exactly as the census dictionary
+  records it.
+- **Tautology line.** Alive on all of `c ∈ (c*, 1)`; dead at `c = 1`
+  (the recorded full-look-back re-buy — the margin identity
+  degenerates and (KC)-consistency at every scale is the conclusion);
+  the kill's quantifier shape is [pinch margin `→ ∞` eventually-always]
+  ∧ [(KC) fails i.o.] — any all-`i` restatement re-buys at every `c`.
+- **Cost and the one new debt.** Look-back stays budget-free (fixed
+  letters; no horizon-clause invocation); window existence costs the
+  onset `i₀(c, d₀) = ⌈c·d₀/(1−c)⌉ + O(1)`. Designed-word side needs no
+  new legality argument. ORBIT side does, and it is absent (priced
+  open): a floor on the trailing-window depth sum along H1 horns in the
+  TENDING form — L577 floors pd depths, not window sums; any
+  merely-unbounded-depth substitute overlaps H2. Until that keying
+  lemma exists, BW′ is a designed-word/TIF*-lane instrument on exactly
+  the residual family both fixed-window orientations provably cannot
+  reach; it supplies the front's successor-wall boundary data and does
+  not move the rate-law gap (g1 demands realized orbits).
 - **Closed lanes recorded with mechanisms** (so nobody re-walks):
   the pd/record structure transcribes to avoidance-only data —
   one-sided valuation ceilings of total 2-adic mass < 1, so no rent

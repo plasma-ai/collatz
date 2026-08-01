@@ -144,12 +144,31 @@ demand's logarithmic-length segments; the full-period census is exact
 and elementary (`#{d in a period : residue < 2^A} = 2^{A−2}`) — all
 hardness is localization, and pairs localize for free.
 
-## Standing obligation
+## Standing obligation — DISCHARGED (survey-level novelty pass)
 
-A literature pass keyed to `3^n ≡ −a (mod 2^k)` with small `a`
-(Ramanujan–Nagell-adjacent) is owed before any mint — the rigidity
-across depths is elementary enough that it may exist in print in
-another costume; the composition with the toll machinery appears new.
+The owed literature pass keyed to `3^n ≡ −a (mod 2^k)` with small `a`
+was swept across five lanes (generalized Ramanujan–Nagell; order/dlog
+structure; two-instance gap principles; covering congruences; the
+same-`d` two-form elimination). Verdicts: the cross-`d` rigidity's
+ENGINE is printed in three costumes — Bennett 2001 ("On some
+exponential Diophantine equations of S. S. Pillai", display (3.5) +
+Lemma 4.1: the v₂-side two-instance modulus forcing), Beukers 1981
+(Acta Arith., generalized Ramanujan–Nagell I, Lemmas 4/6/8: the 2-adic
+gap principle and Padé determinant), de Weger (CWI Tract 65, §3.9/3.11:
+the pure-form frame, digit-randomness assumed) — but its STATEMENT (two
+pure-form hits with free small cofactors at spacing `s` force
+`a_d = 3^s·a_e` exactly) is located in no print; the same-`d` two-gap
+elimination (nested moduli, coprime Mersenne coordinates, pure-form
+conclusion) is unlocated in any costume and is the more distinctive
+step; no print supplies the threshold both-gap forcing free (the p-adic
+two-log shelf misses the bulk event by a structural factor ≈ 330 with
+the two-log `E` parameter pinned at 3). Novelty risk for the mint: LOW
+as posed — with the wording caution that the bare arithmetic core, if
+ever stated in isolation, is assemblable from printed standard moves:
+the mint should present the core as elementary-and-assembled, in the
+toll frame, with the citation set above attached. Both halves of the
+original caution sentence are confirmed: the engine exists in costume,
+the composition with the toll machinery has no print trace.
 
 ## Evidence
 

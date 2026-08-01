@@ -746,3 +746,35 @@ turn-end still kills a live fan-out on this build is UNTESTED — do not
 test it on a live width-4 launch. Canon-revision evidence for the
 operator: the SURVEY seat-holding order should name a harness-version
 guard (sleep-based holds vs notification-based waits).
+
+## Kill #3: session interruption killed a live fan-out; turn-end orphaning CONFIRMED on this build (130.4)
+
+The 130.3 open question ("whether turn-end still kills a live fan-out
+on this build") is now answered by an accident: the first 130.4 launch
+(wf_d72d3a97-98a, width 4, 4/4 started) died with zero completions and
+zero reports when the SESSION was interrupted mid-turn — the
+task-notification on the next session read "no completion record; may
+have been running when the previous process exited". Background
+workflows do NOT survive a session exit, whatever they survive within
+one session. The failure law worked as written: reports checked on
+disk (none), fresh relaunch via the persisted script path (resume
+banned), landed 4/4 in 41 min. Unrecorded burn order $10–30 (four
+transcripts 66–188 KB, all died mid-read). Standing pattern: treat
+every launch as hold-the-turn AND hold-the-session; the kill line and
+the on-disk-reports check remain the only safety net against external
+interruption.
+
+## Path miss at PLAN: repo-root tmp/ read for the node's tmp/ (130.4)
+
+The 130.4 PLAN seat checked `<repo>/tmp/` (nonexistent), concluded the
+PREPARE brief and scratch were wiped by the continue clean, and wrote
+that story into the plan's provenance block — while
+`$NODE_DIR/tmp/prepare_deltas.md` (stamp 130.4, current) and the whole
+node scratch sat untouched at the node path. Caught mid-iteration when
+the survey-archive listing surfaced the 130.3 reports; the plan was
+corrected in place, the brief read in full (it validated every aim —
+no re-aim needed), and the 130.3 reports were archived before the
+relaunch. Canon note: PREPARE/PLAN seats should always expand
+`$NODE_DIR/tmp/`, never a bare `tmp/`, when checking scratch — the
+repo root also carries a git-excluded `tmp/` convention and the two
+are silent look-alikes.

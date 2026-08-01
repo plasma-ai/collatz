@@ -344,8 +344,20 @@ machine records under evidence/.
   (tending), and `liminf H*_w(p_w(K))/2^K = +∞`. (F) fails at zero
   entropy: the would-deliver cannot be bought at the (F) step for the
   full zero-entropy class. Standing obligations for `W_F`: the
-  recurrent-stream citation or construction, the two-sided in-gap
-  factor supply, the infinite DIV* financing floor; the H1 and
+  recurrent-stream citation or construction — DISCHARGEABLE BY
+  CITATION: J. Cassaigne, "Constructing infinite words of intermediate
+  complexity" (DLT 2002, LNCS 2450, 173–184), Theorem 3 with the worked
+  `ϕ(n) = √n` example gives a uniformly recurrent BINARY word with
+  `log₂ p(n) ∼ √n`; seconded (independent method, minimal-subshift
+  form) by Greenfeld–Moreira–Zelmanov, arXiv:2408.03403,
+  Proposition 1.2 at `f = ⌈2^{√n}⌉` (binary since `f(1) = 2`,
+  `f ≤ p ≤ nf`). Caveat carried: both prints deliver the exponent form
+  `log₂ p(n) = Θ(√n)` (which is all the fence's collision arithmetic
+  consumes); neither delivers `p(n) ≍ 2^{√n}` with constants outside
+  the exponent — Cassaigne's introduction states the sharp form was not
+  achieved —; the two-sided in-gap factor supply (uniform recurrence is
+  exactly the property feeding it), the infinite DIV* financing floor;
+  the H1 and
   stage-excess obligations carry a cell-control-independent candidate
   derivation (evidence/h1_derivation.md), and the finite shadow is
   exact at J = 20 / N = 10004 (evidence/wf_skeleton_probe.py — an
