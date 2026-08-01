@@ -1,0 +1,6 @@
+COMMAND: python3 event_system.py --limit 1048576 --mutation sharpen_charge --output event_system.json
+EXIT: 1
+STDOUT:
+MUTATION FIRED sharpen_charge: ('sharpen_charge', 38827, 2, 455, 4, 1)
+
+STDERR:

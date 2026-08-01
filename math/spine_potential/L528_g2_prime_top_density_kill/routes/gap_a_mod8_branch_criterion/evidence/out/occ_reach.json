@@ -1,0 +1,313 @@
+{
+  "arithmetic": "exact Python integers; no floating point in any decision",
+  "block_meet": {
+    "blocks_checked_for_meeting": 6,
+    "blocks_met": 6,
+    "factor_two_step_verified": 49,
+    "max_returns_observed_in_one_block": 5,
+    "mutations": {
+      "at_most_one_return_per_block": {
+        "X0": 322667,
+        "block_q": 18,
+        "returns_in_block": 5
+      },
+      "step_bounded_by_nine_eighths_without_deposit": {
+        "X": 272251,
+        "nine_eighths_bound": 459423,
+        "reset": 0,
+        "z": 408376,
+        "z_next": 459424
+      }
+    },
+    "occupancy_floor_instances": 6,
+    "orbits": 12,
+    "pass": true,
+    "return_edges": 49,
+    "samples": [
+      {
+        "X0": 322667,
+        "blocks_spanned": 0,
+        "returns": 5,
+        "z0": 484000,
+        "z_last": 436096
+      },
+      {
+        "X0": 458747,
+        "blocks_spanned": 1,
+        "returns": 5,
+        "z0": 688120,
+        "z_last": 1102240
+      },
+      {
+        "X0": 466027,
+        "blocks_spanned": 0,
+        "returns": 5,
+        "z0": 699040,
+        "z_last": 839800
+      },
+      {
+        "X0": 678907,
+        "blocks_spanned": 1,
+        "returns": 5,
+        "z0": 1018360,
+        "z_last": 1223416
+      }
+    ]
+  },
+  "pass": true,
+  "profile_dictionary": {
+    "extremal_zero_reset_word": {
+      "occupancy_F_of_J": {
+        "100": 589,
+        "400": 2354,
+        "1600": 9416
+      },
+      "one_over_alpha_bracketed": [
+        "5.884",
+        "5.885"
+      ],
+      "pass": true
+    },
+    "linear_gamma_one_tenth": {
+      "occupancy_observed_vs_ten_J": {
+        "50": [
+          509,
+          500
+        ],
+        "100": [
+          1010,
+          1000
+        ],
+        "200": [
+          2008,
+          2000
+        ],
+        "400": [
+          4008,
+          4000
+        ]
+      },
+      "pass": true,
+      "tracking_lag_range": [
+        -2,
+        0
+      ]
+    },
+    "logarithmic_c_251_250": {
+      "occupancy_observed_vs_2_pow_J_over_c": {
+        "7": [
+          187,
+          48
+        ],
+        "9": [
+          781,
+          240
+        ],
+        "11": [
+          3142,
+          1008
+        ],
+        "13": [
+          12533,
+          4080
+        ]
+      },
+      "ones": 8155,
+      "pass": true,
+      "tracking_lag_range": [
+        -4,
+        0
+      ]
+    },
+    "power_theta_one_half": {
+      "occupancy_observed_vs_J_squared": {
+        "30": [
+          939,
+          900
+        ],
+        "60": [
+          3675,
+          3600
+        ],
+        "90": [
+          8211,
+          8100
+        ],
+        "120": [
+          14545,
+          14400
+        ]
+      },
+      "pass": true,
+      "tracking_lag_range": [
+        -2,
+        0
+      ]
+    },
+    "universal_word_side_floor": {
+      "F_of_J_vs_floor_J_over_alpha": {
+        "linear_tenth": {
+          "10": [
+            109,
+            59
+          ],
+          "40": [
+            410,
+            236
+          ],
+          "160": [
+            1609,
+            942
+          ]
+        },
+        "logarithmic": {
+          "10": [
+            1569,
+            59
+          ],
+          "40": [
+            20000,
+            236
+          ],
+          "160": [
+            20000,
+            942
+          ]
+        },
+        "power_half": {
+          "10": [
+            116,
+            59
+          ],
+          "40": [
+            1651,
+            236
+          ],
+          "160": [
+            20000,
+            942
+          ]
+        }
+      },
+      "pass": true,
+      "square_index_frontier_word": {
+        "pass": true,
+        "rows": {
+          "50": {
+            "F": 341,
+            "excess_over_floor": 46,
+            "universal_floor": 295
+          },
+          "200": {
+            "F": 1265,
+            "excess_over_floor": 88,
+            "universal_floor": 1177
+          },
+          "800": {
+            "F": 4879,
+            "excess_over_floor": 171,
+            "universal_floor": 4708
+          }
+        },
+        "steps": 20000
+      }
+    }
+  },
+  "reach_ladder": {
+    "H_used": 4000,
+    "constant_caps": {
+      "C=12": {
+        "F_gamma_tenth": 10000000000,
+        "G": 12536870912,
+        "kills_gamma_tenth": false
+      },
+      "C=6": {
+        "F_gamma_tenth": 10000000000,
+        "G": 6536870912,
+        "kills_gamma_tenth": true
+      }
+    },
+    "exponential_cap_misses_theta_half_at_J": [
+      200,
+      1000,
+      5000,
+      20000
+    ],
+    "first_crossing_m": {
+      "attack": {
+        "J": 4003200,
+        "m": 15949
+      },
+      "sharp": {
+        "J": 3953000,
+        "m": 15749
+      }
+    },
+    "mutations": {
+      "corridor_top_uses_alpha_not_beta": {
+        "one_over_alpha": "5.885..",
+        "one_over_beta": "2.409..",
+        "refuted": true
+      },
+      "linear_occupancy_without_one_over_gamma": {
+        "refuted": true
+      },
+      "window_exponent_to_one": {
+        "J": 3953000,
+        "m": 15749,
+        "refuted": true
+      }
+    },
+    "pass": true,
+    "polynomial_caps": {
+      "m=0": {
+        "J=1e6": {
+          "F_gamma_tenth": 10000000,
+          "F_theta_half": 1000000000000,
+          "G": 537874884,
+          "kills_gamma_tenth": false,
+          "kills_theta_half": true
+        },
+        "J=1e9": {
+          "F_gamma_tenth": 10000000000,
+          "F_theta_half": 1000000000000000000,
+          "G": 1536874884,
+          "kills_gamma_tenth": true,
+          "kills_theta_half": true
+        }
+      },
+      "m=1": {
+        "J=1e6": {
+          "F_gamma_tenth": 10000000,
+          "F_theta_half": 1000000000000,
+          "G": 504545372506,
+          "kills_gamma_tenth": false,
+          "kills_theta_half": true
+        },
+        "J=1e9": {
+          "F_gamma_tenth": 10000000000,
+          "F_theta_half": 1000000000000000000,
+          "G": 500004001044872506,
+          "kills_gamma_tenth": false,
+          "kills_theta_half": true
+        }
+      },
+      "m=2": {
+        "J=1e6": {
+          "F_gamma_tenth": 10000000,
+          "F_theta_half": 1000000000000,
+          "G": 337349859211697198,
+          "kills_gamma_tenth": false,
+          "kills_theta_half": false
+        },
+        "J=1e9": {
+          "F_gamma_tenth": 10000000000,
+          "F_theta_half": 1000000000000000000,
+          "G": 333337333849337355378197198,
+          "kills_gamma_tenth": false,
+          "kills_theta_half": false
+        }
+      }
+    }
+  }
+}

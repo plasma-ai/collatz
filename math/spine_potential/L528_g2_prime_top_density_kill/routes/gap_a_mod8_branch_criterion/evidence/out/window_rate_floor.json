@@ -1,0 +1,126 @@
+{
+  "arithmetic": "exact Python integers and Fractions; no floating point",
+  "critical_identity": {
+    "linear_form_coefficients": {
+      "alpha": [
+        -3,
+        2
+      ],
+      "beta": [
+        2,
+        -1
+      ],
+      "one_minus_numerator": [
+        -3,
+        2
+      ]
+    },
+    "one_minus_p_star_numerator_after_common_denominator": "2L-3",
+    "p_star_denominator": "L-1",
+    "p_star_numerator": "2-L",
+    "pass": true,
+    "ratio": "(2L-3)/(2-L) = alpha/beta"
+  },
+  "crossing_certificate": {
+    "C_H_sharp": "32*(H+1)*2^(199*64/200)",
+    "C_H_weak_integer_bound": 38369227673315867361280,
+    "H": 64,
+    "J": 87600,
+    "K_formula": "16*(2^87250-1)",
+    "M": 16,
+    "T": 87250,
+    "aJ": 87162,
+    "count_bit_length": 87254,
+    "integer_margin_floor_vs_weak_cap": 1,
+    "m": 349,
+    "mutation_exponent_199_over_200_to_1_refuted": true,
+    "pass": true,
+    "proof_link": "tracking gives Delta_k < J for every 0 <= k <= K",
+    "sharp_crossing_exact": true,
+    "sharp_not_crossed_at_previous_family_member": true,
+    "weak_cap_also_crossed": true,
+    "weak_cap_bit_length": 87254
+  },
+  "mutation_names": [
+    "deposit_plus_to_minus",
+    "z_uses_3X_plus_1",
+    "drop_orbit_constant_H",
+    "window_exponent_to_one"
+  ],
+  "mutations_refuted": 4,
+  "pass": true,
+  "realized_prefix_transport": {
+    "mutations": {
+      "deposit_plus_to_minus": {
+        "X": 105579,
+        "next_X": 89083,
+        "reset": 1
+      },
+      "drop_orbit_constant_H": {
+        "J": 29,
+        "K": 1,
+        "X1": 3623967739,
+        "cylinder_lift_exponent_verified": 17,
+        "lifted_X0": 4295072875,
+        "resets": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "z1": "5435951608"
+      },
+      "z_uses_3X_plus_1": {
+        "X": 89083,
+        "mutated_z": "133625",
+        "true_z": "133624"
+      }
+    },
+    "occupancy_implications": 75,
+    "orbits": 24,
+    "pass": true,
+    "reset_bound": 1,
+    "return_edges": 75,
+    "samples": [
+      {
+        "B_prefix": "346357760/2187",
+        "H_prefix": 18,
+        "X0": 105579,
+        "returns": 4
+      },
+      {
+        "B_prefix": "143323136/729",
+        "H_prefix": 18,
+        "X0": 131067,
+        "returns": 4
+      },
+      {
+        "B_prefix": "507232256/2187",
+        "H_prefix": 18,
+        "X0": 154619,
+        "returns": 4
+      },
+      {
+        "B_prefix": "785629184/2187",
+        "H_prefix": 19,
+        "X0": 239483,
+        "returns": 4
+      },
+      {
+        "B_prefix": "277692416/729",
+        "H_prefix": 19,
+        "X0": 253947,
+        "returns": 4
+      }
+    ]
+  },
+  "slow_word_controller": {
+    "exact_decision": "(P/Q)^250 <= ((M+k)/M)^251",
+    "max_numerator_bits": 963,
+    "ones": 95,
+    "pass": true,
+    "steps": 256,
+    "tracking_bounds_checked_at_every_sample": true,
+    "zeros": 161
+  }
+}
