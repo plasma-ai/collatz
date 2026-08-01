@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T14:29:00Z
-updated: 2026-07-31T14:29:00Z
+updated: 2026-08-01T06:00:00Z
 ---
 
 # The p-adic depth wall at the corner's pivot cell
@@ -32,15 +32,19 @@ updated: 2026-07-31T14:29:00Z
 **Tier: 0 (author-recorded).** Rungs are stated per result; no verification
 tier is asserted anywhere on this page.
 
-**Pooled verification, verdict of record (provisional until the steward's
-branch merges): REFUTED-AS-STATED at Theorem 5(iii).** The least depth at
-which (ii) pins a corner cycle minimum is **46, not 47**: uniqueness inside
-the window needs only `3^m` to exceed the window LENGTH
-`X* − t_0 = 5998557454460927500060 < 3^46 = 8862938119652501095929`, and the
-clause compared `3^m` against `X*` absolutely. Exact witnesses in the
-steward's report. Everything else on the page survived the stipulated
-attacks. Repair shape (owner's pen, at merge intake): restate (iii) with the
-window-length comparison; the wall's conclusions do not lean on the 47. Results 1–2 are the 2.16 attack's,
+**Pooled verification, verdict of record (merged bytes,
+`verify_pool10` lot 2): REFUTED-AS-STATED at Theorem 5(iii) ONLY.** The
+least depth at which (ii) pins a corner cycle minimum is **46, not 47**:
+the canonical form is the endpoint pinning
+`3^46 < t_0 < X* < 2·3^46` (window length
+`X* − t_0 = 5998557454460927500060 < 3^46 = 8862938119652501095929`),
+and the old clause compared `3^m` against `X*` absolutely; the odd
+depth-45 witness pair is on the steward's report. Everything else on
+the page survived the stipulated attacks, with the SAFE Theorem-4
+constants pinned as `9.8155e19` / `28.70` (the previously displayed
+`9.8156e19` / `28.71` are not safe lower bounds). The (iii) repair is
+EXECUTED below at the owner's pen; the wall's conclusions never leaned
+on the 47. Results 1–2 are the 2.16 attack's,
 re-derived independently at its convergence pass; results 3–6 are that pass's
 own; result 7 and the exact-constant corrections are the resolution pass's. Every
 result is *elementary* — the value is that the whole local instrument family
@@ -250,16 +254,20 @@ the floor-raise door does not already own.
 > **(ii)** If \(c=x\Delta\) then, with co-depths \(d_i=A-q_{K-i}\)
 > (\(1\le d_0<\cdots<d_{m-1}\le A\)),
 > \(x\equiv\sum_{i=0}^{m-1}3^{i}2^{-d_i}\pmod{3^m}\).
-> **(iii)** \(3^{47}=26588814358957503287787>X^*\) while
-> \(3^{46}=8862938119652501095929<t_0\), so \(m=47\) is the **least** depth at
-> which (ii) pins a corner cycle minimum exactly, from the top 47 exponents
-> alone.
+> **(iii)** \(3^{46}=8862938119652501095929\) satisfies
+> \(3^{46}<t_0<X^*<2\cdot3^{46}\) — endpoint pinning, so the window length
+> \(X^*-t_0=5998557454460927500060<3^{46}\) — hence \(m=46\) is the
+> **least** depth at which (ii) pins a corner cycle minimum uniquely
+> inside the window, from the top 46 exponents alone: uniqueness needs
+> only \(3^m\) to exceed the window LENGTH, never \(X^*\) absolutely (the
+> pooled verification's correction; the odd depth-45 witness pair on the
+> steward's report shows \(m=45\) does not suffice).
 > **(iv)** But the relation is **saturated at every feasible depth** — see
 > Theorem 6 — so (iii) determines \(x\) from the tail without excluding any
 > \(x\); it is a reformulation, not a sieve. The decode branches: a residue determines each \(d_i\) only modulo
 > \(2\) (\(2\) has order 2 mod 3), and each 3-adic digit costs a whole exponent
-> choice out of the period \(2\cdot3^{m-1}\); at \(m=47\) that period is
-> \(17725876239305002191858\). The map is neither injective nor surjective.
+> choice out of the period \(2\cdot3^{m-1}\); at \(m=46\) that period is
+> \(5908625413101667397286\). The map is neither injective nor surjective.
 
 *Proof.* (i) \(3^{K-j}\equiv0\) iff \(j\le K-m\); reindex by \(i=K-j\).
 (ii) \(3^K\equiv0\pmod{3^m}\) so \(\Delta\equiv2^A\); divide (i) by \(2^A\).
@@ -325,7 +333,7 @@ the modulus is \(3\) and only the mod-3 condition remains. Unrolling
 \(z_i\equiv2^{-d_i}+3z_{i+1}\) gives \(\sum_i3^i2^{-d_i}\equiv r\). ∎
 
 At the corner \(A/6=54319892642403661394\), so every depth up to
-\(5.4\times10^{19}\) — including the pinning depth \(m=47\) of Theorem
+\(5.4\times10^{19}\) — including the pinning depth \(m=46\) of Theorem
 5(iii) — is empty as a sieve. Since \(K>A/6\), only depths near \(K\) itself
 can bite, and there §5a prices evaluation as a backward tree of cost
 \(\approx\binom AK\). The 3-adic direction is therefore closed by theorem at

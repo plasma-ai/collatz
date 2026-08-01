@@ -537,3 +537,29 @@ updated: 2026-07-29T13:41:03Z
   to RESOLVE's checklist.
 - pool10 pace: lots 1–3 delivered by ~$73 of $250 (~$24/lot, at pool9's
   pace); four-lot docket tracking under cap.
+
+## 133.3 (the clause-2 adjudication; the crew unblocked)
+
+- ATTACK **$17.51** (codex, 54.7 min, after one exit-143 retry whose
+  first attempt was unpriced) — inside the $18–40 design band at its
+  floor; a decide-the-class pose priced true and the novelty facts were
+  honest (elementary obstructions, content in the application).
+- CONVERGE overdelivered AGAIN (the §3 collapse-criterion finding + §8
+  composition forcing are the iteration's lead product; it also
+  archived a dead exit-143 predecessor seat correctly); RESOLVE found
+  two real strengthening repairs (the honest forcing charge; the
+  display-law defect in drafted AND filed digits) and closed two of
+  CONVERGE's open remainders — the staged-complete + exact-hunk shape
+  held (every OLD block applied; two needed live-wrapping re-anchors,
+  the known 2.15-lesson class).
+- REVIEW ≈ $30 to the fold (band $45–70, under): the audit engine
+  (sixteenth lineage, 24/24, ~2 min compute) + the heaviest
+  grade-correction filing yet (mcld 6 surfaces + L620 8 surfaces +
+  padic + universal_ladder + map ×2) + 4 engine installs + gates.
+  Two exit-143 events hit the detached chain (ATTACK try 1, CONVERGE
+  seat 1) — both recovered by retry/archive; the chain's
+  archive-never-adopt discipline held under real seat deaths.
+- Pricing note: a REVIEW that executes a grade correction plus a
+  claim-statement repair wave prices at $30–50 when RESOLVE stages
+  exact hunks; the double-landing band $45–70 was over-provisioned
+  this time because the manifests were execution-ready.

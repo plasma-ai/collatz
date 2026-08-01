@@ -7,7 +7,8 @@ Rebuilds every consumed constant and re-derives every displayed number:
                  up to depth 6 with jumps <= 5.
   2. Lemma B  -- the exact difference identity and the depth-bounded kill
                  threshold, against brute-force cell arithmetic at real cells.
-  3. Theorem D -- sigma_1 and sigma_2 exactly, with one-sided bracketed tails;
+  3. Theorem D -- shat_1/shat_2 partial sums (certified-bracket data for
+                 sigma_1/sigma_2, geometric tails 2^-91 / 2^-91 + 2^-140);
                  sigma_1 must equal the recorded 4/7 + 2.18e-6, and the
                  dmax(g) pattern must first fail at g = 11 with dmax = 7.
   4. Band law  -- N_r = F/(2*3^{r+1}) + O(1), checked against the certified
@@ -149,11 +150,11 @@ for g in range(G_CAP + 1):
             pow3h *= 3
         s2 += wg * Fraction(1, 2**d) * inner
 print(f"     sigma_2 = {s2}")
-print(f"     exact depth-2 kill density = {float(1 - s2):.15f}")
+print(f"     depth-2 alpha-test pass mass = {float(1 - s2):.15f}")
 check(Fraction(15721, 100000) < s2 < Fraction(15723, 100000),
       "sigma_2 = 0.15721664832... (depth-2 kill 0.84278335167...)")
 check(1 - s2 > Fraction(327, 1024) + (1 - s1),
-      "the exact depth-2 kill strictly exceeds first-jump-law + 327/1024")
+      "the depth-2 alpha-test pass mass strictly exceeds first-jump-law + 327/1024")
 check(46 * s2 > 1, "filtered growth coefficient 46*sigma_2 > 1: no enumeration crossover")
 
 # --------------------------------------------------------------- 4. band law

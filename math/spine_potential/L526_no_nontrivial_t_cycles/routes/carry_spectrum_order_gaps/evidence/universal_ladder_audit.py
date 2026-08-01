@@ -2,6 +2,11 @@
 """Bounded exact audit of universal_ladder_lemma.md (stdlib, Fractions)."""
 from __future__ import annotations
 
+import sys
+
+if sys.flags.optimize:
+    sys.exit("refusing to run under -O: assert gates are load-bearing")
+
 import argparse
 import itertools
 import json

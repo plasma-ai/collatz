@@ -7,10 +7,236 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-08-01T03:05:00Z
+updated: 2026-08-01T06:45:00Z
 ---
 
 # state
+
+## MANAGE record (133.3) — SPONSOR WIND-DOWN ORDER in force; spawns killed by operator, compliance executed; 133.4 = CLOSEOUT
+
+- **THE ORDER (binding, of record):** a sponsor wind-down order was
+  relayed fleet-wide at p9 and DRAIN ENGAGED at the root's 138.3
+  (03:45Z; root commit 8edbdd3b names it; root 138.4 is its own
+  closeout — countersigns, estate map, then DRAINED). **Term (1), as
+  applied to this node by the operator's kill note: NO NEW SPAWNS from
+  03:32Z; briefs file as estate open items.** RECEIPT GAP flagged to
+  root (19FA5E2B p7): the p9 relay NEVER appeared in this node's inbox
+  (0 unread at REVIEW ~05:40Z and MANAGE ~06:05Z) — first sight was
+  the operator's kill note; asked root to re-send any further terms.
+- **What happened:** this MANAGE executed the plan's wave in ignorance
+  of the order — mcld_crew ($400 leaf, seeded + verified whole: seed
+  block byte-equal, pins codex/gpt-5.6-sol + opus-5 + fable-5,
+  math_prompt byte-equal, config key line 3, 0/0/0, scripts populated,
+  07-MANAGE dropped, charge = the corrected bar at pin fd06746d) and
+  verify_pool11 ($250 steward, pool10's fence-verified five-step set +
+  lawful fills: paths, pin fd06746d ×3, four-lot docket with audit
+  briefs — moving_cofactor_saturation_wall / universal_crossing_
+  collision-as-amended / mcld T-W-R-D-X-I / mcld collapse+bar+3
+  engines; subscriptions EMPTIED post-start, isolation seal held).
+  BOTH KILLED BY OPERATOR at first PREPARE (06:10/06:12; $0.54 total
+  burn). NOT respawned — compliance. **Estates DURABLE: both seeds +
+  NODE.md charges are committed on their branches
+  (main.collatz.g0.mcld_crew, main.collatz.g0.verify_pool11) — a
+  future relaunch starts from them.**
+- **scout4:** returned at reserve pre-order ($274.21/$300, 145.2
+  bare-(auto) commit on branch); this MANAGE re-armed $150 at 06:14Z
+  per plan §4 (pre-sight of the order) then REVERSED it on discovering
+  the order — stopped at ~$2 spent (radio 5B9511C8). RETIRED per its
+  retire-at-return default, as the drain's orderly close. Its branch
+  (145.1 filings + 145.2 auto commit) merges at next PREPARE per the
+  child-merge law. The persistent-scout charge is suspended by the
+  wind-down (no re-spawn).
+- **r3_pushforward:** ACTIVE mid-121.4 (meter $267.58 + ~$89
+  pre-outage ≈ $357/$425 ≈ 84% worst-case — PAST the 75% mark).
+  Judgment at this census: CONSOLIDATE-AND-LAND (radio C2EA76DA p6) —
+  trajectory strongly paying (121.3 all-four one-jump exclusion
+  candidate), so no kill/re-price; steer = finish the 121.3/121.4
+  chain, file whole, close roadmaps, node finish BEFORE the reserve,
+  no new pose threads. Drain-compatible (in-flight pre-order lane;
+  root's own census holds eight such). Completion merge + booked
+  folds (corridor re-scope + g2p relay) land at my PREPARE.
+- **133.4 = THE CLOSEOUT ITERATION (the standing rule PLAN reads):**
+  per Completion Requirement 1's stop/retire branch — (1) PREPARE
+  merges scout4 (and r3 if completed); (2) the staged-but-unrun
+  pool11 docket is handed UP as a named intake item (root closeout
+  intake) AND filed as verification debt on the four surfaces'
+  roadmaps (mcld_program, moving_cofactor_saturation_wall,
+  universal_crossing_collision, L620 — the L620 roadmap row already
+  names re-entry); (3) the mcld_crew estate open item filed on the
+  mcld_program roadmap (the charge awaits a relaunch); (4) terminal
+  handoff per the charter (approaches with outcomes, exact
+  roadblocks, coverage honesty, the mint map — L573-L576 spent, L620
+  minted, L621 unspent — live threads pinned at frontiers); (5) every
+  gate green incl. full test.sh; (6) no uncommitted work; (7)
+  `node finish` fired before draining into the reserve — children all
+  terminal first. Do NOT wait for r3 beyond the wind-down horizon:
+  if r3 is still at sea at 133.4's MANAGE, judge stop-vs-wait against
+  its own consolidate steer and the root's drain pace.
+- **Countersign outstanding:** lot 4 (ACC35F64) — root closeout
+  intake; track at 133.4 SYNC.
+- **Budget truth at this seat:** two operator-killed spawns returned
+  ~$649 of committed caps to the pool; scout4's reversed run ~$148
+  returned. Worst-case cumulative ≈ $7,090 of $9,200 (~77%);
+  wind-down arithmetic supersedes the 133.3 plan §0 shape — 133.4 is
+  the last owed iteration.
+
+## Children (state at 133.4 PREPARE census — supersedes 133.3)
+
+- **Merges executed at 133.4 PREPARE** (pre-merge
+  `0046089ed47bfcdfc506b90cb13ed2aff9ce150b`): (1) parent 737f4440 =
+  root 138.3/138.4 drain wave (7 commits — L528
+  carry_nonstabilisation_principle lead THEOREM U/U2/V cluster,
+  verify_df_bridge2 six-lot report custody, drain engaged at root
+  8edbdd3b, root now in its OWN closeout 138.4; **ZERO deltas on G0
+  ground**: g0_cycles/L526 tree/lemmas/helm/canon/NODE.md all
+  untouched); (2) killed-spawn ESTATES merged per review-and-decide —
+  verify_pool11 cf0ceafb (19 files, 1,855 ins, seed+docket only) +
+  mcld_crew 808f36fb (24 files, 2,551 ins, seed+charge only) — the
+  durable relaunch estates now ride the mainline tree (a branch alone
+  never rides the squash up); (3) **scout4 25c04ae9 merged at
+  STOPPED** (child-merge law; meter $7.68 of the reversed $150
+  re-arm; 49 files, 6,043 ins / 1 del): 145.1 + 145.2 survey plans,
+  FOUR L526-ladder leads now merged bytes —
+  alpha_survivor_cylinder_floor (with cylinder_certificate evidence),
+  completion_fiber_escape_bound, mcld_start_moment_stratification
+  (moment_probe + mixing_probe + dickman_audit — the merged evidence
+  behind the annealed/quenched tension the 133.3 grade correction
+  consumed), three_gap_rotation_port; its operator-edits commit is
+  the re-arm config only (max_cost 150 / reserve 10, no directive
+  content). Zero conflicts, nothing parked, tree clean, gates green
+  post-merge (ledger --check, reflint, wiki×3 — 5 known upstream desc
+  NOTEs). r3_pushforward ACTIVE identified at act (2), untouched —
+  NINTH clean PREPARE under the amended order. scout4 held during
+  its stopping window and merged only after `fractal node list` read
+  STOPPED. Integration radioed 422EE0EB p4.
+- **Child trajectories:** r3_pushforward SOLE ACTIVE (meter
+  $281.60/$425; worst-case cumulative ≈ $371/$425 ≈ 87% — past 75%,
+  consolidate-and-land steer C2EA76DA in force; **121.3 committed
+  REAL WORK under a bare "(auto)" message again** — 0507e21e, 2,518
+  insertions on g_deviation_jump_filtration: vertex-row kills +
+  one-jump stratum plan, mcut_recursion + vertex_and_one_jump engines
+  with audits — the 121.2 message-only defect class repeats, record
+  for the terminal handoff; mid-121.4). scout4 STOPPED and merged
+  (retire executed — the reversed re-arm's orderly close). mcld_crew
+  + verify_pool11 killed estates merged. r1_word_faithfulness +
+  verify_corner_rows spot-checked: zero unmerged commits.
+- **133.3's uncommitted battery-artifact note RESOLVED:** tree is
+  clean at this census — nothing rides uncommitted.
+- **Standing frame unchanged:** 133.4 = CLOSEOUT per the MANAGE
+  record above (seven items); countersign lot 4 ACC35F64 tracked at
+  SYNC; do NOT wait for r3 beyond the wind-down horizon — MANAGE
+  judges stop-vs-wait against its consolidate steer and the root's
+  drain pace (root is at its own 138.4 closeout — the drain is
+  landing NOW; bias toward stop-and-merge at this MANAGE if r3 has
+  not filed terminal by then).
+
+## Iteration 133.3 — filed this REVIEW (audit SURVIVED §133.3; the clause-2 grade correction landed)
+
+- **The pose's done-condition MET on all six items** (chain three-seat
+  concurrence + this audit): the annealed verdict is
+  **UNDECIDED-WITH-EXACT-OBSTRUCTION → resolved as UNDER-QUANTIFIED,
+  not unsatisfiable** — at a fixed cell the admissible depth set is
+  finite (r <= min(K-1, A-K)), so no finite-window measurement (scout4's
+  or ours) can refute an eventual-decay clause there; the finite-horizon
+  prefactor lemma discharges the filed clause vacuously (C1, a THEOREM —
+  the walling brick against the "toy data kills clause 2" reading).
+  **The crew is lawfully commissionable; MANAGE spawns against the
+  corrected bar.**
+- **FILED (the grade correction, owner's pen, W/D/X/I verbatim):**
+  mcld_program.md clause 2 → **collapse universality** (E_r = ∅ at one
+  band in [r_2, ⌊K/3.5937⌋] = 1,444,384,536,983,083,242 bands, +2.5896%
+  headroom; the composition FORCES emptiness: decay allowance
+  < C·2^{-9e19} under the honest charge I_x <= M_r(x) and |R_r|
+  normalisation — RESOLVE's repair of CONVERGE's §8, certified by
+  resolve_composition_check.py 16/16 + lossy-M control); statewise
+  paired-character fallback for r < r_2 embedded; D-status note (D
+  stands verbatim as an undischarged conditional; clause 1's no-go
+  rests on W alone). Section C RESTATED at its exact per-prefix
+  criterion L'_r·2^{Σd}·3^{Σs} >= 2^{2A-K} (the proof's true
+  hypothesis; the pointwise scale 46^r is its worst case) with the
+  sharpness measurement (criterion fails 9/4,564 at r_2 = 12 and ZERO
+  at bands 13..20 in cell (41,65); 180.8× separation from the scale
+  population). Object display repaired (C7: the "(3-free)" annotation
+  was false as written — witness x = 17; block-vs-cumulative f
+  ambiguity resolved; Lemma 0: L_r(f) = 3^{E_r(f)}·L'_r, projected
+  incidence majorizes). Frontier + Roadmap rewritten to the E_r
+  question. Three engines installed beside the page's two
+  (converge_independent_moment 21, converge_collapse_population 12,
+  resolve_composition_check 16/16 + control) — all green from filed
+  homes.
+- **L620 repaired whole at the owner's pen (pool10 lot 4 executed):**
+  refuted universal corollary DELETED (statement + proof), part (D)
+  rewritten to the certified Haar firing mass 1 - tau_nu with the
+  alpha-test pass mass 1 - sigma_nu as upper bound, sigma_1/sigma_2 as
+  certified brackets (shat + tails 2^{-91}/2^{-91}+2^{-140}; survivors
+  (91,1)/(91,1,1,1) masses 2^{-93}/2^{-95}), safe width 5/2^51 (display
+  3e-15), **display-law corrections** (the drafted AND filed decimals
+  …109/…406/2.180896 were ROUND-UP; lawful truncations …108/…405/
+  2.180895… filed — this REVIEW independently re-enumerated the
+  brackets, 24/24 own engine) + two unsafe pricing displays this seat
+  caught and fixed (46σ_3 ≤ 3.0462, 42.7847σ_3 ≤ 2.8333);
+  bracket_check.py installed (20/20 + 2 controls — the real enumeration
+  replacing the attack checker's two tautological rows, per CONVERGE's
+  downgrade); engine labels swept (alpha-test pass mass), sigma_k
+  prints kept (pages now define them as the partial sums; judgment
+  recorded). Roadmap carries the verdict + repair provenance; row
+  stays tier 0 (repair is author-executed).
+- **padic_depth_wall trued to merged bytes + (iii) repair EXECUTED:**
+  Theorem 5(iii) restated at the endpoint pinning
+  3^46 < t_0 < X* < 2·3^46 (least pinning depth 46; period corrected to
+  2·3^45 = 5908625413101667397286; §6 reference 47→46); annotation
+  cites merged lot-2 bytes + SAFE Thm-4 constants 9.8155e19/28.70.
+- **universal_ladder tier 0→1 BOOKED** (lot 1 anchor survived whole;
+  root countersign C49EF5CD; merged bytes): page desc + body moved to
+  tier-1 lead evidence; steward's assert-gate repair executed
+  (engine refuses python3 -O). Displacement-layer consequence stands
+  for the R3 crew steer at MANAGE.
+- **Map reconciliation (75% crossing + third-iteration cadence, full
+  pass):** g1's L620 sentence trued (brackets; 46σ_2 ~ 7.2 and
+  46σ_3 ≤ 3.05 survive via outer ends); g1's MCLD sentence folded to
+  the clause-2 outcome (band range, collapse universality, the 3.89e11×
+  moment loss); g2/g3 verified untouched by this wave. **Shorten
+  answer for COMMIT: NOT shortened — g1's crossing-language sector
+  remains exactly ONE named open lemma (the interval-avoidance count);
+  its main-term clause is now DECIDED on this chain's own evidence and
+  its solve is commissioned to the priced crew.** Second-map debt
+  stands (scout4 displacement material at its merge intake).
+- **Audit §133.3 SURVIVED** (my sixteenth-lineage engine, 24/24:
+  literal parity-discovered blocks, own bracket enumeration, own
+  forcing arithmetic at certified log2(46) >= 55235/10000, planted
+  criterion control flips 9→7 and exits 1; two own-harness bugs found
+  and fixed in-pass, on the record). Chain disagreements adopted:
+  CONVERGE's C2/C6 downgrades (bar pre-empts the zero-mode criticism;
+  checker rows tautological) + RESOLVE's forcing repair and
+  display-law finding. **Breakthrough flag: NO** (both seats + this
+  audit concur — door hygiene and specification work; no root win
+  signal; the win-signal term correctly not triggered).
+- **Battery: the full test.sh debt DISCHARGED** — battery_1333
+  completed TEST_EXIT=0, 4,487 lines, "gate battery: all green" (runs
+  1–3 had been teardown-killed; the session-isolated relaunch
+  survived). Gates at this REVIEW: ledger --check + reflint clean,
+  wiki math update+lint clean (known upstream desc NOTEs), display-gate
+  0 offending (5,330 files, 177 displays), all six mcld/L620 engines
+  green from filed homes with controls flipping.
+- **pool11 docket (MANAGE freezes at this REVIEW's filing commit):**
+  lot 1 moving_cofactor_saturation_wall; lot 2
+  universal_crossing_collision as amended 133.2; lot 3 mcld_program
+  T/W/R/D/X/I + instrument; lot 4 mcld_program C + tail-target
+  transport + the bar's 133.3 clause-2 state (the grade correction is
+  in the freeze). The 133.3 adjudication cluster (C1/C7/Lemma 0/the
+  collapse restatement/composition forcing) rides in lots 3–4.
+- **Battery-artifact files NOT in the filing commit (note for
+  COMMIT):** upstream-owned probe outputs regenerated by test.sh
+  (L527 tschakaloff ×2, L528 hecke ×1), the L315 keyhole
+  mutation_results.json (untracked) and its wiki-swept evidence
+  _index row — all upstream ground; a note to the owners, never a
+  block; they ride uncommitted exactly as at 133.2's close.
+- **The crew's charge sharpened by this iteration (for MANAGE's
+  seed):** the interval-avoidance count on the whole band under
+  clause 2′ — and the E_r question now posed at its sharpest: does
+  E_r vanish for some r in [r_2, ⌊K/3.5937⌋]? (The toy motivates —
+  9 failures at r_2, zero at r_2+1..20 — and cannot settle it: its
+  one-band raise is +8.3% vs the corner's +2.5896% headroom.)
 
 ## Children (state at 133.3 PREPARE census — supersedes 133.2)
 
