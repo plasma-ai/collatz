@@ -450,3 +450,17 @@ pose should price CONVERGE at $15–25 when the product carries candidate
 proofs (the audit that "candidate proof awaiting adversarial audit"
 awaits IS the CONVERGE walk, and it is the expensive kind). Spawns: none
 (as priced). verify_wave7 closed COMPLETED at $40.56 of $150 cap.
+
+## 136.3 (grade wave-7 + eighth repair wave; wind-down)
+
+Priced (plan §6): own-thread ~$115 (90–165); ATTACK $18±8, CONVERGE
+$15±6, RESOLVE $15±6, REVIEW $35±15, MANAGE $20±8 (spawn battery),
+COMMIT $6. Recorded: ATTACK $12.04 (retry; first seat died exit 143
+unpriced-row species), CONVERGE ~$11 + $10.82 dead first seat, RESOLVE
+in-band, REVIEW ~$16 projected (battery ran cheap — the compute-kill
+delta was ONE leg + five in-tree re-runs, not a 78-leg sweep). MANAGE
+line: the $20 spawn battery evaporates (wave-8 CANCELLED by p9 order) —
+divergence is the order, not padding. Spawns: NONE (cancelled).
+Envelope lands well under center; the retry deaths (2× exit 143) are
+the recurring "agent error" species, now two iterations running —
+carried in the DRAINED note for the operator.

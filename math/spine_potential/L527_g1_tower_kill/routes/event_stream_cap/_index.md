@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-31T11:45:00Z
-updated: 2026-07-31T19:18:38Z
+updated: 2026-08-01T05:18:25Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/event_stream_cap
@@ -26,7 +26,8 @@ updated: 2026-07-31T19:18:38Z
 dictionary cases, both cluster quotients, unbounded overlap and maximal-pin
 carry families, finite-seed supply absorption, the identification
 criterion with its bounce witness, the parity lock, the lock-margin
-sweep, the exact corridor comparisons, and four mutation controls.
+sweep, the exact corridor comparisons, four mutation controls, the
+SUPPLY-ZERO equality-family sweep, and the lock-sign basin family.
 
 ***
 
@@ -41,6 +42,16 @@ value-chart address of both faces is link 5 of
 Reopening requires an inter-event theorem that excludes the zero-supply H1
 tail by a mechanism not equivalent to the pin-deficit or tracking
 dictionary lane.**
+
+**Wave-7 verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
+verifier report commit `61bdc604`).** Two surfaces are distinguished.
+The frozen BUNDLE package was **refuted-as-stated**: SUPPLY-ZERO's proof used a
+false strict boundary attained by `(n,N)=(2,1)`, and the positive-realization
+equivalence omitted the eventual negative sign, admitting `1^∞` with seed
+`−1`. The five-row table, corrected absorption argument, IDENT/local/tail, and
+gap-one corridor impossibility were **refutation-failed** under the disjoint
+pass. The weak boundary and sign clause below are author repairs. Later bytes
+inherit neither candidate verdict and no promotion is asserted.
 
 ## The event dictionary (retained)
 
@@ -109,8 +120,18 @@ Writing `y_N = n + h_N = 2^N k_N`:
 > `N >= N_0 <= bit_length(n+1) + 2`.
 
 Two-line proof: `h` moves only by `0, ±2^N` (the one-step table above), so
-`|h_N| <= 2^N` and `0 <= k_N = (n+h_N)/2^N < n/2^N + 1`; thus `k_N ∈ {0,1}`
-once `2^N > n`. The value `1` cannot persist: it survives only through the
+`|h_N| <= 2^N` and `0 <= k_N = (n+h_N)/2^N <= n/2^N + 1`; the
+weak bound is sharp at `(n,N)=(2,1)`, where `h_1=2` and
+`k_1=2=n/2+1` — and it is attained exactly on the family
+`1 <= N <= v_2(n)`: below the first odd letter `O_N = 0`, `M_N = 1`,
+`q_N = 0`, `x_N = n/2^N`, so `k_N = n/2^N + 1` identically; conversely
+equality reads `h_N = 2^N`, i.e. `C_N = 2^N(3^{O_N} + q_N − 1)`, while a
+first odd letter `e_0 < N` gives `v_2(C_N) = e_0 < N` (the terms of
+`C_N` carry pairwise distinct 2-valuations), forcing `3^{O_N} + q_N = 1`
+— impossible once `O_N ≥ 1`
+(`evidence/supply_zero_equality_family.py`). Once `2^N>n`, its right
+side is `<2`, so `k_N ∈ {0,1}`. The value `1` cannot persist: it
+survives only through the
 maximal-pin even wrap `q_N = 3^{O_N}−1`, which sets `q_{N+1} = 0`, making
 `x_{N+1}+1 = 3^{O_{N+1}}` odd, so the next letter is even with
 `0 = q < 3^{O_{N+1}}−1`, and the ordinary even row sends `k` to `0`.
@@ -232,7 +253,19 @@ Corollary worth stating, because it is the same fact in this face's own
 coordinates and it is a **restatement, never a reduction**: a word is
 realized by a positive integer iff `h_N` is eventually constant and
 negative, and then `n = −lim h_N`; equivalently iff eventually `q_N` is
-even at every odd letter and odd at every even letter. This is
+even at every odd letter and odd at every even letter **and the eventual
+constant `h` is negative**. The sign clause is sharp: `w=1^∞` has
+`q_N=0` and `h_N=+1` at every clock, so the pin-parity lock holds but
+`ν(w)=−1` and its unique seed is not positive. Sharp, and a family,
+not a point: at `Λ = 1` the dictionary reads
+`ω_N = 1 ⟺ k_N ≡ q_N (mod 2)`, so the lock at `N` is exactly "`k_N` is
+even", and `h` is eventually constant iff `0 ≤ x_N + 1 < 3^{O_N}`
+eventually — among negative seeds that forces the orbit into the fixed
+point `−1`, so the lock holds with a **positive** eventual constant
+`h = −ν(w)` on exactly the words of the `−1` basin. `w = 1^∞` is that
+basin's fixed point; `−3, −11, −43, −171, …` and every `−2^k` are
+further members, and negative seeds outside the basin never lock
+(`evidence/lock_sign_family.py`). This is
 [[spine_potential/L527_g1_tower_kill/routes/pin_deficit_ledger/_index|pin_deficit_ledger]]
 item 4's "the horn in deficit form" in the pin-parity coordinate, and it
 is filed as such — not as a new statement.
@@ -340,6 +373,14 @@ From this directory after the evidence files are installed:
 ```sh
 python3 evidence/main.py --output-dir /tmp/event-stream-cap-check
 python3 evidence/util/probe_residue_lock.py --output-dir /tmp/event-stream-cap-check
+python3 evidence/wave7_repair_guard.py /tmp/event-stream-cap-wave7.json
+! python3 evidence/wave7_repair_guard.py /tmp/event-stream-cap-strict.json --require-strict-bound
+! python3 evidence/wave7_repair_guard.py /tmp/event-stream-cap-lock.json --accept-lock-as-positive
+python3 evidence/supply_zero_equality_family.py /tmp/event-stream-cap-family.json
+! python3 evidence/supply_zero_equality_family.py /tmp/event-stream-cap-family-mut.json --claim-single-point
+python3 evidence/lock_sign_family.py /tmp/event-stream-cap-basin.json
+! python3 evidence/lock_sign_family.py /tmp/event-stream-cap-basin-mut1.json --treat-lock-as-positive
+! python3 evidence/lock_sign_family.py /tmp/event-stream-cap-basin-mut2.json --claim-lock-only-at-one-inf
 ```
 
 Both drivers accept their output destination as an argument and write exact

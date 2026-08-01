@@ -34,9 +34,9 @@ what is recorded here is its consequence for this corpus's tape route.
 ## Independent grading fold
 
 This repair folds the independent verifier ruling at frozen pin
-`89da162e0e860cd1f33198fa0d9eb0bb927b322a`
-(`.fractal/main.collatz.research.verify_weld_wave/memory/verification_report.md`,
-report commit `1703e424`). The audit independently reconstructed the
+`89da162e0e860cd1f33198fa0d9eb0bb927b322a` (report commit `1703e424`);
+the adopted verifier leg and its candidate record are preserved at
+`evidence/verify/`. The audit independently reconstructed the
 periodic formulas and the structured-weld consequence rather than trusting
 the package's evidence output; its subscription table was empty, its inbox
 remained sealed at 0/0, and it read committed-byte archives. It preserved
@@ -156,10 +156,11 @@ scratch copies; each must exit nonzero at its named check.
 **ADOPTED — note grade, rank 4 of this intake.** TIF\* on the
 eventually-periodic class is classical and holds outright; the record's
 scope clause is carried into this grade verbatim: the record excludes
-eventually periodic words from the TIF\* class — "It does **not** bound
-anything on the aperiodic class, and it must never be cited as progress
-toward TIF\* itself." The value adopted is exactly the novelty framing
-the record fixes: any TIF\* fragment on a named word class must be
-beyond eventually-periodic to count — the framing the
+eventually periodic words from the TIF\* counterexample class — the
+`1110` witness is eventually periodic and satisfies TIF\* — "It does
+**not** bound anything on the aperiodic class, and it must never be
+cited as progress toward TIF\* itself." The value adopted is exactly
+the novelty framing the record fixes: any TIF\* fragment on a named
+word class must be beyond eventually-periodic to count — the framing the
 [[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
 lead's novelty note already leans on. Tier 0.

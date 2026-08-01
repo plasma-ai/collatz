@@ -38,10 +38,11 @@ obstruction with its kill tests, not a promotion.
 ## Independent grading fold
 
 **Candidate verdict: refuted-as-stated on the frozen surface at pin
-`89da162e`.** The fresh-context report is
-`.fractal/main.collatz.research.verify_weld_wave/memory/verification_report.md`
-(report commit `1703e424`). Its subscription table was empty, its inbox
-remained sealed at 0/0, and it read committed-byte archives.
+`89da162e`.** The fresh-context ruling is folded at report commit
+`1703e424`; the adopted verifier leg and its candidate record are
+preserved at `evidence/verify/`. The verifier's subscription table was
+empty, its inbox remained sealed at 0/0, and it read committed-byte
+archives.
 
 The report retained Lemma 0 on the classical-import reading, Lemma 1,
 clauses (a)--(d), the exact 249,944/524,288 census, the coherence identity

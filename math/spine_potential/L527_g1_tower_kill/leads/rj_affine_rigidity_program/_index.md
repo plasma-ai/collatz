@@ -39,6 +39,15 @@ both are proved. This entry is **weaker-but-informative** toward
 positive-entropy stratum of H1, per orbit and ineffectively. It says nothing
 about zero entropy or G2'.
 
+**Wave-7 verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
+verifier report commit `61bdc604`).** Two surfaces are distinguished.
+The frozen WSTAR package was **refutation-failed** under a structurally
+disjoint local-guard and residue-inversion pass. The guard-drop, pd-depth,
+horizon, repeated-language, and finite-cylinder claims survived; the page's
+positive-integer nonclaim was respected. This candidate verdict attaches only
+to the frozen bytes and asserts no promotion. The integer-restricted successor
+remains open and inherits no conclusion from the positional witness.
+
 ## Would deliver
 
 For a positive-integer orbit satisfying H1, extract a positive-entropy

@@ -3266,3 +3266,95 @@ seat.
 - **Budget:** registry $4,245.69; harness session pool ≈ $3,994. PLAN
   prices against the LOWER reading (136.1 rule). No child cap
   outstanding.
+
+## 136.3 fold (REVIEW, 2026-08-01) — the wind-down iteration
+
+- **WIND-DOWN ORDERS (p9, verbatim-read at this seat): 9A675D71
+  (captain) + 5AECE990 (root).** Effects executed: plan §5.1 wave-8
+  steward spawn CANCELLED (no spawns/re-arms from order time); estate
+  map written to `memory/state.md` (the closeout deliverable — claims,
+  tiers, verification docket, ranked walls, artifact map, start-here);
+  COMMIT owes the root report + the operator `DRAINED:
+  main.collatz.research` signal (drafts in resolve staging). MANAGE:
+  census only — 14/14 children terminal, nothing to relay the order to.
+- **The 136.3 pose came home whole (audit SURVIVED, audits.md 136.3).**
+  Wave-7 grading CONCUR executed on all four lots (graded at PLAN from
+  report bytes, three decisive grounds re-derived by own arithmetic;
+  root countersign 159CAC24 landed mid-iteration and independently
+  confirmed all three). The eighth repair wave FILED whole (33 files,
+  byte-exact from RESOLVE's staging, `git apply` at root + `diff -r`
+  verified): K target-sign + class relabel + (VI) conditionality,
+  D S₂-right module = g_k·Z[1/2]² + consistency note, E weak boundary
+  (equality family exact) + eventual-negativity clause (lock ⟺ k_N
+  even; −1-basin family), four two-surface (V) records at pin 27137c35,
+  PERTIF ordered repairs + two sibling pin mirrors (tape_weld_dichotomy,
+  minimal_gap_object). Four NEW red-capable evidence legs; all legs +
+  guards + keepers green from tracked homes at this seat; six new
+  mutations fire (direct runs).
+- **Lead finding (VII⁗), the iteration's margin:** (VII″)'s carry is
+  the orbit point (`k_p = x_{e_{p+1}}`, a two-line rearrangement of the
+  cylinder identity); bounded carry ⟺ eventually periodic; the (IX)(e)
+  nonvacuity gap priced at ZERO on the discriminated class; enemy-class
+  criterion uniformly violated by margin ≥ 1. Consequence (c) is a
+  walling-brick candidate: no cross-place comparison built from the
+  (VII″) carry constrains the class beyond the cylinder identity.
+  CONVERGE authored it; RESOLVE fixed its label collision ((VII‴)
+  already taken — filed as (VII⁗)) and supplied the converse argument;
+  REVIEW walked both directions by hand. Tier 0; NOT a breakthrough
+  (all three seats concur — the engine is the cylinder identity).
+- **Battery disposition (compute-kill law):** touched main.py set vs
+  merge-base 40822e1a = 78 legs = the 77 certified cumulative at 136.2
+  + sunit main.py (this seat, green). The five certified legs inside
+  this filing's trees re-ran green at this seat on FILED bytes (the
+  face-anchor risk answered); the other 72 have zero bytes changed in
+  scope.
+  Gates all green (ledger --check, reflint, display-gate 0/176, wiki
+  lint math 532 notes = one pre-existing warning REMOVED by the K desc
+  trim). Zero output-snapshot drift (deterministic legs reproduced
+  committed snapshots).
+- **Chain provenance quirk (recorded):** both ATTACK and CONVERGE first
+  seats died exit 143 and completed on retry; the retry records are the
+  audited subjects, both fresh-stamped. My own first mutation-loop read
+  a false exit-0 six-for-six (zsh loop bug — the 136.2 paraphrase-bug
+  species); direct per-command re-runs are the evidence.
+- **Mint map: NO CHANGE** (L585/L586 spent; L668–L682 held, zero
+  minted). No door walled, no tier moved, no roadmap pointer.
+- **Verification docket for the next leg** (promotion candidates —
+  flag, never fire; wave-8/9 cancelled by the drain): the five bundles
+  listed in `memory/state.md` § verification docket. Every repaired/
+  extended byte from 136.1/136.2/136.3 is tier-0 author work until a
+  fresh-context pass runs.
+- **CS-R stays HELD** (no tracked filing on this branch; root told in
+  the COMMIT radio). Standing queue unchanged, honestly NOT-EXECUTED,
+  named in the estate map.
+
+## 136.3 MANAGE census (2026-08-01) — under the wind-down order
+
+- **Subtree: 14 children, ALL TERMINAL** (13 completed +
+  mc_universality_gap exited-at-reserve $228.60/$250), read from
+  `fractal node list` at this seat: every spend recorded, zero unpriced
+  rows, zero stalls, zero active/paused lanes, zero unmerged work
+  (verify_wave7's outward merge landed at 136.3 PREPARE). Inbox 0
+  unread at census open.
+- **Drain-order execution at this seat (9A675D71/5AECE990, p9):**
+  (1) NO SPAWNS — the plan §5.1 wave-8 verify steward is CANCELLED on
+  the order, confirmed at this census (the priced $150 never leaves the
+  budget; the five-bundle verification docket rides
+  `memory/state.md` for the next leg). No re-arms. (2) Relay to active
+  descendants: NONE EXIST — nothing to relay; sealed stewards: none
+  running. (3) Backlog grading: none outstanding — wave-7 was graded at
+  this iteration's PLAN and the repairs landed at REVIEW; no delivered
+  steward report is ungraded; all keeper legs are ADOPTED in-tree at
+  their pages' `evidence/verify/` (byte-checked against commit
+  61bdc604 at REVIEW).
+- **Scout: never armed; the eighteenth-consecutive hold is now
+  PERMANENT BY ORDER** (no new spawns under the drain). Recorded as a
+  judged wind-down state, not a budget reflex — the standing queue and
+  CS-R ride the estate map as named open intake for the next leg.
+- **Steering radios: none owed** (no child running, no re-aim, no
+  wind-down to signal). Escalations: none — COMMIT sends the two owed
+  radios (root report + operator DRAINED signal, drafts in resolve
+  staging).
+- **Subtree ledger at close: $795.51 total child spend against
+  $2,500 of armed caps across 14 lanes (ten at $150, four at $250);
+  zero open caps outstanding.**

@@ -2,8 +2,9 @@
 """Exact checks for the page's carry-pricing and compression results.
 
 N1  the carry-pricing law: conditional on a word on the page's FLOOR-critical
-    band also satisfying B = n, the 2-adic carry k_p = -R_{p+1} T_p is
-    unbounded.  This checker does not exhibit such a B = n word.
+    band also satisfying B = m (hence plus-lane seed `nu=-m`, not a
+    positive enemy), the 2-adic carry k_p = -R_{p+1} T_p is
+    unbounded.  This checker does not exhibit such a B = m word.
 
 N2  the compression law: for a truncate-and-periodize approximant v = u pi^inf
     matching w through one-index P, the compression ratio
@@ -81,10 +82,11 @@ def block_map(word: str) -> tuple[Fraction, Fraction]:
 # and proves the exact bracket  ((i+2)/2)^c <= R_i < 2 ((i+2)/2)^c   for the
 # block-start deficits R_i.  For c = 2 the FLOOR series converges.
 #
-# (VII'')'s carry, when B = n, is  -k_p = R_{p+1} T_p.  We evaluate that exactly
+# (VII'')'s carry, when B = m, is  -k_p = R_{p+1} T_p.  We evaluate that exactly
 # on the c = 2 critical bracket and show the resulting conditional lower bound
-# grows.  No critical-band word with B = n is supplied here, so this does not
-# prove that bounded carry is unnecessary on the target class.
+# grows.  No critical-band word with B = m is supplied here, so this does not
+# prove that bounded carry is unnecessary on the opposite-sign
+# completion class (`ν=-m`).
 
 
 def integer_log2_floor(num: int, den: int) -> int:
@@ -220,12 +222,12 @@ def run_n1() -> dict[str, object]:
         ),
     )
     check(
-        "N1d conditional B=n critical-band carry lower bound is unbounded",
+        "N1d conditional B=m critical-band carry lower bound is unbounded",
         Fraction(*growth_rows[-1]["lower_bound"])
         > 10 * Fraction(*growth_rows[0]["lower_bound"]),
-        "conditional on B=n, the (CP-c) identity -k_p = R_{p+1} T_p and the "
+        "conditional on B=m, the (CP-c) identity -k_p = R_{p+1} T_p and the "
         "critical bracket force |k_p| -> infinity.  This checker supplies no "
-        "critical-band B=n witness, so it does not establish non-necessity of "
+        "critical-band B=m witness, so it does not establish non-necessity of "
         "bounded carry; the exact usable criterion remains k_p=o(R_{p+1})",
     )
     return {"bracket_rows": bracket_rows, "growth_rows": growth_rows, "c": c}

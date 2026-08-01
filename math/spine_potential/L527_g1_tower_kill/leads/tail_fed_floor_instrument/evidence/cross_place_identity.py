@@ -107,6 +107,7 @@ def main() -> dict[str, object]:
                 "word": name,
                 "closed_value": pair(B),
                 "integer_target": expected,
+                "target_orientation": "m=lim positive partial sums; plus-lane seed nu=-m",
                 "identity_checks": checks,
                 "v2_difference_first_last": [valuations[0], valuations[-1]],
             }
@@ -151,10 +152,10 @@ def main() -> dict[str, object]:
             "R_times_T": products,
         },
         "algebraic_consequences": {
-            "exact_limit": "k_p/R_(p+1) -> B-n because T_p -> 0",
-            "if_B_ne_n": "|k_p|/R_(p+1) -> |B-n|",
-            "exact_criterion": "B=n iff k_p/R_(p+1) -> 0",
-            "bounded_carry": "sufficient for B=n, not proved necessary",
+            "exact_limit": "k_p/R_(p+1) -> B-m because T_p -> 0",
+            "if_B_ne_m": "|k_p|/R_(p+1) -> |B-m|",
+            "exact_criterion": "B=m iff k_p/R_(p+1) -> 0",
+            "bounded_carry": "sufficient for B=m, not proved necessary",
         },
     }
 

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:18Z
-updated: 2026-07-29T13:25:28Z
+updated: 2026-08-01T05:41:39Z
 ---
 
 # memory
@@ -24,5 +24,10 @@ ledgers.
 [[process_notes|process_notes]]: Standing process rules this node has adopted from its own
 verdicts, the mint map, and the open threads and intake items the
 next PLAN consumes.
+
+[[state|state]]: The chartroom's estate map (wind-down closeout): every claim and
+matured surface this node owns with tier and one-line status, the
+ranked open questions with their named walls, where every key
+artifact lives, and the start-here paragraph for the next leg.
 
 ***
