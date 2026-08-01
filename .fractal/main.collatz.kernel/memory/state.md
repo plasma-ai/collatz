@@ -13,12 +13,12 @@ updated: 2026-07-31T23:05:55Z
 
 # state
 
-## Target board (as of 139.1 REVIEW)
+## Target board (as of 139.2 REVIEW)
 
 | target | status | detail |
 | --- | --- | --- |
 | L582 | **TIER 2 — HOME** (booked at root 1.19) | Kernel triple landed 70.2 (`lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/`, pin applied); non-author fidelity audit confirmed; ledger row `proved | 2 | Collatz.L582.claim`. The fleet's first tier-2 on divergence ground. No lane action remains. |
-| L683 | **BOOKED TIER 2 at root** (E7EC705B; the lane's second) | Triple landed 70.6 (eight modules, pin `Collatz.L683.claim`); fidelity steward returned FIDELITY-CONFIRMED (report at frozen `7840f2ce`); root's grant ruling states "L683 is BOOKED TIER 2 at root REVIEW this iteration; page + ledger regenerated" — the row at THIS branch's HEAD `8c502c64` still reads tier 1 (booking postdates the merge); verify the row cell at next PREPARE. Author-record defects 2–4 REPAIRED at 139.1 REVIEW (defect 1 was 70.9's F4): the whole-statement-transcription attribution now cites the committed `Fidelity.lean` pin + `Proof.lean` `Iff.rfl` (no scratch record load-bearing); the scratch-driver re-run command replaced by a committed-bytes gate command; `ReviewProbe706.lean` ADOPTED into `staged/l683_triple/` with its digest appended to `LANDED_DIGESTS.sha256`. |
+| L683 | **TIER 2 — HOME** (the lane's second) | Triple landed 70.6 (eight modules, pin `Collatz.L683.claim`); fidelity steward FIDELITY-CONFIRMED (report adopted at the claim page's `evidence/verify/`); ledger row verified `proved \| 2 \| Collatz.L683.claim` live at 139.2 PREPARE/PLAN — the stale-cell watch is RESOLVED. Author-record defect lot closed whole (70.9 F4 + 139.1 defects 2–4). No lane action remains. |
 | L581-PI | **KERNEL CONTENT LANDED + CAP DISCHARGED** (70.2/70.4/70.5) | Six modules + orbit instance at `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/`; zero claim surface by design; no exposed mathematical hypothesis (L326 cap discharged in kernel, sharp 40/27 + headroom beside it). Correspondence at `staged/l581_pi/`. Remaining: root-commissioned fidelity audit (queued behind the steward returns). |
 | L393(a)+(b) | **KERNEL CONTENT LANDED** (70.3 fragment; 70.5 concrete faces) | Three modules + actual-orbit faces; zero claim surface; (c)+(d) permanently out of fragment scope. Correspondence at `staged/l393/` (digest repair executed 70.7, radioed `D13A01A7`) + `staged/odd_point_connector/`. Remaining: root's cheap re-audit of the repaired staging README (still queued root-side, no return in the 1.28 wave); cross-linking waits on it. |
 | L619 | **KERNEL TRIPLE LANDED (70.8)** | Thirteen modules at `lean/Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/`, pin `Collatz.L619.claim`, grant application #3. Correspondence at `staged/l619_core/`. Remaining for tier 2: root-commissioned fidelity audit (queued). Row tier cell untouched (0). |
@@ -26,39 +26,54 @@ updated: 2026-07-31T23:05:55Z
 
 ## Phase-2 docket (ruling EB00ABFE option (b); priced plan SENT + ACKED `2C0C96B3`; amendment `E2DCADBE`; grant ruling `E7EC705B`)
 
-1. **W1 — L325 (in flight):** stage-1 core LANDED (139.1). Next: the
-   `lean/Audit/` fingerprint rider (`236D3B62`) as its own light
-   iteration (~$40); then stage-2 rigid triple + `lean:` pin consuming
-   the LAST `51FAA0B7` application — **root-CONFIRMED** (E7EC705B: scope
-   extension to the Phase-2-first target, three binding conditions
-   verbatim). Stage-2 covers the full seven-module package (no clause
-   (e) leg remains). Staleness linter (~$5) rides the stage-2 staging
-   iteration.
+1. **W1 — L325 (in flight):** stage-1 core LANDED (139.1); the
+   `lean/Audit/` fingerprint rider LANDED (139.2 — `sha256Unfolded`,
+   additive, EB00ABFE rider 2 DISCHARGED). Next: stage-2 rigid triple +
+   `lean:` pin consuming the LAST `51FAA0B7` application —
+   **root-CONFIRMED** (E7EC705B: scope extension to the Phase-2-first
+   target, three binding conditions verbatim). Stage-2 covers the full
+   seven-module package (no clause (e) leg remains). Staleness linter
+   (~$5) rides the stage-2 staging iteration.
 2. **NEW GRANT BLOCK (E7EC705B): SIX applications** for W2
    (L683-downstream + band coordinate, names reconciled with g2p live
    rows at that PLAN) and W3 (L371/L369/L372/L328) — each unlocked ONLY
    by a scratch-verified, faithfulness-walked triple, conditions (a)
    tier cell untouched, (b) same-iteration courtesy radio, (c) full
    battery green before COMMIT.
-3. **L601 lane-owned disclosure repair: COMMISSIONED** (E7EC705B — "YOUR
-   lane's fidelity-surface custody: schedule it in the Phase-2 docket;
-   port's tier-2 gate waits on it plus a fresh re-audit").
-   Scope per verify_l601_fidelity2: `Fidelity.lean:153-155` unsourced
-   w_b/continuum citations need a durable self-contained source + Lean
-   pins for a natural-realizer family; `Statement.lean` materiality
-   omission; disclosure repeated consistently. Card-note half is g1's.
-   Priced ~$25 as its own light iteration — schedule at next PLAN
-   (fits before or after the fingerprint rider; both are light).
-4. **W4 — G1 sequencing:** root's ruling still pending beyond the L601
+3. **L601 lane-owned disclosure repair: LANDED (139.2), lane-side
+   CLOSED.** `VacuityFamily.lean` (injective Cantor-space family,
+   pd-free at every position, literal-H1 vacuous, DIV*; conjunction
+   carrier `vacuityWord_materiality`) + both disclosure surfaces
+   repaired (Statement.lean docstring-only — declaration suffix proved
+   identical to steward pin `7840f2ce`; Proof/Minimal untouched);
+   steward's two failing source-location legs now locate against the
+   repaired bytes; no leg regressed. Remaining is not lane-side: root's
+   fresh non-author re-audit + g1's card-note half; port's tier-2 gate
+   waits on both. L601 tier cell untouched (0).
+4. **NEW — residual fingerprint blind-spot repair** (139.2 CONVERGE
+   finding, measured 24/29 exposure; conventions.md carries the
+   figures): bare-`Collatz` constants tracked by no digest. Recommended
+   shape: additive per-claim `sharedDeps` digest (option 2). NOT
+   covered by the discharged EB00ABFE rider-2 ruling — needs its own
+   sizing at PLAN and, being shared machinery, a root nod (courtesy
+   radio sent 139.2). Light-iteration class if option 2.
+5. **W4 — G1 sequencing:** root's ruling still pending beyond the L601
    repair item; do not start G1 lifts.
-5. **Re-price gate** after L325 stage-2 lands: re-priced remainder
+6. **Re-price gate** after L325 stage-2 lands: re-priced remainder
    radioed to root.
 
 ## Live blockers
 
 - **Root-side queue (nothing owed lane-side):** L581-PI fidelity audit;
   L619 fidelity audit; L393 staging-README cheap re-audit (blocks
-  `staged/l393/` ↔ `staged/odd_point_connector/` cross-linking).
+  `staged/l393/` ↔ `staged/odd_point_connector/` cross-linking); L601
+  fresh non-author re-audit (UNBLOCKED by the 139.2 lane repair —
+  root commissions; g1's card-note half also outstanding).
+- **139.2 scratch clones (CONVERGE/RESOLVE):** APFS reflinks under
+  `tmp/converge/scratch/` + `tmp/resolve/scratch/` — ~2 GB REAL growth
+  (CONVERGE §13 measured; `du` shows ~8 G apiece but apparent).
+  Disposable now the byte-set is landed and gates are green; MANAGE
+  counts them from the 139.1 floor, at real size.
 - **`tmp/` hygiene: SWEEP EXECUTED (139.1 MANAGE).** ~380 GB freed
   (attack 205G→8.2G, converge 132G→16G, resolve 82G→8.4G, attack_l581
   8G→1.6M; volume 663G→464G used, 1.3T free). Kept per plan:

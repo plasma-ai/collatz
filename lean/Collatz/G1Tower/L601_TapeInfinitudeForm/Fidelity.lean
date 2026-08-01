@@ -7,7 +7,7 @@ the archimedean filter, the `WithTop` all-ones boundary, the repaired H1
 quantifier order, and the `PadicInt.appr` digit ledger. Concrete boundary
 probes cover the all-even word, the all-ones word, and an even positive seed.
 -/
-import Collatz.G1Tower.L601_TapeInfinitudeForm.Proof
+import Collatz.G1Tower.L601_TapeInfinitudeForm.VacuityFamily
 
 open Filter Topology
 
@@ -150,11 +150,35 @@ example : WordH1 (fun _ => true) := by
 /-- The pd-free vacuity boundary: `WordH1` is the literal implication-form
 predicate, so it is vacuously true on any word whose pd positions are
 eventually absent — the deliberate reading on every Boolean stream, distinct
-from a recurrence-presupposing reading (the fidelity report's `w_b` family
-exhibits a continuum-sized pd-free stratum inside the DIV*–H1 hypothesis
-class). -/
+from a recurrence-presupposing reading. This boundary is material:
+`VacuityFamily.lean` defines the injective `vacuityWord` family, every member
+of which has no pd position and satisfies both `WordH1` and `DivStar`. Thus its
+range is a continuum-sized pd-free stratum inside the unrestricted DIV*–H1
+hypothesis class. -/
 example (w : Word) (K₀ : ℕ) (h : ∀ k, K₀ ≤ k → ¬ WordIsPd w k) : WordH1 w :=
   fun _ => ⟨K₀, fun k hk hpd => absurd hpd (h k hk)⟩
+
+/-! ## Durable materiality pins -/
+
+/-- Distinct Boolean parameter streams give distinct members of the family. -/
+example : Function.Injective vacuityWord := vacuityWord_injective
+
+/-- Every member is pd-free, at every position (not merely eventually). -/
+example (b : Word) (k : ℕ) : ¬ WordIsPd (vacuityWord b) k :=
+  vacuityWord_not_wordIsPd b k
+
+/-- Literal implication-form H1 therefore holds vacuously for every member. -/
+example (b : Word) : WordH1 (vacuityWord b) := vacuityWord_wordH1 b
+
+/-- The same members all satisfy the actual DIV* divergence hypothesis. -/
+example (b : Word) : DivStar (vacuityWord b) := vacuityWord_divStar b
+
+/-- Single named carrier for the complete continuum-materiality package. -/
+example :
+    Function.Injective vacuityWord ∧
+      (∀ b k, ¬ WordIsPd (vacuityWord b) k) ∧
+      (∀ b, WordH1 (vacuityWord b) ∧ DivStar (vacuityWord b)) :=
+  vacuityWord_materiality
 
 /-- The same unrestricted witness has seed `-1`, hence genuinely infinite
 binary support; this exercises DIV*, H1, and the conclusion off the natural

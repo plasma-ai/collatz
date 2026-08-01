@@ -11,6 +11,31 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 139.2 (fidelity-surface pair — rider + L601 disclosure, two light legs in one iteration)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$3 | $1.84 | detached; 20-file parent wave, brief current + spot-checked |
+| SYNC + PLAN | ~$6 | $7.03 | PLAN carried the two-ruling reconciliation + both leg specs |
+| ATTACK | ~$25 (2h cap) | $18.65 (53.0m) | 0.75× — BOTH legs closed at the strong form (rider + full Lean family, no wall clause reached), fresh-clone gates + steward replay inside the line |
+| CONVERGE | ~$12 | $10.53 (27.0m) | 0.88× — all five claims HELD w/ independent re-derivations + L244 full-rebuild regression + the residual blind-spot finding (measured 24/29) — a finder-depth pass inside a confirm line |
+| RESOLVE | ~$6 | $5.66 (10.8m) | 0.94× — adjudication + own re-runs, no defects |
+| REVIEW | ~$12 | ≈$11 at write time | own probe + landing (5 files) + gates + battery + folds + radios |
+| MANAGE + COMMIT | $4 + $3 | pending | census-only expected |
+
+**Base rates, updated:**
+
+- **Two light legs combined into one iteration: ~$60 end-to-end vs
+  ~$71 priced (0.85×), vs $65 as two separate iterations.** The
+  combined-iteration overhead saving is real (~one fixed loop, ~$25);
+  combining independent same-class light legs is the right default when
+  neither needs its own verification chain.
+- Audit-tool metaprogramming (deltaExpand rider incl. regressions)
+  rode inside a normal ATTACK line — no novel-class premium needed.
+- A witness-family Lean construction (injective + 3 properties,
+  ~370 lines) prices at the L582 mechanical-class band, not the
+  novel-certificate band, when the module's own vocabulary carries it.
+
 ## 139.1 (L325 stage-1 kernel core — Phase-2 W1 opens; continued node, fresh run counter)
 
 | line item | priced | actual | note |

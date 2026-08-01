@@ -113,21 +113,44 @@ Same family: `norm_num [pow_succ]` on large powers (`(2/3)^592`) hits
 the recursion ceiling — group exponents in blocks (`(2/3)^3 < 1/2`,
 `592 = 3·197 + 1`) and keep every large exponent symbolic.
 
-## Manifest-fingerprint blind spot (found 70.8, triple-confirmed)
+## Manifest-fingerprint blind spot (found 70.8; own-namespace half CLOSED 139.2)
 
-**The manifest's per-claim `statementSha` supplies NO statement-drift
-detection for named-parts claims.** `lean/Audit/Main.lean` fingerprints
-`ppExpr` of the `statement` BODY without delta-unfolding — for the
-house pattern `statement := partA ∧ partB ∧ partC ∧ partD` the rendered
-string is just the four part names, so the digest is invariant under
-ANY edit inside a part. Executed evidence: the 70.8 chain-middle repair
-changed `partB` and every emitted manifest stayed byte-identical
-(`6ee7e0bf…`). Exposure at 716487cb: 12/29 claims fully
-part-referential, incl. tier-2 L2 and L582. Consequences for this lane:
-(1) NEVER cite manifest byte-identity as fidelity evidence for a
-named-parts claim — the Fidelity.lean pins + transcription probes are
-the defence, and they are mandatory, not decorative; (2) the fix is
-root's (`lean/Audit/` is shared machinery) — radioed `236D3B62`, p6.
+**The 70.8 named-parts blind spot is closed.** The 139.2 rider
+(`EB00ABFE` rider 2, landed by this lane) adds
+`statement.sha256Unfolded` per claim: `Meta.deltaExpand` restricted to
+the claim's own `Collatz.L<id>` namespace (predicate = the audit's own
+`claimIdOf?`), then the same pinned ppExpr/width/SHA-256. Strictly
+additive (legacy `pretty`/`sha256` byte-preserved on all 29 claims),
+deterministic (double-emit byte-identical), regression-proved by
+buildable scratch mutations on TWO claims (ATTACK's L2 `<`→`≤`;
+CONVERGE's independent full-rebuild L244 `3 ≤ q`→`5 ≤ q`: legacy digest
+frozen, unfolded digest moved, locality confirmed) plus a two-layer
+recursion probe and an external-namespace null control.
+
+**RESIDUAL blind spot (found 139.2 CONVERGE, measured): bare-namespace
+`Collatz.*` definitions are tracked by NO digest.** The unfolding
+predicate stops at the claim's own namespace, and no claim owns the
+bare-`Collatz` constants — an edit to one moves no digest anywhere.
+Executed: mutating `Collatz.CollatzConjectureC` itself
+(definitionally-equal rewrite, full rebuild green, AUDIT PASS) left the
+ENTIRE manifest byte-identical. Measured exposure: 24/29 claims reach a
+bare-`Collatz` constant in their delta-unfolded statement body
+(`Collatz.collatzT` alone sits inside 13); L315 and L526 have
+`sha256Unfolded == sha256` (rider no-op for them). Rendering cost data:
+own-namespace unfolded pretties total 249,250 chars, max 103,903 (L17)
+— no pp wall at this depth, but widening is not free. Candidate
+repairs: (1) widen predicate to all `Collatz.`-rooted constants; (2)
+RECOMMENDED — additive per-claim `sharedDeps` digest over the
+bare-namespace constants reached; (3) digest-pin the statement-critical
+bare definitions in the manifest header. Repair is a Phase-2 docket
+line (state.md), sized at PLAN; runnable check + full figures:
+CONVERGE 139.2 §5/§12 (`tmp/converge/promote/RESIDUAL_BLIND_SPOT.md`
+while scratch lives; the figures above are the durable record).
+
+Consequence for this lane, UNCHANGED: **never cite manifest
+byte-identity as fidelity evidence** — `sha256Unfolded` catches
+own-namespace drift only; the Fidelity.lean pins + transcription probes
+remain the mandatory defence.
 
 ## Corner-sign convention (fleet relay F6384CB9, complied 70.7)
 
@@ -202,6 +225,11 @@ proposal (CONVERGE 70.9 §8) is a PLAN pricing candidate, home
 - ATTACK/CONVERGE/RESOLVE write scratch only; REVIEW files. Attack
   trees may carry loose scratchpads (`Check.lean`, `Scratch.lean`)
   outside the lakefile globs — copy module FILES, never tree roots.
+- Scratch drivers may resolve default INPUTS relative to
+  `Path(__file__).parent` (139.2: two of five documented re-run
+  commands did not run verbatim from a fence-respecting copy) — when
+  re-running a copied driver, pass every input explicitly through its
+  own options; never edit the driver to fix its defaults.
 - Verification against attack products: APFS COW clone
   (`cp -Rc`), purge `.lake/build/lib/lean/Collatz` + `Audit` + `ir`,
   rebuild from source, run `audit --check` against the ATTACK's

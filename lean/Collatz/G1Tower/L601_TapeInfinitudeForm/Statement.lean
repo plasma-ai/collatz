@@ -34,11 +34,15 @@ Rendering and boundary conventions (statement-fidelity critical):
   vacuously true on any word whose pd positions are eventually absent —
   the vacuous reading is deliberate on every Boolean stream and differs
   from a recurrence-presupposing reading of "tends to infinity along pd
-  times" (the choice cannot change `TIFStar`'s truth: a violation of its
-  finite-support conclusion yields a natural realizer, and the
-  realized-word transfer pins recover L527, where pd times recur). The
-  final `TIFStar` quantifies over every word, including the all-ones and
-  all-even words. No hidden word-class restriction occurs.
+  times." This boundary is material: the sibling `VacuityFamily.lean`
+  defines an injection `vacuityWord : Word → Word` whose every output has
+  no pd position at all and nevertheless satisfies both `WordH1` and
+  `DivStar`. Thus the unrestricted DIV*–H1 hypothesis class contains a
+  continuum-sized pd-free stratum. The choice cannot change `TIFStar`'s
+  truth: a violation of its finite-support conclusion yields a natural
+  realizer, and the realized-word transfer pins recover L527, where pd
+  times recur. The final `TIFStar` quantifies over every word, including
+  the all-ones and all-even words. No hidden word-class restriction occurs.
 -/
 import Collatz.SpinePotential.L527_G1TowerKill.Statement
 import Mathlib.NumberTheory.Padics.RingHoms

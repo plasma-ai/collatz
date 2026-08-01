@@ -836,3 +836,48 @@ session's own identity; the deployed `steps/06-REVIEW.md` seat).
   (modified) + the untracked
   `lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/` (the
   `.fractal` tree, memory included, is excluded by the command).
+
+## 139.2
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-08-01T02:17:50Z
+
+- **Iteration:** 139.2
+
+- **Central claim:** the staged five-file byte-set at
+  `tmp/attack/promote/` (FILESET.sha256-verified) is a faithful,
+  kernel-green closure of both posed legs — the `lean/Audit/` rider
+  adds `statement.sha256Unfolded` strictly additively (29 claims, all
+  legacy fields byte-equal, deterministic at `81436356…63723`, the
+  named-parts blind spot demonstrably closed on two independent
+  mutations), and the L601 `VacuityFamily.lean` proves the four
+  materiality pins (injective from Cantor space, pd-free at EVERY
+  position, literal-H1 vacuous, DIV*) with the two disclosure surfaces
+  telling one source-located, materiality-inclusive story whose
+  declaration-bearing bytes are unchanged from steward pin `7840f2ce`.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a
+  tier.
+
+- **Reason:** attacked at the filing consequence (this seat is about to
+  apply the byte-set to the tracked tree). One computation re-run
+  freshly by this seat — its OWN independent simulation
+  (`tmp/review/review_139_2_audit.py`, written at this seat, not
+  adapted from any driver; arithmetic run-depth over the zero-site
+  list): pd refuted at all p<3000 on 4 parameter streams, the
+  Lean-witness margin minimum reproduces at exactly 259, zero residues
+  mod 17 ⊆ {0,1}, the 15/17 density floor holds to N=3000, exact-Q
+  pValue growth confirmed, 512 parameter prefixes give 512 distinct
+  zero-site tuples, and BOTH negative controls fire (linearly spaced
+  zeros leave pd standing; a third zero-residue breaks the floor).
+  Printed log: `tmp/review/review_139_2_audit.log`, RESULT=PASS. The
+  staged pin-theorem types were read directly from the staged bytes
+  and say exactly what all three records claim. Upstream chain intact:
+  ATTACK (codex per step pin) five claims, CONVERGE (opus-5, stamp =
+  pin) HELD all five with an independent L244 full-rebuild regression
+  + the residual bare-namespace blind-spot finding (24/29 exposure,
+  `Computational evidence`), RESOLVE (fable-5, stamp = pin) adjudicated
+  both done-conditions MET with its own re-runs. No defect found by
+  any seat, including this one.
