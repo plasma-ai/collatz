@@ -5867,3 +5867,54 @@ legs); (ii) the 04-L4/04-L5 folds into the L568 frontier lead pages —
 port-adopted, consumption-fenced: flagged to the parent for
 adjudication rather than edited; (iii) the 03-L5/04 map-leads as
 leads/ entries if the parent does not consume from this digest first.
+
+## PREPARE reconciliation — parent 135.2/135.3 + root 138.2 + pool8
+## final merged (additive marks beside the grades above; no re-grades)
+
+Merged state: parent 135.2 filings (steady_drift_return_residual lead,
+L651 mint, band map P1–P3 repairs, band_deficit_partition
+adopted+graded, L565 discharge note) + root 138.2
+(confinement_digit_ledger lead on L528's ladder;
+digit_forcing_alignment_bridge repairs on L527's) + pool8
+finished+merged (all six lots refuted-as-stated, core identities
+surviving) + pool9 active. Marks:
+
+- **[mark] tm_code_seed_transcendence (03-L1)**: upstream state RAISES
+  the row — the parent's frontier names the bounded-run/Thue-Morse-like
+  face THE hardest named residual, and the new cylinder-lift vocabulary
+  (steady_drift lead) reads 03-L1's kill chain verbatim as "forcing
+  nonzero lifts along the TM germ" (Φ_j → ∞ on W_TM ⟺ lifts nonzero
+  i.o.). Adopt/rank queued at the parent's next PLAN — the owed routes/
+  dir is now blocking-priority filing debt. consumed: still pending.
+- **[mark] f1_endclass_two_log_floor (04-L1)**: same adopt/rank queue;
+  the E-steady kill (restricted Φ → ∞) is the named consumer shape for
+  its Φ-trigger supply on f1-collapsed cells. routes/ dir owed, same
+  debt class. consumed: still pending.
+- **[mark] angle_01/angle_02 rate-seam debt (not-surveyed)**: ground
+  SHIFTED under the debt — the re-pose must consume the steady-drift
+  lead's FOUR instrument walls (deficit-sign, 2-adic finite-horizon
+  Θ(K) — kills o(K)-horizon instruments — measure/dimension, 3-adic
+  finite-memory) and aim at the surviving shapes it prices (L321-coin
+  unbounded-scale mantissa/sign along a fixed germ; retained prefix
+  history; the two-observable synthesis). Not a re-grade: the debt
+  stands, its pose vocabulary is new.
+- **[mark] L565 scope-audit block**: L651 (tier 0, minted) supplies the
+  ledger conclusion with none of clauses (1)–(5); five-clause program
+  retired as a route to that conclusion only. Consumption context
+  narrows to G1 composed_write_up's named non-ledger consumer + the
+  previously named seam faces (HIGH/DECAY interface, CARRY face, H2
+  channel).
+- **[mark] walk-survival prior-art docket rows (mission survey 4)**:
+  the parent declares the reading BINDING before novelty language on
+  the steady-drift page, and the comparison statement is now CONCRETE
+  ("no uniform / no o(K) waiting-time bound on the depth-{2,3}
+  sub-automaton"; §7 of the lead page). Licensed as a survey angle —
+  this is the standing survey-4 hunt with a sharp target, not a
+  re-walk.
+- **[mark] pool8 verdicts**: none of this ledger's graded rows consumed
+  pool8 candidate findings (grep-verified) — no marks beyond
+  orientation; (T8) retune ungated is the parent's queue, not mine.
+- **[mark] 131.2 rows (corner_complexity_slope_kill,
+  transfer_reach_fence, N2 entry-ceiling, N6 band-crossing pinch)**:
+  named in the parent's adopt/rank queue with the 131.3 pair.
+  consumed: still pending.

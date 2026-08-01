@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T00:40:59Z
+updated: 2026-08-01T03:03:13Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -40,8 +40,13 @@ tier 1 (L315; PF-H2-minus on L683 + L325(e)); the anchor-height
 dictionary makes the band parameter c a height coordinate, so a
 five-cell partition of anchor words partitions residual orbits.
 Cell A dies on FLOOR (every grammar); cell B (1 < c < c_*) on the
-entropy pinch behind one audit gap; face C carries three named
-arms with the transfer arm the edge-supplier; cells D/E carry
+entropy pinch behind one audit gap, with the census slice
+1 < c < 139/138 closed transversely on B and band-locked D; face C
+carries its named arms behind the deficit-partition fence (the
+N1/R2 deficit-sign family is vacuous on all of B/C, which are
+frequency-pinned thin); cell E splits into an archimedean-immune
+bounded-run steady face (the restricted Phi -> infinity kill) and
+an unbounded-run deep face with burst geometry; cells D/E carry
 structured gaps with owners. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch/]]: Route: two candidate compositions on the band-locked corner subface.
