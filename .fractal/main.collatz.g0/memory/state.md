@@ -7,10 +7,67 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-08-01T00:05:00Z
+updated: 2026-08-01T03:05:00Z
 ---
 
 # state
+
+## Children (state at 133.3 PREPARE census — supersedes 133.2)
+
+- **Merges executed at 133.3 PREPARE** (pre-merge
+  `c1dfbaeb4283b9506b03ef14ee303c1bd9642cbe`): (1) parent 8d7c9fd2 =
+  root 138.2/138.3 wave (3 commits — L528 confinement_digit_ledger
+  lead + digit_forcing repairs + root memory/plans; g2p ground, ZERO
+  deltas on G0 surfaces: no g0_cycles/L526/lemmas/chart/orders/canon/
+  NODE.md movement); (2) **verify_pool10 COMPLETED-merged 66621406**
+  (child-merge law; $114.32/$250; 35 files insertions-only, isolation
+  verified 0 files outside its .fractal tree; docket 4/4, audit
+  ledger 4/4 SURVIVED — the 133.2-deferred completion merge
+  executed). Zero conflicts, nothing parked, tree clean, gates green
+  post-merge (ledger --check, reflint, wiki×3 — the 5 desc NOTEs all
+  known upstream-owned). TWO ACTIVE children (r3_pushforward, scout4)
+  identified at act (2), untouched — EIGHTH clean PREPARE under the
+  amended order. Integration radioed BBF023E2 p3.
+- **pool10 verdicts now merged bytes** (adjudication = 133.3 REVIEW
+  per the 133.2 MANAGE debt list): lot 1 universal_ladder
+  REFUTATION-FAILED WHOLE (tier 0→1 booking due, countersign
+  C49EF5CD); lot 2 padic Thm 5(iii) only (true annotation to report
+  bytes: endpoint pinning 3^46 < t_0 < X* < 2·3^46, SAFE Thm-4
+  constants 9.8155e19/28.70); lot 3 theta dual-expansion sign only
+  (witness t=2147977; zero-mode wall + eighth amendment STAND); lot 4
+  L620 three exact grounds + survived fragments (full text in the
+  133.2 MANAGE record below — unchanged). Report + rerun harnesses:
+  `.fractal/main.collatz.g0.verify_pool10/report/`.
+- **Child trajectories:** r3_pushforward ACTIVE healthy ($176.84/$425
+  meter; worst-case cumulative ≈ 63%, past 50% = extension judgment
+  of 133.2, below 75%; **121.2 committed REAL WORK under a bare
+  "(auto)" message** — c9bd2e96, 4,046 insertions on
+  g_deviation_jump_filtration (crown normal form + census audits,
+  weighted census, arc_ladder, unit_gap_telescope, window_repricing;
+  plan corridor_crown_and_valley; audits +80) — NOT a 113.2-class
+  transient; message-only defect from the 02:27Z-window seat death;
+  branch merges whole at completion; mid-121.3). scout4 ACTIVE
+  ($186.20/$300 = 62%, past 50% = extension judgment of 133.2, FINAL
+  priced iteration running, retire-at-return default; 145.1 filed —
+  alpha survivor cylinder floor WORTH-A-NODE, mcld stratified
+  re-pose, chain reduction, escape bound, dead three-gap port on
+  L526 ladder; mid-145.2). Both hands off.
+- **Battery:** full test.sh RELAUNCHED at this PREPARE
+  session-isolated (Python start_new_session, PID=PGID 28037 — immune
+  to the step process-group teardown that killed runs 1–3); log
+  `tmp/battery_1333/test_sh.log` (node tmp), terminal line
+  `TEST_EXIT=`. test_sh3 partial: 1,530 lines, zero real red.
+- **Budget:** meter ~$560 post-reset of $9,200; worst-case cumulative
+  ≈ $6,890 — **the 75% line ($6,900) lands DURING 133.3**; PLAN owes
+  the full map reconciliation + re-anchored wind-down arithmetic at
+  the crossing. Committed-unspent child caps ≈ $362 (r3 ~$248 +
+  scout4 ~$114); pool10 returned ~$136. Armed reserve $500.
+- **Housekeeping (low weight):** repo-root `tmp/` found EMPTY (mtime
+  Jul 30, external scratch wipe); node `.fractal/…/tmp/` fully intact
+  (battery logs + scout3_survey_frozen_217 preserved). No loss.
+- **Deltas brief:** tmp/prepare_deltas.md stamped 133.3 (the 133.2
+  MANAGE debt list rides whole; the mcld crew second-dip law + the
+  annealed/quenched tension are PLAN's first orders).
 
 ## Children (state at 133.2 PREPARE census — supersedes 133.1)
 
