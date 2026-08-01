@@ -23,8 +23,15 @@ Normal legs
 * STRETCH: verify that every reset word in the stated finite sweep is inhabited
   by a positive residue-cylinder representative.  This demonstrates the
   fixed-precision obstruction only at that finite scope.
+* F1-prime repair: on every sustaining return edge in the census, verify the
+  exact modulo-27 spent-side law, including the two named transitions which
+  occupy different lifts of the same forced modulo-9 class.
+* F4 repair: construct valid return-domain witnesses with opposite valuation
+  parity but the same residue modulo ``2**m`` for every ``3 <= m <= 14`` and
+  both parities of the reset.  The finite rows watch the constructive proof;
+  they are not its universal warrant.
 
-Three mutation subprocesses must all exit nonzero:
+Five mutation subprocesses must all exit nonzero:
 
 ``deposit_sign``
     Replace the affine ``+1`` by ``-1``.  A plus return refutes the mutation,
@@ -36,6 +43,12 @@ Three mutation subprocesses must all exit nonzero:
 ``drift_constant``
     Sharpen alpha/beta by 1/100.  The exact 3^12 > 2^19 reset word of mean 2/5
     lies above the mutated coefficient while remaining supercritical.
+``spent_mod27_blind``
+    Delete the previous-reset-zero branch from the modulo-27 spent-side law;
+    the exact transition ``(0,47) -> (0,53)`` refutes it.
+``f4_stride_doubled``
+    Double the allowed progression's step.  The resulting even cofactor misses
+    an exact-valuation-three class, refuting the mutated coverage statement.
 
 Usage
 -----
@@ -237,6 +250,13 @@ def scan_return_system(bits: int, cap: int = 64) -> dict[str, Any]:
     max_chain_hops = 0
     first_sustaining: dict[str, int] | None = None
     first_return: dict[str, int] | None = None
+    spent_mod27_counts = {"previous_reset_zero": 0, "previous_reset_positive": 0}
+    named_mod27_transitions: dict[str, dict[str, int] | None] = {
+        "(0,47)->(0,53)": None,
+        "(1,5)->(0,17)": None,
+    }
+    tri_ret_edges = 0
+    tri_ret_valuations: set[int] = set()
 
     for x0 in range(3, bound, 2):
         chain = confinement_chain(x0, cap)
@@ -271,6 +291,52 @@ def scan_return_system(bits: int, cap: int = 64) -> dict[str, Any]:
             if demand:
                 r_next, u_next = return_parameters(y)
                 assert left == (1 << (2 * r_next + 3)) * u_next
+
+                # F1-prime's spent-side refinement.  Modulo 27 the previous
+                # reset, not a new forward choice, selects the lift:
+                #   r=0  -> 1+9u = 19 (mod 27), since u=2 (mod 3);
+                #   r>=1 -> 1+3^(r+2)u = 1 (mod 27).
+                rhs_mod27 = ((1 << (2 * r_next + 3)) * u_next) % 27
+                expected_mod27 = 19 if r == 0 else 1
+                assert u % 3 == 2
+                assert left % 27 == expected_mod27 == rhs_mod27
+                branch = "previous_reset_zero" if r == 0 else "previous_reset_positive"
+                spent_mod27_counts[branch] += 1
+                transition = (r, u, r_next, u_next)
+                if transition == (0, 47, 0, 53):
+                    named_mod27_transitions["(0,47)->(0,53)"] = {
+                        "previous_r": r,
+                        "previous_u": u,
+                        "next_r": r_next,
+                        "next_u": u_next,
+                        "next_u_mod_9": u_next % 9,
+                        "next_u_mod_27": u_next % 27,
+                        "rhs_mod_27": rhs_mod27,
+                    }
+                if transition == (1, 5, 0, 17):
+                    named_mod27_transitions["(1,5)->(0,17)"] = {
+                        "previous_r": r,
+                        "previous_u": u,
+                        "next_r": r_next,
+                        "next_u": u_next,
+                        "next_u_mod_9": u_next % 9,
+                        "next_u_mod_27": u_next % 27,
+                        "rhs_mod_27": rhs_mod27,
+                    }
+                # (TRI-ret): the image carries its predecessor whole, at every
+                # order of 3 -- v_3(z_image - 1) is exactly r + 2 and the
+                # cofactor IS u.  The mod-27 split above is this law's mod-27
+                # shadow.
+                z_image = (1 << (2 * r_next + 3)) * u_next
+                val3 = 0
+                residue = z_image - 1
+                while residue % 3 == 0:
+                    residue //= 3
+                    val3 += 1
+                assert val3 == r + 2
+                assert residue == u
+                tri_ret_edges += 1
+                tri_ret_valuations.add(val3 - r)
                 sustaining_edges += 1
                 if first_sustaining is None:
                     first_sustaining = {
@@ -283,6 +349,7 @@ def scan_return_system(bits: int, cap: int = 64) -> dict[str, Any]:
 
                 z = (3 * x - 1) // 2
                 z_next = (3 * y - 1) // 2
+                assert z_image == z_next
                 lam = Fraction(3 ** (r + 2), 1 << (2 * r + 3))
                 assert Fraction(z_next) == lam * z + 1
                 affine_edges += 1
@@ -328,6 +395,12 @@ def scan_return_system(bits: int, cap: int = 64) -> dict[str, Any]:
     assert first_return is not None
     assert first_sustaining is not None
     assert sustaining_edges > 0 and windows > 0
+    assert all(spent_mod27_counts.values())
+    assert tri_ret_edges == sustaining_edges and tri_ret_valuations == {2}
+    assert all(row is not None for row in named_mod27_transitions.values())
+    transition_rows = [row for row in named_mod27_transitions.values() if row is not None]
+    assert {row["next_u_mod_9"] for row in transition_rows} == {8}
+    assert {row["next_u_mod_27"] for row in transition_rows} == {17, 26}
     return {
         "census_bits": bits,
         "odd_seeds_scanned": bound // 2 - 1,
@@ -343,6 +416,88 @@ def scan_return_system(bits: int, cap: int = 64) -> dict[str, Any]:
         "max_window_edges": max_window,
         "first_return": first_return,
         "first_sustaining": first_sustaining,
+        "F1prime_mod27_spent_side": {
+            "law": "2^(2*r_next+3)*u_next is 19 mod 27 if r_previous=0, and 1 mod 27 if r_previous>=1",
+            "scope": "past-reading restriction on return images; not an additional forward admission demand",
+            "counts": spent_mod27_counts,
+            "named_transitions": named_mod27_transitions,
+        },
+        "TRI_ret_exact_3adic_readout": {
+            "law": "v_3(z_next - 1) = r_previous + 2 exactly, with cofactor u_previous",
+            "scope": "return-coordinate form of (TRI); spent-side at every order, "
+                     "so no mod-3^k refinement levies a forward admission demand",
+            "edges": tri_ret_edges,
+            "valuation_offsets_seen": sorted(tri_ret_valuations),
+        },
+    }
+
+
+def f4_exact_valuation_witness(r: int, valuation: int) -> dict[str, int]:
+    """Construct an F3-domain state with ``v2(L) == valuation``.
+
+    For fixed ``r``, F1+F3 pins ``u`` to 23 mod 24 when r is even and to
+    5 mod 24 when r is odd.  Thus ``L=1+3^(r+2)u`` runs through an arithmetic
+    progression of step ``24*3^(r+2)=8*3^(r+3)``.  After division by eight,
+    the step is odd and therefore invertible modulo every power of two.
+    """
+    assert r >= 0 and valuation >= 3
+    u0 = 23 if r % 2 == 0 else 5
+    base = 1 + 3 ** (r + 2) * u0
+    step = 24 * 3 ** (r + 2)
+    assert base % 8 == 0 and step == 8 * 3 ** (r + 3)
+    reduced_modulus = 1 << (valuation - 2)
+    target_reduced = 1 << (valuation - 3)
+    reduced_base = base >> 3
+    reduced_step = step >> 3
+    assert reduced_step & 1
+    t = ((target_reduced - reduced_base) * pow(reduced_step, -1, reduced_modulus)) % reduced_modulus
+    u = u0 + 24 * t
+    L = 1 + 3 ** (r + 2) * u
+    assert L % (1 << (valuation + 1)) == 1 << valuation
+    assert v2(L) == valuation
+
+    # These checks put the witness inside Theorem F's actual state domain,
+    # not merely in the unrestricted set of positive integers.
+    X = (1 + (1 << (2 * r + 4)) * u) // 3
+    assert 3 * X == 1 + (1 << (2 * r + 4)) * u
+    assert is_depth_two_anchor(X)
+    assert return_parameters(X) == (r, u)
+    Y = 1 + 2 * 3 ** (r + 1) * u
+    assert 3 * Y - 1 == 2 * L
+    assert admissible(Y)
+    return {
+        "r": r,
+        "u": u,
+        "X": X,
+        "Y": Y,
+        "L": L,
+        "valuation": valuation,
+        "progression_parameter": t,
+    }
+
+
+def check_f4_domain_witnesses(max_m: int = 14) -> dict[str, Any]:
+    """Finite watcher for the universal in-domain progression proof."""
+    assert max_m >= 3
+    pairs: list[dict[str, Any]] = []
+    for r in (0, 1):  # both F3 residue classes; the proof above is for all r
+        for m in range(3, max_m + 1):
+            first = f4_exact_valuation_witness(r, m)
+            second = f4_exact_valuation_witness(r, m + 1)
+            assert first["L"] % (1 << m) == second["L"] % (1 << m) == 0
+            assert first["valuation"] % 2 != second["valuation"] % 2
+            pairs.append({
+                "modulus_exponent": m,
+                "r": r,
+                "first": first,
+                "second": second,
+            })
+    return {
+        "m_range": [3, max_m],
+        "reset_parities_checked": [0, 1],
+        "witness_pairs": len(pairs),
+        "pairs": pairs,
+        "scope": "finite watcher for the all-r, all-m arithmetic-progression proof; not a finite-to-infinite inference",
     }
 
 
@@ -671,10 +826,90 @@ def mutation_drift_constant(output: Path) -> int:
     return 1
 
 
+def mutation_spent_mod27_blind(output: Path) -> int:
+    # The mutated statement deletes the r_previous=0 branch and predicts 1
+    # modulo 27 everywhere.  This exact return edge lands at 19 instead.
+    r, u, r_next, u_next = 0, 47, 0, 53
+    left = 1 + 3 ** (r + 2) * u
+    right = (1 << (2 * r_next + 3)) * u_next
+    assert left == right == 424
+    if right % 27 == 1:
+        print("MUTATION SURVIVED spent_mod27_blind: zero-reset branch was invisible")
+        return 0
+    payload = {
+        "mutation": "replace the two-branch mod-27 spent-side law by residue 1 for every previous reset",
+        "counterexample_transition": [r, u, r_next, u_next],
+        "rhs_mod_9": right % 9,
+        "rhs_mod_27": right % 27,
+        "mutated_prediction_mod_27": 1,
+        "verdict": "mutation fired",
+    }
+    write_json(output, payload)
+    print("MUTATION FIRED spent_mod27_blind: (0,47)->(0,53) has RHS 19 mod 27")
+    return 1
+
+
+def mutation_f4_stride_doubled(output: Path) -> int:
+    # Correct even-r progression: L=208+216t, whose step has valuation 3.
+    # Doubling the step makes every term divisible by 16 and destroys the
+    # exact-valuation-three class required by the coverage proof.
+    r, u0 = 0, 23
+    base = 1 + 3 ** (r + 2) * u0
+    mutated_step = 48 * 3 ** (r + 2)
+    residues = [(base + mutated_step * t) % 16 for t in range(2)]
+    if 8 in residues:
+        print("MUTATION SURVIVED f4_stride_doubled: doubled stride still reaches valuation 3")
+        return 0
+    payload = {
+        "mutation": "replace the allowed u-step 24 by 48 in the F4 domain progression",
+        "r": r,
+        "u_base": u0,
+        "L_base": base,
+        "mutated_L_step": mutated_step,
+        "residues_mod_16": residues,
+        "missing_exact_valuation_class_mod_16": 8,
+        "verdict": "mutation fired",
+    }
+    write_json(output, payload)
+    print("MUTATION FIRED f4_stride_doubled: doubled stride misses L=8 mod 16")
+    return 1
+
+
+def mutation_tri_ret_offset_shifted(output: Path) -> int:
+    # The mutated statement claims v_3(z_next - 1) = r_previous + 3, i.e. that
+    # the image's 3-adic valuation over-reads the previous reset by one.  The
+    # first sustaining edge refutes it exactly.
+    r_prev, u_prev, r_next, u_next = 1, 5, 0, 17
+    z_next = (1 << (2 * r_next + 3)) * u_next
+    assert 1 + 3 ** (r_prev + 2) * u_prev == z_next == 136
+    val3, residue = 0, z_next - 1
+    while residue % 3 == 0:
+        residue //= 3
+        val3 += 1
+    if val3 == r_prev + 3:
+        print("MUTATION SURVIVED tri_ret_offset_shifted: the shifted offset held")
+        return 0
+    payload = {
+        "mutation": "claim v_3(z_next - 1) = r_previous + 3",
+        "counterexample_transition": [r_prev, u_prev, r_next, u_next],
+        "z_next": z_next,
+        "v_3_of_z_next_minus_1": val3,
+        "cofactor": residue,
+        "mutated_prediction": r_prev + 3,
+        "verdict": "mutation fired",
+    }
+    write_json(output, payload)
+    print(f"MUTATION FIRED tri_ret_offset_shifted: v_3({z_next}-1) = {val3}, not {r_prev + 3}")
+    return 1
+
+
 MUTATIONS = {
     "deposit_sign": mutation_deposit_sign,
     "demand_parity": mutation_demand_parity,
     "drift_constant": mutation_drift_constant,
+    "spent_mod27_blind": mutation_spent_mod27_blind,
+    "f4_stride_doubled": mutation_f4_stride_doubled,
+    "tri_ret_offset_shifted": mutation_tri_ret_offset_shifted,
 }
 
 
@@ -746,6 +981,7 @@ def main(argv: list[str] | None = None) -> int:
         "C3_exit_table": check_exit_table(),
         "C1_C2_return_census": scan_return_system(args.census_bits),
         "D_drift_sharpness": reset_sharpness(),
+        "F4_in_domain_noncongruence_witnesses": check_f4_domain_witnesses(),
         "E_DICT_spot_checks": check_dict_corner(),
         "bounded_reset_obstruction": bounded_reset_cylinders(),
     }
@@ -753,7 +989,8 @@ def main(argv: list[str] | None = None) -> int:
     write_json(args.output, result)
     print(
         "RETURN SYSTEM PASS: exact C1/C2 returns, corrected C3 table, D telescope/sharpness, "
-        "finite DICT checks, bounded-reset cylinders; 3/3 mutations red; finite scope only."
+        "TRI-ret exact readout and its mod-27 spent-side shadow, in-domain F4 witnesses, "
+        "finite DICT checks, bounded-reset cylinders; 6/6 mutations red; finite scope only."
     )
     print(f"output: {args.output}")
     return 0

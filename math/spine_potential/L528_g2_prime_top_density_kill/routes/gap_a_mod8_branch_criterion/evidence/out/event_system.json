@@ -266,28 +266,28 @@
   "mutations_refuted": {
     "delete_charge": {
       "exit_code": 1,
-      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/delete_charge.log",
-      "stderr_sha256": "3f60ac047486fc0d201e09f1f0db700319e49a64dc75e90f805786585e689f1d"
+      "log": "event_system.mutations/delete_charge.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "event_power": {
       "exit_code": 1,
-      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/event_power.log",
-      "stderr_sha256": "fe1d543b03477672449ac0bc14aabd3d6c815e18f88fa2be1d7574bbe41ba5f3"
+      "log": "event_system.mutations/event_power.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "intersection_d3": {
       "exit_code": 1,
-      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/intersection_d3.log",
-      "stderr_sha256": "65c7f6e827ee7609e9ef8655cccfcc2a5b9b2b596f377dc0e183a66568da2302"
+      "log": "event_system.mutations/intersection_d3.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "pair_closes_target": {
       "exit_code": 1,
-      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/pair_closes_target.log",
-      "stderr_sha256": "348c0c2a129fba238973c49aa9946c76327e1ebd0071c99444f838b2d87382c1"
+      "log": "event_system.mutations/pair_closes_target.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "sharpen_charge": {
       "exit_code": 1,
-      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/sharpen_charge.log",
-      "stderr_sha256": "719cc5f0f634d8912c0e9e1c66c6579f6ce08e6efa5363fb13ef9a32a2ccf4ca"
+      "log": "event_system.mutations/sharpen_charge.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   },
   "pass": true,

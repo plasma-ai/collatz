@@ -59,7 +59,7 @@ sources:
   - https://doi.org/10.4153/CJM-1996-060-x
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-08-01T06:33:53Z
+updated: 2026-08-01T08:31:18Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion
@@ -70,8 +70,10 @@ updated: 2026-08-01T06:33:53Z
 theorems: the valuation/renewal identities, forced-letter law, series
 identity and all-period census legs (main.py); the corner valuation
 laws with the exhaustive confinement census (corner_law.py); the
-depth-2 return system, divergence price, DICT readings and
-bounded-reset cylinders (return_system.py); the mod-8 return
+depth-2 return system, the exact (TRI-ret) readout with its modulo-27
+spent-side shadow, in-domain F4
+witnesses, divergence price, DICT readings and bounded-reset
+cylinders (return_system.py); the mod-8 return
 criterion with its eight-cell exit table and the unconditional
 descent/price/rate corollaries (mod8_return_criterion.py); the two
 dead-route probes (dead_route_probes.py); the two-completion seed
@@ -1654,10 +1656,19 @@ Two scope facts, stated exactly:
 Two immediate corollaries of the branch maps' fixed points, both
 machine-checked: `1` has no corner predecessor but itself (letter 1 sends
 `x -> 1` only for `x = 1`; letter 2's preimage of `1` is `1/3`), so a
-confined orbit other than the constant orbit at `1` never reaches `1`; and no
-confined positive orbit has an eventually constant code, since the letter-1
-fixed point is `1` and the letter-2 fixed point is `-5 < 0` — the
-constant-pattern case of Theorem B in one line, a consistency check on both.
+confined orbit other than the constant orbit at `1` never reaches `1`.
+
+**(R3) Constant-code corollary.** No confined positive orbit has an
+eventually constant code.  On an all-letter-1 tail, `w=x-1` obeys
+`w_n=3^n w_0/4^n`; integrality for every `n` forces `w_0=0`, hence `x=1`,
+which the preceding predecessor calculation excludes for a nonconstant
+confined orbit.  On an all-letter-2 tail, `Y=x+5` obeys
+`Y_n=9^nY_0/8^n`; the same divisibility argument forces `Y_0=0`, hence
+`x=-5`, not positive.  This is the constant-pattern case of Theorem B and is
+the result cited as `(R3)` elsewhere on this page — the corner-code form of
+the banked
+[[spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill]]
+result.
 
 This is an **equivalent formulation of GAP A's corner content, not a
 reduction**: it is exactly as strong as the divergent-orbit corner kill.  Its
@@ -1906,14 +1917,49 @@ r = 0 -> u = 8,   r = 1 -> u = 2,   r = 2 -> u = 5   (mod 9).
 `r_k + 2 >= 2`, so reducing mod `9` kills the `3`-power term and leaves
 `2^(2r+3)u = 1 (mod 9)`.  Invert the odd unit.  ∎
 
-The point is the **scope**: at a general even-`q` depth-2 anchor `u mod 9`
-is genuinely free among `{2, 5, 8}` (checked exhaustively), and the return
-map rigidifies it to a single value in one step — *automatically, at no cost
-to the enemy*.  So the corner's 3-adic degrees of freedom are already spent
-by the recurrence, and **the entire per-return demand is the mod-8 face of
-(F3) plus the valuation parity of (F4).**  No larger modulus in the
-`3`-direction levies anything further, and (F4) shows no larger modulus in
-the `2`-direction is a congruence at all.
+There is an exact higher-lift refinement, and it is on the **spent side** at
+every order, not only at `27`.  Write `s = r_k` for the preceding reset and
+`(r,u) = (r_{k+1},u_{k+1})` for the return image, and use Theorem C's
+normalization `z = 2^(2r+3)u`.  Since `(C-rec)` reads `z = 1 + 3^(s+2)u_k` and
+`(F1)` gives `3 ∤ u_k`,
+
+```
+v_3(z - 1) = s + 2          exactly, and
+(z - 1)/3^(s+2) = u_k       verbatim.                 (TRI-ret)
+```
+
+The image carries its predecessor whole in its 3-adic expansion: the previous
+reset is its valuation and the previous unit is its cofactor.  This is the
+return-coordinate form of `(TRI)` above — the same "each value carries the
+PREVIOUS run length in its 3-adic valuation" reading, one clock down — and the
+return map's backward gate is correspondingly 3-adic while its forward gate is
+2-adic, exactly the `(BIJ)` split.
+
+Reducing `(TRI-ret)` modulo `27` gives the visible two-case form
+
+```
+2^(2r+3) u = 19 (mod 27)   if s = 0,
+2^(2r+3) u =  1 (mod 27)   if s >= 1.                 (F1'-27)
+```
+
+Indeed at `s = 0` the term is `9u_k = 18 (mod 27)` by `(F1)`, and at `s >= 1` it
+is divisible by `27`.  The exact transitions `(0,47)->(0,53)` and `(1,5)->(0,17)`
+make the split visible: both next units are `8 (mod 9)`, but they are
+respectively `26` and `17 (mod 27)`.  The modulus is not where the refinement
+stops — on the chain `(F1′)` pins `u_k mod 9`, so the mod-`81` class of a return
+image is likewise a function of the previous reset alone (`73`, `55`, `1` for
+`s = 0`, `1`, `>= 2`), and `(TRI-ret)` gives every order at once.
+
+The point is the **direction of demand**.  At a general even-`q` depth-2 anchor
+`u mod 9` is genuinely free among `{2,5,8}` (checked exhaustively), whereas a
+return image inherits its entire 3-adic content from the preceding state.
+Higher `3`-power restrictions therefore reveal the past exactly and impose no
+additional forward admission test — and `(TRI-ret)` says this at **every** order,
+so no mod-`3^k` refinement can ever levy one: **the entire per-return demand
+levied on the enemy is the mod-8 face of (F3) plus the valuation parity of
+(F4).**  This is the same past-reading/forward-demand split as `(E-GATE)` at the
+event clock.  On the `2`-side, (F4) proves that the residual demand is not a
+congruence at any fixed modulus.
 
 **(F2) The complete exit alternative is a function of `(r mod 2, u mod 8)`.**
 `3Y-1 = 2L`, so `v_2(3Y-1) = 1 + v_2(L)`; by C3 the alternative at `Y`
@@ -1953,9 +1999,49 @@ single congruence `u_k = -3^(-(r_k+2)) (mod 8)` at every return.*
 
 **(F4) What is left over is provably not a congruence.**  Corner-confinement
 past `Y` requires, in addition to (F3), that `v_2(L)` be **odd**
-(DROP + ODD).  That residual face is not determined by `L` modulo any fixed
-`2^m`: `L = 2^m` and `L = 2^(m+1)` are congruent mod `2^m` and have
-valuations of opposite parity.  So the demand splits exactly into
+(DROP + ODD).  The noncongruence witnesses can be chosen inside the
+return-system domain.  Fix `r` and put `u_0=23` when `r` is even and `u_0=5`
+when `r` is odd, the two (F1)+(F3) classes.  As
+`u=u_0+24t` ranges over positive integers in that class,
+
+```
+L = 1 + 3^(r+2)u = L_0 + 8*3^(r+3)t .                 (F4-prog)
+```
+
+The admitted class makes `8|L_0`, and after division by `8` the step
+`3^(r+3)` is odd.  Hence for every `M>=3`, as `t` ranges modulo
+`2^(M-3)`, `(F4-prog)` covers every multiple of `8` modulo `2^M` exactly
+once.  Given any fixed `m`, choose `j>=max(m,3)` and take `M=j+2`.
+There are positive choices of `t,t'` for which
+
+```
+L  = 2^j     (mod 2^(j+1)),
+L' = 2^(j+1) (mod 2^(j+2)).
+```
+
+Thus `v_2(L)=j` and `v_2(L')=j+1`, while both are `0 (mod 2^m)`.  Their
+valuation parities are opposite.  The corresponding
+`X=(1+2^(2r+4)u)/3` are positive depth-2 anchors in Theorem F's own domain,
+and (F3) admits their candidates `Y`; no unrestricted-integer witness is
+being substituted.  Therefore the residual face is not determined by `L`
+modulo any fixed `2^m`.
+
+The witnesses can be narrowed further, onto actual **return images**.  Force
+the image residue `z = 2^(2r+3)u = 19 (mod 27)` — by `(F1'-27)` exactly the
+class of images of a zero-reset predecessor — on top of `(F3)`'s class: since
+`gcd(24,27) = 3` and both conditions put `u = 2 (mod 3)`, the Chinese
+remainder theorem pins `u` in one class mod `216`, the progression
+`(F4-prog)` becomes `L = L_0 + 8*3^(r+5)t`, and its reduced step is still odd
+— so the same covering argument applies verbatim.  Each such witness is a
+genuine return image with its predecessor exhibited: `v_3(z-1) = 2` with
+`v := (z-1)/9` odd, positive, and `= 2 (mod 3)`, so `(0,v) -> (r,u)` is a
+sustaining edge.  The noncongruence is therefore not an artifact of admitting
+anchors that are not themselves return images.  (The mod-9 `(F1′)` pin alone
+would not suffice for this reading: it is necessary for return-image-hood,
+not sufficient — at `r = 0`, `u = 143` lies in `(F1′)`'s class `8 (mod 9)`
+yet `(z-1)/9 = 127 = 1 (mod 3)` admits no legal predecessor.)
+
+So the demand splits exactly into
 
 * a **fixed-modulus** face — one class mod 8 (mod 24 with F1), cost two
   bits;
@@ -2033,12 +2119,14 @@ whenever either limit exists both do and
 gamma = alpha - beta rho.
 ```
 
-**The reset mean and the exponential growth rate are in exact linear
-correspondence.**  Consequences, each a sharpening of D's inequality:
+**Whenever either limit exists, the reset mean and the exponential growth
+rate are in exact linear correspondence.**  Consequences, each a sharpening
+of D's inequality under that limit hypothesis:
 `rho = c` iff `gamma = 0` (subexponential divergence); every
 **exponentially** divergent corner orbit has reset mean strictly below `c`,
 by exactly `gamma/beta`; and an enemy that wants growth rate `gamma` must
-spend zero resets at density at least `1 - (alpha - gamma)/beta`.
+spend zero resets at **lower density** at least
+`1 - (alpha - gamma)/beta`.
 
 ### Theorem D — exact divergence price on the reset stream
 
@@ -2085,7 +2173,7 @@ limsup_k (1/k) sum_{i<k}r_i <=
 
 Since `r_i` are nonnegative integers, the lower density of zero resets is
 at least `1-c=0.5905791603...`.  In the expanded code `(C-code)`, the
-depth-2 density is at least `1/(1+c)=p*=0.7095112913...`.  This is exactly
+depth-2 lower density is at least `1/(1+c)=p*=0.7095112913...`.  This is exactly
 the value-coordinate face of M2's price, derived here without consuming
 M1's census or M2 itself.
 
@@ -2624,19 +2712,18 @@ one has `2^{aM} = 2^{aJ}2^{aH}` exactly (`199M = 199J + 199H`), so replacing
 `c = 251/250` crossing certificate first fires at `m = 15749` with the sharp
 constant against `m = 15949` with the discarded one.)
 
-**Upstream subsumption, stated at current scope.**  RATE-OCC remains this
-route's candidate transport of WINDOW-FLOOR into the return coordinate; its
-value is the explicit per-word occupancy function and its sharp
-`32(H+1)2^{199H/200}` orbit constant.  Its band conclusion is no longer
-conditional load-bearing ground.  The GRADED+ADOPTED census instrument on
-`routes/window_floor_strip_kill`, together with
-`leads/ledger_census_power_saving`, unconditionally excludes every
-band-locked profile `c < 139/138`, in any grammar, from every divergent
-positive orbit.  Since `200/199 < 139/138` (exactly:
-`139/138 - 200/199 = 61/27462 > 0`), that upstream result strictly subsumes
-SLOW-KILL's band `c < 200/199`.  Nothing here upgrades RATE-OCC's own rung
-or transfers the upstream result to a higher tier than its live sources
-warrant.
+**Upstream adjudication and the live scope.**  RATE-OCC is this route's
+candidate transport of WINDOW-FLOOR into the return coordinate; its value is
+the explicit per-word occupancy function and its sharp
+`32(H+1)2^{199H/200}` orbit constant.  The proposed wider
+`c < 139/138` subsumption is **not available**: independent audit found the
+sharp per-window source transfer in LEDGER-CENSUS unwarranted at the filed
+strength.  The narrow exact certificate — denominator `139` passes and
+`138` fails — survives, as do the downstream Gronwall and shell arguments
+conditional on a valid census input, but that integer calculation alone is
+not an orbit census theorem.  Pending an upstream repair, this route's
+candidate `c < 200/199` return-coordinate band is therefore the live fence.
+Nothing here upgrades RATE-OCC's rung.
 
 Indeed W′ gives `z_K = 2^{Delta_K}(z_0 + S_K)` with `0 < S_K <= S_infinity`
 (D′, off L683's row — tier 2 read live) and `z_K - X_K = (X_K-1)/2 >= 0`; hence
@@ -2675,10 +2762,12 @@ profile, so the kill meets `(TAIL-KILL)`'s "no positive integer realizes any
 suffix" — without this step the kill does not connect to the door's form.
 Internally, RATE-OCC plus the convergent ledger (which excludes `c <= 1`)
 closes the return-coordinate band `1 < c < 200/199` at this route's
-candidate rung.  Upstream, that conclusion is strictly subsumed: the adopted
-census/LEDGER-CENSUS chain closes every band-locked `c < 139/138` in any
-grammar.  Thus `200/199` remains the sharp reach of this *transported
-per-word occupancy formula*, not the live frontier for the band itself.
+candidate rung.  The audited upstream chain does not presently supersede
+that conclusion: only its `q=139`/`q=138` integer certificate survived
+unconditionally, while the load-bearing per-window transfer did not.
+Thus `200/199` is both the sharp reach of this *transported per-word
+occupancy formula* and the live candidate fence until the upstream premise
+is repaired.
 
 The band is inhabited by an explicit corner word: `c = 251/250`, `M = 16`,
 `f_k = c log2(1+k/M)`, `r_k = 0` when `Delta_k <= f_k` else `1`.  The
@@ -2787,10 +2876,10 @@ priced: nothing more is available from them until a per-block cap becomes
 polynomial in `q`, and even then the near-maximal-slope aperiodic band stays
 out of reach.  This is a fence with a proof; it kills no word and claims no
 bar credit.  Evidence: `occ_reach.py` (four legs, five discriminating
-mutations).  The wider upstream census does not alter OCC-FLOOR or
-OCC-DICHOTOMY: those statements price what a per-block occupancy cap can
-infer from the function `F(J)`, while LEDGER-CENSUS is a different,
-grammar-universal input.  The chronological-rate countermodel, the
+mutations).  The adjudicated LEDGER-CENSUS package does not alter
+OCC-FLOOR or OCC-DICHOTOMY: its sharp per-window source transfer is open,
+and in any event those statements price what a per-block occupancy cap can
+infer from the function `F(J)`.  The chronological-rate countermodel, the
 sub-floor-is-the-target ruling, and the maximal-slope reach obstruction all
 stand unchanged.
 
@@ -2942,10 +3031,14 @@ quantifier, so this map warrants no claim about L528.
 ## Verdict against the mod-2/parity-program bar
 
 1. **Full quantifier strength: FAIL/OPEN.** The eventually periodic subclass
-   is killed at all periods and the even-valuation corner subclass at an
-   exact exit time.  C/D/E/F/G are exact reformulations, necessary pricing,
-   and the weld; they do not exclude the adaptive aperiodic class, and the
-   bounded-reset stretch is also open.
+   is killed at all periods, the even-valuation corner subclass at an exact
+   exit time, the return profiles below the live `c < 200/199` fence by
+   SLOW-KILL, and `R_K=o(log K)` by EVENT-FLOOR.  The surviving adaptive
+   class includes the band
+   `12.58*log2 K << R_K=o(K)` and the bounded-`h` stratum; in Theorem E's
+   coordinates the class-level obligation remains `Phi_j -> infinity`.
+   Thus the required infinite pointwise failure on every residual enemy is
+   open.
 2. **Fence legality: PASS for the partial theorems.** Every kill step is
    pointwise exact algebra with growing precision; the aggregate facts are
    labelled and fenced; D's Cesaro step is `epsilon_i -> 0` on one divergent
@@ -2955,21 +3048,27 @@ quantifier, so this map warrants no claim about L528.
    correction, F's admitted-cell selection, the margin site, the twin
    recurrence/cycle, and the ghost exit.
 4. **Wall duties: FAIL/OPEN for the route.** The L260/L261 bulk is named and
-   restated in sharper coordinates, and D/G price its necessary reset mean,
-   but no contradiction on the bulk is supplied.  The creature test is
-   survived at the theorems' actual scope.
-5. **Runnable evidence: PASS for the candidate results.** Eleven exact
-   drivers, below.  Each mutation tooth exhibits an exact refuting witness,
-   and the return-system, mod-8 and two-completion drivers' gates
-   discriminate — a tooth whose mutated statement survives exits 0 and
-   fails the run.
+   restated in sharper coordinates, and D/G/EVENT-FLOOR price its necessary
+   reset behavior, but no contradiction on the remaining adaptive aperiodic
+   bulk is supplied.  The maximal-complexity EVENT-FLOOR creature and the
+   orbit-value checks survive the creature test at the theorems' actual
+   scope.
+5. **Runnable evidence: PASS for the candidate results.** Twenty-nine exact
+   drivers and their cards are filed below.  The repaired return-system leg
+   watches the exact `(TRI-ret)` readout with its modulo-27 spent-side
+   shadow and constructs F4 witnesses inside
+   the theorem's domain; together with `mod8_return_criterion.py` it gives an
+   explicit C/F/G/D coverage map.  Every law-grade driver has fail-loud
+   checks and its advertised mutation teeth; the two measurement appendices
+   are labelled teethless and ground no law.  Generated paths are relative,
+   and independent-location regeneration is byte-identical.
 
 Therefore this filing is ground gained and **not bar-passing**.  GAP A and
 L528 remain open.
 
 ## Proposed door edits (ADJUDICATED ACCEPT and EXECUTED at the parent's
-## pen, 135.1 — the door page carries the condensed forms; this section
-## remains the full staged statements of record)
+## pen — the door page carries the condensed forms; this section remains
+## the full staged statements of record)
 
 Add to the banked-ground paragraph of the mod-2/parity-program door:
 
@@ -3163,7 +3262,7 @@ entries (D1)–(D4) above).
 
 ### Proposed note beside bar clause 1's bar-reading clarification
 
-> **Independent corroboration of the 135.1 bar-reading (tier 0,
+> **Independent corroboration of the adjudicated bar-reading (tier 0,
 > `gap_a_mod8_branch_criterion`).**  The event-clock cylinder minimum reaches
 > the same conclusion as (FORCE)/LET by a different instrument: at each event
 > state at most one run length admits a zero lift coefficient, so on the
@@ -3341,9 +3440,11 @@ python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/covering_probe.py       # measurement appendix, no teeth
 ```
 
-Both drivers are deterministic, standard-library-only, exact-arithmetic, and
-exit 0 exactly when every check passes and every mutation subprocess turns
-red.  Expected final lines begin `GAP A EVIDENCE PASS` (480 canonical hops;
+The law-grade drivers are deterministic, standard-library-only,
+exact-arithmetic, and exit 0 exactly when every check passes and every
+advertised mutation subprocess turns red.  The two measurement appendices
+are explicitly teethless and ground no law.  Expected final lines begin
+`GAP A EVIDENCE PASS` (480 canonical hops;
 71 synthetic exact hops, of which the 40-hop leg is the trivial-cycle
 control; 126 periodic patterns through period 6; 2/2 mutation legs red) and
 `CORNER LAW PASS` (2,048 residues for the admission law; 2,047+1,024
@@ -3364,15 +3465,24 @@ the exact C1/C2 return coordinates and recurrence on every census chain, the
 corrected C3 table on 30 synthetic valuation classes, D's telescope and its
 multiplicative window form on 2,897 sustaining windows, D's
 sharpness-for-the-abstract-recurrence exhibit, finite DICT readings on
-realized and killed prefixes, and all 494 bounded-reset cylinder words with
-`B <= 3`, length `<= 4`.  Its three mutation teeth — `deposit_sign`
+realized and killed prefixes, all 494 bounded-reset cylinder words with
+`B <= 3`, length `<= 4`, the exact `(TRI-ret)` readout
+(`v_3(z_next-1) = r_prev + 2` with cofactor `u_prev`) and its `(F1'-27)`
+mod-27 shadow on every
+sustaining census edge (including both named lifts), and constructive
+in-domain F4 witness pairs for `3 <= m <= 14` in both reset-parity classes.
+Its six mutation teeth — `deposit_sign`
 (`+1 -> -1`: refuted at `x = 107, y = 91`, while the twin's fixed point
 `z^- = 8` survives the flipped recurrence exactly), `demand_parity` ("even
 `v_2` sustains": refuted at valuation 3, `1 + 3^3*5 = 136 = 2^3*17`), and
 `drift_constant` (the coefficient `c` sharpened by `1/100`: refuted by
-`3^12 > 2^19` against `3^241 < 2^382` in exact integer arithmetic) — each
-exhibit an exact refuting witness, and the gate discriminates: a tooth
-whose mutated statement survives exits 0 and fails the run.
+`3^12 > 2^19` against `3^241 < 2^382` in exact integer arithmetic), plus
+`spent_mod27_blind` (the `(0,47)->(0,53)` lift),
+`f4_stride_doubled` (the doubled progression misses `L=8 (mod 16)`), and
+`tri_ret_offset_shifted` (the shifted offset `r_prev + 3` refuted at
+`v_3(136-1) = 3`) — each
+exhibits an exact refuting witness, and the gate discriminates: a tooth whose
+mutated statement survives exits 0 and fails the run.
 
 `mod8_return_criterion.py` (expected final line begins `MOD-8 RETURN
 CRITERION PASS`) checks F's eight-cell exit table pure on all 10,922
@@ -3470,7 +3580,7 @@ with an exact witness.
 The finite censuses corroborate the symbolic all-period proof; they are not
 its warrant.
 
-## Novelty and next pose
+## Novelty and terminal frontier handoff
 
 The affine periodic-vector core is classical, in the line of Lagarias's 1985
 survey and the Bernstein-Lagarias 2-adic conjugacy.  No novelty is claimed for
@@ -3511,7 +3621,61 @@ two-sided height comparison, and deliver **nothing** toward the pincer's
 fails there while `z_K` diverges — G3 is an identity on an already realized
 chain with no `n_min` term in it.
 
-The next posed problem is chain item 4, in priority order:
+### Terminal handoff: the live frontiers
+
+GAP A remains open at chain item 4: exclude every corner-confined divergent
+positive integer, equivalently prove `Phi_j -> infinity` on every corner NT
+word.  The post-EVENT-FLOOR residual contains the adaptive band
+`12.58*log2 K << R_K=o(K)` and the bounded-`h` stratum.  The surviving
+threads, with their exact reopening conditions, are:
+
+1. **Condition (1') — word-uniform cylinder growth.**  Prove a pointwise
+   word-uniform lower bound on RATE's augmented cylinder minimum `n_min^+`,
+   equivalently show that the 2-adic series
+   `sum_{j>=1}2^{N_j}/3^{D_j}` is never a negative integer on the residual
+   class.  The only known agreement mechanism between the real and 2-adic
+   completions is an eventually periodic closed form, already killed by
+   Theorem B.  Theorem W′ walls every single-horizon
+   size-versus-valuation argument at `u_K>=1`, and the return system is
+   shift-invariant, so no bounded-horizon onset can supply the missing
+   word-uniform force.  Reopening requires a genuinely word-level lower
+   bound on cylinder data, not growth of a realized chain's odd part.
+2. **(COVER-Q) — the finite substitute for the priced `Z(B)` route.**  The
+   constant and `o(log B)` trailing-run bounds are dead by theorem, while
+   the `o(B)` form is predicted false by the explicitly non-load-bearing
+   first-moment model.  The exact finite question is whether event words of
+   cost `O(M)` cover every legal terminal carrier residue modulo `2^M`.
+   A proof converts the steering construction to linear price and closes
+   the `(MIN-FLOOR)(iii)` instrument; a refutation supplies the arithmetic
+   obstruction needed to reopen that instrument.  Census saturation is
+   evidence only, never the covering theorem.
+3. **The `Phi/Z` reopening.**  Prove an exact lower bound on `Phi_j` or `Z_j`
+   from bounded resets plus NT.  E′ says precisely what a nonzero shift buys,
+   `log2 Z_j>N_j-2`, but supplies no firing theorem.  OCC-FLOOR and
+   OCC-DICHOTOMY fence every occupancy-only attempt: near the maximal-slope
+   adaptive band such an instrument must approach the universal floor, and
+   a sub-floor cap restates the target rather than proves it.
+
+All three threads face the fixed-precision brick and the L260/L261 adaptive
+aperiodic wall.  EVENT-FLOOR's value-size charge is saturated at its
+logarithmic constant, so sharpening that same charge cannot enter the
+surviving band; the next force must couple the moving 2-adic demand to
+divergence.  The two cheap tests remain binding: a fixed-precision invariant
+is killed by cylinder fullness, and a statement surviving deletion of the
+divergence hypothesis is limited by the corner-cycle control.
+
+### Parent-pen action items
+
+Three door proposals remain pending, without changing the door verdict or
+minting a claim: adopt EVENT-FLOOR provisionally as partial-credit ground and
+record its saturation brick after this route merges; bank the event-cylinder
+carrier as an exact equivalent transducer (not a tractability reduction);
+and retire the `Z(B)` upper-bound target in favor of `(COVER-Q)`.  Their full
+wording remains in the proposal section above.
+
+### Detailed frontier inventory
+
+Chain item 4 has the following priority order:
 
 0. The paired-demand valuation question ((RUN2), the sharpest per-return
    statement of the door's demand now on record): whether the pair

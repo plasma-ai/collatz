@@ -464,3 +464,90 @@ model `claude-fable-5` matches its pin). No record failure this iteration.
 GAP A remains OPEN — nothing here is bar-passing; the filings are ground
 gained (the event-clock package completed from 125.3, the zero-run law and
 steering transport, the frontier reprice) at candidate rung, tier 0.
+
+## 161.1
+
+Model: Claude Fable 5 (`claude-fable-5`) — this REVIEW session's own identity.
+Timestamp: Sat Aug 1 08:23:02 UTC 2026.
+
+**Central claim audited:** the closeout iteration's load-bearing product — the
+two mathematical repairs of the pool9 lot-E docket: R1, the exact mod-27
+spent-side law (for consecutive return states `(s,v)→(r,u)`, (C-rec) forces
+`2^{2r+3}u ≡ 19 (mod 27)` at `s = 0` and `≡ 1 (mod 27)` at `s ≥ 1` — a
+past-reading restriction, not a forward demand, replacing F1′'s refuted
+unqualified no-larger-modulus sentence), and R2, the in-domain F4
+noncongruence witnesses (for every fixed `m`, two allowed
+`L = 1 + 3^{r+2}u` in Theorem F's own domain, congruent mod `2^m` with
+opposite valuation parity, via the odd-step progression
+`L = L_0 + 8·3^{r+3}t` covering every multiple of 8 at every modulus) —
+plus the filing package riding them (R3–R7 repairs, terminal handoff D1,
+estate map D2, radio drafts D3) and the two audit-chain strengthenings
+((TRI-ret) with its mod-81 ladder; the strict mod-216 return-image F4 form).
+All tier 0, candidate-proof rung at best; no GAP A/L528/tier claim anywhere.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, my own work this seat: (i) hand re-derived R1's two-case
+reduction from (C-rec) + F1 alone (`v = 3m+2 ⟹ 9v ≡ 18 (mod 27)`, +1 gives
+19; `s ≥ 1 ⟹ 27 | 3^{s+2}`, +1 gives 1) and both named transitions on
+integers (`1+9·47 = 424 = 8·53 ≡ 19`, `1+27·5 = 136 = 8·17 ≡ 1 (mod 27)`);
+(ii) hand re-derived R2's load-bearing steps: `24·3^{r+2} = 8·3^{r+3}`, the
+admitted mod-24 classes force `L ≡ 0 (mod 8)` at both reset parities
+(`1+1·7 = 8`; `1+3·5 = 16 ≡ 0`), the divided step `3^{r+3}` is odd hence
+bijective mod `2^{M−3}`, and the exact-valuation pair `(j, j+1)`,
+`j ≥ max(m,3)`, is congruent mod `2^m` with opposite parity; (iii) fresh
+re-run of the staged `return_system.py` (census-bits 18) into my own
+scratch (`tmp/review/161_1/`): printed `RETURN SYSTEM PASS: … mod-27
+spent-side law, in-domain F4 witnesses, … 5/5 mutations red`, exit 0, JSON
+BYTE-IDENTICAL to the staged artifact; figures read from the JSON — 2,897
+sustaining edges, mod-27 counts 2173/724, named transitions rhs 19/1, 24 F4
+witness pairs (m = 3..14, both parities), all five mutation returncodes 1;
+(iv) the new tooth run explicitly (`--mutation spent_mod27_blind`,
+census-bits 14): printed `MUTATION FIRED spent_mod27_blind: (0,47)->(0,53)
+has RHS 19 mod 27`, exit 1 — discriminating, not decorative;
+(v) RESOLVE's one disagreement hand-verified as REAL: `u = 143` lies in
+F1′'s class (`143 ≡ 8 mod 9`) yet `z−1 = 1143 = 9·127` has cofactor
+`127 ≡ 1 (mod 3)` — no legal predecessor — so CONVERGE's mod-72
+return-image sentence overclaims exactly as RESOLVE found, and the
+adjudication filed here is RESOLVE's strict mod-216 form (F4STRICT, 105
+pairs, every witness a checked genuine return image).
+
+Records: all three valid (SUMMARY.md / CONVERGENCE.md / RESOLUTION.md each
+stamped 161.1; CONVERGE model stamp `claude-opus-5` matches its step pin;
+RESOLVE stamp `claude-fable-5` matches its pin; ATTACK model `gpt-5.6-sol`
+verified against the codex rollout by both CONVERGE and RESOLVE
+independently). No record failure. Chain verdicts: ATTACK's R1/R2 HELD by
+CONVERGE (own 72,222-edge census + 168 own-construction witness pairs) and
+CONFIRMED by RESOLVE's shared-nothing third implementation (124,999 edges;
+207 pairs; symbolic complete-case check); CONVERGE's (TRI-ret)/mod-81
+strengthening CONFIRMED by RESOLVE (2,432 two-step chains); CONVERGE's F4
+mod-72 sentence REFUTED by RESOLVE (116/210 witnesses not return images)
+with the proved strict replacement staged — the one claim-level
+disagreement in the chain, settled on RESOLVE's side by my own hand-check.
+GAP A remains OPEN; bar clauses 1 and 4 FAIL/OPEN; the iteration files as
+`Partial result` (CONVERGE's label correction adopted) — a repair docket +
+terminal handoff containing two sub-results at candidate-proof rung. This
+is the wind-down closeout: completion arm 3 (parent stop/retire order
+2E4E09B6) executes this iteration.
+
+Addendum (COMMIT seat, same iteration): **no fingerprint token was
+recorded** — the REVIEW session ended while the full test.sh battery ran in
+the background, before the token could be computed over the settled
+surface; the battery itself was killed at the step boundary ~1,237 log
+lines in (mid merge-inherited g2_divergence legs, ZERO failures observed
+to that point; the log is tmp/review/161_1/test_battery.log). Per the gate
+law — a missing token blocks a finish, never a commit (the 103.1
+precedent) — the iteration commit lands now and the FINISH DEFERS one
+iteration: the next REVIEW fingerprints its own settled surface on the
+committed text and the next COMMIT fires `fractal node finish` + the
+DRAINED radio. Gate state at COMMIT, each run fresh at the REVIEW seat
+this iteration after all filings: tools ledger + --check (up to date),
+reflint (clean), display-gate (offending: 0), wiki update/lint green on
+math + wiki + helm + memory, lint.sh exit 0, done-condition greps all
+pass on the tracked tree (139/138 once inside the scoping sentence, (R3)
+defined and resolving, zero /Users/ strings under evidence/, zero
+campaign labels, "not bar-passing" present), and the repaired driver run
+fresh at its filed location (`RETURN SYSTEM PASS … 6/6 mutations red`,
+exit 0, plus the `spent_mod27_blind` tooth run explicitly red). The drain
+estate (repairs, handoff, estate map, consumption rulings) is COMMITTED
+this iteration; only the finish ceremony and DRAINED signal wait on the
+fresh fingerprinted review.

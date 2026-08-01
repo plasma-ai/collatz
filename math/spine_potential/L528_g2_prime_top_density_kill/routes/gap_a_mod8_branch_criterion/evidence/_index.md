@@ -5,8 +5,10 @@ desc: |
   theorems: the valuation/renewal identities, forced-letter law, series
   identity and all-period census legs (main.py); the corner valuation
   laws with the exhaustive confinement census (corner_law.py); the
-  depth-2 return system, divergence price, DICT readings and
-  bounded-reset cylinders (return_system.py); the mod-8 return
+  depth-2 return system, the exact (TRI-ret) readout with its modulo-27
+  spent-side shadow, in-domain F4
+  witnesses, divergence price, DICT readings and bounded-reset
+  cylinders (return_system.py); the mod-8 return
   criterion with its eight-cell exit table and the unconditional
   descent/price/rate corollaries (mod8_return_criterion.py); the two
   dead-route probes (dead_route_probes.py); the two-completion seed
@@ -47,7 +49,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-08-01T01:38:18Z
+updated: 2026-08-01T08:31:18Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence
@@ -258,9 +260,12 @@ certificates; six mutation teeth (incl. `charge_129_9` red exactly at
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/return_system.py|return_system.py]]:
 stdlib only, exact integer/`Fraction` arithmetic; checks Theorem C's return
 coordinates and recurrence on every census chain, the corrected C3 table,
-Theorem D's telescope and window identity, finite DICT readings, and the
-494 bounded-reset cylinders; three mutation teeth with a discriminating
-gate (a surviving mutation exits 0 and fails the run).
+Theorem D's telescope and window identity, the `(F1'-27)` spent-side law
+and its exact form `(TRI-ret)` — `v_3(z_next-1) = r_prev + 2` with cofactor
+`u_prev` — on every sustaining census edge,
+in-domain F4 noncongruence witnesses, finite DICT readings, and the 494
+bounded-reset cylinders; six mutation teeth with a discriminating gate (a
+surviving mutation exits 0 and fails the run).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/two_completion_seed.py|two_completion_seed.py]]:
 stdlib only, exact integer/`Fraction` arithmetic; checks Theorem W′'s
@@ -287,6 +292,24 @@ run information); exits nonzero on any disagreement.  See the card notes on
 its internal key numbering and the visit-tally histogram.
 
 ***
+
+**Per-clause coverage map for the repaired C/F/G/D package.**  No finite
+census proves an infinite clause; the page's exact derivations remain the
+warrant.  The machine legs watch the decisive identities as follows:
+
+- `return_system.py`: C1/C2 and the corrected C3 table, C4's finite cylinder
+  inhabitants, D's exact telescope, the exact `(TRI-ret)` readout and its
+  `(F1'-27)` mod-27 shadow, and F4's
+  constructive witnesses inside the F1+F3 domain;
+- `mod8_return_criterion.py`: F1, F1' modulo 9, F2, F3, and the exact G1–G3
+  arithmetic;
+- the prose proofs: C0's infinite recurrence, C4's exponent and periodic
+  disposal, the all-`m` progression argument in F4, and every infinite-orbit
+  consequence.
+
+Thus no single driver is advertised as a C–G gate.  The two named drivers
+jointly watch every repaired finite identity, and each new repair has a
+discriminating red mutation.
 
 **What `main.py` checks.** Theorem A's valuation/exactness equivalence, the
 correction identity `2^{e_N} b_{N+1} = A_N + j_N 3^{D_{N+1}}` and the shift
@@ -349,11 +372,16 @@ identity); the corrected C3 exit table on 30 synthetic valuation classes
 `q = 2..31`; D's sharpness exhibit for the abstract affine recurrence;
 finite DICT readings on realized and killed prefixes; and all 494
 bounded-reset cylinder words (`B <= 3`, length `<= 4`) from their least
-positive representatives.  Three mutation teeth — `deposit_sign`
+positive representatives; the exact modulo-27 spent-side split on every
+sustaining edge, including `(0,47)->(0,53)` and `(1,5)->(0,17)`; and 24
+constructive in-domain F4 witness pairs, for `3 <= m <= 14` and both reset
+parities.  Five mutation teeth — `deposit_sign`
 (`+1 -> -1`, refuted at `x = 107` while the twin fixed point `z^- = 8`
 survives), `demand_parity` ("even `v_2` sustains", refuted at valuation 3),
 `drift_constant` (`c` sharpened by `1/100`, refuted by `3^12 > 2^19` vs
-`3^241 < 2^382`) — each exhibits an exact refuting witness; the gate
+`3^241 < 2^382`), `spent_mod27_blind` (the zero-reset lift is `19`, not `1`,
+modulo 27), and `f4_stride_doubled` (the doubled step misses the exact
+valuation-three class) — each exhibits an exact refuting witness; the gate
 discriminates (a surviving mutation exits 0 and fails the run) and requires
 the `MUTATION FIRED` line.
 

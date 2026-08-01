@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite evidence for the reset-event composition (ATTACK 125.2).
+"""Exact finite evidence for the reset-event composition.
 
 This driver uses Python integers only.  It does *not* prove an infinite-orbit
 claim.  It does check, exhaustively for every valid reset source X below the
@@ -10,7 +10,7 @@ maximal-factor-complexity reset-word creature used in the proof draft.
 
 Normal usage::
 
-    python reset_event_system.py --limit 1048576 --output PATH
+    python3 event_system.py --limit 1048576 --output PATH
 
 The normal run launches five mutations.  Every mutation must exit nonzero:
 
@@ -398,18 +398,27 @@ def run_mutations(limit: int, output: Path) -> dict[str, Any]:
     log_dir.mkdir(parents=True, exist_ok=True)
     results: dict[str, Any] = {}
     for name in MUTATIONS:
-        cmd = [sys.executable, str(Path(__file__).resolve()), "--limit", str(limit),
+        script = Path(__file__).resolve()
+        cmd = [sys.executable, str(script), "--limit", str(limit),
                "--mutation", name, "--output", str(output)]
         proc = subprocess.run(cmd, text=True, capture_output=True, check=False)
-        log = "COMMAND: " + " ".join(cmd) + "\n" + \
+        # The committed log is a mathematical artifact, not an execution
+        # trace.  Render a location-independent command and require the
+        # mutation process to emit a concise deterministic refutation rather
+        # than a traceback containing machine-local source paths.
+        display_cmd = ["python3", Path(__file__).name, "--limit", str(limit),
+                       "--mutation", name, "--output", output.name]
+        log = "COMMAND: " + " ".join(display_cmd) + "\n" + \
               f"EXIT: {proc.returncode}\nSTDOUT:\n{proc.stdout}\nSTDERR:\n{proc.stderr}"
         log_path = log_dir / f"{name}.log"
         log_path.write_text(log)
         if proc.returncode == 0:
             raise AssertionError(f"mutation survived: {name}")
+        if "MUTATION FIRED" not in proc.stdout:
+            raise AssertionError(f"mutation {name} failed without a deterministic refutation")
         results[name] = {
             "exit_code": proc.returncode,
-            "log": str(log_path),
+            "log": str(Path(f"{output.stem}.mutations") / f"{name}.log"),
             "stderr_sha256": hashlib.sha256(proc.stderr.encode()).hexdigest(),
         }
     return results
@@ -424,7 +433,12 @@ def main() -> int:
     if args.limit <= 38828:
         raise SystemExit("--limit must exceed 38827 to exercise all named teeth")
     if args.mutation:
-        mutation_run(args.limit, args.mutation)
+        try:
+            mutation_run(args.limit, args.mutation)
+        except AssertionError as exc:
+            print(f"MUTATION FIRED {args.mutation}: {exc}")
+            return 1
+        print(f"MUTATION SURVIVED {args.mutation}: no refuting witness found")
         return 0
 
     result = {

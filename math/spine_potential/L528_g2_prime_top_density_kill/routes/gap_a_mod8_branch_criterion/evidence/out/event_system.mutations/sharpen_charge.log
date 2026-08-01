@@ -1,19 +1,6 @@
-COMMAND: /Users/aturner/.pyenv/versions/plasma/bin/python3 /Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py --limit 1048576 --mutation sharpen_charge --output math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.json
+COMMAND: python3 event_system.py --limit 1048576 --mutation sharpen_charge --output event_system.json
 EXIT: 1
 STDOUT:
+MUTATION FIRED sharpen_charge: ('sharpen_charge', 38827, 2, 455, 4, 1)
 
 STDERR:
-Traceback (most recent call last):
-  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 459, in <module>
-    raise SystemExit(main())
-                     ~~~~^^
-  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 427, in main
-    mutation_run(args.limit, args.mutation)
-    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 393, in mutation_run
-    scan_events(limit, name)
-    ~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 193, in scan_events
-    assert 15 * (1 << (3 * h)) <= rhs_factor * pow(3, r) * u, (
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: ('sharpen_charge', 38827, 2, 455, 4, 1)

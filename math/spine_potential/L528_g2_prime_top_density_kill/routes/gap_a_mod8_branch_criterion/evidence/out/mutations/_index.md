@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T17:05:50Z
-updated: 2026-07-31T17:05:50Z
+updated: 2026-08-01T08:31:18Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations
@@ -25,5 +25,17 @@ updated: 2026-07-31T17:05:50Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/drift_constant.json|drift_constant.json]]: the drift coefficient `c` sharpened by `1/100` refuted by `3^12 > 2^19` against `3^241 < 2^382`, exact integer arithmetic.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/drift_constant.log|drift_constant.log]]: the tooth's MUTATION FIRED line.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/f4_stride_doubled.json|f4_stride_doubled.json]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/f4_stride_doubled.log|f4_stride_doubled.log]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/spent_mod27_blind.json|spent_mod27_blind.json]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/spent_mod27_blind.log|spent_mod27_blind.log]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/tri_ret_offset_shifted.json|tri_ret_offset_shifted.json]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/tri_ret_offset_shifted.log|tri_ret_offset_shifted.log]]: ...
 
 ***
