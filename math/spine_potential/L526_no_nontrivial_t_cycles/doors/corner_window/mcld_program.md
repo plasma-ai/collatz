@@ -10,9 +10,11 @@ desc: |
   measure 2^-2.4e20, the j != 0 part of the character expansion exceeds the
   main term by 2^2.4e20, and the constant the door measured (max over
   mean-on-support) equals the constant it demanded (max*L/M) only on
-  saturation. Above r_2 = ceil((2A-K)/8) the carry map is injective modulo the
-  actual lcm, so the completion count is a 0/1 indicator and there is no
-  multiplicity to bound at all: the survivor condition pins the free tail's
+  saturation. Wherever the exact per-prefix criterion
+  L'_r(x) 2^(sum d_nu) 3^(sum s_nu) >= 2^(2A-K) holds — worst case the
+  lcm scale 46^r at r_2 = ceil((2A-K)/8) — the carry map is injective
+  modulo the actual lcm, so the completion count is a 0/1 indicator and
+  there is no multiplicity to bound at all: the survivor condition pins the free tail's
   carry to a single explicitly computable residue and the whole obligation is
   one interval-membership count for the moving-modulus tail target
   t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x).
@@ -20,7 +22,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T01:04:56Z
-updated: 2026-08-01T02:01:03Z
+updated: 2026-08-01T05:50:00Z
 ---
 
 # The moving-conductor LCM decay program
@@ -35,10 +37,22 @@ is asserted, and no claim on this page is promoted by its author.
 ## Object
 
 On the residual crossing band `R_r`, with `u_ν` the conductors
-(`x_ν + 1 = 2^{s_ν} u_ν`), `f_ν` the ones of the ν-th block,
+(`x_ν + 1 = 2^{s_ν} u_ν`), write `u_ν = 3^{b_ν} v_ν` with `3 ∤ v_ν`:
 
-    c_ν = u_ν / 3^{min(v_3(u_ν), f_ν)},    L'_r = lcm_ν (c_ν)  (3-free),
+    L'_r = lcm_ν (v_ν)    (the genuinely 3-free conductor lcm — every
+                           power of 3 removed, the convention of this
+                           page's claims and of the evidence engine),
     D(W, x) = S(W) − x Δ,                  Δ = 2^A − 3^K,
+
+A partially reduced carrier `c_ν(f) = u_ν/3^{min(b_ν, f_ν)}` under any
+removal budget `f_ν` (per-block ones or cumulative) yields the mixed
+modulus `L_r(f) = lcm_ν c_ν(f) = 3^{E_r(f)}·L'_r` with
+`E_r(f) = max_ν max(b_ν − f_ν, 0)` — NOT 3-free whenever some
+`v_3(u_ν) > f_ν` (witness `x = 17`: `x + 1 = 2·9`, block-budget carrier
+`9/3^{min(2,1)} = 3`). Since `L'_r | L_r(f)`, incidence at `L'_r`
+majorizes incidence at every mixed modulus; the count below is stated
+at `L'_r` and is a majorant for every partially reduced variant, never
+an exact rewriting.
 
 the target is the exact survivor count
 
@@ -233,8 +247,13 @@ injectivity, applied to the actual tail cell).*
 Put `r_2 = ⌈(2A − K)/8⌉ = 55775811604430667560`, with
 `2A − K = 446206492835445340474`.
 
-**If `L'_r(x) ≥ 46^r` and `r ≥ r_2`, the carry map `V ↦ S(V) mod L'_r(x)` is
-injective on the tail ensemble, so `N_{L'_r}(t) ∈ {0,1}` for every `t`.**
+**If `L'_r(x) · 2^{Σ_{ν≤r} d_ν} · 3^{Σ_{ν≤r} s_ν} ≥ 2^{2A−K}` — the exact
+per-prefix criterion, restated below — the carry map
+`V ↦ S(V) mod L'_r(x)` is injective on the tail ensemble, so
+`N_{L'_r}(t) ∈ {0,1}` for every `t`. The pointwise scale `L'_r ≥ 46^r`
+with `r ≥ r_2` is the criterion's worst case (`s_ν = d_ν = 1`,
+`276 > 2^8`) — sufficient, never necessary — and is what fixes
+`r_2 = ⌈(2A−K)/8⌉`.**
 
 *Proof.* The integer carry map is injective (W) with range
 `S_max − S_min = (2^{a−k} − 1)(3^k − 2^k) < 2^{a−k}3^k`. Every crossing block
@@ -247,6 +266,14 @@ using `3^K < 2^A`, which is the corner cell's own `Δ = 2^A − 3^K > 0`. So
 `L ≥ 46^r > S_max − S_min` as soon as `46^r·6^r = 276^r > 2^{2A−K}`, and
 `276 > 2^8` makes `8r ≥ 2A − K` sufficient. Two carries differing by less than
 the modulus are incongruent. ∎
+
+*Sharpness of the worst case (computational evidence).* In the one
+exactly enumerable toy cell that reaches its own threshold —
+`(K,A) = (41,65)`, `2A−K = 89`, `r_2 = 12` — the criterion fails for
+9/4,564 starts at `r = 12` and for zero starts at every band
+`13 ≤ r ≤ 20`, while the pointwise scale `L'_r ≥ 46^r` fails for
+35.6%/38.3% there (separation 180.8× at `r_2`, infinite above it).
+The criterion, not the scale, is the collapse's true boundary.
 
 **In λ coordinates:** injectivity holds on a non-empty band range exactly for
 `λ < K/r_2 = 3.686763…` (the collapse band `r_2 ≤ r ≤ r_total = K/λ` is
@@ -373,12 +400,36 @@ proves the following, in this order.
    `C M_r / L'_r` is inadmissible: by W it forces `C ≥ L'_r/M_r`, and by D
    the regime where it could have content has measure `≤ C_s 2^{A−e(r)}`.
    Any spectral-gap clause must state, and defeat, the amplification factor
-   of X. For `r ≥ r_2` the clause is discharged by C's reduced form — an
-   interval-membership count for `t_x(r)` — and a program that still poses a
-   multiplicity estimate there has misidentified its own quantity.
-2. **Moment.** Prove the start-side inverse-lcm moment
-   `E_x[1/L'_r(x)] ≤ C_s θ^r` with explicit constants — this is the main term
-   of the incidence sum, not a separate reduction.
+   of X. For `r ≥ r_2` the clause is discharged, on the band clause 2
+   certifies, by C's reduced form — an interval-membership count for
+   `t_x(r)` — and a program that still poses a multiplicity estimate
+   there has misidentified its own quantity.
+2. **Collapse universality.** At the chosen band `r`, prove that the
+   exact per-prefix criterion of C,
+   `L'_r(x)·2^{Σ_{ν≤r} d_ν}·3^{Σ_{ν≤r} s_ν} ≥ 2^{2A−K}`, holds for
+   every `x ∈ X_r` — equivalently `E_r := {x ∈ X_r : criterion
+   fails} = ∅`. Then the completion count is a 0/1 indicator on all of
+   `X_r` by C, and clause 1 is the interval-membership count on the
+   whole band; no inverse-lcm moment enters, and no population term
+   enters clause 3's exponent. The band may be chosen anywhere in
+   `[r_2, ⌊K/3.5937⌋]` — 1444384536983083242 bands, `+2.589625…%` of
+   headroom above `r_2` — with the verdict still covering every λ the
+   bar admits (section L's one-bit cap). Emptiness, not smallness, is
+   the demand: under the honest per-start charge `I_x ≤ M_r(x)` (the
+   0/1 collapse is exactly what fails on `E_r`), clause 3's decay
+   allowance `C Θ^r |R_r|` is below `C·2^{−9·10^{19}}` at every band in
+   the range (certified: `r_2·log₂46 > (A − 2r_2) + 72 + 9·10^{19}`,
+   using `a_r ≤ A − 2r` from C's own proof and `|X_r| < 2^{72}`), so a
+   single exceptional start overshoots it, and the outright-kill route
+   needs the exceptional term to vanish identically. For bands below
+   `r_2`, where no collapse is available, the statewise fallback binds:
+   a partition `X_r = ⊔_b X_{r,b}` into `O(poly(r))` states, each
+   supplying either a direct actual-phase incidence bound or a paired
+   zero-mode + signed nonzero-mode bound at the same actual phases —
+   never an unpaired moment. Status note: no clause of this bar
+   discharges section D's opening hypothesis (the start-side moment "as
+   posed"); D stands verbatim as a conditional, and clause 1's
+   per-fibre no-go rests on W alone, which is unconditional.
 3. **Composition.** Substitute into the exact band census at the chosen
    band(s) and obtain `N_r = 0` outright — a complete kill for the stated
    λ-range — or `N_r/|R_r| ≤ C Θ^r` with `Θ < 1/46`, preserving at least one
@@ -411,8 +462,27 @@ grade correction preserving W, D, X and I verbatim.
   kills every corner cycle with `λ < K/r_2`. For `r < r_2` the completion
   side is still a genuine multiplicity question, but N7(vi) records that the
   instrument decides bands only to `r ≈ 12` there.
-- **Open:** the inverse-lcm moment at Mertens strength with the measured
-  constant replaced by a theorem.
+- **Open — clause 2's demand:** does
+  `E_r = {x ∈ X_r : L'_r(x)·2^{Σd_ν}·3^{Σs_ν} < 2^{2A−K}}` vanish for
+  some band `r ∈ [r_2, ⌊K/3.5937⌋]`? Equivalently: the distribution of
+  `log₂L'_r(x) + Σd_ν + Σs_ν·log₂3` against the fixed integer `2A−K`,
+  at one band. In the enumerable cell `(41,65)` (`r_2 = 12`) the
+  population is 9/4,564 at `r_2` and zero at every band `13..20`; the
+  toy motivates the question and cannot settle it (its one-band raise
+  is +8.3% against the corner's +2.589625…% headroom). The inverse-lcm
+  moment at Mertens strength remains a lawful derivation route but is
+  no longer a bar clause: on the toys it overprices the criterion
+  population by up to `3.89·10^{11}×` and carries no information
+  (`> 1`) from `r = 3`.
+- **Clause 2's original moment form: under-quantified, not
+  unsatisfiable.** At a fixed cell the admissible depth set is finite
+  (`r ≤ min(K−1, A−K)`), so a finite-window measurement cannot refute
+  an eventual-decay clause there and the finite-horizon prefactor
+  discharges it vacuously; the operative defect was the missing
+  uniformity domain, and the correction above replaces the clause with
+  the hypothesis the collapse actually consumes. The conductor display
+  ambiguity (mixed modulus vs 3-free projection) is resolved in the
+  Object; projected incidence majorizes mixed-modulus incidence.
 - **Open:** constants preserving the fixed one-bit margin under composition.
 - **Closed by W (do not re-open without defeating it):** the unrestricted
   relative multiplicity clause, and its repair by an `ord_L(2)` hypothesis.
@@ -469,6 +539,29 @@ against the 43.82 critical value, with one planted control (`--control`,
 replacing both phases by `x` itself) that flips all sixteen rows at
 χ² = 38000. Expected clean terminal line: `RESULT: PASS (16/16 checks)`.
 
+Three engines carry the clause-2 adjudication and the collapse
+restatement, standard library only, exact arithmetic, exit 0 required.
+`evidence/mcld_program/converge_independent_moment.py` — an independent
+exact re-derivation of the two-cell annealed census from the block law
+(cells `(41,65)` and `(306,485)`, exhaustive floor-anchored windows), with
+the prime-to-three projection identity `L_r(f) = 3^{E_r(f)} L'_r` verified
+on 636 live depth-7 prefixes under both removal budgets; expected terminal
+line `RESULT: PASS (0 failures)` (21 checks).
+`evidence/mcld_program/converge_collapse_population.py` — the criterion
+population against the pointwise-scale population and the Markov route
+(`P_r`/`C_r`/`M_r` columns), the `r_2` sharpness measurement (criterion
+failures 9/4,564 at `r_2 = 12` and zero at every band 13..20 in the
+enumerable cell), the separation table, and the 56.0005% band fraction
+against section C's printed 56.00%; expected terminal line
+`RESULT: PASS (0 failures)` (12 checks).
+`evidence/mcld_program/resolve_composition_check.py` — the corner
+constants read against this page, the certified rational bound on
+`log₂46` by big-int power comparison, the clause-3 decay-allowance
+forcing at `r_2` and at `r_max = ⌊K/3.5937⌋` (the `E_r = ∅` demand of
+clause 2), and the exact `r_max`/band-count/headroom values; one planted
+control (`--control lossy-M`, dropping `a_r ≤ A − 2r`) must exit 1.
+Expected clean terminal line: `RESULT: PASS (16/16 checks)`.
+
 ## Roadmap
 
 - [x] State the bar before commissioning.
@@ -485,7 +578,8 @@ replacing both phases by `x` itself) that flips all sixteen rows at
       `xΔ` misreading witnessed as wrong).
 - [ ] Prove the interval-avoidance count for the moving-modulus tail target —
       one empty band kills its whole λ-range.
-- [ ] Prove the moment and execute the exact composition.
+- [ ] Prove collapse universality at one band (`E_r = ∅` for some
+      `r ∈ [r_2, ⌊K/3.5937⌋]`) and execute the exact composition.
 
 **Next.** The interval-membership count is the entire program above `r_2`: how
 many corner-window starts `x` have `t_x(r)` in

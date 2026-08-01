@@ -25,7 +25,7 @@ Admissible-count closed forms (integer shifts, no floats):
   fmax(C2,h2,d,e,E3) largest f with (2^f-1) <= (C2*3^{h2}) >> (d+e+E3)
 
 Usage: sigma3_exact.py [G3 H1 H2] [--mutate]
-Defaults (50, 50, 50): bracket width 2.2e-15, runtime ~2 min.
+Defaults (50, 50, 50): exact tail allowance 5/2^51, displayed width 3e-15; runtime ~2 min.
 --mutate deepens every admissibility shift by one bit (halving every
 cap); it must flip the anchor and consistency checks and exit 1.
 Expected terminal line (normal mode): RESULT: ALL CHECKS PASSED
@@ -199,7 +199,7 @@ def main() -> None:
 
     # ---- the pricing rows at depth 3 --------------------------------------
     print("\n=== pricing at depth 3 (exact sigma_3) ===")
-    print(f"exact depth-3 kill density        >= {float(1 - s3_hi):.15f}")
+    print(f"depth-3 alpha-test pass mass       >= {float(1 - s3_hi):.15f}")
     print(f"residual after depth 3            <= {float(s3_hi):.15f}")
     print(f"filtered growth coefficient 46*sigma_3     <= {float(46 * s3_hi):.6f}  (>1: no crossover)")
     print(f"with the exact census constant 42.7847*sigma_3 <= {float(Fraction(427847, 10000) * s3_hi):.6f}")

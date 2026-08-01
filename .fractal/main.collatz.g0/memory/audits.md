@@ -2048,3 +2048,80 @@ was repaired in-pass (`tools display-gate` now prints "Display
 extinction passed"), all convention gates are green at this seat's
 hands, and a red in an upstream-owned evidence leg is a note to the
 owner, never a block on this filing.
+
+## 133.3 — the clause-2 adjudication package (annealed verdict, collapse criterion, composition forcing)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Sat Aug 1 05:45:47 UTC 2026. **Iteration:** 133.3.
+
+**Central claim audited:** the clause-2 adjudication package staged for
+the MCLD bar's grade correction — (i) the annealed verdict
+UNDECIDED-WITH-EXACT-OBSTRUCTION with its two obstructions (C1 the
+finite-horizon prefactor lemma with scope r <= min(K-1, A-K); C2
+zero-mode non-entailment), (ii) CONVERGE §3's collapse-hypothesis
+finding (section C's proof needs only the exact per-prefix criterion
+L'_r(x)·2^{Σd}·3^{Σs} >= 2^{2A-K}; the pointwise scale 46^r is its
+worst case; r_2 sharp to one band in the enumerable cell (41,65)),
+(iii) the RESOLVE-corrected composition forcing (honest charge
+I_x <= M_r(x), |R_r| normalisation: both clause-3 routes force
+E_r = ∅ at every band in [r_2, r_max = ⌊K/3.5937⌋], allowance below
+2^{-9e19}), (iv) C7's conductor-carrier defect in filed bytes with
+Lemma 0's projection identity, and (v) the three L620 repairs with
+RESOLVE's display-law correction and real bracket enumeration.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh audit engine in this seat's own hands,
+methodologically distinct from all five prior implementations
+(`tmp/review_rerun_1333/review_audit.py` — literal parity-discovered
+block iteration, never the closed form; own admissibility predicate;
+own bracket enumeration from L620(C)'s filed law; own forcing
+arithmetic on certified log2(46) >= 55235/10000 by bigint power):
+**24/24 checks PASS, exit 0, printed output read** — toy censuses
+exact (|X_7| = 7236/7349, scaled means to 15+ shared digits, lower
+medians 7313761985755225/16282899186404305), r_2 SHARPNESS reproduced
+(criterion failures 9/4564 at r = 12, ZERO at every band 13..20,
+scale failures 1627 — the 180.8x separation), the x = 17 carrier
+witness (fully-3-free 1 vs block-budget 3), r_2/r_max/band-count
+integers exact, the forcing inequality at both band ends with
+~3.71e18 bits of margin, sigma_1/sigma_2 brackets re-enumerated with
+survivor (91,1) mass 2^{-93}, and all four display-law verdicts
+(drafted truncations lawful; filed digits round-up). Planted control
+(criterion bound shifted one bit) flips the failure count 9 -> 7 and
+exits 1 — the criterion test is live. (b) Two failures on my engine's
+first run were MY OWN harness bugs, named and fixed in-pass: the
+median convention (lower vs upper at even count) and a wrong assertion
+that (91,2) does not survive (at g = 91 depth-1 survival holds to
+d ~ 53; only the (91,1) lower-bound cell is claimed, and the 2^{-91}
+upper tail absorbs the rest). Audit honesty: the record keeps both.
+(c) Display-convention note (scratch-only, no staged text affected):
+the attack SUMMARY's scaled-mean displays (…94/…91) are rounded, not
+truncated — the true expansions begin …935/…905; the staged drafts'
+own display-law note lists only lawful truncations and the scaled
+means are not among them. (d) Record integrity: all three records
+current (133.3 first lines); CONVERGENCE.md stamp claude-opus-5
+matches the deployed 04-CONVERGE pin; RESOLUTION.md stamp
+claude-fable-5 matches 05-RESOLVE; CONVERGE archived a dead
+same-iteration predecessor (exit-143 at 896s) before writing and
+adopted nothing; ATTACK's first attempt died exit-143 and the retry
+delivered (rows on the activity ledger; pin codex/gpt-5.6-sol,
+$17.51/54.7m — in the design band, novelty alarm not fired, and the
+novelty facts are honest: the obstructions' mathematics is elementary,
+their content is the application to this bar).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's seven
+HELD verdicts with both downgrades (C2 as bar-criticism — pre-empted
+by clause 1, the clause-2 rider, and section X, confirmed against
+live bytes; C6's checker tautology — confirmed in the checker's own
+bytes at :103-104) and its §3/§8 lead finding; RESOLVE's R1-R6
+including the corrected forcing charge (I_x <= M_r(x) — the 0/1
+range is exactly what fails on E_r; my E3/E7 legs certify the
+corrected arithmetic), the display-law defect (my F2-F7 legs), the
+closure of CONVERGE remainders #1 (h-tail exact under the filed
+2^{-k} law) and #5 (tracked evidence implements strip3). The
+disagreement pattern this iteration — CONVERGE proposing, RESOLVE
+strengthening-and-repairing, both recorded honestly — is the chain
+working as designed.
+

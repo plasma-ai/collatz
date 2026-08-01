@@ -3,8 +3,8 @@ name: g0_cycles/L620_corner_crossing_survival_density/_proof
 desc: |
   Proofs of L620's four parts -- the telescoping beta identity, the
   closed-form depth-nu certificate, the exact 2-adic phase law, and the
-  exact depth-nu kill density with the band population law and census
-  growth constant -- plus Lemma E, the monotone bucketing that yields
+  certified depth-nu Haar firing mass with the band population law and
+  census growth constant -- plus Lemma E, the monotone bucketing that yields
   rigorous lower bounds on sigma_nu at depths the exact sums do not
   reach. Candidate proofs awaiting adversarial audit; tier 0.
 tags: []
@@ -65,13 +65,11 @@ as a corner-cell cycle minimum. (Use `α_ν − 1 ≥ 3^{−E_ν}` — `α_ν` i
 rational with denominator dividing `3^{E_ν}` — and
 `β_ν − q^r < 2^{D_ν} − 1`.)
 
-**Corollary.** At the corner cell `K − r ≈ 2·10^{20}` dwarfs
-`log_{3/2}(2^{D_ν}3^{E_ν}) ≈ 1.71 D_ν + 2.71 E_ν` for every bounded
-depth, so **the corner-cell certificate at bounded depth is exactly
-`α_ν > 1`**: no per-row `K − r` threshold table is load-bearing. Any
-finite table of per-row thresholds (e.g. `K − r ≥ 13` with hand-checked
-rational margins at depth 2) is the sharpest per-row form of this; Lemma
-B is the uniform form and needs no table.
+*(A former corollary claiming the corner-cell certificate at bounded
+depth is exactly `α_ν > 1` was removed by the pooled verification's
+exact counterexample: `E_ν = j_ν − r` is unbounded at bounded depth —
+the witness takes `E ≈ 2.06·10^{20}`, and `2.71·E` dwarfs `K − r`, not
+the reverse. The conditional implication above is the surviving form.)*
 
 ## Lemma C (the exact phase law — part (C))
 
@@ -90,21 +88,30 @@ The law does not depend on `r` at all; and the class counts of any fixed
 cylinder family depend on `r` only through `3^{r+1} mod 2^m`, hence are
 periodic in `r`.
 
-## Theorem D (the exact depth-nu kill density — part (D))
+## Theorem D (the certified Haar firing mass — part (D))
 
-Define `σ_ν = Pr[α_ν ≤ 1]` under Lemma C's law. By Lemma B's corollary,
-**`1 − σ_ν` is the exact density, inside band `r`'s first-order class,
-of phases excluded by consuming exactly `ν` crossings** — for every
-`r ≤ K − O(D+E)`, hence for every band of the corner cell's habitable
-window.
+Define `H_ν = {(3/2)^{K−r} ≥ (2^{D_ν} − 1)3^{E_ν}}` and
+`τ_ν = Pr[α_ν ≤ 1 or H_ν fails]` under Lemma C's law. Lemma B
+certifies exclusion exactly on `{α_ν > 1} ∩ H_ν`, of Haar measure
+`1 − τ_ν`; the set identity is the whole proof. `σ_ν := Pr[α_ν ≤ 1]`
+is the alpha-test survival probability, and `1 − σ_ν ≥ 1 − τ_ν` is an
+upper bound for the certified firing mass. Any finite-band statement
+must separately enumerate a finite union of phase cylinders and charge
+at most one endpoint discrepancy per residue cylinder; it must not
+identify full Haar support with the finite band.
 
 Computed exactly (`evidence/main.py`, exact integers/`Fraction`,
 one-sided bracketed truncation `4·10^{-28}`):
 
-    σ_1 = 0.571430752324109…   = 4/7 + 2.180896·10^{-6}
-    σ_2 = 0.157216648326406…
+    σ_1 = 0.571430752324108…   = 4/7 + 2.180895…·10^{-6}   (bracket lower end + 2^{-93} … + 2^{-91})
+    σ_2 = 0.157216648326405…   (bracket + 2^{-95} … + 2^{-91} + 2^{-140})
 
-both as explicit rationals in the printed output. `σ_1` re-derives the
+both certified as brackets — the printed rationals are the exact
+partial sums `ŝ_1` (`g ≤ 90`) and `ŝ_2` (`g ≤ 90, h ≤ 140`), with
+geometric tails `2^{-91}` and `2^{-91} + 2^{-140}` and lower masses
+`2^{-93}` and `2^{-95}` from the surviving cylinders
+(`evidence/bracket_check.py` enumerates both survivors and the tails
+directly). `σ_1` re-derives the
 full_window door's recorded constant `4/7 + 2.18·10^{-6}` from an
 independent framework, and the same computation independently reproduces
 the door's recorded refutation that `dmax(g) = ⌊g/2⌋+1` first fails at
@@ -112,7 +119,8 @@ the door's recorded refutation that `dmax(g) = ⌊g/2⌋+1` first fails at
 truncation (`evidence/sigma3_exact.py`, exact dyadic accumulators)
 brackets the depth-3 value:
 
-    σ_3 ∈ [0.066220417180682, 0.066220417180685]   (width 2.2·10^{-15}),
+    σ_3 ∈ [0.066220417180682, 0.066220417180685]   (exact tail allowance
+    5/2^51 = 2.220446049250313…·10^{-15}, displayed width 3·10^{-15}),
 
 strictly below `σ_2`, and strictly above Lemma E's rigorous depth-3
 lower bound `0.066215276111` (deficit `5.141·10^{-6}`, the DP's grid
