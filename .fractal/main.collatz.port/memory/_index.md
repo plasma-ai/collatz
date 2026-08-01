@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-08-01T06:14:37Z
+updated: 2026-08-01T06:58:47Z
 ---
 
 # memory
@@ -20,12 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Position of the keyhole mission: the orbit-global gate SIEVED
-(R1-R3 jointly satisfiable, jointly empty of R4 mass; clauses 6-8
-filed), the supply cap PROVED (density < 2^-13 uniformly — R4-U
-quantified), the Theorem-E relation decided (same crux, different
-coordinate, open bridge), L693/L694 MINTED (L695 carried for NatKR),
-the hygiene purge EXECUTED plus fleet escalation staged, and the
-frontier at R4-U via the CV1-permitted equidistribution imports.
+[[state|state]]: Position of the keyhole mission: WIND-DOWN 2E4E09B6 BINDING; root
+DRAINED at 138.4 (estate map = helm/chart.md); the lane is relaunched
+(156.x) to complete its OWN closeout, owed since 137.4 failed on
+ATTACK (scout relay owed, grading backlog at REVIEW, estate entry,
+DRAINED radio). Math position: orbit-global gate SIEVED (clauses
+6-8), supply cap PROVED, L693/L694 MINTED (L695 carried), supply
+docket refutation-failed at the steward, hunter's three L315
+families aboard for grading.
 
 ***

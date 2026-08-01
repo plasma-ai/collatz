@@ -1,13 +1,14 @@
 ---
 name: state
 desc: |
-  Position of the keyhole mission: SPONSOR WIND-DOWN ORDER 2E4E09B6
-  BINDING (controlled drain — no spawns, no re-arms; scout relay owed;
-  frame = orderly closeout to DRAINED), with the mathematical position
-  standing at: orbit-global gate SIEVED (clauses 6-8), supply cap
-  PROVED (R4-U quantified), L693/L694 MINTED (L695 carried), the full
-  supply docket refutation-failed at the returned steward (grading at
-  REVIEW), and the hunter's three L315 families aboard for grading.
+  Position of the keyhole mission: WIND-DOWN 2E4E09B6 BINDING; root
+  DRAINED at 138.4 (estate map = helm/chart.md); the lane is relaunched
+  (156.x) to complete its OWN closeout, owed since 137.4 failed on
+  ATTACK (scout relay owed, grading backlog at REVIEW, estate entry,
+  DRAINED radio). Math position: orbit-global gate SIEVED (clauses
+  6-8), supply cap PROVED, L693/L694 MINTED (L695 carried), supply
+  docket refutation-failed at the steward, hunter's three L315
+  families aboard for grading.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
@@ -461,6 +462,51 @@ requirement on g2p)
   ledgers of ONE rational) — the corner-word kill would become a
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
+
+## 156.1 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read whole, then `fractal node
+  list` — scout ACTIVE ($0.36/$530, relaunched in continue mode;
+  branch fenced), verify_supply/upstream_hunter/verify_compositions
+  all COMPLETED and already merged. Pre-merge hash 276f9ff6.
+- **ROOT DRAINED — parent merge dd6a3c64 brought root 138.4's
+  closeout:** wind-down order 2E4E09B6 now VERBATIM in
+  `helm/ledger.md`; `helm/chart.md` rewritten in place as the
+  drain-state estate map of record (port named among the six direct
+  lanes still owing their own closeout commits; port owns L684–L695;
+  OPEN ITEMS shapes-only until a sponsor re-launch). Frame of record:
+  the 156.x relaunch completes the lane closeout 137.4 failed to
+  deliver (died on ATTACK; NO salvage — tmp/attack holds only the
+  stamp and an exit-127 battery log). SYNC checks the feed for any
+  sponsor re-launch order before acting on the drain frame.
+- **RELAY CONFIRMED OWED:** `fractal radio sent` shows NO 2E4E09B6
+  relay to the scout ever went out (last sends are 137.2/137.3
+  steering). SYNC relays the verbatim terms at 156.1.
+- **Math delta aboard:** L528 `carry_nonstabilisation_principle`
+  matured at the root pen — completion pinned as the 2-ADIC value,
+  corrected Padé criterion (`v_2(m_d) = 7R + v_2(r_R)`), certified
+  `max(|p|,|q|) > 2^617` (110/110 nonvanishing, exact/stdlib evidence
+  leg `pade_2adic_bound` green in situ), Bugeaud–Yao prior-art reading
+  (citation-first — chart ranked open question #1). Same confinement
+  estate as our 137.3 Theorem-E relate-back — read live before any
+  C.4→keyhole bridge work. L601 re-audit UNMOVED (L695/NatKR stays
+  carried). `math/lemmas.md`, L568 ladder, L690–L694, `lean/` all
+  untouched this wave.
+- **Scout trajectory (committed diff, not merged):** 132.5 completed
+  four L647 filings (bridge_nu_integrality, w_tm_witness_kill,
+  lemma_ep_class_kill, truncation_deviation_law — grading intake on
+  its eventual merge; L647 is g2's surface, expect serve-to-owner
+  rulings); 132.6 failed on PREPARE (reconcile commit only);
+  relaunched for its own closeout — finish-tranche → retire with
+  leads graded (finish-gate 2).
+- **Gates green after sweep:** ledger --check up to date, reflint
+  clean, wiki update ×3 nothing, lint ×3 clean (five known upstream
+  desc-length notes — owners' pens). No reconcile commit needed.
+  Integration radioed E5FAF45D. Config read-back: max_cost 5000,
+  local true, step_timeout 2h, reserve 250. Battery path of record:
+  `.fractal/main.collatz.port/scripts/test.sh` — 137.4's exit-127 was
+  `./scripts/test.sh` invoked from the worktree root; always invoke by
+  absolute path. Full battery EARLY (debt stands).
 
 ## 137.4 PREPARE census (integration + trajectories)
 
