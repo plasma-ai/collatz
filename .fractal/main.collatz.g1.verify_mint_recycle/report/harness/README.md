@@ -10,6 +10,22 @@ $PY "$ROOT/report/harness/recurrence/check_recurrence.py"
 $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py"
 ```
 
+The pinned nested-hit clause is deliberately exercised by a red-capable
+companion.  Its default mode tests the clause over all merely-forced nested
+windows and must exit nonzero; its first printed counterexample is seed 7 with
+`(t,L)=(0,2)` and `(t',L')=(1,2)`.  The second command imposes the missing
+co-terminality condition and must exit zero:
+
+```sh
+! $PY "$ROOT/report/harness/recurrence/check_nested_hit_as_stated.py"
+$PY "$ROOT/report/harness/recurrence/check_nested_hit_as_stated.py" --coterminal
+```
+
+This leg enumerates positive seeds and all-odd windows directly rather than
+using the author's pd-pair inventory.  It therefore does not share the
+author's pd-filter bug class.  All quotients and comparisons are Python integer
+operations.
+
 The RECURRENCE reproduction is structurally disjoint from the author's route:
 the author starts from positive seeds, advances whole orbits, finds pd pairs,
 and then evaluates them.  `check_recurrence.py` enumerates words in reverse
@@ -44,6 +60,15 @@ The exact PDHORIZON constant bracket alone is rerunnable with:
 
 ```sh
 $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py" --constant-only
+```
+
+The THETA2 exact core reproduction, repaired-surface mutation audit, complete
+leaf mutation matrix, named failing inputs, and targeted frozen-extraction
+command are documented in `theta2/README.md`.  Its core leg is disjoint from
+the author's modular route and uses only integers and `fractions.Fraction`:
+
+```sh
+$PY "$ROOT/report/harness/theta2/check_core.py"
 ```
 
 To re-extract the author's frozen evidence and reproduce both evidence-gating

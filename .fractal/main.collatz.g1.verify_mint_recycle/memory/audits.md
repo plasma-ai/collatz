@@ -97,3 +97,81 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Fable 5 (claude-fable-5) — 2026-08-01T05:31:34Z — 150.2
+
+Central product: `report/report.md` THETA2 sections ((a)–(e) + Verdict,
+refuted-as-stated) plus the RECURRENCE audit repair (the (d) seed-7
+worked exhibit, the red-capable as-stated/co-terminal harness leg, the
+radio reconciliation), with the tracked harness `report/harness/theta2/`
+and `report/harness/recurrence/check_nested_hit_as_stated.py`.
+
+Verdict: **SURVIVED** — not refuted by this pass. Every load-bearing leg
+was re-run fresh from this seat's own extraction and every claimed
+attack was exhibited, two of them re-derived by hand independently of
+the harness.
+
+What was re-run fresh (all from `tmp/audit/150.2/`, my own `git archive`
+extraction of the four frozen roots, judged by printed output):
+
+- RECURRENCE repair legs: default as-stated mode exited 1 with seed 7
+  first (192 counterexamples over 350 exact pairs); `--coterminal`
+  exited 0 over 158 pairs. The (d) exhibit's algebra
+  (H' = 3^s H 2^(L−s−L'), co-terminality iff clause) matches.
+- `check_core.py` green; all four negative controls (identity,
+  threshold, membership, r2) red — the core leg is red-capable with
+  named failing inputs.
+- `audit_surfaces.py` on my extraction: 8/8 expected outcomes
+  (three ungated author results, three red repaired-THETA controls,
+  stale bracket, false scope sentence). `mutation_matrix.py`: 15/15,
+  with the three SURPLUS leaf rc=0 cases disclosed in the report's
+  (d) parenthetical exactly as observed.
+- HAND reproductions independent of the harness: (i) L600 —
+  `tot = 2*sum(agree.values())` in a copied frozen tree printed
+  `hops = 3562258` while `main.py` exited 0 and printed ALL CHECKS
+  PASS; (ii) SURPLUS — `fires = False` hand-edit flipped the baseline
+  8/5 classification (baseline True) yet `main.py` exited 0 with
+  `all legs green`. Mechanism read from pinned code: the three-ray
+  classification ends in a literal `check(..., True)` — the computed
+  `fires` values are printed and discarded, a hardcoded-PASS banned
+  move, stronger than the report's wording and consistent with it.
+- Defect 4 verified from bytes: pinned page and `main.py` both claim
+  integer/rational on every claim-bearing decision with floats in
+  report lines only; `strata_and_rays.py` line 13 `from math import
+  log`, float quotients decide PASS booleans (lambda, height-trend,
+  L614-slack lines). Defect 5 verified by hand arithmetic:
+  `virtual_lock.py` docstring still claims [1/2,1]; one-block formula
+  gives 4/67 < 1/2 at (d,g)=(1,5) and 1394/857 > 1 at (6,1) — exact.
+- Restatement fidelity spot-checks against the pinned pages: 1,781,129
+  (L600), 34,502 (LIFTBIT), [0.0198,1.479] (SURPLUS), theta* formula
+  and 0.2375013... (THETA) all present as restated; theta* algebra
+  re-derived by hand from gamma < (5−sqrt(17))/4.
+- Contract: 33 exact skeleton headings; THETA2 checklist walks 16 items
+  matching the canon section's 16 bullets; verdict words in full;
+  independence section carries the four isolation facts, the
+  auto-unsubscribe record, and UUID 64CF39A3 unopened; (e) re-read live
+  at parent tip d86ffc439759f038fbc5bd0ae10a1d8ad957c49e — L326/L379/
+  L577 proved|1, L600/L601/L614 proved|0, L683 proved|2, matching the
+  report, with the L601 dual reading filed. EXECUTE's 23-script author
+  baseline is preserved (`tmp/execute/150.2/author_runs/manifest.json`:
+  23 entries, no nonzero rc); radio duties discharged (six P10 finding
+  sends, two P6 reconciliations naming 1E1A3E7C, P7 verdict send
+  75AA3351 with verdicts in the subject).
+
+No overstated sentence found; no correction required. L604CARD and
+L605CARD remain the open rows, as the record and memory state.
+
+FINGERPRINT: token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
+empty-stream hash — the corpus surface carries no tracked diff and no
+untracked file outside the excluded node tree and memory; the report
+and harness live under the node tree, outside this hash by design).
+Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`
+exported first:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

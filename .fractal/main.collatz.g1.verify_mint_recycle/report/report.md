@@ -1,4 +1,4 @@
-# Verify-steward report: recurrence and pd-horizon rows
+# Verify-steward report: RECURRENCE, PDHORIZON, and THETA2 rows
 
 ## Header
 
@@ -11,6 +11,15 @@
   - `math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/`
     (`_index.md`, `evidence/_index.md`, and
     `evidence/pd_horizon_check.py`);
+  - `math/g1_tower/L600_post_tape_universality/`
+    (`_index.md`, `_proof.md`, and `evidence/`, including `evidence/verify/`);
+  - `math/spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/`
+    (`_index.md` and `evidence/`);
+  - `math/spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/`
+    (`_index.md` and `evidence/`);
+  - `math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/`
+    (`_index.md`, `audit.md`, `derivation.md`, `literature.md`, and
+    `evidence/`);
   - `math/lemmas.md` for the cited rows.
 - Live dependency surface read at verdict filing:
   `git show main.collatz.g1:math/lemmas.md`, at parent tip
@@ -46,7 +55,8 @@ author's narrative.
    hash.  Targeted `git cat-file -e` checks also resolved the named kernel
    source and the author's referenced `.fractal/main.collatz.g1/memory/audits.md`.
    The latter was not read.
-4. **Frozen read.** Both route trees and the pinned ledger were extracted with
+4. **Frozen read.** The named route, lead, card, and evidence trees and the
+   pinned ledger were extracted with
    `git archive aca633b3f2da7d2e677e98f97ccf10bf3372f157 ... | tar -x` into
    this verifier's scratch tree.  No claim byte was read from any working tree.
 
@@ -239,6 +249,31 @@ Three independent defects reproduce.
    tending to infinity do not entail the all-pd-time horn.  If the page meant
    only positive-integer realizations, that restriction and an argument using
    it are absent; the displayed “hence/exactly” still does not follow.
+4. **False nested-hit clause over the stated merely-forced windows.**  Seed
+   (y=7) has the nested forced windows ((t,L)=(0,2)) and
+   ((t',L')=(1,2)) in the same orbit word: the states begin
+   (7,11,17), so (H=(7+1)/2^2=2) and
+   (H'=(11+1)/2^2=3).  The pinned clause claims
+   (H'=3^{t'-t}H=6), a contradiction.  More generally, for a hop
+   (s=t'-t) through odd states,
+
+   \[
+      H'=3^sH\,2^{L-s-L'}.
+   \]
+
+   Thus the displayed clause holds precisely when the windows are co-terminal,
+   (L'=L-s), as exact depths are, but mere forcedness does not supply that
+   condition.  The new red-capable leg prints the seed-7 witness and exits
+   nonzero in its default as-stated mode; its `--coterminal` mode checks 158
+   repaired pairs and exits zero:
+
+   ```sh
+   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+     .fractal/main.collatz.g1.verify_mint_recycle/report/harness/recurrence/check_nested_hit_as_stated.py
+   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+     .fractal/main.collatz.g1.verify_mint_recycle/report/harness/recurrence/check_nested_hit_as_stated.py \
+     --coterminal
+   ```
 
 The literal author run did reproduce its filtered counts:
 32,767 words, 54,423 boundary pairs, 42,682 nested pairs, and all three named
@@ -454,27 +489,310 @@ the adversarial audit.
 
 ## THETA2 (a) Restatement
 
-VERDICT PENDING — not yet verified.
+This is one composite row.  Its subject is the following four repaired
+surfaces, as filed at the pin, together with a fresh verification of the
+growing-gap R1/R2 core.  It is not a claim that these families exhaust the
+residual cell.
+
+1. **L600 evidence gate.**  The post-tape card carries a clearance fence:
+   finite parity windows determine the listed positional data, but pd and
+   clearance read an unbounded future and are excluded.  Its machine surface
+   says that `evidence/main.py` composes its checks and exits zero only on
+   all-green printed output.  Among its exact reproducibility claims are all
+   1,023 odd-start words of lengths at most 10, the six stated post-tape
+   instances, and exactly 1,781,129 anchor hops with zero bank-direction
+   disagreements.  The two independent verifier scripts and their boundary
+   inputs are also part of that surface.
+2. **LIFTBIT scope and informs fence.**  For the inverse-cylinder residues
+   \(R_N\), truncated endpoints \(\alpha_N\), and lift bits \(\eta_N\), the
+   page states the displayed dictionary, grammar-window cosets, the all-zero
+   THEOREM-U face, the exact implication
+   \(3^{O_r}<2^D\Rightarrow\sum_{j<D}\eta_{r+j}\ge1\), and the H1 TENDING
+   demand.  L614's linear ray only **informs** that demand and supplies no
+   premise.  The repaired scope says that dictionary/grammar/coset decisions
+   are integral, while the C6 import-certificate leg uses two exact integer
+   certificates and otherwise labelled floating-point corroboration.  Its
+   evidence surface claims aggregation with a red exit on any failed leg and,
+   in particular, exactly 34,502 endpoint-bound/endpoint-identity instances.
+3. **SURPLUS aggregation, exact-decision scope, and labels.**  The page states
+   the schedule-free block telescope, the block-height irrationality
+   criterion, its 8/5 and STRATA-2 consequences, the mantissa identities, the
+   M-dependent surplus demand, the virtual-LOCK test, and the fence that this
+   height/LOCK family is silent on displayed parts of the residual cell.  Its
+   repaired machine surface says that `main.py` aggregates five legs and exits
+   zero only on all-green output; that every claim-bearing decision is made in
+   integer/rational arithmetic and floating point appears only in report
+   lines; and that the three named rays are labelled according to the computed
+   surplus-demand predicate.  The repaired page bracket for
+   \((1+S_{r_J})/H_J\) is \([0.0198,1.479]\), explicitly not the old
+   \([1/2,1]\) bracket.
+4. **THETA repair and R1/R2 core.**  For positive integers
+   \(d_0,g_0,c,h\), let
+
+   \[
+   v=1^{d_0}0^{g_0}1^{d_0+c}0^{g_0+h}1^{d_0+2c}0^{g_0+2h}\cdots,
+   \quad q=\frac{3^c}{2^{c+h}},\quad
+   \rho=\frac{2^{d_0+g_0}}{3^{d_0}},
+   \]
+
+   and \(f_q(x)=\sum_{n\ge0}q^{-n(n+1)/2}x^n\).  R1(a) is the exact
+   two-point identity in \(\mathbb Z_2\)
+
+   \[
+   \nu(v)=-1-\rho\{f_q(\rho)-2^{-g_0}f_q(\rho2^{-h})\}.
+   \]
+
+   R1(b), explicitly conditional on the Väänänen--Wallisser SATZ, says
+   that
+
+   \[
+   \frac hc>\theta_*:=\frac{\sqrt{17}-1}{4}\log_2 3-1
+   =0.2375013\ldots
+   \]
+
+   makes \(\nu(v)\) irrational; hence no nonnegative integer realizes the
+   word, and the conclusion persists under a finite prefix and a shift.
+   R1(c) says that the additional inequality
+   \(h/c<\log_2 3-1\) gives DIV* and H1: pd begins at the exact first
+   \(j\) satisfying \(2(d_0+g_0+(c+h)j)\ge3c\), clearance tends to
+   infinity, and the minimum block multiplier tends to infinity.  Thus the
+   open corridor between those two constants is an infinite killed family,
+   not a cell kill.  R2 says restriction to \(j\equiv s\pmod k\) replaces
+   \(q\) by \(q^{k^2}\), leaves the VW exponent \(\gamma\) invariant, and
+   increases the point count, so the VW threshold only worsens.  The strip
+   \(1\le h\) and \(h/c\le\theta_*\) remains open.  The repaired evidence
+   labels its ten certificate pairs as seven corridor and three
+   beyond-corridor cases, computes D2 and E2 rather than hardcoding them, and
+   retracts application novelty in favor of the recorded prior literature.
 
 ## THETA2 (b) Checklist
 
-VERDICT PENDING — not yet verified.
+Every item in the canonical section is adjudicated below in its filed wording.
+
+1. **"almost all" quietly upgraded to "all": not found.**  R1 quantifies
+   over the displayed four-parameter schedule and its shifts, not arbitrary
+   residual-cell words.  The L600 finite census remains explicitly measured.
+2. **induction that presupposes termination: not applicable.**  The finite
+   recurrences and telescopes do not assume an orbit terminates; irrationality
+   is used in the opposite direction to rule out a finite integer seed.
+3. **probabilistic or averaging heuristics presented as proofs: not
+   applicable.**  The load-bearing R1/R2 comparisons are deterministic.
+4. **circular use of a statement equivalent to Collatz: not found in the R1/R2
+   core.**  The seed series and finite-prefix transport were re-derived.  The
+   SURPLUS and LIFT pages themselves carry the realized-word/circularity
+   fences.  This verdict does not use their heuristic orientation sentences.
+5. **exceptional sets dropped from density arguments: not applicable.**  No
+   density inference is made.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:
+   not found.**  R1(a) is a \(\mathbb Z_2\) identity.  R1(b) first proves the
+   seed irrational and only then concludes that it is not a nonnegative
+   integer; it does not infer integer realizability from shift dynamics.
+7. **finite verification (~2^71) cited as more than base-case coverage:
+   not found in the mathematical core.**  The universal statements are
+   algebraic or conditional on the cited theorem, not extrapolated from the
+   ten certificate pairs.  The exact evidence-count sentences nevertheless
+   fail the separate reproducibility/gating test below.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit: not applicable.**  The series is the exact word seed; R1(c) checks
+   word-level positional criteria rather than an averaged orbit.
+9. **Model-class transport instead of entailment: not applicable.**  No
+   axiom-system extension is classified.
+10. **Uniformity over an infinite family asserted from finitely many
+    instances: not found.**  The dependence on \(d_0,g_0,c,h\) is explicit;
+    the finite evidence grids are labelled checks, not a proof of uniformity.
+11. **Consequence sentences are claim surfaces: partly failed on the evidence
+    consequences, not on R1.**  Irrationality really implies nonintegrality,
+    and rational-affine finite-prefix transport preserves it.  In contrast,
+    the three evidence surfaces' "only on all-green" and exact-scope/count
+    consequences are false as detailed in part (d).
+12. **Sequence quantifiers carry inventory bounds in the claim text: passed.**
+    The inventories are the arithmetic run/gap schedules, sufficiently late
+    pd anchors, and explicit finite grids.  H1 is used only in its TENDING
+    form; the statement does not replace it by mere unbounded depths.
+13. **Reproducibility notes are claims: failed.**  All 23 named executable
+    scripts were freshly rerun and their printed output read.  Their unmutated
+    runs reproduced, but three claim-bearing computed results can be falsified
+    while their respective aggregators still print all-green; one asserted
+    exact-arithmetic scope is false; and one cited module still states the
+    retracted bracket.
+14. **Verdict words spelled in full: passed.**  This report uses
+    `refuted-as-stated` and does not abbreviate it.
+15. **Certified-bracket functions fail loudly: passed for the repaired THETA
+    D2 leg.**  Its exact rational certificates feed a false value into the
+    aggregator under mutation, and the independent checker brackets both
+    boundaries with integer-power comparisons.  No capped routine silently
+    returns an endpoint.
+16. **A harness leg with no failing input is decoration: failed on three
+    author evidence results, passed for the repaired THETA legs and the
+    independent core.**  The L600 census count, LIFTBIT coverage count, and
+    SURPLUS ray classifications have falsifying mutations that remain green.
+    The THETA pairs/D2/E2 mutations all turn the author aggregator red.  The
+    companion matrix makes every other named leaf visibly red, and the
+    independent harness names four concrete negative-control inputs.
+
+The two neighbouring disciplines are only pointed to: the orbit-deduplication
+rule in `approach_vetting` and the evidence-tests-its-own-clauses rule in
+`node_authoring`.
 
 ## THETA2 (c) Weakest steps
 
-VERDICT PENDING — not yet verified.
+The three weakest mathematical steps were attacked independently.
+
+1. **Two-point regrouping.**  With
+   \(A_j=jd_0+cj(j-1)/2\),
+   \(r_j=A_j+jg_0+hj(j-1)/2\), and
+   \(E_j=2^{r_j}3^{-A_j}\), direct division gives
+   \(E_{j+1}/E_j=\rho q^{-j}\), hence
+   \(E_j=\rho^j q^{-j(j-1)/2}\).  Splitting
+   \((1-2^{-g_{j-1}})E_j\) gives exactly the two displayed values of
+   \(f_q\).  The independent checker instead sums finite run blocks as
+   `Fraction`s and retains the terminal telescope term; four unrelated inputs
+   agreed exactly.  This step survived.
+2. **VW threshold and hypotheses.**  In the branch
+   \(3^c>2^{c+h}\), the source exponent is
+   \(\gamma=1-(1+h/c)/\log_2 3\); solving
+   \(\gamma<(5-\sqrt{17})/4\) gives precisely \(h/c>\theta_*\).  In the
+   other branch \(\gamma=0\).  The primary SATZ was inspected at its
+   statement pages: \(q=3^c/2^{c+h}\) is reduced with numerator magnitude
+   greater than one, both points are nonzero rationals, their ratio \(2^h\)
+   is no integral power of \(q\), the 2-adic convergence condition holds,
+   and the rational-seed assumption supplies a nonzero integer linear form.
+   The checker brackets \(\theta_*\) independently between
+   \(95000274701/400000000000\) and
+   \(475003727539/2000000000000\).  The imported proof was not re-proved;
+   the conditional application survived.
+3. **Cell membership and regrouping.**  The pd onset follows for every
+   future offset from monotonicity of \(d_j+g_j\).  The exact lower bound
+   \((3c-2h)j+O(1)\) makes clearance tend to infinity, and the quadratic
+   coefficient of the minimum block multiplier is
+   \(\tfrac c2(\log_2 3-1-h/c)\).  Direct schedule checks covered four
+   corridor inputs.  Replacing \((c,h)\) by \((k^2c,k^2h)\) in a
+   subladder preserves both height branches of \(\gamma\); a wrong
+   \(k\)-rather-than-\(k^2\) scaling is detected.  These steps survived.
 
 ## THETA2 (d) Strongest attack
 
-VERDICT PENDING — not yet verified.
+The mathematical attack in part (c) did not break R1/R2, but the repaired
+evidence subject broke in five independently reproducible places.
+
+1. **L600 exact census count is ungated.**  In a copied frozen tree, changing
+   `tot = sum(agree.values())` in `extended_post_tape2.py` to twice that
+   value makes the output say `hops = 3562258`, contradicting the filed exact
+   1,781,129 count.  `main.py` still exits zero and prints `ALL CHECKS PASS`.
+2. **LIFTBIT exact coverage count is ungated.**  Changing the computed
+   `n_alpha += 1` to `n_alpha += 2` makes the printed count 69,004 rather than
+   34,502, yet its aggregator exits zero and prints `all legs green`.
+3. **SURPLUS ray labels are ungated.**  Replacing the computed `fires`
+   predicate by `False` for all three named rays changes a substantive
+   classification (including the printed 8/5 result), but the leaf records no
+   failure and `main.py` again exits zero with `all legs green`.
+4. **The SURPLUS exact-decision scope sentence is false.**
+   `strata_and_rays.py` imports `math.log`; its DIV*, height-trend, lambda, and
+   L614-slack booleans use those floating values directly in PASS decisions.
+   They are not merely report lines.  This is a content defect in the repaired
+   scope, distinct from numerical falsity of the underlying inequalities.
+5. **A stale false bracket remains in a cited artifact.**  The repaired page
+   correctly retracts \([1/2,1]\), but `virtual_lock.py` still claims it in
+   its module text.  From its own one-block formula
+   \((2-x)/(1+2^g x)\), \(x=(2/3)^d\), exact witnesses are
+   \((d,g)=(1,5)\), giving \(4/67<1/2\), and \((6,1)\), giving
+   \(1394/857>1\).
+
+The preserved reproducer is
+`.fractal/main.collatz.g1.verify_mint_recycle/report/harness/theta2/`.
+After the README's targeted frozen extraction, run
+
+```sh
+PY=/Users/aturner/.pyenv/versions/plasma/bin/python3
+ROOT=.fractal/main.collatz.g1.verify_mint_recycle
+$PY "$ROOT/report/harness/theta2/audit_surfaces.py" \
+  --frozen-root "$ROOT/tmp/theta2_frozen"
+$PY "$ROOT/report/harness/theta2/mutation_matrix.py" \
+  --frozen-root "$ROOT/tmp/theta2_frozen"
+$PY "$ROOT/report/harness/theta2/check_core.py"
+```
+
+The same README gives the exact `run_author_evidence.py` command for all 23
+unmodified author scripts and preserves every printed stream and command in a
+requested output directory.
+
+The surface audit reports all eight expected outcomes: the three ungated
+results, three red repaired THETA controls, the stale bracket, and the false
+scope sentence.  The mutation matrix makes the other 15 named leaves visibly
+red (a nonzero final failure marker counts as red even where a leaf itself
+returns zero).  The core checker is structurally disjoint: it uses exact
+finite-run regrouping with the terminal boundary term and independent
+integer-power brackets, rather than the author's modular per-one/cylinder/
+theta three-way comparison.  Its named failing inputs are
+`(d0,g0,c,h,blocks)=(1,1,2,1,7)` for the two-point coefficient,
+`(c,h)=(5,1)` for the lower threshold, `(1,1,1,1)` for cell membership,
+and `(c,h,k)=(2,1,2)` for R2 scaling.  All four negative controls turn it
+red.  It is a pure word-series/schedule leg, so saturation seeds are not
+applicable; the rerun L600 orbit reproduction includes
+\(2^N-1,2^N-3,2^N-5\) at \(N=16,32,64\), and its flipped-parity input
+fails.
+
+All 23 named author executables were also run unmodified from the fresh frozen
+bytes under a 600-second bound, and every printed log was read.  All returned
+zero and matched the pages' substantive baseline values.  THETA's
+`audit_forms.json` and `literature_window.json` reproduced byte-for-byte;
+`probe.json` and `deep_probe.json` differed only in their elapsed-time fields.
+That baseline success does not cure the five content/gating defects above.
+
+The surviving fragments are: the conditional R1(a)--(c) derivation and R2;
+the repaired THETA pairs/D2/E2 gates and novelty retraction; the LIFTBIT
+L614-informs fence and qualified C6 scope; the SURPLUS page's corrected
+reported ratio bracket; and the unmutated finite computations as computations,
+not as proof of their ungated exact-result sentences.
 
 ## THETA2 (e) Dependencies
 
-VERDICT PENDING — not yet verified.
+The parent ledger was re-read from committed bytes at tip
+`d86ffc439759f038fbc5bd0ae10a1d8ad957c49e`.  Its live records for L326,
+L379, and L577 are `proved|1` with no stale marker; L600, L601, and L614
+are `proved|0`; L683 is `proved|2`.  The dependency reading is as follows.
+
+- L600's proof surface names L379's hop identity, L577's anchor setting, and
+  L326 for its fenced archimedean consequence.  Those cited live card texts
+  match the stated uses.  The present finding is in L600's evidence gate and
+  does not assume any of them false.
+- LIFTBIT consumes L379/THEOREM U and L577(E) in TENDING form; both statements
+  match the live cards.  L601 is re-derived/inform-only, and L614 is expressly
+  inform-only.  The latter supplies no load-bearing premise.
+- SURPLUS consumes L577(E) for its H1 TENDING consequence.  L614 only informs
+  its displayed silence witnesses, so no conclusion here is based on that
+  record.
+- R1(c) consumes L577(B)/(C)/(E), whose positional pd, backward-clearance, and
+  TENDING statements match the uses.  R1(a)'s seed coordinates and the DIV*
+  display are attributed to L601.  On the narrow reading they are definitions
+  plus elementary identities re-derived in this audit, so no proposition from
+  that row is load-bearing.  On a broader reading in which "the tape never
+  terminates" imports L601's global equivalence, that citation would not
+  support the consequence at the live ledger state; however irrationality
+  directly excludes every nonnegative integer, so the R1 conclusion does not
+  need that broader import.  This is the required dual reading.
+- K. Väänänen and R. Wallisser, *Zu einem Satz von Skolem über lineare
+  Unabhängigkeit von Werten gewisser Thetareihen*, `Manuscripta Mathematica`
+  **65** (1989), 199--212
+  (`https://eudml.org/doc/155434`), is a published import, not a ledger row.
+  The retrieved scan's SHA-256 is
+  `420703b1071ffaa20a260e9dc566bc0f08856a8230104e2cd4b4a10c2dd6c116`,
+  matching the pinned source record.  Its SATZ and statement hypotheses were
+  checked at printed pages 200--201, including
+  the nonzero-point and no-\(q^n\)-ratio conditions.  Its proof was not audited,
+  exactly as the row's conditional fence says.  The cited Hankel-window page,
+  L577, L601, and L614 artifacts all exist at the pin.  L683 is not consumed by
+  this row.  Every named executable, THETA output JSON, and bundled literature
+  asset in the docket's four frozen roots also exists at the pin.
+
+There is no batch-internal dependence on RECURRENCE or PDHORIZON.
 
 ## THETA2 Verdict
 
-VERDICT PENDING — not yet verified.
+**refuted-as-stated.**  Three repaired evidence results remain ungated, the
+SURPLUS exact-decision scope sentence is false, and a cited SURPLUS module
+retains a false bracket.  These are evidence-surface defects; no mathematical
+counterexample to the conditional R1/R2 core was found.
 
 ## L604CARD (a) Restatement
 
@@ -528,5 +846,6 @@ VERDICT PENDING — not yet verified.
 
 RECURRENCE was verified before PDHORIZON, in the docket's binding order.
 PDHORIZON does not consume RECURRENCE as a premise, so the former's verdict
-does not inherit the latter's defects.  THETA2, L604CARD, and L605CARD remain
-undischarged and are explicitly pending; no dependency cycle has been created.
+does not inherit the latter's defects.  THETA2 followed and consumes neither
+earlier row.  L604CARD and L605CARD remain undischarged and are explicitly
+pending; no dependency cycle has been created.

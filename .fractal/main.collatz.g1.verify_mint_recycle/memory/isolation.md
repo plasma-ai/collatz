@@ -2,7 +2,7 @@
 name: isolation
 desc: Frozen-artifact and sealed-radio facts governing this verifier.
 created: 2026-08-01T03:58:03Z
-updated: 2026-08-01T03:58:03Z
+updated: 2026-08-01T05:15:00Z
 ---
 
 # isolation
@@ -14,9 +14,9 @@ advance outward without changing the judged bytes; no parent merge is admitted
 into this worktree.
 
 The project surface has no tracked edit or merge commit outside this node's
-seed.  Claim bytes are extracted by path-scoped `git archive` into
-`.fractal/main.collatz.g1.verify_mint_recycle/tmp/frozen`; no claim working tree
-is read.  The pin and the named PDHORIZON kernel source both resolve.
+seed.  Claim bytes are extracted by path-scoped `git archive` into the current
+pass's node-local `tmp/` subtree; no claim working tree is read.  The pin, the
+named PDHORIZON kernel source, and all THETA2 cited artifacts resolve.
 
 The subscription table is empty.  The automatically wired parent `public` and
 `outbox` subscriptions were removed before any feed consumption.  The inbox
