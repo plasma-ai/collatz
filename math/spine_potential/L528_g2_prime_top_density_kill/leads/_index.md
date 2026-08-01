@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T02:41:10Z
+updated: 2026-08-01T06:06:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -83,6 +83,21 @@ can cross arbitrary finite thresholds. Thus H2 forces no density,
 skipped-mass, run-length, or one-sided slope law at the depth/gap
 ledger level. Escape needs the cofactor, S-unit, or
 word-arithmetic lane; any bank consumer must spend the plus sign.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling/]]: The equal-factor collision face in one inequality: a realizer of a
+steady-drift depth word with equal length-M factors at s < t obeys
+N_{t+M} <= log2((n+1)e^2) + D_t log2 3 (Proposition F). The
+escape-time complexity floor, the repetition law, and the two-sided
+repeat-excess theorem are this one face; the two-sided form is an
+identity with the one-sided form (no second prime channel). The
+conversion lemma p_w(N) <= 4 p_d(ceil(N/3)+1) makes the kappa_*
+depth-coordinate floor a formal consequence of the parity-coordinate
+B2 at A = 3. The firing functional E(d) names the face's exact reach
+{E = infinity}; for the (1/2,1/2)-Bernoulli reference measure
+E(d) < infinity a.e., so the face prices out and cannot close P5 at
+any sharpening of its constants. The Thue-Morse optimum: excess
+exactly ((35 - 15 log2 3)/2) R on the one-sided 2R-window at 3R.
+All tier 0 (author-recorded); prior-art reading owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/complexity_lane_closure/_index|complexity_lane_closure/]]: Candidate pricing theorem (routing brick): a complexity cap on realized residual words below the firing threshold is equivalent to the stratum kill itself — vacuous-or-exclusion through the filed firing condition — so no complexity upper-bound engine serves the stabilization door's out-(ii) lane below the kill's own strength; quantifier audit clean, independent adversarial audit owed.
 
@@ -406,15 +421,19 @@ positive z-orbit keeps d_j = v2(z_j) in {2,3} under
 z -> ((3/2)^d z + 1)/2 forever; block identity 3^d u + 1 = 2^{d'+1} u'
 with eight exact CRT residue classes; the cylinder-lift criterion
 (realizer iff lifts eventually zero) and the Phi-equivalence (kill iff
-Phi_j -> infinity on every binary code) at L647's tier-0
-hypotheses-bank standing. The uniform-waiting-time lock is false: the
-steering family 2^J,3 with J = 2^{3r-1}-1 buys r free depth-two zero
-lifts, governed by the exact law run = floor(v2(z+4)/3); the level-K
-census prices the true worst case Theta(K), killing o(K)-horizon
-instruments. The constant-depth run calculus reformulates the kill as
-an infinite alternating 2-adic valuation chain. Fences: the 3-adic
-finite-memory lemma, the two-observable pricing, the computed
-measure/dimension null. All candidate/tier 0; prior-art reading owed.
+Phi_j -> infinity on every binary code), unconditional at the
+confinement lead's tier-0 candidate standing. The uniform-waiting-time
+lock is false: the steering family 2^J,3 buys r free depth-two zero
+lifts by the exact law run = floor(v2(z+4)/3); the level-K census
+prices the true worst case Theta(K). The constant-depth run calculus
+reformulates the kill as an infinite alternating 2-adic valuation
+chain. A seven-wall instrument board: deficit sign, fixed 2-adic
+horizon, measure/dimension, 3-adic finite memory (generalized by the
+odd seed decoder), fixed-prime affine/CRT, finite-fiber adaptive
+congruence, equal-factor collision. The two-shell weld tau_j = H_j
+identifies germ-side lifts with seed-side digit packets; Theorem W
+reads P5 as a conserved-offset window mod 4 (exact reformulation,
+vanishing on the ghost). All candidate/tier 0; prior-art reading owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

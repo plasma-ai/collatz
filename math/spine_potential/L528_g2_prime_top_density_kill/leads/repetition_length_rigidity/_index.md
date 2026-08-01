@@ -97,6 +97,14 @@ block is one fixed affine map with denominator a power of two, which is L35's
 to its literal statement. The `T`-form proof is given in full above precisely so
 that nothing rides on a cross-convention transfer.
 
+**One face (pointer).** This law,
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
+Theorem A with its envelope pigeonhole and Corollary B2, and the two-sided
+repeat-excess theorem are **one face**: each is Proposition F of the tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]
+lead plus a choice of what to feed it; that lead records the face's exact
+reach and its ceiling (Theorems CF/CG, Corollary CG′).
+
 ## What it kills
 
 **The aperiodic enemy grammar of the aggregate-clearance obstruction record (`aggregate_clearance_is_ledger_visible`, this ladder) has no

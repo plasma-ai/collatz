@@ -6,7 +6,8 @@ desc: |
   affine carry identities and monomials, maximal-run compression,
   explicit L582 completions, the classical-anchor four-term
   equation and its nondegeneracy subsums, and signed twin controls. Standard
-  library only; quick and full modes; output directory is explicit.
+  library only; quick and full modes; outputs go to the argv-given
+  directory, defaulting to a fresh temp directory outside the tree.
 tags: []
 sources: []
 created: 2026-07-31T12:21:32Z
@@ -31,8 +32,6 @@ four.  It verifies the explicit L582 completion congruence and full orbit for th
 family `0^ceil(3r/2)1^r00`.
 
 [[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence/requirements.lock|requirements.lock]]: ...
-
-[[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence/wave_minima_probe_output/_index|wave_minima_probe_output/]]: ...
 
 ***
 
@@ -60,7 +59,10 @@ anchor-hop records, 984 expanded anchor windows, and completions through
 records, with proper subsums exhausted on the 3,661 records of run count at
 most four.  Exact
 Python integers and `Fraction` are used throughout; there are no third-party
-dependencies.  Generated JSON is evidence output only and is not committed.
+dependencies.  Run outputs (`results.json`, `summary.txt`) are written to the
+argv-given directory — by default a fresh directory under the system temp
+dir — never into `evidence/`; committed outputs carry zero evidentiary
+weight, so verify by re-running the commands above.
 
 The computation verifies finite identities and the advertised examples.  It
 does not prove an asymptotic block count, minimal signed S-unit length, (BRR),

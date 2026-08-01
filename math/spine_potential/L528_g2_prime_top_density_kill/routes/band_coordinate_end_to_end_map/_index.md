@@ -337,7 +337,15 @@ residual there and this map's gap g2 is one instrument menu for it.
     `log2(9/8)`, so its height coordinate is exponential, while its maximum
     depth is three.  On this full binary family the restricted kill is
     exactly `forall epsilon, Phi_j(W_epsilon) -> infinity` at L647's tier-0
-    A1/mechanism-(a)/(b) standing.  (E-deep) On the unbounded-run face,
+    A1/mechanism-(a)/(b) standing.  The adaptive-congruence instrument
+    space on this cell is resolved on both named branches on
+    [[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+    (finite-fiber adaptive readers are CRT-walled; coherent growing
+    towers reconstruct the Archimedean seed), so the surviving-shape
+    sentence is unchanged and sharper -- any completion must read the
+    deposits other than through `0 < z_t - z_s` -- and the first
+    instrument of that shape is on that lead (Theorem W, reformulation
+    standing).  (E-deep) On the unbounded-run face,
     THEOREM A does give burst geometry: a run of depth R bracketed by
     depth-<=V pd returns forces a straddling gap at least `(3/2)(R-V)`.
     THEOREM D adds its rho-dependent sparsity threshold only on the
