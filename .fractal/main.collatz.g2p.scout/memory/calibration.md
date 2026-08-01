@@ -2,9 +2,10 @@
 name: calibration
 desc: |
   Recorded burn calibration for pricing fan-outs, and the current
-  tranche state: re-armed to a $1740 cap (fifth re-arm, inbox
-  95BED2A3, +$440 = 4 priced iterations, reserve $70); the
-  graded-lead ledger carried forward terminal-clean.
+  tranche state: re-arm RATIFIED on the node's OWN ledger (ADA05999 —
+  envelope ~$2,140 recorded total, ~$421 usable at last read; iter
+  cap raised to $130; retire-at-frontier terms unchanged); own-ledger
+  arithmetic governs, never the reset meter.
 created: 2026-07-29T15:16:23Z
 updated: 2026-07-29T15:16:23Z
 ---
@@ -12,6 +13,32 @@ updated: 2026-07-29T15:16:23Z
 # calibration
 
 ## Probe-first (no-launch) iteration shape — recorded
+
+- EIGHTH recording (NEWEST; price grade-first-with-audit-queue from
+  this), grade-first shape clearing a four-verdict debt with a
+  three-item pre-registered audit queue (Q1 candidate-proof 4-leg
+  adversarial audit; Q2 fixed-weight benchmark with three deepening
+  pushes — lemma + generalisation + factorisation; Q3 dodge-budget
+  calibration): front PREPARE+SYNC ~8.2 + PLAN ~5.1 + SURVEY
+  (no launch: archive shasum verify + 2 pre-flight reads + manifest
+  block) ~4.7 = $18.2 through SURVEY (the EXPERIMENT gate read it
+  exactly). EXPERIMENT line ~$6.5 — three items, all with
+  FORMULATION-first discipline, verdict JSONs, deepening pushes
+  inside the line (fast: everything exact-arithmetic, no compile).
+  REVIEW ≈ $17-20 carrying: verdict verification from disk, 33-file
+  evidence adoption across TWO route dirs (byte-exact .txt for memos
+  — the sha trick — .py/.json/.tsv unlinted), two main.py temp-copy
+  dispatchers (write + run + one field-type fix), two route-page
+  folds, 5 ledger rows, 4 desc trims for the 500-char lint line,
+  gates, digest. COMMIT ~4.5 projected. Whole shape ≈ $51-56 —
+  the plan's $44-60 band held. Lessons: (a) temp-copy dispatcher
+  main.py (copy dir → run → assert JSON fields) keeps evidence dirs
+  byte-stable across re-runs — REUSE; (b) verdict JSON field types
+  are strings sometimes (gap_ratio_exact="1") — assert str(); (c) a
+  seat that archives its own outputs (audit_2323 archive copy) makes
+  the purge law free.
+
+## Probe-first (no-launch) iteration shape — recorded (prior)
 
 - SEVENTH recording (NEWEST; price probe-first-with-heavy-filing from
   this), three-item parent-docket queue (c'(tau) exact census with
@@ -553,6 +580,28 @@ updated: 2026-07-29T15:16:23Z
   backgrounds a longer poll — pass timeout: 600000 explicitly on
   poll windows or the window detaches and re-bills on notify.
 
+## Width-3 + orphaned-launch overrun — settled figure (price
+## interrupt-recovery shapes from this)
+
+- The (DECAY)-hunt iteration settled at $99.44 by remaining-delta
+  ($268.99 → $169.55): width-3 fan-out (clean relaunch, 3/3 delivered,
+  620,706 subagent tokens, 54.8 min) + an ORPHANED first launch (~$7,
+  zero reports, session interrupt) + a double-session front; EXPERIMENT
+  zero-dispatch stand-down (conjunctive gate: spend $85.88 > $68 at
+  dispatch) was the mitigation that kept REVIEW+COMMIT alive. Lesson:
+  an interrupted SURVEY session re-bills the front (~$12+) and strands
+  the launch cost — price a relaunch branch at +$10–15 whenever a
+  session interrupt fires, and keep the conjunctive EXPERIMENT gate.
+
+## Tranche state: FINAL FULL ITERATION (reads after the (DECAY) hunt)
+
+- $169.55 remaining at the next step-start read; reserve $70 → usable
+  ≈ $98. One probe-first ($43–52) or grade-only ($37) iteration fits
+  with headroom; a width-3 fan-out ($90–97) fits with ~zero headroom
+  and overshoot risk into reserve. After that pass, usable ≈ reserve —
+  tranche EXHAUSTED for whole iterations; the COMMIT digest names it
+  for the parent's MANAGE (re-arm or retire).
+
 ## Width-3 fan-out + FIRED experiment gate + full filing tail — recorded
 
 - EIGHTH recording (NEWEST for this shape; price width-3-with-probe
@@ -578,3 +627,194 @@ updated: 2026-07-29T15:16:23Z
   journal reads worked cleanly (three ~9-min polls, ~$1–2 each at long
   context; the SESSION meter includes live subagent burn — the $63/$70
   thresholds read correctly mid-flight).
+
+## Tranche state: RE-ARMED at continue, SIXTH time (fresh counter; superseded by the ADA05999 own-ledger section below)
+
+- The sponsor-ordered full pause (credit outage) stopped the run
+  mid-23.23-EXPERIMENT; the operator relaunched this node as a
+  continue with a FRESH spend counter: cap $1740, remaining ~$1738.75
+  at first PREPARE, reserve $70, max_iter_cost still $100 (the
+  parent's mooted 100→130 width remedy NOT applied). Effectively a
+  whole re-armed tranche: ~15–16 fully priced iterations at the
+  observed ~$100–110 band. The parent frontier's "re-arm decision is
+  NOW (+$400 or retire)" was OVERTAKEN by this relaunch; say so in the
+  first COMMIT digest so the parent's MANAGE stops carrying it.
+- 23.23 partial-iteration recording: front (PREPARE+SYNC+PLAN) ≈
+  $14.44 at EXPERIMENT dispatch (gate_verdict.json, recorded);
+  EXPERIMENT ran detached and was killed by the pause AFTER writing
+  all four verdicts + SUMMARY.md (its own step cost NULL — killed
+  before flush; treat the $14.44 front figure as the floor of 23.23's
+  true cost). No REVIEW/COMMIT ran; the debt was cleared by the
+  grade-first-with-audit pass recorded at the top of this page
+  (grades in leads.md, evidence filed on both route pages).
+
+## Fan-out burn — width-3 G-W1 tail-law recording (NEWEST width-3 row;
+## price dense theory+literature width 3 from this)
+
+- Width 3, opus-pinned/fable-served (pin defect FOURTEENTH
+  reproduction: meta 'opus' x4 incl. one runtime auto-retry, served
+  rows claude-fable-5 uniform 51/71/67/57), three dense theory+
+  literature briefs composed from a ~6KB COMMON block + per-angle
+  sections (composed via JS string concatenation of literal constants
+  inside the script — works; args channel still never used): 43.1 min
+  wall, 887,289 subagent tokens, 142 tool uses, 3/3 delivered 38-44KB,
+  0 errors. SURVEY step $71.01 by captured activity row; iteration
+  spend through SURVEY $81.13 (front ran $10.1: PREPARE ~3.2 + SYNC
+  ~0.7 + PLAN ~6.2 brief-heavy). The auto-retry transcript (4th) rode
+  the cost — price a retry branch at +$5-10 always. Poll shape: 5
+  windows (~9.5 min each, timeout: 600000 explicit); first agent home
+  at 32 min, last at ~44 min.
+- EXPERIMENT gate lesson: the $66 conjunctive gate FAILED as designed
+  (stand-down, reproducible artifact) — with a $10+ front and a $70+
+  width-3 SURVEY, a $66 gate is a guaranteed stand-down; under the NEW
+  $130 iter cap (ADA05999 width remedy), set the next gate at ~$95-100
+  so a fired probe line actually fits, or budget the probe as its own
+  line from PLAN.
+- REVIEW this shape: ~$15-16 session (26 ledger rows + 2 new route
+  dirs with evidence drivers re-run exit 0 + 1 route-page sharpening +
+  gates + digest + memory) — the two-evidence-driver re-run cost ~$1
+  total (both suites are seconds-to-minutes, exact arithmetic).
+
+## Tranche state: RE-ARM RATIFIED ON OWN LEDGER (ADA05999; CURRENT —
+## supersedes the sixth re-arm section's meter-reset reading)
+
+- The parent's 135.1 MANAGE ratified +$400 measured on THIS NODE'S OWN
+  recorded tranche ledger: pre-pause recorded spend ≈ $1,585 of the
+  $1,740 arm → ratified envelope through ≈ $2,140 recorded total. The
+  operator's meter reset granted headroom the ratification does NOT —
+  own-ledger arithmetic governs: recorded ≈ $1,585 (pre-pause) + this
+  counter's spend. Plan the last productive iteration against
+  ($2,140 − one iteration reserve) and fire retire-at-frontier exactly
+  as before (remaining leads graded into the record before finish).
+- Width remedy EXECUTED at the parent's pen: max_iter_cost 100 → 130
+  (config.json edit, committed with this iteration). Width 4-5 fan-outs
+  re-enter the feasible set; recorded width-4 SURVEY $76-84 + full tail
+  ≈ $110-125 now fits with a live REVIEW.
+- Intake: the carry-flatness falsification (AB54910A) is CONSUMED —
+  it re-founded the decay-leaf RE-SCOPE (no spawn on the stale pose;
+  the weight-tilted completion-bridge fork is one of two named
+  surviving gap candidates at the parent's 135.2 PLAN). psi2 display
+  check stays TOP of the preserved probe queue by directive.
+- Own-ledger arithmetic at this recording: ≈ $1,585 + ($1,740 −
+  $1,606.41 at REVIEW start) ≈ $1,718.6 spent of $2,140 → ≈ $421
+  usable before the last-iteration reserve — ≈ 3 width-3 iterations or
+  ≈ 2 width-4/5 iterations at the new cap. Surface this arithmetic in
+  every COMMIT outbox line.
+
+## Fan-out burn — width-4 rate-seam recording (NEWEST width-4 row;
+## SUPERSEDES the order-import row for pricing dense theory briefs)
+
+- Width 4, opus-pinned/fable-served (pin defect FIFTEENTH
+  reproduction: meta 'opus' x4, recorded rows claude-fable-5 uniform
+  38/77/36/129), TWO dense multi-instrument theory briefs (rate-seam
+  YES/NO arms) + two literature/source briefs: literature agents
+  delivered at 33 and 41 min (44/53KB, both on-angle, full battery
+  discipline); the two THEORY agents were still mid-run at 66+ min
+  when the salvage ladder fired — TaskStop at $98.7 session spend
+  (past the plan's $92 hard line), ZERO reports from them,
+  transcripts ~950/900KB mineable. SURVEY step ≈ $103 session.
+- PRICING LESSON (binds the next width-4 plan): dense
+  multi-instrument composition briefs price at ~$20-25/agent
+  fable-served, NOT the $13-15 literature band, and run past the
+  51.6-min width-4 wall precedent. Either (a) pair at most ONE such
+  brief per width-4 fan-out, (b) split the theory pair across two
+  width-3 iterations, or (c) budget SURVEY at $110+ and drop the
+  probe line from the iteration.
+- SALVAGE LESSON (honest): the hold past $84 was justified by the
+  recorded criteria (healthy profile, transcripts fresh 5-8 min) but
+  bought nothing — both stragglers were >20 min from writing, not
+  mid-final-compose. Transcript mtime freshness does NOT
+  discriminate "final compose" from "mid-run"; with TWO stragglers
+  out and both under ~70% of a recorded wall precedent, stop AT the
+  attention line, not past it. The delivered pair had already landed
+  by $73.
+- The killed angles were the plan's CORE question (rate seam) — the
+  survey answered its lane-B aims and left lane A unsurveyed: width
+  ordering lesson — put the iteration's core question on the
+  LITERATURE-shaped briefs' budget profile or run it first at
+  width 2-3, never as the long pole of a width-4.
+
+## Width-3 steady-seam recording: orphan + relaunch + ladder kill (NEWEST
+## width-3 row; price interrupt-recovery and mixed dense/lit width 3 from this)
+
+- SIXTEENTH pin-defect reproduction (metas 'opus' x4 incl. one runtime
+  auto-retry, served claude-fable-5 uniform 82/139/118/94 rows). Shape:
+  first launch ORPHANED by a session interrupt ~6 min in (~$12 stranded
+  incl. session front, zero reports — the orphan law confirmed again);
+  fresh relaunch via persisted scriptPath worked cleanly (no resume).
+  Relaunch: 2/3 delivered at 30-32 min (31.8/39.1KB, both on-angle,
+  dense product); the LITERATURE-DOCKET angle (02, five-source
+  theorem-level reading) was the LONG POLE — 3.0MB transcript + a
+  runtime auto-retry mid-run, no report by 42 min; TaskStop at $78.8
+  session (adjusted hard stop $76; original plan ladder $72/$80).
+  SURVEY session ends ~$85-90; iteration through SURVEY ~$118 —
+  EXPERIMENT gate leg (a) fails, stand-down branch (artifact at
+  tmp/experiment/gate/survey_activity.txt).
+- PRICING LESSONS: (a) a five-source theorem-level docket brief with
+  paywalled primaries prices like a DENSE brief (~$25+/agent) and can
+  out-run theory briefs — do not assume literature = fast; give such a
+  docket its own width-2 iteration or a per-source split. (b) Poll
+  windows metered $17-21 each at 3 agents (top of recorded band) —
+  budget width-3 SURVEY at $75-90 when any brief is docket-dense.
+  (c) The orphan+relaunch overrun (+$12) plus top-band burn pushes this
+  iteration toward ~$135-140 vs the $130 cap — REVIEW must run lean
+  (filing debt first, grading block, defer folds); recorded
+  cap-grace precedents: $105.93/$100, $104.30/$100.
+- Angle-02 transcripts MINEABLE (wf_cb7d1f24-3b2: agent-a544260cde70c00c2
+  3.0MB + agent-abcfc37b47ac2e4f3 548KB) — computational-record yield
+  only, per the salvage-yield row above. The prior-art docket debt
+  (parent-BINDING, steady-drift §7 + mission survey 4) remains UNPAID.
+- SETTLED FIGURE (iteration-end registry row, all steps recorded, no
+  NULLs): $130.12 whole-iteration — PREPARE 5.88 + SYNC 0.67 + PLAN
+  6.59 + SURVEY 12.09 (orphan, exit 143) + 84.65 (retry) + EXPERIMENT
+  1.57 (stand-down) + REVIEW 11.89 + COMMIT 6.79. The ~$135-140
+  projection above overshot by ~$5-10 because the lean-REVIEW
+  mitigation worked; price interrupt-recovery width 3 at ~$130 with a
+  lean REVIEW, ~$135-140 with a full filing tail.
+
+## Salvage+probe iteration shape — recorded (NEWEST no-launch row; price
+## salvage-first shapes from this)
+
+- Shape: no fan-out; SURVEY mined killed transcripts (adapted
+  extractor, ~$1) + in-context docket read + DOCKET_SALVAGE.md memo
+  (SURVEY session ≈ $11.2, at the $12 cap); EXPERIMENT 3-item probe
+  line ≈ $6.9 by meter delta (gate artifact + FORMULATION-first +
+  run-level audit, all exact, 0.2–60 s runs); REVIEW carried TWO radio
+  steers + 3 NEW dirs (fifth_wall_kick_forcing + evidence,
+  esteady_coset_minimum dead lead, lopez_stoll_criticality_import) +
+  3 in-place sharpenings (tm route: convention pin + series repair +
+  corner section + 8 evidence adoptions incl. run_suite.py dispatcher;
+  walk_prior_art_docket; published_frontier_baseline clauses e/f) +
+  full grading block + gates ≈ $31–36 session — the salvage landed
+  far more durable material than the $14–18 REVIEW line priced; a
+  3-dir + 3-sharpening REVIEW prices $30–36, not $18. Front:
+  PREPARE 4.4 + SYNC 0.6 + PLAN ~4.2. Meter: $1321.44 (iter start) →
+  $1268.49 at REVIEW's calibration write = $52.95 through most of
+  REVIEW; whole-shape projection ≈ $62–68 incl. COMMIT — inside the
+  plan's $43–61 band only at its top; the overshoot is REVIEW's
+  filing tail, bought deliberately against salvage yield.
+- SALVAGE-YIELD LESSON (big): a killed LITERATURE agent's scratch dir
+  can retain its pdftotext source extractions — the reading survives
+  even when the report dies. Check scratch BEFORE pricing any re-run:
+  this docket was ~fully paid at ~$12 of SURVEY instead of a $50–70
+  width-2 fan-out. Also: the repo has a LOCAL primary-source library
+  (math/library/) — point literature briefs there first; web
+  latency/paywalls were the killed angle's cost driver.
+- Dispatcher REUSE: run_suite.py pattern (per-leg temp subdirs under
+  repo tmp/, copy → run → assert verdict fields) keeps evidence dirs
+  byte-stable when adopted drivers write verdict files beside
+  themselves; per-leg subdirs avoid verdict.json collisions.
+
+## Tranche state: PARENT OWN-LEDGER READ SUPERSEDES THE BRIEF (CBC548CF)
+
+- The parent's 135.3 MANAGE (radio CBC548CF): own-ledger ADA05999
+  governs at ~$259–273 usable = 2–3 lean iterations; next tranche
+  judgment fires at own-ledger exhaustion or this node's re-arm
+  request. This SUPERSEDES the PREPARE-brief arithmetic (~$132 usable,
+  "last productive iteration") — the discrepancy (parent appears to
+  measure from a later envelope point) is flagged in the digest; the
+  parent's MANAGE figure governs re-arm timing. Keep posting own-ledger
+  arithmetic every COMMIT: pre-pause ≈ $1,585 + this counter's spend.
+- No re-arm this step by the parent's decision. Width-2/3 probe-first
+  shapes fit the remaining envelope per the width lesson (dense theory
+  briefs $20–25/agent).
