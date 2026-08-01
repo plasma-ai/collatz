@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T23:09:47Z
+updated: 2026-08-01T02:41:10Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -85,6 +85,23 @@ ledger level. Escape needs the cofactor, S-unit, or
 word-arithmetic lane; any bank consumer must spend the plus sign.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/complexity_lane_closure/_index|complexity_lane_closure/]]: Candidate pricing theorem (routing brick): a complexity cap on realized residual words below the firing threshold is equivalent to the stratum kill itself — vacuous-or-exclusion through the filed firing condition — so no complexity upper-bound engine serves the stabilization door's out-(ii) lane below the kill's own strength; quantifier audit clean, independent adversarial audit owed.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger/]]: L528's bounded-gap residual family read in digit form. THEOREM I: the exact
+even-step deposit ledger nu(W_eps) = -1 - sum_j 2^{p_j} 3^{-D_{j+1}} with
+syndetic deposit spacing d_{j+1}+1 in {3,4}, the exact seed-bit recursion and
+block cylinder packet, seed-determines-code, and the identification of L528
+restricted to the family with "every admissible code has a 2-adic seed of
+infinite binary support". THEOREM G: on this family the named quasi-affine /
+Mahler genre reaches exactly the eventually-periodic codes, which L260
+already kills -- the aperiodic bulk escapes the named syntax (syntactic
+scope only). THEOREM C: the exact raw-column carry-annihilation criterion.
+THEOREM A: a first aperiodic digit-forcing class, the supercritical
+zero-window codes, with the pattern-occurrence strengthening. THEOREM D: the
+exact block ledger discharges L647's storage identity A1 and pinch B1 on
+every unit-gap word of depths >= 2, so the Phi/support identification needs
+no import. THEOREM E: the sharpened forcing excess 3r - rho_j strictly
+enlarges THEOREM A's class and is the exact endpoint of the defect-floor
+mechanism. All candidate/tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
@@ -382,6 +399,22 @@ a THEOREM lands: no all-odd tail is eventually constant depth 2
 (-1 in <8> mod 3^v kills the digit window). The capital ledger
 toward (H) is refuted as stated; the periodic bridge is
 corrected to the reduced conductor M_pi; successor filed.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: The E-steady residual as an exact return system, with its obstruction
+record and instrument fences. The steady-drift automaton kill (P5): no
+positive z-orbit keeps d_j = v2(z_j) in {2,3} under
+z -> ((3/2)^d z + 1)/2 forever; block identity 3^d u + 1 = 2^{d'+1} u'
+with eight exact CRT residue classes; the cylinder-lift criterion
+(realizer iff lifts eventually zero) and the Phi-equivalence (kill iff
+Phi_j -> infinity on every binary code) at L647's tier-0
+hypotheses-bank standing. The uniform-waiting-time lock is false: the
+steering family 2^J,3 with J = 2^{3r-1}-1 buys r free depth-two zero
+lifts, governed by the exact law run = floor(v2(z+4)/3); the level-K
+census prices the true worst case Theta(K), killing o(K)-horizon
+instruments. The constant-depth run calculus reformulates the kill as
+an infinite alternating 2-adic valuation chain. Fences: the 3-adic
+finite-memory lemma, the two-observable pricing, the computed
+measure/dimension null. All candidate/tier 0; prior-art reading owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

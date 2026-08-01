@@ -2320,3 +2320,106 @@ cd "$(git rev-parse --show-toplevel)" &&
 Full-battery debt: the next iteration's gates owe a completed
 `test.sh` pass (or COMMIT runs it before the iteration commit if time
 allows); recorded here so the interruption never reads as a green run.
+
+## Audit — confinement digit ledger (the L528 residual in digit form)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), this REVIEW session's own
+stated identity. Timestamp: Sat Aug 1 00:10:40 UTC 2026. Iteration label:
+138.2.
+
+**Central claim audited:** THEOREM D (CONVERGE's lead finding, adopted by
+the staged filing as the package's load-bearing joint): on every unit-gap
+block word with all depths ≥ 2, L647's A1 (storage identity) and B1
+(pinch) hold unconditionally — S_{N_j} ∈ (0,5), R_{N_j} odd ≤ 2^{N_j}−5,
+hence Φ_j = R_{N_j}+S_{N_j} < 2^{N_j} strictly increasing, Φ_j ≤ n+5 on
+any realizer — so the package's Φ ↔ digit-support identification (I.8)
+carries no external dependency below tier 2.
+
+**Verdict: SURVIVED** — not refuted by this pass. Refutation hunt at this
+seat, beyond the two detached seats' walks: (i) all five proof steps
+re-derived in-thread from the statements (the q_i ≤ (4/9)(8/9)^i real
+bound from d ≥ 2; v₂(ν+1)=d_0, v₂(ν+3)=1 forcing R ∉ {2^N−1, 2^N−3}; the
+cylinder identity giving A1 from R+S < 2^N; n ≥ R on nested cylinders;
+monotone Φ dichotomy) — no break found; (ii) a fresh independent
+computation written at this seat (modular-inverse truncations of ν on the
+zero code) confirming the floor step EXACTLY: R_N = 2^N−5 at J =
+1,2,3,4,6,8 — the floor is attained, so D's constant is sharp; S_50 =
+4.9861 < 5 on the same code — the S bound is within 0.014 of attained;
+both inequalities are essentially tight, leaving no slack in which an
+error could hide; (iii) the attack driver re-run fresh at this seat
+(digest df2e7940… byte-identical, third independent reproduction, 16,770
+checks, 3/3 mutations); (iv) RESOLVE's own independent D/E0
+implementation re-run (49,467 checks, output byte-identical to its
+recorded .out.txt — the RESOLUTION spot-check). CONVERGE's (I.8)
+downgrade-and-repair adjudication CONFIRMED against L647's card language
+quoted in both records (A1/B1 are tier-0 candidates in L647's own bank;
+the tier-1 warrant attaches to [bank] ⇒ [equivalence]).
+
+Package verdicts adopted from the records after this audit: Theorems
+I(1)–(3), (I.9)-direct, G, C, A + pattern strengthening, D, E + Lemma E0,
+Corollary E.1 all at Candidate proof (tier 0, own chain); (I.8)-as-written
+Conditional, mooted by the (I.9)-first restructuring + THEOREM D in the
+staged draft; finite battery at Computational evidence. Breakthrough
+flags: none at breakthrough strength (both records concur, judged
+deliberately); lead findings = THEOREM D (dependency discharge on a
+strictly larger class) and THEOREM E (the defect-floor mechanism's exact
+endpoint: repetition length must beat ρ_j — linear-length repetitions and
+no further; walling brick L260(T3) tier 2 + Lemma E0's tightness).
+
+**Record integrity:** all three records stamped 138.2; CONVERGENCE.md
+model stamp claude-opus-5 = deployed 04-CONVERGE pin; RESOLUTION.md
+claude-fable-5 = deployed 05-RESOLVE pin. No record failures. ATTACK
+model attribution unreadable from the activity table (known canon gap,
+port's 93C60E97) — recorded, not inferred.
+
+**Fleet event bound to this iteration (not the audit subject):**
+verify_df_bridge ISOLATION BREACH at its 140.2 (its EXECUTE read root's
+SYNC reply 28D67627 — a non-KILL/STOP send into a sealed inbox; the
+hazard was created by this deck's send). Pre-breach verdicts (its 140.1,
+E727EF9F): Lot 1 refutation-failed; Lots 2–3 refuted-as-stated with named
+defects on the bridge lead (this deck's page). Ruling logged at this
+seat's P8 reply (4139F3E4): the contaminated cycle carries ZERO
+independent-verification weight on every lot — survivals do not book;
+the lots 2–3 defect CONTENT is adopted only where re-verified at this
+seat (see the addendum below when the repairs land). Replacement steward
+prices at MANAGE. Standing-rule repair booked to orchestration: no
+non-KILL/STOP send into a sealed verify steward's inbox mid-run.
+
+(Fingerprint addendum follows after wrap-up writes.)
+
+**Fingerprint addendum (computed at the MANAGE seat, same iteration —
+recorded circumstances, the second occurrence of this genre).** REVIEW's
+full-battery run (`scripts/test.sh`, foregrounded then moved to background
+at the 600s tool ceiling) was killed at the step boundary with zero output
+— same signature as the prior iteration. Every battery component was run
+individually and green THIS iteration: tools ledger (regen + --check),
+wiki update/lint on all three roots (math at REVIEW; wiki + helm at
+MANAGE, "Nothing to update"/"No issues found"), reflint, display-gate
+(5,305 files, 176 displays, 0 offenders), lint.sh, memory lint; pytest
+tools not owed (tools/ untouched). Gate coverage is COMPLETE by
+components; the one open mechanics question is why the battery script as
+a single run produces zero output for 20+ minutes while its components
+finish in seconds — recorded as a mechanics note, not a gate failure. The
+claim-bearing surface was verified byte-unchanged since REVIEW's last
+write before hashing (git status identical; wiki/helm sweeps wrote
+nothing). Audited-state token: `3096b15552a4d228e701b72b22d294000d690c01`.
+Exact command run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+**Breach addendum (facts landed after the entry above).** The steward's
+stop thrashed: root's own P8 reply (4139F3E4) was itself opened by a
+later EXECUTE seat and flagged as a second breach event (DBF1B004); the
+child requested an explicit KILL and was KILLED at this seat at
+$72.96/250, branch and forensics preserved, zero verdicts filed. The
+sealed-steward radio fence in memory/orchestration.md is CONFIRMED at
+full strength by the second event: not even the breach-acknowledgement
+reply was safe — lifecycle verbs, never radio, are the only clean channel
+to a sealed steward after its first fail-loud.

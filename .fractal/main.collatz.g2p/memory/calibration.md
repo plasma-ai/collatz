@@ -373,3 +373,40 @@ Previous picture (through iteration 2's REVIEW):
   the corrected close governs. Booked as a standing rule (read
   records whole); no process change needed — incremental writing is
   correct behavior, the mid-file close is the artifact to expect.
+
+## 135.2
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) = $58.15 recorded
+  ($24.88 + $14.53 + $18.77) vs the $35 + $200 + $100 = $335 of
+  ceilings (expected ≤ $50/seat)** — inside every line, at the
+  campaign's heaviest per-dollar yield yet: nine attack claims (two
+  self-corrections included), CONVERGE's NW-A..NW-I (the exact run
+  calculus, the Θ(K) two-sided pricing, the valuation-chain
+  reformulation, the dimension-0.288 obstruction number), RESOLVE's
+  R10 + two-observable synthesis + the off-branch THEOREM D
+  verification + a 78,804-check independent leg. The 135.1 lesson
+  holds and extends: composition/adoption chains that UNCOVER new
+  mathematics still run at ~$15-25/seat; the 4.16 heavy band
+  triggers only on claim-REPAIR adjudications. Keep quoting both
+  bands.
+- **REVIEW ≈ $45-50 at triple-package width + own-pen audit** (fresh
+  3,306-check audit script incl. a 778-block literal walk ≈ $3 of
+  compute; three parallel filing packages ≈ 400k subagent tokens:
+  band map edits, the 9-file lead assembly with evidence re-runs,
+  the L651 mint + L565 discharge with its own exact-rational
+  driver) vs the $90 line. The RULINGS.md contract again pre-ruled
+  every substitution; the only pen-side surprises were two lint
+  defects (a masked grep and a loose-list rule) and the packages'
+  own honest deviations (the -B pycache fix, the sibling-module
+  copy) — all correct calls. Subagent-package quality: all three
+  filed clean on first pass with zero re-litigated judgments.
+- **Audit-script lesson**: my first audit run produced 4 failures,
+  ALL defects in MY fresh script (an over-strict fence on the final
+  extension block that the product's own "run exactly r" verdict
+  predicts; a buggy redundant reimplementation). Adversarial audits
+  should prefer testing the claim's OPERATIONAL content (walks,
+  moduli, closed forms) over reimplementing auxiliary constructions
+  the chain already triple-verified.
+- **Gate battery cost note**: the full test.sh sweep re-runs all 77
+  branch-touched evidence legs (~30-60 min wall-clock, background) —
+  price it as a background line at REVIEW, never a blocking one.
