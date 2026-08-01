@@ -285,7 +285,8 @@ executed onto L647's ladder as four lead pages: FD-E
 folded onto the page and Q-7's strict-deadline cargo preserved under
 its evidence/assets/), FD-F `leads/w_tm_witness_kill/` (scope-honesty
 clause on the page; AUDIT.md + PAPER.sha256 in evidence/assets; g2p
-digest owed at COMMIT), FD-G `leads/lemma_ep_class_kill/`, FD-I
+digest SENT, B3944118 — consumption to book on their reply, as with
+the prior door digests), FD-G `leads/lemma_ep_class_kill/`, FD-I
 `leads/truncation_deviation_law/`. Every evidence main verified green
 from its corpus folder; driver-written output/ dirs stripped per the
 regenerate-on-demand rule; the generated leads index desc filled; all
