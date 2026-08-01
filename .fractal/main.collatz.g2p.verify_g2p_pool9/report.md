@@ -6,13 +6,16 @@
 **Pinned commit:** `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`  
 **Mission:** refutation-first; tier-0 pen only; no tier movement.
 
-Frozen subject paths read for the completed lot:
+Frozen subject paths read for the completed lots:
 
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/_index.md`
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/evidence/` (the entire frozen tree)
 - `math/g2_divergence/div/L651_ks_ledger_power_saving/_index.md`
 - `math/g2_divergence/div/L651_ks_ledger_power_saving/_proof.md`
 - `math/g2_divergence/div/L651_ks_ledger_power_saving/evidence/` (the entire frozen tree)
+- `math/wall/wallb/d2_d3/L645_drift_threshold/_index.md`
+- `math/wall/wallb/d2_d3/L645_drift_threshold/_proof.md`
+- `math/wall/wallb/d2_d3/L645_drift_threshold/evidence/` (the entire frozen tree)
 
 The artifact was extracted with `git archive` from the pin. The filing-time
 dependency reading is the committed parent-branch `math/lemmas.md`, obtained by
@@ -256,27 +259,272 @@ Per asserted result:
 
 ## Lot 2 (b) — restatement
 
-PENDING — not yet adjudicated; outside this iteration's sealed read fence.
+The map convention is the shortcut map with `q=3`.  Starting from a positive
+odd unit head `h`, the base and its `4^ell` companion take the least legal
+mod-9 backsteps
+
+\[
+3x_{j+1}=2^{a_j+1}x_j-1,
+\qquad 3y_{j+1}=2^{b_j+1}y_j-1.
+\]
+
+Writing `beta_j=bitlen(x_j)`, `B_j=3*2^(beta_j-2)`,
+`m_j=x_j-B_j`, `e_j=bitlen(y_j)-bitlen(x_j)`, and
+`eta_j=y_j/2^(e_j)-x_j`, the claim says the following.
+
+1. **T0--T3.** Bit-length drops are binary deep-side indicators; their
+   difference `sigma_j` gives the all-epoch transition law (GT) and exponent
+   ledger.  At `sigma=0`, GT reduces to the head-free T1 recurrence.  Companion
+   margins scale exactly (T2), and T3 gives the exact two-arm mismatch
+   interval.
+2. **T4--T6 and the sign consequence.** Every event has `|eta|>=1`, strictly
+   `eta>1` on the positive arm.  On the claimed prefix, `eta_j<zeta_j`; hence a
+   positive-arm event requires `zeta_j>1`.  A zero-gap base prefix is
+   event-free, and a first event whose exponents through that epoch are all at
+   least one must be positive-arm with `eta>1`.
+3. **T7.** At a mismatch, the state dependence factors through
+   `CHI=eta-x` for `sigma=-1` and `PSI=2eta+x` for `sigma=+1`; the opposite
+   carrier at the next epoch has the displayed head-free value.
+4. **T8/T8'.** A positive mismatch is claimed always to make the next drift
+   negative and the companion deep.  The next mismatch is decided by one
+   explicit deep-margin inequality; if it persists, its sign alternates and
+   the two-step drift is head-free with the stated one-subtraction cost and
+   self-repair.  The mirror is claimed on the negative arm.  The unified
+   clauses assert forced alternation on persistence, exact persistence tests on
+   both arms, automatic pairing in Case A (`zeta<2`), and a word-only
+   quarter-cut sufficient condition using L644(I).
+5. **T9.** Conditional on every mismatch run having even length, the gap words
+   and exponent word recover `eta` outside the one-step mismatch spikes; the
+   page explicitly does not claim evenness as a theorem.
+6. **Evidence claims.** Three exact standard-library gates claim the stated
+   finite counts through 13-bit unit heads, including 391727 transitions in the
+   repaired-law gate, the registered omit-drop mutation, and 535150
+   transitions/963 mismatch rows in the event-pair gate.
 
 ## Lot 2 (b) — checklist
 
-PENDING — not yet adjudicated.
+Canonical modes:
+
+- **“Almost all” upgraded to “all”: not-applicable.** No density statement is
+  used.
+- **Induction presupposing termination: not-applicable.** The inductions are
+  finite recurrences on an already specified backward itinerary.
+- **Probabilistic/averaging heuristic presented as proof: not-applicable.** All
+  displayed arguments are algebraic.
+- **Circular use of a Collatz-equivalent statement: not-violated.** No global
+  orbit conclusion is used to prove the local identities.
+- **Exceptional sets dropped from density arguments: not-applicable.** There is
+  no density argument.  The omitted `beta=1` boundary is instead a universal
+  quantifier/hypothesis failure recorded below.
+- **2-adic conjugacy misuse: not-violated.** Exact powers of two enter the
+  backstep algebra, but no shift-to-integer transport is asserted.
+- **Finite verification overreach: not-violated in the machine-cap wording.**
+  The 13-bit runs are explicitly fenced as finite.  They nevertheless fail the
+  neighbouring evidence-coverage rule because they start at bit length 3 and
+  omit a legal boundary head that refutes the theorem.
+- **Relaxed/averaged convergence substituted for an orbit: not-applicable.**
+
+Named patterns:
+
+- **Model-class transport instead of entailment: not-applicable.**
+- **Infinite-family uniformity from finitely many instances: not-violated.**
+  The prose attempts an all-head algebraic proof rather than inferring it from
+  the sweep.  Its algebra has a boundary gap.
+- **Consequence sentences are claim surfaces: violated.** The exact legal
+  `h=1` trace separately refutes T5's positive-event `zeta>1` consequence, the
+  strict sign consequence, and T8'(iii)'s Case-A `|m|=1` consequence.
+- **Sequence quantifiers carry inventory bounds: violated.** “Any legal odd
+  head” includes `h=1`, but T4/T8 silently need `beta>=3` (there is no legal
+  odd 3-unit at `beta=2`).  The required boundary exclusion is absent from the
+  claim text.
+- **Reproducibility notes are claims: not-violated at their stated finite
+  scopes.** All three frozen gates reran; their printed counts agree with the
+  page, and the registered omit-drop run printed failure and exited 1.
+- **Verdict words spelled in full: not-applicable** to the frozen artifact.
+- **Certified-bracket functions fail loudly: not-applicable.** No capped
+  numerical bracket is used.
+- **A harness leg with no failing input is decoration: not-violated for the
+  repaired-law leg.** Its named omit-drop mutation went red.  The other two
+  programs use assertion gates but name no mutation; this is weaker evidence,
+  not the source of the mathematical refutation.
+
+Neighbouring disciplines:
+
+- **Dedupe-before-testing: not-applicable.** No ensemble significance claim is
+  made.
+- **Evidence-tests-its-own-clauses: violated.** Every author enumeration begins
+  at `bits=3`.  None represents the rational cut at `beta=1`, so every gate
+  stays green while T4, T5's consequence, the sign consequence, T8(a), and the
+  Case-A consequence are false on a quantified legal input.
 
 ## Lot 2 (b) — weakest steps
 
-PENDING — not yet adjudicated.
+1. **The parity threshold step fails at `beta=1`.**  The T4 proof says `B_j` is
+   divisible by three and `m_j` is a nonzero odd integer.  This is true only
+   once `beta_j>=2`.  For the explicitly admitted fixed backstep state `x=1`,
+   `beta=1`, `B=3/2`, and `m=-1/2`.  The proof calls this degenerate case
+   “benign” in T0 but never repairs the later parity argument.  It is not
+   benign.
+
+2. **T8(a) reuses the same missing bound.**  Its derivation writes
+   `t=beta-2` and obtains `|m|<=2^t-1` from parity, then uses that to force
+   `x-eta>2`.  At `beta=1`, `t=-1` and the parity step is meaningless.  Direct
+   exact evaluation gives the opposite sign for the post-event drift.
+
+3. **The word-only reduction consumes an ungraded row.**  T8'(iv) invokes
+   L644(I) to turn the two word envelopes into a bound on `|eta|`; this is not
+   derived locally.  L644 is tier 0 in both the frozen and filing-time ledgers.
+   Moreover, the proof says only “on the agreed prefix” while T8'(iv)
+   quantifies every run-opening row.  Thus this labelled reduction has an
+   independent load-bearing dependency/scope gap even apart from the boundary
+   counterexample.
+
+The carrier algebra itself survived re-derivation: substituting `sigma=-1`
+into GT and adding twice that row to the base backstep cancels `x` and gives
+the displayed `PSI`; the `sigma=+1` subtraction similarly gives `CHI`.
+Likewise the two persistence inequalities are exactly the signs of the next
+shallow-side margins.  The counterexample harness checks T0, T2, T3, T7, and
+T8'(ii) on the same row, so the failure is not a map-convention or arithmetic
+translation error.
 
 ## Lot 2 (b) — strongest attack
 
-PENDING — not yet adjudicated.
+The strongest attack succeeded with the universal boundary head that all three
+author sweeps omit.  Take the legal odd unit head `h=1` and bump level
+`ell=1`.  Least-gap steering gives
+
+\[
+(x_0,x_1,x_2,x_3)=(1,1,1,1),\quad (a_0,a_1,a_2)=(1,1,1),
+\]
+\[
+(y_0,y_1,y_2,y_3)=(4,5,13,17),\quad (b_0,b_1,b_2)=(1,2,1).
+\]
+
+At epochs 0 and 1 both sides are deep.  At epoch 2,
+
+\[
+\beta_2=1,quad B_2=\frac32,quad m_2=-\frac12,quad
+e_2=3,quad \eta_2=\frac{13}{8}-1=\frac58.
+\]
+
+The companion has margin `13-12=1`, so this is the first mismatch and is on
+the positive arm.  T3 is exact (`-5/8<-1/2<=0`), but
+
+\[
+|\eta_2|=\frac58<1,
+\]
+
+refuting both parts of T4.  The base gaps give
+
+\[
+\zeta_2=\frac79<1,
+\]
+
+so the positive-event consequence in T5 is false.  Also `e_1=2` and `e_2=3`,
+so every hypothesis of the sign consequence holds while its strict conclusion
+fails.  Finally the event row has `sigma_2=-1`, yet
+
+\[
+\eta_3=\frac{17}{16}-1=\frac1{16}>0,
+\]
+
+contradicting T8(a)'s unconditional negative spike.  The companion at epoch 3
+is deep, so this isolates exactly the false sign half.  Since `zeta_2<2` but
+`|m_2|=1/2`, T8'(iii)'s Case-A deduction is false as well.
+
+The preserved structurally disjoint leg is
+`harness/lot_b/beta_one_counterexample.py`.  The author gates enumerate forward
+from heads of bit length 3 through 13 and implement integer margins.  The
+verifier instead evaluates a single omitted closed-form boundary trace and
+represents `3*2^(beta-2)` with `Fraction`; these routes cannot share the
+author's lower-bound omission or negative-shift bug class.  Its normal run
+printed `counterexample-confirmed` and exited 0.  The named false state
+`--tamper-y2 11` printed the exact recurrence discrepancy and exited 1.
+
+The frozen author gates were also rerun and their output read, not inferred
+from exit codes: `main.py` printed 5459 heads/243 events and exited 0;
+`event_law_driver.py` printed `status=pass`, 391727 transitions, 972 post-event
+transitions, and the 501/55 forward sweep and exited 0; its omit-drop mutation
+printed `status=fail` and exited 1; `event_pair_main.py` printed 535150
+transitions, 963 mismatch rows, 501 persistence rows, 462 heals, and 472 skipped
+spikes and exited 0.  These results validate the advertised finite caps but do
+not touch `h=1`.
 
 ## Lot 2 (b) — dependency check
 
-PENDING — not yet adjudicated.
+The frozen page/proof mention L34, L247, L260, L261, L321, L328, L644, and
+L646.  At filing time the committed parent ledger reads: L34 tier 1;
+L260/L261 tier 2; L321/L328 tier 1; L247, L644, and L646 tier 0.  These
+status/tier pairs are unchanged from the pinned ledger.
+
+L34, L260, L261, L321, L328, and L646 occur only in wall-pricing, comparison,
+or roadmap prose and are not premises of T0--T9.  L247 supplies terminology,
+but the steered backstep, unit preservation, and cut algebra actually used are
+restated and re-derived locally, so its tier-0 assertion is not consumed.
+L644(I), by contrast, is explicitly load-bearing in T8'(iv) and in the stated
+negative-arm identity; it is neither proved locally nor a same-batch result.
+Its tier-0 row therefore fails dependency check (e) outright.  There was no
+ledger movement, so the frozen and live readings agree and no further
+dual-reading branch changes the result.
 
 ## Lot 2 (b) — verdict
 
-PENDING — no verdict filed.
+**Lot verdict: refuted-as-stated.**  The universal statement has a concrete
+legal counterexample, and its word-only reduction independently consumes a
+tier-0 premise.  This is not a claim about Collatz termination and moves no
+ledger tier at this pen.
+
+Per asserted result:
+
+- **T0 (GT/drop/exponent ledger): refutation-failed.** Direct algebra and the
+  boundary harness agree.
+- **T1 equal-drop specialization: refutation-failed.** It holds on the two
+  pre-event rows of the counterexample and follows from GT at `sigma=0`.
+- **T2 companion margin: refutation-failed.** Exact scaling also holds when
+  `beta=1`.
+- **T3 exact event criterion: refutation-failed.** It identifies the boundary
+  event correctly.
+- **T4 two-arm threshold: refuted-as-stated.** The positive-arm event has
+  `eta=5/8`.
+- **T5 envelope fragment: refutation-failed; T5 positive-event consequence:
+  refuted-as-stated.** At the event `eta=5/8<7/9=zeta`, but `zeta>1` is false.
+- **T6 gap-zero and crossing clauses: refutation-failed.** The witness has
+  gaps 1 and does not attack the gap-zero proof.
+- **Sign consequence: refuted-as-stated.** Its exponent hypotheses hold at the
+  witness and `eta>1` does not.
+- **T7 carrier identities: refutation-failed.** Both cancellations are exact;
+  the `PSI` identity was checked at the refuting row.
+- **T8(a): refuted-as-stated.** Its unconditional next-drift sign is false;
+  the companion-deep half survives.
+- **T8(b)--(e), at their stated conditional branches: refutation-failed.** The
+  exact persistence test correctly predicts healing at the witness; no defect
+  was found in the carrier composite, cost, or self-repair once their premises
+  hold.
+- **T8 negative-arm mirror: refutation-failed.** Direct symmetric cancellation
+  and the finite negative-arm rows survived; no universal negative-arm
+  counterexample was found.
+- **T8'(i) alternation and T8'(ii) persistence: refutation-failed.** The forced
+  deep-side case split and both exact inequalities re-derive.
+- **T8'(iii) run rule: refutation-failed; its Case-A consequence:
+  refuted-as-stated.** `zeta<2` does not force `|m|=1` at `beta=1`.
+- **T8'(iv) word-side sufficient condition: refuted-as-stated as a filed proof.**
+  Its load-bearing L644(I) citation is tier 0 and its stated proof does not
+  cover every later run opener.
+- **T9 corrected recurrence at its explicit even-run strength:
+  refutation-failed.** The page does not claim evenness universally; the finite
+  pairing checks reproduced.  The phrase “one epoch per mismatch row” is
+  imprecise relative to the printed 963 mismatch/472 spike counts but is not
+  needed for this verdict.
+- **`evidence/main.py`: refutation-failed at its fenced finite scope.** Printed
+  counts matched.
+- **`evidence/event_law_driver.py` and its registered mutation:
+  refutation-failed at their fenced finite scopes.** The normal and red runs
+  discriminated exactly as advertised.
+- **`evidence/event_pair_main.py`: refutation-failed at its fenced finite
+  scope.** Every advertised count reproduced.
+- **Evidence coverage of the universal clauses: refuted-as-stated.** All three
+  gates omit the quantified legal `beta=1` boundary where five consequence
+  surfaces fail.
 
 ## Lot 3 (c) — restatement
 
@@ -360,14 +608,15 @@ PENDING — no verdict filed.
   isolation check.
 - **Pin resolution:** `git cat-file -e <pin>^{commit}` completed successfully.
 - **Frozen read:** the lot paths were extracted by `git archive <pin> ... |
-  tar -xf -` into node scratch. Mathematical working-tree bytes were not used.
+  tar -xf -` into node scratch, including the complete L645 claim/evidence
+  tree. Mathematical working-tree bytes were not used.
 - **Subscriptions:** PREPARE found two auto-wired parent rows before any feed
   consumption, removed both, and printed an empty table. The first PLAN and
   verdict-filing rechecks also printed an empty table. No subscription was
   created.
 - **Inbox UUID log:** zero arrivals at PREPARE, first PLAN, EXECUTE start, and
-  verdict filing; the metadata listing was `[]`. No body was opened and there
-  are no UUIDs to list.
+  both completed-lot verdict boundaries; the metadata listings were `[]`. No
+  body was opened and there are no UUIDs to list.
 
 ## Harness index
 
@@ -386,13 +635,37 @@ PENDING — no verdict filed.
   ```
 
 - Author-rerun orchestration and printed outputs:
-  `.fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/run_author_evidence.py`
-  and `.fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/`.
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/prev/archived_before_148_2/run_author_evidence.py`
+  and `.fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/prev/archived_before_148_2/author_runs/`.
 
   ```sh
-  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/run_author_evidence.py
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/prev/archived_before_148_2/run_author_evidence.py
   ```
 
-The preserved harness README states its exact-arithmetic discipline,
-algorithmic disjointness, finite bounds, and the input that makes each leg go
-red.
+- Preserved Lot (b) structurally disjoint exact boundary leg:
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_b/beta_one_counterexample.py`
+  with its discipline and disjointness record at
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_b/README.md`.
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_b/beta_one_counterexample.py
+  ```
+
+  Discrimination input (must exit 1):
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_b/beta_one_counterexample.py --tamper-y2 11
+  ```
+
+- Frozen L645 author gates and their exact reruns (printed artifacts are under
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/`):
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/main.py
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_law_driver.py --head-bits 13 --forward-t-max 14 --post-event-rows 4 --output .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/event_law.json
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_law_driver.py --head-bits 13 --forward-t-max 14 --post-event-rows 4 --mutate-omit-drop --output .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_runs/event_law_mutation.json
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_main.py
+  ```
+
+The preserved harness READMEs state exact-arithmetic discipline, algorithmic
+disjointness, finite bounds, and the input that makes each verifier leg go red.

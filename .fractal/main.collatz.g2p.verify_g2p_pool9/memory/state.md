@@ -39,24 +39,23 @@ updated: 2026-08-01T02:34:29Z
 
 ## Current isolation facts
 
-- PRE_MERGE hash: `d89c1ec9aba791c8e7fdc355204e46a030fc7fde` (HEAD ==
-  the pinned commit).
-- Committed-clean: `git status` clean except own untracked
-  `.fractal/main.collatz.g2p.verify_g2p_pool9/`; no MERGE_HEAD; no
-  conflict markers observed; `git log --merges main.collatz.g2p..HEAD`
-  printed nothing.
-- Merge-base invariant: `git merge-base HEAD main.collatz.g2p` →
-  `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`.
-- Pin resolves: `git cat-file -e d89c1ec9…` exit 0.
-- Archive extraction:
-  `git archive d89c1ec9… | tar -t` streams the tree (checked, OK).
-- Subscriptions: two auto-wired parent rows were found before node start;
-  ZERO messages were consumed and no feed read occurred. Both were
-  unsubscribed before mission work; `fractal radio subs`
-  now prints an empty table.
-- Inbox metadata remains empty — no UUIDs to log.
-- Seed integrity: `grep -rn '{{' <node>/steps/` printed nothing.
+- Merge-base invariant: `git merge-base HEAD main.collatz.g2p` prints
+  `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`, a literal match to the
+  first recorded isolation hash. The current committed head differs only by
+  this node's own completed-lot filing.
+- Committed-clean at the latest PREPARE check: `git status --porcelain=v1`
+  empty; `git rev-parse -q --verify MERGE_HEAD` exit 1;
+  `git log --merges main.collatz.g2p..HEAD` printed nothing.
+- Pin resolves: `git cat-file -e d89c1ec9…` exit 0; archive extraction
+  streams (`git archive d89c1ec9… | tar -t`).
+- Subscriptions: two auto-wired parent rows found before node start,
+  ZERO messages consumed, both unsubscribed pre-mission;
+  `fractal radio subs` prints an empty table at every later check.
+- Inbox metadata: 0 total at every check — no UUIDs to log; zero bodies read.
+- Seed integrity: `grep -rn '{{' <node>/steps/` printed nothing
+  at the latest PREPARE check.
 - Docket pin: commit `d89c1ec9aba791c8e7fdc355204e46a030fc7fde` on
-  `main.collatz.g2p`; five lots per NODE.md.
+  `main.collatz.g2p`; five lots per NODE.md. Lots (a) and (b) are filed
+  `refuted-as-stated`; lots (c)–(e) remain (see `docket.md`).
 
 ***
