@@ -1,0 +1,70 @@
+{
+  "failures": [],
+  "python3_available": true,
+  "python_command": "python3.13",
+  "python_version": "3.13.12",
+  "results": [
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/census"
+      ],
+      "exit": 0,
+      "log": "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/census.log",
+      "marker": "MANDATORY VISIT CENSUS: PASS",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/independent_verify.py",
+        "--input-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/census",
+        "--output",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/independent.json"
+      ],
+      "exit": 0,
+      "log": "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/independent.log",
+      "marker": "INDEPENDENT MODULAR REPLAY: PASS",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mutation_controls.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations"
+      ],
+      "exit": 0,
+      "log": "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations.log",
+      "marker": "MUTATION CONTROLS: PASS",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/all_visits_recount.py",
+        "--out",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/all_visits.json"
+      ],
+      "exit": 0,
+      "log": "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/all_visits.log",
+      "marker": "ALL-VISITS RECOUNT: PASS",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/all_visits_recount.py",
+        "--mutate",
+        "designated_only"
+      ],
+      "exit": 1,
+      "log": "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/all_visits_mutation.log",
+      "marker": "ALL-VISITS RECOUNT: FAIL",
+      "ok": true
+    }
+  ]
+}

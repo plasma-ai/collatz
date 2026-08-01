@@ -1,0 +1,3053 @@
+{
+  "rungs": [
+    {
+      "A": 19,
+      "D": 7153,
+      "K": 12,
+      "aggregate": {
+        "all/plus": {
+          "dip_free": 114706,
+          "read_free": 118887,
+          "read_histogram": {
+            "0": 118887,
+            "1": 6075
+          },
+          "total": 124962
+        },
+        "all/twin": {
+          "dip_free": 117800,
+          "read_free": 120768,
+          "read_histogram": {
+            "0": 120768,
+            "1": 4214
+          },
+          "total": 124982
+        },
+        "down2/plus": {
+          "dip_free": 57354,
+          "read_free": 59452,
+          "read_histogram": {
+            "0": 59452,
+            "1": 3017
+          },
+          "total": 62469
+        },
+        "down2/twin": {
+          "dip_free": 58903,
+          "read_free": 60395,
+          "read_histogram": {
+            "0": 60395,
+            "1": 2095
+          },
+          "total": 62490
+        },
+        "down8/plus": {
+          "dip_free": 462,
+          "read_free": 467,
+          "read_histogram": {
+            "0": 467,
+            "1": 15
+          },
+          "total": 482
+        },
+        "down8/twin": {
+          "dip_free": 492,
+          "read_free": 495,
+          "read_histogram": {
+            "0": 495,
+            "1": 7
+          },
+          "total": 502
+        },
+        "up_entry/plus": {
+          "dip_free": 19372,
+          "read_free": 20131,
+          "read_histogram": {
+            "0": 20131,
+            "1": 931
+          },
+          "total": 21062
+        },
+        "up_entry/twin": {
+          "dip_free": 19468,
+          "read_free": 19932,
+          "read_histogram": {
+            "0": 19932,
+            "1": 660
+          },
+          "total": 20592
+        }
+      },
+      "all_residues": 524288,
+      "category": {
+        "nonunit": 24408,
+        "other": 249936,
+        "plus": 124962,
+        "twin": 124982
+      },
+      "joint_patterns": [
+        {
+          "class": "all",
+          "count": 114706,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 614,
+          "dips": [
+            10
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 119,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 490,
+          "dips": [
+            11
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 243,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 240,
+          "dips": [
+            12
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 492,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 2,
+          "dips": [
+            13
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 731,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 733,
+          "dips": [
+            14
+          ],
+          "reads": [
+            14
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 731,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 731,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 734,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 733,
+          "dips": [
+            18
+          ],
+          "reads": [
+            18
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 734,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 730,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 722,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 10,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 707,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 26,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 676,
+          "dips": [
+            9
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 58,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 117800,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 435,
+          "dips": [
+            10
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 78,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 352,
+          "dips": [
+            11
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 160,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 190,
+          "dips": [
+            12
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 324,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 4,
+          "dips": [
+            13
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 509,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 514,
+          "dips": [
+            14
+          ],
+          "reads": [
+            14
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 513,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 515,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 513,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 513,
+          "dips": [
+            18
+          ],
+          "reads": [
+            18
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 514,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 511,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 506,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 7,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 495,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 17,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 475,
+          "dips": [
+            9
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 37,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 57354,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 310,
+          "dips": [
+            10
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 58,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 247,
+          "dips": [
+            11
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 119,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 122,
+          "dips": [
+            12
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 243,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 1,
+          "dips": [
+            13
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 364,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 366,
+          "dips": [
+            14
+          ],
+          "reads": [
+            14
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 365,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 367,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 366,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 365,
+          "dips": [
+            18
+          ],
+          "reads": [
+            18
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 368,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 360,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 362,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 356,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 10,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 340,
+          "dips": [
+            9
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 26,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 58903,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 220,
+          "dips": [
+            10
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 37,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 178,
+          "dips": [
+            11
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 78,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 97,
+          "dips": [
+            12
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 160,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 2,
+          "dips": [
+            13
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 254,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 258,
+          "dips": [
+            14
+          ],
+          "reads": [
+            14
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 258,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 257,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 256,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 258,
+          "dips": [
+            18
+          ],
+          "reads": [
+            18
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 255,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 252,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 254,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 249,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 7,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 240,
+          "dips": [
+            9
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 17,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 462,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 2,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 3,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 4,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 3,
+          "dips": [
+            18
+          ],
+          "reads": [
+            18
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 3,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 5,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 492,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 2,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 1,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 1,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 2,
+          "dips": [
+            18
+          ],
+          "reads": [
+            18
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 1,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 3,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 19372,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 121,
+          "dips": [
+            10
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 26,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 81,
+          "dips": [
+            11
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 42,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 37,
+          "dips": [
+            12
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 61,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 50,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 172,
+          "dips": [
+            14
+          ],
+          "reads": [
+            14
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 122,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 74,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 124,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 245,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 168,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 144,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 3,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 141,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 5,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 67,
+          "dips": [
+            9
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 7,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 19468,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 82,
+          "dips": [
+            10
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 15,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 33,
+          "dips": [
+            11
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 16,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 42,
+          "dips": [
+            12
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 56,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            13
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 120,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 97,
+          "dips": [
+            14
+          ],
+          "reads": [
+            14
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 49,
+          "dips": [
+            15
+          ],
+          "reads": [
+            15
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 25,
+          "dips": [
+            16
+          ],
+          "reads": [
+            16
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 98,
+          "dips": [
+            17
+          ],
+          "reads": [
+            17
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 171,
+          "dips": [
+            19
+          ],
+          "reads": [
+            19
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 74,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 48,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 70,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 3,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 113,
+          "dips": [
+            9
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 9,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "twin"
+        }
+      ],
+      "pattern_digest": "7562270895fecb4eec854cedbb5f5cfbb7a46065094ebcaf72fb57bb8f5f4b7b",
+      "period": 1705,
+      "sheets_merged": false
+    },
+    {
+      "A": 13,
+      "D": 1631,
+      "K": 8,
+      "aggregate": {
+        "all/plus": {
+          "dip_free": 395,
+          "read_free": 406,
+          "read_histogram": {
+            "0": 406,
+            "1": 29
+          },
+          "total": 435
+        },
+        "all/twin": {
+          "dip_free": 442,
+          "read_free": 442,
+          "read_histogram": {
+            "0": 442
+          },
+          "total": 442
+        },
+        "down2/plus": {
+          "dip_free": 191,
+          "read_free": 196,
+          "read_histogram": {
+            "0": 196,
+            "1": 13
+          },
+          "total": 209
+        },
+        "down2/twin": {
+          "dip_free": 228,
+          "read_free": 228,
+          "read_histogram": {
+            "0": 228
+          },
+          "total": 228
+        },
+        "down8/twin": {
+          "dip_free": 6,
+          "read_free": 6,
+          "read_histogram": {
+            "0": 6
+          },
+          "total": 6
+        },
+        "up_entry/plus": {
+          "dip_free": 75,
+          "read_free": 76,
+          "read_histogram": {
+            "0": 76,
+            "1": 8
+          },
+          "total": 84
+        },
+        "up_entry/twin": {
+          "dip_free": 57,
+          "read_free": 57,
+          "read_histogram": {
+            "0": 57
+          },
+          "total": 57
+        }
+      },
+      "all_residues": 8192,
+      "category": {
+        "nonunit": 1201,
+        "other": 6114,
+        "plus": 435,
+        "twin": 442
+      },
+      "joint_patterns": [
+        {
+          "class": "all",
+          "count": 395,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 4,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 1,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 2,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 3,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 442,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 191,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 2,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 2,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 2,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 2,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 1,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 1,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 2,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 228,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 6,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 75,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            13
+          ],
+          "reads": [
+            13
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            8
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 57,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        }
+      ],
+      "pattern_digest": "4d89aa993dc2c4244a689ede5918dcf6b3b4ca5d3bd0a330f337b6183a748adb",
+      "period": 87,
+      "sheets_merged": false
+    },
+    {
+      "A": 12,
+      "D": 1909,
+      "K": 7,
+      "aggregate": {
+        "all/plus": {
+          "dip_free": 1873,
+          "read_free": 1886,
+          "read_histogram": {
+            "0": 1886,
+            "1": 47
+          },
+          "total": 1933
+        },
+        "all/twin": {
+          "dip_free": 1891,
+          "read_free": 1900,
+          "read_histogram": {
+            "0": 1900,
+            "1": 37
+          },
+          "total": 1937
+        },
+        "down2/plus": {
+          "dip_free": 937,
+          "read_free": 945,
+          "read_histogram": {
+            "0": 945,
+            "1": 22
+          },
+          "total": 967
+        },
+        "down2/twin": {
+          "dip_free": 945,
+          "read_free": 951,
+          "read_histogram": {
+            "0": 951,
+            "1": 17
+          },
+          "total": 968
+        },
+        "down8/plus": {
+          "dip_free": 6,
+          "read_free": 6,
+          "read_histogram": {
+            "0": 6
+          },
+          "total": 6
+        },
+        "down8/twin": {
+          "dip_free": 9,
+          "read_free": 9,
+          "read_histogram": {
+            "0": 9
+          },
+          "total": 9
+        },
+        "up_entry/plus": {
+          "dip_free": 313,
+          "read_free": 314,
+          "read_histogram": {
+            "0": 314,
+            "1": 11
+          },
+          "total": 325
+        },
+        "up_entry/twin": {
+          "dip_free": 313,
+          "read_free": 314,
+          "read_histogram": {
+            "0": 314,
+            "1": 7
+          },
+          "total": 321
+        }
+      },
+      "all_residues": 4096,
+      "category": {
+        "nonunit": 226,
+        "plus": 1933,
+        "twin": 1937
+      },
+      "joint_patterns": [
+        {
+          "class": "all",
+          "count": 1873,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 9,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 9,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 9,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 8,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 5,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 4,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 8,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 8,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "all",
+          "count": 1891,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 7,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 6,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 6,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 6,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 3,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 3,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 7,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "all",
+          "count": 8,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 937,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 5,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 5,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "down2",
+          "count": 945,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            11
+          ],
+          "reads": [
+            11
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            6
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 3,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down2",
+          "count": 4,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "down8",
+          "count": 6,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "down8",
+          "count": 9,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 313,
+          "dips": [],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 3,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 3,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "plus"
+        },
+        {
+          "class": "up_entry",
+          "count": 313,
+          "dips": [],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            10
+          ],
+          "reads": [
+            10
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            12
+          ],
+          "reads": [
+            12
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            7
+          ],
+          "reads": [],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            7
+          ],
+          "reads": [
+            7
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 2,
+          "dips": [
+            8
+          ],
+          "reads": [
+            8
+          ],
+          "sheet": "twin"
+        },
+        {
+          "class": "up_entry",
+          "count": 1,
+          "dips": [
+            9
+          ],
+          "reads": [
+            9
+          ],
+          "sheet": "twin"
+        }
+      ],
+      "pattern_digest": "0347c2c089bbf9d2304293eeae83fb6e1c7d51c35f69cd3f603b326113ee365b",
+      "period": 902,
+      "sheets_merged": false
+    }
+  ],
+  "scope": {
+    "conclusion_free": true,
+    "control_proxy": "C_up: m=(3n+1)/2 for odd n<2^A",
+    "exhaustive_residues_per_rung": true,
+    "interpreter_command": "python3.13",
+    "mutation": "threshold_half",
+    "plus_sheet": "H=<2> modulo D",
+    "primary_proxy": "C_down2: canonical germ 2m -> m -> m/2 for even m; actual only when the orbit predecessor is 2m",
+    "python3_available": true,
+    "python3_command": "python3",
+    "python_version": "3.13.12",
+    "rungs": [
+      [
+        19,
+        12
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        12,
+        7
+      ]
+    ],
+    "twin_sheet": "-H",
+    "v": 6
+  },
+  "thread_sweep": {
+    "designated_keyhole_read_histogram": {
+      "0": 95,
+      "2": 3,
+      "3": 2
+    },
+    "designated_keyhole_sheet_patterns": {
+      "plus/plus/plus": 14,
+      "plus/plus/twin": 10,
+      "plus/twin/plus": 5,
+      "plus/twin/twin": 15,
+      "twin/plus/plus": 15,
+      "twin/plus/twin": 9,
+      "twin/twin/plus": 18,
+      "twin/twin/twin": 14
+    },
+    "designated_keyhole_total": 100,
+    "designated_read_histogram": {
+      "0": 2002,
+      "1": 6,
+      "2": 9,
+      "3": 31
+    },
+    "global_examples": {
+      "plus": {
+        "all_visits": [
+          {
+            "A": 19,
+            "K": 12,
+            "visits": [
+              {
+                "A": 19,
+                "D": 7153,
+                "K": 12,
+                "R": 20736,
+                "base": 3859,
+                "classes": [
+                  "all",
+                  "down2",
+                  "down8",
+                  "up_entry"
+                ],
+                "dips": [],
+                "m": 545024,
+                "reads": [],
+                "sheet": "plus",
+                "states": [
+                  3859,
+                  5506,
+                  2753,
+                  4953,
+                  6053,
+                  6603,
+                  6878,
+                  3439,
+                  5296,
+                  2648,
+                  1324,
+                  662,
+                  331,
+                  3742,
+                  1871,
+                  4512,
+                  2256,
+                  1128,
+                  564,
+                  282
+                ]
+              }
+            ]
+          },
+          {
+            "A": 13,
+            "K": 8,
+            "visits": [
+              {
+                "A": 13,
+                "D": 1631,
+                "K": 8,
+                "R": 324,
+                "base": 737,
+                "classes": [
+                  "all",
+                  "down2",
+                  "up_entry"
+                ],
+                "dips": [],
+                "m": 8516,
+                "reads": [],
+                "sheet": "plus",
+                "states": [
+                  737,
+                  1184,
+                  592,
+                  296,
+                  148,
+                  74,
+                  37,
+                  834,
+                  417,
+                  1024,
+                  512,
+                  256,
+                  128,
+                  64
+                ]
+              }
+            ]
+          },
+          {
+            "A": 12,
+            "K": 7,
+            "visits": [
+              {
+                "A": 12,
+                "D": 1909,
+                "K": 7,
+                "R": 162,
+                "base": 1760,
+                "classes": [
+                  "all",
+                  "down2"
+                ],
+                "dips": [],
+                "m": 4258,
+                "reads": [],
+                "sheet": "plus",
+                "states": [
+                  1760,
+                  880,
+                  440,
+                  220,
+                  110,
+                  55,
+                  982,
+                  491,
+                  1200,
+                  600,
+                  300,
+                  150,
+                  75
+                ]
+              },
+              {
+                "A": 12,
+                "D": 1909,
+                "K": 7,
+                "R": 520,
+                "base": 461,
+                "classes": [
+                  "all",
+                  "down2",
+                  "up_entry"
+                ],
+                "dips": [],
+                "m": 4616,
+                "reads": [],
+                "sheet": "plus",
+                "states": [
+                  461,
+                  1185,
+                  1547,
+                  1728,
+                  864,
+                  432,
+                  216,
+                  108,
+                  54,
+                  27,
+                  968,
+                  484,
+                  242
+                ]
+              }
+            ]
+          }
+        ],
+        "designated": [
+          {
+            "A": 19,
+            "D": 7153,
+            "K": 12,
+            "R": 20736,
+            "base": 3859,
+            "classes": [
+              "all",
+              "down2",
+              "down8",
+              "up_entry"
+            ],
+            "dips": [],
+            "m": 545024,
+            "reads": [],
+            "sheet": "plus",
+            "states": [
+              3859,
+              5506,
+              2753,
+              4953,
+              6053,
+              6603,
+              6878,
+              3439,
+              5296,
+              2648,
+              1324,
+              662,
+              331,
+              3742,
+              1871,
+              4512,
+              2256,
+              1128,
+              564,
+              282
+            ]
+          },
+          {
+            "A": 13,
+            "D": 1631,
+            "K": 8,
+            "R": 324,
+            "base": 737,
+            "classes": [
+              "all",
+              "down2",
+              "up_entry"
+            ],
+            "dips": [],
+            "m": 8516,
+            "reads": [],
+            "sheet": "plus",
+            "states": [
+              737,
+              1184,
+              592,
+              296,
+              148,
+              74,
+              37,
+              834,
+              417,
+              1024,
+              512,
+              256,
+              128,
+              64
+            ]
+          },
+          {
+            "A": 12,
+            "D": 1909,
+            "K": 7,
+            "R": 162,
+            "base": 1760,
+            "classes": [
+              "all",
+              "down2"
+            ],
+            "dips": [],
+            "m": 4258,
+            "reads": [],
+            "sheet": "plus",
+            "states": [
+              1760,
+              880,
+              440,
+              220,
+              110,
+              55,
+              982,
+              491,
+              1200,
+              600,
+              300,
+              150,
+              75
+            ]
+          }
+        ],
+        "peak": 1090048,
+        "seed": 1090048,
+        "steps": 90,
+        "top": 545024
+      },
+      "twin": {
+        "all_visits": [
+          {
+            "A": 19,
+            "K": 12,
+            "visits": [
+              {
+                "A": 19,
+                "D": 7153,
+                "K": 12,
+                "R": 262144,
+                "base": 2517,
+                "classes": [
+                  "all",
+                  "down2",
+                  "down8"
+                ],
+                "dips": [],
+                "m": 786432,
+                "reads": [],
+                "sheet": "twin",
+                "states": [
+                  2517,
+                  4835,
+                  5994,
+                  2997,
+                  5075,
+                  6114,
+                  3057,
+                  5105,
+                  6129,
+                  6641,
+                  6897,
+                  7025,
+                  7089,
+                  7121,
+                  7137,
+                  7145,
+                  7149,
+                  7151,
+                  7152,
+                  3576
+                ]
+              }
+            ]
+          },
+          {
+            "A": 13,
+            "K": 8,
+            "visits": [
+              {
+                "A": 13,
+                "D": 1631,
+                "K": 8,
+                "R": 4096,
+                "base": 797,
+                "classes": [
+                  "all",
+                  "down2",
+                  "down8"
+                ],
+                "dips": [],
+                "m": 12288,
+                "reads": [],
+                "sheet": "twin",
+                "states": [
+                  797,
+                  1214,
+                  607,
+                  1119,
+                  1375,
+                  1503,
+                  1567,
+                  1599,
+                  1615,
+                  1623,
+                  1627,
+                  1629,
+                  1630,
+                  815
+                ]
+              }
+            ]
+          },
+          {
+            "A": 12,
+            "K": 7,
+            "visits": [
+              {
+                "A": 12,
+                "D": 1909,
+                "K": 7,
+                "R": 2048,
+                "base": 1770,
+                "classes": [
+                  "all",
+                  "down2",
+                  "down8"
+                ],
+                "dips": [],
+                "m": 6144,
+                "reads": [],
+                "sheet": "twin",
+                "states": [
+                  1770,
+                  885,
+                  1397,
+                  1653,
+                  1781,
+                  1845,
+                  1877,
+                  1893,
+                  1901,
+                  1905,
+                  1907,
+                  1908,
+                  954
+                ]
+              }
+            ]
+          }
+        ],
+        "designated": [
+          {
+            "A": 19,
+            "D": 7153,
+            "K": 12,
+            "R": 262144,
+            "base": 2517,
+            "classes": [
+              "all",
+              "down2",
+              "down8"
+            ],
+            "dips": [],
+            "m": 786432,
+            "reads": [],
+            "sheet": "twin",
+            "states": [
+              2517,
+              4835,
+              5994,
+              2997,
+              5075,
+              6114,
+              3057,
+              5105,
+              6129,
+              6641,
+              6897,
+              7025,
+              7089,
+              7121,
+              7137,
+              7145,
+              7149,
+              7151,
+              7152,
+              3576
+            ]
+          },
+          {
+            "A": 13,
+            "D": 1631,
+            "K": 8,
+            "R": 4096,
+            "base": 797,
+            "classes": [
+              "all",
+              "down2",
+              "down8"
+            ],
+            "dips": [],
+            "m": 12288,
+            "reads": [],
+            "sheet": "twin",
+            "states": [
+              797,
+              1214,
+              607,
+              1119,
+              1375,
+              1503,
+              1567,
+              1599,
+              1615,
+              1623,
+              1627,
+              1629,
+              1630,
+              815
+            ]
+          },
+          {
+            "A": 12,
+            "D": 1909,
+            "K": 7,
+            "R": 2048,
+            "base": 1770,
+            "classes": [
+              "all",
+              "down2",
+              "down8"
+            ],
+            "dips": [],
+            "m": 6144,
+            "reads": [],
+            "sheet": "twin",
+            "states": [
+              1770,
+              885,
+              1397,
+              1653,
+              1781,
+              1845,
+              1877,
+              1893,
+              1901,
+              1905,
+              1907,
+              1908,
+              954
+            ]
+          }
+        ],
+        "peak": 1572864,
+        "seed": 1572864,
+        "steps": 24,
+        "top": 786432
+      }
+    },
+    "global_same_sheet_zero_read": {
+      "plus": 8,
+      "twin": 3
+    },
+    "sheet_patterns": {
+      "plus/plus/plus": 13,
+      "plus/plus/twin": 9,
+      "plus/twin/plus": 5,
+      "plus/twin/twin": 13,
+      "twin/plus/plus": 14,
+      "twin/plus/twin": 9,
+      "twin/twin/plus": 18,
+      "twin/twin/twin": 14
+    },
+    "total": 2048,
+    "zero_designated": 2002,
+    "zero_designated_keyhole": 95,
+    "zero_designated_keyhole_reaches_one": 95
+  }
+}

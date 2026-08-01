@@ -1,0 +1,28 @@
+[ok] (19,12) category by modular-form replay: got={'nonunit': 24408, 'other': 249936, 'plus': 124962, 'twin': 124982} want={'nonunit': 24408, 'other': 249936, 'plus': 124962, 'twin': 124982}
+[ok] (19,12) full joint table by modular-form replay: got=<list len=190 sha256=cb72a691221574f5794c28324abf47f58eb6df3a44d2ba22e531900caf0d0ce2> want=<list len=190 sha256=cb72a691221574f5794c28324abf47f58eb6df3a44d2ba22e531900caf0d0ce2>
+[ok] (13,8) category by modular-form replay: got={'nonunit': 1201, 'other': 6114, 'plus': 435, 'twin': 442} want={'nonunit': 1201, 'other': 6114, 'plus': 435, 'twin': 442}
+[ok] (13,8) full joint table by modular-form replay: got=<list len=40 sha256=a02c5e27acff083faf6ee4bb35b670fc33572de7ed633e7db00a1b4dbe8df27c> want=<list len=40 sha256=a02c5e27acff083faf6ee4bb35b670fc33572de7ed633e7db00a1b4dbe8df27c>
+[ok] (12,7) category by modular-form replay: got={'nonunit': 226, 'plus': 1933, 'twin': 1937} want={'nonunit': 226, 'plus': 1933, 'twin': 1937}
+[ok] (12,7) full joint table by modular-form replay: got=<list len=66 sha256=8bbda85727aa875887717a2522112d1ae841a4811ac201a6d125ee7f7953382f> want=<list len=66 sha256=8bbda85727aa875887717a2522112d1ae841a4811ac201a6d125ee7f7953382f>
+[ok] CSV is exactly the JSON joint table: got=<list len=296 sha256=75e014387616325c410f6ccc17023b22d2902e450bf7a81869579f316e99b260> want=<list len=296 sha256=75e014387616325c410f6ccc17023b22d2902e450bf7a81869579f316e99b260>
+[ok] thread sweep total by independent replay: got=2048 want=2048
+[ok] thread sweep designated_keyhole_total by independent replay: got=100 want=100
+[ok] thread sweep designated_read_histogram by independent replay: got={'0': 1973, '1': 9, '2': 15, '3': 51} want={'0': 1973, '1': 9, '2': 15, '3': 51}
+[ok] thread sweep designated_keyhole_read_histogram by independent replay: got={'0': 92, '2': 5, '3': 3} want={'0': 92, '2': 5, '3': 3}
+[ok] thread sweep designated_keyhole_sheet_patterns by independent replay: got={'plus/plus/plus': 14, 'plus/plus/twin': 10, 'plus/twin/plus': 5, 'plus/twin/twin': 15, 'twin/plus/plus': 15, 'twin/plus/twin': 9, 'twin/twin/plus': 18, 'twin/twin/twin': 14} want={'plus/plus/plus': 14, 'plus/plus/twin': 10, 'plus/twin/plus': 5, 'plus/twin/twin': 15, 'twin/plus/plus': 15, 'twin/plus/twin': 9, 'twin/twin/plus': 18, 'twin/twin/twin': 14}
+[ok] thread sweep zero_designated by independent replay: got=1973 want=1973
+[ok] thread sweep zero_designated_keyhole by independent replay: got=92 want=92
+[ok] thread sweep zero_designated_keyhole_reaches_one by independent replay: got=92 want=92
+[ok] thread sweep sheet_patterns by independent replay: got={'plus/plus/plus': 12, 'plus/plus/twin': 8, 'plus/twin/plus': 5, 'plus/twin/twin': 13, 'twin/plus/plus': 13, 'twin/plus/twin': 9, 'twin/twin/plus': 18, 'twin/twin/twin': 14} want={'plus/plus/plus': 12, 'plus/plus/twin': 8, 'plus/twin/plus': 5, 'plus/twin/twin': 13, 'twin/plus/plus': 13, 'twin/plus/twin': 9, 'twin/twin/plus': 18, 'twin/twin/twin': 14}
+[ok] thread sweep global_same_sheet_zero_read by independent replay: got={'plus': 8, 'twin': 3} want={'plus': 8, 'twin': 3}
+[ok] plus witness reaches one: got=1 want=1
+[ok] plus witness step count: got=90 want=90
+[ok] plus witness peak: got=1090048 want=1090048
+[ok] plus witness all required-height visit rows: got=[[(545024, 3859, 'plus', [], [])], [(8516, 737, 'plus', [], [])], [(4258, 1760, 'plus', [], []), (4616, 461, 'plus', [9], [])]] want=[[(545024, 3859, 'plus', [], [])], [(8516, 737, 'plus', [], [])], [(4258, 1760, 'plus', [], []), (4616, 461, 'plus', [9], [])]]
+[ok] twin witness reaches one: got=1 want=1
+[ok] twin witness step count: got=24 want=24
+[ok] twin witness peak: got=1572864 want=1572864
+[ok] twin witness all required-height visit rows: got=[[(786432, 2517, 'twin', [], [])], [(12288, 797, 'twin', [], [])], [(6144, 1770, 'twin', [], [])]] want=[[(786432, 2517, 'twin', [], [])], [(12288, 797, 'twin', [], [])], [(6144, 1770, 'twin', [], [])]]
+[ok] plus witness displayed coordinate certificates: got=[(19, 12, 545024, 20736, 475392, 3859, 'plus', 347, 331, (), (), ()), (13, 8, 8516, 324, 4156, 737, 'plus', 19, 37, (), (), ()), (12, 7, 4258, 162, 2058, 1760, 'plus', 384, 75, (), (), ()), (12, 7, 4616, 520, 1448, 461, 'plus', 143, 27, (9,), (), ((9, 65),))] want=[(19, 12, 545024, 20736, 475392, 3859, 'plus', 347, 331, (), (), ()), (13, 8, 8516, 324, 4156, 737, 'plus', 19, 37, (), (), ()), (12, 7, 4258, 162, 2058, 1760, 'plus', 384, 75, (), (), ()), (12, 7, 4616, 520, 1448, 461, 'plus', 143, 27, (9,), (), ((9, 65),))]
+[ok] twin witness displayed coordinate certificates: got=[(19, 12, 786432, 262144, 262144, 2517, 'twin', 18, 3057, (), (), ()), (13, 8, 12288, 4096, 4096, 797, 'twin', 12, 815, (), (), ()), (12, 7, 6144, 2048, 2048, 1770, 'twin', 11, 1877, (), (), ())] want=[(19, 12, 786432, 262144, 262144, 2517, 'twin', 18, 3057, (), (), ()), (13, 8, 12288, 4096, 4096, 797, 'twin', 12, 815, (), (), ()), (12, 7, 6144, 2048, 2048, 1770, 'twin', 11, 1877, (), (), ())]
+INDEPENDENT MODULAR REPLAY: PASS checks=27 failures=none
