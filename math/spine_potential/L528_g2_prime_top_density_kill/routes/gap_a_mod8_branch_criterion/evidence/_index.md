@@ -1,7 +1,7 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence
 desc: |
-  Sixteen independent exact-arithmetic drivers for the route's candidate
+  Twenty-nine independent exact-arithmetic drivers for the route's candidate
   theorems: the valuation/renewal identities, forced-letter law, series
   identity and all-period census legs (main.py); the corner valuation
   laws with the exhaustive confinement census (corner_law.py); the
@@ -26,8 +26,24 @@ desc: |
   (reset_readout.py); the third implementation from the ADM/LET
   primitives alone with (E-READOUT) and the B=1 telescope
   (resolve_event_system.py); and the code-independent census
-  cross-check (independent_checks.py).  Deterministic, stdlib only,
-  byte-identical JSON across runs.
+  cross-check (independent_checks.py); and the event-clock thirteen —
+  the cylinder-minimum carrier with exhaustive residue census
+  (event_cylinder_minimum.py); the readout laws (TAU-LIMIT)/
+  (NJ-UNIQUE)/(DIGIT)/(SEED-T)/(MIN-FLOOR)/(TRI)/(BIJ)
+  (event_clock_readout.py); the raw-orbit grounding of the carrier
+  (event_raw_grounding.py); the cylinder-DFS depth census
+  (b1_cylinder_depth.py) with its complete anchor-scan cross-check
+  (b1_depth_census.py) and the uniform-window census with the
+  stability sweep (b1_census_uniform_window.py); jump-stream
+  profiles (jump_stream_profile.py); the periodic-seed closed form
+  (periodic_seed_closed_form.py); the coordinate weld
+  (event_weld_check.py); the zero-jump run laws, steering family,
+  universality and 3-adic gate (event_zero_run_transport.py); the
+  independent third-implementation audit with raw-orbit teeth
+  (event_clock_independent_audit.py); and two measurement
+  appendices without teeth (frontier_entropy.py,
+  covering_probe.py).  Deterministic, stdlib only, byte-identical
+  JSON across runs.
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
@@ -38,11 +54,40 @@ updated: 2026-08-01T01:38:18Z
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|..]]
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/b1_census_uniform_window.py|b1_census_uniform_window.py]]:
+stdlib only, exact integer arithmetic; the second, independent Z(B)
+census DFS with an explicit UNIFORM relative window W applied to every
+child (the jump-free child included) — the window-semantics study: at
+W = 20 it reads Z(88) = 3 (a binding window truncates the measured
+quantity), the sweep W = 25..40 is stable at every B; positional args
+B W [H_CAP]; exits nonzero if the (MIN-FLOOR) band fails.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/b1_cylinder_depth.py|b1_cylinder_depth.py]]:
+stdlib only, exact integer arithmetic; the cylinder-DFS depth census —
+L(B), the trailing jump-free run Z(B), and node counts over B=1 event
+words with minimum below 2^B; window semantics declared in the header
+(jumping children only; the jump-free child is never windowed, so the
+trailing-run measurement is never truncated); asserts the (MIN-FLOOR)
+band at every B; exits nonzero on any violation.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/b1_depth_census.py|b1_depth_census.py]]:
+stdlib only, exact integer arithmetic; the complete anchor-scan
+cross-check of the cylinder DFS — every anchor below 2^B walked
+literally (no caps, no windows); agrees with b1_cylinder_depth.py at
+every exhaustively scanned B; exits nonzero on disagreement with the
+baseline band.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/corner_law.py|corner_law.py]]:
 stdlib only, exact integer arithmetic; exits nonzero if any corner law
 disagrees with the literal shortcut map, if any even-valuation anchor fails
 to exit at the predicted step, if the census or counting law misses, or if
 any of the three mutations fails to turn red.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/covering_probe.py|covering_probe.py]]:
+stdlib only, exact integer arithmetic; MEASUREMENT APPENDIX, no
+mutation teeth — it grounds no law.  The (COVER-Q) probe: coverage of
+residues mod 2^M by terminal carrier states of words of cost <= Q,
+compared against the random-image model 1 - exp(-n/2^M).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/dead_route_probes.py|dead_route_probes.py]]:
 stdlib only, exact integer arithmetic; re-runs the two dead-route probes —
@@ -56,6 +101,32 @@ every finite-tail equivalence over all 1,024 reset words in `{0,1}^10`,
 with DICT's shift read at its literal `+1`; two executed coordinate-mutation
 witnesses and one would-fail witness; exits nonzero on any disagreement.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_clock_independent_audit.py|event_clock_independent_audit.py]]:
+stdlib only, exact integer arithmetic; the independent
+third-implementation audit — the carrier rebuilt from the (ADM)/(LET)
+primitives alone with the RAW odd-Collatz orbit as ground truth
+(S1-S13: carrier vs brute-force minima, (DIGIT)/(SEED-T)/(MIN-FLOOR),
+the weld, (E-CONST-RUN)/(E-STEER)/(E-UNIV)/(E-GATE),
+(RENORM)/(DESCENT)/(CONST-CAP)/(COUNT)/(ENTROPY) row, the C_8 facts);
+two self-consistent mutants (--mutate tau_offset / pin_short) die by
+raw-orbit disagreement, exit 1; prints INDEPENDENT AUDIT PASS, exit 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_clock_readout.py|event_clock_readout.py]]:
+stdlib only, exact integer arithmetic; the readout laws on the
+cylinder-minimum carrier — (TAU-LIMIT), (NJ-UNIQUE) exhaustive at its
+stated scope, (DIGIT), (SEED-T) literal-vs-closed-form on every test
+word, (MIN-FLOOR), (TRI), (BIJ) with the gate scan below 200,000; six
+mutation teeth, each must go red; exits nonzero on any disagreement.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_cylinder_minimum.py|event_cylinder_minimum.py]]:
+stdlib only, exact integer arithmetic; the cylinder-minimum carrier —
+all nine complete B=1 words with K <= 22 censused exhaustively against
+the literal event map (4,409,408 odd residues), 13 jump rows, the
+(1,2,2,1) non-jump witness, 27 general one-step triples / 147,168
+normalized residues, the 258-event Champernowne stress, the twin
+control; four subprocess mutation teeth (tau_sign, target_one,
+transport_exponent, drop_deposit), all must exit nonzero.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_floor_effective.py|event_floor_effective.py]]:
 stdlib only, exact integer/`Fraction` arithmetic; checks EVENT-FLOOR's
 elementary value cap (`z+8 <= (9/8)^k (z_0+8)`, exact), the effective charge
@@ -65,6 +136,14 @@ trichotomy and exit alternative, the death tests, and the mod-12/mod-24
 pins; seven mutation teeth at five distinct witnesses (incl. `ef_ratio` red
 at `X = 123` — the `9/8` is exactly sharp — and `ef_drop_r` red at
 `X = 38827`); exits nonzero on any disagreement.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_raw_grounding.py|event_raw_grounding.py]]:
+stdlib only, exact integer arithmetic; the code-independent grounding
+of the carrier in the RAW odd-Collatz orbit x -> oddpart(3x+1) — the
+nine K <= 22 minima re-derived three ways (carrier / composed pin /
+raw-orbit brute force), 774 multi-step general-r words (97
+brute-forced), (SER-B1) exact on every word; two self-consistent teeth
+red by raw-orbit disagreement.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py|event_system.py]]:
 stdlib only, exact integer arithmetic; the reset-event census below `2^20` —
@@ -76,12 +155,43 @@ teeth (three firing at the shared witness `X = 619` — independence thinner
 than the count, see the route page's evidence paragraph); exits nonzero on
 any disagreement.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_weld_check.py|event_weld_check.py]]:
+stdlib only, exact integer arithmetic; the steady-drift coordinate
+weld (W1)-(W4) — z+4 = X+5 on the shared face over 125,000 object
+rows, the P5 CRT table reconstructed without importing it, Theorem F's
+mod-8 shadows, the run-law counting-convention shift on 71,429 run
+rows; three mutation teeth red; exits nonzero on any disagreement.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_zero_run_transport.py|event_zero_run_transport.py]]:
+stdlib only, exact integer/Fraction arithmetic; the event-clock
+zero-jump laws — (E-Z1)/(E-CONST-RUN) on 277,775 fixed-law rows, the
+(E-NOAFFINE) mixed witness, eight (E-STEER) steering certificates with
+full carrier integers through r = 3, (E-UNIV) on all 39 words over
+{1,2,3} through length three, 426 exact 3-adic carrier rows and 324
+suffix-forgetting checks for (E-GATE), and a declared cylinder census
+at B = 28..48; three mutation teeth red.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/frontier_entropy.py|frontier_entropy.py]]:
+stdlib only, exact integer/Fraction arithmetic; MEASUREMENT APPENDIX,
+no mutation teeth — it grounds no law.  The (COUNT) word-count
+recurrence against brute enumeration, the (ENTROPY) first-moment model
+row against the census, and the (RENORM)/(DESCENT)/(CONST-CAP)
+assertions re-checked at driver scope; the law-grade checks live in
+event_clock_independent_audit.py.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/independent_checks.py|independent_checks.py]]:
 stdlib only, exact integer arithmetic; the second, code-independent census
 reproduction, written from the (ADM) primitives alone — event sources,
 completed blocks, (E-domain) split, (charge-1), (E-aff)/(E-demand), and the
 floor constant recomputation; exits nonzero on any disagreement with the
 recorded figures.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/jump_stream_profile.py|jump_stream_profile.py]]:
+stdlib only, exact integer arithmetic; jump-stream profiles c_0, c_1,
+… to depth 120 for named words (all_h1/2/3, alternations, the
+Champernowne creature) with the zero-pattern statistics and the
+2^{-(3h+2)} heuristic printed beside the measurements; one mutation
+tooth red.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/main.py|main.py]]:
 stdlib only, exact `int`/`Fraction` arithmetic on every decisive path; exits
@@ -112,6 +222,12 @@ the three corner_law red-mutation reports, the return-system
 mutation reports under mutations/, and the event-system red-tooth
 logs under event_system.mutations/; all deterministic, regenerated
 byte-identically by the cards' commands.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/periodic_seed_closed_form.py|periodic_seed_closed_form.py]]:
+stdlib only, exact Fraction arithmetic; (PER) — the closed form of the
+canonical 2-adic seed on constant and eventually periodic words, the
+sign law (positive iff h <= 2), never-an-integer, and the 2-adic
+congruence against literal minima; three mutation teeth red.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/probe_paired_demand.py|probe_paired_demand.py]]:
 stdlib only, exact integer arithmetic; checks the general-`r` paired demand

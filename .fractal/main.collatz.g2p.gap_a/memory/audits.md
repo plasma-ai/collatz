@@ -425,3 +425,42 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 125.4
+
+Model: Claude Fable 5 (`claude-fable-5`) — this REVIEW session's own identity.
+Timestamp: Sat Aug 1 06:19:12 UTC 2026.
+
+**Central claim audited:** A6.3 + the frontier verdict — the explicit
+steering theorem (for every r ≥ 1 the B=1 event word `(J_r, 1^r)` with
+`v₂(145·9^{J_r−1}−1) = 5r+3` has jump-coefficient pattern `(≠0, 0^r)`,
+`K_r = 3J_r+9 < 2^{5r+3}`, hence `Z(K_r) ≥ r > (log₂K_r−3)/5`), killing the
+uniform and `o(log B)` forms of the Z(B) trailing-run target — the result
+the frontier reprice (D6), the door proposal, and the next pose lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, my own work this seat: (i) re-derived the algebraic chain
+linking the selection rule to the run law by hand
+(`8(5ξ−4) = 27(145·9^{J−1}−1)` from `ξ(J) = (87·9^J+1)/8` via 27·145 =
+435·9, so `v₂(5ξ−4) = 5r` exactly ⟺ selection `= 5r+3`, and A6.1's h=1 run
+`⌊v₂(5ξ−4)/5⌋ = r`), then verified the identity on integers and re-scanned
+the least odd J honestly with my own 30-line checker
+(`tmp/review_steering_check.py`): J₁=55, J₂=1239, J₃=22743 reproduced,
+K_r bounds hold — printed PASS read this seat. (ii) Fresh full re-run of
+RESOLVE's third implementation (`resolve_audit.py`, S1–S13, built from
+ADM/LET primitives with raw-orbit ground truth): printed `RESOLVE AUDIT
+PASS: all sections green`, exit 0. (iii) My own fresh census runs
+reproduce the window defect the parent endorsed fixing: printed
+`B=88 W=20 … Z=3` vs `B=88 W=40 … Z=4` — the uniform window truncates the
+measured quantity exactly as CONVERGE §4.2/RESOLVE §3.6 state. Known
+defects all carry staged fixes applied at this seat's filing: (SEED-T)
+real-side biconditional FALSE (explicit witness family — fix replaces with
+the two one-way implications), (DESCENT) two text defects, (COUNT)
+parenthetical, the census window declarations.
+
+Records: all three valid (SUMMARY.md / CONVERGENCE.md / RESOLUTION.md each
+stamped 125.4; CONVERGE model `claude-opus-5` matches its step pin; RESOLVE
+model `claude-fable-5` matches its pin). No record failure this iteration.
+GAP A remains OPEN — nothing here is bar-passing; the filings are ground
+gained (the event-clock package completed from 125.3, the zero-run law and
+steering transport, the frontier reprice) at candidate rung, tier 0.

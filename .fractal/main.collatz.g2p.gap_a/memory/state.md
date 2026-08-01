@@ -161,6 +161,56 @@ computational). Its standing content:
   kill).  (E-B1) the B=1 residual enemy is ONE integer recursion
   `t_{i+1} = (3^{2h_i+1}a_i + 1)/4` with demands `v₂(t_i) ∈ 3Z≥1` and
   `a_i ≡ 5 (mod 8)`.
+- **The event-cylinder minimum carrier (the B=1 face as one exact
+  transducer)**: (PIN) one class mod 2^{K_n}, K_n = Q_n+7, terminal demand
+  forces every intermediate anchor onto the r=1 face (downward induction);
+  (MIN)/(JUMP) the minimum recursion with jump coefficients c_n and carrier
+  state (m_n, K_n, P_n, kappa_n) — an EXACT EQUIVALENT REFORMULATION, not a
+  reduction (four legs out all return to walled objects, (D1)-(D4));
+  stabilization iff a positive event-suffix realizer; the obligation is
+  c_n != 0 i.o.  Readout laws: (TAU-LIMIT) demands are one 2-adic point +
+  a detour bit; (NJ-UNIQUE) at most ONE run length is jump-free per state,
+  (DET-TAIL) tails after the last jump deterministic (independent
+  corroboration of the door's bar-reading); (DIGIT) the minimum's binary
+  expansion IS the jump stream; (SEED-T) canonical 2-adic seed in closed
+  form (real-side clause is ONE-WAY only — the biconditional was refuted
+  with an explicit witness family; the corrected text is filed);
+  (MIN-FLOOR) 2^{K_j} <= m_n < 2^{K_n} with the n_min^+ conversion; (TRI)
+  the 3-adic side spent at theorem grade; (BIJ) forward gate 2-adic,
+  backward gate 3-adic; (PER) periodic seeds in closed form (Theorem B
+  corroboration only); (G) the general-event extension.
+- **The zero-run transport (steady-drift weld)**: (W1) z+4 = X+5 literally
+  on the shared face (mod-8 faces coincide — their CRT cells carry Theorem
+  F's shadows; mod-24 differs, scope fact); (E-CONST-RUN) exact
+  constant-letter run law floor(v2(W_h(xi))/(3h+2)), W_h = D_h xi - d_h;
+  (E-NOAFFINE) no single affine coordinate serves the piecewise full law
+  (proved obstruction, witness 287540 walks (1,1,2)); (E-STEER) explicit
+  steering family J_r = 55, 1239, 22743, ... purchases exactly r trailing
+  zero-jumps at K_r = 3J_r+9 < 2^{5r+3}; (E-UNIV) every finite event word
+  is a zero-jump continuation after ONE steering event (exponential seed
+  cost — kills uniform and o(log B) horizons, NOT o(B)); (E-GATE) the
+  backward 3-adic gate is past-reading and seed-free (proves (BIJ)'s
+  non-correlation is forced); (RENORM) jump-free tails are the single
+  recursion 3^{2h+1}b + 1 = 2^{3h'+2}b' (classical parity-vector shape —
+  scope verdict, no novelty); (DESCENT) eventually-{1,2} tails die by
+  strict integer descent (proof gap named and repaired: the sharp
+  mean-letter constant needs xi -> infinity via (NJ-UNIQUE)+Theorem B).
+- **The trailing-run frontier reprice**: Z(B) census (uniform W=40, sweep
+  W=25..40 stable; a binding window truncates the measurement — W=20 reads
+  Z(88)=3 not 4; the three census drivers carry unified window
+  declarations) — Z = 0,0,1,1,1,2,2,2,2,3,4,4 at B = 20..96; (ENTROPY)
+  first-moment law Z(B) ~ B/23.81 matches the census within 1 at all
+  twelve points (heuristic, never a kill input); (COUNT) word growth
+  log2(1/theta) = 0.2556, census-confirmed at rate level.  VERDICT: the
+  Z(B) upper-bound target is DEAD — constant/o(log B) by theorem
+  ((E-STEER)), o(B) predicted false; it left the priority list ((D6),
+  reopening = refute (COVER-Q) or a mechanism the first-moment model
+  misses).  **(COVER-Q)** is the recommended replacement: do terminal
+  carrier states of words of cost O(M) cover every legal residue mod 2^M?
+  Finite, no divergence quantifier, probe measures random-image coverage
+  (worst deviation 0.008).  Parent steer: if its pricing leans on
+  complexity floors, read the collision_face_ceiling lead at next merge
+  (equal-factor collision face cannot close P5; a.e. germ silent).
 - **EVENT-FLOOR (the headline kill — first kill inside the maximal-slope
   band)**: on EVERY corner-confined chain (divergent or not, cycles
   included, effective constant from the anchor):
@@ -210,7 +260,14 @@ computational). Its standing content:
   the event-charge instrument SATURATED at 12.5807991… (rate refinements
   of the charge buy nothing; theorem-grade for the recursion); the
   pair-only closure reading DISPROVED (X = 619 — (E-domain) is an
-  independent demand); the divergence-blindness lesson: an instrument
+  independent demand); the event-clock deads (D1)-(D8) filed: forced-jump-from-large-h =
+  the walled value-size cap; the two-completion pinch at the event clock
+  has exactly ONE consequence (three independent derivations) — no
+  completion-pinch leg on the event series; no mod-3^k refinement can see
+  a jump (theorem); "no jump requires v2 = 2 mod 3" is corner confinement
+  verbatim; no single-affine escape-time transport; the Z(B) upper-bound
+  route dead; eventually-{1,2} tails dead by descent; constant-letter
+  instruments capped at logarithmic reach; the divergence-blindness lesson: an instrument
   whose statement survives deleting the divergence hypothesis is a priori
   limited to what is true of corner cycles too (EVENT-FLOOR holds for
   cycles and saturates logarithmically — the second cheap kill test, now
@@ -219,7 +276,14 @@ computational). Its standing content:
   location (main.py, corner_law.py, return_system.py,
   mod8_return_criterion.py, dead_route_probes.py, two_completion_seed.py,
   digit_cover.py, window_rate_floor.py — the sharp-cap certificate form,
-  occ_reach.py, y_coordinate.py, probe_paired_demand.py, and the
+  occ_reach.py, y_coordinate.py, probe_paired_demand.py, the
+  event-clock thirteen (event_cylinder_minimum, event_clock_readout,
+  event_raw_grounding, the window-declaration-unified census trio
+  b1_cylinder_depth + b1_depth_census + b1_census_uniform_window,
+  jump_stream_profile, periodic_seed_closed_form, event_weld_check,
+  event_zero_run_transport, event_clock_independent_audit — the third
+  implementation with raw-orbit teeth — and the two teethless
+  measurement appendices frontier_entropy + covering_probe), and the
   event-system five: event_system.py, event_floor_effective.py,
   reset_readout.py, resolve_event_system.py — the third implementation
   from the ADM/LET primitives alone — and independent_checks.py); carded
@@ -273,7 +337,10 @@ order:
    ONE map `t_{i+1} = (3^{2h_i+1}a_i + 1)/4` with per-step demands
    `v₂(t_i) ∈ 3Z≥1` and `a_i ≡ 5 (mod 8)`, constant deposit 1/4 in the
    composed telescope (a W′ regrouping — cleanest enemy coordinates on
-   record).
+   record).  The event-clock carrier is now FILED with its readout laws;
+   the Z(B)-to-n_min^+ conversion ((MIN-FLOOR)(iii)) is priced dead; the
+   live finite substitute is (COVER-Q) — the trailing-run frontier
+   section on the route page.
 2. Reopening condition 2 (Theorem E's Φ-form): an exact lower bound on
    Φ_j/Z_j from bounded resets plus NT. E′ sharpened the conditional side
    (each firing worth `2^{N_j−2}` of Z), not the hypothesis. The Ψ lead's
@@ -318,11 +385,14 @@ pose the cycle case; no rung).
   kill, corner valuation laws, depth-2 return system with mod-8 face +
   reset price + DICT weld — full statements of record on OUR route page),
   and the x-mod-2^k automaton brick (witness: our corner_law.py census).
-  Future door edits are fresh proposals, staged the same way. A NEW
-  proposal is PENDING at the parent's pen (route page, "New proposals"
-  subsection): EVENT-FLOOR to partial-credit ground + the event-charge
-  saturation brick, with the adoption judgment on the
-  event_stream_reload_floor condition requested by radio (B3A60A6F).
+  Future door edits are fresh proposals, staged the same way. THREE proposals are PENDING at the parent's pen (route page, "New
+  proposals" subsection): (1) EVENT-FLOOR to partial-credit ground + the
+  event-charge saturation brick — adoption ruling PROVISIONAL YES,
+  executes at the parent's pen after our branch merges; our no-mint call
+  stands; EVENT-FLOOR joins pool10 staging; (2) the event-cylinder
+  carrier + readout laws to banked ground (the earlier "carrier
+  reduction" wording is superseded — exact equivalent reformulation);
+  (3) retire the Z(B) upper-bound target, promote (COVER-Q).
   THE BAR and every banked-ground carrier this lane consumes (PT, the
   archimedean budget, stabilization_bridge, the b_N dictionary clauses,
   the pincer item-5 ground) stand unchanged.

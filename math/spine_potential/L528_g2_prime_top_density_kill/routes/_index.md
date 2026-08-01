@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T03:38:07Z
+updated: 2026-08-01T06:33:53Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -170,7 +170,22 @@ EVENT-FLOOR — an effective, divergence-free inter-event charge law
 forcing liminf R_K/log2 K >= 12.58... on every corner-confined chain,
 the first kill inside the maximal-slope band R_K = o(K); the
 instrument is proved saturated at its constant, and the surviving
-reset band is 12.58 log2 K << R_K = o(K).
+reset band is 12.58 log2 K << R_K = o(K).  The event-cylinder
+minimum carrier makes the B=1 face one exact transducer (pin law,
+minimum recursion, jump criterion c_n; an exact equivalent
+reformulation, not a reduction — the obligation is c_n != 0
+infinitely often) with readout laws: at most one run length is
+jump-free per state (deterministic tails), the minimum's binary
+expansion IS the jump stream, every word has a canonical 2-adic
+seed in closed form, and the 3-adic side is spent at theorem
+grade.  The steady-drift weld (z+4 = X+5) transports the sibling
+run law: the constant-letter run law is exact, steering purchases
+every trailing zero-jump run length (uniform and o(log B) waiting
+bounds dead by theorem), every finite word is a zero-jump
+continuation after one steering event, and the trailing-run
+frontier is repriced — the Z(B) upper-bound target leaves the
+priority list ((ENTROPY) predicts Z = Theta(B)); (COVER-Q), the
+finite covering question, is the recommended replacement.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
 seed-window transfer. The exact fuel ledger welds M2 to a reload-work

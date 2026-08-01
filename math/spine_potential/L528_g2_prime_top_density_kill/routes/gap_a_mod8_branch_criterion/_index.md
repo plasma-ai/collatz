@@ -37,21 +37,36 @@ desc: |
   forcing liminf R_K/log2 K >= 12.58... on every corner-confined chain,
   the first kill inside the maximal-slope band R_K = o(K); the
   instrument is proved saturated at its constant, and the surviving
-  reset band is 12.58 log2 K << R_K = o(K).
+  reset band is 12.58 log2 K << R_K = o(K).  The event-cylinder
+  minimum carrier makes the B=1 face one exact transducer (pin law,
+  minimum recursion, jump criterion c_n; an exact equivalent
+  reformulation, not a reduction — the obligation is c_n != 0
+  infinitely often) with readout laws: at most one run length is
+  jump-free per state (deterministic tails), the minimum's binary
+  expansion IS the jump stream, every word has a canonical 2-adic
+  seed in closed form, and the 3-adic side is spent at theorem
+  grade.  The steady-drift weld (z+4 = X+5) transports the sibling
+  run law: the constant-letter run law is exact, steering purchases
+  every trailing zero-jump run length (uniform and o(log B) waiting
+  bounds dead by theorem), every finite word is a zero-jump
+  continuation after one steering event, and the trailing-run
+  frontier is repriced — the Z(B) upper-bound target leaves the
+  priority list ((ENTROPY) predicts Z = Theta(B)); (COVER-Q), the
+  finite covering question, is the recommended replacement.
 tags: []
 sources:
   - https://doi.org/10.1080/00029890.1985.11971528
   - https://doi.org/10.4153/CJM-1996-060-x
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-08-01T01:38:18Z
+updated: 2026-08-01T06:33:53Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Sixteen independent exact-arithmetic drivers for the route's candidate
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Twenty-nine independent exact-arithmetic drivers for the route's candidate
 theorems: the valuation/renewal identities, forced-letter law, series
 identity and all-period census legs (main.py); the corner valuation
 laws with the exhaustive confinement census (corner_law.py); the
@@ -76,8 +91,24 @@ clock inequality and the (E-F2) tables and pins
 (reset_readout.py); the third implementation from the ADM/LET
 primitives alone with (E-READOUT) and the B=1 telescope
 (resolve_event_system.py); and the code-independent census
-cross-check (independent_checks.py).  Deterministic, stdlib only,
-byte-identical JSON across runs.
+cross-check (independent_checks.py); and the event-clock thirteen —
+the cylinder-minimum carrier with exhaustive residue census
+(event_cylinder_minimum.py); the readout laws (TAU-LIMIT)/
+(NJ-UNIQUE)/(DIGIT)/(SEED-T)/(MIN-FLOOR)/(TRI)/(BIJ)
+(event_clock_readout.py); the raw-orbit grounding of the carrier
+(event_raw_grounding.py); the cylinder-DFS depth census
+(b1_cylinder_depth.py) with its complete anchor-scan cross-check
+(b1_depth_census.py) and the uniform-window census with the
+stability sweep (b1_census_uniform_window.py); jump-stream
+profiles (jump_stream_profile.py); the periodic-seed closed form
+(periodic_seed_closed_form.py); the coordinate weld
+(event_weld_check.py); the zero-jump run laws, steering family,
+universality and 3-adic gate (event_zero_run_transport.py); the
+independent third-implementation audit with raw-orbit teeth
+(event_clock_independent_audit.py); and two measurement
+appendices without teeth (frontier_entropy.py,
+covering_probe.py).  Deterministic, stdlib only, byte-identical
+JSON across runs.
 
 ***
 
@@ -97,7 +128,14 @@ and a wall, not the adaptive kill.  The reset-event stratum then composes the
 return system one level up and lands EVENT-FLOOR, the first kill inside the
 maximal-slope band (`R_K = o(log K)` is dead on every corner-confined chain,
 effectively and without a divergence hypothesis) — a named subclass, never
-the bar.
+the bar.  The event-clock stratum then equips the `B = 1` face with its
+exact transducer — the cylinder-minimum carrier and its readout laws — and
+the steady-drift weld transports the sibling zero-run machinery onto that
+clock: the trailing-run frontier is priced (uniform and `o(log B)` waiting
+bounds dead by theorem, the `o(B)` form predicted false by a first-moment
+law matching the census at every point), the `Z(B)` upper-bound target
+leaves the priority list, and (COVER-Q) — a finite covering question with
+no divergence quantifier — is the recommended next target.
 
 ## Target and mechanism
 
@@ -780,6 +818,642 @@ the filed W′/H seed series specialized to the subface — **a regrouping, no
 new constraint**, recorded because it is the cleanest coordinate the residual
 enemy admits: single parameter stream `(h_i)`, constant deposit, demands =
 (E-complete) plus the `gamma_{1,V}` classes of (E-READOUT).
+
+### Event-cylinder minimum and jump carrier
+
+On the `B = 1` subface write `X = 16w - 5`; by (E-map)/(E-F2) an event has
+`r = 1`, i.e.
+
+```
+v_2(3w-1) = 2  <=>  w = 7 (mod 8)  <=>  X = 107 (mod 128) .           (EC0)
+```
+
+With `u = (3w-1)/4` and `t = 1 + 3u = (9w+1)/4`, the event completes with run
+length `h >= 1` onto another `r = 1` event exactly when `t = 2^{3h} a`,
+`a = 5 (mod 8)`.  Writing `w = 7 + 8 kappa` gives `t = 2(8 + 9 kappa)`, so this
+single congruence carries both exactness and the target class:
+
+```
+kappa = tau_h (mod 2^{q_h}) ,   q_h := 3h+2 ,
+tau_h := 9^{-1}(5·2^{3h-1} - 8)  (mod 2^{q_h}) .                      (EC2)
+```
+
+The event map is affine with a positive deposit:
+
+```
+2^{q_h} w+ = p_h w + d_h ,   p_h := 3^{2h+1} ,  d_h := 3^{2h-1} .     (EC3)
+```
+
+**(PIN) The pin law.**  For `H = (h_0,…,h_{n-1})` put `Q_n = sum (3h_i+2)`,
+`K_n = Q_n + 7`, `P_0 = 1`, `C_0 = 0`, `P_{i+1} = p_{h_i}P_i`,
+`C_{i+1} = p_{h_i}C_i + d_{h_i}2^{Q_i}`, so `2^{Q_n} w_n = P_n w_0 + C_n`.  The
+anchors realizing `H` through its terminal event form exactly one class
+
+```
+w_0 = P_n^{-1}(7·2^{Q_n} - C_n)  (mod 2^{Q_n+3}) ,   X_0 one class mod 2^{K_n} .
+```
+
+*Proof.*  Downward induction on the formal iterates
+`omega_i := (P_i w_0 + C_i)/2^{Q_i}`.  Suppose `omega_{i+1} in Z` and
+`= 7 (mod 8)`.  Then `p_i omega_i = 2^{q_i} omega_{i+1} - d_i in Z`; `p_i` is
+odd and `omega_i` has a 2-power denominator, so `omega_i in Z`.  Since
+`q_i = 3h_i+2 >= 5`, reducing mod 8 leaves
+`omega_i = -p_i^{-1} d_i = -3^{-(2h_i+1)}3^{2h_i-1} = -3^{-2} = -1 = 7 (mod 8)`.
+**So the terminal demand alone forces every intermediate anchor onto the `r = 1`
+face**, and by the (EC2) computation it forces each intermediate completion to
+be exact with target class `5 (mod 8)`.  No nonintegral intermediate can hide in
+the composition.  ∎
+
+`K_n = Q_n + 7` matches C4: `n` events contain `sum h_i` return transitions and
+`n` unit resets (`Q_n = 3 sum h_i + 2n`), terminal depth-2 admission spends four
+bits and the terminal `r = 1` three more.  At `n = 0` this is (EC0).  Every
+finite word is inhabited — finite cylinder fullness, not an infinite realizer.
+
+**(MIN) The minimum recursion and jump criterion.**  Let `mu_n` be the least
+positive representative of the pinned `w_0` class and `m_n = 16 mu_n - 5` the
+least positive `X` representative.  Let
+
+```
+kappa_n = (P_n mu_n + C_n - 7·2^{Q_n}) / 2^{Q_n+3}        (the lifted carry)
+```
+
+be the quotient above the pinned low bits, so `w_n(m_n) = 7 + 8 kappa_n`.  Every
+lift of the old class is `mu_n + c 2^{Q_n+3}`, `0 <= c < 2^{q_h}`, and moves the
+endpoint to `7 + 8(kappa_n + P_n c)`; (EC2) therefore selects one coefficient
+
+```
+c_n = P_n^{-1}(tau_{h_n} - kappa_n)  (mod 2^{q_{h_n}}) ,  0 <= c_n < 2^{q_{h_n}} ,
+m_{n+1} = m_n + c_n 2^{K_n} ,   K_{n+1} = K_n + 3h_n + 2 ,             (MIN)
+m_{n+1} = m_n  <=>  c_n = 0  <=>  the old minimum meets the next demand. (JUMP)
+```
+
+The carrier state `(m_n, K_n, P_n, kappa_n)` updates without replaying the
+cylinder orbit: with `s_n = kappa_n + P_n c_n`,
+
+```
+kappa_{n+1} = ( 3^{2h_n+1}(7+8s_n) + 3^{2h_n-1} - 7·2^{q} ) / (8·2^{q}) ,
+P_{n+1} = 3^{2h_n+1} P_n .                                            (CARRY+)
+```
+
+`m_n` is nondecreasing, and (elementary, from nested cylinders — no COVER
+content is used) **`m_n` stabilizes iff one positive integer realizes the
+infinite event word**; equivalently, no positive event-suffix realizer exists
+iff `c_n != 0` infinitely often.
+
+**Scope, stated so the page does not over-read it.**  This is an EXACT
+EQUIVALENT REFORMULATION of the `B = 1` nonrealizability target in explicit
+transducer coordinates — an operational gain (the jump is decided and the state
+updated without replaying earlier return blocks), **not a reduction**: its
+target is GAP A's corner obligation on this face, not a more tractable
+surrogate.  Four independent routes from the transducer toward a bound all
+return to an already-walled object; they are recorded in the dead-route census.
+The carrier is pay-as-you-go — the jump reads exactly the `q = 3h_n+2` newly
+pinned bits and carries the unbounded integer `kappa` — so no fixed-modulus
+closure is asserted and the mod-`2^k` brick does not apply.  A per-event forcing
+reading is FALSE by exact witness: `(1,2,2,1)` has coefficients
+`(12, 74, 166, 0)` and minimum `174368363` unchanged at its fourth extension.
+
+**(G) General-event extension.**  With source reset `r`, run `h`, target reset
+`rho`, `b_r = 2r+1`, `sigma_r = 3^{-1}(1+2^{2r}) (mod 2^{b_r})`,
+`A_{h,rho} = 9^{-h}(1+2^{2rho}) (mod 2^{2rho+1})` ((E-F2c)),
+
+```
+theta_{r,h,rho} = 3^{-(r+1)}( 2^{2r+3h}A_{h,rho} - 2^{2r} + 3^r )  (mod 2^{b_r+q}) ,
+q := 3h + 2rho ,   tau_{r,h,rho} := (theta - sigma_r)/2^{b_r}  (mod 2^q) ,
+2^{2r+3h} w+ = 3^{r+2h} w + 3^{2h-1}(4^r - 3^r) ,   deposit > 0 ,
+c_n = P_n^{-1}(tau_{r_n,h_n,r_{n+1}} - kappa_n) (mod 2^{3h_n+2r_{n+1}}) ,
+m_{n+1} = m_n + c_n 2^{M_n+4} ,  M_{n+1} - M_n = 3h_n + 2r_{n+1} .
+```
+
+The multi-event step needs the same downward induction as (PIN), and it works
+verbatim: from `omega_{i+1} = sigma_{r_{i+1}} (mod 2^{b_{r_{i+1}}})` and
+`ell_i = 2r_i+3h_i > 2r_i+1` one gets
+`omega_i = -p_i^{-1}d_i = 3^{-(r_i+1)}(3^{r_i}-4^{r_i})`, which equals
+`sigma_{r_i}` mod `2^{2r_i+1}` because their difference is
+`2^{2r_i}(3^{-(r_i+1)} + 3^{-1})` and odd + odd is even.  At `r = rho = 1` the
+formulas reduce to (EC2)/(MIN).  The unbounded target reset is priced by the
+`2rho` bits it consumes, exactly as (E-READOUT) prices it.
+
+**(SER-B1) The event-clock completion pair (a W′/H regrouping, no new
+constraint).**  With `t_{i+1} = (p_i/2^{q_i})t_i + 1/4` ((E-B1)),
+
+```
+t_0 + S_n = 2^{Q_n} t_n / P_n ,   S_n = sum_{j<n} 2^{Q_{j+1}-2}/P_{j+1} ,
+S = -t_0 in Z_2 ;   S = t_0(2^{E*}-1) > 0 in R on a divergent positive orbit
+```
+
+(the real reading uses L683: the event anchors are a subsequence of the odd
+orbit, so `sum 1/t_i` over events is a sub-sum of a convergent positive series,
+and `log(1+y) <= y` gives `E* < infinity`).  Re-indexing at any event gives the
+identical tail statement with seed `t_k` — the event-clock form of C4's
+bounded-horizon obstruction.
+
+**Evidence.**  `event_cylinder_minimum.py`: all nine complete `B = 1` words with
+`K <= 22`, 4,409,408 odd residues exhaustively censused against the literal
+event map, 13 jump rows, the `(1,2,2,1)` non-jump witness outside the
+brute-force cap, 27 one-step general triples / 147,168 normalized residues, a
+258-event Champernowne creature stress at pin exponent 2458, the `3x-1` twin
+parity control, and four mutation teeth (`tau_sign`, `target_one`,
+`transport_exponent`, `drop_deposit`), all red.  `event_raw_grounding.py` (a further
+code-independent leg): the same nine minima re-derived three ways with the reference side the
+RAW odd-Collatz orbit `x -> oddpart(3x+1)` — every claimed event block confirmed
+to be the real orbit's depth-2 anchor subsequence (one depth-2 hop plus `r`
+depth-1 hops, then `h-1` zero-reset returns) — plus 774 MULTI-step
+general-`r` words (97 brute-forced) and two self-consistent teeth
+(`coefficient_plus_one`, `pin_exponent_short`), red by disagreement with the
+raw orbit rather than by internal assertion.
+
+**Sign / twin / ghost / wall.**  The `+1` is the `+8` in `8 + 9 kappa`, the
+positive deposit `d_h` in (EC3), and its accumulation in `C_n`; the `tau_sign`
+and `drop_deposit` teeth are red on exactly those sites.  The `3x-1` twin
+reverses carries to borrows; its realized cycle `5 -> 7 -> 10 -> 5` has a
+stabilized parity-cylinder minimum 5 (a sign-separating analogy at the parity
+clock, not a twin of this construction).  L34 has no `w`, no reset and no event
+cylinder, and exits before (EC0).  The carrier accepts arbitrary aperiodic
+input and was stressed on a 258-event Champernowne prefix; **it prices but does
+not close L260/L261's adaptive aperiodic bulk.**  The pullback-sign qualifier is
+not assumed: a positive realizer of the whole word restricts, past the finite
+pre-event prefix, to a positive event-suffix realizer, so an event-suffix kill
+excludes it a fortiori; the converse is neither used nor claimed.
+
+### Readout laws for the event-cylinder minimum
+
+Write `xi_n := 9 kappa_n + 8 = t_n^min / 2` — the `t`-value at the current
+minimum's endpoint after `n` events; `xi_0 = 8`.
+
+**(TAU-LIMIT) The demand family is one 2-adic point plus a detour bit.**  With
+`tau_inf := -8/9 in Z_2`,
+
+```
+tau_h = tau_inf + 5·9^{-1}·2^{3h-1}  (mod 2^{3h+2}) ,   v_2(tau_h - tau_inf) = 3h-1
+```
+
+exactly, quotient `= 5 (mod 8)`; every `tau_h` agrees with `tau_inf` strictly
+below bit `3h-1`.  *Proof.*  `5·9^{-1}` is odd.  ∎  This is the sharp
+`kappa`-level form of (E-READOUT)'s nesting remark: the demands are one 2-adic
+constant with a single distinguishing bit at depth `3h-1`.
+
+**(NJ-UNIQUE) At most ONE run length is jump-free.**
+
+```
+c_n = 0   <=>   v_2(xi_n) = 3h_n - 1   and   xi_n / 2^{v_2(xi_n)} = 5 (mod 8) .
+```
+
+So at each state at most one `h` admits `c_n = 0`, namely
+`h = (v_2(xi_n)+1)/3`, and only when `v_2(xi_n) = 2 (mod 3)` with odd part
+`5 (mod 8)`; every other run length forces a jump.  *Proof.*  By (TAU-LIMIT),
+`c_n = 0` iff `9 kappa_n + 8 = 5·2^{3h-1} (mod 2^{3h+2})`; the left side is
+`xi_n` and the right side pins `v_2` exactly.  ∎
+
+**(DET-TAIL) Corollary: the jump-free continuation of any prefix is unique.**
+After the last jump the adversary has no freedom at all — the tail
+`(h_n)_{n>J}` is a deterministic function of the state at `J`.  **This is an
+independent event-clock derivation of the door page's adjudicated bar-reading
+clarification** ("on the eventually-exact branch of GAP A there is no adaptive
+adversary: by (FORCE) the depth letters are determined by the onset state"),
+reached through the cylinder minimum rather than through (FORCE)/LET.  Two
+instruments, one conclusion: free corroboration.
+
+**(DIGIT) The minimum's binary expansion IS the jump stream.**  The blocks
+`[K_j, K_{j+1})` are disjoint of width `q_j = 3h_j+2`, so
+
+```
+m_n = 107 + sum_{j<n} c_j 2^{K_j} ,   bits [K_j,K_{j+1}) of m_n = c_j ,
+bits [0,7) = 107 = 1101011_2 .
+```
+
+Hence `m_inf := 107 + sum_{j>=0} c_j 2^{K_j}` converges in `Z_2` for EVERY
+infinite word — every word has a canonical 2-adic seed — and the word has a
+positive integer realizer **iff that expansion terminates**.
+
+**(SEED-T) The canonical seed in closed form from the run stream alone.**
+
+```
+t_0 = 16 + 9 sum_{j<n} c_j 2^{K_j-6} ;
+S_n = (1/3) sum_{j<n} (8/9)^{H_{j+1}} (4/3)^j ,   H_{j+1} = h_0+...+h_j ;
+m_inf = -(61 + 64 S)/9   in Z_2 ,   S = lim S_n .
+```
+
+In `R`, the same series converges whenever `liminf H_{j+1}/j >
+log(4/3)/log(9/8) = 2.4424…` (geometric domination), and conversely its
+convergence forces the terms to vanish, i.e. `Delta_j -> +infinity` — the
+positive-drift face.  Neither implication reverses: a word with
+`Delta_j ~ log j` lies on the positive-drift face with `H_{j+1}/j` above
+the threshold at every `j`, yet its terms are of size `1/j` and the series
+diverges.  On a REALIZED divergent orbit convergence always holds, with sum
+`t_0(2^{E*} - 1)` (the (SER-B1) real reading via L683).  **So the event-clock
+completion pair is one explicit series in `(8/9)^H (4/3)^j`, and a `B=1` word's
+canonical seed is an explicit 2-adic function of its run-length stream.**  This
+is strictly sharper than the (SER-B1) form, which carries the series only
+through `Q_n`/`P_n`.
+
+**(MIN-FLOOR) Exact floor and ceiling for the minimum.**  With `j` the last
+jump index below `n` (which exists for every `n >= 1`: `v_2(xi_0) = 3` is
+not `2 (mod 3)` and its odd part is `1`, so `c_0 != 0` for every `h` —
+verified for `h <= 40`),
+
+```
+2^{K_j}  <=  m_n  <  2^{K_n} .
+```
+
+Three exact consequences: (i) one jump at index `n` forces every positive
+realizer of the word above `2^{K_n} = 2^{3H_n+2n+7}`; (ii) a realizable word's
+last jump index obeys `5J+7 <= K_J <= log2 X*`, so `J <= (log2 X* - 7)/5`;
+(iii) **the conversion to RATE's `n_min^+` is exact** — `log2 m_n` lies in
+`[K_{j(n)}, K_n)` — so a jump-index statement now buys the augmented-minimum
+bound at a stated rate, and only the jump-index bound itself is missing.
+
+**(SHIFT-ID) What `c_n` is in the corpus's vocabulary.**  `m_{n+1} = m_n +
+c_n 2^{K_n}` is the event-clock analogue of the filed DICT shift
+`n_min^+(j) = n_min(j) + t_j 2^{N_j}` (a different clock — event vs return
+block — so an analogue, not the same object), and (LIFT) is an exact closed
+formula for a shift of that species.  It is manifestly NON-LOCAL in the
+run/reset stream (it reads the whole carry `kappa_n`), which **confirms** the
+filed non-locality judgment ("`t_j` is not a function of any reset window of
+width <= 3 … a local/stepwise translation pose is dead") and LOCATES the
+non-locality exactly, in `kappa_n`.
+
+**(TRI) The exact 3-adic readout of the run length — and (F1′) made exact.**
+
+```
+v_3(8·xi_{n+1} - 1) = 2 h_n + 1   exactly, at jump and no-jump steps alike;
+xi_n = 8 (mod 9)  and  xi_{n+1} = 17 (mod 27)  invariantly.
+```
+
+Each event value carries the PREVIOUS run length in its 3-adic valuation and
+the NEXT one in its 2-adic valuation.  In odd coordinates
+`8·xi_{n+1} - 1 = 3^{2h_n+1} a_n` with `3 ∤ a_n`, so this is a one-line
+corollary of (E-B1) — its value is the reading it forces: **(TRI) is the exact
+event-clock form of (F1′), "the 3-adic side is spent, not available — it levies
+no demand."**  It upgrades (F1′) from a mod-9 scope note to an exact valuation
+law and says why the third completion buys nothing here: the entire 3-adic
+content of `xi_{n+1}` is `h_n`, already known.  Moreover **the jump does not
+move `xi` modulo any power of 3 up to `3^{L_n+2}`** (the correction is
+`9 P_n c_n = 3^{L_n+2} c_n`, `L_n = 2H_n+n`), so no mod-`3^k` refinement can
+distinguish a jump from a no-jump.
+
+**(BIJ) The jump-free step is a partial bijection whose two gates sit in
+DIFFERENT completions.**  On `Xi = {xi > 0 : xi = 8 (mod 9)}`: forward is
+defined iff `v_2(xi) = 2 (mod 3)` and the odd part is `5 (mod 8)`; backward
+iff `v_3(8 xi - 1)` is odd and `>= 3` and the predecessor lands in `Xi`.  Each
+is unique where defined, and they invert each other.  Measured over the 22,222
+states of `Xi` below 200,000: forward defined at 793 (`= 1/28`, matching the
+exact 2-adic prediction `(1/7)(1/4)`), the backward parity gate at 5,556
+(`= 1/4`), backward fully defined at 925 (`= 1/24`).  **Numerical observation,
+not a theorem:** the gates are uncorrelated — 33 states pass both against the
+independence prediction — `733525/22222 = 33.008...`, the product
+793·925 over 22222.  So a gate-counting pinch is
+not available; an instrument that COUPLES the 2-adic forward gate to the 3-adic
+backward gate is what the two-completion pinch would need at this clock.
+
+**(PER) Closed form for a periodic word's canonical seed.**  (SEED-T)'s series
+is geometric on a periodic word.  For `h_i = h`,
+
+```
+S_h   = 8^h / (3·9^h - 4·8^h) ,
+m_inf = (61·9^h - 60·8^h) / ( 3·(4·8^h - 3·9^h) ) ,
+```
+
+`= 23/5, 367/13, -4583/139, -51487/3299, -545303/46075` at `h = 1..5`.  The
+denominator's sign is the criticality sign — `4·8^h - 3·9^h > 0` exactly for
+`h <= 2`, the subcritical face `lambda_h < 1` — and the numerator is positive
+always, so `m_inf` is a positive NON-INTEGER rational for `h <= 2`, negative for
+`h >= 3`, and never a positive integer.  **This is Theorem B's conclusion on
+this face from a different instrument** — direct evaluation of the canonical
+seed rather than the cycle inequality `3^D < 2^N` — and it explains why the
+constant-`h` jump stream is exactly periodic (`h=1`: `(12,6,19,25)`; `h=2`:
+`(216,137,157)`): a rational 2-adic integer with odd denominator has an
+eventually periodic binary expansion, which by (DIGIT) IS the coefficient
+stream.  **Standing: corroboration and coordinates, NOT residual ground** —
+periodic words are already dead by Theorem B and `h <= 2` is the subcritical
+face that violates NT.
+
+### Depth census at the event clock
+
+Let `L(B)` be the maximum number of consecutive `B=1` reset events sustained by
+any depth-2 anchor below `2^B`, and let `Z(B)` be the maximum length of a
+TRAILING jump-free run over words with cylinder minimum below `2^B`.  By
+(MIN-FLOOR) — the last jump index `j` obeys `5j+7 <= K_j <= B`, and everything
+after it is jump-free —
+
+```
+floor((B-7)/5)  <=  L(B)  <=  floor((B-7)/5) + 1 + Z(B) .
+```
+
+**`Z(B)` is the quantity GAP A must bound**: GAP A on this face says exactly
+that no word has an INFINITE trailing jump-free run.
+
+```
+B          20  24  28  32  40  48  56  64  72  80   88   96
+L(B)        2   3   4   5   6   8  10  11  13  15   17   19
+floor       2   3   4   5   6   8   9  11  13  14   16   17
+Z(B)        0   0   1   1   1   2   2   2   2   3    4    4
+nodes       8  16  37  68 283 1190 4862 20017 82889 340968 1409686 5815370
+```
+
+**Over all `B=1` event words whose cylinder minimum is below `2^96` the longest
+trailing jump-free run is 4.**  Two independent computations: an exhaustive
+anchor scan (complete, no caps; 33,554,432 anchors at `B = 32`) and the
+cylinder DFS above; they agree at `B = 20, 24, 28, 32`.  The DFS's declared
+truncation — jumping children enumerated only for `h <= 40` and while
+`3h+2 <= (B-K)+20` — bound nothing at these bounds (`at_cap = 0` everywhere,
+largest `h` actually admitted 29).  (`at_cap` audits the `h`-cap; the
+jump-window's non-binding is evidenced by the uniform-window stability sweep
+`W = 25…40` agreeing with this row at every `B`, and the jump-free child is
+never windowed — windowing it truncates `Z` itself: at a uniform `W = 20` the
+census reads `Z(88) = 3`.)
+
+**Reading, stated so it is not over-read.**  `Z` is small but GROWING across
+the range (roughly `B/22`).  That is what a true GAP A with no uniform bound
+looks like; it is NOT evidence for a uniform bound, and C4 cylinder fullness
+means it closes nothing.  Its value is a measured target for the next
+instrument, and it rules out the lazy hope that trailing jump-free runs are
+bounded by a constant.
+
+Jump-stream profiles at depth 120, with the heuristic beside them: `all_h1`
+0 zeros (heuristic 3.75), `all_h2` 0 (0.469), `all_h3` 0 (0.059), `alt_12`
+1 (2.109), `alt_13` 3 (1.904), `alt_23` 0 (0.264), and the filed
+`{2,3}`-Champernowne creature 0 (0.288).  **The heuristic, labelled as such:**
+`c_n` is a residue in `[0, 2^{q_n})`, so `P(c_n = 0) ≈ 2^{-q_n} =
+2^{-(3h_n+2)}` — the chance of a free continuation is exactly `2^{-(bit cost of
+the event)}`.  Gain equals price exactly; that is the saturation signature at
+the minimum's clock, and the reason no counting argument gains here.
+
+### The event-clock zero-jump run law
+
+All statements below are tier 0 (author-recorded on this route).  Every one is
+verified by `evidence/event_weld_check.py` and
+`evidence/event_zero_run_transport.py`, both exact-integer with mutation teeth.
+The coordinate is the event-clock carrier state `xi_n := 9κ_n + 8 = t_n^min/2`,
+`xi_0 = 8`, `xi_n ≡ 8 (mod 9)`, and `(NJ-UNIQUE)`'s gate
+
+```
+c_n = 0   ⟺   v₂(xi_n) = 3h_n − 1  and  xi_n / 2^{v₂(xi_n)} ≡ 5 (mod 8).
+```
+
+**(W) The weld with the P5 shortcut coordinate.**  Ladder rung: candidate
+proof.  On the shared depth-two/gap-one face the P5 shortcut anchor IS the
+depth-two return anchor:
+
+```
+(W1)  x = X ≡ 11 (mod 16),   z = x + 1,   z + 4 = X + 5 = Y.
+```
+
+The two objects both called a mantissa are different; the exact conversion is
+
+```
+(W2)  3·((X+1)/4) − 1 = (3X−1)/4 = 2^{2r+2} u ,     3X − 1 = 2^{2r+4} u.
+```
+
+Consequently the mod-8 faces coincide but the mod-24 faces do not.  Under the
+formal parity identification `d ≡ r+2 (mod 2)`, all four P5 CRT cells
+(`47/48, 23/96, 37/48, 61/96`) carry exactly Theorem F's mod-8 shadow (`7` for
+even `r`, `5` for odd `r`); mod 24 the even cell agrees (`23 = 23`) and the odd
+cell does **not** (`13` for P5 against `5` here), because the P5 depth-three
+mantissa is `1 (mod 3)` while (W2)'s return mantissa is always `2 (mod 3)`.
+This is a scope fact, not a defect in either statement: only mod-8 convergence
+is claimed on either side.  The grammars part immediately outside the common
+face — P5 rejects fresh valuation `≥ 5`, the return grammar continues on it.
+
+**(W3/W4) One law, two clocks.**  The P5 unified run law at depth two reads
+`L_P5 = ⌊v₂(Y)/3⌋`; `(RUN2)` gives `v₂(Y) = 3L + 4` on a corner-confined
+chain, whence `L_P5 = L + 1`.  The shift is the counting convention: P5 counts
+the present block, `(RUN2)` counts the completed `r = 0` resets after the
+present anchor.
+
+**(E-Z1) The jump-free event edge, in carrier coordinates.**  Ladder rung:
+proved (elementary substitution).  With `q_h = 3h+2`, `p_h = 3^{2h+1}`,
+`d_h = 2^{3h−1}`, a jump-free step of event length `h` is
+
+```
+(E-Z1)   T_h(xi) = (p_h·xi + d_h) / 2^{q_h}.
+```
+
+*Proof.*  `xi = (9w+1)/8`, so `w = (8xi−1)/9`; substitute in the filed
+`2^{3h+2} w⁺ = 3^{2h+1} w + 3^{2h−1}` and use `9·3^{2h−1} = 3^{2h+1}`; the
+`3^{2h+1}` terms cancel. ∎  The deposit `d_h` is the event-clock image of the
+literal plus-lane `+1`.
+
+**(E-CONST-RUN) The exact constant-letter run law.**  Ladder rung: candidate
+proof; exhaustive to `xi < 9·10^5`, `h = 1..8`.  Put
+
+```
+D_h := 2^{q_h} − p_h  (odd, ≡ 5 mod 8),      W_h(xi) := D_h·xi − d_h.
+```
+
+Then `W_h(T_h xi) = (p_h/2^{q_h})·W_h(xi)` exactly, and the gate for this `h`
+is exactly `v₂(W_h(xi)) ≥ q_h`.  Hence
+
+```
+(E-CONST-RUN)   #{successive jump-free steps all of length h}
+                   =  ⌊ v₂(W_h(xi)) / (3h+2) ⌋ ,
+```
+
+with rational fixed point `xi_h* = d_h/D_h`.  At `h = 1` this is
+`⌊v₂(5xi − 4)/5⌋`.
+
+*Proof.*  The transport identity is `D_h(p_h xi + d_h)/2^{q_h} − d_h =
+(p_h/2^{q_h})(D_h xi − d_h)`, using `D_h − 2^{q_h} = −p_h`.  For the gate:
+`xi = 2^{3h−1}s` with `s ≡ 5 (mod 8)` gives `W_h = 2^{3h−1}(D_h s − 1)` and
+`D_h s ≡ 5·5 ≡ 1 (mod 8)`, so `v₂(W_h) ≥ q_h`; conversely `D_h` odd and
+`v₂(W_h) ≥ q_h > 3h−1` force `v₂(xi) = 3h−1`, then `5s ≡ 1 (mod 8)` gives
+`s ≡ 5 (mod 8)`.  `p_h` is odd, so each step drops `v₂(W_h)` by exactly `q_h`. ∎
+
+**(E-NOAFFINE) The full trailing run is not a single-affine escape time.**
+Ladder rung: failed approach with a proved obstruction.  The full jump-free map
+is piecewise — `(NJ-UNIQUE)` re-reads `h` from the current valuation — and the
+branches have distinct fixed points `xi_1* = 4/5`, `xi_2* = 32/13`.  If a
+nonconstant affine `W = a·xi + b` made both `T_1` and `T_2` multiplicative,
+matching coefficients forces `−b/a = d_h/D_h = xi_h*` for **both** `h`, a
+contradiction.  The obstruction is load-bearing rather than a comparison of
+unused branches: the legal state `xi = 287540` has jump-free letters `(1,1,2)`.
+What survives is the narrower statement — the single-fixed-point mechanism
+cannot supply the full law; no theorem here excludes a nonlinear or
+history-dependent description.
+
+**(E-STEER) An explicit family purchasing trailing runs of every length.**
+Ladder rung: candidate proof.  From the carrier root, a one-event prefix of odd
+length `J` has corrected odd part `29` (and `61` for even `J`) and terminal
+
+```
+(E-STEER1)   xi(J) = (87·9^J + 1)/8 ,       5·xi(J) − 4 = 27(145·9^{J−1} − 1)/8.
+```
+
+Since `145 ≡ 1 (mod 16)` and `ord(9 mod 2^k) = 2^{k−3}`, for every `r ≥ 1`
+there is a unique even `e (mod 2^{5r})` with `145·9^e ≡ 1 (mod 2^{5r+3})`;
+choosing the lift modulo `2^{5r+1}` that **fails** the next congruence makes
+the valuation exactly `5r+3`, so with `J_r := e+1` (odd)
+
+```
+(E-STEER2)   v₂(5·xi(J_r) − 4) = 5r  exactly,  hence exactly r subsequent
+             jump-free h = 1 events:  (c_0,…,c_r) = (≠0, 0,…,0).
+```
+
+The first values are `J_r = 55, 1239, 22743, 1235159, 8575191, 42129623`, at
+seed-bit price `K_r = 3J_r + 9 < 2^{5r+3}`.  The full carrier integers were
+materialised and walked through `r = 3` (terminal 72,098 bits); higher rows are
+certified by exact modular arithmetic.
+
+**(E-UNIV) Every finite event word is a zero-jump continuation after one
+event.**  Ladder rung: candidate proof.  For `H = (h_0,…,h_{s−1})` put
+`Q_H = Σ(3h_i+2)`.  The states spelling `H` form ONE class `xi ≡ ρ_H (mod
+2^{Q_H})`, with `ρ_H` even (`v₂(ρ_H) = 3h_0 − 1`).  Then `xi(J) ≡ ρ_H (mod
+2^{Q_H})` is equivalent to
+
+```
+(E-UNIV1)   9^J ≡ (8ρ_H − 1)·87^{−1}   (mod 2^{Q_H+3}) ,
+```
+
+whose right side is `≡ 9 (mod 16)`; the odd powers of `9` are exactly that
+coset of `⟨9⟩ = 1 + 8Z`, and `9` has order `2^{Q_H}`, so a unique odd
+`J (mod 2^{Q_H})` solves it.  Hence **every** finite `B = 1` event word is a
+consecutive jump-free continuation after a single steering event, at seed-bit
+cost `3J + 9 < 3·2^{Q_H} + 9`.
+
+Scope, stated so the fence is not over-read: the price is exponential in
+`Q_H`, so this kills uniform and `o(log B)` waiting horizons and **not** the
+`o(B)` reading.  It also quantifies over aperiodic-creature prefixes, so no
+periodic-core substitution is anywhere in it, and it asserts no infinite
+positive realizer.
+
+**(E-GATE) The backward gate is past-reading and seed-free.**  Ladder rung:
+candidate proof.  With `P_n = 3^{L_n}`, `L_n = 2H_n + n`, the corrected
+predecessor is `xĩ_n = xi_n + 3^{L_n+2} c_n`, and
+
+```
+(E-GATE1)   v₃(8·xi_{n+1} − 1) = 2h_n + 1     exactly, jump or no jump;
+(E-GATE2)   2^{3h_n−1}(8·xi_{n+1} − 1)/3^{2h_n+1} = xĩ_n ;
+(E-GATE3)   two reanchored states ≡ 8 (mod 9) fed the same suffix H agree
+            modulo 3^{2 + Σ_H (2h+1)}.
+```
+
+*Proof.*  The edge gives `8xi_{n+1} − 1 = 3^{2h_n+1} xĩ_n / 2^{3h_n−1}` and
+`v₃(xĩ_n) = 0` because `xi_n ≡ 8 (mod 9)` and the correction is divisible by
+`3^{L_n+2}`, `L_n + 2 ≥ 2`.  (E-GATE3) is induction on the same edge, using
+`L_i + 2 ≥ 2Σ_{j<i}h_j + i + 2`. ∎
+
+Consequence: the backward parity gate reads the previous word letter and lands
+on the corrected predecessor, so the jump is invisible below `3^{L_n+2}`; every
+fixed 3-adic precision is a function of a finite past suffix and forgets the
+seed.  This **proves**, rather than assumes, the `(BIJ)` non-correlation
+reading: there is no seed channel on the 3-adic side.  The measured
+`33`-vs-`33.008...` agreement remains calibration; no independence theorem is
+asserted.  (E-GATE3) is the event-clock form of the P5 lead's own automatically
+spent output constraint `u_{j+1} ≡ 2^{−(d_{j+1}+1)} (mod 3^{d_j})` — two
+instruments, one fact.
+
+**Sign, twin, ghost, creature, wall — as this section leaves them.**  The `+1`
+is `d_h`; it creates the fixed point `xi_h*` and the `−d_h` in `W_h`, and a
+sign mutation is red in the evidence.  The branch-failure site at an actual door
+exit remains the filed margin account `m_0 + S_N ≥ 2^{H_N}`.  The minus twin
+carries `p_h xi − d_h`, different fixed points, and its realized cycle; no
+run-law conclusion transports.  L34 has no integer cylinder, no `κ`, no event
+minimum, and exits before `xi` is defined.  (E-UNIV) quantifies over every
+finite word, so it prices the adaptive adversary's steering power pointwise and
+leaves L260/L261's infinite adaptive bulk open.  A whole positive realizer
+restricts to a positive event suffix, so a future suffix kill discharges the
+pullback direction without assuming reverse positivity; no converse is used.
+No equidistribution, aggregate occupation, fixed-modulus closure, or
+realized-odd-part size bound appears anywhere above.
+
+### Dead at the event clock — four legs out of the minimum carrier
+
+The event-cylinder jump carrier is an EXACT EQUIVALENT REFORMULATION of the
+`B = 1` nonrealizability target, not a reduction: four independent legs out of
+it were pushed and all four return to an already-walled object or to the
+problem itself.  Recorded so none is re-walked.
+
+**(D1) Forced-jump-from-large-`h` IS the pre-killed value-size cap.**  No jump
+at step `n` requires `v_2(t_n^min) = 3h_n`, hence `2^{3h_n} <= t_n^min`, hence
+
+```
+3 h_n  <=  log2 t_n^min  =  Delta_n + log2 t_0 + O(1) ,
+Delta_n = sum_{i<n} (alpha h_i - beta) .
+```
+
+That is literally `2^{v_2(t)} <= t`.  The saturation fence and W′'s corollary
+pre-kill exactly this species ("any leg reducing to `2^{v_2(m)} <= m` is
+`u_K >= 1` in disguise").  **Dead; it is the most tempting corollary of the
+carrier, so the reduction is written out here rather than left implicit.**
+
+**(D2) The two-completion pinch on the event-clock series returns the same cap.**
+`R_n := t_0 + S_n = 2^{Q_n} t_n / P_n` is an increasing positive rational with
+odd denominator `3^{L_n}`, `L_n = 2H_n+n`; its 2-adic valuation is exactly
+`Q_{n+1}-2` and on a divergent orbit it is bounded above by `t_0 2^{E*}`.  So
+`2^{Q_{n+1}-2} <= R_n 3^{L_n} <= t_0 2^{E*} 3^{L_n}`, which rearranges to
+`3h_n <= Delta_n + log2 t_0 + E*` — (D1) again, because `R_n 3^{L_n} =
+2^{Q_n} t_n` identically.  The pinch at this clock IS the cap.  *(Prose
+judgment.)*
+
+**(D3) No mod-`3^k` refinement can see a jump.**  `xi_n = 8 (mod 9)` is an
+identity (`xi = 9 kappa + 8`); `xi_{n+1} = 1/8 (mod 3^{2h_n+1})` is (TRI); the
+filed event-level 3-adic pin `a = 2^h (mod 3)` is satisfied identically by the
+carrier.  Decisively: **the jump correction is `9 P_n c_n = 3^{L_n+2} c_n`, so
+it does not move `xi` modulo any power of 3 up to `3^{L_n+2}`** — a
+mod-`3^k` test cannot distinguish a jump from a no-jump.  The size bound (TRI) suggests,
+`8·xi_{n+1} - 1 >= 3^{2h_n+1}`, is (D1) transported one step
+(`xi_{n+1} = lambda_{h_n} xi_n^corr` with `xi_n^corr >= 2^{3h_n-1}` gives it
+identically).  **Dead, with the mechanism** — and this is what (F1′)'s "the
+3-adic side is spent" looks like as a theorem on this face.
+
+**(D4) "No jump requires `v_2(xi_n) = 2 (mod 3)`" is corner confinement verbatim.**
+`v_2(xi_n) = v_2(t_n^min) - 1`, so the condition says `v_2(t_n^min) in 3Z_{>0}`
+with odd part `5 (mod 8)` — i.e. the minimum's own endpoint continues the corner
+chain one more event on the `B = 1` face.  Proving it fails infinitely often IS
+GAP A on this face.  No engine.  *(Prose judgment.)*
+
+**(D5) The single-affine fixed-point transport of the P5 run law to the full
+trailing zero-jump run.**  *Theorem-grade obstruction.*  The full jump-free map
+is piecewise; if a nonconstant affine `W = a·xi + b` made both `T_1` and `T_2`
+multiplicative, matching coefficients forces its zero to be `d_h/D_h` for both
+`h`, i.e. `4/5 = 32/13`.  The branches are genuinely both used: the legal state
+`xi = 287540` has jump-free letters `(1,1,2)`.  What is dead is the mechanism,
+not every conceivable description — no theorem here excludes a nonlinear or
+history-dependent escape-time formula, and the remaining full law is the
+event-cylinder stabilization problem in new notation.  **Never re-walk the
+single-fixed-point transport.**
+
+**(D6) The `Z(B)` upper-bound route, i.e. `(MIN-FLOOR)(iii)`'s conversion.**
+*Two-part: theorem plus prose judgment.*  Constant and `o(log B)` upper bounds
+on the trailing jump-free run are dead by theorem — `(E-STEER)` exhibits, for
+every `r`, an explicit one-event prefix whose trailing run is exactly `r` at
+seed price `K_r = 3J_r + 9 < 2^{5r+3}`, giving `Z(B) > (log₂B − 3)/5`.  The
+surviving `o(B)` form — the exact hypothesis the conversion needs — is
+**predicted false** by `(ENTROPY)`, whose first-moment law fits all twelve
+measured census points and yields `Z(B) ~ B/23.81`.  *Reopening condition:* a
+refutation of `(COVER-Q)`, or a word-uniform mechanism the first-moment model
+does not see.  **Do not spend an iteration on the `Z(B)` upper bound.**
+
+**(D7) Any tail whose letters are eventually all in `{1,2}`.**  *Theorem.*
+`(DESCENT)`: `D_h > 0` exactly for `h ∈ {1,2}`, and the least legal state at
+those letters exceeds `xi_h*`, so such a tail is a strictly decreasing sequence
+of positive integers.  *Reopening condition: none.*  Recorded because it is
+exhaustive on its face, not because it is strong: `h ≥ 3` is freely available,
+so this excludes almost nothing.
+
+**(D8) Any instrument whose reach is the constant-letter law.**
+*Theorem-grade cap.*  `(CONST-CAP)`: `run_h(xi) ≤ (log₂ xi)/5 + 1.1`
+uniformly.  An instrument built on `(E-CONST-RUN)` can never see a longer run,
+so it cannot reach the linear regime the census exhibits.  Note the cap IS the
+walled saturation inequality and is lawful only as an instrument price, never
+as a kill.
+
+### Corroboration notes (not new ground; recorded so the agreement is on file)
+
+- The P5 lead's two-observable synthesis — positivity couples the future
+  2-adic valuation to the conserved offset only through
+  `v₂(z+4) ≤ log₂(z+4)` — is, under the weld, this route's own
+  `(D1) = (D2) = §13` one-consequence wall: at the event clock both read
+  `3h_n ≤ Δ_n + log₂ t_0 + E_*`.  Found independently in two lanes, and
+  re-derived a third time from `(DESCENT)`'s drift ledger.  The completion-pair
+  pinch at this clock has exactly one output, the already-walled value-size cap.
+- `(E-GATE3)`'s seed-forgetting is the P5 lead's automatically spent output
+  constraint `u_{j+1} ≡ 2^{−(d_{j+1}+1)} (mod 3^{d_j})`.  Two instruments, one
+  fact: there is no seed channel on the 3-adic side, so `(BIJ)`'s measured gate
+  non-correlation is FORCED and is not evidence of anything further.
+- `(E-CONST-RUN)`'s `D_h` are exactly the denominators of `(PER)`'s
+  constant-`h` `m_∞` (`5, 13, −139, −3299, −46075`), and `(PER)`'s "positive
+  iff `h ≤ 2`" sign law is exactly the sign of `D_h`.
 
 ### EVENT-FLOOR — a logarithmic inter-event charge law
 
@@ -1827,8 +2501,13 @@ asserting that every conceivable bounded-reset proof is impossible.
   no exact `3x+1` carry, no identity `3X-1=2^(2r+4)u`, no return
   recurrence, and F has no instrument there.  The instrument exits at that
   arithmetic failure, before any statistics.
-* **Creature.**  The `C_8^infinity` creature is subcritical (depth-2
-  density `17/27<p*`).  Theorem D is a necessary statement for a divergent
+* **Creature.**  The `C_8^infinity` creature is subcritical (`3^17 < 2^27`,
+  exponent margin 3.93%; its odd-letter density `17/27` sits below
+  `1/log2 3 = 0.63093` by `0.0013` — while its depth-2 BLOCK density is
+  `8/9 > p*`, so Theorem D's necessary depth-2-density condition is passed,
+  not the source of the subcriticality; the two densities are different
+  coordinates and only the exponent inequality decides).  Theorem D is in
+  any case a necessary statement for a divergent
   realized value trajectory, so it makes no claim about the creature.  C,
   D, F and G consume exact orbit values and valuations, not word
   statistics.
@@ -1892,7 +2571,12 @@ every `G_j` free and is strictly weaker than stabilization.  COVER
 identifies the **joint** dodge.  It is the same coordinate fact GAP B's
 (T6)/(T8) reach independently — (T6) reads the `s_j` gap digit as the parity
 of `b_j`, E′ reads `t_j` on the odd-run half: same partition, different
-instruments, free corroboration rather than collision.
+instruments, free corroboration rather than collision.  (Verification
+caveat, read live: an independent verify pass refuted (T6) AT ITS LABELED
+STRENGTH — the transfer identity itself survived exact attack, but its label
+rode load-bearing tier-0 claims; the corroboration recorded here is about
+the partition structure, which survived, and is cited at that strength
+only.)
 
 **The load-bearing consequence.**  Because a survivor has a positive
 realizer, its canonical seed is that integer, so **the cylinder minimum
@@ -2446,6 +3130,121 @@ nothing.
 
 Do not change the door status or bar.
 
+**Proposal (event-cylinder carrier; staged for the parent's pen — proposal
+only, no closure claim; changes no door verdict, mints nothing, discharges
+no bar clause).**  The earlier in-thread handoff version calling the carrier
+a "carrier reduction" is SUPERSEDED and must not be adjudicated: verification
+found that characterisation unsupported (the target of the equivalence IS
+GAP A's corner obligation on the `B = 1` face, and four independent legs out
+of the carrier all return to an already-walled object — dead-route census
+entries (D1)–(D4) above).
+
+### Proposed addition to the door's banked ground
+
+> **`B = 1` event-cylinder jump carrier and its readout (tier 0 route
+> candidate, `gap_a_mod8_branch_criterion`).**  A finite `B = 1` event word
+> `(h_0,…,h_{n-1})` pins exactly one class modulo `2^{K_n}`,
+> `K_n = 7 + sum(3h_i+2)`; its least positive representative obeys the exact
+> pay-as-you-go lift `m_{n+1} = m_n + c_n 2^{K_n}` with
+> `c_n = P_n^{-1}(tau_{h_n} - kappa_n) mod 2^{3h_n+2}`, and stabilization is
+> equivalent to a positive event-suffix realizer.  This is an **exact
+> equivalent reformulation in explicit transducer coordinates — an operational
+> gain, not a tractability reduction**: its target is GAP A's corner obligation
+> on this face.  It is not fixed-modulus (the window is `3h_n+2`, and the carry
+> `kappa_n` is unbounded) and it is not a kill.  Three exact readouts come with
+> it: at most ONE run length is jump-free at each state, so the tail after the
+> last jump is deterministic; the minimum's binary expansion IS the coefficient
+> stream, so every infinite word has a canonical 2-adic seed
+> `m_inf = -(61+64S)/9` with `S = (1/3) sum (8/9)^{H_{j+1}}(4/3)^j`, and a
+> realizer exists iff that expansion terminates; and `2^{K_j} <= m_n < 2^{K_n}`
+> for `j` the last jump index, which converts any jump-index bound into RATE's
+> `n_min^+` bound at a stated rate.  **The open `B = 1` obligation is exactly
+> infinitely many nonzero lift coefficients on every residual stream.**
+
+### Proposed note beside bar clause 1's bar-reading clarification
+
+> **Independent corroboration of the 135.1 bar-reading (tier 0,
+> `gap_a_mod8_branch_criterion`).**  The event-clock cylinder minimum reaches
+> the same conclusion as (FORCE)/LET by a different instrument: at each event
+> state at most one run length admits a zero lift coefficient, so on the
+> eventually-exact branch the whole tail `(h_n)` is a deterministic function of
+> the state at the last jump.  Two instruments, one conclusion — the clause-1
+> quantifier is a quantifier over positive integers on the `B = 1` face too.
+
+### Proposed note beside the banked (F1′)/third-completion scope entry
+
+> **(F1′) is now exact at the event clock (tier 0,
+> `gap_a_mod8_branch_criterion`).**  With `xi_n := 9 kappa_n + 8`,
+> `v_3(8 xi_{n+1} - 1) = 2 h_n + 1` exactly, and the jump correction is
+> `3^{L_n+2} c_n`, so no mod-`3^k` test can distinguish a jump from a no-jump.
+> The 3-adic side's entire content at step `n+1` is `h_n`, already known: "the
+> 3-adic side is spent" now has a theorem behind it on this face, not a
+> judgment.
+
+### What this seat asks the parent to decide
+
+1. Whether the banked-ground entry above is brick-grade for the door page (the
+   `REVIEW_HANDOFF.md` wording must not be used — see the note above the fold).
+2. Whether the bar-reading corroboration is worth a line beside clause 1, or
+   belongs only on the route page.
+3. Nothing else. **The door verdict, the two gaps, and the bar are unchanged.**
+
+**Proposal (retire the `Z(B)` upper-bound target; promote (COVER-Q)) —
+staged for the parent's pen, proposal only.**
+
+### Proposal — retire the `Z(B)` upper-bound target; promote `(COVER-Q)`
+
+**What the program currently carries.**  GAP A's route on the `B = 1` event
+face reduces (as an exact equivalent reformulation, not a reduction) to
+"`c_n ≠ 0` infinitely often".  The docket's most tempting next instrument has
+been a word-uniform upper bound on `Z(B)`, the maximal trailing jump-free run
+over words whose cylinder minimum is below `2^B`, because `(MIN-FLOOR)(iii)`
+converts any `o(B)` such bound into a quantitative cylinder-minimum rate.
+
+**What GAP A's lane established this iteration.**
+
+1. *By theorem (tier 0, candidate rung, exact-arithmetic evidence with teeth).*
+   For every `r` there is an explicit one-event steering prefix `(J_r)` whose
+   trailing jump-free run is exactly `r`, at seed price `K_r = 3J_r + 9 <
+   2^{5r+3}`; `J_r = 55, 1239, 22743, 1235159, …`.  Hence `Z(B)` is unbounded
+   and `Z(B) ≠ o(log B)`.  The constant and `o(log B)` forms of the target are
+   dead.
+2. *By model plus census (heuristic + computational evidence, explicitly not a
+   proof).*  A first-moment law built from the exact word count
+   (`log₂(1/θ) = 0.2556` bits of word-choice per bit of cylinder cost, `θ` the
+   root of `x⁵+x³=1`) and the exact per-step jump-free weight `1/28` predicts
+   `Z(B) ~ B/23.81`, and matches the measured census **to within 1 at all twelve** points
+   `B = 20…96`, superseding the eyeballed `B/22`.  The surviving `o(B)` form of
+   the target is therefore predicted FALSE.
+
+**The proposal.**  Retire the `Z(B)` upper bound from the program's ranked
+instruments, and record `(D6)` in the door's brick list with its reopening
+condition.  In its place, promote:
+
+> **(COVER-Q).**  For every `M` and every legal residue `ρ (mod 2^M)`
+> (legal = in the terminal-state image at any cost), does
+> some `B = 1` event word of cylinder cost `O(M)` have terminal carrier state
+> `xi_n ≡ ρ (mod 2^M)`?
+
+`(COVER-Q)` is worth the program's attention for four reasons.  It is
+**finite** — no divergence quantifier, no orbit, no completion pinch, so none
+of the bar's fences bite and none of the walls apply.  It is **decisive**: a
+proof converts item 2 above from prediction to theorem and closes the whole
+`(MIN-FLOOR)(iii)` route; a refutation reopens it with a named arithmetic
+obstruction, which would itself be new structure.  It is **measured**: the
+terminal-state map covers residues mod `2^M` exactly as a random map does
+(worst deviation `0.008` from `1 − exp(−n/2^M)` across `M = 8..14`,
+`Q = 30..60`), so no obstruction is visible.  And it is **cheap relative to the
+docket**: it asks about the carrier's own finite map, which the program already
+has in exact arithmetic.
+
+**Honest limits of this proposal.**  Nothing here discharges any clause of THE
+BAR, and nothing here is partial credit at the door.  Item 2 is a heuristic;
+it prices an instrument, never an orbit, and must never be consumed as an input
+to a kill.  If the program's judgment is that a predicted-false target still
+deserves a proof attempt, this proposal should be declined — it is a
+prioritisation call, and the pen is the parent's.
+
 ## Evidence and reproduction
 
 Run from the worktree root after filing:
@@ -2507,6 +3306,39 @@ gap_a_mod8_branch_criterion/evidence/resolve_event_system.py \
 gap_a_mod8_branch_criterion/evidence/out/resolve_event_system.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/independent_checks.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_cylinder_minimum.py \
+  --output-dir math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/event_cylinder_minimum
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_clock_readout.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/jump_stream_profile.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/periodic_seed_closed_form.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/b1_depth_census.py 24
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/b1_cylinder_depth.py 20 24 28 32 40 48
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/b1_census_uniform_window.py 88 40   # sweep W=20,25,30,35,40 to
+                                                # reproduce the window study
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_weld_check.py \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/event_weld_check.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_zero_run_transport.py \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/event_zero_run_transport.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_raw_grounding.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_clock_independent_audit.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/frontier_entropy.py     # measurement appendix, no teeth
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/covering_probe.py       # measurement appendix, no teeth
 ```
 
 Both drivers are deterministic, standard-library-only, exact-arithmetic, and
@@ -2711,6 +3543,11 @@ The next posed problem is chain item 4, in priority order:
    compactness — F3's collapse of letter adaptivity at `B = 1` is visible in
    one line (the word is a function of the state's three lowest odd-part
    bits, so the adversary's only freedom is the seed).
+   The `Z(B)`-to-`n_min^+` conversion route ((MIN-FLOOR)(iii)) is priced on
+   the record: constant and `o(log B)` trailing-run bounds are dead by
+   theorem, the surviving `o(B)` form is predicted false, and the live
+   finite substitute is (COVER-Q) — see the trailing-run frontier section
+   and dead-route entry (D6) below.
 2. The `Phi_j -> infinity` form (Theorem E's weld): an exact lower bound on
    `Phi_j` or `Z_j` from bounded resets plus NT would reopen the
    bounded-reset subclass (reopening condition 2).  E′ sharpens what a
@@ -2735,6 +3572,214 @@ The next posed problem is chain item 4, in priority order:
    (fenced by OCC-FLOOR + OCC-DICHOTOMY — a cap summing below the universal
    floor is the corner obligation restated, and WINDOW-FLOOR's exponential
    cap already reaches its entire band `c < 200/199`).
+   Additions at the event clock: no
+   forced-jump leg that reads the run length off the value's size (D1/D2); no
+   mod-`3^k` or third-completion refinement at the event clock (D3, now with a
+   proof rather than a scope note); no gate-counting argument on the jump-free
+   step's admissibility — its forward gate is 2-adic and its backward gate is
+   3-adic and the two are numerically uncorrelated ((BIJ)), so counting them
+   cannot pinch; and no partial-credit claim from the constant-`h` or eventually
+   periodic families ((PER)) — they are Theorem B's already, and `h <= 2` is the
+   subcritical face that violates NT.
+
+   **What the census does NOT close.**  The live obligation is unchanged and now
+   stated on an exact object: prove `c_n != 0` infinitely often for every adaptive
+   aperiodic NT/convergent-ledger stream in the surviving band — equivalently, by
+   (MIN-FLOOR)(iii), bound the last-jump index; equivalently, by (DIGIT), show the
+   canonical 2-adic seed `m_inf = -(61 + 64 S)/9` is never a positive integer on
+   that class.
+
+   ### Do-not-spend list additions (chain item 4)
+
+   - **The `Z(B)` upper bound / `(MIN-FLOOR)(iii)` conversion** — see (D6).
+     Superseded target: `(COVER-Q)`, the finite covering question, which closes
+     the same route by proof if it falls.
+   - **Any single-coordinate conjugacy for the piecewise jump-free escape time**
+     — see (D5).
+
+### The trailing-run frontier: what `Z(B)` is, and why its upper bound is not the next instrument
+
+`Z(B)` is the maximal TRAILING jump-free run over `B = 1` event words whose
+cylinder minimum is below `2^B`.  GAP A on this face is exactly the statement
+that no word has an INFINITE trailing jump-free run.  `(MIN-FLOOR)(iii)`
+converts a word-uniform `Z(B) = o(B)` upper bound into a quantitative
+cylinder-minimum rate, which is why that upper bound has stood as the route's
+most tempting next target.  This section prices it.  All statements tier 0; evidence:
+`evidence/event_clock_independent_audit.py` (the laws, with raw-orbit
+mutation teeth), `evidence/b1_census_uniform_window.py` (the uniform-window
+census and stability sweep), and the two measurement appendices
+`evidence/frontier_entropy.py` and `evidence/covering_probe.py` (model and
+probe measurements, labelled — no mutation teeth; they ground no law).
+
+**(RENORM) The jump-free dynamics, renormalised.**  Ladder rung: proved.
+Write a legal state as `xi_n = 2^{3h_n−1} b_n`, `b_n` odd, `b_n ≡ 5 (mod 8)` —
+which is `(NJ-UNIQUE)`'s gate.  Then (E-Z1) collapses to `xi_{n+1} =
+(3^{2h_n+1} b_n + 1)/8`, so an entire jump-free tail is the single recursion
+
+```
+(RENORM)   3^{2h_n+1} b_n + 1 = 2^{3h_{n+1}+2} b_{n+1} ,   b_n odd ≡ 5 (mod 8).
+```
+
+*Proof.*  Substitute `xi = 2^{3h−1}b` in (E-Z1) and cancel `2^{3h−1}`; the next
+gate is `xi_{n+1} = 2^{3h_{n+1}−1}b_{n+1}`.  Integrality: `3^{2h+1} ≡ 3` and
+`b ≡ 5 (mod 8)`. ∎  A free corollary: `b_{n+1} ≡ (−1)^{h_{n+1}} (mod 3)`.
+
+Writing `A_n = 2h_n+1` and `B_n = 3h_n+2 = (3A_n+1)/2`, `(RENORM)` reads
+`3^{A_n} b_n + 1 = 2^{B_{n+1}} b_{n+1}` — the classical parity-vector shape
+(Terras/Everett; the Bernstein–Lagarias 2-adic conjugacy), already named
+in-corpus.  **No novelty is claimed for the shape.**  What the identification
+buys is a scope verdict: the residual object is a `3x+1`-shaped recursion with
+a letter coupling, so the carrier is an exact equivalent reformulation and not
+a tractable target in disguise.  This is the sharpest corroboration on record
+of that label.
+
+**(DESCENT) Letters `1` and `2` strictly descend.**  Ladder rung: proved.
+`xi_{n+1} − xi_n = −W_h(xi_n)/2^{q_h}`, so the step strictly decreases `xi`
+iff `D_h·xi_n > d_h`.  `D_h > 0` exactly for `h ∈ {1,2}` (`D_1 = 5`,
+`D_2 = 13`; `D_h < 0` for every `h ≥ 3`), and every positive integer state exceeds `xi_1* = 4/5`, while every
+state passing the `h = 2` gate is `>= 5·2^5 = 160 > xi_2* = 32/13` (the
+least states in `Xi` at those letters are `116` and `1952`).  Hence
+
+> every jump-free tail whose letters are eventually all in `{1,2}` is FINITE —
+> it would be a strictly decreasing sequence of positive integers.  An
+> infinite jump-free tail uses `h ≥ 3` infinitely often.
+
+The quantitative ledger, with `xi ≥ 5·2^{3h−1}`, is
+
+```
+log₂(xi_{n+1}/xi_n)  ≤  λ_h = (2 log₂3 − 3)·h − (2 − log₂3) + O(2^{−3h}) ,
+λ_1 = −0.2345 , λ_2 = −0.0740 , λ_3 = +0.0949 , λ_4 = +0.2647 , …
+```
+
+so an infinite tail forces mean letter `≥ (2−log₂3)/(2log₂3−3) = 2.442475`:
+the per-step corrections `log2(1 + d_h/(p_h xi_n))` vanish because
+`xi_n -> infinity` on any infinite jump-free tail — a bounded tail would
+revisit a state (the tail is deterministic by (NJ-UNIQUE)) and hand a
+positive-integer realizer to a periodic event word, dead by Theorem B.  From
+the display alone, without that step, the floor is
+`(2−log₂3−0.0107)/(2log₂3−3) = 2.3798`.
+Scope: the `D_h` sign law is the same arithmetic as `(PER)`'s
+"constant-`h` `m_∞` is positive iff `h ≤ 2`", and the drift constants are `(D1)`'s `α, β`.
+What `(DESCENT)` adds is the strict-integer form — an unconditional,
+`ε`-free exclusion by infinite descent rather than by comparing a valuation to
+a size, so it is NOT the walled `2^{v₂(m)} ≤ m` species.  It is also not a
+kill: `h ≥ 3` is freely available.  Ground gained, no bar clause discharged.
+
+**(CONST-CAP) The constant-letter law can only ever see logarithmic runs.**
+Ladder rung: proved, with its instrument named.  From `(E-CONST-RUN)` and
+`2^{v₂(W_h)} ≤ |W_h|`,
+
+```
+(CONST-CAP)   run_h(xi) ≤ log₂|D_h·xi − d_h| / (3h+2) ≤ (log₂ xi)/5 + 1.1 ,
+```
+
+uniformly over `h`.  **Fence note.**  This IS the walled saturation
+inequality; it is lawful here because it prices an instrument — how far
+`(E-CONST-RUN)` can possibly reach — and never an orbit.  It may not be
+promoted into a GAP A kill.
+
+**(COUNT) The word count.**  Ladder rung: proved.  The number `a(Q)` of
+`B = 1` event words of cylinder cost `Q` satisfies
+`a(Q) = Σ_{h≥1} a(Q − 3h − 2)`, so its growth rate is `1/θ` with `θ` the root
+of `x⁵ + x³ = 1`: `θ = 0.837619775`, and
+
+```
+(COUNT)   log₂(1/θ) = 0.255633  bits of word-choice per bit of cylinder cost.
+```
+
+The cylinder census confirms it directly: the node count grows by exactly
+this rate per bit of `B` — `(nodes(96)/nodes(88))^{1/8} = 1.1938` against
+`1/theta = 1.19386`.
+
+**The census.**  Computational evidence; declared truncation `h ≤ 40` and
+relative window `K ≤ B + W` with **`W = 40`**, pruning on `m ≥ 2^B`:
+
+```
+B       20  24  28  32  40  48   56    64     72     80     88      96
+Z(B)     0   0   1   1   1   2    2     2      2      3      4       4
+nodes    8  16  37  68 283 1190 4862 20017  82889 340968 1409686 5815370
+```
+
+Reproduced by two independent implementations at every point.
+
+**The window declaration is load-bearing and must be shipped with the row.**  A
+trailing jump-free step costs `q = 3h+2` bits of `K` and adds NOTHING to `m`,
+so a relative window truncates exactly the quantity `Z(B)` measures.  At
+`W = 20` the census returns `Z(88) = 3`; at `W ≥ 25` it returns `4`.  The
+stability sweep is the evidence that `W = 40` does not bind:
+
+```
+ B    W=20  W=25  W=30  W=35  W=40
+ 72     2     2     2     2     2
+ 80     3     3     3     3     3
+ 88     3     4     4     4     4
+ 96     4     4     4     4     4
+```
+
+A census reported at a binding window is a lower bound on `Z(B)`, not a
+measurement.
+
+**(ENTROPY) The first-moment law.**  Ladder rung: heuristic model +
+computational evidence.  **Not a proof, and not consumable as a GAP A input.**
+For a word `P·T` with `|T| = N`, the trailing `N` jump coefficients vanish iff
+each `c_j = 0`, and `c_j` is one residue mod `2^{q_j}`; weighting each by
+`2^{−q_j}` and counting prefixes exactly,
+
+```
+E(B,N) = Σ_T (Π_{h∈T} 2^{−(3h+2)}) · #{P : 7 + cost(P) + cost(T) ≤ B} ,
+Σ_T Π 2^{−q} = (1/28)^N ,
+```
+
+and the largest `N` with `E(B,N) ≥ 1` matches the measured `Z(B)` to within 1
+at **every one of the twelve census points**, with `E(B,N+1) ∈ [0.04, 0.75]`
+throughout.  The closed asymptotic form is
+
+```
+(ENTROPY)   Z(B)  ~  B / 23.81 .
+```
+
+Two independent derivations of the same linear law: the first-moment count and
+the census.  The eyeballed `B/22` is superseded by a derived slope.
+
+**Frontier verdict.**  Ladder rung: prose judgment, backed by a theorem, a
+model and a census.
+
+- Constant and `o(log B)` upper bounds on `Z(B)`: DEAD by theorem
+  (`(E-STEER)`: `Z(K_r) ≥ r > (log₂K_r − 3)/5`).
+- The surviving `o(B)` upper bound — the exact hypothesis `(MIN-FLOOR)(iii)`
+  needs: PREDICTED FALSE.  `(ENTROPY)` says `Z(B) = Θ(B)`.
+- **Recommendation: the `Z(B)` upper-bound target leaves the route's priority
+  list.**  Reopening condition: a refutation of `(COVER-Q)` below, or any
+  word-uniform mechanism the first-moment model does not see.
+
+**(COVER-Q) The one finite question that would settle it.**  Open; posed
+exactly.
+
+> For every `M` and every legal residue `ρ (mod 2^M)` (legal = in the
+> terminal-state image at any cost; measured coverage is full at `M <= 10`),
+> does some `B = 1` event word of cylinder cost `O(M)` have terminal carrier
+> state `xi_n ≡ ρ (mod 2^M)`?
+
+With `(COVER-Q)`, `(E-UNIV)`'s exponential steering price is replaced by a
+linear one — steer into `ρ_H` at prefix cost `O(Q_H)`, then run `H = (1^N)` —
+giving `Z(B) = Ω(B)` as a THEOREM and closing the `(MIN-FLOOR)(iii)` route by
+proof rather than by model.  Direct evidence: the terminal states of all words
+of cost `≤ Q` cover residues mod `2^M` exactly as a random map would,
+
+```
+ Q  #words  M=8            M=10           M=12           M=14
+ 30    135  107/256 .418   126/1024 .123  131/4096 .032  133/16384 .008
+ 40    798  244/256 .953   548/1024 .535  715/4096 .175  767/16384 .047
+ 50  4,665  256/256 1.000 1015/1024 .991 2798/4096 .683 4012/16384 .245
+ 60 27,483  256/256 1.000 1024/1024 1.00 4091/4096 .999 13252/16384 .809
+```
+
+with worst deviation `0.008` from `1 − exp(−n/2^M)` over the whole grid, and
+measured `Q_99 = 44, 50, 60` at `M = 8, 10, 12` against `M/0.2556 = 31, 39, 47`
+plus the coupon-collector factor.  **No arithmetic obstruction to covering is
+visible.**  `(COVER-Q)` carries no divergence quantifier, no orbit and no
+completion pinch — it is a finite covering question about the carrier's own
+map, and it is the route's recommended next target.
 
 A theorem for one automatic or substitutive code is useful subclass ground
 only; it cannot be promoted to the adaptive quantifier.  Words with

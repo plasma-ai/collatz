@@ -107,3 +107,32 @@ regenerable dumps, not small curated carded reports.
 `fractal node activity` records no model attribution for detached steps
 (empty metadata) — ATTACK-seat model identity is unrecorded by the
 sanctioned source.
+
+## Pool8 verdicts (six lots, all refuted-as-stated; cores survive)
+
+- **gap_b T6 (parity-window transfer): refuted AT LABELED STRENGTH only** —
+  the transfer identity itself survived exact attacks; the label rode
+  load-bearing tier-0 DICT/N1 + endpoint-transport claims.  Cite nothing
+  of T6 above this verdict; the COVER cross-lane note on our route page
+  carries the caveat (partition structure survived — cited at that
+  strength only).
+- **gap_b T1+T3 capital package**: T1's ledger identities survive; T3's
+  successor-capital assertion refuted ("uniform child parity does not
+  make the full next capital uniform").
+- Lots 1–4 (L583 whole-page cycle, L565 split cycle, graved-leg findings,
+  extended census): refuted-as-stated; L565 stays inform-only tier 0
+  (unchanged for this lane).
+
+## The steady-drift sibling lead (consumption terms)
+
+`leads/steady_drift_return_residual` is the parent's mainline filing —
+in-area tier 0; its laws inform and template, our filings derive fresh in
+our own coordinates (the zero-run transport section).  Its Φ-equivalence
+rides L647's tier-0 hypotheses BANK — never quote it above that standing.
+Its prior-art debt (Bernstein–Lagarias, Terras/Everett, Wirsching) binds:
+no novelty language in anything touching the transported laws; novelty
+statements are against the corpus only.  Confinement_digit_ledger THEOREM
+D ("unit-gap words of depths >= 2") does NOT cover our corner face — the
+corner carries depth-1 blocks, and THEOREM D's own battery exhibits the
+scope boundary at unit depth; Theorem E's weld keeps consuming L647 at
+its live ledger tier instead (checked at filing; no edit was lawful).
