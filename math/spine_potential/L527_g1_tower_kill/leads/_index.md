@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-01T02:01:35Z
+updated: 2026-08-01T05:54:05Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -191,28 +191,36 @@ floor(log2 Lambda_t)-t-L, the seed obeys the unconditional bound R_(t+L) >=
 -delta-3 (unconditional digit forcing; the witness 0^t 1^L attains
 beta = -delta-1, so the -3 constant is not witnessed sharp); if deltahat >= 1
 the bound forces nothing; and the lacunary product-formula gap at the zero
-pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (the
-ruling): the height-lock lane and the sparse-zeros irrationality lane are
-one lane, so the digit-forcing branch cannot be closed by any argument whose
-only non-congruence input is archimedean -- on w* the deficit equals THEOREM
-T's published T5 lock margins bit for bit and grows like
+pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (repaired
+two-channel form; the one-scalar ruling refuted-as-stated by the first
+independent cycle): delta and deltahat separate unboundedly with opposite
+signs on N1(4)'s own domain (exhibit 0^{t-8} 1^7 0 | 11 | 0: delta = 1,
+deltahat = 9-t), so channel transfer needs an explicit delta-minus-deltahat
+bound; on w* and every schedule with delta - deltahat = O(1) the height-lock
+and sparse-zeros lanes DO close together -- on w* the exact deficit equals
+THEOREM T's published T5 lock margins bit for bit and deltahat grows like
 (4 log2 3 - 5) L_i = (1.33985...) L_i. THEOREM
 N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
 congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
 affine function of a_i -- no unknown on the right-hand side, index exactly
 2^(g_i+d_(i+1)), and the schedule determines nu(w) to precision
 sum(g_j+d_(j+1)), so there is no residual seed supply to price against the
-per-window demand. THEOREM R2 (Candidate proof, own chain): the
-super-critical wedge of H1 AND DIV* is dead ground -- the endpoint family
+per-window demand. THEOREM R2 (Candidate proof, own chain; scope repaired
+after the first independent cycle): the endpoint family
 w** (anchors L_i = ceil(5 t_i/8), single-zero gaps) is strong-H1 with a
 LINEAR threshold K(V), DIV*, E-law-compliant, aperiodic, and provably
 unrealized with beta(N) > (N-1)/43 - 1 (envelope + run law; certificate
 3^104 < 2^165); in the dead wide-gap corridor's (R, beta) coordinates the
-whole wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 dies by the
-same deficit functional (the corridor kill IS N1's kill in earlier
-notation, and w** is its beta = 0 edge, R = 13/8 < 5/3, outside the
-corridor's reach). Partition ruling: the archimedean channel kills exactly
-the super-critical part of the class and is empty on the rest; N1(2) is
+wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 has its kill
+PROVED on two cells -- the corridor's R > 5/3 slice (deltahat channel) and
+the endpoint edge (exact-delta channel) -- and CONJECTURED on the interior
+pending the pd inventory + a delta-minus-deltahat control (w** is the
+beta = 0 edge, R = 13/8 < 5/3, outside the
+corridor's reach). Partition ruling (repaired): the exact-delta channel
+kills exactly the super-critical part of the class and supplies only a
+bounded floor on the rest (never "empty" -- N1(3)'s vacuity is
+deltahat-scoped); the wedge-wide kill is proved on two cells and otherwise
+conjectured pending the interior pd inventory; N1(2) is
 NOT a bound the class never meets; the digit-forcing branch stays open on
 exactly the sub-critical region, w* deep inside it. w_R calibration:
 deficit <= 0 through block 9, positive increasing from block 10
