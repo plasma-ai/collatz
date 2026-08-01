@@ -2657,3 +2657,77 @@ survey_archive/130_4/.
 | 130.4 experiment: pure_form census (P2) | census law EXACT at all 12 scales (κ ∈ {14,18,22,26} × A ∈ {5,7,9}: hits = 2^{A−2}, zero violations); rigidity: 0 violations on all no-wrap close pairs after the check was made hypothesis-faithful (first run flagged 2 false violations at κ = 14 by omitting the route's no-wrap hypothesis — the 19 wrapped pairs there BREAK rigidity, corroborating the forbidden-annulus caveat empirically); min pure-form spacing 1 at every scale (localization is free, as the route's shelf context records); shape certificates exact (3^10 > 2^9; 3^50 < 2^321; 3^5 > 2^7) | survived-probe (supports angle 3's incidence picture; proves nothing) | n/a | | | certificates inlined here; artifacts tmp/experiment/ |
 | 130.4 bookkeeping: cut rows | twin-route posed sub-problems (pair-rigidity prover pass + mint; BW-1/2/3 fixed-m mint; ε-even-i.o. pose) — parent's spawn material, fence 3; R → 1/L614 successor wall — front's, L614 re-check pending; new TIF-lane leads consuming L600–L603 — reach-shadow fence; Evertse–Schlickewei quantitative-subspace crack — carried, queue candidate; records/EVT, S3 sturmian, znumber (docket-#8 s4), one-variable Mahler — standing cuts | dead-at-plan per plan record | n/a | per stated conditions | | plan record |
 | 130.4 bookkeeping: queue CLEARED | rows 6/7 surveyed and closed this iteration; SV 2007 + BV IJNT 2011 pulls executed (one decided review-level, one walled with the archimedean sibling transcribed) — the 20.14 retrieval queue is EMPTY; queue candidates for future surveys: the Evertse–Schlickewei crack (verify before use), the ILL scan pair (SV 2007 exponent / BV IJNT 2011 floor), AMV D2/D3 debts (recorded on qdifference_window_correction) | n/a | n/a | | | next PLAN's frontier input |
+
+## Reconciliation (130.5 PREPARE — the parent 134.2 wave + root 138.2 absorbed; the reach ruling landed)
+
+Merge `5ba6aefd` (PRE_MERGE `931025ff`): the parent's 134.2 iteration,
+its 134.3 PREPARE census, and the root's 138.2 via the parent. Tree
+clean, no conflicts, no children, no MERGE_HEAD. Order-of-acts honored
+(no `state.md` — the known 130.1 canon friction; index + orientation
+log head substituted). `math/lemmas.md` UNCHANGED — no tier moves
+(L600–L605, L614 all still 0, verified this seat). Additive marks only;
+grading stays REVIEW's:
+
+- **THE REACH RULING LANDED (the load-bearing delta).** Docket #10
+  graded ACCEPTED ×5 at parent 134.2, steward retired; the repair queue
+  heads the parent's 134.3 REVIEW (L603CARD first — the steward's
+  2-adic replacement proof adopted onto the card; then
+  FREEZONE/CARRYSTRIP/WELDLOT per verdicts); docket #12 (STAGED)
+  carries the post-repair re-verify. Marks: (1) the
+  CONDITIONAL-PENDING-RULING clause on dimension_method_split_height
+  (20.13) and dimension_method_capped (130.4) FIRES on the refuted
+  branch — L602CARD accepted refuted-as-stated, so the placeholder
+  loses its only multi-point consumer; CANCEL-AT-CAP stands. (2) The
+  TIF-shadow rows (130.3 automatic_witness_mahler_cast,
+  no_automatic_representation_kill, padic_ab_trail_confirmed; older
+  rows by reference) get the ruling-landed mark — grades stand, the
+  consumption-risk fence rides until repaired bytes + the #12
+  re-verify. (3) naive_boundary_confirmed (130.4): corpus filing stays
+  PENDING-REPAIRS; after L603CARD's repair lands, the archived
+  derivation becomes fileable (filing-debt watch, not a survey
+  question).
+- **The L601 materiality package filed whole (parent 134.2).** Two
+  leads on L601's estate (pdfree_vacuity_stratum, convention_inertness)
+  + kernel modules PdFreeStratum.lean / VacuityHarmless.lean (standard
+  trio, zero sorry): N1–N5 are new citable kernel ground for leads,
+  with the named fences — the N3 anchor_supply_bound ceiling is walled
+  ground on break_ledger_rate (NO floor, NO saturation demand), and
+  N1/N2's enemy-class content is strictly weaker than
+  tifStar_iff_canonical (gate repair, not advance). L601's tier-2
+  unblock awaits only the fresh non-author re-audit. Recorded mint
+  trigger: the first chain citing the Cantor injection or
+  anchor_supply_bound as a standalone premise mints the L601 pair as
+  one row (no unspent ids at the parent — L608/L609 granted to afs;
+  fresh block requested 27A21F2C).
+- **Two-shell residual grade route filed on L527's shelf** (parent
+  custody, ADOPT-GATED): Φ_j → ∞ ⟺ ν(w) not a nonnegative integer on
+  L647's corner bank; binders differ (H1 vs corner/H2_V) — "one lane,
+  two kills" NOT warranted; reopening bar = explicit two-domain or
+  union-domain theorem. Oriented state, never re-propose; a
+  union-domain-theorem hunt is a NEW lead naming that bar.
+- **Root repairs on digit_forcing_alignment_bridge** (instrument
+  corrections, no grade movement on any row here): −3 forcing constant
+  NOT witnessed sharp (witness attains β = −δ−1); deficit growth
+  (4log₂3 − 5)L_i = 1.33985…L_i, not (4/3)L_i; "H1 witness ⟹ divergent
+  orbit" conditional only, never a free premise; deficit_trend.py's
+  64-bit floor constant wrong from k = 790, replaced certified-exact.
+  Leads reading that instrument read the corrected page.
+- **Consumption: none new.** The parent's 134.3 PREPARE census HELD the
+  scout merge (order-of-acts; scout mid-130.4) — the 130.3 twin routes
+  and all 130.4 filings remain unconsumed; the frontier still names
+  pair_rigidity_saturation as route input for the staged
+  saturation_lemma leaf and backward_toll's one-bit reduction. The L614
+  re-check rides docket #11's spares — backward_toll_window's pending
+  flag stays pending.
+- **Debt: none.** Retrieval queue EMPTY (130.4 cleared rows 6/7); 0
+  ungraded rows; no filing debt from the merge; no dead-row opt-in
+  conditions met. Mechanical: math index regen committed this seat
+  (two-shell link row restored; digit-forcing desc refreshed); lint
+  clean on math/wiki/helm.
+- **Registry note:** run-130 recorded $461.33 through 130.4 ($36.45 +
+  $146.86 + $136.14 + $140.38, all iteration rows priced; 130.4's step
+  rows all priced including the killed-SYNC retry pair) against arm
+  $1025/reserve $85 → $563.67 gross / $478.67 productive. GO — at
+  least three full iterations fit at the recorded $136–147 shapes. The
+  prior-runs unrecorded-burn flag rides unchanged. Full brief in
+  tmp/prepare_deltas.md (stamp 130.5).
