@@ -2111,8 +2111,8 @@ boundary while the 77-leg gate battery ran nohup-detached, the 5.18/5.20
 species; the battery survived both teardowns).** Battery disposition,
 honest: gates (ledger, wiki×3, ledger --check, reflint, display-gate) green,
 then KILLED-PARTIAL at this seat per the COMMIT compute-kill law — 37 of 77
-touched legs completed, every one exit-0 by fail-fast semantics (`set -e`
-+ headers printed past each), **including BOTH of this iteration's filed
+touched legs completed, every one exit-0 by fail-fast semantics (`set -e` plus
+headers printed past each), **including BOTH of this iteration's filed
 legs** (`ladder_step_closure` log line 1181 with the 228+228 census ok;
 `barrier_unification` line 1927), which had already run green at the REVIEW
 seat from tracked homes and on two byte-verified overlays. The 40-leg
@@ -2141,3 +2141,103 @@ The mid-iteration commit has NOT yet landed at token time; the 136.1 COMMIT
 lands immediately after this addendum, so a post-commit re-run hashes an
 emptied surface (`e69de29b…`) by design — the commit hash recorded in the
 outbox line is the byte-exact handle for the audited state.
+
+## 136.2 — S-unit alignment bridge maturation
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), serving REVIEW of iteration
+136.2 on `main.collatz.research`. Timestamp: 2026-08-01T01:44:38Z.
+
+**Central claim audited:** the matured `sunit_alignment_bridge` route
+(L527 routes ladder) carries an honest re-priced bridge — ONE open
+obligation (G1, growing-term-count p-adic finiteness) — because THEOREM ND
+discharges the G2 non-degeneracy clause for the tower family (every block
+of w* and w**, every fixed integer m ≥ 1, via the gap hypothesis vacuous on
+both words), and FACT PI refutes the staged injectivity clause
+(U_{t+ℓ} = 3^ℓ U_t inside a one-run), replaced by the class-count clause.
+
+**Verdict: SURVIVED.** My refutation attempt, all at this seat, all fresh:
+(1) THEOREM ND's proof walked with my own hand at full strength — Step 1's
+interleaved-valuation argument (run maximality ⇒ strictly increasing
+starts/ends ⇒ unique 2-adic minimum ⇒ every degeneracy contains the seed)
+and Step 2's 3-level factorization (Σ_T = 3^{A_{r*}}(c_{r*} + 3^{d_{r*}}X),
+v_3(c_{r*}) ∈ {0, 1+v_3(g_{r*})} by LTE, hypothesis ⇒ v_3(Σ_T) < A_0 ⇒
+contradiction with 3^{A_0} | Σ_T); the r*=0 corner, the seed-containment
+step, and the earlier-level exponent bound (A_{r*−1} − A_{r*} = d_{r*}) all
+close; no gap found. (2) My own independent enumeration
+(`tmp/review/audit_nd_own.py`, written from the record statements alone,
+importing nothing): tuple builder validated against my own carry recursion
+on 92,070 word/coefficient pairs; ZERO vanishing subsums on every
+hypothesis-holding word (all words length 2–11 ending in 1 × 45
+coefficients incl. even m and 2^10, 3^7); zero degeneracies anywhere (635
+hypothesis-violating words seen — consistent with the bounded-search
+sharpness record); FACT PI entrywise on 20 triples; w* rebuilt from the
+FILED THEOREM T recursion (`leads/reanchor_realizer_pinch`, κ-window,
+L_i = 2^{i+4}, κ_i = 25(i+1)) matching the filed N-row [64,190,470,1061]
+and gap set {1}. First run of my check FAILED on the w* block ends — my own
+paraphrase bug (I coded the stop rule as D_k < 1; the filed rule is
+u_r ≤ κ): fixed against the filed page, then 7/7 OK. Recorded as audit
+narrative — the staged word was never wrong. (3) Both staged evidence legs
+fresh-run from digest-verified staging with MY output paths:
+`PASS sunit_alignment_bridge CHECKS=12 FAILURES=0` and
+`PASS sunit_alignment_bridge/nondegeneracy CHECKS=12 FAILURES=0`, printed
+at this seat, and both outputs BYTE-IDENTICAL to the staged snapshots
+(report 4f42564c…, nondegeneracy f9489f32…). (4) Staged page fidelity read:
+ND/PI statements on the page match the proofs as established; labels
+conservative (candidate proof / proved statement, tier 0, route-local); the
+block-6 trim recorded with its proof coverage; no tier above live rows
+(L146/L34/L611 tier 1, L315 tier 2 — read live); NO MINT (L668–L682
+untouched); CV1 clean (ineffective finiteness only).
+
+Chain provenance: ATTACK (codex seat per plan §8; activity row carries no
+model column — recorded unattributable per the standing attribution rule;
+exit 0, $14.43, 40.7 min), CONVERGE (claude-opus-5, matches pin; five
+claim verdicts — four HELD, claim 5 DOWNGRADED — plus the lead finding
+THEOREM ND/CLASSIFICATION C/FACT PI/THEOREM ST), RESOLVE (claude-fable-5,
+matches pin; full-depth confirmation of ND/PI/cluster-ledger, w**
+provenance closed against the ladder definition, two residual repair
+deltas applied, settlement SAIL). The verdict "SURVIVED" is hygiene at
+tier 0 — not a tier; the route files tier 0 throughout.
+
+**Fingerprint addendum (the entry's one addendum; computed at the 136.2
+REVIEW seat after all filings, corrections, folds, and the post-mortem).**
+Filing executed at this seat from RESOLVE's merged staging: six files
+byte-exact per `tmp/resolve/promote/STAGING_MANIFEST.sha256`, re-verified
+against the FILED tracked paths after copy AND after both legs re-ran with
+default output paths (snapshots byte-stable — the drivers are
+deterministic from the filed tree). Battery disposition, honest: the 136.1
+chunked-battery handoff CLOSED at this seat — marker
+`tmp/review/battery_136_2.done` = GREEN, 40/40 remainder legs, cumulative
+77/77 vs merge-base `40822e1a`; deposit sweep executed by git-status
+output only (keyhole `mutation_results.json` deleted — an untracked
+battery deposit on a foreign L315 lead, which also cleared the standing
+math-lint red; tschakaloff `deep_probe.json`/`probe.json` timing-only
+drift restored to HEAD bytes via `git show` redirect per the L583/5.15
+precedent). Gates at this seat, each run by my own hand: `tools ledger`
+and `--check` OK, `tools reflint` OK, `tools display-gate` 0 offenders/176
+displays, `wiki update --path math` (exactly the predicted routes/_index
+link-row regen) + `wiki lint` math/wiki/helm all clean (math 531 notes —
+the note-count law holds), memory lint clean after one pre-existing
+line-wrap repair in the 136.1 entry (content unchanged). The full
+`test.sh` battery was relaunched and then STOPPED at this seat per the
+compute-kill law: its touched-legs set vs the unchanged merge-base is
+exactly the 77-leg set the GREEN marker certified minutes earlier (no
+filed byte in those legs' scope changed since — this iteration's filing
+touched only the sunit route subtree), plus this iteration's two new
+legs, both green twice at this seat from tracked homes; a full re-run
+duplicated hours of just-certified compute. No orphan leg process
+survived the stop (checked); zero tracked-file drift beyond the filing
+(git status = the filing + node memory + the plan file).
+
+Token `43488a63d77dbd9a257c6d1f9a096f9c26d1dc31`, from the worktree root,
+exact command as run (NODE_DIR = this node's dir):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)$NODE_DIR/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)$NODE_DIR/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+The 136.2 COMMIT lands after this addendum; a post-commit re-run hashes an
+emptied surface by design — the commit hash in the outbox line is the
+byte-exact handle for the audited state.

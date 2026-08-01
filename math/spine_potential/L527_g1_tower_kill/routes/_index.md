@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T20:03:53Z
+updated: 2026-08-01T01:46:56Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -343,12 +343,13 @@ audit gate. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge/]]: The carry run-compresses into pure 2-3-S-units: the cofinal alignment
 family is a family of S-unit forms with one fixed integer coefficient
-and O(log^2 t) terms on tower geometry. A p-adic subspace-genre kill
-needs exactly two named gaps beyond the published frontier: G1
-n-uniformity, G2 compressed non-degeneracy. Probed: the raw 32-term
-form has exactly one vanishing subsum (endpoint/target pair, a
-presentation artifact); the normalized 30-term form has zero.
-Ineffective conclusions suffice (the kill consumes no constants).
+and O(log^2 t) terms on tower geometry. The bridge now carries ONE open
+obligation, a growing-term-count p-adic finiteness theorem; the former
+non-degeneracy obligation is discharged for both tower words at every
+block and every fixed coefficient, and the injectivity clause is
+refuted as stated and replaced by an immediate class-count clause.
+Ineffective conclusions suffice, but the route kills only the stated
+few-run subspace jaw, not L527 whole.
 
 [[spine_potential/L527_g1_tower_kill/routes/tape_path_map/_index|tape_path_map/]]: End-to-end map for L527 through the tape currency: the spine iff,
 the tape-infinitude equivalence (L601), the finite-window

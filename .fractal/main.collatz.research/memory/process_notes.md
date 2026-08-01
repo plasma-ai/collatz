@@ -3120,3 +3120,105 @@ seat.
 - **Budget:** registry `fractal node cost remaining` $4,369; harness
   session pool ≈ $4,117. PLAN prices against the LOWER reading (136.1
   rule). verify_wave7 cap outstanding: $150 (marks $75/$112.50).
+
+## 136.2 REVIEW census (2026-08-01)
+
+- **Pose SETTLED: SAIL — filed.** `sunit_alignment_bridge` (L527 routes
+  ladder) matured and FILED at this seat from RESOLVE's merged staging
+  (six files, byte-exact per `tmp/resolve/promote/STAGING_MANIFEST.sha256`;
+  ATTACK's earlier `PROMOTION.patch` superseded — it carried the refuted
+  injectivity clause). Bridge price on the filed face: **ONE open
+  obligation (G1, growing-n p-adic finiteness)**. THEOREM ND (gap
+  hypothesis; every block of w*/w**, every fixed m ≥ 1) discharges the G2
+  non-degeneracy clause — including the block-6 global form whose 2^29
+  enumeration is declined on the face; FACT PI refutes time injectivity
+  (U_{t+ℓ} = 3^ℓ U_t inside a run), replaced by the class-count clause;
+  the finitely-many-runs corner priced (frozen valuation vs growing
+  height). Audit verdict SURVIVED (audits.md 136.2) on my own proof walk
+  + independent enumeration (92,070 word/m pairs, zero degeneracies on
+  hypothesis-holding words; `tmp/review/audit_nd_own.py`) + fresh leg runs
+  byte-identical to the filed snapshots. Death triggers: none fired (no
+  vanishing-subsum family; box max 25/64 < 3/5).
+- **Adoption radio owed at COMMIT**: `tmp/resolve/radio_draft_g1_adoption.md`
+  to `main.collatz.g1`, root copied — the route is charted and sailable;
+  first increment on the face (the G1 subproblem restricted to w*).
+- **Mint map: NO CHANGE** (L668–L682 held, zero minted). Graduation of the
+  run-compression identity + THEOREM ND to carrying claims: FLAGGED as
+  promotion candidates for the front to request at adoption; also staged
+  below for a verify child if next PLAN prices one.
+- **Battery handoff CLOSED: cumulative 77/77 GREEN.** The 136.2 marker
+  read GREEN (40/40 remainder legs; `tmp/review/battery_136_2.done`,
+  ran-list 40). Deposit sweep executed at this seat BY GIT-STATUS OUTPUT
+  ONLY: untracked keyhole `mutation_results.json` deleted (battery runtime
+  deposit on a foreign L315 lead — sweeping it also cleared the standing
+  math-lint red); tschakaloff `deep_probe.json`/`probe.json` timing-only
+  drift reverted to HEAD bytes via `git show HEAD:<path> >` redirect
+  (the L583/5.15 precedent: foreign snapshot, semantic no-op). Zero
+  tracked-file drift beyond the filing.
+- **Gates at this seat: ALL GREEN.** ledger --check OK; reflint OK;
+  display-gate 0 offenders (176 displays); wiki lint math/wiki/helm all
+  "No issues found" (math at 531 notes — the note-count law: `_index.md`
+  pages are not counted, so the new evidence index leaves 531; CONVERGE's
+  532-expectation resolved, no signal); both evidence legs exit 0 from
+  tracked homes with default-output runs reproducing the committed
+  snapshots byte-identically; full test.sh battery relaunched at this
+  seat (disposition recorded on the audits addendum at fingerprint time).
+- **Technique notes (durable):** (1) cluster-ledger reading — the route
+  table's "least finite-prefix representative" is the least realizer of
+  the FULL prefix at depth N_k induced locally, NOT the least
+  window-local residue (partials agree, finals differ; RESOLVE hit it,
+  I hit the sibling species: w*'s κ-window stop rule is u_r ≤ κ with
+  κ_i = 25(i+1), NOT D_k < 1 — paraphrasing a filed recursion from a
+  summary instead of the page costs a false red). (2) The wiki
+  note-count law above. (3) `fractal node activity` carries no model
+  column — ATTACK attribution recorded as unattributable, standing rule.
+- **Intake queued for next PLAN (first order of business per the audits
+  law — refuted verdicts land on THIS node's filed pages):** wave-7
+  verdicts (9FA33194): W (rj_affine w*) refutation-FAILED (survived);
+  K (tail_fed KAPPA), D (hecke DICHOTOMY), E (event_stream BUNDLE)
+  REFUTED-AS-STATED with exact repair obligations in the steward's
+  reports — grading + repair wave + countersign routing. verify_wave7
+  FINISHED (D0A6B631, branch at 61bdc604) — outward merge at next
+  PREPARE, then wave-8 docket (BARRIER/STEPCL, new-literals rule) can
+  form behind the graded wave-7. Root triage 332F9085: N1 'CS-R'
+  (L529-critical ⇔ 2-adic non-integrality on drifted-Beatty words)
+  routed to this chartroom — candidate next pose beside the wave-7
+  grading. Scout hold is seventeenth-consecutive candidate at MANAGE
+  (queue: CS-R, storage_immune_window, greedy_digit_matcher,
+  beatty_hecke_mahler, two_adic_island_probe, expanding-word routing,
+  G1-R, wave-8 pool).
+
+## 136.2 MANAGE census (2026-08-01)
+
+- **Subtree: 14 children, ALL TERMINAL** (13 completed +
+  mc_universality_gap exited-at-reserve; zero unpriced rows, zero stalls,
+  zero OR-route losers running). Inbox quiet at census open.
+- **verify_wave7 COMPLETED — booked as real, verified from artifacts:**
+  branch tip `61bdc604` (its iteration 143.1) carries per-lot independent
+  verification harnesses (`memory/harness/lot_{w,k,d,e}/verify_*.py`) and
+  reports (+3,953 insertions over its pin `27137c35`; the diff's large
+  deletion count vs our branch is our parent-merge deltas absent on its
+  side — it branched pre-merge, expected). Verdicts delivered by radio
+  (9FA33194: W refutation-failed; K/D/E refuted-as-stated; disjoint
+  keeper legs preserved) + sign-off (D0A6B631). Spend $40.56 of $150 —
+  one clean iteration, closed on its charge, no cap drama. **Outward
+  merge of `61bdc604` deferred to next PREPARE** per the order-of-acts
+  law (PREPARE owns merge choreography); the grading consumes the merged
+  reports at next PLAN — recorded in the REVIEW fold and the plan
+  post-mortem, re-confirmed at this census.
+- **Spawns this iteration: NONE, as priced** (plan §5 ruled no spawn; no
+  deferred-spawn debt exists). Wave-8 verify spawn remains gated behind
+  wave-7 grading (next PLAN); its pool (repaired BARRIER/STEPCL,
+  new-literals rule) is unchanged.
+- **Scout ruling: HOLD, seventeenth consecutive (decided on the record,
+  this seat):** the queue is oversupplied without new width — next
+  PLAN's docket already carries (1) wave-7 grading + repair wave (K/D/E
+  refuted-as-stated on THIS node's filed pages — audits-law priority),
+  (2) CS-R intake (root 332F9085), (3) the wave-8 pool behind the
+  grading, plus the standing queue (storage_immune_window,
+  greedy_digit_matcher, beatty_hecke_mahler, two_adic_island_probe,
+  expanding-word routing, G1-R). Not a budget reflex (~$4,002
+  session-remaining at this census). Revisit at next MANAGE.
+- **Steering radios: none owed** — no child running, no re-aim, no
+  re-price, no wind-down. Escalations: none (COMMIT fires the g1
+  adoption radio + outbox one-liner per the post-mortem).

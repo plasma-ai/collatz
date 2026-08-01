@@ -435,3 +435,18 @@ with main, inflated by the parent wave) — the battery IS REVIEW's big
 line; it aborted once on a lint issue in the newly filed face, so the
 cheap prevention is `wiki lint --path math` on the staged face BEFORE the
 battery, not after.
+
+## 136.2 (sunit bridge maturation)
+
+Priced (plan §7): iteration total $65–120 own-thread; ATTACK $15–30,
+CONVERGE $10–20, RESOLVE $10–20, REVIEW $15–25, MANAGE $5–10, COMMIT
+$3–6. Recorded: ATTACK $14.43 (activity row; 40.7 min, exit 0);
+session-pool movement PLAN-close → REVIEW-mid ≈ $94 across
+ATTACK+CONVERGE+RESOLVE+REVIEW-so-far — inside the envelope, no
+divergence. CONVERGE and RESOLVE both overran their prose-walk shares
+carrying the problem further (THEOREM ND + the repair merge) — the
+attack-charge species, correctly not padding; next similar maturation
+pose should price CONVERGE at $15–25 when the product carries candidate
+proofs (the audit that "candidate proof awaiting adversarial audit"
+awaits IS the CONVERGE walk, and it is the expensive kind). Spawns: none
+(as priced). verify_wave7 closed COMPLETED at $40.56 of $150 cap.
