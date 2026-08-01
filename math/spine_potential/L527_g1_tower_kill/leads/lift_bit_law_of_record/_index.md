@@ -185,3 +185,14 @@ frozen
 [[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall]]
 W3 counting proof is NOT consumed (a standing verifier report names
 defects in it).
+
+## OPEN ITEM (evidence repair debt, exact shape)
+
+The pooled verify docket (#11, accepted grading) found the page's
+34,502 alpha-bound instance count UNGATED: an isolated `n_alpha += 2`
+mutation prints PASS with 69,004 and the aggregate stays green — a
+results-that-cannot-fail defect on the evidence surface only (no
+mathematical defect named). Repair shape: exact-count assertion on the
+alpha-bound census with a named doubling firing control demonstrated
+red (the `pd_horizon_check.py` `expected_counts` pattern). Price: one
+bounded evidence pass (~$15).

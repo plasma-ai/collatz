@@ -196,7 +196,9 @@ def universal_coefficient_audit() -> dict[str, str]:
     assert lower > upper
     assert lower - upper == Fraction(1, 574)
     assert 3**41 < 2**65
-    # Surviving-face L328 comparison.
+    # Surviving-face L328 comparison; the exact decision behind
+    # 79/50 < log2(3) is the lower bracket 2^79 < 3^50.
+    assert 2**79 < 3**50
     fixed_gap = Fraction(14, 55) * Fraction(79, 50)
     assert fixed_gap == Fraction(553, 1375)
     assert fixed_gap > Fraction(1, 360)
@@ -205,8 +207,39 @@ def universal_coefficient_audit() -> dict[str, str]:
         "upper_depth_coefficient": "120/41",
         "strict_coefficient_gap": "1/574",
         "certified_log2_3_upper": "3^41 < 2^65",
+        "certified_log2_3_lower": "2^79 < 3^50",
         "surviving_L328_gap": "553/1375 > 1/360",
     }
+
+
+# Exact-count pins for every displayed result (the staged exact-count gate
+# of routes/deficit_correlation_closure's pd_horizon_check.py): any drift
+# between a computed section and its pin fails the run before status PASS,
+# so a false printed count or certificate value cannot stay green.
+EXPECTED_RESULTS: dict[str, dict[str, object]] = {
+    "prefix": {
+        "direct_T_prefix_transports": 266240,
+        "positive_lift_quotients": 227326,
+        "omitted_q_term_failures": 227326,
+        "dropped_local_carry_failures": 227326,
+    },
+    "orbits": {
+        "direct_post_tape_anchors": 1325462,
+        "direct_near_critical_anchors": 113,
+        "seeds_with_two_near_critical_anchors": 0,
+        "direct_anchor_hops": 1315462,
+        "direct_headroom_checks": 1315462,
+        "dropped_2g_minus_1_failures": 1315462,
+    },
+    "coefficient_certificate": {
+        "lower_depth_coefficient": "41/14",
+        "upper_depth_coefficient": "120/41",
+        "strict_coefficient_gap": "1/574",
+        "certified_log2_3_upper": "3^41 < 2^65",
+        "certified_log2_3_lower": "2^79 < 3^50",
+        "surviving_L328_gap": "553/1375 > 1/360",
+    },
+}
 
 
 def main() -> int:
@@ -227,12 +260,18 @@ def main() -> int:
         "prefix": direct_prefix_audit(),
         "orbits": direct_orbit_audit(),
         "coefficient_certificate": universal_coefficient_audit(),
-        "status": "PASS",
         "scope": (
-            "Independent finite audit and exact coefficient certificate; "
+            "Independent finite audit and exact coefficient certificate, "
+            "with every displayed result pinned to its exact value; "
             "not a substitute for auditing the universal written proof."
         ),
     }
+    for section, expected in EXPECTED_RESULTS.items():
+        assert result[section] == expected, (
+            f"exact-count pin failed for {section}: "
+            f"expected {expected}, got {result[section]}"
+        )
+    result["status"] = "PASS"
     destination = args.output_dir / "independent_transport_audit.json"
     destination.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(json.dumps(result, indent=2, sort_keys=True))

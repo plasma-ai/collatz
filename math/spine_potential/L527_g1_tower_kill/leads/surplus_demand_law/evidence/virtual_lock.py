@@ -7,11 +7,16 @@ Exact algebra under test:
 and the comparison of  P_{r_J} H_J  with L601's DIV* quantity
     xhat_J := P_{r_J} (1 + S_{r_J}),     S_N = sum_{k<N, w_k=1} 2^k 3^{-O_{k+1}}.
 
-Claim: 1 + S_{r_J} and H_J agree within a bounded factor (in [1/2, 1]),
-so Phi_J is, up to that factor, 2^{d_J} / xhat_J.  Hence the block-height
-criterion fires exactly when the VIRTUAL LOCK 2^{d_J} <= C xhat_J fails --
-i.e. it is L521's LOCK primitive transported to words that carry no
-realizing integer.  For a realized word xhat_J is the orbit value itself.
+Claim (as checked below): (1 + S_{r_J}) / H_J is bounded ABOVE by 2 but
+NOT below -- measured range [0.019761, 1.478827] over the 540 random
+blocks; the exact one-block counterexamples (d0, g0) = (1, 5), where
+(1 + S)/H = 4/67 < 1/2, and (6, 1), where 1394/857 > 1, refute any
+"[1/2, 1]" bracket.  Since H_J >= (1 + S_{r_J})/2, the block-height
+quotient Phi_J is at most twice 2^{d_J}/xhat_J, so the VIRTUAL LOCK
+fires wherever the block-height criterion fires (C7 is the harder to
+fire of the two) -- L521's LOCK primitive transported to words that
+carry no realizing integer.  For a realized word xhat_J is the orbit
+value itself.
 """
 
 from __future__ import annotations

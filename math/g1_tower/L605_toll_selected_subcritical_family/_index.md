@@ -265,7 +265,21 @@ None yet.
 - [x] Statement, proof on the card, and runnable evidence with three
   firing mutation controls.
 - [ ] Independent fresh-context adversarial verification (the pooled
-  docket), jointly with L604.
+  docket), jointly with L604. The first independent cycle discharged
+  refuted-as-stated on the EVIDENCE surface plus the batch rule: the
+  exact subcritical predicate accepts forced-false decisions at two
+  pairs, the checker never independently recomputes the suffix-max
+  clearance (a corrupted `Q_i` stays green), a selector count gate is
+  decorative, and the declared L604 dependency fails the batch
+  citation rule (L604's own row was refuted-as-stated on evidence in
+  the same batch); the RESTRICTED-family mathematics itself survived
+  the independent attack (steward report, docket #11).
+- [ ] OPEN ITEM (repair debt, exact shape): exact-vector assertions
+  on the subcritical decisions and selector counts, independent
+  suffix-max clearance recomputation in the checker, named firing
+  controls each demonstrated red (the `pd_horizon_check.py` pattern);
+  the (e) leg clears when L604's row passes a future cycle. Price:
+  one bounded evidence pass (~$25).
 - [ ] The parametric wedge upgrade lives on the route page
   ([[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]);
   closing its named gaps (effective `d_0`, early-block DIV*) would

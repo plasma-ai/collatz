@@ -33,6 +33,8 @@ Mutations (content-falsifying; each must exit 1):
   m_zero_horizon       replace K*(H) by 1 (asserts every site is pd)
   m_h1_forbidden       assert H = 1 sites are never pd (falsifies
                        corollary (a))
+  m_site_count_double  double only the reported site counter; the exact
+                       coverage-count assertion must reject it
 A modest-shrink horizon mutation (H^2 in place of H^3) was tried and does
 NOT fire on this data: the measured horizon usage tops out at ~10.7% of
 K*-1, i.e. the certificate carries ~10x slack here.  That is a SLACK
@@ -47,7 +49,13 @@ decision.  Run:  python pd_horizon_check.py [mutation]
 import math
 import sys
 
-MUTATIONS = ("none", "m_certificate_flip", "m_zero_horizon", "m_h1_forbidden")
+MUTATIONS = (
+    "none",
+    "m_certificate_flip",
+    "m_zero_horizon",
+    "m_h1_forbidden",
+    "m_site_count_double",
+)
 MUT = "none"
 
 SEED_MAX = 8191
@@ -121,7 +129,7 @@ def main() -> int:
             y = vals[t]
             L = depth[t]
             H = (y + 1) >> L
-            sites += 1
+            sites += 2 if MUT == "m_site_count_double" else 1
             if H == 1:
                 h1_sites += 1
             ks = 1 if MUT == "m_zero_horizon" else k_star(H)
@@ -180,6 +188,26 @@ def main() -> int:
     print(f"max K* encountered         = {max_kstar_seen}")
     print(f"max ratio k*log2(32/27)/(3 log2 H) = {max_ratio:.6f} at {max_ratio_ctx}")
     print(f"max horizon usage last_viol/(K*-1) = {max_usage:.6f} at {max_usage_ctx}")
+    exact_counts = {
+        "sites": sites,
+        "fitted": fitted,
+        "pd_true": pd_true,
+        "pd_false": pd_false,
+        "violations": violations,
+        "h1_sites": h1_sites,
+        "max_kstar_seen": max_kstar_seen,
+    }
+    expected_counts = {
+        "sites": 5250639,
+        "fitted": 4771448,
+        "pd_true": 2464599,
+        "pd_false": 2306849,
+        "violations": 2675491,
+        "h1_sites": 2403962,
+        "max_kstar_seen": 265,
+    }
+    if exact_counts != expected_counts:
+        fail("coverage/exact-counts", f"expected={expected_counts}, got={exact_counts}")
     print("PASS")
     return 0
 

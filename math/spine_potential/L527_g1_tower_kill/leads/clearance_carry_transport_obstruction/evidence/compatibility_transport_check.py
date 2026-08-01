@@ -362,20 +362,79 @@ def exact_constant_certificate() -> dict[str, object]:
     assert 3**41 < 2**65
     assert 14 * 120 == 1680
     assert 1680 < 1681
+    # The exact lower bracket 2^79 < 3^50, i.e. 79/50 < log2(3), supplies
+    # the recorded (14/55)*log2(3) > (14/55)*(79/50) = 553/1375 bound.
+    assert 2**79 < 3**50
+    assert Fraction(14, 55) * Fraction(79, 50) == Fraction(553, 1375)
     # The L328-wall comparison uses only exact rational inequalities.
     assert Fraction(553, 1375) > Fraction(1, 360)
     return {
         "three_to_41": 3**41,
         "two_to_65": 2**65,
+        "two_to_79": 2**79,
+        "three_to_50": 3**50,
         "near_critical_epsilon": "14/41",
         "near_critical_power_form": "G^41 < 2^(55d)",
         "combined_exponent_numerator": 1680,
         "contradiction_exponent_numerator": 1681,
+        "l328_lower_bracket": "2^79 < 3^50",
         "l328_surviving_face_gap_lower_bound": (
             "(14/55)*log2(3) > 553/1375"
         ),
         "l328_global_rhs_upper_bound": "1/(360*O^(143/10)) <= 1/360",
     }
+
+
+# Exact-count pins for every displayed result (the staged exact-count gate
+# of routes/deficit_correlation_closure's pd_horizon_check.py): any drift
+# between a computed section and its pin fails the run before status PASS,
+# so a false printed count or certificate value cannot stay green.
+EXPECTED_RESULTS: dict[str, dict[str, object]] = {
+    "general_transport": {
+        "transport_cases": 283200,
+        "canonical_endpoint_checks": 23600,
+        "positive_q_cases": 30255,
+        "omit_q_term_mutation_fires": 30255,
+        "drop_omega_2N_injection_mutation_fires": 267321,
+        "one_step_dropped_injection_mutation_fires": 12003,
+    },
+    "anchor_demand_transport": {
+        "demand_to_demand_anchor_pairs": 70441,
+        "zero_wrap_pairs": 70306,
+        "positive_wrap_pairs": 135,
+        "omit_positive_wrap_mutation_fires": 135,
+        "drop_2g_minus_1_mutation_fires": 70441,
+    },
+    "real_orbits": {
+        "post_tape_anchor_count": 561988,
+        "consecutive_post_tape_hops": 555988,
+        "composed_headroom_pair_checks": 4279904,
+        "exact_headroom_checks": 555988,
+        "near_critical_anchor_count": 73,
+        "seeds_with_one_near_critical_anchor": 73,
+        "seeds_with_two_near_critical_anchors": 0,
+        "drop_2g_minus_1_sign_mutation_fires": 555988,
+    },
+    "synthetic_hops": {
+        "synthetic_autonomous_hops": 9018,
+        "synthetic_headroom_checks": 9018,
+        "synthetic_near_critical_starts": 105,
+        "synthetic_near_critical_pairs": 0,
+    },
+    "constant_certificate": {
+        "three_to_41": 36472996377170786403,
+        "two_to_65": 36893488147419103232,
+        "two_to_79": 604462909807314587353088,
+        "three_to_50": 717897987691852588770249,
+        "near_critical_epsilon": "14/41",
+        "near_critical_power_form": "G^41 < 2^(55d)",
+        "combined_exponent_numerator": 1680,
+        "contradiction_exponent_numerator": 1681,
+        "l328_lower_bracket": "2^79 < 3^50",
+        "l328_surviving_face_gap_lower_bound": "(14/55)*log2(3) > 553/1375",
+        "l328_global_rhs_upper_bound": "1/(360*O^(143/10)) <= 1/360",
+    },
+}
 
 
 def main() -> int:
@@ -398,12 +457,19 @@ def main() -> int:
         "real_orbits": check_real_orbit_anchor_transport(),
         "synthetic_hops": check_synthetic_hops(),
         "constant_certificate": exact_constant_certificate(),
-        "status": "PASS",
         "scope": (
-            "Finite computation checks identities and mutation sensitivity; "
-            "the universal strip theorem is carried by COMPATIBILITY_TRANSPORT.md."
+            "Finite computation checks identities and mutation sensitivity, "
+            "with every displayed result pinned to its exact value; the "
+            "universal strip theorem is carried by the lead page's "
+            "candidate-proof closing paragraph."
         ),
     }
+    for section, expected in EXPECTED_RESULTS.items():
+        assert result[section] == expected, (
+            f"exact-count pin failed for {section}: "
+            f"expected {expected}, got {result[section]}"
+        )
+    result["status"] = "PASS"
     source = Path(__file__).read_bytes()
     result["source_sha256"] = hashlib.sha256(source).hexdigest()
     destination = args.output_dir / "compatibility_transport_results.json"

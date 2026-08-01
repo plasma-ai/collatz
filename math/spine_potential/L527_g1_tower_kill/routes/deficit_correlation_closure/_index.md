@@ -29,7 +29,7 @@ no-hijack/steering census, the pd-anchor clearance census, the
 atom-flatness measurement, the one-bit-past-horizon defect decay,
 the ceiling-tail modular sieve with its reverse-tree deepening, and
 the pd-decision-horizon decision-agreement harness (5,250,639 sites,
-three firing mutation controls).
+four firing mutation controls, including the exact coverage-count gate).
 
 ***
 
@@ -571,7 +571,12 @@ kernel clock alone, never on that law.
 `y + 1 = 2^L H` with `H` odd. If `k ≥ 1` and
 `3·v2(T^k(y)+1) − 2k > 3L` (a pd violation at offset `k`), then
 **`2·32^k ≤ 27^k·H³`** — so `k < 3·log₂H / log₂(32/27) =
-12.2394…·log₂H`. *Proof.* Put `a = v2(T^k(y)+1)`, so `2^a ≤ T^k(y)+1`.
+`12.2392779906…·log₂H` (in particular `< 12.24·log₂H`). The displayed
+decimal is certified without floating-point decisions by
+`12.2392 < 3/log₂(32/27) < 12.2393`, equivalently the exact integer
+comparisons `32^122392 < 27^122392·2^30000` and
+`32^122393 > 27^122393·2^30000`. *Proof.* Put `a = v2(T^k(y)+1)`, so
+`2^a ≤ T^k(y)+1`.
 The kernel-held clock (`two_pow_mul_iterate_add_one_le` in
 `lean/Collatz/SpinePotential/L527_G1TowerKill/Statement.lean`) gives
 `2^k(T^k(y)+1) ≤ 3^k(y+1) = 3^k 2^L H`, hence `2^{a+k} ≤ 3^k 2^L H`.
@@ -611,8 +616,11 @@ fitted `K*`-windows with window decision ≡ full-prefix decision at ALL
 `K*` 265; measured slack — actual horizons ≈ `1.26·log₂H` against the
 proven `12.24·log₂H` (consistent with this route's measured
 `≈ 1.15·log₂z`; tightening needs a better clock, not better
-bookkeeping). Three mutation controls fire at their named laws
-(`m_certificate_flip`, `m_zero_horizon`, `m_h1_forbidden`); a
+bookkeeping). The displayed site, fitted-window, decision, violation,
+`H=1`, and maximum-`K*` counts are exact assertions, not reporting-only
+counters. Four mutation controls fire at their named laws
+(`m_certificate_flip`, `m_zero_horizon`, `m_h1_forbidden`,
+`m_site_count_double`); a
 modest-shrink (`H²`) mutation does not fire on this data — recorded as
 the slack measurement, not a gating defect.
 
