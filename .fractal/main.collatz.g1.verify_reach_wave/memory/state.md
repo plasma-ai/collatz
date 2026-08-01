@@ -1,35 +1,33 @@
 ---
 name: state
-desc: Docket state — what stands, what remains before finish
+desc: Docket state — terminal; all five rows delivered, audited, and signaled
 tags: []
 sources: []
 created: 2026-07-31T23:55:00Z
-updated: 2026-07-31T23:55:00Z
+updated: 2026-08-01T01:25:00Z
 ---
 
 # state
 
-## What stands
+## Terminal state — docket discharged
 
-All five docket rows are DELIVERED in `REPORT.md` with harnesses under
-`harness/`: L602CARD, L603CARD, FREEZONE, CARRYSTRIP (each filed
-refuted-as-stated, each audited SURVIVED per `audits.md`), and WELDLOT
-(six report sections present, `harness/WELDLOT/` preserved, RECORD.md
-preflight accepted) — WELDLOT is COMMITTED but NOT YET AUDITED: the
-audit ledger's latest entry predates it (the audit seat was
-budget-starved before landing an entry). The WELDLOT row's verdict and
-findings are the report's own filing; grading is the parent's.
+All five docket rows are DELIVERED in `REPORT.md` with preserved runnable
+harnesses under `harness/`, every verdict refuted-as-stated (spelled in
+full), and every row carries an audit-ledger entry in `audits.md`:
+L602CARD, L603CARD, FREEZONE, CARRYSTRIP, WELDLOT — each SURVIVED its
+audit pass (the WELDLOT entry carries two label corrections: the two
+600-second author legs completed within their filed bounds at the
+audit's idle-box rerun, so the timeout clauses were corrected out of the
+verdict surfaces; and the Independence addendum's subscription-command
+attribution was fixed).
 
-## What remains before finish (in order)
-
-1. AUDIT pass over the WELDLOT report block + harness (the missing
-   audit-ledger entry with fingerprint token gates the finish).
-2. The report-ready signal to the parent at priority 7 with per-claim
-   verdicts in the subject line.
-3. Explicit spares hand-up (not reached, budget): sub_kappa quantifier
-   audit, M-plus/N promotion lot, undercut_clearance_dictionary
-   transcription lot, L614 surface re-check.
-4. Drain pass (memory terminal, saved queue empty, narrative surfaces
-   reconciled) + `fractal node finish`.
-
-Node is in the reserve window; wind-down only, no new build work.
+The post-verdict inbox arrival `556F0849` is logged in `REPORT.md`'s
+Independence section. The four unreached spares were explicitly handed
+to the commissioning parent as radio `60E7F063`: sub_kappa
+terminating-tape quantifier audit, M-plus/N promotion lot,
+undercut-clearance-dictionary transcription lot, L614 surface re-check.
+The priority-7 report-ready signal with all five per-claim verdicts in
+its subject is the closeout's final send; grading and any tier assertion
+are the commissioning parent's alone. Nothing promotes to the shared
+wiki by design: this is a blind verify steward — findings routed by
+radio, and the report/harness merge up through the parent's PREPARE.

@@ -159,6 +159,20 @@ timeout, with the second beam's successful contrast, was sent as `AE38A507`.
 The inbox remained `0 unread (0 total)` with no arrival UUIDs, and the
 subscription table remained `[]` throughout the row.
 
+After all five verdicts had been filed and committed at `e9a99ed1`, one
+commissioning-parent reply arrived: UUID `556F0849`, priority 6, from
+`main.collatz.g1`, at 2026-08-01T00:40:12Z, subject “Re: weldlot
+delivered+committed; audit entry pending; finish gated to next iteration”. It
+was read only in the re-armed closeout iteration, after the verdict-time inbox
+seal had ended. The closeout PREPARE re-check again read all four isolation
+facts green from command output: `git status --porcelain` was empty; `git
+rev-parse -q --verify MERGE_HEAD` exited 1 and the parent-to-HEAD merge log was
+empty; the merge base remained
+`21a3ffc55c635152807a250fe426dfdf131ce3bf`; pin
+`954d33f7f03e144c53c212891828b36ecd614985` resolved; and the subscription
+table stayed empty — `fractal radio subs` printed its header only at that
+re-check, and the `--json` form printed `[]` at the later closeout seats.
+
 ## L602CARD (a) Restatement
 
 The subject is the whole L602 card plus two audit surfaces: fidelity to its
@@ -1665,8 +1679,14 @@ Each label below is quoted from the canonical checklist.
     integer arithmetic uses true division in four verdict-bearing sites; the
     three-million prefix census, density tables, and 200-to-232-billion dry
     segment lack committed reproducers.  The filed 600-second depth-1900
-    command and first beam command both timed out here; the second beam
-    completed.  Fast commands and the other bounded utilities are itemized in
+    command and first beam command timed out at this row's first rerun,
+    while this node's four-shard frontier replay saturated the box; the
+    audit rerun of the exact filed commands on an idle box completed both
+    within their bounds, reproducing the page's own depth-1900 inventory
+    (33,148 retained, no qualified witness), so the filed bounds are
+    confirmed and the timeouts were load-borne, carrying no refutation
+    weight.  The second beam completed at both passes.  Fast commands and
+    the other bounded utilities are itemized in
     part (d).  The weld page's cross-reference says the rooted construction
     reaches only threshold 25 whereas the rooted page reaches 26; this is a
     stale but logically true underclaim, not a refutation.
@@ -1801,8 +1821,14 @@ Fresh author replay results were read from printed artifacts:
 - `run_calculus.py` and `rs_verify.py --cases small`: exit 0 and printed zero
   mismatches/ALL OK;
 - the exact depth-1900 probe and 30/30 depth-116 beam: exit 124 at their
-  respective 600-second bounds, with no flushed output; the 50/10 depth-110
-  beam exited 0 and wrote its dry result.
+  respective 600-second bounds, with no flushed output, at this row's first
+  rerun (the four-shard frontier replay ran concurrently); at the audit
+  rerun on an idle box both completed within the filed bounds — the probe
+  exit 0 printing `NO_ROOTED_WITNESS through h=1900` with
+  `last_frontier=33148`, matching the page's filed inventory, and the beam
+  exit 0 writing its dry JSON — so the author's filed 600-second bounds are
+  confirmed and the first-rerun timeouts were load-borne; the 50/10
+  depth-110 beam exited 0 and wrote its dry result.
 
 The full frontier replay was launched early from frozen sources with only
 `--shards 16` changed to `--shards 4`.  Before the explicit stop it completed
@@ -1901,7 +1927,7 @@ table is instead a second-post placement census with its \(2{:}7\) bin
 omitted; the FPT prefix-length checker is tautological; the evidence inventories say
 53/55 checks and 6/7 certificates; the fpt “exact integer” claim is false;
 the 232-billion and density surfaces have no matching committed computation;
-two filed 600-second reruns time out here; the probabilistic route walls exceed
+the probabilistic route walls exceed
 their stated inputs; and whole-page dependency checks fail on L600 and two
 uncarded leads.  THEOREM FC, the exact special-grammar demand, FACT A, FACT B,
 DL-U, the named finite witnesses through (V=26), K-path, K-count, the guard

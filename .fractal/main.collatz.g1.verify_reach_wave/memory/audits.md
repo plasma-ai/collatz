@@ -400,3 +400,152 @@ cd "$(git rev-parse --show-toplevel)" &&
 ```
 
 (run with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported)
+
+***
+
+## Entry
+
+Model stamp: Claude Fable 5 (claude-fable-5), attached AUDIT seat.
+Timestamp: Sat Aug  1 01:10:16 UTC 2026
+Label: 147.1
+Central product: `REPORT.md` WELDLOT row (verdict refuted-as-stated on the
+record-post-tape dichotomy counterexamples, census misconstruction,
+tautological FPT prefix checker, inventory mismatches, false exactness
+scope, 232-billion coverage gap, probabilistic route walls, and (e)
+failures on L600 + two uncarded leads) + preserved harness
+`harness/WELDLOT/` — the prior pass's detached EXECUTE cold work, audit
+deferred to this closeout by budget — PLUS this closeout iteration's
+EXECUTE edits (Independence addendum, spares hand-up `60E7F063`,
+RECORD restamp, terminal-bound `state.md`).
+
+**Verdict: SURVIVED** — not refuted by this pass — **with two label
+corrections applied by this seat (below)**. Grounds, each re-derived from
+artifacts and fresh re-runs in `tmp/audit/weldlot_147_1/`, printed output
+read, exit codes captured directly (never through pipes):
+
+- Contract check clause-by-clause: all six `## WELDLOT …` anchors present
+  exactly once, in order, between the CARRYSTRIP block and
+  `## Batch ordering`; (b) carries the 16 canonical/named items with labels
+  matching `wiki/nodes/verify.md` (HEAD bytes, lines 255–309) one-for-one
+  plus both pointed-elsewhere disciplines and the generalize-the-catch
+  paragraph; verdict word spelled in full; Header carries the fifth frozen
+  subject (both pages whole) and fifth harness; Independence carries the
+  WELDLOT archive fact and all ten row UUIDs; `## Batch ordering` records
+  the no-edge adjudication. The 124.4 plan's done-conditions (1)–(7) all
+  verify from disk.
+- Source-level confirmation of every text/code fact the verdict rides, read
+  at AUDIT from a fresh path-scoped `git archive` of the pin (21 files, the
+  two lead directories only): the universal "prefix length exactly two"
+  sentence (weld `_index.md:225,259-260`) and the census table starting at
+  `3:2452` (line 262); the rooted "for every m, unconditionally" sentence
+  (`_index.md:103-104`); fpt index advertising "53 checks" (fpt
+  `_index.md:16`) and desc "Exact checks"; rooted index advertising "six
+  exact witness certificates" (`evidence/_index.md:16`) against
+  `certificates.json` holding 7; `fpt/main.py` `max_threshold` returning at
+  `seen == 2` (lines 86–87, the tautology) and float true-division at
+  verdict-bearing lines 144/145/169/170; `full_frontier.sh` ending at
+  200000000000 (line 26) against the page's 2.32e11 sentences (lines
+  458–462); the pricing wall citing uncarded `whole_history_weld_escape`
+  PROPOSITION Δ at tier 0 with an assumed constant per-link bit cost; the
+  rooted Mersenne-carrier import of uncarded THEOREM W (W2) placement 2q+3
+  (`_index.md:110-112`); the weld Mersenne-tail L600 block (lines 403–405);
+  `frontier_audit.py` computed gates (source SHA-256, zero-skip asserts,
+  hit-cap strictness, hit replay) and `set -euo pipefail`.
+- Independent AUDIT-authored derivation (my own pen, run-length-encoding
+  anchor construction — not the harness's per-clock scan;
+  `tmp/audit/weldlot_147_1/audit_own_pen.py`, exit 0): seeds 775835,
+  1551659, 2068893 confirmed record-post-tape with compliant pd prefix
+  length THREE at V=1,2,3 (775835 rows exactly (20,17,5),(42,5,4),(48,2,10)
+  as the report prints); seed 737 parity word `1010111110`, anchor rows
+  (0,1,9,F),(2,1,13,F),(4,5,4,T), N first-two = [7,11] against the designed
+  claim Q=1,N=3; control seed 1915 (the page's own record-post-tape witness)
+  shows prefix length exactly two at V=4,5,6, so the leg distinguishes;
+  FACT A holds on saturation skeletons 2^96−1/−3/−5.
+- Fresh re-runs (all green where the report says green, red where it says
+  red): harness `disjoint_forward.py` 3M sweep → RESULT PASS exit 0 with
+  the DIAGNOSIS line reproducing `{2:7,3:2452,…,12:25}` and
+  `page_equals_placement_without_length2=True`; `--require-page-census`
+  control exit 1 (census matches no actual-prefix inventory).
+  `reverse_absolute.py --max-depth 80` → PASS exit 0, absorbed=68,
+  A_zero_from=58, frozen_even=22079, width [33090,33166];
+  `--accept-wrong-depth` control exit 1. Author replays fresh from frozen
+  bytes: weld `main.py` exit 0 (six FC certificates: 655961, 7429887,
+  173715739, 504856617, 11333377767, 41308974939; four corrupt-digit
+  witness controls); `fpt/main.py` exit 0 with exactly 55 `[PASS]` lines
+  (vs the advertised 53) and the 5837-pair DL-U check; rooted `main.py`
+  exit 0 `certificates=7 digit_loss_cases=72`; `freeze.py` exit 0
+  absorption 68 / 22079 / width [33079,33220] / checked_to 120 / 4
+  controls; `run_calculus.py` exit 0 "exact on every case";
+  `rs_verify.py --cases small` exit 0 ALL OK. `mutation_gate_test.py` exit
+  0 reproducing the BANNED_MOVE (FPT domain widened to 800000 admits false
+  seed 775835, advertised prefix-length-two line stays green) and the
+  53-vs-55 FINDING; `--accept-green-mutation` control exit 1.
+  `scope_audit.py` exit 0 with all five FINDINGs (true-division lines
+  [144,145,169,170]; 232e9-vs-200e9; density no-reproducer; inventory
+  6-vs-7; hardcoded width cap 33220); `--require-clean-scope` control exit
+  1. Trim named: the 50/10 depth-110 beam was not re-run at AUDIT (a
+  non-verdict-bearing contrast leg; EXECUTE's exit-0 capture stands).
+- (e) re-read at AUDIT: parent tip moved since the filing read
+  (`c2693449…` → `4a4589a5…`) but the consumed rows' columns are unchanged
+  — L308/L328/L577/L578 `proved|1`, L600/L601 `proved|0`, zero
+  `standing: stale`; L577 and L600 statement pages byte-identical
+  pin-vs-tip by blob hash. No dual reading required. The whole-page (e)
+  adjudications (L600 Mersenne-tail load-bearing at proved|0; two uncarded
+  leads) match the contract text and this docket's precedent.
+- Radio trail verified from `fractal radio sent` metadata: all ten WELDLOT
+  UUIDs present outbound (4EB56D3D, 7A93961F, E585BB71, 2B9D50CE, 94BBDED1,
+  FEC2AD3C, A345E599, 1BE62014, BDEC67E3, AE38A507; A345E599 appears a
+  second time only inside BDEC67E3's superseding reference). Closeout
+  sends verified: spares hand-up `60E7F063` (priority 6, all four spares in
+  binding order). Inbox: one arrival `556F0849`, read only post-verdict at
+  the re-armed closeout per the plan; subscriptions `[]`.
+- Closeout EXECUTE edits audited against plan 147.1: Independence addendum
+  appended in place (no filed verdict text changed), RECORD.md restamped
+  `147.1` with the closeout trail, `state.md` reduced to the two remaining
+  acts, gate battery re-run green (`steward gate battery: all green`,
+  capture `tmp/execute/test_output_147_1.txt`).
+
+**Label correction 1 (defect + correction, this seat's pen): the two
+600-second timeout clauses.** The report filed "the exact depth-1900 probe
+and 30/30 depth-116 beam: exit 124 at their respective 600-second bounds,
+with no flushed output" ((d)), "…both timed out here" ((b)13), and listed
+"two filed 600-second reruns time out here" among the verdict-sentence
+surfaces. AUDIT's fresh reruns of the exact filed commands (`timeout 600`,
+niced, idle box) COMPLETED: the probe exit 0 in bound, printing
+`NO_ROOTED_WITNESS through h=1900; last_frontier=33148` and writing its
+DRY JSON — reproducing the pinned page's own filed inventory (depth 1900,
+33,148 retained; `_index.md:415-416`) — and the beam exit 0 in bound,
+writing its dry JSON. EXECUTE's observations were real but load-borne (its
+own 4-shard frontier replay was sweeping 30 billion seeds concurrently,
+per RECORD.md). The clauses therefore carry no refutation weight against
+the author's filed bounds. Corrected in `REPORT.md`: (b)13 and (d) now
+carry the AUDIT-rerun contrast and the load-dependence diagnosis, and the
+verdict sentence drops the timeout clause. The row verdict
+refuted-as-stated is UNAFFECTED — it rests on the counterexample seeds,
+census misconstruction, tautological checker, inventory mismatches, false
+exactness scope, coverage gap, route walls, and (e) failures, every one of
+which reproduced fresh at this seat.
+
+**Label correction 2 (defect + correction, this seat's pen): the
+Independence addendum's subscription attribution.** The addendum credited
+the closeout PREPARE re-check with `fractal radio subs --json` printing
+`[]`; PREPARE's actual command was `fractal radio subs` (header-only CSV) —
+the `--json` `[]` readings are EXECUTE's and AUDIT's. Corrected in
+`REPORT.md` to attribute each form to its seat. Fact unchanged: the table
+is empty at every seat.
+
+SURVIVED means "not refuted by this pass", never "verified" — grading is
+the commissioning parent's.
+
+Audited-state token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty
+hash — the corpus surface outside the node tree carries no diff and no
+untracked file, as required; the report/harness live under the node tree,
+outside this hash by design). Exact command run (with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave` exported):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

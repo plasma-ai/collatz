@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-31T15:32:22Z
-updated: 2026-08-01T00:32:23Z
+updated: 2026-08-01T01:15:06Z
 ---
 
 # memory
@@ -13,6 +13,6 @@ updated: 2026-08-01T00:32:23Z
 
 [[isolation|isolation]]: Isolation-blind record — the four PREPARE checks, read from command output
 
-[[state|state]]: Docket state — what stands, what remains before finish
+[[state|state]]: Docket state — terminal; all five rows delivered, audited, and signaled
 
 ***

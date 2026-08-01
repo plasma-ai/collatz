@@ -1,4 +1,4 @@
-124.4
+147.1
 
 Math preflight: PASS. The governing instructions contain the claim ladder/tier discipline and all seven required outcome labels (Proved, Disproved, Conditional, Partial result, Computational evidence, Candidate proof, No verified progress).
 
@@ -71,3 +71,27 @@ DELIVERED THIS PASS: WELDLOT whole. Both pinned pages and every evidence/code su
 OPEN AFTER THIS PASS: no docket row remains. Spares were out of scope and remain, in binding order: `sub_kappa_stratum_kill` terminating-tape quantifier audit; `collision_firing_boundary` M-plus/N promotion lot; `undercut_clearance_dictionary` transcription lot; L614 surface re-check. The report-ready priority-7 signal is intentionally deferred to the prescribed wind-down iteration, not silently omitted here.
 
 Final done-condition status for this EXECUTE pass: WELDLOT delivered; report/harness/record complete; author heavy trims named; tests and lint exit 0; no process remains; only the four out-of-scope spares and next-step wind-down duties are open.
+
+# Closeout execute — 147.1
+
+- Math-layer preflight passed: the active instructions carry the claim ladder and all seven outcome labels.
+- Radio-first metadata listing showed the sole arrival UUID `556F0849` (priority 6, commissioning parent); PREPARE had already read it after all five verdicts were filed. EXECUTE opened no inbox body. The subscription table printed `[]`.
+- The post-verdict arrival and the four closeout PREPARE isolation results were added to `REPORT.md`'s Independence section, before the L602CARD block. No filed verdict text was changed.
+- The four unreached spares were handed explicitly to the commissioning parent in binding order as radio UUID `60E7F063`: sub_kappa terminating-tape quantifier audit; M-plus/N promotion lot; undercut-clearance-dictionary transcription lot; L614 surface re-check.
+- `memory/state.md` now records the five delivered rows, four completed audit-ledger entries, the Independence addendum, and the spares hand-up.
+- WELDLOT's audit-ledger entry lands in this closeout's AUDIT seat. The priority-7 report-ready signal follows at COMMIT, after that independent audit.
+- Closeout gate rerun: `bash .fractal/main.collatz.g1.verify_reach_wave/scripts/test.sh`; exit 0. Printed terminal lines: `No issues found (430 notes).`, `No reference issues found.`, `lemmas.md is up to date.`, and `steward gate battery: all green`. Full capture: `tmp/execute/test_output_147_1.txt`.
+
+Delivered versus open
+
+DELIVERED BY THIS EXECUTE SEAT: the Independence addendum in `REPORT.md`, explicit spares hand-up `60E7F063`, closeout `memory/state.md`, fresh `tmp/execute/RECORD.md`, and a freshly read green steward gate. This closeout is forbidden to make a new harness leg; the preserved audit target is `harness/WELDLOT/`, and its runnable legs and controls remain named in that directory's README. No docket row remains; all five report rows stand delivered.
+
+OPEN AFTER EXECUTE: the next AUDIT seat must land the WELDLOT audit-ledger entry. COMMIT must then send the priority-7 report-ready signal, terminalize memory, drain saved radio, commit, and fire finish. The four spares are not silently open here: they were explicitly handed up, in binding order, as `60E7F063`.
+
+Audit correction note (147.1 AUDIT seat): the two 600-second author legs
+recorded above as exit-124 timeouts (reverse-1900, beam-default) COMPLETED
+within their filed bounds at the audit's idle-box rerun, reproducing the
+page's depth-1900 inventory (33,148 retained; no qualified witness) and the
+beam's dry JSON — the first-rerun timeouts were load-borne (the concurrent
+four-shard frontier replay), and REPORT.md's (b)13, (d), and verdict
+sentence were corrected accordingly; the row verdict is unaffected.
