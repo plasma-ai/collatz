@@ -27,28 +27,36 @@ desc: |
   -delta-3 (unconditional digit forcing; the witness 0^t 1^L attains
   beta = -delta-1, so the -3 constant is not witnessed sharp); if deltahat >= 1
   the bound forces nothing; and the lacunary product-formula gap at the zero
-  pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (the
-  ruling): the height-lock lane and the sparse-zeros irrationality lane are
-  one lane, so the digit-forcing branch cannot be closed by any argument whose
-  only non-congruence input is archimedean -- on w* the deficit equals THEOREM
-  T's published T5 lock margins bit for bit and grows like
+  pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (repaired
+  two-channel form; the one-scalar ruling refuted-as-stated by the first
+  independent cycle): delta and deltahat separate unboundedly with opposite
+  signs on N1(4)'s own domain (exhibit 0^{t-8} 1^7 0 | 11 | 0: delta = 1,
+  deltahat = 9-t), so channel transfer needs an explicit delta-minus-deltahat
+  bound; on w* and every schedule with delta - deltahat = O(1) the height-lock
+  and sparse-zeros lanes DO close together -- on w* the exact deficit equals
+  THEOREM T's published T5 lock margins bit for bit and deltahat grows like
   (4 log2 3 - 5) L_i = (1.33985...) L_i. THEOREM
   N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
   congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
   affine function of a_i -- no unknown on the right-hand side, index exactly
   2^(g_i+d_(i+1)), and the schedule determines nu(w) to precision
   sum(g_j+d_(j+1)), so there is no residual seed supply to price against the
-  per-window demand. THEOREM R2 (Candidate proof, own chain): the
-  super-critical wedge of H1 AND DIV* is dead ground -- the endpoint family
+  per-window demand. THEOREM R2 (Candidate proof, own chain; scope repaired
+  after the first independent cycle): the endpoint family
   w** (anchors L_i = ceil(5 t_i/8), single-zero gaps) is strong-H1 with a
   LINEAR threshold K(V), DIV*, E-law-compliant, aperiodic, and provably
   unrealized with beta(N) > (N-1)/43 - 1 (envelope + run law; certificate
   3^104 < 2^165); in the dead wide-gap corridor's (R, beta) coordinates the
-  whole wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 dies by the
-  same deficit functional (the corridor kill IS N1's kill in earlier
-  notation, and w** is its beta = 0 edge, R = 13/8 < 5/3, outside the
-  corridor's reach). Partition ruling: the archimedean channel kills exactly
-  the super-critical part of the class and is empty on the rest; N1(2) is
+  wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 has its kill
+  PROVED on two cells -- the corridor's R > 5/3 slice (deltahat channel) and
+  the endpoint edge (exact-delta channel) -- and CONJECTURED on the interior
+  pending the pd inventory + a delta-minus-deltahat control (w** is the
+  beta = 0 edge, R = 13/8 < 5/3, outside the
+  corridor's reach). Partition ruling (repaired): the exact-delta channel
+  kills exactly the super-critical part of the class and supplies only a
+  bounded floor on the rest (never "empty" -- N1(3)'s vacuity is
+  deltahat-scoped); the wedge-wide kill is proved on two cells and otherwise
+  conjectured pending the interior pd inventory; N1(2) is
   NOT a bound the class never meets; the digit-forcing branch stays open on
   exactly the sub-critical region, w* deep inside it. w_R calibration:
   deficit <= 0 through block 9, positive increasing from block 10
@@ -65,7 +73,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:21:44Z
-updated: 2026-08-01T00:19:28Z
+updated: 2026-08-01T03:42:47Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge
@@ -110,9 +118,14 @@ measured, DIV* margins, the forcing bounds as exact integer inequalities
 per block with least realizers audited by brute forward T, the sign-site
 (+1 deletion) rejected at every anchor, the sub-critical c = 1/2 control
 vacuous as N1(3) requires, the corridor-cell wedge algebra in exact
-fractions, and the w_R deficit trend to block 44 (schedule-only). Each
-driver takes its output-report path as argument and is exit-determining
-in the content sense.
+fractions, and the w_R deficit trend to block 44 (schedule-only). The
+three battery drivers take their output-report path as argument and are
+exit-determining in the content sense; deficit_trend.py is NOT -- it is
+display-only (no report path, no assertion accumulator; a corrupted floor
+routine survives it), a defect found by the first independent cycle. OPEN
+ITEM (exact repair shape, ~30 min): give deficit_trend.py an output path,
+exact expected landmarks incl. the range-edge block, assertions that
+control termination, and a mutation test firing per asserted quantity.
 
 ***
 
@@ -256,16 +269,30 @@ height ratio of LEMMA R is `x̂_t = Λ_t/2^t`),
    through the rational landmark `4/3` at block 13 — an earlier `→ 4/3`
    reading here was the `19/12 ≈ log₂3` approximation, corrected).
 
-**COROLLARY N1′ (the ruling).** The digit-forcing branch cannot be closed by any
-argument whose only input beyond the alignment congruences is an archimedean
-bound: by (4) every such argument is a statement about the sign of one scalar, by
-(3) it is vacuous wherever `δ̂ ≥ 1`, and by (5) the H1 re-anchor geometry drives
-`δ ≍ (4/3)L_i → ∞` on `w*`. **T5's lock vacuity and the sparse-zeros
-irrationality barrier are the same obstruction in two coordinate systems**, so
-their two deaths are one death. This closes a lane; it does not wall the kill.
-Untouched: forcing `F ≠ 0` from the residue's arithmetic (Corollary B's
-`2^L ∤ y_t+1`), from THEOREM N2's toll congruence, or from a genuinely 2-adic
-finiteness principle.
+**COROLLARY N1′ (repaired to the two-channel form after the first independent
+cycle; the original one-scalar ruling is refuted-as-stated).** There are TWO
+deficit scalars, not one: the exact carry-aware `δ(t,L) = ⌊log₂Λ_t⌋ − t − L`
+(N1(2)'s channel, and THEOREM R2's partition scalar) and the lower form
+`δ̂(t,L) = ⌊O_t log₂3⌋ − t − L` (N1(3)'s vacuity region and N1(4)'s lacunary
+gap). `δ ≥ δ̂` always, and the difference is UNBOUNDED with SIGN CHANGE on
+N1(4)'s own maximal zero-flanked domain: for the strict past `0^{t−8}1^7 0`
+followed by the maximal window `11` and exit `0`, `O_t = 7`,
+`C_t = 2059·2^{t−8}`, so `δ(t,2) = 1` while `δ̂(t,2) = 9 − t` — opposite
+signs, gap `t − 8 → ∞` (the verify cycle's exhibit, re-verified at the
+grading seat; `evidence/verify/lot3_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
+Consequently no class-wide "every archimedean argument reduces to the sign of
+one scalar" ruling holds, and ANY transfer between the two channels requires
+an explicit hypothesis bounding `δ − δ̂`. What SURVIVES at full strength: by
+(3) the δ̂-channel is vacuous wherever `δ̂ ≥ 1`; on single-zero geometric
+schedules the zero sparsity bounds the carry sum, so `δ − δ̂ = O(1)` there;
+and by (5) BOTH scalars diverge on `w*` (`δ` = THEOREM T's T5 lock margins
+bit for bit; `δ̂/L_i → 4log₂3 − 5`) — so on `w*`, and on every schedule with
+`δ − δ̂ = O(1)`, the height-lock lane and the sparse-zeros irrationality lane
+do close together. This closes the lane on that class, stated with its
+control hypothesis; it does not wall the kill, and it is not a statement
+about every archimedean argument. Untouched: forcing `F ≠ 0` from the
+residue's arithmetic (Corollary B's `2^L ∤ y_t+1`), from THEOREM N2's toll
+congruence, or from a genuinely 2-adic finiteness principle.
 
 **Resistance, named so a schedule can be tested.** A window resists the
 archimedean channel exactly when its growth surplus `⌊O_t log₂3⌋ − t` covers its
@@ -363,24 +390,34 @@ N1's critical surface in the limsup reading.
    deficit slope is `δ̂/A_i → log₂3 − R − β` (`A_i = Σ_{h<i}d_h`, Stolz–Cesàro
    `d_i/A_i → R−1`). The wedge
    `{R + β > log₂3} ∩ {3R − 5 − 2β < 0} ∩ {β < log₂3 − 1}`
-   is super-critical (killed by N1(2), via the `Λ`-form — for `β > 0` the
-   envelope alone is lossy by the zero count and the carry sum is required),
-   score-descending (anchors pd — the H1 side), and above `DIV*`'s density
-   floor. `leads/wide_gap_ratio_corridor`'s obstruction record already
-   carries the kill on its `R > 5/3` slice by the block-height and LOCK
-   instruments — **the same functional**: its sign `R + β − log₂3` is
-   `−δ̂`-slope, so the corridor kill is N1's kill in earlier notation. `w**`
-   is the `β = 0` edge (`R = 13/8 < 5/3`), the cell the corridor's
-   parametrization cannot reach (its H1 constraint `R < (5+2β)/3` forces
-   `β > 0` there). The pd inventory for general interior cells follows the
-   same suffix-maximum pattern and is a named routine gap — the two proved
-   cells (corridor slice, endpoint edge) already witness the class meeting.
-4. **The partition (the scope ruling this page's channel obeys).** The
-   archimedean channel — every argument N1(4) reduces to the sign of `δ` —
-   **kills exactly the super-critical part of `H1 ∧ DIV*` and is empty on the
-   rest** (N1(3)). `w*` sits deep in the immune region (slope `L_i/t_i → 1/4`
-   against critical slope `log₂3 − 1 ≈ 0.585`; margin `+(4log₂3−5)L_i`). So N1(2)
-   is **not** a bound the class never meets — it prunes real class ground —
+   has δ̂-super-critical slope, score-descending anchors (the H1 side), and
+   sits above `DIV*`'s density floor. REPAIRED SCOPE (first independent
+   cycle): the kill is PROVED on exactly TWO cells — the corridor's
+   `R > 5/3` slice (`leads/wide_gap_ratio_corridor`'s obstruction record,
+   by the block-height and LOCK instruments, whose sign `R + β − log₂3` is
+   `−δ̂`-slope — the δ̂ CHANNEL, distinct from N1(2)'s exact-δ channel) and
+   the `β = 0` endpoint edge `w**` (this theorem, by N1(2)'s δ-channel;
+   `R = 13/8 < 5/3`, the cell the corridor's parametrization cannot reach —
+   its H1 constraint `R < (5+2β)/3` forces `β > 0` there). The WEDGE-WIDE
+   kill is CONJECTURED, not proved: it needs (i) the general interior pd
+   inventory (the named gap — the suffix-maximum pattern is expected to
+   carry but is unproved there), and (ii) a `δ − δ̂` control on interior
+   schedules before either channel's kill transfers (for `β > 0` the
+   envelope alone is lossy by the zero count and the carry sum is
+   required). The two proved cells already witness the class meeting.
+4. **The partition (repaired — the exact-δ partition, two channels named).**
+   The partition scalar is the exact carry-aware `δ`: a word is
+   super-critical when `limsup_i[−δ(t_i,L_i)] = +∞`, and there N1(2)'s
+   δ-channel makes the seed's top bit unbounded — it kills exactly the
+   super-critical part of `H1 ∧ DIV*`. On the complement the δ-channel
+   supplies only a BOUNDED top-bit floor — "supplies no unbounded floor",
+   never "is empty": N1(3)'s literal vacuity is a δ̂-statement covering only
+   `δ̂ ≥ 1`, and the two scalars separate unboundedly (COROLLARY N1′'s
+   exhibit). `w*` sits deep in the immune region (slope `L_i/t_i → 1/4`
+   against critical slope `log₂3 − 1 ≈ 0.585`; margin `+(4log₂3−5)L_i` in
+   the δ̂ reading, and the T5 margins in the exact-δ reading — on `w*`'s
+   single-zero geometry the two channels agree to `O(1)`). So N1(2) is
+   **not** a bound the class never meets — it prunes real class ground —
    and what remains for the digit-forcing branch is exactly the
    **sub-critical region**: words whose growth surplus covers their depth rent
    cofinally, `w*` and every rent-compatible schedule among them.
