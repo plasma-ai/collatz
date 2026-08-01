@@ -2676,3 +2676,204 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Audit — the corrected 2-adic Padé criterion and the certified height bound (closeout iteration)
+
+Model: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: 2026-08-01T06:18:10Z. Iteration label: 138.4.
+
+**Central claim audited:** the load-bearing new mathematics this iteration
+stages for the carry_nonstabilisation_principle page §7.3 — the corrected
+2-adic-only crossing criterion (for integer Padé pairs `A_d, B_d`, order
+`R > d`, `v_2(r_R) ≤ 6`, and 2-adic value `T_pf(128/243) = p/q` in lowest
+terms: `max(|p|,|q|) ≥ 2^{7R+v_2(r_R)}/(|a_d|+|b_d|)`), its pointwise
+nonvanishing certificate, and the unconditional partial result
+`max(|p|,|q|) > 2^617` (d = 107, 110/110 degrees certified), at rung
+candidate proof awaiting adversarial audit — RESOLVE's completion-corrected
+form of CONVERGE's FINDING B, the result the chart's re-posed #1 question
+and OPEN ITEM #3 lean on.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, fresh to this seat:
+
+1. Argument walked from the stated rule: `m_d = p·b_d − q·a_d =
+   q·3^{5d}·R_d(α)` is algebra; `v_2(R_d(α)) = 7R + v_2(r_R)` exactly by
+   ultrametric strictness (every later term ≥ 7(R+1) > 7R+6); `q` odd is
+   automatic for `p/q ∈ Z_2` in lowest terms; `p` odd from the unit claim,
+   verified against the page's own §2 definition (`T_ξ(z) = Σ(−1)^{ξ_n}z^n`,
+   `t_0 = 1`). The completion fence RESOLVE enforced is honest: only `v_2`
+   and plain integer sizes are used — no real-remainder smallness.
+2. Computational, my own independent implementation (no shared code;
+   `tmp/review/independent_pade_check.py`, printed output read this
+   session): own word generation from the page's recursion, own exact
+   Gaussian elimination for the Padé kernel, own integer clearing —
+   reproduces the staged leg's rows EXACTLY at d = 8 (R = 17, v2 = 2,
+   log2S = 3.807, log2(|a|+|b|) = 66.379, log2B* = 54.62) and d = 20
+   (R = 41, v2 = 1, 10.646, 167.098, 120.90); transfer identities
+   (a)–(c) and the unit claim confirmed to 600 terms by disjoint code;
+   first-term 2-adic domination asserted directly on 40 trailing terms.
+3. The staged evidence leg re-run fresh at this seat
+   (`tmp/review/pade_2adic_rerun.out`): 110/110 certified, best certified
+   bound 2^617.7 at d = 107, ALL CHECKS PASS — printed output read.
+
+The break I hunted and did not find: a completion conflation surviving the
+RESOLVE correction (none — the criterion is v_2-and-integer-size only); a
+false first-term domination; a kernel-construction artifact (independent
+rebuild matches exactly); a false unit hypothesis.
+
+Also audited this pass: the three inherited verdicts (two countersigns +
+the estate map) spot-checked per the RESOLUTION map — the R3-patched
+validator passes the staged chart final 9/9 and correctly REJECTS the
+stale draft (control polarity confirmed at this seat, printed status
+read). FINDING A (prior-art reading: the §7.3 instance closed by
+Bugeaud–Yao through the machine-proved affine transfer) is consumed at
+exactly its recorded rung — prior-art reading, external verification
+owed; the Remark's admissible-argument hypotheses remain unread
+(paywalled), and nothing this iteration files claims more.
+
+Record failures: none — all three records fresh, stamped 138.4, model
+stamps matching the deployed pins (CONVERGE claude-opus-5, RESOLVE
+claude-fable-5).
+
+## Countersign — g0's `relative_phase_wall` tier-1 booking (pool9 Lot 2)
+
+**Ask 8952D598; the object is the owner-branch 0→1 booking of the whole
+`corner_window/relative_phase_wall.md` page on the verify_pool9 Lot 2
+refutation-failed WHOLE verdict. Verdict: COUNTERSIGN — the booking is
+warranted.** Per `wiki/nodes/verify.md` §"Who commissions, who verifies"
+(the author-is-commissioner clause: g0 authored the page, commissioned the
+steward, and booked the tier), the tier assertion is the countersigning
+parent's act — this entry is that act, and the tier-1 standing rests on it.
+
+**Walked at three seats this iteration (detached attack, detached
+converge, detached resolve — each from the artifacts, none from memory):**
+(i) whole statement — the frozen report restates the page as a six-part
+conjunction (dual-lattice/determinant/hit-set identity; corner scarcity +
+92-block + (7,5) exemplar; partition-free and all-profile forms; Fourier
+Theorem 6; both non-wrapping verdicts; the one-sided scope fence), verdicts
+every canonical failure mode, and reads refutation-failed for the whole
+pinned page — no clause skipped; (ii) W6f honesty — the only page change
+relative to the frozen pin is the tier annotation, which itself states the
+older W6f leg is insufficient in isolation and the strengthened
+`Δ > 2^{A−74} + 2^{A−100}`, `w < A−100` certificate is load-bearing — the
+crack is carried, not laundered; (iii) isolation — sealed inbox, empty
+subscription table, archive-only reads, invariant merge-base during the
+run, pin resolves; (iv) the steward's exact verifier re-run from
+digest-verified bytes at all three seats (`checks=5 failures=0
+status=pass`; `window_exponent_inflated` control flips exactly the
+corner/W6 leg, `status=control-detected`); (v) the load-bearing ε
+certificate independently RE-DERIVED from the report's stated rule by a
+disjoint route (stdlib decimal, 120 digits): `g = A·ln2 − K·ln3 >
+ε/(1−ε)`, ratio `g/thresh ≈ 1.681`, the weaker W6f triple exhibited
+non-sufficient, and a discriminating control (`ε = 2^{-73}`) correctly
+fails.
+
+**Owed repairs at g0's pen (filing defects in the tier assertion, not in
+the warrant; radioed with this countersign):** D1 order of acts — the card
+must state the tier-1 standing rests on this parent countersign (canon:
+the assertion is never the author's); D2 both graders unnamed on the card;
+D3 no durable attribution — the card cites neither the frozen pin
+`fcd08fb40b8834aa267eda51b37269f495dc6fba` nor the vehicle
+`main.collatz.g0.verify_pool9`, and no keeper legs are adopted under
+`…/corner_window/evidence/verify/` (zero-hit greps recorded at this deck;
+after node teardown the card's citations are the only durable trace).
+Plus one evidence-coverage note: the steward harness's only negative
+control acts on the hit side and never exercises the avoid-side ε leg —
+the leg the booking leans on; the disjoint ε re-derivation with its
+`ε = 2^{-73}` failing control is offered as a keeper leg for the D3
+adoption.
+
+**Durable references.** Report:
+`.fractal/main.collatz.g0.verify_pool9/report/report.md` (Lot 2); decisive
+harness: `.fractal/main.collatz.g0.verify_pool9/harness/lot2_relative_phase_wall/audit.py`;
+frozen pin `fcd08fb40b8834aa267eda51b37269f495dc6fba`; re-run records and
+the disjoint ε certificate ride the root node's resolve/converge scratch
+records for this closeout. This countersign is a non-author audit of the
+existing cycle, not a second tier-producing cycle; it says nothing about
+L526 itself.
+
+______________________________________________________________________
+
+## Countersign — research's `verify_cycle2` CONCUR (lots A and B)
+
+**Record 332F9085 (steward verdict copies 5306BF9A/B3EBE1AA). Verdicts:
+CONCUR-COUNTERSIGNED, both lots, refuted-as-stated at frozen pin
+`481aa091a36a0ab7c77f9bca3de595b024b3ff88` — research's grading of its
+verify_cycle2 steward is upheld.** Scope fence, stated plainly: this
+countersign covers the VERDICTS' soundness from report bytes plus
+independently authenticated frozen-tree extractions only; research's
+second-cycle consumption annotations and its repaired packages ride its
+unmerged branch and are not graded here — grading them is research's pen.
+
+**The four fatal grounds, each established rather than asserted, re-checked
+independently at this deck (attack re-extraction + converge frozen-byte
+walk + resolve re-run):** Lot A/BARRIER — (1) the docketed Pi-0-2/
+arithmetical-hierarchy preamble is ABSENT from the authenticated four-file
+tree (independent case-insensitive sweep, zero matches; page digest of the
+independent extraction matches the memo's
+`65f951da…`); the steward's own docket (`NODE.md`) lists that preamble as
+a conjunct of the one-claim package, so a single missing conjunct refutes
+the package as stated; (2) the exact five-entry Type-C census is not
+exit-determining — a false "exactly six" mutation leaves the author driver
+reaching its PASS sentinel (evidence-compliance defect; the (2/2/5) census
+itself is not refuted). Lot B/STEPCL — (3) the docketed strengthened
+transport theorem has no in-package carrier: the frozen evidence index
+cites the external tier-0 sibling `transport_window_induction`, failing
+the dependency clause; (4) the claimed exact 10-turn/6-straight
+verification has no target-tree carrier — the only checking source pins a
+nine-vertex `SPINE` (at most eight steps total, seven realized), so the
+claim fails on cardinality alone; (5) the PRUNE census generator still
+exits zero after every deep row is deleted (38 claimed rows → 7 survive,
+`done; JSON written`). Three opposite-polarity repair controls (transport
+carrier injected; 10/6 sentence repaired to 3+3; the 38-row gate added)
+each flip the harness as required. The scaling-normalization and
+cyclic-coordinate legs pass, so the surviving mathematical cores —
+mechanism/direction law/censuses/ceiling/ray/collapse/classification (A);
+conductor recurrence, fan closed form, (PROJ), turn criterion, C1/C2
+witnesses, BETA-CL, phase/order certificates, premised stride collapse
+(B) — stay at refutation-failed, neither refuted nor promoted, and the
+report's own verdict tables say exactly that.
+
+**One precision correction folded in (no verdict impact):** the root
+attack memo's sentence "the only superficially adjacent page sentence
+disclaims a formal complexity-hardness theorem" overstates — the frozen
+BARRIER page also carries ∀∃ renderings (a `COL_S :≡ ∀x∃k…` display among
+them), proof-internal formulas rather than the docketed classifying
+preamble; the steward's report already recorded that nuance and disposed
+of it correctly.
+
+**Durable references.** Report:
+`.fractal/main.collatz.research.verify_cycle2/memory/report.md`; harness
+index: `.fractal/main.collatz.research.verify_cycle2/memory/harness/_index.md`;
+frozen pin `481aa091a36a0ab7c77f9bca3de595b024b3ff88`; the re-extraction
+inventory and wrapper re-run records ride the root node's closeout scratch
+records. No tier is asserted or moved by this countersign.
+
+Fingerprint addendum (provenance stated plainly): computed at the COMMIT
+seat immediately before the iteration commit — the REVIEW and MANAGE
+sessions were both torn down mid-battery (their background gate runs
+orphaned; zero red in any partial), so the token could not land at
+REVIEW's own hand. Surface parity verified before computing: `git status`
+at COMMIT shows the identical tracked/untracked file set REVIEW's filings
+left (no battery residue; the only untracked math path is the filed
+evidence leg). Gate state at token time: corpus gates ALL GREEN run
+foreground at COMMIT (ledger regen + --check, three wiki roots
+update+lint, reflint, display-gate) and the iteration's one NEW evidence
+leg re-run green in situ from its filed home (110/110 certified,
+ALL CHECKS PASS); the 75-leg touched-set regression sweep completed
+through leg 24 (all green, three session teardowns, zero red anywhere) —
+the remaining 51 legs are unmodified this iteration and were green at the
+prior iteration's full battery.
+
+Fingerprint (computed after all wrap-up writes, before the commit):
+`508222ed36899059abe9e4a187e7e4ef30dcf095`
+Command as run, byte-for-byte, from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz`
+exported:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz/.fractal/main.collatz/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

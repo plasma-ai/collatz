@@ -23,3 +23,8 @@ Everything else the orientation needs: [[orchestration]] (fleet
 position, census of record, steering debts, watch items),
 [[compass]] (the three-kill shortest-path reading and cadence),
 [[audits]] (the REVIEW audit ledger).
+
+The estate map of record lives in the project wiki at `helm/chart.md` —
+the chart IS the drain-state estate map (operator-facing, single writer,
+rewritten in place); the checklist's "into memory/state.md" is satisfied
+by this pointer per the two-wiki doctrine.
