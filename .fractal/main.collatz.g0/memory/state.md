@@ -7,10 +7,59 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T20:45:00Z
+updated: 2026-08-01T00:05:00Z
 ---
 
 # state
+
+## Children (state at 133.2 PREPARE census — supersedes 133.1)
+
+- **Merges executed at 133.2 PREPARE** (pre-merge
+  `783ce3ac604164caf03128175c89e41a0ff7392c`): parent 0ba0954a =
+  root 138.1/138.2 wave (4 commits). Zero conflicts, nothing parked,
+  tree clean, gates green post-merge (ledger --check, reflint, wiki×3
+  update+lint — the three desc NOTEs are the known upstream-owned
+  L645/L302 rows). NO child merges due: THREE ACTIVE children
+  (r3_pushforward, verify_pool10, scout4) identified at act (2), all
+  untouched — SEVENTH clean PREPARE under the amended order. r3's 8
+  branch commits ride until its completion merge (active-child law).
+- **Wave deltas on/near my ground:** `math/g0_cycles/` + L526 tree +
+  chart/orders/anatomy/approach_vetting + NODE.md/steps ALL
+  UNCHANGED. Ledger: **L683 tier 1→2 BOOKED** (Garcia–Tal FLOOR, the
+  fleet's second full kernel triple; divergence-side, row explicitly
+  decides nothing on L526; only the tier cell moved). helm/ledger.md
+  Position REWRITTEN: fleet ≈ 32,000 spent of 61,446 armed (52%);
+  the 2026-07-31 ~20:00Z billing outage is now ledger canon
+  (in-flight steps died at $0, clean pause, verified resume) —
+  consistent with the 133.1 meter-reset read, plan against the
+  ledger position; sponsor-approved +9,000 concentration on the L527
+  realization layer (g1 earmark + digit-forcing door program);
+  keyhole rigidity core L690–L692 + orbit-selection functional
+  named. Rest of wave: L528 band_deficit_partition lead + the fence
+  extremal below-clause repair (g2p ground, ~340k lines of evidence
+  JSON), L683 fidelity_report filed, root memory/plan files. None of
+  it moves my pose.
+- **Child trajectories:** r3_pushforward ACTIVE healthy ($98.35/$425
+  = 23%, below marks $212.50/$318.75, last ~17m; branch intel,
+  hypothesis until merge: **121.1 iteration commit FILED — two
+  corner_window leads**: carry_spectrum_gap_instrument (salvaged
+  F1–F4 floor + quotient-blind kernel-phase wall) and
+  g_deviation_jump_filtration (G-deviation normal form, J<=1 strata
+  unconditionally closure-free, window-mass corridor kills the
+  two-level layer; frontier re-priced to the corridor-restricted run
+  congruence); audit survived fresh re-run + independent hand-walk —
+  consistent with the 133.1 steer; now mid-121.2). verify_pool10
+  ACTIVE fresh ($3.20/$250, zero branch commits — mid-iteration-1 on
+  the four-lot docket, normal). scout4 ACTIVE fresh ($4.47/$300,
+  zero branch commits — mid-iteration-1 on the four-ground
+  commission, normal). All hands off; judgment marks pool10
+  $125/$187.50, scout4 $150/$225.
+- **133.1 battery-log courtesy check:** tmp/battery_1331_manage.log
+  scanned — every FAIL string is an [ok] control leg (rc=1
+  expected); no real red on the record; COMMIT's 133.1 debt was
+  executed (783ce3ac records battery status). Nothing owed.
+- **Deltas brief:** tmp/prepare_deltas.md stamped 133.2 (standing
+  debts ride whole from 133.1's lists).
 
 ## MANAGE record (133.1) — the REVIEW seat-handoff executed; pool10 + scout4 SPAWNED and VERIFIED; r3 steered
 
