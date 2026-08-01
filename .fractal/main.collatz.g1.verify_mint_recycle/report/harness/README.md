@@ -11,6 +11,7 @@ $PY "$ROOT/report/harness/recurrence/check_recurrence.py"
 $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py"
 $PY "$ROOT/report/harness/l604card/check_l604card.py"
 $PY "$ROOT/report/harness/l605card/check_l605card.py"
+$PY "$ROOT/report/harness/subkappa/check_quantifiers.py" --max-word-length 10
 ```
 
 The pinned nested-hit clause is deliberately exercised by a red-capable
@@ -53,6 +54,10 @@ certificate is `64 <= 729`.  Both controls deliberately exit nonzero:
 ! $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py" --negative-control
 ! $PY "$ROOT/report/harness/l604card/check_l604card.py" --negative-control
 ! $PY "$ROOT/report/harness/l605card/check_l605card.py" --negative-control
+for CASE in dictionary tape saturation quantifier; do
+  ! $PY "$ROOT/report/harness/subkappa/check_quantifiers.py" \
+    --max-word-length 10 --negative-control "$CASE"
+done
 ```
 
 The RECURRENCE scope counterexample alone is rerunnable with:
@@ -110,3 +115,7 @@ repaired, the corresponding reproducer goes red.
 The L604 and L605 generation routes, exact-arithmetic scopes, defect mutations,
 and named failing inputs are detailed in `l604card/README.md` and
 `l605card/README.md`.
+
+The SUBKAPPA/L601 quantifier reproduction, its residue-first disjointness, the
+singleton-inventory negative control, and both author-gating mutations are
+detailed in `subkappa/README.md`.

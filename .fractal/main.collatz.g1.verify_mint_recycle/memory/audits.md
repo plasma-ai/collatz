@@ -276,3 +276,106 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Fable 5 (claude-fable-5) — 2026-08-01T07:31:00Z — 157.1
+
+Central product: `report/report.md` SUBKAPPA section ((a)–(e) + Verdict,
+refuted-as-stated on the name-resolution and evidence-gating surfaces),
+with the tracked harness `report/harness/subkappa/`
+(check_quantifiers.py, audit_author_gating.py, README.md), the harness
+aggregate README update, and the Batch-ordering/Header/Independence
+reconciliation (three spares handed up as not reached in this pass; the
+honest post-filing 64CF39A3 read recorded).
+
+Verdict: **SURVIVED** — not refuted by this pass.  Every load-bearing
+leg was re-run fresh from this seat's own `git archive` extraction
+(`tmp/audit/157.1/`), judged by printed output, and both exhibited
+gating attacks were reproduced with this seat's own hand-written
+mutations, not EXECUTE's runner or copies.
+
+What was re-run and re-derived fresh:
+
+- Resolution probe from my own extraction: case-insensitive
+  sub_kappa/sub-kappa/subκ grep over the pinned `math/lemmas.md`, the
+  full pinned L601 tree, and the pinned tape_infinitude_form lead —
+  zero matches, rc 1, matching the report's as-filed resolution defect.
+- Author baseline from frozen bytes: `main.py` rc 0, pd counts
+  43/64/69/113/170/183 and first-row ones count 33 — the exact values
+  the report attacks.
+- MY OWN mutation A (pd inventory truncated to `pd[-1:]` in
+  h1_implies_div_check.py): every orbit printed `1 pd times`, gap 0,
+  yet `[ok] (b) pd times recur` and `TAPE-INFINITUDE EVIDENCE: ALL
+  CHECKS PASS`, rc 0 — DEFECT REPRODUCED.  Mechanism read from pinned
+  code: line 65-66 gates `all(v[1] > 0)` — existence standing in for
+  the labeled recurrence quantifier.
+- MY OWN mutation B (`R ^= 1` inserted after the line-106 assert in
+  tape_infinitude.py): first-row ones tally 33 → 32 (and 95 → 94)
+  while `main.py` stayed rc 0 with ALL CHECKS PASS — the exact printed
+  table metrics carry no gate; DEFECT REPRODUCED.  Red control (my own
+  `xs[N] + 1` corruption of the identity gate in
+  divergence_is_positional.py): rc 1 with 120 mismatches per seed — the
+  defect channels are specific, the evidence is not a cannot-fail
+  wrapper.
+- Tracked harness from the delivered path with bare python3: positive
+  leg rc 0 with the report's exact counts (2,046 words / 2,044 prefix
+  compatibilities / 256 roundtrips / 9 saturation seeds / 518
+  quantifier checks); all four negative controls rc 1 at the named
+  inputs (word `(1,)` vs false residue 0; seed 6 vs false 7; boundary
+  `2^16-3` vs injected +1; singleton pd inventory {3} at K=4).
+  `audit_author_gating.py` against my own extraction: rc 0 printing
+  DEFECT REPRODUCED for both green-after-corruption defects plus the
+  red control.  Code inspection: negative controls inject false
+  expected values into the live computation path (no hardcoded exits);
+  the residue-first + closed-carry route is genuinely disjoint from the
+  author's word-first affine lift.
+- Restatement fidelity spot-checked against the pinned L601 page: the
+  TIF* equivalence, WordH1 literal quantifier convention (line ~190),
+  H1-implies-DIV* collapse (~200-206), redundancy sentences, and
+  finite-support/positive-integer clauses are all present as restated;
+  the (c) chain (finite-support unique realizer with no quantifier
+  swap; exact sandwich transfer; H1 + kernel pd-recurrence →
+  unbounded → injective → divergent) checks by hand.
+- (e) live reads re-performed: parent tip
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` (moved outward from the
+  five-row filing's d86ffc43; both recorded in the report; merge-base
+  unmoved at the pin — no isolation impact); L379 and L577 proved|1,
+  L601 proved|0, L527 and L529 open — matching the report; the dual
+  reading is grounded in L601's pinned frontmatter
+  `depends_on: [L527, L529, L577, L379]`.
+- Contract: all six SUBKAPPA headings at report lines 1261-1489; the
+  16-item walk corresponds one-for-one, in order, with the canon
+  section's 16 bullets; verdict words in full; no
+  TODO/TBD/pending/placeholder strings; header roots extended;
+  independence carries the continued-PREPARE isolation facts and the
+  honest post-filing 64CF39A3 read.  All four claimed radio sends exist
+  in the sent log (P10 5C864323, 499D2533, 72FFF54F; P6 A735172D).
+
+No overstated sentence found: the survival list is qualified to the
+(c) derivations and cited kernel rows, and the report's "stops at that
+complete spare, as required" is accurate — the seed's EXECUTE step
+mandates one docket row per pass ("one row discharged whole"), which
+overrides the 157.1 plan's four-spare-plus-closeout ambition.  Process
+notes for the next PLAN, no correction required: (i) three spares
+(MPLUSN, UNDERCUT, L614RECHECK) remain open — pose one per pass under
+the seed law, then the closeout; (ii) the plan's "closeout
+unconditional this iteration" clause was unsatisfiable under the seed's
+one-row law and should not be re-posed in that form; (iii)
+`report/harness/subkappa/__pycache__/` is git-ignored (checked) — no
+commit pollution.
+
+FINGERPRINT: (appended below after all writes.)
+
+FINGERPRINT (157.1): token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-stream hash — the corpus surface carries no tracked diff and
+no untracked file outside the excluded node tree and memory; the report
+and harness live under the node tree, outside this hash by design).
+Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`
+exported first:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

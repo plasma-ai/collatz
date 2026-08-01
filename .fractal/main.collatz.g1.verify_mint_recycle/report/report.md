@@ -1,4 +1,4 @@
-# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, and L605CARD
+# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, L605CARD, and SUBKAPPA
 
 ## Header
 
@@ -24,13 +24,17 @@
     (`_index.md`, `evidence/_index.md`, and `evidence/main.py`);
   - `math/g1_tower/L605_toll_selected_subcritical_family/`
     (`_index.md`, `evidence/_index.md`, and `evidence/main.py`);
-  - `math/g1_tower/L601_tape_infinitude_form/` and
+  - `math/g1_tower/L601_tape_infinitude_form/`
+    (`_index.md` and the complete `evidence/` tree) and
     `math/spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/`
-    (targeted frozen spare-path probe only);
+    (`_index.md`), for the bounded `sub_kappa` resolution probe and the L601
+    terminating-tape quantifier audit as its plan-designated plausible
+    referent;
   - `math/lemmas.md` for the cited rows.
 - Live dependency surface read at verdict filing:
   `git show main.collatz.g1:math/lemmas.md`, at parent tip
-  `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e`.
+  `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e` for the five primary rows and
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA.
 - Live dependency card read at verdict filing:
   `git show main.collatz.g1:math/g1_tower/L577_anchor_clearance_reduction/_index.md`.
 - Verification law read from `wiki/nodes/verify.md` in this worktree.
@@ -83,7 +87,22 @@ one unread arrival from the
 commissioning parent, UUID `64CF39A3`, subject
 `Re: REFUTATION PDHORIZON: displayed 12.2394... constant is false`, priority
 10.  It was not a KILL/STOP subject, so its body was not opened and no reply or
-action was taken before verdict filing.
+action was taken through the five-primary-row verdict filing.  At the continued
+run's PREPARE, after that filing had discharged the original seal, the message
+was opened.  It was only an acknowledgment that the parent would treat the
+displayed PDHORIZON decimal as refuted and retain separately certified exact
+inequalities and the `<12.24` consequence; it contained no directive and bears
+on no spare.  SUBKAPPA's EXECUTE-entry metadata check showed zero unread and one
+total inbox message and did not reopen the body.  The subscription table again
+returned `[]`.
+
+The continued PREPARE independently re-read all four isolation facts from
+command output: the worktree was committed-clean with no `MERGE_HEAD` and no
+merge commit; `git merge-base HEAD main.collatz.g1` remained
+`aca633b3f2da7d2e677e98f97ccf10bf3372f157`; that pin resolved; and a targeted
+`git archive` extraction of `math/lemmas.md` succeeded.  SUBKAPPA then used a
+new targeted archive extraction for the L601 and tape-lead roots, never claim
+working-tree bytes.
 
 ## RECURRENCE (a) Restatement
 
@@ -1239,6 +1258,245 @@ false selector count are all accepted as green; additionally, the declared
 L604 dependency does not pass this batch.  The restricted-family mathematics
 itself survived the independent attack.
 
+## SUBKAPPA (a) Restatement
+
+The commissioned spare is the **sub_kappa terminating-tape quantifier audit**.
+The name is part of the subject: it should resolve to a symbol, law, or
+artifact on the permitted frozen surfaces.  A case-insensitive probe for
+sub_kappa, hyphen/space variants, and corresponding Greek-kappa variants over
+the pinned ledger, complete pinned L601 tree, and pinned door-facing
+tape_infinitude_form lead has zero matches.  The row therefore has no exact
+named mathematical object at the pin.  Following the commissioned fallback,
+the rest of this section audits L601's terminating-tape statements as the
+plausible referent without equating L601 with the missing name.
+
+For an infinite parity word w=(omega_k), L601 defines O_N as the number of odd
+letters before N, the carry recurrence
+
+    C_0 = 0,   C_(N+1) = 3^(omega_N) C_N + omega_N 2^N,
+
+the compatible residues R_N = -C_N 3^(-O_N) modulo 2^N, and their 2-adic limit
+nu(w).  With
+
+    S_N = sum_(k<N) omega_k 2^k 3^(-O_(k+1)),   P_N = 3^O_N / 2^N,
+
+the page claims C_N=3^O_N S_N and, for every positive integer seed n realizing
+w,
+
+    x_N = P_N(n+S_N),
+    P_N(1+S_N) <= x_N <= n P_N(1+S_N).
+
+Thus DIV*(w) means P_N(1+S_N) tends to infinity and is equivalent to x_N
+tending to infinity for each fixed n>=1.
+
+The terminating-tape quantifiers are:
+
+1. for every w, nu(w) is a nonnegative rational integer exactly when its
+   binary expansion has finitely many nonzero digits;
+2. for every w satisfying DIV* and H1, finite support of nu(w) gives a
+   positive integer realizer whose orbit is divergent and satisfies H1, while
+   every L527 counterexample gives such a word;
+3. consequently L527 is equivalent to TIF*: every DIV*-and-H1 word has
+   infinitely many nonzero seed digits;
+4. WordH1(w) has the literal order “for every V, there exists K, for every
+   k>=K,” followed by the implication “WordIsPd w k -> V < runDepth w k”;
+   it is deliberately vacuous if pd positions are eventually absent; and
+5. on natural realizers H1 alone implies divergence, so DIV* is redundant in
+   TIF*: equivalently, every H1 word has an infinite-support seed.
+
+This is an equivalence, not a reduction and not a proof of L527.  The evidence
+surface claims only bounded exhibits: exact affine lifts and tabulated residue
+metrics, 120 prefix identities for nine seeds, finite template magnitudes, a
+finite-orbit H1/divergence sanity face, and two adopted bounded verifier
+scripts.  It expressly says that the finite tables prove no infinite
+nontermination result.  The evidence index says main.py exits zero iff every
+assertion holds, while the driver promises a nonzero exit on any assertion or
+check failure; one such check is labeled “pd times recur on every tested
+orbit.”
+
+## SUBKAPPA (b) Checklist
+
+1. **"almost all" quietly upgraded to "all" — not found in the
+   mathematics.**  The proof quantifies over every word by compatible residues
+   rather than extrapolating a density-one class.  The evidence recurrence
+   label has a separate quantifier defect below.
+2. **Induction that presupposes termination — not found.**  Tape termination
+   is an explicit antecedent in one implication, never an induction
+   hypothesis smuggled into TIF*.
+3. **Probabilistic or averaging heuristics presented as proofs — not found.**
+   The approximately one-half bit densities are fenced as a finite exhibit.
+4. **Circular use of a statement equivalent to Collatz — not found in the
+   terminating-tape derivation.**  L527 is the target of an iff, not assumed
+   true.  The H1-to-divergence argument uses pd recurrence, not the
+   no-counterexample conclusion.
+5. **Exceptional sets dropped from density arguments — not applicable.**  No
+   density inference proves the result, and the eventually-pd-free word class
+   is explicitly retained under implication-form H1.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers
+   — not found.**  A word is passed to an ordinary integer only when its
+   compatible 2-adic seed has finite nonzero support; no arbitrary 2-adic
+   orbit is transported to the positive integers.
+7. **Finite verification (~2^71) cited as more than base-case coverage — found
+   on the recurrence evidence label, not in the theorem proof.**  The code prints “pd
+   times recur” but gates only all(v[1] > 0), existence of at least one sampled
+   pd position.  After every computed pd list was truncated to its single
+   terminal point, all six rows printed “1 pd times,” yet the check and
+   aggregate driver remained green.  The residue tables themselves are
+   correctly fenced as finite and are not used to prove TIF*.
+8. **Convergence of a relaxed or averaged system standing in for the actual
+   orbit — not found.**  The exact identity is checked against actual shortcut
+   iterates; abstract words enter only the explicitly 2-adic formulation.
+9. **Model-class transport instead of entailment — not applicable.**  No
+   axiom-system or certificate-class extension is classified.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — not found in the mathematical statement.**  The page repeatedly limits
+    template numbers to checked prefixes.  The ungated exact table values are
+    a reproducibility defect, not an infinite-uniformity inference.
+11. **Consequence sentences are claim surfaces — attacked.**  “H1 implies
+    DIV*,” “the hypothesis pair collapses,” and “every H1 word has an
+    infinite-support seed” survive the derivation in part (c).  The evidence
+    consequence “pd times recur” does not survive its mutation gate.
+12. **Sequence quantifiers carry inventory bounds in the claim text — found on
+    the evidence gate.**  The card states H1's full pd-position inventory and
+    pd-free convention.  h1_implies_div_check.py replaces recurrence
+    (for every K there exists k>=K) by a nonempty-list test; its label outruns
+    its gate.
+13. **Reproducibility notes are claims — refuted on two outputs.**  Six named
+    scripts reran successfully from fresh pinned bytes, but success is not
+    adequately gated.  Truncating each pd inventory to one point remains
+    green.  Separately, flipping the computed residue's low bit after the
+    existing assertions changes every exact printed one-bit tally (for example
+    33 becomes 32 in the first table row) while main.py still prints its
+    all-checks-pass line.  A false exact identity does go red with 120
+    mismatches per seed, so the reproducer is not a cannot-fail wrapper.
+14. **Verdict words spelled in full — satisfied here.**  This report uses
+    refutation-failed and refuted-as-stated in full.
+15. **Certified-bracket functions fail loudly — not applicable.**  No capped
+    enclosure routine carries a claim; integer powers and Fraction values make
+    the checked comparisons exact.
+16. **A harness leg with no failing input is decoration — found twice on the
+    author surface.**  The named one-point inventory should falsify recurrence
+    but passes, and a low-bit-corrupted residue should falsify the exact table
+    but passes.  The preserved verifier harness has a red singleton-inventory
+    control at {3}, K=4, while the author's exact-identity gate rejects the
+    named x_N+1 corruption.
+
+## SUBKAPPA (c) Weakest steps
+
+1. **Finite support gives one integer realizer, with no quantifier swap.**
+   Prefix compatibility gives a unique residue R_N modulo 2^N realizing the
+   first N letters.  If nu(w) has finitely many nonzero digits, write it as one
+   fixed n in the nonnegative integers.  Then R_N is congruent to n modulo 2^N
+   for every N, so the ordinary orbit of this one n, not a sequence n_N,
+   realizes every prefix and hence all of w.  If DIV* holds then n is not zero,
+   since the all-even word has P_N(1+S_N)=2^(-N) tending to zero.  Conversely,
+   the parity word of a natural seed has R_N congruent to n for every N, hence
+   nu(w)=n and finite support.
+2. **The divergence transfer is exact and uniform only in the fixed seed.**
+   Substitution of C_N=3^O_N S_N in the cylinder identity gives
+   x_N=P_N(n+S_N).  For fixed n>=1, positivity of P_N and S_N gives the stated
+   sandwich; therefore either sequence tends to infinity exactly when the
+   other does.  Together with step 1, this maps finite-support
+   DIV*-and-H1 words to L527 counterexamples and every such counterexample
+   back, proving the iff without assuming its truth.
+3. **The H1 quantifiers really imply divergence.**  Fix V>=0.  H1 chooses K
+   such that every pd k>=K has depth greater than V.  Pd recurrence then
+   chooses such a k, giving 2^(V+1) dividing x_k+1 and
+   x_k>=2^(V+1)-1; hence the orbit is unbounded.  A repeated value in a
+   deterministic orbit makes the tail periodic and the orbit bounded, so an
+   unbounded orbit is injective.  An injective sequence in the nonnegative
+   integers tends to infinity because only finitely many values lie below any
+   fixed bound.  The zero orbit fails H1.  Thus every finite-support H1 word is
+   a positive realizer and automatically has DIV*; an infinite-support word
+   already satisfies the tape conclusion.  This preserves the order
+   “for every V, there exists K, for every k.”
+
+## SUBKAPPA (d) Strongest attack
+
+The first attack was resolution.  The command-line-bounded probe of the pinned
+ledger, full L601 root, and source tape lead returned no occurrence of the
+commissioned sub_kappa name under any normalized spelling.  This is an
+as-filed defect: a reader cannot identify the named subject without crossing
+the sealed path boundary.
+
+The strongest content attack targeted recurrence rather than re-running a
+favorable sample.  In a copied frozen evidence tree, every computed pd list
+was replaced by pd[-1:].  Output then reported one pd time and zero inter-pd
+gap for each of six seeds, but line 65's gate all(v[1] > 0) still printed “pd
+times recur on every tested orbit,” the local verdict remained PASS, and
+main.py exited zero with its aggregate all-pass line.  An existential witness
+is therefore accepted for a recurrence quantifier.
+
+A second isolated mutation flipped the low bit of every computed R_N after the
+realization and pre-mutation count assertions.  All ten displayed one-bit
+counts changed, including 33 to 32 in the first row, while the aggregate still
+exited zero.  In contrast, replacing the exact identity's right side by x_N+1
+produced 120 mismatches for every seed and a nonzero exit.  The two defects are
+specific ungated result channels, not an inert mutation runner.
+
+Fresh baseline output for main.py, its three leaves, and both adopted verifier
+scripts was read; all six returned zero at explicit bounds.  The structurally
+disjoint reproduction at
+.fractal/main.collatz.g1.verify_mint_recycle/report/harness/subkappa/check_quantifiers.py
+enumerates residues first and builds the word dictionary by brute-force
+shortcut iteration, whereas the author starts from a word and affine-bit-lifts
+its residue.  It checked 2,046 word rows, 2,044 prefix compatibilities, 256
+finite-tape roundtrips, and the nine saturation seeds 2^N-1, 2^N-3, 2^N-5 for
+N=16,32,64.  Its named red inputs are word (1,) against the false residue 0,
+seed 6 against the false reconstruction 7, boundary seed 2^16-3 against an
+injected +1, and singleton pd inventory {3} against recurrence at K=4.  Thus
+every load-bearing subleg is red-capable.  None of these bounded computations proves TIF*; the direct
+derivation in part (c) is what survived the mathematical attack.
+
+Exact reruns from the worktree root are:
+
+    PY=python3
+    ROOT=.fractal/main.collatz.g1.verify_mint_recycle
+    $PY "$ROOT/report/harness/subkappa/check_quantifiers.py" --max-word-length 10
+    for CASE in dictionary tape saturation quantifier; do ! $PY "$ROOT/report/harness/subkappa/check_quantifiers.py" --max-word-length 10 --negative-control "$CASE"; done
+    $PY "$ROOT/report/harness/subkappa/audit_author_gating.py" "$FROZEN/math/g1_tower/L601_tape_infinitude_form/evidence"
+
+The extraction command and exact-arithmetic discipline are recorded in
+report/harness/subkappa/README.md.  Fresh outputs and mutation manifests are
+under this node's tmp/execute/157.1 scratch record; the runnable harness is
+preserved on the tracked report surface.
+
+## SUBKAPPA (e) Dependencies
+
+The live ledger was read from committed parent bytes at
+e24c889429b39bf2fca01a5f1a312d8d18ce4a16.  It records L379 and L577 as
+proved|1, with no stale mark.  L379 supplies the fenced hop identity used in
+the broader positionality inventory; L577 supplies, in particular, the exact
+eventually-always H1 quantifier and pd-anchor recurrence.  There is no
+batch-internal citation and no citation cycle.
+
+L527 and L529 are recorded live as open.  On the substantive reading they are
+not premises: L527 is the refutation target whose statement is being
+re-expressed, and L529 contributes the definition of divergence, not the claim
+that no divergent orbit exists.  The recurrence theorem hosted in L527's
+statement module can equivalently be read from live L577(F), so the proof above
+does not assume L527.  Under a literal reading of L601's frontmatter
+depends_on list as declaring every listed row load-bearing, part (e) would
+instead fail because L527 and L529 are open.  This dual reading is filed for
+the commissioner; the row's verdict does not depend on choosing between them.
+
+L601 itself is the audited plausible referent, not a premise.  The page's named
+phi_conjugacy_dictionary/_index.md artifact exists at the pin by a targeted
+git cat-file existence check; its contents and the published conjugacy
+identification are not needed for the elementary terminating-tape quantifier
+chain re-derived here.
+
+## SUBKAPPA Verdict
+
+**refuted-as-stated.**  The commissioned sub_kappa subject does not resolve on
+any permitted pinned surface.  On the plan-designated L601 plausible referent,
+the claimed recurrence exhibit accepts a singleton pd inventory and the
+claimed exact residue-table outputs accept corrupted metrics while both still
+print aggregate success.  These are distinct evidence-surface defects.  The
+finite-support realization, exact divergence transfer, TIF* equivalence,
+literal H1 quantifier order, pd-free convention, and H1-to-DIV* collapse
+survived the independent mathematical attack.
+
 ## Batch ordering
 
 RECURRENCE was verified before PDHORIZON, in the docket's binding order.
@@ -1259,9 +1517,14 @@ order, with verdicts RECURRENCE refuted-as-stated, PDHORIZON
 refuted-as-stated, THETA2 refuted-as-stated, L604CARD refuted-as-stated, and
 L605CARD refuted-as-stated.
 
-The conditional spare probe was attempted only within the frozen, named L601
-and tape-infinitude roots; neither contains a `sub_kappa` target, and the sealed
-fence forbids widening to a sibling-name search.  The following four spares are
-handed up explicitly as not reached: **sub_kappa terminating-tape quantifier
-audit; M-plus/N promotion lot; undercut_clearance_dictionary transcription lot;
-L614 surface re-check.**
+SUBKAPPA followed the five primary rows as the first spare.  The name-resolution
+probe remained confined to the frozen ledger, L601 tree, and source
+tape-infinitude lead.  Having found no named `sub_kappa` object, the audit then
+treated L601 only as the commissioned plausible referent and filed
+SUBKAPPA **refuted-as-stated** on the resolution and evidence surfaces.  It
+does not consume any primary batch row as a premise.
+
+This one-row EXECUTE pass stops at that complete spare, as required.  The
+following three spares remain open and are handed up explicitly as not reached
+in this pass: **M-plus/N promotion lot; undercut_clearance_dictionary
+transcription lot; L614 surface re-check.**
