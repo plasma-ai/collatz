@@ -1,0 +1,52 @@
+{
+  "cylinder_transport": {
+    "block_hops": 49152,
+    "codes": 4096,
+    "tail_cuts": 45056
+  },
+  "plus_search": {
+    "first_max_prefix_examples": [
+      393212,
+      508508,
+      615144,
+      922716
+    ],
+    "full_survivors": [],
+    "max_prefix_blocks": 7,
+    "required_blocks": 64,
+    "searched_z_max": 1000000,
+    "searched_z_min": 1,
+    "sign": 1
+  },
+  "plus_strictness": {
+    "d=2": "F_+(z)-z=(z+4)/8",
+    "d=3": "F_+(z)-z=(11z+8)/16"
+  },
+  "scope": {
+    "arithmetic": "exact Python integers and fractions",
+    "blocks": 64,
+    "code_depth": 12,
+    "max_z": 1000000,
+    "warning": "finite evidence only; absence below a bound is not a proof"
+  },
+  "twin_control": {
+    "consequence": "the transported strict-growth/distinct-anchor step is false",
+    "depth": 2,
+    "forward_anchor": 4,
+    "inverse_branch": "4",
+    "z": 4
+  },
+  "twin_search": {
+    "first_max_prefix_examples": [
+      4
+    ],
+    "full_survivors": [
+      4
+    ],
+    "max_prefix_blocks": 64,
+    "required_blocks": 64,
+    "searched_z_max": 1000000,
+    "searched_z_min": 1,
+    "sign": -1
+  }
+}

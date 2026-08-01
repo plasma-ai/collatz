@@ -4970,3 +4970,122 @@ $48.1948 (PREPARE 8.8715, SYNC 0.5136, PLAN 2.3906, SURVEY 2.5355,
 EXPERIMENT 5.1808, REVIEW 19.7876, COMMIT 8.9153). Remaining tranche
 $2,127.92 → ~18 fan-out-priced / ~44 consolidation-priced iterations fit
 with headroom. PROCEED — consolidation-or-smaller shape under drain.
+
+## 163.1 PREPARE reconciliation (marks are additive; grades untouched)
+
+Regime: run 129 was operator-stopped mid-129.6 EXPERIMENT (06:41:04Z,
+"wind-down: root DRAINED; stop after this PREPARE ... (via stop of
+main.collatz)"); the operator CONTINUED this node at 07:04:57Z as run
+163. The root's 138.4 closeout merged this seat (merge aadf25b9;
+pre-merge c2a68c80): DRAINED fired at the root (outbox 63ADAF96), root
+HOLDS, `helm/chart.md` rewritten as the drain estate map, wind-down
+order verbatim in `helm/ledger.md`. The chart names the scout among six
+lanes still owing their own closeout commits — **this run is the
+scout's drain-closeout**. Full brief: tmp/prepare_deltas.md (stamp
+163.1).
+
+Marks from the 138.4 wave (additive, beside the original grades):
+
+- **sturmian_corridor_annex (B3 candidate discharge)**: consumed as an
+  OPEN ITEM by the root closeout — chart OPEN ITEM #4, "about $150
+  cap-shape" (measured single-seat precedent ~$60), commissioning
+  drain-barred, arms on sponsor relaunch; candidate stays
+  same-chain-only until the fresh-context cycle.
+- **entry_ceiling_ladder (129.2-N2, F3) + cs_r_renormalization
+  (129.2-N1, F4)**: chart marks the scout's entry-ceiling and
+  renormalization additions "closeout intake rather than adopted
+  competitors" — NOT consumed; adoption belongs to the owning assembly
+  post-relaunch. Grades untouched.
+- **129.4-N3 ifs_finiteness_reformulation (FD3)**: the 129.6 EXPERIMENT
+  probe leg COMPLETED before the stop — survived-probe on all five
+  pre-registered attack items (A)–(E); artifacts complete under
+  tmp/experiment/129_6/ (MORTAL scratch — staged durable this
+  iteration). One citation compression exposed for the filing: tail
+  membership comes from I.3 + actual-orbit closure + I.1's block
+  formula, not I.4 alone; I.4's odd seed is x_J = z_J − 1. REVIEW's
+  independent leg + the entry/ledger filing are owed THIS iteration
+  (licensed in-flight completion, not a fresh survey).
+- **Rows citing confinement_digit_ledger / band_deficit_partition**
+  (FD3's I.3/I.4 home; FD-wave cross-references): verification-state
+  mark only — those pages' pooled verification now rides the drain
+  OPEN ITEM on carry_nonstabilisation_principle §11 ($250–300,
+  drain-barred). Their I.3/I.4 content is textually unchanged; no
+  dependency read moves.
+
+No dead row's opt-in condition met; no duplicated slugs; no graded row
+disturbed. Filing debt: FD3's owed verdict filing only. Ungraded debt:
+FD3 (in flight). Radio debt from 129.6: no liveness/digest ever sent —
+folds into this iteration's COMMIT radios alongside the DRAINED signal.
+
+Tranche check (recorded rows only): run-163 budget $2,496.00 fresh,
+$120/iter cap. Last full iteration (129.5) $48.1948 whole; 129.6
+partial recorded ≈ $11.47 through EXPERIMENT (stopped, not NULL-killed).
+Closeout shape prices ≪ one consolidation iteration. GO — no new
+fan-out: grade what is ungraded, bring the ledger terminal-clean, fire
+DRAINED at COMMIT.
+
+***
+
+## 163.1 REVIEW — FD3 two-leg verdict SURVIVES, filed; estate terminal-clean
+
+Grading of the one docket item (plan
+`plans/2026-08-01T07:19:38.937Z-163.1-fd3_closeout_drained.md`, adopting
+129.6's REVIEW orders). Additive beside 129.4-N3 and 129.5-P1 per the
+provenance rule; neither prior row is disturbed.
+
+**Verdict: the finiteness-upgrade paragraph SURVIVES both legs → upgrade
+condition 1 DISCHARGED at tier-0 grading** (same-chain grading; the entry
+stays tier 0; never a promotion).
+
+- **Leg 1 (probe verdict, read hostilely):** the 129.6 fresh-context
+  refute-first record engaged all five pre-registered items with an
+  executed exact computation (4,096 depth-12 codes / 49,152 block hops /
+  45,056 tail-cylinder cuts; bounded searches both signs — no plus-lane
+  survivor of 64 blocks for z ≤ 10^6, longest prefix 7; twin survivor
+  exactly z=4), gave an independent cylinder reading of (A)/(B)/(E), and
+  explicitly disclaimed finite absence as proof and the twin's global
+  cardinality. NOT a weak leg: item (D) engaged substantively, computation
+  real, derivation carries the paragraph.
+- **Leg 2 (this seat, independent):** (A)–(E) re-derived from I.1/I.3/I.4
+  read live on confinement_digit_ledger (textually unchanged by the 138.4
+  merge) and L260 read live at tier 2. (A) HELD by two routes — pure-IFS
+  coding-shift `z(ε) = Φ_{ε_0}(z(σε))` + branch injectivity (verified:
+  F_0(Φ_0(w)) = w, F_1(Φ_1(w)) = w — no orbit needed), and the orbit route
+  I.3 packets + actual-orbit closure + I.1's block formula on the tail.
+  (B) HELD — branch separation forces v_2(z) = d ∈ {2,3}; F_d(z) =
+  (3^d a + 1)/2 ∈ Z is exactly I.4's hop formula; positivity off z ≥ 1.
+  (C) HELD — increments (z+4)/8 and (11z+8)/16 strictly positive on
+  Z_{≥1}, hop-by-hop under arbitrary branch mixing. (D) HELD — twin
+  F^-_0(4) = 4 exact; twin increment (z−4)/8 vanishes at the inhabited
+  z=4; the transported schema fails with an integral witness; the sign is
+  consumed exactly at the strict-increase step; twin global cardinality
+  neither needed nor claimed. (E) HELD with the compression confirmed
+  independently: I.4 supplies anchor integrality + depth determinism with
+  hypothesis seed the odd x_J = z_J − 1 (never the even anchor); tail
+  MEMBERSHIP is I.3 + closure + I.1, not I.4. No circularity; every
+  ingredient on the cited page; repair = attribution only.
+
+**Filed (all durable, in-corpus):** the entry's upgrade paragraph carries
+the repaired attribution; the discharge with both evidence legs is
+annotated at upgrade item 1; the Lens twin bullet gains the increment
+comparison; evidence durable at
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/evidence/fd3_finiteness_probe/`
+(main.py re-run exit 0, output byte-matches pinned expected.json;
+SHA256SUMS pins the corpus state after wiki adoption of the verdict doc;
+pristine scratch originals archived at tmp/archive/129_6_experiment/).
+The entry is now route-shaped with the uniform cross-rung finiteness
+input as its posed sub-problem — **routes/ re-shelving belongs to the
+owning front (L528), not this node** (flagged; the entry says so).
+
+**Lead sheet 163.1, closed:** one graded item (the FD3 discharge above);
+zero new leads (no fan-out under drain); cut list = all fresh survey
+angles CUT-AT-PLAN (drain, sponsor wind-down p9) plus the standing cuts
+carried verbatim from 129.6 (04-P7/P8 opt-in unmet; docket rows (1)(2)(4)
+MOOT; CV1 effective-engine bodies theorem-closed; B3 root-owned;
+FD4 E-U/TAIL-TRANSPORT/complement flags L528/g1-owned).
+
+**Estate verification (the wind-down deliverable): TERMINAL-CLEAN.**
+FD3 was the sole ungraded row (per PREPARE 163.1's reconciliation) and is
+now graded and filed; no other ungraded row exists in this ledger; filing
+debt zero; no open lead sheet. Remaining radio debt (129.6 liveness +
+digest, HANDOFF, DRAINED) is COMMIT's, this iteration.

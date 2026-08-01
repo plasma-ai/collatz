@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T05:32:05Z
+updated: 2026-08-01T07:40:16Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -229,14 +229,15 @@ six-part asymmetric-receiver condition. Tier 0.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer; this stub preserves the link
 target.
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation/]]: Open reformulation lead (equivalent): the canonical-cell kill is
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation/]]: Reformulation lead (equivalent): the canonical-cell kill is
 equivalent to the attractor V of the 2-adic IFS {(8z-4)/9,
-(16z-8)/27} meeting Z_{>=1} finitely — the one-paragraph upgrade
-makes INEFFECTIVE finiteness sufficient. Opens the Erdos-ternary
-finiteness genre. Covering certificates exist at bounded range
-(324,156 leaves through 2^60, independently audited); the 3-adic
-joint leg is exact but vacuous for pruning, so the missing input
-is a uniform cross-rung finiteness statement. Tier 0.
+(16z-8)/27} meeting Z_{>=1} finitely; the finiteness upgrade
+survived two-leg hostile verification (tier-0 grading;
+evidence/fd3_finiteness_probe/), so INEFFECTIVE finiteness
+suffices and the entry is route-shaped. Opens the Erdos-ternary
+genre; covering certificates audited through 2^60 (324,156
+leaves); the missing input is a uniform cross-rung finiteness
+statement. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than

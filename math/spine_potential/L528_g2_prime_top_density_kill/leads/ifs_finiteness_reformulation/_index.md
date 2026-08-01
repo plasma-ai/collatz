@@ -1,19 +1,20 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation
 desc: |
-  Open reformulation lead (equivalent): the canonical-cell kill is
+  Reformulation lead (equivalent): the canonical-cell kill is
   equivalent to the attractor V of the 2-adic IFS {(8z-4)/9,
-  (16z-8)/27} meeting Z_{>=1} finitely — the one-paragraph upgrade
-  makes INEFFECTIVE finiteness sufficient. Opens the Erdos-ternary
-  finiteness genre. Covering certificates exist at bounded range
-  (324,156 leaves through 2^60, independently audited); the 3-adic
-  joint leg is exact but vacuous for pruning, so the missing input
-  is a uniform cross-rung finiteness statement. Tier 0.
+  (16z-8)/27} meeting Z_{>=1} finitely; the finiteness upgrade
+  survived two-leg hostile verification (tier-0 grading;
+  evidence/fd3_finiteness_probe/), so INEFFECTIVE finiteness
+  suffices and the entry is route-shaped. Opens the Erdos-ternary
+  genre; covering certificates audited through 2^60 (324,156
+  leaves); the missing input is a uniform cross-rung finiteness
+  statement. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T05:19:25Z
-updated: 2026-08-01T05:30:50Z
+updated: 2026-08-01T07:38:16Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation
@@ -23,7 +24,9 @@ updated: 2026-08-01T05:30:50Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/evidence/_index|evidence/]]: Covering-certificate evidence: price-then-construct-then-verify a
 324,156-leaf exact congruence certificate excluding [4, 2^60] from
 the IFS attractor, an implementation-independent audit, and the
-twin sign-site control. Exit 0 = green; under a minute.
+twin sign-site control. Exit 0 = green; under a minute. Beside it,
+fd3_finiteness_probe/ carries the hostile-verification record of
+the finiteness-upgrade paragraph.
 
 ***
 
@@ -33,9 +36,9 @@ face of L528, the cell where
 [[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]'s
 I.5 identification is two-way). **Bridge obligation: near zero.** The
 restatement is an exact unrolling of the ledger I.1; the single genuinely new
-deductive step is the finiteness upgrade below, offered for hostile grading.
-Until that paragraph is independently verified, the upgrade is an open
-obligation of this entry, never an assumption.
+deductive step is the finiteness upgrade below, which has survived two-leg
+hostile verification at tier-0 grading — the discharge and its evidence legs
+are recorded at upgrade item 1.
 
 ## The frame
 
@@ -83,12 +86,19 @@ membership with `z ∈ Z_{≥1}` is exactly "all block depths of `z − 1` stay 
 > `V ∩ Z_{≥1} = ∅  iff  #(V ∩ Z_{≥1}) < ∞`.
 
 Nontrivial direction: an integer `z ∈ V ∩ Z_{≥1}` realizes its code
-(cylinder uniqueness, I.3); by I.4 every tail `σ^J ε` is again admissible
-with integer seed `z_J` = the `J`-th block anchor; the block map is strictly
+(cylinder uniqueness, I.3); every tail `σ^J ε` is again admissible and its
+block anchor `z_J` is an integer member of `V` — tail membership supplied
+by I.3's cylinder packets + actual-orbit closure + I.1's block formula
+applied to the tail orbit (equivalently, with no orbit at all, by the
+coding-shift identity `z(ε) = Φ_{ε_0}(z(σε))` and branch injectivity),
+anchor integrality and depth determinism by I.4's hop formula
+`z_{j+1} = (3^{d_j}a_j+1)/2`, whose hypothesis seed is the odd
+`x_J = z_J − 1`, never the even anchor itself; the block map is strictly
 increasing (`(9z+4)/8 > z`, `(27z+8)/16 > z`), so `{z_J}` are infinitely
 many DISTINCT members of `V ∩ Z_{≥1}`. Contrapositive: finiteness forces
-emptiness. (Offered for hostile grading — the entry's one deductive
-obligation.) Consequence: **ineffective finiteness suffices** — the kill
+emptiness. (The entry's one deductive obligation — survived hostile
+verification; the discharge and its evidence legs are recorded at upgrade
+item 1 below.) Consequence: **ineffective finiteness suffices** — the kill
 consumes no constants; no effective engine is proposed anywhere in this
 frame.
 
@@ -164,7 +174,12 @@ finiteness input — not more local joint-cover bookkeeping.
   this: on the twin the all-zero cylinder is `+4 (mod 8^j)` at every depth
   and never dies, while the plus-lane all-zero cylinder first misses
   `[4, 2^60]` at depth 21 (control checked through depth 64). The frame
-  spends the sign; it does not transport.
+  spends the sign; it does not transport. The finiteness upgrade consumes
+  it at exactly its strict-increase step: the plus increments are
+  `(z+4)/8` and `(11z+8)/16`, positive on all of `Z_{≥1}`, while the twin
+  depth-2 increment is `(z−4)/8`, vanishing at the inhabited `z = 4` —
+  the transported schema fails there with an integral witness, and the
+  twin's global cardinality is neither needed nor claimed.
 - **Ghost (L34, tier 1 read live):** `V` is built from the concrete
   deposits of one 2-adic object; the ghost carries no seed, no `ν`, no
   attractor — a mechanism phrased on `V ∩ Z` cannot run on it.
@@ -181,6 +196,22 @@ approximant).
 1. Independent hostile verification of the finiteness upgrade paragraph
    (the entry's one deductive obligation) — surviving it, the entry is
    route-shaped with the uniform finiteness input as its posed sub-problem.
+   **Discharged at tier-0 grading** (same-chain grading; never a tier
+   promotion — the entry stays tier 0). The paragraph survived all five
+   pre-registered hostile attacks — membership transport at every tail,
+   anchor integrality and positivity, distinctness under arbitrary branch
+   mixing, twin control, citation fidelity — on two evidence legs: a
+   refute-first verification record with an exact bounded computation
+   ([[spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/evidence/fd3_finiteness_probe/_index|evidence/fd3_finiteness_probe/]]:
+   the verdict document beside the machine-checked probe, exit 0), and an
+   independent re-derivation of the five attacks from I.1/I.3/I.4 read
+   directly on
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]].
+   The one repair found — a compressed citation, no mathematical gap — is
+   folded into the paragraph's attribution above. With the discharge the
+   entry is route-shaped: the posed sub-problem is item 2's uniform
+   cross-rung finiteness input; re-shelving under `routes/` belongs to the
+   owning front.
 2. A uniform cross-rung argument consuming the structural data the probe
    validated (strictly-increasing integer anchors, exact per-rung
    rigidities, thinness `3/16` per block) — the named missing mathematics,
