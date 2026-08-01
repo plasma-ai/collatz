@@ -381,3 +381,7 @@ deposit deleted from the carry (MASTER fails on the actual realizer).
 
 All three drivers state their scope: finite identity and prefix checks only,
 no L528 conclusion.
+
+The pooled verification of this page rides the drain OPEN ITEM on
+[carry_nonstabilisation_principle](../carry_nonstabilisation_principle/_index.md)
+§11 (first in its dependency order).
