@@ -502,3 +502,38 @@ updated: 2026-07-29T13:41:03Z
   RESOLVE §3) — pricing a salvage-confirm leg at ~$3–5 of any seat's
   budget is right; never re-derive what a digest-verified re-run
   settles.
+
+## 133.2 (the MCLD wall + collapse; the chain's biggest relay yet)
+
+- ATTACK **$6.30** (codex, 25.8 min) — far under the $18–40 design band;
+  the alarm FIRED and discharged honestly (Leg 1 = textbook machinery +
+  the corpus's own N9 made explicit; the wall = pigeonhole + Mersenne).
+  Pattern now settled: a pose whose theorem leg lands on the WALL branch
+  prices like a repair pose — the wall's value is corpus-internal
+  correction, and the verification chain is where the depth lives.
+- CONVERGE delivered THE BIGGEST SURPLUS OF THE CAMPAIGN: five
+  appended passes (NW1–NW8 incl. the collapse — the iteration's lead
+  finding — plus a self-refutation addendum that found two of its own
+  corrections and a fourth-pass measurement with an in-record
+  overstatement correction). On decide/wall poses price CONVERGE as the
+  closer, always.
+- RESOLVE ~$27 (top of the $15–30 band) and found TWO REAL
+  disagreements (the wrong-phase witness — mandatory correction the
+  whole filing rode on — and the NW6 leastness refutation with a
+  certified replacement). The staged-complete + exact-hunk manifest
+  held again: five hunks, every OLD block unique, zero filing friction.
+  LESSON (new): when a chain seat sharpens a constant, its verifier
+  must test LEASTNESS, not just sufficiency — CONVERGE's own controls
+  never probed the sharpened value's minimality and RESOLVE caught it.
+- REVIEW ≈ $20 to the fold (band $30–50, under): the audit engine
+  (fifteenth lineage, fresh cells, 2.3M tails) + 3-file filing + 5
+  hunks + map edit + 3 pool10 annotations + 2 debt bookings + gates.
+  My own engine's first run failed 5 of MY OWN checks (floor-vs-round;
+  an underpowered log bracket) — audit-honesty cost ~$1 to repair, and
+  the record keeps the miss. Display-gate caught ONE offense in my
+  filed page (a truncated 1.2812 without ellipsis) — the
+  printed-decimal law now has a third observed instance; add "run
+  `tools display-gate` before staging any page with decimal displays"
+  to RESOLVE's checklist.
+- pool10 pace: lots 1–3 delivered by ~$73 of $250 (~$24/lot, at pool9's
+  pace); four-lot docket tracking under cap.

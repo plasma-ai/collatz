@@ -1952,3 +1952,99 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 133.2 — the MCLD founding attack (the collapse + tail-target reduction)
+
+**Model stamp:** Claude (Fable 5) — this REVIEW session's own identity;
+exact model id `claude-fable-5`. **Timestamp:** Sat Aug 1 02:16:38 UTC
+2026. **Iteration:** 133.2.
+
+**Central claim audited (the load-bearing result the route now leans
+on):** the collapse + tail-target reduction carried by the staged
+`mcld_program` page — (i) C2's wall: no uniform multiplicity constant
+exists for the exactly-k rank-weighted completion ensemble over all odd
+3-free moduli (pigeonhole C >= L/M; the Mersenne family L = 2^B - 1,
+B > a odd, has max fibre 1 and ord_L(2) = B > a, killing the
+ord-hypothesis repair); (ii) NW4's collapse: for r >= r_2 =
+ceil((2A-K)/8) = 55775811604430667560, under L'_r(x) >= 46^r the tail
+carry map is injective mod L'_r(x) (S_max < 2^{2A-K}/6^r <= 46^r via
+3^K < 2^A and 276 > 2^8), so the completion count is a 0/1 indicator;
+(iii) RT1's transport: L' | S(W) - x*Delta <=> S(V) === t_x(r) :=
+2^{A-n_r}x - 3^{k_r}x_{n_r} (mod L'), making route (ii)'s completion
+side above the collapse a single interval-avoidance count for t_x(r) in
+[S_min(a_r,k_r), S_max(a_r,k_r)] — and the drafted xDelta phase is the
+WRONG residue (witnessed).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, my own hands: (1) hand re-derivation of the transport
+identity whole (concatenation split S(W) = 3^{k_r}S(U_r) + 2^{n_r}S(V),
+prefix law substitution, exact 3^K cancellation), of the collapse chain
+(a_r - k_r <= H - r and k_r <= K - r from s_nu, d_nu >= 1; S_max <
+2^{2A-K}/6^r; 46^r 6^r = 276^r >= 2^{8r}), and of C2's wall (parity
+decode, endpoints 3^k-2^k / 2^{a-k}(3^k-2^k), Mersenne 3-freeness via
+2^B === 2 mod 3, ord exhaustion); (2) my own fifteenth-lineage audit
+engine (`tmp/review_rerun_1332/audit_engine.py`, exit 0 clean, control
+exit 1 flipping 4 checks) on FRESH cells (13,8) and (16,10) no prior
+lineage used: transport identity exact on 7,230 literal-trajectory rows
+x 2,300,495 enumerated tails; 0/1 collapse + injectivity wherever
+L' > S_max - S_min; interval membership; 39,075 witnesses that the
+xDelta phase misreads survivors — RESOLVE's mandatory correction
+confirmed independently; (3) threshold integers re-derived in closed
+form (r_0, r_1, r_2, all four band counts, both NW exponents, lambda
+rationals at the records' rounding); (4) RT2's certified sharpened
+threshold 55029308379584078996 CONFIRMED least at 80-digit directional
+brackets, and CONVERGE's NW6 constant 55029308384865200742 CONFIRMED
+not-least (its predecessor satisfies) — RESOLVE's disagreement
+adjudicated FOR RESOLVE in my own hands; (5) staged evidence re-run
+fresh from the promote tree: `main.py` RESULT: PASS (40/40), exit 0;
+`--control phase` exit 1 flipping TT_transport_identity — the printed
+outputs read by this seat, not exit codes alone. Audit-honesty note:
+my engine's first run failed 5 of MY OWN Section-A checks
+(floor-vs-round on lambda digits; a 5e-5 log bracket against a ~4e10
+margin);
+all five were my-check defects, repaired and re-run green — the
+product's numbers were right throughout.
+
+**Chain-record integrity:** all three records stamped 133.2;
+CONVERGENCE.md model stamp claude-opus-5 matches the 04-CONVERGE pin;
+RESOLUTION.md stamp claude-fable-5 matches the 05-RESOLVE pin; ATTACK
+model attribution is a recorded gap (activity table has no per-step
+model column) — carried as a fact, not a defect. ATTACK $6.30/25.8m:
+the sub-$15 novelty alarm FIRED and is DISCHARGED by the dossier's
+novelty-facts section (transfer product = textbook machinery, already
+the corpus's N9 in operator form; the walls and thresholds are
+corpus-internal corrections; nothing published is re-derived-as-new).
+Fence receipts verified by both detached seats (attack surface
+byte-identical at both closes; scratch-only writes).
+
+**Rungs at filing:** everything Tier 0, author-recorded; page sections
+at candidate-proof / computational-evidence / reduction / heuristic per
+section; no self-promotion. The win channel is correctly NOT triggered:
+nothing here touches L526's status — the product corrects and
+collapses one route's obligation.
+
+**Fingerprint addendum (computed after all writes):**
+`0b9bee3a20ae04273412946f06ec474232257d30`. The claim-bearing surface
+at this token: 10 modified tracked pages (the five manifest hunks'
+targets, the corner_integrality_path g1 update, the three pool10
+annotation pages, the door-index pending-folds block + display fix,
+and the two wiki-generated `_index` link-row files) plus the new
+`mcld_program.md` page and its `evidence/mcld_program/` directory.
+Computed from the worktree root via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Note for COMMIT: the full `test.sh` sweep was still running in the
+background at this REVIEW's close (log
+`tmp/review_rerun_1332/test_sh2.log`) — read its final verdict there
+before the iteration commit; the display-gate offense it first caught
+was repaired in-pass (`tools display-gate` now prints "Display
+extinction passed"), all convention gates are green at this seat's
+hands, and a red in an upstream-owned evidence leg is a note to the
+owner, never a block on this filing.

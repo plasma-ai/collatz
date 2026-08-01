@@ -62,7 +62,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T23:29:32Z
+updated: 2026-08-01T02:22:11Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -125,6 +125,21 @@ its expected printed terminal line.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|leads/]]: Leads attached to the corner_window door — one directory per idea,
 filed at the rung its artifacts support.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]: Program page for route (ii)'s surviving obligation. The completion-side
+clause posed on the universal_crossing_collision page is false as posed:
+an occupied fibre forces C >= L/M, and the failure is not repairable by an
+order hypothesis. At the corner, under the program's own start-side moment,
+the dense regime where a relative multiplicity bound could have content has
+measure 2^-2.4e20, the j != 0 part of the character expansion exceeds the
+main term by 2^2.4e20, and the constant the door measured (max over
+mean-on-support) equals the constant it demanded (max*L/M) only on
+saturation. Above r_2 = ceil((2A-K)/8) the carry map is injective modulo the
+actual lcm, so the completion count is a 0/1 indicator and there is no
+multiplicity to bound at all: the survivor condition pins the free tail's
+carry to a single explicitly computable residue and the whole obligation is
+one interval-membership count for the moving-modulus tail target
+t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]: The first-crossing cofactor is a moving, value-sensitive modulus -- it is not
 killed by carry-collapse and it is not the tautological prefix congruence --
@@ -517,3 +532,14 @@ frontier m = 92 sits just past the printed Hercher ladder
 cycles shelf]] and consumed in-tree through the L183/L119 chain
 above -- the shelf's Hercher card names this door as its
 spine-side consumer.
+
+**Pending folds (merge-intake debts, the owner's pen).** The R3 crew has
+requested a re-scope of this door's live demand to the corridor-restricted
+superlevel-run congruence (its jump-filtration corridor); the crew's branch
+is unmerged, so the fold is booked as a merge-intake debt — executed from
+merged bytes at the crew's completion merge, never from radio text. A
+cycles-ground return-coordinate constraint relayed from the g2p front
+(`R_p/p − c` pinned in `(0, ~2.1/z_min]` on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index|its
+gap_a route]]) is ranked corridor-genre watch intel for the same intake,
+adopted by no G0 page until a verify lane consumes it.

@@ -221,5 +221,10 @@ the real-profile witness family re-derived from the block rule (68 profiles,
 The surviving obligation of Result 6 is reduced further on
 `universal_crossing_collision` (same door): the crossing-collision law bounds
 conductor recycling for every pair of crossings, the conductor floor trade counts
-the small conductors, and the decay obligation reduces to one moment bound plus
-one spectral gap, priced at the corner's own constants.
+the small conductors, and the decay obligation's completion side is walled and collapsed on the same
+door's
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]
+page: above its threshold r_2 the surviving obligation is one
+interval-avoidance count for the moving-modulus tail target, with the moment
+bound as its main term (the spectral-gap framing is inoperative at the
+corner — that page's X).

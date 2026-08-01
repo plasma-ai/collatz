@@ -118,9 +118,21 @@ sub-blocks of the word.
 `(x,W)` with `L_r(x) | D(W,x)`. Two independent halves remain:
 
 - **completion side.** An upper bound
-  `#{V : S(V) ≡ t (mod L)} ≤ C·binom(a,k)/L`. Saturation (the companion page's
-  Result 2) gives non-emptiness of this fibre below its bar; decay needs its
-  multiplicity. Exact uniformity is *false* in general: `2^q` is periodic mod `L`
+  `#{V : S(V) ≡ t (mod L)} ≤ C·binom(a,k)/L` — **false as posed, walled on the
+  [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]
+  page (W): `Σ_t N_L(t)^2 ≥ Σ_t N_L(t) = M` and `max_t N_L(t) ≥ 1`, so an
+  occupied fibre forces `C ≥ L/M`, and the repair by an `ord_L(2)` hypothesis
+  fails on an explicit injective Mersenne family.** Saturation (the companion
+  page's Result 2) gives non-emptiness of this fibre below its bar — but that
+  bar is `min{k−b, a−k−5b}+1 ≈ 1.2e20` (≈67 bits) and the actual conductor
+  lcms are already 71–73 bits at the first crossing, so it does not reach the
+  moduli this clause consumes. **Above
+  `r_2 = ⌈(2A−K)/8⌉ = 55775811604430667560` there is no multiplicity at all:
+  the lcm exceeds the tail carry range, the map is injective modulo it, and
+  the survivor condition pins the free tail's carry to one computable
+  residue — `S(V) = (t_x(r) mod L'_r(x))` with
+  `t_x(r) = 2^{A−n_r}x − 3^{k_r}x_{n_r}` (mcld_program, Object and C).** Exact
+  uniformity is *false* in general: `2^q` is periodic mod `L`
   with period `ord_L(2)`, so translating one one-position by that period keeps the
   class, forcing multiplicities `≳ a/ord_L(2)`. Only an upper bound can be asked.
 - **start side.** A density bound for the `x` whose actual conductors satisfy
@@ -217,6 +229,19 @@ cells gives `C = max/mean` between **1.002 and 1.091** for 3-free `L` (ten cells
 `L` up to 127), and **up to 2.83** when `3 | L` (49-fold spread at `L = 27`),
 the latter because mod `3^m` the carry reads only the top `m` ranks.
 
+*Scope of this constant (load-bearing).* The measured `C = max/mean` takes the
+mean on the support, i.e. `max_t N_L(t)·|support|/M`; N5 demands
+`max_t N_L(t)·L/M`. The two agree exactly when the carry set saturates `Z/L`
+and diverge by the factor `L/|support|` otherwise. All ten cells here are deeply
+dense (`binom(18,9) = 48620` against `L ≤ 127`), so they lie entirely inside the
+agreeing regime. On the sparse family `(a,k,L) = (12,7,2^17−1)` the same
+instrument reads `1.0000` while the demanded constant is `165.4937`. This
+measurement therefore prices the completion side only where `L ≤ M`; see the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]
+page, sections D and I. Above that page's `r_2` the quantity being priced is a
+0/1 indicator, so the constant is 1 and the periodicity floor below is vacuous
+(`ord_L(2) > a − k` is forced).
+
 The instrument samples the near-uniform regime, after one correction of scope:
 `c_ν = u_ν/3^{min(b_ν,f_ν)}` is 3-free exactly when `f_ν ≥ b_ν`, which holds for
 all but the earliest crossings (at the corner `b_ν ≤ 41`, and `f_ν ≥ 42` from
@@ -244,9 +269,21 @@ is what puts the instrument on the good side of this dichotomy.
 whose `j = 0` term is `|{W}|·E_x[1/L_r(x)]` (the moment priced in N7) and whose
 `j ≠ 0` terms are twisted carry sums with an exact transfer-operator form (state:
 partial carry mod `L` and ones used). **The decay obligation is exactly a
-main-term moment bound plus a spectral gap for that twisted operator.** N8's
-measured constant is that gap in the toy cells; the periodicity floor
-`≳ a/ord_L(2)` bounds how large it can be.
+main-term moment bound plus a bound on the `j ≠ 0` sum — but at the corner
+that second half is not a spectral gap.** At any start whose fibre is
+occupied, `|Σ_{j≠0} ζ^{−jt} Ŝ_L(j)| ≥ L − M`, so the `j ≠ 0` part exceeds the
+`j = 0` part `Ŝ_L(0) = M` by the factor `L/M − 1`; under the `L'_r ≥ 46^r`
+scale that is `≥ 2^{2.3957e20}` at `r = ⌊K/2⌋`. No estimate uniform in `x` can
+absorb it, and the surviving obligation is cancellation across the start
+family — an incidence count at the actual phase, the tail target
+`t_x(r) = 2^{A−n_r}x − 3^{k_r}x_{n_r} mod L'_r(x)`. N8's measured constant is
+a gap only in the dense toy regime (see N8's scope note); the periodicity
+floor `≳ a/ord_L(2)` bounds how large a dense-regime gap can be. Consequences
+and proofs: the
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]
+page, Object and sections T, W, D, X, C — and above that page's `r_2` the
+`j ≠ 0` bound is not an estimate at all but an interval-membership count for
+the tail target.
 
 ## Evidence
 

@@ -30,7 +30,17 @@ updated: 2026-07-31T14:29:00Z
 ***
 
 **Tier: 0 (author-recorded).** Rungs are stated per result; no verification
-tier is asserted anywhere on this page. Results 1–2 are the 2.16 attack's,
+tier is asserted anywhere on this page.
+
+**Pooled verification, verdict of record (provisional until the steward's
+branch merges): REFUTED-AS-STATED at Theorem 5(iii).** The least depth at
+which (ii) pins a corner cycle minimum is **46, not 47**: uniqueness inside
+the window needs only `3^m` to exceed the window LENGTH
+`X* − t_0 = 5998557454460927500060 < 3^46 = 8862938119652501095929`, and the
+clause compared `3^m` against `X*` absolutely. Exact witnesses in the
+steward's report. Everything else on the page survived the stipulated
+attacks. Repair shape (owner's pen, at merge intake): restate (iii) with the
+window-length comparison; the wall's conclusions do not lean on the 47. Results 1–2 are the 2.16 attack's,
 re-derived independently at its convergence pass; results 3–6 are that pass's
 own; result 7 and the exact-constant corrections are the resolution pass's. Every
 result is *elementary* — the value is that the whole local instrument family

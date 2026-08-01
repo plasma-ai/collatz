@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:04:40Z
-updated: 2026-07-31T23:24:34Z
+updated: 2026-08-01T02:22:11Z
 ---
 
 # g0_cycles/L369_corner_slice_2e58/doors
@@ -25,8 +25,9 @@ needs either the class-tree DP at scale with certified frontier
 accounting, or a new bottom-slice mechanism that kills whole bands
 without enumeration; both routes are now priced on the page —
 route (i)'s exchange rate measured (L620), route (ii)'s
-crossing-language sector reduced to the moving-conductor decay
-obligation (MCLD, open).
+crossing-language sector collapsed to a single interval-avoidance
+obligation for the moving-modulus tail target at the corner (the
+mcld_program page's fixed bar, open).
 
 [[g0_cycles/L369_corner_slice_2e58/doors/rung_2e60/_index|rung_2e60/]]: Door
 (open): extend the corner-cell exclusion from 2^58 to 2^60. The census is

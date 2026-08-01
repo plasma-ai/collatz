@@ -42,6 +42,22 @@ below, and the genre it belongs to is closed by the identity `Q(t) >= N(t)` —
 the reopen condition is the amendment's: a kernel whose dual weight decays in
 `k` while its aggregate stays below 1). A **lead**, not a claim. **Tier: 0.**
 
+**Pooled verification, verdict of record (provisional until the steward's
+branch merges): REFUTED-AS-STATED at the dual-expansion identity.** Under
+this page's own conventions the exact expansion forces `e(+kt/P)`; the filed
+RHS with `e(−kt/P)` is `Q(−t)`, witnessed at `t = 2147977` (one triple in
+`t+{1..W}`, none in `−t+{1..W}`, so `Q(t) ≥ 1` while the filed RHS is
+`≤ 0.9558… < 1` by the page's own majorant). Also: `h_3` counts triples with
+multiplicity (32,509) vs 31,998 distinct residues — the set-vs-multiset
+convention must be stated. **Surviving under the stipulated attacks:** the
+57-state spacing certificate, the uniform `N(t) ≤ 1,653` bound, census-free
+`N(0) = 0`, every filed threshold endpoint, the safe upper decimals, and the
+zero-mode wall `Q(t) ≥ N(t)` — the genre-closing grading (the door's eighth
+amendment) STANDS; the page's dead status is unaffected. Repair shape
+(owner's pen, at merge intake): flip the dual sign, state the multiset
+convention; no phase-sensitive consequence is consumed from the dual
+subsection until then.
+
 ## The exemplar instrument
 
 Fix the convergent indices \((j,r)=(7,5)\) of \(\log_2 3\), so
