@@ -440,3 +440,127 @@ updated: 2026-08-01T03:00:24Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 148.5
+
+- **Model stamp:** Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-08-01T05:31:12Z
+- **Label:** 148.5
+- **Central product:** the lot (e) adjudication in
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/report.md` — the six Lot 5
+  sections, lot verdict `refuted-as-stated` with 14 per-result verdict
+  lines, the preserved disjoint harness under `harness/lot_e/`, and the
+  completion radio (UUID `75B2802C`) plus the C4-counterexample addendum
+  radio (UUID `61591BC7`).
+- **Verdict: REFUTED** — the report's strongest attack does not survive this
+  seat's re-derivation, and two of its filed grounds must be corrected.
+  Grounds, each re-derived fresh in `tmp/audit/`, never from the record's
+  self-assessment:
+  - **The C4 one-bit-cylinder counterexample attacks a misreading.** The
+    frozen C4 paragraph frames the driver's appended terminal depth-1 block
+    explicitly as "(two further parity entries)" and prices it "exactly one
+    more" bit than the law's single terminal parity entry — parity-prefix
+    semantics, exactly the prefix-cylinder MASTER law of L647 (the page's
+    sole L-id dependency, tier 1 live, whose row defines block words as
+    "d_j >= 1 odd steps then g_j >= 1 even steps" with one class per prefix
+    mod `2^{N_j}`). At this seat the Terras parity check over the shortcut
+    map T verified: the 8-entry augmented word `ooeooeoe` for reset word
+    `[0]` is followed by seed 123 (and by every member of 123 mod `2^8` up
+    to `2^14`, zero violations) — one class mod `2^8`, sharp (splits into
+    exactly {123, 379} at `2^9`); the law's 7-entry word is one class mod
+    `2^7` ({123}) with exactly two lifts ({123, 251}) mod `2^8`. Every
+    count in the frozen sentence "one class at `2^(3K+2R+4)`, exactly two
+    at `2^(3K+2R+5)`" is TRUE as written. EXECUTE's object — terminal gap
+    exactly one, a 9-entry condition — is a different, finer object the
+    page never claims (its own exact enumeration {379 mod 2^9} is correct
+    arithmetic about that other object; seed 123's exact third block (1,2)
+    is consistent with FOLLOWING the prefix word (1,1)). The report's
+    weakest step 3, strongest-attack lead, checklist items 11/13 clauses,
+    C4 verdict-line primary ground, lot-verdict lead ground, memory docket
+    text, harness README interpretation, and the priority-6 addendum radio
+    `61591BC7` all carry this unsound attack.
+  - **The R3 ground overstates "unproved" and owes a dual reading.** R3 is
+    verified dangling (exactly one occurrence in the whole frozen route
+    tree, no definition — a real citation defect at the pin). But the
+    frozen page itself proves the eventually-constant-code kill on-page,
+    at the fixed-point corollary block (frozen lines 494–499: letter-1
+    fixed point 1, letter-2 fixed point −5 < 0, "the constant-pattern case
+    of Theorem B in one line"), and B″'s exhibit recovers the −5 fixed
+    point. Per the report's own lot (c) precedent (L241/W2i), the strict
+    citation failure is filed WITH the redundant-on-page-content dual
+    reading beside it, never as a bare "points to no defined result".
+  - **What survives this audit pass, re-verified fresh:** the F1′ mod-27
+    attack (exact transitions `(0,47)→(0,53)` with 53 ≡ 26 mod 27 and
+    `(1,5)→(0,17)` with 17 mod 27, both ≡ 8 mod 9; forced-lift law
+    {19, 1} mod 27 re-derived by hand; the report's scoping "as an
+    unqualified 3-adic restriction claim" is honest labeling of an
+    ambiguous frozen consequence sentence); the F4 out-of-domain-witness
+    attack (L = 1 + 3^(r+2)u ≡ 1 mod 9 for r ≥ 0; 2^m ≡ 1 mod 9 iff 6|m,
+    so consecutive powers of two cannot both inhabit the domain — the
+    frozen one-line proof fails for the theorem's stated domain); the
+    clause-blind evidence finding (frozen driver `main()` hard-codes
+    `status: "PASS"` over C3/C1-C2/D/E/bounded-reset only — no F or G
+    clause enters the result or the printed line); the stale committed
+    JSON finding (six absolute `main.collatz.g2p.gap_a` worktree paths
+    counted in the committed bytes); the R3-dangling fact itself; and the
+    dependency check (sole L-id L647; pinned and live `math/lemmas.md`
+    byte-identical SHA-256 `8cec4806…`; L647 proved tier 1). The harness
+    re-ran fresh: normal leg GREEN rc 0 with the exact printed line,
+    `--tamper-f2` RED rc 1 naming the checked cell. The LOT-level verdict
+    word `refuted-as-stated` therefore stands on the F1′/F4/evidence
+    grounds after correction; C4's per-result line stands only at the
+    strict-citation reading with the dual filed.
+  - Contract check otherwise clean: all six Lot 5 sections present, 18
+    checklist items with explicit verdicts, three weakest steps, exactly
+    one lot-5 verdict word spelled in full, 14 per-result lines,
+    Independence and Harness index updated, no PENDING remnants; the
+    completion radio `75B2802C` names lot (a) first with the conservative
+    139/140 ruling and does NOT itself carry the unsound cylinder claim
+    (only the addendum `61591BC7` does).
+
+### Correction extension (label-level, this seat's pen)
+
+- **Defect 1:** report.md's Lot 5 weakest step 3, strongest-attack lead,
+  checklist item 11 clause, checklist item 13 final sentence, lot-verdict
+  lead ground, and C4 per-result grounds all asserted the C4
+  one-bit-cylinder counterexample (augmented `[0]` code needs `2^9`, not
+  the filed `2^8`; seed 123 fails its appended `(1,1)` block).  The frozen
+  page's own "(two further parity entries)" wording and L647's
+  prefix-cylinder law contradict the reading: the 8-entry prefix word is
+  one class mod `2^8`, seed 123 follows it, and both frozen sharpness
+  counts verify.  **Correction:** all six report sites rewritten to what
+  the evidence supports, each with an explicit `[Corrected at 148.5
+  AUDIT: …]` bracket; the C4 per-result line now stands strictly on the
+  unresolvable `R3` citation WITH the on-page-redundancy dual reading
+  (frozen lines 494–499) filed beside it, per the lot (c) L241 precedent;
+  the lot verdict paragraph re-leads with F1′/F4.  `harness/lot_e/README.md`
+  gained a corrected-interpretation paragraph (the leg's assertion lines
+  are true statements about the exact-gap object and remain unchanged);
+  `memory/docket.md`'s lot (e) paragraph rewritten to match.
+- **Defect 2:** the priority-6 addendum radio `61591BC7` carried the
+  unsound counterexample to the commissioning parent.  **Correction:**
+  correction radio `B7622D70` sent to the commissioning parent at
+  priority 6, naming the withdrawn addendum, the verified frozen counts,
+  and the unchanged lot verdict word with its surviving grounds.
+- The lot-level verdict word (`refuted-as-stated`) and the other 13
+  per-result lines are unchanged: F1′, F4, the evidence-gate findings,
+  and the dependency check were re-verified fresh at this seat and
+  survive; the 11 refutation-failed lines were not contradicted by any
+  audit re-run.
+
+### Fingerprint (last, after all writes)
+
+- **Token:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-stream
+  hash again: the claim-bearing corpus surface outside the node tree and
+  memory is untouched — the sealed verifier wrote only its own report,
+  harness, memory, and plan, all under the node tree and excluded from
+  this hash; their post-audit integrity is the commissioner's to grade).
+  Run after all audit writes, corrections included.
+- **Exact command run:**
+
+  ```bash
+  export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9" && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

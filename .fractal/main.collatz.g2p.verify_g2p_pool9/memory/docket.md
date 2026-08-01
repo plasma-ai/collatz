@@ -45,7 +45,21 @@ The frozen docket pin is
   missing arguments. The adopted keeper passes its mathematical predicates
   but embeds the pre-repair pin and cannot verify current repairs. Harness:
   `harness/lot_d/`.
-- Lot (e) remains unadjudicated and outside the completed lots' read fence.
+- Lot (e) is filed `refuted-as-stated` in `report.md`. C0–C3, F1–F3,
+  G1–G3, and D's exact telescope with abstract-affine sharpness survived.
+  F1′'s unqualified no-larger-3-power consequence is contradicted by the
+  exact mod-27 spent-side law; F4's filed power-of-two witnesses violate
+  `L = 1 (mod 9)` and therefore do not prove the localized statement; C4
+  falls strictly on its unresolvable `R3` citation, with the dual reading
+  filed (the disposal content is proved on-page at frozen lines 494–499).
+  The 148.5 AUDIT withdrew the earlier C4 one-bit-cylinder ground as a
+  misreading: under the page's own parity-entry semantics (L647's
+  prefix-cylinder law) the `2^(3K+2R+5)` exponent and both sharpness
+  counts verify exactly, and a correction radio names the withdrawn
+  addendum. The frozen author JSON is stale (six absolute machine-local
+  paths), and the author gate contains no F/G evidence result.
+  Harness: `harness/lot_e/`.
 
-Next work is lot (e), the frozen gap-a return-system tranche, preserving the
-sealed-inbox/subscription discipline and filing every labelled result.
+All five frozen lots have verdicts, and the ordered completion summary has been
+sent to the commissioning parent (lot (a) first, priority 6). No mathematical
+or tier repair is owned by this verifier.

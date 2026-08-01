@@ -23,6 +23,9 @@ Frozen subject paths read for the completed lots:
 - `math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index.md`
 - `math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/_index.md`
 - `math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/` (the entire frozen tree, including `verify_lots/`)
+- `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/_index.md`
+- `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/return_system.py`
+- `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/return_system.json`
 
 The artifact was extracted with `git archive` from the pin. The filing-time
 dependency reading is the committed parent-branch `math/lemmas.md`, obtained by
@@ -962,51 +965,258 @@ cannot verify the later repairs.
 
 ## Lot 5 (e) — restatement
 
-PENDING — not yet adjudicated; outside this iteration's sealed read fence.
+The pinned page asserts the following exact return-system package for every
+infinite positive corner-confined orbit other than the fixed orbit at 1.
+
+- **C0:** depth-2 anchors recur infinitely often; an eventual depth-1 tail
+  would make the positive shift divisible by every power of four.
+- **C1:** at successive depth-2 anchors, writing
+  `3X_k-1=2^(2r_k+4)u_k` with odd `u_k`, the integer `r_k` is exactly the
+  intervening depth-1 run and
+  `X_(k+1)=1+2*3^(r_k+1)u_k`.
+- **C2:** continuation is losslessly equivalent to
+  `1+3^(r_k+2)u_k=2^(2r_(k+1)+3)u_(k+1)`, or
+  `z_(k+1)=3^(r_k+2)z_k/2^(2r_k+3)+1`; the left-hand valuation must be odd
+  and at least three, and the converse constructs exactly a confined orbit.
+- **C3:** every odd valuation-one candidate is classified by
+  `q=v2(3y-1)`: `q=2` is the depth exit, `q=3` the gap exit, `q>=4` the
+  admitted class; odd `q>=5` has the stated exact delayed exit, while even
+  `q>=4` merely preserves odd shift valuation and does not admit the following
+  candidate automatically.
+- **C4:** the code is `2,1^r0,2,1^r1,...`; eventual zero resets and periodic
+  return states are disposed of by the cited periodic mechanism, a finite
+  reset word pins one cylinder modulo `2^(3K+2R+4)`, and the recurrence is an
+  exact reformulation rather than a reduction.
+- **F1:** every return unit is `2 mod 3`, hence `5 mod 6`, giving `z>=40` and
+  `z>=160` when `r>=1`.
+- **F1′:** a return-image unit is the single class
+  `2^(-(2r+3)) mod 9`; this is described as a spent, cost-free 3-adic side,
+  followed by the unqualified consequence that no larger 3-power modulus
+  levies anything further.
+- **F2:** `(r mod 2,u mod 8)` gives the displayed eight-cell complete exit
+  table.
+- **F3:** continuation at the next candidate is exactly `u=7 mod 8` for even
+  `r` and `u=5 mod 8` for odd `r`, refined with F1 to `23` and `5 mod 24`;
+  exactly one odd mod-8 class survives.
+- **F4:** after F3, the remaining demand is odd `v2(L)`, asserted not to be
+  determined by any fixed `2^m`, with `2^m,2^(m+1)` offered as the proof
+  witnesses; immediate and delayed failure times are stated exactly.
+- **G1:** zero resets occur infinitely often, because every eventual
+  `r>=1` tail strictly decreases the positive integer `z`.
+- **G2:** without divergence, the displayed mean-reset cap
+  `(alpha+eta0)/beta` and zero-reset lower-density floor follow from the exact
+  window identity and the `z>=40/160` floors.
+- **G3:** the exact rate dictionary is
+  `gamma_k+beta*rho_k=alpha+k^(-1)sum eps_i`; on divergence the correction is
+  `o(1)`, so an existing reset mean and exponential rate determine one another.
+- **D telescope and sharpness:** the logarithmic step and window identities
+  include the positive deposit correction exactly; divergence forces mean
+  reset at most `c=alpha/beta`, hence the stated zero-reset and depth-2 density
+  floors.  The coefficient is asserted sharp for the abstract affine
+  recurrence, not for an infinite integer enemy, using periodic reset words
+  with rational mean below `c` (for example `[0,1,0,1,0]`).
 
 ## Lot 5 (e) — checklist
 
-PENDING — not yet adjudicated.
+1. **Almost all upgraded to all — pass for C0–C3/F1–F3/G1–G3/D; finding in
+   F1′.**  The exact statements were re-derived pointwise, but F1′ upgrades a
+   mod-9 calculation to “no larger modulus ... anything further”; the exact
+   mod-27 restriction below disproves that consequence.
+2. **Termination-presupposing induction — not applicable.**  C0 uses infinite
+   divisibility, G1 integer descent under a contrary tail hypothesis, and D a
+   finite telescope; none assumes Collatz termination.
+3. **Probability/averaging as proof — pass.**  “Two bits” in F3 names one of
+   four residue classes; no independence or distribution premise is consumed.
+4. **Circular Collatz equivalent — pass for the algebraic laws.**  C4's final
+   GAP-A sentence is explicitly an equivalence, not advertised as a kill.
+5. **Exceptional sets dropped — pass.**  C3 includes both odd-valuation exit
+   classes and preserves the `27 -> 31` qualification.
+6. **2-adic conjugacy misuse — pass.**  All checks use realized positive
+   integers or finite residue rings; no shift-model transfer is used.
+7. **Finite verification overreach — pass in the prose, fail in evidence
+   coverage.**  The author driver labels its sweep finite, but it exercises no
+   F or G clause and cannot warrant them; those clauses rest on prose proofs.
+8. **Relaxed/averaged system substituted — pass with scope qualification.**
+   D sharpness says explicitly that its affine witnesses need not be one
+   infinite integer trajectory.
+9. **Model-class transport instead of entailment — not applicable.**
+10. **Finite instances made uniform — pass.**  No finite census is used to
+    infer the infinite statements; the independent leg's bounds are reported
+    as bounds.
+11. **Consequence sentences — fail.**  F1′'s no-larger-modulus sentence is
+    false as an unqualified 3-adic restriction claim; C4's “already killed by
+    R3” cites a label with no definition anywhere in the frozen route tree
+    (dual reading: the disposal content itself is proved on-page at the
+    fixed-point corollary block, frozen lines 494–499); F4's filed proof
+    witnesses violate its own return-system domain.  [Corrected at 148.5
+    AUDIT: the earlier additional clause that C4's augmented-cylinder
+    exponent is one bit short was unsound — under the page's own
+    “(two further parity entries)” prefix semantics (L647's cylinder law),
+    the exponent `3K+2R+5` and both sharpness counts verify exactly.]
+12. **Sequence inventory bounds — pass.**  C/G/D quantify over the explicitly
+    defined infinite return subsequence of a confined orbit.
+13. **Reproducibility notes — fail.**  A fresh pinned-script run prints PASS,
+    but its JSON SHA-256 differs from the committed JSON: the latter retains six
+    absolute `main.collatz.g2p.gap_a` worktree paths whereas the pinned generator
+    emits relative `mutations/...` paths.  [Corrected at 148.5 AUDIT: an
+    earlier further sentence claimed seed 123 fails its appended `(1,1)`
+    block; under the page's prefix-entry semantics seed 123 follows the
+    8-entry augmented word exactly, so that sentence is withdrawn.  The
+    stale-path finding stands on the committed bytes alone.]
+14. **Verdict words — pass in this report.**  Every result below carries one
+    full contract word.
+15. **Certified brackets fail loudly — not applicable.**  There is no capped
+    bracket routine.
+16. **Harness has a failing input — pass for the verifier leg.**
+    `--tamper-f2` changes the checked even-`r`, `u=7 mod 8` cell, prints the
+    mismatch, and exits 1.
+17. **Dedupe-before-testing discipline — not applicable.**  No ensemble
+    significance claim occurs.
+18. **Evidence-tests-its-own-clauses discipline — fail for the frozen author
+    gate.**  `return_system.py`'s result contains C3, C1/C2, D, E and a bounded
+    reset sweep, but no F1–F4 or G1–G3 result.  It would still print the same
+    PASS line if those page clauses were false.
 
 ## Lot 5 (e) — weakest steps
 
-PENDING — not yet adjudicated.
+1. **F1′ beyond mod 9.**  The recurrence gives more, not less.  Modulo 27,
+   `2^(2r_(k+1)+3)u_(k+1)` is `19` when `r_k=0` (because
+   `u_k=2 mod 3`) and `1` when `r_k>=1`.  Thus the next unit occupies a proper
+   subset of the three lifts of its forced mod-9 class.  Exact transitions
+   `(0,47)->(0,53)` and `(1,5)->(0,17)` give the same next class `8 mod 9` but
+   the forced lifts `26` and `17 mod 27`.  The mod-9 proof cannot support the
+   following no-larger-modulus sentence.
+2. **F4's domain.**  Here `L=1+3^(r+2)u`, hence every allowed `L` is `1 mod 9`.
+   The filed pair `2^m,2^(m+1)` cannot both be `1 mod 9`, so it proves
+   non-congruence only on unrestricted integers, not on the theorem's return
+   states.  The independent leg found valid allowed units with every exact
+   valuation 3 through 14, showing the underlying assertion is plausibly
+   repairable, but that is a new proof and does not erase the frozen gap.
+3. **C4's dangling `R3` citation, with its dual reading.**  C4's disposal of
+   eventually-zero reset streams reads "already killed by R3", and `R3`
+   occurs exactly once in the entire frozen route tree — at that consumption
+   site, with no definition, no link, and no other `R3` anywhere on the
+   1800-line page.  As filed, the disposal arm rests on an unresolvable
+   citation at the pin.  Dual reading, owed and filed: the disposal content
+   is proved on-page two sections earlier (frozen lines 494–499 — the
+   letter-2 branch map's fixed point is `−5 < 0`, so "no confined positive
+   orbit has an eventually constant code", stated there as "the
+   constant-pattern case of Theorem B in one line"), and B″'s exhibit
+   independently recovers the `−5` fixed point; under that reading the
+   defect is citation hygiene, not a missing proof.  [Corrected at 148.5
+   AUDIT: this step previously claimed C4's augmented-cylinder exponent is
+   one bit short (full code 379 modulo `2^9` against the filed `2^8`).
+   That attack computed the exact-terminal-gap object — a 9-parity-entry
+   condition the page never claims.  The page's own words "(two further
+   parity entries)" and its sole dependency L647's prefix-cylinder law fix
+   the 8-entry prefix word, which IS one class modulo `2^8` (residue 123
+   follows it; verified with zero violations across 123 mod `2^8` up to
+   `2^14`), sharp at that modulus.  The coarse counts (one class at `2^7`,
+   exactly two lifts at `2^8`) in fact CONFIRM the frozen sharpness
+   sentence.]
 
 ## Lot 5 (e) — strongest attack
 
-PENDING — not yet adjudicated.
+The preserved independent leg uses algebraic `(r,u)` generation, exhaustive
+valuation-one residues modulo `2^12`, and rational-function reset-word
+composition rather than the author's forward seed/orbit sweep.  Its normal run
+printed:
+
+```text
+LOT E INDEPENDENT PASS WITH FINDINGS: 2331 algebraic states, 388 sustaining edges, 1024 backward residue classes, 1364 symbolic reset words; C4 coarse/lift/full counts=(1, 2, 1); mod-27 lifts (0, 26)/(1, 17); 12 valid F4 salvage witnesses; undefined R3 occurrences=1; stale absolute JSON paths=6.
+```
+
+The strongest hit is F1′'s consequence sentence: the two exact transitions
+`(0,47)→(0,53)` and `(1,5)→(0,17)` land in the same forced class `8 mod 9`
+but occupy only the lifts `26` and `17 mod 27`, selected by whether the
+previous reset is zero — an exact larger-modulus spent-side restriction that
+the frozen "no larger modulus in the 3-direction" sentence denies (as an
+unqualified restriction claim).  Second, F4's two proposed witnesses
+`2^m, 2^(m+1)` cannot inhabit the stated domain: every allowed
+`L = 1 + 3^(r+2)u` is `1 mod 9`, and consecutive powers of two cannot both
+be `1 mod 9` — the frozen one-line proof does not prove its theorem on the
+theorem's own states.  Third, path-scoped search finds `R3` exactly once, at
+C4's consumption site and nowhere as a definition (the dual reading — the
+disposal content proved on-page at frozen lines 494–499 — is filed in the
+weakest-steps section).  Finally, fresh generation and committed JSON hash
+to different bytes because the committed file contains six machine-local
+paths.  [Corrected at 148.5 AUDIT: this section previously led with a C4
+"one-bit-short cylinder" counterexample; that attack computed the
+exact-terminal-gap object rather than the page's 8-parity-entry prefix
+word, whose `2^8` pin and sharpness counts verify exactly — the leg's
+printed `C4 coarse/lift/full counts=(1, 2, 1)` are true of the two distinct
+objects and the coarse/lift counts confirm the frozen sentence.]  The
+author gate itself did rerun clean at 18 census bits (131,071 odd seeds,
+2,897 sustaining edges and windows, maximum four-edge window, 3/3 mutations
+red), so no stronger claim is made about its covered C1/C2/C3/D finite
+checks.
 
 ## Lot 5 (e) — dependency check
 
-PENDING — not yet adjudicated.
+The path-scoped ID inventory over frozen C/F/G/D and all of
+`return_system.py` finds only `L647`, in the script's out-of-lot Theorem-E scope
+string.  At filing time `git show main.collatz.g2p:math/lemmas.md` lists L647
+`proved`, tier 1, with no stale mark.  The pinned and live ledgers have the same
+SHA-256, `8cec480694ebdd3e2ec635ed103b0c992a65fa88701bb08f513917ab02d13393`,
+so no dual reading is needed.  The internal name `R3` is not an L-id dependency
+and is undefined; that is a C4 proof failure, not a ledger edge to paper over.
 
 ## Lot 5 (e) — verdict
 
-PENDING — no verdict filed.
+**Lot 5 verdict: refuted-as-stated.**  The package falls on F1′'s false
+unqualified larger-modulus consequence, F4's out-of-domain proof witnesses,
+C4's unresolvable `R3` citation (dual reading filed), clause-blind evidence,
+and stale committed JSON.  [Corrected at 148.5 AUDIT: the previously leading
+ground — a C4 one-bit cylinder counterexample — was unsound and is
+withdrawn; see the weakest-steps and strongest-attack corrections.  The
+priority-6 addendum radio `61591BC7` that carried it is withdrawn by
+correction radio `B7622D70`, same iteration.]
+The following per-result rulings preserve the parts that survived:
+
+- C0 — **refutation-failed**.
+- C1 — **refutation-failed**.
+- C2 — **refutation-failed**.
+- C3 — **refutation-failed**.
+- C4 — **refuted-as-stated** strictly on the unresolvable `R3` citation in
+  its disposal arm, with the dual reading filed: the disposal content is
+  proved on-page (frozen lines 494–499), so under the redundancy reading
+  the defect is citation hygiene and C4 otherwise stands — its cylinder
+  law, driver-exponent sentence, and sharpness counts verified exactly at
+  audit.  [Corrected at 148.5 AUDIT: the earlier `2^9`-vs-`2^8` ground is
+  withdrawn as a misreading of the page's parity-entry semantics.]
+- F1 — **refutation-failed**.
+- F1′ — **refuted-as-stated** (the exact mod-27 restriction contradicts the
+  no-larger-modulus consequence).
+- F2 — **refutation-failed**.
+- F3 — **refutation-failed**.
+- F4 — **refuted-as-stated** as proved (the only filed witnesses lie outside
+  the defined `L`-domain; the harness separately corroborates a repair route).
+- G1 — **refutation-failed**.
+- G2 — **refutation-failed**.
+- G3 — **refutation-failed**, reading “density” as lower density as in D; a
+  literal natural-density reading is not established.
+- D telescope with abstract-affine sharpness — **refutation-failed**.
 
 ## Independence
 
-- **Committed-clean/no merge:** the lot-(d) execution opened at committed HEAD
-  `3372f37e8b242409e4979ee504cd91e8e71f0e36`; `git status --short` showed
-  only the newly created current plan and no tracked change.  At filing time
-  all new paths remained inside this node's seed.  `MERGE_HEAD` was absent and
-  `git log --merges main.collatz.g2p..HEAD` printed nothing.
-- **Merge-base:** `git merge-base HEAD main.collatz.g2p` printed
+- **Committed-clean/no merge:** the 148.5 PREPARE run printed nothing for
+  `git status --porcelain`, found no `MERGE_HEAD`, and printed nothing for
+  `git log --merges main.collatz.g2p..HEAD`.  All execution writes after that
+  check are confined to this node's seed.
+- **Merge-base:** the 148.5 `git merge-base HEAD main.collatz.g2p` printed
   `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`, unchanged from the recorded first
   isolation check.
-- **Pin resolution:** `git cat-file -e <pin>^{commit}` completed successfully.
-- **Frozen read:** each completed lot path was extracted by
-  `git archive <pin> ... | tar -xf -` into node scratch.  For lot (d), the
-  complete YAH route tree was extracted anew and its 49-file inventory printed
-  before any subject read.  Mathematical working-tree bytes were not used.
-- **Subscriptions:** PREPARE found two auto-wired parent rows before any feed
-  consumption, removed both, and printed an empty table. The first PLAN and
-  every later verdict-filing recheck, including lot (d), printed `[]`. No
-  subscription was created.
+- **Pin resolution and frozen read:** `git cat-file -e` resolved the literal
+  pin; `git archive <pin> | tar -t` printed entries.  Lot (e)'s entire named
+  route tree was then extracted anew with `git archive` and its file inventory
+  printed before subject reading.  No mathematical working-tree byte was used.
+- **Subscriptions:** the 148.5 `fractal radio subs` output was exactly the CSV
+  header `sub_id,node,target,channel,created_at` and no data row.  No
+  subscription was created before or after verdict filing.
 - **Inbox UUID log:** zero arrivals at PREPARE, each PLAN/EXECUTE start, and
-  all four completed-lot verdict boundaries; the lot-(d) start and filing
-  metadata listings were `[]`. No body was opened and there are no UUIDs to
-  list.
+  all five verdict boundaries.  The 148.5 EXECUTE metadata listing printed
+  `0 unread (0 total; --all shows everything)` and `[]`.  No body was opened;
+  there are no UUIDs to list.
 
 ## Harness index
 
@@ -1132,3 +1342,25 @@ PENDING — no verdict filed.
 
 The preserved harness READMEs state exact-arithmetic discipline, algorithmic
 disjointness, finite bounds, and the input that makes each verifier leg go red.
+
+- Preserved Lot (e) structurally disjoint coordinate/residue leg and discipline
+  record:
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_e/independent_return_system.py`
+  and `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_e/README.md`.
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_e/independent_return_system.py
+  ```
+
+  Real failing input (must name the even-`r`, `u=7` F2 cell and exit 1):
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_e/independent_return_system.py --tamper-f2
+  ```
+
+- Frozen Lot (e) author gate rerun (target, not the disjoint leg), after the
+  pinned route extraction:
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/frozen/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/return_system.py --census-bits 18 --output .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/author_run/return_system.json
+  ```

@@ -53,7 +53,8 @@ updated: 2026-08-01T02:34:29Z
 - Inbox metadata: 0 total at every check — no UUIDs to log; zero bodies read.
 - Seed integrity: the bounded step-template check has no unresolved marker.
 - Docket pin: commit `d89c1ec9aba791c8e7fdc355204e46a030fc7fde` on
-  `main.collatz.g2p`; five lots per NODE.md. Lots (a) through (d) are filed
-  `refuted-as-stated`; lot (e) remains (see `docket.md`).
+  `main.collatz.g2p`; five lots per NODE.md. All five lots are filed
+  `refuted-as-stated` with per-result rulings in `report.md` (see
+  `docket.md`).
 
 ***
