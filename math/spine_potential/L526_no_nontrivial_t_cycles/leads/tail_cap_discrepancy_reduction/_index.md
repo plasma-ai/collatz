@@ -463,6 +463,15 @@ pre-existing boundary, restated so it is not read as covered.
    bound answers the question those classifications would ask, with a
    constant).
 
+## Independent-verification debt
+
+The band--strip incompatibility (N3), the window-admissible corner
+countermodel (N1/R-2), the element-pin equivalence (R-1), the block-law
+branch-(b) family (D1), and the strict excursion bridge with its finite-cell
+correction (D2) are author-recorded at tier 0. They owe independent
+fresh-context adversarial verification before tier motion or use outside the
+authoring subtree.
+
 ## Evidence drivers
 
 All standard-library-only, exact `int`/`Fraction` arithmetic

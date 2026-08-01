@@ -2305,3 +2305,74 @@ worktree root): `080efdbb965293caf112221d394612ef61e63a44` — this
 token supersedes `79a0f707…` and is the one COMMIT verifies.** Battery
 relaunched session-isolated post-repair; COMMIT reads TEST_EXIT from
 `tmp/battery_1542b/test_sh.log`.
+
+## Audit §154.3 — the closeout package's coverage-honesty and the depth-defect attestation
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Sat Aug  1 13:16:19 UTC 2026
+
+**Central claim:** the closeout package (`tmp/resolve/promote/`:
+ESTATE_MAP + HANDOFF + ATTEST + staged edits + radio drafts) accounts
+for the whole owned ground honestly — 165 door/lead/route cards
+covered, the claims table exact against the live ledger, the mint map
+correct as folded (block of record L618–L642, 3/25 spent, next mint
+L621), open items priced exactly — and the ATTEST finding is real: the
+133.3 depth repair was limb-partial, leaving the live padic evidence
+cluster internally self-contradictory, with a tested four-file
+candidate repair staged.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh re-run at this seat of the hard done-condition
+gate on the FINAL folded package
+(`tmp/resolve/scratch/final_package/coverage_check.py`): printed
+`COVERAGE_PASS checks=68 failures=0`, exit 0. (b) Independent
+mint-map re-derivation at this seat (own parser over the live
+`math/lemmas.md`): L618/L619/L620 present, L621–L642 absent (22 ids),
+L643–L645 present as the upper fence — byte-exact agreement with the
+folded correction, refuting ATTACK's original "L621 is the one spare
+id" framing and confirming CONVERGE's defect call. (c) The
+limb-partial contradiction re-read on live bytes at this seat's own
+hands: `padic_depth_wall.md:37` states the least pinning depth is
+"46, not 47" while its own engine
+`evidence/padic_depth_wall/main.py:611` still gates
+`pinning_depth_47_far_below_bound: 47 <= A // 6`, and the route page
+`routes/corner_integrality_path/_index.md:206` still prints
+"pinning depth m = 47" four lines below the repaired safe constant —
+the defect is real, the blast radius matches CONVERGE's corpus sweep.
+(d) Adversarial blind-spot hunt beyond the chain's checks: probed
+whether the census's card classes miss owned ground — the ~99
+`_proof.md` companions ride their claims' index pages and the area's
+claim inventory is the ledger's (the map quotes and points to it,
+claiming no area-completeness), so the coverage claim is honestly
+scoped; no new gate blind spot found beyond the L621 string-presence
+one CONVERGE already named and the fold repaired. The chain's records
+are consistent end-to-end (ATTACK partial-result framing, CONVERGE
+five HELD + three defects, RESOLVE nine-edit fold re-gated 68/68 with
+fence intact); r3's mid-step terminal report is carried as intake at
+its own rungs, not absorbed. No breakthrough claimed anywhere in the
+package; L526 open, tier blank, verified live.
+
+**Fingerprint addendum (computed after ALL writes: estate map installed
+to state.md, handoff.md filed, five debt rows applied, MISSING_REPAIRS
+patch + calibration prefix applied, wiki sweeps, post-mortem):**
+`84d3e652b20f6ab1ea7feaf84bcee3935e3bd859`, from the worktree root via
+the exact command text:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+(`NODE_DIR` verified set to the node path in this shell; the exclusion
+covers the whole `.fractal` tree, so the running battery log cannot
+churn the token.) The full `test.sh` battery is running session-isolated
+at `tmp/battery_1543/test_sh.log` on this exact audited tree; COMMIT
+waits for its terminal `TEST_EXIT` line — and the named sequencing trap
+holds: a post-patch `coverage_check.py` run against the tracked tree
+flips its four stale-detection checks by design (the repair working),
+never a battery defect.

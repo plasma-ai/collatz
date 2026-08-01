@@ -285,6 +285,15 @@ page, Object and sections T, W, D, X, C — and above that page's `r_2` the
 `j ≠ 0` bound is not an estimate at all but an interval-membership count for
 the tail target.
 
+## Independent-verification debt
+
+The exact crossing-collision law, conductor floor trade, recycling bound,
+three-part parity law, and reduction to the moving-target incidence count are
+author-recorded at tier 0. They owe independent fresh-context adversarial
+verification before tier motion or use outside the authoring subtree; the
+heuristic and conditional yield estimates retain their explicitly weaker
+standing.
+
 ## Evidence
 
 `evidence/universal_crossing_collision/main.py` — exact integers, standard
