@@ -1715,6 +1715,501 @@ in time — nothing forbids the inter-hit passes from happening above the
 hit's height, so bounding `M_l` needs a re-descent count placed in time,
 which N24 does not supply.
 
+## N25. The excursion bridge and the saturated residue tree: setting
+
+Every statement N25.1–N25.6 and N26.0–N26.3 below is a **candidate proof
+awaiting adversarial audit**, tier 0, author-recorded. The ambient map is the
+positive shortcut map `T(x) = x/2` for even `x` and `T(x) = (3x+1)/2` for odd
+`x`; `r = 3/2`, `n_1 = 1`, `n_{j+1} = ceil(3 n_j / 2)` as above. L601's
+cylinder carry convention is used throughout:
+
+```
+C_0 = 0,   C_{q+1} = 3^{w_q} C_q + w_q 2^q,
+2^q T^q(z) = 3^{O_q} z + C_q.
+```
+
+The proof edges are L601 (this identity) and the filed N20/N23\*\* phase
+results above. L604 is interpretive context only and is not a proof edge.
+
+**Novelty discipline.** The finite parity-vector/cylinder bijection is
+classical Collatz algebra and already implicit in L601; N25.1–N25.3 do not
+claim it as a new theorem. The new corpus contribution proposed here is the
+exact no-go verdict for the bridge instrument (N25.4), the all-height `m <= 2`
+boundary exclusion (N25.5–N25.6), and the exact rational bridge ratio with its
+all-height bounded-gap exclusion (N26). No external-literature novelty claim
+is made beyond the survey recorded on the lead's attribution section.
+
+## N25.1. Exact bridge-congruence law
+
+Let `x_i` enumerate consecutive even sources of one positive shortcut orbit.
+Assume that `x_i = n_a` is an excursion exit (so `n_a` is even), and that the
+next thin hit is
+
+```
+x_{i+m} = 2 n_b                 (m >= 1, b >= 2).
+```
+
+For `0 <= j < m`, let `h_j >= 0` be the number of odd steps after halving
+`x_{i+j}` and before the next even source. Put
+
+```
+o = sum_j h_j,    s = m + o,
+w = 0 1^{h_0} 0 1^{h_1} ... 0 1^{h_{m-1}}.
+```
+
+Then simultaneously:
+
+```
+2^{s+1} n_b = 3^o n_a + C(w),                              (N25.1a)
+C(w) == -3^o n_a                         (mod 2^{s+1}),    (N25.1b)
+||(m+1) alpha + G|| = |tau_tilde_a - tau_{b+1}|
+                    <= C_0 r^{-min(a,b+1)},                (N25.1c)
+m <= a + o - b - 1 <= 2m.                                  (N25.1d)
+```
+
+Here `alpha = 2 - log_r 2`, `G = sum_{j=i}^{i+m-1} d_j` is exactly the
+accumulated odd-map `+1` drift of N9, and `C_0 = 3/(M log r) < 8` is N20's
+constant. Formula (N25.1c) uses N20's automatic guard because the thin-hit
+height is `b+1 >= 3`. On disjoint consecutive excursion bridges of a divergent
+orbit, `sum G < 6001` by N23\*\*.
+
+*Proof.* The displayed word is the literal parity word: every even-pass block
+begins with its even step and is followed by exactly `h_j` odd steps. It has
+`m` zeroes, `o` ones, and length `s`. Apply L601's cylinder identity at length
+`s`, substitute `T^s(n_a) = 2 n_b`, and obtain (N25.1a); reduction modulo
+`2^{s+1}` gives (N25.1b). N20 applied with hit-height `k = b+1` is exactly
+(N25.1c), including the guard and constant. Finally the filed height
+recurrence is
+
+```
+ell(x_{j+1}) - ell(x_j) = h_j - delta_j,   delta_j in {1,2}.
+```
+
+Summing from height `a` to height `b+1` gives `b + 1 - a = o - sum delta_j`,
+hence `sum delta_j = a + o - b - 1`; bounding its `m` summands between 1 and 2
+proves (N25.1d). No divergence or H1 is used in (a), (b), or (d); divergence
+enters only when N23\*\*'s global drift budget is invoked. ∎
+
+**Sign-site.** The `+1` enters both jaws: it is all of `G` in (N25.1c), and it
+is all of the nonzero cylinder carry `C(w)` in (N25.1a). For the signless odd
+map `3x/2`, `G = C(w) = 0`; the claimed pinch degenerates.
+
+**Two shadows of one identity.** (N25.1c) and (N25.1d) are not independent
+constraints: they are the fractional and integer parts of the `log_r` of one
+exact multiplicative relation — see N26.0, which writes that relation down and
+works with it directly.
+
+## N25.2. Block residue refinement
+
+Suppose a finite realized word contains `1^d 0^g 1^{d'}` at time `t`, where
+`d, g, d' >= 1`, and write
+
+```
+T^t(z) + 1 = 2^d H,   H odd.
+```
+
+Then
+
+```
+H == 3^{-d}(1 - 2^g)                 (mod 2^{g+d'}).         (N25.2)
+```
+
+*Proof.* The `d` odd steps send `2^d H - 1` to `3^d H - 1`. The following `g`
+even digits and `d'` odd digits say precisely that
+
+```
+(3^d H - 1)/2^g == -1                (mod 2^{d'}).
+```
+
+Equivalently `3^d H == 1 - 2^g (mod 2^{g+d'})`; invert the odd number `3^d`.
+This is derived directly from the same finite cylinder algebra. It matches
+L604's displayed residue but does not consume L604. ∎
+
+At the even-pass block level the same statement becomes especially simple: if
+an even source `x` is followed by exactly `h` odd steps, then
+
+```
+h = v_2(x/2 + 1),
+x == 2^{h+1} - 2                         (mod 2^{h+2}).       (N25.2b)
+```
+
+This is again an exact `+1` residue: deleting the `+1` deletes `x/2 + 1` and
+the law.
+
+## N25.3. Saturation theorem: the carry-only tree places no time
+
+Fix arbitrary integers `m >= 1` and `o >= 0`. For every weak composition
+`h = (h_0, ..., h_{m-1})` of `o`, let `w(h)` and `s = m + o` be as in N25.1.
+Define
+
+```
+R(h) = [-3^{-o} C(w(h))]_{2^{s+1}},
+```
+
+the least nonnegative residue. Then:
+
+1. every positive integer `z == R(h) (mod 2^{s+1})` has first `s+1` parity
+   digits `w(h)0`; in particular its first `m` even-pass gaps have exactly the
+   prescribed `h_j`, and the value after `s` steps is even;
+2. different weak compositions give different residues modulo `2^{s+1}`;
+3. consequently the `(m,o)` layer has exactly `binom(m+o-1, m-1)` residue
+   leaves (with the usual value 1 when `o = 0`), and every pair `(m,o)` has
+   infinitely many positive integer witnesses;
+4. along each witness progression `z_q = R(h) + q 2^{s+1}`, every intermediate
+   value grows affinely with `q`, and the segment drift `G(z_q)` tends to
+   zero. Thus even an arbitrarily small finite-segment `+1`-drift budget
+   removes no schedule leaf.
+
+*Proof.* Append the endpoint zero to `w`. Its carry and odd count remain
+`C(w)` and `o`. L601's cylinder residue for this length-`s+1` word is exactly
+`R(h)`. The prefix-compatibility calculation is elementary: reducing the
+length-`s+1` congruence modulo `2^q` gives the length-`q` congruence after
+multiplication by an odd power of 3. Thus the residue realizes every prefix,
+including the endpoint zero. Conversely the parity-vector map is injective:
+the parity of `z` selects the first branch, division by 2 or `(3z+1)/2` then
+recovers the same assertion inductively for the suffix. Hence distinct words
+`w(h)0` have distinct residues. Weak compositions are counted by stars and
+bars. The progression `R(h) + q 2^{s+1}` contains infinitely many positive
+integers (if `R = 0`, take `q >= 1`). More exactly, after a prefix of length
+`u` containing `O_u` ones, two starts separated by `2^{s+1}` have iterates
+separated by
+
+```
+3^{O_u} 2^{s+1-u}.
+```
+
+This follows by subtracting their two cylinder identities. The separation is
+positive for every `u <= s`, so all intermediate even outputs grow linearly
+along the progression. Each N9 drift summand is
+`log_r(1 + (1 - r^{-h_j})/y_j)` and therefore tends to zero; the segment has
+only `m` summands, so `G(z_q) -> 0`. ∎
+
+This is stronger than saturation merely on the Diophantine-admissible band
+`m <= a + o - b - 1 <= 2m`: it saturates every `m >= 1, o >= 0`. Therefore
+neither the full cylinder residue tree nor its L604-shaped block projections
+can force `m` away from the continued-fraction ladder in N20. They carry every
+timing shape before the endpoints are imposed.
+
+## N25.4. Exact obstruction and scope
+
+For a **boundary bridge**, saturation does not make the endpoint demand
+automatic. It adds the two non-positional filters
+
+```
+n_a == R(h)                              (mod 2^{s+1}),
+(3^o n_a + C(w(h)))/2^s = 2 n_b.                           (N25.4)
+```
+
+The second implies the first and is simply the assertion that the
+deterministic orbit of the special integer `n_a` hits the special integer
+`2 n_b`. Deciding it uniformly is the original boundary-return problem, not a
+finite-machine timing restriction. Thus the proposed 2-adic bridge twin does
+**not** supply the missing upper bound on consecutive-hit pass-gaps. It moves
+the entire obligation into the residues of the boundary sequence `n_a` against
+growing powers of two (and the exact quotient), the same non-positional
+integrality/mantissa channel already fenced on the route.
+
+This is an honest killed instrument, not an ascent ban. Arm 2 remains open.
+Arm 1 also survives, walled at the Z-wall question; killing this arm-2
+instrument does not close (G3).
+
+**Ghost verdict.** The cylinder machine is faithful once the actual integer
+seed is supplied, but the carry-only residue tree is ghost-admitting: N25.3
+constructs integral witnesses for every finite schedule, with unrelated seeds.
+What it cannot enforce is that the *same special boundary seed* passes both
+endpoint filters in N25.4 over unbounded time. The non-positional input is
+realized-orbit integrality at those endpoint accept conditions. The printed
+`1^d` schedule remains printed; no parity is read from the AFS tape.
+
+## N25.5. A universal first-layer exclusion
+
+Although the residue tree gives no general timing bound, its first pass can be
+excluded by a direct size comparison.
+
+> **CANDIDATE COROLLARY N25.5 (candidate proof, tier 0).** No nonterminal even
+> boundary exit `n_a` has an ascending thin hit at the very next even pass.
+> More precisely, if `a > 2`, `n_a` is even, and the next even source is
+> `2 n_b`, then `b <= a`.
+
+*Proof.* At the lower endpoint `n_a` of class `a`, the first halving offset is
+2: for `a > 2`,
+
+```
+n_a = ceil(3 n_(a-1)/2) < 2 n_(a-1),
+```
+
+so N2's exact threshold gives `delta = 2`. Let `h` be the following odd-run
+length. The height telescope gives
+
+```
+b + 1 = a - 2 + h,    hence b = a + h - 3.                  (N25.5a)
+```
+
+If `b > a`, then `h >= 4`. Exact odd-run divisibility writes
+`n_a + 2 = 2^{h+1} q` with `q` odd and positive, and the next even source is
+`3^h q - 1`; hence
+
+```
+n_b = (3^h q - 1)/2.                                        (N25.5b)
+```
+
+On the other hand the boundary recursion gives
+
+```
+n_b >= r^{b-a} n_a = r^{h-3}(2^{h+1} q - 2).
+```
+
+Subtracting (N25.5b) from the right side gives
+
+```
+3^{h-3} ((5/2) q - 2^{4-h}) + 1/2 > 0                    (h >= 4, q >= 1),
+```
+
+contradicting equality with the same `n_b`. Thus `b <= a`. The excluded
+`a = 2` case is the terminal exit `2`, whose next thin source is again
+`2 = 2 n_1` and is descending. ∎
+
+This is an all-height theorem for the `m = 1` layer only. It is not an upper
+bound on general consecutive-hit gaps and does not repair the saturated-tree
+obstruction.
+
+> **CANDIDATE COROLLARY N25.6 (candidate proof, tier 0).** The same ascent
+> exclusion holds at the second later even pass: if `n_a` is a nonterminal
+> even boundary exit and `x_{i+2} = 2 n_b`, then `b <= a`.
+
+*Proof.* For two blocks let `D = delta_0 + delta_1 <= 4`, `o = h_0 + h_1`, and
+
+```
+F = product_(j=0,1) (1 + (1 - r^{-h_j})/y_j).
+```
+
+N9's exact product identity and the endpoint equation give
+
+```
+n_b = r^o n_a F / 2^3.                                     (N25.6a)
+```
+
+If `b > a`, the height telescope gives `b - a = o - D - 1`, while boundary
+growth gives `n_b >= r^{b-a} n_a`. Comparing with (N25.6a) forces
+
+```
+F >= 2^3 r^{-D-1} >= 2^3 r^{-5} = 256/243.                 (N25.6b)
+```
+
+But every block has `x_{j+1} >= x_j/2`. Therefore `y_0 = n_a/2` and
+`y_1 = x_{i+1}/2 >= n_a/4`, so
+
+```
+F <= (1 + 2/n_a)(1 + 4/n_a).
+```
+
+For `n_a >= 128` this is at most
+
+```
+(65/64)(33/32) = 2145/2048 < 256/243
+```
+
+(the cross-products are `521235 < 524288`), contradicting (N25.6b). The
+boundary values below 128 that are even are
+`n_2 = 2, n_5 = 8, n_6 = 12, n_7 = 18, n_10 = 62`. The terminal value is
+descending, and direct exact two-pass replay gives respectively
+
+```
+8 -> 4 -> 2,   12 -> 6 -> 8,   18 -> 14 -> 26,
+62 -> 242 -> 182.
+```
+
+Their second sources are either not thin or have smaller boundary index. This
+exhausts the residual. ∎
+
+N25.5–N25.6 are a genuine all-height exclusion region `m <= 2`; the carry-only
+residue tree remains saturated at every `m`. N26 below supersedes both as a
+mechanism (one criterion in place of two ad-hoc comparisons) and extends the
+exclusion region to every `m <= 1000`.
+
+## N26. The exact bridge ratio, and the all-height ascent exclusion at every bounded pass-gap
+
+Notation as in N9/N15: `u_j = n_j r^(-j)`, `M = lim_j u_j`,
+`theta_j = M r^j - n_j` with `0 < theta_j < 1` (N15.0) and `M > 1`.
+
+A **bridge** is: an even boundary exit `x_i = n_a` of a positive shortcut
+orbit, and the `m`-th later even source `x_{i+m} = 2 n_b` (a thin hit). Its
+data are the odd-run lengths `h_j >= 0` (`0 <= j < m`), the class drops
+`delta_j = ell(x_{i+j}) - ell(x_{i+j}/2) in {1,2}` (N9), and
+
+```
+o = sum_{j<m} h_j,     D = sum_{j<m} delta_j,     y_j = x_{i+j}/2,
+F = prod_{j<m} (1 + (1 - r^(-h_j)) / y_j),        K(m,D) = 2^(m+1) r^(-(D+1)).
+```
+
+`K(m,D)` is an explicit **rational** number.
+
+## N26.0. The bridge collapses to one exact rational ratio
+
+> **CANDIDATE LEMMA N26.0 (candidate proof, tier 0).** Every bridge satisfies,
+> exactly,
+>
+> ```
+> F = K(m,D) * (u_b / u_a),      b = a + o - D - 1,      m <= D <= 2m.
+> ```
+
+*Proof.* N9.1 says `x_{i+j+1} = r^{h_j} y_j (1 + (1 - r^{-h_j})/y_j)` with
+`y_j = x_{i+j}/2`. Iterating over the `m` passes,
+`x_{i+m} = r^o n_a F / 2^m`; the endpoint is `x_{i+m} = 2 n_b`, so
+`n_b = r^o n_a F / 2^{m+1}`. The height law
+`ell(x_{i+j+1}) = ell(x_{i+j}) - delta_j + h_j` (N9) telescoped from
+`ell(n_a) = a` to `ell(2 n_b) = b+1` gives `b + 1 - a = o - D`, i.e.
+`a + o - b = D + 1`. Substituting `n_b = u_b r^b`, `n_a = u_a r^a` into the
+displayed endpoint equation and dividing by `r^b`,
+
+```
+u_b = u_a r^{a+o-b} F / 2^{m+1} = u_a F / K(m,D).
+```
+
+The band is `delta_j in {1,2}` summed over `m` passes. (`ell(2 n_b) = b+1`
+because `n_{b+1} = ceil(3 n_b/2) <= 2 n_b` and
+`n_{b+2} >= (3/2) n_{b+1} >= (9/4) n_b > 2 n_b`.) ∎
+
+**What this is.** (N26.0) is the whole bridge in one rational equation. Its
+`log_r` splits into the integer part `a + o - b - 1 = D` (the size clause
+(N25.1d)) and the fractional part (N20's phase congruence (N25.1c), since
+`log_r F = G` is exactly N9's accumulated drift): the two "jaws" of the N25.1
+package are the integer and fractional shadows of this single identity, not
+independent constraints. Working with (N26.0) directly keeps everything in
+exact rational arithmetic — no logarithm, no transcendence input, no constant
+beyond `M > 1` — which is what makes the exclusions below machine-decidable.
+
+**Sign-site.** `F - 1` is exactly the accumulated `+1`: for the signless odd
+map `3x/2` every `h_j`-factor is `1`, `F = 1` identically, and (N26.0) reduces
+to `u_b/u_a = 1/K(m,D)` — a pure exponential-Diophantine equation between
+`2`-powers and `3`-powers with no slack at all. The `+1` is the entire window,
+and N26.1 prices exactly how wide it is.
+
+## N26.1. The two jaws, as exact rational inequalities
+
+> **CANDIDATE LEMMA N26.1 (candidate proof, tier 0).** For every bridge:
+>
+> ```
+> (i)   1 <= F < prod_{j<m} (1 + 2^{j+1}/n_a) <= 1 / (1 - (2^{m+1}-2)/n_a)
+>       (the last step whenever (2^{m+1}-2)/n_a < 1);
+> (ii)  K(m,D) > 1 - r^{-a}/M > 1 - r^{-a}        (no ascent hypothesis);
+> (iii) if the hit ascends (b > a) then K(m,D) <= F.
+> ```
+
+*Proof.* (i) Each factor of `F` is `>= 1` because `h_j >= 0`, and `< 1 + 1/y_j`
+because `1 - r^{-h_j} < 1`. N9.1 gives `x_{i+j+1} >= y_j = x_{i+j}/2`, so
+`x_{i+j} >= n_a 2^{-j}` and `y_j >= n_a 2^{-(j+1)}`. For the closed form put
+`c_j = 2^{j+1}/n_a` and `S = sum_j c_j = (2^{m+1}-2)/n_a`; the elementary
+symmetric functions obey `e_k(c) <= S^k / k! <= S^k`, so
+`prod (1+c_j) = sum_k e_k(c) <= sum_{k>=0} S^k = 1/(1-S)`.
+(ii) By (N26.0), `K = F u_a / u_b >= u_a / u_b` since `F >= 1`. The sequence
+`u_j` is nondecreasing (`n_{j+1} >= r n_j`) and `u_j < M` for every `j`
+(equivalently `theta_j > 0`, N15.0), while `u_a = M - theta_a r^{-a} >
+M - r^{-a}` by `theta_a < 1` (N15.0). Hence `K > (M - r^{-a})/M =
+1 - r^{-a}/M`, and `M > 1`.
+(iii) `b > a` and `u` nondecreasing give `u_b >= u_a`, so
+`K = F u_a/u_b <= F`. ∎
+
+## N26.2. Every pass-gap has an explicit finite ascent residual
+
+> **CANDIDATE THEOREM N26.2 (candidate proof, tier 0).** `K(m,D) != 1` for all
+> `m >= 1`, `D >= 0`. An **ascending** thin hit (`b > a`) with data `(m,D)`
+> forces
+>
+> ```
+> K(m,D) > 1  =>  n_a < K (2^{m+1} - 2) / (K - 1),
+> K(m,D) < 1  =>  r^a < 1 / (M (1 - K)) < 1 / (1 - K).
+> ```
+>
+> Since `m <= D <= 2m` leaves at most `m+1` pairs at each `m`, for every `m`
+> the set of heights `a` carrying an ascending `m`-pass thin hit is finite and
+> explicitly bounded.
+
+*Proof.* `K(m,D) = 1` would give `2^{m+1} 2^{D+1} = 3^{D+1}`, i.e.
+`2^{m+D+2} = 3^{D+1}`, impossible.
+If `K > 1`: N26.1(iii) then (i) give `K <= F < 1/(1-S)` with
+`S = (2^{m+1}-2)/n_a`, so `K(1-S) < 1`, i.e. `S > (K-1)/K`, i.e.
+`n_a < K(2^{m+1}-2)/(K-1)`. (The conclusion is self-consistent: it forces
+`S < 1`, the hypothesis of the closed form.)
+If `K < 1`: N26.1(ii) gives `1 - r^{-a}/M < K`, i.e. `r^{-a} > M(1-K)`. ∎
+
+**Where the recorded wall enters, exactly.** `log_r K(m,D) = (m+1) beta -
+(D+1)` with `beta = log_r 2 = 2 - alpha`, so
+`|log_r K(m,D)| >= || (m+1) alpha ||`. Both residual bounds degrade as
+`K -> 1`, i.e. precisely as `(m+1) alpha` approaches an integer — as `m+1`
+climbs `alpha`'s continued-fraction denominator ladder. N26.2 does **not**
+cross that wall: a bound uniform in `m` would need an effective irrationality
+measure for `alpha`, which the route's standing fence forbids asserting, and
+none is asserted or consumed here. **For the range verified below the
+Diophantine term is not yet the binding one**: the residual is dominated by
+the `2^{m+1}` in the crude drift bound N26.1(i), i.e. by `n_a > 2^{m+1}`, so
+the ceiling on `m` in N26.3 is compute and the crude drift bound, not `alpha`.
+
+## N26.3. No ascending thin hit at any height, for every pass-gap `m <= 1000`
+
+> **CANDIDATE THEOREM N26.3 (candidate proof, tier 0; computer-assisted finite
+> residual).** Let `n_a` be an even boundary value and let the `m`-th later
+> even source in its forward shortcut orbit be a thin value `2 n_b`, with
+> `1 <= m <= 1000`. Then `b <= a`.
+
+*Proof.* Suppose `b > a`. The data `(m,D)` satisfy `m <= D <= 2m` (N26.0), so
+by N26.2 the height `a` is bounded by an explicit rational threshold depending
+only on `(m,D)`. Taking the maximum of those thresholds over all
+`1 <= m <= 1000` and `m <= D <= 2m` (501,500 pairs, exact rational arithmetic)
+gives `a <= 1717`. Exhaustive exact replay of the forward orbit of every even
+boundary value `n_a` with height up to and including that residual (the filed
+legs over-cover, scanning `a <= 1719` and `a <= 1718` respectively), for the
+first `1000` even passes, finds 1,213 thin hits and **no** ascending one.
+Contradiction. ∎
+
+*Scope, stated as a fence.* N26.3 is exactly what it says: an
+**unconditional, orbit-free, all-height** exclusion at every bounded pass-gap.
+It is not an ascent ban — arm 2 of N19/N23.1 needs infinitely many ascending
+re-entries on a divergent orbit, and N20.2 pushes those pass-gaps up `alpha`'s
+denominator ladder, i.e. out of any fixed `m <= m_0`. N26.3 is a **lower**
+bound on the pass-gap of an ascending re-entry (`m > 1000`, at every height),
+never the upper bound the filed fence names as the surviving obligation. What
+it adds beyond the census is kind, not just range: the census observes descent
+on sampled orbits; N26.3 excludes ascent for **all** hypothetical bridges with
+`m <= 1000`, orbit-free. It also supplies a decision procedure that raises
+`m_0` on demand: the only cost is replaying the residual, whose height bound
+is `~ (m_0+1) beta + O(log(1/||(m_0+1) alpha||))`.
+
+Arm 1 survives, walled at the Z-wall question; this arm-2 result does not
+close (G3).
+
+## Relation and supersession (N25–N26)
+
+- N25.5 (`m = 1`) and N25.6 (`m = 2`) are the first two instances of N26.2.
+  Its residuals are `a <= 6` (`n_a <= 12`) at `m = 1`, and `a <= 11`
+  (`n_a <= 93`, even values `2, 8, 12, 18, 62`) at `m = 2` — the same
+  five-value residual the standalone N25.6 argument reaches via `n_a >= 128`,
+  obtained from one criterion instead of two ad-hoc comparisons. At `m = 3`,
+  N26.2 closes with `a <= 9` (`n_a <= 41`, even values `2, 8, 12, 18`): the
+  size side of the bridge is **not** exhausted at `m <= 2`, and no obstruction
+  is recorded there below `m = 1001`.
+- N26 is the exact rational avatar of N20's phase congruence restricted to
+  bridges: (N26.0)'s `log_r` **is** N20's relation. The contribution is
+  instrumental — an exact, logarithm-free, machine-decidable criterion, and
+  the all-height theorem it makes checkable — not a new transcendence input.
+- The `GRID_NO_ASCENDING_HIT` grid of the N25 leg is finite computational
+  evidence about heights `a <= 25000` at gaps `m <= 64`. N26.3 covers **all**
+  heights at gaps `m <= 1000`, so on that range the evidence rung is
+  superseded by a candidate proof; the grid reaches no further in `m` than
+  N26.3 does.
+
+## Terminal-cycle and quantifier audit (N25–N26)
+
+The terminal bridge `2 -> 1 -> 2` is not divergence-conditioned and satisfies
+the cylinder laws; it is excluded from N20's guard only at thin-hit height 2.
+N25.1 therefore states `b >= 2` when using the norm equality. The terminal
+exit `n_2 = 2` has its thin hits at `b = 1`, descending, consistent with
+N25.5/N25.6/N26.3. No statement here asserts an orbit-wide exclusion without
+divergence — N25.3 quantifies over finite integer witnesses, not over one
+orbit, and N26.2/N26.3 are orbit-free statements about single bridges. H1
+appears only as the ambient TENDING-form charge and supplies no rate; the
+printed `1^d` schedule stays printed; no parity is read off the tape.
+
 ## Evidence and adversarial checks
 
 Full rerun command, from the repository root:
@@ -1788,3 +2283,58 @@ python3 math/spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainab
 The finite checks support and never replace N9-N15's quantified proofs;
 the computer-assisted parts are exactly the finite residual enumerations
 (complete by the proved source bounds) and the displayed exact tables.
+
+The N25–N26 package adds two further exit-determining legs under
+`evidence/util/`, each with its own subprocess-isolated named mutation
+battery; every decision in both is exact integer/`Fraction` arithmetic, and
+no float enters any exit-determining test.
+
+- `bridge_residue_saturation.py` — the N25 leg (23 predicates): the exact
+  cylinder telescope and bridge identity on replayed orbits
+  (`CYLINDER_TELESCOPE`, `BOUNDARY_BRIDGE_IDENTITY`,
+  `BOUNDARY_HIT_EXTRA_BIT`); the parity-cylinder/residue bijection through
+  length 12 (`CYLINDER_RESIDUE_BIJECTION`, `CYLINDER_PREFIX_REPLAY`); the
+  full schedule-residue tree exhausted at `m <= 7, o <= 10` — 31,823 leaves,
+  serialized in the artifact's `schedule_residues.tsv` — with injectivity,
+  stars-and-bars layer counts, endpoint-evenness, the affine lift, and
+  `(m,o)`-completeness each a named predicate; the block-residue law as an
+  iff against simulation (`BLOCK_RESIDUE_EQUIVALENCE`,
+  `EVEN_PASS_LOCAL_RESIDUE`); the `m <= 2` exclusion certificates
+  (`GRID_NO_ONE_PASS_ASCENT`, `GRID_NO_TWO_PASS_ASCENT`,
+  `TWO_PASS_CONSTANT_CERTIFICATE`, `TWO_PASS_RESIDUAL_COMPLETE`); and the
+  finite descent census (`GRID_NO_ASCENDING_HIT`: 12,476 even boundary
+  exits `a <= 25000`, first 64 later even passes, 797,909 pass transitions,
+  64 thin hits all descending — finite computational evidence only, and on
+  `m <= 1000` superseded by N26.3's candidate proof). Three isolated
+  mutations rebuild the objects and fail by name: `drop_carry_plus_one ->
+  CYLINDER_TELESCOPE`, `forget_endpoint_bit -> SCHEDULE_ENDS_EVEN`,
+  `erase_carry_state -> SCHEDULE_RESIDUE_INJECTIVE`. The grid/two-pass
+  predicates of this leg carry no armed mutation of their own (disclosed in
+  the driver); the positive control for the ascent search lives in the N26
+  leg below.
+- `bridge_ratio_ascent_exclusion.py` — the N26 leg (13 predicates): the
+  exact bridge ratio `F = K(m,D) u_b/u_a` verified as an exact `Fraction`
+  identity on every replayed bridge to `a <= 12000, m <= 64`
+  (`EXACT_BRIDGE_RATIO_IDENTITY`), with the telescope band, both jaws, the
+  `K != 1` check over all 501,500 pairs `m <= 1000`, the per-pair finite
+  residual, and the residual replay (`RESIDUAL_REPLAY_NO_ASCENT`: every even
+  boundary value in the over-covering window `a <= 1719`, first 1000 even
+  passes, 647,541 pass transitions, 1,213 thin hits, zero ascending) each a
+  named predicate, plus `DESCENT_SITS_ON_OTHER_SIDE_OF_JAW` (the observed
+  descending hits are not excluded by the criterion — reported against
+  interest: the criterion's biting range lies above every observed bridge).
+  Three isolated mutations fail by name: `drop_endpoint_power ->
+  EXACT_BRIDGE_RATIO_IDENTITY` (forget the hit is `2 n_b`),
+  `drop_theta_upper_bound -> EVERY_PAIR_HAS_FINITE_RESIDUAL` (forget
+  `theta_a < 1`), and `shift_target_index -> RESIDUAL_REPLAY_NO_ASCENT`
+  (wrong hit-index rule — the positive control proving the ascent search is
+  not vacuous). The N26.3 replay was additionally reproduced by two further
+  independent implementations during verification (a one-step-map
+  cross-check and a closed-form block-jump recheck with an independently
+  derived residual table; both reproduce `a_max = 1717`, 1,213 thin hits,
+  zero ascending).
+
+The computer-assisted part of N26.3 is exactly the finite residual
+maximization and its replay, complete by N26.2's proved per-pair bounds; the
+computer-assisted parts of N25 are the finite exhaustions and the census,
+each capped exactly at its computed scale.

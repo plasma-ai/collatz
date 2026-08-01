@@ -398,3 +398,112 @@ export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_tr
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Entry: bridge-congruence swing N25-N26 (123.4)
+
+Model stamp: Claude (Fable 5) — `claude-fable-5`, this session's stated
+identity. Timestamp: 2026-08-01T04:33:16Z. Label: `123.4`.
+
+**Central claim audited:** the staged N25–N26 package on the lead
+`transducer_carry_sustainability` — most load-bearing: N26 (CONVERGE's new
+work, the record's flagged lead finding): the exact rational bridge ratio
+`F = K(m,D) u_b/u_a` (`u_j = n_j r^(-j)`, `K = 2^(m+1) r^(-(D+1))`,
+`b = a + o - D - 1`, `m <= D <= 2m`) and N26.3, the unconditional orbit-free
+all-height exclusion of ascending thin hits at every pass-gap `m <= 1000`
+(finite residual `a <= 1717` over 501,500 `(m,D)` pairs + exhaustive exact
+replay); beneath it N25.1 (exact joint bridge law), N25.2 (block residue),
+N25.3 (carry-only residue-tree saturation — the walling theorem for the
+timing instrument), N25.4 (endpoint no-go: the filters ARE the
+boundary-return predicate — plan outcome (c) met as written), N25.5/N25.6
+(`m <= 2` all-height exclusion, subsumed by N26).
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Refutation attempts at this seat: (i) N26.0 re-derived by hand whole: the
+odd-step law `T(z) + 1 = r(z + 1)` gives the per-pass identity
+`x_(j+1) = r^(h_j) y_j (1 + (1 - r^(-h_j))/y_j)` (factor exactly 1 at
+`h_j = 0`); the m-pass telescope `2 n_b = n_a r^o 2^(-m) F`; substituting
+`u_j` and the height telescope `b + 1 = a + o - D` lands
+`F = K(m,D) u_b/u_a` exactly; (ii) the jaws' inputs re-derived: `u`
+nondecreasing from the ladder recursion (`theta_(k+1) = r theta_k - e_k`,
+`e_k in {0, 1/2}`, so `theta_k r^(-k)` is nonincreasing), `u_a > M - r^(-a)`
+from `theta_a < 1` (N15.0), `K = 1` impossible by parity of
+`2^(m+D+2) = 3^(D+1)`, both residual branches (`n_a < K(2^(m+1)-2)/(K-1)`
+at `K > 1`; `r^a < 1/(M(1-K))` at `K < 1`, over-covered by `M >= 1`);
+(iii) `ell(2 n_b) = b + 1` re-checked (`n_(b+1) <= 2 n_b < n_(b+2)` via
+`ceil(3n/2) <= 2n` and `9/4 > 2`); (iv) the terminal-cycle witness walked:
+the orbit of `n_2 = 2` has every thin hit at `b = 1 < 2 = a`, descending —
+no orbit-quantified statement in the package is violated by `1 <-> 2`;
+(v) ONE fresh computation at this seat: the load-bearing N26 leg
+(`tmp/converge/work/ascent_criterion.py`) re-run fresh to
+`tmp/review/n26_rerun` at `--m0 1000 --identity-a-max 12000
+--identity-m-max 64` — printed output read: `{"failed": [],
+"predicate_count": 13}`, all 13 predicates read individually true, every
+headline number reproduced exactly (`max_residual_height = 1717`,
+`pairs = 501500`, `pass_transitions = 647541`, `thin_hits_in_residual =
+1213`, `ascending_witnesses = []`, 65 exact-`Fraction` identity hits, max
+hit height 71), and the three mutation receipts read raw: real subprocess
+`returncode = 1` each, mutated stdout carrying exactly the NAMED predicate
+in its `failed` list (`drop_endpoint_power -> EXACT_BRIDGE_RATIO_IDENTITY`,
+`drop_theta_upper_bound -> EVERY_PAIR_HAS_FINITE_RESIDUAL`,
+`shift_target_index -> RESIDUAL_REPLAY_NO_ASCENT`, the positive control the
+inherited N25 leg lacked) — no hardcoded boolean; (vi) staged tree checked:
+all 7 `promote/SHA256SUMS` rows OK, riders verified present on every staged
+surface (arm-1/Z-wall rider; the LOWER-bound-never-the-upper-bound rider;
+carry-only saturation scope; grid supersession; no `alpha` measure), house
+style clean (zero LaTeX constructs), corrections D1 (predicate count
+12 -> 13) and D2 (scan-window prose) confirmed applied in the staged texts.
+Stamps: all three records carry `123.4` on line 1; CONVERGE model
+`claude-opus-5` and RESOLVE model `claude-fable-5` match the deployed step
+pins; ATTACK's serving model unrecorded in the activity ledger (attribution
+gap carried as recorded, the standing shape). The chain beneath: ATTACK
+(N25.1–N25.6 + saturation walling theorem + 23-predicate leg, outcome (c)
+met as written) → CONVERGE (opus-5; all six claims HELD, none downgraded;
+N26 authored + verified by independent brute-force scan + method-disjoint
+replay; the inherited leg's gating gap found and repaired by the positive
+control) → RESOLVE (fresh third implementations, `A_MAX = 1717` reproduced
+by an independent formula path; count reconciliation 830/831 exits resolved
+exactly; staged corpus-ready tree with two defects fixed). No disagreement
+found with any recorded verdict.
+
+**Breakthrough handling:** N26 is flagged loud as the record's lead finding
+at candidate-proof rung (tier 0) and is NOT the (a) ascent ban — it is a
+LOWER bound on ascending re-entry pass-gaps (`m > 1000` at every height),
+never the upper bound the (G3) fence names. Per the plan's license, NO root
+win-signal (that required done-condition (a)); the parent gets the progress
+line. Concur with all three seats.
+
+Filing per `tmp/resolve/promote/FILING_MAP.md` follows this entry, plus the
+plan's honesty repair to `memory/orientation.md` (the overstated "(closes
+the arm and the route)" pinned-frontier line).
+
+Fingerprint addendum: audited-state token
+`6fd5021c21d47e59a682ef8d1946cdf8e8dafdf5`, computed after all filings (the
+N25–N26 derivation insert + evidence append, the two `evidence/util/` legs
+byte-identical to the verified staged copies, the lead `_index.md` bridge
+section + evidence append, the route instrument-verdict block, the battery's
+own generated-view refreshes: two link-row files), the memory fold
+(orientation repair + bridge-package bullet + instrument note), the
+post-mortem, and the parent radio (3723E390). Battery state at token time,
+stated exactly: the tracked-writing phases completed green in the background
+log (`tmp/review/test_battery.log`: `lemmas.md is up to date`, wiki update
+refreshed 2 generated link rows now in the diff, wiki lint advisory-only,
+display extinction passed with offending: 0); the final phase (touched
+evidence-leg FULL replay) was in flight at leg ~26, every completed leg
+green (all FAIL lines in the log are expected mutation-control receipts
+inside `[ok ] control` rows), and was TERMINATED at this seat before the
+step boundary (background processes die there regardless; killing it
+attached prevents any ambiguity at COMMIT) — the remaining leg replays are
+the standing named debt discharged automatically at the node-finish gate,
+which runs this same battery in full (the identical debt shape recorded at
+the 109.2 and 123.3 entries). Legs write only gitignored `output/` homes;
+the tracked surface was re-verified quiescent after the termination. This
+iteration's own two new legs were fresh-run green at this seat (the N26 leg
+whole, verdict body item v) and three times across the chain. Exact command
+text as run:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill"; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

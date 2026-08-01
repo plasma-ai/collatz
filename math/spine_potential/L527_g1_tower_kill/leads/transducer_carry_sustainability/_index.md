@@ -251,6 +251,44 @@ consecutive boundary-hit pass-gaps (the occupancy route to that bound is
 closed by a named obstruction — lifetime budgets place nothing in time;
 see the derivation's ghost-verdict section).
 
+## The bridge package: the 2-adic twin is dead, and ascent is excluded at every bounded pass-gap
+
+At candidate rung (tier 0), the excursion bridge — exit `n_a`, next thin hit
+`2 n_b` after `m` even passes — obeys an exact joint law (derivation N25.1):
+the L601 cylinder identity `2^{s+1} n_b = 3^o n_a + C(w)` with its residue
+congruence, N20's phase congruence at hit height `b+1`, and the telescope
+band `m <= a + o - b - 1 <= 2m`. The proposed second jaw is dead as a timing
+instrument, and the walling brick is a theorem, not prose judgment: the
+carry-only residue tree SATURATES — every `(m, o)` timing shape is realized
+by exactly `binom(m+o-1, m-1)` residue classes mod `2^{m+o+1}`, each with
+infinitely many integer witnesses and vanishing segment drift (N25.3), and
+the endpoint filters that would prune the tree are verbatim the
+boundary-return predicate itself (N25.4) — the same non-positional
+integrality channel already fenced. The finite machine alone places nothing
+in time; no ascent ban follows from residues.
+
+What the bridge's SIZE side yields instead: the whole bridge collapses to one
+exact rational ratio `F = K(m,D) u_b/u_a` with `K(m,D) = 2^{m+1} r^{-(D+1)}`
+(N26.0 — N25.1's phase and size clauses are the fractional and integer
+shadows of this single identity), whose two jaws (`1 <= F < 1/(1 -
+(2^{m+1}-2)/n_a)`; `K > 1 - r^{-a}/M` universally; `K <= F` under ascent)
+give every pass-gap an explicit finite ascent residual (N26.2). Maximizing
+over all 501,500 pairs `m <= 1000` and replaying the residual exhaustively:
+**no ascending thin hit exists at ANY height for ANY pass-gap `m <= 1000`**
+(N26.3, candidate proof, computer-assisted finite residual) — orbit-free,
+extending the census's sampled descent to all hypothetical bridges in that
+range and subsuming the `m <= 2` exclusions N25.5/N25.6. Scope fences: this
+is a LOWER bound on an ascending re-entry's pass-gap (`m > 1000`), never the
+upper bound the (G3) obligation names — N20.2 pushes divergent-orbit
+re-entry gaps up `alpha`'s denominator ladder, out of any fixed `m <= m_0`;
+both residual bounds degrade exactly as `(m+1) alpha` nears an integer, and
+no effective irrationality measure is asserted or consumed (the verified
+ceiling `m_0 = 1000` is set by the crude drift bound `n_a > 2^{m+1}`, not by
+`alpha`); saturation is carry-only, with unrelated integer seeds, never
+endpoint-specific; the exact boundary endpoint filter remains open. Arm 1
+survives, walled at the Z-wall question; this arm-2 package does not close
+(G3).
+
 ## Lens record
 
 - **Completion pair:** tape length is the archimedean scale; accepted terminal carry is the finite-completion datum. The exact length telescope transfers between them.
@@ -289,6 +327,20 @@ the deficit-equals-height-gain identity on 13,870 prefixes; mutations
 `E3_MASTER_RELATION_EXACT`, `E1_EXIT_PHASE_PINNED`,
 `N21_DEFICIT_IDENTITY` by name). No logarithm and no floating comparison
 enters any exit-determining test in either leg.
+
+The N25–N26 package adds two further exit-determining legs under
+`evidence/util/` with the same discipline (exact arithmetic only; six
+subprocess-isolated named mutations in all, each rebuilding its object and
+failing its predicate by name, including a positive control on the ascent
+search): `bridge_residue_saturation.py` (the cylinder/schedule-residue tree
+exhausted at `m <= 7, o <= 10` with bijection, injectivity, layer counts,
+affine lift; the block-residue iff; the `m <= 2` certificates; the
+`a <= 25000`, 64-pass descent census — computational evidence only) and
+`bridge_ratio_ascent_exclusion.py` (the exact ratio identity on every
+replayed bridge to `a <= 12000, m <= 64`; the jaws; the 501,500-pair
+residual table; the `a <= 1719`, 1000-pass residual replay: 1,213 thin
+hits, zero ascending). Full predicate inventories are in the derivation's
+evidence section.
 
 ## Attribution and novelty
 

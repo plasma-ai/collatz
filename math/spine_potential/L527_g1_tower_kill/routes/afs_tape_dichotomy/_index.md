@@ -375,6 +375,32 @@ divergence-conditioned; H1 consumed nowhere in the package (TENDING-form
 ambient only); no equidistribution consumed; no `alpha` measure asserted;
 the factor wall (N14.1) untouched — this is not a factor instrument.
 
+**The 2-adic bridge twin is dead as a timing instrument; the size side
+excludes ascent at every bounded pass-gap.** The natural second jaw on the
+boundary-hit arm — time-anchored 2-adic congruences on the bridging segment,
+the L604-shaped transport this route's reopening suggested — is now killed by
+a theorem, not prose judgment (lead N25, candidate rung): the bridge does obey
+an exact joint law (cylinder identity + N20 phase congruence + telescope
+band), but the carry-only residue tree SATURATES every `(m, o)` timing shape
+(exactly `binom(m+o-1, m-1)` residue leaves mod `2^{m+o+1}`, each with
+infinitely many integer witnesses and vanishing segment drift), and the
+endpoint filters that would prune it are verbatim the boundary-return
+predicate itself — the same non-positional integrality channel this route
+already fences. The finite machine alone places nothing in time. What the
+bridge yields instead is exact and rational (lead N26): the whole bridge is
+`F = K(m,D) u_b/u_a` with `K = 2^{m+1} r^{-(D+1)}`, every pass-gap has an
+explicit finite ascent residual, and exhaustive replay of the maximized
+residual proves **no ascending thin hit at any height for any pass-gap
+`m <= 1000`** — orbit-free, subsuming the census's sampled descent on that
+range. Fences: this is a lower bound on an ascending re-entry's pass-gap,
+never the (G3) upper bound (N20.2 pushes divergent re-entry gaps up `alpha`'s
+denominator ladder, out of any fixed range); the residual bounds degrade as
+`(m+1) alpha` nears an integer and no effective irrationality measure is
+asserted or consumed; saturation is carry-only with unrelated seeds, never
+endpoint-specific; the exact boundary endpoint filter remains open. Arm 1
+survives, walled at the Z-wall question; this arm-2 package does not close
+(G3).
+
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
 Mahler's Z-number problem is the bridge's difficulty gauge, via the

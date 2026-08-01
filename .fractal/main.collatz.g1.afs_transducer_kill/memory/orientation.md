@@ -147,6 +147,30 @@ structurally off).
   sweep for the bounded-remainder form OWED; parameter push available
   (`eta ~ 1/19` estimated; `lambda = 993/1000` threshold not computed).
 
+- **The bridge package N25–N26 is FILED at tier-0 candidate rung (audit
+  SURVIVED, `audits.md`)**: N25.1 exact joint bridge law (cylinder
+  identity + N20 phase congruence at hit height `b+1` + telescope band
+  `m <= D <= 2m`); N25.2 block residue (`H == 3^(-d)(1-2^g) (mod
+  2^(g+d'))`, derived from L601 — L604 informs, never supports); N25.3
+  carry-only residue-tree SATURATION (every `(m,o)` timing shape =
+  `binom(m+o-1,m-1)` residue leaves mod `2^(m+o+1)`, each with
+  infinitely many integer witnesses, vanishing segment drift — the
+  walling theorem); N25.4 endpoint no-go (the pruning filters ARE the
+  boundary-return predicate); N25.5/N25.6 `m <= 2` all-height ascent
+  exclusion (subsumed); **N26 the exact rational bridge ratio
+  `F = K(m,D) u_b/u_a`, `K = 2^(m+1) r^(-(D+1))`, `u_j = n_j r^(-j)`
+  (the lead finding — logarithm-free, machine-decidable; N25.1's phase
+  and size clauses are its fractional/integer shadows) with N26.3: NO
+  ascending thin hit at ANY height for ANY pass-gap `m <= 1000`
+  (finite residual `a <= 1717` over 501,500 pairs + exhaustive exact
+  replay, 1,213 hits all descending)**. Riders on every filed surface:
+  N26.3 is a LOWER bound on ascending re-entry pass-gaps, never the
+  (G3) upper bound; saturation is carry-only, never endpoint-specific;
+  arm 1 survives walled. Evidence: `bridge_residue_saturation.py` (23
+  predicates) + `bridge_ratio_ascent_exclusion.py` (13 predicates)
+  under the lead's `evidence/util/`, six subprocess-isolated mutations
+  firing by name incl. the ascent-search positive control.
+
 ## The next frontier (pinned)
 
 The (G3) theorem in closed coordinates, after the pincer (route page
@@ -159,13 +183,23 @@ carries the durable copy; this is the working digest):
    i.o. (⟺ i.o. thin hits, N17.3), with `sum_l ||M_l alpha|| < 6033`
    now UNCONDITIONAL and effective (N23\*\* + N20.2), gaps forced up
    `alpha`'s continued-fraction denominator ladder. **Closing
-   instrument wanted (the ONE remaining): ANY upper bound on
-   consecutive-hit pass-gaps** (a recurrence statement — with N20.2 it
-   closes the arm and the route). The occupancy route to that bound is
-   CLOSED by a named obstruction: lifetime budgets place nothing in
-   time — an upper bound needs a re-descent count placed in time,
-   which N24 does not supply. Named unavailable exclusions still
-   binding: realized-phase equidistribution (Z-wall, inward-only); any
+   instrument wanted (the ONE remaining named instrument): ANY upper
+   bound on consecutive-hit pass-gaps** (a recurrence statement — with
+   N20.2 it closes the boundary-hit arm). HONESTY CORRECTION (an
+   earlier compression here overstated): an arm-2 kill closes the
+   named-instrument obligation, NOT the route — arm 1 (quiet: finitely
+   many thin hits, rigid-rotation lift through a perturbation tending
+   to zero, N19) SURVIVES independently, walled at the Z-wall/mantissa
+   question with no closing instrument named; every filed surface now
+   carries that rider. TWO routes to the wanted bound are now CLOSED
+   by named obstructions: the occupancy route (lifetime budgets place
+   nothing in time — an upper bound needs a re-descent count placed in
+   time, which N24 does not supply) and the 2-adic timing route (the
+   carry-only residue tree SATURATES every `(m,o)` timing shape,
+   N25.3, and the endpoint filters that would prune it are verbatim
+   the boundary-return predicate, N25.4 — a walling theorem, not prose
+   judgment). Named unavailable exclusions still binding:
+   realized-phase equidistribution (Z-wall, inward-only); any
    effective irrationality measure for `alpha` cited generically only,
    NO constant asserted or consumed. Factor bans stay walled (N14.1) —
    never pose them again. Critical slowness is NOT excluded per se
@@ -175,7 +209,20 @@ carries the durable copy; this is the working digest):
    (Z-wall) question; inward-only fence binds.
 3. Instrument note: the phase engine (N9) is the standing instrument for realized-side statements — rational arithmetic only; the exact relation build (interval preimages) is cheap
    to arbitrary k (~316 edges at k=14) — the finite-window side is no
-   longer the bottleneck; the intercept dynamics is.
+   longer the bottleneck; the intercept dynamics is. New standing
+   instrument: the exact rational bridge ratio (N26.0) — every
+   (exit, m-th even source) pair is decidable in exact `Fraction`
+   arithmetic with no logarithm. **Sole live thread toward raising the
+   N26.3 ceiling `m_0 = 1000`: the schedule-aware drift bound** — the
+   two exact ingredients are `h_j = 0 ⟹ factor 1` and
+   `y_j >= 2^(h_j) - 1`, measured slack tens-to-hundreds of orders of
+   magnitude on all 65 real bridges, plus the verified observation
+   that an ascending bridge needs `o >= D + 2 >= m + 2` odd steps
+   (extremal schedules force `n_a >= 2^m (2^(m+2) - 1)`); a joint
+   (schedule, D) bound should collapse the residual from `2^(m+1)` to
+   polynomial in `m`. Recorded as mechanism + measurement, no theorem.
+   Raising `m_0` does NOT discharge the (G3) obligation (that needs an
+   UPPER bound); its value is quantitative narrowing of arm 2.
 4. Named failure mode, binding on every pose: the schedule is always
    PRINTED; reading parity off the tape smuggles in an L-membership/
    integrality decision (the machine provably lacks it — L_{3/2} not CF).
