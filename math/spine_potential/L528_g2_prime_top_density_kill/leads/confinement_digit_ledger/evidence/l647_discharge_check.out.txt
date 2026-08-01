@@ -1,0 +1,11 @@
+138.2
+(A) all 1024 ten-block codes over d in {2,3}: A1+B1 hold; max Phi seen = 43730576104.7117 (bound 2^N, S<5)
+(B) d=2 constant (the (110)^inf profile): A1+B1 hold, 40 blocks, Phi_max=166153499473114484112975882535043072.0000
+(B) d=3 constant: A1+B1 hold, 30 blocks, Phi_max=52867022559627335015640322910715904.0000
+(B) d = 2 + (j mod 7): A1+B1 hold, 25 blocks, Phi_max=105414982669964132618499880775194276528128.0000
+(B) d growing 2,3,4,...,21: A1+B1 hold, 20 blocks, Phi_max=234434572177918721899159073357773756423702295519731413183937944485888.0000
+(B) d = 2 except spikes at powers of two: A1+B1 hold, 24 blocks, Phi_max=420707351706271840347385051895300096.0000
+(C) scope boundary, all d_j=1 (unit depth): S_N = 74576.9992 >= 5 is True -- the d>=2 hypothesis is load-bearing, as stated
+(D.i) B1 on 1168 scanned positive orbits (>=4 confined blocks, longest 7): Phi_j <= n+5 held everywhere
+(D.ii) B1 on 256 constructed 8-block positive realizers (least cylinder representatives): Phi_j <= n+5 held everywhere
+L647 DISCHARGE CHECK PASS

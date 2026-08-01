@@ -1,0 +1,12 @@
+138.2
+CONFINEMENT DIGIT DRIVER PASS
+exit-determining checks: 16770
+exhaustive finite cylinders: 256 codes, 7168 nonempty prefixes
+actual prefix realizer: 160 anchors, 488 parity steps, 159 deterministic next-depth hops
+actual realizer seed bits: 488, endpoint bits: 520
+genre fixtures: periodic fixed point -3223/1163; powers nonperiod certificates 200
+annihilation exercises: zero-code failures after bit 32 = 268; powers-code failures = 162
+powers deposit-site output bits: zeros=66, ones=62
+Horn-A exact windows (m,j,r,D): [(4, 17, 15, 39), (5, 33, 31, 72), (6, 65, 63, 137), (7, 129, 127, 266), (8, 257, 255, 523), (9, 513, 511, 1036), (10, 1025, 1023, 2061), (11, 2049, 2047, 4110), (12, 4097, 4095, 8207)]
+mutations rejected: 3/3 (deposit position; lift parity; even-step +1)
+scope: finite exact identity/prefix checks only; no asymptotic or L528 conclusion is machine-established
