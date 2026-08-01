@@ -13,8 +13,9 @@ RESOLVE landing gates #1 (canonical) and #2 (fixed), and the REVIEW-seat
 real-tree landing build (`lake build` 8,783 jobs + `lake exe audit --emit` +
 `--check`, AUDIT PASS 4,207 constants / 128 modules / 28 claims). Statement
 fidelity: three independent blind transcriptions from the row (CONVERGE's,
-the attack-inherited probes, and the REVIEW seat's
-`tmp/review/ReviewProbe706.lean` — claim inhabits the transcription and
+the attack-inherited probes, and the REVIEW seat's `ReviewProbe706.lean`,
+adopted into this record beside this note with its digest appended to
+`LANDED_DIGESTS.sha256` — claim inhabits the transcription and
 `statement` equals it by kernel `rfl`); seven negative controls across four
 seats, each failing with the printed mismatch.
 

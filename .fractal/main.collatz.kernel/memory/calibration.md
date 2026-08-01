@@ -11,7 +11,34 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
-## 70.9 (staged-surface pre-audit sweep — first verification-only, hold iteration)
+## 139.1 (L325 stage-1 kernel core — Phase-2 W1 opens; continued node, fresh run counter)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $3.40 | detached; 659-file parent wave, brief current + spot-checked |
+| SYNC | ~$1 | $1.36 | root ack intake + feed |
+| PLAN | ~$5 | $3.17 | adopted 70.10's pose, deltas folded, amendment radio |
+| ATTACK | $20 nominal (2h cap) | $20.75 (49.5m) | 1.04× — six modules, three clean-clone gates of its own; the $20 nominal was set at the class ceiling (0.4–0.9× band computed on it ⇒ $8–18 expected), so par-at-nominal means the analytic clause-(c) leg priced like L619's novel-certificate class, not the mechanical class |
+| CONVERGE | $30 joint | $15.74 (36.4m) | joint law HELD at $31.08/$30 — and CONVERGE took the OPTIONAL clause-(e) leg inside its line (315-line TameWindow module + own gate), converting the stretch into product at zero extra priced cost |
+| RESOLVE | (joint above) | $15.34 (23.6m) | third own-driver gate + NC8 + landing-ready staging |
+| REVIEW | $17 | ≈$14 at write time | own probe (build-gated) + NC9 + landing + manifest regen + staged surface + L683 defects 2–4 lot + folds + battery + radios |
+| MANAGE + COMMIT | $2 + $5 | pending | census + ~350 GB tmp sweep; battery-adjacent close |
+
+**Base rates, updated:**
+
+- **Full-clause-set stage-1 lift (7 modules, 1,121 lines, analytic
+  legs): ~$80 end-to-end vs $84 priced.** The two-sided calibration
+  law held on both big lines (ATTACK 1.04×, joint CONVERGE+RESOLVE
+  1.04×).
+- **Stretch-leg absorption is real and worth planning for:** an
+  explicitly-optional leg written into the pose was taken by CONVERGE
+  inside its priced line. Marking stretch legs "optional, same custody
+  and correspondence duties" lets verification seats convert slack
+  into product instead of decoration — do it again.
+- Stage-2 pricing input: no clause remains unrendered; the rigid
+  triple over a seven-module package is L619-stage-2-class (~$70
+  priced there, ~$60 actual band). The fingerprint rider (~$40) and
+  the L601 lane-owned repair (~$25) are light-iteration class.
 
 | line item | priced | actual | note |
 | --- | --- | --- | --- |

@@ -208,3 +208,23 @@ proposal (CONVERGE 70.9 §8) is a PLAN pricing candidate, home
   preserved manifest (non-circular).
 - Shell sessions persist `cd` — always return to the worktree root
   before relative-path filing.
+
+## Canonical gate-battery mode (ruled 139.1 PLAN, carried from the 70.9 finding)
+
+The completion-requirement battery (`scripts/test.sh`) computes
+`BASE_REF=$(git merge-base HEAD main || git rev-parse HEAD)`; in a clean
+checkout with no local `main` the fallback silently vacuates the two
+conditional legs (pytest on touched `tools/`, FULL-mode touched
+`math/*/evidence/main.py` runs) while still printing
+`gate battery: all green`.
+
+- **Canonical mode: the NODE WORKTREE at clean state**, where
+  `git merge-base HEAD main` resolves and all evidence legs are in
+  scope.
+- A clean-clone battery run is honest ONLY if it first creates a local
+  `main` ref at the node tree's recorded merge-base
+  (`git branch main <merge-base>`); otherwise its result is reported as
+  "unconditional legs green — touched-evidence legs vacuous", never
+  "all green".
+- Run the battery FOREGROUND to completion inside the seat that reports
+  it (70.9 learning) — never background it across a turn boundary.

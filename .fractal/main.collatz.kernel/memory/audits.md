@@ -751,3 +751,88 @@ session's own identity; the deployed `steps/06-REVIEW.md` seat).
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 139.1 — L325 stage-1 kernel core (clauses a, b, c, e)
+
+- **Model stamp:** Claude Fable 5, model id `claude-fable-5` (this
+  session's own stated identity).
+
+- **Timestamp:** 2026-07-31T23:05:55Z
+
+- **Iteration:** 139.1
+
+- **Central claim audited:** the seven staged modules at
+  `tmp/resolve/promote/l325_core/` (byte-sealed, 19-file
+  `DIGESTS.sha256` re-verified 19/19 OK by this seat) are a sorry-free,
+  standard-trio-only, zero-claim-surface, statement-faithful stage-1
+  kernel rendering of the filed L325 row — clauses (a), (b), (c), and
+  (e), i.e. the row's COMPLETE clause set.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a tier.
+
+- **Reason:** three independent clean-clone gates upstream (ATTACK's
+  run3, CONVERGE's seven-module §10.1, RESOLVE's own-driver Phase A —
+  all printing AUDIT PASS 4674/149/29 with claims byte-unchanged at 29)
+  attacked the build; the fidelity half was attacked by CONVERGE's
+  blind-transcription probe + full source walk + exact-rational numeric
+  legs and RESOLVE's independent full walk + byte-identical numeric
+  re-runs; nine controls (eight refutation-class + the sign-site
+  elaboration mutation) pin the load-bearing sites. This seat attacked
+  the one remaining failure mode — statement drift missed by both
+  walks — with its OWN hand-transcription of the row read live from the
+  claim page: fresh coordinate definitions closing `rfl` against the
+  staged ones; clauses (a), (b) (congruence, at-most-first in two-index
+  form, window), (c) (both log constants, the (5/6)t estimate on
+  [0,1/3], y_p = x_0·P_p, the telescope, the five-way chain with my own
+  renderings of (1)–(5), the dyadic bracket strict-left/≤-right), and
+  (e) (TClockTame ⟺ the filed 3^{O_N} ≤ 2^{N+W} by `Iff.rfl`, the
+  filed-shape implication with the UNIVERSAL floor hypothesis and base
+  time s₀, the contrapositive with both conjuncts) — ALL elaborated in
+  RESOLVE's verified clone, exit 0, no error lines
+  (`tmp/review/review_probe_139_1.log`, printed output read; then
+  re-gated under `lake build Collatz.ReviewProbe139A` per the 70.2 gate
+  rule — `autoImplicit = false` applied — Build completed successfully,
+  all eight axiom lines byte-identical). One fresh
+  computation run by this seat: that probe elaboration, including NC9 —
+  my new refutation-class control at the previously unprobed
+  empty-product base P_0 = 1 (the anchor of the telescope): the
+  off-by-one mutation `P_0 = 1 + 1/(3x_0)` yields False for every
+  positive start from the staged definition + resident positivity; the
+  control file BUILDS. `#print axioms` on the seven load-bearing staged
+  declarations + NC9: exactly `[propext, Classical.choice, Quot.sound]`,
+  all eight lines read directly. Known scope facts carried, not
+  defects: (2)/(3) rendered as bounded partials with the
+  Tendsto-bridges kernel-certified; the ℝ-valued dyadic tsum bracket
+  carries condition (1); occupancy is total with `Nat.card` junk off
+  `hinj` (NC5 witnesses load-bearingness); clause-(b) lemmas carry no
+  positivity hypothesis (disclosed strengthening).
+
+- **Tier language:** kernel content verified in scratch at
+  `Candidate proof` rung; stage-1 plain declarations, zero claim
+  surface — less than a triple by design; no tier asserted from this
+  seat; statement fidelity awaits the root-commissioned non-author
+  audit at stage 2.
+
+- **Fingerprint (addendum, computed after all writes):**
+  `766ece8b73c500bafeb4652ea8e89094497c4596`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Custody note: REVIEW's session ended before this addendum could land
+  (its foreground battery was still running at teardown); the MANAGE
+  seat relaunched the battery detached, held open to completion
+  (`gate battery: all green`, exit 0, log
+  `tmp/review/battery_139_1.log`), restored three battery-run-noise
+  `math/` output files to HEAD bytes and removed one stray untracked
+  output (outside-fence side-effects, zero evidentiary weight), and
+  computed this token after those acts — the claim-bearing surface at
+  hashing time is exactly REVIEW's filed surface: `lean/Manifest.json`
+  (modified) + the untracked
+  `lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/` (the
+  `.fractal` tree, memory included, is excluded by the command).
