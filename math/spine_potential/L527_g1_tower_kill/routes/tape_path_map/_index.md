@@ -341,4 +341,17 @@ corrected to the DIV\*-free tape frame, and the uncovered ground is a
 measured low band that fills the corridor as the schedule period
 grows — so the demand load concentrates yet again on the general-word
 transfer, now with the price of each further period stated as a
-number. Navigation improved; distance did not.
+number. Navigation improved; distance did not. The toll-transfer
+landing narrowed it a fifth time: the ν(w)-integrality demand this map
+carries gained its first sub-critical pointwise instrument (the
+seed-lift law [[g1_tower/L604_toll_transfer_seed_lift/_index|L604]]
+with its family kill
+[[g1_tower/L605_toll_selected_subcritical_family/_index|L605]] and the
+deficit criterion on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]),
+the instrument space for the general-word transfer is measured in a
+new currency (residue bits against deficit bits), and the wrong roads
+are signposted (bounded look-ahead dead on `w*`; size arguments dead
+sub-critically; the demand's Diophantine class is digit-correlation or
+Lang-quality, never L328-shaped — the door's records). Navigation
+improved substantially; distance did not.

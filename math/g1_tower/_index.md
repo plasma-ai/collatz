@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-31T15:19:10Z
+updated: 2026-07-31T23:43:02Z
 ---
 
 # g1_tower
@@ -313,6 +313,24 @@ max_H W - max_L W = -B, impossible. Both point-count levers shut
 cancellation equation IS satisfiable on its own — the obstruction
 is positivity of the depth intercepts, not a 3-adic coincidence.
 No irrationality content. Candidate proof. Map: T.
+
+[[g1_tower/L604_toll_transfer_seed_lift/_index|L604_toll_transfer_seed_lift/]]: L604 (the toll-transfer seed-lift law): a parity prefix containing
+1^d 0^g 1^d' at time t pins H = (T^t(M)+1)/2^d to the least toll
+residue r = [3^-d(1-2^g)] mod 2^(g+d'), with exact transfer
+3^(O_t)M = 2^(t+d)(r + k 2^A) - C_t - 2^t, k >= 0, hence the seed
+floor M >= (2^(t+d)r - C_t - 2^t)/3^(O_t). Exact dichotomy: H < 2^g
+iff r < 2^g and k = 0. Inactive gaps contain no adjacent pair
+(d' >= 3). General boundary words replace 2^g-1 by the odd zero
+carry K0(v). Candidate proof. Map: T.
+
+[[g1_tower/L605_toll_selected_subcritical_family/_index|L605_toll_selected_subcritical_family/]]: L605 (toll-selected sub-critical families): for (R,beta)=(4/3,1/4),
+each c in {0,2} and every d_0 >= 24, with gaps g_i in {G_i,G_i+1}
+toll-selected by L604's adjacent-gap lemma, the word
+prod 1^(d_i)0^(g_i) has all anchors pd with Q_i -> infinity (L577's
+TENDING H1), DIV*, sub-critical margin -> +infinity, toll-active
+density one, and least cylinder representatives R_N -> infinity: no
+nonnegative integer realizes it. A family-level kill of two
+engineered words. Candidate proof. Map: T.
 
 [[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor
 hop with both endpoint mantissas <= M has bank length

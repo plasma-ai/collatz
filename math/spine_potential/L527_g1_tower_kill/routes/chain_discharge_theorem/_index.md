@@ -143,3 +143,22 @@ decision horizon on
 (candidate rung; exact integer certificate `2·32^k ≤ 27^k H³`).
 Distinct statements: that one decides a flag, this one guarantees an
 anchor exists ahead; neither subsumes the other.
+
+## Owner's grade (the L527 front's full intake grade)
+
+**ADOPTED — instrument shelf, held annex at candidate rung (tier 0 read
+live).** The route's honest scope section is confirmed as the grade's
+ground: the discharged cell (`¬DIV*`) is already removable by
+finite-support localization, so this theorem moves no map entry — every
+charted gap on this ladder lives in the DIV* cell. What earns the shelf
+place is EFFECTIVITY: the exact chain exponent `(5 − 3·log₂3)/3` is a
+quantitative handle no other discharge of that cell carries, in the same
+certificate family (`3³ < 2⁵`) as the pd decision horizon — calibration
+supply for any instrument that must price the boundary between the
+cells. The recorded independent fresh-context survival stays exactly
+that (route-page language; no ledger row, no tier moved). Stronger
+wording declined at this grade: the statement keeps its repaired
+boundary clauses verbatim, and any future strengthening re-enters
+through a fresh pose, never through wording. The corollary pose (the
+pd-anchor recurrence rate law) is real pose material and stays on the
+page at its stated rung.

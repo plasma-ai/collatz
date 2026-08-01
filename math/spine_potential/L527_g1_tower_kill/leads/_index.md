@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T20:32:50Z
+updated: 2026-07-31T23:43:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -607,7 +607,7 @@ integral-origin program owes two nonlocal theorems, AIR+ and H1
 avoidance. Weaker-but-informative.
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
-exact witnesses settle every threshold through 26; K-path turns a
+exact witnesses settle every threshold through 27; K-path turns a
 safe rooted reverse path below 2^h into two post-tape compliant pd
 anchors; K-count gives the exact binomial count needed to force such
 a path.  The exit-register, ternary-digit-loss, and one-sided

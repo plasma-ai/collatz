@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T18:55:00Z
-updated: 2026-07-31T18:53:14Z
+updated: 2026-07-31T23:43:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence
@@ -22,6 +22,8 @@ updated: 2026-07-31T18:53:14Z
 [[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/carry_seed_recurrence_laws.py|carry_seed_recurrence_laws.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/toll_deficit_criterion_probe.py|toll_deficit_criterion_probe.py]]: ...
 
 ***
 
