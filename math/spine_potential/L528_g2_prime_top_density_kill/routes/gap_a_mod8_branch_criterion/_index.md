@@ -3959,16 +3959,34 @@ correction term `2^{rho_K} sum_{j>K} 2^{-rho_j}` is convergent but not
 bounded by any fixed constant (it is `8` on the constant-reset word), so
 Flatto-Lagarias-Pollington-style results do not apply as stated.
 
-**OPEN ITEM — pool9 lot-e remainder (drain; owner: the gap_a lane's
-return merge).** Beyond the repaired reset-stream citation above, the
-pooled verification's lot e recorded findings on this route that are
-not yet consumed here: the F1′ claim refuted as stated (mod-27
-refutation), out-of-domain witnesses against F4, six machine-local
-absolute JSON paths in committed evidence outputs, and a clause-blind
-author gate. Shape: one grading pass at the owning lane's pen —
-consume or repair each finding on this page and its `evidence/` tree
-(paths made repo-relative), with the lane's own staged door proposal
-adjudicated in the same sitting. Price: about $30–50. Commissioning is
-barred under the wind-down order 2E4E09B6; the item is named intake
-for the gap_a merge. Nothing from the withdrawn C4 cylinder addendum
-is consumed here or may be.
+**RESOLVED — verification-remainder consumption record.**  The four findings
+are consumed by the laws and evidence already carried on this page:
+
+1. The refuted F1′ reading is replaced by the exact spent-side law
+   `(TRI-ret)`: on every sustaining return edge,
+   `v_3(z_next-1)=r_previous+2` and the cofactor is the previous unit.
+   Its `(F1'-27)` shadow is `19 (mod 27)` after a zero reset and
+   `1 (mod 27)` after a positive reset.  `evidence/return_system.py` checks
+   the exact readout and both branches on every sustaining census edge,
+   including the two named lifts.
+2. The out-of-domain F4 witnesses are replaced by `(F4-prog)`, the in-domain
+   progression `L=L_0+8*3^(r+3)t`.  The driver constructs witness pairs with
+   opposite valuation parity for every `3 <= m <= 14` in both reset-parity
+   classes.  The mod-`216` CRT refinement on this page narrows the same
+   progression to genuine return images by exhibiting their predecessors;
+   the `r=0, u=143` counterexample records why the mod-`9` pin alone is not
+   sufficient.
+3. The committed output tree contains no machine-local `/Users`, `/home`, or
+   `/tmp` path.  The generators emit repo-relative output and mutation-log
+   paths.
+4. The return-system evidence card carries six named teeth:
+   `deposit_sign`, `demand_parity`, `drift_constant`,
+   `spent_mod27_blind`, `f4_stride_doubled`, and
+   `tri_ret_offset_shifted`.  Each has the exact refuting witness stated on
+   the card, and the gate is discriminating: a surviving mutation exits `0`
+   and fails the run.
+
+The door proposals remain staged as filed on this page; adjudication belongs
+to the parent-owned door pen.  This record grades existing repairs and makes
+no door-closure or tier claim.  Nothing from the withdrawn C4 cylinder
+addendum is consumed here or may be.

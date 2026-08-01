@@ -375,15 +375,16 @@ bounded-reset cylinder words (`B <= 3`, length `<= 4`) from their least
 positive representatives; the exact modulo-27 spent-side split on every
 sustaining edge, including `(0,47)->(0,53)` and `(1,5)->(0,17)`; and 24
 constructive in-domain F4 witness pairs, for `3 <= m <= 14` and both reset
-parities.  Five mutation teeth — `deposit_sign`
+parities.  Six mutation teeth — `deposit_sign`
 (`+1 -> -1`, refuted at `x = 107` while the twin fixed point `z^- = 8`
 survives), `demand_parity` ("even `v_2` sustains", refuted at valuation 3),
 `drift_constant` (`c` sharpened by `1/100`, refuted by `3^12 > 2^19` vs
 `3^241 < 2^382`), `spent_mod27_blind` (the zero-reset lift is `19`, not `1`,
-modulo 27), and `f4_stride_doubled` (the doubled step misses the exact
-valuation-three class) — each exhibits an exact refuting witness; the gate
-discriminates (a surviving mutation exits 0 and fails the run) and requires
-the `MUTATION FIRED` line.
+modulo 27), `f4_stride_doubled` (the doubled step misses the exact
+valuation-three class), and `tri_ret_offset_shifted` (the shifted offset
+`r_prev + 3` refuted at `v_3(136-1) = 3`) — each exhibits an exact refuting
+witness; the gate discriminates (a surviving mutation exits 0 and fails the
+run) and requires the `MUTATION FIRED` line.
 
 **What `mod8_return_criterion.py` checks.** Theorem F's eight-cell
 `(r mod 2, u mod 8)` exit table, computed from the congruences alone in a

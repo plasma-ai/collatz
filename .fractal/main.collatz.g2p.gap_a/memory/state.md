@@ -18,7 +18,10 @@ The document of record is
 Its **End-to-end chain and open gap** section states the residual exactly;
 **Novelty and terminal frontier handoff** gives the ranked live threads and
 their reopening conditions; **Proposed door edits** contains the three items
-still owned by the parent's pen.  Evidence commands and the per-clause map are
+still owned by the parent's pen.  The page's terminal block is the resolved
+per-finding consumption record for the pooled-verification remainder (the
+four findings each consumed by filed repairs, with the anti-re-buy line
+intact).  Evidence commands and the per-clause map are
 in the adjacent `evidence/_index.md`.  Consumption restrictions, especially
 the pool6/pool9 rulings, are in `consumption_discipline.md`.
 
