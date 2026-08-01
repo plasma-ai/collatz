@@ -52,7 +52,7 @@ For the certificate, fix the shortcut map
  \end{cases}
 \]
 
-The condition itself will be stated without an orbit quantifier.
+The condition itself is stated without an orbit quantifier.
 
 For a binary word \(w=(w_0,\ldots,w_{N-1})\), put
 

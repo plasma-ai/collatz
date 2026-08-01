@@ -1,6 +1,6 @@
 ---
 name: status
-desc: Standing state of the hunt — candidate pipeline position, filed artifacts, foundations check, known loop hazards, next-family queue.
+desc: Terminal standing record of the hunt — three candidate families filed with landed radios sent, the chains of record, foundations at last read, loop hazards, and the parent-owned follow-ups.
 tags: []
 sources: []
 created: 2026-07-31T20:05:00Z
@@ -11,13 +11,16 @@ updated: 2026-08-01T00:20:00Z
 
 ## Where the hunt stands
 
-THREE candidate families are FILED on the corpus (families 1–2 radioed
-to the commissioning parent; family 3's p7 radio is COMMIT's move);
-completion requirement 1's first disjunct is satisfied three times
-over, and the seed-corpus family queue is EMPTY — the residue/
-coset-density family was the last unexplored entry (Böhm–Sontacchi,
-Berg–Meinardus, and Simons–de Weger are cycle-side bodies priced into
-families 1–2's cycle clauses).
+THREE candidate families are FILED on the corpus and all three
+landed-candidate radios are SENT to the commissioning parent at
+priority 7 (65B4BFD0, A69A115A, 5C415763); completion requirement 1's
+first disjunct is satisfied three times over, and the seed-corpus
+family queue is EMPTY — the residue/coset-density family was the last
+unexplored entry (Böhm–Sontacchi, Berg–Meinardus, and Simons–de Weger
+are cycle-side bodies priced into families 1–2's cycle clauses). The
+hunt is closed: every remaining move on the filed families — truth
+cells, weakening cells, hunter #2, kernel routing, tier grading — is
+the parent's.
 
 **Family 1 — integrality-floor sufficiency** (filed lead:
 `math/spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/`):
@@ -30,7 +33,7 @@ families 1–2's cycle clauses).
   §9): Lemma T (hand-walked twice), Lemmas U/U″/W (hand-walked at
   RESOLVE), extremal family w_k with ρ ≥ 15/37 and equality iff k = 3;
   census extended to p ≤ 24 (326,419 / 645,920 primitive necklaces at
-  p = 23/24; 1,320,953 cumulative); unified evidence now five checks +
+  p = 23/24; 1,320,953 cumulative); unified evidence: five checks +
   18 planted mutations, self-executing fail-closed. The DEFERRED entry
   is drained — nothing of §8b remains staged.
 - Sharp data on the page: 15/37 attained upper bound (infinite family
@@ -67,13 +70,16 @@ families 1–2's cycle clauses).
   2,358 cylinder runs; 7,371 ledger words; 147 realized blocks; p ≤ 12
   cycle census — the cycle block is finite TRUTH evidence for K_C).
 
-**Chain of record for family 2:** ATTACK summary + PROOF_AUDIT
-(`NODE/tmp/attack/`), CONVERGE record with the equivalence lead finding
-(`NODE/tmp/converge/CONVERGENCE.md`, C1–C8 all HELD), RESOLVE record
-with the fidelity walk, R6 seam repair, merged estate build, and FILE
-verdicts (`NODE/tmp/resolve/RESOLUTION.md`), REVIEW audit SURVIVED
-(`NODE/memory/audits.md`). Parent radioed p6 by CONVERGE (6BA7FEB1,
-routing correction) and p7 at COMMIT (landed-candidate signal).
+**Chain of record for family 2:** the durable record is the REVIEW
+audit entry in `memory/audits.md` (SURVIVED) and the filed page's own
+self-auditing evidence. The per-seat working records (ATTACK summary +
+PROOF_AUDIT; CONVERGE record with the equivalence lead finding, C1–C8
+all HELD; RESOLVE record with the fidelity walk, R6 seam repair,
+merged estate build, and FILE verdict) are machine-local scratch
+archived under `NODE/tmp/{attack,converge,resolve}/` `prev/` trees —
+git-ignored, zero evidentiary weight under the corpus law, gone with
+the worktree. Parent radio trail: 6BA7FEB1 (p6, routing correction),
+A69A115A (p7, landed-candidate signal).
 
 **Family 3 — carry-shifted coset-minimum descent** (filed lead:
 `math/spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/`):
@@ -99,13 +105,18 @@ routing correction) and p7 at COMMIT (landed-candidate signal).
   planted mutations fail-closed, five byte-identical results.json runs
   across three seats and two interpreters (digest 1d20fdb8…d74); output
   git-ignored per the fleet-wide regenerate-on-demand rule.
-- Chain of record: ATTACK SUMMARY + PROOF_AUDIT (`NODE/tmp/attack/`),
-  CONVERGENCE (C1–C6 HELD + N1–N5 new work + novelty-miss record),
-  RESOLUTION (FILE; merged estate with repairs), REVIEW audit SURVIVED
-  (`NODE/memory/audits.md`). ATTACK model attribution unavailable from
-  step rows (recorded gap, canon evidence already escalated by parent).
+- Chain of record: the durable record is the REVIEW audit entry in
+  `memory/audits.md` (SURVIVED) and the filed page's self-auditing
+  evidence; parent radio 5C415763 (p7, landed-candidate signal). The
+  per-seat working records (ATTACK SUMMARY + PROOF_AUDIT; CONVERGENCE
+  with C1–C6 HELD, N1–N5 new work, and the novelty-miss record;
+  RESOLUTION with the FILE verdict and merged estate) are
+  machine-local scratch archived under `NODE/tmp/` `prev/` trees —
+  git-ignored, zero evidentiary weight. ATTACK model attribution
+  unavailable from step rows (recorded gap, canon evidence already
+  escalated by parent).
 
-## Next-family queue
+## Family queue (terminal — empty)
 
 - EMPTY. The seed corpus is exhausted at three filed families; the
   operator's charge is satisfied on its first disjunct three times over.
@@ -155,7 +166,7 @@ import; L260 a convention read, L568/L690–L692 informs-only with the
 elementary content re-derived on-page). Family 2's L683 citations are
 current at tier 2 (both sites updated, committed).
 
-## Upstream context relevant to candidate-building
+## Upstream context (standing)
 
 Fresh L568 estate (dictionary-layer substrate): routes
 `fibre_lattice_repulsion_svp`, `nonlift_congruence_cover`,
@@ -170,19 +181,20 @@ parent's partial audit — do not lean on the compositions ladder without
 re-reading its standing. Cite live rows at standing; re-read
 `math/lemmas.md` before consuming any.
 
-## Promotion candidates staged (flag, never fire)
+## Promotion candidates (standing fact sheet — the parent's grading queue)
 
 - Family 2's certificate + equivalence chain (CERT-D/E + §10 G/H/I) is
   mature for independent fresh-context adversarial verification — the
   evidence is deterministic, byte-stable, self-auditing (23 mutations),
-  re-run cost ~2 s. A verify child or operator workflow would decide
-  tier 1. This node is a leaf and cannot spawn it.
-- Family 1's chain (CERT-A/B/C) was staged for the same gate previously;
-  the parent's intake (2B376F9C) has it QUEUED for grading post-merge.
-- §8b's Lemmas T/U/U″/W are now fully hand-walked (CONVERGE + RESOLVE)
+  re-run cost ~2 s. An independent verify pass would decide tier 1;
+  commissioning it is the parent's move (leaf lane, no spawn
+  authority).
+- Family 1's chain (CERT-A/B/C) carries the same maturity; the
+  parent's intake (2B376F9C) has it QUEUED for grading post-merge.
+- §8b's Lemmas T/U/U″/W are fully hand-walked (CONVERGE + RESOLVE)
   and carry the same maturity.
 - Family 3's chain (Lemmas D/P/X/S/C + §10 + §§11–12 M/NF/B + K_B
   refutation) carries the same maturity: hand-walked at CONVERGE,
   RESOLVE, and REVIEW; evidence self-auditing (28 mutations across two
-  legs), five byte-identical runs, re-run cost ~10 s. Same gate, same
-  leaf constraint.
+  legs), five byte-identical runs, re-run cost ~10 s. Same gate; the
+  commissioning is the parent's.

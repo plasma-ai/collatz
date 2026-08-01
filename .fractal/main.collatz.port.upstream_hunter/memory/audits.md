@@ -262,3 +262,101 @@ new lead directory untracked, plus memory/plans outside the hashed
 surface). Completion outlook per the plan: send the p7 landed-candidate
 radio and weigh `fractal node finish` — requirement 1 is satisfied
 three times over and the seed-corpus queue is empty.
+
+## 127.4
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — this session's stated
+identity. Timestamp: Sat Aug 1 05:39:33 UTC 2026.
+
+**Central claim:** the close-out state the plan demands is on disk —
+HEAD (`de936277`, the purge commit landed at PLAN) is byte-identical to
+the last pre-junk commit `bc6e647d` across the ENTIRE worktree; the full
+node gate battery is green on this exact commit (exit 0, 80 evidence
+legs, `gate battery: all green`); completion requirement 1 stands
+satisfied three times over (three families filed on the L315 ladder,
+three p7 landed-candidate radios in the sent log); the iteration's
+remaining docket is requirement 2 ceremony only.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Reasons, concrete, all from my own commands this step with printed
+output read: (a) `git diff --name-only bc6e647d HEAD` → zero paths
+(whole tree, not just `math/`), and `git show --stat` on
+`dc55e9ce`/`de936277` prints the exact inverse pair (+25615/−1 against
++1/−25615 on the same 46 files); (b) I recomputed the attack-artifact
+digests — `gate_battery.log` and `gate_meta.txt` reproduce
+`artifact_manifest.txt` byte-exactly, `post_cleanup_tracked_diff.txt`
+hashes to the SHA-256 of the empty string (verifiably empty, not
+reportedly empty) — and read the log directly: `gate battery: all
+green` exactly once at line 4949, 80 `=== evidence leg:` rows, all
+three of this lane's filed legs among them, `gate_exit_code=0`,
+`wall_clock_seconds=2495`; the `set -euo pipefail` + terminal-echo
+structure makes the log self-certifying (CONVERGE's V3 argument,
+re-walked); (c) the battery was independently reproduced by CONVERGE
+(2417.05 s, identical 80-leg set diffed, exit 0) — two full green runs
+on this commit, so I did NOT run a third (deviation from the generic
+REVIEW test.sh instruction, deliberate: both records instruct against
+it — a third run costs ~40 min and re-manufactures the `final_output/`
+residue whose purge is this iteration's central claim); instead I ran
+the six-gate global prefix fresh myself at 05:38Z — `tools ledger
+--check` (`lemmas.md is up to date.`), `tools reflint` (`No reference
+issues found.`), `tools display-gate` (`files swept: 5328 … offending:
+0`, the clean-tree denominator), `wiki lint` on math (`No issues found
+(537 notes)`, the clean-tree count), wiki, helm (`No issues found.`) —
+six for six, exit 0, printed output read; (d) the sent log read this
+step carries the three p7s (65B4BFD0, A69A115A, 5C415763) and
+CONVERGE's parent-owned-findings radios (6BA6DB36, 3FDECFA5, 04C87BC6,
+7200F2A9, A9345068) — nothing left unradioed.
+
+Record stamps established before belief: SUMMARY.md / CONVERGENCE.md /
+RESOLUTION.md all carry `127.4` line 1; CONVERGE model stamp
+`claude-opus-5` matches the 04-CONVERGE pin; RESOLVE model stamp
+`claude-fable-5` matches the 05-RESOLVE pin; ATTACK model attribution
+unavailable from step rows (CONVERGE's recorded gap — the activity
+schema carries no model column; not inferred). The iteration's two lead
+findings are CONVERGE's, at `Computational evidence`, adopted at
+standing: the `dc55e9ce` payload reconstructed to the file
+(36 driver outputs + 9 wiki-manufactured `_index.md` + 1 induced index
+edit, three independent counters closing exactly) and the fleet-wide
+`.gitignore` under-coverage (18 of 130 `math/` output dirs escape; 13
+law-conforming nested-probe homes, 5 illegal home names) — both
+parent-owned, both radioed, the staged repair
+(`tmp/converge/promote/evidence_output_home_repair/STAGED_EDIT.md`)
+carried at recommendation ESCALATE, deliberately NOT applied by this
+seat (shared repo-root config + four of five renames under leads this
+lane does not own). No mathematical claim was posed this iteration (the
+plan's lens-inapplicable declaration, endorsed by CONVERGE V15): no new
+rung, no tier language beyond the citations verified in CONVERGE V10
+(fourteen rows, zero over-claims against the live ledger).
+
+**Addendum — audited-state fingerprint.** Token `62a08465c1fd9e6da2a272ab640056bcd2286372`,
+computed after the memory drain was applied (12 edits to status.md,
+byte-identical to RESOLVE's simulated preview), the optional
+present-tense touch-up landed on the coset page (line 55, "will be
+stated" → "is stated" — the only tracked non-memory delta this
+iteration adds beyond the already-committed purge), the wiki gates ran
+green on both roots (`wiki update`/`lint` memory: 1 link desc
+regenerated, no issues; `wiki update --path math`: nothing to update;
+`wiki lint --path math`: no issues, 537 notes; `tools ledger --check`:
+up to date; `lint.sh` exit 0), and the post-mortem was appended to the
+plan. Exact command run, from the worktree root
+(`cd "$(git rev-parse --show-toplevel)"`), with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.upstream_hunter/.fractal/main.collatz.port.upstream_hunter`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.upstream_hunter/.fractal/main.collatz.port.upstream_hunter/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.upstream_hunter/.fractal/main.collatz.port.upstream_hunter/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Note for COMMIT: the battery is confirmed twice this iteration (ATTACK
+2494.76 s + CONVERGE 2417.05 s, identical 80-leg sets, both exit 0);
+per the plan's own fallback branch (measured wall-clock 41.6 min > the
+20-min gate) do NOT run it a third time — a third run re-manufactures
+the parent-lead `final_output/` residue. Re-run the global-gate prefix
+only (REVIEW ran it green at 05:38Z on this exact surface), verify this
+token byte-for-byte, commit, post the outbox line (p4, no new p7 owed;
+saved queue verified empty), and `fractal node finish` with the plan's
+stated reason. If any `final_output/` residue appears in the interim:
+`rm -rf` it before staging — never `wiki update` over residue (it
+adopts the junk; CONVERGE V14).
