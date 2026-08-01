@@ -38,20 +38,30 @@ updated: 2026-08-01T01:42:00Z
   class = L260's honesty clause; the (CC) reopening = Lagarias's
   Periodicity Conjecture restricted), and the creature geometry of p*
   ((T14-CRE): p* is exactly creature-safe, no threshold slack; gap-one
-  and density hypotheses both load-bearing). All tier 0, rungs stated
-  per clause; banked rows cited at live tiers.
+  and density hypotheses both load-bearing), and **(T15) the López–Stoll
+  equality audit** ((T15-REF): their Theorem 1 proof REFUTED as written —
+  parity/completion bridge at three named source sites, displayed
+  Result 1 false; equality open, strictly-supercritical branch LIVE, no
+  pinch to the shell; (T15-BAR): the archimedean barrier with witnesses
+  inside the enemy class at p ≥ 21/22; (T15-REACH): the envelope theorem
+  `liminf p ≥ p_lo(t) > p*`, `limsup p ≤ p_hi(t)`, both → p* — the
+  barrier bites at every supercritical density; the (CC) constraint:
+  integrality must be consumed essentially, at a 2-adic site; the door
+  brick and literature-status line staged in the section for the
+  parent's pen).
+  All tier 0, rungs stated per clause; banked rows cited at live tiers.
 
 - **Evidence:** `evidence/main.py` green (the (T10) leg included);
-  `evidence/util/` carries twenty probes — the sixteen prior ones plus
-  the (T14) battery: all_odd_local_law (the (L) law at 11,229 origin
-  transitions + 600-block census + 12 onsets), resolve_verifier (the
-  MASTER-as-definition third path; window law with the j = 0 no-borrow
-  form; 21,982 transitions), creature_threshold (60 gap-one plus-lane
-  creature witnesses via L268(a), literal orbit closure), and
-  two_completion_resolve (the weld's 66-pair battery, both lanes).
-  All four run green from their filed homes; every --output goes to
-  scratch. Display-gate clean after truncation-marker repairs on the
-  filed decimals.
+  `evidence/util/` carries twenty-two probes — the sixteen prior ones,
+  the (T14) battery (all_odd_local_law, resolve_verifier,
+  creature_threshold, two_completion_resolve), and the (T15) pair:
+  lopez_stoll_barrier (paper-convention fixtures + the in-class witness
+  battery; four teeth) and lopez_stoll_reach (the envelope displays at
+  every B-index, seven thresholds × four starts; four teeth). All run
+  green from their filed homes (main.py NOT extended — the (T15) probes
+  follow the (T14) util-probe precedent, deviating from the staged
+  drafts' wire-into-main.py proposal); every --output goes to scratch.
+  Display-gate clean (offending 0).
 - **GAP B is NOT closed; the completion requirement is unmet.** Bar
   clause 1 open; clauses 2–5 discharged at instrument scope on the
   filed product. The lane is NOT walled — the posed frozen-seed
@@ -65,20 +75,23 @@ updated: 2026-08-01T01:42:00Z
   and repaired at filing (the window law's `n_j ≥ 1` hypothesis — the
   summary's unqualified restatement was false at j = 0); REVIEW audit
   SURVIVED on a fourth path (pure orbit-parity simulation; 118,257
-  checks; all 16 live cells; fresh 61-block creature witness; mutation
-  tooth fired). RESOLVE executed the literature discharge with web
-  access (Bernstein–Lagarias confirmed as the identity's published
-  home; Lagarias PC named; Monks–Yazinski floor; López–Stoll unrefereed
-  equality lead NOT consumed).
+  checks). The (T15) chain ran four mechanism-disjoint paths (codex
+  acquisition drivers; paper-convention refutation checker / Opus 5;
+  independent envelope checker + cross-fetch / Fable 5; series-direct
+  audit path at the review seat), source hash-authenticated twice,
+  audit SURVIVED with one statement defect found and repaired at filing
+  (the pseudo-orbit interval claim is blockwise only — letter states
+  exceed it, bounded by (9t+40)/4; accumulation survives via the block
+  subsequence).
 
 ## Gate status
 
-- Display-gate clean (offending 0 after repairs); wiki lint (math) —
-  verify at each battery run; tools ledger --check / reflint per
-  battery; route main.py green (untouched this filing — (T14) is
-  util-probe evidence by design); all twenty util probes green from
-  filed homes. Battery-before-fingerprint discipline per the audits
-  page standing addendum.
+- Display-gate clean (offending 0); wiki lint (math) clean; tools
+  ledger --check / reflint clean; route main.py green (untouched — the
+  (T14) and (T15) probes are util-probe evidence by design); the (T15)
+  pair green from filed homes with one tooth smoke-fired each. Full
+  node battery owed at COMMIT; REVIEW fingerprints after route-local
+  gates per the audits page standing addendum.
 
 ## Citations ground (read live every PREPARE; last-read state)
 
@@ -107,14 +120,19 @@ updated: 2026-08-01T01:42:00Z
   clause-4 threshold reading (p* exactly creature-safe — the creature
   test is threshold-DETERMINING), and the literature coordinates
   (Lagarias PC / Monks–Yazinski / López–Stoll audit lead).
-- **Owed at COMMIT:** the outbox one-liner (the (T14) filing, the pin
-  death, the threshold constraint, the Lagarias-PC address, GAP B open,
-  lane pricing read-back). NO root radio: no breakthrough — all three
-  records and the audit concur (routing information, zero bar
-  movement). Do NOT re-send the pool8 lots ((T6), (T1)+(T3) in
-  flight); the (T8) door adjudication fires at the parent's pen when
-  pool8's lot (e) lands.
+- **Owed at COMMIT:** the outbox one-liner (the (T15) filing: López–Stoll
+  proof refuted with in-class witnesses, lead closed dead, equality
+  open, the every-supercritical-density barrier, the (CC) 2-adic-site
+  constraint, the staged door brick + literature line for the parent's
+  pen, GAP B open at bar clause 1, lane pricing read-back). NO root
+  radio: no breakthrough — ground gained, zero bar movement, all three
+  records and the audit concur. Do NOT re-send the pool8 lots ((T6),
+  (T1)+(T3) in flight); the (T8) door adjudication fires at the
+  parent's pen when pool8's lot (e) lands. COMMIT owns the full node
+  battery (test.sh) per the audits ledger's standing rule — REVIEW
+  fingerprinted after route-local gates only.
 - Lane pricing (earmark read-back owed on every COMMIT outbox line):
-  tranche $1,500; prior swing ≈ $101; this swing's detached chain ran
-  ATTACK ≈ $7 (codex), CONVERGE/RESOLVE within lines; REVIEW is the
-  heavy seat again (filing + audit + battery). Re-price each PLAN.
+  tranche $1,500; prior swings ≈ $101 and ≈ $110; the ATTACK seat ran
+  cheap on codex twice (≈ $7–9) and this swing's whole detached chain
+  stayed within lines; REVIEW is the heavy seat (audit + filing +
+  gates). Re-price each PLAN.

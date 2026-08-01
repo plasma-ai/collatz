@@ -32,10 +32,13 @@ limit statement in j).
 words — is, at rational generality, verbatim the open inclusion of
 **Lagarias's Periodicity Conjecture (1985)**. Published floor:
 Monks–Yazinski 2004 (peer-reviewed) = the p* floor at rational
-generality. Unrefereed equality claim: López–Stoll arXiv:2101.12747
-Thm 1 — if sound, the strictly-supercritical integer branch dies at
-rational generality and the enemy pinches to the exactly-critical shell
-`liminf p_j = p*`.
+generality. The López–Stoll equality claim is AUDITED CLOSED DEAD
+((T15): proof refuted, equality open, no pinch to the shell). NEW
+constraint on (CC) itself ((T15-REACH), binding at every supercritical
+density): no proof of (CC) may run through ANY archimedean property of
+the deposit/Φ series — the `Γ² ∈ Z` hypothesis must be consumed
+essentially at a 2-adic site; the margin account is the door's
+candidate site.
 
 **The threshold has no slack ((T14-CRE), the creature geometry):** p* is
 EXACTLY the supremum of plus-lane gap-one creature densities (via banked
@@ -56,25 +59,48 @@ non-covariant, on the growing carry state — cross-completion by nature
 
 ## Next pose material
 
-1. **The López–Stoll Thm 1 audit** (route "What would sharpen this" item
-   5): kill-first — their Section 6 argument against L261's Theorem Z
-   machinery (three-distance, CF ladder; the corpus owns the tools). If
-   it verifies: the strictly-supercritical integer branch dies at
-   rational generality (huge ground, and the enemy pinches to the
-   critical shell). If it refutes: filable ground either way. This is
-   the sharpest tool-matched item on the board.
-2. **The exactly-critical shell** `liminf p_j = p*`: even assuming
-   López–Stoll, the shell remains — and Monks–Yazinski pins every
-   rational divergent trajectory from below at the same shell. A pose
-   about the shell must consume NT or the margin account (N5) and
-   respect the zero-exponential-margin diagnosis.
+1. **The 2-adic site hunt** (route sharpening item 5, post-(T15)): any
+   proof of (CC) — and any GAP B pinch — must consume `Γ² ∈ Z`
+   ESSENTIALLY, at a site where 2-adic integrality does work no
+   archimedean datum can ((T15)'s constraint, binding at every
+   supercritical density). The margin account `m₀ + S_N ≥ 2^{H_N}` is
+   the door's own candidate site. This is where the remaining spend
+   belongs.
+2. **The exactly-critical shell** `liminf p_j = p*`: NOT reachable by
+   pinching from above via the literature (the López–Stoll proof is
+   dead — (T15-REF)); a pose about the shell must consume NT or the
+   margin account (N5) and respect the zero-exponential-margin
+   diagnosis. Monks–Yazinski's `≥` remains the published frontier.
 3. **(1′)-sharp / bounded-deficit target** stands as the combinatorial
    form (deficit lemma; (T14-DEF) corroborates from the Γ side).
 4. The beta-stream pricing thread ((T3b) R2) — untouched; red fixtures
    ν = 1 and ν = −5.
+5. **The reusable audit instrument**: threshold-coded prescribed-bit
+   dynamics ((T15-BAR)/(T15-REACH) machinery) — given any claim "an
+   aperiodic supercritical word cannot have archimedean property P",
+   code an interval of real targets into the class and read off a
+   witness. The L34 ghost made concrete and executable; applies to
+   every future literature claim on this frontier.
 
 ## Settled negatives (never re-walk; filed on the route page)
 
+- **The archimedean coordinate is information-free on the residual enemy
+  class ((T15-BAR)/(T15-REACH), theorem-grade barrier):** aperiodic
+  gap-one low-lift words at every supercritical density (envelope
+  `[p_lo(t), p_hi(t)] → p*`) realize dense `Q_odd` AND `Q∖Q_odd` real
+  Φ-values whose genuine T-orbits are finite — no property of `Φ_R`
+  (rationality, denominator parity, boundedness, accumulation) carries
+  parity-vector information. Any pose pinching on a real-completion
+  property of the enemy word is pre-killed; (CC) proofs must consume
+  `Γ² ∈ Z` essentially.
+- **The López–Stoll lead is CLOSED DEAD ((T15-REF)):** their Theorem 1
+  proof refuted as written (parity/completion bridge, three break sites;
+  displayed Result 1 false with in-class witnesses); the equality itself
+  stays OPEN, the strictly-supercritical branch stays LIVE, no pinch to
+  the critical shell. Their Lemma `infinito`'s conclusion (distinctness
+  of pseudo-orbit terms) is unproven in the literature — do not cite.
+  Fence note: their chain has NO Weyl/equidistribution step — L261
+  Theorem Z instruments never reach the weak joint.
 - **The frozen-seed digit pin is DEAD ((T14-PIN), theorem-grade wall):**
   at the frozen row the all-ones window condition is a TAUTOLOGY (implied
   by the block map's own integrality); wider moduli are contaminated by
@@ -107,6 +133,15 @@ non-covariant, on the growing carry state — cross-completion by nature
 
 ## Staged promotion candidates (next PLAN prices; leaf mints nothing)
 
+- **(T15-REF) + (T15-BAR) + (T15-REACH)** — the López–Stoll audit
+  (refutation with named break sites against the hash-authenticated
+  source), the in-class barrier, and the every-supercritical-density
+  envelope theorem: candidate proof, FOUR mechanism-disjoint code paths
+  (acquisition drivers, paper-convention checker, independent envelope
+  checker, series-direct audit path), two filed probes with four teeth
+  each, source fetched twice independently with byte-identical digests.
+  Cross-lane and cross-front value (the door brick is staged; the
+  literature verdict matters to the parent's prior-art queue).
 - **(T14-LAW) + (T14-DEAD)** — the sixteen-cell all-odd local law and
   the three dead cells: candidate proof, FOUR agreeing code paths
   (deposit-recursion, per-letter-series, MASTER-as-definition, and the

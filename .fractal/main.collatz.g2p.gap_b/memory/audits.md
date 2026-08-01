@@ -286,3 +286,72 @@ stop order) and the node does not finish. For the next REVIEW: size the
 battery-before-fingerprint sequence inside the step budget (start the
 battery EARLY in the seat, or fingerprint after the route-local gates and
 let COMMIT run the full battery), so the token lands in-session.
+
+## 126.3
+
+- **Model:** Claude Fable 5 (claude-fable-5), Claude Code REVIEW session
+- **Timestamp:** Sat Aug 1 05:19:28 UTC 2026
+- **Iteration label:** 126.3
+- **Central claim audited:** the (T15) composite this iteration's filings lean
+  on — (i) the López–Stoll Theorem 1 proof is REFUTED as written (the
+  parity/completion bridge: source:156's "a word whose real Φ-sum lands in
+  Q_odd is that number's parity vector", source:278–282's reading of the
+  diagonal inverse limit as the real number's 2-adic expansion, and the same
+  step at source:957 inside Lemma `infinito`; displayed Result 1 at
+  source:480–486 is FALSE, not merely unsupported); (ii) (T15-BAR) — witnesses
+  INSIDE the gap-one low-lift class at block density p ≥ 21/22 > p*: aperiodic
+  words with Φ_R(v) = −y₀ realizing dense Q_odd and Q∖Q_odd values whose
+  genuine T-orbits are finite; (iii) (T15-REACH) — for every t ≥ 2 the
+  threshold-t family is strictly supercritical with envelope
+  liminf p ≥ p_lo(t) > p*, limsup p ≤ p_hi(t), both → p*: the archimedean
+  barrier bites at every supercritical density.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: (1) the cited
+  source lines were read at this seat directly from the independently
+  hash-matched `The3xinR.tex` (sha256 6a60a8e6…cf49, RESOLVE's independent
+  fetch byte-identical) and say exactly what the records claim — both bridges
+  are unsupported as written and Result 1 is displayed as quoted. (2) A FOURTH
+  mechanism-disjoint code path written in this seat
+  (`tmp/review/rv15_audit.py`: Φ_R by the DIRECT SERIES over one-positions —
+  no φ recursion, no telescoping-only path; genuine orbits replayed by
+  numerator parity; REACH displays re-checked as exact rational inequalities
+  at every B-index) printed `REVIEW T15 AUDIT PASS: all checks green`, exit 0:
+  the paper-convention anchor (−65/27), both high-density fixtures (Φ_R →
+  −3/2 ∈ Q∖Q_odd and −4/3 ∈ Q_odd with prescribed b₀=1 vs actual parity 0),
+  all seven in-class witnesses (five Q_odd + two dyadic; exact telescoping at
+  every one of ~1,187 letters each; min interior A-run 21; block density ≥
+  193/200; v₂ entry then strict descent; genuine T-orbits all finite), the
+  exact integer certificates (3·9²⁰ < 32·8²⁰ ≤ 3·9²¹; 3⁴³ > 2⁶⁵), the band
+  lemma and both LOWER/UPPER displays exact at every B-index at t ∈ {9/2, 25}
+  (374 and 730 B's), and p_lo(t) > p* at 60-digit precision. My two teeth fire
+  (deposit deleted → escape at block 3; t = 3/2 → escape at block 14). (3) One
+  calibration note: my first run's 7 failures were MY indexing bug (stride-3
+  block sampling on mixed-length blocks) — the break was mine, not the
+  chain's. (4) One REAL statement defect found and repaired at filing: two
+  staged texts claim the pseudo-orbit is bounded "in [5, 5+(9/8)t]" — that
+  interval holds for BLOCK-start states only; letter-level states exceed it
+  (max ≈ 14.48… at t = 2 against 29/4 = 7.25) while staying bounded by
+  (9t+40)/4, and the accumulation-point consequence survives via the block
+  subsequence. Filed with the corrected wording; CONVERGE §2.3's statement
+  carries the same defect (noted here, superseded by the filed text). All
+  rungs honest (candidate proof / computational evidence, tier 0 throughout);
+  the chain's own verdicts — C1–C5 HELD, leg done-conditions MET,
+  REFUTED-proof-not-theorem, GAP B open, no bar movement, ground gained — are
+  exactly what the artifacts support.
+
+### Addendum (fingerprint, same REVIEW session, after all writes)
+
+Audited-state token: `f020d4f0130f1d488ce30016b29dcfea47c476a1`, computed
+after the (T15) filings, the two probe placements, the memory fold, and the
+post-mortem, with the route-local gates run green in this seat (wiki lint
+math, tools ledger --check, reflint, display-gate offending 0, route
+main.py, both (T15) probes from filed homes plus one fired tooth each,
+memory lint) — the full node battery is COMMIT's, per this ledger's
+standing rule. Exact command run from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

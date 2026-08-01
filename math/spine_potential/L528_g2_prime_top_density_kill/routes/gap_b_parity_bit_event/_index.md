@@ -12,7 +12,11 @@ desc: |
   filed dead at its exact wall (the surviving obligation welded to
   L260's aperiodic bulk; the (CC) reopening is Lagarias's Periodicity
   Conjecture restricted), and the creature geometry of p* (the
-  threshold is exactly creature-safe, with no slack to trade).
+  threshold is exactly creature-safe, with no slack to trade); (T15)
+  the López–Stoll equality audit (proof refuted with witnesses inside
+  the enemy class; the archimedean coordinate is information-free on
+  the residual class at every supercritical density; any proof of (CC)
+  must consume 2-adic integrality essentially).
   GAP B stays open: bar clause 1 unmet.
 tags: []
 sources: []
@@ -1675,10 +1679,13 @@ machinery is peer-reviewed at Integers 9 (2009) A13)** claim Theorem 1:
 equality `liminf(h/ℓ) = ln2/ln3` for every divergent `Q_odd` trajectory. If
 sound, the strictly-supercritical-liminf integer branch dies at rational
 generality and the residual enemy pinches to the exactly-critical shell
-`liminf p_j = p*`. NOT consumed. Audit route: their mechanism rides
-mechanical/Sturmian words — the same objects as L261's Theorem Z
-(three-distance, CF ladder) — so the corpus owns the tools to verify or
-refute it in-house.
+`liminf p_j = p*`. **AUDITED AND CLOSED DEAD at (T15)** — their proof is
+refuted (their displayed Result 1 is false, with witnesses inside this
+route's own enemy class); the equality itself remains open, so the
+strictly-supercritical-liminf branch stays live and Monks–Yazinski's `≥`
+remains the published frontier. Their mechanism does not ride L261's
+Theorem Z after all: no three-distance, CF rung, or irrationality-measure
+input appears anywhere in their chain.
 
 ### Evidence
 
@@ -1725,6 +1732,416 @@ limit coincidence on supercritical tails, `ν < 0` on all 24
 supercritical-tail pairs with letter-for-letter orbit replay of every `ν`;
 anchors `ν([1]·[2]^∞) = -7`, `ν([1]^∞) = 1`. Prints
 `TWO-COMPLETION RESOLVE PASS: periodic=11 (supercritical=4) …`.
+
+## (T15) The López–Stoll equality audit: the proof is refuted, and the archimedean coordinate is information-free on this route's own enemy class
+
+López and Stoll (arXiv:2101.12747, 2021, unrefereed) claim **Theorem 1**: for
+every `ζ ∈ Q_odd` whose `T`-orbit is infinite, `liminf(h/ℓ) = ln2/ln3`. The
+`≥` half is Monks–Yazinski (Discrete Math. 275 (2004) 219–236, Thm 2.7b,
+peer-reviewed) and is imported; the whole novel content is the exclusion of the
+strict `>` branch, which is exactly this route's strictly-supercritical enemy.
+This section records the audit's outcome. **The theorem is not disproved. Its
+proof is.** Nothing from it is consumed at any rung. Rung of every clause
+below: candidate proof awaiting adversarial audit unless stated otherwise;
+Tier 0 throughout.
+
+### (T15-REF) Where the proof breaks
+
+The strict branch of their proof reduces to one displayed auxiliary statement:
+
+> **Result 1.** Let `v` be an aperiodic word. If `liminf(h/ℓ) > ln2/ln3`, then
+> the limit `Φ_R(v) < -1` exists, and `Φ_R(v) ∉ Q_odd` holds.
+
+Here `Φ_R(v) = -Σ_i 2^{a_i}/3^{i+1}` is the **real** sum of the conjugacy
+series over the 1-positions `a_i`, and the *pseudo-trajectory* of a real `x`
+along `v` iterates `T_1(x) = (3x+1)/2`, `T_0(x) = x/2` by the letters of `v`,
+ignoring parity. Result 1's `Φ_R(v) ∉ Q_odd` half needs the assertion that a
+word whose real Φ-sum lands in `Q_odd` must be that number's 2-adic parity
+vector — only then is the pseudo-trajectory a genuine `T`-orbit inside `Q_odd`,
+and only then does Monks–Yazinski's Lemma 3.2 (infinite `Q_odd` orbits do not
+accumulate) contradict the accumulation their Sturmian lemmas produce.
+
+**That assertion is false, and Result 1 with it.** A second, independent
+break sits beside it: the final step reads the diagonal inverse limit
+`Φ(v) = (Φ_R(u^{(ℓ)}) mod 2^ℓ)_ℓ` as the 2-adic expansion of the *real* number
+`Φ_R(v)`. Real convergence and 2-adic convergence of one rational sequence are
+independent; the two limits are different numbers, and the paper's own
+displayed conclusion that a convergent real Φ-series cannot lie in
+`Q \ Q_odd` is likewise false. The same parity/completion confusion occurs a
+third time inside the auxiliary lemma that supplies distinctness of the
+pseudo-orbit terms (whose conclusion is therefore unproven in the literature —
+do not cite it).
+
+**Fence classification.** Their chain takes **no** equidistribution/Weyl step
+and **no** fixed-modulus closed-dynamics premise, and it uses **no**
+continued-fraction rung or irrationality-measure input. L261's Theorem Z instruments
+(three-distance, the certified CF ladder, Theorem A/B's floors) never reach the
+weak joint: the argument dies earlier, at an arithmetic bridge. Consequently no
+subclass kill may be consumed from it in either direction.
+
+### (T15-BAR) The barrier: witnesses inside this route's own class
+
+The refutation is not an artifact of high letter density. Witnesses exist inside
+the **gap-one low-lift** class — blocks `1^d 0`, `d ∈ {1,2}` only — at depth-2
+block density above `p*`.
+
+Work in `y = -ζ`. The letter maps become `g₁(y) = (3y-1)/2`, `g₀(y) = y/2`, and
+the two admissible blocks compose to
+
+```
+A(y) = g₀g₁g₁(y) = (9y - 5)/8      block 110   (depth-2 letter)
+B(y) = g₀g₁ (y)  = (3y - 1)/4      block 10    (depth-1 letter)
+```
+
+Code each real start by `G(y) = A(y)` if `y < 7`, else `B(y)`.
+
+- **Invariance.** `A(5) = 5`, `A(7) = 29/4`, `B(7) = 5`, `B(29/4) = 83/16`; both
+  branches increase, so `G([5, 29/4]) ⊆ [5, 29/4]`: every **block-start** state
+  stays in `[5, 29/4]`. Letter-level states inside a block leave that interval
+  (they reach up to `(9y-5)/4 < 58/4` before the closing halving) but stay
+  bounded below `58/4`, so the pseudo-orbit is bounded, infinite, and — already
+  along the block subsequence — has accumulation points.
+- **Supercriticality.** After a `B` the deviation is `δ = (3/4)(y-7) ≤ 3/16`;
+  each `A` scales `δ` by `9/8`; `B` fires only at `δ ≥ 2`. The exact integer
+  inequality `3·9^20 < 32·8^20 ≤ 3·9^21` forces at least 21 `A`-blocks between
+  consecutive `B`-blocks, so `p ≥ 21/22 > p*` and the letter density is
+  `≥ 43/65 > 1/log₂3` (certified by `3^43 > 2^65`).
+- **Value, and why no Sturmian input is needed.** The telescoping identity
+  `y₀ = -Φ_R(u^{(L)}) + (2^L/3^{H_L})·y_L` is exact at every `L`, so
+  `(2^L/3^{H_L})·y_L = y₀ + Φ_R(u^{(L)})`. The left side is strictly positive
+  (`y_L ≥ 5`), so the partial sums `Φ_R(u^{(L)})` — which are non-increasing —
+  are bounded below by `-y₀` and therefore **converge**. Boundedness of the
+  coded orbit alone forces the real series to converge; none of the audited
+  paper's Section 6 machinery (comparison word, lifting lemma,
+  devil's-staircase input) is used. Convergence sends the terms to 0, and since
+  zero-runs have length exactly 1 that gives `2^L/3^{H_L} → 0` for all `L`,
+  hence `Φ_R(v(y₀)) = -y₀` **exactly** (and, for free,
+  `liminf(h/ℓ) ≥ log₃2` — the Monks–Yazinski direction, recovered rather than
+  imported).
+- **Aperiodicity.** Once a letter state has `v₂ < 0`, every later state has `v₂`
+  exactly one smaller. An eventually periodic word would pin the orbit on its
+  return map's fixed point `c_w/(3^H - 2^L)`, whose denominator is odd —
+  impossible against `v₂ → -∞`. So **one even-denominator state certifies
+  aperiodicity forever**.
+- **Both arithmetic types, densely.** Every dyadic `a/2^k ∈ [5, 29/4]` gives
+  `Φ_R(v) ∈ Q \ Q_odd`; every `a/b ∈ [5, 29/4]` with `b` odd and `a` even gives
+  `Φ_R(v) ∈ Q_odd` (spacing `2/b`, so dense); every irrational start gives an
+  aperiodic word. Named `Q_odd` witnesses: `-16/3`, `-34/5`, `-44/7`, `-62/11`,
+  and the integer `-6`.
+
+**The barrier.** No property of `Φ_R(v)` — rationality, denominator parity,
+irrationality, boundedness of the real pseudo-orbit, or existence of
+accumulation points — carries any information about whether an aperiodic
+supercritical low-lift `v` is the parity vector of a `Q_odd` element. The
+genuine `T`-orbits of every named witness are finite (`-6 → -3 → -4 → -2 → -1`,
+cycling), so each is a concrete affine pseudo-ghost of exactly the kind L34
+predicts.
+
+### (T15-REACH) The barrier reaches every supercritical density — theorem
+
+Notation as above, shifted: `u = y - 5`, so `A(u) = (9/8)u` and
+`B(u) = (3/4)u - 3/2` (exact block identities `A = g₀g₁g₁`, `B = g₀g₁` in `y`,
+machine-checked). For a threshold `t`, `G_t` applies `A` when `u < t`, else
+`B`. Constants: `a = ln(9/8)`, `b = ln(4/3)`; note `a + b = ln(3/2)` and the
+exact identity
+
+```
+p* = (2-λ)/(λ-1) = ln(4/3)/ln(3/2) = b/(a+b)        (λ = log₂3)
+```
+
+(the density reconciliation `p ↦ (1+p)/(2+p)` in rotation form). For `t ≥ 2`
+set
+
+```
+ε_min(t) = ln( 9t/(9t-16) ) > 0,     ε_max(t) = ln( t/(t-2) )   (t > 2),
+p_lo(t)  = (b + ε_min)/(a + b + ε_min),
+p_hi(t)  = (b + ε_max)/(a + b + ε_max).
+```
+
+> **Theorem (T15-REACH).** Let `t ≥ 2` be rational and `u₀ ∈ [0, (9/8)t]`,
+> `y₀ = u₀ + 5`. Then:
+>
+> **(i)** `[0, (9/8)t]` is `G_t`-invariant; the coded word `v(y₀)` is gap-one
+> low-lift (blocks `110`/`10` only); every block-start state lies in
+> `[5, 5 + (9/8)t]` and every letter state is bounded (below
+> `(9t + 40)/4`), so the pseudo-orbit is bounded and has accumulation points
+> along the block subsequence.
+>
+> **(ii)** The depth-2 block density satisfies
+> `liminf_N p_N ≥ p_lo(t) > p*`; and if the orbit has infinitely many
+> `B`-blocks (automatic for `t > 2`, `u₀ > 0`),
+> `limsup_N p_N ≤ p_hi(t)`. Both `p_lo(t) → p*` and `p_hi(t) → p*` as
+> `t → ∞`.
+>
+> **(iii)** `Φ_R(v(y₀)) = -y₀` exactly.
+>
+> **(iv)** If `v₂(y₀) < 0` (dyadic family) or `v₂(y₀) ≥ 1` (even-over-odd
+> family), the word `v(y₀)` is aperiodic. Both families are dense in
+> `[5, 5 + (9/8)t]`.
+>
+> **Corollary (the barrier at the threshold).** For every `δ > 0` there are
+> aperiodic gap-one low-lift words with ALL density accumulation inside
+> `(p*, p* + δ)` — take `t` with `p_hi(t) < p* + δ` — whose real Φ-values
+> realise dense sets of **both** arithmetic types (`Q_odd` and `Q∖Q_odd`).
+> Hence (T15-BAR)'s barrier (no archimedean property of `Φ_R` carries
+> information about being a parity vector) holds in every neighbourhood of
+> the critical density — exactly where GAP B's residual enemy lives. Nothing
+> about the barrier's reach rests on measurement.
+
+**Proof.**
+
+*(1) Invariance and coding.* `A([0,t)) = [0, (9/8)t)` with the exact
+endpoint `A(t) = (9/8)t`. `B([t, (9/8)t]) = [(3/4)t - 3/2, (27/32)t - 3/2]`:
+the lower endpoint is `≥ 0` iff `t ≥ 2`, and the upper is `< t` (since
+`(27/32)t - 3/2 < t` for all `t > 0`). So the interval is invariant, every
+`B`-image lies below the threshold (whence at least one `A` separates
+consecutive `B`'s), and — since `B` fires only on `[t, (9/8)t]` — **the state
+immediately before any `B` lies in `[t, (9/8)t]`**. Blocks are `110`/`10`,
+so the word is gap-one low-lift; letter states inside a block are bounded by
+the pre-halving value `(9y - 5)/4 < (9t + 40)/4`. ∎(i)
+
+*(2) The log-coordinate ledger.* For `u > 0` write `w = ln u`. An `A`-block
+adds exactly `a`. A `B`-block: `B(u) = (3/4)·u·(1 - 2/u)`, so it adds
+`-b - ε(u)` with `ε(u) := -ln(1 - 2/u) > 0`. On the `B`-domain
+`u ∈ [t, (9/8)t]`: `2/u ∈ [16/(9t), 2/t]`, hence
+
+```
+ε_min(t) ≤ ε(u) ≤ ε_max(t)        (ε_max = ∞ at t = 2: B(2) = 0).
+```
+
+The deposit `-3/2` — the `+1`'s contribution in this coordinate — is the
+sole source of `ε > 0`; the mutation tooth `no_deposit` below kills the
+theorem's strictness by deleting it.
+
+*(3) Cycle telescoping.* Let `s_i = w` just before the `i`-th `B` — by (1),
+`s_i ∈ [τ, τ + a]`, `τ = ln t` — and let `m_i ≥ 0` be the number of
+`A`-blocks between the `(i−1)`-th and `i`-th `B` (`m₁` = blocks before the
+first `B`). For `i ≥ 2`: `s_i = s_{i-1} - b - ε_{i-1} + m_i·a`. Telescoping
+`i = 2 … I` and using `|s_I - s_1| ≤ a` and the `ε`-bounds:
+
+```
+(I-1)(b + ε_min) - a  ≤  a·Σ_{i=2..I} m_i  ≤  (I-1)(b + ε_max) + a .
+```
+
+With `K_I := Σ_{i≤I} m_i` (the `A`-count before the `I`-th `B`) and
+`K_I - m_1 = Σ_{i=2..I} m_i` this is, exponentiated into exact rational
+inequalities (every quantity is a log of a rational):
+
+```
+LOWER:  (9/8)^(K_I + 1)        ≥  [ (4/3) · 9t/(9t-16) ]^(I-1)
+UPPER:  (9/8)^(K_I - m_1 - 1)  ≤  [ (4/3) · t/(t-2)    ]^(I-1)   (t > 2).
+```
+
+Both displays are machine-checked EXACTLY, at every `B`-index of every test
+orbit, by the filed probe.
+
+*(4) Density bounds.* Suppose the orbit has infinitely many `B`'s. The
+running block density `p_N = K_N/N` has its local minima immediately after
+`B`'s (`A`-steps raise it, a `B`-step lowers it), where `N = K_I + I`; the
+LOWER display gives `K_I/I → ≥ (b+ε_min)/a`, and `x ↦ x/(1+x)` is
+increasing, so `liminf_N p_N ≥ p_lo(t)`. Since `ε_min(t) > 0` and
+`x ↦ (b+x)/(a+b+x)` is strictly increasing, `p_lo(t) > b/(a+b) = p*`.
+Symmetrically the UPPER display (local maxima just before `B`'s, the fixed
+transient `m_1` washed out by `I → ∞`) gives `limsup_N p_N ≤ p_hi(t)`.
+If the orbit has finitely many `B`'s: an all-`A` tail multiplies `u` by
+`9/8` per block, which exits `[0, t)` in finite time unless `u = 0` — and
+`u = 0` is reachable only at `t = 2` (for `t > 2`, `B`-images are
+`≥ (3/4)t - 3/2 > 0` and `A` preserves positivity) or from `u₀ = 0`. On
+that exceptional branch the tail is all-`A`, `p_N → 1 > p*`, and the
+liminf bound holds trivially. Both envelopes `→ p*` as `t → ∞` since
+`ε_min, ε_max → 0`. ∎(ii)
+
+*(5) `Φ_R = -y₀` exactly.* The letter-level telescoping identity
+`y₀ = -Φ_R(u^{(N)}) + r_N`, `r_N := (2^N/3^{H_N})·y_N`, holds at every `N`
+(induction over `g₁`/`g₀`; machine-checked exactly at every block boundary).
+The residual `r_N` is **non-increasing letter-wise**: a `g₀` letter leaves it
+unchanged (`N+1`, `y` halves), and a `g₁` letter multiplies
+it by `(3y-1)/(3y) < 1`. Along block boundaries it tends to 0: summing the
+ledger of (2), `ln(3^{H_N}/2^N) = (w_N - w_0) + Σ_{i ≤ M_N} ε_i`, and at any
+point after the `i`-th `B`, `w_N ≥ s_i - b - ε_i`, so
+
+```
+ln(3^{H_N}/2^N) ≥ (τ - b - w_0) + Σ_{j<i} ε_j ≥ C₀ + (i-1)·ε_min(t) → ∞ ,
+```
+
+while `y_N` stays bounded; on the exceptional all-`A` branch the slope
+product diverges at rate `9/8` per block directly. Hence `r_N → 0` and
+`Φ_R(v(y₀)) = -y₀` exactly. (This subsumes the convergence lemma of
+(T15-BAR) for these words, with no monotone-convergence step: the
+accumulated deposits force the slope product to diverge at every `t ≥ 2`,
+including `t = 2`.) ∎(iii)
+
+*(6) Aperiodicity.* (a) *Descent:* once a letter state has `v₂(y) < 0`,
+every later letter state has `v₂` exactly one lower: `g₀` halves; and for
+`v₂(y) = -k < 0`, `3y - 1` has an odd numerator over the same `2^k`-part,
+so `g₁` also lands at `-k - 1`. (b) *Entry:* the dyadic family starts at
+`v₂(y₀) < 0`; the even-over-odd family (`y₀ = 2A/B`, `B` odd — including
+even integers like `y₀ = 6`) has first letter `g₁` (every block starts with
+`1`), and `3y₀ - 1 = (6A - B)/B` has odd numerator, so `v₂(y₁) = -1`.
+(c) *Kill:* were the word eventually periodic with period `(L, H)`, its
+density limit equals the period's density, which by (ii) exceeds `p*`, so
+`3^H > 2^L` (block density converts to letter density by the exact
+`(1+p)/(2+p)` law; the comparison is exact-integer). The period's return map
+is affine with slope `3^H/2^L > 1` and rational coefficients; a bounded
+orbit of an expanding affine map must sit at its unique fixed point, whose
+reduced denominator divides the ODD integer `3^H - 2^L`, so `v₂ ≥ 0` at the
+fixed point — contradicting `v₂ → -∞` from (a)+(b). (d) *Density of the
+families:* dyadics are dense; for each odd `B` the even-over-odd points are
+spaced `2/B` apart in `y`-space, so the union over `B` is dense in
+`[5, 5 + (9/8)t]`. ∎(iv), ∎
+
+**Consistency notes (recorded, not needed by the proof).**
+
+- At `t = 2`, `p_lo(2) = (b + ln 9)/(a + b + ln 9) = 0.9547... ≥ 21/22 =
+  0.9545...` — (T15-REACH) recovers and slightly sharpens (T15-BAR)'s
+  run-length floor on the overlap; the two arguments are independent and
+  mutually corroborating.
+- Measured threshold-sweep densities sit inside/above the envelope exactly
+  as the displays' finite-horizon slack predicts (e.g. a 40 000-block sweep
+  at `t = 10^4` measures `p = 0.709675` against
+  `[p_lo, p_hi](10^4) = [0.7096..., 0.7096...]`, the excess of order
+  `(m₁ + 1)/I` covered by the UPPER display's constant terms). The theorem
+  pins each orbit's density only within `[p_lo(t), p_hi(t)]`; measured
+  per-threshold values and their monotonicity stay computational
+  observations, and nothing here or elsewhere stands on them.
+
+**What this changes for the door (duty lines, per the bar and the lens).**
+
+- **Sign site:** the strict supercriticality of the whole family is carried
+  by the `+1`'s deposit alone (`ε(u)` in step (2)); the `no_deposit` tooth
+  makes the LOWER display fail within a bounded block horizon (exact failing
+  index printed by the probe) — the barrier is not sign-blind, and the `+1`
+  enters at a named site. But carrying the `+1` is not enough — the missing
+  datum is parity/integrality, not the additive constant.
+- **Ghost (L34):** the barrier is the ghost made concrete inside this
+  route's class, now at every supercritical density: prescribed threshold
+  words with accumulating bounded pseudo-orbits whose `Φ_R` is
+  arithmetically arbitrary, while the genuine `T`-orbits of the realized
+  values are finite. A sign- and integrality-blind step in any divergence
+  claim is pre-killed.
+- **Twin.** The literal transport `-5 → -7 → -10 → -5` under `3x+1` negates
+  to the realized `3x-1` cycle `5 → 7 → 10 → 5`, word `110`. The audited
+  argument never reaches an arithmetic sign distinction between the lanes;
+  L321's sign data remain necessary and nothing here excludes the realized
+  twin.
+- **Creature.** No exclusion is claimed at `p*` or below. The witnesses sit
+  strictly above `p*` (the envelope's open interval `(p*, ...)` never touches
+  `p*` itself); (T14-CRE)'s exactly-`p*` geometry is untouched and both
+  gap-one and the density hypothesis stay load-bearing.
+- **Wall.** L260/L261's adaptive aperiodic bulk is **not** priced here and is
+  not claimed to be. This is a negative result about a method, not a kill:
+  the audited argument supplies no valid upper inequality, so there is no
+  periodic-core reduction, fixed-profile kill, aggregate law, or
+  fixed-modulus premise to inherit.
+- **Margin account.** `m₀ + S_N ≥ 2^{H_N}` at an even band index still
+  refutes realization; this section supplies no even-index event and leaves
+  the account untouched — it is the door's own candidate for the 2-adic site
+  the (CC) constraint below demands.
+- **Fence.** Explicit pointwise construction, exact arithmetic; no
+  equidistribution/Weyl step, no fixed-modulus premise, no CF rung, no
+  aggregate step anywhere.
+- **The (CC) constraint, at full strength:** no proof of the route's
+  reopening condition (CC) — and no GAP B pinch — may run through ANY
+  archimedean property of the deposit/Φ series at ANY supercritical density:
+  the witness family realises every such property arbitrarily close to `p*`.
+  The `Γ² ∈ Z` hypothesis must be consumed essentially, at a site where
+  2-adic integrality does work no archimedean datum can do.
+
+### What it does NOT do, stated loud
+
+- It does **not** disprove Theorem 1. The equality stays open, so the
+  strictly-supercritical-liminf branch stays **live** and the residual enemy does
+  **not** pinch to the shell `liminf p_j = p*`.
+- It does **not** advance bar clause 1: no even-index `b_N` event, no density
+  kill. GAP B remains open.
+- It does **not** touch M2's `p*` floor, which is a necessary-condition
+  (lower-bound) statement in the sound direction; every witness here satisfies
+  it comfortably.
+- It claims no novelty for the coding construction, which is the standard affine
+  coding of words onto reals (Bernstein–Lagarias lineage; the affine block pair
+  is the same one (T14-PIN)'s dead-salvages note already owns in the `y = x+5`
+  coordinate — this section supplies the positive structure theorem that note
+  left open). What is recorded as new is the placement of the witnesses inside
+  this route's enemy class at every supercritical density, the reading of the
+  family as a barrier, the `v₂`-descent aperiodicity criterion, and the (CC)
+  constraint.
+
+### Door-edit proposal (the parent's pen; staged here)
+
+One new brick for the door's never-re-walk list, plus one literature-status
+line. The brick is not specific to GAP B's parity-bit pose: it forecloses an
+attack family for both lanes and any future pose on this door.
+
+Proposed brick text:
+
+> **The archimedean coordinate is information-free on the residual enemy
+> class.** Inside the gap-one low-lift class, at every depth-2 block density
+> in `(p*, 1)`, there are aperiodic words whose pseudo-orbits are bounded
+> (hence accumulating) and whose real conjugacy-series values `Φ_R` realise
+> dense sets of `Q_odd` and `Q \ Q_odd` values whose genuine `T`-orbits are
+> all finite. Consequently no property of `Φ_R(v)` — rationality, denominator
+> parity, irrationality, boundedness or accumulation of the real pseudo-orbit
+> — distinguishes the aperiodic supercritical words that are parity vectors of
+> `Q_odd` elements from those that are not. Any pose whose pinch closes on a
+> real-completion property of the enemy word is pre-killed; the spend belongs
+> on the 2-adic/integral side, where the door's banked certificate
+> `m₀ + S_N ≥ 2^{H_N}` lives. This is a barrier on method, not a density
+> statement: no exclusion at `p*` or below, no wall pricing, M2's floor
+> untouched. Filed at `routes/gap_b_parity_bit_event/` (T15); runnable checks
+> `evidence/util/lopez_stoll_barrier.py` and
+> `evidence/util/lopez_stoll_reach.py`, exit 0, four mutation teeth each.
+
+Proposed literature-status line:
+
+> **López–Stoll (arXiv:2101.12747, 2021, unrefereed) Theorem 1 — AUDITED,
+> PROOF REFUTED, LEAD CLOSED DEAD.** Their equality `liminf(h/ℓ) = ln2/ln3`
+> on divergent `Q_odd` trajectories is **not** disproved and remains open;
+> their proof fails at a parity/completion bridge (their displayed Result 1
+> is false, with witnesses inside this door's own enemy class). Nothing from
+> it is consumable at any rung in either direction; Monks–Yazinski's `≥`
+> stays the published frontier; the strictly-supercritical-liminf branch
+> remains live.
+
+### Reopening condition
+
+A repair of Theorem 1 must supply a pointwise theorem, on an aperiodic word `v`
+with `Φ(v) ∈ Q_odd`, connecting the 2-adic completion's rationality to the real
+suffix construction without assuming `Φ_R(v) = Φ(v)`. On the aperiodic rational
+branch that is the same hard interface as Lagarias's Periodicity Conjecture
+restricted — the interface (T14-WELD) already names — not a consequence of real
+convergence. Until such a theorem exists, item (iv) of the literature block
+stays closed dead.
+
+### Evidence
+
+`evidence/util/lopez_stoll_barrier.py` — stdlib exact `Fraction`/integer
+arithmetic, `--output` to scratch only. Re-derives the audited paper's own
+printed tables as convention fixtures (its Example 1 value `-65/27`, and its
+Example 2 partial sums and diagonal residues `1, 3, 7, 7, 7, 39, 39, 167, 167,
+679, 679, 2727`), then certifies (T15-BAR): the invariant interval by exact
+endpoint arithmetic, the `≥ 21` run bound by exact integers, the exact
+telescoping identity and value recovery for eight witnesses of both arithmetic
+types, the `v₂`-descent aperiodicity certificate, the density of the `Q_odd`
+witness family at three cutoffs, and the finiteness of each witness's genuine
+`T`-orbit. Four mutation teeth (`drop_plus_one`, `threshold_below_bound`,
+`wrong_block_shape`, `subcritical_density`), each exiting 1 with the failure
+printed. Prints
+`LOPEZ STOLL BARRIER PASS: witnesses=8 (Q_odd=5); p_floor=21/22 > p*; …`.
+
+`evidence/util/lopez_stoll_reach.py` — (T15-REACH)'s battery: exact
+invariance endpoints, the LOWER/UPPER displays at every `B`-index of every
+test orbit across seven thresholds and four starts each (both witness
+families, a generic rational, the top endpoint), exact telescoping at every
+block boundary, `v₂` entry and strict descent, residual shrink, and the
+period fixed-point arithmetic (odd denominators). Four mutation teeth
+(`no_deposit`, `bad_threshold`, `wrong_block_shape`, `swap_branches`). Prints
+`LOPEZ STOLL REACH PASS: thresholds=7 orbits=28 lower=10669 upper=10373
+blocks=2200`.
+
+The audit chain behind this section ran four independent code paths (the
+acquisition drivers, a paper-convention refutation checker, an independent
+envelope checker, and a fourth series-direct audit path), all agreeing; the
+primary source was fetched twice independently with byte-identical digests.
 
 ## Posed sub-problem
 
@@ -1880,12 +2297,9 @@ theorem.
 4. Deciding inhabitedness of the self-aligned non-integral class at density
    `>= p*` would settle which reading of the door's target is live ((T8c));
    it is an infinite-horizon question the census cannot touch.
-5. Audit López–Stoll's unrefereed Theorem 1 (arXiv:2101.12747: equality
-   `liminf(h/ℓ) = ln2/ln3` on every divergent `Q_odd` trajectory) with
-   L261's Theorem Z machinery (three-distance, CF ladder — the same
-   mechanical/Sturmian objects their argument rides). If it verifies, the
-   strictly-supercritical-liminf integer branch dies at rational generality
-   and the residual enemy pinches to the exactly-critical shell
-   `liminf p_j = p*`; a refutation is equally filable ground. Kill-first:
-   their Section 6 argument against L261's instruments before any theorem
-   spend ((T14) literature block).
+5. Hunt the 2-adic site where `Γ² ∈ Z` does work no archimedean datum can —
+   (T15)'s constraint says any proof of (CC), and any GAP B pinch, must
+   consume the integrality hypothesis essentially at every supercritical
+   density; the margin account `m₀ + S_N ≥ 2^{H_N}` is the door's own
+   candidate for that site. (The López–Stoll audit this item once named is
+   executed and closed at (T15): proof refuted, lead dead, equality open.)
