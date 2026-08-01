@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T02:44:26Z
+updated: 2026-08-01T06:06:58Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/doors
@@ -50,6 +50,16 @@ bounded-depth mantissa bounds, absolute-value bounds, the
 accumulated depth-1 carry-correction product, and word-level
 consecutive-repetition arithmetic are all fence-crossed with
 bricks. Bar fixed before pricing.
+
+[[spine_potential/L528_g2_prime_top_density_kill/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing/]]: Open door, the steady-drift lift-forcing program: prove P5 — no
+positive integer realizes any infinite steady-drift germ (depths in
+{2,3} forever); equivalently every positive-integer seed's lift
+stream is nonzero infinitely often. Bar fixed before pricing;
+partial rungs recorded on the door, never bar satisfaction. The
+instrument-pricing board (seven walls) lives on the steady-drift
+lead; the two live objects are the multi-context carry functional
+requirement and the effective-avoidance question — one missing
+mechanism read in two registers, per the two-shell weld.
 
 [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant/]]:
 Walled door: the twisted continuant -- one invariant meant to price both

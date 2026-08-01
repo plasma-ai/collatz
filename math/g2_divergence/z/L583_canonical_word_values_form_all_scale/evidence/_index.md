@@ -60,7 +60,12 @@ root of a 478243-bit integer):
    intercepts × three rungs (β at guarded 140-digit precision, every
    floor comparison asserted > 1e−60 from an integer), the value
    bound x_t ≤ 3x_0 + t + 1 on 2-adically constructed realizers, and
-   the end-to-end entering-value points 67/490/24737. The leg searches
+   the entering-value ceilings 67/490/24737 — PRINTED, not gated: the
+   leg's pass predicate is `fires and b_max >= hp - 4`, which never
+   compares `b_max` against the three filed constants and still passes
+   when all three are altered, so this leg is non-exit-determining for
+   the exact entering points (no leg in the battery machine-gates
+   them). The leg searches
    through `Lambda+N` letters and gates occurrence start `<=Lambda`; the
    length-`Lambda` universal containment is imported from L346, not
    machine-enumerated here.

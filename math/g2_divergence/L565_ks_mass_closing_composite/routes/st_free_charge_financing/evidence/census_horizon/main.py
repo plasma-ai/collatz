@@ -17,7 +17,9 @@ Filed rows are CITED, never re-proved:
 D3 + (iv) is what licenses summing only three E values, so every bound here is
 the TIGHTEST honest form and each negative verdict is a fortiori.
 
-Exact integers / Fractions only; stdlib only.  Exit 0 iff every check passes.
+Stdlib only.  Exit 0 iff every check passes.  The fourteen per-level (A)
+self-validation checks decide with floating-point comparisons; every other
+check is exact integers / Fractions.
 """
 from fractions import Fraction
 from math import comb
@@ -96,7 +98,10 @@ def theta_eps(j):
 
 
 def T_upper(c_num, c_den, G, terms=4000):
-    """exact upper bound on sum_{g>=G} g 2^(-c g), c = c_num/c_den."""
+    """tail estimate for sum_{g>=G} g 2^(-c g), c = c_num/c_den: a
+    4000-term floor-exponent sum plus a four-term pad, with no derived
+    remainder bound -- a computational estimate, not a certified upper
+    bound."""
     tot = Fraction(0)
     for k in range(terms):
         g = G + k
@@ -125,11 +130,12 @@ for j in JS:
           f"hi4={hi4} vs Theta={th}"
           + (f" (gap {hi4-th})" if hi4 is not None else " (nothing financed)"))
     # self-validation against two independently filed facts
-    check(f"j={j}: low edge reproduces L341(vi)'s G_eps ~ 38.3 log2 j",
+    check(f"j={j}: low edge reproduces L341(vi)'s G_eps, as 38.3 floor(log2 j)",
           lo3 is not None and abs(lo3 - 38.3 * l2j) <= 0.25 * 38.3 * l2j,
-          f"low={lo3} vs 38.3*log2 j={38.3*l2j:.0f}")
+          f"low={lo3} vs 38.3*floor(log2 j)={38.3*l2j:.0f}")
     check(f"j={j}: capacity/j reproduces L341's errata crossing ~0.6642",
-          cap is not None and 0.6640 <= cap / j <= 0.6690, f"cap/j={cap/j:.5f}")
+          cap is not None and 0.6640 <= cap / j <= 0.6690,
+          f"cap/j={cap/j:.5f}" if cap is not None else "cap=None (nothing financed)")
 
 print()
 print("== (B) the bound is strictly increasing in g on the class")
@@ -147,7 +153,8 @@ print()
 print("== (C) L341(v)'s own decay exponent closes the class with room to spare")
 for j in (1000, 5000, 20000, 100000):
     th = theta_eps(j)
-    T = T_upper(7839, 100000, th + 1)          # c = 0.07839 = log2 3 - 1.50658
+    T = T_upper(7839, 100000, th + 1)   # c = 0.07839, L341(v)'s filed exponent
+    # (log2 3 - 1.50658 = 0.07838..., strictly below 0.07839: not an equality)
     check(f"j={j}: T(c,j) * j^3 <= 1 with c=0.07839", T * j**3 <= 1,
           f"T ~ 2^{T.numerator.bit_length()-T.denominator.bit_length()}")
 
@@ -158,7 +165,7 @@ for j in (100, 1000, 10000, 100000):
     e = E0(th)
     check(f"j={j}: E0(Theta_eps) >= j, so the exit cap is exactly 2",
           e >= j and (1 << max(j - e, 0)) + 1 == 2, f"E0={e}, E0-j={e-j}")
-check("the saturation margin is a fixed ratio log2 3 / 1.50658 > 1",
+check("the saturation margin proxy 1.58496/1.50658 (for log2 3 / 1.50658) > 1",
       Fraction(158496, 100000) / Fraction(150658, 100000) > 1,
       f"{Fraction(158496,100000)/Fraction(150658,100000)} = "
       f"{float(Fraction(158496,100000)/Fraction(150658,100000)):.6f}")

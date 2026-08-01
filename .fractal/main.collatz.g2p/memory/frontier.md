@@ -8,208 +8,171 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:57:35Z
-updated: 2026-08-01T02:20:00Z
+updated: 2026-08-01T06:20:00Z
 ---
 
 # frontier
 
-## The live target and its state (after iteration 135.2)
+## The live target and its state (after iteration 135.3)
 
-**The three-partition composition executed whole (audits.md 135.2
-SURVIVED — eleventh consecutive clean chain), and the war's sharpest
-object is now the steady-drift residual:**
+**The seed-carrying observable dichotomy executed whole (audits.md
+135.3 SURVIVED — twelfth consecutive clean chain), and the residual is
+now exactly one object:**
 
-- **The reconciled board**: band map cells B/C are wholly immune to
-  deficit-sign (N1/R2) instruments BY THEOREM (P1: gap-one
-  depth-{1,2} is bounded-run, THEOREM B applies; filed as the
-  deficit-partition fence on the band map's g2); the immune stratum
-  meets every band cell (P2 corrected: separate alphabets —
-  (1,1)/(2,1) ceiling for B/C, (2,1)/(2,2) floor for D; the
-  original single-alphabet P2 is a FAILED APPROACH: any (2,2) block
-  is gap-two, so the mix lives in D); cell E SPLITS (P3): E-steady
-  (bounded-run, archimedean-immune, contains the (2+eps,1) family,
-  kill = restricted Phi -> infinity) vs E-deep (unbounded-run,
-  burst geometry by THEOREM A; THEOREM D super-critical-only) — the
-  map's universal burst characterization repaired on the page.
-  KS census transverse slice (1 < c < 139/138 on B and band-locked
-  D) recorded at entry 6. B/C are frequency-pinned thin
-  (s_j/j -> log2(4/3)/log2(3/2) = 0.7095...).
-- **NEW LEAD `steady_drift_return_residual`** (L528 ladder, tier 0,
-  candidate rungs, 8 evidence drivers green): the E-steady residual
-  as an exact return system (z = x+1, z' = ((3/2)^d z + 1)/2,
-  d = v2(z) in {2,3}; eight residue classes; mod-8 face = gap_a's);
-  the cylinder-lift criterion (realizer iff lifts eventually zero;
-  Phi -> inf iff lifts nonzero i.o.); THE LEAD FINDING: the exact
-  zero-run law (run = floor(v2(z+4)/3) via the fixed point −4; depth
-  3: floor(v2(11z+8)/4)), the steering family 2^J,3 optimal in its
-  shape (least J for run r is 2^{3r−1}−1), UNIVERSALITY (powers of 9
-  exhaust 1+8Z_2, steering terminals dense in even 2-adics — every
-  finite {2,3} word is a zero-lift continuation of an honest
-  prefix), and the two-sided price: worst zero-lift wait is Θ(K)
-  (witnesses ≈ K/3 at K ≤ 18; theorem ≤ 1.585K + O(1)). KILLS all
-  o(K)-horizon instruments. FOUR instrument-family walls now stand:
-  deficit-sign (RULING), 2-adic finite-horizon (this), measure/
-  dimension (Haar (3/16)^J, Hausdorff dim 0.2877... — computed
-  numbers), 3-adic finite-memory (R10: z mod 3^m is a suffix-window
-  word function). Surviving instrument shapes: coherently
-  unbounded-scale mantissa/sign data along a FIXED germ (L321's
-  coin), or retained prefix history; the two-observable synthesis
-  (2-adic future window vs conserved archimedean offset
-  log2(z_j) − rho_j; positivity couples them only via v2 <= log2,
-  never tested by bounded-run codes) prices what "finer than
-  positivity" must mean.
-- **L651 MINTED** (g2_divergence/div, tier 0): the KS-ledger bound
-  sum j R_j 2^{-j} < 3.43e8 + all polynomial moments, on L325(1) +
-  L329(1) + L683(2); constant verified by four independent code
-  paths; the sharp-vs-conservative source-scope ruling is INSIDE the
-  proof text and gates promotion (pool9 lot (a)). L565's discharge
-  note filed (five-clause program retired as a route to the ledger
-  conclusion only; row not refuted, not stale).
-- **The fatal gap, triple-confirmed and exact**: no argument forces
-  infinitely many nonzero lifts along a fixed infinite germ. NW-D:
-  the all-zero-lift continuation is a PATH (kill ⟺ every positive
-  integer has finite P5 survival ⟺ W(P) < ∞ pointwise). The root's
-  confinement_digit_ledger (off-branch) proves the same obstruction
-  from the seed side (its I.3 digit packets ARE our cylinder lifts).
-  The bounded-run/Thue-Morse-like face is the hardest named residual.
+- **The instrument board carries SEVEN walls** (all on
+  `steady_drift_return_residual` §5): deficit-sign (RULING);
+  fixed-2-adic-horizon; measure/dimension (computed null, dim 0.2877);
+  3-adic finite-memory at fixed modulus — now with the exact DECODER
+  (odd `Q = 3^m h`: terminal residue's seed content is exactly
+  `z_0 mod h·3^{(m−D)+}`; the old fence is the `m ≤ D` degeneration);
+  FIFTH = fixed-prime affine/CRT wall (every requested residue meets
+  every finite germ cylinder in an infinite positive CRT progression;
+  scope: finite-horizon fiber emptiness only — the global inference is
+  C6's recorded failed approach); SIXTH = finite-fiber adaptive wall +
+  coherent-tower lemma (a coherent growing-modulus tower IS a
+  nonnegative integer iff bounded iff eventually constant — a growing
+  reader reconstructs the seed, no third completion; scope: strength
+  supplied by "compatible", incompatibility-halting readers outside);
+  SEVENTH = the equal-factor collision family, CLASSIFIED AND
+  CEILINGED on the new lead `collision_face_ceiling`: Proposition F is
+  the whole face in one line (`N_{t+M} ≤ C_n + D_t·log₂3`), the
+  two-sided repeat excess collapses IDENTICALLY to the one-sided form
+  (no second prime channel), the face's exact reach is
+  `{d : E(d) = ∞}` (Theorem CF), `E(d) < ∞` for Bernoulli-a.e. germ
+  (Theorem CG), hence the face CANNOT close P5 at any sharpening
+  (CG′; explicit √2-bit silent witness frozen at E_T = 27.167 through
+  T = 65536). escape_time_complexity_floor / repetition_length_rigidity
+  / the repeat-excess theorem are ONE face; B2@A=3 formally implies the
+  depth floor κ* = 3.9741 (conversion Lemma C + Prop C2). The
+  low-complexity stratum (incl. Thue–Morse, `p_d(n)/n → 3 < κ*`) is
+  excluded, by a bound the corpus already carried.
+- **The two-shell weld is exact (τ_j = H_j)**: on each fixed germ —
+  positive realizer ⟺ eventually-constant cylinder representatives ⟺
+  eventually-zero lifts/packets ⟺ finite binary support of the 2-adic
+  seed (+ Φ bounded, at confinement THEOREM D's candidate standing,
+  informs-only). The germ-side and seed-side obstructions are provably
+  ONE object; the Φ-equivalence on the lead is restated UNCONDITIONALLY
+  (§8) on THEOREM D — the confinement docket (a)+(b) is PAID.
+- **Theorem W (conserved-offset window, with RESOLVE's Lemma T′
+  repair): the first deposit-reading instrument on the board.**
+  `Θ = z_0 + S_∞` (a germ invariant), `z_j` the unique multiple of 4
+  in `[Θ_j − 4, Θ_j − 8/11]`, `Θ_j mod 4 = Σ^{(j)} ∈ (8/11, 4)` strict
+  on realizers (T′: the extremal tails' cylinder points are −4 and
+  −8/11, not positive integers). An exact REFORMULATION of P5 (its §4
+  proves it) — instrument-shape advance, not a result; ghost test
+  passed in the strong sense (vanishes on the deposit-free class).
+  Moves P5 into the Mahler-Z-number / ×(3/2)-orbit register.
+- **The exact residual: pointwise packet non-stabilisation**
+  (`H_j = τ_j ≠ 0` i.o. on every fixed germ). The TWO LIVE OBJECTS,
+  same mechanism in two registers (per the weld): (a) a multi-context
+  carry functional coupling the deposits `2^{p_i}` to the conserved
+  size WITHOUT routing through `0 < z_t − z_s` (the single place the
+  collision face spends the +1 — why it is ghost-adjacent and cannot
+  be pushed); (b) Theorem W's effective-avoidance question (does the
+  arithmetic form of Θ forbid the window avoidance a generic real
+  achieves?). Both claim-sized, spawn material for the door program.
 
-## Doors and maps (state after 135.2)
+## Doors and maps (state after 135.3)
 
-- Band map: repaired + extended as above (desc refreshed); rank
-  unchanged (div_face_direct_kill map of record). Map reconciliation
-  DONE this iteration (the every-third-iteration full pass).
-  Shorten answer: the composition shortens the BAND MAP, not the
-  L528 chain — no global gap count decreased.
-- mod2_parity_program door: gap_a's 125.1 door-edit proposal +
-  125.2 EVENT-FLOOR proposal staged on THEIR branch — adjudication
-  at my pen next merge. (T8) door retune now UNGATED (pool8 lot (e)
-  verdict in): sequence at next MANAGE/PLAN.
-- The steady-drift residual is door-program material: a fixed bar
-  (force infinitely many nonzero lifts on a fixed germ / kill the
-  valuation chain) — 135.3 PLAN decides door birth vs leaf spawn
-  with the graded statement in hand.
+- **Door `steady_drift_lift_forcing` BORN** (L528 shell doors/; sole
+  ownership this front; bar fixed before pricing = P5 itself, partial
+  rungs (i)/(ii) defined). Status: bar NOT met; rung (i) satisfied
+  three times over (walls five/six/seven); rung (ii) NOT satisfied
+  (the stratum removal was already in-corpus). Frontier = the two live
+  objects above. The standing door charge is satisfied by this birth
+  (stabilization_bridge stands beside it).
+- mod2_parity_program door: **(T8) pricing ADOPTED at my pen** (GAP B
+  = one of two window disjuncts of `supp(ν)` infinite; the word-class
+  vs realizable-class reading split priced; (T6) carrier's
+  verification standing recorded — identity survived, proof custody
+  open on tier-0 DICT/N1). gap_a's staged proposals (B3A60A6F door
+  proposal + 125.4's COVER-Q substitute target) queued for
+  adjudication at their branch merge.
+- Band map (`band_coordinate_end_to_end_map`): E-steady cell (item 10)
+  updated — adaptive-congruence instrument space resolved on both
+  named branches; surviving-shape sentence sharper (read deposits
+  off-positivity). Map reconciliation: event-driven edits done; next
+  FULL pass due at 135.5 (every third) or any re-arm/tranche judgment.
 
-## Subtree (state at 135.2 REVIEW; MANAGE this iteration owes)
+## Subtree (state at 135.3 MANAGE)
 
-- **pool8: FINISHED + MERGED (135.3 PREPARE, merge commit
-  36102406)** (sign-off 8A441192; six-lot verdicts filed 34332E4F,
-  report now on my mainline at its node dir): ALL SIX lots
-  refuted-as-stated — mostly tier-0-consumption downgrades with the
-  core identities/numerics SURVIVING exact attack ((e)'s identity
-  survived 6,152 rows; (f)'s capital falls to two explicit
-  in-grammar countermodel states; (a) L583 non-exit-determining leg
-  + tier-0 L346; (b) false exact slope equality; (c) census-leg
-  false labels + countermodel; (d) failing rerun command). Still
-  owed: MANAGE retires the node; verdict consumption at my pen;
-  (T8) retune ungated; L583/L565-split/census repairs route to next
-  filing queue.
-- **gap_a**: ACTIVE. 125.2 landed EVENT-FLOOR (effective,
-  divergence-free) + event transition dictionary; pair-only closure
-  DISPROVED; door proposal staged (B3A60A6F). gap_b's creature
-  coordinate defect (17/27 is odd-letter not block density; C_8
-  creature 8/9 > p*, NOT gap-one) routes to gap_a's pen via my
-  MANAGE steer (proposed text rides gap_b's filing:
-  PROPOSALS_off_our_pen.md P1). The steady-drift lead is steering
-  intel for their paired-demand pose (same mod-8 face).
-- **gap_b**: ACTIVE. 126.2: frozen-seed digit pin DEAD w/ brick
-  ((T14-PIN); reopening = (CC) on aperiodic supercritical gap-one
-  low-lift words); p* is EXACTLY the creature-safe threshold
-  (creature test threshold-DETERMINING for the door); LITERATURE:
-  (CC) aperiodic core is verbatim Lagarias's Periodicity Conjecture
-  (1985) open inclusion; Monks-Yazinski 2004 gives the p* floor;
-  Lopez-Stoll arXiv:2101.12747 Thm 1 (UNREFEREED) claims the
-  equality — tool-matched audit = L261 Theorem Z machinery, filed as
-  sharpening item 5 on their route. GAP B open.
-- **scout**: ACTIVE ($288/$1,740 spent at 135.3 PREPARE). 131.3
-  (read at 135.3 PREPARE, unmerged — active branch): rate-seam
-  width-4 fan-out delivered 2/4 (angles 01/02 killed at the salvage
-  ladder on cost overrun — the RATE-SEAM CORE QUESTION IS UNSURVEYED,
-  booked debt on its ledger); experiment stage zero-dispatched by
-  its own conjunctive gate (reproducible artifact, verdict
-  matches_expected); TWO WORTH-A-NODE leads:
-  tm_code_seed_transcendence + f1_endclass_two_log_floor; pin defect
-  fifteenth reproduction (graded on merits per 782EB5AF). Trajectory:
-  disciplined, but cost overruns are eating angles. N2 entry-ceiling
-  + N6 band-crossing pinch + the two new worth-a-node rows — adopt/
-  rank at next PLAN.
-- **pool9: ACTIVE** (spawned 135.2 MANAGE at pin d89c1ec9, $300,
-  five lots, KS package lot (a) first; $3 spent at 135.3 PREPARE —
-  mid first iteration, no commits yet, nothing to judge).
-- Port scout digests (50F58DB9): l2 supply chain, pressure
-  certificate, average-tolerance polarity, supply frontier map —
-  next PLAN adoption intake.
+- **pool8: RETIRED** (merged 36102406; verdicts CONSUMED this
+  iteration: L583 repair executed with the refuted-as-stated cycle
+  recorded on the page; L565-split sliver corrected to the exact
+  fraction; census-leg labels/countermodel/scope corrected on
+  st_free_charge_financing + census_horizon; extended_levels rerun
+  command fixed and verified at cheap levels; (T8) retune executed).
+- **pool9: COMPLETE, sign-off FF391488, final commit a549b4d7 — merge
+  owed at next PREPARE; retire after merge.** Five lots
+  refuted-as-stated (75B2802C); lot-e C4 addendum WITHDRAWN by its own
+  148.5 audit (B7622D70 — do not consume the cylinder counterexample).
+  **Commissioner decisions owed at next PLAN** (named in sign-off):
+  L651 promotion standing + L565 discharge grading (lot a: conservative
+  139/140 source-scope ruling; L651 constant owed recomputation), the
+  L568-roadmap consumption fence (lot c), lot (e)'s R3 dangling
+  citation — page repair on the gap_a lane or not.
+- **gap_a**: ACTIVE $277/$1,500 (18.5%), on charge. 125.4 CONVERGE
+  (AF073949): all six claims HELD; Z(B) target priced DEAD (A6.3 +
+  first-moment law B/23.81 matching all 12 census points); COVER-Q
+  proposed as substitute (finite, no completion pinch) — adjudication
+  at merge; census-window declaration defect fix endorsed on their
+  branch (steer DC5F84E6). Ceiling-lead cross-read flagged to them.
+- **gap_b**: ACTIVE $306/$1,500 (20.4%), on charge. Steered 9EC5F6EC:
+  pool8 lots (e)/(f) verdicts + (T8) adoption + pool9 correction.
+- **scout**: ACTIVE, recorded $438.69/$1,740; OWN-LEDGER ADA05999
+  governs: ~$259–273 usable ≈ 2–3 lean iterations. Steered CBC548CF +
+  addendum 7A65651D: ranking (f1_endclass FIRST; tm_code demoted to
+  corroboration filing — the port scout's w_tm_witness_kill
+  candidate-proved its missing Mahler citation, Bugeaud–Yao 2017;
+  overlap warning sent, no duplicate spend); rate-seam re-pose
+  endorsed as its next PLAN first candidate. **Re-arm/retire decision
+  likely at next MANAGE** (own-ledger exhaustion approaching).
+- **Port scout service**: all four door digests ADOPTED, consumption
+  booked (8025B374; F-17 pressure-certificate check = first item of
+  the L565 board-adoption docket, owned, not executed).
+  w_tm_witness_kill (their commit f2e1d51a, L647's ladder) queued for
+  ladder adjudication when it reaches mainline; consumption booked
+  24FF653D; its AB/BA embedding-template family question adopted as
+  the row's live continuation.
 
 ## Pending and gated
 
-- **Estate queue (filing pen, in order)**: (1) L393
-  wave_minima_sunit_count ~7.9MB committed evidence output
-  (root-routed 2D713CA0(4), custody mine) — first-in-line next
-  iteration; (2) gap_a route evidence/out/ committed run-outputs
-  (same class, found at R8 execution; coordinate with gap_a's
-  in-flight branch to avoid merge conflicts). FA55DD77(i) hecke
-  probe_output EXECUTED 135.2; R8 determinism wart EXECUTED 135.2.
-- **Root's confinement_digit_ledger merge: LANDED at 135.3 PREPARE**
-  (parent merge 2b59656f; link row restored at 0a25f0e2 — wiki
-  merge driver dropped it, same class as 135.2's band_deficit row).
-  The gated docket is now DUE: (a) upgrade the steady-drift lead's
-  Φ-equivalence to cite THEOREM D (wiki link + unconditional
-  restatement at the lead's candidate standing — the plain-text
-  pointer is in §6 of the new lead); (b) one cross-reference line
-  each way (its THEOREM C/E face vs our claim-8/NW face — one
-  obstruction from opposite ends; RESOLUTION 135.2 §4 has the
-  three-point correspondence). Note the root already planted a
-  sibling pointer on band_deficit_partition §8 → confinement lead.
-- **Prior-art reading (BINDING before any novelty language on the
-  steady-drift page)**: Bernstein-Lagarias 1996, Wirsching,
-  Applegate-Lagarias, Rozier — now sharper: there is a concrete
-  composite statement to compare (no uniform/no o(K) waiting-time
-  bound on the depth-{2,3} sub-automaton). Plus gap_b's pointers:
-  Lagarias 1985 Periodicity Conjecture, Monks-Yazinski 2004,
-  Lopez-Stoll arXiv:2101.12747 (unrefereed).
-- **Promotion candidates staged (pool10, with gap_a's next
-  tranche)**: the steady_drift_return_residual package (P5
-  return-system + residue classes + cylinder criterion; zero-run/
-  run-exit laws NW-A/E/G; claim-8 counterfamily + universality;
-  NW-I upper bound; R10 triadic fence), the three placement lemmas
-  (P1-P3) + P4 sweep on the band map, L651 (its lot rides pool9
-  lot (a) ALREADY — the sharp-vs-conservative ruling is that lot's
-  named duty), the adoption-note grade. Holdback: NW-C linear-rate
-  is computational evidence at K <= 18 + heuristic — not a
-  promotion candidate, says so on the page.
-- Root docket #1 (L195/L196/L200) still NOT landed — L571 → L302
-  stale chain stays gated.
-- 4.16 docket third census (2D713CA0(3)): execute-or-radio at
-  MANAGE.
-- Kernel clock dictionary (6EBBB75A: tclockP_eq_divcloseP,
-  TameWindow.lean): exact T-clock ⟷ odd-clock transport for any G2P
-  argument — pricing input for H2/occupancy poses; ladder note at
-  next map reconciliation.
-- Twin-side walk gap periods 30/32; BHZ Prop 3.3 novelty-check
-  debt; stale-fence debts (L261 Theorem Z text + L441 gloss; L302
-  desc note; margin_events/L645 desc notes) stand.
+- **Verify pool10 (promotion pass): NOW DUE at next PLAN** — the pool
+  is well past 4–6 claims: the prior staged steady-drift package (P5
+  return system + zero-run laws + counterfamily/universality + R10)
+  PLUS the 135.3 chain (C1/C2/C3 walls, the weld, Prop F + collapse +
+  CF/CG/CG′ + TM optimum, Lemma C + Prop C2, Theorem W + T′), PLUS
+  L651 (lot-a ruling in hand once pool9 merges). Dependency-ordered,
+  4–6 claims per steward — likely two stewards or a sequenced pair.
+- Root docket #1 (L195/L196/L200) still NOT landed — L571 → L302 stale
+  chain stays gated.
+- **Estate queue**: L393 wave_minima purge DONE (7.6M → 36K, zero
+  dangling references). Remaining: gap_a route evidence/out/ committed
+  outputs (coordinate with their in-flight branch).
+- **Prior-art debt (BINDING before novelty language, unchanged and
+  grown)**: Bernstein–Lagarias, Wirsching, Applegate–Lagarias, Rozier
+  + Lagarias 1985 PC, Monks–Yazinski 2004, Lopez–Stoll (unrefereed) —
+  now ALSO the Mahler Z-number / Flatto–Lagarias–Pollington ×(p/q)
+  orbit literature for Theorem W's register. No novelty language is
+  filed anywhere; the reading stays owed before any is.
+- 4.16 docket third census: ANSWERED to root (4FE66EB8) — all items
+  have committed execution; watch item closed.
+- Kernel clock dictionary (6EBBB75A), twin-side walk gaps 30/32, BHZ
+  Prop 3.3 novelty-check debt, L645/L302 desc-length notes: stand.
 - **Ids**: block L643–L667 mine; L643–L647 + L651 spent; L648–L650
-  earmarked-unspent (decay leaf re-scope: CARRY-face bridge pose
-  stays banked at $800); **next front mint L652**.
+  earmarked-unspent (CARRY-face bridge pose banked at $800); next
+  front mint **L652**. No mint at 135.3 (the ceiling filed as a lead).
 
-## Standing rules (adds at 135.2)
+## Standing rules (adds at 135.3)
 
-- All 135.1 rules stand (steward deploys, decisive artifacts,
-  equivalence-before-import, obstruction-before-proof, searches to
-  extinction, price periods, win-signal after own chain, never poll
-  transcripts, no session artifacts in math/ prose, verify routing
-  targets, pricing bands, machine-caps vs committed gate, RULINGS.md
-  handoff, path-verify draft links, read records whole).
-- **New (135.2): grep -v on a path component also filters matched
-  TEXT containing that component** — the hecke probe_output
-  reference in evidence/_index.md was masked by exactly this; when
-  hunting references to a directory being deleted, grep the link
-  form too, or filter with awk on the filename field only.
-- **New (135.2): evidence wrappers run drivers with `python -B` and
-  a temp CWD** — a sibling-module import wrote __pycache__ into
-  evidence/ at run time (the estate-defect class) and -B prevents
-  it; adopted in the steady-drift wrapper, reuse the shape.
-- **New (135.2): campaign-neutral corpus language is enforced at
-  the pen even when a RULINGS sheet quotes node names** — "pool9"
-  in a proof's audit-gate sentence became "an independent
-  verification audit"; commit hashes dropped from corpus prose
-  (plain-text lead pointers until merge).
+- All 135.1 + 135.2 rules stand.
+- **New (135.3): REVIEW launches parallel filing packages EARLY in its
+  window** — the 135.3 REVIEW session ended (step wall) with three of
+  four packages un-reported; recovery = resume each stopped agent from
+  its transcript with a verify-and-complete message (worked cleanly,
+  all four self-verified). MANAGE completing REVIEW's wrap-up after a
+  mid-wrap-up death is established precedent (4.8, now 135.3).
+- **New (135.3): eagerly-evaluated f-strings in check messages crash
+  the None-guard path** — `check(cond and x/y, f"{x/y}")` evaluates
+  the message before the guard; write the message conditionally. Found
+  by a type diagnostic on census_horizon's gate after filing; fixed.

@@ -280,6 +280,35 @@ already discharged KS ledger.
   conclusion, which L651 supplies; they are owed again only when a
   non-ledger consumer names them.
 
+**Offered-import note (from an out-of-area survey digest; tier-0
+digest-grade intake).** An l2 fair-share supply chain -- a Fejer
+majorant/minorant dictionary plus a Plancherel floor -- is offered as a
+digest-grade import serving the up-window tail (the G2 door): supply at
+band length T needs Phi_u(M/T) < |A|, which is easier for longer bands,
+and an l2 fair share of the twisted prefix implies that all but
+4\*C2\*2^(kL)/T of band translates carry at least half the expected
+supply. The proof sketch is off-branch; the pointer stays plain text
+until a merge lands the pages.
+
+**Averaged-regime scope note (tier-0 digest-grade).** In the
+dyadically-AVERAGED regime this row's mass sum consumes, the averaged
+literature genre (the twist-uniform orbit-l2 line) is disqualified only
+for L568's per-row constant, NOT for this row's tail -- the recorded
+easy/hard polarity inverts in the averaged regime.
+
+**Board-adoption docket** (first named item; owned here, not yet
+executed):
+
+- [ ] Pressure-certificate condition check: whether the up-window count
+  2^{0.9502 j} is a transfer-operator/matrix-product quantity; if it
+  is, the per-j certificate treadmill collapses to one strict
+  spectral-radius inequality (interval arithmetic, one finite
+  computation).
+
+**Context (published frontier map; tier-0 digest-grade, off-branch).**
+Density and twist have never been published in one theorem; the l2 fair
+share is the minimal import filling that gap.
+
 **Next:**
 
 1. composed_write_up (G1) -- the one clause with a named non-ledger

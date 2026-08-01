@@ -84,6 +84,33 @@ be closed more cheaply than the kill. GAP B is recorded on
 true, or unprovable because false. The OR race prices this
 asymmetry, not just mechanism.
 
+**GAP B's minimal sufficient form (the (T8) pricing, adopted after
+independent verification of its carrier).** The parity event is one
+of two window disjuncts of the cheapest true target — `supp(ν)`
+infinite: GAP B reads the GAP-window positions of the seed's 2-adic
+digit support, and the moved-corner pincer's `t_j ≠ 0` i.o. lead
+reads the odd-run positions; either disjunct kills the word, the
+disjunction is strictly weaker than either, and the two lanes are
+the two halves of one criterion rather than racing alternatives —
+the exact statements and consequences are (T8a)–(T8c) on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event]].
+Verification standing of the carrier, recorded from the independent
+verify pass: the (T6) transfer identity itself survived a disjoint
+reverse-enumeration attack (6,152 exact rows; the off-by-one and
+sign attacks are discriminating — shifting the window endpoint one
+bit left reverses verdicts) with every advertised finite rerun
+reproducing, and stands as an exact identity whose candidate proof
+consumes tier-0 DICT/N1 and endpoint-transport premises — the rung
+is that of its weakest input, with proof custody open, and the
+advertised multi-path agreement overstates bug-class independence
+(several paths share band/cylinder/endpoint kernels). Read over
+words, GAP B is a priori strictly stronger than the kill, the excess
+being exactly the self-aligned non-integral class (inhabitedness at
+density ≥ p* open, no witness in the exhaustive census); read over
+realizable words it is provable only by proving the class empty.
+The OR race prices this reading split alongside the risk asymmetry
+above.
+
 ## The bar (fixed before pricing)
 
 A candidate passes this door only if ALL of:

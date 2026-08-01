@@ -12,6 +12,41 @@ updated: 2026-07-29T17:35:00Z
 
 # calibration
 
+## 135.3
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $40.4 recorded
+  ($17.72 + $11.86 + $10.80) vs the $41 + $200 + $100 envelope** —
+  the composition/construction-band underrun again (~8x), with both
+  verification seats overdelivering their own new mathematics
+  (CONVERGE: Prop F + the collapse identity + the CF/CG/CG′ ceiling +
+  the TM optimum + Theorem W; RESOLVE: the W(3) endpoint defect +
+  Lemma T′ + the conversion Lemma C/Prop C2 closing CONVERGE's open
+  remainder). The 135.1/135.2 lesson holds a third time: quote the
+  ceiling for safety, expect $10–20/seat actual on
+  composition-shaped poses.
+- **Two seat deaths + one step-wall death, all recovered honestly**:
+  ATTACK attempt 1 died at exit 143 (sandbox-rejected `rm -rf`
+  compound; retry landed the full pose in one codex window), CONVERGE
+  attempt 1 died at 60s (retry clean), and the REVIEW SESSION hit its
+  step wall with three of four parallel filing packages un-reported —
+  MANAGE resumed each stopped agent from its transcript with a
+  verify-and-complete message; all four self-verified and completed
+  (~670k subagent tokens total). NEW RULE (frontier): REVIEW launches
+  filing packages EARLY in its window; the resume path works but costs
+  a step's latency.
+- **REVIEW + MANAGE combined ≈ $27 + ~$26 at the fingerprint point**
+  vs the $110 + $25 lines — the wrap-up relocation (fold, lints,
+  battery, token at MANAGE) is cost-neutral; the packages billed as
+  subagent tokens either way.
+- **Battery calibration**: test.sh short-circuits at the display gate
+  BEFORE evidence legs — a 2-minute exit-1 run means the display
+  sweep failed, not that legs ran; fix displays, relaunch, and only
+  then does the 30–60 min leg sweep begin. Two ROUND-UP display
+  defects came from this iteration's filings (a fraction-slash
+  misparse shape and a repeating-decimal round-up in a driver print)
+  — the display gate reads driver print strings too; write truncated
+  decimals in evidence code.
+
 Current picture (through iteration 8's REVIEW):
 
 - **Iterations 6-7 (both died at detached seats, zero filed output)**:

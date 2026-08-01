@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-07-31T18:40:17Z
+updated: 2026-08-01T06:06:58Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes
@@ -38,7 +38,8 @@ fails the 0.66j display at j = 10 and at EVERY level 16-30
 the corridor dip-filter excludes nothing at any enumerable level,
 so the corridor restriction is census-undecidable; leg (i)
 (weighted summation of L341(iii)) is GRAVED by theorem-grade
-horizon/saturation bricks; the live residue is (DECAY) — the
+horizon/saturation bricks; (DECAY) is the recorded sufficient
+target (sufficiency only, not equivalent to the residue) — the
 exit-side confinement estimate.
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/within_budget_transfer/_index|within_budget_transfer/]]: Route: the within-budget confined-walk bound — Terras partition exactness up to the digit budget plus a supermartingale tilt gives an unconditional class bound closing the exit-side census pose at its stated j^-4 target; g-constant, so the weighted leg stays open.
