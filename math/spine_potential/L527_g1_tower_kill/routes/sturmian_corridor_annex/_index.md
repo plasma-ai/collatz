@@ -1,24 +1,33 @@
 ---
 name: spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex
 desc: |
-  Open route: annex the slope-irrational (Sturmian) stratum of the
-  collapse complement via Hecke-Mahler -- CF-driven functional systems
-  with hyperbolic substitution matrices, inside published Mahler
-  admissibility (p-adic variants). The stratum
-  escapes every polynomial degree and is archimedean-immune (rent ->
-  0). Obligations: B1 summed-Beatty functional system; B2 2-adic
-  admissibility + P-5 check; B3 H1-cell nonemptiness via L577(E) --
-  if empty, retarget to L529's critical stratum. Tier 0.
+  Open route: annex the slope-irrational (Sturmian) stratum via
+  Hecke-Mahler -- CF-driven functional systems with hyperbolic
+  substitution matrices. Obligations: B1 summed-Beatty functional
+  system; B2 2-adic admissibility + P-5 check (p-adic Mahler input
+  print status verification-owed); B3 H1-cell nonemptiness via
+  L577(E) -- a candidate witness cell (alpha = sqrt(3), c = 1) with
+  an elementary eventual argument is held at tier 0, independent
+  verification owed; retarget clause corrected to the DRIFTED
+  critical class (pure balanced Sturmian is dichotomy-dead). Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T20:56:00Z
-updated: 2026-07-31T20:59:54Z
+updated: 2026-08-01T01:29:08Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/sturmian_corridor_annex/evidence/_index|evidence/]]: Machine face of the B3 candidate witness: two independent
+deterministic exact-integer checks of the corridor's H1-and-DIV*
+cell (alpha = sqrt(3), c = 1, b = 3, e = 1) -- the 401-block pd
+inventory with the eventual identities and DIV* sign certificates,
+and the word-free 1,000-anchor recomputation of L577(E)'s clearance
+closed form Q = 3d_{i+1} - 2g_i with mutation control. Exit 0 =
+green on each.
 
 ***
 
@@ -77,14 +86,100 @@ not apply here. Library check precedes any web fetch
 - **B3 (decides the consumer).** H1 AND DIV\* nonemptiness of the
   Sturmian-modulated cell: an L577(E) (tier 1, read live)
   pd/clearance inventory over a grid of (alpha, b, gap parameters),
-  floors via integer power comparison, plus a three-distance eventual
-  argument for a winning cell. If NO cell holds H1, the route retargets
-  to the L529 critical stratum (the degree-0 shadow: Sturmian parity
-  words at slope log_3 2 are the canonical critical-density DIV\*
-  words) and the H1-emptiness files as a complement-shape fact.
+  floors via integer power comparison, plus an eventual argument for a
+  winning cell. STATE: a candidate discharge is held — the witness
+  cell and elementary argument of the section below, tier 0,
+  independent fresh-context verification owed before the route
+  consumes it. The retarget clause is CORRECTED (see the drifted-class
+  section below): if the candidate fails audit and no cell holds H1,
+  the retarget target is the DRIFTED critical class, never the pure
+  balanced Sturmian words.
 - **B2.** 2-adic admissibility of the system at the schedule's point
   (convergence domain, regularity), and the recorded P-5 obstruction
   datum checked against any Mahler-method variant before pricing.
+  VERIFICATION OWED before B2 is priced: the candidate p-adic Mahler
+  body must be checked at the 2-adic point in print — the named p-adic
+  Mahler treatment appears to live in positive characteristic, and no
+  2-adic-point analogue of the Nishioka-type value statement has been
+  confirmed in print; a citation that does not survive this check
+  re-prices B2 from library work to new mathematics.
+
+## B3: the candidate witness (tier 0; verification owed)
+
+On the route's block convention w = prod_i 1^{d_i} 0^{g_i},
+d_i = floor(alpha i) + b, g_i = c i + e (all blocks nonempty), write
+lambda = log2 3 and let s_i be the clock at the start of run i, with
+run-start score B_i = 3 d_i - 2 s_i. Exact identities, elementary
+throughout:
+
+1. Delta_i := B_i - B_{i+1} = 5 d_i + 2 g_i - 3 d_{i+1}
+   = 2(alpha + c) i + O(1) — run-start scores strictly decrease
+   eventually.
+2. Once 3 d_{i+1} - 2 g_i = (3 alpha - 2 c) i + O(1) > 0, the maximum
+   score strictly after a point in run i is attained at the next run
+   start, so s_i + ell is pd iff 5 ell <= Delta_i, and no point of the
+   following zero-gap is pd.
+3. Every late pd point in block i therefore has depth at least
+   ceil((3 d_{i+1} - 2 g_i)/5), and the L577(E) clearance at run
+   starts takes the closed form Q_{s_i} = 3 d_{i+1} - 2 g_i once the
+   adjacent anchor is the future maximizer.
+4. Under the corrected corridor condition — c = 0 or
+   (lambda - 1) alpha > c — the depth floor tends to infinity over ALL
+   late pd points (eventual-always H1, not merely unbounded depth),
+   and log2 P_N = ((lambda - 1) alpha - c)/2 · m^2 + O(m) at block
+   boundaries with blockwise-minimal boundary values, so P_N -> inf at
+   every clock and DIV\* holds.
+
+**The witness cell:** alpha = sqrt(3), c = 1, b = 3, e = 1. The
+required sign is certified without floating point: lambda - 1 > 7/12
+because 3^12 > 2^19, and sqrt(3) > 19/11 because 3·11^2 > 19^2; their
+product exceeds 133/132 > 1, so (lambda - 1) alpha > c. An irrational
+H1-and-DIV\* cell, exactly B3's demand.
+
+**Warrant, stated honestly.** Tier 0: the argument and witness are
+recorded here with two independent same-chain machine checks — a
+401-block exact inventory (identities 1–4 checked at blocks 21–350 in
+four corrected-live cells including the witness; the (3/2, 1) cell
+certified OUTSIDE DIV\* as scope control; minimum pd depth at blocks
+21/51/101/201/350 respectively 16/35/67/131/226) and an independent
+1,000-anchor clearance audit that recomputed L577(E)'s clearance
+without materialized words (closed form Q = 3 d_{i+1} - 2 g_i exact at
+every checked index 50–499 across 36 rational cells and three
+irrational controls; coefficient mutation fires; witness-cell
+clearances at blocks 51/100/200/400/500 = 175/329/651/1289/1608). The
+machine face is [evidence/](evidence/_index.md), rerunnable. B3 is
+DISCHARGED-CANDIDATE: an independent fresh-context adversarial
+verification (including convention fidelity against L577's card) is
+owed before any consumer treats B3 as met.
+
+## The drifted-class correction (retarget clause, corrected)
+
+The pure balanced Sturmian critical words — placements
+a_i = floor(i lambda), the retarget clause's original target — are
+DICHOTOMY-DEAD as enemies: their theta_i = i lambda - a_i lies in
+[0, 1) forever (bounded, not tending to infinity) and every deficit
+term 2^{-theta_i} exceeds 1/2, so the deficit sum diverges linearly —
+outside the summable-escape class E entirely. The live critical enemy
+is the DRIFTED class only: a_i = floor(i lambda) - delta_i with
+delta_i -> infinity, summable 2^{-delta_i}, delta = o(i). An explicit
+admissible drifted word exists in closed form (the ascent-law greedy
+tracker delta_{i+1} = min(tau_{i+1}, delta_i + b_i - 1) against
+tau_i = 2 floor(log2(i+1)), which satisfies tau_i - 3 <= delta_i <=
+tau_i always, giving the summable majorant 2^{-delta_i} <
+32/(i+1)^2), so the drifted class is nonempty in explicit closed form
+— retargeting there aims at real ground. Two standing pre-kills carry
+over: fixed-rotation-coding bridges to the sub-linear band are dead at
+statement level (band words are unbalanced), and the drifted slices —
+not the pure class — are the only new ground for the twisted
+Hecke-Mahler flank (the pure class is bridge ground already covered by
+the dichotomy).
+
+**Corridor deficit cap (instrument, tier 0).** Corridor words satisfy
+S(M) >= (M - 3)/64, so infinite-corridor words have S_inf = infinity —
+a quantitative form of middle-band emptiness on this ground — and a
+divergent orbit spends total corridor time <= 64 S_inf + 4. Useful as
+a cheap fence when pricing which words the annex's cells can even
+contain.
 
 ## What landing buys
 

@@ -4493,3 +4493,171 @@ F1 L527/routes candidate pisot_collar_skeleton (N3+N4+01§8 map) · F2 L527/lead
 ### Shortfall record (post-mortem pointer)
 
 REVIEW opened with $8.22 session allowance at ~140K context — first tool call consumed $6.34 (uncached context). Grades landed whole in one chained call; corpus filings, memory reorganization, wiki lint deferred to 129.3 (debt above). PLAN 129.3: price REVIEW's session floor at ≥$15 and budget the fan-out down (width 5 all-effort-max ran $103 with one 500-redo vs $75 worst-case band).
+
+## 129.3 PREPARE reconciliation (marks are additive; grades untouched)
+
+Merge 129.3: pre-merge 0b7b9733, merge commit 07840d57 onto parent tip
+f98d45c0 (root 138.1 REVIEW + 138.2 PREPARE census). Load-bearing math
+deltas: (1) **L683 tier 1 → TIER 2** in math/lemmas.md (kernel triple
+`Collatz.L683.claim` + non-author fidelity audit; verify report adopted
+at L683's evidence/verify/) — the only ledger row that moved; (2) **NEW
+L528 lead `band_deficit_partition`** (root 138.1 product, all
+candidate/t0 own chain, root audit SURVIVED): the bridge deficit in
+L647's coordinates, THEOREMs A–D + S, witness table (exactly three
+non-empty cells), and RULING S — on corner words the archimedean
+channel's kill set is exactly the super-critical words; hybrid route
+dead; every route through the partition carries a NON-ARCHIMEDEAN
+obligation (Phi_j → ∞) on a non-empty class — THE SAME question G1's
+confinement isolated. Root names this residual UNOWNED by any child;
+(3) **fence regrade graded** (verify_fence_regrade, split): lot 1 —
+repaired pd_ladder + positional_height_complexity_fence bytes hold
+their FIRST survived independent cycle; lot 2 — the 19/10 EXTREMAL
+"approached from below" clause REFUTED-as-stated (exact ratios strictly
+ABOVE 19/10 from i=58 along K_i = d_i+2; author leg checked i<30 only),
+repaired in place at root's pen; (4) **L601 tier-2 gate STAYS BLOCKED**
+(verify_l601_fidelity2: math finding intact, one disclosure seam at
+Fidelity.lean:153-155 + Statement.lean materiality omission; kernel-lane
+repair + fresh re-audit owed); (5) **verify_df_bridge AT SEA** (first
+independent cycle on the digit_forcing_alignment_bridge package, six
+dependency-ordered lots) — AUDIT-SUBJECT DISCIPLINE: scout filings
+touching the bridge package land as NEW sections/leads only until the
+verdict; the Mahler pooled verify is STAGED (spawns on the door's filing
+merge), band_deficit_partition verify STAGED behind df_bridge; (6) the
+door program's **doubled-pair Mahler package survived its own chain**
+with THEOREM NT (integer Mahler grammars: the 2-adic one-point pinch
+closes unconditionally, ratio ceiling 2 > log2 3) — the fleet's sharpest
+live crux is now the GRAMMAR question: does the cascade grammar of w*
+(and the enemy sub-class) collapse to an integer Mahler grammar?
+Compass: G1 SHORTENED (t0, pending verifies), G2' residual UNIFIED with
+G1's, archimedean species closed on BOTH divergence shells.
+
+Consumption marks: NONE — root 138.2 census reads this scout's lane as
+"sturmian corridor route on L527 awaiting integration" (zero eligible
+child merges at root PREPARE; all ahead lanes active); 129.1/129.2
+filings and digests still await the root's next merge — do not re-send.
+
+Additive marks on standing rows:
+
+- **L683-citing rows strengthen**: 129.2-N2 entry_ceiling_ladder,
+  129.2-N6 band_crossing_pinch, 129.2-M12 n_star_upper_mint_offer,
+  129.2-M13 corridor_deficit_cap, window_floor_strip_kill (24.14) — all
+  quoted L683 at t1; the row is now TIER 2. Quote t2 from now (SENTINEL
+  honored: read live at every citation).
+- **window_floor_strip_kill (24.14) — sharpening staged upstream bears
+  directly**: root adopted g2p's 9D25F9BC finding (L683 dossier
+  delta2 = 199/200 is a lossy nats→bits rounding; sharp is 138/139,
+  conservative 139/140; halves the b1 FLOOR majorant 960187 → 463941).
+  The row's WINDOW-FLOOR constants read delta2 live from the b1 leg —
+  under the sharpening the strip-kill exponent window (1, 200/199)
+  WIDENS toward (1, 139/138) and the "currency blind past 200/199"
+  boundary moves. Watch the sharpening's landing; re-price then.
+- **129.2-N1 cs_r_renormalization / N3 forced_collar / N4
+  pisot_ray_corridor — unification raises stakes**: all three live on
+  exactly the non-archimedean nonvanishing ground the RULING isolates
+  (carry-coset / forced-residue digit-vanishing / functional-system
+  nonvanishing). With the G1/G2' residual unified, these L527/L529-aimed
+  rows now serve BOTH divergence kills on the charted families — echoed
+  as survey-aim input in tmp/prepare_deltas.md.
+- **angle01-era from-below reading corrected upstream**: my 24.11 W2
+  slice evidence (ratios 145/64 rising to 3.70, all ABOVE 19/10) is
+  CONSISTENT with the regrade's finding; the fence's prose defect
+  ("approached from below") was the author leg's i<30 horizon, repaired
+  at root's pen. No mark against my rows — the slice probe read the
+  approach correctly from above.
+- **Custody bookkeeping**: the 04_fibonacci_mahler_ray freeze section in
+  memory/operations.md converted to a LIFTED record this PREPARE (lift
+  was 24.15, radio 230ED899; the note had outlived its condition). No
+  live carve-outs in tmp/experiment/.
+
+Debt carried into 129.3 (from 129.2 REVIEW, unchanged by the merge):
+filing debt F1–F6 (pisot_collar_skeleton, sparse_twist_minimal_fold,
+entry_ceiling_ladder, cs_r_renormalization, sharpening notes x2,
+strengthened-GT note), five in-report map-leads at file-or-fold, probe
+docket P-HIT (first in line) + P-STU (re-scoped per M2/B3 correction).
+SCRATCH CUSTODY: tmp/survey/ (129.2 weave: 5 reports + LEADS.md +
+scratch dirs) is load-bearing for the filing wave — archive or execute
+the filings BEFORE any new fan-out scratch reset. F1/F2 destinations
+are L527-ladder entries: the bridge-package pin does NOT touch them
+(pisot collar and sparse twist are corridor/wedge ground, not bridge
+sections), and both land as NEW entries per standing discipline anyway.
+
+Tranche check (recorded rows only, no NULLs): iteration 129.2 totaled
+$120.6068 (PREPARE 3.90 + SYNC 0.49 + PLAN 4.33 + SURVEY 102.07 +
+EXPERIMENT 0.99 + REVIEW 7.67 + COMMIT 1.16). Remaining tranche
+$2,337.41 → 19 fully priced iterations fit with headroom. PROCEED.
+Binding PLAN constraints from the 129.2 shortfall record: REVIEW's
+protected line ≥ $15 (129.2's seat opened at $8.22 and deferred all
+filings); the fan-out priced DOWN from 129.2's realized $103 (width-5
+all-effort-max + one 500-redo) — a filing-first consolidation shape is
+the natural 129.3 candidate given six filing-debt items + docket.
+
+## 129.3 REVIEW — filing-first consolidation (no fan-out; the 129.2 debt wave landed; probe docket run whole)
+
+Verification: no fan-out this iteration (plan §1 — the no-launch path;
+SURVEY verified the 129.2 backlog byte-exact against its receipts and
+archived it to tmp/archive/survey_129_2 + experiment_129_2, diff-clean,
+originals in place). EXPERIMENT ran ALL THREE docketed probes with
+pre-registered formulations, exact stdlib arithmetic, preserved failure
+trails, and byte-reproducible reruns (tmp/experiment/129_3/:
+verification.log hashes + REPRODUCE.md; p_hit/, p_stu/, n1_transfer/
+each with FORMULATION.md, probe.py, output.json, run receipts). Every
+verdict below was read from those artifacts this seat. Tiers read live
+this session: L315/L582/L683/L260 t2; L34/L146/L147/L577/L327/L343/L547/L32/L325 t1;
+L601/L602/L603/L687 t0 (L601 tier-2 gate blocked upstream — quote t0).
+
+### Probe verdicts (marks on existing rows; additive)
+
+| P-HIT verdict | falsified-as-probed, with a GENERAL no-go: congruence mod 2^H descends after t shortcut steps to mod 2^(H-t), so the least cylinder realizer reproduces EVERY keyhole reading with t+A <= H — every bounded statistic of finite cylinder readings is blocked by cylinder inhabitation, for every word and every horizon, not just the computed examples. Receipts: 200-bit profiles of w*, the critical mechanical control, and W(pi) — tight (S,0) hit counts (3475,6)/(0,115)/(794,22) of 19,701 — each replicated coordinate-exact by its 197–200-bit positive odd realizer; three one-bit mutation controls fired. WHAT DIED: the finite-rate version (bounded cylinder statistics as a separator). WHAT SURVIVES: properly asymptotic invariants of one FIXED infinite orbit | mark on keyhole_depth_gauge row (129.1 SF-2): the P-HIT upgrade is closed at the finite-profile rung; refine: any successor must couple UNBOUNDED rungs along one fixed seed and spend integrality beyond finite inhabitation — population-rate gaps from small convergent seeds are a sampling artifact (median tight-S 5 / tight-0 6331 on odd seeds 1..1999 vs replication at the true realizers) | docket: P-HIT CLOSED |
+| P-STU verdict | survived-probe, and the depth push is a CANDIDATE B3 DISCHARGE on sturmian_corridor_annex: exact identities Delta_i = 5d_i+2g_i-3d_{i+1}, pd iff 5*ell <= Delta_i (eventually), depth floor ceil((3d_{i+1}-2g_i)/5) -> inf, DIV* via (lambda-1)alpha > c — witness cell (sqrt(3), c=1, b=3, e=1), signs certified integer-only (3^12>2^19; 3*11^2>19^2; product > 133/132). Two independent same-chain implementations: 401-block inventory (4 corrected-live cells pass; (3/2,1) certified OUTSIDE DIV* as scope control; min pd depth 16/35/67/131/226 at blocks 21/51/101/201/350) + word-free 1000-anchor L577(E) clearance audit (closed form Q = 3d_{i+1}-2g_i exact at indices 50–499, 36 rational + 3 irrational cells, coefficient mutation fired). M2's correction CONFIRMED exactly: pure balanced placements have theta in [0,1) and LINEARLY DIVERGENT deficit (outside E); the drifted class is nonempty in explicit closed form (greedy ascent-law word, delta in [tau-3,tau], majorant 2^{-delta_i} < 32/(i+1)^2, 8192 placements exact; the initially guessed bound tau-2 was falsified at i=3 and honestly corrected — failure receipts preserved) | marks: sturmian_corridor_annex B3 = DISCHARGED-CANDIDATE (tier 0, independent fresh-context verification OWED — routed to parent in the digest; convention fidelity checked this seat against the route's printed block convention and L577(E)'s clearance definition, PASS); retarget clause corrected to the drifted class; 129.2-M2 consumption complete | docket: P-STU CLOSED; filed (see filing record) |
+| N1(ii) verdict | falsified-as-probed: the posed "two CF blocks telescope into (19,12)" FAILED exact arithmetic — the 05§8 map's PRE-REGISTERED falsifier FIRED. True CF recurrence (19,12) = 2(8,5)+(3,2) (three factor occurrences, only 3 common certified conductor bits); two (8,5) blocks land at shift 10/scale 16; coefficient at i=0,m=19 is 335257 vs (19,12)'s 95505 (invalid 19-bit conductor extrapolation gives 304025); (8,5)+(11,7) composes but (11,7) is not a convergent; (8,5)+(19,12) targets (27,17). WHAT SURVIVES: D5 exact at every stated bit through 64 for (8,5) (D=13) and (19,12) (D=7153), conductor expression failing at p+1 exactly as the window predicts, in pure AND drifted words at 256 phases (sign + nominal-placement mutations fired); a correctly indexed phase-carrying semigroup law | mark on 129.2-N1 cs_r_renormalization: the renormalization frame's first construction step is RE-BASED — the needed object is an explicit Ostrowski substitution operator carrying substitution word, rotation phase, drift state, and precision-lift rule; the scalar two-block phrase is dead as posed (idea survives re-based; crude-version rule applied) | docket: N1(ii) CLOSED; filed with the rebase |
+
+### Filing record (129.3 — the wave; debt cleared)
+
+- **F1 FILED** math/spine_potential/L527_g1_tower_kill/routes/pisot_collar_skeleton/
+  (N3 forced_collar + N4 pisot_ray_corridor + 01§8 map folded as the
+  entry's map section; Q1/Q2 reformulation faces inside; P1 first
+  probe; collar-instance routing fence to the digit-forcing program).
+- **F2 FILED** math/spine_potential/L527_g1_tower_kill/leads/sparse_twist_minimal_fold/
+  (N5 measure_pairing_rung1a + M8 pricing + 02§2 contract text + 02§8
+  family-kill chain folded as the entry's map section).
+- **F3 FILED** math/spine_potential/L529_no_divergent_orbit/routes/entry_ceiling_ladder/
+  (N2 + 04§7 map folded; ghost calibration probe posed first; L683
+  quoted t2).
+- **F4 FILED** math/spine_potential/L529_no_divergent_orbit/leads/cs_r_renormalization/
+  (N1 + 05§4 statement + 05§8 map folded, link 3 re-based per the fired
+  falsifier; leads/ rung chosen over routes/ BECAUSE the operator leg is
+  underspecified until the Ostrowski rebase lands — upgrade condition
+  named in-entry).
+- **F5a FILED** sharpening on L527 leads/transfer_gap_complement_atlas/:
+  the (R,beta) sub-chart of III-d (collar edge 0.794, Pisot cells,
+  theta=0 Pascal axis, one-wall identification, battery ray legs).
+- **F5b FILED** sharpening on L527 routes/sturmian_corridor_annex/:
+  B3 candidate-witness section + drifted-class retarget correction
+  (M2+M4+M13 consumed: B2 print-status verification-owed flag; corridor
+  deficit cap instrument) + evidence/ (b3_witness_probe.py +
+  b3_clearance_audit.py, RERUN GREEN exit 0 both from the corpus home
+  this seat).
+- **F6 FILED** math/spine_potential/L529_no_divergent_orbit/leads/strengthened_gt_ceiling/
+  (04§6 sighting 1; L683 quoted t2; empty-print-search receipt inlined).
+- **Map-lead dispositions (5/5)**: 01§8 -> folded into F1; 02§8 ->
+  folded into F2; 04§7 -> folded into F3; 05§8 -> folded into F4 (with
+  the honest rebase); 03§6 -> FOLD as this ledger mark — the
+  escape-clock pressure map stays with 129.2-N6's row (its fresh-context
+  re-derivation increment remains docket; no separate corpus filing
+  until N6's audit-shaped increment runs).
+- Gates: wiki update/lint math clean (0 issues), tools ledger --check
+  clean, tools reflint clean.
+
+### Debt position at 129.3 REVIEW close
+
+Filing debt: **ZERO** (F1–F6 landed; all five map-leads dispositioned).
+Ungraded debt: ZERO (all three probes graded above; no fan-out ran).
+Probe docket after this iteration: P-HIT CLOSED, P-STU CLOSED, N1(ii)
+CLOSED; REMAINING docket candidates: N5 claim-grade leg, N6
+fresh-context re-derivation (both full detached sessions, cut at 129.3
+PLAN with reasons), KT-1 re-derivation (standing). Mint offers remain
+digest-routed only: B-a/B-b, Q3, W-2 door instance. Scratch:
+tmp/survey/ + tmp/experiment/ retained through COMMIT with archives at
+tmp/archive/{survey,experiment}_129_2; tmp/experiment/129_3 is
+this-iteration provenance (durable copies of the load-bearing B3
+scripts live in the annex's evidence/).

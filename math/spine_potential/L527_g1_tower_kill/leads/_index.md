@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T21:00:14Z
+updated: 2026-08-01T01:31:17Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -650,6 +650,16 @@ by the kappa = 1 share-of-bit-length floor. Not a density law; the
 frequency question is the named open object — answered negatively for
 the display currency by L614, whose surviving address is the
 integrality lead.
+
+[[spine_potential/L527_g1_tower_kill/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold/]]: Lead: the minimal q-Pade vanishing demand of the drift tower's
+first rung -- 2-adic irrationality of the twisted ramp series
+F_S(z) = Sigma z^n Q^{-C(n,2)} u^{D(n)} for every infinite
+density-zero insertion set S -- kills the family through L601's
+iff. Split: eventual ratio >= 9 follows from the standing VW
+measure by an elementary pairing (conditional on that import); the
+sub-geometric band (S = {2^k}) needs a genuinely new fold --
+coefficient-tolerant q-Pade at log-height o(n), unclaimed in
+print. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill/]]: Lead: for every binary word satisfying DIV*,
 liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed

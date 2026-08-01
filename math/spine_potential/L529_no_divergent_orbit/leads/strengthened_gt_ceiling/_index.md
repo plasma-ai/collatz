@@ -1,0 +1,76 @@
+---
+name: spine_potential/L529_no_divergent_orbit/leads/strengthened_gt_ceiling
+desc: |
+  Lead (reformulation): "every divergent trajectory of T has O(log X)
+  odd points below X" -- the full occupancy ceiling stated as a
+  foreign-readable strengthening of Garcia-Tal's reciprocal-sum
+  theorem (L683, tier 2), from summability to point counting.
+  Equivalent to "the sub-linear band is seedless" modulo the score
+  dichotomy; no partial result exists in print. Bridge obligation:
+  exactly the dichotomy's mint. Tier 0.
+tags: []
+sources: []
+status: open
+created: 2026-08-01T01:00:00Z
+updated: 2026-08-01T01:00:00Z
+---
+
+# spine_potential/L529_no_divergent_orbit/leads/strengthened_gt_ceiling
+
+[[spine_potential/L529_no_divergent_orbit/leads/_index|..]]
+
+***
+
+**Status: open.** Tier-0 reformulation note; the terminal statement of
+the
+[[spine_potential/L529_no_divergent_orbit/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder]]
+route, filed separately because its value is independent of that
+route's mechanism: it is the one form of the band kill stated in the
+language every analytic-number-theory reader of the problem already
+speaks.
+
+## The statement
+
+> Every divergent trajectory of T has O(log X) odd points below X.
+
+**Implication direction.** EQUIVALENT to the sub-linear band kill
+(X-SUB-full <=> "no E-word of sub-linear profile is seeded") modulo
+the score dichotomy (tier 0; its held inputs at tier 1/2, read live on
+[[spine_potential/L529_no_divergent_orbit/leads/realized_score_dichotomy/_index|realized_score_dichotomy]]).
+As a foreign statement it strengthens Garcia-Tal -- the corpus's FLOOR,
+L683 (tier 2, read live): Sigma_p 1/x_p < infinity over a divergent
+orbit's odd points -- from reciprocal summability to point counting at
+the ghost's own profile (L34, tier 1: the ghost ray has O(log N)
+points below N, so the ceiling is exactly the statement that genuine
+divergent orbits cannot beat the ghost's sparseness).
+
+**Bridge obligation.** The dichotomy's mint (B-b: every divergent
+orbit's word lies in E, every realized E-word's realizer diverges) and
+nothing else -- one mintable row of held-input assembly.
+
+**Print status.** The statement mentions no words, no tape, no
+2-adics; the literature holds NO partial result on the object -- no
+published bound of the form o(X^epsilon) or even o(X) odd points below
+X for divergent trajectories was found on a directed search of the
+Garcia-Tal lineage and its citing literature. The gap between L683's
+summability and any counting bound is untouched ground in print.
+
+**What it opens.** Foreign tools priced on counting functions --
+sieve-free density arguments, second-moment methods on return counts,
+the induced-map bootstrap -- can be aimed at a one-sentence statement
+with no corpus vocabulary; any partial rung (O(X^epsilon), or O(log^K
+X)) transports back through the occupancy dictionary (L327/L343/L547,
+tier 1) as a named stratum kill in the band.
+
+## Lens
+
+Sign-site: inherited from the ceiling route -- rho-positivity orients
+the returns and the dichotomy's helds spend L683 (tier 2) and L147(c)
+(tier 1); the counting statement itself is sign-blind, and its
+consumption lives entirely in the bridge (which is why the bridge is
+the obligation). Ghost: the ceiling equals the ghost's profile, so the
+statement is exactly ghost-critical -- any proof must consume block
+capacity over distinct integers (the input the ray lacks); a proof by
+axioms the ghost satisfies is impossible (L34, tier 1, read live).
+Twin: L683 has no twin counterpart (its scope note), and the
+conclusion is divergence-side; no cycle content.

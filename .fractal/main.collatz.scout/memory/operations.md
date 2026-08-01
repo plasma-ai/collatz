@@ -466,22 +466,16 @@ carries no model field — 6.3 precedent, disclosed each time.
   slow-writing one in one read. TaskStop on the workflow's task id
   cleanly killed the straggler without orphaning the landed results.
 
-## 24.12 STANDING CONSTRAINT: candidate-proof custody freeze (binds every future PREPARE/PLAN/EXPERIMENT until lifted)
+## 24.12 custody freeze on 04_fibonacci_mahler_ray — LIFTED (record only)
 
-- **CUSTODY FREEZE (root order 2481662D, answering the EXPERIMENT p8
-  D415F976)**: `tmp/experiment/04_fibonacci_mahler_ray/` — specifically
-  `depth/CANDIDATE_PROOF.md` + `depth/output.json`, but treat the whole
-  tree as frozen — must NOT be edited, moved, or purged until the sealed
-  fresh-context audit steward's verdict returns. The root's steward is
-  PINNED to those paths. Every future EXPERIMENT dispatch brief carves
-  this tree out of its purge allowlist EXPLICITLY (in the prompt's
-  opening lines, per the 24.9 rule); any future SURVEY/PREPARE staging
-  copies AROUND it, never through it. Sharpenings land as NEW files
-  beside the frozen ones. Precedent: the 24.1 Garcia–Tal freeze
-  (E95D85B4) and its 24.5 purge defect — do not repeat that defect.
-- Lift condition: the steward's verdict lands in a merge or radio; then
-  the artifacts stage into the corpus filing the root routes (24.6
-  tschakaloff precedent) and the freeze note drops from this page.
+- Freeze 2481662D (24.12) held through the sealed audit: steward
+  verify_ratio_corridor returned refutation-failed (24.14 mark on the
+  ratio_corridor_tif_kill row), root lifted custody at 24.15 (radio
+  230ED899 "custody unfrozen"). The 24.14 purge incident was recovered
+  byte-exact (4BE1413E). The tree is no longer in scratch. As of 129.3
+  NO live custody carve-outs exist in tmp/experiment/ — future
+  EXPERIMENT purge allowlists start clean unless a new freeze lands
+  (the per-directory-allowlist + opening-lines rules stay in force).
 
 ## 24.12 REVIEW operational findings
 
@@ -697,3 +691,37 @@ rung off the grade at filing time. Also: wiki CLI must run from the
 worktree root (a cwd inside math/ errors with "Path is inside the wiki");
 and new-entry cross-links need the /_index suffix on folder targets or
 lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).
+
+## 129.3 operational record (filing-first consolidation)
+
+- **Archive custody**: tmp/survey/ (129.2 weave, byte-verified against
+  the REVIEW receipts) copied to tmp/archive/survey_129_2/ and
+  tmp/experiment/SUMMARY.md to tmp/archive/experiment_129_2/, both
+  `diff -r` clean; originals left in place. Next fan-out's scratch
+  reset may now proceed without filing risk.
+- **No-launch SURVEY worked as designed**: verification + archive only,
+  ~$3 seat; the LEADS.md angle manifest needed no amendment.
+- **EXPERIMENT (detached) ran the full docket** (P-HIT, P-STU, N1(ii))
+  within its $20 cap: pre-registered formulations, preserved failure
+  receipts (two auxiliary-bound failures + one falsified preliminary
+  constant on P-STU — corrected and rerun from scratch), byte-identical
+  final reruns (verification.log). The seat's operational quality was
+  high; the docket-first shape (plan overrides survey-wide probe
+  ordering) is worth repeating.
+- **B3 evidence durability**: the two load-bearing P-STU scripts were
+  copied into sturmian_corridor_annex/evidence/ and RERUN from the
+  corpus home (both exit 0) — grading rule honored: numbers only booked
+  from artifacts read/re-run this seat.
+- **REVIEW seat protection worked**: seat opened with ample allowance;
+  the whole wave (6 filings + 2 sharpenings + probe grading + gates)
+  landed in one seat at roughly the planned $25 line.
+- **Pin-evidence surface gap (COMMIT finding)**: `fractal node activity`
+  rows carry no model column for the detached EXPERIMENT seat, so the
+  gpt-5.6-sol pin cannot be read off the row directly. 129.3's pin
+  check rested on (a) the row profile matching the pinned line's
+  historical shape (1869.7s/$8.76 vs 24.19's 1902s/$8.10) and (b) the
+  decisive artifacts being deterministic exact arithmetic re-run
+  independently at REVIEW (B3 scripts, exit 0 from the corpus home) —
+  model-independent evidence. Surface gap worth surfacing to the
+  operator at the next retune; not a regrade trigger absent contrary
+  evidence.
