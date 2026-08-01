@@ -124,3 +124,26 @@ and realized visits, not about the visits of any divergent orbit; the
 local completion-reading relation is not L568's residual-orbit reading, as
 [[g2_divergence/L568_coset_minimum_reduction/leads/orbit_selection_functional/_index|orbit_selection_functional]]
 records with an exact terminating witness.
+
+## Adversarial standing and dependency classification
+
+**Standing.**  This card (whole) has survived one independent blind
+refutation cycle: an isolated fresh-context steward, charged to refute,
+recomputed every count, filter, split, and witness on its own
+exact-arithmetic engine — the 100/92/83 two-quantifier split, the nine-head
+delta, the 296 joint rows, and both terminating witnesses walked
+end-to-end — and the refutation failed on every component.  The steward's
+harness is preserved runnable at `evidence/verify/` (four exit-bound legs,
+covering this card and clauses 1–4 of
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]).
+These are component verdicts under the charter, not tier assertions: the
+card stays **tier 0** — one survived independent steward cycle is recorded
+standing, and a tier move belongs only to the promotion machinery.
+
+**Dependency classification (the steward's part-(e) finding, ruled at the
+commissioning pen).**  The components consume the L568 coset dictionary and
+reading-coordinate semantics at their live tier-0 standing.  The
+classification of record: this conditionality rides in-statement on the
+leads — the components' claims cite the dictionary at its filed standing
+and no sentence asserts above it — so the verdicts stand as component
+verdicts with the dependency noted here, and no card surgery is owed.

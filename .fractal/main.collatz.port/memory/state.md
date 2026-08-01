@@ -1,14 +1,14 @@
 ---
 name: state
 desc: |
-  Position of the keyhole mission: WIND-DOWN 2E4E09B6 BINDING; root
-  DRAINED at 138.4 (estate map = helm/chart.md); the lane is relaunched
-  (156.x) to complete its OWN closeout, owed since 137.4 failed on
-  ATTACK (scout relay owed, grading backlog at REVIEW, estate entry,
-  DRAINED radio). Math position: orbit-global gate SIEVED (clauses
-  6-8), supply cap PROVED, L693/L694 MINTED (L695 carried), supply
-  docket refutation-failed at the steward, hunter's three L315
-  families aboard for grading.
+  Keyhole mission position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED
+  at 138.4. 156.1 delivered the owed lane closeout except the scout
+  intake: relay sent, grading backlog CLEARED (three L315 families
+  HELD as one truth cell; supply docket accept-at-standing, the
+  (e)-classification ruled), anchor_horn_split MINTED (per-shell split
+  K_C<=>L526, K_A^{H1}<=>L527, K_A^{H2}<=>L528, tier 0), verify legs
+  adopted green. Scout RETIRED (f3e2ad05); 156.2 merges it, grades
+  L647 filings, fires DRAINED, finishes.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
@@ -19,6 +19,55 @@ updated: 2026-08-01T06:28:51Z
 
 ## Position
 
+- **156.1 LANE CLOSEOUT DELIVERED (audit SURVIVED; the estate entry
+  156.2 runs from).** (1) **Grading backlog CLEARED.** The hunter's
+  three L315 sufficiency families graded HELD at tier-0
+  candidate-proof standing after the full chain (codex ATTACK →
+  opus CONVERGE → fable RESOLVE → own fresh-implementation audit,
+  `tmp/review156.1/audit_check.py` 160 comparisons 0 mismatches):
+  grading records + adopted `evidence/verify/fresh_params.py` legs on
+  all three cards (run green in place). Facts of record on the cards:
+  K_C = K_0 verbatim (shared cycle clause) and the three families are
+  ONE truth cell in three coordinates; K_cmd's implication engine is
+  published (Terras 1976 — the coordinate is the delta); L25 citation
+  repair applied (converse imports L25 + L315, tier 2); K_A stands
+  tier-1-dependent (L325 + L647 MASTER named). verify_supply's docket
+  graded accept-at-standing on both L568-ladder cards (steward harness
+  adopted at `mandatory_visit_supply_obstruction/evidence/verify/`,
+  re-run green at adoption with one mechanical self-containment repair
+  in d4); the (e)-classification RULED: conditionality rides
+  in-statement, no card surgery owed. Promotion candidate #0 now
+  carries its first survived independent steward cycle (tier stays 0;
+  tier-1-shape warrant pending the promotion machinery the drain
+  defers). (2) **NEW: `anchor_horn_split` lead minted on L315's ladder
+  (tier 0, candidate proof, evidence fail-closed green in place):**
+  block profile = checkpoint-depth sequence (d_{j+1} = v2(x_{r_j}+1));
+  D3/IsPd explicit in block coordinates (kernel-shaped NOW, no WAIT);
+  H2_V = present-domination with depth capped (gap explained, no V
+  repairs it); per-shell split K_C ⟺ L526, K_A^{H1} ⟺ L527, K_A^{H2} ⟺
+  L528 — the Phase-2 milestone SHAPE (all three shells rendered in the
+  anchor coordinate, no tape bridge, no WAIT) at tier-1-dependent
+  candidate standing. My audit REFUTED the draft's "H2_V class = H2
+  horn" containment (eligible H2_V-cofinal H1-class counterexample
+  word, machine-checked) — repaired at filing; Thm 5 unaffected.
+  (3) **Base-K reverse assembly filed** (integrality card §13):
+  K ⟺ CollatzConjectureC displayed at candidate standing.
+  (4) **Scout RETIRED** on its branch (`node finish`, commit f3e2ad05,
+  ~$105 tranche unspent; ACK 828F3CEE + estate C765F77B): 156.2
+  PREPARE merges the branch, REVIEW grades its four L647 filings
+  (serve-to-owner expected — L647 is g2's surface) AND checks the
+  bridge_nu_integrality ↔ Lemma G convergence (two independent lines
+  landed on the same Φ-bounded ⟺ ν-integrality bridge: corroboration
+  or a defect one of them owns). Then the DRAINED radio and the finish
+  gate (completion requirement 2 becomes satisfiable exactly there).
+  (5) **Calibration:** the node battery is NOT read-only — it rewrites
+  three tracked generated outputs + one untracked (137.3 record wrong;
+  restore choreography preserved in `tmp/attack/`); run it by ABSOLUTE
+  path. The activity ledger records no model for this node's steps
+  (attribution absence, operator's ledger). Open cells untouched by
+  design: K_cmd/K_A/K_C(=K_0)/K_1 truth (one cell), KH1/KH2/sharp
+  15/37, p=26 weights 7–16, Thm 5 kernel routing (blocked on
+  L325/L647-MASTER internalization), the L601/L684–L689 WAIT.
 - **ORBIT-GLOBAL GATE SIEVED; SUPPLY CAP PROVED; L693/L694 MINTED
   (137.3, audit SURVIVED — own fourth-implementation refutation attempt
   at fresh parameters failed on every prong, 75/75, incl. 28 fresh

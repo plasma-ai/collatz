@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-08-01T02:16:32Z
+updated: 2026-08-01T09:32:13Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -25,6 +25,20 @@ cover the L527 horn and is recorded as a failed certificate, not used.
 Section 10 records the converse: K_anchor is equivalent to the conjecture,
 so no strict weakening of either clause retains sufficiency, and each
 clause's truth cell is its original problem.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/anchor_horn_split/_index|anchor_horn_split/]]: The anchor block profile IS the checkpoint-depth sequence
+(d_{j+1} = v_2(x_{r_j}+1)), so D3, pdVal, IsPd and every checkpoint
+depth are functions of the block word alone, with an explicit
+block-coordinate D3 formula.  Consequences: the anchor card's retired
+H2_V clause is exactly the one-step present-domination inequality with
+the varying depth capped by a uniform V (its coverage gap is thereby
+explained: the gap word (j,1) is H1-shaped, and no V repairs it —
+though the cofinal H2_V word class is NOT contained in the H2/L528
+horn, by an explicit eligible counterexample word); and K_A splits per
+shell: K_C <=> L526, K_A^{H1} <=> L527, K_A^{H2} <=> L528, each at the
+parent card's candidate standing, giving a shell-by-shell orbit-free
+rendering in the anchor coordinate without the tape bridge.  Tier-0
+author-recorded; candidate proofs awaiting adversarial audit.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/_index|bare_spine_composition/]]: Tier-0 lead: the bare-spine composition.  On any cofinal admissible (LC)
 spine the residue readings alone, with the fixed public rung data,

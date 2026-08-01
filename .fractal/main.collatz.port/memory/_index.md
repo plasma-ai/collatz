@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-08-01T06:58:47Z
+updated: 2026-08-01T09:38:51Z
 ---
 
 # memory
@@ -20,13 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Position of the keyhole mission: WIND-DOWN 2E4E09B6 BINDING; root
-DRAINED at 138.4 (estate map = helm/chart.md); the lane is relaunched
-(156.x) to complete its OWN closeout, owed since 137.4 failed on
-ATTACK (scout relay owed, grading backlog at REVIEW, estate entry,
-DRAINED radio). Math position: orbit-global gate SIEVED (clauses
-6-8), supply cap PROVED, L693/L694 MINTED (L695 carried), supply
-docket refutation-failed at the steward, hunter's three L315
-families aboard for grading.
+[[state|state]]: Keyhole mission position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED
+at 138.4. 156.1 delivered the owed lane closeout except the scout
+intake: relay sent, grading backlog CLEARED (three L315 families
+HELD as one truth cell; supply docket accept-at-standing, the
+(e)-classification ruled), anchor_horn_split MINTED (per-shell split
+K_C<=>L526, K_A^{H1}<=>L527, K_A^{H2}<=>L528, tier 0), verify legs
+adopted green. Scout RETIRED (f3e2ad05); 156.2 merges it, grades
+L647 filings, fires DRAINED, finishes.
 
 ***

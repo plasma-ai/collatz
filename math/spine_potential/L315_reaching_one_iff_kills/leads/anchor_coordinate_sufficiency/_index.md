@@ -552,3 +552,49 @@ battery's single truncated-constant control at \((p,k)=(1054,665)\). Ten
 planted mutations for these mechanisms die fail-closed alongside the base
 battery's thirteen. Nothing here proves \(K_A\), \(K_C\), or any
 infinite-word statement.
+
+## 11. Adversarial standing and grading record
+
+**Standing.**  This card's chain has survived one hostile fresh-parameter
+grading cycle at the commissioning pen: an independent implementation of the
+displayed definitions (imports no filed evidence code) attacked the forced
+package (F2/F4), the B1 non-wrap pinch, the reverse-realizer split at fresh
+block words, the increment identity (10.4), and the period-14 \(K_C\)
+census — and refuted nothing.  The leg is preserved runnable at
+`evidence/verify/fresh_params.py`.  Author-side scrutiny under the tier
+law — one grading cycle, not an independent steward cycle — and the card
+stays **tier 0**.
+
+**Grading facts of record.**
+
+1. **The equivalence stands at tier-1-dependent candidate standing, never
+   above it:** L325 and L647's MASTER (both tier 1) are load-bearing
+   through Lemmas F and B1.  Kernel routing therefore internalizes L325's
+   inverse-scale identity and L647's MASTER ingredients before kernel use;
+   their needed pieces have short displayed derivations.
+2. **Lemma G is the load-bearing composition worth naming:** the split
+   \(\Phi_j=\nu_j+\Gamma_j\) (\(\nu_j\in\mathbb Z_{\ge1}\), \(\Gamma_j\)
+   positive, bounded, increasing) puts the entire content of the
+   archimedean divergence statement into an integer ladder, discharging an
+   analytic hypothesis by integrality/pigeonhole with no equidistribution
+   and no anchored engine.  Its mechanism is L647's mechanism (a)
+   (tier 1); the novelty is the pairing with the \(H2_V\)-free forced
+   package — a composition, filed as one.
+3. **The \(H2_V\)-only route is a failed approach with an explained gap:**
+   [[spine_potential/L315_reaching_one_iff_kills/leads/anchor_horn_split/_index|anchor_horn_split]]
+   identifies the block profile with the checkpoint-depth sequence, reads
+   \(H2_V\) as the one-step present-domination inequality with the depth
+   capped by \(V\), shows the \((j,1)\) gap word is H1-class (so no \(V\)
+   repairs the coverage), and splits \(K_A\) per shell
+   (\(K_A^{H1}\Longleftrightarrow L527\),
+   \(K_A^{H2}\Longleftrightarrow L528\)) at this card's candidate
+   standing.  The cofinal \(H2_V\) word class is NOT contained in the
+   H2/L528 horn (explicit counterexample word on that lead) — the clause's
+   name records L647's usage, not a horn containment.
+4. **\(K_C\) and the integrality card's \(K_0\) are one condition under
+   two names** (the definitions of \(c_w\), \(\Delta\), and triviality
+   coincide character-for-character;
+   [[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/_index|integrality card]] §2).
+   The three sufficiency families on this ladder are one truth cell in
+   three coordinates with a shared cycle clause, not three independent
+   routes.

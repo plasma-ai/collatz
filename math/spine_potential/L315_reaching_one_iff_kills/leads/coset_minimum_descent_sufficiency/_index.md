@@ -549,8 +549,11 @@ nonzero.  Stdlib only, exact integers.
 
 If the Collatz conjecture is true, then \(K_{\rm cmd}\) holds.
 
-*Candidate proof.*  Fix \(z\ge3\), and follow its finite word until the endpoint
-is \(1\).  Append one or more copies of the two-letter word \(10\), which is the
+*Candidate proof.*  Fix \(z\ge3\).  The hypothesis is the charter form
+\(\mathrm{CollatzConjectureC}\); L25 (proved, tier 2) transfers C-reaching-one
+to T-reaching-one, so \(z\)'s shortcut orbit reaches \(1\).  Follow its finite
+word until the endpoint is \(1\).  Append one or more copies of the two-letter
+word \(10\), which is the
 schedule \(1\mapsto2\mapsto1\), until the resulting length \(N\) satisfies
 \(N\ge5\) and \(2^N>z\).  The endpoint is still \(1\), so (8) gives
 
@@ -578,6 +581,9 @@ Combining Lemmas S and C,
  K_{\rm cmd}\quad\Longleftrightarrow\quad\text{the Collatz conjecture}.
  \tag{14}
 \]
+
+The converse's load-bearing imported theorems are L25 and L315, both at
+tier 2.
 
 This closes the strict weakening loop at the level of logical strength.  If a
 successor \(K'\) satisfied both \(K_{\rm cmd}\Rightarrow K'\) and
@@ -699,3 +705,44 @@ minimal in its coset) are exhibited and confirmed exactly, the smallest being
 \(z=7\) at \(N=7\) with \(D=47\), \(y=5\), \(m=5\).  That census is finite
 evidence about which rungs *can* carry the clause; it is not evidence for
 \(K_{\rm cmd}\).
+
+## 13. Adversarial standing and grading record
+
+**Standing.**  This card's chain has survived one hostile fresh-parameter
+grading cycle at the commissioning pen: an independent implementation of the
+displayed definitions (imports no filed evidence code) attacked the
+section-10 equivalence in both directions, the two-rung decoder at height
+17, the normal form at \((13,8,1631)\), Lemma M at fresh odd conductors,
+Lemma C at fresh seeds, the \(z=3\) \(K_B\) obstruction, and the congruence
+ghost — and refuted nothing.  The leg is preserved runnable at
+`evidence/verify/fresh_params.py`.  This is author-side scrutiny under the
+tier law — one grading cycle, not an independent steward cycle — and the
+card stays **tier 0**.
+
+**Grading facts of record.**
+
+1. **The implication engine of (14) is published.**  §8 already cites
+   Terras (1976), and Corollary B shows \(K_{\rm desc}\), the classical
+   finite-stopping-time criterion, and the conjecture are all equivalent.
+   (14) is therefore the classical stopping-time reduction rendered in a
+   new orbit-free coordinate: the two-rung keyhole decoding and the
+   conductor-coset form of the descent target are the delta, the
+   equivalence mechanism is not.  A reading of (14) as a new route to
+   Collatz-equivalence overstates it.
+2. **The converse's imports are L25 and L315, both tier 2** (named in §10).
+3. **\(K_B\) is dead universally, at a single seed:** by Lemma M coset
+   minima are odd, and at \(z=3\) no odd integer lies strictly between
+   \(1\) and \(3\).  The walling brick is Lemma M — an in-tree candidate
+   proof at tier 0, so this is prose judgment resting on a tier-0 lemma,
+   not a theorem-cited wall.
+4. **Kernel routing:** the full (14) iff is routable now with L25 named;
+   the two-rung decoder, Lemma M, and the normal form (Lemma NF) are
+   self-contained finite arithmetic, routable now.  No WAIT-blocked row is
+   consumed.
+5. **One truth cell:** \(K_{\rm cmd}\), \(K_A\wedge K_C\)
+   ([[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/_index|anchor card]]),
+   and the base \(K\)
+   ([[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/_index|integrality card]])
+   are each equivalent to \(\mathrm{CollatzConjectureC}\) at candidate
+   standing, hence pairwise equivalent: the three families are one truth
+   cell in three coordinates, not three independent routes.

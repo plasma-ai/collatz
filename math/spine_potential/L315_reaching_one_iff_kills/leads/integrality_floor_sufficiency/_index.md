@@ -1004,3 +1004,70 @@ python main.py /tmp/integrality-floor-check
 
 Exit zero means every standard check and every mutation-death requirement
 passed in that run.
+
+## 13. Base-K reverse assembly
+
+**Status: candidate proof awaiting adversarial audit; tier 0.**  The base
+clauses are equivalence-grade, and the reverse assembly is displayed here
+explicitly:
+
+\[
+ K \quad\Longleftrightarrow\quad \mathrm{CollatzConjectureC}.
+\]
+
+*Candidate proof.*  The forward direction is this card's filed
+\(K\Rightarrow\) Collatz chain (via L315, proved, tier 2).  For the
+reverse, suppose no positive orbit diverges and \(K_1\) failed: the failing
+word \(w\) has DIV* (9) and \(\nu(w)\) a nonnegative integer with finite
+binary support.  \(\nu(w)=0\) is impossible — Lemma 1's converse would
+force the all-zero word, whose scale \(P_N(1+S_N)=2^{-N}\to0\) is not
+DIV*.  Thus \(\nu(w)\ge1\); Lemma 1's converse makes it realize all of
+\(w\), and the left inequality of Lemma 2 sends its orbit to infinity — a
+divergent positive orbit, contradiction.  Hence no-divergence implies
+\(K_1\).  Similarly, failure of \(K_0\) gives the positive fixed point
+\(c_w/\Delta\) of a nontrivial periodic word by L260(T1), a positive
+periodic point outside \(\{1,2\}\); so the cycle kill implies \(K_0\).
+With L315, \(K\Longleftrightarrow\mathrm{CollatzConjectureC}\) at
+candidate-proof standing. \(\square\)
+
+This is an iff-component; \(K^s\Rightarrow K\) remains a strictly stronger
+*proposed* premise whose truth is open.
+
+## 14. Adversarial standing and grading record
+
+**Standing.**  This card's chain has survived one hostile fresh-parameter
+grading cycle at the commissioning pen: an independent implementation of
+the displayed definitions (imports no filed evidence code) attacked the
+rotation identity at fresh periods (25, 29, 31), the full period-25
+necklace census (the first unfiled period — 1,188,151 eligible words, 0
+KH1 violations, 0 sharp-floor violations, 0 divisible carries, with the
+census scope certified against Burnside's count and the fixed-weight
+necklace formula), repetition scaling with the exact \(15/37\) attainment
+at \((001101)^{37}\) and \((001101)^{41}\), and the KH1-to-\(K_0\) seam —
+and refuted nothing.  The leg is preserved runnable at
+`evidence/verify/fresh_params.py`.  Author-side scrutiny under the tier
+law — one grading cycle, not an independent steward cycle — and the card
+stays **tier 0**.
+
+**Grading facts of record.**
+
+1. **Cell grades:** \(K_0\Longleftrightarrow\) L526's cycle kill
+   (iff-component, via L260 T1–T2 at tier 2, kernel-shaped now);
+   \(K_1\Longleftrightarrow\) no divergent positive \(T\)-orbit
+   (iff-component — forward filed, reverse in §13, self-contained route
+   kernel-shaped now; identifying it with the existing L601 tape
+   declaration stays WAIT-blocked but is unnecessary);
+   \(K\Longleftrightarrow\) Collatz (full base iff, §13);
+   \(K^s\Rightarrow K\Rightarrow\) Collatz (sufficient implication, not an
+   iff — KH1/KH2 are the open content).
+2. **Universal floor constants \(c>15/37\) are dead:** \((001101)^m\)
+   attains exactly \(15/37\) for every \(m\) (Lemma R plus the exact base
+   computation, both tier-0 in-tree; prose judgment, not a theorem-cited
+   wall).  The universal sharp floor \(c=15/37\) (\(37\,\mathrm{spr}\ge
+   15\Delta\)) is an open truth cell no finite census can close.
+3. **\(K_0\) and the anchor card's \(K_C\) are one condition under two
+   names**
+   ([[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/_index|anchor card]] §2):
+   the three sufficiency families on this ladder are one truth cell in
+   three coordinates with a shared cycle clause, not three independent
+   routes.

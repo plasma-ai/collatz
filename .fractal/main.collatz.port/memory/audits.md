@@ -687,3 +687,62 @@ updated: 2026-07-30T21:16:45Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 156.1
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-08-01T09:16:57Z (`date -u`).
+- **Iteration:** 156.1.
+- **Central claim:** the three tier-0 L315 sufficiency families each hold as
+  author-recorded candidate-proof EQUIVALENCES to CollatzConjectureC —
+  K_cmd (coset_minimum_descent), K_A ∧ K_C (anchor_coordinate), K^s/K
+  (integrality_floor, with ATTACK's new base-K reverse assembly) — one truth
+  cell in three coordinates (K_C = K_0 verbatim; CONVERGE §A), each at the
+  standing of its weakest cited row (L325/L647-MASTER tier 1 for K_A) — and
+  the per-shell split of K_A (CONVERGE §B: Props 1–3, Cor 4, Thm 5:
+  K_C ⟺ L526, K_A^{H1} ⟺ L527, K_A^{H2} ⟺ L528 at candidate standing,
+  block profile = checkpoint-depth sequence) holds at the same standing.
+- **Verdict: SURVIVED** — not refuted by this pass, with ONE staged-text
+  sentence REFUTED and repaired at filing. Own-code refutation attempt
+  (`tmp/review156.1/audit_check.py` + `audit_check.log`, an independent
+  implementation written from the staged draft's stated rules and the kernel
+  definitions, importing nothing from the chain's code): (1) Prop 1 at 8
+  FRESH seeds (55, 97, 871, 6171, 77031, 837799, 1048575, 123456789 — none
+  used by any chain driver), 112 comparisons, 0 mismatches; (2) Prop 2 — D3
+  and IsPd from the kernel definition (own truncation proof) vs the block
+  formula, 48 anchor comparisons, 0 mismatches, both truth values present
+  (39 True / 9 False); (3) Prop 3's algebra and the (j,1) failure indices
+  (j = 1, 5, 39, 167 at V = 0, 3, 23, 100) exact; (4) Thm 5's both
+  directions walked at their stated labels (horn membership word-intrinsic
+  via Prop 2, horns exact negations per the kernel statements, restriction
+  of Lemmas F/B1/G legitimate as tail properties). **The break found:** the
+  staged draft's Prop-3 "consequence 1" ("the cofinal H2_V class is a
+  bounded-depth class — the H2/L528 horn") is FALSE as a class containment —
+  counterexample constructed and machine-checked this seat: the word
+  g_j = 1, d_j = 1 (j odd), d_j = 4^{j/2} (j even) is eligible (exact
+  rational-exponent bound), satisfies H2_V cofinally at V = 1, and is
+  H1-class (no pd position exists; witness margins grow without bound).
+  NOT load-bearing: Thm 5 and Prop 3's identification never use it; the
+  sentence is repaired at filing (REVIEW's pen), not inherited. Chain
+  records consistent: ATTACK (codex seat; activity ledger records no model
+  — absence noted by CONVERGE) posed three families honestly with the L25
+  citation gap displayed; CONVERGE (claude-opus-5, matches pin) held A/B/C,
+  confirmed the L25 gap, recorded the Terras-1976 published-frontier fact on
+  K_cmd's engine, minted §B; RESOLVE (claude-fable-5, matches pin)
+  reproduced everything byte-identically, planted 9 fail-closed mutations
+  (all caught), and found the staged §B evidence driver FAIL-OPEN with a
+  verified fail-closed repair staged. SURVIVED is hygiene, not a tier:
+  everything files tier-0 author-recorded.
+- **Addendum — fingerprint (computed after ALL writes: corpus filings, the
+  anchor_horn_split mint, verify-leg adoptions, memory fold, plan
+  post-mortem):** `c3ec43e61085171b9148981d3a9b873bfb6cf3f0` — exact command
+  as run, from the worktree root, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

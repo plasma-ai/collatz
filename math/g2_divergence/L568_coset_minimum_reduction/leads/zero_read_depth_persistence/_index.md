@@ -360,3 +360,25 @@ computation — for `q = 3072` this seed is `3 · 2^{A_top}`, reaching 1 in
 size bound) is elementary; no novelty is claimed for the technique — what is
 recorded is the exact threshold it produces and the spine table that threshold
 induces.
+
+## Adversarial standing and dependency classification
+
+**Standing.**  Clauses 1–4 of this card have survived one independent blind
+refutation cycle: an isolated fresh-context steward, charged to refute,
+recomputed the lowest-endpoint pinch and its sharpness (including the
+\((233,147)\) re-witness), the 1968-head tape family, and the depth rows on
+its own exact-arithmetic engine, and the refutation failed on every
+component.  The steward's harness is preserved runnable at the sibling
+card's
+[[g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/verify/_index|evidence/verify/]]
+leg (one coupled four-leg harness covers both cards).  Clauses 2a/2b, the
+measured-converse paragraph, and the clause-4 closing cross-link were
+outside that docket and carry no such standing.  These are component
+verdicts under the charter, not tier assertions: the card stays **tier 0**.
+
+**Dependency classification (the steward's part-(e) finding, ruled at the
+commissioning pen).**  The components consume the L568 coset dictionary and
+reading-coordinate semantics at their live tier-0 standing; the
+conditionality rides in-statement on the leads (no sentence asserts above
+the dictionary's filed standing), so the verdicts stand as component
+verdicts with the dependency noted here, and no card surgery is owed.

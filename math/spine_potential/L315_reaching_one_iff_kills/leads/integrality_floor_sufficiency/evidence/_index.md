@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-07-31T22:00:10Z
+updated: 2026-08-01T09:32:13Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence
@@ -17,6 +17,16 @@ updated: 2026-07-31T22:00:10Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/main.py|main.py]]: ...
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/mutation_audit.py|mutation_audit.py]]: ...
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/verify/_index|verify/]]: Fresh-parameter refutation leg from the commissioning chain's own
+detached hostile pass: an independent implementation of the card's
+displayed definitions (imports no filed evidence code) attacking the
+rotation identity at fresh periods, the full period-25 necklace
+census (the first unfiled period), repetition scaling, and the exact
+15/37 attainment, with four fail-closed mutation controls.
+Author-side under the tier law — one grading cycle at the
+commissioning pen, NOT an independent steward cycle; the card stays
+tier 0.  Exit 0 = all fresh-parameter checks pass.
 
 ***
 
