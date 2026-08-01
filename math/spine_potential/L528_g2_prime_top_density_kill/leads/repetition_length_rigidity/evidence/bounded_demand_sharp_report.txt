@@ -1,0 +1,19 @@
+BOUNDED-DEMAND SEARCH, SHARP SUPPLY (rho = lambda*O - E) — d in {2,3}
+
+A. controls (lambda < 3/5: over-supplied, so growth is a genuine kill)
+   periodic eps=0  : 8:+20.8, 16:+44.8, 32:+92.8, 64:+188.8, 96:+284.8, 128:+380.8, 192:+572.8, 256:+764.8
+   Thue-Morse      : 8:+7.2, 16:+10.2, 32:+20.2, 64:+40.2, 96:+80.2, 128:+80.2, 192:+160.2, 256:+160.2
+   TM complement   : 8:+5.2, 16:+10.2, 32:+20.2, 64:+40.2, 96:+80.2, 128:+80.2, 192:+160.2, 256:+160.2
+
+B. search for a code with excess under a cap (lambda > 7/12: under-supplied, so a find is conservative)
+   cap=  8 bits: REACHED 160 blocks  (nodes: 208)
+      code[:64] = 0001100010110010000110010100000010001001001010000000010000010000
+      profile:  8:+6.8, 16:+6.8, 32:+6.8, 64:+6.8, 96:+6.8, 128:+6.8
+   cap= 16 bits: REACHED 160 blocks  (nodes: 184)
+      code[:64] = 0000001000010001001001010000000100001000100010010000000000100000
+      profile:  8:+14.8, 16:+14.8, 32:+15.2, 64:+15.2, 96:+15.2, 128:+15.2
+   cap= 32 bits: REACHED 160 blocks  (nodes: 180)
+      code[:64] = 0000000000010000000000100000000010000000010000000100000010000010
+      profile:  8:+20.8, 16:+29.8, 32:+31.2, 64:+31.2, 96:+31.2, 128:+31.2
+
+SCOPE: exhaustive over repetitions ending at each parity position; finite prefixes only.

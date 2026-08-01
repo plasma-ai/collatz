@@ -22,7 +22,24 @@ Runs, in order, with real exit codes and required verdict lines:
                                  deciding facts from the statements
                                  alone;
   mutation_controls.py           five planted mutations, each of which
-                                 must move measured content and die.
+                                 must move measured content and die;
+  upcrossing_gate.py             the gate-sieve battery (clauses 6-7):
+                                 Theorem U dictionary/count, the ZU
+                                 witness grid, the (84,53) four-cell
+                                 pins, the exhaustive (19,12) census;
+  independent_gate_verify.py     the sieve's shared-nothing replay;
+  gate_family_obstructions.py    the collapse equivalences' exact
+                                 ray/counterledger certificates
+                                 (clause 6(c)-(d));
+  gate_mutation_controls.py      seven planted sieve mutations, each
+                                 measured to move content and die;
+  read_supply_density.py         the clause-8 closed form and the
+                                 (19,12) read-kind split (clause 8(d));
+  cap_bound.py                   the supply cap at all 67 near-critical
+                                 rungs with K <= 3000 (clause 8(b));
+  supply_cap_replay.py           independent third-pass replay of the
+                                 closed form (brute force, the clause-2
+                                 table at three rungs) and the cap.
 
 Exits 0 iff every driver exits 0 and prints its VERDICT: PASS line.
 Stdlib only; exact integers decide every verdict.  Outputs land under
@@ -37,21 +54,30 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 
 DRIVERS = [
-    "near_critical_rungs.py",
-    "lowest_endpoint_census.py",
-    "mandatory_visit_census.py",
-    "independent_boundary_verify.py",
-    "mutation_controls.py",
+    ("near_critical_rungs.py", "--out"),
+    ("lowest_endpoint_census.py", "--out"),
+    ("mandatory_visit_census.py", "--out"),
+    ("independent_boundary_verify.py", "--out"),
+    ("mutation_controls.py", "--out"),
+    ("upcrossing_gate.py", "--output-dir"),
+    ("independent_gate_verify.py", "--output-dir"),
+    ("gate_family_obstructions.py", "--output-dir"),
+    ("gate_mutation_controls.py", "--output-dir"),
+    ("read_supply_density.py", None),
+    ("cap_bound.py", None),
+    ("supply_cap_replay.py", None),
 ]
 
 
 def main():
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     failed = []
-    for name in DRIVERS:
-        out_dir = os.path.join(OUT, name.rsplit(".", 1)[0])
-        os.makedirs(out_dir, exist_ok=True)
-        cmd = [sys.executable, os.path.join(HERE, name), "--out", out_dir]
+    for name, flag in DRIVERS:
+        cmd = [sys.executable, os.path.join(HERE, name)]
+        if flag is not None:
+            out_dir = os.path.join(OUT, name.rsplit(".", 1)[0])
+            os.makedirs(out_dir, exist_ok=True)
+            cmd += [flag, out_dir]
         print(f"== running {name} ==", flush=True)
         proc = subprocess.run(cmd, env=env, text=True,
                               stdout=subprocess.PIPE,

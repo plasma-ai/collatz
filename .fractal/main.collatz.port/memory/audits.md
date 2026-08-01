@@ -604,3 +604,86 @@ updated: 2026-07-30T21:16:45Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 137.3
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-08-01T05:51:23Z (`date -u`).
+- **Iteration:** 137.3.
+- **Central claim:** the orbit-global gate sieve + supply-cap product
+  (staged `tmp/resolve/promote/`): (1) Theorem U — the dyadic
+  first-upcross IFF component (`2^A <= m < 3·2^{A-1}`, `m ≡ 2 (mod 3)`;
+  count `ceil(2^{A-1}/3)`) satisfies R1–R3 with terminating witnesses
+  `11·2^{A-3}`/`10·2^{A-3}`; (2) Theorem ZU — the component does NOT
+  force R4: the witness family is v=6 read-free at every endpoint
+  (h=A boundary included) for every odd conductor, the (84,53)
+  four-cell pins resolve both sheets both ways, the (19,12) census
+  gives all-endpoint read fraction 19/353; (3) Theorem G — the
+  FLOOR/cofinal/persistent globalizations are equivalent to
+  divergence/unboundedness/divergence, so R2 is circular for all three
+  (the one import, L683, read live at proved | 2, one-directional);
+  (4) the coherence ghost `3·2^{A-1}−1` is read-free for every odd
+  conductor (bare all-rung coherence walled by theorem); (5) N2 — the
+  two-block-collapse closed form for the lowest-endpoint read supply
+  N_v(A,D); (6) N3 — the uniform supply cap: density
+  < 2^{-13} + 2^{-7}/D + bitlen(M)/(2^{14}M), so near-criticality buys
+  no read mass; (7) R4-U stands as the surviving falsifiable
+  obligation with N5's quantified shape (adaptive hits into a
+  < 2^{-13}-density target at heights past ~10^6). All tier-0
+  author-recorded candidate proof / exact finite computation.
+- **Verdict: SURVIVED.** Own-code refutation attempt at FRESH
+  parameters (`tmp/review137.3/audit_check.py`, a FOURTH independent
+  implementation written from the corpus pages, not the chain's code)
+  failed on every prong — 75/75: (A) Theorem U's biconditional
+  brute-forced against the map itself at fresh A=15,16, count formula
+  exact; (B) ZU witness family read-free on the fresh grid A=46–52 ×
+  odd D ≤ 1501 including the h=A boundary endpoint; (C) ghost
+  read-free at fresh A=28; (D) N2 closed form == per-state brute force
+  at 262 fresh cells (A=21,23; 260 near-critical); (E) N_6(19,7153)=0
+  both ways — the (19,12) census provably contains ZERO
+  lowest-endpoint reads, confirming the mandatory census-scope repair
+  (R-1) and the read-kind split {lowest 0, interior 1587, top-A 655};
+  (F) my closed form reproduces the corpus (84,53) clause-2 table
+  exactly (947637980764525816356 / 315879326921508605452 / 0);
+  (G) the N3 cap holds at 28 FRESH near-critical rungs with
+  3000 < K ≤ 4200 (A up to 6641) — theorem bound AND the strict
+  2^{-13} form at every one, max density ratio 0.9053·2^{-13} at
+  (6324,3990) — extending the strict form's verified range beyond the
+  chain's 67 rungs; (H) D_233 bit length = 226, confirming staged
+  live-page repair R-4 ("227-bit" is wrong). Chain records consistent:
+  ATTACK (codex/gpt-5.6-sol deployment pin; runtime attribution gap
+  recorded) posed the sieve honestly with the R4 gap displayed;
+  CONVERGE (claude-opus-5, matches pin) held C1–C6, found the one
+  substantive prose defect (THEOREM.md §6's census-restriction
+  sentence — false; repair staged) and minted N1–N5; RESOLVE
+  (claude-fable-5, matches pin) triple-verified all of it
+  shared-nothing (104 checks), swept nine display-gate round-ups out
+  of the staged prose, and staged the filing package. SURVIVED is
+  hygiene, not a tier: everything files tier-0 author-recorded.
+- **Addendum (recorded at the 137.3 MANAGE seat after the REVIEW
+  session ended at the step boundary):** the full `scripts/test.sh`
+  battery pass (the 137.2 debt) was INTERRUPTED again at the session
+  teardown — every completed leg green (ledger, wiki ×3, reflint,
+  display-gate, evidence-leg sweep green through the L568/L583 legs at
+  kill time), no completion marker; partial log at
+  `tmp/review137.3/gate_battery.log` (2,000+ lines). Debt RE-BOOKED for
+  next iteration (second consecutive interruption at a step boundary —
+  next plan should run the battery EARLY in REVIEW, before the filing
+  pass, or in a prior detached seat). Battery left zero residue: the
+  working tree at fingerprint time is exactly the REVIEW filing
+  surface. Targeted gates all green at the REVIEW seat itself (ledger
+  --check, reflint, wiki update+lint math ×2 + memory, the 12-leg
+  evidence dispatcher, both card dispatchers, lint.sh).
+- **Fingerprint (computed after all claim-bearing writes; the MANAGE
+  seat writes only registry/memory, both excluded):**
+  `fd084490be40f6ab4ed5077f2d576fd41c70dc4f` — exact command as run,
+  from the worktree root, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

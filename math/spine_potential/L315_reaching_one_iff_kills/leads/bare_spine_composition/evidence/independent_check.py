@@ -32,7 +32,7 @@ def default_root() -> Path:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
     p.add_argument("--root", type=Path, default=None)
-    p.add_argument("--output-dir", type=Path, default=Path(__file__).with_name("independent_output"))
+    p.add_argument("--output-dir", type=Path, default=Path(__file__).with_name("output") / "independent")
     p.add_argument("--height", type=int, default=19)
     return p.parse_args()
 

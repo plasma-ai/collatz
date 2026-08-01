@@ -36,7 +36,7 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
     p.add_argument("--python", type=interpreter, required=True)
     p.add_argument("--root", type=Path, default=None)
-    p.add_argument("--output-dir", type=Path, default=Path(__file__).with_name("mutation_output"))
+    p.add_argument("--output-dir", type=Path, default=Path(__file__).with_name("output") / "mutations")
     return p.parse_args()
 
 
