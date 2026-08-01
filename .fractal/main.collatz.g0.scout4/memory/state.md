@@ -5,7 +5,7 @@ desc: |
   PREPARE reads the standing rules as its FIRST act every iteration;
   telemetry here is what the next PLAN prices from.
 created: 2026-08-01T01:50:00Z
-updated: 2026-08-01T02:10:00Z
+updated: 2026-08-01T06:35:00Z
 ---
 
 # state
@@ -27,10 +27,12 @@ updated: 2026-08-01T02:10:00Z
 4. Tier-0 language everywhere; tiers quoted only from `math/lemmas.md`
    read live. The scout's corpus pen: L526 claim-level `leads/` and
    `routes/` only — never doors, claim cards, statuses, or `helm/`.
-5. verify_pool10's ANCHOR verdict (universal-ladder lemma audit) gates
-   grading language on the carry_spectrum displacement layer: until it
-   lands on the parent feed, the lemma is tier 0 candidate-conditional
-   in every brief and grade.
+5. The universal-ladder lemma stands at tier 1 (pool10 lot 1 ANCHOR,
+   refutation-failed whole, root countersign C49EF5CD, merged bytes) —
+   an EVIDENCE-PAGE tier, not a ledger claim (no L-id): quote it as
+   "tier 1 lead evidence" read live from the evidence page, never as a
+   ledger row. The shape layer is decision-empty of record; the
+   displacement layer is the carry_spectrum route's whole live surface.
 
 ## Telemetry (what the next PLAN prices from)
 
@@ -66,14 +68,16 @@ updated: 2026-08-01T02:10:00Z
 
 ## Current working state
 
-- FILING DEBT + SCRATCH GUARD: the map candidate
-  universal_ruler_displacement_path (ledger row) has its full numbered
-  map text ONLY in tmp/survey/05_second_map_assembly.md section 3
-  Assembly I — do NOT reset tmp/survey/ before that filing is discharged
-  to the L526 ladder; corpus filings for this survey's rows were
-  deferred on budget exhaustion (EXPERIMENT stood down, REVIEW ran on
-  the tail) — not-probed rows are legally ledger-only, the map filing is
-  the one named debt.
+- FILING DEBT + SCRATCH GUARD (two debts, both due this iteration's
+  REVIEW): (1) the map candidate universal_ruler_displacement_path — its
+  upgrade trigger FIRED (ANCHOR landed, ladder tier 1): file on L526's
+  ladder in FULL map grammar; the full numbered map text lives ONLY in
+  tmp/survey/05_second_map_assembly.md section 3 Assembly I — do NOT
+  reset tmp/survey/ before this filing is discharged. (2)
+  survivor_qsd_diffusive_repose — worth-a-node ledger row with no corpus
+  entry behind it (second survey's filings deferred on budget
+  exhaustion); file under L526/leads/, re-aimed at the merged bar's live
+  consumers (r < r_2 fallback + clause-2 distribution pricing).
 
 - First survey (displacement layer + MCLD feeder + L645 port + N1
   novelty) is fully graded into `memory/leads.md`: 1 worth-a-node
@@ -92,13 +96,41 @@ updated: 2026-08-01T02:10:00Z
   plain moment.
 - Parent-state watch-items: L683 stands at tier 2 (kernel triple;
   divergence-side, decides nothing on L526 — quote tier 2 read live if
-  any lead ever touches FLOOR); r3_pushforward has two corner_window
-  leads on its unmerged branch (carry_spectrum_gap_instrument,
-  g_deviation_jump_filtration) — collision-check any FLP/displacement
-  filing against those slugs when they merge; verify_pool10's ANCHOR
-  verdict still pending (rule 5 stands).
-- Budget: ~$152.6 of the $300 tranche remaining (incl. $30 reserve →
-  ~$122.6 usable); last full iteration recorded $146.13 at width 7 with
-  a failed+rerun SURVEY. ONE more full iteration fits at width 5 only
-  (projected ~$115–120); after it the tranche is exhausted to reserve —
-  COMMIT radios the parent for re-arm/retirement (its MANAGE call).
+  any lead ever touches FLOOR); r3_pushforward's branch is STILL
+  unmerged and its corridor re-scope request is booked on the
+  corner_window index as a merge-intake debt (owner's pen) — collision
+  -check any FLP/displacement filing against
+  carry_spectrum_gap_instrument and g_deviation_jump_filtration when
+  they merge; a g2p-relayed return-coordinate constraint (R_p/p − c
+  pinned in (0, ~2.1/z_min]) is corridor-genre watch intel on the same
+  index, adopted by no G0 page. The padic_depth_wall's Thm 5(iii) least
+  pinning depth is 46 (repaired, endpoint pinning; SAFE Thm-4 constants
+  9.8155e19/28.70); the theta_phase_certificate's dual sign is
+  refuted-as-stated but its genre-closing grading STANDS (dead status
+  unaffected).
+- THE MERGED FRONTIER (survey against this, not the pre-merge chart):
+  the mcld_program door page fixes the bar. Above r_2 =
+  ceil((2A−K)/8) ≈ 5.578e19 the completion count is a 0/1 indicator;
+  the WHOLE surviving obligation is (a) the interval-avoidance count —
+  how many corner-window starts x have t_x(r) = 2^(A−n_r)x −
+  3^(k_r)x_(n_r) mod L'_r(x) inside [S_min, S_max] — where what is
+  missing is "any averaging input at all" (≈2^71.3 starts vs modulus
+  2^(5.5e20); O(poly(r)) band states clause load-bearing), and (b)
+  clause 2's emptiness demand E_r = emptyset for one band r in
+  [r_2, floor(K/3.5937)] (~1.44e18 bands, +2.59% headroom; certified
+  log2-276 sharpening widens the λ band to 3.7368) — the distribution
+  of log2 L'_r(x) + Σd_ν + Σs_ν·log2 3 against 2A−K; escape hatch
+  located at s̄ ≥ 3.6868 (vs generic 2) / d̄ ≥ 2.1566 (vs generic 2,
+  margin 7.8%). Below r_2 the statewise fallback binds (paired
+  zero-mode + signed bounds, never an unpaired moment). Spectral-gap
+  framings are inoperative at the corner (X); per-fibre bounds are
+  misidentified quantities (clause 1 no-go); x·Delta is the wrong
+  residue (t_x(r) is the phase). Phase measured equidistributed at
+  r ≤ 8 on two populations (P) — no visible arithmetic bias to hunt.
+- Budget: operator re-arm at continue — max_cost $150 (fresh count),
+  reserve $10, max_iter_cost $150; $148.12 remaining at this PREPARE's
+  check. ONE full width-5 iteration fits (~$105–120 measured); after it
+  the tranche is exhausted to reserve — COMMIT radios the parent for
+  re-arm/retirement (its MANAGE call). Effectively a one-iteration
+  re-arm: no fan-out wider than 5, EXPERIMENT trimmed, grading and the
+  two filings are non-negotiable line items.

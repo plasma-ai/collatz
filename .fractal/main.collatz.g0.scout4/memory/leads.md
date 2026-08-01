@@ -2,7 +2,7 @@
 name: leads
 desc: The graded-lead ledger — one row per lead this scout has issued; REVIEW grades into it, PREPARE reconciles it against merged state every iteration.
 created: 2026-07-31T23:57:12Z
-updated: 2026-07-31T23:57:12Z
+updated: 2026-08-01T06:35:00Z
 ---
 
 # leads
@@ -67,6 +67,15 @@ Filed corpus entries live under
 - filing note: filed under leads/ not routes/ — obstruction-instrument
   shape, not an end-to-end route (anatomy's ladder grammar wins over the
   mechanical worth-a-node->routes/ mapping; recorded as a deviation).
+- merge-mark: L620 repaired whole at pool10 lot 4 (merged bytes): the
+  certificate is now conditional (alpha_nu > 1 AND the threshold event
+  H_nu), sigma_1/sigma_2 are certified brackets not exact rationals,
+  sigma_3 one-sided with exact tail 5/2^51, and the universal
+  bounded-depth corner threshold was REFUTED (positive-mass depth-one
+  cylinder, alpha_1 in (1,2)). The floor row is UNAFFECTED: it
+  lower-bounds Pr[alpha_nu <= 1], which survives verbatim in the
+  repaired row, and the H_nu-failure channel only widens survivor mass.
+  Posed sub-problem stands, now against the repaired L620 text.
 - consumed:
 
 ### mcld_start_moment_stratification [folds 04-A + 04-F + 05-A + 05-B + 06-D; probed P1+P5]
@@ -98,7 +107,19 @@ Filed corpus entries live under
   density statements only, no exclusion claimed — safe by construction.
 - evidence: moment_probe.py / mixing_probe.py / dickman_audit.py all
   exit 0, exact integer decisions. Filed at leads/mcld_start_moment_stratification/.
-- consumed:
+- merge-mark: consumed-shaped by convergence — the parent's mcld_program
+  door page (merged) adjudicated the start-side moment clause
+  UNDER-QUANTIFIED as posed and replaced clause 2 with collapse
+  universality (E_r = emptyset at one band); the inverse-lcm moment is
+  demoted to a lawful derivation route, measured lossy up to 3.89e11x
+  against the criterion population on exact toys (the annealed/quenched
+  separation this row raised, executed at the owner's pen with its own
+  convergence engines). The quenched/stratified re-pose retains standing
+  only for (a) the r < r_2 statewise fallback (which bars unpaired
+  moments) and (b) derivation routes toward clause 2's distribution
+  question.
+- consumed: convergence-consumed at the mcld_program clause-2
+  adjudication (owner's pen; no direct citation of this row observed).
 
 ### consecutive_chain_conductor_recycling [07-CORE + 07-b; probed]
 - idea: the (x, x+1) carrier-pair transport of L645's pair law lands
@@ -239,6 +260,13 @@ Filed corpus entries live under
   large-modulus regime coverage.
 - lens: sign-site = the +1 through the realized target x·Delta.
   Ledger-only until probed.
+- merge-mark: TWO corrections from the merged mcld_program. (1) The
+  target x·Delta is the WRONG residue — the incidence phase is the tail
+  target t_x(r) = 2^(A−n_r)x − 3^(k_r)x_(n_r) mod L'_r(x) (witnessed in
+  the door's evidence); any instantiation re-poses at t_x(r). (2) Above
+  r_2 a per-fibre estimate is a misidentified quantity (bar clause 1
+  no-go); the one-sum framing survives only as an averaging input for
+  the interval-avoidance count or in the r < r_2 fallback.
 - consumed:
 
 ### deficit_class_peel_gap_production [02-A; not probed]
@@ -277,6 +305,12 @@ Filed corpus entries live under
   (from 06's Q1, quotable): "no published twist reads its modulus off
   the orbit point" — the prescribed-modulus wall.
 - lens: sign-site = realized modulus from x+1. Ledger-only until probed.
+- merge-mark: mcld_program X walls the spectral-gap framing at the
+  corner — at any occupied start the j != 0 part exceeds the main term
+  by L/M − 1 (>= 2^2.4e20 at r = K/2), so no estimate uniform in x can
+  hold; the operator's lawful surface is now the IMAGE structure of the
+  tail-target map (bar clause 1) or the r < r_2 fallback states, never
+  a fibre gap. Re-aim before any probe.
 - consumed:
 
 ### thin_block_recycling_caps [04-B; not probed]
@@ -301,6 +335,10 @@ Filed corpus entries live under
 - lens: sign-site = the actual signed completion target (the audit's
   point: an upper constant alone does not decide; the two-sided read at
   the target is the work). Ledger-only until probed.
+- merge-mark: mcld_program C narrows this row's domain — above r_2
+  there is NO multiplicity to bound (0/1 indicator); the smooth-moduli
+  multiplicity question retains content only for the r < r_2 statewise
+  fallback. Re-price at probe time against the merged bar.
 - consumed:
 
 ### adjacent_crossing_padic_lfl [03-3; not probed]
@@ -557,6 +595,19 @@ Filed corpus entries live under
   none (does not ride the universal ladder).
 - evidence: report 02 sections 7-8 read from disk this step (decisive
   numbers quoted above); probe script recorded in report appendix.
+- merge-mark: the merged mcld_program bar RE-SHAPES this row's landing:
+  above r_2 no inverse-lcm moment enters clause 2 at all (emptiness, not
+  smallness, is the demand), so the stratified start-side law is no
+  longer a bar clause. Live consumers now: (a) the r < r_2 statewise
+  fallback (paired zero-mode + signed bounds — the QSD state machinery
+  is a candidate O(poly(r)) partition), and (b) clause 2's distribution
+  question (log2 L'_r(x) + sum d + sum s·log2 3 vs 2A−K), which this
+  row's law PRICES but cannot alone close (tail bounds do not deliver
+  emptiness). Grade untouched (REVIEW's pen); PLAN must re-aim any
+  QSD-side survey question at the fallback/distribution consumers.
+- filing-debt-mark: worth-a-node row with NO corpus entry behind it
+  (second survey's filings deferred on budget exhaustion) — flagged in
+  the deltas brief; REVIEW files it this iteration.
 - consumed:
 
 ### finite_depth_flp_two_walk_assembly [01 Lead 1; refines flp_forbidden_carry_pattern — cites that row, which stays live]
@@ -579,6 +630,11 @@ Filed corpus entries live under
   the closer leg's algebra does not.
 - evidence: report 01 sections 4-5, 7 (receipt quoted; titles/structure
   verified from disk).
+- merge-mark: conditionality RESOLVED — the universal-ladder lemma is
+  tier 1 (pool10 lot 1 ANCHOR, refutation-failed whole, root countersign
+  C49EF5CD, merged bytes; not a ledger claim — evidence-page tier). The
+  ladder-universality rider is no longer candidate-conditional; the
+  anchored-forcing leg (P-1 probe) remains the sole open gap.
 - consumed:
 
 ### flp_support_leads_fold [01 Leads 2-5; not probed]
@@ -637,7 +693,11 @@ Filed corpus entries live under
   prove. Three blind agents moved the same point the same way —
   convergence signal recorded, not a verdict.
 - grade: worth a note (decision datum for the parent's door program).
-- consumed:
+- consumed: convergence-consumed — the merged mcld_program page landed
+  the re-pointing this row named (completion side collapsed to a 0/1
+  indicator above r_2; start-side moment de-claused; the surviving
+  obligation is the interval-avoidance count plus clause 2's
+  emptiness demand).
 
 ### smooth_support_leads_fold [03 Leads 3+4+6; not probed]
 - tL_stratified_monomial_floor (Mann-with-size + covering-radius
@@ -659,6 +719,12 @@ Filed corpus entries live under
 - lens: sign-site = conductor source (inherits the chain reduction row's);
   twin verified on the inhabited (7,11) cycle per the parent row.
 - evidence: report 04 sections 2.3, 4 (receipt + structure from disk).
+- merge-mark: the 1.5-1.9 bits/crossing margin this row priced against
+  was adjudicated an INSTRUMENT ARTIFACT (mcld_program I: support-mean
+  vs modulus-mean). The 0.326 bits/crossing figure keeps its
+  stratum-level meaning (prime-power layer of the lcm growth — feeds
+  clause 2's log2 L'_r distribution), but the "inside the door's
+  margin" landing claim is void; re-price at probe time.
 - consumed:
 
 ### padic_lfl_priced_out [04 Lead 3; REGRADES adjacent_crossing_padic_lfl and the LFL half of thin_block_recycling_caps — new entry citing both, per the additive rule]
@@ -708,6 +774,14 @@ Filed corpus entries live under
   tmp/survey reset before this filing is discharged.
 - lens: inherits the FLP assembly row's sign-site (the alphabet itself);
   the map's conductor links carry N(U). Conditionality: as stated.
+- merge-mark: THE UPGRADE TRIGGER FIRED — the ANCHOR verdict landed
+  (universal ladder tier 0→1, refutation-failed whole, merged bytes;
+  shape layer decision-empty of record). Per this row's own refine
+  clause the map filing is now DUE in full map grammar on L526's
+  ladder, with the ladder link held at tier 1 read live and the
+  anchored-forcing leg named as the open gap with owner (the P-1
+  probe). Filing debt flagged in the deltas brief; scratch guard on
+  tmp/survey/05_second_map_assembly.md holds until discharged.
 - consumed:
 
 ### map_assembly_negatives_fold [05 Leads 2-5; recorded so nobody re-walks them]
