@@ -2481,3 +2481,73 @@ and re-verified PASS at this seat, and quoted inline in the corpus
 filings — the tmp paths were provenance, never load-bearing citations.
 Canon-friction note for the operator: the detached EXPERIMENT scratch
 purge and tail redeployment interact destructively (orientation_events).
+
+## Reconciliation (130.3 PREPARE — the parent 134.1 toll-transfer landing + root 138.1 absorbed)
+
+Merge `a721056b` (PRE_MERGE `a081f5b2`): the parent's 134.1 iteration
+(the toll-transfer prosecution; audit SURVIVED) carrying the root's
+138.1 filing wave, 50 files. Tree clean, no conflicts, no children, no
+MERGE_HEAD. Order-of-acts honored (no `state.md` — the known 130.1
+canon friction; index + orientation log head substituted). Additive
+marks only; grading stays REVIEW's:
+
+- **L604/L605 MINTED on this front's ground (tier 0, candidate proofs,
+  evidence green)** — the toll-transfer seed-lift law (`H = r + k·2^A`;
+  lift dichotomy; mod-8 adjacent-gap obstruction) and the
+  toll-selected sub-critical family kill (`(4/3,1/4)`, `c ∈ {0,2}`,
+  `d_0 ≥ 24`: pd anchors, `Q_i → ∞` TENDING, DIV*, no nonnegative
+  realizer). Oriented state, never re-proposable. The load-bearing
+  movement: the demand-rate door's currency is now residue bits vs
+  deficit bits (N1(1)'s rent floor `H ≥ 1` upgraded to `H ≥ r`).
+- **The successor demand is the front's named spawn material**
+  (frontier 134.1): `ρ_i ≥ g_i + c·d_i` for any fixed `c > 0` at
+  infinitely many blocks of a named schedule — claim-sized,
+  instrument-identified as 2-adic digit-correlation for `3^{−d}` mod
+  powers of 2; plus the `d_i`-keyed sign-site question. Echoed as a
+  survey target in the 130.3 deltas brief.
+- **20.14 debt rows (4 carried): queue order stands**
+  (af_2adic_transposition, kregular_mahler_automatic,
+  naive_boundary_dimension_method, wf_recurrent_stream_citations;
+  SV 2007 + BV IJNT 2011 cheap R1-closure pulls behind). Additive
+  mark: the 134.1 escape-(ii) pricing wall ("the saturation demand is
+  2-adic digit-correlation or Lang-quality input, NEVER L328-shaped")
+  gives the digit/automatic-lane rows a NEW named consumer — the
+  successor demand; the next relaunch's briefs carry that consumption
+  thread and the wall as a fence.
+- **Cut row "fresh coset/anti-correlation" (opt-in: frontier
+  movement): condition assessed met-in-adjacent-form at this
+  PREPARE** — the demand-rate door's currency and instrument class
+  moved materially, but the clearance-rate board's full-pass note
+  records NO movement on the realized-orbit rate-law gap itself
+  (L605's words have no realizer — that is its conclusion). The cut is
+  not revived here; whether the movement licenses a re-pose is PLAN's
+  call, and the honest re-pose shape is the successor demand
+  (designed-schedule digit-correlation), never the original
+  history-conditional coset object. Recorded so a re-pose, if taken,
+  is a licensed re-entry and not a ledger failure.
+- **Other cuts stand** (records/extreme-value: the movement is not on
+  the D3 record lane; S3, znumber, one-variable Mahler: conditions
+  untouched by the wave).
+- **The 8 worth-a-node grades: STAGED BY NAME to the parent's 134.2
+  intake** (134.1 plan item 5, "one REVIEW seat" deferral) — not yet
+  consumed; deferral costs orientation only. Additive mark; the
+  grades stand.
+- **72.8 witness FILED by the parent** (n = 1176298809, GUARD binds
+  not HC2, V = 1; gating witness_check.py) — the stale corpus sentence
+  behind the 130.2 firing-witness fence is repaired; the fence against
+  re-hunting small-V firing instances STANDS (settled ground).
+- **Foundation-row tier move: L683 → tier 2** (reciprocal-sum floor;
+  fidelity verify landed root-side). No graded row on this ledger
+  consumes L683; no marks.
+- **No filing debt**: 130.2's four grades all FILED and verified
+  present in the merged tree (ramp lead §measure-companion,
+  window_correction, dlog_linear_forms_trichotomy §direct-source
+  witnesses, transposition re-pricing); no duplicate slugs; no graded
+  lead mooted by the wave.
+- **Registry note**: budgets per-run; run-130 recorded $36.45 through
+  130.1 + $146.86 for 130.2 whole (parent MANAGE census figure,
+  matching the recorded full shape) = $183.31 against arm
+  $1025/reserve $85 — remaining ≈ $838 gross at this seat. Parent's
+  standing read: no re-arm due; 50% judgment "reorganization already
+  executed." The unrecorded-burn flag rides unchanged (two prior
+  kills). GO verdict in tmp/prepare_deltas.md.
