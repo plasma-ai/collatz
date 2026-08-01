@@ -224,3 +224,107 @@ updated: 2026-08-01T00:20:21Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## Claude Fable 5 (claude-fable-5) — 144.4
+
+- **Timestamp:** 2026-08-01T02:25:43Z
+- **Central product:** the lot 4 verdict-bearing report section at
+  `report/report.md` (parts (a)–(e), whole-lot verdict **refuted-as-stated**
+  on part (B)'s universal corner-threshold corollary, part (D)'s exact
+  kill-density consequence, the exact-rational identification of the printed
+  `sigma_1`/`sigma_2` fractions, and the `2.2e-15` bracket-width annotation;
+  surviving-substatement split with the telescope, displacement identity,
+  conditional implication, fresh-unit Haar law, displayed decimals, outer
+  `sigma_3` interval, and band/census law refutation-failed) with its keeper
+  leg `report/harness/lot4_l620_survival_density/verify_lot4.py` + `RERUN.md`
+  and the updated `report/RECORD.md`.
+- **Verdict: SURVIVED** — not refuted by this pass; never "verified".
+- **Reason:** Contract check clause by clause: header reconciled to
+  "Lots 1--4"; independence section extended with the lot 4 isolation recheck
+  whose facts match this iteration's own PREPARE command outputs (status
+  empty, MERGE_HEAD exit 1, no merges, HEAD `3d53dcfe`, base `00703a1c`
+  literal, pin exit 0, archive 0:0, subs empty, inbox 0/0); (a) restatement
+  faithful to the frozen `_index.md` statement block — I read the whole
+  frozen statement and `_proof.md`; the three refuted surfaces are verbatim
+  page text ("At the corner cell the threshold holds for every bounded
+  depth, so the certificate there is exactly alpha_nu > 1"; "are exact
+  rationals"; "(width 2.2e-15)"), and the corollary's only argument is the
+  word "dwarfs" with no coordinate bound; (b) all eight canonical modes plus
+  all eight named patterns verdicted item by item with both
+  pointed-elsewhere disciplines addressed; (c) three weakest steps
+  re-derived; (d) strongest attack exhibited with exact outputs; (e)
+  dependency table matches my own sanctioned
+  `git show main.collatz.g0:math/lemmas.md` read (L2 tier 2;
+  L5/L118/L167/L369/L370/L371 tier 1; L618/L619/L620 tier 0; L526 open;
+  zero `standing: stale` rows). The refutation's mathematics re-derived
+  independently: the displacement identity
+  `P_nu - Nq^r = 2^K((3/2)^{K-r}(alpha_nu-1) - (beta_nu - q^r))` expands
+  exactly from `G(j) = 2^j 3^{K-j} - 2^K` and `j_i = r + E_i`; the
+  conditional implication via `alpha_nu - 1 >= 3^{-E_nu}` is sound; at the
+  witness cylinder (r=2, E=K-3, g=E-1, j=K-1, delta=A-K-1) the
+  chain `F>16 => 1 < 2^A/3^K < 17/16 => 27/16 < 2^delta/(3/2)^E < 459/256 < 2`
+  forces `1 < alpha_1 = c/t < 2` while
+  `R = c/2 - 3t/2 + 4/9 < 4/9 - t/2 < 0`, so `P_1 - Nq^2 = 2^K R < 0` —
+  the pinned universal-threshold sentence fails on a positive-mass
+  (`2^{-(A-4)}`) depth-one Haar cylinder in habitable band 2
+  (`b_2 <= 16228335776023252927213 < X*` verified as exact integers); the
+  crossing conventions match the frozen proof exactly (`E_1 = 1+g`,
+  `E_{nu+1} = E_nu + h_nu`, so the keeper's `alpha_2 = q^92 + 2q^93` at
+  `(91,1,1,1)` is the page's own formula); the `(91,1)` cylinder survives
+  (`q^92 < 1`) with mass `2^{-93}`, and the exact tail allowance
+  `2^{-51} + 2·2^{-50} = 5/2^51 = 2.2204…e-15` strictly exceeds the filed
+  `11/5000000000000000` while the displayed decimal endpoints differ by
+  exactly `3e-15`. Fresh reruns from my own scratch (`tmp/audit/lot4/`):
+  keeper normal exit 0 ending `LOT4_REFUTED_AS_STATED` with byte-identical
+  output under ordinary and `python3 -O`; all six control invocations
+  (`repair-threshold`, `include-tail`, `safe-width`, both interpreters)
+  exit 1 with `CONTROL_FLIPPED`; code inspection confirms each control
+  mutates a load-bearing input upstream of the same comparison the normal
+  path evaluates, an undetected control exits 2 distinctly, and no gate is
+  a bare assert. Author engines rerun from frozen bytes: `main.py` exit 0
+  under both interpreters printing the keeper's exact `AUTHOR_SIGMA1`
+  fraction verbatim and testing the threshold only at 37 instances "where
+  it applies"; `sigma3_exact.py 50 50 50` exit 0 printing the keeper's
+  exact `SIGMA3_LO` dyadic rational verbatim plus the page's
+  "(bracket 2.2e-15)" line, and `--mutate` exit 1 with
+  `RESULT: FAIL (ANCHOR-dmax, ANCHOR-sigma1)` (the docket's required
+  control). The keeper's independent defining-inequality enumeration
+  reproduces the printed `sigma_1` fraction as exactly the `g<=90` partial
+  sum (denominator `2^144`), proving the "exact rational" strictly less
+  than `sigma_1`. Lots 1–3 filed bodies verified byte-identical to HEAD
+  programmatically; RECORD.md lot 4 row current with honest provisional
+  spend language; memory state terminal (no forward-looking lines); gate
+  battery green from my own run (exit 0, "steward gate battery: all
+  green"); harness `__pycache__` confirmed git-ignored. Report-killer hunt:
+  every claimed attack is exhibited and reproduces exactly; every keeper
+  leg has a named failing input (the three controls). Three observations,
+  none a defect requiring the label pen: (1) the frozen `_proof.md`'s
+  Theorem D carries a hedge "for every `r <= K - O(D+E)`" the report does
+  not quote — immaterial because the pinned statement block carries no
+  hedge and the proof erases it in the same sentence ("hence for every
+  band of the corner cell's habitable window"), which is where the
+  two-reading failure the report files lives; (2) the keeper's sigma_2
+  omission leg computes survival, mass, and cap-comparison, while the
+  capped-sum premise (the printed fraction = the `(90,140)` partial sum)
+  rides the two author engines' independent-implementation exact agreement
+  plus the author's own same-caps `[CONS-depth2]` line, both rerun fresh —
+  report (d)'s wording is accurate about this and (b)5's "direct summation
+  reproduces those fractions" is jointly supported (keeper-side for
+  sigma_1, cross-engine for both); (3) the author's `4e-28` one-sided
+  truncation note in `_proof.md` equals `P[g>=91] = 2^{-91}` and does cover
+  the omitted cylinders — the report correctly confines the sigma
+  refutation to the exact-rational identification and the width annotation
+  while leaving the displayed decimals standing. No label correction
+  required.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input
+  hash — the tracked project diff is empty and every changed or untracked
+  file lives under the excluded node tree, where the verify profile's report
+  and harness sit outside this token by design). Exact command run, from the
+  worktree root with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

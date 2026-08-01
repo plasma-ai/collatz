@@ -4,9 +4,9 @@
 **Branch:** `main.collatz.g0.verify_pool10`  
 **Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`  
 **Docket order:** universal ladder; 2-adic depth wall; theta-phase
-certificate; L620 survival-density law.  This filing adjudicates Lots 1--3.
+certificate; L620 survival-density law.  This filing adjudicates Lots 1--4.
 Lot 1 remains a tier-0 candidate until the commissioner grades this report;
-Lots 2 and 3 are refuted below.  This verifier moves no tier.
+Lots 2--4 are refuted below.  This verifier moves no tier.
 
 The following frozen, pin-rooted paths were read:
 
@@ -24,6 +24,10 @@ The following frozen, pin-rooted paths were read:
 - its complete evidence tree, `evidence/_index.md` and `evidence/main.py`;
 - `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
   for the filed consequence sentences;
+- `d4dcc55e…:/math/g0_cycles/L620_corner_crossing_survival_density/_index.md`;
+- its proof page `_proof.md` and complete evidence tree:
+  `evidence/_index.md`, `evidence/main.py`, and
+  `evidence/sigma3_exact.py`;
 - `d4dcc55e…:/wiki/nodes/verify.md`, `/wiki/approach_vetting.md`, and
   `/wiki/nodes/node_authoring.md` for the report and evidence contracts.
 
@@ -96,6 +100,25 @@ The only live corpus read was the sanctioned dependency command
   extracted paths, and their SHA-256 hashes.  The frozen engine hash was
   `865b0fc3915916d5ab314fbce4c431aa3492c923fd71fd32fd63db9f18869d7e`.
   Every Lot 3 source was read from that extraction, never a working tree.
+
+### Lot 4 isolation recheck
+
+- **Subscriptions and inbox:** `fractal radio subs` again printed its header
+  only; the table was empty.  The radio-first EXECUTE command
+  `fractal radio messages --json` printed `0 unread (0 total; --all shows
+  everything)` and `[]`.  There was no arrival UUID and no KILL/STOP; no
+  subscription was created.
+- **Committed-clean:** PREPARE's `git status --porcelain` printed nothing;
+  `git rev-parse -q --verify MERGE_HEAD` printed no hash and exited 1; and
+  `git log --merges main.collatz.g0..HEAD` printed nothing.  HEAD was this
+  verifier's own Lot 3 filing commit `3d53dcfe…`; no upstream byte entered.
+- **Invariant merge-base:** `git merge-base HEAD main.collatz.g0` printed
+  `00703a1c78a4a18e7a8556277012b3b1a1ce92ce`, exactly the first-iteration
+  baseline.
+- **Resolving pin and archive:** `git cat-file -e
+  d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` exited 0 with no output, and
+  PREPARE's `git archive d4dcc55e… | tar -tf -` pipeline exited 0/0.  Every
+  Lot 4 source was read under `tmp/frozen/`, never from a working tree.
 
 ## Lot 1 (a) Restatement
 
@@ -1003,3 +1026,404 @@ because it rests only on `K(0)=1` and nonnegativity.  The exemplar spacing and
 literal emptiness certificates also survive.  The dual identity must replace
 `e(-kt/P)` by `e(+kt/P)` and disambiguate set versus multiset source weights
 before that subsection or its phase-sensitive consequence can be accepted.
+## Lot 4 (a) Restatement
+
+Use the shortcut map and its induced odd map.  At
+
+\[
+(K,A)=(205632218873398596256,325919355854421968365)
+\]
+
+put `Delta=2^A-3^K`, `N=3^K-2^K`, `F=N/Delta`, `q=2/3`, and
+
+\[
+G(j)=2^j3^{K-j}-2^K.
+\]
+
+Band `r` is `(b_{r+1},b_r]`, where
+`b_r=floor(F(1+q^r))`; its first-order candidates satisfy
+`x=-1 mod 2^{r+1}`.  If `(j_i,delta_i)` are the first `nu` crossing jumps,
+write
+
+\[
+D_i=\sum_{k\le i}\delta_k,
+\qquad E_i=j_i-r,
+\qquad
+\alpha_\nu=\sum_{i\le\nu}
+  2^{D_{i-1}}(2^{\delta_i}-1)q^{E_i}.
+\]
+
+The pinned statement has four parts.
+
+1. The unweighted coefficient telescopes:
+   `beta_nu=sum_i 2^{D_{i-1}}(2^{delta_i}-1)=2^{D_nu}-1`.
+2. With `P_nu=sum_i 2^{D_{i-1}}(2^{delta_i}-1)G(j_i)`, an exact
+   displacement identity expresses `P_nu-Nq^r` in terms of `alpha_nu` and
+   `beta_nu`.  The stated sufficient kill condition is `alpha_nu>1` plus
+
+   \[
+   (3/2)^{K-r}\ge(2^{D_\nu}-1)3^{E_\nu}.
+   \]
+
+   The page then says that at this corner the inequality holds at every
+   bounded depth, so the bounded-depth certificate is **exactly**
+   `alpha_nu>1`.
+3. In the first-order class, Haar phase is claimed to make the initial delay
+   `g`, every jump `delta_i`, and every inter-crossing run `h_i` mutually
+   independent, with `g` geometric on the nonnegative integers and the other
+   variables geometric on the positive integers.
+4. It follows, according to the page, that the exact depth-`nu` excluded
+   density in every habitable band is `1-sigma_nu`, where
+   `sigma_nu=Pr[alpha_nu<=1]`.  The page calls `sigma_1` and `sigma_2` exact
+   rationals, gives their decimals, encloses `sigma_3` in
+   `[0.066220417180682,0.066220417180685]` with stated width `2.2e-15`, and
+   derives the band count
+
+   \[
+   N_r=\frac{F}{2\,3^{r+1}}+O(1)
+   \]
+
+   and census exponent `log_{3/2}(3)`, with per-4x-height factor
+   `3^{log_{3/2}(4)}=42.7847...`.
+
+The telescope, displacement identity, conditional threshold implication,
+abstract fresh-unit law, displayed survival decimals at their stated
+precision, valid outer `sigma_3` interval, band law, exponent, and growth
+factor survived.  The universal threshold corollary, the resulting exact
+Haar kill-density statement, the identification of capped sums as exact
+`sigma_1`/`sigma_2` rationals, and the filed bracket-width annotation did not.
+
+## Lot 4 (b) Checklist verdicts
+
+### Eight canonical modes
+
+1. **“Almost all” upgraded to “all” — hit.**  Lemma B proves a kill only
+   where its coordinate-dependent threshold holds.  The corollary changes
+   that to every bounded crossing depth without bounding `D_nu` or `E_nu`.
+   The exact positive-mass depth-one Haar cylinder in part (d) has
+   `alpha_1>1` but even `P_1-Nq^r<0`.
+2. **Induction presupposing termination — not applicable.**  The telescope
+   and the fresh-unit iteration concern a specified finite number of
+   crossings; neither assumes that an orbit terminates.
+3. **Probabilistic/averaging heuristic as proof — clear for the abstract
+   phase law, not for its transport.**  The geometric law follows from exact
+   Haar cylinder measures, not sampling.  The failure occurs when its
+   unbounded support is identified with an exact finite-band exclusion law.
+4. **Circular use of a Collatz-equivalent statement — clear.**  The proof
+   uses L2's necessary closure equation and L369's crossing coordinates.  It
+   does not assume absence of cycles.
+5. **Exceptional sets dropped from a density argument — hit.**  The event
+   exhibited in part (d) has Haar mass `2^{-(A-4)}>0`; it is included in
+   `Pr[alpha_1>1]` but lies outside the claimed threshold certificate.  It
+   cannot be dropped merely because its mass is tiny.
+6. **2-adic conjugacy misuse — hit.**  On the full Haar phase space the
+   counterexample cylinder exists.  On the alternative reading restricted to
+   actual integers in a fixed corner band, that cylinder is absent because
+   the band lies below `2^74`, and the unrestricted geometric law is not an
+   exact finite-band distribution.  The statement cannot simultaneously use
+   the full Haar law and the finite-band inventory without an endpoint or
+   coordinate truncation.
+7. **Finite verification overreach — hit.**  `main.py` tests the threshold
+   only on 37 small real instances “where it applies” and the band law at one
+   rung.  Those checks do not establish the unbounded corner-phase
+   quantifier.  The algebraic identities have independent proofs, but the
+   universal corollary has only the informal word “dwarfs.”
+8. **Relaxed/averaged convergence replacing an orbit — not applicable.**
+   No convergence claim is used.  The defect is an exact-domain mismatch,
+   not a limiting-dynamics argument.
+
+### Eight named patterns
+
+1. **Model-class transport instead of entailment — not applicable.**  No
+   axiom-system extension is classified by syntactic analogy.
+2. **Infinite-family uniformity from finite samples — hit.**  The 37-instance
+   engine leg is finite, while `D_nu,E_nu` have unbounded Haar support at each
+   fixed crossing count.  Neither the statement nor the corollary carries a
+   coordinate cap.
+3. **Consequence sentences as claim surfaces — hit three times.**  “Exactly
+   `alpha_nu>1`” fails on the depth-one witness; the printed finite sums are
+   not the exact probabilities they are called; and the claimed `2.2e-15`
+   width is smaller than the engine's exact tail allowance.
+4. **Sequence quantifiers without inventory bounds — hit.**  “Every bounded
+   depth” names only the number of crossings.  It does not bound `g`, the
+   jumps, the runs, `D_nu`, or `E_nu`; yet `sigma_nu` sums all of them.
+5. **Reproducibility notes are claims — hit.**  The evidence prose says that
+   `main.py` prints exact `sigma_1` and `sigma_2` rationals.  Direct summation
+   reproduces those fractions as the `g<=90,h<=140` partial sums, but explicit
+   surviving tail cylinders prove they are strict lower bounds.  The narrower
+   claims about the executed checks and terminal lines rerun correctly.
+6. **Verdict words spelled in full — clear.**  This lot's verdict is
+   **refuted-as-stated**; surviving fragments are separated below.
+7. **Certified-bracket functions fail loudly — hit on the filed enclosure
+   annotation, clear on engine direction.**  The six-fold engine correctly
+   adds a one-sided union-bound tail and never presents its raw truncation as
+   an upper bound.  Its exact allowance is `5/2^51`, which exceeds
+   `2.2e-15`; the two displayed decimal endpoints themselves are a valid
+   wider interval of width `3e-15`.
+8. **A harness leg with no failing input is decoration — clear.**  The filed
+   `sigma3 --mutate` mode changes the actual admissibility caps and exits 1
+   under ordinary and optimized Python.  Three scratch mutations of
+   `main.py` separately flip its telescope, displacement, and band-count
+   gates.  The keeper's three controls also flip under both interpreters.
+
+The dedupe-before-testing discipline is not applicable: no statistical claim
+over merged orbit samples occurs.  The evidence-tests-its-own-clauses
+discipline fails for the universal threshold and exact-rational language,
+neither of which the normal author runs test.
+
+## Lot 4 (c) Weakest steps re-derived
+
+1. **Telescope, displacement, and the missing threshold quantifier.**  Set
+
+   \[
+   c_i=2^{D_{i-1}}(2^{\delta_i}-1).
+   \]
+
+   Then `c_i=2^{D_i}-2^{D_{i-1}}`, proving part (A).  Since
+   `j_i=r+E_i`, direct expansion gives
+
+   \[
+   \begin{aligned}
+   P_\nu-Nq^r
+   &=3^Kq^r(\alpha_\nu-1)-2^K(\beta_\nu-q^r)\\
+   &=2^K\left((3/2)^{K-r}(\alpha_\nu-1)
+       -(\beta_\nu-q^r)\right).
+   \end{aligned}
+   \]
+
+   If `alpha_nu>1`, its denominator divides `3^{E_nu}`, so
+   `alpha_nu-1>=3^{-E_nu}`.  The filed threshold therefore makes the first
+   term at least `2^{D_nu}-1=beta_nu`, leaving the positive amount `q^r`.
+   This proves the **conditional** implication exactly.
+
+   It does not remove the condition uniformly.  Take `r=2`,
+
+   \[
+   E=K-3,\quad g=K-4,\quad j=K-1,\quad
+   \delta=A-K-1,\quad t=(3/2)^E,\quad c=2^\delta-1.
+   \]
+
+   From `F=(3^K-2^K)/Delta>16`,
+
+   \[
+   1<\frac{2^A}{3^K}<\frac{17}{16},
+   \qquad
+   \frac{27}{16}<\frac{2^\delta}{t}<\frac{459}{256}<2.
+   \]
+
+   Because `E>=2`, the lower gap is larger than one, so `t<c<2t` and
+   `alpha_1=c/t>1`.  But here `K-r=E+1`, and the exact bracket in the
+   displacement identity is
+
+   \[
+   R=(3/2)^{E+1}(\alpha_1-1)-(c-q^2)
+     =\frac c2-\frac{3t}{2}+\frac49
+     <\frac49-\frac t2<0.
+   \]
+
+   Thus `P_1-Nq^r=2^K R<0`.  The exact identity itself contradicts the
+   claimed reduction of the certificate to `alpha_1>1` on the full Haar
+   support.
+
+2. **Fresh units and the domain split.**  Conditional on `g`, write
+   `x+1=2^{r+1+g}u` with `u` Haar on the odd units.  Multiplication by
+   `3^s` permutes those units.  The disjoint cylinders
+
+   \[
+   3^su=1+2^\delta y,\qquad \delta\ge1,\ y\in\mathbb Z_2^*,
+   \]
+
+   have masses `2^{-delta}`, and conditional `y` is again Haar odd.
+   Decomposing `y+1=2^h u'` repeats the same argument.  This proves the
+   abstract independence and geometric laws in part (C).
+
+   It also proves that the counterexample above is a genuine phase cylinder:
+   choose
+   `u=3^{-j}(1+2^delta) mod 2^{delta+1}`.  Its mass is
+
+   \[
+   2^{-E}2^{-\delta}=2^{-(A-4)}>0.
+   \]
+
+   Conversely, no actual integer in the corner window realizes that cylinder:
+   `X*<2^74`, whereas `v_2(x+1)=j=K-1`.  Hence the claim needs one of two
+   repairs.  A formal Haar-density theorem must retain the threshold event in
+   the probability; a finite-band theorem must condition/truncate the phase
+   law and carry endpoint errors.  The pinned statement does neither.
+
+3. **Survival tails, the one-sided bracket, and endpoint errors.**  Directly
+   from the law,
+
+   \[
+   \sigma_1=\sum_{g\ge0}2^{-(g+1)}
+      \sum_{d\ge1}2^{-d}
+      \mathbf1[(2^d-1)q^{g+1}\le1].
+   \]
+
+   Enumerating that defining inequality through `g=90`, without the author's
+   shift formula, reproduces its printed fraction exactly.  It is not the
+   whole sum: `(g,d)=(91,1)` survives and has mass `2^{-93}`.  At depth two,
+   `(g,d,h,e)=(91,1,1,1)` has
+
+   \[
+   \alpha_2=q^{92}+2q^{93}<1
+   \]
+
+   and mass `2^{-95}`, so the printed depth-two fraction is also a strict
+   partial sum.  This does not disturb the displayed decimals, but it refutes
+   their identification as the exact probabilities and leaves rationality of
+   the infinite sums unproved.
+
+   For depth three, truncating at `(G,H_1,H_2)=(50,50,50)` gives a lower sum.
+   The union bound on omitted phase mass is exactly
+
+   \[
+   2^{-51}+2^{-50}+2^{-50}=\frac5{2^{51}}
+     =2.220446049250313\ldots\,10^{-15}.
+   \]
+
+   Adding it is the correct one-sided upper bound.  Exact comparison confirms
+   that the displayed endpoints enclose both dyadic endpoints, but their
+   width is `3e-15`; neither that width nor the exact tail width is
+   `2.2e-15` in a safe upper direction.
+
+   Finally, the band law itself survives.  Floors change
+   `b_r-b_{r+1}=Fq^r/3` by less than two, and a residue class modulo
+   `2^{r+1}` meets an interval of length `ell` in `ell/2^{r+1}+O(1)` points,
+   with a uniform absolute endpoint error.  Hence
+
+   \[
+   N_r=\frac{Fq^r}{3\,2^{r+1}}+O(1)
+      =\frac{F}{2\,3^{r+1}}+O(1).
+   \]
+
+   Summing endpoint errors over bands contributes at most a logarithmic term,
+   which does not change the claimed exponent or the exact per-rung factor.
+
+## Lot 4 (d) Strongest attack
+
+The strongest attack is the exact depth-one cylinder above.  Its concrete
+coordinates are
+
+```text
+r     = 2
+E     = 205632218873398596253
+g     = 205632218873398596252
+j     = 205632218873398596255 = K-1
+delta = 120287136981023372108 = A-K-1
+Haar mass = 2^-325919355854421968361
+```
+
+This is genuinely band 2 of the habitable window: from
+`F<floor(F)+1`, one gets
+`b_2<=16228335776023252927213<X*`, while `b_3>F`.
+It is a legitimate nonempty cylinder of the unconditioned law in part (C),
+has `1<alpha_1<2`, and has `P_1-Nq^2<0`.  Thus the page's own displacement
+identity refutes its consequence that the corner certificate on the full
+depth-one Haar inventory is exactly `alpha_1>1`.  If “inside the band” is read
+as actual finite integers instead, the cylinder is absent and the full Haar
+law is not the exact band distribution.  This is a two-reading failure, not a
+claim that the cylinder supplies an actual cycle.
+
+Two independent exact witnesses catch the numeric language.  The fraction
+printed by both author engines as `sigma_1` is precisely the direct `g<=90`
+partial sum, but the omitted surviving cylinder `(91,1)` adds at least
+
+\[
+\frac1{2^{93}}=
+\frac1{9903520314283042199192993792}.
+\]
+
+The analogous depth-two cylinder adds `1/2^95`.  Separately, the exact
+depth-three allowance is
+
+\[
+\frac5{2251799813685248},
+\]
+
+strictly greater than the filed `11/5000000000000000`; the outer decimal
+interval has width exactly `3/1000000000000000`.  The interval itself is
+valid, and its upper endpoint still proves the displayed kill-density lower
+bound.
+
+Both frozen author engines were rerun from archived bytes under ordinary and
+optimized Python.  `main.py` printed 19,530 telescope profiles, 37 identity
+instances, the two capped fractions, band-20 relative error `6.36e-13`, and
+terminal `ALL CHECKS PASSED`; all runs exited 0.  Scratch one-site mutations
+of its beta accumulator, identity RHS, and band count each named one failure
+and exited 1 under both interpreters.  `sigma3_exact.py 50 50 50` printed
+
+```text
+sigma_3 in [0.066220417180682, 0.066220417180685]  (bracket 2.2e-15)
+RESULT: ALL CHECKS PASSED
+```
+
+and exited 0 under both interpreters.  Its `--mutate` mode changed the actual
+admissibility shifts, printed failures for `ANCHOR-dmax` and `ANCHOR-sigma1`,
+and exited 1 under both.  Exit gating is genuine; it simply does not test the
+false quantifier or safe-width annotation.
+
+The preserved disjoint leg is
+`report/harness/lot4_l620_survival_density/verify_lot4.py`.  It imports no
+author module.  Symbolic corner reduction replaces sampled small cells;
+direct `Fraction` admissibility replaces shift caps; and exact endpoint
+subtraction replaces printed floats.  Its ordinary and optimized normal legs
+both ended:
+
+```text
+[PASS] corner depth-one threshold counterexample :: r=2, E=205632218873398596253, g=205632218873398596252, j=205632218873398596255; delta=120287136981023372108; normal leg has 1<alpha<2, P-Nq^r<0, Haar mass 2^-325919355854421968361, b2<=16228335776023252927213<X*
+[PASS] printed sigma_1 rational omits a surviving cylinder :: g=91 delta=1 alpha=(2/3)^92<1 mass=1/9903520314283042199192993792
+[PASS] filed sigma_3 width annotation is too small :: filed=11/5000000000000000 computed_slack=5/2251799813685248 display_width=3/1000000000000000
+LOT4_REFUTED_AS_STATED: the untruncated Haar law contains a depth-one alpha>1 cylinder outside the claimed universal threshold; the printed exact sigma rationals omit positive survivor mass; and the filed 2.2e-15 width is smaller than the exact tail allowance
+```
+
+Controls `repair-threshold`, `include-tail`, and `safe-width` each printed
+`CONTROL_FLIPPED` and exited 1 under ordinary and optimized Python.  An
+ineffective control exits 2 distinctly.
+
+## Lot 4 (e) Dependency check
+
+At verdict filing, the sanctioned command
+`git show main.collatz.g0:math/lemmas.md` gave the following state; no listed
+tier-1-or-higher row carried `standing: stale`.
+
+| Row | Role in this lot | Live status/tier | Classification |
+|---|---|---|---|
+| L2 | cycle equation, carry monomials, and necessary closure comparison | proved, tier 2 | load-bearing dependency; passes (e) |
+| L369 | corner slice, first-order congruence, crossing expansion, and band coordinates | proved, tier 1 | load-bearing dependency; passes (e) |
+| L370 | certified corner floor/window and census ladder used for numerical reconciliation | proved, tier 1 | contextual/cross-check dependency; passes (e) |
+| L371 | exact `F,T,Delta` identities and corner threshold coordinates | proved, tier 1 | load-bearing for the floor identities; passes (e) |
+| L5 | real-relaxation barrier | proved, tier 1 | barrier check only, not a premise |
+| L118 | local 2-adic cylinder blindness | proved, tier 1 | barrier/context only; the cylinder above is constructed directly |
+| L167 | finite-observable potential barrier | proved, tier 1 | barrier check only, not a premise |
+| L618 | depth-transfer instrument | proved, tier 0 | informs the surrounding front only; not consumed |
+| L619 | corner prefix-budget instrument | proved, tier 0 | informs the surrounding front only; not consumed |
+| L620 | this survival-density law | proved, tier 0 | subject of verification, never support |
+| L526 | no-nontrivial-cycle statement | open | identification target only |
+
+Thus part (e) passes.  The lot falls on its own threshold quantifier and
+numeric claim surfaces, not on a tier-0 premise and not by crossing the L5,
+L118, or L167 barriers.
+
+**Surviving-substatement verdicts:** part (A), part (B)'s algebraic identity
+and conditional implication, part (C)'s abstract unconditioned Haar law, the
+displayed `sigma_1`/`sigma_2` decimals at their shown precision, the outer
+`sigma_3` interval and depth-3 kill lower bound, and the band/census growth law
+are **refutation-failed** under the stipulated attacks.  Part (B)'s universal
+corner corollary, part (D)'s exact untruncated kill-density consequence, the
+printed-fraction identification, and the bracket-width annotation are
+**refuted-as-stated**.
+
+**Lot 4 verdict: refuted-as-stated.**  A positive-mass depth-one Haar cylinder
+has `alpha_1>1` while the exact partial-sum margin is negative; the capped
+fractions omit explicit surviving cylinders; and `2.2e-15` is not a safe width
+for either the exact dyadic tail allowance or the displayed decimal interval.
+No tier moves.
+
+**Consequence routing:** the telescope, conditional displacement certificate,
+fresh-unit calculation, survival decimals to the printed precision, and
+census exponent remain usable only as the surviving fragments named above.
+Any repaired density law must either include the coordinate-threshold event in
+its Haar probability or condition on the finite band, must present
+`sigma_1`/`sigma_2` as certified brackets rather than the printed finite
+rationals, and must widen the depth-three width annotation safely.
