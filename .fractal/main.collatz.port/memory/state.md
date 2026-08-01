@@ -1,17 +1,17 @@
 ---
 name: state
 desc: |
-  Position of the keyhole mission: the orbit-global gate SIEVED
-  (R1-R3 jointly satisfiable, jointly empty of R4 mass; clauses 6-8
-  filed), the supply cap PROVED (density < 2^-13 uniformly — R4-U
-  quantified), the Theorem-E relation decided (same crux, different
-  coordinate, open bridge), L693/L694 MINTED (L695 carried for NatKR),
-  the hygiene purge EXECUTED plus fleet escalation staged, and the
-  frontier at R4-U via the CV1-permitted equidistribution imports.
+  Position of the keyhole mission: SPONSOR WIND-DOWN ORDER 2E4E09B6
+  BINDING (controlled drain — no spawns, no re-arms; scout relay owed;
+  frame = orderly closeout to DRAINED), with the mathematical position
+  standing at: orbit-global gate SIEVED (clauses 6-8), supply cap
+  PROVED (R4-U quantified), L693/L694 MINTED (L695 carried), the full
+  supply docket refutation-failed at the returned steward (grading at
+  REVIEW), and the hunter's three L315 families aboard for grading.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-08-01T02:48:05Z
+updated: 2026-08-01T06:28:51Z
 ---
 
 # state
@@ -461,6 +461,78 @@ requirement on g2p)
   ledgers of ONE rational) — the corner-word kill would become a
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
+
+## 137.4 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read, then `fractal node list` —
+  verify_supply COMPLETED, upstream_hunter COMPLETED, scout ACTIVE
+  ($368.73/$530, not merged), verify_compositions clean ancestor.
+  Pre-merge hash 7e43b82f.
+- **THE LOAD-BEARING DELTA — SPONSOR WIND-DOWN ORDER 2E4E09B6 (p9,
+  BINDING), read from the root's merged orchestration memory:** the
+  fleet is in CONTROLLED DRAIN — **no new spawns, no re-arms, from
+  receipt** — relayed to all eight active lanes (this lane's relay is
+  on our feed; SYNC reads the verbatim terms) with a DESCENDANT-RELAY
+  requirement (our scout must be relayed) and a sealed-steward
+  lifecycle note. Root 138.4 is its closeout (estate map, countersigns,
+  gates, DRAINED radio, then hold — the operator stops the loop).
+  Immediate effect here: the fully specified next steward docket is
+  BARRED as a spawn (its content becomes estate-map/handoff material);
+  the scout re-arm queued for MANAGE is BARRED (scout finishes its
+  ~$161 tranche and retires with leads graded — finish-gate path);
+  this iteration's frame is drain consumption (relay, wind-down
+  arithmetic, grading intake cleared, estate map at this altitude,
+  DRAINED radio at closeout). The mission's completion clause covers
+  it: orderly wind-down = children retired, gates green, no
+  uncommitted work, durable findings promoted.
+- **Parent 138.3/138.4 wave merged (316b64e8):** clean, no conflicts,
+  nothing parked, no NODE.md retune. At this altitude: NEW lead
+  `carry_nonstabilisation_principle` on L528 (Theorems U/U2 + Lemma M
+  + Theorem W; the NSP witness bar ord/deg > 1.1321 named the fleet's
+  sharpest open — same confinement estate as our 137.3 Theorem-E
+  relate-back; read before any C.4→keyhole bridge work); Theorem V on
+  `repetition_length_rigidity`; df-bridge keeper verify legs adopted +
+  N1'/R2 repairs (verify_df_bridge2 GRADED ASSERTED — bridge core's
+  first survived cycle); g1 granted L704–L713 under drain mint
+  constraint; **L601 re-audit ruled WAIT-for-consolidated-merge** —
+  L684–L689 countersign class stays blocked through the drain, so
+  L695/NatKR stays carried (estate-map disposition, not a mint).
+  `helm/*`, `lean/*`, `math/lemmas.md`, L568 ladder, L690–L694 all
+  UNCHANGED.
+- **verify_supply MERGED (e424e979, --no-ff):** exclusively
+  node-internal, zero corpus writes — correct steward shape. Verdicts:
+  **all four docket components refutation-failed** (C1–C4/D1–D4;
+  (233,147) extension, 100/92/83 split, nonlocal-selection consequence
+  all survived); (e)-findings on C1–C3 route the tier-0 L568
+  dictionary/reading-coordinate classification to OUR pen at grading
+  (REVIEW). When graded: promotion candidate #0 gains its first
+  survived independent steward cycle. $32.37/$150, single iteration —
+  model conduct.
+- **upstream_hunter MERGED (66135649, --no-ff):** three L315-ladder
+  families now on mainline (`integrality_floor_sufficiency`,
+  `anchor_coordinate_sufficiency`, `coset_minimum_descent_sufficiency`)
+  + leads index. Grading at REVIEW; truth-cell/weakening-cell splits +
+  kernel routing at our pen after (2B376F9C stands). The fleet-hygiene
+  STAGED_EDIT did NOT ride the merge (lived in its git-excluded tmp/;
+  only memory/plans arrived) — escalation substance stands on the
+  137.3 radio to root. Purge interaction verified: no final_output
+  junk resurrected; evidence dir tracks sources only, output/
+  git-ignored. Close-out exemplary, $263.52/$500.
+- **Scout trajectory (committed diff):** ON TRACK — 132.5 tip: four
+  L647 filings on its branch (bridge_nu_integrality, w_tm_witness_kill,
+  lemma_ep_class_kill, truncation_deviation_law; L647 is g2's surface —
+  expect serve-to-owner rulings at grading), g2p digest sent. Under
+  drain: no re-arm; relay owed; retire-with-leads-graded is the path.
+- **Gates green after sweep:** ledger --check up to date, reflint
+  clean, wiki update math 1 file (reconcile f5ac1c9b — L527 leads
+  index), wiki/helm nothing, lint no issues (desc-length notes on
+  upstream wall pages: known L302/L645; newly visible L195 590 +
+  L247 margin_events 611 — owner's pen, flagged not fixed). lean/
+  untouched. Integration radioed C27588B2.
+- **Budget line:** config read-back max_cost 5000 (local true). ~61–62%
+  spent at 137.3; 75% gate not crossed — under drain the judgment is
+  closeout shape, not new-lane pricing. Battery debt stands: full
+  battery EARLY this iteration.
 
 ## 137.3 PREPARE census (integration + trajectories)
 
