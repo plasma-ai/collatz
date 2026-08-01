@@ -102,3 +102,17 @@ front's pen; this door works the branch, and relate-backs travel by radio).
 to 90-minute-plus turns; the bar above is the program's fixed test. Anything
 the door produces of independent value graduates to its own claim and is
 linked here.
+
+**OPEN ITEM — Mahler pooled verification (about $250).** Shape and
+estimate only; commissioning barred under 2E4E09B6; arms on the sponsor's
+re-launch. One fresh-context pooled steward pass over the five components
+of the door's Mahler package (the deliverable identified by radios
+`3C8EF652`/`B564F07D`; the package rides the door branch until its merge),
+dependency-ordered with the grammar/COLLAPSE joint fixed before any
+evidence read. No consumer reads the package above tier 0 before this
+pass. Aim note for the pass: THEOREM G (tier-0 candidate on
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index.md`)
+prices the named quasi-affine/Mahler grammar as reaching exactly the
+eventually-periodic codes — ground L260 already kills — while the
+aperiodic bulk escapes the named syntax; the package's grammar crux is
+read against that scope at intake.
