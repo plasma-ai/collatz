@@ -1,0 +1,112 @@
+==============================================================================
+R3.1  THE SPLIT IDENTITY   S(w) = 3^k S(P) + 2^n S(V)
+==============================================================================
+
+  Proof.  Write w = (q_0 < ... < q_{K-1}) and split at halving-index n, so the
+  prefix indices are i < f (q_i < n) and the tail indices i >= f (q_i >= n).
+      S(w) = sum_{i<f} 3^{K-1-i} 2^{q_i}  +  sum_{i>=f} 3^{K-1-i} 2^{q_i}
+           = 3^{K-f} sum_{i<f} 3^{f-1-i} 2^{q_i}
+             + 2^n sum_{i>=f} 3^{(K-f)-1-(i-f)} 2^{q_i - n}
+           = 3^k S(P) + 2^n S(V),   k = K-f.
+  Both regrouped sums are literal carries of the prefix word in cell (f,n) and
+  the shifted tail word in cell (k, A-n).  No hypothesis is used.  QED
+
+  [OK  ] split identity verified exhaustively :: 15302 (word, split) pairs over 5 cells
+
+==============================================================================
+R3.2  THE EXACT (TC) SUFFICIENT CRITERION
+==============================================================================
+
+  From (SPLIT) + (FLOOR):   2^n S(V) = S(w) - 3^k S(P) <= S(w) - 3^k(3^f - 2^f)
+                                     = S(w) - 3^K + 3^k 2^f.
+  With (BAND) S(w) <= (767/500) 3^K:
+
+      S(V)  <=  3^k * rho * ( 267/500 + (2/3)^f ),      rho = 3^f / 2^n.       (T)
+
+  Divide (TC) by 3^k, writing theta = 2^A / 3^K (so 2^a = theta * 3^k * rho):
+
+      LHS/3^k  <=  rho*(267/500 + (2/3)^f) - 1 + (2/3)^k
+      D_H/3^k   =  theta*rho - (1/2)(2/3)^k
+      D_L/3^k   =  3/2 - (2/3)^k
+
+  HEIGHT branch:  rho*(267/500 + (2/3)^f - theta)  <  1 - (3/2)(2/3)^k.
+     At the corner theta > 1, and 267/500 + (2/3)^f < 1 as soon as f >= 2
+     (0.534 + 0.4444 = 0.9784), so the left coefficient is NEGATIVE and the
+     branch holds for EVERY rho > 0 once k >= 3.  UNCONDITIONAL.
+
+  SUPPORT branch:  rho*(267/500 + (2/3)^f)  <  5/2 - 2*(2/3)^k,
+     i.e.  rho  <  (5/2 - 2(2/3)^k) / (267/500 + (2/3)^f)  ->  1250/267.
+
+      f = 1: 267/500 + (2/3)^f - 1 = 301/1500 = +0.2007   <- NOT unconditional
+      f = 2: 267/500 + (2/3)^f - 1 = -97/4500 = -0.0216   <- unconditional
+      f = 3: 267/500 + (2/3)^f - 1 = -2291/13500 = -0.1697   <- unconditional
+      f = 4: 267/500 + (2/3)^f - 1 = -10873/40500 = -0.2685   <- unconditional
+      f = 5: 267/500 + (2/3)^f - 1 = -40619/121500 = -0.3343   <- unconditional
+      f = 6: 267/500 + (2/3)^f - 1 = -137857/364500 = -0.3782   <- unconditional
+      f = 7: 267/500 + (2/3)^f - 1 = -445571/1093500 = -0.4075   <- unconditional
+  [OK  ] height branch unconditional exactly for f >= 2
+
+      support-branch corner limit rho < (5/2)/(267/500) = 1250/267 = 4.6816
+  [OK  ] support-branch corner threshold is 1250/267 :: 1250/267
+      in discrepancy form  delta = n - f*log2(3):
+        (TC)   needs  delta > -log2(1250/267) = -2.2270
+        (BAND) forces delta <=  log2(767/500) = 0.6173
+        strip width = 2.8443 bits about the slope-log2(3) line
+      companion derivation: 2^n (3^k - 2^k) <= 2^n S(V) <= S(w) <= (767/500)3^K
+        => rho = 3^f/2^n >= (500/767)(1 - (2/3)^k) -> 500/767 = 0.6519, i.e. delta <= 0.6173
+
+==============================================================================
+R3.3  EXHAUSTIVE TOY CONFIRMATION OF THE CRITERION
+==============================================================================
+  For every toy cell with Delta > 0, every word, and every split point, the
+  criterion is tested against the literal (TC).  A criterion that ever says
+  'holds' while (TC) fails would refute R3.2.
+
+  [CONTROL] (BAND) filter dropped -- the criterion is now fed rows its
+  derivation does not cover; it MUST fire on (TC)-false rows.
+    VIOLATION (A,K)=(8, 5) w=(0, 1, 3, 6, 7) n=3 S(V)=49 rho=9/8
+    VIOLATION (A,K)=(8, 5) w=(0, 1, 4, 6, 7) n=3 S(V)=58 rho=9/8
+    VIOLATION (A,K)=(8, 5) w=(0, 1, 5, 6, 7) n=3 S(V)=76 rho=9/8
+    ... (further violations suppressed; exact count below)
+  words swept over 7 toy cells (band off): 1343
+  (word, split) rows tested with f>=2,k>=3: 8092
+  (TC)-false rows exposed to the criterion: 4692
+  rows where the criterion fires          : 7428
+  rows where it fires but (TC) is FALSE   : 4148
+  [FAIL] the criterion never fires on a (TC)-false row
+  [OK  ] the criterion is not vacuous at toys :: 7428 firings
+  [OK  ] the sweep exposed the criterion to (TC)-false rows :: 4692 rows
+
+==============================================================================
+R3.4  WHAT REMAINS, AND WHERE IT LANDS
+==============================================================================
+
+  (TC) is therefore NOT a missing localisation theorem.  Given the band it is
+  exactly the one-sided prefix-discrepancy bound
+
+        delta_r = n_r - f_r*log2(3)  >  -2.2270          (for f_r >= 2, k_r >= 3)
+
+  whose companion  delta_r <= 0.6173  the band already supplies.  Two
+  immediate consequences:
+
+  (i) Each crossing block contributes at least one halving, so
+      n_r >= f_r + r and delta_r >= r - (log2(3)-1) f_r.  Hence (TC) is
+      AUTOMATIC whenever
+            f_r  <  ( r + 2.2270 ) / 0.5849625
+                 =  1.7095 r + 3.8071.
+      With the MCLD program's own per-crossing odd-step rate lambda = f_r/r,
+      that is  lambda <~ 1.7095  -- and the program's band
+      allows lambda up to K/r_2 = 3.6868, so the condition bites only on
+      3-heavy prefixes.
+
+  (ii) Requiring the strip at EVERY crossing of the collapse band is a
+      bounded-remainder condition on the halving necklace: the (n_r, f_r)
+      trajectory stays in a strip of width 2.8443 bits about the
+      slope-log2(3) line.  That is the same family as L367's Christoffel
+      clause (tier 1: no nontrivial positive T-cycle has a 1-balanced halving
+      necklace at any slope) -- weaker than 1-balance, so no kill follows, but
+      it places (TC) inside an in-tree barrier family instead of leaving it as
+      an unowned new theorem.
+
+==============================================================================
+CONVERGE_TC_REDUCTION_FAIL: ['the criterion never fires on a (TC)-false row']

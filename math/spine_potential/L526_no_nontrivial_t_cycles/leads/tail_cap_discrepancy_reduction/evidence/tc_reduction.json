@@ -1,0 +1,18 @@
+{
+  "R3_1_split_identity_checks": 15302,
+  "R3_2_discrepancy_window_bits": [
+    -2.2270164478618955,
+    0.6172984828408464
+  ],
+  "R3_2_height_branch_unconditional_for_f_at_least": 2,
+  "R3_2_support_branch_corner_threshold_rho": [
+    1250,
+    267
+  ],
+  "R3_3_criterion_firings": 113,
+  "R3_3_rows_tested": 277,
+  "R3_3_tc_false_rows_exposed": 67,
+  "R3_3_violations": 0,
+  "control": null,
+  "verdict": "CONVERGE_TC_REDUCTION_OK"
+}

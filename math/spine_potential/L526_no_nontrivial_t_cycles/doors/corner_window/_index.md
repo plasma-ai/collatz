@@ -62,7 +62,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-01T05:59:05Z
+updated: 2026-08-01T08:59:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window
@@ -189,7 +189,8 @@ non-wrapping restriction (an m = 2 split closes that crack; the
 canonical 92-block partition does not). Carries a one-sided
 translation-invariance pre-filter. Tier 1: survived independent
 fresh-context adversarial verification whole (isolated verify
-steward, refutation-failed), rungs per result.
+steward, refutation-failed); the tier-1 standing rests on the
+parent countersign; rungs per result.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
 lift, its two-branch dynamics, the exact tail carry language with

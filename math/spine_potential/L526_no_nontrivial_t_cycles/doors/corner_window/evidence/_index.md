@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-08-01T02:22:11Z
+updated: 2026-08-01T08:59:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence
@@ -137,5 +137,15 @@ terminal line RESULT: PASS. p1_multiplicity_check.py -- the
 completion-side constant on 16 toy cells (3-free C in [1.002, 1.091];
 3-part C up to 2.83). lcm_waste_check.py -- the Mertens waste table,
 three populations x five values of r (~3 min).
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/_index|verify/]]: Adopted keeper legs from non-author verification cycles of this
+door's pages -- durable copies of verification evidence that
+otherwise rides only node scratch. relative_phase_wall_epsilon_
+keeper.py: the avoid-side epsilon certificate of relative_phase_wall
+re-derived by the root countersign's disjoint route (stdlib decimal,
+120 digits cross-checked at 150: g = A ln2 - K ln3 > eps/(1-eps)
+with eps = 2^-74 + 2^-100, ratio 1.681305), covering the leg the
+steward harness's hit-side control never exercised; discriminating
+control --control eps73 (one bit stronger, must fail) exits 1.
 
 ***
