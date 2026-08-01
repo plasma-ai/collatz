@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T23:09:47Z
+updated: 2026-08-01T02:07:55Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -382,6 +382,22 @@ a THEOREM lands: no all-odd tail is eventually constant depth 2
 (-1 in <8> mod 3^v kills the digit window). The capital ledger
 toward (H) is refuted as stated; the periodic bridge is
 corrected to the reduced conductor M_pi; successor filed.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: The E-steady residual as an exact return system, with its obstruction
+record and instrument fences. The steady-drift automaton kill (P5): no
+positive z-orbit keeps d_j = v2(z_j) in {2,3} under
+z -> ((3/2)^d z + 1)/2 forever; block identity 3^d u + 1 = 2^{d'+1} u'
+with eight exact CRT residue classes; the cylinder-lift criterion
+(realizer iff lifts eventually zero) and the Phi-equivalence (kill iff
+Phi_j -> infinity on every binary code) at L647's tier-0
+hypotheses-bank standing. The uniform-waiting-time lock is false: the
+steering family 2^J,3 with J = 2^{3r-1}-1 buys r free depth-two zero
+lifts, governed by the exact law run = floor(v2(z+4)/3); the level-K
+census prices the true worst case Theta(K), killing o(K)-horizon
+instruments. The constant-depth run calculus reformulates the kill as
+an infinite alternating 2-adic valuation chain. Fences: the 3-adic
+finite-memory lemma, the two-observable pricing, the computed
+measure/dimension null. All candidate/tier 0; prior-art reading owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

@@ -376,3 +376,25 @@ deposit deleted from the carry (MASTER fails on the actual realizer).
 
 All three drivers state their scope: finite identity and prefix checks only,
 no L528 conclusion.
+
+## Owning-front adoption and composition grade
+
+ADOPTED as a tier-0 lead, with its consumption fence intact.  The exact
+TRANSFER and THEOREMs A--D/S remain candidate proofs at the lead's recorded
+standing; this composition adds three placements: (P1) B/C are wholly immune
+to deficit-sign instruments by THEOREM B with M=2; (P2, corrected) sub-critical
+words meet A--E and corner immune words meet B--E, using separate mechanical
+alphabets for B/C and D — the gap-one and mixed-gap constructions are tail
+constructions, and their completion to full words needs a prefix realizing
+exactly `s_{j0}` depth-two blocks among its first `j0`, which is possible
+because `s_j/j -> beta/lambda < 1` (checked at `j0 = 4000`:
+`s_{j0} ~ 2920 < 4000`); (P3) E splits into a bounded-run steady face and an
+unbounded-run deep face, with universal burst geometry carried by A and D
+restricted to super-critical windows.  Exact stdlib drivers with mutations
+accompany each placement.  No positive realizer, L528 consequence, or
+verification tier is asserted.
+
+The composition repairs two overstatements from its intake pose: the
+`(2,1)/(2,2)` mix lies in D rather than B/C, and a corner immune word cannot
+lie in ledger-divergent A.  It also repairs the band map's universal
+burst-only description of E.

@@ -62,7 +62,9 @@ nonzero process status; internal check failures do.
 Usage:
     python hecke_g1_probe.py [OUTPUT_DIRECTORY]
 
-The output destination defaults to ``probe_output`` beside this script.
+The output destination defaults to a fresh temporary directory (printed on
+completion); pass an explicit path to keep the report.  Outputs never land
+inside ``evidence/`` — committed outputs carry no evidentiary weight.
 """
 
 from __future__ import annotations
@@ -725,14 +727,14 @@ def run(output_dir: Path) -> int:
 
 
 def parse_args() -> argparse.Namespace:
-    default = Path(__file__).resolve().with_name("probe_output")
+    default = Path(tempfile.mkdtemp(prefix="hecke_probe_"))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "output",
         nargs="?",
         type=Path,
         default=default,
-        help=f"output directory (default: {default})",
+        help="output directory (default: a fresh temporary directory)",
     )
     return parser.parse_args()
 
