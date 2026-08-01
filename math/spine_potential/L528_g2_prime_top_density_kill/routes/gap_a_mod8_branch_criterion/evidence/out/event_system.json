@@ -1,0 +1,295 @@
+{
+  "arithmetic": "exact Python integers only",
+  "band_comparison": {
+    "alphabet_intersection": [
+      2
+    ],
+    "block_identity_checks": 24576,
+    "bound_x_strict": 262144,
+    "constant_d2_finite_cylinders": [
+      {
+        "length": 1,
+        "seed": 123,
+        "terminal": 139
+      },
+      {
+        "length": 2,
+        "seed": 1019,
+        "terminal": 1291
+      },
+      {
+        "length": 3,
+        "seed": 8187,
+        "terminal": 11659
+      },
+      {
+        "length": 4,
+        "seed": 65531,
+        "terminal": 104971
+      },
+      {
+        "length": 5,
+        "seed": 524283,
+        "terminal": 944779
+      },
+      {
+        "length": 6,
+        "seed": 4194299,
+        "terminal": 8503051
+      },
+      {
+        "length": 7,
+        "seed": 33554427,
+        "terminal": 76527499
+      },
+      {
+        "length": 8,
+        "seed": 268435451,
+        "terminal": 688747531
+      },
+      {
+        "length": 9,
+        "seed": 2147483643,
+        "terminal": 6198727819
+      }
+    ],
+    "coordinate_translation_on_intersection": "Y = z + 4; Y_next = 9Y/8",
+    "explicit_orbit_identity_checks": 30246,
+    "first_d2_edge": {
+      "x": 11,
+      "x_next": 13,
+      "z": 12,
+      "z_next": 14
+    },
+    "first_d3_mismatch": {
+      "x": 7,
+      "x_next": 13,
+      "z": 8,
+      "z_next": 14
+    },
+    "longest_explicit_mixed_prefix": {
+      "depths": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "length": 6,
+      "seed": 56487,
+      "values": [
+        56487,
+        95323,
+        107239,
+        180967,
+        305383,
+        515335,
+        869629
+      ]
+    },
+    "sibling_d2_edges": 16384,
+    "sibling_d3_edges": 8192
+  },
+  "creature": {
+    "asymptotic_rule": "E_n >= n^2(Q_n+1) gives Q_n/log2(S_n) <= 1/n^2",
+    "construction": "concatenate every n-word at stage n; separate stages by zero gaps",
+    "rows": [
+      {
+        "all_binary_n_words_present": 2,
+        "block_length": 2,
+        "block_ones": 1,
+        "cumulative_ones": 1,
+        "factor_complexity_certificate": 2,
+        "n": 1,
+        "placement_log2": 2,
+        "reset_over_log2_position_upper_bound": [
+          1,
+          2
+        ]
+      },
+      {
+        "all_binary_n_words_present": 4,
+        "block_length": 8,
+        "block_ones": 4,
+        "cumulative_ones": 5,
+        "factor_complexity_certificate": 4,
+        "n": 2,
+        "placement_log2": 24,
+        "reset_over_log2_position_upper_bound": [
+          5,
+          24
+        ]
+      },
+      {
+        "all_binary_n_words_present": 8,
+        "block_length": 24,
+        "block_ones": 12,
+        "cumulative_ones": 17,
+        "factor_complexity_certificate": 8,
+        "n": 3,
+        "placement_log2": 162,
+        "reset_over_log2_position_upper_bound": [
+          17,
+          162
+        ]
+      },
+      {
+        "all_binary_n_words_present": 16,
+        "block_length": 64,
+        "block_ones": 32,
+        "cumulative_ones": 49,
+        "factor_complexity_certificate": 16,
+        "n": 4,
+        "placement_log2": 800,
+        "reset_over_log2_position_upper_bound": [
+          49,
+          800
+        ]
+      },
+      {
+        "all_binary_n_words_present": 32,
+        "block_length": 160,
+        "block_ones": 80,
+        "cumulative_ones": 129,
+        "factor_complexity_certificate": 32,
+        "n": 5,
+        "placement_log2": 3250,
+        "reset_over_log2_position_upper_bound": [
+          129,
+          3250
+        ]
+      },
+      {
+        "all_binary_n_words_present": 64,
+        "block_length": 384,
+        "block_ones": 192,
+        "cumulative_ones": 321,
+        "factor_complexity_certificate": 64,
+        "n": 6,
+        "placement_log2": 11592,
+        "reset_over_log2_position_upper_bound": [
+          321,
+          11592
+        ]
+      },
+      {
+        "all_binary_n_words_present": 128,
+        "block_length": 896,
+        "block_ones": 448,
+        "cumulative_ones": 769,
+        "factor_complexity_certificate": 128,
+        "n": 7,
+        "placement_log2": 37730,
+        "reset_over_log2_position_upper_bound": [
+          769,
+          37730
+        ]
+      },
+      {
+        "all_binary_n_words_present": 256,
+        "block_length": 2048,
+        "block_ones": 1024,
+        "cumulative_ones": 1793,
+        "factor_complexity_certificate": 256,
+        "n": 8,
+        "placement_log2": 114816,
+        "reset_over_log2_position_upper_bound": [
+          1793,
+          114816
+        ]
+      }
+    ],
+    "stages_checked": 8
+  },
+  "events": {
+    "affine_checks": 1562,
+    "bound_X_strict": 1048576,
+    "completed_blocks": 1562,
+    "first_complete": {
+      "X": 619,
+      "X_plus": 523,
+      "h": 1,
+      "r": 1,
+      "u": 29,
+      "v": 3,
+      "w": 39,
+      "w_plus": 33
+    },
+    "incomplete_blocks": 9360,
+    "literal_anchor_blocks_walked": 3875,
+    "local_charge_checks": 1562,
+    "lowbit_target_checks": 518,
+    "max_h": 4,
+    "max_r": 7,
+    "pair_only_closure_counterexample": {
+      "X": 619,
+      "X_plus": 523,
+      "h": 1,
+      "odd_part": 11,
+      "r": 1,
+      "u": 29,
+      "v": 3,
+      "v2_3w_plus_minus_1": 1,
+      "w": 39,
+      "w_plus": 33
+    },
+    "sharp_16_over_15_witness": {
+      "X": 38827,
+      "a": 1,
+      "h": 4,
+      "r": 2,
+      "three_to_r_u": 4095,
+      "two_to_3h": 4096,
+      "u": 455,
+      "w": 2427
+    },
+    "target_e_histogram": {
+      "1": 781,
+      "2": 390,
+      "3": 196,
+      "4": 97,
+      "5": 51,
+      "6": 24,
+      "7": 12,
+      "8": 6,
+      "9": 3,
+      "10": 1,
+      "11": 1
+    },
+    "target_event_valid_invalid": [
+      518,
+      1044
+    ],
+    "valid_reset_sources": 10922
+  },
+  "mutations_refuted": {
+    "delete_charge": {
+      "exit_code": 1,
+      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/delete_charge.log",
+      "stderr_sha256": "3f60ac047486fc0d201e09f1f0db700319e49a64dc75e90f805786585e689f1d"
+    },
+    "event_power": {
+      "exit_code": 1,
+      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/event_power.log",
+      "stderr_sha256": "fe1d543b03477672449ac0bc14aabd3d6c815e18f88fa2be1d7574bbe41ba5f3"
+    },
+    "intersection_d3": {
+      "exit_code": 1,
+      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/intersection_d3.log",
+      "stderr_sha256": "65c7f6e827ee7609e9ef8655cccfcc2a5b9b2b596f377dc0e183a66568da2302"
+    },
+    "pair_closes_target": {
+      "exit_code": 1,
+      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/pair_closes_target.log",
+      "stderr_sha256": "348c0c2a129fba238973c49aa9946c76327e1ebd0071c99444f838b2d87382c1"
+    },
+    "sharpen_charge": {
+      "exit_code": 1,
+      "log": "math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.mutations/sharpen_charge.log",
+      "stderr_sha256": "719cc5f0f634d8912c0e9e1c66c6579f6ce08e6efa5363fb13ef9a32a2ccf4ca"
+    }
+  },
+  "pass": true,
+  "scope": "finite exhaustive reset sources and finite word certificates; no infinite conclusion by computation"
+}

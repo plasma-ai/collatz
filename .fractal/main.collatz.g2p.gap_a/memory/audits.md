@@ -326,3 +326,102 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 125.2
+
+Model: Claude Fable 5 (`claude-fable-5`) — this REVIEW session's own identity.
+Timestamp: Sat Aug  1 01:29:41 UTC 2026.
+
+**Central claim audited:** the reset-event system package — (E-map)/(E-domain)
+(the exact event-to-event map `w⁺ = 3^{2h−1}a` with the independent
+target-domain condition, and the DISPROOF of the pair-only closure reading at
+`X = 619`), the event affine/cascade laws ((E-aff)/(E-lowbit)/(E-demand), the
+W′-regrouping honesty note), and the load-bearing kill **EVENT-FLOOR-E**
+(elementary, divergence-free, effective: on every corner-confined chain
+`R_K ≥ log_{q*}(K/B) − 1`, `q* = 1 + α/3`,
+`liminf R_K/log₂K ≥ 1/log₂q* = 12.5807991235…` — killing the adaptive
+aperiodic subclass `R_K = o(log K)` strictly inside the maximal-slope band)
+— plus the CONVERGE/RESOLVE extensions riding it: the (E-F2)/(E-F2b) exit
+tables and mod-12/24 pins, NEW-3 saturation (the instrument's exact ceiling),
+(E-Bgen) general-r t-form with deposit `4^ρ − 3^ρ`, (E-F2c) run-length
+rotation, and RESOLVE's (E-READOUT) joint transition readout. All tier 0,
+candidate rungs as marked (the pair-only refutation at disproved).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, my own work this seat: (i) hand re-derived the event map by my
+own composition (reload `Y₁ = 6(1+3^r u) = 6·2^{3h}a`, descent `3h+1 → 4` in
+exactly `h−1` hops per (Y3), `Y⁺ = 48·9^{h−1}a = 16·3^{2h−1}a`) and the event
+affine law from (C-rec) (compose `λ(r)` with `h−1` copies of `9/8`; deposits
+compound to `8((9/8)^h−1)`; clearing denominators gives (E-aff) exactly);
+(ii) hand-walked every step of EVENT-FLOOR-E: the value cap's exactness
+(`z+8 ≤ (9/8)(z+8)` per return, equality iff `r = 0`), the charge
+(`2^{3h} ≤ 1+3^ru ≤ (16/15)3^ru` via F1's `u ≥ 5` and `r ≥ 1`, and
+`3^ru = (3/4)^r z/8 ≤ 3z/32`, so `2^{3h} ≤ z/10`), the telescope's exact
+constant identity (`C/3 + C/α = q*C/α`), the inversion (`R_K ≥ i` from `i`
+events strictly below `K`), and the floor constant recomputed myself
+(`1/log₂(1.0566416…) = 12.58079…`); (iii) hand-checked the LTE input
+(`v₂(9^h−1) = 3+v₂(h)`), NEW-2b's splitting `9^ha−1 = a(9^h−1)+(a−1)`, and
+(E-READOUT)'s trichotomy on `D = 3^ρ(9^ha−1)+4^ρ`; (iv) confirmed the
+(E-domain) reading is stated unambiguously in the filed draft ("even" is the
+whole condition, `e⁺ ≥ 1` always) and the 518/1044 ≈ 1/3 census is the
+heuristic-consistent split; (v) fresh re-run of RESOLVE's third
+implementation `resolve_event_system.py` (digest-verified byte-equal copy,
+sha256 `a388c68c…c6f1`, into `tmp/review/`, SYSTEM python3 — stdlib-only
+confirmed): printed `RESOLVE EVENT SYSTEM PASS`, exit 0, every recorded
+figure reproduced (10922/1562/518/1044; first (E-domain) failures
+X = 619, 1707, 2667; charges 1562/1562; mod-8 table 1562; pins 1562/518/292;
+(E-READOUT) 518 with six exact rotation-period certificates; value cap 15427
+anchors; B=1 identities 292 edges + 42 telescopes; sibling weld 16384/8192;
+creature certificates n ≤ 8); the `charge_129_9` tooth run explicitly —
+printed `MUTATION RED: z-charge 129/9 fails at X=38827`, true exit 1.
+
+Records: all three valid (SUMMARY.md `# 125.2`; CONVERGENCE.md `125.2`, model
+stamp `claude-opus-5` matches its step pin; RESOLUTION.md `125.2`, stamp
+`claude-fable-5` matches its pin). No record failure. Chain verdicts: ATTACK's
+claims all HELD by CONVERGE (V1–V8; V2 raised to Disproved — a one-witness
+refutation of a universal reading); CONVERGE's NEW-1..NEW-6 all HELD by
+RESOLVE's full-depth audit + third implementation written from the corner
+primitives alone; RESOLVE's two extensions (128/9 charge-sharpness frontier,
+Arm B exact-face equality `x ≡ 11 mod 16`) machine-backed; no claim-level
+disagreement anywhere in the chain. Breakthrough flag carried (CONVERGE,
+RESOLVE concurred): EVENT-FLOOR is the FIRST kill of any kind inside the
+maximal-slope band `R_K = o(K)`, landing exactly on the inter-event charge
+law the route's chronological-rate brick names as its only reopening object.
+GAP A remains OPEN — bar clauses 1 and 4 undischarged; the surviving reset
+band is `12.58·log₂K ≪ R_K = o(K)` plus the bounded-h stratum outside it;
+partial credit per the door's rule, never bar-passing. Plan done-conditions:
+A1 MET (theorem + three independent implementations, teeth red); A2 MET at
+option (i) — the named subclass kill — with the charge law posed; A3 staged
+(revised per V8); Arm B MET (sharpened to exact face equality); Arm C staged
+and verified. ATTACK-seat model attribution unreadable from the step row
+(standing operator note; not a record failure — the summary stamp governs).
+
+Gate state at REVIEW close, each run individually with printed output read
+(the full test.sh battery's evidence-leg loop runs merge-inherited legs
+measured in tens of minutes — per-gate confirmations run instead, the
+103.x/125.1 precedent; no finish gate this iteration): tools ledger --check
+(up to date), tools reflint (no issues), tools display-gate (offending: 0),
+wiki lint math (no issues; the auto-created event_system.mutations index
+desc filled), wiki lint memory (no issues), lint.sh exit 0; the five NEW
+drivers run fresh at their filed locations this seat (printed `RESET EVENT
+SYSTEM PASS`, `EVENT FLOOR EFFECTIVE PASS`, `RESET READOUT PASS`, `RESOLVE
+EVENT SYSTEM PASS`, `INDEPENDENT CHECKS PASS`, each exit 0, outputs carded
+under evidence/out/); the eleven prior drivers untouched by this iteration
+and green per the 125.1 record. Filings: the event-system section +
+EVENT-FLOOR + sibling comparison on the route page; chain item 4 frontier
+update + second cheap test; Arm C scope edits (three spots); four stale
+L683 tier labels corrected to the live tier 2; the PENDING door proposal
+staged; evidence cards for five drivers + two JSONs + the mutations dir.
+Radio: results + door-adoption judgment request posted to the parent
+(`B3A60A6F`, p6).
+
+Fingerprint token (computed after all writes, from the worktree root):
+`56e42899aca75830e78e6da1ee16cd6934396b0a`
+Command as run (NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/.fractal/main.collatz.g2p.gap_a/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T23:15:19Z
+updated: 2026-08-01T01:38:18Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -156,7 +156,16 @@ coordinate reads the depth-2 run and a mod-3 confinement invariant
 off one fresh valuation per return.  The adaptive aperiodic exact
 bulk remains the gap, now posed as the paired-demand valuation
 question and (1'): a word-uniform lower bound on the augmented
-cylinder minimum.
+cylinder minimum.  The reset-event system composes the return system
+one level up: the exact event map with its independent target-domain
+condition (the pair-only closure reading is disproved by witness),
+event-level exit tables whose entire fixed-modulus content is a mod-8
+face, the joint one-rotated-class-per-event transition readout, and
+EVENT-FLOOR — an effective, divergence-free inter-event charge law
+forcing liminf R_K/log2 K >= 12.58... on every corner-confined chain,
+the first kill inside the maximal-slope band R_K = o(K); the
+instrument is proved saturated at its constant, and the surviving
+reset band is 12.58 log2 K << R_K = o(K).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
 seed-window transfer. The exact fuel ledger welds M2 to a reload-work

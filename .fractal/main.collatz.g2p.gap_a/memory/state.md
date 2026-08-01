@@ -69,7 +69,7 @@ computational). Its standing content:
   bounded-reset realizer must be eventually periodic).
 - **Theorem D′** (summable correction — L579(vi)'s FLOOR device transported
   to return coordinates, precedent named on the page): `E_* = Σ ε_i < ∞` on
-  every corner-confined divergent orbit via L683 (tier 1); two-sided height
+  every corner-confined divergent orbit via L683 (tier 2); two-sided height
   comparison (V1)–(V3); `z_K → ∞ ⟺ Δ_K → +∞`. Does NOT narrow the
   residual (the convergent ledger already forces `Δ_K → ∞`; its content is
   the orbit-constant upgrade of D/G3's error terms).
@@ -103,8 +103,14 @@ computational). Its standing content:
   "may"); GAP A's corner obligation = every corner NT word has `t_j ≠ 0`
   i.o. OR `s_j ≠ 0` i.o. Same partition gap_b's T6/T8 reach (they read
   the gap digit, E′ the odd-run half) — cross-lane corroboration recorded.
-- **RATE-OCC + SLOW-KILL** (candidate, conditional on the strip route's
-  tier-0 cap over the tier-1 L683 dossier): on a hypothetical realizer
+- **RATE-OCC + SLOW-KILL** (candidate; the band conclusion is now strictly
+  SUBSUMED upstream — the adopted strip-kill census instrument +
+  `leads/ledger_census_power_saving` carry the wider band `c < 139/138`
+  UNCONDITIONALLY, any grammar, on tier-1 MASTER (L10(a′)/L115(i)) +
+  tier-2 FLOOR, sharp exponent δ2 = 138/139; our transported form remains
+  the sharp per-word occupancy constant in return coordinates — the
+  scope-honesty note on the route page is a standing filing duty until
+  applied): on a hypothetical realizer
   `F(J) = #{K: Δ_K ≤ J} ≤ 32(H+1)2^{199H/200}(J+1)2^{199J/200} + 2^{29}`,
   `J ≥ 29` (sharp constant); contrapositive kills every word with eventual
   profile `Δ_k ≤ c·log₂(k+M)+O(1)`, `1 < c < 200/199`, at the (TAIL-KILL)
@@ -136,6 +142,52 @@ computational). Its standing content:
   pair density 1/7 per return (1/28 double-counted reset-1). Size half
   walled by W′; congruence half subject to the mod-2^k brick — a
   coordinate and a sieve, not a kill.
+- **The reset-event system** (candidate; the pair-only refutation at
+  disproved): events = anchors with `v₂(X+5) = 4` (r ≥ 1); zero-runs
+  deterministic between them.  (E-map) `w⁺ = 3^{2h−1}a` where
+  `t = 1+3^r u = 2^{3h}a`; (E-domain) the target must ALSO satisfy
+  `v₂(3w⁺−1)` even — INDEPENDENT of the paired demand (the pair-only
+  closure reading is DISPROVED: X = 619 → w⁺ = 33, v₂(98) = 1; fails in
+  1044/1562 blocks below 2^20).  (E-aff) exact event affine law with
+  compounded deposit `9^h − 8^h` (in t coordinates `4^ρ − 3^ρ`, (E-Bgen));
+  the event cascade is a REGROUPING of W′ — coordinates, no new
+  constraint.  (E-demand) target validity ⟺ `v₂(9^h a −1)` even;
+  (E-F2) mod-8 exit table (`a ≡ 3,7 (8)` death; `a ≡ 5 (8)` survives with
+  r⁺ = 1 exactly; `a ≡ 1 (8)` the unbounded branch via LTE
+  `v₂(9^h−1) = 3+v₂(h)`); mod-12/24 pins; (E-F2c) the run length enters
+  the demand as a rotating congruence (`ord(9 mod 2^k) = 2^{k−3}`);
+  (E-READOUT) the JOINT one-rotated-class-per-event transition dictionary
+  (bit-cost = strength bought; F4 at the joint level — sieve, not a
+  kill).  (E-B1) the B=1 residual enemy is ONE integer recursion
+  `t_{i+1} = (3^{2h_i+1}a_i + 1)/4` with demands `v₂(t_i) ∈ 3Z≥1` and
+  `a_i ≡ 5 (mod 8)`.
+- **EVENT-FLOOR (the headline kill — first kill inside the maximal-slope
+  band)**: on EVERY corner-confined chain (divergent or not, cycles
+  included, effective constant from the anchor):
+  `R_K ≥ log_{q*}(K/B) − 1`, `liminf R_K/log₂K ≥ 1/log₂q* = 12.5807991…`,
+  `q* = 1 + α/3`.  Kills `R_K = o(log K)` — strictly inside `R_K = o(K)`,
+  the band OCC-DICHOTOMY proves unreachable by occupancy — with a
+  maximal-complexity creature (`p_r(n) = 2^n`) inhabiting the killed
+  class.  Proof: charge `2^{3h} ≤ (16/15)3^r u ≤ z/10` (sharp infimum
+  128/9, witness X = 38827) composed with the elementary value cap
+  `z+8 ≤ (9/8)^k(z_0+8)` (9/8 exactly sharp) — multi-horizon, NOT the
+  W′-walled single-horizon trade; no D′, no L683, no divergence.
+  SATURATED at its constant (feeding back any sublinear reset floor
+  reproduces the same floor; beating it needs Ω(K) resets — outside the
+  band).  This IS a theoremic inter-event charge law — the exact object
+  the chronological-rate brick and the parent's UNADOPTED
+  event_stream_reload_floor name; parent judgment on adoption requested
+  (radio B3A60A6F).  Surviving reset band: `12.58·log₂K ≪ R_K = o(K)`
+  plus the bounded-h stratum outside it.
+- **Sibling comparison (band_deficit_partition §8)**: the two coordinates
+  share exactly ONE face — their d=2 gap-one face IS our depth-2 anchor
+  face, literally `x ≡ 11 (mod 16)` (`Y = z+4` conjugates their block to
+  `Y⁺ = 9Y/8` = (Y3)); their d=3 face is `x ≡ 7 (mod 32)`, corner-exit;
+  their immune `(2+ε_j,1)` family meets GAP A only at ε ≡ 0 (already
+  killed); their RULING transports ONLY the negative conclusion (the
+  whole GAP A corner is sub-critical/immune to the archimedean channel)
+  — independent cross-lane corroboration that chain item 4's Φ_j → ∞ is
+  the residual.  No kill transports.
 - **Settled verdicts**: Ψ-composition EXACT at V=2 (every corner index is
   H2_2; the `t = 7` of dead_route_probes is the return-window lift
   `3 + 4·1`, NOT DICT's shift; does not reopen condition 2 — the dodge
@@ -154,14 +206,27 @@ computational). Its standing content:
   inference from occupancy dead by explicit countermodel (theorem-grade
   brick proposed to the door); the occupancy instrument family priced to
   its exact frontier (OCC-FLOOR/OCC-DICHOTOMY — sub-floor caps restate the
-  target; the maximal-slope aperiodic band is unreachable by the family).
-- **Evidence**: eleven deterministic stdlib drivers green at the filed
+  target; the maximal-slope aperiodic band is unreachable by the family);
+  the event-charge instrument SATURATED at 12.5807991… (rate refinements
+  of the charge buy nothing; theorem-grade for the recursion); the
+  pair-only closure reading DISPROVED (X = 619 — (E-domain) is an
+  independent demand); the divergence-blindness lesson: an instrument
+  whose statement survives deleting the divergence hypothesis is a priori
+  limited to what is true of corner cycles too (EVENT-FLOOR holds for
+  cycles and saturates logarithmically — the second cheap kill test, now
+  on the route page).
+- **Evidence**: sixteen deterministic stdlib drivers green at the filed
   location (main.py, corner_law.py, return_system.py,
   mod8_return_criterion.py, dead_route_probes.py, two_completion_seed.py,
   digit_cover.py, window_rate_floor.py — the sharp-cap certificate form,
-  occ_reach.py, y_coordinate.py, probe_paired_demand.py); carded outputs
-  under evidence/out/. y_coordinate's card notes: internal JSON keys swap
-  the (Y4)/(Y5) numbering; the histogram is a visit tally, not a density.
+  occ_reach.py, y_coordinate.py, probe_paired_demand.py, and the
+  event-system five: event_system.py, event_floor_effective.py,
+  reset_readout.py, resolve_event_system.py — the third implementation
+  from the ADM/LET primitives alone — and independent_checks.py); carded
+  outputs under evidence/out/. y_coordinate's card notes: internal JSON
+  keys swap the (Y4)/(Y5) numbering; the histogram is a visit tally, not
+  a density. Note: three of event_system.py's five teeth share witness
+  X = 619 (independence thinner than the count — recorded on its card).
 
 GAP A is OPEN. Bar clauses 1 (full quantifier) and 4 (L260/L261 aperiodic
 bulk) FAIL/OPEN; 2, 3, 5 PASS for the partial theorems. All ground gained,
@@ -176,15 +241,21 @@ odd-valuation demand forever while diverging; equivalently `Φ_j → ∞` on
 every corner NT word. Next-pose material, in the route page's priority
 order:
 
-0. **The paired-demand valuation question** ((RUN2), the sharpest
-   per-return statement of the door's demand on record): whether
-   `v ≥ 3 ∧ v ≡ 0 (mod 3)` on the ONE fresh valuation `v = v₂(1+3^r u)`
-   per return fails i.o. on every corner NT word. This IS the corner
-   obligation in the x+5 coordinate — not a surrogate — but it
-   concentrates the whole demand in one valuation per return and bears on
-   the maximal-slope band (`R_K = o(K)`) that no occupancy instrument can
-   reach. Standing obstructions exactly: mod-2^k brick, W′ wall, and the
-   parent-owned inter-event charge law (event_stream_reload_floor).
+0. **The surviving band after EVENT-FLOOR**: the event system answered the
+   inter-event charge-law obstruction in value coordinates (the clock
+   inequality is now a filed theoremic charge law; `R_K = o(log K)` is
+   dead) and the pair-only closure reading is DISPROVED ((E-domain) is an
+   independent per-event demand). The frontier is now the band
+   `12.58·log₂K ≪ R_K = o(K)` plus the bounded-h stratum outside it:
+   the saturation fence proves no value-size cap at events reaches it —
+   the next instrument needs a genuinely different input. On the table
+   for it: (E-READOUT)'s exact per-event dictionary (the seed's 2-adic
+   digits must spell the entire future `(r_i, h_i)` stream, one rotated
+   class per event, while the value grows at drift `Σ(αh_i − βr_i)`) and
+   the two-completion pinch read at the event clock; both cheap kill
+   tests (fixed-precision; divergence-deletion) bind any candidate.
+   The (RUN2) paired-demand question remains the per-return form;
+   standing obstructions: mod-2^k brick, W′ wall, saturation fence.
 1. **Condition (1′)** (the replacement of the walled condition 1): a
    word-uniform pointwise lower bound on the augmented cylinder minimum
    (RATE's object `n_min^+`) — equivalently, by (SER-ret), a word-uniform
@@ -198,7 +269,11 @@ order:
    adversary's only freedom is the seed. Frontier fact: off periodic tails
    the two completions of the series are independent; the only known
    agreement mechanism is a closed form; no bounded-horizon route can work
-   (shift-invariance).
+   (shift-invariance). The B=1 subface now also has the event-clock form:
+   ONE map `t_{i+1} = (3^{2h_i+1}a_i + 1)/4` with per-step demands
+   `v₂(t_i) ∈ 3Z≥1` and `a_i ≡ 5 (mod 8)`, constant deposit 1/4 in the
+   composed telescope (a W′ regrouping — cleanest enemy coordinates on
+   record).
 2. Reopening condition 2 (Theorem E's Φ-form): an exact lower bound on
    Φ_j/Z_j from bounded resets plus NT. E′ sharpened the conditional side
    (each firing worth `2^{N_j−2}` of Z), not the hypothesis. The Ψ lead's
@@ -215,12 +290,17 @@ order:
    (non-promotable subclass ground — words with reset mean above
    (1−p*)/p* already die free by (V3), Thue–Morse included);
    chronological Δ_K floors derived from occupancy (dead by explicit
-   countermodel — reopening needs an inter-event charge law, the parent's
-   pen, never an occupancy refinement); occupancy/rate refinements below
-   polynomial-in-q per-block caps (fenced by OCC-FLOOR/OCC-DICHOTOMY);
+   countermodel — the charge-law reopening is now USED: EVENT-FLOOR is
+   the legal chronological R_K floor; further occupancy refinements stay
+   dead); occupancy/rate refinements below polynomial-in-q per-block caps
+   (fenced by OCC-FLOOR/OCC-DICHOTOMY); rate refinements of the event
+   charge `2^{3h} ≤ z/10` (SATURATED — same constant from any sublinear
+   feedback; even the sharp 128/9 changes only the additive term);
    the parent's event_stream_reload_floor counting sub-problem
    (run-cluster overlap / quotient reset — the collapse probe stalls
-   exactly there; ownership boundary, radio findings up instead).
+   exactly there; ownership boundary, radio findings up instead — the
+   adoption judgment on OUR value-coordinate charge law is now with the
+   parent, radio B3A60A6F).
 
 Off-charge lead routed to the parent: the cycle-side Diophantine window
 (`R_p/p − c` pinned in `(0, ~2.1/z_min]` on a corner cycle of return period
@@ -229,11 +309,23 @@ pose the cycle case; no rung).
 
 ## Standing duties
 
-- Door page = parent's pen; the door-edit proposals are inline on the route
-  page ("Proposed door edits"); never edit the door. The door page, THE BAR,
-  and every banked-ground carrier this lane consumes (PT, the archimedean
-  budget, stabilization_bridge, the b_N dictionary clauses, the pincer
-  item-5 ground) stand unchanged on the current mainline.
+- Door page = parent's pen; never edit the door. The staged door-edit
+  proposals were ADJUDICATED ACCEPT and EXECUTED at the parent's pen: the
+  door now carries the bar-reading clarification (no adaptive adversary on
+  the eventually-exact branch; clause 1 quantifies over positive integers;
+  GAP A's remaining obligation = no corner-confined divergent positive
+  integer), the GAP-A banked-ground additions (periodic exact-skeleton
+  kill, corner valuation laws, depth-2 return system with mod-8 face +
+  reset price + DICT weld — full statements of record on OUR route page),
+  and the x-mod-2^k automaton brick (witness: our corner_law.py census).
+  Future door edits are fresh proposals, staged the same way. A NEW
+  proposal is PENDING at the parent's pen (route page, "New proposals"
+  subsection): EVENT-FLOOR to partial-credit ground + the event-charge
+  saturation brick, with the adoption judgment on the
+  event_stream_reload_floor condition requested by radio (B3A60A6F).
+  THE BAR and every banked-ground carrier this lane consumes (PT, the
+  archimedean budget, stabilization_bridge, the b_N dictionary clauses,
+  the pincer item-5 ground) stand unchanged.
 - Mint nothing; row-worthy results radio the parent.
 - Race: gap_b runs GAP B on the same door under OR terms; the risk
   asymmetry (GAP A hard-equivalent vs GAP B sufficient-only) is with the
@@ -252,18 +344,30 @@ pose the cycle case; no rung).
   mod-2 earmark — re-arm headroom exists for a lane that is landing; post
   real trajectory.
 - Foundation tiers moved: **L582 is tier 2** (kernel + fidelity-confirmed
-  non-author audit — first tier-2 on divergence ground); L683 now carries
-  its Lean kernel name (`Collatz.L683.claim`), tier 1 unchanged. **L647 is
-  tier 1** in the live ledger (promoted after surviving pool7's verify
-  cycle) — Theorem E's weld consumes it at that tier; a promotion, not a
-  refutation, so no stale-pointer radio flag owed (the 103.3/L582
-  precedent). See consumption_discipline for the pool7 verdicts and the
-  L645(T1) flag.
+  non-author audit — first tier-2 on divergence ground); **L683 is tier 2**
+  (kernel `Collatz.L683.claim` + fidelity-confirmed non-author audit, the
+  504-line fidelity report merged) — the D/G3/D′ ledger and Theorem D′ now
+  stand on tier-2 FLOOR. **L647 is tier 1** in the live ledger (promoted
+  after surviving pool7's verify cycle) — Theorem E's weld consumes it at
+  that tier. All promotions, not refutations, so no stale-pointer radio
+  flags owed (NODE.md's pointer block still reads L683 tier 1). See
+  consumption_discipline for the pool7 verdicts and the L645(T1) flag.
 - New L528-adjacent pages worth a priced skim before the next pose:
   `routes/psi_shift_escape_display` (Ψ-slot exact escape-rate display over
   the DICT/moved-corner frame — possibly a lever for Theorem E's Φ/Z form),
   `routes/reprice_by_s_discriminator`, `routes/event_stream_reload_floor`,
-  `leads/pd_predecessor_closure` (research's C0 on t1 rows).
+  `leads/pd_predecessor_closure` (research's C0 on t1 rows). Read and
+  folded: `leads/ledger_census_power_saving` (unconditional power saving
+  s > 138/139, any grammar; KS-LEDGER pays L565's conclusion — subsumes
+  our RATE-OCC band, see that entry) and `leads/band_deficit_partition`
+  (every partition route carries a non-archimedean obligation Φ_j → ∞ on
+  a non-empty word class — independent corroboration of chain item 4; §8's
+  z = x+1 block recursion is the sibling coordinate to (RUN2)'s Y = X+5;
+  the immune (2+ε_j,1) family is a concrete enemy family to compare against
+  the corner face). `event_stream_reload_floor` standing is now explicit on
+  the L528 index: open, UNADOPTED, "until an inter-event cluster charge law
+  is posed theoremically" — the parent-owned obstruction our priority-0
+  item names; still radio-up territory.
 - Display-gate note: the `L527 leads/corridor_family_dimension` display
   repairs are reconciled upstream (the parent's copy carries them; the
   merge kept the parent's digits).

@@ -28,21 +28,30 @@ desc: |
   off one fresh valuation per return.  The adaptive aperiodic exact
   bulk remains the gap, now posed as the paired-demand valuation
   question and (1'): a word-uniform lower bound on the augmented
-  cylinder minimum.
+  cylinder minimum.  The reset-event system composes the return system
+  one level up: the exact event map with its independent target-domain
+  condition (the pair-only closure reading is disproved by witness),
+  event-level exit tables whose entire fixed-modulus content is a mod-8
+  face, the joint one-rotated-class-per-event transition readout, and
+  EVENT-FLOOR — an effective, divergence-free inter-event charge law
+  forcing liminf R_K/log2 K >= 12.58... on every corner-confined chain,
+  the first kill inside the maximal-slope band R_K = o(K); the
+  instrument is proved saturated at its constant, and the surviving
+  reset band is 12.58 log2 K << R_K = o(K).
 tags: []
 sources:
   - https://doi.org/10.1080/00029890.1985.11971528
   - https://doi.org/10.4153/CJM-1996-060-x
 status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-07-31T23:00:31Z
+updated: 2026-08-01T01:38:18Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Eleven independent exact-arithmetic drivers for the route's candidate
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/_index|evidence/]]: Sixteen independent exact-arithmetic drivers for the route's candidate
 theorems: the valuation/renewal identities, forced-letter law, series
 identity and all-period census legs (main.py); the corner valuation
 laws with the exhaustive confinement census (corner_law.py); the
@@ -57,9 +66,18 @@ COVER window-partition census (digit_cover.py); RATE-OCC's weld and
 occupancy transport with the sharp-cap crossing certificate
 (window_rate_floor.py); the occupancy floor, BLOCK-MEET, profile
 dictionary and reach ladder (occ_reach.py); the (RUN2) depth-2 run
-law and mod-3 confinement invariant (y_coordinate.py); and the
-general-r paired demand (probe_paired_demand.py).  Deterministic,
-stdlib only, byte-identical JSON across runs.
+law and mod-3 confinement invariant (y_coordinate.py); the
+general-r paired demand (probe_paired_demand.py); and the
+reset-event system's five — the event census with (E-map)/(E-domain),
+the sibling comparison and the creature certificates
+(event_system.py); EVENT-FLOOR's elementary cap, effective charge,
+clock inequality and the (E-F2) tables and pins
+(event_floor_effective.py); the (E-F2c) rotation table
+(reset_readout.py); the third implementation from the ADM/LET
+primitives alone with (E-READOUT) and the B=1 telescope
+(resolve_event_system.py); and the code-independent census
+cross-check (independent_checks.py).  Deterministic, stdlib only,
+byte-identical JSON across runs.
 
 ***
 
@@ -75,7 +93,11 @@ those coordinates the later stratum makes the completion pair literal (the
 convergent ledger and the 2-adic realizer are the two evaluations of one
 rational seed series), walls the coercive height-inequality shape at theorem
 grade, and sharpens the escape display to the corner-sharp rate — coordinates
-and a wall, not the adaptive kill.
+and a wall, not the adaptive kill.  The reset-event stratum then composes the
+return system one level up and lands EVENT-FLOOR, the first kill inside the
+maximal-slope band (`R_K = o(log K)` is dead on every corner-confined chain,
+effectively and without a divergence hypothesis) — a named subclass, never
+the bar.
 
 ## Target and mechanism
 
@@ -536,6 +558,383 @@ exhaustive under `2·10^7`) and `probe_paired_demand.py` (exhaustive over all
 208,329 admitted `v_2 = 4` anchors under `2·10^7`, resets to `r = 9`; run
 outcomes 29,761 completed / 14,883 die-at-5 / 7,440 die-at-6; the density
 bookkeeping exact on `2^{19}` odds).
+
+### The reset-event return system and its inter-event charge law
+
+**Ladder rung: candidate proof awaiting adversarial audit for every infinite
+statement below (tier 0); the census and finite certificates are
+computational evidence; the one refutation is disproved by exact witness.**
+
+Call a depth-2 return anchor `X` a **reset event** when `r = 0` fails there,
+i.e. when `v_2(X+5) = 4` exactly; by `(Y2)` the zero-resets are the anchors
+with `v_2(Y) >= 5`, so the corner chain is a sequence of events separated by
+zero-runs.  Write `X = 16w - 5` (`w` odd), `e = v_2(3w-1) = 2r`,
+`u = (3w-1)/2^{2r}` — so `e` even is exactly (ODD) at this anchor and
+`r >= 1` is automatic — and `t = 1 + 3^r u`, `v = v_2(t)`.
+
+**(E-map) The exact event-to-event map.**  Suppose the block completes, i.e.
+`v = 3h` with `h >= 1` (the paired demand).  Write `t = 2^{3h} a`, `a` odd.
+Then the block is `(r, 0^{h-1})` and the next `v_2(Y) = 4` face is exactly
+
+```
+w+ = 3^{2h-1} a ,        X+ = 16 w+ - 5 .
+```
+
+*Proof.*  `Y_1 = 6(1+3^r u) = 6 · 2^{3h} a` by the paired demand, so
+`v_2(Y_1) = 3h+1`; `(Y3)` multiplies `Y` by `9/8` and drops `v_2` by exactly
+3 per zero-return, so the descent `3h+1, 3h-2, ..., 4` takes exactly `h-1`
+hops (none at valuation 5 or 6, matching `(Y5)`), and
+`Y+ = (9/8)^{h-1} 6 · 2^{3h} a = 48 · 9^{h-1} a = 16 · 3^{2h-1} a`.  ∎
+
+**(E-domain) The target-domain condition is independent of the paired
+demand.**  `X+` sits on the valuation-four face by construction, but it is a
+valid event only when the corner's odd-valuation invariant survives the hop:
+`e+ := v_2(3w+ - 1)` must be **even**.  `w+` is odd, so `e+ >= 1` always and
+"even" is the whole condition.  **The reading "confinement iff `v >= 3` and
+`v = 0 (mod 3)` at every event" is DISPROVED** (exact finite witness): at
+`X = 619`, `(w,r,u) = (39,1,29)`, `t = 88`, `v = 3`, `h = 1`, `a = 11`, so
+`w+ = 33` and `v_2(3·33-1) = v_2(98) = 1`.  Below `2^20` there are 1,562
+completed blocks and the target fails (E-domain) in 1,044 of them — the
+common case, not a boundary pathology.  The filed paired-demand block law is
+untouched: it governs admission and completion of the intervening zero-run,
+not validity of the next event face.
+
+**Correct event-level equivalence.**  After discarding the finite prefix
+before the first event, an infinite return chain is corner-confined iff, for
+every `i >= 0`: `w_i` satisfies (E-domain) (defining `r_i, u_i`);
+`v_2(1+3^{r_i}u_i) = 3h_i` for an integer `h_i >= 1`; and
+`w_{i+1} = 3^{2h_i-1} odd(1+3^{r_i}u_i)`.  Events recur without appeal to
+R3/C4: `(Y3)` drops `v_2(Y)` by exactly 3 per zero-return and `(Y1)` needs
+`v_2(Y) >= 4`, so every zero-run has length exactly `(v_2(Y)-4)/3`, finite.
+
+**(E-aff)/(E-lowbit) The event affine law.**  With `h_i = K_{i+1}-K_i`,
+`r_i = r_{K_i}`,
+
+```
+2^{2r_i+3h_i} z_{i+1} = 3^{r_i+2h_i} z_i + 2^{2r_i+3}(9^{h_i} - 8^{h_i}) ,
+```
+
+and for the event-scale integer `A_i = Q_i z_i`
+(`Q_i = prod_{j<i} 2^{2r_j+3h_j}`),
+
+```
+A_{i+1} = 3^{r_i+2h_i} A_i + 2^{v_2(A_i)}(9^{h_i} - 8^{h_i}) .
+```
+
+*Proof.*  Compose `lambda(r_i)` with `h_i-1` copies of `lambda(0) = 9/8`; the
+`h_i` literal `+1` deposits compound to `sum_{j<h_i}(9/8)^j =
+8((9/8)^{h_i}-1)`; `v_2(A_i) = v_2(Q_i) + 2r_i + 3`.  ∎
+
+**Scope, stated so the weld is not over-read.**  The cascade
+`Q_n z_n = P_n z_0 + C_n`, `C_n/P_n = sum_{i<n} Q_i c_i / P_{i+1}`, is exactly
+the grouping of the filed W′ seed series by event block.  **It is a
+regrouping of W′, not an independent constraint**, and buys no new leverage —
+only coordinates.  The one thing it does name exactly is the sign-site at
+event scale: the compounded charge is the positive odd integer `9^h - 8^h`
+multiplying the incoming low bit.
+
+**(E-demand) The target demand in closed form.**  Since `3^r u = 2^{3h}a - 1`,
+
+```
+3^{r+2h} u + 9^h - 8^h  =  8^h (9^h a - 1)  =  2^{3h}(3w+ - 1) ,
+```
+
+so target validity is exactly `v_2(9^h a - 1)` even, and then
+`2r+ = v_2(9^h a - 1)`.  This is the event-level face of the door's demand.
+
+**(E-F2) The event-level exit alternative — the demand's entire fixed-modulus
+content is `a mod 8`.**  Lifting the exponent gives `v_2(9^h - 1) = 3 + v_2(h)`
+exactly.  With `s = v_2(h)` and `A = v_2(a-1)` (`A = infinity` iff `a = 1`),
+`9^h a - 1 = a(9^h - 1) + (a-1)` gives
+
+| `a mod 8` | `v_2(9^h a - 1)` | outcome |
+| --- | --- | --- |
+| `3` | `1` | exit (odd valuation) |
+| `7` | `1` | exit |
+| `5` | `2` | **admitted**, `r+ = 1` exactly |
+| `1` | `>= 3` | admitted iff `min(A, 3+s)` is even; the unbounded-valuation branch |
+
+and on the `a = 1 (mod 8)` branch: `A < 3+s` gives `v_2 = A`; `A > 3+s` gives
+`v_2 = 3+s`; `A = 3+s` gives `v_2 >= 4+s` and is not a function of `(A,s)`
+(the boundary case is inhabited — 184 blocks below `2^20` — and its value is
+genuinely free: witness `X = 15979`, `h = 1`, `a = 281`, `v_2 = 5`).  Two
+exact death tests fall out: `a = 3 (mod 4)` kills the chain outright, and `h`
+odd with `a = 1 (mod 16)` kills it.
+
+**3-adic pin, and the mod-24 face on the `B = 1` subface.**
+`t = 1 + 3^r u = 1 (mod 3)` and `2^{3h} = 2^h (mod 3)` give `a = 2^h (mod 3)`
+at every completed block.  With the necessary `a = 1 (mod 4)` this pins `a`
+to one class mod 12 at every event of an infinite chain (`1` for even `h`,
+`5` for odd `h`); and on the residual `B = 1` subface, where `a = 5 (mod 8)`
+is forced at every event, to **one class mod 24** (`13` for even `h`, `5`
+for odd `h`).  This is the event-level twin of the return-level "one class
+of four, two bits per return, mod 24 with the automatically spent 3-adic
+side": the mod-`2^k` brick applies to it exactly as filed, so it is a sieve
+and a coordinate, not a kill.
+
+**(E-B1) The `B = 1` residual enemy is one explicit integer recursion.**  On
+the subface with all resets in `{0,1}`, put `t_i = 1+3u_i`,
+`h_i = v_2(t_i)/3`, `a_i = t_i/2^{3h_i}`.  Then
+
+```
+t_{i+1} = ( 3^{2h_i+1} a_i + 1 ) / 4 ,
+```
+
+and corner confinement is exactly `v_2(t_i) in 3Z_{>=1}` and
+`a_i = 5 (mod 8)` at every `i`; divergence is
+`sum_i (alpha h_i - beta) -> +infinity`.  Integrality is automatic
+(`3^{2h+1} = 3 (mod 4)`).  The literal `+1` fires once per event and is the
+compounded deposit in `t` coordinates.  This removes the return clock from
+the residual enemy: the subface is the orbit of one map under two exact
+per-step demands.
+
+**(E-Bgen) General-`r` event form.**  With
+`rho_i := r_{i+1} = v_2(9^{h_i}a_i - 1)/2`,
+
+```
+t_{i+1} = ( 3^{2h_i + rho_i} a_i + (4^{rho_i} - 3^{rho_i}) ) / 4^{rho_i} ,
+    t_i := 1 + 3^{r_i} u_i = 2^{3h_i} a_i .
+```
+
+The division is exact (`v_2(9^h a - 1) = 2rho` exactly) and the event deposit
+is the **positive odd integer `4^rho - 3^rho`**.  At `rho = 1` this is
+(E-B1).  So the event sign-site has two exact readings: `9^h - 8^h` in
+`z`/`A` coordinates, indexed by the run length; `4^rho - 3^rho` in `t`
+coordinates, indexed by the next reset.
+
+**(E-F2c) The run length enters the demand as a congruence.**
+`v_2(9^n - 1) = 3 + v_2(n)` gives `ord(9 mod 2^k) = 2^{k-3}` for `k >= 3`.
+Hence for every `rho >= 1`
+
+```
+r+ = rho   <=>   a = 9^{-h} (1 + 2^{2rho})   (mod 2^{2rho+1}) ,
+```
+
+one class of `a` mod `2^{2rho+1}` whose position rotates with
+`h mod 2^{2rho-2}` and depends on nothing else about `h`.  The
+admitting-class count equals the `h`-period at every `rho` (verified to
+`rho = 6`: periods `1, 4, 16, 64, 256, 1024`).  At `rho = 1` the period is
+`1`, so the class is fixed — exactly why the `B = 1` subface has the
+unconditional `a = 5 (mod 8)` face and the mod-24 pin, and why no `rho >= 2`
+face does.  `(RUN2)`'s note reads the depth-2 run two ways — a size
+consequence, walled by W′'s corollary, and a mod-3 congruence half, subject
+to the mod-`2^k` brick.  This is a **third** reading: `h` enters the
+admission demand itself, as a congruence modulo a power of two that rotates
+the admitting deposit class.  Since `rho` is unbounded, the family is a
+congruence at no fixed modulus — `(F4)` reproduced at event level — so the
+mod-`2^k` brick applies exactly as filed and this is a coordinate and a
+sieve, not a kill.
+
+**(E-READOUT) The complete one-step transition readout.**  This is the JOINT
+form of (E-F2)'s exit table and (E-F2c)'s rotation — their statements are
+its two marginals — and the event-level completion of (F3).  At a completed
+event block `(r, u, h, a)` (`t = 1 + 3^r u = 2^{3h} a`), for every `rho >= 1`
+and `V >= 1` (`v_2(t+) >= 1` always):
+
+```
+(r+, v_2(t+)) = (rho, V)
+  <=>  a = 3^{-(2h+rho)} (3^rho - 4^rho + 2^{2rho+V})   (mod 2^{2rho+V+1}) .
+```
+
+**One rotated congruence class encodes the entire next-state demand** — reset
+and fresh valuation jointly; the next block completes iff `V in 3Z_{>=1}`,
+i.e. `h+ = V/3`.  The class depends on `h` exactly through
+`h mod 2^{2rho+V-2}`, taking `2^{2rho+V-2}` distinct positions; its shadow
+mod `2^{2rho+1}` is (E-F2c)'s class; at `rho = 1` its shadow mod 8 is `5` for
+every `(h, V)` — the `B = 1` mod-8 face is the shadow of every deeper demand,
+so the demands NEST.
+
+*Proof.*  `D := 3^{2h+rho} a + 4^rho - 3^rho = 3^rho(9^h a - 1) + 4^rho`.  If
+`v_2(9^h a - 1) < 2rho` then `v_2(D) < 2rho`; if `> 2rho` then
+`v_2(D) = 2rho`; if `= 2rho` then `9^h a - 1 = 2^{2rho} u+` gives
+`D = 2^{2rho} t+`.  So for `V >= 1`, `v_2(D) = 2rho + V` is equivalent to the
+joint demand; and it says `D = 2^{2rho+V} (mod 2^{2rho+V+1})`, which the odd
+multiplier `3^{2h+rho}` inverts to one class of `a`.  The `h`-dependence is
+through `9^{-h}`, of exact order `2^{(2rho+V+1)-3}` by
+`v_2(9^n - 1) = 3 + v_2(n)`.  ∎
+
+**Pricing note (pay-as-you-go).**  The demand's bit-cost equals the strength
+it buys: `2r+ + v_2(t+) + 1` pinned bits purchase the next state `(r+, h+)`;
+summed over `n` events this reproduces C4's cylinder exponent
+`3K + 2R + O(n)`.  As `(rho, V)` is unbounded the family is a congruence at
+NO fixed modulus — (F4) at the joint level — so the mod-`2^k` brick applies
+exactly as filed: **a sieve and a coordinate, not a kill**.  Its forward
+value: the seed's 2-adic digits must spell the entire future `(r_i, h_i)`
+stream through this dictionary, one rotated class per event, while the value
+grows at drift `sum(alpha h_i - beta r_i)` — the two-completion pinch with an
+exact per-event dictionary on the 2-adic side.
+
+**B = 1 constant-deposit telescope (remark grade — a W′ regrouping).**  On
+the `B = 1` subface the event map in `t` coordinates has CONSTANT deposit:
+`t_{i+1} = mu_i t_i + 1/4`, `mu_i = 3^{2h_i+1}/2^{3h_i+2}`; integer per-edge
+form `2^{3h_i+2} t_{i+1} = 3^{2h_i+1} t_i + 2^{3h_i}` (292 edges checked),
+composing to
+
+```
+t_n 2^{3H_n+2n} = 3^{2H_n+n} t_0
+   + sum_{j<n} 3^{(2H_n+n)-(2H_{j+1}+j+1)} 2^{3H_{j+1}+2j} ,  H_j = sum_{i<j} h_i
+```
+
+(42 literal composed streaks checked).  Its two-completion double reading is
+the filed W′/H seed series specialized to the subface — **a regrouping, no
+new constraint**, recorded because it is the cleanest coordinate the residual
+enemy admits: single parameter stream `(h_i)`, constant deposit, demands =
+(E-complete) plus the `gamma_{1,V}` classes of (E-READOUT).
+
+### EVENT-FLOOR — a logarithmic inter-event charge law
+
+**Ladder rung: candidate proof awaiting adversarial audit; tier 0.**  Let
+`R_K = sum_{k<K} r_k`, `alpha = 2 log2 3 - 3`, `q* = 1 + alpha/3`.
+
+**Theorem EVENT-FLOOR.**  On **every corner-confined chain** — divergent or
+not, cycles included — with `z_0` at the chain's first depth-2 anchor and
+`C := log2((z_0+8)/10)`, `B := K_0 + C/alpha`,
+
+```
+R_K >= log_{q*}(K/B) - 1   for every K >= 1 ,
+liminf_K R_K / log2 K >= 1/log2 q* = 12.5807991235... .
+```
+
+In particular no corner-confined chain has `R_K = o(log K)`.  The constant is
+**effective**: `B` is computed from the anchor.
+
+*Proof.*  (i) Events recur, as above.  (ii) *Value cap.*  `(C-rec)` is
+`z_{k+1} = lambda(r_k) z_k + 1` with `lambda(r) = (9/8)(3/4)^r <= 9/8`, so
+`z_{k+1}+8 <= (9/8)(z_k+8)` and `log2 z_k <= alpha k + log2(z_0+8)`.  (iii)
+*Charge at one event.*  `2^{3h_i} a_i = 1 + 3^{r_i}u_i` with `a_i >= 1`;
+`(F1)` gives `u_i >= 5` and an event has `r_i >= 1`, so `3^{r_i}u_i >= 15`
+and
+
+```
+2^{3h_i} <= 1 + 3^{r_i}u_i <= (16/15) 3^{r_i}u_i
+          = (16/15)(1/8)(3/4)^{r_i} z_{K_i} <= z_{K_i}/10 .
+```
+
+(iv) *Compose.*  `3 h_i <= alpha K_i + C`, i.e. `K_{i+1} <= q* K_i + C/3`;
+since `z_0 >= 40` by `(F1)`, `C > 0` and iterating gives `K_i <= B q*^i`.
+(v) *Invert.*  For `K_i <= K < K_{i+1}` the `i` events below `K` each carry
+`r >= 1`, so `R_K >= i`, while `K < K_{i+1} <= B q*^{i+1}`.  ∎
+
+*Sharpness of (iii).*  The proven constant `z/10` is safe but not sharp: the
+exact infimum of `z/2^{3h}` over completed event blocks is `128/9 =
+14.222...`, approached (never attained) along the family `r = 2, a = 1, h`
+even (`u = (2^{3h}-1)/9`; the congruence restricts to `h = 4 (mod 6)`),
+first witness `X = 38827`; `a = 1` is impossible at `r = 1`
+(`2^{3h} mod 9 in {1, 8}` never gives `u = 2 (mod 3)`).  Improving 10 to any
+constant `< 128/9` changes only `C`, not the floor's constant — and by the
+saturation fence below nothing above `128/9` is available either.
+
+**Why this is not W′'s walled single-horizon trade.**  (iii) alone is a
+size-versus-valuation statement and is walled by W′'s corollary.  Force
+enters only by applying it at **successive** event times against the value
+cap, producing the recursive clock inequality `K_{i+1} <= q* K_i + C/3`,
+whose conclusion concerns the number of reloads before every chronological
+horizon, not the odd part at one horizon.  This is the inter-event charge law
+the chronological-rate brick names as its only reopening object.  It is a
+**subclass kill, not GAP A**: profiles such as `R_K ~ sqrt K` — this route's
+own frontier witness — are untouched.
+
+**Creature test.**  The killed class is not periodic-core debris.
+Concatenate all `2^n` binary `n`-words into `B_n` and place it at
+`S_n = 2^{E_n}` with `E_n >= n^2(Q_n+1)`, `Q_n` the cumulative ones through
+`B_n`.  Then `R_K/log2 K <= Q_n/E_n <= 1/n^2 -> 0`, `p_r(n) = 2^n` for every
+`n` (hence aperiodic), `Delta_K = alpha K - o(log K)` so the word is `NT`
+with a convergent ledger, and the expanded corner code (`0 -> 2`, `1 -> 21`,
+uniquely parsed at each `2`) has factor complexity `>= 2^n` at length `2n`.
+Every finite prefix is an inhabited corner cylinder by C4; EVENT-FLOOR says
+no positive realizer inhabits all of them.
+
+**Frontier — the instrument is saturated; do not re-walk it.**  Let `phi` be
+nondecreasing with `phi(K) = o(K)` and suppose one adds the hypothesis
+`R_K >= phi(K)`.  The recursion improves only to
+`K_{i+1} <= q* K_i - (beta/3)phi(K_i) + C/3`, whose extremal solution still
+satisfies `K_{i+1}/K_i -> q*` (the correction is `o(K_i)`), so the floor it
+yields has the **same** constant `1/log2 q*`.  Beating `12.5807991235...`
+from (iii) therefore requires a reset floor that is `Omega(K)` — outside the
+enemy band `R_K = o(K)` by definition.  (Theorem-grade for the recursion; the
+wider reading "no iteration of this instrument" is prose judgment.)  Two
+consequences for this route's next pose: rate refinements of (iii) buy
+nothing, and — since EVENT-FLOOR needs no divergence hypothesis and holds for
+corner cycles — an instrument whose statement survives the removal of
+divergence is *a priori* limited to what is true of corner cycles too.  The
+route's standing diagnosis, that a successful theorem must couple the moving
+2-adic demand to divergence itself, is confirmed rather than displaced.
+
+**Sign, twin, ghost, wall.**  The `+1` enters as `t = 1+3^r u`, then as every
+term of the positive geometric charge `1 + 9/8 + ... + (9/8)^{h-1}`, and
+finally as the odd positive coefficient `9^h - 8^h` (equivalently
+`4^rho - 3^rho` in `t` coordinates); at actual branch failure the door's
+separate margin account `m_0 + S_N >= 2^{H_N}` remains the strict exit.
+Twin: the twin coordinate is `X - 5` and its realized `3x-1` cycle sits at
+`(r,u) = (0,1)`, where the event clock is empty, so no event floor
+transports — the deposit's sign is exactly what separates.  Ghost: L34 has no
+corner anchor or return system and exits before `(Y1)`, so it has neither
+event states nor (E-aff).  Wall: (iii) alone is walled; the multi-horizon
+composition is not, and it reaches only the stated subclass, leaving
+L260/L261's adaptive aperiodic bulk open.
+
+**Evidence** (all five drivers deterministic, stdlib-only, exact-arithmetic,
+exit 0; commands in the reproduction block below): `event_system.py` (the
+census — 10,922 event sources below `2^20`, 1,562 completed blocks walked
+literally against the corner map, targets valid/invalid 518/1,044, 1,562
+affine and 518 low-bit checks, the sibling comparison, the creature
+certificates; 5 mutation teeth); `event_floor_effective.py` (the elementary
+value cap at 1,638 anchors, the effective charge, the (E-F2) tables and
+mod-12/24 pins, the event-stream clock inequality with zero violations; 7
+teeth, incl. `ef_ratio` red at `X = 123` — the `9/8` in (ii) is exactly
+sharp — and `ef_drop_r` red at `X = 38827`); `reset_readout.py` ((E-F2c):
+`ord(9 mod 2^k) = 2^{k-3}` for `3 <= k < 64`, the rotation table to
+`rho = 6`); `resolve_event_system.py` (the third implementation, written
+from the ADM/LET primitives alone: census agreement, (E-READOUT) on all 518
+valid targets with six exact rotation-period certificates, the B=1 telescope
+on 292 edges + 42 streaks, the value cap exact at 15,427 anchors; 6 teeth,
+incl. `charge_129_9` red exactly at `X = 38827`); `independent_checks.py`
+(the second, code-independent census reproduction).
+
+### Sibling-coordinate comparison (band_deficit_partition §8)
+
+**Ladder rung: the face equalities are proved (three one-line congruences);
+the comparison verdicts are partial results.  Tier 0; the sibling lead is
+consumed as in-area ancestor-chain ground (inform + compose, never above its
+rung).**
+
+The sibling lead `leads/band_deficit_partition` §8 uses `z = x+1` with block
+map `z+ = ((3/2)^d z + 1)/2` and admissibility `v_2(z) in {2,3}`; its
+explicit immune binary family has `d in {2+eps_j} in {2,3}`.  The GAP A
+corner has `d in {1,2}`, also gap one, so the alphabet intersection is
+`{2}` — and at `d = 2` the two coordinates are literally the same face:
+
+- **(B-weld, proved.)**  At `d = 2` the sibling block is `x+ = (9x+5)/8`;
+  under `Y = x+5 = z+4` this is exactly `Y+ = 9Y/8` — the filed `(Y3)`.
+- **(B-faces, proved.)**  Gap one forces an odd block output, and
+  `(9x+5)/8` odd `<=> x = 11 (mod 16)`: the sibling `d=2` gap-one face IS
+  the corner depth-2 anchor face, the same residue class.  The other
+  `v_2(x+1) = 2` class, `x = 3 (mod 16)`, is the corner's gap-`>=2` exit and
+  is a gap-one block source of NEITHER coordinate (its sibling `d=2` output
+  is even).  The sibling `d=3` gap-one face is `x = 7 (mod 32)`, entirely on
+  the corner exit class `7 (mod 8)` — outside GAP A.
+- **(B-intersection.)**  Restricting the sibling family `(2+eps_j, 1)` to
+  the corner forces `eps = 0` at every index — the constant-depth-2
+  skeleton, already killed: `Y_n = (9/8)^n Y_0` forces `8^n | Y_0` for every
+  `n`, hence `Y_0 = 0`, `x = -5` (the filed R3/C4 constant-tail kill, not
+  new ground).  The sibling's sparse THEOREM-S witnesses use unbounded
+  depths and are also disjoint from the depth-`<=2` corner.
+- **(B-transport.)**  The sibling RULING transports only the negative
+  conclusion: its THEOREM B (bounded block depths force sub-criticality and
+  eventual immunity to N1/R2) applies to every GAP A corner word (depths
+  `<= 2`, NT + convergent ledger + H2_2 supply its scope fence), so **the
+  whole GAP A corner sits on the RULING's sub-critical/immune side** —
+  including the maximal-slope band.  It transports no subclass kill.  It
+  independently corroborates this route's own conclusion: the surviving
+  obligation is the non-archimedean `Phi_j -> infinity`, chain item 4 —
+  cross-confirmed from two independent coordinates.
+
+Evidence: the sibling legs of `event_system.py` (16,384 `d=2` + 8,192 `d=3`
+literal gap-one edges below `2^18`, the 30,246-check multi-edge walk with
+longest prefix `56487 -> 95323 -> 107239 -> ...`, nine constant-`d=2` finite
+cylinders; the `intersection_d3` tooth) and `resolve_event_system.py` [R10]
+(all three mod-16/32 classes swept below `2^18`; `sibling_d3_weld` tooth red
+at `x = 7`).
 
 ### What this makes of GAP A
 
@@ -1051,7 +1450,7 @@ z_K -> infinity  iff  Delta_K -> +infinity.             (V3)
 `eps_i = log2(1 + 1/(z_i - 1))` with `z_i - 1 = 3(X_i - 1)/2`, so
 `eps_i <= 2/(3(X_i-1) ln 2) <= 4/(3 X_i ln 2)` (using `X_i = 11 (mod 16)`,
 hence `X_i >= 11 >= 2`).  The return anchors are odd points of the orbit, and
-[[spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 1 read
+[[spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 2 read
 live) makes the reciprocal sum over the odd points of a divergent positive
 orbit converge; a subsum of positive terms converges with it.  Summing
 `(D-step)` gives `log2(z_K/z_0) = Delta_K + E_K` with `0 < E_K <= E_*`. ∎
@@ -1524,9 +1923,11 @@ COVER names the aperiodic bulk's finite-support condition and kills nothing.
 ### RATE-OCC — WINDOW-FLOOR in return coordinates
 
 **Ladder rung: candidate proof awaiting adversarial audit (tier 0;
-conditional on `window_floor_strip_kill`'s tier-0 pose over the tier-1 L683
-dossier).**  On a hypothetical positive realizer put `B = z_0 + S_infinity`,
-`H = ceil(log2 B)`, `a = 199/200`.  For every integer `J >= 29`,
+conditional as originally posed on `window_floor_strip_kill`'s cap over the
+L683 dossier — see the upstream-subsumption note below for the condition's
+current standing).**  On a hypothetical positive realizer put
+`B = z_0 + S_infinity`, `H = ceil(log2 B)`, `a = 199/200`.  For every
+integer `J >= 29`,
 
 ```
 F(J) := #{K : Delta_K <= J}  <=  32(H+1)2^{199H/200}(J+1)2^{aJ} + 2^29 .
@@ -1539,8 +1940,22 @@ one has `2^{aM} = 2^{aJ}2^{aH}` exactly (`199M = 199J + 199H`), so replacing
 `c = 251/250` crossing certificate first fires at `m = 15749` with the sharp
 constant against `m = 15949` with the discarded one.)
 
+**Upstream subsumption, stated at current scope.**  RATE-OCC remains this
+route's candidate transport of WINDOW-FLOOR into the return coordinate; its
+value is the explicit per-word occupancy function and its sharp
+`32(H+1)2^{199H/200}` orbit constant.  Its band conclusion is no longer
+conditional load-bearing ground.  The GRADED+ADOPTED census instrument on
+`routes/window_floor_strip_kill`, together with
+`leads/ledger_census_power_saving`, unconditionally excludes every
+band-locked profile `c < 139/138`, in any grammar, from every divergent
+positive orbit.  Since `200/199 < 139/138` (exactly:
+`139/138 - 200/199 = 61/27462 > 0`), that upstream result strictly subsumes
+SLOW-KILL's band `c < 200/199`.  Nothing here upgrades RATE-OCC's own rung
+or transfers the upstream result to a higher tier than its live sources
+warrant.
+
 Indeed W′ gives `z_K = 2^{Delta_K}(z_0 + S_K)` with `0 < S_K <= S_infinity`
-(D′, off L683's tier-1 row) and `z_K - X_K = (X_K-1)/2 >= 0`; hence
+(D′, off L683's row — tier 2 read live) and `z_K - X_K = (X_K-1)/2 >= 0`; hence
 `Delta_K <= J` puts the distinct orbit point `X_K` below `2^{J+H}`.  Summing
 the one-orbit WINDOW-FLOOR cap through that block and using `2^{-a} <= 3/4`
 (which reduces to the exact integer fact `3^{200} >= 2^{201}`) gives the
@@ -1574,9 +1989,12 @@ It kills every eventual profile `Delta_k <= c log2(k+M) + O(1)` with
 `Delta_{k_0+k} - Delta_{k_0} = c log2(k + (M+k_0)) + O(1)` is again a band
 profile, so the kill meets `(TAIL-KILL)`'s "no positive integer realizes any
 suffix" — without this step the kill does not connect to the door's form.
-Combined with the convergent ledger (which excludes `c <= 1`), **the entire
-at-most-logarithmic band below the L683 exponent is now closed**, and the
-surviving logarithmic rate starts exactly at `200/199`.
+Internally, RATE-OCC plus the convergent ledger (which excludes `c <= 1`)
+closes the return-coordinate band `1 < c < 200/199` at this route's
+candidate rung.  Upstream, that conclusion is strictly subsumed: the adopted
+census/LEDGER-CENSUS chain closes every band-locked `c < 139/138` in any
+grammar.  Thus `200/199` remains the sharp reach of this *transported
+per-word occupancy formula*, not the live frontier for the band itself.
 
 The band is inhabited by an explicit corner word: `c = 251/250`, `M = 16`,
 `f_k = c log2(1+k/M)`, `r_k = 0` when `Delta_k <= f_k` else `1`.  The
@@ -1685,14 +2103,19 @@ priced: nothing more is available from them until a per-block cap becomes
 polynomial in `q`, and even then the near-maximal-slope aperiodic band stays
 out of reach.  This is a fence with a proof; it kills no word and claims no
 bar credit.  Evidence: `occ_reach.py` (four legs, five discriminating
-mutations).
+mutations).  The wider upstream census does not alter OCC-FLOOR or
+OCC-DICHOTOMY: those statements price what a per-block occupancy cap can
+infer from the function `F(J)`, while LEDGER-CENSUS is a different,
+grammar-universal input.  The chronological-rate countermodel, the
+sub-floor-is-the-target ruling, and the maximal-slope reach obstruction all
+stand unchanged.
 
 ## End-to-end chain and open gap
 
-1. **HELD — L683 + L325(e)** (tier 1, scope exactly as stated on those
-   rows).  Divergence supplies `(F)` and `NT`; hence PF-H2-minus is equivalent
-   to L528 on this tier-1 ground.  This fixes the residual class and buys the
-   subcritical exclusion in B3.
+1. **HELD — L683 + L325(e)** (L683 tier 2, L325 tier 1, scope exactly as
+   stated on those rows).  Divergence supplies `(F)` and `NT`; hence
+   PF-H2-minus is equivalent to L528 on this verified ground.  This fixes the
+   residual class and buys the subcritical exclusion in B3.
 2. **HELD — band_to_digit_transfer (E)/(E3), parity_transfer_law, and the
    plus-lane core of shift_coordinate_constant2_kill §1** (in-area tier-0
    composition).  The pooled audit left PT's one-hop law and the plus-lane
@@ -1725,6 +2148,9 @@ mutations).
    itself.  The cheap kill test for any candidate invariant: does it
    distinguish two anchors agreeing to any fixed 2-adic precision?  If not,
    it is a fixed-precision argument and the mod-`2^k` brick applies.
+   Second cheap test: does the candidate's statement survive deleting the
+   divergence hypothesis?  If it does, it is true of corner cycles too, and
+   by EVENT-FLOOR's example such instruments saturate logarithmically.
    The exact residual `B = 1` enemy profile, every clause forced: resets
    `r_k in {0,1}` with the full F3+F4 demand; NT/convergent ledger;
    `Delta_K -> +infinity` with `sum_K 2^{-Delta_K} < infinity` (the critical
@@ -1739,7 +2165,16 @@ mutations).
    `(TAIL-KILL)` quantifier), while `c <= 1` was already dead by the
    ledger.  By W′'s corollary, no single-horizon size-versus-valuation
    coupling reaches this class — the live shapes are (1′) and reopening
-   condition 2 in the stretch subsection.
+   condition 2 in the stretch subsection.  The **reset** profile is likewise
+   no longer free at the bottom: EVENT-FLOOR gives
+   `liminf R_K/log2 K >= 12.5807991235...` on every corner-confined chain,
+   so the residual profile satisfies `R_K -> infinity` at least
+   logarithmically and the subclass `R_K = o(log K)` is dead.  The surviving
+   reset band is `12.58 log2 K << R_K = o(K)`, whose lower end is the
+   maximal-slope stratum that OCC-DICHOTOMY prices as unreachable by
+   occupancy.  On the `B = 1` subface the whole residual is now one explicit
+   integer recursion, (E-B1): `t_{i+1} = (3^{2h_i+1} a_i + 1)/4` with
+   `v_2(t_i) in 3Z_{>=1}` and `a_i = 5 (mod 8)` at every `i`.
 
 The contiguous held/candidate prefix warrants only the periodic-subclass and
 even-valuation-subclass kills.  The open gap carries the whole adaptive
@@ -1968,6 +2403,47 @@ coordinate and a sieve, not a kill.  Its forward value is that it splits the
 door's per-return demand into a bit count (`v >= 3`) and a congruence
 (`v = 0 (mod 3)`) on the ONE fresh valuation `v = v_2(1+3^r u)` per return.
 
+### New proposals (PENDING adjudication at the parent's pen)
+
+Add to the door's partial-credit ground:
+
+> **EVENT-FLOOR — the first kill inside the maximal-slope band (GAP A lane,
+> tier-0 candidate).** In the filed depth-2 return coordinates, define a
+> reset event as an anchor with `v_2(X+5) = 4` (equivalently `r >= 1`).
+> Composing the one-event completion inequality `2^{3h} <= (16/15) 3^r u`
+> with the elementary value cap `z_k + 8 <= (9/8)^k (z_0+8)` gives the
+> inter-event clock inequality `K_{i+1} <= (1 + alpha/3) K_i + C/3` and
+> hence, on **every** corner-confined chain (divergent or not, with an
+> effective constant), `R_K >= log_{q*} K - O(1)`,
+> `liminf R_K/log2 K >= 12.5807991235...`.  This kills the adaptive
+> aperiodic subclass `R_K = o(log K)`, which carries an explicit
+> maximal-complexity creature (`p_r(n) = 2^n`), strictly inside the
+> maximal-slope band `R_K = o(K)` that the occupancy dichotomy prices as
+> unreachable.  Partial credit only: **bar clauses 1 and 4 remain open** —
+> the general adaptive aperiodic bulk is untouched, and profiles such as
+> `R_K ~ sqrt K` survive.  The instrument is proved saturated at its
+> constant (feeding back any sublinear reset floor reproduces the same
+> logarithmic floor), so it is banked ground, not a lane to widen.  See
+> `routes/gap_a_mod8_branch_criterion/`.
+
+Add to the standing bricks (never re-walked):
+
+> **The event-charge instrument is priced to its frontier.** A value-size
+> cap at the event composes across event times to exactly one floor,
+> `R_K >= (1/log2 q*) log2 K - O(1)`, and no iteration or bootstrap improves
+> the constant: any sublinear reset floor fed back changes only the additive
+> term.  Beating it needs an `Omega(K)` reset floor, which is outside the
+> enemy band by definition.  Also: the law needs no divergence hypothesis
+> and holds for corner cycles, so it cannot by itself reach a class that a
+> corner cycle could inhabit.
+
+Judgment the parent owes (radioed): whether this value-coordinate floor
+meets the L528 index's adoption condition for `event_stream_reload_floor`
+("open, UNADOPTED ... until an inter-event cluster charge law is posed
+theoremically"), given that it does not price that route's own
+quotient-reset coordinate.  No claim id is requested; this route mints
+nothing.
+
 Do not change the door status or bar.
 
 ## Evidence and reproduction
@@ -2017,6 +2493,20 @@ gap_a_mod8_branch_criterion/evidence/probe_paired_demand.py \
   --limit 20000000 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/out/probe_paired_demand.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_system.py --limit 1048576 \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/event_system.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/event_floor_effective.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/reset_readout.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/resolve_event_system.py \
+  --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/out/resolve_event_system.json
+python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
+gap_a_mod8_branch_criterion/evidence/independent_checks.py
 ```
 
 Both drivers are deterministic, standard-library-only, exact-arithmetic, and

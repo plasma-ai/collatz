@@ -1,0 +1,19 @@
+COMMAND: /Users/aturner/.pyenv/versions/plasma/bin/python3 /Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py --limit 1048576 --mutation intersection_d3 --output math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/event_system.json
+EXIT: 1
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 459, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 427, in main
+    mutation_run(args.limit, args.mutation)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 391, in mutation_run
+    scan_band_comparison(min(limit, 1 << 16), name)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/event_system.py", line 288, in scan_band_comparison
+    assert d in (1, 2), (x, d, g, xn)
+           ^^^^^^^^^^^
+AssertionError: (7, 3, 1, 13)
