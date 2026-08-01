@@ -97,6 +97,20 @@ Thus `N_n!=0` and
 v_2(N_n)=v_2(b)+n v_2(c)+v_2(r)+\omega D s^n.        \tag{3}
 \]
 
+The threshold `Ds^n>v_2(r)` is needed only to dominate later coefficients
+of unknown 2-adic size. If the remainder is 2-adically primitive at its
+leading coefficient — `v_2(r_j)>=v_2(r)` for every `j>omega` — then for
+every `n>=1`
+
+\[
+v_2(r_jq_n^j)\ge v_2(r)+jDs^n
+ >v_2(r)+\omega Ds^n,
+\]
+
+so the leading term is uniquely minimal, `N_n!=0`, and (3) holds with no
+threshold. The statement's primitivity clause consumes exactly this
+remark; the closing argument below uses only the threshold form.
+
 At the ordinary real place, `0<q_n<1`, so `|B(q_n)|` and `|A(q_n)|`
 are bounded by their coefficient sums. The finite sums `U_n` are bounded
 in absolute value by the convergent real series

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T18:16:25Z
-updated: 2026-08-01T02:24:47Z
+updated: 2026-08-01T03:56:26Z
 ---
 
 # memory
@@ -23,9 +23,12 @@ theta/Tschakaloff (banked threshold and escape strip), Mahler/doubling
 tower/cascade (raw grammar decided escaping; the non-termwise
 repackaging question open).
 
-[[state|state]]: Terminal state of the digit-forcing door program: the fixed bar is met
-at claims L696--L699, author-recorded tier 0; the door remains open
-pending the pooled fresh-context pass; no children are at sea.
+[[state|state]]: Estate map of the digit-forcing door program at its finish: the bar is
+met at claims L696--L699 (author-recorded tier 0, one statement
+re-quantified at its own chain's witness), the door remains open pending
+the root's staged pooled fresh-context pass, no children exist, and the
+sponsor's wind-down order is executed. Start-here for the next leg at
+the bottom.
 
 [[verify_pool|verify_pool]]: The pooled fresh-context verification docket for claims L696--L699:
 five staged mathematical statements, their row mapping, the exact

@@ -46,6 +46,16 @@ Verification priority is refutation-first:
   large-`n` unique-minimum condition, the common denominator ledger, and the
   `n v_2(c)` versus `n log_2|c|` bookkeeping.  Keep the open
   `q=2^alpha/3^beta`, `alpha!=beta`, question outside the theorem.
+  AUDIT AID (own-chain, from the 141.3 refutation pass): the audit subject
+  is the card's CORRECTED statement — the valuation sentence is scoped to
+  `Ds^n > v_2(r)` with a 2-adic-primitivity sufficiency clause (proof
+  appended to `_proof.md`); the threshold is real, witnessed exactly at
+  the cell `s=2, p=1, c=-12, L=3, D=1, n=1` (exact `v_2 = 24` against the
+  unscoped formula's `22`; four independent methods agree, one per seat).
+  Primitivity of L697's remainder (checked `g in {1,2,3,4,7}`) is what
+  licenses L697's own all-`n` claim, and L696's core first-route pair is
+  primitive as well — the seam between the general theorem and the two
+  instance cards is closed by that clause.  The Y2(3) rider is unchanged.
 
 The filed deterministic legs are L696 `main.py` (16 checks) and `widened.py`
 (13 checks), L697 `main.py`, L698 `main.py`, and L699 `main.py` (5 checks).

@@ -168,11 +168,21 @@ front's pen; this door works the branch, and relate-backs travel by radio).
   non-archimedean divergence question for `Phi_j` that this door serves. The
   grammar-collapse frontier now supplies both divergence shells; this is a
   cross-front use of the tier-0 package, never a tier promotion.
+  Independently, the tier-0 candidate THEOREM G on L528's
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement digit ledger]]
+  finds that, on its bounded-gap family, the named quasi-affine/Mahler
+  grammar reaches exactly the eventually-periodic codes. This other-shell
+  result informs, but does not support, the periodic-gap reach frontier
+  above.
 - *Where the next push enters.* First, the staged independent fresh-context
   audit of L696--L699, prioritizing the separation between 2-adic rational
   equality and real coefficient bounds, the exact cleared exponents
   `5D2^{n−1}` / `11D2^{n−1}` and their tightness, and the Padé
-  existence-and-nonvanishing step at general auxiliary degree. In parallel,
+  existence-and-nonvanishing step at general auxiliary degree. The
+  forced-collar family `R > √L3`, with its seed quantifier eliminated, is a
+  candidate concentrated digit-forcing instance: it has no filing at this
+  pen, and its `Q2`-equivalence one-pager is the admission test before
+  adoption or ranking by the door's next tenant. In parallel,
   the **collapse frontier**, not the margin: decide whether the tower word
   `w*`'s zero-exponent grammar closes under a finite integer Mahler grammar
   `H = P + cH(x^s)`, and if it does not, state the exact grammar

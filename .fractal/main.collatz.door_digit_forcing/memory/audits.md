@@ -278,3 +278,138 @@ the w* genre closure travel as frontier prose and radio content, not
 claims; the w* brick is lead-adjacent prose at the door's pen with its
 reopening condition stated (non-termwise exact repackaging preserving the
 +1 sign-site).
+
+## 141.3
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — this session's stated
+identity, seat 06-REVIEW.
+
+Timestamp: Sat Aug  1 03:48:49 UTC 2026
+
+Central claim: the confirm-and-close refutation pass — (1) L699's
+general-auxiliary-degree Padé existence/nonvanishing joint and (2) the
+2-adic-versus-real place seam across L696/L697/L699 both SURVIVED the posed
+refutation (no break; candidate-proof rung unchanged, no tier asserted),
+and the pass's one positive finding: the L699 card's `For n>=1` valuation
+sentence is a statement-fidelity defect — false at an exact sub-threshold
+witness cell — harmless to the theorem, repaired by re-quantification plus
+the sufficiency clause CRITERION (P) (2-adic primitivity of the Padé
+remainder).
+
+Verdict: **SURVIVED** — not refuted by this pass (own-chain hygiene, no
+tier asserted). Refutation attempt at this seat: (a) fresh independent
+witness computation, method FOUR (no code shared with the attack driver,
+CONVERGE's two instruments, or RESOLVE's check):
+`tmp/review_141_3/witness_review.py`, printed output read this pass — the
+pair `B=-1+12x+144x^3`, `A=-x+24x^2-144x^3` at cell
+`s=2, p=1, c=-12, L=3, D=1` is a valid Padé datum (`ord(BH-A)=7=L+M+1`),
+`r=20736` with `v2(r)=8`, primitivity violated at `j=8` (`v2(R_8)=6<8`),
+exact `v2(R(q_1))=24` against the card formula's `22` (sub-threshold
+`Ds=2<=8`), and the formula exact above threshold at `n=4` (`120=120`);
+`FAILURES: none`. (b) Hand-walk of the amendment's replacement text: the
+above-threshold clause is the proof's own unique-minimum argument
+(`j>=omega+1` gives `v2 >= v2(r_j)+jDs^n > v2(r)+omega*Ds^n` exactly when
+`Ds^n > v2(r)`); the (P) clause is sufficient at every `n>=1`
+(`v2(r_j)>=v2(r)` plus `jDs^n > omega*Ds^n`); the "if moreover" phrasing
+asserts sufficiency only — RESOLVE's two drafting corrections (trailing
+period, biconditional removed) are both real and both fixed in its splice
+block. (c) One filed driver re-run from a digest-checked scratch copy
+(`e00d07c9…72e073` matching the committed
+`L699/evidence/main.py` exactly): printed `5 checks, 0 failures`.
+(d) Committed surfaces match audits.md ## 141.2's subject: the
+periodic_gap_family_reach lead is on disk with its evidence, and the door
+page carries the w* raw-genre closure prose (walked at PLAN this
+iteration). No break found anywhere; the severity-upgrade adjudication
+(ATTACK's "no failing witness" vs CONVERGE's exact witness) is settled in
+CONVERGE's favor on my own evidence.
+
+Record integrity: all three records stamped `141.3` at the canonical
+paths (stale 141.2 predecessors archived by their seats under `prev/`,
+nothing adopted); CONVERGE model stamp `claude-opus-5` matches the
+deployed 04-CONVERGE pin, RESOLVE `claude-fable-5` matches 05-RESOLVE;
+ATTACK's serving model remains unattributable from the activity rows
+(step pinned `codex/gpt-5.6-sol`; codex.err places a codex agent inside
+the window) — the same record gap as 141.2, carried, not a stamp failure.
+Containment divergence (plan named `tmp/attack_141_3/` etc., seats used
+the step canon's `tmp/attack/` etc.) adjudicated by all three seats the
+same way: containment wins; recorded as plan-authoring calibration, not a
+defect. G3 of the plan's finish gate: SATISFIED (no break survived
+CONVERGE; my pass concurs).
+
+Adjudication notes: (1) The finish-gate battery fact, adjudicated at
+this seat: the authoritative log `tmp/review_141_2/battery_141_2.log`
+ends `gate battery: all green` / `test.sh exit: 0` (4,468 lines; process
+complete) — G1 of the plan is SATISFIED as written. NO relaunch is owed,
+and none is made: the 141.2 relaunch precedent applied because that
+iteration's filings added new evidence legs to the battery's touched
+set; this iteration's filings are prose-only — no evidence leg, driver,
+or driver input changed, so the leg set and every leg's bytes are
+identical to what the green log witnessed — and every file-dependent
+gate (tools ledger + --check, wiki update/lint on math, reflint,
+display-gate) was re-run green AT THIS SEAT after the filing writes
+(`INLINE GATES: all green`, this session). A relaunch would add no
+information, would re-churn the probe-output JSONs after the
+fingerprint (breaking COMMIT's re-run by construction), and would
+re-open the mid-wait session-death mode that blocked 141.2's finish.
+The two probe JSONs currently modified in the tree are the green
+battery's own churn and commit with the iteration, per the standing
+141.2 charge. (2) Filing decisions
+at this pen, per the verdicts: the L699 amendment FILES from RESOLVE's
+corrected splice block (a fidelity repair our own chain owes before the
+pooled pass spends verifier attention on it — the wind-down order's
+"cheap owed repairs land now" concurs), with the two-line (P) argument
+appended to the card's `_proof.md` so the new clause is claim-complete;
+frontier drafts 1 and 3 FILE on the door page (corpus-law PASS at two
+seats); draft 2 is HELD (dead citation on this branch — its substance
+travels in the completion radio's outstanding-items line and the estate
+map, and it becomes filable when g1's 134.1 merges through the root's
+tree). (3) The p9 WIND-DOWN ORDER (BA01EC3F, sponsor-directed) is read
+and in force at this seat: no spawns/re-arms (none planned), file
+everything valuable from scratch (executed via the filings above; the
+refutation record's durable content lands in this entry and the plan
+post-mortem, the rest recorded discarded), estate map at
+memory/state.md (this seat), DRAINED radio to the operator at COMMIT
+(staged in the radio annotation). (4) CRITERION (P) is routine 2-adic
+bookkeeping — both detached seats flag "no breakthrough" and this seat
+concurs; it lands inside L699's card, no new claim, no id minted.
+
+### Fingerprint addendum (141.3, computed after all writes)
+
+Audited-state token, computed LAST — after the four tracked filings
+(L699 `_index.md` re-quantification + `_proof.md` primitivity remark,
+door-page frontier insertions, `math/lemmas.md` regeneration), the
+memory fold (state.md estate map, verify_pool audit aid, this ledger),
+the radio-draft 141.3 annotation, and the plan post-mortem:
+**`f52528cb6b7c2e15b93ba9c6d0b3dac55030a7b1`**.
+
+This is the hash of the LIVE uncommitted surface (no mid-iteration
+commit this iteration): the tracked math/ diff — the four filed pages,
+the regenerated ledger, and the green battery's own churn of the two
+tschakaloff probe JSONs — with node memory and the node tree excluded
+by the command itself. COMMIT re-runs the command byte-for-byte from
+the worktree root BEFORE committing and must reproduce exactly this
+value; any other value means a claim-bearing edit landed after this
+review and blocks the finish, never the commit.
+
+Exact command run, from the worktree root (`NODE_DIR` as exported by the
+loop, `${NODE_DIR%/*}` =
+`/Users/aturner/plasma/collatz/.worktrees/main.collatz.door_digit_forcing/.fractal`):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.door_digit_forcing/.fractal/main.collatz.door_digit_forcing/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.door_digit_forcing/.fractal/main.collatz.door_digit_forcing/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+FINISH-GATE NOTE FOR COMMIT: the gate facts are settled — G1: the
+authoritative log `tmp/review_141_2/battery_141_2.log` ends
+`gate battery: all green` / `test.sh exit: 0` (confirm with your own
+eyes; NO new battery — adjudication note (1) above); G2: this entry,
+verdict SURVIVED, this addendum; G3: satisfied at three seats. Execute
+the radio_draft.md "REVIEW 141.3 annotation" instruction set: commit
+everything (probe JSONs included), p8 completion radio to
+`main.collatz`, outbox one-liner, DRAINED radio to the OPERATOR (node
+`main`) per wind-down order BA01EC3F, then
+`fractal node finish --reason="digit_forcing door: bar met"` — same
+iteration.

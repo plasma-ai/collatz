@@ -30,9 +30,14 @@ statement: |
 
       E_n=s^(n-1)(Ls+deg P).
 
-  Under rationality of `H(q)`, the resulting nonzero integer has
-  2-adic exponential coefficient `omega*s` and ordinary-height
-  coefficient `(Ls+deg P)log_2(3)`. The guaranteed ratio obeys
+  Under rationality of `H(q)`, for every `n` with `D s^n>v_2(r)`,
+  `r` the leading coefficient of `BH-A`, the resulting integer is
+  nonzero and has 2-adic exponential coefficient `omega*s` and
+  ordinary-height coefficient `(Ls+deg P)log_2(3)`; if moreover
+  every coefficient `r_j` of `BH-A` with `j>omega` has
+  `v_2(r_j)>=v_2(r)` (2-adic primitivity at the leading
+  coefficient), the threshold is unnecessary and every `n>=1`
+  qualifies. The guaranteed ratio obeys
 
       omega*s/(Ls+deg P)
         >= (2L+1+floor(deg(P)/s))*s/(Ls+deg P),
