@@ -1,0 +1,43 @@
+CONVERGE 3.15 reach-cell checker (independent of tmp/attack)
+log_2(3) in ~(1.584962500721,1.584962500721)
+
+[F4(4,4,1,1)] K=2 A=4 C=2 ell=4 t=C/A=1/2 rho=A/M=2/3
+    DIV*=True  H1=True (pd residues [1], sigma*=[3])  VW=PASS
+    gamma~0.053605369643  Gamma(4,0)~0.117217781463  rate~0.056641667147  ceiling~0.132782218537
+[F4(2,5,2,3)] K=2 A=4 C=2 ell=4 t=C/A=1/2 rho=A/M=2/3
+    DIV*=True  H1=True (pd residues [1], sigma*=[3])  VW=PASS
+    gamma~0.053605369643  Gamma(4,0)~0.117217781463  rate~0.056641667147  ceiling~0.132782218537
+[F4(7,2,3,1)] K=2 A=4 C=2 ell=4 t=C/A=1/2 rho=A/M=2/3
+    DIV*=True  H1=True (pd residues [1], sigma*=[3])  VW=PASS
+    gamma~0.053605369643  Gamma(4,0)~0.117217781463  rate~0.056641667147  ceiling~0.132782218537
+[F3(4,4,1,1)] K=2 A=4 C=2 ell=3 t=C/A=1/2 rho=A/M=2/3
+    DIV*=True  H1=True (pd residues [1], sigma*=[3])  VW=PASS
+    gamma~0.053605369643  Gamma(3,0)~0.152872911617  rate~0.056641667147  ceiling~0.180460421716
+[F3(2,5,2,3)] K=2 A=4 C=2 ell=3 t=C/A=1/2 rho=A/M=2/3
+    DIV*=True  H1=True (pd residues [1], sigma*=[3])  VW=PASS
+    gamma~0.053605369643  Gamma(3,0)~0.152872911617  rate~0.056641667147  ceiling~0.180460421716
+[F3(7,2,3,1)] K=2 A=4 C=2 ell=3 t=C/A=1/2 rho=A/M=2/3
+    DIV*=True  H1=True (pd residues [1], sigma*=[3])  VW=PASS
+    gamma~0.053605369643  Gamma(3,0)~0.152872911617  rate~0.056641667147  ceiling~0.180460421716
+[P3wall] K=3 A=7 C=3 ell=6 t=C/A=3/7 rho=A/M=7/10
+    DIV*=True  H1=True (pd residues [0, 1, 2], sigma*=[4, 10, 1])  VW=FAIL
+    gamma~0.098671780612  Gamma(6,0)~0.079867118434  rate~0.109473750505  ceiling~0.086799548233
+
+schedules generated: 407  used: 407  skipped (window shorter than N0): 0  (blocks per word: 400)
+LEMMA A score normal form: 407/407 exact
+LEMMA B pd residue set:    407/407 exact
+LEMMA C clearance value:   407/407 exact
+DIV* true on 112; H1 true on 208 of 407 generated
+
+raw-definition cross-check (H1 by pd DEPTHS, DIV* by log_2 P)
+  [F4(4,4,1,1)] predicted DIV*=True H1=True | min pd depth early=31 late=43 (grew=True) | min log_2 P on tail~1006.7 | L577(A) anchor-only record agrees=True
+  [F3(4,4,1,1)] predicted DIV*=True H1=True | min pd depth early=32 late=44 (grew=True) | min log_2 P on tail~1034.8 | L577(A) anchor-only record agrees=True
+  [P3wall] predicted DIV*=True H1=True | min pd depth early=8 late=11 (grew=True) | min log_2 P on tail~1212.6 | L577(A) anchor-only record agrees=True
+  [flat-gap-heavy (DIV* must fail)] predicted DIV*=False H1=False | min pd depth early=0 late=0 (grew=False) | min log_2 P on tail~-47859.1 | L577(A) anchor-only record agrees=True
+  [bounded depth (H1 must fail)] predicted DIV*=False H1=False | min pd depth early=0 late=0 (grew=False) | min log_2 P on tail~-8168.6 | L577(A) anchor-only record agrees=True
+  [sigma*<=0 probe] predicted DIV*=True H1=True | min pd depth early=72 late=101 (grew=True) | min log_2 P on tail~5799.3 | L577(A) anchor-only record agrees=True
+  raw cross-checks agreeing: 6/6
+MUTATION_CONTROLS_FIRED=6
+denominator-dominant probe: DIV* false (regime is vacuous)
+
+CHECKS=all stated checks passed

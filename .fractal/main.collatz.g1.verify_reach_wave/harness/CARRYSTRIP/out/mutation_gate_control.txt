@@ -1,0 +1,12 @@
+{
+  "console_tail": [
+    "ok: compatibility_transport_check.py printed \"status\": \"PASS\"",
+    "== independent_transport_audit.py",
+    "ok: independent_transport_audit.py printed \"status\": \"PASS\"",
+    "RESULT PASS -- both checkers green, both printed status PASS"
+  ],
+  "exit": 0,
+  "green": true,
+  "variant": "primary_transport_count_plus_one"
+}
+EXIT=1

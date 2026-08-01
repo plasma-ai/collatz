@@ -1,0 +1,9 @@
+== reach_cell.py --trials 400 --blocks 400
+ok: reach_cell.py -> reach_cell.txt (CHECKS=all stated checks passed)
+== threshold_chart.py
+ok: threshold_chart.py -> threshold_chart.txt (CHECKS=exact interval and certificate checks passed)
+== resolve_reach_verify.py
+ok: resolve_reach_verify.py -> resolve_reach_verify.txt (CHECKS=all stated checks passed)
+== audit_k4_reach.py
+ok: audit_k4_reach.py -> audit_k4_reach.txt (K4 AUDIT RESULT: GREEN)
+all four drivers green (closing lines verified)
