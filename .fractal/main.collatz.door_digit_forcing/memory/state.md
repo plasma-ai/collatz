@@ -32,11 +32,23 @@ the four rows, with its five statements mapped in `verify_pool`.  The door's
 bar-standing prose and cross-front consumer link are current.  Claim ids
 L700--L703 remain unused.
 
-The mathematical remainder is the tower word `w*`'s zero-exponent grammar
-closure, nonconstant gaps, the universal sub-critical problem, THEOREM NT at
-`q=2^alpha/3^beta` for `alpha!=beta`, and the package's novelty/primary-source
-audit.  Those questions belong to the root's continuing fronts; this node
-builds no further chain before the pooled pass returns.
+The tower word `w*`'s RAW zero-exponent grammar closure is decided: the raw
+series and every normalized termwise finite-residue variant provably escape
+every finite fixed-base Mahler grammar (candidate proof, tier 0 — the
+block-start defect kill recorded in the door page's collapse-frontier
+prose), so that lane now demands a genuinely non-termwise repackaging.
+Nonconstant gaps are settled in exact form by the door-ladder lead
+`periodic_gap_family_reach` (THEOREM Y1/Y2, candidate proofs, tier 0):
+every bounded gap sequence keeps the four standing hypotheses, the
+instrument applies exactly at eventual periodicity, and digit forcing
+extends to all eventually-periodic gap sequences conditional on L699 at
+its filed tier. The mathematical remainder is the non-termwise
+repackaging question and the integrality of `ν(w*)` itself, whether
+bounded-aperiodic gap words have irrational seeds, the universal
+sub-critical problem, THEOREM NT at `q=2^alpha/3^beta` for `alpha!=beta`,
+and the package's novelty/primary-source audit.  Those questions belong to
+the root's continuing fronts; this node builds no further chain before the
+pooled pass returns.
 
 No children were spawned, and nothing is at sea.  The post-pause continuation
 tranche was one iteration's worth and this graduation close-out consumed it.

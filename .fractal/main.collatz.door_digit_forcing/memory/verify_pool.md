@@ -24,6 +24,11 @@ of record as follows:
    maps to **L699**.
 5. PROPOSITION K, including the bounded-`S_t` step on the single-run side,
    maps to **L698**.
+The door-ladder lead `periodic_gap_family_reach` (THEOREM Y1/Y2) rides the
+same pass at low marginal cost: Y2's conditional half stands or falls with
+item 4's L699 audit (a refutation of the general-`L` Pade step refutes
+Y2(3) as stated), while Y1 is freestanding on L577/L601/L698 and its
+drivers (691 + 206 exact checks) re-run from the lead's `evidence/`.
 
 Verification priority is refutation-first:
 

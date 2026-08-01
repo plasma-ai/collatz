@@ -198,3 +198,83 @@ ending with the appended `test.sh exit:` line. COMMIT waits for that
 line and gates on `test.sh exit: 0` before `fractal node finish` —
 requirement #2. A red leg outside this node's pen is a finish-blocker
 to radio, not to repair.
+
+## 141.2
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — this session's stated
+identity, seat 06-REVIEW.
+
+Timestamp: Sat Aug  1 02:19:52 UTC 2026
+
+Central claim: the close-out filing package this iteration stages — the
+gap-coordinate reach pair (THEOREM Y1: every bounded gap sequence keeps
+aperiodicity, H1-TENDING, DIV*, and strict sub-criticality on `W_{D,g}`;
+THEOREM Y2: the filed Mahler instrument applies exactly when the gaps are
+eventually periodic, extending digit forcing to every eventually-periodic
+gap sequence, conditional on L699 at its filed tier) — plus the w*
+raw/normalized-termwise fixed-base grammar obstruction (the increment law
+`E_{j+R} = sE_j` on sorted finite-ray support, against
+`S_{j_i+R} − sS_{j_i} → −∞` at block starts) that the frontier deltas and
+completion radio carry.
+
+Verdict: **SURVIVED** — not refuted by this pass (own-chain hygiene, no
+tier asserted). Refutation attempt: (a) fresh re-run of BOTH staged filed
+drivers from REVIEW-scratch copies (SHA-256 `efa2d94b…35ade7` and
+`45172bcf…2e63bd` matching the staged evidence exactly), printed output
+read this pass: `691 checks, 0 failures` (Y1 battery, six families + the
+geometric-gap mutation control naming L698 sub-criticality as its failing
+predicate) and `206 checks, 0 failures` (shared-nothing telescope/grammar
+check, six telescope families + L696 coefficient specialisation + the w*
+companion table with the `r_i > R+1` threshold face visible at
+`(R,s) = (12,2), i = 10, defect +566`); both reports byte-identical to the
+staged committed outputs. (b) Hand re-derivation of the load-bearing
+steps at this seat: the B-score formulas from `t_i = S_{i−1} + G_i`
+(`B_{2m} = −D2^m + 4D − 2G_{2m}`, `B_{2m+1} = −3D2^m + 4D − 2G_{2m+1}`,
+adjacent differences checked); every-even-run-pd and the exact odd rule
+`D2^m ≤ 2g_{2m+1}`; the always-max at `B_{2m+2}` among all later scores;
+the clearance closed form `Q = 4D2^m − 2(g_{2m}+g_{2m+1})` under the
+large-m qualifier; worst-window monotonicity (coefficient `log₂3 > 0` in
+`l`) and both exact deficit certificates `9 > 8`, `27 > 16` (= L698's
+k = 2 threshold); Y2's support-closure step (`3·2^t` would put `9·2^k` in
+neither ray, so `s = 2^t`), the `v₂` differencing to `g_{i+2t} = g_i`
+(Mersenne oddness load-bearing), `P ≠ 0` via least exponent `3` vs
+`3·2^t`, and nonrationality via unbounded zero blocks against a
+fixed-order recurrence; C1's tail-ray structure (descent terminates at
+indices ≤ deg P, deduped rays disjoint, one point per ray per s-annulus,
+hence `E_{j+R} = sE_j` EXACT); C4's divergence from `Σ_{h<i} L_h =
+L_i − 32` and the `(5/3)^h` reversed window bound. No break found.
+
+Record integrity: all three records stamped `141.2` at the canonical
+paths (stale predecessors archived by their seats under `prev/`, nothing
+adopted); CONVERGE model stamp `claude-opus-5` matches the deployed
+04-CONVERGE pin, RESOLVE `claude-fable-5` matches 05-RESOLVE; ATTACK's
+serving model remains unattributable from the activity ledger — record
+gap carried forward, not a stamp failure. CONVERGE verified all six
+attack claims HELD (its own independent 206-check instrument encoded from
+live rows) and authored the CX1/CX2/CX3 lead finding; RESOLVE re-ran all
+three drivers from digest-verified copies (byte-identical reports),
+walked C1/C3/C4 and CX1/CX2 at full depth against the live L577, L601,
+L696, L698, L699 rows and THEOREM G's and w*'s live text, settled ten
+grade/fence repairs into the staged final drafts (weaker-supported-form
+rule throughout), and recommended FILE at lead form. RESOLUTION.md
+spot-check at this seat: its staged-driver digests reproduced exactly by
+my own `shasum` above, and its two re-run reports byte-match my fresh
+ones — the artifacts say what the record says.
+
+Adjudication notes: (1) The finish-gate battery fact is confirmed with my
+own eyes: `tmp/review_141_1/battery_141_1.log` ends `gate battery: all
+green` / `test.sh exit: 0` (landed 2026-08-01T01:07Z, during ATTACK). A
+fresh battery covering this iteration's filings is relaunched detached at
+this seat after the filing writes (see the finish-gate note below).
+(2) The lead files at LEAD form on the door's ladder, per RESOLVE's
+recommendation adopted at this seat: `tmp/` is git-excluded so an unfiled
+proof dies with the node; the commission routes door products to the
+door's ladder lead-first; no claim id mints, no ledger row, so the
+terminal standing rule's target (no further claim chain before the pooled
+pass) is untouched. (3) CX1/CX2 carry TWO non-author walks on this chain
+(CONVERGE authored; RESOLVE and this audit walked independently) — still
+own-chain tier 0, nothing promotes. (4) The THEOREM G reconciliation and
+the w* genre closure travel as frontier prose and radio content, not
+claims; the w* brick is lead-adjacent prose at the door's pen with its
+reopening condition stated (non-termwise exact repackaging preserving the
++1 sign-site).

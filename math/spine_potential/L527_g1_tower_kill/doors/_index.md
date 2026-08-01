@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-01T00:31:21Z
+updated: 2026-08-01T02:23:50Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -62,7 +62,9 @@ escape strip, relocating the exact obstruction from margin to the
 schedule-decidable COLLAPSE question — whether a schedule's
 zero-exponent grammar closes under a finite integer Mahler grammar.
 The concentrated open instance: beta(N) -> infinity on THEOREM T's
-tower word w* — now a grammar-closure question, not a margin
+tower word w* — its raw zero-exponent series provably escapes every
+finite fixed-base Mahler grammar (candidate proof), so the L699 route
+now demands a genuinely non-termwise repackaging; not a margin
 question; nothing archimedean reaches it.
 
 [[spine_potential/L527_g1_tower_kill/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]:

@@ -20,18 +20,24 @@ desc: |
   schedule-decidable COLLAPSE question — whether a schedule's
   zero-exponent grammar closes under a finite integer Mahler grammar.
   The concentrated open instance: beta(N) -> infinity on THEOREM T's
-  tower word w* — now a grammar-closure question, not a margin
+  tower word w* — its raw zero-exponent series provably escapes every
+  finite fixed-base Mahler grammar (candidate proof), so the L699 route
+  now demands a genuinely non-termwise repackaging; not a margin
   question; nothing archimedean reaches it.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T17:20:00Z
-updated: 2026-07-31T23:25:09Z
+updated: 2026-08-01T02:24:27Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/digit_forcing
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/_index|leads/]]: The digit-forcing door's own lead ladder: products of the door
+program filed lead-first per the door law, beside the door page
+whose frontier prose they serve.
 
 ***
 
@@ -108,8 +114,37 @@ front's pen; this door works the branch, and relate-backs travel by radio).
   The class is minimal, not contrived: repeating each run `k` times per
   level is sub-critical iff `3^k > 2^{k+1}`, i.e. iff `k ≥ 2`; the
   single-run geometric ladder is super-critical and already dead by banked
-  THEOREM R2 (L698, PROPOSITION K). The package is author-recorded and awaits
-  fresh-context audit; no novelty assertion is made.
+  THEOREM R2 (L698, PROPOSITION K). The surplus that decides sub-criticality
+  is exactly `log₂(9/8) = 2log₂3 − 3 > 0` per level on the even run of each
+  pair (and `log₂(27/16)` on the odd run) — L698's own threshold `3² > 2³`
+  at `k = 2`, the smallest positive surplus in the family. Sub-criticality
+  on this class is therefore **asymptotic, never uniform**: the exact
+  deficit dips for the first dozen-plus runs before turning permanently
+  positive (measured: run 13 at `g ≡ 1, D = 1` and at `g ≡ 3, D = 2`).
+  Statements that read `δ > 0` as an invariant of the class are false. The
+  package is author-recorded and awaits fresh-context audit; no novelty
+  assertion is made.
+- *Reach in the gap coordinate (candidate proofs, tier 0, own chain — the
+  [[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/periodic_gap_family_reach/_index|periodic-gap reach lead]]).*
+  The gap sequence may vary. For **every bounded** `g` the word
+  `W_{D,g} = Π_m 1^{D2^m}0^{g_2m}1^{D2^m}0^{g_2m+1}` keeps all four
+  standing hypotheses — aperiodic, H1 in the TENDING form, DIV*, strictly
+  sub-critical — the pd anchors being exactly the even-index runs plus
+  finitely many odd ones, with clearance
+  `Q = 4D2^m − 2(g_2m + g_2m+1) → ∞`. Boundedness is load-bearing: gaps of
+  the runs' own order break sub-criticality outright. On that family the
+  filed Mahler instrument applies **exactly when `g` is eventually
+  periodic** — at base `2` the line is eventual period two, and an eventual
+  period `p` is admitted at `s = 2^t` for any `p | 2t`; the Mersenne factors
+  `2^{g_i} − 1`, being odd, make the valuation comparison exact. Hence
+  digit forcing extends from constant gaps to **all eventually-periodic**
+  gap sequences (conditional on L699 at its filed tier), and L699's
+  "nonconstant gaps are not covered" scope note is settled in exact form.
+  Bounded-but-aperiodic gaps satisfy every hypothesis and still escape the
+  grammar: on this family the instrument's frontier is a predicate on the
+  *schedule*, not on the packet. This is instrument reach, not the door's
+  exact obstruction — an escaping schedule says nothing about whether its
+  `ν` is rational.
 - *Standing obstruction, relocated.* The universal sub-critical problem and
   the concentrated tower word `w*` remain open, but the obstruction is no
   longer absence of any pointwise non-archimedean mechanism. The
@@ -143,9 +178,28 @@ front's pen; this door works the branch, and relate-backs travel by radio).
   `H = P + cH(x^s)`, and if it does not, state the exact grammar
   obstruction (which exponent relation fails) — that statement is
   schedule-decidable and would be the bar's obstruction horn in legal form
-  on the concentrated instance. Non-constant gaps break the grammar's
-  uniformity at the `(2^{g_i}−1)` factors and are the next-nearest
-  widening.
+  on the concentrated instance. That question is now closed on the *raw*
+  presentation (candidate proof, tier 0, this door's chain): `w*`'s
+  zero-exponent series `H_*(x) = Σ_j 2^j x^{S_j}` — with
+  `−ν(w*)/2 − 1 = H_*(2/3)`, the leading `2` recording the construction's
+  single leading zero — satisfies no scalar finite fixed-base equation
+  `H = P + cH(x^s)` and escapes every normalized termwise finite-residue
+  variant. The exponent relation that fails is the sorted-support ray law:
+  any such grammar forces `S_{j+R} = sS_j` exactly on the sorted tail (and
+  `+O(1)` in the normalized variants), but at the first run `j_i` of block
+  `i` the first `R+1` word-order runs total only `O_R(κ_i) = O_R(i)` while
+  the earlier anchors alone contribute `L_i − 32` ones, so
+  `S_{j_i+R} − sS_{j_i} → −∞` for every fixed `R` and `s ≥ 2`. (The
+  hypothesis `r_i > R+1` is load-bearing: below the threshold the first
+  `R+1` runs reach the anchor and the defect can be positive — `+566` at
+  `(R,s) = (12,2)`, block 10.) A future L699 attack on `w*` must therefore
+  exhibit a genuinely **non-termwise** exact repackaging — regrouping
+  finitely many residue streams provably cannot work — state how it changes
+  the series, and preserve the `+1` sign-site. This decides the *named
+  genre*, not the integrality of `ν(w*)`, which is untouched. Non-constant gaps are settled in exact form
+  by the periodic-gap reach lead: the grammar survives exactly the
+  eventually-periodic gap sequences, and every bounded gap sequence keeps
+  the standing hypotheses.
 - *Routed approaches, graded on this ladder (own-chain judgment; no
   verification tier asserted).* Three tier-0 routes filed on L527's ladder
   are graded here. The complexity-amplification floor ranks first, and only
@@ -165,7 +219,7 @@ front's pen; this door works the branch, and relate-backs travel by radio).
   has length one, so `h` vanishes at every one-run start of `w*`, and
   window-`η` is invariant along a run, so the reduced-height criterion
   collapses to the archimedean deficit at every window of `w*` — where that
-  deficit runs the wrong way (`δ ≍ (4/3)L_i` at the anchors, THEOREM N1(5),
+  deficit runs the wrong way (`δ ≍ (4log₂3−5)L_i` at the anchors, THEOREM N1(5),
   and linearly in position at every window, the word's ones-density tending
   to one). Any revival of the pullback route must first exhibit a
   sub-critical `H1 ∧ DIV*` schedule carrying cofinal all-one windows of

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T18:16:25Z
-updated: 2026-08-01T00:32:45Z
+updated: 2026-08-01T02:24:47Z
 ---
 
 # memory
@@ -19,8 +19,9 @@ the audited-state fingerprint appended after all writes.
 
 [[genre_map|genre_map]]: The door's territory sorted by schedule genre against instrument genre:
 theta/Tschakaloff (banked threshold and escape strip), Mahler/doubling
-(claims L696--L699, no margin strip), and tower/cascade (the open
-grammar-collapse target).
+(claims L696--L699, no margin strip, exact gap-coordinate reach), and
+tower/cascade (raw grammar decided escaping; the non-termwise
+repackaging question open).
 
 [[state|state]]: Terminal state of the digit-forcing door program: the fixed bar is met
 at claims L696--L699, author-recorded tier 0; the door remains open
