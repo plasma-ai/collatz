@@ -4,9 +4,9 @@
 **Branch:** `main.collatz.g0.verify_pool10`  
 **Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`  
 **Docket order:** universal ladder; 2-adic depth wall; theta-phase
-certificate; L620 survival-density law.  This filing adjudicates Lots 1 and 2.
+certificate; L620 survival-density law.  This filing adjudicates Lots 1--3.
 Lot 1 remains a tier-0 candidate until the commissioner grades this report;
-Lot 2 is refuted below.  This verifier moves no tier.
+Lots 2 and 3 are refuted below.  This verifier moves no tier.
 
 The following frozen, pin-rooted paths were read:
 
@@ -20,6 +20,8 @@ The following frozen, pin-rooted paths were read:
 - `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall.md`;
 - its complete `evidence/padic_depth_wall/` tree: `_index.md`, `main.py`,
   `resolve_check.py`, and `sieve_calibration.py`;
+- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index.md`;
+- its complete evidence tree, `evidence/_index.md` and `evidence/main.py`;
 - `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
   for the filed consequence sentences;
 - `d4dcc55e…:/wiki/nodes/verify.md`, `/wiki/approach_vetting.md`, and
@@ -72,6 +74,28 @@ The only live corpus read was the sanctioned dependency command
   the re-read extraction printed the same eight-root inventory.  Every Lot 2
   source was read under `tmp/frozen/`, never from `math/`, `wiki/`, or an
   author worktree.
+
+### Lot 3 isolation recheck
+
+- **Subscriptions and inbox:** `fractal radio subs` printed its header only;
+  the table was empty.  The radio-first EXECUTE command
+  `fractal radio messages --json` printed `0 unread (0 total; --all shows
+  everything)` and `[]`.  There was no arrival UUID and no KILL/STOP; no
+  subscription was created.
+- **Committed-clean:** PREPARE's `git status --porcelain` printed nothing;
+  `git rev-parse -q --verify MERGE_HEAD` printed no hash and exited 1; and
+  `git log --merges main.collatz.g0..HEAD` printed nothing.  HEAD was this
+  verifier's own Lot 2 filing commit `2756d084…`; no upstream byte entered.
+- **Invariant merge-base:** `git merge-base HEAD main.collatz.g0` printed
+  `00703a1c78a4a18e7a8556277012b3b1a1ce92ce`, exactly the first-iteration
+  baseline.
+- **Resolving pin and archive:** `git cat-file -e
+  d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` exited 0 with no output, and
+  PREPARE's `git archive d4dcc55e… | tar -tf -` pipeline exited 0/0.  EXECUTE
+  made a new targeted archive extraction; it printed the exact pin, the five
+  extracted paths, and their SHA-256 hashes.  The frozen engine hash was
+  `865b0fc3915916d5ab314fbce4c431aa3492c923fd71fd32fd63db9f18869d7e`.
+  Every Lot 3 source was read from that extraction, never a working tree.
 
 ## Lot 1 (a) Restatement
 
@@ -651,3 +675,331 @@ minimal mathematical repair is to replace Theorem 5(iii)'s 47 by 46 (or state
 the distinct canonical-residue-only reading explicitly); the surviving
 Theorems 1--4, 5(i),(ii),(iv), 6, and 7 may be graded separately only after the
 page's high-depth and dependency prose is re-scoped.
+
+## Lot 3 (a) Restatement
+
+At the convergent pair `(j,r)=(7,5)`, put
+
+\[
+P=44{,}835{,}377{,}399,
+\qquad W=203{,}490,
+\]
+
+and form the 57 signed residues
+
+\[
+\Sigma=\{(z,+):-22\le z\le6\}\cup
+       \{(z,-):-4\le z\le23\}
+\]
+
+using `beta*G^z` and `-beta*G^z/2` modulo `P`.  The frozen lead makes these
+surfaces auditable.
+
+1. The least cyclic separation of the 57 residues is exactly `20,073,029`,
+   greater than `W`.  Consequently any cyclic interval of `W` residues
+   contains at most one alphabet state, and fixing the first two states of an
+   unordered triple gives the uniform bound
+   `N(t)<=binom(58,2)=1,653` for every translate `t`.
+2. With baseline `b0=33,002,611,711`, all 1,653 first-two multiset queries at
+   the literal phase are empty.  Thus `N(0)=0` even in the unrestricted
+   three-state relaxation.  Its least positive pin is `2,147,978`, and the
+   page exhibits pairwise-nonadjacent sites `(2,24,253)`, so translating by
+   `2,147,977` creates a genuine hit.
+3. For the normalized nonnegative Gaussian kernel
+
+   \[
+   F_s(r)=\rho_s(\varphi^{-1}(r))/\rho_s(\ker\varphi),
+   \qquad
+   Q(t)=\sum_{x\in S,c\in C}F_s(x-c-t),
+   \]
+
+   exact rational majorants give `Q(0)<1` at `s=1/2` and at `s=9/20`.
+   The filed threshold claims are 1,729 but not 1,730 shifts under the
+   `s=1/2`, `|S|<=32,509` relaxation; 3,091 but not 3,092 after using
+   `pi>3.14`; and closure by the trivial support bound for every
+   `s<=0.4588`.
+4. Since `F_s(0)=1` exactly and `F_s` is nonnegative, every literal hit has
+   unit central weight.  Hence `Q(t)>=N(t)` identically.  The carrier page's
+   eighth amendment states the same fact for every nonnegative kernel
+   normalized by `K(0)=1`, and concludes that proving the aggregate below one
+   is already a proof that the cell is empty.
+5. The lead also files a dual Fourier identity with phase `e(-kt/P)`, a closed
+   `h_3(A_1,A_2,A_3)` source factor, and sampled weight-concentration data.
+   It calls the identity proved and the 4,000-frequency measurement
+   computational evidence.
+
+The finite spacing, emptiness, rational bounds, and zero-mode inequality
+survived.  The dual identity did not: its translate phase has the wrong sign.
+
+## Lot 3 (b) Checklist verdicts
+
+### Eight canonical modes
+
+1. **“Almost all” upgraded to “all” — clear on the surviving uniform
+   statement.**  The bound for every translate follows from exact separation
+   in the finite cyclic group and 1,653 possible first-two multisets, not from
+   sampling translates.
+2. **Induction presupposing termination — not applicable.**  The standard-word
+   construction and finite triple enumeration have fixed lengths.  No orbit
+   termination hypothesis occurs.
+3. **Probabilistic/averaging heuristic as proof — clear with a scope
+   qualification.**  The 4,000-frequency squeeze is explicitly labeled
+   computational evidence.  It cannot establish an unsampled universal
+   squeeze, but the general no-free-lunch conclusion already follows from the
+   exact central-weight inequality and does not need that measurement.
+4. **Circular use of a Collatz-equivalent statement — clear.**  `Q>=N` is an
+   elementary property of a normalized nonnegative kernel.  The page says the
+   certificate does not advance L526.
+5. **Exceptional sets dropped from a density argument — not applicable.**
+   The overlap and emptiness statements exhaust finite alphabets.  The
+   displayed zero Fourier mode is a finite density, not an orbit-density
+   theorem.
+6. **2-adic conjugacy misuse — not applicable.**  No 2-adic shift-space result
+   is transported to integer trajectories.
+7. **Finite verification overreach — clear for the exemplar claims.**  The
+   page limits its 57-state computation to `(7,5)` and derives translate
+   uniformity combinatorially.  The sampled dual-weight values remain labeled
+   measurements.
+8. **Relaxed or averaged convergence replacing an orbit — not applicable.**
+   The relaxed triple collection is used only as a superset for finite
+   avoidance; no convergence claim is substituted for an orbit.
+
+### Eight named patterns
+
+1. **Model-class transport instead of entailment — not applicable.**
+2. **Infinite-family uniformity from finite samples — clear for `N(t)` and the
+   kernel wall.**  All `t` lie in one finite cyclic group and are covered by
+   the exact spacing argument; `A(t)>=N(t)` is termwise for arbitrary finite
+   `S,C`.  The dual-weight sample is not promoted to a proved theorem.
+3. **Consequence sentences as claim surfaces — hit.**  From the page's own
+   definitions, Fourier expansion of `F_s(x-c-t)` has phase `e(+kt/P)`, not
+   the filed `e(-kt/P)`.  The exact witness in part (d) shows that the two
+   sides differ, so the sentence calling the displayed dual formula an
+   identity is false.
+4. **Sequence quantifiers without inventory bounds — clear.**  The relevant
+   inventories are 57 states, unordered triples of size three, 46 lattice
+   coordinates, and the finite group modulo `P`.  The page does not infer an
+   unbounded-depth orbit claim from them.
+5. **Reproducibility notes are claims — hit, independently of the sign
+   error.**  The frozen engine's docstring says that every number on the lead
+   page is recomputed and printed.  Its 34 checks do not compute the tight
+   `0.955733…` bound, the `1,729/1,730`, `3,091/3,092`, or `0.4588`
+   thresholds, the displayed maximum-overlap measurements, the `6.44`
+   character mean, or the 4,000-frequency table.  The narrower six-part
+   evidence mandate does rerun successfully, but the docstring's whole-page
+   coverage claim is false.
+6. **Verdict words spelled in full — clear.**  This lot's verdict is
+   **refuted-as-stated**; surviving subclaims are explicitly separated below.
+7. **Certified-bracket functions fail loudly — not applicable, with a display
+   caveat.**  No capped enclosure routine is used.  The page's certified upper
+   decimals are safe: the two exact values are
+   `0.955733278814338995…` and `0.955850174498398738087…`, strictly below the
+   filed `…9005` and `…8739`.  The engine's diagnostic conversion through
+   `float` prints `0.955850174498398708`, which is below the exact rational and
+   must not itself be read as an upper enclosure; the terminal comparison is
+   nevertheless the exact `Fraction < 1` test.
+8. **A harness leg with no failing input is decoration — clear.**  Scratch
+   mutations of each filed author control reached the normal accumulator:
+   replacing the planted phase by the literal one printed `0 vs 0`; changing
+   twin coefficient 80 to 81 printed two rather than three hits; neutralizing
+   the residue mutation printed zero mismatches.  Each produced one terminal
+   failure and exit 1 under both ordinary Python and `python -O`.  The
+   preserved keeper has three further controls, also exiting 1 under both
+   interpreters.
+
+The dedupe-before-testing discipline is not applicable: there is no statistical
+claim over merged orbit samples.  The evidence-tests-its-own-clauses discipline
+is violated by the false whole-page coverage note and, more importantly, by
+the absence of any evidence check for the filed Fourier phase sign.
+
+## Lot 3 (c) Weakest steps re-derived
+
+1. **Central weight and the zero-mode wall.**  Let
+   `Lambda=ker(phi)`.  The zero fiber is literally `Lambda`, hence
+
+   \[
+   F_s(0)=\frac{\rho_s(\Lambda)}{\rho_s(\Lambda)}=1.
+   \]
+
+   Every summand is nonnegative.  The zero-difference pairs in
+   `Q(t)=sum_{x,c}F_s(x-c-t)` are exactly the pairs with `x=c+t`, counted by
+   `N(t)`.  Their total contribution is `N(t)` and all remaining terms are
+   nonnegative, proving `Q(t)>=N(t)`.  This derivation needs only `s>0`,
+   finite `S,C`, nonnegativity, and the stated normalization.  It is not a
+   Collatz premise.  Thus the central no-free-lunch conclusion survives the
+   lot's refutation.
+
+2. **Spacing, literal emptiness, and threshold endpoints.**  The keeper built
+   the 57 residues solely from the geometric presentation and enumerated all
+   ordered pairwise cyclic differences, rather than using adjacent gaps.  It
+   found the exact minimum `20,073,029`.  It then directly generated all
+   `binom(59,3)=32,509` unordered state triples instead of making prefix
+   queries.  There were 31,998 distinct relaxed residues, none in `[1,W]`, and
+   the least positive one was `2,147,978`.
+
+   With `x=1/160000`, the coefficientwise inequality
+
+   \[
+   \vartheta(x)\le 1+2x+\frac{2x^4}{1-x^5}
+   \]
+
+   follows from `m^2>=4+5(m-2)` for `m>=2`.  Exact rational evaluation gives
+
+   \[
+   Q_{1729}=0.999433278814338995\ldots<1
+   <1.000008278814338995\ldots=Q_{1730}.
+   \]
+
+   The occurrence on the page explicitly sits under `s=1/2` and the larger,
+   more conservative census-free bound `|S|<=32,509`; the audit brief's 32,444
+   is the smaller admissible-configuration count, not a missing hypothesis.  Positive Taylor
+   lower sums also give
+
+   \[
+   Q_{3091}<0.999736<1<Q_{3092}<1.000059,
+   \qquad
+   Q(0.4588)<0.994048,
+   \]
+
+   and `Q(9/20)=0.551505467146238…<0.5516`.  Both endpoints of every filed
+   least-threshold claim therefore survive.
+
+3. **The Fourier translate sign.**  The source factor displayed on the page
+   fixes the convention
+   `hat(S)(k)=sum_x e(-kx/P)`.  Fourier inversion of the fiber gives
+
+   \[
+   F_s(r)=\frac{\sum_k e(-kr/P)T(k)}{\sum_kT(k)}.
+   \]
+
+   Substituting `r=x-c-t` yields
+
+   \[
+   Q(t)=
+   \frac{\sum_k T(k)e(+kt/P)\widehat S(k)
+          \overline{\widehat C(k)}}{\sum_kT(k)}.
+   \]
+
+   The sign is forced by the three minus signs in `-k(x-c-t)`.  The frozen
+   display has `e(-kt/P)`, which is the formula for `Q(-t)`, not `Q(t)`.
+
+## Lot 3 (d) Strongest attack
+
+The strongest attack combines that sign derivation with a translate where
+`Q(t)` and `Q(-t)` provably lie on opposite sides of one.  Direct exhaustive
+triple enumeration gives, for
+
+\[
+t=2{,}147{,}977,
+\]
+
+one relaxed unordered triple/residue in `t+{1,...,W}` and none in
+`-t+{1,...,W}`.  (The author's prefix scanner reports three candidate
+completions because the same unordered triple appears under three pair
+prefixes; the keeper counts the triple once.)  Therefore the unit central
+weight gives
+
+\[
+Q(t)\ge N(t)\ge1.
+\]
+
+At the opposite phase, `N(-t)=0`.  The exact uniform-overlap product majorant
+at `s=1/2` gives
+
+\[
+Q(-t)\le
+0.955850174498398738087116921685\ldots<1.
+\]
+
+But the frozen dual display evaluated at `t` is exactly this `Q(-t)`.  Hence
+its left and right sides differ at the exhibited phase: this is an exact
+counterexample, not a convention-only complaint.  Replacing `e(-kt/P)` by
+`e(+kt/P)` repairs this particular identity.
+
+There is a second notation surface requiring repair.  The `h_3` factor counts
+all 32,509 unordered triples **with multiplicity**, whereas direct enumeration
+finds only 31,998 distinct relaxed residues.  If `S` means the residue set in
+the displayed `#(S cap (t+C))`, `h_3` is not its Fourier transform; if `S`
+means the multiset measure, that convention must be stated and the set-count
+notation adjusted.  The phase-sign witness works under either interpretation.
+
+The frozen engine, rerun from the archived bytes, printed 34 passes including
+the exact gap, zero literal candidates, the least pin and realizing sites, the
+two rational closures, the inhabited twin, and the 32,444/31,939 admissible
+census counts; it ended `TOTAL: 0 FAILURES` and exited 0 under ordinary and
+optimized Python.  Its SHA-256 was the recorded
+`865b0fc3915916d5ab314fbce4c431aa3492c923fd71fd32fd63db9f18869d7e`.
+Those results do not check the bad dual sign.
+
+The preserved disjoint leg is
+`report/harness/lot3_theta_phase_certificate/verify_lot3.py`.  It imports no
+author module.  Geometric residue generation replaces the standard-word
+route; exhaustive triple enumeration replaces prefix/bisect queries and the
+admissible-census dynamic program; pairwise differences replace sorted
+adjacent gaps.  The phase leg compares the frozen display's recorded sign
+(`-1`) against the derived sign (`+1`) as constants — the derivation itself
+is part (c)'s prose, not a keeper computation — while the enumeration and
+exact rationals compute the witness facts that separate the two phases.  Its
+normal output ended:
+
+```text
+[PASS] opposite planted phases separate :: N_multiset(+t)=1 N_set(+t)=1 N_multiset(-t)=0
+[PASS] 1729/1730 exact boundary :: Q1729=0.999433278814338995789306416558 Q1730=1.000008278814338995789306416558
+[PASS] 3091/3092 boundary under pi>3.14 :: Q3091=0.999735242344048305353354624542 Q3092=1.000058128284400134962445090341
+[PASS] filed dual phase has the wrong sign :: filed=-1 derived=+1
+[PASS] exact phase-sign refutation witness :: t=2147977: Q(t)>=N_set(t)>=1, while the filed RHS is Q(-t)<=0.955850174498398738087116921685<1
+LOT3_REFUTED_AS_STATED: dual formula uses e(-kt/P), but exact expansion requires e(+kt/P); witness t=2147977
+```
+
+It exited 0 under ordinary Python and `python -O`.  Its controls mutate the
+actual literal-window query, the filed phase sign, and the displayed coarse
+upper bound.  Each printed `CONTROL_FLIPPED` and exited 1 under both
+interpreters:
+
+```text
+CONTROL_FLIPPED widen-window: target=literal interval is empty
+CONTROL_FLIPPED repair-dual-sign: target=filed dual phase has the wrong sign
+CONTROL_FLIPPED unsafe-decimal: target=coarse printed decimal is a safe upper bound
+```
+
+## Lot 3 (e) Dependency check
+
+At verdict filing, the sanctioned command
+`git show main.collatz.g0:math/lemmas.md` gave the following dependency state;
+none of the listed tier-1-or-higher rows carried `standing: stale`.
+
+| Row | Role in this lot | Live status/tier | Classification |
+|---|---|---|---|
+| L119 | Hercher ladder stall named in the eighth amendment's corner context | proved, tier 1 | consumed only by surrounding route placement, not by the finite theta identities |
+| L183 | repaired Theorem 21 chain named with L119 | proved, tier 1 | same contextual role |
+| L369 | corner slice and source-coordinate context | proved, tier 1 | consumed by the statement that the exemplar sits inside the filed corner program, not by the sign calculation |
+| L370 | duty-atlas corner constants | proved, tier 1 | contextual corner inventory |
+| L371 | exact corner threshold coordinates | proved, tier 1 | contextual definition of the target cell |
+| L374 | free full-window kills and surviving-cell context | proved, tier 1 | contextual route placement |
+| L526 | no-nontrivial-cycle statement | open | identification target only, explicitly not advanced |
+
+The lead's spacing, aggregate, and Fourier formulas are proved or refuted from
+their displayed finite definitions and consume no ledger theorem.  L2 is tier
+2 but is not needed for this self-contained finite calculation.  L5, L118,
+and L167 are surrounding barrier fences, not premises.  L618, L619, and L620
+stand at tier 0 and are neither cited nor consumed.  The
+Heath-Brown--Konyagin/Bourgain--Konyagin names identify an analytic surface;
+no external theorem attributed to them is invoked.  Thus part (e) passes; the
+lot fails on its own dual identity and evidence-coverage statement, not on a
+tier-0 dependency.
+
+**Surviving-substatement verdicts:** the exact 57-state spacing certificate,
+the uniform `N(t)<=1,653` bound, the census-free `N(0)=0` proof, the rational
+thresholds, and the central identity `Q(t)>=N(t)` are
+**refutation-failed** under the stipulated attacks.  The dual expansion as
+displayed is **refuted-as-stated**.
+
+**Lot 3 verdict: refuted-as-stated.**  The filed phase factor has the wrong
+sign, with the exact translate witness above; the evidence docstring also
+overstates whole-page coverage.  No tier moves.
+
+**Consequence routing:** the normalized-kernel no-free-lunch wall survives,
+because it rests only on `K(0)=1` and nonnegativity.  The exemplar spacing and
+literal emptiness certificates also survive.  The dual identity must replace
+`e(-kt/P)` by `e(+kt/P)` and disambiguate set versus multiset source weights
+before that subsection or its phase-sensitive consequence can be accepted.

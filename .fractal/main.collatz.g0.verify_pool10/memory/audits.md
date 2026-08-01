@@ -134,3 +134,93 @@ updated: 2026-08-01T00:20:21Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## Claude Fable 5 (claude-fable-5) — 144.3
+
+- **Timestamp:** 2026-08-01T01:37:34Z
+- **Central product:** the lot 3 verdict-bearing report section at
+  `report/report.md` (parts (a)–(e), whole-lot verdict **refuted-as-stated**
+  on the dual Fourier identity's translate phase sign, surviving-substatement
+  split with the spacing certificate, uniform overlap bound, census-free
+  emptiness, rational thresholds, and zero-mode identity refutation-failed)
+  with its keeper leg
+  `report/harness/lot3_theta_phase_certificate/verify_lot3.py` + `RERUN.md`
+  and the updated `report/RECORD.md`.
+- **Verdict: SURVIVED** — not refuted by this pass; never "verified".
+- **Reason:** Contract check clause by clause: header reconciled to "Lots
+  1–3"; independence section extended with the lot 3 isolation recheck whose
+  four PREPARE facts match this iteration's own PREPARE command outputs
+  (status empty, MERGE_HEAD exit 1, no merges, base `00703a1c`, pin exit 0,
+  archive 0/0); (a) restatement faithful to the frozen page (I read the whole
+  frozen `_index.md`; the report's readings of the five surfaces are honest,
+  including the census-free `|S|<=32,509` hypothesis note against the audit
+  brief's 32,444); (b) all eight canonical modes plus all eight named patterns
+  verdicted item by item with both pointed-elsewhere disciplines addressed;
+  (c) three weakest steps re-derived; (d) strongest attack exhibited with
+  exact outputs; (e) dependency table matches my own sanctioned
+  `git show main.collatz.g0:math/lemmas.md` read (L2 tier 2;
+  L119/L167/L183/L369/L370/L371/L374 proved tier 1; L526 open; L619/L620
+  tier 0; no stale standing on any cited row). The refutation's mathematics
+  re-derived independently: with the page's own conventions (`Q(t)=sum
+  F_s(x-c-t)` at line 128, `hat S(k)=sum e(-kx/P)` at line 195,
+  `rho_s(Lambda_r)=P^{-1} sum_k e(-kr/P)T(k)` at line 186 — which I re-derived
+  from the congruence indicator), the expansion of `F_s(x-c-t)` forces
+  `e(+kt/P)`; the frozen display at line 187 carries `e(-kt/P)` under a
+  "rung: proved statement (identities)" heading, so the filed RHS is `Q(-t)`.
+  The witness verified: the page itself places the least positive relaxed pin
+  2,147,978 as an actual source pin, so `N(2,147,977)>=1` and
+  `Q(t)>=N(t)>=1`, while the keeper's direct enumeration gives `N(-t)=0` and
+  the exact coarse majorant `Q(-t)<=0.955850174498398738087…<1` (majorant
+  form re-derived: v=0 term vanishes when N=0; 92 unit vectors at
+  per-shift 1,653; tail at support 32,509). Fresh reruns from my own scratch
+  (`tmp/audit/`): frozen engine SHA-256 matched the recorded value exactly
+  (`865b0fc3915916d5ab314fbce4c431aa3492c923fd71fd32fd63db9f18869d7e`);
+  author engine printed 34 `[PASS]` and `TOTAL: 0 FAILURES`, exit 0; keeper
+  normal leg exit 0 ending `LOT3_REFUTED_AS_STATED` and all three controls
+  (`widen-window`, `repair-dual-sign`, `unsafe-decimal`) exit 1 with
+  `CONTROL_FLIPPED`, all under both ordinary Python and `python3 -O`; an
+  undetected control exits 2 distinctly; gating is explicit conditionals, no
+  asserts. Pattern-5 finding confirmed independently: the frozen engine
+  contains none of 1729/1730/3091/0.4588/0.955733/6.44/4000 despite its
+  docstring's whole-page recomputation claim, and greps show no dual-sign
+  check anywhere in it. Report diff clean: only the header sentence rewrote;
+  lots 1–2 filed bodies byte-untouched; RECORD.md lot 3 row current; memory
+  state reconciled without iteration labels; steward gate battery green.
+  Report-killer hunt: the claimed attack is exhibited and reproduces exactly;
+  every computed keeper leg has a named failing input (the three controls).
+  One defect found and corrected under the label pen — see the extension
+  below.
+- **Defect corrected (overstated harness-method label):** three tracked
+  sentences claimed the keeper checks/derives the Fourier phase sign
+  "symbolically": the keeper docstring ("It also checks the Fourier phase
+  symbolically"), report part (d) ("exact symbolic expansion checks the
+  phase"), and `RERUN.md` ("derives the Fourier phase sign symbolically").
+  Code inspection contradicts all three: the phase leg compares two recorded
+  constants (`filed_t_sign=-1`, `correct_t_sign=+1`) with a derivation
+  comment; no symbolic algebra runs. The refutation's soundness is unaffected
+  — the filed sign is read from the frozen page (line 187, and the desc's own
+  "it carries e(-kt/P)"), the correct sign is forced by the prose derivation
+  in report part (c)3 (re-derived independently by this audit), and the
+  numeric witness legs are genuinely computed — but the method description
+  was false. All three sentences corrected to state that the phase leg
+  records the filed sign beside the hand-derived one while the enumeration
+  and exact rationals compute the witness facts. Keeper rerun after the
+  docstring correction: normal exit 0 with byte-identical check lines and
+  terminal verdict; `repair-dual-sign` control still exits 1 under
+  `python3 -O`. Also noted, not corrected (an honest limitation, now
+  accurately described): the keeper does not read the frozen page, so its
+  normal leg would still exit 0 against a hypothetically repaired page — its
+  fidelity anchor is the frozen pin plus the recorded engine digest, which
+  this audit re-verified.
+- **Fingerprint:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input
+  hash — the tracked project diff is empty and every changed or untracked
+  file lives under the excluded node tree, where the verify profile's report
+  and harness sit outside this token by design). Exact command run, from the
+  worktree root with `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.verify_pool10/.fractal/main.collatz.g0.verify_pool10/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

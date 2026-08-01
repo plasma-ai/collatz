@@ -2,7 +2,7 @@
 name: state
 desc: Current isolation baseline, docket position, and verified findings for the pool10 steward.
 created: 2026-08-01T00:12:53Z
-updated: 2026-08-01T01:08:00Z
+updated: 2026-08-01T01:55:00Z
 ---
 
 # state
@@ -53,15 +53,16 @@ harness for the four-lot docket. No solve-work, ever.
 
 ## Docket position
 
-Lots 1 and 2 are delivered. Lot 1 (ANCHOR, `universal_ladder_lemma`) has verdict
+Lots 1--3 are delivered. Lot 1 (ANCHOR, `universal_ladder_lemma`) has verdict
 **refutation-failed**; its keeper is
 `report/harness/lot1_universal_ladder/verify_lot1.py`. Lot 2
 (`padic_depth_wall`, Theorems 1–7 whole) has verdict
 **refuted-as-stated**; its keeper is
-`report/harness/lot2_padic_depth_wall/verify_lot2.py`. The complete arguments,
-checklists, exact outputs, and dependency audits are canonical at
-`report/report.md`. Lots 3–4 remain pending in dependency order, one per
-EXECUTE pass.
+`report/harness/lot2_padic_depth_wall/verify_lot2.py`. Lot 3
+(`theta_phase_certificate`) has verdict **refuted-as-stated**; its keeper is
+`report/harness/lot3_theta_phase_certificate/verify_lot3.py`. The complete
+arguments, checklists, exact outputs, and dependency audits are canonical at
+`report/report.md`. Lot 4 remains pending and is the next EXECUTE target.
 
 ## Lot 1 durable findings
 
@@ -108,3 +109,29 @@ EXECUTE pass.
   interval endpoints, not merely `modulus > upper` or `modulus < lower`; mutate
   the actual reported quantity and require the engine's terminal verdict to
   flip.
+
+## Lot 3 durable findings
+
+- The zero-mode wall survives: for every nonnegative normalized kernel,
+  `K(0)=1` gives `A(t)>=N(t)` term by term. The 57-state spacing certificate,
+  uniform 1,653 overlap bound, and census-free literal emptiness proof also
+  survived independent direct enumeration.
+- The displayed dual identity has the wrong translate sign. With the page's
+  Fourier convention, `F_s(x-c-t)` produces `e(+kt/P)`, not `e(-kt/P)`.
+  At `t=2,147,977`, direct enumeration gives `N(t)=1` and `N(-t)=0`; hence
+  `Q(t)>=1` while the filed RHS is `Q(-t)<0.955851`. This exactly refutes the
+  identity as stated.
+- The `h_3` source factor counts 32,509 unordered triples with multiplicity,
+  but there are only 31,998 distinct relaxed residues. A repaired page must
+  state whether `S` is a multiset measure or a residue set.
+- The page's safe upper decimals and all stated threshold endpoints are
+  correct: 1,729 closes while 1,730 does not; 3,091 closes under `pi>3.14`
+  while 3,092 does not; the trivial bound closes at `s=0.4588`.
+- The author's 34-check engine gates explicitly and its three filed controls
+  flip the terminal exit under ordinary and optimized Python. Its docstring's
+  claim to recompute every page number is false: the threshold and dual-sample
+  numbers are not checked.
+- Audit query carried to Lot 4: derive every phase/sign convention from the
+  defining sum before accepting a transformed identity; distinguish event
+  multiplicity from distinct support; require one-sided numeric claims to be
+  compared as exact rationals at both endpoints.
