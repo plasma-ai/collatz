@@ -4,9 +4,9 @@
 **Branch:** `main.collatz.g0.verify_pool10`  
 **Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`  
 **Docket order:** universal ladder; 2-adic depth wall; theta-phase
-certificate; L620 survival-density law.  This filing adjudicates Lot 1 only.
-The subject remains a tier-0 candidate until the commissioner grades this
-report; this verifier moves no tier.
+certificate; L620 survival-density law.  This filing adjudicates Lots 1 and 2.
+Lot 1 remains a tier-0 candidate until the commissioner grades this report;
+Lot 2 is refuted below.  This verifier moves no tier.
 
 The following frozen, pin-rooted paths were read:
 
@@ -17,6 +17,11 @@ The following frozen, pin-rooted paths were read:
   `universal_ladder_audit_run.log`;
 - the adjacent evidence `_index.md`, `formulation.md`, and
   `falsifier_report.md`, for the route claims that consume the candidate;
+- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall.md`;
+- its complete `evidence/padic_depth_wall/` tree: `_index.md`, `main.py`,
+  `resolve_check.py`, and `sieve_calibration.py`;
+- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
+  for the filed consequence sentences;
 - `d4dcc55e…:/wiki/nodes/verify.md`, `/wiki/approach_vetting.md`, and
   `/wiki/nodes/node_authoring.md` for the report and evidence contracts.
 
@@ -47,6 +52,26 @@ The only live corpus read was the sanctioned dependency command
   node's scratch `tmp/frozen/`; the printed root inventory was `AGENTS.md`,
   `CLAUDE.md`, `README.md`, `helm`, `lean`, `math`, `tools`, `wiki`.  Every
   lot read above came from that extraction, never a working tree.
+
+### Lot 2 isolation recheck
+
+- **Subscriptions and inbox:** `fractal radio subs` again printed its header
+  only.  The radio-first EXECUTE command `fractal radio messages --json`
+  printed `0 unread (0 total; --all shows everything)` and `[]`.  No arrival
+  UUID and no KILL/STOP existed; no subscription was created.
+- **Committed-clean:** `git status --porcelain` printed nothing;
+  `git rev-parse -q --verify MERGE_HEAD` printed no hash and exited 1; and
+  `git log --merges main.collatz.g0..HEAD` printed nothing.  HEAD was this
+  verifier's own prior filing commit `375ea578…`; no upstream bytes entered.
+- **Invariant merge-base:** `git merge-base HEAD main.collatz.g0` printed
+  `00703a1c78a4a18e7a8556277012b3b1a1ce92ce`, exactly the first-iteration
+  baseline.
+- **Resolving pin and archive:**
+  `git cat-file -e d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
+  exited 0 with no output; `git archive d4dcc55e… | tar -tf -` exited 0; and
+  the re-read extraction printed the same eight-root inventory.  Every Lot 2
+  source was read under `tmp/frozen/`, never from `math/`, `wiki/`, or an
+  author worktree.
 
 ## Lot 1 (a) Restatement
 
@@ -287,3 +312,342 @@ This verdict does not prove displacement avoidance and does not move a tier.
 **Consequence routing if the commissioner accepts the pass:** the shape layer
 is decision-empty at the demand and all decision content migrates to the
 DISPLACEMENT layer; the commissioner and R3 crew consume this verdict.
+
+## Lot 2 (a) Restatement
+
+Use the same shortcut map
+
+\[
+T(n)=\begin{cases}n/2,&n\text{ even},\\(3n+1)/2,&n\text{ odd}.
+\end{cases}
+\]
+
+For integers `1 <= k <= a`, the cell carry set is
+
+\[
+C(a,k)=\left\{\sum_{j=1}^k3^{k-j}2^{q_j}:
+0\le q_1<\cdots<q_k\le a-1\right\}.
+\]
+
+The frozen page makes seven claims.
+
+1. At its pivot `(a,k)` and `H=a-k+1`, reduction modulo `2^H` has every
+   nonzero residue and not zero.  Exactly the `H` singleton low subsets have
+   multiplicity one; their literal carries are
+   `2^H(3^(k-1)-2^(k-1))+3^(k-1)2^s`.  The sum of the multiplicity-one
+   residues after translation by `t` is
+   `-3^(k-1)+Ht (mod 2^H)`, which identifies `t` because `H` is odd.
+2. At every depth `1 <= h <= a`, a low-position subset `R` has injective code
+   `F_{k,h}(R)`.  Its fiber in `C(a,k)` has exactly
+   `binom(a-h,k-|R|)` members when the remaining high positions fit, and zero
+   otherwise.  When `h <= k`, these codes biject with all residues modulo
+   `2^h`; Theorem 1 is the case `h=a-k+1` under the pivot inequalities.
+3. The twisted peel modulo `2^N` bijects residues with subsets of `[0,N)`.
+   Applied to `-x`, for positive odd `x`, its positions are exactly the times
+   below `N` at which the literal `T`-orbit is odd.  At `N=A`, peel length `K`
+   plus the displayed integer carry identity is equivalent to closure at cell
+   `(K,A)`.
+4. A depth-`h` one-block support test has unconditioned strength at most
+   `h <= a`, whereas the other 91 balanced source blocks contribute at least
+   `91k/2` bits.  Thus a density-only union bound has exact deficit
+   `(91k-2a)/2` bits, safely greater than `9.8155e19`, and source/strength
+   shortfall greater than `28.70`.
+5. Modulo `3^m`, a carry sees only its `m` largest exponent positions.  For a
+   closing word their co-depths give
+   `x = sum_i 3^i 2^(-d_i) (mod 3^m)`.  The page further claims that `m=47`
+   is the *least* depth pinning a corner minimum exactly, and describes this
+   decode as branching rather than bijective.
+6. If `A >= 6m`, the co-depth sums in Theorem 5 fill exactly the units modulo
+   `3^m`; hence that depth excludes only multiples of 3.
+7. If `gcd(M,6)=1` and `M <= min(k,a-k)+1`, the image of `C(a,k)` modulo `M`
+   is the whole ring.  The proof embeds a Boolean cube of `s=min(k,a-k)`
+   unit increments and grows its subset-sum image by at least one residue per
+   increment.
+
+The page then uses these statements, L573, L5, L619, and adjacent wall prose
+to say that the local directions are closed and that only a global oriented
+full-modulus comparison remains.  Those consequence sentences are included as
+claim surfaces; they are not silently identified with Theorems 1--7.
+
+## Lot 2 (b) Checklist verdicts
+
+### Eight canonical modes
+
+1. **“Almost all” upgraded to “all” — clear for Theorems 1, 2, 3, 6, and
+   7.**  Their generality comes from arbitrary-subset, finite-lift, or sumset
+   arguments, not the bounded tables.  Theorem 5(iii) fails for a different,
+   exact endpoint reason recorded below.
+2. **Induction presupposing termination — not applicable.**  The peel's
+   valuations strictly increase below a fixed `N`; the 3-adic construction has
+   exactly `m` stages; the covering induction has exactly `s` increments.
+3. **Probabilistic/averaging heuristic as proof — hit on the page-wide closure
+   prose, not on Theorems 1--7.**  Section 4a labels its entropy numbers
+   heuristic, correctly.  But the later sentence that the 3-adic direction is
+   closed “by cost at the only depth that is not feasible” has no proved cost
+   lower bound for the entire interval `A/6 < m < K`; the small-analogue
+   calibration and an approximate `binom(A,K)` tree price do not prove that
+   consequence.
+4. **Circular use of a Collatz-equivalent statement — clear.**  Theorem 3
+   openly identifies the peel with orbit simulation and does not use that
+   identification to prove cycle nonexistence.  The cycle clause retains both
+   peel length and the exact integer closure identity.
+5. **Exceptional sets dropped from density arguments — not applicable.**
+   Theorem 4 explicitly prices an unconditioned residue density rather than a
+   distributional statement about source images.
+6. **2-adic conjugacy misuse — clear.**  Only the finite parity-word
+   bijection modulo `2^N` is used.  No property of arbitrary 2-adic shift
+   orbits is transported to positive integer trajectories.
+7. **Finite verification overreach — clear for the seven formal arguments.**
+   The author tables are corroboration and the proofs are quantified.  The
+   15-cell Section 5a calibration is labeled computational evidence.  It does
+   not repair Theorem 5(iii)'s missing endpoint comparison.
+8. **Relaxed/averaged convergence replacing an orbit — not applicable.**
+
+### Eight named patterns
+
+1. **Model-class transport instead of entailment — not applicable.**
+2. **Infinite-family uniformity from finite samples — clear for the formal
+   theorems.**  Theorem 2's least-symmetric-difference proof, Theorem 6's
+   six-integer windows, and Theorem 7's unit-translation lemma carry the
+   quantifiers.  The page's high-depth cost synthesis is excluded from this
+   verdict and is the consequence hit above.
+3. **Consequence sentences as claim surfaces — hit.**  First, Theorem 5(iii)'s
+   “least depth 47” consequence omits the other half of the interval
+   comparison and is false: `X* < 2*3^46`.  Second, Theorem 6 proves saturation
+   only for `m <= A/6`; it does not prove that only a depth near `K` can bite.
+4. **Sequence quantifiers without inventory bounds — hit in prose, clear in
+   theorems.**  The formal inventories are `h<=a`, `m<=K`, `A>=6m`, and
+   `M<=min(k,a-k)+1`.  “Every feasible depth” has no mathematical definition,
+   and cannot extend Theorem 6 across `A/6 < m < K`.
+5. **Reproducibility notes are claims — hit on one of three engines.**  Fresh
+   frozen-byte runs were:
+
+   ```text
+   nice -n 15 python3 <FROZEN>/evidence/padic_depth_wall/main.py \
+     .fractal/main.collatz.g0.verify_pool10/tmp/lot2_author_runs/main_1442
+   checks=19 failures=0
+   status=pass
+
+   nice -n 15 python3 <FROZEN>/evidence/padic_depth_wall/resolve_check.py \
+     .fractal/main.collatz.g0.verify_pool10/tmp/lot2_author_runs/resolve_1442
+   checks=12 failures=0
+   status=pass
+
+   nice -n 15 python3 <FROZEN>/evidence/padic_depth_wall/sieve_calibration.py \
+     .fractal/main.collatz.g0.verify_pool10/tmp/lot2_author_runs/sieve_1442 \
+     --max-a 24
+   cells=15
+   2-adic sieve at h=a is exactly the cycle test on every cell: False
+   cells where head/tail consistency beats BOTH sides alone: []
+   status=pass
+   ```
+
+   The first two engines returned 0 through explicit aggregate gates.  The
+   third returns 0 and prints `status=pass` unconditionally.  A scratch
+   one-line mutation changed the two positive-cycle outputs from `[1]` to
+   `[1001]`; it still printed pass and exited 0.  Thus its numbers were read
+   and agree in the unmutated run, but its advertised terminal verdict is not
+   evidence.
+6. **Verdict words spelled in full — clear.**  The overall verdict below is
+   **refuted-as-stated**; surviving subclauses are explicitly called
+   **refutation-failed**.
+7. **Certified-bracket functions fail loudly — clear, with a decimal-direction
+   warning.**  Fixed-term series have explicit rational tails; the
+   square-and-compare engine raises on interval straddling.  `main.py` displays
+   nearest-rounded `9.8156e+19` and `28.71` under descriptive keys; neither is
+   a safe lower bound.  `resolve_check.py` correctly prints the exact-side
+   values `9.815594e+19`, `28.7073` and calls the larger decimals overstatements.
+   The pinned theorem uses the safe lower constants `9.8155e19` and `28.70`.
+8. **A harness leg with no failing input is decoration — hit for the author
+   calibration leg; clear for the preserved verifier leg.**  Mutating the
+   expected `H` in `main.py` and equation (6) in `resolve_check.py`, then
+   running under `python -O`, produced one failure and exit 1 in each case.
+   The calibration mutation above exited 0.  The keeper has four controls,
+   all on normal decision paths and all exiting 1 under `-O`.
+
+The dedupe-before-testing discipline is not applicable: Section 5a performs
+exact per-cell censuses and makes no significance claim over a merged-orbit
+ensemble.  The evidence-tests-its-own-clauses discipline is **violated** twice:
+the calibration engine has no aggregate gate, and both mathematical engines
+check `3^47>X*` and `3^46<t0` without testing the load-bearing missing inequality
+`X*<2*3^46`.  That omission is exactly where Theorem 5(iii) falls.
+
+## Lot 2 (c) Weakest steps re-derived
+
+1. **Theorem 4's exponent bookkeeping.**  In the balanced 92-block frame, each
+   of the 91 non-pivot blocks has `A_i>=a`, `K_i<=k+1`, and `K_i>=k`.  The exact
+   positive integer
+
+   \[
+   a^2-2(k+1)^2
+   =2558389371806087854029259416928767809
+   \]
+
+   gives `a/(k+1)>sqrt(2)`.  Since
+   `binom(n,m)>= (n/m)^m`, every source factor exceeds `2^(k/2)`, hence
+   `|P|>2^(91k/2)`.  A nonempty support modulo `2^h` has density at least
+   `2^-h`, so its unconditioned strength is at most `h<=a`.  Therefore the
+   density-only deficit is exactly
+
+   \[
+   \frac{91k}{2}-a
+   =\frac{196311882671417699093}{2}
+   =98155941335708849546\tfrac12.
+   \]
+
+   Exact cross-products give
+   `9.8155e19 < deficit < 9.8156e19` and
+   `28.70 < (91k/2)/a < 28.71`.  This validates the frozen theorem's safe
+   directions, while rejecting the larger rounded displays as lower bounds.
+
+2. **Theorem 3's `u_j=3^j w_j` identification.**  Multiplication by the odd
+   unit `3^j` preserves `v_2` modulo `2^N`, and the peel recurrence becomes
+
+   \[
+   u_j=3u_{j-1}-2^{r_j}.
+   \]
+
+   If `u_{j-1}=2^r m` with `m` odd, then
+   `u_j=2^r(3m-1)` is divisible by `2^(r+1)`.  Thus the positions strictly
+   increase and the process stops within `N` positions.  Telescoping recovers
+   `y=sum_j 3^{-j}2^{r_j}`; two different subsets are distinguished at their
+   least symmetric-difference position, proving the finite bijection.  Starting
+   with `u_0=-x`, if
+   `x_{j+1}=(3x_j+1)/2^{v_j}` and `sigma_j=sum_{i<=j}v_i`, induction gives
+   `u_j=-2^{sigma_j}x_{j+1}`.  Hence `r_{j+1}=sigma_j`, precisely the next odd
+   time of the literal shortcut orbit.  No sample generalization is involved.
+
+3. **Theorems 6 and 7's induction boundaries.**  At a nonfinal 3-adic digit,
+   choose `d>d_prev` with `2^{-d}=z_i (mod 3)`.  In any six consecutive
+   integers the three choices of the required parity run through the three
+   units above that mod-3 residue modulo 9.  Exactly one makes the quotient
+   `(z_i-2^{-d})/3` divisible by 3, leaving at least two valid unit choices.
+   The last level needs only the mod-3 match.  Consequently
+   `d_i<=6(i+1)` and `A>=6m` is sufficient, including equality.
+
+   For Theorem 7, the `s` disjoint position pairs plus the frozen tail give a
+   translate of subset sums of units `v_1,...,v_s` modulo `M`.  If nonempty
+   `S` fails to gain a point under union with `S+v`, then `S=S+v`; because a
+   unit has additive order `M`, this forces `S=Z/M`.  Otherwise the image gains
+   at least one point.  Starting at one point, `s>=M-1` yields the whole ring.
+   The cube fits because `s<=a-k`.  This argument covers composite `M` as well
+   as primes.
+
+## Lot 2 (d) Strongest attack
+
+The strongest attack was the endpoint arithmetic in Theorem 5(iii).  Its
+relation at depth `m` reveals `x mod 3^m`.  The corner interval constants on
+the page satisfy, exactly,
+
+\[
+3^{46}=8862938119652501095929<t_0,
+\qquad
+X^*=17233559145553948757361
+   <2\cdot3^{46}=17725876239305002191858.
+\]
+
+The second inequality has positive margin `492317093751053434497` and is the
+comparison omitted by the author engines.  Hence every integer in the stated
+window has quotient exactly one on division by `3^46`:
+
+\[
+x=3^{46}+(x\bmod3^{46})\qquad(t_0<x\le X^*).
+\]
+
+Thus the top **46** co-depths already pin `x` exactly.  Depth 45 does not pin
+using the same window even after using oddness: the two exact integers
+
+\[
+x=11235001691093021257303,
+\quad
+y=17143627104194688654589=x+2\cdot3^{45}
+\]
+
+are distinct, odd, lie in `(t0,X*]`, and have the same residue modulo `3^45`.
+So 46 is the exact least depth for the stated interval-plus-residue reading.
+If the intended claim was instead “least depth at which the canonical residue
+itself equals `x` without using the already-stated lower endpoint,” then 47 is
+correct, but that is a different and weaker statement; it is not what “pins a
+corner cycle minimum exactly” says.  The pinned statement is therefore
+refuted, not merely under-documented.
+
+The preserved independent leg is
+`report/harness/lot2_padic_depth_wall/verify_lot2.py`.  It imports no author
+module.  Direct exponent tuples replace bitmask and top-recursion carry
+generation; closed-form parity-residue synthesis followed by literal orbit
+simulation replaces both peels; exact `Fraction`/integer comparisons replace
+printed decimals.  Its normal output was:
+
+```text
+T1_T2_DIRECT_OK cells=55 depth_pairs=385
+T3_DIRECT_ORBIT_OK residues=2046 odd_orbit_rows=1023
+T4_EXACT_PRICE_OK doubled_deficit=196311882671417699093 shortfall=203397086059557307099/7085203388139608006
+T5_TOP_CONGRUENCE_OK rows=9216
+T5_III_REFUTED_AS_STATED claimed_least=47 corrected_least=46 modulus_3^46=8862938119652501095929 depth45_odd_witness=(11235001691093021257303,17143627104194688654589)
+T6_BOUNDARY_SATURATION_OK depths=5 m5_units=162
+T7_DIRECT_COVERING_OK rows=16 control_8_5_M13_missing=(0,)
+LOT2_REFUTATION_VERIFIED theorem=5(iii) corrected_window_pinning_depth=46
+```
+
+It exited 0, meaning the refutation witness and surviving cross-checks all
+reproduced.  Under `python -O`, its controls printed these exact failures and
+each exited 1:
+
+```text
+CONTROL_DETECTED unsafe-deficit: deficit lower endpoint is unsafe: deficit=196311882671417699093/2, lower=98156000000000000000
+CONTROL_DETECTED bad-lift-unit: lift-unit reconstruction failed: depths=(2, 4, 6, 8), value=11
+CONTROL_DETECTED over-cover: mutated covering bound admits false case (8,5),M=13; missing=(0,)
+CONTROL_DETECTED wrong-pinning-depth: least window-pinning depth: computed=46, claimed=47
+```
+
+The author `main.py` and `resolve_check.py` runs agree with every surviving
+cross-check and their explicit gates survive `-O`.  The author calibration's
+unconditional pass line is an evidence defect, but the decisive mathematical
+refutation is independent of that defect.
+
+## Lot 2 (e) Dependency check
+
+At verdict filing, the sanctioned command
+`git show main.collatz.g0:math/lemmas.md` gave the following dependency state;
+none of the listed rows carried `standing: stale`.
+
+| Row | Role in this lot | Live status/tier | Classification |
+|---|---|---|---|
+| L2 | Shortcut-map cycle/carry identity and interpretation of Theorem 3's closure clause | proved, tier 2 | consumed, although the page also re-derives the telescope |
+| L370 | Exact corner `(A,K)`, `t0`, `X*`, and balanced-window coordinates | proved, tier 1 | consumed by the corner applications and the Theorem 5(iii) endpoint claim |
+| L371 | `T=3^K/Delta`, carry-floor coordinates, and `Delta>0` | proved, tier 1 | consumed by the window/carry interpretations |
+| L5 | Archimedean-only barrier in the final six-direction census | proved, tier 1 | consumed only by the page-wide route synthesis, not Theorems 1--7 |
+| L573 | “fixed-prime conductor fence” used in the final local-census conclusion | proved, tier 0 | load-bearing under an unconditional reading of that consequence; part (e) fails on that reading |
+| L619 | Banked `t0` cross-check and the claim that its prefix budget is strictly sharper | proved, tier 0 | not needed for the seven theorems: `t0,X*` already stand at L370; load-bearing only for the comparative prose |
+| L526 | No-nontrivial-cycle statement | open | identification/refutation target, never a premise |
+
+L118 and L167 are named as barrier fences left untouched, not used to prove a
+theorem here.  L618 and L620 are neither cited nor consumed.  The classical
+Terras/Everett references are novelty attributions: the frozen page supplies
+its own finite parity-bijection proof, so no external theorem is load-bearing.
+The pivot block quotients are arithmetic definitions recomputed from `(A,K,92)`;
+L573's theorem content is not needed to define them.
+
+Dual reading of the final synthesis: if “with L573” is intended as an explicit
+conditional route inventory, then formal Theorems 1--7 have no tier-0 premise,
+but the conclusion must remain conditional and cannot warrant an unconditional
+“every local direction” closure.  If it is intended as an unconditional result
+of this page, tier-0 L573 and the tier-0 L619 comparison fail part (e).  This
+dependency failure is additional to, and not needed for, the exact Theorem
+5(iii) refutation.
+
+**Per-theorem verdicts:** Theorems 1--4, Theorem 5(i),(ii),(iv), and Theorems
+6--7 are **refutation-failed** under the stipulated attacks.  Theorem 5(iii) is
+**refuted-as-stated**: depth 46, not 47, already pins every integer in the
+stated corner window from its `3^46` residue.
+
+**Lot 2 verdict: refuted-as-stated.**  One formal clause of Theorem 5 is false,
+the calibration engine does not gate its claims, and the page-wide closure
+synthesis additionally outruns both Theorem 6's proved depth range and its
+tier-0 dependencies.  No tier moves.
+
+**Consequence routing:** the p-adic depth wall cannot be accepted whole.  The
+minimal mathematical repair is to replace Theorem 5(iii)'s 47 by 46 (or state
+the distinct canonical-residue-only reading explicitly); the surviving
+Theorems 1--4, 5(i),(ii),(iv), 6, and 7 may be graded separately only after the
+page's high-depth and dependency prose is re-scoped.

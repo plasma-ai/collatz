@@ -2,7 +2,7 @@
 name: state
 desc: Current isolation baseline, docket position, and verified findings for the pool10 steward.
 created: 2026-08-01T00:12:53Z
-updated: 2026-08-01T00:12:53Z
+updated: 2026-08-01T01:08:00Z
 ---
 
 # state
@@ -37,27 +37,31 @@ harness for the four-lot docket. No solve-work, ever.
 
 ## Independence baseline
 
-- PRE_MERGE / HEAD: `00703a1c78a4a18e7a8556277012b3b1a1ce92ce`
-- Merge-base with `main.collatz.g0`: `00703a1c78a4a18e7a8556277012b3b1a1ce92ce`
-  (equals HEAD — forked at parent tip; MUST NOT MOVE across iterations)
+- Fork point / merge-base with `main.collatz.g0`:
+  `00703a1c78a4a18e7a8556277012b3b1a1ce92ce` (MUST NOT MOVE across
+  the node's lifetime; HEAD may advance only through this node's own commits,
+  and the current PREPARE check confirms the base is unmoved).
 - Frozen pin: `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` — `git cat-file -e`
   exit 0; `git archive` extraction to node `tmp/frozen/` succeeded (tree:
-  AGENTS.md, CLAUDE.md, README.md, helm, lean, math, tools, wiki).
-- Committed-clean baseline: `git status --porcelain` shows only the untracked
-  node seed dir `.fractal/main.collatz.g0.verify_pool10/` (folds in at
-  COMMIT); no MERGE_HEAD (`git rev-parse -q --verify
-  MERGE_HEAD` exit 1); no conflict markers; `git log --merges
-  main.collatz.g0..HEAD` empty.
+  AGENTS.md, CLAUDE.md, README.md, helm, lean, math, tools, wiki) and the
+  extraction re-verifies (`git archive <pin> | tar -tf -` exit 0).
+- Committed-clean baseline: `git status --porcelain` empty (node seed dir
+  committed); no MERGE_HEAD (`git rev-parse -q --verify MERGE_HEAD` exit 1);
+  no conflict markers; `git log --merges main.collatz.g0..HEAD` empty.
 - Subscription table EMPTY (`fractal radio subs` — header only, nothing
-  auto-wired). Inbox 0 total — no arrivals to log.
+  auto-wired). Inbox 0 total across all PREPARE checks — no arrivals to log.
 
 ## Docket position
 
-Lot 1 (ANCHOR, `universal_ladder_lemma`) is delivered with verdict
-**refutation-failed**. The complete argument, checklist, exact output, and
-dependency audit are canonical at `report/report.md`; the keeper leg is
-`report/harness/lot1_universal_ladder/verify_lot1.py`. Lots 2–4 remain pending
-in dependency order, one per EXECUTE pass.
+Lots 1 and 2 are delivered. Lot 1 (ANCHOR, `universal_ladder_lemma`) has verdict
+**refutation-failed**; its keeper is
+`report/harness/lot1_universal_ladder/verify_lot1.py`. Lot 2
+(`padic_depth_wall`, Theorems 1–7 whole) has verdict
+**refuted-as-stated**; its keeper is
+`report/harness/lot2_padic_depth_wall/verify_lot2.py`. The complete arguments,
+checklists, exact outputs, and dependency audits are canonical at
+`report/report.md`. Lots 3–4 remain pending in dependency order, one per
+EXECUTE pass.
 
 ## Lot 1 durable findings
 
@@ -82,3 +86,25 @@ in dependency order, one per EXECUTE pass.
 - Audit query carried to the remaining lots: test strict/closed boundaries and
   omitted small-parameter inventories, and require every planted control to
   traverse the same decision path as the normal verdict.
+
+## Lot 2 durable findings
+
+- Theorem 5(iii)'s “least pinning depth 47” is false on its stated corner
+  window. Exactly `3^46 < t0 < X* < 2*3^46`, so every window integer is
+  `3^46 + (x mod 3^46)` and the top 46 co-depths already pin it. Depth 45 does
+  not pin even after oddness: `11235001691093021257303` and
+  `17143627104194688654589` are odd window integers differing by `2*3^45`.
+- Theorems 1–4, 5(i),(ii),(iv), 6, and 7 survived the stipulated mathematical
+  attacks. Theorem 4's safe lower constants are `9.8155e19` and `28.70`; the
+  author's nearest-rounded `9.8156e19` and `28.71` displays are not safe lower
+  bounds.
+- `main.py` and `resolve_check.py` gate explicitly and still reject planted
+  failures under `python -O`. `sieve_calibration.py` always prints pass and
+  returns 0; mutating its positive cycles from 1 to 1001 did not flip it.
+- The page-wide local-closure synthesis is not supplied by Theorem 6 above
+  `A/6`, and its unconditional reading consumes tier-0 L573/L619 prose. Keep
+  theorem verdicts separate from that route synthesis.
+- Audit query carried to Lots 3–4: for every “least threshold” check both
+  interval endpoints, not merely `modulus > upper` or `modulus < lower`; mutate
+  the actual reported quantity and require the engine's terminal verdict to
+  flip.
