@@ -1,108 +1,155 @@
 ---
 name: state
 desc: >
-  What stands: the founded route and its verdicts, the live tier snapshot
-  the citations rest on, the gate status, the race and lane-pricing
-  posture, and what is routed to or owed to the parent.
+  Terminal estate map for the GAP-B parity lane: live tiers, every route
+  package and its status, fixed-bar verdicts, ranked reopening questions,
+  artifact locations, and the start-here path for a future leg.
 tags: []
 sources: []
 created: 2026-07-31T15:24:42Z
-updated: 2026-07-31T15:24:42Z
+updated: 2026-08-01T08:33:28Z
 ---
 
 # state
 
-## Mission state
+## Start here
 
-- **Route filed and standing:**
-  `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/`
-  — (T1) exact reload ledger, (T2) corrected M2 demand (c* = 3(2p*−1)),
-  (T3) two-rail capital decision boundary (+C-mod3, C-cage), (T3b)
-  capital-2 reading (R1–R4, the beta bit), (T4) exact-balance obstruction
-  (zero-gain family; capital-blindness brick), (T5) twin mirror ledger
-  cannot bite, **(T6) the parity-window transfer identity** (b_N = G_N;
-  b_N even ⟺ the seed's first gap-window digit is 1; candidate rung, six
-  agreeing code paths, prior-art honesty: Theorem D specialization,
-  increment = the DICT/GAP-B weld), **(T6b)** zero-gain family
-  domain-decoupled from the seed coordinate (+ exhaustive reachability
-  zeros over 29 (n,D) cells), **(T7)** R3→(C-cage) transport DEAD as
-  posed (exact breaking hop; universal clause prose judgment), **(T8)**
-  target repricing (minimal sufficient target supp(ν) infinite; GAP B =
-  gap-window disjunct, pincer t_j ≠ 0 lead = odd-run disjunct;
-  class-reading fork; + the criticality weld; + staged door proposal),
-  **(T9)** seed-cost census (exhaustive to 400 blocks; depth-2 ceiling
-  0.50 vs p*; no integer-realized 16+-block stretch carries a depth-2
-  letter). All tier 0, rungs stated per clause.
+GAP B remains open.  Begin at
+`math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index.md`,
+reading `(T8)` for the target split, `(T15)` for the completion-blindness wall,
+and `(T16)` for the terminal 2-adic forecast coordinate.  The exact unresolved
+statement is forecast-site nonstabilization on every adaptive aperiodic
+strictly-supercritical gap-one word; restricting its disagreements to gap
+positions is literal GAP B, while allowing both gap and odd-run positions is
+the weaker restricted L528 kill.  Do not restart from a real-completion
+identity, a fixed modulus, a periodic core, an admissible-path count, or a
+per-index digit obstruction: each is already walled on the route page.
 
-- **Evidence:** `evidence/main.py` green (~35 s, four mutations);
-  `evidence/util/` carries seven standalone probes (phase-compression,
-  parity_window_transfer, seed_window_audit, red_fixture_domain,
-  c_cage_transport_probe, extra_probes, criticality_weld_check), all
-  run green from the route directory, mutation teeth verified. The three
-  attack drivers and both converge probes filed byte-identical to the
-  digests all three records verified.
-- **GAP B is NOT closed; the completion requirement is unmet.** Bar
-  clause 1 (full quantifier strength) is the open one; clauses 2–5
-  discharged at instrument scope. Route OPEN; sharpest coordinate and
-  next pose material on the frontier page.
-- REVIEW audit verdict: SURVIVED (sixth independent code path; see
-  audits page). CONVERGE HELD ×4 (one downgrade: (T7) universal clause
-  to prose judgment); RESOLVE fifth path + full hand re-derivation, all
-  (D1)–(D4) MET.
+## Ledger rows and live tiers
 
-## Gate status
+| Row | Tier | Standing at this front |
+|---|---:|---|
+| L315 | 2 | Kernel equivalence of Collatz with the three named kills; L528 is the served kill. |
+| L528 | open | No divergent positive orbit has a bounded-depth cofinal pd subsequence; GAP B remains one sufficient lane. |
+| L260, L261 | 2 | Periodic sign/defect floor and CF ladder; force the adaptive-aperiodic wall duties. |
+| L582, L683 | 2 | Verified neighboring foundations consumed upstream. |
+| L11, L34, L146, L147, L268, L321, L325, L577, L647 | 1 | Sign, ghost, creature, wall, and in-area interface rows cited at their recorded scope. |
+| L565–L568 | 0 | Campaign-board reductions and center/carry gates; contextual only, never promoted by this lane. |
 
-- wiki lint (math) 0 issues; tools ledger --check clean; tools reflint
-  clean; route main.py green; all util probes green.
-- **`tools display-gate` GREEN — inherited RED resolved upstream:** the
-  L527 corridor_family_dimension offending displays were repaired on the
-  root mainline and arrived via the parent 4.16 merge (blocker 5B5978D4
-  discharged). The node battery (`scripts/test.sh`) is runnable
-  end-to-end again; it re-runs ~59 touched evidence legs vs merge-base
-  with main — schedule the full run deliberately (COMMIT/finish gates).
+The tier snapshot is read from `math/lemmas.md`; route packages below remain
+tier 0 unless a ledger row explicitly says otherwise.
 
-## Citations ground (read live every PREPARE; last-read state)
+## GAP-B route packages
 
-- L315 proved/2; L260/L261 proved/2; **L582 proved/2** (regraded on the
-  root mainline); L321, L683, L325, L146, L147, L577 proved/1 (L683 now
-  carries its kernel triple, tier still 1); L565–L568, L647, L686
-  proved/0; L528 open. Pool7 verdicts home: L647 and T7+P1 survived
-  first cycle (rows unmoved at 0); L645(T1) has an exact counterexample
-  (lot 6) — not cited by this route, no exposure.
-- Pool6 verdict shapes stand as recorded on the pages (M1
-  refuted-readings inline; R3 twin display repaired to u⁻ = −1 − u; door
-  bar clause 1 carries the caveat; M2 and PT survived whole).
-- DICT/N1 and the realizability IFF (pincer item 5) are tier-0 rows of
-  the parent's chain — compose at tier 0, never claim above.
-- Seed pointer notes: (a) resolved (pincer item 5 on disk); (b) NODE.md's
-  "leads UNDER the route" vs anatomy — corpus law wins, everything files
-  on the route page + evidence.
+| Package | Rung | Present status |
+|---|---|---|
+| (T1)–(T2) | tier-0 candidate | Exact reload ledger and corrected M2 demand. |
+| (T3)/(T3b) | tier-0 candidate with one disproved consequence | Two-rail decision boundary and capital-2 localization survive; “exact successor capital” is false and is struck by the filed pool8 pair. |
+| (T4) | failed approach | Exact-balance/zero-gain family walls local-capital forcing. |
+| (T5) | tier-0 identity plus failed bite | Twin ledger is exact but cannot price the plus-lane demand. |
+| (T6) | tier-0, custody-conditional | `b_N` is the seed’s gap-window digit; reverse enumeration survives, but the rung is that of DICT/N1 and endpoint/no-wrap inputs, and agreeing code paths are corroboration rather than independent custody. |
+| (T6b)–(T7) | tier-0 domain verdict / failed approach | Zero-gain family lies outside the fixed-origin seed coordinate; R3 transport to C-cage fails. |
+| (T8) | weakest-input rung | Minimal target is infinite seed support, split into gap and odd-run window disjuncts; literal GAP B is only the gap disjunct. |
+| (T9) | computational evidence plus tier-0 deficit lemma | Fixed-onset all-odd census and bounded-deficit coordinate; no class-level inevitability reading. |
+| (T10) | tier-0 candidate | Pattern repetition pin and Archimedean price; only repetition-rich subclasses. |
+| (T11)–(T13) | tier-0 candidate/record | Integer branch, shift rate, MAC/excess/burst laws, and two-lane corroboration; balanced aperiodic enemy survives. |
+| (T14) | mixed tier-0 package | Exact local law and creature geometry stand; frozen-seed pin is dead; eventually-periodic face is banked; aperiodic completion bridge remains. |
+| (T15) | refutation plus tier-0 barrier | López–Stoll proof is refuted as written; Archimedean deposit properties are information-free at every supercritical density; integrality must be spent 2-adically. |
+| (T16) | tier-0 candidate, independently rechecked | Exact threshold weld, depth-one A1 repair, `Phi`/support equivalence, raw-carry forecast site, margin map, and depth-two-window subclass kill.  Full forecast nonstabilization is open. |
 
-## Race and fleet posture
+## Fixed-bar verdict
 
-- gap_a races GAP A on the same door. Free imports for GAP A now staged
-  in (T8)/(T6): the decided capital table half (prior) plus the
-  criticality weld and the value-side observation that on the low-lift
-  class depth is a function of x mod 16 (CONVERGE F7, in the record; not
-  filed as a section — cross-lane packaging the parent may route).
-- **Owed at COMMIT (two radios + outbox):**
-  1. The (T8) door-edit proposal to the parent (`--parent`): retune the
-     target to the seed-support criterion with two window disjuncts; fix
-     the bar's class reading; annotate the 450-hop brick as walling the
-     parity form only. Text staged verbatim on the route page (T8)
-     subsection "Door-edit proposal".
-  2. The promotion/mint request to the parent: the (T1)+(T3) package
-     (mature, three paths, seven mutations, two SURVIVED audits) AND the
-     (T6) identity (six paths; flag for a verify child). Never
-     self-mint.
-  - Outbox one-liner: real trajectory (identity landed, target repriced,
-    census, two dead ends cleared), the display-gate blocker note, and
-    the lane pricing read-back.
-- Previously routed: door proposal ADE8AF7F (accepted in principle,
-  executes at parent's pen post-merge), probe.py defect 6BCFFD6F
-  (executed at parent's pen), display-gate blocker 5B5978D4 (this run).
-- Lane pricing (earmark read-back owed on every COMMIT outbox line):
-  tranche $1,500; observed full-loop burn ≈ $90–170/iteration (ATTACK
-  ≈ $9–10 vs the $80 priced line; detached chain far under priced
-  lines) — the tranche supports many more than four iterations; carry
-  the observed figure and re-price each PLAN.
+1. **Full quantifier:** open.  Neither all-site nor gap-site forecast
+   nonstabilization is proved.
+2. **Fence legality:** discharged at instrument scope; no filed result is
+   promoted to a bar-passing class kill.
+3. **Sign/ghost/twin:** discharged at instrument scope by the positive
+   deposits/margin carry, L34’s missing integral seed, and the twin’s reversed
+   deposits plus realized depth-two profile.
+4. **Aperiodic wall/creature:** priced exactly.  The hard class is adaptive
+   aperiodic, and `p*` is a zero-margin threshold with legal witnesses on both
+   real-carry regimes.
+5. **Runnable evidence:** route `evidence/main.py` and the util/verify probes
+   are the executable record; committed outputs have no evidentiary weight.
+
+The lane is terminal because of the sponsor’s campaign stop order, not because
+GAP B closed or the route became theorem-walled.
+
+## Ranked open questions and named walls
+
+1. **Forecast-site nonstabilization.**  Force
+   `y_t != omega_t (mod 2)` cofinally on the strict class.  Named wall:
+   raw-column carry annihilation; a new deposit can be cancelled by earlier
+   inverse-unit columns and the unbounded carry.
+2. **Gap-site localization.**  Upgrade all-site disagreement to infinitely
+   many gap-site disagreements.  Named wall: T8’s two-disjunct split; infinite
+   support may a priori self-align entirely with odd-run windows.
+3. **Sign-sensitive completion bridge.**  Consume `nu in Z_{>=0}` at a
+   genuinely 2-adic site.  Named wall: (T15-BAR)/(T15-REACH), which pre-kills
+   every Archimedean property of the deposit/Phi series at every
+   supercritical density.
+4. **Growing-capital invariant.**  Control the undecided capital-2 cell without
+   claiming exact successor capital.  Named wall: the pool8 same-key pair;
+   only the funded rail is locally exact.
+5. **Novelty audit.**  Compare the bespoke threshold/deposit/A1/forecast map
+   with primary 2-adic Collatz literature.  This is a literature-custody task,
+   not a missing internal proof step.
+
+## Artifact map
+
+* Route statement, proofs, negative record, and terminal handoff:
+  `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index.md`.
+* Route gate and primary drivers:
+  `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/`.
+* T16 primary probes:
+  `evidence/util/deposit_ledger_probe.py`, `evidence/util/t16_run_mutations.py`,
+  `evidence/util/pool8_counterexample_check.py` under that route.
+* T16 independent audit:
+  `evidence/verify/t16_salvage/` under that route.
+* Banked target page:
+  `math/spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program/_index.md`.
+* Private audit fingerprints and gate record: `memory/audits.md`.
+
+## Gate battery facts
+
+* The full node battery (`scripts/test.sh`) completes in roughly 32 minutes
+  of wall clock on this box run serially and nice'd (84 touched evidence
+  legs at this branch state); it fits one seat comfortably when launched as
+  the seat's first act.
+* `test.sh`'s `touched()` helper ends in a bare `sort -u`, so the leg ORDER
+  is locale-dependent (C vs UTF-8 collation).  Coverage must always be
+  compared as leg sets, never sequences; a sequence comparison can fake a
+  coverage gap on an identical set.
+* A battery record predating a merge is stale for a finish gate whenever the
+  merge changed the BYTES of any in-set leg, even with perfect set equality
+  — coverage predicates are provenance-blind.  The catch is a
+  certificate-provenance check: the log must exhibit output only the live
+  bytes print.  Witnessed at the L651 leg (census exponent 139-form →
+  140-form across a parent merge; both inequalities are true, so the tooth
+  catches provenance, not a false statement).
+* Battery log format varies by wrapper: some runs carry `HH:MM:SS ` line
+  prefixes, some none.  Parsers of leg headers and terminal markers must
+  tolerate both forms.
+* Inherited gate-hygiene defect, open until its owner's repair lands: the
+  `L690_keyhole_ladder_rigidity` evidence leg invokes the L315 keyhole
+  lead's `mutation_audit.py` with no `--output`, which writes
+  `mutation_results.json` into that lead's tracked evidence directory; the
+  next `wiki update --path math` then rewrites that lead's `_index.md`.
+  The parent ruled the delete path (remove the JSON, restore the index
+  from HEAD, confirm `wiki update` prints "Nothing to update.") and owns
+  the one-line call-site repair.  Any battery run here recreates the pair
+  until that repair lands.
+
+## Red fixtures that every reopening must survive
+
+* `nu=1`, the realized constant depth-one word: finite support while the real
+  tape carry and `Phi` diverge.
+* `nu=-5`, the constant depth-two word: infinite support with convergent real
+  carry, and the corresponding `3x-1` profile is positively inhabited.
+* The exact `p*` critical pair: legal count paths with the same limiting
+  density but opposite real-carry behavior.
+* The pool8 same-key pair: successor capitals 2 and 3 with identical local key
+  and identical funded twin-rail successor valuation.
+
+These fixtures make the route’s negative boundaries executable rather than
+heuristic.
