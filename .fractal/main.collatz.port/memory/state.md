@@ -6,12 +6,13 @@ desc: |
   lead filed), the gap-criterion converse CLOSED as a theorem (clauses
   2a/2b; top endpoint = one parity bit; pooling an artifact), the
   all-endpoint coordinate filed, the verify_compositions docket GRADED
-  (C4 repaired; (e)-rulings filed), the L693-L695 mint carried with
-  reason, and the frontier at the orbit-global gate obligation.
+  (C4 repaired; (e)-rulings filed), the L693-L695 mint carried, the
+  frontier at the orbit-global gate obligation, and a hygiene purge
+  due (9818ec89 outputs).
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-07-31T20:34:57Z
+updated: 2026-08-01T02:48:05Z
 ---
 
 # state
@@ -400,6 +401,69 @@ requirement on g2p)
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
 
+## 137.3 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read, then `fractal node list` —
+  verify_supply ACTIVE ($3.25/$150, first iteration), upstream_hunter
+  ACTIVE ($210/$500, last 20s — still running despite the FINISHING
+  note; merge when COMPLETED), scout ACTIVE ($217/$530); no child
+  merged. verify_compositions/renderings/rigidity/zone_ii all clean
+  ancestors (empty logs).
+- **Parent 138.2/138.3 wave merged (736b1c05; pre-merge 07be2f16):**
+  clean, no conflicts, nothing parked, no NODE.md retune. Contents at
+  this altitude: (1) NEW lead `confinement_digit_ledger` on L528's
+  ladder (root's pen: Theorems I/G/C/A + D/E/E0/E.1, six drivers incl.
+  `l647_discharge_check`, audit SURVIVED) — G2P-horn adjacent, on the
+  spine_potential commons; read before filing anything adjacent to
+  L528 or L647. (2) `digit_forcing_alignment_bridge` repairs at root pen
+  (conditional-H1 wording; sharpness label — the −3 constant NOT
+  witnessed sharp, witness attains −δ−1; the (4·log₂3−5)·L_i growth
+  constant; deficit_trend exact floor). (3) `band_deficit_partition`
+  cross-pointer. (4) Root process: verify_df_bridge KILLED contaminated
+  at its own request, verify_df_bridge2 at sea on pin 402c91c3 with a
+  hardened commissioner-conduct term (steward-conduct precedent); root
+  memory notes g1 L604/L605 mint + kernel L325 stage-1 as BRANCH-TIP
+  READS (not merged upstream — do not build on them). (5)
+  `math/lemmas.md`, `helm/*`, `lean/*`, L568 ladder, L690–L692 all
+  UNCHANGED this wave.
+- **LOAD-BEARING FINDING — committed run-output junk at OUR pen (PLAN's
+  first order of business):** our 137.2 mid-iteration commit 9818ec89
+  swept `evidence/final_output/` (30 files: 8×census.json ~3,759 lines,
+  8×joint_patterns.csv, logs, summary.json) into the lead directory
+  `math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/`;
+  the drivers write final_output/ IN-PLACE when run, and the hurried
+  steward-pin commit force-added it. The hunter hit the same in-place
+  write at its seat, purged on ITS branch (de936277, net-zero vs merge
+  base cd92c433), and radioed the root cause to us (39AB2644 — SYNC
+  reads it). Our branch still carries the junk; the root has NOT merged
+  us since 9818ec89, so nothing propagated upstream yet. Repair:
+  remove the final_output tree; regenerate evidence/_index.md link rows;
+  root-cause fix the drivers to write outputs under git-excluded tmp/
+  (or --outdir), re-run How-to-verify green in place; confirmed the
+  sweep is CONFINED to this one tree (all 30 non-source paths of
+  9818ec89). NOTE: merging the hunter later will NOT delete our copies
+  (add-vs-absent keeps ours) — the purge must happen at our pen.
+- **Child trajectories (from committed diffs):** scout ON TRACK — its
+  132.3 commit: F-1 battery FULL PASS fired the root radio (identity
+  chain confirmed at all 14 decided rows); FD debts cleared
+  (`fibre_itinerary_intersection` + `split_scale_repose` filed on L568
+  evidence-green, folding fence folded into `digit_fibre_count_estimate`
+  with committed evidence, door digests radioed to g2p); 4/4 probed
+  leads survived. Hunter ON TRACK, exemplary conduct — 127.3 filed
+  family 3 `coset_minimum_descent_sufficiency` (seed-corpus queue now
+  EMPTY), L683 cite-at-standing touch-up, then the junk purge plus the
+  root-cause radio instead of merging junk up. verify_supply is mid
+  first iteration, too early to judge.
+- **Gates green after merge:** ledger --check up to date, reflint
+  clean, wiki update ×3 (one reconcile commit 26dfa23a — L527 leads
+  index link-desc propagating the root's bridge repairs), lint clean
+  except upstream desc-length warnings (L302 646 + L645 evidence 696 of
+  record; L645 card index 704 NOW ALSO flagged — owner's pen, flagged
+  not fixed).
+- **Budget line:** config read-back max_cost 5000 (local true,
+  max_descendants 20). 137.1 MANAGE arithmetic ~51.3% spent; next
+  checkpoint the 75% gate.
+
 ## 137.2 PREPARE census (integration + trajectories)
 
 - **Order of acts held:** state.md read, then `fractal node list` — scout
@@ -708,6 +772,12 @@ requirement on g2p)
 
 ## Open duties
 
+- **PURGE THE 9818ec89 RUN-OUTPUT JUNK (due this iteration, cheap):**
+  `mandatory_visit_supply_obstruction/evidence/final_output/` committed
+  at our own pen must be removed + drivers root-cause-fixed to write
+  under tmp/ (details in the 137.3 PREPARE census; hunter radio
+  39AB2644). Time-sensitive only against the root's next merge of this
+  lane; nothing has propagated yet.
 - **verify_compositions docket GRADED (137.2 REVIEW, the pen).**
   Verdicts accepted of record; grading records filed on BOTH audited
   leads' verify surfaces (`bare_spine_composition/evidence/verify/`
