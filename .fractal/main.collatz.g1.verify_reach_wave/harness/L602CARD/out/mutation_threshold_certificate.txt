@@ -1,0 +1,14 @@
+case=threshold_certificate
+target=threshold_chart.py
+command=<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/venv/bin/python3 .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/threshold_certificate/threshold_chart.py --output .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/threshold_certificate/case_output.txt
+returncode=1
+--- process stdout+stderr ---
+Traceback (most recent call last):
+  File "<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/threshold_certificate/threshold_chart.py", line 110, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/threshold_certificate/threshold_chart.py", line 88, in main
+    assert all(ok for _, ok in certs)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+--- generated output file ---

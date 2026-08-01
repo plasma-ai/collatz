@@ -1,0 +1,18 @@
+L602 Lemma C raw-definition counterexample
+schedule: K=1, d_n=n+1, g_n=2n+1 (all terms positive; A=1>0)
+score: B_n=-3*n^2+2*n+3; B_n-B_(n+1)=6*n+1>0, so every anchor is pd
+future-offset candidate: n*(5-6*k)-3*k^2+2*k+5; maximum at k=1
+raw clearance: Q_n=max(0,4-n)=0 for every n>=4
+card slope: sigma*(0)=2*1+3-2*3=-1
+there is no constant tau with 0=-n+tau for all sufficiently large n
+saturation seed 2^64-1: 34 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^64-3: 35 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^64-5: 54 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^96-1: 23 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^96-3: 25 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^96-5: 55 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^128-1: 12 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^128-3: 16 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+saturation seed 2^128-5: 57 complete runs; exact per-one=per-run; Y+X mutation rejected=True
+exact arithmetic: Python integers and fractions.Fraction only
+FAIL: L602 Lemma C's un-floored eventual affine equality is false

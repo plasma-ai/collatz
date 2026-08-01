@@ -1,0 +1,72 @@
+{
+  "SCOPE_AUDIT_EXPECTATIONS_MET": true,
+  "aggregator_preserves_stdout_logs": true,
+  "aggregator_uses_stdout_substring_not_JSON": true,
+  "author_asserts_2^79_less_than_3^50": false,
+  "division_inventory": {
+    "compatibility_transport_check.py": [
+      278,
+      296,
+      342,
+      387,
+      409
+    ],
+    "independent_transport_audit.py": [
+      168,
+      218,
+      236
+    ],
+    "main.py": [
+      44,
+      49,
+      53
+    ]
+  },
+  "exact_integer_Fraction_scope": true,
+  "files": [
+    {
+      "file": "compatibility_transport_check.py",
+      "float_call_lines": [],
+      "float_literals": [],
+      "hardcoded_status_PASS": 1,
+      "imports_json": true,
+      "literal_return_0": 1,
+      "true_division_lines": [
+        278,
+        296,
+        342,
+        387,
+        409
+      ]
+    },
+    {
+      "file": "independent_transport_audit.py",
+      "float_call_lines": [],
+      "float_literals": [],
+      "hardcoded_status_PASS": 1,
+      "imports_json": true,
+      "literal_return_0": 1,
+      "true_division_lines": [
+        168,
+        218,
+        236
+      ]
+    },
+    {
+      "file": "main.py",
+      "float_call_lines": [],
+      "float_literals": [],
+      "hardcoded_status_PASS": 4,
+      "imports_json": false,
+      "literal_return_0": 1,
+      "true_division_lines": [
+        44,
+        49,
+        53
+      ]
+    }
+  ],
+  "hardcoded_checker_PASS_and_return0": true,
+  "internal_named_controls_fail_loud": true
+}
+EXIT=1

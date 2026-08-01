@@ -1,0 +1,7 @@
+case=main_rejects_child_counter
+command=<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/venv/bin/python .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L603CARD-selfcheck/main_rejects_child_counter/main.py
+returncode=1
+--- stdout+stderr ---
+== no_cancellation_proof.py --kmax 1 --slope 1 --intercept 1
+FAIL: no_cancellation_proof.py exited 1
+--- generated output ---
