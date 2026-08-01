@@ -4,7 +4,7 @@ desc: Terminal docket state and frozen-artifact isolation record for this verifi
 tags: []
 sources: []
 created: 2026-08-01T03:08:50Z
-updated: 2026-08-01T06:35:00Z
+updated: 2026-08-01T08:25:52Z
 ---
 
 # memory
@@ -13,7 +13,7 @@ updated: 2026-08-01T06:35:00Z
 
 [[isolation|isolation]]: Frozen-artifact and sealed-radio facts governing this verifier.
 
-[[state|state]]: Terminal five-row verdict and evidence record.
+[[state|state]]: Discharged five-row docket and spare-verification verdict record.
 
 ***
 

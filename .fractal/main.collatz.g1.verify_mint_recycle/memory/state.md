@@ -1,6 +1,6 @@
 ---
 name: state
-desc: Terminal five-row verdict and evidence record.
+desc: Discharged five-row docket and spare-verification verdict record.
 created: 2026-08-01T03:58:03Z
 updated: 2026-08-01T05:15:00Z
 ---
@@ -42,8 +42,23 @@ suffix-maximum, exact-Fraction, and compatible-lift search.  Its declared L604
 premise does not satisfy the batch citation rule because the cited row is
 refuted as stated, despite survival of the particular algebraic fragments.
 
+SUBKAPPA is discharged `refuted-as-stated`: no named `sub_kappa` object
+resolves on the permitted frozen surfaces, and the L601 plausible referent's
+recurrence and exact-table evidence channels remain green after falsifying
+their computed inventories.  Its finite-support realization, TIF* equivalence,
+literal H1 quantifier, and H1-to-DIV* derivation survived.
+
+MPLUSN is discharged `refuted-as-stated`: the `M-plus` component does not
+resolve within the permitted frozen surfaces.  On the bridge N-family
+plausible referent, the claimed deficit limit `4/3` is false (the exact limit
+is `4*log2(3)-5`), the universal N1-prime archimedean closure is unsupported,
+the deficit driver's fixed-point floor is already wrong at `k=53`, and four
+scope/result mutations remain aggregate-green.  N1(1)--(4), N2's exact toll
+recursion, the pure-zero positive-hit identification, and the toll rent-floor
+upgrade survived.
+
 The verdict-bearing record is
 `.fractal/main.collatz.g1.verify_mint_recycle/report/report.md`; the runnable
 independent and mutation-gating harness is beside it under `report/harness/`.
-All five docket rows are filed.  The four unworked spares are named explicitly
-in the report and commissioning message.
+All five docket rows and the first two spares are filed.  The remaining two
+spares are named explicitly in the report and commissioning message.

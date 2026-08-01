@@ -12,6 +12,7 @@ $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py"
 $PY "$ROOT/report/harness/l604card/check_l604card.py"
 $PY "$ROOT/report/harness/l605card/check_l605card.py"
 $PY "$ROOT/report/harness/subkappa/check_quantifiers.py" --max-word-length 10
+$PY "$ROOT/report/harness/mplusn/check_n_family.py"
 ```
 
 The pinned nested-hit clause is deliberately exercised by a red-capable
@@ -57,6 +58,10 @@ certificate is `64 <= 729`.  Both controls deliberately exit nonzero:
 for CASE in dictionary tape saturation quantifier; do
   ! $PY "$ROOT/report/harness/subkappa/check_quantifiers.py" \
     --max-word-length 10 --negative-control "$CASE"
+done
+for CASE in identity n1 boundary; do
+  ! $PY "$ROOT/report/harness/mplusn/check_n_family.py" \
+    --negative-control "$CASE"
 done
 ```
 
@@ -119,3 +124,8 @@ and named failing inputs are detailed in `l604card/README.md` and
 The SUBKAPPA/L601 quantifier reproduction, its residue-first disjointness, the
 singleton-inventory negative control, and both author-gating mutations are
 detailed in `subkappa/README.md`.
+
+The MPLUSN bounded resolution probe, quotient-first N2 reproduction, false
+N1(5) limit certificate, exact block-20 deficit comparison, four
+green-after-scope-corruption exhibits, and named failing inputs are detailed in
+`mplusn/README.md`.

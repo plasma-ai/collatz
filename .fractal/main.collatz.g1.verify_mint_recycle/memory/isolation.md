@@ -2,7 +2,7 @@
 name: isolation
 desc: Frozen-artifact and sealed-radio facts governing this verifier.
 created: 2026-08-01T03:58:03Z
-updated: 2026-08-01T05:15:00Z
+updated: 2026-08-01T07:40:00Z
 ---
 
 # isolation
@@ -23,5 +23,9 @@ The subscription table is empty.  The automatically wired parent `public` and
 `outbox` subscriptions were removed before any feed consumption.  The inbox
 remained sealed through verdict filing: the metadata-only check listed unread
 UUID `64CF39A3`
-from the commissioning parent.  Its subject is not KILL/STOP, so its body has
-not been opened.
+from the commissioning parent, and its body stayed unopened until all five
+verdicts were filed.  After filing discharged the seal by its own terms, the
+continued run's PREPARE read it: an acknowledgment of the PDHORIZON constant
+refutation, no directive, no KILL/STOP, no bearing on any spare subject — the
+read is reconciled into the report's Independence section.  No other inbox
+message has arrived or been opened.

@@ -379,3 +379,98 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Fable 5 (claude-fable-5) — 2026-08-01T08:42:21Z — 157.2
+
+Central product: `report/report.md` section MPLUSN ((a)–(e) + verdict,
+refuted-as-stated on resolution, mathematical, dependency, citation, and
+evidence surfaces), with the tracked harness `report/harness/mplusn/`
+(check_n_family.py, exact_deficit_probe.py, resolution_probe.py,
+audit_author_gating.py, README) and the reconciled Header, Independence,
+and Batch ordering sections.
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+What was re-run fresh (all from `tmp/audit/157.2/`, judged by printed
+output): the harness green leg (PASS; 4,088 N1 windows, 3,232 forcing, 33
+vacuity, 4,088 gap pairs, 4,096 quotient-first N2 states, 1,113 boundary
+triples); all three negative controls (rc 1 at the named inputs —
+`(d,g,d_next,k)=(1,1,1,0)`, cylinder `0^1 1^2`, seed `2^16-3` with
+injected +1); the gating reproducer against a freshly archived pinned
+evidence tree (rc 0, all four DEFECT REPRODUCED lines: bridge 23-word
+scope-24 green, dictionary ceiling-13 32/32 green, trend block-1
+corruption rc 0 with no FAIL channel, R2 11-block 20/20 green); the
+author's own `deficit_trend.py 20` (prints `-delta_hat = -22465548` at
+block 20, rc 0 unconditionally — no failure channel, confirmed by code
+read: the MATCH string at line 79 is display-only); the exact big-integer
+block-20 probe (author 22,465,548 vs exact 22,477,159, difference
+11,611; the probe's floor is `(3**o_t).bit_length()-1`, genuinely exact);
+the resolution probe positive (43 arithmetic `M+` hits itemized, zero
+named M-plus spellings, exactly three bridge N-family headings) and its
+virtual-`THEOREM M-plus` negative control (rc 1).
+
+Independent auditor checks beyond the harness: the author constant
+`29234206027478508735 / 2^64 = 1.58478948...` is visibly not
+`log2(3) = 1.58496250...`; `(53*const)>>64 = 83` against the exact floor
+84 certified by the printed integer comparisons
+`2^84 < 3^53 < 2^85`; the error model (`~1.73e-4 * O_t`) reproduces the
+block-20 discrepancy (`1.73e-4 * 67.1e6 ≈ 11,610`); the limit
+certificate `3^12 = 531441 > 524288 = 2^19` gives
+`4*log2(3) - 5 > 4/3` strictly, and the author's own exact block-20
+ratio `22477159/16777216 ≈ 1.33975` corroborates the corrected limit
+against the page's `4/3`.  Attacked text confirmed present at the pin:
+N1(5)'s `δ̂/L_i → 4/3` (bridge line 242), N1(3)'s `δ̂ ≥ 1` hypothesis
+(line 234), COROLLARY N1′'s "any argument whose only input ... is an
+archimedean bound" ruling (line 244), the tracking page's `δ̂_i ≥ 0`
+criterion crediting N1(3) (lines 357/371), and T5's lower-bound-only
+`margin ≥ (4/3)L_i − O(i²)` on `reanchor_realizer_pinch` (line 270).
+The report's "no separate unprimed COROLLARY N1 heading" is correct (the
+line-29 index text and line-244 heading are both the primed corollary).
+
+Contract check passed structurally: six MPLUSN headings in order before
+`## Batch ordering`; the 16-item walk corresponds one-for-one, in order,
+with the canon section's 8 bulleted modes + 8 named patterns, and the two
+pointed-elsewhere disciplines are addressed; verdict words in full; no
+TODO/TBD/pending/placeholder and no tier assertion in the MPLUSN
+sections; Header roots extended (bridge, T5 source, resolution-inventory
+roots — the T5-source read is licensed by the plan's (e) clause and
+disclosed); Independence carries this pass's four isolation facts and the
+no-new-arrivals inbox state (sole UUID 64CF39A3, body unopened this
+pass); Batch ordering files SUBKAPPA and MPLUSN and hands up UNDERCUT and
+L614RECHECK explicitly.  The survival list was checked item-by-item: the
+nine displayed δ values are backed by the dictionary driver's exact
+bit-length recomputation (`delta = (Lam.bit_length()-1) - t_i - L_i`,
+checked against the displayed list, PASS read in the fresh rerun
+stdout), and every other surviving fragment has an exhibited leg.  All
+ten claimed radio sends exist in the sent log (P10 6AFFE902, 204BA968,
+457F8E04, 165F6BB2, 70961C7E, 383A3E35, 59D1819E, 333C2448; P9 C98F9BAC;
+P6 F9A34554 with the verdict in the subject).  README states the
+exact-arithmetic discipline and the quotient-first disjointness; no
+machine-local interpreter paths in the tracked harness.
+
+No overstated sentence found.  Process notes for the next PLAN, no
+correction required: (i) two spares remain (UNDERCUT, then L614RECHECK) —
+one per pass under the seed law, then the closeout with `node finish`;
+(ii) the gating reproducer needs >2 minutes wall clock (my first rerun
+attempt hit a 120 s timeout; rerun with a generous window — the README
+makes no runtime claim, so this is a rerun-ergonomics note, not a
+defect); (iii) `report/harness/mplusn/__pycache__/` is git-ignored
+(untracked-clean confirmed by `git status` showing only the harness dir
+itself).
+
+FINGERPRINT: (appended below after all writes.)
+
+FINGERPRINT (157.2): token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-stream hash — the corpus surface carries no tracked diff and
+no untracked file outside the excluded node tree and memory; the report
+and harness live under the node tree, outside this hash by design).
+Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`
+exported first:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

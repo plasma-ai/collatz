@@ -1,4 +1,4 @@
-# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, L605CARD, and SUBKAPPA
+# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, L605CARD, SUBKAPPA, and MPLUSN
 
 ## Header
 
@@ -30,11 +30,23 @@
     (`_index.md`), for the bounded `sub_kappa` resolution probe and the L601
     terminating-tape quantifier audit as its plan-designated plausible
     referent;
+  - `math/spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/`
+    (the complete `_index.md` and `evidence/` tree), as the plan-designated
+    plausible N-family referent for MPLUSN;
+  - `math/spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/_index.md`
+    (the THEOREM T/T5 source actually invoked by the bridge) and
+    `math/g1_tower/L577_anchor_clearance_reduction/_index.md` (the cited
+    anchor-schedule carrier);
+  - `math/spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/`
+    and `math/g1_tower/L614_supply_side_positional_saturation/`, together
+    with the already listed primary-row and SUBKAPPA roots, solely for the
+    bounded MPLUSN name-resolution inventory; their mathematical contents
+    were not adopted as the plausible referent;
   - `math/lemmas.md` for the cited rows.
 - Live dependency surface read at verdict filing:
   `git show main.collatz.g1:math/lemmas.md`, at parent tip
   `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e` for the five primary rows and
-  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA.
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA and MPLUSN.
 - Live dependency card read at verdict filing:
   `git show main.collatz.g1:math/g1_tower/L577_anchor_clearance_reduction/_index.md`.
 - Verification law read from `wiki/nodes/verify.md` in this worktree.
@@ -103,6 +115,19 @@ merge commit; `git merge-base HEAD main.collatz.g1` remained
 `git archive` extraction of `math/lemmas.md` succeeded.  SUBKAPPA then used a
 new targeted archive extraction for the L601 and tape-lead roots, never claim
 working-tree bytes.
+
+MPLUSN's continued PREPARE re-read the same four facts from command output:
+committed-clean with no `MERGE_HEAD` or merge commit; merge-base still the
+pinned hash; pin resolving; and a targeted archive extraction succeeding.
+Its EXECUTE made two further targeted archives, one of the complete bridge
+plausible referent and route citation page, and one of the exact named
+row/spare roots used by the bounded resolution inventory.  No claim working
+tree was read.  At MPLUSN entry and filing, `fractal radio subs --json`
+printed `[]`; the metadata-only inbox listing showed zero unread, one total,
+and the same sole UUID `64CF39A3`.  No new message arrived, no body was opened
+this pass, and no subscription was added.  The parent tip at filing was
+`e24c889429b39bf2fca01a5f1a312d8d18ce4a16`; its outward position did not move
+the merge-base or admit a parent byte.
 
 ## RECURRENCE (a) Restatement
 
@@ -1497,6 +1522,292 @@ finite-support realization, exact divergence transfer, TIF* equivalence,
 literal H1 quantifier order, pd-free convention, and H1-to-DIV* collapse
 survived the independent mathematical attack.
 
+## MPLUSN (a) Restatement
+
+The commissioned spare is the **M-plus/N promotion lot**.  The name is itself
+part of the subject.  A fresh, bounded scan of the complete permitted frozen
+row/spare roots and pinned ledger finds no occurrence of an exact `M-plus`
+spelling (`M-plus`, `M_plus`, `Mplus`, `M^+`, `M.plus`, `M⁺`, or `M₊`).  The
+single `M_+` occurrence is L333's explicitly paired plus/minus **map** notation
+`M_+`/`M_-`, in the unrelated wall chapter.  All 43 literal `M+` occurrences
+are arithmetic strings such as `M+1` and `M+S`.  Thus the `M-plus` component
+does not resolve to a promotion object inside the sealed path fence.
+
+The tracking route directly names the bridge's THEOREM N1 and THEOREM N2.
+Following that citation, this report treats the bridge N-family as a plausible
+referent, without identifying it with the missing `M-plus` component.  At the
+pin the bridge has THEOREM N1, one corollary labeled `COROLLARY N1′`, and
+THEOREM N2; there is no separate unprimed `COROLLARY N1` heading.
+
+For a binary word, let $O_n$ and $C_n$ be defined by
+
+\[
+ C_0=0,\qquad C_{n+1}=3^{w_n}C_n+w_n2^n,
+\]
+
+and let $R_n=(-C_n3^{-O_n})\bmod 2^n$ be the least nonnegative prefix
+representative.  Put
+$y_n=(3^{O_n}R_n+C_n)/2^n$ and
+$\beta(n)=\lfloor\log_2R_n\rfloor$.  For an all-one window $[t,t+L)$ define
+
+\[
+ \Lambda_t=3^{O_t}+C_t,\quad
+ \widehat\delta(t,L)=\lfloor O_t\log_2 3\rfloor-t-L,\quad
+ \delta(t,L)=\lfloor\log_2\Lambda_t\rfloor-t-L.
+\]
+
+The whole N1 statement is:
+
+1. $R_{t+L}\ge(2^{t+L}-2^t-C_t)/3^{O_t}$ unconditionally.
+2. If $L\ge2$ and $\delta(t,L)\le-2$, then
+   $\beta(t+L)\ge-\delta(t,L)-3$.  The family $0^t1^L$ has
+   $R_{t+L}=2^t(2^L-1)$ and $\beta=t+L-1$.
+3. If $\widehat\delta(t,L)\ge1$, the lower bound in item 1 is below 2 and
+   forces no seed digit.
+4. For a maximal one-run flanked by zeros at $z_J=t-1$ and $z_{J+1}=t+L$,
+   the lacunary product-formula gap is exactly
+   $z_{J+1}-\lfloor O_t\log_2 3\rfloor=-\widehat\delta(t,L)$.
+5. On the explicit tower word $w^*$, the nine displayed $\delta$ values are
+   $-17,1,57,192,491,1125,2435,5105,10505$.  The page additionally claims
+   $\widehat\delta(t_i,L_i)/L_i\to4/3$ and $t_i/L_i\to4$.
+
+`COROLLARY N1′` says that every argument whose only non-congruence input is
+archimedean reduces to the sign of this one scalar; hence no such argument can
+close the digit-forcing branch on $w^*$.  It identifies T5 lock vacuity with
+the sparse-zero irrationality obstruction, says this closes one lane rather
+than the kill, and leaves residue nonvanishing, the N2 toll, and a genuinely
+2-adic finiteness principle untouched.
+
+For N2, write a parity word in maximal runs as
+$1^{d_1}0^{g_1}1^{d_2}0^{g_2}\cdots$.  At the start $p_i$ of a one-run put
+$z_i=T^{p_i}(m)+1=2^{d_i}a_i$ with $a_i$ odd.  The theorem asserts
+
+\[
+ a_i\equiv3^{-d_i}(1-2^{g_i})\pmod {2^{g_i+d_{i+1}}},\qquad
+ a_{i+1}=\frac{3^{d_i}a_i-1+2^{g_i}}{2^{g_i+d_{i+1}}}.
+\]
+
+The modulus, and hence the local toll index, is exactly
+$2^{g_i+d_{i+1}}$.  Back-solving successive affine recursions determines
+the initial state, and therefore the 2-adic seed, to precision
+$\sum_{j\le i}(g_j+d_{j+1})$.  The page consequently says there is no
+independent residual seed supply to price against a fixed schedule, while
+explicitly warning that a measure statement still cannot exclude its one
+selected 2-adic point.
+
+The evidence surface claims 15/15 checks in `bridge_driver.py`, 32/32 in
+`dictionary_deficit_driver.py`, a deficit walk through block 20, and 20/20 in
+`r2_wedge_driver.py`; three regenerated JSON reports; exact integer decisions;
+and, expressly, that every driver is exit-determining in the content sense.
+
+## MPLUSN (b) Checklist
+
+1. **"almost all" quietly upgraded to "all" — found in COROLLARY N1′.**
+   N1(4) identifies one named product-formula gap, but the corollary upgrades
+   that instance to *every* archimedean argument without a classification or
+   entailment theorem.
+2. **Induction that presupposes termination — not found.**  The carry and run
+   recursions are finite identities; no Collatz termination is used.
+3. **Probabilistic or averaging heuristics presented as proofs — not found.**
+   No probabilistic inference carries N1 or N2.
+4. **Circular use of a statement equivalent to Collatz — not found in the
+   surviving elementary identities.**  A parity word is analyzed
+   conditionally; integer realization is not assumed.  The universal N1′
+   inference fails for a different reason.
+5. **Exceptional sets dropped from density arguments — not applicable.**  No
+   density-one argument proves the N-family.  N2 retains the single-point
+   exception to any measure heuristic.
+6. **2-adic conjugacy misuse — not found.**  N2 concludes only that a schedule
+   selects one 2-adic seed and explicitly says this does not exclude that
+   point from the nonnegative integers.
+7. **Finite verification cited as more than base-case coverage — found.**
+   The evidence description says the block-20 trend confirms a $4/3$ limit,
+   while the exact analytic limit is different.  Three other exact finite
+   scopes remain aggregate-green after their scope is reduced.
+8. **Convergence of a relaxed or averaged system standing in for the actual
+   orbit — not found.**  The N2 equations are the exact shortcut orbit laws.
+9. **Model-class transport instead of entailment — not applicable.**  No
+   axiom-system extension or certificate class is classified.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — found.**  The block-20 table is attached to the false asymptotic
+    $\widehat\delta/L\to4/3$; the cited T5 source supplies only a lower bound
+    $(4/3)L-O(i^2)$, not that limit.
+11. **Consequence sentences are claim surfaces — refuted twice.**  N1(5)'s
+    limit is false, and N1′'s “every archimedean argument” consequence does
+    not follow.  N2's local-schedule and no-independent-supply consequences
+    survive at their stated fixed-schedule scope.
+12. **Sequence quantifiers carry inventory bounds in the claim text — not
+    found in N2.**  Its precision sum ranges over one fixed run schedule.
+    The author evidence has separate scope-gating defects, but no hidden
+    global run inventory is used in the surviving proof.
+13. **Reproducibility notes are claims — refuted on five channels.**  All four
+    baselines reran and all three JSONs reproduced byte-for-byte, but four
+    scope/result corruptions remain green.  Independently, the deficit
+    driver's alleged exact floor routine is wrong and changes the block-20
+    result by 11,611.
+14. **Verdict words spelled in full — satisfied here.**  This report uses
+    `refutation-failed` and `refuted-as-stated` in full.
+15. **Certified-bracket functions fail loudly — found in the exact-floor
+    analogue.**  `flog(k)` silently returns 83 at $k=53$ although the exact
+    floor is 84; there is no certificate check or failure path.
+16. **A harness leg with no failing input is decoration — found on the author
+    surface.**  `deficit_trend.py` has no content-failure channel at all, and
+    the three other exact scope sentences are not gates.  The verifier legs
+    fail at the named cylinder $0^11^2$, tuple
+    $(d,g,d',k)=(1,1,1,0)$, boundary seed $2^{16}-3$, and virtual label
+    `THEOREM M-plus`.
+
+The two pointed-elsewhere disciplines do not add checklist items.  No orbit
+ensemble significance claim is made, so deduplication is inapplicable.  The
+evidence-tests-its-own-clauses discipline fails exactly on the four mutated
+scope/result channels and the false fixed-point “exact” sentence.
+
+## MPLUSN (c) Weakest steps
+
+1. **N1(1)--(4) are elementary and survive, including the `-3` constant.**
+   Matching the $L$ one-steps gives $v_2(y_t+1)\ge L$, hence
+   $y_t\ge2^L-1$ and N1(1).  Let $B=t+L$.  If $L\ge2$ and
+   $\delta\le-2$, then $2^t\le2^{B-2}$ and
+   $C_t<\Lambda_t<2^{B-1}$, so the numerator in N1(1) is greater than
+   $2^{B-2}$.  Also $3^{O_t}\le\Lambda_t<2^{B+\delta+1}$, whence
+   $R_{t+L}>2^{-\delta-3}$ and
+   $\beta(t+L)\ge-\delta-3$.  If $\widehat\delta\ge1$, then
+   $3^{O_t}\ge2^{B+1}$ while the numerator is below $2^B$, proving the
+   advertised vacuity.  For a maximal run, the two zero positions give N1(4)
+   by direct substitution.
+2. **N1(5)'s claimed limit is false.**  In the cited tower construction the
+   window span is exactly
+   $s_i=1+(3L_i-u_i)/2$, with $u_i\le25(i+1)$, and
+   $\sum_{j<i}L_j=L_i-32$.  Therefore
+   $t_i=4L_i-80+i-\frac12\sum_{j\le i}u_j$ and $t_i/L_i\to4$.
+   Each window has $O(i)$ zeros by the stated geometric shrinkage of $u$, so
+   the cumulative zero count is $O(i^2)$ and $O_{t_i}/L_i\to4$.  Consequently
+
+   \[
+   \frac{\widehat\delta(t_i,L_i)}{L_i}
+   \longrightarrow 4\log_2 3-5,
+   \]
+
+   not $4/3$.  Exact integers $3^{12}=531441>524288=2^{19}$ show the true
+   limit is strictly greater than $4/3$.  The exact block-20 recomputation is
+   22,477,159, while the author script prints 22,465,548.
+3. **N2 and the route's toll identification survive; N1′ does not.**  On odd
+   steps $z=x+1$ maps to $3z/2$, and on even steps to $(z+1)/2$.
+   Exact maximality gives $z_i=2^{d_i}a_i$ with $a_i$ odd; traversing the zero
+   gap yields
+   $2^{g_i+d_{i+1}}a_{i+1}=3^{d_i}a_i+2^{g_i}-1$, proving both N2 displays.
+   Since $K_0(0^{g_i})=2^{g_i}-1$, this is exactly the positive-term hit law
+   in its pure-zero-gap specialization.  Likewise the route's lift
+   $H=r+k2^{g+d'}$ genuinely upgrades N1(1)'s $H\ge1$ to $H\ge r$.
+   But N1(4) classifies only one lacunary functional, not all conceivable
+   archimedean inputs, so the universal N1′ conclusion is unsupported.
+   There is also a citation-scope nick: the route formulates a later criterion
+   at $\widehat\delta\ge0$ while crediting N1(3), whose displayed hypothesis
+   is $\widehat\delta\ge1$.  Vacuity at the missing endpoint is directly
+   repairable, but it is not supplied by the cited clause as written.
+
+## MPLUSN (d) Strongest attack
+
+The first attack was resolution.  A fresh exact-root archive covered the two
+route pages, five cards, four repaired leads, SUBKAPPA's two roots, UNDERCUT,
+L614, the bridge, and the pinned ledger.  The preserved detector reports zero
+named `M-plus` spellings, one unrelated L333 `M_+` map occurrence, 43
+arithmetic `M+` strings, and exactly the three bridge N-family headings.  Its
+virtual `THEOREM M-plus` input exits nonzero.
+
+All four author programs were then run from newly extracted pinned bytes and
+their printed output was read.  They printed 15/0, 32/0, the complete
+20-block trend, and 20/0 respectively; the regenerated bridge, independent,
+and R2 JSONs are byte-identical to the committed copies.  Agreement did not
+survive adversarial mutation:
+
+- reducing the bridge's actual abstract sample from 24 words to 23 changes
+  2,764 runs to 2,657 while JSON still says scope 24 and aggregate PASS;
+- reducing the dictionary ceiling from 14 to 13 changes 32,766 words to
+  16,382 while all 32 checks pass;
+- changing the first displayed deficit from $-19$ to $-18$ exits zero because
+  `deficit_trend.py` has no failure gate;
+- reducing the R2 audit from 12 blocks/sign-sites to 11 leaves all 20 checks
+  green.
+
+The alleged fixed-point exactness fails independently of mutation.  At the
+named input $k=53$, the author's constant gives
+`(53*L2_3)>>64 = 83`, whereas
+
+\[
+ 2^{84}=19342813113834066795298816
+ <3^{53}=19383245667680019896796723<2^{85}.
+\]
+
+Thus the exact floor is 84.  Because the driver calls the same false `flog`
+on both sides of its per-block `MATCH`, that agreement shares the bug.  A
+separate exact big-integer block-20 run found the 11,611 discrepancy stated in
+part (c).
+
+The structurally disjoint reproduction at
+`.fractal/main.collatz.g1.verify_mint_recycle/report/harness/mplusn/check_n_family.py`
+generates N2 states quotient-first from $(d,g,d')$ and the unique toll residue,
+rather than discovering triples in forward orbits or words.  It checked 4,096
+such states, 4,088 N1 windows, 4,088 maximal-gap identities, and 1,113 triples
+on $2^N-1,2^N-3,2^N-5$ for $N=16,32,64$.  Its three named negative controls
+all exit nonzero.  The independent tower-geometry and exact-deficit legs carry
+the two mathematical counterchecks above.
+
+Exact reruns from the worktree root are:
+
+    PY=python3
+    ROOT=.fractal/main.collatz.g1.verify_mint_recycle
+    $PY "$ROOT/report/harness/mplusn/check_n_family.py"
+    nice -n 15 $PY "$ROOT/report/harness/mplusn/exact_deficit_probe.py" --block 20
+    for CASE in identity n1 boundary; do ! $PY "$ROOT/report/harness/mplusn/check_n_family.py" --negative-control "$CASE"; done
+    $PY "$ROOT/report/harness/mplusn/resolution_probe.py" "$RESOLUTION_FROZEN"
+    $PY "$ROOT/report/harness/mplusn/audit_author_gating.py" "$EVIDENCE"
+
+The exact extraction commands, disjointness account, expected inputs, and
+scope are in `report/harness/mplusn/README.md`.  Fresh outputs and JSON diffs
+are in this node's `tmp/execute/157.2/` record.
+
+## MPLUSN (e) Dependencies
+
+The live ledger was read from committed parent bytes at
+`e24c889429b39bf2fca01a5f1a312d8d18ce4a16`.  It records L379 and L577 as
+`proved|1` with no stale mark.  L577 supplies only the cofinal anchor schedule
+where the bridge invokes it; L379's hop identity agrees with the independently
+derived N2 equation.  L604 and L605 appear live as `proved|0`, but here they
+are downstream consumers and comparison targets, not premises of N1 or N2.
+
+The bridge's $w^*$ asymptotic expressly invokes THEOREM T/T5 on
+`reanchor_realizer_pinch`.  That source is an author-labeled candidate lead,
+not a qualifying live ledger premise.  More decisively, its actual T5 text
+proves only the lower estimate
+$\text{margin}\ge(4/3)L_i-O(i^2)$; it does not state the bridge's false limit.
+Thus the as-filed dependency reading fails.  The elementary geometry in part
+(c) removes any need to trust that source and simultaneously refutes the
+imported conclusion.
+
+The earlier RECURRENCE batch row supplies the tracking page only as a citation
+surface here.  Its earlier evidence and nested-window defects do not enter the
+N1/N2 algebra.  The route's rent-floor and pure-zero toll identifications were
+checked directly, so there is no batch-internal premise cycle.
+
+## MPLUSN Verdict
+
+**refuted-as-stated.**  The commissioned `M-plus` component has no resolvable
+object inside the permitted frozen surfaces.  On the bridge N-family plausible
+referent, N1(5)'s $4/3$ limit is mathematically false, COROLLARY N1′'s
+universal classification of archimedean arguments is unproved, the cited T5
+source does not supply the asserted limit, the fixed-point floor routine is
+false, and four advertised result/scope channels remain green after
+corruption.  The route also widens N1(3)'s cited threshold by one at a later
+consumer.
+
+The surviving fragments are N1(1)--(4), the nine exact $\delta$ values as
+finite values, $t_i/L_i\to4$, the corrected limit
+$4\log_2 3-5$, N2's congruence/affine recursion and exact index, the
+pure-zero-gap identity with the positive-term hit law, and the toll rent-floor
+upgrade.  The unmutated finite evidence remains finite computation, not a
+warrant for the false labels or ungated exact scopes.
+
 ## Batch ordering
 
 RECURRENCE was verified before PDHORIZON, in the docket's binding order.
@@ -1524,7 +1835,15 @@ treated L601 only as the commissioned plausible referent and filed
 SUBKAPPA **refuted-as-stated** on the resolution and evidence surfaces.  It
 does not consume any primary batch row as a premise.
 
+MPLUSN followed as the second spare.  Its exact-name probe likewise failed to
+resolve the commissioned `M-plus` component, while the tracking page supplied
+the bridge N-family as a clearly labeled plausible referent.  MPLUSN is filed
+**refuted-as-stated** on resolution, mathematical, dependency, citation, and
+evidence surfaces.  It does not consume SUBKAPPA or any primary row as a
+mathematical premise; the earlier tracking page is only a checked consumer
+surface.
+
 This one-row EXECUTE pass stops at that complete spare, as required.  The
-following three spares remain open and are handed up explicitly as not reached
-in this pass: **M-plus/N promotion lot; undercut_clearance_dictionary
-transcription lot; L614 surface re-check.**
+following two spares remain open and are handed up explicitly as not reached
+in this pass: **undercut_clearance_dictionary transcription lot; L614 surface
+re-check.**
