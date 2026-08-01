@@ -243,8 +243,18 @@ navigation, never standing.
    and
    [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]
    pages: saturation below the bar, the rotated vector one
-   divisibility, MCLD the named surviving obligation at ~1.5-1.9
-   bits per crossing of heuristic margin).
+   divisibility) — and that obligation now has a door program with
+   a fixed bar
+   ([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]):
+   its old completion-side multiplicity clause is false as posed
+   (occupied fibre forces C >= L/M; the order-hypothesis repair
+   fails on an explicit injective family), the ~1.5-1.9
+   bits-per-crossing margin was an instrument artifact, and above
+   r_2 = ceil((2A-K)/8) the completion count is a 0/1 indicator —
+   the whole crossing-language sector is one interval-avoidance
+   count for the moving-modulus tail target, one empty band at r_2
+   killing every corner cycle with lambda < K/r_2 = 3.686763...,
+   with the start-side moment as its main term.
    Any purchase closes m = 92 outright; the residue is the in-tree
    theorem swing. The residue thread is also ROUTE-UNIQUE: the
    moving-modulus geometric-sumset OR-route beside it (the

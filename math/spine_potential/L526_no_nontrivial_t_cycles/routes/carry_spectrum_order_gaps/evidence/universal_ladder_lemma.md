@@ -19,6 +19,18 @@ updated: 2026-07-31T19:46:03Z
 Tier-0 lead evidence only.  This is an author-produced candidate elementary
 proof, not a claim of record and not an independent audit.
 
+**Pooled verification, verdict of record (provisional until the steward's
+branch merges): REFUTATION-FAILED — survived its first independent
+fresh-context adversarial audit whole** (disjoint keeper harness, 105 cells,
+exact corner margins, all eight rungs; consumed premises L2 (tier 2) and
+L369/L370/L371 (tier 1), no load-bearing tier-0 citation; the corner line
+`T > t_0` is a harmless non-load-bearing strengthening of the sufficient
+`T ≥ t_0`). Consequence of record: the shape layer is decision-empty at the
+demand and decision content migrates to the DISPLACEMENT layer. Tier motion
+is booked only at the steward's completion merge, never here. Steward notes:
+the author engine gates via bare `assert` (valid under the ordinary
+invocation; `python3 -O` erases the gates) — repair at merge intake.
+
 ## Statement
 
 For integers `1 <= K <= A`, put `h=A-K`,
