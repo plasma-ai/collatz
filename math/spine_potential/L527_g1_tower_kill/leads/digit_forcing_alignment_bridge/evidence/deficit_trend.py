@@ -12,13 +12,29 @@ spanning anchor i.  Run: python3 deficit_trend.py [nblocks]
 """
 
 import sys
+from decimal import Decimal, getcontext
 
-L2_3 = 29234206027478508735   # floor(log2(3) * 2^64); exact floor for k < 2^60
+getcontext().prec = 120
+LOG2_3 = Decimal(3).ln() / Decimal(2).ln()   # correctly rounded to 120 digits
+MARGIN = Decimal(10) ** -60
 
 
 def flog(k):
-    """floor(k log2 3)."""
-    return (k * L2_3) >> 64
+    """floor(k log2 3), certified exact.
+
+    The Decimal route is exact unless frac(k log2 3) falls within MARGIN of an
+    integer (impossible for k << 10^60 by the precision budget, but checked,
+    never assumed); inside the margin the answer is recomputed from the exact
+    power. A 64-bit fixed-point constant previously used here was wrong in its
+    fifth significant digit (first wrong floor at k = 790: 1251 for the exact
+    1252); the enclosure-with-fallback route replaces it.
+    """
+    x = LOG2_3 * k
+    f = int(x)
+    frac = x - f
+    if frac < MARGIN or frac > 1 - MARGIN:
+        return (3 ** k).bit_length() - 1
+    return f
 
 
 def window_runs(L, kappa):

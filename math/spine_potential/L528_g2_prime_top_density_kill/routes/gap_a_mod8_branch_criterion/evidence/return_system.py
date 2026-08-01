@@ -717,10 +717,12 @@ def run_mutations(output: Path, census_bits: int) -> dict[str, Any]:
         assert proc.returncode != 0, f"mutation {name} did not fire"
         assert "MUTATION FIRED" in proc.stdout, f"mutation {name} did not report firing"
         assert mutation_output.exists(), f"mutation {name} wrote no artifact"
+        # report paths relative to the report's own directory so two honest
+        # re-runs from different locations stay byte-identical
         rows[name] = {
             "returncode": proc.returncode,
-            "output": str(mutation_output),
-            "log": str(log_dir / f"{name}.log"),
+            "output": str(Path("mutations") / f"{name}.json"),
+            "log": str(Path("mutations") / f"{name}.log"),
         }
     return rows
 
