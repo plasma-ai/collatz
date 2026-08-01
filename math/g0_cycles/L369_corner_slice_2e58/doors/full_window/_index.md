@@ -10,8 +10,9 @@ desc: |
   accounting, or a new bottom-slice mechanism that kills whole bands
   without enumeration; both routes are now priced on the page —
   route (i)'s exchange rate measured (L620), route (ii)'s
-  crossing-language sector reduced to the moving-conductor decay
-  obligation (MCLD, open).
+  crossing-language sector collapsed to a single interval-avoidance
+  obligation for the moving-modulus tail target at the corner (the
+  mcld_program page's fixed bar, open).
 tags: []
 sources: []
 status: open
@@ -157,12 +158,21 @@ finite same-tail collection below the saturation bar is walled
 with it, and the whole rotated vector of moving-cofactor
 congruences collapses to the single divisibility lcm_nu c_nu | D
 of one scalar defect, so no method in this family buys independent
-fibres. The surviving crossing-language obligation is exactly the
-moving-conductor lcm decay lemma (MCLD, open, stated on the wall
-page): one completion-side multiplicity bound plus one moment
-bound on the actual conductors, priced at the corner at ~1.5-1.9
-bits per crossing of heuristic margin over this door's 46-fold
-growth. A successor instrument must consume global closure or
+fibres. The surviving crossing-language obligation is the moving-conductor
+decay program, now stated with a fixed bar on its own page
+([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]],
+open): the completion-side multiplicity clause it used to carry is
+false as posed (an occupied fibre forces C >= L/M, and the repair
+by an order hypothesis fails on an explicit injective family), the
+~1.5-1.9 bits-per-crossing margin was an instrument artifact (the
+constant was measured as max over mean-on-support, which equals the
+demanded max*L/M only on saturation), and above the exact threshold
+r_2 = ceil((2A-K)/8) = 55775811604430667560 the completion count is
+a 0/1 indicator: the whole obligation is one interval-avoidance
+count for the moving-modulus tail target
+t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x), with the
+start-side moment as its main term — and one empty band at r_2
+kills every corner cycle with lambda < K/r_2 = 3.686763... A successor instrument must consume global closure or
 minimum order through that lcm's growth, or in some genuinely
 different way; for this sector the gap is no longer only scale.
 

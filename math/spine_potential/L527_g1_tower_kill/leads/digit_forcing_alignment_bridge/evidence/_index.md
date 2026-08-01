@@ -25,10 +25,13 @@ desc: |
   THEOREM N2 (the run-coordinate toll congruence over 10,397 run triples of
   integer orbits plus the w* and w_R prefixes) -- 32 checks, 0 failures.
   deficit_trend.py walks the deficit and lacunary-gap functionals to tower
-  block 20, word length 83,883,691, using word combinatorics only; it
-  confirms the per-block gap maximum equals -deltahat exactly on blocks
-  1..19 (block 20 flagged as the range edge), deltahat/L -> 4/3, t/L -> 4
-  and one-density -> 1. r2_wedge_driver.py is THEOREM R2's battery (20
+  block 20, word length 83,883,691, using word combinatorics only (its
+  floor of k log2 3 is a certified-exact Decimal enclosure with an
+  exact-power fallback; a previous 64-bit fixed-point constant was wrong
+  from k = 790 and was replaced); it confirms the per-block gap maximum
+  equals -deltahat exactly on blocks 1..19 (block 20 flagged as the range
+  edge), deltahat/L -> 4 log2 3 - 5 = 1.33985... (1.33974 at block 20),
+  t/L -> 4 and one-density -> 1. r2_wedge_driver.py is THEOREM R2's battery (20
   checks): the endpoint family's pd inventory audited positionwise by
   suffix maxima from the word (605 pd positions, zero symmetric difference
   against the claimed inventory), the H1 depth floor and linear K(V)
@@ -87,8 +90,8 @@ Scopes, stated so they are not over-read: every `w*` and `w_R` table is a
 **finite-prefix measurement**. The nine `w*` anchor packets and the 25 `w_R`
 anchor packets are nonzero at the tested range and nothing is claimed beyond it;
 neither word is shown unrealized. The deficit trend is measured to block 20 and
-the `4/3` and `4` limits are read off that range against the analytic statements
-of `THEOREM T`'s T5, not substituted for them. The one exception is THEOREM R2's
+the `4log₂3 − 5` and `4` limits are read off that range against the analytic
+statements of `THEOREM T`'s T5, not substituted for them. The one exception is THEOREM R2's
 endpoint family `w**`, whose unrealizability is a **theorem** (candidate proof,
 own chain), not a finite measurement — `r2_wedge_driver.py`'s 12-block audit
 verifies the proved inequalities and the pd inventory on the built range; the
