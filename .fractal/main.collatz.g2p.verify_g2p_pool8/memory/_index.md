@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-31T22:55:27Z
-updated: 2026-07-31T23:30:56Z
+updated: 2026-08-01T01:24:42Z
 ---
 
 # memory
@@ -14,6 +14,6 @@ timestamp, iteration label, central product, verdict
 (REFUTED/SURVIVED/UNRESOLVED/NO-OP), reason, and the audited-state
 fingerprint token.
 
-[[state|state]]: ...
+[[state|state]]: Current sealed-verifier state for the six-lot frozen docket.
 
 ***

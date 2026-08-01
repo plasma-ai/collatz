@@ -32,8 +32,13 @@
   (the evidence index, `rs_census.py`, `rs_class_aggregates.py`, all filed
   `rs_*.json`, `class_aggregates_*.json`, `verdict_*.json`, and
   `PROBE_DIGESTS.txt`).
-- **Later frozen docket root not yet read or adjudicated:**
-  `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/`.
+- **Lots 5--6 page read:**
+  `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index.md`.
+- **Lots 5--6 code tree read:**
+  `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/`
+  (`_index.md`, `main.py`, and `util/parity_window_transfer.py`,
+  `seed_window_audit.py`, `mod2_phase_compression_check.py`; the remaining
+  utility files were read only as route context).
 
 All mathematical language below is tier-0 verifier language. This node makes no
 ledger or tier change.
@@ -70,6 +75,13 @@ ledger or tier change.
   printed nothing. The merge-base again printed the literal pin and the pin
   resolved. The frozen extraction remained the sole lot source. Subscriptions
   printed `[]`; inbox metadata printed 0 total, so the UUID log remains empty.
+- At the lot-5/6 PREPARE boundary, `git status --porcelain` printed nothing,
+  `MERGE_HEAD` was absent, and `git log --merges main.collatz.g2p..HEAD`
+  printed nothing. The merge-base again printed the literal pin, which again
+  resolved. The same archived committed bytes were the sole lot source.
+  Subscriptions printed `[]`; inbox metadata printed 0 total. At EXECUTE the
+  same two checks again printed `[]` and 0 total. Thus the UUID log remains
+  empty through all four isolation cycles and the inbox was never opened.
 
 ## Lot 1 (a) — restatement
 
@@ -830,51 +842,223 @@ agreement/reproducibility and generalized-consequence package falls.
 
 ## Lot 5 (e) — restatement
 
-PENDING — not yet adjudicated.
+For every adaptive gap-one block word, (T6) identifies the band representative
+at block index (N) with DICT's augmented endpoint mantissa:
+
+\[
+b_N=G_N={x_N^{\min}+1+3^{D_N}t_N\over 2^{d_N}}.
+\]
+
+Here (t_N) is encoded by the next (d_N) seed digits after the completed
+prefix and (s_N) is the immediately following gap digit, at zero-based tape
+position (L_N+d_N). The asserted transfer is
+
+\[
+b_N\text{ even}\quad\Longleftrightarrow\quad
+s_N=\operatorname{bit}_{L_N+d_N}(\nu)=1.
+\]
+
+The claim is pointwise, not a frequency theorem. It includes the clock and
+carry welds, the no-wrap equality rather than merely a congruence, the finite
+evidence counts, mutation teeth, and agreement of the named code paths.
 
 ## Lot 5 (e) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical modes
+
+1. **“Almost all” to “all”: no direct instance found.** The finite scans are
+   labeled corroboration rather than proof of the pointwise quantifier.
+2. **Termination-presupposing induction: no instance found.** Both weld
+   inductions are finite-prefix inductions.
+3. **Probabilistic/averaging proof: no instance found.** Random ensembles are
+   coverage only.
+4. **Circular Collatz-equivalent premise: no such equivalence is consumed, but
+   a tier-0 premise failure is present.** DICT/N1 and endpoint transport are
+   local statements, not a kill; their unverified rung still fails part (e).
+5. **Exceptional-set loss: not applicable.** No density argument carries T6.
+6. **2-adic conjugacy misuse: no instance found.** Negative seeds are exact
+   anchors; no positive-integral theorem is transported from them.
+7. **Finite verification overreach: no direct identity overreach.** The page
+   distinguishes finite evidence from the candidate proof.
+8. **Relaxed convergence for actual orbit: not applicable.**
+
+### Named patterns
+
+1. **Model-class transport: not applicable.**
+2. **Infinite-family uniformity from finite cases: no direct instance.** The
+   universal identity is argued algebraically, not inferred from 5,732 rows.
+3. **Consequence sentences: no false parity consequence found.** The page
+   expressly disclaims frequency and support bounds.
+4. **Sequence inventory bounds: satisfied.** The gap-one inventory and
+   position (L_N+d_N) are explicit.
+5. **Reproducibility: passed.** Fresh committed-byte reruns printed 5,732
+   transfer rows, 1,225 orbit-native rows, 952 prescribed-word rows, and
+   120,800 endpoint positions; all seven advertised mutations fired.
+6. **Verdict spelling: satisfied below.**
+7. **Certified brackets: not applicable.**
+8. **Decoration: controls have teeth.** The independent harness prints a
+   left-offset witness and an (x-1) sign-flip witness. The advertised “six
+   paths” are not six bug-independent algorithms: several reuse the same band,
+   cylinder, or endpoint kernel. Agreement is corroboration, not sixfold
+   independence.
+
+Dedupe-before-testing is not implicated. Evidence-tests-its-own-clauses is
+satisfied for finite counts and mutations, but cannot repair tier-0 proof edges.
 
 ## Lot 5 (e) — weakest steps
 
-PENDING — not yet adjudicated.
+1. The no-wrap step imports the all-low endpoint bound and (3\nmid C_N);
+   without it (G_N\equiv b_N\pmod {P_N}) does not imply equality.
+2. The window endpoint is genuinely (L_N+d_N), not either adjacent bit.
+   This is the highest-risk off-by-one step.
+3. The proof explicitly composes DICT/N1 and THEOREM D at tier 0. Those are
+   premises rather than names for notation.
 
 ## Lot 5 (e) — strongest attack
 
-PENDING — not yet adjudicated.
+The disjoint harness enumerated 1,016 depth words in reverse order and checked
+6,152 exact rows. It found each cylinder residue by high-bit-first two-lift
+trials against the actual shortcut orbit and computed (C_N) as a closed
+deposit sum, rather than using either author's recurrence. Every transfer
+equality survived and both gap-bit values occurred.
+
+The endpoint attack is discriminating: on `(2,2,2,2,2,2,2,1,2)` at (N=7),
+the true position 22 has bit 0 while position 21 has bit 1, so shifting left
+reverses the verdict. On the constant-depth-2 witness the (x-1) numerator is
+not divisible by the required power of two. No indexing or sign counterexample
+was found. The successful attack is proof custody: the frozen no-wrap and
+window-split edges consume unverified tier-0 theorem packages.
 
 ## Lot 5 (e) — dependency check
 
-PENDING — not yet adjudicated.
+The frozen text itself marks moved-corner DICT/N1 **tier 0** and calls tier-0
+THEOREM D the prior result carrying the parity half; the all-low bound from the
+latter is used in the no-wrap step. The parity-transfer-law carrier is likewise
+a candidate route premise. None is a tier-at-least-1 row in the live parent
+ledger. L528 and L529 are open target shells with no tier, not substitutes for
+these route theorems. Contract part (e) therefore fails.
+
+L683 was tier 1 at the pin and is tier 2 live. T6 does not consume FLOOR, so
+the mandated dual reading is identical: L683 is irrelevant under both states.
+L260/L261 and L146/L147 are wall/sign context only. There is no batch-internal
+dependency or citation cycle.
 
 ## Lot 5 (e) — verdict
 
-PENDING — not yet adjudicated.
+**Lot verdict: refuted-as-stated.** The transfer identity survived the exact
+off-by-one, sign, and disjoint-enumeration attacks, and every advertised finite
+rerun reproduced. The candidate proof nevertheless rides load-bearing tier-0
+DICT/N1 and endpoint-transport claims, so it does not close at its labeled
+strength. The asserted path count also overstates bug-class independence,
+though that is not needed for the verdict.
 
 ## Lot 6 (f) — restatement
 
-PENDING — not yet adjudicated.
+(T1) asserts four exact finite-window identities: plus rides drop three rail
+bits; the binary word has
+(A=2T-n+N_{11}+\delta=R+X); and consequently
+(W=K+3X=3A-\phi_0+\phi_n+L) with the displayed lower bound.
+
+(T3) asserts that depth-1 child parity is decided by
+((d,M\bmod2,\phi,\psi)) everywhere, and depth-2 parity is decided by that key
+at capital at least 3 but not at capital 2. It identifies (R,X), gives five
+forcing/ride laws, C-mod3 and C-cage, and then states that these uniform clauses
+give the **exact successor capital**. That successor assertion belongs to the
+package even though several displayed laws specify only one rail valuation.
 
 ## Lot 6 (f) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical modes
+
+1. **“Almost all” to “all”: failure in successor-capital prose.** Uniform
+   child parity does not make the full next capital uniform.
+2. **Termination-presupposing induction: not applicable.** T1 telescopes a
+   fixed finite window.
+3. **Probabilistic/averaging proof: no instance found.**
+4. **Circular Collatz-equivalent premise: no instance found.** PT is checked
+   as local integer algebra.
+5. **Exceptional-set loss: not applicable.**
+6. **2-adic conjugacy misuse: not applicable.**
+7. **Finite verification overreach: failure in the claimed increment.** The
+   40-key scan establishes parity constancy, not exact successor capital.
+8. **Relaxed convergence for actual orbit: not applicable.**
+
+### Named patterns
+
+1. **Model-class transport: not applicable.**
+2. **Infinite-family uniformity from finite cases: parity survives symbolic
+   audit; successor capital does not.**
+3. **Consequence sentences: failure.** Page lines 137--140 say the clauses give
+   exact successor capital; two fixed-origin states with the same filed key
+   give different successor capitals.
+4. **Sequence inventory bounds: the T1 finite-window inventory is explicit.**
+   C-mod3 has a possible truncated-endpoint ambiguity, but the verdict does not
+   rely on it.
+5. **Reproducibility: passed.** `main.py` printed both ledger rows and the
+   40-key boundary; the mod-2 checker printed 786,408 states, and all seven
+   mutations fired.
+6. **Verdict spelling: satisfied below.**
+7. **Certified brackets: not applicable.**
+8. **Decoration: controls have teeth.** The independent charge-two mutation
+   fails on a ride with actual drop 3, and the successor pair is a direct
+   failing input.
+
+Dedupe-before-testing is not implicated. Evidence-tests-its-own-clauses fails
+for exact successor capital: neither author program tests that consequence.
 
 ## Lot 6 (f) — weakest steps
 
-PENDING — not yet adjudicated.
+1. The proof moves from “child parity is a function of the key” to “the exact
+   successor capital is given.” Parity is one bit; capital reads arbitrarily
+   deeper bits of (b'\pm1).
+2. Several forcing laws determine only the funded rail after the hop. The
+   other rail can become funded and vary with higher residue bits.
+3. T1 is safe only because (K,L) exclude rides and every 22 hop is partitioned
+   into (R,X); the independent enumeration rechecked these boundaries.
 
 ## Lot 6 (f) — strongest attack
 
-PENDING — not yet adjudicated.
+The symbolic harness replaced the author's large forward sweep by a complete
+quotient table modulo (2^{e+1}). It confirmed depth-1 decidability and found
+multivalued depth-2 keys exactly at capital 2. It also checked T1 on all 43
+nondegenerate all-odd fixed-origin words through 12 blocks (six contain rides),
+rejecting the two-bit ride mutation.
+
+But it produced a fixed-origin counterexample to exact successor capital. The
+words `(1,2,1,1)` at (N=2) and `(1,2,2,2,1,1)` at (N=4) lie inside the
+displayed `d=1, psi>=3` twin-ride clause and both have
+
+\[
+(d,M\bmod2,\phi,\psi,d')=(1,0,1,3,1),
+\]
+
+and both use (j=0) with an odd depth-1 child and exact funded-rail value
+(psi'=1). The first has (D=3,b=25,b'=19), successor capital 2; the second
+has (D=7,b=2185,b'=1639), successor capital 3. Thus even the listed twin-ride
+law fixes only one rail, not the advertised full successor capital.
 
 ## Lot 6 (f) — dependency check
 
-PENDING — not yet adjudicated.
+Under the primary reading, PT and the rail valuations are definitional local
+algebra re-derived on this page and in the independent harness; M1 is
+corroboration, not consumed. T1 has no failed external premise, and T3 falls
+directly on its own consequence.
+
+Under the conservative dual reading, the frozen “Evidence stood on” section
+treats the tier-0 parity-transfer-law package as PT's carrier. If classified as
+a consumed claim rather than verified definition, both T1 and T3 additionally
+fail part (e). The lot falls under either reading. L683's tier-1-at-pin,
+tier-2-live move is irrelevant under both states; FLOOR is not used. There is
+no batch-internal citation or cycle.
 
 ## Lot 6 (f) — verdict
 
-PENDING — not yet adjudicated.
+**Lot verdict: refuted-as-stated.** Per asserted result, T1's exact ledger
+survived its independent telescoping, enumeration, and mutation attacks under
+the definitional-PT reading. T3's parity decision boundary also survived, but
+its claimed exact-successor-capital increment is disproved by two canonical
+fixed-origin states with the same filed key. The package falls even without
+the conservative tier-0-carrier reading.
 
 ## Harness index
 
@@ -947,3 +1131,24 @@ The full rerun deletes only nondeterministic runtime seconds before comparing
 JSON. The reverse leg uses exact integers and a disjoint enumeration direction;
 the static/data leg uses exact integers/Fractions. Disjointness and failing
 inputs are detailed in `harness/lot_d/README.md`.
+
+- Lot (e) structurally disjoint reverse/high-bit-lift transfer:
+  `.fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_e/independent_reverse_transfer.py`
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_e/independent_reverse_transfer.py --max-blocks 9
+  ```
+
+  Exact-integer discipline, closed-sum/orbit-lift disjointness, and the
+  off-by-one and sign-flip inputs are in `harness/lot_e/README.md`.
+
+- Lot (f) symbolic boundary, exact ledger, and successor-capital attack:
+  `.fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_f/symbolic_boundary_and_ledger.py`
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_f/symbolic_boundary_and_ledger.py --max-blocks 12
+  ```
+
+  Exact-integer discipline, symbolic-table/closed-sum disjointness, the
+  charge-two control, and the two-state counterexample are in
+  `harness/lot_f/README.md`.

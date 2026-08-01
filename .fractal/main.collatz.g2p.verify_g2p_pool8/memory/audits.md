@@ -171,6 +171,85 @@ updated: 2026-07-31T23:30:56Z
   the survival note, and EXECUTE's preserved stdout
   (`tmp/execute/results/lot_d_author_rerun.txt`) carries it.
 
+## 142.4 — lots 5 (e) + 6 (f) report sections + harnesses; report complete
+
+- Model stamp: Claude (Fable 5), attached AUDIT seat.
+- Timestamp: 2026-08-01T01:34:59Z
+- Label: 142.4
+- Central product: the lot-5 (e) and lot-6 (f) sections of the
+  verdict-bearing report `report.md` ((T6) parity-window transfer;
+  (T1)+(T3) capital package on the pinned gap_b_parity_bit_event route
+  page), the harnesses under `harness/lot_e/` and `harness/lot_f/`, and
+  the completed Independence + Harness-index sections closing the
+  six-lot report.
+- Verdict: **SURVIVED** — not refuted by this pass.
+- Reason: contract-complete against `wiki/nodes/verify.md` for both
+  lots — all six mandated headings per lot present exactly once;
+  exactly one full verdict word per lot (`refuted-as-stated` ×1 in each
+  of lots 5 and 6, zero `refutation-failed` in those regions, counted
+  mechanically); header block names the lots-5/6 page and code tree;
+  Independence carries all four iterations' isolation facts and the
+  still-empty inbox UUID log; Harness index names both new legs with
+  exact rerun commands. RECORD.md stamp `142.4` verified. Both
+  verdict-bearing attacks re-run fresh in `tmp/audit/142_4/` and judged
+  on printed output: lot 5 — `independent_reverse_transfer.py
+  --max-blocks 9` printed words=1016 rows=6152 gap_bits=[0,1] plus the
+  off-by-one witness (depths `(2,2,2,2,2,2,2,1,2)`, N=7, position 22
+  bit 0 vs position 21 bit 1) and the twin sign-flip witness; lot 6 —
+  `symbolic_boundary_and_ledger.py --max-blocks 12` printed
+  residue_cells=1024 keys=56 undecided_capital2_keys=8, T1 on 43
+  all-odd words (6 rides), the charge-two red witness, and the decisive
+  successor-capital pair. Verdict grounds independently re-derived from
+  the pinned bytes and by hand in this seat: (T3)'s increment sentence
+  ("give the **exact successor capital**") verified verbatim at page
+  lines 137–140; the counterexample hand-checked end to end —
+  `closed_band((1,2,1,1),2) = 25` via C=9+8=17, H=5, 17·2⁻⁵ ≡ 25 (mod
+  27), and `closed_band((1,2,2,2,1,1),4) = 2185` via C=2465,
+  2185·2048 ≡ 278 ≡ 2465 (mod 3⁷); children 3·25+1=4·19 and
+  3·2185+1=4·1639 both odd depth-1 twin rides with psi′=1; same filed
+  key (1,0,1,3); capitals 2 vs 3 by (E3)'s own mod-16 cells (19≡3,
+  1639≡7, v₂(1640)=3). Lot 5's custody ground verified from pinned
+  bytes: DICT/N1 marked "tier 0" at page line 303 and the no-wrap step
+  consuming "filed tier-0 THEOREM D"'s all-low bound at lines 318–319
+  and 330–333, both load-bearing in the four-step candidate proof; live
+  parent ledger (`git show main.collatz.g2p:math/lemmas.md`) confirms
+  L528/L529 `open` with empty tier and no tier ≥1 carrier for either
+  package, and L683 `proved` tier 2 (the dual reading filed; FLOOR
+  unconsumed by both lots per the pinned page). Author-evidence reruns
+  preserved by EXECUTE match the pinned page's advertised counts
+  exactly (5,732/562/728/1,130 + 3/3 mutations; 1,225/505/408 +
+  952/8/120 + 120,800; 786,408; gate PASS) with all seven mutation
+  variants failing as designed. Report-killer hunt negative: both
+  attacks are exhibited with concrete printed witnesses (not asserted),
+  and every leg names failing inputs (per-row transfer/parity asserts,
+  single-valuedness asserts, red witnesses, mutations). Fences held:
+  scoped `git diff HEAD -- math wiki helm` empty; status shows only
+  node-seed paths; subscriptions `[]`; inbox 0 total; path-scoped
+  searches only.
+- Minor notes (not verdict-changing, for the next PLAN's awareness):
+  (1) lot 5's verdict word rides on the contract's part-(e) rule
+  (tier-0 load-bearing citation fails the audit outright) while the
+  identity itself survived every exact attack — the report states this
+  split plainly, so the commissioner can grade the surviving-identity /
+  failing-custody split directly. (2) The six-path independence
+  observation in lot 5 is filed as non-load-bearing, correctly.
+
+### Fingerprint (142.4, recorded last)
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash —
+the claim-bearing corpus surface is untouched; the report, harnesses,
+plan, and audit scratch live under the excluded node tree, whose
+post-audit integrity is the commissioner's to grade). Exact command
+run, from the worktree root, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool8/.fractal/main.collatz.g2p.verify_g2p_pool8`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool8/.fractal/main.collatz.g2p.verify_g2p_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool8/.fractal/main.collatz.g2p.verify_g2p_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ### Fingerprint (142.3, recorded last)
 
 Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash —
