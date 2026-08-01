@@ -234,6 +234,22 @@ an all-depth-1 distinct-value prefix of length `j` forces, exactly,
 orbit has all its odd values `≡ 1 (mod 4)`**, with the maximal prefix
 length explicit in `x₀`.
 
+## One face, its ceiling recorded elsewhere
+
+Theorem A with its envelope pigeonhole `2^K + 2 ≤ Φ(p_w(K))` and
+Corollary B2, the tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
+lead's repeated-block law, and the two-sided repeat-excess theorem
+(Theorem R) are **one face**: each is Proposition F of the tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]
+lead plus a choice of what to feed it. That lead records the face's exact
+reach and its ceiling (Theorems CF/CG and Corollary CG′: the reach is the
+recurrence stratum `{E(d) = ∞}`, null for the reference measure — the face
+prices out, it does not decide). On the steady-drift family, Corollary B2 at
+depth ceiling `A = 3` **formally implies** the depth-coordinate floor
+`liminf p_d(n)/n ≥ κ_* = 3/(3log₂3 − 4)` through the conversion Lemma C
+recorded on the same lead.
+
 ## What is not claimed (loud)
 
 - **Not a kill.** These are necessary conditions on a hypothetical divergent

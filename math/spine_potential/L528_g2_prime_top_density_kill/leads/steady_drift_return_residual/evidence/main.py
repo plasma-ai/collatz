@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Green gate for the steady_drift_return_residual lead: runs the five
+"""Green gate for the steady_drift_return_residual lead: runs the eleven
 drivers with pinned arguments and requires each one's printed verdict
 line; exit 0 = green.
 
@@ -9,7 +9,9 @@ nothing may write into evidence/ at run time); the drivers are also run
 with that directory as their working directory. nw_zero_run_law.py and
 nw_run_calculus.py exit 0 unconditionally, so their verdicts are
 content-determined: the wrapper requires their printed zero-mismatch
-lines.
+lines. offset_window.py takes no output argument (it prints only and
+writes nothing); every other driver takes its report path on the command
+line.
 """
 import subprocess
 import sys
@@ -40,6 +42,25 @@ LEGS = [
     (["r10_triadic_memory.py", "--words", "400", "--length", "24",
       "--mmax", "8", "--output", str(OUT / "r10_triadic_memory.json")],
      ["0 mismatches; mutation detected 400/400", "R10 PASS"]),
+    (["q1_crt_wall.py", str(OUT / "q1_crt_wall.json")],
+     ["PASS q1: 950736 checks, 237236 CRT cells, "
+      "mutants 234188/234685 detected"]),
+    (["q2_adaptive_dichotomy.py", str(OUT / "q2_adaptive_dichotomy.json")],
+     ["PASS q2: 1270066 checks, 422076 decoder cells, "
+      "254 compatible transcripts"]),
+    (["q3_weld_check.py", str(OUT / "q3_weld_check.json")],
+     ["PASS q3: 8190 packets, 3066 E0 factors, 50000 run endpoints"]),
+    (["independent_bruteforce.py",
+      str(OUT / "independent_bruteforce.json")],
+     ["PASS independent brute: 346200 literal seeds, "
+      "14940 odd-map points"]),
+    (["offset_window.py"],
+     ["total failures across all families: 0", "PASS offset_window"]),
+    (["resolve_check.py", str(OUT / "resolve_check.json")],
+     ["PASS B: theorem W, 6752 checks, W2 failures=0, "
+      "W3 endpoint failures=123 (all at Sigma=4, all on all-2 suffixes, "
+      "as predicted)",
+      "PASS resolve_check"]),
 ]
 
 fails = 0

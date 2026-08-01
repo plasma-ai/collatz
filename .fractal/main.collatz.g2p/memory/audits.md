@@ -1622,3 +1622,138 @@ for the pool9 pin follows this token — COMMIT's re-run will therefore hash
 an emptied surface; the token above certifies the exact pre-commit state
 that commit captures. Battery debt: evidence legs 26–77, re-running in
 background this step; outcome recorded in the plan post-mortem.
+
+## 135.3
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-08-01T05:42:19Z (`date -u`).
+
+Central claim audited: **the collision-face ceiling complex at candidate
+proof — (Proposition F) the entire equal-factor collision face in one
+line, `N_{t+M} ≤ log₂((n+1)e²) + D_t·log₂3` on every realized repeat,
+proved from exactly two inputs (the parity↔residue bijection and the
+block-ledger envelope `z_t ≤ (n+1)e²2^{ρ_t}`); (the collapse identity,
+CONVERGE's C5-α) the two-sided repeat excess `F + P·log₂3 − ρ_t` is
+IDENTICALLY the one-sided excess at the shifted position `t−K` with the
+single window of length `K+L` — so ATTACK C5's claimed 2-adic/3-adic
+two-completion coupling collapses to the existing one-sided face and
+`K = 0` is strictly optimal; (Theorem CF) the face's reach is EXACTLY
+`{d : E(d) = ∞}`, `E(d) = sup(N_{t+M} − D_t log₂3)` over repeats, silent
+on every germ with `E(d) < ∞` for all seeds `n ≥ e^{−2}2^{E(d)} − 1` at
+ANY sharpening; (Theorem CG) `E(d) < ∞` for Bernoulli-a.e. germ (first
+moment + Borel–Cantelli at `M(T) = ⌈4log₂T⌉` + SLLN `ρ_t/t → 0.4624`);
+(Corollary CG′) hence the collision face — `escape_time_complexity_floor`'s
+Theorem A/B2, `repetition_length_rigidity`'s law, and 135.3's Theorem R
+with its TM/RT/LC corollaries, provably ONE face — cannot close P5, with
+the explicit `√2`-bit silent witness frozen at `E_T = 27.167` across
+`T = 256…65536` under a slack search cap.**
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+Reason, concretely: (i) I re-derived Proposition F myself at every step —
+the common-window unroll `2^{N_w}(z_{t+M} − z_{s+M}) = 3^{D_w}(z_t − z_s)`
+with coprimality giving `2^{N_w} | z_t − z_s`; strict plus-lane growth
+from the exact coefficients `(z+4)/8` (d=2), `(11z+8)/16` (d=3); the
+envelope from `z_i ≥ (n+1)(9/8)^i` giving reciprocal sum `≤ 4/(n+1) ≤ 2`.
+(ii) I walked CG's probabilistic step including the crack candidates: the
+overlapping-window case (equality of overlapping length-M windows is
+p-periodicity of a length-(M+p) word — probability exactly `2^{−M}`), the
+`M ≥ M(t)` reduction (a longer repeat contains a length-`M(T)` repeat at
+positions ≤ T), and the early-t finiteness (fixed (s,t) with unbounded M
+forces eventual periodicity, a.s. excluded) — all close. (iii) I
+re-derived the collapse identity's algebra
+(`ρ_t − ρ_{t−K} = P·log₂3 − P − K`) by hand and confirmed the integer
+certificates `2^35 > 3^22`, `2^28 > 3^15`, `κ_* = 3/(3log₂3 − 4) =
+3.9741…` by direct computation. (iv) Fresh re-runs, this session, my own
+copies in `tmp/review_scratch_135_3/` (digest-matched to the promote
+tree): `ceiling_driver.py` — firing families' `E_T` doubles with `T`
+(thue_morse 179.609→1436.872, exactly `5.612781·R`; periodic/Sturmian
+linear), `√2`-bit frozen at `108 − 51·log₂3 = 27.167` at `(t=21, M=10)`
+across a 256-fold `T` range with `max lpf` 28 vs cap 96, printed `PASS
+ceiling_driver`; and `resolve_check.py` — 6752 Theorem-W checks with the
+123 W(3) endpoint failures exactly at `Σ = 4` on all-2 suffixes (the T′
+repair's predicate), collapse 500/500 with mutation control 422/422,
+conversion ratio max 3.667 ≤ 4, all constants certified — both judged
+from my own printed output.
+
+Chain integrity: all three records carry the current `135.3` stamp;
+CONVERGE's (claude-opus-5) and RESOLVE's (claude-fable-5) model stamps
+match the deployed step pins. ATTACK's serving model is not recorded in
+the activity row (the standing harness gap); CONVERGE verified a codex
+agent served the attack from in-flight artifacts (codex.err timestamps
+inside the attempt-2 window) and honestly recorded the model within codex
+as unconfirmable. Two seat deaths this iteration (ATTACK attempt 1, exit
+143 on a sandbox-rejected `rm -rf`; CONVERGE attempt 1, 60s) — both
+retried clean with predecessor surfaces archived unadopted. No record
+failures this iteration — the chain is clean at every stamp it could
+carry.
+
+Scope notes: ATTACK's C1–C7 all HELD at their rungs by CONVERGE with
+RESOLVE's C1 spot-check byte-identical; the three C5 framing corrections
+(α collapse, β shelf-duplication of κ_* — upgraded by RESOLVE's Lemma C +
+Proposition C2 to a FORMAL implication of `escape_time_complexity_floor`'s
+B2 at A=3, exact rational-function identity; γ Corollary TM subsumed by
+LC2 since `p_d(n)/n → 3 < κ_*`) BIND the filings: C5 files as a
+consolidation in depth-word coordinates, never as a new coupling and
+never as a new mechanism. Theorem W (CONVERGE's offset window — the first
+deposit-reading instrument, strong-sense ghost pass, answers the
+steady-drift lead §5's surviving-shape requirement) is HELD WITH
+MANDATORY PROOF REPAIR: RESOLVE's independent implementation found W(3)'s
+proof broken at the `Σ^{(j)} = 4` endpoint (open-interval assertion vs
+Lemma T's closed range) and authored Lemma T′ (the realizer hypothesis
+forces strictness; extremal tails' cylinder points are −4 and −8/11,
+not positive integers) — the filing lands W(3) only with T′ merged in.
+Theorem W is an exact REFORMULATION of P5 (its own §4 proves it) — an
+instrument-shape advance, never a result; no breakthrough flag is claimed
+by any seat and none is warranted (the one candidate, C5's coupling,
+provably collapses). The pose's MINIMUM and TARGET are met; STRETCH and
+the door bar are not; the door's frontier inventory gains walls 5/6/7
+(Q1 CRT wall; C3 finite-fiber adaptive wall with its honest scope — limit
+predicates and bounded-seed tests are OUTSIDE it; the collision-face
+ceiling) per RESOLVE's RULINGS numbering. CG is a reference-measure
+statement and the filing carries its honesty fence verbatim (realized
+germs are countable/null; the face prices out, it does not decide). The
+`√2` silence and `E_T` tables are computational evidence at stated
+ranges; firing-family `E_T` values are lower bounds where the cap binds
+(recorded, not truncated). All product is tier 0 except cited tier-1/2
+rows; no mint is proposed by any seat (L652+ unspent; the
+collision_face_ceiling filing may consume no id — routing decides page vs
+correction-section); L581–L584 stand as minted.
+
+**Fingerprint addendum.** Audited-state token:
+`93418b39ca889946d07c70b48ef6d27f47461e35`, computed after all
+claim-bearing writes — the four filing packages (the
+collision_face_ceiling lead with evidence, the steady-drift page's
+walls five/six/seven + decoder + weld + Theorem W with T′ + §8
+unconditional upgrade + cross-references + band-map line, the
+steady_drift_lift_forcing door birth, the pool8 lot a–d repairs +
+L393 purge + L565 digest notes), the (T8) retune, the
+census_horizon None-guard fix, the ledger regeneration, the three
+hyphen-dangle repairs, and the two ROUND-UP display fixes — with the
+exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Circumstance, recorded honestly (the 4.8 precedent, second
+occurrence): the REVIEW session ended at its step wall after the
+verdict, the door-birth package's completion, and the (T8) retune,
+with three of four filing packages launched but un-reported. MANAGE
+135.3 resumed each stopped package agent from its transcript with a
+verify-and-complete charge; all four self-verified complete with
+green evidence gates (their reports are in the MANAGE session's
+record), and MANAGE executed the remaining wrap-up — the None-guard
+and display fixes above, view regeneration, lint repairs, the memory
+fold, the post-mortem, and this token, computed after the final
+claim-bearing write. Gate state at computation: tools ledger --check
+fresh, wiki lint clean on math (pre-existing desc notes only) and
+memory, reflint clean, lint.sh clean; the full test.sh battery
+(run 2, after the display fixes) was relaunched in background and
+its outcome is COMMIT's to read — run 1 established every pre-leg
+gate green with exactly the two display offenders fixed above.

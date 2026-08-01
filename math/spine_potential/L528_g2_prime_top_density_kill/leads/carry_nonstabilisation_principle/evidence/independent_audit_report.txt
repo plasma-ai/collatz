@@ -1,0 +1,43 @@
+INDEPENDENT THUE-MORSE NSP AUDIT PASS
+exit-determining exact checks: 14888
+implementation separation: substitution word + coefficient-series P; no import of primary driver
+
+collapse coefficients:
+c=2/3, x=8/9: rational=423/115, P-coefficient=4/27
+c=3/2, x=16/27: rational=423/115, P-coefficient=-4/27
+
+direct deposit comparisons:
+K=31: both direct ledgers equal their affine P-series values
+K=63: both direct ledgers equal their affine P-series values
+K=127: both direct ledgers equal their affine P-series values
+K=255: both direct ledgers equal their affine P-series values
+K=511: both direct ledgers equal their affine P-series values
+K=1023: both direct ledgers equal their affine P-series values
+K=1535: both direct ledgers equal their affine P-series values
+
+Pade valuations from coefficient series:
+m=0, k=1: v2(E(alpha^k))=22
+m=1, k=2: v2(E(alpha^k))=43
+m=2, k=4: v2(E(alpha^k))=85
+m=3, k=8: v2(E(alpha^k))=169
+m=4, k=16: v2(E(alpha^k))=337
+m=5, k=32: v2(E(alpha^k))=673
+m=6, k=64: v2(E(alpha^k))=1345
+m=7, k=128: v2(E(alpha^k))=2689
+m=8, k=256: v2(E(alpha^k))=5377
+
+denominator/height probes:
+m=1, k=2: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+m=2, k=4: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+m=3, k=8: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+m=4, k=16: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+m=5, k=32: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+m=6, k=64: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+m=7, k=128: C_m odd and 0<C_m<B^(k-1); four clearing probes pass
+
+independent finite-prefix transport:
+base=t: 255 masked prefixes through J=7, 12 tail terms each
+base=1-t: 255 masked prefixes through J=7, 12 tail terms each
+
+controls: periodic zero seed -5; plus 1-2 cycle; minus 5-7-10 cycle; sign deletion gives coefficient 0 and seed -1
+SCOPE: independent finite exact audit only; THEOREM.md carries the quantified proof.
