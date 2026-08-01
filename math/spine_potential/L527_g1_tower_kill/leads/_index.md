@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-01T01:31:17Z
+updated: 2026-08-01T02:28:38Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -188,13 +188,15 @@ insufficient input and not a wall. THEOREM N1 (Candidate proof): with
 Lambda_t = 3^(O_t)+C_t, deltahat = floor(O_t log2 3)-t-L and delta =
 floor(log2 Lambda_t)-t-L, the seed obeys the unconditional bound R_(t+L) >=
 (2^(t+L)-2^t-C_t)/3^(O_t); if L >= 2 and delta <= -2 then beta(t+L) >=
--delta-3 (unconditional digit forcing, sharp on 0^t 1^L); if deltahat >= 1
+-delta-3 (unconditional digit forcing; the witness 0^t 1^L attains
+beta = -delta-1, so the -3 constant is not witnessed sharp); if deltahat >= 1
 the bound forces nothing; and the lacunary product-formula gap at the zero
 pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (the
 ruling): the height-lock lane and the sparse-zeros irrationality lane are
 one lane, so the digit-forcing branch cannot be closed by any argument whose
 only non-congruence input is archimedean -- on w* the deficit equals THEOREM
-T's published T5 lock margins bit for bit and grows like (4/3)L_i. THEOREM
+T's published T5 lock margins bit for bit and grows like
+(4 log2 3 - 5) L_i = (1.33985...) L_i. THEOREM
 N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
 congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
 affine function of a_i -- no unknown on the right-hand side, index exactly

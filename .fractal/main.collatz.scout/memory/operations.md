@@ -725,3 +725,26 @@ lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).
   model-independent evidence. Surface gap worth surfacing to the
   operator at the next retune; not a regrade trigger absent contrary
   evidence.
+
+## 129.4 SURVEY seat record
+
+- **Fan-out**: wf_38936bdc-1ce, width 5, all landed (0 errors, ~50 min,
+  1.13M subagent tokens). Pins: request meta `fable` x5, 5 result rows
+  (ruling 6AEE2E31 pattern). Seat held with 10-min timeout-bounded
+  sleep-30 poll loops (ops 149 pattern) — 6 cycles.
+- **Calibration datum (next PLAN prices from this)**: width-5 all-fable
+  effort-max with 2 literature-heavy + 2 machine-heavy angles ran the
+  SURVEY session to ~$97 (agents' burn bills to the seat; polls
+  negligible). The $58-65/$72-75 band is stale for this mix — use
+  ~$85-95 nominal / $105 worst, or trim width/effort mix.
+- **Flex event**: cumulative iteration spend ~$102 at SURVEY close →
+  plan §5 flex rung fired: EXPERIMENT stands down to docket; recorded in
+  the LEADS.md header. REVIEW protected (fresh seat). Same shape as
+  129.2's $103; two data points say: at width 5 all-max, EXPERIMENT
+  effectively never fits — next PLAN should either price it out
+  explicitly or cap two angles at effort high.
+- **Weave shape under thin tail**: pointer-faithful weave (closers +
+  receipts + section labels, quoted verbatim; no full-report re-read at
+  the seat) — canonical sheet at tmp/survey/LEADS.md, pointer stub at
+  tmp/survey/129_4/LEADS.md (plan-registered path). REVIEW must read the
+  five reports whole from its own fresh seat.
