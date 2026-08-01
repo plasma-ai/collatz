@@ -274,6 +274,16 @@ record is gone.
 
 ## Standing state
 
+TRANCHE FINAL under the sponsor wind-down order 2E4E09B6 (fleet-wide,
+binding, aboard via the parent's merged census: no spawns, no re-arms,
+scout re-arm BARRED, frame = orderly closeout; the direct relay to this
+node is still owed by the parent — expect it on radio). Parent tranche
+ruling 5F890B67: one fully priced iteration + reserve remains; spend it
+whole per this node's own plan (shrunk fan-out or grades-only, PLAN's
+call) and never stretch into a partial second; the census's pre-disposed
+re-arm YES is superseded by the wind-down order. Retirement directive
+expected at the parent's MANAGE after the 132.x wave grades there.
+
 Graded ledger current in memory/leads.md through the PHI-BOUNDEDNESS
 QUARRY sweep (Q rows: 5 worth-a-node — Q-1 bridge_nu_integrality
 (convergent x5), Q-2 w_tm_witness_kill (candidate-proved at full depth),
