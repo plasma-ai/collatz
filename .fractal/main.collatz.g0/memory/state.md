@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-08-01T03:05:00Z
+updated: 2026-08-01T06:45:00Z
 ---
 
 # state
@@ -79,6 +79,56 @@ updated: 2026-08-01T03:05:00Z
   returned. Worst-case cumulative ≈ $7,090 of $9,200 (~77%);
   wind-down arithmetic supersedes the 133.3 plan §0 shape — 133.4 is
   the last owed iteration.
+
+## Children (state at 133.4 PREPARE census — supersedes 133.3)
+
+- **Merges executed at 133.4 PREPARE** (pre-merge
+  `0046089ed47bfcdfc506b90cb13ed2aff9ce150b`): (1) parent 737f4440 =
+  root 138.3/138.4 drain wave (7 commits — L528
+  carry_nonstabilisation_principle lead THEOREM U/U2/V cluster,
+  verify_df_bridge2 six-lot report custody, drain engaged at root
+  8edbdd3b, root now in its OWN closeout 138.4; **ZERO deltas on G0
+  ground**: g0_cycles/L526 tree/lemmas/helm/canon/NODE.md all
+  untouched); (2) killed-spawn ESTATES merged per review-and-decide —
+  verify_pool11 cf0ceafb (19 files, 1,855 ins, seed+docket only) +
+  mcld_crew 808f36fb (24 files, 2,551 ins, seed+charge only) — the
+  durable relaunch estates now ride the mainline tree (a branch alone
+  never rides the squash up); (3) **scout4 25c04ae9 merged at
+  STOPPED** (child-merge law; meter $7.68 of the reversed $150
+  re-arm; 49 files, 6,043 ins / 1 del): 145.1 + 145.2 survey plans,
+  FOUR L526-ladder leads now merged bytes —
+  alpha_survivor_cylinder_floor (with cylinder_certificate evidence),
+  completion_fiber_escape_bound, mcld_start_moment_stratification
+  (moment_probe + mixing_probe + dickman_audit — the merged evidence
+  behind the annealed/quenched tension the 133.3 grade correction
+  consumed), three_gap_rotation_port; its operator-edits commit is
+  the re-arm config only (max_cost 150 / reserve 10, no directive
+  content). Zero conflicts, nothing parked, tree clean, gates green
+  post-merge (ledger --check, reflint, wiki×3 — 5 known upstream desc
+  NOTEs). r3_pushforward ACTIVE identified at act (2), untouched —
+  NINTH clean PREPARE under the amended order. scout4 held during
+  its stopping window and merged only after `fractal node list` read
+  STOPPED. Integration radioed 422EE0EB p4.
+- **Child trajectories:** r3_pushforward SOLE ACTIVE (meter
+  $281.60/$425; worst-case cumulative ≈ $371/$425 ≈ 87% — past 75%,
+  consolidate-and-land steer C2EA76DA in force; **121.3 committed
+  REAL WORK under a bare "(auto)" message again** — 0507e21e, 2,518
+  insertions on g_deviation_jump_filtration: vertex-row kills +
+  one-jump stratum plan, mcut_recursion + vertex_and_one_jump engines
+  with audits — the 121.2 message-only defect class repeats, record
+  for the terminal handoff; mid-121.4). scout4 STOPPED and merged
+  (retire executed — the reversed re-arm's orderly close). mcld_crew
+  + verify_pool11 killed estates merged. r1_word_faithfulness +
+  verify_corner_rows spot-checked: zero unmerged commits.
+- **133.3's uncommitted battery-artifact note RESOLVED:** tree is
+  clean at this census — nothing rides uncommitted.
+- **Standing frame unchanged:** 133.4 = CLOSEOUT per the MANAGE
+  record above (seven items); countersign lot 4 ACC35F64 tracked at
+  SYNC; do NOT wait for r3 beyond the wind-down horizon — MANAGE
+  judges stop-vs-wait against its consolidate steer and the root's
+  drain pace (root is at its own 138.4 closeout — the drain is
+  landing NOW; bias toward stop-and-merge at this MANAGE if r3 has
+  not filed terminal by then).
 
 ## Iteration 133.3 — filed this REVIEW (audit SURVIVED §133.3; the clause-2 grade correction landed)
 
