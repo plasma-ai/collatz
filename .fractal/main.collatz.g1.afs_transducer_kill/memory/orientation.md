@@ -121,33 +121,56 @@ structurally off).
   and `intercept_pinning_check.py` (561 exit-to-hit pairs exact, three
   mutations firing by name), both under the lead's `evidence/util/`.
   NOT a kill: both (G3) arms survive, now quantitatively constrained.
+- **The occupancy-residue pincer package N22–N24.1 is FILED at tier-0
+  candidate rung (audit SURVIVED; root win-signal sent and the parent
+  mint-flagged)**: N22 exact high-odd word count (`B < 197/100`,
+  Terras–Everett attribution) + L601 cylinder-residue pigeonhole; N22.C
+  constant certificate (`theta = 49/50`, `s = ceil(k/2)`, C1–C5 + the
+  sign-site slack C6); **N23 — N19's drift arm is EMPTY: no divergent
+  orbit has `sum d_i = infinity`** (per-value no-dip/dip dichotomy:
+  entropy×residue count vs injectivity capacity below `L_k =
+  ceil(n_k^(49/50))`, pinching below N21's bill at every `k >= 4000`);
+  N23\* `V_k < s_k/k^2` ALL `k >= 4000`, no drift hypothesis; N23\*\*
+  absolute constants `sum d_i < 6001`, `|D_N| < 6003` (every divergent
+  orbit's offset word is bounded-remainder with absolute constants),
+  effective N20.2 `sum ||M_l alpha|| < 6033`; N24 bootstrap
+  `V_k < s_k (199/200)^k` for `k >= 4078`; N24.1 lifetime occupation
+  below `V` is `O(V^(1-eta))`, `eta > 1/81` (NEVER quoted without the
+  additive constant `n_4078`). Six evidence legs filed (three
+  exit-determining with 5+5+3 mutations firing by name; three labelled
+  CROSS-CHECK-ONLY). Route (G3) narrowed: **the obligation is the
+  boundary-hit arm ALONE** — the occupancy route to the wanted pass-gap
+  upper bound is closed by a named obstruction (lifetime budgets place
+  nothing in time; re-descent count needed). Scope fences: all
+  divergence-conditioned; critical slowness itself NOT excluded (could
+  live in the boundary-hit arm); H1 consumed nowhere. Debts: literature
+  sweep for the bounded-remainder form OWED; parameter push available
+  (`eta ~ 1/19` estimated; `lambda = 993/1000` threshold not computed).
 
 ## The next frontier (pinned)
 
-The intercept/jitter coherence pose — the (G3) theorem in closed
-coordinates (route page carries the durable copy; this is the working
-digest):
+The (G3) theorem in closed coordinates, after the pincer (route page
+carries the durable copy; this is the working digest):
 
-1. The (G3) obligation after the dichotomy package (route page and
-   N19/N20's fences carry the durable copies): every divergent
-   H1-TENDING orbit sits in one of three arms, and EXACTLY ONE
-   instrument per live arm remains, neither available today —
-   (i) boundary-hit arm: the tail revisits `B = {n_j}` i.o. (⟺ i.o.
-   thin hits, N17.3); with convergent drift the exit-to-hit pass-gaps
-   satisfy `sum ||M_l alpha|| < inf`, forced up `alpha`'s
-   continued-fraction denominator ladder (N20.2). **Closing instrument
-   wanted: ANY upper bound on consecutive-hit pass-gaps** (a recurrence
-   statement — combined with N20.2 it closes the arm outright).
-   (ii) drift arm: non-summable occupancy forces critical slowness,
-   `liminf (log x_t)/t = 0` (N21). **Closing instrument wanted: an
-   exclusion of critically slow divergent orbits.** (iii) quiet arm:
-   rigid rotation lift with summable threshold perturbation (N19) —
-   not itself a contradiction (N8/N14.1: factor structure is kill-inert;
-   H1-TENDING carries no rate, N21.1). Named unavailable exclusions
-   still binding: realized-phase equidistribution (Z-wall, inward-only);
-   any effective irrationality measure for `alpha` is cited generically
-   only, NO constant asserted or consumed. Factor bans stay walled
-   (N14.1) — never pose them again.
+1. The (G3) obligation is now the **boundary-hit arm ALONE** (arm 3
+   emptied by N23 at candidate rung; quiet arm closed to factor/mean
+   attack by N8/N14.1 and rate-free by N21.1): a divergent H1-TENDING
+   orbit that escapes the quiet arm has its tail revisiting `B = {n_j}`
+   i.o. (⟺ i.o. thin hits, N17.3), with `sum_l ||M_l alpha|| < 6033`
+   now UNCONDITIONAL and effective (N23\*\* + N20.2), gaps forced up
+   `alpha`'s continued-fraction denominator ladder. **Closing
+   instrument wanted (the ONE remaining): ANY upper bound on
+   consecutive-hit pass-gaps** (a recurrence statement — with N20.2 it
+   closes the arm and the route). The occupancy route to that bound is
+   CLOSED by a named obstruction: lifetime budgets place nothing in
+   time — an upper bound needs a re-descent count placed in time,
+   which N24 does not supply. Named unavailable exclusions still
+   binding: realized-phase equidistribution (Z-wall, inward-only); any
+   effective irrationality measure for `alpha` cited generically only,
+   NO constant asserted or consumed. Factor bans stay walled (N14.1) —
+   never pose them again. Critical slowness is NOT excluded per se
+   (could live in the boundary-hit arm) — but it is no longer a
+   standalone escape arm.
 2. Height-stabilization of E_k's per-height union = the `n_ell`-mantissa
    (Z-wall) question; inward-only fence binds.
 3. Instrument note: the phase engine (N9) is the standing instrument for realized-side statements — rational arithmetic only; the exact relation build (interval preimages) is cheap

@@ -356,6 +356,25 @@ an upper bound on consecutive-hit pass-gaps, or an exclusion of
 critically slow divergent orbits — are the frontier; neither is available
 on this route today.
 
+**(G3) narrowed: the drift arm is empty at candidate rung.** The lead's
+N22–N24.1 package (candidate proof, tier 0, machine-certified with armed
+mutations) closes N19's arm 3 outright: no divergent positive shortcut
+orbit has non-summable `+1` drift — the occupancy–residue pincer counts
+each length class both positionally (Terras–Everett coefficient count ×
+L601 cylinder residues) and integrally (one injective orbit's lifetime
+capacity below `n_k^(49/50)`), and the two counts pinch below N21's
+occupancy bill for every `k >= 4000`. Uniformly: `sum_i d_i < 6001` and
+`|D_N| < 6003` on every divergent orbit — the offset word of any
+divergent orbit is a bounded-remainder sequence with absolute constants —
+and on the boundary-hit arm `sum_l ||M_l alpha|| < 6033`,
+unconditionally. The (G3) obligation is now the boundary-hit arm ALONE:
+an upper bound on consecutive boundary-hit pass-gaps. The occupancy
+route to that bound is closed by a named obstruction (lifetime budgets
+place nothing in time; see the lead). Fences: all statements
+divergence-conditioned; H1 consumed nowhere in the package (TENDING-form
+ambient only); no equidistribution consumed; no `alpha` measure asserted;
+the factor wall (N14.1) untouched — this is not a factor instrument.
+
 ## The Z-number calibration and the push-out (carried walls and the residue)
 
 Mahler's Z-number problem is the bridge's difficulty gauge, via the

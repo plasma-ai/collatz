@@ -54,7 +54,7 @@ updated: 2026-08-01T00:01:49Z
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation|derivation]]: Candidate proofs D1–D6 and N1–N8: exact growth and scale laws; the L527 restatement in L577 block coordinates; the sound freed-arrival/freed-refill top-window NFA; the exact k=4 forbidden-factor theorem with exact exception set; the k=3..8 refinement census; the exact length-class/offset laws and the exact height-indexed window relation; the pinned realized mean and the mean-band wall; the Sturmian rotation identification with its deviation channel; the computed window-to-Sturmian convergence through length 12; the bounded-discrepancy ceiling; the exact lifted-phase engine with the +1 as nonnegative drift (N9); the realized short-factor bans with exact residual source sets (N10–N13, through-length-12 corollary); the uniform LP fence and the unconditional subshift ceiling (N14, N14.1); the theta-interior lemma and the exact one-per-class threshold discrepancy with the sharpened (G3) demand (N15); the exact discrepancy–drift conservation law with the unconditional `D_N < 2` (N16); the boundary excursion/entry laws and the return-set reduction theorem with its finite census (N17); the drift–occupancy equivalence and the two-regime dichotomy (N18); the three-arm composition with the rigid-rotation-lift form of the quiet arm (N19); the intercept-pinning master relation, gap sparsity, and the alpha-ladder consequence (N20); the critically-slow forcing on the drift arm and the rate-freeness of H1-TENDING (N21). Author-recorded throughout.
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation|derivation]]: Candidate proofs D1–D6 and N1–N8: exact growth and scale laws; the L527 restatement in L577 block coordinates; the sound freed-arrival/freed-refill top-window NFA; the exact k=4 forbidden-factor theorem with exact exception set; the k=3..8 refinement census; the exact length-class/offset laws and the exact height-indexed window relation; the pinned realized mean and the mean-band wall; the Sturmian rotation identification with its deviation channel; the computed window-to-Sturmian convergence through length 12; the bounded-discrepancy ceiling; the exact lifted-phase engine with the +1 as nonnegative drift (N9); the realized short-factor bans with exact residual source sets (N10–N13, through-length-12 corollary); the uniform LP fence and the unconditional subshift ceiling (N14, N14.1); the theta-interior lemma and the exact one-per-class threshold discrepancy with the sharpened (G3) demand (N15); the exact discrepancy–drift conservation law with the unconditional `D_N < 2` (N16); the boundary excursion/entry laws and the return-set reduction theorem with its finite census (N17); the drift–occupancy equivalence and the two-regime dichotomy (N18); the three-arm composition with the rigid-rotation-lift form of the quiet arm (N19); the intercept-pinning master relation, gap sparsity, and the alpha-ladder consequence (N20); the critically-slow forcing on the drift arm and the rate-freeness of H1-TENDING (N21); the exact high-odd word count and residue pigeonhole (N22, N22.C); the occupancy–residue pincer emptying the drift arm (N23, N23\*) with uniform absolute drift/discrepancy constants (N23\*\*); the occupancy bootstrap and sublinear low-region occupation (N24, N24.1); the two-arm consequence cascade (N23.1). Author-recorded throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/_index|evidence/]]: Exact standard-library checker for the carry-growth identity, scale
 bounds, sound canonical top-window NFAs at k=3..8, their exact
@@ -223,6 +223,33 @@ per arm — an upper bound on hit pass-gaps (a recurrence statement), or an
 exclusion of critically slow divergent orbits — and neither is claimed;
 the fences of N15 (Z-wall on equidistribution) bind unchanged, with the
 intercept half of the old obligation now relaxed to the `alpha` form.
+
+## The occupancy–residue pincer: the drift arm is empty
+
+At candidate rung (tier 0), N19's arm 3 is EMPTY: no divergent positive
+shortcut orbit has `sum_i d_i = infinity` (derivation N23, via the
+occupancy–residue pincer N22 + N22.C — each length class counted both
+positionally, by the Terras–Everett coefficient count against L601
+cylinder residues, and integrally, by the one injective orbit's lifetime
+capacity below `n_k^(49/50)`; the two counts pinch below N21's occupancy
+bill). The count is unconditional per class: `V_k = #{t : ell(x_t) = k} <
+s_k/k^2` for every `k >= 4000` on every divergent orbit, with no drift
+hypothesis (N23\*). Uniform absolute constants follow: `sum_i d_i < 6001`
+and `|D_N| < 6003` on every divergent orbit — the offset word of any
+divergent orbit is a bounded-remainder sequence with absolute constants —
+and the boundary-hit arm's gap-sparsity sum is effective,
+`sum_l ||M_l alpha|| < 6033` (N23\*\*). The occupancy bootstrap sharpens
+the count to `V_k < s_k (199/200)^k` for `k >= 4078`, so the lifetime
+occupation of the region below `V` is `O(V^(1-eta))` with explicit
+`eta > 1/81` — always quoted with its additive constant `n_4078` (N24,
+N24.1). Scope fences: every statement is divergence-conditioned (the
+terminal cycle witnesses why); critical slowness itself is NOT excluded —
+a critically slow divergent orbit could still live in the boundary-hit
+arm, which is untouched; H1 is consumed nowhere in the package. The (G3)
+obligation is now the boundary-hit arm alone: an upper bound on
+consecutive boundary-hit pass-gaps (the occupancy route to that bound is
+closed by a named obstruction — lifetime budgets place nothing in time;
+see the derivation's ghost-verdict section).
 
 ## Lens record
 

@@ -297,3 +297,104 @@ scope) checked and correct.
 Filing per `tmp/resolve/promote/FILING_MAP.md` follows this entry, plus the
 parent's mint grant (L606/L607) executed at this seat per its stated
 conditions.
+
+## Entry: arm-3 occupancy-residue pincer N22-N24.1 (123.3)
+
+Model stamp: Claude (Fable 5) — `claude-fable-5`, this session's stated
+identity. Timestamp: 2026-08-01T02:18:18Z. Label: `123.3`.
+
+**Central claim audited:** the staged N22–N24.1 package on
+`transducer_carry_sustainability` — most load-bearing: N23 (no divergent
+positive shortcut orbit has `sum_i d_i = infinity`; N19's drift arm is
+EMPTY) with its strengthenings N23\* (`V_k < s_k/k^2` for ALL `k >= 4000`
+on every divergent orbit, no drift hypothesis), N23\*\* (absolute uniform
+constants: `sum d_i < 6001`, `|D_N| < 6003`, effective N20.2 `< 6033`),
+N24/N24.1 (occupancy bootstrap; lifetime occupation below `V` is
+`O(V^(1-eta))`, `eta > 1/81`), via N22 (Terras–Everett coefficient count +
+L601 cylinder-residue pigeonhole) and the per-value no-dip/dip dichotomy.
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Refutation attempts at this seat: (i) the N22 tilting count re-derived by
+hand (weights `(3/5)^j (2/5)^(s-j)` sum to 1, increase in `j`; minimum on
+the counted set at `j = 3s/5` gives count `<= B^s`, `B^5 = 3125/108`;
+`197^5 = 296,709,280,757` recomputed digit-exact and
+`3125*10^10 < 108*296709280757` checked, so `B < 197/100`); (ii) the
+cylinder pigeonhole direction re-derived from L601's identity read LIVE
+(`3^{O_s}(n-n') = 2^s(x_s-x_s')` with `3^{O_s}` odd forces
+`2^s | n - n'`); (iii) the no-dip chain walked hostilely (product identity,
+`Pi <= 2` via C6 with `su <= 1/2`, `n_(k+1) < 2n_k`, the 50th-power
+exponentiation direction `50 O < 30 s` against C2); (iv) the dip side's
+serve-radius bookkeeping (`j >= 1` because `T^0(y) = y >= n_k >= L_k`;
+each low visit serves `<= s` start times; lifetime low capacity `< L_k` by
+injectivity — divergence-conditioned exactly where the terminal witness
+`1 <-> 2` fails it); (v) C1–C5 order-of-magnitude re-verification at
+`k = 4000` in log2 (C2 holds with ~2400 bits of margin; C4: 1983 < 2339;
+C5: 39.9 < 46.8) and the no-dip total split C3 + C4 summing to
+`s_k/(2k^2)`; (vi) the quantifier collapse confirmed (the direct reading
+`W_k < s_k/k^2` for all `k >= 4000` alone bounds `sum W_k/s_k` finite);
+(vii) N23\*\*'s head/tail arithmetic (`~3999*3/2` head, `3/3999` tail) and
+N24's constants (`r lambda = 597/400`, `(4/3)(597/197) = 796/197`,
+`r^200 >= 2^100` iff `9^100 >= 8^100`) re-derived; the sharpness pair
+checked in logs (`80 ln(200/199) = 0.401 < ln(3/2) = 0.4055 < 0.406 =
+81 ln(200/199)`) — RESOLVE's citation repair (80, not 70) is correct;
+(viii) ONE fresh computation at this seat: the staged exit-determining leg
+`tmp/resolve/promote/evidence_util/occupancy_pincer_check.py` run fresh to
+`tmp/review/leg_rerun` — printed output read: `STATUS=PASS`, P1–P11 all
+PASS, all five mutations `FIRED:` naming exactly their intended predicates
+(`entropy_q_low -> P1`, `theta_nine_tenths -> P3`, `theta_one -> P6`,
+`sign_slack_one -> P7`, `residue_slack_zero -> P8`); (ix) staged legs
+grep-checked for session-world tokens — clean. Stamps: all three records
+carry `123.3` line 1; CONVERGE model `claude-opus-5` and RESOLVE model
+`claude-fable-5` match the deployed step pins. The chain beneath: ATTACK
+(candidate proof, 5-mutation driver) → CONVERGE (opus-5; all claims HELD;
+N23\*/N23\*\*/N24/N24.1 added; one arm-2 follow-on FAILED with named
+obstruction) → RESOLVE (fresh pass after a dead predecessor was archived
+unadopted; independent third certificate; digest-proved re-runs; one
+draft citation repaired). No disagreement with any inherited verdict.
+
+**Breakthrough flag: ENDORSED at this seat** (rung stays candidate proof,
+tier 0): the package is the route's first individual-orbit unconditional
+exclusion — the recorded published frontier holds only almost-all
+statements — and its `sum_l ||M_l alpha|| < 6033` makes N20.2 effective
+with absolute constants. Caveat carried verbatim: no fresh independent
+literature sweep by the detached seats; PLAN's survey is the recorded
+basis. Root win-signal authorized by the chain (CONVERGE + RESOLVE + this
+audit all green) per the seed's win-signal law; sent (`C97ED932`,
+priority 8), parent mint-flagged (`092D1244`).
+
+Filing per `tmp/resolve/promote/FILING_MAP.md` executed at this seat
+(derivation blocks N22–N24.1 + lens section spliced with the staging
+header stripped and one leaked staging heading retitled; ghost-verdict
+section amended additively and retitled `(N16–N24.1)`; six evidence legs
+under `evidence/util/` with index entries; lead `_index.md` pincer block +
+derivation-link extension; route (G3) narrowing paragraph).
+
+Fingerprint addendum: audited-state token
+`9307ac08a5f96d7d3d5f5eff5fe381c0f5eeeacf`, computed after all filings,
+the heading repair, the memory fold, and the post-mortem landed. Battery
+state at token time, stated exactly: the tracked-writing phases (ledger,
+wiki update/lint across roots, ledger --check, reflint, display-gate)
+completed green in the background log
+(`tmp/review/test_battery.log`); after the late heading repair,
+`wiki update --path math`, `wiki lint --path math`, `tools ledger
+--check`, and `tools reflint` were re-run attached — all green. The
+battery's final phase (touched evidence-leg FULL replay, 78 legs in the
+set vs branch base) had completed 24 legs, every one green in the log
+(zero FAIL lines), and was TERMINATED at this seat before the step
+boundary (background processes die there regardless; killing it attached
+prevents a detached writer racing COMMIT) — the remaining leg replays are
+a named debt discharged automatically at the node-finish gate, which runs
+this same battery in full (the identical debt shape recorded at the
+109.2 entry, discharged the same way). Legs write only gitignored
+`output/` homes; the tracked surface was re-verified quiescent after the
+termination (only this iteration's intended filings in the diff). This
+iteration's own six new legs are `util/` legs outside the main.py replay
+set; the primary was fresh-run green at this seat (verdict body), and all
+six were re-run green post-scrub at RESOLVE. Exact command text as run:
+
+```bash
+export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill"; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

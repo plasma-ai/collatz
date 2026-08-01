@@ -1399,7 +1399,288 @@ iterated-exponential hit sparsity if hits are infinite) and the critically
 slow regime (non-summable occupancy) are admissible under the printed `1^d`
 schedule.
 
-## Ghost verdict and remaining obstruction (N16–N21)
+## N22. Exact high-odd word count
+
+> **CANDIDATE LEMMA N22 (candidate proof, tier 0).** If `s >= 1`, the number
+> of binary words of length `s` having at least `3s/5` ones is at most
+> `(197/100)^s`. Moreover, in any interval of `L` consecutive integers, the
+> number having any one prescribed length-`s` shortcut parity prefix is at
+> most `ceil(L/2^s) <= L/2^s + 1`.
+
+*Proof.* Weight a word with `j` ones by `(3/5)^j (2/5)^(s-j)`; the weights of
+all words sum to 1, and the weight is increasing in `j` (ratio `3/2`), so for
+`j >= 3s/5` it is at least `B^(-s)` with `B^5 = 5^5/(3^3 2^2) = 3125/108`.
+Hence the count is at most `B^s`, and the exact integer comparison
+
+```
+(197/100)^5 - 3125/108 = 198650580439/270000000000 > 0
+```
+
+gives `B < 197/100`. For the second assertion, L601's cylinder residue puts
+all integers with a fixed length-`s` parity prefix in one class modulo `2^s`,
+and a length-`L` interval meets one class at most `ceil(L/2^s)` times; the
+additive `+1` is compulsory. ∎
+
+The Bernoulli step is the classical Terras–Everett coefficient-counting
+device; no novelty is claimed for N22. L601 is the carrying claim for the
+residue transfer.
+
+## N22.C. The exact constant certificate
+
+Fix `theta = 49/50`, `s = ceil(k/2)`, `rho = 3/5`, `q = 197/100`, `K = 4000`,
+and let `L_k` be the least integer with `L^50 >= n_k^49`, so
+`n_k^(49/50) <= L_k <= 2 n_k^(49/50)` and `L_k <= n_k`. By induction on the
+class recursion, `r^(k-1) <= n_k <= 2r^(k-1) - 1` and
+`s_k = ceil(n_k/2) >= r^(k-1)/2`. For every integer `k >= K`:
+
+```
+2k <= 3 r^(49(k-1)/50)                                   (C1)
+2^(50s) > 4^50 * 2 r^(k-1) * 3^(30s)                     (C2)
+4 k^2 (197/200)^s < 1                                    (C3)
+8 k^2 (197/100)^s < r^(k-1)                              (C4)
+16 k^3 < r^((k-1)/50)                                    (C5)
+```
+
+Each is an exact rational test after clearing denominators: check (C1), (C5)
+at `k = K` and (C2)–(C4) at `k = K, K+1`, then use the monotone ratios
+`r^49 (k/(k+1))^50 > 1`, `2^52 > 3^32`, `(197/200)((k+2)/k)^2 < 1`,
+`(197/225)((k+2)/k)^2 < 1`, `r (k/(k+1))^150 > 1`. From (C1) and `s <= k`,
+`s/(3L_k) <= 1/2`, so with `u = 1/(3L_k)` and `C(s,j) <= s^j`,
+
+```
+(1+u)^s <= sum_(j>=0) (su)^j = 1/(1-su) <= 2.            (C6)
+```
+
+(C6) is the exact place where the odd-map `+1` is paid.
+
+## N23. The drift arm is empty
+
+> **CANDIDATE THEOREM N23 (candidate proof, tier 0).** Every divergent
+> positive shortcut orbit has `sum_i d_i < infinity`. Equivalently, no
+> divergent orbit satisfies `sum_k W_k/s_k = infinity`; N19's arm 3 is empty.
+
+*Proof.* Fix `k >= K` and attach to every value `y` counted by `W_k` the
+forward window `y, T(y), ..., T^s(y)`. Since `y >= n_k >= L_k`, exactly one
+holds: **no dip** (every `T^j(y) >= L_k`, `1 <= j <= s`) or **dip**.
+
+*No-dip.* The exact shortcut product is
+
+```
+T^s(y) = y * 3^O/2^s * prod_(0<=j<s, T^j(y) odd) (1 + 1/(3 T^j(y))),
+```
+
+with `O` the number of odd sources among the first `s` steps. Every source is
+`>= L_k`, so (C6) bounds the product by 2; with `y < n_(k+1) < 2n_k` and
+`T^s(y) >= L_k`,
+
+```
+3^O/2^s > L_k/(4 n_k) >= 1/(4 n_k^(1/50)).
+```
+
+If `O < 3s/5` then `50 O < 30 s`, and the 50th power gives
+`2^(50s) < 4^50 n_k 3^(30s) < 4^50 * 2 r^(k-1) * 3^(30s)`, contradicting
+(C2). So every no-dip value has a parity prefix counted by N22, and N22's
+residue half gives
+
+```
+N_no-dip <= q^s (s_k/2^s + 1) = s_k (197/200)^s + (197/100)^s < s_k/(2k^2)
+```
+
+by (C3) and (C4) with `s_k >= r^(k-1)/2`.
+
+*Dip.* A divergent orbit is injective (N17), so it takes fewer than `L_k`
+lifetime values below `L_k`. A fixed low visit at orbit time `tau` can be the
+selected dip of only the `s` start times `tau-s, ..., tau-1` — a union bound
+over orbit times with serve radius `s`, needing no window disjointness. Hence
+
+```
+N_dip < s L_k <= 2k n_k^(49/50) < 4k r^(49(k-1)/50) < r^(k-1)/(4k^2)
+      <= s_k/(2k^2)
+```
+
+by (C5). Adding, `W_k < s_k/k^2` for every `k >= K`. Were `sum_i d_i`
+infinite, N18 would make `sum_k W_k/s_k` infinite and N21 would supply
+infinitely many `k` with `W_k >= s_k/k^2`, contradicting the display at any
+such `k >= K`. ∎
+
+**Terminal witness.** `1 -> 2 -> 1` has positive drift at every even pass and
+bounded values; it does not contradict N23 because N23 is
+divergence-conditioned, and it fails at the load-bearing place — the same low
+value recurs, so the lifetime capacity in the dip count is false without
+injectivity.
+
+Exact finite support: `occupancy_pincer_check.py` (P1–P11: the (N22.1)
+comparison, the cleared (C1)–(C5) bases and step ratios at both parities, the
+sign-site slack, the residue ceiling, small entropy/residue enumerations, the
+terminal witness; five mutations rebuilding the certificate and failing
+`P1_ENTROPY_BASE`, `P3_PARITY_FORCE`, `P6_DIP_CAPACITY`,
+`P7_SIGN_SITE_SLACK`, `P8_RESIDUE_CEILING` by name) and, by
+independently written instruments, `occupancy_pincer_recheck.py` (R1–R12,
+including the end-to-end display `q^s (s_k/2^s + 1) + s L_k < s_k/k^2` at the
+ACTUAL `n_k, s_k, L_k` for `k in {4000, 4001, 4500, 5000}`; five mutations
+firing by name), `occupancy_constants_crosscheck.py` (17 checks: exact
+binomial tails to `s <= 200`, (C1)–(C5) at `k = 4000..4011` and the 400
+indices below `K`, end-to-end at `k` through 8000), and
+`occupancy_mechanism_probe.py` (the pincer's implications tested on real
+orbits: 493 no-dip windows all satisfy the forced-density display, tightest
+ratio `~2.84`; the paid product's observed maximum `~1.0458 < 2`; the
+serve-radius bound on 316 orbit-class pairs; the terminal-witness control).
+
+## N23\*. The same count, unconditional, for all class visits
+
+> **CANDIDATE THEOREM N23\* (candidate proof, tier 0).** For every divergent
+> positive shortcut orbit and every `k >= 4000`,
+> `V_k = #{t : ell(x_t) = k} < s_k/k^2`.
+
+*Proof.* N23's counting never consumes the drift hypothesis — (N23.0) is only
+the contradiction target — and never consumes `h_i >= 1` or the oddness of
+`y`: the dichotomy at `y` needs only `y in C_k`, and both counts range over
+all integers of `C_k`. Every orbit time at height `k` carries a distinct
+value (injectivity, N17), so the two counts bound `V_k` verbatim. ∎
+
+N23 is the special case `W_k <= V_k`; the drift statement follows as before.
+
+## N23\*\*. Uniform explicit drift and discrepancy bounds
+
+> **CANDIDATE COROLLARY N23\*\* (candidate proof, tier 0).** Every divergent
+> positive shortcut orbit satisfies `sum_i d_i < 6001`, and `|D_N| < 6003`
+> for every `N`. Both constants are absolute — independent of the orbit.
+
+*Proof.* N18.1 gives `d_i = 0` when `h_i = 0` and `d_i < 3/y_i <= 3/n_k` for
+`y_i in C_k`, so `sum_i d_i < sum_k 3 W_k/n_k`. For `k < 4000`, injectivity
+alone gives `W_k <= |C_k| = s_k = ceil(n_k/2)`. For `k >= 4000`, N23\* gives
+`W_k <= V_k < s_k/k^2`. Hence
+
+```
+sum_i d_i < sum_(k<4000) 3 ceil(n_k/2)/n_k + sum_(k>=4000) 3/k^2
+          < 6000.9186... + 3/3999 < 6001,
+```
+
+the head being an exact 3999-term rational computation. N16.1
+(`|D_N + Drift_N| < 2`, `Drift_N` nondecreasing) gives `|D_N| < 6003`. ∎
+
+Since `D_N = sum_(i<N) delta_i - N beta`, this says the offset word of every
+divergent orbit is a bounded-remainder sequence with an absolute bound.
+Feeding this into N20.2's proof (whose two error sums are each at most
+`C sum_(j>=1) r^(-j) = 2C < 16`) makes that corollary effective:
+`sum_l ||M_l alpha|| < 6033` on every divergent boundary-hit orbit, so at
+most `6033/eps` hits can have `||M_l alpha|| >= eps`.
+
+Exact finite support: `occupancy_uniform_constants.py` (exact rational
+head; printed bound `~6000.919361` through `k = 2*10^5` with the remaining
+tail `< 7.5*10^(-4)`) and `occupancy_pincer_recheck.py` R7 (an
+integer-certified per-term upper bound for the head, `6000.922619`, plus
+the whole tail `3/3999`, total `< 6001`).
+
+## N24. The occupancy bootstrap
+
+> **CANDIDATE THEOREM N24 (candidate proof, tier 0).** With
+> `lambda = 199/200`, every divergent positive shortcut orbit satisfies
+> `V_k < s_k lambda^k` for every `k >= 4078`.
+
+*Proof.* N23's dip step spends the crude capacity `#{t : x_t < L_k} < L_k`;
+N23\* bounds that capacity far better, and the improvement feeds back.
+Induct on `k`, with hypothesis `V_j < s_j lambda^j` for `4078 <= j < k`.
+Since `L_k <= 4 r^(49(k-1)/50)` and `n_j >= r^(j-1)`, every value `< L_k`
+lies in a class `j <= k' := ceil(49(k-1)/50) + 4` — certified by
+`r^(50k') >= 4^50 r^(49(k-1))`. Hence
+
+```
+Lambda_k <= sum_(j <= min(4000,k')) s_j                      [telescoping]
+          + sum_(4000 <= j <= min(k',4077)) s_j/j^2          [N23*]
+          + sum_(4078 <= j <= k') s_j lambda^j               [induction],
+```
+
+the last sum being at most `(4/3)(597/197)(597/400)^k'` by `s_j <= 2r^(j-1)`
+and `r lambda = 597/400 > 1`. Every tier is truncated at `k'`: classes above
+`k'` hold no value below `L_k`. With the no-dip count unchanged, requiring
+each of the four pieces to be below a quarter of `s_k lambda^k` (using
+`s_k >= r^(k-1)/2`) closes for every `k` in the full period `[4078, 4127]`,
+and each piece's 50-step growth factor is strictly below the budget's
+`(597/400)^50` — over one period `k'` gains exactly 49 — so it closes for all
+`k >= 4078`. ∎
+
+> **CANDIDATE COROLLARY N24.1 (candidate proof, tier 0).** For every
+> divergent positive shortcut orbit,
+> `#{t : x_t < n_(k+1)} <= n_4078 + (796/197)(597/400)^k`. Because
+> `(200/199)^81 > 3/2` exactly, `lambda^k <= r^(-k/81)`, so the bound has
+> the shape `n_4078 + O(n_k^(1-eta))` with explicit `eta > 1/81`: the
+> lifetime occupation of the region below `V` is `O(V^(1-eta))`, strictly
+> sublinear against the trivial injectivity bound `V`.
+
+The exponent is sharp for this `lambda`: `(200/199)^80 < 3/2 < (200/199)^81`
+by exact integer comparison, so 81 is the least admissible integer exponent.
+The rate itself is not optimal — the no-dip term caps `lambda` only by
+`lambda^2 > 197/200`, so `lambda = 993/1000` (`eta > 1/58`) also clears it,
+at a larger but still explicit threshold that is not computed here.
+
+**Fence on N24/N24.1.** `n_4078` is astronomical, so both statements have
+content only asymptotically. That is not vacuity — a divergent orbit is
+infinite and always reaches the regime — but no finite computation exhibits
+it, and N24.1 must never be quoted without its additive constant. N23\*\*
+carries no such caveat: `sum_i d_i < 6001` holds from the first pass.
+
+Exact finite support: `occupancy_bootstrap_check.py` (B0–B5: the `k'`
+cover certificate, the least base `K2 = 4078` over the full 50-period, the
+`k'` period law, every piece's 50-step growth factor strictly below the
+budget's `(597/400)^50`, far spot checks to `2 K2`, the `eta > 1/100`
+exponent; three mutations rebuilding and failing by name —
+`kprime_pad_zero`, `tiers_untruncated` (the truncation of the middle tier
+at `k'` is load-bearing: untruncated, no `K2 < 24000` closes), and
+`lambda_nine_tenths` (the no-dip cap `lambda^2 > 197/200` is real)) and,
+independently written, `occupancy_pincer_recheck.py` R10–R11 (the cover
+comparison at exact `L_k`, and the four-piece closure at exact
+`n_j, s_j` for `k in {4078, 4100, 4127, 4158, 4200}` — the tight base, the
+interior, and the onset region where the induction tier turns nonempty)
+with the sharpened exponent booleans
+`(200/199)^80 < 3/2 < (200/199)^81` (R8).
+
+## N23.1. Consequence cascade
+
+> **CANDIDATE COROLLARY N23.1 (candidate proof, tier 0).** Every divergent
+> H1-TENDING orbit lies in N19 arm 1 or arm 2; arm 3 is absent. On every
+> divergent boundary-hit orbit the finite-drift hypothesis of N20.2 is
+> automatic, so `sum_l ||M_l alpha|| < infinity` (and, by N23\*\*, `< 6033`).
+> On the finite-hit tail the perturbation `s_i = sum_(j>=i) d_j` is always
+> defined and tends to zero.
+
+This consumes no H1 property: N23 holds for every divergent positive shortcut
+orbit. H1 remains only the printed TENDING-form ambient demand in the L527
+application. **Scope fence:** arm 3 is emptied, but critical slowness is not
+excluded — a critically slow divergent orbit could still live in arm 2, and
+the boundary-hit arm is untouched.
+
+## Sign-site, completion pair, and ghost verdict (N22–N24.1)
+
+**Completion pair.** Positional completion: all parity words, each occupying
+one residue class mod `2^s` (L601). Realized/integral completion: one
+injective orbit, hence a finite lifetime capacity below `L_k`. Neither side
+alone gives the pincer — the entropy count is positional, the dip count is
+orbit-global and non-positional.
+
+**Transfer identities, by carrying claim.** L601 (cylinder residue) carries
+the no-dip count; L607/N18 and N21 carry the drift-to-occupancy bill;
+L607/N17 carries injectivity; L607/N16 carries the discrepancy translation.
+
+**Sign-site.** The `+1` is exactly the drift `d_i` whose divergence creates
+the bill, and it reappears in every factor `1 + 1/(3T^j(y))`; (C6) pays it by
+the factor 2. Deleting that factor would make the odd-density threshold
+spuriously stronger.
+
+**Ghost verdict.** Not a factor-language instrument: it consumes actual
+integer orbit values, injectivity, absolute class capacities, and L601
+cylinder residues, so N14.1's subshift ceiling does not apply. It remains
+ghost-opaque in the route's sense — a free positional path realizes every
+parity prefix but cannot supply the single-orbit lifetime capacity. It says
+nothing about realization of the boundary-hit arm and nothing about `alpha`
+beyond the N20.2 consequence.
+
+**Novelty diff.** Filed N21 proves only that arm 3 forces critical slowness
+and explicitly excludes nothing; N23 excludes the arm. N22 is classical
+coefficient counting and claims no novelty. N23\*/N23\*\*/N24 are
+strengthenings of N23's own count.
+
+## Ghost verdict and remaining obstruction (N16–N24.1)
 
 The exact rational instrument sees actual integer shortcut orbits, their
 injectivity under divergence, the integer boundary sequence with its 2-adic
@@ -1421,6 +1702,18 @@ orbits (arm 3). The finite census exhibits strict descent of all
 boundary-seeded thin re-entries at `j <= 10000`, but exporting that pattern
 is exactly the unproved coherence theorem. No factor-language-only or
 Z-number export is made.
+
+With N23 (candidate proof, tier 0) the second alternative is EMPTY: no
+divergent orbit has non-summable class occupancy, so — at the N22–N24
+package's candidate rung — the (G3) obligation is the boundary-hit arm
+alone, now with `sum_l ||M_l alpha|| < 6033` absolute (N23\*\*) and the
+low-region occupation sublinear (N24.1). The wanted instrument is
+unchanged in kind: an upper bound on consecutive boundary-hit pass-gaps.
+The occupancy route to that upper bound fails for a nameable reason: the
+occupancy budget is a lifetime budget over a region, not a localisation
+in time — nothing forbids the inter-hit passes from happening above the
+hit's height, so bounding `M_l` needs a re-descent count placed in time,
+which N24 does not supply.
 
 ## Evidence and adversarial checks
 
