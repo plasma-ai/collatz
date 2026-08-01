@@ -2,7 +2,7 @@
 name: spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate
 desc: |
   A rooted-path soundness wrapper for the two-post-tape weld demand:
-  exact witnesses settle every threshold through 26; K-path turns a
+  exact witnesses settle every threshold through 27; K-path turns a
   safe rooted reverse path below 2^h into two post-tape compliant pd
   anchors; K-count gives the exact binomial count needed to force such
   a path.  The exit-register, ternary-digit-loss, and one-sided
@@ -453,10 +453,11 @@ respectively. Exhaustively over seeds \(1\le n\le4\times10^6\), **no** integer
 satisfies all of THEOREM H's hypotheses with \(h\ge\beta\): among the \(9\,462\)
 post-tape designed chains with \(m\ge3,L\ge1\) below \(1.2\times10^6\), (HC2)
 fires on \(14\) and the earlier-history guard holds on \(20\), never both. So
-THEOREM H's present contribution is the reduction — the no-hijack half of the
+THEOREM H's contribution is the reduction — the no-hijack half of the
 pivot link becomes one integer comparison read at the chain's start clock — and
-**not** a witness; exhibiting one orbit on which it fires is open, and is the
-concrete next instance to hunt. In the generic cylinder model the residual
+**not** a witness generator: its hypothesis set is inhabited (the exact firing
+instance below, at \(V=1\), inside the settled range), but the instance was
+found by search, not supplied by the certificate. In the generic cylinder model the residual
 demand's raw expected count is \(2^{\beta-W}\) per pool of \(\beta\)-bit seeds
 (the pinned word costs \(2^{-W}\)), multiplied by the unproved earlier-guard
 survival fraction — a heuristic counting law only (L600 informs it, tier 0,
@@ -475,8 +476,9 @@ sufficient, and it still requires an inhabited post-tape cylinder and the
 earlier-history guard — which is where FC's \(V+6\) law and (FEAS) meet.
 
 **Fences.** THEOREM H says nothing about which seeds realize the chain past
-their own bitlength: the tape inequality is untouched, and by the paragraph
-above the certificate does not currently supply any post-tape instance. No
+their own bitlength: the tape inequality is untouched, and the certificate
+supplies no post-tape instance of its own — the one exhibited firing (below)
+was found by search and sits at tape margin exactly zero, rigidly. No
 uniform-in-\(V\) statement, no positive density, no divergence claim. C1-c on
 [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system]]
 remains open: (HC2) discharges only the future no-hijack test for the two
@@ -495,6 +497,98 @@ conclusions measured; (FEAS) against the certificate's actual firing table over
 \(D\le40\), \(m\le9\), \(L\le24\); and the four filed witnesses' (HC2) misses.
 Run `python3 evidence/util/descent_tail.py`; every printed row must read
 `PASS` and the last line must read `OVERALL: PASS`.
+
+### THEOREM H fires: the exact inhabitation witness
+
+**Exact computational evidence, tier 0.** The instance survived a chain of
+three independent verifications — exhibited and checked by exact integers,
+independently reproduced in full (all twenty-six dossier checks, with every
+dossier number matching), and re-verified at full depth by a third
+independent implementation. Every number below is reconstructible from
+\(n\) and the Setting's definitions alone by exact integer iteration; the
+gating in-repo check is
+[`evidence/witness_check.py`](evidence/witness_check.py) (exit 0; the
+`--mutation word` and `--mutation guard` controls each exit 1), separate
+from `evidence/main.py`'s certificate battery. The
+surrounding statements — THEOREM A, LEMMA B-tail, THEOREM H, the accounting
+— keep the standings declared in their own sections; nothing here restates
+or upgrades them.
+
+THEOREM H fires, with every hypothesis satisfied jointly, on
+\[
+n=1\,176\,298\,809=3\cdot392\,099\,603,\qquad
+\operatorname{bitlength}(n)=31,
+\]
+at \(h=31\), \(D=2\), \(m=3\), \(L=14\), threshold \(V=1\). The boundary
+predecessor \(x_{30}\) is even, the parity word on \([31,54)\) is exactly
+\((1^20)^30^{14}\), and \(d(x_{31})=2\). The clock-\(31\) value is
+\[
+T^{31}(n)=212\,212\,219,
+\]
+the exit value is
+\[
+x_{40}=302\,153\,728=2^{15}\cdot9\,221,
+\]
+and (HC2) holds with three bits of exponent to spare: \(R_2=16\) and
+\[
+(x_{40}+2^{14})^3=27\,590\,178\,907\,378\,561\,662\,844\,928
+<2^{85}\le2^{88}=2^{R_2+2+5L}.
+\]
+The seven pre-tape anchors are
+\[
+(r,d,Q)=(0,1,4),\ (2,2,6),\ (5,1,10),\ (7,4,2),\ (16,4,6),\
+(23,4,4),\ (28,2,4),
+\]
+the third non-pd and the rest pd, every one harmless at \(V=1\). The
+conclusion is observed exactly: the designed anchors
+\[
+(r,d,Q)=(31,2,4),\ (34,2,4)
+\]
+are pd with clearance exactly \(3D-2=4\), post-tape at
+\(h=\operatorname{bitlength}(n)\), and both lie in the leading compliant pd
+prefix
+\[
+(0,1,4),\ (2,2,6),\ (7,4,2),\ (16,4,6),\ (23,4,4),\ (28,2,4),\
+(31,2,4),\ (34,2,4),
+\]
+terminated by the third designed anchor \((37,2,0)\), whose clearance is
+THEOREM A's attenuated tail scalar. Exact replay gives convergence clock
+\(127\). So \(n\) is a weld witness at \(V=1\) with two post-tape compliant
+pd anchors, certified by THEOREM H rather than by direct frontier search:
+the certificate's hypotheses are satisfiable by a real integer, and the
+inhabitation question left open by the reduction is settled.
+
+Three exact readings, none of them uniform.
+
+- **The tape margin is \(0\), and rigidly so.** \(3\mid n\), so
+  \(2^kn\equiv0\pmod3\) for every \(k\ge0\) and the odd inverse
+  \((2x-1)/3\) exists nowhere above \(n\): the reverse tree over \(n\) is
+  the bare doubling ray \(\{2^kn\}\), along which
+  \(h-\operatorname{bitlength}\) is invariant — each doubling adds one
+  clock and one bit. This instance cannot be deepened into positive
+  margin; a positive-margin firing is a different integer.
+- **The guard binds, not (HC2).** The certificate's ceiling here is
+  \(V\le3D-3=3\), and the designed clearances \(Q=4\) would comply at
+  \(V=3\); what stops the instance at \(V=1\) is the earlier-history
+  guard's binding pre-tape row \((7,4,2)\), whose clearance fails
+  \(Q>V\) at every \(V\ge2\).
+- **\(V=1\) is inside the settled range \(V\le27\).** The witness settles
+  this lead's inhabitation question — THEOREM H's hypothesis set is
+  non-empty over the integers — and nothing else: no new threshold, no
+  uniform statement, no supply statement.
+
+The census facts above are unchanged by the witness and keep their scopes:
+(HC2) misses the filed frontier witnesses \(n_{24},\ldots,n_{27}\) by
+\(164\)–\(280\) bits, and no integer \(n\le4\times10^6\) satisfies all of
+THEOREM H's hypotheses with \(h\ge\beta\) — the certificate remains a
+reduction, not a witness generator. Likewise the \(W=V+6\) agreement
+between the certificate's minimal firing word and THEOREM FC's placement
+floor is an identity — FC's \(D(V)\) equals \(D\) exactly at \(V=3D-3\) —
+not two instruments agreeing, and it carries no independent information;
+what stands is that THEOREM H's word cost is optimal against FC's known
+necessary floor for every \(V\le27\), exceeding it beyond only by the
+forced tail \(\lceil(1.265D-13)/5\rceil\), at measured slope \(1.0762\)
+out to \(V=117\).
 
 ## Exact finite frontier
 

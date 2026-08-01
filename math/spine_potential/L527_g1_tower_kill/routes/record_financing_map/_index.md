@@ -180,6 +180,17 @@ computation, exact-tower S-unit stratum) is the one measure-class lane not
 killed by the almost-all/all gravestones; it organizes but does not gate
 entries 3–7.
 
+## Full-pass reconciliation note (the toll landing)
+
+Checked entry by entry at the owning front's full pass: **no entry
+moves** — verified, not assumed. The gap remains the upper financing
+law on consecutive pd anchors of a REALIZED orbit; the toll-transfer
+seed-lift law ([[g1_tower/L604_toll_transfer_seed_lift/_index|L604]])
+prices seeds of designed words, not hops of realized orbits, so it
+supplies calibration ground (transparent-ledger enemy-class words via
+[[g1_tower/L605_toll_selected_subcritical_family/_index|L605]]) and no
+entry.
+
 ## Entry-3 adoption verdict (the owning front's grade; custody transferred)
 
 **ADOPTED, with two stated repairs and one scope correction.** Entry 3's

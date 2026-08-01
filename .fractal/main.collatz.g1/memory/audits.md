@@ -1559,3 +1559,134 @@ cd "$(git rev-parse --show-toplevel)" &&
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 134.1
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-07-31T23:17:42Z (`date -u`).
+- **Iteration:** 134.1 (pre-pause 3.18 ≡ 134.1; cadence mapping recorded
+  in the 134.1 plan §0).
+- **Record stamps:** all three records current (`134.1`); CONVERGENCE.md
+  stamp Claude Opus 5 and RESOLUTION.md stamp Claude Fable 5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). ATTACK's activity row
+  carries no model field (CONVERGE §header: attribution UNAVAILABLE from
+  the sanctioned source — recorded as the standing schema gap, not
+  asserted either way). No record failures.
+- **Central claim audited:** RESOLVE's own **escape-(ii) pricing wall**
+  (§5 of RESOLUTION.md; staged draft 07) — the iteration's least-passed
+  load-bearing object (RESOLVE-authored, zero non-author passes; the
+  door's routing correction, the successor-demand pricing, and the next
+  pose all lean on it): at a block `(d,g,d')`, failure of `r ≥ 2^{g+j}`
+  is exactly the integer event
+  `m·2^{g+d'} − ρ·3^d = 2^g − 1` (odd `ρ < 2^{g+j}`, `m ≥ 1`), whose
+  archimedean form `Λ = ln(m/ρ) + (g+d')ln2 − d·ln3` has smallness
+  `Θ(d)` bits while every ρ-regime carries a non-{2,3} coefficient of
+  height `Θ(d)`; hence every fixed-C Matveev-shape bound
+  (`exp(−C·h·lnB)`) fails beyond an explicit crossover
+  (budget/required → C(β+c)lnB/(α+c) → ∞), the two-log route is worse by
+  a factor d, **L328/Rhin's integer-coefficient form never applies**,
+  and a lnB-free Lang-quality bound WOULD exclude at every depth — the
+  saturation demand is digit-level or Lang-quality input, never
+  L328-shaped.
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) I re-derived the wall independently at this seat — the
+  reduction (*) both directions (odd least residue + positivity gives
+  `m ≥ 1`; conversely (*) pins `ρ = r`), the Λ-window
+  `0 < Λ = ln(1 + (2^g−1)/(ρ3^d)) < 2^{−(αd−g+log2ρ)}`, the bulk
+  height/budget asymptotics (my own arithmetic: required ≈ `(α+c)d·ln2`,
+  budget ≈ `C(β+c)d·ln2·lnB`, ratio → ∞ by the lnB factor), the Rhin
+  inapplicability (Λ's `ln(m/ρ)` term is not an integer coefficient on
+  `(1, ln2, ln3)` and (*) cannot be rearranged to one — `m/ρ` has
+  arbitrary prime factors at height Θ(d)), and the Lang counterpoint
+  arithmetic re-checked on all three schedules (bulk: `2β+c < α` at
+  (0.725, 0.5, 0.12) all < 1.585; ρ=1 corner: `α < 2R+β` holds for
+  every R ≥ 9/8). Every step holds; the wall is a pricing statement
+  about instrument SHAPES (it does not assert (*) occurs), and the
+  draft states it exactly so. (2) Fresh re-run from a digest-verified
+  copy (sha256 `2666f150…de19` = tmp/resolve/SHA256SUMS row; my copy
+  `tmp/review_134_1/`): printed `ALL GATES PASSED`, exit 0, w_R/ATS/
+  (3/2,1/20) in-range and witness rows all gated (w_R bulk d=42508:
+  required 72690 < C=1 budget 198737; Lang C=2 budget 36134 < required);
+  all three mutation controls fire exit-1 on live asserts
+  (`drop_alpha_term`, `rhin_applies_c200` on the Lang gate at d=8;
+  `integer_coefficient_height` on the bulk gate at d=533 — matching
+  RESOLUTION §5's recorded crossover).
+- **Movement-two spot of RESOLUTION.md (the provenance discharge):** its
+  §4 verdict — w*/w_R reconstructions bit-identical to the corpus
+  builders, bridge-page δ series reproduced — re-confirmed against the
+  corpus directly: the bridge page line 239 carries verbatim
+  `δ(t_i,L_i) = −17, 1, 57, 192, 491, 1125, 2435, 5105, 10505`, equal to
+  provenance_check.json's `wstar_9anchor_deltas`, and
+  `deltas_match_bridge_page: true` with `wR_attack_prefix_matches: true`
+  read from the JSON this session. CONVERGE's §4.4 conditionality is
+  genuinely discharged; the ceiling wall is about the corpus's w*.
+- **Upstream chain state:** ATTACK delivered the pose's Land branch
+  whole (the toll-transfer seed-lift law; the lift dichotomy; the
+  adjacent-gap lemma with its general-U refutation disclosed; the
+  ATS0/ATS2 family theorem reaching `β(N)→∞` at candidate rung; the
+  parametric wedge; machine leg with 3 firing mutations). CONVERGE
+  reproduced the leg byte-for-byte, wrote an independent harness (C1–C10;
+  the load-bearing C9: 40,077 real orbit block-pairs, 28,267 toll-active
+  floors, ZERO violations), HELD claims 1–4 at candidate rung,
+  DOWNGRADED claim 5 to proof-sketch-with-named-gaps (effective `d_0`
+  undischarged; early-block DIV* unhandled), verified the lens/fences
+  (the pre-kill does not fire — the escape is the door's own licensed
+  (i)), and authored the deficit criterion (§4.2), the w_R firing
+  measurement (§4.3), the fixed-look-ahead ceiling wall on w* (§4.4,
+  multi-block escape = re-buying the cylinder identity), the
+  single-window size lemma (§8.1), the size-argument wall (§8.2 — the
+  134.1 wedge is EXACTLY the j=0-pays region), and the priced demand
+  ledger (§8.3 — w_R needs c=0.125 with ~10× observed slack). RESOLVE
+  spot-checked CONVERGE (byte-equal digests, identical printed output),
+  walked claims 1–4 and CONVERGE §4.2/§8.1/§8.2 independently at full
+  depth, CLOSED both provenance gaps in the corpus's favor, found the
+  criterion-probe verdict mislabel (not rung-moving; caveat rides the
+  filing), settled the mint question (L604 as staged; L605 RESTRICTED —
+  the packet's parametric text would enter above its verified rung),
+  and authored the wall audited above. Process facts of record:
+  ATTACK's p8 radio preceded its chain's verification (content
+  correctly scope-hedged; CONVERGE corrected the `47D1323B`
+  overstatement on the wire, `5C70EDB5`); the criterion-probe
+  calibration under-reports on short builds. No disagreement between
+  any two seats survives unresolved; breakthrough flag: CONVERGE's §5.1
+  lead finding (first instrument beating the closed archimedean channel
+  inside the sub-critical region) is confirmed and files loud at
+  candidate rung — not a kill of L527, and never claimed as one.
+
+### Fingerprint addendum (134.1 — computed at COMMIT; honesty note)
+
+- **Operational record:** the REVIEW session ended with the gate
+  battery running in background (the 3.6–3.17 precedent); MANAGE
+  executed steering only (census, retirement, mint grants, radios,
+  memory — no claim-bearing writes). The COMMIT seat closed the
+  battery: battery2's global phases all green (math/wiki/helm lint,
+  ledger --check, reflint, display extinction passed) + evidence legs
+  1–26 green (including BOTH new mint legs L604/L605 with firing
+  mutations); the COMMIT seat re-ran the remaining 53 legs green
+  (chunks recorded in tmp/review_134_1/battery2_remainder.log).
+  **One leg did not complete: ess_sunit_window_kill (L528, g2p
+  estate, unchanged this iteration, green on the 3.17 battery of
+  record)** — it exceeds the 10-minute seat limit under sibling-fleet
+  CPU contention (two concurrent sibling batteries); booked as the
+  battery debt the next iteration's battery covers, never left
+  running past iteration end. So 79/80 touched legs green this
+  iteration + all global gates green. Foreign-estate byproducts of
+  the leg runs were removed before this token per the 3.17 precedent
+  (tschakaloff output elapsed-seconds churn ×2 reverted; L528 hecke
+  probe_report churn reverted — the illegal-output-home defect
+  remains flagged to the owner; untracked L315 keyhole
+  mutation_results.json deleted). The token below covers the surface
+  the 134.1 commit lands. This iteration does not finish, so no
+  finish gate reads this entry; the full filed surface gets its
+  fresh REVIEW at 134.2 per the stale-review rule.
+- **Audited-state token:** `736fa797b8cae73aa85db6dc9dc260fbcae444d9`
+- **Command as run** (from the worktree root, `NODE_DIR` set to this
+  node):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

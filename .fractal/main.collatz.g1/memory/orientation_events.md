@@ -189,3 +189,48 @@ started and spending. Lesson absorbed into the docket-10 staging spec:
 start instructions that ride a COMMIT seat need the next PLAN to check
 the start actually fired — the check is now standing (PLAN's fleet
 facts read).
+
+## MANAGE 134.1: census, retirement, mint grants (the fleet record)
+
+- **pivot_weld RETIRED clean**: exited at cost reserve ($424.93/$450),
+  merge landed at PLAN 134.1 (c2693449, the parked weld), zero unmerged
+  commits confirmed at this census, the 72.8 witness filed at REVIEW
+  (rooted_growth_certificate + witness_check.py). Lifetime: the
+  descent-tail refutation + THEOREM H/HC2/FEAS chain + v27 frontier +
+  the inhabitation witness — the corrected tail law is now the route
+  page's item 2 of record.
+- **verify_reach_wave (docket #10)**: active, $106.94/$150 (71%),
+  iteration 124.4 mid-EXECUTE at census. ALL FIVE rows now carry
+  radioed refutations (L602CARD ×5 surfaces, L603CARD ×3, FREEZONE ×4,
+  CARRYSTRIP ×5, WELDLOT ×3 — evidence-gating disease class dominant:
+  ungated results, decorative asserts, false exact-arithmetic scopes,
+  tautological checks, undefined symbols). RETURN not yet landed;
+  75% judgment pre-read: no extension — the docket is complete-shaped,
+  ~$43 headroom covers the RETURN; grading + docket-#11 spawn gate fire
+  at the next MANAGE that sees the RETURN. NOTE for grading: the
+  L602CARD freeze covers repairs — queue to REVIEW after grading, and
+  the #11 seed template fixes the 02-EXECUTE stale-enumeration defect
+  (0BF3C041).
+- **afs_transducer_kill**: active, $95.61/$450 (21%), 123.2 mid-RESOLVE,
+  healthy cadence. **Mint grant sent (1CDFB2AB): L606 =
+  halving_realizer_correctness, L607 = transducer_carry_sustainability**
+  — conditions: verified statements only (N4/N6 corrections in), tier 0,
+  gating evidence, docket-#11 pool routing. Block remaining: L608–L612.
+- **scout**: healthy — 130.2 completed whole at 23:48Z ($146.86,
+  matching the recorded full shape; EXPERIMENT 193s real, REVIEW
+  committed a081f5b2). The 93.6 relaunch ran per the standing plan
+  (width 4–5, retune answer 3B7BBC4E consumed via its PREPARE). Survey
+  product rides its outbox to next SYNC; grades land with the 134.2
+  intake. No re-arm due.
+- **Root relate-back sent (B85CB32E, p7)**: chain verdict + L604/L605
+  mint notice + the escape-(ii) wall's door-custody bearing + park
+  resolution + three asks (THETA residual; transposed_krvz pins; qlane
+  pin) + L393 routing.
+- **Operational note for COMMIT**: the REVIEW session ended with the
+  gate battery still running (the 3.6–3.17 precedent) — the 134.1
+  audits entry carries the verdict but NOT yet the fingerprint
+  addendum; COMMIT computes the token after the battery closes green
+  (battery2.log; legs green through the census, ALL CHECKS PASSED
+  lines accumulating) and appends it to the 134.1 entry with the
+  honesty note. MANAGE made no claim-bearing writes (steering, memory,
+  radio only).

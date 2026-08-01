@@ -180,6 +180,38 @@ above.
    statements (owners g2p / g1) — open regardless of link 5's unification;
    the unification only removes the duplication.
 
+## Owner's adoption — the G1 leg (the L527 front's grade)
+
+**ADOPTED as the value-coordinate under-chart of the G1 terrain** (the
+owning front's pen; tier 0 throughout, links read live at adoption).
+Scope of this grade: the G1 leg — links 1–5 as they bear on L527; the
+G2' bookkeeping (link 6) is the other horn's to grade. Three riders:
+
+1. **Link 2's standing, read live:** L601 is proved tier 0 AND carries a
+   fidelity-defect return of record (disclosure seam; math core
+   survived). The panel's transport-is-verbatim claim rides L601's card;
+   until the seam repairs and a verify pass moves the row, the chart's
+   link 2 INFORMS navigation and supports nothing — consistent with the
+   panel's own tier honesty, made explicit here.
+2. **Link 3's mint (owner: g1) is acknowledged as this front's debt** —
+   the trichotomy/discharge mint remains staged behind the id budget and
+   the verify wake; it rides this front's roadmap, not silently.
+3. **The toll landing supplies link 5's G1 face its first concrete
+   payer:** the depth-event cap (`k_N ≡ −q_N 3^{−O_N} (mod 2^Λ)` against
+   digit supply, `+1` spent as deposit positivity) is exactly the
+   currency in which the toll-transfer seed-lift law
+   ([[g1_tower/L604_toll_transfer_seed_lift/_index|L604]]) prices
+   designed schedules — the seed floor is a paid depth-event cap on the
+   supply integer, and the family kill
+   ([[g1_tower/L605_toll_selected_subcritical_family/_index|L605]])
+   demonstrates the payment collected end to end on engineered words.
+   The panel's event-window overlap obstruction (link 5's
+   machine-established dead reading) is untouched by this — the toll
+   pays per designed block, not as disjoint storage charges — and the
+   surviving statement shape the panel demands (quotient run clusters or
+   an inter-event transfer law) is the same open demand the door's
+   saturation ledger prices on realized schedules.
+
 ## Lens accounting
 
 The `+1` enters three ways on R: `Z_{>=0}` is the `+1`-semigroup orbit of
