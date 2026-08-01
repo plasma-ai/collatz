@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-08-01T05:41:52Z
+updated: 2026-08-01T06:39:13Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -220,16 +220,15 @@ Omega-constructions, effective x2x3 density -- cannot reach the pointwise
 per-rung object; obstructions and reopen conditions recorded so the ground is
 not re-walked.
 
-[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index|near_critical_read_supply/]]: At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A, exactly where
-zero_read_depth_persistence's no-dip lemma dies — the local supply law
-still fails: a universal principal-sheet boundary ray has zero reads
-at its designated height-A state and at every actual orbit visit, for
-every odd conductor, so near-criticality plus principal-sheet local
-admissibility does not force a read, and any surviving supply law
-needs a genuinely orbit-global gate.  Beside the refutation, an exact
-classification of every lowest-endpoint read: head/carry coordinate
-(h, B, j), converse parametrisation, exact multiplicity, and the
-weighted keyhole mass identity.  Tier-0 author-recorded.
+[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index|near_critical_read_supply/]]: At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A — the local
+supply law fails: a universal boundary ray reads nowhere, so a supply
+law needs an orbit-global gate.  That gate is now sieved: R1-R3 are
+jointly satisfiable (the first-upcross component) yet carry zero R4
+mass; every natural globalization collapses onto divergence; the
+surviving obligation R4-U is capped — lowest-endpoint read density
+below 2^-13 uniformly, so near-criticality buys no mass.  Beside
+these, the exact (h, B, j) lowest-endpoint read classification.
+Tier-0 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/number_wall_certificates/_index|number_wall_certificates/]]:
 Open lead: the refuted t-adic Littlewood conjecture over
