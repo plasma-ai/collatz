@@ -355,3 +355,75 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 162.1
+
+- **Model:** Claude Fable 5 (claude-fable-5), Claude Code REVIEW session
+- **Timestamp:** Sat Aug 1 08:27:22 UTC 2026
+- **Iteration label:** 162.1
+- **Central claim audited:** the (T16) salvage composite this drain iteration
+  files — (16.1) the deposit ledger on the gap-one class (tier-0 scope
+  extension of I.1 from depths {2,3} to {1,2}), the exact threshold weld
+  λ(1+p*) = 1 with proved critical-shell witnesses on both sides (zero
+  slack), the depth-1 A1 repair (16.9)/(16.10), the Φ/support equivalences
+  (16.11)–(16.13), the raw-column bit dictionary and forecast site
+  (16.16)–(16.20) (GAP B ⟺ gap-site nonstabilization of one displayed
+  recursion — named OPEN, not claimed), the margin-account coordinate map
+  (16.21)/(16.22), and the transferred depth-2 window subclass kill (16.23)
+  — all at candidate-proof/tier-0 rungs, salvaged from the dead
+  predecessor's attack under fresh 162.1 verification; plus the chain's
+  salvage verdicts (C1–C5 HELD; D1: independent-discriminant count 8 → 5;
+  D2: the run_mutations.py manifest row is destructive as written, refined
+  by RESOLVE F1 to a rename filing).
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: a FOURTH
+  mechanism-disjoint code path written in this seat
+  (`tmp/review/rv16_audit.py`: parity words from RUNNING THE TRUE SHORTCUT
+  MAP on literal positive odd integers; R_t as the integer's own residues
+  n mod 2^t; deciding bits read off n's own binary digits; no cylinder
+  lifting, no constructed fixtures, ledger side by modular inverses only)
+  printed `[162.1-review] REVIEW T16 LITERAL-ORBIT AUDIT PASS: words=393
+  checks=21192 max_blocks=24 depths={1: 1223, 2: 584} red_fixture=n1`,
+  exit 0: on every one of 393 literal odd integers n < 20001 with a ≥4-block
+  gap-one prefix (up to 24 blocks), the (16.1) ledger congruence reproduces
+  n mod 2^{N_J} exactly; the closed form y_t = 3^{O_t}(R_t+Σ_t)/2^t is
+  integral, equals the (16.19) forecast recursion at every tape time, and
+  satisfies A1's range with (16.9)/(16.10) at every block end; the
+  (16.16)/(16.19) bit dictionary b_t = bit_t(n) holds at every index; the
+  (16.4) telescope is exact; and both of my mutation teeth fire
+  (shift_deposit breaks the congruence, flip_letter breaks the dictionary).
+  The n = 1 red fixture appears literally (all-depth-1, gap-one forever) —
+  the unqualified equivalence is false exactly as the section states. D1
+  re-confirmed by direct source read at this seat (independent_check.py:186
+  `word[0] == 1` identically true on gap-one words; v_ledger_check.py:132–134
+  `got != expected + 1` one line after `assert got == expected` —
+  tautologies): 5 genuine discriminants, not 8. CONVERGE's own from-statements
+  checker and RESOLVE's small-N margin-map path both reproduced upstream
+  (printed outputs read in their records; RESOLVE re-executed the teeth
+  audit). All rungs honest (candidate proof / computational evidence, tier 0
+  throughout; banked rows cited at live tiers — L260(T3) read live at
+  tier 2); the chain's own verdicts — C1–C5 HELD at rungs, bar clause 1
+  OPEN, clauses 2–5 discharged at instrument scope with D1's count
+  corrected, GAP B open, lane NOT walled, terminal under the sponsor's
+  wind-down order 2E4E09B6 — are exactly what the artifacts support.
+
+### Addendum (fingerprint, same REVIEW session, after all writes)
+
+Audited-state token: `ff2f6b379c965d4209917a2eb9f909987c90cf9a`, computed
+after the (T16)/handoff/pool8 filings, the evidence tree placement (probe
+trio + verify quartet at three-seat-verified bytes; the D2/F1 rename
+executed), Correction 4's tracked-registry repair, the memory fold (estate
+map, terminal frontier, this ledger), and the post-mortem, with the
+route-local gates run green in this seat (wiki lint math clean after four
+dangle/link-row repairs; tools ledger --check; reflint; display-gate
+offending 0; route main.py; all six T16 drivers green from their filed
+homes; the tracked 14-tooth battery green post-repair; memory lint clean)
+— the full node battery is COMMIT's, per this ledger's standing rule.
+Exact command run from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

@@ -1,35 +1,31 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 desc: |
-  GAP B: the fuel ledger and capital decision boundary, the seed-window
-  transfer, and the corner reduction bank. (T6) reads the capital-2 cell
-  off the 2-adic seed; (T8) prices the target; (T9) measures all-odd
-  survival, the deficit lemma makes (1') combinatorial; (T10) prices
-  repeated block factors; (T11) the integer branch, shift rate, and
-  exact wall; (T12) MAC-r, the excess law, the burst subclass kill;
-  (T13) the two-lane record; (T14) the all-odd tree's exact local law
-  (sixteen live cells, three dead cells), the frozen-seed digit pin
-  filed dead at its exact wall (the surviving obligation welded to
-  L260's aperiodic bulk; the (CC) reopening is Lagarias's Periodicity
-  Conjecture restricted), and the creature geometry of p* (the
-  threshold is exactly creature-safe, with no slack to trade); (T15)
-  the López–Stoll equality audit (proof refuted with witnesses inside
-  the enemy class; the archimedean coordinate is information-free on
-  the residual class at every supercritical density; any proof of (CC)
-  must consume 2-adic integrality essentially).
-  GAP B stays open: bar clause 1 unmet.
+  GAP B: the fuel/capital ledger, seed-window transfer, corner reduction,
+  and terminal 2-adic forecast coordinate. (T6) reads the parity bit as a
+  gap-window seed digit; (T8) splits the minimal infinite-support target;
+  (T9)–(T13) price the deficit, repetition, integer, MAC, and two-lane
+  coordinates; (T14) gives the exact local law, frozen-pin wall,
+  eventually-periodic weld, and creature geometry; (T15) refutes the
+  López–Stoll completion bridge and proves the Archimedean coordinate
+  information-free at every supercritical density; (T16) welds p* to the
+  deposit threshold, repairs A1 at depth one, identifies Phi/support and
+  the raw-carry forecast site, maps the margin certificate, and kills the
+  unbounded depth-two-window-excess subclass. GAP B remains open at the
+  forecast-site nonstabilization proposition; the lane is terminal under
+  the campaign stop order, not a mathematical wall or landing.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-08-01T01:23:01Z
+updated: 2026-08-01T08:33:38Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate (stdlib exact, with a (T10) repetition-price leg); exit 0 = green. util/: the (T3b)/(T6)/(T6b)/(T7)/(T8) probes and the (T9) census, the corner-reduction bank (bank/increment/burst drivers, attack_core, the 14-tooth run_mutations battery) for (T11)-(T13), repetition_price for (T10), frontier_rate_probe and multi_onset_census for the (T9) appendices, and the cross-paths resolve_probe and pin_mac_probe. Every --output points at scratch, never into this tree.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate. util/ carries the primary exact probes for (T3b)–(T16), including T16's deposit-ledger and pool8 repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five further discriminating witnesses. Every driver takes an explicit scratch output destination; committed outputs carry no evidentiary weight.
 
 ***
 
@@ -105,9 +101,11 @@ measured slack into a theorem.
 
 ## (T3) The capital decision boundary
 
-**Ladder rung: candidate proof awaiting adversarial audit** (the decided half
-is elementary `v_2` algebra; the undecided half is settled by explicit
-witnesses).
+**Ladder rung: candidate proof awaiting adversarial audit on the decided
+clauses; exact-successor-capital consequence disproved.**  Pool8's symbolic
+quotient-table attack (786,408 states) preserved the decision boundary and
+funded-rail laws; the counterexample below strikes the stronger
+successor-capital reading.
 
 Let `M = D_{N+1}`. On the filed grammar, requiring the next representative odd:
 
@@ -143,12 +141,25 @@ Two corollaries:
   `v_2(b_i^2 - 1)` is 3 or 4. A pure-depth-2 all-odd run is caged at capital
   `<= 3` off its rides.
 
-Every clause specialises to a row of M1's filed mod-16 census; the increment is
-that the clauses are **uniform in the capital** (the census truncates at mod 16
-and lumps every `phi >= 4` into one cell) and give the **exact successor
-capital**, from which the chain law and (C-mod3) follow. (C-mod3) is an
+Every decided clause specialises to a row of M1's filed mod-16 census and is
+**uniform in the funded rail's capital** (the census truncates at mod 16 and
+lumps every `phi >= 4` into one cell).  The zero-constant ride laws give the
+exact *funded-rail* successor valuation (`phi' = phi-3` on the plus ride and
+`psi' = psi-2` on the twin ride), but they do not determine the other rail and
+therefore do not determine the successor capital.  The chain law and (C-mod3)
+use only the plus funded-rail law and survive unchanged.  (C-mod3) is an
 infinite family of dead cylinders at unbounded modulus; it is consistent with
 the banked brick that mod-`2^k` relaxed automata bound exactly 1 at every `k`.
+
+**Pool8 counterexample to exact successor capital.**  The fixed-origin words
+`(1,2,1,1)` at `N=2` and `(1,2,2,2,1,1)` at `N=4` have respectively
+`(D,b,b')=(3,25,19)` and `(7,2185,1639)`.  They share the displayed key
+`(d,M mod 2,phi,psi,d')=(1,0,1,3,1)`, and the funded twin rail agrees exactly
+in both (`psi'=1=psi-2`), but their successor capitals are respectively 2
+and 3.  Thus the laws read the funded rail exactly while the other rail can
+depend on deeper digits of `b' +/- 1`.  (Exact recomputation:
+`evidence/util/pool8_counterexample_check.py`, 594 twin and 76 plus funded
+rides in its exhaustive small-word range.)
 
 ## (T3b) Where the parity risk lives -- the capital-2 reading
 
@@ -298,7 +309,10 @@ kills the route. Recorded so the probe is not re-walked.
 
 ## (T6) The parity bit is a seed digit: the DICT/GAP-B window transfer
 
-**Ladder rung: candidate proof awaiting adversarial audit.**
+**Ladder rung: candidate proof at the rung of its tier-0 inputs
+(custody-conditional).**  The identity consumes moved-corner DICT/N1,
+endpoint transport, and THEOREM D's all-low endpoint bound as premises;
+it does not close above their custody rung.
 
 On a gap-one block word `1^{d_0} 0 1^{d_1} 0 ...` put
 `D_N = sum_{i<N} d_i`, `L_N = sum_{i<N}(d_i+1)`, `P_N = 3^{D_N}`, and let
@@ -391,6 +405,18 @@ firing (break the augmented congruence, shift the window offset left, flip
 the endpoint law with the all-low bound; four mutations firing
 (`window_offset_left`, `twin_minus_one`, `parity_not_complemented`,
 `t_window_bit`); exit 0.
+
+**Pool8 adjudication.**  The mathematical identity `b_N = G_N`, the clock
+weld, and the parity criterion survived a structurally disjoint 6,152-row
+reverse enumeration, including the discriminating attack on the bit at
+`L_N+d_N` versus either adjacent bit and both sign mutations.  The original
+rung was nevertheless refuted on proof custody: DICT/N1, endpoint transport,
+and THEOREM D's no-wrap bound are load-bearing tier-0 premises.  Agreement of
+the filed code paths is corroboration, not N-fold bug-class independence,
+because several share band/cylinder/endpoint kernels.  The repaired rung is
+therefore custody-conditional at the rung of those inputs; every displayed
+identity that survived is retained.  The door page's banked-ground paragraph
+carries the corresponding correction at the parent's pen.
 
 ## (T6b) The zero-gain family is domain-decoupled from the seed coordinate
 
@@ -2143,7 +2169,554 @@ acquisition drivers, a paper-convention refutation checker, an independent
 envelope checker, and a fourth series-direct audit path), all agreeing; the
 primary source was fetched twice independently with byte-identical digests.
 
-## Posed sub-problem
+## (T16) The deposit ledger on the gap-one class
+
+**Standing of every new infinite statement: candidate proof awaiting
+adversarial audit, tier 0.**  The machine tables cited below are only
+computational evidence on their displayed finite domains.  A shared-nothing
+checker rederives the cylinder, carry, threshold, and forecast predicates from
+the displayed statements rather than importing the primary driver.  This
+section does not close GAP B.
+
+Throughout,
+
+\[
+ W=1^{d_0}0,1^{d_1}0\cdots,\qquad d_j\in\{1,2\},
+\]
+
+\[
+ N_j=\sum_{i<j}(d_i+1)=D_j+j,
+ \quad D_j=\sum_{i<j}d_i,
+ \quad p_j=N_j+d_j=D_{j+1}+j.
+\]
+
+Let \(R_t\in[0,2^t)\) be the least cylinder residue, let \(O_t\) be
+the number of odd letters before tape time \(t\), and put
+
+\[
+ \Sigma_t:=\sum_{\substack{k<t\\ \omega_k=1}}
+       2^k3^{-O_{k+1}},\qquad
+ \Phi_j:=R_{N_j}+\Sigma_{N_j}.
+\]
+
+The letter \(\Sigma\) is used here to avoid confusing this tape carry with
+the band carry \(\mathcal S_j=C_j/3^{D_j}\) in the door's margin account.
+Write \(\lambda=\log_2(3/2)\) and
+
+\[
+ p_*={2-\log_2 3\over \log_2 3-1}.
+\]
+
+### 1. Threshold weld and the two real-completion regimes
+
+#### (T16-I) Deposit ledger
+
+In \(\mathbb Z_2\),
+
+\[
+ \boxed{\nu(W)=-1-\sum_{j\ge0}2^{p_j}3^{-D_{j+1}}},\qquad
+ p_{j+1}-p_j=d_{j+1}+1\in\{2,3\}.                 \tag{16.1}
+\]
+
+The derivation of `confinement_digit_ledger` I.1 transfers verbatim, although
+that lead states I.1 on the different depth alphabet `{2,3}`; (16.1) is the
+tier-0 scope extension to `{1,2}`.  In
+\(z=x+1\) coordinates an odd letter sends \(z\) to \(3z/2\), and the
+following even letter sends it to \((z+1)/2\).  Thus
+
+\[
+ 2^{N_J}z_J=3^{D_J}z_0+
+ \sum_{j<J}3^{D_J-D_{j+1}}2^{p_j}.
+\]
+
+Now \(v_2(2^{N_J}z_J)=N_J+d_J\to\infty\); no lower bound
+\(d_j\ge2\) was used.  Taking the 2-adic limit gives (16.1).
+
+Set
+
+\[
+ q_j:=2^{p_j}3^{-D_{j+1}}
+      =2^j(2/3)^{D_{j+1}}\quad\hbox{as a positive real number}.       \tag{16.2}
+\]
+
+The contribution of block \(j\) to \(\Sigma\) is
+
+\[
+ 2^{N_j}3^{-D_j}\bigl(1-(2/3)^{d_j}\bigr)
+ =q_j\bigl((3/2)^{d_j}-1\bigr),                     \tag{16.3}
+\]
+
+and for \(J\ge1\) the exact telescope is
+
+\[
+ \boxed{\Sigma_{N_J}=1+\sum_{j<J-1}q_j-q_{J-1}}.    \tag{16.4}
+\]
+
+#### (T16-WELD) The number \(p_*\) is exactly the convergence threshold
+
+Since \(\log_2 3=1+\lambda\),
+
+\[
+ p_*={1-\lambda\over\lambda}={1\over\lambda}-1,
+ \qquad\boxed{\lambda(1+p_*)=1}.                    \tag{16.5}
+\]
+
+If \(K_j=\#\{i<j:d_i=2\}\), then \(D_j=j+K_j\).  Hence:
+
+1. If \(\liminf K_j/j>p_*\), there is \(\eta>0\) such that
+   \(q_j\le 2^{-1-\eta(j+1)}\) eventually.  Thus
+   \(\sum q_j<\infty\) and
+
+   \[
+      \Sigma_\infty:=\sum_{\omega_k=1}2^k3^{-O_{k+1}}
+      =1+\sum_{j\ge0}q_j<\infty.                    \tag{16.6}
+   \]
+
+2. If \(\limsup K_j/j<p_*\), there is \(\eta>0\) such that
+   \(q_j\ge2^{-1+\eta(j+1)}\) eventually.  By (16.3), every block
+   contributes at least \(q_j/2\), so
+   \(\Sigma_{N_j}\to\infty\).
+
+The bound in (16.6) is pointwise, not uniform over the class.  Prefixing
+\(M\) depth-1 blocks and then taking only depth 2 leaves limiting density
+one, while its largest initial \(q_j\), and hence \(\Sigma_\infty\), grows
+without bound as \(M\to\infty\).
+
+#### Critical-shell witnesses
+
+Both behaviours occur when \(K_j/j\to p_*\).  The following are explicit
+valid depth words.
+
+*Divergent witness.*  Put \(K_j=\lfloor p_*j\rfloor\) and
+\(d_j=1+K_{j+1}-K_j\).  Then
+\(-1<K_j-p_*j\le0\), and (16.2), (16.5) give
+
+\[
+ q_{j-1}=2^{-1-\lambda(K_j-p_*j)}\ge {1\over2}.
+\]
+
+Thus \(\Sigma\) diverges.
+
+*Convergent witness.*  For \(j\ge128\), put
+
+\[
+ K_j=\left\lceil p_*j+{2\log_2j-1\over\lambda}\right\rceil.          \tag{16.7}
+\]
+
+At \(j=128\) this is at most \(128\).  Before that index choose any
+zero-one increment path from \(K_0=0\) to this value.  For \(j\ge128\),
+the real expression inside the ceiling is strictly increasing with
+increment less than one, so its successive ceiling differences are in
+\(\{0,1\}\); hence it defines a depth word.  It has
+\(K_j/j\to p_*\), while
+
+\[
+ q_{j-1}=2^{-1-\lambda(K_j-p_*j)}\le j^{-2}.
+\]
+
+Therefore \(\sum q_j\), and hence \(\Sigma_\infty\), converges.  Formula
+(16.7) is implemented without floating point in the probe: \(K_j\) is the
+least integer \(k\) satisfying
+
+\[
+ 2^{2j+k-1}j^2\le3^{j+k}.                            \tag{16.8}
+\]
+
+For completeness, the two numerical-looking assertions above have exact
+integer witnesses.  From \((3/2)^7=2187/128>16\) one has
+\(\lambda>4/7\), hence \(p_*<3/4\); this makes the expression in (16.7)
+less than \(96+91/4<128\) at \(j=128\).  Also
+\((1+1/j)^j<3<4\) gives \(\log_2(1+1/j)<2/j\), so its increment is less
+than \(3/4+(7/2)(2/128)<1\).  The latter bound only improves with \(j\).
+Thus no floating-point comparison is hidden in the construction.
+
+The critical shell is therefore not one regime.  It is exactly the
+zero-exponential-margin boundary at which subexponential discrepancy decides
+whether this coordinate is informative.
+
+### 2. A1 at depth one, and the \(\Phi\)/support equivalence
+
+#### (T16-A1) The valuation collision is harmless
+
+The `confinement_digit_ledger` proof excluded the top residues using
+\(v_2(\nu+3)=1\), which indeed collides when \(d_0=1\).  A more primitive
+argument removes the issue entirely.
+
+Let \(y_t=(3^{O_t}R_t+C_t)/2^t\) be the canonical cylinder endpoint.
+If \(0\le y_t<3^{O_t}\), the seed-bit recursion gives:
+
+- at an even letter, \(y_{t+1}=(y_t+3^{O_t}b_t)/2<3^{O_t}\);
+- at an odd letter,
+  \(y_{t+1}=(3y_t+1+3^{O_t+1}b_t)/2<3^{O_t+1}\) (strictness is delivered by integrality:
+  the numerator is even and at most \(2\cdot3^{O_t+1}-2\), so
+  \(y_{t+1}\le3^{O_{t+1}}-1\)).
+
+The inequalities hold for both \(b_t\in\{0,1\}\).  At the initial odd letter,
+integrality forces \(b_0=1\), so \(y_1=2>0\), and positivity is then
+preserved.  Induction therefore proves, for every nonempty gap-one block
+prefix and every \(j\ge1\),
+
+\[
+ \boxed{1\le y_{N_j}<3^{D_j}}.                       \tag{16.9}
+\]
+
+Since \(C_{N_j}/3^{D_j}=\Sigma_{N_j}\),
+
+\[
+ {y_{N_j}\over3^{D_j}}={R_{N_j}+\Sigma_{N_j}\over2^{N_j}},
+ \qquad
+ \boxed{\Phi_j=R_{N_j}+\Sigma_{N_j}<2^{N_j}}.        \tag{16.10}
+\]
+
+Thus A1 transfers with no eventual qualifier and no additive loss; it is in
+fact grammar-agnostic.  This is where the apparent \(\nu+3\) collision is
+discharged.
+
+The residues \(R_{N_j}\) are nondecreasing, while every new block adds a
+strictly positive term to \(\Sigma\).  Hence \(\Phi_j\) is strictly
+increasing.
+
+#### (T16-B1) Strictly supercritical equivalences
+
+On \(\liminf K_j/j>p_*\), where \(\Sigma_\infty<\infty\),
+
+\[
+\boxed{
+ \Phi_j\hbox{ bounded}
+ \Longleftrightarrow \nu(W)\hbox{ has finite binary support}
+ \Longleftrightarrow W\hbox{ has a positive-integer realizer}.}      \tag{16.11}
+\]
+
+Indeed, bounded \(\Phi\) bounds the nondecreasing integer residues
+\(R_{N_j}\), so they are eventually constant and their 2-adic limit \(\nu\)
+is a nonnegative integer.  The word begins odd, so that integer is positive
+and cylinder uniqueness makes it the realizer.  Conversely, if \(n\) realizes
+the word, \(R_{N_j}\le n\), whence the sharper pointwise bound
+
+\[
+ \boxed{\Phi_j\le n+\Sigma_\infty(W)}                \tag{16.12}
+\]
+
+(and therefore the posed weaker \(n+1+\Sigma_\infty\) bound).  No class-wide
+constant is asserted.
+
+Consequently, on this class,
+
+\[
+ \nu\hbox{ has infinite support}
+ \Longleftrightarrow \Phi_j\to\infty
+ \Longleftrightarrow R_{N_j}\to\infty.              \tag{16.13}
+\]
+
+On the strictly subcritical side, \(\Sigma_{N_j}\to\infty\) and therefore
+\(\Phi_j\to\infty\) for every word, independently of support.  The constant
+depth-1 word, realized by \(\nu=1\), is the red fixture: finite support and
+\(\Phi\to\infty\).  Thus the coordinate is genuinely information-free there.
+At the critical shell it is informative on the convergent witness and blind
+on the divergent witness; there is no uniform critical-shell implication.
+
+### 3. The kill re-coordinatized and the pointwise 2-adic site
+
+Let \(\mathcal G_>\) be the class of gap-one words with
+\(\liminf K_j/j>p_*\).  If a positive integer realizes such a word, then in
+\(z=x+1\) coordinates
+
+\[
+ z_{N_j}\ge(n+1){3^{D_j}\over2^{N_j}}\longrightarrow\infty;
+\]
+
+the factor omitted on the left is a product of terms \(>1\).  Indeed, if
+\(L=\log_2 3\), then
+
+\[
+ \log_2{3^{D_j}\over2^{N_j}}
+ =(L-2)j+(L-1)K_j,
+\]
+
+and the right side grows linearly because
+\(K_j/j>p_*+\eta\) eventually and
+\((L-2)+(L-1)p_*=0\).  Bounded depths then put the resulting divergent
+orbit in L528's restricted residual class: the suffix-maximum argument of
+I.5 transfers with
+\(3\,\mathrm{depth}(k)-2k\le6-2k\), so every tail has a maximizing index
+and bounded-depth pd times are cofinal.
+Conversely every restricted enemy is exactly such a realizer.  Therefore
+
+\[
+\begin{aligned}
+ &\text{L528-kill restricted to }\mathcal G_>\\
+ &\quad\Longleftrightarrow
+   \forall W\in\mathcal G_>,\ \#\operatorname{supp}_2\nu(W)=\infty\\
+ &\quad\Longleftrightarrow
+   \forall W\in\mathcal G_>,\ \Phi_j(W)\to\infty\\
+ &\quad\Longleftrightarrow
+   \forall W\in\mathcal G_>,\ R_{N_j}(W)\to\infty.                 \tag{16.14}
+\end{aligned}
+\]
+
+This is consistent with (T8), but it is the *two-disjunct* target, not the
+literal GAP-B gap-window disjunct alone.  (T8) says
+
+\[
+ \operatorname{supp}\nu\text{ infinite}
+ \Longleftrightarrow
+ \bigl[\operatorname{supp}\nu\text{ meets gap positions i.o.}\bigr]
+ \ \lor\
+ \bigl[\operatorname{supp}\nu\text{ meets odd-run positions i.o.}\bigr].
+                                                                    \tag{16.15}
+\]
+
+The first is `b_N even i.o.` by (T6); the second is the moved-corner
+\(t_j\ne0\) disjunct.  Proving (16.14) kills the class, but proving GAP B
+literally requires the first disjunct.
+
+#### (T16-C4) Transfer of the annihilation criterion
+
+For (16.1), let \(u_{j,r}\) be bit \(r\) of
+\(3^{-D_{j+1}}\in\mathbb Z_2\), and define
+
+\[
+ a_t=\mathbf1_{t=0}+\sum_{j:p_j\le t}u_{j,t-p_j},\quad
+ b_t\equiv a_t+\kappa_t\pmod2,\quad
+ \kappa_{t+1}={a_t+\kappa_t+b_t\over2},\quad\kappa_0=0.             \tag{16.16}
+\]
+
+The invariant
+
+\[
+ \sum_{s<t}(a_s+b_s)2^s=2^t\kappa_t                               \tag{16.17}
+\]
+
+uses only local finiteness of the columns.  Deposit spacing \(2\) or \(3\)
+is more than enough; no depth-\(\ge2\) premise occurs.  Modulo \(2^t\), it
+gives
+\(\sum_{s<t}b_s2^s\equiv-1-\sum_j2^{p_j}3^{-D_{j+1}}\), so \(b_t\) is bit
+\(t\) of \(\nu(W)\), and finite support is equivalent to eventual
+
+\[
+ a_t+\kappa_t\equiv0\pmod2,
+ \qquad\kappa_{t+1}=(a_t+\kappa_t)/2.                               \tag{16.18}
+\]
+
+Equivalently, using the canonical endpoint recursion,
+
+\[
+ y_t\equiv\omega_t\pmod2,\qquad
+ y_{t+1}=(3^{\omega_t}y_t+\omega_t)/2                              \tag{16.19}
+\]
+
+eventually.  Combining (16.13), (16.16)--(16.19),
+
+\[
+ R_{N_j}\to\infty
+ \Longleftrightarrow \text{(16.18) fails cofinally}
+ \Longleftrightarrow y_t\not\equiv\omega_t\pmod2\text{ i.o.}       \tag{16.20}
+\]
+
+This is the promised pointwise 2-adic site.  The proposition which would
+close the interior-class kill is now displayed without euphemism:
+
+> **Forecast-site nonstabilization (OPEN).**  For every
+> \(W\in\mathcal G_>\), the recursively determined canonical forecast
+> satisfies \(y_t\not\equiv\omega_t\pmod2\) for infinitely many \(t\).
+
+Restricting those disagreements to the gap sites
+\(t=N_j+d_j\) is exactly literal GAP B.  Allowing both tape types is the
+weaker two-disjunct L528 kill in (16.14).  No nonstabilization theorem is
+claimed here.
+
+#### The door margin account in \((R,\Sigma,\Phi)\) coordinates
+
+Let \(\mathcal S_j=C_j/3^{D_j}\) be the *band* carry, let \(m_0\) be a
+purported positive mantissa realizer, and put
+\(n=2^{d_0}m_0-1\).  The (T6) carry and clock welds give
+
+\[
+ \Sigma_{N_j}=1+2^{d_0}\mathcal S_j-{2^{N_j}\over3^{D_j}},
+ \qquad d_0+H_j=N_j+d_j.                                           \tag{16.21}
+\]
+
+Write \(n=R_{N_j}+k_j2^{N_j}\).  Then the door's certificate is exactly
+
+\[
+\boxed{
+ m_0+\mathcal S_j\ge2^{H_j}
+ \Longleftrightarrow
+ \Phi_j+2^{N_j}\bigl(k_j+3^{-D_j}\bigr)
+       \ge2^{N_j+d_j}.}                                             \tag{16.22}
+\]
+
+For a fixed positive realizer, \(k_j=0\) eventually.  At a gap-site
+forecast disagreement, (T6), at the rung of its tier-0 DICT/N1 and
+endpoint-transport inputs, says the corresponding band representative is even, so
+(E-prime) supplies (16.22).  But (16.10) makes its left side
+strictly less than \(2^{N_j}+2^{N_j}/3^{D_j}<2^{N_j+1}\), while its right
+side is at least \(2^{N_j+1}\).  Thus infinitely many gap-site
+disagreements refute realization in one line.  This is the same banked
+sufficiency certificate, now welded to the forecast site rather than a new
+proof of nonstabilization.
+
+The `+1` enters (16.1) as each deposit \(2^{p_j}\), and enters the kill
+certificate again through the positive band carry in (16.21).  Delete it and
+the block map is no longer integral at the prescribed valuation.  On the
+\(3x-1\) twin the deposits reverse sign; the constant depth-2 profile is
+positively inhabited by the twin cycle and the plus-lane contradiction does
+not transport.  L34's constant-stride ghost has no integral shortcut carry,
+no \(\nu\), and exits before (16.1).  The argument is prefix-pointwise and
+uses no equidistribution, occupation count, or fixed-modulus dynamics; the
+adaptive aperiodic bulk is precisely the open nonstabilization proposition.
+
+### 4. Transferred depth-2 window kill
+
+Suppose a gap-one word contains depth-2 runs \((j_m,r_m)\) such that
+
+\[
+ 3r_m-D_{j_m}\lambda\longrightarrow+\infty.                         \tag{16.23}
+\]
+
+If \(n\) realized the word, its orbit would agree with \((110)^\infty\)
+for \(3r_m\) tape steps.  L260(T3), tier 2, gives
+
+\[
+ 2^{3r_m}\le x_{N_{j_m}}+5.
+\]
+
+Odd steps multiply \(z=x+1\) by \(3/2\), while even steps do not increase
+\(z\); hence
+
+\[
+ x_{N_j}+5\le3(n+1)(3/2)^{D_j}.
+\]
+
+These displays bound the left side of (16.23) by
+\(\log_2(3(n+1))\), a contradiction.  Therefore (16.23) implies infinite
+seed support and no positive realizer.
+
+This is a **subclass kill**, not movement at the bar.  It is
+mechanism-disjoint corroboration of (T10)'s 2-adic repetition pin on the same
+linear-repetition territory: this proof spends L260's Archimedean defect floor,
+whereas (T10) spends divisibility of a repeated affine block.  The residual
+enemy has the exact bounded-excess tape
+
+\[
+ \sup\{3r-D_j\lambda:(j,r)\text{ is a depth-2 run}\}<\infty;         \tag{16.24}
+\]
+
+this does **not** say its raw run lengths are bounded.  Bounded-repetition
+aperiodic words remain wholly open.
+
+### Evidence and novelty scope
+
+`deposit_ledger_probe.py` checks (16.1), (16.4), (16.9)--(16.10), the four
+density fixtures, (16.16)--(16.17), (16.21)--(16.22), the T6 disjunct
+dictionary, and finite (110)-window certificates by exact integer/Fraction
+arithmetic.  `t16_run_mutations.py` requires all mutation teeth to fail;
+`independent_check.py` supplies the shared-nothing path, and
+`v_ledger_check.py` checks the orbit-side reduced ledger used in the
+obstruction diagnosis.  The
+finite-prefix “realizer” rows are explicitly finite-prefix checks: a
+nonvacuous supercritical *infinite* positive realizer would itself be an L528
+counterexample and is not silently assumed by the evidence.
+
+The 2-adic parity conjugacy is classical (Bernstein; Bernstein--Lagarias), and
+no novelty is claimed for it.  The published density floor remains
+Monks--Yazinski's \(p_*\) result.  The bespoke contribution offered for audit
+is the exact threshold weld, the depth-1 A1 repair, the margin/forecast site
+map, and the transferred window coordinate.  No primary-source novelty audit
+of those bespoke formulations has yet been performed.
+
+**Outcome of this section:** ground gained and the pointwise site named.  GAP B
+remains open: (16.20)'s nonstabilization proposition is exactly the unresolved
+adaptive aperiodic obligation.
+
+## Terminal handoff — GAP B remains open
+
+**Outcome: partial result at candidate-proof rung; the lane is retired under
+the campaign stop order, not because GAP B closed or became theorem-walled.**
+The sharpest surviving statement is the forecast-site nonstabilization
+proposition in (T16-C4).  On the strictly supercritical gap-one class, allowing
+disagreements at both tape types is equivalent to the restricted L528 kill;
+restricting them to gap sites is literal GAP B.
+
+### Verdict against the fixed bar
+
+1. **Full quantifier strength — OPEN.**  Neither
+   `y_t != omega_t (mod 2)` infinitely often nor its gap-site restriction is
+   proved on the adaptive aperiodic class.  The exact missing proposition is
+
+   ```text
+   for every W with liminf K_j/j > p*,
+   y_t != omega_t (mod 2) for infinitely many t.
+   ```
+
+   The depth-two-window theorem (16.23) is only a subclass kill.
+2. **Fence legality — discharged at instrument scope, not bar-passing.**  The
+   filed identities are prefix-pointwise.  They use no equidistribution,
+   aggregate path count, one-hop occupation reading, or fixed-modulus closed
+   dynamics.  Adaptive steering is exactly the open forecast proposition.
+3. **`+1`, ghost, and twin — discharged at instrument scope.**  The `+1`
+   becomes each deposit `2^p_j` and the positive margin carry.  L34 has no
+   integral shortcut carry or 2-adic seed and exits before the ledger.  The
+   twin reverses the deposits and positively realizes the depth-two profile,
+   so the plus contradiction does not transport.
+4. **Aperiodic wall and creature — priced, not killed.**  The
+   completion-bridge wall and carry-annihilation wall below contain the
+   adaptive bulk.
+   The identity `log_2(3/2)(1+p*)=1` has zero slack, and explicit legal words
+   at density exactly `p*` exhibit both convergence and divergence of the real
+   tape carry.  Thus no threshold weakening or word-statistical pinch is used.
+5. **Runnable exact evidence — discharged for the filed product.**  The
+   primary driver has five mutation teeth; a shared-nothing exhaustive-cylinder
+   path checks the ledger, `Sigma`, `Phi`, raw carry, and forecast identities;
+   the pool8 counterexample is independently recomputed.  These are finite
+   checks only.
+
+### Exact roadblocks
+
+* **Completion-bridge wall.**  Under eventual forecast agreement the formal
+  deposit series converges both really and 2-adically, but the two limits live
+  in different completions.  Identifying them is invalid and is precisely the
+  route’s filed (T15) obstruction.
+* **Carry-annihilation wall.**  A new deposit meets every earlier inverse-unit
+  column and the unbounded carry.  Even deposits spaced by two or three columns
+  can be annihilated; C.4 is a criterion, not a nonvanishing theorem.
+* **Capital wall.**  Pool8 refutes “exact successor capital”: the funded rail
+  is exact, while the other rail depends on deeper digits.  The capital-2 cell
+  remains the local unresolved cell, and no local-capital law closes the
+  class-level event.
+
+### Reopening coordinates, ranked
+
+1. **Forecast site.**  Construct a sign-sensitive invariant on the growing
+   raw carry that forces cofinal failure of C.4; a proof for both tape types
+   gives the restricted kill, and a gap-site proof gives literal GAP B.
+2. **Beta-stream fixtures.**  Any proposed carry invariant must survive the
+   finite-support `nu=1` depth-one ray and the infinite-support `nu=-5`
+   depth-two ray, and must distinguish plus from the realized twin.
+3. **Threshold-coded audit instrument.**  Before consuming an Archimedean
+   property, test it against the route’s (T15-BAR)/(T15-REACH) prescribed-bit
+   constructions; those fixtures realize every supercritical density and
+   pre-kill completion-blind arguments.
+4. **Primary-source novelty audit.**  The bespoke threshold/deposit packaging,
+   depth-one A1 repair, and forecast-margin map remain subject to a dedicated
+   literature audit; this affects novelty, not the internal derivations.
+
+### Artifact map
+
+* (T16) statement and proofs: this route page, section `(T16)`.
+* Primary exact drivers: `evidence/util/deposit_ledger_probe.py`,
+  `evidence/util/t16_run_mutations.py`, and
+  `evidence/util/pool8_counterexample_check.py`.
+* Shared-nothing checks and audit record:
+  `evidence/verify/t16_salvage/`.
+* Earlier route coordinates and barriers: `(T6)`, `(T8)`, `(T14)`, `(T15)` on
+  this page; banked T6 custody standing is that of its weakest tier-0 inputs.
+
+No door edit is made from this route.  The parent’s door pen should retain GAP
+B as open, record the successor-capital correction, and treat (T16) as ground
+gained with no movement at bar clause 1.
+
+## Residual theorem at retirement
 
 Prove, pointwise on the adaptive aperiodic all-odd class, an infinite
 fixed-word coherence inequality forcing
@@ -2271,7 +2844,7 @@ and bounded-horizon caps. The cone cap prices ride length, not reload
 frequency. Any future proof must be a full-quantifier infinite-word coherence
 theorem.
 
-## What would sharpen this
+## Reopening coordinates
 
 1. A pointwise mechanism forcing `t_j != 0` infinitely often on
    high-density all-odd continuations from EVERY onset — the (1′)-sharp /

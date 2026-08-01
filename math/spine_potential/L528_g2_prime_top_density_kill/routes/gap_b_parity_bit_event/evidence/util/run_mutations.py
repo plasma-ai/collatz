@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run every 126.1 mutation tooth and require an exact named failure."""
+"""Run every corner-reduction mutation tooth and require an exact named failure."""
 
 from __future__ import annotations
 
@@ -69,11 +69,11 @@ def main() -> int:
             print(f"{'PASS' if ok else 'FAIL'} {driver}::{mutation}")
             if not ok:
                 (args.output_dir / "battery.json").write_text(
-                    json.dumps({"stamp": "126.1", "result": "FAIL", "rows": rows}, indent=2, sort_keys=True) + "\n"
+                    json.dumps({"result": "FAIL", "rows": rows}, indent=2, sort_keys=True) + "\n"
                 )
                 return 1
     (args.output_dir / "battery.json").write_text(
-        json.dumps({"stamp": "126.1", "result": "PASS", "teeth_fired": len(rows), "rows": rows}, indent=2, sort_keys=True) + "\n"
+        json.dumps({"result": "PASS", "teeth_fired": len(rows), "rows": rows}, indent=2, sort_keys=True) + "\n"
     )
     print(f"MUTATION BATTERY PASS: {len(rows)}/{len(rows)} teeth fired")
     return 0

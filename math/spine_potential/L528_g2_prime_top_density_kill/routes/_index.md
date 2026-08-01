@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T05:38:48Z
+updated: 2026-08-01T08:33:38Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -153,23 +153,19 @@ rate log2 Z_j > N_j - 2.  The adaptive aperiodic exact bulk remains
 the gap, now posed as (1'): a word-uniform lower bound on the
 augmented cylinder minimum.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B: the fuel ledger and capital decision boundary, the seed-window
-transfer, and the corner reduction bank. (T6) reads the capital-2 cell
-off the 2-adic seed; (T8) prices the target; (T9) measures all-odd
-survival, the deficit lemma makes (1') combinatorial; (T10) prices
-repeated block factors; (T11) the integer branch, shift rate, and
-exact wall; (T12) MAC-r, the excess law, the burst subclass kill;
-(T13) the two-lane record; (T14) the all-odd tree's exact local law
-(sixteen live cells, three dead cells), the frozen-seed digit pin
-filed dead at its exact wall (the surviving obligation welded to
-L260's aperiodic bulk; the (CC) reopening is Lagarias's Periodicity
-Conjecture restricted), and the creature geometry of p* (the
-threshold is exactly creature-safe, with no slack to trade); (T15)
-the López–Stoll equality audit (proof refuted with witnesses inside
-the enemy class; the archimedean coordinate is information-free on
-the residual class at every supercritical density; any proof of (CC)
-must consume 2-adic integrality essentially).
-GAP B stays open: bar clause 1 unmet.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B: the fuel/capital ledger, seed-window transfer, corner reduction,
+and terminal 2-adic forecast coordinate. (T6) reads the parity bit as a
+gap-window seed digit; (T8) splits the minimal infinite-support target;
+(T9)–(T13) price the deficit, repetition, integer, MAC, and two-lane
+coordinates; (T14) gives the exact local law, frozen-pin wall,
+eventually-periodic weld, and creature geometry; (T15) refutes the
+López–Stoll completion bridge and proves the Archimedean coordinate
+information-free at every supercritical density; (T16) welds p* to the
+deposit threshold, repairs A1 at depth one, identifies Phi/support and
+the raw-carry forecast site, maps the margin certificate, and kills the
+unbounded depth-two-window-excess subclass. GAP B remains open at the
+forecast-site nonstabilization proposition; the lane is terminal under
+the campaign stop order, not a mathematical wall or landing.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning
