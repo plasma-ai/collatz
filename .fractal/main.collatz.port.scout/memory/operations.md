@@ -51,6 +51,18 @@ launch plain, then hold the seat with the poll cycles as before; the
 completion arrives as a task notification). Width-4 planning number
 stands ~$73±4.
 
+Point 6 — width 6 (DEVIATION: plan priced 5), synchronous parallel Agent
+calls, literature+theory briefs with 10-min compute fence, ~25 min wall:
+fan-out ~$62 (~$10.3/agent, 182k–242k subagent tokens each), all six
+reports delivered on-angle and deep. Per-agent price ~$9–10.5 confirmed
+for the sync mechanic at this brief genre. THE DEVIATION LESSON: an angle
+consolidated away at PLAN re-emerged at compose (the plan listed five
+angles; compose dispatched six) — SURVEY must count its briefs against
+the plan's priced width immediately before launch; the extra agent cost
+~$10 and pushed the iteration toward its cap, squeezing the REVIEW tail
+the pricing law protects. Deviation booked in the weave's angle manifest
+and the COMMIT outbox; report 06 remains real ungraded input.
+
 ## Workflow runtime auto-retry (observed once; expect it)
 
 A fan-out agent that dies mid-run (transcript stops growing) is relaunched
