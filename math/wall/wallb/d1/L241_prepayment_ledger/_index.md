@@ -203,6 +203,18 @@ consumed the bridge). The unresolved faces are doors: the
 checkpoint-depth tower (the e2_8(iii) named gap) and the density band
 above delta*_B.
 
+**Downstream consumption exposure (pool9 pooled verification, lot c).**
+The
+[[spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/_index|pd_predecessor_closure]]
+lead on L528's ladder declares W2i -- this row's per-step recurrence
+`D3(x) = max(P(x), D3(Tx) - 2)` -- consumed in its closure chain. This
+row stands at tier 0 (author-recorded), so that declared consumption
+fails the evidence contract's dependency gate at the consumer; the
+audit filed the redundancy reading beside the failure: W2i re-derives
+in one line by splitting D3's defining maximum at `k = 0`, so a
+self-contained consumer can delete the citation. Nothing moves at this
+row; its own verification debt is unchanged.
+
 ## Roadmap
 
 - [x] Proved as stated: the checkpoint collapse identity, OL0-OL4

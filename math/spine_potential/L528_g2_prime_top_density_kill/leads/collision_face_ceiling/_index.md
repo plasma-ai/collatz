@@ -12,14 +12,21 @@ desc: |
   B2 at A = 3. The firing functional E(d) names the face's exact reach
   {E = infinity}; for the (1/2,1/2)-Bernoulli reference measure
   E(d) < infinity a.e., so the face prices out and cannot close P5 at
-  any sharpening of its constants. The Thue-Morse optimum: excess
+  any sharpening of its constants. On the pair-balanced stratum the
+  recurrence threshold is exact (7/(2c), c = (5 log2 3 - 7)/2) and an
+  explicit aperiodic pair-balanced germ d* has E(d*) finite with both
+  ends exact in log2 3 — a proved silence witness replacing the mu-null
+  language. The weld identity RC1 collapses the whole block-power
+  repetition board (A, E, Z, Z', V) into the face — each fires only
+  where E = infinity — and the collapse is strict (the paperfolding
+  germ). The Thue-Morse optimum: excess
   exactly ((35 - 15 log2 3)/2) R on the one-sided 2R-window at 3R.
   All tier 0 (author-recorded); prior-art reading owed.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T06:06:58Z
-updated: 2026-08-01T06:06:58Z
+updated: 2026-08-01T09:37:19Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling
@@ -31,10 +38,11 @@ identity, the firing functional E_T, the Thue-Morse optimum and
 complexity counts, an independent re-derivation of Proposition F's
 ingredients, the conversion lemma, and literal two-sided repeat
 checks; main.py is the exit-determining green gate. It runs all seven
-drivers with pinned arguments, sends every report to a fresh temporary
-directory outside evidence/ (nothing writes into evidence/ at run
-time), and exits 0 iff every driver exits 0 and prints its verdict
-lines.
+gate drivers with pinned arguments, sends every report to a fresh
+temporary directory outside evidence/ (nothing writes into evidence/
+at run time), and exits 0 iff every driver exits 0 and prints its
+verdict lines. explicit_witness.py (Theorem PB4's finite legs) is a
+standalone eighth driver beside the gate.
 
 ***
 
@@ -43,7 +51,11 @@ two-sided collapse identity, and the Thue–Morse optimum are **proved
 (elementary)** — short derivations from the two consumed inputs, which keep
 their own ledger standing; Theorem R with Corollaries RT/LC, Theorem CF,
 Theorem CG, Corollary CG′, Lemma C and Proposition C2 are **candidate proofs
-awaiting adversarial audit**; the `E_T` measurements are **computational
+awaiting adversarial audit**; PB1–PB3 and the weld identity RC1 are **proved
+(elementary)**; Theorem PB4 is a **candidate proof** (its finite head is
+machine-certified computation); Corollaries RC2–RC4 are consequences of
+tier-0 candidate inputs (`Z ⊊ Z′ ⊊ V`, THEOREM W(b), CG′) and are never
+stronger than their weakest input; the `E_T` measurements are **computational
 evidence** at their stated ranges; the board reading is **prose judgment**,
 labelled where it appears. No tier is asserted; nothing here has been through
 an independent pass.
@@ -322,6 +334,147 @@ never silent; **where the cap binds (the periodic and Sturmian rows saturate
 which only strengthens the firing reading. The silence rows keep the cap
 slack throughout (`max lpf` 20→28 against cap 96).
 
+## 4b. The pair-balanced stratum: exact threshold and an explicit silent germ
+
+**Standing: tier 0, candidate.** All constants certified by exact integer
+power comparisons; no float enters a verdict.
+
+Write `μ(ξ)` for the pair-balancing map `ε_{2n} = ξ_n`, `ε_{2n+1} = 1 − ξ_n`
+(the class
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]'s
+THEOREM U governs), and `c := (5log₂3 − 7)/2 > 0` (certificate `3^5 > 2^7`).
+
+> **Proposition PB1.** For every `ξ` and every collision `(s,t,M)` of
+> `d = 2 + μ(ξ)`,
+> `N_{t+M} − D_t·log₂3 = (7/2)M − c·t + θ` with `|θ| ≤ (1+log₂3)/2 < 1.2925`.
+
+*Proof.* Each source letter contributes the depth pair `(2+x, 3−x)` of sum `5`,
+so `D_t = 5t/2 + δ_D` and `N_t = D_t + t = 7t/2 + δ_N` with `|δ_D|,|δ_N| ≤ 1/2`.
+Substitute. ∎
+
+> **Corollary PB2 (critical ratio).** On the pair-balanced stratum,
+> `E(d) < ∞` iff `lpf_d(t) ≤ (2c/7)t + O(1)`; the exact threshold is
+> `7/(2c) = 7/(5log₂3 − 7) = 7.5691017…` (certified enclosure
+> `(7.5690814, 7.5691223)` from `⌊10⁶·log₂3⌋ = 1584962`).
+
+This is a **recurrence** slope, distinct from the complexity slope `κ_*` of
+section 3: it prices the pair-balanced stratum directly.
+
+> **Proposition PB3 (source-side sufficient condition).** If for some
+> `γ ≤ 2c/7` and `C₀ ≥ 0` the runs
+> `R^σ_k(i₀) := max{L : ξ_i = σ ⊕ ξ_{i+k} on [i₀,i₀+L)}` satisfy
+> `R^σ_k(i₀) ≤ γ(i₀+k) + C₀` for all `σ ∈ {0,1}`, `k ≥ 1`, `i₀ ≥ 0`, then
+> `E(2 + μ(ξ)) ≤ 7C₀ + 7/2 + c + (1+log₂3)/2 = 7C₀ + 3·log₂3 + 1/2
+> < 7C₀ + 5.2549`.
+
+*Proof.* A collision `(s,t,M)` with `h = t−s` forces, at the `≥ ⌊M/2⌋` globally
+even positions of the left factor, the affine equations `ξ_i = σ ⊕ ξ_{i+k}` on
+consecutive `i` starting at `i₀ = ⌈s/2⌉`, with `k = ⌊h/2⌋`, `σ = h mod 2`. So
+`M ≤ 2R^σ_k(i₀) + 1`. `h = 1` forces `ξ_i = 1 − ξ_i`, hence `M ≤ 1`. Otherwise
+`k ≥ 1` and `t ≥ 2(i₀+k) − 1`; substitute into PB1 and use `7γ ≤ 2c`. ∎
+
+> **Theorem PB4 (an explicit aperiodic pair-balanced germ off the face).**
+> Let `ξ* := ∏_{n≥1} 1^n 0` and `d* := 2 + μ(ξ*)`. Then `d*` is aperiodic,
+> pair-balanced, and
+> ```text
+> 1050 − 600·log₂3  ≤  E(d*)  ≤  7·(35367/2500) + 3·log₂3 + 1/2,
+>       99.02249…  ≤  E(d*)  ≤  104.28249… ,
+> ```
+> both ends exact expressions in `log₂3`. Hence the face is silent on `d*`
+> for every seed with `n + 1 ≥ e^{−2}·2^{104.2825} ≈ 3.3 × 10^{30}`.
+
+*Proof.* Blocks start at `a_n = (n−1)(n+2)/2`, zeros sit at `o_n = a_n + n`, and
+the zero-gap sequence `o_{n+1} − o_n = n+2` is **strictly increasing**, so each
+gap value occurs exactly once.
+
+(a) An agreement run (`σ = 0`, `k ≥ 1`) meets at most one zero: two consecutive
+zeros `o < o′` in the left window would force `o+k, o′+k` to be consecutive
+zeros with the same gap, hence `k = 0`. An interval starting in block `n` with
+at most one zero has length `≤ o_{n+1} − a_n = 2n+2`.
+
+(b) An anti-agreement run has exactly one `0` among each pair
+`(ξ*_i, ξ*_{i+k})`, so its length equals the total zero count of its two
+windows; from position `5` on, gaps are `≥ 4`, giving `L ≤ 2(L/4 + 1)`, i.e.
+`L ≤ 4`.
+
+(c) With the certified `γ = 13211/10⁵ < 2c/7` (certificate
+`2^{7·13211+7·10⁵} < 3^{5·10⁵}`), the quadratic `γa_n − (2n+4)` has larger root
+`31.29…`, so it is `≥ 0` for all `n ≥ 32`; hence the hypothesis of PB3 holds
+with this `γ` for every `i₀ ≥ a_32 = 527`, and for `i₀ < 527` whenever
+`k ≥ 500` (there `L ≤ 64 < γ·500`).
+
+(d) The remaining head `i₀ < 527, k < 500` is a finite exact computation; the
+driver (`evidence/explicit_witness.py`) sweeps `i₀,k ≤ 700`, both signs,
+981,400 cases, and returns
+`C₀ = max(L − γ(i₀+k)) = 35367/2500 = 14.1468` at `(σ,k,i₀,L) = (0,16,104,30)`.
+PB3 then gives the stated upper bound. The lower bound is the exhibited
+collision `(s,t,M) = (208, 240, 60)` in `d*`: pair balance pins its clocks
+exactly at `N₃₀₀ = 1050`, `D₂₄₀ = 600`, so its score is exactly
+`1050 − 600·log₂3 = 99.02249…`. Aperiodicity: `ξ*` has unbounded `1`-runs. ∎
+
+**Why this belongs on this page.** The honesty fence above says the face's
+positive reach is `μ`-null and offers the `√2`-digit germ as an explicit
+silence witness — but that witness is carried as *computational evidence at a
+stated range* and is not pair-balanced. `d*` is a **proved** silence witness
+inside the pair-balanced class, i.e. inside the class the front's own carry
+instrument governs. It also makes constructive the a.s. existence statement
+recorded on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]'s
+wall-SEVEN placement.
+
+**Open on this section.** The `5.26` gap between the proved upper bound and
+the exhibited collision's exact score is slack in PB3's constants; whether the
+sup `E(d*)` is attained at `(208,240,60)` is evidence (the argmax freezes over
+a `3000`-position scan), not proof.
+
+## 4c. The repetition board collapses into the collision face
+
+**Standing: tier 0.** RC1 is proved (elementary); RC2–RC4 are consequences of
+tier-0 candidate inputs (`Z ⊊ Z′ ⊊ V`, THEOREM W(b), CG′) and are never
+stronger than their weakest input.
+
+> **Proposition RC1 (the weld identity).** Let `d` carry `σ^q` beginning at
+> block `j`, with period `b`, depth sum `D_σ` and parity length `L_σ = D_σ + b`.
+> Then `(s,t,M) = (j, j+b, (q−1)b)` is a collision of `d` and
+> ```text
+> N_{t+M} − D_t·log₂3 = q·L_σ − D_σ·log₂3 − ρ_j,
+> ```
+> which is exactly THEOREM V's excess at that occurrence.
+
+*Proof.* `d[j : j+qb] = σ^q` and `M = (q−1)b`, so the two windows are the same
+word shifted by one period; `E`'s definition imposes only `M ≥ 1, s < t`, so
+overlapping windows (`q > 2`) are admissible. Then
+`N_{t+M} = N_{j+qb} = N_j + qL_σ` and `D_t = D_j + D_σ`; subtract. ∎
+
+> **Corollary RC2 (collapse).**
+> `reach(A) ⊆ reach(E) ⊆ reach(Z) ⊆ reach(Z′) ⊆ reach(V) ⊆ reach(CF) = {E = ∞}`.
+
+*Proof.* The chain up to `V` is
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]'s
+own recorded `Z ⊊ Z′ ⊊ V` together with its derivation of `A`, `E` as
+specializations. `V`'s hypothesis is that RC1's quantity `→ +∞` along a
+sequence of occurrences, i.e. that the supremum defining `E` is `∞`. ∎
+
+> **Corollary RC3 (the collapse is strict).** `reach(V) ⊊ reach(CF)`, witnessed
+> by the paperfolding germ `ε_pf = μ(ξ^pf)` of
+> [[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
+> THEOREM W.
+
+*Proof.* `E(ε_pf) = +∞`: for every `B = 2^r` one has
+`ξ^pf[B:2B] = ξ^pf[3B:4B]`, hence `d[M:2M] = d[3M:4M]` with `M = 2B`, and by
+pair balance `N_{4M} = 14M`, `D_{3M} = 15M/2`, so the score is
+`M(14 − (15/2)log₂3) > 0` and grows linearly (`2^{28} > 3^{15}`). But THEOREM
+W(b) records that every block repetition of `ε_pf` has demand `qL_σ ≤ 372`, so
+RC1's quantity stays bounded above and `V` never fires: the witnessing
+collision is a **nonconsecutive** repeat across a gap of length `M`, not a
+block power. ∎
+
+> **Corollary RC4 (board-wide pricing).** The block-power repetition family —
+> `A`, `E`, `Z`, `Z′`, `V`, and every sharpening of their constants — has
+> positive reach inside `{E = ∞}`. By Theorem CG that set is `μ`-null, and by
+> Theorem PB4 it omits an explicitly named pair-balanced germ. Hence **no
+> instrument of the family, at any sharpening, can close P5.**
+
 ## 5. The Thue–Morse optimum
 
 > With `μ: 0 ↦ 01, 1 ↦ 10`, the level-`k` blocks of Thue–Morse are `μ^k(θ_j)`,
@@ -384,6 +537,13 @@ certified constants, the Thue–Morse subsumption counts);
 with past/future-context and sign mutations required to fail). Each prints
 its numbers; committed outputs carry zero evidentiary weight.
 
+Beside the gate, `evidence/explicit_witness.py` (standalone, ~10 seconds,
+report path defaulting outside `evidence/`) carries section 4b's Theorem PB4
+finite legs: the structure of `ξ*`, the agreement/anti-agreement lemmas, the
+certified-`γ` sweep returning `C₀ = 35367/2500` over 981,400 cases, the tail
+threshold `n = 32`, the PB3-constant certificate `3^{12} > 2^{19}`, and the
+exhibited collision's exact clocks `(N₃₀₀, D₂₄₀) = (1050, 600)`.
+
 ## Not claimed
 
 - **Not a kill.** Nothing here excludes a germ that was not already excluded;
@@ -403,3 +563,40 @@ its numbers; committed outputs carry zero evidentiary weight.
 - **The subsumption changes what LC is** (a coordinate change of a shelf
   bound), not whether it is correct.
 - **Nothing is minted** and no route is adopted or ranked.
+
+## OPEN ITEM — pooled verification (drain)
+
+**Two-steward sequenced pass (about $250–300 per steward).** Shape and
+estimate only; commissioning barred under the wind-down order
+2E4E09B6; the item is named intake for a relaunch. Everything here is
+tier-0/candidate. This pass reads the steady-drift lead's wall-steward
+verdicts (the OPEN ITEM docket on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual]])
+where the SEVENTH-wall identification is consumed; it does not wait on
+the carry page's separately filed three-package pass.
+
+**Steward one — the face and its calculus (5 lots).**
+(1) Proposition F (the ledger inequality
+`N_{t+M} ≤ log₂((n+1)e²) + D_t·log₂3`); (2) the two-sided
+repeat-excess theorem and its collapse into the face (§2 — the
+no-second-prime-channel identity); (3) Lemma C (the parity↔depth
+conversion, §3); (4) Proposition C2 (B2 at `A = 3` implies LC2);
+(5) the Thue–Morse optimum (§5) with the κ* floor.
+
+**Steward two — reach, ceiling, and the survivor packages (after
+steward one; 6 lots).** (1) Theorem R with Corollaries RT/LC;
+(2) Theorem CF (the reach formula, both directions); (3) Theorem CG
+and Corollary CG′ (the ceiling: the face closes P5 at no sharpening),
+audited jointly with the V/CG′ quantifier weld against
+[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]];
+(4) PB1–PB4, the pair-balanced stratum's exact threshold with its
+explicit silent germ (§4b); (5) RC1–RC4, the repetition-board
+collapse into the face (§4c, jointly with lot 3's V/CG′ weld reading
+since RC2–RC4 consume THEOREM W(b) and CG′); (6) the
+ghost/twin scoping of every ceiling clause (the face vanishes on the
+deposit-free class — each verdict states its own ghost behavior).
+
+The López–Stoll grave brick is NOT pooled here: its verification line
+lives with the owning route page
+([[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]),
+where the grave verdict and brick are filed.

@@ -440,6 +440,17 @@ O(1)` over all occurrences), whose ground is certified nonempty — with a
 2-automatic witness — on
 [[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]].
 
+**Weld (the collision face).** THEOREM V is a subinstrument of the
+equal-factor collision face. Its excess at an occurrence is literally the
+collision score at `(s,t,M) = (j, j+b, (q−1)b)` (RC1 on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]),
+so `V` fires only where `E(d) = ∞`. The `λ` on this page means `log₂(3/2)`;
+the printed `ρ_b = (5b/2)λ − b` and excess `b(11/2 − 5λ)` convert to
+`(5b/2)log₂3 − 7b/2` and `b(21/2 − 5log₂3)` under `log₂3 = 1 + λ`, and the
+inequality `≥ 5b/2` is `2^8 > 3^5`. There is no arithmetic conflict between
+this page and `collision_face_ceiling`'s Corollary CG′: CG′ says the face is
+silent on the nonempty `E < ∞` stratum, not that it is silent on Thue–Morse.
+
 **Evidence.** `evidence/bounded_demand_sharp.py` (this page: the sharp-supply
 demand profiles — Thue–Morse excess doubling at every `b = 2^m` — and the
 bounded-demand search whose finds are mid-density low-repetition codes at
