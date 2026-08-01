@@ -764,3 +764,57 @@ updated: 2026-07-29T15:16:23Z
   3.0MB + agent-abcfc37b47ac2e4f3 548KB) — computational-record yield
   only, per the salvage-yield row above. The prior-art docket debt
   (parent-BINDING, steady-drift §7 + mission survey 4) remains UNPAID.
+- SETTLED FIGURE (iteration-end registry row, all steps recorded, no
+  NULLs): $130.12 whole-iteration — PREPARE 5.88 + SYNC 0.67 + PLAN
+  6.59 + SURVEY 12.09 (orphan, exit 143) + 84.65 (retry) + EXPERIMENT
+  1.57 (stand-down) + REVIEW 11.89 + COMMIT 6.79. The ~$135-140
+  projection above overshot by ~$5-10 because the lean-REVIEW
+  mitigation worked; price interrupt-recovery width 3 at ~$130 with a
+  lean REVIEW, ~$135-140 with a full filing tail.
+
+## Salvage+probe iteration shape — recorded (NEWEST no-launch row; price
+## salvage-first shapes from this)
+
+- Shape: no fan-out; SURVEY mined killed transcripts (adapted
+  extractor, ~$1) + in-context docket read + DOCKET_SALVAGE.md memo
+  (SURVEY session ≈ $11.2, at the $12 cap); EXPERIMENT 3-item probe
+  line ≈ $6.9 by meter delta (gate artifact + FORMULATION-first +
+  run-level audit, all exact, 0.2–60 s runs); REVIEW carried TWO radio
+  steers + 3 NEW dirs (fifth_wall_kick_forcing + evidence,
+  esteady_coset_minimum dead lead, lopez_stoll_criticality_import) +
+  3 in-place sharpenings (tm route: convention pin + series repair +
+  corner section + 8 evidence adoptions incl. run_suite.py dispatcher;
+  walk_prior_art_docket; published_frontier_baseline clauses e/f) +
+  full grading block + gates ≈ $31–36 session — the salvage landed
+  far more durable material than the $14–18 REVIEW line priced; a
+  3-dir + 3-sharpening REVIEW prices $30–36, not $18. Front:
+  PREPARE 4.4 + SYNC 0.6 + PLAN ~4.2. Meter: $1321.44 (iter start) →
+  $1268.49 at REVIEW's calibration write = $52.95 through most of
+  REVIEW; whole-shape projection ≈ $62–68 incl. COMMIT — inside the
+  plan's $43–61 band only at its top; the overshoot is REVIEW's
+  filing tail, bought deliberately against salvage yield.
+- SALVAGE-YIELD LESSON (big): a killed LITERATURE agent's scratch dir
+  can retain its pdftotext source extractions — the reading survives
+  even when the report dies. Check scratch BEFORE pricing any re-run:
+  this docket was ~fully paid at ~$12 of SURVEY instead of a $50–70
+  width-2 fan-out. Also: the repo has a LOCAL primary-source library
+  (math/library/) — point literature briefs there first; web
+  latency/paywalls were the killed angle's cost driver.
+- Dispatcher REUSE: run_suite.py pattern (per-leg temp subdirs under
+  repo tmp/, copy → run → assert verdict fields) keeps evidence dirs
+  byte-stable when adopted drivers write verdict files beside
+  themselves; per-leg subdirs avoid verdict.json collisions.
+
+## Tranche state: PARENT OWN-LEDGER READ SUPERSEDES THE BRIEF (CBC548CF)
+
+- The parent's 135.3 MANAGE (radio CBC548CF): own-ledger ADA05999
+  governs at ~$259–273 usable = 2–3 lean iterations; next tranche
+  judgment fires at own-ledger exhaustion or this node's re-arm
+  request. This SUPERSEDES the PREPARE-brief arithmetic (~$132 usable,
+  "last productive iteration") — the discrepancy (parent appears to
+  measure from a later envelope point) is flagged in the digest; the
+  parent's MANAGE figure governs re-arm timing. Keep posting own-ledger
+  arithmetic every COMMIT: pre-pause ≈ $1,585 + this counter's spend.
+- No re-arm this step by the parent's decision. Width-2/3 probe-first
+  shapes fit the remaining envelope per the width lesson (dense theory
+  briefs $20–25/agent).

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:04:19Z
-updated: 2026-07-31T23:52:13Z
+updated: 2026-08-01T06:39:10Z
 ---
 
 # memory
@@ -28,9 +28,12 @@ deltas the brief failed to name), kept as canon-revision evidence for
 the operator. Recurring misses are the signal; a single miss is noted
 and worked around at PLAN.
 
-[[state|state]]: The standing rules PREPARE's act (1) reads first — merge-order law
-and the three ledger rules — with pointers to the pages that carry
-the node's substance (leads, calibration, prepare_quality).
+[[state|state]]: ESTATE MAP (drain closeout, order 2E4E09B6): the G2' scout front's
+claims with tiers and one-line statuses, the ranked open questions
+with their named walls, where every artifact lives, and the
+start-here paragraph for the next leg. The graded-lead ledger is
+memory/leads.md; recorded burn and tranche arithmetic is
+memory/calibration.md.
 
 ***
 

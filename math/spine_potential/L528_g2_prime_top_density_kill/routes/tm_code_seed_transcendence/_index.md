@@ -3,15 +3,15 @@ name: spine_potential/L528_g2_prime_top_density_kill/routes/tm_code_seed_transce
 desc: |
   Kill the Thue-Morse member of the immune family by 2-adic
   irrationality of one Mahler value: n*(W_TM) = -287/115 +
-  (4/27)F(128/243) exactly (machine-verified), so F_2(128/243) not in
-  Q forces no realizer, hence Phi_j -> infinity on W_TM. The import is
-  resolved two ways: Wang 2006 Thm 1 matches every hypothesis at the
-  instance (primary read owed), and a denominator-collapse discovery
-  makes the approximants Liouville-quality — a one-page mechanical
-  candidate lemma. Non-promotable subclass ground.
+  (4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
+  realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
+  (Wang 2006 match, primary read owed; in-corpus Liouville-quality
+  collapse). Convention joint PINNED (nu = n* at 2^700); corner
+  F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
+  is candidate-proved. Non-promotable subclass ground.
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-08-01T04:30:47Z
+updated: 2026-08-01T06:27:55Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/tm_code_seed_transcendence
@@ -19,11 +19,13 @@ updated: 2026-08-01T04:30:47Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/tm_code_seed_transcendence/evidence/_index|evidence/]]: Exact drivers for the TM seed-transcendence route: main.py (the
-16-check seed-identity driver: n*(W_TM) = -287/115 + (4/27)F(128/243)
-at 2-adic precision 2^700 with mutation teeth) and
-padic_mahler_instance.py (the [W1]-[W10] instance suite: Wang-2006
-hypothesis legs, exact error valuation 7*2^k, denominator collapse,
-Liouville margin; 26 exact checks). Both exit 0 at adoption.
+16-check seed-identity driver at 2^700 with mutation teeth),
+padic_mahler_instance.py (the [W1]-[W10] instance suite, 26 exact
+checks), the adopted probe legs (seed-convention bridge, corner
+collapse, series-definition witness, two finite-shadow audits), the
+all-k corner proof and same-function criterion memos (byte-exact),
+and run_suite.py — the byte-stable re-run of the five probe legs.
+Everything exit 0 at adoption.
 
 ***
 
@@ -37,9 +39,15 @@ language throughout; every carrier is named at its live ledger tier.
 
 1. **The exact seed identity (machine-verified).** The canonical
    2-adic seed of W_TM satisfies
-   `n*(W_TM) = -287/115 + (4/27)·F(128/243)`, where `F` is the Mahler
-   series `F(z) = Σ z^{2^k}·Π_{i<k}(1 − z^{2^i})` with functional
-   equation `F(z) = (1−z)·F(z²) + z`. Verified at 2-adic precision
+   `n*(W_TM) = -287/115 + (4/27)·F(128/243)`, where `F` is the 0/1
+   Thue–Morse Mahler series `F(z) = Σ_{n≥0} t_n zⁿ` (`t_n` the 0/1
+   Thue–Morse sequence) with functional equation
+   `F(z) = (1−z)·F(z²) + z/(1−z²)` — the object both evidence drivers
+   compute. (The product-form series `G(z) = Σ z^{2^k}·Π_{i<k}(1 −
+   z^{2^i})`, satisfying `G = z + (1−z)·G(z²)`, is a DIFFERENT series:
+   `G = 2F − z/(1−z)`, already differing at degree 3 — exact witness
+   `evidence/series_definition_check.py`; an earlier display here
+   conflated the two.) Verified at 2-adic precision
    2^700 against the true 220-block cylinder, with symbolic
    pair-coefficient re-derivation and three mutation teeth
    (`evidence/main.py`, 16 exact checks, exit 0). Frame carrier:
@@ -94,9 +102,17 @@ verification bounds the risk); on that death the SAME gap re-fills by
 the Wang 2006 import, at the price of the primary-source read plus a
 proof audit of one 8-page paper (Molchanov 1983 and Xu–Wang 2004
 behind it). (g2) Adversarially audit the composed chain as ONE
-statement — links from three pens have never been audited together;
-the weakest joint is the seed-object convention shift (n* vs
-ν = n* − 1), a one-line off-by-one to pin first.
+statement — links from three pens have never been audited together.
+The joint once named weakest is now PINNED by exact computation
+(`evidence/seed_convention_probe.py`, 220 blocks, modulus `2^700`):
+the TM driver's `n*`, the confinement ledger's `ν`, an independent
+parity-step cylinder, and the displayed Mahler expression are all
+EQUAL as original-`x` residues — the typed identity is
+`ν = n* = −287/115 + (4/27)·F₂(128/243)`, with the −1 shift living
+only in the `z`-coordinate (`z* = n* + 1`, `ν = z* − 1`). The literal
+phrase "ν = n* − 1" read against the driver's `n*` is FALSE (exact
+residue gap 1); any consumer composing through that sentence composes
+through a falsified display.
 
 ## Scope, wall pricing, battery
 
@@ -113,11 +129,41 @@ RULING charges with the non-archimedean obligation), the worked
 p-adic bridge `mahler_holonomic_pincer` owes itself, and a
 calibration witness for any future Φ-rate instrument.
 
-## First probe
+## Probe record and the corner extension
 
-Re-run both evidence drivers in one session and check the two
-conventions' seed objects agree (the n* vs ν = n* − 1 shift): the
-cheapest decisive test of gap g2's weakest joint. Then the corner
-instance F(256/243) collapse check (the balanced-subclass extension's
-first step; expected `13·(3^{5·2^{k−1}} + 2^{8·2^{k−1}})`-type
-denominator by the same residue pairing).
+Both first probes are executed and green (drivers re-run exit 0 via
+`evidence/run_suite.py`):
+
+- **Convention check:** the seed conventions agree at the typed
+  identity above; the literal off-by-one is falsified exactly (gap 1
+  mod `2^700`). Gap g2's audit obligation stands, minus that joint.
+- **Corner instance F(256/243) — the collapse FIRES:** at
+  `μ = 2⁸/3⁵`, `den(B_k(μ)) = 13·(3^{5·2^{k−1}} + 2^{8·2^{k−1}})`
+  exactly for all `1 ≤ k ≤ 10`, with one-level polynomial collapse,
+  exact error valuation `v₂(F₂(μ) − B_k(μ)) = 8·2^k`, and strict
+  height margins (integer margin `8·2^k − bitlen(H(B_k))` = 0, 8, 24,
+  56, 120, 248, 505, 1017, 2041, 4089); the point margin `2^16 > 3^5`
+  is exact (`evidence/corner_collapse.py`). The balanced-subclass
+  extension's first step is bought.
+- **All-k candidate proof (author-produced, audit owed):**
+  `evidence/corner_deepening_proof.txt` closes the corner instance
+  for every `k` (TM prefix-polynomial identification, prime-by-prime
+  coprimality, alternating-summand bound `|B_k(256/243)| < 10`,
+  rationality contradiction); finite shadows independently re-checked
+  through `k = 12` (`evidence/deepening_audit.py`).
+- **Same-function point criterion (author-produced, audit owed):**
+  `evidence/same_function_generalization.txt` — for the standard TM
+  series and `α = 2^r/3^s`, `2^{2r} > 3^s` forces `F₂(α) ∉ Q`, by the
+  same reduced denominator `|3^s − 2^r|·((3^s)^m + (2^r)^m)` and
+  valuation `2rm` grammar. Includes the flagship `(r,s) = (7,5)`
+  (margin `2^14 > 3^5`) and the corner `(8,5)`. Finite shadows pass
+  on four above-threshold points; two below-threshold controls
+  develop negative height margins as expected
+  (`evidence/generalization_audit.py`). Scope honesty: one function's
+  point family — it does NOT supply other balanced codes' Mahler
+  systems (those still price per-code identity work).
+
+**Next probe.** The composed-chain audit (g2) in fresh context —
+the convention joint is discharged; the remaining audit surface is
+the three-pen composition itself plus the all-k collapse and
+same-function candidate proofs above.

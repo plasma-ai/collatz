@@ -6118,3 +6118,216 @@ tier 1 live. FILING REMAINDER (named, next pass's first durable work):
 (i) routes/ or leads/ entry for 01's fifth-wall + kick-forcing package
 (one dir, one idea); (ii) 01-ML2's dead grade as a leads/ entry with
 status: dead if the parent does not consume from the digest first.
+
+## Salvage-docket + probe-queue pass (no fan-out; grades + marks)
+
+Provenance: plan "Salvage the docket, probe the queue heads, file the
+remainder (no fan-out)". SURVEY mined the killed angle-02 transcripts
+(wf_cb7d1f24-3b2; digests + DOCKET_SALVAGE.md under
+tmp/survey/mined_angle02/ while scratch survives) — the killed agent
+had CLOSED its reading and run its grounding suite (all green;
+ground_checks.py + every pdftotext source text survive in
+tmp/survey/steady_seam/scratch_02_prior_art_waiting_time/) before the
+kill, so the salvage recovered near-total reading value. EXPERIMENT
+ran all three plan-selected probes (run-level audit all_pass; gate
+fired at $20.14 ≤ $70; SUMMARY.md + per-probe FORMULATION/verdict
+artifacts engaged in full — sound records, no re-litigation owed).
+Radio steers consumed at REVIEW: 7A65651D (tm citation converged at
+the port scout — do not duplicate) and CBC548CF (131.3 consumed;
+f1 first; rate-seam re-pose endorsed; own-ledger ~$259–273 usable).
+Grading lens = plan §1 (pairs: walk-survival counts vs BL96
+conjugacy / Z2 cylinder stream vs R offset / Z2 seed series vs R
+envelope; carriers at reconciled tiers; sign-sites: the +1 carry in
+z' = ((3/2)^d z + 1)/2, the deposit 2^{N_i}(3^d−2^d), the −/+36 +
+eps_j > 0 inlets).
+
+### Docket rows (mission survey 4 — per-source, from recovered record)
+
+- **bl96_conjugacy_overlap** — grade: WORTH A NOTE (anti-re-buy).
+  Does-not-touch both targets (the composite waiting-time statement;
+  the L563/L564 walk-survival reformulation). Own scope sentence
+  quoted ("not related to the 3x+1 Conjecture in any immediate way");
+  content = cycle structure of Φ_n mod 2^n. Full text recovered
+  (math/library local PDF → bl96.txt survives in scratch). Overlap is
+  frame-level only. The quotable fence was ALREADY minted on
+  walk_prior_art_docket (L564's ladder) — no new filing owed. lens:
+  pair walk-survival counts vs BL96 conjugacy; sign-site: the +1
+  through Φ's series (1.6). consumed: pending.
+- **rozier_stall_trace** — grade: WORTH A NOTE. The closest published
+  neighbor of the composite waiting-time statement: LBH §5 remark (ii)
+  is the one published TRACE of the least-representative stall
+  (observation, no theorem, no rate, no sub-automaton restriction);
+  Lemma 2.4 (min I0(j,q) = 2^{j−2q}, replicated exhaustively j ≤ 14
+  in ground_checks F) and Lemma 6.1 are the published floor grammar on
+  UNRESTRICTED parity classes. T1 remains unpublished territory;
+  novelty language on steady_drift must now cite §5(ii) as trace.
+  FILED: published_frontier_baseline clause (e) +
+  walk_prior_art_docket sharpening (both in place). consumed: pending.
+- **applegate_lagarias_global_only** — grade: WORTH A NOTE
+  (confirmation). Full texts recovered (al1/al2.txt survive): I Thm
+  1.1 (exponents [1.302053, 1.358386]), I Thm 1.2 / II Thm 1.1
+  (Krasikov floors), II §4 obstacles — all global starter-density /
+  ancestor counts; no per-orbit, no waiting-time content. CONFIRMS
+  published_frontier_baseline (b)/(c); pays the A–L MC64-I
+  completeness-neighbour check on walk_prior_art_docket (no
+  threshold-pruning statement in the recovered text). consumed:
+  pending.
+- **monks4_backtracing_adjacency** — grade: WORTH A NOTE. arXiv
+  1204.3904 read at theorem level (monks4.txt survives): back-tracing
+  uniqueness/trichotomy (Thms 5.1/5.3), greedy ones-proportion floor
+  lim inf ≥ 1/4 (Cor 5.6), 2-mod-9 forcing (Thm 5.7/Cor 5.8),
+  {20 mod 27} sufficiency (Thm 6.4). Pays the second
+  completeness-neighbour check on walk_prior_art_docket (no
+  pruning-completeness/minima-monotonicity rows). Backward-walk
+  adjacency for L564; no waiting-time content. consumed: pending.
+- **wirsching_remainder** — NOT-RECOVERED (remainder row, never a
+  grade): DM148 full text (403) and book (LNM 1681) chapters II–IV
+  remain the ONE unpaid docket leg (abstract + bibliography-1
+  annotation only: 3-adic predecessor counting, 0-block symbolic
+  encodings — frame-adjacent to L564, fidelity read owed before
+  novelty language on the counting statements). Named on
+  walk_prior_art_docket as the single owed check. Next carrier: one
+  focused literature agent or interlibrary primary. consumed: pending.
+- **lopez_stoll_criticality_flag** — grade: WORTH A NODE (not-probed;
+  THE top lead of the salvage). Idea: L–S (arXiv 2101.12747,
+  UNPUBLISHED 2021 manuscript, v1 only, no journal ref) Theorem 1
+  claims divergent rational orbits have ones-ratio limit EXACTLY
+  log_3(2); infinite depth-{2,3} words have ones-ratio in [2/3, 3/4]
+  > log_3(2) (exact: 9 > 8) and their realizers grow per block (9/8,
+  27/16) — if Theorem 1 stands, NO rational realizer of any infinite
+  depth-{2,3} germ exists: the P5 family dies germ-wise, subsuming
+  the tm route's single-germ kill and discharging the kick-forcing
+  gap on this family. Posed sub-problem: refutation-first
+  fresh-context audit of Thm 1 (§6, Lemmas 18–26; suspicion order:
+  the upper-bound arm forcing equality, Lemma 23 existence, Lemma 26
+  accumulation → ∉ Q_odd, the R↔2-adic transport (15)/(16)). Both
+  fork arms priced (import at candidate standing / reusable
+  death-map). Suspicion prior stated: strength + five years
+  unpublished+uncited. FILED:
+  routes/lopez_stoll_criticality_import/ under L528's ladder (the
+  published chain (2.31)/MY 2.7b beside it on
+  published_frontier_baseline clause (f)). lens: pair Z2 parity
+  stream vs R-evaluated conjugacy series; carriers: the published
+  chain rows cited in-entry; sign-site: the +1 through Φ's summands
+  (each parity-1 step); twin-safe by scope, ghost has no Q_odd seed
+  coordinate — audit must confirm the proof consumes genuine-map
+  input. refine: none — the audit IS the leg. consumed: pending.
+- **ones_ratio_chain_published** — grade: WORTH A NOTE. Lagarias 1985
+  (2.31) (integer divergent: lim inf h/ℓ ≥ log_3 2) → Monks–Yazinski
+  DM 275 (2004) Thm 2.7(b) (all of Q_odd; full text recovered) →
+  the L–S equality (unpublished, above). Published record stops at
+  lim inf. FILED: baseline clause (f). consumed: pending.
+- **salvage_capability_note** — the repo carries a local
+  primary-source library (math/library/: BL96, Bernstein 1994, A–L
+  I/II, Terras 1976 [scanned — pdftotext fails, OCR needed], KL2003,
+  Tao 2019, annotated bibliographies I/II); the angle-02 scratch
+  retains every extracted source text. Literature briefs should point
+  agents at the LOCAL library first — web latency and paywalls were
+  the killed angle's cost driver.
+
+### Probe marks (additive, beside the standing grades)
+
+- **[mark] psi2_shift_escape** — display replay CLEAN
+  (survived-probe): all four filed drivers re-run exit 0 from
+  isolated copies; generated verdict JSONs equal committed after
+  elapsed-only normalization (raw diffs elapsed-only; beam replay
+  raw-equal); dodge least constant 92 reproduced. The ADA05999
+  standing TOP directive's replay leg is DISCHARGED; the infinite
+  pd-recurrence/dodge-budget tail law remains the open leg. Artifact:
+  tmp/experiment/01_psi2_display_replay/verdict.json (this-iteration
+  provenance; verdict quoted here is the durable record).
+- **[mark] tm_code_seed_transcendence (03-A)** — three moves:
+  (a) the g2 weakest joint is PINNED: typed identity ν = n* =
+  −287/115 + (4/27)F₂(128/243) exactly (four constructions SHA-equal
+  mod 2^700); the literal "ν = n*−1" is FALSE (gap exactly 1) — the
+  route page prose REPAIRED in place, evidence leg adopted
+  (seed_convention_probe.py, re-run exit 0 via run_suite.py);
+  (b) a series-definition defect (F vs G, degree 3, G = 2F − z/(1−z))
+  was found by the probe and REPAIRED in the page display, witness
+  adopted (series_definition_check.py); (c) per radio 7A65651D the
+  (F,128/243) citation hunt is CONVERGED at the port scout
+  (w_tm_witness_kill on L647's ladder, their branch f2e1d51a,
+  Bugeaud–Yao 2017 Thm 3.1, 13/13 welds) — DO NOT re-buy; this row's
+  surviving worth per the parent: the 2^700 corroboration artifact +
+  the family question. consumed: parent ranked tm SECOND (CBC548CF).
+- **[regrade] balanced_point_liouville_criterion (03-B) → WORTH A
+  NODE** (new entry citing the 03-B note row; the recorded upgrade
+  condition FIRED). Corner F(256/243): den(B_k) = 13·(3^{5·2^{k−1}} +
+  2^{8·2^{k−1}}) exact k ≤ 10, valuation 8·2^k, margins to 4089 bits,
+  2^16 > 3^5 (corner_collapse.py, exit 0 at filing). Deepenings
+  (author-candidate, audit owed): the all-k corner proof
+  (corner_deepening_proof.txt; finite shadows k ≤ 12) and the
+  SAME-FUNCTION POINT CRITERION — 2^{2r} > 3^s ⟹ F₂(2^r/3^s) ∉ Q for
+  the standard TM series (same_function_generalization.txt; four
+  above-threshold points green k ≤ 10, two below-threshold controls
+  fail margins as expected) — includes the flagship (7,5) and corner
+  (8,5). Posed sub-problem: fresh-context adversarial audit of the
+  two candidate proofs (one audit, shared grammar). Landing buys: the
+  kill cell grows from one point to the 2^{2r} > 3^s point family;
+  scope honesty — one function's points, other balanced codes still
+  price per-code identity work. All FILED on the tm route page
+  ("Probe record and the corner extension") + evidence/. lens: pair
+  Z2 seed series vs R envelope; carriers as tm row; sign-site the
+  deposit 2^{N_i}(3^d − 2^d). consumed: pending.
+
+### Consumed / steer marks (radio, this pass)
+
+- **131.3 pair consumed** (CBC548CF): f1_endclass_two_log_floor
+  ranked FIRST (corset band, composition docket),
+  tm_code_seed_transcendence second; no spawn rides them this
+  iteration by the parent's design. consumed: CONSUMED (f1, tm).
+- **131.2 N2/N6** (entry-ceiling, band-crossing pinch): held at
+  standing rank pending route-dir filings — NEW NAMED FILING DEBT
+  (blocking class): routes/ dirs owed next pass alongside nothing
+  else heavier. corner_complexity_slope_kill and transfer_reach_fence
+  dirs already exist.
+- **Rate-seam re-pose ENDORSED** as next PLAN's first candidate (own
+  ledger, with the two anti-false-bridge fences as named).
+- **Phantom-citation closure booked** (Shparlinski 2014 nonexistent;
+  KS 1999 settled): mission survey-2 source checks CLOSED on the
+  parent's record.
+- **Tranche** (CBC548CF): the parent's own-ledger read is ~$259–273
+  usable (2–3 lean iterations) — SUPERSEDES the PREPARE brief's
+  ~$132 estimate; next tranche judgment at own-ledger exhaustion or
+  re-arm request. Discrepancy flagged in the digest for
+  reconciliation; the parent's MANAGE figure governs.
+
+### Cut-at-plan rows (this pass's manifest)
+
+- **width-2 docket fan-out** — CUT-AT-PLAN (priced out: $88–110
+  whole vs the brief's ~$114 room; recorded long-pole kill risk).
+  opt-in: first fan-out of a re-armed tranche, split per-source —
+  now NARROWED to the Wirsching DM148 leg only (the rest of the
+  docket is paid from salvage).
+- Standing cut list unchanged, no opt-in fired (confinement ×
+  steady-drift composition; windowed_coset_minima_survey2;
+  event_stream_reload_floor; Psi dead-slate re-poses).
+
+### FILING record this pass
+
+routes/fifth_wall_kick_forcing/ CREATED (01-W5 + 01-ML1, one dir one
+idea; verify_core.py adopted, 9287 checks exit 0 at filing) — the
+(i) remainder CLEARED. leads/esteady_coset_minimum/ CREATED
+(status: dead; 01-ML2) — the (ii) remainder CLEARED.
+routes/lopez_stoll_criticality_import/ CREATED. tm route page
+sharpened in place (convention pin, series repair, corner section,
+7 evidence files + run_suite.py). walk_prior_art_docket (L564)
+sharpened in place (two neighbour checks paid, stall trace, DM148
+owed). published_frontier_baseline sharpened (clauses (e)/(f)).
+All gates green: wiki update/lint --path math (filed entries clean),
+tools ledger --check, tools reflint.
+
+**FILING REMAINDER → OPEN ITEM (drain-terminal):** N2/N6 routes/ dirs
+(parent-held rank pending them) — unowned after the wind-down order;
+recorded with exact shape and price in state.md's estate map (open
+question 6). Nothing else outstanding — the ledger is terminal-clean.
+
+**PRESERVED PROBE QUEUE (re-ranked; specs on the filed route pages +
+plan 131.3 §3):** (1) f1_demand_curve_census (04-L2; parent ranked
+f1 FIRST), (2) pd-recurrence ratio measurement (now the filed first
+probe of fifth_wall_kick_forcing), (3) L–S obligations extraction +
+Lemma 19 re-derivation (first probe of lopez_stoll_criticality_import),
+(4) DG5 stress search, (5) 01's E5/E6 battery replay (now the filed
+battery of fifth_wall_kick_forcing), (6) corner_complexity_slope_kill
+battery, (7) many-log f=2,3 exhibits (04-L3), (8) seed
+overconvergence probe (03-L4).

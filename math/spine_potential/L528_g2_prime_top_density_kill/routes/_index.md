@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T04:30:47Z
+updated: 2026-08-01T06:30:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -143,6 +143,15 @@ theorem needed. Two fences: neither the depth/gap ledger nor
 finite-depth mantissa residues close the frozen CARRY face. Bounds
 nothing; lead language throughout.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing/]]: The E-steady realizer condition IS the pointwise x3-digit-window
+statement v2(3^{D_j} m + B_j) = N_j + d_j for all j (identity I4,
+machine-verified with converse): seed-window-reading functionals
+"finer than positivity" are priced out at a named shape (the fifth
+wall W5). The surviving corridor is one object — the kick-forcing
+principle on the kicked contraction frac_{j+1} = (frac_j + tau_j +
+eps_j)/2^{d_j+1}, whose only sign inlets are the switch constants
+-/+36 and eps_j > 0.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction/]]: Dead route: the forced-window reduction of the DIV face to a
 windowed coset-minimum lower bound. Both pointwise deciders are
 refuted -- the local 3^q family by scale, the global whole-prefix
@@ -211,6 +220,15 @@ collapses identically to 2^ℓ(x_{s'} − x_s), a word-level length
 tautology, and the normalized floor is empirically false; the
 normal form stands, and the open content is a re-posed
 value-bearing dock.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import/]]: Audit-then-import route on an unpublished external claim:
+Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref) Theorem 1
+states a divergent trajectory of any zeta in Q_odd has ones-ratio
+limit EXACTLY ln2/ln3. Infinite depth-{2,3} words have ones-ratio
+in [2/3, 3/4] > log_3(2) and their realizers grow per block — if
+Theorem 1 stands, no rational realizer of any such germ exists:
+the immune-stratum family dies at once. The audit of the Sturmian
+proof IS the route; no import before it survives.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer/]]: The bi-adic pincer on the moved corner: the word-computable carry
 residue at power-of-three conductors is pinned two-sidedly -- hop
@@ -309,12 +327,12 @@ lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence/]]: Kill the Thue-Morse member of the immune family by 2-adic
 irrationality of one Mahler value: n*(W_TM) = -287/115 +
-(4/27)F(128/243) exactly (machine-verified), so F_2(128/243) not in
-Q forces no realizer, hence Phi_j -> infinity on W_TM. The import is
-resolved two ways: Wang 2006 Thm 1 matches every hypothesis at the
-instance (primary read owed), and a denominator-collapse discovery
-makes the approximants Liouville-quality — a one-page mechanical
-candidate lemma. Non-promotable subclass ground.
+(4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
+realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
+(Wang 2006 match, primary read owed; in-corpus Liouville-quality
+collapse). Convention joint PINNED (nu = n* at 2^700); corner
+F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
+is candidate-proved. Non-promotable subclass ground.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead): the prefix-form transfer and the bulk reach
 fence. The residual transfer re-coordinatized to a first-collision
