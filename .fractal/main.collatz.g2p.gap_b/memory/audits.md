@@ -529,3 +529,95 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 162.3
+
+- **Model:** Claude Fable 5 (claude-fable-5), Claude Code REVIEW session
+- **Timestamp:** Sat Aug 1 13:03:31 UTC 2026
+- **Iteration label:** 162.3
+- **Central claim audited:** the closeout composite this iteration's finish
+  decision rests on — a FRESH official node battery at post-merge HEAD
+  `e72c13a5` is complete green (exit 0, single terminal `gate battery: all
+  green` marker as the last line, 84 leg headers equal AS SETS to the
+  touched set derived from test.sh's own rule, the L651 leg's NEW post-merge
+  bytes proven executed by the printed 140-certificate, the L583 leg fresh
+  green discharging both parent kill notices), the terminal estate is intact
+  across the merge (route page, door page, memory/state.md byte-identical
+  pre-merge/HEAD/worktree; the regenerated routes index the only adjacent
+  delta; live status exactly the five known entries), and the branch
+  decision is GREEN/finish conditional only on COMMIT's post-REVIEW gates.
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: a FOURTH
+  mechanism written in this seat (`tmp/review/closeout_162_3/
+  rv_closeout_audit.py`: per-leg BLOCK parsing keyed by header path — not
+  regex sweeps — with my own git-subprocess touched-set derivation,
+  block-scoped provenance and red-scan classification) printed
+  `REVIEW CLOSEOUT AUDIT PASS: fresh record certifies current tree; stale
+  record rejected`, exit 0 — 14/14 checks green, and MY tooth fires: fed
+  the 162.2 predecessor log, my checker rejects it on exactly the L651
+  provenance checks (both the missing 140-line and the present stale
+  139-line) while its coverage stays perfect — the precise staleness risk
+  this iteration existed to close. Two REAL evidence legs re-run fresh in
+  this seat, printed output read: L651 printed `PASS: 5/5 L651 checks
+  green` with the live `278^140 <= 2*277^140` certificate (exit 0), and
+  the route gate printed `GAP B PARITY BIT EVENT GATE PASS` with all four
+  RED teeth fired and `(T10) REPETITION PASS: checks=58095; mutations=5`
+  (exit 0). Blob identity of the three stable surfaces re-derived by my
+  own `git rev-parse`/`hash-object` (all `0cf0c9db`/`45253e83`/`c87f05ad`
+  across pre-merge/HEAD/worktree); the tschakaloff diffs re-read by my own
+  `git diff` — exactly two `elapsed_seconds` pairs, nothing else. HEAD
+  unmoved since the battery ran. The chain's own verdicts — ATTACK's five
+  claims all HELD at Computational evidence (CONVERGE, with one honest
+  scope downgrade: the pool9 search covers two FILES, not two trees, and
+  the one wider hit at memory/audits.md:441 is a record of
+  non-consumption, not a consumption), RESOLVE's coverage ledger COMPLETE
+  and branch decision GREEN — are exactly what the artifacts support. The
+  two substantive chain products beyond confirmation both verified as
+  readings this seat consumed: CONVERGE §14's correction of the plan's
+  composition note ((16.20) ≡ NSP is OVERSTATED — quantifier domains and
+  anchoring invariants differ, no proved bridge, and the gap-site
+  restriction is NOT transportable because the sitewise reading is refuted
+  on the NSP page's own census) and §3.1's tier-drift audit (three cited
+  rows moved UP across the merge, none down, no over-tier citation on the
+  route page — no repair needed). No mathematical claim moved: GAP B stays
+  OPEN, the lane RETIRED under order 2E4E09B6, not walled.
+
+- **Calibration notes folded here (plan §continuation):** (a) the PREPARE
+  brief's gate guidance ("cheap-gates branch applies") missed that the
+  parent merge changed the BYTES of one in-set battery leg (L651) — caught
+  at PLAN by this thread's own diff walk; second brief-quality watch line
+  (the first was the stale inbox snapshot), different failure type,
+  recurrence-watch, not canon revision. (b) Battery timing reconfirmed:
+  1,925 s serial nice'd at 84 legs — fits one seat with ~90 min margin when
+  launched as the seat's first act; durable copy of both lessons in
+  state.md's gate-battery facts. (c) The plan's "log lines carry timestamp
+  prefixes" note was false of this run's log (wrapper-dependent format);
+  durable parser lesson also in state.md.
+
+### Addendum (fingerprint, same REVIEW session, after all writes)
+
+Audited-state token: `5bb686209d8d518a849b116e3730af17b1a4f6b7`, computed
+after all of this session's writes (the F1 delete path executed per ruling
+2526/78741421 — keyhole `mutation_results.json` evidence-copied to
+`tmp/review/closeout_162_3/` and deleted, keyhole `evidence/_index.md`
+restored to HEAD bytes, `wiki update --path math` printed "Nothing to
+update.", keyhole path 0 status entries; the memory fold — this entry, its
+calibration notes, state.md's two new gate-battery lessons; the post-mortem
+on the 162.3 plan), with the route-local gates run green in this seat
+(tools ledger --check; reflint; display-gate files swept 5434, offending 0;
+wiki lint math "No issues found"; memory lint clean; node lint.sh clean;
+plus this seat's own fresh evidence re-runs: L651 5/5 green, route gate
+`GAP B PARITY BIT EVENT GATE PASS` with all four RED teeth fired) — the
+full battery is this iteration's ATTACK record (green, 84/84, exit 0, at
+this same HEAD e72c13a5), per this ledger's standing rule that COMMIT owns
+battery-vs-fingerprint sequencing. The tracked surface inside this token is
+exactly the two tschakaloff `elapsed_seconds`-only JSON diffs (the plan's
+battery-regenerator carve-out; COMMIT commits them); zero untracked project
+files remain. Exact command run from the worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

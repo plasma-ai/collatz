@@ -120,6 +120,16 @@ GAP B closed or the route became theorem-walled.
   is locale-dependent (C vs UTF-8 collation).  Coverage must always be
   compared as leg sets, never sequences; a sequence comparison can fake a
   coverage gap on an identical set.
+* A battery record predating a merge is stale for a finish gate whenever the
+  merge changed the BYTES of any in-set leg, even with perfect set equality
+  — coverage predicates are provenance-blind.  The catch is a
+  certificate-provenance check: the log must exhibit output only the live
+  bytes print.  Witnessed at the L651 leg (census exponent 139-form →
+  140-form across a parent merge; both inequalities are true, so the tooth
+  catches provenance, not a false statement).
+* Battery log format varies by wrapper: some runs carry `HH:MM:SS ` line
+  prefixes, some none.  Parsers of leg headers and terminal markers must
+  tolerate both forms.
 * Inherited gate-hygiene defect, open until its owner's repair lands: the
   `L690_keyhole_ladder_rigidity` evidence leg invokes the L315 keyhole
   lead's `mutation_audit.py` with no `--output`, which writes
