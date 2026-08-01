@@ -1,7 +1,0 @@
-[ok] baseline survives: exit=0
-[ok] mutation threshold_half killed: exit=1
-[ok] mutation sheet_collapse killed: exit=1
-[ok] mutation read_top_zero killed: exit=1
-[ok] mutation proxy_odd killed: exit=1
-[ok] mutation thread_stride killed: exit=1
-MUTATION CONTROLS: PASS killed=5/5 failures=none
