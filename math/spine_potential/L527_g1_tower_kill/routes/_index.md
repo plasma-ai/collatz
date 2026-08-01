@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T20:04:43Z
+updated: 2026-08-01T02:34:52Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -376,6 +376,14 @@ Collaboration is provably transparent (relocates the root, never
 creates, destroys, splits, or amortizes capacity). Probed at scale,
 zero violations. Carries the typing-rule obstruction package (no
 resultant eliminant; no global 2-adic position-channel extension).
+
+[[spine_potential/L527_g1_tower_kill/routes/two_shell_phi_residual_grade/_index|two_shell_phi_residual_grade/]]: G1 custody grade of the band-deficit two-shell proposal: ADOPT-GATED.
+On convergent-ledger corner words, Phi_j -> infinity is exactly
+prefix-cylinder escape and hence nonintegrality of L601's nu(w), and
+the +1 carry survives identically. The G1 and G2' universal questions
+nevertheless have different binders (H1 versus a corner/H2_V stratum),
+so “same quantifier” and “one lane, two kills” remain gated on an
+explicit two-domain or union-domain theorem.
 
 [[spine_potential/L527_g1_tower_kill/routes/unified_pin_lemma/_index|unified_pin_lemma/]]: THEOREM P's L-bit alignment, the tracking dictionary's forecast bit
 law, and the event dictionary are one congruence family: one predicate

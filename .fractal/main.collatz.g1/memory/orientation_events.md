@@ -7,65 +7,10 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T11:20:00Z
-updated: 2026-07-31T20:35:00Z
+updated: 2026-08-01T03:50:00Z
 ---
 
 # orientation_events
-
-## Pause-window continuation: pre-pause 3.18 ≡ post-pause 134.1 (cadence re-anchor owed at PLAN)
-
-The operator paused the fleet after the 3.18 PREPARE (census ce11db01,
-canon adopt e468ccb9), deployed the 00-PREPARE order-of-acts canon
-fleet-wide, and relaunched this node in continue mode; the loop's
-iteration numbering changed (this node: 3.18 → 134.1; children carry
-their own counters — reach_wave 120.x, afs 109.x). Every iteration-keyed
-trigger memory states in 3.x terms binds the matching 134.x seat: the
-3.18 PLAN intake list (frontier), the pivot_weld attached reconciliation,
-docket #11's spawn gate, and the maps full-reconciliation cadence (last
-full pass = 3.16; every-third-iteration cadence makes THIS iteration the
-third). Per the new canon_friction credit-outage entry merged this seat,
-the first attached seat — PLAN 134.1 — re-anchors all iteration-keyed
-cadences explicitly and records the mapping. A second PREPARE ran at
-134.1 post-pause on top of the 3.18 census: parent wave 9531fab6/
-18ff18cf/c4d91cac merged clean (canon pages + L527 index link rows;
-zero conflicts), leads index mechanically regenerated (wiki update),
-no new commons-ladder directories, all three active children
-(reach_wave, afs, scout) freshly restarted with only canon-adopt/auto
-commits on their branches. Entry drops when PLAN 134.1 records the
-re-anchor.
-
-## PARKED: pivot_weld merge, substantive conflict (3.18 PREPARE; PLAN 3.18 ≡ 134.1 reconciles)
-
-`git merge main.collatz.g1.pivot_weld` aborted at 3.18 PREPARE on a
-substantive both-sides conflict in
-`math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index.md`,
-Reduction item 2 (merge base 846b9ea1; child branched before 3.17).
-OURS (3.17, baf35c21): base naive descent-tail text + my added
-parenthetical "the PD HALF is discharged at candidate rung by the pd
-decision horizon section below (3.17); the Q half stays owed".
-THEIRS (pivot_weld 72.7, c9b87c6f): full rewrite — the naive "during
-the tail Γ falls ≥ 5 per letter" law is FALSE (counterexample
-x_e = 2, L = 1: D3(2) = 1 against a predicted 0; an even step sends
-x+1 to (x+2)/2); corrected law LEMMA B-tail
-(H = D3(x_e) ≤ max(0, 3·log2(x_e + 2^L) − 5L), the tail buys exactly
-2 bits/letter against the odd part) and THEOREM H ((HC2) makes only
-the FIRST TWO designed anchors pd at the R2 threshold; earlier pd
-flags and clearances NOT word-decided; C1-c stays open) — both filed
-on `rooted_growth_certificate`, arriving only with the parked merge.
-NOT actually contradictory on inspection: the horizon lemma is
-site-local (window length W*(L,H) budgets in H, which the designed
-word does not determine), the child refutes design-uniform
-word-decidability — but the weld requires stating that quantifier
-distinction, and my 3.17 horizon-section PREAMBLE repeats the refuted
-"drops the score ceiling ≥ 5 per letter, closing the horizon inside
-the word" a-fortiori sentence in a non-conflicted region (a mechanical
-theirs-take would leave the file self-contradicting). Judgment never
-runs detached → parked per the PREPARE charter. Tree left
-committed-clean at be7aee06; parent radioed 21E0421E. PLAN 3.18: redo
-the merge attached, take the child's item 2, weld the quantifier
-distinction, repair the preamble, keep the horizon lemma + machine
-leg (they stand on the kernel clock, not the refuted law). Entry
-drops when the reconciled merge lands.
 
 ## Fleet-wide lean worker kill (MY CAUSE, PREPARE 3.13; fleet notified)
 
@@ -190,47 +135,61 @@ start instructions that ride a COMMIT seat need the next PLAN to check
 the start actually fired — the check is now standing (PLAN's fleet
 facts read).
 
-## MANAGE 134.1: census, retirement, mint grants (the fleet record)
+## MANAGE 134.2: census, grading, commissioning (the fleet record)
 
-- **pivot_weld RETIRED clean**: exited at cost reserve ($424.93/$450),
-  merge landed at PLAN 134.1 (c2693449, the parked weld), zero unmerged
-  commits confirmed at this census, the 72.8 witness filed at REVIEW
-  (rooted_growth_certificate + witness_check.py). Lifetime: the
-  descent-tail refutation + THEOREM H/HC2/FEAS chain + v27 frontier +
-  the inhabitation witness — the corrected tail law is now the route
-  page's item 2 of record.
-- **verify_reach_wave (docket #10)**: active, $106.94/$150 (71%),
-  iteration 124.4 mid-EXECUTE at census. ALL FIVE rows now carry
-  radioed refutations (L602CARD ×5 surfaces, L603CARD ×3, FREEZONE ×4,
-  CARRYSTRIP ×5, WELDLOT ×3 — evidence-gating disease class dominant:
-  ungated results, decorative asserts, false exact-arithmetic scopes,
-  tautological checks, undefined symbols). RETURN not yet landed;
-  75% judgment pre-read: no extension — the docket is complete-shaped,
-  ~$43 headroom covers the RETURN; grading + docket-#11 spawn gate fire
-  at the next MANAGE that sees the RETURN. NOTE for grading: the
-  L602CARD freeze covers repairs — queue to REVIEW after grading, and
-  the #11 seed template fixes the 02-EXECUTE stale-enumeration defect
-  (0BF3C041).
-- **afs_transducer_kill**: active, $95.61/$450 (21%), 123.2 mid-RESOLVE,
-  healthy cadence. **Mint grant sent (1CDFB2AB): L606 =
-  halving_realizer_correctness, L607 = transducer_carry_sustainability**
-  — conditions: verified statements only (N4/N6 corrections in), tier 0,
-  gating evidence, docket-#11 pool routing. Block remaining: L608–L612.
-- **scout**: healthy — 130.2 completed whole at 23:48Z ($146.86,
-  matching the recorded full shape; EXPERIMENT 193s real, REVIEW
-  committed a081f5b2). The 93.6 relaunch ran per the standing plan
-  (width 4–5, retune answer 3B7BBC4E consumed via its PREPARE). Survey
-  product rides its outbox to next SYNC; grades land with the 134.2
-  intake. No re-arm due.
-- **Root relate-back sent (B85CB32E, p7)**: chain verdict + L604/L605
-  mint notice + the escape-(ii) wall's door-custody bearing + park
-  resolution + three asks (THETA residual; transposed_krvz pins; qlane
-  pin) + L393 routing.
-- **Operational note for COMMIT**: the REVIEW session ended with the
-  gate battery still running (the 3.6–3.17 precedent) — the 134.1
-  audits entry carries the verdict but NOT yet the fingerprint
-  addendum; COMMIT computes the token after the battery closes green
-  (battery2.log; legs green through the census, ALL CHECKS PASSED
-  lines accumulating) and appends it to the 134.1 entry with the
-  honesty note. MANAGE made no claim-bearing writes (steering, memory,
-  radio only).
+- **verify_reach_wave (docket #10): CLOSED.** Finished its
+  operator-re-armed closeout ($29.75 on the $200 cap; ≈$169.67 total),
+  merged AT THIS SEAT (8b7e1e8e tip, zero conflicts, estate-disjoint
+  from the uncommitted 134.2 filing surface), GRADED ACCEPTED ×5
+  (grading record: memory/verify_docket_10.md — all five rows
+  refuted-as-stated; L603 2-adic replacement proof available; WELDLOT's
+  two mathematical counterexamples; the 600s-timeout findings corrected
+  as contention artifacts), RETIRED with zero unmerged commits. Repair
+  queue heads 134.3 REVIEW.
+- **verify_mint_recycle (docket #11): COMMISSIONED AND AT SEA** ($150 /
+  $75-iter / 90m / 0/0/0, pin aca633b3, nine row paths cat-file-checked
+  at the pin). Seed extracted fresh from the operator-fixed canon
+  fill-sheet (NOT cloned from the #10 lineage), battery copied
+  byte-identical from the #10 steward (the init default WAS the named
+  stub defect — replaced at seeding per the law), codex wiring
+  byte-verified, `spawn_check.sh` SEED CLEAN exit 0 — **the F12 item-1
+  acceptance test PASSED with zero operator repairs.** SEALED until
+  RETURN (the root's voided-df_bridge lesson: the commissioner sends
+  nothing mid-run).
+- **afs_transducer_kill: 50% judgment CONTINUE, no reorganization**
+  ($217.56/$450 at census; three consecutive survived packages — 123.1
+  Sturmian, 123.2 dichotomy, 123.3 drift-arm kill — is on-charge
+  trajectory; 75% bites ~$337). **Mint grant DEA17162: L608 + L609**
+  (the block's LAST TWO — the "through L612" note was wrong, L610–L613
+  are the supply crew's old mints; fresh block requested from root,
+  27A21F2C) for the N22–N25 package under the 1CDFB2AB-precedent
+  conditions; both rows route to docket #12. Stamp ruling: neutralize
+  iteration-stamp constants at next touch, never retroactively.
+- **scout: HEALTHY, no re-arm due** ($319.45/$1025; 130.3 complete,
+  4/4 fan-out real, ≥3 full iterations funded). Its 130.3 filings
+  (pair_rigidity_saturation, backward_toll_window) merge at 134.3
+  PREPARE; grades at 134.3 intake.
+- **saturation_lemma leaf: DEFERRED to 134.3 MANAGE's first fleet act**
+  — a steer-cited deviation from plan §4b's capacity trigger (83m
+  remained; the trigger fired): (1) REVIEW's post-mortem steered the
+  leaf's seed to carry the scout's pair_rigidity_saturation route as
+  input (candidate supply of the leaf's exact charge at c=3/20), and
+  that route merges only at 134.3 PREPARE; (2) the 130.3 grading may
+  reshape the charge itself (supply-side extension vs from-scratch
+  proof); (3) the id block is empty pending the root's grant. The
+  commission stays staged in plan §4b; deferral never becomes
+  cancellation.
+- **Parallel L601 Lean landing flagged** (kernel 139.2 VacuityFamily
+  vs my 134.2 PdFreeStratum/VacuityHarmless, both per their own
+  orders): kernel replied (98CEADAD) and root escalated (27A21F2C) —
+  merge weld expected at Statement.lean docstrings, both sides
+  semantics-inert; recommendation on the wire that the fresh fidelity
+  re-audit wait for the consolidated merge. Next PREPARE that merges
+  the root wave RESOLVES THE WELD: keep both modules, weld the
+  disclosure comment to cite both.
+- **Battery of record:** 82/82 touched legs green across REVIEW's log
+  (28) + this seat's chunks (54); 134.1's ess_sunit debt cleared;
+  foreign-estate byproducts reverted before the token (the standing
+  trio + nothing new). Token `27eaa19d…` on the 134.2 audits entry,
+  computed at this seat after the sweep.
+

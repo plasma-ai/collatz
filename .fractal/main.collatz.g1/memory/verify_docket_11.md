@@ -1,15 +1,14 @@
 ---
 name: verify_docket_11
 desc: |
-  The staging spec for this front's eleventh pooled verify steward:
-  the 3.17 recurrence package + pd decision horizon, the theta
-  re-cycle rows (post-#9-repair; the sponsor earmark names cycle 2),
-  the afs mint-gate row (halving_realizer_correctness + literature
-  fidelity), and the pivot_weld THEOREM H lot. Status: STAGED at
-  MANAGE 3.17. Priced $150. Spawn gate: first MANAGE after docket #10
-  (verify_reach_wave) returns — two stewards on overlapping ground is
-  the standing cross-contamination risk. Deferral never becomes
-  cancellation.
+  The commissioning record for this front's eleventh pooled verify
+  steward (verify_mint_recycle): the 3.17 recurrence package + pd
+  decision horizon, the theta re-cycle rows (the sponsor earmark's
+  cycle 2), and the 134.1 mints L604 + L605 (first independent
+  cycles). Status: COMMISSIONED at MANAGE 134.2 — steward
+  verify_mint_recycle AT SEA ($150, pin aca633b3, spawn gate SEED
+  CLEAN with zero operator repairs = the F12 item-1 acceptance test
+  PASSED). Sealed until RETURN; grading at the report-ready signal.
 tags: []
 sources: []
 created: 2026-07-31T19:55:00Z
@@ -18,13 +17,49 @@ updated: 2026-07-31T19:55:00Z
 
 # verify_docket_11
 
-**Status: STAGED (priced $150, not spawned).** Spawn gate: first MANAGE
-after docket #10 returns. Commissioning routes through
+**Status: COMMISSIONED at MANAGE 134.2.** Steward
+`verify_mint_recycle` AT SEA ($150/$75-iter/90m, 0/0/0 lockdown,
+--no-sync --local; pin `aca633b3`, all nine row paths cat-file-checked
+at the pin; seed extracted fresh from the operator-fixed canon
+fill-sheet, battery copied byte-identical from the #10 steward,
+spawn_check.sh SEED CLEAN exit 0 recorded — the F12 item-1 acceptance
+test PASSED with zero operator repairs; codex wiring byte-verified;
+max_iter_cost read back 75). SEALED: nothing is sent to it mid-run
+(the root's voided-df_bridge lesson). Grading at RETURN.** Spawn gate: first MANAGE after docket #10
+returns — met in substance (all five #10 rows delivered+committed;
+the restarted closeout's report-ready signal expected mid-iteration;
+the finalized pool below shares NO row home with #10's five, so the
+cross-contamination rule does not bind). Commissioning routes through
 `wiki/nodes/verify.md`; the pin is the spawning iteration's commit and
 EVERY row path is `git cat-file -e`-checked against that pin before
-start (the BANDFLOOR/L610 lesson).
+start (the BANDFLOOR/L610 lesson). Child name: `verify_mint_recycle`.
 
-## Rows, dependency order (draft — the pricing PLAN finalizes)
+## Rows, dependency order (FINAL — priced at PLAN 134.2)
+
+1. The 3.17 carry-seed recurrence package (one row, one cluster) on
+   `routes/tracking_dictionary_excess_census` (+ its `evidence/`).
+2. The pd decision horizon + corollaries (a)–(d) on
+   `routes/deficit_correlation_closure` (+ pd_horizon_check.py).
+3. Theta re-cycle (the earmark's cycle 2): the four #9-repaired
+   surfaces + THETA R1/R2 core's second independent cycle; verdict
+   relays to the root the iteration it lands.
+4. **L604** toll_transfer_seed_lift (proved|0; first independent
+   cycle).
+5. **L605** toll_selected_subcritical_family (proved|0; first
+   independent cycle; the RESTRICTED statement is the row).
+
+Spares in order: the #9 four (sub_kappa quantifier audit; M⁺/N
+promotion lot; undercut_clearance_dictionary transcription lot; L614
+surface re-check) — dedupe at commissioning against docket #10's
+spares hand-up if it lands first.
+
+**MOVED to docket #12 staging:** the afs mint-gate row (now the
+L606/L607 verify gate — rows not on this tree until afs merges) and
+the pivot_weld THEOREM H lot (same-estate overlap with #10's WELDLOT
+ground; wait for the WELDLOT grading/repairs so the steward reads
+repaired bytes).
+
+## Rows as originally staged (superseded by the FINAL list above)
 
 1. **The 3.17 carry-seed recurrence package** (one row, one cluster):
    LEMMA Z + window/transfer/hit/valuation laws + the integer wall, on
