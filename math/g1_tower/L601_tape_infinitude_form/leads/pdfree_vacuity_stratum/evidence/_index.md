@@ -17,8 +17,6 @@ updated: 2026-08-01T02:39:40Z
 
 [[g1_tower/L601_tape_infinitude_form/leads/pdfree_vacuity_stratum/_index|..]]
 
-[[g1_tower/L601_tape_infinitude_form/leads/pdfree_vacuity_stratum/evidence/main.out|main.out]]: ...
-
 [[g1_tower/L601_tape_infinitude_form/leads/pdfree_vacuity_stratum/evidence/main.py|main.py]]: ...
 
 ***
