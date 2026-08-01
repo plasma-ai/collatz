@@ -176,3 +176,10 @@ restore the index's HEAD bytes, then re-lint.
   Fired in this seat's own first-pass audit check (the staged product
   was right; the check was wrong) — when an audit check fails, decide
   check-bug vs product-bug BEFORE touching the product.
+- **`fractal node init` seeds a GENERIC step profile — re-seed stewards
+  before start.** The 137.2 verify_supply init landed 5 unpinned generic
+  steps (03-REVIEW instead of 03-AUDIT). Steward spawns always deploy
+  steps from the `wiki/nodes/steward/` canon fences (extract the fenced
+  block, fill the slot lines, byte-diff the rest) before `node start`;
+  a frontmatter glance is not the check — the generic seed has no pins
+  at all.

@@ -730,14 +730,18 @@ requirement on g2p)
   L693–L695) with the repaired sentence one pass old; if the next
   steward docket can cheaply co-verify the repaired sentence, route it
   there first.
-- **Post-merge grading intake queued:** scout 132.1
-  `composed_deep_head_cap` route on L568 + 64.10/64.11 SURVEY filings
-  (still unfiled at last read); upstream_hunter's
-  `integrality_floor_sufficiency` lead on L315's ladder (LANDED radio
-  65B4BFD0, priority 7: CERT-C strict weakening K^s⟹K + CERT-A/B+L315
-  sufficiency K⟹Collatz, load-bearing rows {L260, L315} both tier 2,
-  13 mutations, censuses p≤18/p≤22; its truth-cell split and hunter #2
-  routing are OURS to decide at the pen after merge).
+- **Post-merge grading intake queued:** scout 132.1-132.3 filings
+  (`composed_deep_head_cap` route, `fibre_itinerary_intersection` +
+  `split_scale_repose` leads, the folding-fence fold-in; F-1's root
+  radio DE706AAD fired on full battery pass); upstream_hunter is
+  FINISHING with THREE families on L315's ladder —
+  `integrality_floor_sufficiency` (65B4BFD0),
+  `anchor_coordinate_sufficiency` (A69A115A), and
+  `coset_minimum_descent_sufficiency` (5C415763: candidate-EQUIVALENT
+  to Collatz, orbit-free keyhole vocabulary; offers L692 corroboration
+  evidence + an approach_vetting twin-transportability canon note) —
+  merge next PREPARE; truth-cell/weakening-cell splits, hunter #2, and
+  kernel routing are OURS at the pen after merge (2B376F9C stands).
 - **Root instruments:** L601 tier-2 gate BLOCKED at owner's pen (1.28
   re-audit verify_l601_fidelity2: fidelity-defect, one compound seam);
   L684–L689 countersign-class audit still queued behind it. The
@@ -779,9 +783,9 @@ requirement on g2p)
 
 0. **mandatory_visit_supply_obstruction + zero_read_depth_persistence
    (filed 137.1)** — audit SURVIVED at this seat + triple in-chain
-   verification; the docket of MANAGE's conditional verify_supply
-   steward (the 137.2 plan's spawn, condition MET at this REVIEW —
-   grading on the record). The no-dip lemma and the read-free
+   verification; the docket of the verify_supply steward, AT SEA
+   (spawned at 137.2 MANAGE, cap $150, pinned at the mid-iteration
+   commit 9818ec89 with the 137.2 product visible-but-out-of-docket). The no-dip lemma and the read-free
    criterion are the candidates with proof content. NOTE: clauses
    2a/2b (the proved converse) and the 137.2 sibling lead are NEWER
    than the docket as priced — the steward pins the post-REVIEW
