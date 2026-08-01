@@ -31,7 +31,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:44:18Z
-updated: 2026-08-01T05:18:22Z
+updated: 2026-08-01T09:20:55Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence
@@ -59,6 +59,10 @@ updated: 2026-08-01T05:18:22Z
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_recursion.py|mcut_recursion.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_recursion_audit.py|mcut_recursion_audit.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_transfer.py|mcut_transfer.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/q_enclosure.py|q_enclosure.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/sliver_collapse.py|sliver_collapse.py]]: ...
 

@@ -36,7 +36,7 @@ ALPHA = A - K
 CROWNS = {"beta": (3, 2, 1), "00": (15, 8, 2), "10": (9, 4, 2), "fourth": (39, 16, 3)}
 # Upper bounds on 2^theta * B(C): rung 13(d)'s 2.402626/1.277626/0.152626 and
 # rung 14(b)'s 0.45295, padded by 1e-4 >> (2^theta - 1)*B ~ 2.1e-22 (theta =
-# 1.2841079e-22, rung 8, re-certified via independent_check.py this session).
+# 1.2841075e-22, rung 8; see evidence/q_enclosure.py).
 BUP = {"beta": Fraction(24027, 10**4), "00": Fraction(12777, 10**4),
        "10": Fraction(1527, 10**4), "fourth": Fraction(4530, 10**4)}
 

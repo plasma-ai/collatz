@@ -257,7 +257,9 @@ and the **deviation mass** `M(w) = sum_m 2^(d_m) = sum_s 2^(delta_s)`.
   (`Fraction` atanh series with explicit tails, validated in-run by exact
   big-integer power comparisons; no linear forms in logarithms):
   `(A,K)` is the 43rd convergent, the next partial quotient is `37`,
-  `delta* = A - K log_2 3 = 1.2841079e-22` (16 digits pinned), and — new in
+  `delta* = A - K log_2 3 = 1.2841075423e-22` (certified by the
+  exact-`Fraction` interval of `evidence/q_enclosure.py`; an earlier printed
+  `1.2841079e-22` is refuted — wrong at the 7th digit), and — new in
   both directions — `2^(A-74) < Delta < 2^(A-73)` (lower agrees with the
   certified chain, nearly sharply; upper is new). **Every corner-window
   closure has**
@@ -270,10 +272,11 @@ and the **deviation mass** `M(w) = sum_m 2^(d_m) = sum_s 2^(delta_s)`.
   `d_m >= 0`, at most 3 carry `d_m >= 1`, at most one carries `d_m = 2`
   (`#{m : d_m >= j} < 6.136 * 2^(-j)`); `min_m d_m <= -65` (a forced valley);
   the floor is `2(t0+1)(1-nu) = 2 - 7.8e-23` (side decided by a deeper
-  enclosure, `evidence/t0_side_check.py`; `2^A/Delta = 11235001691093021491200
-  +- 1`, so `t0` agrees with the classical minimum-element bound to 17
-  significant digits and the window floor is the mass-2 line to within
-  `10^-22`);
+  enclosure, `evidence/t0_side_check.py`; `2^A/Delta =
+  11235001691093021257302.4389...`, so `floor(3^K/Delta) = t0` EXACTLY and
+  the window floor is the mass-2 line to within `10^-22` — an earlier
+  enclosure `11235001691093021491200 +- 1` is refuted, too large by 233,898:
+  `evidence/q_enclosure.py`);
   and the **entire two-level layer is corner-window closure-free** (levels
   `{c, c+1}` with `c >= -1` by rung 6 + (C3) give `M >= K/2 ~ 1.03e20`,
   margin `1.7e19`) — in particular rung 6's open row `G^a = 1 + G^b` is moot
@@ -509,16 +512,16 @@ so every corner-window closure `rho = x Delta` with `x <= X*` obeys
  M_w \le \frac{3x}{T} \le \frac{3X^*}{t_0} = 4.601750748\ldots
 \]
 
-**The corridor's floor, honestly.** Over the demand window `x in (t0, X*]`
-the floor is `3(t0+1)/(T+1) = 3 - 6.24e-17`, not `3`: L619's theorem interval
-is `(T, X*]` with `T = 3^K/Delta`, while the certified demand window is
-`(t0, X*]` with `t0 = 11235001691093021257301 < floor(T)` (the two floors
-differ by ~2.3e5; rung 8's enclosure pins `T + 1 = 11235001691093021491200
-± 1`). The crown-`{beta}` standard-descent baseline has
-`M_w = 3 - O(1e-42)` — essentially the `(T, X*]` floor from below — and its
-`x` sits just under `T`, **inside** the demand window `(t0, X*]` as a real.
-The exact corridor's floor is attained; the inertness of the unweighted floor
-(rung 11) is an artefact of that coordinate.
+**The corridor's floor, honestly.** `t0 = 11235001691093021257301 = floor(T)`
+EXACTLY (`T = 3^K/Delta = t0 + 0.43887...`, certified by
+`evidence/q_enclosure.py`), so the demand window `(t0, X*]` and L619's
+theorem interval `(T, X*]` contain the same integers, and over them the floor
+is `3(t0+1)/T = 3 + 1.498e-22`, strictly above `3`. The
+crown-`{beta}` standard-descent baseline has `M_w = 3 - O(1e-42)` — just
+below the integer-window floor — and its `x` sits just under `T`, **inside** the demand
+window `(t0, X*]` as a real though not as an integer. The exact corridor's
+floor is attained; the inertness of the unweighted floor (rung 11) is an
+artefact of that coordinate.
 
 **Consequences.** With the weighted long-arc floor `WAF = 1.498402011930`
 (rung 11's itinerary-class enumeration, weighted, with a rigorous per-class
@@ -671,26 +674,26 @@ log-thresholds sit at 0.548 / 2.105 / 7.346, far from integer boundaries.
 (The fourth crown's budget `3X*/t_0 - 13/3 = 0.2684` splits across its two
 ladders; its horizons are not computed here.)
 
-### (e) The sub-`T` sliver
+### (e) The bottom-of-window stratum
 
-`L619`'s theorem interval is `(T, X*]` with `T = 3^K/Delta`, while the
-certified demand window is `(t_0, X*]` — a sliver of ~2.3e5 integers below
-`floor(T)` on which `M_w <= 3x/T <= 3`. There the corridor closes almost
-completely: every corner-window closure with `x <= Tlow + 2`,
-`Tlow = 11235001691093021491198 <= T`, has `M_w < 3.75`, hence crown `{beta}`
-(every other census crown, the fourth included, has floor `>= 3.75`); with
-`x <= Tlow` the budget collapses to `2.6e-42` and the first jump obeys
-`j_1 >= 238` (`j_1 >= 123` for the boundary pair). The sub-`T` demand stratum
-is the baseline word plus jumps of arc-depth 238 or more. (That stratum is
-now EMPTY: the baseline dies at rung 14(a), and the depth floors contradict
-rung 15's first-jump ceiling — see the Frontier corollary.)
+`t_0 = floor(T)` exactly (`evidence/q_enclosure.py`), so `(t_0, T]` contains
+no integers and the demand window `(t_0, X*]` carries the same integers as
+L619's theorem interval `(T, X*]`. On its bottom stratum the corridor closes
+almost completely: every corner-window closure with `x <= Y`,
+`Y = 11235001691093021491200 = t_0 + 233,899`, has
+`M_w <= 3Y/t_0 = 3 + 6.25e-17 < 3.75`, hence crown `{beta}` (every other
+census crown, the fourth included, has floor `>= 3.75`); the stratum budget
+is `(3Y/t_0 - floor_400)/nu = 9.37e-17` and the first jump obeys `j_1 >= 94`.
+The bottom demand stratum is the baseline word plus jumps of arc-depth 94 or
+more. (That stratum is EMPTY: the baseline dies at rung 14(a), and the depth
+floor contradicts rung 15's first-jump ceiling — see the Frontier corollary.)
 
 ### (f) Per-crown x-localization
 
 `x Delta = rho >= 3^(K-1) M_w >= 3^(K-1) floor(C)` gives
-`x >= Tlow * floor(C)/3`: crown `{0,beta}(0,0)` closures have
+`x >= t_0 * floor(C)/3`: crown `{0,beta}(0,0)` closures have
 `x >= 1.4044e22` (top 53.2% of the window); `{beta, 2beta-alpha}` closures
-have `x >= 13 Tlow/9 = 1.6228e22` (top ~16.8%); `{0,beta}(1,0)` closures have
+have `x >= 13 t_0/9 = 1.6228e22` (top ~16.8%); `{0,beta}(1,0)` closures have
 `x >= 1.6852e22` (top **6.35%**). Any instrument priced per-`x` (e.g. the
 L619 prefix-budget sieve) may consume these strata bounds.
 
@@ -1029,56 +1032,292 @@ and `(4,2)`; and the constant-perturbation control fires on 44,368/44,368 words
 in the same run. The battery's `J = 1` count is exactly 440 — rung 14's own
 figure, reproduced through a third code path.
 
+## Rung 16 — the adjacent-cut transfer, the quotient parity wall, and `J >= 91` (candidate proof)
+
+Rung 15's m-cut family is not a set of independent rows. Consecutive cuts are
+joined by an exact integer identity at the full modulus, and that identity kills
+the forced-unit-quotient instrument outright while buying one more jump.
+
+### (a) The transfer identity
+
+Fix a census crown `(a,b,ell)` (rung 14(c)), `L = K - ell`, sentinels `j_0 = 0`
+and `j_{J+1} = L`. For every `0 <= m < J`, **exactly as integers**,
+
+\[
+ 2^{j_{m+2}-j_{m+1}} R_{m+1} - 3^{j_{m+1}-j_m} R_m = b\,\delta_{m+1}\,\Delta.
+ \tag{T}
+\]
+
+*Proof.* Multiply rung 15(a)'s `R_m` by `3^{j_{m+1}-j_m}` and `R_{m+1}` by
+`2^{j_{m+2}-j_{m+1}}`. Term by term the two agree: the constant term is
+`a 2^{A-j_{m+1}} 3^{j_{m+1}}`, the `(1+D)` term is
+`-b(1+D) 2^{L-j_{m+1}} 3^{ell+j_{m+1}}`, the reduced block `k <= m` is
+`b delta_k 2^{A+j_k-j_{m+1}} 3^{j_{m+1}-j_k}`, and the unreduced block
+`k >= m+2` is `b delta_k 2^{j_k-j_{m+1}} 3^{K+j_{m+1}-j_k}`. The single
+disagreement is the pivot `k = m+1`, unreduced (`b delta_{m+1} 3^K`) on the
+current row and reduced (`b delta_{m+1} 2^A`) on the next. Their difference is
+`b delta_{m+1}(2^A - 3^K)`. □
+
+On a corner closure `R_m = x_m Delta` with `x_m` a positive integer, so dividing
+by the **oriented** `Delta > 0`,
+
+\[
+ 2^{g} x_{m+1} = 3^{h} x_m + b\,\delta_{m+1},
+ \qquad g = j_{m+2}-j_{m+1},\; h = j_{m+1}-j_m.
+ \tag{Q}
+\]
+
+### (b) The parity wall: no internal cut has quotient one
+
+Every gap is positive (`g >= 1`, including the terminal `L - j_J`) and every
+crown coefficient `b in {2,8,4,16}` is even, so reducing `(Q)` modulo two gives
+
+\[
+ 2 \mid x_m \qquad (0 \le m < J).
+ \tag{E}
+\]
+
+With `x_m > 0` (rung 15(b)) this forces `x_m >= 2`: **no internal cut satisfies
+`R_m = Delta`.** Only the terminal cut `m = J` can carry quotient one. In
+particular two consecutive forced unit equations would need
+`2^{g} = 3^{h} + b delta_{m+1}`, even on the left and odd on the right.
+
+The named instrument "obtain extra rigidity by forcing one or more internal
+rung-15 quotients to equal one" — rung 15's Frontier candidate (1) — is
+therefore **dead as a class**, with an exact obstruction rather than a soft
+failure. The wall does **not** cover the full recursion `(Q)` with `x_m >= 2`.
+
+The one escape `(E)` leaves — the terminal cut, which `(T)` does not reach — is
+closed to a point by (e) below: with `x_J = 1` the telescope window forces
+`j_J` into an interval of length `log2(1 + b 2^theta B(C)/z_0)/lambda`, which is
+`0.7183 / 0.4497 / 0.0011 / 0.0977` at the smallest admissible `z_0` — **below 1
+on every crown**. So a terminal unit quotient pins `j_J` to at most one integer,
+determined by the first cut `(j_1, x_0)`.
+
+### (c) The quotient valuation
+
+Writing `t = v_2(b delta_{m+1})`, the left side of `(Q)` is divisible by `2^g`
+and `3^h` is a unit modulo every power of two, so
+
+\[
+ v_2(x_m) \ge \min(g, t), \quad\text{with equality } v_2(x_m) = t \text{ when } g > t.
+ \tag{V}
+\]
+
+For an actual closure the heights are rung 13(b)'s
+`delta_k = 2^{e_{j_k}} - 2^{e_{j_k-1}}` with `(e_i)` the nondecreasing excess
+staircase, so `v_2(delta_k) = e_{j_k-1}` exactly, and after `k-1` strict rises
+`e_{j_k-1} >= k-1`. Hence with `v = v_2(b)`,
+
+\[
+ t_m := v + m \le v_2(b\,\delta_{m+1}).
+ \tag{V'}
+\]
+
+(For the fourth crown this uses rung 13(c)'s reading that its short arc is the
+single site `2beta` and carries no jump, so the crown has one excess staircase.)
+
+### (d) The jump floor improves to `J >= 91` on all four crowns
+
+Write `Q = 2^A/Delta`, `C = a + b 2^theta B(C)`, `c = log2(CQ)`,
+`lambda = log2 3`. Rung 15(c)/(d) is exactly `x_m < 2^{eps_m}` with
+`eps_m = c + lambda j_m - j_{m+1}`, and the terminal bound is
+`j_J > (L - c)/lambda`.
+
+Fix rational upper endpoints `lam_hi >= lambda`, `c_hi >= c` and set
+
+\[
+ N_0 = 0, \qquad N_{m+1} = \lceil \mathrm{lam\_hi}\,N_m + c\_hi - t_m\rceil - 1.
+\]
+
+Suppose `j_m <= N_m`. If `g > t_m` then `(V)`+`(V')` give `x_m >= 2^{t_m}`,
+which with the size bound gives `j_{m+1} < lambda j_m + c - t_m`, hence
+`j_{m+1} <= N_{m+1}`. If `g <= t_m` then `x_m >= 2^{g}`, hence
+`g < eps_m`, i.e. `j_{m+2} < lambda j_m + c`, and the bridge
+`N_{m+2} >= ceil(lam_hi N_m + c_hi) - 1` (certified for every `m < 90`) gives
+`j_{m+2} <= N_{m+2}`. Starting from `j_0 = 0 = N_0`, each step advances the
+index by one or two, so a `J = 90` ladder is bounded at index 90 or at the
+sentinel 91. Both are contradicted:
+
+| crown | terminal floor | `N_90` | `N_91` | `L` |
+| --- | ---: | ---: | ---: | ---: |
+| `beta` | `129739485180145375341` | `125686738157043280483` | `199208766816872478576` | `205632218873398596255` |
+| `00` | `129739485180145375339` | `124623474384229269726` | `197523533608586972809` | `205632218873398596254` |
+| `10` | `129739485180145375340` | `123878734428828631194` | `196343148706488214437` | `205632218873398596254` |
+| `fourth` | `129739485180145375338` | `124617646374161948353` | `197514296431176443052` | `205632218873398596253` |
+
+So `J = 90` is impossible, and with rung 15(d)'s `J >= 90`:
+
+> **Every corner-window closure has `J >= 91`, on every census crown.**
+
+The exact size ledger independently needs `5 / 0 / 3 / 0` forced internal cuts
+at `J = 90` (monotone dynamic program over `U(j) = ceil(lambda j + c - 1) - 1`
+and `V(j) = ceil(lambda j + c) - 1`); parity alone kills the two positive rows,
+and the valuation envelope kills all four. At `J = 91` every crown admits a
+zero-forced, budget-admissible staircase profile (first jump 75–77, later gaps
+`>= 4`), so no positive forced fraction survives one jump above the old floor.
+
+### (e) The telescope, and what remains
+
+Put `z_m = 2^{j_{m+1}} x_m / 3^{j_m}`. Multiplying `(Q)` by
+`2^{j_{m+1}}/3^{j_{m+1}}` gives, exactly,
+
+\[
+ z_{m+1} = z_m + b\,\delta_{m+1}(2/3)^{j_{m+1}}.
+ \tag{TEL}
+\]
+
+Consequences, each immediate: `z` is strictly increasing; rung 15(c)'s whole
+size sandwich is the single statement `0 < z_m < CQ`; by rung 15(c)'s budget
+transfer all `J+1` values lie in the window `[z_0, z_0 + b 2^theta B(C)]` with
+`z_0 = 2^{j_1} x_0`; and since `x_J >= 1`,
+
+\[
+ j_J \ge \bigl(L - \log_2(2^{j_1}x_0 + b\,2^{\theta}B(C))\bigr)/\lambda,
+\]
+
+a last-jump floor sharper than rung 15(d)'s by up to `46 / 46 / 42 / 46`
+positions, and the first relation the filtration has between its first cut and
+its last. Taking `x_J = 1` in the same window gives the terminal statement used
+in (b): `(L - log2(z_0 + b 2^theta B))/lambda <= j_J <= (L - log2 z_0)/lambda`,
+an interval shorter than one integer on every crown. (TEL) also explains rung
+15's Frontier pre-check (ii): the m-cut rows
+are **one orbit** — `z_m` is determined by `z_0`, and `z_0` by `x_0` — so the
+family carries exactly one arithmetic condition and no subsystem of its rows is
+independent information.
+
+### Not claimed
+
+Emptiness. The floor moves `90 -> 91` and no further by this route: the envelope
+kills every `J <= 90` and no `J >= 91` (`N_91/floor = 1.51-1.54`), so a further
+`+1` needs the envelope cut by `~34%` — about `0.6` extra bits of penalty at
+every step, where the entire valuation penalty currently buys `4%` at `J = 91`.
+`(V')` is tight (the unit-rise staircase `E_m = m` is budget-admissible), so
+sharpening it is not the missing `34%`. What `(V)` does leave is the **odd
+part**: wherever `g > t` it is an equality, `x_m = 2^{v_2(b)+E_m} u_m` with
+`u_m` odd, and by (TEL) the `u_m` are one orbit. How often that equality is
+guaranteed is bounded but small — the budget alone
+(`t <= log2(b 2^theta B(C)) + (lambda-1) j_{m+1}`) forces `g > t` at **at least
+2 of the 90 steps (1 on the fourth crown)**, by an exact rational dynamic
+program; a sharper count needs a two-index program over `(j_m, j_{m+1})` that
+has not been run. The odd part is the priced object; its coverage is not yet
+priced.
+
+### Fences
+
+Oriented at `t = 0`; the only modulus read is the literal full `Delta`. No
+absolute value, no magnitude estimate, no auxiliary invertible modulus, no
+p-adic read of the pivot value, no normalized-kernel aggregate, no witness
+search, no Baker–Davenport input. The `+1` is consumed at orientation
+(`Delta = 2^A - 3^K > 0` is what makes each `R_m` a *positive* integer multiple
+of `Delta`); `(T)` then shows the literal `+1` cannot occur internally. The
+orientation premise is checked to FAIL at the inhabited twin `(K,A) = (7,11)`
+(`Delta = -139`, signed quotients `(-6,-20)`), where genuine closures live.
+
+### Scope and dependencies
+
+Tier 0, author-recorded. Inherits rung 15(a)'s `R_m` and (b)/(c)/(d)'s
+positivity, sharp size bound and terminal bound; rung 13(b)'s excess-staircase
+heights and 13(c)'s fourth-crown arc reading; rung 13(d)/14(b)'s budgets
+`B(C)` (re-derived independently on the verifying pass — all four values
+reproduce, and the engine's `pb_hi` dominates `2^theta B(C)` with margins
+`7.4e-5 / 7.4e-5 / 7.4e-5 / 4.6e-5`); rung 8's `Q` **on its upper side only**
+(the historic lower endpoint is refuted — `evidence/q_enclosure.py` — and
+every statement here is checked to use `Q` only where the upper side is the
+conservative one, with the filed integers' invariance under the corrected
+bracket certified in the engine's corrected-`Q` block).
+
+**Engine.** `evidence/mcut_transfer.py` — 64 checks, 0 failures, stdlib only,
+exact `Fraction`/big-integer arithmetic: the exact accounting and envelope on
+all four crowns; the 15-cell analogue battery (all 2,501,389 words enumerated,
+44,368 admissible crown ladders, 177,450 adjacent pairs, `(T)` exact on every
+one); a deterministic nonvacuous parity population (16 small-cell ladders
+genuinely satisfying `Delta | R_0`: 53 internal cuts, 53 even, 0 odd, with the
+valuation law `(V)` checked at every one) and an odd-`b` control producing odd
+quotients on the same code path; a corrected-`Q` invariance block (every
+integer in the tables above unchanged under `evidence/q_enclosure.py`'s
+bracket, with a firing sensitivity control); and five discriminating controls,
+each shown to fire in the same run — translated target (`t = 10 mod 13`:
+correction `-1`, odd quotient, evenness fails off the literal phase),
+same-cardinality structure-blind odd-`b` family (`4/4` unit hits against `0/4`
+for the real even coefficients), inhabited-twin absolute-value mutation,
+coefficient mutation, and a five-bit inflation of the sharp size constant that
+reverses the `J = 90` exclusion on `4/4` crowns.
+
 ## Frontier
 
-Rungs 14–15 close the base of the ladder filtration. The four vertex rows are
-dead, the one-jump stratum is dead on all four crowns, and every surviving
-ladder now satisfies the m-cut recursion (REC). The demand that remains is
-exactly:
+Rungs 14–16 close the base of the ladder filtration. The four vertex rows are
+dead, the one-jump stratum is dead on all four crowns, every surviving ladder
+satisfies the m-cut recursion (REC) and the quotient recurrence (Q), and every
+internal quotient is even (rung 16(b)). The demand that remains is exactly:
 
-> a census crown, a ladder with `J >= 90` jumps, first jump in the
-> `K`-independent window `[horizon, 79]`, last jump past `0.6309 K`, and
-> `j_(m+1) < 74 + j_m log_2 3 + O(1)` at every step.
+> a census crown, a ladder with `J >= 91` jumps, first jump in the
+> `K`-independent window `[horizon, 79]`, last jump past `0.6309 K`,
+> `j_(m+1) < 74 + j_m log_2 3 + O(1)` at every step, and `2 | x_m` at every
+> internal cut.
 
-**The priced objects, in order:** (1) the surviving ladder set above — the open
-question is whether a *second* size functional (not the
-`3^(j_m)/2^(j_(m+1))` ratio the m-cut family measures) separates it; (2) the
-`x`-localizations of rung 13(f) composed with the jump-count floor `J >= 90`;
-(3) the first-jump window itself — it is finite and `K`-free, so any instrument
-that prices a *single* `(j_1, delta_1)` pair now prices a bounded object.
-(Rung 13(e)'s sub-`T` sliver is no longer on this list; it is closed, below.)
+**The forced-`x_m = 1` candidate — formerly priced here as candidate (1) — is
+DEAD.** Consecutive m-cuts obey the exact oriented transfer `(T)` (rung 16(a));
+since all four crown coefficients `b = 2/8/4/16` are even, reduction modulo two
+forces `2 | x_m` for every internal cut. Hence no internal equation
+`R_m = Delta` can occur; only the terminal cut can carry quotient one, and the
+telescope window pins that case to at most one `j_J` (rung 16(b)/(e)). The
+forced-strip accounting confirms the collapse quantitatively: at `J = 90` the
+exact size ledger needs `5/0/3/0` forced internal cuts on crowns
+`beta/00/10/fourth` — parity kills the positive-count rows, and the valuation
+envelope kills all four, giving `J >= 91` (rung 16(d)). Already at `J = 91`,
+all four crowns admit zero-unit-forced-cut staircase profiles inside the
+position-weighted budgets: no positive unit-forced fraction survives one jump
+above the old floor. The wall covers only instruments whose added rigidity is
+one or more internal unit quotients; it does not wall the full quotient
+recurrence.
 
-**A named candidate for (1), UNVERIFIED — no attack has run on it** (priced at one full attack turn): each cut gives `R_m = x_m
-Delta` with `x_m` a positive integer below `(a + b 2^theta B) 3^(j_m)
-2^(74 - j_(m+1))`; when `j_(m+1)` sits within ~1.6 bits of the kill threshold
-this forces `x_m = 1`, turning the cut into the EXACT equation `R_m = Delta`
-— an S-unit identity at the full modulus, far more rigid than a
-divisibility. A ladder at the jump-count floor `J = 90` climbs from
-`j_1 <= 79` to `j_J > 0.6309 K` with every step within `O(1)` of (REC)'s
-maximum, hence every cut near the forced regime — `J` simultaneous exact
-equations. Two pre-checks before any spend, neither done: (i) how fast the
-forced-`x_m = 1` regime degrades as `J` grows past 90 (slack returns and
-`x_m` is free again); (ii) whether `R_m = Delta` at consecutive cuts is
-independent information or collapses to the single row (the head/tail
-congruence pairing collapsed for exactly that reason; these are integer
-equations, not congruences, so the answer may differ — it must be checked
-first).
+**Re-priced objects, in order:**
 
-**Corollary (verified, `evidence/sliver_collapse.py`, 7 checks, 0 failures).**
-Rung 13(e) confines the sub-`T` stratum (`x <= Tlow + 2`) to the baseline word
-plus crown-`{beta}` ladders with `j_1 >= 238` (`>= 123` at the boundary pair).
-The baseline word is dead by rung 14(a); for the ladders, rung 15's ceiling
-for crown `{beta}` is `j_1 <= 76` (the collapsed in-sliver budget tightens it
-to `75`), contradicting both floors. So **the sub-`T` sliver contains no
-corner-window closure** — a composition of rungs 13(e), 14(a) and 15: the
-233,899 integers rung 12 added below `floor(T)` are removed, and the demand
-window collapses back to L619's theorem interval `(T, X*]`. Rung 12's
-"corridor floor is `3 - 6.24e-17`, not `3`" correction is thereby retired.
+1. **The quotient-valuation recurrence and its odd part (the surviving
+   face).** `(Q)` gives `v2(x_m) >= min(g, v2(b delta_(m+1)))`, with equality
+   when `g > v2(b delta_(m+1))` (rung 16(c)); for a real staircase
+   `v2(delta_(m+1))` is the accumulated excess before the next rise. Its
+   first exact composition with rung 15's Archimedean upper size is landed —
+   the one-or-two-step envelope excluding `J = 90` — and that envelope is
+   SPENT: it kills every `J <= 90` and no `J >= 91` (a further `+1` needs it
+   cut ~34% while `(V')` is tight — do not buy "a sharper `E_m`"). What
+   survives is the odd part: wherever `g > t` the valuation is exact,
+   `x_m = 2^(v2(b)+E_m) u_m` with `u_m` odd, and by (TEL) the `u_m` are one
+   orbit determined by `x_0`. An instrument on the odd part must exploit
+   structure in those residues, never their scarcity (the vacuity trap and
+   the no-witness-search fence bind). This is a full-modulus quotient read —
+   not a pivot-depth read and not a normalized aggregate.
+2. **`x`-localizations times the corrected jump floors.** Rung 13(f)'s crown
+   intervals now compose with `J >= 91` on every crown.
+3. **The bounded first pair `(j_1, delta_1)`.** It now carries the exact
+   extra facts `2 | x_0` and the first quotient-transfer row, plus (TEL)'s
+   first↔last coupling (`z_J >= z_0` relates `j_J` to `(j_1, x_0)`). Any
+   instrument must price the quotient without re-reading target displacement
+   (the displacement-tautology fence remains live).
 
-The two vertex rows are no longer base points — they are resolved. Rung 13(g)'s
-"OPEN" annotation on them should be updated when this lands, as should rung
-13(e)'s "the sub-`T` demand stratum is the baseline word plus jumps of arc-depth
-238 or more" (that stratum is now empty).
+**Sign and scope of the wall.** The argument is oriented at `Delta > 0`; the
+positive quotients are where the map's `+1` is consumed. At the inhabited twin
+`Delta = -139`, signed quotients are negative and the absolute-value mutation
+fails the transfer control. Evidence: rung 16's `evidence/mcut_transfer.py`
+(the analogue battery and the translated-target, structure-blind, twin, and
+coefficient-mutation controls all live there).
+
+**Corollary (verified, `evidence/sliver_collapse.py`, 8 checks, 0 failures).**
+Rung 13(e) confines the bottom-of-window stratum (`x <= Y = t_0 + 233,899`)
+to the baseline word plus crown-`{beta}` ladders with `j_1 >= 94`. The
+baseline word is dead by rung 14(a); for the ladders, rung 15's ceiling for
+crown `{beta}` is `j_1 <= 76` (the collapsed bottom-stratum budget tightens
+it to `75`), contradicting the floor. So **the bottom 233,899 integers of
+the demand window carry no corner-window closure** — a composition of rungs
+13(e), 14(a) and 15: the demand window shrinks from `(t_0, X*]` to
+`(Y, X*]`. (There is no sub-`T` integer stratum at all: `floor(T) = t_0`
+exactly, so `(t_0, T]` is integer-free — `evidence/q_enclosure.py`; an
+earlier reading of this corollary as removing "integers below `floor(T)`"
+rode the refuted rung-8 enclosure.)
+
+The two vertex rows are no longer base points — they are resolved. Rung
+13(g)'s "OPEN" annotation on them should be updated when this lands.
 
 ## Fences and sign
 
@@ -1210,9 +1449,12 @@ sharp (REC) constant, the slack-display defect pinned).
 real admissible census-crown ladders at every cut, 221,818 instances,
 zero mismatches/nonpositives).
 
-`evidence/sliver_collapse.py` (Frontier corollary) — 7 checks: the
+`evidence/sliver_collapse.py` (Frontier corollary) — 8 checks: the
 floor-vs-ceiling contradiction, the baseline's rung-14(a) exponent
-sandwich, and the 233,899-integer sliver's removal.
+sandwich, and the removal of the window's bottom 233,899 integers.
+`evidence/q_enclosure.py` — the exact-`Fraction` fourth-route interval
+certificate for `2^A/Delta` (7 checks: `floor(T) = t_0`; the historic pin
+and the historic `delta*` digits excluded; firing sensitivity control).
 
 Expected terminal lines of every engine (all run bare from this directory;
 outputs land in the gitignored `output/`):

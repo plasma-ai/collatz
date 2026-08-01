@@ -290,3 +290,89 @@ Gate record at fingerprint time: full battery (test.sh) exit 0; wiki lint
 math/wiki/helm all "No issues found"; memory lint clean; tools ledger
 --check and tools reflint clean; all six filed evidence legs green bare
 from their filed locations.
+
+## Entry: the adjacent-cut transfer, the parity wall, and J >= 91 (160.1)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — REVIEW seat, attached.
+Timestamp: Sat Aug 1 09:14:02 UTC 2026. Label: 160.1.
+
+**Central claim audited (the load-bearing composition the re-priced frontier
+leans on):** consecutive m-cuts of every census crown obey the exact integer
+transfer `2^(j_(m+2)-j_(m+1)) R_(m+1) - 3^(j_(m+1)-j_m) R_m =
+b delta_(m+1) Delta` (T) at the full modulus; on a closure the quotient
+recurrence `2^g x_(m+1) = 3^h x_m + b delta_(m+1)` (Q) forces every internal
+quotient even (E) — so the rung-15 Frontier's priced
+simultaneous-`x_m = 1` candidate is DEAD as a class (exact obstruction:
+parity of `b`), with the
+terminal escape pinned to at most one `j_J` by the telescope window — and the
+quotient valuation `v2(x_m) >= min(g, v2(b delta_(m+1)))` (V) composed with
+the sharp rung-15 size bound excludes `J = 90` on all four crowns: **every
+corner-window closure has J >= 91**.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, this seat's own work: (1) Theorem A re-derived BY HAND from
+rung 15(a)'s displayed formula read off the corpus page — all four term
+classes match under the two multipliers, the pivot `k = m+1` is the single
+difference (`b delta 3^K` unreduced vs `b delta 2^A` reduced), and exponent
+legality holds at both boundaries (`m = 0`, `m = J-1`, sentinel `s = L`);
+(2) the (E) argument (g >= 1, b even, 3^h odd) and both halves of (V)
+(dyadic valuation of a sum) walked; (3) Theorem B's one-or-two-step
+induction walked including the two terminal parities (index 90 vs sentinel
+91) and the monotonicity licence; (4) fresh re-run at this seat of the
+combined filing engine from a digest-verified copy
+(`06a1ee4010f7c38b56…`), printed output produced this step: `checks=64
+failures=0`, `status=pass`, exit 0 — including the nonvacuous (E)
+population (53 internal cuts, 53 even), the odd-`b` firing control, and the
+corrected-Q invariance block. Chain beneath: CONVERGE (opus-5, pin matched)
+re-derived all constants by three independent routes and every filed
+integer matched; RESOLVE (fable-5, pin matched) added a fourth constant
+route, a third full integer recomputation, hand-walks of CONVERGE's new
+telescope work, and re-ran both prior seats' engines byte-identically.
+ATTACK's model verified from the codex rollout as the pinned gpt-5.6-sol.
+
+**Inherited-ground refutation confirmed on the same record:** rung 8's
+`2^A/Delta = 11235001691093021491200 +- 1` is REFUTED — true value
+`…257302.4389` (four independent routes, exact-Fraction intervals; defect
+233,898; the page's `delta* = 1.2841079e-22` also wrong at digit 7). The
+ledger's own L619 `t_0` row carries the correct value (`floor(T) = t_0`
+exactly), so the "233,899-integer sub-T sliver" the corpus reasoned about
+never existed as stated — the corrected rung-13(e)/Frontier-corollary is
+REFRAMED strictly stronger (bottom-of-window stratum `(t_0, Y]`, first-jump
+floor 94 vs ceiling 76, window shrinks to `(Y, X*]`). Repair applied this
+step from the staged `page_edits.md` + three engines; every rung-16 integer
+is invariant under the corrected constant (certified in the filed engine).
+
+Known limits ON the record: everything filed is tier-0 candidate proof
+awaiting adversarial audit (same-chain verification cannot raise a tier);
+rung 15(a)-(d), 13(b)/(c)/(d), 14(b) remain inherited own-chain tier-0
+ground (budgets B(C) re-derived at CONVERGE/RESOLVE; the rest re-typed, not
+re-audited); the J = 91 zero-forced witness profiles are computational
+evidence (witness constructions, re-run not re-implemented); Completion
+Requirement 1's branch-(i)/(ii) full strength is NOT met — J >= 91 is a
+first step and the unit-forcing wall is a class kill, not the whole
+oriented-comparison class; the surviving priced object (the odd-part orbit
+u_m) has had no attack.
+
+Addendum (audited-state fingerprint). Computed at the REVIEW seat after all
+filings (rung 16 with its three staged edits applied; the Frontier rewrite;
+the eight-site rung-8 constant repair; the four evidence engines landed and
+run green bare from their filed homes — mcut_transfer 64/64, q_enclosure 7/7,
+sliver_collapse 8/8, arc_ladder 32 checks — with the regenerated gitignored
+report), the memory fold, the steer intake (3D732203 ack sent, 4B9D3DBC),
+and the post-mortem were on disk. Token:
+`eda9eebad05eabb7b7830af7bca328ea24f36cc3`. Command, run from the worktree
+root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate record at fingerprint time: full battery (test.sh) exit 0 on the filed
+state (log: node tmp/review/battery_160_1.log); wiki lint math "No issues
+found" after one hyphen-dangle repair; memory lint clean; tools ledger
+--check, tools reflint, and tools display-gate clean re-run after all edits;
+all four touched evidence legs green bare from their filed locations.

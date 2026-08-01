@@ -24,12 +24,13 @@ R2 (corner horizons; consumes the rung-12 census + ceiling 3X*/t0):
   first jump j1 >= h(C) with h = (1, 3, 8) for the three surviving crowns;
   per-position envelope e_i <= log2(1 + (1-nu) B(C) / (nu^i (1-nu^400))).
 
-R3 (the sub-T sliver): every corner-window closure with x <= Tlow + 2,
-  Tlow = 11235001691093021491198 (rung 8's certified enclosure of
-  2^A/Delta = T+1, re-certified in-chain this iteration), has crown {beta};
-  with x <= Tlow its first jump satisfies j1 >= h_gap (computed, ~238).
+R3 (the bottom-of-window stratum; CORRECTED -- rung 8's old enclosure of
+  2^A/Delta was refuted by the 160.1 verification chain, floor(T) = t0
+  exactly): every corner-window closure with x <= Y,
+  Y = 11235001691093021491200 = t0 + 233899 (the historic Tlow + 2, the same
+  integer set), has crown {beta} and first jump j1 >= h_bot (computed, 94).
 
-R4 (x-localization per crown): x >= Tlow * floor_400(C) / 3.
+R4 (x-localization per crown): x >= t0 * floor_400(C) / 3.
 
 Vertex rows: the three no-jump words reduce to TWO explicit S-unit rows:
   {beta} and {0,beta}(1,0):  Delta | 3^K - 2^K
@@ -313,7 +314,8 @@ A, K = 325919355854421968365, 205632218873398596256
 AL, BE = A - K, 2 * K - A
 T0 = 11235001691093021257301
 XSTAR = 17233559145553948757361
-TLOW = 11235001691093021491198          # T >= TLOW from 2^A/Delta = T+1 = ...491200 +- 1
+YBOT = 11235001691093021491200          # bottom-stratum ceiling = t0 + 233899 (historic
+                                        # Tlow+2; rung 8's old pin refuted: floor(T) = t0)
 NTRUNC = 400
 
 nu = (Decimal(-AL) / Decimal(K) * LN2).exp()
@@ -388,24 +390,18 @@ check("R2 envelope: e_i = 0 below the horizon and caps grow ~ log2((3/2)^i)",
       all(all(env[c][i] == 0 for i in range(H[c] or 0)) for c in env),
       str({c: env[c][:12] for c in env}))
 
-# R3: the sub-T sliver
-room_gap = Decimal(3) - floors["{beta}"]
-B_gap = room_gap / nu
-h_gap = horizon(B_gap)
-xpair_cap = Decimal(3) * Decimal(TLOW + 2) / Decimal(TLOW)
-room_pair = xpair_cap - floors["{beta}"]
-h_pair = horizon(room_pair / nu)
-check("R3: x <= Tlow forces M_w <= 3, crown {beta}, and a deep first jump",
-      room_gap > 0 and h_gap is not None and h_gap >= 200
-      and all(floors[c] > 3 for c in floors if c != "{beta}"),
-      f"room={room_gap:.3E} h_gap={h_gap}")
-check("R3: even x <= Tlow+2 (boundary pair) forces crown {beta} with j1 >= h_pair",
-      xpair_cap < floors["{0,beta}(0,0)"] and h_pair is not None and h_pair >= 100,
-      f"M_w cap {xpair_cap:.24f} < {floors['{0,beta}(0,0)']:.24f}; h_pair={h_pair}")
-print(f"corner R3: h_gap = {h_gap} (x <= Tlow), h_pair = {h_pair} (x <= Tlow+2)")
+# R3: the bottom-of-window stratum (corrected; M_w <= 3x/T <= 3x/t0 since t0 < T)
+xbot_cap = Decimal(3) * Decimal(YBOT) / Decimal(T0)
+room_bot = xbot_cap - floors["{beta}"]
+h_bot = horizon(room_bot / nu)
+check("R3: x <= YBOT forces M_w < 3.75, crown {beta}, and first jump j1 >= 94",
+      room_bot > 0 and h_bot == 94
+      and all(floors[c] > xbot_cap for c in floors if c != "{beta}"),
+      f"M_w cap {xbot_cap:.24f}; room={room_bot:.3E} h_bot={h_bot}")
+print(f"corner R3: h_bot = {h_bot} (x <= YBOT = t0 + {YBOT - T0})")
 
 # R4: per-crown x-localization  (x Delta = rho >= 3^(K-1) M_w >= 3^(K-1) floor)
-xmin = {c: (Decimal(TLOW) * floors[c] / 3) for c in floors}
+xmin = {c: (Decimal(T0) * floors[c] / 3) for c in floors}
 window = Decimal(XSTAR - T0)
 loc = {c: float((Decimal(XSTAR) - xmin[c]) / window) for c in floors}
 check("R4: crown (1,0) closures live in the top ~7 pct of the window, (0,0) in ~53 pct",
@@ -515,12 +511,12 @@ check("control: corrupting f0 by 2^(1/K) breaks the weighted factorization",
 outdir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output")
 outdir.mkdir(parents=True, exist_ok=True)
 report = {
-    "stamp": "121.2", "seat": "RESOLVE arc-ladder normal form",
-    "corner": {"A": A, "K": K, "t0": T0, "Xstar": XSTAR, "Tlow": TLOW,
+    "stamp": "160.1", "seat": "RESOLVE arc-ladder normal form (corrected)",
+    "corner": {"A": A, "K": K, "t0": T0, "Xstar": XSTAR, "Ybot": YBOT,
                "nu": str(nu), "ceiling": str(CEIL),
                "floors": {c: str(f) for c, f in floors.items()},
                "budgets": {c: str(b) for c, b in BUDGET.items()},
-               "horizons": H, "h_gap": h_gap, "h_pair": h_pair,
+               "horizons": H, "h_bot": h_bot,
                "envelope_first_41": env,
                "xmin_per_crown": {c: str(x) for c, x in xmin.items()},
                "window_fraction": loc},

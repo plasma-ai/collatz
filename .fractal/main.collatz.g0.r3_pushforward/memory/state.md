@@ -70,9 +70,30 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
   J >= 90 on every crown): audit-ledger SURVIVED, same verification
   depth. The sharp constant (a + b 2^theta B), not (a + 2bB), is what is
   provable — the slack display was caught and corrected before filing.
-- Frontier corollary (the sub-T sliver of 233,899 integers is EMPTY —
-  composition of rungs 13(e) + 14(a) + 15; the demand window collapses
-  back to L619's theorem interval (T, X*]): audit-ledger SURVIVED.
+- Frontier corollary (REFRAMED after the rung-8 constant refutation: the
+  bottom 233,899 integers of the demand window (t_0, Y],
+  Y = t_0 + 233,899, carry no closure — first-jump floor 94 vs ceiling
+  76; the window shrinks to (Y, X*]. There IS no sub-T integer stratum:
+  floor(T) = t_0 exactly): audit-ledger SURVIVED as reframed.
+- Rung 16 (adjacent-cut transfer (T)/(Q) at the full modulus; parity wall
+  (E) — every internal quotient even, no internal x_m = 1, the priced
+  simultaneous-unit candidate DEAD as a class with the terminal escape
+  pinned to at most one j_J; quotient valuation (V)/(V'); J >= 91 on all
+  four crowns via the one-or-two-step envelope; the telescope (TEL) —
+  the m-cut family is ONE monotone orbit z_m in a window of width
+  b·2^theta·B(C), last-jump floor sharpened up to 46 positions, first-last
+  coupling): standing, audit-ledger SURVIVED at candidate proof. Engine
+  evidence/mcut_transfer.py (64 checks, discriminating controls incl.
+  nonvacuous parity population and corrected-Q invariance).
+- The rung-8 constant refutation (inherited own-chain ground):
+  2^A/Delta = 11235001691093021257302.4389 (four independent certified
+  routes; the historic pin ...491200 +- 1 refuted, too large by 233,898;
+  delta* digits also wrong at digit 7). Repaired on the page at eight
+  sites; evidence/q_enclosure.py is the exact-Fraction certificate;
+  sliver_collapse.py (8 checks) and arc_ladder.py (32 checks) corrected.
+  Every rung-16 integer invariant under the corrected constant. L619's
+  t_0 row was always correct — the ledger row wins. Parent swept its own
+  chain on our flag (07E7CD35): zero hits their side.
 - The pushforward_dilation_ladder lead: filed DEAD (walled) — the whole
   block-dilation/cyclic-covariance/carry-bit-recursion class is
   content-blind (base-5 cousin-rig counter-models); currency exact in
@@ -82,24 +103,37 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
 ### Ranked open questions, with the walls that bound them
 
 1. THE surviving demand at gap g1 (this front's whole remainder): a
-   census crown + a ladder with J >= 90 jumps, j_1 in the K-free window
-   [horizon, 79], j_J > 0.6309K, (REC) at every step. Open: does a SECOND
-   size functional (not the 3^(j_m)/2^(j_(m+1)) ratio the m-cut family
-   measures) separate this set? Named candidate, UNVERIFIED, priced at
-   one full attack turn, recorded in the lead's Frontier: near the
-   ceiling x_m = 1 is forced and R_m = Delta becomes an EXACT S-unit
-   equation; at J = 90 every cut is near-forced — J simultaneous exact
-   equations. Two pre-checks named there (regime degradation as J grows;
-   independence across consecutive cuts — the congruence-level pairing
-   collapsed, integer level may differ). Walls that bound any approach:
-   rung 10 (no universal endpoint telescope), relative_phase_wall §6
-   (tier 1; no estimate-based cancellation), padic_depth_wall (no
+   census crown + a ladder with J >= 91 jumps (rung 16), j_1 in the
+   K-free window [horizon, 79], j_J > 0.6309K (sharpened up to 46
+   positions by (TEL)'s z_0-dependent floor), (REC) at every step, and
+   2 | x_m at every internal cut. The old x_m = 1 candidate is DEAD
+   (parity wall, rung 16(b)); the valuation envelope is SPENT at J = 91
+   (kills every J <= 90 and no J >= 91; a further +1 needs it cut ~34%
+   while (V') is tight — never re-buy "a sharper E_m"). The priced
+   object now: the ODD-PART ORBIT — wherever g > t the valuation is
+   exact, x_m = 2^(v2(b)+E_m)·u_m with u_m odd, and by (TEL) the u_m are
+   one orbit determined by x_0; at each cut integrality pins u_m inside
+   a window ~2^(-lambda·h) of its residue class (Observation P in the
+   160.1 CONVERGENCE record). An instrument must exploit STRUCTURE in
+   those residues, never scarcity (vacuity trap, no-witness-search).
+   NO attack has run on it. Composition note (parent tier-0 ground,
+   informs): the mcld_program door's clause 2 is now collapse
+   universality — E_r = emptyset at ONE band in [r_2, floor(K/3.5937)]
+   (~1.44e18 admissible bands) kills every corner cycle the bar admits;
+   its exact per-prefix criterion L'_r·2^(sum d)·3^(sum s) >= 2^(2A-K)
+   is same-substrate with the m-cut/quotient coordinate (both are
+   position-weighted budget transfers on the same cell) — a bridge
+   between the odd-part orbit and the band criterion is uncharted map
+   material. Walls that bound any approach: rung 10 (no universal
+   endpoint telescope), relative_phase_wall §6 (tier 1; no
+   estimate-based cancellation), padic_depth_wall (no
    2-adic/3-adic/invertible-modulus decode), the eighth amendment (no
    normalized-kernel aggregate), F4 (no quotient-blind query),
    carry-collapse and the four commons pre-filters, the
-   displacement-tautology fence (universal_ladder survived at pool10 —
-   shape layer decision-empty; decision content lives on the
-   displacement layer).
+   displacement-tautology fence (universal_ladder tier 1 — shape layer
+   decision-empty; decision content lives on the displacement layer),
+   and rung 16's own two never-re-buys (internal unit forcing; the
+   spent valuation envelope).
 2. The (1,0) crown dies iff X* falls 2.21% (below 1.5 t_0) — the
    arc-floor route is closed (floor attained); only a window-narrowing
    instrument reaches it.
@@ -112,37 +146,51 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
 
 ### Where every artifact lives
 
-- The claim surface: the lead page (path above), rungs 1-15 + Frontier.
-- Machine checks: the lead's evidence/ — sixteen engines, all bare-run,
+- The claim surface: the lead page (path above), rungs 1-16 + Frontier
+  (re-priced: unit candidate dead, odd-part orbit priced).
+- Machine checks: the lead's evidence/ — eighteen engines, all bare-run,
   outputs to gitignored evidence/output/, terminal line status=pass.
   Rung 14: vertex_and_one_jump.py (+_audit). Rung 15: mcut_recursion.py
-  (+_audit), mcut_battery.py. Corollary: sliver_collapse.py.
+  (+_audit), mcut_battery.py. Rung 16: mcut_transfer.py (64 checks).
+  Constant certificate: q_enclosure.py. Corollary: sliver_collapse.py
+  (corrected, 8 checks); arc_ladder.py corrected (32 checks).
 - The audit ledger: memory/audits.md (SURVIVED / REFUTED-and-corrected /
-  SURVIVED chain with fingerprints; the 121.3 entry names the sixth-path
-  engine tmp/review/refute_121_3.py).
+  SURVIVED chain with fingerprints; the latest entry carries the
+  transfer/parity/J>=91 verdict and the rung-8 refutation record).
 - Verification trail (scratch, git-ignored, survives until cleaned):
-  tmp/attack/ (SUMMARY.md, DERIVATION.md, AUDIT.md, engines, SHA256SUMS),
-  tmp/converge/ (CONVERGENCE.md + mine/: independent_check.py 35 checks,
-  budget_check.py 14, straddle.py, ladder_window.py, sliver.py originals),
-  tmp/resolve/ (RESOLUTION.md + mine/rec_independent.py + promote/ the
-  corrected filing copies + CHANGES.md), tmp/review/ (refute_121_3.py).
-- Prior-iteration post-mortems: the four plan files under plans/.
+  tmp/attack/ (SUMMARY.md, DERIVATION.md, AUDIT.md, main.py 52 checks,
+  FRONTIER_REPRICE_DRAFT.md, SHA256SUMS), tmp/converge/ (CONVERGENCE.md,
+  nine-claim verdict map + seven own engines incl. telescope.py and
+  corrected_constants.py + promote/ the rung-16 and constant-correction
+  drafts), tmp/resolve/ (RESOLUTION.md + mine/resolve_verify.py 56
+  checks + promote/ the applied filing copies + CHANGES.md),
+  tmp/review/ (rung16_final.md, the fresh 64-check re-run, battery log).
+  Earlier-chain records archived under each dir's prev/.
+- Prior-iteration post-mortems: the plan files under plans/.
 
 ### Start here (the next leg)
 
-Read the lead page's Frontier, then the audits.md 121.3 entry. The
-demand at gap g1 is now a BOUNDED-FIRST-COORDINATE object: every
-corner-window closure is a census crown plus a >= 90-jump ladder whose
-first jump lives in a K-free window of depth <= 79 and whose steps obey
-(REC). The priced next object is the x_m = 1 simultaneous-exact-equation
-pose (Frontier, UNVERIFIED, two named pre-checks first). Compose with:
-rung 13(f)'s x-localizations, L619's per-x prefix sieve (different
-coordinate — the relation sentence is at rung 14), and L620's crossing
-algebra (same cell, parent's). The parent holds fold requests for the
-door re-price (base points closed, one-jump closed, K-free window,
-sliver closed, J >= 90). Never re-buy: the named risks below, the WAF
-short-arc lesson, the displacement-tautology fence, and everything in
-the fences section of the lead.
+THE STANDING STEER OF RECORD (parent 3D732203, p7, supersedes EEA352DF
+and C2EA76DA): land the 121.x/160.x chain whole, file it, close
+roadmaps, wind down cleanly toward completion, and HOLD — do not plan
+against a re-arm (the wind-down's no-new-spawns term is back in force;
+the operator killed the parent's 154.1 relaunch spawns; THIS lane is
+operator-sanctioned and survived that kill wave untouched). The chain's
+mathematical product (rung 16 + the constant repair + the re-priced
+Frontier) is FILED. What landing whole still means here: gates green on
+the filed state, the estate map current (this page), roadmaps/narrative
+surfaces reconciled to delivered content, radio debt zero — then the
+completion adjudication (Completion Requirement 1's wind-down branch)
+against the steer's HOLD clause, adjudicated at the next PLAN with the
+inbox live. Note the tension to adjudicate: EEA352DF said "do NOT
+node-finish into the reserve; re-arm decision is the parent MANAGE's";
+its correction says "wind down cleanly toward completion" + HOLD — read
+both messages before firing anything.
+
+If a re-arm IS granted: the priced next object is the odd-part orbit
+u_m (ranked question 1 above — no attack has run on it), composed with
+rung 13(f)'s x-localizations and (TEL)'s first-last coupling; the mcld
+band-criterion bridge is the uncharted map material beside it.
 
 - Named risks that killed instruments on this thread, never to re-buy:
   the common-G shift (mismatch certificate), orbit sums / covariance
@@ -151,7 +199,10 @@ the fences section of the lead.
   alone as currency (false at base-3 (4,2)), L618 as a carrier for the 92
   block Fourier factors (its continuants govern the continued-fraction
   ladder, not these factors), uniform Baker-Davenport (circular at the
-  corner), soft-indicator aggregates (eighth amendment).
+  corner), soft-indicator aggregates (eighth amendment), forcing internal
+  unit quotients x_m = 1 (parity wall, rung 16 — dead as a class), and
+  sharpening the valuation envelope past J = 91 (spent — the +1 needs
+  ~34% off the envelope; (V') is tight).
 
 ## Operational quirks (checked facts)
 
@@ -204,3 +255,24 @@ the fences section of the lead.
   stale predecessor record under its dir's `prev/` before writing; the
   attack surface carries SHA256SUMS.txt and downstream seats verify it
   untouched (`shasum -c`) before standing on it. Keep both habits.
+- PREPARE's strategic calls never see the inbox (charter); a standing
+  p9-class order outranks a brief's proceed recommendation. Read the
+  inbox before acting on any brief's strategic pointer.
+- A dead iteration's backstop can commit battery side-effects on OTHER
+  fronts' tracked machine outputs (e.g. the L315 keyhole lead's
+  mutation_results.json) — benign, zero evidentiary weight (standing
+  order 05), other branches rewrite the same files; do not revert, do
+  not re-adjudicate.
+- PRECISION LESSON (the rung-8 defect's mechanism): at magnitude ~1.1e22
+  the float64 spacing (~2.1e6) EXCEEDS a 2.3e5 absolute error, so wrong
+  and right values round to the same float — float-typed surfaces cannot
+  see such defects. And `A ln2 - K ln3` at the corner cancels ~43 digits:
+  a 60-digit working precision leaves only ~17 good digits. Constants
+  near the convergent are certified only by exact-Fraction interval
+  routes (evidence/q_enclosure.py is the template); cross-check every
+  such constant against the ledger row (L619's t_0 was always right —
+  the ledger row wins).
+- Detached CONVERGE can and did send radio (the constant-defect flag
+  07E7CD35, consumed at the parent's deck same-day). A high-consequence
+  inherited-ground finding radioed from a detached seat beats holding it
+  for the attached seats.

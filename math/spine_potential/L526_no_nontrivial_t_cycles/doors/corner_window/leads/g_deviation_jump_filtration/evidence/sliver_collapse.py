@@ -1,20 +1,36 @@
-"""CONVERGE 121.3 — the sub-T sliver corollary, verified rather than asserted.
+"""The bottom-of-window corollary, verified rather than asserted (corrected).
 
-Rung 13(e) (filed, tier 0): every corner-window closure with x <= Tlow + 2 has
-crown {beta} and is either the jump-free baseline word or a ladder whose first
-jump obeys j_1 >= 238 (j_1 >= 123 for the boundary pair x = Tlow+1, Tlow+2).
+The historic form of this corollary spoke of a "sub-T sliver": rung 8's
+enclosure pinned 2^A/Delta = 11235001691093021491200 +- 1, making floor(T)
+sit ~2.3e5 above L619's t_0 and the interval (t_0, floor(T)] look like
+233,899 extra integers below the theorem window.  That enclosure was REFUTED
+by the 160.1 verification chain (four mutually independent routes, one of
+them an exact-Fraction interval certificate): the true value is
+
+    2^A/Delta = 11235001691093021257302.4389...,   floor(T) = t_0  EXACTLY,
+
+so (t_0, T] contains no integers at all and the "sliver" never existed.  The
+corollary's content survives STRONGER under the correction, as a statement
+about the BOTTOM OF THE DEMAND WINDOW itself:
+
+Rung 13(e) (corrected): every corner-window closure with x <= Y,
+Y = 11235001691093021491200 = t_0 + 233,899 (the historic Tlow + 2, kept so
+the stratum is the same set of integers), has crown {beta} and is either the
+jump-free baseline word or a ladder whose first jump obeys j_1 >= 94.
 
 Rung 14(a): the baseline word is dead (its row Delta | 3^K - 2^K reduces to
 Delta | 2^alpha - 1 with 0 < 2^alpha - 1 < 2^(A-74) < Delta; independently
 killed at tier 1 by L371(iii)/(iv)).
 
 Rung 15: every closure on crown {beta} has j_1 <= 73 + ceil(log2(a + b B))
-with a = 3, b = 2 -- and in the sliver the budget B is SMALLER than in the
-full window, so the ceiling is at most the full-window one.
+with a = 3, b = 2 -- and on the bottom stratum the budget B is SMALLER than
+in the full window (9.37e-17 against 2.402626), so the ceiling tightens to
+75 there.
 
-The ladder floors contradict the ceiling and the baseline is dead, so the
-sliver is empty and the demand window collapses from (t_0, X*] back to L619's
-theorem interval (T, X*].  A composition of rungs 13(e), 14(a) and 15.
+The ladder floor 94 contradicts the ceiling and the baseline is dead, so the
+bottom 233,899 integers of the demand window carry no corner-window closure:
+the demand window shrinks from (t_0, X*] to (Y, X*].  A composition of rungs
+13(e), 14(a) and 15.
 """
 
 from __future__ import annotations
@@ -36,9 +52,15 @@ def check(ok, name, detail=""):
 
 T0 = 11235001691093021257301
 XSTAR = 17233559145553948757361
-TLOW = 11235001691093021491198          # rung 13(e), <= T
+Y = 11235001691093021491200               # bottom-stratum ceiling (historic Tlow+2)
 A = 325919355854421968365
 K = 205632218873398596256
+
+# T = 3^K/Delta brackets certified by the 160.1 chain (four independent
+# routes; exact-Fraction certificate in the corrected constants' engine):
+# t_0 + 0.43887 < T < t_0 + 0.43888.
+T_LO = T0 + Fraction(43887, 10**5)
+T_HI = T0 + Fraction(43888, 10**5)
 
 
 def ceil_log2(x: Fraction) -> int:
@@ -55,41 +77,50 @@ B_full = Fraction(2403, 1000)                 # rung 13(d): B({beta}) = 2.402626
 ceil_full = 73 + ceil_log2(Fraction(a) + b * B_full)
 check(ceil_full == 76, "rung-15 ceiling for crown {beta} at the FULL window budget", f"j_1 <= {ceil_full}")
 
-# in the sliver the ceiling is 3x/T <= 3, so the room is 3 - floor_400({beta})
-# = 2.6e-42 and B is ~3.9e-42 -- far below B_full.  Monotonicity gives:
-B_sliver_cap = Fraction(1, 10**30)            # any bound >> 3.9e-42 suffices
-ceil_sliver = 73 + ceil_log2(Fraction(a) + b * B_sliver_cap)
-check(ceil_sliver == 75 and ceil_sliver <= ceil_full,
-      "rung-15 ceiling in the SUB-T sliver is even tighter (the budget collapses there)",
-      f"j_1 <= {ceil_sliver}")
+# the bottom stratum's budget: M_w <= 3x/T <= 3Y/t_0 (t_0 < T), so the room is
+# 3Y/t_0 - floor_400({beta}) = 3*233899/t_0 + 2.6e-42 and B = room/nu = 9.37e-17.
+room_bottom = Fraction(3 * (Y - T0), T0) + Fraction(26, 10**43)
+NU_LO = Fraction(2, 3) * (1 - Fraction(1, 10**40))    # nu = (2/3) 2^(-theta/K)
+NU_HI = Fraction(2, 3)
+B_bottom = room_bottom / NU_LO
+check(B_bottom < Fraction(94, 10**18),
+      "bottom-stratum budget B = (3Y/t0 - floor_400)/nu < 9.4e-17",
+      f"B <= {float(B_bottom):.6e}")
+ceil_bottom = 73 + ceil_log2(Fraction(a) + b * B_bottom)
+check(ceil_bottom == 75 and ceil_bottom <= ceil_full,
+      "rung-15 ceiling on the BOTTOM stratum is even tighter (the budget collapses there)",
+      f"j_1 <= {ceil_bottom}")
 
-# rung 13(e)'s floors (the ladder case)
-FLOOR_DEEP, FLOOR_BOUNDARY = 238, 123
-check(FLOOR_BOUNDARY > ceil_full and FLOOR_DEEP > ceil_full,
-      "CONTRADICTION: rung 13(e)'s sliver floors both EXCEED rung 15's ceiling",
-      f"floors {FLOOR_DEEP} / {FLOOR_BOUNDARY} > ceiling {ceil_full}")
+# rung 13(e)'s corrected floor: a jump at position i needs
+# nu^i <= (1-nu) B / (1 - nu^400); at i = 93 this FAILS, so j_1 >= 94.
+rhs = (1 - NU_LO) * B_bottom / (1 - NU_HI ** 400)
+check(NU_LO ** 93 > rhs,
+      "no first jump before position 94: nu^93 exceeds the envelope threshold",
+      f"nu^93/threshold = {float(NU_LO ** 93 / rhs):.4f} > 1")
+FLOOR_BOTTOM = 94
+check(FLOOR_BOTTOM > ceil_full,
+      "CONTRADICTION: the corrected stratum floor EXCEEDS rung 15's ceiling",
+      f"floor {FLOOR_BOTTOM} > ceiling {ceil_full}")
 # the jump-free baseline word (13(e)'s other case) is dead by rung 14(a):
 # its reduced row 2^alpha - 1 obeys 0 < 2^alpha - 1 < 2^(A-74) < Delta,
 # which at exponent level is 0 < alpha < A - 74
-check(0 < A - K < A - 74 and FLOOR_BOUNDARY > ceil_full,
-      "COROLLARY the sub-T sliver x <= Tlow + 2 contains no corner-window closure "
+check(0 < A - K < A - 74 and FLOOR_BOTTOM > ceil_full,
+      "COROLLARY the bottom stratum x <= Y contains no corner-window closure "
       "(baseline dead by rung 14(a); ladders dead by the rung-15 ceiling)",
-      f"window collapses from (t0, X*] to (Tlow+2, X*], i.e. x > {TLOW + 2}")
+      f"the demand window shrinks from (t0, X*] to (Y, X*], i.e. x > {Y}")
 
-# how big was the sliver?
-check(TLOW + 2 - T0 > 0,
-      "the closed sliver is the ~2.3e5 integers rung 12 had to add below floor(T)",
-      f"|sliver| = {TLOW + 2 - T0} integers removed from the demand")
+# the stratum is exactly the historic head count, now INSIDE the window
+check(Y - T0 == 233_899 and T0 + 1 > T_HI - 1,
+      "the closed stratum is the bottom 233,899 integers of (t_0, X*] "
+      "(the historic 'sliver' count; the sliver itself is EMPTY: floor(T) = t_0)",
+      f"|stratum| = {Y - T0} integers removed from the demand")
 
-# and the collapse restores L619's theorem interval as the exact demand window
-check(TLOW <= 11235001691093021491199,
-      "Tlow <= T, so (Tlow+2, X*] sits inside L619's (T, X*] up to the +-1 enclosure",
-      f"rung 8 pins 2^A/Delta = 11235001691093021491200 +- 1")
-
-# consequence for rung 12's corridor floor: the honest floor becomes the (T, X*] one
-check(Fraction(3 * (TLOW + 3), 11235001691093021491201) > Fraction(2999999, 10**6),
-      "with the sliver gone the corridor floor is the (T, X*] floor, not 3 - 6.24e-17",
-      f"3(Tlow+3)/(T+1) >= {float(Fraction(3 * (TLOW + 3), 11235001691093021491201)):.15f}")
+# consequence for rung 12's corridor floor over the INTEGER window: with
+# floor(T) = t_0 the smallest in-window integer is t_0 + 1 > T, so the floor
+# is 3(t_0+1)/T > 3 -- there is no in-window integer with 3x/T below 3.
+check(Fraction(3 * (T0 + 1), 1) / T_HI > 3,
+      "corrected corridor floor over (t_0, X*] integers is ABOVE 3 (= 3 + 1.498e-22)",
+      f"3(t0+1)/T >= {float(Fraction(3 * (T0 + 1), 1) / T_HI - 3):.3e} above 3")
 
 print()
 print(f"checks={CHECKS} failures={len(FAILS)}")
