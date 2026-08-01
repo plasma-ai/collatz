@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:31:14Z
-updated: 2026-07-31T08:33:57Z
+updated: 2026-08-01T06:30:00Z
 ---
 
 # wall/wallk/L564_backward_walk_duality_certificates/leads
@@ -39,13 +39,13 @@ offset windows in k_2; re-basing L543 (d)/(e) on tier-1 L199 sheds the DEEP
 chain's outside-tree warrant.
 
 [[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_prior_art_docket/_index|walk_prior_art_docket/]]: Open lead: the prior-art docket for the census clauses, read at
-theorem level. No published theorem in the Applegate–Lagarias
-tree corpus, the Rozier corpus, or the Bernstein/
-Bernstein–Lagarias/Wirsching complex states or one-step-implies
-clauses (2)–(5); the walk map itself and its death question ARE
-published (Banerji 1996), and three citation obligations are
-minted for any filing touching the walk system, the minima law,
-or the class-tree measure.
+theorem level. No published theorem in the Applegate–Lagarias,
+Rozier, or Bernstein/Bernstein–Lagarias/Wirsching complexes states
+or one-step-implies clauses (2)–(5); the walk map and its death
+question ARE published (Banerji 1996). Citation obligations minted:
+walk system, minima law, class-tree measure, stall trace (Rozier
+§5(ii)). Neighbour checks A–L MC64-I and arXiv:1204.3904 paid;
+Wirsching DM148 remains owed.
 
 [[wall/wallk/L564_backward_walk_duality_certificates/leads/walk_survival_reformulation/_index|walk_survival_reformulation/]]: Open lead: the census minimum of clause (5) equals a pure integer
 quantity — the least y whose minimal-exponent backward walk

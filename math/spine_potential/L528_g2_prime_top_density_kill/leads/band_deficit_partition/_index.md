@@ -403,3 +403,7 @@ The composition repairs two overstatements from its intake pose: the
 `(2,1)/(2,2)` mix lies in D rather than B/C, and a corner immune word cannot
 lie in ledger-divergent A.  It also repairs the band map's universal
 burst-only description of E.
+
+The pooled verification of this page rides the drain OPEN ITEM on
+[carry_nonstabilisation_principle](../carry_nonstabilisation_principle/_index.md)
+§11 (first in its dependency order).

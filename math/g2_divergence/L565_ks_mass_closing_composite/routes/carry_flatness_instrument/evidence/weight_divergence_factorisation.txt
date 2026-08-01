@@ -1,0 +1,28 @@
+# Weight-divergence factorisation (tier-0 reformulation lead)
+
+The fixed-weight lemma identifies exactly where Item A's all-weight collision obstruction lives.
+
+At depth `d`, put `n=d-2`, `B_k=binom(n,k)`, `mu_k=K_{d,k}/K`, and `nu_k=B_k/2^n`. Thus `mu` is the actual clipped-code weight law and `nu` is the weight law of a uniform `n`-bit code. Let
+
+    X_d = 2^n P_d/K^2
+
+be the collision multiplier relative to all `2^n` address codes, ignoring the diagonal `+K` correction. Since fixed-weight occupancies are exactly uniform on their feasible supports,
+
+    X_d = sum_k (mu_k^2/nu_k) (B_k/F_{d,k}).                 (WD)
+
+The cycle-rotation support bound gives
+
+    sum_k mu_k^2/nu_k <= X_d
+      <= (n+1) sum_k mu_k^2/nu_k.                            (WD-bounds)
+
+Therefore
+
+    log2 X_d = D_2(mu || nu) + O(log n),
+
+where `D_2(mu||nu)=log2(sum mu_k^2/nu_k)` is order-2 Rényi divergence. The proof is direct substitution of `P_d=sum_k K_{d,k}^2/F_{d,k}` and `1<=B_k/F_{d,k}<=n-k+1<=n+1`.
+
+This explains the Item A Hamming-tail proof without loss: at its chosen depth, `mu` is supported on `k>=k_min`, while `nu` assigns that tail exponentially small mass; Cauchy gives `sum mu_k^2/nu_k >= 1/nu(k>=k_min)`. Thus the exponential obstruction is a **weight-marginal large-deviation mismatch**, not within-weight clustering.
+
+Implication direction: (WD) is an exact equivalent formulation of the depth-collision statistic, not yet a reduction of `(DECAY)`. It does expose the only plausible fixed-weight repair: complete against a tilted reference weight law close to `mu` (Johnson-scheme/Krawtchouk rather than uniform Boolean-cube completion), pay the explicit polynomial ballot factor, and prove that the tilted main term still bounds the required short interval count. That last implication is the bridge obligation; without it, changing the reference law merely renames the obstruction.
+
+`weight_factorization.py` checked (WD), (WD-bounds), and the Q1 chosen-depth totals at the eight canonical scales through `g=200`.

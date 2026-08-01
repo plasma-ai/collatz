@@ -2,13 +2,13 @@
 name: wall/wallk/L564_backward_walk_duality_certificates/leads/walk_prior_art_docket
 desc: |
   Open lead: the prior-art docket for the census clauses, read at
-  theorem level. No published theorem in the Applegate–Lagarias
-  tree corpus, the Rozier corpus, or the Bernstein/
-  Bernstein–Lagarias/Wirsching complex states or one-step-implies
-  clauses (2)–(5); the walk map itself and its death question ARE
-  published (Banerji 1996), and three citation obligations are
-  minted for any filing touching the walk system, the minima law,
-  or the class-tree measure.
+  theorem level. No published theorem in the Applegate–Lagarias,
+  Rozier, or Bernstein/Bernstein–Lagarias/Wirsching complexes states
+  or one-step-implies clauses (2)–(5); the walk map and its death
+  question ARE published (Banerji 1996). Citation obligations minted:
+  walk system, minima law, class-tree measure, stall trace (Rozier
+  §5(ii)). Neighbour checks A–L MC64-I and arXiv:1204.3904 paid;
+  Wirsching DM148 remains owed.
 tags: []
 sources: []
 status: open
@@ -38,13 +38,31 @@ exhaustiveness is a cylinder cover, not threshold pruning; A–L II's
 inequality system is printed as not adaptable to upper bounds; Rozier's
 LBH is the minima-law SHAPE at the prime 2 (the growth-law route beside
 this lead consumes it as ansatz), and his I_0(2q,q) / Lemma 6.1 results
-are the same species at the other prime. On the
-Bernstein/Wirsching half, clauses L563(a)/(c) and L564(1) reduce to
-published statements plus one-step bridges — carried with their named
-homes on the mirror package's
-published-rebase route — while clause (2) came back unpublished there
-too, with three completeness-neighbour checks still owed (Wirsching
-DM148 small-sequences, A–L MC64-I at source, arXiv:1204.3904).
+are the same species at the other prime. Beside the LBH shape, Rozier's
+§5 model-flaws remark (ii) is the one published TRACE of the
+least-representative stall phenomenon — "The values min I0(j, q) and
+min I0(j + 1, q) are often equal, and thus, correlated. For example,
+min I0(50, 30) = min I0(51, 30) = 103" — an observation on his random
+model, no theorem, no rate, no sub-automaton restriction; any filing
+touching stall/waiting-time structure cites it as the published trace.
+On the Bernstein/Wirsching half, clauses L563(a)/(c) and L564(1)
+reduce to published statements plus one-step bridges — carried with
+their named homes on the mirror package's published-rebase route —
+while clause (2) came back unpublished there too. Of the three
+completeness-neighbour checks once owed, two are now paid from
+primary text (both papers' full texts read at theorem level; the
+corpus library holds the A–L PDFs): **A–L MC64-I** contains
+tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
+Conjectures A/B/C) and no threshold-pruning or least-element
+monotonicity statement; **arXiv:1204.3904** (Monks–Monks–Monks–Monks)
+contains the back-tracing uniqueness/trichotomy rows (Theorems
+5.1/5.3), the greedy ones-proportion floor `lim inf ≥ 1/4`
+(Corollary 5.6), and the 2-mod-9 forcing (Theorem 5.7/Corollary 5.8)
+— adjacent back-walk species, no pruning-completeness or minima
+monotonicity. The one still-owed check is **Wirsching DM148**
+("small sequences", the fiber counts, the feasible-vector residue
+lemma; paywalled — only its abstract and the bibliography-1
+annotation of the 1998 book are read).
 
 **The one direct hit: the walk map is published.** Banerji, "Some
 properties of the 3n+1 function", Cybernetics and Systems 27 (1996)
@@ -76,6 +94,7 @@ Bernstein–Lagarias sentence that their results "are not related to the
 conjugacy-flavoured attack pricing.
 
 **What would sharpen it.** The Banerji primary (interlibrary/T&F); the
-three completeness-neighbour checks above; and source confirmation of
-the far-side attribution details carried at hedge (Crandall 1978's
-endpoint-1 display — cite no theorem number until read at source).
+Wirsching DM148 primary (the one completeness-neighbour check still
+owed above); and source confirmation of the far-side attribution
+details carried at hedge (Crandall 1978's endpoint-1 display — cite
+no theorem number until read at source).

@@ -481,3 +481,7 @@ THEOREM D and Lemma E0 from the statements alone — own cylinder recursion,
 modular inverses, orbit runner; 225 words, 5,370 blocks, 49,467 checks; 2/2
 mutation controls; output at `evidence/resolve_d_e0_check.out.txt`):
 `RESOLVE D/E0 CHECK PASS`.
+
+The pooled verification of this page rides the drain OPEN ITEM on
+[carry_nonstabilisation_principle](../carry_nonstabilisation_principle/_index.md)
+§11 (second in its dependency order).

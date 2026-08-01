@@ -1,23 +1,32 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display
 desc: |
-  Open route (lead): the Ψ-slot object in anchor-coordinate currency.
-  Exact display: at every H2_V index with nonzero DICT shift,
-  log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — so
-  "t_j ≠ 0 at infinitely many H2_V indices" is a Ψ-shaped sufficient
-  kill with an exact escape rate, equivalent to the face at bounded
-  depth by the weld. The openness concentrates in one tail condition
-  plus the unbounded-depth dodge profile, priced as a gap bill.
+  Open route (lead): the Ψ-slot object in anchor coordinates. Exact
+  display: at every H2_V index with nonzero DICT shift,
+  log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — a
+  Ψ-shaped sufficient kill with an exact escape rate, machine-checked
+  exactly. The openness is one tail condition — the dodge budget,
+  restructured into defect-granularity/inflation laws (theta_0 =
+  4.0644 per defect, non-realized dodger class) with one decisive
+  question: pd-time recurrence in [N, theta N] windows.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:05:00Z
-updated: 2026-07-31T16:05:00Z
+updated: 2026-07-31T21:31:29Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/_index|..]]
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/evidence/_index|evidence/]]: The display machine-check and the dodge-budget calibration. The
+exact D3/logarithmic chain holds at all 151,465 inhabited prefixes
+over four e4 ensembles with every nonzero shift on the H2 skeleton
+and all three mutations rejected; a beam adversary at d<=16 shows
+the 100% finite intersection is a bounded-alphabet artifact; the
+budget inequality at the witness's non-H2 sites needs least integer
+constant 92 at V=2. main.py reproduces all three verdicts.
 
 ***
 
@@ -30,7 +39,7 @@ The three ingredients live on
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 (the DICT dictionary at its e4 evidence leg, the H2_V clause, D3) and
 compose here for the first time; the bounded-depth equivalence rides
-L647 (tier 0 — ledger row).
+L647 (tier 1 — ledger row).
 
 **The functional.** `Ψ2(w) := limsup_{j∈H} log2 Z_j`, firing
 certificate `t_j ≠ 0` at `j ∈ H` (the H2_V index skeleton); kill form
@@ -51,8 +60,8 @@ every depth: a realizer has `2^{d_{j+1}} | x_j + 1` at every index, so
 `t_j = 0` on the stabilized tail and `Z_j ≤ (n+1)P_∞/2` — firing
 infinitely often on H and realization are germ-scale mutually
 exclusive. Non-finitarity: the condition is a tail event; L582
-(tier 1) convergent-realizes every finite prefix, so no initial
-segment decides it — entry 3's clause (i) exactly.
+(tier 2 — ledger row) convergent-realizes every finite prefix, so no
+initial segment decides it — entry 3's clause (i) exactly.
 
 **The honest open middle.** Upward forcing under
 divergence-along-cofinal-tame-returns is NOT derived here: at globally
@@ -93,21 +102,35 @@ itself: exactness plus integrality yields one residue class per
 prefix, hence the 2-adic seed and the (Φ, Z, t) stream — the ghost has
 no residue system and exits at the first transition.
 
-**Posed sub-problem and first probe.** (i) Machine check (hours, e4
-harness): verify the display exactly at every H2_V index with
-`t_j ≠ 0` over the existing ensembles (exact integers; three mutation
-teeth: drop the `+2^{−ρ_j}` term, flip the deposit sign, halve the
-`2^{d_{j+1}}` scale), and MEASURE the intersection statistic — whether
-observed `t ≠ 0` events avoid the H2 skeleton, the enemy's only dodge
-at bounded depth (the anti-clustering census on the pincer page never
-conditioned on H2). (ii) Adversarial search (a day): a beam adversary
-confining nonzero shifts to non-H2 indices under the NT + convergent
-ledger — the display prices its gap bill, so the search has a concrete
-quantity to saturate; failure to dodge at growing horizons is
-calibration, success is a named enemy profile. (iii) The theorem
-target this route isolates for the owning front: the unbounded-depth
-dodge-profile budget inequality (H2-indexed depth/gap growth against
-the ledger) — stated and priced above, not claimed.
+**Posed sub-problem, with the probe record (`evidence/`).**
+(i) *Machine check: discharged-as-probed.* The display holds exactly at
+every inhabited index over the four e4 ensembles — 37,963 finite words,
+151,465 proper-prefix checks, the D3 identity and the full logarithmic
+chain by exact rational comparison at all 121,784 nonzero shifts, every
+one of which lies ON the H2_2 skeleton (per-ensemble intersection
+fractions all `1.000000000`); the three mutation teeth (drop the
+`+2^{−ρ_j}` term, flip the deposit sign, halve the `2^{d_{j+1}}` scale)
+are rejected at every inhabited prefix (`evidence/psi2_verdict.json`).
+(ii) *Adversarial search: a named finite enemy profile, correctly
+scoped.* A pre-registered beam adversary over a 30-block alphabet at
+`d ≤ 16` exhibits a finite exact witness with 27 H2 indices, ZERO
+nonzero shifts on H2 and three non-H2 nonzero shifts
+(`evidence/beam_verdict.json`, independently replayed) — so the 100%
+finite H2-intersection statistic is a bounded-alphabet artifact, and the
+intersection frequency can NOT carry the tail condition. The witness is
+not a Ψ2 counterexample: `log2 Z` on its own H2 indices already runs
+`33.30` to `142.01` — the functional must be read through `Z` itself or
+the infinite ledger/dodge budget. (iii) The theorem target this route
+isolates for the owning front — the unbounded-depth dodge-profile budget
+inequality (H2-indexed depth/gap growth against the ledger) — is stated
+and priced above, not claimed, and is now the WHOLE open leg. Its
+finite-witness calibration: at the beam witness's three non-H2 shift
+sites the inequality `g_j ≥ (3/2)·log2 Φ_j − C·V` needs least uniform
+integer constant `C = 92` at `V = 2`, certified by exact rational
+comparisons (`evidence/dodge_verdict.json`) — finite-horizon only, and
+those sites are outside the H2/t = 0 hypothesis where the gap bill
+applies, so the calibration neither verifies nor refutes the uniform
+infinite budget.
 
 **What a landing buys.** Entry 3's clauses (ii)/(iii) as exact
 displays with the openness concentrated in one tail condition of the
@@ -115,3 +138,43 @@ front's already-named species, plus a rate certificate the slot never
 had: each digit hit is worth `2^{N_j/3 − O(V)}` of mantissa-face
 escape — the currency a rate lever or Borel–Cantelli-style pricing
 actually spends.
+
+**The repayment structure (the open leg, restructured).** The dodge
+budget's enemy class is scoped first: on the stabilized class (a fixed
+integer realizer with `2^{d_{j+1}} | x_j + 1` on the stabilized tail)
+the bill is identically VOID — the cap side already forces `t = 0`
+there, so the gap bill's enemy is the NON-REALIZED dodger only, and
+every mechanism below is read on that class. Defect-granularity laws
+(exact, elementary; finite-horizon machine checks support each):
+cylinder minima move only by modulus-scale jumps, so a bill at a
+Z-tame `t = 0` H2 site is pinned to the clock of the LAST defect
+before it — `d_{j+1} ≥ N_{i(j)} − log2 B` and
+`g_j ≥ (3/2)·N_{i(j)} − O(V + log B)` with `i(j)` the last defect
+index — and `t`-firings are maximal defects. Pinch financing (one
+named audit leg: the truncated-pd transport of L304(ii)'s exact
+display onto the minimum's own orbit, under a weighted-ledger
+hypothesis) bounds inter-site ρ-drops by a constant `C_V`, so each
+bill forces geometric clock inflation
+`ΔN ≥ θ_0·N_{i(j)} − O(1)`, with
+
+    θ_0 = 3·log2 3 / (2·(log2 3 − 1)) = 4.0644…
+
+per defect: the dodger is an `O(log N)`-defect tower. The bill's
+repayment is thereby re-coordinatized as a self-containment law of
+the enemy's own digit stream — each bill is paid in digits that
+reappear as factors of later minima ("repay with depth elsewhere"
+made literal). **The decisive question this isolates (either answer
+restructures the route):** does `Div + H2_V` force bounded-depth pd
+times to recur in every window `[N, θN]` for some fixed `θ < θ_0`,
+eventually? YES turns the inflation laws into a contradiction on the
+whole non-realized dodger class — bills arrive geometrically faster
+than the ladder can inflate; NO certifies the self-containment factor
+law as the entire tail-law residual and retires budget/scheduling
+mechanisms for this leg. First probes, both exact and cheap: measure
+pd-recurrence ratios on the e4 skeleton, the filed geometric-tower
+realizer, and designed divergent-grade schedules; stress the
+inflation constant by searching for any schedule sustaining the
+`H2/t = 0/Z ≤ B` triple at inflation ratio below `θ_0 − ε` — one
+sustained sub-threshold schedule kills the inflation composition
+before it is minted, while the DG4 audit leg (the truncated-pd
+transport) is the derivation debt either way.

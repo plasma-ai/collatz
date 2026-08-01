@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T06:17:53Z
+updated: 2026-08-01T06:55:53Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -155,6 +155,14 @@ subsum classification -- now probed: plus/pure-plant split and twin
 emptiness survive exhaustively; the crude rule "degeneracy implies
 planted" is false with witness; open refinement = monomial-equality
 stratification.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/esteady_coset_minimum/_index|esteady_coset_minimum/]]: Dead lead (anti-re-buy record): transposing the windowed
+coset-minimum geometry of the center gate to the E-steady anchors
+dies at the one-coset collapse — the <2>-coset space mod 3^D is a
+SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
+for every k. Consistent with L557(c) (tier 1). Reopens only on a
+genuinely different conductor family (a modulus at which <2> has
+index > 1 and the anchor stream actually cuts cosets).
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
 (2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
@@ -381,14 +389,14 @@ non-transport. The transfer consumption restates the residual as
 one firing statement with a single named gap (G-W1). Repaired at
 4.11 (see the verification record).
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
-for grading divergence-side leads. (a) Reciprocal sums along
-divergent trajectories: unposed/unproved before the Garcia–Tal
-window bound. (b) Krasikov–Lagarias systems: global x^0.84
-starter-density only, no per-orbit content. (c) Backward-tree
-ancestor exponents [1.302053, 1.358386] (1995), no per-block
-refinement since. (d) No published even-step product law along
-divergent windows.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): six published-frontier facts
+for grading divergence-side leads. (a) Reciprocal sums on
+divergent trajectories: unposed before Garcia–Tal. (b)
+Krasikov–Lagarias systems: global x^0.84 starter-density only.
+(c) Backward-tree exponents [1.302053, 1.358386], no refinement
+since. (d) No even-step product law. (e) No waiting-time/stall
+theorem; trace: Rozier LBH §5(ii). (f) Ones-ratio: published
+lim inf >= log_3(2) only; the Lopez-Stoll equality is unpublished.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a

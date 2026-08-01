@@ -1,0 +1,26 @@
+# Item D deepening formulation (registered before beam search)
+
+The first sweep put every nonzero shift on `H2_2`, but all its alphabets have
+`d<=4`, so `3d<=2g+10` holds automatically. The intersection statistic there
+is exact but has no adversarial negative control.
+
+Run an exact-arithmetic beam over 30 further blocks from `C=(4,2)`, with
+`d in {1,...,16}`, `g in {1,...,4}`. Discard a branch immediately whenever an
+`H2_2` index has `t!=0`. Preserve separate beam strata by H2 count so the
+optimizer cannot win merely by avoiding H2. A finite dodge witness must have:
+
+- zero `H2_2`/nonzero-shift intersections by construction;
+- at least 10 H2 indices, including at least 3 in the last 10 positions;
+- at least one non-H2 nonzero shift;
+- `rho=D log_2 3-N > 10` at the horizon (NT-direction proxy);
+- maximum depth at least 12 and at least three strict depth records.
+
+A witness falsifies the naive extrapolation that the first sweep's 100%
+intersection is structurally unavoidable. It does **not** falsify `Psi2`: the
+search does not impose the convergent reciprocal ledger at infinite horizon,
+does not require bounded `Z` on H2, and is finite. No witness below these
+bounds is only survival of the stated beam/range, never a theorem.
+
+Expected-exit convention: the driver exits 0 on completed exact arithmetic;
+read `beam_verdict.json` for the mathematical outcome.
+
