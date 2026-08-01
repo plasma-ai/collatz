@@ -13,6 +13,8 @@ $PY "$ROOT/report/harness/l604card/check_l604card.py"
 $PY "$ROOT/report/harness/l605card/check_l605card.py"
 $PY "$ROOT/report/harness/subkappa/check_quantifiers.py" --max-word-length 10
 $PY "$ROOT/report/harness/mplusn/check_n_family.py"
+$PY "$ROOT/report/harness/undercut/check.py"
+$PY "$ROOT/report/harness/l614recheck/check.py"
 ```
 
 The pinned nested-hit clause is deliberately exercised by a red-capable
@@ -61,6 +63,14 @@ for CASE in dictionary tape saturation quantifier; do
 done
 for CASE in identity n1 boundary; do
   ! $PY "$ROOT/report/harness/mplusn/check_n_family.py" \
+    --negative-control "$CASE"
+done
+for CASE in anchor delta tight boundary; do
+  ! $PY "$ROOT/report/harness/undercut/check.py" \
+    --negative-control "$CASE"
+done
+for CASE in score clearance cylinder bank boundary; do
+  ! $PY "$ROOT/report/harness/l614recheck/check.py" \
     --negative-control "$CASE"
 done
 ```
@@ -129,3 +139,13 @@ The MPLUSN bounded resolution probe, quotient-first N2 reproduction, false
 N1(5) limit certificate, exact block-20 deficit comparison, four
 green-after-scope-corruption exhibits, and named failing inputs are detailed in
 `mplusn/README.md`.
+
+The UNDERCUT direct pairwise-pd reproduction, inadmissible tight-case
+certificate, author mutation matrix, standing saturation-family leg, and
+named failing inputs are detailed in `undercut/README.md`.
+
+The L614RECHECK finite-seam reproduction uses descending exhaustive cylinder
+enumeration rather than the author's composed source-class primitive. Its
+logical 2-adic gluing attack, standing saturation-family leg, five named
+failing inputs, and three live-result mutations that remain author-green are
+detailed in `l614recheck/README.md`.

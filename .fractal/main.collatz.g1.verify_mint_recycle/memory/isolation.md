@@ -17,7 +17,9 @@ The project surface has no tracked edit or merge commit outside this node's
 seed.  Claim bytes were extracted by path-scoped `git archive` into node-local
 scratch; no claim working tree was read.  The pin, the named PDHORIZON kernel
 source, all THETA2 cited artifacts, both claim cards, and their shared route
-baseline resolve.
+baseline resolve.  The complete four-file L614 card was independently
+re-extracted by targeted `git archive`; every linked import and consumer path
+was checked for existence at the pin without reading neighbouring claim bytes.
 
 The subscription table is empty.  The automatically wired parent `public` and
 `outbox` subscriptions were removed before any feed consumption.  The inbox
@@ -28,4 +30,5 @@ verdicts were filed.  After filing discharged the seal by its own terms, the
 continued run's PREPARE read it: an acknowledgment of the PDHORIZON constant
 refutation, no directive, no KILL/STOP, no bearing on any spare subject — the
 read is reconciled into the report's Independence section.  No other inbox
-message has arrived or been opened.
+message has arrived or been opened.  The subscription table remained empty
+through the L614 verdict filing.

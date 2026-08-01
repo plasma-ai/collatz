@@ -66,8 +66,19 @@ inherited-scope form of (D), its sign warning, the positive-demand terrain
 reduction, and the exact pd-block chain survive direct pairwise and
 integer-algebra checks.
 
+L614RECHECK is discharged `refuted-as-stated`: its two no-go corollaries glue
+the global DIV*/H1 properties of one infinite 2-adic word to bank avoidance
+on a changing family of positive integer finite-prefix realizers, without one
+actual integer orbit satisfying both.  The author's final evidence gate also
+reads cached summaries: three separate false computed leaves remain return-code
+zero, terminal-PASS, and overall-JSON-PASS.  The whole card additionally
+consumes L600 and L601 where the live dependency contract is not met.  Clauses
+(a)--(e), including the explicit schedules, clearance formula, TENDING H1,
+DIV*, bank-rise inequalities, and arbitrarily high finite-prefix realizations,
+survive the disjoint descending-cylinder checks.
+
 The verdict-bearing record is
 `.fractal/main.collatz.g1.verify_mint_recycle/report/report.md`; the runnable
 independent and mutation-gating harness is beside it under `report/harness/`.
-All five docket rows and the first three spares are filed.  The L614 surface
-re-check is the sole spare not filed in the report.
+All five docket rows and all four spares are filed; none remains open or handed
+up.

@@ -585,3 +585,109 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Fable 5 (claude-fable-5) — 2026-08-01T10:13:41Z — 157.4
+
+Central product: the L614RECHECK spare filed whole in
+`report/report.md` (six exact headings before `## Batch ordering`,
+verdict `refuted-as-stated` on three surfaces) with the tracked
+harness `report/harness/l614recheck/` (`check.py`,
+`audit_author_gating.py`, `README.md`), plus the closeout
+reconciliation (title, Header roots, Independence, Batch ordering,
+aggregate `report/harness/README.md` wiring, terminal memory).
+
+VERDICT: SURVIVED — not refuted by this pass.
+
+Every load-bearing leg was re-derived fresh from the artifacts in
+`tmp/audit/`, never from the record's self-assessment:
+
+- Surface (i), the 2-adic gluing attack, is EXHIBITED, not asserted:
+  the pinned `_proof.md` COROLLARY 1 closes with "every finite-window
+  input consumed is true of it, and the tail inputs are true of `w`
+  itself. So the composition's conclusion fails on an object
+  satisfying all its inputs" — two objects (the finite-prefix integer
+  realizer; the infinite word) glued into "an object", read directly
+  from my own `git archive` extraction of the pin.  The statement text
+  embeds the same hybrid ("w satisfies every one of those inputs, and
+  … its realizations have no bank…"), and the instrument class
+  expressly admits the infinite-tail inputs, so the report's
+  both-readings-fail argument in (d) matches the stated text.  The
+  card's own scope line (integrality of nu(w) open) confirms no single
+  object is supplied.
+- Surface (ii), the evidence-gating defect, reproduced TWICE
+  independently: (1) my own injection — copy the pinned tree, set
+  `results[0]["raw_parity_word_is_exact"] = False` immediately before
+  the final gate — printed `RESULT PASS`, returned 0, and wrote JSON
+  with the leaf `false` under aggregate `PASS`; (2) the tracked
+  `audit_author_gating.py` run fresh printed all three
+  `*_mutation_stays_green=True` and `DEFECT REPRODUCED`.  The quoted
+  scope sentence exists at the pin (the driver docstring's "Exits 0
+  iff every check is true and every control fires") and is false: the
+  gate at main.py:395 reads only the cached aggregates computed at
+  lines 262/earlier.  The unmutated baseline reproduced first
+  (`RESULT PASS`, rc 0, empty stderr).
+- Surface (iii), dependencies, verified live: `git show
+  main.collatz.g1:math/lemmas.md` at parent tip
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` prints L600, L601, L614
+  `proved|0`; the pinned proof expressly consumes "LEMMA A, THEOREM 2
+  and the COROLLARY" of L600 and L601's route-(i) identification —
+  COROLLARY 2's proof opens on L600's COROLLARY.  The batch reading
+  follows the L605CARD precedent already accepted in this report
+  (THETA2 refuted L600's evidence surface; SUBKAPPA's plausible L601
+  referent filed refuted-as-stated).
+- Report-killer hunt 1 (claimed-but-not-exhibited attack): none — both
+  attacks exhibited as above.
+- Report-killer hunt 2 (decoration legs): none — the tracked
+  `check.py` positive leg passed (628 saturation-family hops,
+  exhaustive descending-cylinder uniqueness `9359 mod 16384`, banks
+  `1008783,1276741,2423813`), and all five negative controls
+  (`score clearance cylinder bank boundary`) returned 1 with
+  `failing_input=` lines naming their inputs (`depth schedule [4,9]`;
+  `seed 2^32-3, step 0, injected shortcut image +1`; …); the
+  saturation-family leg's failing input is the `boundary` mutation;
+  the gating auditor goes red if the author gate is repaired (README
+  states it; the script gates on all three reproductions).
+- Disjointness verified by code read: `check.py` enumerates every odd
+  residue DESCENDING over the finite cylinder (`range(modulus-1, 0,
+  -2)`) and computes clearances by all-later-anchor maxima — no
+  author `A/D/C` recurrence, no modular inverse, no author module
+  import.
+- Contract: six L614RECHECK headings in order at report lines
+  2205–2528 before `## Batch ordering`; the 16-item (b) walk maps the
+  canon section's 8 bulleted modes + 8 named patterns one-for-one in
+  order, with the two pointed-elsewhere disciplines addressed;
+  verdict words spelled in full; no tier assertion, no
+  TODO/TBD/placeholder in the new sections; Header roots now carry
+  the four-file card; Independence carries this pass's four isolation
+  facts, the empty subscription table, and the unchanged sole inbox
+  UUID `64CF39A3`; Batch ordering files all five rows and all four
+  spares with none handed up; the title is reconciled to delivered
+  content.  All four claimed radio sends exist in the sent log at
+  their stated priorities (P10 `1AAA0520`, P10 `04167168`, P7
+  `3E7D361F`, P7 `12B4E09C`).  `memory/state.md` is terminal (the
+  sole-spare-open line removed; no forward-looking lines);
+  the aggregate harness README wires undercut and l614recheck —
+  both process notes from the 157.3 audit are discharged.
+
+No overstated sentence found: the verdict rides only the three
+exhibited grounds; every survival claim in (c)/Verdict is qualified to
+the finite seams the disjoint checker actually certified; the
+corollary-vs-clauses split is stated on both the attack and survival
+sides.  Process note for COMMIT: the tree also carries this pass's
+plan file and the audit scratch under `tmp/` (git-ignored); the
+lifecycle tail (gates, commit, final `node finish`) is COMMIT's.
+
+FINGERPRINT (157.4): token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-stream hash — the corpus surface carries no tracked diff and
+no untracked file outside the excluded node tree and memory; the report,
+harness, and plan live under the node tree, outside this hash by
+design).  Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`
+exported first:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

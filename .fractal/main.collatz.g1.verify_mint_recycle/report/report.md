@@ -1,4 +1,4 @@
-# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, L605CARD, SUBKAPPA, MPLUSN, and UNDERCUT
+# Verify-steward report: five docket rows and four spares, all filed
 
 ## Header
 
@@ -39,16 +39,16 @@
     anchor-schedule carrier);
   - `math/spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/`
     (complete `_index.md` and `evidence/` tree) for UNDERCUT;
-  - `math/g1_tower/L614_supply_side_positional_saturation/`, together with
-    the already listed primary-row and SUBKAPPA roots, solely for the bounded
-    MPLUSN name-resolution inventory; its mathematical contents were not
-    adopted as the plausible referent;
+  - `math/g1_tower/L614_supply_side_positional_saturation/`
+    (`_index.md`, `_proof.md`, `evidence/_index.md`, and `evidence/main.py`),
+    first as a bounded MPLUSN name-resolution surface and then whole for the
+    L614RECHECK spare;
   - `math/lemmas.md` for the cited rows.
 - Live dependency surface read at verdict filing:
   `git show main.collatz.g1:math/lemmas.md`, at parent tip
   `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e` for the five primary rows and
-  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA, MPLUSN, and
-  UNDERCUT.
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA, MPLUSN,
+  UNDERCUT, and L614RECHECK.
 - Live dependency card read at verdict filing:
   `git show main.collatz.g1:math/g1_tower/L577_anchor_clearance_reduction/_index.md`.
 - Verification law read from `wiki/nodes/verify.md` in this worktree.
@@ -140,6 +140,21 @@ the pin.  At UNDERCUT entry and filing, `fractal radio subs --json` printed
 `[]`; the metadata-only inbox listing showed zero unread, one total, and the
 same sole UUID `64CF39A3`.  No new message arrived, no body was opened, and no
 subscription was added.  The parent tip at filing was
+`e24c889429b39bf2fca01a5f1a312d8d18ce4a16`; its outward position did not move
+the merge-base or admit a parent byte.
+
+L614RECHECK's continued PREPARE and EXECUTE re-read the same four facts from
+command output: before the current plan was created the worktree was
+committed-clean, with no `MERGE_HEAD` or merge commit; at EXECUTE entry status
+showed only that node-local untracked plan and no project edit; the merge-base
+remained `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the pin resolved; and a
+targeted `git archive` of the complete four-file L614 card succeeded.  The
+fresh extraction's SHA-256 manifest is preserved in the execute record.  No
+claim working-tree byte was read.  At entry and filing,
+`fractal radio subs --json` printed `[]`; the metadata-only inbox listing
+showed zero unread and one total, still the sole UUID `64CF39A3`.  No new
+arrival appeared, no body was opened this pass, and no subscription was added.
+The parent tip at filing was
 `e24c889429b39bf2fca01a5f1a312d8d18ce4a16`; its outward position did not move
 the merge-base or admit a parent byte.
 
@@ -2187,6 +2202,329 @@ strong, the saturation equivalence, the positive-demand terrain reduction,
 and pd-chain clauses (i)-(v). Their source transcriptions retain their exact
 scope and hedges. None supplies a resource bound or closes L527.
 
+## L614RECHECK (a) Restatement
+
+The commissioned final spare is the whole claim card
+`math/g1_tower/L614_supply_side_positional_saturation/`: statement, proof,
+evidence prose, driver, consequence sentences, fences, and reproducibility
+claims.
+
+Work with the positive shortcut map and L577's anchor vocabulary.  At a
+maximal-odd-run start (r_i), write
+
+\[
+ x_{r_i}+1=2^{d_i}m_i,qquad
+ r_{i+1}=r_i+d_i+g_i,qquad
+ B_{r_i}=3d_i-2r_i .
+\]
+
+THEOREM U gives
+
+\[
+ m_{i+1}2^{d_{i+1}+g_i}
+   =3^{d_i}m_i+(2^{g_i}-1).
+\]
+
+The card fixes (g_i=1) and either the linear schedule
+(d_{i+1}=d_i+1, d_0\ge4), or the variant schedule
+(d_{i+1}=\lceil3d_i/2\rceil, d_0\ge18).  Its infinite parity word is
+
+\[
+ w=1^{d_0}0,1^{d_1}0,1^{d_2}0\cdots .
+\]
+
+It asserts the following five clauses for both schedules.
+
+1. **PD and clearance.**  The anchor-score increment is
+   (3d_{i+1}-5d_i-2<0).  Every anchor is therefore pd, the next anchor is
+   the next pd anchor, and both L577(B)'s suffix maximum and L578(b)'s
+   one-even-step accounting give
+   (Q_i=3d_{i+1}-2).
+2. **H1 in TENDING form.**  Since (Q_i\to\infty), L577(E) gives H1;
+   the minimum pd depth in block (i) is
+   (\lceil Q_i/5\rceil\to\infty), the depth-zero gap point is not pd,
+   (5d_i\ge Q_i), and
+   (B_{r_i}-B_{r_{i+1}}=5d_i-Q_i).
+3. **DIV*.**  With L601's
+   (P_N=3^{O_N}/2^N) and
+   (S_N=\sum_{k<N}w_k2^k3^{-O_{k+1}}\ge0), the block endpoints multiply
+   (P) by (3^{d_i}/2^{d_i+1}>1).  The endpoint minima tend to infinity,
+   so (P_N(1+S_N)\to\infty).
+4. **Universal bank rise.**  At every hop
+   (2^{d_{i+1}+1}<3^{d_i}).  The exact bases are
+   (3^4=81>64=2^6) and
+   (9^{18}=150094635296999121>
+   144115188075855872=8^{19}), with the displayed inductions.  Hence
+   (m_{i+1}>m_i) for every odd source mantissa.  The variant's raw
+   predicate is explicitly nonmonotone below 18: it holds at 12 and fails at
+   17.
+5. **Finite realizations above every floor.**  For every (W\ge1) and floor
+   (M), some positive integer realizes the prefix through the first (W)
+   hops with (m_0>M), and all its (W+1) displayed banks exceed (M).
+   With (A_0=D_0=C_0=0),
+   
+   \[
+   A_{i+1}=A_i+d_{i+1}+1,quad D_{i+1}=D_i+d_i,quad
+   C_{i+1}=3^{d_i}C_i+2^{A_i},
+   \]
+   
+   the source class is
+   
+   \[
+   m_0\equiv(2^{A_W}-C_W)3^{-D_W}\pmod {2^{A_W+1}}.
+   \]
+
+**COROLLARY 1**, the advertised supply-side no-go, says that no instrument
+whose only inputs are positional anchor data, DIV*, H1, and the enumerated
+displays of L577/L578/L598/L600/L610/L612/L613 can force one low bank, low-bank
+recurrence, or positive low-landing frequency.  **COROLLARY 2** says this
+closes route (i), the infinite-tail branch of L600's trichotomy, for bank-level
+conclusions; with the archimedean branch pre-killed, only seed-bitlength
+nonuniformity or a new global currency remains.  In L601's language, the
+remaining instrument must consume integrality of the 2-adic seed
+(\nu(w)).
+
+The loud scope says that (w) is only a candidate counterexample **word**;
+whether (\nu(w)) is a nonnegative integer is open, nothing here proves or
+disproves L527, every eventual quantifier is TENDING, and the initial-segment
+fence is retained.  NBT-Q's antecedent is empty, L610's low-bank displays are
+only vacuously satisfied, no L591 face is consumed, and no novelty is claimed.
+
+The evidence surface claims a deterministic exact-integer/`Fraction`
+raw replay on five cases across both rays, exact clause-(d) threshold
+certificates, and six firing negative controls.  It says no float enters a
+verdict and, most importantly, that `main.py` exits zero **iff every check is
+true and every control fires**.  It expressly limits the run to finite seams
+and does not claim that finite computation proves a divergent integer orbit.
+
+## L614RECHECK (b) Checklist
+
+1. **"almost all" quietly upgraded to "all" - not found as a density
+   move.**  The two schedules and their floor quantifiers are explicit.  The
+   global upgrade that does fail is the finite-prefix-to-tail inference under
+   items 6, 9, and 11, not an almost-all argument.
+2. **induction that presupposes termination - not found.**  The clause-(d)
+   inductions propagate explicit integer inequalities and assume no orbit
+   termination.
+3. **probabilistic or averaging heuristics presented as proofs - not
+   applicable.**  Every displayed derivation is deterministic.
+4. **circular use of a statement equivalent to Collatz - not found as an
+   assumed theorem.**  The card correctly labels integrality of (\nu(w)) as
+   open.  Its failure is that the corollary is asserted without that missing
+   integrality bridge, not that integrality was assumed true.
+5. **exceptional sets dropped from density arguments - not applicable.**  No
+   density argument supplies any clause or corollary.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers
+   - refuted.**  DIV* and H1 are established for one infinite 2-adic word;
+   bank avoidance is established for a changing family of positive integers
+   realizing only finite prefixes.  The proof never exhibits one positive
+   integer orbit having both properties.
+7. **finite verification (~2^71) cited as more than base-case coverage - not
+   found in clauses (a)--(e).**  The page labels its five machine cases as
+   finite seams.  The corollary failure is logical even though clause (e) is
+   proved for every finite prefix.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit - not applicable.**  No averaged dynamics is used; the substituted
+   object is instead a nonintegral-or-not-known-integral 2-adic word, caught by
+   item 6.
+9. **Model-class transport instead of entailment - refuted.**  The undefined
+   class of “instruments consuming the enumerated displays” is classified by
+   what the hybrid word/prefix family appears to satisfy.  No entailment or
+   locality theorem says a consequence about positive integer orbits must
+   remain valid on that hybrid object.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    - not found in the mathematics.**  The constants depend explicitly on
+    (d_0) and the schedule.  The five evidence instances are not offered as
+    the proof of their uniform formulas.
+11. **Consequence sentences are claim surfaces - refuted.**  Both “so no
+    instrument can force a low bank” and “route (i) is insufficient by itself”
+    require the invalid object-gluing step.  Parts (a)--(e) do not entail
+    either consequence as stated.
+12. **Sequence quantifiers carry inventory bounds in the claim text - failed
+    at the corollaries.**  The word schedules, pd anchors, and TENDING
+    quantifiers are well inventoried, but “instrument” has no formal domain or
+    continuity/locality bound.  Allowing global DIV*/H1 while replacing the
+    tail after every finite prefix defeats the claimed universal
+    classification.
+13. **Reproducibility notes are claims - refuted.**  The unmodified command
+    reproduced all five cases, all six leaf controls, the three true summary
+    lines, and `RESULT PASS`.  Nevertheless, three independent false-leaf
+    mutations remain return-code-zero and terminal-PASS because the final gate
+    reads stale cached family summaries.
+14. **Verdict words spelled in full - satisfied.**  This section and its
+    radio messages use `refuted-as-stated` in full.
+15. **Certified-bracket functions fail loudly - not applicable.**  The driver
+    has no capped enclosure routine; its bounded threshold sweeps support
+    exact proof-side inductions rather than returning brackets.
+16. **A harness leg with no failing input is decoration - failed on the author
+    final gate, satisfied by the independent harness.**  A false parity-word
+    leaf, false variant certificate leaf, or false named control leaf can each
+    coexist with author `RESULT PASS`.  The independent legs instead go red on
+    the five named score, clearance, cylinder, bank, and saturation-boundary
+    inputs.
+
+The neighbouring dedupe-before-testing discipline in `approach_vetting` is
+not implicated because no ensemble statistic is used.  The
+evidence-tests-its-own-clauses discipline in `node_authoring` bites directly
+at the stale cached author summaries.
+
+## L614RECHECK (c) Weakest steps
+
+1. **Score, clearance, and H1.**  For the linear ray,
+   
+   \[
+   B_{r_{i+1}}-B_{r_i}=3(d_i+1)-5d_i-2=1-2d_i<0.
+   \]
+   
+   For the variant this difference is (-d_i/2-2) when (d_i) is even and
+   (-(d_i+1)/2) when it is odd.  At a later anchor (r_j), L577(B)'s
+   clearance term is (B_{r_j}+2e_i), so strict score decrease places the
+   maximum at (j=i+1) and gives (Q_i=3d_{i+1}-2).  Direct substitution
+   proves (5d_i\ge Q_i) and the score telescope.  Because (d_i\to\infty),
+   (Q_i\to\infty), so L577(E)'s TENDING equivalence supplies H1.  This step
+   survived.
+2. **DIV*, bank rise, and finite realization.**  In each block (P_N) rises
+   by (3/2) on odd letters and drops once by (1/2); its successive endpoint
+   values multiply by (3^{d_i}/2^{d_i+1}>1), with factors tending to
+   infinity.  Thus (P_N\to\infty), and (S_N\ge0) gives DIV*.  THEOREM U at
+   (g=1) rearranges to
+   
+   \[
+   m_{i+1}-m_i
+    ={(3^{d_i}-2^{d_{i+1}+1})m_i+1\over2^{d_{i+1}+1}}>0.
+   \]
+   
+   Terminal oddness in the composed finite hop equations gives exactly the
+   displayed class modulo (2^{A_W+1}); lifting that class proves clause (e).
+   The disjoint checker found the `[4,5,6]` class by descending exhaustive
+   enumeration instead: the unique residue is (9359\pmod {16384}), and its
+   least lift above (10^6) has banks
+   (1008783,1276741,2423813).  This step survived.
+3. **The corollary quantifiers.**  Clause (e) proves
+   
+   \[
+   \forall W\ \forall M\ \exists n_{W,M}
+   \quad\text{(the first (W) blocks match (w) and avoid the floor (M))}.
+   \]
+   
+   The corollaries need one actual positive integer orbit to which the global
+   DIV*/H1 premise and the bank conclusion both apply, or else a theorem that
+   every allowed instrument is finite-prefix-local.  Neither is supplied.
+   Exchanging the changing family (n_{W,M}) for the infinite 2-adic limit
+   (w) is the fatal unsupported step.
+
+## L614RECHECK (d) Strongest attack
+
+Let (A(n)) mean that the positive integer orbit of (n) has the global
+DIV* and H1 tail, and let (L_M(n)) mean that it eventually lands at a bank
+at most (M).  An actual-orbit instrument would prove an implication of the
+form (A(n)\Rightarrow L_M(n)) on positive integers.  L614 does not produce a
+positive integer countermodel to that implication.  It proves (A(w)) for a
+symbolic infinite word (equivalently its 2-adic seed), and separately produces
+integers (n_{W,M}) which match only a finite prefix and avoid (L_M) only
+there.  Nothing says (A(n_{W,M})).  Indeed, the card itself says that whether
+(\nu(w)) is a nonnegative integer is open.
+
+This is not repaired by taking (W) beyond the index of a proposed landing:
+DIV* and H1 are global tail predicates and are not determined by that prefix.
+If (\nu(w)) is not a positive integer, the word is outside the domain of the
+putative actual-orbit theorem and that implication could even be vacuously
+true.  If the corollary is instead read over abstract words, an ordered
+positive-integer bank landing is not defined for (w) without the missing
+integrality.  Thus both readings fail.  The valid finite-prefix conclusion is
+the narrower L600-style obstruction to **finite-window positional** forcing;
+L614 expressly admits infinite-tail inputs and therefore cannot import that
+locality for its stronger no-go.  COROLLARY 2 repeats the same gap when it says
+that possession of the infinite-tail data closes route (i).
+
+The evidence surface fails independently.  The unmodified frozen command
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 \
+  math/g1_tower/L614_supply_side_positional_saturation/evidence/main.py \
+  --json result.json
+```
+
+printed five `ALL TRUE` cases, all stated certificates and controls true, and
+`RESULT PASS`, with return code zero.  But the driver computes and stores
+`r["all_true"]`, `d["all_certificates_hold"]`, and
+`c["all_controls_fire"]` before its final gate.  Three copied-tree runs made,
+one at a time, these live result mutations immediately before that gate:
+
+```text
+results[0]["raw_parity_word_is_exact"] = False
+d["variant_base_cert"] = False
+c["wrong_residue_breaks_word"] = False
+```
+
+Every run still returned zero, ended in `RESULT PASS`, and wrote overall JSON
+`"result": "PASS"`; the same JSON records the mutated leaf as `false` and its
+stale cached aggregate as `true`.  Hence the claim “exits 0 iff every check is
+true and every control fires” is false on each of the case, certificate, and
+control families.  This is a computed-result gating defect, not a claim that
+the unmutated finite arithmetic is false.  The exact-arithmetic scope sentence
+itself survived code inspection: all claim-bearing decisions use integers or
+`Fraction`, with no float.
+
+The preserved harness is
+`.fractal/main.collatz.g1.verify_mint_recycle/report/harness/l614recheck/`.
+Its README carries the exact extraction and rerun commands.  `check.py` is
+structurally disjoint from the author: it exhausts every odd mantissa residue
+in descending order for a finite cylinder rather than composing the author's
+closed source-class recurrence, and it computes clearances by all-later-anchor
+maxima.  It passed the positive leg, checked 628 hop identities on
+(2^N-1,2^N-3,2^N-5) for (N=32,64,96), and each of its five named negative
+controls returned one.  `audit_author_gating.py` reproduced all three stale
+summary defects.  Every linked card, proof, evidence, import, and consumer
+artifact resolved at the pin.
+
+The earlier THETA2 consistency surfaces do not rescue or contradict a
+surviving premise: LIFTBIT correctly labels the L614 linear ray as
+**informing** its demand rather than supplying a premise, and the floating
+L614-slack defect belongs to SURPLUS's separate checker.  The present audit
+explains why the stronger L614 no-go cannot be consumed through that informs
+link.
+
+## L614RECHECK (e) Dependencies
+
+The live ledger was read from committed parent bytes at
+`e24c889429b39bf2fca01a5f1a312d8d18ce4a16`.  It records L30, L34, L326,
+L379, L577, and L578 as `proved|1` with no stale marker.  Those rows carry the
+finite parity-cylinder bijection, variant provenance, fenced archimedean
+input, hop identity, anchor-clearance laws, and financing identities used in
+the surviving derivations.
+
+It records L600 and L601 as `proved|0`.  These are not incidental labels on
+the L614 page.  COROLLARY 2 expressly consumes L600's trichotomy, and both
+corollaries use L601 to identify the full route-(i) content with DIV*/H1 and
+the residual obstruction with integrality of (\nu(w)).  The proof directly
+re-derives enough of L600 LEMMA A and finite realization to support clauses
+(d)--(e), but it does not re-derive L600's trichotomy.  Thus the whole-card
+dependency check fails independently of the object-gluing error.
+
+The batch reading is no better: THETA2 refuted L600's filed evidence surface,
+and SUBKAPPA's plausible L601 referent was also filed refuted-as-stated.  A
+surviving fragment of either does not make the cited claim pass the
+batch-internal rule.  L598, L610, L612, and L613 are enumerated display
+surfaces that the witness is said to satisfy, not load-bearing imported
+theorems; L527 is the open target, not a premise.  There is no citation cycle.
+
+## L614RECHECK Verdict
+
+**refuted-as-stated.**  The two no-go corollaries make an invalid 2-adic
+finite-prefix-to-integer transfer: the infinite word supplies DIV*/H1, while a
+changing family of finite-prefix integer realizers supplies bank avoidance,
+and no single actual orbit supplies both.  Independently, the final author
+gate remains green after three false computed leaves, and the whole card
+consumes two live dependency rows that do not satisfy the dependency contract.
+
+The surviving fragments are clauses (a)--(e): the two explicit word schedules,
+score and clearance formulas, H1 in TENDING form, DIV*, exact bank-rise
+inequalities, and arbitrarily high finite-prefix realizations.  The unmutated
+five-case computation and its exact integer/Fraction decisions also survive as
+finite computations.  They do not entail either corollary or any statement
+about the truth of L527.
+
 ## Batch ordering
 
 RECURRENCE was verified before PDHORIZON, in the docket's binding order.
@@ -2229,6 +2567,10 @@ sharpness sentence names an inadmissible equality case, and one advertised
 mutation-control result is ungated. The cascade scope attack was withdrawn
 after its target failed the inherited hypothesis. No cycle arises.
 
-This one-row EXECUTE pass stops at that complete spare, as required. The sole
-remaining spare is handed up explicitly as not reached in this pass:
-**L614 surface re-check.**
+L614RECHECK followed as the fourth and final spare. It is filed
+**refuted-as-stated** on consequence, 2-adic transport, evidence-gating, and
+dependency surfaces. Its clauses (a)--(e) were checked independently and do
+not consume UNDERCUT or any other spare. The corollaries' citation of L600 and
+L601 creates no cycle, but neither cited row satisfies the batch dependency
+rule. All five docket rows and all four spares are therefore filed; no row or
+spare is handed up.
