@@ -16,6 +16,23 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## Kill #4: the 130.5 fan-out died to the OPERATOR WIND-DOWN STOP, not an envelope defect (158.1)
+
+The 130.5 width-5 fan-out was operator-stopped mid-flight at
+06:41/06:42Z (wind-down stop events; SURVEY seat exit 143 at ~66 min,
+$88.55 recorded, zero step completion) — the in-turn hold was WORKING
+at 65m59s, and 4/5 agents had already written complete reports to
+their pre-registered paths (28.9–44.8 KB each, plus two probe
+scripts); only angle 04 died reportless. Cause = the campaign-wide
+sponsor wind-down (order CF657210 relayed by the parent), NOT the
+launching-turn/session boundary of kills #1–#3. Standing data
+confirmed again: agents write reports at completion without returning
+receipts — ALWAYS check the pre-registered paths on disk after any
+kill (the 19.2 lesson held; it saved 4/5 of this fan-out's value).
+The run-boundary handling (run 130 closed "Stopped by request"; run
+158 continued fresh) left the delivered-ungraded debt to 158.1's
+drain-completion iteration, per the drain order's item (3).
+
 ## 130.1 — 20.14 relaunch kill #2: the failure boundary is the LAUNCHING TURN, not the session
 
 The width-4 relaunch (parent retune 3B7BBC4E; angles 1/2/5/8; run

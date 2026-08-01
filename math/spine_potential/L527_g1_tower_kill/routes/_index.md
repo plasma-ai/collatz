@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-08-01T05:22:48Z
+updated: 2026-08-01T07:27:47Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -59,13 +59,13 @@ inside polynomial complexity): the value is the foreign-method
 beachhead, never the kill alone. Lead language throughout.
 
 [[spine_potential/L527_g1_tower_kill/routes/backward_toll_window/_index|backward_toll_window/]]: The backward toll: the hit recurrence composed backward and reduced
-modulo powers of three gives a seed-free congruence
-H_i ≡ ε_i (mod 3^D) whose modulus is keyed to the PAST depths —
-Θ(d_i) on the staircase geometry at fixed look-back — realizing
-escape (b) of the fixed-look-ahead ceiling wall; the deficit bracket
-pins realizers to the exact face, where realizability forces a
-per-block valuation identity measured failing on every checked
-designed word. Lead language throughout.
+mod powers of three gives a seed-free congruence H_i ≡ ε_i (mod 3^D)
+keyed to the PAST depths — escape (b) of the fixed-look-ahead
+ceiling wall. The growing-window keying debt is resolved: depth-keyed
+window laws are schedule-refuted (four witnesses), and the re-keyings
+(depth-mass, deficit-self-keyed) make the pinch a candidate theorem
+on divergent orbits, concentrating the open input on the digit
+lane. Lead language.
 
 [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
 M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,

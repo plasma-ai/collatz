@@ -1,12 +1,12 @@
 ---
 name: memory
 desc: |
-  The G1 scout's persistent memory: the graded-lead ledger and the
-  orientation QA log.
+  The G1 scout's persistent memory: the graded-lead ledger, the
+  orientation QA log, and the estate map written at the drain.
 tags: []
 sources: []
 created: 2026-07-29T14:38:46Z
-updated: 2026-07-29T14:54:13Z
+updated: 2026-08-01T07:31:39Z
 ---
 
 # memory
@@ -20,5 +20,11 @@ claims.
 worth tracking across iterations. Recurring entries are
 canon-revision evidence for the operator, never a license to re-pin
 mid-run.
+
+[[state|state]]: The G1 scout's estate map, written at the drain (wind-down order
+CF657210): every product with rung and one-line status, the ranked
+open leads, artifact locations, and the start-here paragraph for the
+next leg. The graded-lead ledger (leads.md) is the product record —
+this page points, never duplicates.
 
 ***
