@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T06:33:53Z
+updated: 2026-08-01T08:39:48Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -90,6 +90,15 @@ candidate-proof chain (tier 0 throughout); via L647 the killed
 class converts to anchor-coordinate currency (Phi_j -> infinity,
 and Z_j -> infinity at globally bounded depth).
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/corner_complexity_slope_kill/_index|corner_complexity_slope_kill/]]: Open route (lead): the corner complexity-slope kill. Candidate
+statement: every infinite corner word with liminf p_w(K)/K below
+3/log2(9/8) = 17.6548 has no divergent positive-integer realizer at
+any seed — the firing condition composed with Theorem H's R-side
+height law, with a fully effective exclusion index (seed budget
+2^64 gives K = 74, exact integer comparison). Kills every Sturmian
+and low-linear-complexity reset stream; the shared-risk link is the
+firing-condition card.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze adopted at tier 0 with its clearance
@@ -117,6 +126,14 @@ third frontend: reload phases pull back to congruences on the pin
 DEFICIT, above the cylinder window. Any floor must respect the
 run-cluster overlap and quotient-reset dichotomy.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Inhabit the windowed-minimum door's empty repulsion axis at its base
+rung with published math: L548's F1 weld composed with the p-adic
+two-log lower bound (Bugeaud-Laurent 1996 Cor. 1 at (3;2,m), Chim
+2025 constants) gives an unconditional, family-cut-free windowed
+floor, machine-verified at 8 grid cells. Supplies a published
+partial Phi-trigger on f1-collapsed cells (the E-steady kill's named
+consumer shape). Two owed checks decide coverage.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
 (same W) to anchor boundaries, where it is a slope condition in
@@ -125,6 +142,15 @@ resets -- both face conjuncts live on one stream; no threading
 theorem needed. Two fences: neither the depth/gap ledger nor
 finite-depth mantissa residues close the frozen CARRY face. Bounds
 nothing; lead language throughout.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing/]]: The E-steady realizer condition IS the pointwise x3-digit-window
+statement v2(3^{D_j} m + B_j) = N_j + d_j for all j (identity I4,
+machine-verified with converse): seed-window-reading functionals
+"finer than positivity" are priced out at a named shape (the fifth
+wall W5). The surviving corridor is one object — the kick-forcing
+principle on the kicked contraction frac_{j+1} = (frac_j + tau_j +
+eps_j)/2^{d_j+1}, whose only sign inlets are the switch constants
+-/+36 and eps_j > 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction/]]: Dead route: the forced-window reduction of the DIV face to a
 windowed coset-minimum lower bound. Both pointwise deciders are
@@ -229,6 +255,15 @@ tautology, and the normalized floor is empirically false; the
 normal form stands, and the open content is a re-posed
 value-bearing dock.
 
+[[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import/]]: Audit-then-import route on an unpublished external claim:
+Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref) Theorem 1
+states a divergent trajectory of any zeta in Q_odd has ones-ratio
+limit EXACTLY ln2/ln3. Infinite depth-{2,3} words have ones-ratio
+in [2/3, 3/4] > log_3(2) and their realizers grow per block — if
+Theorem 1 stands, no rational realizer of any such germ exists:
+the immune-stratum family dies at once. The audit of the Sturmian
+proof IS the route; no import before it survives.
+
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer/]]: The bi-adic pincer on the moved corner: the word-computable carry
 residue at power-of-three conductors is pinned two-sidedly -- hop
 integrality below, FLOOR's finite bank at the 2^rho scale above --
@@ -270,13 +305,14 @@ width lies in the H2 class, which fattens to positive entropy
 immediately above the mechanical threshold, so comparator-shaped
 (z-lane) engines reach only the F3 corner. Lead language.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor-coordinate currency.
-Exact display: at every H2_V index with nonzero DICT shift,
-log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — so
-"t_j ≠ 0 at infinitely many H2_V indices" is a Ψ-shaped sufficient
-kill with an exact escape rate, equivalent to the face at bounded
-depth by the weld. The openness concentrates in one tail condition
-plus the unbounded-depth dodge profile, priced as a gap bill.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/psi_shift_escape_display/_index|psi_shift_escape_display/]]: Open route (lead): the Ψ-slot object in anchor coordinates. Exact
+display: at every H2_V index with nonzero DICT shift,
+log2 Z_j ≥ (N_j − 5V)/3, while realizers cap Z_j ≤ (n+1)P_∞/2 — a
+Ψ-shaped sufficient kill with an exact escape rate, machine-checked
+exactly. The openness is one tail condition — the dodge budget,
+restructured into defect-granularity/inflation laws (theta_0 =
+4.0644 per defect, non-realized dodger class) with one decisive
+question: pd-time recurrence in [N, theta N] windows.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/reprice_by_s_discriminator/_index|reprice_by_s_discriminator/]]: Open route (lead): the corrected Chebotarev pricing of breaking
 primes and its empirical discriminator. Lemma P1 verifies at theorem
@@ -322,6 +358,23 @@ instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence/]]: Kill the Thue-Morse member of the immune family by 2-adic
+irrationality of one Mahler value: n*(W_TM) = -287/115 +
+(4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
+realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
+(Wang 2006 match, primary read owed; in-corpus Liouville-quality
+collapse). Convention joint PINNED (nu = n* at 2^700); corner
+F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
+is candidate-proved. Non-promotable subclass ground.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead): the prefix-form transfer and the bulk reach
+fence. The residual transfer re-coordinatized to a first-collision
+index R_w(K) and a reach functional; the fence: almost every {P,Q}
+residual word has finite reach, so the transfer-only reading of the
+G-W1 firing demand is unsatisfiable on the residual bulk and the
+index supply re-scopes to the positional/digit disjunct. Measured
+profile: 291-bit reach ceiling near K = 320, negative by K = 500.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
