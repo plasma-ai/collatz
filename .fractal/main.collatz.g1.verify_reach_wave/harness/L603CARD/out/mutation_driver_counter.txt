@@ -1,0 +1,19 @@
+case=driver_counter
+command=<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/venv/bin/python .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L603CARD-selfcheck/driver_counter/no_cancellation_proof.py --kmax 1 --slope 1 --intercept 1 --output .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L603CARD-selfcheck/driver_counter/mutated_output.txt
+returncode=1
+--- stdout+stderr ---
+CONVERGE 3.15: structural steps of the NO-CANCELLATION THEOREM
+schedules swept: 2  (K<=1, slopes 0..1, intercepts 1..1)
+STEP 1 violations (orbit spanning >2 levels): 0
+STEP 2 violations (repeated v_3 inside a level): 0
+vanishing aggregated orbits: 1
+
+CHECKS=VIOLATIONS PRESENT
+--- generated output ---
+CONVERGE 3.15: structural steps of the NO-CANCELLATION THEOREM
+schedules swept: 2  (K<=1, slopes 0..1, intercepts 1..1)
+STEP 1 violations (orbit spanning >2 levels): 0
+STEP 2 violations (repeated v_3 inside a level): 0
+vanishing aggregated orbits: 1
+
+CHECKS=VIOLATIONS PRESENT

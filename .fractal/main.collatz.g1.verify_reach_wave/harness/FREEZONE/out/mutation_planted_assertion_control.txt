@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/FREEZONE_final2/planted_assertion_control/main.py", line 240, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/FREEZONE_final2/planted_assertion_control/main.py", line 226, in main
+    "closed_form": closed_form_checks(),
+                   ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/FREEZONE_final2/planted_assertion_control/main.py", line 167, in closed_form_checks
+    assert 3 ** 14 == 4782968 and 2 ** 55 == 36028797018963968
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+EXIT=1

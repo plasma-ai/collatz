@@ -1,0 +1,24 @@
+case=audit_k4_score
+target=audit_k4_reach.py
+command=<WORKTREE>/.fractal/main.collatz.g1.verify_reach_wave/tmp/venv/bin/python3 .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/audit_k4_score/audit_k4_reach.py --output .fractal/main.collatz.g1.verify_reach_wave/tmp/mutate/L602CARD/audit_k4_score/case_output.txt
+returncode=1
+--- process stdout+stderr ---
+schedules=260 anchors_checked=145600
+LEMMA_A_mismatches=145600
+LEMMA_B_mismatches=0 (condition_ii_binds_on=53)
+LEMMA_C_mismatches=0 SIGMA*_mismatches=0
+R2_mismatches=0
+R1_checked=20 R1_mismatches=0
+cancellation_vanishing_orbits=0 ell_histogram=[(3, 2), (4, 7), (5, 30), (6, 77), (7, 95), (8, 49)]
+mutation_controls_fired=[260, 208, 1]
+K4 AUDIT RESULT: RED
+--- generated output file ---
+schedules=260 anchors_checked=145600
+LEMMA_A_mismatches=145600
+LEMMA_B_mismatches=0 (condition_ii_binds_on=53)
+LEMMA_C_mismatches=0 SIGMA*_mismatches=0
+R2_mismatches=0
+R1_checked=20 R1_mismatches=0
+cancellation_vanishing_orbits=0 ell_histogram=[(3, 2), (4, 7), (5, 30), (6, 77), (7, 95), (8, 49)]
+mutation_controls_fired=[260, 208, 1]
+K4 AUDIT RESULT: RED

@@ -1,0 +1,63 @@
+{
+  "algorithm": "maximal-run block jumps; no carry arrays; no one-step T",
+  "arithmetic": "integers/Fractions only",
+  "author_box": {
+    "dropped_term_failures": 555988,
+    "h_checks": 555988,
+    "hstar_checks": 4279904,
+    "near_anchors": 73,
+    "post_anchors": 561988
+  },
+  "exact_certificates": {
+    "2^79<3^50": true,
+    "3^41<2^65": true,
+    "41/14-120/41": "1/574",
+    "553/1375>1/360": true
+  },
+  "saturation": [
+    {
+      "family": "2^96-1",
+      "h_checks": 101,
+      "near_anchors": 0,
+      "post_anchors": 102
+    },
+    {
+      "family": "2^96-3",
+      "h_checks": 102,
+      "near_anchors": 0,
+      "post_anchors": 103
+    },
+    {
+      "family": "2^96-5",
+      "h_checks": 101,
+      "near_anchors": 0,
+      "post_anchors": 102
+    },
+    {
+      "family": "2^128-1",
+      "h_checks": 90,
+      "near_anchors": 0,
+      "post_anchors": 91
+    },
+    {
+      "family": "2^128-3",
+      "h_checks": 93,
+      "near_anchors": 0,
+      "post_anchors": 94
+    },
+    {
+      "family": "2^128-5",
+      "h_checks": 93,
+      "near_anchors": 0,
+      "post_anchors": 94
+    }
+  ],
+  "seed_49_exceptional_anchor": {
+    "O": 2,
+    "d": 3,
+    "seed": 49,
+    "time": 6
+  },
+  "status": "PASS"
+}
+EXIT=0
