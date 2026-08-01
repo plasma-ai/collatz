@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-07-31T22:16:15Z
+updated: 2026-08-01T00:19:28Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -85,6 +85,23 @@ ledger level. Escape needs the cofactor, S-unit, or
 word-arithmetic lane; any bank consumer must spend the plus sign.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/complexity_lane_closure/_index|complexity_lane_closure/]]: Candidate pricing theorem (routing brick): a complexity cap on realized residual words below the firing threshold is equivalent to the stratum kill itself — vacuous-or-exclusion through the filed firing condition — so no complexity upper-bound engine serves the stabilization door's out-(ii) lane below the kill's own strength; quantifier audit clean, independent adversarial audit owed.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger/]]: L528's bounded-gap residual family read in digit form. THEOREM I: the exact
+even-step deposit ledger nu(W_eps) = -1 - sum_j 2^{p_j} 3^{-D_{j+1}} with
+syndetic deposit spacing d_{j+1}+1 in {3,4}, the exact seed-bit recursion and
+block cylinder packet, seed-determines-code, and the identification of L528
+restricted to the family with "every admissible code has a 2-adic seed of
+infinite binary support". THEOREM G: on this family the named quasi-affine /
+Mahler genre reaches exactly the eventually-periodic codes, which L260
+already kills -- the aperiodic bulk escapes the named syntax (syntactic
+scope only). THEOREM C: the exact raw-column carry-annihilation criterion.
+THEOREM A: a first aperiodic digit-forcing class, the supercritical
+zero-window codes, with the pattern-occurrence strengthening. THEOREM D: the
+exact block ledger discharges L647's storage identity A1 and pinch B1 on
+every unit-gap word of depths >= 2, so the Phi/support identification needs
+no import. THEOREM E: the sharpened forcing excess 3r - rho_j strictly
+enlarges THEOREM A's class and is the exact endpoint of the defect-floor
+mechanism. All candidate/tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor/]]: Lead: the subword complexity of a divergent orbit's shortcut parity
 word is at least its escape time to height 2^N -- p_w(N) >= tau(N),
