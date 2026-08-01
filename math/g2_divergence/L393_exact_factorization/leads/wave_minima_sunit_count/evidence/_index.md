@@ -33,8 +33,6 @@ family `0^ceil(3r/2)1^r00`.
 
 [[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence/requirements.lock|requirements.lock]]: Pinned environment for the probe run.
 
-[[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence/wave_minima_probe_output/_index|wave_minima_probe_output/]]: Committed output of the wave-minima exact bounded-depth pd-checkpoint probe: 25 successive record seeds to 10000, synthetic all-odd Terras prefixes, the symbolic/L582 carry family r = 1..10, 5188 intervals, with twin controls (exact 3n-1 cycles) — RESULT PASS.
-
 ***
 
 Quick rerun from the repository root:
