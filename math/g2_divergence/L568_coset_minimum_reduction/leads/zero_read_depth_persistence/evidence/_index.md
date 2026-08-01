@@ -10,17 +10,24 @@ desc: |
   minimal rung covers, and a hostile rectangle); three independent
   probes (own factorisation, own Pohlig-Hellman, own CRT merge; the
   eligibility identity over all 12,288 cells; the lowest-endpoint lemma
-  with the (84,53) counter-witness); and seven named mutation controls,
-  each of which must die.  main.py dispatches all five drivers.
+  with the (84,53) counter-witness); the clause-2a/2b converse drivers
+  (the forced-endpoint identity with the exhaustive family accounting;
+  the top-endpoint parity criterion with the capstone); and seven named
+  mutation controls, each of which must die.  main.py dispatches all
+  seven drivers.
 tags: []
 sources: []
 created: 2026-07-31T22:34:59Z
-updated: 2026-07-31T22:34:59Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|..]]
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence/cv_converse_theorem.py|cv_converse_theorem.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence/cv_top_endpoint.py|cv_top_endpoint.py]]: ...
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence/depth_census.py|depth_census.py]]: ...
 

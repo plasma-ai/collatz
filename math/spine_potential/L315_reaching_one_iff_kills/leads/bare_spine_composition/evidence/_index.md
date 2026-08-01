@@ -18,7 +18,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-07-31T13:57:18Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/evidence
@@ -42,6 +42,16 @@ updated: 2026-07-31T13:57:18Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/evidence/s_dominance_violations.py|s_dominance_violations.py]]: ...
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/evidence/spine_existence.py|spine_existence.py]]: ...
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/evidence/verify/_index|verify/]]: The compositions steward's docket report of record, adopted whole
+(components C1-C8 over this lead and anchor_transport_inventory at
+the frozen pin: C4 refuted-as-stated and repaired at the owning pen;
+C1-C3 and C5-C8 refutation-failed on the mathematics), and the
+commissioning chain's grading record for the bare-spine half — the
+accepted verdicts, the C4 repair, and the (e) dependency
+classifications on C1 and C3.  The steward's runnable harness and
+result files are committed beside its report of origin; the pin
+grades the steward's freeze, not the working tree.
 
 ***
 

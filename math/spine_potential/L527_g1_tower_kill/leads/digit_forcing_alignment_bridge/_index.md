@@ -24,13 +24,15 @@ desc: |
   Lambda_t = 3^(O_t)+C_t, deltahat = floor(O_t log2 3)-t-L and delta =
   floor(log2 Lambda_t)-t-L, the seed obeys the unconditional bound R_(t+L) >=
   (2^(t+L)-2^t-C_t)/3^(O_t); if L >= 2 and delta <= -2 then beta(t+L) >=
-  -delta-3 (unconditional digit forcing, sharp on 0^t 1^L); if deltahat >= 1
+  -delta-3 (unconditional digit forcing; the witness 0^t 1^L attains
+  beta = -delta-1, so the -3 constant is not witnessed sharp); if deltahat >= 1
   the bound forces nothing; and the lacunary product-formula gap at the zero
   pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (the
   ruling): the height-lock lane and the sparse-zeros irrationality lane are
   one lane, so the digit-forcing branch cannot be closed by any argument whose
   only non-congruence input is archimedean -- on w* the deficit equals THEOREM
-  T's published T5 lock margins bit for bit and grows like (4/3)L_i. THEOREM
+  T's published T5 lock margins bit for bit and grows like
+  (4 log2 3 - 5) L_i = (1.33985...) L_i. THEOREM
   N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
   congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
   affine function of a_i -- no unknown on the right-hand side, index exactly
@@ -63,7 +65,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:21:44Z
-updated: 2026-07-31T17:21:44Z
+updated: 2026-08-01T00:19:28Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge
@@ -94,10 +96,13 @@ and the reproduction of THEOREM T's nine published T5 lock margins) and
 THEOREM N2 (the run-coordinate toll congruence over 10,397 run triples of
 integer orbits plus the w* and w_R prefixes) -- 32 checks, 0 failures.
 deficit_trend.py walks the deficit and lacunary-gap functionals to tower
-block 20, word length 83,883,691, using word combinatorics only; it
-confirms the per-block gap maximum equals -deltahat exactly on blocks
-1..19 (block 20 flagged as the range edge), deltahat/L -> 4/3, t/L -> 4
-and one-density -> 1. r2_wedge_driver.py is THEOREM R2's battery (20
+block 20, word length 83,883,691, using word combinatorics only (its
+floor of k log2 3 is a certified-exact Decimal enclosure with an
+exact-power fallback; a previous 64-bit fixed-point constant was wrong
+from k = 790 and was replaced); it confirms the per-block gap maximum
+equals -deltahat exactly on blocks 1..19 (block 20 flagged as the range
+edge), deltahat/L -> 4 log2 3 - 5 = 1.33985... (1.33974 at block 20),
+t/L -> 4 and one-density -> 1. r2_wedge_driver.py is THEOREM R2's battery (20
 checks): the endpoint family's pd inventory audited positionwise by
 suffix maxima from the word (605 pd positions, zero symmetric difference
 against the claimed inventory), the H1 depth floor and linear K(V)
@@ -212,12 +217,15 @@ independently is invalid — the cylinders are nested and always contain the sin
 2-adic point `ν(w)`.
 
 **The obstruction is insufficient input, not a wall.** The witness has bounded
-depth and is not H1, and it *cannot* be made H1: if an integer `M ≥ 1` had an
-orbit word with pd anchor depths `L_i → ∞`, then `v₂(T^{t_i}(M)+1) ≥ L_i` forces
-`T^{t_i}(M) ≥ 2^{L_i}−1 → ∞`, i.e. `M` has a divergent orbit — exactly what G1
-asserts does not exist. So the amortisation obstruction records that the
-alignment congruences alone are too weak; it does **not** wall the digit-forcing
-route, and must not be read as doing so.
+depth and is not H1 — and an H1 integer witness would itself be a divergent
+orbit: if an integer `M ≥ 1` had an orbit word with pd anchor depths
+`L_i → ∞`, then `v₂(T^{t_i}(M)+1) ≥ L_i` forces `T^{t_i}(M) ≥ 2^{L_i}−1 → ∞`.
+That is exactly the object G1 denies, so "no H1 witness exists" is the open
+no-divergence question itself, never a free premise: what is proved here is
+only the conditional (H1 witness ⟹ divergent orbit). Unconditionally, the
+amortisation obstruction records that the alignment congruences alone are too
+weak; it does **not** wall the digit-forcing route, and must not be read as
+doing so.
 
 ## THEOREM N1 (the archimedean deficit is one scalar, and it decides)
 
@@ -230,7 +238,11 @@ height ratio of LEMMA R is `x̂_t = Λ_t/2^t`),
    (`R_{t+L}` realizes the window, so its time-`t` value `x` has `v₂(x+1) ≥ L`,
    hence `x ≥ 2^L−1`; apply (1).)
 2. **Forcing.** If `L ≥ 2` and `δ(t,L) ≤ −2` then `β(t+L) ≥ −δ(t,L) − 3`.
-   Sharp: on `0^t1^L`, `R_{t+L} = 2^t(2^L−1)` exactly and `β = t+L−1`.
+   On `0^t1^L`, `R_{t+L} = 2^t(2^L−1)` exactly, `δ = −(t+L)`, and
+   `β = t+L−1 = −δ−1` — the witness attains `−δ−1`, so the `−3` constant is
+   NOT witnessed sharp; whether `β ≥ −δ−1` holds in general is an open
+   sharpening flagged by the first (voided) independent cycle and rides the
+   replacement verify docket.
 3. **Vacuity.** If `δ̂(t,L) ≥ 1` the bound of (1) is below 2 — not one digit is
    forced.
 4. **One lane, not two.** If the window is a maximal run flanked by zeros, then
@@ -239,7 +251,10 @@ height ratio of LEMMA R is `x̂_t = Λ_t/2^t`),
 5. **On `w*`.** `δ(t_i,L_i) = −17, 1, 57, 192, 491, 1125, 2435, 5105, 10505` —
    identically THEOREM T's T5 lock margins, since
    `⌊log₂x̂_{t_i}⌋ − L_i = ⌊log₂Λ_{t_i}⌋ − t_i − L_i`. Extended to block 20,
-   `δ̂/L_i → 4/3` and `t_i/L_i → 4`.
+   `t_i/L_i → 4`, `O_{t_i}/t_i → 1` (the zeros are `O(log² t)`-sparse), hence
+   `δ̂/L_i → 4log₂3 − 5 = 1.33985…` exactly (1.33974 measured at block 20,
+   through the rational landmark `4/3` at block 13 — an earlier `→ 4/3`
+   reading here was the `19/12 ≈ log₂3` approximation, corrected).
 
 **COROLLARY N1′ (the ruling).** The digit-forcing branch cannot be closed by any
 argument whose only input beyond the alignment congruences is an archimedean
@@ -364,7 +379,7 @@ N1's critical surface in the limsup reading.
    archimedean channel — every argument N1(4) reduces to the sign of `δ` —
    **kills exactly the super-critical part of `H1 ∧ DIV*` and is empty on the
    rest** (N1(3)). `w*` sits deep in the immune region (slope `L_i/t_i → 1/4`
-   against critical slope `log₂3 − 1 ≈ 0.585`; margin `+(4/3)L_i`). So N1(2)
+   against critical slope `log₂3 − 1 ≈ 0.585`; margin `+(4log₂3−5)L_i`). So N1(2)
    is **not** a bound the class never meets — it prunes real class ground —
    and what remains for the digit-forcing branch is exactly the
    **sub-critical region**: words whose growth surplus covers their depth rent
@@ -384,8 +399,8 @@ N1's critical surface in the limsup reading.
   point in the intersection; a finite-support realizer satisfies every congruence
   with all late packets zero. (Corollary B + the `M=1` witness.)
 - **Archimedean height at an anchor / sparse-zeros irrationality.** Both are the
-  sign of `δ`; both vacuous at `δ̂ ≥ 1`, hence on `w*` with margin `≍ (4/3)L_i`.
-  (THEOREM N1.)
+  sign of `δ`; both vacuous at `δ̂ ≥ 1`, hence on `w*` with margin
+  `≍ (4log₂3−5)L_i`. (THEOREM N1.)
 - **Measure → pointwise upgrade.** Closed by N2's index paragraph.
 - **The 3-adic channel.** Reading (1) 3-adically gives `v₃(T^n(m)) = v₃(C_n)`,
   a realizer-independent constraint that is automatically satisfied

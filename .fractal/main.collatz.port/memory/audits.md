@@ -525,3 +525,82 @@ updated: 2026-07-30T21:16:45Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session.
+- **Timestamp:** 2026-08-01T01:48:10Z (`date -u`).
+- **Iteration:** 137.2.
+- **Central claim:** the near-critical supply dichotomy product (staged
+  `tmp/resolve/promote/`): (1) branch (R) decided — the universal boundary
+  ray `m_A = 3·2^{A−1}` (seed `N_A = 3·2^A`) is principal-sheet admissible,
+  has sole tape-eligible endpoint `A−1` with even head `D−1` (no dip, no
+  read), visits the height-A window exactly once and reaches 1 in `A+5`
+  steps, for EVERY `A ≥ 7` and EVERY odd `D ≥ 3` — so near-criticality plus
+  principal-sheet local admissibility does not force a mandatory read, under
+  both quantifiers, and the local supply law is false at near-critical rungs
+  too, by an argument uniform in D; (2) the exact lowest-endpoint class
+  theorem (read at h ⟺ h≥v, j even, 0<B<D/2^v; converse parametrisation;
+  multiplicity c_h(B); sheet transfer; mass identity); (3) CONVERGE's lead
+  finding — Theorems C and C′ closing zero_read_depth_persistence clause 2's
+  explicitly-open gap-criterion converse (the two directions are the u=0 and
+  u≥1 cases of one identity; top endpoint = one parity bit,
+  `floor(Dg/2^w)` odd; the four-conductor pooling an artifact, capstone
+  `D = 2^{w+1}−c`); (4) cofinal CV1-clean nonvacuity of near-critical rungs
+  (convergents, K>254; the 15 coprime cells at K≤1000).
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: own-code
+  refutation attempt at this seat (`tmp/review137.2/audit_refute.py`, written
+  from the staged pages' statements alone, bare python3, exact integers,
+  printed output read this session — `REVIEW AUDIT PASS (24 checks,
+  0 failures)`): (1) the C1 biconditional (both display forms), Lemma K,
+  Theorem G + eps bound, Corollary P, and Theorem T(a) checked at the FRESH
+  sweep A=14, odd D ∈ [201,299] (819,150 states, every eligible endpoint) —
+  zero mismatches; (2) the multiplicity formula c_h(B) exact against my own
+  enumeration at (14,211)/(14,261), every (h,B) cell; (3) Theorems C and C′
+  and the capstone checked at the FRESH width w=13 no prior seat used
+  (3 conductors × 3 heights × 8192 q, plus every admissible capstone (c,g)
+  cell) — zero mismatches; (4) the coprime near-critical enumeration K≤1000
+  re-derived (exactly the staged fifteen cells); (5) the (84,53)/(233,147)
+  big counts re-derived by my own J-block closed form (exact match incl.
+  multiplicities and the h≥8/h≥7 vanishing); (6) the FRESH near-critical
+  rung (401,253) (margin 322) evaluated as out-of-sample: witness x=2D−1
+  reads at h=6 with carry head B=1 (read set {6,74,86,94,130,148,187,238}),
+  the margin-law h-profile holds (h∈{6,7}, h≥8 zero, mult {2} — a FOURTH
+  class structure, strengthening the not-cosmetic-repeats clause), and the
+  boundary ray at (401,·) has zero reads under BOTH quantifiers with the
+  single visit and the exact A+5=406 orbit; (7) the quantifier-splitting pin
+  (B,j)=(648,1) at (84,53) re-derived whole (designated read-free; second
+  actual visit reads at endpoint 75; orbit reaches 1 in 382 steps). Two
+  defects found in MY OWN first-pass checks (operator-precedence bug
+  computing [−Dρ]_L instead of [−x]_D; a wrong h=6-only extrapolation no
+  staged page claims), both fixed at this seat — the staged product needed
+  no repair. Chain records consistent: CONVERGE (claude-opus-5, matches pin)
+  held C1–C4 + minted the converse closure; RESOLVE (claude-fable-5, matches
+  pin) triple-verified all of it, found one display defect (193→192 round-up
+  at (317,200), staged-not-applied) and staged the filing package. SURVIVED
+  is hygiene, not a tier: everything is tier-0 author-recorded candidate
+  proof / exact finite computation and files at exactly that rung; the
+  chain's own fresh-context verification steward is MANAGE's conditional
+  spawn this iteration.
+- **Gate record (addendum):** targeted gates all green at this seat —
+  `tools ledger --check` up to date, `tools reflint` clean,
+  `wiki update`+`lint` ×3 clean (math: No issues, 541 notes), memory
+  lint clean, `tools display-gate` PASSED (5349 files, 0 offending),
+  and all three touched evidence dispatchers run green IN PLACE with
+  printed verdicts read (near_critical_read_supply 5/5,
+  zero_read_depth_persistence 7/7, endpoint_height_reach 6/6).
+  **Battery debt recorded (parent 138.1 precedent):** the full
+  `scripts/test.sh` pass was twice interrupted at step boundaries
+  while grinding the campaign-wide touched-vs-main evidence-leg tail
+  (surfaces other lanes filed, green at their own filing seats);
+  partial log at `tmp/review137.2/gate_battery.log` — full pass owed
+  next iteration.
+- **Fingerprint (computed after all writes):**
+  `0fd01753ea361cc59eb5ec50d68470c2b0e1dfb6` — exact command as run,
+  from the worktree root:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

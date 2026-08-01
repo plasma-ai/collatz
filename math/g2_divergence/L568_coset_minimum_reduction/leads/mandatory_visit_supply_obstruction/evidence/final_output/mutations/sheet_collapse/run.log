@@ -1,0 +1,44 @@
+[ok] (19, 12) conductor: got=7153 want=7153
+[ok] (19, 12) order: got=1705 want=1705
+[FAIL] (19, 12) sheets-merged flag: got=True want=False
+[ok] (19, 12) category partition sums to 2^A: got=524288 want=524288
+[FAIL] (19, 12) category table: got={'merged': 124962, 'nonunit': 24408, 'other': 374918} want={'nonunit': 24408, 'other': 249936, 'plus': 124962, 'twin': 124982}
+[FAIL] (19, 12) full joint-table digest: got='27f979103d173fbe8565d2ac92e7e372d0495e941ad20e27b6861d0ec7fd39c6' want='81567c2b1f2dc4500703fb2f7b2c486003e751304dcf9ac08d65598f462b5bc2'
+[FAIL] (19, 12) C_down2 plus exact aggregate: got=None want=(62469, 55597, 58520, {0: 58520, 1: 3948, 2: 1})
+[FAIL] (19, 12) C_down2 twin exact aggregate: got=None want=(62490, 55817, 59193, {0: 59193, 1: 3297})
+[ok] (13, 8) conductor: got=1631 want=1631
+[ok] (13, 8) order: got=87 want=87
+[FAIL] (13, 8) sheets-merged flag: got=True want=False
+[ok] (13, 8) category partition sums to 2^A: got=8192 want=8192
+[FAIL] (13, 8) category table: got={'merged': 435, 'nonunit': 1201, 'other': 6556} want={'nonunit': 1201, 'other': 6114, 'plus': 435, 'twin': 442}
+[FAIL] (13, 8) full joint-table digest: got='c85708ca2f9bac1aac108f4ffeaec733f2ad9f66b3db858d284e6eb371f5022a' want='f76ed97c6c06528e54d1cac4d3393e21d6dfff30629e02b7ed27802e92e62caf'
+[FAIL] (13, 8) C_down2 plus exact aggregate: got=None want=(209, 170, 189, {0: 189, 1: 20})
+[FAIL] (13, 8) C_down2 twin exact aggregate: got=None want=(228, 228, 228, {0: 228})
+[ok] (12, 7) conductor: got=1909 want=1909
+[ok] (12, 7) order: got=902 want=902
+[FAIL] (12, 7) sheets-merged flag: got=True want=False
+[ok] (12, 7) category partition sums to 2^A: got=4096 want=4096
+[FAIL] (12, 7) category table: got={'merged': 1933, 'nonunit': 226, 'other': 1937} want={'nonunit': 226, 'plus': 1933, 'twin': 1937}
+[FAIL] (12, 7) full joint-table digest: got='bcfa316d707c4174fc13758bf0470f89b03bb78c3dcf55f6981af96ebcbb3576' want='09b1e5d38890b666d6dd8b05669daf22bd86c4dcba04383ee086d9c13d8ec39c'
+[FAIL] (12, 7) C_down2 plus exact aggregate: got=None want=(967, 913, 939, {0: 939, 1: 28})
+[FAIL] (12, 7) C_down2 twin exact aggregate: got=None want=(968, 917, 935, {0: 935, 1: 33})
+[ok] thread sweep total: got=2048 want=2048
+[FAIL] thread sweep designated_keyhole_total: got=14 want=100
+[ok] thread sweep designated_read_histogram: got={0: 1973, 1: 9, 2: 15, 3: 51} want={0: 1973, 1: 9, 2: 15, 3: 51}
+[FAIL] thread sweep designated_keyhole_read_histogram: got={0: 12, 2: 2} want={0: 92, 2: 5, 3: 3}
+[FAIL] thread sweep designated_keyhole_sheet_patterns: got={'merged/merged/merged': 14} want={'plus/plus/plus': 14, 'plus/plus/twin': 10, 'plus/twin/plus': 5, 'plus/twin/twin': 15, 'twin/plus/plus': 15, 'twin/plus/twin': 9, 'twin/twin/plus': 18, 'twin/twin/twin': 14}
+[ok] thread sweep zero_designated: got=1973 want=1973
+[FAIL] thread sweep zero_designated_keyhole: got=12 want=92
+[FAIL] thread sweep zero_designated_keyhole_reaches_one: got=12 want=92
+[FAIL] thread sweep sheet_patterns: got={'merged/merged/merged': 12} want={'plus/plus/plus': 12, 'plus/plus/twin': 8, 'plus/twin/plus': 5, 'plus/twin/twin': 13, 'twin/plus/plus': 13, 'twin/plus/twin': 9, 'twin/twin/plus': 18, 'twin/twin/twin': 14}
+[FAIL] thread sweep global_same_sheet_zero_read: got={} want={'plus': 8, 'twin': 3}
+[FAIL] all-plus zero-read witness seed: got=None want=1090048
+[FAIL] all-plus witness steps/peak: got=None want=(90, 1090048)
+[FAIL] all-plus designated bases: got=None want=(3859, 737, 1760)
+[FAIL] all-plus every required-height visit has zero reads: got=None want=True
+[FAIL] all-twin zero-read witness seed: got=None want=1572864
+[FAIL] all-twin witness steps/peak: got=None want=(24, 1572864)
+[FAIL] all-twin designated bases: got=None want=(2517, 797, 1770)
+[FAIL] all-twin every required-height visit has zero reads: got=None want=True
+MANDATORY VISIT CENSUS: FAIL checks=42 failed=['(19, 12) sheets-merged flag', '(19, 12) category table', '(19, 12) full joint-table digest', '(19, 12) C_down2 plus exact aggregate', '(19, 12) C_down2 twin exact aggregate', '(13, 8) sheets-merged flag', '(13, 8) category table', '(13, 8) full joint-table digest', '(13, 8) C_down2 plus exact aggregate', '(13, 8) C_down2 twin exact aggregate', '(12, 7) sheets-merged flag', '(12, 7) category table', '(12, 7) full joint-table digest', '(12, 7) C_down2 plus exact aggregate', '(12, 7) C_down2 twin exact aggregate', 'thread sweep designated_keyhole_total', 'thread sweep designated_keyhole_read_histogram', 'thread sweep designated_keyhole_sheet_patterns', 'thread sweep zero_designated_keyhole', 'thread sweep zero_designated_keyhole_reaches_one', 'thread sweep sheet_patterns', 'thread sweep global_same_sheet_zero_read', 'all-plus zero-read witness seed', 'all-plus witness steps/peak', 'all-plus designated bases', 'all-plus every required-height visit has zero reads', 'all-twin zero-read witness seed', 'all-twin witness steps/peak', 'all-twin designated bases', 'all-twin every required-height visit has zero reads']
+artifacts=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/sheet_collapse

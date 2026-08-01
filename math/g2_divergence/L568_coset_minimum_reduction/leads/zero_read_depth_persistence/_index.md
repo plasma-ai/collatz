@@ -14,12 +14,16 @@ desc: |
   is the principal-sheet filter (-98 of 100) and not read extinction
   (+5 reading threads of 2048).  The hypothesis is sharp: an exact
   height-84 witness at the near-critical rung (84,53) reads at its own
-  lowest set bit with carry 1.  Tier-0 author-recorded.
+  lowest set bit with carry 1.  The family converse is a theorem
+  (clauses 2a/2b): sub-top gap->=7 parameters read at every rung with
+  D > 2^11, the 31 top-bit parameters read iff floor(Dg/2^w) is odd,
+  and the four-conductor pooling is an artifact of the audit rungs.
+  Tier-0 author-recorded.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T22:34:59Z
-updated: 2026-07-31T22:34:59Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence
@@ -27,16 +31,19 @@ updated: 2026-07-31T22:34:59Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/_index|..]]
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/evidence/_index|evidence/]]: Two independent implementations of every advertised number, plus
-mutation controls.  The primary battery (four legs: the exhaustive depth
-census with the ambient column, the boundary-ray rows, the
-mandatory-visit family tie with the all-visits recount, the exhaustive
-(19,12) scope scan tied to the corpus clause-10 census, and the gap
-classification with the set equality, measured converse, minimal rung
-covers, and a hostile rectangle); three independent probes (own
-factorisation, own Pohlig-Hellman, own CRT merge; the eligibility
-identity over all 12,288 cells; the lowest-endpoint lemma with the
-(84,53) counter-witness); and seven named mutation controls, each of
-which must die.  main.py dispatches all five drivers.
+mutation controls.  The primary battery (four legs: the exhaustive
+depth census with the ambient column, the boundary-ray rows, the
+mandatory-visit family tie with the all-visits recount, the
+exhaustive (19,12) scope scan tied to the corpus clause-10 census,
+and the gap classification with the set equality, measured converse,
+minimal rung covers, and a hostile rectangle); three independent
+probes (own factorisation, own Pohlig-Hellman, own CRT merge; the
+eligibility identity over all 12,288 cells; the lowest-endpoint lemma
+with the (84,53) counter-witness); the clause-2a/2b converse drivers
+(the forced-endpoint identity with the exhaustive family accounting;
+the top-endpoint parity criterion with the capstone); and seven named
+mutation controls, each of which must die.  main.py dispatches all
+seven drivers.
 
 ***
 
@@ -124,16 +131,165 @@ are all eleven pure-run rays `q = 2^12 - 2^{12-t}` (`t = 2..12`):
 separately — at `h = A-1` the block is `0^6 1` but the carry is the even
 integer `D-1`, and at `h = A` the block is `96`, not `64`.
 
-**Measured converse (computation, not theorem).**  Over the six rungs
+**Measured converse — closed by clauses 2a and 2b.**  Over the six rungs
 `(65,41), (46,29), (27,17), (19,12), (13,8), (12,7)`, all `80` parameters with a
 gap `>= 7` do read somewhere, and the ambient zero-read set is **exactly** the
-1968-element gap-`<=6` set.  This is a set equality on the enumerated family,
-not a proved converse: a gap `>= 7` makes an endpoint tape-eligible, but
-whether the carry dips there is rung-dependent.  No single rung witnesses it
-(each catches only `64`–`66` of the `80`), no three rungs do, and exactly two
+1968-element gap-`<=6` set.  What stands here as measurement is a theorem:
+clause 2a proves that the `49` parameters whose long gap ends below the top
+bit read at **every** rung with `D > 2^11`, with no rung dependence, and
+clause 2b reduces the remaining `31` (long gap ending only at the top bit) to
+a single parity bit — genuinely conductor-dependent, and exactly described.
+The measured cover facts stand as the audit record: no single rung witnesses
+all `80` (each catches only `64`–`66`), no three rungs do, and exactly two
 **minimal 4-rung covers** exist — `{(65,41), (46,29), (27,17), (13,8)}` and
-`{(46,29), (27,17), (19,12), (13,8)}` — so the measured converse genuinely
-pools four conductors, and `(12,7)` sits in neither minimal cover.
+`{(46,29), (27,17), (19,12), (13,8)}` — with `(12,7)` in neither; clause 2a
+shows the pooling lives entirely in the `31`, and clause 2b's capstone shows
+it is an artifact of the six audit rungs, not of the converse.
+
+**2a. The converse, proved off the top bit.**  Keep the family of clause 2:
+`Q = {q : 2^w <= q < 2^(w+1)}` with designated states `m_A(q) = q 2^(A-w)`,
+at `w = 11`.  Put
+
+    X_0 = [D (q - 2^w)]_{2^w}   in  [0, 2^w),
+
+and for a set bit `b` of `q` write `u = q mod 2^b`.  Then for every odd
+`D > 2^w` and every `b <= w-1` that is set, tape-eligible (no set bit of `q`
+in `[b-v, b-1]`), above `q`'s lowest set bit (`u >= 1`), and above the
+readability clip (`s := A-w+b >= v`):
+
+    B_s = (D u - X_0) / 2^b,
+
+an **odd** integer in `(0, D/2^v)`.  Hence `s` **is a read** — at every such
+rung, with no rung dependence whatever.
+
+*Proof.*  Write `q = 2^w + g + u`, `g` collecting the set bits of `q` in
+`[b, w-1]`, so `v_2(g) = b`.  From `X_0 = D(q - 2^w) - 2^w t`,
+
+    D u - X_0  =  -D g + 2^w t,
+
+and `D` odd with `v_2(g) = b <= w-1 < w` gives `v_2(D u - X_0) = b`: the
+quotient is an odd integer.  It is positive (`u >= 1`, `D > 2^w > X_0`) and
+`< D` (`D u - X_0 < D 2^b`).  It is the right residue: `R = (q-2^w)2^(A-w)`
+gives `X = [DR]_{2^A} = 2^(A-w) X_0`, so the normalised base is
+`b_0 = [-2^(A-w) X_0]_D` and `B_s = [b_0 2^(-s)]_D = [-X_0 2^(-b)]_D`;
+multiplying the quotient by `2^b` returns `D u - X_0 == -X_0 (mod D)`, and it
+already lies in `(0,D)`.  For the dip: tape eligibility and `u >= 1` force
+`b > v` and put every set bit of `q` below `b` strictly below `b - v`, so
+`u < 2^(b-v)` and
+
+    2^v B_s = 2^v (D u - X_0) / 2^b  <  2^v D 2^(b-v) / 2^b  =  D.
+
+The tape block at `[s-v, s]` is `0^v 1` by hypothesis.  []
+
+**Tape eligibility does not merely permit the dip; it forces it.**  The
+read-free direction of clause 1 is the `u = 0` case of the same identity: at
+`q`'s lowest set bit, `v_2(X_0) = b` and `B_s = D - X_0/2^b > D - 2^(w-b)`,
+so a read there needs `D(2^v - 1) < 2^(v+w-b)` — at `w = 11`, `b >= 1`,
+`v = 6` that is `D < 1041`.  The two directions of the criterion are the
+`u = 0` and `u >= 1` cases of one formula.
+
+**What remains rung-dependent, exactly.**  Split the 80 gap-`>=7` parameters
+by where the long gap ends:
+
+| sub-family | count | status |
+|---|---:|---|
+| gap `>= 7` ending at a bit `b <= w-1` | 49 | **reads at every rung with `D > 2^w`** (above) |
+| gap `>= 7` ending only at the top bit `w` | 31 | conductor-dependent; settled exactly in clause 2b |
+
+For the 31, the endpoint is `s = A`, where `L = 1` and
+`B_A = floor(D(q - 2^w)/2^w)`.  Clause 2b shows its *size* condition is
+forced by the tape there too, and that the read reduces to the **parity** of
+that single integer — which is genuinely conductor-dependent.  **The two
+rungs that fall short are exactly the two below the hypothesis:** sub-top
+parameters reading, per audit rung
+`(65,41), (46,29), (27,17), (19,12), (13,8), (12,7)`, are
+`49, 49, 49, 49, 46, 48`; the two short of 49 are precisely the two rungs
+with `D <= 2^11` (`D = 1631` and `D = 1909`) — exactly where the hypothesis
+`D > 2^w` fails.  The hypothesis is load-bearing, not cosmetic: below it,
+97,256 of 401,016 forced endpoints fail the conclusion.
+
+**Machine caps for 2a (fenced, loud).**  Verification is exhaustive over
+`w in [5,11]`, `A in [w, w+6]`, and conductors comprising 60 odd values just
+above `2^w`, 20 near `3 * 2^w`, 10 near `10^6`, and the exact conductors of
+`(19,12)`, `(27,17)`, `(84,53)`: 46,872 forced endpoints, formula, oddness,
+dip and read status all confirmed against direct recurrence simulation, zero
+mismatches.  The `u = 0` branch is confirmed over 11,920,864 cells.  The
+necessity sweep covers all odd `D <= 2^11` at `A in [12,19]`, `w = 11`.
+
+**2b. The top endpoint, and the converse closed.**  Write `q = 2^w + g`,
+`0 <= g < 2^w`.  Then:
+
+1. the top endpoint `s = A` is tape-eligible **iff `g < 2^(w-v)`** (bit
+   `A-j` of `m` is bit `w-j` of `q`, so the block on `[A-v, A]` is `0^v 1`
+   iff bit `w` of `q` is set — true by construction — and bits
+   `w-v .. w-1` of `q` vanish);
+2. there `B_A = floor(D g / 2^w)`, and the dip's **size** condition is
+   automatic, `2^v B_A <= 2^v D g/2^w < 2^v D 2^(w-v)/2^w = D`;
+3. hence, with the clip `A >= v`,
+
+       m_A(q) reads at A   <=>   g < 2^(w-v)  and  floor(D g / 2^w) is ODD.
+
+**The only unforced condition at the top endpoint is a single parity bit.**
+At `w = 11`, `v = 6` the top-only parameters are therefore exactly
+`q = 2^11 + g` for `1 <= g <= 31` — precisely the 31 of clause 2a's split
+(`g = 0` is the corner `q = 2^11`, where `B_A = 0` is even).  So clause 2's
+converse is completely described, with no measurement left in it:
+
+| sub-family | count | criterion |
+|---|---:|---|
+| long gap ending below the top bit | 49 | reads at every rung with `D > 2^w` (clause 2a) |
+| long gap ending only at the top bit | 31 | reads iff `floor(D g / 2^w)` is odd |
+
+The parity criterion predicts the top-endpoint reads exactly at all six
+audit rungs — predicted/actual `16/16, 15/15, 17/17, 15/15, 18/18, 16/16`
+at `(65,41), (46,29), (27,17), (19,12), (13,8), (12,7)` — so clause 2's
+"no 3-rung cover, exactly two minimal 4-rung covers, `(12,7)` in neither"
+is a statement about the parity table of `floor(D g / 2^11)` over
+`g = 1..31`.
+
+**The pooling is an artifact of the audit rungs.**  *Proposition.*  For
+every odd `c` with `0 < c < 2^w/(2^(w-v) - 1)`, the conductor
+`D = 2^(w+1) - c` makes **every** top-only parameter read.  *Proof.*
+`floor(Dg/2^w) = 2g + floor(-cg/2^w) = 2g - ceil(cg/2^w) = 2g - 1` for
+`1 <= g <= 2^(w-v) - 1`, since `0 < cg < 2^w` there.  Always odd.  []
+At `w = 11, v = 6` that is the 33 conductors `D in {4031, 4033, ..., 4095}`,
+each alone covering all 31; a brute-force search finds 1,584 such odd `D`
+below `2 * 10^5`, smallest `4031`.  The only `|2^A - 3^K|` in
+`[4031, 4095]` for `A < 200`, `K < 130` are `4093 = 2^12 - 3`,
+`4087 = 2^12 - 9`, `4069 = 2^12 - 27` — coarse `K <= 3` rungs, not spine
+rungs.  Scanning all S-unit conductors `D = |2^A - 3^K|` with `K <= 1000`,
+`A <= 1600`, `D > 2^6`, the only conductors inside the one-conductor window
+`c (2^(w-v) - 1) < 2^w` (`c = 2^(w+1) - D`, `w = bitlen(D) - 1`) are the
+coarse family `D = 2^A - 3^K`, `K <= 3` (constant `c = 3^K <= 27`, every
+large `A`), and eleven sporadic cells all at `w <= 8` where the window is
+wide — `(1..6,5), (8,4), (9,4), (8,6), (9,6), (11,7)`.  **No
+certified-spine or near-critical rung lands in the window** (checked
+directly for all twenty-three, `w` from 12 to 1529), and none is close: at
+every one, `c` has the same bit length as `w`.  A hit at large `w` would be
+a three-term S-unit proximity event `|2^(w+1) - 2^A ± 3^K| <= 65`-class —
+recorded as an observation on the scanned rectangle, no effective bound
+consumed.
+
+**Machine caps for 2b (fenced, loud).**  Clause (1) over 22,514,688
+`(w,A,D,g)` cells (`w in [7,12]`, `A in [max(w,v), w+7]`, odd `D < 700`,
+every `g in [0,2^w)`); clauses (2)-(3) over the 351,792 tape-eligible cells
+of that sweep; the Proposition over `w in [7,13]`, every admissible odd
+`c`, every top-only `g` (8,055 cells).  Zero mismatches throughout.
+
+**Scope caution for 2a/2b (tape rigidity — filed with them, not below
+them).**  Clauses 2a and 2b work because the family is **tape-rigid**: with
+`R = (q - 2^w) 2^(A-w)` we get `X = 2^(A-w) X_0`, so the whole carry orbit
+is determined by `X_0 = [D(q - 2^w)]_{2^w}` — a function of the tape.  The
+archimedean side determines the 2-adic side, which is exactly why tape
+eligibility forces the dip.  **This is a property of the family, not of the
+read relation.**  For general height-`A` states the implication fails in
+bulk: exhaustively over `A in [8,16]`, every residue, of 67,506
+tape-eligible endpoints **40,676 do not dip** — per conductor, non-dipping
+counts `9,264 (D=127)`, `8,532 (255)`, `7,693 (511)`, `6,811 (1023)`,
+`5,075 (4095)`, `3,301 (40961)` — against `49/49` on the family's sub-top
+non-lowest eligible endpoints.  So 2a/2b close clause 2's open converse and
+**nothing wider**: they do not collapse the two-completion pinch, and they
+license no supply law for general states or for actual orbits.
 
 **3. Depth filters sheets, not reads.**  Exhaustively over `Q` at four
 descending rung families:
@@ -161,8 +317,13 @@ and the depth.  What clause 1 supplies in its place is a **rung-level**
 criterion — the read law's window parameter `v` meets near-criticality of the
 rung at the explicit inequality `(2^{v+1} - 1)|2^A - 3^K| >= 2^A`, whose only
 spine failure is `(84,53)`.  Whether the reads that clause 1 cannot exclude at
-near-critical rungs are the ones a supply law needs is the open question this
-lead poses.
+near-critical rungs are the ones a supply law needs is settled negatively at
+the finite-local scope by
+[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index|near_critical_read_supply]]:
+the `q = 3072` boundary ray recorded in clause 2 never uses clause 1's
+hypothesis, so it extends into exactly the near-critical regime, and the
+local supply lower bound is zero there too, under both visit quantifiers;
+the surviving question is that lead's orbit-global gate obligation.
 
 **Lens.**  Completion pair: the archimedean side is the tape (bit positions and
 the 7-bit block), the 2-adic side the carry `B_h`; clause 1's inequality is

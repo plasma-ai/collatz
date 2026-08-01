@@ -21,14 +21,23 @@ Runs, in order, with real exit codes:
                         equality and the attrition split;
   own_scope_probe.py    independent confirmation of the lowest-endpoint
                         lemma, the spine table, and the (84,53) witness;
+  cv_converse_theorem.py
+                        clause 2a: the forced-endpoint identity
+                        B_s = (Du - X_0)/2^b, the 49/31 split, the
+                        exhaustive family accounting, the u = 0 branch
+                        recovering clause 1's direction;
+  cv_top_endpoint.py    clause 2b: the top-endpoint parity criterion,
+                        the six-rung predicted/actual table, and the
+                        one-conductor capstone;
   mutation_controls.py  seven named mutations on the primary battery,
                         each of which must die (--skip-baseline: the
                         fresh full run above IS the baseline).
 
 The primary battery and the three own_* probes are independent
-implementations: every advertised number is computed by both sides.
-Exits 0 iff all five exit 0.  Stdlib only; exact integers throughout; no
-floating-point value decides any verdict.
+implementations: every advertised number is computed by both sides; the
+two cv_* drivers carry clauses 2a/2b (the proved converse) with their
+own exhaustive sweeps.  Exits 0 iff all seven exit 0.  Stdlib only;
+exact integers throughout; no floating-point value decides any verdict.
 """
 
 import argparse
@@ -44,6 +53,8 @@ LEGS = [
     ("own_read_free_classification.py", [],
      "OWN READ-FREE CLASSIFICATION: PASS"),
     ("own_scope_probe.py", [], "OWN SCOPE PROBE: PASS"),
+    ("cv_converse_theorem.py", ["c", "account", "u0"], "VERDICT: PASS"),
+    ("cv_top_endpoint.py", ["cp", "family", "capstone"], "VERDICT: PASS"),
     ("mutation_controls.py", ["--skip-baseline"],
      "DEPTH MUTATION CONTROLS: PASS"),
 ]
@@ -57,7 +68,8 @@ def main():
     failed = []
     for name, extra, marker in LEGS:
         cmd = [sys.executable, os.path.join(HERE, name)] + extra
-        if args.output_dir and name != "mutation_controls.py":
+        if (args.output_dir and name != "mutation_controls.py"
+                and not name.startswith("cv_")):
             os.makedirs(args.output_dir, exist_ok=True)
             cmd += ["--out", os.path.join(
                 args.output_dir, name.rsplit(".", 1)[0] + ".json")]

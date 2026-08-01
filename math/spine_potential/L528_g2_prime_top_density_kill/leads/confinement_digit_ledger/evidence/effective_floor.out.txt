@@ -1,0 +1,7 @@
+138.2
+(F1) effective floor n+1 >= (2^{3r}-4) e^-2 2^{-rho_j} held at 6758 zero windows across 6248 confined orbits
+(F2) tightest instance: slack (n+1)/floor = 7.4000 at n=507, window (j=0, r=3)
+(F3) all-zero code, window (0,5): any positive realizer needs n+1 >= 4.428e+03  -> no positive realizer (nu = -5)
+(F3) all-zero code, window (0,10): any positive realizer needs n+1 >= 1.451e+08  -> no positive realizer (nu = -5)
+(F3) all-zero code, window (0,20): any positive realizer needs n+1 >= 1.558e+17  -> no positive realizer (nu = -5)
+EFFECTIVE FLOOR CHECK PASS

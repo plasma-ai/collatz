@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T13:55:25Z
-updated: 2026-07-31T13:55:25Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence
@@ -23,6 +23,13 @@ recorded verdicts reproduce -- two base-rung obstructions and none
 deeper under the label reading, 19/16/114 obstructions at the three
 rungs the canonical-offset census decides, and the measured budget
 reaches with the four Zone-II witness lifts.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/verify/_index|verify/]]: The commissioning chain's grading record for the compositions
+docket's inventory half (C5-C8: all refutation-failed, accepted at
+standing; the C8 (e) record classified as a split — lemma proper
+passes, composed pincer/hatch consequences dependency-tier).  The
+docket report of record is adopted whole on
+bare_spine_composition's verify surface.
 
 ***
 
