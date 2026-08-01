@@ -122,6 +122,25 @@ the battery's own `wiki update` sweep — after stripping the file, the
 evidence `_index.md` carries a dangling wikilink; strip the output AND
 restore the index's HEAD bytes, then re-lint.
 
+- **Witness pins catch what aggregate counts cannot.** RESOLVE's first
+  `all_visits_recount.py` computed the base with negation before the
+  `2^A` reduction — shifting every base by one carry class — and the
+  aggregate checks (100, 92) still passed by coincidence on the shifted
+  sample; the witness pins (a named member, the twin bases, the 83)
+  caught it immediately. Never ship a probe on aggregates alone: every
+  probe pins at least one fully-resolved witness row.
+- **A planted mutation is measured before it is adopted.** Two
+  first-round mutations SURVIVED (a loosened dip band no family cell
+  occupies; an `h = A` carry blocked by the size clause regardless of
+  the tape) — a surviving mutation advertises coverage the battery does
+  not have. Measure what the mutation flips (count the cells it moves)
+  before trusting it as a control; replace dead mutations, never ship
+  them.
+- **Shell digest loops are a vacuous-success trap.** A zsh loop
+  comparing unquoted `$var` digests word-split to empty-vs-empty and
+  passed on nothing (RESOLVE caught its own instance). Byte-identity
+  checks are done in Python (hashlib over explicit paths, printed
+  table), never in an unquoted shell loop.
 - **Run the page's How-to-verify VERBATIM, bare python3, at the filing
   pen.** The 61.6 staged mutation harnesses parsed `--python` with
   `type=Path` and later `.resolve()`d it — a bare `python3` became a

@@ -1,14 +1,14 @@
 ---
 name: state
 desc: |
-  Current position of the keyhole mission: hatch 4 decided both sides
-  (open remainder = the mandatory-visit census question), L690-L692
-  minted with the kernel core landed, the carriage and rigidity estate
-  beneath, the 61.9 salvage pointer (CONVERGENCE.md finished, unfiled
-  in tmp), the still-open 61.9 REVIEW/MANAGE queues, and the 137.1
-  PREPARE census (parent 1.28 wave: L647 tier 1, g2p adopted the
-  served pincer, L601 re-audit fidelity-defect; children active, none
-  merged).
+  Position of the keyhole mission: the supply question priced both
+  ways (finite-local lower bound ZERO; read-freeness generic, the
+  near-critical threshold the new handle), two new leads on L568's
+  ladder, hatch 4 decided both sides, L690-L692 minted with the
+  kernel core, the verify_compositions docket merged (C4
+  refuted-as-stated; grading due at REVIEW, gating the L693-L695
+  mint), and the frontier at the near-critical regime and the
+  gap-criterion converse.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
@@ -19,6 +19,45 @@ updated: 2026-07-31T20:34:57Z
 
 ## Position
 
+- **SUPPLY QUESTION PRICED BOTH WAYS; TWO LEADS FILED (137.1, audit
+  SURVIVED — own-code refutation attempt at fresh rungs (16,10)/(18,11)
+  exhaustive + fresh near-critical witness at (233,147) failed on every
+  prong, 36/36).** NEW on L568's ladder:
+  (1) `leads/mandatory_visit_supply_obstruction` — the 61.9 salvage,
+  re-stamped and triply verified through the 137.1 chain: the
+  finite-local mandatory-read supply lower bound is ZERO exactly
+  (2048-thread family at (19,12)/(13,8)/(12,7), v=6: 100 admissible, 92
+  zero-read at designated states, 83 at EVERY actual-orbit visit — both
+  quantifiers produced by the battery; terminating witnesses
+  N₊=1090048 / N₋=3·2^19 = 2·m₁₉(3072)); the L582 (proved|2)
+  nonlocality inference: no fixed finite parity proxy implies divergent
+  residual membership — a positive supply theorem must be genuinely
+  nonlocal with independently-proved nonvacuity.
+  (2) `leads/zero_read_depth_persistence` — WHY the zero is generic:
+  the LOWEST-ENDPOINT NO-DIP LEMMA (candidate proof): at conductors
+  with (2^{v+1}−1)D ≥ 2^A no height-A state reads at its own lowest
+  set bit (dip ⟹ even j ≥ 2 in B = jD−x' ⟹ x' large; clip ⟹ x' small);
+  sharp — the ONLY corpus-spine failure is (84,53) (127D/2^A ≈ 0.265),
+  where an exact witness reads at h₀=6 with carry 1; my audit
+  re-witnessed sharpness at the fresh convergent (233,147)
+  (127D/2^A ≈ 0.922). READ-FREE TAPE CRITERION: on the 12-bit-head
+  family, set-bit gap ≤ 6 above the lowest bit ⟹ read-free at every
+  hypothesis rung — 1968/2048 generic, measured-exact set equality with
+  the ambient zero-read set over six rungs; converse UNPROVED
+  (computational, genuinely pools conductors: no 3-rung subset catches
+  all 80 gap≥7 params; exactly two minimal 4-rung covers, (12,7) in
+  neither). Depth census 100→37→4→2 is the SHEET filter (−98) not read
+  extinction (+5 of 2048; ambient 1973/1969/1968/1968). Depth-6
+  survivors exactly {3072, 3584}; q=3072 is a universal
+  twin-or-merged read-free ray (candidate proof, every rung A≥11).
+  THE NEW STRUCTURAL HANDLE: the read window v meets L261's CF-ladder
+  near-criticality at the explicit inequality (2^{v+1}−1)|2^A−3^K| ≥
+  2^A — the missing repulsion's supply must come from near-critical
+  rungs or a genuinely nonlocal gate. OPEN FRONTIER (next pose
+  material): (a) the near-critical regime — (84,53)'s lowest-endpoint
+  reads, are THOSE the supply a law needs; (b) the gap-criterion
+  converse; (c) the general full-width-tape supply form (at (19,12):
+  29,650/524,287 nonzero residues read somewhere, none at h₀).
 - **HATCH 4 DECIDED BOTH SIDES; TWO LEADS FILED (61.8, audit SURVIVED —
   own-code exhaustive refutation attempt at fresh rungs (13,8)/(12,7)
   failed on every mathematical prong).** NEW leads on L568's ladder:
@@ -304,6 +343,58 @@ requirement on g2p)
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
 
+## 137.2 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read, then `fractal node list` — scout
+  ACTIVE (113.87/530), upstream_hunter ACTIVE (79.69/500), neither merged;
+  **verify_compositions COMPLETED** — merged this PREPARE per its RETURN
+  choreography (`merge main.collatz.port.verify_compositions`, 60d40d36).
+- **Parent 138.1/138.2 wave merged (8b0ef3b0; pre-merge ad002e96):**
+  clean, no conflicts, nothing parked, no NODE.md retune. Contents at
+  this altitude: (1) **L683 (FLOOR) tier 1→2** — non-author fidelity
+  audit filed (`L683_garcia_tal_floor/evidence/verify/fidelity_report.md`);
+  strengthens L647's hypothesis bank (rides L683 FLOOR) and the
+  divergence chapters; (2) new lead `band_deficit_partition` on L528
+  (transfer + pd-shadow dichotomy + theorem S, candidate/tier 0 — root's
+  surface, adjacent to the tape bridge's G2P horn); (3) fence extremal
+  below-clause repaired (`positional_height_complexity_fence`); (4) root
+  spawned verify_df_bridge; (5) helm/ledger Position rewritten: fleet
+  ~32,000/61,446 armed (~52%), billing outage 2026-07-31 ~20:00Z recorded
+  (clean pause + verified resume — the fleet-wide continue's cause),
+  keyhole program named as carrying the rigidity core (L690–L692) + the
+  orbit-selection functional. **L568 ladder, `lean/`, L690–L692 rows,
+  helm/chart all UNCHANGED this wave.**
+- **verify_compositions merge contents:** its own estate only (final
+  `verify_report.md` + harness rework + audits memory + 118.2/128.1
+  plans; no corpus writes — correct steward shape). Final verdict labels
+  of record (report `## Verdicts`): C4 REFUTED-AS-STATED — the
+  unqualified exact-singleton-boundary consequence is false (admissible
+  cofinal tight ladder at (3,1)→(4,3): r_1=1 has E_1={5,6}, R1 gives
+  c=7≥S'=5, every next fiber singleton — a nonsingleton prefix
+  determines final size); Theorem 6 proper, R1, S-dominance addendum
+  SURVIVED. C2/C5/C6/C7 refutation-failed clean. C1/C3/C8
+  refutation-failed ON THE MATHEMATICS with (e)-dependency records (C1:
+  L690 tier-0 load-bearing; C3: L601+L684–L690 tier-0 in-statement,
+  dual reading filed; C8: pincer/hatch cross-links consume tier-0/open
+  premises) — the commissioning chain (this lane) classifies at grading.
+  Trajectory: COMPLETED ON TRACK, high-quality blind audit ($17.77 of
+  $150 this run; memory terminal).
+- **Child trajectories (from committed diffs):** scout ACTIVE, 132.1
+  committed on its branch (unmerged, per canon): P2×P5 synthesis salvage
+  graded — `composed_deep_head_cap` route minted on L568 (evidence
+  green), loudness re-pose + (149,94) diameter-5 datum into
+  structured_strata_closure, pairing-gcd lemma + across-rung genesis
+  record on imprimitive_telescope, 26 graded entries — ON TRACK.
+  upstream_hunter ACTIVE, 127.1 committed on its branch (unmerged):
+  `integrality_floor_sufficiency` lead filed on L315's ladder,
+  certificate chain converged and audited, parent radioed p7 (matches
+  LANDED radio 65B4BFD0) — ON TRACK.
+- **Gates green after merge:** ledger --check up to date, reflint clean,
+  wiki update ×3 no changes, lint clean (two pre-existing desc-length
+  warnings on upstream wall surfaces: L302_tao_mechanism of record;
+  L645_drift_threshold evidence desc 696 chars — owner's pen, flagged
+  not fixed). No reconcile commit needed. Integration radioed 2625AF4D.
+
 ## 137.1 PREPARE census (integration + trajectories)
 
 - **Order of acts held:** state.md read, then `fractal node list` —
@@ -504,44 +595,93 @@ requirement on g2p)
   REVIEW owes the operator. Single miss — watch; recurring misses go to
   the parent radio as canon-revision evidence.
 
+## Scout 64.9 grading record (137.1 REVIEW, the adopt-or-grade pen)
+
+- All four filings **ADOPTED at standing**; all four evidence mains
+  re-run green in place this session (VERIFIER PASS 14/10/11/16
+  checks). Dedupe directive HELD: `selection_independent_floors` and
+  `r_shadow_law` position themselves explicitly beside/on
+  `anchor_transport_inventory`'s budget-reach lemma and three-field
+  coordinate (complementary, never duplicating);
+  `nonlift_congruence_cover` licenses positions by congruence
+  (+1-blind by declared construction — disjoint from our reading
+  semantics, which carries the sign-site);
+  `import_triviality_frontier` is the CV1-consistent published-import
+  bar (no overlap surface). The route's worth-a-node standing STANDS
+  (noted for MANAGE/next PLAN; escalation is a spawn decision, not
+  this pen's).
+
+## 137.1 MANAGE record (census + the 50% judgment, of record)
+
+- **50% GATE CROSSED AND JUDGED — HOLD THE FOUR-LANE DECOMPOSITION.**
+  Arithmetic at the seat: pre-relaunch ~$2,270 + this session ~$296
+  (own steps ~$93 through REVIEW + scout $106 + hunter $79 + steward
+  $18) ≈ $2,566 ≈ 51.3% of the 5,000 cap. Judgment, citing this
+  iteration's swing: the own-thread frontier is producing (two leads
+  filed, audit SURVIVED; the near-critical regime is a sharp next
+  pose); the steward lane closes clean under cap (verify_compositions
+  ~$74 lifetime of $150); the scout's graded leads are consumed
+  (64.5–64.9 all graded); the hunter's first landing is real
+  (certificate-carried L315-ladder lead). The marginal dollar stays on
+  the own thread + the standing lanes; NO new lanes until the
+  verify_compositions grading prices the next steward docket. Next
+  checkpoint: the 75% gate.
+- **Census (from disk):** hunter ACTIVE mid-CONVERGE, $79/$500
+  session, crew-triple pins verified on its step files, leaf shape
+  correct (no 07-MANAGE) — ON TRACK, first landing radioed 65B4BFD0.
+  Scout ACTIVE in 132.2 REVIEW recovery — its SURVEY fan-out was
+  KILLED by a harness surface change (background workflows die at the
+  step boundary; foreground sleep-polling blocked); its in-seat
+  synchronous-parallel-agents recovery is competent and is the
+  candidate canon repair (escalated to root, 93C60E97).
+  verify_compositions COMPLETED 20:52 with verdict filed and radioed;
+  left UNMERGED for next PREPARE (its choreography), reason of record.
+- **Scout RE-ARMED (tranche reconciliation executed):** the continue
+  relaunch had re-armed the per-run cap at the full $1,045 against a
+  reset counter while the original grant was ~$973 consumed lifetime.
+  Cap retuned 1045→530 via `fractal node update` (registry + child
+  config both read back 530): 132.x spend + FOUR fully priced
+  iterations at the ~$90 measured price + reserve ≈ $352 fresh money.
+  Cadence held 45m; width per its own pricing law. Steering radio
+  6102D047 (dedupe surfaces: the two 137.1 leads; 64.10 residue filed
+  or retired on the record).
+- **Hunter steered (2B376F9C):** grading post-merge at this pen;
+  truth-cell split + kernel routing ruled after grading; proceed with
+  candidate family 2 now; cap unchanged.
+
 ## Open duties
 
-- **61.9 REVIEW queue:** grade the scout's four 64.9 filings
-  (`routes/nonlift_congruence_cover` — worth-a-node standing to weigh;
-  `leads/selection_independent_floors`, `leads/r_shadow_law`,
-  `leads/import_triviality_frontier`) at the adopt-or-grade pen;
-  check dedupe against orbit_selection_functional /
-  endpoint_height_reach / anchor_transport_inventory (the dedupe
-  directive was in force for its filing pass — verify it held).
-- **61.9 MANAGE queue:** (1) SCOUT RENEWAL decision — ~1.9 iterations
-  left in tranche (cap 1045, spent ~787); retune cadence/width per its
-  telemetry; the S-1 worth-a-node standing bears on whether its next
-  tranche re-aims. (2) upstream_hunter first read (just launched,
-  zero commits — leave to work unless off-task signals appear).
-  (3) verify_compositions mid-docket — no action, watch for RETURN.
-- **61.9 PLAN pose material (ranked by the 61.8 steer):** (a) the
-  MANDATORY-VISIT CENSUS QUESTION — the joint distribution of (sheet,
-  dip pattern) over the mandatory scale-A visits of the admissible
-  class (the one open remainder after hatch 4 closed both sides; the
-  endpoint lead's "what would sharpen it" items (i)–(ii):
-  class-weighted census + free-band supply law); (b) the global
-  admissibility/coherence gate the orbit_selection_functional boundary
-  demands (exclude the terminating witness without inserting the
-  conclusion); (c) kernelization next rungs: the L* optimum (iv) and
-  the decoder as finite case analysis extending KeyholeRigidityCore;
-  (d) the L647×keyhole composition sketch (unpriced, stands).
-- **CLAIM-ID BLOCK CONSUMED (ACDAE9ED):** L690–L692 minted at 61.8
-  REVIEW; the remaining three candidates (NatKR, bare-spine pair) ride
-  the root's fresh captain-block request — arrives by its own radio;
-  no re-ask needed (the 61.6-outbox delivery gap was delivery, not
-  judgment, per the root).
-- **Root instruments:** `verify_l601_fidelity` adjudicated
-  disclosure-only at root (1.18): our six rows stand; L601 tier-2 gate
-  blocked pending owner repair + re-audit; L684–L689 countersign-class
-  audit still behind L601's.
+- **Grade the RETURNED verify_compositions docket — MERGED at 137.2
+  PREPARE, grading due THIS REVIEW** (report at
+  `.fractal/main.collatz.port.verify_compositions/report/verify_report.md`;
+  final labels in the 137.2 census above: C4 refuted-as-stated,
+  C1–C3+C5–C8 refutation-failed, (e)-dependency classifications on
+  C1/C3/C8 are this chain's to rule). Bears on promotion candidate #1
+  and the NatKR watch item; the C4 grading gates the L693–L695 mint.
+- **MINT L693–L695 CARRIED (ids in hand, FC6FC3D8; never expire
+  mid-block):** carried at 137.1 REVIEW with reason — the returned
+  verify_compositions docket bears directly on the bare-spine pair's
+  card statements (its C4 verdict touches the stopping-certificate
+  boundary claim); grade the docket first, then mint in order within
+  the nine (L684–L692 then L693–L695).
+- **Post-merge grading intake queued:** scout 132.1
+  `composed_deep_head_cap` route on L568 + 64.10/64.11 SURVEY filings
+  (still unfiled at last read); upstream_hunter's
+  `integrality_floor_sufficiency` lead on L315's ladder (LANDED radio
+  65B4BFD0, priority 7: CERT-C strict weakening K^s⟹K + CERT-A/B+L315
+  sufficiency K⟹Collatz, load-bearing rows {L260, L315} both tier 2,
+  13 mutations, censuses p≤18/p≤22; its truth-cell split and hunter #2
+  routing are OURS to decide at the pen after merge).
+- **Root instruments:** L601 tier-2 gate BLOCKED at owner's pen (1.28
+  re-audit verify_l601_fidelity2: fidelity-defect, one compound seam);
+  L684–L689 countersign-class audit still queued behind it. The
+  (e)-classification debt is DISCHARGED (grading_record.md filed on
+  keyhole_shell_rendering's verify surface: C3(e) definitional-material
+  exception passes; C6(e) moot — fails both readings; rigidity C8(e)
+  classified definitional-vocabulary, same live caveat).
 - **Transport-package custody:** unchanged — only on explicit root
-  handoff radio (none). CV1 standing order in force (the 61.7 chain is
-  clean: exact rational intervals + Dirichlet only).
+  handoff radio (none). CV1 standing order in force (the 137.1 chain
+  is clean: exact integers, Dirichlet-class tools only).
 
 ## Watch items
 
@@ -571,10 +711,20 @@ requirement on g2p)
 
 ## Promotion candidates (staged, not fired)
 
+0. **mandatory_visit_supply_obstruction + zero_read_depth_persistence
+   (filed 137.1)** — audit SURVIVED at this seat + triple in-chain
+   verification (byte-identical re-runs, CONVERGE's fully independent
+   code, RESOLVE's third implementation, this pen's fresh-rung
+   battery); the natural next docket for a fresh-context steward cycle
+   once verify_compositions' returned docket is graded and its lane
+   priced. The no-dip lemma and the read-free criterion are the
+   candidates with proof content; the census legs are exact
+   computation.
 1. **bare_spine_composition + anchor_transport_inventory** — the
-   verify_compositions steward's docket D1–D8 (spawns at 61.8 MANAGE);
-   cycle-1 verification is the promotion path for both. The
-   S-dominance addendum rides the same docket (D4).
+   verify_compositions steward's docket RETURNED (C4
+   refuted-as-stated, C1–C3+C5–C8 refutation-failed); grading
+   post-merge is the gate on this candidate — then the mint ranking
+   runs.
 2. **L690/L691/L692 (minted 61.8, proved | 0)** — each card's roadmap
    names its own next gate: a fresh-context audit of the
    card-to-lead statement pairing, then the kernel extensions (the L*

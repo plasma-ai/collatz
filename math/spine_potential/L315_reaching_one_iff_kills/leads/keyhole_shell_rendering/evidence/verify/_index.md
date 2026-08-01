@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T18:05:00Z
-updated: 2026-07-31T18:13:22Z
+updated: 2026-07-31T22:39:37Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify
@@ -31,6 +31,12 @@ adopted verification report: per-component restatements, checklist
 verdicts, weakest steps, strongest attacks, and dependency checks.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/finite_reading_impossibility.py|finite_reading_impossibility.py]]: ...
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/grading_record|grading_record]]: The commissioning chain's grading record for the fresh-context
+adversarial pass over this lead's components C1–C9 (docket rows
+D1–D9): the accepted verdicts of record, and the commissioning-chain
+classification of the dual L601 dependency readings the report files
+at C3(e) and C6(e).
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/evidence/verify/main.py|main.py]]: ...
 
