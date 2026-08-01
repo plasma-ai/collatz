@@ -444,6 +444,17 @@ kernel-checked alongside it as
 - [ ] Fresh-context re-verification of the repaired card, pooled with
   the two convention leads (pdfree_vacuity_stratum,
   convention_inertness — both author-recorded).
+- [ ] OPEN ITEM (the tier-2 gate's remaining blocker; exact
+  commission shape): a fresh non-author whole-statement fidelity
+  re-audit of this card and its kernel pins, commissioned AFTER the
+  kernel's consolidated Lean merge welds `VacuityFamily.lean` with
+  this estate's `PdFreeStratum.lean`/`VacuityHarmless.lean` at
+  `Statement.lean` (the weld is not yet due — no kernel wave carries
+  it). Shape: one isolated fresh-context fidelity walk (steward or
+  operator workflow) at the post-weld pin — statement fidelity of
+  `Collatz.L601.claim` + the disclosure surfaces against the card,
+  axiom audit re-run, no author contact; ~$150. The root concurs
+  with waiting for the merge (its routing of record).
 - [ ] Convert the Φ-dictionary inline-code citation to a labeled
   wikilink when the dictionary page lands in-tree.
 

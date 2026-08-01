@@ -248,7 +248,18 @@ adversarial verification is owed.
 - [x] Statement, self-contained proof on the card, and runnable
   two-leg evidence with three firing mutation controls.
 - [ ] Independent fresh-context adversarial verification (the pooled
-  docket).
+  docket). The first independent cycle discharged refuted-as-stated
+  on the EVIDENCE surface alone: three computed results are ungated
+  (`orbit_pairs`, `two_hop_pairs`, and the schedule activity
+  predicate each accept deliberate corruption while printing PASS);
+  the seed-lift law, lift dichotomy, adjacent-gap lemma, and
+  general-`K₀(v)` form all survived the independent mathematical
+  attack (steward report, docket #11).
+- [ ] OPEN ITEM (repair debt, exact shape): gate the three computed
+  results with exact-vector assertions + named firing doubling/flip
+  controls (the `pd_horizon_check.py` `expected_counts` pattern);
+  re-run baseline green and demonstrate each control red. Price: one
+  bounded evidence pass (~$20).
 
 **Next:**
 

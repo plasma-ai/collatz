@@ -1788,3 +1788,140 @@ cd "$(git rev-parse --show-toplevel)" &&
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 134.3
+
+- **Model:** claude-fable-5 (Claude Fable 5), attached REVIEW seat.
+- **Timestamp:** 2026-08-01T05:47:10Z (`date -u`).
+- **Iteration:** 134.3 (the wind-down drain iteration — adjudication of
+  the five mint_recycle refutation flags, docket #10/#11 repair staging,
+  estate closeout).
+- **Record stamps:** all three records current (`134.3`); CONVERGENCE.md
+  stamp claude-opus-5 and RESOLUTION.md stamp claude-fable-5 both match
+  the deployed step pins (read live this session from
+  `steps/04-CONVERGE.md` / `05-RESOLVE.md`). CONVERGE recorded a dead
+  first attempt (exit 143) archived unadopted; the live record is the
+  complete second run. No record failures.
+- **Central claim audited:** RESOLVE's own §2.3 cluster — the
+  least-passed load-bearing object (RESOLVE-authored, zero non-author
+  passes;
+  the door/route census repair text promote/06 leans on it directly):
+  the RECOVERED binding semantics of the rank-1 door's score-telescope
+  census (binding ⟺ `2h > 3(L'−1)`, the unique candidate reading
+  reproducing the filed 39,299 on the filtered stream), the full-stream
+  recount (72,630 boundary pairs; binding 57,506; equality cases 1,575),
+  the telescope law verified at every gap anchor on BOTH streams
+  (54,423/54,423 filtered and 72,630/72,630 full — the law extends to
+  depth-zero-successor pairs, whose gaps host no anchors), the
+  Z-identity `Z = v2(3^L·H − 1) = v2(y_{t+L})` at all 72,630 full-stream
+  pairs, and the exact decomposition (shared 37,120 with 21,996 binding;
+  35,510 depth-0-touching pairs all binding; 17,303 split-away filtered
+  pairs all binding: 57,506 = 21,996 + 35,510, 39,299 = 21,996 + 17,303).
+- **Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+  Reason: (1) fresh re-run from a digest-verified copy (sha256
+  b5484559…71db4 matches RESOLUTION §2.3's recorded script digest) in my
+  own scratch (`tmp/review_134_3/`): exit 0, output **byte-identical**
+  to RESOLVE's stored `rs_score_telescope.out`, every count above read
+  from MY printed output. (2) The script's gates verified red-capable by
+  source read: hard assertions on both stream totals and on the
+  Z-identity at every pair, exit 1 on miss; telescope counts honestly
+  labeled measurements; the `is_pd` horizon bound's certificate
+  arithmetic walked by me (`y+1 ≤ (3/2)^k(x+1)` gives term decay
+  `3log₂3 − 5 < −0.244`, so `3000·bitlen − 244k` majorizes `1000·term`;
+  decision final when it clears `1000·best`). (3) The decomposition
+  arithmetic closes exactly (both partitions of both streams; the 1,575
+  equality cases coincide on both streams, consistent with equality
+  being impossible at a depth-0 successor where the RHS is −3). (4) The
+  uniqueness of the recovered reading confirmed from the battery output:
+  m1 = 3,189, m2 = 1,155, reading-B anchored = 54,423 — only m3 prints
+  39,299. (5) The derivation notes walked independently: the Z-identity
+  is definition-unwinding (`L` odd steps from an exact-depth-`L` anchor
+  give `y_{t+L} = 3^L·H − 1`; `v2` of the first gap value counts its
+  leading even steps), and the seed-7 nested counterexample re-done by
+  hand (orbit 7,11,17,26: H = 2, H' = 3, filed RHS 6; identity (N)
+  `2^{s+L'}H' = 3^s·2^L·H`: 24 = 24 ✓).
+- **Upstream chain state:** ATTACK confirmed all five posed flags plus
+  the late PDHORIZON decimal flag at pin `aca633b3` (HEAD byte-identical
+  on all relevant files), derived the corrected nested identity with a
+  1,461,498-pair sweep + firing omitted-factor control, proved the
+  depth-zero scope EXTENDS rather than narrows (seed-3 points 8 and 4 pd
+  at depth 0 by direct infinite-tail D3 computation), refuted the
+  displayed constant `12.2394…` by exact integer-power certificates
+  (`12.2392 < 3/log₂(32/27) < 12.2393`; the page's `< 12.24` survives),
+  staged all seven tracked-target repairs as a clean patch with firing
+  mutation controls, and reached A4 (the L603 2-adic replacement walked;
+  adoption staged with fidelity locations). CONVERGE (second run; first
+  died unadopted) HELD all seven claims at their stated rungs from its
+  own copies and its own independent checker, CONFIRMED the two
+  post-ATTACK THETA2 flags by fresh reproduction, found the door-census
+  conflation (§10: 54,423 counts pd-anchor pairs, the pd-TIME stream is
+  72,630 — a stale scope label that propagated past the staged patch)
+  and verified the census predicate on both scopes, and upgraded the
+  CARRYSTRIP bracket to true-and-tight (`2^79 < 3^50` true, `2^80 < 3^50`
+  false). RESOLVE spot-checked CONVERGE (byte-identical baseline re-run
+  from a digest-verified copy), walked claims 1/4/7 at full depth (the
+  L603 replacement's boundary-coordinate derivation completed and
+  re-derived step by step), settled the two owed door figures (the
+  cluster audited above), settled all seven FINAL repair texts, and
+  statically confirmed two of the five late THETA2 flags (one recorded
+  unverified — another estate's run). Zero unresolved disagreements
+  between any two seats; breakthrough flags NONE at all three seats,
+  concurred here — the nearest new thing is the steward's 2-adic
+  currency change on L603, a lemma rescue, not a door move.
+- **Fence check:** no refuted clause consumed anywhere in the chain; no
+  mint (L704–L713 untouched); no tracked write by any detached seat
+  (`git status` at this seat's open: only the untracked 134.3 plan
+  file); the steward's sealed fence held (no radio to it).
+
+### Operational addendum (134.3 — REVIEW death + MANAGE completion; honesty note)
+
+- **Operational record:** the REVIEW session ended after the verdict,
+  the filings (docket #11 package, L603 card, door recount + committed
+  harness, the four executor packages 6/6+6/6+7/7+A–D with
+  demonstrated controls, both OPEN ITEMs, L602 debt, estate map,
+  memory fold, post-mortem) and the ledger/reflint/wiki gates — but
+  with its background battery run killed at teardown and the
+  fingerprint unwritten (the 3.6/3.7/134.2 precedent). MANAGE
+  completed the mechanics: swept the two L601 `main.out` battery
+  byproducts (+ their auto-added link rows — the PREPARE-134.3
+  repair repeated), re-ran the full battery to completion (exit 0,
+  zero FAILs, log `tmp/review_134_3/battery_134_3_manage.log`), and
+  re-ran wiki update/lint on math to clean (0 issues).
+- **MANAGE-seat claim-bearing writes (recorded per the 3.7
+  precedent; the full filed surface gets its fresh REVIEW next leg):**
+  the docket-#11 grading's three OPEN ITEM filings — L604 card, L605
+  card, lift_bit_law_of_record (each an evidence-regating debt with
+  exact shape + price, per the ACCEPTED ×5 grading on
+  verify_docket_11.md) — plus the memory-side grading record,
+  state.md/frontier reconciliation, and this addendum. No other
+  claim-bearing surface moved at MANAGE.
+- **The audited-state token is computed at COMMIT** (after all
+  writes), per the standing precedent; COMMIT re-runs the recorded
+  command byte-for-byte and appends it here.
+
+### Fingerprint addendum (134.3 — computed at COMMIT, after ALL writes)
+
+- **Audited-state token:** `bc1f91ab32106471a602b06ecc305fc0285779c1`
+  (covers the full 134.3 claim-bearing surface: the REVIEW filings,
+  the four executor packages, the MANAGE-seat grading OPEN ITEMs on
+  L604/L605/lift_bit, and the byproduct sweep — the state the 134.3
+  commit lands).
+- **Command as run** (from the worktree root, `NODE_DIR` set to this
+  node):
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1 && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1/.fractal/main.collatz.g1/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Gates at token time: the full battery re-run green at MANAGE (exit
+  0, zero FAILs, `tmp/review_134_3/battery_134_3_manage.log`);
+  `tools ledger` + `--check` green (regenerated after the card desc
+  edits); `tools reflint` clean; `wiki update`/`lint` green on math
+  (0 issues, advisory notes only) and memory (0 issues); `lint.sh`
+  exit 0. This iteration does not finish (three children mid-drain;
+  the wind-down's DRAINED protocol governs) — no finish gate reads
+  this entry this iteration; the next leg's REVIEW covers any
+  post-token settlement per the stale-review rule.

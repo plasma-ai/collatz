@@ -24,22 +24,50 @@ The new law subtracts the whole elapsed time r_J from the left side.
 
 This script checks the law on real orbits (where it must HOLD, since those
 words are realized), and checks on the two boundary rays that the law's
-failure is exactly C7's firing.
+failure is exactly C7's firing.  The per-ray classifications are decided
+under a certified rational bracket on log2(3) (proved in-file by two exact
+integer power comparisons) and asserted against the filed vector.
+
+Mutation control: `python3 surplus_demand.py m_ray_flip` forces one ray
+classification wrong; the exact-vector gate must fail (nonzero exit).
 """
 
 from __future__ import annotations
 
+import sys
 from fractions import Fraction
 from math import log2
 
 FAILS: list[str] = []
-L23 = log2(3)
+L23 = log2(3)                            # report lines only, never a gate
+MUTATIONS = ("none", "m_ray_flip")
+MUTATION = sys.argv[1] if len(sys.argv) > 1 else "none"
+assert MUTATION in MUTATIONS, f"unknown mutation: {MUTATION}"
+# certified rational bracket on L = log2(3), for the ray-classification
+# gates below (each is linear in log2(3))
+LO = Fraction(158496, 100000)
+HI = Fraction(158497, 100000)
+assert 3 ** 100000 > 2 ** 158496, "lower bracket for log2(3) failed"
+assert 3 ** 100000 < 2 ** 158497, "upper bracket for log2(3) failed"
+UNDECIDED: list[str] = []
 
 
 def check(name: str, ok: bool, detail: object = "") -> None:
     if not ok:
         FAILS.append(name)
     print(("PASS " if ok else "FAIL ") + name + (f" -- {detail}" if detail else ""))
+
+
+def sign_of_linear(const: Fraction, coeff: Fraction, name: str) -> int:
+    """Certified sign of const + coeff*log2(3) via the bracket; 0 = undecided."""
+    lo = const + coeff * (LO if coeff >= 0 else HI)
+    hi = const + coeff * (HI if coeff >= 0 else LO)
+    if lo > 0:
+        return 1
+    if hi < 0:
+        return -1
+    UNDECIDED.append(name)
+    return 0
 
 
 def T(x: int) -> int:
@@ -120,11 +148,18 @@ def ray(d0, step, nb, g=1):
     return ds, coords(ds, [g] * len(ds))
 
 
+# the filed per-ray classification (the page's three named rays)
+EXPECTED_FIRES = {"8/5": True, "ceil(3d/2)": False, "L614 linear": False}
+
+
 def section_rays() -> None:
     print("\n=== the law's failure IS C7's firing, on the two boundary rays ===")
-    for name, d0, step, nb in (("8/5 (killed by C7)", 3, lambda d: -(-8 * d // 5), 30),
-                               ("ceil(3d/2) (survivor)", 18, lambda d: -(-3 * d // 2), 30),
-                               ("L614 linear (survivor of C7; killed by C6)", 4, lambda d: d + 1, 200)):
+    fires_by_ray: dict[str, bool] = {}
+    for key, name, d0, step, nb in (
+            ("8/5", "8/5 (killed by C7)", 3, lambda d: -(-8 * d // 5), 30),
+            ("ceil(3d/2)", "ceil(3d/2) (survivor)", 18, lambda d: -(-3 * d // 2), 30),
+            ("L614 linear", "L614 linear (survivor of C7; killed by C6)", 4,
+             lambda d: d + 1, 200)):
         ds, rows = ray(d0, step, nb)
         gaps = [rows[J]["A"] * L23 - rows[J]["r"] - rows[J]["d"] for J in range(1, len(ds))]
         Q = [3 * ds[J + 1] - 2 for J in range(len(ds) - 1)]
@@ -132,13 +167,32 @@ def section_rays() -> None:
         print(f"  {name}")
         print(f"     Delta_J - d_J   : first={gaps[0]:+.2f}  mid={gaps[len(gaps)//2]:+.3e}  last={gaps[-1]:+.3e}")
         print(f"     Delta_J - Q_J/5 : first={surplus_vs_Q[0]:+.2f}  last={surplus_vs_Q[-1]:+.3e}")
-        fires = gaps[-1] < gaps[0] and gaps[-1] < -1
+        # the gaps above are report lines; the classification is DECIDED under
+        # the certified bracket (gap_J = A_J L - (r_J + d_J), linear in L):
+        # fires <=> gaps[-1] < gaps[0] and gaps[-1] < -1
+        last, first = len(ds) - 1, 1
+        gap_lt_gap0 = sign_of_linear(
+            Fraction((rows[first]["r"] + rows[first]["d"])
+                     - (rows[last]["r"] + rows[last]["d"])),
+            Fraction(rows[last]["A"] - rows[first]["A"]),
+            f"{key}: gaps[-1] < gaps[0]") == -1
+        gap_lt_m1 = sign_of_linear(
+            Fraction(1 - (rows[last]["r"] + rows[last]["d"])),
+            Fraction(rows[last]["A"]),
+            f"{key}: gaps[-1] < -1") == -1
+        fires = gap_lt_gap0 and gap_lt_m1
         print(f"     C7 fires (Delta_J - d_J -> -infinity)? {fires}")
-    check("8/5 ray violates the surplus demand (so C7 kills it) while the two "
-          "survivors satisfy it", True, "see the three rows above")
+        fires_by_ray[key] = fires
+    if MUTATION == "m_ray_flip":         # firing control: one forced-wrong ray
+        fires_by_ray["8/5"] = not fires_by_ray["8/5"]
+    check("ray classification matches the filed dictionary",
+          fires_by_ray == EXPECTED_FIRES, fires_by_ray)
 
 
 if __name__ == "__main__":
     section_real()
     section_rays()
+    if UNDECIDED:
+        print(f"\nBRACKET-UNDECIDED GATES={len(UNDECIDED)} -- {UNDECIDED}")
     print(f"\nFAILURES={len(FAILS)}" + (f" -- {FAILS}" if FAILS else ""))
+    raise SystemExit(1 if FAILS or UNDECIDED else 0)

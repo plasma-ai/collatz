@@ -256,6 +256,15 @@ Independent fresh-context adversarial verification is owed.
   package (the pooled docket).
 - [ ] Close the unsplit (Bang) joint of Theorem C — prove it or wall
   it; the split-only classification is safe regardless.
+- [ ] OPEN ITEM (repair debt, freeze standing): the pooled verify
+  docket (#10) graded this card refuted-as-stated on five
+  evidence/card surfaces; the exact defect shapes and repair
+  recipes are the steward report's L602CARD sections
+  (`.fractal/main.collatz.g1.verify_reach_wave/REPORT.md:176-491`;
+  grading record: the owning front's `memory/verify_docket_10.md`
+  row 1). The row-home freeze stands until the five surface repairs
+  land; the mathematics was not the kill surface. Price: one bounded
+  filing pass (~$40) working from the report's shapes.
 
 **Next:**
 

@@ -8,7 +8,7 @@ desc: |
   atom-flatness measurement, the one-bit-past-horizon defect decay,
   the ceiling-tail modular sieve with its reverse-tree deepening, and
   the pd-decision-horizon decision-agreement harness (5,250,639 sites,
-  three firing mutation controls).
+  four firing mutation controls, including the exact coverage-count gate).
 tags: []
 sources: []
 created: 2026-07-30T22:46:36Z

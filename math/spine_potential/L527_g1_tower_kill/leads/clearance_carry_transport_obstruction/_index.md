@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:02:33Z
-updated: 2026-07-31T12:47:46Z
+updated: 2026-08-01T06:08:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/clearance_carry_transport_obstruction
@@ -24,8 +24,10 @@ updated: 2026-07-31T12:47:46Z
 checker ((T)/(A)/(H)/(H*) on real and synthetic prefixes with the
 exact constant certificates) and a structurally independent
 direct-T audit, each carrying dropped-injection and dropped-(2^g−1)
-mutation controls; main.py runs both into the output directory and
-exits 0 only if both exit 0 and print status PASS.
+mutation controls and exact-count pins on every displayed result;
+main.py runs both into the output directory and exits 0 only if
+both exit 0 and write top-level status PASS (parsed from each leg's
+JSON result, never substring-matched).
 
 ***
 
@@ -85,7 +87,16 @@ general-word transfer (that lead's chain link 4). Arithmetic
 schedules are exactly where the theta collapse exists (the block
 ratio must be geometric-in-index); super-linear schedules break
 the theta shape — the boundary of the flank is structural, not an
-artifact.
+artifact. Two dependencies of this composed reading are open and
+are consumed as such: the pre-crossover freedom is
+[[g1_tower/L600_post_tape_universality/_index|L600]]'s
+THEOREM 1/COROLLARY, so the composed conclusion inherits L600's
+own evidence standing (author-recorded, open); and the
+post-crossover emptying rides the
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]]
+lead, whose batch claim as filed did not pass — the exact
+free-zone coefficient fragment and its no-exception scope stand,
+but the lead row carrying them is open.
 
 ## The displays
 
@@ -132,16 +143,28 @@ but at most one late pd anchor,
 3^{41O_i}\ge2^{55d_i}.
 \]
 
-On that survivor,
+On every nonexceptional anchor — every anchor obeying the displayed
+\(3^{41O_i}\ge2^{55d_i}\) — that inequality is exactly equivalent to
 
 \[
 \log_2 3-d_i/O_i
-\ge (14/55)\log_2 3
->553/1375>1/360,
+\ge (14/55)\log_2 3,
+\]
+
+and the exact bracket \(2^{79}<3^{50}\) — i.e. \(79/50<\log_2 3\),
+with \((14/55)(79/50)=553/1375\) — gives
+
+\[
+(14/55)\log_2 3
+>553/1375>1/360
+\ge 1/(360O_i^{143/10}),
 \]
 
 so [[g1_tower/L328_rhin87_effective_measure/_index|L328]]'s
-\(1/(360O_i^{143/10})\) bound adds no constraint.
+\(1/(360O_i^{143/10})\) bound adds no constraint on the
+nonexceptional face. The equivalence reverses on the exceptional
+face: the at-most-one survivor is exactly the anchor this comparison
+does not cover.
 
 **Circularity and sign-site.** The wrap/lift term \(3^dG_r\ell\) is the
 part hidden by the modular coset notation. The residual hypothesis
@@ -184,13 +207,20 @@ Four derivation steps, each machine-checked on its finite legs
    Dividing the two demanded cosets gives (H); since
    `2^{g_i} | 3^{d_i} m_i − 1`, the correction lies strictly in
    `(0, 1)`, and composing over `p` hops of elapsed time `h` gives
-   (H*). The strip verdict follows by playing (H*) against the exact
-   certificate `3^{41} < 2^{65}` at two hypothetical depth-strip
-   anchors: the two incompatible coefficient bounds
-   `41(h−p) < 14 d_j` and `14 d_j < (1680/41)S ≤ 41(h−p)` close it,
-   with strict coefficient gap `1/574`. The proof consumes the `+1`
-   through the strict correction in (H): replacing `2^g − 1` by the
-   dropped-sign value destroys the checked identity.
+   (H*). The strip verdict closes at two hypothetical depth-strip
+   anchors `i < j`, over `p` hops of elapsed time `h`, with
+   `S := O_j − O_i` — the odd-step count between the two anchors,
+   local to this closing and distinct from the odd-step series `S_N`
+   above. Post-tape `x_i + 1 < G_i` gives `K_i > 1`; (H*) and the
+   strip inequality at `j` give `41(h−p) < 14 d_j`. Every step obeys
+   `T(x) + 1 ≤ 3^ω(x + 1)`, so `x_j + 1 ≤ 3^S(x_i + 1)`; the strip
+   inequality at `i`, the exact certificate `3^{41} < 2^{65}`, and
+   `d_i ≤ S` give `d_j < 120S/41`. Each of the `p` gaps is at least
+   one, so `S ≤ h−p`, whence `14 d_j < (1680/41)S < 41(h−p)` —
+   contradiction, with strict coefficient gap
+   `41/14 − 120/41 = 1/574`. The proof consumes the `+1` through the
+   strict correction in (H): replacing `2^g − 1` by the dropped-sign
+   value destroys the checked identity.
 
 The machine legs — (T) on real and synthetic prefixes, (A) with its
 wrap term, (H)/(H*) on real orbits and synthetic hops, both mutation
@@ -223,5 +253,6 @@ prose above, carried at tier 0.
 python3 evidence/main.py OUTPUT_DIR
 ```
 
-Exits 0 only if both checkers exit 0 and print `"status": "PASS"`.
-Expected runtime: a few minutes.
+Exits 0 only if both checkers exit 0 and write top-level
+`"status": "PASS"` (parsed from each leg's JSON result, never
+substring-matched from the log). Expected runtime: about a minute.

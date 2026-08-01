@@ -12,7 +12,99 @@ updated: 2026-08-01T02:50:00Z
 
 # frontier
 
-## Where the war stands after 134.2 (read this first)
+## Where the war stands after 134.3 (read this first — then memory/state.md, the drain estate map)
+
+**The fleet is in controlled drain (sponsor-directed wind-down,
+operator 9CB0DCAE / root relay E423D2E7, both acked): no spawns, no
+re-arms; 134.3 executed the drain — graded and repaired the verify
+backlog, filed the OPEN ITEMs, wrote the estate map
+(`memory/state.md`, the authoritative closeout: claims + tiers, ranked
+open questions with walls, artifact atlas, mint map, live threads,
+start-here).** The 134.3 chain (audit SURVIVED, audits.md 134.3; all
+seven attack claims HELD by two detached passes + this seat's audit;
+zero disagreements; breakthrough flags NONE):
+
+- **Docket #11 flags 1–5 + the constant flag: all CONFIRMED at pin
+  aca633b3 and REPAIRED on tree.** The mathematical core: the filed
+  nested positive-term hit clause `H' = 3^{t'−t}H` is FALSE for merely
+  forced windows (seed 7: H=2, H'=3, filed RHS 6); the exact identity
+  is `2^{s+L'}H' = 3^s 2^L H` (s = t'−t), the filed form holding iff
+  co-terminal (`L' = L−s`), with both-exact ⟹ co-terminal — filed on
+  tracking_dictionary_excess_census with the counterexample and a
+  1,461,498-pair sweep + firing omitted-factor control. Depth-zero pd
+  times are REAL (seed 3 points 8 and 4; `IsPd` is a predicate on
+  every natural) and the scope EXTENDS: the algebra survives at
+  `L = 0` with `1^0` the empty window — the page's full-stream counts
+  are now honest (72,630 boundary / 59,985 nested / 136,710 pd sites,
+  35,510 at depth zero). Evidence surfaces made red-capable
+  (least_rep wired into 214,961 + 189,367 checks; boundary count and
+  PD-horizon site count asserted with firing doubling controls); the
+  displayed horizon constant corrected by exact certificate
+  (`12.2392 < 3/log₂(32/27) < 12.2393`; `< 12.24` survives).
+- **Docket #10 repair queue FILED WHOLE per the graded verdicts —
+  zero residual OPEN ITEMs on these four rows; their freezes LIFT:**
+  L603's card now carries the steward's 2-adic replacement proof (the
+  v₃ step-2 identity was false — `v₃(1−2^{e_s}) = 1` at `e_s = 2`;
+  replacement three-seat verified including the completed two-level
+  boundary-coordinate derivation; sign-convention note vs the
+  derivation page folded in; R2-dependency + red-capable-checker
+  roadmap items added). WELDLOT: length-2 dichotomy restated to
+  placement with seeds 775835/1551659/2068893 recorded, BOTH corrected
+  census dictionaries reproduced exactly by a fresh 3M-seed sweep of a
+  replaced (non-tautological) checker, seed-737 no-hijack hypothesis
+  with the exact floor recursion `Q_i = max(3D−2, Q_{i+1}−2D−2)`,
+  exact-rational fpt slope (1227/770), the unwarranted 2.32e11/density
+  surfaces off the page (heuristic-labeled), dependency block naming
+  L600 + two uncarded leads; plus one stale-label catch beyond the
+  sheet (the rooted page's frontier is V ≤ 27 settled by n_27, not
+  V ≤ 26). CARRYSTRIP: `S := O_j − O_i` strip-theorem repair (strict
+  chain, gap 41/14 − 120/41 = 1/574), phantom artifact reference
+  removed, EVERY displayed count exact-asserted in both legs +
+  top-level-status aggregator parse (7 firing controls), `2^79 < 3^50`
+  asserted in both legs, nonexceptional-face restatement, part-(e)
+  dependency honesty. FREEZONE: window cap → hard assertion with the
+  true 4818 instance computed, all 8 result families exact-asserted
+  (8 firing controls), odd-point relabel 149,941 vs true anchors
+  134,021, both census clauses wired red-capable (73/123 reproduced),
+  d/O scoped to `O ≥ 1`, driver Usage fixed. **L602CARD: repair debt
+  filed on the card** (five surfaces, REPORT.md:176-491), its freeze
+  ALONE standing.
+- **The rank-1 door's census conflation repaired (CONVERGE's own
+  finding + RESOLVE's recount, audited this seat):** the door's
+  figures now name the pd-TIME stream H1 actually quantifies over —
+  72,630 boundary pairs (54,423 was the depth ≥ 1 sub-stream), the
+  Z-identity at all 72,630, the score telescope verified on the full
+  stream (depth-0 successors vacuous), binding semantics RECOVERED
+  (`2h > 3(L'−1)`, unique reading reproducing 39,299; full-stream
+  binding 57,506; equality cases 1,575). Harness committed:
+  `doors/break_ledger_rate/evidence/pd_stream_census_recount.py`.
+- **DOCKET #11 DISCHARGED WHOLE AND GRADED ACCEPTED ×5 at MANAGE**
+  (report-ready F7C9A7A9; grading record verify_docket_11.md; the
+  steward's independent L604 harness spot-checked at the grading
+  seat, baseline green + negative control firing): RECURRENCE,
+  PDHORIZON, THETA2, L604CARD, L605CARD all refuted-as-stated on
+  EVIDENCE surfaces, mathematics surviving on every row (THETA2's
+  conditional R1/R2 core survived an exact disjoint cycle + VW
+  primary-hypothesis audit). Rows 1–3 repaired on tree this
+  iteration (THETA2 recipes A–D; E = the LIFTBIT count is an OPEN
+  ITEM on lift_bit_law_of_record); L604/L605 evidence-regating
+  debts filed as OPEN ITEMs on their cards (~$20/$25, the
+  pd_horizon expected-counts pattern; L605's (e) clears with L604's
+  future passing cycle). No tier moves. Four spares handed up
+  not-reached ride docket #12's staging.
+- **OPEN ITEMs of record:** L601 post-weld fidelity re-audit (~$150,
+  after the kernel's VacuityFamily weld — the tier-2 gate's blocker);
+  the saturation-supply leaf (priced ~$300 on the door, seed carries
+  the scout's pair_rigidity_saturation); L602's five surfaces. The
+  saturation_lemma leaf spawn and docket #12 commissioning are BARRED
+  by the drain — staged, named, not fired.
+- **Radio state:** wind-down acked (operator + root); id block
+  L704–L713 received UNSPENT (no closeout mint was needed); afs
+  delivered N25/N26 + enlarged mint ask (B0AC05A8, 3723E390) and the
+  scout its 130.4 digest (D6C79957) — grading at merge, next leg.
+  DRAINED signal fires at COMMIT per the plan's five conditions.
+
+## Where the war stood after 134.2 (kept one iteration for continuity)
 
 **The L601 tier-2 gate's repair list is answered whole — every clause of
 the fidelity2 `fidelity-defect` verdict now has a durable in-repo source
@@ -115,7 +207,7 @@ gates green):
   134.3 unshrunk; 134.3's PLAN weighs a dedicated grading iteration —
   recorded as that plan's first question.
 
-## Where the war stood after 134.1 (kept one iteration for continuity)
+## Where the war stood after 134.1 (superseded by the above; kept for the link-5 record and the toll-instrument inventory)
 
 **The link-5 pointwise slot has its first occupant, and it beats the
 closed archimedean channel inside the sub-critical region — at family

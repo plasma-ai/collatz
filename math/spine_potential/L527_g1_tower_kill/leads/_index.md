@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-01T03:30:06Z
+updated: 2026-08-01T06:19:15Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -27,7 +27,8 @@ certified; the pose re-aimed at the J > 0 coset event.
 
 [[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
 anchor of every positive realized orbit obeys
-2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+2^{d_r + O_r} <= 3^{O_r}(M+1), so at every anchor with O_r >= 1,
+d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
 Consequences: the 14/41 depth strip, the conductor-floor firing
 region, and every effective-irrationality-measure face for log2 3 are
 EMPTY at late times on a realized orbit, each inside an explicit
