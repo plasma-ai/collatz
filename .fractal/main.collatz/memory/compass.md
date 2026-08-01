@@ -15,6 +15,14 @@ updated: 2026-07-31T22:07:25Z
 
 # compass
 
+**SUPERSEDED BY THE WIND-DOWN ORDER (2E4E09B6).** The cadence and the
+concentration question are suspended under the drain; the position
+reading of record is the estate map at `helm/chart.md` (project wiki),
+which carries the three-kill state, the ranked open questions, and the
+corrected #1 row (the NSP witness bar's 2-adic re-pose — carry page
+§7.3 the source of record). This page resumes only on the sponsor's
+re-launch; the reading below predates the drain.
+
 ## Reading of record
 
 Inputs: the deck's band-deficit partition + pd-shadow dichotomy (filed on

@@ -1,0 +1,91 @@
+# Candidate same-function point criterion
+
+Tier-0 lead evidence; author-produced and not independently audited.
+
+## Candidate theorem
+
+Let `F(z)=Σ_(n≥0)t_nz^n` be the standard 0/1 Thue–Morse series. For positive
+integers `r,s`, put `α=2^r/3^s`. If
+
+`2^(2r)>3^s`,
+
+then `F(α)` is irrational in `Q_2`.
+
+This includes both the flagship point `128/243` and the corner point
+`256/243`.
+
+## Proof candidate
+
+Iterate
+
+`F(z)=(1−z)F(z^2)+z/(1−z^2)`
+
+as `F=A_kF(z^(2^k))+B_k`, with the notation of `DEEPENING.md`. Its algebraic
+collapse is point-independent: for `m=2^(k−1)`,
+
+`B_k(z)=D_k(z)/((1−z)(1+z^m))`,
+`D_k(z)=(1−z)T_m(z)+z^m`.                         (1)
+
+Write `a=2^r`, `b=3^s`, `δ=|b−a|`, and
+`P_k=b^mD_k(a/b)∈Z`. Evaluation of (1) gives, up to sign,
+
+`B_k(a/b)=bP_k/[δ(a^m+b^m)]`.                    (2)
+
+This fraction is reduced. Indeed, `b` is coprime to the displayed
+denominator. Since `a≡b (mod δ)` and `D_k(1)=1`, one has
+`P_k≡b^m (mod δ)`. If an odd prime `ell` divided both `P_k` and
+`a^m+b^m`, then `ζ=a/b∈F_ell` would have order exactly `2m`. With
+`A_(k−1)=S_m−2T_m`, exactly as in `DEEPENING.md`,
+
+`D_k(ζ)=−(1−ζ)A_(k−1)(ζ)/2≠0`,
+
+contradicting `P_k≡b^mD_k(ζ)`. (The sum `a^m+b^m` is odd, so
+characteristic 2 never appears.) Thus
+
+`den(B_k(α))=δ(a^m+b^m)` exactly.                (3)
+
+Since `v_2(α)=r`, every factor of `A_k(α)` is a 2-adic unit and
+`F(w)=w+O(w^2)` for `v_2(w)>0`. Hence
+
+`v_2(F(α)−B_k(α))=r·2^k=2rm`.                   (4)
+
+There is a real bound `|B_k(α)|≤C_α` independent of `k`. If `0<α<1`, every
+summand of `B_k` is positive and the real-convergent functional identity gives
+
+`0<B_k(α)<F(α)≤α/(1−α)`.
+
+If `α>1`, the summands alternate and their absolute values `u_i` satisfy,
+with `x=α^(2^i)>1`,
+
+`u_(i+1)/u_i=x(x−1)/(x^2+1)<1`;
+
+therefore `|B_k(α)|≤u_0=α/(α^2−1)`. Choose an integer `C>C_α`. If
+`B_k=R_k/Q_k` is reduced, (3) gives
+
+`|R_k|≤CQ_k`,
+`Q_k=δ(a^m+b^m)≤2δ·max(a,b)^m`.                (5)
+
+Suppose `F(α)=p/q∈Q` in lowest terms. Because `F(α)∈Z_2`, `q` is odd; so is
+`Q_k`. Equations (4)–(5) make the nonzero cross-numerator
+`L_k=pQ_k−qR_k` satisfy
+
+`2^(2rm)≤|L_k|≤(|p|+C|q|)·2δ·max(a,b)^m`.       (6)
+
+But
+
+`log_2 max(a,b)=max(r,s log_2 3)<2r`
+
+exactly when `2^(2r)>3^s` (the comparison with `r` is automatic). Letting
+the powers of two `m` tend to infinity contradicts (6). This proves the
+candidate theorem.
+
+## Scope and audit target
+
+The proof would close the self-contained irrationality obligation at
+`128/243` without Wang 2006 and simultaneously prove the corner instance. It
+does not audit the subsequent seed-to-Φ composition and does not transport to
+other balanced codes' Mahler systems. A fresh-context verifier should attack
+the all-prime coprimality argument, the two real regimes, and the use of the
+correct 0/1 series before this is filed as anything stronger than a candidate.
+`generalization_audit.py` checks finite shadows and two below-threshold
+controls only.

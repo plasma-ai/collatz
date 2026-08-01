@@ -18,7 +18,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T03:30:00Z
-updated: 2026-08-01T03:22:09Z
+updated: 2026-08-01T06:24:28Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence
@@ -34,6 +34,8 @@ updated: 2026-08-01T03:22:09Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/independent_audit.py|independent_audit.py]]: Attack-side shared-nothing audit driver (14,888 checks: word by substitution, P from coefficient series at distinct bit horizons, separately coded mask-enumeration transport); output `independent_audit_report.txt`.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/independent_audit_report.txt|independent_audit_report.txt]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/pade_2adic_bound/_index|pade_2adic_bound/]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/evidence/resolve_battery.py|resolve_battery.py]]: The main battery, sections A-H (397,513 exact checks); output `resolve_battery_report.txt`.
 

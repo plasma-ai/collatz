@@ -8,14 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-08-01T06:06:58Z
+updated: 2026-08-01T06:55:53Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes
 
 [[g2_divergence/L565_ks_mass_closing_composite/_index|..]]
 
-[[g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/_index|carry_flatness_instrument/]]: Route: prove (DECAY) via flatness of the Lemma-T carry ensemble — k-fold energy/depth-collision non-concentration at scale 2^j through L568(1)'s zero-run dictionary; one finite counting theorem (k = 21 suffices), with exact small-scale probes and a decisive failure mode.
+[[g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/_index|carry_flatness_instrument/]]: Route: prove (DECAY) via carry-ensemble collision flatness through L568(1)'s zero-run dictionary. The uniform (F-2adic) depth-flatness input is falsified-as-probed with a machine-audited candidate obstruction (collision excess 2^{(0.0528+o(1))g}); the live remainder is exact — a fixed-weight lemma restores conditional flatness with polynomial support loss, and the open bridge is a weight-tilted completion inequality whose main term still implies (DECAY); the archimedean/moment leg is untouched.
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/plus_side_linear_cone_occupancy/_index|plus_side_linear_cone_occupancy/]]:
 Open route: an in-strip plus-side ride is pinched into an exact linear value
