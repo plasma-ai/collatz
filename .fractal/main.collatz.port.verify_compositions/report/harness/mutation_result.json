@@ -7,7 +7,13 @@
       "last_line": "AssertionError"
     },
     {
-      "mutation": "l315_stopping_boundary",
+      "mutation": "l315_theorem6_drop_block",
+      "exit": 1,
+      "killed": true,
+      "last_line": "AssertionError"
+    },
+    {
+      "mutation": "l315_k2_wrap_threshold",
       "exit": 1,
       "killed": true,
       "last_line": "AssertionError"

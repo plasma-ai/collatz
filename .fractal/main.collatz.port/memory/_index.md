@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T20:36:19Z
+updated: 2026-07-31T23:28:03Z
 ---
 
 # memory
@@ -20,13 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Current position of the keyhole mission: hatch 4 decided both sides
-(open remainder = the mandatory-visit census question), L690-L692
-minted with the kernel core landed, the carriage and rigidity estate
-beneath, the 61.9 salvage pointer (CONVERGENCE.md finished, unfiled
-in tmp), the still-open 61.9 REVIEW/MANAGE queues, and the 137.1
-PREPARE census (parent 1.28 wave: L647 tier 1, g2p adopted the
-served pincer, L601 re-audit fidelity-defect; children active, none
-merged).
+[[state|state]]: Position of the keyhole mission: the supply question priced both
+ways (finite-local lower bound ZERO; read-freeness generic, the
+near-critical threshold the new handle), two new leads on L568's
+ladder, hatch 4 decided both sides, L690-L692 minted with the
+kernel core, the verify_compositions docket merged (C4
+refuted-as-stated; grading due at REVIEW, gating the L693-L695
+mint), and the frontier at the near-critical regime and the
+gap-criterion converse.
 
 ***
