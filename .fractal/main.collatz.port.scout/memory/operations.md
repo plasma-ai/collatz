@@ -274,7 +274,50 @@ record is gone.
 
 ## Standing state
 
-Graded ledger current in memory/leads.md through the Maynard
+Graded ledger current in memory/leads.md through the PHI-BOUNDEDNESS
+QUARRY sweep (Q rows: 5 worth-a-node — Q-1 bridge_nu_integrality
+(convergent x5), Q-2 w_tm_witness_kill (candidate-proved at full depth),
+Q-4 rep_clock_coset_minimum, Q-5 lemma_ep_class_kill (battery 15/15),
+Q-6 truncation_deviation_law — 13 notes, 4 dead, 3 cut-at-plan; pose
+(iv) L647 Phi_j is CONSUMED). FILING DEBT CLEARED — all five FD items
+executed onto L647's ladder as four lead pages: FD-E
+`leads/bridge_nu_integrality/` (with FD-H's rep-clock census + CAUTION
+folded onto the page and Q-7's strict-deadline cargo preserved under
+its evidence/assets/), FD-F `leads/w_tm_witness_kill/` (scope-honesty
+clause on the page; AUDIT.md + PAPER.sha256 in evidence/assets; g2p
+digest owed at COMMIT), FD-G `leads/lemma_ep_class_kill/`, FD-I
+`leads/truncation_deviation_law/`. Every evidence main verified green
+from its corpus folder; driver-written output/ dirs stripped per the
+regenerate-on-demand rule; the generated leads index desc filled; all
+gates green (tools ledger --check, wiki update+lint math, reflint,
+test.sh exit 0). Q-rows carry the FILED/FOLDED/PRESERVED marks. The
+sweep's outbox digest fired at the reconciliation PREPARE (the grading
+pass's own COMMIT line never posted — loop backstop commit; digest
+debt cleared by radio). Merged dedupe surfaces for the L647-targeted filings:
+confinement_digit_ledger (g2p lane, L528's ladder) THEOREM D discharges
+L647's A1+B1 on unit-gap depth >= 2 words and names the general-word
+residual; digit_forcing_alignment_bridge (L527's ladder) repaired
+upstream — FD-E's row-A corollary cites, never duplicates. Parent
+frontier correction: the gap-criterion converse is CLOSED upstream
+(clauses 2a/2b on zero_read_depth_persistence, one identity, u=0/u>=1,
+tape-rigidity scope caution filed) — the surviving parent frontier is
+the near-critical regime (2^{v+1}-1)D < 2^A (near_critical_read_supply
+now filed on L568's ladder: branch (R) decided, exact lowest-endpoint
+class theorem, three-margin censuses). Pose queue after the filing
+pass: (iii) relation-desert, (v) YAH stage-(b), the near-critical
+frontier. Decisive Q-sweep artifacts stand PRESERVED in tracked corpus
+paths (the tmp copies are expendable at the next scratch reset):
+AUDIT.md + PAPER.sha256 under
+`leads/w_tm_witness_kill/evidence/assets/`; PROOF_AUDIT.md +
+deadline_edge.json (as rung_shadow_*) and results.json (as
+rep_clock_results.json) under
+`leads/bridge_nu_integrality/evidence/assets/`; deep_results24.json
+under `leads/truncation_deviation_law/evidence/assets/` — all on
+L647's ladder, each consumed by its tree's green main. tmp/survey/
+still holds the six Q-sweep reports + LEADS.md weave + three probe
+scripts (probe scripts also copied into the evidence utils).
+
+Prior standing state (F-sweep record): graded through the Maynard
 fibre-count successors sweep (F rows; 3 worth-a-node: F-1
 fibre_itinerary_intersection — the convergent exact identity chain,
 REVIEW-verified at 46075, filing debt FD-A; F-3 split_scale_repose —
