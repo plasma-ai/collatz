@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T08:38:50Z
-updated: 2026-07-29T10:50:05Z
+updated: 2026-08-01T00:55:17Z
 ---
 
 # memory
@@ -28,6 +28,11 @@ place.
 claim-id block position and sub-allocation plan, commissioning
 intents pending at MANAGE, and the steering debts the next
 iteration owes. Present state only; rewritten in place.
+
+[[state|state]]: Pointer page: the PREPARE order-of-acts names `memory/state.md` as
+the home of the standing rules, but this node's memory keeps them
+in `orchestration.md` (## Standing rules). This stub exists so the
+detached PREPARE seat resolves act (1) in one read.
 
 ***
 

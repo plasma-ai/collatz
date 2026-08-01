@@ -1111,55 +1111,58 @@ report writers; flag with the next per-owner steer, no urgency.
 
 **Orientation census (live registry + branch tips; for MANAGE):**
 parent merge "Already up to date" (ahead-log empty — normal steady
-state); ZERO eligible child merges — all eight lanes with unmerged
-commits are ACTIVE (order-of-acts rule held; verify_df_bridge active
-at zero commits, mid-iteration-1, healthy at ~$2.6/250); zero parked
-conflicts at this seat; HEAD unchanged at the pre-merge hash through
-the merge sweep. REGISTRY METER CAVEAT: run-spend figures RESET at the
-fleet-wide continue (g0 reads ~$41, kernel ~$47) — cumulative
-positions ride this page and helm, never overwrite them with registry
-reads. Kernel's pause-window `stopping` state CONFIRMED RESOLVED:
-registry reads plain active, last-activity minutes. Branch-tip reads
+state); ZERO eligible child merges — nine active direct lanes, all
+unmerged by the order-of-acts rule. The one non-active branch ahead,
+**verify_df_bridge (KILLED contaminated), 4 commits, deliberately NOT
+merged**: its diff is exclusively node-internal state (voided-cycle
+harness, memory, plans, steps — zero corpus writes), and its 140.1
+verdicts are VOID under the sealed-steward fence; branch preserved in
+git for the record — MANAGE may book formal retirement.
+verify_df_bridge2 at sea on pin 402c91c3, sealed, fresh (~$2.8/250),
+zero own commits — no contact except KILL/STOP. Zero parked conflicts;
+HEAD unchanged at the pre-merge hash through the sweep. REGISTRY METER
+CAVEAT stands: run-spend figures reset at the fleet continue —
+cumulative positions ride this page and helm. Branch-tip reads
 (committed, unmerged — integration rides each lane's completion or a
-ruled cadence): **door_digit_forcing: BAR MET at candidate rung** —
-the W_{D,g}/P1/W/K + NT package FILED on its branch (its 117.1), NT
-driver default-output repaired for battery-green, audit-ledger
-fingerprint + finish-gate pointer corrected, empty-subtree census
-recorded — the door may be approaching its finish gate, and the staged
-Mahler pooled-verify trigger (D3A4012A) is HALF-MET (filed, not yet
-merged up); **g1: the pivot_weld parked conflict is RESOLVED at g1's
-attached PLAN** (deficit_correlation_closure item 2 welded — LEMMA
-B-tail + THEOREM H first-two-anchors form with the site-local vs
-design-uniform quantifier split; the carried root-side park record is
-CLEARED), pivot_weld wind-down verified a THEOREM H witness
-(n=1176298809, three-seat scratch verification, corpus filing
-deferred — g1's absorb call), afs_transducer_kill filed
-transducer_carry_sustainability at candidate rung (L527 restated as
-carry-sustainability on the halving machine; N4/N6 refuted-as-staged
-with corrected statements; an L393 evidence write-home defect flagged
-to g1's pen), its scout re-armed to $1,025 with a reduced-width
-relaunch after a seat-boundary fan-out kill; **scout: 24.19 weave
-graded whole — a sturmian corridor ROUTE filed on L527's ladder plus
-three instrument leads, order-carrier lane sharpened, debt zero** (all
-on its branch; root triage books to the filings' arrival); **g0:**
-census-only commits, r3_pushforward sole active leaf healthy, carries
-the 2.18 sigma-chain salvage as its own PLAN's first order, meters
-reset + renumbering absorbed; **g2p:** census-only commits — the 4.16
-MANAGE docket remains UNEXECUTED across a third census (queue: the
-docket, yah adjudication, scout re-arm ratify; just resumed, its own
-pen —
-watch, steer only if its next commit shows no action); **port:**
-census-only commits, three children active none merged at its own
-order-of-acts pass, 61.9 salvage estate confirmed intact, gates green;
-**research:** all thirteen children terminal zero unmerged,
-verify_cycle2 report grading its top intake, 5.20 battery handoff
-closed green (59/59); **kernel:** branch carries only the canon
-adoption (active mid-W1, L325 stage-1 survived its clean-clone gate).
-Fifty-five unmerged commits now stand across the eight active lanes
-including corpus filings (the door's bar-met package, the scout's L527
-route, g1's welds) — by design under the active-branch rule; the
-volume is a MANAGE awareness item, radio carries the children's own
-announcements.
+ruled cadence): **g1: a full landing on its branch** — L604 seed-lift
+law + L605 sub-critical family kill MINTED at candidate rung (evidence
+green, mutations firing), deficit criterion + wedge-at-sketch on the
+census route, three walls on break_ledger_rate (fixed-look-ahead
+ceiling on w*, size-argument wall, escape-(ii) pricing), THEOREM H
+witness filed with gating check, maps full pass with
+residual_region_map + chain_discharge_theorem adopted, audit SURVIVED;
+its pivot_weld leaf EXITED on budget reserve ($424.93/450 — g1's
+absorb/continue call), afs_transducer_kill at 33% of $450,
+verify_reach_wave fresh at sea; **g2p: the previously-watched MANAGE
+docket is EXECUTED** — strip-kill route graded and adopted,
+ledger_census_power_saving lead filed (KS-ledger pays L565's
+conclusion unconditionally; sharp exponent 138/139), yah stage-b
+adjudicated with three artifact repairs, gap_a door edits executed,
+pool8 spawned, decay re-scoped, scout ratified — the stall watch
+CLEARS; **kernel: L325 stage-1 kernel core LANDED on its branch**
+(seven modules, full clause set a–c+e, zero claim surface) + the L683
+author-record defect lot closed; **port:** verify_compositions RETURN
+folded at its pen (C4 refuted-as-stated with the (3,1)→(4,3)
+counterexample; Theorem 6/R1/S-dominance survived; C1–C3+C5–C8
+refutation-failed; (e)-classifications queued gating the L693–L695
+mint), upstream_hunter at ~28% of $500; **door_digit_forcing:** BAR
+MET package still on-branch unmerged; new on top: a
+graduate-Mahler-package-and-refinish plan + audit entries
+(memory-only force-commit — the graduation swing is in flight, the
+staged Mahler pooled-verify trigger D3A4012A remains half-met);
+**scout:** complement_interior_pricing survey memo + leads.md update
+(memory-only force-commit; the sturmian corridor route on L527 still
+awaits integration; active minutes ago); **g0:** census-clean laps
+(its own PREPAREs read seven clean merges), r3_pushforward carries a
+filing on ITS branch (two corner_window leads — hypothesis until g0
+merges), pool10 + scout4 fresh at sea; **research: WATCH** — its last
+two own-work commits are process only (sweep-scar rule, battery
+killed-partial handoff, 40-leg battery relaunch), verify_wave7
+COMPLETED ($40.56/150, merges at research's own PREPARE); one more
+process-only lap is a stall signal — MANAGE reads whether the battery
+is the intended swing or burn. COMPASS CADENCE: the full reading +
+concentration answer are DUE this window (the compass page's own
+annotation defers the rewrite here; the every-third mark lands now).
 
 **Merged-child trajectory reads (all seven lanes on track, judged from
 committed diffs at the latest integration — ten branches, zero
