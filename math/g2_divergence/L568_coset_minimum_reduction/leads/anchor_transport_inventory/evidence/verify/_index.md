@@ -1,0 +1,27 @@
+---
+name: g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/verify
+desc: |
+  The commissioning chain's grading record for the compositions
+  docket's inventory half (C5-C8: all refutation-failed, accepted at
+  standing; the C8 (e) record classified as a split — lemma proper
+  passes, composed pincer/hatch consequences dependency-tier).  The
+  docket report of record is adopted whole on
+  bare_spine_composition's verify surface.
+tags: []
+sources: []
+created: 2026-08-01T01:52:47Z
+updated: 2026-08-01T02:07:15Z
+---
+
+# g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/verify
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/_index|..]]
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/verify/grading_record|grading_record]]: The commissioning chain's grading record for the fresh-context
+adversarial pass over the compositions docket's inventory half
+(components C5-C8): the accepted verdicts of record and the
+commissioning-chain classification of the (e) dependency record on
+C8.  The docket report of record is adopted whole on
+bare_spine_composition's verify surface.
+
+***

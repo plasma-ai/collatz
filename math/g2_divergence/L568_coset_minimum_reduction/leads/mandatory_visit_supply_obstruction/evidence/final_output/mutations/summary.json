@@ -1,0 +1,87 @@
+{
+  "failures": [],
+  "results": [
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/baseline"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "name": "baseline",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/threshold_half",
+        "--mutation",
+        "threshold_half"
+      ],
+      "exit": 1,
+      "expected": "nonzero",
+      "name": "threshold_half",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/sheet_collapse",
+        "--mutation",
+        "sheet_collapse"
+      ],
+      "exit": 1,
+      "expected": "nonzero",
+      "name": "sheet_collapse",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/read_top_zero",
+        "--mutation",
+        "read_top_zero"
+      ],
+      "exit": 1,
+      "expected": "nonzero",
+      "name": "read_top_zero",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/proxy_odd",
+        "--mutation",
+        "proxy_odd"
+      ],
+      "exit": 1,
+      "expected": "nonzero",
+      "name": "proxy_odd",
+      "ok": true
+    },
+    {
+      "command": [
+        "python3.13",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py",
+        "--output-dir",
+        "math/g2_divergence/L568_coset_minimum_reduction/leads/mandatory_visit_supply_obstruction/evidence/final_output/mutations/thread_stride",
+        "--mutation",
+        "thread_stride"
+      ],
+      "exit": 1,
+      "expected": "nonzero",
+      "name": "thread_stride",
+      "ok": true
+    }
+  ]
+}

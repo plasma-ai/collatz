@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T23:28:03Z
+updated: 2026-08-01T02:26:21Z
 ---
 
 # memory
@@ -20,13 +20,12 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Position of the keyhole mission: the supply question priced both
-ways (finite-local lower bound ZERO; read-freeness generic, the
-near-critical threshold the new handle), two new leads on L568's
-ladder, hatch 4 decided both sides, L690-L692 minted with the
-kernel core, the verify_compositions docket merged (C4
-refuted-as-stated; grading due at REVIEW, gating the L693-L695
-mint), and the frontier at the near-critical regime and the
-gap-criterion converse.
+[[state|state]]: Position of the keyhole mission: the near-critical supply dichotomy
+DECIDED on branch (R) (universal boundary ray, uniform in D; sibling
+lead filed), the gap-criterion converse CLOSED as a theorem (clauses
+2a/2b; top endpoint = one parity bit; pooling an artifact), the
+all-endpoint coordinate filed, the verify_compositions docket GRADED
+(C4 repaired; (e)-rulings filed), the L693-L695 mint carried with
+reason, and the frontier at the orbit-global gate obligation.
 
 ***

@@ -8,12 +8,17 @@ desc: |
   cell pinned); the rung-scale census (window continuity of the T-map,
   mandatory dyadic visits on whole trajectories, and the residue read
   law -- exhaustive over all 2^19 residues at (19,12), documented
-  stride at (27,17), witness end-to-end); and five named mutation
-  controls, each of which must die.  main.py dispatches all three.
+  stride at (27,17), witness end-to-end); the clause-12 coordinate
+  drivers (the one-division carry orbit, the general-endpoint head
+  formula with its eps bound, the endpoint-uniform parity law, the
+  interval decomposition and gap table; the eps=0 threshold extension
+  with the eps>=1 escape; the strip form's measured vacuity on the
+  audit family); and five named mutation controls, each of which must
+  die.  main.py dispatches all six.
 tags: []
 sources: []
 created: 2026-07-31T15:48:33Z
-updated: 2026-07-31T16:59:34Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence
@@ -21,6 +26,12 @@ updated: 2026-07-31T16:59:34Z
 [[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/_index|..]]
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/battery.py|battery.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/cv_family2.py|cv_family2.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/cv_gap_converse.py|cv_gap_converse.py]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/cv_new.py|cv_new.py]]: ...
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach/evidence/main.py|main.py]]: Entry point: runs the three batteries below and exits 0 only
 if every pinned verdict reproduces.

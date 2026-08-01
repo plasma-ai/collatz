@@ -11,11 +11,21 @@ Runs, in order, with real exit codes:
                         and the exhaustive rung-scale read-law census at
                         (19,12) with the documented stride at (27,17) and
                         the witness end-to-end rows;
+  cv_new.py             clause 12's coordinate: Lemma (a) (the one-division
+                        carry orbit), the general-endpoint head formula
+                        (b) with the eps bound, the endpoint-uniform
+                        parity law (c), the interval decomposition (e),
+                        and the lowest-vs-any-endpoint gap table;
+  cv_gap_converse.py    clause 12(d): the eps=0 threshold extension and
+                        the eps>=1 escape, with the strip sub-fact;
+  cv_family2.py         the strip form's vacuity on the 12-bit-head
+                        audit family (81 cells with 2^v L > D, zero
+                        strip hits), recorded so nobody retries it there;
   mutation_controls.py  five named mutations (threshold, readability clip,
                         truncated F7 constant, endpoint sign, strict
                         up-step bound), each of which must die.
 
-Exits 0 iff all three exit 0.  Stdlib only; exact integers throughout; no
+Exits 0 iff all six exit 0.  Stdlib only; exact integers throughout; no
 floating-point value and no logarithm call decides any verdict.
 """
 
@@ -26,7 +36,12 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-DRIVERS = ["battery.py", "rung_scale_census.py", "mutation_controls.py"]
+DRIVERS = ["battery.py", "rung_scale_census.py", "cv_new.py",
+           "cv_gap_converse.py", "cv_family2.py", "mutation_controls.py"]
+
+EXTRA_ARGS = {"cv_new.py": ["k", "g", "i", "gap"],
+              "cv_gap_converse.py": ["t", "family"],
+              "cv_family2.py": []}
 
 
 def main():
@@ -37,9 +52,12 @@ def main():
     failed = []
     for name in DRIVERS:
         cmd = [sys.executable, os.path.join(HERE, name)]
-        # rung_scale_census.py prints its certificate; the other two also
-        # write one when asked
-        if args.output_dir and name != "rung_scale_census.py":
+        cmd += EXTRA_ARGS.get(name, [])
+        # rung_scale_census.py prints its certificate; battery.py and
+        # mutation_controls.py also write one when asked; the cv_* drivers
+        # print their check ledgers and take section args only
+        if (args.output_dir and name != "rung_scale_census.py"
+                and not name.startswith("cv_")):
             sub = os.path.join(args.output_dir, name.rsplit(".", 1)[0])
             os.makedirs(sub, exist_ok=True)
             cmd += ["--output-dir", sub]

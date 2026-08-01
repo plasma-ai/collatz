@@ -1,14 +1,13 @@
 ---
 name: state
 desc: |
-  Position of the keyhole mission: the supply question priced both
-  ways (finite-local lower bound ZERO; read-freeness generic, the
-  near-critical threshold the new handle), two new leads on L568's
-  ladder, hatch 4 decided both sides, L690-L692 minted with the
-  kernel core, the verify_compositions docket merged (C4
-  refuted-as-stated; grading due at REVIEW, gating the L693-L695
-  mint), and the frontier at the near-critical regime and the
-  gap-criterion converse.
+  Position of the keyhole mission: the near-critical supply dichotomy
+  DECIDED on branch (R) (universal boundary ray, uniform in D; sibling
+  lead filed), the gap-criterion converse CLOSED as a theorem (clauses
+  2a/2b; top endpoint = one parity bit; pooling an artifact), the
+  all-endpoint coordinate filed, the verify_compositions docket GRADED
+  (C4 repaired; (e)-rulings filed), the L693-L695 mint carried with
+  reason, and the frontier at the orbit-global gate obligation.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
@@ -19,6 +18,59 @@ updated: 2026-07-31T20:34:57Z
 
 ## Position
 
+- **NEAR-CRITICAL SUPPLY DICHOTOMY DECIDED — BRANCH (R); CONVERSE
+  CLOSED; THREE SURFACES FILED (137.2, audit SURVIVED — own-code
+  refutation attempt at fresh parameters failed on every prong,
+  24/24: A=14 D∈[201,299] sweep, fresh w=13 for Theorems C/C′, fresh
+  near-critical rung (401,253), own J-block closed form matching all
+  big counts, ray + (648,1) pins re-derived whole).** The iteration's
+  products, all tier-0 author-recorded, triple-verified in-chain
+  (attack drivers byte-reproduced twice + CONVERGE's and RESOLVE's
+  fully independent implementations), filed at REVIEW:
+  (1) **NEW sibling lead `near_critical_read_supply`** on L568's
+  ladder: the exact lowest-endpoint class theorem (read at h ⟺ h≥v,
+  j even, 0<B<D/2^v ⟺ h≥v, B odd, 2^v B<D; converse parametrisation;
+  multiplicity c_h(B) = floor/ceil(J_h(B)/2); sheet transfer
+  b=[2^h B]_D; weighted keyhole mass identity); the UNIVERSAL
+  ZERO-READ BOUNDARY RAY m_A = 3·2^{A-1} (sole eligible endpoint A−1,
+  head D−1 even; orbit of 3·2^A visits height A once, terminates in
+  A+5 steps) — zero reads under BOTH quantifiers for EVERY odd D ≥ 3,
+  A ≥ 7, so "near-criticality + principal-sheet admissibility forces
+  a mandatory read" is FALSE, and the deciding argument is UNIFORM in
+  D (near-criticality was never a candidate supply source at local
+  scope — the sharpest way to state it); CV1-clean cofinality
+  (convergents K>254; 15 coprime cells at K≤1000, the 7 non-coprime
+  extras exact multiples); exact censuses at three margins
+  (478/137/192 — class structure changes with margin: h∈{6,7} mult 3
+  at (84,53), h=6 mult 1 at the others; my audit's fresh (401,253)
+  datum: margin 322, h∈{6,7}, mult {2} — a fourth class). The
+  surviving object: a positive supply law needs an ORBIT-GLOBAL GATE
+  (four requirements on the lead's clause 5) — the genuine
+  nonlocality wall, the natural next pose.
+  (2) **Gap-criterion converse CLOSED (the iteration's lead finding,
+  CONVERGE's mint, triple-verified):** clauses 2a/2b on
+  `zero_read_depth_persistence` — the two directions of the read
+  criterion are the u=0 and u≥1 cases of ONE identity
+  (B_s = (Du−X_0)/2^b, X_0 = [D(q−2^w)]_{2^w}); tape eligibility
+  FORCES the dip (49 sub-top parameters read at every rung with
+  D > 2^11); the 31 top-only parameters read iff floor(Dg/2^w) is odd
+  (one parity bit — predicted/actual exact at all six audit rungs);
+  the four-conductor pooling is an ARTIFACT (capstone: every
+  D = 2^{w+1}−c with odd c < 2^w/(2^{w−v}−1) covers all 31; 1584 such
+  D < 2·10^5; no spine/near-critical conductor lands in the window,
+  scanned K≤1000, A≤1600). SCOPE CAUTION filed with it: the family is
+  tape-rigid (X_0 a function of the tape); for general states the
+  implication fails in bulk (40,676/67,506 eligible endpoints do not
+  dip) — closes clause 2's converse and NOTHING wider.
+  (3) **Clause 12 on `endpoint_height_reach`**: the dlog-free
+  all-endpoint coordinate (k = floor(DR/2^A) gives the whole carry
+  orbit; head formula B_s = [L·eps − x]_D with eps ∈ {0,1,2};
+  endpoint-uniform parity law; the eps=0 threshold extension — clause
+  1's threshold is not special to the lowest endpoint, every
+  above-threshold read has eps ≥ 1; exact interval decomposition of
+  the per-endpoint count + the near-critical band observation
+  (margins in (2^{v+1}, 2^{v+3})); the gap table — lowest-endpoint
+  classification sees <1% of the read relation, ratios 145–445×).
 - **SUPPLY QUESTION PRICED BOTH WAYS; TWO LEADS FILED (137.1, audit
   SURVIVED — own-code refutation attempt at fresh rungs (16,10)/(18,11)
   exhaustive + fresh near-critical witness at (233,147) failed on every
@@ -198,7 +250,12 @@ updated: 2026-07-31T20:34:57Z
   G0_L ∧ G1_L ∧ G2P_L` — bare-spine iff-components quantifying over
   readings and enumerated fiber members, NO lift index, NO tight-rung
   retreat; the −6/−5 H1 split witness proves the member quantifier
-  load-bearing; (realizability, CONVERGE's lead finding tempered by
+  load-bearing; Th 6's unqualified singleton-boundary consequence was
+  REFUTED by the verify steward and REPAIRED at this pen (137.2): the
+  card now states Th 6's exact scope 3 ≤ k ≤ Q_{J+1}, with the
+  (3,1)→(4,3) nonsingleton stopping certificate carried in place —
+  Theorem 6 proper, R1, and the S-dominance addendum SURVIVED;
+  (realizability, CONVERGE's lead finding tempered by
   RESOLVE) L(6) — 6-banded rungs thinned to A-gaps ≥3 — is a PROVED
   cofinal all-scale-(LC) spine wholly inside the lossy band (band
   selection + Dirichlet, CV1-clean: needs 2^A FAR from 3^K, no
@@ -651,19 +708,28 @@ requirement on g2p)
 
 ## Open duties
 
-- **Grade the RETURNED verify_compositions docket — MERGED at 137.2
-  PREPARE, grading due THIS REVIEW** (report at
-  `.fractal/main.collatz.port.verify_compositions/report/verify_report.md`;
-  final labels in the 137.2 census above: C4 refuted-as-stated,
-  C1–C3+C5–C8 refutation-failed, (e)-dependency classifications on
-  C1/C3/C8 are this chain's to rule). Bears on promotion candidate #1
-  and the NatKR watch item; the C4 grading gates the L693–L695 mint.
-- **MINT L693–L695 CARRIED (ids in hand, FC6FC3D8; never expire
-  mid-block):** carried at 137.1 REVIEW with reason — the returned
-  verify_compositions docket bears directly on the bare-spine pair's
-  card statements (its C4 verdict touches the stopping-certificate
-  boundary claim); grade the docket first, then mint in order within
-  the nine (L684–L692 then L693–L695).
+- **verify_compositions docket GRADED (137.2 REVIEW, the pen).**
+  Verdicts accepted of record; grading records filed on BOTH audited
+  leads' verify surfaces (`bare_spine_composition/evidence/verify/`
+  — report adopted whole, world-references scrubbed — and
+  `anchor_transport_inventory/evidence/verify/`). C4 refuted-as-stated
+  ACCEPTED + REPAIRED at the pen (the card's Theorem 6 consequence
+  conformed to its stated scope with the counterexample in place).
+  (e)-rulings: C1(e) dependency-tier FAILS at live standing (L690
+  genuine premise, no card surgery); C3(e) dependency-tier under BOTH
+  filed readings (L601+L684–L690 in-statement premises — NOT the
+  definitional-material exception; conditionality as filed is exactly
+  right); C8(e) SPLIT (lemma proper passes; composed pincer/hatch
+  consequences dependency-tier).
+- **MINT L693–L695 CARRIED AGAIN (ids in hand, FC6FC3D8; never expire
+  mid-block), reason of record (137.2 REVIEW):** the C4 repair landed
+  only this pass — the bare-spine boundary sentence in its repaired
+  form has survived ZERO independent passes, and a claim row minted in
+  the same breath as its source's repair would self-certify the
+  repair. Next REVIEW mints in order within the nine (L684–L692 then
+  L693–L695) with the repaired sentence one pass old; if the next
+  steward docket can cheaply co-verify the repaired sentence, route it
+  there first.
 - **Post-merge grading intake queued:** scout 132.1
   `composed_deep_head_cap` route on L568 + 64.10/64.11 SURVEY filings
   (still unfiled at last read); upstream_hunter's
@@ -713,18 +779,20 @@ requirement on g2p)
 
 0. **mandatory_visit_supply_obstruction + zero_read_depth_persistence
    (filed 137.1)** — audit SURVIVED at this seat + triple in-chain
-   verification (byte-identical re-runs, CONVERGE's fully independent
-   code, RESOLVE's third implementation, this pen's fresh-rung
-   battery); the natural next docket for a fresh-context steward cycle
-   once verify_compositions' returned docket is graded and its lane
-   priced. The no-dip lemma and the read-free criterion are the
-   candidates with proof content; the census legs are exact
-   computation.
-1. **bare_spine_composition + anchor_transport_inventory** — the
-   verify_compositions steward's docket RETURNED (C4
-   refuted-as-stated, C1–C3+C5–C8 refutation-failed); grading
-   post-merge is the gate on this candidate — then the mint ranking
-   runs.
+   verification; the docket of MANAGE's conditional verify_supply
+   steward (the 137.2 plan's spawn, condition MET at this REVIEW —
+   grading on the record). The no-dip lemma and the read-free
+   criterion are the candidates with proof content. NOTE: clauses
+   2a/2b (the proved converse) and the 137.2 sibling lead are NEWER
+   than the docket as priced — the steward pins the post-REVIEW
+   commit with the 137.2 product visible-but-out-of-docket; the
+   converse closure + near_critical_read_supply are the NEXT docket
+   after this one (with the repaired bare-spine sentence).
+1. **bare_spine_composition + anchor_transport_inventory** — docket
+   GRADED (137.2): one survived independent hostile cycle each at the
+   accepted verdicts; C4 repaired at the pen. The mint ranking is
+   carried to next REVIEW (reason in Open duties); the repaired
+   sentence needs one independent eye before the rows freeze.
 2. **L690/L691/L692 (minted 61.8, proved | 0)** — each card's roadmap
    names its own next gate: a fresh-context audit of the
    card-to-lead statement pairing, then the kernel extensions (the L*

@@ -1,0 +1,10 @@
+MUTATION ACTIVE: designated_only
+[ok] keyhole-admissible threads = 100: 100
+[ok] designated-visit zero-read count = 92: 92
+[FAIL] ALL-VISITS zero-read count = 83 (not 92: the two quantifiers differ): 92
+[FAIL] all-visits zero set is a strict subset of the designated zero set: (92, 92)
+[ok] witness seeds are members of F (q = 2129 and q = 3072): (2129, 3072)
+[ok] both witnesses are zero-read under the ALL-VISITS quantifier: [2129, 3072]
+[ok] all-twin designated bases are (2517, 797, 1770): [2517, 797, 1770]
+[ok] witness step counts are 90 (all-plus) and 24 (all-twin): (90, 24)
+ALL-VISITS RECOUNT: FAIL checks=8 failed=['ALL-VISITS zero-read count = 83 (not 92: the two quantifiers differ)', 'all-visits zero set is a strict subset of the designated zero set']

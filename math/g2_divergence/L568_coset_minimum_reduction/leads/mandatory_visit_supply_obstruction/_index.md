@@ -114,7 +114,11 @@ block.
 residual-class membership, no shell kill, no Collatz implication, no
 all-rung supply theorem; nothing about rungs beyond the three enumerated
 (the growing-depth continuation lives on
-[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]).
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]];
+the finite-local zero also persists at near-critical rungs, by the
+universal boundary ray of
+[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index|near_critical_read_supply]]
+rather than this family).
 The zero lower bound is a statement about this finite family's designated
 and realized visits, not about the visits of any divergent orbit; the
 local completion-reading relation is not L568's residual-orbit reading, as

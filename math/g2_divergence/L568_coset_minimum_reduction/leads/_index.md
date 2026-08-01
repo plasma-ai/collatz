@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T22:34:59Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -132,7 +132,11 @@ Window continuity of the T-map makes dyadic-scale visits MANDATORY
 for every divergent orbit at every rung at or above its minimum
 height, and at those visits the whole read set is determined by
 the rung residue alone -- no functional, no selection freedom --
-with an exhaustive residue census at the base rung.  Tier-0
+with an exhaustive residue census at the base rung.  The read
+coordinate is carried at EVERY endpoint, dlog-free: one division
+gives the whole carry orbit, an exact head formula with defect
+eps in {0,1,2}, the endpoint-uniform parity law, and an exact
+interval decomposition of the per-endpoint count.  Tier-0
 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
@@ -199,6 +203,17 @@ Linnik dispersion and large-sieve averages, Graham-Ringrose
 Omega-constructions, effective x2x3 density -- cannot reach the pointwise
 per-rung object; obstructions and reopen conditions recorded so the ground is
 not re-walked.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index|near_critical_read_supply/]]: At near-critical rungs — (2^{v+1} - 1)|2^A - 3^K| < 2^A, exactly where
+zero_read_depth_persistence's no-dip lemma dies — the local supply law
+still fails: a universal principal-sheet boundary ray has zero reads
+at its designated height-A state and at every actual orbit visit, for
+every odd conductor, so near-criticality plus principal-sheet local
+admissibility does not force a read, and any surviving supply law
+needs a genuinely orbit-global gate.  Beside the refutation, an exact
+classification of every lowest-endpoint read: head/carry coordinate
+(h, B, j), converse parametrisation, exact multiplicity, and the
+weighted keyhole mass identity.  Tier-0 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/number_wall_certificates/_index|number_wall_certificates/]]:
 Open lead: the refuted t-adic Littlewood conjecture over
@@ -400,7 +415,11 @@ lowest set bit" -- so the depth census's 100 -> 37 -> 4 -> 2 collapse
 is the principal-sheet filter (-98 of 100) and not read extinction
 (+5 reading threads of 2048).  The hypothesis is sharp: an exact
 height-84 witness at the near-critical rung (84,53) reads at its own
-lowest set bit with carry 1.  Tier-0 author-recorded.
+lowest set bit with carry 1.  The family converse is a theorem
+(clauses 2a/2b): sub-top gap->=7 parameters read at every rung with
+D > 2^11, the 31 top-bit parameters read iff floor(Dg/2^w) is odd,
+and the four-conductor pooling is an artifact of the audit rungs.
+Tier-0 author-recorded.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/_index|zone_ii_statement/]]: Open lead: the dlog-anchor lattice makes the Zone-I/Zone-II
 boundary exact on the pinned transport spine, and all three

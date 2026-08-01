@@ -162,3 +162,17 @@ restore the index's HEAD bytes, then re-lint.
   `tmp/attack/`; ATTACK correctly resolved toward containment. Plans
   name the deployed step's scratch home (`tmp/attack/`, `tmp/converge/`,
   `tmp/resolve/`) and version inside it via `prev/` archiving.
+
+- **A bare backticked-path continuation line masks to blank at the
+  linter.** The wiki lint's wrapped-marker rule masks code spans and
+  resets its open-list state on (masked-)blank lines: a multi-line
+  bullet whose continuation line is ONLY a backticked path makes the
+  NEXT bullet read as a phantom list item ("Wrapped list marker").
+  Keep a word or punctuation outside the backticks on every
+  continuation line (`...` and / `...`,).
+- **Unary minus binds tighter than % in Python — audit-check class.**
+  `-(D*rho) % L` computes `[-D·rho]_L`, not `[-x]_D` for
+  `x = [D·rho]_L`; compose modular reductions in two explicit steps.
+  Fired in this seat's own first-pass audit check (the staged product
+  was right; the check was wrong) — when an audit check fails, decide
+  check-bug vs product-bug BEFORE touching the product.
