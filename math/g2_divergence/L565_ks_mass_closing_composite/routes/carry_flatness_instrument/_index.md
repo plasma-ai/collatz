@@ -162,3 +162,27 @@ cover it. The probe verdicts sharpen where the demand now points: the
 uniform all-weight 2-adic form of the flatness input is refuted, so the
 finite target is the weight-tilted completion inequality above, with the
 archimedean/moment leg untouched.
+
+**Owning-front grading.** ADOPT AS REWRITTEN — a placement verdict, not a
+tier promotion; tier-0 throughout. Rungs as graded: the uniform all-weight
+(F-2adic) flatness input is dead at its stated strength — the recorded
+prefix-code/Hamming obstruction forces collision excess
+`2^{(0.052824...+o(1))g}`, and that obstruction refutes neither (DECAY) nor
+the archimedean/moment leg (computational evidence plus the machine-audited
+candidate obstruction memo); the fixed-weight lemma is a candidate proof; the
+weight-tilted completion inequality is the live load-bearing remainder — a
+genuine new obligation, not something the old obstruction refutes. The route
+stays live as L565's repaired completion route, with no claim that (DECAY)
+has landed. What was and wasn't checked, exactly: the grading audited the
+rewrite against its own stated proof chain, lens (the completion pair —
+2-adic depth collision versus archimedean near-collision — and the `+1` in
+the self-affine carry recursion, which the ghost's digit law lacks) and
+fresh evidence, and re-ran the gate at all three grading seats
+(`evidence/main.py` exit 0, marker `OK: all five recorded verdicts
+reproduce`); the fixed-weight lemma's proof content — the cyclic-minimum
+bound `F >= binom(d-2,k)/(d-1-k)` and the Rényi-2 mixture step — was re-run,
+never proof-walked, at any seat. This placement verdict stands on an
+unwalked proof and is filed saying so. Provenance: scout-delivered rewrite
+(155.1 drain grading); verdict produced at ATTACK, held at CONVERGE,
+confirmed at RESOLVE — the scout's own grades were attributed inputs, never
+conclusions.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T06:55:53Z
+updated: 2026-08-01T09:37:19Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -82,7 +82,10 @@ machine-excludes every seed up to 10^6. LEMMA M: bounded square period in xi
 transports to bounded repetition demand in mu(xi), so THEOREMs A/E/V are
 provably silent there. THEOREM W: the regular paperfolding word has all
 square periods <= 7 (self-contained), so mu(pf) is a 2-automatic aperiodic
-admissible code beyond the whole repetition mechanism with exact seed
+admissible code with the repetition-demand mechanism (THEOREMs A/E/V)
+provably silent on it — though the equal-factor collision face fires on it
+(E = infinity), so the page has no completed target off the collision
+face — with exact seed
 -269/115 - (2/27) T_pf(128/243), T_pf(z) = 1/(1+z^2) + z T_pf(z^2): the
 corrected NSP target is nonempty and named, and the truncation route to it
 provably fails, leaving an exact Pade order/height bar. All candidate/tier 0.
@@ -116,7 +119,14 @@ depth-coordinate floor a formal consequence of the parity-coordinate
 B2 at A = 3. The firing functional E(d) names the face's exact reach
 {E = infinity}; for the (1/2,1/2)-Bernoulli reference measure
 E(d) < infinity a.e., so the face prices out and cannot close P5 at
-any sharpening of its constants. The Thue-Morse optimum: excess
+any sharpening of its constants. On the pair-balanced stratum the
+recurrence threshold is exact (7/(2c), c = (5 log2 3 - 7)/2) and an
+explicit aperiodic pair-balanced germ d* has E(d*) finite with both
+ends exact in log2 3 — a proved silence witness replacing the mu-null
+language. The weld identity RC1 collapses the whole block-power
+repetition board (A, E, Z, Z', V) into the face — each fires only
+where E = infinity — and the collapse is strict (the paperfolding
+germ). The Thue-Morse optimum: excess
 exactly ((35 - 15 log2 3)/2) R on the one-sided 2R-window at 3R.
 All tier 0 (author-recorded); prior-art reading owed.
 

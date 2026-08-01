@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-08-01T02:01:08Z
+updated: 2026-08-01T09:37:19Z
 ---
 
 # g2_divergence/div
@@ -230,10 +230,12 @@ plus lane only.
 the level-resolved run ledger is absolutely bounded --
 sum_{j>=2} j R_j 2^{-j} < 343000000 -- with every fixed polynomial
 moment finite. Run injection by maximality (L329), distinct values
-(L325(a)), and the per-window census N_j <= 8(j+1)2^{(138/139)j}
-over L683's dossier. Only the ledger: no L528 consequence, no
-divergent orbit asserted. The sharp-vs-conservative exponent audit
-gates any promotion. Map: T / Syracuse odd points.
+(L325(a)), and the per-window census N_j <= 8(j+1)2^{(139/140)j}
+over L683's dossier -- the conservative source-scope exponent, the
+pool9 ruling of record; the constant is recomputed at that
+exponent. Only the ledger: no L528 consequence, no divergent orbit
+asserted. Fresh whole-row verification owed before any promotion.
+Map: T / Syracuse odd points.
 
 ***
 

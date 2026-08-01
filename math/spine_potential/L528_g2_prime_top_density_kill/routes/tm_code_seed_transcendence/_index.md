@@ -167,3 +167,50 @@ Both first probes are executed and green (drivers re-run exit 0 via
 the convention joint is discharged; the remaining audit surface is
 the three-pen composition itself plus the all-k collapse and
 same-function candidate proofs above.
+
+## Owning-front grading
+
+**Verdict: both author-candidate memos HOLD** — a placement verdict,
+not a tier promotion; both remain tier-0 candidate proofs. The
+line-by-line audit ran at all three grading seats: walked line by
+line at ATTACK (the Mahler collapse
+`B_k = D_k/((1−z)(1+z^m))`, the all-prime denominator reduction, the
+exact Q2 error valuation `2r·2^{k−1}`, uniform rational-approximant
+bounds in both real regimes, the cross-numerator rate contradiction
+exactly when `2^{2r} > 3^s`); independently re-walked at CONVERGE
+(all four coprimality legs and the alternating-ratio bound
+re-derived, the corner constants exact); machine-witnessed and
+confirmed at RESOLVE (error valuation `r·2^k` and exact denominators
+`δ·(3^{5m} + 2^{rm})` at `(7,5)` and `(8,5)` for `k ≤ 4`).
+
+**Dependency correction, binding on any consumer.** The
+same-function memo is the theorem — irrationality at every
+`α = 2^r/3^s` with `2^{2r} > 3^s` — and the corner memo is its
+`(r,s) = (8,5)` worked specialization sharing the same formal
+collapse: a theorem and its worked specialization, never two
+independent proofs, and never citable as independent support.
+
+**No novelty language.** The Wang 2006 record above stands — a
+probable published match at the flagship point with the
+PRIMARY-SOURCE READ OWED. Neither memo files with novelty language,
+and whether the general `2^{2r} > 3^s` criterion is itself covered
+by Wang's hypotheses rides that same owed read. The
+series-definition correction recorded above (G vs F) was
+independently confirmed: the two series are affinely related over Q,
+so irrationality at a point transfers between them — the defect was
+presentational, never mathematical.
+
+**Scope of the audit.** The audits cover the two memos only — a
+point-family irrationality calibration for one function. The seed
+identity and the seed-to-`Φ` implication remain separate tier-0
+carriers, and the composed-chain audit (g2) stays the posed next
+probe.
+
+**Evidence rerun.** The route's gate (`evidence/run_suite.py`, the
+five-leg byte-stable suite) re-ran exit 0 with its marker
+`TM EVIDENCE SUITE PASS` at each of the three grading seats.
+
+**Provenance.** Scout-delivered route (155.1 drain grading); the
+verdicts above are the owning front's — produced at ATTACK, held at
+CONVERGE, confirmed at RESOLVE. The scout's own grades were
+attributed inputs to this grading, never conclusions.

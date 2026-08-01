@@ -1856,7 +1856,10 @@ expands as
 ```
 
 Therefore an eventually-zero reset stream is exactly an eventually
-constant-depth-2 word, already killed by R3.  A periodic `(u_k,r_k)` return
+constant-depth-2 word, already excluded by the branch maps' fixed-point
+corollary above (the letter-2 fixed point is `-5 < 0`, so no confined
+positive orbit has an eventually constant code — the constant-pattern
+case of Theorem B).  A periodic `(u_k,r_k)` return
 state repeats `X_k` and hence gives an actual periodic orbit (in particular
 a periodic letter word), covered by Theorem B's relevant arm.
 
@@ -3955,3 +3958,17 @@ residual is Z-number *shaped* but is NOT a Z-number condition: the
 correction term `2^{rho_K} sum_{j>K} 2^{-rho_j}` is convergent but not
 bounded by any fixed constant (it is `8` on the constant-reset word), so
 Flatto-Lagarias-Pollington-style results do not apply as stated.
+
+**OPEN ITEM — pool9 lot-e remainder (drain; owner: the gap_a lane's
+return merge).** Beyond the repaired reset-stream citation above, the
+pooled verification's lot e recorded findings on this route that are
+not yet consumed here: the F1′ claim refuted as stated (mod-27
+refutation), out-of-domain witnesses against F4, six machine-local
+absolute JSON paths in committed evidence outputs, and a clause-blind
+author gate. Shape: one grading pass at the owning lane's pen —
+consume or repair each finding on this page and its `evidence/` tree
+(paths made repo-relative), with the lane's own staged door proposal
+adjudicated in the same sitting. Price: about $30–50. Commissioning is
+barred under the wind-down order 2E4E09B6; the item is named intake
+for the gap_a merge. Nothing from the withdrawn C4 cylinder addendum
+is consumed here or may be.

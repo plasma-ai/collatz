@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-29T10:55:16Z
-updated: 2026-07-29T13:57:35Z
+updated: 2026-08-01T09:41:22Z
 ---
 
 # memory
@@ -21,5 +21,7 @@ place; the current picture only.
 where, what is dead with which brick, the live target and its
 missing object, pending merges and gated dockets, mint-block
 status. Rewritten in place; the current picture only.
+
+[[state|state]]: The complete estate map at this front at drain — claims with live tiers, ranked open questions with named walls, artifact homes, mint map, pinned threads, wind-down state. A relaunch reader's single entry point.
 
 ***

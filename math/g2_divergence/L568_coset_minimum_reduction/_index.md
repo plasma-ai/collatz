@@ -336,4 +336,16 @@ context, not consumption.
    verify-before-consume pass moved -- anchor_transport_inventory's lot
    was displaced from pool8 by the (T6) swap and now rides pool9; both
    waves' filings stay adoption-recorded, consumption-fenced behind that
-   lot.
+   lot. That lot has ruled (pool9, lot c): anchor_transport_inventory is
+   refuted-as-stated -- item 1's licensed-record iff fails at the exact
+   witness u = 3^5 = 243 between rungs (8,5) -> (19,12) (every unit and
+   budget filter passes while licensed membership holds only at the
+   target), and item 5's unqualified Zone-I consequence is contradicted
+   by the lead's own B = 2^128 - 1 full-reach row -- while the ambient
+   coordinate bijection with its inverse/lift/budget inequalities, the
+   collision decidability and six-rung census, the capped
+   canonical-offset counts, and the budget-reach lemma survived
+   refutation at the tier-0 pen (no promotion). The consumption fence
+   STANDS, sharpened: no consumer cites item 1's licensed-record iff or
+   item 5's Zone-I sentence; the surviving arithmetic stays
+   adoption-recorded at tier 0 until the lead's statement repair lands.

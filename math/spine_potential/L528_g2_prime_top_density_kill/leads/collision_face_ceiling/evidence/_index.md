@@ -6,14 +6,15 @@ desc: |
   complexity counts, an independent re-derivation of Proposition F's
   ingredients, the conversion lemma, and literal two-sided repeat
   checks; main.py is the exit-determining green gate. It runs all seven
-  drivers with pinned arguments, sends every report to a fresh temporary
-  directory outside evidence/ (nothing writes into evidence/ at run
-  time), and exits 0 iff every driver exits 0 and prints its verdict
-  lines.
+  gate drivers with pinned arguments, sends every report to a fresh
+  temporary directory outside evidence/ (nothing writes into evidence/
+  at run time), and exits 0 iff every driver exits 0 and prints its
+  verdict lines. explicit_witness.py (Theorem PB4's finite legs) is a
+  standalone eighth driver beside the gate.
 tags: []
 sources: []
 created: 2026-08-01T06:06:58Z
-updated: 2026-08-01T06:06:58Z
+updated: 2026-08-01T09:37:19Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/evidence
@@ -23,6 +24,8 @@ updated: 2026-08-01T06:06:58Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/evidence/ceiling_driver.py|ceiling_driver.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/evidence/collapse_check.py|collapse_check.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/evidence/explicit_witness.py|explicit_witness.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/evidence/independent_check.py|independent_check.py]]: ...
 
@@ -104,6 +107,19 @@ The drivers and their required lines:
   planted two-sided repeats, with past/future-context over-extension and
   sign mutations required to fail. Required:
   `PASS repeat-excess: 12 contexts, 18 divisibility checks`.
+
+One further driver is standalone, run directly rather than by `main.py`
+(~10 seconds; its report defaults to the system temporary directory, never
+under `evidence/`):
+
+- `explicit_witness.py [REPORT_JSON]` — Theorem PB4's finite legs in exact
+  integer arithmetic: the structure of `xi*` (zeros isolated, zero gaps
+  strictly increasing), the at-most-one-zero agreement lemma, the
+  anti-agreement bound, the certified-`gamma = 13211/10^5` run-bound sweep
+  returning `C0 = 35367/2500` exactly over 981,400 cases, the `n = 32`
+  tail threshold, the PB3-constant certificate `3^12 > 2^19` with
+  `floor(10^6 log2 3) = 1584962`, and the exhibited collision's exact
+  clocks `(N_300, D_240) = (1050, 600)`. Required: `EXPLICIT WITNESS PASS`.
 
 All scopes are finite identity and census checks only; no driver asserts an
 infinite exclusion and none carries an L528 conclusion.

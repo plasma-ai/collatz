@@ -11,10 +11,11 @@ desc: |
   lot grain by a blind steward (three lots): the quota-gap
   certificate and the door bridge refutation-failed (bridge
   one-way, conditional); the encoding-lemma lot refuted-as-stated
-  on ARTIFACT FIDELITY only (math core survived; the three
-  artifact defects repaired in place). The stage-(c) SAT gate
-  stands pending the quantified macro-step encoding lemma at
-  candidate-proof rung.
+  on ARTIFACT FIDELITY only (math core survived; wrapper and
+  rule-citation repairs stand, provenance and regeneration
+  commands remain an open provenance-debt item). The stage-(c)
+  SAT gate stands pending the quantified macro-step encoding
+  lemma at candidate-proof rung.
 tags: []
 sources: []
 status: open
@@ -193,18 +194,46 @@ legal-boundary arithmetic and counter semantics SURVIVED the attacks;
 the three false evidence assertions at the audited pin were (i) the
 fresh wrapper's doubled producer path, (ii) a source digest pointing at
 an untracked prior-node scratch path, (iii) two cited rule JSONs never
-committed (regenerable by design). All three REPAIRED in place at this
-filing: `run_fresh_stage_a.py` repointed (runs whole: 2,360 rows
-regenerated and validated, mutation teeth rejected),
-`source_sha256.txt` converted to an annotated provenance record,
-`ENCODING_LEMMA_AUDIT.md`'s citations corrected to the committed
-compact family + regeneration commands. The repaired lot's fidelity
-re-verification is verify-pool material (named, not self-promoted).
-The steward's disjoint keeper harness is adopted at
+committed (regenerable by design). Repair standing of record (the
+pool9 fidelity lot, lot d of the sealed five-lot docket):
+`run_fresh_stage_a.py` repointed, REFUTATION-FAILED -- it runs whole
+from the frozen artifact (2,360 rows regenerated and validated,
+mutation teeth rejected); the rule-JSON citations corrected to the
+committed compact family, REFUTATION-FAILED -- the replacements
+resolve, canonical hashes/counts pass, and bounded reconstructed
+invocations reproduce the committed compact files byte-for-byte;
+`source_sha256.txt` converted to an honest annotated provenance
+record, but the provenance itself REFUTED-AS-STATED at the
+commissioned strength -- no cited PDF exists in the frozen artifact,
+so the recorded digest cannot be recomputed from committed bytes; and
+the claimed regeneration commands REFUTED-AS-STATED -- only script
+names are on the page, and bare invocations fail at required
+arguments. The steward's disjoint keeper harness is adopted at
 `evidence/stage_b/verify_lots/` and re-runs clean from the filed
 location (lots 2–3: zero false leaves; lot 1: the false leaves are
 exactly the pin-state artifact defects, preserved as the refutation
-record).
+record), but it pins the pre-repair commit and none of its
+reproducibility findings gates its exit -- it verifies the old-pin
+mathematical core, never the later repairs.
+
+**OPEN ITEM — provenance debt (verify-docket shape; drain).** One
+steward, artifact-fidelity scope only (about $40–60; the pool9 report
+carries the shape, not a price). Shape and estimate only;
+commissioning barred under the wind-down order 2E4E09B6; the item is
+named intake for a relaunch. In dependency order: (1) resolve the
+source provenance -- commit or otherwise make resolvable the cited
+`rewriting-collatz.pdf` so its recorded SHA-256
+`93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`
+recomputes from committed bytes (the current record is an honest
+annotation of an unresolved gap, not a verifiable leg); (2) supply
+the regeneration commands verbatim and runnable -- the four bounded
+invocations of `literal_srs_smoke.py`, `full_typed_srs_smoke.py`,
+`binary_counter_smoke.py`, and `compact_typed_srs_smoke.py` with
+explicit rows/rules/output/timeout arguments (bare script names exit
+asking for required arguments); (3) a current-pin keeper leg whose
+exit gates all three repairs (the adopted keeper pins the pre-repair
+commit and its reproducibility findings are informational only). The
+223-rule mathematical core needs no re-audit under this item.
 
 What remains before stage (c): the quantified macro-step encoding
 lemma at candidate-proof rung (`ENCODING_LEMMA_AUDIT.md`'s candidate

@@ -277,3 +277,15 @@ negative control).
 **Filing question for the owning front, not for a detached seat:** this
 discharges a named conditional target of a live tier-0 row, so it may warrant
 its own claim row. No id is minted on this draft.
+
+**Ruling of record (pool9 pooled verification, lot a) — read before
+consuming the sharp exponent.** The sharp-vs-conservative question is
+ruled CONSERVATIVE at the consumer: the `138/139` route above is an
+internally correct integer certificate that no frozen, auditable source
+statement transfers to the source theorem, so
+[[g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] consumes
+this census only at the source-custody-safe exponent `139/140` (its
+displayed constant recomputed at that exponent; the tail majorant
+`277/278` re-certifies at `q = 140`). The sharp presentation above
+stands as candidate material at its stated rung; its evidence-gate
+repairs are named in L651's pooled-verification OPEN ITEM.

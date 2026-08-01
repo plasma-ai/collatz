@@ -89,6 +89,17 @@ ceiling is priced on
   B2 through the conversion lemma on the collision-face ceiling lead —
   so it earns no rung.
 
+The equal-factor collision wall's pricing covers the whole block-power
+repetition board, not one instrument: Corollary CG′ prices out the face
+itself, RC2–RC4 on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]
+collapse `A`, `E`, `Z`, `Z′`, `V` and every sharpening of their constants
+into the face's reach `{E = ∞}`, and Theorem PB4 there replaces the
+`μ`-null silence language with a named pair-balanced germ. This sharpens
+rung (i)'s collision wall and moves nothing on rung (ii); the two live
+objects below are untouched — they are exactly the instruments that do
+not route through an equal-factor collision.
+
 ## The two live objects (the open frontier)
 
 - **(a) The multi-context carry functional requirement.** An instrument

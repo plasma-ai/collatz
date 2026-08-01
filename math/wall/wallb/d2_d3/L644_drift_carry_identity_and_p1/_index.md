@@ -176,6 +176,19 @@ The refuted sqrt-composition remains dead. This repair is
 author-recorded and does not replace the owed fresh whole-row
 verification.
 
+POOL-9 CONSUMPTION-EXPOSURE NOTE (lot b of the sealed five-lot
+docket). The pooled fresh-context audit of L645 rules that its
+T8'(iv) word-only quarter-cut and its stated negative-arm identity
+consume L644(I) LOAD-BEARING at this row's tier-0, author-recorded
+standing -- neither proved locally there nor a same-batch result --
+so that consumption fails the evidence contract's dependency gate
+outright, and T8'(iv) is refuted-as-stated in part on exactly this
+citation (its stated proof also covers only the agreed prefix while
+the clause quantifies every run-opening row). Nothing in that pass
+audits or refutes (I) itself; this row stays tier 0 with its fresh
+whole-row verification owed, now with a named downstream consumer
+gated on it.
+
 SCOPE EXTENSION OF (I) (author-recorded). (I) is filed for every
 j >= 1 along an agreed itinerary. The exceptional set is in fact
 exactly one epoch per mismatch pair. Writing sigma_j for L645(T0)'s
@@ -253,7 +266,8 @@ C source (see the scan_ext_c page; ~minutes at -O3).
 - [x] Refuted sqrt-composition fenced loudly in the statement.
 - [ ] VERIFY DEBT: fresh-context adversarial verification owed —
   this claim enters the node's verify docket; tier 0 until that
-  pass lands.
+  pass lands. L645's T8'(iv) repair is gated on this row's (I)
+  (the pool-9 consumption-exposure note above).
 - [ ] OPEN (from the extension): prove that (I)'s failure set is
   exactly the spike set rather than merely containing it; the
   one-epoch-per-pair characterisation is machine-asserted on 524232

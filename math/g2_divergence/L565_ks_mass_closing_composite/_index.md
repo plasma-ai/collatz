@@ -227,13 +227,18 @@ to hold on any orbit.
 
 L565 remains a valid conditional theorem schema: none of its five hypotheses
 or implications is retracted.  Its stated conclusion
-`sum_j j R_j 2^{-j}<infinity`, however, is independently supplied on every
-divergent positive orbit by L651 (tier read live), using the per-window census
-and run injection with none of L565's clauses.  Therefore the five-clause
-financing program is retired **as a route to this conclusion**.  Its window
-classification remains usable only for a separately named non-ledger payoff;
-no carry-flatness/DECAY route may charge those clauses merely to re-buy the
-already discharged KS ledger.
+`sum_j j R_j 2^{-j}<infinity` is the target of L651 (tier read live), which
+supplies it on every divergent positive orbit using the per-window census and
+run injection with none of L565's clauses.  **Grading of record (pool9 pooled
+verification, lot a):** the retirement of the five-clause financing program
+rode L651's pinned sharp-route proof chain and is refuted-as-stated at that
+chain; L651's proof is restated in place at the conservative census exponent
+(139/140), and the retirement re-arms only when that restatement survives a
+fresh adversarial audit.  Until then the retirement is not of record; the
+fenced reading (no carry-flatness/DECAY route charges those clauses merely to
+re-buy the ledger L651 targets) stands as working advice at L651's tier-0
+standing, and the window classification remains usable only for a separately
+named non-ledger payoff.
 
 ## Roadmap
 
@@ -258,13 +263,14 @@ already discharged KS ledger.
   The re-scoped statement consumes none of them: hypotheses (1)--(5) name
   what a financed instantiation must prove, and the defect record prices
   why the current filings do not prove it.
-- [x] Conclusion financing delivered via
+- [x] Conclusion financing named via
   [[g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] (tier read
   live): the target sum_j j R_j 2^{-j} < infinity is supplied on every
   divergent positive orbit with none of hypotheses (1)--(5) -- the
-  independent-target-discharge section above. The five-clause program is
-  retired as a route to this conclusion only; L565 itself is neither
-  refuted nor stale.
+  independent-target-discharge section above, which carries the pool9
+  grading of record: the retirement re-arms only when L651's conservative
+  restatement survives a fresh audit. L565 itself is neither refuted nor
+  stale.
 - [ ]
   [[g2_divergence/L565_ks_mass_closing_composite/doors/composed_write_up/_index|composed_write_up]]
   (G1 -- discharges hypothesis (1)) -- retained for its named non-ledger

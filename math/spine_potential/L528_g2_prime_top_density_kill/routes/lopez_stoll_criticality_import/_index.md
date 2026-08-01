@@ -1,17 +1,23 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import
 desc: |
-  Audit-then-import route on an unpublished external claim:
-  Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref) Theorem 1
-  states a divergent trajectory of any zeta in Q_odd has ones-ratio
-  limit EXACTLY ln2/ln3. Infinite depth-{2,3} words have ones-ratio
-  in [2/3, 3/4] > log_3(2) and their realizers grow per block — if
-  Theorem 1 stands, no rational realizer of any such germ exists:
-  the immune-stratum family dies at once. The audit of the Sturmian
-  proof IS the route; no import before it survives.
+  Dead route (GRAVED): audit-then-import on an unpublished external
+  claim: Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref)
+  Theorem 1 states a divergent trajectory of any zeta in Q_odd has
+  ones-ratio liminf EXACTLY ln2/ln3 (the source's display (14) is an
+  underlined lim — a liminf, not a limit). Infinite depth-{2,3}
+  words have ones-ratio in [2/3, 3/4] > log_3(2) and their realizers
+  grow per block — a sound Theorem 1 would kill the immune-stratum
+  family at once. The audit IS the route, and it broke the proof:
+  the R-to-2-adic bridge infers aperiodicity of Phi(v) from
+  irrationality of Phi_R(v), an implication refuted by an explicit
+  coherent countermodel of the manuscript's own shape,
+  triple-witnessed at denominator bases 3^h, 5^h, 7^h. Verdict,
+  brick, and reopening conditions in the grave section; no import
+  lands. Theorem 1 itself is NOT claimed false.
 tags: []
 sources: []
-status: open
+status: dead
 created: 2026-08-01T06:58:00Z
 updated: 2026-08-01T06:37:47Z
 ---
@@ -30,6 +36,13 @@ and the exhaustive Rozier Lemma 2.4 replication j <= 14 (check F).
 Exit 0 at adoption.
 
 ***
+
+**Status: dead — GRAVED.** The posed audit is complete and the source's
+proof of Theorem 1 breaks at its R-to-2-adic bridge: verdict, brick, and
+reopening conditions in the closing grave section. The quotation of
+Theorem 1 below is corrected of record — the source states a liminf, not
+a limit — and the route's kill logic survives that repair unchanged; what
+dies is the import, on the broken bridge.
 
 An audit-then-import route: the strongest published-adjacent statement
 the prior-art reading surfaced, whose soundness would collapse the
@@ -53,10 +66,14 @@ strengths (h = ones among the first ℓ parity letters):
 3. **UNPUBLISHED manuscript.** López–Stoll, "The 3x+1 Periodicity
    Conjecture in R" (arXiv 2101.12747, v1 January 2021, no revisions,
    no journal reference as of this reading), Theorem 1: if the
-   trajectory of `ζ ∈ Q_odd` is divergent then `lim h/ℓ` EXISTS and
-   EQUALS `ln2/ln3`. The proof (§6, via Lemmas 18–26) runs through
-   the conjugacy map `Φ` evaluated over Sturmian words in R — the
-   same authors' published Integers 9 (2009) machinery.
+   trajectory of `ζ ∈ Q_odd` is divergent then `liminf h/ℓ` EQUALS
+   `ln2/ln3` — the limit symbol in the source's display (14) is
+   underlined (`\underline{\lim}`, a liminf, in both the arXiv API
+   abstract and page 6 of the pinned PDF), and the proof's trichotomy
+   (`>`, `<`, "the only remaining possibility") is valid only for a
+   quantity that always exists. The proof (§6, via Lemmas 18–26) runs
+   through the conjugacy map `Φ` evaluated over Sturmian words in R —
+   the same authors' published Integers 9 (2009) machinery.
 
 ## Why the strong form kills the immune stratum
 
@@ -67,8 +84,9 @@ infinite depth-{2,3} word has parity ones-ratio forever in
 `[2/3, 3/4]` and grows by a factor `≥ 9/8` per block — a realizer of
 an infinite germ is automatically a divergent orbit with
 `lim inf h/ℓ ≥ 2/3 > log₃2` (exactly: `9 > 8`). Theorem 1, if sound,
-forces every divergent rational orbit to the EXACT critical ratio
-`log₃2 < 2/3` — contradiction. Hence NO `ζ ∈ Q_odd` (integers
+forces every divergent rational orbit's liminf to the EXACT critical
+ratio `log₃2 < 2/3` — contradiction; the liminf form carries the kill
+as well as a limit form would. Hence NO `ζ ∈ Q_odd` (integers
 included) realizes any infinite depth-{2,3} germ: the full binary P5
 family dies germ-wise, at whatever standing the audited theorem
 earns. This subsumes the single-germ kill of
@@ -121,3 +139,58 @@ R-evaluated conjugacy series (the manuscript's own two completions).
 An import that survives audit still lands as an external candidate
 carrier — tiers are earned by this tree's own verification chain,
 never assumed from a manuscript.
+
+## Grave: verdict, brick, reopening conditions
+
+**Verdict: GRAVE. Brick: a theorem-level defect in the source's proof —
+not a refutation of its statement.** The pin: arXiv 2101.12747v1, PDF
+SHA-256
+`e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a`.
+
+In the proof of Theorem 1 (page 29 of the pinned PDF) the manuscript
+argues: "…which implies `Φ_ℝ(v) ∉ Q_odd`. From (15) and (16) it follows
+that the 2-adic `Φ(v)` is aperiodic." Its justification, given under
+(15), is: "If `Φ_ℝ(v)` is an irrational number, then the inverse limit
+`lim_← Φ_ℝ(v)` is a 2-adic integer which is aperiodic, because the
+irrational `Φ_ℝ(v)` does not admit an eventually periodic 2-adic
+expansion."
+
+A real irrational has no 2-adic expansion at all. The object that does
+is the diagonal `(Φ_ℝ(u^{(ℓ)}) mod 2^ℓ)_ℓ`, built from the *rational*
+partial sums — a different number. Equations (15)–(16) establish only
+the forward identification (if the real limit is in `Q_odd`, the two
+agree); the converse the theorem needs is false.
+
+**Countermodel, of exactly the manuscript's shape.** For each `k` let
+`q_k` be an odd power of three with `q_k > 2^{2k}` and let `p_k` be the
+largest multiple of `2^k` below `√2·q_k`, raising the exponent until the
+sequence increases. Then `p_k/q_k` is a monotone sequence of
+odd-denominator rationals with `p_k/q_k → √2` in `ℝ` (error `< 2^{−k}`)
+while `v₂(p_k/q_k) ≥ k`, so `p_k/q_k → 0` in `ℚ₂`; the tower
+`p_k/q_k mod 2^k ≡ 0` is coherent and its diagonal is `0 ∈ Q_odd`, with
+an eventually periodic expansion. Negating gives the manuscript's
+monotone-decreasing negative orientation unchanged. So a sequence of the
+declared shape has an irrational real limit and a `Q_odd` 2-adic
+diagonal. The brick is triple-witnessed: the same construction runs
+unchanged at denominator bases `5^h` (targeting `√2`) and `7^h`
+(targeting `√5`).
+
+**Reopen only on** (1) a proof that a rational 2-adic `Φ(v)` forces the
+convergent real series `Φ_ℝ(v)` to equal that same rational under the
+manuscript's hypotheses, or (2) a direct `ℚ₂` proof of the liminf
+criticality statement that does not pass through the real pseudo-orbit.
+
+**Scope, stated hard.** This graves the *import route*. It does **not**
+claim Theorem 1 false, and it does not touch Lagarias 1985 (2.31) or
+Monks–Yazinski Theorem 2.7(b), which remain the route's published
+lower-bound carriers. `evidence/ground_checks.py` still exits 0 with
+`ALL GROUND CHECKS PASS`; it checks only downstream arithmetic fixtures
+(`2/3 > log₃2` etc.) and gives the broken bridge no support.
+
+**OPEN ITEM — brick verification (drain).** One steward lot (about
+$60–100): fresh-context audit of the grave brick filed on this page,
+with `ground_checks.py` re-run (exit 0 required) and the brick's
+exact-arithmetic legs independently re-derived. Shape and estimate
+only; commissioning barred under the wind-down order 2E4E09B6; the
+item is named intake for a relaunch. The collision-face pooled docket
+does not carry this lot — verification lives here with the route.
