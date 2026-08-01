@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T08:39:48Z
+updated: 2026-08-01T10:19:01Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -45,9 +45,12 @@ entropy pinch behind one audit gap, with the census slice
 carries its named arms behind the deficit-partition fence (the
 N1/R2 deficit-sign family is vacuous on all of B/C, which are
 frequency-pinned thin); cell E splits into an archimedean-immune
-bounded-run steady face (the restricted Phi -> infinity kill) and
-an unbounded-run deep face with burst geometry; cells D/E carry
-structured gaps with owners. Tier 0.
+bounded-run steady face (the restricted Phi -> infinity kill; the
+block-power repetition family is priced off it whole — reach
+exactly {E = infinity}, mu-null — and the one sighted corridor is
+the kick-forcing monovariant) and an unbounded-run deep face with
+burst geometry; cells D/E carry structured gaps with owners.
+Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch/]]: Route: two candidate compositions on the band-locked corner subface.
 (I) A gap-one depth-{1,2} word band-locked at target 1 < c < c_*
@@ -126,13 +129,16 @@ third frontend: reload phases pull back to congruences on the pin
 DEFICIT, above the cylinder window. Any floor must respect the
 run-cluster overlap and quotient-reset dichotomy.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Inhabit the windowed-minimum door's empty repulsion axis at its base
-rung with published math: L548's F1 weld composed with the p-adic
+[[spine_potential/L528_g2_prime_top_density_kill/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Re-scoped by the owning front to a quoted-source base-rung
+candidate, unranked: L548's F1 weld composed with the quoted p-adic
 two-log lower bound (Bugeaud-Laurent 1996 Cor. 1 at (3;2,m), Chim
-2025 constants) gives an unconditional, family-cut-free windowed
-floor, machine-verified at 8 grid cells. Supplies a published
-partial Phi-trigger on f1-collapsed cells (the E-steady kill's named
-consumer shape). Two owed checks decide coverage.
+2025 constants claimed) would give a family-cut-free windowed
+floor. The driver checks the F1 identity and 8 grid cells exactly
+and evaluates the quoted bound as calibration only; the (3;2,m)
+source specialization and the Chim sharpening are unwalked and
+owed, and the consumer-coverage census has not run. If the owed
+checks land it supplies a published partial Phi-trigger on
+f1-collapsed cells (the E-steady kill's named consumer shape).
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
@@ -147,10 +153,11 @@ nothing; lead language throughout.
 statement v2(3^{D_j} m + B_j) = N_j + d_j for all j (identity I4,
 machine-verified with converse): seed-window-reading functionals
 "finer than positivity" are priced out at a named shape (the fifth
-wall W5). The surviving corridor is one object — the kick-forcing
-principle on the kicked contraction frac_{j+1} = (frac_j + tau_j +
+wall W5). The surviving corridor presently sighted is one object (a
+survey judgment, not a theorem) — the kick-forcing principle on the
+kicked contraction frac_{j+1} = (frac_j + tau_j +
 eps_j)/2^{d_j+1}, whose only sign inlets are the switch constants
--/+36 and eps_j > 0.
+-/+36 and eps_j > 0. Owning-front graded: I4/W5 core adopted.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction/]]: Dead route: the forced-window reduction of the DIV face to a
 windowed coset-minimum lower bound. Both pointwise deciders are
@@ -255,14 +262,20 @@ tautology, and the normalized floor is empirically false; the
 normal form stands, and the open content is a re-posed
 value-bearing dock.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import/]]: Audit-then-import route on an unpublished external claim:
-Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref) Theorem 1
-states a divergent trajectory of any zeta in Q_odd has ones-ratio
-limit EXACTLY ln2/ln3. Infinite depth-{2,3} words have ones-ratio
-in [2/3, 3/4] > log_3(2) and their realizers grow per block — if
-Theorem 1 stands, no rational realizer of any such germ exists:
-the immune-stratum family dies at once. The audit of the Sturmian
-proof IS the route; no import before it survives.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import/]]: Dead route (GRAVED): audit-then-import on an unpublished external
+claim: Lopez-Stoll (arXiv 2101.12747, 2021, no journal ref)
+Theorem 1 states a divergent trajectory of any zeta in Q_odd has
+ones-ratio liminf EXACTLY ln2/ln3 (the source's display (14) is an
+underlined lim — a liminf, not a limit). Infinite depth-{2,3}
+words have ones-ratio in [2/3, 3/4] > log_3(2) and their realizers
+grow per block — a sound Theorem 1 would kill the immune-stratum
+family at once. The audit IS the route, and it broke the proof:
+the R-to-2-adic bridge infers aperiodicity of Phi(v) from
+irrationality of Phi_R(v), an implication refuted by an explicit
+coherent countermodel of the manuscript's own shape,
+triple-witnessed at denominator bases 3^h, 5^h, 7^h. Verdict,
+brick, and reopening conditions in the grave section; no import
+lands. Theorem 1 itself is NOT claimed false.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer/]]: The bi-adic pincer on the moved corner: the word-computable carry
 residue at power-of-three conductors is pinned two-sidedly -- hop
@@ -368,13 +381,13 @@ collapse). Convention joint PINNED (nu = n* at 2^700); corner
 F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
 is candidate-proved. Non-promotable subclass ground.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead): the prefix-form transfer and the bulk reach
-fence. The residual transfer re-coordinatized to a first-collision
-index R_w(K) and a reach functional; the fence: almost every {P,Q}
-residual word has finite reach, so the transfer-only reading of the
-G-W1 firing demand is unsatisfiable on the residual bulk and the
-index supply re-scopes to the positional/digit disjunct. Measured
-profile: 291-bit reach ceiling near K = 320, negative by K = 500.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead), re-scoped by the owning front to the exact
+finite/profile fence; unranked as a theorem route. Certified
+content is the finite profile (291-bit reach ceiling near K = 320,
+negative by K = 500; L567 refinement, 408 collision pairs, 0
+violations). The bulk form — almost every {P,Q} residual word has
+finite reach via the 010-junction decoder transport — is a named
+proof obligation, not established here.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier already
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
