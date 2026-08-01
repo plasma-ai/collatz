@@ -7,12 +7,14 @@ desc: |
   HELD as one truth cell; supply docket accept-at-standing, the
   (e)-classification ruled), anchor_horn_split MINTED (per-shell split
   K_C<=>L526, K_A^{H1}<=>L527, K_A^{H2}<=>L528, tier 0), verify legs
-  adopted green. Scout RETIRED (f3e2ad05); 156.2 merges it, grades
-  L647 filings, fires DRAINED, finishes.
+  adopted green. Scout RETIRED and its terminal estate MERGED at
+  156.2 PREPARE (07b24640, clean, gates green): four L647 filings +
+  132.x L568 wave + 159.1 closeout aboard. Remaining: REVIEW grades
+  the intake, DRAINED radio, finish gate.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
-updated: 2026-08-01T06:28:51Z
+updated: 2026-08-01T07:05:00Z
 ---
 
 # state
@@ -511,6 +513,64 @@ requirement on g2p)
   ledgers of ONE rational) — the corner-word kill would become a
   coordinate-boundedness clause on the same surface as the shells.
   Unpriced; material for a PLAN, not a commitment.
+
+## 156.2 PREPARE census (integration + trajectories)
+
+- **Order of acts held:** state.md read whole (both pages), then
+  `fractal node list` — ALL FOUR children COMPLETED (scout now
+  terminal, $57.74 relaunch-session spend of $530; the other three
+  long merged). Pre-merge hash 95740bca.
+- **Parent merge "Already up to date"** — consistent (empty
+  `port..main.collatz` log; root DRAINED at 138.4 and holding, the
+  expected steady state). No sponsor re-launch order seen in git;
+  SYNC still owes the feed check before acting on the drain frame.
+- **SCOUT TERMINAL ESTATE MERGED (07b24640, `--no-ff`, clean, no
+  conflicts, nothing parked):** 75 files, +24,453. Contents: (1) the
+  FOUR L647 filings of record on
+  `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/`
+  — bridge_nu_integrality (rep-clock census + strict-deadline cargo
+  folded in as evidence assets), w_tm_witness_kill (Bugeaud–Yao at
+  (2,7,1,243), scope-honest single-word kill, AUDIT.md +
+  PAPER.sha256), lemma_ep_class_kill (L260 T2 backbone),
+  truncation_deviation_law (j≤24 census, compactness gap
+  in-statement) — all tier-0 lead language, each with the scout's own
+  SERVE-TO-OWNER retirement mark (L647 is g2's surface; nothing
+  adopted at its pen; routing named in its estate radio); (2) the
+  132.x L568-ladder wave now on mainline: `composed_deep_head_cap`
+  route, `fibre_itinerary_intersection` + `split_scale_repose` leads,
+  digit_fibre_count_estimate fence fold-in, battery_engine util;
+  (3) 159.1 closeout: rung-local epsilon lemma re-committed on
+  structured_strata_closure (sweep + independent verifier), SY-21
+  census-ceiling block on full_class_inventory_no_go with exact
+  checker; (4) scout memory/plans terminal (leads.md: every Q-row
+  carries a retirement mark; no deferred duty survives, per its own
+  terminal ledger — verified against the committed diff).
+- **Scout trajectory: COMPLETED ON TRACK, closeout exemplary** —
+  filings + serve-to-owner marks + preserved decisive cargo (Q-7's
+  PROOF_AUDIT + deadline_edge.json ride bridge_nu_integrality's
+  assets) + terminal ledger; retired per 2E4E09B6 at f3e2ad05.
+- **Grading intake for THIS REVIEW (the state's standing plan):**
+  the four L647 filings (serve-to-owner expected) + the
+  bridge_nu_integrality ↔ Lemma G convergence check (two independent
+  lines on one Φ-bounded ⟺ ν-integrality bridge: corroboration or a
+  defect one of them owns) + the two 159.1 closeout blocks on our own
+  L568-ladder surfaces (epsilon lemma, SY-21 ceiling). Then the
+  DRAINED radio and the finish gate — completion requirement 2 is now
+  satisfiable (scout retired on the record with leads graded at its
+  pen; our grade-of-the-grading is the remaining act).
+- **Residue/hygiene checks clean:** no illegal output homes in the
+  merged tree (assets/ + util/ only), no untracked residue, ledger
+  --check up to date, reflint clean, wiki update ×3 nothing, lint ×3
+  no issues. NOTE (ours, mechanical, non-blocking): L694 card desc
+  517 chars + empty evidence _index content — both pre-existing from
+  our 137.3 mint (merge did not touch spine_potential); trim at any
+  convenient pen.
+- **Large committed assets observed (grading-relevant, not
+  PREPARE's call):** `rung_shadow_deadline_edge.json` ~14.9k lines +
+  `deep_results24.json` + `rep_clock_results.json` under
+  `evidence/assets/` — committed data assets (legal home), cited by
+  the filings' mains; REVIEW's re-run judges whether the mains
+  actually recompute against them per convention 4.
 
 ## 156.1 PREPARE census (integration + trajectories)
 
