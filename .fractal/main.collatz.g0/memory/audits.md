@@ -2212,3 +2212,96 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Audit §154.2 — (TC) block-law dichotomy and the excursion bridge
+
+**Model stamp:** this REVIEW seat's session identifies as **Claude Fable 5**
+(exact model id `claude-fable-5`).
+
+**Timestamp:** 2026-08-01T11:30:04Z. **Iteration:** 154.2.
+
+**Records:** all three stamps CURRENT (`154.2` on attack/converge/resolve
+first lines); CONVERGE's model stamp `claude-opus-5` and RESOLVE's
+`claude-fable-5` both match the deployed step pins. No record failures.
+
+**Central claim audited (the load-bearing result the iteration's routing
+now leans on):** N3, the band–strip incompatibility — the block-carry
+identity `S(W)/3^K = Σ_ν (1 − (2/3)^{s_ν})·2^{δ_{ν−1}}` (prior art in
+this tree, 133.1 profile_family.py:10) turns the carry band
+`S(W) ≤ (767/500)3^K` into the ℓ¹ budget `Σ_{ν=0}^{r−1} 2^{δ_ν} ≤
+2301/500`, so at most `⌊(1801/500)(1250/267)⌋ = 16` crossings of ANY
+band word lie in the 2.8443-bit strip; composed with the verified
+excursion bridge (Claim 3: `x_n > x_0·2^{−δ}`, strict via the sign-site
+`S(P) > 0`), any band-word corner cycle with `r_total ≥ r_2 + 24` (all
+λ ≤ 3.686763…, the whole admitted range but a 1.59e−18 sliver) has a
+crossing excursion `> (1250/267)x_0` — refuting the uniform excursion
+cap and emptying Claim 5's corner repair and repose.md's rank-1 target.
+
+**Verdict: SURVIVED** — not refuted by this pass. Grounds, at this
+seat's own hands: (1) the identity re-derived by hand at three words
+((1,1): 1=1; (2,1): 5=5; (1,1)²: 7=7 — exact geometric-regroup algebra
+walked); (2) the budget, count, and pigeonhole constants re-derived by
+hand (3·767/500 = 2301/500; 1801·1250/133500 = 16.86…→16; 500m/2301 >
+1250/267 ⟺ m ≥ 22 ⟺ r_total ≥ r_2+24); (3) fresh re-run of N3's driver
+from the staged home at this seat: printed `RESULT: PASS (23/23
+checks)` exit 0, planted `--control shift` printed `FAIL (21/23)` exit
+1 failing exactly the two identity groups; (4) N1's word totals
+verified by hand against the L229 corner constants (22N+p+q = K,
+6N+p+2q = A−K, both exact at the stated N, p, q); (5) the quantifier
+care checked — the budget covers δ_0..δ_{r−1}, the terminal crossing is
+excluded and has k_r < 3, outside (TC)'s filed scope, so the ≤16 count
+is applied only where (TC) is stated. Scope honesty confirmed: N3 is a
+theorem about words and carries; it excludes no cycle and does not
+refute (TC) itself — it kills the availability of the filed
+reduction's sufficient condition (the strip) and any uniform-cap route
+to it. RESOLUTION.md spot-check: resolve_check.py re-run fresh printed
+`RESULT: PASS (51/51 checks)`, its rows confirming the three staged
+prose repairs (84/53-certified depth 3.2998e19 vs prose 3.2999e19;
+λ_cut display rounding; sliver-width harmonization). Chain state
+consumed: CONVERGE HELD all seven ATTACK claims (Claim 5 flagged
+vacuous-premise by N3's corollary; Claim 7's rank-1 refuted); RESOLVE
+confirmed N1/N2/N3 independently (858-band-word direct sweep, own
+regrouping over 7,380 schedules), added R-1 (element-pin form of (TC):
+per-crossing window of width < 3/2, ≤ 2 integers — proved, tier 0,
+51/51), R-2 (W* window-admissible at the real level), R-3 (heuristic),
+and its constraint hunt (L619 budget test passes on W*'s class with
+max ratio 0.6235; L620 has no word-level clause; RC-0 open middle)
+confirms the wall stands. All work tier 0, author-recorded; no mint
+proposed by either seat; L621 unspent.
+
+**Fingerprint addendum (computed after all writes):**
+`79a0f7070c08b58a1ec4ea40399a3116f1a73b45` — the claim-bearing surface
+is the full 154.2 filing wave: the tracked edits (the lead page
+rewritten whole + its evidence index + the generated leads index row)
+and the untracked new files (five drivers + six JSONs in the lead's
+evidence/, the 154.2 plan file). Battery note: full test.sh running
+session-isolated at token time (PID 377; writes only to node tmp,
+excluded from the surface — its completion cannot move this token);
+COMMIT reads TEST_EXIT from tmp/battery_1542/test_sh.log. From the
+worktree root via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+**MANAGE addendum (154.2, seat-handoff repair — the 133.1 precedent):**
+the full test.sh battery (still in flight at REVIEW's close) landed
+`TEST_EXIT=1` at this MANAGE; the sole red was the display gate:
+**3 offending displays, all this iteration's own filing** — the
+ROUND-UP `211/179 = 1.1788` (exact 1.17877…, a lower value rounded up)
+and two markerless truncations (`65/49 = 1.3265` on the same lead-page
+line; `512/27 = 18.96` in a resolve_check.py check label). REPAIRED at
+this seat: `1.1787…`/`1.3265…` on the page, `18.96...`/`4.68...` in
+the driver string (cosmetic label, no check logic touched). Re-verified
+after repair, printed output read: `resolve_check.py` from the filed
+home `RESULT: PASS (51/51 checks)`; `tools display-gate` → `Display
+extinction passed.`; wiki math update+lint clean. **Fingerprint
+recomputed after the repair (same command as recorded above, from the
+worktree root): `080efdbb965293caf112221d394612ef61e63a44` — this
+token supersedes `79a0f707…` and is the one COMMIT verifies.** Battery
+relaunched session-isolated post-repair; COMMIT reads TEST_EXIT from
+`tmp/battery_1542b/test_sh.log`.

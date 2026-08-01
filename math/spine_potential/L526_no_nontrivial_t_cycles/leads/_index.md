@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-08-01T08:59:47Z
+updated: 2026-08-01T11:37:38Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -392,22 +392,27 @@ count r (r + 1 collapse monomials), not the metric area.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) -- the localization the tier-1
 universal-prefix lemma needs before it can be invoked on an MCLD
-residual cell -- is not a missing localization theorem. Given the
-live-target band S(w) <= (767/500) 3^K and the cell-spectrum floor
-S(P) >= 3^f - 2^f, the exact split identity
-S(w) = 3^k S(P) + 2^n S(V) caps the tail carry and reduces (TC) to a
-ONE-SIDED DISCREPANCY BOUND on the crossing prefix:
-with delta_r = n_r - f_r log2 3, (TC) holds whenever f_r >= 2,
-k_r >= 3 and delta_r > -log2(1250/267) = -2.2270, while the companion
-delta_r <= log2(767/500) = 0.6173 is already forced by the band. The
-height branch is unconditional for f_r >= 2 (exact rational sign
-computation); only the support branch carries the threshold. (TC) is
-therefore automatic whenever f_r < 1.7095 r + 3.8071, and requiring
-the strip at every crossing of the collapse band is a
-bounded-remainder condition on the halving necklace -- the family of
-L367's Christoffel clause, weaker than 1-balance so no kill follows.
-Both filed (TC) countermodels are band-inadmissible, and for the
-affine one the band is exactly the repair. Tier 0.
+residual cell -- reduces, via the exact split identity
+S(w) = 3^k S(P) + 2^n S(V), to the ONE-SIDED DISCREPANCY BOUND
+delta_r > -log2(1250/267) = -2.2270 inside the band-forced strip
+delta_r <= log2(767/500) = 0.6173. The block-law dichotomy is
+DECIDED, branch (b): the whole-word block law plus the upper edge
+force nothing -- explicit band-admissible families breach the lower
+edge unboundedly, including one word W* at the actual corner cell
+carrying the full carry band, window-admissible at the real level.
+Stronger, a THEOREM: the band and the strip are quantitatively
+incompatible -- the block-carry identity turns the band into the
+l^1 budget sum 2^{delta_nu} <= 2301/500, so AT MOST 16 crossings of
+any band word lie in the strip, a universal constant; composed with
+the strict excursion bridge x_n > x_0 2^{-delta} this refutes the
+uniform (1250/267)-excursion cap for every corner cycle with
+r_total >= r_2 + 24 (all lambda <= 3.6867... but a 1.5864e-18
+sliver). The surviving obligation is (TC-EXISTS) -- one usable
+strip crossing among the <= 16, a tail-local question -- and, in
+element form, the per-crossing near-integrality pin
+x_{n_r} in (H_r - mincap/3^k, H_r], a window holding at most two
+integers: g1's integrality core, not a word-balance condition.
+Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/three_gap_rotation_port/_index|three_gap_rotation_port/]]: Dead: the naive three-distance port of the displacement demand --
 "the universal ladder near the window is locally an {n alpha}

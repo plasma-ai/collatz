@@ -1,0 +1,244 @@
+{
+  "band": {
+    "cap": [
+      767,
+      500
+    ]
+  },
+  "breach": {
+    "r2_depth_bits_lower_bound": [
+      1748932144702525313680,
+      53
+    ],
+    "r2_lambda": [
+      3794395290110766689,
+      1394395290110766689
+    ],
+    "r2_residual_k": 53856407268967928696,
+    "worst_band_cell_a": 9,
+    "worst_band_cell_k": 3
+  },
+  "checks": [
+    {
+      "detail": "K=205632218873398596256, A=325919355854421968365",
+      "name": "corner (K,A) is the L229 ledger row's (q',p')",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "name": "lead page records theta in (1, 1001/1000)",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "name": "lead page states the support threshold as -log2(1250/267)",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "name": "lead page states (TC)'s hypotheses f_r >= 2, k_r >= 3",
+      "pass": true
+    },
+    {
+      "detail": "",
+      "name": "MCLD pins r_2 = ceil((2A-K)/8)",
+      "pass": true
+    },
+    {
+      "detail": "41470607017",
+      "name": "E literal carry S(E) = 41470607017",
+      "pass": true
+    },
+    {
+      "detail": "41470607017/31112624153",
+      "name": "E fixed-point magnitude u",
+      "pass": true
+    },
+    {
+      "detail": "1/5",
+      "name": "(1,2) fixed point v = 1/5",
+      "pass": true
+    },
+    {
+      "detail": "2^5=32 vs 3^4=81",
+      "name": "increment sign of block (4,1)",
+      "pass": true
+    },
+    {
+      "detail": "2^4=16 vs 3^3=27",
+      "name": "increment sign of block (3,1)",
+      "pass": true
+    },
+    {
+      "detail": "2^2=4 vs 3^1=3",
+      "name": "increment sign of block (1,1)",
+      "pass": true
+    },
+    {
+      "detail": "2^3=8 vs 3^1=3",
+      "name": "increment sign of block (1,2)",
+      "pass": true
+    },
+    {
+      "detail": "96 (N,p,q,order) rows, exact Fractions",
+      "name": "closed form matches the literal carry sum on every small analogue",
+      "pass": true
+    },
+    {
+      "detail": "10654918107624775853",
+      "name": "q = 16N - (2K-A) is positive and >= 10",
+      "pass": true
+    },
+    {
+      "detail": "62977300765773820403",
+      "name": "p = (K + 2K - A) - 38N is positive",
+      "pass": true
+    },
+    {
+      "detail": "205632218873398596256",
+      "name": "schedule has exactly K ones",
+      "pass": true
+    },
+    {
+      "detail": "120287136981023372109",
+      "name": "schedule has exactly A-K zeros",
+      "pass": true
+    },
+    {
+      "detail": "109632218873398596256",
+      "name": "crossing count r_total = K - 16N",
+      "pass": true
+    },
+    {
+      "detail": "55775811604430667560",
+      "name": "r_2 = ceil((2A-K)/8) = 55775811604430667560",
+      "pass": true
+    },
+    {
+      "detail": "55775811604430667560 <= 109632218873398596256",
+      "name": "the collapse band is nonempty: r_2 <= r_total",
+      "pass": true
+    },
+    {
+      "detail": "1.875655",
+      "name": "whole-word rate K/r_total is inside the band's lambda range",
+      "pass": true
+    },
+    {
+      "detail": "1.533163011 < 1.534000000",
+      "name": "carry band: exact upper bound on S(W)/3^K is below 767/500",
+      "pass": true
+    },
+    {
+      "detail": "6990303992644129259/8351731451867168768000",
+      "name": "band margin is a positive exact rational",
+      "pass": true
+    },
+    {
+      "detail": "E falls, G and R rise",
+      "name": "upper edge: max crossing discrepancy is the final one (monotone phases)",
+      "pass": true
+    },
+    {
+      "detail": "1001/1000 < 767/500",
+      "name": "upper edge: log2(theta) < log2(767/500), i.e. 1001/1000 < 767/500",
+      "pass": true
+    },
+    {
+      "detail": "55775811604430667560 > 36000000000000000000",
+      "name": "every band crossing lies after the E phase (r_2 > 6N)",
+      "pass": true
+    },
+    {
+      "detail": "q=10654918107624775853",
+      "name": "last three blocks are (1,2), so the last k>=3 cell is (3,9)",
+      "pass": true
+    },
+    {
+      "detail": "18.962963 >= 4.686330",
+      "name": "worst band crossing r_total-3 breaches: 2^9/3^3 >= (1001/1000)(1250/267)",
+      "pass": true
+    },
+    {
+      "detail": "monotone G/R phases certified above",
+      "name": "hence every band crossing with k_r >= 3 breaches (delta increasing)",
+      "pass": true
+    },
+    {
+      "detail": "3^53=19383245667680019896796723 > 2^84=19342813113834066795298816",
+      "name": "log2(3) > 84/53 certificate",
+      "pass": true
+    },
+    {
+      "detail": "j=19775811604430667560, p=62977300765773820403",
+      "name": "r_2 falls inside the G phase (j <= p)",
+      "pass": true
+    },
+    {
+      "detail": "1748932144702525313680",
+      "name": "dip depth at r_2 exceeds 3 bits (84 f - 53 n >= 159)",
+      "pass": true
+    },
+    {
+      "detail": "3.299872e+19",
+      "name": "dip depth at r_2, in bits (exact lower bound)",
+      "pass": true
+    },
+    {
+      "detail": "53856407268967928696",
+      "name": "residual cell at r_2 has k_r >= 3",
+      "pass": true
+    },
+    {
+      "detail": "lambda = 2.721176",
+      "name": "odd rate at r_2 is inside the bite range (1.7095, 3.6868]",
+      "pass": true
+    }
+  ],
+  "control": null,
+  "corner": {
+    "A": 325919355854421968365,
+    "K": 205632218873398596256,
+    "r_2": 55775811604430667560
+  },
+  "failures": [],
+  "sources_sha256": {
+    "lemmas.md": "27dae15224d2e447fdebc40949d286e6004dbb584db32910bf8db95c5f1aab3e",
+    "mcld_program": "e211d9710615c45a819036cb28c8fed68708f103558efef91aceaf44a6e0a60c",
+    "tail_cap_lead": "741a31edc4aad2734120fde61089da4103f7f254605adff7cbd65af31f50f8c8"
+  },
+  "verdict": "PASS",
+  "word": {
+    "N": 6000000000000000000,
+    "macro_E": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "order": "E^N (1,1)^p (1,2)^q",
+    "p": 62977300765773820403,
+    "q": 10654918107624775853,
+    "r_total": 109632218873398596256
+  }
+}

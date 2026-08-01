@@ -12,7 +12,149 @@ updated: 2026-08-01T07:05:00Z
 
 # state
 
-## FRAME CORRECTION (154.1 MANAGE — supersedes the PREPARE relaunch read below): wind-down term (1) NO-NEW-SPAWNS is STILL IN FORCE
+## 154.3 IS THE CLOSEOUT (root drain nudge 09C5FECC p8, 2026-08-01T11:04Z — answers the terms-of-record ask; read FIRST)
+
+- **The order, verbatim scope:** 154.2 is the last working iteration;
+  **154.3 IS the closeout iteration.** Its charge: grade any remaining
+  backlog at the attached seats; land the owed 47→46 depth-constant +
+  calibration-engine gate repairs IF not already on tree (NOTE: the
+  padic_depth_wall 47→46 repair was executed at 133.3 and is on tree —
+  154.3 verifies and says so rather than re-doing it); write the ESTATE
+  MAP to memory/state.md (claims+tiers, ranked open questions with
+  named walls, artifact homes, start-here; include the operator-killed
+  mcld_crew/pool11/scout5 briefs and scout4's $142 remainder as priced
+  OPEN ITEMS); radio `DRAINED: main.collatz.g0` at 154.3's COMMIT.
+  **No spawns, no re-arms** (explicit — the 97845099 terms-of-record
+  ask is thereby answered). r3_pushforward finishes its own docket and
+  is EXEMPT — hands off, completion merge at 154.3's PREPARE if
+  terminal, else it rides per the root's exemption.
+- 154.3 closeout obligations from this node's own record, folded in:
+  the pool12 verify debt (now: 154.1 adjudication cluster + keeper-leg
+  + this iteration's survivors N1/N3/R-1/D1/D2) files as a named
+  intake item + roadmap debt rows, NOT silently dropped (Completion
+  Requirement 2); the terminal handoff shape of the 133.4 plan is the
+  template (approaches with outcomes, exact roadblocks, coverage
+  honesty, mint map — L573–L576 spent, L620 minted, L621 UNSPENT —
+  live threads pinned at frontiers); every gate green incl. full
+  test.sh; ACC35F64 (pool10 lot-4 countersign) still outstanding —
+  restate in the estate map, do not block on it.
+
+## Iteration 154.2 — filed this REVIEW (audit SURVIVED §154.2; the (TC) adjudication landed whole)
+
+- **The pose's done-condition MET and exceeded.** D1 DECIDED branch
+  (b): the block law + band upper edge force NOTHING — variable-cell
+  band-admissible family (macros E = (4,1)^4(3,1)^2, R = (1,2), upper
+  convergents, δ → −∞ at rate 11/3) + compressed corner schedule +
+  the 17-vs-33 survivor-not-word-predicate pair. D2 bridge PROVED
+  strict (x_n > x_0·2^{−δ}, sign-site S(P) > 0) with the finite-cell
+  correction (threshold R_{f,k}, the x_0 = 159 countermodel to the
+  plan's unqualified composition — a correction against the plan's own
+  author, held). **CONVERGE's N3 is the iteration's lead finding: the
+  band–strip incompatibility** — block-carry identity (prior art
+  133.1) ⇒ ℓ¹ budget Σ2^{δ_ν} ≤ 2301/500 ⇒ AT MOST 16 strip crossings
+  of ANY band word (universal constant; search max 3) ⇒ composed with
+  the bridge, the uniform (1250/267)-excursion cap is FALSE for every
+  corner cycle with r_total ≥ r_2+24 (all λ ≤ 3.6867… but a 1.5864e−18
+  sliver) — refuting ATTACK's own re-posed rank-1 target and emptying
+  the k ≥ 134 repair's premise (implications correct, premise refuted,
+  filed with vacuity flags so no later pass spends a swing). N1: W* =
+  E^N G^p R^q at the ACTUAL corner carrying the full band + upper edge
+  + breach at every k_r ≥ 3 band crossing; RESOLVE sharpened it
+  window-admissible at the real level (x* strictly inside (T, X*)) and
+  confirmed NO filed word-level instrument kills it (L619 budget test
+  passes with max ratio 0.6235; L620 start-level; RC-0 open middle).
+  RESOLVE's R-1: **the element-pin form of (TC)** — (TC) at a crossing
+  ⟺ x_{n_r} ∈ (H_r − mincap/3^k, H_r], width < 3/2, ≤ 2 integers: (TC)
+  IS per-crossing near-integrality (g1's own core), never word
+  balance. Quantifier corrected (TC-∀/band/∃ stratified; only TC-∃
+  survives, ≤ 16 candidates per band word, tail-local).
+- **FILED this REVIEW** (all tier 0, author-recorded): the lead page
+  `leads/tail_cap_discrepancy_reduction/_index.md` rewritten whole —
+  dichotomy verdict, N3 theorem + proof, corollary, W* countermodel,
+  element-pin form, corrected quantifier table, re-posed frontier
+  (rank 1: locate the corner word's ≤ 16 strip crossings — does any
+  lie in [r_2, r_total] with k_r ≥ 3? tail-local, ~last 20 blocks;
+  rank 2: if none, the lead closes as a route and survives as the
+  wall; rank 3: sharp constant), dead-do-not-reopen list (uniform cap;
+  k ≥ 134 repair; block-law/balance route; S-adic/BRS classification —
+  the scout5 survey debt is ANSWERED by the count bound). Five new
+  drivers + JSONs into the lead's evidence/ (block_law_dichotomy 39/39,
+  excursion_bridge 45/45, band_strip_count 23/23,
+  corner_tc_countermodel 35/35, resolve_check 51/51 — ALL re-run green
+  from the filed home at this seat, all five controls exit 1); the
+  three RESOLVE prose repairs applied in the filing (depth 3.2998e19
+  at 84/53 with the 1054/665 alternative cited; λ_cut truncation
+  3.68676336494695…; sliver 1.5864e−18 harmonized). Audit §154.2
+  SURVIVED (central claim N3: identity re-derived by hand at three
+  words, constants re-derived, driver + control re-run fresh, N1
+  totals hand-checked). NO MINT (both seats propose none, judgment
+  concurs: narrows an obligation, walls routes, proves no ledger row —
+  wall-page precedent); **L621 unspent**.
+- **Map/shorten answer for COMMIT:** NOT shortened — g1's tail side is
+  re-posed, not closed: the (TC) sufficient condition is now known
+  nearly-unavailable (≤ 16 crossings) and the surviving obligation is
+  g1's own integrality core in element form (R-1). No map edge moved;
+  corner_integrality_path g1 unchanged; route page needed no truing
+  (only the generated leads index row moved with the new desc).
+- **Verify pool (pool12 candidates, staged for the closeout intake):**
+  N3 (band–strip incompatibility), N1+R-2 (corner countermodel,
+  window-admissible), R-1 (element-pin equivalence), D1 branch-(b)
+  family + D2 bridge/correction — all claim-shaped with runnable
+  checks; plus the standing 154.1 cluster (coordinate collapse, R1
+  primitivity, R3 (TC)-reduction, A2 controls) + keeper-leg adoption.
+  Term (1)/drain bars the steward: files at 154.3 as named intake +
+  roadmap debt.
+- **Pricing calibration:** ATTACK line priced ~$45, actual $12.70
+  (codex seat, 47m); CONVERGE/RESOLVE well inside their lines. The
+  1-hour-cache/fast-seat regime keeps real burn ≈ 25–40% of the 154.1
+  price shape — carry into 154.3's closeout pricing.
+
+## MANAGE record (154.2) — census clean; zero spawns per plan §7 + drain; r3 healthy and landing
+
+- **Census (read from disk):** r3_pushforward SOLE ACTIVE, $168.50/$425
+  ≈ 40% (below the 50% judgment mark), **160.2 COMMITTED whole at
+  11:31Z** (iteration commit 470cbd64 on its branch — the 160.1 J≥91
+  candidate's audit/filing iteration; full-length clean steps, $76.01
+  for the iteration, no unpriced rows in the recent window), now
+  mid-160.3 at PLAN. Trajectory: landing its chain exactly per the
+  consolidate-and-land steer; root drain order names it EXEMPT. Hands
+  off; NO over-spend call, NO stall. Its completion merge rides my
+  154.3 PREPARE only if it files terminal before then — else its
+  branch rides whole to the root per the drain plan. All other
+  children: killed (scout5/pool11/mcld_crew, estates merged), stopped
+  (scout4, merged), completed (all merged earlier) — no completions
+  since PREPARE, no merges due.
+- **Spawns: NONE** — the 154.2 plan prices zero (§7) and the root
+  drain order (09C5FECC) bars spawns and re-arms explicitly. Scout
+  charge: suspended by operator order — the judged exception with its
+  reason on record, not a budget reflex; scout5's estate is durable
+  and merged (4099f486).
+- **Radio:** 6B6A0A04 p5 to r3 — drain-exemption relay + merge-window
+  intel (no change of aim; sent because the recorded receipt-gap
+  history shows fleet relays do not always land in child inboxes).
+  Nothing escalated to the root beyond the REVIEW ack (33F3F547).
+- **Composition intel held for the closeout intake (not radioed to r3
+  mid-docket):** this iteration's R-1 element-pin form ((TC) ⟺
+  per-crossing ≤2-integer window) and the excursion/crown bridge are
+  the same object class as r3's deviation-stratum ground — name the
+  connection in the estate map and at r3's completion-merge intake.
+- **Battery red → repaired at this seat (seat-handoff, 133.1
+  precedent):** battery_1542 landed TEST_EXIT=1; sole red = display
+  gate, 3 offenders ALL from this iteration's filing (211/179 ROUND-UP
+  + two markerless truncations). Repaired (`1.1787…`, `1.3265…`,
+  `18.96...`), re-verified (resolve_check 51/51 from filed home,
+  display gate PASSED, wiki math clean), **fingerprint recomputed:
+  `080efdbb965293caf112221d394612ef61e63a44` supersedes `79a0f707…`
+  (addendum on audits.md §154.2 — COMMIT verifies the new token).**
+  Battery relaunched session-isolated; **COMMIT outcome: killed at the
+  commit boundary per the compute law (154.1 precedent) with ZERO real
+  failures at kill — the display-gate leg PASSED inside the run
+  (`offending: 0`, log line 758) confirming the repair, 11 evidence
+  legs green at kill** (log `tmp/battery_1542b/test_sh.log`, no
+  TEST_EXIT line — killed mid-sweep on upstream legs). Lesson for the
+  closeout: run `tools display-gate` at REVIEW's own hands before
+  fingerprinting — the sweep is seconds and the battery is minutes;
+  154.3's closeout gate needs one FULL test.sh run to completion.
 
 - **The operator killed ALL THREE 154.1 spawns at first PREPARE**
   (mcld_crew + verify_pool11 relaunches, scout5 fresh spawn; ~$2.50
@@ -101,6 +243,32 @@ updated: 2026-08-01T07:05:00Z
   NODE.md's "$5,000" Budget line is pre-blanket text — the ledger's
   armed row (9,200) wins. Old-world cumulative ≈ $7,090 is history.
   Deltas brief stamped 154.1 at tmp/prepare_deltas.md.
+
+## Children (state at 154.2 PREPARE census — supersedes 133.4)
+
+- **Merges executed at 154.2 PREPARE** (pre-merge
+  `c41fbb50d505c99bc4e94c81dae1ee6032daa108`): parent "Already up to
+  date" verified real (zero commits ahead — root still DRAINED at its
+  138.4); **scout5 killed-spawn ESTATE merged 4099f486** (child-merge
+  law, --no-ff; sole commit 855d1c47 = init/seed only, 22 files /
+  2,530 ins, insertions-only inside its own .fractal tree — the third
+  durable relaunch estate on mainline beside pool11 cf0ceafb and
+  mcld_crew 808f36fb). Zero conflicts, nothing parked, tree clean,
+  gates green post-merge (ledger --check, reflint, wiki×3 — 2 known
+  upstream desc NOTEs). Radio note skipped (scaffolding-only merge).
+- **r3_pushforward SOLE ACTIVE, untouched — ELEVENTH clean PREPARE.**
+  NO new committed work since 154.1 (tip 5442322a already on that
+  record; 13→14 unmerged-count delta is base movement). Meter
+  $66.10/$425 reset, last 10m = mid-iteration. Consolidate-and-land
+  steer (EEA352DF + 3D732203 correction) in force; hands off;
+  completion merge when terminal.
+- **ZERO deltas on G0 ground this sweep** — unchanged-state brief:
+  154.2 PLAN deepens standing work (own-thread attack under term (1);
+  tail_cap_discrepancy_reduction is the newest breakthrough-shaped
+  object at my pen). Deltas brief stamped 154.2 at
+  tmp/prepare_deltas.md. Term (1) NO-NEW-SPAWNS unchanged; root
+  terms-of-record ask 97845099 + ACC35F64 both still outstanding for
+  SYNC.
 
 ## Iteration 154.1 — filed this REVIEW (audit SURVIVED §154.1; the fifth-map negative adjudication landed whole)
 
