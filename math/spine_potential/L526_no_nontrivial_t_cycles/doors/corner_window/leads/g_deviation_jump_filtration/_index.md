@@ -43,8 +43,13 @@ desc: |
   (ceiling 76/78/77/79 by crown), its last jump lies past 0.6309K, every
   internal quotient is even, and it has at least 91 jumps. The m-cut
   rows form one monotone telescope orbit; the internal-unit-quotient
-  instrument and the valuation envelope past J = 91 are spent, leaving
-  the odd parts of the quotients as the priced object. The corrected
+  instrument and the valuation envelope past J = 91 are spent. Rung 17
+  walls the odd-part rise congruence: localized at 2 it is an identity
+  of the adjacent-cut transfer on every staircase (closure invisible to
+  Z_(2) since Delta is odd), and every congruence read on the source row
+  at 2-adic depth <= g_m+1 is content-blind, the first non-local bit
+  sitting at a computed threshold d*_m — leaving the global-height/budget
+  coupling at that depth as the priced object. The corrected
   constant certificate proves floor(T) = t_0 exactly, and the bottom
   233,899 integers of the demand window are closure-free, shrinking the
   live window to (Y, X*]. Rung 10 walls
@@ -54,7 +59,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T21:30:42Z
-updated: 2026-08-01T11:26:42Z
+updated: 2026-08-01T13:18:13Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration
@@ -88,7 +93,12 @@ ladder (2,501,389 words, 221,818 cut instances). mcut_transfer.py:
 rung 16 (adjacent-cut transfer, parity/valuation, J >= 91 and
 telescope; 64 checks). q_enclosure.py: corrected constant certificate
 (7 checks). sliver_collapse.py: corrected bottom-window corollary
-(8 checks).
+(8 checks). mersenne_rigidity.py + mersenne_rigidity_audit.py: rung 17
+(the localized rise wall: trichotomy collapse, zero DEAD on all 44,368
+nonclosing ladders, budget-endpoint domination, seven controls; audit
+path with the row-depth ledger (DL0+), the uniform (W) wall, 400 blind
+pairs, the integral population, order coarsening, and the rung 15(a)
+iff stress; 17 + 33 checks, two code paths).
 All exit 0 bare from this location; outputs land in the gitignored
 output/; expected terminal line status=pass.
 
@@ -1256,6 +1266,361 @@ for the real even coefficients), inhabited-twin absolute-value mutation,
 coefficient mutation, and a five-bit inflation of the sharp size constant that
 reverses the `J = 90` exclusion on `4/4` crowns.
 
+## Rung 17 — the localized rise congruence is a transfer tautology, and the row-depth wall (candidate proof)
+
+Rung 16(c)'s odd-part face does admit an exact DEAD/FORCED/DEEP classification.
+It is not an instrument: its source coordinate extends canonically to every
+**nonclosing** staircase in the 2-local rationals, where the congruence is
+already the adjacent-cut transfer. This walls the source-faithful local
+rise class, and (f)–(g) widen the wall to every rejection event read below a
+computed 2-adic depth.
+
+### (a) Indices and the universal localized recurrence
+
+Fix a crown `(a,b,ell)`, `L = K - ell`, sentinels `j_0 = 0`, `j_{J+1} = L`. Let
+`rho_k >= 1` be the excess staircase's rise at `j_k` and put
+
+\[
+ p_m=\rho_1+\cdots+\rho_m=e_{j_{m+1}-1},\qquad
+ \delta_{m+1}=2^{p_m}\bigl(2^{\rho_{m+1}}-1\bigr),
+\]
+
+so `v_2(delta_{m+1}) = p_m` exactly (rung 13(b), and (V') is `p_m >= m`). For
+`0 <= m < J` set `h_m = j_{m+1}-j_m`, `g_m = j_{m+2}-j_{m+1}`,
+`q = odd(b)`, `v = v_2(b)`, `tau_m = v + p_m = v_2(b delta_{m+1})`. The last
+transition is `m = J-1` with `g_{J-1} = L - j_J`; there is no transition at the
+terminal cut `m = J`.
+
+Since `Delta = 2^A - 3^K` is odd and nonzero, the rational
+
+\[
+ X_m := R_m/\Delta
+\]
+
+lies in `Z_{(2)}` for **every** admissible staircase, whether or not
+`Delta | R_m`. Dividing rung 16(a)'s integer transfer `(T)` by `Delta` gives,
+in `Z_{(2)}` and **with no closure hypothesis**,
+
+\[
+ 2^{g_m}X_{m+1}=3^{h_m}X_m+b\,\delta_{m+1}. \tag{Qloc}
+\]
+
+This is the recurrence `(Q)` used on closures; `(Qloc)` already holds on all
+nonclosures.
+
+### (b) The exact trichotomy, and its collapse
+
+Let `g_m > tau_m`. The left side of `(Qloc)` has `v_2 >= g_m` while the forcing
+term has `v_2 = tau_m` exactly; unequal valuations on the right would give the
+sum valuation `min(v_2(X_m), tau_m) < g_m`, so
+
+\[
+ v_2(X_m)=\tau_m .
+\]
+
+(The same argument excludes `X_m = 0`; independently `R_m > 0` by rung 15(b).)
+Write `X_m = 2^{tau_m}U_m` with `U_m` a unit of `Z_{(2)}` and
+`s_m = g_m - tau_m >= 1`. Then
+`2^{s_m}X_{m+1} = 3^{h_m}U_m + q(2^{rho_{m+1}}-1)`, hence
+
+\[
+ 2^{\rho_{m+1}}\equiv 1-3^{h_m}U_mq^{-1}\pmod{2^{s_m}}. \tag{M}
+\]
+
+Because `2^rho mod 2^s` runs over `2,4,\dots,2^{s-1}` for `rho < s` and equals
+`0` for every `rho >= s`, and because `(M)` is satisfied by the **actual** rise:
+
+- **DEAD:** never, on an actual staircase;
+- **FORCED:** exactly when `rho_{m+1} < s_m`, the forced value being the
+  already-present `rho_{m+1}`;
+- **DEEP:** exactly when `rho_{m+1} >= s_m`.
+
+The boundary `s_m = 1` is always DEEP. Solving `(M)` for the unit,
+
+\[
+ U_m\equiv q3^{-h_m}\bigl(1-2^{\rho_{m+1}}\bigr)\pmod{2^{s_m}}, \tag{S}
+\]
+
+the first `s_m-1` rises give distinct odd classes and all rises `>= s_m` give
+the single class `q3^{-h_m}`: the sector **adds no information beyond the
+staircase** — it is the truncated-rise datum itself.
+
+With `underline_tau_m = v + m <= tau_m`: if `g_m <= underline_tau_m` the
+congruence is vacuous as posed, and the formerly unresolved rows
+`underline_tau_m < g_m <= tau_m` are vacuous for the same reason once `tau_m`
+is read — by `(Qloc)` both terms are divisible by `2^{g_m}`. They are "neither"
+only for the coarse lower envelope, not a third arithmetic branch.
+
+### (c) The exact odd-part update
+
+Write `X_m = 2^{w_m}U_m` with `U_m` a 2-local unit (`w_m` for the valuation, to
+keep `r_m` free for the least residue in (e)), and
+
+\[
+ N_m=3^{h_m}2^{w_m}U_m+2^{\tau_m}q\bigl(2^{\rho_{m+1}}-1\bigr),\qquad
+ d_m=v_2(N_m),
+\]
+
+so `w_{m+1} = d_m - g_m` and `U_{m+1} = N_m/2^{d_m}`. Explicitly: if
+`w_m < tau_m` then `d_m = w_m >= g_m`, `w_{m+1} = w_m - g_m` and
+`U_{m+1} = 3^{h}U_m + 2^{tau_m-w_m}q(2^{rho}-1)`; if `w_m > tau_m` then
+`d_m = tau_m >= g_m`, `w_{m+1} = tau_m - g_m` and
+`U_{m+1} = 2^{w_m-tau_m}3^{h}U_m + q(2^{rho}-1)`; if `w_m = tau_m`, with
+`eta = v_2(3^hU_m+q(2^{rho}-1))`, then `w_{m+1} = tau_m + eta - g_m` and
+`U_{m+1} = (3^hU_m+q(2^{rho}-1))/2^{eta}`. The equality branch is the last row
+with `eta >= g_m - tau_m`, which is precisely `(M)`: the update chains the
+transfer identity and adds no closure test.
+
+The prospective reading fares no better. With `G = sum_m g_m = L - j_1`,
+`H = sum_m h_m = j_J`, `c_m = b delta_{m+1}`, composition gives
+
+\[
+ 2^Gx_J=3^Hx_0+\sum_{m=0}^{J-1}c_m3^{\sum_{r>m}h_r}2^{\sum_{r<m}g_r}. \tag{CY}
+\]
+
+`3^H` is invertible mod `2^G`, so `(CY)` selects exactly one residue class of
+integer starts mod `2^G`; reducing mod `2^{g_0}` (every later term carries
+`2^{g_0}`) recovers the first division, and dividing through gives the same
+statement for the shifted profile, so induction shows every positive member
+threads **all** intermediate divisions, with all quotients positive. Hence
+every jump profile carries infinitely many positive integer recurrence orbits,
+and the local trichotomy merely reads that one cylinder cut by cut. Only a
+further proof that the cylinder misses a prescribed Archimedean range could add
+content — the original completion pinch, not rise-phase rigidity.
+
+### (d) The exact budget/depth consequence, and why it adds nothing
+
+Let `D_set` be the DEEP equality cuts. Rung 15(c)'s transferred budget
+`sum_k delta_k (2/3)^{j_k} <= P_C` carries the **certified rational upper
+endpoints** (upper bounds on `2^theta B(C)`, not exact values of it)
+
+| crown | `P_C` |
+| --- | ---: |
+| `{beta}` | `24027/10000` |
+| `{0,beta}(0,0)` | `12777/10000` |
+| `{0,beta}(1,0)` | `1527/10000` |
+| fourth | `4530/10000` |
+
+Since `rho_{m+1} >= s_m` on `D_set`, and `delta_{m+1}` sits in the budget sum
+under `k = m+1` with weight `(2/3)^{j_{m+1}}`,
+
+\[
+ \sum_{m\in D_{\mathrm{set}}}2^{p_m}\bigl(2^{s_m}-1\bigr)(2/3)^{j_{m+1}}
+ \;\le\;\sum_k\delta_k(2/3)^{j_k}\;\le\;P_C, \tag{B1}
+\]
+
+and, using `2^s - 1 >= s`,
+`sum_{m in D_set} 2^{p_m}s_m(2/3)^{j_{m+1}} <= P_C`  (B2). This is the exact
+Archimedean depth pricing, but it is inherited shape data: by (b),
+`m in D_set` means exactly `rho_{m+1} >= s_m`, so `(B1)` merely replaces the
+already-given `delta_{m+1}` by an evident lower bound. It carries no phase and
+no closure divisibility.
+
+### (e) The wall and its exact scope
+
+Call a separator **source-faithful local rise** if its cut state is
+`X_m = R_m/Delta` (or its 2-local unit/sector), its rejection event is failure
+of `(M)`, and its other consequence is only the DEEP pricing of (d). Parts
+(a)–(d) prove:
+
+> Every source-faithful local rise separator accepts every admissible
+> staircase, closing or nonclosing. Hence no separator in this class
+> distinguishes the corner closure demand.
+
+Requiring `X_m in Z` is not an escape: by rung 15(a), `X_m in Z` is exactly the
+closure divisibility `Delta | R_m` the instrument was meant to infer. Nor are
+floor quotients: with `R_m = Q_m Delta + r_m`, `0 <= r_m < Delta`,
+
+\[
+ 2^{g}Q_{m+1}-3^{h}Q_m-b\delta_{m+1}
+ =\frac{3^{h}r_m-2^{g}r_{m+1}}{\Delta}, \tag{C}
+\]
+
+so any apparent DEAD verdict obtained by discarding the right side is paid for
+by reading the target displacement, which is barred.
+
+### (f) The row-depth ledger (candidate proof)
+
+The collapse in (b) has an exact cause, visible term by term in rung 15(a)'s
+row. Fix a cut `m` and put `s = j_{m+1}`. Of the four groups of terms of `R_m`,
+every one except the `k = m+1` term carries `2^{g_m}`:
+
+| term | its 2-power | why `>= g_m` |
+| --- | --- | --- |
+| constant `a2^{A-s}3^{j_m}` | `A-s` | `j_{m+2} <= L < A` |
+| global `b(1+D)2^{L-s}3^{ell+j_m}` | `L-s` | `L-s = g_m+g_{m+1}+\cdots` |
+| reduced block `k <= m` | `A+j_k-s` | `>= A-s` |
+| unreduced block `k >= m+2` | `j_k-s` | `>= j_{m+2}-j_{m+1}=g_m` |
+| **next-rise term `k = m+1`** | `0` | — |
+
+Hence, for every admissible staircase,
+
+\[
+ R_m\equiv b\,\delta_{m+1}3^{K-h_m}\pmod{2^{g_m}}. \tag{DL0}
+\]
+
+`(DL0)` alone re-proves (b): dividing by `2^{tau_m}` gives
+`v_2(R_m)=tau_m` on the equality branch, and since
+`Delta \equiv -3^K \pmod{2^{s_m}}` (as `s_m <= g_m <= L < A`) it returns `(M)`
+with no reference to `(T)`.
+
+The congruence is never tight at `2^{g_m}`, for two structural reasons: every
+census `b` is even, and `D = sum_k delta_k` is **odd** (`delta_1` is odd
+because `p_0 = 0`; every later `delta_k` is even), so `1+D` is even. Taking the
+exact valuation of each non-next-rise term — `A-j_{m+1}` for the constant term
+(`a` odd), `v+v_2(1+D)+(L-j_{m+1})` for the global term,
+`v+p_{k-1}+(A+j_k-j_{m+1})` for the reduced block, which always exceeds the
+constant term's, and `v+p_{k-1}+(j_k-j_{m+1})` for the unreduced block, least at
+`k = m+2` — **no** non-next-rise content appears below
+
+\[
+ d^*_m=\min\bigl(v+p_{m+1}+g_m,\;\; v+v_2(1+D)+(L-j_{m+1}),\;\; A-j_{m+1}\bigr)
+ \;>\;g_m ,
+\]
+
+so `R_m \equiv b delta_{m+1}3^{K-h_m} \pmod{2^{d^*_m}}`. (The bound is one-sided
+by construction: accidental cancellation among the omitted terms can push the
+first informative bit deeper still, which only widens the wall. Generically it
+is attained — in a 777,636-cut sweep the congruence fails one bit past `d^*_m`
+at 726,867 cuts. At `m = J-1` the unreduced block above `k = m+1` is empty, so
+the first entry of the min is absent there; dropping an entry of a min only
+raises the true first-informative depth, so the displayed `d^*_m` remains a
+valid one-sided bound at that boundary too.) The depth of `R_m` is
+thus a clock reading the ladder in a fixed order: **the next rise alone** below
+`d^*_m`; then the later jumps `delta_k` in order, at `j_k - j_{m+1}`; then the
+**global height** `(1+D)` at `L - j_{m+1}`; then the reduced block and the
+constant term — the past — at `A - j_{m+1}`.
+
+### (g) The depth-bounded wall (candidate proof)
+
+Since `v >= 1`, `p_{m+1} >= 1`, `v_2(1+D) >= 1` and
+`g_m <= L-j_{m+1} <= A-j_{m+1}-1`, every entry of `d^*_m` is at least
+`g_m + 1`, giving the uniform statement
+
+\[
+ R_m\equiv b\,\delta_{m+1}3^{K-h_m}\pmod{2^{g_m+1}}\quad\text{at every cut},
+ \tag{W}
+\]
+
+whose right side depends only on the four-number local tuple
+
+\[
+ \bigl(b,\;K,\;h_m,\;\delta_{m+1}\bigr) ,
+\]
+
+and note what is absent from it: the absolute positions `j_m, j_{m+1}` enter
+only through their difference `h_m`, and nothing beyond the next height appears
+at all. Therefore:
+
+> **(W')** Every separator whose rejection event is a congruence on the source
+> row — equivalently on `X_m`, since `Delta` is a 2-adic unit — modulo `2^d`
+> with `d <= g_m+1` factors through `(b, K, h_m, delta_{m+1})`. It is a per-cut
+> local shape test, which the door's content-blindness fence bars, and it cannot
+> separate closure from nonclosure.
+
+The tuple is sufficient, and the read is in fact coarser still: `3` has
+multiplicative order `ord_{2^d}(3) = 2^{d-2}` modulo `2^d` for `d >= 3`
+(order `1` at `d = 1`, `2` at `d = 2`), so `3^{K-h_m}` mod `2^d` depends on
+the exponent only through `(K - h_m) mod ord_{2^d}(3)` — at the deepest
+admissible read `d = g_m + 1`, through `(K - h_m) mod 2^{g_m - 1}` for
+`g_m >= 2` and mod `2` at `g_m = 1`. So a depth-bounded read sees
+`b`, the next height `delta_{m+1}`, and the gap `h_m` only modulo a power of two
+set by the gap `g_m` itself. Nothing else about the ladder, and nothing about
+`A` beyond what `K` carries, reaches it.
+
+The instrument walled in (e) reads at depth `s_m = g_m - tau_m <= g_m`, so
+(a)–(e) are the `d = s_m` corner of `(W')`. The concrete form is an exhibit:
+pairs consisting of one ladder with `Delta | R_m` and one with
+`Delta \nmid R_m`, at the same cell and sharing a cut's local tuple, are
+congruent mod `2^{g_m+1}` while the full modulus separates them at once. For
+instance at `(A,K) = (6,4)`, `Delta = -17`, crown `{beta}`, `m = 0`, depth
+`2^2`: `pos = (1,2)`, `rises = (2,2)` gives `R_0 = 306 = -18 Delta`, while
+`rises = (2,1)` gives `R_0 = 210 \equiv -11 \pmod{Delta}`; the difference `96`
+has `v_2 = 5`.
+
+### Sign-site, fences, and analogue calibration
+
+The `+1` is encoded in the oriented determinant and the crown forcing term, but
+the sign-bearing factor `Delta` cancels from this comparison when `(T)` is
+divided by `Delta`, and the surviving odd factor `q` only permutes the sector
+classes in `(S)`. `(Qloc)` holds for both signs of `Delta`: **the class is
+sign-blind, which is the obstruction, not a sign-bearing proof.** At the
+inhabited twin `(K,A) = (7,11)` the signed rows give quotients `(-6,-20)` and a
+FORCED rise `rho = 1`; replacing `Delta = -139` by `|Delta|` flips both the
+transfer and the phase verdict. The twin is consumed there and never at the
+corner, where the twin is empty by the sign of `Delta`.
+
+No pivot value modulo a proper 2-power or 3-power is decoded, and no auxiliary
+invertible modulus is read — the coordinate is the source row at the literal
+full `Delta`; `(f)`/`(g)` read the depth of that **row**, not of a pivot value.
+No magnitude cancellation, normalized-kernel aggregate, witness search, or
+Baker–Davenport input occurs. The floor-quotient escape is excluded by `(C)`.
+
+**Engines.** Two independent code paths, stdlib only, exact `Fraction`/big
+integers, both bare-run from this directory with outputs in the gitignored
+`evidence/output/`, terminal `status=pass`.
+
+1. `evidence/mersenne_rigidity.py` — 17 checks, 0 failures: all 2,501,389
+   words at the 15 reachable analogue cells, all 44,368 admissible crown
+   ladders, all 177,450 adjacent cuts classified — 30,767 equality cuts
+   splitting 14,563 FORCED / 16,204 DEEP with **zero DEAD**, 144,948
+   certified-vacuous and 1,735 neither rows all carrying `v_2(X_m) >= g_m`,
+   and a positive integer recurrence cylinder for every one of the 44,368
+   profiles. `cuts + ladders = 221,818` reproduces rung 16's filed
+   `mcut_transfer.py` instance count. Ground truth still hits exactly
+   `(A,K) = (2,1),(4,2)`. The budget check asserts, per crown, that the
+   `P_C` endpoints dominate rung 15(c)'s exact filed `B(C)` plus its
+   `10^{-21}` transfer pad (margins `1/10000, 1/10000, 1/10000, 1/20000`).
+   Seven controls each silent on the real input and firing on a
+   perturbation in the same run: planted rise, structure-blind
+   same-bit-length odd factor, signed-to-absolute twin, translated target
+   (`t = 10 mod 13`, correction `-1`), budget depth, 2-local phase shift
+   (FORCED → DEAD, so the zero-DEAD sentinel demonstrably can fail), and
+   the neighbouring integer-cylinder class.
+2. `evidence/mersenne_rigidity_audit.py` — the independent audit path,
+   33 checks, 0 failures, on a fresh implementation of rung 15(a)'s row
+   (1-indexed, a deliberately different code shape): the sweep over a
+   **strictly larger** family — 81 cells including negative-`Delta` twins
+   (39,612 instances) and corner-like ratios `(1000,630)`, `(1001,631)`,
+   `(4001,2524)` — with `(T)`, `(Qloc)`, the valuation lemma and `(M)`
+   holding at all 126,168 cuts and zero DEAD over 48,603 equality cuts;
+   the row-depth ledger `(DL0+)` at 777,636 cuts with `d^*` attained at
+   726,867 of them and the trichotomy's reading depth never reaching
+   `d^*`; `(W)` at 1,293,432 cuts; 400 blind integral/non-integral pairs,
+   all separated at the full modulus; an integral population of 20
+   ladders over 5 cells whose 11 nonvacuous equality cuts (8 DEEP,
+   3 FORCED) are all accepted with the identity holding — one of which is
+   the certified genuine twin closure `(-6,-20)`; the order-coarsening
+   identity with its wrong-class control; and the rung 15(a) iff stress:
+   zero integral rows among all 44,368 nonclosing crown ladders (221,818
+   rows), with a 200/200 planted-divisible control. Five further
+   perturbation controls on its own code path (unit-phase shift to DEAD,
+   twin `|Delta|` mutation, floor-quotient correction `(C) = -1`, the
+   `(CY)` cylinder with neighbour-class failure, budget-endpoint
+   domination).
+
+**Analogue calibration, honestly.** All 44,368 analogue crown ladders are
+**nonclosing**, so the zero-DEAD result there is the wall rather than
+discrimination; the two true-cycle cells `(2,1)`/`(4,2)` have no applicable
+crown-jump sites (`Delta = 1`; `gcd(4,2) = 2`), so their consistency check is
+explicitly **vacuous**. The nonvacuous genuine-closure check is the inhabited
+twin, extended by the audit engine's integral population (whose nineteen
+non-twin members satisfy `Delta | R_m` at every cut but are not certified
+carry words).
+
+### Scope and dependencies
+
+Tier 0, author-recorded candidate proof. Inherits rung 15(a)'s `R_m` and (b)'s
+positivity, rung 16(a)'s exact integer transfer, rung 13(b)'s staircase
+heights, and rung 15(c)'s four rational budget upper endpoints. It consumes the
+closure hypothesis nowhere except to explain why the integrality escape is
+circular. It walls the named source-faithful local rise class and, by (g),
+every rejection event at 2-adic row depth `<= g_m + 1`. It does **not** wall a
+noncircular integrality certificate for `R_m/Delta`, a read at depth
+`>= d^*_m`, a global observable not factoring through `(Qloc)`, or an
+Archimedean theorem that the `(CY)` cylinder misses the admissible size range.
+No emptiness and no L526 consequence is claimed.
+
 ## Frontier
 
 Rungs 14–16 close the base of the ladder filtration. The four vertex rows are
@@ -1284,22 +1649,43 @@ above the old floor. The wall covers only instruments whose added rigidity is
 one or more internal unit quotients; it does not wall the full quotient
 recurrence.
 
+**The odd-part rise-phase candidate — ranked object 1's rejection event — is
+DEAD.** Rung 17 proves the congruence holds identically off closures, so no
+member of the source-faithful local rise class rejects any staircase; 17(g)
+widens this to all row reads below depth `g_m + 1`. The wall does **not**
+cover the full quotient recurrence, a noncircular integrality certificate
+for `R_m/Delta`, deeper row reads, or a global observable outside `(Qloc)`.
+
 **Re-priced objects, in order:**
 
-1. **The quotient-valuation recurrence and its odd part (the surviving
-   face).** `(Q)` gives `v2(x_m) >= min(g, v2(b delta_(m+1)))`, with equality
-   when `g > v2(b delta_(m+1))` (rung 16(c)); for a real staircase
-   `v2(delta_(m+1))` is the accumulated excess before the next rise. Its
-   first exact composition with rung 15's Archimedean upper size is landed —
-   the one-or-two-step envelope excluding `J = 90` — and that envelope is
-   SPENT: it kills every `J <= 90` and no `J >= 91` (a further `+1` needs it
-   cut ~34% while `(V')` is tight — do not buy "a sharper `E_m`"). What
-   survives is the odd part: wherever `g > t` the valuation is exact,
+1. **The quotient-valuation recurrence (the surviving face), with its
+   odd-part rise congruence now WALLED.** `(Q)` gives
+   `v2(x_m) >= min(g, v2(b delta_(m+1)))`, with equality when
+   `g > v2(b delta_(m+1))` (rung 16(c)); the one-or-two-step Archimedean
+   envelope is SPENT: it kills every `J <= 90` and no `J >= 91` (a further
+   `+1` needs it cut ~34% while `(V')` is tight — do not buy "a sharper
+   `E_m`"). Wherever `g > t` the valuation is exact,
    `x_m = 2^(v2(b)+E_m) u_m` with `u_m` odd, and by (TEL) the `u_m` are one
-   orbit determined by `x_0`. An instrument on the odd part must exploit
-   structure in those residues, never their scarcity (the vacuity trap and
-   the no-witness-search fence bind). This is a full-modulus quotient read —
-   not a pivot-depth read and not a normalized aggregate.
+   orbit determined by `x_0` — that full-modulus orbit coupling survives.
+   **The odd-part rise congruence itself is dead as a class** (rung 17): it
+   is an identity of the localized transfer on every staircase, closing or
+   not, so its DEAD branch is empty; and rung 17(g) extends the wall to
+   every congruence read on the source row at 2-adic depth `<= g_m + 1` —
+   such a read factors through the local tuple `(b, K, h_m, delta_(m+1))`
+   (positions enter only through `h_m`, and `h_m` only modulo
+   `ord_(2^(g_m+1))(3)`, i.e. `2^(g_m-1)` for `g_m >= 2`) and is
+   content-blind. What is priced next on this face is therefore a read at
+   depth `>= d*_m`, where by rung 17(f) the row first learns something
+   other than its next rise: either the following jump `delta_(m+2)` (at
+   `v + p_(m+1) + g_m`) or the **global height** `(1+D)` (at
+   `v + v2(1+D) + L - j_(m+1)`). The second is the only non-local layer,
+   and rung 15(c)'s budget constrains the same object — that coupling is
+   unposed and unpriced. Any instrument here remains a full-modulus
+   quotient read — not a pivot-depth read and not a normalized aggregate;
+   it must exploit structure in the residues, never their scarcity (the
+   vacuity trap and the no-witness-search fence bind), and the
+   displacement-tautology fence kills the floor-quotient route by rung
+   17's `(C)`.
 
    **Exact local odd-part form (candidate proof).** At a cut where
    `g > t = v2(b delta_(m+1))` (this `t` is the display above's
@@ -1319,10 +1705,12 @@ recurrence.
    `j_(m+2) < lambda j_m + c`, and the rows with `t_m < g <= t` are in
    neither branch. This is the local integrality form of the odd-part
    orbit; no uniform uniqueness or density consequence is claimed. The
-   derivation is one line from (Q). Its analogue evidence is thin (one
-   equality-branch cut met at the analogue cells, no uniqueness-scale
-   instance), so it remains tier-0 candidate-proof ground rather than a
-   promoted claim.
+   derivation is one line from (Q). Rung 17's localization to `Z_{(2)}`
+   removes the integrality requirement, and the same 15 cells and 44,368
+   ladders then furnish 30,767 classified equality-branch cuts. The branch
+   is no longer thinly populated, and the verdict it returns is rung 17's
+   wall: the congruence is an identity on every staircase, so this face
+   carries no rejection event. It remains tier-0 candidate-proof ground.
 2. **`x`-localizations times the corrected jump floors.** Rung 13(f)'s crown
    intervals now compose with `J >= 91` on every crown.
 3. **The bounded first pair `(j_1, delta_1)`.** It now carries the exact

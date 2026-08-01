@@ -94,6 +94,29 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
   Every rung-16 integer invariant under the corrected constant. L619's
   t_0 row was always correct — the ledger row wins. Parent swept its own
   chain on our flag (07E7CD35): zero hits their side.
+- Rung 17 (the localized rise wall + the row-depth wall, branch (ii)):
+  standing, audit-ledger SURVIVED. The posed Mersenne-rise
+  DEAD/FORCED/DEEP trichotomy is a universal Z_(2)-localized transfer
+  identity — Delta odd makes X_m = R_m/Delta 2-adically integral on
+  EVERY staircase, rung 16(a)'s closure-free (T) descends to (Qloc), and
+  the cut congruence (M) holds identically, so DEAD is empty as algebra
+  and the sector is exactly the truncated next rise; (CY) shows every
+  jump profile carries one nonempty threaded integer-start cylinder mod
+  2^(L-j_1); the DEEP budget pricing (B1)/(B2) is inherited shape data.
+  Sharper ((f)/(g), the row-depth ledger): R_m == b delta_(m+1) 3^(K-h_m)
+  mod 2^(g_m+1) at every cut — every congruence read on the source row at
+  2-adic depth <= g_m+1 factors through (b, K, h_m, delta_(m+1)) (h_m
+  only mod ord_(2^d)(3)) and is content-blind; the first non-local bit
+  sits at the computed threshold d*_m (next jump, or the global height
+  (1+D) at v+v2(1+D)+L-j_(m+1)). Sign-blindness (Delta cancels from the
+  localized comparison) is the obstruction, engaged at the inhabited twin
+  (11,7) (quotients (-6,-20), |Delta| mutation flips verdicts). Engines
+  evidence/mersenne_rigidity.py (17 checks) +
+  mersenne_rigidity_audit.py (33 checks, independent path: 81-cell
+  synthetic sweep incl. negative-Delta and corner-like ratios, 777,636-cut
+  depth ledger, 400 blind pairs, 20-ladder integral population, order
+  coarsening, and the rung 15(a) iff stress — 221,818 rows, 0 violations,
+  planted control 200/200).
 - The pushforward_dilation_ladder lead: filed DEAD (walled) — the whole
   block-dilation/cyclic-covariance/carry-bit-recursion class is
   content-blind (base-5 cousin-rig counter-models); currency exact in
@@ -118,7 +141,18 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
    j_(m+2) > lambda j_m + c (the ~2^(-lambda·h) window is a HEURISTIC scale,
    not proved). An instrument must exploit STRUCTURE in
    those residues, never scarcity (vacuity trap, no-witness-search).
-   NO attack has run on it. Composition note (parent tier-0 ground,
+   THE RISE-CONGRUENCE FACE OF THIS OBJECT IS WALLED (rung 17): the
+   local congruence is an identity on every staircase — Delta odd makes
+   the quotient 2-adically integral without closure — so it carries no
+   rejection event, and every row read at 2-adic depth <= g_m+1 is
+   content-blind. What survives on this face: a read at depth >= d*_m
+   (the only non-local layer there is the global height (1+D) at
+   v+v2(1+D)+L-j_(m+1), and rung 15(c)'s budget constrains the same
+   object — coupling unposed, unpriced); a noncircular integrality
+   certificate for R_m/Delta; a global observable outside (Qloc); or an
+   Archimedean theorem that the (CY) cylinder misses the admissible
+   range — the original completion pinch. The (TEL) full-modulus orbit
+   coupling survives untouched. Composition note (parent tier-0 ground,
    informs): the mcld_program door's clause 2 is now collapse
    universality — E_r = emptyset at ONE band in [r_2, floor(K/3.5937)]
    (~1.44e18 admissible bands) kills every corner cycle the bar admits;
@@ -148,13 +182,16 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
 
 ### Where every artifact lives
 
-- The claim surface: the lead page (path above), rungs 1-16 + Frontier
-  (re-priced: unit candidate dead, odd-part orbit priced).
-- Machine checks: the lead's evidence/ — twenty-two top-level Python engines,
-  all bare-run, outputs to gitignored evidence/output/, terminal line
-  status=pass.
+- The claim surface: the lead page (path above), rungs 1-17 + Frontier
+  (re-priced: unit candidate dead, odd-part rise congruence walled, the
+  d*-depth/global-height coupling named as the surviving face).
+- Machine checks: the lead's evidence/ — twenty-four top-level Python
+  engines, all bare-run, outputs to gitignored evidence/output/, terminal
+  line status=pass.
   Rung 14: vertex_and_one_jump.py (+_audit). Rung 15: mcut_recursion.py
   (+_audit), mcut_battery.py. Rung 16: mcut_transfer.py (64 checks).
+  Rung 17: mersenne_rigidity.py (17 checks) + mersenne_rigidity_audit.py
+  (33 checks, independent path).
   Constant certificate: q_enclosure.py. Corollary: sliver_collapse.py
   (corrected, 8 checks); arc_ladder.py corrected (31 checks).
 - The audit ledger: memory/audits.md (SURVIVED / REFUTED-and-corrected /
@@ -169,19 +206,28 @@ unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
 
 ### Terminal state and conditional handoff
 
-The orderly wind-down branch is the governing terminal disposition. The
-mathematical chain is filed whole: rung 16, the exact constant repair, the
-re-priced Frontier, and their runnable evidence live at the paths above. The
-closeout record consists of the reconciled estate map, narrative surfaces, and
-filed-state battery; the registry and radio carry the completion signal. No
-re-arm is assumed, no new instrument is funded, and no future research is
-assigned to this node.
+The orderly wind-down branch is the governing terminal disposition, per the
+parent's FINISH order (14C49605: the wind-down branch IS the completion
+shape; no new poses). The mathematical chain is filed whole: rungs 16-17,
+the exact constant repair, the re-priced Frontier, and their runnable
+evidence live at the paths above. Completion Requirement 1's branch-(ii)
+arm is additionally met on disk: rung 17 is a proved wall on a named class
+(the source-faithful local rise class, widened to all row reads at 2-adic
+depth <= g_m+1) with the full evidence discipline. The closeout record
+consists of the reconciled estate map, narrative surfaces, and filed-state
+battery; the registry and radio carry the completion signal. No re-arm is
+assumed, no new instrument is funded, and no future research is assigned to
+this node.
 
 If an operator later authorizes a fresh leg, its conditional start point is
-ranked question 1: the odd-part orbit `u_m`, composed with rung 13(f)'s
-`x`-localizations and (TEL)'s first-last coupling; the MCLD band-criterion
-bridge is the adjacent uncharted map material. This is an estate-map pointer,
-not a forward plan or authorization.
+ranked question 1's SURVIVING faces after rung 17's wall: a row read at
+depth >= d*_m — specifically the global-height layer (1+D), the one
+non-local layer, against rung 15(c)'s budget on the same object (unposed,
+unpriced); or a noncircular integrality certificate for R_m/Delta; or the
+Archimedean cylinder-vs-window pinch on (CY); composed with rung 13(f)'s
+`x`-localizations and (TEL)'s first-last coupling. The MCLD band-criterion
+bridge remains the adjacent uncharted map material. This is an estate-map
+pointer, not a forward plan or authorization.
 
 - Named risks that killed instruments on this thread, never to re-buy:
   the common-G shift (mismatch certificate), orbit sums / covariance
@@ -191,9 +237,16 @@ not a forward plan or authorization.
   block Fourier factors (its continuants govern the continued-fraction
   ladder, not these factors), uniform Baker-Davenport (circular at the
   corner), soft-indicator aggregates (eighth amendment), forcing internal
-  unit quotients x_m = 1 (parity wall, rung 16 — dead as a class), and
+  unit quotients x_m = 1 (parity wall, rung 16 — dead as a class),
   sharpening the valuation envelope past J = 91 (spent — the +1 needs
-  ~34% off the envelope; (V') is tight).
+  ~34% off the envelope; (V') is tight), the odd-part rise congruence and
+  every source-faithful local rise separator (rung 17 — the congruence is
+  an identity off closures; DEAD empty as algebra), any congruence read
+  on the source row at 2-adic depth <= g_m + 1 (rung 17(g) — factors
+  through (b, K, h_m, delta_(m+1)), content-blind), demanding
+  X_m = R_m/Delta in Z (it IS the closure divisibility — circular), and
+  floor quotients in place of exact ones (they buy the barred
+  target-displacement correction, rung 17's (C)).
 
 ## Operational quirks (checked facts)
 

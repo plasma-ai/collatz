@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-08-01T11:26:42Z
+updated: 2026-08-01T13:22:39Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads
@@ -113,8 +113,13 @@ adjacent-cut transfer. Its first jump lies in a K-independent window
 (ceiling 76/78/77/79 by crown), its last jump lies past 0.6309K, every
 internal quotient is even, and it has at least 91 jumps. The m-cut
 rows form one monotone telescope orbit; the internal-unit-quotient
-instrument and the valuation envelope past J = 91 are spent, leaving
-the odd parts of the quotients as the priced object. The corrected
+instrument and the valuation envelope past J = 91 are spent. Rung 17
+walls the odd-part rise congruence: localized at 2 it is an identity
+of the adjacent-cut transfer on every staircase (closure invisible to
+Z_(2) since Delta is odd), and every congruence read on the source row
+at 2-adic depth <= g_m+1 is content-blind, the first non-local bit
+sitting at a computed threshold d*_m — leaving the global-height/budget
+coupling at that depth as the priced object. The corrected
 constant certificate proves floor(T) = t_0 exactly, and the bottom
 233,899 integers of the demand window are closure-free, shrinking the
 live window to (Y, X*]. Rung 10 walls

@@ -28,13 +28,18 @@ desc: |
   rung 16 (adjacent-cut transfer, parity/valuation, J >= 91 and
   telescope; 64 checks). q_enclosure.py: corrected constant certificate
   (7 checks). sliver_collapse.py: corrected bottom-window corollary
-  (8 checks).
+  (8 checks). mersenne_rigidity.py + mersenne_rigidity_audit.py: rung 17
+  (the localized rise wall: trichotomy collapse, zero DEAD on all 44,368
+  nonclosing ladders, budget-endpoint domination, seven controls; audit
+  path with the row-depth ledger (DL0+), the uniform (W) wall, 400 blind
+  pairs, the integral population, order coarsening, and the rung 15(a)
+  iff stress; 17 + 33 checks, two code paths).
   All exit 0 bare from this location; outputs land in the gitignored
   output/; expected terminal line status=pass.
 tags: []
 sources: []
 created: 2026-07-31T22:44:18Z
-updated: 2026-08-01T09:20:55Z
+updated: 2026-08-01T13:18:13Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence
@@ -64,6 +69,10 @@ updated: 2026-08-01T09:20:55Z
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_recursion_audit.py|mcut_recursion_audit.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_transfer.py|mcut_transfer.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mersenne_rigidity.py|mersenne_rigidity.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mersenne_rigidity_audit.py|mersenne_rigidity_audit.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/q_enclosure.py|q_enclosure.py]]: ...
 

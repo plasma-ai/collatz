@@ -439,3 +439,123 @@ engines machine-audited for stated page counts (2 stale, both repaired; 12
 state composite or no counts — all 22 nonetheless ran green); the gate
 battery exercises exactly ONE of this lead's 22 engines (`main.py`), so
 "gates green" alone understates what this pass verified by hand.
+
+## Entry: the localized rise wall — the Mersenne trichotomy is a tautology (160.3)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — REVIEW seat, attached.
+Timestamp: Sat Aug 1 13:14:05 UTC 2026. Label: 160.3.
+
+**Central claim audited (the branch-(ii) wall the filing lands):** the
+plan's posed Mersenne-rise DEAD/FORCED/DEEP trichotomy is a universal
+`Z_(2)`-localized transfer identity — `Delta` is a 2-adic unit, so
+`X_m = R_m/Delta` exists in `Z_(2)` for EVERY crown staircase, closing or
+not; rung 16(a)'s closure-free (T) descends to (Qloc); at every
+equality-branch cut (`g_m > tau_m = v2(b delta_(m+1))`) the congruence
+`2^(rho_(m+1)) == 1 - 3^(h_m) U_m odd(b)^(-1) (mod 2^(s_m))` holds
+IDENTICALLY, so DEAD is empty as algebra and the "phase sector" is exactly
+the truncated next rise — no separator in the source-faithful local
+Mersenne-rise class separates closure from nonclosure; sharper ((W)/(W'),
+the row-depth ledger): `R_m == b delta_(m+1) 3^(K-h_m) (mod 2^(g_m+1))` at
+every cut, so EVERY congruence read on the source row at 2-adic depth
+`<= g_m + 1` factors through the local tuple `(b, K, h_m, delta_(m+1))`
+(with `h_m` only through `ord_(2^d)(3)`) and is content-blind, the first
+non-local bit sitting at the computed threshold `d*_m`; the surviving
+pieces — the (CY) one-threaded-cylinder statement and the (B1)/(B2) depth
+pricing — add no closure content. Branch (ii) of the pose, with the
+tautology's exact identity as the wall's proof.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, this seat's own work: (1) a fresh FIFTH code path
+(`tmp/review/refute_160_3.py`, 7 checks, printed `status=pass` read this
+step) written from rung 15(a)'s displayed row formula and the staged
+displays alone — never from any engine — on 186 RANDOM staircases (not
+enumerated carry words) across 8 cells including negative-`Delta` twins
+(66 instances) and the corner-like `(1000,630)`, all four census crowns:
+(T) exact as integers on every staircase (0 mismatches), (W) at every
+transition (0), localization `v2(R_m) = tau` at all 169 equality cuts (0),
+the (M) identity at all 169 (0), DEAD empty (0/169), and the
+perturbed-rise control rejected at 140/140 sampled sites. Honesty note: my
+FIRST control was itself non-discriminating at 2/140 sites (perturbation
+`rho=1, s=2` mapped to itself) — the control was repaired to always change
+the sector and the full run re-printed clean; recorded because a control
+that cannot fail detects nothing, including mine. (2) Hand-walks this
+seat: the four exponent inequalities behind (W) (`A-s >= g+1` via
+`j_(m+2) <= L < K < A`; `L-s >= g` via the sentinel; reduced block
+`>= A-s`; unreduced `>= g` with `v2(b delta_k) >= 1` lifting all
+competitors past `g+1` while the next-rise term sits at `tau <= g`); the
+localization lemma (unequal valuations force `v2(X_m) = tau`, `X_m = 0`
+excluded by rung 15(b)); the trichotomy collapse (`2^rho mod 2^s`
+dichotomy; `y` always even; `s = 1` always DEEP); and the resolution of
+the plan's own PLAN-time derivation gap — the plan posed the trichotomy as
+a real condition on a hypothetical integral orbit; the localization shows
+the orbit exists 2-adically for every staircase, which is exactly the
+plan's named branch-(ii) risk ("an identity making `v+1 == 2^rho`
+automatic") realized. Chain beneath: ATTACK (codex, pin `gpt-5.6-sol`;
+attribution inferential per CONVERGE §1 — the registry exposes no
+per-step model field) produced the wall, the (CY) and (B1)/(B2) claims,
+and the 15-cell battery (2,501,389 words, 44,368 ladders, 30,767 equality
+cuts: 14,563 FORCED / 16,204 DEEP / 0 DEAD, seven discriminating
+controls); CONVERGE (claude-opus-5, pin matched) reproduced everything
+byte-identically, held all four claims after independent re-derivation on
+a strictly larger family (66,057 synthetic instances, 39,612 with
+negative Delta, corner-like ratios), stress-tested the load-bearing iff
+(`Delta | R_m` iff closure — 221,818 rows, 0 violations, planted control
+200/200), found defects D1–D6 (none refuting; D1 = a check clause naming
+"budgets are exact" that compared dict key sets — the 2.17 genre), and
+produced the LEAD FINDING (DL0)/(DL0+)/(W)/(W') with the 400-pair
+blindness exhibit and the order-coarsening sharpening (its own tightness
+control FAILED and the fix strengthened the statement); RESOLVE
+(claude-fable-5, pin matched) walked all five boundary cases (including
+the `m = J-1` phantom min-entry, repaired R1), verified every cited page
+anchor live, found and repaired R2/R3/R4 (amendment tuple; CONVERGE's "6
+cells"/"7 DEEP 4 FORCED" prose slips — artifacts say 5 cells, 8/3; the
+`d = 2` order-of-3 case), repaired D1 and PROVED the repair discriminating
+(perturbed endpoint flips to exit 1), and staged the final engine pair
+(17 + 33 checks, both `status=pass`) with the complete apply manifest.
+
+**Known limits ON the record:** everything is tier-0 candidate proof on
+rungs 15(a)/16(a)'s own tier-0 ground (the deduction cannot outrank its
+premises; this pass earns no tier); the forward true-cycle cells'
+zero-DEAD is vacuous (no applicable crown-jump sites — the nonvacuous
+closure checks are the (11,7) twin and the 20-ladder integral population,
+19 of which are integral-quotient instances not certified carry words);
+the crown-coordinate classifier was corroborated by four independent
+count-arrivals at 221,818, not re-implemented; the wall does NOT cover
+reads at depth `>= d*_m`, a noncircular integrality certificate, a global
+observable not factoring through (Qloc), or the Archimedean
+cylinder-vs-window pinch — the honest surviving faces, named in the filing
+and NOT posed (parent 14C49605: no new poses); no emptiness or L526
+consequence claimed; Completion Requirement 1's branch-(ii) arm is met by
+this filing (a proved wall on a named class with the evidence discipline),
+and the parent's FINISH order routes the node to the wind-down completion
+shape this same iteration.
+
+Addendum (audited-state fingerprint; provenance note). The REVIEW session
+ended at its step boundary while waiting on the gate battery, before
+computing the token — the established pattern of this ledger's first two
+entries. The token below was computed at the COMMIT seat, before the
+commit, over the claim-bearing surface exactly as REVIEW filed it. Between
+REVIEW's last filing edit and this computation the only tracked-path writes
+were two battery side-effect machine outputs on ANOTHER front
+(`math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/output/{deep_probe,probe}.json`
+— the known benign class, standing order 05, zero evidentiary weight, never
+reverted); every claim-bearing file of this node's own filings (the lead
+page, the two engines, the evidence index, the leads index link row) is
+byte-identical to REVIEW's final state, verified by `git status` comparison
+at both seats. Gate record at fingerprint time: full battery (test.sh)
+re-run END TO END at the COMMIT seat after the boundary kill of REVIEW's
+run — terminal line `gate battery: all green`, exit 0 (log:
+node tmp/review/battery_160_3_commit.log; REVIEW's killed run had zero
+failures at kill, log battery_160_3.log); both rung-17 engines green bare
+from filed homes at REVIEW (17/0 and 33/0, status=pass); wiki lint math "No
+issues found"; memory lint clean; tools ledger --check, reflint clean.
+Token: `2bfadec29dabd54419612cf2ca89963141297ca0`. Command, run from the
+worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
