@@ -746,3 +746,72 @@ updated: 2026-07-30T21:16:45Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 156.2 — intake grading audit (drain closeout)
+
+- **Model stamp:** claude-fable-5 (Claude Fable 5) — REVIEW session identity
+  as stated by this session's own system context.
+- **Timestamp:** 2026-08-01T11:17:36Z (`date -u`).
+- **Iteration:** 156.2.
+- **Central claim:** the 156.2 intake-audit verdict bundle — centrally
+  BRIDGE-C1 CORROBORATE (the scout's `bridge_nu_integrality` and the root's
+  `confinement_digit_ledger` state ONE Φ-bounded ⟺ ν-integrality bridge:
+  same word/carry/residue/seed/bank/anchor after an index shift, boundedness
+  forms exact contrapositives on a strictly increasing Φ, THEOREM D a strict
+  special case discharging A1+B1 on unit-gap depth ≥ 2) — plus the EP split
+  verdict (clause-2 profile constants REFUTED with exact repair
+  `C_1 = 1/B_0, C_2 = A_0/B_0`; clause-1 `V=0` witness `[(30,2),(1,1)]`
+  STANDS under the governing cofinal H2_V reading, the real defect being the
+  card's "maximum"→"minimum" junction formula), WTM math-chain SURVIVED with
+  a source-package defect (8 of 9 listed artifacts absent + a committed
+  session path, convention-8 violation), TRUNC-DJ and both 159.1 closeout
+  blocks reproduced, and the A1-unconditional lead finding (a theorem,
+  already tier-0 in the tree twice — pincer page + WTM AUDIT.md — with a
+  strictness sharpening; not new, not a breakthrough).
+- **Verdict: SURVIVED** — not refuted by this pass. Own fresh-parameter
+  refutation attempt at this seat failed on every prong: own implementation
+  of the full identity chain (B0 letter-vs-block carry, B1 brute-force
+  cylinder scan vs residue formula, A1 with independent `rep` computation
+  and range check, Φ computed three independent ways, direct orbit replay
+  landing on `rep`, prefix monotonicity) on 819 fresh general-gap block
+  families (depths {1,2,5} × gaps {1,3,5}, 1–3 blocks — a parameter set no
+  prior seat used), 819/819 pass, zero failures
+  (`tmp/review156.2/audit_identity_chain.py`, exit 0, printed counts read).
+  The EP adjudication cell re-verified by hand at this seat (orbit
+  29→44→22→11→17→26→13 realizes 100110; 29 ≡ −41·3⁻¹ mod 64; card bound
+  157 > 2⁶ makes the card's own display impossible at the cell) and by the
+  same driver; the governing H2_V text ("cofinally") read directly off
+  L647's row at this seat; the A1 three-step proof walked at this seat with
+  the degenerate all-even case confirmed as exactly the excluded one. The
+  one inter-record disagreement (attack's EP clause-1 refutation vs
+  converge's counter-refutation) is settled AGAINST the attack by three
+  independent implementations plus this seat's own reading of the governing
+  row text. **H2_V READING RULED at this pen (the grading record's explicit
+  ruling): the cofinal (infinitely-often) reading per L647's row definition
+  is the reading in force; the EP card's "maximum" formula is repaired to
+  "minimum"; the attack's alternative repair ("class empty at V=0") is
+  REJECTED as it would write a false sentence into the corpus.** SURVIVED
+  is hygiene, not a tier: everything files tier-0/at-standing; nothing is
+  promoted.
+- **Addendum — fingerprint (computed after ALL 156.2 REVIEW writes:
+  corpus filings and repairs, the A1 verify-leg landing, L694 trims,
+  memory fold, plan post-mortem):** `aa64c44db52d6adfc2de54b3e97092e0193d1b84`
+  — exact command as run, from the worktree root, with
+  `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port`:
+
+  ```bash
+  cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port/.fractal/main.collatz.port/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Timing disclosure, recorded honestly: the REVIEW session ended at its
+  step boundary while the node battery ran in background (its task was
+  torn down mid-sweep with no completion record — 52 legs green, front
+  gates green, no failures, then killed); the token above was computed
+  at the NEXT seat (MANAGE, same iteration) after verifying by
+  `git status --porcelain` that the claim-bearing surface was
+  byte-for-byte REVIEW's last state (the exact 17-file modified set +
+  3 untracked additions of the filing pass; zero battery churn). No
+  claim-bearing text moved between the REVIEW writes and this token.

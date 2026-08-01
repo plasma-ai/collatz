@@ -10,11 +10,13 @@ desc: |
   and the rung-shadow cargo validator (all 376 adopted strict-deadline
   equality anchors with appended no-jump ladders, eight abstract
   strictness edges, the corrected carry bound c_w <= 3^p - 2^p
-  exhaustive through length 12).
+  exhaustive through length 12).  Beside them, the standalone verify
+  leg for the unconditional A1 discharge (all 524,286 parity words to
+  length 18, the proof mechanism asserted cell by cell).
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z
-updated: 2026-08-01T06:00:00Z
+updated: 2026-08-01T11:28:13Z
 ---
 
 # g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality/evidence
@@ -32,5 +34,11 @@ candidate-proof record at assets/rung_shadow_PROOF_AUDIT.md).  Courtesy
 transcripts are driver-written on each run and are not committed; the
 historical 4,073,007-prefix completeness enumeration is adopted asset
 scope, not re-enumerated here.
+
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality/evidence/verify/_index|verify/]]: Standalone exhaustive check of the unconditional A1 discharge (the
+negative-lane lemma): all 524,286 nonempty parity words to length
+18 with the proof mechanism asserted cell by cell, wide block
+families to Gamma ~ 7303, and the B1 corollary on 60,047
+real-orbit cells.
 
 ***

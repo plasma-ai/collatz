@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-08-01T06:10:18Z
+updated: 2026-08-01T11:26:51Z
 ---
 
 # spine_potential
@@ -205,7 +205,6 @@ G0 and G1 and G2P, quantified over valid readings and every
 enumerated fiber member, with no lift index; per-shell L526/L527/
 L528/L529 iffs componentwise. Conditional, in-statement, on exactly
 the tier-0 rows: L601 and L684-L689 statement fidelity plus L690.
-Nothing is promoted; every factor is an iff-component.
 
 [[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
 L92 (renormalized value identity): along any Syracuse orbit the renormalized

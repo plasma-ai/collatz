@@ -205,3 +205,32 @@ restore the index's HEAD bytes, then re-lint.
   drivers pass an explicit dir under the lead's gitignored
   `evidence/output/` (L694's spine_existence leg); only the canonical
   `main.py` is guaranteed bare-runnable.
+
+- **A battery green on profiles inside the coincidence locus proves
+  nothing about the constants.** The EP card's profile constants were
+  false for `m >= 1` yet its 15-check battery passed: the two checked
+  profiles sat exactly where the wrong and right forms coincide
+  (`m = 0`, where `2^{N_m} = 1`; `d = 1`, where the dropped d-factors
+  cancel). When a statement carries explicit constants, the battery
+  must include a cell where every parameter the constants depend on is
+  simultaneously nontrivial — identify the coincidence locus of
+  wrong-vs-right and test OFF it (kin to "out-of-sample means varying
+  the controlling invariant").
+- **Preservation claims are checked against the tree at the filing pen,
+  and receipts obey no-other-worlds INSIDE asset files.** The WTM
+  package listed nine verification artifacts of which eight were never
+  committed (including a "preserved failure" its own findings leaned
+  on), and its digest receipt named a retired scout's tmp path. An
+  artifact list ships only after `ls` confirms every row; a digest
+  receipt names a corpus path (library shelf holding); and the evidence
+  entry must hash the real bytes — a regex over the receipt text
+  validates nothing about preservation.
+- **A definitional dispute between chain seats is settled by the
+  convention-source row, read at the adjudicating pen.** The EP
+  clause-1 attack/converge split turned entirely on H2_V's "cofinally"
+  (L647's row, the card's own cited convention source); the attack's
+  every-junction reading produced a repair that would have written a
+  false sentence into the corpus. When two seats disagree on a
+  definition, the grading pen reads the governing row text itself and
+  rules explicitly on the record — never averages, never inherits the
+  louder verdict.

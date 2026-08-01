@@ -105,20 +105,35 @@ non-archimedean obligation holds.
   codes; it does not close L528 or L647.
 - The first independent audit run failed at the `2^1024` comparison because
   its verifier supplied only 180 *blocks* to a 180-*macro* comparison.  The
-  failure is preserved in `deep_audit_output_attempt1.txt`.  The corrected
-  verifier expands every macro to AB/BA, after which all four moduli and all
-  256 prefix identities pass (`deep_audit_output.txt`).  This was a verifier
-  scope bug, not a mathematical mismatch; preserving it prevents the
-  accidental 512-bit agreement from being mistaken for an independent proof.
+  corrected verifier expands every macro to AB/BA, after which all four
+  moduli and all 256 prefix identities pass.  This was a verifier scope bug,
+  not a mathematical mismatch.  The failed-attempt transcript was NOT
+  preserved (see Verification artifacts below), so the accidental 512-bit
+  agreement of the first attempt survives only as this recorded finding, not
+  as a re-runnable artifact.
 
 ## Verification artifacts
 
-- `probe_wtm_mahler.py`, `output.txt`: 13/13 first-pass checks.
-- `deep_audit.py`, `deep_audit_output.txt`: independent four-modulus and
-  256-prefix audit, exit 0.
-- `deep_audit_output_attempt1.txt`: preserved failed verifier attempt.
-- `Bugeaud_Yao_2017.pdf`, `PAPER.sha256`, `theorem_extract.txt`, `SOURCE.txt`:
-  primary-source receipt and exact theorem/Remark extract.
+What this evidence tree actually holds:
+
+- `../main.py` + `../util/wtm_battery.py` (output `../output/wtm_breadth.txt`):
+  the re-runnable exact battery — 13 natural welds, four deep welds through
+  `2^1024`, 256 A1 identities, 512 functional-equation coefficients — the
+  re-established form of the first-pass and deep-audit legs.
+- `PAPER.sha256`: digest receipt for the primary source, held as the library
+  shelf holding it names (the Bugeaud--Yao author manuscript; the published
+  version is a distinct file with a different digest and is not the pinned
+  object).  `../main.py` hashes the shelf bytes against this receipt.
+- `AUDIT.md` (this document): the audit record.
+
+NOT preserved (recorded honestly): the original session scripts and
+transcripts this audit was first run with — `probe_wtm_mahler.py`,
+`output.txt`, `deep_audit.py`, `deep_audit_output.txt`,
+`deep_audit_output_attempt1.txt`, `theorem_extract.txt`, `SOURCE.txt`.
+Their specific recorded figures (13/13 first-pass checks; the four-modulus /
+256-prefix audit; the preserved-failure transcript) are unverifiable as
+such; the mathematically equivalent legs live in the re-runnable battery
+above and were independently re-established at fresh parameters at grading.
 
 ## Standing
 

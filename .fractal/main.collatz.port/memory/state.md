@@ -1,16 +1,14 @@
 ---
 name: state
 desc: |
-  Keyhole mission position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED
-  at 138.4. 156.1 delivered the owed lane closeout except the scout
-  intake: relay sent, grading backlog CLEARED (three L315 families
-  HELD as one truth cell; supply docket accept-at-standing, the
-  (e)-classification ruled), anchor_horn_split MINTED (per-shell split
-  K_C<=>L526, K_A^{H1}<=>L527, K_A^{H2}<=>L528, tier 0), verify legs
-  adopted green. Scout RETIRED and its terminal estate MERGED at
-  156.2 PREPARE (07b24640, clean, gates green): four L647 filings +
-  132.x L568 wave + 159.1 closeout aboard. Remaining: REVIEW grades
-  the intake, DRAINED radio, finish gate.
+  Keyhole position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED at
+  138.4; the drain closeout is DELIVERED. 156.2 graded the scout
+  intake (audit SURVIVED): bridge/confinement convergence
+  CORROBORATED; EP card repaired (constants + min-junction formula,
+  V=0 witness upheld, cofinal H2_V ruling); WTM survived, source
+  package repaired; truncation + both 159.1 blocks at standing; A1
+  ruled discharged unconditionally. Remaining at COMMIT: gates,
+  DRAINED radio, routing notes, finish.
 tags: []
 sources: []
 created: 2026-07-30T21:23:55Z
@@ -21,6 +19,59 @@ updated: 2026-08-01T07:05:00Z
 
 ## Position
 
+- **156.2 INTAKE GRADED — THE DRAIN CLOSEOUT'S LAST GRADING ACT
+  (audit SURVIVED; own 819-family fresh-parameter refutation attempt
+  failed on every prong; three records current and model-matched).**
+  (1) **Convergence check CORROBORATE:** the scout's
+  `bridge_nu_integrality` and the root's `confinement_digit_ledger`
+  state ONE Φ-bounded ⟺ ν-integrality bridge (same word, carry,
+  residue, seed, bank, anchor after the index shift; boundedness forms
+  exact contrapositives on strictly increasing Φ); THEOREM D is a
+  strict special case (unit-gap depth ≥ 2 sits strictly inside the
+  bridge's convergent-ledger domain). No defect on either card;
+  grading record on the bridge card. (2) **EP card REPAIRED at this
+  pen (two defects, both machine-pinned):** general-`m` profile
+  constants corrected to `C_1 = 1/B_0, C_2 = A_0/B_0`
+  (`A_0 = a·2^{N_m}+d·c_m`, `B_0 = d·3^{D_m}`; the filed floor failed
+  every cell of the card's own profile and exceeded `2^{N_j}`), and
+  "maximum over junctions" → "minimum" (H2_V RULING OF RECORD at this
+  pen: cofinal reading per L647's row; the `V=0` witness
+  `[(30,2),(1,1)]` upheld — the attack seat's rival repair "class
+  empty at V=0" REJECTED as false; converge + resolve + own hand-check
+  concur). The qualitative kill, characterization direction, `m=0`
+  line all survived 3 implementations. (3) **WTM: math chain SURVIVED
+  (fresh legs beyond the filed battery; import citation audited
+  against the recovered primary source — scope exactly as consumed);
+  source package REPAIRED:** author manuscript shelved at
+  `math/library/diophantine/rational_approximation/` (digest matches
+  receipt), receipt de-sessioned (was a no-other-worlds violation),
+  evidence main now hashes shelf bytes (green in place), AUDIT.md's
+  artifact list corrected to what exists (8 of 9 listed artifacts were
+  never committed). (4) **Truncation D/J law survived** at fresh
+  parameters (66,628 cells; filed 33.5M-node census green in place);
+  density mechanism stays designed+unproved as the card states.
+  (5) **Both 159.1 blocks ACCEPTED at standing:** eps sweep min
+  561/1600 at (569,359)→(1054,665) + pinned min 1/3 + all eligible
+  eps ≥ 1/3; SY-21 elig2=0/jm1=+1/eligJ=2 at (19,12), elig2=0 at
+  (27,17) — reproduced independently at three seats (direct sweep,
+  Stern–Brocot mediant walk, digest-proved re-run). (6) **A1 RULED
+  DISCHARGED UNCONDITIONALLY** (grading finding, not a mint): the
+  pincer page's nonpositive-half-line argument proves L647's storage
+  identity with NO gap/depth/ledger hypothesis (already tier-0 twice
+  in-tree: pincer + WTM AUDIT.md item 5; strictness sharpening: odd
+  letter ⟹ n_min ≤ 2^N−1 makes the equality case vacuous); bridge
+  card's A1 scope sentences corrected; exhaustive verify leg
+  `evidence/verify/a1_unconditional.py` landed green (524,286 words,
+  0 failures). Asset judgments: rep_clock + deep_results genuine
+  validators; deadline_edge partial validator, completeness echo
+  disclosed on the card (scope limit, not concealment). L694 trims
+  done (desc ≤500, evidence index annotated). **Owed at COMMIT:**
+  gates + commit; DRAINED radio to root (p7); g2 radio naming the
+  graded L647-ladder repairs; root routing notes (pincer A1 paragraph
+  as citable standalone discharge; THEOREM D item 3 independent of
+  its items 1–2); then `fractal node finish` per the checklist.
+  ATTACK model attribution NOT RECORDED by the activity log (no model
+  column) — operator flag stands.
 - **156.1 LANE CLOSEOUT DELIVERED (audit SURVIVED; the estate entry
   156.2 runs from).** (1) **Grading backlog CLEARED.** The hunter's
   three L315 sufficiency families graded HELD at tier-0
@@ -526,8 +577,8 @@ requirement on g2p)
   SYNC still owes the feed check before acting on the drain frame.
 - **SCOUT TERMINAL ESTATE MERGED (07b24640, `--no-ff`, clean, no
   conflicts, nothing parked):** 75 files, +24,453. Contents: (1) the
-  FOUR L647 filings of record on
-  `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/`
+  FOUR L647 filings of record
+  under `math/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/`,
   — bridge_nu_integrality (rep-clock census + strict-deadline cargo
   folded in as evidence assets), w_tm_witness_kill (Bugeaud–Yao at
   (2,7,1,243), scope-honest single-word kill, AUDIT.md +

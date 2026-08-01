@@ -17,7 +17,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-08-01T05:41:52Z
+updated: 2026-08-01T11:26:51Z
 ---
 
 # g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/bridge_nu_integrality
@@ -33,7 +33,9 @@ minimum 39,000,094,439 at code 11010011100111, exact twin floor 5);
 and the rung-shadow cargo validator (all 376 adopted strict-deadline
 equality anchors with appended no-jump ladders, eight abstract
 strictness edges, the corrected carry bound c_w <= 3^p - 2^p
-exhaustive through length 12).
+exhaustive through length 12).  Beside them, the standalone verify
+leg for the unconditional A1 discharge (all 524,286 parity words to
+length 18, the proof mechanism asserted cell by cell).
 
 ***
 
@@ -84,9 +86,20 @@ tier-0-candidate standing inside L647's hypothesis bank.  THEOREM D of
 [[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
 discharges A1+B1 on unit-gap depth >= 2 words — strengthened ground,
 with that page's own scope line quoted: it names L647's general-word
-case as not consumed.  A1 for general words remains the only genuinely
-load-bearing unverified input; its wrap boundary case is classified on
-the pincer page.
+case as not consumed.  A1 for general words is discharged
+unconditionally at tier-0 candidate standing by the
+nonpositive-half-line argument the pincer page carries (no gap, depth,
+or ledger hypothesis — the ledger hypothesis is irrelevant to A1, a
+finite-prefix statement, since every finite block word extends to a
+convergent-ledger word); THEOREM D's unit-gap depth->=2 result is a
+strengthened QUANTITATIVE form of the same conclusion, not the
+frontier.  What the bridge still lacks is a non-author audit of the
+composed chain, not an argument for A1.  The general discharge is
+re-established exhaustively in this evidence tree
+(`evidence/verify/a1_unconditional.py`: all 524,286 parity words to
+length 18, zero failures, the proof mechanism asserted cell by cell;
+8,420 wide block families to Gamma ~ 7303; sharpness
+`min(3^D - y) = 1`).
 
 **The rep-clock reading (the same object as coset-minimum growth).**
 `n_min(J) = rep_{2^{N_J}}(periodized-prefix core)` presents L647's
@@ -139,8 +152,51 @@ global shadow-visit theorem (the named obstruction: nothing yet forces
 corner words to visit shadows — an immune family avoids them provably).
 
 **What is not claimed.**  No proof of either universal quantifier of
-the equivalence (the battery is finite); A1 stands at candidate level
-for general words (THEOREM D covers unit-gap depth >= 2 only, per its
-own page); no exponent-growth law from the census (the 0.61–0.81
-fluctuation forbids it); no shell is closed and no Collatz implication
-is asserted; plus lane only, as L647's row fences it.
+the equivalence (the battery is finite); A1's general discharge stands
+at tier-0 candidate standing (the pincer page's argument, one grading
+cycle at the commissioning pen, no non-author audit); no
+exponent-growth law from the census (the 0.61–0.81 fluctuation forbids
+it); no shell is closed and no Collatz implication is asserted; plus
+lane only, as L647's row fences it.
+
+## Adversarial standing and grading record
+
+**Standing.**  This card has survived one hostile fresh-parameter
+grading cycle at the commissioning pen; the card stays **tier 0** (one
+grading cycle, not an independent steward cycle).
+
+**Grading facts of record.**
+
+1. **Convergence corroboration.**  This bridge and the confinement
+   digit ledger
+   ([[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]],
+   tier 0, read live) state ONE Phi-bounded <=> nu-integrality bridge:
+   walked clause by clause at grading, the two pages share the letter
+   word, the carry (B0 is definitional by algebra once both pages are
+   read), the cylinder residue (B1), the 2-adic seed (B2), the real
+   bank (`S_N = C_N/3^D`, the same rational), and the anchor
+   normalization (identical after the 0/1-index shift, unit gaps
+   giving `N_j = D_j + j`); the boundedness forms are exact
+   contrapositives on the strictly increasing `Phi_j`.  THEOREM D's
+   domain is a strict subclass of this bridge's (per-block ledger
+   ratio `2(2/3)^d <= 8/9` for `d >= 2`), so the relation is overlap
+   with THEOREM D strictly inside the bridge — corroboration, no
+   defect on either page.
+2. **Fresh-parameter survival.**  An independent implementation of
+   the full identity chain on a fresh `{4,6,9}`-depth unit-gap family
+   (2,187 words, 15,309 boundary cells, 255,880 exact assertions) and
+   a second independent implementation on 819 general-gap families
+   (depths {1,2,5} x gaps {1,3,5}) reproduced every identity, zero
+   failures.  Scope fact recorded: the unit-gap family sits entirely
+   inside THEOREM D's proved domain, so it adds no evidence on the
+   general-gap case — the general-gap families and the A1 verify leg
+   are what reach beyond it.
+3. **Asset judgments.**  `assets/rep_clock_results.json` and the
+   deep-census asset are genuine exhaustive VALIDATORS (the mains
+   recompute and compare); `assets/rung_shadow_deadline_edge.json` is
+   a partial validator whose 4,073,007-prefix completeness metadata is
+   adopted asset scope — echoed, and disclosed as such on this card
+   and in the evidence index (a stated scope limit, not a
+   concealment).
+4. **Open, exactly as stated:** the two universal quantifiers of the
+   equivalence and the non-author audit of the composed chain.

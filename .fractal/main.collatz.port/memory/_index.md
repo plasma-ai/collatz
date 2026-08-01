@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-08-01T09:38:51Z
+updated: 2026-08-01T11:42:29Z
 ---
 
 # memory
@@ -20,13 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Keyhole mission position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED
-at 138.4. 156.1 delivered the owed lane closeout except the scout
-intake: relay sent, grading backlog CLEARED (three L315 families
-HELD as one truth cell; supply docket accept-at-standing, the
-(e)-classification ruled), anchor_horn_split MINTED (per-shell split
-K_C<=>L526, K_A^{H1}<=>L527, K_A^{H2}<=>L528, tier 0), verify legs
-adopted green. Scout RETIRED (f3e2ad05); 156.2 merges it, grades
-L647 filings, fires DRAINED, finishes.
+[[state|state]]: Keyhole position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED at
+138.4; the drain closeout is DELIVERED. 156.2 graded the scout
+intake (audit SURVIVED): bridge/confinement convergence
+CORROBORATED; EP card repaired (constants + min-junction formula,
+V=0 witness upheld, cofinal H2_V ruling); WTM survived, source
+package repaired; truncation + both 159.1 blocks at standing; A1
+ruled discharged unconditionally. Remaining at COMMIT: gates,
+DRAINED radio, routing notes, finish.
 
 ***

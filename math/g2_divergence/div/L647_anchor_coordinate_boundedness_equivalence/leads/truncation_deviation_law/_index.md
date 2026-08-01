@@ -123,3 +123,19 @@ mechanism is designed, not proved); no divergence or growth statement
 from the census (the compactness gap forbids it); no window-scale
 novelty beyond (J) (dedupe above); no twin statement (the twin control
 is a break exhibit, not a theorem); plus lane only.
+
+## Adversarial standing and grading record
+
+**Standing.**  This card has survived one hostile fresh-parameter
+grading cycle at the commissioning pen; the card stays **tier 0** (one
+grading cycle, not an independent steward cycle).
+
+**Grading facts of record.**  An independent implementation of the
+exact (D)/(J) truncation law at fresh digit parameters (66,628 cells,
+two discriminating mutation controls, both rejected) reproduced the
+law exactly; the filed evidence main re-ran green in place, its
+exhaustive census re-visiting all 33,554,430 nodes and reproducing the
+recorded `j = 20..24` minimum growth (10.519 bits) from exact
+endpoints.  The card's own limitation held under audit and is
+confirmed as the honest scope: the designed density mechanism remains
+unproved, and no density inference rides the finite census.

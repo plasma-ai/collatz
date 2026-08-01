@@ -98,3 +98,38 @@ would be the family statement this entry expressly does not make.
 **What is not claimed.**  No family-uniform kill; no shell consequence;
 no independent verification of the published theorem beyond hypothesis
 checking; no twin statement; nothing beyond the single word `W_TM`.
+
+## Adversarial standing and grading record
+
+**Standing.**  The mathematical chain has survived one hostile
+fresh-parameter grading cycle at the commissioning pen; the card stays
+**tier 0** (one grading cycle, not an independent steward cycle).
+
+**Grading facts of record.**
+
+1. **The chain survived.**  Fresh macro-carry, 2-adic weld, A1, and
+   functional-equation legs (23 macro cells, 3 deep welds at
+   `2^1152/2^1280/2^1536`, 320 A1 endpoint cells, 1,025 coefficients —
+   all beyond the filed battery's parameters) reproduced every
+   identity; the import citation was audited against the primary
+   source itself (Theorem 3.1 + the rational-argument Remark, the
+   Theorem 1.1 functional equation displayed verbatim, Theorem 4.1's
+   Hankel subsequence), and the scope is exactly as this card consumes
+   it.
+2. **Import-precision note.**  The primary source attaches
+   `max(r p^w, s) < p^{2w}` to the irrationality-exponent bound, not
+   to transcendence; this card's hypothesis set lists it anyway — a
+   harmless superset (it holds: `243 < 2^14`).  No rate is claimed, so
+   nothing changes.
+3. **Repaired at grading — the source package.**  The evidence
+   package's preservation claims were false as filed: the audit
+   document listed session artifacts (scripts, transcripts, the PDF
+   itself) that were not committed, the digest receipt named a
+   vanished session path (a no-other-worlds violation), and the
+   evidence entry only regex-matched the receipt text.  Repairs in
+   place: the author manuscript is shelved at
+   [[library/diophantine/rational_approximation/_index|the library]]
+   (digest byte-equal to the receipt), the receipt names the shelf
+   holding by corpus path, the evidence entry hashes the shelf bytes,
+   and the audit document's artifact list now states exactly what is
+   and is not preserved.

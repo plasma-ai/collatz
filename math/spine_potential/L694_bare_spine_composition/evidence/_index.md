@@ -14,6 +14,8 @@ updated: 2026-08-01T06:10:18Z
 
 [[spine_potential/L694_bare_spine_composition/_index|..]]
 
-[[spine_potential/L694_bare_spine_composition/evidence/main.py|main.py]]: ...
+[[spine_potential/L694_bare_spine_composition/evidence/main.py|main.py]]: Dispatcher: runs the source lead's L(6) spine-existence battery
+and the bare-spine certificate with the composed-predicate legs in
+place, propagating real exit codes; exit 0 only if every leg passes.
 
 ***

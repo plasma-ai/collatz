@@ -51,15 +51,23 @@ subsequence slack), at the maximal order
 
 with explicit profile constants: writing the tail seed
 `xi = c_P / (2^{N_P} - 3^{D_P}) = -a/d` in lowest terms (`a, d > 0`,
-`d` odd), `C_1 = 2^{N_m} / (d 3^{D_m})` and
-`C_2 = (a 2^{N_m} + c_m) / 3^{D_m}` (pre-period totals
-`(D_m, N_m, c_m)`; for `m = 0`: `n_min(j) >= (2^{N_j} - a)/d`, attained
-with equality on rung `(3,2)`).  **Class characterization, part of the
-statement:** an eventually periodic block word is corner at some `V`
-IFF its tail period is supercritical (`3^{D_P} > 2^{N_P}`, an integer
-comparison; equality impossible); the minimal such `V` is the maximum
-over the period's junctions of `ceil((3d' - 2g)/5)`, and H2_V
-cofinality reduces to ONE junction of the period.  **Non-emptiness at
+`d` odd), the full seed is `x = -A_0/B_0` with
+`A_0 = a 2^{N_m} + d c_m` and `B_0 = d 3^{D_m}` (pre-period totals
+`(D_m, N_m, c_m)`), and `C_1 = 1/B_0`, `C_2 = A_0/B_0` — i.e.
+`n_min(j) >= (2^{N_j} - A_0)/B_0`, tight infinitely often (for
+`m = 0`: `n_min(j) >= (2^{N_j} - a)/d`, attained with equality on rung
+`(3,2)`).  The floor is three lines: the pre-period map sends the full
+seed to the tail seed, `(3^{D_m} x + c_m)/2^{N_m} = -a/d`, so
+`x = -A_0/B_0`; then `n_min(j)` lies in the full seed's cylinder,
+`B_0 n_min(j) + A_0 ≡ 0 (mod 2^{N_j})` with `B_0 n_min(j) + A_0 > 0`,
+forcing `B_0 n_min(j) + A_0 >= 2^{N_j}`.  **Class characterization,
+part of the statement:** an eventually periodic block word is corner
+at some `V` IFF its tail period is supercritical
+(`3^{D_P} > 2^{N_P}`, an integer comparison; equality impossible); the
+minimal such `V` is the minimum over the period's junctions of
+`ceil((3d' - 2g)/5)` — H2_V cofinality reduces to ONE junction of the
+period, so one clearing junction suffices and the other junctions
+impose nothing.  **Non-emptiness at
 every `V`:** at `V = 1`, `(2,1)^inf` (ledger `(8/9)^j` exactly; seed
 `-5`); at `V = 0`, the period `[(30,2),(1,1)]` (supercritical by
 `3^31 > 2^34`).
@@ -113,10 +121,57 @@ rational-versus-integer step.
 **What would sharpen this.**  Author the candidate proof at claim
 grade (the assembly above written out, junction bookkeeping included);
 run the battery over a catalogue of EP profiles beyond the two
-representatives; and pose the successor question the mint exposes —
-the aperiodic sub-critical residue class — to the obligation's owner.
+representatives — including at least one cell with `m >= 1` AND
+`d > 1`, the parameter region where a wrong profile constant is
+visible (the two filed profiles have `m = 0` or `d = 1`, where the
+corrected and any `2^{N_m}`-inflated constants coincide); and pose the
+successor question the mint exposes — the aperiodic sub-critical
+residue class — to the obligation's owner.
 
 **What is not claimed.**  No proof of the universal statement here (the
 battery is two profiles plus twin); no aperiodic content whatsoever; no
 shell consequence; plus lane only; the L260 dependency is cited at its
 ledger tier, never re-proved.
+
+## Adversarial standing and grading record
+
+**Standing.**  This card has survived one hostile fresh-parameter
+grading cycle at the commissioning pen, with two statement defects
+found by that cycle and repaired in place; the card stays **tier 0**
+(one grading cycle at the commissioning pen, not an independent
+steward cycle).
+
+**Grading facts of record.**
+
+1. **The qualitative kill survived every implementation.**  The
+   L260/T2 sign assembly (supercritical tail seed negative, realizer
+   positive in every cylinder), the characterization direction (corner
+   IFF supercritical tail), the `m = 0` floor with its equality on
+   rung `(3,2)`, and the `(2,1)^inf` figures (`n_min(j) = 2^{N_j} - 5` at
+   every `j`) were reproduced by three independent implementations at
+   fresh parameters, zero mismatches.
+2. **Repaired at grading — the general-`m` profile constants.**  The
+   originally filed `C_1 = 2^{N_m}/(d 3^{D_m})`,
+   `C_2 = (a 2^{N_m} + c_m)/3^{D_m}` are false for `m >= 1`: on this
+   card's own `(1,2) + (2,1)^inf` profile the printed floor fails at
+   every cell and exceeds `2^{N_j}` (at `N = 6`: floor 157 against
+   `n_min = 29` and `2^6 = 64`), contradicting the display's own
+   right-hand end.  The single error is a spurious `2^{N_m}` factor
+   (pre-period length counted twice) plus dropped `d`-factors invisible
+   at `d = 1`.  The corrected constants displayed above hold at every
+   cell and are attained infinitely often (`j = 2, 4, 6` on that
+   profile).  The filed battery stayed green because its two profiles
+   sit exactly where the two forms coincide (`m = 0`, or `d = 1`).
+3. **Repaired at grading — the junction formula.**  The originally
+   filed "maximum over the period's junctions" contradicted the same
+   sentence's "reduces to ONE junction": under the H2_V definition in
+   force (L647's row: cofinally, an unbounded index set), one clearing
+   junction recurring infinitely often suffices, so the minimal `V` is
+   the MINIMUM over junctions.  Ruling of record at the grading pen:
+   the cofinal reading per L647's row is the reading in force; the
+   `V = 0` witness `[(30,2),(1,1)]` is correct as written (junction
+   values 0 and 18; supercritical `3^31 > 2^34`; ledger convergent)
+   and the alternative repair "class empty at `V = 0`" — which
+   presupposes an every-junction reading — is rejected as false.
+4. **Battery blind spot recorded** in *What would sharpen this*: the
+   next battery touch adds an `m >= 1` AND `d > 1` cell.

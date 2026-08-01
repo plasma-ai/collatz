@@ -8,7 +8,6 @@ desc: |
   enumerated fiber member, with no lift index; per-shell L526/L527/
   L528/L529 iffs componentwise. Conditional, in-statement, on exactly
   the tier-0 rows: L601 and L684-L689 statement fidelity plus L690.
-  Nothing is promoted; every factor is an iff-component.
 tags: []
 sources: []
 id: L694
