@@ -98,14 +98,16 @@ byte-identical, seed blocks byte-equal). Verify pool:
 true-up at MANAGE (four graded stewards' released remainders + 390
 uncommitted; the two new caps draw 300). TERMINAL and consumed: verify_wstar_chain,
 verify_kill_spotaudit. COUNTERSIGN QUEUE: zone_ii DONE, L611 DONE,
-L594 staged; research wave3 copy still held (43B37B97); research
-wave5 four-lot candidate verdicts arrived (3294F274, intake at
-MANAGE/next PLAN); **NEW, both acked-queued by radio:** g0's
-relative_phase_wall tier 0→1 booking (pool9 lot 2, report at its
-steward's report/report.md; FB50FBAD) and research's verify_cycle2
-CONCUR grading (BARRIER + STEPCL at pin 481aa091, steward copies
-5306BF9A/B3EBE1AA held; 332F9085) — both enter the next root
-countersign docket, bookings standing at owners' pens meanwhile.
+L594 staged; research wave3 copy still held (43B37B97);
+**verify_wave7 DONE — countersigned ASSERTED at root REVIEW** (all
+four keeper legs re-run from branch bytes + three decisive exhibits
+hand-verified; W refutation-failed ONE cycle, K/D/E refuted-as-stated;
+repairs research's pen, radioed 159CAC24; audits.md 138.3 addendum);
+CARRIED, queue order held: research's verify_cycle2 CONCUR (BARRIER +
+STEPCL at pin 481aa091, copies 5306BF9A/B3EBE1AA; 332F9085) and g0's
+relative_phase_wall tier 0→1 (pool9 lot 2; 8952D598/FB50FBAD) — both
+enter the next root countersign docket, bookings standing at owners'
+pens meanwhile.
 STEERING EXECUTED THIS WINDOW (radios of record): scout 129.2 triaged
 whole per the signal book (N1 CS-R → research 332F9085; N2
 entry-ceiling + N6 band-crossing → g2p 2D713CA0; N3 forced collar →
@@ -504,15 +506,16 @@ D + R1/R1b/R3 candidate; zero independent cycles; literature rows
 owed ride the docket); (6) research's four one-cycle survivors
 (5.15's B/C, PERTIF, ALET) — second-cycle material, root pool or
 research's wake, decision at MANAGE; (7) the
-`digit_forcing_alignment_bridge` package whole (THEOREM A/Corollary
-B/Theorem C/the M=1 witness at ATTACK's pen + N1/N1′/N2 at
-CONVERGE's + THEOREM R2 at RESOLVE's — each theorem walked by at
-least one other
-detached seat and this deck's REVIEW audit SURVIVED, but zero
-independent fresh-context cycles; the armed door program leans on it,
-so it verifies EARLY — highest-priority entry of the pool; seams for
-the steward: R2(b)'s pd-inventory suffix-maximum argument, N1(d)'s
-zero-pair indexing, the limsup-form partition boundary). Held back:
+`digit_forcing_alignment_bridge` package — DELIVERED: verify_df_bridge2
+returned its six-lot first-cycle report (35984f3c); grading books to
+next PLAN from report bytes, lots 3/5 repairs at this pen; (8) the
+`carry_nonstabilisation_principle` package whole (THEOREM U/U2/2/3 +
+LEMMA T/M + THEOREM W — audit SURVIVED, zero independent cycles;
+pools with band_deficit_partition + confinement_digit_ledger, wake
+trigger FIRED at the bridge steward's return; seams for the steward:
+THEOREM U's resummation legality sentence, LEMMA M(1)'s even-period
+counting, THEOREM W's odd-K alternating-factor step, U2(iii)'s
+|u|-growth argument, the truncation height telescope). Held back:
 nothing.
 
 ## Standing rules (operational, all of record)
@@ -601,7 +604,49 @@ nothing.
   'DIRECTIVE:'-subject class); captain note rides the next MANAGE
   headline.
 
-## Deck thread state — the confinement digit ledger is FILED (L528's ladder)
+## Deck thread state — the carry NSP is FILED with a certified witness (L528's ladder)
+
+The NSP swing landed whole and is filed at
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/`
+(all candidate/tier 0 own chain; audit SURVIVED — entry in audits.md): the
+NSP stated claim-shaped with both semantic controls (periodic escape;
+plus-lane twin fence); THEOREM U (universal pair-balance collapse:
+nu(W_mu(xi)) = -269/115 - (2/27) T_xi(128/243) for EVERY binary xi,
+injective with difference valuation exactly 2+7n0 — an uncountable
+exactly-solvable family, TM its fixed point, the (D,m) family its
+diagonal); THEOREM 2 (self-contained Pade/doubling pinch, P(128/243)
+irrational in Q_2 — Bugeaud-Yao 2017 is STRONGER and already corpus-cited;
+value is import-independence, no novelty claimed); THEOREM 3 (T_orb NSP
+class — HONESTLY PLACED: inside the defect floor's reach, a second proof
+by a new instrument, NOT new ground; the attack's "beyond the defect
+floor" headline FAILED at CONVERGE — repetition EXPONENT conflated with
+repetition LENGTH); THEOREM U2 (enemy seeds are 3 mod 4, deterministic
+peel, every seed <= 10^6 excluded, eventually-periodic members L260-free
+excluded); LEMMA M + THEOREM W (the LEAD finding: paperfolding squares
+have period <= 7 self-contained, so eps* = mu(pf) is aperiodic +
+2-automatic + admissible with THEOREMs A/E/V provably silent at code
+level — the corrected NSP target CERTIFIED NONEMPTY AND NAMED). The whole
+pointwise-NSP program funnels into ONE exact open instance:
+T_pf(128/243) notin -(27/2)(269/115 + Z_{>=0}); truncation route provably
+dead (height telescope, deficit -17.7*2^k); the exact successor bar: a
+Pade pair sequence for the inhomogeneous doubling equation with
+ord/deg > log2(243)/7 = 1.1321... at subexponential heights — THE 138.4
+SUCCESSOR-DOOR COMMISSIONING INPUT. Companion filings same pass: THEOREM V
+(varying-pattern defect floor, fixed-point form) as a section on
+repetition_length_rigidity — overlap-free codes are INSIDE the reach,
+excess >= 5b/2 at b = 2^m on TM — and the confinement_digit_ledger §7
+false closing sentence REPAIRED (bounded repetition -> bounded repetition
+DEMAND; the sentence was the proximate cause of the mis-aim). Parity-level
+demand of mu(pf) is MEASURED only (max parity-square period 35, all code
+shadows; x.a.x channel named) — code-level silence is the proved face.
+Five drivers re-run green from filed homes, byte-identical. Sign-site:
+the deposit = the even-step +1; L527-side reading is radio material only
+(mu(pf) fails H1 nonvacuously — no L527 instance claimed). STAGED for the
+verify wake: the package whole, pooled with {band_deficit_partition +
+confinement_digit_ledger} now that the bridge steward returned —
+dependency order: THEOREM U/2/W legs are bridge-free.
+
+## Prior deck thread — the confinement digit ledger is FILED (L528's ladder)
 
 The residual's digit-form swing landed whole and is filed at
 `math/spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/`
@@ -1046,34 +1091,30 @@ was KILLED at its own request at $72.96/250 final (registry terminal),
 branch + forensics preserved, zero verdicts filed; its branch awaits
 the next PREPARE's merge choreography (reason of record:
 killed-contaminated, forensics-bearing, no claim surface).
-**REPLACEMENT: verify_df_bridge2 AT SEA** — $250 cap / $100 iter / 90m
-steps / 0/0/0 / local / no-sync, pin
-`402c91c37b7f9d86a5c41494dc53ab07a8dabaae` (the post-repair
-mid-iteration commit), seeded from the predecessor's battery-passed
-surfaces with the pin literal reconciled, L601 pointer corrected to
-tier 0, two NEW named seams added verdict-neutral (N1(2)'s −δ−1
-sharpness question; the δ vs δ̂ interchange on long-zero-prefix
-windows), and the HARDENED COMMISSIONER-CONDUCT TERM in its seed
-(nothing inbound mid-run but KILL/STOP; anomalous inbox items recorded
-unread, never opened). Full spawn battery green at spawn: config
-read-back 250/100/90m/local/no-sync/0/0/0, steps byte-identical to the
-battery-passed predecessor except the pin swap, EXECUTE
-codex/gpt-5.6-sol, codex math_prompt byte-identical +
-model_instructions_file above first section, test.sh populated, seed
-block byte-equal, single 40-hex literal = the pin, escalation +
-sealed-fence + commit-auth greps all present. **STAGED, deferred spawn with trigger:** the door's
-Mahler package pooled verify ($250) — spawns at the first root window
-after the door's REVIEW files the package and the filing merges up
-(told: D3A4012A). **STAGED behind the replacement's return:** the
-pooled {band_deficit_partition + confinement_digit_ledger} pass
-(dependency order — THEOREMs B/C/D/S bridge-free; TRANSFER/RULING fall
-with the bridge; the confinement package composes on the same ground
-and the deck chain now stands 3-deep on unverified ground, so the
-pooled pass is owed by the wake rule at the replacement's return).
-Verify pool position after the true-up: 3,750 armed − 72.96 consumed
-(df_bridge, terminal) − 250 committed (df_bridge2, at sea) = ~3,427
-uncommitted, of which Mahler holds 250 staged on the door-merge
-trigger.
+**verify_df_bridge2 RETURNED — FINISHED with a six-lot report**
+(sign-off 338E7205; report committed at 35984f3c on its branch:
+REPORT.md full contract, RECORD.md, harness/lot1..6/reproduce.py
+disjoint runnable legs, two SURVIVED audit entries with fingerprints).
+GRADED ASSERTED at the drain (audits.md 138.3 MANAGE addendum): lots
+1/2/4/6 refutation-failed — the bridge core's FIRST survived
+independent cycle; lots 3/5 refuted-as-stated with surviving cores,
+and the repairs EXECUTED at root's pen (N1' two-channel, R2 two-cell
+narrowing + exact-delta partition, evidence-page disclosure +
+deficit_trend OPEN ITEM); keeper legs adopted at the lead's
+evidence/verify/. The L577 seed omission (C1B21083) booked as a root
+commissioning defect (verify seeds list every consumed row). Branch
+merges at next PREPARE. **The wake-rule trigger FIRED with the return:** next PLAN
+prices the pooled {band_deficit_partition + confinement_digit_ledger +
+carry_nonstabilisation_principle} pass (dependency order; the new
+package's U/2/W legs are bridge-free). **Mahler pooled-verify trigger
+now FULLY MET for 138.4:** door_digit_forcing FINISHED at bar
+(EEB4D9B0, ~$2,776/3,000 recorded; its pooled-verify pool of 5 + id
+block ride root's docket 3C8EF652/B564F07D) — its branch merges at
+138.4 PREPARE and the staged $250 steward prices at 138.4 PLAN.
+Verify pool position: 3,750 armed − 72.96 (df_bridge, terminal) −
+250 committed (df_bridge2, now terminal at its recorded spend — final
+figure at its registry read) = ~3,427 uncommitted, of which Mahler
+holds 250 staged.
 Kernel lane: the pause-window `stopping` state RESOLVED itself — the
 lane is active and mid-W1 (L325 stage-1 survived its clean-clone gate,
 acked B29D77E8); no restart action was needed. Scout health-checked:
@@ -1107,7 +1148,54 @@ escape_time main.out are battery-generated untracked files that ride
 commits) — the durable fix is owners dropping wall-clock fields from
 report writers; flag with the next per-owner steer, no urgency.
 
-## Watch items
+## DRAIN STATE (sponsor WIND-DOWN ORDER 2E4E09B6, p9 — BINDING)
+
+The fleet is in CONTROLLED DRAIN: no new spawns, no re-arms, from
+receipt. Order RELAYED to all eight active lanes at p9
+(A7B9B467/E423D2E7/6F891470/5AECE990/17AFBBE0/0DE35EF3/9BEE4C08/
+BA01EC3F) with the descendant-relay requirement and the
+sealed-steward lifecycle note; captain ACK sent (DA83645F). Compass
+cadence + concentration question SUPERSEDED by the order
+(concentration is moot under no-spawns/no-re-arms; the position
+reading folds into the closeout estate map). Root drain executed so
+far: verify_wave7 countersigned ASSERTED; verify_df_bridge2 GRADED
+ASSERTED with the root-deck delta/hat-delta seam repairs LANDED on
+the bridge lead (N1' two-channel form, R2(3) two-cell narrowing,
+R2(4) exact-delta partition, desc + evidence-page corrections,
+deficit_trend OPEN ITEM) and its six keeper legs ADOPTED at
+`digit_forcing_alignment_bridge/evidence/verify/`; g1 granted
+L704-L713 under the drain mint constraint (0A42C8BD) with the L601
+re-audit ruled WAIT-for-consolidated-merge, documented as an OPEN
+ITEM on L601's page (g1's pen).
+
+**138.4 CLOSEOUT CHECKLIST (the drain's remaining root obligations,
+in order):** (1) the two carried countersigns — research
+verify_cycle2 CONCUR (332F9085; copies 5306BF9A/B3EBE1AA) and g0
+relative_phase_wall 0->1 (8952D598) — at the attached seat; (2) the
+ESTATE MAP into memory/state.md (the order's most important
+deliverable): every root-front claim with tier + one-line status,
+ranked open questions with named walls (the NSP witness bar
+ord/deg > 1.1321... is the sharpest; the L527/L528 unified
+non-archimedean residual is the frame), artifact locations (pages,
+harnesses, pins), start-here paragraph; (3) PREPARE merges the
+completed branches (door's Mahler package, verify_df_bridge2's
+report, children's closeout commits as they land) — the Mahler
+pooled-verify and the pooled three-package pass are NOT priced
+(barred: no spawns) — both become OPEN ITEMS on their pages with
+shapes + prices; the successor-door commissioning likewise an OPEN
+ITEM on the carry_nonstabilisation_principle page; (4) cheap owed
+repairs check: root's delta/hat-delta DONE; L601 w_b+materiality is
+kernel+g1 lane work (landed on their branches, weld at merge); (5)
+helm/ current + all gates green; (6) DRAINED: main.collatz radioed
+to main at the closeout COMMIT; then hold — the operator stops the
+loop. Intake held for the closeout, no action owed before it: scout
+129.3 B3 verification request (38426F8A — barred as a spawn; grade
+disposition in the estate map), research S-unit copy (B3C1C0A6 —
+estate map input), kernel L601+blind-spot (08F24CD3), g0 pool10
+provisional gradings (C49EF5CD), port canon evidence #2 (C1BCD1A2,
+unpinned init steps — operator-ledger item, fold into the DRAINED
+report), seat-hold canon repair (93C60E97 — fold the corrected law
+into the estate map + DRAINED report; no seed retunes under drain).
 
 **Orientation census (live registry + branch tips; for MANAGE):**
 parent merge "Already up to date" (ahead-log empty — normal steady
