@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-31T15:19:10Z
+updated: 2026-08-01T00:31:21Z
 ---
 
 # g1_tower
@@ -356,6 +356,33 @@ L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
 landing. Closes route (i) of L600's trichotomy for bank-level
 conclusions, leaving the seed-bitlength route as the only survivor.
 A no-go; bounds nothing, kills a proof class. Map: T.
+
+[[g1_tower/L696_doubling_ladder_mahler_class/_index|L696_doubling_ladder_mahler_class/]]: L696 (the doubled-pair Mahler class): every constant-gap word
+W_{D,g}=product_m(1^(D2^m)0^g)^2 is aperiodic, H1-TENDING,
+DIV*, strictly sub-critical, and has irrational 2-adic seed by an
+exact one-variable Mahler collapse and L697's degree-one pinch.
+Thus its binary digit support is unbounded.  The g=1 [4/4] proof is
+retained as the first route. Author-recorded tier 0; no novelty claim.
+
+[[g1_tower/L697_degree_one_mahler_pinch/_index|L697_degree_one_mahler_pinch/]]: L697 (the degree-one Mahler pinch): for
+H_g=x^2+2^g x^3+4^g H_g(x^2), the pair
+B=1-2^g x, A=x^2 has exact remainder order 5 and gives an
+elementary two-completion irrationality proof at q=(2/3)^D.  Its
+vanishing-to-denominator ratio is the ceiling 2, certified by 4>3.
+Author-recorded tier 0; no novelty or priority claim.
+
+[[g1_tower/L698_pair_multiplicity_threshold/_index|L698_pair_multiplicity_threshold/]]: L698 (the multiplicity threshold): repeating each geometric run k
+times reaches the bridge's sub-critical region exactly for k>=2,
+equivalently 3^k>2^(k+1); the single-run ladder is super-critical.
+This identifies doubled pairing as the minimal geometric device that
+reaches the digit-forcing door's bar. Author-recorded tier 0.
+
+[[g1_tower/L699_mahler_genre_no_escape_strip/_index|L699_mahler_genre_no_escape_strip/]]: L699 (Mahler genre no-escape-strip): every nonrational integer
+solution H=P+cH(x^s), s>=2, has irrational 2-adic value at
+q=(2/3)^D.  The guaranteed lower bound for the one-point pinch
+ratio tends to 2>log2(3), so margin never obstructs this genre;
+the schedule-side entry condition is finite Mahler-grammar collapse.
+Author-recorded tier 0, with audit and scope fences explicit.
 
 ***
 

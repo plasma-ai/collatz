@@ -1,13 +1,12 @@
 ---
 name: genre_map
 desc: |
-  The door's territory sorted by schedule genre against instrument
-  genre: theta/Tschakaloff (banked, real threshold + escape strip),
-  Mahler/doubling (the door's held ground, no escape strip), and
-  tower/cascade (w*, the named open target — grammar closure, not
-  margin).
+  The door's territory sorted by schedule genre against instrument genre:
+  theta/Tschakaloff (banked threshold and escape strip), Mahler/doubling
+  (claims L696--L699, no margin strip), and tower/cascade (the open
+  grammar-collapse target).
 created: 2026-07-31T22:08:52Z
-updated: 2026-07-31T22:08:52Z
+updated: 2026-07-31T23:25:09Z
 ---
 
 # genre_map
@@ -16,25 +15,22 @@ The door's territory sorts by schedule genre against instrument genre:
 
 - **theta / Tschakaloff genre** (linear run growth, linear-or-periodic
   gaps; fixed or fattening modulus): g1's held ground on the L527 ladder
-  (`tschakaloff_ramp_seed_irrationality` + comb extension), audit-gated,
-  with a REAL threshold `theta* = 0.2375013…` and a named ESCAPE STRIP.
-  The door informs from it, never leans on it.
-- **Mahler / doubling genre** (geometric run growth, constant gaps):
-  THE DOOR'S HELD GROUND, candidate rung, own chain — the
-  `doubling_ladder_mahler_class` lead (`W_{D,g}`, all `D,g ≥ 1`:
-  H1-TENDING + DIV* + strictly sub-critical + seed irrational, hence
-  `β(N) → ∞`), with LEMMA P1 (`[1/1]` pair, ratio 2 = ceiling,
-  certificate `4 > 3`), THEOREM W (every constant gap), PROPOSITION K
-  (pair-multiplicity threshold `3^k > 2^{k+1}` — k=2 minimal), THEOREM NT
-  (the genre has NO escape strip: margin never obstructs; the obstruction
-  is the COLLAPSE question — whether a schedule's zero-exponent grammar
-  closes under a finite integer Mahler grammar `H = P + cH(x^s)` —
-  schedule-decidable, the bar's legal obstruction form).
-- **tower / cascade genre** (`w*`, geometric-cascade blocks): the named
-  open target. After NT the question is grammar closure, not margin.
-  Non-constant gaps break grammar uniformity at the `(2^{g_i}−1)`
-  factors — the next-nearest widening. The reduced-height (3-adic
-  cancellation) face is provably empty on `w*`: every zero-run of `w*`
-  has length one, an odd gap resets `v₃(C_t+2^t)` to zero exactly, and
-  window-`η` is run-invariant, so the criterion collapses to the
-  archimedean deficit, which runs the wrong way on `w*`.
+  (`tschakaloff_ramp_seed_irrationality` plus its comb extension),
+  audit-gated, with a real threshold `theta*=0.2375013...` and a named
+  escape strip.  The door informs from it and does not lean on it.
+- **Mahler / doubling genre** (geometric run growth, constant gaps): the
+  door's held claim-rung ground, author-recorded tier 0.  L696 records
+  `W_{D,g}` for every `D,g>=1` (H1-TENDING, DIV*, strictly sub-critical,
+  irrational seed, hence `beta(N)->infinity`); L697 records the degree-one
+  pinch (ratio 2, certificate `4>3`); L698 records the minimal multiplicity
+  threshold `3^k>2^(k+1)`; and L699 records that the guaranteed Mahler-pinch
+  lower bound reaches `2>log_2(3)`, so margin is no obstruction once the
+  finite grammar exists.  These are candidate proofs awaiting the pooled
+  pass, not novelty claims.
+- **tower / cascade genre** (`w*`, geometric-cascade blocks): the named open
+  target.  The question is grammar closure, not margin.  Nonconstant gaps
+  break uniformity at the `(2^{g_i}-1)` factors.  The reduced-height
+  3-adic face is empty on `w*`: every zero-run has length one, an odd gap
+  resets `v_3(C_t+2^t)` to zero, and the window statistic is run-invariant,
+  so that criterion collapses to the archimedean deficit, which has the
+  wrong sign on `w*`.

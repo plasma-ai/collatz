@@ -1,46 +1,31 @@
 ---
-name: spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/doubling_ladder_mahler_class/derivation
-title: 'Candidate theorem: irrational seeds on the doubled-pair ladder'
+name: g1_tower/L696_doubling_ladder_mahler_class/_proof
 desc: |
-  The full derivation: W_D membership (H1 TENDING, DIV*,
-  sub-criticality), the one-value Mahler collapse, the [4/4] Pade
-  irrationality lemma (first route), then LEMMA P1 (the optimal
-  degree-1 pinch), THEOREM W (the widened class W_{D,g}), and
-  PROPOSITION K (the pair-multiplicity threshold 3^k > 2^{k+1}).
+  Proof of L696: doubled-pair schedule membership, exact one-value
+  collapse, the retained [4/4] core irrationality route, and the
+  widening to every constant gap through L697.
 tags: []
 sources: []
-created: 2026-07-31T21:55:48Z
-updated: 2026-07-31T21:55:48Z
+created: 2026-07-31T23:25:09Z
+updated: 2026-07-31T23:25:09Z
 ---
 
-# Candidate theorem: irrational seeds on the doubled-pair ladder
+# g1_tower/L696_doubling_ladder_mahler_class/_proof
 
-**Standing.** Candidate proof awaiting adversarial audit, tier 0, own chain.
-Nothing in this file asserts a verification tier.  The map convention is the
-shortcut map `T(x)=(3x+1)/2` at odd `x` and `T(x)=x/2` at even `x`, with parity
-recorded before each step.  Sections 1–5 prove the gap-one family `W_D`;
-sections 6–8 extend the same spine to the two-parameter family `W_{D,g}`
-(every constant gap), replace the `[4/4]` instrument by the optimal degree-1
-pinch, and prove the pair-multiplicity threshold.
+[[g1_tower/L696_doubling_ladder_mahler_class/_index|..]]
 
-## Statement
+***
 
-For every integer `D >= 1`, let
-
-\[
- W_D=(1^D0)(1^D0)(1^{2D}0)(1^{2D}0)(1^{4D}0)(1^{4D}0)\cdots .
-\]
-
-Then `W_D` is aperiodic, satisfies positional `H1` and `DIV*`, and belongs to
-the sub-critical region of the digit-forcing bridge: on every sufficiently
-late all-one window its deficit `delta` tends to `+infinity`.  Its 2-adic seed
-`nu(W_D)` is irrational.  Hence `nu(W_D)` has infinitely many nonzero binary
-digits, equivalently `beta(N) -> infinity`.
-
-The only imported mathematical rows are L577 (tier 1), for the positional
-anchor/score and H1 dictionary, and L601 (tier 0), for the seed-series and
-TIF* vocabulary.  The series identity and every new arithmetic step are
-derived below rather than imported from another tier-0 lead.
+Use the shortcut map `T(x)=(3x+1)/2` at odd `x` and `T(x)=x/2` at
+even `x`, with parity recorded before each step.  The proof first treats the
+core `W_D=W_{D,1}`, retaining its independently valid `[4/4]` auxiliary
+route, and then widens the schedule algebra and membership to `W_{D,g}`.
+The general irrationality step is exactly
+[[g1_tower/L697_degree_one_mahler_pinch/_index|L697]].  The imported corpus
+rows are [[g1_tower/L577_anchor_clearance_reduction/_index|L577]] at tier 1
+for the anchor/H1 dictionary and
+[[g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 for the seed and
+DIV* vocabulary.
 
 ## 1. Schedule formulas and membership
 
@@ -156,11 +141,11 @@ zero term after run `i`, then
 Were these quotients `rho*sigma^i`, the equality would force `sigma=1` and
 hence the next equality, a contradiction.  Thus the plan's theta-reachability
 kill does not fire.  The corpus's own boundary reading concurs:
-`leads/theta_reach_boundary` states (candidate) that the named theta moves
+the `theta_reach_boundary` lead on L527's ladder states (candidate) that the named theta moves
 reach exactly the eventually quasi-affine block schedules at one modulus, and
 the doubling schedule is not quasi-affine.  Nor is `W_D`'s run sequence an
 arithmetic progression, so it is not in
-`tschakaloff_ramp_seed_irrationality`'s family; and `mahler_sparse_decoupling`
+the `tschakaloff_ramp_seed_irrationality` lead's family; and `mahler_sparse_decoupling`
 is a different "Mahler" (Z-numbers / Flatto–Lagarias–Pollington) with no
 perimeter overlap.
 
@@ -364,81 +349,8 @@ estimate, measure-to-pointwise upgrade, or residual seed-supply count occurs.
    two-point exponent.  The executable battery independently enumerates every
    exponent contributing to it.
 
-## 6. LEMMA P1: the degree-1 pinch (optimal; the `[4/4]` pair is the
-## recorded first route)
 
-> For `g >= 1` let `H_g(x) = x^2 + 2^g x^3 + 4^g H_g(x^2)`, and set
->
->     B(x) = 1 - 2^g x ,      A(x) = x^2 .
->
-> Then `R := B H_g - A` has order exactly `5`, leading coefficient exactly
-> `-2^{3g}`, and `v_2(r_j) >= 3g` for all `j >= 5` (equality only at
-> `j = 5, 6`). Hence for `q = (2/3)^D`, `q_n = q^{2^n}`,
->
->     v_2(R(q_n)) = 3g + 5 D 2^n     for every n >= 0,
->
-> and `H_g(q)` is irrational. The two-completion ratio is `5*2/5 = 2`, the
-> theoretical ceiling, and the certificate is `4 > 3` (equivalently
-> `2^{10} = 1024 > 243 = 3^5`).
-
-**Remainder.** `H_g`'s coefficients satisfy `h_2 = 1`, `h_3 = 2^g`,
-`h_{2k} = 4^g h_k`, so the support is `{2^{m+1}} u {3·2^m}` with
-`v_2(h_{2^{m+1}}) = 2gm`, `v_2(h_{3·2^m}) = 2gm+g`. With
-`r_j = h_j - 2^g h_{j-1} - [j = 2]`:
-
-    r_2 = 1 - 0 - 1       = 0
-    r_3 = 2^g - 2^g       = 0
-    r_4 = 4^g - 2^g·2^g   = 0          (vanishes for free)
-    r_5 = -2^g·4^g        = -2^{3g}    (nonzero)
-    r_6 = 2^{3g},  r_7 = -2^{4g},  r_8 = 2^{4g},  r_9 = -2^{5g},  ...
-
-Past degree 4 the support contains no two consecutive integers (that happens
-only at `2,3` and `3,4`), so each `r_j` is a single term and `v_2(r_j) >= 3g`.
-
-**Exact valuation.** With `t = v_2(q_n) = D2^n >= 1`, every `j >= 6` gives
-`v_2(r_j) + jt >= 3g + 6t > 3g + 5t`. The leading term is uniquely of least
-valuation for **every** `t >= 1` — the `[4/4]` presentation's side condition
-`D2^n > 5` is not needed.
-
-**Pinch.** Suppose `H_g(q) = a/b` in `Q_2` with `a, b` integers, `b != 0`.
-Iterating, `H_g(q) = U_n + 4^{gn}H_g(q_n)` with
-`U_n = sum_{j<n}4^{gj}(q^{2^{j+1}} + 2^g q^{3·2^j})`, so
-
-    4^{gn} R(q_n) = B(q_n)H_g(q) - {B(q_n)U_n + 4^{gn}A(q_n)} .
-
-The `q`-exponents are `<= 2^n` in `B(q_n)`, `<= 4·2^{n-1}` in `A(q_n)`, and
-**exactly** `2^n + 3·2^{n-1} = 5·2^{n-1}` in `B(q_n)U_n`. With
-`E_n = 5·2^{n-1}`,
-
-    N_n := 3^{D E_n}{a B(q_n) - b B(q_n)U_n - b 4^{gn}A(q_n)}
-         = b·3^{D E_n}·4^{gn}·R(q_n)
-
-is a nonzero integer, and since `3^{D E_n}` is odd,
-
-    v_2(N_n) = v_2(b) + 2gn + 3g + 10 D 2^{n-1} .
-
-At the real place `0 < q_n < 1` gives `|B(q_n)| <= 1+2^g`, `|A(q_n)| <= 1`, and
-the finite positive `U_n` are bounded by the convergent real series `H_g(q)`;
-so `|N_n| <= C(a,b,D,g)·4^{gn}·3^{5D2^{n-1}}`. **Only finite rationals and the
-integers `a,b` are bounded at the real place — no 2-adic series value is
-identified with a real sum.** Then `v_2(N) <= log_2|N|`, after the `2gn` terms
-cancel, gives
-
-    5 D 2^{n-1}(2 - log_2 3) <= log_2 C - v_2(b) - 3g ,
-
-unbounded on the left because `2 > log_2 3`, i.e. `4 > 3`. Contradiction. []
-
-**Why file this beside the `[4/4]` pair rather than instead of it.** Against
-`log_2 3 < 485/306` (certified by `3^306 < 2^485`) the exact margins are
-`18/11 - 485/306 = 173/3366` for the `[4/4]` pair and
-`2 - 485/306 = 127/306` for this one — **8.1x wider** — and `2` is the ceiling
-for this construction, so P1 is optimal rather than merely better. The
-auxiliary data drops from eight coefficients to two and the certificate from
-`2^{18} > 3^{11}` to `4 > 3`. The `[4/4]` derivation above is kept as the
-recorded first route (it is correct, and its tightness is the reason the
-optimum was worth finding).
-
-## 7. THEOREM W: the widened class (every constant gap)
+## 6. THEOREM W: the widened class (every constant gap)
 
 > For all integers `D, g >= 1` let
 > `W_{D,g} = prod_{m>=0}(1^{D2^m}0^g)(1^{D2^m}0^g)`. Then `W_{D,g}` is
@@ -447,7 +359,7 @@ optimum was worth finding).
 >
 >     nu(W_{D,g}) = -2^{-g} - (1 - 2^{-g})·H_g(q)/q^2 ,   q = (2/3)^D ,
 >
-> so by LEMMA P1 its seed is irrational and `beta(N) -> infinity`.
+> so by [[g1_tower/L697_degree_one_mahler_pinch/_index|L697 (LEMMA P1)]] its seed is irrational and `beta(N) -> infinity`.
 
 **The general-gap seed identity** (the reason the widening exists). For any
 `w = 1^{d_1}0^{g_1}1^{d_2}0^{g_2}...` with `p_1 = 0`, telescoping L601's series
@@ -481,28 +393,13 @@ gap coefficient. Substituting `S_{2m+1} = D(3·2^m-2)`, `S_{2m+2} = D(4·2^m-2)`
 - zeros number `2mg = O(log N)`, so `P_N -> infinity` and DIV* holds;
 - unbounded runs with infinitely many zeros: aperiodic.
 
-## 8. PROPOSITION K: the multiplicity threshold (why the pair is
-## load-bearing)
 
-> With each run repeated `k` times per level,
-> `W^{(k)}_{D,g} = prod_m (1^{D2^m}0^g)^k` is sub-critical iff `k >= 2` and
-> super-critical for `k = 1`. The exact criterion is `3^k > 2^{k+1}`.
 
-At the first anchor of level `m` the one-count is `k(d_m - D)` and the time is
-`k(d_m - D) + kmg`, so `delta_hat ~ d_m(k(log_2 3 - 1) - 1)`, and
-`k(log_2 3 - 1) > 1` iff `3^k > 2^{k+1}`: false at `k=1` (`3 > 4`), true at
-`k=2` (`9 > 8`). For `k = 1` the exact deficit follows the proxy: the
-schedule's one density tends to `1`, so the real series
-`S_t = sum omega_j 2^j 3^{-O_{j+1}}` converges
-(`2^j 3^{-O_{j+1}} ~ (2/3)^{j(1-o(1))}`), and `Lambda_t = 3^{O_t}(1 + S_t)`
-gives `delta <= delta_hat + log_2(1 + S_infty) + 1 -> -infinity`; hence
-`limsup(-delta) = +infinity` — super-critical in THEOREM N1's exact sense, not
-merely in the proxy. So the single-run geometric ladder
-`1^D 0^g 1^{2D} 0^g 1^{4D} 0^g ...` is **super-critical** — already dead by
-the bridge lead's banked THEOREM R2, and therefore worth nothing at this
-door's bar. The pair-repetition is exactly the minimal device that lifts a
-geometric ladder onto bar ground, and `k = 2` is the boundary case, true by
-one (`9 > 8`).
+## Companion minimality row
 
-This is the honest reason the class looks contrived: it is not contrived, it is
-**minimal**. Any cheaper geometric schedule falls back into banked ground.
+The pair-multiplicity classification has been extracted as
+[[g1_tower/L698_pair_multiplicity_threshold/_index|L698]].  It is not needed
+to prove THEOREM W: it explains why the doubled family is the first geometric
+multiplicity on the door's required sub-critical side.  The bridge lead's
+THEOREM R2 is relevance context for that companion row, not support consumed
+by this proof.

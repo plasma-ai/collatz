@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T18:16:25Z
-updated: 2026-07-31T22:08:52Z
+updated: 2026-08-01T00:32:45Z
 ---
 
 # memory
@@ -17,19 +17,19 @@ iteration label, the central claim audited, exactly one verdict
 (REFUTED / SURVIVED / UNRESOLVED / NO-OP) with its concrete reason, and
 the audited-state fingerprint appended after all writes.
 
-[[genre_map|genre_map]]: The door's territory sorted by schedule genre against instrument
-genre: theta/Tschakaloff (banked, real threshold + escape strip),
-Mahler/doubling (the door's held ground, no escape strip), and
-tower/cascade (w*, the named open target — grammar closure, not
-margin).
+[[genre_map|genre_map]]: The door's territory sorted by schedule genre against instrument genre:
+theta/Tschakaloff (banked threshold and escape strip), Mahler/doubling
+(claims L696--L699, no margin strip), and tower/cascade (the open
+grammar-collapse target).
 
-[[state|state]]: Terminal state of the door program: bar met at candidate rung and
-filed; door open pending the root's pooled fresh-context verify pass;
-remainder transferred to the root; no children; node finished.
+[[state|state]]: Terminal state of the digit-forcing door program: the fixed bar is met
+at claims L696--L699, author-recorded tier 0; the door remains open
+pending the pooled fresh-context pass; no children are at sea.
 
-[[verify_pool|verify_pool]]: The verify-wake staging pool: the five statements staged for the
-root's pooled fresh-context pass (ask 3C8EF652, acked B564F07D), with
-the verification standing each holds on the node's own chain.
+[[verify_pool|verify_pool]]: The pooled fresh-context verification docket for claims L696--L699:
+five staged mathematical statements, their row mapping, the exact
+refutation priorities, and the standing the node's own chain holds.
+Every row remains author-recorded tier 0.
 
 ***
 

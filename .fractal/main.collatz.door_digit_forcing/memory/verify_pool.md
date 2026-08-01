@@ -1,28 +1,53 @@
 ---
 name: verify_pool
 desc: |
-  The verify-wake staging pool: the five statements staged for the
-  root's pooled fresh-context pass (ask 3C8EF652, acked B564F07D), with
-  the verification standing each holds on the node's own chain.
+  The pooled fresh-context verification docket for claims L696--L699:
+  five staged mathematical statements, their row mapping, the exact
+  refutation priorities, and the standing the node's own chain holds.
+  Every row remains author-recorded tier 0.
 created: 2026-07-31T22:08:52Z
-updated: 2026-07-31T22:08:52Z
+updated: 2026-08-01T00:24:07Z
 ---
 
 # verify_pool
 
-Staged for the pooled fresh-context pass (the root prices and executes;
-ask `3C8EF652`, root ack `B564F07D` — the pass and the claim-id block ride
-the root's docket):
+The pooled pass is staged for the first root verification window after the
+claim filing merges upward.  The original five-item docket now maps to rows
+of record as follows:
 
-1. Doubled-pair theorem `W_D` (membership + collapse + irrationality) —
-   the bar-meeting core.
-2. THEOREM W widening (`W_{D,g}`) + the general-gap seed identity.
-3. LEMMA P1 (the optimal pinch).
-4. THEOREM NT (genre-level; priority sub-questions on its filed page:
-   the Padé existence/nonvanishing step at general L, the `n·v₂(c)`
-   bookkeeping, the `q = 2^α/3^β, α ≠ β` hypothesis question).
-5. PROPOSITION K (with the S_t-bounded step explicit in the filed
-   derivation).
+1. The doubled-pair core `W_D` (membership, collapse, irrationality) maps to
+   **L696**.
+2. THEOREM W's widening to `W_{D,g}`, including the general-gap seed identity,
+   maps to **L696**.
+3. LEMMA P1, the optimal degree-one pinch, maps to **L697**.
+4. THEOREM NT, the Mahler-genre no-escape theorem and collapse entry condition,
+   maps to **L699**.
+5. PROPOSITION K, including the bounded-`S_t` step on the single-run side,
+   maps to **L698**.
+
+Verification priority is refutation-first:
+
+- **L696:** independently derive the seed telescope, both Mahler collapses,
+  the exact H1 inventory, the sub-critical all-window quantifier, and the
+  `[4/4]` denominator exponent; audit that ordinary-height bounds touch only
+  finite rational expressions.
+- **L697:** reconstruct the degree-one auxiliary pair, prove the unique
+  minimum in the remainder valuation, and rederive the exact
+  `5D2^(n-1)` clearing exponent.
+- **L698:** rederive both directions of the threshold and check that bounded
+  `S_t`, rather than the one-sided proxy inequality, proves the `k=1`
+  super-critical horn.
+- **L699:** audit the general-`L` Padé existence and nonvanishing argument, the
+  large-`n` unique-minimum condition, the common denominator ledger, and the
+  `n v_2(c)` versus `n log_2|c|` bookkeeping.  Keep the open
+  `q=2^alpha/3^beta`, `alpha!=beta`, question outside the theorem.
+
+The filed deterministic legs are L696 `main.py` (16 checks) and `widened.py`
+(13 checks), L697 `main.py`, L698 `main.py`, and L699 `main.py` (5 checks).
+They provide finite exact-arithmetic support only; the quantified statements
+rest on their proofs.
+
+## Standing on the own chain
 
 Verification standing on the node's own chain (own-chain = tier 0
 regardless of passes): the four core claims were author-audited, then
@@ -36,6 +61,14 @@ homes (16/0, 13/0, 5/0). The bar-met refutation attempt at the filing pen
 integrality exponent, unique-minimum valuation, real/2-adic place
 discipline, and the closing pinch) found no break.
 
-Chain-depth law observed: the pool sits at the 4–6 trigger and nothing
-further builds on this ground before the pooled pass returns, except poses
-that survive its failure.
+At graduation the three moved drivers were byte-preserved (digest-checked
+independently at three seats), the collapse identity was re-confirmed from
+L601's cylinder recursion alone at 2-adic precision ≥ 2^678 on nine `(D,g)`
+pairs with a single-run negative control, and all five legs — the three
+moved plus the new L697 (4 checks) and L698 (3 checks) drivers — ran green
+with byte-identical reports from three seats' independent copies and again
+from their claim homes in a full dry filing.
+
+Standing: candidate proofs, own chain, tier 0.  No external consumer may read
+the package at a stronger tier until the pooled pass returns and the ledger is
+updated by a non-author pen.

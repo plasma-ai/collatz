@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-31T21:55:48Z
+updated: 2026-08-01T00:31:21Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -52,13 +52,13 @@ must meet the SUB-critical region (limsup -delta < infinity), because
 the super-critical sub-class is banked ground — the bridge lead's
 THEOREM R2 already forces linear-rate digit support there, and its
 partition ruling proves every archimedean instrument is empty on the
-sub-critical rest. BAR MET AT CANDIDATE RUNG (own chain, tier 0,
-pending independent fresh-context verification): the doubled-pair
-Mahler family W_{D,g} — H1(TENDING), DIV*, strictly sub-critical —
-has irrational seed by an explicit one-variable Mahler collapse and
-the optimal degree-1 pinch (ratio 2 = ceiling, certificate 4 > 3);
-and THEOREM NT (candidate) proves the Mahler genre has NO escape
-strip, relocating the exact obstruction from margin to the
+sub-critical rest. BAR MET AT CLAIM RUNG (L696-L699, own chain,
+tier 0, pending independent fresh-context verification): the
+doubled-pair Mahler family W_{D,g} — H1(TENDING), DIV*, strictly
+sub-critical — has irrational seed by an explicit one-variable
+Mahler collapse and the optimal degree-1 pinch (ratio 2 = ceiling,
+certificate 4 > 3); and L699 records that the Mahler genre has NO
+escape strip, relocating the exact obstruction from margin to the
 schedule-decidable COLLAPSE question — whether a schedule's
 zero-exponent grammar closes under a finite integer Mahler grammar.
 The concentrated open instance: beta(N) -> infinity on THEOREM T's

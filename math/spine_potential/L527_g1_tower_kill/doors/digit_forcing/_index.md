@@ -10,13 +10,13 @@ desc: |
   the super-critical sub-class is banked ground — the bridge lead's
   THEOREM R2 already forces linear-rate digit support there, and its
   partition ruling proves every archimedean instrument is empty on the
-  sub-critical rest. BAR MET AT CANDIDATE RUNG (own chain, tier 0,
-  pending independent fresh-context verification): the doubled-pair
-  Mahler family W_{D,g} — H1(TENDING), DIV*, strictly sub-critical —
-  has irrational seed by an explicit one-variable Mahler collapse and
-  the optimal degree-1 pinch (ratio 2 = ceiling, certificate 4 > 3);
-  and THEOREM NT (candidate) proves the Mahler genre has NO escape
-  strip, relocating the exact obstruction from margin to the
+  sub-critical rest. BAR MET AT CLAIM RUNG (L696-L699, own chain,
+  tier 0, pending independent fresh-context verification): the
+  doubled-pair Mahler family W_{D,g} — H1(TENDING), DIV*, strictly
+  sub-critical — has irrational seed by an explicit one-variable
+  Mahler collapse and the optimal degree-1 pinch (ratio 2 = ceiling,
+  certificate 4 > 3); and L699 records that the Mahler genre has NO
+  escape strip, relocating the exact obstruction from margin to the
   schedule-decidable COLLAPSE question — whether a schedule's
   zero-exponent grammar closes under a finite integer Mahler grammar.
   The concentrated open instance: beta(N) -> infinity on THEOREM T's
@@ -26,17 +26,12 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:20:00Z
-updated: 2026-07-31T21:56:52Z
+updated: 2026-07-31T23:25:09Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/digit_forcing
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
-
-[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/_index|leads/]]: The digit-forcing door's own ladder: the doubled-pair Mahler family
-(the bar-met candidate, W_{D,g}) and the genre-level no-escape-strip
-theorem (NT, the schedule-decidable obstruction form). All entries
-tier 0, own chain, awaiting the pooled fresh-context verify pass.
 
 ***
 
@@ -58,12 +53,12 @@ bar only if it is decidable on a schedule without computing the packet —
 the tautological form ("the resisting windows are those with `F = 0`") is
 recorded and does not count.
 
-**Bar standing: met at candidate rung, own chain, pending independent
-fresh-context verification; pooled verify pass requested of the root (radio
-3C8EF652).** Both horns are inhabited at that rung: the forcing horn by the
-doubled-pair family (below), and the obstruction horn by THEOREM NT's
-collapse criterion, which is schedule-decidable and non-tautological. No
-tier above 0 is asserted anywhere on this ladder.
+**Bar standing: met at claims of record L696--L699, own chain, tier 0,
+pending the staged independent fresh-context pass.** Both horns are recorded
+at that rung: the forcing horn by L696's doubled-pair family, and the
+genre-obstruction horn by L699's collapse criterion, which reads the schedule
+grammar rather than the packet. No tier above 0 is asserted for any member of
+the package.
 
 **The way in.** The reanchor pinch
 ([[spine_potential/L527_g1_tower_kill/leads/reanchor_realizer_pinch/_index|reanchor_realizer_pinch]])
@@ -94,8 +89,11 @@ front's pen; this door works the branch, and relate-backs travel by radio).
   supply. The super-critical annexation (THEOREM R2): the endpoint family
   `w**` and the wedge are dead ground, H1 meets both sides of the deficit
   partition, and H1's threshold can be linear.
-- *Doubled-pair Mahler class (candidate proof, tier 0, own chain —
-  [[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/doubling_ladder_mahler_class/_index|doubling_ladder_mahler_class]]).*
+- *Doubled-pair Mahler class (claims of record, candidate proofs, tier 0,
+  own chain —
+  [[g1_tower/L696_doubling_ladder_mahler_class/_index|L696]] with
+  [[g1_tower/L697_degree_one_mahler_pinch/_index|L697]] and
+  [[g1_tower/L698_pair_multiplicity_threshold/_index|L698]]).*
   For all `D, g ≥ 1`, the word `W_{D,g} = Π_m (1^{D2^m}0^g)^2` is aperiodic,
   H1 in the TENDING form, DIV*, and strictly sub-critical
   (`δ → +∞` on all cofinal one-windows). Exact block telescoping collapses
@@ -110,31 +108,37 @@ front's pen; this door works the branch, and relate-backs travel by radio).
   The class is minimal, not contrived: repeating each run `k` times per
   level is sub-critical iff `3^k > 2^{k+1}`, i.e. iff `k ≥ 2`; the
   single-run geometric ladder is super-critical and already dead by banked
-  THEOREM R2 (PROPOSITION K). The package is author-recorded and awaits
-  fresh-context audit; it is not yet a claim of record and makes no novelty
-  assertion.
+  THEOREM R2 (L698, PROPOSITION K). The package is author-recorded and awaits
+  fresh-context audit; no novelty assertion is made.
 - *Standing obstruction, relocated.* The universal sub-critical problem and
   the concentrated tower word `w*` remain open, but the obstruction is no
   longer absence of any pointwise non-archimedean mechanism. The
   doubled-pair family shows a schedule-owned nonstationary functional
   equation can beat the deficit wall. And the margin can never again be the
-  wall inside this genre: THEOREM NT (candidate, own chain —
-  [[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/mahler_genre_no_escape_strip/_index|mahler_genre_no_escape_strip]])
+  wall inside this genre: THEOREM NT (candidate proof, tier 0, own chain —
+  [[g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]])
   proves every integer Mahler grammar `H = P + cH(x^s)`, `s ≥ 2`, with
-  non-rational solution has achievable pinch ratio rising to `2 > log₂3` —
+  non-rational solution has a guaranteed pinch-ratio lower bound rising to
+  `2 > log₂3` —
   the genre has **no analogue of the theta genre's `theta*` escape strip**.
   The obstruction is the **collapse** step alone — whether a schedule's
   zero-exponent grammar closes under a finite integer Mahler grammar — and
   that is decidable on a schedule without computing the packet, which is
   the form the bar demands of an obstruction verdict.
-- *Where the next push enters.* First, the independent fresh-context audit
-  of the widened package (`W_{D,g}`, LEMMA P1, THEOREM W, PROPOSITION K,
-  THEOREM NT), prioritizing the separation between 2-adic rational equality
-  and real coefficient bounds, the exact cleared exponents `5D2^{n−1}` /
-  `11D2^{n−1}` and their tightness, and the Padé
-  existence-and-nonvanishing step at general auxiliary degree; on survival,
-  graduation to claims of record before external consumption. Then the
-  **collapse frontier**, not the margin: decide whether the tower word
+- *Cross-front consumer.* The
+  [[spine_potential/L528_g2_prime_top_density_kill/leads/band_deficit_partition/_index|band-deficit partition]]
+  transfers the bridge deficit into L647's anchor coordinate and records that
+  the archimedean channel kills exactly the super-critical corner words. Its
+  residual on the sub-critical corner class is therefore the same
+  non-archimedean divergence question for `Phi_j` that this door serves. The
+  grammar-collapse frontier now supplies both divergence shells; this is a
+  cross-front use of the tier-0 package, never a tier promotion.
+- *Where the next push enters.* First, the staged independent fresh-context
+  audit of L696--L699, prioritizing the separation between 2-adic rational
+  equality and real coefficient bounds, the exact cleared exponents
+  `5D2^{n−1}` / `11D2^{n−1}` and their tightness, and the Padé
+  existence-and-nonvanishing step at general auxiliary degree. In parallel,
+  the **collapse frontier**, not the margin: decide whether the tower word
   `w*`'s zero-exponent grammar closes under a finite integer Mahler grammar
   `H = P + cH(x^s)`, and if it does not, state the exact grammar
   obstruction (which exponent relation fails) — that statement is

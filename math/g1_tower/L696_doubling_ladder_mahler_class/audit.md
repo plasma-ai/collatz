@@ -1,5 +1,5 @@
 ---
-name: spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/doubling_ladder_mahler_class/audit
+name: g1_tower/L696_doubling_ladder_mahler_class/audit
 title: Adversarial audit of the doubled-pair candidate
 desc: |
   Refutation-first author audit of the doubled-pair candidate: the
@@ -14,10 +14,14 @@ updated: 2026-07-31T21:55:48Z
 
 # Adversarial audit of the doubled-pair candidate
 
-**Verdict of this author-side audit:** the proof in `proof.md` remains a
-candidate proof awaiting independent adversarial verification.  No fatal gap
-was found.  The audit is refutation-first and records the exact checks actually
-performed.
+[[g1_tower/L696_doubling_ladder_mahler_class/_index|..]]
+
+***
+
+**Verdict of this author-side audit:** the proof in `_proof.md` remains
+author-recorded tier-0 work awaiting independent adversarial verification. No
+fatal gap was found. The audit is refutation-first and records the exact checks
+actually performed; it earns no verification tier.
 
 ## Short dependency chain
 
@@ -68,7 +72,7 @@ discarded.
 
 The retained proof uses the real place only to bound the finite rational
 coefficients `B(q_n)`, `A(q_n)`, and `U_n`.  It never identifies the p-adic
-value `H(q_n)` with its real-series value.  This is why (17) in `proof.md`
+value `H(q_n)` with its real-series value.  This is why (17) in `_proof.md`
 bounds the integer through its defining finite expression, not through a real
 tail.  This was the highest-risk logical point and survives the audit.
 
@@ -170,7 +174,7 @@ self-contained so its validity does not depend on that unresolved question.
 
 ## Executed checks
 
-Run from this lead directory after filing:
+Run from this claim directory after filing:
 
 ```sh
 python evidence/main.py evidence/output/report.json
@@ -180,9 +184,9 @@ The executed report records 16 checks and zero failures.  This is
 computational support at the displayed finite ranges, not verification of the
 quantified proof.
 
-## Residual risks for CONVERGE
+## Residual risks for the independent pass
 
-1. Re-derive the zero-series telescope without consulting `proof.md`.
+1. Re-derive the zero-series telescope without consulting `_proof.md`.
 2. Reconstruct the Pade pair from the order conditions and independently audit
    the coefficient 32.
 3. Walk the integer-form denominator clearing term by term, including an even

@@ -1,41 +1,47 @@
 ---
 name: state
 desc: |
-  Terminal state of the door program: bar met at candidate rung and
-  filed; door open pending the root's pooled fresh-context verify pass;
-  remainder transferred to the root; no children; node finished.
+  Terminal state of the digit-forcing door program: the fixed bar is met
+  at claims L696--L699, author-recorded tier 0; the door remains open
+  pending the pooled fresh-context pass; no children are at sea.
 created: 2026-07-31T22:08:52Z
-updated: 2026-07-31T22:08:52Z
+updated: 2026-08-01T00:24:07Z
 ---
 
 # state
 
-**TERMINAL.** The commission is complete at its stated minimum: the door's
-bar is met at candidate rung (own chain, tier 0) and FILED on the door's
-ladder — `math/spine_potential/L527_g1_tower_kill/doors/digit_forcing/`
-carries `leads/doubling_ladder_mahler_class/` (W_{D,g} + LEMMA P1 +
-THEOREM W + PROPOSITION K; evidence 16/0 + 13/0), the sibling
-`leads/mahler_genre_no_escape_strip/` (THEOREM NT, the schedule-decidable
-obstruction form; evidence 5/0), and the door frontier updated at this pen
-(bar-standing sentence, relocated obstruction, next-push at the collapse
-frontier, the three routed routes graded).
+**TERMINAL.** The commissioned minimum is filed at claim rung, on the
+door's own chain and at tier 0:
 
-Door status stays `open` deliberately: flipping anything on the bar line
-before the pooled verify pass returns would be tier inflation. The pooled
-pass (5 staged statements, see `verify_pool`) and the claim-id block ride
-the root's docket (ask `3C8EF652`, root ack `B564F07D`); graduation to
-claims of record is the root's to execute on survival.
+- `L696_doubling_ladder_mahler_class` records THEOREM W, including the
+  `g=1` core and the widening to every constant gap;
+- `L697_degree_one_mahler_pinch` records LEMMA P1;
+- `L698_pair_multiplicity_threshold` records PROPOSITION K; and
+- `L699_mahler_genre_no_escape_strip` records THEOREM NT and the
+  instrument's finite-grammar collapse entry condition.
 
-Remainder transferred to the root by the completion radio: w* zero-exponent
-grammar closure at the collapse frontier (the concentrated open instance),
-non-constant gaps, the universal sub-critical statement, NT at
-`q = 2^alpha/3^beta, alpha != beta`, the novelty/primary-source pass
-(including the floor route's Adamczewski–Bugeaud attribution), and the
-graded routes' entry conditions (see the door frontier).
+The first three rows give a stated `H1 ∧ DIV*` family in the required
+sub-critical region whose 2-adic seed has unbounded digit support.  L699
+records that, once a schedule supplies the stated finite integer Mahler
+grammar, margin is not an obstruction.  All four rows are candidate proofs
+awaiting independent adversarial audit; none carries a tier above 0 and none
+makes a novelty or priority claim.
 
-No children were ever spawned; nothing is at sea. Budget: the sponsor's
-$3,000 arm is effectively consumed; the close-out was priced and executed
-inside the final tranche.
+Door status remains `open`.  The pooled fresh-context pass is staged against
+the four rows, with its five statements mapped in `verify_pool`.  The door's
+bar-standing prose and cross-front consumer link are current.  Claim ids
+L700--L703 remain unused.
+
+The mathematical remainder is the tower word `w*`'s zero-exponent grammar
+closure, nonconstant gaps, the universal sub-critical problem, THEOREM NT at
+`q=2^alpha/3^beta` for `alpha!=beta`, and the package's novelty/primary-source
+audit.  Those questions belong to the root's continuing fronts; this node
+builds no further chain before the pooled pass returns.
+
+No children were spawned, and nothing is at sea.  The post-pause continuation
+tranche was one iteration's worth and this graduation close-out consumed it.
+The node is terminal on the filing's full-battery closeout; no further work is
+commissioned here unless the pooled pass or the root explicitly reopens it.
 
 Calibration carried forward: the priced crux (weighted two-point count)
 dissolved under exact algebra — depth divergences that carry the problem
