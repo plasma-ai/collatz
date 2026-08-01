@@ -54,8 +54,11 @@
   "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Content",
   "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Coordinates",
   "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.DyadicOccupancy",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Fidelity",
   "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.LogBounds",
   "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.OrbitClauses",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Proof",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Statement",
   "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.TameWindow",
   "Collatz.G2Divergence.L393_ExactFactorization.Definitions",
   "Collatz.G2Divergence.L393_ExactFactorization.Factorization",
@@ -195,6 +198,8 @@
   "Collatz.L261.claim",
   "Collatz.L315.statement",
   "Collatz.L315.claim",
+  "Collatz.L325.statement",
+  "Collatz.L325.claim",
   "Collatz.L347.statement",
   "Collatz.L347.claim",
   "Collatz.L375.statement",
@@ -438,6 +443,17 @@
    "decls":
    [{"role": "statement", "name": "Collatz.L315.statement"},
     {"role": "claim", "name": "Collatz.L315.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256Unfolded": "e11ae3f23ddae3edb5a58d90ad20822186424ac93854aa2d188a8808463cd94c",
+    "sha256": "ce8d5d476bf084a6a67aab09b5871d27834c372f9989c72860dd9ba653f4349c",
+    "pretty": "Collatz.L325.partA ∧ Collatz.L325.partB ∧ Collatz.L325.partC ∧ Collatz.L325.partE"},
+   "module": "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Statement",
+   "id": "L325",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L325.statement"},
+    {"role": "claim", "name": "Collatz.L325.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
    {"sha256Unfolded": "ea86a2cef65a6a06e2cebbe781e98f10766027063e833b3a19e2fbb0d910845f",

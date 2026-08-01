@@ -40,18 +40,18 @@ these three complete the rigid triple:
   verified; its one scope gap is the landing seam, recorded in
   conventions.md).
 
-## Landing procedure (blocked on the cross-pen `lean:` pin)
+## Landing procedure — EXECUTED (retained for audit provenance)
 
-Pre-condition: the L582 page carries `lean: Collatz.L582.claim`
-(root's pen or a granted standing license; p6 asks in flight from
-PLAN 70.1 and CONVERGE 70.1, id `C958F36D`).
+The authoring-time precondition was that the L582 page carry
+`lean: Collatz.L582.claim`; the root's grant satisfied it at 70.2 REVIEW.
 
 1. Copy the three `.lean` files into
    `lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/`;
    verify digests above.
 2. `cd lean && lake exe cache get && lake build && lake exe audit
-   --emit && lake exe audit --check`. Expected: 3111+ jobs green;
-   26 claims; manifest L582 row: decls `statement`+`claim`,
+   --emit && lake exe audit --check`. The authoring-time measurement was
+   26 claims; the surviving invariant is a one-claim delta and an L582 row with
+   declarations `statement`+`claim`,
    `depends: ["L260"]`, trio axioms, statement sha
    `94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b`.
 3. `bash <node_dir>/scripts/test.sh` — the whole battery, reflint

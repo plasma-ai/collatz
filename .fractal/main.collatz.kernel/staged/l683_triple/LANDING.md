@@ -7,8 +7,8 @@ machine-proven elaboration-invisible). Grant `51FAA0B7` application #2:
 `lean: Collatz.L683.claim` pin applied to the page frontmatter after `tier:`
 (tier cell untouched), `tools ledger` regenerated, `tools reflint` clean.
 
-Gates on record, all at HEAD `830b9788` and all emitting the byte-identical
-`Manifest.json` (`9d97bf40…`): ATTACK verification_run3, CONVERGE re-gate,
+Gates on record, all at HEAD `830b9788` and all emitting the same then-current
+L683 manifest row: ATTACK verification_run3, CONVERGE re-gate,
 RESOLVE landing gates #1 (canonical) and #2 (fixed), and the REVIEW-seat
 real-tree landing build (`lake build` 8,783 jobs + `lake exe audit --emit` +
 `--check`, AUDIT PASS 4,207 constants / 128 modules / 28 claims). Statement

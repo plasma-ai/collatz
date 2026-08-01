@@ -216,9 +216,20 @@ landings), in four sub-classes:
 Positive-existence sweeps (digest match, path/name resolution) are
 structurally blind to 2–4 — a staleness pass over staged surfaces
 must also grep negatives (`there is no`/`does not exist`/`not yet`),
-`path:line` anchors, and procedure sections. Standing-gate linter
-proposal (CONVERGE 70.9 §8) is a PLAN pricing candidate, home
-`<node_dir>/scripts/`.
+`path:line` anchors, and procedure sections. **The linter is LANDED
+(139.3): `<node_dir>/scripts/staleness_lint.py`** — usage
+`python3 scripts/staleness_lint.py <staged_root> <out_dir>`; exit 0
+clean / 1 findings / 2 error; JSON+TSV+MD reports; all four
+sub-classes as rules (`mutable_expected_count`,
+`mutable_generated_digest`, `stale_negative`,
+`generated_line_anchor`, `unretitled_procedure`); sensitivity AND
+specificity seed-proven (one finding per seeded rule, zero on a
+properly-framed baseline). Run it at any REVIEW that touches
+`staged/**`; findings are review candidates, not proved defects.
+Known limits (CONVERGE 139.3 code review, open): an unexpected
+exception exits 1 — same code as "findings" (cheap fix: broaden the
+status-2 `except`); `stale_negative` is low-precision by design
+(flags timeless mathematical negatives).
 
 ## Detached-seat hygiene (learned 70.1)
 

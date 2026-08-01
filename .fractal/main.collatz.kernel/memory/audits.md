@@ -837,6 +837,139 @@ session's own identity; the deployed `steps/06-REVIEW.md` seat).
   `lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/` (the
   `.fractal` tree, memory included, is excluded by the command).
 
+## 139.3
+
+Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW
+session's own identity; the deployed `steps/06-REVIEW.md` seat).
+
+- **Timestamp:** 2026-08-01T04:21:25Z
+
+- **Iteration:** 139.3
+
+- **Central claim:** the digest-pinned promote byte-set (the L325 rigid
+  triple `Statement.lean`/`Proof.lean`/`Fidelity.lean` at
+  `2ddd11c9…`/`21d2b9fc…`/`182ccea3…`, staged at `tmp/attack/promote/`
+  and byte-identical in work/, promote/, and both verification clones)
+  is a kernel-checked, statement-faithful rigid rendering of the filed
+  L325 row read live (the claim page statement block — the row's
+  COMPLETE clause set (a), (b), (c), (e), no clause (d)):
+  `Collatz.L325.statement = partA ∧ partB ∧ partC ∧ partE`,
+  `Collatz.L325.claim : statement` proved from the landed stage-1 core
+  alone, gating green as a landing (claims 29→30 with L325 the only
+  delta, `depends: []`, exactly the standard trio, deterministic double
+  emit, `statement.sha256Unfolded` reproducible), ready to land under
+  the LAST `51FAA0B7` grant application per E7EC705B.
+
+- **Verdict:** SURVIVED — not refuted by this pass; hygiene, not a
+  tier.
+
+- **Reason:** three independent clean-clone gates already stood
+  (ATTACK's `verification_run2/`, CONVERGE's `gate/run1`, RESOLVE's own
+  `tmp/resolve/gate/run1` — all agreeing on every printed number
+  against the same HEAD `4c78d68b` and the same pinned bytes, fingerprint
+  `e11ae3f2…` byte-equal across all three); the fidelity half was
+  attacked by CONVERGE's own blind transcription with every short name
+  chased to its resident definition, seven negative controls total
+  (ATTACK's three reproduced from byte-proven probes + CONVERGE's four
+  at fresh sites) plus a positive control and a `simpa`-launder test,
+  and independent exact-rational re-derivation of every filed
+  constant/identity (RESOLVE re-ran it byte-proven: `ALL LEGS AGREE
+  WITH THE FILED STATEMENT`). This seat attacked the one remaining
+  failure mode — statement drift shared by all upstream walks — with
+  its OWN hand-transcription of the row read live from the claim page:
+  sixteen probes (the kernel-`rfl` four-part decomposition;
+  `claim : statement`; clauses (a) both sentences with `Tendsto` and
+  the positive-period primitive form written out; (b) residue/
+  first-only/window with odd points and valuation unfolded to
+  `syracuse`/`oddPart`/`padicValNat`; (c) both log bounds with the
+  literal `3` and `18/5` and `P_p` as the filed product, identities I1
+  (with `R_p`, `e_p`, `x_0` fully unfolded) and I2, the four adjacent
+  iffs with (1)/(4)/(5) as `Summable` primitives, the dyadic bracket
+  strict-left `2^{j+1}`/`≤`-right; (e) finiteness and tame-value
+  package and contrapositive with `TClockTame` unfolded to
+  `3^{Σ parity} ≤ 2^{N+W}` on `collatzT^[i] · % 2` primitives and
+  `P_∞` as the tail `iSup`) — ALL discharged through explicit
+  term-mode projections of `Collatz.L325.claim`, never `simp`;
+  elaborated in RESOLVE's verified gate clone under `lake build`, exit
+  0 (`tmp/review/review_probe_139_3.log`, printed output read). Fresh
+  computation run by this seat: that build, including two fresh
+  map-convention `#eval`s at start 123 (no prior seat used it) printing
+  exactly the hand-precomputed shortcut orbit
+  `[123, 185, 278, 139, 209, 314, 157, 236, 118, 59, 89, 134]` and
+  Syracuse odd points `[123, 185, 139, 209, 157, 59, 89, 67, 101, 19]`;
+  `#print axioms Collatz.L325.claim` printed exactly
+  `[propext, Classical.choice, Quot.sound]`, read directly. My own
+  negative control at a site no prior seat perturbed — the clause-(e)
+  tame-value positivity CONCLUSION floor `1 ≤ collatzT^[k] n` mutated
+  to `2 ≤` — fails elaboration with the printed mismatch showing the
+  true `1 ≤` shape (`tmp/review/review_negative_139_3.log`, exit 1) —
+  the probe discriminates. Custody at this seat: the gate clone's
+  installed triple `shasum`-identical to the promote set (3/3, run by
+  this seat); probe files removed from the clone after the runs;
+  tracked tree carries only the pre-existing five entries. Known scope
+  facts carried, not defects: the three CONVERGE §5a
+  disclosure-completeness notes (the conditional dyadic bracket is the ONLY
+  faithful ℝ rendering — the unconditional strict form is unavailable;
+  clause (e) binds the TAIL's `P_∞`, safe direction; the filed `x_{s₀}`
+  read as the T-clock value, the reading the clause's own framing
+  dictates), the `simpa`-not-`rfl` strength of the whole-row
+  transcription pin (measured non-laundering), and the vacuity profile
+  (partC/partE conditional on objects equivalent to a divergent orbit —
+  faithful to the filed row's own conditional character). Two minor
+  staged defects (the patch's carry/carrier word slip; the
+  `Fidelity.lean` "Non-vacuity" heading, retitle variant
+  manifest-neutrality PROVEN by RESOLVE) — both repairs staged, applied
+  at this seat's filing below.
+
+- **Tier language:** kernel triple verified in staged scratch, to be
+  landed this seat under the LAST `51FAA0B7` application (grant
+  E7EC705B: tier cell untouched at `1`; same-iteration g2p courtesy
+  radio; battery green before COMMIT) — "kernel triple landed + pin
+  applied", never "tier 2" (the root-commissioned non-author fidelity
+  audit is the other half and has not run). No breakthrough claim
+  (concurring with CONVERGE §9 and RESOLVE §12: a kernel-packaging
+  instrument over the lane's own 139.1-landed stage-1 core; no new
+  mathematics). ATTACK's served model recorded as fact per CONVERGE §0:
+  codex `gpt-5.6-sol`, no pinned model to violate.
+
+- **Fingerprint (addendum, computed after all writes):**
+  `12d6ffb837669cf56373150e0ea7c79ee8784457`, from the worktree root
+  via exactly:
+
+  ```bash
+  export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel; cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.kernel/.fractal/main.collatz.kernel/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```
+
+  Custody note, honestly attributed: REVIEW's session ended at harness
+  teardown while its nohup-detached battery ran (the log-from-the-start
+  rule held; every filing, verdict, fold, radio, and the post-mortem
+  had already landed on disk). The battery survived that teardown
+  (orphaned to PPID 1, observed running at MANAGE) and was killed at a
+  LATER session boundary at a leg boundary — span 1 green through the
+  unconditional gates + 36 evidence legs (`tmp/review/battery_139_3.log`,
+  2,332 lines, zero failures under `set -euo pipefail`). The MANAGE
+  seat (same model, `claude-fable-5`) resumed with a checkpointed
+  driver over exactly the 39 remaining touched-evidence legs, held the
+  seat open to completion — `resume battery: all green`, exit 0, zero
+  error signatures (`tmp/review/battery_139_3_resume.log` +
+  `_resume_done.txt`, 39/39) — re-confirmed the unconditional gates
+  fresh in-seat (audit `4763 constants … 30 claims: AUDIT PASS`,
+  `tools ledger --check`, `tools reflint`, wiki lint ×3 all clean),
+  re-verified the landed byte digests against the pinned table (4/4),
+  applied the side-effect convention (three tracked run-noise outputs
+  restored to HEAD bytes; one stray untracked output deleted), and
+  computed this token after those acts — the claim-bearing surface at
+  hashing time is exactly REVIEW's filed surface: `lean/Manifest.json`
+  plus the L325 claim-page pin, regenerated `math/lemmas.md`, and
+  `wiki/lean_authoring.md` (tracked diff) and the three untracked L325
+  triple modules (the `.fractal` tree, memory included, is excluded by
+  the command). The operator declined the proposed tmp clone sweep
+  mid-MANAGE; no tmp deletion ran beyond the convention's stray-output
+  removal, and tmp/ is outside the hashed surface regardless.
+
 ## 139.2
 
 Model stamp: Claude Fable 5 — model id `claude-fable-5` (this REVIEW

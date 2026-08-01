@@ -4,8 +4,9 @@ This note compares the scratch candidate with the live `| L325 |` ledger row
 and `math/g2_divergence/div/L325_divclose_equivalence_package/_index.md`.
 It is a **stage-1 core only**: this note covers clauses (a)--(c); clause
 (e), rendered at the CONVERGE seat as `TameWindow.lean`, is covered by the
-companion note `clause_e_correspondence.md` beside this one.  There is no
-`Collatz.L325` claim surface and no manifest edit.
+companion note `clause_e_correspondence.md` beside this one. At authoring time
+there was no `Collatz.L325` claim surface; these stage-1 modules have a
+claim-count delta of zero.
 
 ## Shared setup
 

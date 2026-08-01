@@ -41,7 +41,7 @@ The two checked variants are:
 | Positive shortcut map \(T(x)=(3x+1)/2\) at odd \(x\), \(x/2\) at even \(x\) | L260's `TInt 3 1` on integers and Core's `collatzT` on naturals; equality is pinned by `TInt_three_one_eq_collatzT` in staged `Fidelity.lean:20` | Exact map, shortcut clock. No map substitution. |
 | A parity word records \(x_j\bmod 2\) before step \(j\) | L260's `RealizesWord`; the iff with the iterate parity test is pinned in staged `Fidelity.lean:25` | `List Bool`, with `true = odd`, is L260's existing word encoding. |
 | \(N=|u|\), \(O\) is the number of ones | `u.length`, `wordK u` | The page's “nonzero word” is rendered as `1 ≤ wordK u`, not merely `u ≠ []`. |
-| \(c_u=\sum_{u_j=1}3^{O-O(j)-1}2^j\) | L260's `wordC 3 u`; `wordC_eq_sum` is pinned in staged `Fidelity.lean:33` | L260 writes the exponent as the number of ones strictly after \(j\). `l582_suffix_ones_eq_total_sub_prefix` (`Content.lean:55`) proves that, at a one-position, this is exactly \(O-O(j)-1\). Thus there is no carry-convention drift. |
+| \(c_u=\sum_{u_j=1}3^{O-O(j)-1}2^j\) | L260's `wordC 3 u`; `wordC_eq_sum` is pinned in staged `Fidelity.lean:33` | L260 writes the exponent as the number of ones strictly after \(j\). `l582_suffix_ones_eq_total_sub_prefix` (`Content.lean:55`) proves that, at a one-position, this is exactly \(O-O(j)-1\). Thus the carry convention agrees exactly. |
 | Following \(u\) maps \(x\) to \((3^O x+c_u)/2^N\) | Cleared equality `2^N * T^N(x) = 3^O*x+c_u`, pinned from `Collatz.L260.claim` in staged `Fidelity.lean:50` | Division-free form is equivalent because \(2^N\ne0\). This is a setting pin, not an extra fifth claim clause. |
 
 ## Clause table

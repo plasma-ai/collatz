@@ -8,8 +8,9 @@ L325 row states.
 
 Compared against the statement block of
 `math/g2_divergence/div/L325_divclose_equivalence_package/_index.md`, read
-live, which matches the `| L325 |` row of `math/lemmas.md`. There is no
-`Collatz.L325` claim surface and no manifest claim-count change.
+live, which matches the `| L325 |` row of `math/lemmas.md`. At authoring time
+there was no `Collatz.L325` claim surface; these stage-1 modules have a
+claim-count delta of zero.
 
 ## Shared setup (inherited from the clause (a)–(c) note)
 
@@ -87,7 +88,7 @@ Filed clause (e) runs on the `T`-clock, not the odd-point clock.
 
 - Kernel: install the seven modules into a clean `git archive HEAD` clone,
   then `lake exe cache get`, `lake build`, `lake exe audit --emit`,
-  `lake exe audit --check`. The claim count must stay 29.
+  `lake exe audit --check`. The invariant is a claim-count delta of zero.
 - Axioms: `#print axioms` over the twelve public clause-(e) declarations;
   all read `[propext, Classical.choice, Quot.sound]`.
 - Numeric: `cv_l325_clause_e.py` re-derives the renormalization identity, the

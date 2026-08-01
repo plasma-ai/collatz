@@ -11,6 +11,33 @@ updated: 2026-07-31T00:06:47Z
 
 # calibration
 
+## 139.3 (L325 stage-2 rigid triple + pin — third assembly-class iteration; + linter rider)
+
+| line item | priced | actual | note |
+| --- | --- | --- | --- |
+| PREPARE | ~$3 | $1.95 (3.1m) | detached; 3-commit parent wave, zero conflicts |
+| SYNC + PLAN | ~$6 | $8.11 | SYNC carried the full orientation rebuild (continued-node session), PLAN was the quick close ($2.94) |
+| ATTACK | ~$28 (2h cap) | $13.59 (46.0m) | **0.49× — assembly-class band floor reconfirmed** (70.8 ran 0.63×): a rigid triple over a COMPLETE stage-1 core with a Content facade is the cheap end of assembly; the linter rider rode inside the line |
+| CONVERGE | ~$15 | $9.87 (27.1m incl. a dead 42s predecessor, exit 143 retry) | 0.66× — independent gate + own transcription + 4 fresh controls + positive control + exact-rational constants rederivation + vacuity finding + the Phase-2 recon (forward work inside the line) |
+| RESOLVE | ~$8 | $10.52 (15.3m) | 1.32× — overran CARRYING the problem further (executed retitle manifest-neutrality proof + full landing notes); attack-charge spend, not padding |
+| REVIEW | ~$14 | ≈$12 at write time | own 16-probe transcription build + fresh-site control + landing (3 modules + manifest + PIN + ledger regen) + staged filings + OPEN ITEM + estate map + battery + radios |
+| MANAGE + COMMIT | $4 + $3 | pending | census-only expected; drain sequencing call at MANAGE |
+
+**Base rates, updated:**
+
+- **Assembly-class ATTACK band now three-point: 0.49–1.08×**
+  (70.6: 1.08×, 70.8: 0.63×, 139.3: 0.49×). Keep pricing ~1× nominal;
+  the discount grows with stage-1 completeness (a Content facade
+  designed for the triple is the strongest predictor of the low end).
+- **A CONVERGE that finishes early goes forward, not idle:** the
+  Phase-2 recon (two first-class obstructions + one ready target)
+  cost ~$3 of an already-under-line seat and saved a future ATTACK
+  tranche from rediscovering the L328/Rhin wall. The pattern is worth
+  repeating deliberately when a verify seat's done-condition lands
+  early.
+- The dead CONVERGE predecessor (agent error exit 143 at 42s, $0.39)
+  is loop noise, not signal; the retry completed clean.
+
 ## 139.2 (fidelity-surface pair — rider + L601 disclosure, two light legs in one iteration)
 
 | line item | priced | actual | note |
