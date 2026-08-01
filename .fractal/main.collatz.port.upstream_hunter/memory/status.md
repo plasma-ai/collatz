@@ -11,9 +11,13 @@ updated: 2026-08-01T00:20:00Z
 
 ## Where the hunt stands
 
-TWO candidate families are FILED on the corpus, both radioed to the
-commissioning parent; completion requirement 1's first disjunct is
-satisfied twice over.
+THREE candidate families are FILED on the corpus (families 1–2 radioed
+to the commissioning parent; family 3's p7 radio is COMMIT's move);
+completion requirement 1's first disjunct is satisfied three times
+over, and the seed-corpus family queue is EMPTY — the residue/
+coset-density family was the last unexplored entry (Böhm–Sontacchi,
+Berg–Meinardus, and Simons–de Weger are cycle-side bodies priced into
+families 1–2's cycle clauses).
 
 **Family 1 — integrality-floor sufficiency** (filed lead:
 `math/spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/`):
@@ -71,37 +75,72 @@ verdicts (`NODE/tmp/resolve/RESOLUTION.md`), REVIEW audit SURVIVED
 (`NODE/memory/audits.md`). Parent radioed p6 by CONVERGE (6BA7FEB1,
 routing correction) and p7 at COMMIT (landed-candidate signal).
 
-## Next-family queue (if budget permits a third)
+**Family 3 — carry-shifted coset-minimum descent** (filed lead:
+`math/spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/`):
 
-- Orbit-free Korec–Znám/Monks-analogue in coset-density form on the L568
-  dictionary substrate (residue-class sufficiency without orbit
-  quantifiers) — still unexplored; note the L568 conditional-reduction
-  inventory clause stays context, never warrant.
-- The truth cells of both families are the PARENT's split to commission,
-  not this node's pose. §10 prices family 2's cells exactly: they are
-  the original divergence/cycle problems in changed vocabulary.
+- Statement K_cmd, orbit-free in the keyhole vocabulary: ∀z ≥ 3 ∃N ≥ 5
+  with nonexceptional two-rung reading κ_N(z), decoded word w (Lemmas
+  D/P re-derived on-page), conductor D = 2^N − 3^k ≥ 3, base
+  b = 3^k z + c_w = 2^N y, gcd(b,D) = 1, exact lift y = 2^h m_D(b),
+  m_D(b) < z. Certificate: Lemmas X/S (exact-lift descent + strong
+  induction) ⇒ CERT-CYCLE/G1/G2 kill L526/L527/L528 (and L529), pillar
+  through L315 (tier 2, sole load-bearing import). §10 converse: K_cmd
+  is candidate-EQUIVALENT to Collatz (terminal principal-coset witness).
+  Tier-0 author-recorded, candidate-proof rung. REVIEW audit SURVIVED.
+- §§11–12 normal form: Lemma M (coset minima odd), Lemma NF ((K2) ⟺
+  m_D(b) = odd(y) < z, h = v_2(y) forced), Corollary B — the certificate
+  engine is the classical Terras-1976 stopping-time criterion; the coset
+  clause is a target restriction, discharged free on the terminal
+  branch. §8 names this honestly (new orbit-free coordinate, classical
+  vehicle). K_B (non-principal witness predecessor) REFUTED by parity at
+  z = 3; weakening loop closed downward (§10), blocked upward at K_B;
+  usable predecessors (large-z / height-bounded) recorded as outlook.
+- Evidence: 8 check families + aggregated normal-form leg, 18 + 10
+  planted mutations fail-closed, five byte-identical results.json runs
+  across three seats and two interpreters (digest 1d20fdb8…d74); output
+  git-ignored per the fleet-wide regenerate-on-demand rule.
+- Chain of record: ATTACK SUMMARY + PROOF_AUDIT (`NODE/tmp/attack/`),
+  CONVERGENCE (C1–C6 HELD + N1–N5 new work + novelty-miss record),
+  RESOLUTION (FILE; merged estate with repairs), REVIEW audit SURVIVED
+  (`NODE/memory/audits.md`). ATTACK model attribution unavailable from
+  step rows (recorded gap, canon evidence already escalated by parent).
 
-## Loop hazard (read this first after a crash)
+## Next-family queue
 
-The loop has repeatedly died on agent errors (six consecutive PREPARE
-failures in one stretch; err files under `NODE/tmp/err/` are empty of
-detail). Treat every step as possibly the last: write state to disk
-early, keep this page current, prefer filing over polishing. The
-completed-pipeline salvage pattern that worked: PREPARE re-verifies
-staged artifacts on disk, PLAN adopts and deepens rather than re-poses,
-a fallback ladder in the plan lets REVIEW file a fully-converged
-predecessor product even when a detached seat dies.
+- EMPTY. The seed corpus is exhausted at three filed families; the
+  operator's charge is satisfied on its first disjunct three times over.
+- The truth cells of all three families are the PARENT's split to
+  commission, not this node's pose. Family 2's §10 and family 3's §10
+  price their cells exactly: they are the original problems in changed
+  vocabulary. Family 3's §12 records the only open weakening-loop
+  direction (strictly stronger predecessors; large-z or height-bounded
+  K_B variants — the latter a stopping-time growth question).
+- L692 corroboration observation (for the parent, not this node's
+  move): family 3's Lemma D independently re-proves L692's row statement
+  with a fresh proof and finite census — evidence available if the
+  parent commissions an L690–L692 verify pass.
 
-## PREPARE brief calibration
+## Loop hazard (standing record)
+
+The loop repeatedly died on agent errors during this commission (six
+consecutive PREPARE failures in one stretch; err files under
+`NODE/tmp/err/` empty of detail; a fleet-wide billing outage is on the
+helm ledger). The salvage pattern that worked, kept here for any future
+continuation: PREPARE re-verifies staged artifacts on disk, PLAN adopts
+and deepens rather than re-poses, a fallback ladder in the plan lets
+REVIEW file a fully-converged predecessor product even when a detached
+seat dies.
+
+## PREPARE brief calibration (standing record)
 
 One coverage miss on record: a deltas brief asserted ledger churn
 correctly but never named heavy lead/route churn on L526's ladder
 (carry_spectrum_order_gaps, staircase_descent_theorem,
 franklin_involution_closure_fibers, theta_quotient_phase_certificate)
 and L565 doors/routes — read at stat level at PLAN, confirmed not
-load-bearing for this lane (beneath shells consumed as statements).
-Watch the next brief for the same blind spot; recurring misses go to the
-parent as canon-revision evidence.
+load-bearing for this lane (beneath shells consumed as statements). The
+subsequent briefs carried no repeat of the miss; recurring misses are
+canon-revision evidence for the parent.
 
 ## Foundations check (last read live from `math/lemmas.md`)
 
@@ -111,9 +150,10 @@ L325 tier 1; L647 tier 1; L568 tier 0; L690/L691/L692 tier 0; L601
 tier 0 (fidelity-defect re-audit merged; informs-never-supports in
 force). Kill shells L526/L527/L528/L529 open, consumed as statements
 only. Family 1's load-bearing set: {L260, L315}. Family 2's: {L260,
-L315, L325, L683, L647-MASTER}. Family 2's filed page still cites L683
-at tier 1 — a cite-at-standing touch-up (strict strengthening) is
-available and pending.
+L315, L325, L683, L647-MASTER}. Family 3's: {L315} (sole load-bearing
+import; L260 a convention read, L568/L690–L692 informs-only with the
+elementary content re-derived on-page). Family 2's L683 citations are
+current at tier 2 (both sites updated, committed).
 
 ## Upstream context relevant to candidate-building
 
@@ -141,3 +181,8 @@ re-reading its standing. Cite live rows at standing; re-read
   the parent's intake (2B376F9C) has it QUEUED for grading post-merge.
 - §8b's Lemmas T/U/U″/W are now fully hand-walked (CONVERGE + RESOLVE)
   and carry the same maturity.
+- Family 3's chain (Lemmas D/P/X/S/C + §10 + §§11–12 M/NF/B + K_B
+  refutation) carries the same maturity: hand-walked at CONVERGE,
+  RESOLVE, and REVIEW; evidence self-auditing (28 mutations across two
+  legs), five byte-identical runs, re-run cost ~10 s. Same gate, same
+  leaf constraint.

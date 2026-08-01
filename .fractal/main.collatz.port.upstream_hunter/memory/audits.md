@@ -156,3 +156,109 @@ were instead re-run to green in place directly (the claim-bearing
 checks). Evidence outputs are deterministic and byte-stable, so the
 partial battery moved no tracked file — `git status` re-verified stable
 at exactly the filing surface before the token was computed.
+
+## 127.3
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — this session's stated
+identity. Timestamp: Sat Aug 1 02:15:14 UTC 2026.
+
+**Central claim:** the merged staged estate at
+`NODE/tmp/resolve/merged/coset_minimum_descent_sufficiency/` carries the
+family-3 candidate K_cmd (carry-shifted coset-minimum descent: ∀z ≥ 3
+∃N ≥ 5 with nonexceptional two-rung reading, decoded word w, conductor
+D = 2^N − 3^k ≥ 3, base b = 3^k z + c_w = 2^N y, gcd(b,D) = 1, and an
+exact lift y = 2^h m_D(b) with m_D(b) < z) at the candidate-proof rung —
+Lemmas D/P (two-rung + parity-cylinder decoders, re-derived on-page),
+Lemmas X/S (exact-lift descent + strong induction), CERT-CYCLE/G1/G2
+killing the live L526/L527/L528(+L529) statements vacuously-or-directly,
+pillar conclusion through L315 (tier 2, sole load-bearing import) — with
+the §10 converse making K_cmd candidate-equivalent to Collatz, the
+§§11–12 normal form (Lemma M: coset minima odd; Lemma NF: (K2) ⟺
+m_D(b) = odd(y) < z with h = v_2(y) forced; Corollary B: the certificate
+engine is the classical Terras-1976 stopping-time criterion, the coset
+clause a target restriction; K_B refuted by parity at z = 3), the §8
+novelty repair naming that classical vehicle, and green merged evidence
+(8 check families + aggregated second leg; 18 + 10 planted mutations
+fail-closed).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Reasons, concrete: (a) I hand-walked the load-bearing steps from the
+merged page text alone: Lemma D's collision threshold re-derived (the
++1-shift on the bridge numerator X(z) = [−3z]_M wraps to X + D exactly
+when X < M − D = 3, giving z ≡ 0, 5, 10 mod 16 with anchor numerators
+0, 7, 14 against threshold 5, so the anchor keeps only {0,1}); Lemma P's
+carry (c_110 = 5 via both (1) and (2)) and the affine identity on
+z = 3 (3→5→8→4 = (27·3+5)/8); Lemma X's h genuine halvings from the
+integer equality; Lemma S's bases; Lemma C's b = 2^N and
+D = 3^k(z−1)+c_w; Lemma M/NF; the K_B parity refutation. (b) I verified
+the pillar seam against the LIVE ledger rows read this step: L315's iff
+(C-side left, three T-side kills right, used right-to-left only), L526's
+{1,2}-cycle statement, L527/L528 quantifying only over divergent orbits
+(vacuous under Lemma S), L529 direct — all match the certificate legs
+exactly; cited tiers match the live ledger throughout. (c) Fresh
+byte-copy re-run of the merged battery in my scratch
+(`NODE/tmp/review/rerun_127_3/`, main.py digest 4a9aac7f…8567 and
+normal_form.py b7b52483…8455 matching the merged sources): exit 0 twice,
+results.json sha256 1d20fdb8…d74 both runs — byte-identical to RESOLVE's
+two recorded merged runs (four identical runs total); printed payload
+read (18/18 + 10/10 mutations fail-closed, decoder only_double_fiber
+[0,1] over 131,040 residues, case split 18,609 A / 1,829 confirmed B /
+9,339 undecided-never-witnesses, corner exact-vs-truncated). (d) My own
+independent script written from the page's definitions alone
+(`NODE/tmp/review/` heredoc, no inherited code): the smallest case-B
+rung z = 7, N = 7 fully re-derived (word 1110100, k = 4, c = 73, D = 47,
+y = T^7(7) = 5 by forward orbit, coset of b enumerated directly, minimum
+5, non-principal, descent 5 < 7); K_B's z = 3, 4, 5 odd-parts-below-seed
+= {1} confirmed to height 60; the (84,53) corner by pure integers; and a
+FRESH Lemma C instance neither record exhibited — z = 27 (t = 70,
+N = 72, k = 42): b = 2^72 exactly and D = 3^k(z−1) + c_w confirmed.
+
+Record stamps established before belief: SUMMARY.md / CONVERGENCE.md /
+RESOLUTION.md all carry `127.3` line 1; CONVERGE model stamp
+`claude-opus-5` matches the 04-CONVERGE pin; RESOLVE model stamp
+`claude-fable-5` matches the 05-RESOLVE pin; ATTACK model attribution
+unavailable from step rows (CONVERGE's recorded gap; not inferred).
+RESOLUTION verdict: FILE — my audit concurs. CONVERGE's C1–C6 all HELD
+with precisions I confirmed are now carried ON the merged page
+(orbit-freeness as vocabulary fact; (K1) redundancy; twin-test
+non-discrimination; stopping-time novelty repair). Breakthrough flags:
+none, concurring with both records — the honest headline is the normal
+form + classical-vehicle identification (clarifying, not a new kind).
+The weakening loop on this family: closed downward by §10, blocked
+upward at K_B by Lemma M's parity; usable predecessors (large-z or
+height-bounded variants) recorded as outlook, not built.
+
+**Addendum — audited-state fingerprint.** Token `4f55e4129663af59a58ffe5d7cbfa60bd86f4475`,
+computed after the filing (estate copied hash-verified: page
+f9ab6366…9871, main.py 4a9aac7f…8567, normal_form.py b7b52483…8455),
+the hyphen-dangle lint repair on the filed page, the generated-view
+regeneration (`wiki update --path math` added the new lead's parent
+index link row; `tools ledger` no-op — no claim row touched), the
+in-place green proof from the filed location (system python3, exit 0,
+18/18 + 10/10 mutations, results.json digest 1d20fdb8…d74 identical to
+all prior runs, output git-ignored per the fleet-wide
+`**/evidence/output/` rule), gates (ledger --check, reflint,
+display-gate 5,327 files 0 offending, wiki update+lint clean on math/
+wiki/helm and memory), the memory fold, and the post-mortem were on
+disk. Exact command run, from the worktree root
+(`cd "$(git rev-parse --show-toplevel)"`), with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.upstream_hunter/.fractal/main.collatz.port.upstream_hunter`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.upstream_hunter/.fractal/main.collatz.port.upstream_hunter/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.port.upstream_hunter/.fractal/main.collatz.port.upstream_hunter/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Note for COMMIT: the full 80-leg touched-evidence battery was NOT run
+end-to-end (127.2 precedent — a long-running battery racing COMMIT's
+staging is the recorded hazard); the global gates ran green in full and
+THIS iteration's claim-bearing leg ran green in place from the filed
+location. Evidence outputs are deterministic, byte-stable, and
+git-ignored, so no tracked file moved after the token — `git status`
+verified at exactly the filing surface (leads/_index.md modified, the
+new lead directory untracked, plus memory/plans outside the hashed
+surface). Completion outlook per the plan: send the p7 landed-candidate
+radio and weigh `fractal node finish` — requirement 1 is satisfied
+three times over and the seed-corpus queue is empty.
