@@ -1491,14 +1491,17 @@ since `z_0 >= 40` by `(F1)`, `C > 0` and iterating gives `K_i <= B q*^i`.
 (v) *Invert.*  For `K_i <= K < K_{i+1}` the `i` events below `K` each carry
 `r >= 1`, so `R_K >= i`, while `K < K_{i+1} <= B q*^{i+1}`.  ∎
 
-*Sharpness of (iii).*  The proven constant `z/10` is safe but not sharp: the
-exact infimum of `z/2^{3h}` over completed event blocks is `128/9 =
-14.222...`, approached (never attained) along the family `r = 2, a = 1, h`
-even (`u = (2^{3h}-1)/9`; the congruence restricts to `h = 4 (mod 6)`),
-first witness `X = 38827`; `a = 1` is impossible at `r = 1`
-(`2^{3h} mod 9 in {1, 8}` never gives `u = 2 (mod 3)`).  Improving 10 to any
-constant `< 128/9` changes only `C`, not the floor's constant — and by the
-saturation fence below nothing above `128/9` is available either.
+*Sharpness of (iii).*  The proven constant `z/10` is safe but not sharp:
+over completed event blocks the ratio `z/2^{3h}` attains its minimum
+`455/32 = 14.21875` at the first witness of the family `r = 2, a = 1`
+(`u = (2^{3h}-1)/9`; the congruence restricts to `h = 4 (mod 6)`), namely
+`X = 38827`, and along that family it increases to the supremum `128/9 =
+14.222...`, never attained; every other `(r, a)` class sits above `128/9`;
+`a = 1` is impossible at `r = 1` (`2^{3h} mod 9 in {1, 8}` never gives
+`u = 2 (mod 3)`).  Improving 10 to any constant `<= 455/32` changes only
+`C`, not the floor's constant — and nothing above `455/32` is available
+(exhaustive below `2^20`: 1,642 completed blocks, exact rationals, minimum
+`455/32` attained at `X = 38827`).
 
 **Why this is not W′'s walled single-horizon trade.**  (iii) alone is a
 size-versus-valuation statement and is walled by W′'s corollary.  Force
@@ -3285,11 +3288,35 @@ entries (D1)–(D4) above).
 
 ### What this seat asks the parent to decide
 
-1. Whether the banked-ground entry above is brick-grade for the door page (the
-   `REVIEW_HANDOFF.md` wording must not be used — see the note above the fold).
+1. Whether the banked-ground entry above is brick-grade for the door page
+   (use the wording staged on this page, never any session handoff
+   artifact's).
 2. Whether the bar-reading corroboration is worth a line beside clause 1, or
    belongs only on the route page.
 3. Nothing else. **The door verdict, the two gaps, and the bar are unchanged.**
+
+> **OPEN ITEM — three ungraded door proposals (tier-0 estate; drain).**  The
+> parent's closeout graded this route's EVENT-FLOOR door proposal (adopted as
+> banked ground, with corrected saturation wording) and declined the
+> `event_stream_reload_floor` adoption question.  Three further proposals
+> staged in this page's PENDING section were NOT graded and are pinned
+> unconsumed:
+>
+> 1. the `B = 1` event-cylinder jump carrier and its three readouts, proposed
+>    as door banked ground;
+> 2. the bar-clause-1 corroboration note (the event-clock cylinder minimum
+>    reaching the same conclusion as (FORCE)/LET by a second instrument);
+> 3. the `(F1')` event-clock exactness note (`v_3(8 xi_{n+1} - 1) = 2h_n + 1`).
+>
+> None is adopted, none is refuted, and no door text changes on their
+> account.  Grading each is a single pen-pass at the owning lane's next
+> re-arm (shape: read the proposal, price its instrument, ADOPT / PIN /
+> REFUTE), and item 3 must be graded only AFTER the pool9 lot-e finding
+> recorded on this page — the `F1'` claim refuted as stated by the mod-27
+> witness — is consumed or repaired, since an ungraded adoption there would
+> file a claim this route's own verification has already contradicted (that
+> consumption is now recorded in this page's verification-remainder
+> consumption record, so item 3 is gradable at the next pen-pass).
 
 **Proposal (retire the `Z(B)` upper-bound target; promote (COVER-Q)) —
 staged for the parent's pen, proposal only.**
@@ -3643,15 +3670,28 @@ threads, with their exact reopening conditions, are:
    shift-invariant, so no bounded-horizon onset can supply the missing
    word-uniform force.  Reopening requires a genuinely word-level lower
    bound on cylinder data, not growth of a realized chain's odd part.
-2. **(COVER-Q) — the finite substitute for the priced `Z(B)` route.**  The
-   constant and `o(log B)` trailing-run bounds are dead by theorem, while
-   the `o(B)` form is predicted false by the explicitly non-load-bearing
-   first-moment model.  The exact finite question is whether event words of
-   cost `O(M)` cover every legal terminal carrier residue modulo `2^M`.
-   A proof converts the steering construction to linear price and closes
-   the `(MIN-FLOOR)(iii)` instrument; a refutation supplies the arithmetic
-   obstruction needed to reopen that instrument.  Census saturation is
-   evidence only, never the covering theorem.
+2. **OPEN ITEM — COVER-Q uniform event-carrier diameter (tier-0 estate;
+   first relaunch tranche about $150–250, investigation price only).**
+   For finite `B=1` event words `W`, put `Q(W)=sum_(h in W)(3h+2)`, let
+   `xi(W)` be the terminal carrier state, and
+   `L_M={xi(W) mod 2^M: W finite}`.  Decide whether there exist absolute
+   constants `C,D` such that every `M>=1` and every `rho in L_M` admit a
+   word with `Q(W) <= CM+D` and `xi(W) = rho (mod 2^M)`.
+   Dependencies, in order: (1) certify a complete fixed-`M` reachability
+   model for `L_M` (CRT compatibility alone is not reachability); (2)
+   prove a uniform linear diameter, or exhibit a family of legal residues
+   with a superlinear lower bound; (3) if the theorem is positive, compose
+   it with `(E-UNIV)` on the all-1 suffix targets to obtain
+   `Z(B)>=cB-O(1)` and grave `MIN-FLOOR(iii)`.  A negative answer reopens
+   that instrument only if the obstruction is shown on those target
+   residues; arbitrary bad residues do not imply `Z(B)=o(B)`.  The current
+   `M<=14`, `Q<=60` saturation table is computational evidence only.  This
+   item changes no door bar or status and is not itself a GAP-A or L528
+   kill.  Re-price the theorem program after the first tranche establishes
+   or refutes a complete fixed-`M` reachability model.  This item
+   supersedes every "finite" characterisation of `(COVER-Q)` on this page:
+   the question is an infinite uniform family of finite problems, with
+   `L_M` membership itself an open reachability dependency.
 3. **The `Phi/Z` reopening.**  Prove an exact lower bound on `Phi_j` or `Z_j`
    from bounded resets plus NT.  E′ says precisely what a nonzero shift buys,
    `log2 Z_j>N_j-2`, but supplies no firing theorem.  OCC-FLOOR and

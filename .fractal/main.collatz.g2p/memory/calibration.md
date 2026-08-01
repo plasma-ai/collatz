@@ -515,3 +515,33 @@ Previous picture (through iteration 2's REVIEW):
   a trailing slash or exact equality, NEVER a bare prefix; sibling and
   child worktrees share the parent's name as a prefix by fractal's own
   naming convention, so a bare prefix ALWAYS overmatches here.
+
+## 155.3 (the Lemma-24 adjudication)
+
+- **Detached window ≈ $100 by budget delta (ATTACK $7.34 recorded on
+  its activity row; CONVERGE + RESOLVE ≈ $92 together) vs the
+  $35 + $60 + $40 = $135 of ceilings, expected ~$46** — inside the
+  combined envelope, over the expected band, and the divergence is
+  DEPTH per the attack charge a second time in the 4.16 shape: a
+  source-adjudication pose UNCOVERED new mathematics (CONVERGE's
+  brick-parenthetical refutation + Theorem-1 step counterexample;
+  RESOLVE's R1 hybrid witness settling the posed question upward) and
+  both verification seats ran full-depth on it. The 4.16 lesson now
+  reads: ANY adjudication pose whose subject is live mathematics —
+  claim repair OR source scope — invites lead-finding depth; the
+  verdict-execution-only light band applies only when the subject is
+  already settled text.
+- **ATTACK (codex) $7.34, 22 min** — the one-window read+verdict shape
+  priced at ~$16 came in under half; source-reading poses are the
+  cheapest attack shape on record.
+- **REVIEW ≈ $13 at the fingerprint point** — single-pen filing of
+  four pre-ruled edits + three evidence legs + audit with hand-walk +
+  fresh re-run; the RULINGS.md contract again made single-pen filing
+  safe at this width (zero re-litigated judgments; one direction fix
+  — "below" → "above" — and one added evidence-naming sentence, both
+  noted in the post-mortem).
+- **Provenance-check pattern booked**: a network fence on detached
+  seats does NOT bind the attached REVIEW seat; the arXiv
+  version check (open remainder #3) cost one WebFetch here after
+  three seats carried it as undischargeable. Route named-open-items
+  that only need a network read to the attached seats.

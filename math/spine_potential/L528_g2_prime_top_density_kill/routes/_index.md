@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T10:19:01Z
+updated: 2026-08-01T13:41:22Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -220,14 +220,19 @@ frontier is repriced — the Z(B) upper-bound target leaves the
 priority list ((ENTROPY) predicts Z = Theta(B)); (COVER-Q), the
 finite covering question, is the recommended replacement.
 
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B reload-frequency pricing, the capital decision boundary, and the
-seed-window transfer. The exact fuel ledger welds M2 to a reload-work
-demand; the two-rail capital coordinate decides every all-odd hop
-except the capital-2 depth-2 cell -- exactly GAP B. The (T6) identity
-reads that cell off the fixed 2-adic seed (b_N even iff the next
-gap-window digit is 1), (T8) prices the target (supp(nu) infinite, two
-window disjuncts), (T9) measures the seed cost of all-odd survival.
-GAP B stays open: bar clause 1 is unmet by everything here.
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|gap_b_parity_bit_event/]]: GAP B: the fuel/capital ledger, seed-window transfer, corner reduction,
+and terminal 2-adic forecast coordinate. (T6) reads the parity bit as a
+gap-window seed digit; (T8) splits the minimal infinite-support target;
+(T9)–(T13) price the deficit, repetition, integer, MAC, and two-lane
+coordinates; (T14) gives the exact local law, frozen-pin wall,
+eventually-periodic weld, and creature geometry; (T15) refutes the
+López–Stoll completion bridge and proves the Archimedean coordinate
+information-free at every supercritical density; (T16) welds p* to the
+deposit threshold, repairs A1 at depth one, identifies Phi/support and
+the raw-carry forecast site, maps the margin certificate, and kills the
+unbounded depth-two-window-excess subclass. GAP B remains open at the
+forecast-site nonstabilization proposition; the lane is terminal under
+the campaign stop order, not a mathematical wall or landing.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning

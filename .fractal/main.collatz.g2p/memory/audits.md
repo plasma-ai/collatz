@@ -1983,3 +1983,134 @@ battery (84 touched evidence legs) is MANAGE's foreground charge after
 the merges, per plan §5.6 — deliberately not started here so no
 background job collides with the merge window (the 155.1 process-kill
 rule).
+
+## 155.3 — the Lemma-24 standing-hypothesis adjudication chain (R1 the central claim)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`) — the attached REVIEW seat.
+
+Timestamp: 2026-08-01T13:22:23Z. Iteration label: **155.3**.
+
+**Record intake.** All three records stamped `155.3` and read whole from
+disk this session: `tmp/attack/SUMMARY.md` (verdict INDETERMINATE, claims
+S1/W1/C1/F1, closing Outcome line), `tmp/converge/CONVERGENCE.md` (model
+stamp `claude-opus-5` = the deployed 04-CONVERGE pin), `tmp/resolve/
+RESOLUTION.md` (model stamp `claude-fable-5` = the deployed 05-RESOLVE
+pin). No record failures. ATTACK's serving model is not recorded in the
+activity row (the standing harness gap; empty `metadata` on step rows —
+CONVERGE's operator note carried forward); `codex.err` shows a live codex
+session inside the ATTACK window, consistent with the deployed pin.
+
+**Central claim audited** (the load-bearing object the filings lean on —
+RESOLVE's R1, the lap's lead finding, author-recorded and unseen by any
+downstream seat until this audit): **the hybrid witness refutes López–Stoll
+Lemma 24's printed statement under BOTH printed conventions at once — for
+`u = 00111111` (`ℓ=8`, `h=6`, `φ(u) = 2660`), `ζ = C(u) = −2660/473 ∈
+Q_odd` is a purely cyclic point (genuine orbit exactly 8 states, parity
+vector `u^∞`), and `v = u·u·w` with `w` the T15 threshold-7 word for
+`y0 = 2660/473 ∈ (5,7)` is an aperiodic word with `Φ_R(v) = ζ` exactly
+(the `C(u)` fixed-point identity applied twice), whose prescribed
+trajectory repeats (`x_0 = x_8 = x_16 = ζ`) and whose genuine orbit is
+finite — so Lemma 24's printed hypotheses hold and its printed conclusion
+fails under both the p.2 genuine reading and the p.4 suffix-`Φ_R` reading,
+licensing the statement-level refutation outright and closing the 155.2
+recorded item** — together with the chain's companion objects: CONVERGE's
+§5.1 (our own grave brick's "forward identification" parenthetical is
+false — the diagonal differs from `ζ` by a 2-adic unit at every `ℓ`,
+witnessed on all five T15 values), §5.4 (a witnessed counterexample to the
+quoted accumulation-point inference step inside Theorem 1's proof — Lemma
+26's conclusion holds while `Φ_R(v) ∈ Q_odd`, five witnesses, R1 adding a
+sixth), and §5.6/draft 04 (reopen condition (1) targets the converse
+premise; the premise the proof needs is the refuted one).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+Reason, concretely: (i) I hand-walked R1's every load-bearing step from
+the stated rules alone, independently of all three seats: the carry
+recursion on `u = 00111111` letter by letter (c: 0, 0, 4, 20, 76, 260,
+844, 2660 — `φ(u) = 2660` confirmed), the fixed point `(729x + 2660)/256
+= x ⟹ x = −2660/473` (and `473 = 11·43` odd, so `ζ ∈ Q_odd`), the full
+genuine orbit walk `−2660/473 → −1330/473 → −665/473 → −761/473 →
+−905/473 → −1121/473 → −1445/473 → −1931/473 → −2660/473` with parity
+word exactly `00111111 = u` (8-cycle confirmed by hand at every division),
+`y0` bounds `5·473 = 2365 < 2660 < 3311 = 7·473`, and the double
+fixed-point identity `−2660/729 + (256/729)(−2660/473) = ζ` (numerator
+`−2660·729`, denominator `729·473`) giving `x_0 = x_8 = x_16 = ζ` on the
+suffix-`Φ_R` sequence. Aperiodicity of `v` from `w`'s (a tail property); `Φ_R(v)`
+exists by the head-then-contraction argument (bounded pseudo-states,
+`2^ℓ/3^{h_ℓ} → 0`). No break found. (ii) Fresh re-run, this session, my
+own byte-verified copy in `tmp/review_scratch_155_3/`:
+`hybrid_witness_check.review.py` (sha256 `c915f0d4…0568e4`, byte-equal to
+RESOLVE's) printed the full witness block, `OUTPUT_SHA256=87c7d069…
+8f15eb0` (byte-equal to RESOLVE's two runs), `ALL HYBRID CHECKS PASS`,
+exit 0 — judged from my own printed output. (iii) The S1 hypothesis-side
+NOT-RESCUED stands on three independent whole-manuscript sweeps (ATTACK,
+CONVERGE, RESOLVE) with page-anchored quote checks re-run at two seats
+against independently re-extracted pages (byte-identical extractions at
+all three seats); I spot-verified the RULINGS.md anchor lines against the
+live grave page this session (pin :148, brick :160–162, countermodel end
+:176, T15 end :197, reopen :199–202 — all match). (iv) The named
+adversarial crack — "do p.2/p.4 exhaust the printed readings of `T(ζ)`?"
+— is covered by the three sweeps' term ledgers (every `trajectory`/
+`orbit`/`Definition` occurrence classified; `O` defined exactly once);
+accepted at candidate-proof rung, which is the rung that files.
+
+Chain integrity: all three records carry the current `155.3` stamp;
+CONVERGE's (`claude-opus-5`) and RESOLVE's (`claude-fable-5`) model stamps
+match the deployed step pins. No record failures; zero mathematical
+disagreements across the three seats (one supersession — draft 01's
+"declined" → "refuted both conventions" — driven by R1 as new evidence,
+with both predecessors explicitly correct at their evidence states).
+CONVERGE reconciled the attack's sandbox-rejected final check honestly
+(§2.5; artifacts independently re-derived, not believed).
+
+Scope notes: the pose's done-condition is met in full — the hash-match
+line printed at three seats; one labeled verdict per claim with
+page-anchored verbatim quotes; the five-witness restriction walk; the
+fresh `ζ = −6` re-verification; staged filing text superseded by
+RESOLVE's R1-bearing note per RULINGS.md Ruling 1. ATTACK's INDETERMINATE
+was honest under the plan's own label menu (the menu bundled "the
+strengthening is licensed" into NOT-RESCUED — a plan defect this audit
+books against the pose, not the attack; CONVERGE's two-part narrowing
+named it). The witnesses' limits, stated hard everywhere: Theorem 1 is
+NOT claimed false (every witness's genuine orbit is finite, so its
+hypothesis is unmet); Lagarias 1985 (2.31), Monks–Yazinski 2.7(b)/3.2
+untouched (no infinite genuine orbit anywhere); the manuscript's own open
+problem (p.3) untouched (`v` is not the parity vector of `ζ`); no novelty
+language (prior-art debt unpaid and not drawn on). Breakthrough flag:
+NONE claimed by any seat and none warranted — a precision result on a
+GRAVED route; it opens nothing on L528; no priority-8 radio. All product
+is tier 0 (candidate proof on the arguments, computational evidence on
+the finite checks); no mint (L652 unspent); the wind-down order 2E4E09B6
+stands honored (no spawns, no re-arms). Both children reached COMPLETED
+during this lap's detached window; gap_b's DRAINED signal (DD4F45D4, p7)
+is held for MANAGE's merge intake — nothing from either child's unmerged
+branch is consumed by this audit.
+
+**Fingerprint addendum.** Audited-state token:
+`56287c7a3ef642a7ba03639b9642560690bb4b3b`, computed after all REVIEW
+writes (the four grave-page filings per RULINGS.md — the brick
+correction, the reopen repair, the second-locus paragraph, the
+adjudication note, with the two noted pen deviations; the three
+evidence legs installed and run green from the route directory plus
+the `ground_checks.py` re-run; the evidence index extension; the two
+hyphen-dangle lint fixes; the memory folds — frontier §155.3,
+calibration 155.3, the w_tm/L647 pin update; and the post-mortem)
+with the exact command:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate state at computation: `wiki update`/`lint` clean on math (two
+pre-existing desc notes only) and on memory; `tools reflint` clean;
+`tools ledger --check` fresh; `tools display-gate` passed;
+`lint.sh` exit 0; all four route evidence legs re-run green from the
+route directory this session. The full `test.sh` battery is MANAGE's
+foreground charge after the gap_a/gap_b merges (both children
+COMPLETED mid-lap), per plan §5.5 — deliberately not started here so
+no background job collides with the merge window (the 155.1/155.2
+process rule).

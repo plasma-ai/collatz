@@ -1759,7 +1759,7 @@ supercritical-tail pairs with letter-for-letter orbit replay of every `ν`;
 anchors `ν([1]·[2]^∞) = -7`, `ν([1]^∞) = 1`. Prints
 `TWO-COMPLETION RESOLVE PASS: periodic=11 (supercritical=4) …`.
 
-## (T15) The López–Stoll equality audit: the proof is refuted, and the archimedean coordinate is information-free on this route's own enemy class
+## (T15) The López–Stoll equality audit: the proof is refuted, and the real-completion bridge is refuted on explicit members of this route's own enemy class
 
 López and Stoll (arXiv:2101.12747, 2021, unrefereed) claim **Theorem 1**: for
 every `ζ ∈ Q_odd` whose `T`-orbit is infinite, `liminf(h/ℓ) = ln2/ln3`. The
@@ -1863,7 +1863,7 @@ genuine `T`-orbits of every named witness are finite (`-6 → -3 → -4 → -2 �
 cycling), so each is a concrete affine pseudo-ghost of exactly the kind L34
 predicts.
 
-### (T15-REACH) The barrier reaches every supercritical density — theorem
+### (T15-REACH) The barrier persists in every neighbourhood above the critical density — theorem
 
 Notation as above, shifted: `u = y - 5`, so `A(u) = (9/8)u` and
 `B(u) = (3/4)u - 3/2` (exact block identities `A = g₀g₁g₁`, `B = g₀g₁` in `y`,
@@ -1909,10 +1909,12 @@ p_hi(t)  = (b + ε_max)/(a + b + ε_max).
 > aperiodic gap-one low-lift words with ALL density accumulation inside
 > `(p*, p* + δ)` — take `t` with `p_hi(t) < p* + δ` — whose real Φ-values
 > realise dense sets of **both** arithmetic types (`Q_odd` and `Q∖Q_odd`).
-> Hence (T15-BAR)'s barrier (no archimedean property of `Φ_R` carries
-> information about being a parity vector) holds in every neighbourhood of
-> the critical density — exactly where GAP B's residual enemy lives. Nothing
-> about the barrier's reach rests on measurement.
+> Hence the failure of the audited real-to-parity inference persists in
+> every neighbourhood above the critical density: real convergence,
+> boundedness/accumulation of the pseudo-orbit, and membership of the real
+> value in `Q_odd` do not identify the prescribed word with that value's
+> 2-adic parity vector — exactly where GAP B's residual enemy lives.
+> Nothing about the barrier's reach rests on measurement.
 
 **Proof.**
 
@@ -2040,10 +2042,12 @@ spaced `2/B` apart in `y`-space, so the union over `B` is dense in
   enters at a named site. But carrying the `+1` is not enough — the missing
   datum is parity/integrality, not the additive constant.
 - **Ghost (L34):** the barrier is the ghost made concrete inside this
-  route's class, now at every supercritical density: prescribed threshold
-  words with accumulating bounded pseudo-orbits whose `Φ_R` is
-  arithmetically arbitrary, while the genuine `T`-orbits of the realized
-  values are finite. A sign- and integrality-blind step in any divergence
+  route's class, in every neighbourhood above the critical density:
+  prescribed threshold words with accumulating bounded pseudo-orbits whose
+  `Φ_R` is arithmetically arbitrary; every even-over-odd start is already a
+  first-bit parity mismatch (the prescribed word begins with `1`), and the
+  five named `Q_odd` witnesses additionally have machine-checked finite
+  genuine `T`-orbits. A sign- and integrality-blind step in any divergence
   claim is pre-killed.
 - **Twin.** The literal transport `-5 → -7 → -10 → -5` under `3x+1` negates
   to the realized `3x-1` cycle `5 → 7 → 10 → 5`, word `110`. The audited
@@ -2066,12 +2070,14 @@ spaced `2/B` apart in `y`-space, so the union over `B` is dense in
 - **Fence.** Explicit pointwise construction, exact arithmetic; no
   equidistribution/Weyl step, no fixed-modulus premise, no CF rung, no
   aggregate step anywhere.
-- **The (CC) constraint, at full strength:** no proof of the route's
-  reopening condition (CC) — and no GAP B pinch — may run through ANY
-  archimedean property of the deposit/Φ series at ANY supercritical density:
-  the witness family realises every such property arbitrarily close to `p*`.
-  The `Γ² ∈ Z` hypothesis must be consumed essentially, at a site where
-  2-adic integrality does work no archimedean datum can do.
+- **The (CC) constraint:** a proof of the route's reopening condition (CC)
+  — and any GAP B pinch — cannot close solely on the real-completion
+  properties refuted above.  It must consume the 2-adic/integral parity
+  relation at a site not implied by real convergence, boundedness,
+  accumulation, or rational denominator type.  No universal statement about
+  all Archimedean properties, and no exact-density realization theorem, is
+  claimed.  The `Γ² ∈ Z` hypothesis must be consumed essentially, at a site
+  where 2-adic integrality does work no real-completion datum can do.
 
 ### What it does NOT do, stated loud
 
@@ -2098,7 +2104,19 @@ One new brick for the door's never-re-walk list, plus one literature-status
 line. The brick is not specific to GAP B's parity-bit pose: it forecloses an
 attack family for both lanes and any future pose on this door.
 
-Proposed brick text:
+**SUPERSEDED by parent adjudication (T15 ADOPT with scope corrections).**
+The brick below is retained as the staged proposal of record but is NOT
+filed: the adopted result is the route-local corroboration and extension
+cross-cite on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]
+(the T15 paragraph and the Lemma-24 statement adjudication beside it),
+which carries the corrected scope: no "at every exact density" claim, no
+"dense values whose true orbits are all finite" claim, and no universal
+"information-free" claim — density envelopes converge to `p*` from above,
+and the five named `Q_odd` witnesses are the finite-genuine-orbit
+exhibits.
+
+Proposed brick text (superseded; see above):
 
 > **The archimedean coordinate is information-free on the residual enemy
 > class.** Inside the gap-one low-lift class, at every depth-2 block density

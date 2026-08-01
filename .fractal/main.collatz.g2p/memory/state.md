@@ -143,14 +143,48 @@ against the live block — spawner-repair only, long since flagged).
 
 ## Live threads pinned at frontiers
 
-- **gap_a** (child, draining): staged door proposal **B3A60A6F** + the
-  COVER-Q substitute target — adjudication rides its 155.2 merge.
-- **gap_b** (child, draining): staged **(T15)** door brick — same,
-  adjudication rides its 155.2 merge.
-- **w_tm_witness_kill** (port-scout lane, L647's ladder): consumption
-  booked **24FF653D**; ladder adjudication when it reaches mainline;
-  its AB/BA embedding-template family question is the row's adopted
-  live continuation.
+- **gap_a** (child, MERGED + RETIRED at 155.3): the 155.2 adjudication
+  executed at the merge — COVER-Q OPEN ITEM filed with the eight-site
+  "finite" supersession, the three ungraded door proposals pinned as
+  estate (item 3's mod-27 precondition now consumed on the page), the
+  EVENT-FLOOR sharpness repair applied (min `455/32` ATTAINED at
+  `X = 38827`). GAP A retires OPEN under the stop order.
+- **gap_b** (child, MERGED + RETIRED at 155.3): T15 scope repairs 1–6
+  executed at the merge (headline + REACH heading + corollary + ghost
+  line + (CC) constraint re-scoped; the staged door brick marked
+  SUPERSEDED with the corpus-home pointer to the grave page's adopted
+  cross-cite). GAP B retires OPEN under the stop order; its terminal
+  handoff is the DRAINED signal DD4F45D4 (T16/T15/T14/T6 filed tier 0;
+  walls: completion-bridge, carry-annihilation, capital).
+- **w_tm_witness_kill and the L647-ladder gradings** (port-scout lane):
+  consumption booked **24FF653D**; port's drain closeout (its commit
+  765fb1b0, NOT on this branch) graded all four scout filings —
+  serve-to-owner radioed **B385878D**: bridge_nu_integrality SURVIVED +
+  CORROBORATED (A1 scope corrected to unconditional; exhaustive verify
+  leg landed), lemma_ep_class_kill REPAIRED at port's pen (profile
+  constants C1=1/B0, C2=A0/B0; max→min junction ruling; V=0 witness
+  upheld; battery blind spot named — needs an m>=1 AND d>1 cell),
+  w_tm_witness_kill SURVIVED (Bugeaud–Yao source shelved, receipt
+  de-sessioned), truncation_deviation_law SURVIVED at fresh parameters.
+  Ladder adjudication/ranking when it reaches mainline; the AB/BA
+  embedding-template family question stays the row's adopted live
+  continuation.
+- **The mod2-door two-lane composition (NAMED at the 155.3 merge —
+  pose material for any relaunch).** Both gap lanes came home OPEN
+  with complementary instruments: gap_a's event-clock system
+  (EVENT-FLOOR on the door's banked ground, the return system,
+  (TRI-ret), the pinned B=1 jump carrier) and gap_b's forecast-site
+  frontier (T16's raw-carry forecast site (16.20), the depth-two
+  window subclass kill, the T15 barrier). The composition object the
+  split was for: gap_b's corrected tier-0 note (DD4F45D4) — (16.20)'s
+  unrestricted non-stabilization proposition and the NSP target
+  (#supp_2 nu(W_eps) = infinity) are the same SHAPE of statement in
+  two coordinate systems, an UNPROVED candidate correspondence whose
+  class domains and anchoring invariants (Phi_j -> inf vs
+  R_{N_j} -> inf) are bridged on neither page; the gap-site
+  restriction does NOT transport (refuted on the NSP lead's census).
+  Proving or refuting that correspondence is the door's first
+  relaunch pose.
 - **Cross-horn map adoption** (root's pen, pending since seed): exact
   adoption shape — adopt the G2′ leg entries 4–10 onto L528's ladder
   maps, then challenge or grade. No adoption pass under the drain;
@@ -168,14 +202,21 @@ against the live block — spawner-repair only, long since flagged).
 Sponsor wind-down order **2E4E09B6** (relayed to this lane as
 6F891470, p9, BINDING; verbatim in `helm/ledger.md`) in force: no new
 spawns, no re-arms; finish, file, grade, repair-or-OPEN-ITEM, estate
-map, DRAINED signal at the closeout COMMIT. Subtree: **scout** DRAINED
-(E47719D3) + merged — retire at MANAGE 155.1; **pool9** merged, its
-five-lot verdicts consumed per the 155.1 docket — retire at MANAGE
-155.1; **gap_a/gap_b** draining on their own ACKs — their final
-merges, the staged-adjudication intake, and this node's own
-"DRAINED: main.collatz.g2p" radio land at 155.2 (the closeout: final
-gates + this page's refresh). **Verify pool10** (the promotion pass)
-is spawn-BARRED — converted to dependency-ordered OPEN ITEM blocks on
-the owning pages, with the root's three-package shape on
-`carry_nonstabilisation_principle` §11 (~$250–300) as the spine;
-named intake for any relaunch, never silently dropped.
+map, DRAINED signal at the closeout COMMIT. Subtree state at 155.3
+MANAGE: **DRAINED EMPTY** — scout DRAINED (E47719D3) + merged +
+retired (155.1); pool9 merged, verdicts consumed, retired (155.1);
+**gap_a and gap_b both DRAINED, merged (`--no-ff`, 36d619be /
+cb90b0e8), rider intake executed in full, and retired (155.3)** —
+drift re-checks ran against the FINAL tips (both final commits carry
+only their declared ceremony products). The third-lap map
+reconciliation records NO MOVEMENT: both lanes retired OPEN, no
+charted map gap closes, the shorten-question answer stands YES. This
+node's own "DRAINED: main.collatz.g2p" radio fires at the 155.3
+closeout COMMIT once the full battery is green. **Verify pool10**
+(the promotion pass) is spawn-BARRED — converted to
+dependency-ordered OPEN ITEM blocks on the owning pages, with the
+root's three-package shape on `carry_nonstabilisation_principle` §11
+(~$250–300) as the spine; named intake for any relaunch, never
+silently dropped — now joined by the 155.3 promotion candidates (R1,
+the Theorem-1 step counterexample, the brick correction; all tier-0
+candidate proof with exact legs on the grave page).

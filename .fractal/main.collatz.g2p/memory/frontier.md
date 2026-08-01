@@ -296,3 +296,69 @@ at it; reconcile my larger pool10 list with that shape at PLAN).
   drift re-check against graded hashes `9655ef9b` (gap_a; two known
   benign hunks to tip `09ef5146`) and `859fefa2` (gap_b; one benign
   wording hunk to tip `e72c13a5`).
+
+## 155.3 deltas (the Lemma-24 adjudication chain)
+
+- **The 155.2 recorded Lemma-24 item is CLOSED on the grave page** —
+  and it closed UPWARD: not merely "no rescue found" but refuted under
+  BOTH printed conventions. Chain: ATTACK INDETERMINATE (honest under
+  the plan's label menu — the menu bundled "strengthening licensed"
+  into NOT-RESCUED; booked as a plan defect, not an attack defect);
+  CONVERGE narrowed (hypothesis side clean NOT-RESCUED on three
+  independent whole-manuscript sweeps; `O` defined exactly once,
+  genuine, never redefined; the manuscript's own p.4 restatement of
+  Lemma 24 is mixed); RESOLVE settled it with R1 — the cycle-grafted
+  hybrid witness `v = u·u·w`, `u = 00111111`, `ζ = C(u) = −2660/473 ∈
+  Q_odd` (genuine 8-cycle by the manuscript's own Lemma 12; prescribed
+  repeats `x_0 = x_8 = x_16 = ζ` by the fixed-point identity;
+  aperiodic via the threshold word `w` for `y0 = 2660/473`). REVIEW
+  audit SURVIVED (hand-walk of every load-bearing step + byte-equal
+  re-run of R1's evidence leg).
+- **Four filings landed on the grave page** (RULINGS.md pre-ruled, all
+  tier-0 candidate): (02) the brick's "forward identification"
+  parenthetical CORRECTED — (15)–(16) establish NEITHER direction
+  unconditionally; the diagonal differs from ζ by a 2-adic unit at
+  every ℓ on all five T15 witnesses; (04) reopen condition (1)
+  REPAIRED — it targeted the converse premise; the premise Theorem 1's
+  proof needs (`Φ_ℝ(v) ∈ Q_odd ⟹ v` is its parity vector) is the
+  refuted one; (03) the SECOND LOCUS — a witnessed counterexample to
+  the quoted accumulation-point step inside Theorem 1's proof (Lemma
+  26's conclusion holds, `Φ_ℝ(v) ∈ Q_odd`, five witnesses + R1's
+  sixth); (01) the adjudication note (R1-bearing). Three new evidence
+  legs at the route — `diagonal_unit_gap.py`,
+  `prescribed_accumulation.py`, `lemma24_statement_refutation.py` —
+  all exit 0 from the route dir, and `ground_checks.py` re-run green.
+- **Fences held everywhere**: Theorem 1 NOT claimed false (no witness
+  meets its hypothesis); Lagarias (2.31), Monks–Yazinski 2.7(b)/3.2
+  untouched; the manuscript's own open problem (p.3) untouched (`v` is
+  not the parity vector of `ζ`); no novelty language. NO breakthrough
+  flag — precision work on a GRAVED route; opens nothing on L528.
+- **Provenance closed at this seat**: arXiv 2101.12747 has ONLY v1
+  (submitted 2021-01-29; no revisions, no journal reference, checked
+  live this iteration) — the page's existing "v1, no revisions, no
+  journal reference as of this reading" language is confirmed; the
+  chain's open remainder #3 dies.
+- **Still open on the manuscript, recorded honestly**: whether
+  `lim h/ℓ` exists for threshold words (liminf ≥ 43/65 proved;
+  computational evidence only for the limit); `Φ(v)` rationality (the
+  manuscript's own p.3 problem — untouched); Lemma 26's own statement
+  (its conclusion holds for all six witnesses; its proof cites a
+  refuted lemma); appendix pp.30–51 swept by grep only (except p.31,
+  p.50).
+- **Children: BOTH COMPLETED during this lap's detached window.**
+  gap_b fired DRAINED (DD4F45D4, p7) with terminal handoff: GAP B
+  retires OPEN under the stop order (T16 terminal package, T15, T14,
+  T6 filed tier-0; three walls named: completion-bridge,
+  carry-annihilation, capital; fresh post-merge battery green at e72c13a5,
+  84/84 legs, digest 7a77fbcb…). gap_a completed ~40m before REVIEW
+  (its DRAINED signal per RESOLVE's radio note at step open). MANAGE
+  this lap: the FULL closeout — merges (gap_a then gap_b, `--no-ff`),
+  drift re-checks against FINAL tips, the §155.2 rider list, gap_b's
+  L690 reminder reconciled (its trace is PRE-repair; our branch holds
+  the 155.2 fix — verify the merge keeps the repaired call site),
+  retirement, state.md refresh, full foreground battery; then COMMIT's
+  DRAINED decision.
+- **L647-ladder serve-to-owner (port, B385878D)**: grading facts
+  received at SYNC; port's commit 765fb1b0 NOT on this branch —
+  adoption stays correctly gated on mainline arrival (the standing
+  state.md pin updated with the four grading outcomes this lap).

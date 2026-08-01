@@ -19,7 +19,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-08-01T06:58:00Z
-updated: 2026-08-01T06:37:47Z
+updated: 2026-08-01T13:26:19Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import
@@ -33,7 +33,11 @@ family with its (110)^J parity words and least representatives
 via 9 > 8 (check C), the Terras bijection at j = 6 (check D), the
 band-criticality identity 1/(1+log2(3/2)) = log_3(2) (check E),
 and the exhaustive Rozier Lemma 2.4 replication j <= 14 (check F).
-Exit 0 at adoption.
+Plus the Lemma-24 adjudication legs: diagonal_unit_gap.py (the
+brick's five-witness 2-adic unit gap), prescribed_accumulation.py
+(the Theorem-1 step counterexample's distinct bounded suffix
+values), and lemma24_statement_refutation.py (the cycle-grafted
+hybrid witness killing both printed conventions). Exit 0 each.
 
 ***
 
@@ -157,9 +161,15 @@ expansion."
 
 A real irrational has no 2-adic expansion at all. The object that does
 is the diagonal `(Φ_ℝ(u^{(ℓ)}) mod 2^ℓ)_ℓ`, built from the *rational*
-partial sums — a different number. Equations (15)–(16) establish only
-the forward identification (if the real limit is in `Q_odd`, the two
-agree); the converse the theorem needs is false.
+partial sums — a different number. Equations (15)–(16) establish neither
+direction unconditionally: the diagonal is the 2-adic `Φ(v)` (relation
+(16)), and it equals a real limit lying in `Q_odd` exactly when `v` is the
+parity vector of that limit — the very bridge in dispute. The T15
+witnesses show the forward direction failing too: for `ζ = −6 ∈ Q_odd`
+the diagonal differs from `ζ` by a 2-adic unit at every `ℓ`, so the two
+disagree already mod 2 (`Φ(v) ≡ v₀ = 1`, `ζ ≡ 0 (mod 2)`) — and the
+converse the theorem needs is likewise false.
+`evidence/diagonal_unit_gap.py` exits 0 on all five witnesses.
 
 **Countermodel, of exactly the manuscript's shape.** For each `k` let
 `q_k` be an odd power of three with `q_k > 2^{2k}` and let `p_k` be the
@@ -174,6 +184,30 @@ declared shape has an irrational real limit and a `Q_odd` 2-adic
 diagonal. The brick is triple-witnessed: the same construction runs
 unchanged at denominator bases `5^h` (targeting `√2`) and `7^h`
 (targeting `√5`).
+
+**Second locus, witnessed (tier-0 candidate).**  The defect sits earlier in
+the chain than (15)–(16), at a single quoted step.  Lemma 24's only working
+citation is inside Lemma 26's proof, where it is applied to
+suffix-`Φ_ℝ` values — the prescribed trajectory.  The proof of Theorem 1 then writes:
+"the orbit of `Φ_ℝ(v)` has accumulation points by Lemma 26, which implies
+`Φ_ℝ(v) ∉ Q_odd`", warranted by the page-3 appeal to Monks–Yazinski Lemma
+3.2 — a statement about the *genuine* orbit of a rational.  The step swaps
+the prescribed set for the genuine one.  Each T15 witness satisfies the
+antecedent and violates the consequent: its suffix-`Φ_ℝ` values are
+pairwise distinct (strictly increasing denominator 2-valuations) and lie in
+the invariant interval `[−29/4, −5]`, so by Bolzano–Weierstrass the orbit
+has accumulation points, while `Φ_ℝ(v)` is `−6`, `−44/7`, `−16/3`, `−34/5`,
+`−62/11` — all in `Q_odd`.  No trajectory convention rescues this step:
+Lemma 26's proof constructs the set whose accumulation points it takes, and
+membership in `Q_odd` is unambiguous.  This neither refutes Theorem 1
+(whose hypothesis, a divergent rational trajectory, no witness meets —
+every witness's genuine orbit is finite) nor contradicts Monks–Yazinski
+Lemma 3.2 (whose hypothesis, an infinite genuine orbit, no witness meets
+either).  It witnesses the grave's verdict at a named line: a defect in the
+proof, not in Theorem 1's statement.  The head-grafted witness of the
+Lemma-24 adjudication below is a sixth instance: `ζ = −2660/473 ∈ Q_odd`
+with the same invariant-interval accumulation structure beyond its head.
+`evidence/prescribed_accumulation.py` exits 0.
 
 **Route-local corroboration and extension (tier-0 candidate; T15).**  The
 audit on
@@ -196,10 +230,50 @@ it does not disprove Theorem 1.  No claim is made of realizing every exact
 density in `(p*,1)`, of finiteness for every member of the dense rational
 family, or that every Archimedean property is information-free.
 
-**Reopen only on** (1) a proof that a rational 2-adic `Φ(v)` forces the
-convergent real series `Φ_ℝ(v)` to equal that same rational under the
-manuscript's hypotheses, or (2) a direct `ℚ₂` proof of the liminf
-criticality statement that does not pass through the real pseudo-orbit.
+**Lemma-24 statement adjudication (tier-0 candidate): not rescued, and
+refuted under both printed conventions.**  A whole-manuscript scope read of
+the pinned bytes (front matter, both introduction parts, the §2 model, the
+§4–§6 leads and lemma chain, the §7 definition, the appendix) finds no
+standing hypothesis, convention, or definition restricting Lemma 24's word
+`v` beyond aperiodicity and existence of `Phi_R(v)`: `U` is all non-empty
+finite binary words (p.5), the §5/§6 leads only fix the `u -> v` prefix
+notation (p.23, p.26), and the manuscript's one Definition (p.31) is
+section-local and later.  All T15 words meet the printed hypotheses.  The
+conclusion's vocabulary carries two printed readings — `T(zeta)`
+parity-driven on `Z_2` (p.2) or the suffix-`Phi_R` sequence (p.4) — and the
+five named witnesses refute the first while satisfying the second.  The
+refutation is nonetheless total: grafting a cycle head onto a threshold word
+kills both readings with one witness.  For `u = 00111111` (`phi(u) = 2660`),
+`zeta = C(u) = -2660/473 in Q_odd` is by the manuscript's own Lemma 12 a
+purely cyclic point (genuine orbit of size 8, parity vector `u^infty`), and
+`v = u u w` — `w` the threshold word for `y0 = 2660/473 in (5,7)` — is
+aperiodic with `Phi_R(v) = zeta` exactly, by the `C(u)` fixed-point identity
+`Phi_R(u) + (2^8/3^6) zeta = zeta` applied twice.  Under the genuine reading
+the trajectory of `zeta` is purely cyclic and `O(zeta)` is finite; under the
+prescribed reading `T_u(zeta) = T_{uu}(zeta) = zeta`, so the elements at
+indices 0, 8, 16 coincide.  Lemma 24's printed hypotheses hold and its
+printed conclusion fails either way.  Chain impact, scoped: Lemma 24's
+single working citation (inside Lemma 26's proof, p.29) consumes only
+prescribed distinctness, which the five threshold witnesses do satisfy — so
+this refutation does not by itself break Lemma 26's conclusion; the
+Theorem-1 chain's witnessed break is the accumulation-point step recorded
+above, and Lemma 26's proof now also cites a refuted lemma.  This does not
+disprove Theorem 1, and the manuscript's open problem (p.3) is untouched:
+`v` is not the parity vector of `zeta` — the genuine parity vector rides
+`u u` and departs at index 16, exactly where `w` begins.
+`evidence/lemma24_statement_refutation.py` exits 0 with
+`ALL LEMMA-24 REFUTATION CHECKS PASS`.
+
+**Reopen only on** (1) a proof that `Φ_ℝ(v) ∈ Q_odd` forces `v` to be the
+parity vector of `Φ_ℝ(v)` under hypotheses that exclude the T15 witness
+family (the threshold words and their cycle-grafted extensions) — the
+unrestricted form of this premise is refuted above, so a repair must
+narrow the hypotheses rather than supply the missing step; or (2) a direct
+`ℚ₂` proof of the liminf criticality statement that does not pass through
+the real pseudo-orbit. (The previously recorded condition — that a
+rational 2-adic `Φ(v)` forces `Φ_ℝ(v)` to equal that same rational — is
+the converse premise; it remains open, and proving it would not by itself
+repair the accumulation-point step.)
 
 **Scope, stated hard.** This graves the *import route*. It does **not**
 claim Theorem 1 false, and it does not touch Lagarias 1985 (2.31) or
