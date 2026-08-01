@@ -165,3 +165,36 @@ Adjudication note: the filing this verdict authorizes mints tier-0 rows
 only; the independent verification of the four rows is the root's staged
 $250 pooled fresh-context pass, released by this filing's merge-up —
 deliberately not re-purchased on this chain.
+
+### Fingerprint addendum (141.1, computed after all writes)
+
+Audited-state token, computed LAST — after the filing commit `50d7af6c`
+(the graduation: L696-L699 minted, ladder promoted whole, door card
+rewritten, memory terminal, plan + post-mortem): 
+**`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`**.
+
+This is the hash of the EMPTY surface: the plan's REVIEW step 5
+authorizes the mid-iteration commit, so every claim-bearing write is
+already committed and the tracked-diff-plus-untracked surface the
+command hashes is empty. COMMIT's byte-for-byte re-run must reproduce
+exactly this value; any other value means a claim-bearing edit landed
+after this review and blocks the finish.
+
+Exact command run, from the worktree root (`NODE_DIR` as exported by the
+loop, `${NODE_DIR%/*}` =
+`/Users/aturner/plasma/collatz/.worktrees/main.collatz.door_digit_forcing/.fractal`):
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.door_digit_forcing/.fractal/main.collatz.door_digit_forcing/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.door_digit_forcing/.fractal/main.collatz.door_digit_forcing/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+FINISH-GATE NOTE FOR COMMIT: the node battery (`scripts/test.sh`) runs
+detached since this REVIEW (launched after the filing, before the
+commit); the authoritative log is `tmp/review_141_1/battery_141_1.log`,
+ending with the appended `test.sh exit:` line. COMMIT waits for that
+line and gates on `test.sh exit: 0` before `fractal node finish` —
+requirement #2. A red leg outside this node's pen is a finish-blocker
+to radio, not to repair.
