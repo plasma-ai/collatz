@@ -343,3 +343,33 @@ Previous picture (through iteration 2's REVIEW):
   the package contract (exact substitutions pre-ruled by RESOLVE)
   is the cleanest handoff shape yet — keep commissioning RESOLVE to
   write the executable ruling sheet.
+
+## 135.1
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) ≈ $33 by budget
+  delta vs the priced ≤$150 + ≤$200 + ≤$100 ceilings — UNDER by an
+  order of magnitude, with no depth sacrificed**: ATTACK $9.65
+  (activity row) delivered nine graded claims + the crossing chart +
+  the supersession clause table; CONVERGE+RESOLVE ≈ $24 delivered
+  NW-1..NW-6 including the record's lead finding (KS-LEDGER) and a
+  full RULINGS sheet. LESSON: grading/adoption chains — even ones
+  that find new mathematics — run FAR under the claim-repair band;
+  the 4.16 heavy band is a ceiling for that shape, not a target, and
+  pricing should quote both bands (ceiling for safety, expected
+  actual ~$10–15/detached seat) so the divergence row stops looking
+  like systematic overpricing.
+- **REVIEW ≈ $30 at heavy filing width, single-pen** (no subagent
+  packages this time: one new lead page + evidence re-runs, one
+  route-page rewrite, board seam, routes index, yah three-lot
+  execution with three artifact repairs + keeper-harness adoption +
+  fresh re-runs, port wave fold-in, door edits, fold): the
+  RULINGS.md contract again did the heavy lifting — every
+  substitution pre-ruled, zero adjudication re-litigated at this
+  pen. Confirmed: S1–S4-style exact substitutions are what make
+  single-pen filing at this width safe.
+- **Stamp discipline note**: CONVERGE's incremental record carried a
+  mid-file "End of record" superseded 246 lines later by a corrected
+  close (NW-5/NW-6 landed post-close). RESOLVE caught it and ruled
+  the corrected close governs. Booked as a standing rule (read
+  records whole); no process change needed — incremental writing is
+  correct behavior, the mid-file close is the artifact to expect.

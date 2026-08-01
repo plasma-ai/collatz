@@ -137,6 +137,15 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    to the level-resolved KS ledger (the clause-(iii) count itself), never
    the floor; entries 4–6 are consumed at that re-priced target, and any
    reading of the L565 financing as "buying FLOOR" is superseded.
+   KS-LEDGER DISCHARGE (135.1, re-reconciled): the re-priced payoff is now
+   PAID — the per-window census discharges L565's conclusion
+   `Σ_j j·R_j·2^{-j} < ∞` unconditionally and orbit-uniformly (runs inject
+   into block values by maximality; tier 0, candidate proof:
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]),
+   retiring the five-clause financing schema as a route to its own target.
+   The seam's surviving open content is the clause apparatus's non-ledger
+   uses (the weighted HIGH/DECAY interface with a payoff still to name),
+   the CARRY face, and the H2 channel.
 6. **HELD — L536/L537/L538/L539 (each tier 0), the KS financing legs.**
    Entrance-band package with Lemma ST; the wedge kill (≤ 2^j/j^4, j ≥ 2311,
    exact-integer closure); the far-band cap (≤ 2^j/j^3 exact on

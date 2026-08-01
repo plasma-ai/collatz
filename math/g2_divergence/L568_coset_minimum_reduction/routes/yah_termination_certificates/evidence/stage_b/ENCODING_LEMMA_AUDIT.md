@@ -17,7 +17,9 @@ updated: 2026-07-31T11:31:03Z
 
 Fix a well-formed round state `(D,b,d,c)` with `D>=1`, `d in {1,2}`, `0<b<3^D`, and unary capital `c>=0`. Fix a chosen next depth `delta in {1,2}`, set `D'=D+d`, `q=2^(1+delta)`, and `A=3^d b+1`.
 
-For the literal arithmetic rules in `generated_rules.json`:
+For the literal arithmetic rules (the 2,113-rule family
+`literal_srs_smoke.py` generates at run time; regenerable, never committed —
+the committed artifact is the compact family `compact_typed_rules.json`):
 
 1. every initial-carry branch terminates in at most `3D'+O(1)` rewrites;
 2. exactly one branch reaches `ACCEPT_p`;
@@ -65,8 +67,9 @@ generated all handoffs from one round boundary to the next.  Its 2,133-rule
 unary version recreated the exact next well-formed boundary on all 1,187 odd
 registered rows, stopped at the parity-fire state on all 1,173 even rows, and
 blocked all 608 registered insufficient-capital depth-1 branches.  The
-complete rule family and verdict are `typed_rules.json` and
-`typed_verdict.json`.
+verdict is `typed_verdict.json`; the complete 2,133-rule family regenerates
+from `full_typed_srs_smoke.py` at run time (regenerable, never committed —
+the committed compact family is `compact_typed_rules.json`).
 
 **The SAT-hostile unary interface is not intrinsic.**  A little-endian binary
 capital tape with at least eleven digits implements `+581` and conditional
