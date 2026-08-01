@@ -2142,3 +2142,73 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 154.1 — the fifth-map negative adjudication (displacement-coordinate collapse + the (TC) seam)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Aug 1 08:48:55 UTC 2026. **Iteration:** 154.1.
+
+**Central claim audited:** ATTACK's branch-(b) adjudication that the
+displacement layer against the tier-1 universal ladder does NOT compose
+into a genuinely distinct fifth end-to-end map — keystone Claim 1 (the
+displacement-coordinate collapse, adjudication.md eqs (1)–(3)): below
+the held cap, a one-sided displacement lower bound at the full corner
+target is exactly equivalent to carry non-membership, i.e. gap g1 in
+ordered coordinates, no new transfer link; blocker (2) the unproved
+tail-cap bridge (TC) with exact finite countermodels to the
+unconditional and covariant forms.
+
+**Verdict: SURVIVED** — not refuted by this pass. Reasons, all at this
+seat's own hands: (1) the keystone equivalence RE-DERIVED from the live
+lemma bytes — `universal_ladder_lemma.md`'s statement is full
+ordered-set EQUALITY {(S−m_K)/2^{K−3} : S ∈ C(A,K), < B} = U ∩ [0,B)
+(both inclusions in its proof: the e-sequence bijection + the B_H/B_L
+obstructions), and the corner corollary places every live target plus
+its eight nearest successors strictly below the cap, so g_C^+ is
+computed wholly inside the equality's scope; with integer carries the
+dichotomy g_C^+ > 0 ⟺ g_C^+ ≥ 1 ⟺ y_x ∉ C(A,K) follows — the
+adjudication quotes the lemma's scope faithfully and the tautology
+verdict holds. Had the lemma held only one inclusion (universality
+without co-universality) the equivalence would fail and blocker (1)
+would weaken — checked, it does not. (2) Fresh re-run at this seat:
+`kill_tests.py` → `KILL_TESTS_PASS`, exit 0, output JSON
+byte-identical to the preserved artifact (twin block: the eleven
+positive twin closures 17…136 at (K,A)=(7,11), c=−1, all verified as
+actual twin cycles); mutation control `--control twin` → printed
+`KILL_TESTS_FAIL` naming the truncated hit list, exit 1 — the harness
+is live in my hands. (3) The three kill-test verdicts (sign-blind
+shape, twin zero-gap, affine covariance incl. conductor scaling
+L' 1421→7105, t 98→490 at q=5) are what the artifacts print, and the
+adjudication's honesty qualifiers are present (verdict on map status
+NOW; exact two-part reopen condition in §5; no claim about L526).
+Chain state consumed: CONVERGE HELD all five ATTACK claims and added
+R1/R2/R3 (tier 0); RESOLVE re-ran all seven CONVERGE drivers
+byte-identical (R1 census regenerated from scratch), walked R3's
+algebra, closed the R3 driver's evidence-contract gap with a live
+`--control band` (exit 1, 4,148 violations; 67 (TC)-false rows exposed
+in-band), and recorded ZERO disagreements. The map shelf stays at
+four; `carry_spectrum_order_gaps` remains a route study under g1.
+
+**Fingerprint addendum (computed after all writes):**
+`86506ab09482ba2baf1ab1ed45c31b4e303f2ea1` — the claim-bearing surface
+is the full 154.1 filing wave: the tracked edits (routes coda +
+carry_spectrum tier-language/A1/A2/three-gap-cross-ref + mcld_program
+Frontier dispositions ×3 + relative_phase_wall D1/D2/D3 + the two
+touched evidence indexes + leads/_index + corner_window door index) and
+the untracked new files (the tail_cap_discrepancy_reduction lead page +
+its 5-leg evidence home, the evidence/verify/ keeper home, the three
+R1/R2 drivers with logs/JSONs in the route's evidence/). Battery note:
+full test.sh running session-isolated at token time (writes only to
+node tmp, excluded from the surface — its completion cannot move this
+token); COMMIT reads TEST_EXIT from tmp/battery_1541/test_sh.log.
+From the worktree root via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

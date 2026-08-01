@@ -563,3 +563,17 @@ updated: 2026-07-29T13:41:03Z
   claim-statement repair wave prices at $30–50 when RESOLVE stages
   exact hunks; the double-landing band $45–70 was over-provisioned
   this time because the manifests were execution-ready.
+
+## Iteration 154.1 observed (recorded rows)
+
+- PREPARE $2.5 · SYNC ~$1.6 · PLAN ~$4.9 · ATTACK (codex, design-shaped
+  adjudication pose) in the $15–30 band · CONVERGE (opus) chain-walk +
+  three new results, in band · RESOLVE (fable-5, detached) ≈ $16 /
+  ~75 min (plan window $15–30 ✓; staging-heavy as planned — full-chain
+  verification + control-gap closure + filing package fit one seat; no
+  compute beyond seconds-scale exact toys) · REVIEW heavy filing
+  (manifest execution + relative_phase_wall docket + keeper leg +
+  memory) — read actuals from the meter at COMMIT.
+- Pattern held a third time: the detached chain overdelivers new
+  mathematics on top of verifying (CONVERGE's R1/R2/R3); price CONVERGE
+  with new-work headroom on design-shaped poses.

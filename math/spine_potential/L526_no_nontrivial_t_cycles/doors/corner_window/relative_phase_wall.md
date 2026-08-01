@@ -17,7 +17,8 @@ desc: |
   canonical 92-block partition does not). Carries a one-sided
   translation-invariance pre-filter. Tier 1: survived independent
   fresh-context adversarial verification whole (isolated verify
-  steward, refutation-failed), rungs per result.
+  steward, refutation-failed); the tier-1 standing rests on the
+  parent countersign; rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T10:40:54Z
@@ -31,8 +32,9 @@ updated: 2026-07-31T10:40:54Z
 ***
 
 **Tier: 1 (survived independent fresh-context adversarial
-verification).** The whole page — the determinant/containment argument,
-the strengthened epsilon certificate Delta > 2^(A-74) + 2^(A-100) with
+verification; the standing rests on the parent countersign).** The
+whole page — the determinant/containment argument, the strengthened
+epsilon certificate Delta > 2^(A-74) + 2^(A-100) with
 w < A - 100 closing the W6 non-wrapping crack, the Fourier
 normalization, and the (7,5) exemplar figures — survived an isolated
 verify steward's refutation attempt whole (refutation-failed; the
@@ -43,6 +45,25 @@ directly modulo the quoted prime by a different algorithm, and
 confirmed the modulus-fidelity sensitivity leg). The steward noted the
 older W6f evidence leg is insufficient IN ISOLATION — the strengthened
 certificate, separately stated on this page, is the load-bearing leg.
+The two graders, named: (1) the isolated verify steward
+`main.collatz.g0.verify_pool9` (Lot 2 of its pooled docket — the
+refutation-failed-whole verdict above); (2) the countersigning parent
+`main.collatz`, whose non-author countersign (its audits ledger,
+"Countersign — g0's relative_phase_wall tier-1 booking (pool9 Lot 2)")
+is the act the tier-1 assertion rests on — the assertion is never the
+author's. Durable attribution: the verified page state is frozen pin
+`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the verification vehicle is
+`main.collatz.g0.verify_pool9` (report
+`.fractal/main.collatz.g0.verify_pool9/report/report.md`, Lot 2;
+decisive harness
+`.fractal/main.collatz.g0.verify_pool9/harness/lot2_relative_phase_wall/audit.py`).
+Evidence-coverage note, per the countersign: the steward harness's only
+negative control acts on the hit side and never exercises the
+avoid-side epsilon leg the booking leans on; the countersign's disjoint
+epsilon re-derivation is adopted as the keeper leg
+`evidence/verify/relative_phase_wall_epsilon_keeper.py` (terminal
+`RPW_EPSILON_KEEPER_OK`, exit 0; discriminating control
+`--control eps73` exits 1).
 Rungs are stated per result below. Results 1–3 are the 2.15 ATTACK's,
 re-derived independently at CONVERGE; results 4–7 are CONVERGE's own
 extensions. Every result on this page is *elementary* — the value is

@@ -7,12 +7,16 @@ desc: |
   falsifier_probe.py: the kill-condition battery — 78 cells with
   3 <= K < A <= 15, A-independence / phase-blindness / rank-locality
   tests, (7,11) twin control. falsifier_audit.py: the anchor
-  decomposition (run falsifier_probe.py first). All exit 0 from this
-  location; logs end PROBE_OK / AUDIT_OK.
+  decomposition (run falsifier_probe.py first). primitive_probe.py +
+  window_and_rigidity.py: the affine family's separating data (R1
+  rigidity, R2 window-admissible controls; run the probe first).
+  rederive_154_1_witnesses.py: dynamics-first re-derivation of every
+  154.1 witness. All exit 0 from this location; logs end PROBE_OK /
+  AUDIT_OK / CONVERGE_*_OK.
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-08-01T05:59:05Z
+updated: 2026-08-01T08:59:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence
@@ -44,7 +48,17 @@ L371(ii) controls, 24-rung ladder prefixes, one-sided gaps at literal
 targets, K <= 20 rigidity deepening, and the bounded valuation-decoder
 target scans at upper-convergent cells.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/primitive_probe.json|primitive_probe.json]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/primitive_probe.py|primitive_probe.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/primitive_probe_run.log|primitive_probe_run.log]]: ...
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/probe.py|probe.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/rederive_154_1_witnesses.py|rederive_154_1_witnesses.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/rederive_154_1_witnesses_run.log|rederive_154_1_witnesses_run.log]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/run.log|run.log]]: ...
 
@@ -68,6 +82,12 @@ corollary: eight explicit universal rungs sit between every live
 corner target and the cap, so the one-sided window shape at every
 live target is completion-blind.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/window_and_rigidity.py|window_and_rigidity.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/window_and_rigidity_run.log|window_and_rigidity_run.log]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/window_rigidity.json|window_rigidity.json]]: ...
+
 ***
 
 Run from this directory:
@@ -79,6 +99,10 @@ python3 falsifier_probe.py --min-K 3 --max-A 15 --window 8 \
   --max-targets-per-cell 1000000 --output-dir falsifier_output
 python3 falsifier_audit.py --tables falsifier_output/target_tables.jsonl \
   --output falsifier_output/audit_results.json
+python3 primitive_probe.py --max-c 199 --bound 30000 \
+  --output primitive_probe.json
+python3 window_and_rigidity.py --output window_rigidity.json
+python3 rederive_154_1_witnesses.py
 ```
 
 All are exact integer computations (standard library only) with
@@ -92,4 +116,14 @@ place as its base harness and regenerates `falsifier_output/`
 directory is not committed; the durable copies are
 `falsifier_report.md` (the decision summary) and
 `falsifier_audit_results.json` (the anchor-decomposition aggregates
-and exact first witnesses).
+and exact first witnesses). The last three invocations are the 154.1
+battery legs: `primitive_probe.py` regenerates the affine cycle
+census (`primitive_probe.json`, 341 cycles, zero primitive with
+`Δ > 1`), `window_and_rigidity.py` consumes it (run the probe first —
+the same two-step shape as the falsifier pair) and certifies R1
+(primitivity rigidity) plus R2 (the window-admissible controls: the
+unique in-band twin closure x = 17, the ten in-band saturation
+sums), and `rederive_154_1_witnesses.py` re-derives every 154.1
+witness dynamics-first; their captured outputs are
+`primitive_probe_run.log`, `window_and_rigidity_run.log`,
+`rederive_154_1_witnesses_run.log`.

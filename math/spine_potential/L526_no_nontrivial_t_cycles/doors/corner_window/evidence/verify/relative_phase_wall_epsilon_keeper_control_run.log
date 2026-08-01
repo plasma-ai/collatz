@@ -1,0 +1,4 @@
+g = A*ln2 - K*ln3 = 8.9007552245656391470919719802388019237405e-23
+threshold eps/(1-eps) = 1.0587911840678754238355152297266984379299e-22  (eps exponents [73])
+ratio g/threshold = 0.840653
+RPW_EPSILON_KEEPER_CONTROL_DETECTED: eps=2^-73 certificate correctly fails

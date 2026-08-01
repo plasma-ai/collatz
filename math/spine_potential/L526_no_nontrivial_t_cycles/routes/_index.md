@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-31T19:46:03Z
+updated: 2026-08-01T08:59:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -41,8 +41,9 @@ the p-adic depth wall leaves as sole survivor. Kill condition
 answered negatively at toys: near-target windows are nowhere
 A-independent, x-blind, or rank-determined — an (A, |Delta|)-
 addressed anchor-free shape plus the target's displacement in its
-rank gap. A candidate universal-prefix lemma (author-recorded,
-audit pending) resolves the shape layer at the demand: below cap
+rank gap. The universal-prefix lemma (tier 1 -- survived
+independent fresh-context verification whole; lead evidence, no
+ledger row) resolves the shape layer at the demand: below cap
 pressure the normalized ladder is universal, so the route's live
 content is the displacement layer against a universal ruler.
 Posed: a one-sided near-target gap bound that never evaluates
@@ -218,7 +219,29 @@ map of record is the front's posed sub-problem set until a rival
 shortens the path. Beside the four, the conductor-discrepancy orbit
 reformulation stands as the strongest un-mapped route study on the
 shelf: the moving-modulus congruence form whose posed bridge (the
-geometric-sumset avoidance) would seed a fifth map if it lands. The
+geometric-sumset avoidance) would seed a fifth map if it lands.
+
+The universal-ladder displacement route does **not yet seed a fifth
+end-to-end map**. Its tier-1 universal-prefix lemma removes the anchor-free
+shape at every live full corner target, but the remaining one-sided gap is
+positive exactly when \(x\Delta\notin C(A,K)\): without a new transfer it is
+g1's membership demand in ordered coordinates. Nor does the lemma presently
+compose with the moving-conductor tail: collapse gives a tail carry at
+\(t_x(r)\), while a separate, unproved tail-cap localization is required
+before the universal prefix applies. The sign, twin, and affine-covariance
+tests show that the raw \(x+1\) conductor and signed tail phase scale too;
+any repair must combine primitive \(c=1\) arithmetic with \(\Delta>0\). The
+natural home for that repair is the existing `mcld_program`
+interval-avoidance lane. Accordingly `carry_spectrum_order_gaps` remains an actionable route
+study under the corner map's g1, not a rival map. Reconsider map status only
+after a proved \(c=1\)-specific tail-localization-and-avoidance transfer that
+fails on both the \(c=\Delta\) saturation mutation and the inhabited
+\((7,11)\) twin, thereby closing or strictly reducing g1 rather than merely
+renaming it. The four open maps therefore remain the
+corner-window path, S-unit ascent, return-time census, and order-carrier
+omission.
+
+The
 shelf grows by authored rivals, never by
 imitation of the incumbent's shape. The tape-form reformulation
 ([[spine_potential/L684_tape_form_cycle_shell/_index|L684]]) was

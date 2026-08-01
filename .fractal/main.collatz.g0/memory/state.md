@@ -12,7 +12,35 @@ updated: 2026-08-01T07:05:00Z
 
 # state
 
-## THE RELAUNCH (154.1 PREPARE) — wind-down LIFTED; 133.4 closeout VOID, its debts convert to standing work
+## FRAME CORRECTION (154.1 MANAGE — supersedes the PREPARE relaunch read below): wind-down term (1) NO-NEW-SPAWNS is STILL IN FORCE
+
+- **The operator killed ALL THREE 154.1 spawns at first PREPARE**
+  (mcld_crew + verify_pool11 relaunches, scout5 fresh spawn; ~$2.50
+  total burn), reason verbatim on every kill row: "wind-down term (1):
+  second kill — restarted by g0 MANAGE executing pre-order plan
+  without inbox context." COMPLIED: nothing respawned. **What the
+  continue + fresh $9,200 tranche licenses, on the evidence: own-thread
+  attack work YES; r3's existing lane YES (operator re-activated it and
+  left it alive through this kill wave); NEW SPAWNS NO; re-arms of
+  existing children UNKNOWN — terms-of-record ask at the root
+  (97845099 p8, with the RECURRING receipt-gap flag: as at 133.3, no
+  wind-down term has ever appeared in this inbox; first sight both
+  times was the operator's kill note after spend).** NO SPAWN of any
+  kind until the root or an inbox-visible order says otherwise —
+  MANAGE/PLAN read this bullet FIRST; the standing spawn charges (door
+  program, verify wake, persistent scout) are SUSPENDED by term (1),
+  their estates durable: mcld_crew + verify_pool11 (branches + mainline
+  cf0ceafb/808f36fb, seeds re-verified byte-good at this MANAGE) and
+  scout5 NEW (branch main.collatz.g0.scout5, config commit: seven
+  canon-verified steps, workflow skill, fresh fifth-commission NODE.md
+  — S-adic three-gap frontier, discrepancy strip, large-modulus
+  regime, novelty watch; $300/$150/90m/0-0-0 armed). Radios: r3 steer
+  EEA352DF then CORRECTION 3D732203 (land the chain whole, HOLD, no
+  re-arm promise); the false "wind-down lifted" note to mcld_crew
+  unsent (AE8FEDAE); the pool11 note unsent to preserve the isolation
+  seal (inbox restored to 0 total).
+
+## The 154.1 PREPARE relaunch read (WRONG on the spawn term — kept for the record; the correction above wins)
 
 - **Frame of record:** the fleet is RELAUNCHED. Evidence on disk: this
   node continued with a FRESH $9,200 tranche (iteration renumber
@@ -50,11 +78,17 @@ updated: 2026-08-01T07:05:00Z
 - **ACC35F64 (pool10 lot-4/L620 countersign) still OUTSTANDING** — the
   root closeout booked only relative_phase_wall + research
   verify_cycle2. SYNC tracks; re-ask under relaunch reasonable.
-- **Chart reconciliation flag for PLAN:** the estate map credits G0
-  with FOUR open maps (corner_integrality_path, s_unit_ascent_path,
-  return_time_census_path, order_carrier_omission_path); my 133.x
-  record says ONE map row + second-map debt — read routes/_index.md
-  live and reconcile before the map charge fires.
+- **Map shelf (settled 154.1):** FOUR open end-to-end maps on L526's
+  ladder — corner_integrality_path (map of record), s_unit_ascent_path,
+  return_time_census_path, order_carrier_omission_path — per
+  `routes/_index.md` coda (scout3, d4d1e6f5). The displacement layer's
+  fifth-map candidacy was adjudicated NEGATIVE at 154.1 (branch (b)):
+  coordinate-collapse tautology at the full target + unproved tail-cap
+  bridge (TC); `carry_spectrum_order_gaps` stays a route study under
+  g1. Reopen condition on the coda; battery amendments A1/A2 on the
+  route page; (TC) reduced to a prefix-discrepancy bound — new lead
+  `tail_cap_discrepancy_reduction` (strip −2.2270 < δ_r ≤ 0.6173,
+  automatic for f_r < 1.7095·r + 3.8071, L367-family placement).
 - **r3_pushforward (sole active):** 13 unmerged commits ≈ 68 files /
   15,904 ins — the 121.x chain whole (121.2/121.3 real work under bare
   "(auto)" messages, defect class recorded; 121.4 failed on CONVERGE
@@ -67,6 +101,72 @@ updated: 2026-08-01T07:05:00Z
   NODE.md's "$5,000" Budget line is pre-blanket text — the ledger's
   armed row (9,200) wins. Old-world cumulative ≈ $7,090 is history.
   Deltas brief stamped 154.1 at tmp/prepare_deltas.md.
+
+## Iteration 154.1 — filed this REVIEW (audit SURVIVED §154.1; the fifth-map negative adjudication landed whole)
+
+- **154.1 (displacement-map authorship): branch (b) — negative
+  adjudication, full value per the pre-registered plan.** All three
+  mandatory kill tests fail the standalone displacement map (sign-site:
+  completion-blind ruler + the c=Δ=13 saturation cell, 56/56 words are
+  actual positive affine cycles; twin (7,11) c=−1: eleven closures =
+  the eleven rotations of the classical 3n−1 cycle on 17, zero upper
+  gaps; covariance: 452→1113 exact comparisons, gaps/windows/conductor
+  all scale). Blockers: (1) at the full corner target the upper-gap
+  demand ≥ 1 is EXACTLY non-membership (coordinate collapse under the
+  tier-1 universal-prefix lemma) — no new transfer link; (2) the
+  moving-tail cap bridge (TC) unproved. CONVERGE (all 5 attack claims
+  HELD at rung) added: R1 — affine primitivity rigidity (gcd(c,Δ)=1 ⇒
+  the c-cycle is c × a 3n+1 cycle; primitive planted controls are
+  vacuous; the battery's separating data are exactly sign(Δ) and
+  gcd(c,Δ)>1); R2 — both countermodels survive window restriction, twin
+  control sharpened to x=17 alone; R3 (lead finding) — (TC) reduced to
+  a one-sided prefix-discrepancy bound (details on the lead page).
+  RESOLVE verified the full chain (byte-identical reproductions incl.
+  regenerated R1 census; zero disagreements), closed the
+  tc_reduction control gap (planted band mutation: 4,148 violations,
+  exit 1), and measured
+  the sweep's decisiveness (67 (TC)-false rows exposed, 0 fired).
+  FILED this REVIEW: coda paragraph (shelf stays at FOUR), A1/A2 on the
+  route page, four lead dispositions (three onto mcld_program's
+  Frontier, three-gap cross-ref onto the route page), tier-language
+  repairs (D-B: the route page's three stale tier-0 strings for the
+  universal-prefix lemma), new lead tail_cap_discrepancy_reduction
+  (5 evidence legs green from filed home, control exits 1), R1/R2
+  evidence into the route's evidence/ (3 drivers green from filed
+  home). Map shorten-question: NOT shortened — the adjudication removes
+  a rival candidate and re-prices nothing on the incumbent chain; g3
+  unchanged. No mint; L621 unspent.
+- **relative_phase_wall D1/D2/D3 repairs EXECUTED this REVIEW** (the
+  root countersign's owed filing repairs): card states the tier-1
+  standing rests on the parent countersign (D1), both graders named —
+  verify_pool9 steward + the countersigning root (D2), durable
+  attribution filed — frozen pin fcd08fb…f5dc + vehicle + report +
+  harness paths (D3) — and the keeper leg ADOPTED: the driver
+  `doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper.py`,
+  a disjoint ε re-derivation whose ratio 1.681305 reproduces the
+  countersign's ~1.681, with control eps73 exiting 1. The avoid-side
+  coverage note is on the card.
+- **r3_pushforward constant-defect flag** (inbox 07E7CD35, p7, its
+  160.1): rung 8's pinned 2^A/Δ on r3's own chain is too large by
+  233,898 (relative 2.08e-17); corpus L619 t₀ is CORRECT and agrees
+  with r3's floor(T); defect hard-coded in that chain's
+  evidence/arc_ladder.py:316 and sliver_collapse.py:39 (rung 13(e)'s
+  Tlow — the "233,899-integer sub-T sliver" is exactly the defect; the
+  interval (t₀, T] contains NO integers); r3 verified its own 160.1
+  conclusions unaffected; correction draft staged on r3 for its
+  REVIEW. RESOLVE swept the whole 154.1 chain for both defective
+  constants: ZERO hits. Standing watch: any front consuming rung 8's Q
+  or rung 13(e)'s Tlow inherits the error.
+- **Verify pool state:** the pool11 relaunch was EXECUTED at MANAGE
+  and operator-killed at first PREPARE (term (1) — see the frame
+  correction at top; estate + freeze fd06746d remain verified and
+  durable, docket staged, isolation seal restored to inbox 0). The
+  staged docket is NOT dropped: it rides as the standing verify debt
+  on its four surfaces until spawns are re-licensed. New tier-0
+  survivors accumulating for a future pool: the 154.1 adjudication
+  cluster (coordinate collapse, R1 primitivity rigidity, R3
+  (TC)-reduction) + the keeper-leg adoption — pool12 candidates when
+  the wake trigger fires AND term (1) lifts.
 
 ## MANAGE record (133.3) — SPONSOR WIND-DOWN ORDER in force; spawns killed by operator, compliance executed; 133.4 = CLOSEOUT
 
@@ -739,8 +839,10 @@ updated: 2026-08-01T07:05:00Z
   g1's from-below branch narrowed by theorem a THIRD consecutive
   iteration. **Shorten answer for COMMIT: NOT shortened — g1's
   crossing-language sector is now exactly ONE named open lemma
-  (MCLD).** Ladder still one map row; a genuinely distinct second map
-  is scout4-survey material (displacement layer).
+  (MCLD).** Shelf at FOUR maps (see the settled 154.1 entry); the displacement
+  layer's map candidacy was adjudicated non-rival at 154.1 — its
+  residue is the tail_cap_discrepancy_reduction lead and the A1/A2
+  battery law.
 - **Pool10 staging: docket 4 lots** (universal_ladder ANCHOR;
   padic_depth_wall Th 1–7; theta_phase_certificate; **L620** — now
   filed); freeze = the 133.1 REVIEW filing commit (hash in the

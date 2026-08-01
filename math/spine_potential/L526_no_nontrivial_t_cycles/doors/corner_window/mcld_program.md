@@ -474,6 +474,15 @@ grade correction preserving W, D, X and I verbatim.
   no longer a bar clause: on the toys it overprices the criterion
   population by up to `3.89·10^{11}×` and carries no information
   (`> 1`) from `r = 3`.
+- **Instrument offer for collapse universality.** The unconditioned
+  annealed moment is floor-dominated and already exceeds `46^{-r}` on
+  the filed toy range
+  ([[spine_potential/L526_no_nontrivial_t_cycles/leads/mcld_start_moment_stratification/_index|mcld_start_moment_stratification]]),
+  so it cannot be clause 2. A lawful route to `E_r = ∅` must instead
+  prove a survivor-conditioned, uniform stratified tail
+  `Pr(log₂L'_r ≤ yr) ≤ 2^{-g(y)r}`, composed with the exact
+  `Σd_ν + log₂(3)·Σs_ν` criterion. The quenched toy separation
+  motivates that theorem but proves no corner asymptotic.
 - **Clause 2's original moment form: under-quantified, not
   unsatisfiable.** At a fixed cell the admissible depth set is finite
   (`r ≤ min(K−1, A−K)`), so a finite-window measurement cannot refute
@@ -489,6 +498,26 @@ grade correction preserving W, D, X and I verbatim.
 - **Closed by C for `r ≥ r_2`:** any multiplicity estimate at all — the
   quantity is a 0/1 indicator there. N5's periodicity floor is vacuous in the
   same range.
+- **Closed above `r_2` — completion-fiber magnitude bounds.** The corrected
+  `(4/3)`-escape block estimate
+  ([[spine_potential/L526_no_nontrivial_t_cycles/leads/completion_fiber_escape_bound/_index|completion_fiber_escape_bound]])
+  is a valid magnitude bound, but C makes `N_{L'_r}(t_x(r)) ∈ {0,1}` on the
+  active band. Neither a max/mean bound nor the lead's fixed-weight and
+  large-modulus repairs can distinguish zero from one there. Reopen on this
+  band only as a signed theorem at the actual target forcing the value
+  zero; ordinary multiplicity improvements remain relevant solely below
+  `r_2`.
+- **Closed as a deciding input — alpha-only crossing decay.** The periodic
+  survivor cylinder `g = 5, δ_i = 1, h_i = 2` gives `σ_n ≥ 2^{-3n-4}` for
+  every `n`
+  ([[spine_potential/L526_no_nontrivial_t_cycles/leads/alpha_survivor_cylinder_floor/_index|alpha_survivor_cylinder_floor]]).
+  Hence no alpha-only survival estimate reaches the bar's `Θ < 1/46`, and
+  conditioning cannot lawfully be replaced by the unconditional run law.
+  This closes crossing-filter-only implementations, not the
+  moving-conductor lane. Reopen as a deciding input only with an
+  actual-phase conductor statement that nonhomogeneously exploits primitive
+  `c = 1` arithmetic; that statement belongs to the interval-avoidance
+  count above.
 - **Checked and does not transfer:** the saturation results of
   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]
   cannot supply non-emptiness at the actual moduli. Result 2's bar is

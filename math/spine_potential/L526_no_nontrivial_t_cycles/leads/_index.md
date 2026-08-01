@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-08-01T01:48:05Z
+updated: 2026-08-01T08:59:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -389,6 +389,25 @@ the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
 is closed per-configuration by the repaired L576 bridge's mixed
 X2 shift, audit pending. The shell's difficulty index is the seam
 count r (r + 1 collapse monomials), not the metric area.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) -- the localization the tier-1
+universal-prefix lemma needs before it can be invoked on an MCLD
+residual cell -- is not a missing localization theorem. Given the
+live-target band S(w) <= (767/500) 3^K and the cell-spectrum floor
+S(P) >= 3^f - 2^f, the exact split identity
+S(w) = 3^k S(P) + 2^n S(V) caps the tail carry and reduces (TC) to a
+ONE-SIDED DISCREPANCY BOUND on the crossing prefix:
+with delta_r = n_r - f_r log2 3, (TC) holds whenever f_r >= 2,
+k_r >= 3 and delta_r > -log2(1250/267) = -2.2270, while the companion
+delta_r <= log2(767/500) = 0.6173 is already forced by the band. The
+height branch is unconditional for f_r >= 2 (exact rational sign
+computation); only the support branch carries the threshold. (TC) is
+therefore automatic whenever f_r < 1.7095 r + 3.8071, and requiring
+the strip at every crossing of the collapse band is a
+bounded-remainder condition on the halving necklace -- the family of
+L367's Christoffel clause, weaker than 1-balance so no kill follows.
+Both filed (TC) countermodels are band-inadmissible, and for the
+affine one the band is exactly the repair. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/three_gap_rotation_port/_index|three_gap_rotation_port/]]: Dead: the naive three-distance port of the displacement demand --
 "the universal ladder near the window is locally an {n alpha}
