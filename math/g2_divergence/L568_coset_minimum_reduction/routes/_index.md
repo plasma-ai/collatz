@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T22:32:12Z
+updated: 2026-08-01T09:37:19Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -134,10 +134,11 @@ unbounded binary quota tape plus a conditional one-way bridge
 lot grain by a blind steward (three lots): the quota-gap
 certificate and the door bridge refutation-failed (bridge
 one-way, conditional); the encoding-lemma lot refuted-as-stated
-on ARTIFACT FIDELITY only (math core survived; the three
-artifact defects repaired in place). The stage-(c) SAT gate
-stands pending the quantified macro-step encoding lemma at
-candidate-proof rung.
+on ARTIFACT FIDELITY only (math core survived; wrapper and
+rule-citation repairs stand, provenance and regeneration
+commands remain an open provenance-debt item). The stage-(c)
+SAT gate stands pending the quantified macro-step encoding
+lemma at candidate-proof rung.
 
 ***
 

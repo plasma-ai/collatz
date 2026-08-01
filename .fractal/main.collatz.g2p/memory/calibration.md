@@ -7,10 +7,38 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:57:35Z
-updated: 2026-07-29T17:35:00Z
+updated: 2026-08-01T09:25:00Z
 ---
 
 # calibration
+
+## 155.1
+
+- **Detached window (ATTACK + CONVERGE + RESOLVE) = $44.77 recorded
+  ($12.57 + $11.43 + $20.77) vs the $45 + $28 + $22 = $95 of lines —
+  ~2x under, at full yield**: nine attack claims (Q1/Q2 placement +
+  six-route Q-G grading + the López–Stoll source audit), ALL nine held
+  through both verification seats; CONVERGE overdelivered the
+  iteration's lead findings as own work (the V/CF weld consequences
+  RC1–RC4 + the pair-balanced threshold PB1–PB4 with the explicit
+  germ d*) and RESOLVE caught three constant defects (R1–R3) in that
+  new work plus closed the one reproduction gap. The 135.1/135.2
+  band confirmed again: grading/placement dockets fit one codex
+  window (~$13); composition-shaped verification runs $10–20/seat.
+  Keep quoting ceiling + expected-actual both.
+- **Attached spine (PREPARE $6.63 + SYNC $0.68 + PLAN $5.79 = $13.1)**
+  — the brief-quality dividend held (plan written in ~8 min of agent
+  time from a fully-oriented brief).
+- **Plan-authoring lesson**: the plan named `tmp/attack_155_1/` as
+  ATTACK scratch; the seat wrote the canonical `tmp/attack/` (its own
+  canon). Non-substantive here (CONVERGE reconciled it), but plans
+  should name the canonical scratch paths — the deployed seat canon
+  wins over a plan's bespoke path.
+- **REVIEW at quadruple filing width** (four parallel packages: math
+  drafts, Q-G gradings, pool9+pool10, band-map+estate) launched EARLY
+  per the 135.3 rule; own-pen audit ≈ $10 at launch point (hand
+  re-derivation of the weld identity + R1–R3 arithmetic + one fresh
+  corrected-driver re-run).
 
 ## 135.3
 
@@ -445,3 +473,10 @@ Previous picture (through iteration 2's REVIEW):
 - **Gate battery cost note**: the full test.sh sweep re-runs all 77
   branch-touched evidence legs (~30-60 min wall-clock, background) —
   price it as a background line at REVIEW, never a blocking one.
+- **Process-kill error at 155.1 COMMIT, booked as a rule**: sweeping my
+  background compute with `pgrep -fl 'evidence/main.py'` matched a
+  SIBLING worktree's process (gap_b's L583 evidence leg, killed by my
+  SIGTERM; apology + re-run note radioed AA77C39A). RULE: before any
+  kill, read the process CWD (`lsof -p <pid> | grep cwd`) and kill
+  only processes rooted in THIS node's worktree — pattern-match on
+  command line alone is not ownership.

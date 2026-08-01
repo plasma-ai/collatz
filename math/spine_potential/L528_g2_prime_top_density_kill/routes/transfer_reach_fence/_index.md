@@ -1,13 +1,13 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence
 desc: |
-  Open route (lead): the prefix-form transfer and the bulk reach
-  fence. The residual transfer re-coordinatized to a first-collision
-  index R_w(K) and a reach functional; the fence: almost every {P,Q}
-  residual word has finite reach, so the transfer-only reading of the
-  G-W1 firing demand is unsatisfiable on the residual bulk and the
-  index supply re-scopes to the positional/digit disjunct. Measured
-  profile: 291-bit reach ceiling near K = 320, negative by K = 500.
+  Open route (lead), re-scoped by the owning front to the exact
+  finite/profile fence; unranked as a theorem route. Certified
+  content is the finite profile (291-bit reach ceiling near K = 320,
+  negative by K = 500; L567 refinement, 408 collision pairs, 0
+  violations). The bulk form — almost every {P,Q} residual word has
+  finite reach via the 010-junction decoder transport — is a named
+  proof obligation, not established here.
 tags: []
 sources: []
 status: open
@@ -56,16 +56,22 @@ positionality contact is answered by construction: R_w(K) is an
 absolute index, and the 3-exponent is read at the absolute collision
 position.
 
-**The fence (the negative boundary).** Almost every {P,Q} residual
-word has FINITE reach: the Erdős–Rényi longest-repeat law transported
-through the 010-junction decoding gives collision indices
-R_w(K) = 2^{Θ(K)} with the 3-exponent at the collision outrunning the
-certified bits — so the transfer-only reading of the G-W1 firing
-demand (envelope/complexity pair alone, no positional/digit input) is
-unsatisfiable on the residual bulk. Measured profile (exact integers,
+**The fence (the negative boundary).** The certified content is the
+exact finite/profile boundary. Measured profile (exact integers,
 evidence leg): reach rises to a 291-bit ceiling near K = 320, then
-collapses through 206 (K = 400) to negative (−175) by K = 500.
-Consequence, stated as the fence: on the bulk, no
+collapses through 206 (K = 400) to negative (−175) by K = 500. The
+intended bulk form — almost every {P,Q} residual word has FINITE
+reach, the Erdős–Rényi longest-repeat law transported through the
+010-junction decoding giving collision indices R_w(K) = 2^{Θ(K)} with
+the 3-exponent at the collision outrunning the certified bits — is a
+named proof obligation, NOT established here: the finite driver
+cannot certify an almost-every statement, and the measure, the
+decoder's injectivity/multiplicity, and the constants needed to pass
+from source repeats to absolute residual collision clocks are not
+proved on this page. Conditional on that transport, the transfer-only
+reading of the G-W1 firing demand (envelope/complexity pair alone, no
+positional/digit input) is unsatisfiable on the residual bulk, and
+the fence's consequence follows: on the bulk, no
 (envelope, complexity/collision) pair supplies the G-W1 index —
 complexity-floor imports (effective Cobham/automaticity,
 algebraic-number complexity, linear forms in logarithms, repetition
@@ -99,3 +105,24 @@ complexity bound of explicit degree for bracket words along
 Hardy-field sequences x^θ + linear (degree < 1/θ; the generalised
 polynomial case is covered in the literature but the Hardy-field case
 is not — checked at theorem level against the published statements).
+
+**Owning-front grading.** RE-SCOPE — a placement verdict, not a tier
+promotion; tier-0 throughout. The route stands as a supporting
+finite/profile fence and is UNRANKED as a theorem route. Rung as
+graded: computational evidence — the exact profile on the filed {P,Q}
+word (the 291-bit ceiling near K = 320, negative by K = 500) and the
+L567 depth-equality refinement (408 checked collision pairs, no
+violation) are useful negative fixtures. What was and wasn't checked,
+exactly: the grading re-ran the gate at all three grading seats
+(`evidence/main.py` exit 0, marker `transfer_reach_fence evidence:
+all decisive markers present`) and audited the page's stated chain
+for internal consistency; the almost-every decoder transport was NOT
+proof-walked at any seat, is not certified by the finite driver, and
+stands above as a named proof obligation — this placement verdict
+stands on that unwalked gap and is filed saying so. The Lens
+exemption is legitimate as declared: a mechanism boundary, not a
+kill, needs no sign-site — and the fence must not later be consumed
+as an orbit exclusion without a sign-bearing consumer. Provenance:
+scout-delivered route (155.1 drain grading); verdict produced at
+ATTACK, held at CONVERGE, confirmed at RESOLVE — the scout's own
+grades were attributed inputs, never conclusions.

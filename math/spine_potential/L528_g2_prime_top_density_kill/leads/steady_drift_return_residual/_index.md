@@ -1050,3 +1050,40 @@ sub-automaton — is unpublished **on present evidence only**; the owed
 reading (Bernstein–Lagarias, Wirsching, Applegate–Lagarias, Rozier) binds
 before any novelty language. This page states facts and claims no novelty
 until that reading is paid.
+
+## 10. OPEN ITEM — pooled verification (drain)
+
+**Two-steward sequenced pass (about $250–300 per steward).** Shape and
+estimate only; commissioning barred under the wind-down order
+2E4E09B6; the item is named intake for a relaunch. Everything on this
+page is tier-0/candidate; this docket is what a fresh-context pooled
+verification walks, in dependency order.
+
+**Steward one — the return system and its laws (5 lots).** (1) The P5
+return system whole: (P5.1)–(P5.5) and the lift stream/criterion
+(P5.8)–(P5.10), with the Φ-equivalence (P5.6)–(P5.7) read at its §8
+carrier standing (the confinement lead informs, never supports);
+(2) the uniform-waiting-time obstruction record (§2); (3) the
+depth-two zero-run law (§3) with the steering counterfamily and the
+finite-horizon universality record; (4) the constant-depth run
+calculus (§4); (5) R10, the triadic-memory fence (its evidence leg
+beside this page).
+
+**Steward two — the walls, the weld, and the window (after steward
+one; 5 lots).** (1)–(3) the §5 instrument-fence inventory's
+candidate-proof walls — the fixed-modulus 3-adic finite-memory fence
+with its instrument-fence consequence, the fixed-prime affine/CRT
+FIFTH wall, the finite-fiber adaptive SIXTH wall with its
+coherent-tower clause — plus the SEVENTH short row (the equal-factor
+collision family); (4) the two-shell weld `τ_J = H_J` (§6), the
+identity both completions ride; (5) Theorem W with Lemmas S/T/T′
+(§7), the endpoint-strictness clause T′ audited against the located
+endpoint defect record on the evidence page. Every wall verdict
+prices the twin and the constant-stride ghost exactly as the page's
+own wall-pricing paragraphs do.
+
+Dependency outward: the collision-face pooled docket (the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]
+lead's own OPEN ITEM block) reads steward two's SEVENTH-wall verdict;
+neither docket waits on the carry page's separately filed
+three-package pass.

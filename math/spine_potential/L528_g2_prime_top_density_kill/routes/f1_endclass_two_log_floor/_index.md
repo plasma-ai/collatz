@@ -1,13 +1,16 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/f1_endclass_two_log_floor
 desc: |
-  Inhabit the windowed-minimum door's empty repulsion axis at its base
-  rung with published math: L548's F1 weld composed with the p-adic
+  Re-scoped by the owning front to a quoted-source base-rung
+  candidate, unranked: L548's F1 weld composed with the quoted p-adic
   two-log lower bound (Bugeaud-Laurent 1996 Cor. 1 at (3;2,m), Chim
-  2025 constants) gives an unconditional, family-cut-free windowed
-  floor, machine-verified at 8 grid cells. Supplies a published
-  partial Phi-trigger on f1-collapsed cells (the E-steady kill's named
-  consumer shape). Two owed checks decide coverage.
+  2025 constants claimed) would give a family-cut-free windowed
+  floor. The driver checks the F1 identity and 8 grid cells exactly
+  and evaluates the quoted bound as calibration only; the (3;2,m)
+  source specialization and the Chim sharpening are unwalked and
+  owed, and the consumer-coverage census has not run. If the owed
+  checks land it supplies a published partial Phi-trigger on
+  f1-collapsed cells (the E-steady kill's named consumer shape).
 status: open
 created: 2026-08-01T04:27:20Z
 updated: 2026-08-01T04:30:47Z
@@ -36,14 +39,19 @@ tiers.
 L548's F1 weld (tier 1, live row) identifies the end-class window's
 minimum through the `+5/−5` core. Composing with the published
 p-adic two-log lower bound — Bugeaud–Laurent 1996 Cor. 1
-instantiated at (3; 2, m), with Chim 2025's explicit constants as the
-modern form — yields the unconditional windowed floor
+instantiated at (3; 2, m), with Chim 2025's explicit constants
+claimed as the modern form — yields, on the quoted source's word, the
+windowed floor
 
     min_{k1 ≤ K} ( m(G^{k0} F G^{k1}) + 5 ) ≥ 3^{2·min+1} · exp( c · 2k0 / (log 3K)² ),
 
 family-cut-free at the base rung (the S-unit baseline sentence
-untouched). Machine-verified at 8 grid cells (`evidence/main.py`,
-exit 0); onset at published constants at heights n ≈ 1e4–1e5.
+untouched). The instantiation is QUOTED, not exhibited: the (3; 2, m)
+specialization of Cor. 1 has not been proof-walked here, and the
+driver checks the F1 identity and the 8 grid cells exactly while
+evaluating the quoted bound in floats as calibration only, never as a
+verdict (`evidence/main.py`, exit 0 — its own header says so); onset
+at published constants at heights n ≈ 1e4–1e5.
 
 ## Posed sub-problem
 
@@ -83,3 +91,41 @@ census decides).
 The demand-curve census above (exact, cheap): its verdict decides
 whether this route's coverage claim survives on corner witnesses
 before any further source work is bought.
+
+## Owning-front grading
+
+**Verdict: RE-SCOPE — a quoted-source base-rung candidate, UNRANKED**
+pending the owed checks; a placement verdict, not a tier promotion;
+tier-0 throughout. Rung as graded: partial result / computational
+evidence.
+
+**What the driver establishes and what it does not.** The driver
+exactly checks the F1 identity and the eight pre-registered grid
+cells, and evaluates the quoted Bugeaud–Laurent bound numerically —
+its own header rules the floats calibration-only, never a verdict.
+"n ≤ BL96 RHS" at sampled actual minima checks compatibility with an
+upper valuation bound; it is not a proof of the universal
+windowed-minimum display, and it decides nothing about cofinal
+consumer coverage.
+
+**Not walked, stated exactly.** The quoted (p; 2, m) = (3; 2, m)
+Corollary-1 source specialization was not proof-walked at any grading
+seat (the corpus holds the 1996 primary PDF and has separately
+audited other specializations, but not this one), nor was the claimed
+2025 Chim sharpening — both stay owed and named. The posed finite
+plant scan and demand-curve census have not run. This placement
+verdict stands on an unwalked source quotation and is filed saying
+so.
+
+**Sign.** The two-log floor is sign-blind as declared, with the sign
+promised only at the L548 plus-lane consumer through the `+5/−5`
+core — acceptable for a conditional carrier, insufficient for a kill
+route by itself.
+
+**Evidence rerun.** `evidence/main.py` re-ran exit 0 with its marker
+`ALL CHECKS PASSED (assertions raised none)` at each of the three
+grading seats.
+
+**Provenance.** Scout-delivered route (155.1 drain grading); verdict
+produced at ATTACK, held at CONVERGE, confirmed at RESOLVE. The
+scout's own grades were attributed inputs, never conclusions.

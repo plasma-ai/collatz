@@ -17,7 +17,10 @@ desc: |
   transports to bounded repetition demand in mu(xi), so THEOREMs A/E/V are
   provably silent there. THEOREM W: the regular paperfolding word has all
   square periods <= 7 (self-contained), so mu(pf) is a 2-automatic aperiodic
-  admissible code beyond the whole repetition mechanism with exact seed
+  admissible code with the repetition-demand mechanism (THEOREMs A/E/V)
+  provably silent on it — though the equal-factor collision face fires on it
+  (E = infinity), so the page has no completed target off the collision
+  face — with exact seed
   -269/115 - (2/27) T_pf(128/243), T_pf(z) = 1/(1+z^2) + z T_pf(z^2): the
   corrected NSP target is nonempty and named, and the truncation route to it
   provably fails, leaving an exact Pade order/height bar. All candidate/tier 0.
@@ -582,6 +585,49 @@ at every scale. Reopening condition: a source construction controlling
 *gapped* squares (`xax`-type agreement runs), not just squares — THEOREM W's
 `A_K` bounds are exactly such a control, obtained directly on the binary
 word rather than through a coding.
+
+### 7.4 Standing correction to THEOREM W(b): the named target is on the collision face
+
+THEOREM W(b) records `ε* = μ(ξ^pf)` as an admissible `{2,3}` code "on which
+THEOREMs A, E, and V are all silent". That remains true **and is not the same
+as being outside the front's repetition instruments**: the equal-factor
+collision face of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]
+**fires** on `ε*`.
+
+> **Fact.** For every `B = 2^r`, `ξ^pf[B:2B] = ξ^pf[3B:4B]`; applying `μ` and
+> writing `M = 2B` gives `d[M:2M] = d[3M:4M]`. By pair balance `N_{4M} = 14M`
+> and `D_{3M} = 15M/2`, so the collision score at `(s,t,M) = (M, 3M, M)` is
+> `M(14 − (15/2)log₂3)`, positive and linear in `M` because `2^{28} > 3^{15}`.
+> Hence `E(ε*) = +∞`, and Theorem CF excludes `ε*` outright.
+
+*Proof of the block identity.* `ξ^pf(n)` is the bit one above the lowest zero
+bit of `n` (equivalent to the page's recurrences `ξ_{4k}=0`, `ξ_{4k+2}=1`,
+`ξ_{2k+1}=ξ_k`). For `0 ≤ j < B−1`, `B+j` and `3B+j` differ by `2^{r+1}` so
+agree on bits `0..r`, and the lowest zero bit of `j` lies strictly below `r`,
+so the read value depends only on those bits. For `j = B−1` the two indices are
+`2^{r+1}−1` and `2^{r+2}−1`, both all-ones, both reading `ξ^pf(0) = 0`. ∎
+
+**No contradiction with LEMMA M.** LEMMA M bounds *consecutive* block powers;
+this witness is a repeat across a gap of length `M`, i.e. **nonconsecutive**.
+Both statements stand.
+
+**Consequences for this page's frontier, stated plainly.**
+
+1. Both of the page's completed infinite-support targets — the Thue–Morse class
+   of THEOREM 3 and `ε*` — lie inside `{E = ∞}`. The route has **no**
+   completed target off the collision face.
+2. The wall-SEVEN placement is therefore: *the pair-balanced family is not
+   contained in the face* (an existence statement, now constructive — see
+   `collision_face_ceiling` Theorem PB4, which names an explicit aperiodic
+   pair-balanced germ with `E < ∞`), *while every currently completed instance
+   on this page is inside it*.
+3. The successor Padé/citation item on `T_pf(128/243)` targets a germ Theorem
+   CF already excludes; it is calibration, not new stratum removal, and must
+   not be absorbed as rung-(ii) movement on
+   [[spine_potential/L528_g2_prime_top_density_kill/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing]].
+
+Nothing here disturbs THEOREM U, THEOREM 2, THEOREM U2 or LEMMA M.
 
 ## 8. The L527-side analogue, stated and not claimed
 

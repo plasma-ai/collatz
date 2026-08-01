@@ -7,14 +7,15 @@ itself. Expected runtime: well under a second. The script writes no
 files.
 
 The gate machine-checks the proof's arithmetic legs only -- the census
-input N_j <= 8(j+1)2^{(138/139)j} (j >= 29) is consumed from the
+input N_j <= 8(j+1)2^{(139/140)j} (j >= 29, the conservative
+source-scope exponent of record) is consumed from the
 ledger_census_power_saving lead and is not re-derived here; nothing
 below says anything about orbits.
 
 Checks:
-  C1  Exponent certificate: 278^139 <= 2*277^139 by exact integer
-      comparison, equivalently (278/277)^139 <= 2, so
-      2^{-1/139} <= 277/278 =: r -- the rational majorant the tail
+  C1  Exponent certificate: 278^140 <= 2*277^140 by exact integer
+      comparison, equivalently (278/277)^140 <= 2, so
+      2^{-1/140} <= 277/278 =: r -- the rational majorant the tail
       rides.
   C2  Head: sum_{j=2}^{28} j/2 = 405/2 exactly (block capacity
       R_j <= 2^{j-1} pays the pre-census levels).
@@ -48,10 +49,10 @@ def fail(name: str, detail: str):
 
 
 def main():
-    # C1: 278^139 <= 2*277^139, so 2^{-1/139} <= 277/278.
-    if not 278**139 <= 2 * 277**139:
-        fail("C1", "278^139 > 2*277^139")
-    print("[PASS] C1 exponent certificate: 278^139 <= 2*277^139, so 2^(-1/139) <= 277/278")
+    # C1: 278^140 <= 2*277^140, so 2^{-1/140} <= 277/278.
+    if not 278**140 <= 2 * 277**140:
+        fail("C1", "278^140 > 2*277^140")
+    print("[PASS] C1 exponent certificate: 278^140 <= 2*277^140, so 2^(-1/140) <= 277/278")
 
     # C2: head = sum_{j=2}^{28} j/2 = 405/2 exactly.
     head = sum(Fraction(j, 2) for j in HEAD_LEVELS)
