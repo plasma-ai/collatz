@@ -103,11 +103,16 @@ L594 staged; research wave3 copy still held (43B37B97);
 four keeper legs re-run from branch bytes + three decisive exhibits
 hand-verified; W refutation-failed ONE cycle, K/D/E refuted-as-stated;
 repairs research's pen, radioed 159CAC24; audits.md 138.3 addendum);
-CARRIED, queue order held: research's verify_cycle2 CONCUR (BARRIER +
-STEPCL at pin 481aa091, copies 5306BF9A/B3EBE1AA; 332F9085) and g0's
-relative_phase_wall tier 0→1 (pool9 lot 2; 8952D598/FB50FBAD) — both
-enter the next root countersign docket, bookings standing at owners'
-pens meanwhile.
+research's verify_cycle2 CONCUR DONE — countersigned both lots
+(refuted-as-stated upheld at pin 481aa091; audits.md entry; scope
+fence: report bytes + independent frozen-tree extraction only) and
+g0's relative_phase_wall 0→1 DONE — COUNTERSIGNED (warrant confirmed,
+ε certificate re-derived disjointly; THREE filing defects owed at
+g0's pen: order-of-acts sentence, both graders named, durable
+pin/vehicle/keeper-leg attribution — radioed with the countersign;
+audits.md entry). NEW CARRIED: g0 pool10 lot 4 countersign ask
+(ACC35F64, L620 refuted-as-stated + repairs executed — next
+countersign docket).
 STEERING EXECUTED THIS WINDOW (radios of record): scout 129.2 triaged
 whole per the signal book (N1 CS-R → research 332F9085; N2
 entry-ceiling + N6 band-crossing → g2p 2D713CA0; N3 forced collar →
@@ -421,7 +426,8 @@ intakes; steer fires only where a front's next commit shows no action.
 6431FFE8) — sub-allocation state: port completed to six (L693–L695,
 FC6FC3D8); **L696–L703 issued to door_digit_forcing** (radio D3A4012A,
 against its graduation-shaped W/P1/K/NT ask, collision fence verbatim);
-**root holds L704–L792**. Per-holder radios remain the only issuance
+L704–L713 granted to g1 under the drain mint constraint (0A42C8BD);
+**root holds L714–L792**. Per-holder radios remain the only issuance
 carrier (standing order 10). **Kernel seam-repair grants:** the last
 51FAA0B7 application confirmed for L325 stage-2 (scope extension), and
 a NEW SIX-application block granted (E7EC705B) scoped to the Phase-2
@@ -628,10 +634,15 @@ have period <= 7 self-contained, so eps* = mu(pf) is aperiodic +
 level — the corrected NSP target CERTIFIED NONEMPTY AND NAMED). The whole
 pointwise-NSP program funnels into ONE exact open instance:
 T_pf(128/243) notin -(27/2)(269/115 + Z_{>=0}); truncation route provably
-dead (height telescope, deficit -17.7*2^k); the exact successor bar: a
-Pade pair sequence for the inhomogeneous doubling equation with
-ord/deg > log2(243)/7 = 1.1321... at subexponential heights — THE 138.4
-SUCCESSOR-DOOR COMMISSIONING INPUT. Companion filings same pass: THEOREM V
+dead (height telescope, deficit -17.7*2^k); the successor bar as first
+stated (ord/deg > 1.1321... at subexponential heights) was CORRECTED at
+the closeout: the operative 2-adic criterion is a two-parameter
+order-vs-height trade (budget log2 S < 6.0752·d at R = 2d+1; carry page
+§7.3 the source of record, certified data d <= 110, unconditional
+max(|p|,|q|) > 2^617 for a rational 2-adic value), and a prior-art
+reading (Bugeaud–Yao via the proved affine transfer T_pf = 2G − 1/(1−z))
+very likely closes the instance outright — the successor door is
+RE-POSED citation-check-first (OPEN ITEM on the page). Companion filings same pass: THEOREM V
 (varying-pattern defect floor, fixed-point form) as a section on
 repetition_length_rigidity — overlap-free codes are INSIDE the reach,
 excess >= 5b/2 at b = 2^m on TM — and the confinement_digit_ledger §7
@@ -1168,34 +1179,67 @@ L704-L713 under the drain mint constraint (0A42C8BD) with the L601
 re-audit ruled WAIT-for-consolidated-merge, documented as an OPEN
 ITEM on L601's page (g1's pen).
 
-**138.4 CLOSEOUT CHECKLIST (the drain's remaining root obligations,
-in order):** (1) the two carried countersigns — research
-verify_cycle2 CONCUR (332F9085; copies 5306BF9A/B3EBE1AA) and g0
-relative_phase_wall 0->1 (8952D598) — at the attached seat; (2) the
-ESTATE MAP into memory/state.md (the order's most important
-deliverable): every root-front claim with tier + one-line status,
-ranked open questions with named walls (the NSP witness bar
-ord/deg > 1.1321... is the sharpest; the L527/L528 unified
-non-archimedean residual is the frame), artifact locations (pages,
-harnesses, pins), start-here paragraph; (3) PREPARE merges the
-completed branches (door's Mahler package, verify_df_bridge2's
-report, children's closeout commits as they land) — the Mahler
-pooled-verify and the pooled three-package pass are NOT priced
-(barred: no spawns) — both become OPEN ITEMS on their pages with
-shapes + prices; the successor-door commissioning likewise an OPEN
-ITEM on the carry_nonstabilisation_principle page; (4) cheap owed
-repairs check: root's delta/hat-delta DONE; L601 w_b+materiality is
-kernel+g1 lane work (landed on their branches, weld at merge); (5)
-helm/ current + all gates green; (6) DRAINED: main.collatz radioed
-to main at the closeout COMMIT; then hold — the operator stops the
-loop. Intake held for the closeout, no action owed before it: scout
-129.3 B3 verification request (38426F8A — barred as a spawn; grade
-disposition in the estate map), research S-unit copy (B3C1C0A6 —
-estate map input), kernel L601+blind-spot (08F24CD3), g0 pool10
-provisional gradings (C49EF5CD), port canon evidence #2 (C1BCD1A2,
-unpinned init steps — operator-ledger item, fold into the DRAINED
-report), seat-hold canon repair (93C60E97 — fold the corrected law
-into the estate map + DRAINED report; no seed retunes under drain).
+**CLOSEOUT CHECKLIST — EXECUTED (root obligations landed at the
+closeout REVIEW):** (1) BOTH countersigns DONE (see the countersign
+queue block above; audits.md entries; sends ride MANAGE). (2) ESTATE
+MAP FILED as the rewritten `helm/chart.md` (the chart IS the
+drain-state estate map; 9/9 validated incl. the live 16-row tier-2
+set, all shell states, 52 artifact paths, 3 pins; memory/state.md
+carries the pointer line). The sharpest open-question row was
+CORRECTED before filing: the NSP witness bar is NOT "ord/deg > 1.1321
+with subexponential heights" — the corrected 2-adic criterion
+(carry page §7.3, source of record) is a two-parameter
+order-vs-height trade with budget log2 S < 6.0752·d at R = 2d+1,
+certified data to d = 110, unconditional partial result
+max(|p|,|q|) > 2^617 for any rational 2-adic value, and a prior-art
+reading (Bugeaud–Yao through the proved affine transfer) that very
+likely CLOSES the instance — citation check first (~$150), door only
+on its failure. (3) OPEN ITEMS FILED with shapes + estimates, never
+armed: Mahler pooled-verify (~$250, digit_forcing door page),
+three-package pooled pass (~$250–300, carry page §11), re-posed
+successor door (citation check ~$150 first, carry page §11), B3
+disposition (scout's branch carries the page-side block — root files
+NO competing copy; chart OPEN ITEM 4 is the root-side record). The
+door's Mahler package + kernel closeout are COMPLETED at registry
+(door 04:03:04Z, kernel 05:09:46Z, both exit 0) — merges due at the
+next PREPARE sweep. (4) cheap owed repairs: root delta/hat-delta
+DONE; L601 w_b+materiality is kernel+g1 lane work (weld at merge).
+(5) helm/ current (chart rewritten; ledger carries the 2E4E09B6
+wind-down mandate entry verbatim) + gates green at the closeout
+REVIEW. (6) DRAINED rides the closeout COMMIT (gate: all items
+landed + battery green); then hold — the operator stops the loop.
+
+**MANAGE-window facts (for COMMIT and the next PREPARE):** REVIEW's
+session ended mid-battery (its run died at evidence leg 24/75 with
+legs 1–24 green and every pre-leg gate green; the 4 chart lint issues
+found by its first run were repaired before its second run) — the
+battery re-ran WHOLE at MANAGE (`tmp/review/test_sh_138_4_run3.log` +
+`.exit`, read the exit file, never the log tail alone), and the
+REVIEW audit fingerprint is appended to the audits entry ONLY after
+that run lands green — a missing token blocks finish, never the
+commit. Countersign sends FIRED at MANAGE: g0 CAF38630 (upheld + D1/
+D2/D3 repairs owed), research DEAE5E74 (upheld both lots), g1 THEOREM
+G note CD77D4B6; g0 order-text re-send AA7B9C5E (its p9 relay
+receipt-gap = operator-ledger infra evidence, folded into DRAINED);
+port hygiene ack 8852E586 (gitignore line + renames + reflint rule
+ride its hunter's staged edit, post-relaunch pen; TRAP LAW adopted:
+battery-residue check precedes every wiki update at this deck).
+Registry deltas the DRAINED text must carry corrected: research is
+STOPPED at the registry (operator's hand, post-closeout, estate
+committed on its branch, merge pending) — FIVE lanes remain at sea
+(g0, g1, g2p, scout, port), not six; g0's two operator-killed spawns
+(mcld_crew, verify_pool11) are estate open items at g0's pen, and
+the unrun pool11 four-lot docket (freeze fd06746d) is a NAMED
+RELAUNCH INTAKE ITEM at root. Saved queue: 4BC2A03A (CLOUDED, held) +
+512A0E73 (hygiene, carried); C1BCD1A2/ACF3BA02 unsaved (folded).
+Held-intake dispositions (all folded into the chart/DRAINED texts):
+scout B3 (38426F8A — OPEN ITEM, see (3)), research S-unit copy
+(B3C1C0A6 — chart input), kernel L601+blind-spot (08F24CD3 — OPEN
+ITEM at kernel's pen, ruled at SYNC), g0 pool10 gradings (C49EF5CD
+provisional + NEW lot-4 countersign ask ACC35F64 carried), port
+canon evidence #2 (C1BCD1A2, unpinned init steps — operator-ledger
+item in the DRAINED text), seat-hold canon repair (93C60E97 — law
+folded into the DRAINED text; no seed retunes under drain).
 
 **Orientation census (138.4 PREPARE, live registry + branch tips; for
 the closeout seats):** parent merge "Already up to date" (ahead-log
@@ -1315,11 +1359,10 @@ l393_fidelity (3.63/150).
   L594/L596 repair shapes + the L610–L613 docket-#5 repairs above.
 - g2p's L393 repair execution MERGED (L393(a)+(b) repaired in place
   per the l393a verdict; L563/L564 row repairs landed with it). The
-  L563 display repair did NOT land: root's test.sh stays RED on
-  exactly one offender,
-  `math/wall/wallk/L563_mirror_calculus_package/_proof.md:184`
-  (ROUND-DOWN display; the steer cited line 181 — the row edits moved
-  it). Re-steer g2p at MANAGE; 162EC6A2 stays saved. Keeper-harness
+  L563 display debt is CLEARED — `tools display-gate` run at the
+  closeout PLAN: 5,321 files, offending 0, "Display extinction
+  passed"; no cross-custody repair decision exists (162EC6A2
+  unsave-eligible). Keeper-harness
   adoption landed (evidence/verify/ on L393); g2p.scout at 87% (its
   re-arm/retire call, 23.8 merged — a1 storage-identity probe find
   carries an owed audit, flagged to g2p).
