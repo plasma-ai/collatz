@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:58:33Z
-updated: 2026-07-31T05:07:58Z
+updated: 2026-08-01T05:59:05Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence
@@ -20,6 +20,8 @@ updated: 2026-07-31T05:07:58Z
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/main.py|main.py]]: ...
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/mutation_audit.py|mutation_audit.py]]: ...
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/mutation_results.json|mutation_results.json]]: ...
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/question3_impossibility.py|question3_impossibility.py]]: ...
 

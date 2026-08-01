@@ -12,6 +12,74 @@ updated: 2026-08-01T03:05:00Z
 
 # state
 
+## MANAGE record (133.3) — SPONSOR WIND-DOWN ORDER in force; spawns killed by operator, compliance executed; 133.4 = CLOSEOUT
+
+- **THE ORDER (binding, of record):** a sponsor wind-down order was
+  relayed fleet-wide at p9 and DRAIN ENGAGED at the root's 138.3
+  (03:45Z; root commit 8edbdd3b names it; root 138.4 is its own
+  closeout — countersigns, estate map, then DRAINED). **Term (1), as
+  applied to this node by the operator's kill note: NO NEW SPAWNS from
+  03:32Z; briefs file as estate open items.** RECEIPT GAP flagged to
+  root (19FA5E2B p7): the p9 relay NEVER appeared in this node's inbox
+  (0 unread at REVIEW ~05:40Z and MANAGE ~06:05Z) — first sight was
+  the operator's kill note; asked root to re-send any further terms.
+- **What happened:** this MANAGE executed the plan's wave in ignorance
+  of the order — mcld_crew ($400 leaf, seeded + verified whole: seed
+  block byte-equal, pins codex/gpt-5.6-sol + opus-5 + fable-5,
+  math_prompt byte-equal, config key line 3, 0/0/0, scripts populated,
+  07-MANAGE dropped, charge = the corrected bar at pin fd06746d) and
+  verify_pool11 ($250 steward, pool10's fence-verified five-step set +
+  lawful fills: paths, pin fd06746d ×3, four-lot docket with audit
+  briefs — moving_cofactor_saturation_wall / universal_crossing_
+  collision-as-amended / mcld T-W-R-D-X-I / mcld collapse+bar+3
+  engines; subscriptions EMPTIED post-start, isolation seal held).
+  BOTH KILLED BY OPERATOR at first PREPARE (06:10/06:12; $0.54 total
+  burn). NOT respawned — compliance. **Estates DURABLE: both seeds +
+  NODE.md charges are committed on their branches
+  (main.collatz.g0.mcld_crew, main.collatz.g0.verify_pool11) — a
+  future relaunch starts from them.**
+- **scout4:** returned at reserve pre-order ($274.21/$300, 145.2
+  bare-(auto) commit on branch); this MANAGE re-armed $150 at 06:14Z
+  per plan §4 (pre-sight of the order) then REVERSED it on discovering
+  the order — stopped at ~$2 spent (radio 5B9511C8). RETIRED per its
+  retire-at-return default, as the drain's orderly close. Its branch
+  (145.1 filings + 145.2 auto commit) merges at next PREPARE per the
+  child-merge law. The persistent-scout charge is suspended by the
+  wind-down (no re-spawn).
+- **r3_pushforward:** ACTIVE mid-121.4 (meter $267.58 + ~$89
+  pre-outage ≈ $357/$425 ≈ 84% worst-case — PAST the 75% mark).
+  Judgment at this census: CONSOLIDATE-AND-LAND (radio C2EA76DA p6) —
+  trajectory strongly paying (121.3 all-four one-jump exclusion
+  candidate), so no kill/re-price; steer = finish the 121.3/121.4
+  chain, file whole, close roadmaps, node finish BEFORE the reserve,
+  no new pose threads. Drain-compatible (in-flight pre-order lane;
+  root's own census holds eight such). Completion merge + booked
+  folds (corridor re-scope + g2p relay) land at my PREPARE.
+- **133.4 = THE CLOSEOUT ITERATION (the standing rule PLAN reads):**
+  per Completion Requirement 1's stop/retire branch — (1) PREPARE
+  merges scout4 (and r3 if completed); (2) the staged-but-unrun
+  pool11 docket is handed UP as a named intake item (root closeout
+  intake) AND filed as verification debt on the four surfaces'
+  roadmaps (mcld_program, moving_cofactor_saturation_wall,
+  universal_crossing_collision, L620 — the L620 roadmap row already
+  names re-entry); (3) the mcld_crew estate open item filed on the
+  mcld_program roadmap (the charge awaits a relaunch); (4) terminal
+  handoff per the charter (approaches with outcomes, exact
+  roadblocks, coverage honesty, the mint map — L573-L576 spent, L620
+  minted, L621 unspent — live threads pinned at frontiers); (5) every
+  gate green incl. full test.sh; (6) no uncommitted work; (7)
+  `node finish` fired before draining into the reserve — children all
+  terminal first. Do NOT wait for r3 beyond the wind-down horizon:
+  if r3 is still at sea at 133.4's MANAGE, judge stop-vs-wait against
+  its own consolidate steer and the root's drain pace.
+- **Countersign outstanding:** lot 4 (ACC35F64) — root closeout
+  intake; track at 133.4 SYNC.
+- **Budget truth at this seat:** two operator-killed spawns returned
+  ~$649 of committed caps to the pool; scout4's reversed run ~$148
+  returned. Worst-case cumulative ≈ $7,090 of $9,200 (~77%);
+  wind-down arithmetic supersedes the 133.3 plan §0 shape — 133.4 is
+  the last owed iteration.
+
 ## Iteration 133.3 — filed this REVIEW (audit SURVIVED §133.3; the clause-2 grade correction landed)
 
 - **The pose's done-condition MET on all six items** (chain three-seat

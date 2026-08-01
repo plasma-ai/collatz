@@ -2125,3 +2125,20 @@ disagreement pattern this iteration — CONVERGE proposing, RESOLVE
 strengthening-and-repairing, both recorded honestly — is the chain
 working as designed.
 
+**Fingerprint addendum (computed after all writes):**
+`6a05d4028103bcc25f024187f3168036babb3e05` — the claim-bearing surface
+was filed and committed at fd06746d (the REVIEW filing commit, made
+before this token so pool11's freeze and the crew's charge pin
+committed bytes); the residual hashed surface is exactly the
+battery-artifact files deliberately left uncommitted (L527 tschakaloff
+probe outputs ×2, L528 hecke probe_report, the L315 keyhole
+mutation_results.json + its wiki-swept evidence index row — upstream
+ground, note to owners, stable since battery_1333 terminated at
+TEST_EXIT=0). From the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
