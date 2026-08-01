@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-07-31T22:34:59Z
+updated: 2026-08-01T01:39:29Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads
@@ -84,7 +84,10 @@ convergence: L393's two-band residual and L565's up-window tail
 want the hard lower-bound half of the same Maynard-template
 instrument, this lead the easy upper-bound half. Measured margins
 43x-1e8 at fourteen decided hard rows say the ask is loose.
-Claim-sized spawn material.
+The folding fence |F_2 mod ord_q(2)| = 2L is mandatory beyond the
+conductor family (two measured fold exhibits at q = 2^S - 1;
+fourteen-row audit green; exhaustive L <= 8 census, zero full-fold
+reduced conductors). Claim-sized spawn material.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/division_automaton_quiet_window/_index|division_automaton_quiet_window/]]:
 Open lead: the borrow machine B_D -- odd b emits 1 and
@@ -134,6 +137,19 @@ height, and at those visits the whole read set is determined by
 the rung residue alone -- no functional, no selection freedom --
 with an exhaustive residue census at the base rung.  Tier-0
 author-recorded.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/fibre_itinerary_intersection/_index|fibre_itinerary_intersection/]]: Exact identity chain (candidate, tier 0): the digit-restricted fibre
+count |V_k(q)| equals the count of residues rho in (0,q) whose
+inverse-doubling parity itinerary vanishes at the k*L forced
+positions -- the anchored problem dissolves into unanchored x2-orbit
+conditions mod q -- and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
+on the M_pi-part via the genesis relation 2^S == 3^Delta.  Verified
+by four independent implementations at every enumerable decided row
+and by complete split enumeration at all fourteen; j = Delta is
+generic (not an outlier) at the four small rows, so the reduced ask
+is a genericity statement under the folding fence.  Serves
+fibre_lattice_repulsion_svp's zero-anchor successor.  Lead language
+throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/gap_cost_dlog_law/_index|gap_cost_dlog_law/]]: The elementary gap-cost dlog law, probed exact: ord(3 mod 2^k) =
 2^(k−2); a gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE
@@ -314,6 +330,19 @@ the d4_d5 order/index ledger, a certified 3-power floor family
 (L564/L548/L561), and the weld's priced descent half -- isolating the
 composition's residual to one seam: conductor transport across L557(c)'s fence.
 Tier-0 lead material.
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/split_scale_repose/_index|split_scale_repose/]]: Split-scale re-pose of the k=2 fair-share obligation (candidate,
+tier 0): the exact factorization Ahat_2(g) = Lhat(g) * Ahat_1(g mod
+2^S) makes the prefix sum a correlation of two k=1-type factors, one
+per scale; the bottom factor is provably fair (Lemma W, one-line
+pigeonhole), the transfer half is a stated finite-spectral lemma
+(T1), and the ENTIRE open k=2 content collapses to one scalar
+top-factor correlation (Lemma D) gated by the dlog-profile law
+s == Delta + r - dlog_3 G (mod 2^{S-2}).  Measured at 46075: twisted
+prefix 1.044x fair vs untwisted 102.9x; bottom factor fair to four
+significant figures; anchor-uniformity measured true at both
+enumerable rows, putting the spend on this frequency-side frame.
+Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/stabilization_index_import/_index|stabilization_index_import/]]:
 Open lead: the per-rung order/index data the dlog-avoidance reformulation is

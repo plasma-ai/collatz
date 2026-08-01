@@ -617,3 +617,48 @@ then per the standing law.
 | cut: Baker-effective two-log pricer | — | dead (CUT-AT-PLAN) — CV1 theorem-closed (anchored effective engine); the route owner's note stands on their page | — | CV1 lift (fleet ruling, not this node's) | — | no |
 | cut: EMS/Markov-chain residue-class imports as-is | — | dead (CUT-AT-PLAN) — recorded base-power-modulus degeneracies; transferable pieces already ride the lead page | — | — | — | no |
 | cut: sub-period equidistribution re-survey | — | dead (CUT-AT-PLAN) — standing dead cut row; statement-of-record pre-kill | — | — | — | no |
+
+Provenance for the F-SWEEP BATTERY RECORD (rows below cite the F-rows
+above; additive — no original row rewritten): the filing-first pass ran
+the pre-registered shortlist detached under a $14 hard cap (honored;
+recorded artifacts in node tmp/experiment/, SUMMARY.md probe-by-probe).
+The grading seat read every decisive figure out of the artifacts on
+disk (breadth.out, full_exact.out, big_random.json, all_rows_split.out
+with all_rows_split_verify.json, period20_split_*, f2 full.json with
+full_verify.json, f4 k1.json, f11 t1.out) before booking any row below.
+THE F-1 GATE (declared in the sweep provenance above) IS MET: the
+battery passed at every enumerable row and beyond — the root
+breakthrough radio fired this iteration per the standing law, tier-0
+candidate language throughout. Durable evidence re-authored on the
+corpus filings (FD-A/FD-B/FD-C cleared this pass); scratch artifact
+paths above are this-iteration provenance only.
+
+FILING RECORD (the FD debts, all four cleared): FD-A filed as lead
+`leads/fibre_itinerary_intersection/` on L568 (identity chain + battery
+record + map in map grammar; evidence main green ~1s: three
+implementations at four rows, direct A_2 at 46075, ten witnesses
+both ways) — lead not route per the Q-11 precedent, serving
+fibre_lattice_repulsion_svp's zero-anchor successor. FD-B filed as
+lead `leads/split_scale_repose/` (W/T1/D frame, dlog law, measured
+1.044x/102.9x REPRODUCED by fresh drivers at H = 372,867 with the
+exact figures matching the survey record to 4 significant figures;
+F-11's anchored-sweep decider folded in as the (b)-spend datum) —
+slug `split_scale_repose` per the digest of record, superseding the
+provenance block's earlier `split_scale_prefix_repose` working name.
+FD-C folded into `digit_fibre_count_estimate` as the folding-fence
+block (additive; both exhibits + census + 14-row audit now carried by
+a committed evidence tree, main green ~4s). FD-D digest radioed to
+g2p (50F58DB9: F-6 Plancherel floor, F-17 pressure certificate
+condition, F-18 average-tolerance polarity, F-16 frontier map;
+consumption to book on their reply). STANDING DUTY CHECK (64.10
+estate): E-5 re-committal deferral STANDS (no P-5 route touch this
+pass); SY-21 corpus-fold deferral STANDS (no no_go touch); SY
+provenance swept — no other unfiled estate item found (Q-2 probes
+already folded into structured_strata_closure per its mark).
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+|------|------|-------|------|--------|--------|----------|
+| F-1 battery outcome (cites F-1) | FULL PRE-REGISTERED BATTERY PASS. KT1/T3: four independent implementations (parity itinerary, floor dual, state recurrence, direct A_2 enumeration) agree exactly at 7153/46075/84095/588665 — (V_1,V_2) = (52,0),(719,10),(327,1),(2301,16); orbit/floor agree at 57646027 (3537,0) and 88519643 (43171,15); 100,000/100,000 random biconditionals across the ten big rows (both directions, zero mismatches; no positive hit among samples — pointwise falsification leg only). Complete carry-split enumeration at ALL fourteen rows (2^8..2^31 low assignments, complete=1 per row): exact V_2 vector 0,10,1,16,0,15,0,204,808,45,345,3025,84,277 — every count below independently minimality-checked ord_q(2^S); independent verifier reconstructed all 4,830 witnesses and re-checked forced bits, fibre inequality, m-dual, all 2L orbit-parity conditions (pass=true). KT2: intersection + genesis green at all four small rows; period-20 CRT at r=0 (84) and r=1 (277), both complete over 2^31, m-dual and CRT projections (3^Δ on M-part, 2^S on 3-tail) rechecked. KT4: j=Δ NOT an outlier at any row (0 vs med 0; 10 vs med 12; 1 vs med 1; 16 vs med 8 — ratio 2.0, zscore 2.83, under the pre-registered conjunctive ratio≥2 AND ≥5√median threshold) — the Δ-GENERIC reading stands: the remaining ask is a genericity theorem plus the C2 fence, the tractable shape | WORTH A NODE (grade stands, evidence upgraded to battery-confirmed) — the identity chain survived its own pre-registered surviving-verification gate; root radio fired per the standing law. Scope honesty: finite battery — universal quantifiers untouched, no uniform decorrelation theorem; the posed sub-problem (F-7 mint via its three priced donor routes) is unchanged and now rides Δ-genericity + the KT3-fenced no-folding hypothesis | sign-site unchanged (genesis 3^Δ − 2^S is the conductor); KT4's j-control is the sign-site's genericity witness | — | — | no (radioed root + parent this pass) |
+| F-2 KT3 outcome (cites F-2) | KT3 FULL: (a) 14/14 rows no-fold — |F_2 mod ord_q(2)| = 2L with order certificates (power check + prime-divisor minimality); (b) reduced-conductor fold search EXHAUSTIVE at L≤8 — all 75 primitive supercritical patterns with M_π>1: ZERO full-fold hits (no counterexample to the lead's ask as stated at this scope); (c) second exhibit π=12122222, q=2^22−1=4194303: |V_1|=|V_2|=16383 global fold at ord=22 with factor-local condition counts 2,6,6,8 at orders 2,11,11,22 — the graded partial-fold hierarchy now measured at two exhibits. Independent verifier re-ran both scans (8,650,744 residues) + census, pass=true | worth a note (stands) — upgrade consumed: the ord-gated no-folding fence is now fold-audited at every decided row and unbroken by exhaustive L≤8 search; statement-design data complete for the FD-C fold-in. NOT an all-length exclusion: partial folds and longer-pattern full folds remain open (stated on the filing) | unchanged — the fence is the sign-site calibration made arithmetic | — | — | no |
+| F-4 K1 outcome (cites F-4) | K1 14/14: both exact identities (u ≡ −G^{-1}3^r(3^Δ−2^S) mod 2^{2S}; s ≡ Δ+r−dlog_3 G mod 2^{S−2}) hold on every unique row (period-8 calibrators are rows 3–4, not double-counted); the low dlog residue is NONZERO on every row (SD2 hypothesis nonvacuous everywhere); v_2 of the residue ranges 0..5; calibration s mod 2^15 = 11 recovered; the two period-20 rows give consecutive residues | worth a note (stands) — the dlog law is now verified on the full row set, never vacuous; C(s) analytic dependence remains unprobed (02-K4 sweep is the residual upgrade) | IS the sign-site coordinate (unchanged) | — | — | no |
+| F-11 T1 outcome (cites F-11) | T1 both rows EXHAUSTIVE (4,194,304 and 16,777,216 words enumerated and sorted): max/mean occupancy ratios 2.31 (w=q) and 2.00 (w=2q) at 46075; 16.03 and 13.74 at 7153 — all under the pre-registered 40; anchor-0 counts 10 (on-mean) and 0. ANCHOR-UNIFORM TRUE at both rows — the (a)-vs-(b) spend decider lands on (b): successor (a) has no content beyond SD2/SD4 bookkeeping at these rows; the anchored-design spend is not warranted by any observed spike | worth a note (stands) — the bridge's premise now measured at two rows; no row-uniform Esseen estimate exists (stated); the (b)-side frame (F-3 W+T1+D) is the spend target this decider names | +1-blind DECLARED (unchanged, bookkeeping status) | — | — | no |

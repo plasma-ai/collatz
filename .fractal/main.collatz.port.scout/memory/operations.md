@@ -212,7 +212,7 @@ and protect a >= $25 REVIEW tail; at width 5 (~$80 SURVEY) that does NOT
 fit $110 — either the filing pass moves to a grade-only follow-on
 iteration (the proven pattern) or the fan-out poll cadence gets leaner.
 
-## Filing-first iteration pricing (calibration point, twice measured)
+## Filing-first iteration pricing (calibration point, thrice measured)
 
 A no-fan-out filing iteration (SURVEY verify-only + EXPERIMENT under a
 $12 hard cap + REVIEW authoring four corpus filings) runs well under
@@ -225,6 +225,18 @@ four evidence drivers from surviving records is cheap) / REVIEW ~15–17
 (four filings + a gate evaluation + gates) / COMMIT ~6.5: iteration
 ~$42–45, roughly 40% of a fan-out iteration. The proven cadence
 stands: heavy fan-out and heavy filing do not share an iteration.
+
+Third measurement, the filing-first + REAL-battery variant (a heavy
+pre-registered probe shortlist instead of cheap staging): PREPARE 4.48
+/ SYNC 0.74 / PLAN 3.05 / SURVEY 3.52 verify-only + staging manifest /
+EXPERIMENT 16.28 under a $14 HARD cap (honored breadth-before-depth;
+the detached line compiled clang++ exact-arithmetic batteries — a
+2^31-assignment split enumeration ran in 21 s — and dropped nothing) /
+REVIEW ~$25–30 (three evidence trees authored and run green, two new
+lead pages, one fold-in, battery grading, root radio) / COMMIT est
+~7: iteration ~$60–65. Pricing note: a probe-heavy EXPERIMENT line is
+cap + ~16% including dispatch overhead — the +17% overshoot prior
+holds.
 
 ## Detached-line scratch purge and reconstruction (observed; expect it)
 
@@ -275,12 +287,21 @@ P-5 touch; SY-21's corpus fold rides the next no_go touch; check the
 SY provenance for others) — no ghost debt. Frontier the parent names
 for surveys: the near-critical regime (2^{v+1}-1)D < 2^A and
 non-anchored bodies bearing on the gap-criterion converse (CV1
-unchanged). FILING DEBT OPEN: FD-A/FD-B (two new leads on
-L568), FD-C (folding-fence fold-in on digit_fibre_count_estimate,
-additive sharpening), FD-D (door digests ride radio). The next
-EXPERIMENT's shortlist is pre-registered at the top of the F-sweep
-LEADS.md status section (F-1 battery first; a full pass fires the root
-breakthrough radio per the standing law). Prior standing state
+unchanged). FILING DEBT FD-A..FD-D CLEARED (see the ledger's FILING
+RECORD): leads/fibre_itinerary_intersection +
+leads/split_scale_repose filed on L568 with green evidence mains, the
+folding fence folded into digit_fibre_count_estimate with a committed
+evidence tree, door digests radioed to g2p (consumption to book on
+their reply). THE F-1 BATTERY PASSED IN FULL and the root
+breakthrough radio fired per the standing law (DE706AAD) — the
+identity chain stands battery-confirmed at every enumerable and
+decided row; the open kernel is the decorrelation mint (F-7 form,
+now known Δ-generic) and the pose queue stands: (iii)
+relation-desert, (iv) L647 Phi_j (twice-strengthened ground), (v) YAH
+stage-(b), plus the parent's near-critical/gap-converse frontier.
+The (a)-vs-(b) decider (01-T1) landed on (b): anchor-uniformity
+measured true at both enumerable rows — frequency-side frames are the
+spend target on the fair-share surface. Prior standing state
 (SY-sweep record): 2 worth-a-node (SY-7 composed_deep_head_cap route
 minted on L568, evidence green; SY-13 loudness_reformulation folded
 into structured_strata_closure). Before that: the
