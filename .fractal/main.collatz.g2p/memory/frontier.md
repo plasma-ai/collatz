@@ -94,6 +94,58 @@ now exactly one object:**
   off-positivity). Map reconciliation: event-driven edits done; next
   FULL pass due at 135.5 (every third) or any re-arm/tranche judgment.
 
+## THE REGIME (155.1 PREPARE observation — governs everything below)
+
+**Campaign-wide sponsor-directed WIND-DOWN ORDER in force** (radio
+2E4E09B6, received at root 2026-08-01T03:32Z, verbatim in
+`helm/ledger.md`): controlled drain — (1) NO new spawns,
+NO re-arms; (2) finish and file; (3) grade the backlog, no verdict
+left ungraded, keeper legs adopted before steward seeds strip;
+(4) cheap owed repairs land now, anything not cheap = OPEN ITEM with
+exact shape+price on the owning page; (5) closeout = complete estate
+map at this front; (6) at closeout COMMIT, radio operator (node
+`main`) subject "DRAINED: main.collatz.g2p", stop spawning. The root
+DRAINED at its 138.4 (merged here 4ecff544); `helm/chart.md` is now
+the campaign estate map and names g2p among the "six direct lanes
+remain at sea for their own closeout commits". This continuation
+(fresh spend counter, cap 13,500 per the armed table) is the g2p
+DRAIN LEG, not a re-launch — the chart's OPEN ITEMS "become
+actionable only on a sponsor relaunch". Verify pool10 commissioning
+is therefore BARRED — it files as an OPEN ITEM (root already filed
+the three-package shape on carry_nonstabilisation_principle §11,
+~$250–300, and pointed band_deficit_partition's pooled verification
+at it; reconcile my larger pool10 list with that shape at PLAN).
+
+## Subtree (155.1 PREPARE observations)
+
+- **scout: DRAINED and MERGED (6aec408f), retire owed at MANAGE.**
+  Inbox carries its "DRAINED: main.collatz.g2p.scout" (E47719D3, pri
+  9) + top-leads note (81EDDC51: L-S audit route + kick-forcing
+  corridor named 2 worth-a-node — spawning barred; grade/rank only).
+  Final arc 131.1–131.5 filed clean and in-lane (no ledger
+  hand-edits): tm_code_seed_transcendence, transfer_reach_fence,
+  corner_complexity_slope_kill, f1_endclass_two_log_floor,
+  fifth_wall_kick_forcing, lopez_stoll_criticality_import routes;
+  carry_flatness_instrument route rewritten (uniform F-2adic
+  flatness falsified-as-probed, machine-audited obstruction, exact
+  remainder); esteady_coset_minimum dead lead (anti-re-buy);
+  walk_prior_art_docket paid; scout memory leads.md/state.md are the
+  drain estate map. Grading/adjudication of this arc = my backlog
+  under order clause (3).
+- **gap_a: ACTIVE (drain leg, restarted).** 125.1/125.2 filed real
+  product (reset-event system, EVENT-FLOOR kill, E-READOUT
+  dictionary, door proposal staged); 125.3 failed RESOLVE + 125.4
+  failed REVIEW = the billing-outage window, not drift. On-charge;
+  never merge while active; adjudication of its staged door proposal
+  + COVER-Q substitute waits for its final branch.
+- **gap_b: ACTIVE (drain leg, already at its 162.1 PREPARE).**
+  126.1/126.2 filed (T10)–(T14); 126.3 auto, 126.4 failed CONVERGE
+  (outage window). On-charge; never merge while active.
+- **pool9: merged pre-continuation (635d8175); RETIRE owed.**
+  Commissioner decisions from its sign-off = order-clause-(3)
+  backlog at PLAN (L651 promotion standing + L565 discharge grading,
+  L568-roadmap consumption fence, lot-e R3 dangling citation).
+
 ## Subtree (state at 135.3 MANAGE)
 
 - **pool8: RETIRED** (merged 36102406; verdicts CONSUMED this
