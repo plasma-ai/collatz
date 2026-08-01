@@ -26,6 +26,11 @@ MUTATIONS = (
     ("rigidity", "ratio_scale_off_by_one", "the repetition scale is increased by one"),
     ("rigidity", "stratum_wrong_spread", "the k=1 spread is increased by one"),
     ("rigidity", "circle_drop_three", "the factor three is deleted from the circle law"),
+    ("rigidity", "case1_margin_off_by_one", "the d=1 k=2 margin loses one"),
+    ("rigidity", "case2_spread_drop_three", "the d>=2 k=2 spread loses its constant three"),
+    ("rigidity", "closed_form_wrong_scale", "the d=1 residue ladder is doubled"),
+    ("rigidity", "dichotomy_drop_branch_b", "the second zero-step branch is deleted"),
+    ("rigidity", "family_min_wrong_power", "the extremal-family minimum uses 3^k"),
 )
 
 

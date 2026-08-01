@@ -6,12 +6,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-07-31T22:00:10Z
+updated: 2026-08-01T00:16:32Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
 
 [[spine_potential/L315_reaching_one_iff_kills/_index|..]]
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency/]]: Tier-0 sufficiency lead. The orbit-free condition KA requires
+the power-of-three anchor representative Phi to escape on every abstract
+block word with expanding 3/2 scale and summable inverse scale; KC is the
+subcritical cycle-carry nonvanishing law. L683 and L325 supply the convergent
+reciprocal and inverse-scale ledgers; an exact one-step product derives the
+finite anchor bank and B1 pinch, so KA excludes every divergent positive
+orbit. KC excludes every nontrivial positive cycle via L260, and L315 gives
+Collatz. The narrower H2_V-only condition does not
+cover the L527 horn and is recorded as a failed certificate, not used.
+Section 10 records the converse: K_anchor is equivalent to the conjecture,
+so no strict weakening of either clause retains sufficiency, and each
+clause's truth cell is its original problem.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/bare_spine_composition/_index|bare_spine_composition/]]: Tier-0 lead: the bare-spine composition.  On any cofinal admissible (LC)
 spine the residue readings alone, with the fixed public rung data,

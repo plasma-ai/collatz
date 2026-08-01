@@ -5,7 +5,7 @@ Checks, all with Python's standard library and exact integers/rationals:
 
 * exhaustive cycle-carry census and cyclic-spread floor through p <= 18;
 * repetition-invariant spread ratios and a primitive-necklace census through
-  p <= 22, including the explicit attained upper bound 15/37;
+  p <= 24, including the explicit attained upper bound 15/37;
 * cylinder identity and 2-adic prefix convergence instances;
 * the three known 3n-1 twin cycles as exact zero-residue controls;
 * integer-power sign decisions, including a truncated-log control;
@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 from collections import defaultdict
 from fractions import Fraction
+from itertools import combinations
 import json
 from math import comb, gcd
 from pathlib import Path
@@ -516,7 +517,10 @@ def check_rigidity(p_cap: int, mutation: str | None = None) -> dict[str, object]
                 circle_congruences += 1
             circle_words += 1
 
+    k2_extension = check_k2_extension(mutation, p_cap < 24)
+
     return {
+        "k2_extension": k2_extension,
         "ratio": {
             "blocks": ratio_rows,
             "repetition_residue_checks": repetition_checks,
@@ -563,6 +567,192 @@ def check_rigidity(p_cap: int, mutation: str | None = None) -> dict[str, object]
                 "intrinsic_diameter": str(metric_intrinsic_diameter),
             },
         },
+    }
+
+
+
+def k2_word_with_gap(p: int, d: int) -> tuple[int, ...]:
+    return tuple(1 if i in (0, d) else 0 for i in range(p))
+
+
+def k2_closed_form_residues(p: int, d: int, mutation: str | None) -> list[int]:
+    delta = 2 ** p - 9
+    e = p - d
+    scale = 2 if mutation == "closed_form_wrong_scale" else 1
+    if d == 1:
+        out = [scale * 5 * 2 ** a for a in range(p - 2)]
+        out += [2 ** (p - 2) + 9, 2 ** (p - 1) + 3]
+    else:
+        out = [2 ** a * (3 + 2 ** d) for a in range(e)]
+        out += [2 ** a * (3 + 2 ** e) for a in range(d)]
+    return sorted(x % delta for x in out)
+
+
+def k2_predicted_spread(p: int, d: int, mutation: str | None) -> int:
+    if d == 1:
+        return 5 * 2 ** (p - 3) - 5
+    e = p - d
+    constant = 0 if mutation == "case2_spread_drop_three" else 3
+    return 2 ** (p - 1) + 3 * 2 ** (e - 1) - 2 ** d - constant
+
+
+def k2_predicted_margins(p: int, d: int, mutation: str | None) -> tuple[int, int]:
+    e = p - d
+    if d == 1:
+        constant = 6 if mutation == "case1_margin_off_by_one" else 7
+        return 9 * 2 ** (p - 3) - constant, 65 * 2 ** (p - 3) - 50
+    return (
+        2 ** (p - 1) + 15 * 2 ** (e - 1) - 5 * 2 ** d + 3,
+        7 * 2 ** (p - 1) + 111 * 2 ** (e - 1) - 37 * 2 ** d + 24,
+    )
+
+
+def check_k2_stratum(pmax: int, mutation: str | None) -> dict[str, object]:
+    closed = finite = 0
+    worst_kh1 = worst_sharp = None
+    worst_rho = None
+    for p in range(4, pmax + 1):
+        for d in range(1, p // 2 + 1):
+            bits = k2_word_with_gap(p, d)
+            if tuple_is_trivial(bits):
+                continue
+            delta, rs = rigidity_residues(bits)
+            spr = max(rs) - min(rs)
+            kh1, sharp = 5 * spr - 2 * delta, 37 * spr - 15 * delta
+            require(kh1 > 0 and sharp > 0, f"k=2 floor failed at p={p}, d={d}")
+            rho = Fraction(spr, delta)
+            worst_rho = rho if worst_rho is None else min(worst_rho, rho)
+            cell1, cell2 = (kh1, p, d), (sharp, p, d)
+            worst_kh1 = cell1 if worst_kh1 is None else min(worst_kh1, cell1)
+            worst_sharp = cell2 if worst_sharp is None else min(worst_sharp, cell2)
+            e = p - d
+            covered = (d == 1 and p >= 5) or (d >= 2 and e >= 5)
+            if covered:
+                closed += 1
+                require(sorted(rs) == k2_closed_form_residues(p, d, mutation),
+                        f"k=2 residue form failed at p={p}, d={d}")
+                require(spr == k2_predicted_spread(p, d, mutation),
+                        f"k=2 spread form failed at p={p}, d={d}")
+                require((kh1, sharp) == k2_predicted_margins(p, d, mutation),
+                        f"k=2 margins failed at p={p}, d={d}")
+            else:
+                finite += 1
+    require(worst_rho == Fraction(3, 7), f"k=2 minimum changed: {worst_rho}")
+    return {"period_cap": pmax, "closed_form_cells": closed,
+            "finite_exception_cells": finite, "min_KH1_margin": worst_kh1,
+            "min_KH1_sharp_margin": worst_sharp, "min_rho": str(worst_rho)}
+
+
+def check_k2_finite_complement() -> dict[str, object]:
+    cells = [(p, d) for p in range(4, 40) for d in range(1, p // 2 + 1)
+             if not tuple_is_trivial(k2_word_with_gap(p, d))
+             and not ((d == 1 and p >= 5) or (d >= 2 and p - d >= 5))]
+    require(cells == [(4, 1), (5, 2), (6, 2), (6, 3), (7, 3), (8, 4)],
+            f"k=2 finite complement changed: {cells}")
+    return {"cells": cells, "max_period": 8}
+
+
+def check_k2_window_dichotomy(pmax: int, mutation: str | None) -> dict[str, object]:
+    checked = branch_a = branch_b = 0
+    least = None
+    for p in range(2, pmax + 1):
+        for k in range(1, p):
+            if 2 ** p <= 3 ** k:
+                continue
+            for ones in combinations(range(p), k):
+                bits = tuple(1 if i in ones else 0 for i in range(p))
+                if tuple_is_trivial(bits):
+                    continue
+                delta, rs = rigidity_residues(bits)
+                m, spread = min(rs), max(rs) - min(rs)
+                bound = min(Fraction(m), Fraction(delta - m, 2))
+                require(spread >= bound, f"window dichotomy failed at {bits}")
+                checked += 1
+                for j, bit in enumerate(bits):
+                    if bit:
+                        continue
+                    if rs[j] == 2 * rs[(j + 1) % p]:
+                        branch_a += 1
+                    elif (rs[j] == 2 * rs[(j + 1) % p] - delta
+                          and mutation != "dichotomy_drop_branch_b"):
+                        branch_b += 1
+                    else:
+                        raise CheckFailure(f"zero-step dichotomy failed at {bits}, j={j}")
+                slack = Fraction(spread, delta) - Fraction(bound, delta)
+                least = slack if least is None else min(least, slack)
+    return {"period_cap": pmax, "words": checked, "branch_A": branch_a,
+            "branch_B": branch_b, "least_normalized_slack": str(least)}
+
+
+def k2_extremal_word(k: int) -> tuple[int, ...]:
+    return tuple([1, 1] + [0, 1] * (k - 2) + [0, 0])
+
+
+def check_k2_extremal_family(kmax: int, mutation: str | None) -> dict[str, object]:
+    rows = []
+    for k in range(2, kmax + 1):
+        bits = k2_extremal_word(k)
+        delta, rs = rigidity_residues(bits)
+        predicted = [2 ** (2 * k - 1) - 3 ** (k - 1), 2 ** (2 * k - 2)]
+        for t in range(k - 2):
+            predicted += [2 ** (2 * k - 3 - 2 * t) * 3 ** (t + 1),
+                          2 ** (2 * k - 4 - 2 * t) * 3 ** (t + 1)]
+        predicted += [2 * 3 ** (k - 1), 3 ** (k - 1)]
+        if mutation == "family_min_wrong_power":
+            predicted[-1] = 3 ** k
+        require(sorted(rs) == sorted(predicted), f"extremal residues failed at k={k}")
+        spr = max(rs) - min(rs)
+        sharp = 37 * spr - 15 * delta
+        require(sharp >= 0 and ((sharp == 0) == (k == 3)),
+                f"extremal sharpness failed at k={k}")
+        rows.append((k, str(Fraction(spr, delta)), sharp))
+    return {"kmax": kmax, "equality_cell": "k=3 only", "first": rows[:4],
+            "last": rows[-1]}
+
+
+def check_k2_stratified_probe(quick: bool) -> dict[str, object]:
+    specs = ((3, 20 if quick else 60, 1135 if quick else 34215, Fraction(15, 37), "110100"),
+             (4, 16 if quick else 40, 1804 if quick else 91374, Fraction(74, 175), "11010100"),
+             (5, 14 if quick else 30, 1980 if quick else 142484, Fraction(350, 781), "1101010100"))
+    rows = []
+    for k, pmax, expected_count, expected_rho, expected_word in specs:
+        count = 0
+        best = None
+        for p in range(k + 1, pmax + 1):
+            if 2 ** p <= 3 ** k:
+                continue
+            for rest in combinations(range(1, p), k - 1):
+                bits = tuple(1 if i in (0,) + rest else 0 for i in range(p))
+                if tuple_is_trivial(bits):
+                    continue
+                delta, rs = rigidity_residues(bits)
+                spr = max(rs) - min(rs)
+                require(5 * spr >= 2 * delta and 37 * spr >= 15 * delta,
+                        f"stratified floor failed at k={k}, p={p}, positions={rest}")
+                cell = (Fraction(spr, delta), p, "".join(map(str, bits)))
+                best = cell if best is None else min(best, cell)
+                count += 1
+        require(count == expected_count, f"stratified count changed at k={k}: {count}")
+        expected_bits = tuple(map(int, expected_word))
+        expected_delta, expected_rs = rigidity_residues(expected_bits)
+        expected_value = Fraction(max(expected_rs) - min(expected_rs), expected_delta)
+        require(best is not None and best[0] == expected_rho and best[1] == 2 * k,
+                f"stratified minimum changed at k={k}: {best}")
+        require(expected_value == expected_rho,
+                f"named stratified minimizer changed at k={k}: {expected_value}")
+        rows.append({"k": k, "period_cap": pmax, "anchored_sets": count,
+                     "least_rho": str(best[0]), "named_minimizer": expected_word,
+                     "lexicographically_first_minimizer": best[2]})
+    return {"rows": rows, "scope": "finite anchored one-position sets, not quotient classes"}
+
+
+def check_k2_extension(mutation: str | None, quick: bool) -> dict[str, object]:
+    return {
+        "stratum": check_k2_stratum(24 if quick else 60, mutation),
+        "finite_complement": check_k2_finite_complement(),
+        "window_dichotomy": check_k2_window_dichotomy(12 if quick else 14, mutation),
+        "extremal_family": check_k2_extremal_family(10 if quick else 40, mutation),
+        "stratified_probe": check_k2_stratified_probe(quick),
     }
 
 
@@ -874,6 +1064,11 @@ def parse_args() -> argparse.Namespace:
             "ratio_scale_off_by_one",
             "stratum_wrong_spread",
             "circle_drop_three",
+            "case1_margin_off_by_one",
+            "case2_spread_drop_three",
+            "closed_form_wrong_scale",
+            "dichotomy_drop_branch_b",
+            "family_min_wrong_power",
         ),
     )
     parser.add_argument("--skip-mutations", action="store_true", help=argparse.SUPPRESS)
@@ -885,7 +1080,7 @@ def main() -> int:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     selected = (args.only,) if args.only else CHECKS
     p_cap = 14 if args.quick else 18
-    rigidity_p_cap = 16 if args.quick else 22
+    rigidity_p_cap = 16 if args.quick else 24
     runners: dict[str, Callable[[], dict[str, object]]] = {
         "cycle": lambda: check_cycle(p_cap, args.mutation),
         "cylinder": lambda: check_cylinder(args.mutation),

@@ -33,13 +33,13 @@ python main.py /tmp/integrality-floor-output
 ```
 
 The default exhaustive base cycle census is \(p\le18\), while the independent
-primitive-necklace rigidity census reaches \(p\le22\); `--quick` lowers those
+primitive-necklace rigidity census reaches \(p\le24\); `--quick` lowers those
 caps to 14 and 16 respectively. Every comparison deciding a criticality sign
 uses integer powers. The displayed truncation \(1.5849\) occurs only in a
 control deliberately required to disagree with the exact decision at
 \((p,k)=(1054,665)\).
 
-`mutation_audit.py` is run by `main.py`. It plants thirteen defects across all
+`mutation_audit.py` is run by `main.py`. It plants eighteen defects across all
 five top-level checks and requires each mutated subprocess to fail through an
 exit-determining assertion. Generated JSON and Markdown live only under the
 chosen output directory and carry no evidentiary weight.

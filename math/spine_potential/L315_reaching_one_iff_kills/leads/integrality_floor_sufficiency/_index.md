@@ -602,6 +602,241 @@ residue scaling, the attained \(15/37\) upper bound, and Lemma S are recorded
 here only as author-recorded tier-0 candidate mathematics relative to this
 page's surveyed frontier.
 
+## 8b. A proved stratum at \(k=2\), and the census through \(p\le24\)
+
+**Lemma T (the \(k=2\) stratum).** Let \(p\ge4\) and let \(w\) be a nontrivial
+word of profile \((p,2)\), so \(\Delta=2^p-9>0\). Write the two cyclic gaps
+between the one-positions as \(\{d,p-d\}\) with \(1\le d\le p-d\), and put
+\(e=p-d\). Then \(w\) satisfies KH1 and \(\mathrm{KH1}^{\sharp}\).
+
+*Candidate proof.* The rotation class's carries are read off (1) directly. A
+rotation carrying one-positions \(a<b\) has \(c=3\cdot2^a+2^b\), because exactly
+one one follows position \(a\); the rotations with \(b-a=d\) give
+\(2^a(3+2^d)\) for \(0\le a<e\), and those with \(b-a=e\) give
+\(2^a(3+2^e)\) for \(0\le a<d\). That is all \(p\) rotations.
+
+*Case \(d\ge2\) and \(e\ge5\).* The largest carry is
+\(2^{e-1}(3+2^d)=2^{p-1}+3\cdot2^{e-1}\), and
+\(2^{p-1}+3\cdot2^{e-1}<2^p-9\) because \(2^{e+d-1}\ge4\cdot2^{e-1}\) and
+\(2^{e-1}\ge16>9\). Hence every carry is already canonical, so
+
+\[
+\operatorname{spr}_\Delta(w)=2^{p-1}+3\cdot2^{e-1}-2^d-3,
+\]
+
+the minimum being \(3+2^d\). The two margins are then exactly
+
+\[
+5\operatorname{spr}_\Delta-2\Delta=2^{p-1}+15\cdot2^{e-1}-5\cdot2^d+3,
+\qquad
+37\operatorname{spr}_\Delta-15\Delta
+=7\cdot2^{p-1}+111\cdot2^{e-1}-37\cdot2^d+24,
+\]
+
+and both are positive: \(2^{p-1}=2^{d+e-1}\ge16\cdot2^d>5\cdot2^d\) gives the
+first, and \(7\cdot2^{p-1}\ge112\cdot2^d>37\cdot2^d\) the second.
+
+*Case \(d=1\), \(p\ge5\).* Here \(e=p-1\) and the carries are \(5\cdot2^a\) for
+\(0\le a\le p-2\) together with \(2^{p-1}+3\). Exactly one carry exceeds the
+conductor: \(5\cdot2^{p-2}-\Delta=2^{p-2}+9\), while \(5\cdot2^{p-3}+9<2^p\) and
+\(2^{p-1}+3<2^p-9\) for \(p\ge5\). So the canonical residues are
+
+\[
+\{5\cdot2^a:0\le a\le p-3\}\cup\{2^{p-2}+9\}\cup\{2^{p-1}+3\},
+\]
+
+with maximum \(5\cdot2^{p-3}\) (it exceeds \(2^{p-1}+3\) because
+\(2^{p-3}>3\)) and minimum \(5\). Hence
+\(\operatorname{spr}_\Delta=5\cdot2^{p-3}-5\) and
+
+\[
+5\operatorname{spr}_\Delta-2\Delta=9\cdot2^{p-3}-7>0,
+\qquad
+37\operatorname{spr}_\Delta-15\Delta=65\cdot2^{p-3}-50>0 .
+\]
+
+*Remaining cells.* The two cases leave only \(p=4\) at \(d=1\) and \(d\ge2\)
+with \(e\le4\), i.e. \(p\le8\) throughout: the six pairs
+\((p,d)\in\{(4,1),(5,2),(6,2),(6,3),(7,3),(8,4)\}\) —
+\((4,2)\) is the trivial word \(1010\), which K0's quantifiers exclude. Each of
+the six is verified by direct exact enumeration. \(\square\)
+
+Two exact consequences worth recording. The smallest KH1 margin anywhere on the
+\(k\le2\) strata is \(1\), attained at \(p=4\), \(d=1\) (the word \(1100\),
+\(\Delta=7\), \(\operatorname{spr}_\Delta=3\)) — the same corner the base census
+records as its worst floor cell — and the smallest normalized spread on the
+whole \(k=2\) stratum is \(\rho=3/7\). Since \(3/7>15/37\) by the integer
+comparison \(3\cdot37=111>105=15\cdot7\), the whole \(k\le2\) region sits
+strictly above the \(15/37\) obstruction value: the census infimum \(15/37\)
+is a \(k=3\) phenomenon, carried by \(001101\), not a \(k\le2\) one.
+
+**Census extension.** An independent primitive-necklace census reaches
+\(p\le24\): the per-period eligible counts match the exact
+Möbius/binomial primitive-necklace formula at every period, the totals are
+326,419 at \(p=23\) and 645,920 at \(p=24\) (1,320,953 through \(p\le24\)),
+there is no KH1 and no \(\mathrm{KH1}^{\sharp}\) violation, and the census
+infimum is still exactly \(15/37\) at \(001101\). With Lemma R this covers every
+word through period 24. Consequently no realized word separating KH1 from
+\(\mathrm{KH1}^{\sharp}\) exists below period 25: a separating witness, if one
+exists at all, needs \(p\ge25\). This is finite evidence only and promotes
+nothing to a universal statement.
+
+**Scope and honesty.** Lemma T proves KH1 and \(\mathrm{KH1}^{\sharp}\) on the
+strata \(k\in\{1,2\}\) for every period, and the census proves them on every
+word through period 24. Both leave the universal statements open — the open
+truth question lives at \(k\ge3\) with \(p\) unbounded, exactly where the
+\(15/37\) obstruction value is attained. Nothing here touches KH2, and the
+certificate (13) is unchanged. No priority is claimed: the two-one carry
+\(3\cdot2^a+2^b\) is immediate from the Böhm--Sontacchi cycle-rational
+convention, and the case analysis is elementary; only its use as a proved KH1
+stratum is recorded here.
+
+**Bar-1 audit.** Every quantifier in Lemma T ranges over periods, gaps,
+conductors \(2^p-9\), canonical residues, and their spreads. No orbit, no
+starting integer, and no anchored effective estimate enters the statement, the
+proof, or the evidence.
+
+**Extremal family and stratified probe (finite evidence).** Beyond the all-\(k\)
+census, the low-\(k\) strata can be pushed much further by enumerating rotation
+classes through their one-position sets containing \(0\). Doing so gives, with
+no KH1 and no \(\mathrm{KH1}^{\sharp}\) violation anywhere:
+
+| stratum | periods scanned | anchored one-position sets | least \(\rho\) | minimizer |
+| --- | --- | --- | --- | --- |
+| \(k=3\) | \(p\le60\) | 34,215 | \(15/37\) | \(110100\) at \(p=6\) |
+| \(k=4\) | \(p\le40\) | 91,374 | \(74/175\) | \(11010100\) at \(p=8\) |
+| \(k=5\) | \(p\le30\) | 142,484 | \(350/781\) | \(1101010100\) at \(p=10\) |
+
+Every minimizer is a member of one family: \(w_k=1\,1\,(0\,1)^{k-2}\,0\,0\) of
+length \(2k\), conductor \(\Delta_k=4^k-3^k\). Its exact spreads are \(3\), \(15\),
+\(74\), \(350\), \(1562\), \(\ldots\), and for \(4\le k\le40\) they obey the exact
+closed form
+
+\[
+\operatorname{spr}_{\Delta_k}(w_k)=2^{2k-1}-2\cdot3^{k-1},
+\qquad
+37\operatorname{spr}_{\Delta_k}-15\Delta_k=\tfrac72\,4^k-29\cdot3^{k-1}>0 ,
+\]
+
+so \(\rho(w_k)\) increases strictly in \(k\) on \(3\le k\le40\) and tends to
+\(1/2\). The family therefore attains \(\mathrm{KH1}^{\sharp}\) with equality at
+exactly one member, \(k=3\), \(w_3=110100\sim001101\): within this family the
+\(15/37\) value is an isolated minimum rather than the start of a descending
+trend. That is finite evidence, not a proof; the truth question for
+\(\mathrm{KH1}^{\sharp}\) now has a sharp target — show
+\(\rho(w)\ge15/37\) for all nontrivial subcritical \(w\), with equality only on
+the rotations and repetitions of \(001101\).
+
+**Lemma U (window dichotomy).** Let \(w\) be nontrivial subcritical, let
+\(m=\min_jr_j(w)\), and write \(s=\operatorname{spr}_\Delta(w)\). Then
+
+\[
+s\ \ge\ \min\Bigl(m,\ \frac{\Delta-m}{2}\Bigr).
+\]
+
+*Candidate proof.* A subcritical word has at least one \(0\) letter (an all-ones
+word has \(2^p<3^p\)). Fix \(j\) with \(w_j=0\). By (12), \(2r_{j+1}\equiv
+r_j\pmod\Delta\) with both residues in \([0,\Delta)\), so either
+\(r_j=2r_{j+1}\) or \(r_j=2r_{j+1}-\Delta\). In the first case
+\(r_j-r_{j+1}=r_{j+1}\ge m\) while \(r_j-r_{j+1}\le s\), giving \(m\le s\). In
+the second, \(r_{j+1}-r_j=\Delta-r_{j+1}\le s\) forces
+\(r_{j+1}\ge\Delta-s\), and \(r_{j+1}\le m+s\) then gives
+\(m+2s\ge\Delta\). \(\square\)
+
+The bound is unconditional and orbit-free, and it is what a KH1 violator has to
+survive: if \(5s<2\Delta\) then either \(m\le s<2\Delta/5\) — the residues cluster
+near the bottom of the conductor — or \(m\ge\Delta-2s>\Delta/5\), with every
+residue then confined to \([\Delta-2s,\Delta)\). It does not by itself give the
+\(2/5\) floor (its least slack over \(s\) is \(1/7\) of the conductor, at
+\(w=1100\)), and no sentence here claims otherwise. Exact check: the inequality
+holds on all 26,405 nontrivial subcritical words through \(p\le14\), with
+119,022 branch-A and 68,947 branch-B zero-steps observed.
+
+A companion exact identity, from summing (12) around the rotation cycle: writing
+\(2r_{j+1}=3^{w_j}r_j-\varepsilon_j\Delta\) and
+\(A=\sum_{w_j=1}r_j\), \(B=\sum_{w_j=0}r_j\),
+
+\[
+A-B=\Delta\sum_j\varepsilon_j ,
+\]
+
+since \(2\sum_jr_j=3A+B-\Delta\sum_j\varepsilon_j\). Verified on all 112,876
+nontrivial subcritical words through \(p\le16\), where
+\(\varepsilon_j\in\{-1,0\}\) at a \(0\) letter and \(\varepsilon_j\in\{-1,0,1,2\}\)
+at a \(1\) letter. So the signed carry-residue sum is an exact multiple of the
+conductor — a second unconditional constraint on any hypothetical violator.
+
+**Lemma W (the extremal family, closed form).** For \(k\ge2\) let
+\(w_k=1\,1\,(0\,1)^{k-2}\,0\,0\), of length \(p=2k\) with \(k\) ones and
+conductor \(\Delta_k=4^k-3^k\). Its canonical carry residues are exactly
+
+\[
+r_0=2^{2k-1}-3^{k-1},\quad r_1=2^{2k-2},\quad
+r_{2+2t}=2^{2k-3-2t}3^{t+1},\quad r_{3+2t}=2^{2k-4-2t}3^{t+1}
+\ (0\le t\le k-3),
+\]
+\[
+r_{2k-2}=2\cdot3^{k-1},\qquad r_{2k-1}=3^{k-1}.
+\]
+
+Hence \(\min_jr_j=3^{k-1}\),
+\(\max_jr_j=\max\bigl(2^{2k-1}-3^{k-1},\,3\cdot2^{2k-3}\bigr)\) — the first
+argument winning exactly for \(k\ge4\), by \(2^{2k-3}>3^{k-1}\iff(4/3)^{k-1}>2\)
+— and therefore
+
+\[
+\operatorname{spr}_{\Delta_k}(w_k)=
+\begin{cases}
+3\cdot2^{2k-3}-3^{k-1},&k\in\{2,3\},\\
+2^{2k-1}-2\cdot3^{k-1},&k\ge4,
+\end{cases}
+\qquad
+37\operatorname{spr}-15\Delta_k=
+\begin{cases}
+6,&k=2,\\
+0,&k=3,\\
+\tfrac72 4^k-29\cdot3^{k-1}>0,&k\ge4 .
+\end{cases}
+\]
+
+**Consequently \(\rho(w_k)\ge15/37\) for every \(k\), with equality exactly at
+\(k=3\)** — i.e. exactly at \(w_3=110100\), a rotation of \(001101\).
+
+*Candidate proof.* Anchor: the one-positions of \(w_k\) are \(0,1\) and the odd
+\(2t+1\) for \(1\le t\le k-2\), so by (1)
+\(c_{w_k}=3^{k-1}+2\sum_{t=0}^{k-2}3^{k-2-t}4^t=2^{2k-1}-3^{k-1}\), which is
+below \(\Delta_k\) (equivalent to \(2\cdot3^{k-1}<2^{2k-1}\)) and hence equals
+\(r_0\). Each listed value is likewise below \(\Delta_k\). It remains to check the
+rotation recurrence \(2r_{j+1}=3^{w_j}r_j-\varepsilon_j\Delta_k\) at each step,
+which is pure algebra: at \(j=0\) (letter 1),
+\(3r_0-2r_1=3\cdot2^{2k-1}-3^k-2^{2k-1}=\Delta_k\); at \(j=1\) (letter 1),
+\(3r_1=3\cdot2^{2k-2}=2r_2\); at \(j=2+2t\) (letter 0), \(r_{2+2t}=2r_{3+2t}\);
+at \(j=3+2t\) with \(t\le k-4\) (letter 1),
+\(3r_{3+2t}=2^{2k-4-2t}3^{t+2}=2r_{4+2t}\); at the last one letter
+\(j=2k-3\), \(r_{2k-3}=4\cdot3^{k-2}\) and \(3r_{2k-3}=4\cdot3^{k-1}=2r_{2k-2}\);
+at \(j=2k-2\) (letter 0), \(r_{2k-2}=2r_{2k-1}\); and closing the cycle at
+\(j=2k-1\) (letter 0), \(2r_0-r_{2k-1}=2^{2k}-3\cdot3^{k-1}=\Delta_k\). Every
+\(\varepsilon_j\in\{-1,0,1\}\) as required, so the list is the residue cycle.
+\(\square\)
+
+This makes the \(15/37\) value's status exact rather than empirical: the very
+family that caps every universal floor constant at \(15/37\) satisfies the sharp
+floor \(\mathrm{KH1}^{\sharp}\) at every one of its members, with equality at a
+single one. The remaining open question is unchanged — whether some word outside
+this family dips below \(15/37\) — and Lemma W does not answer it.
+
+**Lemma U\(''\) (run-length sharpening).** If \(w\) has a cyclic run of \(z\)
+consecutive zero letters, then \((2^z-1)m\le s\) or \(m+2s\ge\Delta\).
+*Proof.* Along the run, each step is \(r_j=2r_{j+1}\) or
+\(r_j=2r_{j+1}-\Delta\); if any step takes the second branch the argument of
+Lemma U gives \(m+2s\ge\Delta\), and if all \(z\) take the first then
+\(r_{j}=2^zr_{j+z}\), so \(r_j-r_{j+z}=(2^z-1)r_{j+z}\ge(2^z-1)m\) while
+\(r_j-r_{j+z}\le s\). \(\square\)
+So a KH1 violator with a long zero run must have an extremely small least
+residue: \(m\le s/(2^z-1)<2\Delta/\bigl(5(2^z-1)\bigr)\), or else every residue
+lies in \([\Delta-2s,\Delta)\). Checked exactly on all 26,405 nontrivial
+subcritical words through \(p\le14\), no violation.
+
 ## 9. Truth domains
 
 The two prongs are independently decidable research targets.

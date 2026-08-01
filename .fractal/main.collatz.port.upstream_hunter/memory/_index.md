@@ -1,6 +1,8 @@
 ---
 name: memory
-desc: ...
+desc: |
+  The upstream hunter's private brain: the audit ledger and the standing
+  state of the candidate hunt.
 tags: []
 sources: []
 created: 2026-07-31T18:24:48Z
