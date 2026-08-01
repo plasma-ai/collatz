@@ -25,6 +25,12 @@
   whole, namely `_index.md`, `evidence/_index.md`,
   `evidence/compatibility_transport_check.py`,
   `evidence/independent_transport_audit.py`, and `evidence/main.py`.
+- **Fifth frozen subject (WELDLOT, two-page child lot):**
+  `math/spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/`
+  whole (`_index.md`, `evidence/`, and `evidence/fpt/`) and
+  `math/spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/`
+  whole (`_index.md`, `evidence/`, `evidence/util/`, and
+  `evidence/certificates.json`).
 - **Frozen mint-fidelity baseline:**
   `math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index.md`,
   `math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/derivation.md`,
@@ -46,6 +52,11 @@
   L577, L578, and L600 statement pages listed above were re-read for this row.
   The batch-internal `anchor_free_zone/_index.md` was read separately at the
   pin.
+- **WELDLOT citation surfaces:** the L577 and L600 cards listed above were
+  re-read path-specifically at the pin; the Krasikov--Lagarias PDF's named
+  library path was checked for existence only. The cited uncarded leads and
+  routes were classified from the two subject pages and were not opened, per
+  the sealed-verifier fence.
 - **Frozen ledger context:** `math/lemmas.md` at the pin.
 - **Governing audit pages read:** `wiki/nodes/verify.md` (report contract and
   canonical checklist), `wiki/approach_vetting.md` (dedupe-before-testing),
@@ -72,6 +83,11 @@
   checker/aggregator mutation battery, static arithmetic/scope inventory,
   saturation family, exact rerun commands, named failing inputs, and captured
   outputs.
+- **Fifth independent harness:**
+  `.fractal/main.collatz.g1.verify_reach_wave/harness/WELDLOT/`, containing
+  the forward-absolute orbit/census oracle, explicit-forward reverse-tree
+  oracle, checker mutation battery, scope audit, saturation family, exact
+  rerun commands, named failing inputs, and captured outputs.
 
 ## Independence
 
@@ -98,6 +114,9 @@ The four isolation facts were read from command output, not inferred.
    into `tmp/execute/pin_carrystrip_124_3`: its 227-line page, 40-line evidence
    index, and the 417-, 244-, and 64-line Python files. Citation pages were read
    only by path-specific `git show` at the pin and parent tip.
+   For WELDLOT a fresh path-scoped `git archive` extracted only the two named
+   child directories into `tmp/execute/pin_124_4`; all statement, evidence,
+   and certificate bytes used for that row came from this extraction.
 4. **Radio isolation.** Before any feed read, auto-wired subscription rows 365
    and 366 were removed. At first PLAN and again at EXECUTE,
    `fractal radio subs --json` printed `[]`. The inbox metadata printed
@@ -127,6 +146,16 @@ the universal proof), `720CA380` (absent proof artifact named by the checker),
 (ungated computed results), `71E65A37` (nested-PASS aggregator bypass),
 `2F875496` (failed batch-internal edge), and `344B7AFE` (L600 dependency dual
 reading). The unwatched L328 lower-bracket clause was sent as `45D217EC`.
+WELDLOT findings were sent outbound as `4EB56D3D` (false exact-arithmetic
+scope and certificate inventory), `7A93961F` (232-billion frontier coverage
+gap), `E585BB71` (tautological prefix-length checker), `2B9D50CE` (filed
+depth-1900 timeout failure), `94BBDED1` (the exact seed-737 designed-chain
+counterexample), `FEC2AD3C` (53-versus-55 check inventory), and `A345E599`
+(the initial independent census report).  The exact record-post-tape
+counterexample was sent as `1BE62014`; `BDEC67E3` explicitly superseded
+`A345E599`'s mislabeled dictionary with the corrected census diagnosis and
+three counterexamples. The first-beam
+timeout, with the second beam's successful contrast, was sent as `AE38A507`.
 The inbox remained `0 unread (0 total)` with no arrival UUIDs, and the
 subscription table remained `[]` throughout the row.
 
@@ -1480,6 +1509,406 @@ coefficient fragment, and intended nonexceptional L328 comparison survived
 independent exact re-derivation.  Those surviving fragments do not repair the
 whole pinned page and evidence package.
 
+## WELDLOT (a) Restatement
+
+The row is the whole of two pinned lead packages, not merely their named
+theorem displays.
+
+The **weld-deficit page** works with the positive shortcut orbit, absolute
+anchor score \(B_r=3d_r-2r\), potential
+\(\Phi_k=(x_k+1)^3/4^k\), and L577's pd/clearance vocabulary.  It asserts the
+strict \(27/32\) odd-step and \(2/27\) even-step contractions and
+\(2^{B_k}\leq\Phi_k\).  THEOREM FC says that a finite word ending even is a
+complete weld certificate when its finite suffix records clear (V), two of
+them are after the tape horizon, and its affine upper endpoint crosses below
+their least score.  Its completeness paragraph says every actual witness has
+such a finite certificate, and its inhabitation test is
+\(0<R_N<2^\beta\), equivalently
+\(\Delta=N-\operatorname{bitlength}(R_N)\geq N-\beta\).
+
+The page records that the older all-anchors-pd block grammar is sufficient but
+not complete, with non-pd clocks for seeds 655961 and 7429887.  On that
+special grammar it claims
+
+\[
+D(V)=\left\lfloor\frac{V+5}{3}\right\rfloor,
+\qquad \Delta\geq3D(V)+3\geq V+6,
+\]
+
+and gives exact uninhabited syntactic shapes through \(V=200\).  FACT A says
+the first pd anchor of an odd seed is the earliest global maximum of \(B_k\).
+The record-post-tape dichotomy says the weld test then starts with the first
+two pd anchors, and the prose further says this branch has compliant-prefix
+length exactly two.  FACT B gives
+
+\[
+d^*\geq\left\lceil\frac{2\beta+4}{3}\right\rceil,
+\qquad
+\Delta\geq r^*+d^*-\beta>\frac{2\beta+3}{3}.
+\]
+
+THEOREM DL-U removes the special grammar: for the first two post-tape pd
+anchors \(p<p'\), they are consecutive in the pd list,
+\(a_p\geq\lceil(V+1)/5\rceil\), \(a_{p'}\geq D(V)\), and
+\(\Delta\geq\lceil(V+1)/5\rceil+1+D(V)\).  The remaining page surfaces are
+the 21-threshold least-witness table, the claimed exhaustive and dry
+envelopes, the exact least-squares seed-cost line, the measured density law
+and its heuristic crossing discussion, the L600 Mersenne-tail lower bound,
+the executed frontier and odd-seed reduction, the complete correlation
+question, evidence promises, fences, and owner-grade prose.
+The page labels THEOREM FC, FACT A, FACT B, and THEOREM DL-U as candidate
+proofs and its finite sweeps as computational evidence; this audit preserves
+those scopes rather than silently promoting them.
+
+The **rooted-growth page** first asserts the exact run-sequence recursions
+
+\[
+Q_i=\max(0,N_{i+1}-2g_i),\qquad
+N_i=\max(3\Delta_i,Q_i-2\Delta_i),
+\]
+
+with pd iff \(Q_i\leq5\Delta_i\) and harmlessness iff
+\(Q_i>\min(5\Delta_i,V)\).  It then claims, for the finite designed word
+\((1^D0)^m\), that every designed anchor has \(Q=3D-2\) and \(N=3D\)
+“for every \(m\), unconditionally.”  It records the exact \(n_{24},n_{25}\),
+and \(n_{26}\) witnesses, the blockers \((33,25,26)\) and \((0,12,27)\), and
+settlement through \(V=26\).  There is no \(V=27\) witness certificate at the
+pin: the page explicitly calls \(V=27\) the first unresolved threshold, which
+is a scope note rather than a finding.
+
+THEOREM K-path says a qualified reverse path of length \(h\), ending below
+\(2^h\), transfers two compliant root-future anchors past the seed tape.
+The two-register guard lemma gives a sound, possibly incomplete, reverse
+pruning rule.  THEOREM K-count says that more than
+\(\sum_{j=0}^{L}\binom hj\) qualified paths, where
+\(L=\lfloor\log_3a\rfloor\), force a K-path leaf.  The page also states the
+ternary-digit-loss and one-sided-saturation obstructions, one exhaustive
+rooted probe and two non-exhaustive beams, the width identity
+
+\[
+E_{h+1}=E_h+A_h,
+\qquad
+O_{h+1}=\#\{x\in\text{layer}_h:x\equiv2\pmod3\},
+\]
+
+and the conditional freeze theorem.  At the named root and \(V=26\), it
+records absorption at depth 68, \(A_h=0\) from 58, frozen even count 22079,
+width in \([33079,33220]\) through 120, and an all-depth K-count corollary.
+Its evidence inventory, six fences, sign-site, and relation block are also
+part of the subject.  The page labels K-path, K-count, the guarded-undercount
+lemma, the width identity, and the freeze theorem as candidate proofs, and its
+enumerated rooted frontier as computational evidence.
+
+## WELDLOT (b) Checklist
+
+Each label below is quoted from the canonical checklist.
+
+1. **“almost all” quietly upgraded to “all” — no literal upgrade of that
+   form.**  The density section overreaches for a different reason below.
+2. **induction that presupposes termination — not applicable.**  FC's
+   contraction is valid for an infinite positive orbit; the finite evidence
+   commands explicitly stop at 1 only on their named finite seeds.
+3. **probabilistic or averaging heuristics presented as proofs — finding.**
+   The bold record-post-tape route wall treats an author-recorded marginal law and an
+   assumed constant bit cost per link as establishing that the branch “does
+   not beat” the ordinary one.  The density paragraph likewise turns five
+   finite regression windows into “the linear model is excluded,” although a
+   statistical first-witness prediction is not a deterministic exclusion.
+   The final parenthesis calls the density criterion heuristic, but it does
+   not retroactively prove those consequence sentences.
+4. **circular use of a statement equivalent to Collatz — no instance found.**
+   Both pages repeatedly fence L527 as open; K-path and FC are finite
+   implications, not assumed global existence.
+5. **exceptional sets dropped from density arguments — finding on the density
+   prose.**  The fitted law has neither a proved population model nor an
+   exceptional-set analysis, so “precisely when (c(V)<1)” cannot be read as
+   an existence theorem.  On the page's expressly heuristic reading it is not
+   a theorem, but then it cannot support the route-wall consequences.
+6. **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers
+   — no silent crossing found.**  FC keeps the residue inhabitation inequality,
+   and FACT B's extra (d^*) bits follow from an odd-coefficient congruence.
+7. **finite verification (~2^71) cited as more than base-case coverage —
+   findings.**  A finite designed prefix is promoted to an unconditional
+   future-clearance formula and is false at seed 737.  The claimed
+   (2.32\cdot10^{11}) dry boundary exceeds the committed driver's
+   (2\cdot10^{11}) endpoint; the density tables have no committed producer.
+8. **convergence of a relaxed or averaged system standing in for the actual
+   orbit — not applicable to FC, FACT A/B, DL-U, K-path, K-count, or freeze.**
+   The density fit is explicitly observational, not a valid substitute for
+   those exact orbit statements.
+9. **Model-class transport instead of entailment — not applicable.**  No
+   axiom-system extension is classified.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    — finding.**  The designed-chain sentence says “for every (m),
+    unconditionally” while ignoring the continuation; seed 737 refutes it.
+    The density extrapolation to arbitrary (V) is also not supplied by its
+    five bitlength windows.
+11. **Consequence sentences are claim surfaces — findings.**  The designed
+    compliance consequence is false; seed 775835 refutes the
+    exact-prefix-length-two sentence and its checker is tautological; the
+    record-post-tape pricing wall and density
+    exclusions exceed their inputs; and the all-depth pigeonhole checker uses
+    a hardcoded finite measured width as though it were a global cap.  The last
+    corollary is repairable from the freeze theorem by comparing the binomial
+    increments with the linear upper bound, but that comparison is absent.
+12. **Sequence quantifiers carry inventory bounds in the claim text —
+    finding.**  The page's prefix-length census names odd seeds below three
+    million but not a threshold or whether one seed is counted once or once
+    per threshold.  Its table is the index of the second post-tape anchor at
+    threshold zero, with the seven index-2 seeds silently omitted—not the
+    actual compliant-prefix length it names.
+    FC's (N,\beta,t) inventory and the fixed-root probe scopes are otherwise
+    explicit.
+13. **Reproducibility notes are claims — multiple findings.**  The fpt index
+    says 53 checks while its fresh stdout has 55; the rooted index says six
+    certificates while the JSON and checker have seven; fpt's claimed exact
+    integer arithmetic uses true division in four verdict-bearing sites; the
+    three-million prefix census, density tables, and 200-to-232-billion dry
+    segment lack committed reproducers.  The filed 600-second depth-1900
+    command and first beam command both timed out here; the second beam
+    completed.  Fast commands and the other bounded utilities are itemized in
+    part (d).  The weld page's cross-reference says the rooted construction
+    reaches only threshold 25 whereas the rooted page reaches 26; this is a
+    stale but logically true underclaim, not a refutation.
+14. **Verdict words spelled in full — not applicable to the frozen leads.**
+    They contain no verifier verdict; this report uses the full word.
+15. **Certified-bracket functions fail loudly — no defect found.**  The exact
+    floor-logarithm and power comparisons are uncapped integer loops; no
+    returned cap artifact is treated as a certificate.
+16. **A harness leg with no failing input is decoration — finding.**  In
+    `fpt/main.py`, `max_threshold` returns at `seen == 2`; for a
+    record-post-tape seed this makes the returned index identically two and
+    never asks whether a third pd anchor clears the same (V).  Thus the
+    subsequent `all(p == 2 ...)` check cannot test its advertised clause;
+    seed 775835 is an input on which the clause is false but the leg stays
+    green.
+    All ordinary false-declaration mutations in the four fast checkers did
+    exit nonzero.  Every independent harness leg has the named failing input
+    documented in its README.
+
+Pointed-elsewhere checks (not substituted for checklist items): the density
+significance prose has no committed ensemble producer or merged-orbit
+deduplication record, so the dedupe-before-testing discipline supplies it no
+warrant.  The evidence-tests-its-own-clauses discipline fails on the
+tautological prefix leg, prefix census, density tables, 232-billion endpoint,
+and the two inventory statements.  Generalizing the catch across both pages
+found no hardcoded top-level PASS: witness, arithmetic, certificate, freeze,
+and control mutations all made their owning script exit nonzero.
+
+## WELDLOT (c) Weakest steps
+
+1. **The record-post-tape dichotomy fails.**  Seed 775835 has bitlength 20
+   and its first pd anchor is at clock 20, so it is record-post-tape.  At each
+   of \(V=1,2,3\), however, its compliant pd prefix has three anchors
+   \((r,d,Q)=(20,17,5),(42,5,4),(48,2,10)\), all post-tape.  The page says
+   every such witness has prefix length exactly two.  Returning when the
+   second post-tape anchor is first seen proves only that its placement index
+   is two; it says nothing about later compliant pd anchors.
+2. **The rooted designed-chain consequence fails.**  A finite prefix fixes
+   depths and gaps but not \(N_{i+1}\), hence not \(Q_i\).  For seed 737,
+   the first ten parities are
+   \(10\,10\,11111\,0\).  Thus the first two anchors form
+   \((1^1 0)^2\), but the next anchor has depth 5.  Direct absolute suffix
+   maxima give
+
+   \[
+   (r,d,Q,\mathrm{pd})=(0,1,9,\mathrm{false}),
+   (2,1,13,\mathrm{false}),
+   (4,5,4,\mathrm{true}),
+   \]
+
+   and \(N_0=7,N_1=11\), not \(Q=1,N=3\).  The recursion itself is exact;
+   the false step is substituting \(N_{i+1}=3D\) without a continuation or
+   no-hijack hypothesis.
+3. **The core weld lemmas otherwise survive re-derivation.**  The potential
+   ratios are exactly (27/32) and at most (2/27), so FC's affine upper
+   endpoint controls every later score.  Its completeness extension is valid
+   because the virtual upper endpoint follows the same branch contractions.
+   FACT A follows from (B_{r+i}=B_r-5i) in an odd run and
+   (B_j=-2j<B_r) at later even clocks.  In FACT B, the length-(r^*)
+   cylinder plus (x_{r^*}\equiv-1\pmod{2^{d^*}}) fixes one seed class
+   modulo (2^{r^*+d^*}) because the affine coefficient is odd.  For DL-U,
+   the future suffix maximum is attained first at the next pd anchor, giving
+   (Q_p=3a_{p'}-2\tau); its displayed bounds then follow.  The independent
+   three-million sweep found no failure of these clauses.
+4. **K-path/K-count/freeze survive, with a filed-proof repair.**  Future-only
+   (D_3) makes K-path invariant under prepending; the positive carry and
+   word count prove K-count.  In the freeze induction, an odd inverse of an
+   even (x) exits at (x), while an odd inverse of odd (x) has the same
+   exit as (x); the latter exit has (D_3=0) by the current odd node's
+   clearance hypothesis, not merely because it occurs at a smaller reverse
+   depth.  Once depth 68 is absorbed, (E_h=22079) and width is linear.  To
+   repair the all-depth corollary, compare
+   (B_h=\sum_{j\le43}\binom hj) with the exact finite layers through 68;
+   thereafter (B_{h+1}-B_h=\sum_{j\le42}\binom hj>22079), so the already
+   enormous gap only grows.  The pinned checker instead hardcodes 33220 as a
+   global-looking cap and does not make this comparison.
+
+## WELDLOT (d) Strongest attack
+
+The strongest mathematical attack is seed 775835: it directly refutes the
+named record-post-tape dichotomy, while the author's supposedly corresponding
+check is incapable of seeing the third anchor.  The calculation uses a full
+integer orbit and explicit suffix maxima, not an approximation.  Seed 737 is
+a second independent counterexample: its ten exact shortcut steps and the
+resulting complete anchor list directly falsify the rooted page's
+unconditional designed-chain sentence.
+
+The independent forward-absolute oracle then exhaustively scanned every odd
+seed in ([1,3000000)).  It reproduced the 16 record-post-tape seeds and 7
+record-post-tape witnesses, the least seeds through (V=10), the named
+non-pd clocks, all tested DL-U clauses, the three rooted witness rows and both
+blockers.  It also identified the census error exactly.  At threshold zero,
+the page's displayed table is the index at which the **second post-tape** pd
+anchor is first reached:
+
+\[
+\{2{:}7,3{:}2452,4{:}11662,5{:}25016,6{:}30899,7{:}25602,
+8{:}14726,9{:}5995,10{:}1657,11{:}249,12{:}25\}.
+\]
+
+The page silently drops the \(2{:}7\) bin and calls what remains a
+“prefix-length census.”  Actual compliant-prefix length at each seed's
+maximum positive threshold instead gives
+
+\[
+\{2{:}4,3{:}1042,4{:}2979,5{:}4659,6{:}5251,7{:}3305,
+8{:}1648,9{:}722,10{:}319,11{:}145,12{:}70,13{:}40,
+14{:}28,15{:}15,16{:}1\}.
+\]
+
+The actual record-post-tape violations are seeds 775835, 1551659, and
+2068893, each with prefix length three for \(V=1,2,3\).  This both falsifies
+the universal dichotomy sentence and explains the page table's provenance.
+The same oracle recomputed the
+K-path tuples ((h,o,L)=(56,41,40),(60,44,43)), their exact positive carries,
+the binomial digit counts, and the seed-cost fit
+(1227/770\,V+353/70), using only integers/Fractions.  It ran
+(2^N-1,2^N-3,2^N-5) at (N=96,128); its Fact-A assertion would fail on a
+wrong first record.  The explicit-forward reverse oracle, disjoint from
+register/D3 propagation, reproduced absorption at 68, the zero-pass tail from
+58, frozen even count 22079, and width ([33090,33166]) through depth 80.
+
+Fresh author replay results were read from printed artifacts:
+
+- weld `main.py`: exit 0, six FC certificates, four named frontier witnesses,
+  all (V\le200) shapes and controls;
+- weld `fpt/main.py`: exit 0, 55 PASS lines, 5/4 FPT census below 300000,
+  21 threshold rows, 5837 DL-U pairs, and four printed controls;
+- rooted `main.py`: exit 0, `certificates=7`, `digit_loss_cases=72`;
+- rooted `freeze.py`: exit 0, absorption 68, even count 22079, width
+  ([33079,33220]) through 120, four controls;
+- `run_calculus.py` and `rs_verify.py --cases small`: exit 0 and printed zero
+  mismatches/ALL OK;
+- the exact depth-1900 probe and 30/30 depth-116 beam: exit 124 at their
+  respective 600-second bounds, with no flushed output; the 50/10 depth-110
+  beam exited 0 and wrote its dry result.
+
+The full frontier replay was launched early from frozen sources with only
+`--shards 16` changed to `--shards 4`.  Before the explicit stop it completed
+four contiguous segments: 10,000,000 odd seeds in \([1,20000001)\) at
+\(V=13\), 2,490,000,000 in \([20000001,5\cdot10^9)\) at \(V=13\),
+7,500,000,000 in \([5\cdot10^9,2\cdot10^{10})\) at \(V=16\), and
+20,000,000,000 in \([2\cdot10^{10},6\cdot10^{10})\) at \(V=19\).  It
+reproduced the page's least witnesses 173715739, 11333377767, and
+41308974939 on those ranges.  The next \(V=22\) segment had only opened its
+log when the run was stopped; no result from it is claimed.  The optional
+`rs_verify.py --cases m7` leg was not started because the two mandatory
+600-second timeouts and this bounded replay consumed the wall clock.  Neither
+trim is used to claim a finite boundary.  Independently of the trim, the
+committed script stops at 200 billion and cannot carry the page's 232-billion
+sentence.
+
+The mutation battery changed a witness digit, a declared depth, a crossing
+zero, census threshold, least witness, FACT A/B decisions, rooted anchor clock,
+clearance and tape fields, width identity, freeze hypothesis, and a named
+control.  Every ordinary false declaration exited nonzero; unmodified scripts
+exited 0.  In contrast, widening the author's own FPT domain to 800000 admits
+false seed 775835 and the advertised prefix-length-two line still prints PASS.
+This reproduces the tautological-prefix banned move rather than merely
+inferring it from source.  `scope_audit.py` also locates the fpt true divisions,
+six/seven inventory mismatch, missing density producer, frontier endpoint,
+and finite-cap proof surface.
+
+The trimmed frontier path was also audited statically.  Under the filed
+non-optimized Python command, `full_frontier.sh` has `set -euo pipefail` and
+`frontier_audit.py` compares a freshly computed source SHA-256, exact odd
+counts, contiguous shard endpoints, all three skip totals, per-shard hit-cap
+strictness, and independent replay of every reported hit; a false comparison
+raises before its PASS line.  Thus its ordinary result gates are computed,
+although this pass did not reach the final two segments needed to invoke that
+aggregate audit and the committed six-segment inventory still ends at 200
+billion.
+
+The preserved harness is
+`.fractal/main.collatz.g1.verify_reach_wave/harness/WELDLOT/`.  Its README
+states disjointness and exact arithmetic and gives every rerun.  Named failing
+inputs are `--require-page-census`, `--accept-wrong-depth`,
+`--accept-green-mutation`, and `--require-clean-scope`; each exits nonzero on
+the precise false requirement it names.  Captures are under `harness/WELDLOT/out/`.
+
+## WELDLOT (e) Dependencies
+
+At filing, `git show main.collatz.g1:math/lemmas.md` was read from parent tip
+`c2693449b58b9efa2416ae4c698240e7d786e93f`.  Its rows read L308, L328, L577,
+and L578 as `proved|1`, and L600 and L601 as `proved|0`; none of those rows has
+a stale mark.  L308, L328, and L601 are not actually cited by either WELDLOT
+page, while L578 is expressly disclaimed as a premise.
+
+- **L577 is load-bearing and passes the ledger check.**  Its live (A)/(B)
+  anchor-record and clearance forms match both pages exactly.  The H1 clause
+  is only contextual.  The next-pd identity used in DL-U was independently
+  derived from the attained suffix maximum, so the uncited use does not add a
+  hidden premise.
+- **L600 has two readings.**  The cylinder identity is scope-only because the
+  weld page gives its one-step affine induction, and rooted equation (4) is
+  also proved inline.  The weld Mersenne-tail block, however, explicitly uses
+  L600's realization, THEOREM 1 bound, and corollary to state a method
+  obstruction.  On the mandated whole-page reading that is load-bearing, and
+  its live row is `proved|0`; part (e) therefore fails.  On the isolated
+  elementary-tail-inequality reading, the formulas may instead be taken as
+  hypotheses and this edge is contextual.
+- **`whole_history_weld_escape` is an author-recorded lead with no ledger
+  claim row.**  Its
+  Proposition Delta is load-bearing for the record-post-tape pricing wall and
+  is cited again for the correlation question.  The core FACT B inequality
+  does not need it, but the whole-page route conclusion does; part (e) fails on
+  that surface.
+- **`post_tape_entry_theorem` is mixed.**  The next-pd formula and pd
+  inequality are re-derived.  The rooted Mersenne-carrier paragraph, however,
+  imports THEOREM W's placement at (2q+3) to obtain its exact seed price.
+  As a whole-page consequence this is a load-bearing uncarded lead citation and
+  independently fails part (e).  Its other mentions are identification prose.
+- **Krasikov--Lagarias (2003) and the relation links are scope-only.**  The
+  PDF path resolves at the pin, but the page expressly files the guarded
+  three-lift adaptation as a proof obligation; no claim here assumes the
+  published proof supplies that adaptation.  `tape_path_map`,
+  `deficit_correlation_closure`, and the two pages' cross-links are relation
+  prose, not imported proofs.
+
+There is no dependency on L602CARD, L603CARD, FREEZONE, or CARRYSTRIP.  Shared
+L577 vocabulary and an FC-seal column do not create a batch edge.  The two
+WELDLOT pages cross-reference one another only for frontier/relation context,
+so no same-row citation cycle carries a proof.
+
+## WELDLOT Verdict
+
+**refuted-as-stated.**  Seeds 775835, 1551659, and 2068893 directly refute
+the universal record-post-tape prefix-length-two sentence, and seed 737
+independently refutes the unconditional designed-chain clearance consequence.
+The complete exact three-million sweep shows that the filed “prefix-length”
+table is instead a second-post placement census with its \(2{:}7\) bin
+omitted; the FPT prefix-length checker is tautological; the evidence inventories say
+53/55 checks and 6/7 certificates; the fpt “exact integer” claim is false;
+the 232-billion and density surfaces have no matching committed computation;
+two filed 600-second reruns time out here; the probabilistic route walls exceed
+their stated inputs; and whole-page dependency checks fail on L600 and two
+uncarded leads.  THEOREM FC, the exact special-grammar demand, FACT A, FACT B,
+DL-U, the named finite witnesses through (V=26), K-path, K-count, the guard
+lemma, width identity, and the freeze theorem survived independent exact
+attack (with the proof repairs named above).  Those surviving components do
+not repair the whole two-page package.
+
 ## Batch ordering
 
 Binding order is L602CARD, L603CARD, FREEZONE, CARRYSTRIP, WELDLOT. L602CARD was
@@ -1489,4 +1918,7 @@ while any broader load-bearing reading would fail on the earlier verdict.
 FREEZONE has no batch-internal premise. CARRYSTRIP explicitly consumes
 FREEZONE's strip-window/no-exception fragment; that fragment independently
 survived, but the cited row did not pass, so the batch edge fails and no cycle
-is created. WELDLOT remains deliberately untouched in this pass.
+is created. WELDLOT was adjudicated fifth and is refuted-as-stated. Its two
+pages use L577 vocabulary and cross-reference each other for frontier/relation
+context, but consume none of L602CARD, L603CARD, FREEZONE, or CARRYSTRIP; no
+new batch edge or cycle is created.

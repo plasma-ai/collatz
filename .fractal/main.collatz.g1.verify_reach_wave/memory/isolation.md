@@ -14,9 +14,9 @@ never recollection. Re-run each PREPARE and compare literal hashes.
 
 ## The four checks (all pass)
 
-1. **Committed-clean / no merge.** `git status`: nothing to commit; only
-   untracked path is `.fractal/main.collatz.g1.verify_reach_wave/` (this
-   node's own seed/home — expected). No `MERGE_HEAD`
+1. **Committed-clean / no merge.** `git status`: nothing to commit, working
+   tree clean (the node's seed/home under `.fractal/` is tracked by this
+   branch's own iteration commits — expected). No `MERGE_HEAD`
    (`test -f .git/MERGE_HEAD` → absent). No merge commits:
    `git log --merges main.collatz.g1..HEAD` prints nothing.
 2. **Merge-base (the invariant hash).**
