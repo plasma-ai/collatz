@@ -39,11 +39,16 @@ desc: |
   per block with least realizers audited by brute forward T, the sign-site
   (+1 deletion) rejected at every anchor, the sub-critical c = 1/2 control
   vacuous as N1(3) requires, the corridor-cell wedge algebra in exact
-  fractions, and the w_R deficit trend to block 44 (schedule-only). Each
-  driver takes its output-report path as argument and is exit-determining
-  in the content sense.
+  fractions, and the w_R deficit trend to block 44 (schedule-only). The
+  three battery drivers take their output-report path as argument and are
+  exit-determining in the content sense; deficit_trend.py is NOT -- it is
+  display-only (no report path, no assertion accumulator; a corrupted floor
+  routine survives it), a defect found by the first independent cycle. OPEN
+  ITEM (exact repair shape, ~30 min): give deficit_trend.py an output path,
+  exact expected landmarks incl. the range-edge block, assertions that
+  control termination, and a mutation test firing per asserted quantity.
 created: 2026-07-31T17:21:44Z
-updated: 2026-07-31T17:21:44Z
+updated: 2026-08-01T03:43:23Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence
@@ -63,6 +68,14 @@ updated: 2026-07-31T17:21:44Z
 [[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/r2_wedge_driver.py|r2_wedge_driver.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/r2_wedge_report.json|r2_wedge_report.json]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/evidence/verify/_index|verify/]]: The first independent verification cycle's record: the sealed
+steward's six keeper legs adopted verbatim (lots 1/2/4/6
+refutation-failed on the package core; lots 3/5 refuted-as-stated
+with the two-scalar defect repaired on the page), each leg
+stdlib-only, exit-determining, with a named failing input; README
+carries verdicts, rerun commands, and the grading-seat re-run
+record.
 
 ***
 
