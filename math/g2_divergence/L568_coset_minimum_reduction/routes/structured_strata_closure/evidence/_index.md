@@ -3,12 +3,15 @@ name: g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closur
 desc: |
   Exact stdlib probes: the exhaustive class/run/head quotient audit
   on all unit cosets at the three base rungs (6,836 orbit states,
-  K1-K3 checked exactly) and the height-threshold verification run
-  by main.py, beside standalone regenerate-on-demand batteries --
-  the (19,12) anchor/lemma/no-smooth spot checks and the
-  coverage-diameter and head-attribution probe pair with their
-  byte-copied certified engines.  main.py pins the two recorded
-  verdicts it runs.
+  K1-K3 checked exactly), the height-threshold verification, and the
+  rung-local epsilon lemma's finite record (42-cell mediant chain to
+  K = 20000, minimum 561/1600, pinned spine minimum 1/3) with a
+  mechanism-independent Stern-Brocot audit, all run by main.py;
+  beside standalone regenerate-on-demand batteries -- the (19,12)
+  anchor/lemma/no-smooth spot checks and the coverage-diameter and
+  head-attribution probe pair with their byte-copied certified
+  engines.  The four-line threshold derivation lives under assets/.
+  main.py pins the four recorded verdicts it runs.
 tags: []
 sources: []
 created: 2026-07-31T01:10:00Z
@@ -25,7 +28,7 @@ recorded verdicts.
 
 ***
 
-`main.py` runs the two probes under `util/` and exits 0 only if both
+`main.py` runs the four probes under `util/` and exits 0 only if all
 PASS.  Exact integers and Fractions throughout; no floating-point value
 decides any verdict; machine tables land under `output/`.
 
@@ -40,6 +43,28 @@ decides any verdict; machine tables land under `output/`.
   Evertse-Ferretti large-height thresholds (eps = 1/5, threshold
   max(D^{1/9}, 2^10)) at every recorded target spine cell (19,12)
   through (149,94).
+- `util/rung_local_epsilon_sweep.py` -- the rung-local epsilon lemma's
+  finite record by integer power comparisons only: enumerates the full
+  intermediate-convergent (mediant) chain for log2(3) with K <= 20000
+  (42 cells, 38 eligible consecutive pairs with D_{k-1} >= 3) and on
+  every eligible pair gates rho_k >= beta_k + 1, both Evertse-Ferretti
+  thresholds, the anchor-height coverage comparison, eps_k >= 1/3, the
+  chain minimum exactly 561/1600 (rounding to 0.3506) at (569,359) ->
+  (1054,665), the pinned transport spine's minimum exactly 1/3 at
+  (8,5) -> (19,12), and the factorwise C(eps_k) < C(1/5) comparison;
+  as a construction control the full chain has zero D_prev^4 < D
+  failures while the convergent-only subsequence reproduces the three
+  recorded failures.
+- `util/rung_local_epsilon_independent_verify.py` -- a mechanism
+  independent audit of the sweep: rebuilds the bounded chain by exact
+  Stern-Brocot mediants from 1/1 < log2(3) < 2/1 sharing no code with
+  the sweep, matches all 42 coordinates, and re-checks every eligible
+  pair and the exact minimum against the sweep's table.
+- `assets/rung_local_epsilon_PROOF_AUDIT.md` -- the four-line
+  threshold derivation for arbitrary odd D, D_prev >= 3, the pinned
+  six-row table, the factorwise constant comparison on the finite
+  record, and the quantifier audit separating the algebraic clearance
+  from the finite-record epsilon floor.
 - `util/spot_19_12.py` -- standalone exact spot battery at (19,12)
   (full dlog table, P = 1705): certifies the order, the anchor
   inventory (36/12/36/12 on the four cosets), the recorded Zone-II

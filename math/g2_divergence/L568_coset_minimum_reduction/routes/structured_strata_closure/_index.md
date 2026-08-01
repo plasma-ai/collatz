@@ -11,12 +11,13 @@ desc: |
   is exactly the surviving obligation: measured coverage diameters
   are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
   anchor-empty coset; the growth-law leg is deleted by a rung-local
-  epsilon lemma at recorded strength.  Lead language throughout.
+  epsilon lemma whose derivation and finite record re-run from the
+  committed evidence.  Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-07-31T09:21:27Z
+updated: 2026-08-01T07:44:06Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure
@@ -25,12 +26,15 @@ updated: 2026-07-31T09:21:27Z
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/structured_strata_closure/evidence/_index|evidence/]]: Exact stdlib probes: the exhaustive class/run/head quotient audit
 on all unit cosets at the three base rungs (6,836 orbit states,
-K1-K3 checked exactly) and the height-threshold verification run
-by main.py, beside standalone regenerate-on-demand batteries --
-the (19,12) anchor/lemma/no-smooth spot checks and the
-coverage-diameter and head-attribution probe pair with their
-byte-copied certified engines.  main.py pins the two recorded
-verdicts it runs.
+K1-K3 checked exactly), the height-threshold verification, and the
+rung-local epsilon lemma's finite record (42-cell mediant chain to
+K = 20000, minimum 561/1600, pinned spine minimum 1/3) with a
+mechanism-independent Stern-Brocot audit, all run by main.py;
+beside standalone regenerate-on-demand batteries -- the (19,12)
+anchor/lemma/no-smooth spot checks and the coverage-diameter and
+head-attribution probe pair with their byte-copied certified
+engines.  The four-line threshold derivation lives under assets/.
+main.py pins the four recorded verdicts it runs.
 
 ***
 
@@ -136,19 +140,27 @@ enters (CV1-clean).
    occupancy law "bad heads sit at word distance >= diam - 1" fails
    (distance of [11] is 3 = diam - 2).  The coverage leg is not
    bookkeeping: it is exactly where the recorded obstruction lives.
-2. *Recursive growth bridge: DELETED by the rung-local epsilon lemma
-   (recorded strength).*  With eps_k = (rho_k + 2 - beta_k)/(rho_k + 1)
-   the threshold clearance is rung-local: both Evertse-Ferretti
-   thresholds clear at every rung with D_{k-1} >= 3 (rho_k >= beta_k +
-   1), eps_k >= 1/3 with recorded minimum 0.3506 on the 42-cell mediant
-   chain through K = 20000, and C(eps_k) sits below the uniform C(1/5)
-   everywhere -- no ladder growth law of any shape is needed.  The
+2. *Recursive growth bridge: DELETED by the rung-local epsilon lemma.*
+   With beta_k = bitlength(D_k - 1), rho_k = ceil(log2(D_k*D_{k-1})),
+   and eps_k = (rho_k + 2 - beta_k)/(rho_k + 1), the threshold
+   clearance is rung-local: both Evertse-Ferretti thresholds clear at
+   every rung with D_{k-1} >= 3 (rho_k >= beta_k + 1), eps_k >= 1/3
+   with minimum exactly 561/1600 = 0.350625 on the 42-cell mediant
+   chain through K = 20000 (attained at (569,359) -> (1054,665); the
+   pinned transport spine's minimum is exactly 1/3 at (8,5) ->
+   (19,12)), and C(eps_k) sits below the uniform C(1/5) everywhere on
+   the record -- no ladder growth law of any shape is needed.  The
    lemma composes with the anchor-origin lemma above: a Zone-II smooth
    event presented from an anchor has height 2^i >= 2^{rho_k+1} >=
    2*D_k*D_{k-1}, clearing the large-height threshold at the rung
-   itself.  The figures are recorded exact computations; the four-line
-   derivation and its sweep script are owed re-committal under this
-   entry (part of the first probe below).
+   itself.  The four-line derivation and its quantifier audit are
+   committed at evidence/assets/rung_local_epsilon_PROOF_AUDIT.md; the
+   sweep and a mechanism-independent Stern-Brocot reconstruction
+   re-run from evidence/main.py, both pinning every figure above.
+   Quantifier honesty: the threshold clearance is algebraic for
+   arbitrary odd D_k, D_{k-1} >= 3, while the eps_k >= 1/3 floor and
+   the constant comparison are finite-record facts on the recorded
+   chains.
 
 Also on record: the initial discrete log is NOT Euclid-computable from
 this argument (after one exponent pin i the class positions are i + t
@@ -223,8 +235,7 @@ rungs (the (149,94) engines re-run from util/q2_probes/ --
 joint_diameter_149_94.py and its Smith-free verifier
 joint_diameter_verify_149_94.py -- and bound the local dlogs by the
 S-part structure, so factored predecessors are in reach), testing the
-pinch at every computed point; beside it, re-commit the epsilon
-lemma's four-line derivation and its 42-cell sweep under this entry.
+pinch at every computed point.
 
 **Lens.**  L568's zero-run dictionary verbatim: each counted class IS
 one maximal run, and the +1 is priced exactly once per class at the
@@ -236,10 +247,10 @@ it is answerable to the ghost and the almost-all/all gap instead.
 **What is not claimed.**  No all-rung bound; the quotient is exact
 finite data on the three base rungs; the Subspace theorem is cited as
 published mathematics, not implemented or machine-certified in the
-evidence; the epsilon lemma's figures are recorded exact computations
-whose derivation and sweep script are owed re-committal (named in the
-first probe), and nothing beyond the recorded 42-cell chain is
-asserted; the coverage diameters and head attributions are exact finite
+evidence; the epsilon lemma's threshold clearance is algebraic at
+every eligible rung while its eps floor and constant comparison are
+asserted only on the recorded 42-cell chain and pinned spine (both
+re-run from this entry's evidence); the coverage diameters and head attributions are exact finite
 data at the tested rungs -- four values neither establish nor refute a
 ladder-uniform diameter bound, and four anchor-empty heads do not prove
 every future Zone-II head anchor-empty; the transference pinch's upper

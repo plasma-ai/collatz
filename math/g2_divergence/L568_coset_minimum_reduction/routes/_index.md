@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T21:14:15Z
+updated: 2026-08-01T07:44:06Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
@@ -138,7 +138,8 @@ whose single hypothesis -- the origin lies on the anchor lattice --
 is exactly the surviving obligation: measured coverage diameters
 are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
 anchor-empty coset; the growth-law leg is deleted by a rung-local
-epsilon lemma at recorded strength.  Lead language throughout.
+epsilon lemma whose derivation and finite record re-run from the
+committed evidence.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient
 form onto SAT-searched exact-string rewriting termination
