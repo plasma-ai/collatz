@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T00:19:28Z
+updated: 2026-08-01T03:22:09Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -65,6 +65,27 @@ kill, the O(q^4) factor bound, the theta-bracket middle row dead
 below theta* = (sqrt(13)-3)/2, and the corrected cap law --
 eventual finite localization only, not a post-FLOOR residual
 fence. Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle/]]: The pointwise carry non-stabilisation principle (NSP) stated claim-shaped on
+the unit-gap family, with both built-in controls; a first proved class by a
+new instrument; and the corrected target certified nonempty. THEOREM U: the
+universal pair-balance collapse nu(W_mu(xi)) = -269/115 - (2/27) T_xi(128/243)
+for EVERY binary word xi, with T_xi the +-1 generating value; injective in xi;
+the Thue-Morse collapse is its fixed-point instance, and the (D,m) family its
+letter-scaled instance. THEOREM 2: the self-contained Pade/doubling pinch for
+P(128/243) not in Q_2-rationals. THEOREM 3: infinite binary support on the
+shifted-Thue-Morse-tail class -- honestly placed as ground the filed
+repetition mechanism already reaches. THEOREM U2: any enemy seed in the
+pair-balanced class is 3 mod 4, at most one enemy word per integer, no
+eventually periodic member realizes any integer, and a deterministic peel
+machine-excludes every seed up to 10^6. LEMMA M: bounded square period in xi
+transports to bounded repetition demand in mu(xi), so THEOREMs A/E/V are
+provably silent there. THEOREM W: the regular paperfolding word has all
+square periods <= 7 (self-contained), so mu(pf) is a 2-automatic aperiodic
+admissible code beyond the whole repetition mechanism with exact seed
+-269/115 - (2/27) T_pf(128/243), T_pf(z) = 1/(1+z^2) + z T_pf(z^2): the
+corrected NSP target is nonempty and named, and the truncation route to it
+provably fails, leaving an exact Pade order/height bar. All candidate/tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
@@ -356,7 +377,12 @@ space into word complexity, where a measured density wall pinches
 the corner against NT. A density-2/9 candidate c survives the
 100,275-letter census with S0=906, but the proposed infinite
 inventory proof has a false gap-sum lemma. It is finite evidence,
-not an infinite law-affordable member.
+not an infinite law-affordable member. THEOREM V (candidate): the
+varying-pattern fixed-point form of the law -- any occurrence
+sequence with qL_sigma - D_sigma log2 3 - rho_j -> infinity forces
+infinite binary support; overlap-free codes (Thue-Morse, excess
+>= 5b/2 at b = 2^m) are INSIDE the reach, and the honest dividing
+line is bounded repetition demand, not bounded exponent.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
