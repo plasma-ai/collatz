@@ -1,0 +1,24 @@
+138.2
+(E1) exact factorisation 3^D(n+1)P = 2^N z verified on 775 real orbits (up to 7 confined blocks)
+(E2) bank sum_i 1/z_p(i) <= 4/(n+1) held everywhere; max seen 0.001903 (bound 2, so P_inf <= e^2 = 7.389)
+(E3) Z subset Z': powers code (m, E>=, E'>=) = [(4, 21, 38), (5, 49, 82), (6, 106, 171), (7, 221, 350), (8, 451, 708), (9, 911, 1424), (10, 1832, 2857), (11, 3675, 5724), (12, 7360, 11457)]
+(E4) critical-window code (m, j, r, E'>=, E<=):
+        m= 1  j=    0  r=   1  E' >=      3.00   E <=       3.00
+        m= 2  j=    2  r=   1  E' >=      2.00   E <=       0.08
+        m= 3  j=    5  r=   2  E' >=      3.20   E <=      -1.58
+        m= 4  j=   10  r=   4  E' >=      6.40   E <=      -3.17
+        m= 5  j=   18  r=   5  E' >=      5.40   E <=     -11.83
+        m= 6  j=   28  r=   7  E' >=      6.40   E <=     -20.42
+        m= 7  j=   41  r=  10  E' >=      9.20   E <=     -30.08
+        m= 8  j=   58  r=  13  E' >=     10.60   E <=     -45.00
+        m= 9  j=   79  r=  16  E' >=     10.60   E <=     -65.17
+        m=10  j=  104  r=  20  E' >=     12.20   E <=     -87.58
+        m=11  j=  134  r=  24  E' >=     12.20   E <=    -116.42
+        m=12  j=  169  r=  29  E' >=     13.60   E <=    -148.67
+        m=13  j=  210  r=  34  E' >=     13.20   E <=    -188.50
+        m=14  j=  257  r=  40  E' >=     14.00   E <=    -232.92
+        m=15  j=  311  r=  47  E' >=     15.80   E <=    -283.08
+        m=16  j=  373  r=  55  E' >=     18.40   E <=    -340.17
+     => E' -> +inf (in Z'), E -> -inf (not in Z): the class is STRICTLY larger
+(E5) aperiodicity: 444 blocks, 136 ones, longest zero run 55; 72 same-residue differing pairs certified
+SHARPENED HORN-A CHECK PASS

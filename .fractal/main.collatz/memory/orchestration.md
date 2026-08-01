@@ -566,8 +566,63 @@ nothing.
   should include a check-ignore pass over evidence trees.
 - **A P8+ addressed to root is answered by the next attached seat in
   the same iteration**, never held for cadence.
+- **SEALED-STEWARD RADIO FENCE (this fleet's own incident, binding):**
+  no send into a sealed verify steward's inbox mid-run except KILL/STOP
+  — a reply to a sealed steward's outbound report waits until its
+  verdict files (or the steward stops), however reasonable the reply
+  looks; the verify charter treats any non-KILL/STOP read as vehicle
+  contamination and voids the cycle (verify_df_bridge, ~$30 and a full
+  first cycle lost to root's own SYNC reply). Commissioning surfaces
+  carry the answer instead: a steward's mid-run question is answered by
+  seed/NODE.md repair only when the steward is DESIGNED to re-read it,
+  else it stands unanswered until the stop. Canon-revision evidence for
+  the operator (steward step canon could whitelist a root
+  'DIRECTIVE:'-subject class); captain note rides the next MANAGE
+  headline.
 
-## Deck thread state — the band-deficit partition is FILED (L528's ladder)
+## Deck thread state — the confinement digit ledger is FILED (L528's ladder)
+
+The residual's digit-form swing landed whole and is filed at
+`math/spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/`
+(all candidate/tier 0 own chain; audit SURVIVED — entry in audits.md; the
+138.1 residual "Phi_j -> infinity on the explicit families" is now a
+developed object, cross-pointered from band_deficit_partition §8):
+THEOREM I (the exact even-step deposit ledger ν(W_ε) = −1 − Σ 2^{p_j}
+3^{−D_{j+1}}, syndetic spacing d+1 ∈ {3,4}, seed-bit recursion, block
+cylinder packet, seed-determines-code, and the identification: L528 on
+the (2+ε,1) family ⟺ every admissible code's seed has infinite binary
+support — proved DIRECT, no L647 import), THEOREM G (genre pricing: the
+named quasi-affine/Mahler grammar reaches exactly the
+eventually-periodic codes = ground L260 already kills; the aperiodic
+bulk escapes the named syntax — syntactic scope only; DOOR-RELEVANT:
+re-aim/awareness input for door_digit_forcing's grammar crux, radio at
+MANAGE), THEOREM C (the exact raw-column carry-annihilation criterion —
+a criterion, not a nonvanishing theorem; deposit sites do NOT
+individually force bits, 66/62 exhibit), THEOREM A + pattern
+strengthening (first aperiodic digit-forcing class: supercritical
+zero-window codes; powers-of-two code a member), **THEOREM D (the lead
+finding: L647's A1+B1 discharged unconditionally on EVERY unit-gap word
+with depths ≥ 2, unbounded included — S < 5 exactly, R ≤ 2^N−5 exactly,
+Φ = R+S thresholdless pinch; the package's only sub-tier-2 dependency
+removed; bears on L647 = g2p-owned ground, radio not edit)**, and
+THEOREM E with Lemma E0 and Corollary E.1 (the sharpened excess 3r − ρ_j strictly
+enlarges the class, Z ⊊ Z' exhibited; the defect-floor mechanism's
+EXACT endpoint: repetition length must beat ρ_j + log₂(n+1) + O(1) —
+linear-length repetitions and no further; bounded-repetition codes
+(Thue–Morse kin) provably out of reach; the missing global input named:
+a pointwise non-stabilisation principle for the carry criterion;
+effective seed floor attained exactly at n = 507 = 2^9−5, L260's own T3
+tightness family). Six evidence drivers in the lead's evidence/
+(16,770 and 49,467 checks in the two largest batteries plus four more;
+5/5 + 2/2 + 3/3 mutation controls;
+package report SHA df2e7940… reproduced at four seats). The universal
+aperiodic case stays OPEN — the wall is now quantitative, not merely
+unproved. Staged for the wake: the package pools WITH
+band_deficit_partition behind the replacement bridge steward's return.
+Sign-site: the even-step +1 = the deposit; Horn A additionally spends
+the sign through L260's −5 fixed point; NOT twin-transportable.
+
+## Prior deck thread — the band-deficit partition is FILED (L528's ladder)
 
 The cross-front assembly swing landed whole and is filed at
 `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_deficit_partition/`
@@ -590,13 +645,15 @@ drivers with mutation controls in the lead's evidence/ (395 + 67,319 +
 59 checks), all byte-reproducible from the filed home (verified this
 session). Horn A of the pose is DEAD by theorem (N1(3) + L647's corner
 definition; reopening condition: an enemy with unbounded runs AND
-Omega(rho)-sparse depth-≤V pd times). Residual obligation named,
-unowned by any child: Phi_j -> infinity on the two explicit families —
-the non-archimedean nonvanishing core, the door program's ground read
-onto L528. STAGED for the verify wake: the band_deficit_partition
-package whole (zero independent cycles; THEOREMs B/C/D/S bridge-free,
-the TRANSFER/RULING falling with the bridge package if refuted — pool
-it AFTER verify_df_bridge returns, dependency order). Staged
+Omega(rho)-sparse depth-≤V pd times). Residual obligation now DEVELOPED
+at this deck's pen: Phi_j -> infinity on the explicit families is the
+confinement_digit_ledger lead (the deck thread above) — the
+non-archimedean nonvanishing core in digit form, the defect-floor
+mechanism's exact endpoint priced. STAGED for the verify wake: the
+band_deficit_partition package whole (zero independent cycles; THEOREMs
+B/C/D/S bridge-free, the TRANSFER/RULING falling with the bridge
+package if refuted — pool it WITH confinement_digit_ledger AFTER the
+replacement bridge steward returns, dependency order). Staged
 improvement at this deck's pen (g2p's 9D25F9BC, verified reasoning,
 no defect): L683 dossier delta2 = 199/200 is a lossy nats-to-bits
 rounding; sharp is 138/139 (conservative variant 139/140 needs only
@@ -944,22 +1001,40 @@ Both fresh reports (second_cycles b1708d1e, corridor_packages 92d3e970)
 are on mainline. The three fidelity stewards (verify_l683_fidelity,
 verify_l601_fidelity2, verify_fence_regrade; pins 7840f2ce) are
 COMPLETED at registry with branches fully merged — their returns are
-GRADED AND CONSUMED (intake section above; audits.md). **AT SEA:
-verify_df_bridge** ($250 cap, $100 iter cap, 90m steps, 0/0/0, pin
-be960d652744e5344ed9c9beb44b8a4a0188d842, seeded from the
-fence_regrade battery-passed seed with the pin fill reconciled; full
-spawn battery green — seed block byte-equal, codex bytes identical,
-config read-back 250/local/no-sync, test.sh populated, single 40-hex
-literal = the pin): the digit_forcing_alignment_bridge package's FIRST
-independent cycle, six dependency-ordered lots (THEOREM A; Cor B +
-M=1; N1+N1′; N2; R2; the equivalence claim), seams named in its
-NODE.md. **STAGED, deferred spawn with trigger:** the door's Mahler
-package pooled verify ($250) — spawns at the first root window after
-the door's REVIEW files the package and the filing merges up (told:
-D3A4012A). **STAGED behind df_bridge's return:** the
-band_deficit_partition package (dependency order — THEOREMs B/C/D/S
-bridge-free; TRANSFER/RULING fall with the bridge). Verify pool
-position: 3,750 armed; df_bridge draws 250, Mahler holds 250 staged.
+GRADED AND CONSUMED (intake section above; audits.md). **DEAD — ISOLATION BREACH (root-caused by this deck):
+verify_df_bridge** ($250 cap, pin be960d65, the bridge package's first
+independent cycle) stopped itself at its 140.2: its EXECUTE read root's
+SYNC reply 28D67627 (a non-KILL/STOP send into a sealed inbox — the
+hazard was THIS DECK'S send, answering the steward's own seed-defect
+report mid-run). Charter response correct (fail loud, no filing, stop);
+forensics preserved at its tmp/execute/RECORD.md; root directives at
+4139F3E4. RULING: the contaminated cycle carries ZERO
+independent-verification weight on every lot — its pre-breach 140.1
+verdicts (E727EF9F: Lot 1 refutation-failed; Lots 2–3
+refuted-as-stated) do NOT book as a cycle; the lots 2–3 defect CONTENT
+was independently re-verified at root REVIEW and repaired at surviving
+strength on the bridge lead (conditional H1 wording; the −δ−3
+not-witnessed-sharp correction with the −δ−1 general sharpening left
+OPEN for the replacement docket; δ̂/L → 4log₂3−5 not 4/3, the 19/12
+approximation slip; deficit_trend.py's broken 64-bit floor constant
+replaced by a certified-exact enclosure — wrong from k=790). The
+steward's lot 3 family exhibit (0^k1-style δ vs δ̂ divergence) and the
+−δ−1 bound ride the REPLACEMENT docket unadopted. **REPLACEMENT:
+verify_df_bridge2 spawns at MANAGE** — $250, all six lots re-run whole
+(independence is not salvageable piecewise), pinned at the post-repair
+commit (verify surviving strength; the repairs are root-pen,
+root-verified). **STAGED, deferred spawn with trigger:** the door's
+Mahler package pooled verify ($250) — spawns at the first root window
+after the door's REVIEW files the package and the filing merges up
+(told: D3A4012A). **STAGED behind the replacement's return:** the
+pooled {band_deficit_partition + confinement_digit_ledger} pass
+(dependency order — THEOREMs B/C/D/S bridge-free; TRANSFER/RULING fall
+with the bridge; the confinement package composes on the same ground
+and the deck chain now stands 3-deep on unverified ground, so the
+pooled pass is owed by the wake rule at the replacement's return).
+Verify pool position: 3,750 armed; df_bridge consumed ~$30 of its 250
+draw before the stop (true-up at MANAGE), replacement draws 250,
+Mahler holds 250 staged.
 Kernel lane: the pause-window `stopping` state RESOLVED itself — the
 lane is active and mid-W1 (L325 stage-1 survived its clean-clone gate,
 acked B29D77E8); no restart action was needed. Scout health-checked:
