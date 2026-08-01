@@ -733,3 +733,34 @@ updated: 2026-07-29T15:16:23Z
   ordering lesson — put the iteration's core question on the
   LITERATURE-shaped briefs' budget profile or run it first at
   width 2-3, never as the long pole of a width-4.
+
+## Width-3 steady-seam recording: orphan + relaunch + ladder kill (NEWEST
+## width-3 row; price interrupt-recovery and mixed dense/lit width 3 from this)
+
+- SIXTEENTH pin-defect reproduction (metas 'opus' x4 incl. one runtime
+  auto-retry, served claude-fable-5 uniform 82/139/118/94 rows). Shape:
+  first launch ORPHANED by a session interrupt ~6 min in (~$12 stranded
+  incl. session front, zero reports — the orphan law confirmed again);
+  fresh relaunch via persisted scriptPath worked cleanly (no resume).
+  Relaunch: 2/3 delivered at 30-32 min (31.8/39.1KB, both on-angle,
+  dense product); the LITERATURE-DOCKET angle (02, five-source
+  theorem-level reading) was the LONG POLE — 3.0MB transcript + a
+  runtime auto-retry mid-run, no report by 42 min; TaskStop at $78.8
+  session (adjusted hard stop $76; original plan ladder $72/$80).
+  SURVEY session ends ~$85-90; iteration through SURVEY ~$118 —
+  EXPERIMENT gate leg (a) fails, stand-down branch (artifact at
+  tmp/experiment/gate/survey_activity.txt).
+- PRICING LESSONS: (a) a five-source theorem-level docket brief with
+  paywalled primaries prices like a DENSE brief (~$25+/agent) and can
+  out-run theory briefs — do not assume literature = fast; give such a
+  docket its own width-2 iteration or a per-source split. (b) Poll
+  windows metered $17-21 each at 3 agents (top of recorded band) —
+  budget width-3 SURVEY at $75-90 when any brief is docket-dense.
+  (c) The orphan+relaunch overrun (+$12) plus top-band burn pushes this
+  iteration toward ~$135-140 vs the $130 cap — REVIEW must run lean
+  (filing debt first, grading block, defer folds); recorded
+  cap-grace precedents: $105.93/$100, $104.30/$100.
+- Angle-02 transcripts MINEABLE (wf_cb7d1f24-3b2: agent-a544260cde70c00c2
+  3.0MB + agent-abcfc37b47ac2e4f3 548KB) — computational-record yield
+  only, per the salvage-yield row above. The prior-art docket debt
+  (parent-BINDING, steady-drift §7 + mission survey 4) remains UNPAID.

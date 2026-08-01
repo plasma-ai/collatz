@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T03:03:13Z
+updated: 2026-08-01T04:30:47Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -125,6 +125,14 @@ shared with the cap face. The conductor-phase stream is not a
 third frontend: reload phases pull back to congruences on the pin
 DEFICIT, above the cylinder window. Any floor must respect the
 run-cluster overlap and quotient-reset dichotomy.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Inhabit the windowed-minimum door's empty repulsion axis at its base
+rung with published math: L548's F1 weld composed with the p-adic
+two-log lower bound (Bugeaud-Laurent 1996 Cor. 1 at (3;2,m), Chim
+2025 constants) gives an unconditional, family-cut-free windowed
+floor, machine-verified at 8 grid cells. Supplies a published
+partial Phi-trigger on f1-collapsed cells (the E-steady kill's named
+consumer shape). Two owed checks decide coverage.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
@@ -298,6 +306,15 @@ instrument — the demand-law lead proves the conductor coordinate
 lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence/]]: Kill the Thue-Morse member of the immune family by 2-adic
+irrationality of one Mahler value: n*(W_TM) = -287/115 +
+(4/27)F(128/243) exactly (machine-verified), so F_2(128/243) not in
+Q forces no realizer, hence Phi_j -> infinity on W_TM. The import is
+resolved two ways: Wang 2006 Thm 1 matches every hypothesis at the
+instance (primary read owed), and a denominator-collapse discovery
+makes the approximants Liouville-quality — a one-page mechanical
+candidate lemma. Non-promotable subclass ground.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead): the prefix-form transfer and the bulk reach
 fence. The residual transfer re-coordinatized to a first-collision

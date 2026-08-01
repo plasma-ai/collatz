@@ -5918,3 +5918,203 @@ surviving) + pool9 active. Marks:
   transfer_reach_fence, N2 entry-ceiling, N6 band-crossing pinch)**:
   named in the parent's adopt/rank queue with the 131.3 pair.
   consumed: still pending.
+
+### Steady-seam fan-out grades (width 3, run wf_cb7d1f24-3b2 after a
+### first launch wf_c35d0a97-1f8 was ORPHANED by a session interrupt
+### (~$12 stranded, zero reports; fresh relaunch per the failure law,
+### no resume). 2/3 delivered (01: 31.8KB ~30 min; 03: 39.1KB ~32 min);
+### angle 02 KILLED at the salvage ladder (TaskStop $78.8 session >
+### $76 adjusted hard stop, 42 min, no report) — booked not-surveyed
+### below. Pin defect SIXTEENTH reproduction ('opus' x4 requested incl.
+### one runtime auto-retry, claude-fable-5 served uniform 82/139/118/94)
+### — graded on merits per 782EB5AF. EXPERIMENT ZERO-DISPATCH by the
+### plan's conjunctive gate (captured registry row $109.88 iteration
+### spend > $95; 2/3 reports passed leg (b); artifact
+### tmp/experiment/gate/ + SUMMARY.md, sound record, no re-litigation)
+### — ALL rows not-probed. Reports under tmp/survey/steady_seam/ while
+### scratch survives.
+
+Grading lens = the 131.4 plan §1 lens statement (pairs: Z2 cylinder
+stream vs R conserved offset over divergent germ vs convergent
+realizer / walk-survival counts vs BL96 conjugacy / Z2 seed series vs
+R envelope; carriers: steady_drift_return_residual block ledger +
+zero-run law + R10 (tier-0 lead, parent pen), confinement_digit_ledger
+THEOREM D + I.3/I.5 (tier-0 lead, root pen), L647 (tier 1), census
+escape-clock + L651 (tier 0), L548 F1 + L557(a) (tier 1), L683 +
+L260/L261 (tier 2), MASTER L10(a')/L115(i) (tier 1, cite-checked live
+this pass); sign-sites: the +1 carry in z' = ((3/2)^d z + 1)/2, the
+run-start valuations v2(z+4)/v2(11z+8), the positivity coupling
+v2(z+4) <= log2(z+4), the deposit 2^{N_i}(3^d-2^d)).
+
+**Angle 01 — two_observable_instrument (report 01_two_observable_instrument.md):**
+
+- **fifth_wall_digit_window_pricing** (01-W5) — grade: WORTH A NODE
+  (not-probed). Idea: the E-steady realizer condition IS the pointwise
+  x3-digit-window statement v2(3^{D_j}m + B_j(eps)) = N_j + d_j for
+  all j (carrier identity I4, machine-verified exact in
+  scratch_01.../verify_core.py, converse two-liner in-report), so
+  every seed-window-reading functional "finer than positivity" claims
+  pointwise-forever base-2 digit-window control of a x3-semigroup
+  orbit — each named foreign tool is the wrong quantifier there
+  (gravestone reads, not re-walks). The FIFTH WALL: "finer than
+  positivity" is itself insufficient at the named shape; W5 subsumes
+  W2 in the seed coordinate. Scope honesty stated hard in-report: W5
+  prices window-reading IMPORTS, NOT arguments consuming the
+  self-referential carry B_j (the surviving corridor). Posed
+  sub-problem: independent audit of I4 + the W5 pricing, then adopt as
+  the fifth wall on the steady-drift board (parent's pen adopts;
+  scout files the route). Landing buys: the instrument space collapses
+  to ONE named object (see next row) — the sharpest narrowing of the
+  fatal gap on record. Battery: twin-scoped (prices instruments not
+  orbits; consistent with twin's inhabited automaton E5); ghost: no
+  integer cylinders, fence consumes word data only. lens: pair Z2
+  stream vs R offset; carrier I4 (tier-0 this survey, driver green);
+  sign-site: the +1 carry through B_j. refine: none open — the audit
+  IS the leg. Evidence: report §5 + verify_core.py (exit 0 at survey).
+  FILING: routes/ dir owed (named remainder below). consumed: pending.
+- **kick_forcing_corridor** (01-ML1) — grade: WORTH A NODE
+  (not-probed; map-lead filed in map grammar in report §7). Idea: the
+  only non-gravestoned end-to-end path this survey sights — six-entry
+  map L315 (tier 2) -> L683+L325(e) (tier 2/1) -> band partition + E
+  split (tier-0 compositions) -> THEOREM D (tier-0 candidate, root
+  pen) -> Phi_inf = infinity iff kicks-i.o. (P5.10 + this survey's
+  I1/I2 wrap-count + kicked-contraction coordinates, verified exact)
+  -> GAP: the KICK-FORCING PRINCIPLE, obligations assembled from all
+  five walls (consume the deposit echo, spend sign at the switch
+  constants -/+36 or at eps_j > 0 (I7 theorem-let: the ONLY two sign
+  inlets on this face), unbounded horizon, not
+  deficit-sign/measure/3-adic-memory, twin z=4 + steering-family
+  falsification first). "What would count: a monovariant of the kicked
+  contraction frac_{j+1} = (frac_j + tau_j + eps_j)/2^{d_j+1} that
+  strictly decays on forecast-agreeing stretches yet is bounded below
+  along in-alphabet germs." Posed sub-problem: hunt exactly that
+  monovariant. lens: pair as 01-W5; carriers as the map's held links;
+  sign-site: -/+36 switch constants + eps_j > 0 (I7). refine: none —
+  the gap object is the refinement target itself. Evidence: report
+  §§6-7 + I1/I2/I7 legs in verify_core.py. consumed: pending.
+- **yes_arm_deaths_bundle** (01-D, report §3 (a)-(g)) — all DEAD at
+  stated scope per the agent's own grading, no re-walk: mantissa
+  equidistribution (wrong quantifier vs pointwise windows), commitment/
+  entropy functional, bilinear/resonance form, I.5-transposition,
+  3-adic mirror (dies on R10), Stewart two-base import, echo/minimal-counterexample
+  descent — each with its Y named in §3; NO-arm
+  exhibits E5 (twin z=4 fixed point) + E6 (steering family) exact in
+  verify_core.py. Idea-level deaths within W5's scope statement;
+  anything consuming B_j's self-reference is NOT killed (that is
+  ML-1's corridor). opt-in: a candidate that consumes the deposit echo
+  re-enters as a kick-forcing candidate, not as these shapes.
+- **esteady_coset_minimum_dead** (01-ML2) — DEAD (graded at filing to
+  prevent re-buying): L568 coset-minimum geometry transposed to
+  E-steady anchors dies at E3 — the <2>-coset space mod 3^D is ONE
+  coset with minimum 1 (2 is a primitive root mod 3^k); consistent
+  with L557(c) (tier 1). opt-in: a genuinely different conductor
+  family only.
+
+**Angle 03 — tm_mahler_import (report 03_tm_mahler_import.md):**
+
+- **tm_padic_liouville_kill** (03-A) — grade: WORTH A NODE
+  (not-probed; the flagship; BREAKTHROUGH CANDIDATE for the chain's
+  own verification — a survey MATCH alone, never self-promoted, root
+  radio only after a verification chain survives). Idea: the TM kill
+  is ZERO citations from dead, two independent ways: (a) Wang 2006
+  (Acta Math. Sin. Engl. 22(1) 187-194, Thm 1) MATCHES every
+  hypothesis at (F, 128/243, p=2) — statement via Bundschuh's signed
+  zbMATH review + journal abstract, PRIMARY-SOURCE READ OWED
+  (paywalled; risk register in report §2.1); shelf beside it: Nishioka
+  FAIL-at-completion (proof skeleton is the engine), A-F/Philippon
+  FAIL-at-completion (transport door), Fernandes FAIL-at-field;
+  (b) IN-CORPUS DISSOLUTION: den(B_k(lambda)) = 115*(3^{5*2^{k-1}} +
+  2^{7*2^{k-1}}) EXACTLY (residue-pairing proof, candidate standing,
+  verified k<=10), v2(F2 - B_k) = 7*2^k exact, |B_k| <= 2, so the
+  approximants are Liouville-quality (exponent 1.7667 > 1, margin
+  2^14 > 3^5) and "F2(128/243) not in Q" is a ONE-PAGE five-obligation
+  candidate lemma, all obligations graded mechanical, 26 exact checks
+  green. Posed sub-problem: gap g1 (draft the lemma page) + gap g2
+  (adversarial audit of the three-pen composed chain; weakest joint =
+  the n* vs nu = n*-1 convention shift). Landing buys: first aperiodic
+  kill in the immune stratum, the pincer's worked p-adic bridge, a
+  calibration witness. Battery/scope: per the filed route page
+  (non-promotable subclass; sign-site the deposit 2^{N_i}(3^d-2^d);
+  twin = seed negation). lens: pair Z2 seed vs R envelope; carriers
+  MASTER L10(a')/L115(i) (tier 1, cite-checked) + THEOREM D(5) (tier-0
+  candidate). refine: none — g1/g2 ARE the open legs. Evidence: FILED
+  IN-REPO this pass at routes/tm_code_seed_transcendence/ (both
+  drivers re-run exit 0 at filing). consumed: pending.
+- **padic_mahler_shelf_verdicts** (03-SHELF) — grade: WORTH A NOTE
+  (record): the complete published p-adic Mahler-value shelf at the
+  instance with per-source theorem-level verdicts (§2 table; Molchanov
+  1983, Xu-Wang 2004 named behind Wang 2006). Resolves the 03-L1 posed
+  sub-problem's shelf half; the surviving leg is the Wang primary
+  read. Folded into the tm route page's import section (filed).
+- **balanced_point_liouville_criterion** (03-B) — grade: WORTH A NOTE
+  (designed-lead/statement-work): extend the collapse law per balanced
+  2-automatic code (point criterion 2^{2a} > 3^b holds family-wide,
+  linear margin) — kill cell grows from {TM} to the balanced subclass
+  modulo per-code identity work. First step: corner instance
+  F(256/243) collapse check (expected 13*(3^{5*2^{k-1}} +
+  2^{8*2^{k-1}})-type by the same pairing). upgrade: the corner
+  instance check fires. death: a code whose pole structure breaks
+  one-level collapse (falls back to the §4 auxiliary-polynomial pilot,
+  priced per instance).
+- **pincer_presentation_offer** (03-C) — grade: WORTH A NOTE
+  (presentation offer to mahler_holonomic_pincer, no edits on that
+  page — parent's adjudication): the worked hypothesis-check apparatus
+  + two surprises for its CDT aim (interior evaluation needs no
+  overconvergence epsilon; denominator collapse as an unpriced
+  height-savings source). Flagged in digest.
+- **deaths_and_nonfindings_03** (03-D, report §7) — recorded deaths
+  this survey at their stated scopes (no re-walk; REVIEW notes them as
+  the report states them).
+
+**Not-surveyed debt (manifest killed row — never a grade):**
+
+- **angle_02_prior_art_waiting_time** — NOT-SURVEYED (killed at the
+  salvage ladder pre-report, 42 min, 3.0MB + 548KB transcripts
+  mineable at wf_cb7d1f24-3b2/agent-a544260cde70c00c2.jsonl +
+  agent-abcfc37b47ac2e4f3.jsonl while the run dir survives). THE
+  PARENT-BINDING §7 PRIOR-ART DOCKET (BL96/Wirsching/
+  Applegate-Lagarias/Rozier vs the composite waiting-time statement) AND mission
+  survey 4 (L563/L564 walk-survival overlap) REMAIN UNPAID — the next
+  PLAN's first literature candidate, priced with the new width lesson
+  (a five-source docket brief prices DENSE, ~$25+/agent; split it or
+  give it width 2).
+
+**Manifest rows (cut at plan, dead at plan time with reasons):**
+
+- confinement x steady-drift composition — CUT-AT-PLAN: second dense
+  brief forbidden by width lesson; parent's 135.3 PLAN may own the
+  ground. Re-enters if left unowned.
+- windowed_coset_minima_survey2 (narrowed) — CUT-AT-PLAN: 04-L1/04-L2
+  carry the ground; f1 census decides coverage first.
+- event_stream_reload_floor pose — CUT-AT-PLAN: shelf-ranked below
+  the seam (unchanged).
+- Psi dead-slate re-poses beyond Phi_j — CUT-AT-PLAN: no opt-in fired.
+- Reformulation quarry — rode 02/03: 02's charge unpaid (killed);
+  03 delivered MAP-LEADs A/B as reformulation-shaped rows above.
+
+**EXPERIMENT record (engaged on the merits):** zero-dispatch
+stand-down was the plan's own branch — conjunctive gate failed leg (a)
+(captured registry row $109.88 > $95; leg (b) passed 2/3), reproducible
+artifact (gate/check_gate.py + verdict.json + SUMMARY.md, replay exit
+0), all queue items booked not-probed with reasons. Sound record; no
+re-litigation owed.
+
+**PRESERVED PROBE QUEUE (re-ranked):** (1) psi2 display replay
+(standing TOP by ADA05999), (2) 03-g2 weakest-joint convention check
+(n* vs nu = n*-1; cheapest decisive leg of the breakthrough
+candidate), (3) F(256/243) corner-instance collapse check (03-B first
+step), (4) pd-recurrence ratio measurement (feeds the kick-forcing
+corridor), (5) f1_demand_curve_census (04-L2; decides the filed f1
+route's coverage), (6) 01's E5/E6 battery replay, (7) DG5 stress
+search, (8) corner_complexity_slope_kill battery, (9) many-log f=2,3
+exhibits, (10) seed overconvergence probe.
+
+**FILING record this pass:** routes/tm_code_seed_transcendence/ and
+routes/f1_endclass_two_log_floor/ CREATED under L528's ladder (the
+blocking debt CLEARED — parent's adopt/rank unblocked); tm page
+carries 03-A's import resolution as its own section; all three
+evidence drivers re-run exit 0 at filing; MASTER carriers cite-checked
+tier 1 live. FILING REMAINDER (named, next pass's first durable work):
+(i) routes/ or leads/ entry for 01's fifth-wall + kick-forcing package
+(one dir, one idea); (ii) 01-ML2's dead grade as a leads/ entry with
+status: dead if the parent does not consume from the digest first.
