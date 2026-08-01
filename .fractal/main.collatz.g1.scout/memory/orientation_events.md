@@ -730,3 +730,19 @@ REVIEW seat — but the pattern is standing operator evidence: the
 EXPERIMENT purge rule needs a completed-iteration guard (same class as
 the tail-redeployment detection), and future tail plans should note
 that probe scratch does NOT survive the detached tail seat.
+
+## Harness change: sleep poll batches BLOCKED; background workflows persist (130.3)
+
+The 130.2 hold-the-turn mechanics (60-450 s `sleep N && check` Bash
+batches) are blocked by the current harness build ("Foreground sleep is
+blocked... Do not chain shorter sleeps to work around this block"), so
+the recorded seat-holding pattern is no longer executable verbatim. The
+same build's Workflow contract states background runs persist across
+turn boundaries with task-notifications on completion — the opposite of
+the orphaning behavior that killed the 20.14/130.1 launches. 130.3
+bridged the gap by holding the turn with REAL work (inline EXPERIMENT
+probe + REVIEW-prep reads + journal checks between steps); whether
+turn-end still kills a live fan-out on this build is UNTESTED — do not
+test it on a live width-4 launch. Canon-revision evidence for the
+operator: the SURVEY seat-holding order should name a harness-version
+guard (sleep-based holds vs notification-based waits).
