@@ -427,3 +427,105 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 162.2
+
+- **Model:** Claude Fable 5 (claude-fable-5), Claude Code REVIEW session
+- **Timestamp:** Sat Aug 1 10:46:52 UTC 2026
+- **Iteration label:** 162.2
+- **Central claim audited:** the closeout composite this drain iteration's
+  finish decision rests on — the 162.1-filed terminal estate stands
+  unchanged post-merge (route page, door page, memory estate map
+  byte-frozen; terminal handoff complete with clause 1 OPEN and clauses
+  2–5 at instrument scope; parent residue 9EC5F6EC fully consumed; the
+  withdrawn pool9 C4 cylinder counterexample consumed nowhere), and the
+  FULL official node battery is complete green this iteration (84/84
+  touched evidence legs), with the tracked side effects exactly the five
+  known entries (two tschakaloff `elapsed_seconds` diffs, the keyhole
+  F1 pair, the plan file).
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: (1) my own
+  fresh run of the route gate
+  (`routes/gap_b_parity_bit_event/evidence/main.py`, printed output read,
+  log at `tmp/review/closeout_162_2/rv_route_gate.log`) printed
+  `GAP B PARITY BIT EVENT GATE PASS` with all four RED mutation teeth
+  fired, `(T10) REPETITION PASS: checks=58095; mutations=5`, and the
+  (T1)–(T5) ledgers matching the filed statements; exit 0 confirmed
+  separately. (2) Both battery records read first-hand at this seat:
+  `battery.exit` = 0 twice (ATTACK 09:00:07–09:32:24; CONVERGE's
+  independent detached re-run 09:54:25–10:26:14), each log's last stamped
+  line is the single `gate battery: all green` marker, and my own
+  `grep -c` counts 84 leg headers in each log against my own 84-leg
+  touched-set derivation from test.sh's rule (merge base `40822e1a1293`) —
+  under `set -euo pipefail` marker+exit-0 proves all 84 legs exited 0
+  (the structural argument in CONVERGENCE.md C1.3, re-read and correct).
+  (3) RESOLUTION.md spot-checked per protocol: its L583 ruling
+  re-verified by my own read of the battery2 log — the leg launched
+  09:56:26, entirely after the parent's confessed 09:49:30Z stray
+  SIGTERM (inbox 2522/AA77C39A), and printed its `[PASS]` lines — so the
+  parent's re-run directive is discharged on fresh output, and coverage
+  closes at 84/84 green twice on byte-identical leg files (RESOLVE's own
+  84/84 hash pass). (4) The chain's one downgrade (C8: ATTACK's
+  side-effect completeness — the live auditor returns FAIL on the
+  five-entry surface its own battery produced, CONVERGE's differential
+  trace) and the two tooling findings (F1: the L690 leg writes
+  `mutation_results.json` into the L315 keyhole lead's tracked evidence
+  dir, parent-ruled delete path in 2526/78741421; F2: `touched()` leg
+  ORDER is locale-dependent, coverage must compare sets) are all
+  verified readings of artifacts I inspected, not hearsay. All three
+  records carry the current stamp; CONVERGE/RESOLVE model stamps match
+  their step pins (opus-5/fable-5); ATTACK's served model is unrecorded
+  (no node pin exists — an activity-surface fact, recorded upstream, not
+  imputable either way). No mathematical claim moved: GAP B stays OPEN,
+  the lane RETIRED under order 2E4E09B6, not walled — exactly what the
+  artifacts support.
+
+- **Calibration notes folded here (plan §orientation + RESOLVE §8):**
+  (a) the PREPARE brief's inbox snapshot was stale (listed seven read
+  messages as unread; the wind-down ACK 3238948E already existed) —
+  harmless this run, one recurrence-watch line, not canon revision;
+  (b) the full serial battery is ~1,909–1,937 s wall on this box — it
+  FITS a 2h seat comfortably; the three prior step-boundary kills were
+  seats that started it late or beside heavy filing, and the fourth kill
+  (CONVERGE attempt 1) was the parent's stray pgrep sweep (2522), NOT
+  process-group reaping — do not fold CONVERGE's group-reaping lesson as
+  attempt 1's proven cause; (c) F2 means any future coverage predicate
+  compares leg SETS, never sequences.
+
+- **Precision note recorded after the gates ran:** CONVERGENCE.md's fourth
+  F1 confirmation — the display-gate `files swept` count incrementing
+  5432 → 5433, attributed to the battery-written `mutation_results.json` —
+  does NOT survive the delete: this seat's post-deletion display-gate run
+  still sweeps 5433 files (offending 0, gate green). The count delta's
+  cause is unattributed; F1 itself is unaffected — it stands on the code
+  read at both line sites, the differential `wiki update` output, and the
+  direct file trace. Do not cite the display-gate count as F1 evidence.
+
+### Addendum (fingerprint, same REVIEW session, after all writes)
+
+Audited-state token: `cd04ff3bd4113df32876a130d533a18b605b739d`, computed
+after the filings (the route-page timeless repair applied from ATTACK's
+staged patch; the parent's 2526 ruling executed — keyhole
+`mutation_results.json` deleted with an evidence copy at
+`tmp/review/closeout_162_2/`, keyhole `evidence/_index.md` restored to
+HEAD bytes, `wiki update --path math` confirming "Nothing to update.",
+keyhole path clean in `git status`), the memory fold (audits entry,
+state.md gate-battery facts), and the post-mortem, with the route-local
+gates run green in this seat (tools ledger --check; reflint;
+display-gate offending 0; wiki lint math clean; memory lint clean; node
+lint.sh clean; route `evidence/main.py` re-run fresh by this seat, exit
+0, `GAP B PARITY BIT EVENT GATE PASS`) — the full node battery is
+COMMIT's per this ledger's standing rule, and it is ALREADY complete
+green twice this iteration (ATTACK 09:00:07–09:32:24 exit 0; CONVERGE's
+independent re-run 09:54:25–10:26:14 exit 0), so COMMIT's cheap-gates
+branch applies. The two tschakaloff `elapsed_seconds` diffs remain in
+the tree deliberately (the plan's battery-regenerator carve-out; COMMIT
+commits them) and are inside this token. Exact command run from the
+worktree root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

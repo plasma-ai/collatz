@@ -609,7 +609,7 @@ of the certified bracket `1054/665 < log2 3 < 485/306`.)
    a single integer carries a depth-2 letter ((T9)). The brick stands; what the
    note adds is that it walls the parity form and not the seed-support criterion.
 4. **No brick is proposed for retirement, and nothing here is bar-passing.** GAP
-   B stays OPEN; clause 1 is unmet by everything filed this iteration.
+   B stays OPEN; clause 1 is unmet by every package filed on this route.
 
 ## (T9) The seed cost of all-odd survival: an exhaustive fixed-origin census
 

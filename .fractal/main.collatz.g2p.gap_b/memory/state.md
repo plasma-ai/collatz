@@ -110,6 +110,26 @@ GAP B closed or the route became theorem-walled.
   `math/spine_potential/L528_g2_prime_top_density_kill/doors/mod2_parity_program/_index.md`.
 * Private audit fingerprints and gate record: `memory/audits.md`.
 
+## Gate battery facts
+
+* The full node battery (`scripts/test.sh`) completes in roughly 32 minutes
+  of wall clock on this box run serially and nice'd (84 touched evidence
+  legs at this branch state); it fits one seat comfortably when launched as
+  the seat's first act.
+* `test.sh`'s `touched()` helper ends in a bare `sort -u`, so the leg ORDER
+  is locale-dependent (C vs UTF-8 collation).  Coverage must always be
+  compared as leg sets, never sequences; a sequence comparison can fake a
+  coverage gap on an identical set.
+* Inherited gate-hygiene defect, open until its owner's repair lands: the
+  `L690_keyhole_ladder_rigidity` evidence leg invokes the L315 keyhole
+  lead's `mutation_audit.py` with no `--output`, which writes
+  `mutation_results.json` into that lead's tracked evidence directory; the
+  next `wiki update --path math` then rewrites that lead's `_index.md`.
+  The parent ruled the delete path (remove the JSON, restore the index
+  from HEAD, confirm `wiki update` prints "Nothing to update.") and owns
+  the one-line call-site repair.  Any battery run here recreates the pair
+  until that repair lands.
+
 ## Red fixtures that every reopening must survive
 
 * `nu=1`, the realized constant depth-one word: finite support while the real
