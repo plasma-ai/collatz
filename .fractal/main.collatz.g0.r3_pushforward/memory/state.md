@@ -34,103 +34,124 @@ updated: 2026-07-31T20:35:00Z
   surfaces are the parent's — consequences go to the parent as radio fold
   requests, never as writes from this node.
 
-## What stands on the thread
+## Estate map (the closeout deliverable; timeless present state)
 
-- The pose's branch (ii) landed: the `pushforward_dilation_ladder` lead is
-  filed DEAD (walled) under the corner_window door — the whole
-  block-dilation / cyclic-covariance / carry-bit-recursion class is
-  content-blind (weight-agnostic; base-5 cousin-rig counter-models with
-  genuine nontrivial cycles at (7,3), minima {13,17}); the corner
-  factor-mismatch certificate (max overlap 67 of 91, ≥ 24 unmatched per
-  side) kills the common-G ladder shift by theorem; the currency is exact
-  in both directions (an escape must consume character additivity in the
-  literal base 3 at the literal Δ, coupled at the sign site).
-- The audit ledger (`audits.md`) carries the SURVIVED verdict for that
-  central claim, with the independent fourth-code-path basis; its latest
-  entry is the census REFUTED-and-corrected verdict (see the audit
-  lesson below).
-- TWO MORE LEADS FILED under the corner_window door, both tier-0,
-  audit-ledger verdict SURVIVED on the composed central claim:
-  - `carry_spectrum_gap_instrument` (F1–F4): the exact G presentation
-    ρ(w) ≡ 3^(K−1)·Σ G^(Kq_(s+1)−As) mod Δ with its site alphabet; the
-    standard-word phase law derived on-chain (adjacent-fraction floor
-    factorization — the outside-surface dependency is CLEARED); the
-    certificate reduction (all oriented upper gaps positive on the window
-    ⟹ no corner closure); the half-spectrum MITM theorem (exact successor
-    queries, ≤ 2^⌊A/2⌋ + 2^⌈A/2⌉ states — classical Horowitz–Sahni shape,
-    honesty line on the page, moves no price); F4 walls the quotient-blind
-    kernel-phase class (Δ-periodic queries cannot answer integer successor
-    questions; DISTINCT from relative_phase_wall §8 — §8 kills phase-blind
-    summaries, F4 kills lift-blind queries).
-  - `g_deviation_jump_filtration` (rungs 1–8, the thread's live object):
-    normal form ρ(w) ≡ 2^(A−2)·Σ_m 2^(d_m)·G^m mod Δ (all
-    word-dependence in a power-of-two vector against a fixed
-    G-progression); admissibility = (C1) d_(m−α) ≥ d_m, (C2)
-    d_(m+β) ≥ d_m − 1, (C3) d_β ≥ 0, d_0 ≤ 1; the jump filtration
-    (K-term congruence collapses to J+1 terms); J ≤ 1 strata closure-free
-    UNCONDITIONALLY (the thread's first unconditional exclusion of a
-    nonempty corner stratum); the superlevel-run criterion (one congruence
-    in run boundaries); the window mass collapse: every corner-window
-    closure has mass M(w) = Σ 2^(d_m) in (2 − 1e-22, 6.136) — ≤ 6 sites
-    at level ≥ 0, ≤ 3 at ≥ 1, ≤ 1 at 2, forced valley ≤ −65 — and the
-    ENTIRE two-level stratum is corner-window closure-free (margin
-    ~1.7e19), making the single-run S-unit row G^a = 1 + G^b demand-moot.
-    New two-sided modulus size: 2^(A−74) < Δ < 2^(A−73).
-- THE LEAD NOW CARRIES RUNGS 9–13 (all tier-0 candidate proofs, filed):
-  rung 9 crown normal form (σ-walk unified admissibility, exit shape,
-  deep-arc mass ≥ 11/8 − 2^-75 via the arc-start ≥ β repair, six level
-  signatures, R⊔(α+T) positions, exact load screen); rung 10 the
-  unit-gap telescope wall (an explicit corridor family with n+2 collected
-  monomials for every n ≤ 6.85e19 on one fixed crown — no universal
-  bounded-term telescope; the oriented (x+1)Δ identity carries the sign);
-  rung 11 the arc floor Φ = 1.42913…, the unweighted corridor floor is
-  INERT at the corner (admissibility alone forces M ≥ 2Φ = 2.858), the
-  E=4 six-crown census by position pinning; rung 12 THE EXACT WEIGHTED
-  COORDINATE M_w = Σ 2^(d_m)·2^((m−β)/K) with ceiling 3X*/t0 = 4.6018 —
-  E ≤ 3, and the corrected census: exactly FOUR crowns survive ({β}@0
-  floor 3.0; {0,β}@(0,0) 3.75; the TWO-RUN {β,2β−α}@(0,0) at exactly-ish
-  13/3 = 4.333 with one valley site at 2β; {0,β}@(1,0) 4.5), so every
-  corner-window closure satisfies 27·(valley sum) + C ≡ 0 mod Δ,
-  C ∈ {36, 63, 68, 90}; rung 13 the arc-ladder normal form (both
-  completion halves graded by one jump ladder per arc; budgeted
-  subset-sum over the (2/3)-orbit; first-jump horizons 1/3/8 for the
-  single-run crowns; the sub-T sliver forces crown {β} and jump depth
-  ≥ 238; x-localizations 53.2%/16.8%/6.35%; two OPEN vertex S-unit rows
-  Δ | 3^K − 2^K (shared by two crowns, a live demand instance) and
-  Δ | 5·3^(K−1) − 2^(K+1)).
-- THE AUDIT LESSON THAT CORRECTED THE CENSUS (never re-buy): a
-  400-site-truncated arc floor (WAF) is NOT a floor for a SHORT arc —
-  pricing every arc of a multi-run crown at WAF hides two-run crowns
-  with a one-site gap. The chain's three-crown census fell exactly
-  there (audits.md: REFUTED, corrected in-pass to four crowns; both
-  engines carry the discriminating controls). Short arcs must be priced
-  exactly, per configuration, in both orientations.
-- THE RE-PRICED FRONTIER (next pose's ground): (1) the budgeted
-  subset-sum congruence 3C' + 8(1−r^L) + 8Σδ_k(r^(j_k)−r^L) ≡ 0 mod Δ
-  on the three single-run crowns, with the Archimedean budget and
-  horizons as hard constraints — modulus-specific treatment is open,
-  only universal endpoint telescopes are walled; (2) the fourth crown's
-  arc-ladder form, horizons, and vertex row (named open work — it
-  carries TWO ladders); (3) the two vertex rows as two-term S-unit
-  demands in <2,3> mod Δ. Mass-side facts: emptiness by mass alone is
-  impossible (the corridor floor is attained by the baseline word, a
-  live demand instance); the (1,0) crown dies iff X* falls 2.21% (the
-  arc-floor route to it is closed); the fourth crown's ladder budget is
-  0.2684. Word-side valuation probe recorded non-excluding (v_2(x) =
-  d_β, v_3(ρ) = 0) — do not re-buy. Mann/Conway-Jones/Dvornicich-Zannier
-  skeleton still the recorded published repair shelf on the sieve route.
-  Completion Requirement 1 is NOT met (no branch-(i) corner-scale
-  coupling claimed by any seat — the four-constant congruence is an
-  exact oriented statement but its valley side is unresolved; rung 10's
-  wall is narrower than branch-(ii) strength); the thread continues from
-  the budgeted ladder.
-- Named risks that killed this thread's hoped instrument, never to re-buy:
+### Every claim at this front, tier + one-line status
+
+All on the lead page
+`math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/_index.md`
+unless noted; ALL tier 0 (author-recorded candidate proofs) unless noted.
+
+- Rungs 1-8 (normal form, unit, admissibility, jump filtration, J <= 1
+  strata closure-free, two-level stratum dead, superlevel-run criterion,
+  window mass corridor + two-sided modulus size 2^(A-74) < Delta <
+  2^(A-73)): standing, audit-ledger SURVIVED on the composed claim.
+- Rungs 9-12 (crown normal form, unit-gap telescope wall, arc floor +
+  E=4 census, exact weighted coordinate + corrected FOUR-crown census
+  27V + C' = 0 mod Delta, C' in {36,63,68,90}): standing; the census was
+  REFUTED-as-stated and re-proved corrected in the same audit pass
+  (audits.md) — the WAF short-arc lesson is recorded on the page.
+- Rung 13 (arc-ladder normal form, budgeted subset-sum congruence,
+  horizons 1/3/8, sub-T sliver, x-localizations, vertex rows): standing;
+  its two "OPEN" vertex rows and its sub-T stratum sentence are now
+  annotated resolved (by rungs 14-15).
+- Rung 14 (ALL FOUR vertex rows closure-free by the oriented reduction
+  3^K -> 2^A + strict integer sandwich, baseline doubly via L371(iii)/(iv)
+  tier 1; the fourth crown's ladder form (39,16,3), floor 13/3 - 4.9e-42,
+  horizon exactly 5; the one-jump stratum closure-free on all four crowns
+  at every depth via the head/tail split at K/2): audit-ledger SURVIVED —
+  verified by three independent seats, two independent code paths, and
+  this node's sixth-path exact-integer audit.
+- Rung 15 (the m-cut family: exact reformulations R_m at every cut,
+  unconditional positivity, position-weighted budget transfer through
+  theta = A - K log2 3, recursion (REC) j_(m+1) < 74 + j_m log2 3 +
+  log2(a + b 2^theta B(C)); consequences: K-FREE first-jump ceilings
+  76/78/77/79, last-jump floor j_J > 0.630929754K, jump-count floor
+  J >= 90 on every crown): audit-ledger SURVIVED, same verification
+  depth. The sharp constant (a + b 2^theta B), not (a + 2bB), is what is
+  provable — the slack display was caught and corrected before filing.
+- Frontier corollary (the sub-T sliver of 233,899 integers is EMPTY —
+  composition of rungs 13(e) + 14(a) + 15; the demand window collapses
+  back to L619's theorem interval (T, X*]): audit-ledger SURVIVED.
+- The pushforward_dilation_ladder lead: filed DEAD (walled) — the whole
+  block-dilation/cyclic-covariance/carry-bit-recursion class is
+  content-blind (base-5 cousin-rig counter-models); currency exact in
+  both directions. carry_spectrum_gap_instrument (F1-F4): standing,
+  SURVIVED; F4 walls the quotient-blind kernel-phase class.
+
+### Ranked open questions, with the walls that bound them
+
+1. THE surviving demand at gap g1 (this front's whole remainder): a
+   census crown + a ladder with J >= 90 jumps, j_1 in the K-free window
+   [horizon, 79], j_J > 0.6309K, (REC) at every step. Open: does a SECOND
+   size functional (not the 3^(j_m)/2^(j_(m+1)) ratio the m-cut family
+   measures) separate this set? Named candidate, UNVERIFIED, priced at
+   one full attack turn, recorded in the lead's Frontier: near the
+   ceiling x_m = 1 is forced and R_m = Delta becomes an EXACT S-unit
+   equation; at J = 90 every cut is near-forced — J simultaneous exact
+   equations. Two pre-checks named there (regime degradation as J grows;
+   independence across consecutive cuts — the congruence-level pairing
+   collapsed, integer level may differ). Walls that bound any approach:
+   rung 10 (no universal endpoint telescope), relative_phase_wall §6
+   (tier 1; no estimate-based cancellation), padic_depth_wall (no
+   2-adic/3-adic/invertible-modulus decode), the eighth amendment (no
+   normalized-kernel aggregate), F4 (no quotient-blind query),
+   carry-collapse and the four commons pre-filters, the
+   displacement-tautology fence (universal_ladder survived at pool10 —
+   shape layer decision-empty; decision content lives on the
+   displacement layer).
+2. The (1,0) crown dies iff X* falls 2.21% (below 1.5 t_0) — the
+   arc-floor route is closed (floor attained); only a window-narrowing
+   instrument reaches it.
+3. Rung 12's census enumeration: inherited tier 0; exhaustively re-proved
+   once (the audit that corrected it) but never independently
+   fresh-context verified — first candidate for a verify child at the
+   bulletproof gate, staged as a promotion candidate with rungs 14-15.
+4. The vertex-row duality and rung 13's completeness clauses: verified at
+   analogue cells only, corner-scale by algebra.
+
+### Where every artifact lives
+
+- The claim surface: the lead page (path above), rungs 1-15 + Frontier.
+- Machine checks: the lead's evidence/ — sixteen engines, all bare-run,
+  outputs to gitignored evidence/output/, terminal line status=pass.
+  Rung 14: vertex_and_one_jump.py (+_audit). Rung 15: mcut_recursion.py
+  (+_audit), mcut_battery.py. Corollary: sliver_collapse.py.
+- The audit ledger: memory/audits.md (SURVIVED / REFUTED-and-corrected /
+  SURVIVED chain with fingerprints; the 121.3 entry names the sixth-path
+  engine tmp/review/refute_121_3.py).
+- Verification trail (scratch, git-ignored, survives until cleaned):
+  tmp/attack/ (SUMMARY.md, DERIVATION.md, AUDIT.md, engines, SHA256SUMS),
+  tmp/converge/ (CONVERGENCE.md + mine/: independent_check.py 35 checks,
+  budget_check.py 14, straddle.py, ladder_window.py, sliver.py originals),
+  tmp/resolve/ (RESOLUTION.md + mine/rec_independent.py + promote/ the
+  corrected filing copies + CHANGES.md), tmp/review/ (refute_121_3.py).
+- Prior-iteration post-mortems: the four plan files under plans/.
+
+### Start here (the next leg)
+
+Read the lead page's Frontier, then the audits.md 121.3 entry. The
+demand at gap g1 is now a BOUNDED-FIRST-COORDINATE object: every
+corner-window closure is a census crown plus a >= 90-jump ladder whose
+first jump lives in a K-free window of depth <= 79 and whose steps obey
+(REC). The priced next object is the x_m = 1 simultaneous-exact-equation
+pose (Frontier, UNVERIFIED, two named pre-checks first). Compose with:
+rung 13(f)'s x-localizations, L619's per-x prefix sieve (different
+coordinate — the relation sentence is at rung 14), and L620's crossing
+algebra (same cell, parent's). The parent holds fold requests for the
+door re-price (base points closed, one-jump closed, K-free window,
+sliver closed, J >= 90). Never re-buy: the named risks below, the WAF
+short-arc lesson, the displacement-tautology fence, and everything in
+the fences section of the lead.
+
+- Named risks that killed instruments on this thread, never to re-buy:
   the common-G shift (mismatch certificate), orbit sums / covariance
   identities (universal reindexing), the carry bit-recursions and the 2-3
   shuffle relation (weight-agnostic — formal free-ring zeros), scarcity
   alone as currency (false at base-3 (4,2)), L618 as a carrier for the 92
   block Fourier factors (its continuants govern the continued-fraction
-  ladder, not these factors).
+  ladder, not these factors), uniform Baker-Davenport (circular at the
+  corner), soft-indicator aggregates (eighth amendment).
 
 ## Operational quirks (checked facts)
 

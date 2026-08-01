@@ -33,9 +33,17 @@ desc: |
   corner-window closure satisfies 27(valley sum) + C = 0 mod Delta with
   C in {36, 63, 68, 90}. Rung 13 grades both completion halves of the
   single-run crowns by one jump ladder (budgeted subset-sum over the
-  (2/3)-orbit; first-jump horizons 1/3/8; two open two-term S-unit vertex
-  rows). Rung 10 walls universal unit-gap telescopes (no bounded-term
-  reduction of the valley below 6.8e19 terms). Tier 0, author-recorded.
+  (2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-15 close the ladder
+  base: all four vertex rows are dead (oriented reduction 3^K -> 2^A plus
+  a strict integer sandwich under Delta > 2^(A-74)), the fourth crown's
+  ladder form is derived (one frozen one-site arc, constants (39,16,3),
+  floor 13/3 - 4.9e-42, horizon 5), the whole one-jump stratum is
+  closure-free at every depth, and every surviving ladder obeys the m-cut
+  recursion: first jump in a K-FREE window (ceiling 76/78/77/79 per
+  crown), last jump past 0.6309K, at least 90 jumps; the sub-T sliver is
+  empty and the demand window collapses back to (T, X*]. Rung 10 walls
+  universal unit-gap telescopes (no bounded-term reduction of the valley
+  below 6.8e19 terms). Tier 0, author-recorded.
 tags: []
 sources: []
 status: open
@@ -65,6 +73,13 @@ independent audit path (fourth-crown floor 13/3, brute-force ground
 truth at two cells, the 68/27 constant). weighted_verify.py: the
 weighted sandwich literal on analogue words. arc_ladder.py: rung 13
 (arc-ladder factorization, horizons, sliver, vertex rows, 32 checks).
+vertex_and_one_jump.py + vertex_and_one_jump_audit.py: rung 14 (vertex
+rows dead, fourth crown, one-jump kill; 25 + 6 checks, two code paths).
+mcut_recursion.py + mcut_recursion_audit.py: rung 15 (m-cut family,
+K-free first-jump ceiling, jump-count floor; 12 + 14 checks, two code
+paths). mcut_battery.py: rung 15 on every real analogue ladder
+(2,501,389 words, 221,818 cut instances). sliver_collapse.py: the
+sub-T sliver corollary (7 checks).
 All exit 0 bare from this location; outputs land in the gitignored
 output/; expected terminal line status=pass.
 
@@ -618,18 +633,21 @@ For the three SINGLE-RUN census crowns the single arc starts at
 corner-window closure with that crown is exactly a jump ladder satisfying
 
 \[
- \text{(i)}\quad 3C' + 8\,(1-r^L) + 8\sum_k \delta_k\,(r^{j_k}-r^L)
- \equiv 0 \pmod{\Delta},\qquad 3C' \in \{4, 7, 10\},
+ \text{(i)}\quad 3C + 8\,(1-r^L) + 8\sum_k \delta_k\,(r^{j_k}-r^L)
+ \equiv 0 \pmod{\Delta},\qquad 3C \in \{4, 7, 10\},
 \]
+
+(`C` is rung 12's crown sum in `G`-values, so `3C in {4,7,10}` for the three
+single-run crowns; rung 12's normalized constant is `C' = 27C`.)
 
 \[
  \text{(ii)}\quad \nu\,\Bigl(\tfrac{1-\nu^L}{1-\nu} + \sum_k \delta_k\,\tfrac{\nu^{j_k}(1-\nu^{L-j_k})}{1-\nu}\Bigr) \;\le\; \tfrac{3X^*}{t_0} - (\text{crown weight}),
 \]
 
 with `L = K-1` (`{beta}`) or `K-2` (`{0,beta}`). The fourth crown's demand is
-the same congruence with `27 C' = 68` and TWO ladders (arcs from `sigma(beta)
+the same congruence with `27C = 68` and TWO ladders (arcs from `sigma(beta)
 = 2beta`, one site, and from `sigma(2beta-alpha) = 3beta-alpha`); its
-combined form is not written here — named open work. In particular
+combined form is derived at rung 14(b). In particular
 `d_(2beta) = -1` for every corner-window closure (in the fourth crown `2beta`
 is the short arc's single site, forced to `-1`).
 
@@ -663,7 +681,9 @@ completely: every corner-window closure with `x <= Tlow + 2`,
 (every other census crown, the fourth included, has floor `>= 3.75`); with
 `x <= Tlow` the budget collapses to `2.6e-42` and the first jump obeys
 `j_1 >= 238` (`j_1 >= 123` for the boundary pair). The sub-`T` demand stratum
-is the baseline word plus jumps of arc-depth 238 or more.
+is the baseline word plus jumps of arc-depth 238 or more. (That stratum is
+now EMPTY: the baseline dies at rung 14(a), and the depth floors contradict
+rung 15's first-jump ceiling — see the Frontier corollary.)
 
 ### (f) Per-crown x-localization
 
@@ -687,12 +707,13 @@ rows in `<2,3>`:
 | `{0,beta}(0,0)` minimal | `Delta \| 5*3^(K-1) - 2^(K+1)` |
 
 (from (i): `12 - 8r^(K-1)`, `18 - 8r^(K-2)`, `15 - 8r^(K-2)` cleared of
-denominators; the first two are associates). These are OPEN: no small-order
-or factorization input is consumed, and the outside-subtree sieve scan is not
-cited. The baseline's `x` sits just under `T` and **inside** the demand
-window `(t_0, X*]` as a real, so the first row is a live demand instance. The
-fourth crown's minimal extension is a fourth vertex word whose reduced row is
-not derived here — named open work beside (c)'s.
+denominators; the first two are associates). These rows are RESOLVED — dead
+— at rung 14(a), by the oriented reduction `3^K -> 2^A` and the strict
+integer sandwich (no small-order or factorization input consumed). The
+baseline's `x` sits just under `T` and **inside** the demand window
+`(t_0, X*]` as a real, so the first row was a live demand instance, not a
+window artifact. The fourth crown's vertex row is derived and killed at
+rung 14(a)-(b).
 
 **Negative result (recorded so it is not re-bought).** The `(1,0)` crown is
 NOT killable by mass: its weighted floor `4.5` is attained by its admissible
@@ -711,45 +732,353 @@ reductions inside literal `(Z/N)^*` at two positive-`Delta` cells including
 the duality; the horizon mechanism validated exhaustively at `(27,17)`; twin
 containment with target-swap; three verdict-flipping controls).
 
-## Frontier
+## Rung 14 — the vertex rows and the one-jump stratum (candidate proof)
 
-Rungs 9-13 re-price the demand. The source side has **no free crown data
-left**: by rung 12's corrected census every corner-window closure satisfies
+Rung 13's base points are its four jump-free words, and its lowest inhabited
+stratum is one jump. Both are closure-free at the corner.
+
+### (a) All four vertex rows are dead
+
+`gcd(6, Delta) = 1` (`Delta` is odd; `Delta == 2^A == (-1)^A == -1 (mod 3)`
+since `A` is odd), so any `2^a 3^b` multiple is an equivalence modulo
+`Delta`. Using
+`3^K = 2^A (mod Delta)`:
+
+| vertex word | row | reduces to | size |
+| --- | --- | --- | --- |
+| `{beta}`, `{0,beta}(1,0)` | `Delta \| 3^K - 2^K` | `Delta \| 2^alpha - 1` | `< 2^alpha` |
+| `{0,beta}(0,0)` | `Delta \| 5*3^(K-1) - 2^(K+1)` | `Delta \| 5*2^(alpha-1) - 3` | `< 2^(alpha+2)` |
+| `{beta, 2beta-alpha}` | `Delta \| 13*3^(K-2) - 2^(K+1)` | `Delta \| 13*2^(alpha-1) - 9` | `< 2^(alpha+3)` |
+
+Each reduced integer is strictly positive, and by rung 8's `Delta > 2^(A-74) =
+2^(alpha+K-74)` with `K > 77` each is strictly below `Delta`. Divisibility is
+impossible. □
+
+The first row has an independent kill: its word has `rho = 3^K - 2^K`, hence
+`x = F`, and `L371(iii)`/`(iv)` (tier 1) exclude an integral closure there.
+
+**Consequence.** Every corner-window closure on a census crown has at least one
+ladder jump.
+
+### (b) The fourth crown's ladder form and vertex
+
+Under `sigma(m) = m - alpha (mod K)`, `beta -> 2beta -> c -> 3beta-alpha` with
+`c = 2beta - alpha = 5K - 3A`. So the crown `{beta, c}` is separated by the
+single site `2beta`, frozen at level `-1`: a length-1 arc carries only
+`e_0 = 0` and therefore **no free ladder datum**. The other arc starts at
+`3beta - alpha` and has length exactly `L = K - 3`; it is the only ladder.
+
+Because `G` is a unit power with `G^K = 2` and `G^A = 3`, `G^(xK+yA) = 2^x 3^y`;
+hence `G^beta = 4/3`, `G^c = 32/27`, `G^(2beta) = 16/9`,
+`G^(3beta-alpha) = 128/81`. With rung 12's `C = 68/27`, the frozen site's
+`G^(2beta)/2 = 8/9`, and rung 13(b)'s `u_0 = G^(3beta-alpha)/2 = 64/81`,
+multiplying the closure condition by the unit `27/4` gives exactly
 
 \[
- 27 \cdot (\text{valley sum}) + C' \equiv 0 \pmod{\Delta},\qquad
- C' \in \{36,\ 63,\ 68,\ 90\},
+ 23 + 16\Bigl[1 - r^{K-3} + \sum_k \delta_k (r^{j_k} - r^{K-3})\Bigr]
+ \equiv 0 \pmod{\Delta}.
 \]
 
-one constant per surviving crown, and by rung 13 the valley data of the three
-single-run crowns is one jump ladder `(j_k, delta_k)` grading BOTH completion
-halves — congruence (i) as a budgeted subset-sum over the `r`-orbit
-`{(2/3)^j mod Delta}` with the Archimedean budget (ii), first-jump horizons
-`(1, 3, 8)`, the sub-`T` sliver collapsed to arc-depth `>= 238`, and the
-x-localizations of (f). The two vertex rows — `Delta | 3^K - 2^K` (shared by
-two crowns, a live demand instance at `x` just under `T`) and
-`Delta | 5*3^(K-1) - 2^(K+1)` — are its explicit base points, both OPEN.
+Jump-free this is `39 - 16 r^(K-3)`, i.e. `Delta | 13*3^(K-2) - 2^(K+1)`, the
+fourth row of (a).
 
-**The priced objects, in order:** (1) the budgeted subset-sum congruence (i)
-on the three single-run crowns — rung 10's wall bars universal endpoint
-telescopes, nothing bars modulus-specific treatment of the budgeted ladder;
-(2) the fourth crown's arc-ladder form, horizons, and vertex row (open work
-named at rung 13 — it carries TWO ladders); (3) the two vertex rows as
-two-term S-unit demands in `<2,3> mod Delta`. A first word-side valuation
-probe is recorded at rung 11's engines and non-excluding (`v_2(x) = d_beta`,
-`v_3(rho) = 0`) — do not re-buy.
+**Budget and horizon.** With `w(m) = 2^((m-beta)/K)` and `f = 2^(c/K)/2`, the
+rigorous 400-term floor is
+`F_(4,400) = 1 + 2^((3K-2A)/K) + nu + f(1-nu^400)/(1-nu)`, and
 
-**Where the remaining Archimedean slack is.** The exact coordinate removed
-the ladder spread (rung 8's factor `~2`). What remains: the window width
-itself (`X*` falling below `1.5 t_0`, a 2.21% improvement, kills the `(1,0)`
-crown — the arc-floor route to that crown is closed, its floor is attained);
-and per-`x` composition on the localized strata of (f). Emptiness by mass
-alone is impossible: the corridor floor is attained by the baseline word,
-itself a live demand instance.
+- `13/3 - F_(4,400) = 4.905614e-42` (so the crown's census floor is `13/3`
+  **exactly** in the ideal limit `A/K -> log_2 3`, since
+  `1 + 8/9 + 2/3 + 3(16/27) = 39/9`; the deficit is the 43rd convergent's
+  error propagated through those four terms);
+- available room `3X*/t_0 - F_(4,400) = 0.268417414746174510837833767314...`
+  — the informal `3X*/t_0 - 13/3` UNDERSTATES it by that same `4.9e-42`;
+- the first jump obeys `j_1 >= 5`, stated without logarithms: a first jump at
+  depth `j` costs at least `f nu^j (1-nu^400)/(1-nu)`, which **exceeds** the
+  room for `j = 1,2,3,4` and **fits inside** it at `j = 5`. So `5` is the exact
+  horizon.
 
-The unrestricted two-term `S`-unit row (`G^a = 1 + G^b`) and the `J = 2`
-companion stay recorded and window-moot, as rung 8 left them; rung 13's
-vertex rows are their corridor-sharpened descendants.
+This discharges rung 13's scope debt: (c)–(g) now cover all four crowns.
+
+### (c) No corner-window closure has exactly one ladder jump
+
+Every crown's one-jump demand has the uniform form
+
+\[
+ a - b(1+\delta) r^{L} + b\,\delta\, r^{j} \equiv 0 \pmod{\Delta},
+ \qquad 1 \le j \le L-1,\ \delta \ge 1,
+\]
+
+with `(a,b,ell)` equal to `(3,2,1)`, `(15,8,2)`, `(9,4,2)`, `(39,16,3)` and
+`L = K - ell`. Clearing by `3^L`, multiplying by `3^(j+ell)`, substituting
+`3^K -> 2^A` and stripping the 2-power gives the **head row**; multiplying only
+by `3^ell` and regrouping at the common power before substituting gives the
+**tail row** (its common divisors are `6, 12, 36, 24`):
+
+\[
+\begin{aligned}
+ H &= a\,2^{\alpha'}3^{j} - (1+\delta)3^{j+\ell} + \delta\,2^{\alpha+j+\ell},\\
+ Q &= 2^{n}\bigl(a'2^{\alpha} - b'\bigr) + b'\delta\bigl(3^{n} - 2^{n}\bigr),
+ \qquad n = L - j ,
+\end{aligned}
+\]
+
+where per crown (in the order above): the head's stripped 2-power is
+`2^(L + v2(b))`, so `alpha' = alpha + ell - v2(b) = alpha, alpha-1, alpha,
+alpha-1`; the tail's removed common divisor is `6, 12, 36, 24`; and
+`(a', b') = (1,1), (5,6), (1,1), (13,18)`.
+
+The corridor gives `delta < (40/3) nu^(-j) < 14 * 2^(alpha j / K)`. If
+`j <= K/2` then `1+delta < 15*2^(3K/10) < (13/18)2^alpha` (the binding constant
+is the fourth row's), so `H > 0`, and `H < 132*2^(alpha+8j/5) <
+2^(alpha+4K/5+8) < 2^(A-74) < Delta` using `3^5 < 2^8`, `alpha < 3K/5` and
+`K/5 > 82`. Otherwise `n < K/2`, `Q > 0` by the displayed regrouping, and
+`Q < 265*2^(alpha+8n/5) < 2^(alpha+4K/5+9) < Delta` using `K/5 > 83`. Every
+depth lies in exactly one case, so no such closure exists. □
+
+The proof permits every integer `delta >= 1`; the Mersenne restriction
+`delta = 2^e - 1` is not needed.
+
+### Orientation, the `+1`, and twins
+
+Oriented at `t = 0`; no absolute value anywhere. For the baseline crown the
+exact carry row is `rho = 3^K - (1+delta)2^K + delta 2^(j+1) 3^(K-1-j) = x
+Delta`, and replacing `3^K` by `2^A - Delta` moves one determinant to the
+demand side: `2^A - (1+delta)2^K + delta 2^(j+1) 3^(K-1-j) = (x+1) Delta`. The
+`+1` is that literal determinant, and the contradiction is the strict integer
+sandwich, never an estimate. The sign site is real: at the inhabited twin
+`(K,A) = (7,11)` the determinant is negative and an actual `{beta}`-crown
+one-jump closure occurs at `(j,delta) = (3,1)`, so replacing `Delta` by
+`|Delta|` would prove a falsehood.
+
+### Relation to L619
+
+The arc coordinate `j` counts carry-summand steps from a crown-dependent valley
+start; L619's `k` counts shortcut-map time from a fixed orbit element. The
+origins differ by a crown- and rotation-dependent cyclic shift, so `j = k` is
+false and L619's scope `k <= 122` is neither used nor extended. The shared
+feature is only the geometric budget. This proof uses no fixed local threshold
+at all: it pairs each head depth with its complementary tail length.
+
+### Scope and dependencies
+
+Tier 0, author-recorded. Inherits rung 8's `(D)`, rung 12's four-crown census,
+rung 13(a)/(b)'s arc factorization, and rung 13(d)'s budget — none re-proved
+here. This kills the zero- and one-jump strata only; the multi-jump demand is
+open (see rung 15).
+
+**Engines.** `evidence/vertex_and_one_jump.py` (25 checks: exact-Fraction
+re-certification of `Delta > 2^(A-74)`; 2,501,389 words enumerated at all 15
+reachable analogue cells, the whole demand hitting exactly `(2,1)` and `(4,2)`;
+440 structurally applicable one-jump rows at the 7 non-degenerate empties with
+direct/raw/head/tail agreement and zero mismatches, 87 of them fourth-crown;
+Decimal-60 budget and horizon) and `evidence/vertex_and_one_jump_audit.py`
+(6 checks, an independent second code path: 560 arbitrary-height algebra rows,
+split-boundary probes at a `(A,K) = (793,500)` proxy, and a fourth-coefficient
+mutation firing 125 times). Every mandated control flips in the same run:
+translated target, unrelated same-cardinality replacement, planted modulus,
+`Delta +- 2`, and the two inhabited twins.
+
+## Rung 15 — the m-cut family and the ladder recursion (candidate proof)
+
+Rung 14's head and tail rows are the two ends of a one-parameter family of
+exact reformulations, one per cut index, and the family is usable at every
+intermediate cut. The consequence is a recursion that bounds how fast a ladder
+may descend — and, at `m = 0`, a bound on the first jump's depth **that does
+not contain `K`**.
+
+### (a) The family
+
+Fix a census crown with constants `(a,b,ell)` (rung 14(c)), `L = K - ell`, and a
+ladder `(j_1 < ... < j_J)` with heights `delta_k >= 1`, `D = sum_k delta_k`. Put
+`j_0 = 0`. For each `m in {0,...,J}` multiply the ladder row by `3^(K+j_m)`,
+substitute `3^K = 2^A (mod Delta)` in the constant term and in the jump terms
+`k <= m` — legal precisely because those terms carry 3-exponent
+`K + j_m - j_k >= K` — leave the terms `k > m` unreduced, and strip the unit
+`2^s` with `s = j_(m+1)` (`s = L` when `m = J`):
+
+\[
+ R_m = a\,2^{A-s}3^{j_m} - b(1+D)\,2^{L-s}3^{\ell+j_m} +
+     b\!\!\sum_{k\le m}\!\!\delta_k 2^{A+j_k-s}3^{j_m-j_k} +
+     b\!\!\sum_{k>m}\!\!\delta_k 2^{j_k-s}3^{K+j_m-j_k}.
+\]
+
+`Delta | R_m` iff the word is a closure, for every `m`. `m = 0` is rung 14's
+tail row and `m = J` is its head row.
+
+### (b) `R_m > 0`, with no hypothesis on the jump heights
+
+Split the single negative term `b(1+D)2^(L-s)3^(ell+j_m)` into its `1`-share
+and its per-jump `delta_k`-shares. The `1`-share is dominated by the constant
+term (`a 2^(alpha+ell) > b 3^ell`). The `delta_k`-share is dominated by that
+jump's own term: the ratio is `(2/3)^(j_k+ell) 2^alpha >= 1` for a reduced term
+(`j_k + ell <= K` since `j_k <= L-1`) and `(3/2)^(L-j_k) >= 1` for an unreduced
+one. Hence `R_m > 0` unconditionally. □
+
+### (c) `R_m` is small, via the position-weighted corridor
+
+Rung 13(d)'s budget bounds the position-weighted sum
+`sum_k delta_k nu^(j_k) <= B(C)` with `B(C) = 2.4026 / 1.2776 / 0.1526` and,
+by rung 14(b), `0.45295` for the fourth crown. Since
+`(2/3)^j = nu^j 2^(theta j / K)` with `theta = A - K log_2 3 = 1.284e-22 > 0`
+and `j <= K`,
+
+\[
+ \sum_k \delta_k (2/3)^{j_k} \;\le\; 2^{\theta} B(C).
+\]
+
+The reduced block of `R_m` is exactly, and the unreduced block is (after
+`3^K < 2^A`) strictly less than, `3^(j_m) 2^(A-s)` times its share of that
+sum; the two shares partition the ladder, so the single budget covers both:
+
+\[
+ 0 \;<\; R_m \;<\; \bigl(a + b\,2^{\theta} B(C)\bigr)\,2^{A-s}\,3^{j_m}.
+\]
+
+### (d) The recursion
+
+`Delta | R_m` with `0 < R_m` forces `R_m >= Delta > 2^(A-74)`, hence for every
+`m in {0,...,J-1}`
+
+\[
+ \boxed{\ j_{m+1} \;<\; 74 + j_m\log_2 3 + \log_2\!\bigl(a + b\,2^{\theta}B(C)\bigr).\ }
+ \tag{REC}
+\]
+
+and, at `m = J` (where `s = L`), `3^(j_J) (a + b 2^theta B) 2^ell > 2^(K-74)`.
+(`2^theta B(C) < B(C) + 10^-21`, so any rational upper bound on `B(C)` padded
+by `10^-4` absorbs the transfer factor; the engines do exactly that. The
+jump-count iteration in `mcut_recursion.py` conservatively runs (REC) with the
+WEAKER constant `a + 2bB` at intermediate cuts — weakening (REC) only lowers
+the floor it proves — and the audit engine re-verifies `J >= 90` under the
+sharp constant.)
+
+**Consequences at the corner constants.**
+
+| | value |
+| --- | --- |
+| first-jump ceiling (`m = 0`, `j_0 = 0`) — **no `K` in it** | `j_1 <= 76 / 78 / 77 / 79` per crown |
+| the same under the crude position-blind bound `B = 14` | `j_1 <= 82` — so the ceiling does not depend on `B(C)`'s accuracy |
+| last-jump floor (`m = J`) | `j_J > 129739485180145375336 = 0.630929754 K` |
+| jump-count floor (iterate (REC)) | `J >= 90` on every crown |
+| `J = 1` | impossible — rung 14(c) is the `J = 1` corner of this rung |
+
+With rung 13(d)'s first-jump horizons (`1 / 3 / 8`) and rung 14(b)'s (`5`), the
+first jump lives in a **finite, `K`-independent window**:
+
+```
+  {beta}         j_1 in [1, 76]        {0,beta}(0,0)  j_1 in [3, 78]
+  {0,beta}(1,0)  j_1 in [8, 77]        {beta, c}      j_1 in [5, 79]
+```
+
+The ceiling is fixed by the determinant's bit-deficit alone (`Delta > 2^(A-74)`)
+— not by `K`, not by the window width.
+
+### (e) Not claimed
+
+Emptiness. Ladders with `J >= 90`, first jump inside a `<= 79`-deep window and
+last jump past `0.6309 K`, survive every row of the family. Sharpening `B(C)`
+moves the ceiling only logarithmically. The obstruction is structural: at cut
+`m` the reduction can only bring 3-exponents down to `j_m`, so the row's size is
+`~2^(A-j_(m+1)) 3^(j_m)` and the sandwich closes only when the ratio
+`3^(j_m)/2^(j_(m+1))` is below `2^(-74)` — a single scalar inequality per cut,
+which a geometrically-growing ladder satisfies at no cut.
+
+### Fences
+
+Oriented at `t = 0` throughout; no absolute value, no magnitude estimate, no
+normalized-kernel aggregate, no witness search. The only modulus read is the
+literal full `Delta`. The `+1` is spent at orientation exactly as in rung 14.
+The orientation premise is checked to FAIL at the inhabited twin
+`(K,A) = (7,11)` (`2^11 - 3^7 = -139 < 0`), which is where genuine closures
+live.
+
+### Scope and dependencies
+
+Tier 0, author-recorded. Inherits rung 8's `(D)`, rung 12's census, rung
+13(a)/(b)'s factorization, rung 13(d)'s `B(C)`, and rung 14(b)'s fourth-crown
+budget.
+
+**Engine.** `evidence/mcut_recursion.py` — 12 checks, 0 failures: every `R_m` an
+exact reformulation and strictly positive over 7,520 (cell, crown, ladder, cut)
+instances at 7 cells with `J` up to 6; the `m = 0` and `m = J` ends reproducing
+rung 14's `Q` and `H` identically as integers (up to their unit scales) on 96
+one-jump instances; the `log_2 3` enclosure pinned to `1e-193`; the three
+corner consequences with exact integer/Fraction arithmetic; and discriminating
+controls — the sandwich CLOSES one above the ceiling (8/8 rows) and genuinely
+FAILS at the ceiling itself (4/4 crowns, so the bound is not padded),
+coefficient mutation fires 8/8, and the twin orientation control fires.
+
+**Audit engine.** `evidence/mcut_recursion_audit.py` — 14 checks, 0 failures,
+an independent second code path (fresh `R_m` implementation with every
+substitution/strip legality condition asserted, adversarial heights to
+`2^200 - 1`, boundary depths `j_1 = 1`/`j_J = L-1`, and a `log_2 3` enclosure
+by direct big-integer power comparison at `q = 10^6`): reproduces the
+ceilings and floors, re-verifies `J >= 90` under the sharp (REC) constant,
+verifies the sliver composition with the baseline case named, and pins the
+slack-constant display defect (the slack constant
+`a + 2bB` yields ceilings 77/79/77/79, contradicting the table on two
+crowns).
+
+**Analogue-cell battery.** `evidence/mcut_battery.py` — 7 checks, 0 failures:
+every one of the 2,501,389 words at the 15 reachable cells is enumerated, the
+44,368 real admissible census-crown ladders (per crown 20,299 / 9,611 / 9,611 /
+4,847; per jump count `J = 1..7` with 43,928 of them multi-jump) are run through
+every cut index for 221,818 instances, with zero reformulation mismatches and
+zero nonpositive rows; the whole-demand ground truth still hits exactly `(2,1)`
+and `(4,2)`; and the constant-perturbation control fires on 44,368/44,368 words
+in the same run. The battery's `J = 1` count is exactly 440 — rung 14's own
+figure, reproduced through a third code path.
+
+## Frontier
+
+Rungs 14–15 close the base of the ladder filtration. The four vertex rows are
+dead, the one-jump stratum is dead on all four crowns, and every surviving
+ladder now satisfies the m-cut recursion (REC). The demand that remains is
+exactly:
+
+> a census crown, a ladder with `J >= 90` jumps, first jump in the
+> `K`-independent window `[horizon, 79]`, last jump past `0.6309 K`, and
+> `j_(m+1) < 74 + j_m log_2 3 + O(1)` at every step.
+
+**The priced objects, in order:** (1) the surviving ladder set above — the open
+question is whether a *second* size functional (not the
+`3^(j_m)/2^(j_(m+1))` ratio the m-cut family measures) separates it; (2) the
+`x`-localizations of rung 13(f) composed with the jump-count floor `J >= 90`;
+(3) the first-jump window itself — it is finite and `K`-free, so any instrument
+that prices a *single* `(j_1, delta_1)` pair now prices a bounded object.
+(Rung 13(e)'s sub-`T` sliver is no longer on this list; it is closed, below.)
+
+**A named candidate for (1), UNVERIFIED — no attack has run on it** (priced at one full attack turn): each cut gives `R_m = x_m
+Delta` with `x_m` a positive integer below `(a + b 2^theta B) 3^(j_m)
+2^(74 - j_(m+1))`; when `j_(m+1)` sits within ~1.6 bits of the kill threshold
+this forces `x_m = 1`, turning the cut into the EXACT equation `R_m = Delta`
+— an S-unit identity at the full modulus, far more rigid than a
+divisibility. A ladder at the jump-count floor `J = 90` climbs from
+`j_1 <= 79` to `j_J > 0.6309 K` with every step within `O(1)` of (REC)'s
+maximum, hence every cut near the forced regime — `J` simultaneous exact
+equations. Two pre-checks before any spend, neither done: (i) how fast the
+forced-`x_m = 1` regime degrades as `J` grows past 90 (slack returns and
+`x_m` is free again); (ii) whether `R_m = Delta` at consecutive cuts is
+independent information or collapses to the single row (the head/tail
+congruence pairing collapsed for exactly that reason; these are integer
+equations, not congruences, so the answer may differ — it must be checked
+first).
+
+**Corollary (verified, `evidence/sliver_collapse.py`, 7 checks, 0 failures).**
+Rung 13(e) confines the sub-`T` stratum (`x <= Tlow + 2`) to the baseline word
+plus crown-`{beta}` ladders with `j_1 >= 238` (`>= 123` at the boundary pair).
+The baseline word is dead by rung 14(a); for the ladders, rung 15's ceiling
+for crown `{beta}` is `j_1 <= 76` (the collapsed in-sliver budget tightens it
+to `75`), contradicting both floors. So **the sub-`T` sliver contains no
+corner-window closure** — a composition of rungs 13(e), 14(a) and 15: the
+233,899 integers rung 12 added below `floor(T)` are removed, and the demand
+window collapses back to L619's theorem interval `(T, X*]`. Rung 12's
+"corridor floor is `3 - 6.24e-17`, not `3`" correction is thereby retired.
+
+The two vertex rows are no longer base points — they are resolved. Rung 13(g)'s
+"OPEN" annotation on them should be updated when this lands, as should rung
+13(e)'s "the sub-`T` demand stratum is the baseline word plus jumps of arc-depth
+238 or more" (that stratum is now empty).
 
 ## Fences and sign
 
@@ -858,6 +1187,32 @@ constant in a literal `(Z/N)^*` with a wrong-constant control.
 `G`-power machinery.
 
 `evidence/arc_ladder.py` (rung 13) — 32 checks as listed at the rung.
+
+`evidence/vertex_and_one_jump.py` (rung 14) — 25 checks: exact-Fraction
+re-certification of `Delta > 2^(A-74)`; 2,501,389 words at all 15 reachable
+analogue cells with the whole demand hitting exactly `(2,1)` and `(4,2)`;
+440 one-jump rows at the 7 non-degenerate empties with direct/raw/head/tail
+agreement (87 fourth-crown); Decimal-60 budget and horizon; every mandated
+control flipping in the same run. `evidence/vertex_and_one_jump_audit.py` —
+the independent second code path (6 checks: 560 arbitrary-height algebra
+rows, split-boundary probes, coefficient mutation firing 125 times).
+
+`evidence/mcut_recursion.py` (rung 15) — 12 checks: every `R_m` an exact
+reformulation and strictly positive over 7,520 instances; the ends
+reproducing rung 14's `Q`/`H`; the corner ceilings/floors in exact
+arithmetic; the not-padded control (the sandwich genuinely fails AT the
+ceiling, 4/4) and the kill-above-ceiling proxy (8/8).
+`evidence/mcut_recursion_audit.py` — the independent second path (14
+checks: legality-asserted `R_m`, adversarial heights to `2^200 - 1`,
+`log_2 3` by direct big-integer power comparison, `J >= 90` under the
+sharp (REC) constant, the slack-display defect pinned).
+`evidence/mcut_battery.py` — the analogue battery (7 checks: all 44,368
+real admissible census-crown ladders at every cut, 221,818 instances,
+zero mismatches/nonpositives).
+
+`evidence/sliver_collapse.py` (Frontier corollary) — 7 checks: the
+floor-vs-ceiling contradiction, the baseline's rung-14(a) exponent
+sandwich, and the 233,899-integer sliver's removal.
 
 Expected terminal lines of every engine (all run bare from this directory;
 outputs land in the gitignored `output/`):

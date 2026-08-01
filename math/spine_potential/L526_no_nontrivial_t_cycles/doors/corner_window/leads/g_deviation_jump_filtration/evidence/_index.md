@@ -19,12 +19,19 @@ desc: |
   truth at two cells, the 68/27 constant). weighted_verify.py: the
   weighted sandwich literal on analogue words. arc_ladder.py: rung 13
   (arc-ladder factorization, horizons, sliver, vertex rows, 32 checks).
+  vertex_and_one_jump.py + vertex_and_one_jump_audit.py: rung 14 (vertex
+  rows dead, fourth crown, one-jump kill; 25 + 6 checks, two code
+  paths). mcut_recursion.py + mcut_recursion_audit.py: rung 15 (m-cut
+  family, K-free first-jump ceiling, jump-count floor; 12 + 14 checks,
+  two code paths). mcut_battery.py: rung 15 on every real analogue
+  ladder (2,501,389 words, 221,818 cut instances). sliver_collapse.py:
+  the sub-T sliver corollary (7 checks).
   All exit 0 bare from this location; outputs land in the gitignored
   output/; expected terminal line status=pass.
 tags: []
 sources: []
 created: 2026-07-31T22:44:18Z
-updated: 2026-08-01T01:37:39Z
+updated: 2026-08-01T05:18:22Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence
@@ -47,9 +54,21 @@ updated: 2026-08-01T01:37:39Z
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/main.py|main.py]]: ...
 
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_battery.py|mcut_battery.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_recursion.py|mcut_recursion.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/mcut_recursion_audit.py|mcut_recursion_audit.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/sliver_collapse.py|sliver_collapse.py]]: ...
+
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/t0_side_check.py|t0_side_check.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/unit_gap_telescope.py|unit_gap_telescope.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/vertex_and_one_jump.py|vertex_and_one_jump.py]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/vertex_and_one_jump_audit.py|vertex_and_one_jump_audit.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/g_deviation_jump_filtration/evidence/weighted_census.py|weighted_census.py]]: ...
 

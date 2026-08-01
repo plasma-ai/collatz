@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-08-01T01:37:39Z
+updated: 2026-08-01T05:18:22Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads
@@ -103,9 +103,17 @@ the two-run {beta, 2beta-alpha} at (0,0), {0,beta} at (1,0) -- so every
 corner-window closure satisfies 27(valley sum) + C = 0 mod Delta with
 C in {36, 63, 68, 90}. Rung 13 grades both completion halves of the
 single-run crowns by one jump ladder (budgeted subset-sum over the
-(2/3)-orbit; first-jump horizons 1/3/8; two open two-term S-unit vertex
-rows). Rung 10 walls universal unit-gap telescopes (no bounded-term
-reduction of the valley below 6.8e19 terms). Tier 0, author-recorded.
+(2/3)-orbit; first-jump horizons 1/3/8). Rungs 14-15 close the ladder
+base: all four vertex rows are dead (oriented reduction 3^K -> 2^A plus
+a strict integer sandwich under Delta > 2^(A-74)), the fourth crown's
+ladder form is derived (one frozen one-site arc, constants (39,16,3),
+floor 13/3 - 4.9e-42, horizon 5), the whole one-jump stratum is
+closure-free at every depth, and every surviving ladder obeys the m-cut
+recursion: first jump in a K-FREE window (ceiling 76/78/77/79 per
+crown), last jump past 0.6309K, at least 90 jumps; the sub-T sliver is
+empty and the demand window collapses back to (T, X*]. Rung 10 walls
+universal unit-gap telescopes (no bounded-term reduction of the valley
+below 6.8e19 terms). Tier 0, author-recorded.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder/]]: Walled lead: the oriented push-forward comparison at the full
 modulus, attacked through the dilation ladder of the canonical

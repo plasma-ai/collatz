@@ -199,3 +199,94 @@ The finish gate treats the broken REVIEW-to-fingerprint chain as it should:
 this iteration does not finish regardless (Completion Requirement 1 is NOT
 met, adjudicated above); the next iteration's REVIEW re-covers the settled
 text with an unbroken chain.
+
+## Entry: vertex rows, one-jump stratum, and the m-cut recursion (121.3)
+
+Model stamp: Claude Fable 5 (`claude-fable-5`), REVIEW seat, attached.
+Timestamp: Sat Aug 1 05:10:23 UTC 2026. Iteration label: 121.3.
+
+**Central claim audited (the rung 14 + 15 composition the filing stands
+on):** at the corner cell, on the corrected four-crown census, (a) all four
+vertex rows are closure-free (the three reductions `Delta | 2^alpha - 1`,
+`Delta | 5*2^(alpha-1) - 3`, `Delta | 13*2^(alpha-1) - 9`, each strictly
+inside `(0, Delta)` by rung 8's `Delta > 2^(A-74)`; the baseline doubly, via
+L371(iii)/(iv) tier 1); (b) the fourth crown carries one frozen one-site arc
+and one `K-3`-site ladder with congruence constants `(39,16,3)`, floor
+`13/3 - 4.9056e-42`, room `0.26841741...`, horizon exactly 5; (c) the
+one-jump stratum is closure-free on all four crowns at every depth
+(head/tail split at `K/2`); and (d) every surviving ladder obeys the m-cut
+recursion (REC) `j_(m+1) < 74 + j_m*log2(3) + log2(a + b*2^theta*B(C))`,
+forcing the K-free first-jump ceilings 76/78/77/79, last-jump floor
+`j_J > 0.630929754*K`, jump-count floor `J >= 90`, and (with rungs 13(e) +
+14(a)) the sub-T sliver empty — the demand window collapsing back to
+`(T, X*]`.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete basis, this seat's own: (1) a fresh SIXTH code path
+(`tmp/review/refute_121_3.py`, 9 checks, 0 failures, `status=pass`, printed
+output read this step) written from the two staged DRAFTS' displayed
+formulas, never from any prior engine — its decisive check is the m-cut
+reformulation as an EXACT INTEGER identity (no modular reduction):
+`2^s*R_m - W*3^(ell+j_m) = Delta*(a*3^(j_m) + b*sum_(k<=m)
+delta_k*2^(j_k)*3^(j_m-j_k))` over 2,642 (crown, ladder, cut) instances at
+the fully-computable cell (K,A) = (41,65) with adversarial heights to 2^60
+and boundary depths, mismatches 0; plus unconditional positivity (0
+nonpositive), the R1-corrected SHARP size bound `R_m <
+(a + b*mass)*2^(A-s)*3^(j_m)` with `mass = sum delta_k (2/3)^(j_k)` exact
+(0 violations), the four corner ceilings reproduced by exact
+integer power-of-2 comparison from the declared padded budgets WITH the
+not-padded boundary confirmed (`(a+b*Bbar) > 2^(ceil-74)`), all three
+vertex reductions exact mod Delta, a discriminating control (dropping the
+constant-term substitution breaks the ledger identity — fires), and raw
+cycle-equation ground truth free of the crown machinery (genuine closure
+found at (4,2); at the twin (7,11), Delta = -139 < 0 with 11
+|Delta|-closures — orientation is load-bearing). (2) Hand-walks this seat:
+gcd(6,Delta) = 1 both halves; V1/V2/V4 reductions and sandwiches; the
+budget transfer `(2/3)^j = nu^j*2^(theta*j/K)`; the two-block partition
+that makes the SHARP constant `(a + b*2^theta*B)` provable (RESOLVE's R1 —
+the blocks partition the ladder, one budget covers both); (REC) from the
+oriented sandwich; and the ceiling arithmetic `74 + log2(7.806 / 25.22 /
+9.611 / 46.25)` giving 76/78/77/79. Chain beneath: ATTACK's three claims
+HELD by CONVERGE (independent re-derivation, 35+14-check engines, interval
+arithmetic stronger than the attack's Decimal-60) and spot-checked plus
+re-verified at full depth by RESOLVE (fresh 14-check engine, adversarial
+heights to 2^200-1); all nine engines reproduced byte-identically by
+RESOLVE from digest-verified copies; RESOLVE closed CONVERGE's named L371
+coverage gap by reading the ledger row live. Defects found upstream and
+already repaired in the staged copies I file from: R1 (slack display
+constant `a+2bB` contradicted the ceiling table — corrected to the sharp
+provable constant), R2 (sliver corollary under-cited: the jump-free
+baseline word needs rung 14(a) — corrected; the engine's tautology check 4
+made real), R3 (undefined `alpha', a', b'` — defined), D1 (ATTACK's
+mis-typeset threshold formula — the draft carries the logarithm-free form),
+D2 (cosmetic TeX). Known limits ON the record, not discovered here: rung
+12's census enumeration inherited tier-0 (no verifying seat re-enumerated
+it this iteration; the 121.2 audit did exhaustively); rungs are candidate
+proofs, tier-0 author-recorded throughout; the multi-jump demand (J >= 90,
+first jump in a K-free window, j_J > 0.6309K) remains OPEN — rung 15
+narrows gap g1, it does not resolve it; Completion Requirement 1's
+branch-(i)/(ii) full strength is NOT met by this filing (all seats concur);
+the p9 wind-down order re-routes completion to the orderly-wind-down
+branch, adjudicated in the plan's post-mortem.
+
+Addendum (audited-state fingerprint). Computed at the REVIEW seat after all
+filings, corrections, memory fold, and post-mortem were on disk; the filed
+surface includes rungs 14-15 + the Frontier rewrite on the lead page, the
+six evidence engines (all green from filed locations this step), the rung-13
+annotations, the D3 repair, and the one battery-found lint repair (the
+display's wrapped list marker). Token:
+`46c970ddf7d4d215e31887da5f480ba6fa912f8d`. Command, run from the worktree
+root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.r3_pushforward/.fractal/main.collatz.g0.r3_pushforward/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate record at fingerprint time: full battery (test.sh) exit 0; wiki lint
+math/wiki/helm all "No issues found"; memory lint clean; tools ledger
+--check and tools reflint clean; all six filed evidence legs green bare
+from their filed locations.
