@@ -100,7 +100,28 @@ uncommitted; the two new caps draw 300). TERMINAL and consumed: verify_wstar_cha
 verify_kill_spotaudit. COUNTERSIGN QUEUE: zone_ii DONE, L611 DONE,
 L594 staged; research wave3 copy still held (43B37B97); research
 wave5 four-lot candidate verdicts arrived (3294F274, intake at
-MANAGE/next PLAN).
+MANAGE/next PLAN); **NEW, both acked-queued by radio:** g0's
+relative_phase_wall tier 0→1 booking (pool9 lot 2, report at its
+steward's report/report.md; FB50FBAD) and research's verify_cycle2
+CONCUR grading (BARRIER + STEPCL at pin 481aa091, steward copies
+5306BF9A/B3EBE1AA held; 332F9085) — both enter the next root
+countersign docket, bookings standing at owners' pens meanwhile.
+STEERING EXECUTED THIS WINDOW (radios of record): scout 129.2 triaged
+whole per the signal book (N1 CS-R → research 332F9085; N2
+entry-ceiling + N6 band-crossing → g2p 2D713CA0; N3 forced collar →
+door 1A1AB554; N4 Pisot ray + N5 VW measure-pairing → g1 AC969EB5;
+filings ride the scout's recorded F1–F6 debt — owners adopt/rank on
+arrival); g2p.gap_a's corner-cycle return-coordinate pinch relayed to
+g0 (FB50FBAD, cycles ground); g1's escape-(ii) pricing wall relayed to
+the door (custody-bearing); g1's three asks answered from records
+(item E closed, krvz pages ride the scout wave, qlane staircase: no
+root record — source UUID requested); L393 wave_minima 7.9MB
+write-home defect routed to g2p (custody); g2p third-census docket
+nudge sent inside 2D713CA0; kernel grant-ack consumed (its L601
+disclosure repair scheduled lane-side at ~$25). Held for SYNC:
+BAA1B6D2, 3C4D65DB, 93C60E97 (replies/canon-evidence, no blocking
+content; port's model-column gap already carried in the captain
+headline 4D47BCDC).
 
 ### Merge-wave census (current; trajectories from committed diffs)
 
@@ -1019,11 +1040,28 @@ OPEN for the replacement docket; δ̂/L → 4log₂3−5 not 4/3, the 19/12
 approximation slip; deficit_trend.py's broken 64-bit floor constant
 replaced by a certified-exact enclosure — wrong from k=790). The
 steward's lot 3 family exhibit (0^k1-style δ vs δ̂ divergence) and the
-−δ−1 bound ride the REPLACEMENT docket unadopted. **REPLACEMENT:
-verify_df_bridge2 spawns at MANAGE** — $250, all six lots re-run whole
-(independence is not salvageable piecewise), pinned at the post-repair
-commit (verify surviving strength; the repairs are root-pen,
-root-verified). **STAGED, deferred spawn with trigger:** the door's
+−δ−1 bound ride the REPLACEMENT docket unadopted. The steward's stop then THRASHED — root's
+breach-ack reply itself fired a second breach event (DBF1B004) — and it
+was KILLED at its own request at $72.96/250 final (registry terminal),
+branch + forensics preserved, zero verdicts filed; its branch awaits
+the next PREPARE's merge choreography (reason of record:
+killed-contaminated, forensics-bearing, no claim surface).
+**REPLACEMENT: verify_df_bridge2 AT SEA** — $250 cap / $100 iter / 90m
+steps / 0/0/0 / local / no-sync, pin
+`402c91c37b7f9d86a5c41494dc53ab07a8dabaae` (the post-repair
+mid-iteration commit), seeded from the predecessor's battery-passed
+surfaces with the pin literal reconciled, L601 pointer corrected to
+tier 0, two NEW named seams added verdict-neutral (N1(2)'s −δ−1
+sharpness question; the δ vs δ̂ interchange on long-zero-prefix
+windows), and the HARDENED COMMISSIONER-CONDUCT TERM in its seed
+(nothing inbound mid-run but KILL/STOP; anomalous inbox items recorded
+unread, never opened). Full spawn battery green at spawn: config
+read-back 250/100/90m/local/no-sync/0/0/0, steps byte-identical to the
+battery-passed predecessor except the pin swap, EXECUTE
+codex/gpt-5.6-sol, codex math_prompt byte-identical +
+model_instructions_file above first section, test.sh populated, seed
+block byte-equal, single 40-hex literal = the pin, escalation +
+sealed-fence + commit-auth greps all present. **STAGED, deferred spawn with trigger:** the door's
 Mahler package pooled verify ($250) — spawns at the first root window
 after the door's REVIEW files the package and the filing merges up
 (told: D3A4012A). **STAGED behind the replacement's return:** the
@@ -1032,9 +1070,10 @@ pooled {band_deficit_partition + confinement_digit_ledger} pass
 with the bridge; the confinement package composes on the same ground
 and the deck chain now stands 3-deep on unverified ground, so the
 pooled pass is owed by the wake rule at the replacement's return).
-Verify pool position: 3,750 armed; df_bridge consumed ~$30 of its 250
-draw before the stop (true-up at MANAGE), replacement draws 250,
-Mahler holds 250 staged.
+Verify pool position after the true-up: 3,750 armed − 72.96 consumed
+(df_bridge, terminal) − 250 committed (df_bridge2, at sea) = ~3,427
+uncommitted, of which Mahler holds 250 staged on the door-merge
+trigger.
 Kernel lane: the pause-window `stopping` state RESOLVED itself — the
 lane is active and mid-W1 (L325 stage-1 survived its clean-clone gate,
 acked B29D77E8); no restart action was needed. Scout health-checked:
