@@ -377,3 +377,263 @@ The shared Independence section applies unchanged. This lot used the frozen
 page and drivers, the passed lot-1 dictionary, the sanctioned ledger read, and
 its direct-integer leg. **Verdict: refutation-failed.** This is the package's
 first survived independent cycle for lot 2; this vehicle makes no tier claim.
+
+## Lot 3 — THEOREM N1 and COROLLARY N1′
+
+### (a) Restatement
+
+**Named check 1 — whole statement.** For every word and every all-one window
+\([t,t+L)\), define
+\[
+\Lambda_t=3^{O_t}+C_t,\qquad
+\widehat\delta(t,L)=\lfloor O_t\log_2 3\rfloor-t-L,\qquad
+\delta(t,L)=\lfloor\log_2\Lambda_t\rfloor-t-L\ge\widehat\delta(t,L).
+\]
+THEOREM N1 asserts five clauses.
+
+1. Unconditionally,
+   \(R_{t+L}\ge(2^{t+L}-2^t-C_t)/3^{O_t}\).
+2. If \(L\ge2\) and \(\delta(t,L)\le-2\), then
+   \(\beta(t+L)=\lfloor\log_2R_{t+L}\rfloor\ge-\delta(t,L)-3\).
+   On `0^t1^L`, equality is
+   \(R_{t+L}=2^t(2^L-1)\) and
+   \(\beta=-\delta-1\); hence the published `-3` is not witnessed sharp.
+   The general sharpening \(\beta\ge-\delta-1\) is explicitly OPEN, not part
+   of the theorem.
+3. If \(\widehat\delta(t,L)\ge1\), the lower bound in clause 1 is below 2
+   (indeed below \(1/2\)); that bound forces no seed bit.
+4. If the one-window is maximal and flanked by zeros, with left and right zero
+   positions \(z_J=t-1,z_{J+1}=t+L\) and \(k_J=O_t\), then its lacunary
+   product-formula gap is exactly
+   \(z_{J+1}-\lfloor k_J\log_2 3\rfloor=-\widehat\delta(t,L)\).
+5. On the explicitly built `w*`, the exact \(\delta\)-values at the first nine
+   anchors are
+   `-17, 1, 57, 192, 491, 1125, 2435, 5105, 10505`, identical to the pinned T5
+   margins. The lower-form trend satisfies
+   \(t_i/L_i\to4\), \(O_{t_i}/t_i\to1\), and
+   \(\widehat\delta/L_i\to4\log_2 3-5\), displayed as `1.33985...`; the
+   block-20 finite measurement is `1.33974`.
+
+COROLLARY N1′ then claims a ruling: the height-lock and sparse-zeros
+irrationality instruments are “one lane” and every argument whose only
+non-congruence input is archimedean reduces to the sign of one scalar; the lane
+is vacuous in the stated resistance region, including `w*`, so the
+digit-forcing branch cannot be closed archimedeanly. It says this closes a lane,
+not L527, and explicitly leaves residue nonvanishing, the N2 toll, and genuine
+2-adic finiteness untouched. The resistance sentence says a schedule resists
+exactly when \(\lfloor O_t\log_2 3\rfloor-t\) covers \(L\). The pinned rung is
+**Candidate proof awaiting adversarial audit**, with finite tables labeled
+**Computational evidence**.
+
+### (b) Checklist verdicts
+
+1. **Almost all upgraded to all — failure in the consequence, not N1(1)--(5).**
+   A local identity for one gap is upgraded to a universal ruling about every
+   archimedean-only argument without a defined class or entailment proof.
+2. **Induction presupposing termination — not applicable.**
+3. **Probabilistic/averaging heuristic as proof — clear.** The asymptotic limit
+   is derived from explicit counts, not statistical extrapolation.
+4. **Circular Collatz-equivalent premise — clear.** The local bounds do not
+   assume digit infinitude or L527.
+5. **Exceptional set dropped — not applicable.**
+6. **2-adic conjugacy misuse — clear for N1.** It concludes only an unbounded
+   top-bit floor when the stated subsequence exists.
+7. **Finite verification overreach — clear in the prose scope, but not enough
+   to save the lot.** The block-20 trend is labeled finite and the limit has an
+   analytic derivation. The executable evidence contract fails separately.
+8. **Relaxed/averaged convergence substituted — not applicable.**
+9. **Model-class transport instead of entailment — not applicable.**
+10. **Finite instances asserted uniform — clear for N1(1)--(5); failure for
+    N1′ is stronger.** The universal “any argument” sentence has no formal
+    inventory at all, rather than merely too few test cases.
+11. **Consequence sentences — failure.** “One scalar,” “any archimedean
+    argument,” and “exactly the resistant region” do not follow. A zero-flanked
+    exact family below gives \(\delta=1\) while
+    \(\widehat\delta=9-t\to-\infty\), so the exact height deficit and the
+    N1(4) gap even have opposite signs.
+12. **Sequence inventory bounds — failure in N1′.** N1(4) correctly fences
+    maximal zero-flanked windows; N1′ silently expands that identity to an
+    undefined class of all archimedean arguments. The `w*` schedule itself is
+    explicit and bounded correctly.
+13. **Reproducibility notes — failure.** The frozen evidence page says every
+    driver accepts an output-report path and is exit-determining.
+    `deficit_trend.py` accepts a block count, writes no report, has no
+    assertion/failure accumulator, and survived a corrupted floor routine.
+14. **Verdict words — clear.** The full verdict appears below.
+15. **Certified brackets — clear as far as used.** The Decimal routine has an
+    exact-power fallback near its stated margin; no capped routine silently
+    returns a cap artifact. Its missing content gate is a separate failure.
+16. **Harness with no failing input — failure for the frozen trend leg.** A
+    `+1` corruption of every non-fallback floor shifted the global supremum
+    from 19 to 18, still printed `MATCH` on blocks 1--19, and returned normally.
+    The verifier leg itself has a real failing input: `--overstrengthen` printed
+    79 failures and terminated unsuccessfully.
+
+### (c) Weakest steps re-derived
+
+**Named check 2 — weakest-step derivation.** Put \(n=t+L\),
+\(p=3^{O_t}\), and let \(x=T^t(R_n)\). The next \(L\) pre-step parities are
+odd, so repeated use of \(x+1\mapsto3(x+1)/2\) requires
+\(2^L\mid x+1\), whence \(x\ge2^L-1\). The exact cylinder identity
+\(pR_n+C_t=2^tx\) gives N1(1).
+
+Let \(q=\lfloor\log_2\Lambda_t\rfloor=n+\delta\). If \(L\ge2\) and
+\(\delta\le-2\), then
+\(C_t<\Lambda_t<2^{n+\delta+1}\) and \(2^t\le2^{n-2}\). Therefore the
+numerator in N1(1) is strictly larger than \(2^{n-2}\), while
+\(p\le\Lambda_t<2^{n+\delta+1}\). Thus
+\(R_n>2^{-\delta-3}\), and integrality yields
+\(\beta(n)\ge-\delta-3\). For `0^t1^L`, \(p=1,C_t=0\), so
+\(\delta=-(t+L)\), \(R_n=2^t(2^L-1)\), and
+\(\beta=t+L-1=-\delta-1\). My exhaustive branch-state attack found no
+counterexample to the OPEN `-1` sharpening in 33,493,498 eligible windows, but
+this finite survival neither proves nor decides it; the sharpening remains
+OPEN.
+
+For N1(3), \(\widehat\delta\ge1\) means
+\(p\ge2^{t+L+1}\), whereas the numerator is less than \(2^{t+L}\), so the
+displayed lower bound is below \(1/2\). For N1(4), the left flank is a zero,
+so the number of ones before \(z_J=t-1\) equals \(O_t\); substituting the next
+zero \(z_{J+1}=t+L\) gives the claimed equality with
+\(-\widehat\delta\), with no off-by-one. The verifier checked 4,096 such index
+instances, including \(t=1,L=1\).
+
+Finally,
+\[
+\frac{\widehat\delta(t_i,L_i)}{L_i}
+=\frac{O_{t_i}}{t_i}\frac{t_i}{L_i}\log_2 3
+-\frac{t_i}{L_i}-1+o(1),
+\]
+so the two pinned limits give \(4\log_2 3-5\). This establishes the trend for
+\(\widehat\delta\); it does not identify \(\delta\) with
+\(\widehat\delta\).
+
+### (d) Strongest attack
+
+**Named check 3 — exhibited mathematical refutation.** For each \(t\ge10\),
+take the strict past
+\[
+0^{t-8}1^7 0
+\]
+and follow it by the maximal, zero-flanked window `11` and an exit `0`. At the
+window start,
+\[
+O_t=7,\quad 3^{O_t}=2187,\quad
+C_t=(3^7-2^7)2^{t-8}=2059\,2^{t-8}.
+\]
+The integer \(\Lambda_t=2187+2059\,2^{t-8}\) lies in
+\([2^{t+3},2^{t+4})\), so for \(L=2\)
+\[
+\delta(t,2)=1,\qquad \widehat\delta(t,2)=11-t-2=9-t.
+\]
+Thus \(\delta-\widehat\delta=t-8\to\infty\), and for every \(t\ge10\)
+the two signs differ. N1(4)'s exact lacunary gap is
+\(-\widehat\delta=t-9\to\infty\), while the carry-aware deficit used by
+N1(2) is the constant \(+1\) and never fires. This is on N1(4)'s own maximal,
+zero-flanked domain. It directly refutes the pinned “ONE deficit functional”
+and “same obstruction” consequence as stated. The required repair shape is to
+name two distinct scalars, assign each instrument to the one it actually uses,
+and add an explicit hypothesis controlling
+\(\delta-\widehat\delta\) before any lane equivalence or partition is claimed.
+The broader “any archimedean argument” sentence must also be narrowed to a
+formally defined instrument class actually entailed by the proved inequalities.
+
+The structurally disjoint leg grows strict-past states as a binary branch tree,
+then appends one-windows by endpoint parity; the author engines instead
+enumerate complete words and use closed carry formulas. Exact rerun:
+
+```sh
+.fractal/main.collatz.verify_df_bridge2/tmp/venv/bin/python \
+  .fractal/main.collatz.verify_df_bridge2/harness/lot3/reproduce.py \
+  --tmax 20 --lmax 18 --prefix-family-max 512
+```
+
+Printed output:
+
+```text
+TMAX=20 LMAX=18 PASTS=2097151
+ELIGIBLE_DELTA_WINDOWS=33493498
+UNCONDITIONAL_BOUND_BAD=0
+PINNED_MINUS_DELTA_MINUS_3_BAD=0
+OPEN_MINUS_DELTA_MINUS_1_BAD=0
+BEST_OPEN_GAP_ROW=(beta+delta+1,t,L,O,C,R_t,y_t,R_N,delta,beta)
+(0, 0, 2, 0, 0, 0, 0, 3, -2, 1)
+VACUITY_BAD=0
+LONG_ZERO_PREFIX_CASES=510
+LONG_ZERO_PREFIX_BAD=0 MAX_DELTA_MINUS_HAT=510
+OPPOSITE_SIGN_FAMILY_CASES=503
+OPPOSITE_SIGN_BAD=0 MAX_OPPOSITE_GAP=504
+ZERO_PAIR_CASES=4096 ZERO_PAIR_BAD=0
+VACUITY_PAIR_ROWS=[(20, 2, 15, 6, 1, 3, 1048544, 14348906, 4194272), (20, 2, 15, 6, 1, 0, 1018352, 13935563, 1018352)] PAIR_OK=1
+OVERSTRENGTHEN_BAD=0
+TOTAL_BAD=0
+FAIL_INPUT=--overstrengthen
+```
+
+The same-scalar pair in the output has identical
+\((t,L,O,\delta,\widehat\delta)=(20,2,15,6,1)\) but packets 3 and 0; even
+within a scalar cell, packet nonvanishing is additional arithmetic data.
+
+**Named check 4 — frozen evidence reruns and mutation teeth.** The frozen
+primary driver printed 15 checks and zero failures; the frozen independent
+driver printed all 32 PASS rows, the nine exact T5 margins, and zero failures.
+Both generated JSON objects equal their pinned reports. A scratch mutation of
+the independent driver's first expected margin (`-17` to `-18`) produced one
+named FAIL, `CHECKS=32 FAILURES=1`, and unsuccessful termination.
+
+The exact trend rerun printed:
+
+```text
+blocks=20  N=83883691  zeros=250  one_density=0.99999702
+block 19: max=-11237836  -delta_hat=-11237836  MATCH
+block 20: max=-23299622  -delta_hat=-22477159  (edge: successor zero outside range)
+global sup over 249 gaps = 19, at zero position 31
+```
+
+It also printed the block-20 ratio `1.33974` and MATCH for blocks 1--19. But the
+driver has no exit-determining assertion. After changing its non-fallback floor
+to return one too large, it printed shifted values (global supremum 18), still
+printed MATCH for blocks 1--19, and printed process status 0. Exact defect:
+`evidence/deficit_trend.py` contains only displays; the evidence page's sentence
+that every driver takes an output-report path and is exit-determining is false.
+Repair shape: add an output path if promised, exact expected landmarks and
+range-edge assertions that control termination, and a mutation test that makes
+each asserted quantity fail independently.
+
+**Named check 6 — cross-lot scalar guard, awaiting lot 5 closure.** The exact
+pinned definition bytes are:
+
+```text
+δ̂(t,L) = ⌊O_t log₂3⌋ − t − L ,      δ(t,L) = ⌊log₂Λ_t⌋ − t − L ≥ δ̂(t,L) .
+```
+
+N1(3)--(4) use \(\widehat\delta\); N1(2) and the later limsup partition use
+\(\delta\). They are not byte-identical scalar definitions, and the family
+above proves the difference is unbounded and sign-changing. The formal
+N1′/R2 cross-lot adjudication remains marked **awaiting lot 5**, but lot 3
+already fails any silent interchange.
+
+### (e) Dependency check
+
+**Named check 5 — live ledger and batch order.** N1's cylinder algebra is
+self-contained and may use the already-passed lot-1 alignment definitions; it
+does not require lot 2. L260 supplies only the live tier-2 shortcut-map and
+pre-step parity convention. L601 is live tier 0, but its \(O,C,R,\nu\)
+notation is definitional material restated on the package page; no TIF*
+equivalence or integrality assertion from L601 is used to prove N1. L527 is the
+open target, not a premise. L577's live tier-1 anchor schedule is relevant only
+to identifying the cofinal H1 inventory; the explicit `w*` construction and
+all margin computations are reproduced from their displayed rule. The T5
+table comparison is an identification/check target, not a premise for the N1
+inequalities. Contract item (e) therefore passes; the lot falls on its own
+consequence and evidence claims, not on a tier-0 dependency.
+
+### Independence
+
+The shared Independence section applies unchanged. The refuting family was
+fixed before author evidence ran, uses frozen definitions, and is preserved in
+the disjoint leg. **Verdict: refuted-as-stated.** N1(1)--(5) themselves
+survived the attacks reported here, and the OPEN `-delta-1` sharpening remains
+undecided; the aggregate lot falls because COROLLARY N1′ conflates two
+sign-changing scalars and because its trend leg's reproducibility claim is
+false. No tier action is taken by this verifier.

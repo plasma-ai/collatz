@@ -16,15 +16,19 @@ move without moving this branch's merge-base; the merge-base itself remains the
 frozen commit.
 
 Lots 1 (THEOREM A) and 2 (COROLLARY B plus the M=1 witness) are closed
-`refutation-failed`. Their independent legs are `harness/lot1/reproduce.py` and
-`harness/lot2/reproduce.py`, and `REPORT.md` carries both full contracts. Lot 3
-is mathematically attacked and its leg exists, but its report section is the
-current open work. Lots 4--6 remain for the following pass.
+`refutation-failed`. Lot 3 (THEOREM N1 plus COROLLARY N1′) is closed
+`refuted-as-stated`: N1(1)--(5) survived, but N1′ conflates the exact deficit
+with the lower-form deficit on a zero-flanked family where their signs differ,
+and `deficit_trend.py` is not exit-determining. The independent legs are
+`harness/lot1/reproduce.py`, `harness/lot2/reproduce.py`, and
+`harness/lot3/reproduce.py`; `REPORT.md` carries all three full contracts. Lots
+4--6 remain for the following pass.
 
 The exact scalar line parked for the cross-lot check is
 `δ̂(t,L) = ⌊O_t log₂3⌋ − t − L , δ(t,L) = ⌊log₂Λ_t⌋ − t − L ≥ δ̂(t,L)`.
-The lot-3 attack has found a zero-flanked family on which these scalars have
-opposite signs; adjudication belongs in the lot-3 report section.
+For strict past `0^(t-8)1^7 0` followed by the maximal window `11` and exit
+`0`, `δ=1` while `δ̂=9-t`; the gap is unbounded. Lot 5 must compare its
+partition scalar against these exact bytes before adjudication.
 
 The frozen page explicitly consumes L577 although the seed's row-context list
 omitted it. Live L577 is tier 1, unstaled, and byte-equal to pin; radio
