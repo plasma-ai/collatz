@@ -469,3 +469,36 @@ updated: 2026-07-29T13:41:03Z
   cites only in the safe direction" rule (D2) is now binding prose
   law; it cost one grep to catch and would have cost a refutation
   later.
+
+## 133.1 (the residual-tail decision; first post-pause-window iteration)
+
+- ATTACK **$15.07** (codex, 60.6 min) — AT the sub-$15 alarm line on a
+  decision pose; the alarm discharged by the anchor test's honest
+  answer (the attack itself declared its band table route-(i)
+  aggregation; the genuine novelty is the MOVING modulus + the
+  collapse). Pattern holds: decide-the-class poses price low, the
+  verification chain is the product's engine.
+- CONVERGE overdelivered its most consequential surplus since 2.11:
+  N1–N9 (the universal crossing-collision law generalizing the
+  attack's adjacency bound to ALL pairs; the recycling-mass reduction;
+  the completion-side constant; the analytic instrument) PLUS a
+  recorded SELF-CORRECTION (§15: its own first heuristic refuted, the
+  corrected Mertens analysis is the deliverable — margin ≈ 1.9
+  bits/crossing). On decision poses price CONVERGE as the closer.
+- RESOLVE found TWO real disagreements (N8's unconditional 3-free
+  sentence REFUTED with the exact law; the corner constants refined
+  1.9 → 1.5–1.9) and staged the COMPLETE 18-file promote package with
+  execution-ready hunks — the staged-complete + exact-hunk shape held
+  again. New staging rule folded: stamp real timestamps in staged
+  frontmatter, never TBD (six files needed fill at filing).
+  RESOLVE also caught its own battery cwd/control-flag errata
+  same-step — record the real invocation on evidence _index pages.
+- REVIEW (this seat): own 20-check fourteenth-lineage engine (~5s,
+  trajectory harness + direct enumeration; mutation control flips 2
+  named checks) + 16-file filing + 7 hunks + 3 pool9 adjudications +
+  full map pass + fold; the manifest again made filing mechanical.
+- Salvage-confirm pattern (new): a dead iteration's product re-ran
+  byte-identical THREE independent times (ATTACK S0, CONVERGE §2,
+  RESOLVE §3) — pricing a salvage-confirm leg at ~$3–5 of any seat's
+  budget is right; never re-derive what a digest-verified re-run
+  settles.

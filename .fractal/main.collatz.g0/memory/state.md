@@ -7,10 +7,212 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:41:03Z
-updated: 2026-07-31T20:45:00Z
+updated: 2026-08-01T00:05:00Z
 ---
 
 # state
+
+## Children (state at 133.2 PREPARE census — supersedes 133.1)
+
+- **Merges executed at 133.2 PREPARE** (pre-merge
+  `783ce3ac604164caf03128175c89e41a0ff7392c`): parent 0ba0954a =
+  root 138.1/138.2 wave (4 commits). Zero conflicts, nothing parked,
+  tree clean, gates green post-merge (ledger --check, reflint, wiki×3
+  update+lint — the three desc NOTEs are the known upstream-owned
+  L645/L302 rows). NO child merges due: THREE ACTIVE children
+  (r3_pushforward, verify_pool10, scout4) identified at act (2), all
+  untouched — SEVENTH clean PREPARE under the amended order. r3's 8
+  branch commits ride until its completion merge (active-child law).
+- **Wave deltas on/near my ground:** `math/g0_cycles/` + L526 tree +
+  chart/orders/anatomy/approach_vetting + NODE.md/steps ALL
+  UNCHANGED. Ledger: **L683 tier 1→2 BOOKED** (Garcia–Tal FLOOR, the
+  fleet's second full kernel triple; divergence-side, row explicitly
+  decides nothing on L526; only the tier cell moved). helm/ledger.md
+  Position REWRITTEN: fleet ≈ 32,000 spent of 61,446 armed (52%);
+  the 2026-07-31 ~20:00Z billing outage is now ledger canon
+  (in-flight steps died at $0, clean pause, verified resume) —
+  consistent with the 133.1 meter-reset read, plan against the
+  ledger position; sponsor-approved +9,000 concentration on the L527
+  realization layer (g1 earmark + digit-forcing door program);
+  keyhole rigidity core L690–L692 + orbit-selection functional
+  named. Rest of wave: L528 band_deficit_partition lead + the fence
+  extremal below-clause repair (g2p ground, ~340k lines of evidence
+  JSON), L683 fidelity_report filed, root memory/plan files. None of
+  it moves my pose.
+- **Child trajectories:** r3_pushforward ACTIVE healthy ($98.35/$425
+  = 23%, below marks $212.50/$318.75, last ~17m; branch intel,
+  hypothesis until merge: **121.1 iteration commit FILED — two
+  corner_window leads**: carry_spectrum_gap_instrument (salvaged
+  F1–F4 floor + quotient-blind kernel-phase wall) and
+  g_deviation_jump_filtration (G-deviation normal form, J<=1 strata
+  unconditionally closure-free, window-mass corridor kills the
+  two-level layer; frontier re-priced to the corridor-restricted run
+  congruence); audit survived fresh re-run + independent hand-walk —
+  consistent with the 133.1 steer; now mid-121.2). verify_pool10
+  ACTIVE fresh ($3.20/$250, zero branch commits — mid-iteration-1 on
+  the four-lot docket, normal). scout4 ACTIVE fresh ($4.47/$300,
+  zero branch commits — mid-iteration-1 on the four-ground
+  commission, normal). All hands off; judgment marks pool10
+  $125/$187.50, scout4 $150/$225.
+- **133.1 battery-log courtesy check:** tmp/battery_1331_manage.log
+  scanned — every FAIL string is an [ok] control leg (rc=1
+  expected); no real red on the record; COMMIT's 133.1 debt was
+  executed (783ce3ac records battery status). Nothing owed.
+- **Deltas brief:** tmp/prepare_deltas.md stamped 133.2 (standing
+  debts ride whole from 133.1's lists).
+
+## MANAGE record (133.1) — the REVIEW seat-handoff executed; pool10 + scout4 SPAWNED and VERIFIED; r3 steered
+
+- **SEAT HANDOFF (the 2.10/2.15 precedent):** REVIEW's session ended
+  at the step boundary mid-battery; MANAGE re-ran the gate battery,
+  landed the filing commit **d4dcc55ec53b488eb8d590eaab41c065ebfebbc7**
+  (the whole 133.1 filing wave + memory + plan), and computed the
+  fingerprint token `e69de29b…` (empty-input hash — surface committed;
+  addendum on audits.md §133.1). **COMMIT: do NOT re-run the
+  fingerprint against the now-empty surface — read the audits.md
+  addendum as the re-verification of record, verify d4dcc55e exists
+  and carries the seat-handoff note in its message, and land the
+  iteration commit on top.** Battery status at this record: convention
+  gates green (ledger --check, reflint, wiki math — REVIEW's own
+  hands); every 133.1-filed evidence leg green TWICE from filed
+  locations; the full multi-area evidence sweep (touched() vs
+  merge-base after the 469-file wave) still in flight at leg 26+
+  (L583 all-scale, upstream-owned) — log at
+  `tmp/battery_1331_manage.log`; COMMIT reads its final verdict from
+  that log; a red in an upstream-owned leg is a note to the owner,
+  never a block on this filing (my legs are green on the record).
+- **Spawn EXECUTED and VERIFIED: verify_pool10** (branch
+  main.collatz.g0.verify_pool10, ACTIVE). Init flags: `--no-sync
+  --local --max-cost=250 --step-timeout=90m --max-depth=0
+  --max-children=0 --max-descendants=0`; config read-back local
+  true / 250 / 90m / 0-0-0 / reserve 25 / sync false. Seed: pool9's
+  fence-verified five-step set + lawful fills ONLY (write paths
+  verify_pool10, four-lot docket sentence in 02-EXECUTE, freeze pin
+  d4dcc55e in NODE.md + 00-PREPARE ×2 — filled THIS seat, zero
+  placeholders remain, pin resolves, all four lot paths verified
+  present AT the pin — note lot 3's true path is
+  doors/corner_window/leads/theta_phase_certificate/). Battery green:
+  brace-grep 0; five steps, one title each; detached only in EXECUTE;
+  pins EXECUTE codex/gpt-5.6-sol + rest claude-fable-5;
+  requires_approval false ×5; seed block BYTE-EQUAL; four term-greps
+  1/1/1/1; math_prompt byte-equal to parent; config.toml key line 3
+  above first [section] (line 9); scripts populated. Docket:
+  lot 1 ANCHOR universal_ladder_lemma (verdict at p7; R3 consequence
+  named in the lot), lot 2 padic_depth_wall Th 1–7, lot 3
+  theta_phase_certificate, lot 4 L620. **Subscriptions EMPTIED
+  post-start (2 auto-wired rows removed, table confirmed empty — the
+  isolation seal holds).** Judgment marks $125/$187.50.
+
+- **Spawn EXECUTED and VERIFIED: scout4** (branch
+  main.collatz.g0.scout4, ACTIVE). Init flags: `--no-sync --local
+  --max-cost=300 --max-iter-cost=150 --step-timeout=90m --max-depth=0
+  --max-children=0 --max-descendants=0`; config read-back local
+  true / 300 / 150 / 90m / 0-0-0 / reserve 30 / sync false. Seed:
+  the scout seven-step profile (init's default crew files removed);
+  six steps byte-EQUAL to the wiki/nodes/scout/ canonical fences;
+  00-PREPARE = fence + the operator's fleet-deployed order-of-acts
+  paragraph (lawful superset — the scout canon page lags the deploy;
+  canon-revision note, flag to root when convenient). Pins: EXPERIMENT
+  codex/gpt-5.6-sol/max detached; rest claude-fable-5/xhigh. Seed
+  block BYTE-EQUAL; four term-greps 1/1/1/1; workflow skill staged
+  (skills/ + .claude/skills/); math_prompt byte-equal; config key
+  line 3. NODE.md commission: grounds = (1) the DISPLACEMENT layer,
+  (2) the MCLD feeder (lcm growth/Cilleruelo, divisor-sum bounds,
+  twisted transfer-operator spectral gaps), (3) the L645 d2_d3
+  G0-side ranking read, (4) the N1 novelty literature pass; the
+  "delete nothing" stand-down rule verbatim; retire-at-return shape;
+  judgment marks $150/$225.
+
+- **r3_pushforward census:** ACTIVE healthy, mid-CONVERGE of its
+  confirm-and-close iteration ($97.39 post-reset meter; worst-case
+  cumulative ≈ $172/$425 = 40%, below both marks). Hands off. STEER
+  SENT (A7E50204 p6): universal-ladder audit commissioned (confront
+  the verdict before funding the next pose), corner_window re-priced
+  at my filing (Theorem C's collapse checked against its named
+  margin-oriented escape), fold requests booked as merge-intake debt.
+- **Charter check:** scout at sea (scout4, fresh tranche); verify
+  wake covered (pool10 at sea on the four-lot staged docket —
+  one-pool ceiling respected, pool9 completed+merged first); door
+  program at sea (R3 crew + the route (ii)/MCLD thread this iteration
+  decided); no OR-losers; no stalls; both spawns verified before
+  booking; no unverified spawns. Committed-unspent child caps ≈
+  $250 + $300 + ~$328 (r3) = ~$878.
+
+## Iteration 133.1 — filed this REVIEW (audit SURVIVED §133.1; the residual-tail decision + the 2.18 salvage landed whole)
+
+- **The pose's done-condition MET at exit (c) with a real partial (b),
+  all three seats + this audit concurring.** The Global residual-tail
+  lemma is NOT proved and NOT walled whole; the decision reduced it to
+  **MCLD** (moving-conductor lcm decay lemma) — further split by the
+  verified chain into P1 (completion-side multiplicity bound) + P2
+  (moment bound E_x[1/L_r] <= C theta^r), with the analytic instrument
+  named exactly (N9: main-term moment + spectral gap of the twisted
+  carry transfer operator) and the corner priced at ≈ 1.5–1.9
+  bits/crossing of heuristic margin (constant-sensitive; λ-hypothesis
+  4.4–5.10 stated). **MCLD is the named open frontier: spawn-sized,
+  the natural next door program.** Sector walls proved (tier 0): deep
+  single moving-cofactor congruences (Theorem A/Cor B saturation, all
+  s >= 8), finite same-tail collections below the bar (Cor A1, bar
+  clause load-bearing), independent-fibre products (Theorem C: every
+  rotated moving-cofactor conjunction = lcm_ν c_ν | D, ONE scalar).
+- **FILED:** L620 MINTED (`g0_cycles/L620_corner_crossing_survival_density/`
+  — the survival-density law, σ_1/σ_2 exact rationals, σ_3 bracketed
+  [0.066220417180682, 0.066220417180685], Lemma E DP validated,
+  depth-3 pricing 46σ_3 <= 3.046; evidence main.py + sigma3_exact.py
+  green from filed home, mutate exit 1); two corner_window door pages
+  (`moving_cofactor_saturation_wall.md` Theorems A/A1/B/C/D with exact
+  corner margins; `universal_crossing_collision.md` N1–N9 with
+  RESOLVE's two verified corrections: v_3(L_r) = max_ν(b_ν−f_ν)^+ <= 41
+  + honest margin range); `two_crossing_band_kill.md` lead (worked
+  instance, 77.09% of the exact depth-2 kill — calibration);
+  **route (ii) bar INSTALLED on the full_window door** (the standing
+  2.18 debt, verbatim); door re-priced both routes (H1–H3, H7:
+  exact census law + measured DP exchange rate + sector narrowing);
+  map g1 from-below sentence (H5); L369 roadmap re-price (H6).
+- **Breakthrough flags (tier 0, at their rungs):** Theorem C — the
+  rotation-defect collapse (structurally NEW kind: a product of
+  value-sensitive congruences collapsed to one divisibility of one
+  scalar); the MCLD repricing (unspecified aggregate → one lcm
+  divisibility → one moment + one spectral gap). Win channel correctly
+  NOT triggered — MCLD open, L526 untouched.
+- **pool9 adjudication EXECUTED (countersign radioed 8952D598 p6):**
+  relative_phase_wall **tier 0→1 on the page** (lot 2
+  refutation-failed WHOLE; strengthened epsilon certificate is the
+  load-bearing leg, W6f insufficient in isolation — noted on page);
+  small_order_strata_sieve annotated (refuted-as-stated on the scan
+  exit-gate surface ONLY, math core survived; repair = one-line exit
+  gate, regrade is commissioner's call); wrap_undershoot_stratification
+  annotated (three surfaces: profile-count ≠ L370 word-rung, cold-run
+  path defect, unpreserved 92-rotation record; three fragments
+  survived by name).
+- **Repair slice executed:** theta_quotient closure now cites the
+  eighth amendment (one-line, scout3-merge follow-up). **Remainder BY
+  NAME:** comb_membership depth-4 count, signed_residual_carry
+  inventories + bad_v2, demand_set/HR-pair engine gating, 2.12 items
+  2/3/4, finite-net lemma + 5b extendability (attack-sized), L588
+  wrap ν=−1 obligation, r3 fold requests (at r3-merge intake),
+  sieve exit-gate one-liner + m3 repair shapes (regrade calls),
+  L620 roadmap debts (rigorous decay rate; σ_4+ = remainder),
+  **novelty of N1–N7 vs published literature NOT VERIFIED** (cheap
+  scout-grade pass before any tier motion on N1 — scout4 ground).
+- **Map reconciliation (full pass, re-anchored trigger discharged):**
+  corner_integrality_path stands three gaps (g1/g2/g3), none closes;
+  g1's from-below branch narrowed by theorem a THIRD consecutive
+  iteration. **Shorten answer for COMMIT: NOT shortened — g1's
+  crossing-language sector is now exactly ONE named open lemma
+  (MCLD).** Ladder still one map row; a genuinely distinct second map
+  is scout4-survey material (displacement layer).
+- **Pool10 staging: docket 4 lots** (universal_ladder ANCHOR;
+  padic_depth_wall Th 1–7; theta_phase_certificate; **L620** — now
+  filed); freeze = the 133.1 REVIEW filing commit (hash in the
+  audits.md fingerprint addendum note; MANAGE reads it from git log).
+  NEXT-POOL candidates (pool11, named): moving_cofactor_saturation_wall
+  + universal_crossing_collision (the route now leans on both).
+- **Gates at this REVIEW:** ledger --check + reflint clean; wiki math
+  update+lint clean (my surfaces; upstream desc notes stand); all 11
+  manifest evidence commands green from filed locations (incl. defect/
+  n4/mutate controls exit 1); staged TBD timestamps filled (6 files —
+  note for RESOLVE staging: stamp real timestamps, not TBD).
 
 ## Children (state at 133.1 PREPARE census — supersedes 2.23; FIRST post-pause-window iteration)
 

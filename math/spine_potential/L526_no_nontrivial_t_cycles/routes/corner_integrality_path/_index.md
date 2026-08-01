@@ -231,6 +231,20 @@ navigation, never standing.
    the floor raise, same hypotheses, though the raise buys a
    strictly stronger artifact; the census bracket undercuts both
    (its accounting on the sibling map and the door's amended bar).
+   The from-below branch of the window kill is now governed by an
+   exact law and a narrowed sector: L620's survival-density law
+   prices every bounded-depth cylinder cut (46 sigma_2 ~ 7.2 and
+   46 sigma_3 <= 3.05 — no crossover at the computed depths, and
+   the killed density is r-independent, so depth never changes the
+   census growth exponent), and the crossing-language sector of the
+   full_window door's route (ii) is reduced to the moving-conductor
+   decay obligation (the corner_window door's
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]
+   and
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]
+   pages: saturation below the bar, the rotated vector one
+   divisibility, MCLD the named surviving obligation at ~1.5-1.9
+   bits per crossing of heuristic margin).
    Any purchase closes m = 92 outright; the residue is the in-tree
    theorem swing. The residue thread is also ROUTE-UNIQUE: the
    moving-modulus geometric-sumset OR-route beside it (the

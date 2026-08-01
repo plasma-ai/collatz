@@ -155,7 +155,11 @@ window the W92* crown leaves open]].
    verbatim, only the ~2^30 contiguous subrange and a re-audited
    accounting are missing — the next fully-priced step at a known
    cost (~46x the 2^58 workload, compiled engine).
-2. The full window needs a mechanism, not enumeration: the
-   class-tree DP at scale with certified frontier accounting, or a
-   band-killing amplification consuming the first-order candidates'
-   structural laws recorded on the door.
+2. The full window needs a mechanism, not enumeration — and both
+   recorded routes are now priced on the door: route (i)'s exchange
+   rate is measured (L620's survival-density law — depth buys
+   density, never a change of growth exponent), and route (ii)'s
+   crossing-language sector is reduced to the moving-conductor decay
+   obligation recorded on the corner_window door's
+   moving_cofactor_saturation_wall and universal_crossing_collision
+   pages.
