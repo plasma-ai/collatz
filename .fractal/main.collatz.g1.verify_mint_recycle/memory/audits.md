@@ -474,3 +474,114 @@ cd "$(git rev-parse --show-toplevel)" &&
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Fable 5 (claude-fable-5) — 2026-08-01T09:32:54Z — 157.3
+
+Central product: `report/report.md` section UNDERCUT ((a)–(e) + verdict,
+refuted-as-stated on the mathematical consequence-sentence and
+evidence-gating surfaces), with the tracked harness
+`report/harness/undercut/` (check.py, mutate_author.py, README.md) and
+the reconciled Header, Independence, Batch ordering, and
+`memory/state.md` surfaces.
+
+Verdict: **SURVIVED** — not refuted by this pass.
+
+What was re-run and re-derived fresh (all from `tmp/audit/157.3/`, my
+own `git archive` extraction of the pinned lead, judged by printed
+output):
+
+- Author baseline from frozen bytes via the page's verbatim
+  `python3 main.py`: rc 0 with both PASS first lines and the report's
+  exact counts (1,523 seeds / 1,719 sources / 1,145 undercuts, three
+  own-implementation controls firing; 1,526 orbits / 2,377 pairs /
+  3,389 C1 blocks / 694 telescopes, mutation tallies
+  1,496/1,468/1,468/546).
+- MY OWN mutation A (the live `tallies['mut_d'] += 1` increment changed
+  to `+= 0` in a copied frozen tree): `main.py` stayed rc 0, printed
+  both PASS lines and `'mut_d': 0` — the advertised four-control firing
+  result is not exit-determining; DEFECT REPRODUCED independently of
+  EXECUTE's reproducer.  Mechanism read from pinned code: `main()`
+  prints `PD-BLOCK CHAIN CHECK PASS` before the tally print and no
+  assertion touches any mutation tally.
+- MY OWN mutation B (red control: `lhs += 1` inserted before the C4
+  bank-identity assert): rc 1 at `('battery', 27, 3, 'C4 bank
+  identity')` — the author's mathematical clause channels are genuinely
+  red-capable, matching EXECUTE's twelve-case manifest (eleven red +
+  the one disclosed green defect).
+- The tight-case refutation ground re-derived by hand from the pinned
+  bytes: the sharpness sentence "tight at `x_{r_t} = 13, J_t = 1`"
+  confirmed at page line 116; the page's own definitions (line ~46:
+  `D_u = a_{r_u}`, `a_k = v2(x_k+1)`) give `D_t = v2(14) = 1`, and
+  (D)'s own `Q_t > 0` forces `h_t = ceil(Q_t/5) >= 1`, so
+  `J_t = D_t − h_t <= 0`, never 1.  The integer certificate
+  `13^24·2^39 = 298407879296195459704416306334760173568` against
+  `40^24 = 281474976710656000000000000000000000000` was verified with
+  my own python.
+- Tracked harness from the delivered path: positive leg rc 0 printing
+  the report's exact witness record (seed 447, anchors [4,9,15,23],
+  `x_rt=767`, `D_t=8`, `Q_t=1`, `h_t=1`, `J_t=7`,
+  `target_deep_adequate: False`,
+  `advertised_tight_case_admissible: False`, 576 boundary step-law
+  checks on `2^N−1/−3/−5`); all four negative controls rc 1 at the
+  named inputs (false anchor 22 at seed 447; reversed exact integer
+  pair; the impossible tight tuple; injected `+1` at step 0 of
+  `2^16−3`).  The tight-case leg is computed, not hardcoded: it decides
+  `1 − ceil(Q/5) == 1` over the complete feasible domain `Q in {1..5}`
+  (larger `Q` violates (D)'s own `J_t >= 0`), and its negative control
+  fires.  Disjointness verified by code read: `check.py` evaluates pd
+  by direct pairwise future-score comparison while the author builds
+  suffix-maximum arrays and a chain walker.
+- The withdrawn cascade attack checked for honesty: the pinned (B)
+  text introduces `p'` as a target "satisfying the same deep
+  hypotheses"; seed 447's target has depth 8 with `K = 23 < 30`, so
+  target adequacy fails, and an adequate cascade target forces
+  `h_t = D_t`, `J_t = 0` — the report files the dual reading in (c).2,
+  (d), and the verdict, and does NOT ride the cascade; the P10
+  correction `CA7E205A` expressly withdraws it.
+- (e) live reads re-performed at audit time: parent tip
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16`; L332/L334/L379/L577/
+  L578/L579 `proved|1`, L683 `proved|2`, L336 `proved|0`, L527 open —
+  all matching the report's dependency section.
+- Contract: six UNDERCUT headings in order at report lines 1825–2175
+  before `## Batch ordering`; the 16-item walk corresponds one-for-one,
+  in order, with the canon section's 8 bulleted modes + 8 named
+  patterns, and the two pointed-elsewhere disciplines are addressed;
+  verdict words in full; no TODO/TBD/pending/placeholder and no tier
+  assertion in the UNDERCUT sections; Header roots carry the undercut
+  lead; Independence carries this pass's four isolation facts and the
+  no-new-arrivals inbox state (sole UUID `64CF39A3`, body unopened this
+  pass); Batch ordering files UNDERCUT and hands up L614RECHECK
+  explicitly.  All five claimed radio sends exist in the sent log
+  (P10 41445164, C9363493, 86299F8F; P10 correction CA7E205A; P6
+  B26EF16A with the verdict in the subject).  `memory/state.md` is
+  updated and timeless.
+
+No overstated sentence found: the verdict rides only the two grounds
+the evidence supports (the inadmissible advertised tight tuple and the
+ungated advertised mutation-firing result), the cascade withdrawal is
+disclosed in every surface that mentioned it, and every survival claim
+is qualified to an exhibited leg.  Process notes for the next PLAN, no
+correction required: (i) the aggregate `report/harness/README.md`
+run-block and detail paragraphs cover recurrence/pdhorizon/l604card/
+l605card/subkappa/mplusn but were not extended with the undercut
+sub-harness — wire it in during the closeout pass (the undercut README
+is self-contained, so the report contract is satisfied as filed);
+(ii) one spare remains (L614RECHECK) — one row per pass under the seed
+law, then the closeout with `node finish`.
+
+FINGERPRINT: (appended below after all writes.)
+
+FINGERPRINT (157.3): token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-stream hash — the corpus surface carries no tracked diff and
+no untracked file outside the excluded node tree and memory; the report
+and harness live under the node tree, outside this hash by design).
+Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`
+exported first:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

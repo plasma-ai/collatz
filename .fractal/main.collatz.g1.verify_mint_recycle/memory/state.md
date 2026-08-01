@@ -57,8 +57,17 @@ scope/result mutations remain aggregate-green.  N1(1)--(4), N2's exact toll
 recursion, the pure-zero positive-hit identification, and the toll rent-floor
 upgrade survived.
 
+UNDERCUT is discharged `refuted-as-stated`: clause (D)'s claimed tight tuple
+`x_(r_t)=13, J_t=1` is incompatible with `Q_t>0`, and a zeroed pd-chain
+mutation tally remains aggregate-green.  A seed-447 cascade attacks the
+locally repeated hypotheses but fails (B)'s naturally inherited target
+adequacy, so it is not a counterexample on that reading. Blocks (A)--(C), the
+inherited-scope form of (D), its sign warning, the positive-demand terrain
+reduction, and the exact pd-block chain survive direct pairwise and
+integer-algebra checks.
+
 The verdict-bearing record is
 `.fractal/main.collatz.g1.verify_mint_recycle/report/report.md`; the runnable
 independent and mutation-gating harness is beside it under `report/harness/`.
-All five docket rows and the first two spares are filed.  The remaining two
-spares are named explicitly in the report and commissioning message.
+All five docket rows and the first three spares are filed.  The L614 surface
+re-check is the sole spare not filed in the report.

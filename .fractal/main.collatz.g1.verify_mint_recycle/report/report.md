@@ -1,4 +1,4 @@
-# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, L605CARD, SUBKAPPA, and MPLUSN
+# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, L605CARD, SUBKAPPA, MPLUSN, and UNDERCUT
 
 ## Header
 
@@ -38,15 +38,17 @@
     `math/g1_tower/L577_anchor_clearance_reduction/_index.md` (the cited
     anchor-schedule carrier);
   - `math/spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/`
-    and `math/g1_tower/L614_supply_side_positional_saturation/`, together
-    with the already listed primary-row and SUBKAPPA roots, solely for the
-    bounded MPLUSN name-resolution inventory; their mathematical contents
-    were not adopted as the plausible referent;
+    (complete `_index.md` and `evidence/` tree) for UNDERCUT;
+  - `math/g1_tower/L614_supply_side_positional_saturation/`, together with
+    the already listed primary-row and SUBKAPPA roots, solely for the bounded
+    MPLUSN name-resolution inventory; its mathematical contents were not
+    adopted as the plausible referent;
   - `math/lemmas.md` for the cited rows.
 - Live dependency surface read at verdict filing:
   `git show main.collatz.g1:math/lemmas.md`, at parent tip
   `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e` for the five primary rows and
-  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA and MPLUSN.
+  `e24c889429b39bf2fca01a5f1a312d8d18ce4a16` for SUBKAPPA, MPLUSN, and
+  UNDERCUT.
 - Live dependency card read at verdict filing:
   `git show main.collatz.g1:math/g1_tower/L577_anchor_clearance_reduction/_index.md`.
 - Verification law read from `wiki/nodes/verify.md` in this worktree.
@@ -126,6 +128,18 @@ tree was read.  At MPLUSN entry and filing, `fractal radio subs --json`
 printed `[]`; the metadata-only inbox listing showed zero unread, one total,
 and the same sole UUID `64CF39A3`.  No new message arrived, no body was opened
 this pass, and no subscription was added.  The parent tip at filing was
+`e24c889429b39bf2fca01a5f1a312d8d18ce4a16`; its outward position did not move
+the merge-base or admit a parent byte.
+
+UNDERCUT's continued PREPARE re-read the same four facts from command output:
+committed-clean with no `MERGE_HEAD` or merge commit; merge-base still
+`aca633b3f2da7d2e677e98f97ccf10bf3372f157`; that pin resolving; and a
+targeted `git archive` extraction succeeding.  EXECUTE then extracted the
+complete undercut lead and its already permitted tracking-route baseline from
+the pin.  At UNDERCUT entry and filing, `fractal radio subs --json` printed
+`[]`; the metadata-only inbox listing showed zero unread, one total, and the
+same sole UUID `64CF39A3`.  No new message arrived, no body was opened, and no
+subscription was added.  The parent tip at filing was
 `e24c889429b39bf2fca01a5f1a312d8d18ce4a16`; its outward position did not move
 the merge-base or admit a parent byte.
 
@@ -1808,6 +1822,371 @@ pure-zero-gap identity with the positive-term hit law, and the toll rent-floor
 upgrade.  The unmutated finite evidence remains finite computation, not a
 warrant for the false labels or ungated exact scopes.
 
+## UNDERCUT (a) Restatement
+
+The commissioned spare is the **undercut_clearance_dictionary transcription
+lot**. It resolves directly at the pinned root
+`math/spine_potential/L527_g1_tower_kill/leads/undercut_clearance_dictionary/`.
+The row is the whole lead: blocks (A)-(D), their sign and scope fences, the
+pd-block chain dictionary, its terrain fence and hypothesis trace, and the
+reproducibility sentences in the evidence index.
+
+On a positive shortcut orbit, set `a_k = v2(x_k+1)` and
+`B_k = 3*a_k-2*k`; time `k` is pd exactly when `B_k` is the attained suffix
+maximum. A maximal odd run has anchor `r_u`, depth `D_u=a_(r_u)`, exit
+`e_u=r_u+D_u`, mantissa `m_u=(x_(r_u)+1)/2^D_u`, gap
+`g_u=r_(u+1)-e_u`, and clearance `Q_u=D3(x_(e_u))`. The Phi-anchor
+instrument is
+
+```text
+Phi = x^24 * 2^(5 D3(x)),
+Phi_y = (x+1)^24 * 2^(15a),
+Lambda = log2(Phi_y) = 39a + 24log2(m),
+beta = 39 - 24log2(3) > 0,
+delta_13 = 39 - 24log2(40/13) > 0,
+b(x) = 24log2(1+1/x).
+```
+
+1. **(A), last-pd dictionary.** If `p` is a deep `K`-local Phi-anchor in
+   the block of `r_s`, with `h=a_p>=2`, `x_p>=13`, `K>=p+h-1`, and its
+   repay in the comparison window, then
+
+   ```text
+   p=e_s-h,  h=ceil(Q_s/5),
+   x_p+1=2^h * 3^(D_s-h) * m_s,  C_p=Q_s-2h.
+   ```
+
+   If `r_t` is the first later run anchor attaining `Q_s`, then
+   `k*=r_t`, `Q_s=3D_t-2(r_t-e_s)`, and `r_t` is the first pd time after
+   `p`. Hence EARLY `p'<k*` is empty: only cascade `p'=k*` and
+   undercut-past `p'>k*` remain. The slack is
+   `s_p=5h-Q_s in {0,1,2,3,4}` and `C_p=3h-s_p`.
+2. **(B), exact hop ledgers.** For
+   `f_u=1+(2^g_u-1)/(3^D_u*m_u)`, `epsilon_u=log2(f_u)`, and a target
+   `p'=e_j-h_j` satisfying the same deep hypotheses, empty sums included,
+
+   ```text
+   Lambda(r_t)-Lambda(p)
+     = 24[(log2(3)-1) sum_(u=s+1)^(t-1) D_u
+          - sum_(u=s)^(t-1) g_u + sum_(u=s)^(t-1) epsilon_u]
+       + 15D_t - beta*h,
+
+   Lambda(p')-Lambda(r_t)
+     = 24[(log2(3)-1) sum_(u=t+1)^j D_u
+          - sum_(u=t)^(j-1) g_u + sum_(u=t)^(j-1) epsilon_u]
+       + beta*(h_j-D_t).
+   ```
+3. **(C), floor-refined wash.** At every undercut,
+   `Lambda(p')-Lambda(k*) < b(x_p')-b(x_k*)`, and on a divergent orbit
+
+   ```text
+   sum_undercuts [Lambda(p')-Lambda(k*)]_+
+     <= (24/ln 2) * sum_k 1/x_k < infinity.
+   ```
+
+   This is one orbit-dependent total, not a per-event allowance.
+4. **(D), internal toll.** At `r_t=k*`, if `Q_t>0` and `x_(r_t)>=13`, put
+   `h_t=ceil(Q_t/5)`, `J_t=D_t-h_t>=0`, and
+   `z_t=e_t-h_t=r_t+J_t`. The page states that `z_t` is the last pd point
+   of the block and
+
+   ```text
+   Phi_y(z_t) * 2^(39J_t) = Phi_y(r_t) * 3^(24J_t),
+   Lambda(z_t)-Lambda(r_t) = -beta*J_t.
+   ```
+
+   With the `p'` introduced above, but with no added undercut-past qualifier
+   in (D), it then states
+
+   ```text
+   log2(Phi(r_t))-log2(Phi(p')) >= delta_13*J_t.
+   ```
+
+   It says the toll vanishes exactly when
+   `J_t=0 iff 5D_t-4 <= Q_t <= 5D_t`; then the target lies outside the
+   repay block. Its SIGN TRAP says replacing `delta_13` by `beta` is false:
+
+   ```text
+   log2(Phi(r_t))-log2(Phi(z_t))
+     = beta*J_t - (b(x_(r_t))-b(x_(z_t))) < beta*J_t.
+   ```
+
+   It further calls `delta_13` exact and tight at `x_(r_t)=13, J_t=1`,
+   using `delta_13 = beta - 24log2(40/39)`.
+
+The loud scope sentence says every clause is a reformulation or exact identity
+plus one inequality; (A), (B), and (D) are unconditional under their displayed
+hypotheses; only (C) consumes divergence; and none of this bounds a divergent
+orbit's resources or closes L527. It retains `h>=2`, `x_p>=13`, and
+`K>=p+h-1`.
+
+The second part is a candidate pd-block chain dictionary. It is fenced to
+consecutive pd anchors `r<r'` with `Q>0` and no even pd time between them. The
+page claims this terrain is eventually automatic under the divergent
+H1-TENDING horn: eventually every pd time has depth above one and `Q` tends to
+infinity along pd anchors. Put
+
+```text
+tau=r'-e=O+E>=1,  J=D-ceil(Q/5),
+s=5ceil(Q/5)-Q,  S(r)=3a_r-2r,
+H=log2(m),  f=product_(gap evens)(1+1/(x_k+1)),  kappa=log2(f).
+```
+
+It asserts:
+
+1. the pd points of the source block are exactly the prefix
+   `r,...,z=e-ceil(Q/5)`, with no pd time in `(z,r')`;
+2. `Q=3D'-2tau`, attained at the next pd anchor;
+3. `S(r)-S(r')=5J+s`;
+4. the exact bank identity
+
+   ```text
+   m'^3 * 2^(5(D+tau))
+     = m^3 * 3^(3(D+O)) * 2^(5J+s) * f^3,
+   ```
+
+   equivalently
+   `3H'=3H-c(D+O)-5E+5J+s+3kappa`, with
+   `c=5-3log2(3)`; and
+5. over `N` consecutive pairs,
+
+   ```text
+   5 sum J_j + sum s_j
+     = c sum(D_j+O_j) + 5 sum E_j
+       + 3(H_N-H_0) - 3 sum kappa_j,
+   ```
+
+   hence, on a divergent orbit,
+
+   ```text
+   sum J_j >= (c/5)sum(D_j+O_j) + sum E_j
+              - (4/5)N - (3/5)H_0 - (3/5)sum kappa_j,
+   ```
+
+   with `sum kappa_j < infinity`.
+
+The hypothesis trace attributes the prefix and minimum-depth laws to L577(E),
+attainment to L577(A)-(C) plus positional pd, the exact step laws to
+L334(DL-2) and L379's positive-carry sign-site, the `J,s` ranges to ceiling
+arithmetic and source pd, the finite `kappa` sum to L683 over disjoint gaps,
+and the eventual reading to L577's initial-segment and TENDING fences. It
+requires every reuse to carry the `Q>0`, no-even-pd, and eventually-always
+fences.
+
+Finally, the evidence surface claims that `independent_converge_check.py`
+checks (A)-(D) on 1,523 seeds, 1,719 sources, and 1,145 undercuts, with three
+named mutation controls firing; that `pd_block_chain.py` checks (i)-(v) on
+1,526 orbits, 2,377 pairs, and 694 telescopes, with four mutation controls
+firing; and that `main.py` exits zero only if each child returns zero and
+prints its exact PASS first line.
+
+## UNDERCUT (b) Checklist
+
+1. **"almost all" quietly upgraded to "all" - not found in that literal
+   form.** No density-one premise carries the dictionary. Clause (D) does not
+   repeat (B)'s target hypotheses, but the natural inherited reading retains
+   them; the dual reading is audited below rather than booked as an upgrade.
+2. **Induction that presupposes termination - not found.** The proofs are
+   finite block identities or conditional telescopes; no induction assumes an
+   orbit reaches one.
+3. **Probabilistic or averaging heuristics presented as proofs - not found.**
+   The battery summaries are finite computations, not probabilistic warrants.
+4. **Circular use of a statement equivalent to Collatz - not found.** The
+   divergent H1 horn is an explicit conditional terrain. The page does not
+   assume that L527 has no counterexample.
+5. **Exceptional sets dropped from density arguments - not applicable.** No
+   density inference is used, and the `Q=0` terrain is explicitly excluded
+   rather than silently discarded.
+6. **2-adic conjugacy misuse - true-for-the-shift is not true-for-the-integers
+   - not applicable.** This page works on actual positive shortcut orbits.
+7. **Finite verification (~2^71) cited as more than base-case coverage - not
+   found in the mathematical derivation.** The finite batteries remain
+   labeled checks and are not offered as proofs of the infinite statement.
+8. **Convergence of a relaxed or averaged system standing in for the actual
+   orbit - not found.** The finite-sum bound uses L683 on the actual orbit; no
+   averaged dynamics replace it.
+9. **Model-class transport instead of entailment - not applicable.** No axiom
+   extension or certificate class is classified.
+10. **Uniformity over an infinite family asserted from finitely many instances
+    - not found.** The displayed identities are derived symbolically; battery
+    constants are reported only for the finite battery.
+11. **Consequence sentences are claim surfaces - refuted.** The advertised
+    tight tuple `x_(r_t)=13, J_t=1` is incompatible with `Q_t>0`.
+    Consequently the claimed equality case and exact-sharpness sentence fail
+    on the stated terrain even though the weaker `delta_13` bound survives.
+12. **Sequence quantifiers carry inventory bounds in the claim text -
+    satisfied.** The chain quantifier names consecutive pd anchors on
+    positive-demand terrain, and its H1 use retains the eventually-always
+    TENDING inventory and initial-segment fence.
+13. **Reproducibility notes are claims - refuted.** All three baseline
+    commands reproduce their printed counts. However, changing the computed
+    floor-mutation tally from 546 to zero leaves `main.py` at return code zero
+    with both PASS lines and prints `mut_d: 0`.
+14. **Verdict words spelled in full - satisfied here.** This report writes
+    `refutation-failed` and `refuted-as-stated` in full.
+15. **Certified-bracket functions fail loudly - not applicable.** The
+    logarithm bracket has a fixed, analytically bounded rational series; no
+    capped numeric enclosure supplies a verdict. Floating conversions occur
+    only in printed summaries.
+16. **A harness leg with no failing input is decoration - found on the author
+    surface.** The four advertised pd-chain mutation tallies are printed but
+    never asserted, so a zero tally stays aggregate-green. The verifier legs
+    fail at seed 447, the exact reversed `delta_13` certificate, the impossible
+    tight tuple, and boundary seed `2^16-3`.
+
+The two pointed-elsewhere disciplines do not add checklist items. No orbit
+ensemble significance claim is made, so deduplication is inapplicable. The
+evidence-tests-its-own-clauses discipline fails at the impossible tight-case
+label and the ungated four-control result sentence.
+
+## UNDERCUT (c) Weakest steps
+
+1. **The advertised tight case is impossible under (D)'s own terrain.** If
+   `x_(r_t)=13`, then `D_t=v2(14)=1`. Since `Q_t` is a positive integer,
+   `h_t=ceil(Q_t/5)>=1`, so `J_t=D_t-h_t<=0`, never one. The identity
+   `delta_13=beta-24log2(40/39)` is valid for the relaxed one-step bound, but
+   does not exhibit equality in the stated repay-anchor domain. Thus the
+   lower bound may be conservative there; the page's exact-sharpness claim is
+   not established and its named equality tuple is false.
+2. **Clause (D)'s scope has two readings; the natural inherited reading
+   survives.** For seed 447 the direct definitions give analysis-window anchors
+   `[4,9,15,23]`. At `p=15`, `h=3`, `K=23>=17`, the first repay is `k*=23`,
+   and the next Phi anchor is the cascade `p'=k*=r_t=23`. At that repay,
+   `x_(r_t)=767`, `D_t=8`, `Q_t=1`, `h_t=1`, and `J_t=7`. Thus (D)'s left
+   side would be zero while its right side is positive under a reading that
+   uses only the hypotheses repeated locally in (D), because
+
+   ```text
+   13^24 * 2^39 = 298407879296195459704416306334760173568
+                > 281474976710656000000000000000000000000 = 40^24.
+   ```
+
+   But (B) introduced `p'` as a target satisfying the same deep hypotheses,
+   and this witness fails that inherited requirement: its depth is eight but
+   `K=23<23+8-1`. For any eligible cascade, (A) applied again at
+   `p'=r_t` gives `ceil(Q_t/5)=D_t`, hence `J_t=0`; the toll becomes
+   `0>=0`. The report therefore does not use seed 447 as a counterexample.
+3. **The exact bank and terrain derivations survive.** From the raw
+   `y=x+1` laws over the source block and its gap,
+
+   ```text
+   2^D' * m' = 2^D * m * (3/2)^(D+O) * 2^(-E) * f,
+   ```
+
+   so `m'^3 * 2^(3D'+3tau) = m^3 * 3^(3(D+O)) * f^3`.
+   Attainment gives `Q=3D'-2tau`, while
+   `5J+s=5D-Q=5D-3D'+2tau`. Multiplication by the resulting power of two
+   is exactly clause (iv); summing its logarithm gives clause (v), with no
+   sign reversal or omitted bank term. Even pd times have depth zero, so H1's
+   eventual statement with threshold one excludes them. L577(E)'s equivalent
+   form gives `Q` tending to infinity along late pd anchors, hence `Q>0`. On disjoint gaps,
+   `kappa <= (1/ln 2)sum 1/x`, so L683 supplies the finite telescope
+   correction. This proves a conditional exact dictionary, not a resource
+   bound or a kill.
+
+## UNDERCUT (d) Strongest attack
+
+All author evidence was rerun from a fresh archive of the pin and its printed
+output was read. `independent_converge_check.py` returned zero with 1,523
+seeds, 1,719 sources, 1,145 undercuts, and all three of its named controls
+true. `pd_block_chain.py` returned zero with 1,526 orbits, 2,377 pairs, 3,389
+prefix blocks, 694 telescopes, and printed mutation counts
+1,496/1,468/1,468/546. `main.py` returned zero and reproduced both complete
+outputs.
+
+The strongest mathematical attack tested the advertised equality tuple
+against the definitions and produced the exact contradiction
+`D_t=v2(14)=1`, `h_t>=1`, `J_t<=0`. A separate cascade attack initially
+looked stronger, but adversarial checking found that its seed-447 target fails
+(B)'s inherited `K`-adequacy; that attack is expressly withdrawn under the
+natural reading. Separate live corruptions of (A)'s ceiling and exit rebasing,
+(B)'s carry sign, (C)'s wash, (D)'s toll, pd-chain (i)-(v), and the aggregate
+PASS line all returned nonzero at named inputs. In contrast, changing the computed `mut_d`
+increment from one to zero left the complete aggregate driver green and
+printed `PD-BLOCK CHAIN CHECK PASS` with `mut_d: 0`. The advertised
+four-control result is therefore not exit-determining.
+
+The structurally disjoint reproduction is
+`.fractal/main.collatz.g1.verify_mint_recycle/report/harness/undercut/check.py`.
+It fixes seed 447 first and evaluates pd and Phi-anchor definitions by direct
+pairwise comparison with every later score/value; it shares neither author's
+suffix-maximum array nor chain-walk primitive. It reaches 1 after 63 steps,
+reproduces every witness coordinate above, and rejects the exponentiated (D)
+inequality on the local-only reading while recording that the target fails
+the inherited hypothesis. It independently rejects the advertised tight case
+using integers only. It also checks 576 exact step laws on
+`2^N-1`, `2^N-3`, and `2^N-5` for `N=16,32,64`. Its named negative controls
+are the false anchor 22 at seed 447, the reversed exact `delta_13` order, the
+impossible tight tuple, and an injected `+1` at step zero of `2^16-3`; all
+exit nonzero.
+
+Exact reruns from the worktree root are:
+
+```sh
+ROOT=.fractal/main.collatz.g1.verify_mint_recycle
+PYTHONDONTWRITEBYTECODE=1 python3 "$ROOT/report/harness/undercut/check.py"
+for CASE in anchor delta tight boundary; do
+  ! PYTHONDONTWRITEBYTECODE=1 python3 \
+    "$ROOT/report/harness/undercut/check.py" --negative-control "$CASE"
+done
+PYTHONDONTWRITEBYTECODE=1 python3 \
+  "$ROOT/report/harness/undercut/mutate_author.py" "$EVIDENCE" \
+  --output-dir "$ROOT/tmp/undercut_mutations"
+```
+
+The extraction command, exact-arithmetic discipline, disjointness account,
+and named failing inputs are in `report/harness/undercut/README.md`. Fresh
+baseline outputs and the twelve-case mutation manifest are under this node's
+`tmp/execute/157.3/` record.
+
+On transcription fidelity, the surviving source mappings match exactly:
+L577 carries the prefix criterion, positional attainment, H1 equivalence, and
+initial/TENDING fences; L334(DL-2) carries the exact `y`-step laws; L379
+carries the positive `2^g-1` hop carry; and L683 carries the actual-orbit
+reciprocal sum. On the inherited-target reading, (A) also supplies the
+zero-`J_t` cascade boundary and suffix-minimality supplies the positive-`J_t`
+undercut comparison. The earlier RECURRENCE audit's evidence defects do not
+enter this direct one-hop derivation.
+
+## UNDERCUT (e) Dependencies
+
+The live ledger was read from committed parent bytes at
+`e24c889429b39bf2fca01a5f1a312d8d18ce4a16`. It records L332, L334, L379,
+and L577 as `proved|1`, and L683 as `proved|2`, with no stale mark. L332/L334
+carry the deep-anchor window and exact `y`-dynamics; L379 carries the positive
+hop identity; L577 carries the anchor-clearance and TENDING laws; L683 carries
+the finite reciprocal sum. These are exactly the premises used by the
+surviving derivations.
+
+L578 and L579 are cited only as confirmation and the page expressly re-derives
+their relevant identities; they are not necessary premises (and the live
+ledger in any event records each as `proved|1`). L336 is recorded `proved|0`,
+but it is an identification/sharpening target and a source of terminology, not
+a premise: the trichotomy and every surviving comparison are re-derived here.
+L527 is open and is the conditional refutation target, not an assumed theorem.
+Thus the dependency check passes for the surviving fragments; it does not
+supply the false claimed equality tuple.
+
+The earlier RECURRENCE row supplies the tracking page only as a checked
+citation surface. That row was refuted-as-stated on other scope/evidence
+surfaces; the positive one-hop carry used here was independently derived and
+also stands directly on L379. There is no batch-internal premise cycle.
+
+## UNDERCUT Verdict
+
+**refuted-as-stated.** Clause (D)'s advertised tight tuple is impossible under
+its own `Q_t>0` hypotheses, and the evidence's claim that four pd-chain
+mutation controls fire is not content-gated. The seed-447 cascade does not
+carry this verdict: it fails (B)'s inherited target hypothesis, and eligible
+cascades have `J_t=0`.
+
+The surviving fragments are (A), both exact ledgers in (B), the divergent
+orbit wash (C), (D)'s last-pd and exact `y`-ledger statements, the `delta_13`
+lower bound under the inherited-(B) target scope, the warning that `beta` is too
+strong, the saturation equivalence, the positive-demand terrain reduction,
+and pd-chain clauses (i)-(v). Their source transcriptions retain their exact
+scope and hedges. None supplies a resource bound or closes L527.
+
 ## Batch ordering
 
 RECURRENCE was verified before PDHORIZON, in the docket's binding order.
@@ -1843,7 +2222,13 @@ evidence surfaces.  It does not consume SUBKAPPA or any primary row as a
 mathematical premise; the earlier tracking page is only a checked consumer
 surface.
 
-This one-row EXECUTE pass stops at that complete spare, as required.  The
-following two spares remain open and are handed up explicitly as not reached
-in this pass: **undercut_clearance_dictionary transcription lot; L614 surface
-re-check.**
+UNDERCUT followed as the third spare. It consumes the surviving L379/L577/L683
+laws directly, not the earlier RECURRENCE row as a premise. It is filed
+**refuted-as-stated** on mathematical and evidence surfaces: the as-written
+sharpness sentence names an inadmissible equality case, and one advertised
+mutation-control result is ungated. The cascade scope attack was withdrawn
+after its target failed the inherited hypothesis. No cycle arises.
+
+This one-row EXECUTE pass stops at that complete spare, as required. The sole
+remaining spare is handed up explicitly as not reached in this pass:
+**L614 surface re-check.**
