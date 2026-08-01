@@ -316,11 +316,15 @@ the realized threshold disagrees with the ideal one at exactly ONE even
 source per length class, `x = 2 n_(k-1)` — the first two being the
 terminal cycle's `2` and `4`. The coherence demand is thereby posed on an
 explicit thin set: can a positive orbit hit `{2 n_(k-1) : k >= 2}`
-infinitely often, or accumulate unbounded drift `sum d_i`? The
-Borel-Cantelli exclusion needs realized-phase equidistribution (the
-recorded Z-number wall); the deterministic exclusion needs an intercept
-Diophantine property that is not available. Neither is claimed; that pair
-is the channel's exact surviving obligation.
+infinitely often, or accumulate unbounded drift `sum d_i`?
+The Borel-Cantelli exclusion needs realized-phase equidistribution (the
+recorded Z-number wall); the deterministic exclusion needed an intercept
+Diophantine property — now relaxed: the excursion exit pins the intercept
+to an explicit point, so the deterministic half is an `|| M alpha ||`
+question about the single explicit irrational `alpha` (lead N20), still
+open. Neither exclusion is claimed; that pair — equidistribution, or an
+upper bound on hit pass-gaps against `alpha`'s approximation ladder — is
+the channel's exact surviving obligation.
 
 **The live half, and the next frontier.** What survives is cross-time
 coherence, now in closed coordinates: which sequences of `theta`-exceptional
@@ -335,9 +339,22 @@ tape process on finite canonical words is the integral orbit process exactly,
 while any window-level relation is positional and cannot decide whether an
 allowed infinite offset path comes from a single integral orbit. No
 factor-language-only conclusion is promoted to a kill, and the suffix-local
-wall and all of its recorded fences remain unchanged. The intercept/jitter
-target is now in its sharpest recorded form: the one-per-class boundary set
-`{2 n_(k-1)}` plus the drift sum, per the settled-stratum paragraph above.
+wall and all of its recorded fences remain unchanged. The
+intercept/jitter target is now in its sharpest recorded form
+(lead N16–N21): on a divergent H1-TENDING orbit, EITHER the tail revisits
+the explicit boundary sequence `B = {n_j}` infinitely often — equivalent
+to infinitely many thin hits, with each return forced up the
+continued-fraction denominator ladder of `alpha` once drift converges, and
+iterated-exponentially sparse in pass count under any effective
+irrationality measure if the orbit grows exponentially — OR the drift
+diverges and the orbit is critically slow (`liminf (log x_t)/t = 0`),
+paying a non-summable class-occupancy bill; the quiet remainder is a
+rigid-rotation coding through a summable threshold perturbation.
+H1-TENDING itself is exactly divergence (the deficit is the height gain)
+and buys no rate. The two named instruments that would close the arms —
+an upper bound on consecutive-hit pass-gaps, or an exclusion of
+critically slow divergent orbits — are the frontier; neither is available
+on this route today.
 
 ## The Z-number calibration and the push-out (carried walls and the residue)
 

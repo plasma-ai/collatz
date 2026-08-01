@@ -84,8 +84,43 @@ structurally off).
   14 armed mutations total, digests recorded on the filing map and in
   the audit chain. Root escalation for the package was sent at the
   attack seat and ack'd (held for triage); no second win-signal is due.
-  Parent mint decision deferred to the front's docket #11 (afs mint gate
-  staged there); tier-0/no-id is the lawful filed state meanwhile.
+- **Claim ids are MINTED: L606 (halving_realizer_correctness) and L607
+  (transducer_carry_sustainability)** — parent grant executed: claim
+  cards filed at `math/spine_potential/L606_.../` and `L607_.../`
+  (proved|0 rows in `math/lemmas.md`; statements state exactly what the
+  chain verified, corrected N4/N6 forms; leads remain the derivation
+  homes, cards link them; both route into the parent front's verify
+  pool). The leads' "no claim id" closers were rewritten to point at
+  the cards. Claim homes must sit directly under `math/<area>/` — the
+  ledger scanner rejects ladder-resident `L<n>_` directories.
+- **The boundary-hit/drift dichotomy package N16–N21.1 is FILED at
+  tier-0 candidate rung** (audit SURVIVED, `audits.md`): N16 the exact
+  discrepancy–drift conservation law (`D_N + Drift_N = p_N - p_0`,
+  window `<= 4`; `D_N < 2` unconditional — N16.2); N17 boundary-hit
+  rigidity (a thin hit lands ON `n_(k-1)`; exact ladder climb of
+  `v_2(n_j+1)` rungs; `n_a = 2 n_b` iff `(a,b) = (2,1)` — the terminal
+  cycle is the unique staying excursion) and N17.3 the return-set
+  reduction (i.o. thin hits ⟺ a boundary-seed tail revisiting
+  `B = {n_j}` i.o.); N18 drift ⟺ non-summable class occupancy
+  (`1/(3y) <= d < 3/y`); N19 the three-arm dichotomy (quiet arm =
+  rigid rotation lift + summable threshold perturbation); **N20 the
+  intercept pinning (the lead finding, breakthrough-flagged in the
+  CONVERGE record): the excursion exit pins the phase to an explicit
+  point, the master congruence `(m+1) alpha + G == tau~_a - tau_k
+  (mod 1)` is exact and unconditional, and on hits+convergent-drift
+  orbits `sum ||M_l alpha|| < inf` — the route's recorded "intercept
+  Diophantine property not available" is RELAXED to an `||M alpha||`
+  question about the single explicit `alpha`, gaps forced up the
+  continued-fraction ladder `3, 7, 24, 31, 179, 389, 9126, 18641, ...`**;
+  N21 the drift arm forces critically slow orbits
+  (`liminf (log x_t)/t = 0`; contrapositive: positive lower exponential
+  growth ⟹ finite drift ⟹ quiet arm); N21.1 deficit = height gain
+  exactly, so H1-TENDING is divergence and carries NO rate. Evidence:
+  `boundary_return_check.py` (census j <= 10000: 60,854 visits, 30,900
+  excursions, every nonterminal thin re-entry descends, max index 12)
+  and `intercept_pinning_check.py` (561 exit-to-hit pairs exact, three
+  mutations firing by name), both under the lead's `evidence/util/`.
+  NOT a kill: both (G3) arms survive, now quantitatively constrained.
 
 ## The next frontier (pinned)
 
@@ -93,25 +128,26 @@ The intercept/jitter coherence pose — the (G3) theorem in closed
 coordinates (route page carries the durable copy; this is the working
 digest):
 
-1. The (G3) coherence obligation, now in its sharpest recorded form
-   (N15's consequence paragraph carries the durable copy): the realized
-   offset word deviates from a rigid rotation coding through EXACTLY two
-   components — (i) boundary hits at the thin set `{2 n_(k-1) : k >= 2}`
-   (one candidate source per length class, band widths `~ r^(-k)`,
-   summable) and (ii) the accumulated intercept drift `sum d_i` (`o(E)`
-   on divergent orbits, summable iff `sum 1/y_i < inf`). THE question:
-   can a positive orbit hit the thin set infinitely often, or accumulate
-   unbounded drift? Named unavailable exclusions, binding on any pose:
-   the Borel–Cantelli route needs realized-phase equidistribution (the
-   Z-number wall, inward-only fence); the deterministic route needs an
-   intercept Diophantine property `|p_i − t| >= c i^(-(1+eps))` (not
-   available — a property of the orbit's intercept, not of `alpha`).
-   The short-factor question that previously sat here is SETTLED: no
-   realized word at height contains a short Sturmian-forbidden factor
-   (through length 12 at height >= 14, uniformly to `M(H)`), and the
-   factor-forcing family is walled whole (N14.1) — do not pose factor
-   bans again; the surviving channel is boundary-hit/drift coherence
-   only.
+1. The (G3) obligation after the dichotomy package (route page and
+   N19/N20's fences carry the durable copies): every divergent
+   H1-TENDING orbit sits in one of three arms, and EXACTLY ONE
+   instrument per live arm remains, neither available today —
+   (i) boundary-hit arm: the tail revisits `B = {n_j}` i.o. (⟺ i.o.
+   thin hits, N17.3); with convergent drift the exit-to-hit pass-gaps
+   satisfy `sum ||M_l alpha|| < inf`, forced up `alpha`'s
+   continued-fraction denominator ladder (N20.2). **Closing instrument
+   wanted: ANY upper bound on consecutive-hit pass-gaps** (a recurrence
+   statement — combined with N20.2 it closes the arm outright).
+   (ii) drift arm: non-summable occupancy forces critical slowness,
+   `liminf (log x_t)/t = 0` (N21). **Closing instrument wanted: an
+   exclusion of critically slow divergent orbits.** (iii) quiet arm:
+   rigid rotation lift with summable threshold perturbation (N19) —
+   not itself a contradiction (N8/N14.1: factor structure is kill-inert;
+   H1-TENDING carries no rate, N21.1). Named unavailable exclusions
+   still binding: realized-phase equidistribution (Z-wall, inward-only);
+   any effective irrationality measure for `alpha` is cited generically
+   only, NO constant asserted or consumed. Factor bans stay walled
+   (N14.1) — never pose them again.
 2. Height-stabilization of E_k's per-height union = the `n_ell`-mantissa
    (Z-wall) question; inward-only fence binds.
 3. Instrument note: the phase engine (N9) is the standing instrument for realized-side statements — rational arithmetic only; the exact relation build (interval preimages) is cheap

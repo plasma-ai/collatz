@@ -5,11 +5,12 @@ desc: |
   bounds, sound canonical top-window NFAs at k=3..8, their exact
   determinized/minimized languages and simple-cycle means, realized
   transition replay, schedule-conditioned calibration, and four
-  subprocess-isolated named mutation controls; plus six stdout-only
-  independent verifier legs (length classes, exact offset criterion,
-  exact height-indexed relation, through-12 forbidden factors,
-  boundary-certified Sturmian comparison, realized gap census,
-  k=9..14 probe).
+  subprocess-isolated named mutation controls; plus eight stdout-independent verifier legs (length classes, exact
+  offset criterion, exact height-indexed relation, through-12
+  forbidden factors, boundary-certified Sturmian comparison, realized
+  gap census, k=9..14 probe, boundary-return census with
+  conservation/occupancy predicates, exact-rational
+  intercept-pinning/master-relation checks).
 tags: []
 sources: []
 created: 2026-07-31T18:15:00Z
@@ -62,4 +63,6 @@ Six stdout-only scripts, each a fresh implementation from the stated arithmetic 
 - `block_density.py` — the `{122, 1222}` block characterisation (exhaustive both directions to length 16) and the forced block density against the pinned mean;
 - `sturmian.py`, `sturmian_by_height.py` — the rotation-coding step laws checked exactly, factor complexity, and the measured per-height deviation (the `theta_k` exception census);
 - `resolve_check.py` — `S1`–`S6`: a fourth implementation of the length-class/offset laws, the exact relation with complete minimal forbidden factors through length 12, verification of the artifact's `minimal_forbidden_through_12` fields by an independent subset construction, the boundary-certified Sturmian factor comparison through length 12 (certified rational bounds on `alpha`), and the realized gap-factor census (`CALIBRATION_NOT_PROOF`);
-- `ek_probe.py` — the exact relation at `k = 9..14`: through-12 minimal forbidden factors and the convergence to the Sturmian set at `k = 13` (calibration for derivation N7).
+- `ek_probe.py` — the exact relation at `k = 9..14`: through-12 minimal forbidden factors and the convergence to the Sturmian set at `k = 13` (calibration for derivation N7);
+- `boundary_return_check.py` — `A_*`/`B_*`/`C_*` + census: the exponentiated exact conservation identity on 1,608 orbit prefixes; the boundary climb/exit/entry laws with the unique doubling exception (`j <= 12000`); drift comparability and occupancy grouping; the `j <= 10000` boundary-return census (60,854 visits, 30,900 excursions, max seed stopping time 29,130; every boundary-seeded nonterminal thin re-entry descends, max index 12; `CALIBRATION_NOT_PROOF`); three subprocess-isolated mutations failing `A_CONSERVATION_EXACT`, `B_CLIMB_LAW`, `C_DRIFT_COMPARABILITY` by name. Run: `python3 .../evidence/util/boundary_return_check.py --out-dir /tmp/brc --j-max 10000 --step-cap 1000000` (definitive range; defaults are the quick range `--j-max 2000`).
+- `intercept_pinning_check.py` — `E0`–`E5`, `N21_DEFICIT_IDENTITY`: exact `Fraction` `M`-sandwich at `K = 400`; exit/hit pinning strictness; the master relation as an exact rational identity with the power `n = sum delta - 2m` cross-checked against the offset word (561 exit-to-hit pairs over boundary seeds `j <= 260`, zero failures); the automatic norm guard `(9 M_hi/8)^2 < 3/2`; per-orbit distinctness of hit heights and exit classes; the deficit-equals-height-gain identity (13,870 prefixes, seeds `1..400` + 27/703/26623); three subprocess-isolated mutations failing `E3_MASTER_RELATION_EXACT`, `E1_EXIT_PHASE_PINNED`, `N21_DEFICIT_IDENTITY` by name. Run: `python3 .../evidence/util/intercept_pinning_check.py --out-dir /tmp/ipc`.

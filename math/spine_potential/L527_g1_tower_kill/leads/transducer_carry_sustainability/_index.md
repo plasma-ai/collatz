@@ -28,32 +28,52 @@ desc: |
   realized-vs-rotation deviation is pinned to exactly one boundary
   source 2 n_{k-1} per length class plus a summable-on-convergence
   drift, posing the (G3) coherence demand on an explicit thin set.
+  The thin-set demand is now structured: an exact conservation law couples
+  offset-word discrepancy to accumulated +1 drift (bounded below iff drift
+  bounded; D_N < 2 always); boundary hits force fully determined ladder
+  excursions with a unique terminal exception, reducing the boundary-hit
+  arm to returns of one explicit integer sequence to itself; unbounded
+  drift forces non-summable class-occupancy fractions, i.e. critically
+  slow divergence (liminf (log x_t)/t = 0); and the excursion exit pins
+  the rotation intercept to an explicit point, so the deterministic half
+  of the surviving obligation becomes a Diophantine question about
+  ||M alpha|| for the single explicit irrational alpha, with the return
+  pass-gaps forced up alpha's continued-fraction denominator ladder.
+  H1-TENDING is exactly divergence (deficit = height gain) and carries no
+  rate. Neither arm is closed: the named remaining instruments are an
+  upper bound on hit pass-gaps, or an exclusion of critically slow
+  divergent orbits.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T18:15:00Z
-updated: 2026-07-31T22:01:56Z
+updated: 2026-08-01T00:01:49Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation|derivation]]: Candidate proofs D1–D6 and N1–N8: exact growth and scale laws; the L527 restatement in L577 block coordinates; the sound freed-arrival/freed-refill top-window NFA; the exact k=4 forbidden-factor theorem with exact exception set; the k=3..8 refinement census; the exact length-class/offset laws and the exact height-indexed window relation; the pinned realized mean and the mean-band wall; the Sturmian rotation identification with its deviation channel; the computed window-to-Sturmian convergence through length 12; the bounded-discrepancy ceiling; the exact lifted-phase engine with the +1 as nonnegative drift (N9); the realized short-factor bans with exact residual source sets (N10–N13, through-length-12 corollary); the uniform LP fence and the unconditional subshift ceiling (N14, N14.1); the theta-interior lemma and the exact one-per-class threshold discrepancy with the sharpened (G3) demand (N15). Author-recorded throughout.
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/derivation|derivation]]: Candidate proofs D1–D6 and N1–N8: exact growth and scale laws; the L527 restatement in L577 block coordinates; the sound freed-arrival/freed-refill top-window NFA; the exact k=4 forbidden-factor theorem with exact exception set; the k=3..8 refinement census; the exact length-class/offset laws and the exact height-indexed window relation; the pinned realized mean and the mean-band wall; the Sturmian rotation identification with its deviation channel; the computed window-to-Sturmian convergence through length 12; the bounded-discrepancy ceiling; the exact lifted-phase engine with the +1 as nonnegative drift (N9); the realized short-factor bans with exact residual source sets (N10–N13, through-length-12 corollary); the uniform LP fence and the unconditional subshift ceiling (N14, N14.1); the theta-interior lemma and the exact one-per-class threshold discrepancy with the sharpened (G3) demand (N15); the exact discrepancy–drift conservation law with the unconditional `D_N < 2` (N16); the boundary excursion/entry laws and the return-set reduction theorem with its finite census (N17); the drift–occupancy equivalence and the two-regime dichotomy (N18); the three-arm composition with the rigid-rotation-lift form of the quiet arm (N19); the intercept-pinning master relation, gap sparsity, and the alpha-ladder consequence (N20); the critically-slow forcing on the drift arm and the rate-freeness of H1-TENDING (N21). Author-recorded throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/evidence/_index|evidence/]]: Exact standard-library checker for the carry-growth identity, scale
 bounds, sound canonical top-window NFAs at k=3..8, their exact
 determinized/minimized languages and simple-cycle means, realized
 transition replay, schedule-conditioned calibration, and four
-subprocess-isolated named mutation controls; plus six stdout-only
-independent verifier legs (length classes, exact offset criterion,
-exact height-indexed relation, through-12 forbidden factors,
-boundary-certified Sturmian comparison, realized gap census,
-k=9..14 probe).
+subprocess-isolated named mutation controls; plus eight
+stdout-independent verifier legs (length classes, exact
+offset criterion, exact height-indexed relation, through-12
+forbidden factors, boundary-certified Sturmian comparison, realized
+gap census, k=9..14 probe, boundary-return census with
+conservation/occupancy predicates, exact-rational
+intercept-pinning/master-relation checks).
 
 ***
 
-**Status: open. Tier 0 — candidate proof awaiting independent adversarial audit; no claim id is assigned.**
+**Status: open. Tier 0 — candidate proof awaiting independent
+adversarial audit. The claim of record for this package is
+[[spine_potential/L607_transducer_carry_sustainability/_index|L607]];
+this lead remains the derivation home.**
 
 Put `ell(x)=len ⟨x⟩`. Along a positive shortcut orbit, let `O(t)` be the number of odd source times below `t`; enumerate the even passes and let `c_i in {1,2}` be their terminal carries. Set `delta_i=len ⟨c_i⟩ in {1,2}`. The candidate theorem is
 
@@ -157,6 +177,53 @@ wall), the deterministic route needs an intercept Diophantine property
 that is not available. That open pair is the surviving channel, stated as
 a proof obligation.
 
+## The conservation law, the return-set reduction, and the intercept pinning
+
+The thin-set demand now has exact structure on both arms. The phase
+recurrence telescopes to a conservation law: offset-word discrepancy plus
+accumulated `+1` drift equals a phase difference confined to an explicit
+window of length at most 4, so `D_N = sum (delta_i - beta)` is bounded
+below iff the drift `sum d_i` is bounded, and `D_N < 2` holds
+unconditionally on every positive orbit (derivation N16). A boundary hit
+`x = 2 n_(k-1)` lands on the boundary value itself and then climbs the
+explicit ladder for exactly `v_2(n_(k-1) + 1)` rungs before halving off it
+— `n_a = 2 n_b` has the unique solution `(a, b) = (2, 1)`, so the terminal
+cycle is the sole excursion that stays — and an orbit can enter the
+boundary set only through a thin source or by continuing a climb; hence,
+on a divergent orbit, infinitely many thin hits are EQUIVALENT to a
+boundary-seed tail revisiting `B = {n_j}` infinitely often, with hit
+indices tending to infinity (derivation N17; the finite census over
+`j <= 10000` shows every boundary-seeded nonterminal thin re-entry
+descending in index, max re-entry index 12 — calibration, not proof).
+Unbounded drift, by exact two-sided comparability `1/(3y) <= d < 3/y` and
+the class sizes `s_k = ceil(n_k/2)`, is EQUIVALENT to non-summable
+class-occupancy fractions `sum W_k/s_k = infinity`, which forces the
+orbit to be critically slow — `x_t = O(t (log t)^2)` along a subsequence,
+`liminf (log x_t)/t = 0` — so any divergent orbit with a positive lower
+exponential growth rate sits in the quiet arm: bounded discrepancy, offset
+word a rigid-rotation coding through a summable threshold perturbation
+(derivation N18, N19, N21). On the boundary-hit arm the excursion exit
+PINS the intercept: at an exit `x = n_a` the phase is
+`log_r(1 - theta_a r^(-a)/M) in (-2 r^(-a)/(M ln r), 0)`, so between an
+exit and the next hit the phase telescope becomes the exact congruence
+`(m+1) alpha + G == tau~_a - tau_k (mod 1)` with both sides explicit and
+`O(r^(-min(a,k)))` — the deterministic half of the recorded obligation
+stops being about an unknown orbit intercept and becomes a statement about
+`|| M alpha ||` for the explicit `alpha = 2 - log_(3/2) 2`: on a divergent
+orbit with infinitely many hits and convergent drift,
+`sum_l || M_l alpha || < infinity` over the exit-to-hit pass-gaps, forcing
+the gaps up the continued-fraction denominator ladder of `alpha`
+(`3, 7, 24, 31, 179, 389, 9126, 18641, ...`), iterated-exponentially under
+any effective irrationality measure if the orbit grows exponentially
+(derivation N20; the measure clause is a conditional result, no constant
+asserted). H1 buys none of this a rate: the deficit is exactly the height
+gain (`Delta(t) = ell_t - ell_0`, derivation N21.1), so H1-TENDING is
+divergence and nothing more. What remains open is exactly one instrument
+per arm — an upper bound on hit pass-gaps (a recurrence statement), or an
+exclusion of critically slow divergent orbits — and neither is claimed;
+the fences of N15 (Z-wall on equidistribution) bind unchanged, with the
+intercept half of the old obligation now relaxed to the `alpha` form.
+
 ## Lens record
 
 - **Completion pair:** tape length is the archimedean scale; accepted terminal carry is the finite-completion datum. The exact length telescope transfers between them.
@@ -174,6 +241,45 @@ Four subprocess-isolated mutations are exit-determining and each fails its named
 
 The N9–N15 package adds three exit-determining legs under `evidence/util/`, each with its own subprocess-isolated named mutation battery (fourteen mutations in all, each observed to rebuild its object, exit nonzero, and fail its predicate by name), plus a fourth-implementation binding check with no float in any exit-determining test: the phase-package leg (the exact `Fraction` phase identity on 25,000 consecutive even sources; the four certificates; the complete residual enumerations; the boundary-certified through-12 rotation computation; the exact-relation probe at `k = 6..20`, heights `<= 300`, computational evidence only), the method-disjoint LP leg (every comparison decided in `Z + Z beta` with no transcendental anywhere; the `G(m)`/`M(H)` tables exact with a declared `m < 60` search ceiling), and the threshold-discrepancy leg (classes 2..28 scanned whole; the theta-interior index laws checked exact to `k = 400`). The computer-assisted parts of N10–N13 are exactly the finite residual enumerations, complete by the proved source bounds.
 
+The N16–N21 package adds two further exit-determining legs under
+`evidence/util/`, each with its own subprocess-isolated named mutation
+battery. `boundary_return_check.py` (predicates `A_*`, `B_*`, `C_*`:
+the exponentiated exact-`Fraction` conservation identity, the climb/exit/
+entry laws with the unique doubling exception checked to `j <= 12000`, the
+drift-comparability and occupancy-grouping bounds, and the `j <= 10000`
+boundary-return census with its descent statistics; mutations
+`drop_plus_a/b/c` failing `A_CONSERVATION_EXACT`, `B_CLIMB_LAW`,
+`C_DRIFT_COMPARABILITY` by name). `intercept_pinning_check.py`
+(predicates `E0`–`E5` and `N21_DEFICIT_IDENTITY`: the exact `Fraction`
+`M`-sandwich; both pinning strictness checks against it; the master
+relation verified as the exact rational identity
+`(x_(i')/x_i) r^(k_i - k_(i')) = (9/8)^m · prod (1 + (1 - r^(-h))/y) · r^n`
+with `n = sum delta - 2m` computed from the offset word, 561 exit-to-hit
+pairs, zero failures; the guard's automatic `k >= 3` scope via the exact
+test `(9 M_hi / 8)^2 < 3/2`; per-orbit hit-height/exit-class distinctness;
+the deficit-equals-height-gain identity on 13,870 prefixes; mutations
+`drop_plus_e3`, `theta_zero`, `three_x_minus_one` failing
+`E3_MASTER_RELATION_EXACT`, `E1_EXIT_PHASE_PINNED`,
+`N21_DEFICIT_IDENTITY` by name). No logarithm and no floating comparison
+enters any exit-determining test in either leg.
+
 ## Attribution and novelty
 
 The density/stopping-time comparison behind the growth accounting is classical (Terras 1976; Everett 1977), including the usual odd-density threshold `log 2 / log 3` — the pinned realized mean `log_(3/2) 2` is that accounting in tape coordinates, and the Sturmian/three-distance facts cited in N5/N7 are classical theory of irrational rotations. The distinction here is the exact AFS tape identity whose expenditure is the explicit halving machine's terminal carry, the exact per-step threshold form of the offset law, and the identification of the machine's window hierarchy with finite approximations of one explicit rotation coding. The route's standing survey records no printed division-by-two edit characterization on `L_{3/2}`; the window automata and the exact relation are bespoke to this filed realization. Subject to independent literature audit, the claimed new content is the exact carry-coordinate composition, the k=4 forbidden recurrence with exact exception set, the exact height-indexed relation, and the computed convergence of its forbidden structure to the rotation coding. No stronger novelty claim is made. The uniform-fence mechanism of N14 (an exact linear-programming gap over `Z + Z beta` floored by `min_k ||k beta||`) is standard symbolic-dynamics technique; its target — realized offset words of Collatz orbits at height — has no published characterization, and the realized-side theorems N10–N15 remain novel to this decomposition. The conditional rate remark in N14 cites Baker-type effective irrationality measures generically; no constant is asserted or consumed. N14.1's subshift-ceiling argument is the classical finitely-many-low-passes device; its content here is the composition with the exact phase engine.
+
+The best-approximation facts consumed by N20 (a distance `|| M alpha ||`
+below `|| q_n alpha ||` forces `M >= q_(n+1)`) are the classical theory of
+continued fractions; the computed partial quotients of `alpha` are
+machine-verified best approximations, not a citation. N20's conditional
+rate clause inherits N14's generic Baker-type citation discipline: no
+constant asserted or consumed. What is claimed as new to this
+decomposition is the exit-side pinning (the excursion resets the intercept
+to an explicit point) and the resulting replacement of the recorded
+intercept-Diophantine obligation by an `alpha`-Diophantine one; the
+conservation law N16 is expressly a restatement of N9, and the descent
+census is calibration only. The growth-rate reading of N21
+(`liminf (log x_t)/t = 0` on the drift arm) is, per the route's standing
+survey, not previously recorded on this route; no published-literature
+novelty is asserted for it beyond that survey (the classical mean
+accounting of Terras/Everett is credited above and is consistent with
+both regimes).

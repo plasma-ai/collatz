@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-31T16:59:34Z
+updated: 2026-08-01T00:03:04Z
 ---
 
 # spine_potential
@@ -118,6 +118,29 @@ the three fronts of the L315 decomposition. Open; map: T.
 L529 (no divergent orbit, G-div): no positive T-orbit tends to infinity.
 Equivalent to the conjunction of the two horn kills (L527 + L528); the
 divergence notion the spine shells share lives here. Open; map: T.
+
+[[spine_potential/L606_halving_realizer_correctness/_index|L606_halving_realizer_correctness/]]: L606 (the halving realizer): the five-state division-by-two relation
+on the base-3/2 tape is correct on ALL of L_{3/2} — externally
+restricting both tapes to canonical words, its graph is exactly
+{(⟨2n⟩, ⟨n⟩) : n >= 0} — and the restricted halving function is
+strictly right-sequential: a total 9-state deterministic
+transduction with no final-output function and output delay exactly
+2, optimal. Realization counts are exact; both canonical-language
+restrictions are external to the finite machine. Map: T.
+
+[[spine_potential/L607_transducer_carry_sustainability/_index|L607_transducer_carry_sustainability/]]: L607 (carry sustainability on the halving machine): the exact
+restatement of L527's kill demand as terminal-carry accounting on
+the base-3/2 halving machine — tape length equals initial length
+plus printed odd writes minus terminal-carry offsets, explicit
+scale bounds identify divergence with the deficit tending to
+infinity, and L527 is equivalent to: no positive orbit has both an
+H1-TENDING printed schedule (L577(E) form) and deficit tending to
+infinity. With the machine-side structure as recorded on the
+working lead: the exact length-class/offset laws, the
+divergent-orbit mean pin (divergence hypothesis necessary), the
+height-fenced 11-ban with exact exception set {4}, and the
+derivation's exact
+realized-side laws through the thin-set (G3) structure. Map: T.
 
 [[spine_potential/L62_t_gauge_capstone/_index|L62_t_gauge_capstone/]]: L62
 (t-gauge capstone): no schema-v2 certificate exists for n^alpha g(t(n)) under

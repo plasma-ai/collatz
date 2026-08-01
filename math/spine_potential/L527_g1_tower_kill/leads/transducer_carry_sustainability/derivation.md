@@ -10,7 +10,7 @@ updated: 2026-07-31T19:21:34Z
 
 # Carry sustainability on the AFS halving machine: candidate derivation
 
-Every displayed result below has ladder label **candidate proof awaiting adversarial audit** (tier 0) except where a narrower label is stated inline. The finite checks are support, not substitutes for the quantified arguments. The imported carriers are the candidate C1/C3/C5 package in `halving_realizer_correctness`, the printed append-1 bridge fact on the route page, and L577(E) at tier 1. Put `r = 3/2`, write `ell(x) = len ⟨x⟩`, and keep all AFS words least-significant digit first. Sections are labeled `D1`–`D6` and `N1`–`N8`; displayed equations carry plain numeric tags `(1)`–`(5)`.
+Every displayed result below has ladder label **candidate proof awaiting adversarial audit** (tier 0) except where a narrower label is stated inline. The finite checks are support, not substitutes for the quantified arguments. The imported carriers are the candidate C1/C3/C5 package in `halving_realizer_correctness`, the printed append-1 bridge fact on the route page, and L577(E) at tier 1. Put `r = 3/2`, write `ell(x) = len ⟨x⟩`, and keep all AFS words least-significant digit first. Sections are labeled `D1`–`D6` and `N1`–`N21.1`; displayed equations carry plain numeric tags `(1)`–`(5)`.
 
 ## Candidate statement
 
@@ -840,6 +840,587 @@ certified `M`-sandwich: each class's disagreement set exactly
 `{2 n_(k-1)}`, direction fixed, none undecidable), `THETA_INTERIOR`, and
 independently `R8_U5_EXACT_CLASSES` (classes 2..24, a second exact
 implementation).
+
+For the sections below, enumerate the even sources of a positive shortcut
+orbit as `x_i` with `y_i = x_i/2`, odd-run lengths `h_i >= 0`, offsets
+`delta_i in {1,2}`, lifted phase `p_i`, and drift `d_i >= 0`, all as in N9,
+and write
+
+```
+D_N     = sum_(i<N) (delta_i - beta),
+Drift_N = sum_(i<N) d_i.
+```
+
+These sections live on the integral side of the completion pair: their
+non-positional inputs are actual orbit integrality, injectivity under
+divergence, and the exact integer boundary sequence. A finite positional
+window supplies none of these facts.
+
+## N16. Exact discrepancy–drift conservation (derived corollary of N9)
+
+> **CANDIDATE COROLLARY N16 (candidate proof, tier 0; a restatement of filed
+> N9, not an independent novelty claim).** For every positive shortcut orbit
+> and every `N`,
+>
+> ```
+> D_N + Drift_N = p_N - p_0,
+> ```
+>
+> and, exactly,
+>
+> ```
+> -1 - log_r(1 + 1/x_N)
+>       < D_N + Drift_N
+>       < 1 + log_r(1 + 1/x_0).                         (N16.1)
+> ```
+>
+> Consequently the two-sided sequence `(D_N)` is bounded if and only if the
+> nondecreasing sequence `(Drift_N)` is bounded. On the terminal cycle each
+> pass has `delta_i - beta = -t` and `d_i = t`, so equality is balanced term
+> by term. On a divergent orbit N16 and filed N4 give the familiar mean pin
+> `(1/N) sum delta_i -> beta`.
+
+*Proof.* Filed N9.2 is
+
+```
+p_(i+1) - p_i = delta_i - beta + d_i.
+```
+
+Summing gives the displayed equality. Filed N9.3 gives
+
+```
+-log_r(1 + 1/x_j) <= p_j < 1.
+```
+
+Use the lower inequality at `j = N` and the strict upper inequality at `j = 0`
+for the left side of (N16.1); reverse the endpoint roles for the right side.
+Every even source is at least 2, so each endpoint logarithm is at most
+`log_r(3/2) = 1`. Thus `p_N - p_0` always lies in `(-2, 2)` and the displayed
+window has length at most 4. Along tail intervals whose two endpoint heights
+tend to infinity, its endpoints tend to `-1` and `1`.
+
+Since `|p_N - p_0| < 2`, bounded drift gives bounded `D_N`, and bounded `D_N`
+gives `0 <= Drift_N <= |D_N| + 2`. Here and below "bounded discrepancy" means
+two-sided bounded partial sums. Finally, on the terminal cycle
+
+```
+x_i = 2, y_i = 1, h_i = 1, delta_i = 1,
+d_i = log_r(1 + (1 - r^(-1))) = log_r(4/3) = beta - 1 = t.
+```
+
+For a divergent orbit, filed N4 says `Drift_N = o(N)`; divide N16 by `N` to
+recover the mean pin. This last clause is a consistency check, not new
+content — the identity `d_i = sum_(l<h_i) log_r(1 + 1/(3 z_l))` over the run's
+odd values `z_l` shows the two drift accountings are the same object. ∎
+
+> **COROLLARY N16.2 (candidate proof, tier 0).** On every positive shortcut
+> orbit and for every `N`, `D_N < 2` — unconditionally, with no divergence, no
+> H1, and no boundedness hypothesis.
+
+*Proof.* `D_N = (p_N - p_0) - Drift_N` by N16, `p_N < 1` and `p_0 >= -1` by
+N9.3 (even sources are `>= 2`, so `log_r(1 + 1/x) <= 1`), and `Drift_N >= 0`
+by N9.2. ∎
+
+Consequently the boundedness equivalence of N16 is one-sided in content: the
+upper bound is automatic, so "bounded discrepancy" means exactly "`D_N`
+bounded **below**", and that is what is equivalent to bounded accumulated `+1`
+drift. Recording it this way removes a reading in which the equivalence could
+look symmetric.
+
+**Sign-site.** The map's `+1` is all of `d_i`; deleting it sets the drift
+factor to 1, makes `D_N = p_N - p_0`, and breaks the exact exponentiated
+conservation predicate `A_CONSERVATION_EXACT` in the evidence.
+
+**Novelty diff.** D1–D3 already carry the length telescope, N4 the asymptotic
+drift accounting, N8 a bounded-discrepancy identity conditional on an exact
+Sturmian word, and N9 both the one-step recurrence and the phase bounds. N16
+is exactly N9 telescoped, with its sharp endpoint window and unconditional
+boundedness equivalence made explicit. It is filed as a named
+corollary/restatement, not as a new engine.
+
+## N17. Boundary excursion and return-set equivalence
+
+Let
+
+```
+n_1 = 1,  n_(j+1) = ceil(3 n_j / 2),
+B = {n_j : j >= 1},
+H = {2 n_j : j >= 1}.
+```
+
+A hit of the filed thin source set (N15) is a visit by an even source to `H`
+(`ell(2 n_j) = j + 1`, proved inside N15, so `H` is the thin set in its
+height-indexed form).
+
+### N17.1. The exact excursion
+
+> **CANDIDATE LEMMA N17.1 (candidate proof, tier 0; corrected at the terminal
+> exception).** A thin hit `x_i = 2 n_j` lands at `T(x_i) = y_i = n_j`.
+> Starting at `n_j`, put `s = v_2(n_j + 1)`. The boundary values
+>
+> ```
+> n_j, n_(j+1), ..., n_(j+s)
+> ```
+>
+> form the exact consecutive boundary segment of the shortcut orbit: the
+> first `s` values are odd, each odd shortcut step is the boundary recursion,
+> and `n_(j+s)` is even. The next step halves this even boundary off `B`,
+> except for the unique terminal exception `n_2 = 2 -> n_1 = 1`. If `n_j` is
+> even then `s = 0`, so the halving exit is immediate.
+
+*Proof.* The landing statement is `T(2 n_j) = n_j`. Filed N15.0 proves that
+the first even boundary at or after `n_j` occurs at index `j + v_2(n_j + 1)`;
+for every preceding odd value,
+
+```
+T(n_l) = (3 n_l + 1)/2 = ceil(3 n_l / 2) = n_(l+1).
+```
+
+It remains to identify when halving an even boundary stays in `B`. If
+`n_a = 2 n_b`, monotonicity gives `a > b`. If `a >= b + 2`, then
+
+```
+n_a >= n_(b+2) >= r^2 n_b = (9/4) n_b > 2 n_b,
+```
+
+impossible. If `a = b + 1`, the equation `ceil(3 n_b / 2) = 2 n_b` forces
+`n_b = 1`; hence `(a, b) = (2, 1)`. Conversely `n_2 = 2 n_1`. This proves
+both the exit and its sole exception. ∎
+
+### N17.2. How an orbit can enter the boundary
+
+> **CANDIDATE LEMMA N17.2 (candidate proof, tier 0).** If `T(z) = n_j`, then
+> exactly one of the following holds:
+>
+> 1. `z` is even and `z = 2 n_j` is a thin source;
+> 2. `j >= 2`, `z` is odd, `n_(j-1)` is odd, and `z = n_(j-1)` — the arrival
+>    is the next rung of the excursion in N17.1.
+
+*Proof.* The even case is immediate. In the odd case `z = (2 n_j - 1)/3`. If
+`n_(j-1)` is odd, the boundary recursion gives exactly
+`n_j = (3 n_(j-1) + 1)/2`, hence `z = n_(j-1)`. If `n_(j-1)` is even, then
+`2 n_j = 3 n_(j-1)`, so `2 n_j - 1` is not divisible by 3 and no integer odd
+predecessor exists. For `j = 1` neither an odd predecessor nor a previous
+boundary exists. ∎
+
+### N17.3. The reduction theorem
+
+> **CANDIDATE THEOREM N17 (candidate proof, tier 0).** For a divergent
+> positive shortcut orbit, the following are equivalent:
+>
+> 1. its even-source sequence hits `H` infinitely often;
+> 2. after one finite prefix it is the forward orbit of some boundary value
+>    `n_j` and it visits `B` infinitely often.
+>
+> Distinct hits land at distinct boundary values, every later landing lies in
+> the forward orbit of every earlier landing, and their boundary indices tend
+> to infinity. Therefore the boundary-hit arm of the H1-TENDING obligation is
+> exactly:
+>
+> ```
+> no boundary seed n_j has a divergent H1-TENDING forward orbit
+> which returns to B infinitely often.                         (N17.1R)
+> ```
+
+*Proof.* A divergent orbit repeats no value: a repeat in a deterministic
+orbit makes the tail periodic and finite, contradicting eventual tending to
+infinity. It also never enters the terminal cycle.
+
+Every thin hit lands at a boundary by N17.1, so infinitely many hits give an
+infinite set of boundary visits and the tail after the first landing is a
+boundary-seed orbit. Injectivity makes the landed boundary values distinct;
+each value is visited at most once, so only finitely many hits sit below any
+bound and the hit indices tend to infinity.
+
+Conversely, partition the visits to `B` into maximal consecutive-time blocks.
+N17.1 and the exclusion of the terminal cycle make every block finite: an odd
+boundary climbs for exactly `v_2(n + 1)` rungs and then exits; a nonterminal
+even boundary exits immediately. Infinitely many boundary visits therefore
+give infinitely many block entrances. Apart from the first seed entrance,
+each entrance comes from outside `B`; N17.2 rules out its odd-predecessor
+case (that predecessor is itself a boundary value, i.e. inside `B`), so its
+predecessor is the thin source `2 n_j`. Hence there are infinitely many thin
+hits. Divergence, H1 in its printed TENDING form, and infinite-return status
+are all unchanged by deleting a finite prefix, which proves (N17.1R). ∎
+
+**Terminal witness.** `{1, 2} = {n_1, n_2}` is a forward orbit inside `B` and
+returns at every step, but it is not divergent. Thus the divergence
+hypothesis is necessary in both directions in which finite excursion blocks
+are used.
+
+**Sign-site.** On an odd boundary the equality
+`T(n) = (3n + 1)/2 = ceil(3n/2)` is precisely the map's `+1`. Replacing the
+boundary recursion by `floor(3n/2)` breaks `B_CLIMB_LAW`.
+
+### N17.C. Finite return census (computational evidence only)
+
+The exact driver (`evidence/util/boundary_return_check.py`) enumerated `n_j`
+for `1 <= j <= 10000`, ran each forward shortcut orbit to its first `1` with
+a cap of 1,000,000 steps, and recorded every visit to `B` and every maximal
+consecutive boundary excursion. All 10,000 seeds reached `1`; the maximum
+stopping time in this finite set was 29,130 shortcut steps. The tables
+contain 60,854 boundary visits (including the 10,000 seed visits), split
+exactly as
+
+```
+seed = 10000, ladder_odd = 19955, thin_even = 30899,
+```
+
+with 30,900 excursion rows. Every nonterminal thin re-entry in this finite
+census has boundary index strictly below its seed index; the largest such
+re-entry index is 12. This finite descent pattern is calibration only: it
+neither proves return finiteness nor supplies a uniform theorem beyond
+`j = 10000` — and it is a statement about the boundary-seeded family only:
+nothing is claimed, in either direction, for the thin re-entry indices of
+non-boundary seeds. The exact row tables (`boundary_return_census.tsv`,
+`boundary_excursions.tsv`, seed values keyed by index in
+`boundary_seeds.tsv`) are written to the driver's `--out-dir` on each run;
+committed outputs carry no evidentiary weight.
+
+## N18. Drift is exactly non-summable class occupancy
+
+For a divergent orbit define the length class
+
+```
+C_k = {n_k, ..., n_(k+1) - 1},
+s_k = |C_k| = n_(k+1) - n_k,
+W_k = #{i : h_i >= 1 and ell(y_i) = k}.
+```
+
+> **CANDIDATE THEOREM N18 (candidate proof, tier 0; strengthened to an
+> equivalence).** For every positive orbit,
+>
+> ```
+> d_i = 0 iff h_i = 0,
+> 1/(3 y_i) <= d_i < 3/y_i        when h_i >= 1.           (N18.1)
+> ```
+>
+> Hence
+>
+> ```
+> sum_i d_i = infinity
+>   iff sum_(i : h_i >= 1) 1/y_i = infinity.               (N18.2)
+> ```
+>
+> If the orbit is divergent, then its `y_i` are distinct and
+>
+> ```
+> sum_(i : h_i >= 1) 1/y_i = infinity
+>   iff sum_k W_k / s_k = infinity.                        (N18.3)
+> ```
+>
+> Consequently every divergent orbit lies in exactly one of the two regimes
+>
+> ```
+> (a) (D_N) is bounded and sum_k W_k / s_k < infinity;
+> (b) D_N -> -infinity up to a bounded error and
+>     sum_k W_k / s_k = infinity.                          (N18.4)
+> ```
+
+*Proof of (N18.1)–(N18.2).* Put
+
+```
+u_i = (1 - r^(-h_i)) / y_i.
+```
+
+It is zero exactly when `h_i = 0`. If `h_i >= 1`, then
+
+```
+1/(3 y_i) <= u_i < 1/y_i <= 1.
+```
+
+For every `0 <= u <= 1`,
+
+```
+u <= log_r(1 + u) < 3u   (u > 0 for the strict upper bound).  (N18.5)
+```
+
+For the lower bound, the concave function `f(u) = ln(1 + u) - u ln(3/2)` is
+nonnegative at both endpoints of `[0, 1]`, so it lies above their chord. For
+the upper bound, `ln(1 + u) <= u` and
+
+```
+ln(3/2) = integral_[1, 3/2] dt/t > (1/2)(2/3) = 1/3.
+```
+
+Apply (N18.5) to `u_i` to obtain (N18.1). Termwise comparison of nonnegative
+series proves (N18.2). This is the exact sign-site: without the odd-map `+1`,
+every `u_i` and `d_i` would be zero.
+
+*Proof of (N18.3).* A divergent orbit is injective by N17's argument, hence
+its even sources `x_i` and their halves `y_i` are distinct. N1 gives
+
+```
+s_k = ceil(n_k / 2),       s_k <= n_k <= 2 s_k.
+```
+
+For every `y in C_k`, therefore,
+
+```
+s_k <= y < n_k + s_k <= 3 s_k,
+1/(3 s_k) < 1/y <= 1/s_k.                                 (N18.6)
+```
+
+Sum (N18.6) over the `W_k` distinct visited values in each class and then
+over classes. The two positive series diverge together, proving (N18.3).
+
+*Proof of (N18.4).* N16 says bounded `D_N` is equivalent to bounded drift.
+Since drift partial sums are nondecreasing, failure of boundedness means
+divergence to infinity; N16 then gives `D_N = -Drift_N + O(1) -> -infinity`.
+Equations (N18.2)–(N18.3) identify the corresponding occupancy regime. The
+alternatives are disjoint as well as exhaustive. ∎
+
+The honest occupancy conclusion is **non-summability of the fractions**
+`W_k / s_k`. A uniform positive lower bound along an infinite subsequence
+does not follow: a sequence of shares comparable to `1/k` is non-summable and
+still tends to zero. No such density strengthening is claimed.
+
+**Terminal witness.** On `1 <-> 2`, every even pass has `y_i = 1`, `h_i = 1`.
+Class 1 is visited with infinite multiplicity, so the distinctness used in
+(N18.3) fails exactly as divergence requires. The termwise drift statement
+(N18.1) remains true.
+
+## N19. The rigorous three-arm composition
+
+> **CANDIDATE COROLLARY N19 (candidate proof, tier 0).** Every divergent
+> H1-TENDING orbit satisfies at least one of:
+>
+> 1. it has only finitely many boundary hits and finite total drift;
+> 2. it is a boundary-seed tail returning to `B` infinitely often (N17);
+> 3. `sum_k W_k / s_k = infinity` (N18).
+>
+> In arm 1, restrict to the tail of the pass sequence **after the last
+> boundary hit** (finitely many exist, by the arm's hypothesis), and on that
+> tail put `s_i = sum_(j >= i) d_j` and `q_i = p_i + s_i`. Then `s_i -> 0`
+> and exactly
+>
+> ```
+> q_(i+1) = q_i + delta_i - beta,
+> q_(i+1) == q_i + alpha (mod 1),
+> delta_i = 1 iff q_i - s_i >= t.                          (N19.1)
+> ```
+>
+> Thus arm 1 is an exact rigid rotation lift observed through a threshold
+> perturbation tending to zero.
+
+*Proof.* If boundary hits are infinite, N17 gives arm 2. Otherwise pass to
+the tail after the last hit. If drift is unbounded, N18 gives arm 3.
+Otherwise its nonnegative series converges and arm 1 holds. From N9.2 and
+`s_i = d_i + s_(i+1)`, the first identity in (N19.1) follows; reducing modulo
+1 and using `-beta = alpha - 2` gives the second. On the retained tail no
+pass is a boundary hit, so N15 says the realized and ideal threshold tests
+agree: `delta_i = 1 iff p_i >= t iff q_i - s_i >= t`. ∎
+
+This is deliberately weaker and more exact than calling arm 1 "eventually an
+exact fixed-intercept mechanical word." A threshold perturbation tending to
+zero can still cross the cut infinitely often without a Diophantine
+separation bound; that unavailable bound is precisely the filed frontier. H1
+is carried only as the TENDING-form ambient demand and is not used to
+manufacture an extra symbolic conclusion.
+
+## N20. The excursion pins the intercept: the boundary-hit arm is an `alpha` problem
+
+Notation as in N9/N15: `n_k = M r^k - theta_k` with `0 < theta_k < 1`
+(N15.0), and `alpha = 2 - beta = 1 - t`.
+
+> **CANDIDATE LEMMA N20.1 (candidate proof, tier 0) — exit-side pinning.** If
+> an even source satisfies `x_i = n_a`, then `ell(x_i) = a` and
+>
+> ```
+> p_i = log_r(1 - theta_a r^(-a) / M)  in  ( -2 r^(-a) / (M ln r),  0 ) .
+> ```
+
+*Proof.* `ell(n_a) = a` by N1, so
+`p_i = log_r(n_a / (M r^a)) = log_r(1 - theta_a r^(-a) / M)`, which is
+negative because `theta_a > 0` (N15.0). For the lower bound use
+`-log_r(1 - z) <= 2z / ln r` on `[0, 1/2]` (from `-ln(1 - z) <= z/(1 - z)`).
+Its applicability needs `z = theta_a r^(-a) / M <= 1/2`: an even source
+cannot be `n_1 = 1`, so `a >= 2` and `z < r^(-2) / M = (4/9)/M < 1/2` since
+`M > 1`. (At `a = 1` the bound would fail — the hypothesis "even source" is
+what excludes it.) ∎
+
+The hit side is filed content, restated for use: at a thin hit
+`x_i = 2 n_(k-1)` of height `k`, N15 gives `p_i = t - tau_k` with
+`tau_k = -log_r(1 - theta_(k-1) r^(-(k-1)) / M) > 0`, and the same lemma
+gives `tau_k <= 2 theta_(k-1) r^(-(k-1)) / (M ln r) < 3 r^(-k) / (M ln r)`
+(the `z <= 1/2` check passes for every `k >= 2`).
+
+> **CANDIDATE THEOREM N20 (candidate proof, tier 0) — the master relation.**
+> Let `i < i'` be even passes with `x_i = n_a` (an even boundary value) and
+> `x_(i') = 2 n_(k-1)` (a thin hit of height `k`). Put `m = i' - i` and
+> `G = sum_(i <= j < i') d_j >= 0`. Then, exactly,
+>
+> ```
+> (m+1) alpha + G  ==  tau~_a - tau_k   (mod 1),      tau~_a = -p_i > 0 ,
+> ```
+>
+> with `|tau~_a - tau_k| <= C r^(-min(a,k))` for the explicit constant
+> `C = 3 / (M ln r) < 8`; and hence, whenever `|tau~_a - tau_k| < 1/2`,
+>
+> ```
+> || (m+1) alpha + G || = | tau~_a - tau_k | ,
+> || (m+1) alpha ||     <= G + C r^(-min(a,k)) .
+> ```
+>
+> The guard `|tau~_a - tau_k| < 1/2` holds automatically whenever `k >= 3`:
+> `n_j r^(-j)` is nondecreasing with `n_2 r^(-2) = 8/9`, so every jitter term
+> entering `tau~_a` (`a >= 2`) and `tau_k` (`k >= 3`) is at most `M - 8/9`,
+> giving both quantities `<= log_r(9M/8) < 1/2` — the last inequality being
+> the exact rational test `(9M/8)^2 < 3/2`. The sole escape is hit height
+> `k = 2`, i.e. the terminal thin source `x = 2`, which a divergent orbit
+> never visits. No hypothesis is used in the congruence: not divergence, not
+> H1, not bounded drift.
+
+*Proof.* Telescoping N9.2 gives
+`p_(i') - p_i = sum_j (delta_j - beta) + G`; the `delta_j` are integers and
+`-m beta = m(alpha - 2)`, so `p_(i') - p_i == m alpha + G (mod 1)`.
+Substitute N20.1 (`p_i = -tau~_a`) and N15's `p_(i') = t - tau_k`, then use
+`t = 1 - alpha`, i.e. `-t == alpha (mod 1)`. For the constant:
+`|tau~_a - tau_k| <= max(tau~_a, tau_k) <= max(2 r^(-a), 2r · r^(-k)) /
+(M ln r) <= C r^(-min(a,k))` with `C = 3/(M ln r)` (`2r = 3`), and
+`C < 8` since `M > 1` and `ln r > 3/8`. For the guard bound:
+`theta_a r^(-a) = M - n_a r^(-a) <= M - 8/9` for `a >= 2`, and likewise at
+`k - 1 >= 2`; `-log_r(1 - (M - 8/9)/M) = log_r(9M/8)`, and `log_r(9M/8) <
+1/2 iff (9M/8)^2 < r`. When the guard holds, the congruence puts
+`(m+1) alpha + G` within distance `< 1/2` of an integer shift of
+`tau~_a - tau_k`, so the distance to the nearest integer is exactly
+`|tau~_a - tau_k|`; the second display is the triangle inequality for
+`|| · ||`. ∎
+
+**What this does to the recorded wall.** The route page records the
+deterministic half of the surviving obligation as needing "an intercept
+Diophantine property that is not available". N20.1 removes the intercept:
+every excursion resets the phase to `0` up to `O(r^(-a))`, so the recurrence
+condition for the next hit is a statement about `|| M alpha ||` for the
+explicit irrational `alpha`, not about an unknown intercept. By the theory of
+best approximations, `|| M alpha ||` small forces `M` up the
+continued-fraction denominator ladder of `alpha`
+(`alpha = 0.2904887086485452230238...`, partial quotients
+`[0; 3, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, ...]`, denominators
+`3, 7, 24, 31, 179, 389, 9126, 18641, ...`), which is computable to any
+range.
+
+> **CANDIDATE COROLLARY N20.2 (candidate proof, tier 0) — gap sparsity.** Let
+> a divergent orbit have infinitely many thin hits and `sum_i d_i <
+> infinity`. Let `M_l = m_l + 1` be the pass-gap from each excursion exit
+> (N17.1) to the next hit. Then `sum_l || M_l alpha || < infinity`.
+
+*Proof.* N17.1 supplies an even-boundary pass after every hit (the climb from
+`n_j` terminates at the even boundary `n_(j + v_2(n_j + 1))`, the orbit's
+next even source; for even `n_j` the exit is the next pass), so N20 applies
+to each consecutive (exit, hit) pair, and on a divergent orbit every hit has
+`k >= 3`, so the guard holds. The `G_l` are disjoint blocks of a convergent
+nonnegative series. For the error terms use
+`r^(-min(a_l, k_(l+1))) <= r^(-a_l) + r^(-k_(l+1))`. Both index families are
+distinct across `l`: a divergent orbit is injective (N17), `j -> 2 n_j` is
+injective and N15 puts exactly one thin source per length class, so the hit
+heights `k_(l+1)` are distinct; the exits are distinct orbit values
+`n_(a_l)`, so the `a_l` are distinct. Hence both sums are dominated by
+`sum_(j >= 1) r^(-j) < infinity`. ∎
+
+**Rate (conditional result, labelled as such).** Any effective irrationality
+measure `|| M alpha || >= c M^(-lambda)` — Baker-type linear forms in two
+logarithms, the same generic citation shape N14's rate remark already
+carries — upgrades N20.2 to exponential sparsity in the height:
+`m + 1 >= (c / (G + C r^(-mu)))^(1/lambda)` for an exit at height `mu`. No
+constant is asserted or consumed.
+
+> **N20.3 (candidate proof, tier 0; conditional result where labelled) —
+> iterated-exponential sparsity under exponential growth.** Let a divergent
+> orbit have infinitely many thin hits and `y_j >= A rho^j` (`rho > 1`) in
+> the pass index — a regime with finite total drift, since
+> `d_j < 3/y_j <= (3/A) rho^(-j)` sums (N18.1), so N20.2 applies.
+> With `i_l` the pass index of the exit following hit `l`, N18.1 gives
+> `G_l <= (3/A) sum_(j >= i_l) rho^(-j)` and `r^(-mu_l) = O(1/y_(i_l))`, so
+> N20 gives `|| M_l alpha || <= C' rho^(-i_l)` with `M_l = m_l + 1 <=
+> i_(l+1) + 1`. Hence, under any effective irrationality measure
+> `|| M alpha || >= c M^(-lambda)` (**conditional result**; no constant
+> asserted), `i_(l+1) >= (c/C')^(1/lambda) rho^(i_l / lambda)`: the hit
+> pass-indices grow iterated-exponentially. Unconditionally (best
+> approximations only), `M_l` must exceed the continued-fraction denominator
+> of `alpha` at scale `rho^(i_l)`.
+
+**Fence (load-bearing).** N20/N20.2/N20.3 do **not** exclude infinitely many
+hits, and they bound the gaps from **below** only: the thin set has one
+source per class, so nothing here forbids an orbit from avoiding it for
+arbitrarily long stretches, and `sum_l || M_l alpha || < infinity` is
+satisfiable (take `M_l` along the `q_n` ladder). The package replaces an
+unavailable intercept property with an available `alpha` property and leaves
+one sharply posed obligation: an **upper** bound on the pass-gap between
+consecutive boundary hits on a divergent orbit — a recurrence statement, of a
+different kind from the exclusion statements the route's instruments
+otherwise pose. Combined with N20.2, any such bound closes the boundary-hit
+arm.
+
+**Sign-site.** The `+1` enters twice and both are essential: as the drift `G`
+in the congruence (the only non-integer, non-rotation term), and inside
+`theta_k` via N15.0's `v_2(n + 1)` odd-run law, which is what makes both
+pinnings one-sided (`p < 0` at exits, `p < t` at hits).
+
+## N21. The drift arm forces a critically slow orbit
+
+> **CANDIDATE THEOREM N21 (candidate proof, tier 0).** Let a divergent orbit
+> have `sum_i d_i = infinity`, and let `V_k = #{t : ell(x_t) = k}`. Then for
+> every positive summable `(c_k)` infinitely many `k` satisfy
+> `W_k >= c_k s_k`; with `c_k = k^(-2)`, infinitely many `k` satisfy
+> `V_k >= W_k >= s_k / k^2 >= (M r^k - 1) / (2 k^2)`. Consequently there are
+> infinitely many times `t` with `x_t = O(t (log t)^2)`, and
+> `liminf_t (log x_t) / t = 0`.
+
+*Proof.* If `W_k < c_k s_k` for all large `k`, then `sum_k W_k / s_k`
+converges, contradicting N18.3. `W_k <= V_k` since each counted pass puts a
+distinct time at height `k` (the `y_i` are distinct by injectivity). The last
+time at height `k` is at least the count minus one; class membership bounds
+the value there by `n_(k+1) < M r^(k+1)`; eliminating `r^k` between the two
+gives, at those times, `x_t < 3 k^2 (t + 1) + 3/2` with `k = O(log t)`, hence
+the display and `liminf (log x_t) / t = 0`. ∎
+
+**Contrapositive (the reading to consume).** A divergent orbit with positive
+lower exponential growth rate has finite total drift, hence `D_N` bounded
+(N16), hence an offset word that is a rigid-rotation coding up to a summable
+threshold perturbation (N19 arm 1). Only critically slow divergent orbits can
+pay N18's occupancy bill.
+
+**Fence.** Critically slow divergent orbits are not excluded here; N4's
+critical mean already permits them. N21 relocates the drift arm from
+occupancy to growth rate, the form the route's other instruments can consume.
+
+### N21.1. The deficit is the height gain, so H1-TENDING is rate-free
+
+> **CANDIDATE LEMMA N21.1 (candidate proof, tier 0).** By D1
+> (`sum_(i<N) delta_i = O - ell_t + ell_0`, exactly), the deficit satisfies
+> `Delta(t) = O(t) - sum_i delta_i = ell_t - ell_0`. Hence the TENDING form
+> of H1 (`Delta -> infinity`) is exactly `ell_t -> infinity` — divergence,
+> with no growth rate.
+
+H1 therefore cannot separate N21's two regimes, and no pose should attempt to
+buy a rate from it: both the exponential-growth regime (finite drift, N20.3's
+iterated-exponential hit sparsity if hits are infinite) and the critically
+slow regime (non-summable occupancy) are admissible under the printed `1^d`
+schedule.
+
+## Ghost verdict and remaining obstruction (N16–N21)
+
+The exact rational instrument sees actual integer shortcut orbits, their
+injectivity under divergence, the integer boundary sequence with its 2-adic
+odd-run law, and the `+1` drift. It proves the conservation law, the
+return-set equivalence, the occupancy cost, and the intercept pinning above.
+It cannot decide either surviving arm: whether a divergent boundary seed
+returns to `B` infinitely often (now priced: the return pass-gaps must climb
+`alpha`'s approximation ladder), or whether a divergent H1 orbit can be
+critically slow and pay the non-summable occupancy bill. The sharpest
+recorded form of the (G3) obligation after this package: either (arm 2) a
+divergent orbit hits `{2 n_(k-1)}` infinitely often, with hit pass-gaps
+climbing `alpha`'s approximation ladder — iterated-exponentially so if the
+orbit grows exponentially — or (arm 3) the orbit is critically slow
+(`liminf (log x_t)/t = 0`) with non-summable class occupancy. H1 in TENDING
+form is rate-free (N21.1) and cannot choose between them. Two named
+instruments would close it, neither available on this route today: an upper
+bound on hit pass-gaps (arm 2), or an exclusion of critically slow divergent
+orbits (arm 3). The finite census exhibits strict descent of all
+boundary-seeded thin re-entries at `j <= 10000`, but exporting that pattern
+is exactly the unproved coherence theorem. No factor-language-only or
+Z-number export is made.
 
 ## Evidence and adversarial checks
 

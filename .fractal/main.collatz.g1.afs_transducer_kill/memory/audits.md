@@ -13,6 +13,12 @@ updated: 2026-07-31T16:54:21Z
 
 # audits
 
+Cadence re-anchor (credit-outage canon, `wiki/canon_friction.md`): the fleet
+pause renumbered this node's run.iter labels `109.x -> 123.x` with unbroken
+node continuity — entries labeled `109.1/109.2/109.3` below and entries
+labeled `123.1+` are one ledger, one node, one chain; plans directory labels
+map the same way.
+
 ## Entry: halving realizer correctness (109.1)
 
 Model stamp: Claude (Fable 5) — `claude-fable-5`, this session's stated
@@ -244,3 +250,50 @@ export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_tr
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.afs_transducer_kill/.fractal/main.collatz.g1.afs_transducer_kill/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## Entry: boundary-hit/drift dichotomy package N16-N21.1 (123.2)
+
+Model stamp: Claude (Fable 5) — `claude-fable-5`, this session's stated
+identity. Timestamp: 2026-07-31T23:54:32Z. Label: `123.2`.
+
+**Central claim audited:** the staged N16–N21.1 package on
+`transducer_carry_sustainability` — most load-bearing: N17.3 (a divergent
+orbit hits the thin set `{2 n_(k-1)}` infinitely often IFF its tail is the
+forward orbit of a boundary value revisiting `B = {n_j}` infinitely often)
+and the lead finding N20 (the exit/hit phase pinnings make the boundary-hit
+arm's deterministic obstruction a `||M alpha||` question about the one
+explicit irrational — the exact congruence `(m+1) alpha + G == tau~_a -
+tau_k (mod 1)`), with N16 (discrepancy = −drift + O(1)), N18 (drift ⟺
+non-summable class occupancy), N19 (three-arm dichotomy), N20.2 (summable
+`||M_l alpha||` on the hits+finite-drift overlap), N21 (drift arm forces
+critically slow growth), N21.1 (deficit = height gain; H1-TENDING is
+rate-free).
+
+**Verdict: SURVIVED** — not refuted by this pass (hygiene, not a tier).
+Refutation attempts at this seat: (i) N20/E3's congruence re-derived by hand
+from filed N9.2/N9.3 + N15/N15.0 (telescope, integer offsets, `-m beta ==
+m alpha`, `t = 1 - alpha`) — exact, unconditional; (ii) N17.3's converse
+attacked at its weakest joint: I verified independently that an odd
+predecessor of `n_j` exists iff `n_(j-1)` is odd and then EQUALS `n_(j-1)`
+(the even-`n_(j-1)` case forces `2 n_j == 0 (mod 3)`, killing integrality),
+and that the only even-source ladder entry is the thin source `2 n_j`
+itself — so i.o. B-visits force i.o. thin hits given finite climbs
+(N15.0's index law); (iii) N21's contradiction step and time-counting
+walked (injectivity gives distinct times; `W_k < k^(-2) s_k` a.e. would
+summably bound `sum W_k/s_k`); (iv) ONE fresh computation at this seat:
+RESOLVE's new leg `intercept_pinning_check.py` re-run to
+`tmp/review/intercept_rerun` — printed output read: all 8 content
+predicates PASS (E3 exact on 561 pairs; N21 deficit identity on 13,870
+prefixes), STATUS=PASS, and the three mutation receipts inspected raw:
+real subprocess returncode 1 each, with the mutated stdout showing exactly
+the NAMED predicate flipped to FAIL (drop_plus_e3 → E3 only; theta_zero →
+E1/E2; three_x_minus_one → N21) — no hardcoded boolean anywhere. Stamps:
+all three records carry `123.2` line 1; CONVERGE model `claude-opus-5` and
+RESOLVE model `claude-fable-5` match the deployed step pins. No
+disagreement found with any recorded verdict; RESOLVE's three proof repairs
+(the `a >= 2` applicability, explicit `C = 3/(M ln r)`, automatic guard
+scope) checked and correct.
+
+Filing per `tmp/resolve/promote/FILING_MAP.md` follows this entry, plus the
+parent's mint grant (L606/L607) executed at this seat per its stated
+conditions.

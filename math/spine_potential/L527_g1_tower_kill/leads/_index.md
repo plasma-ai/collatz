@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-07-31T22:02:54Z
+updated: 2026-08-01T00:01:49Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -803,6 +803,21 @@ factor-forcing statement at any scale can kill L527. The
 realized-vs-rotation deviation is pinned to exactly one boundary
 source 2 n_{k-1} per length class plus a summable-on-convergence
 drift, posing the (G3) coherence demand on an explicit thin set.
+The thin-set demand is now structured: an exact conservation law couples
+offset-word discrepancy to accumulated +1 drift (bounded below iff drift
+bounded; D_N < 2 always); boundary hits force fully determined ladder
+excursions with a unique terminal exception, reducing the boundary-hit
+arm to returns of one explicit integer sequence to itself; unbounded
+drift forces non-summable class-occupancy fractions, i.e. critically
+slow divergence (liminf (log x_t)/t = 0); and the excursion exit pins
+the rotation intercept to an explicit point, so the deterministic half
+of the surviving obligation becomes a Diophantine question about
+||M alpha|| for the single explicit irrational alpha, with the return
+pass-gaps forced up alpha's continued-fraction denominator ladder.
+H1-TENDING is exactly divergence (deficit = height gain) and carries no
+rate. Neither arm is closed: the named remaining instruments are an
+upper bound on hit pass-gaps, or an exclusion of critically slow
+divergent orbits.
 
 [[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy
 (shell / strip / deep) crossed with increment periodicity and
