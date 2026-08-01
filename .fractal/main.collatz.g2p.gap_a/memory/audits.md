@@ -551,3 +551,75 @@ exit 0, plus the `spent_mod27_blind` tooth run explicitly red). The drain
 estate (repairs, handoff, estate map, consumption rulings) is COMMITTED
 this iteration; only the finish ceremony and DRAINED signal wait on the
 fresh fingerprinted review.
+
+## 161.2
+
+**RECORD FAILURE — no REVIEW verdict exists for this iteration** (this
+note written at the COMMIT seat, Claude Fable 5 `claude-fable-5`,
+Sat Aug 1 10:12:51 UTC 2026; it claims no audit and no verdict — it
+records why none landed and what the next iteration owes).
+
+**What happened:** the REVIEW session ended at its own turn boundary
+while its full test.sh battery ran in the background — the seat ended a
+message to idle-wait on a background-task notification, and in this
+harness a turn end IS the step end: the battery was killed at 1,535 of
+an expected ~4,637 log lines (`tmp/review/161_2/test_battery.log`,
+started 10:02:21Z, mid the L583 canonical-word leg, ZERO failures
+observed to that point), before the audits entry, post-mortem, restore,
+or fingerprint could land. The same mechanism killed the 161.1 battery;
+the root cause is now identified and named: **the REVIEW seat must never
+end its turn while its battery runs — background the run, then keep the
+turn alive with cheap poll calls (e.g. `wc -l` on the log every minute
+or two) until the exit file lands, then write everything in the same
+turn.** A foreground run cannot fit the tool's 10-minute per-call
+ceiling; polling is the pattern.
+
+**What the seat DID verify before dying (worked, but earns nothing
+without the landed entry — the next REVIEW re-verifies from the
+records rather than trusting this note):** all three records current and
+model-pinned (SUMMARY/preflight, CONVERGENCE `claude-opus-5` = pin,
+RESOLUTION `claude-fable-5` = pin); ATTACK's battery green to COMPLETION
+(84 legs, 1,918 s, `gate battery: all green` at log line 4,634, exit 0
+deduced from `set -euo pipefail` + terminal marker); ATTACK's NO-GO
+refuted by CONVERGE and RESOLVE on the standing rule at
+`.gitignore:250-258` (evidence-driver run outputs regenerate-on-demand
+fleet-wide; "battery runs must never sweep them into wiki link rows or
+commits") — rule re-read and `git check-ignore` re-run at the REVIEW
+seat's own hands, both L527 JSONs matching `.gitignore:257`; the dirty
+diffs read directly (only `elapsed_seconds` floats; the untracked L315
+report deterministic, seven records all `"exit": 1, "killed": true`);
+the five route greps reproduced; the corrected radio drafts verified
+truthful (originals defective — temporal falsity); the DRAINED addressee
+verified at relay `9D6091CF` clause (6) = the parent; the model-pin
+finish gate confirmed NOT EXECUTABLE at this seat's own activity sweep
+(16-column row schema, zero model mentions; pin `claude-fable-5` matches
+the session identity). Working drafts for the next seat:
+`tmp/review/161_2/audits_entry_draft.md` and `postmortem_draft.md`
+(consume only with fresh verification; their battery placeholders were
+never filled).
+
+**New casualty found and repaired at COMMIT:** the killed battery's own
+`wiki update` (10:02:21Z) swept the untracked `mutation_results.json`
+into the keyhole evidence `_index.md` link rows — the standing rule's
+named hazard, realized because the file predated the update phase (it
+did not in ATTACK's clean-start run, and will not in the next REVIEW's
+clean-start run). Restore executed at the COMMIT seat and recorded here
+per the rule: `git checkout HEAD --` on the two L527 output JSONs and
+the keyhole `evidence/_index.md`, `rm` of the untracked deterministic
+L315 report; post-restore `git status --porcelain` = the untracked plan
+file only, which this commit adds. The claim-bearing surface is
+byte-identical to the 161.1-audited committed text.
+
+**Finish: DEFERRED a second time** — a missing token blocks a finish,
+never a commit (the gate law; 103.1/161.1 precedent). The GO-only
+corrected drafts (`tmp/attack/161_2/RADIO_*.corrected.txt`) stay staged,
+unsent. **The next iteration owes exactly: (a) REVIEW runs the full
+battery to completion at its seat (background + poll, never a turn end),
+lands the `## 161.3` entry (the two-auditor GO-WITH-FINDINGS adjudication
+stands on the records; re-verify, do not re-litigate), executes the
+post-battery restore per the standing rule, fingerprints LAST — expected
+token: the empty blob `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`;
+(b) COMMIT re-runs the token, commits, posts the corrected outbox +
+DRAINED (`--parent`, subject exactly `DRAINED: main.collatz.g2p.gap_a`,
+p8), and fires `fractal node finish` under completion arm 3 (order
+2E4E09B6).**
