@@ -72,6 +72,16 @@ refutation docket at pinned commit `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc`.
   with recorded; pin resolves (exit 0); subs table EMPTY; inbox 0 total,
   no UUIDs. Seed grep `'{{' steps/` clean; `fractal node list` empty.
 
+- Iteration 3 / 142.3 (2026-08-01T00:01Z): all four checks green from
+  command output — status porcelain empty, no MERGE_HEAD, no merge
+  commits on `main.collatz.g2p..HEAD`; merge-base
+  `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` literal match with
+  recorded; pin resolves (exit 0); subs table EMPTY; inbox 0 total, no
+  UUIDs. Seed grep `'{{' steps/` clean; `fractal node list` empty.
+  PRE_MERGE HEAD `6228caa7d54f0618600bfa9ce48f3f21ad92f2c3`. Report:
+  lots 1–2 filed refuted-as-stated; lots 3–6 unfiled — this iteration
+  targets lot 3 (c) graved legs, pooling lot 4 (d) if budget allows.
+
 ## Docket (six lots, dependency-plus-priority order)
 
 (a) L583 post-repair whole-page fidelity cycle — full claim page at pin.

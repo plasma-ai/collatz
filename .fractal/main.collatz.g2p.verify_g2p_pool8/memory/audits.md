@@ -104,6 +104,89 @@ updated: 2026-07-31T23:30:56Z
   reading would call them a decorative leg. Nothing rides on them; the
   verdict stands.
 
+## 142.3 — lots 3 (c) + 4 (d) report sections + harnesses
+
+- Model stamp: Claude (Fable 5), attached AUDIT seat.
+- Timestamp: 2026-08-01T01:00:02Z
+- Label: 142.3
+- Central product: the lot-3 (c) and lot-4 (d) sections of the
+  verdict-bearing report `report.md` (graved-leg findings (A)–(D) +
+  census_horizon leg; extended-census package j=16..30) and the
+  harnesses under `harness/lot_c/` and `harness/lot_d/`.
+- Verdict: **SURVIVED** — not refuted by this pass.
+- Reason: contract-complete against `wiki/nodes/verify.md` for both
+  lots — all 38 mandated headings exactly once; exactly one verdict
+  word per filed lot (`refuted-as-stated` ×1 in lot 3 and ×1 in lot 4,
+  zero in lots 5–6, verified mechanically); header block extended with
+  the lot-3/4 pages and code trees; Independence carries the 142.3
+  boundary facts and the still-empty inbox UUID log; Harness index
+  names every lot-c/d command. Every verdict-bearing attack re-run
+  fresh in `tmp/audit/142_3/` and judged on printed output: lot 3 —
+  author rerun printed `CENSUS_HORIZON PASS checks=46 fails=0`;
+  `independent_horizon.py` reproduced all seven low/high/capacity
+  boundary rows (matching the pinned route table exactly), REFUTED all
+  seven `38.3 log2 j` cells, and refuted both exact equalities;
+  `sufficiency_exact.py` confirmed all four sufficiency levels and
+  exhibited explicit integer countermodels (closes sum, breaks DECAY at
+  c = 1, 1/2, 1/5, 1/10, 1/100, 1/1000); `saturation_check.py` proved
+  saturation j=2..100000 and refuted the filed j=100000 crossing cell
+  (63094→63093). Pivotal integers independently hand-verified in the
+  audit's own python: `3^100000 < 2^158497` True (so the pinned comment
+  `0.07839 = log2 3 − 1.50658` at `census_horizon/main.py:150` is
+  false); least g with `E0(g) >= 100000` is 63093 by fresh bisection;
+  all seven 38.3-column cells match `38.3·floor(log2 j)` and none match
+  `38.3·log2 j`; the four halving ratios are non-exact at every step
+  (831.97→543.24 vs predicted 415.98). Byte-level fidelity of every
+  quoted pinned claim confirmed at the frozen extraction: route lines
+  182/224 ("no upper bound on g" / "g-range is unbounded"), 237
+  ("equivalent in shape"), 257 (63094 cell), extended `_index.md:71`
+  ("halving every two levels"), `_index.md:62` ("Exact integers
+  throughout"), `_index.md:105` ("independent implementation"),
+  census_horizon `_index.md:63` ("at and above"), `main.py:129` float
+  verdict comparison. Lot 4 — `verbatim_rerun.sh` reproduced the exact
+  `FileNotFoundError: census/class_aggregates.json` with return code 1
+  after printing the filed rows (reproducibility falsification is
+  real); `independence_attack.py` printed shared_forward_core=5/5 and
+  the three exact non-halving rationals; the structurally disjoint
+  `independent_reverse_sample.py` reproduced windows 4478/17718/70710
+  and minima 703/1819/4255, matching frozen `rs_16.json` field-by-field
+  (checked directly). Negative controls all discriminating and printed
+  fresh (edge mutation, spike+1, exact-halving assertion, +1 window).
+  Dependency findings verified against the live parent ledger
+  read-only: L341 tier 0 and L535 tier 0 (both load-bearing on the
+  pinned graved-leg text), so both (e) failures are real; L683's
+  in-window move to tier 2 recorded and correctly classified irrelevant
+  to these lots. The (C)-countermodel mathematics hand-checked sound
+  (spike profile closes `sum g N <= 2^j/j^3` yet defeats every fixed
+  exponential DECAY bound). Fences held: scoped
+  `git diff HEAD -- math wiki helm` empty; status shows only node-seed
+  paths; subscriptions empty; inbox 0 total; RECORD.md stamped 142.3.
+- Minor notes (not verdict-changing, for the next PLAN's awareness):
+  (1) `independent_horizon.py` prints threshold_ratio ≈ 4.292454 at
+  j=5000 where the route's (B) line files "4.293" — a third-decimal
+  rounding discrepancy the report neither relies on nor flags; if lot-3
+  material is ever revisited, note it. (2) The 35-minute
+  `rerun_both.py` full author rerun was not repeated at AUDIT (bounded
+  re-runs); the lot-4 refutation does not ride on it — it supports only
+  the survival note, and EXECUTE's preserved stdout
+  (`tmp/execute/results/lot_d_author_rerun.txt`) carries it.
+
+### Fingerprint (142.3, recorded last)
+
+Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash —
+the claim-bearing corpus surface is untouched; the report, harnesses,
+plan, and audit scratch live under the excluded node tree, whose
+post-audit integrity is the commissioner's to grade). Exact command
+run, from the worktree root, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool8/.fractal/main.collatz.g2p.verify_g2p_pool8`:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool8/.fractal/main.collatz.g2p.verify_g2p_pool8/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool8/.fractal/main.collatz.g2p.verify_g2p_pool8/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
 ### Fingerprint (142.2, recorded last)
 
 Token: `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input hash —

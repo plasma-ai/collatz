@@ -21,6 +21,17 @@
   (for this lot, `main.py`, `probe.py`, `replay_witness.py`,
   `FORMULATION.md`, `verdict.json`, `table.txt`, and
   `first_failure_replay.txt`).
+- **Lot 3 page read:**
+  `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/_index.md`
+  (the graved-leg record, findings (A)--(D), only).
+- **Lot 3 code tree read:**
+  `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/census_horizon/`
+  (`_index.md`, `main.py`, and `exit_side_survival.py`).
+- **Lot 4 code/data tree read:**
+  `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/extended_levels/`
+  (the evidence index, `rs_census.py`, `rs_class_aggregates.py`, all filed
+  `rs_*.json`, `class_aggregates_*.json`, `verdict_*.json`, and
+  `PROBE_DIGESTS.txt`).
 - **Later frozen docket root not yet read or adjudicated:**
   `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/`.
 
@@ -54,6 +65,11 @@ ledger or tier change.
   the inbox contained no UUID. Lot 2 was read from the same archived pin; its
   author evidence was independently re-extracted with a path-limited
   `git archive` before rerun.
+- At the lot-3 PREPARE boundary, `git status --porcelain` printed nothing,
+  `MERGE_HEAD` was absent, and `git log --merges main.collatz.g2p..HEAD`
+  printed nothing. The merge-base again printed the literal pin and the pin
+  resolved. The frozen extraction remained the sole lot source. Subscriptions
+  printed `[]`; inbox metadata printed 0 total, so the UUID log remains empty.
 
 ## Lot 1 (a) — restatement
 
@@ -524,51 +540,293 @@ of the source-composition assertions additionally waits on their dependencies.
 
 ## Lot 3 (c) — restatement
 
-PENDING — not yet adjudicated.
+This lot asserts four results, at different stated rungs, about the
+non-dipping cheap windows with gap (g>\Theta_\epsilon(j)).
+
+1. The **computational-evidence census leg** defines
+   \(B(g,j)=\sum_{E=E_0}^{E_0+2}\binom{E-1}{g-1}
+   (2^{\max(j-E,0)}+1)\), with
+   \(E_0=\lfloor g\log_2 3\rfloor\). It asserts the seven filed financing
+   intervals and capacities, both self-validations, the four exact DECAY-tail
+   checks, saturation rows, 46 exact checks, three rejected controls, and a
+   separately fenced deterministic survival-rate measurement.
+2. Finding **(B), labeled elementary-proved**, says that no nondecreasing
+   per-gap majorant (f\ge1) can close the class at any constants: the gap
+   range is said to be unbounded, so summing (g f(g,j)) diverges and every
+   successful closure must decay in (g).
+3. Finding **(C), labeled candidate**, says the exponential estimate
+   (N_j(g)\le2^{j-cg}), at (c=0.07839), is sufficient with exponential
+   margin at four levels and, using (B), is equivalent in shape to the needed
+   residue estimate and to continuation of L341(v)'s decaying branch.
+4. Finding **(D), labeled candidate**, says the per-word exit cap is already
+   exactly 2 throughout the class and concludes that no census of the form
+   “admissible words times exits per word,” including a strip refinement, can
+   yield DECAY. It carries three saturation rows, a fixed 5.2% margin, and the
+   assertion that this holds at every level.
 
 ## Lot 3 (c) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical modes
+
+1. **“Almost all” upgraded to “all”: failure in the instrument conclusion.**
+   The cap-saturation statement itself can be proved for every (j\ge2), but
+   saturation of one factor is upgraded to a universal claim about *any* word
+   census without controlling the admissible-word factor.
+2. **Induction presupposing termination: not applicable.** No induction over
+   Collatz return is used.
+3. **Probabilistic/averaging heuristic as proof: locally fenced, but an
+   unsupported analytic sentence remains.** The sampled exit-survival fit is
+   candidly called a measurement. The separate assertion that the
+   strip-refined word rate “is still (>1)” is supplied with neither proof nor
+   a test and is used in (D)'s universal conclusion.
+4. **Circular Collatz-equivalent premise: no instance found.** The lot attacks
+   an instrument and does not assume global termination.
+5. **Exceptional sets dropped from density arguments: not applicable.** No
+   density-to-universal orbit inference carries the result.
+6. **2-adic conjugacy misuse: not applicable.** No 2-adic shift transport is
+   used in findings (A)--(D).
+7. **Finite verification overreach: failure.** `main.py` checks monotonicity at
+   the first two threshold steps and compares one distant endpoint, but the
+   evidence page says it certifies strict increase “at and above” the threshold
+   through (2\Theta). Three saturation rows likewise do not certify the
+   universal any-word-census conclusion.
+8. **Relaxed/averaged convergence substituted for an orbit: no instance in the
+   fenced measurement.** The survival script explicitly denies asymptotic or
+   proof status.
+
+### Named patterns
+
+1. **Model-class transport instead of entailment: not applicable.**
+2. **Infinite-family uniformity from finite instances: failure.** The evidence
+   gates and (D) overstate what their finite rows check; the independent
+   all-(j) saturation proof repairs only the factor-2 fact, not the universal
+   census conclusion.
+3. **Consequence sentences are claim surfaces: failure.** “Any closure needs a
+   bound that decays,” “equivalent in shape,” and “no census of that shape” are
+   separately false or unsupported consequences, even though several preceding
+   numerical displays are correct.
+4. **Sequence quantifiers carry inventory bounds: failure.** For fixed (j),
+   exits lie in the finite block (B_j), so returned windows have finite
+   support in (g). “No filed/usable support bound is known” is not the stated
+   “the (g)-range is unbounded,” and the elementary argument never supplies
+   the inventory hypothesis needed for its infinite sum.
+5. **Reproducibility notes are claims: failure.** The advertised “exact
+   integers and Fraction only” gate makes verdict decisions using floats at
+   `main.py:129,132`; its `38.3 log2 j` column actually uses
+   (38.3\lfloor\log_2 j\rfloor). The author rerun does print 46/46 and the
+   deterministic rates, but those checks do not have the advertised semantic
+   coverage.
+6. **Verdict spelling: satisfied in the verdict section below.**
+7. **Certified-bracket functions fail loudly: failure of justification.**
+   `T_upper` calls a 4000-term floor-exponent sum plus an unexplained four-term
+   pad an “exact upper bound.” The finite conclusions are true, but the filed
+   code gives no valid remainder derivation. The independent harness replaces
+   it with a closed geometric series and an exact rational root bracket.
+8. **A leg with no failing input is decoration: mixed.** The three author red
+   controls do reject their named negations, but they do not challenge the
+   mislabeled logarithm column, the claimed necessity, or the any-census
+   inference. The verifier legs reject explicit one-cell, one-count, and
+   decreasing-word-profile mutations.
+
+The neighbouring dedupe-before-testing discipline is not implicated. The
+evidence-tests-its-own-clauses discipline fails at the monotonicity, exact-log,
+necessity, and universal-census clauses just identified.
 
 ## Lot 3 (c) — weakest steps
 
-PENDING — not yet adjudicated.
+1. **Finding (B)'s infinity step.** At a fixed level there are only finitely
+   many odd exits in (B_j), hence only finitely many returned-window gaps.
+   Summing a positive formal majorant over all (g\in\mathbb N) diverges, but
+   that does not prove that the actual supported sum diverges or that a
+   nondecreasing bound combined with a support estimate cannot close it.
+2. **Finding (C)'s necessity step.** Exponential decay is sufficient, not
+   necessary. Set (g_j=j^2),
+   (N_j(g_j)=\lfloor2^j/j^5\rfloor), and (N_j(g)=0) otherwise. Then
+   \(\sum_g gN_j(g)\le2^j/j^3\), but for every fixed (c>0), eventually
+   (j-cj^2<0) while (N_j(j^2)\ge1), so
+   (N_j(j^2)>2^{j-cj^2}). Thus (B) cannot yield the stated equivalence.
+3. **Finding (D)'s product inference.** Making the exits-per-word factor
+   constant 2 does not make the admissible-word count nondecreasing. A
+   restricted word language can shrink with (g); the text's strip-rate
+   assertion is precisely the missing theorem, not a consequence of
+   saturation.
 
 ## Lot 3 (c) — strongest attack
 
-PENDING — not yet adjudicated.
+Four fresh runs were judged from their printed artifacts.
+
+- The frozen author scripts reran and printed `CENSUS_HORIZON PASS checks=46
+  fails=0` plus the three deterministic survival tables. This confirms the
+  output claim, not the claimed coverage.
+- `independent_horizon.py`, using integer power comparison rather than
+  `bit_length` and adjacent edge certificates rather than author bisection,
+  reproduced every low/high/capacity boundary. It then rejected every filed
+  `38.3 log2 j` cell: the cells are rounded
+  (38.3\lfloor\log_2j\rfloor), not the quantity in their heading. It also
+  proves exactly (3^{100000}<2^{158497}), so the evidence comments'
+  (0.07839=\log_2 3-1.50658) is false, and proves that the displayed rational
+  ratio uses 1.58496 rather than \(\log_2 3\).
+- `sufficiency_exact.py` independently confirms all four sufficiency checks
+  from (2^{-0.07839}<19/20) and the closed first-moment formula. Its spike
+  family above is a counterexample to the claimed necessity/equivalence, not a
+  numerical plausibility argument.
+- `saturation_check.py` proves the saturation inequality for every
+  (2\le j\le100000) by an integer recurrence. It also finds a direct false
+  table cell: at (j=100000), the least (g) with (E_0(g)\ge j) is 63093,
+  not the filed 63094. A decreasing admissible-word profile demonstrates the
+  logical gap in the universal product conclusion.
+
+The runnable sources are under `harness/lot_c/`; exact stdout is preserved in
+`tmp/execute/results/`. The author route and verifier route share the formula
+being adjudicated, but not the (E_0) primitive, edge-search primitive, tail
+summation primitive, or all-level saturation primitive.
 
 ## Lot 3 (c) — dependency check
 
-PENDING — not yet adjudicated.
+At filing time, the sanctioned read
+`git show main.collatz.g2p:math/lemmas.md` gives **L341 tier 0** and **L535 tier
+0**, with no stale mark. Both are load-bearing: L341(i)--(vi) supply the pin,
+word rigidity, census, confinement, Chernoff bound, and threshold; L535's D3
+weld licenses restricting (B) to three (E)-values. Contract part (e)
+therefore fails independently of the direct errors above. L565 is the target
+container, not a premise. There is no batch-internal citation and no cycle.
+
+L683 moved from tier 1 at the freeze to tier 2 in the live ledger, as the seed
+anticipated. It is not consumed anywhere in findings (A)--(D); under both
+readings it is irrelevant. The contextual L343/L329/L330 vocabulary is not
+used to prove these four findings.
 
 ## Lot 3 (c) — verdict
 
-PENDING — not yet adjudicated.
+**Lot verdict: refuted-as-stated.** The core horizon edges, four exponential
+sufficiency instances, and factor-2 saturation survive independent exact
+attacks. The census leg nevertheless carries false labels/equalities and a
+false (j=100000) crossing cell; finding (B)'s elementary proof conflates an
+unknown usable support bound with infinite support; finding (C)'s asserted
+necessity/equivalence has an explicit countermodel; finding (D)'s universal
+word-census conclusion lacks its admissible-word theorem; and the package
+consumes two tier-0 rows. Per asserted result: the census leg falls as a whole,
+(B) falls at its labeled rung, (C)'s sufficiency survives but its package
+falls, and (D)'s saturation fact survives but its package falls.
 
 ## Lot 4 (d) — restatement
 
-PENDING — not yet adjudicated.
+At the eight even levels (j=16,18,\ldots,30), the package claims an
+exhaustive exact census by two agreeing instruments. It asserts: (i) the
+registered non-dipping filter excludes no window, with the eight filed global
+interior minima above the eight dip floors; (ii) the (0.66j+1) chained-run
+display fails at every enumerated level, with both threshold proxies agreeing
+on each violation count; (iii) the normalized LOW count rises from the earlier
+baseline through (j=30), while the normalized HIGH weight rises from (j=20)
+through (j=30), without claiming an asymptotic contradiction; and (iv) the
+listed commands reproduce the instruments and outputs. The crossover near
+(j=44\)–46 is expressly only a display.
 
 ## Lot 4 (d) — checklist
 
-PENDING — not yet adjudicated.
+### Canonical modes
+
+1. **“Almost all” to “all”: failure in consequence prose.** Eight even levels
+   support “every enumerated level,” not the broader “every feasible level” or
+   “untestable by any feasible census” language.
+2. **Termination-presupposing induction: not applicable.** Each enumeration is
+   finite and the returned-window loop has a stated step cap in `rs_census.py`.
+3. **Probabilistic/averaging heuristic as proof: no load-bearing instance.**
+   The crossover and peak-floor trend are labeled measured/display.
+4. **Circular Collatz-equivalent premise: no instance found.**
+5. **Exceptional sets dropped from density: not applicable.** The claims are
+   exhaustive finite counts, not sampled densities.
+6. **2-adic conjugacy misuse: not applicable.**
+7. **Finite verification overreach: failure only in the feasibility
+   consequences.** The core numerical statements stay fenced to the eight
+   levels; impossibility of a future feasible census does not follow.
+8. **Relaxed/averaged convergence substituted for an orbit: not applicable.**
+
+### Named patterns
+
+1. **Model-class transport: not applicable.**
+2. **Infinite-family uniformity from finite cases: failure** in the
+   “any feasible census” consequence, not in the explicitly enumerated rows.
+3. **Consequence sentences are surfaces: failure.** Exact “halving every two
+   levels” is false, and feasibility impossibility is not established.
+4. **Sequence inventory bounds: satisfied for the eight named levels.** Each
+   program explicitly enumerates the finite odd exits in (B_j).
+5. **Reproducibility notes: failure.** From a clean copy, the index's verbatim
+   `rs_class_aggregates.py` command computes all rows and then exits 1 because
+   the program writes `census/class_aggregates.json` without creating the
+   absent `census/` directory.
+   The blanket “exact integers throughout” description is also too strong:
+   `rs_class_aggregates.py:46-48` converts exact Fractions to three-decimal
+   floats and stores those strings as the reported normalized shapes.
+6. **Verdict spelling: satisfied below.**
+7. **Certified brackets fail loudly: applicable control survives.**
+   `rs_census.py` turns timeout or step-cap exhaustion into status
+   `incomplete` and exit 2.
+8. **Decoration: the numerical legs have failing inputs, but claimed
+   independence fails.** Both author programs can agree under the same forward
+   enumeration bug. The reverse verifier leg rejects a one-window mutation.
+
+Dedupe-before-testing is not implicated. Evidence-tests-its-own-clauses fails
+for the promised clean rerun and instrument-independence clauses.
 
 ## Lot 4 (d) — weakest steps
 
-PENDING — not yet adjudicated.
+1. The two purportedly independent instruments both iterate odd exits forward,
+   apply the identical Syracuse step/valuation primitive, and use the identical
+   gap and chain predicates. They are presentations of one algorithmic core,
+   not protection against its bug class.
+2. The rerun recipe assumes an output directory which neither committed bytes
+   nor the script creates. Thus the recipe's success claim is false even when
+   every computed row agrees.
+3. The exact ratios
+   \(26623/32,69535/128,77671/256,159487/1024\) do not halve successively.
+   The trend narrows, but the unqualified “halving every two levels” sentence
+   overstates it.
 
 ## Lot 4 (d) — strongest attack
 
-PENDING — not yet adjudicated.
+`verbatim_rerun.sh` ran the evidence page's exact eight-level
+`rs_class_aggregates.py` command from a clean committed-byte copy. It printed
+the filed rows through (j=24), then raised `FileNotFoundError` for
+`census/class_aggregates.json` and returned 1. This is a direct falsification
+of a reproducibility statement.
+
+With that missing directory deliberately supplied, the bounded concurrent
+rerun of both pinned programs completed all eight levels and matched every
+frozen JSON field other than runtime seconds. Thus the stored numeric agreement
+is reproducible even though the published clean-run recipe is not.
+
+`independence_attack.py` parsed both instruments and found the same five
+load-bearing forward-core primitives in each; it also checked every frozen
+filter and proxy-violation datum exactly and rejected exact halving at each of
+(24\to26\), (26\to28\), and (28\to30).
+
+The structurally disjoint `independent_reverse_sample.py` built reverse
+adjacency graphs and traversed returns back to exits. At (j=16,18,20) it
+reproduced respectively 4,478/17,718/70,710 windows, minima
+703/1,819/4,255, and every filed slope-A/ceiling-B aggregate. Its enumeration
+direction and primitive cannot share the two author programs' forward-walk bug;
+a one-window mutation was rejected.
 
 ## Lot 4 (d) — dependency check
 
-PENDING — not yet adjudicated.
+The live parent ledger still places **L341 at tier 0**, without a stale mark.
+The package consumes its threshold/corridor convention when identifying the
+enumerated class and interpreting the two proxies, so contract part (e) fails.
+L565 is the target page rather than a premise. No batch-internal result is
+consumed and there is no citation cycle. L683's move from tier 1 to tier 2 is
+irrelevant under both readings.
 
 ## Lot 4 (d) — verdict
 
-PENDING — not yet adjudicated.
+**Lot verdict: refuted-as-stated.** The frozen numerical core survives the
+disjoint sampled recount: the filters are vacuous at the checked levels and the
+display violations are real. The lot nevertheless contains a clean-rerun
+command that necessarily fails, falsely characterizes two shared-core programs
+as independent, states a non-exact halving trend without qualification, extends
+finite data to feasibility consequences, and consumes tier-0 L341. Per asserted
+result: the eight-level finite count/filter/display data survive, while the
+agreement/reproducibility and generalized-consequence package falls.
 
 ## Lot 5 (e) — restatement
 
@@ -654,3 +912,38 @@ recorded in `harness/lot_a/README.md`.
 Both lot-(b) legs use Python integers/Fractions only. Their disjointness,
 negative controls, expected outputs, and commands are recorded in
 `harness/lot_b/README.md`.
+
+- Lot (c) frozen author rerun:
+  `.fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_c/rerun_census_horizon.sh`
+
+  ```sh
+  bash .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_c/rerun_census_horizon.sh
+  ```
+
+- Lot (c) independent exact legs:
+  `.fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_c/independent_horizon.py`,
+  `sufficiency_exact.py`, and `saturation_check.py`
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_c/independent_horizon.py
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_c/sufficiency_exact.py
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_c/saturation_check.py
+  ```
+
+The exact-arithmetic discipline, structural disjointness, concrete failing
+inputs, and expected outputs are recorded in `harness/lot_c/README.md`.
+
+- Lot (d) bounded two-instrument rerun and attacks:
+  `.fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_d/`
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_d/rerun_both.py --timeout 2100
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_d/independence_attack.py
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_d/independent_reverse_sample.py
+  bash .fractal/main.collatz.g2p.verify_g2p_pool8/harness/lot_d/verbatim_rerun.sh
+  ```
+
+The full rerun deletes only nondeterministic runtime seconds before comparing
+JSON. The reverse leg uses exact integers and a disjoint enumeration direction;
+the static/data leg uses exact integers/Fractions. Disjointness and failing
+inputs are detailed in `harness/lot_d/README.md`.
