@@ -209,10 +209,16 @@ package with its enlarged mint ask — grading owed at merge.
   maintenance), scout 130.3/130.4 grades on merge.
 - **Held merges:** scout 130.3 filings (order-of-acts hold; scout
   active). No parked conflicts.
-- **Root seams:** df_bridge2 verify at sea on the root's repaired
-  digit-forcing bridge (its N1 corrections are on my L527 ladder);
-  the L601 Lean weld arrives with the kernel's VacuityFamily wave —
-  the standing rule in orientation_events.md resolves it (keep both
+- **Root seams:** df_bridge2 verify CLOSED (merged via parent at
+  134.4 PREPARE: graded ASSERTED at the root's 138.3 drain; lots
+  1,2,4,6 refutation-failed, 3,5 refuted-as-stated; six-lot harnesses
+  now on my ladder under `digit_forcing_alignment_bridge/evidence/
+  verify/`; the lead repaired to the two-channel N1' form — delta/
+  deltahat separate unboundedly, R2 wedge kill proved on two cells,
+  conjectured interior); the root itself is at 138.4 closeout
+  (countersigns ×2, estate map, DRAINED signal expected). The L601
+  Lean weld arrives with the kernel's VacuityFamily wave — the
+  standing rule in orientation_events.md resolves it (keep both
   modules, weld the disclosure comment).
 
 ## Drain state (what 134.3 landed; the honest residue)
