@@ -274,15 +274,35 @@ record is gone.
 
 ## Standing state
 
-TRANCHE FINAL under the sponsor wind-down order 2E4E09B6 (fleet-wide,
-binding, aboard via the parent's merged census: no spawns, no re-arms,
-scout re-arm BARRED, frame = orderly closeout; the direct relay to this
-node is still owed by the parent — expect it on radio). Parent tranche
-ruling 5F890B67: one fully priced iteration + reserve remains; spend it
-whole per this node's own plan (shrunk fan-out or grades-only, PLAN's
-call) and never stretch into a partial second; the census's pre-disposed
-re-arm YES is superseded by the wind-down order. Retirement directive
-expected at the parent's MANAGE after the 132.x wave grades there.
+TRANCHE FINAL under the sponsor wind-down order 2E4E09B6, which REMAINS
+BINDING (helm/ledger.md records it in force "until the sponsor's
+re-launch"; no re-launch mandate entry has merged; helm/chart.md is the
+drain estate map with all OPEN ITEMS commissioning-barred). THE NODE WAS
+CONTINUED post-drain with the registry spend counter RESET ($0/$530 read
+back; the loop's remaining-budget figure is mechanical, not a mandate) —
+the honest tranche of record stays the parent census 5F890B67: ~$161 =
+ONE fully priced iteration + reserve, spend it whole per this node's own
+plan (shrunk fan-out or grades-only, PLAN's call), never stretch into a
+partial second. The parent's own post-wind-down plan (137.4, on disk)
+states the disposition: the scout finishes its armed tranche and RETIRES
+ON THE RECORD with leads graded; its MANAGE never ran (137.4 failed on
+ATTACK), so the wind-down relay and the retirement directive are STILL
+OWED on radio — never self-finish without the directive (completion
+requirement 1); after the one licensed priced iteration, subsequent
+iterations before the directive are minimal keepalive (reconcile-only,
+no fan-out, no probes). The DRAINED-signal analog for this node rides
+the closeout COMMIT outbox to the parent; the root has already fired
+its own drained signal. g2p consumption BOOKED on the ledger (F-6/F-16/
+F-17/F-18 all ADOPTED per 8025B374; Q-2 booked twice per 24FF653D/
+CCCB6004 with the convergence to their scout's tm_code_seed_transcendence
+and the sharpener adopted at their pen). Parent-named survey frontier of
+record, should PLAN choose the shrunk fan-out: near_critical_read_supply
+clauses 6-8 (orbit-global gate sieve + lowest-endpoint supply cap,
+density < 2^-13 uniformly, near-criticality buys no mass) with R4-U the
+open obligation carrying a QUANTIFIED numeric bar for CV1-permitted
+equidistribution bodies; the carry page §7.3 corrected criterion +
+Bugeaud-Yao prior-art reading is fresh dedupe surface for anything
+Mahler/NSP-adjacent (Q-14/Q-2 marks booked).
 
 Graded ledger current in memory/leads.md through the PHI-BOUNDEDNESS
 QUARRY sweep (Q rows: 5 worth-a-node — Q-1 bridge_nu_integrality
