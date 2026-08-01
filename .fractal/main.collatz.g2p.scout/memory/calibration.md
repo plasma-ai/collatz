@@ -700,3 +700,36 @@ updated: 2026-07-29T15:16:23Z
   usable before the last-iteration reserve — ≈ 3 width-3 iterations or
   ≈ 2 width-4/5 iterations at the new cap. Surface this arithmetic in
   every COMMIT outbox line.
+
+## Fan-out burn — width-4 rate-seam recording (NEWEST width-4 row;
+## SUPERSEDES the order-import row for pricing dense theory briefs)
+
+- Width 4, opus-pinned/fable-served (pin defect FIFTEENTH
+  reproduction: meta 'opus' x4, recorded rows claude-fable-5 uniform
+  38/77/36/129), TWO dense multi-instrument theory briefs (rate-seam
+  YES/NO arms) + two literature/source briefs: literature agents
+  delivered at 33 and 41 min (44/53KB, both on-angle, full battery
+  discipline); the two THEORY agents were still mid-run at 66+ min
+  when the salvage ladder fired — TaskStop at $98.7 session spend
+  (past the plan's $92 hard line), ZERO reports from them,
+  transcripts ~950/900KB mineable. SURVEY step ≈ $103 session.
+- PRICING LESSON (binds the next width-4 plan): dense
+  multi-instrument composition briefs price at ~$20-25/agent
+  fable-served, NOT the $13-15 literature band, and run past the
+  51.6-min width-4 wall precedent. Either (a) pair at most ONE such
+  brief per width-4 fan-out, (b) split the theory pair across two
+  width-3 iterations, or (c) budget SURVEY at $110+ and drop the
+  probe line from the iteration.
+- SALVAGE LESSON (honest): the hold past $84 was justified by the
+  recorded criteria (healthy profile, transcripts fresh 5-8 min) but
+  bought nothing — both stragglers were >20 min from writing, not
+  mid-final-compose. Transcript mtime freshness does NOT
+  discriminate "final compose" from "mid-run"; with TWO stragglers
+  out and both under ~70% of a recorded wall precedent, stop AT the
+  attention line, not past it. The delivered pair had already landed
+  by $73.
+- The killed angles were the plan's CORE question (rate seam) — the
+  survey answered its lane-B aims and left lane A unsurveyed: width
+  ordering lesson — put the iteration's core question on the
+  LITERATURE-shaped briefs' budget profile or run it first at
+  width 2-3, never as the long pole of a width-4.

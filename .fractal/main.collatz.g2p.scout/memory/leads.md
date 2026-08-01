@@ -5559,3 +5559,311 @@ the note rows whose lens is implicit above):**
 - gw1_dodge_bridge_pricing: pricing datum — no pinch of its own; both
   directions' sign-sites are the endpoints' (G-W1's R side; the psi2
   display's t_j site).
+
+## PREPARE reconciliation — parent 135.1 + root 138.1 wave merged
+## (additive marks beside the grades above; no re-grades)
+
+Merged state: parent 135.1 (strip-kill graded+adopted, ledger_census
+lead, yah stage-b adjudication, gap_a door edits executed, scout
+ratified) + root 138.1 (band_deficit_partition lead, L683 tier 2,
+fence below-clause repair). Marks:
+
+- **[mark] L683 → TIER 2** (root booking; kernel `Collatz.L683.claim` +
+  non-author fidelity report filed). Every row above that rides FLOOR
+  cited tier 1 (corner_complexity_slope_kill link 3; the DG/psi2
+  financing rows; the census consumers) now stands on tier-2 ground —
+  strengthening, additive.
+- **[mark] window_floor_strip_kill GRADED+ADOPTED by the parent as a
+  census instrument** (not a kill): sharp exponent repaired 199/200 →
+  δ2 = 138/139; the parent's ledger_census_power_saving lead (its pen,
+  tier 0) discharges L565's conclusion Σ_j j·R_j·2^{-j} ≤ 3.43e8
+  unconditionally — the five-clause KS financing schema is RETIRED as
+  a route to its own target. Bears on my scope-audit grades (L565
+  block): their consumption context narrows to the seam's surviving
+  open content — the weighted HIGH/DECAY interface, the CARRY face,
+  and the H2 channel. The census's ESCAPE-CLOCK form (orbit-uniform:
+  ≤ C(1+log₂X)X^{δ2} steps below X; M_n ≥ c(n/log n)^{1/δ2}) is a NEW
+  orbit-level rate law — exactly the "missing orbit-level rate" named
+  on **bill_frequency_floor (03-C7)** and **gw1_h2_depth_equality_
+  refinement (01-C5)**: both rows flagged; prime survey target.
+- **[mark] band_deficit_partition (root's lead, tier 0)**: pd-shadow
+  dichotomy — THEOREMs A–D (bounded runs or bounded depth-≤V pd gaps
+  ⇒ archimedean immunity; the channel fires only across Ω(ρ)-sparse
+  pd gaps), THEOREM S (the sparse stratum also holds immune words),
+  RULING: on corner words the archimedean channel's kill set is
+  exactly the super-critical ones — every partition route carries a
+  non-archimedean obligation **Φ_j → ∞ on a non-empty word class**.
+  Bears on **bill_frequency_floor (03-C7)**: THEOREM D's (3/2)-slope
+  gap thresholds are the same pd-gap-sparsity object as 03-C7's
+  window-recurrence question, and THEOREM S bounds what a YES arm can
+  buy (sparse stratum holds immune words — the archimedean channel
+  alone cannot finish it). Flagged. Also new ground for the standing
+  Ψ hunt: Φ_j (L647 anchor coordinate) is now the NAMED non-archimedean
+  obligation coordinate; the Ψ dead-slate rows stay cut (no opt-in
+  fired — this is new ground for the standing hunt, not a resurrect).
+- **[mark] gap_a door edits EXECUTED** (adjudicated ACCEPT at the
+  parent's pen): corner valuation laws (confinement ⇒ v₂(xₙ−1) odd at
+  every n), depth-2 return system (reset mean ≤ 0.4975, mod-8 face),
+  exact-subclass periodic kill at ALL periods (eventually-exact class
+  only), DICT welds the corner GAP-A obligation to Φ_j → ∞ on every
+  corner NT word. Bears on **corner_complexity_slope_kill (02-C1)**:
+  its link 1 (the firing-condition card, the shared-risk link) now
+  reads against an updated door page — the posed adversarial audit of
+  link 1 must consume the door's executed form, not the staged one.
+- **[mark] windowed-coset-minima re-aim — RE-POSE CONDITION FIRED.**
+  The manifest row above deferred it "after parent consumption"; the
+  port's co-tending wave is now ADOPTED at L568 (135.1):
+  import_triviality_frontier ranked FIRST (Burgess import bar
+  strengthened — deepest published selection-shaped control dies
+  before the deep regime), r_shadow_law adopted with grade,
+  selection_independent_floors adopted (surviving enemy = full-density
+  described selection, same enemy-space frame as the census
+  instrument's c = 2 flagship), nonlift_congruence_cover ranked behind
+  the SVP refine. Licensed re-entry as its own narrowed survey (the
+  coset_minima_literature_angle marks bind: named source checks +
+  descend-to-base reshaping only; never re-walk the baseline).
+  Consumption fence note: anchor_transport_inventory's lot rides
+  pool9 — port filings stay adoption-recorded, consumption-fenced.
+- **[mark] yah stage-b adjudicated** (L568): quota-gap + door-bridge
+  lots refutation-failed (bridge one-way, conditional); encoding-lemma
+  lot refuted-as-stated on ARTIFACT FIDELITY only (math core survived,
+  three defects repaired in place); stage-(c) SAT gate pending the
+  quantified macro-step encoding lemma at candidate-proof rung.
+- **[mark] scout ratification CONFIRMED at the parent's pen** (frontier
+  read post-merge): ADA05999 own-ledger +$400 (envelope ≈ $2,140
+  recorded), iter cap 130 read back, retire-at-frontier unchanged.
+  AB54910A (carry-flatness falsification) consumed by RESOLVE Ruling 2;
+  decay leaf re-scoped NO-SPAWN with two named surviving gaps — the
+  CARRY-face interface via my weight-tilted completion bridge fork,
+  and the H2-to-all-indices channel priced by NW-5 — payoff ≠ KS
+  ledger; $800 banked, L648–L650 earmarked-unspent. psi2 display check
+  stays TOP of the preserved probe queue by directive. The 131.2
+  six worth-a-node rows: consumption still PENDING (parent steered
+  mid-131.2; its next REVIEW reads the 131.2 digest).
+- **[mark] event_stream_reload_floor ranked by the parent** on L528's
+  routes shelf: open, UNADOPTED, below the census instrument "until an
+  inter-event cluster charge law is posed theoremically; above D2" —
+  a named pose target on the shelf (not mine to adopt; survey-eligible).
+
+### Rate-seam fan-out grades (width 4, run wf_7312f5a4-87b: 2/4
+### delivered 44/53KB, angles 01/02 KILLED at the salvage ladder
+### ($98.7 session > the $92 hard line, TaskStop pre-report) — the
+### RATE-SEAM CORE QUESTION IS UNSURVEYED, booked as debt below;
+### EXPERIMENT ZERO-DISPATCH by the plan's conjunctive gate (SURVEY
+### $103.64 > $95 AND 2/4 reports; reproducible artifact
+### tmp/experiment/gate/, verdict matches_expected true) so ALL rows
+### not-probed; pin defect FIFTEENTH reproduction ('opus' x4
+### requested, claude-fable-5 served uniform), graded on merits per
+### 782EB5AF; reports under tmp/survey/rate_seam/ while scratch
+### survives)
+
+Grading lens = the 131.3 plan's lens statement (pairs: divergent germ
+vs convergent realizer / R-envelope vs 2-adic valuation stream /
+R-ledger vs Z_3 cylinder minima; carriers: census escape-clock (tier
+0), band_deficit THEOREMs A-D/S (tier 0), L304(ii) (tier 0), L548 F1 +
+L557(a) + L647 (tier 1), L683 + L260/L261 (tier 2); sign-sites:
+pd/v2(x+1), t_j through x_j^min+1, the Phi_j anchor congruence, +1
+carry residue system).
+
+**Angle 03 — Phi_j kill-shapes (report 03_phi_j_growth_shapes.md):**
+
+- **tm_code_seed_transcendence** (03-L1) — grade: WORTH A NODE
+  (not-probed). Idea: the Thue-Morse member of band_deficit's immune
+  family is one citation from dead — machine-verified exact identity
+  (2-adic precision 2^700 vs the true 220-block cylinder;
+  scratch_03.../seed_series.py, 16 exact checks incl. three mutation
+  teeth) n*(W_TM) = -287/115 + (4/27)F(128/243); kill chain: 2-adic
+  irrationality of Mahler's product G(128/243) => n* not in Q => no
+  realizer (LEMMA N*, riding L647 mechanism (a), the report
+  re-verifying its cylinder mechanics) => Phi_j -> inf on W_TM. Posed
+  sub-problem: verify ONE p-adic Mahler value theorem's hypotheses at
+  (F, lambda=128/243) — candidates Wang Acta Math. Sinica 22(1) 2006 /
+  Nishioka LNM 1631 / Adamczewski-Faverjon line — else prove the
+  self-contained lemma "G(128/243) not in Q in Z_2" (Mahler's
+  auxiliary-polynomial engine is completion-agnostic). Landing buys:
+  FIRST aperiodic inhabitant of the immune stratum's kill cell (the
+  exact cell the RULING charges with the non-archimedean obligation),
+  the worked p-adic bridge mahler_holonomic_pincer owes itself, and a
+  calibration witness for any future Phi-rate instrument. SCOPE
+  (agent's own, honest): NON-PROMOTABLE to the adaptive quantifier —
+  subclass ground, gap_a scoping verbatim. Battery: (a) PASS tail
+  condition; (b) twin-safe by scope, sign leg explicit; (c) ghost
+  exits at first transition, depth register named (letters ARE
+  v2(x+1) demands); (d) executable = the 16-check driver + the import
+  check. lens: pair Z_2 seed vs R envelope; carrier MASTER
+  (L10(a')/L115(i), report cites tier 1 — cite-check at filing);
+  sign-site: the deposit 2^{N_i}(3^d-2^d) (mutation legs registered).
+  refine: none — the import check IS the open leg. Evidence: report
+  SS1.4/LEAD-1/S4 + scratch driver (re-run owed at filing). FILING
+  REMAINDER: routes/ dir under L528's ladder owed (budget tail);
+  named for next pass. consumed: pending.
+- **balanced_automatic_code_mahler_reduction** (03-L2) — grade: WORTH
+  A NOTE (map-lead, subclass). Balance collapse: every
+  exactly-dyadically-balanced 2-automatic code reduces to finitely many
+  linear-2-Mahler values at one rational 2-adic point (3-side twist
+  absorbed into the evaluation point — dissolves the pincer's named
+  3-side gap for balanced codes). 5-entry map, gaps owned (entry 4 =
+  03-L1's import; entry 5 = a balanced word of reset mean < 0.4094,
+  instances can die honestly). Upgrade: 03-L1 lands. lens: inherits
+  03-L1 per instance.
+- **wandering_target_flp_import** (03-L3) — grade: WORTH A NOTE
+  (import spec + watchlist; agent: highest value, lowest odds). The
+  exact FLP-type statement that would touch the ADAPTIVE corner
+  residual (B=1): adaptive base {9/8, 27/32} + wandering
+  summable-defect target; FLP Acta Arith. 70 (1995) baseline confirmed; both
+  gaps named (no published mixed-base form; window not word-uniform).
+  Product = the two-gap pricing preventing FLP-as-stated re-buys.
+  Battery of the WANTED statement recorded (plus-lane only — proof
+  must spend the +1; twin's 5->7->10 cycle blocks minus-lane
+  transport; stress family X_0(K)=2^{3K+7}-5 is the executable
+  tooth). Upgrade: either literature upgrade appears, or the bespoke
+  rational-base (Akiyama-Frougny-Sakarovitch vocabulary) attack is
+  posed.
+- **seed_digit_pincer_offer** (03-L4) — grade: WORTH A NOTE
+  (presentation offer to mahler_holonomic_pincer's cell (a): hunt the
+  second functional constraint on the SEED series, not the orbit
+  series; overconvergence probe exactly computable on corner
+  grammar). Upgrade: the probe fires on any balanced instance.
+- **Deaths bundle** (03-L5, obstructions report §1.6) — all DEAD at
+  the stated scope, no re-walk: sml_interpolation_periodic_wall
+  (index-analyticity exists only on eventually periodic words — idea
+  dead for the adaptive class); lte_tower_no_site (v3(c_j)=0 always,
+  v2 pinned; torsion orders already spent by L561/L568 — idea dead);
+  padic_baker_order_short (Yu-type C.D log D vs demand ~1.66D — the
+  standing fence, now measured; idea dead at any fidelity);
+  bell_coons_gap_direction_dead (assumes the unboundedness to be
+  proved — direction dead); ab_digit_route_double_bridge (DEAD AS
+  STATED: seed digit-automaticity unproven + rational case at/above
+  the 2-adic periodicity conjecture; opt-in: either bridge published);
+  maxplus_martin_valuation_shadow (dead as KILL CARRIER — coarser
+  than F4's no-modulus face; lawful home = scheduling half of the
+  decisive question, carrier Akian-Gaubert-Walsh if ever needed);
+  seed_liouville_false_pose (pre-kill: canonical approximants give
+  exponent < 1 — do not buy).
+
+**Angle 04 — coset minima narrowed (report 04_coset_minima_narrowed.md):**
+
+- **f1_endclass_two_log_floor** (04-L1) — grade: WORTH A NODE
+  (not-probed). Idea: L548 F1 (tier 1, live row) x published p-adic
+  two-log floor (Bugeaud-Laurent 1996 Cor. 1 at (3;2,m) / Chim 2025)
+  = unconditional family-cut-free windowed lower bound
+  min_{k1<=K}(m(G^{k0}FG^{k1})+5) >= 3^{2min+1}.exp(c.2k0/(log 3K)^2)
+  — the door's empty repulsion axis inhabited by PUBLISHED math at
+  the base rung (S-unit baseline sentence untouched).
+  Machine-verified at 8 grid cells (scratch_04.../base_rung_demand.py, exit
+  0); onset at published constants n ~ 1e4-1e5. Posed sub-problem:
+  (1) the owed pre-registered finite check (window scan vs LTE plant
+  list, Poisson control — already named on
+  prime_power_conductor_frontier) converting the BL96 instantiation
+  quoted->exhibited; (2) the 04-L2 census deciding index-height
+  coverage. Landing buys: first inhabited repulsion cell on the
+  door's own axis + a published partial supplier of psi2's
+  Phi_j -> inf trigger on f1-collapsed cells. Battery: (a) PASS with
+  the consumer obligation named (which cells recur cofinally = the
+  non-finitary layer); (b) instrument sign-blind DECLARED, sign at
+  the demand layer (L548 K-TAIL plus-lane; twin cycles have
+  growing-height constants outside the fixed-height form — checked); (c)
+  ghost has no residue system, floor consumes integer height — PASS;
+  (d) executable = the named scan + census. lens: pair R x Z_3;
+  carrier L548 F1 weld verbatim; sign-site +5/-5 core (L260's (110)
+  realizer) + plus-lane deposit at the consumer. death: the owed
+  finite check fails, or the consumer needs exp(Omega(sqrt n))
+  heights (04-L2 decides). FILING REMAINDER: routes/ dir owed; named
+  for next pass. consumed: pending.
+- **f1_demand_curve_census** (04-L2) — grade: WORTH A NOTE (an
+  executable, not a route): pre-registered exact census of corner
+  F1-events against the index-height relation 2k0 >= c(log k1)^2 on
+  band_deficit witnesses + psi2 e4 ensembles, three-colored
+  (floored/vacuous-by-scale/genuinely open). ADDED TO THE PRESERVED
+  PROBE QUEUE (below). Refines 04-L1 into a theorem-shaped pose if
+  the open color is empty on corner witnesses.
+- **many_log_polynomial_constant_demand_form** (04-L3) — grade: WORTH
+  A NOTE (demand-shaping): the frontier's open analytic question
+  restated in stratum coordinates (term count = defect count f via
+  L557(a) tier 1); poly(f) constant would floor the whole
+  O(log N)-defect dodger class at exp(n/poly log n) — THEOREM S's
+  sparse sub-critical terrain gets its first named supplier shape.
+  Probe (queued): f=2,3 exhibits at witness cells vs hypothetical
+  poly(f) floor. death: if C^f is essential the species stops at
+  bounded f.
+- **vandehey_smooth_moduli_frontier_entry** (04-L4) — grade: WORTH A
+  NOTE (frontier map entry): Vandehey 2019 (arXiv:1606.07911, Thm
+  1.4 + Cor 1.2-1.3 quoted verbatim in report §1.1(S2)) as the
+  explicit counting bar at the 3-smooth axis + the Korobov-constant
+  vacuity fact (onset > full period until n ~ 2-3e6) as a NEW
+  anti-import fence. Fold target = the port-adopted frontier pages
+  under L568's leads/ (consumption-fenced; adjudication the
+  parent's) — flagged in digest, not edited here.
+- **phantom_citation_correction** (04-L5) — grade: WORTH A NOTE
+  (record; RESOLVES the mission's survey-2 named source checks):
+  "Shparlinski 2014 prime-power exponential sums" DOES NOT EXIST —
+  settled against the author's own publication list (fetched live;
+  etiology: Shkredov 2014 FFA prime-fields x Shparlinski
+  1996/1999/2004 prime-power items); KS 1999 book attribution
+  settled at book level (report §1.2); citable m=2^k record =
+  Vandehey [11,17] + FHS 2004 DIMACS. Zero re-walks owed. Fold
+  target same as 04-L4 (parent's adjudication).
+- **base_rung_f_stratified_floor_path** (04-L6, map-lead) — grade:
+  WORTH A NOTE (a ladder, not a shortcut — the agent's own words):
+  7-entry map (L315 tier 2; L647 tier 1 anchor equivalence; L557(a)/
+  L548 tier 1 f-stratification; f=1 cell floored tier 0 this survey;
+  GAP f>=2 many-log constant; GAP linear-f immune strata OUTSIDE
+  Baker reach — named hard wall, owner the front's pd-geometry
+  program; assembly via freeze/face + L683 tier 2). Filed for its
+  ladder value; upgrade rides 04-L1 + any many-log partial.
+
+**Not-surveyed debt (the manifest's killed rows — never grades):**
+
+- **angle_01_rate_seam_yes_arm** — NOT-SURVEYED (killed at the
+  salvage ladder pre-report; transcript ~950KB mineable at the run
+  dir path in tmp/survey/LEADS.md while it survives). The YES-arm
+  composition question (escape-clock x THEOREM D window-recurrence
+  pincer) is OPEN SURVEY DEBT — the next PLAN's first candidate.
+- **angle_02_rate_seam_no_arm** — NOT-SURVEYED (same kill; transcript
+  ~900KB mineable). The countermodel/rate-identification question is
+  the same debt's other arm.
+- Cross-angle inputs already in hand for the re-pose (from the
+  delivered pair): 03 §1.7 — the YES-side fire-gap law has NO
+  published carrier (deaths D1-D7): in-corpus terrain; 04 — the
+  escape-clock does NOT supply the index-height relation (clock and
+  gap exponents are different coordinates — anti-false-bridge fence).
+
+**Manifest rows (cut at plan, dead at plan time with reasons):**
+
+- event_stream_reload_floor pose — CUT-AT-PLAN: shelf-ranked below
+  the seam by the parent; re-enters when a width slot frees or the
+  parent raises its rank.
+- Psi dead-slate re-poses beyond Phi_j — CUT-AT-PLAN: dead slate
+  stands, no opt-in fired.
+- SC_HIRC clause-(iii) direct — CUT-AT-PLAN: retired to insurance
+  post-FLOOR.
+- weight-tilted completion-bridge deepening — CUT-AT-PLAN: parent
+  owns the re-scoped decay pose (ADA05999).
+- corner battery as survey angle — CUT-AT-PLAN: probe item, rides
+  the queue.
+
+**EXPERIMENT record (engaged on the merits):** zero-dispatch
+stand-down was the plan's own branch — conjunctive gate failed BOTH
+legs (SURVEY step cost $103.64 > $95, captured activity row inside
+verdict.json; 2/4 reports non-empty < 3), reproducible artifact
+(gate/check_gate.py + FORMULATION.md + verdict.json,
+matches_expected=true), all four queue items booked not-probed with
+reasons. Sound record; no re-litigation owed.
+
+**PRESERVED PROBE QUEUE (re-ranked; specs in plan 131.3 §3 + route
+pages + report sections cited above):** (1) psi2 display replay
+(standing TOP by ADA05999), (2) pd-recurrence ratio measurement
+(feeds the rate-seam debt directly), (3) f1_demand_curve_census
+(04-L2 — decides 04-L1's coverage; cheap exact), (4) DG5 stress
+search, (5) corner_complexity_slope_kill separation battery, (6)
+many-log f=2,3 exhibits (04-L3), (7) seed overconvergence probe
+(03-L4), (8) 03-L1 driver re-run at filing (16 checks, seconds).
+
+**FILING REMAINDER (named, next pass's first cheap durable work):**
+(i) routes/tm_code_seed_transcendence/ and routes/
+f1_endclass_two_log_floor/ under L528's ladder (both worth-a-node,
+evidence = report sections + scratch drivers to adopt as evidence/
+legs); (ii) the 04-L4/04-L5 folds into the L568 frontier lead pages —
+port-adopted, consumption-fenced: flagged to the parent for
+adjudication rather than edited; (iii) the 03-L5/04 map-leads as
+leads/ entries if the parent does not consume from this digest first.
