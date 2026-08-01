@@ -2,7 +2,7 @@
 name: audits
 desc: Attached-audit verdict ledger for this verify steward's iterations.
 created: 2026-08-01T04:12:40Z
-updated: 2026-08-01T04:12:40Z
+updated: 2026-08-01T06:34:17Z
 ---
 
 # audits
@@ -164,6 +164,107 @@ L605CARD remain the open rows, as the record and memory state.
 FINGERPRINT: token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the
 empty-stream hash — the corpus surface carries no tracked diff and no
 untracked file outside the excluded node tree and memory; the report
+and harness live under the node tree, outside this hash by design).
+Exact command run, with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`
+exported first:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## Fable 5 (claude-fable-5) — 2026-08-01T06:34:17Z — 150.3
+
+Central product: `report/report.md` L604CARD and L605CARD sections
+((a)–(e) + Verdict, both refuted-as-stated on their evidence surfaces,
+L605 additionally on the failed L604 batch citation) plus the docket
+closure (finalized Batch ordering with all four spares handed up by
+name, refreshed Independence, report-ready P7 radio), with the tracked
+harnesses `report/harness/l604card/` and `report/harness/l605card/`.
+
+Verdict: **SURVIVED** — not refuted by this pass.  Every load-bearing
+leg was re-run fresh from this seat's own `git archive` extraction
+(`tmp/audit/150.3/`), judged by printed output, and the exhibited
+attacks were reproduced with this seat's own hand-written mutations,
+not the author's or EXECUTE's copies.
+
+What was re-run and re-derived fresh:
+
+- L604 author baseline PASS (6618/6126); advertised `drop_sign_site`
+  fired at ATS0 pair 0.  My own `orbit_pairs += 2` corruption printed
+  PASS with 13,236 and exited 0; my own activity-predicate reversal
+  flipped all schedule `toll_active_pairs` (15/15/15/20 → 0) and
+  exited 0 — the gating defect reproduces two independent ways.
+  Mechanism read from pinned code: counts gated only by `> 500`/
+  `> 100` floors; schedule activity recorded in JSON with no gate.
+- L604 tracked harness: default green with the report's exact counts
+  (1,860 hits, 5,120 triples, 216 transfers, 281 saturation pairs);
+  negative control red at the named `(d,g,d',H)=(1,1,3,5)`; gating
+  reproducer printed all three corrupted PASS lines and DEFECT
+  REPRODUCED.
+- L605 author baseline PASS (first pairs 20/23, 25+25 active);
+  advertised `inverse_direction` fired.  My own clearance corruption
+  (`Q_10 → 1`) exited 0 with unchanged PASS — mechanism read from
+  pinned code: `Q = 3*d_next - 2*g` is ASSIGNED, gated only by
+  positivity and a first/last comparison; the first-subcritical index
+  and `selector_plus_one_count` carry no expected-value gate.
+- L605 tracked harness: default green with the report's exact numbers
+  (clearances 84/80 → 87076/87072, 34 grid schedules, four 564–614-bit
+  prefix searches with no realizer below 2^16, nine saturation
+  controls); negative control red at named ATS0 pair 19; gating
+  reproducer printed the false 19/22 first pairs green.
+- Hand re-derivations independent of any harness: the L604 (c) chain
+  (hit congruence, odd `K_0(v)`, lift dichotomy faces, adjacent-gap
+  mod-8 obstruction via the constant-bits argument) and the L605 (c)
+  chain (`B_{i+1}-B_i ≤ 3-(3/2)d_i`, the suffix-max identity
+  `Q_i = 3d_{i+1}-2g_i` from the strictly decreasing scores,
+  `A`-contraction from `2(d+g+1) ≤ 3d` with `3^{2d} > 2^{3d}`, margin
+  positivity `3log₂3 > 19/4` certified by `3^12 = 531441 > 524288`)
+  all check.
+- Mint fidelity spot-checked by this seat against the frozen route
+  sections: the dichotomy, adjacent-gap lemma with the
+  alternative-completions fence, general `K_0(v)` form, and the L605
+  family quantifier with the not-a-region fence all match at strength;
+  the wedge exclusion is by mission design; the card's self-contained
+  proof versus the route's L577-provenance sentence is flagged and
+  resolved honestly in the report.
+- Live dependency reads at filing: parent tip
+  `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e` (unchanged at this
+  audit); L577 proved|1 with clause (E)'s eventually-always TENDING
+  text matching the report's use; L604/L605 proved|0.  The batch rule
+  read from the canon ("satisfies (e) if and only if the cited claim
+  itself passes in that report", verify.md) — the L605 (e) failure is
+  canon-correct.
+- Contract: 33 exact headings, 16-bullet checklist walks on both new
+  rows matching the canon's 16 bullets, verdict words in full, no
+  pending strings, header/independence accurate (subs `[]`, UUID
+  `64CF39A3` unopened), author-runs manifest complete (2 baselines
+  rc 0, 6 advertised mutations rc 1), all five radio sends verified by
+  UUID (`22AD902F`, `7A04672B`, `034F34C1`, `1478FF3A`, `F7C9A7A9` —
+  the P7 subject carries all five verdicts; spares handed up by name).
+  The work record logs every send.
+
+No overstated sentence found: every survival claim is qualified to
+exactly what the evidence supports (L605's surviving mathematics filed
+as conditional on the consumed L604 fragments).
+
+Process notes, no correction required: (i) EXECUTE deleted this
+ledger (`memory/audits.md`) during its memory terminalization — before
+the audit seat had run; restored from HEAD by this seat and this entry
+appended.  (ii) The theta2 harness edits (machine-local interpreter
+paths replaced by `sys.executable`/`python3`) are corrective per the
+corpus law, disclosed generically as "formatting refinements";
+verified behavior-preserving by py_compile and a green core-leg
+re-run.
+
+FINGERPRINT: (appended below after all writes.)
+
+FINGERPRINT (150.3): token `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`
+(the empty-stream hash — the corpus surface carries no tracked diff and
+no untracked file outside the excluded node tree and memory; the report
 and harness live under the node tree, outside this hash by design).
 Exact command run, with
 `NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_mint_recycle/.fractal/main.collatz.g1.verify_mint_recycle`

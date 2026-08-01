@@ -14,12 +14,14 @@ advance outward without changing the judged bytes; no parent merge is admitted
 into this worktree.
 
 The project surface has no tracked edit or merge commit outside this node's
-seed.  Claim bytes are extracted by path-scoped `git archive` into the current
-pass's node-local `tmp/` subtree; no claim working tree is read.  The pin, the
-named PDHORIZON kernel source, and all THETA2 cited artifacts resolve.
+seed.  Claim bytes were extracted by path-scoped `git archive` into node-local
+scratch; no claim working tree was read.  The pin, the named PDHORIZON kernel
+source, all THETA2 cited artifacts, both claim cards, and their shared route
+baseline resolve.
 
 The subscription table is empty.  The automatically wired parent `public` and
 `outbox` subscriptions were removed before any feed consumption.  The inbox
-remains sealed: the metadata-only filing check lists unread UUID `64CF39A3`
+remained sealed through verdict filing: the metadata-only check listed unread
+UUID `64CF39A3`
 from the commissioning parent.  Its subject is not KILL/STOP, so its body has
 not been opened.

@@ -14,6 +14,7 @@ from fractions import Fraction
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 
 
@@ -26,7 +27,7 @@ def replace_once(path: Path, old: str, new: str) -> None:
 
 def run(script: Path, cwd: Path) -> tuple[int, str]:
     proc = subprocess.run(
-        ["nice", "-n", "15", "/Users/aturner/.pyenv/versions/plasma/bin/python3", str(script)],
+        ["nice", "-n", "15", sys.executable, str(script)],
         cwd=cwd,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,

@@ -1,6 +1,6 @@
 ---
 name: state
-desc: Current docket verdicts and the next binding row.
+desc: Terminal five-row verdict and evidence record.
 created: 2026-08-01T03:58:03Z
 updated: 2026-08-01T05:15:00Z
 ---
@@ -27,7 +27,23 @@ conditional growing-gap R1(a)--(c) derivation, R2 regrouping obstruction,
 repaired THETA pairs/D2/E2 gates, and novelty retraction survived exact
 independent checks and a primary-source hypothesis audit.
 
+L604CARD is discharged `refuted-as-stated` on its evidence surface.  The raw
+pair count, two-hop pair count, and schedule activity result each remain green
+after a computed-result mutation.  The exact seed lift, Archimedean floor,
+four-face dichotomy, adjacent-gap mod-8 obstruction, and generalized `K_0(v)`
+form survived a quotient-first, bit-lift, and truth-table reproduction.  Its
+card matches the frozen route source at the stated scope.
+
+L605CARD is discharged `refuted-as-stated` on its evidence and dependency
+surfaces.  False exact sub-critical decisions at ATS0 pair 19 and ATS2 pair 22,
+a corrupted pair-10 clearance, and false selector counts all remain green.
+The restricted two-offset family mathematics survived a disjoint Hensel,
+suffix-maximum, exact-Fraction, and compatible-lift search.  Its declared L604
+premise does not satisfy the batch citation rule because the cited row is
+refuted as stated, despite survival of the particular algebraic fragments.
+
 The verdict-bearing record is
 `.fractal/main.collatz.g1.verify_mint_recycle/report/report.md`; the runnable
 independent and mutation-gating harness is beside it under `report/harness/`.
-L604CARD is the next undischarged row, followed by L605CARD.
+All five docket rows are filed.  The four unworked spares are named explicitly
+in the report and commissioning message.

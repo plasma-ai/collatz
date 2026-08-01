@@ -15,10 +15,11 @@ from dataclasses import dataclass
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 
 
-PYTHON = "/Users/aturner/.pyenv/versions/plasma/bin/python3"
+PYTHON = sys.executable
 
 
 @dataclass(frozen=True)

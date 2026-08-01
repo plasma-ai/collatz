@@ -1,4 +1,4 @@
-# Verify-steward report: RECURRENCE, PDHORIZON, and THETA2 rows
+# Verify-steward report: RECURRENCE, PDHORIZON, THETA2, L604CARD, and L605CARD
 
 ## Header
 
@@ -20,10 +20,19 @@
   - `math/spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/`
     (`_index.md`, `audit.md`, `derivation.md`, `literature.md`, and
     `evidence/`);
+  - `math/g1_tower/L604_toll_transfer_seed_lift/`
+    (`_index.md`, `evidence/_index.md`, and `evidence/main.py`);
+  - `math/g1_tower/L605_toll_selected_subcritical_family/`
+    (`_index.md`, `evidence/_index.md`, and `evidence/main.py`);
+  - `math/g1_tower/L601_tape_infinitude_form/` and
+    `math/spine_potential/L527_g1_tower_kill/leads/tape_infinitude_form/`
+    (targeted frozen spare-path probe only);
   - `math/lemmas.md` for the cited rows.
 - Live dependency surface read at verdict filing:
   `git show main.collatz.g1:math/lemmas.md`, at parent tip
   `d86ffc439759f038fbc5bd0ae10a1d8ad957c49e`.
+- Live dependency card read at verdict filing:
+  `git show main.collatz.g1:math/g1_tower/L577_anchor_clearance_reduction/_index.md`.
 - Verification law read from `wiki/nodes/verify.md` in this worktree.
 - Independent, exact-arithmetic harness:
   `.fractal/main.collatz.g1.verify_mint_recycle/report/harness/`.
@@ -44,8 +53,11 @@ author's narrative.
 1. **Committed-clean/no merge.** At the first check, `HEAD` was the pin;
    `git status --porcelain=v1` showed only this verifier's untracked seed
    directory and no tracked project edit.  There was no `MERGE_HEAD` and no
-   merge commit on the verifier branch.  All later writes are confined to that
-   seed directory.
+   merge commit on the verifier branch.  At the final EXECUTE entry, after the
+   verifier's own earlier report commits, status again showed no tracked edit
+   and only the current untracked plan; `git rev-list --merges <pin>..HEAD`
+   printed nothing and `MERGE_HEAD` remained absent.  All later writes are
+   confined to the seed directory.
 2. **Base unmoved.** `git merge-base HEAD main.collatz.g1` was
    `aca633b3f2da7d2e677e98f97ccf10bf3372f157`, exactly the first-PREPARE
    merge-base.  The parent branch later advanced outward, but no parent byte
@@ -58,13 +70,16 @@ author's narrative.
 4. **Frozen read.** The named route, lead, card, and evidence trees and the
    pinned ledger were extracted with
    `git archive aca633b3f2da7d2e677e98f97ccf10bf3372f157 ... | tar -x` into
-   this verifier's scratch tree.  No claim byte was read from any working tree.
+   this verifier's scratch tree.  The final extraction expressly included both
+   L604 and L605 triples and their shared route-page fidelity baseline.  No
+   claim byte was read from any working tree.
 
 At first PREPARE, two automatically wired subscriptions to the parent's
 `public` and `outbox` channels were found and removed before any consumption.
-`fractal radio subs --json` returned `[]` at EXECUTE entry.  No channel was
-subscribed afterward.  The first sealed inbox listing returned zero messages.
-At verdict filing, the metadata-only listing showed one unread arrival from the
+`fractal radio subs --json` returned `[]` at EXECUTE entry and again at verdict
+filing.  No channel was subscribed afterward.  The first sealed inbox listing
+returned zero messages.  At verdict filing, the metadata-only listing showed
+one unread arrival from the
 commissioning parent, UUID `64CF39A3`, subject
 `Re: REFUTATION PDHORIZON: displayed 12.2394... constant is false`, priority
 10.  It was not a KILL/STOP subject, so its body was not opened and no reply or
@@ -219,7 +234,7 @@ Three independent defects reproduce.
    and filed “FULL pd stream” claim is false.  Rerun:
    
    ```sh
-   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+   python3 \
      .fractal/main.collatz.g1.verify_mint_recycle/report/harness/recurrence/check_recurrence.py \
      --scope-probe
    ```
@@ -230,7 +245,7 @@ Three independent defects reproduce.
    reproducer is:
    
    ```sh
-   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+   python3 \
      .fractal/main.collatz.g1.verify_mint_recycle/report/harness/recurrence/audit_author_gating.py \
      .fractal/main.collatz.g1.verify_mint_recycle/tmp/frozen/math/spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence
    ```
@@ -268,9 +283,9 @@ Three independent defects reproduce.
    repaired pairs and exits zero:
 
    ```sh
-   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+   python3 \
      .fractal/main.collatz.g1.verify_mint_recycle/report/harness/recurrence/check_nested_hit_as_stated.py
-   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+   python3 \
      .fractal/main.collatz.g1.verify_mint_recycle/report/harness/recurrence/check_nested_hit_as_stated.py \
      --coterminal
    ```
@@ -442,7 +457,7 @@ The mathematical core survived, but two filed surfaces fail.
    false.  The important bound (c<12.24) remains true.  Rerun:
    
    ```sh
-   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+   python3 \
      .fractal/main.collatz.g1.verify_mint_recycle/report/harness/pdhorizon/check_pdhorizon.py \
      --constant-only
    ```
@@ -451,7 +466,7 @@ The mathematical core survived, but two filed surfaces fail.
    the checker still exits zero and prints `PASS`.  Rerun:
    
    ```sh
-   /Users/aturner/.pyenv/versions/plasma/bin/python3 \
+   python3 \
      .fractal/main.collatz.g1.verify_mint_recycle/report/harness/pdhorizon/audit_author_gating.py \
      .fractal/main.collatz.g1.verify_mint_recycle/tmp/frozen/math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/pd_horizon_check.py
    ```
@@ -703,7 +718,7 @@ The preserved reproducer is
 After the README's targeted frozen extraction, run
 
 ```sh
-PY=/Users/aturner/.pyenv/versions/plasma/bin/python3
+PY=python3
 ROOT=.fractal/main.collatz.g1.verify_mint_recycle
 $PY "$ROOT/report/harness/theta2/audit_surfaces.py" \
   --frozen-root "$ROOT/tmp/theta2_frozen"
@@ -796,56 +811,457 @@ counterexample to the conditional R1/R2 core was found.
 
 ## L604CARD (a) Restatement
 
-VERDICT PENDING — not yet verified.
+For the shortcut map (T), suppose a positive integer (M) has, from time
+(t), the parity block (1^d0^g1^{d'}), where the zero following the first
+run makes its depth exactly (d).  Put
+
+\[
+ T^t(M)+1=2^dH,\quad
+ 2^tT^t(M)=3^{O_t}M+C_t,\quad A=g+d',
+\]
+
+and let (r) be the least positive representative of
+(3^{-d}(1-2^g)\pmod {2^A}).  The card asserts a unique nonnegative lift
+coordinate (k) with
+
+\[
+ H=r+k2^A,\qquad
+ 3^{O_t}M=2^{t+d}(r+k2^A)-C_t-2^t,
+\]
+
+and consequently the corresponding seed floor.  It further asserts the exact
+four-face dichotomy
+
+\[
+ H<2^g\quad\Longleftrightarrow\quad r<2^g\ \hbox{ and }\ k=0,
+\]
+
+with (k>0) forcing (H>2^{g+d'}).  For fixed (d) and (d'\ge3), two
+adjacent alternative gaps cannot both have (r<2^g); hence every interval of
+(m) candidate gaps contains at least (\lfloor m/2\rfloor) toll-active
+gaps.  Finally, for a word (v) of length (h), beginning in zero and
+containing (b) ones, the same assertions hold with
+
+\[
+ K_0(v)=C(v)+2^h-3^b,\quad A=h+d',\quad
+ r=[-3^{-(d+b)}K_0(v)]_{2^A}.
+\]
+
+The whole row also includes its evidence and reproducibility sentences: four
+schedule words, every odd seed through 2001 for 28 shortcut steps, the stated
+identity/dichotomy/general-word checks, and three mutations that must fire.
+The card fences the density statement to alternative gap completions, makes no
+orbit-frequency or divergence claim, and leaves (k=0) as orbit-state data.
 
 ## L604CARD (b) Checklist
 
-VERDICT PENDING — not yet verified.
+- **"almost all" quietly upgraded to "all":** not found in the mathematical
+  law.  Its universal quantifiers follow from congruence algebra; the density
+  statement is explicitly about alternative gaps, not sampled orbit gaps.
+- **induction that presupposes termination:** not applicable.  The sole
+  induction is on a finite cylinder length and has both parity cases; no orbit
+  termination is assumed.
+- **probabilistic or averaging heuristics presented as proofs:** not
+  applicable.
+- **circular use of a statement equivalent to Collatz:** not found.  The card
+  proves a finite-prefix identity and expressly disclaims a divergence result.
+- **exceptional sets dropped from density arguments:** not found in the
+  adjacent-gap argument.  Its inventory is every integer gap in a stated
+  finite interval, and the no-adjacent-inactive lemma gives the floor directly.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:**
+  not found.  The binary-block calculation is used only to classify alternative
+  residues; positivity of the actual integer (H) is separately used to prove
+  (k\ge0), and the page carries the orbit-state fence.
+- **finite verification (~2^71) cited as more than base-case coverage:** not
+  found in the proof.  The finite author run is labelled evidence, not the
+  source of universality.
+- **convergence of a relaxed or averaged system standing in for the actual
+  orbit:** not applicable.
+- **Model-class transport instead of entailment:** not applicable.
+- **Uniformity over an infinite family asserted from finitely many instances:**
+  not found in the proof.  The law is symbolic in (d,g,d',v,t,M), and no
+  constant is inferred from the finite sweeps.
+- **Consequence sentences are claim surfaces:** the seed floor, lift
+  dichotomy, positive-lift strengthening, adjacent-gap density, and generalized
+  word form were attacked separately and survived.  The evidence PASS
+  consequence does not survive, as recorded under reproducibility and
+  decoration below.
+- **Sequence quantifiers carry inventory bounds in the claim text:** passed.
+  The only density inventory is “alternative gap lengths” for fixed (d,d'),
+  and the card explicitly warns that this is not the window inventory of one
+  orbit.
+- **Reproducibility notes are claims:** **failure.**  The literal baseline and
+  all three advertised author mutations reproduce, but independent mutations
+  can double either computed pair count, or reverse the computed schedule
+  activity classification, while the run still exits zero and prints `PASS`.
+- **Verdict words spelled in full:** applicable to this report; the verdict is
+  written in full below.  The pinned author card carries no verifier verdict.
+- **Certified-bracket functions fail loudly:** not applicable; no capped
+  numeric enclosure occurs.
+- **A harness leg with no failing input is decoration:** **failure on three
+  author result fields.**  The raw-pair count, two-hop count, and schedule
+  activity result can each be corrupted without making the author run red.
+  The independent replacement's named mathematical failing input is
+  ((d,g,d',H)=(1,1,3,5)).
+
+The neighbouring evidence-tests-its-own-clauses discipline fails exactly at
+those three computed outputs.  The orbit-ensemble deduplication discipline is
+not applicable: no statistical claim is made.
 
 ## L604CARD (c) Weakest steps
 
-VERDICT PENDING — not yet verified.
+1. **Hit congruence and generalized carry.**  Starting with
+   (T^t(M)+1=2^dH), the (d) odd steps end at (3^dH-1).  Applying the
+   finite-word identity across (v) gives
+
+   \[
+   2^hT^{t+d+h}(M)=3^b(3^dH-1)+C(v).
+   \]
+
+   If the following run has depth at least (d'), adding (2^h) and
+   factoring its (2^{d'}) gives
+
+   \[
+   2^{h+d'}H'=3^{d+b}H+C(v)+2^h-3^b
+                 =3^{d+b}H+K_0(v).
+   \]
+
+   Because (v_0=0), (C(v)) is even, so (K_0(v)) is odd.  Reduction
+   modulo (2^{h+d'}) therefore gives the stated nonzero residue class.
+2. **Archimedean lift and dichotomy.**  An odd positive (H) in that class is
+   (r+k2^A).  Since (0<r<2^A), positivity excludes (k<0).  Adding
+   (2^t) to the finite cylinder identity gives the exact seed lift.  Dropping
+   the nonnegative (k)-term gives the floor.  If (k=0), comparison with
+   (2^g) is exactly comparison of (r); if (k\ge1), then
+   (H\ge r+2^A>2^A\ge2^g), proving every face of the dichotomy.
+3. **Adjacent-gap obstruction.**  Write (U=3^{-d}\in\mathbb Z_2).  Inactivity
+   at (g) says the (d') bits of (U) beginning at (g) repeat its first
+   (d') bits.  Inactivity also at (g+1) makes the (d'+1) shifted bits
+   constant, hence makes the first (d') bits all one because (U) is odd.
+   Thus (3^{-d}\equiv-1\pmod {2^{d'}}), or
+   (3^d\equiv-1\pmod {2^{d'}}), impossible modulo 8 when (d'\ge3).
+   A binary string with no two adjacent inactive positions has at most
+   (\lceil m/2\rceil) inactive positions in an interval of length (m),
+   giving the claimed active floor.
 
 ## L604CARD (d) Strongest attack
 
-VERDICT PENDING — not yet verified.
+The mathematical counterexample attack used
+`report/harness/l604card/check_l604card.py`.  Unlike the author's closed
+inverse-cylinder schedules and seed-forward orbit sweep, it generates hits by
+scanning the positive quotient (H'), solves the residue one bit at a time,
+and brute-forces short prefix truth tables.  It checked 1,860 generalized hits,
+all four dichotomy faces, 5,120 adjacent-gap triples, 216 arbitrary-prefix
+transfers, and 281 run pairs on the required
+(2^N-1,2^N-3,2^N-5) families for (N=32,64,96).  It found no mathematical
+counterexample.  Its false inverse-direction control fails at the named word
+(10111), corresponding to ((d,g,d',H)=(1,1,3,5)).
+
+The evidence-gating attack **succeeded**.  The frozen baseline printed
+
+```text
+PASS: L604 toll-transfer seed-lift evidence green
+(4 schedule words, 6618 raw orbit pairs, 6126 two-hop boundary pairs)
+```
+
+and each advertised residue mutation exited nonzero at ATS0 pair 0.  But three
+separate source copies behaved as follows:
+
+- `orbit_pairs += 1` changed to `+= 2`: exit 0 and `PASS` with 13,236;
+- `two_hop_pairs += 1` changed to `+= 2`: exit 0 and `PASS` with 12,252;
+- the returned activity predicate reversed: exit 0 and `PASS`, with changed
+  schedule result fields.
+
+The durable reproducer is
+`report/harness/l604card/audit_author_gating.py`; it goes red if these defects
+are repaired.  The author's finite-inventory guards were also probed directly:
+they silently skip no member of the stated 1--2001/28-step inventory.  Every
+named L604 card/evidence link exists at the pin.
+
+**Mint fidelity.**  A clause-by-clause comparison against the frozen route
+section found no scope or strength inflation.  The card carries the exact-first
+run/at-least-second-run reading, positivity, the alternative-gap fence, the
+mod-8 condition (d'\ge3), the generalized odd-(K_0) condition, Candidate
+proof hedge, and the no-divergence/no-orbit-density disclaimers.  The route
+calls L604 the card of record and defers these proof/evidence details to it.
+The card re-proves the finite cylinder law rather than relying on the route's
+L577 provenance sentence; this changes no mathematical claim or hedge.
+
+Thus the surviving fragments are the whole displayed seed-lift mathematics,
+including the generalized form and adjacent-gap density, and the unmutated
+finite computations as computations.  What falls is the card's evidence
+surface and terminal green consequence.
 
 ## L604CARD (e) Dependencies
 
-VERDICT PENDING — not yet verified.
+The live parent ledger was read from committed bytes.  The card declares no
+consumed row, and the proof above is self-contained.  L379/THEOREM U is named
+only as an identification of the (v=0^g) specialization; no inference rides
+on it.  L601 is expressly disclaimed, and L605 is a consumer rather than a
+premise.  On either reading of the route's statement that its bridge context
+“consumes L577,” no L577 assertion is needed for the finite-word theorem
+re-derived here.  Therefore there is no external or batch-internal
+load-bearing dependency capable of curing or causing the evidence defect.
 
 ## L604CARD Verdict
 
-VERDICT PENDING — not yet verified.
+**refuted-as-stated.**  Three computed evidence results are accepted after
+deliberate corruption.  This is an evidence-surface refutation; the exact
+seed-lift law, dichotomy, adjacent-gap lemma, and generalized (K_0) form
+survived independent mathematical attack.
 
 ## L605CARD (a) Restatement
 
-VERDICT PENDING — not yet verified.
+This row is only the restricted family theorem, not the route page's
+parametric wedge.  Fix (c\in\{0,2\}) and any (d_0\ge24), then set
+
+\[
+ d_{i+1}=\left\lceil\frac{4d_i}{3}\right\rceil,\qquad
+ G_i=\left\lceil\frac{d_i}{4}\right\rceil+c.
+\]
+
+For (g=G_i,G_i+1), let
+
+\[
+ r(g)=[3^{-d_i}(1-2^g)]_{2^{g+d_{i+1}}},
+\]
+
+and choose (g_i) to be the first of those two gaps with
+(r_i=r(g_i)\ge2^{g_i}).  L604's adjacent-gap obstruction is asserted to
+make this possible.  Form
+
+\[
+ w_c=1^{d_0}0^{g_0}1^{d_1}0^{g_1}\cdots,\quad
+ t_i=\sum_{j<i}(d_j+g_j),\quad O_i=\sum_{j<i}d_j.
+\]
+
+Using the card's exact finite carry (C_N), put
+(P_N=3^{O_N}/2^N), (S_N=C_N/3^{O_N}), and define DIV* by
+(P_N(1+S_N)\to\infty).  The theorem asserts, for both offsets and every
+allowed initial depth:
+
+1. every anchor is positionally pd, its exit clearance is exactly
+   (Q_i=3d_{i+1}-2g_i\to\infty), and L577(E)'s eventually-always
+   TENDING version of H1 holds;
+2. DIV* holds;
+3. the anchor margin
+   (\lfloor O_i\log_2 3\rfloor-t_i-d_i\to+\infty);
+4. every boundary is toll-active, so its boundary-window toll density is one;
+5. the least nonnegative length-(N) cylinder representatives (R_N\to\infty),
+   equivalently (\beta(N)=\lfloor\log_2R_N\rfloor\to\infty); hence the
+   forecast parity disagrees at infinitely many stages and no nonnegative integer realizes
+   (w_c).
+
+The card explicitly calls this a family-level construction, not a region or a
+Collatz divergence theorem, and makes no assertion for general rational
+((R,\beta)).
 
 ## L605CARD (b) Checklist
 
-VERDICT PENDING — not yet verified.
+- **"almost all" quietly upgraded to "all":** not found in the mathematical
+  proof.  “Every (d_0\ge24)” is supported by inequalities uniform in (d_i),
+  not extrapolated from ATS0/ATS2 at (d_0=24).
+- **induction that presupposes termination:** not applicable.  The depth
+  recursion and finite-prefix compatibility are ordinary integer recursions;
+  no shortcut orbit is assumed to terminate.
+- **probabilistic or averaging heuristics presented as proofs:** not
+  applicable.
+- **circular use of a statement equivalent to Collatz:** not found.  The
+  constructed parity words are shown to have no integer realizer; the card does
+  not assume that all integer orbits converge.
+- **exceptional sets dropped from density arguments:** not found in the
+  theorem.  Every constructed boundary is selected active; “density one” is
+  expressly density on that complete boundary inventory.
+- **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:**
+  not found in the proof.  The cylinder word is treated as an abstract
+  compatible system, and the divergent Archimedean seed floor is the separate
+  argument excluding an integer realizer.
+- **finite verification (~2^71) cited as more than base-case coverage:** not
+  found as a proof step.  The author labels the (d_0=24), 25-pair checks as
+  finite structural evidence.
+- **convergence of a relaxed or averaged system standing in for the actual
+  orbit:** not found.  DIV* and the sub-critical margin are calculated on the
+  exact selected word; the no-realizer conclusion uses exact representatives.
+- **Model-class transport instead of entailment:** not applicable.
+- **Uniformity over an infinite family asserted from finitely many instances:**
+  the finite evidence alone would not warrant the (d_0) quantifier, but the
+  proof does: (d_i\ge24), (g_i\le\lceil d_i/4\rceil+3), and the two exact
+  power certificates make all estimates uniform.  No failure was found on this
+  mathematical surface.
+- **Consequence sentences are claim surfaces:** the H1, DIV*, sub-critical,
+  density-one, (R_N\to\infty), forecast-disagreement, and no-realizer consequences
+  were attacked separately and their derivations survived.  The evidence's
+  terminal exact-decision consequence fails below.
+- **Sequence quantifiers carry inventory bounds in the claim text:** passed on
+  the mathematics.  The family, offsets, initial depths, complete boundary
+  inventory, pd-anchor subsequence, and eventually-always H1 quantifier are all
+  named; the parametric wedge is expressly excluded.
+- **Reproducibility notes are claims:** **failure.**  The baseline and the three
+  advertised residue mutations reproduce, but false exact sub-critical
+  decisions at ATS0/19 and ATS2/22, a corrupted intermediate clearance, and a
+  false selector count all remain green.
+- **Verdict words spelled in full:** applicable to this report and written in
+  full below.
+- **Certified-bracket functions fail loudly:** not applicable; the evidence
+  contains no capped enclosure routine.
+- **A harness leg with no failing input is decoration:** **failure.**  The
+  author assigns (Q_i) to the claimed formula instead of computing the
+  suffix maximum, so replacing (Q_{10}) by 1 still passes.  Its exact-decision
+  and selector-count outputs likewise have no expected-value gate.  The
+  independent leg's named failing input is ATS0, (d_0=24), pair 19.
+
+Under the neighbouring evidence-tests-its-own-clauses rule, these three author
+legs fail.  Orbit-ensemble deduplication is not applicable because no
+statistical orbit ensemble is used.
 
 ## L605CARD (c) Weakest steps
 
-VERDICT PENDING — not yet verified.
+1. **Positional records and TENDING clearance.**  With
+   (B_i=3d_i-2t_i),
+
+   \[
+   B_{i+1}-B_i=3d_{i+1}-5d_i-2g_i
+      \le 3-\frac32d_i<0.
+   \]
+
+   Thus every anchor dominates its later anchors.  For the exit of block (i),
+   the later-anchor expression differs from (B_j) by the fixed quantity
+   (2(t_i+d_i)), so its maximum is attained at (j=i+1).  Hence
+   (Q_i=3d_{i+1}-2g_i\ge7d_i/2-8\to\infty).  Since every anchor is pd,
+   L577(E)'s exact iff yields the eventually-always TENDING form of H1; the
+   source word begins at an odd anchor, so its initial-segment fence is harmless.
+2. **DIV* and the sub-critical side.**  At anchor starts let
+   (A_i=2^{t_i}/3^{O_i}) and (c_i=C_{t_i}/3^{O_i}).  Exact block updates give
+
+   \[
+   \frac{A_{i+1}}{A_i}=\frac{2^{d_i+g_i}}{3^{d_i}}<\frac12,
+   \qquad
+   c_{i+1}=c_i+A_i\bigl(1-(2/3)^{d_i}\bigr).
+   \]
+
+   The inequality follows uniformly from (2(d_i+g_i+1)\le3d_i) and
+   (3^{2d_i}>2^{3d_i}).  Thus (A_i<2^{-i}), (c_i<2), and (P_N=1/A_N)
+   tends to infinity even at each block's minimum; (1+S_N\ge1) gives DIV*.
+   Stolz--Cesàro gives (O_i/d_i\to3) and
+   ((\sum_{j<i}g_j)/d_i\to3/4), so the normalized margin tends to
+   (3\log_2 3-19/4>0), with the strict sign certified by
+   (3^{12}>2^{19}).
+3. **Toll floor to absence of a realizer.**  L604's active residue floor and
+   (A_i\le1,c_i<2) give every positive prefix realizer
+
+   \[
+   M>F_i-3,\qquad F_i=\frac{2^{t_i+d_i+g_i}}{3^{O_i}}.
+   \]
+
+   Moreover
+
+   \[
+   \frac{F_{i+1}}{F_i}=\frac{2^{d_{i+1}+g_{i+1}}}{3^{d_i}},\qquad
+   \left(\frac{F_{i+1}}{F_i}\right)^3
+       \ge(32/27)^{d_i}\to\infty.
+   \]
+
+   Therefore (F_i\to\infty).  The least representative at the end of the
+   next odd run is positive and obeys the floor.  Compatibility gives
+   (R_{N+1}=R_N+\varepsilon_N2^N) with
+   (\varepsilon_N\in\{0,1\}), so the divergent subsequence makes the whole
+   representative sequence diverge.  A fixed nonnegative realizer is then
+   impossible.
 
 ## L605CARD (d) Strongest attack
 
-VERDICT PENDING — not yet verified.
+The independent mathematical route is
+`report/harness/l605card/check_l605card.py`.  It uses a
+precision-doubling Hensel inverse rather than the author's built-in inverse,
+computes (Q_i) from the actual suffix maximum rather than assigning the
+claimed formula, evolves the height bounds with exact `Fraction` arithmetic,
+and finds representatives by searching the two compatible binary lifts at each
+new parity bit.  It reproduced the (d_0=24) exact first indices 20/23,
+clearances 84/80 through 87076/87072, 25 active boundaries and no fallback in
+each word; it also checked 34 schedules for (d_0=24,\ldots,40), directly
+searched four 564--614 bit prefixes with no realizer below (2^{16}), and
+validated the search primitive on all nine saturation inputs
+(2^N-1,2^N-3,2^N-5), (N=32,64,96).  No mathematical counterexample was
+found.  Its negative control correctly goes red because ATS0 pair 19 still has
+negative exact margin.
+
+The evidence attack **succeeded in three independent ways**.  The frozen
+baseline exited zero and printed first pairs 20/23 and 25+25 active pairs; all
+three advertised residue mutations exited nonzero.  Yet:
+
+- changing the exact predicate to classify ATS0/19 and ATS2/22 as
+  sub-critical exits zero and prints first pairs 19/22;
+- replacing the computed (Q_i) by 1 at (i=10) exits zero with an unchanged
+  PASS, exposing that no suffix maximum is computed;
+- adding one to `selector_plus_one_count` changes both JSON values from 0 to 1
+  and exits zero.
+
+The durable reproducer is
+`report/harness/l605card/audit_author_gating.py`.  Every named card, route,
+dependency, and executable artifact exists at the pin, and the code's
+exact-integer scope line is accurate.
+
+**Mint fidelity.**  The card matches the frozen selected-family paragraph at
+exactly its restricted scope: ((R,\beta)=(4/3,1/4)), both stated offsets, every
+(d_0\ge24), TENDING rather than merely unbounded H1, DIV*, sub-critical
+margin, density one, representative divergence, and no nonnegative realizer.
+It retains the two-word/family and no-universal-region fences.  The route's
+parametric wedge is explicitly downgraded there and deliberately absent from
+this card; that exclusion is not a fidelity defect.
+
+The surviving mathematical fragments are all five restricted-family
+conclusions conditional on the L604 fragments used in the proof.  The author
+evidence gate and the row's dependency warrant do not survive.
 
 ## L605CARD (e) Dependencies
 
-VERDICT PENDING — not yet verified.
+At the filing-time parent tip
+d86ffc439759f038fbc5bd0ae10a1d8ad957c49e, the live ledger records L577
+as proved|1 with no stale marker.  Its clause (E) says exactly that H1 in the
+eventually-always TENDING form is equivalent to (Q_i\to\infty) along pd
+anchors, and its
+initial-segment fence is carried.  Thus L605's L577 use matches the cited text.
+
+The second declared and genuinely load-bearing premise is L604: its active
+residue floor, exact seed lift, and adjacent-gap lemma power conclusions 4--5.
+L604 precedes L605 in this batch, but its row is **refuted-as-stated** on its
+evidence surface.  The batch rule requires the cited row itself to pass; a
+fragment-survival note is not a passing citation.  Independently, the incoming
+live ledger records L604 as proved|0 with no stale marker.  Therefore L605 fails
+part (e), even though this audit re-derived the particular L604 mathematical
+fragments and found them sound.  L601, L602, and L603 are expressly not
+consumed.
 
 ## L605CARD Verdict
 
-VERDICT PENDING — not yet verified.
+**refuted-as-stated.**  False exact decisions, a corrupted clearance, and a
+false selector count are all accepted as green; additionally, the declared
+L604 dependency does not pass this batch.  The restricted-family mathematics
+itself survived the independent attack.
 
 ## Batch ordering
 
 RECURRENCE was verified before PDHORIZON, in the docket's binding order.
 PDHORIZON does not consume RECURRENCE as a premise, so the former's verdict
 does not inherit the latter's defects.  THETA2 followed and consumes neither
-earlier row.  L604CARD and L605CARD remain undischarged and are explicitly
-pending; no dependency cycle has been created.
+earlier row.  L604CARD was then checked against the RECURRENCE row's route page
+as its mint-fidelity source, not as a mathematical premise.  The row-1 defects
+(a depth-zero evidence omission, ungated counts, and an overbroad nested/H1
+consequence) do not occur in L604's displayed seed-lift proof, but both rows
+independently fail their evidence surfaces.
+
+L605CARD was verified last.  It uses the same source page for mint fidelity and
+genuinely consumes L604's seed floor, exact lift, and adjacent-gap lemma.  No
+cycle arises because L604 was verified first.  Nevertheless, the batch citation
+rule is not met: L604 is refuted-as-stated even though those mathematical
+fragments survived.  All five docket rows are therefore discharged, in binding
+order, with verdicts RECURRENCE refuted-as-stated, PDHORIZON
+refuted-as-stated, THETA2 refuted-as-stated, L604CARD refuted-as-stated, and
+L605CARD refuted-as-stated.
+
+The conditional spare probe was attempted only within the frozen, named L601
+and tape-infinitude roots; neither contains a `sub_kappa` target, and the sealed
+fence forbids widening to a sibling-name search.  The following four spares are
+handed up explicitly as not reached: **sub_kappa terminating-tape quantifier
+audit; M-plus/N promotion lot; undercut_clearance_dictionary transcription lot;
+L614 surface re-check.**

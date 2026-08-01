@@ -1,13 +1,16 @@
 # Verify-mint-recycle independent harness
 
 All decisions in these checkers use Python integers or `fractions.Fraction`.
-Floating point is not used.  Use the pinned interpreter:
+Floating point is not used.  Use a Python 3 interpreter; the harness has no
+third-party dependencies:
 
 ```sh
-PY=/Users/aturner/.pyenv/versions/plasma/bin/python3
+PY=python3
 ROOT=.fractal/main.collatz.g1.verify_mint_recycle
 $PY "$ROOT/report/harness/recurrence/check_recurrence.py"
 $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py"
+$PY "$ROOT/report/harness/l604card/check_l604card.py"
+$PY "$ROOT/report/harness/l605card/check_l605card.py"
 ```
 
 The pinned nested-hit clause is deliberately exercised by a red-capable
@@ -48,6 +51,8 @@ certificate is `64 <= 729`.  Both controls deliberately exit nonzero:
 ```sh
 ! $PY "$ROOT/report/harness/recurrence/check_recurrence.py" --negative-control
 ! $PY "$ROOT/report/harness/pdhorizon/check_pdhorizon.py" --negative-control
+! $PY "$ROOT/report/harness/l604card/check_l604card.py" --negative-control
+! $PY "$ROOT/report/harness/l605card/check_l605card.py" --negative-control
 ```
 
 The RECURRENCE scope counterexample alone is rerunnable with:
@@ -81,12 +86,18 @@ mkdir -p "$FROZEN"
 git archive "$PIN" \
   math/spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census \
   math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure \
+  math/g1_tower/L604_toll_transfer_seed_lift \
+  math/g1_tower/L605_toll_selected_subcritical_family \
   | tar -x -C "$FROZEN"
 
 $PY "$ROOT/report/harness/recurrence/audit_author_gating.py" \
   "$FROZEN/math/spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence"
 $PY "$ROOT/report/harness/pdhorizon/audit_author_gating.py" \
   "$FROZEN/math/spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/evidence/pd_horizon_check.py"
+$PY "$ROOT/report/harness/l604card/audit_author_gating.py" \
+  "$FROZEN/math/g1_tower/L604_toll_transfer_seed_lift/evidence"
+$PY "$ROOT/report/harness/l605card/audit_author_gating.py" \
+  "$FROZEN/math/g1_tower/L605_toll_selected_subcritical_family/evidence"
 ```
 
 The first mutation changes the computed boundary-pair increment from `+1` to
@@ -95,3 +106,7 @@ line.  The second changes the computed site increment from `+1` to `+2`; the
 author checker nevertheless prints `PASS`.  These defect reproducers exit zero
 only while the pinned defect actually reproduces; if either author gate is
 repaired, the corresponding reproducer goes red.
+
+The L604 and L605 generation routes, exact-arithmetic scopes, defect mutations,
+and named failing inputs are detailed in `l604card/README.md` and
+`l605card/README.md`.

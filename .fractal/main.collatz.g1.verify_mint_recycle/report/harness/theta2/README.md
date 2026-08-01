@@ -14,7 +14,7 @@ arithmetic schedules and exact powers.
 From the repository root:
 
 ```sh
-PY=/Users/aturner/.pyenv/versions/plasma/bin/python3
+PY=python3
 ROOT=.fractal/main.collatz.g1.verify_mint_recycle
 $PY "$ROOT/report/harness/theta2/check_core.py"
 ```
