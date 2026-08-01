@@ -7,7 +7,7 @@ desc: >
 tags: []
 sources: []
 created: 2026-07-31T15:24:42Z
-updated: 2026-07-31T15:24:42Z
+updated: 2026-08-01T01:42:00Z
 ---
 
 # state
@@ -23,99 +23,98 @@ updated: 2026-07-31T15:24:42Z
   code paths), (T6b) zero-gain domain decoupling, (T7) R3→(C-cage)
   transport dead, **(T8)** target repricing (kill ⟺ supp(ν) infinite;
   two window disjuncts; class-reading fork; staged door proposal),
-  **(T9)** seed-cost census PLUS the deficit lemma (deficit = terminal
-  zero-shift run; makes (1′) combinatorial), the measured (1′) rate to
-  600 blocks (bounded deficit, c ≤ 24), and the multi-onset census
-  (113/120 extinct; deficit onset-uniform in [4,15]), **(T10) the
-  repetition price** (per-pattern odd-denominator fixed point, 2-adic
-  pin ≥ hN_P (+2 sharp), Archimedean price via L683, corner corollary
-  ~17%; twin-exact escape branch), **(T11) the corner reduction bank**
-  (D1 strong dichotomy, D2 automatic skeleton + exponential shift rate,
-  BUD information-free on the integer branch, D3(v) DEAD by L647's
-  claim clause), **(T12)** MAC/MAC-r with the corner return-exponent
-  lemma, the excess law (ledger ⟹ excess → ∞; no squeeze re-entered),
-  and the MAC burst theorem filed at corollary grade (P = (2,1) case of
-  T10-PRICE; burst-over-surplus subclass killed; balanced profiles
-  survive, named), **(T13)** the two-lane corroboration record (value
-  laws integer-coordinate only; no Z₂ transport claimed). All tier 0,
-  rungs stated per clause.
+  **(T9)** seed-cost census PLUS the deficit lemma, the measured (1′)
+  rate to 600 blocks (bounded deficit, c ≤ 24), and the multi-onset
+  census (113/120 extinct; deficit onset-uniform in [4,15]), **(T10)
+  the repetition price**, **(T11) the corner reduction bank**, **(T12)**
+  MAC/MAC-r + excess law + burst corollary, **(T13)** the two-lane
+  corroboration record, **(T14) the all-odd tree's exact local law**
+  (the (L) forced-shift congruence, sixteen live cells, three dead
+  cells), the frozen-seed digit pin filed DEAD at its exact wall
+  ((T14-PIN): tautology at the frozen row + future contamination +
+  grouping recovers the cylinder; no finite-index obstruction on the
+  integer branch, proved), the eventually-periodic weld ((T14-WELD):
+  the surviving obligation is exactly the aperiodic supercritical
+  class = L260's honesty clause; the (CC) reopening = Lagarias's
+  Periodicity Conjecture restricted), and the creature geometry of p*
+  ((T14-CRE): p* is exactly creature-safe, no threshold slack; gap-one
+  and density hypotheses both load-bearing). All tier 0, rungs stated
+  per clause; banked rows cited at live tiers.
 
-- **Evidence:** `evidence/main.py` green (now carries a (T10)
-  repetition-price subprocess leg); `evidence/util/` carries sixteen
-  probes — the seven prior ones plus bank_driver/increment_driver/
-  burst_driver (+attack_core, run_mutations 14/14 teeth),
-  repetition_price, frontier_rate_probe (asserting form),
-  multi_onset_census, resolve_probe, pin_mac_probe. All digest-verified
-  at filing; every --output goes to scratch. The frontier_rate_probe
-  filed here differs from its staged copy by an added assertion block
-  (the staged form recorded flags without asserting them — repaired at
-  the filing pen, re-run green).
+- **Evidence:** `evidence/main.py` green (the (T10) leg included);
+  `evidence/util/` carries twenty probes — the sixteen prior ones plus
+  the (T14) battery: all_odd_local_law (the (L) law at 11,229 origin
+  transitions + 600-block census + 12 onsets), resolve_verifier (the
+  MASTER-as-definition third path; window law with the j = 0 no-borrow
+  form; 21,982 transitions), creature_threshold (60 gap-one plus-lane
+  creature witnesses via L268(a), literal orbit closure), and
+  two_completion_resolve (the weld's 66-pair battery, both lanes).
+  All four run green from their filed homes; every --output goes to
+  scratch. Display-gate clean after truncation-marker repairs on the
+  filed decimals.
 - **GAP B is NOT closed; the completion requirement is unmet.** Bar
-  clause 1 open (balanced adaptive MAC profiles with bounded 2-runs and
-  bounded repetition tape remain); clauses 2–5 discharged at instrument
-  scope on the filed product. Route OPEN; sharpest coordinate on the
-  frontier page (the bounded deficit).
-- **Verdict chain on the standing product:** attack chain nine claims
-  HELD (BURST novelty downgraded to corollary of gap_a's banked
-  B2+D′ — the filing language reflects it); CONVERGE's three own
-  products ((T10), deficit lemma, (1′)-rate) pressed at their four
-  named press-points and machine-verified by RESOLVE's independent
-  probe; REVIEW audit SURVIVED on a fifth fresh code path
-  (pin_mac_probe: 4,035,154 checks; +2 pin slack exactly 2 on 14,540
-  literal instances; REP/BURST cores to h = 30). All done-conditions
-  (bank, increments, bold leg both arms) called MET; recovery of the
-  previously interrupted product is complete — nothing dangles.
+  clause 1 open; clauses 2–5 discharged at instrument scope on the
+  filed product. The lane is NOT walled — the posed frozen-seed
+  mechanism is walled; the density form is untouched and remains the
+  live target, now with the Lagarias-PC address and the exactly-p*
+  threshold constraint on the page.
+- **Verdict chain on the standing product:** the frozen-seed chain ran
+  three independent code paths (deposit-recursion attack / codex
+  gpt-5.6-sol; per-letter-series CONVERGE / Opus 5; MASTER-as-definition
+  RESOLVE / Fable 5) agreeing everywhere, with one scope defect caught
+  and repaired at filing (the window law's `n_j ≥ 1` hypothesis — the
+  summary's unqualified restatement was false at j = 0); REVIEW audit
+  SURVIVED on a fourth path (pure orbit-parity simulation; 118,257
+  checks; all 16 live cells; fresh 61-block creature witness; mutation
+  tooth fired). RESOLVE executed the literature discharge with web
+  access (Bernstein–Lagarias confirmed as the identity's published
+  home; Lagarias PC named; Monks–Yazinski floor; López–Stoll unrefereed
+  equality lead NOT consumed).
 
 ## Gate status
 
-- wiki lint (math) clean on this node's pages (two upstream desc-length
-  note families remain on wall/ pages — not this pen); tools ledger
-  --check clean; tools reflint clean; route main.py green end-to-end
-  with the new leg; all sixteen util probes green from their filed
-  homes. Node battery scheduled to completion before the review
-  fingerprint (see audits page addendum for the token).
+- Display-gate clean (offending 0 after repairs); wiki lint (math) —
+  verify at each battery run; tools ledger --check / reflint per
+  battery; route main.py green (untouched this filing — (T14) is
+  util-probe evidence by design); all twenty util probes green from
+  filed homes. Battery-before-fingerprint discipline per the audits
+  page standing addendum.
 
 ## Citations ground (read live every PREPARE; last-read state)
 
-- L315 proved/2; L260/L261 proved/2; L582 proved/2; **L647 proved/1**
-  (live ledger row; the NODE.md pointer still reads 0 — flag to parent
-  on the outbox, only the spawner repairs NODE.md; L647 carries the
-  Φ = n_min + Γ factorization and the claim clause that walls D3(v));
-  L321, L683 (kernel triple), L325, L146, L147, L577 proved/1;
-  L565–L568, L686, L690–L692 proved/0; L528 open.
-- Composition legality: DICT/N1, the Ψ2 display,
-  mantissa_center_dictionary, gap_a's corner laws and Theorems B/D′/W′
-  are in-area tier-0 rows of the parent's/sibling's chains — composed
-  at tier 0, never claimed above; everything load-bearing re-derived
-  in-route (MAC from the return-exponent lemma; the value laws in
-  (T13)).
-- Seed pointer notes: NODE.md "leads UNDER the route" vs anatomy —
-  corpus law wins, everything files on the route page + evidence.
+- L315 proved/2; L260/L261 proved/2; L582 proved/2; **L683 proved/2**;
+  L647 proved/1 (NODE.md pointer stale at 0 — flagged, received);
+  L321, L325, L146, L147, L577, **L268 (chi-completeness — (T14-CRE)'s
+  carrier)**, **L11 ((3) — the weld's second banked row)**, L34 all
+  proved/1; L565–L568 proved/0; L528 open.
+- Composition legality: DICT/N1, gap_a's corner laws and banked door
+  additions (return system, valuation laws), band_deficit_partition's
+  TRANSFER/THEOREMs, ledger_census_power_saving's escape clock are
+  in-area tier-0 rows — composed at tier 0, never claimed above;
+  L260/L261/L268/L11 consumed at their live tier-1/2 rows as cited
+  ground, never re-proved.
 
 ## Race and fleet posture
 
-- gap_a races GAP A on the same door. Cross-lane packaging now on the
-  page: (T13)'s two-lane record (one residual object, two lanes); the
-  deficit lemma identifies gap_a's (1′) with this route's odd-run
-  disjunct — flag in the outbox for the parent's cross-lane routing.
-- **Owed at COMMIT:**
-  1. Outbox one-liner covering BOTH the recovered interrupted product
-     (shift-branch rate law, MAC/MAC-r, the exact wall, the census
-     extension — its line was never posted) and this swing's product
-     ((T10), the deficit/(1′) identification, the burst corollary, the
-     multi-onset census), with the lane-pricing read-back.
-  2. The corroboration-record radio to the parent (`--parent`): (T13)'s
-     two-lane statement + the deficit/(1′) cross-lane identification +
-     the L647 NODE.md stale-pointer note (row moved 0→1 live).
-  3. NO re-send of 28E02A4C/F2A354D7 (received; adjudication sequenced
-     behind (T6)'s verify cycle at the parent's pen). No root radio:
-     no breakthrough flag — both records and the audit concur the
-     headline files at corollary grade.
-- Full battery: run to completion at this review (see gates); COMMIT
-  re-verifies the fingerprint command as recorded.
+- gap_a races GAP A on the same door; no bar-passing landing by either
+  lane; the OR-race continues. Cross-lane products this pen has posted:
+  the (T13) two-lane record, the deficit/(1′) identification, and now
+  the gap_a creature-note coordinate defect (17/27 is odd-letter
+  density, not block density; proposed replacement text staged) — all
+  at the parent's routing pen.
+- **Radioed to the parent (95D2680D):** the gap_a coordinate defect
+  (P1), the frozen-seed pin death + walling bricks for the door, the
+  clause-4 threshold reading (p* exactly creature-safe — the creature
+  test is threshold-DETERMINING), and the literature coordinates
+  (Lagarias PC / Monks–Yazinski / López–Stoll audit lead).
+- **Owed at COMMIT:** the outbox one-liner (the (T14) filing, the pin
+  death, the threshold constraint, the Lagarias-PC address, GAP B open,
+  lane pricing read-back). NO root radio: no breakthrough — all three
+  records and the audit concur (routing information, zero bar
+  movement). Do NOT re-send the pool8 lots ((T6), (T1)+(T3) in
+  flight); the (T8) door adjudication fires at the parent's pen when
+  pool8's lot (e) lands.
 - Lane pricing (earmark read-back owed on every COMMIT outbox line):
-  tranche $1,500; observed burn this swing ≈ $30 through REVIEW's
-  filing (detached seats: ATTACK ≈ $9, CONVERGE/RESOLVE well under
-  their lines) against a ~$236 priced ceiling — the tranche supports
-  many more iterations; carry the observed figure and re-price each
-  PLAN.
+  tranche $1,500; prior swing ≈ $101; this swing's detached chain ran
+  ATTACK ≈ $7 (codex), CONVERGE/RESOLVE within lines; REVIEW is the
+  heavy seat again (filing + audit + battery). Re-price each PLAN.

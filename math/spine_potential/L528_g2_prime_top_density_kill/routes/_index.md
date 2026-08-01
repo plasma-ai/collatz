@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T23:18:58Z
+updated: 2026-08-01T01:23:01Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -154,7 +154,13 @@ off the 2-adic seed; (T8) prices the target; (T9) measures all-odd
 survival, the deficit lemma makes (1') combinatorial; (T10) prices
 repeated block factors; (T11) the integer branch, shift rate, and
 exact wall; (T12) MAC-r, the excess law, the burst subclass kill;
-(T13) the two-lane record. GAP B stays open: bar clause 1 unmet.
+(T13) the two-lane record; (T14) the all-odd tree's exact local law
+(sixteen live cells, three dead cells), the frozen-seed digit pin
+filed dead at its exact wall (the surviving obligation welded to
+L260's aperiodic bulk; the (CC) reopening is Lagarias's Periodicity
+Conjecture restricted), and the creature geometry of p* (the
+threshold is exactly creature-safe, with no slack to trade).
+GAP B stays open: bar clause 1 unmet.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/h2_conditioned_spray_dock/_index|h2_conditioned_spray_dock/]]: Open route (map-lead): dock the H2-cap door onto the floor program's
 spray residual, with H2's finite anchor-type alphabet as the pinning

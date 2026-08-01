@@ -177,7 +177,95 @@ The fingerprint token was never computed at REVIEW: the seat ran the full
 node battery to completion-or-bust before fingerprinting (per this ledger's
 standing addendum rule) and the step boundary killed both the battery and
 its watcher first — the same failure shape recorded once before on this
-ledger. Recorded at COMMIT: (a) the tracked surface at commit time is
+ledger.
+
+## 126.2
+
+- **Model:** Claude Fable 5 (claude-fable-5), Claude Code REVIEW session
+- **Timestamp:** Sat Aug 1 01:17:24 UTC 2026
+- **Iteration label:** 126.2
+- **Central claim audited:** the (T14) composite the iteration's filings lean
+  on — (T14-LAW) the all-odd tree's forced-shift closed form
+  `u_j ≡ −3^{−(D_j+d)}(3^d X_j + 3^d − 2^d) mod 2^{d+1}` with its sixteen
+  live-cell table, (T14-DEAD) the three dead cells, the frozen-row
+  tautology/wall (C1's window law `W_j = 2^ℓ − 1 − u_j` under the `n_j ≥ 1`
+  hypothesis + C2's exact wall for the growing D-residue pin), (T14-DEF)'s
+  deficit-reset corroboration, and (T14-CRE)'s creature geometry (`p*` is the
+  exact supremum of plus-lane gap-one creature densities, via banked L268(a)
+  tier 1; the C8 creature is low-lift but NOT gap-one, block density
+  8/9 > p*, subcritical exactly by `2^26 < 3^17 < 2^27`).
+- **Verdict: SURVIVED** — not refuted by this pass. Reason: a FOURTH
+  mechanism written in this seat (`tmp/review/rv14_audit.py`: all-odd tree
+  discovered by pure orbit-parity simulation over every refinement candidate,
+  transport `X' = X + 3^D u` spot-verified by 788 full orbit runs; no carry,
+  no Γ, no closed form in the discovery loop) printed
+  `REVIEW T14 AUDIT PASS: checks=118257 edges=21982 width@120=241
+  maxD2@120=64 live_cells=16/16 dead_hits=10751 orbit_verifs=788
+  frozen=[4, 3, 2] b61: k2=43 c=162bits x0=168bits`, exit 0. Every one of
+  21,982 tree edges (equal to RESOLVE's transition count on an independent
+  build) matches (L)'s closed form and the staged table verbatim; all 16 live
+  cells observed live; 10,751 dead-cell candidates all carry s = 1; the
+  frozen tautology, deficit-reset law, and window law hold at every edge; the
+  census cross-check (width 241, max depth-2 count 64 at 120 blocks)
+  reproduces (T9) exactly; the literal seeds' strict terminal frozen counts
+  [4,3,2] reproduce with (L) checked against raw seed digits per block; the
+  [1]^∞ and [2]^∞ fixtures come out exactly (s = 0 at block 0 then s = 1
+  forever on [2]^∞ — R3's "N ≥ 1" scope confirmed); C8's word is realized as
+  a positive cycle at c = 2^27 − 3^17 = 5077565 by literal T_c orbit closure
+  (L268(a) consumed at its live tier-1 row, statement re-read this session);
+  a FRESH gap-one plus-lane creature witness at b = 61 blocks — beyond the
+  staged 1..60 sample — closes its literal cycle at k2 = 43 (density
+  43/61 < p*, maximality confirmed: k2 = 44 would be supercritical); the twin
+  {5,7,10} sits at density 1 > p* with d(W) < 0 matching c < 0; and my
+  mutation tooth fires (deposit deleted ⟹ the u = 0 slice moves from odd
+  admissible anchors to even anchors only). Before the machine run, the whole
+  sixteen-cell table was re-derived BY HAND at this seat from (L): the four
+  congruence forms are u ≡ 1−X (d=1, D even) and X−1 (d=1, D odd) mod 4,
+  u ≡ 3−X (d=2, D even) and 1−3X (d=2, D odd) mod 8 — every live entry and
+  every dead entry matches. Two calibration notes: (a) my first run failed on
+  MY root convention (n_0 = 1, the (T9)/(ALL-ODD-n) convention) against the
+  drafts' n_0 = 0 — under n_0 = 1 the borrow form holds at j = 0 too, which
+  CONFIRMS that the true hypothesis on the window law is `n_j ≥ 1` exactly as
+  the P2 filing instruction states it; the break was mine, not the chain's.
+  (b) My first live-cell count (13) was my own arithmetic error (16 is
+  correct: 3+3+3+2+1+3+1). The three records agree with each other and with
+  this pass; every rung honest (candidate proof / computational evidence /
+  proved-for-finite-exact-computations / heuristic, tier 0 throughout except
+  where banked rows are cited at their live tiers); the chain's own verdicts
+  — Leg 1 MET, Leg 2 outcome (c) exact wall, Leg 3 MET at scoped level, GAP B
+  OPEN, lane NOT walled, no breakthrough — are exactly what the artifacts
+  support.
+
+### Addendum (COMMIT seat, same run)
+
+The fingerprint token was never computed at REVIEW: the seat started the
+full node battery EARLY (per this ledger's standing addendum rule) and the
+step boundary still killed both the battery and its watcher mid-run — the
+THIRD occurrence of this failure shape on this ledger; the 75-leg
+branch-wide evidence sweep does not fit any single seat's budget beside a
+filing-heavy review. Recorded at COMMIT: (a) the tracked surface at commit
+time is byte-identical to what REVIEW filed and audited — `git status`
+shows the identical five modified files and five untracked paths, and no
+tracked file moved after REVIEW's last write (the orphaned battery legs
+write scratch and self-regenerating probe outputs only; none shows as
+modified); (b) the battery's partial run covered every cheap gate green —
+tools ledger, wiki update+lint on all three roots, ledger --check, reflint,
+display-gate (offending 0 after REVIEW's six truncation-marker repairs) —
+plus 24 of 75 branch-touched evidence legs, 293 pass markers, ZERO
+unexpected failures; REVIEW had separately run the route's own gates green
+(all four new (T14) probes from their filed homes, memory lint, node
+lint.sh); (c) the audited-state token computed at COMMIT over this
+unchanged surface, with the exact recorded command run from the worktree
+root with
+`NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_b/.fractal/main.collatz.g2p.gap_b`:
+`79a849280e4889c576020b87939d4fecdfb8fc7c`. No REVIEW-time token exists, so
+the finish gate reads this review as stale BY RULE — no effect this run:
+the completion requirements are unmet (GAP B open, not walled, no stop
+order) and the node does not finish. Standing note for the next REVIEW,
+sharpened by three occurrences: fingerprint after the route-local gates
+(display-gate + own probes + lint) and let COMMIT own the full battery —
+the battery-to-completion-then-fingerprint sequence has now failed the
+step budget every time it was attempted. Recorded at COMMIT: (a) the tracked surface at commit time is
 byte-identical to what REVIEW filed and audited — `git status` shows the
 identical seven modified files and eleven untracked paths, and nothing ran
 in between (the orphaned battery legs write only to scratch/temp; no

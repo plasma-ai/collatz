@@ -7,114 +7,118 @@ desc: >
 tags: []
 sources: []
 created: 2026-07-31T15:24:42Z
-updated: 2026-07-31T15:24:42Z
+updated: 2026-08-01T01:40:00Z
 ---
 
 # frontier
 
-## The open theorem (GAP B, sharpest current coordinate: the bounded deficit)
+## The open theorem (GAP B, sharpest current coordinates)
 
-The residual enemy, exactly (route page, post-(T10)–(T13)): a
-positive-integer, corner-confined, divergent orbit whose tail is all-odd
-and shift-silent (D1's integer branch — the word IS the realizer's own
-orbit word), whose MAC profile has mean ≤ A_* = 1/(2−log₂3) ≈ 2.40942
-with excess E_j = k_j − p*·j → ∞ (EX-sum), bounded burst score (BURST),
-and bounded repetition tape ((T10): every repeated factor has tape length
-O(1) once h·N_P ≤ ρ_j). The word-side pinch is ONE statement in three
-coordinates: (T8)'s odd-run-window disjunct (`t_j ≠ 0` i.o.) = gap_a's
-reopening condition (1′) (word-uniform cylinder-minimum lower bound) =
-the bounded deficit (the deficit lemma: the deficit IS the terminal
-zero-shift run's tape length). Measured constant: c ≤ 24 through 600
-blocks at the origin, [4, 15] across the 7 surviving random onsets
-(113/120 go extinct). What is missing: any pointwise mechanism forcing
-`t_j ≠ 0` on high-density all-odd continuations from every onset — the
-+1's pressure shows in the censuses but no identity yet converts it into
-a quantifier over all onsets and horizons.
+The residual enemy, exactly (route page, post-(T14)): a positive-integer,
+corner-confined, divergent orbit whose tail is all-odd and shift-silent
+(D1's integer branch), balanced MAC profile (mean ≤ A_*, excess → ∞,
+bounded burst, bounded repetition tape). The word-side pinch is ONE
+statement in FOUR coordinates now: (T8)'s odd-run disjunct (`t_j ≠ 0`
+i.o.) = gap_a's (1′) = the bounded deficit (deficit lemma; measured c ≤ 24
+at origin, [4,15] on surviving onsets) = **the (T14) Γ coordinate: no
+APERIODIC supercritical gap-one low-lift word has `Γ² ∈ Z_{<0}`**, where
+the eventually-periodic face is BANKED ((T14-WELD): L260 T1/T2 tier 2,
+L11(3) tier 1; periodic words are never critical, by parity), and
+per-index obstructions are impossible in principle ((T14-PIN): every
+prefix cylinder is a full residue class — any kill must be a genuine
+limit statement in j).
 
-The prior capital-coordinate form stands unchanged on the route page
-(limsup (K+3X)/n < c*); the capital obstruction (the undecided capital-2
-cell, the zero-gain family) is untouched.
+**The reopening (CC)** — `Γ² ∈ Z ⟹ Γ² = Γ^R` on aperiodic supercritical
+words — is, at rational generality, verbatim the open inclusion of
+**Lagarias's Periodicity Conjecture (1985)**. Published floor:
+Monks–Yazinski 2004 (peer-reviewed) = the p* floor at rational
+generality. Unrefereed equality claim: López–Stoll arXiv:2101.12747
+Thm 1 — if sound, the strictly-supercritical integer branch dies at
+rational generality and the enemy pinches to the exactly-critical shell
+`liminf p_j = p*`.
+
+**The threshold has no slack ((T14-CRE), the creature geometry):** p* is
+EXACTLY the supremum of plus-lane gap-one creature densities (via banked
+L268(a) tier 1; sup not attained; densest constructed witness 39/55, and
+the audit added one at 61 blocks). A density kill at `p* − ε` is
+creature-refuted with a constructible witness; the twin realizes density
+1 on the same class; any kill must spend sign(c). The gap-one hypothesis
+is load-bearing: the C_8 creature is low-lift but NOT gap-one (block
+density 8/9 > p*; subcritical exactly by `2^26 < 3^17 < 2^27`).
+
+**Why every fence-legal instrument has walled (diagnosis, heuristic
+rung):** high-density words number `2^{H(p*)k}`, the all-odd constraint
+is one balanced bit per block, so a first-moment count decays like
+`2^{−0.1306k}` — the truth here is a counting truth and the fence forbids
+counting. The missing theorem must be pointwise, sign-consuming,
+non-covariant, on the growing carry state — cross-completion by nature
+(per-index identities live in one completion at a time).
 
 ## Next pose material
 
-1. **The (1′)-sharp / bounded-deficit target** (route (T9) appendix):
-   prove `n_min(w|_j) ≥ 2^{N_j − c}` on high-density all-odd corner
-   words — equivalently bounded zero-shift-run tape — from every onset.
-   The deficit lemma makes it combinatorial; the multi-onset census
-   makes the evidence onset-diverse; N5 still bounds ambition (the
-   mechanism must consume NT or the margin account; (BUD) shows the
-   budget coordinate alone is information-free exactly on the enemy
-   branch). Both (T10) and BURST are vacuous on the surviving balanced
-   class — a genuinely new invariant is needed, not a sharper run law.
-2. **(T10) summation question** (recorded, unsettled): whether the
-   repetition price can be summed over disjoint repetitions to a density
-   statement without an aggregate step. First look says no (the bound is
-   per index and ρ_j grows); not pushed.
-3. The zero-run price observation (RESOLVE's frontier note, heuristic
-   grade, NOT staged): a SUBcritical zero-shift run of R blocks forces
-   `log₂U_j > 1 + (λ−1)(p*R − κ)` — vacuous on the enemy (whose terminal
-   run is supercritical); adjacent to the R4 capital-ledger brick, check
-   the brick fence before any use.
-4. The beta-stream pricing thread stands (route (T3b) R2) — untouched;
-   red fixtures ν = 1 and ν = −5.
+1. **The López–Stoll Thm 1 audit** (route "What would sharpen this" item
+   5): kill-first — their Section 6 argument against L261's Theorem Z
+   machinery (three-distance, CF ladder; the corpus owns the tools). If
+   it verifies: the strictly-supercritical integer branch dies at
+   rational generality (huge ground, and the enemy pinches to the
+   critical shell). If it refutes: filable ground either way. This is
+   the sharpest tool-matched item on the board.
+2. **The exactly-critical shell** `liminf p_j = p*`: even assuming
+   López–Stoll, the shell remains — and Monks–Yazinski pins every
+   rational divergent trajectory from below at the same shell. A pose
+   about the shell must consume NT or the margin account (N5) and
+   respect the zero-exponential-margin diagnosis.
+3. **(1′)-sharp / bounded-deficit target** stands as the combinatorial
+   form (deficit lemma; (T14-DEF) corroborates from the Γ side).
+4. The beta-stream pricing thread ((T3b) R2) — untouched; red fixtures
+   ν = 1 and ν = −5.
 
 ## Settled negatives (never re-walk; filed on the route page)
 
-- **(D3v) DEAD as an insertable lemma** — "divergence forces Φ_j → ∞" IS
-  L647's (tier 1) equivalent formulation of the corner nonexistence
-  target; walling brick L647's claim clause. Reopening: a value
-  coordinate not automatically bounded by the finite bank, or a direct
-  proof of L647's repulsion side.
-- **BUD is information-free on the integer branch** — Φ = n + Γ with
-  Γ_∞ < ∞ automatic from the finite bank on an L647 package; the budget
-  instrument cannot price the enemy branch. The convergence hypothesis
-  is mandatory: on the bare all-depth-one word Γ_j = (4/3)^j − 1 → ∞
-  (realizer 1) — the standing fence for any composition on the bare
-  word class. Two classes kept distinct everywhere: "binary-depth
-  gap-one word" vs "L647 package".
-- **The naive 3-adic ledger is dead** (a_i ≥ 2 ⟹ Y_{i+1} ≡ 1 mod 9, no
-  cumulative cost; prose judgment, fixed-modulus fence) and
-  **fixed-arity S-unit compression is dead as stated** (arity grows
-  with hop count; prose judgment, reopening recorded in the route's
-  obstruction materials).
-- **BURST/(T10) novelty scope**: the mechanism is gap_a's Theorem
-  B(B1/B2) valuation drain + Theorem D′ summable correction — banked on
-  the sibling's page. BURST files only as the P = (2,1) case of
-  (T10-PRICE) at corollary grade. Never re-claim it as a new mechanism.
-- **(T10) does NOT reopen W′'s bounded-reset class**: (1′) demands a
-  bound on the WORD's cylinder minima; (T10) bounds a REALIZED orbit's
-  value. Do not file it as satisfying (1′).
-- Balanced adaptive {2,3} profiles with bounded 2-runs survive BURST and
-  (T10) alike (bounds vacuous once hN_P ≤ ρ_j; ρ_j → ∞ on every NT
-  word) — the exact live frontier, not a dead route.
-- Prior negatives stand: (T7) R3→(C-cage) transport dead; the (T6)
-  identity supplies no frequency theorem; no M2-vs-N3 squeeze (EX-one IS
-  the one inequality; only the LEDGER upgrades it to unbounded excess);
-  W-bounding is an identity; capital-conditioned laws never reach (H);
-  twin mirror ledger cannot bite; one-hop census transitions
-  fence-illegal; bounded horizons, periodic cores, finite-modulus
-  surrogates — brick-excluded.
-- The density ceiling in the census is NOT a hard 1/2: 251/500 = 0.502
-  at 500 blocks; honest language is "fluctuates about 1/2 + o(1), far
-  below p*". Never file a hard-cap reading.
+- **The frozen-seed digit pin is DEAD ((T14-PIN), theorem-grade wall):**
+  at the frozen row the all-ones window condition is a TAUTOLOGY (implied
+  by the block map's own integrality); wider moduli are contaminated by
+  the next deposit at exact valuation ℓ_j; grouping recovers the prefix
+  cylinder (banked mod-2^k brick). Reopening = (CC) on aperiodic
+  supercritical words, nothing weaker.
+- **No finite-index obstruction on the integer branch** (proved) — any
+  non-realization proof is a limit statement; per-index contradictions
+  are impossible in principle.
+- **Real-completion salvage dead**: y = x+5 block laws turn EXPANDING at
+  the M2/p* crossing (x = −5 is the depth-2 block's fixed point — the
+  ν = −5 fixture); the +1's positive deposit supports growth there.
+- **Escape clock redundant on this pinch**: a lower bound removes no
+  profile; every finite prefix cylinder is unbounded above.
+- **GAP B's "i.o." form is FALSE without the density hypothesis** (the
+  n = 1 branch is a genuine infinite frozen all-odd path) and the density
+  form is FALSE without gap-one (the C_8 creature at 8/9 > p*). Both
+  hypotheses are load-bearing; any pose weakening either is dead on
+  arrival.
+- Prior negatives stand: (D3v) dead by L647's claim clause; BUD
+  information-free on the integer branch; naive 3-adic ledger dead;
+  fixed-arity S-unit dead; (T10)/BURST vacuous on the balanced class;
+  (T7) transport dead; no M2-vs-N3 squeeze; capital-conditioned laws
+  never reach (H); twin mirror ledger cannot bite; one-hop census
+  transitions fence-illegal; bounded horizons / periodic cores /
+  finite-modulus surrogates brick-excluded; density ceiling is not a
+  hard 1/2.
+- The first-moment count is the L545(d)/bar-clause-2 forbidden step —
+  recorded as heuristic diagnosis only, never a step.
 
 ## Staged promotion candidates (next PLAN prices; leaf mints nothing)
 
-- **(T10) the repetition price** — candidate proof, five teeth + three
-  independent code paths (repetition_price, resolve_probe,
-  pin_mac_probe), the +2 pin sharpening verified tight on literal
-  orbits. The single most reusable object of the bank (both banked run
-  laws are special cases; whole plus lane; twin-exact escape branch).
-  Mature for a verify child.
-- **The corner reduction bank (T11)+(T12)** — D1/D2/BUD/D3(v),
-  MAC/MAC-r, the excess law, BURST: candidate proofs, 14/14 teeth,
-  triple-checked in-chain (fresh drivers + disjoint verification paths
-  + hand re-derivations). Mature as a package; promotion rides with
-  DICT/N1's fate (parent's chain).
-- **The deficit lemma + (1′) identification** — candidate proof; makes
-  the route's sharpest coordinate combinatorial; flag to the parent as
-  cross-lane packaging (gap_a's (1′) is the same statement).
-- Held back: (T9) rate/extension/multi-onset tables (computational
-  evidence — ground, never promotable); the zero-run price (heuristic);
-  (T6) identity staging unchanged (parent sequenced its verify cycle
-  ahead of the (T8) retune — do not re-send).
+- **(T14-LAW) + (T14-DEAD)** — the sixteen-cell all-odd local law and
+  the three dead cells: candidate proof, FOUR agreeing code paths
+  (deposit-recursion, per-letter-series, MASTER-as-definition, and the
+  review seat's pure orbit-parity simulation — 21,982 edges, zero
+  disagreements, all 16 live cells observed), with the census
+  cross-check exact. The most reusable new coordinates object.
+- **(T14-CRE)** — the creature geometry of p* (threshold-determining
+  constraint): candidate proof over banked L268(a), 60+1 witnesses by
+  literal orbit closure. Cross-lane value (gap_a's creature note carries
+  the coordinate defect this found).
+- **(T14-WELD)** — the eventually-periodic weld (candidate proof;
+  corroboration of L260/L11 in Γ coordinates; 66-pair battery).
+- Standing candidates unchanged: (T10); the (T11)+(T12) bank; the
+  deficit/(1′) identification. (T6) and (T1)+(T3) are IN pool8's verify
+  docket — do not re-send.

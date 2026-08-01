@@ -7,12 +7,18 @@ desc: |
   survival, the deficit lemma makes (1') combinatorial; (T10) prices
   repeated block factors; (T11) the integer branch, shift rate, and
   exact wall; (T12) MAC-r, the excess law, the burst subclass kill;
-  (T13) the two-lane record. GAP B stays open: bar clause 1 unmet.
+  (T13) the two-lane record; (T14) the all-odd tree's exact local law
+  (sixteen live cells, three dead cells), the frozen-seed digit pin
+  filed dead at its exact wall (the surviving obligation welded to
+  L260's aperiodic bulk; the (CC) reopening is Lagarias's Periodicity
+  Conjecture restricted), and the creature geometry of p* (the
+  threshold is exactly creature-safe, with no slack to trade).
+  GAP B stays open: bar clause 1 unmet.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-07-31T23:05:54Z
+updated: 2026-08-01T01:23:01Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event
@@ -1334,6 +1340,392 @@ on.
 values; LET/DROP/ODD/RUN rows exact) and are cross-checked mod 9 (4,095
 V3 rows) in `evidence/util/resolve_probe.py`.
 
+## (T14) The all-odd tree's exact local law, the frozen-seed pin's exact wall, and the creature geometry of `p*`
+
+(T9)'s census is a tree because the dynamics does not close at any fixed
+modulus. This section writes down the tree's **exact local law** — pointwise,
+per index, at growing precision — files the frozen-seed digit pin as a failed
+approach with its exact wall, welds the surviving obligation to banked
+ground, and pins the one threshold at which a density kill can live. It adds
+no kill: it supplies coordinates, corroborates the deficit lemma from a
+second direction, and closes a posed mechanism.
+
+### Coordinates
+
+At the boundary after `j` gap-one blocks write `N_j = SUM_{i<=j}(d_i+1)`,
+`D_j = SUM_{i<=j} d_i`, `n_j` for the minimal representative of the prefix
+cylinder (root convention `n_0 = 0` at the empty prefix, so `n_j >= 1`
+exactly from `j >= 1`; (T9)'s (ALL-ODD-n) uses the `1 +` base at the origin
+onset — same classes, shifted digit bookkeeping at the root edge only), and
+
+    X_j := (3^{D_j} n_j + c_j)/2^{N_j}   in Z
+
+for the **minimal representative's anchor** — the value the minimal
+representative reaches after `N_j` shortcut steps. `X_j` need NOT be odd:
+`n_j` realizes only the first `N_j` letters, so the letter at position `N_j`
+is unconstrained for it. The refinement to the next block is
+`n_{j+1} = n_j + 2^{N_j} u_j`, `0 <= u_j < 2^{d_{j+1}+1}`, with DICT/N1's
+splitting `u_j = t_j + 2^{d_{j+1}} s_j`; (T6) reads the gap bit `s_j`
+(`b_j` even iff `s_j = 1`), so **all-odd is exactly `s_j = 0` at every block**.
+
+### (T14-LAW) The forced shift, and the complete surviving-cell table
+
+**Statement (rung: candidate proof awaiting adversarial audit).** Appending a
+gap-one block of depth `d in {1,2}` forces
+
+    u_j == -3^{-(D_j+d)} (3^d X_j + 3^d - 2^d)   (mod 2^{d+1}).                (L)
+
+`u_j` therefore depends on `X_j` only mod `2^{d+1}` and on `D_j` only mod 2,
+because `3^2 == 1 (mod 8)`. Keeping the cells with `s_j = u_j >> d = 0` gives the
+complete local law of the all-odd tree (sixteen live cells):
+
+| `X_j mod 8` | `d=1`, `D_j` even | `d=1`, `D_j` odd | `d=2`, `D_j` even | `d=2`, `D_j` odd |
+|---:|---:|---:|---:|---:|
+| 0 | `u=1` | dead | `u=3` | `u=1` |
+| 1 | `u=0` | `u=0` | `u=2` | dead |
+| 2 | dead | `u=1` | `u=1` | `u=3` |
+| 3 | dead | dead | `u=0` | `u=0` |
+| 4 | `u=1` | dead | dead | dead |
+| 5 | `u=0` | `u=0` | dead | `u=2` |
+| 6 | dead | `u=1` | dead | dead |
+| 7 | dead | dead | dead | dead |
+
+*Proof of (L).* MASTER gives `3^{D_j} n_j + c_j = 2^{N_j} X_j`. Substituting
+`n_{j+1} = n_j + 2^{N_j} u_j` into `3^{D_{j+1}} n_{j+1} + c_{j+1} == 0
+(mod 2^{N_{j+1}})` and using L647's deposited-carry recursion
+`c_{j+1} = 3^d c_j + 2^{N_j}(3^d - 2^d)` cancels `2^{N_j}` and leaves
+`3^d X_j + 3^{D_j+d} u_j + 3^d - 2^d == 0 (mod 2^{d+1})`, which is (L). The
+table is the finite evaluation of (L) over the cells; in closed congruence
+form the four columns are `u == 1 - X (mod 4)`, `u == X - 1 (mod 4)`,
+`u == 3 - X (mod 8)`, `u == 1 - 3X (mod 8)`. QED
+
+**Three exact readings.**
+
+1. `u_j` is **odd iff `X_j` is even**: the minimal representative's own next
+   letter is even where the word demands odd, and the correction flips the seed
+   bit at position `N_j`.
+2. `u_j = 2` iff `X_j == 1 (mod 4)` and `d = 2`: the letter at `N_j` is right but
+   the run length is wrong (`X_j == 1 mod 4` makes `S(X_j)` even), so the
+   correction flips the bit at `N_j + 1`.
+3. `u_j = 0` iff `X_j` is odd **and** block-admissible (`X_j == 1 (mod 4)` for
+   `d=1`, `X_j == 3 (mod 8)` for `d=2`). These four rows are exactly the `u_j = 0`
+   slice of the table — i.e. the four-row local pin table in (T14-PIN)'s
+   obstruction materials covers **only the frozen row**, and the full all-odd
+   law is strictly larger.
+
+### (T14-DEAD) The dead cells
+
+**Statement (rung: candidate proof; the census counts are computational
+evidence).** No all-odd continuation of either depth exists from
+`X_j == 7 (mod 8)` (either `D_j` parity), from `X_j == 4 (mod 8)` with `D_j` odd,
+or from `X_j == 6 (mod 8)` with `D_j` even. Hence an infinite all-odd low-lift
+gap-one word never visits those three cells.
+
+*Proof.* The "dead" entries of (T14-LAW)'s table. QED
+
+**What it does NOT do, stated loud.** These cells are avoidable, and the relaxed
+automaton in `X mod 8` still admits cycles — the banked mod-`2^k` relaxed-automaton
+brick is untouched. (T14-DEAD) supplies pointwise coordinates, never a
+contradiction, and no aggregate count over cells is taken anywhere.
+
+### (T14-DEF) The shift/deficit reset, and why it is the deficit lemma again
+
+**Statement (rung: candidate proof).** With `deficit_j := N_j - bitlength(n_j)`:
+
+    u_j != 0  ==>  n_{j+1} >= 2^{N_j}  ==>  deficit_{j+1} <= d_{j+1} <= 2,
+    u_j = 0   ==>  deficit_{j+1} = deficit_j + (d_{j+1}+1).
+
+So the deficit **is** the tape length of the terminal zero-shift run, up to an
+additive `<= 2`.
+
+**Bearing.** This is the banked **deficit lemma** of this route's (T9) appendix,
+reached from the Γ/minimal-anchor direction instead of the combinatorial one —
+free corroboration on a second code path, not new ground. Cite the deficit lemma.
+The consequence is the standing one: a positive-integer realizer needs an
+**infinite** terminal zero-shift run, and by reading 3 above that run is a genuine
+divergent low-lift gap-one positive orbit — so "no infinite zero-shift run" is the
+original problem, not a reduction of it. That is the same wall the frozen-seed
+digit pin hit, stated in the tree's coordinates.
+
+### (T14-PIN) The frozen-seed digit pin: failed approach, and the exact wall
+
+**Ladder rung: failed approach with its obstruction; the identities and the
+wall lemmas are candidate proofs awaiting adversarial audit; Tier 0.**
+
+The posed mechanism (a full-force swing at bar clause 1). For the normalized
+plus carry `Γ_j = c_j/3^{D_j}` (L647's CONVENTIONS; the deposit recursion
+`c_{j+1} = 3^d c_j + 2^{N_j}(3^d - 2^d)` is *derived* from MASTER plus the
+word structure, not assumed), exactly:
+
+    v_2(Γ_{j+1} - Γ_j) = N_j ,        ν = -Γ_∞  in Z_2 ,
+
+so a frozen positive seed — a positive integer realizer `n`, all later shifts
+silent — demands `Γ_∞ = -n`: the carry's `Z_2` digit tail is eventually ALL
+ONES while its real limit is strictly positive (every deposit is positive —
+the sign site). With full block width `ℓ = d_{j+1} + 1`, the exact window
+integer is
+
+    W_j = 2^ℓ - 1 - u_j      (j >= 1; at j = 0 the no-borrow form W_0 = 2^ℓ - u_0),
+
+the borrow term being `2^{N_j} - n_j`, a genuine borrow exactly when
+`n_j >= 1`. The identity is the classical Bernstein–Lagarias inverse
+conjugacy in this route's block coordinates (see the literature block below);
+what is route-local is the complement-with-borrow window law and the exact
+reconciliation of normalizations: DICT/N1's `u_j = t_j + 2^{d} s_j`, (T6)
+reads `s_j` alone, and all-odd (`s_j = 0`) is strictly weaker than the
+all-ones Γ tail, which additionally needs the integer branch's shift silence
+`t_j = 0`.
+
+**The pin, and its wall — exact and threefold.** The proposal was: the
+all-ones window demand pins `3^{-D_{j+1}} mod 2^w` — hence `D_{j+1}` through
+the multiplicative order `2^{w-2}` of 3 — through a residue stream that a
+`{1,2}`-increment depth walk at density `>= p*` cannot follow. It is dead:
+
+1. **Tautology at the frozen row.** By the window law, `u_j = 0 ⟺ W_j = 2^ℓ - 1`;
+   and the all-one equation multiplied by the unit `3^{D_{j+1}}` is literally
+   the block map's own integrality condition
+   `3^d x_j + (3^d - 2^d) == 0 (mod 2^{d+1})` — the mechanism's target
+   condition is **implied by its own hypothesis** at every block. There is
+   nothing to refine.
+2. **Future contamination.** `(Γ_{j+h} - Γ_j)/2^{N_j}` has every deposit a
+   2-adic unit, so the tail after the current deposit enters at valuation
+   exactly `ℓ_j`: no modulus wider than the current block isolates
+   `3^{-D_{j+1}}`, and the growing order of 3 mod `2^w` is never reached.
+3. **Grouping recovers the cylinder.** Grouping `h` windows gives exactly the
+   length-`h` prefix-cylinder congruence, which the parity-vector bijection
+   satisfies for every finite word — the banked mod-`2^k` relaxed-automaton
+   brick in these coordinates.
+
+**No finite-index obstruction exists on the integer branch (rung: proved).**
+For every `j` the positive integers realizing `w|_j` form a full residue
+class mod `2^{N_j}` — an infinite set. Any non-realization proof must be a
+genuine limit statement in `j`; per-index contradictions are impossible in
+principle. The route's live coordinate is therefore the limit statement
+`u_j != 0` i.o. (= (1′) = the bounded deficit), unchanged.
+
+**Dead salvages (rung: failed approach for the uses; the identities are
+candidate proofs).** The real-completion identity at low-lift gap-one anchors
+(`y = x + 5`: `d=1` sends `y -> (3/4)y + 3/2`, `d=2` sends `y -> (9/8)y`; the
+`+1` is spent as a positive deposit; `x = -5` is the depth-two block's exact
+fixed point — the `ν = -5` red fixture) becomes EXPANDING exactly at the
+M2/`p*` crossing, so it supports growth rather than contradicting it. The
+ledger-census escape clock
+([[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/_index|ledger_census_power_saving]])
+is a lower bound while every finite prefix cylinder is unbounded above — it
+removes no profile.
+
+**Reopening condition, sharpened.** Prove the cross-completion coincidence
+
+    (CC)   Γ² ∈ Z   ==>   Γ² = Γ^R
+
+on APERIODIC supercritical gap-one low-lift words, where `Γ²` and `Γ^R` are
+the deposit series' 2-adic and real limits ((T14-WELD) banks the
+eventually-periodic face). A per-index or finite-precision mechanism cannot
+do it (this wall); the missing theorem is a pointwise, sign-consuming,
+non-covariant restriction on the growing carry state that does not merely
+restate the nested cylinder or the finite support of `ν`.
+
+### (T14-WELD) The eventually-periodic face is banked; the hard core is aperiodic
+
+**Rung: candidate proof for the weld statement; corroboration of banked
+ground, NOT new ground.** Setting: the deposit series converges 2-adically
+always (increments at valuation exactly `N_j`), and in `R` exactly on
+supercritical words; `Γ^R > 0` strictly on the plus lane (every deposit
+positive) while a positive-integer realizer needs `Γ² = -n < 0`. So GAP B's
+integer branch in this coordinate is exactly: *no supercritical gap-one
+low-lift word has `Γ² ∈ Z_{<0}`* — and it follows from (CC).
+
+For an eventually-periodic gap-one low-lift word `w = u·v^∞` the two
+completions coincide unconditionally on supercritical tails: the finite-shift
+decomposition `Γ*(w) = Γ_u + (2^{N_u}/3^{D_u})·(-x*(v))`, with
+`x*(v) = K_v/(2^{N_P} - 3^{D_P})` the period map's fixed point, is BOTH the
+2-adic and the real limit, so `ν(w) = -Γ*(w)` is an explicit rational,
+strictly negative on the plus lane — no positive integer, indeed no positive
+rational with odd denominator, realizes `w`. This is exactly the banked
+ground read in Γ coordinates — L260 T1/T2 (tier 2: rigidity, and the
+supercritical sign theorem "even eventually") and L11(3) (tier 1) — cited,
+never re-proved; periodic words are never critical (`3^{D_P} != 2^{N_P}` by
+parity), so the trichotomy is exhaustive. Consequence, exact: **(CC) — and
+with it GAP B's integer branch in this coordinate — is equivalent to its
+restriction to APERIODIC supercritical words.** The route's wall and L260's
+honesty clause ("read the aperiodic bulk") are the same wall, welded.
+
+### (T14-CRE) The creature geometry of `p*`
+
+**(i) The `C_8` creature is low-lift but NOT gap-one (rung: proved).** Its
+27-letter cyclic parity word `001011011011011011011011011` has cyclic even runs
+`[1,1,1,1,1,1,1,1,2]` and cyclic odd runs `[1,2,2,2,2,2,2,2,2]`: **9 blocks, 8 of
+depth two**, so its depth-two BLOCK density is `8/9 = 0.8888...`, which is **above**
+`p* = 0.709511`. It is subcritical only because its mean gap is `10/9 > 1` —
+exactly `2^26 < 3^17 < 2^27` (block density `8/9 > p*` is the left inequality
+in gap-one coordinates; subcriticality is the right). The familiar number
+`17/27 = 0.6296...` is the ODD-LETTER density `D/N`, whose criticality
+threshold is `1/log2 3 = 0.630930`; it is not the depth-two block density and
+must not be compared against `p*`.
+
+**(ii) `gap-one` is what discharges the creature duty here (rung: proved).**
+GAP B's density form is stated on gap-one low-lift words. Relax gap-one by even a
+single gap of two and the `C_8` creature is a literal counterexample at depth-two
+density `8/9 > p*`. So the creature is excluded by the gap-one hypothesis, not by
+subcriticality — the hypothesis is load-bearing and may not be weakened.
+
+**(iii) `p*` is exactly the creature-safe threshold, and it is tight (rung:
+candidate proof for the two directions; computational evidence for the
+witnesses).** From the banked
+[[g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a) (cited, never
+re-proved: a word is realized by a positive cycle of `T_c` iff
+`sign(2^E - 3^r) = sign(c)` and `|2^E - 3^r|` divides `|c| R(W)`):
+
+* *No plus-lane creature reaches `p*`.* For `c > 0` every positive `T_c` cycle has
+  `2^N > 3^D`, hence on gap-one low-lift words its depth-two density is `< p*`
+  strictly.
+* *Every subcritical gap-one word IS a plus-lane creature.* Given a gap-one
+  low-lift word with `2^N > 3^D`, put `c = 2^N - 3^D`: it is odd and positive and
+  divides `c R(W)` trivially, so L268(a)'s criterion holds and a positive `c > 0`
+  cycle realizes that exact word.
+
+Hence the plus-lane gap-one creature family fills the whole subcritical region and
+`sup = p*`, **not attained**. Witnesses (verified by literal orbit closure and
+word match): 60 constructed gap-one plus-lane creatures, every one strictly below
+`p*`, the densest at `39/55 = 0.7090...` — within `4.2e-4` of `p*` — with
+`N = 149`, `D = 94`,
+`c = 6658797337875234031939788887132653648015943` (143 bits) and cycle start
+`4205534911418546635823137732141533509847958685` (152 bits).
+
+**(iv) The twin sits on the other side (rung: proved).** For `c < 0`, L268(a)
+permits positive cycles with `3^D > 2^N`: the realized `5 -> 7 -> 10 -> 5` is
+gap-one, one block of depth two, depth-two density `1 > p*`.
+
+**Consequence for the bar's creature and twin duties.** A density kill whose
+threshold is **exactly** `p*` discharges the creature duty for free on the
+gap-one class, because no plus-lane creature can reach it. A kill at any threshold
+`p* - eps` is **creature-refuted**, with an explicit witness constructible at
+every `eps` by the second bullet of (iii). And any such kill must spend `sign(c)`,
+since the twin realizes density `1` on the same word class. So M2's floor sits at
+the unique creature-safe location, and this route has **no threshold slack to
+trade**.
+
+### Sign, twin, ghost, creature, wall
+
+* **Sign site.** The `+1` enters (L) as the deposit `3^d - 2^d in {1,5}`, whose
+  oddness is what makes `u_j` a determined unit-scaled residue rather than free;
+  it enters (T14-PIN) as the strict positivity of every carry deposit (`Γ^R > 0`
+  on the plus lane against the demanded `Γ² = -n < 0` — on the twin the deposits
+  are negative and `-Γ_∞` positive is honest, which is why the twin's realized
+  cycle carries an all-ones tail without contradiction); and it enters (T14-CRE)
+  as `sign(c)` in L268(a), which is the exact site where the plus lane and the
+  twin part. Delete the `+1` and (L) degenerates to
+  `3^d X_j + 3^{D_j+d} u_j == 0`, whose `u_j = 0` solution is `X_j == 0`, killing
+  the odd anchors the class is about.
+* **Twin, and it is exact.** (T14-CRE)(iv): the twin's realized `5 -> 7 -> 10 -> 5`
+  is gap-one at density `1 > p*`, so nothing in (T14) transports to it as a kill —
+  and (T14-CRE)(iii) is the reason: L268(a)'s sign condition flips.
+* **L34 ghost.** The derivation begins at MASTER and prefix-cylinder integrality.
+  L34's constant-stride labels satisfy no cleared `3x+1` relation (`2*6 != 3*4+1`),
+  so they have no integral carry and no 2-adic seed cylinder; the ghost exits
+  before (L), with no word-statistics assertion used against it.
+* **Creature.** Handled at (T14-CRE), and handled *positively*: the creature is
+  what pins the threshold rather than what threatens it — provided the gap-one
+  hypothesis stays.
+* **Wall.** Everything above is pointwise on one arbitrary adaptive word at
+  growing precision: no periodic core, no fixed profile, no fixed-modulus closed
+  dynamics (each block consumes `d+1` bits of `X`'s precision while predicting the
+  next mod-8 residue needs more, which is exactly why (T9) is a tree), and no
+  aggregate or equidistribution step. L260/L261's adaptive aperiodic bulk is
+  **not** priced by (T14) — it supplies coordinates for that bulk, and says so;
+  (T14-WELD) identifies the surviving obligation WITH that bulk exactly.
+
+### What it does NOT do, stated loud
+
+(T14) proves no "infinitely often" event and no density ceiling. It does not
+reopen the frozen-seed digit pin: by reading 3 of (T14-LAW), an infinite
+zero-shift run is a genuine positive divergent orbit, so demanding one is the
+original problem. It takes no aggregate count. The first-moment estimate that
+makes the density form look easy — high-density words number `2^{H(p*)k}` with
+`H(p*) = 0.8694`, against a one-bit-per-block all-odd constraint that the tree
+shows is balanced, so a first-moment count decays like `2^{-0.1306 k}` — is
+recorded on this route only as a **heuristic**, and it is exactly the aggregate
+step bar clause 2 forbids and the `L545(d)` equidistribution brick excludes. Its
+only legitimate use is diagnostic: it says the density form is expected true with
+a wide margin, and that the missing theorem must be pointwise and
+sign-consuming — which is what (T14-PIN)'s reopening condition names.
+
+### Fence note (cheap to get wrong)
+
+The all-odd tree **always** contains the `n = 1` branch: all depth one, `u_j = 0`
+forever, `deficit = 2k - 1`. That is a genuine infinite frozen all-odd path, so
+GAP B's "infinitely often" form is **false** without the density hypothesis: the
+density hypothesis is exactly what excludes the trivial cycle. Any pose that
+drops or weakens it is dead on arrival.
+
+### Literature coordinates (web sweep, this chain; recorded facts, NOT consumed as steps)
+
+(i) The seed/carry correspondence is Bernstein–Lagarias's conjugacy `Φ` on
+`Z_2` (Canad. J. Math. 48 (1996) 1154–1169), whose per-letter series the
+block form of (T14-PIN)'s identity reproduces exactly. (ii) The aperiodic
+hard core of (CC) is, at rational generality, verbatim the open inclusion of
+**Lagarias's Periodicity Conjecture (1985)**: `Φ^{-1}(Q ∩ Z_2) = Q ∩ Z_2` —
+"no `x ∈ Q_odd` has an aperiodic parity vector" is unsolved; its truth
+implies no divergent trajectories at all. (iii) **Monks–Yazinski (Discrete
+Math. 275 (2004) 219–236, Thm 2.7b, peer-reviewed)**: a divergent `Q_odd`
+trajectory forces `liminf(h/ℓ) >= ln2/ln3` — the `p*` floor's letter-density
+form at rational generality (`(1+p*)/(2+p*) = 1/log2 3` identically).
+(iv) **López–Stoll (arXiv:2101.12747, 2021, UNREFEREED; their Sturmian
+machinery is peer-reviewed at Integers 9 (2009) A13)** claim Theorem 1:
+equality `liminf(h/ℓ) = ln2/ln3` for every divergent `Q_odd` trajectory. If
+sound, the strictly-supercritical-liminf integer branch dies at rational
+generality and the residual enemy pinches to the exactly-critical shell
+`liminf p_j = p*`. NOT consumed. Audit route: their mechanism rides
+mechanical/Sturmian words — the same objects as L261's Theorem Z
+(three-distance, CF ladder) — so the corpus owns the tools to verify or
+refute it in-house.
+
+### Evidence
+
+Three independent code paths agree on the identity chain, the window law
+(with the `j >= 1` hypothesis on the borrow form), the frozen tautology, the
+(T14-LAW) table (21,982 transitions at 120 blocks, zero disagreements), the
+(T14-DEAD) cells, and the (T14-DEF) reset law: the attack's deposit-recursion
+driver, a per-letter-series checker, and a MASTER-as-definition verifier —
+plus a fourth audit path (pure orbit-parity simulation) at the review seat.
+Filed probes (each takes `--output`; point it at scratch, never into this
+tree):
+
+`evidence/util/all_odd_local_law.py` — (L) checked against the
+machine-computed shift at every transition of the 120-block origin census
+(11,229 transitions, zero disagreements) and again over 600 blocks; 31,244
+`X == 7 (mod 8)` nodes with zero children; reproduces (T9)'s census width 241
+and max depth-two count 64 at 120 blocks on the per-letter-series path; the
+600-block table and 12 literal-integer onsets (8 of 12 extinct within
+`<= 41` blocks). Prints
+`CENSUS/STRUCTURE PASS: strict_frozen=[4, 3, 2] origin@120: width=241 …`.
+
+`evidence/util/resolve_verifier.py` — the MASTER-as-definition third path:
+L647's recursion, the valuation law, the cylinder congruence, the window law
+with the `j = 0` no-borrow form asserted and the unqualified form asserted to
+FAIL there, the frozen tautology in all three faces, strict terminal frozen
+counts `[4, 3, 2]` on the literal seeds `92033/51769/48545`, the fixtures
+(`ν = 1`, `ν = -5`, the twin), affine covariance at `k in {5, 5077565}`, and
+the (T14-LAW)/(T14-DEAD)/(T14-DEF) battery on an independently built tree
+(21,982 transitions, zero disagreements). Prints
+`RESOLVE VERIFIER PASS: literal_frozen=[4, 3, 2] tree_width@120=241 …`.
+
+`evidence/util/creature_threshold.py` — the `C_8` block decomposition; the
+criticality surface `3^D` vs `2^N`; 60 gap-one plus-lane creatures built
+through L268(a)'s forward direction, each verified by literal orbit closure
+and word match, all strictly below `p*`, the densest `39/55`; the twin's
+gap-one density-1 cycle. Prints
+`CREATURE THRESHOLD PASS: creature gap_one=False … found=60
+all_below_p_star=True best=39/55 …`.
+
+`evidence/util/two_completion_resolve.py` — (T14-WELD)'s battery: 11 periodic
+and 66 eventually-periodic words on both lanes, exact `Fraction` arithmetic;
+the closed form `Γ_{kP} = x*(A^{-k} - 1)`, the valuation law, the real/2-adic
+limit coincidence on supercritical tails, `ν < 0` on all 24
+supercritical-tail pairs with letter-for-letter orbit replay of every `ν`;
+anchors `ν([1]·[2]^∞) = -7`, `ν([1]^∞) = 1`. Prints
+`TWO-COMPLETION RESOLVE PASS: periodic=11 (supercritical=4) …`.
+
 ## Posed sub-problem
 
 Prove, pointwise on the adaptive aperiodic all-odd class, an infinite
@@ -1375,6 +1767,16 @@ What is missing is any pointwise mechanism forcing `t_j != 0` on
 high-density all-odd continuations — the `+1`'s pressure shows in the
 census (the extinctions, the bounded deficits) but no identity yet converts
 it into a quantifier over all onsets and horizons.
+
+**The (T14) coordinate of the same statement.** The integer branch is
+exactly: no APERIODIC supercritical gap-one low-lift word has `Γ² ∈ Z_{<0}`
+— the eventually-periodic face is banked ((T14-WELD): L260 T1/T2, L11(3)),
+per-index obstructions are impossible in principle ((T14-PIN)), and the
+reopening (CC) is, at rational generality, the open inclusion of Lagarias's
+Periodicity Conjecture. Any density kill must sit at threshold EXACTLY `p*`
+((T14-CRE): `p* - eps` is creature-refuted with a constructible witness, and
+the twin realizes density 1 on the same class, so the kill must spend
+`sign(c)`).
 
 ## Evidence stood on
 
@@ -1478,3 +1880,12 @@ theorem.
 4. Deciding inhabitedness of the self-aligned non-integral class at density
    `>= p*` would settle which reading of the door's target is live ((T8c));
    it is an infinite-horizon question the census cannot touch.
+5. Audit López–Stoll's unrefereed Theorem 1 (arXiv:2101.12747: equality
+   `liminf(h/ℓ) = ln2/ln3` on every divergent `Q_odd` trajectory) with
+   L261's Theorem Z machinery (three-distance, CF ladder — the same
+   mechanical/Sturmian objects their argument rides). If it verifies, the
+   strictly-supercritical-liminf integer branch dies at rational generality
+   and the residual enemy pinches to the exactly-critical shell
+   `liminf p_j = p*`; a refutation is equally filable ground. Kill-first:
+   their Section 6 argument against L261's instruments before any theorem
+   spend ((T14) literature block).
