@@ -11,7 +11,7 @@ updated: 2026-08-01T02:34:29Z
 
 ## Standing rules
 
-- PREPARE order of acts, every iteration: (1) read this page's standing
+- PREPARE order of acts, every run: (1) read this page's standing
   rules, (2) `fractal node list` and identify ACTIVE children — both
   BEFORE any git command beyond recording the PRE_MERGE hash. This node
   is a 0/0/0 leaf verifier: no children will ever exist, and NO merge is
@@ -34,28 +34,26 @@ updated: 2026-08-01T02:34:29Z
   seed pages + scratch; findings route by radio.
 - Outbox liveness: one line per COMMIT, progress only, no findings
   detail before the verdict files.
-- Commit authorization: commits on this branch at COMMIT step and
-  mid-iteration when a step calls for it; never push.
+- Commit authorization: commits on this branch at COMMIT step and during a
+  run when a step calls for it; never push.
 
 ## Current isolation facts
 
 - Merge-base invariant: `git merge-base HEAD main.collatz.g2p` prints
-  `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`, a literal match to the
-  first recorded isolation hash. The current committed head differs only by
-  this node's own completed-lot filing.
-- Committed-clean at the latest PREPARE check: `git status --porcelain=v1`
-  empty; `git rev-parse -q --verify MERGE_HEAD` exit 1;
-  `git log --merges main.collatz.g2p..HEAD` printed nothing.
+  `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`, a literal match to the frozen
+  isolation hash. The branch differs from its parent only by this node's own
+  completed-lot filings.
+- The current filing check shows only node-seed changes, no `MERGE_HEAD`, and
+  no merge commit in `main.collatz.g2p..HEAD`.
 - Pin resolves: `git cat-file -e d89c1ec9…` exit 0; archive extraction
   streams (`git archive d89c1ec9… | tar -t`).
 - Subscriptions: two auto-wired parent rows found before node start,
   ZERO messages consumed, both unsubscribed pre-mission;
   `fractal radio subs` prints an empty table at every later check.
 - Inbox metadata: 0 total at every check — no UUIDs to log; zero bodies read.
-- Seed integrity: `grep -rn '{{' <node>/steps/` printed nothing
-  at the latest PREPARE check.
+- Seed integrity: the bounded step-template check has no unresolved marker.
 - Docket pin: commit `d89c1ec9aba791c8e7fdc355204e46a030fc7fde` on
-  `main.collatz.g2p`; five lots per NODE.md. Lots (a), (b), and (c) are
-  filed `refuted-as-stated`; lots (d)–(e) remain (see `docket.md`).
+  `main.collatz.g2p`; five lots per NODE.md. Lots (a) through (d) are filed
+  `refuted-as-stated`; lot (e) remains (see `docket.md`).
 
 ***

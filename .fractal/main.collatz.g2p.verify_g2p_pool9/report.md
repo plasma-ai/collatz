@@ -20,6 +20,9 @@ Frozen subject paths read for the completed lots:
 - `math/g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/` (the entire frozen tree)
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/_index.md`
 - `math/spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/evidence/` (the entire frozen tree)
+- `math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index.md`
+- `math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/_index.md`
+- `math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b/` (the entire frozen tree, including `verify_lots/`)
 
 The artifact was extracted with `git archive` from the pin. The filing-time
 dependency reading is the committed parent-branch `math/lemmas.md`, obtained by
@@ -765,27 +768,197 @@ Per-lead verdicts:
 
 ## Lot 4 (d) — restatement
 
-PENDING — not yet adjudicated; outside this iteration's sealed read fence.
+This is an artifact-fidelity lot, not a proof of a Collatz dynamical
+conclusion.  The underlying route uses the shortcut map (T) and its
+(3n-1) twin, but no orbit-map theorem is consumed here.  At the frozen pin,
+the route says that an earlier blind cycle found exactly three artifact
+defects in its encoding-lemma lot while the boundary arithmetic survived.  It
+then makes these four reproducibility assertions:
+
+1. **Wrapper-path repair.** `run_fresh_stage_a.py` was repointed from the
+   doubled repository path to the actual parent evidence directory and now
+   “runs whole”: the producer regenerates all 2,360 registered rows, the
+   independent audit validates them, and the mutation teeth are rejected.
+2. **Provenance repair.** The former digest line named an untracked prior-node
+   scratch path.  `source_sha256.txt` was “converted to an annotated
+   provenance record”; the commissioned reading also asks whether that
+   provenance now resolves from the frozen artifact.
+3. **Rule-citation repair.** The two citations to absent generated JSON files
+   were replaced by citations to the committed compact rule family and to
+   regeneration commands/scripts.  The cited artifacts are claimed to match
+   the rule JSON actually filed.
+4. **Adopted keeper.** `verify_lots/independent_lot1.py` is said to rerun clean
+   from its filed location.  Its README explicitly says that the false
+   reproducibility leaves describe the old pin-state defects and are retained
+   as the refutation record; its mathematical 223-rule/counter legs are the
+   parts expected to pass.
+
+The literal frozen provenance annotation is narrower than assertion 2: it
+calls itself “not a verifiable leg” and says the PDF is not reachable, so its
+digest “cannot be recomputed from frozen bytes here.”  That limiting sentence
+is itself part of the adjudicated surface, not a caveat to suppress.
 
 ## Lot 4 (d) — checklist
 
-PENDING — not yet adjudicated.
+Canonical modes:
+
+- **“Almost all” upgraded to “all”: not-applicable.** The lot asserts file and
+  rerun fidelity, not an orbit quantifier.
+- **Induction presupposing termination: not-applicable.** No induction occurs
+  in the repair claims.
+- **Probabilistic/averaging heuristic presented as proof: not-applicable.** All
+  adjudicated checks are byte, integer, or exact-token checks.
+- **Circular Collatz-equivalent premise: not-applicable.** No Collatz
+  equivalent is used to establish the repairs.
+- **Exceptional sets dropped from density: not-applicable.** There is no
+  density argument in this lot.
+- **2-adic conjugacy misuse: not-applicable.** The wrapper only regenerates the
+  already finite stage-(a) transition table.
+- **Finite verification overreach: not-violated at the filed scope.** The
+  route says 2,360 registered transitions and the fresh output says exactly
+  2,360; it does not turn that rerun into the open quantified macro-step
+  lemma.  The keeper's finite ranges are printed explicitly.
+- **Relaxed/averaged convergence substituted for an orbit: not-applicable.**
+
+Named patterns:
+
+- **Model-class transport instead of entailment: not-applicable.**
+- **Infinite-family uniformity from finitely many instances: not-violated.**
+  The route retains the candidate-proof fence around the general encoding
+  lemma and malformed-string issue.
+- **Consequence sentences are claim surfaces: violated.** “All three
+  REPAIRED” at the commissioned strength is too strong: the source was made an
+  honest annotation but not resolvable, and “regeneration commands” were not
+  actually supplied.  Bare invocation of each named generator exits 2 asking
+  for required arguments.
+- **Sequence quantifiers carry inventory bounds: not-applicable** to the file
+  repairs.  The keeper separately prints every finite bound it uses.
+- **Reproducibility notes are claims: violated.** The wrapper note reproduced,
+  but neither the source digest nor a source file is reproducible from the
+  pin.  The adopted keeper hard-codes the pre-repair pin `a03277...`; its
+  repair leaves do not enter its exit predicate.  The current-pin rule files
+  did reproduce only after I inferred and supplied undocumented arguments.
+- **Verdict words spelled in full: not-violated.** The route uses the two full
+  verdict words (capitalization does not collapse their spelling).
+- **Certified-bracket functions fail loudly: not-applicable.** No certified
+  numerical bracket is used.
+- **A harness leg with no failing input is decoration: violated for repair
+  fidelity.** The keeper has real mutation teeth for the mathematical rules,
+  but its three reproducibility findings are informational only.  Regressing
+  any current repair cannot make this old-pin keeper fail, so it is decoration
+  with respect to the assertions commissioned here.
+
+Neighbouring disciplines:
+
+- **Dedupe before orbit-ensemble statistics: not-applicable.**
+- **Evidence tests its own clauses: violated.** No filed leg consumes the
+  current `source_sha256.txt` as a resolvable digest, checks the current repair
+  pin, or verifies that the claimed regeneration commands are present and
+  runnable.  The wrapper does test its own whole-rerun clause and survives.
 
 ## Lot 4 (d) — weakest steps
 
-PENDING — not yet adjudicated.
+1. **Annotation versus resolved provenance.**  The new first line records
+   SHA-256
+   `93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`
+   against the basename `rewriting-collatz.pdf`.  At the frozen pin the PDF is
+   absent both at repository root and beside the record.  It is also absent at
+   the old scratch path in the separate main working tree.  Therefore there
+   are no frozen bytes to hash.  The annotation truthfully reports this, but
+   truthfully reporting an unresolved provenance gap does not resolve it.
+2. **Script name versus regeneration command.**  The repair diff replaces
+   `generated_rules.json` and `typed_rules.json` by prose naming
+   `literal_srs_smoke.py`, `full_typed_srs_smoke.py`, and
+   `compact_typed_rules.json`.  It supplies no CLI.  Each named generator
+   requires several arguments, so `python3 <name>` fails at argument parsing.
+   A charitable reconstruction with explicit rows, output, rules, and
+   240-second bounds did pass: the 2,113-rule literal and 2,133-rule typed
+   families regenerated; the 91-rule counter and 223-rule compact JSONs were
+   byte-identical to the committed artifacts.  Thus the artifact substance is
+   sound, but the claimed supplied commands are not on the page.
+3. **Old-pin keeper versus current-pin repairs.**  AST inspection and the
+   keeper's own printed payload agree that `PIN` is
+   `a03277ade1b38b89edc7461f06bce916bc1067aa`, not the commissioned
+   `d89c1ec9...`.  Its exit code gates rule counts, hashes, finite macro/counter
+   semantics, and three mutations, but not `reproducibility_findings`.
+   Consequently its clean exit is valid evidence for the old mathematical
+   leg, never evidence that the three repairs at the later pin landed.
 
 ## Lot 4 (d) — strongest attack
 
-PENDING — not yet adjudicated.
+The preserved current-pin leg
+`harness/lot_d/repair_fidelity.py` fetches every input by `git show` at
+`d89c1ec9...` and imports no author code.  It parses the wrapper with Python's
+AST, walks Markdown code spans in the reverse JSON-to-document direction,
+recomputes both canonical rule hashes and inventories, probes both possible
+frozen source paths, and extracts the keeper's embedded pin.  Its normal run
+printed:
+
+- repaired wrapper parent path resolves;
+- legacy absent-JSON names are gone and all replacement files resolve;
+- compact count/hash (223), counter count/hash (91), and exact once-only
+  counter inclusion all pass;
+- `provenance_resolves_from_frozen_bytes: false`; and
+- `keeper_checks_current_repair_pin: false`.
+
+It exited 0 because that output successfully exhibits the attack.  Its
+`--tamper` input changes an actually checked token in compact rule 0 while
+leaving the embedded hash fixed; the same predicate names the SHA-256
+discrepancy and exits 1.  This is structurally disjoint from both author legs:
+the wrapper dynamically regenerates stage-(a) rows, while the keeper simulates
+old-pin rules; neither constructs a current-pin reverse fidelity map.
+
+The author reruns were also judged from printed output.  The wrapper exited 0
+with 2,360 rows, digest reproduction, 2,360 deposit-zero mismatches, 684 stale
+phase mismatches, and all three teeth.  The adopted keeper exited 0 after
+13,088 exhaustive macro states, 5,176 adversarial states, 2,320 wrong carries,
+8,192 counter values, and 2,952 wide edges, while printing its old-pin false
+leaves.  Those passes narrow the refutation to fidelity/provenance scope rather
+than the mathematical rule core.
 
 ## Lot 4 (d) — dependency check
 
-PENDING — not yet adjudicated.
+At filing time, a path-scoped scan of the frozen route/evidence tree found
+exactly `L34`, `L260`, `L261`, `L528`, and `L568`.  The committed live parent
+ledger gives tiers/statuses 1, 2, 2, open, and 0, respectively, with no stale
+mark; the cited rows are byte-identical between the pin and live ledger, so no
+dual reading is needed.
+
+`L34` and `L260`/`L261` occur in barrier/comparison prose. `L528` and `L568`
+are identification targets or explicit statements of what the route does not
+yet prove.  None is a premise on which path resolution, SHA-256 provenance,
+Markdown citation fidelity, or rerun behavior depends.  Thus the open `L528`
+row and tier-0 `L568` row fall within the contract's target/terminology
+exception, not clause (e).  The route's separate mathematical bridge names
+tier-0 M2/E-prime interfaces, but that bridge is not a premise of this
+artifact-repair lot.  The dependency check therefore passes and does not cure
+the direct fidelity failures.
 
 ## Lot 4 (d) — verdict
 
-PENDING — no verdict filed.
+- **Wrapper-path repair:** **refutation-failed.** The path resolves from an
+  archive and the whole printed rerun matches its finite claim.
+- **Annotated-record conversion (literal narrow claim):**
+  **refutation-failed.** The file is now an honest annotation rather than an
+  assertion that an untracked scratch path is verifiable.
+- **Provenance resolves (commissioned strength):** **refuted-as-stated.** No
+  cited PDF exists in the frozen artifact, and the record itself admits the
+  digest cannot be recomputed.
+- **Rule-JSON replacement and artifact match:** **refutation-failed.** The
+  replacements resolve, canonical hashes/counts pass, and reconstructed
+  generators reproduce the committed compact files byte-for-byte.
+- **Regeneration commands supplied:** **refuted-as-stated.** Only script names
+  are present; verbatim invocations fail for missing required arguments.
+- **Keeper reruns clean in its README's old-pin mathematical sense:**
+  **refutation-failed.** The exact filed command exits 0 with every hard check
+  true and the intentionally preserved false leaves visible.
+- **Keeper verifies the current repairs:** **refuted-as-stated.** It reads
+  `a03277...`, not `d89c1ec9...`, and none of its repair findings gates exit.
+
+**Lot 4 (d) verdict: refuted-as-stated.** The wrapper and rule artifacts are
+sound at their stated finite scope, but the pinned package does not resolve its
+source provenance or supply the claimed regeneration commands, and its keeper
+cannot verify the later repairs.
 
 ## Lot 5 (e) — restatement
 
@@ -813,26 +986,27 @@ PENDING — no verdict filed.
 
 ## Independence
 
-- **Committed-clean/no merge:** iteration 148.3 PREPARE printed HEAD
-  `bf72d22e9bd0ce24a3c178eddc80b5d1ebef45fb` and an empty
-  `git status --porcelain=v1`; the current iteration plan was created
-  afterward. No `MERGE_HEAD` was present and
-  `git log --merges main.collatz.g2p..HEAD` printed no commit.
+- **Committed-clean/no merge:** the lot-(d) execution opened at committed HEAD
+  `3372f37e8b242409e4979ee504cd91e8e71f0e36`; `git status --short` showed
+  only the newly created current plan and no tracked change.  At filing time
+  all new paths remained inside this node's seed.  `MERGE_HEAD` was absent and
+  `git log --merges main.collatz.g2p..HEAD` printed nothing.
 - **Merge-base:** `git merge-base HEAD main.collatz.g2p` printed
   `d89c1ec9aba791c8e7fdc355204e46a030fc7fde`, unchanged from the recorded first
   isolation check.
 - **Pin resolution:** `git cat-file -e <pin>^{commit}` completed successfully.
 - **Frozen read:** each completed lot path was extracted by
-  `git archive <pin> ... | tar -xf -` into node scratch.  Iteration 148.3
-  printed the complete c1/c2 file inventories and SHA-256s after extraction.
-  Mathematical working-tree bytes were not used.
+  `git archive <pin> ... | tar -xf -` into node scratch.  For lot (d), the
+  complete YAH route tree was extracted anew and its 49-file inventory printed
+  before any subject read.  Mathematical working-tree bytes were not used.
 - **Subscriptions:** PREPARE found two auto-wired parent rows before any feed
   consumption, removed both, and printed an empty table. The first PLAN and
-  verdict-filing rechecks also printed an empty table. No subscription was
-  created.
+  every later verdict-filing recheck, including lot (d), printed `[]`. No
+  subscription was created.
 - **Inbox UUID log:** zero arrivals at PREPARE, each PLAN/EXECUTE start, and
-  all three completed-lot verdict boundaries; the iteration-148.3 metadata
-  listings were again `[]`. No body was opened and there are no UUIDs to list.
+  all four completed-lot verdict boundaries; the lot-(d) start and filing
+  metadata listings were `[]`. No body was opened and there are no UUIDs to
+  list.
 
 ## Harness index
 
@@ -917,6 +1091,43 @@ PENDING — no verdict filed.
   ```sh
   python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/pinned/math/g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/evidence/main.py
   python3 .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/pinned/math/spine_potential/L528_g2_prime_top_density_kill/leads/pd_predecessor_closure/evidence/main.py
+  ```
+
+- Preserved Lot (d) structurally disjoint current-pin fidelity leg and
+  discipline record:
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_d/repair_fidelity.py`
+  and `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_d/README.md`.
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_d/repair_fidelity.py
+  ```
+
+  Failing input (must name the compact-rule SHA-256 discrepancy and exit 1):
+
+  ```sh
+  python3 .fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_d/repair_fidelity.py --tamper
+  ```
+
+- Frozen Lot (d) author wrapper and adopted keeper reruns (targets, not the
+  disjoint leg), after extracting the route tree at `d89c1ec9...` under
+  `tmp/execute/pinned/`:
+
+  ```sh
+  cd .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/pinned/math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b
+  python3 run_fresh_stage_a.py --timeout-seconds 240
+  cd verify_lots
+  python3 independent_lot1.py --output lot1_fresh.json --max-exhaustive-d 7 --max-orbit-d 192 --counter-max 8191
+  ```
+
+- Charitably reconstructed, bounded Lot (d) regeneration commands (the frozen
+  prose does not itself supply these arguments):
+
+  ```sh
+  cd .fractal/main.collatz.g2p.verify_g2p_pool9/tmp/execute/pinned/math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence/stage_b
+  python3 literal_srs_smoke.py --rows fresh_stage_a_rows.jsonl --timeout-seconds 240 --output literal_verdict_fresh.json --rules literal_rules_fresh.json
+  python3 full_typed_srs_smoke.py --rows fresh_stage_a_rows.jsonl --timeout-seconds 240 --output typed_verdict_fresh.json --rules typed_rules_fresh.json
+  python3 binary_counter_smoke.py --timeout-seconds 240 --output binary_counter_verdict_fresh.json --rules binary_counter_rules_fresh.json
+  python3 compact_typed_srs_smoke.py --rows fresh_stage_a_rows.jsonl --typed-arithmetic-rules typed_rules_fresh.json --counter-rules binary_counter_rules_fresh.json --timeout-seconds 240 --output compact_typed_verdict_fresh.json --rules compact_typed_rules_fresh.json
   ```
 
 The preserved harness READMEs state exact-arithmetic discipline, algorithmic

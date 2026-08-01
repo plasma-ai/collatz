@@ -323,3 +323,120 @@ updated: 2026-08-01T03:00:24Z
     git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
       | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
   ```
+
+## 148.4
+
+- **Model stamp:** Fable 5 (`claude-fable-5`), attached AUDIT seat.
+- **Timestamp:** 2026-08-01T04:40:33Z
+- **Label:** 148.4
+- **Central product:** the lot (d) adjudication in
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/report.md` — all six Lot 4
+  sections filed, lot verdict `refuted-as-stated` with seven
+  per-asserted-result verdict lines (wrapper-path repair, narrow
+  annotated-record conversion, commissioned-strength provenance
+  resolution, rule-JSON replacement/match, supplied regeneration
+  commands, keeper old-pin clean rerun, keeper current-repair role) —
+  plus the preserved structurally disjoint current-pin leg under
+  `.fractal/main.collatz.g2p.verify_g2p_pool9/harness/lot_d/`.
+- **Verdict: SURVIVED** — not refuted by this pass. Grounds, each re-derived
+  from artifacts or reproduced fresh in `tmp/audit/`, never from the record's
+  self-assessment:
+  - Contract check clause by clause: header intact; (a) restatement checked
+    against the frozen bytes at this seat — the route page's decisive
+    sentences re-read whole from `git show d89c1ec9:` ("All three REPAIRED
+    in place at this filing", the wrapper "runs whole: 2,360 rows",
+    `source_sha256.txt` "converted to an annotated provenance record",
+    citations "corrected to the committed compact family + regeneration
+    commands", the keeper "re-runs clean from the filed location"); (b) 18
+    checklist items = 8 canonical modes + 8 named patterns + 2 neighbouring
+    disciplines, each an explicit verdict, same format as 148.1–148.3;
+    (c) three weakest steps re-derived; (d) strongest attack exhibited, not
+    asserted; (e) dependency check matches this seat's live re-read; exactly
+    one lot-4 verdict word spelled in full; Lot 5 remains PENDING with no
+    verdict word; Independence and Harness index updated for lot (d).
+  - The three verdict-bearing falls each independently re-verified from
+    frozen bytes at this seat: (1) `source_sha256.txt` records SHA-256
+    `93448d7a…` against basename `rewriting-collatz.pdf` and itself states
+    the digest "cannot be recomputed from frozen bytes here"; the PDF is
+    absent at both plausible pin paths (`git show` exit 128 at repo root and
+    beside the record) — no frozen bytes exist to hash, so the
+    commissioned-strength "provenance resolves" fails. (2) Neither
+    `ENCODING_LEMMA_AUDIT.md` nor the stage_b `_index.md` contains a single
+    `python3` line or CLI flag; bare invocation of `literal_srs_smoke.py`
+    and `compact_typed_srs_smoke.py` from the extracted frozen tree exits 2
+    (argparse: required arguments missing), reproduced at this seat — the
+    route's "regeneration commands" clause has only script names behind it.
+    (3) The adopted keeper hard-codes
+    `PIN = "a03277ade1b38b89edc7461f06bce916bc1067aa"` (frozen line 15) and
+    its `hard_checks` exit list gates counts, hashes, once-only inclusion,
+    static errors, nondeterminism, and the three mutation teeth —
+    `reproducibility_findings` never enters it, so a regressed current
+    repair cannot fail it.
+  - Fresh re-runs (my own scratch, printed output judged):
+    `harness/lot_d/repair_fidelity.py` → rc 0, GREEN, printing
+    `provenance_resolves_from_frozen_bytes: false`,
+    `keeper_checks_current_repair_pin: false`, keeper embedded pin
+    `a03277…`, wrapper path resolves, all replacement citations/files
+    resolve, compact 223 / counter 91 counts and hashes pass; `--tamper` →
+    rc 1 printing `RED: compact rule 0 token tamper rejected by embedded
+    SHA-256` (a checked quantity perturbed, per the 148.3 audit note's
+    demand). Harness structure verified: stdlib-only imports, subprocess
+    calls are `git show`/`git cat-file`/`git rev-parse` only (no author code
+    executed), ten positive fidelity predicates gate GREEN, the two negative
+    findings print as labeled FINDING/SCOPE data.
+  - The favorable-to-author grants corroborated: the regenerated rule
+    families match the committed files byte-for-byte (SHA-256
+    `307ad213…` counter, `54515511…` compact, recomputed at this seat
+    against `git show d89c1ec9:` streams); EXECUTE's author-run artifacts
+    carry wrapper rc 0 and keeper rc 0 with the printed inventories the
+    report quotes.
+  - Dependency check re-verified live at this seat: the path-scoped scan of
+    the extracted frozen subject tree yields exactly
+    {L34, L260, L261, L528, L568}; live parent ledger rows read
+    L34=1, L260=2, L261=2, L528=open, L568=0 — identical to the report's
+    (e) section; none is a premise of path resolution, SHA-256 provenance,
+    citation fidelity, or rerun behavior, so the target/terminology
+    treatment of the open/tier-0 rows is per canon.
+  - Report-killer hunt: every claimed attack is exhibited and reproduces
+    fresh (PDF absence, bare rc 2, keeper pin/gate, harness legs); no leg
+    passes regardless of the claim — the disjoint leg's ten-predicate gate
+    plus tamper tooth give it real failing inputs, and the verdict's
+    negative facts were re-verified directly from frozen bytes rather than
+    trusted to any leg's exit code.
+- **Notes (no correction executed):**
+  - `memory/state.md`'s reworded standing rules ("every run", the
+    generalized seed-integrity line) drop some exact command text the
+    previous version carried; nothing stated is false and the isolation
+    facts re-confirmed at this seat, but the next PREPARE should keep the
+    order-of-acts rule's substance intact.
+  - `tmp/execute/author_runs/*.rc` for the four generators record the
+    bare-invocation failures (rc 2, the attack evidence); the passing
+    reconstructed runs live in the `*_verdict_fresh.json` outputs. The
+    report's Harness index disambiguates ("charitably reconstructed…
+    the frozen prose does not itself supply these arguments"), so no
+    reader-facing claim is wrong; noted against artifact-naming confusion.
+  - The report's corroborating sentence that the PDF is also absent at the
+    old scratch path in the separate main working tree was not reproduced
+    at this seat (non-load-bearing; the pin-absence legs were).
+  - The Independence section again writes empty metadata listings as `[]`
+    where this seat's CLI prints an empty CSV table; substance (0 total,
+    zero UUIDs, empty subscription table) re-confirmed at this seat.
+
+### Fingerprint (last, after all writes)
+
+- **Token:** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-stream
+  hash again: the claim-bearing corpus surface outside the node tree and
+  memory is untouched — the sealed verifier wrote only its own report,
+  harness, memory, and plan, all under the node tree and excluded from
+  this hash; their post-audit integrity is the commissioner's to grade).
+  Run at the AUDIT seat after all audit writes; the entry-append step
+  omitted this block from the ledger text, repaired at COMMIT with the
+  token re-run and matched before the commit (same command, same output).
+- **Exact command run:**
+
+  ```bash
+  export NODE_DIR="/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9" && cd "$(git rev-parse --show-toplevel)" &&
+  { git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}";
+    git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.verify_g2p_pool9/.fractal/main.collatz.g2p.verify_g2p_pool9/memory" ":(exclude)${NODE_DIR%/*}" \
+      | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+  ```

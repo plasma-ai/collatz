@@ -37,8 +37,15 @@ The frozen docket pin is
   contract-(e), filed with the redundant-definition dual reading; S, R, the
   case split, P, C, C0, conditional C, F, N, H, and the scope fence all
   survived attack). Harness: `harness/lot_c/`.
-- Lots (d)–(e) remain unadjudicated and outside the completed lots' read fence.
+- Lot (d) is filed `refuted-as-stated` in `report.md`. The wrapper-path repair
+  and committed rule artifacts survived exact reruns. The provenance does not
+  resolve: the PDF is absent from frozen bytes and the annotation says its
+  digest cannot be recomputed. The page also claims supplied regeneration
+  commands where it gives only script names whose bare invocations fail for
+  missing arguments. The adopted keeper passes its mathematical predicates
+  but embeds the pre-repair pin and cannot verify current repairs. Harness:
+  `harness/lot_d/`.
+- Lot (e) remains unadjudicated and outside the completed lots' read fence.
 
-Next work is lot (d), the repaired yah stage-(b) lot-1 fidelity
-re-verification, from the frozen pin per NODE.md, preserving the
-sealed-inbox/subscription discipline.
+Next work is lot (e), the frozen gap-a return-system tranche, preserving the
+sealed-inbox/subscription discipline and filing every labelled result.
