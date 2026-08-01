@@ -65,6 +65,13 @@ refutation docket at pinned commit `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc`.
   `tmp/frozen_a2bc488a/` — the three lot trees (L583 z-page, L565 page +
   financing route, L528 gap_b_parity_bit_event route).
 
+- Iteration 2 / 142.2 (2026-07-31T23:33Z): all four checks green from
+  command output — status porcelain empty (seed dir committed at 142.1),
+  no MERGE_HEAD, no merge commits on `main.collatz.g2p..HEAD`;
+  merge-base `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` literal match
+  with recorded; pin resolves (exit 0); subs table EMPTY; inbox 0 total,
+  no UUIDs. Seed grep `'{{' steps/` clean; `fractal node list` empty.
+
 ## Docket (six lots, dependency-plus-priority order)
 
 (a) L583 post-repair whole-page fidelity cycle — full claim page at pin.
