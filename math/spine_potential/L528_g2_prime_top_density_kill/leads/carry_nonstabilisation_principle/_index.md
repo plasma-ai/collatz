@@ -481,22 +481,95 @@ companion (`LIOU = E' + 3log_2 3` there — here the approximants are not
 ledger truncations, and the failure is by height, not by coincidence with the
 floor).
 
-**The exact remaining bar (successor-door material).** A sequence of integer
-polynomial pairs `(A_d, B_d)`, `deg ≤ d → ∞`, coefficient heights
-`e^{o(d)}`, with
+**The exact remaining bar (successor-door material), in corrected
+coordinates.** The completion is fixed first: `T_{pf}(128/243)` here is the
+**2-adic value** (§2's definition — the series converges in `Z_2`; the open
+instance above is a statement about that 2-adic number). A crossing
+argument may therefore use the series' 2-adic valuation, but only plain
+integer sizes on the archimedean side — a rational equal to the 2-adic sum
+need not equal the real sum, so the real remainder's `α^R` smallness is
+unavailable.
 
-  `ord_{z=0}(B_d(z)·T_{pf}(z) − A_d(z)) ≥ ρ·d`,  `ρ > log_2(243)/7 = 1.1321…`
+> **Criterion (candidate).** Let `A_d, B_d ∈ Z[z]`, `deg ≤ d`, write
+> `R_d(z) = B_d T_{pf} − A_d = Σ_{n≥R} r_n z^n` with order `R > d` (automatic
+> when `A_d` is the degree-`≤ d` truncation of `B_d T_{pf}`), and put
+> `a_d := 3^{5d}A_d(α) ∈ Z`, `b_d := 3^{5d}B_d(α) ∈ Z`, `α = 128/243`. If
+> `v_2(r_R) ≤ 6` and the 2-adic value `T_{pf}(α) = p/q` in lowest terms
+> (`p, q` odd — the value is a 2-adic unit), then `m_d := p·b_d − q·a_d` is a
+> nonzero integer with `v_2(m_d) = 7R + v_2(r_R)` and
+> `|m_d| ≤ max(|p|,|q|)·(|a_d| + |b_d|)`, hence
+>
+>   `max(|p|,|q|) ≥ 2^{7R + v_2(r_R)}/(|a_d| + |b_d|)`.
 
-closes the instance: evaluating at `α`, the remainder has `v_2 ≥ 7ρd + O(1)`
-while the cleared integer (under a rationality hypothesis on `T_{pf}(α)`) has
-size `2^{d·log_2 243 + o(d)}`, and the two bounds cross; non-vanishing holds
-because `B·T − A ≡ 0` would make `T_{pf}` a rational function, forcing
-eventual periodicity of `ξ^{pf}`, contradicting THEOREM W(a). (Compare: the
-Thue–Morse pinch of §3 has `ρ = 3` at `d = 1` — the product structure's
-`{0,±2}` remainder is what made it free; the inhomogeneous equation makes the
-same trade the open question.) The door-shaped pose is exactly: *beat
-`1.1321…` for the inhomogeneous doubling equation with subexponential
-heights.*
+*Proof.* 2-adically `p/q = T_{pf}(α)` gives `m_d = q·3^{5d}·R_d(α)`;
+`v_2(r_n α^n) = v_2(r_n) + 7n`, so when `v_2(r_R) ≤ 6` the first term's
+valuation `7R + v_2(r_R)` is strictly below every later term's `≥ 7(R+1)`
+and `v_2(R_d(α)) = 7R + v_2(r_R)` exactly; `v_2(q) = 0`. Finite valuation
+forces `m_d ≠ 0`, so `|m_d| ≥ 2^{v_2(m_d)}`; the size bound is the triangle
+inequality. ∎
+
+Two consequences recalibrate the pose. **(i) Pointwise nonvanishing is a
+needed input and is now certified, not argued from rationality-of-`T`:** the
+paragraph's earlier form observed only that `B·T − A ≢ 0` as a series (else
+`T_{pf}` is a rational function, contradicting THEOREM W(a)) — which says
+nothing at the point `α`; the `v_2(r_R) ≤ 6` certificate closes exactly that
+gap, degree by degree. **(ii) The bar is a two-parameter trade, and the
+stated corner is not binding:** `log_2` of the bound is
+`7R + v_2(r_R) − log_2(|a_d|+|b_d|)`, and `|a_d|+|b_d| ≤ 3^{5d}·S·(1 +
+243/115)` with `S = Σ_i |b_i|`, so the operative quantity is
+`7R − d·log_2 243 − log_2 S`. The previously stated bar —
+`ord/deg > log_2(243)/7 = 1.1321…` with heights `e^{o(d)}` — is exactly the
+`o(d)`-height corner of this region; with the generic Padé order `R = 2d+1`
+the height budget is `log_2 S < (14 − log_2 243)·d = 6.0752…·d`, so heights
+may grow like `2^{cd}` for any `c < 6.0752` and the instance still closes.
+
+**Measured, exact (evidence: `evidence/pade_2adic_bound/main.py`, stdlib
+only, no float in any inequality).** The primitive integer `[d/d]` Padé
+denominators of `T_{pf}` for `d = 1…110`: order conditions re-checked
+directly; `R = 2d + 1` for every `d ≥ 6`; `v_2(r_R) ∈ {1,…,6}` at **all 110
+degrees** — nonvanishing certified throughout, never at the `≥ 7` failure
+threshold; `log_2 S/d ∈ [0.154, 1.000]` against the `6.0752` budget (about a
+sixth used). Hence, unconditionally and with no imported theorem
+(candidate):
+
+> If the 2-adic value `T_{pf}(128/243) = p/q` in lowest terms, then
+> `max(|p|,|q|) > 2^{617}` (attained at `d = 107`; the bound grows `≈ 5.8·d`,
+> a sample, not a ceiling). Under the STRICTLY STRONGER joint hypothesis
+> that one rational equals both the real and the 2-adic sums, the real
+> remainder additionally supplies `α^R` and the figure improves to
+> `q > 2^{805}`; the page's instance needs only the 2-adic reading, so
+> `2^{617}` is the operative certified bound.
+
+**Prior art (the shorter route, recorded).** The value is a `Q`-affine image
+of a published object: with `u` the regular-paperfolding 0/1 code of
+`routes/moved_corner_residue_pincer` (`u_{4n} = 1`, `u_{4n+2} = 0`,
+`u_{2n+1} = u_n`) and `G = Σ u_n z^n`, machine-checked exactly
+(`evidence/pade_2adic_bound/main.py`): `u_n = 1 − ξ^{pf}_n`,
+`G = 1/(1−z⁴) + z·G(z²)` — Bugeaud–Yao's `G_{0,2}`, their (4.6) at
+`(α, β) = (0, 2)` — and `T_{pf} = 2G − 1/(1−z)`, so at `α = 128/243`
+(`1/(1−α) = 243/115 ∈ Q`) `T_{pf}(α)` is irrational (transcendental) in
+`Q_2` **iff** `G(α)` is. §3 of this page already records that the Remark
+following Bugeaud–Yao Theorem 3.1 "gives transcendence at `rp^w/s`, covering
+`(p,w,r,s) = (2,7,1,243)`" (recorded there for the Thue–Morse value at this
+same argument), and the pincer route records that "the same Remark applies"
+to the paperfolding member. On the corpus's own recorded reading of that
+source, composed through the affine transfer, **the open instance above is
+closed by published prior art** — at the rung *prior-art reading, external
+verification owed*: the transfer identity is proved; the Remark's
+admissible-argument hypotheses have not been read against `G_{0,2}` at
+`(2, 7, 1, 243)` by any seat of this corpus (the source's argument-scope
+sweep is the same one `moved_corner_residue_pincer` already declares owed).
+The one owed act is that read.
+
+**The door-shaped pose, re-posed accordingly:** (i) read the Remark and
+check its hypotheses admit `(2, 7, 1, 243)` for `G_{0,2}` — a citation
+check, not a construction; (ii) only if that fails, prove
+`log_2 S(d) < 6.0752·d` for the paperfolding Padé denominators as a theorem
+(measured `≤ d` here) — which is what the mod-2 Hankel-determinant
+nonvanishing route for paperfolding (the same machinery the citation runs
+on) supplies. Neither step needs "beat `1.1321…` with subexponential
+heights", and neither is door-shaped at the successor door's original
+price.
 
 **Dead micro-route, recorded (the naive automatic-source construction).**
 Coding a square-free source word through a block code does NOT bound image
@@ -560,3 +633,34 @@ The attack-side drivers (`thue_morse_nsp_driver.py`, 64,530 checks;
 battery (`converge_independent_check.py`, 2,656 checks) were each re-run
 from byte-identical copies (SHA-256 verified) and reproduced their recorded
 outputs byte-for-byte.
+
+`evidence/pade_2adic_bound/main.py` (stdlib-only, exact `int`/`Fraction`,
+floats only in printed `log_2` displays, never in an inequality) carries
+§7.3's corrected-coordinates block: the affine-transfer identities
+(a)–(e), the 2-adic crossing criterion's per-degree data for `d = 1…110`
+(order conditions re-checked directly, independent of the solver), the
+nonvanishing certificate `v_2(r_R) ≤ 6` at all 110 degrees, and the
+certified bound `max(|p|,|q|) > 2^{617}` at `d = 107`. Exits 0 iff every
+check passes.
+
+## 11. OPEN ITEM — pooled verification (drain)
+
+**Three-package pooled pass (about $250–300).** Shape and estimate only;
+commissioning barred under 2E4E09B6; arms on the sponsor's re-launch. One
+fresh-context pooled steward pass over
+`../band_deficit_partition/_index.md`, `../confinement_digit_ledger/_index.md`,
+and this page, in that dependency order; bridge-free legs first (THEOREM U,
+THEOREM 2, THEOREM W), then the five named seams: THEOREM U resummation
+legality, LEMMA M(1) even-period counting, THEOREM W's odd-K alternating
+factor, U2(iii) |u|-growth, and the truncation-height telescope. The
+successor-door pose this pass gates is §7.3's re-posed pair (citation
+check first; the height-bound theorem only if the citation fails).
+
+**Successor Padé door (re-posed; citation check ~$150 first).** Shape and
+estimate only; commissioning barred under 2E4E09B6; arms on the sponsor's
+re-launch. First act: one verifier-shaped read of the Remark following
+Bugeaud–Yao Theorem 3.1 checking its hypotheses admit
+`(p,w,r,s) = (2,7,1,243)` for `G_{0,2}` through §7.3's proved affine
+transfer. Only if excluded: the door re-arms at the corrected bar (§7.3's
+height-bound theorem `log_2 S(d) < 6.0752·d` via mod-2 Hankel
+nonvanishing), sized from the evidence then in hand.

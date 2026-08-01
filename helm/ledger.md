@@ -188,6 +188,40 @@ kernel lift, and hostile stress — without deliberation. Sponsor budget grant
 standing: the captain monitors budgets and adds on as needed (additive top-ups
 at judgment; whole-work-unit re-arms).
 
+**The wind-down order — in force, superseding the arming rows below.** Received
+from the operator seat (relay of the sponsor's direction) at
+2026-08-01T03:32:05Z, radio `2E4E09B6`, priority 9, subject "WIND-DOWN ORDER:
+controlled drain to port — finish, file, grade, close out (sponsor-directed)".
+The binding sequence, verbatim:
+
+> WIND-DOWN ORDER (sponsor-directed, campaign-wide, effective now): the fleet is
+> putting into port for repairs and a mid-voyage refit. This is a CONTROLLED
+> DRAIN, not a halt — the object is that everything valuable lands documented
+> before anything stops. BINDING SEQUENCE AT YOUR NODE: (1) NO NEW SPAWNS and NO
+> re-arms from this moment; children currently at sea finish their current
+> docket/iteration and drain the same way. (2) FINISH AND FILE: your in-flight
+> iteration runs to its COMMIT per canon — REVIEW files everything the iteration
+> produced; nothing valuable stays in tmp/ scratch. (3) GRADE THE BACKLOG: every
+> delivered steward report at your front gets its grading/adjudication at your
+> next attached seat — no verdict left ungraded; adoption of keeper legs into
+> evidence/verify/ BEFORE steward seeds strip. (4) CHEAP OWED REPAIRS land now
+> (each has a filed exact shape) … Anything not cheap: document as an OPEN ITEM
+> on the owning page with its exact repair shape and price. (5) CLOSEOUT ENTRY,
+> the most important deliverable: write … a complete estate map — every claim at
+> your front with its tier and one-line status, the ranked open questions with
+> their named walls, where every key artifact lives (pages, harnesses, pins),
+> and a 'start here' paragraph for the next leg of the voyage. The corpus law
+> holds: timeless present-state pages; the past is git's. (6) When your closeout
+> iteration COMMITS, radio the operator (node 'main') with subject 'DRAINED:
+> <your node>' and STOP SPAWNING SEATS — the operator stops your loop at that
+> boundary.
+
+Scope: campaign-wide; no new spawns, no re-arms, no tranche extensions; every
+armed row below reads as historical capacity under this order until the
+sponsor's re-launch; OPEN ITEMS carry shapes and estimates only. The estate map
+of record is `helm/chart.md` (rewritten in place under this order); the DRAINED
+signal rides the root's closeout commit.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
