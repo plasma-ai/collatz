@@ -358,6 +358,22 @@ L579 lives on exactly this carry); and in L521(e)'s `(3x_j + 1)` window
 factors (the η mass the budget charges). A drift or word-count statement
 that never reads one of these sites has not engaged this map.
 
+## Full-pass board note (the toll landing)
+
+The toll-selected family theorem
+([[g1_tower/L605_toll_selected_subcritical_family/_index|L605]],
+candidate proof, tier 0 read live) is a clearance-currency asset on
+this board: it MANUFACTURES designed words whose clearances are exactly
+computed and tend to infinity (`Q_i = 3d_{i+1} − 2g_i`, matching
+L577(B)'s brute maximum at every measured exit and L577(C)'s
+recursion), with the positional H1 predicate in the TENDING form —
+enemy-class inhabitants with fully transparent clearance ledgers, where
+this board previously priced clearances only on realized orbits. No
+entry of this map moves (the rate-law gap is a demand on REALIZED
+divergent orbits; L605's words have no realizer — that is its
+conclusion); the asset is calibration supply for any candidate upper
+law. Checked entry by entry at this pass: no other movement.
+
 ## Composed-warrant honesty
 
 The pooled verify passes have landed and the repaired rows are booked:
