@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:26:17Z
-updated: 2026-07-31T15:26:17Z
+updated: 2026-08-01T02:07:47Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence
@@ -19,4 +19,12 @@ updated: 2026-07-31T15:26:17Z
 
 [[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/automatic_word_proof|automatic_word_proof]]: ...
 
+[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/nu_witness_mahler.py|nu_witness_mahler.py]]: ...
+
 ***
+
+[[spine_potential/L527_g1_tower_kill/routes/automatic_word_slice_tif/evidence/nu_witness_mahler.py|nu_witness_mahler.py]]: The Mahler cast of the rung: exact-integer verification that the
+four-point 4-Mahler decomposition of ν(w) equals L601's telescope to
+2-adic precision 2^14 bits, plus the functional-equation and
+digit-window checks. Run: `python3 nu_witness_mahler.py`; expect
+`RESULT OK nu_mahler_decomposition PREC=16384` and exit 0.

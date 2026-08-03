@@ -76,11 +76,14 @@ Borel–Dwork conclusion-type failure in a new costume).
 
 **2-adic AF lifting for regular singular systems**: Theorem
 2.1/Corollary 2.2 over C₂ — convergence on the 2-adic polydisc,
-condition (b) in `|·|₂`. The arithmetic legs (heights, Siegel lemma,
-T-independence, the Masser/Corvaja–Zannier vanishing theorems) are
-place-free or algebraic; the analytic leg has the standard C₂
-maximum-principle analogue; precedents: Adams (Amer. J. Math. 88
-(1966), the one-variable p-adic Mahler method) and BDGP's p-adic run.
+condition (b) in `|·|₂`. The arithmetic legs (heights, T-independence,
+the Masser/Corvaja–Zannier vanishing theorems) are place-free or
+algebraic; the analytic leg has the standard C₂ maximum-principle
+analogue; precedents: Adams (Amer. J. Math. 88 (1966) — the p-adic
+Gelfond–Schneider auxiliary-function machine, the correct precedent
+class for the estimates, not a Mahler-method print) and BDGP's p-adic
+run (the Manin case; Pellarin's survey states the p-adic clause;
+primary sighting of the Inventiones statement still owed).
 2-adic bonus: condition (b) at v = 2 reads `|α^{v_k}|₂ = 2^{−N_k} → 0`
 — free for every schedule — and the Mahler method's geometric gain
 carries no height-split window (the corridor's γ-disease is a
@@ -96,6 +99,44 @@ the transposed chain or name the first genuinely failing lemma;
 (elementary exponent-set argument, owed); (iii) per-family DIV\* and
 H1 membership in the TENDING form via L577(E) — the reach card's
 membership currency, re-proved off-class per family.
+
+**Obligation (i), discharged in survey form (lead grade; the
+assembly is owed, the audit is done).** The full lemma chain of
+arXiv:1809.04823's Thm 2.1/Cor 2.2 was inventoried from the source
+against the C₂ maximum principle, with three findings. (1) **No
+failing lemma.** The chain's only deep Diophantine input — the
+vanishing theorem AF derive their condition-(C) supply from — is
+Corvaja–Zannier, Ann. Sci. ENS 38 (2005), Theorem 3, which is PRINTED
+at an arbitrary place ν of the number field (C_ν-convergent series,
+S-unit points tending to 0 in K_ν, height control; an explicit 2-adic
+instance runs on p. 78), so it needs no transposition at all, and a
+p-adic Masser print is not needed (Masser's role is subsumed).
+(2) **The analytic surface is three items, all standard swaps**: the
+Cauchy coefficient inequality (⇢ Gauss-norm identity on closed
+polydiscs), geometric tail summation (⇢ the ultrametric inequality),
+and one triangle subtraction (⇢ the ultrametric equality case) — no
+Schwarz lemma, no zero-counting, no compactness anywhere in the
+machine; the auxiliary function is a valuation-kernel construction
+with no Siegel lemma, and the historical Loxton–van der Poerten index
+gap is fixed algebraically (Noetherian ring argument), so it
+transposes for free. The one genuinely new lemma for FULL generality
+— the 2-adic regular-singular gauge — is vacuous for this route's
+system (explicit unipotent gauge `Φ = [[1,0],[F,1]]`, ultrametrically
+convergent term by term). (3) **The import target should be re-pinned
+to the successor print arXiv:2012.08283** (the 2020 rewrite: the
+regular-singular hypothesis is gone; the core is Nullstellensatz
+relation matrices — place-free — replacing the gauge entirely).
+Caveat carried: CZ05 Proposition 3's at-ν display was not sighted
+(only the ramified-gauge branch consumes it; this route's analytic
+gauge never does). Supply honesty for the shared break ledger: the
+assembled chain outputs independence of Mahler-function VALUES —
+ν-integrality genre through L601 and the tape form — and nothing in
+it sees an individual toll block; an effectivized version would be
+upstream supply for the saturation demand's instrument CLASS, never
+the per-block corner. The remaining work on (i) is assembly: re-prove
+the r = 1 analytic-gauge case over C₂ with the three swaps —
+write-up-sized, no new mathematics sighted; it would be the first
+char-0 p-adic-place Mahler-method print (searched absence).
 
 ## The witness
 

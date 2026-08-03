@@ -110,6 +110,21 @@ superseding: SV 2007 states general K AND general place with the
 measure included, so the fetch obligation points there rather than
 at VW 1991 (a Springer wall replaces an Elsevier wall); the bridge
 is one fetch plus a hypothesis-fidelity check, zero new mathematics.
+Fetch status — PARTIALLY MET, review-level: SV 2007 is pinned exactly
+(O. Sankilampi, K. Väänänen, "On the values of Heine series at
+algebraic points", Result. Math. 50 (2007), 141–153, DOI
+10.1007/s00025-006-0240-2; full text paywalled, no OA location), and
+the zbMATH review's transcribed M-formula anchors the triangulation:
+`M = 1/Γ(D,0)` exactly (minimal case `M = φ² = 2.618…`, window
+`φ = 1.618…` covering `ω₂ = L3` — the golden window; two-point/
+derivative/`d = 2`/`n = 1` cases all drop below `L3`, with `M̃ = 17`
+and `M/(M−1) = (√17+1)/4` reproducing the strip-infimum row to the
+digit, and `θ = (M−1)/(1−Mγ)` reproducing the corridor-flagship and
+constant-gap enclosures). The publisher abstract confirms archimedean
+AND p-adic cases with a measure given. Still walled: the printed
+measure EXPONENT — the surcharge bit stays on the derivation-audit
+YES; the interlibrary scan of Result. Math. 50, 141–153 remains the
+one-fetch confirmation target.
 
 The fiber-currency path this route carries, end to end: the tape
 form fixes ν(w)-integrality as the single non-positional input

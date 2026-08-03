@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-01T06:36:59Z
+updated: 2026-08-01T07:25:45Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -440,6 +440,14 @@ an explicit O(x^gamma) count of H1-prefix realizers — finitisation
 currency, an instrument ceiling, never the kill. Reformulation entry
 with the bridge priced.
 
+[[spine_potential/L527_g1_tower_kill/leads/naive_approximant_boundary/_index|naive_approximant_boundary/]]: The naive-approximant boundary on the exactly-linear ray, exact: the
+ray value is ν = −(1 + Θ_q(2q^{d₀}))/2 (q = 2/3); its partial sums
+have denominators exactly 3^{D_{i−1}} in lowest terms and 2-adic
+error valuation exactly D_i + i − 1, so the approximation exponent
+tends to 1/log₂3 from above — below the exponent-1 crossover integer
+exclusion requires; the naive data is exactly prefix-cylinder
+strength, and the multiplicative gap factor is log₂3.
+
 [[spine_potential/L527_g1_tower_kill/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family/]]: Lead: the literature verdict on the assembled M+/N family statement
 (collision_firing_boundary), component by component. The collision
 mechanism itself is published -- Dubickas 2009, whose Theorem 5 with
@@ -528,9 +536,12 @@ recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
 1915) slice of Zudilin math/0506086 — the construction's own
 optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
 1974, re-proved by Zudilin), and its 2-adic transposition puts
-(3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
-ladder-exactness and the absent +1 site; the AMV primary remains
-an unretired debt.
+(3,2) INSIDE the window (L3 < 144/89 < φ). The AMV primary is now
+opened and retired NEGATIVE (window tops at 1.0725 < L3); the
+published p-adic windows covering L3 on the theta ladder are the
+Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
+primary-read, measure strength) — the fence's force is now
+entirely off-ray.
 
 [[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The finitisation step of the SUST instrument named exactly and its
 positional face closed: (S) ⟺ (S_tail) ∧ RDX (candidate proof), and
