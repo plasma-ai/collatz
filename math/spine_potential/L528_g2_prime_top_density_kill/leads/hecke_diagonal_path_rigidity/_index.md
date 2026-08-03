@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dead
 created: 2026-07-30T19:29:52Z
-updated: 2026-07-31T08:31:05Z
+updated: 2026-08-01T05:18:25Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity
@@ -22,7 +22,8 @@ updated: 2026-07-31T08:31:05Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/_index|evidence/]]: Exact finite first probe of word entropy, bounded-depth returns, drift, and
 the moving-lattice interpretation, with a firing mutation for every leg;
 plus the receiver-dichotomy, left/right-separation, and thick-phase
-drivers certifying the four-convention kill.
+drivers certifying the four-convention kill, and the module-consistency
+check tying the right bullet's lattice to the `Z[1/2]` declaration.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/g1_statement_draft|g1_statement_draft]]: Exact tier-0 interface after the diagonal receiver falls: a false literal form and the obligations for an asymmetric repair.
 
@@ -36,6 +37,16 @@ own design offers. The intended direction was **weaker-but-informative**:
 even a repaired G1 plus G2 would touch only the
 empirically-positive-entropy recurrent subface of L528/L529, never
 zero-entropy or non-recurrent enemies.
+
+**Wave-7 verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
+verifier report commit `61bdc604`).** Two surfaces are distinguished.
+The frozen DICHOTOMY package was **refuted-as-stated** because its route face
+used `g_k·Z[1/6]²` for the `S_2`-right object, although that module is constant.
+The principal Theorems A–C, Corollary D under live tier-2 L683, the pointwise
+thick-phase statement, and the reopening consequences at the `Z[1/2]`
+convention were **refutation-failed** under the disjoint pass. The module
+declaration below is an author repair. Later bytes inherit neither candidate
+verdict and no promotion is asserted.
 
 ## First probe and exact obstruction
 
@@ -51,11 +62,18 @@ The receiver itself fails before G1, under all four conventions the
 recorded design offers — two place sets (`S = {∞,2,3}`, and `S = {∞,2}`
 with the 3-part acting as a Hecke correspondence) crossed with two coset
 conventions (a *left* quotient `Γ\G` for the point-path; a *right*-coset
-object, the moving lattice `g_k·Z[1/6]²`, for the shortest-vector
-statistic). With the shortcut prefix
+object, the moving lattice `g_k·R_S²` (`R_{S_3}=Z[1/6]`,
+`R_{S_2}=Z[1/2]`), for the shortest-vector statistic). With the shortcut
+prefix
 
     g_k = [[3^{a_k}/2^k, rho_k/2^k], [0,1]],
     g_k^{-1} = [[2^k/3^{a_k}, -rho_k/3^{a_k}], [0,1]]:
+
+The coefficient module is load-bearing. For seed `3` at `k=1`,
+`g_1=[[3/2,1/2],[0,1]]` and `g_1^{-1}=[[2/3,−1/3],[0,1]]`; hence
+`g_1∈GL_2(Z[1/6])` and `g_1·Z[1/6]²=Z[1/6]²`, while
+`g_1∉GL_2(Z[1/2])`. Reusing the `Z[1/6]` module on the `S_2`-right
+face would erase the only contentful convention.
 
 - **`3 ∈ S`, either side.** Every entry of `g_k` and of `g_k^{-1}` is an
   `S`-integer and `det g_k = 3^{a_k}/2^k` is an `S`-unit, so
@@ -83,7 +101,13 @@ statistic). With the shortcut prefix
   The retained datum is `rho_k mod 3^{a_k}`, equivalently the residue
   `x_k mod 3^{a_k}`; the moving lattice is
   `{(x,y) ∈ Z² : x ≡ x_k y (mod 3^{a_k})}` up to 2-power scaling, of
-  covolume `3^{a_k}`. The recorded design read integrality — the vector
+  covolume `3^{a_k}`. (Equivalently, this lattice **is** the face's
+  `S_2`-right object: `2` is invertible in `Z[1/2]`, so
+  `g_k·Z[1/2]² = {(x,y) ∈ Z[1/2]² : 2^k x ≡ ρ_k y (mod 3^{a_k}Z[1/2])}`,
+  and `ρ_k = 2^k x_k − 3^{a_k}n ≡ 2^k x_k (mod 3^{a_k})` turns that
+  congruence into the displayed one — the repaired declaration names the
+  object this bullet already used; `evidence/module_consistency.py`.)
+  The recorded design read integrality — the vector
   `(x_k, 1)` small at both finite places — as its boarding pass; that
   vector is in fact the cusp certificate: `(x_k, 1) = g_k·(n,1)^T` lies
   in the moving lattice with `S`-height exactly `x_k`, so
@@ -92,7 +116,7 @@ statistic). With the shortcut prefix
   `m^R(g_k) ≤ (n+s_k)·2^{-k(1 - (a_k/k)·log₂3/2)} ≤ (n+s_k)·2^{-0.2075k}`.
   On a divergent orbit `s_k` is bounded: its increment at each odd step
   is exactly `(n+s_k)/(3x_k)`, the reciprocal sum converges by
-  [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1), and a
+  [[spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2), and a
   discrete Gronwall bound gives `s_k ≤ (n/3)·A·e^{A/3}` with
   `A = Σ 1/x_k`. Hence `m^R(g_k) → 0` at least exponentially,
   `{k : m^R(g_k) ≥ ε}` is finite for every `ε`, and every weak-* limit

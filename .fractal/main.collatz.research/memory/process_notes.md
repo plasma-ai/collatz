@@ -2839,8 +2839,8 @@ BX open cells close).
 
 Run 3 (the 43-leg resume) was ALSO killed at a session teardown —
 mid-leg 22 (`tail_fed_floor_instrument`, header printed, no output;
-legs 1–21 green by fail-fast design). Cumulative green: 16 (run 2)
-+ 21 (run 3) = 37 of 59. The final 22 legs (list
+legs 1–21 green by fail-fast design). Cumulative green: 16 (run 2) +
+21 (run 3) = 37 of 59. The final 22 legs (list
 `tmp/review/legs_rest2.txt`, re-including the interrupted leg) now run
 DETACHED (setsid/nohup, PID 72987) into
 `tmp/review/battery_5_20_run4.log`, with a marker file
@@ -2858,3 +2858,503 @@ in run4.log — a leg red on a foreign row is a waiver candidate per the
 5.16/9519E785 precedent (root radioed, not edited); a leg red on OUR
 filed evidence blocks the outbox claim and is repaired at the warmest
 seat.
+
+## 5.29 PREPARE census (2026-07-31)
+
+- **Iteration-label aliasing, on the record:** the harness names this
+  iteration 5.29; every "5.21" forward-reference in the 5.20 MANAGE
+  census above means THIS iteration. (The fleet's counters jumped in
+  step — the root's wave went 1.21 → 1.28 the same way.)
+- **5.20 battery handoff EXECUTED at this seat:** marker
+  `tmp/review/battery_run4.done` = GREEN, cumulative 59/59 legs green
+  (runs 2–4). 47 untracked leg-runtime deposits under `math/` swept
+  (gitignored `**/evidence/output/` + `__pycache__` species; wiki cache
+  kept); zero tracked drift. Fingerprint addendum landed on the 5.20
+  audits entry: surface already captured whole by auto-commit
+  `d5c8340d`; charter command returned the empty-blob token
+  `e69de29b…` (surface empty — nothing claim-bearing uncommitted).
+  The 5.20 entry is no longer stale at the finish gate.
+- **Two-stage parent merge (root PREPARE ran concurrently):** wave 1 =
+  the 1.21 census (73 commits) at `4c57fdb6`, two conflicts resolved
+  upstream-side (tschakaloff probe/deep_probe JSON — `elapsed_seconds`
+  timing noise only), NONE parked; wave 2 = the 1.28 census (87
+  commits) at `216a080b`, clean. Parent level at census close. The
+  root's 1.28 wave had already absorbed this branch through
+  `9fe5bdcc`.
+- **verify_cycle2 MERGED** (`--no-ff`, `9fe5bdcc`) — the merge the 5.20
+  census deferred. Trajectory verdict from the committed diff: ON
+  TRACK and COMPLETE — both lots delivered exactly as radioed (report
+  + preserved harness under its node memory; $54.61 of $150). **The
+  5.20 intake item is now UNBLOCKED: grade the steward report on the
+  MERGED artifacts (root countersigning) — top intake this PLAN.**
+- **Subtree: all 13 children terminal** (12 completed +
+  mc_universality_gap exited-at-reserve). Nothing active, nothing
+  paused, no reconciliation debt.
+- **Upstream deltas that move THIS node's docket** (detail in the 5.29
+  deltas brief, `tmp/prepare_deltas.md`): (1) a `digit_forcing` DOOR
+  now stands on L527's ladder with a dedicated root crew
+  (`main.collatz.door_digit_forcing`, live) — the chartroom does not
+  prosecute it, but overlap with our L527 queue leads is triage
+  material; (2) L527 ladder grew ~10 new leads/routes from g1 (incl.
+  sunit_alignment_bridge, unified_pin_lemma, vw_measure_dividend —
+  the 791D767A intake species); (3) verify verdicts: L683
+  fidelity-confirmed (our foundations row), L601 fidelity-DEFECT,
+  fence-regrade lot2 refuted-as-stated; (4) new mints L602/L603
+  (quasi-affine reach + collapse no-cancellation, tier 0) and
+  L690–L692 (keyhole rigidity/optimum/two-rung decoder, tier 0);
+  L619 gained a kernel triple; L647 tier 0 → 1; L565 restated
+  (priority trichotomy); (5) research lane cap raised 3,800 → 4,500
+  on the armed ledger; (6) evidence outputs are now fleet-wide
+  gitignored (`**/evidence/output/`, regenerate-on-demand; tracked
+  outputs stay tracked, new intentional commits use `git add -f`).
+
+## 136.1 PREPARE census (2026-07-31)
+
+- **Label aliasing, third jump:** the harness stamps this iteration
+  136.1 (continued run after the operator's pause-window deploy; prior
+  label 5.29). The 5.29 iteration ended AT its PREPARE — no PLAN ever
+  consumed the 5.29 deltas brief, so the 136.1 brief carries all its
+  mission-relevant deltas forward verbatim-in-substance. Nothing was
+  skipped; no iterations exist between 5.29 PREPARE and 136.1.
+- **Parent merge (`8634ac64`, one commit `9088cef5`, clean):** the
+  pause-window canon repairs. (1) `crew__00_prepare` canon page gains
+  the PREPARE order-of-acts paragraph (memory rules, then
+  `fractal node list`, before any merge — this branch's deployed steps
+  already carry it via `3c726976`; canon page and steps now agree).
+  (2) `steward__profiles` gains the fill-sheet seeding law — explicit
+  0/0/0 lockdown on the spawn line, battery populated byte-for-byte AT
+  seeding (stub battery = defective seed), seed gate exit-0 recorded
+  before start — **binds every future steward seed this node authors**
+  (extends the 5.3 checklist). (3) `canon_friction` gains the
+  credit-outage crash class: after any outage, **each node's first
+  attached seat re-anchors its iteration-keyed cadences explicitly** —
+  this iteration's PLAN owes that re-anchor (compass cadence,
+  per-iteration budget judgments) given the 5.29 → 136.1 jump.
+- **Children: all 13 terminal, zero unmerged commits on every branch,
+  no reconciliation debt.** No child merges this seat; trajectories
+  stand as judged in the 5.20/5.29 censuses.
+- **Standing docket unchanged by the merge:** top intake = grade the
+  verify_cycle2 steward report on the merged artifacts (root
+  countersigns; both lots refuted-as-stated — barrier_unification and
+  ladder_step_closure promotion candidates revert to awaiting-repair).
+  Scout hold (fifteenth) revisits at THIS iteration's MANAGE.
+- **Budget authority:** `helm/ledger.md` research row = 4,500 (matches
+  the state block); the harness session pool prints 4,250. PLAN runs
+  `fractal node cost remaining` attached and prices against the lower
+  reading until reconciled.
+
+## 136.1 fold (REVIEW, 2026-07-31)
+
+- **The 136.1 pose came home whole (audit SURVIVED, audits.md 136.1).**
+  verify_cycle2 GRADED at PLAN from the merged report bytes: **CONCUR in
+  full on both lots**, two-surface rule held (frozen all-parts packages
+  refuted-as-stated at pin `481aa091`; mathematical cores
+  refutation-failed on structurally disjoint second cycles). Root
+  countersign requested (radio draft `tmp/resolve/radio_draft_root.md`,
+  COMMIT sends — wave5 pattern). **The seventh repair wave FILED**
+  (`upgrade_full` variant): A1–A3 + B1–B6 complete on both lead trees,
+  (V) two-surface verify records adopted on both leads (six child legs
+  byte-identical; repaired bytes inherit neither frozen verdict), and the
+  chain's statement upgrade on STEPCL — the **closed-form transport shift
+  PROVED on the face** (self-contained from unimodularity + the conductor
+  congruence; sign/beta/phase transport at every rung with no discrete
+  log; new aggregated 702-cell leg `evidence/transport_shift.py`, three
+  firing hypothesis controls, 15230-bit deepest modulus) and the
+  **fan-mode word proved = the continued fraction of log_2 3 in run
+  lengths** (four determinant cases; run-length reading classical). Both
+  tier 0, author-recorded, verified at CONVERGE + RESOLVE + this REVIEW's
+  own hand derivations. Filing verified by bytes: 21/21 STAGE_UP manifest
+  OK on the real tree; acceptance 30/30 with six firing controls from the
+  filed tree; both evidence roots green at full bounds from tracked homes;
+  wiki update idempotent, lint/ledger/reflint clean.
+- **Promotion candidates (i) barrier_unification and (ii)
+  ladder_step_closure: awaiting-repair → repaired-awaiting-wave-8.**
+  Neither joins the in-flight wave-7 docket. Wave-8's docket must quote
+  the NEW statement literals (the proved shift paragraph, the mode-word
+  paragraph), never the pre-repair ones.
+- **Mint map: unchanged** (no mint; L585/L586 spent, L668–L682 intact).
+  Tier map unchanged — both leads tier 0; adopted frozen verifier records
+  confer no tier on later bytes.
+- **Process lessons (binding):** (1) The wave's acceptance battery anchors
+  the B root's FINAL PRINT byte-exactly (`endswith`) and the face's
+  `Verified exactly on …` sentence by regex (single space after
+  "Verified"; DOTALL gap to `deepest modulus … bits`) — any future edit
+  near either re-runs the battery; a reworded print or wrapped anchor
+  reds a filed page with a disarmed mutation. (2) Statement upgrades trim
+  uncarried figures: the mode-word draft's direction-run list and depth-46
+  counts had no in-tree carrier and were cut at RESOLVE — figures on a
+  face need carriers in the same tree; proved statements need none.
+  (3) `git apply` from a cwd inside a worktree SUBDIRECTORY silently
+  skips all paths and exits 0 (CONVERGE V6, reproduced) — apply at the
+  repo root, verify by bytes, never by exit code.
+- **Open remainder carried:** root-side receipt of the steward's verdict
+  copies (5306BF9A/B3EBE1AA) is attested by node memory + the merged
+  report, not verified from this node — COMMIT sends the radio with the
+  memory-attested phrasing as drafted. The STEPCL deep sweep (`--deep 46`,
+  478227-bit modulus, ~6 min) stays opt-in; the default 702-cell run is
+  the filed corroboration scope.
+
+## 136.1 MANAGE census (2026-08-01)
+
+- **Subtree at census: 13 prior children ALL TERMINAL** (12 completed +
+  mc_universality_gap exited-at-reserve; spends final per `fractal node
+  list`, no unpriced rows, no stalls, no OR-routes, no merges owed).
+  Inbox quiet at census open.
+- **verify_wave7: SPAWNED, VERIFIED, STARTED** (steward, $150 cap / $90
+  iter / 90m step-timeout / 0/0/0 lockdown / --no-sync --local --blind;
+  pin `27137c35` ×2 sites — predates the seventh-wave filing, so the
+  frozen tree is unaffected by this iteration's repairs). FOUR-lot docket,
+  all first cycles: W = WSTAR (rj_affine_rigidity_program w* package),
+  K = repaired KAPPA (tail_fed_floor_instrument, blocks I–IX),
+  D = repaired DICHOTOMY (hecke_diagonal_path_rigidity,
+  receiver_dichotomy.md Theorems A/B/C + Corollary D), E = BUNDLE
+  (event_stream_cap: five-row table + SUPPLY-ZERO + IDENT forms + gap-one
+  impossibility). K/D seeds name the wave5-harness disjointness fence;
+  scope datum excludes the seventh-wave BARRIER/STEPCL trees (wave-8's).
+  Seed = verify_cycle2 deployed fences under the NEW fill-sheet seeding
+  law: 0/0/0 on the spawn line ✓, scoped read-only test.sh (912B)
+  populated byte-for-byte AT seeding ✓, seed gate exit-0 recorded before
+  start (spawn_check SEED CLEAN, steward) ✓. Full battery ALL GREEN:
+  config read-back (150/90/90m/0/0/0, local=true, blind=true,
+  sync=false); steps 01/03/04 byte-identical to the cycle2 fences,
+  00-PREPARE diff = pin fill only (2 lines), 02-EXECUTE diff = charge
+  fill only (the four-lot paragraph + docket-order line); pins
+  codex/gpt-5.6-sol (detached) on EXECUTE + claude/claude-fable-5
+  elsewhere, requires_approval false ×5; seed block byte-equal (4,388B);
+  fidelity greps sentinel/sponsor's-go/masthead/Kafka = 1 each,
+  commit-auth ×2, both fleet terms, pre-adjudication ×2; stale-label
+  sweep zero (no old pin, no lot A/B, no PERTIF/ALET, no second-cycle
+  residue); math_prompt.md byte-identical to the canon fence (26,742
+  chars — the 26,808 figure is the same bytes measured as UTF-8;
+  recorded so the variance stops resurfacing), config.toml key above
+  first [section]. Started; post-start subscription table: child side
+  EMPTY (blind holds; the two rows are this node's standard parent-side
+  outbox/public wiring). Verdicts expected at prio 6 to this node AND
+  the root. 50%/75% marks: $75/$112.50. KERNEL-NEXT: all four lots are
+  first-cycle — no lot can trigger the two-cycle event this wave.
+- **Ownership triage ruled (the plan §6 item):** `sunit_alignment_bridge`
+  STAYS on this node's queue — root routing 791D767A (p6) is explicit
+  ("SCOUT 24.17 ROUTED TO YOU"), with CV1 scope confirmed (ineffective
+  subspace conclusions are non-anchored and suffice). The 1.20 "3 leads
+  to the door crew" are the Z_3-side-convergence set, a different 24.17
+  subset. Boundary noted from the same radio: the Strassmann/Mahler
+  lacunary adjacency's CONSUMING FRONT is the door program
+  (door_digit_forcing) — matured product routes there, prosecution never
+  ours.
+- **Scout ruling: HOLD, sixteenth consecutive (decided on the record,
+  this seat):** the queue is oversupplied without new width —
+  sunit_alignment_bridge confirmed ours, storage_immune_window,
+  greedy_digit_matcher, beatty_hecke_mahler, two_adic_island_probe,
+  expanding-word routing, G1-R, the wave-8 pool (repaired
+  BARRIER/STEPCL) forming behind wave-7, and wave-7 verdicts inbound.
+  Width the queue cannot consume; not a budget reflex (~$4,141
+  session-remaining at this census). Revisit at next MANAGE.
+- **REVIEW-boundary continuity (the 5.18/5.20 species, handled):** the
+  136.1 REVIEW session ended while the 77-leg gate battery ran; the
+  battery was launched nohup-detached with marker
+  `tmp/review/battery_136_1.done` and SURVIVED the teardown (verified
+  running at this seat). Platform note, binding: **this host has no
+  `setsid`** — the first detach attempt died silently on
+  command-not-found swallowed by a redirect; `nohup bash -c '…' &
+  disown` is the working pattern; verify the log file exists within
+  seconds of any detach. The marker handoff (GREEN → sweep deposits →
+  fingerprint addendum on audits 136.1; FAILED → read the failing leg,
+  foreign-row red = waiver candidate per 9519E785, our-page red =
+  repair at the warmest seat) executes at this seat when the marker
+  lands, else falls to COMMIT per the post-mortem note.
+
+## 136.1 COMMIT addendum — the sweep scar (binding)
+
+- **The deposit sweep at the COMMIT seat deleted 41 TRACKED evidence
+  output files** (`find math -type d -name output -path '*/evidence/*' |
+  xargs rm -rf` — the pre-gitignore-era outputs are tracked, and the
+  fleet norm says tracked outputs STAY tracked). Caught one commit late
+  from the commit's own delete-mode lines; all 41 restored from the
+  parent commit and committed (`89bf2625`); net two-commit diff carries
+  ZERO deletions. **Binding rule: a deposit sweep removes only paths git
+  does not know — sweep by `git status --porcelain` / `git ls-files
+  --others` output or `git clean -ndX` preview, NEVER by find-over-path
+  shape.** Read the commit's own diff stat after every commit (the
+  charter's `git diff HEAD~` re-read is what caught this).
+- Battery disposition recorded on the audits addendum: KILLED-PARTIAL at
+  COMMIT per the compute-kill law (37/77 legs green incl. both filed
+  legs; gates green; remainder = prior-iteration foreign legs, ran-list
+  at `tmp/review/battery_136_1_ran.txt`) — next warm seat re-runs the
+  remainder per the chunked-battery handoff.
+
+## 136.2 PREPARE census (2026-07-31)
+
+- **Order of acts held** (rules read, `fractal node list` read, PRE_MERGE
+  `1d48d5e0` recorded before any merge). **Parent merge CLEAN**
+  (`fcff2d58`, 4 commits): L683 GT-FLOOR **booked TIER 2** (second full
+  kernel triple; our L647 floor row strengthens), band_deficit_partition
+  lead filed on L528's ladder (root 138.1, tier 0, driver-based — no
+  battery leg), fence extremal below-clause repaired at the regrade
+  steward's exact i=58 finding (19/10 floor unaffected), ledger Position
+  rewritten (outage record; +9,000 L527 realization concentration
+  executing; registry meters reset — cumulative positions ride
+  memory/helm). Zero conflicts, none parked. **Zero eligible child
+  merges** (13 terminal, zero unmerged; verify_wave7 ACTIVE, $2.85 of
+  $150, untouched). Read-only gates ALL GREEN post-merge (ledger --check,
+  reflint, display-gate 0 offenders, three lints exit 0). Outbox note
+  `DA386577`.
+- **136.1 battery handoff EXECUTED at this seat:** artifacts survived in
+  the NODE tmp (the worktree-root `tmp/` never existed — different dir).
+  Touched-legs list recomputed vs merge-base `40822e1a`: 77 legs, same
+  scope; zero ran-list legs invalidated by the merge (file-by-file
+  check); kill-point leg re-included → **40-leg remainder relaunched
+  nohup-detached** (runner/lists/log under `tmp/review/`, marker
+  `battery_136_2.done`, ran-list `battery_136_2_ran.txt`; log verified
+  live; no `setsid` on this host). Marker handoff: GREEN → cumulative
+  77/77, fold + deposit sweep BY GIT-STATUS OUTPUT ONLY (sweep-scar
+  rule); FAILED → foreign-row red = waiver candidate (9519E785
+  precedent), our-page red = repair at the warmest seat.
+- **Verified:** the 136.1 countersign request WAS SENT (`21DF43D7`, prio
+  6 to root, in the sent log) — nothing owed on that thread. The 136.1
+  cadence re-anchor was executed at 136.1 PLAN §0 — no debt.
+- **Docket unchanged by the merge:** wave-7 verdicts inbound (four
+  first-cycle lots W/K/D/E); wave-8 pool (repaired BARRIER/STEPCL,
+  new-literals rule) behind it; queue oversupplied (scout hold sixteenth,
+  revisit THIS MANAGE). Watch SYNC for the root-side sturmian-corridor
+  L527 route (awaiting integration upstream — may route to us).
+- **Budget:** registry `fractal node cost remaining` $4,369; harness
+  session pool ≈ $4,117. PLAN prices against the LOWER reading (136.1
+  rule). verify_wave7 cap outstanding: $150 (marks $75/$112.50).
+
+## 136.2 REVIEW census (2026-08-01)
+
+- **Pose SETTLED: SAIL — filed.** `sunit_alignment_bridge` (L527 routes
+  ladder) matured and FILED at this seat from RESOLVE's merged staging
+  (six files, byte-exact per `tmp/resolve/promote/STAGING_MANIFEST.sha256`;
+  ATTACK's earlier `PROMOTION.patch` superseded — it carried the refuted
+  injectivity clause). Bridge price on the filed face: **ONE open
+  obligation (G1, growing-n p-adic finiteness)**. THEOREM ND (gap
+  hypothesis; every block of w*/w**, every fixed m ≥ 1) discharges the G2
+  non-degeneracy clause — including the block-6 global form whose 2^29
+  enumeration is declined on the face; FACT PI refutes time injectivity
+  (U_{t+ℓ} = 3^ℓ U_t inside a run), replaced by the class-count clause;
+  the finitely-many-runs corner priced (frozen valuation vs growing
+  height). Audit verdict SURVIVED (audits.md 136.2) on my own proof walk
+  + independent enumeration (92,070 word/m pairs, zero degeneracies on
+  hypothesis-holding words; `tmp/review/audit_nd_own.py`) + fresh leg runs
+  byte-identical to the filed snapshots. Death triggers: none fired (no
+  vanishing-subsum family; box max 25/64 < 3/5).
+- **Adoption radio owed at COMMIT**: `tmp/resolve/radio_draft_g1_adoption.md`
+  to `main.collatz.g1`, root copied — the route is charted and sailable;
+  first increment on the face (the G1 subproblem restricted to w*).
+- **Mint map: NO CHANGE** (L668–L682 held, zero minted). Graduation of the
+  run-compression identity + THEOREM ND to carrying claims: FLAGGED as
+  promotion candidates for the front to request at adoption; also staged
+  below for a verify child if next PLAN prices one.
+- **Battery handoff CLOSED: cumulative 77/77 GREEN.** The 136.2 marker
+  read GREEN (40/40 remainder legs; `tmp/review/battery_136_2.done`,
+  ran-list 40). Deposit sweep executed at this seat BY GIT-STATUS OUTPUT
+  ONLY: untracked keyhole `mutation_results.json` deleted (battery runtime
+  deposit on a foreign L315 lead — sweeping it also cleared the standing
+  math-lint red); tschakaloff `deep_probe.json`/`probe.json` timing-only
+  drift reverted to HEAD bytes via `git show HEAD:<path> >` redirect
+  (the L583/5.15 precedent: foreign snapshot, semantic no-op). Zero
+  tracked-file drift beyond the filing.
+- **Gates at this seat: ALL GREEN.** ledger --check OK; reflint OK;
+  display-gate 0 offenders (176 displays); wiki lint math/wiki/helm all
+  "No issues found" (math at 531 notes — the note-count law: `_index.md`
+  pages are not counted, so the new evidence index leaves 531; CONVERGE's
+  532-expectation resolved, no signal); both evidence legs exit 0 from
+  tracked homes with default-output runs reproducing the committed
+  snapshots byte-identically; full test.sh battery relaunched at this
+  seat (disposition recorded on the audits addendum at fingerprint time).
+- **Technique notes (durable):** (1) cluster-ledger reading — the route
+  table's "least finite-prefix representative" is the least realizer of
+  the FULL prefix at depth N_k induced locally, NOT the least
+  window-local residue (partials agree, finals differ; RESOLVE hit it,
+  I hit the sibling species: w*'s κ-window stop rule is u_r ≤ κ with
+  κ_i = 25(i+1), NOT D_k < 1 — paraphrasing a filed recursion from a
+  summary instead of the page costs a false red). (2) The wiki
+  note-count law above. (3) `fractal node activity` carries no model
+  column — ATTACK attribution recorded as unattributable, standing rule.
+- **Intake queued for next PLAN (first order of business per the audits
+  law — refuted verdicts land on THIS node's filed pages):** wave-7
+  verdicts (9FA33194): W (rj_affine w*) refutation-FAILED (survived);
+  K (tail_fed KAPPA), D (hecke DICHOTOMY), E (event_stream BUNDLE)
+  REFUTED-AS-STATED with exact repair obligations in the steward's
+  reports — grading + repair wave + countersign routing. verify_wave7
+  FINISHED (D0A6B631, branch at 61bdc604) — outward merge at next
+  PREPARE, then wave-8 docket (BARRIER/STEPCL, new-literals rule) can
+  form behind the graded wave-7. Root triage 332F9085: N1 'CS-R'
+  (L529-critical ⇔ 2-adic non-integrality on drifted-Beatty words)
+  routed to this chartroom — candidate next pose beside the wave-7
+  grading. Scout hold is seventeenth-consecutive candidate at MANAGE
+  (queue: CS-R, storage_immune_window, greedy_digit_matcher,
+  beatty_hecke_mahler, two_adic_island_probe, expanding-word routing,
+  G1-R, wave-8 pool).
+
+## 136.2 MANAGE census (2026-08-01)
+
+- **Subtree: 14 children, ALL TERMINAL** (13 completed +
+  mc_universality_gap exited-at-reserve; zero unpriced rows, zero stalls,
+  zero OR-route losers running). Inbox quiet at census open.
+- **verify_wave7 COMPLETED — booked as real, verified from artifacts:**
+  branch tip `61bdc604` (its iteration 143.1) carries per-lot independent
+  verification harnesses (`memory/harness/lot_{w,k,d,e}/verify_*.py`) and
+  reports (+3,953 insertions over its pin `27137c35`; the diff's large
+  deletion count vs our branch is our parent-merge deltas absent on its
+  side — it branched pre-merge, expected). Verdicts delivered by radio
+  (9FA33194: W refutation-failed; K/D/E refuted-as-stated; disjoint
+  keeper legs preserved) + sign-off (D0A6B631). Spend $40.56 of $150 —
+  one clean iteration, closed on its charge, no cap drama. **Outward
+  merge of `61bdc604` deferred to next PREPARE** per the order-of-acts
+  law (PREPARE owns merge choreography); the grading consumes the merged
+  reports at next PLAN — recorded in the REVIEW fold and the plan
+  post-mortem, re-confirmed at this census.
+- **Spawns this iteration: NONE, as priced** (plan §5 ruled no spawn; no
+  deferred-spawn debt exists). Wave-8 verify spawn remains gated behind
+  wave-7 grading (next PLAN); its pool (repaired BARRIER/STEPCL,
+  new-literals rule) is unchanged.
+- **Scout ruling: HOLD, seventeenth consecutive (decided on the record,
+  this seat):** the queue is oversupplied without new width — next
+  PLAN's docket already carries (1) wave-7 grading + repair wave (K/D/E
+  refuted-as-stated on THIS node's filed pages — audits-law priority),
+  (2) CS-R intake (root 332F9085), (3) the wave-8 pool behind the
+  grading, plus the standing queue (storage_immune_window,
+  greedy_digit_matcher, beatty_hecke_mahler, two_adic_island_probe,
+  expanding-word routing, G1-R). Not a budget reflex (~$4,002
+  session-remaining at this census). Revisit at next MANAGE.
+- **Steering radios: none owed** — no child running, no re-aim, no
+  re-price, no wind-down. Escalations: none (COMMIT fires the g1
+  adoption radio + outbox one-liner per the post-mortem).
+
+## 136.3 PREPARE census (2026-08-01)
+
+- **Order of acts held** (rules read, node list read — 14/14 children
+  terminal, PRE_MERGE `2da930b5` recorded before any merge). **Parent
+  merge CLEAN** (`5cdcc97e`, 3 commits): root filed
+  confinement_digit_ledger on L528's ladder (root pen, tier 0, Theorems
+  I/G/C/A + D/E/E0/E.1, six drivers, audit SURVIVED at root);
+  digit_forcing_alignment_bridge repaired at root pen (conditional-H1
+  wording, sharpness label — witness attains β = −δ−1 so the −3 constant
+  is not witnessed sharp, 4log2(3)−5 limit, deficit_trend exact floor);
+  df_bridge killed contaminated, df_bridge2 at sea on pin `402c91c3`;
+  root census reads us "process-only WATCH" (predates the 136.2 sunit
+  filing — no action owed). **Child merge: verify_wave7** (`2ed2ff05`,
+  --no-ff; the outward merge deferred from 136.2 MANAGE): +3,726 lines
+  all under its node dir — per-lot harnesses + the 804-line report the
+  wave-7 grading consumes. Zero conflicts, none parked. Outbox
+  `CF2BFD39`.
+- **Gates post-merge:** ledger --check OK, reflint OK, display-gate
+  0/176; wiki+helm lints clean; math lint had ONE issue (L527
+  leads/_index link-row drifted by the upstream digit_forcing repair) —
+  `wiki update --path math` regenerated 1 desc, re-lint clean (533
+  notes; 531 → 533 = upstream's two new lead pages, advisory).
+- **No debts ride in:** battery handoff closed at 136.2 (77/77 GREEN;
+  relaunched full battery stopped at that seat per the compute-kill law,
+  justification on the audits addendum). Verified in the sent log: the
+  g1 adoption radio went out at 136.2 COMMIT (`73DF8423`; root copy
+  `B3C1C0A6`; outbox `AD64DEB7`). No NODE.md/helm/canon retunes in the
+  merge window.
+- **Child trajectory:** verify_wave7 ON TRACK → CLOSED, judged from the
+  committed diff ($40.56 of $150, one clean iteration, disjoint keeper
+  legs preserved). Subtree 14/14 terminal, all merged — zero unmerged
+  child work outstanding.
+- **Docket for PLAN (unblocked by this merge):** (1) wave-7 grading +
+  repair wave — K/D/E refuted-as-stated on THIS node's filed pages,
+  audits-law priority, reports now on-branch at
+  `.fractal/main.collatz.research.verify_wave7/memory/report.md`;
+  (2) CS-R intake (root `332F9085`); (3) wave-8 pool behind the grading;
+  standing queue unchanged (storage_immune_window, greedy_digit_matcher,
+  beatty_hecke_mahler, two_adic_island_probe, expanding-word routing,
+  G1-R). Scout hold seventeenth — revisit at THIS MANAGE.
+- **Budget:** registry $4,245.69; harness session pool ≈ $3,994. PLAN
+  prices against the LOWER reading (136.1 rule). No child cap
+  outstanding.
+
+## 136.3 fold (REVIEW, 2026-08-01) — the wind-down iteration
+
+- **WIND-DOWN ORDERS (p9, verbatim-read at this seat): 9A675D71
+  (captain) + 5AECE990 (root).** Effects executed: plan §5.1 wave-8
+  steward spawn CANCELLED (no spawns/re-arms from order time); estate
+  map written to `memory/state.md` (the closeout deliverable — claims,
+  tiers, verification docket, ranked walls, artifact map, start-here);
+  COMMIT owes the root report + the operator `DRAINED:
+  main.collatz.research` signal (drafts in resolve staging). MANAGE:
+  census only — 14/14 children terminal, nothing to relay the order to.
+- **The 136.3 pose came home whole (audit SURVIVED, audits.md 136.3).**
+  Wave-7 grading CONCUR executed on all four lots (graded at PLAN from
+  report bytes, three decisive grounds re-derived by own arithmetic;
+  root countersign 159CAC24 landed mid-iteration and independently
+  confirmed all three). The eighth repair wave FILED whole (33 files,
+  byte-exact from RESOLVE's staging, `git apply` at root + `diff -r`
+  verified): K target-sign + class relabel + (VI) conditionality,
+  D S₂-right module = g_k·Z[1/2]² + consistency note, E weak boundary
+  (equality family exact) + eventual-negativity clause (lock ⟺ k_N
+  even; −1-basin family), four two-surface (V) records at pin 27137c35,
+  PERTIF ordered repairs + two sibling pin mirrors (tape_weld_dichotomy,
+  minimal_gap_object). Four NEW red-capable evidence legs; all legs +
+  guards + keepers green from tracked homes at this seat; six new
+  mutations fire (direct runs).
+- **Lead finding (VII⁗), the iteration's margin:** (VII″)'s carry is
+  the orbit point (`k_p = x_{e_{p+1}}`, a two-line rearrangement of the
+  cylinder identity); bounded carry ⟺ eventually periodic; the (IX)(e)
+  nonvacuity gap priced at ZERO on the discriminated class; enemy-class
+  criterion uniformly violated by margin ≥ 1. Consequence (c) is a
+  walling-brick candidate: no cross-place comparison built from the
+  (VII″) carry constrains the class beyond the cylinder identity.
+  CONVERGE authored it; RESOLVE fixed its label collision ((VII‴)
+  already taken — filed as (VII⁗)) and supplied the converse argument;
+  REVIEW walked both directions by hand. Tier 0; NOT a breakthrough
+  (all three seats concur — the engine is the cylinder identity).
+- **Battery disposition (compute-kill law):** touched main.py set vs
+  merge-base 40822e1a = 78 legs = the 77 certified cumulative at 136.2
+  + sunit main.py (this seat, green). The five certified legs inside
+  this filing's trees re-ran green at this seat on FILED bytes (the
+  face-anchor risk answered); the other 72 have zero bytes changed in
+  scope.
+  Gates all green (ledger --check, reflint, display-gate 0/176, wiki
+  lint math 532 notes = one pre-existing warning REMOVED by the K desc
+  trim). Zero output-snapshot drift (deterministic legs reproduced
+  committed snapshots).
+- **Chain provenance quirk (recorded):** both ATTACK and CONVERGE first
+  seats died exit 143 and completed on retry; the retry records are the
+  audited subjects, both fresh-stamped. My own first mutation-loop read
+  a false exit-0 six-for-six (zsh loop bug — the 136.2 paraphrase-bug
+  species); direct per-command re-runs are the evidence.
+- **Mint map: NO CHANGE** (L585/L586 spent; L668–L682 held, zero
+  minted). No door walled, no tier moved, no roadmap pointer.
+- **Verification docket for the next leg** (promotion candidates —
+  flag, never fire; wave-8/9 cancelled by the drain): the five bundles
+  listed in `memory/state.md` § verification docket. Every repaired/
+  extended byte from 136.1/136.2/136.3 is tier-0 author work until a
+  fresh-context pass runs.
+- **CS-R stays HELD** (no tracked filing on this branch; root told in
+  the COMMIT radio). Standing queue unchanged, honestly NOT-EXECUTED,
+  named in the estate map.
+
+## 136.3 MANAGE census (2026-08-01) — under the wind-down order
+
+- **Subtree: 14 children, ALL TERMINAL** (13 completed +
+  mc_universality_gap exited-at-reserve $228.60/$250), read from
+  `fractal node list` at this seat: every spend recorded, zero unpriced
+  rows, zero stalls, zero active/paused lanes, zero unmerged work
+  (verify_wave7's outward merge landed at 136.3 PREPARE). Inbox 0
+  unread at census open.
+- **Drain-order execution at this seat (9A675D71/5AECE990, p9):**
+  (1) NO SPAWNS — the plan §5.1 wave-8 verify steward is CANCELLED on
+  the order, confirmed at this census (the priced $150 never leaves the
+  budget; the five-bundle verification docket rides
+  `memory/state.md` for the next leg). No re-arms. (2) Relay to active
+  descendants: NONE EXIST — nothing to relay; sealed stewards: none
+  running. (3) Backlog grading: none outstanding — wave-7 was graded at
+  this iteration's PLAN and the repairs landed at REVIEW; no delivered
+  steward report is ungraded; all keeper legs are ADOPTED in-tree at
+  their pages' `evidence/verify/` (byte-checked against commit
+  61bdc604 at REVIEW).
+- **Scout: never armed; the eighteenth-consecutive hold is now
+  PERMANENT BY ORDER** (no new spawns under the drain). Recorded as a
+  judged wind-down state, not a budget reflex — the standing queue and
+  CS-R ride the estate map as named open intake for the next leg.
+- **Steering radios: none owed** (no child running, no re-aim, no
+  wind-down to signal). Escalations: none — COMMIT sends the two owed
+  radios (root report + operator DRAINED signal, drafts in resolve
+  staging).
+- **Subtree ledger at close: $795.51 total child spend against
+  $2,500 of armed caps across 14 lanes (ten at $150, four at $250);
+  zero open caps outstanding.**

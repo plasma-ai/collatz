@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:50:39Z
-updated: 2026-07-30T16:15:24Z
+updated: 2026-07-31T21:32:31Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence
@@ -26,8 +26,9 @@ and countermodel, the (Nd) balanced-branching dichotomy, and the
 finite-modulus surviving ray. Stdlib only, no floats; exit 0
 only when every check passes.
 
-[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/run.log|run.log]]: A reference transcript of the eleven expected output lines; carries
-no evidentiary weight — re-run the script.
+[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/run.log|run.log]]: A reference transcript of a full-bound repaired run; carries no evidentiary weight — re-run the script.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/_index|verify/]]: Preserved second-cycle legs and two-surface candidate verdict record for BARRIER.
 
 ***
 
@@ -35,8 +36,9 @@ no evidentiary weight — re-run the script.
 cites is present and `proved`, with the tier pinned on the fifteen carrying
 rows and deliberately unpinned on the quoted rows (L328, L568, L580, and the
 backward-package cluster L49, L96–L101), so a refutation fails the leg while
-a promotion of a tier-0 row does not; (leg 2a)
-the L34 ghost sizes from 4 increase strictly, never attain 1, and satisfy the
+a promotion of a tier-0 row does not; (leg 1b) the typed table re-derives exactly
+`M=2; R=2; C=5` and agrees with the machine-read declaration; (leg 2a)
+        the L34 ghost sizes from 4 increase strictly, never attain 1, and satisfy the
 exact bound `d_m·4^m >= 4·5^m`; (leg 2b) the three `T_{-1}` cycles of 1, 5, 17
 are closed, their trees partition `[1, N]` exactly, and each cousin tree's
 count passes the exact test `count^2500 >= N^1093`; (leg 2c) the two

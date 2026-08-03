@@ -64,3 +64,17 @@ python3 math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/
 
 This candidate frozen-pin verdict makes no tier promotion; repaired author
 bytes do not inherit its standing.
+
+## Wave 7 / KAPPA frozen verdict
+
+Frozen commit: `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`. Candidate package verdict: **refuted-as-stated**. The
+chartroom grading record concurs with this frozen-surface verdict. The (I)–(V), (VII), sparse/periodization, (VIII), and scoped compression core was refutation-failed; (VI) remained explicitly L601-conditional.
+The repaired bytes inherit neither candidate verdict and make no tier claim.
+
+The preserved structurally disjoint verifier was copied into the in-tree
+keeper as `wave7_verify_kappa.py` from verifier report commit `61bdc604`:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/wave7_verify_kappa.py --depth 12
+! PYTHONDONTWRITEBYTECODE=1 python3 math/spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/wave7_verify_kappa.py --depth 12 --expect-page-sign
+```

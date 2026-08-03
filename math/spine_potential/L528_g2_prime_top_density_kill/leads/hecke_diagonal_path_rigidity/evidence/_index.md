@@ -4,11 +4,12 @@ desc: |
   Exact finite first probe of word entropy, bounded-depth returns, drift, and
   the moving-lattice interpretation, with a firing mutation for every leg;
   plus the receiver-dichotomy, left/right-separation, and thick-phase
-  drivers certifying the four-convention kill.
+  drivers certifying the four-convention kill, and the module-consistency
+  check tying the right bullet's lattice to the `Z[1/2]` declaration.
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-07-31T19:18:38Z
+updated: 2026-08-01T02:48:22Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence
@@ -23,13 +24,17 @@ affine identity at every prefix, writes exact JSON plus a human report to an
 output directory, and runs five mutation controls in system temporary
 directories.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/module_consistency.py|module_consistency.py]]: Residue-level proof that the "`3 ∉ S`, right" bullet's congruence lattice is `g_k·Z[1/2]²` (four seeds, depths to 8, covolume `3^{a_k}` by count); the constant-`Z[1/6]`-module mutation must exit nonzero.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/probe_output/_index|probe_output/]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/receiver_dichotomy_probe.py|receiver_dichotomy_probe.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/thick_phase_length.py|thick_phase_length.py]]: ...
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/verify/_index|verify/]]: Preserved Wave 5 disjoint verifier and candidate DICHOTOMY verdict.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/verify/_index|verify/]]: Wave-7 extension plus preserved Wave 5 disjoint verifier and candidate DICHOTOMY verdict.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: Exact repaired-face module guard; reads both statement surfaces, proves the `R_6` constancy/`R_2` nonunit witness, and catches `--pretend-r6-is-contentful`.
 
 ***
 

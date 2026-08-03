@@ -1,7 +1,7 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify
 desc: |
-  Preserved disjoint verifier leg and candidate package verdict for FLOOR2.
+  Wave-7 extension plus preserved disjoint verifier leg and candidate package verdict for FLOOR2.
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
@@ -18,6 +18,8 @@ mutation inputs for the preserved disjoint verification legs.
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/lot_c_disjoint.py|lot_c_disjoint.py]]: Preserved closed multiplicity and sparse-series verifier.
 
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/wave5_lot_a_disjoint.py|wave5_lot_a_disjoint.py]]: Preserved Wave 5 KAPPA verifier at frozen pin `078a0492`; candidate verdict **refuted-as-stated**.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/wave7_verify_kappa.py|wave7_verify_kappa.py]]: Preserved structurally disjoint Wave-7 verifier at frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`; candidate package verdict **refuted-as-stated**.
 
 ***
 

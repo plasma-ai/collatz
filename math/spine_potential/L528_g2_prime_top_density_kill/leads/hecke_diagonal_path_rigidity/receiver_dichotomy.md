@@ -22,7 +22,8 @@ independent adversarial audit).
 (`S = {∞,2,3}`, and `S = {∞,2}` with the 3-part acting as a Hecke
 correspondence) and two coset conventions (a *left* quotient `Γ\G` for
 the point-path; a *right*-coset object — the moving lattice
-`g_k·Z[1/6]²` — for the shortest-vector statistic): four conventions in
+`g_k·R_S²` — namely `g_k·Z[1/6]²` for `S_3` and
+`g_k·Z[1/2]²` for `S_2`): four conventions in
 all. This note settles all four; the mechanism it isolates narrows the
 reopening condition on the lead face.
 

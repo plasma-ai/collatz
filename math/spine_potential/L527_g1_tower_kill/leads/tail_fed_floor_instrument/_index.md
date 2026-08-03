@@ -17,22 +17,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-31T13:48:03Z
+updated: 2026-08-01T05:19:43Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Nine checkers: the interface, schedule, and critical
-c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
-structurally separate re-derivation with the reverse
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/_index|evidence/]]: Nine checkers plus the (VII⁗) carry-orbit identification: the
+interface, schedule, and critical c=1/c=2 pair with both censuses;
+a structurally separate re-derivation with the reverse
 seed-to-parity census; a third derivation from L601's recursion
-and L577(A)/(E); the obstruction record (bounded distortion,
-Abel-Dini ceiling, Diophantine gap, band separation); a
-six-mutation scratch-copy control; the sparse 110/101 witness
-(natural partial sums obey (VII), the limit is Liouville).
-Load-bearing comparisons exact; floats only in report strings.
+and L577(A)/(E); the obstruction record; a six-mutation
+scratch-copy control; and the sparse 110/101 witness (natural
+partial sums obey (VII), the limit is Liouville). Load-bearing
+comparisons exact; floats only in report strings.
 
 ***
 
@@ -44,9 +43,10 @@ feeding the FLOOR branch of
 surviving shape (f) are sterile at their stated scopes — together with what
 survives, and with the general route's reopening witnessed in §5. No claim id
 is minted here. [[spine_potential/L683_garcia_tal_floor/_index|L683]] (FLOOR) is
-cited at **tier 1**; [[g1_tower/L601_tape_infinitude_form/_index|L601]] and
-[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] at **tier 0, read
-live**; every statement depending on them carries that conditionality.
+cited at **tier 2**; [[g1_tower/L601_tape_infinitude_form/_index|L601]] at
+**tier 0** and [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]
+at **tier 1**, read live. Clause (VI) is conditional on L601's tier-0
+positionality/equivalence statement; no unconditional theorem is inferred.
 
 **Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
 report commit `2d729e2a`).** The independent fresh-context pass returned
@@ -63,6 +63,17 @@ witness are author repairs and assert no verification tier; re-verification
 is owed. The owner's-grade section below carries the owning front's
 re-countersign against this record at the §5 scopes; the page's own
 obstruction statements are the scoped ones of §5.
+
+**Wave-7 verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
+verifier report commit `61bdc604`).** Two surfaces are distinguished.
+The frozen KAPPA package was **refuted-as-stated**: (VII′) called `−ν(w)`,
+rather than `ν(w)`, the non-negative Collatz target; seed `1` gives `ν=1` and
+`−ν=−1`. The mathematical core — (I)–(V), (VII), the sparse and
+periodization controls, (VIII), and the scoped compression estimates — was
+**refutation-failed** under the disjoint pass; (VI) survived only as its
+written L601-conditional assertion. The target-sign and opposite-class
+corrections below are author repairs. Later bytes inherit neither candidate
+verdict and no promotion is asserted.
 
 ## Setting
 
@@ -119,7 +130,7 @@ something sharper than "two limits of one series":
 > the bounded factor `1 + B_R(w)/n`.
 
 > **(III) Effective form (candidate; tier 0).** With `F = Σ_p 1/x_p` over the
-> odd points — finite on every divergent positive orbit by **L683 (tier 1)** —
+> odd points — finite on every divergent positive orbit by **L683 (tier 2)** —
 > the cylinder identity gives the exact per-term relation
 > `1/x_{e_p} = 3b_p/(n + B_{p−1})` (`b_p` the `p`-th term of `B_R`,
 > `B_p = Σ_{q≤p}b_q`), and the Riemann-sum bound gives
@@ -222,7 +233,9 @@ infinitely many nonzero binary digits in `ν(w)`.*
 
 > **(VI) The price (conditional; tier 0).** Conditional on L601's positionality
 > inventory and its corollary `L527 ⟺ TIF*` (tier 0, read live), and on L683
-> (tier 1) through (III): `(F-TIF)` is **equivalent to L527**. Forward: real
+> (tier 2) through (III): `(F-TIF)` is **equivalent to L527**. This is a
+> condition on L601, not an unconditional theorem consuming a tier-0
+> premise. Forward: real
 > convergence implies `DIV*` by (I), so TIF\* covers the class. Backward: every
 > hypothetical L527 counterexample is an actual divergent positive orbit, so
 > (III) hands it `B_R(w) < ∞` while its tape terminates.
@@ -293,57 +306,60 @@ approximant-class scope.
 > `evidence/sparse_liouville_witness.py`.
 
 > **(VII′) The levelwise cylinder count at the other place is
-> target-blind (candidate; tier 0).** At the
-> 2-adic place the target is `−ν(w)`, and the enemy's demand is that it be a
-> non-negative *integer* — a rational. Approximating a rational target
-> `p`-adically by rationals is unobstructed, and here the proximity data is
-> exactly a bijection: by Lemma 0/1 of `tape_weld_dichotomy` (L600's
-> prefix-residue uniqueness), for **every** integer `n` and every `A` there is
-> **exactly one** length-`A` prefix with `|S_A + n|_2 ≤ 2^{−A}`, and it does so
-> for every `n` alike. So no **levelwise cylinder-counting inequality** can distinguish
-> integer targets by prefix multiplicity — each target has exactly one
-> prefix at every depth; the 2-adic side carries the Terras bijection at
-> every finite level. This does not exclude a restriction on a coherent
-> infinite prefix chain satisfying the global `H1`, real-convergence,
-> grammar, and non-negative-integrality conditions.
+> target-blind (candidate; tier 0).** At the 2-adic place the positive-enemy
+> target is `ν(w) = n ∈ Z_{>0}`, while the positive partial sums satisfy
+> `S_A ≡ −n (mod 2^A)`: the sign is part of the target dictionary. Approximating
+> an integer target `p`-adically by rationals is unobstructed, and here the
+> proximity data is exactly a bijection: by Lemma 0/1 of
+> `tape_weld_dichotomy` (L600's prefix-residue uniqueness), for **every**
+> integer `n` and every `A` there is **exactly one** length-`A` prefix with
+> `|S_A + n|_2 ≤ 2^{−A}`, and it does so for every `n` alike. So no
+> **levelwise cylinder-counting inequality** can distinguish integer targets
+> by prefix multiplicity — each target has exactly one prefix at every depth;
+> the 2-adic side carries the Terras bijection at every finite level. This does
+> not exclude a restriction on a coherent infinite prefix chain satisfying
+> the global `H1`, real-convergence, grammar, and `ν(w) ∈ Z_{≥0}` conditions.
 
 > **(VII″) The exact cross-place carry identity (candidate; tier 0).**
 > Suppose the real series converges to `B` and the 2-adic limit of the same
-> partial sums is a non-negative integer `n`. With
-> `T_p = Σ_{q>p}2^{e_q}/3^{q+1}` and `R_m = 3^m/2^{e_m}` (the
-> Setting's deficit coordinate `2^{delta_m}`, whose display already
-> writes the real series and (VIII)'s FLOOR series as one object),
-> then
+> **positive partial sums** is a non-negative integer `m`. This is the
+> opposite-sign completion class: the page's seed convention gives
+> `ν(w)=−m≤0`, so a plus-lane integer realizer would be `−m`, not a positive
+> Collatz enemy. With `T_p = Σ_{q>p}2^{e_q}/3^{q+1}` and
+> `R_j = 3^j/2^{e_j}` (the Setting's deficit coordinate `2^{delta_j}`, whose
+> display already writes the real series and (VIII)'s FLOOR series as one
+> object), then
 >
->     B − n − T_p = k_p/R_{p+1},        k_p ∈ Z.
+>     B − m − T_p = k_p/R_{p+1},        k_p ∈ Z.
 >
 > Indeed, if `S^{(p)} = N_p/3^{p+1}`, 2-adic convergence gives the integer
-> divisibility `2^{e_{p+1}} | (N_p − n3^{p+1})`; divide its quotient by
+> divisibility `2^{e_{p+1}} | (N_p − m3^{p+1})`; divide its quotient by
 > `3^{p+1}` and use `S^{(p)} = B − T_p`.
 >
 > Since `T_p → 0`, the exact asymptotic statement is
 >
->     k_p/R_{p+1} → B − n.
+>     k_p/R_{p+1} → B − m.
 >
 > Because the positive real series converges, its terms
 > `1/(3R_{p+1})` tend to zero, so `R_{p+1} → ∞` (and (I) separately
-> gives `DIV*`); hence `B ≠ n` forces
-> `|k_p|/R_{p+1} → |B−n|` and `|k_p| → ∞`. A bounded carry is sufficient
-> for `B=n`, but the exact criterion is `k_p/R_{p+1} → 0`, not boundedness.
+> gives `DIV*`); hence `B ≠ m` forces
+> `|k_p|/R_{p+1} → |B−m|` and `|k_p| → ∞`. A bounded carry is sufficient
+> for `B=m`, but the exact criterion is `k_p/R_{p+1} → 0`, not boundedness.
 > Thus a surviving cross-place comparison must control the carry relative
 > to the deficit scale.
 >
 > On a real-convergent eventually-periodic word the two completions give
-> the same rational closed form. Integrality therefore forces `B=n`, so
-> `−k_p=R_{p+1}T_p` is a positive integer and
+> the same rational closed form. Integrality of the positive partial-sum
+> limit therefore forces `B=m`, so `−k_p=R_{p+1}T_p` is a positive integer
+> and
 >
 >     T_p ≥ 1/R_{p+1}.
 >
 > This is three times (VII)'s positivity-only bound. It corrects (VII′)'s
-> levelwise scope without re-broadening the deleted universal.
-> On the period-`110` covariance control, `B=n=5`,
-> `k_p∈{−7,−5}`, and `R_{p+1}T_p∈{5,7}`. The `+1` enters through the
-> page's imported FLOOR input; this integrality algebra adds no sign force.
+> levelwise scope without re-broadening the deleted universal. On the
+> period-`110` covariance control, `B=m=5`, `k_p∈{−7,−5}`, and
+> `R_{p+1}T_p∈{5,7}`; its plus-lane seed is `ν=−5`. The `+1` enters through
+> the page's imported FLOOR input; this integrality algebra adds no sign force.
 
 Taken together, (VII) and (VII′) close the **natural-partial-sum
 comparison at the real place and the levelwise cylinder-size comparison
@@ -423,6 +439,57 @@ anchor branch.
 > but the original leading-term bound still lacks a quantitative
 > anti-cancellation hypothesis. No integer realization or 2-adic
 > integrality is asserted.
+
+> **(VII⁗) The carry is the orbit point, so the bounded-carry branch is
+> empty on the discriminated class (candidate; tier 0).** Let `w` have
+> infinitely many ones and be realized by an integer seed `ν = ν(w)` —
+> on (VII″)'s class this is automatic with `ν = −m`: a word whose
+> positive partial sums have 2-adic limit `m ∈ Z_{≥0}` is realized by
+> the integer `−m`, and (VII″)'s defining divisibility, read with that
+> seed, is the cylinder identity itself. Then (VII″)'s integer `k_p` is
+> not an opaque quantity: `2^{e_{p+1}}x_{e_{p+1}} = 3^{p+1}ν + N_p` at
+> `N = e_{p+1}`, so
+>
+>     k_p = x_{e_{p+1}}   and   k_p/R_{p+1} = ν + S^{(p)} → ν + B.
+>
+> This is clause (III)'s per-term relation rearranged — no new input.
+> Three consequences:
+>
+> - **(a)** `{|k_p|}` is bounded **iff** `w` is eventually periodic:
+>   bounded odd orbit points force a repeat and a cycle (the orbit is
+>   determined by its current value), and conversely an eventually
+>   periodic word realized by an integer forces an eventually cyclic
+>   orbit (the tail's block composite `x ↦ (3^K x + c)/2^P` has odd
+>   `2^P − 3^K`; if expanding, `2^{Pj}` divides the fixed integer
+>   `(2^P − 3^K)x_{N_0} − c` for every `j`, pinning the orbit to the
+>   composite's fixed point; if contracting, an integer orbit converging
+>   to the fixed point is eventually constant). So (VII″)'s
+>   bounded-carry sufficient condition is met on exactly the class
+>   [[spine_potential/L527_g1_tower_kill/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]
+>   already closes by the negative-seed sign, and the nonvacuity gap
+>   (IX)(e) flags is **priced at zero on the discriminated class**, not
+>   merely unpriced.
+> - **(b)** The exact criterion `k_p/R_{p+1} → 0` is precisely `B = −ν`.
+>   On the opposite-sign completion class `ν = −m` this is (VII″)'s
+>   `B = m`. On the positive-enemy class it is **impossible**: `S^{(p)}`
+>   sums positive terms so `B ≥ 0`, and `ν = n ≥ 1`, so
+>   `k_p/R_{p+1} → n + B ≥ 1` — uniformly violated by a margin of at
+>   least `1` (and where the real series diverges the ratio diverges).
+> - **(c)** Consequently no cross-place comparison built from the (VII″)
+>   carry constrains the discriminated class beyond the cylinder
+>   identity itself: every "bounded carry" or "`k_p = o(R_{p+1})`"
+>   hypothesis is verbatim a statement about the orbit. A surviving
+>   instrument on this lane must consume an input that is not the
+>   cylinder identity.
+>
+> *Controls, exact* (`evidence/carry_orbit_identification.py`): on the
+> period-`110` word (seed `ν = −5`, odd orbit points `{−7,−5}`) the
+> identification reproduces (VII″)'s recorded `k_p ∈ {−7,−5}` and
+> `R_{p+1}T_p ∈ {5,7}` exactly (`B = 5` closed form); on `1^∞` (seed
+> `−1`) it gives `k_p ≡ −1`, the value `cross_place_identity.py`
+> records; ten integer seeds check the identification at every one-index
+> to depth 64, and the enemy margin `ν + S^{(p)} ≥ 1` holds at every
+> index of five positive seeds.
 
 > **(VIII) Band separation (candidate; tier 0).** In the deficit coordinate,
 > FLOOR is summability of `2^{−δ}` over block starts, i.e. `Σ_i 1/R_i < ∞`. The
@@ -511,24 +578,28 @@ are proved, the non-existence of every possible race is not.
 > **(e) The carry price on the critical band (proved).** Let `w` obey
 > clause (IV)'s exact bracket `((i+2)/2)^c ≤ R_i < 2((i+2)/2)^c` with
 > `c > 1` — the FLOOR-critical band, (VIII)'s residual quarry. If `w`
-> meets the two-completion demand with `B = n ∈ Z_{≥0}`, then (VII″)'s
+> meets the opposite-sign completion condition `B = m ∈ Z_{≥0}` — so
+> `ν(w)=−m`, not a positive Collatz enemy — then (VII″)'s
 > carry obeys, at the one-index `p` just before block `I`,
 >
 >     |k_p| = R_{p+1}·T_p ≥ ((I+2)^c/6)·Σ_{i≥I}(i+2)^{−c} > (I+2)/(6(c−1)) → ∞.
 >
-> *Proof:* `B = n` in (VII″) gives `−k_p = R_{p+1}T_p` exactly. Inside
+> *Proof:* `B = m` in (VII″) gives `−k_p = R_{p+1}T_p` exactly. Inside
 > block `i` the ones are consecutive, so `R` multiplies by `3/2` per one
 > and block `i` contributes `θ_i/R_i` to `Σ_q 1/R_q` with
 > `θ_i = Σ_{s<d_i}(2/3)^s ∈ [1,3)`. With `p+1` the block-`I` start,
 > `R_{p+1} = R_I` and `R_I·T_p = (1/3)Σ_{i≥I}θ_i·R_I/R_i ≥
 > (1/3)Σ_{i≥I}R_I/R_i ≥ ((I+2)^c/6)·Σ_{i≥I}(i+2)^{−c} >
 > ((I+2)^c/6)·∫_{I+2}^∞x^{−c}dx`. ∎ **Conditional consequence:** if a
-> critical-band word also satisfies `B = n`, then its carry is unbounded.
-> No such `B = n` word is exhibited here. Thus bounded carry remains a
-> sufficient condition for `B = n` (by (VII″)), while its necessity on the
-> target class is unresolved. A surviving cross-place comparison should use
-> (VII″)'s exact criterion `k_p/R_{p+1} → 0`; replacing it by bounded carry
-> incurs a presently unpriced nonvacuity gap. The proved statement uses only
+> critical-band word also satisfies `B = m`, then its carry is unbounded.
+> No such `B = m` word is exhibited here. Thus bounded carry remains a
+> sufficient condition for `B = m` (by (VII″)), while its necessity on
+> the opposite-sign completion class is unresolved. By (VII⁗)(a) the
+> bounded-carry substitute is not merely unpriced but empty on the
+> discriminated class — it holds exactly on the eventually periodic
+> words, which are closed already — and by (VII⁗)(b) the exact
+> criterion `k_p/R_{p+1} → 0` cannot hold on a positive enemy at all:
+> this lane needs a non-cylinder input. The proved statement uses only
 > clause (IV)'s bracket and the conditional identity from (VII″).
 >
 > **(f) The tail bound is not reachable by an absolute-value estimate
@@ -582,8 +653,9 @@ are proved, the non-existence of every possible race is not.
 - `eventually_periodic_tif`: eventually periodic expanding words satisfy the
   real-convergence law but are closed there by the negative-seed sign; controls,
   not the discriminated class.
-- `tape_infinitude_form` (L601) and L577: consumed as stated, tier 0 read live;
-  no second equivalence is asserted and no clause is restated as new.
+- `tape_infinitude_form` (L601) is condition-setting at tier 0; L577 is
+  read live at tier 1. No second equivalence is asserted and no clause is
+  restated as new.
 
 ## Kill tests this record must survive
 
@@ -634,7 +706,13 @@ Liouville-inequality checks for (VII‴)), and
 (IX)(e)'s carry lower bound against its closed form, the compression
 ratios on both Liouville witnesses with their no-cancellation
 ratios, the all-ones-period bound on the critical word, and the
-`Δ ≥ 3` triangle threshold). Every load-bearing comparison is exact — integer
+`Δ ≥ 3` triangle threshold). Standalone beside them,
+`carry_orbit_identification.py` checks (VII⁗): the identification
+`k_p = x_{e_{p+1}}` at every one-index of ten seeds to depth 64, the
+period-`110` and `1^∞` controls against (VII″)'s recorded values, the
+enemy margin, and bounded `k` on the cycle seeds; its two mutations
+(`--flip-identification`, `--claim-enemy-criterion`) must exit nonzero.
+Every load-bearing comparison is exact — integer
 cross-multiplication or `Fraction`; floats appear only in report strings and two
 wide-margin sanity guards in `new_work.py`. Full run under a minute.
 

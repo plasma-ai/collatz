@@ -1,19 +1,18 @@
 ---
 name: spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence
 desc: |
-  Nine checkers: the interface, schedule, and critical
-  c=1/c=2 pair with the complete (8,5) and (19,12) censuses; a
-  structurally separate re-derivation with the reverse
+  Nine checkers plus the (VII⁗) carry-orbit identification: the
+  interface, schedule, and critical c=1/c=2 pair with both censuses;
+  a structurally separate re-derivation with the reverse
   seed-to-parity census; a third derivation from L601's recursion
-  and L577(A)/(E); the obstruction record (bounded distortion,
-  Abel-Dini ceiling, Diophantine gap, band separation); a
-  six-mutation scratch-copy control; the sparse 110/101 witness
-  (natural partial sums obey (VII), the limit is Liouville).
-  Load-bearing comparisons exact; floats only in report strings.
+  and L577(A)/(E); the obstruction record; a six-mutation
+  scratch-copy control; and the sparse 110/101 witness (natural
+  partial sums obey (VII), the limit is Liouville). Load-bearing
+  comparisons exact; floats only in report strings.
 tags: []
 sources: []
 created: 2026-07-30T15:30:05Z
-updated: 2026-07-31T08:31:05Z
+updated: 2026-08-01T02:48:22Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence
@@ -25,9 +24,16 @@ depth/score streams, pd and `ceil(Q/5)` checked directly, all 256
 length-8 grafts, and the `2^19` census enumerated in the reverse
 seed-to-parity direction — 285 exit-determining checks.
 
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/carry_orbit_identification.py|carry_orbit_identification.py]]:
+Exact controls for (VII⁗): the identification `k_p = x_{e_{p+1}}` at
+every one-index of ten seeds to depth 64, the period-`110` and `1^∞`
+value sets against (VII″)'s recorded data (`B = 5` closed form), the
+enemy margin `ν + S^{(p)} ≥ 1`, and bounded `k` on the cycle seeds;
+two mutations must exit nonzero.
+
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/compression_and_carry.py|compression_and_carry.py]]:
 Exact checks for (IX): clause (IV)'s bracket and the carry lower bound
-against its closed form (conditional on `B=n`, with no nonvacuity witness),
+against its closed form (conditional on the opposite-sign class `B=m` (`ν=−m`), with no nonvacuity witness),
 the compression ratios on both Liouville
 witnesses (no cancellation at either), the all-ones-period bound on the
 critical word, and the `Δ ≥ 3` triangle threshold. Its 18 post-repair
@@ -94,6 +100,8 @@ by integer cross-multiplication — 12 exit-determining checks. Not
 asserted to satisfy H1; refutes only the partial-sum-to-limit
 inference.
 
-[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate package verdict for FLOOR2.
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/verify/_index|verify/]]: Wave-7 extension plus preserved disjoint verifier leg and candidate package verdict for FLOOR2.
+
+[[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: Exact repaired-face guard for `ν=n`, the opposite-sign `B=m` class, and the L601-conditional fence; its `--flip-target-sign` mutation must fail.
 
 ***

@@ -5,20 +5,29 @@ desc: |
   dictionary cases, both cluster quotients, unbounded overlap and maximal-pin
   carry families, finite-seed supply absorption, the identification
   criterion with its bounce witness, the parity lock, the lock-margin
-  sweep, the exact corridor comparisons, and four mutation controls.
+  sweep, the exact corridor comparisons, four mutation controls, the
+  SUPPLY-ZERO equality-family sweep, and the lock-sign basin family.
 tags: []
 sources: []
 created: 2026-07-31T19:18:38Z
-updated: 2026-07-31T19:18:38Z
+updated: 2026-08-01T02:48:22Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence
 
 [[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/_index|..]]
 
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence/lock_sign_family.py|lock_sign_family.py]]: Exact controls for the lock dictionary (`lock at N ⟺ k_N even`) and the `−1`-basin family (census 1,316 to `−4000`, deepest 60 lock with `h = −n > 0`, non-basin negatives never lock); two mutations must exit nonzero.
+
 [[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence/main.py|main.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence/requirements.txt|requirements.txt]]: ...
+
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence/supply_zero_equality_family.py|supply_zero_equality_family.py]]: Exact sweep certifying the weak SUPPLY-ZERO bound is attained exactly on `1 ≤ N ≤ v₂(n)` (18,000 pairs, both proof steps checked pointwise); the single-point sharpness mutation must exit nonzero.
+
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence/verify/_index|verify/]]: Preserved Wave-7 exact verifier and frozen-surface candidate verdict for BUNDLE.
+
+[[spine_potential/L527_g1_tower_kill/routes/event_stream_cap/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: Exact repaired-face guard for the weak SUPPLY-ZERO boundary and negative lock sign; both frozen defects are firing mutations.
 
 ***
 

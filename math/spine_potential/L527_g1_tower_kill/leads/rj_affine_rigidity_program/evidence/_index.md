@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T13:48:03Z
-updated: 2026-07-31T16:30:00Z
+updated: 2026-08-01T02:48:22Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/evidence
@@ -18,6 +18,8 @@ updated: 2026-07-31T16:30:00Z
 [[spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/rj_affine_rigidity_program/evidence/verify/_index|verify/]]: Preserved Wave-7 exact verifier and frozen-surface candidate verdict for WSTAR.
 
 ***
 

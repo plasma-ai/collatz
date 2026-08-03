@@ -31,3 +31,17 @@ python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal
 
 This is a candidate verifier record only. Later repairs do not inherit the
 verifier's standing and require a new independent audit.
+
+## Wave 7 / DICHOTOMY frozen verdict
+
+Frozen commit: `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`. Candidate package verdict: **refuted-as-stated**. The
+chartroom grading record concurs with this frozen-surface verdict. The principal Theorems A–C, live-L683 Corollary D, pointwise thick phase, and corrected-module consequences were refutation-failed.
+The repaired bytes inherit neither candidate verdict and make no tier claim.
+
+The preserved structurally disjoint verifier was copied into the in-tree
+keeper as `wave7_verify_dichotomy.py` from verifier report commit `61bdc604`:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/verify/wave7_verify_dichotomy.py --steps 24
+! PYTHONDONTWRITEBYTECODE=1 python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/hecke_diagonal_path_rigidity/evidence/verify/wave7_verify_dichotomy.py --steps 24 --pretend-r6-is-contentful
+```
