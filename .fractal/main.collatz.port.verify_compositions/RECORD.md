@@ -9,9 +9,11 @@ The runnable independent harness and exact rerun instructions are in
 `report/harness/README.md`; verifier outputs are `l315_result.json`,
 `l568_result.json`, and `mutation_result.json` in that directory.
 
-The C4 tight-ladder counterexample claim was withdrawn on audit: the exhibit
-shows a permanent plateau (live L691(iv) content), not a finite stopping
-certificate — dropping extensions exist at every depth.  C4's verdict awaits
-the re-posed attack; the mathematics of C1--C3 and C5--C8 survived attack,
-with (e) dependency standings recorded separately in the central report for
-the commissioning chain to classify.
+C4 is **refuted-as-stated** on a different tight-ladder prefix from the
+withdrawn all-zero plateau: reading `r_1=1` has `E_1={5,6}`, while R1 gives
+`c=7>=S'=5`, and all four valid next readings are singleton.  Thus a
+nonsingleton finite prefix determines final fiber size 1, contrary to the
+card's unqualified singleton-only stopping consequence.  Theorem 6 proper,
+R1, and the S-dominance addendum survived.  C1--C3 and C5--C8 verdicts and
+their live dependency standings are filed component-by-component in the
+central report for the commissioning chain to classify.

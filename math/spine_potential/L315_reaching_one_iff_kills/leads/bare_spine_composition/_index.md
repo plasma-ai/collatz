@@ -458,9 +458,17 @@ seeds \(z',z''\) agreeing with \(\rho\) through depth \(J\) with
  \lvert E_{J+1}(\rho(z''))\rvert<k.
 \]
 
-Consequently the fiber size — indeed \(\lvert E_{J+1}\rvert\) — is not a
-function of the first \(J\) readings; the only finite stopping certificate
-is the trivial one \(\lvert E_J\rvert=1\) (a singleton stays a singleton).
+Consequently, for every size \(3\le k\le Q_{J+1}\) under the spread
+condition, the fiber size — indeed \(\lvert E_{J+1}\rvert\) — is not a
+function of the first \(J\) readings.  A singleton is always a stopping
+certificate (\(\lvert E_J\rvert=1\) stays a singleton), but the unqualified
+converse — that singletons are the ONLY finite stopping certificates — is
+FALSE: on the admissible cofinal tight ladder
+\((3,1),(4,3),(5,1),(6,1),\dots\) the reading \(r_1=1\) has
+\(E_1=\{5,6\}\), the boundary lemma gives \(c=7\ge S'=5\), and exhaustive
+residue grouping makes every subsequent fiber a singleton — a nonsingleton
+prefix that determines final size 1.  What Theorem 6 warrants is exactly
+its stated scope; outside it, instances can decide.
 
 *Proof.* Let \(z\) be the left endpoint of the depth-\(J\) translate run, so
 its interval parameters are \(a=0\), \(b=k-1\), and adjoining rung \(J+1\)

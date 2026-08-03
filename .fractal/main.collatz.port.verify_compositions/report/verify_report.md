@@ -1,11 +1,14 @@
 # Adversarial verification of the compositions docket
 
 The pinned docket is **refuted in part**.  The decisive mathematical error is
-in C4: a tight cofinal ladder gives a non-singleton finite stopping
-certificate, contradicting the card's assertion that singleton prefixes are
-the exact decidable boundary.  C1, C3, and C8 also fail the report contract's
-live-dependency test at the filing state; C2 and C5--C7 survived the attacks
-below.
+the unqualified C4 stopping consequence: on a tight cofinal ladder the
+nonsingleton prefix `r_1=1`, with `E_1={5,6}`, forces every next fiber to be a
+singleton and therefore determines the final fiber size.  This contradicts
+the card's assertion that singleton prefixes are the exact finite decidable
+boundary.  Theorem 6 proper, R1, and the S-dominance addendum survive; R1's
+own `c<S'` criterion supplies the counterexample.  C1, C3, and C8 also fail
+the report contract's live-dependency test at the filing state; C2 and
+C5--C7 survived the attacks below.
 
 ## Header block
 
@@ -37,7 +40,7 @@ below.
   `git show main.collatz.port:math/lemmas.md`; the filing copy used by the
   audit is `.fractal/main.collatz.port.verify_compositions/tmp/ledger_live.md`
   (SHA-256
-  `7edcc05ee975f1289db3836f8c0220820d327f09e6b876e618a325fc30c2f780`).
+  `717e1120743fbad990b87c6a2f34840c352610188b0e4035e9c5f7426b0cab73`).
 - **Author rerun substitution:** each L315 command was verbatim except that
   `--root` was set to the frozen archive root above, rather than to a working
   tree.  This is required by the sealed-artifact rule and changes no argument
@@ -51,36 +54,54 @@ below.
 
 ## Independence
 
-The first PREPARE printed and recorded the following four facts.
+The initial isolated PREPARE printed and recorded the following four facts.
 
 1. The branch was committed-clean after its own seed commit `604faf75`, with
    no `MERGE_HEAD`, no conflict markers, and no merge commit in
    `main.collatz.port..HEAD`.
-2. `git merge-base HEAD main.collatz.port` printed
-   `30cb19ae82bde6635850e2bb28df26d5979295f3`, the initial and frozen
-   merge-base.
+2. `git merge-base HEAD main.collatz.port` initially printed
+   `30cb19ae82bde6635850e2bb28df26d5979295f3`, exactly the frozen artifact
+   pin.
 3. `git cat-file -e 30cb19ae82bde6635850e2bb28df26d5979295f3`
    resolved the pin.
 4. The two card/evidence trees were extracted by scoped `git archive` from
-   that pin into the archive root above, never read from a working-tree
-   `math/` path.  The eight named cross-link pages were later extracted by the
-   same mechanism.
+   those committed bytes, never from a working-tree `math/` path.  The eight
+   named cross-link pages were later extracted by the same mechanism.
 
-The first subscription check found two auto-wired parent rows (outbox 395,
-public 396); both were removed **before any feed read**.  PLAN rechecked an
-empty table.  No subscription was added.  The sealed inbox metadata listing at
-EXECUTE start printed `0 unread (0 total)` and `[]`; inbox-arrival UUIDs:
-**none**.  No inbox body or feed was opened.
+The first subscription check found only two auto-wired parent rows (outbox 395
+and public 396).  Both were removed before any feed read, and the resulting
+subscription table was empty.
 
-The filing recheck printed only the three expected node-owned untracked
-surfaces (`RECORD.md`, the stamped plan, and `report/`) pending the authorized
-COMMIT step, and no foreign path.  It printed no `MERGE_HEAD`, no merge commit
-in `main.collatz.port..HEAD`, an empty scoped diff against the parent, the
-unchanged merge-base `30cb19ae82bde6635850e2bb28df26d5979295f3`, successful
-pin resolution, and all 17 files in the two audit-subject card/evidence trees
-byte-identical to the pin.  It also printed an empty subscription table and
-sealed-inbox metadata `0 unread (0 total)` / `[]`; the filing inbox-arrival
-UUID census is therefore **none**.
+The merge base subsequently moved from that baseline to
+`5133e766932454059e913dd76004bdd92559e595`.  Own probes establish the cause:
+`5133e766` is this node's own commit, is an ancestor of both `HEAD` and
+`main.collatz.port`, and is therefore outward integration of this node's work
+by the parent.  No upstream history entered this branch: there is no merge
+commit in `main.collatz.port..HEAD`, there is no `MERGE_HEAD`, and the complete
+`30cb19ae..HEAD` list consists of this node's seed, PREPARE, and two docket
+commits (`604faf75`, `e363ac43`, `5133e766`, `e3a2dd73`) plus the operator's
+pause-window seed deployment `f8f4777f`.  The standing pre-adjudication term
+therefore applies: the cause was recorded, the current base was re-recorded as
+`5133e766932454059e913dd76004bdd92559e595`, and the blind audit proceeded
+without a hold.  The frozen artifact remains the immutable earlier commit
+`30cb19ae82bde6635850e2bb28df26d5979295f3`.
+
+At the filing recheck, `git status --porcelain` printed only this node's own
+report, memory note, and stamped plan pending the authorized COMMIT step; it
+printed no foreign path.  The same recheck printed `no MERGE_HEAD`, no merge
+commit in `main.collatz.port..HEAD`, current merge base `5133e766...`, and
+`PIN_RESOLVES` at the frozen hash.  A fresh scoped `git archive` extraction of
+both audit-subject trees contained 17 files (11 in the L315 lead and 6 in the
+L568 lead), had the same relative-path set as the audit copy, and printed
+`byte_mismatches []`.
+
+The filing subscription table was header-only and hence empty; no subscription
+was added.  Sealed-inbox metadata printed `0 unread (0 total)` and `[]` both at
+EXECUTE start and at the filing recheck.  The inbox-arrival UUID census is
+therefore **none**, and no inbox body or feed was opened.  Finally, the live
+ledger was reread at filing time: L337, L601, L684--L689, L690, and L691 remain
+`proved | 0`, so every component's part (e) standing is unchanged.  The fresh
+ledger copy has the SHA-256 recorded in the Header block.
 
 Verification order is C1, C2, C3, C4, then C5, C6, C7, C8.  Batch-internal
 dependencies are assessed in that order; there is no citation cycle.
@@ -110,7 +131,7 @@ lift count.
 | convergence of a relaxed or averaged system standing in for the actual orbit | **Not applicable.** No relaxed dynamics occurs. |
 | Model-class transport instead of entailment | **Not applicable.** No axiom-system extension is classified. |
 | Uniformity over an infinite family asserted from finitely many instances | **Pass on content; dependency failure is in (e).** Constants are explicitly `min_j ell_j` and hypotheses are per ladder. |
-| Consequence sentences are claim surfaces | **Pass for C1.** Streaming exactness and failure to recognize the final plateau are separated; the stronger stopping sentence is audited under C4 (the exhibited refutation there was withdrawn on audit). |
+| Consequence sentences are claim surfaces | **Pass for C1.** Streaming exactness and failure to recognize the final plateau are separated; C4's distinct global stopping-boundary sentence is refuted by a boundary witness without changing C1's reconstruction. |
 | Sequence quantifiers carry inventory bounds in the claim text | **Pass.** The inventory is the public cofinal rung schema, with validity `E_J != empty` at every depth and (LC) at every pair. |
 | Reproducibility notes are claims | **Pass.** Author runs printed 524288 residues, 108157 groups, zero mismatches, PASS-26/PASS-38; the independent harness reproduced the same exact partition. |
 | Verdict words spelled in full | **Pass in this report.** |
@@ -302,15 +323,16 @@ At a spread junction, any prefix fiber of size `3<=k<=Q_next` has both a
 continuation preserving `k` and one reducing it; at maximal size `Q_next+1`, a
 keeper exists exactly when the least grid representative
 `c=D_next z0 mod 2^{A_J}` lies below `S_next`.  The card then claims that
-singletons are the exact finite stopping boundary.  On greedy L(6), the
-shortcut `S_next>=2^{A_J}` fails cofinally; the first four failures through
-three million have the stated indices.
+singletons are the exact finite stopping boundary, without fencing that
+consequence to the theorem's `k>=3` inventory.  On greedy L(6), the shortcut
+`S_next>=2^{A_J}` fails cofinally; the first four failures through three
+million have the stated indices.
 
 ## C4 (b) checklist verdicts
 
 | Audit-checklist item (verbatim) | Verdict for C4 |
 |---|---|
-| "almost all" quietly upgraded to "all" | **Coverage gap noted, not a demonstrated failure (audit-corrected).** Theorem 6 covers `k>=3` and R1 covers `k=Q'+1`; the lossy `k=2` dropper case of the consequence sentence is unproved on the card. The exhibited tight-ladder instance is R1's covered boundary case, and the claimed `k=2` counterexample was refuted on audit (see (d)). |
+| "almost all" quietly upgraded to "all" | **Refuted at the consequence sentence.** Theorem 6 covers `3<=k<=Q'`; R1 covers `k=Q'+1` but permits no-keeper boundary prefixes.  At `(3,1)->(4,3)`, `r_1=1` has `k=2=Q'+1`, `c=7>=S'=5`, and every extension is singleton.  Thus the unqualified exact-boundary conclusion does not follow and is false. |
 | induction that presupposes termination | **Not applicable.** |
 | probabilistic or averaging heuristics presented as proofs | **Not applicable.** |
 | circular use of a statement equivalent to Collatz | **Not applicable.** |
@@ -319,80 +341,106 @@ three million have the stated indices.
 | finite verification (~2^71) cited as more than base-case coverage | **Pass for cofinal S-failure; fail is elsewhere.** Density/Dirichlet proves infinitude and the 3e6 claim is explicitly finite. |
 | convergence of a relaxed or averaged system standing in for the actual orbit | **Not applicable.** |
 | Model-class transport instead of entailment | **Not applicable.** |
-| Uniformity over an infinite family asserted from finitely many instances | **Pass for the H-window; the lossy `k=2` case of the stopping consequence is unproved on the card (coverage note; the exhibited counterexample was refuted on audit).** |
-| Consequence sentences are claim surfaces | **Attacked separately; the attack failed on audit.** “the only finite stopping certificate is ... `|E_J|=1`” survives the exhibited counterexample (dropping extensions exist at every depth — see (d)); its proof coverage at lossy `k=2` is incomplete on the card. |
-| Sequence quantifiers carry inventory bounds in the claim text | **Pass for Theorem 6's `3<=k<=Q`; the consequence drops that inventory fence.** |
-| Reproducibility notes are claims | **Pass.** Author and disjoint screens reproduce the exact four first violations and boundary witness. |
+| Uniformity over an infinite family asserted from finitely many instances | **Refuted for the stopping consequence; pass for the H-window.** The all-prefix boundary claim suppresses the `3<=k<=Q'` inventory.  The exact `k=2,Q'=1` witness is outside it. |
+| Consequence sentences are claim surfaces | **Refuted-as-stated.** “the only finite stopping certificate is the trivial one `|E_J|=1`” is false: `r_1=1` has `|E_1|=2` but forces final size 1 for every continuation.  The preceding Theorem 6 display remains true in its stated range. |
+| Sequence quantifiers carry inventory bounds in the claim text | **Refuted for the consequence.** The theorem fences `3<=k<=Q'`; its “only” sentence drops that fence and the docket explicitly records singletons as the exact decidable boundary. |
+| Reproducibility notes are claims | **Pass.** The replacement harness reproduces Theorem 6 at sizes 3--6, exhausts the boundary witness modulo 16 and a lossy cross-check modulo 64, and the disjoint rational screen reproduces the first four S-dominance violations. |
 | Verdict words spelled in full | **Pass in this report.** |
 | Certified-bracket functions fail loudly | **Pass after independent closure.** The verifier enclosure asserts exact rational width; no capped uncertified bracket is returned. |
-| A harness leg with no failing input is decoration | **Fail on the verifier's own leg (audit finding).** The `nonsingleton_stopping_counterexample` leg checks plateau-permanence along the all-zeros reading only and passes whether or not the card's sentence holds; it is decoration for the certificate claim and needs replacement at re-pose. |
+| A harness leg with no failing input is decoration | **Pass after replacement.** `theorem6_both_continuations` goes red when block `Q'-1` is changed to `Q'-2`; `k2_dropper_census` goes red when the canonical-wrap threshold is shifted by one lower modulus.  The withdrawn all-zero plateau is no longer a leg. |
 
 ## C4 (c) weakest steps
 
-1. For a left-endpoint translate interval `[0,k-1]`, upper lift index `i`
-   changes the size to `min(k-1,ell'-1-i)+1`.  Spread makes every full block
-   `i=0,...,Q'-1` meet the congruence grid; `i=0` keeps and `i=Q'-1` drops when
-   `k>=3`.
-2. At `k=Q'+1`, keeping forces `i=0` and `ell'=Q'+1`.  Grid values are
-   `c+n2^{A_J}`, so the least is exactly `c`; intersection with `[0,S')` is
-   nonempty iff `c<S'`.
-3. In window (H), exact Fraction arithmetic puts `K-12` in the 6-band,
-   excludes the eleven intermediates, proves the A-gap 19 without rescaling,
-   and converts H directly to `0<S_K<2^{A(K-12)}`.
+1. **Two-point wrap classification.**  If the current fiber is
+   `{z_0,z_0+1}`, lifts of its left endpoint have canonical numerators
+   `X_n=c+n2^{A_J}`.  Adding one to the seed adds `D'` before canonical
+   reduction.  The two members retain one reading exactly when
+   `X_n<2^{A'}-D'`; at or above that threshold the wrap separates them into
+   singleton readings.  Hence the keeper-reading count is the number of grid
+   points below `2^{A'}-D'`, and the remaining compatible residues give
+   singleton readings.
+2. **The theorem range versus its consequence.**  Under spread, the drop
+   interval `[2^{A'}-D',2^{A'})` has width `D'>=2^{A_J}`.  If `Q'>=2`, its
+   complement also has width at least `D'`, so every size-2 fiber has both a
+   keeper and a dropper.  If `Q'=1`, however, the complement is `[0,S')`;
+   R1's test `c<S'` may fail, in which case every continuation is singleton.
+3. **S-dominance window.**  In (H), exact rational arithmetic places `K-12`
+   in the 6-band, excludes the eleven intermediate indices, proves the
+   A-gap 19, and turns (H) into `0<S_K<2^{A(K-12)}`.  Dirichlet supplies
+   cofinally many such windows without an effective irrationality bound.
 
 ## C4 (d) strongest attack
 
-**Attempted decisive counterexample — WITHDRAWN ON AUDIT.**  Take the
-cofinal tight ladder
+**The strongest attack lands, but not by the earlier all-zero plateau.**
+First solve the size-2 extension problem without the card's lift filter.  Put
+`m=2^{A_J}`, `M=2^{A'}`, and let `{z_0,z_0+1}` be the current fiber.  Since
+`D'` is odd, the lifts of `z_0` map bijectively to the grid
+
+`X_n = c+n m`, `0<=n<M/m`, where `c=D'z_0 mod m`.
+
+The adjacent seed has canonical numerator `X_n+D'` unless this reaches `M`.
+Thus its reading agrees with the left member iff `X_n<M-D'`.  A point below
+the threshold gives one size-2 reading; a point above it and the corresponding
+right-member residue give two singleton readings.  This also closes the
+planned lossy `k=2` gap: under spread the wrap interval has width `D'>=m`, and
+when `Q'>=2` the nonwrap interval `(Q'-1)D'+S'` also has width at least `m`.
+So every such lossy size-2 prefix has both outcomes.  Exact exhaustive checks
+at `(3,1)->(6,4)` give six keeper readings and four singleton readings for
+each of the three size-2 fibers.  On the live greedy-L(6) size-2 fiber
+`{321295702319,321295702320}` at depth 2, the symbolic counts are
+`31539467176460636612` keeper readings and
+`10708041941916933240` singleton readings, with one witness of each checked
+by (RF).  No lossy counterexample remains.
+
+At `Q'=1`, however, the nonwrap interval is only `[0,S')`; this is exactly
+R1.  Use the cofinal ladder
 
 `(3,1), (4,3), (A,1) for every A>=5`.
 
-Every rung is admissible and tight (`Q=1`), so maximal (LC) reads `2<2^A`.
-At `J=1`, `D(3,1)=5`, `M=8`, and the zero-reading lift set is exactly
-`E_1(0)={0,1}`.  The next conductor is `D(4,3)=11>=8`, so the junction also
-satisfies the spread hypothesis.  At every admissible rung `r(0)=r(1)=0`;
-therefore both residues survive forever.  Injectivity/cap 2 prevents a third
-survivor, so every later zero-reading prefix and the infinite fiber are exactly
-`{0,1}`.
+It is admissible and (LC): after the first two rungs `D=2^A-3`, `Q=1`, and
+`S=3`, so it is cofinal and every consecutive `Q`-sum is 2.  At depth 1 the
+reading `r_1=1` has
 
-**AUDIT correction.**  The permanence facts above are true — and are
-recorded corpus content: the ladder is exactly the live ledger L691(iv)
-optimum ladder `L*`, whose `{0,1}` whole-family collision the pinned card
-itself cites (Question 3(i)/(iv)) — but they do not exhibit a finite
-stopping certificate.  A certificate firing at a finite prefix must be
-sound over EVERY valid extension of that prefix, and dropping extensions
-exist at every depth: seed `2^{A_J}` extends the all-zero prefix through
-rung `J` and gives `|E_{J+1}| = 1` (at `J=1`, seed 8 has readings `(0,8)`
-and `E_2(0,8) = {8}`, confirmed by the card's (RF) filter and by brute
-enumeration in the audit rerun).  No finite prefix certifies the plateau,
-and the card's sentence — which itself separates plateau existence from
-finite recognizability ("does not claim a finite observer can recognize
-the final plateau") — survives this attack.  The harness leg
-`nonsingleton_stopping_counterexample` (result pinned in
-`harness/l315_result.json`) verifies plateau-permanence along the
-all-zeros reading only and passes whether or not the card's sentence
-holds; its recorded "conclusion" string is unsupported and the leg needs
-replacement at re-pose.  What remains of the finding: Theorem 6's proof
-covers `3<=k<=Q'` and lemma R1 covers `k=Q'+1`; the lossy `k=2<Q'+1`
-dropper case is not spelled out on the card (on this tight ladder `k=2`
-IS the R1 boundary case, covered).  The re-pose of this component's
-strongest attack is the next iteration's.
+`E_1(1)={5,6}`.
 
-The boundary keeper and S-dominance addendum themselves survived: the verifier
-found `c=80338388389<S'`, the exact 38-digit keeper, and the four violation
-indices.  On the evidence-tests-its-own-clauses discipline, the pinned card
-carries no leg that exercises the lossy `k=2` case of the stopping
-consequence (a coverage note for the owners); the verifier leg that claimed
-to make it red was itself refuted on audit.  No orbit-ensemble statistic
-occurs.
+The next rung has `(M',D',Q',S')=(16,11,1,5)`, spread `8<=11`, and left
+endpoint `z_0=5`.  Therefore `c=11*5 mod 8=7>=5=S'`: by R1 there is no
+keeper.  Exhausting all compatible residues modulo 16 gives the four next
+reading fibers
+
+`2:{6}`, `4:{13}`, `7:{5}`, and `10:{14}`.
+
+Every extension is already a singleton, and singleton fibers remain
+singletons.  Hence the nonsingleton finite prefix `r_1=1` determines the
+final fiber size (it is 1 for every infinite continuation).  It is a finite
+stopping certificate even though `|E_1|=2`.  This directly contradicts both
+the pinned sentence “the only finite stopping certificate is the trivial one
+`|E_J|=1`” and the docket's “singletons the exact decidable boundary.”  The
+counterexample is supplied by the boundary lemma rather than contradicting
+it; Theorem 6 proper remains valid in its stated `3<=k<=Q'` range.
+
+For clarity, the earlier all-zero exhibit `E_1(0)={0,1}` is withdrawn as an
+attack: there `c=0<S'`, so both a keeper and a dropper exist and the permanent
+all-zero plateau is not finitely recognizable.  The replacement harness does
+not contain that decoration leg.
+
+The remaining subclaims survived.  The verifier reconstructed keep/drop
+witnesses for every realized `k=3,4,5,6`; found the large boundary keeper
+`c=80338388389<S'`; and the exact-rational, structurally disjoint screen found
+precisely the four claimed S-dominance violations.  Mutating either the
+Theorem-6 drop block or the size-2 wrap threshold makes the harness fail.  No
+orbit-ensemble statistic occurs.
 
 ## C4 (e) dependency check
 
-C4 uses the translate-run theorem (live L690, tier 0) and C1, which fails
-the live-standing dependency check earlier in this batch.  The direct
-counterexample this section previously cited was refuted on audit (see (d));
-no refutation of C4's mathematics stands in this filing.  L601/H1 is not
-consumed here, so no L601 dual reading is needed.
+C4's universal development cites the translate-run theorem (live L690,
+tier 0) and therefore cannot pass (e) at the filing standing.  Live L691 is
+also tier 0, but it is only an identification of the tight ladder, not a
+premise: the counterexample proves admissibility, (LC), cofinality, the fiber,
+and all four next extensions directly from integers.  Consequently the
+refutation is independent of either row's current or post-promotion standing:
+under both readings the pinned consequence is false.  L601/H1 is not consumed,
+so no L601 dual reading is needed.
 
 ## C5 (a) restatement
 
@@ -678,14 +726,13 @@ predicate is used.
   in-statement on the pinned card.  Dual reading filed at (e); the
   commissioning chain classifies the live and post-repair/co-graded states.
   [Verdict wording corrected on audit: the pinned statement did not fall.]
-- **C4 — verdict withdrawn on audit; re-pose pending.** The tight-ladder
-  `E_1(0)={0,1}` exhibit shows a permanent plateau (recorded corpus content,
-  live L691(iv)), not a finite stopping certificate: valid dropping
-  extensions exist at every depth (audit correction in C4 (d)), so the
-  claimed refutation does not stand.  The keeper criterion and the
-  S-dominance addendum survived attack; the remaining open finding is the
-  card's unproved lossy `k=2` coverage of the stopping consequence.  This
-  component's verdict is not fileable until the re-posed attack lands.
+- **C4 — refuted-as-stated.** The unqualified “only ... `|E_J|=1`” / exact
+  singleton-boundary consequence is false.  On the admissible cofinal tight
+  ladder, reading `r_1=1` has `E_1={5,6}` and R1 gives
+  `c=7>=S'=5`; exhaustive residue grouping proves every next fiber is a
+  singleton, so this nonsingleton prefix determines final size 1.  Theorem 6
+  proper, R1, and the S-dominance addendum survived; the earlier all-zero
+  plateau attack is explicitly withdrawn in (d) and is not this refutation.
 - **C5 — refutation-failed.** The three-field bijection and four-field
   collision survived CRT, negative-floor, order, and mutation attacks.
 - **C6 — refutation-failed.** The decidability bound and complete recorded

@@ -13,18 +13,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T13:10:00Z
-updated: 2026-07-31T13:10:00Z
+updated: 2026-08-01T07:44:06Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/_index|..]]
 
-[[g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/evidence/_index|evidence/]]: One exact driver: the six budget-law quotient rows with
-their t*±3 mutation controls, the species riders (defect witnesses
+[[g2_divergence/L568_coset_minimum_reduction/routes/full_class_inventory_no_go/evidence/_index|evidence/]]: One exact driver: the six budget-law quotient rows with their
+t*±3 mutation controls, the species riders (defect witnesses
 and non-defect congruence proofs), the planted harness control, and
 a predeclared 12-cell full-cap slice of the recorded exhaustion
-grid.  main.py exits 0 only on the recorded figures.
+grid.  main.py exits 0 only on the recorded figures.  Beside it a
+standalone regenerate-on-demand checker for the census-ceiling
+block: the quadratic-signature identities and the (19,12)/(27,17)
+twin-emptiness closures with the Jacobi-shadow comparison.
 
 ***
 
@@ -88,7 +91,21 @@ while the deep census roots are systematically NON-defects: 463 and
 equations at every exponent, and 4571 is excluded on the 2^a - 3^b side
 by mod 8 (the 3^b - 2^a side remains OPEN, deliberately).  Alphabet
 enrichment saturates at the base rung; no enrichment absorbs the deep
-roots.
+roots.  WORD-LEVEL CAVEAT, part of the law's statement: the
+single-letter dichotomy above is unstable at word radius --
+17787 = 3 * 77^2 with 77 = 3^4 - 2^2 a defect letter is a radius-3
+defect WORD (structurally like the base member 75 = 3 * 5^2), and
+180999 = 3^2 * 7 * 13^2 * 17 is a radius-4 word (7, 13, 17 all
+defects) -- so the recorded-scope species boundary is the FRESH-PRIME
+boundary: a recorded root is a bounded-radius defect word exactly when
+every prime factor is a defect prime, and the word-escapers are
+exactly the roots containing one of the five fresh primes
+{463, 653, 149, 173, 181} (none is |2^a - 3^b| for any a <= 400,
+b <= 252, by scan).  A rescue spec quantified over defect-decorated
+WORDS absorbs 17787 and 180999 but never 463/4571/21903/91171/294849
+-- the congruence riders stand as single-letter statements, and any
+word-level quantifier must carry the fresh-prime boundary
+explicitly.
 
 **The budget law, exact floor/ceil pair form.**  The offset-graded
 demand is B(k, t) = ceil(2^t / (D_k D_{k-1})); Zone I and Zone II are
@@ -133,6 +150,41 @@ its occupancy floor must be priced against its census ceiling per the
 cover-pricing kill test of the approach-vetting commons, and a
 certificate priced above the ceiling kills the mechanism
 unconditionally.  This obligation rides the pose, not the fences.
+
+**The ceiling side, unconditional (census ceiling).**  The exact shape
+the obligation consumes exists as a deterministic theorem-grade lead at
+every cell, from elementary character arithmetic alone (no census law,
+no null, no counting import).  With D = |2^A - 3^K| > 1 square-free on
+the certified ladder, m the number of odd prime blocks, sig(y) in F_2^m
+the local Legendre signature, v2 = sig(2), and H = (D-1) >>
+ceil(log2 ord_D(2)) the deepest-shell domain: every census member (odd
+y <= H, sigma*y in <2> mod D, sigma in {+,-}) satisfies gcd(y, D) = 1
+and sig(sigma*y) in <v2>, so
+
+    N_census(sigma) <= #{odd y <= H : gcd(y,D) = 1, sig(sigma*y) in <v2>},
+
+a fortiori for the deepest-shell N^II.  Three-line support: (2|D) =
+(-1)^K by the mod-8 case check on D = -+3^K (mod 8); membership
+y in <2> forces sig(y) in <v2>; and 2^A = 3^K (mod D) gives the
+diagonal tie A*v2 = K*v3 in F_2^m.  The factoring-free shadow replaces
+the signature condition by the Jacobi condition (sigma*y|D) in
+{1, (2|D)} -- at K even the ceiling halves deterministically and the
+twin pool separates whenever the cell is twin-seeing.  Triviality
+priced honestly: against the trivial alphabet bound ~H/2 the gain is
+the deterministic factor 2^{m-rank(v2)+1} (2 to 16 on the recorded
+ladder) -- small as a count, but a theorem at every cell, and at
+specific cells it closes censuses outright: at (19,12) and (27,17) the
+twin pool is EMPTY (no odd y <= H with gcd(y,D) = 1 has sig(y) in
+vm1 + <v2>), and at (19,12) the Jacobi shadow admits 2 candidates
+((2|D) = +1 there) while the full signature layer admits 0 -- the
+signature ceiling is strictly stronger than its factoring-free shadow.
+The identities and both cell closures re-run exactly from
+util/census_ceiling_check.py (regenerate-on-demand; not run by
+main.py).  The kill test for the ceiling itself -- exhibit one census
+member violating a signature constraint -- is closed by the three-line
+support; the live question is only whether the ceiling's factor ever
+prices a proposed cover out, which is exactly the standing obligation
+above.
 
 **First probe.**  The (149,94) joint probe in the HEIGHT-WEIGHTED word
 metric (generator weight log2 height): enriched-family Cayley diameter

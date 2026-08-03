@@ -17,13 +17,17 @@ desc: |
   for every divergent orbit at every rung at or above its minimum
   height, and at those visits the whole read set is determined by
   the rung residue alone -- no functional, no selection freedom --
-  with an exhaustive residue census at the base rung.  Tier-0
+  with an exhaustive residue census at the base rung.  The read
+  coordinate is carried at EVERY endpoint, dlog-free: one division
+  gives the whole carry orbit, an exact head formula with defect
+  eps in {0,1,2}, the endpoint-uniform parity law, and an exact
+  interval decomposition of the per-endpoint count.  Tier-0
   author-recorded.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T15:48:33Z
-updated: 2026-07-31T16:59:34Z
+updated: 2026-08-01T02:07:15Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/endpoint_height_reach
@@ -37,8 +41,13 @@ boundary form with both counterexample cells and a tight-threshold
 cell pinned); the rung-scale census (window continuity of the T-map,
 mandatory dyadic visits on whole trajectories, and the residue read
 law -- exhaustive over all 2^19 residues at (19,12), documented
-stride at (27,17), witness end-to-end); and five named mutation
-controls, each of which must die.  main.py dispatches all three.
+stride at (27,17), witness end-to-end); the clause-12 coordinate
+drivers (the one-division carry orbit, the general-endpoint head
+formula with its eps bound, the endpoint-uniform parity law, the
+interval decomposition and gap table; the eps=0 threshold extension
+with the eps>=1 escape; the strip form's measured vacuity on the
+audit family); and five named mutation controls, each of which must
+die.  main.py dispatches all six.
 
 ***
 
@@ -334,10 +343,129 @@ base rung's scale only if its mandatory visits land in that census slice;
 everything else must be supplied by its taller points through the free
 band, at the height prices of clauses 3-4.
 
+**12. The all-endpoint head coordinate.**  This clause moves the read
+coordinate off the lowest endpoint.  Notation as above: `A >= 1`, `D >= 3`
+odd, `m = 2^A + R` with `0 < R < 2^A`, `X = [DR]_{2^A}`, normalised base
+`b_0 = [-X]_D`, carry recurrence `B_{s+1} = (B_s + (B_s mod 2)D)/2`.  A read
+at endpoint `s` is a `v`-dip (`s >= v`, `B_s` odd, `2^v B_s < D`) at a
+position where `m`'s tape block on `[s-v, s]` is `0^v 1`.
+
+**(a) The carry orbit is one coset orbit of an explicit integer.**  Put
+`k = floor(D R / 2^A)`.  Then `k in [0, D)` and
+
+    b_0 = [2^A k]_D,        B_s = [2^(A-s) k]_D   for every s >= 0.
+
+*Proof.*  `D R = 2^A k + X`, so `b_0 = [2^A k - DR]_D = [2^A k]_D`; and
+`2 B_{s+1} == B_s (mod D)` with `B_{s+1} in [0,D)`, so `B_s = [b_0 2^{-s}]_D`.
+Finally `k <= floor(D(2^A-1)/2^A) = D-1`.  []  This is bookkeeping, but it
+removes a discrete logarithm: this page's endpoint map is stated as
+`t |-> h(t) = tau - t (mod P)` with `tau` the dlog of `b_0` in its coset, so
+instantiating it needs a dlog, while `k` is one division.
+
+**(b) The general-endpoint head formula.**  Let `v <= s <= A-1` with `m`
+tape-eligible at `s`.  Put `sigma = floor(R/2^s)` (odd), `u = R mod 2^s` (so
+tape eligibility is exactly `u < 2^(s-v)`), `L = 2^(A-s)`, `x = [D sigma]_L`,
+and
+
+    eps = floor((2^s x + D u) / 2^A).
+
+Then
+
+    B_s = [L eps - x]_D,        eps <= 1 + floor(D / (2^v L)).
+
+*Proof.*  With `D sigma = L q_0 + x`, `q_0 = floor(D sigma/L)`, we get
+`DR = 2^A q_0 + 2^s x + D u`, so `k = q_0 + eps`; by (a),
+`B_s = [L(q_0 + eps)]_D`, and `L q_0 = D sigma - x == -x (mod D)`.  The bound
+is `2^s x + D u < 2^s L + D 2^(s-v) = 2^A + D 2^(s-v)`.  []
+**The lowest-endpoint classification is the `u = 0` case:** at
+`s = h = v_2(R)` the low tail vanishes, `eps = 0`, and `B_h = [-x]_D` — the
+coordinate
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]
+clause 1 uses, in its familiar `B = jD - x` form.
+
+**(c) The parity law is endpoint-uniform.**  For `s <= A-1`, `L = 2^(A-s)`
+is even; writing `B_s = L eps - x + j' D` with `j'` the unique integer
+landing `B_s` in `[0,D)`, and `x`, `D` odd: `B_s` is odd iff `j'` is even.
+So "head odd iff quotient even" is not a feature of the lowest endpoint.
+
+**(d) The read-free threshold extends to every `eps = 0` endpoint, and the
+escape is exactly `eps >= 1`.**  If `eps = 0` and `m` reads at `s`, then
+`(2^(v+1) - 1) D < 2^A`.  *Proof:* `B_s = jD - x` with `j >= 1`; a read
+forces `B_s` odd, hence `j` even by (c), hence `j >= 2`; and `2^v B_s < D`
+gives `x > jD - D/2^v >= D(2^(v+1)-1)/2^v`, while `s >= v` gives
+`x < L <= 2^(A-v)`.  []  Consequently, when `(2^(v+1)-1)D >= 2^A`, **no**
+`eps = 0` endpoint reads — the threshold of
+[[g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]
+clause 1 is not special to the lowest endpoint.  Reads above that threshold
+do exist, and every one of them has `eps >= 1`.  Two sub-facts: if
+`2^v L > D` (which forces `eps <= 1`) and `L <= D`, then at `eps = 1`
+`B_s = L - x` is odd and the read condition at `s` is the explicit strip
+`L - D/2^v < x < L` — no inequality between `D` and `2^A` at all (the strip
+form stands inside its own hypothesis and is vacuous on the 12-bit-head
+audit family, where `L <= 2^11` while `D` runs far larger — measured: 81
+cells with `2^v L > D`, zero strip hits); and no state reads at any endpoint
+when `D <= 2^v`, since a read needs `B_s >= 1` and `2^v B_s < D`.
+
+**(e) Exact interval decomposition of the per-endpoint read count.**  Fix
+`v <= s <= A-1`.  With
+
+    Y   = {y : 1 <= y < D, y odd, 2^v y < D}
+    K_s = {k in [0,D) : [2^(A-s) k]_D in Y}          (so |K_s| = |Y|)
+    T_s = {R in (0,2^A) : bit_s(R) = 1, bits s-v..s-1 of R zero}
+    I_k = [ceil(2^A k / D), ceil(2^A (k+1) / D))
+
+the number of height-`A` states reading at endpoint `s` is exactly
+
+    N_s = sum over k in K_s of |T_s intersect I_k|,
+
+`T_s` is a union of `2^(A-s-1)` intervals of length `2^(s-v)` spaced
+`2^(s+1)` apart, and every `I_k` has length `floor(2^A/D)` or
+`ceil(2^A/D)`.
+
+**Observation (why the near-critical band resists density heuristics).**
+The two sides of that intersection carry their own scales — block length
+`2^(s-v)`, block spacing `2^(s+1)`, interval length about `2^A/D`.
+Near-criticality is exactly `2^A/D > 2^(v+1) - 1`, and the S-unit
+near-critical rungs sit in the narrow band `2^(v+1) < 2^A/D < 2^(v+3)`: the
+measured margins are `478` at `(84,53)`, `137` at `(233,147)` and `192` at
+`(317,200)`.  That is the scale at which neither side of the intersection
+dominates.  Recorded as an observation, not a bound.
+
+**The size of the gap this clause closes.**  Exhaustive brute force over
+every residue, at conductors where both counts are positive:
+
+| `A` | `D` | reads at the lowest endpoint | reads at some endpoint | ratio |
+|---:|---:|---:|---:|---:|
+| 15 | 255 | 2 | 687 | 344 |
+| 16 | 127 | 7 | 1014 | 145 |
+| 16 | 129 | 4 | 1025 | 256 |
+| 17 | 511 | 12 | 3673 | 306 |
+| 18 | 1025 | 21 | 9348 | 445 |
+
+So a lowest-endpoint-only classification sees well under one percent of the
+read relation.
+
+**Machine caps for clause 12 (fenced, loud).**  (a) 523,328 states,
+`A <= 12`, odd `D < 130`, every residue, every endpoint; the `b_0` identity
+separately to `D < 200`.  (b)+(c) 177,507 tape-eligible endpoints,
+`A in [7,14]`, odd `D < 200`, every residue; `eps` observed in `{0,1,2}`
+there.  (d) 267,157 tape-eligible endpoints, `A in [7,14]`, odd `D < 300`;
+16,917 `eps = 1` cells for the strip; the `D <= 2^v` sweep at `A in [7,14]`.
+(e) 924 `(A,D,s)` cells against brute force.  The gap table is `A <= 18` at
+the six tabulated conductors.  All zero mismatches.  Nothing in this clause
+concerns actual orbits or the residual class: as clause 11 records, which
+events an orbit reads is decided by which residues its mandatory visits
+realise, and this clause classifies those residues at every endpoint rather
+than only the lowest — (e) is an exact decomposition and the observation is
+an observation, never a density or equidistribution claim.
+
 **What would sharpen it.**  (i) The joint distribution of (sheet, residue
 dip pattern) over the mandatory scale visits of an admissible residual
 class -- the clause-10 census weighted by the class instead of counting all
-residues; (ii) a supply law for the free band: how many closers the taller
+residues; with clause 12's coordinate the unresolved object is now exactly
+the weighted mass of small odd heads `B in H u -H` over actual nonlocal
+admissible visits, not the unrestricted rung residue census; (ii) a supply
+law for the free band: how many closers the taller
 points of a divergent orbit must read, given that its rung-scale reads are
 census-rare -- this is where the reach prices of clause 3 become a demand
 obligation; (iii) the same census at `(27,17)` exhaustively and beyond,

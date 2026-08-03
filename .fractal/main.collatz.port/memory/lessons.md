@@ -122,6 +122,25 @@ the battery's own `wiki update` sweep — after stripping the file, the
 evidence `_index.md` carries a dangling wikilink; strip the output AND
 restore the index's HEAD bytes, then re-lint.
 
+- **Witness pins catch what aggregate counts cannot.** RESOLVE's first
+  `all_visits_recount.py` computed the base with negation before the
+  `2^A` reduction — shifting every base by one carry class — and the
+  aggregate checks (100, 92) still passed by coincidence on the shifted
+  sample; the witness pins (a named member, the twin bases, the 83)
+  caught it immediately. Never ship a probe on aggregates alone: every
+  probe pins at least one fully-resolved witness row.
+- **A planted mutation is measured before it is adopted.** Two
+  first-round mutations SURVIVED (a loosened dip band no family cell
+  occupies; an `h = A` carry blocked by the size clause regardless of
+  the tape) — a surviving mutation advertises coverage the battery does
+  not have. Measure what the mutation flips (count the cells it moves)
+  before trusting it as a control; replace dead mutations, never ship
+  them.
+- **Shell digest loops are a vacuous-success trap.** A zsh loop
+  comparing unquoted `$var` digests word-split to empty-vs-empty and
+  passed on nothing (RESOLVE caught its own instance). Byte-identity
+  checks are done in Python (hashlib over explicit paths, printed
+  table), never in an unquoted shell loop.
 - **Run the page's How-to-verify VERBATIM, bare python3, at the filing
   pen.** The 61.6 staged mutation harnesses parsed `--python` with
   `type=Path` and later `.resolve()`d it — a bare `python3` became a
@@ -143,3 +162,75 @@ restore the index's HEAD bytes, then re-lint.
   `tmp/attack/`; ATTACK correctly resolved toward containment. Plans
   name the deployed step's scratch home (`tmp/attack/`, `tmp/converge/`,
   `tmp/resolve/`) and version inside it via `prev/` archiving.
+
+- **A bare backticked-path continuation line masks to blank at the
+  linter.** The wiki lint's wrapped-marker rule masks code spans and
+  resets its open-list state on (masked-)blank lines: a multi-line
+  bullet whose continuation line is ONLY a backticked path makes the
+  NEXT bullet read as a phantom list item ("Wrapped list marker").
+  Keep a word or punctuation outside the backticks on every
+  continuation line (`...` and / `...`,).
+- **Unary minus binds tighter than % in Python — audit-check class.**
+  `-(D*rho) % L` computes `[-D·rho]_L`, not `[-x]_D` for
+  `x = [D·rho]_L`; compose modular reductions in two explicit steps.
+  Fired in this seat's own first-pass audit check (the staged product
+  was right; the check was wrong) — when an audit check fails, decide
+  check-bug vs product-bug BEFORE touching the product.
+- **`fractal node init` seeds a GENERIC step profile — re-seed stewards
+  before start.** The 137.2 verify_supply init landed 5 unpinned generic
+  steps (03-REVIEW instead of 03-AUDIT). Steward spawns always deploy
+  steps from the `wiki/nodes/steward/` canon fences (extract the fenced
+  block, fill the slot lines, byte-diff the rest) before `node start`;
+  a frontmatter glance is not the check — the generic seed has no pins
+  at all.
+
+- **`git check-ignore` consults the index — use `--no-index` for rule
+  coverage.** A path holding tracked files reports "not ignored" even
+  when a rule matches it; the naive sweep answers "does this hold
+  committed content", not "do the rules cover this" (they disagree on
+  112 of 130 output dirs fleet-wide; hunter 04C87BC6). Rule-coverage
+  questions always pass `--no-index`.
+- **Evidence output homes: `output/` (or probe-subdir `output/`) only.**
+  `final_output`/`independent_output`/`mutation_output`-style names are
+  illegal homes (anatomy.md:251-256) AND escape the fleet ignore rule —
+  the two-stage trap: the driver writes the residue, the next
+  `wiki update --path math` ADOPTS it (frontmatter + minted _index.md
+  inside tracked paths), the next commit sweeps both in. Defuse by
+  deleting residue BEFORE lint/update, never by updating on top of it;
+  fix driver defaults to `with_name("output") / "<probe>"`. Three
+  instances fixed at this pen (137.3): mandatory_visit's final_output,
+  bare_spine's independent_output + mutation_output.
+- **A secondary driver with `--output-dir required=True` breaks a
+  bare-dispatcher leg.** Card dispatchers that invoke source-lead
+  drivers pass an explicit dir under the lead's gitignored
+  `evidence/output/` (L694's spine_existence leg); only the canonical
+  `main.py` is guaranteed bare-runnable.
+
+- **A battery green on profiles inside the coincidence locus proves
+  nothing about the constants.** The EP card's profile constants were
+  false for `m >= 1` yet its 15-check battery passed: the two checked
+  profiles sat exactly where the wrong and right forms coincide
+  (`m = 0`, where `2^{N_m} = 1`; `d = 1`, where the dropped d-factors
+  cancel). When a statement carries explicit constants, the battery
+  must include a cell where every parameter the constants depend on is
+  simultaneously nontrivial — identify the coincidence locus of
+  wrong-vs-right and test OFF it (kin to "out-of-sample means varying
+  the controlling invariant").
+- **Preservation claims are checked against the tree at the filing pen,
+  and receipts obey no-other-worlds INSIDE asset files.** The WTM
+  package listed nine verification artifacts of which eight were never
+  committed (including a "preserved failure" its own findings leaned
+  on), and its digest receipt named a retired scout's tmp path. An
+  artifact list ships only after `ls` confirms every row; a digest
+  receipt names a corpus path (library shelf holding); and the evidence
+  entry must hash the real bytes — a regex over the receipt text
+  validates nothing about preservation.
+- **A definitional dispute between chain seats is settled by the
+  convention-source row, read at the adjudicating pen.** The EP
+  clause-1 attack/converge split turned entirely on H2_V's "cofinally"
+  (L647's row, the card's own cited convention source); the attack's
+  every-junction reading produced a repair that would have written a
+  false sentence into the corpus. When two seats disagree on a
+  definition, the grading pen reads the governing row text itself and
+  rules explicitly on the record — never averages, never inherits the
+  louder verdict.

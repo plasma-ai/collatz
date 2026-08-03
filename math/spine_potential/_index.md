@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-31T22:16:15Z
+updated: 2026-08-01T11:26:51Z
 ---
 
 # spine_potential
@@ -188,6 +188,23 @@ the single unavoidable pair {0,1} — heightwise-finite faithfulness: one
 fixed anchor rung plus a single tight rung per height already decodes,
 so any cofinal set of tight heights carries the full parity word of
 every seed outside {0,1}. No kill, no sign spend.
+
+[[spine_potential/L693_bare_spine_fiber_enumeration/_index|L693_bare_spine_fiber_enumeration/]]: L693: reading-only fiber enumeration on bare spines. On any cofinal
+admissible (LC) spine the readings plus the public rung schema
+enumerate the exact seed fiber — the lift filter is exact at every
+depth, validity equals realizability (Koenig), bonding is injective
+and stabilizes, and the fiber is a run of consecutive integer
+translates of size at most min lift count. Finite binary support is
+constant on every fiber; the exceptional census is exactly empty.
+No orbit content, no kill.
+
+[[spine_potential/L694_bare_spine_composition/_index|L694_bare_spine_composition/]]: L694: the conditional bare-spine composition. On the explicit lossy
+spine L(6) — proved cofinal, admissible, (LC), no tight rung — the
+Collatz conjecture is equivalent to three bare-spine iff-components
+G0 and G1 and G2P, quantified over valid readings and every
+enumerated fiber member, with no lift index; per-shell L526/L527/
+L528/L529 iffs componentwise. Conditional, in-statement, on exactly
+the tier-0 rows: L601 and L684-L689 statement fidelity plus L690.
 
 [[spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]:
 L92 (renormalized value identity): along any Syracuse orbit the renormalized

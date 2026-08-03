@@ -3,9 +3,11 @@ name: library/diophantine/rational_approximation
 desc: |
   Effective rational approximation beyond linear forms in logarithms:
   Zudilin's lower bound for the distance from (3/2)^k to the integers,
-  and the Calegari-Dimitrov-Tang arithmetic holonomy bounds program for
+  the Calegari-Dimitrov-Tang arithmetic holonomy bounds program for
   effective irrationality (the 2024 full development and the 2025
-  survey installment).
+  survey installment), and the Bugeaud-Yao Pade/Hankel method for
+  p-adic transcendence and irrationality exponents of automatic and
+  Mahler p-adic numbers.
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
@@ -15,6 +17,12 @@ updated: 2026-07-25T02:49:47Z
 # library/diophantine/rational_approximation
 
 [[library/diophantine/_index|..]]
+
+[[library/diophantine/rational_approximation/bugeaud_yao_2017_padic_irrationality_exponents.pdf|bugeaud_yao_2017_padic_irrationality_exponents.pdf]]:
+Bugeaud-Yao (2017): Hankel determinants and Pade approximations give
+transcendence and exact irrationality exponent 2 for large classes of
+automatic and Mahler p-adic numbers, Thue-Morse-Mahler p-adic numbers
+included.
 
 [[library/diophantine/rational_approximation/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|calegari_dimitrov_tang_2024_holonomy_bounds.pdf]]:
 Calegari-Dimitrov-Tang (2024): the full holonomy-bounds development
@@ -38,6 +46,28 @@ state of the art on how close powers of 3/2 sit to integers.
 ***
 
 ## Card catalog
+
+### bugeaud_yao_2017_padic_irrationality_exponents.pdf
+
+Yann Bugeaud and Jia-Yan Yao, *Hankel determinants, Pade approximations, and
+irrationality exponents for p-adic numbers*, Ann. Mat. Pura Appl. 196 (2017)
+929-946 (author manuscript; the published version is a distinct file with a
+different digest and is NOT this holding). Theorem 3.1 gives transcendence
+(and irrationality exponent 2) for values f(b) of Mahler-type functional
+equations f(z) = A/B + (C/D) f(z^d) at p-adic arguments b = p^w with
+nonvanishing denominators along the orbit and a nonzero Hankel-determinant
+subsequence; the Remark after its proof extends to rational arguments
+b = r p^w / s (r, s coprime, p dividing neither). The proof of Theorem 1.1
+displays the exact Thue-Morse functional equation
+z - (1-z^2)F(z) + (1-z^2)(1-z)F(z^2) = 0, and Theorem 4.1's proof supplies
+the nonzero Hankel subsequence from non-eventual-periodicity. Consumed by
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/leads/w_tm_witness_kill/_index|w_tm_witness_kill]]
+at (p, w, r, s) = (2, 7, 1, 243): F(128/243) transcendental in Q_2, hence
+the W_TM corner word's 2-adic seed is transcendental — one countable
+explicit word, no family conclusion. Scope caution: the paper attaches
+max(r p^w, s) < p^{2w} to the irrationality-exponent bound, not to
+transcendence; the consuming card's hypothesis set lists it anyway (a
+harmless superset — it holds at 243 < 2^14).
 
 ### zudilin_2007_three_halves_power_bound.pdf
 

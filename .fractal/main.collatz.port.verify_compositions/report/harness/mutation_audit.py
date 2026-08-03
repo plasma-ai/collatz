@@ -13,8 +13,10 @@ from pathlib import Path
 
 MUTATIONS = [
     ("l315_filter", "verify_l315.py", "if x % below in cur", "if x % below not in cur"),
-    ("l315_stopping_boundary", "verify_l315.py", "assert fiber == {0, 1}",
-     "assert fiber == {0, 2}"),
+    ("l315_theorem6_drop_block", "verify_l315.py",
+     "target = (q3 - 1) * d3", "target = (q3 - 2) * d3"),
+    ("l315_k2_wrap_threshold", "verify_l315.py",
+     "threshold = m_top - d_top", "threshold = m_top - d_top + lower_m"),
     ("l568_inverse_sign", "verify_l568.py", "return dp * y - d * r - lam * d * dp",
      "return dp * y + d * r - lam * d * dp"),
     ("l568_collision_label", "verify_l568.py", "us = [sigma, sigma * 27]",

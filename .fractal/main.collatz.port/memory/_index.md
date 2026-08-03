@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T18:38:08Z
+updated: 2026-08-01T11:42:29Z
 ---
 
 # memory
@@ -20,12 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Current position of the keyhole mission: hatch 4 decided both sides
-(orbit_selection_functional boundary + endpoint_height_reach, open
-remainder = the mandatory-visit census question), L690-L692 minted
-with the kernel core landed, the carriage and rigidity estate
-beneath, the D1-D9 grades consumed, the scout grading records, the
-61.9 PREPARE census (parent 1.20 wave + scout 64.9; cap read-back
-5,000), and the 61.9 REVIEW/MANAGE queues.
+[[state|state]]: Keyhole position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED at
+138.4; the drain closeout is DELIVERED. 156.2 graded the scout
+intake (audit SURVIVED): bridge/confinement convergence
+CORROBORATED; EP card repaired (constants + min-junction formula,
+V=0 witness upheld, cofinal H2_V ruling); WTM survived, source
+package repaired; truncation + both 159.1 blocks at standing; A1
+ruled discharged unconditionally. Remaining at COMMIT: gates,
+DRAINED radio, routing notes, finish.
 
 ***

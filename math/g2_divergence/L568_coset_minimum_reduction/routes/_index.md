@@ -6,12 +6,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-07-31T18:32:39Z
+updated: 2026-08-01T07:44:06Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/routes
 
 [[g2_divergence/L568_coset_minimum_reduction/_index|..]]
+
+[[g2_divergence/L568_coset_minimum_reduction/routes/composed_deep_head_cap/_index|composed_deep_head_cap/]]: Open route: the composed deep-regime Zone-II head cap -- a v-flat,
+count-not-locate, four-stratum ceiling on N^II whose head-count
+half needs exactly two mathematical hypotheses (primitive AND
+near-critical, with boundary stones split 2+2; and a rough-far
+tolerance in envelope form), because the budget, sidedness-consumer,
+carriage, selection, and lift clauses all demote to the transfer
+half.  Carries the joined two-species lattice with its conversion
+lemma and probe record, the corrected null-compatible envelope
+pair, the designed kill-or-calibrate test (the census battery with
+a strata-attribution rider), and the end-to-end map with its gaps
+owned.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/deep_stratum_self_lift/_index|deep_stratum_self_lift/]]: Deep-stratum self-lift: an offset-carried window event at deep
 threshold (2^v at least the fiber length) has backward fiber at
@@ -78,8 +90,12 @@ witness, with the compatibility leg mutation-verified
 load-bearing.  The surviving statement is the fiber-product
 identity itself; the posed sub-problem is uniform control of its
 compatibility fiber on the doubled/multiples family, or the
-primitive-rung law with the witnesses as boundary stones.  Lead
-language throughout.
+primitive-rung law with the witnesses as boundary stones.  Also
+carries the pairing-gcd lemma (which primes two cells can share,
+a priori) and the across-rung genesis record: value-inheritance
+of rough roots is refuted at recorded scope (freshness of every
+informative root prime + a 0-of-9 membership battery at
+predecessor conductors).  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover/]]: The non-lift selection hatch answered on its cover component: a
 congruence covering functional -- license anchors by the residue
@@ -122,7 +138,8 @@ whose single hypothesis -- the origin lies on the anchor lattice --
 is exactly the surviving obligation: measured coverage diameters
 are 4, 5, 3 (not 2) and every recorded Zone-II head sits in an
 anchor-empty coset; the growth-law leg is deleted by a rung-local
-epsilon lemma at recorded strength.  Lead language throughout.
+epsilon lemma whose derivation and finite record re-run from the
+committed evidence.  Lead language throughout.
 
 [[g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/_index|yah_termination_certificates/]]: Open route: dock the windowed-minimum door bar's sufficient
 form onto SAT-searched exact-string rewriting termination
