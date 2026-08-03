@@ -545,3 +545,26 @@ Previous picture (through iteration 2's REVIEW):
   version check (open remainder #3) cost one WebFetch here after
   three seats carried it as undischargeable. Route named-open-items
   that only need a network read to the attached seats.
+
+## 167.1 (the relaunch re-entry: kick-forcing monovariant hunt)
+
+- **Planned vs actual, own-thread**: PREPARE $1 → $2.19; SYNC $0.5 →
+  $0.48; PLAN $5 → $5.14; ATTACK $35 → **$8.23** (36 min); CONVERGE
+  $25 → $14.32; RESOLVE $20 → $15.33; REVIEW $18 → ~$25 with the full
+  battery wait (see next entry's opener for the final number).
+  Iteration total ≈ $71 vs the ~$115 plan — UNDER across the detached
+  window.
+- **The codex construction-attack band**: a full monovariant
+  construct-or-kill pose (39,147-check driver + independent
+  cross-check + adversarial self-audit) came in at $8.23 — the
+  cheapness of source-reading attacks (155.3's $7.34) extends to
+  construction poses; the depth landed anyway (done-condition (B) met
+  whole). Price future codex ATTACK lines at $10–15 with the depth
+  expectation carried by CONVERGE/RESOLVE, not the attack cap.
+- **CONVERGE/RESOLVE ran half their ceilings and still went DEEP**
+  (CSD theorem, renewal laws, third implementation, 900k+ fresh
+  checks) — the 155.3 "live-math adjudication invites lead-finding
+  depth" rule held, but at HALF the priced magnitude; recalibrate the
+  pair to ~$15 each on construction poses.
+- **Spawn ledger**: wave 1 committed this lap at MANAGE — scout2 $400
+  + pool10 $300 + pool11 $300 = $1,000 (as planned).

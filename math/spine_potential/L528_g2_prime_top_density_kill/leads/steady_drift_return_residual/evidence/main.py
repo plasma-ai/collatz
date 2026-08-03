@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Green gate for the steady_drift_return_residual lead: runs the eleven
+"""Green gate for the steady_drift_return_residual lead: runs the twelve
 drivers with pinned arguments and requires each one's printed verdict
 line; exit 0 = green.
 
@@ -39,6 +39,8 @@ LEGS = [
      ["depth-2 49999 z tested, 0 mismatches",
       "depth-3 24999 tested, 0 mismatches",
       "random large 8000 tested, 0 mismatches"]),
+    (["nw_switch_renewal.py", str(OUT / "nw_switch_renewal.json")],
+     ["checks=198803 failures=0"]),
     (["r10_triadic_memory.py", "--words", "400", "--length", "24",
       "--mmax", "8", "--output", str(OUT / "r10_triadic_memory.json")],
      ["0 mismatches; mutation detected 400/400", "R10 PASS"]),

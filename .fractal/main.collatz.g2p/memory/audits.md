@@ -2114,3 +2114,83 @@ foreground charge after the gap_a/gap_b merges (both children
 COMPLETED mid-lap), per plan §5.5 — deliberately not started here so
 no background job collides with the merge window (the 155.1/155.2
 process rule).
+
+## 167.1 (the relaunch re-entry: kick-forcing monovariant hunt)
+
+Model stamp: **Claude Fable 5** (`claude-fable-5`) — this REVIEW session's
+own stated identity. Timestamp: `Mon Aug  3 16:59:01 UTC 2026`. Iteration
+label: **167.1**.
+
+**Central claim audited**: the fourth dead shape on the kick-forcing route,
+in its load-bearing TV/toll form widened by CSD — on a kick-free tail
+(equivalently, by the filed (P5.9), on every germ with a positive-integer
+realizer) the normalized echo state `X = (q, S, m)` converges
+(`m` constant, `q = m/2^N ↓ 0`, `S ↑ S_∞ ≤ 4`), so no fixed-finite-lag
+functional continuous at the limit state satisfies any quantitative toll
+clause; RNEP (locally Lipschitz) has finite total variation; the
+echo-coordinate instrument space is closed and link 6 re-routes to the
+switch renewal gates R23/R32 (`v₂(w_3) = 2 + v₂(11μ+9)` at 2→3 with the
+`μ ≡ 1 (mod 4)` survival iff; `v₂(w_2) = 2 + v₂(ν−9)` at 3→2), with the
+link-6 pose repaired to carry the mandatory quantitative toll clause (1′).
+
+**Verdict: SURVIVED** — not refuted by this pass. Reasons: (1) every
+load-bearing derivation re-walked by this seat against the drafts — the
+echo-cancellation uniqueness (rows (5,4,−1)/(19,8,−11), cross product
+−36(1,−1,1), rank 2), the deposit arm (`ΔP = mw/((m+S)(m+S+w))`, ratio
+{8/9, 16/27}, `S_∞ ≤ 4`), the TV telescoping equalities, CSD's
+continuity-at-a-point argument, `w_3 = 11w_2 + 36`, R23's `μ ≡ 1 (mod 4)`
+gate, the LTE steering valuation `v₂(z+4) = 3r` — all reproduce exactly.
+(2) Fresh re-run, printed output read: `resolve_settlement.py`
+(digest-matched `5296cfc4…`) → `checks=534488 failures=0`, exit 0, in
+`tmp/review_167_1/`. (3) This seat's OWN independent probe
+(`tmp/review_167_1/review_renewal_probe.py`, written from draft 03's
+closed forms alone, run on the FRESH range 500,000–650,000 beyond every
+tested window): `checks=18767 failures=0` over 1,446 2→3 and 1,442 3→2
+switches, death arm included. (4) The probe's first version FAILED by
+misreading "terminal state" as the last in-run state (the in-run states
+have `v₂(w_2) ≥ 3` by the dictionary); the RUN-EXIT LAW's own vocabulary
+(exit state, where `v₂ = e`) is what the draft means — hand-trace at
+`z₀ = 500060` confirmed the law at the exit state exactly. Booked as a
+cold-reader ambiguity, fixed at filing (one defining clause), not a defect
+of the mathematics. Chain integrity: all three records carry `167.1`;
+CONVERGE's model stamp (`claude-opus-5`) and RESOLVE's (`claude-fable-5`)
+match the deployed step pins; zero substantive disagreements across the
+three seats (four precision repairs, all witnessed, endorsed here). No
+breakthrough claimed by any seat and none warranted: the product is a wall
+plus renewal machinery, tier-0 throughout, no mint (L652 unspent), no
+novelty language (Mahler-register debt intact), sign ledger clean (inlet
+(ii) for P; inlet (i) at switches only for R23/R32; the collision-face
+spend `0 < z_t − z_s` appears nowhere).
+
+**Fingerprint addendum.** Audited-state token:
+`4149e560b5ba5adc4197873294c738b0125b564b`, computed after all REVIEW
+writes (the route page's fourth-dead-shape section + toll-clause pose
+repair, the lead's switch-renewal subsection + rung line, the band-map
+cell repricing, the five installed evidence legs + both evidence
+indexes + the lead main.py twelve-driver wiring, the memory folds and
+the plan post-mortem) and after MANAGE's wave-1 spawn ceremony (which
+writes only to excluded surfaces: child node dirs under `.fractal/`,
+`memory/commissioning.md`). Computed at the MANAGE seat completing
+REVIEW's wrap-up — the REVIEW session ended at its step boundary while
+the full battery ran in background (the battery was killed at 26/84
+legs, all green to the kill; the 155.3 failure mode repeated); MANAGE
+re-launched the battery, whose completion is COMMIT's foreground check
+(read the final marker in
+`tmp/review_167_1/test_battery_manage.log`, never the exit code alone).
+The exact command run, from the worktree root:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" &&
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p/.fractal/main.collatz.g2p/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Gate state at computation: `wiki update`/`lint` clean on math and
+memory (pre-existing notes only), `tools ledger --check` fresh,
+`tools reflint` clean, `lint.sh` exit 0, all five new evidence legs +
+the lead's twelve-driver `main.py` gate run green from their installed
+homes this iteration; the full `test.sh` battery re-launched by MANAGE
+after the REVIEW-boundary kill, in flight at computation time — its
+green marker is COMMIT's required read before the iteration commit.

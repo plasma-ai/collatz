@@ -5,7 +5,7 @@ desc: |
   zero-run laws, the instrument walls, the two-shell weld and Theorem W,
   each (except offset_window.py) taking its output-report path as an
   argument; main.py is the exit-determining green gate. It runs all
-  eleven drivers with pinned arguments, sends every JSON report to a
+  twelve drivers with pinned arguments, sends every JSON report to a
   fresh temporary directory outside evidence/ (nothing writes into
   evidence/ at run time), and exits 0 iff every driver exits 0 and
   prints its verdict line. p5_steady_drift_return.py: the 18-block
@@ -14,7 +14,8 @@ desc: |
   integers through r = 6, finite-horizon universality, one mutation.
   nw_zero_run_law.py: the zero-run law, the steering family J = 1..399,
   the level-K census through 18. nw_run_calculus.py: the unified run and
-  run-exit laws, periodic fixed points. r10_triadic_memory.py: the
+  run-exit laws, periodic fixed points. nw_switch_renewal.py: the switch
+  renewal law R23/R32, the continuation gates, and the renewal census. r10_triadic_memory.py: the
   3-adic finite-memory lemma with 400/400 mutation control.
   q1_crt_wall.py: the fifth wall's CRT grid, two mutations.
   q2_adaptive_dichotomy.py: the decoder and sixth wall, two mutations.
@@ -27,7 +28,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:50:00Z
-updated: 2026-08-01T06:06:58Z
+updated: 2026-08-03T17:09:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/evidence
@@ -41,6 +42,8 @@ updated: 2026-08-01T06:06:58Z
 [[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/evidence/main.py|main.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/evidence/nw_run_calculus.py|nw_run_calculus.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/evidence/nw_switch_renewal.py|nw_switch_renewal.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/evidence/nw_zero_run_law.py|nw_zero_run_law.py]]: ...
 
@@ -67,7 +70,7 @@ third-party dependencies):
 
     python3 <path>/main.py
 
-`main.py` runs the eleven drivers below with pinned arguments, pointing
+`main.py` runs the twelve drivers below with pinned arguments, pointing
 every output report at a fresh `tempfile.mkdtemp()` directory and running
 each driver with that directory as its working directory, so nothing writes
 into `evidence/` at run time (bytecode caching is disabled with `-B`). It
@@ -110,6 +113,13 @@ The drivers and their verdict lines:
   lines: the three `0 mismatches` counts), the exit table, and the six
   periodic fixed points computed exactly. The driver always exits 0, so
   the gate requires those printed lines.
+
+- `nw_switch_renewal.py <out>/nw_switch_renewal.json` — the switch
+  renewal law: R23/R32 with their `e = 2` exit hypotheses, both
+  run-length laws, both continuation gates (the 2→3 iff and the 3→2
+  necessity), and the renewal census over seeds below 3,000,000.
+  198,803 exact checks (required line: `checks=198803 failures=0`);
+  exits 1 on any failure.
 
 - `r10_triadic_memory.py --words 400 --length 24 --mmax 8 --output
   <out>/r10_triadic_memory.json` — the 3-adic finite-memory lemma: 3,600

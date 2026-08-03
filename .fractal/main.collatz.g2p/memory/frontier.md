@@ -13,7 +13,82 @@ updated: 2026-08-01T09:55:00Z
 
 # frontier
 
-## The live target and its state (after iteration 155.1)
+## THE REGIME (167.1 — supersedes the wind-down section below)
+
+**RELAUNCHED.** The node restarted in continue mode with a fresh
+$13,500 budget = helm/ledger.md's armed g2p row exactly; 2E4E09B6's
+armed rows read as capacity "until the sponsor's re-launch", so the
+spawn/re-arm bars are LIFTED (the 167.1 plan §2 records the judgment
+chain; no explicit radio order — the restart-with-armed-tranche is the
+order in the ledger's own terms). The 155.4 closeout was GREEN
+(battery 84/84, fingerprint reproduced) but died on MANAGE before
+COMMIT — the DRAINED signal never fired and is MOOT under relaunch;
+COMMIT 167.1 announces the re-entry.
+
+## The live target and its state (after iteration 167.1)
+
+**167.1 (the relaunch re-entry: the kick-forcing monovariant hunt;
+audits.md SURVIVED — fourteenth consecutive clean chain) closed the
+echo-coordinate register and moved link 6's ground:**
+
+- **The fourth dead shape is FILED on `fifth_wall_kick_forcing`**
+  (new section "The fourth dead shape: normalized echo potentials",
+  tier-0): exact echo cancellation EC (`q = m/2^N`, the UNIQUE linear
+  natural-eigenfactor form — sign-blind, rejected), the deposit arm
+  (`S = B/3^D`, `S_∞ ≤ 4`; `P = S/(m+S)` strong-ghost-passing,
+  ε-spending, toll summable), RNEP (fixed-finite-lag locally-Lipschitz
+  functionals of `(q,S,m)` have finite TV on kick-free tails), and
+  **CSD** (continuity at the limit state alone suffices — the state
+  itself converges). By (P5.9) kick-free tails are exactly the
+  realizer regime, so the death is total on the target. Four evidence
+  legs installed (echo_regular_class_death 39,147 checks;
+  convergent_state_death 10,734; nw_escape_ledger 154,477;
+  nw_echo_battery_settlement 534,488 — all green from the evidence
+  dir).
+- **Link 6's pose is REPAIRED in place (the toll clause 1′)**: bare
+  strict-decay-plus-boundedness is VACUOUS for every real-valued
+  instrument (monotone convergence — on the only germs the kill must
+  handle every edge is forecast-agreeing); a live candidate names a
+  uniform per-edge toll `δ > 0` or divergent cumulative toll. Route
+  desc, link-6 obligations, posed-sub-problem leg (b), and the band
+  map's E-steady cell all carry the repair.
+- **The live ground is the SWITCH RENEWAL LAW, filed in closed form
+  on `steady_drift_return_residual` §4** (between RUN-EXIT LAW and
+  REFORMULATION): R23 (`v₂(w_3) = 2 + v₂(11μ+9)` at a 2→3 switch;
+  survival iff `μ ≡ 1 (mod 4)`), R32 (`v₂(w_2) = 2 + v₂(ν−9)`;
+  deterministic), continuation gates (2→3 an iff; 3→2 necessity +
+  exact two-condition iff, witness z=20648), `w_3 = 11w_2 + 36`
+  identically — I7's sign site as an identity: within-run
+  multiplicative/sign-free, the `+1` spent only at switches against
+  `±9 = 36/4`. Census (HEURISTIC, pricing not progress): ~2/105
+  two-gate product per full cycle; no finite obstruction (3,570 seeds
+  clear two consecutive gates; 16-block germ z₀=73392401154044).
+  Driver nw_switch_renewal.py (198,803 checks) wired into the lead's
+  main.py gate (now twelve drivers, gate green).
+- **The 3-adic side is walled**: PIN/PIN-27 (v₃ = 2 exactly at
+  switch-reached run starts; z ≡ 5 mod 9 for all j ≥ 1) are instances
+  of the filed 3-adic finite-memory LEMMA — all unbounded-scale
+  information on this face is 2-adic; the two-completion pinch is
+  carried entirely by the v₂ gates. Independent confirmation, nothing
+  staged.
+- **Battery honesty settled**: the steering witness realized by
+  literal T-iteration; the minus-lane deposit recursion run 64 blocks
+  (`P⁻ → −∞`, genuine NO-arm); the ghost mutation-controlled; ~268 of
+  the attack driver's 39,147 checks non-discriminating (noted in the
+  filing).
+- **No breakthrough claimed anywhere** — the product is a WALL plus
+  renewal machinery; the reusable object is the regularity-class
+  exclusion shape (transfers wherever the coordinates appear, unlike
+  the three mechanism deaths).
+
+**Next poses on this thread (in rank order):** (1) the renewal-gate
+ground under the repaired pose (1′) — the alternating v₂ chain at
+R23/R32, where the sign spend is inlet (i); any renewal argument must
+be genuinely asymptotic (no small-depth incompatibility) and must not
+route through measure/counting (the census fence). (2) The mod2-door
+correspondence pose (unchanged from the drain pin). (3) Door object
+(b) (Theorem W effective avoidance — Mahler register; prior-art still
+owed first).
 
 **155.1 (the drain-leg grading iteration; audits.md SURVIVED —
 thirteenth consecutive clean chain) settled the instrument board:**
@@ -141,7 +216,7 @@ now exactly one object:**
   polynomial-height non-band words — no named instrument, no
   enemy-census witness).
 
-## THE REGIME (155.1 PREPARE observation — governs everything below)
+## THE OLD REGIME (155.1 — SUPERSEDED by the 167.1 relaunch above; kept for the drain record)
 
 **Campaign-wide sponsor-directed WIND-DOWN ORDER in force** (radio
 2E4E09B6, received at root 2026-08-01T03:32Z, verbatim in
@@ -198,6 +273,16 @@ at it; reconcile my larger pool10 list with that shape at PLAN).
 
 ## Pending and gated
 
+- **Verify wave 1 (167.1 MANAGE, unbarred by the relaunch):**
+  `verify_g2p_pool10` = the root's three-package spine on
+  `carry_nonstabilisation_principle` §11 ($300 cap);
+  `verify_g2p_pool11` = steady-drift §10 steward one ($300 cap);
+  `scout2` re-armed ($400, 3 iterations). Wave 2 queued behind wave-1
+  grading: steady-drift steward two, collision-face two-steward
+  docket, L651 docket, López–Stoll brick lot, the 155.3 promotion
+  candidates — now JOINED by 167.1's staged promotion candidates (EC,
+  the deposit arm, RNEP, CSD, R23/R32 + gates; all on the two filed
+  pages with runnable legs).
 - **Verify pool10: CONVERTED to OPEN ITEM blocks at 155.1**
   (commissioning barred under 2E4E09B6; named relaunch intake):
   two-steward docket on `steady_drift_return_residual` §10,

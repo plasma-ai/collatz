@@ -20,7 +20,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-08-01T13:41:22Z
+updated: 2026-08-03T17:09:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -157,7 +157,12 @@ wall W5). The surviving corridor presently sighted is one object (a
 survey judgment, not a theorem) — the kick-forcing principle on the
 kicked contraction frac_{j+1} = (frac_j + tau_j +
 eps_j)/2^{d_j+1}, whose only sign inlets are the switch constants
--/+36 and eps_j > 0. Owning-front graded: I4/W5 core adopted.
+-/+36 and eps_j > 0. Owning-front graded: I4/W5 core adopted. The
+normalized echo coordinates (q, S, m) are a CLOSED instrument space
+(the fourth dead shape: RNEP/CSD — the state converges on kick-free
+tails), the pose carries the mandatory quantitative toll clause
+(1'), and the named live ground is the switch renewal law R23/R32
+on the steady-drift lead.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/forced_window_reduction/_index|forced_window_reduction/]]: Dead route: the forced-window reduction of the DIV face to a
 windowed coset-minimum lower bound. Both pointwise deciders are

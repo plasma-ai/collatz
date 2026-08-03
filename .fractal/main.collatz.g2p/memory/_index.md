@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-29T10:55:16Z
-updated: 2026-08-01T09:41:22Z
+updated: 2026-08-03T17:25:37Z
 ---
 
 # memory
@@ -15,6 +15,12 @@ audited-state fingerprint addendum.
 
 [[calibration|calibration]]: Pricing calibration: planned line items vs recorded spend per
 iteration, feeding each next PLAN's magnitudes. Rewritten in
+place; the current picture only.
+
+[[commissioning|commissioning]]: Live commissioning records for children in flight: docket, frozen
+pin, cap arithmetic, seed-verification results, subscription checks.
+Each verify record lands with the graded report under the claim's
+evidence/verify/ at adoption and is pruned here then. Rewritten in
 place; the current picture only.
 
 [[frontier|frontier]]: The front's standing state between iterations: what is filed and

@@ -24,7 +24,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T01:50:00Z
-updated: 2026-08-01T06:06:58Z
+updated: 2026-08-03T17:09:37Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual
@@ -35,7 +35,7 @@ updated: 2026-08-01T06:06:58Z
 zero-run laws, the instrument walls, the two-shell weld and Theorem W,
 each (except offset_window.py) taking its output-report path as an
 argument; main.py is the exit-determining green gate. It runs all
-eleven drivers with pinned arguments, sends every JSON report to a
+twelve drivers with pinned arguments, sends every JSON report to a
 fresh temporary directory outside evidence/ (nothing writes into
 evidence/ at run time), and exits 0 iff every driver exits 0 and
 prints its verdict line. p5_steady_drift_return.py: the 18-block
@@ -44,7 +44,8 @@ p5_zero_run_counterfamily.py: the steering counterfamily r <= 64, full
 integers through r = 6, finite-horizon universality, one mutation.
 nw_zero_run_law.py: the zero-run law, the steering family J = 1..399,
 the level-K census through 18. nw_run_calculus.py: the unified run and
-run-exit laws, periodic fixed points. r10_triadic_memory.py: the
+run-exit laws, periodic fixed points. nw_switch_renewal.py: the switch
+renewal law R23/R32, the continuation gates, and the renewal census. r10_triadic_memory.py: the
 3-adic finite-memory lemma with 400/400 mutation control.
 q1_crt_wall.py: the fifth wall's CRT grid, two mutations.
 q2_adaptive_dichotomy.py: the decoder and sixth wall, two mutations.
@@ -60,7 +61,9 @@ collapse/conversion/constants sections.
 **Lead, tier 0 (author-recorded).** Rungs per clause: the return-system
 derivation, the residue tables, the cylinder-lift criterion, the
 Φ-equivalence, the uniform-waiting-time obstruction, the zero-run LAW and
-COROLLARY, the UNIFIED RUN LAW, RUN-EXIT LAW, REFORMULATION, UPPER BOUND,
+COROLLARY, the UNIFIED RUN LAW, RUN-EXIT LAW, the SWITCH RENEWAL LAW
+with its continuation gates (corollaries of the run laws, at their
+standing), REFORMULATION, UPPER BOUND,
 the 3-adic finite-memory LEMMA, the fifth and sixth walls with the
 decoder and the coherent-tower lemma, the two-shell weld (W1)–(W4), and
 Lemmas S/T/T′ with THEOREM W are *candidate proofs awaiting adversarial
@@ -410,6 +413,104 @@ written.
 - after a maximal **depth-three** run the orbit stays in `{2,3}` iff
   `v₂(11z+8) ≡ 2 (mod 4)`, and then the next depth is **exactly 2**,
   deterministically (`e = 3` exits at depth `≥ 4`, outside the alphabet).
+
+**THE SWITCH RENEWAL LAW (proved statements, tier 0; corollaries of
+the UNIFIED RUN LAW plus one identity).** The RUN-EXIT LAW says
+*whether* a maximal run can be followed in alphabet; this says *what
+the next run length is*, in closed form. Everything follows from `A_d`
+multiplying `w_d` by `3^d/2^{d+1}` together with
+
+    w_3 = 11·w_2 + 36        (identically: 11(z+4) − 36 = 11z + 8)
+
+— and within a run the law is purely multiplicative, hence sign-free:
+**the `+1` enters this face only at switches**, which is I7's
+sign-site claim (on
+[[spine_potential/L528_g2_prime_top_density_kill/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing]])
+visible as an identity rather than a judgment. Throughout, "exit
+terminal" is the RUN-EXIT LAW's `z_r` — the state reached by the run's
+last block, where `v₂(w_d(z_r)) = e`; in-run states have
+`v₂(w_d) ≥ d+1`, so the formulas below do not apply to them.
+
+**R23.** At the exit terminal of a maximal depth-two run **with exit
+valuation `e = 2`** — the only exit that can stay in alphabet; at the
+dead exits `e ∈ {0,1}` the orbit leaves at depth `e` and no switch
+happens — `v₂(w_2) = 2`, so `w_2 = 4μ` with `μ` odd, and
+
+    v₂(w_3) = 2 + v₂(11μ + 9) .
+
+The switch is survived — the next depth is exactly 3 — iff
+`v₂(11μ + 9) ≥ 2`, i.e. **iff `μ ≡ 1 (mod 4)`** (`μ` odd makes
+`11μ + 9` even, so `v₂ ≥ 1` always; `v₂ = 1` exits at depth `≥ 4`,
+outside the alphabet). The depth-three run length from that state is
+then `s = ⌊(2 + v₂(11μ + 9))/4⌋`.
+
+**R32.** At the exit terminal of a maximal depth-three run **with exit
+valuation `e = 2`** (dead exits: `e ∈ {0,1}` leave at depth `e`,
+`e = 3` at depth `≥ 4`), `v₂(w_3) = 2`, so `w_3 = 4ν` with `ν` odd and
+`11 | ν − 9` (automatic: `2^4 ≡ 3^3 (mod 11)`), and
+
+    v₂(w_2) = 2 + v₂(ν − 9) ,
+
+the next depth is exactly 2 (deterministically, per the RUN-EXIT LAW),
+and the depth-two run length is `⌊v₂(w_2)/3⌋ = ⌊(2 + v₂(ν − 9))/3⌋`.
+
+**Continuation gates.** Composing with the RUN-EXIT LAW, continuing
+*past* the next run is gated as follows, and the RUN-EXIT LAW's
+iff/only-if asymmetry propagates one level up:
+
+- after a **2→3** switch, continuation past the depth-three run holds
+  **iff** `v₂(11μ + 9) ≡ 0 (mod 4)` — an iff because a depth-three
+  `e = 2` exit continues deterministically (R32);
+- after a **3→2** switch, `v₂(ν − 9) ≡ 0 (mod 3)` is **necessary but
+  not sufficient**: it is exactly the `e = 2` condition at the
+  following depth-two exit, where the orbit still faces that exit's
+  own `μ′ ≡ 1 (mod 4)` filter. The exact iff is
+  `v₂(ν − 9) ≡ 0 (mod 3)` **and** `μ′ ≡ 1 (mod 4)` at the next exit
+  terminal. (Witness for the gap: `z = 20648` clears the 3→2
+  congruence with `v₂(ν − 9) = 3` and dies at depth 5 past the
+  depth-two run.)
+
+Since `9 = 36/4`, both renewals read `v₂` of an "odd ± 9" expression:
+the germ's entire future is spent against the single I7 switch
+constant. In the REFORMULATION below, the run lengths are thereby
+*supplied* rather than merely read off: an infinite in-alphabet germ
+of a positive integer is an infinite alternating sequence of runs
+linked by R23/R32, every link clearing its congruence gate, and every
+gate reads a fresh 2-adic window of the ×3-semigroup orbit of the
+run's odd part (the odd part is multiplied by exactly `3^d` per block
+within a run) — precisely the unbounded-scale data L321's separator
+demands, with W5 pricing out window-reading imports.
+
+**Census (computational evidence; the geometric model behind it is a
+HEURISTIC — successive valuations are not proved independent).** Over
+seeds below 3,000,000: of 348,217 maximal depth-two runs, 321,430 exit
+with `e ≠ 2`, 26,787 die at the switch, 26,783 survive it, and 3,570
+survive the following depth-three run. Measured frequencies: continue
+past the depth-three run after a 2→3 switch (a true iff) 0.13329
+against the geometric heuristic `2/15`; clear the 3→2 renewal
+congruence (necessary, not sufficient) 0.14258 against `1/7`. The
+valuation histograms are exactly geometric. The two-congruence product
+per full 2-run/3-run cycle is `2/105`; full-cycle survival multiplies
+further by the depth-two exit's `μ′ ≡ 1 (mod 4)` filter
+(heuristically another `1/2`). **Scope honesty: this census is a
+pricing of the renewal door, not an attack on it** — a
+density/counting argument over seeds is what this route's
+`not measure/counting` fence and L545(d) forbid as a kill: the germ is
+one orbit, not a sample, and successive valuations are correlated
+through the ×3-semigroup. What it buys is a quantified statement of
+how much a renewal argument must deliver, and the exact gates it must
+engage.
+
+**Evidence.** `nw_switch_renewal.py` (stdlib, exact integers): R23,
+R32, both run-length laws, both gates, and the census, on every
+in-alphabet seed below the stated bounds — 198,803 exact checks, zero
+failures. A third independent implementation (different code, the
+two-condition 3→2 iff included, every in-alphabet seed below 500,000)
+is the renewal section of the route-side
+`fifth_wall_kick_forcing/evidence/nw_echo_battery_settlement.py` —
+534,488 exact checks, zero failures.
+
+    python3 nw_switch_renewal.py output/nw_switch_renewal.json
 
 **REFORMULATION.** Every constant-depth run of a positive integer is finite
 (an infinite run forces `z = z*_d < 0`), so a surviving code is

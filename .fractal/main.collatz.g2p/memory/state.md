@@ -9,6 +9,17 @@ updated: 2026-08-01T09:20:00Z
 
 # state
 
+## RELAUNCHED (167.1)
+
+This page is the DRAIN estate map, kept intact as the terminal-handoff
+record. The node relaunched at 167.1 on the armed $13,500 row (the
+plan's §2 records the judgment); the LIVE picture is
+`memory/frontier.md`. Post-relaunch deltas to the ranked questions
+below: question 1's echo-coordinate register is now CLOSED (the fourth
+dead shape RNEP/CSD, filed on `fifth_wall_kick_forcing`), the pose
+carries the mandatory toll clause (1′), and the named live ground is
+the switch renewal law R23/R32 on `steady_drift_return_residual` §4.
+
 ## START HERE
 
 This front prosecutes the G2′ kill: **L528** (open, no tier) — the

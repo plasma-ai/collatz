@@ -408,7 +408,16 @@ residual there and this map's gap g2 is one instrument menu for it.
     pricing collapses the window-reading instrument space on this cell
     to ONE named missing object, the kick-forcing monovariant (gap
     owner: this front's steady seam; exclusivity scoped honestly as
-    the only corridor presently sighted).  The fastest named shortcut
+    the only corridor presently sighted). PRICING UPDATE at the gap:
+    the monovariant pose carries the mandatory quantitative toll
+    clause (1′) — bare strict-decay-plus-boundedness is vacuous by
+    monotone convergence — and the normalized echo coordinates
+    `(q, S, m)` are a CLOSED instrument space (the route's fourth dead
+    shape, RNEP/CSD: the state converges on kick-free tails, which by
+    (P5.9) are exactly the realizer regime); the named live ground for
+    the gap is the switch renewal law R23/R32 on
+    [[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+    §4, where the sign spend is I7 inlet (i) at switches only.  The fastest named shortcut
     across this cell is dead:
     [[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]]
     — whose sound import would have killed the full binary P5 family
@@ -513,7 +522,9 @@ floor at once); g2's three arms plus the adopted corner slope kill's
 firing-card audit (its shared-risk link, simultaneously the cheapest
 adversarial pass over arm D-fire's carrying card); g3(a)'s three-letter
 entropy computation (one bounded session); g3(b)'s census witness; g4's
-E-steady half is one named object — the kick-forcing monovariant hunt —
-and its E-deep half the burst-word census against the routed lever's
-consumer side. The weakest-joint probe above is one exact-arithmetic
+E-steady half is one named object — the kick-forcing monovariant hunt
+under the quantitative toll clause (1′), now priced OUT of the
+normalized echo coordinates (the fourth dead shape) and onto the
+switch renewal gates R23/R32 — and its E-deep half the burst-word
+census against the routed lever's consumer side. The weakest-joint probe above is one exact-arithmetic
 session and would harden links 3/5 out of the seam list.
