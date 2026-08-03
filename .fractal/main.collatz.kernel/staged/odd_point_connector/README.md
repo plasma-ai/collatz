@@ -21,7 +21,7 @@ landed at `lean/Collatz/G2Divergence/` in iteration 70.5:
   (both directions) and clause (b)'s kill(DIV) identification
   instantiated on the concrete family of all actual positive starts.
 
-All five modules are zero claim surface (claims stay 27): plain
+All five modules have a zero claim-count delta: plain
 `namespace Collatz` declarations, no `lean:` pin, no grant application
 consumed, no tier motion anywhere. Tier language throughout the notes
 is Tier-0 author-recorded.

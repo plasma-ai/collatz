@@ -30,7 +30,7 @@ Ground truth read for this transcription:
 | "divergent positive T-orbit" | `TOrbitDiverges n := Tendsto (fun k => collatzT^[k] n) atTop atTop` | DIVERGENCE PIN unfolds the actual shortcut clock; it does not substitute subsequential unboundedness |
 | "reciprocal sum over its odd points" | `oddPointReciprocalSummable n := Summable (fun k : OddTOrbitTime n => tOrbitReciprocal n k.1)` | ODD-TIME and RECIPROCAL PINS; the REINDEX PIN identifies this subtype series with the `syracuse^[j] (oddPart n)` odd-point series (landed `summable_oddTimes_iff_oddPointValues`) |
 | "and in fact the full actual-orbit reciprocal sum converges" | `fullOrbitReciprocalSummable n := Summable (tOrbitReciprocal n)` | RECIPROCAL PIN and the second CONSEQUENCE PIN |
-| the common quantification of both conclusions | `statement := ∀ n, 1 ≤ n → TOrbitDiverges n → oddPointReciprocalSummable n ∧ fullOrbitReciprocalSummable n` | WHOLE-STATEMENT PIN is an independent inline transcription; `statement_iff_garciaTalFloor : statement ↔ GarciaTalFloor` is `Iff.rfl`; CONVERGE's own row-transcription proves `Collatz.L683.statement = <its unfolded sentence>` by `rfl` |
+| the common quantification of both conclusions | `statement := ∀ n, 1 ≤ n → TOrbitDiverges n → oddPointReciprocalSummable n ∧ fullOrbitReciprocalSummable n` | WHOLE-STATEMENT PIN is an independent inline transcription; `statement_iff_garciaTalFloor : statement ↔ GarciaTalFloor` is `Iff.rfl` (`Proof.lean`, committed); the row transcription is carried by committed bytes: the WHOLE-STATEMENT PIN `example` in `Fidelity.lean` states the row in primitive vocabulary and is inhabited by `claim` — kernel-checked on every build, no scratch record load-bearing |
 
 The rigid claim declaration is
 
@@ -166,10 +166,15 @@ every constant; additionally all 120 top-level source declarations were
 `#print axioms`-swept — closures all within
 `[propext, Classical.choice, Quot.sound]` (13 strictly smaller, 2 empty).
 
-Re-run (copy the driver out of the attack surface first; it refuses `--out`
-outside its own directory):
+Re-run, from committed bytes alone (the original clean-clone driver was
+scratch and is not part of this record; the equivalent committed-tree gate
+is):
 
 ```sh
-bash <byte-proven copy of tmp/attack/verify_l683_candidate.sh> \
-  --root "$PWD" --out <fresh path inside the copy's directory>
+cd lean && lake exe cache get && lake build && lake exe audit --check
 ```
+
+with the axiom closure re-derivable per declaration via `#print axioms`
+on any of the eight `Collatz.SpinePotential.L683_GarciaTalFloor` modules'
+declarations (the WHOLE-STATEMENT PIN and negative-control boundary pins
+are committed in `Fidelity.lean` and re-elaborate on every build).

@@ -4,7 +4,7 @@ desc: ...
 tags: []
 sources: []
 created: 2026-07-30T21:56:16Z
-updated: 2026-07-31T00:06:47Z
+updated: 2026-08-01T04:31:22Z
 ---
 
 # memory
@@ -23,9 +23,10 @@ code and by experiment -- the rigid triple law, the two seams
 (lean:-pin join and the dependency fence), the staged-triple
 protocol, and the house patterns to reuse.
 
-[[state|state]]: Per-target status board for the kernel lane's Phase-1 docket --
+[[state|state]]: Per-target status board for the kernel lane's docket --
 what is landed, staged, in flight, and untouched, with the live
-blockers named. Pruned to current truth every REVIEW, never
-appended as history.
+blockers named -- and, under the sponsor wind-down order, the
+lane's closeout estate map. Pruned to current truth every REVIEW,
+never appended as history.
 
 ***

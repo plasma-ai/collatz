@@ -1,161 +1,163 @@
 ---
 name: state
 desc: |
-  Per-target status board for the kernel lane's Phase-1 docket --
+  Per-target status board for the kernel lane's docket --
   what is landed, staged, in flight, and untouched, with the live
-  blockers named. Pruned to current truth every REVIEW, never
-  appended as history.
+  blockers named -- and, under the sponsor wind-down order, the
+  lane's closeout estate map. Pruned to current truth every REVIEW,
+  never appended as history.
 tags: []
 sources: []
 created: 2026-07-31T00:06:47Z
-updated: 2026-07-31T09:21:11Z
+updated: 2026-08-01T04:21:25Z
 ---
 
 # state
 
-## Phase-1 target board (as of 70.9 REVIEW)
+## WIND-DOWN (sponsor order, p9 `5F739692` relayed `0DE35EF3`; binding)
+
+Controlled drain to port: NO new spawns or re-arms; the in-flight
+iteration runs to COMMIT per canon; everything valuable filed; backlog
+graded; cheap owed repairs landed; anything not cheap filed as an OPEN
+ITEM with exact shape and price on the owning page; the estate map
+below is the closeout deliverable; when the closeout iteration COMMITS,
+radio the operator (node `main`) subject `DRAINED: main.collatz.kernel`
+and stop spawning seats. The p6 nod `8723E6A2` additionally BARS the
+sharedDeps shared-machinery build (OPEN ITEM filed instead, see estate
+map). **MANAGE's sequencing decision (139.3): 139.3 IS the closeout
+iteration** — the estate map is complete, no children are at sea, the
+scout is retired-by-order, and nothing valuable remains in scratch —
+so COMMIT posts the iteration one-liner and then the
+`DRAINED: main.collatz.kernel` radio to the operator (node `main`) at
+the COMMIT boundary, and no further seats spawn. Census at 139.3
+MANAGE: both children (`l683`, `l683o3`) long-COMPLETED and integrated
+(spends $54.75/$200 and $108.32/$260); no stalls, no OR-routes, no
+merges owed. The tmp clone sweep was proposed and DECLINED by the
+operator mid-step — the disposable clone trees (~15 `.lake`-bearing
+lean clones + one gate_copy, ~130 GB apparent, far less real via
+reflinks; volume 1.3T free) remain on disk, deliberately untouched;
+any future sweep is the operator's call, not a node reflex.
+
+## Target board (as of 139.3 REVIEW)
 
 | target | status | detail |
 | --- | --- | --- |
-| L582 | **TIER 2 — HOME** (regraded at root 1.19) | Kernel triple landed 70.2 (`lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/`, pin applied); root's non-author fidelity audit confirmed; ledger row now `proved | 2 | Collatz.L582.claim` — the fleet's first tier-2 on divergence ground. No lane action remains. |
-| L581-PI | **KERNEL CONTENT LANDED + CAP DISCHARGED** (70.2 fragment; 70.4 unconditional) | Six modules at `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/` (70.2's three + 70.4's GlobalCapDischarge/GlobalCapSharp/SharpHeadroom); zero claim surface by design. 70.4 discharged the exposed L326 input in the kernel: `l581_globalCap_of_orbit` proves `L581GlobalCap` from `hpos + hT` alone (no `hinf`), and `l581_pi_supercritical_count_escape_of_orbit` states the PI core with exactly its four filed premises — no exposed mathematical hypothesis remains. Sharp constant 40/27 + kernel-certified headroom (40/27 < (10/9)e^{1/3}) landed beside it; corpus audit PASS 3985/120/27 as of 70.5. Audits SURVIVED (audits.md 70.2, 70.4). Correspondence at `staged/l581_pi/` (incl. `l326_global_cap_correspondence.md`). 70.5: `L581OrbitInstance.lean` discharges `hpos`/`hT`/`haper` from any actual divergent positive shortcut orbit (`tOrbitInt` = the ℕ→ℤ cast orbit; eventual periodicity refuted via the repeat⇒bounded pigeonhole), so the concrete face `l581_pi_supercritical_count_escape_actualOrbit` carries only the cell-local `L581TameCofinal` input. Remaining for the row: the root-commissioned fidelity audit. |
-| L393(a)+(b) | **KERNEL CONTENT LANDED** (70.3, hypothesis-form fragment) | Three modules at `lean/Collatz/G2Divergence/L393_ExactFactorization/` (Definitions/Factorization/FakeDiv, 17 load-bearing decls, trio axioms, zero claim surface — clauses (c)+(d) permanently out of fragment scope, no `lean:` pin, no grant application consumed). Both (b) sentences exact (fake-DIV emptiness one-direction-only; dip cost `3 * Real.log 2 * (d − W − log₂ x₀)`); (a)'s factorization has NO fake-DIV premise in its type. Audit SURVIVED (audits.md 70.3: hand-transcription probe + three prior purged-clone reproductions). Correspondence at `staged/l393/`. g2p courtesy radio `E94A9BF8`. Remaining for the row: the root-commissioned fidelity audit. g2p's grading LANDED (70.4 parent merge): the (a)+(b) two-cycle verification record is filed on the claim page ("staged for kernel formalization"; pool4 lot 1 + root regrade at 6b3e19e1 both cited); the row's tier is held at 0 by (c)+(d) alone; statement text unchanged from pin 363fde28 — fragment fidelity unaffected. 70.5: the fragment's two disclosed prose renderings are now kernel theorems — `TOrbitDiverges n ↔ L393Divergent (oddPointValue n)` (both directions, no L325 surface imported) and the ι-family instantiated on the concrete family of all positive starts (`L393ActualOrbits.lean`); the concrete faces `l393_fakeDIV_empty_actualOrbit` / `l393_quantified_dip_cost_actualOrbit` render clause (b) on actual divergent shortcut orbits with no abstract sequence hypotheses left (`OddPointExtraction.lean`). Correspondence at `staged/odd_point_connector/` (NOT `staged/l393/` — frozen, see blockers). Audit SURVIVED (audits.md 70.5). |
-| L683 | **KERNEL TRIPLE LANDED (70.6)** | Eight modules at `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` (O3dFundamental/CensusCore/QualitativeTarget/CensusAssembly/Dyadic/Statement/Proof/Fidelity — the RESOLVE-adjudicated FIXED byte-set, comment-only delta machine-proven elaboration-invisible), under grant `51FAA0B7` application #2 with `lean: Collatz.L683.claim` pin applied + `tools ledger` regen. Manifest row: exactly `statement`+`claim`, trio axioms, `depends: []` (Seam B). Five gates all emitted the byte-identical manifest `9d97bf40…` (ATTACK run3, CONVERGE re-gate, RESOLVE gates #1/#2, REVIEW real-tree landing build — AUDIT PASS 4207/128/28). Statement fidelity: three blind transcriptions from the row incl. this seat's (`statement` = transcription by kernel `rfl`); seven negative controls across four seats. Audit SURVIVED (audits.md 70.6). Correspondence for the fidelity auditor at `staged/l683_triple/`. Known facts carried: `claim_from_dyadic` is a second packaging of the same census core, NOT an independent route (CONVERGE downgrade, wording repaired in sources+note); census constant ~8.2e8, bite threshold j≈8209 — qualitative claim unaffected, explicit-bound consumers get 963,229 via `finiteSum_le_floorBound cvg_gt6Dyadic`. Remaining for tier 2: the root-commissioned non-author fidelity audit — never say "tier 2" from this lane. Leaf history (leaf 89.2 filed: all three gt6 targets proved trio-clean + two independent routes to `Collatz.GarciaTalFloor` at `staged/l683o3/` — converge_promote (O3dFundamental/GT6CensusAssembly/ConvergeGT6Dyadic + two fidelity probes + `check.sh`), resolve_promote, digests, `component_correspondence.md`, `o3d_obligation_map.md`, `CVG892ScopeNote.lean`; leaf's own record: two adversarial passes + four purged-clone reproductions, audit green 3840/115/27, no tier asserted; leaf on-task throughout, charge exceeded — MANAGE decides retirement/closeout) | 70.3 PLAN disposition: SPAWN `l683o3` ($260 tranche) rather than lane-level WALL. CONVERGE 70.3 §5 (RESOLVE-adjudicated ADOPT, staged at `tmp/resolve/promote/l683o3_seed_amendment/`) amended the charter: mission = discharge ANY of **`GT6Census` (recommended)** / `GT6DyadicEventual` / `GT6Dyadic` — all three reductions to `GarciaTalFloor` are machine-proved (`L683QualitativeTarget.lean`, sha `154a5c0e…68bb`, compiles in two independent clones, trio axioms). Pre-flight facts for the seed: staged l683 drafts have NO ROT vs current HEAD; the synchronized-pigeonhole checkpoint is the leaf's FIRST checkpoint (merge-free-only pigeonholes are an architectural dead end — the reduction needs synchronized collisions on the orbit range); `GT6Dyadic`'s explicit form is vacuous for `29 ≤ j ≤ 4032` (bite threshold j = 4033) — the qualitative `GT6Census` avoids ~4000 vacuous cases and all explicit-constant analysis. After the leaf: assembly + triple conversion under a grant application is this lane's REVIEW work, from staged bytes only. 70.5 substrate landed (`OddPointExtraction.lean` + `OddPointFullOrbit.lean`): the odd-time subtype sum reindexed to the filed Syracuse odd-point sum (`ℕ ≃ OddTOrbitTime n`), and the filed row's second conjunct ("and in fact the full actual-orbit reciprocal sum converges") proved EQUIVALENT to the first — the leaf's remaining kernel burden is the odd-point estimate alone; the divergence word is pinned both ways (`OrbitDivergence.lean`: divergent ⟺ unbounded ⟺ injective orbit). Reduction-draft vocabulary collision settled on paper: pure deletion of four duplicate declarations + one rename when the leaf's product lands (`staged/odd_point_connector/integration_obligation.md`). |
-| L619 | **KERNEL TRIPLE LANDED (70.8)** — stage 1 core 70.7 + stage-2 rigid triple 70.8 | Thirteen modules at `lean/Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/`: the ten stage-1 core modules (70.7) plus the stage-2 rigid triple Statement/Proof/Fidelity (70.8, digests `67070632…`/`14534c48…`/`40365b75…`) under grant `51FAA0B7` application #3, `lean: Collatz.L619.claim` pin applied + `tools ledger` regen. Manifest row: exactly `statement`+`claim`, trio axioms, `depends: []` (Seam B); claims 28→29; landing build AUDIT PASS 4508/141/29, tracked `Manifest.json` byte-identical to all three gate manifests (`6ee7e0bf…` — NOT fidelity evidence: the manifest statement fingerprint is blind to part-body edits, see conventions). `statement = partA ∧ partB ∧ partC ∧ partD`: telescope + closure identity both denominator forms + state/sum binding (a); clause (i)'s FULL four-relation chain under the row's own hypothesis set (b) — the chain-middle `E < (D+1)/t₀` was missing from ATTACK's byte-set, caught by CONVERGE, repaired (discharger `corner_envelope_lt_cap`, already in the stage-1 core), RESOLVE adjudicated ADOPT-repaired; class exclusion in the row's stronger element form, strict `BudgetKilled` only, equality fence a scope note (c); mod-4 minimality residue (d). Three independent clean-clone gates on the landed bytes (CONVERGE `regate_repaired2`, RESOLVE `regate_70_8_resolve`, ATTACK's original on its pre-repair set) + seven distinct negative controls across four seats + REVIEW probe (seven primitive-unfolded row transcriptions via term-mode projections, fresh negative control at `2 ≤ k`→`1 ≤ k`). Audit SURVIVED (audits.md 70.8). Correspondence for the fidelity auditor at `staged/l619_core/` (`l619_stage2_correspondence.md` first section = entry note: RowStatement.lean, then Statement.lean). Courtesy radio `A686DE35` to main.collatz.g0 (p5) incl. the offered Tier-0 `conv_corner_window_three_mod_four` (minimality-free mod-4 at the cell — scratch, not landed, novelty unchecked). Remaining for tier 2: the root-commissioned non-author fidelity audit — never say "tier 2" from this lane. Row 461 tier cell untouched (tier 0). |
+| L582 | **TIER 2 — HOME** | Kernel triple + pin landed 70.2; non-author fidelity audit confirmed; ledger row `proved \| 2 \| Collatz.L582.claim`. No lane action remains. |
+| L683 | **TIER 2 — HOME** | Triple + pin landed 70.6; FIDELITY-CONFIRMED; row `proved \| 2 \| Collatz.L683.claim`. No lane action remains. |
+| **L325** | **KERNEL TRIPLE LANDED + PINNED (139.3) — the lane's third triple; Phase-2-first target complete** | `Statement/Proof/Fidelity.lean` beside the seven stage-1 modules at `lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/`; `Collatz.L325.statement = partA ∧ partB ∧ partC ∧ partE` (the row's COMPLETE clause set (a),(b),(c),(e), no (d)); claims 29→30, `depends: []`, exact trio, `sha256Unfolded` `e11ae3f2…` reproduced in three independent clean-clone gates (ATTACK/CONVERGE/RESOLVE) + this seat's own 16-probe transcription run; Fidelity landed with the retitled base-cases heading (comment-only license, manifest-neutrality proven by execution). The `lean:` pin applied — row `proved \| 1 \| Collatz.L325.claim`, tier cell UNTOUCHED — consuming the LAST `51FAA0B7` application (E7EC705B; conditions (a) held, (b) g2p radio sent 139.3, (c) battery at this REVIEW). Correspondence for the fidelity auditor at `staged/l325_triple/` (base + adopted disclosure addendum: conditional dyadic bracket is the ONLY faithful ℝ rendering; (e) binds the TAIL's P_∞, safe direction; filed x_{s₀} is the T-clock value; whole-row pin closes by `simpa` with measured non-laundering; vacuity profile of partC/partE faithful to the row's conditional character). Audit SURVIVED (audits.md 139.3). Remaining: the root-commissioned non-author fidelity audit — the tier-2 gate — an OPEN ITEM under drain. |
+| L619 | **KERNEL TRIPLE LANDED + PINNED (70.8)** | Row `proved \| 0 \| Collatz.L619.claim`. Remaining for tier 2: root-commissioned fidelity audit (open item under drain). Correspondence at `staged/l619_core/` + `staged/l619_dossier/`. |
+| L581-PI | **KERNEL CONTENT LANDED + CAP DISCHARGED** (70.2/70.4/70.5) | Six modules + orbit instance; zero claim surface by design; L326 cap discharged in kernel (sharp 40/27 + headroom beside it). Correspondence at `staged/l581_pi/`. Remaining: fidelity audit (open item under drain). |
+| L393(a)+(b) | **KERNEL CONTENT LANDED** (70.3/70.5) | Three modules + actual-orbit faces; zero claim surface; (c)+(d) permanently out of fragment scope. Correspondence at `staged/l393/` + `staged/odd_point_connector/`. Remaining: root's cheap staging-README re-audit (open item under drain; blocks cross-linking). |
+| L601 | **Lane-side CLOSED (139.2); parallel g1 landing noted (139.3)** | Row `proved \| 0 \| Collatz.L601.claim`. Lane's `VacuityFamily.lean` + both disclosure repairs landed 139.2. g1's 134.2 landed the card note (their half DONE) + a PARALLEL materiality witness (`PdFreeStratum.wB` + `VacuityHarmless.lean`) on `main.collatz.g1` (`98CEADAD`): both witness modules coexist (different names, both additive); when the branches merge through the tree, keep both modules and weld the Statement/Fidelity disclosure docstrings to cite both (semantics-inert both sides). Root's fresh re-audit: OPEN ITEM at g1's pen (~$150), NOT commissioned under drain; port's tier-2 gate waits on it. |
+
+## ESTATE MAP (closeout entry per the wind-down order)
+
+**Claims at this front, tier + one line each:** L582
+`proved|2|Collatz.L582.claim` home; L683 `proved|2|Collatz.L683.claim`
+home; L325 `proved|1|Collatz.L325.claim` kernel triple landed+pinned,
+fidelity audit open (the estate's ripest fruit — one root-commissioned
+audit from tier 2); L619 `proved|0|Collatz.L619.claim` triple
+landed+pinned, fidelity audit open; L601 `proved|0|Collatz.L601.claim`
+lane repairs complete, root re-audit open (g1 pen ~$150), merge-time
+docstring weld noted; L581 `proved|0|` PI core kernel-landed (no claim
+surface by design), fidelity audit open; L393 `proved|0|` (a)+(b)
+fragment kernel-landed, staging README re-audit open.
+
+**Ranked open questions, walls named:**
+
+1. **The four fidelity audits** (L325, L619, L581-PI, L393 README) —
+   root-commissioned, non-author; each converts a landed kernel product
+   into (or toward) tier 2. No lane action possible; the wall is
+   commissioning bandwidth, now the drain.
+2. **Phase-2 lift feasibility** — documented whole at
+   `staged/phase2_lift_recon.md` (CONVERGE 139.3, custody-passed):
+   (i) **L328 rests on Rhin 1987**, absent from pinned mathlib
+   (checked, not assumed) — gates L371/L372 uniform tails; honest shape
+   is a conditional lift `RhinProposition → L328statement` + the
+   elementary certified-window half as a genuine partial. (ii) **G0
+   finite content exceeds kernel scale** (L369's 1.04e9 census;
+   `native_decide` forbidden) — honest shapes: named census predicate +
+   lifted reduction, or small-scale clauses only. (iii) **L577 is the
+   one dependency-ready target** (`depends_on: [L527]`,
+   `Collatz.L527.statement` resident; row's two fences loud; seed-27
+   negative-control witness ready). (iv) **L527/L529 are
+   statement-only surfaces** — "consuming L527" consumes a hypothesis,
+   not a theorem. Under drain: documentation, not a work order.
+3. **Residual fingerprint blind spot** (bare-`Collatz` namespace,
+   24/29 measured) — OPEN ITEM with shape + price (~$25–40) filed on
+   `wiki/lean_authoring.md`; build BARRED by `8723E6A2` under drain.
+4. **L601 merge weld** — docstring-level, semantics-inert, executes at
+   whichever pen merges the two branches; both witness modules kept.
+
+**Where the artifacts live:** kernel modules under
+`lean/Collatz/{G2Divergence/L582_…,G2Divergence/L581_…,G2Divergence/
+L325_DivcloseEquivalencePackage,G0Cycles/L619_…,G1Tower/L601_…,
+SpinePotential/L683_…}` (+ the odd-point connector modules);
+`lean/Manifest.json` generated, 30 claims at this branch tip;
+statement-correspondence packs for the fidelity auditors under
+`<node_dir>/staged/` (`l325_triple`, `l619_core`+`l619_dossier`,
+`l683_triple`, `l581_pi`, `l393`, `odd_point_connector`, `l582`,
+`l601_disclosure`), all custody-clean (staleness linter: 42 files, 0
+findings); the linter itself at `<node_dir>/scripts/staleness_lint.py`
+(exit 0/1/2; JSON/TSV/MD reports; known limits in conventions.md); the
+audit ledger at `memory/audits.md` (one SURVIVED entry per iteration,
+fingerprints attached); pricing law at `memory/calibration.md`.
+
+**Start here (next leg):** the lane's product is kernel triples and
+their correspondence packs. Read the target board above, then
+`memory/audits.md` 139.3 and `staged/l325_triple/` for the house
+standard a landing must meet. The highest-value first move is
+commissioning the four open fidelity audits (L325 first). Before any
+new lift, read `staged/phase2_lift_recon.md` — it prices the walls the
+next ATTACK would otherwise rediscover — and reconcile every row live
+in `math/lemmas.md` (the pointer block is never a cache). The grant
+pattern for pins is E7EC705B's: existence-only, tier cell untouched,
+same-iteration courtesy radio, battery green before COMMIT. Six
+unconsumed W2/W3 grant applications exist but each unlocks only on a
+scratch-verified, faithfulness-walked triple.
 
 ## Live blockers
 
-- **`staged/l393/` — freeze RESOLVED into a repair, executed (70.7).**
-  `verify_l393_fidelity2` returned TRANSCRIPTION-DEFECT (root radio
-  `E53E3EA2`): the staging README carried false SHA-256 digests for
-  Definitions.lean and FakeDiv.lean (correct-8-hex-prefix/false-tail
-  transcription errors); the fragment itself fidelity-faithful on the
-  other five docket points. Repair executed at 70.7 REVIEW per the
-  root's explicit order (exactly the two digest strings corrected to
-  the landed modules' true values; `SHA256SUMS` regenerated; none of
-  the five faithful points touched); radioed `D13A01A7`. L393(a)+(b)
-  fidelity standing stays blocked on the root's cheap re-audit of the
-  repaired README surface — root-side, nothing further lane-side.
-  Cross-linking `staged/odd_point_connector/` into `staged/l393/`
-  still waits for that re-audit to close.
-
-- **Phase-2 RULED — option (b)** (`EB00ABFE`, p7, arrived mid-70.9,
-  read at RESOLVE): G2P spine FIRST (L325 lift, L683-downstream), G0
-  spine SECOND (L371/L369/L372/L328 with the corner-floor certificate
-  instrument); **G1 HELD** until `verify_l601_fidelity2` returns (pin
-  `7840f2ce`; its verdict triggers G1 sequencing's own ruling). Cap
-  RAISED 1,500 → 2,000 — read back from `config.json` at RESOLVE and
-  REVIEW (`reserve_budget` 150 unchanged). **Next PLAN owes the root a
-  priced Phase-2 plan by radio BEFORE any lift begins** (mission law:
-  "never by drift"); the 70.9 swing deliberately started nothing.
-  Rider (`236D3B62` ruled in): land the delta-unfolded statement
-  fingerprint (or per-part body digests) in `lean/Audit/` as
-  shared-machinery repair — a Phase-2 work item, no gate waits on it.
-  Scout arming was riding the ruling — now a next-PLAN decision
-  (standing exception `30254B70`).
-
-- **`verify_l683_fidelity` is AT SEA on the L683 triple** (pin
-  `7840f2ce`), reading `staged/l683_triple` read-only; root says
-  nothing owed from this lane. 70.9 repaired two of the bytes it reads
-  (D2: stale global-manifest checksum row removed; F4: ledger row
-  anchor) — steward heads-up radioed from RESOLVE (`461F558C`, p7) and
-  the full five-defect disclosure from REVIEW (`6CC9C690`, p6). The 8
-  module digests were and remain valid. L601 fresh re-audit also
-  commissioned (`verify_l601_fidelity2`); L581-PI and the L393
-  staging-README re-audit queued behind — all root-side.
-
-- **Completion-requirement-2 gate mode caveat (found 70.9,
-  both-artifact confirmed):** `scripts/test.sh` computes
-  `BASE_REF=$(git merge-base HEAD main || git rev-parse HEAD)`; in a
-  clean checkout with no local `main` the fallback silently vacuates
-  the two conditional legs (pytest on touched `tools/`, FULL-mode
-  touched `math/*/evidence/main.py` runs) while still printing
-  `gate battery: all green`. 57 evidence legs are in scope against the
-  node tree's merge-base (0 tools paths). Honest reporting: "battery
-  unconditional legs green at HEAD" for clean-checkout runs. Decide
-  the canonical gate mode at the Phase-2 PLAN.
-
-- **`tmp/` hygiene:** ~368 GB of accumulated seat scratch (attack 164G,
-  converge 124G, resolve 73G — mostly regenerable `.lake` trees in
-  per-seat clones; volume has 1.2 TiB free). Next PLAN prices a
-  deliberate sweep; failure mode otherwise: a full disk presents as a
-  red `lake exe cache get` leg with no code cause. CONVERGE's battery
-  clone (`tmp/converge/scratch/battery/head_repo`) is the cheap
-  battery-re-run vehicle (~3m vs ~10m with a fresh mathlib fetch).
-
-- **Root grant `51FAA0B7`:** THREE applications consumed (L582 at 70.2,
-  L683 at 70.6, L619 at 70.8); L393 consumed none (fragment, no
-  surface). ONE application remains. Conditions per application: tier
-  cell untouched; courtesy radio to the owning front same iteration;
-  full battery green before COMMIT. (The 70.7 display-gate fleet
-  blocker is REPAIRED upstream and verified green here at 70.8's
-  PREPARE and battery — dropped from the blocker list.)
-
+- **Root-side queue (nothing owed lane-side):** the four audits above,
+  all OPEN ITEMS under drain.
+- **tmp/ scratch:** 139.2 CONVERGE/RESOLVE reflink clones (~2 GB real)
+  plus 139.3 gate clones (`tmp/converge/gate/run1`,
+  `tmp/resolve/gate/run1`, both APFS reflinks) — disposable now the
+  byte-set is landed and gates are green; MANAGE sweeps at its
+  discretion from the 139.1 floor.
+- **Battery side-effect convention (found 139.1 MANAGE):** FULL
+  evidence legs re-run other fronts' `evidence/main.py` and can rewrite
+  their committed outputs with run-noise and drop new untracked output
+  files. Outside this lane's write fence: restore tracked ones to HEAD
+  bytes (`git show HEAD:<f> > <f>`) and delete stray untracked outputs
+  before COMMIT — the battery's evidentiary weight is its green log,
+  never the output bytes. ALSO: `wiki update --path math` will
+  auto-link a stray evidence output into the front's evidence index —
+  restore that index to HEAD bytes too (seen 139.3 at L315's
+  keyhole_ladder_rigidity).
 - **The dependency fence (Seam B):** unchanged — plain decls only, no
-  `Collatz.L<m>.*` constants in any closure (L393 landed within it;
-  import allowlist machine-checked).
+  `Collatz.L<m>.*` constants in any closure (L325's triple landed
+  within it: `depends: []`).
 
 ## Standing notes
 
-- **Staged-surface custody repair (70.9):** the pre-audit sweep found
-  the staged fidelity-audit entry surface NOT audit-clean at HEAD
-  `72a4d537` — five temporal-custody defects (D1 stale evidence-driver
-  hash, D2 mutable-manifest checksum row, F3 stale negative assertion
-  on `Collatz.L619`, F4 wrong ledger line anchor L647-for-L683, F5
-  consumed landing preconditions), all found by the three-seat chain
-  (ATTACK 2, CONVERGE 3), RESOLVE-adopted, and applied at REVIEW's pen
-  to `staged/l619_dossier`, `staged/l683_triple`, `staged/l619_core`,
-  `staged/l581_pi`. Post-apply sweep: 46 occurrences / 44 distinct /
-  46 PASS, exit 0; `shasum -c` 8/8 OK in place; no checksum manifest
-  needed regeneration. Sub-class taxonomy + prevention conventions in
-  `conventions.md` (staged-surface temporal custody). Verdict SURVIVED
-  (audits.md 70.9). Disclosure `6CC9C690`; audits SURVIVED chain
-  unbroken.
-
-- **L581 live-row note (70.9 reconciliation):** the ledger row L581
-  reads tier 0 with no `lean:` pin and no separate L581-PI row; the
-  commission pointer's "(tier 1)" described the PI core's
-  two-survived-cycles standing at commissioning (the KERNEL-NEXT entry
-  criterion), not the row cell. Row neither refuted nor relocated — no
-  stale-pointer radio owed; lane's landed content asserts nothing.
-
-- **L601 disclosure repairs EXECUTED (70.6, root directive `93A2EED7`
-  item 1):** `G1Tower/L601_TapeInfinitudeForm/Statement.lean` header
-  now discloses BOTH junk conventions (ones-tail depth `⊤` AND the
-  pd-free `WordH1` implication-form vacuity — the intended reading per
-  the verify_l601_fidelity report); `Fidelity.lean` carries the new
-  pd-free vacuity boundary pin (eventually-no-pd ⇒ `WordH1` vacuously).
-  Both compiled in the 70.6 landing build; manifest unchanged
-  (comment+example only, machine-confirmed byte-identical
-  `9d97bf40…`). The card-note half routes to g1 (not this lane);
-  port's L601 tier-2 gate still waits on a fresh re-audit — root
-  informed by reply on `93A2EED7`.
-
-- **Plain-namespace hygiene (70.6, non-blocking):** the L683 package
-  lands nine generic unprefixed names in the shared `Collatz`
-  namespace (`collatzT_pos`, `collatzT_iterate_pos`,
-  `binomial_upper_tail_le`, `exp_add_exp_neg_le`, `one_add_exp_eq`,
-  `sum_choose_mul_exp`, `linGeom_le_tsum`, `card_le_two_pow`,
-  `blockSum_le_card`); no fully-qualified collision at HEAD. Promote
-  to `Collatz/Core` in a future core-refactor iteration — never as a
-  side edit (would break verified-byte custody).
-
-- **L326 sharp-constant finding (70.4, Tier-0, radioed to g2p):** the
-  filed GLOBAL CAP constant `(10/9)e^{1/3}` is provably not sharp —
-  `40/27` kernel-certified with the headroom itself a kernel theorem;
-  true constant exactly `4/3` (computational evidence, extremal
-  search); the 40/27 → 4/3 kernel-proof obstruction is recorded inline
-  in `staged/l581_pi/l326_global_cap_correspondence.md` (self-contained
-  — no scratch-record pointers). Owner action is the g2 front's; tier
-  cells untouched.
-
-## Calibration headline
-
-Forced kernel lifts run ~0.4–0.55× priced ATTACK on vocabulary-resident
-statements (five points: L581-PI 0.41×, L582 0.32×, L393 0.42×,
-L326-cap 0.45×, connector 0.55×) — but a lift carrying a NOVEL
-analytic-certificate module runs near par (L619 stage 1: 0.91×, and the
-seat closed the optional stretch inside the line). Verification/assembly
-ATTACKs also run at par (70.6). Joint CONVERGE+RESOLVE law holds: price
-by expected product size (~$29 actual vs $34 priced at 70.7 on a
-~2,900-line ten-module product). See calibration.md.
+- **Reusable asset (139.1): the quantitative clock dictionary**
+  (`tclockP_eq_divcloseP` + `nextOddIndex_eq_oddSteps` +
+  `oddPointNat_oddSteps`, TameWindow.lean) — transfers correction
+  products exactly between the T-clock and the odd-point clock; routed
+  to g2p 139.1. Door contact: `face_internal_contradiction`'s
+  non-sweeper half is kernel-certified
+  (`divclose_infinite_tame_forces_divergence`) — not an unlock; a
+  future sweeper instrument meets a certified partner.
+- **Plain-namespace hygiene (70.6, non-blocking):** nine generic
+  unprefixed L683 names + L325's `TOrbitDiverges_iterate`/`oddSteps_succ`
+  in the shared `Collatz` namespace; promote to `Collatz/Core` only in
+  a dedicated core-refactor iteration, never as a side edit.
+- **L326 sharp-constant finding (70.4, Tier-0, radioed to g2p):** filed
+  GLOBAL CAP `(10/9)e^{1/3}` provably not sharp; `40/27`
+  kernel-certified; true constant `4/3` (computational); per-term
+  supremum `1/ln(4/3) = 3.4760…` independently reconfirmed at 139.3
+  CONVERGE. Owner action is the g2 front's.
+- **L581 live-row note (70.9):** the ledger row L581 reads tier 0, no
+  pin, no separate L581-PI row; the commission pointer's "(tier 1)" was
+  the entry-criterion standing. No stale-pointer radio owed.

@@ -87,7 +87,7 @@ The filed clause is at
 |---|---|---|
 | No divergent orbit is cofinally tame with convergent reciprocal sum | `l393_fakeDIV_empty`; Syracuse wrapper `l393_fakeDIV_empty_syracuse` | The filed-facing wrapper assumes positivity and the exact Syracuse recurrence, proves the transfer identity inline, then derives `L393Divergent x → L393CofinallyTame R → L393ReciprocalConvergent x → False`. |
 | Convergent reciprocal sum makes `P_p` bounded | `l393Product_bounded_of_reciprocalConvergent` | Proved inline via `1+t≤exp t`; no `P_∞` or bounded-product premise is assumed. |
-| Tame cofinality forces the divergent-sum side, one direction only | `l393_fakeDIV_empty[_syracuse]` | The theorem eliminates tame+convergent. There is no theorem, axiom, or definition asserting `¬Summable → CofinallyTame`. |
+| Tame cofinality forces the divergent-sum side, one direction only | `l393_fakeDIV_empty[_syracuse]` | The theorem eliminates tame+convergent. This staged fragment contains neither a theorem, axiom, nor definition asserting `¬Summable → CofinallyTame`. |
 | Clause (b) identifies `kill(DIV)` with emptiness of the whole tame side | `l393_killDIV_iff_wholeTameSideEmpty`; Syracuse wrapper `…_syracuse` | The proof splits on reciprocal summability: the convergent case dies by fake-DIV, the divergent case by `kill(DIV)`. |
 
 The filed proof uses pairwise distinct positive integer values to turn bounded
@@ -107,8 +107,8 @@ pigeonhole lemma.
 | Logarithmic rearrangement | Positivity permits monotonicity of `log`; `log(2^n)=n log 2`, `log(ab)=log a+log b`, and `l393Log2` yield the filed right side exactly. |
 | Displayed conclusion | `l393_quantified_dip_cost_syracuse`: `3*log 2*((d:ℝ)-(W:ℝ)-l393Log2(x 0)) ≤ l393ReciprocalPartial x p`. |
 
-There is no slack constant, rounding, strict/non-strict switch, or converse in
-this rendering.
+This rendering introduces neither a slack constant, rounding,
+strict/non-strict switch, nor a converse.
 
 ## Sign-site
 

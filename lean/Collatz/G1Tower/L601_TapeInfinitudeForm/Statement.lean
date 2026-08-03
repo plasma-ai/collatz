@@ -38,7 +38,10 @@ Rendering and boundary conventions (statement-fidelity critical):
   source at `math/g1_tower/L601_tape_infinitude_form/leads/`
   `pdfree_vacuity_stratum/` constructs a continuum-sized pd-free family inside
   the `DivStar ∧ WordH1` class, kernel-pinned in
-  `PdFreeStratum.lean`. The choice nevertheless cannot change `TIFStar`'s
+  `PdFreeStratum.lean`; the sibling `VacuityFamily.lean` pins the same
+  boundary concretely via an injection `vacuityWord : Word → Word` whose
+  every output has no pd position at all and nevertheless satisfies both
+  `WordH1` and `DivStar`. The choice nevertheless cannot change `TIFStar`'s
   truth: a violation of its finite-support conclusion yields a natural
   realizer, and the realized-word transfer pins recover L527, where pd times
   recur — an assurance that is itself a theorem, not prose:

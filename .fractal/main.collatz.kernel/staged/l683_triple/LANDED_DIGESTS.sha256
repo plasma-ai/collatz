@@ -8,3 +8,6 @@ a516e8a2a9ae35e3b12cbe06b704fb3bbe9ac5e63c0374620173aeecf87923eb  O3dFundamental
 699847b6d64e3f74c878af59eda39aee0abfa6e858b42908fb1a99e394c2c373  Statement.lean
 # lean/Manifest.json is generated and deliberately not byte-pinned here:
 # its global bytes change whenever any later kernel claim lands.
+# The adopted REVIEW-seat transcription probe (lives beside this manifest,
+# in this staged directory — not under lean/):
+d653b73c03fdec0c7df88b1645876ff4d4b71b58ff7cf1138e9e0446af9b2b96  ReviewProbe706.lean

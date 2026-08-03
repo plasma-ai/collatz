@@ -3,9 +3,9 @@
 Ground truth is the live L619 row in
 `math/g0_cycles/L619_corner_prefix_budget_exclusion/_index.md`.  This note
 maps that row to the seven plain modules under
-`candidate/Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/`.  There is no
-`Collatz.L619` namespace, `statement`, `claim`, `Fidelity`, pin, or tier
-assertion in this candidate.
+`candidate/Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/`. This stage-1
+candidate contains neither a `Collatz.L619` namespace, `statement`, `claim`,
+`Fidelity`, pin, nor tier assertion.
 
 ## Vocabulary and representation
 
@@ -64,7 +64,7 @@ on an odd natural shortcut step.  `normalizedY_succ_of_odd` consumes that
 identity directly.  The even branch consumes its distinct identity
 `2*(collatzT n+1)=n+2`, producing the positive carry.  Every later envelope
 and class theorem depends on `normalizedY_telescope` through
-`closure_budget_identity`; there is no sign-blind bypass.
+`closure_budget_identity`, so the dependency path is sign-aware.
 
 ## Verification and reproducibility
 

@@ -46,6 +46,7 @@ statement: |
   statement, whose (d) was cited context, not claim content]
 status: proved
 tier: 1
+lean: Collatz.L325.claim
 depends_on: []
 created: 2026-07-23T22:55:00Z
 updated: 2026-07-28T07:48:29Z

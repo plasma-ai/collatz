@@ -19,7 +19,7 @@ three pieces of row 461 that stage 1 left unrendered.
 
 Nothing here is a `Statement/Proof/Fidelity` triple, a manifest claim entry, a
 pin, or a grant application. The 70.7 plan fences all of that to stage 2 (70.8),
-and this staging respects that fence: **the claim count stays at 28.**
+and this staging respects that fence: **its claim-count delta is zero.**
 
 ## Why these three, and not something else
 
