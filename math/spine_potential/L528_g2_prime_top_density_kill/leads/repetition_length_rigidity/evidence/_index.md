@@ -16,16 +16,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:07:18Z
-updated: 2026-08-01T03:22:09Z
+updated: 2026-07-30T23:33:03Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|..]]
-
-[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/bounded_demand_sharp.py|bounded_demand_sharp.py]]: THEOREM V's evidence: sharp-supply (rho = lambda O - E) demand profiles — Thue-Morse excess doubling at every b = 2^m — and the bounded-demand search whose finds are mid-density low-repetition codes (1-density ~ 0.31); output `bounded_demand_sharp_report.txt`.
-
-[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/bounded_demand_sharp_report.txt|bounded_demand_sharp_report.txt]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/evidence/enemy_refutation.py|enemy_refutation.py]]: The enemy grammar's finite prefixes obey the law; the exact (x+1)-clock recursions; the crossover table.
 

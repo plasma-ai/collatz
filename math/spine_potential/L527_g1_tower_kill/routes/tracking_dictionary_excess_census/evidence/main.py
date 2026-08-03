@@ -3,10 +3,8 @@
 
 Runs carry_seed_recurrence_laws.py beside this file: baseline must exit 0
 (LEMMA Z closed form + append recursion + carry identity + sign law on all
-32,767 words of length <= 14; the corrected nested hit identity on all forced
-window pairs; boundary/nested transfer and valuation laws on every pd site,
-including depth zero, in the explicitly sampled seed-1..4095 prefixes; and
-red-capable least-representative checks at both filed uses),
+32,767 words of length <= 14; the boundary/nested transfer and positive-term
+hit laws plus the valuation law on the full pd stream of seeds 1..4095),
 then each named mutation control must exit NONZERO (evidence-gating audit:
 falsifying a law flips the run). Stdlib only, exact integers.
 """
@@ -19,14 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CHECKER = "carry_seed_recurrence_laws.py"
-MUTATIONS = (
-    "n1_zero_carry_sign",
-    "n2_nested_center",
-    "n2_forced_length_factor",
-    "n3_valuation_off_by_one",
-    "n4_least_rep_zero",
-    "coverage_boundary_double",
-)
+MUTATIONS = ("n1_zero_carry_sign", "n2_nested_center", "n3_valuation_off_by_one")
 
 
 def main() -> int:

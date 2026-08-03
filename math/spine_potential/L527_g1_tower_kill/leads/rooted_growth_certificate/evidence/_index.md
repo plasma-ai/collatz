@@ -13,7 +13,7 @@ updated: 2026-07-31T23:43:02Z
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/evidence/certificates.json|certificates.json]]: the eight exact certificates (seed, threshold, anchors, root split).
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/evidence/certificates.json|certificates.json]]: the six exact witness certificates (seed, threshold, anchors, root split).
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/evidence/freeze.py|freeze.py]]: checks the width identity, the freeze hypotheses and their absorbing persistence, the frozen constants, and the exact pigeonhole comparison; four firing controls.
 

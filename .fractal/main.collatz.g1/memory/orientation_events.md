@@ -210,14 +210,16 @@ facts read).
   4/4 fan-out real, ≥3 full iterations funded). Its 130.3 filings
   (pair_rigidity_saturation, backward_toll_window) merge at 134.3
   PREPARE; grades at 134.3 intake.
-- **saturation_lemma leaf: BARRED by the wind-down order (settled at
-  134.3)** — the 134.2 deferral to 134.3 MANAGE was overtaken by the
-  sponsor-directed drain (no spawns/re-arms; root 0A42C8BD names the
-  spawn barred). Disposition: filed as a priced OPEN ITEM on
-  `doors/break_ledger_rate/_index.md` (pose, instrument class, the
-  scout's pair_rigidity_saturation route as seed input, ~$300 shape) —
-  the next leg's MANAGE fires it. Deferral never became cancellation;
-  it became a filed commission shape.
+- **saturation_lemma leaf: DEFERRED to 134.3 MANAGE's first fleet act**
+  — a steer-cited deviation from plan §4b's capacity trigger (83m
+  remained; the trigger fired): (1) REVIEW's post-mortem steered the
+  leaf's seed to carry the scout's pair_rigidity_saturation route as
+  input (candidate supply of the leaf's exact charge at c=3/20), and
+  that route merges only at 134.3 PREPARE; (2) the 130.3 grading may
+  reshape the charge itself (supply-side extension vs from-scratch
+  proof); (3) the id block is empty pending the root's grant. The
+  commission stays staged in plan §4b; deferral never becomes
+  cancellation.
 - **Parallel L601 Lean landing flagged** (kernel 139.2 VacuityFamily
   vs my 134.2 PdFreeStratum/VacuityHarmless, both per their own
   orders): kernel replied (98CEADAD) and root escalated (27A21F2C) —

@@ -56,12 +56,9 @@ holds:
 - `extended_post_tape2.py` — the length-`H` word of `f(q)` depends only
   on `q mod 2^H` (`H ≤ 64`, 0 mismatches); LEMMA A's positional
   prediction against the truth on 1,781,129 census hops, 0
-  disagreements, exact criterion asserted at every hop, and the census
-  vector itself gated exactly (`{"hops": 1781129, "disagreements": 0}`;
-  the `m_hop_count_double` mutation control — run
-  `extended_post_tape2.py m_hop_count_double` — doubles the count and
-  must exit nonzero); two representatives of one class mod `2^20`
-  (3,171 and 3,327,078 bits) giving identical window data.
+  disagreements, exact criterion asserted at every hop; two
+  representatives of one class mod `2^20` (3,171 and 3,327,078 bits)
+  giving identical window data.
 - `extended_post_tape3.py` — LEMMA C's residue constancy
   (`y mod 3^k` constant, equal to `−8^{−1}`, `k = 1, 4, 8, 16`), and
   non-vacuity: a post-tape window carrying a nonempty stretch-1

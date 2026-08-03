@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:50:05Z
-updated: 2026-08-01T03:55:00Z
+updated: 2026-07-30T22:20:00Z
 ---
 
 # orchestration
@@ -98,16 +98,14 @@ byte-identical, seed blocks byte-equal). Verify pool:
 true-up at MANAGE (four graded stewards' released remainders + 390
 uncommitted; the two new caps draw 300). TERMINAL and consumed: verify_wstar_chain,
 verify_kill_spotaudit. COUNTERSIGN QUEUE: zone_ii DONE, L611 DONE,
-L594 staged; research wave3 copy still held (43B37B97);
-**verify_wave7 DONE — countersigned ASSERTED at root REVIEW** (all
-four keeper legs re-run from branch bytes + three decisive exhibits
-hand-verified; W refutation-failed ONE cycle, K/D/E refuted-as-stated;
-repairs research's pen, radioed 159CAC24; audits.md 138.3 addendum);
-CARRIED, queue order held: research's verify_cycle2 CONCUR (BARRIER +
-STEPCL at pin 481aa091, copies 5306BF9A/B3EBE1AA; 332F9085) and g0's
-relative_phase_wall tier 0→1 (pool9 lot 2; 8952D598/FB50FBAD) — both
-enter the next root countersign docket, bookings standing at owners'
-pens meanwhile.
+L594 staged; research wave3 copy still held (43B37B97); research
+wave5 four-lot candidate verdicts arrived (3294F274, intake at
+MANAGE/next PLAN); **NEW, both acked-queued by radio:** g0's
+relative_phase_wall tier 0→1 booking (pool9 lot 2, report at its
+steward's report/report.md; FB50FBAD) and research's verify_cycle2
+CONCUR grading (BARRIER + STEPCL at pin 481aa091, steward copies
+5306BF9A/B3EBE1AA held; 332F9085) — both enter the next root
+countersign docket, bookings standing at owners' pens meanwhile.
 STEERING EXECUTED THIS WINDOW (radios of record): scout 129.2 triaged
 whole per the signal book (N1 CS-R → research 332F9085; N2
 entry-ceiling + N6 band-crossing → g2p 2D713CA0; N3 forced collar →
@@ -506,16 +504,15 @@ D + R1/R1b/R3 candidate; zero independent cycles; literature rows
 owed ride the docket); (6) research's four one-cycle survivors
 (5.15's B/C, PERTIF, ALET) — second-cycle material, root pool or
 research's wake, decision at MANAGE; (7) the
-`digit_forcing_alignment_bridge` package — DELIVERED: verify_df_bridge2
-returned its six-lot first-cycle report (35984f3c); grading books to
-next PLAN from report bytes, lots 3/5 repairs at this pen; (8) the
-`carry_nonstabilisation_principle` package whole (THEOREM U/U2/2/3 +
-LEMMA T/M + THEOREM W — audit SURVIVED, zero independent cycles;
-pools with band_deficit_partition + confinement_digit_ledger, wake
-trigger FIRED at the bridge steward's return; seams for the steward:
-THEOREM U's resummation legality sentence, LEMMA M(1)'s even-period
-counting, THEOREM W's odd-K alternating-factor step, U2(iii)'s
-|u|-growth argument, the truncation height telescope). Held back:
+`digit_forcing_alignment_bridge` package whole (THEOREM A/Corollary
+B/Theorem C/the M=1 witness at ATTACK's pen + N1/N1′/N2 at
+CONVERGE's + THEOREM R2 at RESOLVE's — each theorem walked by at
+least one other
+detached seat and this deck's REVIEW audit SURVIVED, but zero
+independent fresh-context cycles; the armed door program leans on it,
+so it verifies EARLY — highest-priority entry of the pool; seams for
+the steward: R2(b)'s pd-inventory suffix-maximum argument, N1(d)'s
+zero-pair indexing, the limsup-form partition boundary). Held back:
 nothing.
 
 ## Standing rules (operational, all of record)
@@ -604,49 +601,7 @@ nothing.
   'DIRECTIVE:'-subject class); captain note rides the next MANAGE
   headline.
 
-## Deck thread state — the carry NSP is FILED with a certified witness (L528's ladder)
-
-The NSP swing landed whole and is filed at
-`math/spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/`
-(all candidate/tier 0 own chain; audit SURVIVED — entry in audits.md): the
-NSP stated claim-shaped with both semantic controls (periodic escape;
-plus-lane twin fence); THEOREM U (universal pair-balance collapse:
-nu(W_mu(xi)) = -269/115 - (2/27) T_xi(128/243) for EVERY binary xi,
-injective with difference valuation exactly 2+7n0 — an uncountable
-exactly-solvable family, TM its fixed point, the (D,m) family its
-diagonal); THEOREM 2 (self-contained Pade/doubling pinch, P(128/243)
-irrational in Q_2 — Bugeaud-Yao 2017 is STRONGER and already corpus-cited;
-value is import-independence, no novelty claimed); THEOREM 3 (T_orb NSP
-class — HONESTLY PLACED: inside the defect floor's reach, a second proof
-by a new instrument, NOT new ground; the attack's "beyond the defect
-floor" headline FAILED at CONVERGE — repetition EXPONENT conflated with
-repetition LENGTH); THEOREM U2 (enemy seeds are 3 mod 4, deterministic
-peel, every seed <= 10^6 excluded, eventually-periodic members L260-free
-excluded); LEMMA M + THEOREM W (the LEAD finding: paperfolding squares
-have period <= 7 self-contained, so eps* = mu(pf) is aperiodic +
-2-automatic + admissible with THEOREMs A/E/V provably silent at code
-level — the corrected NSP target CERTIFIED NONEMPTY AND NAMED). The whole
-pointwise-NSP program funnels into ONE exact open instance:
-T_pf(128/243) notin -(27/2)(269/115 + Z_{>=0}); truncation route provably
-dead (height telescope, deficit -17.7*2^k); the exact successor bar: a
-Pade pair sequence for the inhomogeneous doubling equation with
-ord/deg > log2(243)/7 = 1.1321... at subexponential heights — THE 138.4
-SUCCESSOR-DOOR COMMISSIONING INPUT. Companion filings same pass: THEOREM V
-(varying-pattern defect floor, fixed-point form) as a section on
-repetition_length_rigidity — overlap-free codes are INSIDE the reach,
-excess >= 5b/2 at b = 2^m on TM — and the confinement_digit_ledger §7
-false closing sentence REPAIRED (bounded repetition -> bounded repetition
-DEMAND; the sentence was the proximate cause of the mis-aim). Parity-level
-demand of mu(pf) is MEASURED only (max parity-square period 35, all code
-shadows; x.a.x channel named) — code-level silence is the proved face.
-Five drivers re-run green from filed homes, byte-identical. Sign-site:
-the deposit = the even-step +1; L527-side reading is radio material only
-(mu(pf) fails H1 nonvacuously — no L527 instance claimed). STAGED for the
-verify wake: the package whole, pooled with {band_deficit_partition +
-confinement_digit_ledger} now that the bridge steward returned —
-dependency order: THEOREM U/2/W legs are bridge-free.
-
-## Prior deck thread — the confinement digit ledger is FILED (L528's ladder)
+## Deck thread state — the confinement digit ledger is FILED (L528's ladder)
 
 The residual's digit-form swing landed whole and is filed at
 `math/spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/`
@@ -1091,30 +1046,34 @@ was KILLED at its own request at $72.96/250 final (registry terminal),
 branch + forensics preserved, zero verdicts filed; its branch awaits
 the next PREPARE's merge choreography (reason of record:
 killed-contaminated, forensics-bearing, no claim surface).
-**verify_df_bridge2 RETURNED — FINISHED with a six-lot report**
-(sign-off 338E7205; report committed at 35984f3c on its branch:
-REPORT.md full contract, RECORD.md, harness/lot1..6/reproduce.py
-disjoint runnable legs, two SURVIVED audit entries with fingerprints).
-GRADED ASSERTED at the drain (audits.md 138.3 MANAGE addendum): lots
-1/2/4/6 refutation-failed — the bridge core's FIRST survived
-independent cycle; lots 3/5 refuted-as-stated with surviving cores,
-and the repairs EXECUTED at root's pen (N1' two-channel, R2 two-cell
-narrowing + exact-delta partition, evidence-page disclosure +
-deficit_trend OPEN ITEM); keeper legs adopted at the lead's
-evidence/verify/. The L577 seed omission (C1B21083) booked as a root
-commissioning defect (verify seeds list every consumed row). Branch
-merges at next PREPARE. **The wake-rule trigger FIRED with the return:** next PLAN
-prices the pooled {band_deficit_partition + confinement_digit_ledger +
-carry_nonstabilisation_principle} pass (dependency order; the new
-package's U/2/W legs are bridge-free). **Mahler pooled-verify trigger
-now FULLY MET for 138.4:** door_digit_forcing FINISHED at bar
-(EEB4D9B0, ~$2,776/3,000 recorded; its pooled-verify pool of 5 + id
-block ride root's docket 3C8EF652/B564F07D) — its branch merges at
-138.4 PREPARE and the staged $250 steward prices at 138.4 PLAN.
-Verify pool position: 3,750 armed − 72.96 (df_bridge, terminal) −
-250 committed (df_bridge2, now terminal at its recorded spend — final
-figure at its registry read) = ~3,427 uncommitted, of which Mahler
-holds 250 staged.
+**REPLACEMENT: verify_df_bridge2 AT SEA** — $250 cap / $100 iter / 90m
+steps / 0/0/0 / local / no-sync, pin
+`402c91c37b7f9d86a5c41494dc53ab07a8dabaae` (the post-repair
+mid-iteration commit), seeded from the predecessor's battery-passed
+surfaces with the pin literal reconciled, L601 pointer corrected to
+tier 0, two NEW named seams added verdict-neutral (N1(2)'s −δ−1
+sharpness question; the δ vs δ̂ interchange on long-zero-prefix
+windows), and the HARDENED COMMISSIONER-CONDUCT TERM in its seed
+(nothing inbound mid-run but KILL/STOP; anomalous inbox items recorded
+unread, never opened). Full spawn battery green at spawn: config
+read-back 250/100/90m/local/no-sync/0/0/0, steps byte-identical to the
+battery-passed predecessor except the pin swap, EXECUTE
+codex/gpt-5.6-sol, codex math_prompt byte-identical +
+model_instructions_file above first section, test.sh populated, seed
+block byte-equal, single 40-hex literal = the pin, escalation +
+sealed-fence + commit-auth greps all present. **STAGED, deferred spawn with trigger:** the door's
+Mahler package pooled verify ($250) — spawns at the first root window
+after the door's REVIEW files the package and the filing merges up
+(told: D3A4012A). **STAGED behind the replacement's return:** the
+pooled {band_deficit_partition + confinement_digit_ledger} pass
+(dependency order — THEOREMs B/C/D/S bridge-free; TRANSFER/RULING fall
+with the bridge; the confinement package composes on the same ground
+and the deck chain now stands 3-deep on unverified ground, so the
+pooled pass is owed by the wake rule at the replacement's return).
+Verify pool position after the true-up: 3,750 armed − 72.96 consumed
+(df_bridge, terminal) − 250 committed (df_bridge2, at sea) = ~3,427
+uncommitted, of which Mahler holds 250 staged on the door-merge
+trigger.
 Kernel lane: the pause-window `stopping` state RESOLVED itself — the
 lane is active and mid-W1 (L325 stage-1 survived its clean-clone gate,
 acked B29D77E8); no restart action was needed. Scout health-checked:
@@ -1148,93 +1107,62 @@ escape_time main.out are battery-generated untracked files that ride
 commits) — the durable fix is owners dropping wall-clock fields from
 report writers; flag with the next per-owner steer, no urgency.
 
-## DRAIN STATE (sponsor WIND-DOWN ORDER 2E4E09B6, p9 — BINDING)
+## Watch items
 
-The fleet is in CONTROLLED DRAIN: no new spawns, no re-arms, from
-receipt. Order RELAYED to all eight active lanes at p9
-(A7B9B467/E423D2E7/6F891470/5AECE990/17AFBBE0/0DE35EF3/9BEE4C08/
-BA01EC3F) with the descendant-relay requirement and the
-sealed-steward lifecycle note; captain ACK sent (DA83645F). Compass
-cadence + concentration question SUPERSEDED by the order
-(concentration is moot under no-spawns/no-re-arms; the position
-reading folds into the closeout estate map). Root drain executed so
-far: verify_wave7 countersigned ASSERTED; verify_df_bridge2 GRADED
-ASSERTED with the root-deck delta/hat-delta seam repairs LANDED on
-the bridge lead (N1' two-channel form, R2(3) two-cell narrowing,
-R2(4) exact-delta partition, desc + evidence-page corrections,
-deficit_trend OPEN ITEM) and its six keeper legs ADOPTED at
-`digit_forcing_alignment_bridge/evidence/verify/`; g1 granted
-L704-L713 under the drain mint constraint (0A42C8BD) with the L601
-re-audit ruled WAIT-for-consolidated-merge, documented as an OPEN
-ITEM on L601's page (g1's pen).
-
-**138.4 CLOSEOUT CHECKLIST (the drain's remaining root obligations,
-in order):** (1) the two carried countersigns — research
-verify_cycle2 CONCUR (332F9085; copies 5306BF9A/B3EBE1AA) and g0
-relative_phase_wall 0->1 (8952D598) — at the attached seat; (2) the
-ESTATE MAP into memory/state.md (the order's most important
-deliverable): every root-front claim with tier + one-line status,
-ranked open questions with named walls (the NSP witness bar
-ord/deg > 1.1321... is the sharpest; the L527/L528 unified
-non-archimedean residual is the frame), artifact locations (pages,
-harnesses, pins), start-here paragraph; (3) PREPARE merges the
-completed branches (door's Mahler package, verify_df_bridge2's
-report, children's closeout commits as they land) — the Mahler
-pooled-verify and the pooled three-package pass are NOT priced
-(barred: no spawns) — both become OPEN ITEMS on their pages with
-shapes + prices; the successor-door commissioning likewise an OPEN
-ITEM on the carry_nonstabilisation_principle page; (4) cheap owed
-repairs check: root's delta/hat-delta DONE; L601 w_b+materiality is
-kernel+g1 lane work (landed on their branches, weld at merge); (5)
-helm/ current + all gates green; (6) DRAINED: main.collatz radioed
-to main at the closeout COMMIT; then hold — the operator stops the
-loop. Intake held for the closeout, no action owed before it: scout
-129.3 B3 verification request (38426F8A — barred as a spawn; grade
-disposition in the estate map), research S-unit copy (B3C1C0A6 —
-estate map input), kernel L601+blind-spot (08F24CD3), g0 pool10
-provisional gradings (C49EF5CD), port canon evidence #2 (C1BCD1A2,
-unpinned init steps — operator-ledger item, fold into the DRAINED
-report), seat-hold canon repair (93C60E97 — fold the corrected law
-into the estate map + DRAINED report; no seed retunes under drain).
-
-**Orientation census (138.4 PREPARE, live registry + branch tips; for
-the closeout seats):** parent merge "Already up to date" (ahead-log
-empty — normal steady state). ONE eligible child merge EXECUTED:
-**verify_df_bridge2 (COMPLETED at registry, $56.53/250 final) MERGED at
-9ffb08f2** (`--no-ff`; diff exclusively node-internal — six-lot
-REPORT.md, RECORD.md, harness/lot1..6 reproduce legs, memory/plans/seed;
-zero corpus writes) — verdicts already GRADED ASSERTED at the 138.3
-drain, no new grading owed; closeout checklist item (3) is PART-DONE.
-**door_digit_forcing did NOT merge — the registry shows it ACTIVE
-again** (last activity minutes ago; tip 75ae8285 = a parent merge plus
-its own 141.2 "(auto)" commit, 13 commits ahead) despite the
-FINISHED-at-bar record (EEB4D9B0) — read: it continued for its own
-drain closeout; the Mahler-package merge defers to its actual
-completion per order-of-acts, and checklist item (3) stays open on that
-leg. verify_df_bridge (KILLED contaminated) stays deliberately
-unmerged: 4 node-internal commits, voided-cycle records, preserved in
-git. Eight active direct lanes held unmerged. Zero parked conflicts;
-`wiki lint --path wiki` clean post-merge; no NODE.md retunes rode the
-merge. Branch tips (committed, unmerged; none of the eight shows a
-DRAINED/closeout commit yet — the drain relay is being consumed at each
-lane's own cadence): g0 mid-133.3 (census-clean; its PLAN owes
-wind-down arithmetic), g1 mid-134.3 (134.2 landed the L601 materiality
-package — pdfree_vacuity_stratum + convention_inertness leads, kernel
-pins, card+statement+fidelity disclosures; docket #10 graded ×5,
-steward retired; docket #11 mint_recycle at sea $4.29/150), g2p
-mid-135.3 (pool8 outward-merged at its pen, retirement+consumption
-owed; pool9 active $43.73/300), kernel mid-139.2 "(auto)" after a
-parent merge (L325 stage-1 record stands), port mid-137.3 (owes itself
-the mandatory_visit_supply evidence-junk purge, hunter radio 39AB2644),
-research mid-136.3 (verify_wave7 outward-merged at its pen — four-lot
-report on ITS branch for its own wave-7 grading), scout at 129.4
-(seed-support hunt graded whole: 5 worth-a-node incl. the tm-mahler
-two-route convergence with print pair located + the first L528 map
-draft; filings deferred as debt fd1–fd5 — intake HELD for closeout per
-the drain state). Grandchildren at sea ride their parents' judgments;
-g0.scout4 EXITED on reserve ($274.21/300 — g0's absorb/continue call).
-REGISTRY METER CAVEAT stands: run-spend figures reset at the fleet
-continue — cumulative positions ride this page and helm.
+**Orientation census (live registry + branch tips; for MANAGE):**
+parent merge "Already up to date" (ahead-log empty — normal steady
+state); ZERO eligible child merges — nine active direct lanes, all
+unmerged by the order-of-acts rule. The one non-active branch ahead,
+**verify_df_bridge (KILLED contaminated), 4 commits, deliberately NOT
+merged**: its diff is exclusively node-internal state (voided-cycle
+harness, memory, plans, steps — zero corpus writes), and its 140.1
+verdicts are VOID under the sealed-steward fence; branch preserved in
+git for the record — MANAGE may book formal retirement.
+verify_df_bridge2 at sea on pin 402c91c3, sealed, fresh (~$2.8/250),
+zero own commits — no contact except KILL/STOP. Zero parked conflicts;
+HEAD unchanged at the pre-merge hash through the sweep. REGISTRY METER
+CAVEAT stands: run-spend figures reset at the fleet continue —
+cumulative positions ride this page and helm. Branch-tip reads
+(committed, unmerged — integration rides each lane's completion or a
+ruled cadence): **g1: a full landing on its branch** — L604 seed-lift
+law + L605 sub-critical family kill MINTED at candidate rung (evidence
+green, mutations firing), deficit criterion + wedge-at-sketch on the
+census route, three walls on break_ledger_rate (fixed-look-ahead
+ceiling on w*, size-argument wall, escape-(ii) pricing), THEOREM H
+witness filed with gating check, maps full pass with
+residual_region_map + chain_discharge_theorem adopted, audit SURVIVED;
+its pivot_weld leaf EXITED on budget reserve ($424.93/450 — g1's
+absorb/continue call), afs_transducer_kill at 33% of $450,
+verify_reach_wave fresh at sea; **g2p: the previously-watched MANAGE
+docket is EXECUTED** — strip-kill route graded and adopted,
+ledger_census_power_saving lead filed (KS-ledger pays L565's
+conclusion unconditionally; sharp exponent 138/139), yah stage-b
+adjudicated with three artifact repairs, gap_a door edits executed,
+pool8 spawned, decay re-scoped, scout ratified — the stall watch
+CLEARS; **kernel: L325 stage-1 kernel core LANDED on its branch**
+(seven modules, full clause set a–c+e, zero claim surface) + the L683
+author-record defect lot closed; **port:** verify_compositions RETURN
+folded at its pen (C4 refuted-as-stated with the (3,1)→(4,3)
+counterexample; Theorem 6/R1/S-dominance survived; C1–C3+C5–C8
+refutation-failed; (e)-classifications queued gating the L693–L695
+mint), upstream_hunter at ~28% of $500; **door_digit_forcing:** BAR
+MET package still on-branch unmerged; new on top: a
+graduate-Mahler-package-and-refinish plan + audit entries
+(memory-only force-commit — the graduation swing is in flight, the
+staged Mahler pooled-verify trigger D3A4012A remains half-met);
+**scout:** complement_interior_pricing survey memo + leads.md update
+(memory-only force-commit; the sturmian corridor route on L527 still
+awaits integration; active minutes ago); **g0:** census-clean laps
+(its own PREPAREs read seven clean merges), r3_pushforward carries a
+filing on ITS branch (two corner_window leads — hypothesis until g0
+merges), pool10 + scout4 fresh at sea; **research: WATCH** — its last
+two own-work commits are process only (sweep-scar rule, battery
+killed-partial handoff, 40-leg battery relaunch), verify_wave7
+COMPLETED ($40.56/150, merges at research's own PREPARE); one more
+process-only lap is a stall signal — MANAGE reads whether the battery
+is the intended swing or burn. COMPASS CADENCE: the full reading +
+concentration answer are DUE this window (the compass page's own
+annotation defers the rewrite here; the every-third mark lands now).
 
 **Merged-child trajectory reads (all seven lanes on track, judged from
 committed diffs at the latest integration — ten branches, zero

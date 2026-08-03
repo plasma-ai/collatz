@@ -9,16 +9,13 @@ desc: |
   witnesses, the menu-resolution and polynomial-classification
   machine faces, the radical-currency slack checks (the slackness
   arithmetic, the tight-face pinch, the fresh-prime calibration
-  probe), the Psi-form bar calibrations (Psi_lock on real
-  orbits, the cell words' lift-bit baseline), and the pd-stream
-  census recount (full pd-time stream vs the depth >= 1 sub-stream:
-  boundary totals, the Z-identity, the score telescope with the
-  recovered binding semantics) — exact integers,
+  probe), and the Psi-form bar calibrations (Psi_lock on real
+  orbits, the cell words' lift-bit baseline) — exact integers,
   mutation-controlled.
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
-updated: 2026-08-01T05:59:33Z
+updated: 2026-07-31T23:43:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence
@@ -150,18 +147,6 @@ mutations). Run: `python3 menu_resolution_check.py`; expect
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.py|newprime_rate_probe.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_results.json|newprime_rate_results.json]]: ...
-
-[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/pd_stream_census_recount.py|pd_stream_census_recount.py]]:
-the census recount behind the door's pd-time stream figures: builds
-both streams (full pd-time and the depth ≥ 1 sub-stream) over seeds
-1..4095, hard-gates the boundary totals (54,423 / 72,630) and the
-Z-identity `Z_i = v2(3^{L_i}H_i − 1) = v2(y_{t_i+L_i})` at every pair
-(exit 1 on any miss), and measures the score telescope on both
-streams — the inequality at every gap anchor (verified at all pairs,
-both streams) and the binding count under the recovered semantics
-`2h > 3(L'−1)` (39,299 filtered / 57,506 full; equality cases 1,575).
-Run: `python3 pd_stream_census_recount.py --seed-max 4095`; expect
-`STREAM TOTALS AND Z-IDENTITY GATES: PASS`, exit 0 (a few minutes).
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/polynomial_classification_check.py|polynomial_classification_check.py]]:
 the polynomial-observable classification's machine face

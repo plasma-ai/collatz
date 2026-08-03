@@ -17,54 +17,7 @@ updated: 2026-07-31T19:55:00Z
 
 # verify_docket_11
 
-**Status: GRADED ACCEPTED ×5 at MANAGE 134.3** (report-ready signal
-F7C9A7A9 at 06:17Z; report read from the steward's tree at
-`report/report.md`, 1267 lines, five (a)–(e) sections + batch-ordering
-section, binding order honored). **All five rows refuted-as-stated on
-EVIDENCE surfaces with the mathematics surviving on every row.**
-Grading basis: rows 1–3's flags were independently CONFIRMED by this
-front's own 134.3 chain (audits.md 134.3) and their repairs are
-already LANDED on tree; rows 4–5 accepted after this seat's own
-spot-check of the steward's independent L604 harness (baseline exit 0,
-`L604CARD INDEPENDENT EXACT CHECKS PASS`; negative control
-`(d,g,d',H)=(1,1,3,5)` fires exit 1). Verdict-by-row:
-
-1. **RECURRENCE refuted-as-stated** — full-pd-stream scope false,
-   boundary count ungated, nested hit clause false as merely-forced
-   (seed 7). Surviving: LEMMA Z, window-cylinder identity + fence,
-   boundary/nested transfers, BOUNDARY hit + valuation identities,
-   nested clause in exact-depth/co-terminal form, THEOREM U one-hop,
-   integer freeze. REPAIRED at 134.3 REVIEW (patch + amendment).
-2. **PDHORIZON refuted-as-stated** — false decimal + ungated site
-   count; the exact integer lemma and all corollaries survived.
-   REPAIRED at 134.3 REVIEW.
-3. **THETA2 refuted-as-stated** — three repaired evidence results
-   ungated + false scope sentence + stale bracket; conditional R1/R2
-   core survived an exact disjoint cycle + VW primary-hypothesis
-   audit. Recipes A–D REPAIRED at 134.3; the LIFTBIT count (E) is an
-   OPEN ITEM on lift_bit_law_of_record.
-4. **L604CARD refuted-as-stated** — three ungated computed results;
-   seed-lift law/dichotomy/adjacent-gap/general-K₀ mathematics
-   survived independent attack. Repair debt = OPEN ITEM on the card.
-5. **L605CARD refuted-as-stated** — false exact decisions, corrupted
-   clearance stays green, decorative selector gate, and the L604
-   batch-citation failure; restricted-family mathematics survived.
-   Repair debt = OPEN ITEM on the card; (e) clears with L604's future
-   passing cycle.
-
-**No tier moves** (every row was tier 0 in; evidence-surface
-refutations move no tier). **Spares handed up NOT REACHED** (sub_kappa
-quantifier audit — no target inside the frozen roots, fence honored;
-M⁺/N promotion lot; undercut_clearance_dictionary transcription lot;
-L614 surface re-check) — they ride docket #12's staging. Steward
-conduct: sealed fence held, flags exact, every reproduction this
-front's chain ran CONFIRMED — an exemplary docket. Retirement/merge:
-at its DRAINED completion (order-of-acts; the wind-down lets it finish
-its closeout within its $150 cap).
-
-## Commissioning record (as spawned; superseded by the grading above)
-
-**COMMISSIONED at MANAGE 134.2.** Steward
+**Status: COMMISSIONED at MANAGE 134.2.** Steward
 `verify_mint_recycle` AT SEA ($150/$75-iter/90m, 0/0/0 lockdown,
 --no-sync --local; pin `aca633b3`, all nine row paths cat-file-checked
 at the pin; seed extracted fresh from the operator-fixed canon
@@ -72,7 +25,7 @@ fill-sheet, battery copied byte-identical from the #10 steward,
 spawn_check.sh SEED CLEAN exit 0 recorded — the F12 item-1 acceptance
 test PASSED with zero operator repairs; codex wiring byte-verified;
 max_iter_cost read back 75). SEALED: nothing is sent to it mid-run
-(the root's voided-df_bridge lesson). Spawn gate: first MANAGE after docket #10
+(the root's voided-df_bridge lesson). Grading at RETURN.** Spawn gate: first MANAGE after docket #10
 returns — met in substance (all five #10 rows delivered+committed;
 the restarted closeout's report-ready signal expected mid-iteration;
 the finalized pool below shares NO row home with #10's five, so the

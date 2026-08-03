@@ -40,20 +40,13 @@ tier 1; the barrier flag is a failed approach with its obstruction, and
 its walling-brick candidate is prose judgment, not a theorem. Mint gated:
 any mint waits on the standing outward literature docket — this entry is
 a lead and mints no id.** Runnable check:
-[evidence/main.py](evidence/main.py). The surplus-demand comparison, the
-mantissa identity, and the virtual-lock legs decide by exact
-integer/rational arithmetic (the surplus comparison by the exact integer
-form `3^{A+1}(M+1)H ≥ 2^{r+d}`), with floating point confined to their
-report lines. The STRATA-2 rays leg (`strata_and_rays.py`) decides its
-seven `log 2`/`log 3` comparisons under a **certified rational bracket**
-`log₂3 ∈ (158496/100000, 158497/100000)` — proved by the exact integer
-comparisons `3^100000 > 2^158496` and `3^100000 < 2^158497` — evaluated
-in `Fraction` interval arithmetic; every one of those seven gates is
-linear in `log₂3` and every one is decided by that bracket. Docket #9's
-earlier unqualified "exact integer/rational arithmetic on every
-claim-bearing decision" was false for this leg and is repaired here, not
-retracted: the leg's verdicts are unchanged. Mutation controls firing,
-no third-party imports.
+[evidence/main.py](evidence/main.py) — integer/rational arithmetic on
+every claim-bearing decision (the surplus-demand comparison decides by
+the exact integer form `3^{A+1}(M+1)H ≥ 2^{r+d}`); floating point
+appears in report lines only (docket-#9 scope repair: the earlier
+unqualified "exact integer/rational arithmetic" was false — one
+exit-bearing float comparison and a stale-green aggregator gate were
+repaired); mutation controls firing, no third-party imports.
 
 ## The block-height criterion (the foundation)
 

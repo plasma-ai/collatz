@@ -357,24 +357,11 @@ block `j` contradicts finiteness of the seed" therefore reaches exactly
 
 and no further. Since `ρ_j ≥ j·log_2(9/8)` grows linearly, the L260 defect-floor
 mechanism can only ever reach codes containing repetitions of **linear** length.
-This is a bound on repetition *length*, never on the repetition *exponent*:
-overlap-free words such as Thue–Morse have squares of period `2^m` at position
-`2^m` — exactly linear length — and are therefore INSIDE the reach (the
-varying-pattern floor THEOREM V on
-[[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]],
-with the Thue–Morse corollary worked there: excess `≥ 5b/2` at `b = 2^m`). The
-codes outside the reach are those of bounded repetition **demand** — every
-repetition `σ^q` at block `j` satisfying `qL_σ − D_σ·log_2 3 − ρ_j = O(1)`;
-such codes exist on this family and are mid-density, low-repetition codes
-(measured 1-density ≈ 0.31), not lacunary ones — on lacunary codes the
-truncation/rational-approximation criterion coincides with this mechanism's up
-to the constant `3·log_2 3` (worked on
-[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]
-§5, which also certifies the outside class nonempty with a 2-automatic
-witness). A different global input, not a better ledger, is required *there,
-and only there*: a pointwise non-stabilisation principle for (C.4), i.e. a
-proof that the recursively determined parity forecast in `y_t ≡ ω_t (mod 2)`
-disagrees with the prescribed word infinitely often.
+Codes of bounded repetition — Thue–Morse and its kin — are outside its reach for
+this exact reason. A different global input, not a better ledger, is required:
+a pointwise non-stabilisation principle for (C.4), i.e. a proof that the
+recursively determined parity forecast in `y_t ≡ ω_t (mod 2)` disagrees with the
+prescribed word infinitely often.
 
 Two fences bind and are respected throughout: no counting of admissible paths
 against seed supply (I.3 shows each prefix selects one nested cylinder), and no

@@ -3,8 +3,7 @@ name: spine_potential/L527_g1_tower_kill/leads/anchor_free_zone
 desc: |
   The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
   anchor of every positive realized orbit obeys
-  2^{d_r + O_r} <= 3^{O_r}(M+1), so at every anchor with O_r >= 1,
-  d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+  2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
   Consequences: the 14/41 depth strip, the conductor-floor firing
   region, and every effective-irrationality-measure face for log2 3 are
   EMPTY at late times on a realized orbit, each inside an explicit
@@ -18,26 +17,19 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T09:02:33Z
-updated: 2026-08-01T06:10:11Z
+updated: 2026-07-31T09:02:33Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/anchor_free_zone
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/evidence/_index|evidence/]]: One checker leg: the two ceiling forms re-verified on 600,000 orbit
-checks and the LOCK at 149,941 odd points (134,021 of them anchors;
-both counts asserted); the subsumption test's windows for the three
-ladder regions at four seed scales, plus the depth-demand window
-4818 at M = 2^2000 - 1, under a hard inventory-cap assertion; the
-closed-form window certificates with exact rational brackets; both
-filed finite-seed censuses (73 and 123 late strip hits, zero
-conductor hits) re-run as red-capable assertions; and the
-attainability probe showing the ceiling is tight (equality at the
-first anchor of the orbit of 1). Every displayed result is asserted
-against the exact vector; named firing controls, one per family,
-each exit nonzero. main.py exits 0 only on all-green printed
-output.
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/evidence/_index|evidence/]]: One checker leg: the two ceiling forms and the LOCK re-verified on
+600,000 orbit checks and 149,941 anchors; the subsumption test's
+windows for the three ladder regions at four seed scales; the closed-form
+window certificates with exact rational brackets; and the attainability
+probe showing the ceiling is tight (equality at the first anchor of the
+orbit of 1). main.py exits 0 only on all-green printed output.
 
 ***
 
@@ -96,13 +88,7 @@ A **depth-demand region** is a predicate `P(O, d)` that is upward-closed in
 with `window = 0` when no such `O` exists. Because `P` is upward-closed in
 `d`, only `d = d_max(M, O) = bitlength(3^O(M+1)) - 1 - O` needs testing, so
 `window` is computed exactly in integer arithmetic
-(`evidence/main.py: free_zone_window`). The scan's finite inventory is an
-explicit cap (default `O <= 3000`) held as a hard assertion: if the region
-still fires at the cap, the checker exits red rather than returning the cap
-as though it were the window. Executed past-cap instance: the depth-demand
-region `d >= O` at `M = 2^2000 - 1` has window **4818**, computed under a
-raised cap and asserted exactly; the same computation under a `3000` cap is
-the named firing control `c_window_cap_3000` and must exit nonzero.
+(`evidence/main.py: free_zone_window`).
 
 > **THE TEST.** If `window(P, M) < infinity`, then on every orbit whose
 > odd-step count grows — in particular every divergent orbit, hence the whole
@@ -131,9 +117,9 @@ by the exact brackets `2^{15849} < 3^{10000}` and `2^{158497} > 3^{100000}`.
 
 ## What the test certifies dead
 
-1. **The rational-approximation face is empty late.** At every anchor with
-   `O_r >= 1`, `L3 - d_r/O_r >= 1 - log2(M+1)/O_r`, so the ratio `d_r/O_r`
-   is bounded away from `L3` by a margin tending to **1**. Every effective
+1. **The rational-approximation face is empty late.** At every anchor,
+   `L3 - d_r/O_r >= 1 - log2(M+1)/O_r`, so the ratio `d_r/O_r` is bounded
+   away from `L3` by a margin tending to **1**. Every effective
    irrationality measure for `L3` — [[g1_tower/L328_rhin87_effective_measure/_index|L328]]'s
    `1/(360·O^{143/10})` in particular — is quantitatively silent at every
    late anchor. **Dead route, walling brick: L308(TL3) + L521's LOCK, both
@@ -196,8 +182,4 @@ python3 evidence/main.py OUTPUT_DIR
 ```
 
 Exits 0 only if every assertion holds and the printed JSON reports
-`"status": "PASS"`: every displayed count, window, bracket, census figure,
-and attainability result is asserted against the checker's exact result
-vector, and a `FAIL` status can never exit 0. Named firing controls
-(`python3 evidence/main.py OUTPUT_DIR --control NAME`), one per result
-family, must each exit nonzero.
+`"status": "PASS"`.

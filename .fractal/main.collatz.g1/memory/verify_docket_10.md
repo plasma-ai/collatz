@@ -73,15 +73,6 @@ restatement + census relabel + no-hijack hypothesis + exact-arithmetic
 scope). Freezes stand on all five row homes until each repair lands.
 Nothing in the 134.1 or 134.2 chains leans on any of these rows.
 
-**Repair disposition (executed at 134.3 REVIEW):** L603CARD, FREEZONE
-(6/6), CARRYSTRIP (6/6), and WELDLOT (7/7) repairs LANDED WHOLE —
-every evidence repair baseline-green with demonstrated-red firing
-controls (transcripts under the node's `tmp/review_134_3/`; the
-executor reports are the filing record) — **freezes LIFTED on those
-four row homes.** L602CARD NOT repaired: the five-surface repair debt
-is filed on the card's roadmap as an OPEN ITEM (exact shapes at
-REPORT.md:176-491) and **its freeze alone stands.**
-
 ## Spares disposition
 
 The four handed-up spares (sub_kappa quantifier audit; M⁺/N promotion

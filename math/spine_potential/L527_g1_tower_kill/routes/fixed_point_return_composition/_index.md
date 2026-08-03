@@ -149,8 +149,7 @@ with the linear-forms vacuity pricing and the sharpened walling brick
 on [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
 3.17 obstruction record. The map's own spacing note ("every zero
 re-anchored within 3/2 of the next run's length") was re-derived and
-verified (binding at 57,506 of 72,630 full-stream pairs; 39,299 of
-54,423 on the depth ≥ 1 sub-stream) — and excludes nothing by
+verified (binding at 39,299 of 54,423 pairs) — and excludes nothing by
 itself (the gap word is stream-determined; the cylinder-coordinate
 pre-kill on the door's bar block carries the mechanism).
 

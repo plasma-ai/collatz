@@ -4,13 +4,11 @@ desc: |
   Exact-integer driver for the carry-seed alignment recurrence section:
   main.py runs carry_seed_recurrence_laws.py (LEMMA Z closed form +
   append recursion + carry identity + sign law exhaustively on all
-  32,767 words of length <= 14; the corrected nested hit identity on
-  652,732 positive forced-window pairs; boundary and nested transfer,
-  positive-term hit, and valuation laws on the explicitly sampled pd
-  sites of seeds 1..4095, depth zero included -- 72,630 boundary pairs,
-  59,985 nested pairs; plus red-capable window-cylinder and integer-wall
-  checks), then requires each of six named mutation controls to exit
-  nonzero. Exact census assertions gate every displayed count. Stdlib only.
+  32,767 words of length <= 14; boundary and nested transfer laws,
+  positive-term hit recurrence, and the valuation law on the full pd
+  stream of seeds 1..4095 -- 54,423 boundary pairs, 42,682 nested
+  pairs), then requires each of the three named mutation controls to
+  exit nonzero. Stdlib only; exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-31T18:55:00Z
@@ -29,7 +27,6 @@ updated: 2026-07-31T23:43:02Z
 
 ***
 
-`python3 main.py` — baseline plus six firing mutation controls
-(`n1_zero_carry_sign`, `n2_nested_center`, `n2_forced_length_factor`,
-`n3_valuation_off_by_one`, `n4_least_rep_zero`,
-`coverage_boundary_double`), each at its named law.
+`python3 main.py` — baseline green plus three firing mutation controls
+(`n1_zero_carry_sign`, `n2_nested_center`, `n3_valuation_off_by_one`),
+each at its named law.

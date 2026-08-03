@@ -99,24 +99,11 @@ not a pd anchor (\(Q>5\Delta\)) or is compliant (\(Q>V\)). \(\square\)
 Three consequences worth stating.
 
 - For the designed word \((1^D0)^m\) every run except the last has gap
-  \(1\), so the calculus gives \(Q_i=\max(3D-2,\,Q_{i+1}-2D-2)\) at every
-  designed anchor \(i\le m-2\) — a floor, not an equality.  A finite
-  prefix fixes depths and gaps but not \(N_{i+1}\), hence not \(Q_i\):
-  the equalities \(Q=3D-2\) and \(N=3D\) hold only under an explicit
-  no-hijack/continuation hypothesis (THEOREM A's attenuated tail term
-  staying under the floor), because the future can hijack the finite
-  chain.  Seed \(737\) is the counterexample forcing the hypothesis: its
-  first ten parities are \(10\,10\,11111\,0\), so its first two anchors
-  form \((1^1 0)^2\), but the next anchor has depth \(5\); direct
-  absolute suffix maxima give
-  \((r,d,Q,\mathrm{pd})=(0,1,9,\mathrm{false}),\
-  (2,1,13,\mathrm{false}),\ (4,5,4,\mathrm{true})\) and \(N_0=7\),
-  \(N_1=11\) — not \(Q=1\), \(N=3\).  What is unconditional is the
-  floor: \(Q_i\ge3D-2\), so **those anchors are compliant at every
-  threshold \(V<3D-2\), for every \(m\), whatever the tail does**, while
-  their exact clearances and pd flags are the tail's.  The last designed
-  anchor's gap is the distance to the tail's next run, which the word
-  does not fix; its exact clearance is the attenuated tail scalar of
+  \(1\), so \(Q=3D-2\) and \(N=3D\) at every designed anchor
+  \(i\le m-2\): **those anchors are compliant at every threshold
+  \(V<3D-2\), for every \(m\), whatever the tail does.**  The last
+  designed anchor's gap is the distance to the tail's next run, which the
+  word does not fix; its exact clearance is the attenuated tail scalar of
   the attenuation law below (the \(V=27\) witness's third designed
   anchor \((116,10,4)\) shows the unpinned reading fails).  Compliance
   at the anchors \(i\le m-2\) is therefore not the difficulty in the
@@ -1072,9 +1059,8 @@ can discard a cylinder whose least representative is bad but a higher
 representative is good.  A non-null witness would have been replayed exactly,
 but a dry beam proves no nonexistence.  The dry beams and the frozen exact
 probe are statements about this one root and these pruning rules; the exact
-witnesses \(n_{26}\) and \(n_{27}\) above settle \(V=26\) and \(V=27\) by
-construction, so the finite frontier is \(V\le27\), with \(V=28\)
-unresolved.
+witness \(n_{26}\) above settles \(V=26\) by construction, so the finite
+frontier is \(V\le26\), with \(V=27\) unresolved.
 
 The long probes are reproducible from this lead's `evidence/util/`:
 
@@ -1261,7 +1247,7 @@ the count-to-tape inequality and the closure obstruction.
 [`evidence/main.py`](evidence/main.py) is a deterministic, standard-library
 checker with no required arguments.  It:
 
-- checks eight exact finite certificates and the four rooted paths;
+- checks seven exact finite certificates and both rooted paths;
 - recomputes every anchor, pd flag, clearance, tape inequality, designed word,
   affine identity, carry, odd-edge count, and root split;
 - checks the \(V=25\) witness's exact \(V=26\) blocker, the \(V=26\)

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:15Z
-updated: 2026-08-01T06:21:10Z
+updated: 2026-08-01T03:19:55Z
 ---
 
 # memory
@@ -23,13 +23,6 @@ the pricing calibration — pruned in place each iteration.
 [[orientation_events|orientation_events]]: Orientation anomalies and their resolutions — races, brief misses,
 and merge events settled outside PREPARE's normal pass. Pruned in
 place; an entry drops when its lesson is absorbed or moot.
-
-[[state|state]]: The G1 front's estate map, written at the sponsor-directed
-wind-down (the controlled drain): every claim at this front with
-tier and one-line status, the ranked open questions with named
-walls, where every key artifact lives, the mint map, live threads
-pinned at their frontiers, and the start-here paragraph for the
-next leg.
 
 [[verify_docket_10|verify_docket_10]]: The commissioning record for this front's tenth pooled verify steward
 (verify_reach_wave): the 3.14 wave (anchor_free_zone; the correlation

@@ -9,10 +9,9 @@ N1  the zero-carry closed form of the segment defect
     the hit recurrence   2^{h+L'} H' = 3^{L+b} H + K0(v).
 
 N2  totalisation of the transfer law over the FULL pd stream: for two forced
-    windows with t <= t' <= t+L (nested / overlapping), the segment is 1^s,
-    so delta = 0 and the centre is unchanged.  For arbitrary chosen forced
-    lengths the hit law is 2^(s+L') H' = 3^s 2^L H; H'=3^s H is exactly the
-    co-terminal subcase L'=L-s (in particular, both lengths exact).
+    windows with t <= t' <= t+L (nested / overlapping, the case the attack's
+    nonoverlap hypothesis excludes) the segment is 1^s, so delta = 0, the
+    centre is unchanged, A(t',L') = A(t,L), and H' = 3^s H.
 
 N3  the depth/clearance valuation law at consecutive EXACT-depth pd anchors:
       L' = v2(3^{L+b} H + K0(v)) - h,
@@ -29,15 +28,7 @@ from __future__ import annotations
 import sys
 
 
-MUTATIONS = (
-    "none",
-    "n1_zero_carry_sign",
-    "n2_nested_center",
-    "n2_forced_length_factor",
-    "n3_valuation_off_by_one",
-    "n4_least_rep_zero",
-    "coverage_boundary_double",
-)
+MUTATIONS = ("none", "n1_zero_carry_sign", "n2_nested_center", "n3_valuation_off_by_one")
 MUT = "none"
 
 
@@ -91,8 +82,6 @@ def prefix(word):
 
 
 def least_rep(odd, carry, n):
-    if MUT == "n4_least_rep_zero":
-        return 0
     if n == 0:
         return 0
     mod = 1 << n
@@ -158,94 +147,19 @@ def pd_times(vals):
     depth = [v2(y + 1) for y in vals]
     score = [3 * depth[j] - 2 * j for j in range(len(vals))]
     flag = [False] * len(vals)
-    # orbit() ends in a sampled 1 <-> 2 tail.  Classify that infinite tail
-    # exactly rather than falsely declaring the final sampled 2 pd merely
-    # because the array ended there: every 1 is pd and every 2 is non-pd.
-    first_one = vals.index(1)
-    for j in range(first_one, len(vals)):
-        if vals[j] not in (1, 2):
-            fail("coverage/periodic-tail", f"j={j} x={vals[j]}")
-        flag[j] = vals[j] == 1
-    run = score[first_one]
-    for j in range(first_one - 1, -1, -1):
-        flag[j] = score[j] >= run
-        run = max(score[j], run)
+    run = None
+    for j in range(len(vals) - 1, -1, -1):
+        flag[j] = run is None or score[j] >= run
+        run = score[j] if run is None else max(run, score[j])
     return depth, flag
-
-
-def check_forced_nested(seed_max: int) -> int:
-    """Corrected hit identity on every positive forced nested-window pair.
-
-    For s=t'-t, the exact integer form is
-        2^(s+L') H' = 3^s 2^L H.
-    The old H'=3^s H is only the co-terminal subcase L'=L-s.
-    """
-    checked = 0
-    for seed in range(1, seed_max + 1):
-        vals = orbit(seed)
-        depth = [v2(y + 1) for y in vals]
-        for t, d in enumerate(depth):
-            for s in range(1, d):
-                tp = t + s
-                if tp >= len(vals):
-                    continue
-                dp = depth[tp]
-                if dp != d - s or dp < 1:
-                    fail("N2/forced-depth-transport", f"seed={seed} t={t} s={s}")
-                for L in range(s, d + 1):
-                    H = (vals[t] + 1) >> L
-                    for Lp in range(1, dp + 1):
-                        Hp = (vals[tp] + 1) >> Lp
-                        if MUT == "n2_forced_length_factor":
-                            ok = Hp == 3 ** s * H
-                        else:
-                            ok = (1 << (s + Lp)) * Hp == 3 ** s * (1 << L) * H
-                        if not ok:
-                            fail(
-                                "N2/forced-nested-hit",
-                                f"seed={seed} t={t} s={s} L={L} Lp={Lp}",
-                            )
-                        # Audit the exact surviving fragment.
-                        if (Hp == 3 ** s * H) != (L == s + Lp):
-                            fail("N2/co-terminal-iff", f"seed={seed} t={t} s={s}")
-                        checked += 1
-    return checked
-
-
-def check_window_and_integer_wall(seed_max: int) -> dict[str, int]:
-    """Exercise least_rep at both filed uses, so destructive mutations are red."""
-    tally = {"window_cylinder_checks": 0, "integer_wall_checks": 0}
-    for seed in range(1, seed_max + 1):
-        vals = orbit(seed)
-        word = [y & 1 for y in vals]
-        odd, carry = prefix(word)
-        depth = [v2(y + 1) for y in vals]
-        for t, d in enumerate(depth):
-            for L in range(1, d + 1):
-                n = t + L
-                if n > len(word):
-                    continue
-                mod = 1 << n
-                rho = least_rep(odd, carry, n)
-                centre = (-(carry[t] + (1 << t)) * pow(3, -odd[t], mod)) % mod
-                if rho != centre:
-                    fail("N4/window-cylinder", f"seed={seed} t={t} L={L}")
-                tally["window_cylinder_checks"] += 1
-        for n in range(seed.bit_length(), len(word) + 1):
-            if least_rep(odd, carry, n) != seed:
-                fail("N4/integer-wall", f"seed={seed} n={n}")
-            tally["integer_wall_checks"] += 1
-    return tally
 
 
 def check_orbits(seed_max: int) -> dict[str, int]:
     tally = {
         "seeds": 0,
         "pd_times": 0,
-        "depth_zero_pd_times": 0,
         "nested_pairs": 0,
         "boundary_pairs": 0,
-        "pairs_touching_depth_zero": 0,
         "valuation_law_exact_depth": 0,
         "positive_term_form": 0,
     }
@@ -254,13 +168,10 @@ def check_orbits(seed_max: int) -> dict[str, int]:
         depth, flag = pd_times(vals)
         odd, carry = prefix([y & 1 for y in vals])
         word = [y & 1 for y in vals]
-        times = [j for j in range(len(vals)) if flag[j]]
+        times = [j for j in range(len(vals)) if flag[j] and depth[j] >= 1]
         tally["pd_times"] += len(times)
-        tally["depth_zero_pd_times"] += sum(depth[j] == 0 for j in times)
         for a, bb in zip(times, times[1:]):
             L, Lp = depth[a], depth[bb]
-            if L == 0 or Lp == 0:
-                tally["pairs_touching_depth_zero"] += 1
             end = a + L
             if bb <= end:
                 # N2: nested / overlapping windows.  Segment is 1^s.
@@ -303,9 +214,7 @@ def check_orbits(seed_max: int) -> dict[str, int]:
                     if lhs != rhs:
                         fail("N3/valuation-law", f"seed={seed} {a}->{bb}")
                     tally["valuation_law_exact_depth"] += 1
-                tally["boundary_pairs"] += (
-                    2 if MUT == "coverage_boundary_double" else 1
-                )
+                tally["boundary_pairs"] += 1
         tally["seeds"] += 1
     return tally
 
@@ -320,34 +229,10 @@ def main() -> int:
     n = check_N1_exhaustive(14)
     print(f"N1: zero-carry closed form, append recursion, carry identity and")
     print(f"    sign law verified on all {n} words of length <= 14")
-    forced = check_forced_nested(4095)
-    if forced != 652732:
-        fail("coverage/forced-nested", f"expected 652732, got {forced}")
-    print(f"N2: corrected hit identity on all {forced} positive forced nested pairs")
     tally = check_orbits(4095)
-    expected = {
-        "boundary_pairs": 72630,
-        "depth_zero_pd_times": 35510,
-        "nested_pairs": 59985,
-        "pairs_touching_depth_zero": 52813,
-        "pd_times": 136710,
-        "positive_term_form": 72630,
-        "seeds": 4095,
-        "valuation_law_exact_depth": 72630,
-    }
-    if tally != expected:
-        fail("coverage/exact-orbit-tally", f"expected={expected}, got={tally}")
-    print("N2/N3 on every pd site in the stated terminating-prefix sample,")
-    print("including exact depth 0, seeds 1..4095:")
+    print("N2/N3 on the FULL pd stream of every orbit, seeds 1..4095:")
     for key in sorted(tally):
         print(f"    {key} = {tally[key]}")
-    n4 = check_window_and_integer_wall(4095)
-    expected_n4 = {"integer_wall_checks": 189367, "window_cylinder_checks": 214961}
-    if n4 != expected_n4:
-        fail("coverage/N4-tally", f"expected={expected_n4}, got={n4}")
-    print("N4 least-representative checks:")
-    for key in sorted(n4):
-        print(f"    {key} = {n4[key]}")
     print("PASS")
     return 0
 

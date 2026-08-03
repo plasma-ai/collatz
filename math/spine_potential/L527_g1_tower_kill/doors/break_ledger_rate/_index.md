@@ -32,7 +32,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-01T05:59:33Z
+updated: 2026-07-31T02:49:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
@@ -47,11 +47,8 @@ checks, the dip analysis), the cheap-window run-cap disproof
 witnesses, the menu-resolution and polynomial-classification
 machine faces, the radical-currency slack checks (the slackness
 arithmetic, the tight-face pinch, the fresh-prime calibration
-probe), the Psi-form bar calibrations (Psi_lock on real
-orbits, the cell words' lift-bit baseline), and the pd-stream
-census recount (full pd-time stream vs the depth >= 1 sub-stream:
-boundary totals, the Z-identity, the score telescope with the
-recovered binding semantics) — exact integers,
+probe), and the Psi-form bar calibrations (Psi_lock on real
+orbits, the cell words' lift-bit baseline) — exact integers,
 mutation-controlled.
 
 ***
@@ -2021,11 +2018,8 @@ stream H1's TENDING horn is exactly
 `H_i ≡ −3^{−(L_i+b_i)}K₀(v_i) (mod 2^{h_i+L_{i+1}})` — the hit quotient
 must land in a residue class described by `O(h_i)` bits, to precision
 `2^{h_i+L_{i+1}}` with `L_{i+1} → ∞` (census: the `O(h)`-bit target fits
-strictly below the modulus at **72,630 of 72,630** boundary pairs over
-seeds 1..4095, depth-zero pd times included — the regime is the whole
-**pd-time** stream, the quantifier H1 actually carries; the earlier
-54,423 counted the depth ≥ 1 sub-stream only). This is the pointwise
-shape of the
+strictly below the modulus at 54,423 of 54,423 boundary pairs — the
+regime is the whole stream). This is the pointwise shape of the
 `4^{−D}` measure-level price recorded on
 [[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition]]
 link 5. It is an **equivalent formulation, not a reduction** — an
@@ -2068,11 +2062,7 @@ judgment).** Determinism of the stream: the parity word and `ν(w)` are
 in bijection; the orbit and the hit/gap stream are in bijection
 (`y_{t_i} = 2^{L_i}H_i − 1`); and the gap word is NOT free — its
 leading-zero count is forced, `Z_i = v2(3^{L_i}H_i − 1) = v2(y_{t_i+L_i})`
-(verified at all **72,630** consecutive **pd-time** boundary pairs over
-seeds 1..4095, depth zero included; on the depth ≥ 1 sub-stream this is
-the earlier 54,423 — and the identity is definition-unwinding: at exact
-depth the window transit gives `y_{t+L} = 3^L H − 1` as integers, and
-the gap word's leading-zero count is `v2` of its first value),
+(verified at all 54,423 consecutive pd-anchor pairs over seeds 1..4095),
 and recursively every run length and zero block inside the gap is a
 `v2` of the current value (future-determined; NOT bounded-look-ahead
 computable in general — see the horizon clause below). Hence
@@ -2082,13 +2072,8 @@ forced-window condition is a condition on that one parameter, and
 consecutive conditions are nested refinements, in all three coordinate
 systems (centres, least residues, hit quotients). Even the pd-gap free
 zone (the score telescope: every gap anchor `s` has
-`2(t_{i+1} − s) < 3(L_{i+1} − 1)`; verified at all 72,630 full-stream
-boundary pairs — at depth-zero successors vacuously, their gaps are
-anchor-free — and binding at **57,506 of 72,630**, "binding" meaning
-`2h > 3(L_{i+1} − 1)` with `h` the gap length: the constraint strictly
-excludes a nonempty gap prefix from hosting anchors; on the depth ≥ 1
-sub-stream this is the earlier 39,299 of 54,423) excludes nothing —
-`Z_i` is itself forced, so the
+`2(t_{i+1} − s) < 3(L_{i+1} − 1)`; verified, binding at 39,299 of
+54,423 pairs) excludes nothing — `Z_i` is itself forced, so the
 free-zone inequality is one more condition on the seed, never a
 resource bound.
 
@@ -2342,17 +2327,3 @@ mutation flags `drop_alpha_term`, `rhin_applies_c200`,
 `integer_coefficient_height` must each exit nonzero). Run:
 `python3 escape_ii_pricing.py`; expect `ALL GATES PASSED` (JSON under
 `output/` for each).
-
-**OPEN ITEM — the saturation-supply leaf (priced, not fired).** The
-demand's first claim-sized supply attempt is a leaf commission with
-this exact shape: pose — prove `ρ_i ≥ g_i + c·d_{i+1}` for some fixed
-`c > 0` at infinitely many blocks of a named schedule, in the demand's
-true instrument class above (2-adic digit-correlation input for
-`3^{−d}`; never L328-shaped); route input the leaf's seed must carry —
-the scout's `pair_rigidity_saturation` route (candidate elementary
-supply at `c = 3/20` on `(6/5, 3/10)` OUTSIDE the wedge; on the
-scout's branch pending merge), so the leaf composes on it rather than
-re-deriving; shape — one leaf crew, `--max-cost` ≈ $300 (two full
-iterations solve + wind-down at the owning front's observed burn),
-90-minute-plus attack seats; the owning front's MANAGE fires it and
-grades at 50%/75%.
