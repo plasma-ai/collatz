@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:55:13Z
-updated: 2026-08-01T13:19:51Z
+updated: 2026-07-29T13:41:03Z
 ---
 
 # memory
@@ -20,14 +20,9 @@ the audited-state fingerprint addendum.
 [[calibration|calibration]]: Observed burn per seat and pricing divergences -- the rows PLAN
 prices the next iteration's line items from.
 
-[[handoff|handoff]]: The G0 front's terminal handoff (filed at the 154.3 closeout):
-approaches with outcomes, exact roadblocks, coverage honesty, the
-mint map, and every live thread pinned at its frontier.
-
-[[state|state]]: The G0 front estate map of record (drained at 154.3): claims and
-warranted tiers, ranked open questions with named walls, artifact
-homes, priced open items, the r3 composition row, and the
-post-drain standing rules.
+[[state|state]]: The G0 front's current position: what stands filed, the verify
+pool, the map state, children, and the next moves the standing
+charges owe.
 
 ***
 

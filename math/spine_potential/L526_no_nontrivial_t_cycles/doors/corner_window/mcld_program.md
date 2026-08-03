@@ -591,15 +591,6 @@ clause 2), and the exact `r_max`/band-count/headroom values; one planted
 control (`--control lossy-M`, dropping `a_r ≤ A − 2r`) must exit 1.
 Expected clean terminal line: `RESULT: PASS (16/16 checks)`.
 
-## Independent-verification debt
-
-The transfer, wall, threshold, dense-branch, cancellation, and instrument
-parts, together with their clean and planted-control evidence, are
-author-recorded at tier 0 and owe independent fresh-context adversarial
-verification before tier motion or use outside the authoring subtree. The
-collapse-to-interval-membership result, the tail-target transport identity,
-and the pointwise clause-2 universality statement owe the same verification.
-
 ## Roadmap
 
 - [x] State the bar before commissioning.

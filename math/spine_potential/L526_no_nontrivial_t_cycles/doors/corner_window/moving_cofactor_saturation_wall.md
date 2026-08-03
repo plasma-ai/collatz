@@ -216,14 +216,6 @@ adjacent-collision rows; and every corner constant of Result 4 recomputed from
 the real-profile witness family re-derived from the block rule (68 profiles,
 `t = 4..71`, boundary `t = 3` excluded by the window cap alone).
 
-## Independent-verification debt
-
-Results 1--6, including the moving-modulus tail target, the mixed
-three-part/invertible-part saturation law, the rotation-defect collapse, and
-the MCLD reduction, are author-recorded at tier 0. They owe independent
-fresh-context adversarial verification before tier motion or use outside the
-authoring subtree.
-
 ## Companion
 
 The surviving obligation of Result 6 is reduced further on

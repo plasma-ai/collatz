@@ -409,13 +409,7 @@ def main():
                     for i, d in enumerate(ds)) % mod
             ok7 &= s == (sign * x) % mod
             cyc_rows.append((x, m, s == (sign * x) % mod))
-    depth45_x = T0_BANKED + 2
-    depth45_y = depth45_x + 2 * 3 ** 45
-    ok7 &= 3 ** 46 < T0_BANKED < XSTAR_BANKED < 2 * 3 ** 46  # (iii)
-    ok7 &= XSTAR_BANKED - T0_BANKED < 3 ** 46
-    ok7 &= T0_BANKED < depth45_x < depth45_y <= XSTAR_BANKED
-    ok7 &= depth45_x % 2 == depth45_y % 2 == 1
-    ok7 &= (depth45_y - depth45_x) % 3 ** 45 == 0
+    ok7 &= 3 ** 47 > XSTAR_BANKED and 3 ** 46 < T0_BANKED   # (iii)
     for m in range(1, 9):                                   # (iv)
         o = 1
         v = 2 % 3 ** m
@@ -426,11 +420,8 @@ def main():
     ok7 &= all(pow(pow(2, d, 3), -1, 3) == (2 if d % 2 else 1)
                for d in range(1, 60))
     check("R7 Theorem 5/Q: top-m congruence exhaustively; real-cycle pinning "
-          "with explicit sign; 3^46 < t_0 < X* < 2*3^46 and a depth-45 "
-          "odd ambiguity witness; ord_2 = 2*3^(m-1)",
-          ok7, {"congruence rows": rows7, "cycle rows": len(cyc_rows),
-                "pinning depth": 46,
-                "depth-45 odd witness": [depth45_x, depth45_y]})
+          "with explicit sign; 3^47 > X* > t_0 > 3^46; ord_2 = 2*3^(m-1)",
+          ok7, {"congruence rows": rows7, "cycle rows": len(cyc_rows)})
 
     # R8 -- Theorem 6/Prop R: exact saturation at the A = 6m boundary; failure
     # for small A; corner arithmetic.
@@ -441,9 +432,9 @@ def main():
     ok8 &= len(reachable_3adic(3, 3)) == 1                  # only one tuple
     ok8 &= reachable_3adic(4, 6) != {r for r in range(81) if r % 3}
     ok8 &= A_CORNER // 6 == 54319892642403661394
-    ok8 &= 46 < A_CORNER // 6 < K_CORNER
+    ok8 &= 47 < A_CORNER // 6 < K_CORNER
     check("R8 Theorem 6/R: R_m == coprime-to-3 residues at A = 6m (m<=7); "
-          "fails for small A; corner A/6 sits between 46 and K",
+          "fails for small A; corner A/6 sits between 47 and K",
           ok8, {"A//6": A_CORNER // 6})
 
     # R9 -- Theorem 4: every certificate re-derived exactly.

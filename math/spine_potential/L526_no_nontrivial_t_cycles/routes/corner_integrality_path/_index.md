@@ -203,7 +203,7 @@ navigation, never standing.
    endpoints already on the chart (small h vacuous; h = A across all
    blocks IS the floor raise); mod 3^m is the branching backward
    orbit, saturated by theorem below depth A/6 (every coprime residue
-   reachable -- zero exclusion, including the pinning depth m = 46);
+   reachable -- zero exclusion, including the pinning depth m = 47);
    and every invertible modulus below the slack min(K, A-K)+1 ~
    1.2e20 is fully covered by theorem (gcd(M,6) = 1 -- the
    fixed-conductor fence's content proved in that regime). What
