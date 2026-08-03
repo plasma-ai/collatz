@@ -268,17 +268,35 @@ its arming triggers.
 
 ## Position
 
-Fleet spend stands near 32,000 of the 61,446 armed (about 52% of armed, 32% of
-the ceiling), paused-and-resuming after a billing outage (2026-07-31 ~20:00Z:
-API credits exhausted; every in-flight step died instantly at $0; root burned
-empty iterations 21–28 with zero mathematical loss; sponsor ordered a full clean
-pause; billing restored and verified by a live spent step before resume).
-Standing results: L582 at tier 2 (the first full kernel triple), L683
-fidelity-confirmed pending booking (the second), the ratio-corridor TIF kill at
-the audit ceiling (two blind independent cycles) with the sponsor-approved
-+9,000 concentration on the L527 realization layer executing (g1 earmark + the
-digit-forcing door program), the mod-2 door funded and its gap leaves at sea,
-the upstream-hunter sufficiency program at sea, and the keyhole definition
-program carrying a machine-checked rigidity core (L690–L692) plus the
-orbit-selection functional (Read ⟺ S = 0). The verification economy is
-calibrated on both edges (zero false survivals; measured false-kill 0/5).
+AT ANCHOR. The wind-down is complete: all eight ordered lane closeouts landed
+with estate maps (six by DRAINED radio; port and g0 artifact-verified after
+silent radio drops at their finish gates), every terminal estate branch is
+merged, and merge-up #3 carried the whole drain to `main` under the full screen
+(C1 helm captain-pen deliverables admitted; C2 all custodian-pen by branch
+history; C4 warrants verified; gates green: ledger, wiki lint ×3, reflint,
+pytest 184, lake build 8,810 jobs + audit PASS 4,883 constants / 155 modules /
+30 claims). The fleet is quiescent — no loops, no seats — and the runtime
+environment is under refit (a dedicated campaign venv replaces the personal
+pyenv env before any relaunch). Relaunch requires a fresh sponsor go.
+
+Fleet lifetime spend is approximately 42,000–43,000 of the 61,446 armed (~68–70%
+of armed, ~42% of the ceiling): the 32,000 pre-outage baseline plus drain-phase
+and closeout spends. Per-run counters reset across the outage and pause restarts
+and the harness exposes no lifetime column, so the exact per-lane trail lives in
+the campaign runlog (a filed tooling gap).
+
+Standing results at anchor: L582 and L683 at tier 2 (the two full kernel
+triples); the ratio-corridor TIF kill at the audit ceiling (two blind
+independent cycles); the digit-forcing door program's bar met (L696–L699
+candidate proofs — the staged 250 pooled fresh-context pass is a relaunch intake
+item); the keyhole definition program carrying a machine-checked rigidity core
+(L690–L692) plus the orbit-selection functional (Read ⟺ S = 0); three
+upstream-hunter keyhole-candidate families with self-auditing certificate chains
+queued for port grading; the campaign's #1 ranked open instance (T_pf(128/243)
+irrational in Z_2) very likely already published (Bugeaud–Yao 2017 via a
+machine-proved affine transfer; the author manuscript is shelved at
+math/library) with an unconditional certified partial in hand (any rational
+value forces max(|p|,|q|) > 2^617, 110/110 degrees certified). The verification
+economy stands calibrated on both edges (zero false survivals; measured
+false-kill 0/5). Estate map of record: `helm/chart.md` (cold-relaunch reading
+order inside).
