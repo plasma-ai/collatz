@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:58:33Z
-updated: 2026-08-01T05:59:05Z
+updated: 2026-08-01T06:18:39Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence
