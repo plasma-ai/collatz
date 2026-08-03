@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-07-31T20:01:40Z
+updated: 2026-08-01T05:33:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes
@@ -256,6 +256,15 @@ hop either spends g > h into the even run (superconstant value
 crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
 endpoint gcd. Two open arms close the two channels. For the owning
 front to adopt, rank, or grade dead.
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map/]]: Open end-to-end map: L528 in the 2-adic digit coordinate — the
+binary support of the fixed seed nu(w). Held prefix at tier 1;
+the tape face makes the kill a digit statement, the stratum
+trichotomy prices the archimedean channel out of two strata, and
+the confinement ledger is the instrument shelf on the canonical
+cell. Gap docket g1-g4; g1 (pointwise non-stabilisation) is the
+posed sub-problem of record, its first proved class and exact bar
+filed on carry_nonstabilisation_principle. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization/]]: Open route (lead): the door's two frontier arms unified — the least
 realizer of every stage-N prefix factors exactly as

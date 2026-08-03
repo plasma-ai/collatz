@@ -161,6 +161,47 @@ void is the no-man's-land between them: foreign-import surveys into
 (III-d) are predicted dead by shape, not by window — the void is
 Collatz-specific work through the realization-side horn or nothing.
 
+## The (R, beta) sub-chart of the deep void (III-d)
+
+The ray-ratio/quality dial is a TRANSVERSE coordinate on this one
+complement, not a second partition: for ray-type words (run growth
+ratio R in (1, L3)), truncation quality reads 1/sqrt-scale off R, and
+the dial crosses III-d as follows.
+
+- **The collar edge at quality 1/sqrt(L3) ~ 0.794 (R = sqrt(L3)).**
+  Above it, seed freedom collapses: realizer mantissas are explicit
+  minimal residues with zero free parameters, so every III-d ray above
+  the edge carries a seed-free digit-vanishing statement — the forced
+  collar of
+  [[spine_potential/L527_g1_tower_kill/routes/pisot_collar_skeleton/_index|pisot_collar_skeleton]],
+  which also charts the void's arithmetically exact cells (the finite
+  Pisot list, all above the edge). Below the edge the freedom dial is
+  graded (bottom theta R/(1-theta) fraction of digits forced), hitting
+  zero exactly at sqrt(L3).
+- **The theta = 0 edge (polynomial slice).** The Pascal-tower axis sits
+  at the void's blindest quality (the void floor), where the only lane
+  is exact q-algebra; the degree-m cell d_i = i^2 + 1, g = 1 has every
+  anchor eventually pd with rising clearances (L577(B)/(E), tier 1,
+  read live), so the axis is tower-horn-side ground and its named
+  missing theorem is the unipotent-tower value statement.
+- **The one-wall identification.** The outer wedge wall is ONE
+  pigeonhole (quality 1) appearing in four instrument vocabularies
+  (shell lemma; block-height + LOCK; surplus-demand; the exclusion
+  map's corresponding link) — one reconciliation sentence across the
+  four records, owed whenever any of them is next audited, prevents
+  the wall being priced four times.
+- **The drift-rung ladder** (sparse insertions, staircase, geometric)
+  sits above the ray chart as before; the sub-chart adds no claim
+  there.
+
+**Battery extension (the enemy shelf's ray legs).** The demand-law
+battery gains ray legs at qualities {0.70, 0.794 (the collar edge),
+0.85, 0.92, 0.98}, plus the plastic and supergolden rays (Pisot cells)
+and the 3/2-ray as the rational-ratio negative control (same shape, no
+Pisot exactness — the recorded non-collapse witness). A demand-law
+candidate not executed against the swept window including these legs
+is unpriced.
+
 ## Mechanism supports (recorded gaps, each named)
 
 The collapse-class characterization (regrouping collapse ⟺ eventually

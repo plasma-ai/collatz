@@ -466,22 +466,16 @@ carries no model field — 6.3 precedent, disclosed each time.
   slow-writing one in one read. TaskStop on the workflow's task id
   cleanly killed the straggler without orphaning the landed results.
 
-## 24.12 STANDING CONSTRAINT: candidate-proof custody freeze (binds every future PREPARE/PLAN/EXPERIMENT until lifted)
+## 24.12 custody freeze on 04_fibonacci_mahler_ray — LIFTED (record only)
 
-- **CUSTODY FREEZE (root order 2481662D, answering the EXPERIMENT p8
-  D415F976)**: `tmp/experiment/04_fibonacci_mahler_ray/` — specifically
-  `depth/CANDIDATE_PROOF.md` + `depth/output.json`, but treat the whole
-  tree as frozen — must NOT be edited, moved, or purged until the sealed
-  fresh-context audit steward's verdict returns. The root's steward is
-  PINNED to those paths. Every future EXPERIMENT dispatch brief carves
-  this tree out of its purge allowlist EXPLICITLY (in the prompt's
-  opening lines, per the 24.9 rule); any future SURVEY/PREPARE staging
-  copies AROUND it, never through it. Sharpenings land as NEW files
-  beside the frozen ones. Precedent: the 24.1 Garcia–Tal freeze
-  (E95D85B4) and its 24.5 purge defect — do not repeat that defect.
-- Lift condition: the steward's verdict lands in a merge or radio; then
-  the artifacts stage into the corpus filing the root routes (24.6
-  tschakaloff precedent) and the freeze note drops from this page.
+- Freeze 2481662D (24.12) held through the sealed audit: steward
+  verify_ratio_corridor returned refutation-failed (24.14 mark on the
+  ratio_corridor_tif_kill row), root lifted custody at 24.15 (radio
+  230ED899 "custody unfrozen"). The 24.14 purge incident was recovered
+  byte-exact (4BE1413E). The tree is no longer in scratch. As of 129.3
+  NO live custody carve-outs exist in tmp/experiment/ — future
+  EXPERIMENT purge allowlists start clean unless a new freeze lands
+  (the per-directory-allowlist + opening-lines rules stay in force).
 
 ## 24.12 REVIEW operational findings
 
@@ -697,3 +691,85 @@ rung off the grade at filing time. Also: wiki CLI must run from the
 worktree root (a cwd inside math/ errors with "Path is inside the wiki");
 and new-entry cross-links need the /_index suffix on folder targets or
 lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).
+
+## 129.3 operational record (filing-first consolidation)
+
+- **Archive custody**: tmp/survey/ (129.2 weave, byte-verified against
+  the REVIEW receipts) copied to tmp/archive/survey_129_2/ and
+  tmp/experiment/SUMMARY.md to tmp/archive/experiment_129_2/, both
+  `diff -r` clean; originals left in place. Next fan-out's scratch
+  reset may now proceed without filing risk.
+- **No-launch SURVEY worked as designed**: verification + archive only,
+  ~$3 seat; the LEADS.md angle manifest needed no amendment.
+- **EXPERIMENT (detached) ran the full docket** (P-HIT, P-STU, N1(ii))
+  within its $20 cap: pre-registered formulations, preserved failure
+  receipts (two auxiliary-bound failures + one falsified preliminary
+  constant on P-STU — corrected and rerun from scratch), byte-identical
+  final reruns (verification.log). The seat's operational quality was
+  high; the docket-first shape (plan overrides survey-wide probe
+  ordering) is worth repeating.
+- **B3 evidence durability**: the two load-bearing P-STU scripts were
+  copied into sturmian_corridor_annex/evidence/ and RERUN from the
+  corpus home (both exit 0) — grading rule honored: numbers only booked
+  from artifacts read/re-run this seat.
+- **REVIEW seat protection worked**: seat opened with ample allowance;
+  the whole wave (6 filings + 2 sharpenings + probe grading + gates)
+  landed in one seat at roughly the planned $25 line.
+- **Pin-evidence surface gap (COMMIT finding)**: `fractal node activity`
+  rows carry no model column for the detached EXPERIMENT seat, so the
+  gpt-5.6-sol pin cannot be read off the row directly. 129.3's pin
+  check rested on (a) the row profile matching the pinned line's
+  historical shape (1869.7s/$8.76 vs 24.19's 1902s/$8.10) and (b) the
+  decisive artifacts being deterministic exact arithmetic re-run
+  independently at REVIEW (B3 scripts, exit 0 from the corpus home) —
+  model-independent evidence. Surface gap worth surfacing to the
+  operator at the next retune; not a regrade trigger absent contrary
+  evidence.
+
+## 129.4 SURVEY seat record
+
+- **Fan-out**: wf_38936bdc-1ce, width 5, all landed (0 errors, ~50 min,
+  1.13M subagent tokens). Pins: request meta `fable` x5, 5 result rows
+  (ruling 6AEE2E31 pattern). Seat held with 10-min timeout-bounded
+  sleep-30 poll loops (ops 149 pattern) — 6 cycles.
+- **Calibration datum (next PLAN prices from this)**: width-5 all-fable
+  effort-max with 2 literature-heavy + 2 machine-heavy angles ran the
+  SURVEY session to ~$97 (agents' burn bills to the seat; polls
+  negligible). The $58-65/$72-75 band is stale for this mix — use
+  ~$85-95 nominal / $105 worst, or trim width/effort mix.
+- **Flex event**: cumulative iteration spend ~$102 at SURVEY close →
+  plan §5 flex rung fired: EXPERIMENT stands down to docket; recorded in
+  the LEADS.md header. REVIEW protected (fresh seat). Same shape as
+  129.2's $103; two data points say: at width 5 all-max, EXPERIMENT
+  effectively never fits — next PLAN should either price it out
+  explicitly or cap two angles at effort high.
+- **Weave shape under thin tail**: pointer-faithful weave (closers +
+  receipts + section labels, quoted verbatim; no full-report re-read at
+  the seat) — canonical sheet at tmp/survey/LEADS.md, pointer stub at
+  tmp/survey/129_4/LEADS.md (plan-registered path). REVIEW must read the
+  five reports whole from its own fresh seat.
+
+## 129.5 consolidation seat record (pricing recalibration, per the 129.4 note)
+
+- **Corrected priors (recorded rows, both shapes now twice-measured):**
+  full fan-out iteration at width-5 all-fable effort-max = ~$115-120
+  (129.2 $103+, 129.4 $116.12 — the seed's $78 prior is STALE for this
+  mix); SURVEY alone ~$85-98 nominal / $105 worst. Consolidation
+  iteration (no fan-out, filing-heavy REVIEW) = ~$45-55 (129.3 $47.79;
+  129.5 tracking ~$45-50 at REVIEW close). At width 5 all-max,
+  EXPERIMENT never fits the $120 cap alongside the fan-out — a future
+  PLAN prices it out explicitly or caps two angles at effort high.
+- **This iteration's shape held its plan**: PREPARE 5.42 + SYNC 0.42 +
+  PLAN ~2.2 + SURVEY(verify-only) ~1.8 + EXPERIMENT(detached 03-P5)
+  ~$6 + REVIEW (3 filings + B3 + folds + gates) ~$16-20 — inside the
+  $28 REVIEW line with floor protected. The detached probe (gpt-5.6-sol,
+  cap $10 booked $12) came in under cap with a six-leg artifact set and
+  its own audit chain — the cover-pricing kill-test-before-construction
+  brief shape earned its keep; reuse it for any covering/census probe.
+- **Filing-wave datum**: 1 flagship map (route, ~330 lines) + 2 leads
+  (~160 lines each, evidence trees with re-run legs) + 1 open-item
+  block + ledger + gates ran ~$14 of the REVIEW seat — the 24.12
+  runner pattern (copy probe as evidence/main.py, re-run at the seat,
+  quote decisive numbers in prose) held; wiki desc <500 chars and
+  non-empty evidence-index bodies are the two recurring lint notes to
+  pre-empt when filing.
