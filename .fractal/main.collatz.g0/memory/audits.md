@@ -1839,3 +1839,376 @@ NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.
   git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
     | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
 ```
+
+## 133.1 — the residual-tail decision (the moving-cofactor collapse package + the salvaged σ/law ground)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Jul 31 23:19:41 UTC 2026. **Iteration:** 133.1.
+
+**Central claim audited:** the residual-tail decision package — the
+moving-cofactor collapse: Theorem A (mixed 3-part/invertible-part
+saturation of the carry image C(a,k) mod u = 3^bM under a ≥ 6b, k ≥ b,
+a−k ≥ 5b, M ≤ min{k−b, a−k−5b}+1), Corollary A1 (the finite same-tail
+residue language walled below its bar), Corollary B (the corner's deep
+first crossing formally blind at every s ≥ 8, with the three exact
+margins), Theorem C (rotation-defect collapse: 2^nD_n = 3^fD, the
+moving-cofactor test at any rotation ⟺ c_n | D, every finite
+conjunction = lcm_ν c_ν | D), Theorem D + N1 (the universal
+crossing-collision law gcd(u_ν,u_μ) | oddpart(N(U))), and the salvaged
+2.18 σ/law package (L620 parts (A)–(D), σ_1/σ_2 exact, σ_3 bracket)
+they stand beside — with MCLD isolated as the sole open frontier.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh engine in this seat's own hands
+(`tmp/review_rerun_1331/audit_1331.py` — fourteenth methodologically
+distinct implementation lineage: own trajectory harness from the
+shortcut-map definition, own carry sums from L2's sum, direct
+combination enumeration for Theorem A, own crossing-pair harvest at
+gap 8): **20/20 checks PASS, exit 0, printed output read** — Theorem
+C's identity on 600 fresh rows (actual orbit prefixes, random tails,
+both Δ signs) with the cofactor equivalence exact in both directions
+and inhabited; Theorem A's image exactly as predicted on two fresh
+in-hypothesis cells ((14,5,15) → the 10 units-mod-3 residues,
+(12,6,7) → all 7) plus (12,2,9), and the beyond-bar (8,5,13) omission
+REAL (12 of 13 — the bar is not decorative); every corner constant
+exact (H = A−K, max s = 73, u8_max = 67318590412320112333, worst
+3^s⌊(X*+1)/2^s⌋−1 at 116 bits so d ≤ 115, 3^41 ≤ u8_max < 3^42, and
+all three margins digit-for-digit: slack 52968546568703259450, ones
+138313628461078483761, positions 325919355854421967875); N1 verified
+on 6,822 fresh crossing pairs (3,330 with nontrivial gcd, largest
+46736562542985) — gcd | oddpart(N(U)) at every one; RESOLVE's
+Disagreement-1 correction v_3(L_r) = max_ν(b_ν−f_ν)^+ confirmed on
+120 fresh trajectories (48 with nontrivial 3-part) — the staged
+collision page carries the corrected sentence; L620 part (A)'s
+telescope and the census constant 42.7847. Mutation control: --mutate
+flips exactly its two named checks (3^f transport factor; beyond-bar
+coverage), exit 1 — the detection paths are live. (b) Hand
+re-derivations this seat: Theorem C's cancellation — the S(U) terms
+collect to (2^A − 3^K − Δ)S(U) = 0, which is the definition of Δ;
+the cofactor bookkeeping u_n | 3^fD ⟺ c_n | D via
+c_n = 3^{(b_n−f)^+}m_n; S(1^s0^d) = 3^s − 2^s by geometric sum;
+N(U) as the affine image of −1 (reduce 2^nx_μ = 3^fx_ν + S(U) mod the
+gcd). All sound. (c) Record integrity: all three records current
+(`133.1` first lines); CONVERGENCE.md stamp claude-opus-5 matches the
+deployed 04-CONVERGE pin; RESOLUTION.md stamp claude-fable-5 matches
+05-RESOLVE; both detached seats archived the 2.18 leftovers before
+writing; ATTACK's activity row carries no model column (recorded
+operator fact; $15.07/60.6m — at the sub-$15 alarm line, discharged by
+the anchor test's honest answer: the construction's novelty is the
+MOVING modulus and the collapse, and the attack itself declared its
+band table route-(i) aggregation). (d) The salvage-confirm leg ran
+three independent times this iteration (ATTACK S0, CONVERGE §2,
+RESOLVE §3) with zero scalar/byte divergence against the 2.18
+records; my audit leans on those printed outputs plus my own
+L620-part-(A)/census spot-checks — the σ chain itself carries three
+prior independent implementations in triple exact agreement.
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's six
+HELD verdicts (S0–S5) with its A1 bar-scope correction (kept verbatim
+in the staged Result 3 — verified present); RESOLVE's two
+disagreements, both verified in my own hands: (1) N8's unconditional
+"L_r is 3-free" REFUTED-as-stated (37% of trajectories carry a
+3-part; exact law = the max-deficit formula, bounded by 41 at the
+corner, salvaged via the 3-free sub-lcm L′ with survivors(L) ⊆
+survivors(L′)) — the staged page carries the correction; (2) the
+corner pricing refined to ≈ 1.5–1.9 bits/crossing margin
+(log_2 t_0 = 73.25 exact; r ≤ H rigorous vs K/2 estimate;
+λ-threshold 4.4–5.10 stated as hypothesis) — the staged page carries
+the honest range. Breakthrough flags concur (Theorem C the
+structurally new object; the MCLD repricing to one moment + one
+spectral gap) at candidate proof / reduction rungs, tier 0; the win
+channel correctly NOT triggered — MCLD remains OPEN and nothing
+touches L526's status.
+
+**Done-condition check (the plan's, on disk):** exit (c) MET — the
+decision reduced to ONE named checkable sub-lemma (MCLD, fully
+quantified in residual_tail_frontier.md §6, further split by the
+verified chain into P1 completion-side multiplicity + P2 moment
+bound, analytic instrument named); partial (b) real — three
+dead-route sectors closed by theorem (single moving-cofactor deep
+strata; finite same-tail collections below the bar; independent-fibre
+products). Salvage-confirm printed outputs on disk in all cases. No
+prose-only exit.
+
+**Fingerprint addendum (computed after all writes; seat-handoff
+record):** `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (the empty-input
+hash: the claim-bearing surface was filed and committed at
+d4dcc55ec53b488eb8d590eaab41c065ebfebbc7 — the 133.1 REVIEW filing
+commit — leaving no uncommitted claim-bearing diff). SEAT HANDOFF of
+record (the 2.10/2.15 precedent): the REVIEW session ended at the step
+boundary while the gate battery ran; MANAGE re-ran the battery,
+executed the filing commit, and computed this token. The convention
+gates (ledger --check, reflint, wiki math update+lint) were green at
+REVIEW's own hands; every filed evidence leg ran green twice from its
+filed location (REVIEW + the manifest re-run table). Computed from the
+worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 133.2 — the MCLD founding attack (the collapse + tail-target reduction)
+
+**Model stamp:** Claude (Fable 5) — this REVIEW session's own identity;
+exact model id `claude-fable-5`. **Timestamp:** Sat Aug 1 02:16:38 UTC
+2026. **Iteration:** 133.2.
+
+**Central claim audited (the load-bearing result the route now leans
+on):** the collapse + tail-target reduction carried by the staged
+`mcld_program` page — (i) C2's wall: no uniform multiplicity constant
+exists for the exactly-k rank-weighted completion ensemble over all odd
+3-free moduli (pigeonhole C >= L/M; the Mersenne family L = 2^B - 1,
+B > a odd, has max fibre 1 and ord_L(2) = B > a, killing the
+ord-hypothesis repair); (ii) NW4's collapse: for r >= r_2 =
+ceil((2A-K)/8) = 55775811604430667560, under L'_r(x) >= 46^r the tail
+carry map is injective mod L'_r(x) (S_max < 2^{2A-K}/6^r <= 46^r via
+3^K < 2^A and 276 > 2^8), so the completion count is a 0/1 indicator;
+(iii) RT1's transport: L' | S(W) - x*Delta <=> S(V) === t_x(r) :=
+2^{A-n_r}x - 3^{k_r}x_{n_r} (mod L'), making route (ii)'s completion
+side above the collapse a single interval-avoidance count for t_x(r) in
+[S_min(a_r,k_r), S_max(a_r,k_r)] — and the drafted xDelta phase is the
+WRONG residue (witnessed).
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+Concrete grounds, my own hands: (1) hand re-derivation of the transport
+identity whole (concatenation split S(W) = 3^{k_r}S(U_r) + 2^{n_r}S(V),
+prefix law substitution, exact 3^K cancellation), of the collapse chain
+(a_r - k_r <= H - r and k_r <= K - r from s_nu, d_nu >= 1; S_max <
+2^{2A-K}/6^r; 46^r 6^r = 276^r >= 2^{8r}), and of C2's wall (parity
+decode, endpoints 3^k-2^k / 2^{a-k}(3^k-2^k), Mersenne 3-freeness via
+2^B === 2 mod 3, ord exhaustion); (2) my own fifteenth-lineage audit
+engine (`tmp/review_rerun_1332/audit_engine.py`, exit 0 clean, control
+exit 1 flipping 4 checks) on FRESH cells (13,8) and (16,10) no prior
+lineage used: transport identity exact on 7,230 literal-trajectory rows
+x 2,300,495 enumerated tails; 0/1 collapse + injectivity wherever
+L' > S_max - S_min; interval membership; 39,075 witnesses that the
+xDelta phase misreads survivors — RESOLVE's mandatory correction
+confirmed independently; (3) threshold integers re-derived in closed
+form (r_0, r_1, r_2, all four band counts, both NW exponents, lambda
+rationals at the records' rounding); (4) RT2's certified sharpened
+threshold 55029308379584078996 CONFIRMED least at 80-digit directional
+brackets, and CONVERGE's NW6 constant 55029308384865200742 CONFIRMED
+not-least (its predecessor satisfies) — RESOLVE's disagreement
+adjudicated FOR RESOLVE in my own hands; (5) staged evidence re-run
+fresh from the promote tree: `main.py` RESULT: PASS (40/40), exit 0;
+`--control phase` exit 1 flipping TT_transport_identity — the printed
+outputs read by this seat, not exit codes alone. Audit-honesty note:
+my engine's first run failed 5 of MY OWN Section-A checks
+(floor-vs-round on lambda digits; a 5e-5 log bracket against a ~4e10
+margin);
+all five were my-check defects, repaired and re-run green — the
+product's numbers were right throughout.
+
+**Chain-record integrity:** all three records stamped 133.2;
+CONVERGENCE.md model stamp claude-opus-5 matches the 04-CONVERGE pin;
+RESOLUTION.md stamp claude-fable-5 matches the 05-RESOLVE pin; ATTACK
+model attribution is a recorded gap (activity table has no per-step
+model column) — carried as a fact, not a defect. ATTACK $6.30/25.8m:
+the sub-$15 novelty alarm FIRED and is DISCHARGED by the dossier's
+novelty-facts section (transfer product = textbook machinery, already
+the corpus's N9 in operator form; the walls and thresholds are
+corpus-internal corrections; nothing published is re-derived-as-new).
+Fence receipts verified by both detached seats (attack surface
+byte-identical at both closes; scratch-only writes).
+
+**Rungs at filing:** everything Tier 0, author-recorded; page sections
+at candidate-proof / computational-evidence / reduction / heuristic per
+section; no self-promotion. The win channel is correctly NOT triggered:
+nothing here touches L526's status — the product corrects and
+collapses one route's obligation.
+
+**Fingerprint addendum (computed after all writes):**
+`0b9bee3a20ae04273412946f06ec474232257d30`. The claim-bearing surface
+at this token: 10 modified tracked pages (the five manifest hunks'
+targets, the corner_integrality_path g1 update, the three pool10
+annotation pages, the door-index pending-folds block + display fix,
+and the two wiki-generated `_index` link-row files) plus the new
+`mcld_program.md` page and its `evidence/mcld_program/` directory.
+Computed from the worktree root via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+Note for COMMIT: the full `test.sh` sweep was still running in the
+background at this REVIEW's close (log
+`tmp/review_rerun_1332/test_sh2.log`) — read its final verdict there
+before the iteration commit; the display-gate offense it first caught
+was repaired in-pass (`tools display-gate` now prints "Display
+extinction passed"), all convention gates are green at this seat's
+hands, and a red in an upstream-owned evidence leg is a note to the
+owner, never a block on this filing.
+
+## 133.3 — the clause-2 adjudication package (annealed verdict, collapse criterion, composition forcing)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Sat Aug 1 05:45:47 UTC 2026. **Iteration:** 133.3.
+
+**Central claim audited:** the clause-2 adjudication package staged for
+the MCLD bar's grade correction — (i) the annealed verdict
+UNDECIDED-WITH-EXACT-OBSTRUCTION with its two obstructions (C1 the
+finite-horizon prefactor lemma with scope r <= min(K-1, A-K); C2
+zero-mode non-entailment), (ii) CONVERGE §3's collapse-hypothesis
+finding (section C's proof needs only the exact per-prefix criterion
+L'_r(x)·2^{Σd}·3^{Σs} >= 2^{2A-K}; the pointwise scale 46^r is its
+worst case; r_2 sharp to one band in the enumerable cell (41,65)),
+(iii) the RESOLVE-corrected composition forcing (honest charge
+I_x <= M_r(x), |R_r| normalisation: both clause-3 routes force
+E_r = ∅ at every band in [r_2, r_max = ⌊K/3.5937⌋], allowance below
+2^{-9e19}), (iv) C7's conductor-carrier defect in filed bytes with
+Lemma 0's projection identity, and (v) the three L620 repairs with
+RESOLVE's display-law correction and real bracket enumeration.
+
+**Verdict: SURVIVED** — not refuted by this pass; hygiene, not a tier.
+
+**Reason.** (a) Fresh audit engine in this seat's own hands,
+methodologically distinct from all five prior implementations
+(`tmp/review_rerun_1333/review_audit.py` — literal parity-discovered
+block iteration, never the closed form; own admissibility predicate;
+own bracket enumeration from L620(C)'s filed law; own forcing
+arithmetic on certified log2(46) >= 55235/10000 by bigint power):
+**24/24 checks PASS, exit 0, printed output read** — toy censuses
+exact (|X_7| = 7236/7349, scaled means to 15+ shared digits, lower
+medians 7313761985755225/16282899186404305), r_2 SHARPNESS reproduced
+(criterion failures 9/4564 at r = 12, ZERO at every band 13..20,
+scale failures 1627 — the 180.8x separation), the x = 17 carrier
+witness (fully-3-free 1 vs block-budget 3), r_2/r_max/band-count
+integers exact, the forcing inequality at both band ends with
+~3.71e18 bits of margin, sigma_1/sigma_2 brackets re-enumerated with
+survivor (91,1) mass 2^{-93}, and all four display-law verdicts
+(drafted truncations lawful; filed digits round-up). Planted control
+(criterion bound shifted one bit) flips the failure count 9 -> 7 and
+exits 1 — the criterion test is live. (b) Two failures on my engine's
+first run were MY OWN harness bugs, named and fixed in-pass: the
+median convention (lower vs upper at even count) and a wrong assertion
+that (91,2) does not survive (at g = 91 depth-1 survival holds to
+d ~ 53; only the (91,1) lower-bound cell is claimed, and the 2^{-91}
+upper tail absorbs the rest). Audit honesty: the record keeps both.
+(c) Display-convention note (scratch-only, no staged text affected):
+the attack SUMMARY's scaled-mean displays (…94/…91) are rounded, not
+truncated — the true expansions begin …935/…905; the staged drafts'
+own display-law note lists only lawful truncations and the scaled
+means are not among them. (d) Record integrity: all three records
+current (133.3 first lines); CONVERGENCE.md stamp claude-opus-5
+matches the deployed 04-CONVERGE pin; RESOLUTION.md stamp
+claude-fable-5 matches 05-RESOLVE; CONVERGE archived a dead
+same-iteration predecessor (exit-143 at 896s) before writing and
+adopted nothing; ATTACK's first attempt died exit-143 and the retry
+delivered (rows on the activity ledger; pin codex/gpt-5.6-sol,
+$17.51/54.7m — in the design band, novelty alarm not fired, and the
+novelty facts are honest: the obstructions' mathematics is elementary,
+their content is the application to this bar).
+
+**Chain verdicts adopted after spot-verification:** CONVERGE's seven
+HELD verdicts with both downgrades (C2 as bar-criticism — pre-empted
+by clause 1, the clause-2 rider, and section X, confirmed against
+live bytes; C6's checker tautology — confirmed in the checker's own
+bytes at :103-104) and its §3/§8 lead finding; RESOLVE's R1-R6
+including the corrected forcing charge (I_x <= M_r(x) — the 0/1
+range is exactly what fails on E_r; my E3/E7 legs certify the
+corrected arithmetic), the display-law defect (my F2-F7 legs), the
+closure of CONVERGE remainders #1 (h-tail exact under the filed
+2^{-k} law) and #5 (tracked evidence implements strip3). The
+disagreement pattern this iteration — CONVERGE proposing, RESOLVE
+strengthening-and-repairing, both recorded honestly — is the chain
+working as designed.
+
+**Fingerprint addendum (computed after all writes):**
+`6a05d4028103bcc25f024187f3168036babb3e05` — the claim-bearing surface
+was filed and committed at fd06746d (the REVIEW filing commit, made
+before this token so pool11's freeze and the crew's charge pin
+committed bytes); the residual hashed surface is exactly the
+battery-artifact files deliberately left uncommitted (L527 tschakaloff
+probe outputs ×2, L528 hecke probe_report, the L315 keyhole
+mutation_results.json + its wiki-swept evidence index row — upstream
+ground, note to owners, stable since battery_1333 terminated at
+TEST_EXIT=0). From the worktree root via exactly:
+
+```bash
+NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0; cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```
+
+## 154.1 — the fifth-map negative adjudication (displacement-coordinate collapse + the (TC) seam)
+
+**Model stamp:** Claude (Fable 5) — `claude-fable-5`, this REVIEW
+session's own stated identity.
+
+**Timestamp:** Fri Aug 1 08:48:55 UTC 2026. **Iteration:** 154.1.
+
+**Central claim audited:** ATTACK's branch-(b) adjudication that the
+displacement layer against the tier-1 universal ladder does NOT compose
+into a genuinely distinct fifth end-to-end map — keystone Claim 1 (the
+displacement-coordinate collapse, adjudication.md eqs (1)–(3)): below
+the held cap, a one-sided displacement lower bound at the full corner
+target is exactly equivalent to carry non-membership, i.e. gap g1 in
+ordered coordinates, no new transfer link; blocker (2) the unproved
+tail-cap bridge (TC) with exact finite countermodels to the
+unconditional and covariant forms.
+
+**Verdict: SURVIVED** — not refuted by this pass. Reasons, all at this
+seat's own hands: (1) the keystone equivalence RE-DERIVED from the live
+lemma bytes — `universal_ladder_lemma.md`'s statement is full
+ordered-set EQUALITY {(S−m_K)/2^{K−3} : S ∈ C(A,K), < B} = U ∩ [0,B)
+(both inclusions in its proof: the e-sequence bijection + the B_H/B_L
+obstructions), and the corner corollary places every live target plus
+its eight nearest successors strictly below the cap, so g_C^+ is
+computed wholly inside the equality's scope; with integer carries the
+dichotomy g_C^+ > 0 ⟺ g_C^+ ≥ 1 ⟺ y_x ∉ C(A,K) follows — the
+adjudication quotes the lemma's scope faithfully and the tautology
+verdict holds. Had the lemma held only one inclusion (universality
+without co-universality) the equivalence would fail and blocker (1)
+would weaken — checked, it does not. (2) Fresh re-run at this seat:
+`kill_tests.py` → `KILL_TESTS_PASS`, exit 0, output JSON
+byte-identical to the preserved artifact (twin block: the eleven
+positive twin closures 17…136 at (K,A)=(7,11), c=−1, all verified as
+actual twin cycles); mutation control `--control twin` → printed
+`KILL_TESTS_FAIL` naming the truncated hit list, exit 1 — the harness
+is live in my hands. (3) The three kill-test verdicts (sign-blind
+shape, twin zero-gap, affine covariance incl. conductor scaling
+L' 1421→7105, t 98→490 at q=5) are what the artifacts print, and the
+adjudication's honesty qualifiers are present (verdict on map status
+NOW; exact two-part reopen condition in §5; no claim about L526).
+Chain state consumed: CONVERGE HELD all five ATTACK claims and added
+R1/R2/R3 (tier 0); RESOLVE re-ran all seven CONVERGE drivers
+byte-identical (R1 census regenerated from scratch), walked R3's
+algebra, closed the R3 driver's evidence-contract gap with a live
+`--control band` (exit 1, 4,148 violations; 67 (TC)-false rows exposed
+in-band), and recorded ZERO disagreements. The map shelf stays at
+four; `carry_spectrum_order_gaps` remains a route study under g1.
+
+**Fingerprint addendum (computed after all writes):**
+`86506ab09482ba2baf1ab1ed45c31b4e303f2ea1` — the claim-bearing surface
+is the full 154.1 filing wave: the tracked edits (routes coda +
+carry_spectrum tier-language/A1/A2/three-gap-cross-ref + mcld_program
+Frontier dispositions ×3 + relative_phase_wall D1/D2/D3 + the two
+touched evidence indexes + leads/_index + corner_window door index) and
+the untracked new files (the tail_cap_discrepancy_reduction lead page +
+its 5-leg evidence home, the evidence/verify/ keeper home, the three
+R1/R2 drivers with logs/JSONs in the route's evidence/). Battery note:
+full test.sh running session-isolated at token time (writes only to
+node tmp, excluded from the surface — its completion cannot move this
+token); COMMIT reads TEST_EXIT from tmp/battery_1541/test_sh.log.
+From the worktree root via exactly:
+
+```bash
+export NODE_DIR=/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0
+cd "$(git rev-parse --show-toplevel)" &&
+{ git diff HEAD -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}";
+  git ls-files --others --exclude-standard -z -- ":(exclude)/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0/.fractal/main.collatz.g0/memory" ":(exclude)${NODE_DIR%/*}" \
+    | while IFS= read -r -d '' f; do cat "$f"; done; } | git hash-object --stdin
+```

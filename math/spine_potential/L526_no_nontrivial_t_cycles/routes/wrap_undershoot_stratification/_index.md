@@ -29,6 +29,25 @@ m3_corner_pin directory carries the executable m = 3 corner-rung pin
 **Status: open.** Tier-0 throughout; tiers below are read live from
 `math/lemmas.md`.
 
+**Verification standing (independent steward, refuted-as-stated;
+surviving fragments named).** An isolated verify steward's
+fresh-context attack SURVIVED: the three-profile-block deficit
+inequality, the narrow statement that universal corner undershoot at
+m = 92 is false, and both 184-profile walk classifications (368/368
+figures reproduced in a float-free exact rerun; the author exit gate
+flips on mutation). REFUTED-AS-STATED, three surfaces: (1) the page's
+positive-block profile count is NOT L370's word-rung statistic (L370
+counts cyclic maximal blocks of exponent letters >= 2 whose start is
+preceded by a letter 1; exact corner and toy witnesses expose the
+omitted domain) — every "rung" reading below is scoped to the
+profile-block statistic until repaired; (2) the pinned witness script
+does not run from a cold extraction as instructed (hard-coded worktree
+path); (3) the advertised 92-rotation certificate / two-verifier
+record is not preserved in the evidence tree. Repair shapes: restate
+the rung claims in the profile-block statistic or prove the
+dictionary to L370's; rebase the witness script path; either preserve
+or withdraw the 92-rotation record sentence. No tier moves.
+
 ## The mechanism
 
 Rotate the m-block cycle equation to each of its m block starts and

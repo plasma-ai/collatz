@@ -1,0 +1,11 @@
+{
+  "search": {
+    "c_odd_and_3_free": true,
+    "max_c": 199,
+    "start_bound": 4000,
+    "value_box": 30000
+  },
+  "verdict": "NO_PRIMITIVE_COUNTERMODEL_IN_RANGE",
+  "witness_count": 0,
+  "witnesses": []
+}

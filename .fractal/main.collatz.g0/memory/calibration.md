@@ -469,3 +469,111 @@ updated: 2026-07-29T13:41:03Z
   cites only in the safe direction" rule (D2) is now binding prose
   law; it cost one grep to catch and would have cost a refutation
   later.
+
+## 133.1 (the residual-tail decision; first post-pause-window iteration)
+
+- ATTACK **$15.07** (codex, 60.6 min) — AT the sub-$15 alarm line on a
+  decision pose; the alarm discharged by the anchor test's honest
+  answer (the attack itself declared its band table route-(i)
+  aggregation; the genuine novelty is the MOVING modulus + the
+  collapse). Pattern holds: decide-the-class poses price low, the
+  verification chain is the product's engine.
+- CONVERGE overdelivered its most consequential surplus since 2.11:
+  N1–N9 (the universal crossing-collision law generalizing the
+  attack's adjacency bound to ALL pairs; the recycling-mass reduction;
+  the completion-side constant; the analytic instrument) PLUS a
+  recorded SELF-CORRECTION (§15: its own first heuristic refuted, the
+  corrected Mertens analysis is the deliverable — margin ≈ 1.9
+  bits/crossing). On decision poses price CONVERGE as the closer.
+- RESOLVE found TWO real disagreements (N8's unconditional 3-free
+  sentence REFUTED with the exact law; the corner constants refined
+  1.9 → 1.5–1.9) and staged the COMPLETE 18-file promote package with
+  execution-ready hunks — the staged-complete + exact-hunk shape held
+  again. New staging rule folded: stamp real timestamps in staged
+  frontmatter, never TBD (six files needed fill at filing).
+  RESOLVE also caught its own battery cwd/control-flag errata
+  same-step — record the real invocation on evidence _index pages.
+- REVIEW (this seat): own 20-check fourteenth-lineage engine (~5s,
+  trajectory harness + direct enumeration; mutation control flips 2
+  named checks) + 16-file filing + 7 hunks + 3 pool9 adjudications +
+  full map pass + fold; the manifest again made filing mechanical.
+- Salvage-confirm pattern (new): a dead iteration's product re-ran
+  byte-identical THREE independent times (ATTACK S0, CONVERGE §2,
+  RESOLVE §3) — pricing a salvage-confirm leg at ~$3–5 of any seat's
+  budget is right; never re-derive what a digest-verified re-run
+  settles.
+
+## 133.2 (the MCLD wall + collapse; the chain's biggest relay yet)
+
+- ATTACK **$6.30** (codex, 25.8 min) — far under the $18–40 design band;
+  the alarm FIRED and discharged honestly (Leg 1 = textbook machinery +
+  the corpus's own N9 made explicit; the wall = pigeonhole + Mersenne).
+  Pattern now settled: a pose whose theorem leg lands on the WALL branch
+  prices like a repair pose — the wall's value is corpus-internal
+  correction, and the verification chain is where the depth lives.
+- CONVERGE delivered THE BIGGEST SURPLUS OF THE CAMPAIGN: five
+  appended passes (NW1–NW8 incl. the collapse — the iteration's lead
+  finding — plus a self-refutation addendum that found two of its own
+  corrections and a fourth-pass measurement with an in-record
+  overstatement correction). On decide/wall poses price CONVERGE as the
+  closer, always.
+- RESOLVE ~$27 (top of the $15–30 band) and found TWO REAL
+  disagreements (the wrong-phase witness — mandatory correction the
+  whole filing rode on — and the NW6 leastness refutation with a
+  certified replacement). The staged-complete + exact-hunk manifest
+  held again: five hunks, every OLD block unique, zero filing friction.
+  LESSON (new): when a chain seat sharpens a constant, its verifier
+  must test LEASTNESS, not just sufficiency — CONVERGE's own controls
+  never probed the sharpened value's minimality and RESOLVE caught it.
+- REVIEW ≈ $20 to the fold (band $30–50, under): the audit engine
+  (fifteenth lineage, fresh cells, 2.3M tails) + 3-file filing + 5
+  hunks + map edit + 3 pool10 annotations + 2 debt bookings + gates.
+  My own engine's first run failed 5 of MY OWN checks (floor-vs-round;
+  an underpowered log bracket) — audit-honesty cost ~$1 to repair, and
+  the record keeps the miss. Display-gate caught ONE offense in my
+  filed page (a truncated 1.2812 without ellipsis) — the
+  printed-decimal law now has a third observed instance; add "run
+  `tools display-gate` before staging any page with decimal displays"
+  to RESOLVE's checklist.
+- pool10 pace: lots 1–3 delivered by ~$73 of $250 (~$24/lot, at pool9's
+  pace); four-lot docket tracking under cap.
+
+## 133.3 (the clause-2 adjudication; the crew unblocked)
+
+- ATTACK **$17.51** (codex, 54.7 min, after one exit-143 retry whose
+  first attempt was unpriced) — inside the $18–40 design band at its
+  floor; a decide-the-class pose priced true and the novelty facts were
+  honest (elementary obstructions, content in the application).
+- CONVERGE overdelivered AGAIN (the §3 collapse-criterion finding + §8
+  composition forcing are the iteration's lead product; it also
+  archived a dead exit-143 predecessor seat correctly); RESOLVE found
+  two real strengthening repairs (the honest forcing charge; the
+  display-law defect in drafted AND filed digits) and closed two of
+  CONVERGE's open remainders — the staged-complete + exact-hunk shape
+  held (every OLD block applied; two needed live-wrapping re-anchors,
+  the known 2.15-lesson class).
+- REVIEW ≈ $30 to the fold (band $45–70, under): the audit engine
+  (sixteenth lineage, 24/24, ~2 min compute) + the heaviest
+  grade-correction filing yet (mcld 6 surfaces + L620 8 surfaces +
+  padic + universal_ladder + map ×2) + 4 engine installs + gates.
+  Two exit-143 events hit the detached chain (ATTACK try 1, CONVERGE
+  seat 1) — both recovered by retry/archive; the chain's
+  archive-never-adopt discipline held under real seat deaths.
+- Pricing note: a REVIEW that executes a grade correction plus a
+  claim-statement repair wave prices at $30–50 when RESOLVE stages
+  exact hunks; the double-landing band $45–70 was over-provisioned
+  this time because the manifests were execution-ready.
+
+## Iteration 154.1 observed (recorded rows)
+
+- PREPARE $2.5 · SYNC ~$1.6 · PLAN ~$4.9 · ATTACK (codex, design-shaped
+  adjudication pose) in the $15–30 band · CONVERGE (opus) chain-walk +
+  three new results, in band · RESOLVE (fable-5, detached) ≈ $16 /
+  ~75 min (plan window $15–30 ✓; staging-heavy as planned — full-chain
+  verification + control-gap closure + filing package fit one seat; no
+  compute beyond seconds-scale exact toys) · REVIEW heavy filing
+  (manifest execution + relative_phase_wall docket + keeper leg +
+  memory) — read actuals from the meter at COMMIT.
+- Pattern held a third time: the detached chain overdelivers new
+  mathematics on top of verifying (CONVERGE's R1/R2/R3); price CONVERGE
+  with new-work headroom on design-shaped poses.

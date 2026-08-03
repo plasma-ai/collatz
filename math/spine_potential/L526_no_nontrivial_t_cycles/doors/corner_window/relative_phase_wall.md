@@ -15,7 +15,10 @@ desc: |
   Survives the all-block-profiles union (Vandermonde) and the
   non-wrapping restriction (an m = 2 split closes that crack; the
   canonical 92-block partition does not). Carries a one-sided
-  translation-invariance pre-filter. Tier 0, rungs per result.
+  translation-invariance pre-filter. Tier 1: survived independent
+  fresh-context adversarial verification whole (isolated verify
+  steward, refutation-failed); the tier-1 standing rests on the
+  parent countersign; rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T10:40:54Z
@@ -28,12 +31,44 @@ updated: 2026-07-31T10:40:54Z
 
 ***
 
-**Tier: 0 (author-recorded).** Rungs are stated per result below; no
-verification tier is asserted anywhere on this page. Results 1–3 are the
-2.15 ATTACK's, re-derived independently at CONVERGE; results 4–7 are
-CONVERGE's own extensions. Every result on this page is *elementary* —
-the value is that the demand's whole instrument family is closed exactly,
-at the corner's own constants, rather than heuristically at a toy prime.
+**Tier: 1 (survived independent fresh-context adversarial
+verification; the standing rests on the parent countersign).** The
+whole page — the determinant/containment argument, the strengthened
+epsilon certificate Delta > 2^(A-74) + 2^(A-100) with
+w < A - 100 closing the W6 non-wrapping crack, the Fourier
+normalization, and the (7,5) exemplar figures — survived an isolated
+verify steward's refutation attempt whole (refutation-failed; the
+report re-established the load-bearing inequalities with a fourth log
+decomposition and exact rational tails, reproduced the 32,444
+signed-state triples / 31,939 residues / zero in-window residue count
+directly modulo the quoted prime by a different algorithm, and
+confirmed the modulus-fidelity sensitivity leg). The steward noted the
+older W6f evidence leg is insufficient IN ISOLATION — the strengthened
+certificate, separately stated on this page, is the load-bearing leg.
+The two graders, named: (1) the isolated verify steward
+`main.collatz.g0.verify_pool9` (Lot 2 of its pooled docket — the
+refutation-failed-whole verdict above); (2) the countersigning parent
+`main.collatz`, whose non-author countersign (its audits ledger,
+"Countersign — g0's relative_phase_wall tier-1 booking (pool9 Lot 2)")
+is the act the tier-1 assertion rests on — the assertion is never the
+author's. Durable attribution: the verified page state is frozen pin
+`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the verification vehicle is
+`main.collatz.g0.verify_pool9` (report
+`.fractal/main.collatz.g0.verify_pool9/report/report.md`, Lot 2;
+decisive harness
+`.fractal/main.collatz.g0.verify_pool9/harness/lot2_relative_phase_wall/audit.py`).
+Evidence-coverage note, per the countersign: the steward harness's only
+negative control acts on the hit side and never exercises the
+avoid-side epsilon leg the booking leans on; the countersign's disjoint
+epsilon re-derivation is adopted as the keeper leg
+`evidence/verify/relative_phase_wall_epsilon_keeper.py` (terminal
+`RPW_EPSILON_KEEPER_OK`, exit 0; discriminating control
+`--control eps73` exits 1).
+Rungs are stated per result below. Results 1–3 are the 2.15 ATTACK's,
+re-derived independently at CONVERGE; results 4–7 are CONVERGE's own
+extensions. Every result on this page is *elementary* — the value is
+that the demand's whole instrument family is closed exactly, at the
+corner's own constants, rather than heuristically at a toy prime.
 
 ## Setting
 

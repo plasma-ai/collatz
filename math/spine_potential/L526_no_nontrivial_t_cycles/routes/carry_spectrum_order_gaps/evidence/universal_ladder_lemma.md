@@ -2,22 +2,38 @@
 name: spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma
 title: 'Candidate proof: exact universal ladder below cap pressure'
 desc: |
-  Author-produced candidate elementary proof (tier 0, audit pending)
-  that the normalized carry spectrum below the first cap
-  B = min(B_H, B_L) is the universal ladder U ∩ [0, B) independent
-  of (A, K), with the corner corollary: eight explicit universal
-  rungs sit between every live corner target and the cap, so the
-  one-sided window shape at every live target is completion-blind.
+  Candidate elementary proof (tier 1: survived its independent
+  fresh-context adversarial audit whole — verify pool 10 lot 1, root
+  countersign, booked at the completion merge) that the normalized
+  carry spectrum below the first cap B = min(B_H, B_L) is the
+  universal ladder U ∩ [0, B) independent of (A, K), with the corner
+  corollary: eight explicit universal rungs sit between every live
+  corner target and the cap, so the one-sided window shape at every
+  live target is completion-blind.
 tags: []
 sources: []
 created: 2026-07-31T19:46:03Z
-updated: 2026-07-31T19:46:03Z
+updated: 2026-08-01T06:05:00Z
 ---
 
 # Candidate proof: exact universal ladder below cap pressure
 
-Tier-0 lead evidence only.  This is an author-produced candidate elementary
-proof, not a claim of record and not an independent audit.
+Tier-1 lead evidence: a candidate elementary proof that survived its
+independent fresh-context adversarial audit whole. Not a ledger claim of
+record (no L-id); consumption from outside the authoring subtree follows
+the tier law.
+
+**Pooled verification, verdict of record (merged bytes, `verify_pool10`
+lot 1, the docket's anchor; root countersign C49EF5CD):
+REFUTATION-FAILED — survived whole** (disjoint keeper harness, 105 cells,
+exact corner margins, all eight rungs; consumed premises L2 (tier 2) and
+L369/L370/L371 (tier 1), no load-bearing tier-0 citation; the corner line
+`T > t_0` is a harmless non-load-bearing strengthening of the sufficient
+`T ≥ t_0`). Consequence of record: the shape layer is decision-empty at the
+demand and decision content migrates to the DISPLACEMENT layer. Tier
+motion 0→1 booked at the completion merge (this edit). The steward's
+noted repair is executed: the author engine now refuses `python3 -O`
+(its `assert` gates are load-bearing under the ordinary invocation).
 
 ## Statement
 

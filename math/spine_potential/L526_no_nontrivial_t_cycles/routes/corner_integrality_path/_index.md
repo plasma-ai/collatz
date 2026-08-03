@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-29T05:23:09Z
+updated: 2026-08-01T05:57:00Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/corner_integrality_path
@@ -231,6 +231,40 @@ navigation, never standing.
    the floor raise, same hypotheses, though the raise buys a
    strictly stronger artifact; the census bracket undercuts both
    (its accounting on the sibling map and the door's amended bar).
+   The from-below branch of the window kill is now governed by an
+   exact law and a narrowed sector: L620's survival-density law
+   prices every bounded-depth cylinder cut (sigma_1/sigma_2 as
+   certified brackets and sigma_3 one-sided with exact tail 5/2^51
+   per the row's pool-verified repairs; 46 sigma_2 ~ 7.2 and
+   46 sigma_3 <= 3.05 both survive via the brackets' outer ends,
+   no crossover at the computed depths, and the killed density —
+   now read as the alpha-test pass mass, an upper bound for the
+   certified firing mass — is r-independent, so depth never changes
+   the census growth exponent), and the crossing-language sector of the
+   full_window door's route (ii) is reduced to the moving-conductor
+   decay obligation (the corner_window door's
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/moving_cofactor_saturation_wall|moving_cofactor_saturation_wall]]
+   and
+   [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]
+   pages: saturation below the bar, the rotated vector one
+   divisibility) — and that obligation now has a door program with
+   a fixed bar
+   ([[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/mcld_program|mcld_program]]):
+   its old completion-side multiplicity clause is false as posed
+   (occupied fibre forces C >= L/M; the order-hypothesis repair
+   fails on an explicit injective family), the ~1.5-1.9
+   bits-per-crossing margin was an instrument artifact, and above
+   r_2 = ceil((2A-K)/8) the completion count is a 0/1 indicator —
+   the whole crossing-language sector is one interval-avoidance
+   count for the moving-modulus tail target, one empty band anywhere
+   in [r_2, floor(K/3.5937)] (~1.44e18 admissible bands) killing
+   every corner cycle the bar admits (lambda < K/r at the chosen
+   band; K/r_2 = 3.686763...), with the start-side moment clause
+   replaced at the fixed bar by collapse universality — the exact
+   per-prefix criterion holding at every start of the chosen band —
+   after the moment was adjudicated under-quantified as posed and
+   measured lossy by up to 3.89e11x against the criterion population
+   on exact toy cells.
    Any purchase closes m = 92 outright; the residue is the in-tree
    theorem swing. The residue thread is also ROUTE-UNIQUE: the
    moving-modulus geometric-sumset OR-route beside it (the
