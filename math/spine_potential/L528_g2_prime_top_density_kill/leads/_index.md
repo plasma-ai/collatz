@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-03T15:14:44Z
+updated: 2026-08-03T18:53:24Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -82,7 +82,10 @@ machine-excludes every seed up to 10^6. LEMMA M: bounded square period in xi
 transports to bounded repetition demand in mu(xi), so THEOREMs A/E/V are
 provably silent there. THEOREM W: the regular paperfolding word has all
 square periods <= 7 (self-contained), so mu(pf) is a 2-automatic aperiodic
-admissible code beyond the whole repetition mechanism with exact seed
+admissible code with the repetition-demand mechanism (THEOREMs A/E/V)
+provably silent on it — though the equal-factor collision face fires on it
+(E = infinity), so the page has no completed target off the collision
+face — with exact seed
 -269/115 - (2/27) T_pf(128/243), T_pf(z) = 1/(1+z^2) + z T_pf(z^2): the
 corrected NSP target is nonempty and named, and the truncation route to it
 provably fails, leaving an exact Pade order/height bar. All candidate/tier 0.
@@ -104,6 +107,28 @@ can cross arbitrary finite thresholds. Thus H2 forces no density,
 skipped-mass, run-length, or one-sided slope law at the depth/gap
 ledger level. Escape needs the cofactor, S-unit, or
 word-arithmetic lane; any bank consumer must spend the plus sign.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling/]]: The equal-factor collision face in one inequality: a realizer of a
+steady-drift depth word with equal length-M factors at s < t obeys
+N_{t+M} <= log2((n+1)e^2) + D_t log2 3 (Proposition F). The
+escape-time complexity floor, the repetition law, and the two-sided
+repeat-excess theorem are this one face; the two-sided form is an
+identity with the one-sided form (no second prime channel). The
+conversion lemma p_w(N) <= 4 p_d(ceil(N/3)+1) makes the kappa_*
+depth-coordinate floor a formal consequence of the parity-coordinate
+B2 at A = 3. The firing functional E(d) names the face's exact reach
+{E = infinity}; for the (1/2,1/2)-Bernoulli reference measure
+E(d) < infinity a.e., so the face prices out and cannot close P5 at
+any sharpening of its constants. On the pair-balanced stratum the
+recurrence threshold is exact (7/(2c), c = (5 log2 3 - 7)/2) and an
+explicit aperiodic pair-balanced germ d* has E(d*) finite with both
+ends exact in log2 3 — a proved silence witness replacing the mu-null
+language. The weld identity RC1 collapses the whole block-power
+repetition board (A, E, Z, Z', V) into the face — each fires only
+where E = infinity — and the collapse is strict (the paperfolding
+germ). The Thue-Morse optimum: excess
+exactly ((35 - 15 log2 3)/2) R on the one-sided 2R-window at 3R.
+All tier 0 (author-recorded); prior-art reading owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/complexity_lane_closure/_index|complexity_lane_closure/]]: Candidate pricing theorem (routing brick): a complexity cap on realized residual words below the firing threshold is equivalent to the stratum kill itself — vacuous-or-exclusion through the filed firing condition — so no complexity upper-bound engine serves the stabilization door's out-(ii) lane below the kill's own strength; quantifier audit clean, independent adversarial audit owed.
 
@@ -140,6 +165,14 @@ subsum classification -- now probed: plus/pure-plant split and twin
 emptiness survive exhaustively; the crude rule "degeneracy implies
 planted" is false with witness; open refinement = monomial-equality
 stratification.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/esteady_coset_minimum/_index|esteady_coset_minimum/]]: Dead lead (anti-re-buy record): transposing the windowed
+coset-minimum geometry of the center gate to the E-steady anchors
+dies at the one-coset collapse — the <2>-coset space mod 3^D is a
+SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
+for every k. Consistent with L557(c) (tier 1). Reopens only on a
+genuinely different conductor family (a modulus at which <2> has
+index > 1 and the anchor stream actually cuts cosets).
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped above by
 (2/(x_r0+1))*sum 2^{-R_j} in the slope excess R of the reset-toll
@@ -258,6 +291,23 @@ three-rung pump; a rung-8/9 residue survives, evidence inlined);
 link 6 is specified to Yu's Theorem 1.5 windowed band-count, with
 the profiles' dimension sum as the effectivity regime gate.
 
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/_index|ledger_census_power_saving/]]: Lead: the per-window census upgrades the FORCED convergent ledger from
+exponent 1 to a power saving — on every divergent positive T-orbit,
+sum_j (2^{N_j}/3^{D_j})^s < infinity for every s > delta2, where
+delta2 = 138/139 is the sharp Chernoff exponent at the dossier's own
+parity threshold (the recorded 199/200 is a nats-to-bits rounding).
+Carried by MASTER (L10(a')/L115(i), tier 1) + FLOOR (L683, tier 1) only
+— it does not consume L647's tier-0 FORCED-PACKAGE bank. Strictly
+stronger than the envelope/profile-sieve reading: it excludes ledger
+words with no envelope at all. In the band coordinate: no divergent
+positive T-orbit is band-locked at any c < 139/138, in any grammar.
+STRONGEST CONSEQUENCE (KS-LEDGER section): runs inject into block values
+by maximality alone, so sum_j j R_j 2^{-j} <= 3.43e8 absolutely on every
+divergent positive T-orbit — L565's CONCLUSION, unconditionally and with
+no L565 hypothesis, retiring its five-clause financing schema as a route
+to its own target. Tier 0, author-recorded; c = 2 survives, no kill
+language, no shell moves.
+
 [[spine_potential/L528_g2_prime_top_density_kill/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer/]]: Statement-work lead: one rigidity jaw held (divergent orbits have
 irrational generating functions) beside published Mahler/holonomic
 rationality dichotomies; the missing jaw is a second 3-structured
@@ -359,14 +409,14 @@ non-transport. The transfer consumption restates the residual as
 one firing statement with a single named gap (G-W1). Repaired at
 4.11 (see the verification record).
 
-[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): four published-frontier facts
-for grading divergence-side leads. (a) Reciprocal sums along
-divergent trajectories: unposed/unproved before the Garcia–Tal
-window bound. (b) Krasikov–Lagarias systems: global x^0.84
-starter-density only, no per-orbit content. (c) Backward-tree
-ancestor exponents [1.302053, 1.358386] (1995), no per-block
-refinement since. (d) No published even-step product law along
-divergent windows.
+[[spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead (anti-re-buy record): six published-frontier facts
+for grading divergence-side leads. (a) Reciprocal sums on
+divergent trajectories: unposed before Garcia–Tal. (b)
+Krasikov–Lagarias systems: global x^0.84 starter-density only.
+(c) Backward-tree exponents [1.302053, 1.358386], no refinement
+since. (d) No even-step product law. (e) No waiting-time/stall
+theorem; trace: Rozier LBH §5(ii). (f) Ones-ratio: published
+lim inf >= log_3(2) only; the Lopez-Stoll equality is unpublished.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a
@@ -387,7 +437,12 @@ space into word complexity, where a measured density wall pinches
 the corner against NT. A density-2/9 candidate c survives the
 100,275-letter census with S0=906, but the proposed infinite
 inventory proof has a false gap-sum lemma. It is finite evidence,
-not an infinite law-affordable member.
+not an infinite law-affordable member. THEOREM V (candidate): the
+varying-pattern fixed-point form of the law -- any occurrence
+sequence with qL_sigma - D_sigma log2 3 - rho_j -> infinity forces
+infinite binary support; overlap-free codes (Thue-Morse, excess
+>= 5b/2 at b = 2^m) are INSIDE the reach, and the honest dividing
+line is bounded repetition demand, not bounded exponent.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
@@ -413,6 +468,26 @@ a THEOREM lands: no all-odd tail is eventually constant depth 2
 (-1 in <8> mod 3^v kills the digit window). The capital ledger
 toward (H) is refuted as stated; the periodic bridge is
 corrected to the reduced conductor M_pi; successor filed.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: The E-steady residual as an exact return system, with its obstruction
+record and instrument fences. The steady-drift automaton kill (P5): no
+positive z-orbit keeps d_j = v2(z_j) in {2,3} under
+z -> ((3/2)^d z + 1)/2 forever; block identity 3^d u + 1 = 2^{d'+1} u'
+with eight exact CRT residue classes; the cylinder-lift criterion
+(realizer iff lifts eventually zero) and the Phi-equivalence (kill iff
+Phi_j -> infinity on every binary code), unconditional at the
+confinement lead's tier-0 candidate standing. The uniform-waiting-time
+lock is false: the steering family 2^J,3 buys r free depth-two zero
+lifts by the exact law run = floor(v2(z+4)/3); the level-K census
+prices the true worst case Theta(K). The constant-depth run calculus
+reformulates the kill as an infinite alternating 2-adic valuation
+chain. A seven-wall instrument board: deficit sign, fixed 2-adic
+horizon, measure/dimension, 3-adic finite memory (generalized by the
+odd seed decoder), fixed-prime affine/CRT, finite-fiber adaptive
+congruence, equal-factor collision. The two-shell weld tau_j = H_j
+identifies germ-side lifts with seed-side digit packets; Theorem W
+reads P5 as a conserved-offset window mod 4 (exact reformulation,
+vanishing on the ghost). All candidate/tier 0; prior-art reading owed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/tube_cap_refinement/_index|tube_cap_refinement/]]: Lead: the band grammar forces a translated-tube anchor language
 whose entropy is capped by exact count -- A_300^10000 < 2^2358300

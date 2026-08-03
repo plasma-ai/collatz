@@ -33,8 +33,6 @@ family `0^ceil(3r/2)1^r00`.
 
 [[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence/requirements.lock|requirements.lock]]: ...
 
-[[g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count/evidence/wave_minima_probe_output/_index|wave_minima_probe_output/]]: ...
-
 ***
 
 Quick rerun from the repository root:
