@@ -13,12 +13,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-07-31T11:25:00Z
+updated: 2026-07-31T18:53:14Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census
 
 [[spine_potential/L527_g1_tower_kill/routes/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/evidence/_index|evidence/]]: Exact-integer driver for the carry-seed alignment recurrence section:
+main.py runs carry_seed_recurrence_laws.py (LEMMA Z closed form +
+append recursion + carry identity + sign law exhaustively on all
+32,767 words of length <= 14; boundary and nested transfer laws,
+positive-term hit recurrence, and the valuation law on the full pd
+stream of seeds 1..4095 -- 54,423 boundary pairs, 42,682 nested
+pairs), then requires each of the three named mutation controls to
+exit nonzero. Stdlib only; exit 0 = green.
 
 ***
 
@@ -154,3 +163,276 @@ bits must freeze (tracking) against the least representative must grow
 `c = 0`). Ghost: the [[g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]
 ghost has no forecast (no cylinder identity feeds it). Creature: outside
 the H1 antecedent. Twin: rides `x − 1`, divergence-side only.
+
+## The carry-seed alignment recurrence (exact and total; 3.17)
+
+**Tier 0 (author-recorded), composed at tier 0 on this front's own
+chain; every rung inline — no clause is promoted by its author.** This
+section makes sub-problem 2's "discrete hit recurrence" exact, and
+records the wall its counting reading dies on. Coordinates are cited
+from [[g1_tower/L601_tape_infinitude_form/_index|L601]]'s ledger row
+(cylinder ledger `2^N x_N = 3^{O_N} n + C_N`, seed
+`ν(w) = lim(−C_N 3^{−O_N})`); [[g1_tower/L577_anchor_clearance_reduction/_index|L577]]
+(tier 1, read live) carries the H1 schedule in TENDING form; L379's
+THEOREM U (tier 1, fenced to the hop identity) is quoted from L601's
+card. For a finite word `u`: `o(u) = Σu_j`, odd carry
+`K(u) = Σ_{j<|u|} u_j 2^j 3^{o(u_{>j})}` (so
+`C_{t+h} = 3^{o(u)}C_t + 2^t K(u)`, `K(1^L) = 3^L − 2^L`).
+
+**LEMMA Z (Candidate proof).** With the **zero carry**
+`K₀(u) := Σ_{j<|u|} (1−u_j) 2^j 3^{o(u_{>j})}`:
+`3^{o(u)} = K(u) + 2^{|u|} − K₀(u)`; equivalently the segment defect
+`δ(u) := 3^{o(u)} − K(u) − 2^{|u|}` satisfies `δ(u) = −K₀(u)`, with
+append recursion `δ(u0) = δ(u) − 2^{|u|}`, `δ(u1) = 3δ(u)`, `δ(∅) = 0`.
+Hence `δ(u) ≤ 0` always, with equality **iff** `u = 1^q`. *Proof.* Put
+`f(u) = 3^{o(u)} − K(u)`; `K(ua) = 3^a K(u) + a2^{|u|}` gives
+`f(ua) = 3^a f(u) − a2^{|u|}`, so `δ(u0) = δ(u) − 2^{|u|}` and
+`δ(u1) = 3δ(u)`; unrolling deposits `−2^j` at each zero position,
+tripled once per subsequent one — exactly `−K₀(u)`. ∎
+
+**The window law (Candidate proof).** For a forced all-odd window
+`w_t…w_{t+L−1} = 1^L`, with target centre
+`A(t) = −(C_t + 2^t)3^{−O_t} ∈ Z₂`:
+`ρ_{t+L} = A(t) + 2^{t+L}3^{−O_{t+L}}`, hence
+`3^{O_t}ν(w) + C_t + 2^t ≡ 0 (mod 2^{t+L})`. The `+2^t` is
+load-bearing: it cancels the `−2^L` inside `K(1^L)` — the `+1`'s
+sign-site in this instrument. **Fence, load-bearing, do not delete:**
+`A(t) ≡ ρ_{t+L} (mod 2^{t+L})`, so the window's "forced class" IS the
+ordinary parity cylinder of the prefix through `t+L`; `ν ↔ w` is a
+bijection, so this congruence holds for every word and **excludes
+nothing** — any use of it as a cost must supply an independent
+restriction on the class.
+
+**The transfer law, total on the pd stream (Candidate proof).** For
+forced windows `(t,L)`, `(t',L')` of one word, `t < t'`:
+(i) *boundary* (`t' = t+L+h`, `h ≥ 1`, gap word `v`):
+`A(t') = A(t) − 2^{t+L}3^{−O_{t'}}K₀(v)`;
+(ii) *nested* (`t < t' ≤ t+L`): `A(t') = A(t)` exactly. *Proof.* For
+`u = w[t:t']`, `A(t') − A(t) = 2^t 3^{−O_{t'}} δ(u)`; in (i)
+`δ(1^L v) = 2^L δ(v) = −2^L K₀(v)`; in (ii) `δ(1^{t'−t}) = 0` by
+LEMMA Z's sign law. ∎ **Totalisation corollary:** `IsPd` (L527's
+statement module) is a predicate on every time and H1 quantifies over
+pd TIMES; along the full pd stream the centre is constant inside each
+odd run and moves only across run boundaries (on seeds 1..4095: 42,682
+nested against 54,423 boundary consecutive pairs — a law stated only on
+anchors does not visibly cover the horn's quantifier).
+
+**The hit recurrence, positive-term (Candidate proof).** With
+`H = (y_t+1)/2^L`, `H' = (y_{t'}+1)/2^{L'}`:
+(i) boundary: `2^{h+L'}H' = 3^{L+b}H + K₀(v)` — every term positive;
+(ii) nested: `H' = 3^{t'−t}H`. The one-hop case `v = 0^g` is L379's
+THEOREM U verbatim (`K₀(0^g) = 2^g − 1`) — an identification, not a new
+law. **Valuation form** (both windows at exact depth, so `H, H'` odd):
+`L' = v2(3^{L+b}H + K₀(v)) − h`; hence along the pd-anchor stream H1's
+TENDING horn is exactly `v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞` — the
+horn in a currency that does not freeze at tape exhaustion. This is an
+**equivalent formulation, not a reduction**.
+
+**Integer specialisation and the wall (Candidate proof).** For
+`ν(w) = m ≥ 1` and `N ≥ bit_length(m)` the least representative is `m`
+itself: every refinement lift is 0 and the forced classes are the
+nested cylinders of one integer (measured: 102,857 post-exhaustion
+pd-anchor windows over seeds 1..8,191, 94,666 zero-refinement
+transfers, no exceptions; the adaptive quotient keeps moving — seed
+6375 has consecutive pd anchors `(t,L,H) = (27,11,1)`, `(42,6,519)`
+with `(h,b,K,K₀) = (4,1,2,15)`, exact balance
+`2^{10}·519 = 3^{12} + 15`). **The recurrence is an identity system
+satisfied by every parity word; on an integer seed its class stream
+freezes; it therefore excludes nothing on its own.** The reading "one
+class of index `2^{L−O(1)}` per window, so cofinal hits are too costly"
+is DEAD — this walls the raw counting bridge, not a future theorem
+controlling the adaptive quotients. The sharpened demand and the
+family-level pre-kill live on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+bar block.
+
+**Evidence.** [evidence/main.py](evidence/main.py) — LEMMA Z
+exhaustively on all 32,767 words of length ≤ 14; boundary + nested
+transfer, positive-term hit, and valuation laws on the full pd stream
+of seeds 1..4095 (54,423 boundary + 42,682 nested pairs); three named
+mutation controls must fire. Verification state: attack chain 3.17
+(two detached fresh-context passes + attached audit, audits.md 3.17 in
+the owning front's memory — a rung confirmation, never a tier).
+
+## The toll-transfer seed-lift law and its reach
+
+**Tier 0 (author-recorded), composed at tier 0 on this front's own
+chain; every rung labelled inline — no clause is promoted by its
+author.** This section records the seed-lift upgrade of the hit
+recurrence, the two-word family kill it powers, the parametric wedge at
+its honest rung, and the deficit criterion that measures the
+instrument's reach past both.
+
+**The law ([[g1_tower/L604_toll_transfer_seed_lift/_index|L604]], the
+card of record; Candidate proof).** Let `M ≥ 1` realize a parity prefix
+which at time `t` has an odd run of EXACT length `L`, then a boundary
+word `v` of length `h ≥ 1` with `b` ones (so `v` starts with `0`), then
+an odd run of depth `≥ L'`. With `A = h + L'`, `D = L + b`, the boundary
+zero carry `K₀(v)` (LEMMA Z's coordinates above), and
+`r = [−3^{−D}K₀(v)]_{2^A}` (least nonnegative residue; odd, so
+`r ≥ 1`): writing `T^t(M) + 1 = 2^L H` (`H` odd), there is an integer
+`k ≥ 0` with
+
+    H = r + k·2^A ,    3^{O_t}M = 2^{t+L}(r + k·2^A) − C_t − 2^t   exactly,
+
+hence every positive prefix realizer obeys
+`M ≥ (2^{t+L}r − C_t − 2^t)/3^{O_t}`. In one line: this is the bridge's
+THEOREM N1(1)
+([[spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]])
+with the rent floor `H ≥ 1` upgraded to `H ≥ r` — the gain is `log₂r`
+bits, `≥ g` on toll-active windows. The sign-site is
+`K₀(0^g) = 2^g − 1`: the hop identity's `+1` enters this instrument
+exactly there — the same `+1` the window law above spends as the
+`+2^t`. Only `2^A | 3^D H + K₀(v)` is used, so depth `≥ L'` suffices —
+the second run need not be exact; and N2's toll congruence and the
+positive-term hit recurrence above are the SAME identity, not two. The
+law passes
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+PRE-KILL box by escape (i) — the archimedean-vs-2-adic rent floor
+against the growth law, the same escape N1(1) uses — and consumes
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]] at tier 1
+only. The lift dichotomy (`H < 2^g` iff `r < 2^g` and `k = 0`; `k ≥ 1`
+forces `H > 2^A`), the adjacent-gap lemma (double inactivity of
+adjacent gap windows forces `3^d ≡ −1 (mod 2^{d'})`, impossible mod 8
+for `d' ≥ 3` — so at least `⌊m/2⌋` of every `m` consecutive candidate
+gaps are toll-active, a statement across alternative gap completions,
+NOT along the windows of one orbit), and the primary evidence legs live
+on L604's card.
+
+**The family kill
+([[g1_tower/L605_toll_selected_subcritical_family/_index|L605]];
+Candidate proof, family scope).** For `c ∈ {0, 2}` and every
+`d₀ ≥ 24`: `d_{i+1} = ⌈4d_i/3⌉`, `G_i = ⌈d_i/4⌉ + c`, and `g_i = G_i`
+if `r_{G_i} ≥ 2^{G_i}`, else `G_i + 1` (the adjacent-gap lemma makes
+the fallback active). The word `w_c = 1^{d₀}0^{g₀}1^{d₁}…` has every
+anchor pd with `Q_i = 3d_{i+1} − 2g_i → ∞` (L577(E)'s eventually-always
+TENDING form — the repaired horn, never the weak unbounded form), DIV*,
+sub-critical margin `⌊O_i log₂3⌋ − t_i − d_i → +∞`, toll-active density
+exactly one, and `R_N → ∞` — **no nonnegative integer realizes `w_c`**.
+Scope honesty, verbatim: a TWO-WORD kill, not a region — it does not
+force toll activity on an arbitrary sub-critical H1 schedule and does
+not clear the rank-1 door's universal bar. What earns the record: it is
+the first instrument to beat the CLOSED archimedean channel inside the
+sub-critical region — the family is provably not super-critical
+(`limsup(−δ̂) ≤ 29` for ATS0, `≤ 55` for ATS2), so the bridge's THEOREM
+R2 cannot kill it, and on the named instance (ATS0 at `i = 29`) the
+archimedean floor N1(1) is `−469` bits — dead, exactly as N1(3)
+predicts — while the toll floor is worth `≥ 25,742` bits (ATS2: `−411`
+against `≥ 25,802` at the same index). The sub-critical margin is
+genuinely tiny (`3log₂3 − 19/4 ≈ 0.00489` per unit `d_i`), the exact
+inequality first bites at `i = 20` (ATS0) / `23` (ATS2), and `δ̂` is
+not monotone early; the selector's `g+1` fallback is never taken in 30
+checked blocks, so the adjacent-gap lemma's role in the family is
+proof-only.
+
+**The parametric wedge (Proof sketch with named gaps — DOWNGRADED from
+Candidate proof; consume at no higher rung).** For rational `(R, β)`
+with `α/(1+β) < R < α − β` (`α = log₂3`; the wedge is nonempty exactly
+for `0 < β < α − 1`, and `R > 1` follows), the same construction is
+designed to kill every schedule `d_{i+1} = ⌈Rd_i⌉`, `g_i` adjacent to
+`⌈βd_i⌉`. The wedge algebra is correct and all five asymptotics
+re-derive and hold: score increment `→ 3R − 5 − 2β < 0`;
+`log₂(A_{i+1}/A_i)/d_i → 1 + β − α < 0`; `O_i/d_i → 1/(R−1)` and
+`Σg_j/d_i → β/(R−1)`; margin `→ (α − R − β)/(R−1) > 0`;
+`log₂(F_{i+1}/F_i)/d_i → R(1+β) − α > 0`; the point `(4/3, 1/4)` is
+certified by `3^{12} > 2^{19}` and `2^5 > 3^3`. The rung is a
+DOWNGRADE because two quantifiers are not discharged: (a) "for all
+sufficiently large `d₀`" is never made effective — the ATS instance
+needs `d₀ ≥ 24` precisely because two displays of the derivation need
+`2g_i + 2 ≤ d_i`, no analogue is stated for general `(R, β)`, and near
+the wedge boundary the required `d₀` blows up unbounded; (b) DIV* is
+asserted through an explicit constant (`2^{d_i+g_i}/3^{d_i} < 1/2`)
+that holds for general `(R, β)` only eventually — the early blocks
+where the gauge may rise are unhandled, which is exactly what the `d₀`
+quantifier was meant to absorb. Neither gap looks fatal; both are
+bookkeeping the ATS instance already demonstrates; closing them
+upgrades this row, and nothing downstream of the ATS0/ATS2 instance
+moves.
+
+**The toll-corrected deficit criterion (Candidate proof).** For an
+infinite word `w = 1^{d₀}0^{g₀}1^{d₁}…` put `Λ_i = 3^{O_i} + C_{t_i}`,
+`δ_i = ⌊log₂Λ_i⌋ − t_i − d_i`, `δ̂_i = ⌊O_i log₂3⌋ − t_i − d_i`,
+`r_i = [3^{−d_i}(1 − 2^{g_i})]_{2^{g_i+d_{i+1}}}`, `ρ_i = ⌊log₂r_i⌋`.
+
+> If `δ̂_i ≥ 0` infinitely often and `ρ_i − δ_i → ∞` along those `i`,
+> then `ν(w) ∉ Z_{≥0}`: no nonnegative integer realizes `w`, and
+> `β(N) → ∞`.
+
+*Proof (four lines, from the law).* The law gives
+`3^{O_i}M + C_{t_i} + 2^{t_i} = 2^{t_i+d_i}H_i ≥ 2^{t_i+d_i}r_i` for
+every positive realizer. `M ≥ 0` gives
+`3^{O_i}M + C_{t_i} + 2^{t_i} ≤ (M+1)(3^{O_i} + C_{t_i} + 2^{t_i})`,
+and `δ̂_i ≥ 0` gives `2^{t_i} ≤ 3^{O_i}`, so that bracket is `≤ 2Λ_i`.
+Hence `log₂(M+1) ≥ ρ_i − δ_i − 2`. Unboundedness kills every fixed
+`M`; applied to `M = R_{N_i}` (`R_{N+1} = R_N + ε_N2^N`) it gives
+`R_N → ∞`. ∎ Placement: the SUB-CRITICAL-SIDE COMPANION of the
+bridge's THEOREM R2 — R2 kills `limsup(−δ_i) = +∞` (the super-critical
+wedge); this kills `limsup(ρ_i − δ_i) = +∞` where R2 is silent and
+N1(3) makes the archimedean floor vacuous. It CONTAINS L605's
+conclusion: the wedge condition `R(1+β) > α` is exactly "the
+guaranteed `ρ_i ≥ g_i` beats `δ_i`". Pre-kill: escape (i), unchanged
+from the law.
+
+**Measured reach (Computational evidence; the probe below).** `ρ_i` is
+essentially saturated at its modulus — `ρ_i/(g_i + d_{i+1})` on the
+measured tails is `≥ 0.9995` on ATS0/ATS2 and in `[0.9955, 0.9990]` on
+`w_R` — so the realized toll is `g_i + d_{i+1} − O(1)` bits, not
+`g_i`. Consequences:
+
+- **The criterion FIRES on `w_R`** — the corpus rent schedule
+  ([[spine_potential/L527_g1_tower_kill/leads/w_r_rent_witness/_index|w_r_rent_witness]]'s
+  literal rule): score `20 → 858` over `i = 0..24`, sub-critical
+  (`δ̂_i ≥ 0`) from `i = 9` with the sub-critical scores climbing
+  `69 → 858` strictly; `score/d_i` measured `1.117` against the
+  predicted `(β + R) − (α − R − β)/(R − 1) = 1.075`. `w_R` is OUTSIDE
+  the wedge (`R(1+β) = 1.56 < α`) and NOT super-critical, so neither
+  L605 nor THEOREM R2 reaches it. **Rung: Computational evidence** — a
+  proof needs `ρ_i` saturated at infinitely many `i`, which is
+  measured (25 indices), not proved.
+- **A real boundary exists:** the frontier schedule `(9/8, 1/10)` does
+  NOT fire — scores `−220 → −602`, falling. The criterion is not a
+  universal instrument in disguise.
+- **Probe-verdict disclosure (load-bearing for any reader of the
+  probe's output).** The probe's FIRES verdict requires at least four
+  sub-critical data points. On its own 23-pair ATS0 build there are
+  exactly three (scores `12,458 → 16,603 → 22,122`, rising and
+  positive), so its section headed "calibration: the criterion must
+  fire here" prints "does NOT fire (sub-critical scores
+  bounded/negative here)" — the parenthetical is FALSE for that data —
+  and the ATS2 build (zero sub-critical pairs in range) prints "no
+  data". The analytic guarantee on ATS0/ATS2 is L605's
+  (`g_i − δ_i → ∞`), independently verified; the `w_R` firing and the
+  frontier verdicts are unaffected. The probe's verdict strings are
+  data, never calibration passes.
+
+The one open input, claim-sized: the **saturation demand** — prove
+`ρ_i ≥ g_i + c·d_{i+1}` for some fixed `c > 0` at infinitely many `i`
+on a designed schedule (the adjacent-gap lemma is the `c = 0` case).
+Its pricing — which instrument class can and cannot supply it — is a
+door matter and lives on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+saturation-demand record.
+
+**Provenance of the measured schedules (discharged — no hedge owed).**
+The `w*` and `w_R` builders used in every measurement here are
+bit-identical to the corpus rules: `w*` to the bridge evidence's
+THEOREM-T rebuild (`dictionary_deficit_driver.py`'s window rule),
+reproducing the published nine-anchor `δ` series
+`−17, 1, 57, 192, 491, 1125, 2435, 5105, 10505` exactly at 7 and 9
+blocks; `w_R` to the w_r_rent_witness lead's literal rule (`d₁ = 8`,
+`d_{i+1} = ⌈6d_i/5⌉`, `g_i = ⌈3d_i/10⌉`) through 25 blocks.
+
+**Evidence.**
+[evidence/toll_deficit_criterion_probe.py](evidence/toll_deficit_criterion_probe.py)
+— exact-integer measurement of `ρ_i − δ_i` on eight named schedules
+(ATS0/ATS2, `w_R`, `w*`, four wedge-frontier probes); gates: `w_R`
+fires with best sub-critical score 858, the `(9/8, 1/10)` frontier
+does not, the tail saturation floors hold, and the disclosed
+verdict-string behaviour is pinned so it cannot silently change out
+from under the disclosure above. Run
+`python3 toll_deficit_criterion_probe.py`; expect
+`RESULT GREEN toll_deficit_criterion_probe` (JSON under
+`evidence/output/`). The law's own legs — the hit/residue/seed-lift
+identities with mutation controls (the sign-site deletion included)
+and the 40,077-pair real-orbit falsification sweep — ride L604's card;
+the family theorem's legs ride L605's.

@@ -1,0 +1,3 @@
+cmp_returncode=0
+f22aaa20789395664c9a897beddcbdf83719e7e9a3b95afe83175dbc8e7d338f  .fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/g1_tower/L603_collapse_no_cancellation/evidence/no_cancellation_proof.py
+f22aaa20789395664c9a897beddcbdf83719e7e9a3b95afe83175dbc8e7d338f  .fractal/main.collatz.g1.verify_reach_wave/tmp/pin/math/spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/evidence/no_cancellation_proof.py

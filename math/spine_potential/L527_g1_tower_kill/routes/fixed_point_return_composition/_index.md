@@ -120,3 +120,100 @@ finding one kills any uniform-cap reading of the census before theory is
 spent on it); the dictionary mint with the identification note; the
 Strassmann companion's fresh-context walk; and any composition making the
 4^{-D} price fire pointwise along one realized schedule.
+
+## Owner's adoption and the link-5 instrument grade (3.17, the owning front's pen)
+
+**ADOPTED as this shell's fourth live map** (owner: the L527 front;
+tier 0 throughout, links read live at adoption). Link 1 held (L315,
+tier 2, read live); link 2 held at its stated rung (L601's card with
+its owed re-verification travelling); link 3's fallback structure
+confirmed (the map's spine survives on L601's PROPOSITION if the
+dictionary mint dies); link 4's collision coordinate re-derived at
+this front's 3.17 pass (the elementary chain holds; the
+formally-stronger-than-L527 honesty note is correct and stays).
+
+**Link 5 instrument grade.** Link 5 is NOT dead — it remains the map's
+one open leg with its `4^{−D}` measure-level price intact. **One
+proposed instrument for it is DEAD (3.17): the alignment recurrence
+read as an independent per-window cost.** The recurrence was derived
+exactly and totalised
+([[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]):
+the forced classes are nested parity cylinders of ONE object, and on an
+integer seed the class stream freezes (zero refinement lifts past the
+bit length — 94,666 consecutive transfers, no exceptions), so the
+per-window index is never a consumed budget. The pointwise instrument
+slot is now EMPTY — and the demand has an exact pointwise statement in
+hit-quotient coordinates
+(`v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞`, the horn's valuation form),
+with the linear-forms vacuity pricing and the sharpened walling brick
+on [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+3.17 obstruction record. The map's own spacing note ("every zero
+re-anchored within 3/2 of the next run's length") was re-derived and
+verified (binding at 39,299 of 54,423 pairs) — and excludes nothing by
+itself (the gap word is stream-determined; the cylinder-coordinate
+pre-kill on the door's bar block carries the mechanism).
+
+**What would sharpen link 5 after 3.17** (supplementing the page's
+standing list): an instrument whose deciding quantity consumes data NOT
+determined by the segment defining its class — the door bar's three
+escapes: the two-completion pinch (the pd decision horizon on
+[[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]
+is the tracked type-(i) escape, making pd/depth events over bounded
+seed families explicit cylinder events with uniform windows), a
+Diophantine input (L328's role), or a family-level counting law that
+clears the census fence (a count cannot exclude scheduled existence).
+
+## Link 5 after the toll-transfer landing (owner's full-pass reconciliation)
+
+**The pointwise slot has its first occupant.** The toll-transfer
+seed-lift law ([[g1_tower/L604_toll_transfer_seed_lift/_index|L604]],
+candidate proof, tier 0 read live) is exactly the pointwise consumption
+this map's link-5 text demanded: the D-bit self-referential alignment
+`C_t + 2^t ≡ −3^{O_t}·M (mod 2^{t+D})` is the law's identity read as a
+congruence, and the law converts its toll into a real seed floor
+through the type-(i) escape (positivity orders the integer `H` inside
+its 2-adic class — the rent floor `H ≥ 1` upgraded to `H ≥ r`,
+`log2 r ≥ g` extra bits). At family scope it fires whole:
+[[g1_tower/L605_toll_selected_subcritical_family/_index|L605]]
+(candidate proof) kills two engineered sub-critical words end to end
+(`β(N) → ∞`, no nonnegative realizer) — the first instrument on this
+ladder that beats the closed archimedean channel inside the
+sub-critical region. Family-level, never universal: the selector
+engineers the gaps; an arbitrary H1 schedule's gaps are orbit-fixed.
+
+**Terrain partition folded (the bridge, read live).** The alignment
+bridge's N1′ closes the archimedean channel whole (one deficit
+functional) and THEOREM R2 kills the super-critical wedge, so link 5's
+open ground is exactly the SUB-critical region; within it, the
+toll-selected wedge `R(1+β) > α` is now family-killed (L605), and the
+toll-corrected deficit criterion (the route section on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]])
+FIRES on the rent schedule `w_R` at Computational evidence —
+`ρ_i − δ_i` rising 20 → 858 with residues measured essentially
+saturated — pending only the saturation lemma. Known-fact (iii) above
+therefore NARROWS, not falls: `w_R`'s immunity holds against
+run-length/height readers exactly as stated, and the toll reads more
+(the 2-adic residue of `3^{−d}(1 − 2^g)`), so `w_R` is now measurably
+within reach of a named instrument.
+
+**The walls, folded from the door's new records
+([[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]):**
+no toll of look-ahead bounded independently of the block reaches `w*`
+(the ceiling wall — `w*` pays `g_i = 1` and out-grows the modulus at
+every fixed `m`), and the unbounded-look-ahead escape re-buys the cylinder
+identity (the PRE-KILL brick, horizon clause the only exception); no
+size-of-solution argument extends the kill anywhere sub-critical (the
+size wall — the wedge is exactly the region where the `j = 0` toll
+already pays). And the standing escape list's "(L328's role)" is
+CORRECTED by the escape-(ii) pricing wall: the saturation demand is
+outside every published linear-forms shape at `β > 0` — its true class
+is 2-adic digit-correlation input for `3^{−d}` or Lang-quality bounds,
+never L328-shaped.
+
+**What would sharpen link 5 now:** the saturation lemma at ANY fixed
+fraction — `ρ_i ≥ g_i + c·d_i` for a fixed `c > 0` at infinitely many
+blocks of a named schedule (`w_R` needs `c = 0.125` against a measured
+`≈ 1.2` — an order of magnitude of slack; the priced ledger is on the
+door). That single digit-level input upgrades the `w_R` firing to a
+proof and moves link 5's frontier off engineered families onto the
+corpus's own calibration schedule.

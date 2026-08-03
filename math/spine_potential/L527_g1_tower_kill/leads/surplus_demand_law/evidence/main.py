@@ -21,8 +21,10 @@ code):
                             virtual-LOCK firing comparison.
 
 Each leg's stdout is echoed and preserved under output/<leg>_run.log; the
-leg that writes JSON writes it to output/block_height_results.json. Exact
-integer/rational arithmetic; no third-party imports. Expected runtime:
+leg that writes JSON writes it to output/block_height_results.json.
+Integer/rational arithmetic on every claim-bearing decision; floats in
+report lines only. The gate rejects any FAIL line and requires the LAST
+failures marker all-green. No third-party imports. Expected runtime:
 a few minutes.
 """
 
@@ -55,8 +57,17 @@ def main() -> int:
         proc = subprocess.run(cmd, cwd=HERE, stdout=subprocess.PIPE, text=True)
         (out / log_name).write_text(proc.stdout)
         print(proc.stdout, end="")
-        if proc.returncode != 0 or green not in proc.stdout:
-            print(f"FAIL: {leg} exited {proc.returncode} or is not all-green",
+        # the gate (docket-#9 repair): exit 0, no FAIL line anywhere, and the
+        # LAST failures marker all-green — a stale early "FAILURES=0" emitted
+        # before a later report section must not pass a failing leg
+        lines = proc.stdout.splitlines()
+        fail_lines = [ln for ln in lines
+                      if ln.lstrip().startswith(("FAIL ", "FAIL:"))]
+        markers = [ln for ln in lines if "FAILURES=" in ln or '"failures"' in ln]
+        if (proc.returncode != 0 or green not in proc.stdout or fail_lines
+                or not markers or green not in markers[-1]):
+            print(f"FAIL: {leg} exited {proc.returncode}, printed a FAIL line, "
+                  f"or its final failures marker is not all-green",
                   file=sys.stderr)
             return 1
         print(f"ok: {leg} -> {log_name}")

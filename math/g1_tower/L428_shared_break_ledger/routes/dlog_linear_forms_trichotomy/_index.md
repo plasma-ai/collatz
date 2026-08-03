@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-30T13:38:00Z
+updated: 2026-07-31T23:13:00Z
 ---
 
 # g1_tower/L428_shared_break_ledger/routes/dlog_linear_forms_trichotomy
@@ -358,3 +358,43 @@ blocks), conditionally on their global stopping-time conjecture — the
 nearest published object, separated from this route by the four deltas
 of the published-slice boundary above (no bank term, no cross-block
 composition, no anchor clock, no demand-rate frame).
+
+## Direct-source witnesses for the 2-adic caps, and the theta-side boundary (retrieval update)
+
+**Report of facts (tier 0; retrieval, not verification; the route's
+owner reconciles against L591's carriers).** The p-adic cap family this
+route consumes now has direct-source citable statements, located and
+cross-checked: (i) Yu's 2007 Main Theorem (Forum Math. 19, 187–280;
+primary paywalled) in rational form via two independently published
+transcriptions that agree exactly where they overlap —
+Palojärvi–Seppälä, Int. J. Number Theory 19 (2023), 261–291
+(arXiv:2107.00971), Theorem A.2, and the Chim thesis (TU Graz)
+Theorem 1.15 — joint prefactor `1.5315·10^{11}` at
+`(n, d, p) = (2, 1, 2)`, no Kummer condition, `p = 2` admissible,
+cap shape `n·C(n,d,p)·h₁h₂·log B` (`κ = 1`); (ii) Bugeaud–Laurent,
+J. Number Theory 61 (1996), 311–342, Corollaries 1/2 (via the
+agreeing transcriptions in Pink–Ziegler, Monatsh. Math. 185 (2018),
+arXiv:1604.04720, and the same thesis): constant
+`48/(log 2)⁴ = 207.95` at `p = 2` on rationals, cap
+`≤ 207.95·h′(α₁)h′(α₂)·H²` (`κ = 2`, smallest constants at `n = 2`);
+(iii) the degenerate ray (`m/m′ = ±3^t`) closes by the elementary
+2-adic lifting-the-exponent identities (`v₂(3^s − 1) = 1` or
+`2 + v₂(s)`; `v₂(3^s + 1) = 2` or `1`). Either print meets an
+`o(a)`-cap interface on bounded-cofactor windows with explicit
+constants.
+
+**The theta-side boundary, priced exactly (a standing negative).**
+Against the seed-value exclusion itself (`1 + 2M + Θ = 0` on the
+exactly-linear ray) the whole Baker–Yu lane is cap-side only: the only
+reduction handing the deficit to a two-monomial form is the truncation
+pairing `v₂(3^{c_N} a_{N−1} + 1) = d₀ + N + 1`, and there the cofactor
+height is FORCED two-sidedly to `h(a_{N−1}) ~ (log 3 − log 2)·D_{N−1}`
+by positivity of the truncation integers plus the size bound — every
+located cap then exceeds the forced demand at every stratum, uniformly
+in `(d₀, M)`, and the failure survives even a conjecturally optimal
+constant. Consequence, fence-grade: a "global cofactor law" on
+TRUNCATION approximants (`h(a_N) = o(N/log N)`) is REFUTED — any
+future lead claiming one is dead on arrival; a lead must first change
+the approximant family. The lane's marginal value is exactly the
+bounded-cofactor, unbounded-exponent strata, as an effective finisher
+behind whatever approximant supply the q-difference lane produces.

@@ -7,10 +7,51 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T11:20:00Z
-updated: 2026-07-31T03:25:00Z
+updated: 2026-08-01T03:50:00Z
 ---
 
 # orientation_events
+
+## 134.3 PREPARE: unrecorded tail-of-134.2 parent wave + scheduled scout merge held (both settled at this seat)
+
+- **The unrecorded wave.** The 134.2 wrap seat merged `main.collatz`
+  (`9ed4083d`, 03:25:45Z) AFTER the 134.2 iteration commit (`021251bc`) and
+  after the 134.2 memory writes, then ran `wiki update` (~03:30Z) and ended
+  without committing the regenerated indexes — so the root 138.2/138.3 wave
+  (digit_forcing_alignment_bridge repairs on the L527 ladder: sharpness
+  label `β = −δ−1` witnessed / `−3` not witnessed sharp, margin constant
+  `4/3 → 4log₂3−5 = 1.33985…`, conditional-H1 wording;
+  confinement_digit_ledger filed on L528; verify_df_bridge killed
+  contaminated, df_bridge2 at sea on pin `402c91c3`) reached the tree with
+  no record. Settled at 134.3 PREPARE: wave read and recorded in the deltas
+  brief; the three regenerated index files verified mechanical (the
+  repaired desc is committed at HEAD in the lead page; the dropped
+  `main.out` rows were never-committed paths) and committed with this fold;
+  `wiki lint --path math` clean. My `two_shell_phi_residual_grade`
+  line-pinned citation (band_deficit_partition 216–222) verified unaffected
+  by the +5 insertion at 327. Lesson: a wrap seat that merges after the
+  iteration commit leaves the next PREPARE's `PRE_MERGE..HEAD` diff empty
+  while the tree carries an unrecorded wave — when the pre-seat log shows a
+  post-iteration-commit merge, the brief must also diff from the previous
+  iteration commit. The L601 Lean weld stays NOT DUE (no `lean/` files in
+  the wave; the MANAGE 134.2 weld rule below stays armed).
+- **The held merge.** MANAGE 134.2's schedule "scout 130.3 filings merge at
+  134.3 PREPARE" met the order-of-acts wall: the scout is ACTIVE mid-130.4 —
+  HELD (root 138.3 same-window precedent: "nine active lanes held by
+  order-of-acts"). The filings (pair_rigidity_saturation,
+  backward_toll_window) remain readable from the branch for intake grading
+  without a merge; the saturation_lemma leaf commission stays doubly gated
+  (held merge + empty id block). Lesson: a schedule that names "merge at
+  next PREPARE" must carry the active-child contingency; the hold is the
+  compliant outcome, and deferral never becomes cancellation — routed to
+  PLAN via the brief's §4.
+- **Census.** scout ON TRACK ($342.99/$1025; 130.3 complete, 130.4 tranche
+  GO ≈$705); afs ON TRACK ($232.21/$450; past-50% CONTINUE stands, 75%
+  bites ~$337; L606/L607 cards + the 123.3 arm-3 kill committed on its
+  branch, unmerged); verify_mint_recycle AT SEA, SEALED ($4.29/$150, zero
+  commits). Parent steady ("Already up to date", ahead-log empty); zero
+  eligible child merges; no parked conflicts. Entry drops when the brief's
+  §1 wave is absorbed by PLAN/REVIEW and the scout merge lands.
 
 ## Fleet-wide lean worker kill (MY CAUSE, PREPARE 3.13; fleet notified)
 
@@ -134,3 +175,62 @@ started and spending. Lesson absorbed into the docket-10 staging spec:
 start instructions that ride a COMMIT seat need the next PLAN to check
 the start actually fired — the check is now standing (PLAN's fleet
 facts read).
+
+## MANAGE 134.2: census, grading, commissioning (the fleet record)
+
+- **verify_reach_wave (docket #10): CLOSED.** Finished its
+  operator-re-armed closeout ($29.75 on the $200 cap; ≈$169.67 total),
+  merged AT THIS SEAT (8b7e1e8e tip, zero conflicts, estate-disjoint
+  from the uncommitted 134.2 filing surface), GRADED ACCEPTED ×5
+  (grading record: memory/verify_docket_10.md — all five rows
+  refuted-as-stated; L603 2-adic replacement proof available; WELDLOT's
+  two mathematical counterexamples; the 600s-timeout findings corrected
+  as contention artifacts), RETIRED with zero unmerged commits. Repair
+  queue heads 134.3 REVIEW.
+- **verify_mint_recycle (docket #11): COMMISSIONED AND AT SEA** ($150 /
+  $75-iter / 90m / 0/0/0, pin aca633b3, nine row paths cat-file-checked
+  at the pin). Seed extracted fresh from the operator-fixed canon
+  fill-sheet (NOT cloned from the #10 lineage), battery copied
+  byte-identical from the #10 steward (the init default WAS the named
+  stub defect — replaced at seeding per the law), codex wiring
+  byte-verified, `spawn_check.sh` SEED CLEAN exit 0 — **the F12 item-1
+  acceptance test PASSED with zero operator repairs.** SEALED until
+  RETURN (the root's voided-df_bridge lesson: the commissioner sends
+  nothing mid-run).
+- **afs_transducer_kill: 50% judgment CONTINUE, no reorganization**
+  ($217.56/$450 at census; three consecutive survived packages — 123.1
+  Sturmian, 123.2 dichotomy, 123.3 drift-arm kill — is on-charge
+  trajectory; 75% bites ~$337). **Mint grant DEA17162: L608 + L609**
+  (the block's LAST TWO — the "through L612" note was wrong, L610–L613
+  are the supply crew's old mints; fresh block requested from root,
+  27A21F2C) for the N22–N25 package under the 1CDFB2AB-precedent
+  conditions; both rows route to docket #12. Stamp ruling: neutralize
+  iteration-stamp constants at next touch, never retroactively.
+- **scout: HEALTHY, no re-arm due** ($319.45/$1025; 130.3 complete,
+  4/4 fan-out real, ≥3 full iterations funded). Its 130.3 filings
+  (pair_rigidity_saturation, backward_toll_window) merge at 134.3
+  PREPARE; grades at 134.3 intake.
+- **saturation_lemma leaf: DEFERRED to 134.3 MANAGE's first fleet act**
+  — a steer-cited deviation from plan §4b's capacity trigger (83m
+  remained; the trigger fired): (1) REVIEW's post-mortem steered the
+  leaf's seed to carry the scout's pair_rigidity_saturation route as
+  input (candidate supply of the leaf's exact charge at c=3/20), and
+  that route merges only at 134.3 PREPARE; (2) the 130.3 grading may
+  reshape the charge itself (supply-side extension vs from-scratch
+  proof); (3) the id block is empty pending the root's grant. The
+  commission stays staged in plan §4b; deferral never becomes
+  cancellation.
+- **Parallel L601 Lean landing flagged** (kernel 139.2 VacuityFamily
+  vs my 134.2 PdFreeStratum/VacuityHarmless, both per their own
+  orders): kernel replied (98CEADAD) and root escalated (27A21F2C) —
+  merge weld expected at Statement.lean docstrings, both sides
+  semantics-inert; recommendation on the wire that the fresh fidelity
+  re-audit wait for the consolidated merge. Next PREPARE that merges
+  the root wave RESOLVES THE WELD: keep both modules, weld the
+  disclosure comment to cite both.
+- **Battery of record:** 82/82 touched legs green across REVIEW's log
+  (28) + this seat's chunks (54); 134.1's ess_sunit debt cleared;
+  foreign-estate byproducts reverted before the token (the standing
+  trio + nothing new). Token `27eaa19d…` on the 134.2 audits entry,
+  computed at this seat after the sweep.
+

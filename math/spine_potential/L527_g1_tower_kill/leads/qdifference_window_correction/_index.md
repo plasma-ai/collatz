@@ -6,14 +6,17 @@ desc: |
   1915) slice of Zudilin math/0506086 — the construction's own
   optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
   1974, re-proved by Zudilin), and its 2-adic transposition puts
-  (3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
-  ladder-exactness and the absent +1 site; the AMV primary remains
-  an unretired debt.
+  (3,2) INSIDE the window (L3 < 144/89 < φ). The AMV primary is now
+  opened and retired NEGATIVE (window tops at 1.0725 < L3); the
+  published p-adic windows covering L3 on the theta ladder are the
+  Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
+  primary-read, measure strength) — the fence's force is now
+  entirely off-ray.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-07-29T16:16:57Z
+updated: 2026-07-31T23:12:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/qdifference_window_correction
@@ -94,3 +97,40 @@ R3 (use — a NON-STATIONARY construction, Hecke–Mahler shape
 `Σ x^j·2^{⌊L3·j⌋}` attacked by Loxton–van der Poorten-style chains at
 the 2-adic place with window above L3: the only event that makes the
 lane an instrument).
+
+## Debt and reopening-event status (retrieval update; the wall's owner adopts or declines)
+
+**D2 is RETIRED, negative.** The AMV primary (Amou–Matala-aho–Väänänen,
+Acta Arith. 127 (2007), 309–335, DOI 10.4064/aa127-4-2) is opened
+(CC-BY) and Theorem 5.1's window computed over its own free parameter:
+`sup_δ B(ρ₀)/A(ρ₀) = 1.0725` at the Tschakaloff parameters
+`(m, s) = (1, 1)`, shrinking monotonically in `m` — the window can
+never contain `ω₂ = L3 = 1.58496` at any `m`. Settled twice
+independently in the same sweep. R1's letter ("D2/D3 contain a p-adic
+window covering `ω₂ = L3`") is therefore DEAD on the D2 half; D3
+(Matala-aho, PRSE A 132 (2002)) remains window-untranscribed with the
+same expected loss profile (AMV cites its (3.22)–(3.28) as the engine
+and states its own H-dependence is worse than the explicit-Padé line).
+
+**R1's spirit fires through a different print pair.** The published
+p-adic windows covering `ω₂ = L3` on the exact theta ladder are the
+Väänänen–Wallisser pair: Manuscripta Math. 65 (1989) — already
+imported and consumed on
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|the
+ramp lead]] (page-image fidelity, exact-integer window certificates) —
+and J. Number Theory 39 (1991), 225–236, now primary-read there in
+full: measure strength `θ ≈ 48.93` at `(2/3, 2, D = 1)`, window
+`γ = 1 − log2/log3 < (3−√5)/2` certified by `3^89 < 2^144` and
+`199² < 5·89²`. Both consume the `+1` in the integer coordinate `H₀`
+(the `n = 0` rung); ladder-exactness is met exactly on the ray. The
+lane's fence terms are hereby ANSWERED for the exactly-linear ray
+family — the fence's remaining force is entirely off-ray (general
+words), where R3 stands unchanged. Also of record: a published
+precedent that this genre's two-form construction clears `log₂3` at a
+2-adic place with window WIDER than golden exists on the neighboring
+ladder — Bundschuh–Väänänen, Compositio Math. 91 (1994), Theorem 2 at
+`α = −1`, window `(1/2 + π⁻²)⁻¹ = 1.6630`, exponent `≈ 21.31` at
+exactly `(3,2)` (q-product class, no `+1` site — precedent only, never
+a consumption path). R2 (the mint's fresh verification) is re-priced
+ordinary by these anchors: the transposed window fact is no longer the
+only p-adic instance of the genre at this pair.

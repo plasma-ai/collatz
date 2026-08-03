@@ -346,3 +346,44 @@ contradicting `ν(w) = m` — or find a genuinely third input beyond re-anchor
 structure and integrality. The measured shadow of digit-forcing, on the finite
 cascades and now on the tower, is `β(N)/N → 1`. No Hausdorff-dimension saving
 follows from any clause above.
+
+## Owner's adoption + independent reproduction of the β table (3.17, the owning front's pen)
+
+**Adoption grade (owner):** ADOPTED as filed — candidate-rung clauses
+(THEOREM P, L1–L4, T, LEMMA R) with the successor re-aim (the 2-adic
+digit-forcing branch) taken as this front's pose ground at 3.17. The
+digit-forcing branch's first construction step is executed: the
+carry-seed alignment recurrence is exact and total on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]],
+and its raw counting reading is DEAD (the forced windows are nested
+parity cylinders of one object; the wall and the sharpened successor
+demand are on
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/_index|break_ledger_rate]]'s
+bar block). LEMMA R's re-aim survives unchanged; clause-4's alignment
+window is exactly the recurrence's window law.
+
+**Independent reproduction of THEOREM T's β table (Computational
+evidence, no extrapolation).** The nine-block standing instance
+(`L_i = 2^{i+4}`, `κ_i = 25(i+1)`) was rebuilt twice independently of
+the tracked evidence driver — once at ATTACK 3.17 (two residue
+algorithms) and once at CONVERGE 3.17 from a fresh transcription of
+`W(L,κ)`'s displayed text, with the least representative certified by
+ORBIT REPLAY (iterate `T` from the candidate and match all parities —
+no `C_N`, no modular inverse). All routes agree exactly: word length
+40,302; block endpoints 64, 190, 470, 1061, 2282, 4772, 9807, 19945,
+40302; `β(N) = 63, 189, 464, 1058, 2281, 4771, 9806, 19943, 40300`;
+the nine selected anchors are maximal odd runs of the built word.
+
+**Fences on this note.** (i) NO β-growth theorem: the nine values are
+finite data; compatibility permits arbitrarily long zero-bit stretches
+between checkpoints, and `β(N) → ∞` on `w*` IS the open statement that
+`w*`'s seed is not a nonnegative integer — extrapolation forbidden.
+(ii) **Finite-prefix pd caveat, load-bearing:** with the word cut at
+40,302 (inside `1^{8192}`), the final positions become vacuous
+suffix-maxima and block 9 reports minimum pd depth 1, against
+14…50 in blocks 1–8 — a finite run corroborates T1's selected-anchor
+pd-ness but verifies NO T1/T2 depth floor in the last block; any future
+finite check must pad past the block or argue the tail analytically.
+(iii) The 3.17 recurrence holds on the eight consecutive
+selected-anchor transfers of `w*` (verified) — a consistency check on
+the construction, not evidence about realizability.

@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T12:10:00Z
-updated: 2026-07-30T11:39:48Z
+updated: 2026-07-31T23:12:00Z
 ---
 
 # g1_tower/L601_tape_infinitude_form/leads/qdiff_tschakaloff_transposition
@@ -173,3 +173,27 @@ transposition rides the same fleet-pool audit as the ramp derivation —
 one commissioning, two documents, since refuting either refutes the
 shared mechanism; D2/D3 retrieval stays on the scout docket. No G1
 chain consumes the criterion before that pass survives.
+
+## Published-anchor re-pricing (retrieval update)
+
+**Report of facts (tier 0).** The transposed window fact is no longer
+the only p-adic instance of its genre at `(3,2)`: (i)
+Väänänen–Wallisser, Manuscripta Math. 65 (1989), 199–212 — imported
+and consumed on
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/_index|the
+ramp lead]] — and Väänänen–Wallisser, J. Number Theory 39 (1991),
+225–236 (primary-read there; measure strength `θ ≈ 48.93` at
+`(2/3, 2, D = 1)`) are PUBLISHED p-adic golden-window prints on the
+exact theta ladder containing the pair; (ii) Bundschuh–Väänänen,
+Compositio Math. 91 (1994), Theorem 2 (`α = −1`) is a published
+in-window 2-adic exponent at exactly `(3,2)` with window
+`(1/2 + π⁻²)⁻¹ = 1.6630` WIDER than this mint's `φ` (neighboring
+q-product ladder; no `+1` site — precedent, not a consumption path).
+Consequences, stated for the owner: the R2 fresh-context audit is
+re-priced ORDINARY (the mechanism class is published at this pair, at
+both qualitative and measure strength); and any consumer wanting only
+per-value exclusion on exact rays can now cite the published pair
+directly, bypassing this mint — the mint's remaining marginal value is
+its corpus-shaped explicit form (Zudilin's finite algebra at shift
+`β = 3/5`, machine-checked valuation identities) and its role as the
+engine specialization inside the ramp family's derivation.

@@ -1,0 +1,17 @@
+PY_COMPILE=passed
+window_EXIT=0 EXPECTED=0
+window_control_EXIT=1 EXPECTED=1
+disjoint_EXIT=0 EXPECTED=0
+disjoint_control_EXIT=1 EXPECTED=1
+census_EXIT=0 EXPECTED=0
+census_control_EXIT=1 EXPECTED=1
+scope_EXIT=0 EXPECTED=0
+scope_control_EXIT=1 EXPECTED=1
+zero_boundary_EXIT=0 EXPECTED=0
+zero_boundary_control_EXIT=1 EXPECTED=1
+anchor_scope_EXIT=0 EXPECTED=0
+anchor_scope_control_EXIT=1 EXPECTED=1
+usage_path_EXIT=0 EXPECTED=0
+usage_path_control_EXIT=1 EXPECTED=1
+MUTATION_FINAL_TRANSCRIPTS_PRESENT=yes
+FREEZONE_HARNESS_SELFCHECK=passed

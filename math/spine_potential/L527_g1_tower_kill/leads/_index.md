@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-01T03:42:47Z
+updated: 2026-08-01T07:25:45Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -27,7 +27,8 @@ certified; the pose re-aimed at the J > 0 coset event.
 
 [[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
 anchor of every positive realized orbit obeys
-2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+2^{d_r + O_r} <= 3^{O_r}(M+1), so at every anchor with O_r >= 1,
+d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
 Consequences: the 14/41 depth strip, the conductor-floor firing
 region, and every effective-irrationality-measure face for log2 3 are
 EMPTY at late times on a realized orbit, each inside an explicit
@@ -358,6 +359,16 @@ universally, alive exactly at forced superpolynomial complexity.
 Positional only; no integer realizer asserted; nothing here closes
 L527.
 
+[[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/_index|halving_realizer_correctness/]]: Candidate all-of-L_{3/2} correctness for the five-state
+division-by-two relation and a delay-optimal strict
+right-sequential realization: externally restricting both tapes to
+canonical words, the raw relation's graph is exactly
+{(<2n>, <n>)}, carried by the invariant N' = 2N + c and its
+accepting-split telescope [in] = 2[out]; the restricted function is
+a total 9-state sequential transduction with no final-output
+function and optimal delay 2. Canonical-language restrictions
+remain external; five and nine states are realization counts.
+
 [[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter/]]: The measured perimeter of the 2-adic cyclotomic-Hankel window
 (candidate proofs P1-P7): Rochev (1.13) covers the corridor iff
 s <= 2, so two Tschakaloff points are maximal (P1); a period-p
@@ -428,6 +439,14 @@ times, published decoupling needs every step), whose yield would be
 an explicit O(x^gamma) count of H1-prefix realizers — finitisation
 currency, an instrument ceiling, never the kill. Reformulation entry
 with the bridge priced.
+
+[[spine_potential/L527_g1_tower_kill/leads/naive_approximant_boundary/_index|naive_approximant_boundary/]]: The naive-approximant boundary on the exactly-linear ray, exact: the
+ray value is ν = −(1 + Θ_q(2q^{d₀}))/2 (q = 2/3); its partial sums
+have denominators exactly 3^{D_{i−1}} in lowest terms and 2-adic
+error valuation exactly D_i + i − 1, so the approximation exponent
+tends to 1/log₂3 from above — below the exponent-1 crossover integer
+exclusion requires; the naive data is exactly prefix-cylinder
+strength, and the multiplicative gap factor is log₂3.
 
 [[spine_potential/L527_g1_tower_kill/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family/]]: Lead: the literature verdict on the assembled M+/N family statement
 (collision_firing_boundary), component by component. The collision
@@ -517,9 +536,12 @@ recorded ceiling B/A < 3/2 transcribes only the beta = 0 (Szász
 1915) slice of Zudilin math/0506086 — the construction's own
 optimized window is golden (omega < φ; Tschakaloff 1919, Bundschuh
 1974, re-proved by Zudilin), and its 2-adic transposition puts
-(3,2) INSIDE the window (L3 < 144/89 < φ). The lane stays shut on
-ladder-exactness and the absent +1 site; the AMV primary remains
-an unretired debt.
+(3,2) INSIDE the window (L3 < 144/89 < φ). The AMV primary is now
+opened and retired NEGATIVE (window tops at 1.0725 < L3); the
+published p-adic windows covering L3 on the theta ladder are the
+Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
+primary-read, measure strength) — the fence's force is now
+entirely off-ray.
 
 [[spine_potential/L527_g1_tower_kill/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The finitisation step of the SUST instrument named exactly and its
 positional face closed: (S) ⟺ (S_tail) ∧ RDX (candidate proof), and
@@ -607,7 +629,7 @@ integral-origin program owes two nonlocal theorems, AIR+ and H1
 avoidance. Weaker-but-informative.
 
 [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate/]]: A rooted-path soundness wrapper for the two-post-tape weld demand:
-exact witnesses settle every threshold through 26; K-path turns a
+exact witnesses settle every threshold through 27; K-path turns a
 safe rooted reverse path below 2^h into two post-tape compliant pd
 anchors; K-count gives the exact binomial count needed to force such
 a path.  The exit-register, ternary-digit-loss, and one-sided
@@ -775,6 +797,23 @@ system. The band-to-digit collision cannot exclude L614's saturation
 word at ANY K (complexity x height for K >= 193, the exact cylinder
 R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/_index|transducer_carry_sustainability/]]: Candidate exact carry-sustainability restatement of L527 on the
+base-3/2 halving machine: tape length equals initial length plus
+printed odd writes minus terminal-carry offsets, and explicit scale
+bounds identify divergence with that deficit tending to infinity.
+The offset law has an exact length-class form (threshold test on the
+ceil(3x/2) recursion), making an exact height-indexed window relation
+computable; a sound freed-carry top-window NFA gives unconditional
+necessary structure on realized offset tails at height (11 forbidden
+from k=4 once outputs reach length four; the consecutive-halving
+exception set over all orbits is exactly {4}). The divergent-orbit
+mean offset is pinned to log_(3/2)(2), which kills mean-band poses at
+every window scale; the offset word is identified as the Sturmian coding of
+the rotation by 2 - log_(3/2)(2), with the window hierarchy computed
+to converge to that coding's factor structure through length 12 by
+scale k=13. The abstractions are ghost-admitting and leave the
+coherent-bottom/integrality (intercept/theta-jitter) channel open.
 
 [[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy
 (shell / strip / deep) crossed with increment periodicity and

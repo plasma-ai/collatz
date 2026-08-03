@@ -170,3 +170,53 @@ Model stamp (this session's own identity): Claude Fable 5
   mandatory wording fixes (WORDING_FIXES items 1–2) applied at filing
   per the RESOLVE audit; both verified real against the counterexamples
   given in the staged texts.
+
+## 72.7
+
+Model stamp (this session's own identity): Claude Fable 5
+(`claude-fable-5`), Claude Code, REVIEW seat.
+
+- Timestamp: 2026-07-31T17:15:30Z (`date -u`)
+- Iteration: 72.7
+- Central claim: THEOREM H, the corrected descent-tail certificate
+  (LEMMA Γ + LEMMA B-tail (BT): H ≤ max(0, 3log2(x_e+2^L) − 5L) +
+  the two-anchor certificate: (HC2) (x_e+2^L)^3 ≤ 2^{R2+2+5L} with
+  R2 = 5D+(m−2)(2D+2) forces the first two designed anchors pd with
+  Q ≥ 3D−2, hence compliant at every V ≤ 3D−3; HC-all at exponent
+  7D+4+5L), candidate proof — TOGETHER WITH the theorem-grade
+  refutation of the plan's posed LEMMA B′ (naive x_e+1 form) at
+  x_e=2, L=1, and the reach findings (R4)/(R7): the certificate's
+  full hypothesis set is empty below 4×10^6 and the filed witnesses
+  miss (HC2) by 164–280 bits.
+- Verdict: **SURVIVED** — not refuted by this pass. Fresh refutation
+  attempt `tmp/review/rv72_7_audit.py`, my own FOURTH architecture
+  from the tracked definitions only (D3 materialized to the first 1
+  with the exact 1→2→1 tail closure 3−2c — no lemma assumed inside
+  the checker; own bit-flip 2-adic realizer; no code shared with
+  attack/converge/resolve), judged on printed output produced now:
+  B′ refutation exact (D3(2)=1 vs posed RHS 0, corrected RHS 1,
+  tight); 96 fresh cylinders (D ∈ {2,3,5}, m ∈ {3,4}, L ∈ {0,1,2,5},
+  4 continuations) with THEOREM A's predicted depth/exact
+  clearance/pd flag matching at EVERY designed anchor, (BT) and the
+  exact tail identity H = max(0, D3(x_e/2^L) − 2L) at zero
+  violations, HC2 fired once and its conclusion held; n27's designed
+  rows (94,10,28),(105,10,28),(116,10,4) and H = 6 reproduce.
+  OVERALL: PASS, exit 0, 0.02 s. The composition's most load-bearing
+  argued steps re-derived by hand: the j≥L index shift (max over
+  post-tail scores = D3(y) − 2L exactly), the j=0 score forcing the
+  outer max(0,·), and the R2 = i=1 threshold interface into THEOREM
+  A (i=0's threshold is larger; floor 3D−2 > 3D−3) — sound. Stamps:
+  all three records carry 72.7; CONVERGE claude-opus-5 and RESOLVE
+  claude-fable-5 match the deployed pins; ATTACK activity row
+  completed exit 0 ($12.24, 2546 s, no retry marker; no model column
+  — attribution gap recorded by CONVERGE, config pins no model).
+  Three prior independent implementations (ATTACK suffix-maxima,
+  CONVERGE forward-orbit exact-tail, RESOLVE tracked-recurrence
+  right-fold) agree with mine. Directive note: parent C56ADA98
+  (p6, wind-down; no extension; no new V push) superseded plan Leg 3
+  (beam) and DC-5's extension ask — every seat held the fence; the
+  beam leg was lawfully not run; settled range unchanged at V ≤ 27.
+
+### Fingerprint addendum (72.7)
+
+- (added after wrap-up; see command beside the token below)

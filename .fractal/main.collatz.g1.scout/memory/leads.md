@@ -2098,7 +2098,7 @@ Lens tags read against the 93.3 plan's lens statement.
 | one_sidedness_wall_tate_curve (20.13) | the corridor modulus 2-adically small is q′ = 2^M/3^A — an honest TATE CURVE parameter over Q₂ with BDGP transcendence PINNED at it (unconditional, variable-modulus); the telescope is the FUTURE half of the Tate theta; the whole distance to the printed 2-adic modular shelf is the one-sided/two-sided defect = the tape's missing past (the +1's arrow of time IS the sign structure); a controlled completion identity would move collapse values onto the curve where Bertrand/BDGP operate | worth a note — reformulation quarry: stronger-but-informative, bridge UNPRICED (two open problems per the contract) | sign-site: the one-sidedness itself | | | filed: leads/reformulation_quarry_census sharpened; digest |
 | hecke_double_sum_identity_crossing (20.13) | Hickerson–Mortenson is the ONE printed identity family crossing quasi-affinity (sector quadratic forms → Appell–Lerch + theta); the bridge dies at the VALUE layer at every place; side question: does any DIV*∧H1 word match the sector class? (EXPERIMENT P7 toy search: zero matches among 55 forms × 256 schedules — scope too weak to kill, stays open) | worth a note — recorded against future identity-lane spend; D7 fetch debt (exact display) | n/a (census) | | | folded into reformulation_quarry_census |
 | school_frontier_facts (20.13) | the Finnish school's own print marks the corridor regime CONJECTURAL ("nearly an integer … should not be needed"; AMV Remark 3 = the school's named open problem = the corridor's demand); T_q transcendence OPEN even archimedean off the theta diagonal; multi-modulus only at integer base (VZ3) or with M-place conclusions (AV3/André, conclusion-type provably wrong; Pisot clause = the γ = 0 shadow); draft import row "VZ3 at rational split-height q" on the report | worth a note — FILING-DEBT-aligned (home = the frozen ramp lead; fold at freeze lift with the 20.12 trio) | n/a (facts of record) | | | ledger + digest; deferred filing |
-| dimension_method_split_height (20.13) | the Nesterenko dimension method (Bundschuh B3 shape: PARTIAL independence, a dimension floor) has NO published split-height window; a floor dim ≥ 2 at γ > 0 kills rational ν on multi-point cells; first increment: run the B3 construction shape at the reach card's ℓ = 3 family; kill test named (same Γ(ℓ,0) window → DIES) | worth a note — NOT-PROBED placeholder (awaiting its probe); ledger-only per canon | sign-site inherits the VW story | | | ledger-only; probe queue 20.14 |
+| dimension_method_split_height (20.13) | the Nesterenko dimension method (Bundschuh B3 shape: PARTIAL independence, a dimension floor) has NO published split-height window; a floor dim ≥ 2 at γ > 0 kills rational ν on multi-point cells; first increment: run the B3 construction shape at the reach card's ℓ = 3 family; kill test named (same Γ(ℓ,0) window → DIES) | worth a note — NOT-PROBED placeholder (awaiting its probe); ledger-only per canon → 130.4 mark: operative clause FALSE AS WORDED for m ≥ 2 (a kill needs floor > m; printed floors < m for all m ≥ 3 — the §1.C cap, 130.4 dimension_method_capped row); split-height question pinned to BV IJNT 2011 (hypotheses admit the pair; formula walled); the staged ℓ = 3 probe: CANCEL-AT-CAP recommended even if the reach shadow lifts [CONDITIONAL-PENDING-RULING] | sign-site inherits the VW story | | | ledger-only; probe queue 20.14 |
 | exact_mirror_law (20.13) | for telescoped-integer-form fights at two-place-big rational q at w = 2: the 2-adic window and exponent are the EXACT γ → 1−γ mirror of the printed archimedean ones — verified term-by-term on THREE mechanisms (1006.5413; VW lane identity; KRVZ A/B/C) and machine-confirmed twice (survey smoke + EXPERIMENT P7 independent reproduction: Hankel valuations 3n²(n+1)/2 exact, dividend cashing ultrametric-exact); dividend-free transposition covers exactly the theta*-half | worth a note — durable mechanism-family law (never a general principle — family named); its corridor-strategic consequence is superseded by the parent's Thm 1.1 landing (68BB5C22), its derivation content feeds the surcharge verdict and any future off-corridor two-place-big fight | sign-site: the inhomogeneous slot A₀ (f(qz)=zf(z)+1) | | | folded into routes/vw_measure_dividend sharpening; digest |
 | vw1991_surcharge_bit_yes (20.13) | the surcharge bit settles YES at derivation-audit level: δ(p) = 1 is STRUCTURAL at finite places for the whole integer-form endgame family (the product formula charges the target row's archimedean height exactly once; 1102.2014's own printed endgame carries (H_w(L)·H(A))^{−1} verbatim; Dirichlet m+1-vs-m cross-check); μ = 1 + θ, flagship μ ∈ (5.7143, 5.7144) reproducing the route's certified θ enclosure; the 0.825K ceiling STANDS; docket-B closes CONFIRMATORY; the NO branch is DEAD | worth a note — answers routes/vw_measure_dividend's posed one-bit question on its own terms; caveat verbatim: method-family audit, NOT a page-image of VW1991's Satz; upgrade condition: the SV 2007 fetch (Results Math. 50, 141–153) | sign-site: the A₀ slot as above; ghost-immune via the carrying route | | | filed: routes/vw_measure_dividend sharpened; CONSUMES the 20.12 vw1991_surcharge_bit row's posed sub-problem (mark added there); digest |
 | transposed_krvz_m1_candidate (20.13) | candidate theorem (single-seat): q = ρ/σ, ρ odd, σ = ±2^k, \|q\|_∞ > 1: γ_R > 0.3474 ⟹ 2-adic T_q(α) irrational — all four components ported at proof level, smoke-confirmed; ℓ = 1 only, no corridor gain | worth a note — RECONCILE-FIRST mark: the parent's landing (Rochev 2011 Thm 1.1 = the printed p-adic m-point instrument, 68BB5C22) may subsume this exactly; check against the parent's landed route state next PREPARE before any write-up spend | ℓ-minimality caveat carried | | | ledger-only pending reconcile |
@@ -2164,3 +2164,705 @@ probe-only shape (~$40–70: EXPERIMENT on the staged 20.14 queue +
 grading tail) ONLY if the parent licenses it against the reserve.
 Re-arming or retirement is the parent's MANAGE call; the P9 flag rides
 the 20.13 COMMIT leads-note.
+
+## Reconciliation (93.4 PREPARE — docket-#9 grading wave absorbed; minimal-shape hold)
+
+Parent merge fast-forwarded to 846b9ea1 (pre-merge d6a35352; 79
+commits). Inbox at PREPARE (read for the tranche verdict): B6FE5D82
+(P9) — parent ack of the 20.13 digest + tranche state; "hold your
+recorded minimal shape until [the 3.17 MANAGE re-arm-vs-retire call]
+arrives, do not spend the probe-only variant against the reserve
+without the explicit license"; 69EB1286 (P6, earlier) — the retune
+answer (next arm funds fan-out + whole grading tail in one envelope;
+survey retarget per the deltas brief). **Iteration 93.4 runs the
+minimal shape** (this reconcile + SYNC + no-launch PLAN + COMMIT).
+
+**Tranche reconciliation (material):** the registry (`fractal node
+cost`, the recorded spend surface) reads $458.67/$725 spent → ≈$266.3
+gross remaining; reserve $85 (F5121707) → ≈$181 productive; last full
+recorded shape ≈$146 ⟹ one fully priced iteration FITS with headroom
+— the 20.13 tranche state's ledger arithmetic (≈$568 spent via the
+parent-ack'd $422.55-at-20.12 figure) overstates spend by ≈$110
+relative to the registry, and the P9 exhaustion flag stands corrected
+on registry figures. The parent's own 69EB1286 arithmetic (~$204
+above reserve) matches the registry. On the parent's MANAGE desk via
+the SYNC reply.
+
+Additive marks (originals stand as graded):
+
+- **20.13 worth-a-node block (strip_residual_verdict_false,
+  b1_b2_strip_slope_lemma, linear_revival_lemma,
+  window_local_normal_form, whi_pi03_complete,
+  join_decidability_question, perron_orbit_theta_stratum,
+  automatic_word_witness)**: 93.4 mark — parent ack B6FE5D82: the 8
+  grades + 2 new routes are "in front of PLAN this session"; HELD,
+  not yet consumed; no re-survey.
+- **transposed_krvz_m1_candidate (20.13, RECONCILE-FIRST)**: 93.4
+  mark — reconcile executed: SUBSUMED by the parent's landed
+  `leads/hankel_window_period_perimeter` (in-tree this merge: Rochev
+  covers the corridor iff s ≤ 2; period 1 alone is whole-corridor;
+  successor demand priced at 2.2239× cyclotomic-dividend exponent,
+  m = 4). The ℓ = 1 candidate offers no corridor gain (its own
+  caveat); NO write-up spend, ever. Row stays as record.
+- **dimension_method_split_height (20.13, not-probed placeholder)**:
+  93.4 mark — RETARGET-AFFECTED (69EB1286): the theta flank's
+  threshold currency is SPENT; the staged probe re-poses only if it
+  serves the entry-5 general-word demands or the rank-1 door's
+  low-sub-corridor rate gap. Stays a not-probed placeholder on the
+  20.14 queue behind the arm.
+- **theta print-boundary FILING DEBT (strip_verdict_no_coverage,
+  divstar_sunit_wall, general_word_transfer_absence)**: 93.4 mark —
+  freeze LIFTED (docket #9 graded, steward verify_unlock_wave
+  retired). Fold DEFERRED one iteration on two named grounds: (i) the
+  fold home's (tschakaloff_ramp_seed_irrationality) audit surface
+  sits in the parent's 3.17 REVIEW repair queue — owner's pen in
+  flight, add/add churn risk; (ii) the B6FE5D82 minimal-shape hold.
+  Fold is the FIRST SLOT next iteration after the repairs merge.
+- **school_frontier_facts (20.13, FILING-DEBT-aligned)**: 93.4 mark —
+  same deferral, same grounds (its recorded home is the frozen ramp
+  lead, folding with the 20.12 trio).
+- **strip debt retune item (69EB1286 (c))**: 93.4 mark — the retune
+  predates the 20.13 report: 02_strip_residual_f_criterion was
+  DISCHARGED at 20.13 (strip_residual_verdict_false + the
+  strip_zero_entropy_closure sharpening). Answered at SYNC.
+- **strip_window_arithmetic KRVZ correction (68BB5C22 "owed")**: 93.4
+  mark — already executed at the 20.13 reconciliation marks (old
+  interval RETRACTED). Answered at SYNC.
+- **Oriented state, no marks owed**: L683 tier 1 (FLOOR), L582 tier 2
+  (realization pinch kernel-grade), L602/L603 tier 0 (the S0
+  quasi-affine cell; perron_orbit_theta_stratum is the complementary
+  S2 stratum, unconsumed), root-scout 8-route wave on L527 + dead
+  wide_gap_ratio_corridor (no slug collisions with this scout's
+  filings), LS-2021 audit verdict
+  (GAP-AT-REAL-TO-2-ADIC-APERIODICITY — reformulation-quarry arsenal
+  state). No dead row's opt-in met by this merge; walled lanes
+  unchanged; znumber stays GATED (docket-#8 s4 repair not landed).
+
+## Ledger (20.14 — the digit-forcing retrieval sweep; harness 93.5): FAN-OUT KILLED AT SEAT END — zero reports, eight debt rows
+
+Survey 20.14 (the 76EA47FE charge: q = 2/3 Q_2 Tschakaloff/Mahler print
+vs the 1/log2(3) boundary; k-regular + AF-transposition prints; Yu
+citable; staged queue): width 8 planned and priced GO ($502.86/$1025 at
+the PLAN seat), launched 19:19:04Z (run wf_9dda158c-2a9, opus pinned +
+effort max on all 8 calls, briefs literal, artifact paths
+pre-registered). INFRASTRUCTURE FAILURE, not a survey result: the
+SURVEY seat's session ended with the fan-out in flight — journal 8
+`started` rows, ZERO completions, all 8 transcripts cut at 20:33Z (~74
+min, same minute), zero report files (deep agents write reports at run
+end). EXPERIMENT (detached, correct behavior): SURVEY OUTPUT ABSENT,
+nothing probed, nothing invented, "No verified progress". REVIEW
+verdict on the iteration: NOTHING TO GRADE from the fan-out — the 8
+angles enter below as NOT-SURVEYED DEBT rows (never grades), the 5
+plan-time cuts as dead-at-plan rows with the plan's recorded reasons.
+Envelope evidence for the retune (parent radioed, see 93.5 records):
+20.13's width-4 fan-out finished all reports in <67 min with the
+orchestrator holding the seat; 20.14's width-8 at fleet load had zero
+completions at ~74 min — width 8 x effort max does not fit the SURVEY
+seat envelope as deployed. Registry flag: the killed seat's step row is
+NULL-cost ("1 unpriced step excluded" on the registry read) — the
+burned fan-out spend (order $60–120 by the 93.3 recorded aggregate) is
+NOT in the recorded $523.68/$1025; MANAGE arithmetic must carry the
+flag. The plan stands adopted for the relaunch: fresh Workflow call
+from the persisted script (failure law: fresh agents, never
+resumeFromRunId), width per the retune answer — inside current canon
+the only lever is width (the opus+max pins are fixed), and the
+recorded fit is width ~4–5.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 20.14 debt: tschakaloff_padic_print | Tschakaloff-series p-adic shelf vs the ray target (charge item 1 primary) | NOT SURVEYED — debt (agent killed mid-flight, no report; manifest in tmp/survey/LEADS.md this iteration) | n/a — nothing produced | | | relaunch first slot |
+| 20.14 debt: qseries_measure_exponent | quantitative q-series measures at the 2-adic place vs the 1/log2(3) boundary (charge item 1 primary) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: kregular_mahler_automatic | the automatic slice's rung: p-adic Mahler/k-regular prints for nu(w) of the five-state witness (charge item 2) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: af_2adic_transposition | AF 1809.04823 analytic-leg inventory vs the C_2 maximum principle (charge item 2; the perron route's priced obligation (i)) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: yu_padic_baker_citable | citable Yu p-adic Baker statement for the dlog_linear_forms_trichotomy vacuity pricing (charge item 3) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: naive_boundary_dimension_method | derive the 1/log2(3) boundary exactly + split-height window existence + the dimension_method re-pose test under the 93.4 RETARGET terms (charge item 4) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: wf_recurrent_stream_citations | W_F gap (a): uniformly recurrent 2^{Theta(sqrt(n))}-complexity stream citations (charge item 4; staged 20.13 queue) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 debt: integer_exclusion_genre | weaker-than-irrationality genre: printed routes to nu not in Z_{>=0} (Strassmann/Borel–Dwork/Polya 2-adic; the mu_Z slice) | NOT SURVEYED — debt (same) | n/a | | | relaunch |
+| 20.14 cut: records/extreme-value analogues | random-walk record analogues for the D3 process | dead-at-plan — outside the 76EA47FE charge (69EB1286 retarget) | n/a | re-poses on parent movement | | plan record |
+| 20.14 cut: fresh coset/anti-correlation | re-pose of the graded 20.x coset object | dead-at-plan — graded territory, parent state unmoved | n/a | frontier movement | | plan record |
+| 20.14 cut: Sturmian/Hecke–Mahler retrievals | the S3 stratum shelf | dead-at-plan — S3 VACUOUS against H1 (bounded runs vs unbounded-run demand; perron strata map) | n/a | | | plan record |
+| 20.14 cut: znumber probe | the staged znumber item | dead-at-plan — GATED on docket-#8 s4 (standing gate, not a new verdict) | n/a | docket-#8 s4 repair lands | | plan record |
+| 20.14 cut: one-variable Mahler orbit-series retrieval | raw Liouville truncation on T=(d) systems | dead-at-plan — truncation-dead (perron boundary law); live entries are the k-regular and several-variable lanes | n/a | | | plan record |
+
+## Reconciliation (130.1 PREPARE — the parent 3.17/3.18 wave absorbed; redeploy, fresh run 130)
+
+Merge `2bb4abfe` (PRE_MERGE `21b9d3a1`): the parent's 3.17 iteration +
+3.18 census, carrying the root 1.20/1.21 filing wave. Additive marks
+(grades untouched; grading stays REVIEW's):
+
+- **20.14 debt rows (all 8): standing directive unchanged** — the
+  relaunch clears them this iteration at width 4–5 (the 93.5
+  post-mortem's recorded fit; priority 1, 2, 5, 8, 4; angles 3/6/7
+  queue). NEW consumer evidence from the merge: the sponsor-armed
+  `L527/doors/digit_forcing` names a 2-adic finiteness principle
+  (Strassmann/Mahler) on the explicit lacunary series for ν(w*) as one
+  of its two live shapes — bears directly on debt rows
+  tschakaloff_padic_print, qseries_measure_exponent, and
+  integer_exclusion_genre (the Strassmann genre now has a named door
+  instance to serve; PLAN threads it into the briefs' consumption
+  paths).
+- **theta filing-debt-aligned rows (20.12 trio + 20.13
+  school_frontier_facts): fold ACTIVATED** — the owner's 3.17 REVIEW
+  repairs merged (the ramp lead's freeze text is gone from
+  `L527/leads/tschakaloff_ramp_seed_irrationality`). Per the recorded
+  terms the fold is the first slot of the first armed iteration after
+  the repairs merge — this iteration's REVIEW.
+- **Corpus-record reconciliation**: 8 root-scout routes merged onto the
+  L527 map (afs_tape_dichotomy, sunit_alignment_bridge,
+  m_transport_lemma, unified_pin_lemma, transparent_collaboration_lemma,
+  complexity_amplification_floor, chain_discharge_theorem,
+  fixed_point_return_composition), NEW leads
+  digit_forcing_alignment_bridge and w_r_rent_witness, extended
+  event_stream_cap — all oriented state, none this scout's filings, no
+  duplicate-slug filing debt found against this ledger's rows.
+- **Ledger moves**: L577/L578/L579 → tier 1; L647 tier 1; L690/L691/L692
+  minted tier 0 (keyhole ladder vocabulary, digit-forcing-adjacent);
+  L601 tier 0 stands. No row this ledger consumes moved DOWN; no
+  refuted-row repairs touching graded leads.
+- **Registry note**: budgets are per-run — run 93 closed $537.20
+  recorded + 1 NULL step (the killed fan-out's unrecorded burn, order
+  $60–120: the flag rides all whole-tranche arithmetic until priced);
+  run 130 arm $1025, ~$1023 remaining at this seat. GO verdict in
+  `tmp/prepare_deltas.md`.
+
+## Ledger (130.1 — the 20.14 relaunch, kill #2; the theta fold discharged; harness run 130)
+
+Relaunch per the parent's retune answer 3B7BBC4E (width 4–5, no
+envelope extension, staged plan verbatim, charge-priority order):
+width 4 chosen at PLAN (the $170/iteration envelope excludes 5 —
+pricing table on the 130.1 plan), angles 1/2/5/8 launched 20:52:37Z
+as the SURVEY seat's first action (run wf_5109f9e0-a0d; opus pinned
+on every call and verified from per-agent meta at launch; effort max
+literal in every call; briefs literal with the digit_forcing
+consumption thread; paths pre-registered). KILLED AT 21:05:34Z with
+ZERO reports — kill #2 on this charge: the SURVEY step row ends at
+exactly that stamp (916s, $6.69 recorded) and all four agent
+transcripts cut at the same second at 1.1–2.3 MB each (~13 min of
+real burn). ROOT CAUSE, revised from 20.14's envelope reading: the
+failure boundary is the LAUNCHING TURN — the seat armed background
+waiters and ended its turn; the runner closed the step on the idle
+turn and teardown killed the fan-out immediately. The session
+afterlife is unreliable (93.5: ~67 min; here: zero). The one
+completed fan-out shape on this node (20.13) held the launching turn
+~62 min until reports landed. FIX for the next plan, literal SURVEY
+orders: stay in-turn after launch with cheap shell poll batches
+against the pre-registered report paths; end the turn only after the
+weave. Full mechanics entry: orientation_events (130.1, kill #2).
+EXPERIMENT (detached): correct behavior again — SUMMARY.md reports
+SURVEY OUTPUT ABSENT, no probes run, nothing invented; its record is
+engaged and sound (the plan's own stand-down order). REVIEW verdict
+on the fan-out: NOTHING TO GRADE — no artifacts exist. Radio: parent
+notified at REVIEW (E6346BA3, P7) with diagnosis + fix + re-relaunch
+intent. Registry honesty: the killed agents' burn is unrecorded
+AGAIN — the NULL-cost/unrecorded-burn flag now rides TWO kills
+(20.14 order $60–120; 130.1 order $20–50; cumulative $80–170);
+recorded run-130 spend ≈$32/$1025 at this seat.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 130.1 mark: 20.14 debt rows tschakaloff_padic_print, qseries_measure_exponent, yu_padic_baker_citable, integer_exclusion_genre | relaunched at width 4 and killed by step teardown (kill #2, zero reports; ~13 min real burn each, unrecorded) | NOT SURVEYED — debt carried (additive mark on the 20.14 rows; never a grade) | n/a — nothing produced | | | re-relaunch next iteration: same staged plan + hold-the-turn SURVEY orders; priority order unchanged (1, 2, 5, 8, then 4; 3/6/7 queue behind) |
+| 130.1 mark: 20.14 debt rows af_2adic_transposition, kregular_mahler_automatic, naive_boundary_dimension_method, wf_recurrent_stream_citations | queued behind width 4, never launched this iteration | NOT SURVEYED — debt unchanged (additive mark) | n/a | | | af_2adic_transposition first slot after 1/2/5/8 clear |
+| 130.1 mark: 20.14 cut rows (all 5) | dead-at-plan plan records | stand untouched (no re-entry; reasons on the 20.14 rows) | n/a | per stated conditions | | plan record |
+| 130.1: experiment_record_absent_feeder | EXPERIMENT correctly reported SURVEY OUTPUT ABSENT and stood down per the plan's order; no prior archive treated as current | record engaged and sound — not a lead, a process verdict | n/a | | | this section |
+| 130.1: theta_filing_debt_fold | the ACTIVATED fold executed at REVIEW first slot: 20.12 trio (strip_verdict_no_coverage + its strip_window_arithmetic certified numbers, divstar_sunit_wall, general_word_transfer_absence) + 20.13 school_frontier_facts folded into L527/leads/tschakaloff_ramp_seed_irrationality as the "printed boundary at the strip and the corridor" census block (freeze-text absence verified live on the page before folding; timeless register; tier-0; L601 cited by row) | FILING DISCHARGED — the debt rows' recorded home received the fold; not a lead grade | n/a (filing act) | | | gates green after fold (tools ledger; wiki update+lint math; reflint); the 20.12/20.13 rows' FILING-DEBT marks are discharged by this entry (additive; original rows untouched) |
+
+## Reconciliation (130.2 PREPARE — the parent 134.1 wave absorbed: pivot_weld 72.7/72.8 weld)
+
+Merge `07611a9f` (PRE_MERGE `4de376de`): the parent's 134.1 iteration
+(3.18 ≡ 134.1 post-pause renumbering) carrying the pivot_weld 72.7/72.8
+weld — the parked substantive conflict resolved at the parent's PLAN.
+Additive marks (grades untouched; grading stays REVIEW's):
+
+- **20.6 `deficit_correlation_closure` (worth a node, FILED as the
+  route): the row's naive tail law is REFUTED upstream** — the row text
+  "append a descent tail 0^L (5L > 3X_0 − 7D − 1) and the no-hijack
+  event becomes a THEOREM of the word" carried the naive "tail buys
+  5/letter" reading, refuted theorem-grade at x_e=2, L=1 (D3(2)=1 vs
+  predicted 0; an even step sends x+1 to (x+2)/2). The owner corrected
+  the route in place (Reduction item 2 = LEMMA B-tail on
+  `L527/leads/rooted_growth_certificate`; the design-uniform
+  quantifier reading is dead, the site-local pd half survives per-site
+  via the 3.17 pd decision horizon, the Q half stays owed). The graded
+  row's POSED statement (conditional-deficit non-vanishing) survives —
+  only the tail-law carrier inside it is superseded by THEOREM H's
+  (HC2) two-anchor form. Corpus repaired by the owner; no filing debt
+  on this ledger. Additive mark only; the grade stands.
+- **20.14 debt rows (all 8): standing directive unchanged** — the
+  relaunch at width 4 (angles 1/2/5/8; hold-the-turn SURVEY orders per
+  the 130.1 kill-#2 fix) is this iteration's charge. The 134.1 wave is
+  clearance-mechanics-side (L527 designed-chain/no-hijack lane) and
+  adds no consumer evidence on the p-adic print angles; the 130.1
+  digit_forcing consumption thread in the briefs stands as recorded.
+- **20.14 cut rows: opt-in conditions checked, none met** — the
+  "fresh coset/anti-correlation" cut's re-pose condition (frontier
+  movement) was checked against the wave: the movement is on the
+  designed-chain lane, not the coset demand lane; the cut stands. The
+  other four cuts' conditions untouched by the wave.
+- **Oriented state, never re-proposable**: (1) THEOREM H + LEMMA Γ +
+  LEMMA B-tail + PROPOSITION C-tail + (FEAS) + W=V+6 filed on
+  `rooted_growth_certificate` (tier 0, candidate proofs); (2) C1-c on
+  `guarded_three_lift_system` narrowed, still open (THEOREM H
+  discharges check 1 + the clearance floor of check 2 for the two
+  designed anchors when (HC2) fires; supplies no V-uniform source, no
+  representative, no prior history); (3) the rigid terminal chain
+  priced out on the route (reopening: residual-freedom ansatz only);
+  (4) pivot_weld scratch, UNFILED and unaudited: THEOREM H FIRES at
+  n=1176298809, h=31, (D,m,L,V)=(2,3,14,1) — the corpus sentence
+  "exhibiting one orbit on which it fires is open" is stale; the
+  correction + witness filing belong to the pivot_weld/parent filing
+  pen (their frontier names it their successor pass's first order of
+  business), NOT to this scout; the earlier-history guard, not (HC2),
+  caps that instance at V=1. A survey angle re-hunting a small-V
+  firing instance would duplicate scratch-settled work — fenced.
+- **Ledger moves**: none — `math/lemmas.md` untouched by the wave; no
+  row this ledger consumes moved; no refuted-row repairs touching
+  graded leads.
+- **Registry note**: budgets per-run; run-130 recorded spend $36.45
+  after 130.1 (all seven step rows priced), arm $1025, reserve $85 —
+  remaining ≈$985 at this seat. The unrecorded-burn flag still rides
+  two kills (20.14 order $60–120 on run 93; 130.1 order $20–50 on run
+  130). Session arm $170 (max_iter_cost) is the binding fan-out
+  constraint per the 20.4 rule. GO verdict in `tmp/prepare_deltas.md`.
+
+## Ledger (130.2 — the 20.14 relaunch, THIRD LAUNCH: LANDED; harness run 130)
+
+The hold-the-turn fix worked: fresh Workflow call (run wf_105d518f-fc9)
+launched 22:19Z as the collapsed seat's action after PLAN, width 4,
+angles 1/2/5/8, opus pinned per call and verified from all four
+per-agent meta rows, effort max literal, briefs literal with the
+digit_forcing consumption thread + the two 130.2 PREPARE fences
+(corrected tail law; firing-witness), paths pre-registered. THE SEAT
+STAYED IN-TURN through ~42 min of sleep-and-check Bash poll batches
+(60–450 s each) against the pre-registered paths; all four reports
+landed on disk 22:51–23:01Z (40–56 KB each; journal 4 started + 4
+result rows; ~1.04M subagent tokens; zero errors). Mechanics verdict
+for the parent's retune ledger: the launching-turn boundary diagnosis
+was CORRECT — hold the turn and the shape completes; three-launch
+price of this lesson ~$100–170 unrecorded burn + ~$27 recorded.
+EXPERIMENT ran INLINE at the collapsed seat (disclosed step-pin
+deviation: the detached gpt-5.6-sol seat was not used; both probes are
+exact-integer arithmetic where the pin is immaterial): 2/2 probes PASS
+with FORMULATION.md pre-registration + MANIFEST.sha256
+(tmp/experiment/2014_probe{1,2}_*); items (a)/(c) void without
+prejudice (angle 6 queued, no feeder). Cross-angle reconciliation of
+record: angles 1 and 8 CONVERGED independently on VW 1991 (JNT 39)
+with identical window arithmetic (angle 1 primary-read all 12 pp.;
+angle 8 review-level, its bridge obligations b1–b3 discharged by angle
+1's transcription); angle 2's "no theta-ladder p-adic in-window print
+found" absence paragraph is SUPERSEDED by angles 1/8 (its sweep missed
+JNT 39; every other row of angle 2 stands); the corpus-side proof
+route on the ramp lead (VW 1989 import, page-image fidelity) already
+covered the per-value exclusion — so the sweep's headline is the
+MEASURE-strength second print + the D2 retirement + the precedent
+re-pricing, not a first kill. AMV D2 window verdict computed THREE
+times independently (angles 1, 2, 8; sup 1.0725 < L3): retired
+negative with unusual redundancy.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 20.14: tschakaloff_padic_print | VW 1991 (JNT 39, 225–236) Thm 1 PRIMARY-READ: p-adic theta measure whose window contains (2/3,2,D=1) with margin 0.0129 — nu ∉ Q ⊇ Z≥0 per depth for ALL depths, theta ≈ 48.93, quantitative clearance budget v2(1+2nu+Theta) ≤ (theta+eps)·log2(1+2nu)+O(1); +1 consumed in the H0 coordinate (n=0 rung); Stihl Hilfssatz-4 carrier cancellation; per-gamma1 constants (d0-uniformity = bookkeepable re-derivation); D=2 boundary Gamma(2) < gamma stands | WORTH A NODE — the measure-strength companion to the ramp lead's VW 1989 import; the door's clearance arithmetic gains a published non-pointwise budget on the ray | sign-site answered exactly (H0/i=0 rung); ladder-exactness met exactly; break_ledger_rate passed (product-formula cofactor law + clearance budget); ∀d0 = no H2 flag on the print; stratum-consumption carries the designed-ray flag | | window certificates in exact integers (probe 1 PASS: 3^89 < 2^144, 199² < 5·89²) | FILED: ramp lead §"The measure-strength companion print" + window_correction §"Debt and reopening-event status" + transposition lead re-pricing |
+| 20.14: qseries_measure_exponent | the measure sweep: D2 (AMV 2007) RETIRED NEGATIVE from the opened CC-BY primary (window sup 1.0725 < L3 at (m,s)=(1,1), monotone-shrinking in m); BV 1994 (Compositio 91) Thm 2 alpha=−1 = the first PUBLISHED in-window 2-adic exponent at exactly (3,2) (window 1.6630 > phi, exponent ≈21.31, q-product ladder, NO +1 site — pre-killed direct, decisive precedent; probe 2 PASS: 3^11 < 2^18 + pi > 3); R1-decisive unopened windows named with deciding quantities: SV 2007 (M=2 test), BV IJNT 2011 (dimension ≥ 2 test), Matala-aho 2002 (D3, low yield) | WORTH A NOTE (multiple durable rows; the absence paragraph superseded by angles 1/8 — VW 1991 exists) | per-print sign-site + ladder-exactness reported; H2 flag carried on stratum consumption | VW-1989-primary debt row (its α item) is ALREADY DISCHARGED corpus-side — ramp lead import, page-image digest | SV 2007 / BV IJNT 2011 pulls = the two cheapest R1-closures either direction (queue candidates for a future survey, ~1 retrieval each) | FILED: ramp lead deltas block + window_correction (D2 retirement + precedent) + transposition re-pricing |
+| 20.14: yu_padic_baker_citable | Yu citability LOCATED: Yu 2007 rational form via TWO agreeing published transcriptions (Palojärvi–Seppälä IJNT 19 (2023) Thm A.2 + Chim thesis Thm 1.15; joint prefactor 1.5315e11 at (2,1,2), no Kummer condition, p=2 admissible, kappa=1) + BL 1996 Cor 1/2 (207.95 at p=2, kappa=2) + LTE hatch for the dependent ray; Yu 1989 primary-opened as anchor; Yu 2013 witnesses are p ≥ 5 — not the p=2 instrument; AGAINST Theta: cap-side only — truncation pairing forces cofactor height ~0.405·D_N by positivity, every cap exceeds demand d0+N+1 uniformly in (d0,M); truncation cofactor law REFUTED (fence-grade negative) | WORTH A NODE — the dlog route/L591 lane gains direct-source witnesses + the standing negative that closes a whole false-lead class | sign-site located (group-form −1; the target's +1 lands in the HEIGHT slot — locating it is what proves the direct route dead); per-M finite-range residues carry the H2 flag explicitly | | the priced bridge stated exactly: an approximant family with sub-forced cofactor heights = a 2-adic integrality measure for the theta value (the q-difference lane's object, with Yu as effective finisher) | FILED: dlog_linear_forms_trichotomy §"Direct-source witnesses" (owner reconciles vs L591 carriers) |
+| 20.14: integer_exclusion_genre | genre map (4 mechanism families) + the cheapest-route verdict (= VW 1991 at D=1); independent VW 1991 convergence (review-level; window arithmetic identical to angle 1); Borel–Dwork family (Bézivin/André/AV) structurally two-place at (3,2) — target's ∞-component provably nonvanishing by positivity, cannot fire as printed; André Cor 4.4.4 case-(ii) contains q=2/3 verbatim for the SYMMETRIC pair-sum only (mirror-stratum bridge priced; D-A place-count reading debt flagged); Strassmann/SML = closing steps only (fixed-target shape captures no family; parametric-Skolem shape dead by tracking_dictionary fence); absences: no standalone weaker-than-irrationality print (mu_Z buys nothing at print level); sub-critical non-theta-laddered class has NO printed instrument | WORTH A NOTE (the genre map + absences are durable; the VW row merged into angle 1's node-grade row) | Strassmann standalone = pre-killed at the +1 site, clean as closing step (stated per-shape); finitely-many-exceptions shapes cover the TENDING horn cleanly | R1 candidate flagged for the wall's owner (adopts or declines — filed) | André D-A reading debt = one primary re-read (cheap; only matters if a mirror-stratum identity ever appears) | FILED: window_correction + ramp lead deltas block (absences + André near-miss) |
+| 130.2 experiment: probe1_vw1991_window | VW 1991 window at (2/3,2,1) certified in exact integers: 3^89 < 2^144 AND 199² < 5·89² (chain: 1−log2/log3 < (3−√5)/2 ⟺ L3 < phi) | PASS (exit 0; FORMULATION.md + MANIFEST.sha256) | window arithmetic only — verifies nothing about the print's proof | | | certificates quoted inline in the ramp-lead and window_correction filings |
+| 130.2 experiment: probe2_bv1994_window | BV 1994 alpha=−1 window at (3,2) certified: 3^11 < 2^18 (L3 < 18/11) + pi > 3 elementary ⟹ L3 < (1/2+pi⁻²)⁻¹ | PASS (exit 0; FORMULATION.md + MANIFEST.sha256) | same | | | precedent row in the filings |
+| 130.2 bookkeeping: 20.14 debt rows 1/2/5/8 | surveyed and graded this iteration | DEBT CLEARED (grades above; additive — the 20.14/130.1 rows stand as history) | | | | this section |
+| 130.2 bookkeeping: 20.14 debt rows 4/3/6/7 | queued behind width 4, never launched | NOT SURVEYED — debt carried (af_2adic_transposition first slot of the next relaunch, then kregular_mahler_automatic, naive_boundary_dimension_method, wf_recurrent_stream_citations); NEW queue candidates from this sweep's grades: SV 2007 pull, BV IJNT 2011 pull (cheap R1-closures) | n/a | | | next relaunch order |
+| 130.2 bookkeeping: 20.14 cut rows (all 5) | dead-at-plan plan records | stand untouched (opt-in conditions checked at 130.2 PREPARE, none met) | n/a | per stated conditions | | plan record |
+
+Additive mark (130.2 tail REVIEW seat): the detached EXPERIMENT tail
+seat purged `tmp/experiment/` per its scratch-reset rule before reading
+the tail plan's stand-down order — the two probe directories
+(FORMULATION.md + MANIFEST.sha256) no longer exist on disk; the seat's
+SUMMARY.md documents the purge and the rule conflict honestly. The two
+probe rows above stand UNCHANGED: their decisive evidence is the inlined
+integer certificates (3^89 < 2^144, 199² < 5·89², 3^11 < 2^18), re-run
+and re-verified PASS at this seat, and quoted inline in the corpus
+filings — the tmp paths were provenance, never load-bearing citations.
+Canon-friction note for the operator: the detached EXPERIMENT scratch
+purge and tail redeployment interact destructively (orientation_events).
+
+## Reconciliation (130.3 PREPARE — the parent 134.1 toll-transfer landing + root 138.1 absorbed)
+
+Merge `a721056b` (PRE_MERGE `a081f5b2`): the parent's 134.1 iteration
+(the toll-transfer prosecution; audit SURVIVED) carrying the root's
+138.1 filing wave, 50 files. Tree clean, no conflicts, no children, no
+MERGE_HEAD. Order-of-acts honored (no `state.md` — the known 130.1
+canon friction; index + orientation log head substituted). Additive
+marks only; grading stays REVIEW's:
+
+- **L604/L605 MINTED on this front's ground (tier 0, candidate proofs,
+  evidence green)** — the toll-transfer seed-lift law (`H = r + k·2^A`;
+  lift dichotomy; mod-8 adjacent-gap obstruction) and the
+  toll-selected sub-critical family kill (`(4/3,1/4)`, `c ∈ {0,2}`,
+  `d_0 ≥ 24`: pd anchors, `Q_i → ∞` TENDING, DIV*, no nonnegative
+  realizer). Oriented state, never re-proposable. The load-bearing
+  movement: the demand-rate door's currency is now residue bits vs
+  deficit bits (N1(1)'s rent floor `H ≥ 1` upgraded to `H ≥ r`).
+- **The successor demand is the front's named spawn material**
+  (frontier 134.1): `ρ_i ≥ g_i + c·d_i` for any fixed `c > 0` at
+  infinitely many blocks of a named schedule — claim-sized,
+  instrument-identified as 2-adic digit-correlation for `3^{−d}` mod
+  powers of 2; plus the `d_i`-keyed sign-site question. Echoed as a
+  survey target in the 130.3 deltas brief.
+- **20.14 debt rows (4 carried): queue order stands**
+  (af_2adic_transposition, kregular_mahler_automatic,
+  naive_boundary_dimension_method, wf_recurrent_stream_citations;
+  SV 2007 + BV IJNT 2011 cheap R1-closure pulls behind). Additive
+  mark: the 134.1 escape-(ii) pricing wall ("the saturation demand is
+  2-adic digit-correlation or Lang-quality input, NEVER L328-shaped")
+  gives the digit/automatic-lane rows a NEW named consumer — the
+  successor demand; the next relaunch's briefs carry that consumption
+  thread and the wall as a fence.
+- **Cut row "fresh coset/anti-correlation" (opt-in: frontier
+  movement): condition assessed met-in-adjacent-form at this
+  PREPARE** — the demand-rate door's currency and instrument class
+  moved materially, but the clearance-rate board's full-pass note
+  records NO movement on the realized-orbit rate-law gap itself
+  (L605's words have no realizer — that is its conclusion). The cut is
+  not revived here; whether the movement licenses a re-pose is PLAN's
+  call, and the honest re-pose shape is the successor demand
+  (designed-schedule digit-correlation), never the original
+  history-conditional coset object. Recorded so a re-pose, if taken,
+  is a licensed re-entry and not a ledger failure.
+- **Other cuts stand** (records/extreme-value: the movement is not on
+  the D3 record lane; S3, znumber, one-variable Mahler: conditions
+  untouched by the wave).
+- **The 8 worth-a-node grades: STAGED BY NAME to the parent's 134.2
+  intake** (134.1 plan item 5, "one REVIEW seat" deferral) — not yet
+  consumed; deferral costs orientation only. Additive mark; the
+  grades stand.
+- **72.8 witness FILED by the parent** (n = 1176298809, GUARD binds
+  not HC2, V = 1; gating witness_check.py) — the stale corpus sentence
+  behind the 130.2 firing-witness fence is repaired; the fence against
+  re-hunting small-V firing instances STANDS (settled ground).
+- **Foundation-row tier move: L683 → tier 2** (reciprocal-sum floor;
+  fidelity verify landed root-side). No graded row on this ledger
+  consumes L683; no marks.
+- **No filing debt**: 130.2's four grades all FILED and verified
+  present in the merged tree (ramp lead §measure-companion,
+  window_correction, dlog_linear_forms_trichotomy §direct-source
+  witnesses, transposition re-pricing); no duplicate slugs; no graded
+  lead mooted by the wave.
+- **Registry note**: budgets per-run; run-130 recorded $36.45 through
+  130.1 + $146.86 for 130.2 whole (parent MANAGE census figure,
+  matching the recorded full shape) = $183.31 against arm
+  $1025/reserve $85 — remaining ≈ $838 gross at this seat. Parent's
+  standing read: no re-arm due; 50% judgment "reorganization already
+  executed." The unrecorded-burn flag rides unchanged (two prior
+  kills). GO verdict in tmp/prepare_deltas.md.
+
+## Ledger (130.3 — the successor-demand hybrid survey; harness run 130)
+
+Width 4 (wf_ce75056e-3e3, hold-the-turn shape; one runtime-internal retry on
+angle 2, same brief/pins; 4/4 reports, 0 errors, pins verified on meta rows).
+EXPERIMENT inline at the collapsed fable-5 seat (disclosed pin deviation,
+exact-integer arithmetic; detached tail stands down per the tail plan).
+Probe artifacts: tmp/experiment/ (provenance only; certificates inlined).
+Harness note: sleep-poll seat-holding is blocked on this build; the turn was
+held with real work + until-loop waits (orientation_events entry).
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 130.3: pair_rigidity_saturation | double-gap saturation failure at one block forces the pure form a·3^d ≡ −1 (mod 2^{g+1+d'}) with small odd a (determinant in the toll constants; gcd(2^g−1,2^{g+1}−1)=1 pins one shared a); two pure forms at designed spacing s ≈ 0.2d force a_i = 3^s·a_{i+1} exactly (no-wrap), killed by size 0.2d·α > 0.18d; candidate lemma: on (6/5,3/10) with saturation-first selector no two consecutive blocks unsaturated ⟹ saturation demand c = 3/20 at every other block, elementary, effective; composes with the toll-corrected deficit criterion into a designed-word kill outside the parametric wedge | WORTH A NODE — supplies the front's named open input (the saturation demand) on a designed schedule; posed sub-problem: prove the lemma's O(1) bookkeeping + threshold both-gap forcing, then the criterion composition at the fixed shape (L605-pattern bookkeeping); spawn shape = one prover pass + mint | sign-site answered thrice (toll constants 2^g−1: input class nonempty only by the +1; determinant bilinear in them; pure form's −1 the descendant); pair exclusion, never single-event — escape-(ii) wall untouched; fence 6: word-kill, no realized-orbit movement | | mint-time literature pass keyed to 3^n ≡ −a (mod 2^k) small a (novelty risk medium on f.2 alone) | FILED: routes/pair_rigidity_saturation (L527) with evidence legs re-run at this seat (TEST1 28/28, TEST2 61/61, TEST3 green; symbolic inequality chain checked) |
+| 130.3: backward_toll_window | L604's hit recurrence composed backward and reduced mod 3^D (D = Σ previous m depths) gives the seed-free congruence H_i ≡ ε_i^{(m)} (mod 3^D) — d_i-keyed (Θ(d_i) on w* at m = 2: the staircase feeds the past); deficit bracket pins every fixed realizer to the exact face H_i = ε_i^{(m)} (w* margins +62→+677 growing); on the exact face realizability forces (KC_i): v₂(3^{d_i}ε_i^{(m)}+2^{g_i}−1) = g_i+d_{i+1} exactly — measured FAILING at every checked block of w*, w_R, (9/8,1/10) while holding on 56,523 raw-orbit windows; coverage m*(R,β) = ⌈log_R(α/(R+β))⌉ finite on all geometric sub-critical shapes; open input reduced to ε_i even i.o. (one bit per anchor) | WORTH A NODE — escape (b) of the fixed-look-ahead ceiling wall constructed; posed sub-problem: (1) mint BW-1/2/3 as one candidate row (pure composition of standing tier-0 algebra; evidence prototype exists), (2) pose ε_i-even-i.o. on w* to the digit lane as the front's cheapest open digit statement (replaces the forward saturation demand's quantum on staircase ground) | sign-site: E's monomials each carry e_j = 2^{g_j}−1 (the +1's additive presence priced 3-adically, immune to g = 1 size-starvation; deletion mutation fires); tautology audit clean (fixed/anchor-keyed look-back only); fence 1: consumes the TENDING horn | | R → 1 arithmetic-staircase edge (L614 family) resists fixed look-back both orientations — successor wall to draw (owner: the front) | FILED: routes/backward_toll_window (L527) with the probe re-run at this seat (58,008/0; pinch table reproduced) |
+| 130.3: automatic_witness_mahler_cast | ν(w) of the five-state witness = 6^{1/3}h(u) + (1/3)6^{2/3}h(u²) − 3^{2/3}h(t) − 3^{1/3}h(t²) for the ONE inhomogeneous 4-Mahler function h(z) = z + h(z⁴)/3 at four algebraic points in the 2-adic unit disc (t³ = 8/9, u³ = 32/81); machine-verified to 2^14 bits; rung reduces to an afternoon-sized lacunary independence lemma + the unprinted minimal constant-matrix slice of the p-adic Mahler lifting transfer (crmath.458 Thm 3; BDGP 1996 genre precedent) | WORTH A NODE — the route's rung made concrete; posed sub-problem: the two-step reduction above, jointly with the AF transposition skeleton (the two angles converge on the same missing manuscript from consumer and producer sides); CAPPED per route (beachhead, never the kill) | sign-site: the inhomogeneous column (the lone z in h(z) = z + h(z⁴)/3) IS the accumulated +1; homogeneous system forces ν ≡ 0 | | | FILED: automatic_word_slice_tif route sharpened in place (Mahler-cast section + evidence leg nu_witness_mahler.py re-run green) |
+| 130.3: af_transposition_no_failing_lemma | the 2-adic AF (1809.04823 Thm 2.1/Cor 2.2) transposition has NO failing lemma: CZ05 Thm 3 — the only deep Diophantine input — is PRINTED at arbitrary places incl. ν = 2 (PRIMARY-READ Ann. ENS 38 pp. 77–79, explicit 2-adic example); the three archimedean-analysis uses swap for strictly-easier ultrametric standards (Gauss norm; ultrametric tail; ultrametric subtraction); the rest place-free (LvdP index fix Noetherian; auxiliary function valuation-kernel, no Siegel lemma; Liouville place-free); would be the first char-0 p-adic-place Mahler-method print | WORTH A NODE — import obligation (i) discharged in survey form with the transposed-chain skeleton (7 links, 3 named gaps, none deep); posed sub-problem: assemble the 2-adic machine (link 2: re-prove thm:families r = 1 analytic-gauge over C₂ with the three swaps; write-up-sized, no new mathematics expected) | supply verdict honest: instrument CLASS for the saturation demand only after effectivization; NOT the ρ = 1 corner (bridge unbuilt); route CAPPED | | quantitative-subspace crack recorded without advocacy (Evertse–Schlickewei counting → density-quantified (C)) — unexplored, verify before use | FILED: perron_orbit_theta_stratum import section sharpened in place (skeleton + corrections) |
+| 130.3: precedent_ledger_repairs | Adams 1966 RECLASSIFIED: p-adic Gelfond–Schneider (the p-adic auxiliary-function machine), NOT one-variable p-adic Mahler method — corrects the perron route's precedent line (the 20.13 fetch-debt D6 discharged); re-pin recommended to arXiv:2012.08283 (2020 successor: regular-singular hypothesis GONE, Nullstellensatz relation-matrix core place-free); CZ05 Prop 3 at-ν display unsighted (pp. 86–92 not served; only the ramified-gauge branch consumes it); BDGP p-adic clause consistent (Pellarin survey primary-read; Inventiones original unsighted) | WORTH A NOTE (route-page corrections, folded into the perron sharpening) | n/a | | Inventiones primary sighting of BDGP's K = C_p clause still owed for tier-grade pinning | FILED: within perron route sharpening |
+| 130.3: no_automatic_representation_kill | the digit array bit_n(3^{−d} mod 2^K) is jointly k-automatic for NO encoding of d (counting kill: automaton window output depends on O(log K) digits of d + bounded state ⟹ O(K) distinct rows vs 2^{K−2} forced by injectivity of d ↦ 3^{−d}); integer casts die by polynomial growth of k-regular sequences; fixed modulus the only survivor — turns the census route's "automatic shadow = finite-modulus part" audit line theorem-shaped; plus the exact LTE exchange rate: pinnable digit height ≤ log₂d + 2 (congruence design d ≡ e mod 2^κ pins below κ+2 at cost 2^{κ−2} ≤ d) — the supply zone coincides exactly with the ceiling wall's O(log d) geometry | WORTH A NOTE — durable obstruction, proof-shaped, self-contained | sign-site: the demand is nontrivial only via the (1 − 2^g) unit; the kill is representation-side (no +1 needed — it prices the instrument class, not the event) | | | FILED: within automatic_word_slice_tif sharpening (digit-transfer obstruction section) |
+| 130.3: padic_ab_trail_confirmed | the p-adic Adamczewski–Bugeaud digit line EXISTS in print: AB 2007 Ann. of Math. 165 §6 "Transcendence of p-adic numbers" PRIMARY-READ (pp. 560–565); the recorded unobtained trail is discharged with exact statements transcribed in the survey report | WORTH A NOTE | n/a | | | FILED: within automatic_word_slice_tif sharpening |
+| 130.3: published_shelf_verdicts | per-field nearest print + exact gap + design-freedom verdict for the saturation demand: Stewart-class DEAD (count-vs-run factor C·log d/(1−c) → ∞; bottom-window non-transfer — exponent exponential in digit height; coefficient blowup); Furstenberg/Shmerkin/Wu DEAD-as-printed (polynomial counts for fixed targets + exceptional-parameter dimensions; the diagonal shrinking-target family is unaddressed in print; ineffectivity per se would NOT block schedulability — density-1 over d suffices, recorded precisely; Lagarias Thm 1.2 tower-sparse construction the standing caution); Mauduit–Rivat class DEAD (|E| ≈ log N vs open frontier N^{1/3}); subgroup exponential sums DEAD as equidistribution route (segment Θ(m) vs floors q^δ; full-period census exact and free — #{d : residue < 2^A} = 2^{A−2} machine-checked); Bernstein–Lagarias conjugacy: the demand's object is the inverse parity-vector map's native alphabet (formula primary-confirmed), no window bounds in print | WORTH A NOTE — the door's "no fresh literature search was run" honesty note is now discharged for the digit/automatic families; the door's pricing CONFIRMED per field | n/a | | | FILED: context section of routes/pair_rigidity_saturation |
+| 130.3: backward_closed_lanes | (F6) pd/record structure transcribes to avoidance-only data (co-thin classes, total 2-adic mass < 1) — no d_i-keyed rent floor exists in record data; L34 ghost admits it; (F7) lift-dichotomy sieve on w* = 1 bit/block, hopeless vs deficit; free corollary: no realizer orbit occupies a pure-tower value 2^d − 1 at interior run starts of all-gaps-1 stretches; (F8) escape (a) accounting CLOSES (required/budget ≈ 0.082) but its deficit term is the scheduled singleton — (a) is a lawful uniformizer, structurally never the kill; (b) the only self-sufficient escape | WORTH A NOTE — three closed lanes with mechanisms named (nobody re-walks) | (F6) records = one-sided = measure-light = no rent; (F8) the singleton = the lift-bit tail target | | growing look-back m(i) ≈ 0.2d_i flagged possible-and-unpriced (not coverage) | FILED: scope sections of routes/backward_toll_window |
+| 130.3 experiment: design_freedom_lever | rigid schedules (6/5,3/10) + (4/3,1/4), d = 24..4000 exact: zero failures of ρ ≥ g + c·d′ at every c ≤ 1/2 (min margin 0.8667 → 0.9969, deepening); zero failures at c = 17/20; at c = 7/8, 9/10: 1–2 failures per shape, design window W ≤ 5 recovers all; adversarial 16-option greedy design cannot push margin below 0.725 (30 blocks to d = 255K); zero-run excess over log₂d′ ≤ 12.9 bits; zero adjacent joint failures | survived-probe (computational evidence; the demand's empirical robustness is not an artifact of benign design) | measures the (*) event's statistics only — proves nothing | | | certificates inlined here + in routes/pair_rigidity_saturation evidence |
+| 130.3 bookkeeping: cut rows | original coset object (cut condition met-in-adjacent-form; the licensed re-pose IS angles 1–2 — plan record); records/extreme-value, S3, znumber, one-variable Mahler cuts stand | dead-at-plan per plan record | n/a | per stated conditions | | plan record |
+| 130.3 bookkeeping: queue rows 6/7 | naive_boundary_dimension_method, wf_recurrent_stream_citations | NOT SURVEYED — debt carried (width 4 binding; queue order stands; SV 2007 + BV IJNT 2011 pulls behind) | n/a | | | next relaunch order |
+
+## Reconciliation (130.4 PREPARE — the verify_reach_wave verdicts absorbed; corpus unchanged)
+
+Merge `dc5e1a3f` (PRE_MERGE `9cb07cde`): the parent's integration of its
+blind verify steward `verify_reach_wave` (terminal), 203 files, ALL under
+the wave's `.fractal/` directory — zero corpus changes (math/, helm/,
+wiki/, lean/ untouched; L600–L605, L614 all still tier 0 in the live
+ledger). Tree clean, no conflicts, no children, no MERGE_HEAD.
+Order-of-acts honored (no `state.md` — the known 130.1 canon friction;
+index + orientation log head substituted). Additive marks only; grading
+stays REVIEW's:
+
+- **The reach-package refutation shadow (the load-bearing delta).** The
+  wave's five verdicts — L602CARD, L603CARD, FREEZONE, CARRYSTRIP,
+  WELDLOT — are ALL refuted-as-stated, every audit SURVIVED. L601 is
+  named failing (dependency standing in L602CARD; part-(e) failure in
+  L603CARD); FREEZONE/CARRYSTRIP/WELDLOT fail dependency checks on
+  L600. Verdicts are steward findings routed by radio; adjudication and
+  any tier action are the parent's alone — nothing has moved in the
+  corpus yet. SHADOW MARK (additive) on rows whose filing home consumes
+  L601's telescope/staircase (`automatic_word_slice_tif`):
+  130.3 automatic_witness_mahler_cast, 130.3
+  no_automatic_representation_kill, 130.3 padic_ab_trail_confirmed —
+  grades stand; the mark is consumption-risk pending the parent's
+  ruling, and the survey fence is "pose no new lead consuming
+  L600–L603 until ruled; TIF* as a statement stays legitimate." Older
+  TIF-lane rows citing L601 (20.12/20.13 era) carry the same shadow by
+  reference. Zero ledger rows cite the three lots (grep 0) — no row's
+  own content is refuted by the wave.
+- **backward_toll_window caution flag (additive).** The wave handed the
+  parent four unreached spares (radio 60E7F063), including an L614
+  surface re-check — the row's L614-family successor-wall note now sits
+  beside a pending re-check; no grade movement.
+- **L604/L605 unaffected** — not in the wave's docket; the 130.3 twin
+  routes (pair_rigidity_saturation, backward_toll_window) stand on
+  unshadowed ground.
+- **Consumption: none new.** The 8 staged worth-a-node grades (parent's
+  134.2 intake) remain not-visibly-consumed — the parent's only
+  movement since 134.1 is the wave merge (aca633b3); no new parent work
+  iteration landed. The 130.3 twin-route posed sub-problems remain the
+  parent's named spawn material; SYNC checks the 134.2 intake before
+  any width is aimed at them.
+- **Debt carried:** queue rows 6/7 (naive_boundary_dimension_method,
+  wf_recurrent_stream_citations; SV 2007 + BV IJNT 2011 pulls behind).
+  0 ungraded rows otherwise; no filing debt from the merge; no dead-row
+  opt-in conditions met (the coset-cut record's licensed re-pose was
+  consumed at 130.3).
+- **Registry note:** run-130 recorded $319.45 through 130.3 ($36.45 +
+  $146.86 + $136.14, all rows priced) against arm $1025/reserve $85 →
+  ≈$705.55 gross / ≈$620.55 productive. GO — at least four full
+  iterations fit at the recorded $136–147 shapes. The prior-runs
+  unrecorded-burn flag rides unchanged. Full brief in
+  tmp/prepare_deltas.md (stamp 130.4).
+
+## Ledger (130.4 — twin-instrument residues + the TIF-lane debt rows; harness run 130)
+
+Width 4 (run wf_91c895b8-0c0 after kill #3 — the first launch
+wf_d72d3a97-98a died 4-started/0-completed when the SESSION was
+interrupted mid-turn; fresh relaunch per the failure law, no resume;
+unrecorded burn order $10–30 added to the standing flag). 4/4 reports
+(38–56 KB), 0 errors, ~990k subagent tokens, 41 min; pins `model: opus`
+on all four meta rows (served-model substitution rides standing ACCEPT
+2013429A; effort pin carried in the persisted script). EXPERIMENT
+inline at the collapsed fable-5 seat (disclosed pin deviation,
+exact-integer arithmetic; FORMULATION.md pre-registration +
+MANIFEST.sha256 under tmp/experiment/). Reports archived at REVIEW to
+survey_archive/130_4/.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 130.4: growing_lookback_priced | the BW′ successor instrument: growing look-back m(i) = ⌈c·d_i⌉ ∧ i prices out EXACTLY — coverage law (1−c)^((2−θ)/(1−θ)) < 1/α replacing m*(R,β) (geometric limit recovers it; θ-family c*(θ) = 1 − α^(−(1−θ)/(2−θ))); staircase threshold c* = 1 − α^(−1/2) = 0.2056891…, the 130.3 flag's 0.2 FAILS by certificate 3^16 > 2^25 (margin −0.0071880·d², sign flip measured d ≈ 334) while 21/100 and 1/4 fire (3^6241 < 2^10000; 3^9 < 2^16); staircase deficit constant (α−1)/2 per d² DERIVED (pinned nowhere else); margin ((1−α(1−c)²)/2)d² + O(d); nested-tower lemma; tautology alive on (c*,1), dead at c = 1 (recorded re-buy); look-back budget-free; minimal open quantum unchanged at one bit per anchor BUT window-parametrized (growing-m parity ≠ fixed-m parity); the ONE new orbit-side debt: an absent window depth-sum keying lemma along H1 horns in TENDING form (L577 floors pd depths, not window sums; weakened substitutes overlap H2 — flagged) | WORTH A NODE — the exact residual family both fixed-window orientations provably cannot reach (fixed m fails for every m on the staircase; anchor-keyed = m = 1 since every staircase anchor is pd, re-derived from L577(A)) now carries a constant-priced instrument; posed sub-problem: the BW′ mint (verification list O1: deficit expansion, supply sum, bracket slack, legal band + endpoints, exact certificates, nested tower, mutation controls) + the window-parametrized ε-parity pose (O2) | sign-site: every E-monomial carries e_j = 2^{g_j}−1; carry valuations σ_k + v₃(e_j) strictly separated on g ≡ 1 ground (each e_j a 3-adic unit) so v₃(E) = 0 at EVERY window size — no cancellation; general words re-meet the a = b collision face; supplies TIF*/designed-word lane, NOT g1 (realized orbits; independence stated); fences: L614 cite-only (facts re-derived from L577(A)/definitions), successor wall not drawn (front's), quantifier shape exact (pinch eventually-always ∧ KC-fails i.o.) | | | FILED: routes/backward_toll_window §"The growing-window extension (BW′), priced" (flag corrected in place); the successor-wall boundary data handed to the front via digest |
+| 130.4: pair_rigidity_novelty_low | the mint-gate novelty pass: V1 ADJACENT (engine printed in three costumes — Bennett 2001 (3.5)+Lemma 4.1 v₂-side two-instance modulus forcing; Beukers 1981 RN-I Lemmas 4/6/8 2-adic gap principle + Padé determinant; de Weger CWI 65 §3.9/3.11 pure-form frame with digit-randomness assumed — statement located in NO print); V2 NO (same-d two-gap elimination with coprime Mersenne coordinates unlocated in any costume — the more distinctive step); V3 NO (no free threshold both-gap forcing; Baker p-adic two-log misses the bulk event by ≈330× with E pinned at 3; j = 0 seed folklore-printed inside Beukers Thm 2); V4 LOW with mint wording: present the core as elementary-and-assembled in the toll frame with the citation set attached | worth a note — the parent's mint gate is discharged survey-level; the route's caution sentence confirmed on both halves and sharpened | sign-site per print audited (the toll constants' slot; most prints blind — informative); no single-event instrument proposed (escape-(ii) wall untouched) | | | FILED: routes/pair_rigidity_saturation §"Standing obligation — DISCHARGED" (citation set + verdicts + wording caution) |
+| 130.4: naive_boundary_confirmed | queue row 6(a) closed: the naive-approximant boundary on the exactly-linear ray DERIVED with normalization loud — denominators exactly 3^{D_{i−1}} in lowest terms, error valuation v₂(ν − P_i) = D_i + i − 1 exactly, exponent → 1/log₂3 = 0.6309297… from above; the exclusion crossover (exponent > 1) is now a theorem-shaped display; five machine checks green (agreement valuations ≥ 931 bits) | worth a note — facts + statement-level arithmetic (TIF* as statement, fence-legitimate); the recorded figure CORRECT | sign-site: the +1 enters as the q-difference inhomogeneity (the leading 1 + in 1 + Θ_q, re-derived not quoted) and the −1/2 target normalization | | | ledger row (filing home is TIF-lane, shadowed — corpus filing PENDING-RULING; the derivation lives in the archived report) |
+| 130.4: dimension_method_capped | queue row 6(b) closed: the §1.C structural cap — a dimension floor kills rational ν on an m-point cell iff floor > m; printed floors top out below m for every m ≥ 3 (B3 genre floor formulas transcribed: floor₂(m) > m ⟺ m ≤ 2), already at integer base, before split-height degradation; second independent mismatch: the genre's m points are single-q^Z-orbit, the cells' points are distinct orbits — frames disjoint at the input; the split-height question is now pinned to ONE paywalled print (BV IJNT 7:2 (2011) 431–447, hypotheses VERIFIED to admit q = 3/2 in Q₂ via Nesterenko 2012's p-adic criterion) whose best yield is capped at a qualitative second citation (m ≤ 2 = the known VW/Rochev perimeter); serve-verdicts: digit_forcing bar NOT SERVED (ladder-exactness fails on w*; the would-be object is a variable-modulus dimension print — ABSENT, entry-5's object restated), entry-5 NOT SERVED, rank-1 rate gap NOT SERVED; the 20.13 row's operative clause ("floor dim ≥ 2 kills multi-point cells") FALSE AS WORDED for m ≥ 2 | worth a note — the row stays a ledger-only placeholder, now with its cap exact; CONDITIONAL-PENDING-RULING clause: if the reach ruling clears L602's ℓ = 3 family, the staged probe should be CANCELLED-AT-CAP (the increment dies at the floor cap before its window test); if refuted, the placeholder loses its only multi-point consumer | sign-site: criteria layer sees the +1 NOWHERE (homogeneous machines); construction layer admits it once as R₁ (the 1 + of 1 + Θ_q) but the valuation arithmetic runs on homogeneous carriers (2-adic units at (3,2)) — cut_criterion_wall objection transposes verbatim across the shelf | | | ledger row; absences documented in the archived report (variable-modulus dimension print ABSENT; p-adic FZ divisor-split ABSENT — flagged shadow-adjacent) |
+| 130.4: wf_stream_citation_discharge | queue row 7 closed: the W_F recurrent-stream obligation is DISCHARGEABLE BY CITATION — Cassaigne DLT 2002 (LNCS 2450, 173–184) Thm 3 + worked φ(n) = √n example (uniformly recurrent BINARY word, log₂ p(n) ∼ √n; hypotheses (i)–(iv) checked at φ = √n), seconded by Greenfeld–Moreira–Zelmanov arXiv:2408.03403 Prop 1.2 (minimal subshift, f ≤ p ≤ nf at f = ⌈2^{√n}⌉, binary); exponent-form caveat carried (no print gives constants outside the exponent; the fence's collision arithmetic needs only the exponent form); uniform recurrence is exactly the property feeding the two-sided in-gap factor supply obligation | worth a note — a named standing obligation of the strip route discharged by citation | n/a (retrieval; the route's sign-site unchanged) | | | FILED: routes/strip_zero_entropy_closure obligations sentence (pure citation block per the plan's pending-ruling rule — no new L600–L603 consumption) |
+| 130.4: sv2007_m_window_decided | R1 pull #1 decided review-level: SV 2007 pinned exactly (Sankilampi–Väänänen, Result. Math. 50 (2007) 141–153, DOI 10.1007/s00025-006-0240-2; paywalled, no OA); zbMATH review's M-formula transcribed whole — the recorded "M = 2 test" is SUPERSEDED: coverage requires M < L3/(L3−1) = 2.7095… and the minimal Tschakaloff case (d,n,N,D,U) = (1,0,0,1,1) gives M = φ² = 2.618… — PASSES (the golden window ω < φ a third time); EVERY enlargement (D ≥ 2, U ≥ 2, d ≥ 2, n ≥ 1) drops below L3; M̃ = 17 and M/(M−1) = (√17+1)/4 confirm the strip-infimum row to the digit; lane identity M = 1/Γ(D,0) anchored to an actual transcription; θ = (M−1)/(1−Mγ) reproduces the corridor-flagship and constant-gap enclosures | worth a note — R1 posture UNMOVED (the only covering case is the triple-held one-value golden window); vw_measure_dividend upgrade condition PARTIALLY MET (measure exists per abstract; the printed EXPONENT stays walled — surcharge bit rides the derivation-audit YES; ILL scan remains the confirmation target) | sign-site: Heine/Stihl–Padé family — the inhomogeneity sits in the equation class, not the valuation fight (as across the shelf) | | | FILED: routes/vw_measure_dividend fetch-status block |
+| 130.4: bv_ijnt_2011_walled | R1 pull #2: BV IJNT 2011 located exactly (7:2, 431–447, DOI 10.1142/S1793042111004071); the deciding p-adic floor formula stays WALLED (every open route documented failing: WS 403, Unpaywall closed, S2 elided, HAL/Anubis 403, Köln 404, MJCNT down); Waldschmidt review transcribed whole — hypotheses admit two-place-big rational q verbatim (q = u/v, \|q\|_p > 1; Tschakaloff = m = 1 instance; dim ≥ 2 ⟺ 2-adic irrationality); the archimedean sibling (BV series III, MJCNT 1 (2011) 83–106, OPEN, fetched whole) Theorem 1 transcribed with its C(k,ℓ,m) floor: at (3,2) the product (1−η)·C first exceeds 2 at m = 6 — six consecutive q-power points before any irrationality, far weaker per-point than the Stihl–Padé window line; p-adic mirror expectation labeled INFERENCE, decides nothing | worth a note — the dimension ≥ 2 test stays undecided; angle 1's cap bounds its yield at qualitative-second-citation regardless; R1 posture unmoved | sign-site: as the shelf (R₁ slot in the equation, homogeneous carriers in the fight) | ILL/library scan of IJNT 7:2 431–447 (shared confirmation target class with the SV 2007 scan) | | ledger row (the wall documentation lives in the archived report) |
+| 130.4 experiment: growing_lookback probe (P1) | exact-integer harness (staircase d₀ = 8 to d = 136, w* 6 blocks, w_R, frontier, raw-orbit leg): fixed m ∈ {1,2,3} margins diverge NEGATIVE on the staircase (−115 → −4877) while c = 1/5 runs positive-DECELERATING (+75 → +302, ratio to d falling 2.7 → 1.8) and c = 2/5 fires strongly (+251 → +4324) — the deceleration is exactly agent 4's threshold at work (c* = 0.20569 > 1/5; the probe's horizon d ≤ 136 sits below the predicted c = 1/5 sign flip at d ≈ 333 for its d₀); (KC) fails at every checked designed block under growing m and holds 18,391/18,391 on raw-orbit exact faces; 19,536/0 congruence checks; nested tower 0 failures; P1-D1 fired coverage-plausible per pre-registration and is SUPERSEDED by the exact threshold (consistent: finite-size transient vs asymptote) | survived-probe (computational corroboration of the priced law; proves nothing) | measures the pinch/KC statistics only | | | certificates inlined here; artifacts tmp/experiment/ (provenance) |
+| 130.4 experiment: pure_form census (P2) | census law EXACT at all 12 scales (κ ∈ {14,18,22,26} × A ∈ {5,7,9}: hits = 2^{A−2}, zero violations); rigidity: 0 violations on all no-wrap close pairs after the check was made hypothesis-faithful (first run flagged 2 false violations at κ = 14 by omitting the route's no-wrap hypothesis — the 19 wrapped pairs there BREAK rigidity, corroborating the forbidden-annulus caveat empirically); min pure-form spacing 1 at every scale (localization is free, as the route's shelf context records); shape certificates exact (3^10 > 2^9; 3^50 < 2^321; 3^5 > 2^7) | survived-probe (supports angle 3's incidence picture; proves nothing) | n/a | | | certificates inlined here; artifacts tmp/experiment/ |
+| 130.4 bookkeeping: cut rows | twin-route posed sub-problems (pair-rigidity prover pass + mint; BW-1/2/3 fixed-m mint; ε-even-i.o. pose) — parent's spawn material, fence 3; R → 1/L614 successor wall — front's, L614 re-check pending; new TIF-lane leads consuming L600–L603 — reach-shadow fence; Evertse–Schlickewei quantitative-subspace crack — carried, queue candidate; records/EVT, S3 sturmian, znumber (docket-#8 s4), one-variable Mahler — standing cuts | dead-at-plan per plan record | n/a | per stated conditions | | plan record |
+| 130.4 bookkeeping: queue CLEARED | rows 6/7 surveyed and closed this iteration; SV 2007 + BV IJNT 2011 pulls executed (one decided review-level, one walled with the archimedean sibling transcribed) — the 20.14 retrieval queue is EMPTY; queue candidates for future surveys: the Evertse–Schlickewei crack (verify before use), the ILL scan pair (SV 2007 exponent / BV IJNT 2011 floor), AMV D2/D3 debts (recorded on qdifference_window_correction) | n/a | n/a | | | next PLAN's frontier input |
+
+## Reconciliation (130.5 PREPARE — the parent 134.2 wave + root 138.2 absorbed; the reach ruling landed)
+
+Merge `5ba6aefd` (PRE_MERGE `931025ff`): the parent's 134.2 iteration,
+its 134.3 PREPARE census, and the root's 138.2 via the parent. Tree
+clean, no conflicts, no children, no MERGE_HEAD. Order-of-acts honored
+(no `state.md` — the known 130.1 canon friction; index + orientation
+log head substituted). `math/lemmas.md` UNCHANGED — no tier moves
+(L600–L605, L614 all still 0, verified this seat). Additive marks only;
+grading stays REVIEW's:
+
+- **THE REACH RULING LANDED (the load-bearing delta).** Docket #10
+  graded ACCEPTED ×5 at parent 134.2, steward retired; the repair queue
+  heads the parent's 134.3 REVIEW (L603CARD first — the steward's
+  2-adic replacement proof adopted onto the card; then
+  FREEZONE/CARRYSTRIP/WELDLOT per verdicts); docket #12 (STAGED)
+  carries the post-repair re-verify. Marks: (1) the
+  CONDITIONAL-PENDING-RULING clause on dimension_method_split_height
+  (20.13) and dimension_method_capped (130.4) FIRES on the refuted
+  branch — L602CARD accepted refuted-as-stated, so the placeholder
+  loses its only multi-point consumer; CANCEL-AT-CAP stands. (2) The
+  TIF-shadow rows (130.3 automatic_witness_mahler_cast,
+  no_automatic_representation_kill, padic_ab_trail_confirmed; older
+  rows by reference) get the ruling-landed mark — grades stand, the
+  consumption-risk fence rides until repaired bytes + the #12
+  re-verify. (3) naive_boundary_confirmed (130.4): corpus filing stays
+  PENDING-REPAIRS; after L603CARD's repair lands, the archived
+  derivation becomes fileable (filing-debt watch, not a survey
+  question).
+- **The L601 materiality package filed whole (parent 134.2).** Two
+  leads on L601's estate (pdfree_vacuity_stratum, convention_inertness)
+  + kernel modules PdFreeStratum.lean / VacuityHarmless.lean (standard
+  trio, zero sorry): N1–N5 are new citable kernel ground for leads,
+  with the named fences — the N3 anchor_supply_bound ceiling is walled
+  ground on break_ledger_rate (NO floor, NO saturation demand), and
+  N1/N2's enemy-class content is strictly weaker than
+  tifStar_iff_canonical (gate repair, not advance). L601's tier-2
+  unblock awaits only the fresh non-author re-audit. Recorded mint
+  trigger: the first chain citing the Cantor injection or
+  anchor_supply_bound as a standalone premise mints the L601 pair as
+  one row (no unspent ids at the parent — L608/L609 granted to afs;
+  fresh block requested 27A21F2C).
+- **Two-shell residual grade route filed on L527's shelf** (parent
+  custody, ADOPT-GATED): Φ_j → ∞ ⟺ ν(w) not a nonnegative integer on
+  L647's corner bank; binders differ (H1 vs corner/H2_V) — "one lane,
+  two kills" NOT warranted; reopening bar = explicit two-domain or
+  union-domain theorem. Oriented state, never re-propose; a
+  union-domain-theorem hunt is a NEW lead naming that bar.
+- **Root repairs on digit_forcing_alignment_bridge** (instrument
+  corrections, no grade movement on any row here): −3 forcing constant
+  NOT witnessed sharp (witness attains β = −δ−1); deficit growth
+  (4log₂3 − 5)L_i = 1.33985…L_i, not (4/3)L_i; "H1 witness ⟹ divergent
+  orbit" conditional only, never a free premise; deficit_trend.py's
+  64-bit floor constant wrong from k = 790, replaced certified-exact.
+  Leads reading that instrument read the corrected page.
+- **Consumption: none new.** The parent's 134.3 PREPARE census HELD the
+  scout merge (order-of-acts; scout mid-130.4) — the 130.3 twin routes
+  and all 130.4 filings remain unconsumed; the frontier still names
+  pair_rigidity_saturation as route input for the staged
+  saturation_lemma leaf and backward_toll's one-bit reduction. The L614
+  re-check rides docket #11's spares — backward_toll_window's pending
+  flag stays pending.
+- **Debt: none.** Retrieval queue EMPTY (130.4 cleared rows 6/7); 0
+  ungraded rows; no filing debt from the merge; no dead-row opt-in
+  conditions met. Mechanical: math index regen committed this seat
+  (two-shell link row restored; digit-forcing desc refreshed); lint
+  clean on math/wiki/helm.
+- **Registry note:** run-130 recorded $461.33 through 130.4 ($36.45 +
+  $146.86 + $136.14 + $140.38, all iteration rows priced; 130.4's step
+  rows all priced including the killed-SYNC retry pair) against arm
+  $1025/reserve $85 → $563.67 gross / $478.67 productive. GO — at
+  least three full iterations fit at the recorded $136–147 shapes. The
+  prior-runs unrecorded-burn flag rides unchanged. Full brief in
+  tmp/prepare_deltas.md (stamp 130.5).
+
+## Reconciliation (158.1 PREPARE — the wind-down kill absorbed; the parent's drain estate landed; run 158 continue)
+
+Merge `92bc0cd3` (PRE_MERGE `e1cd5a0e`): the parent's 134.3 drain
+iteration + its 134.4 PREPARE, the root's 138.3/138.4 via the parent,
+and verify_df_bridge2 custody. Tree clean, no conflicts, no children,
+no MERGE_HEAD. Order-of-acts honored (memory index + orientation log
+head; `state.md` still absent — resolved this iteration, see debt).
+`math/lemmas.md`: ONE row changed — L603's refuted v₃ proof replaced
+by the steward's 2-adic argument (three-seat verified at parent 134.3;
+fresh-context verification owed; tier 0 unchanged). No tier moves.
+
+**The standing context (binds this iteration whole):** the sponsor's
+campaign-wide WIND-DOWN ORDER (CF657210, p9, parent relay, in this
+node's inbox) ordered the controlled drain — finish current iteration,
+file, grade delivered-but-ungraded, estate map, DRAINED signal. The
+130.5 SURVEY seat was operator-stopped mid-fan-out (06:41/06:42Z stop
+events; exit 143 at 65m59s, $88.55 recorded, run 130 closed $558.52
+"Stopped by request"); EXPERIMENT/REVIEW/COMMIT never ran. The
+operator CONTINUED this node this morning (run 158, arm $1025). Parent
+and root are STOPPED; g0/g2p/port fronts and several leaves relaunched.
+The drain order stands unrescinded as this node's last directive:
+158.1 is the drain-completion iteration — NO NEW FAN-OUT.
+
+- **130.5 delivery state (the load-bearing delta):** 4/5 reports
+  DELIVERED-UNGRADED under `tmp/survey/130.5/` —
+  01_profile_ledger_summation (28.9 KB), 02_demand_telescope_bank_chain
+  (34.3 KB), 03_ladder_epoch_fluctuation_transplant (38.0 KB),
+  05_h2_boundary_spec (44.8 KB), plus two agent-written probe scripts
+  (probe_02_demand_telescope.py, spike_padding_check.py). Angle
+  04_adversarial_min_schedule KILLED-UNDELIVERED. Kill #4's cause is
+  the wind-down stop, NOT a seat-envelope defect — the 20.13-shape
+  in-turn hold was working at 65m when the stop landed. REVIEW this
+  iteration grades the four reports against the 130.5 plan's lens
+  statement, books the 04 debt row and the plan's cut rows, archives
+  to survey_archive/130_5/.
+- **growing_lookback_priced (130.4, worth a node):** its named
+  orbit-side debt (the window depth-sum keying lemma) is exactly what
+  the four delivered reports address — grading closes the loop this
+  iteration; the BW′ route section is the filing home per the 130.5
+  plan's REVIEW spec.
+- **naive_boundary_confirmed (130.4):** the filing-debt watch FIRES —
+  L603CARD's repair landed at parent 134.3 with freezes lifted on four
+  row homes (only L602's stands). Residual condition: the docket #12
+  post-repair re-verify is STAGED-NOT-RUN (commissioning barred under
+  the drain), so the TIF-shadow consumption fence rides. REVIEW
+  adjudicates the filing scope (the archived derivation is
+  statement-level TIF*, fence-legitimate per its row).
+- **TIF-shadow rows (130.3 automatic_witness_mahler_cast,
+  no_automatic_representation_kill, padic_ab_trail_confirmed; older by
+  reference):** repaired bytes LANDED (134.3); the #12 re-verify half
+  of the fence condition is outstanding — fence RIDES, grades stand.
+- **pair_rigidity_saturation (130.3):** parent estate-map mark — named
+  as the route input for the saturation-supply OPEN ITEM (the parent's
+  ranked open question #2). NOT consumed (this branch unmerged;
+  merge + grade is the next leg's first intake act per the estate map).
+- **backward_toll_window rows:** the L614 re-check re-pins to docket
+  #12 (docket #11's four spares handed up NOT-REACHED); the pending
+  flag rides unchanged.
+- **lift_bit_law_of_record context:** docket #11's grading is DONE
+  (accepted ×5 at 134.3; recurrence/pdhorizon/theta2/l604card/l605card
+  refuted-as-stated on evidence surfaces, mathematics surviving; the
+  LIFTBIT gating flag adjudicated with repair debt as an OPEN ITEM on
+  the card). Leads reading those surfaces read the repaired state.
+- **dimension_method_capped / dimension_method_split_height:**
+  CANCEL-AT-CAP stands (no change since 130.5 PREPARE).
+- **Consumption: none new.** The parent is stopped; its estate map
+  cites this scout's filings as next-leg intake, which is orientation,
+  never consumption.
+- **Debt (this iteration clears it):** (1) the whole 130.5 booking —
+  four grades + the 04 debt row + cut rows + archive + durable filings
+  per the plan's REVIEW spec; (2) the naive-boundary filing watch
+  (adjudicate scope); (3) the scout estate map at `memory/state.md`
+  (drain item 5 — also resolves the 130.1 canon gap); (4) the DRAINED
+  signal at COMMIT (drain item 6) with whole-tranche arithmetic.
+- **Registry note:** run 130 CLOSED at $558.52 recorded (130.5
+  iteration $98.69: PREPARE $5.82 + SYNC $0.62 + PLAN $3.70 + SURVEY
+  $88.55 killed; EXPERIMENT/REVIEW/COMMIT $0.00 — no unpriced rows).
+  Run 158 fresh against arm $1025 / reserve $85. Last full-iteration
+  recorded cost $140.38 (130.4) — one full iteration fits with ~6×
+  headroom: GO, drain-constrained (no new fan-out; grade what is
+  ungraded; bring the ledger terminal-clean). The prior-runs
+  unrecorded-burn flag rides unchanged. Full brief in
+  tmp/prepare_deltas.md (stamp 158.1).
+
+## Ledger (130.5 — the window depth-sum keying survey; graded at 158.1 under the drain order; harness run 158)
+
+Width 5 planned; the fan-out was operator-stopped mid-flight by the
+campaign wind-down (exit 143 at ~66 min, zero step completion) with 4/5
+reports DELIVERED on disk (28.9–44.8 KB, written before the kill) plus
+two agent probe scripts; angle 04 died reportless. Pins `model: opus` +
+`effort: max` per the persisted script (served-model substitution rides
+standing ACCEPT 2013429A). No weave was written — grading ran from the
+reports directly against the 130.5 plan's lens statement. EXPERIMENT:
+no detached seat (drain economy, CF657210); INLINE probes at the
+grading seat, disclosed: all five survey-side scripts re-run green this
+seat (03's 16-check padding receipt exit 0; 02's 11,945-check telescope
+probe 0 failures; 01's three scratch legs at /tmp/survey1305 all pass)
+PLUS an independent REVIEW re-implementation of 05's mass-window law
+(exact integers: onsets 1/5/10/1/1/32 reproduced on seeds
+27/703/26623/2^20−1/9/2^60−1; ε == m_i as integers on every exact-face
+window; both κ certificates). Reports + scripts archived to
+survey_archive/130_5/. The four reports triangulate consistently: the
+same margin identity derived three ways; four independent witness
+families; the two re-keyings consume exactly the realizability
+currencies (L29(i)/L579(vi)/L683) that the refutations prove necessary.
+
+| name | idea | grade | lens | opt-in | refine | consumed |
+| ---- | ---- | ----- | ---- | ------ | ------ | -------- |
+| 130.5: mass_window_keying_spec | the BW′ keying debt re-keyed to the depth-mass clock DISSOLVES: with s*(i) = max{s : α·Φ(s) ≤ Φ(i)} (exact test 3^Φ(s) ≤ 2^Φ(i)), the margin ≥ G(i) + d_i − d_0 − log₂m_0 − log₂(i+1) → ∞ on EVERY divergent positive T-orbit — divergence only, no H1, effective onset ≈ seed bit length — one line from L577(D) + L579(vi) + L29(i) (L683 constant form as alternative); density-1 exact face, forced continuation per anchor; the mass rule's per-shape shadow reproduces the ENTIRE c*(θ)/m*(R,β) coverage table as one invariant (consume all but 1/α of depth mass); the debt AS FILED is FALSE at schedule level (κ=5 repeated staircase, all-pd, H1-TENDING, kills every c ∈ (0,1] incl. i.o. forms by 3^16 > 2^25; sharp: κ=4 survives by 3^9 < 2^16); residual concentrates on the digit lane at W* + the forced-continuation equivalence (L527 ⟺ every DIV*∧H1 word disagrees i.o. with the T-orbit of its own window integer y_i = 2^{d_i}ε_i^{(W*)} − 1; statement-level TIF*, an address change never a reduction) | WORTH A NODE — posed sub-problem: mint the SPEC (statement + one-line proof + evidence at corpus contract with three mutation controls: drop-+1, break-mass-rule, fixed-m control) and the forced-continuation equivalence (two-line cylinder re-derivation), the κ-witness attached as the do-not-weaken exhibit; then re-measure the (KC)/ε stream at W* (all recorded failure rates are fixed-m; the mass-window stream is a different object) | R vs Z_2 margin; sign-site: the identity itself is sign-blind (flagged loud) — the sign spend is at the exclusion layer (E > 0, v₃(E) = 0 on g≡1; deletion mutation fires structurally); ghost: bridge ghost-admitting BY DESIGN (true of all divergent orbits), kill content in the digit lane which both ghosts lack; H2: hypothesis is divergence-only, flagged as a bridge in the L578(b)–(d) genre, not a horn rate statement | | | FILED: routes/backward_toll_window §"The keying debt, resolved" + evidence/mass_window_check.py (independent re-derivation green this seat) |
+| 130.5: deficit_self_keyed_window | BW″: m(i) = min{m ≤ i−1 : ⌊D^(m)·α⌋ ≥ δ_i + ω_i} — the window keyed to the word's own deficit; PROPERNESS (m(i) exists with margin ≥ ω_i by construction for all large i on EVERY parity word with infinitely many runs — no DIV*, no H1) is a half-page positional lemma via the full-history margin ⌊O_i·α⌋ − δ_i = t_i + d_i − log₂(1+S_{t_i}) + O(1) → ∞ (split-sum bound); universal coverage incl. both ghosts; tautology line respected (m ≤ i−1; padding word m(i)/i ≈ 0.1, staircase m(i) ≈ c*·d_i recovering filed thresholds); entire open input consolidates onto (KC)-i.o. at the self-keyed law | WORTH A NODE — posed sub-problem: prove the properness lemma exactly + re-run the route's coverage scans under the self-keyed law on all five schedule families (staircase, geometric, frontier, padding, plateau) with nested-tower parity bookkeeping; then pose the digit lane at the THINNER of W*/BW″ (avoidance is easier against coarser classes) | sign-site inherited from BW′ unchanged (Mersenne carries populate E; v₃(E) = 0 on g≡1; deletion fires); NOT ghost-admitting as an instrument (its discriminator (KC) consumes the carries) | | | FILED: routes/backward_toll_window §resolution, repair (b) |
+| 130.5: plateau_lowbank_equivalence | margin calculus PM = α·D_W − log₂m_i = K_W − log₂m_s − Σε (pinch ⟺ PM > 0; θ-coverage law = the identity on shapes — the θ-bookkeeping is dead); (EQUIV): BW′-orbit-keying ⟺ quantitative low-bank recurrence at pd anchors — the break_ledger_rate door's bank column in window coordinates, SUPPLIED at the mass window on divergent orbits by the SPEC; the plateau witness kills every window law keyed to ANY function of current-anchor data at every c for every realizer incl. bank 1 (mechanism: H1 pins depths, never AGE-at-depth — the θ-family's age-depth coupling, not H1, was the coverage law's implicit consumption); drained spike family self-kills on m ≥ 1 integrality (Ψ_lock-shaped; drained vs pre-funded separation); direction audit: L591 certified caps point the WRONG WAY (deep demands certify banks — the horn self-finances; (DP) per-hop demand-payability, (BB-CAP) bounded-bank windows have depth mass ≤ polylog × gap mass, Λ² caveat carried); COMPOSABLE FLOOR: c ≥ 3/4 windows contain the previous pd time's block anchor, depth → ∞ TENDING, rateless | worth a note — route-shaping instruments and fences, filed; upgrade condition: if the front prosecutes the door's bank column, the plateau family is the MANDATORY sanity harness for any candidate (must not satisfy its hypotheses or must satisfy its conclusion) and (EQUIV) is the exchange rate; (DP)/(BB-CAP) are file-ready fragments pending the L580-overlap check before any mint | sign-site: carry positivity at every telescope term (mutation control fires in the probe); COMPOSABLE FLOOR ghost-admitting (flagged, a floor never a kill); identities/witnesses consume THEOREM U's mantissa stream, meaningless on the ghost | | | FILED: routes/backward_toll_window §resolution ((EQUIV), floors, direction audit) + evidence/keying_witness_probe.py |
+| 130.5: padding_ghost_transplant_graveyard | the pd-saturated padding word (spikes D_k = D_0 + k, padding saturating the pd-recency cap 4s_k = 3D_{k+1} − Q_k − 2, clearances → ∞ arbitrarily slowly): DIV* ∧ H1-TENDING with window depth-sums LINEAR at every anchor-count and time fraction against quadratic deficit — the CLOCK-DILUTION ghost, a new named ghost for the lane; LAWS A/B/C the true linear window laws (pd-recency cap b − a ≤ (3/2)v(x_b) + 1; backward cone; telescoped RL-defer floor), sharp; the transplant survey: the fluctuation-theory shelf (Sparre Andersen/Spitzer/Wiener–Hopf ladders, Takács/Kella–Whitt busy-period + workload integrals, size-bias/inspection paradox, records incl. drift models and record sums, Kesten–Spitzer scenery, Sinaĭ-excursion area frontier) CANNOT supply the keying — each consumes exchangeability/stationarity whose removal leaves exactly the linear laws; locators + death mechanisms recorded; ONE nonstochastic survivor: Spitzer's cyclic lemma (rotation counting, probability-free) — a TIF*-lane family-counting instrument note, never an orbit-side rate law | worth a note — boundary data + the graveyard-with-mechanisms burn-guard (closes the records/EVT lane posed at SUMS — the fresh face beyond the walked record-times/heights ground); the successor-wall clause extension handed to the front: the wall should cover any window law keyed to anchor count or elapsed time through current-depth functions (clock dilution + slow growth are independent resisters beside the R → 1 edge) | LAWS A–C ghost-admitting by nature (laws, never kills — flagged); the witness consumes only schedule laws + positionality; the profile-area analogue is exact but NO congruence modulus consumes area (modulus = odd-step count) — the busy-period transplant's death mechanism | | | FILED: routes/backward_toll_window §resolution (witness 4, floors, transplant closure) + evidence/padding_word_check.py |
+| 130.5: margin_identity_stride_normal_form | the summed L305(b) ledger identity TELESCOPES to the score record (Σρ_n = B_{t_A} − B_{t_B}) — information-free at window scale beyond record structure: the exact window-scale mechanism of the L305-as-second-bound wall (diagnosis recorded from inside; wall not approached); the stride identity (S) 2·Σ(d_j + g_j) = 3d_{p'} + 2d_p − Q_p (exact at Q_p > 0; 10,055 pd anchors checked) + the interior mass law make the pd-anchor stream (d_n, Q_n), Q_n ≤ 5d_n, the ONLY free schedule data — a normal form reducing every future orbit-side quantifier space; (D=B): the realized deficit IS the bank's bitlength up to a seed constant (δ_i = log₂m_i − κ_i + O(1)), pinning the route's (α−1)/2 staircase constant to the telescope; stuffed-stride + slow-depth witnesses (the latter kills even the P-comparison form at every fixed c — sub-staircase depth growth defeats d_i-keyed windows entirely); micro-gap: does H1 force δ̂_i ≥ 0 i.o. at pd anchors on realized divergent orbits? | worth a note — the normal form + wall mechanism are durable instruments (filed); KEY-EX (the weakest d_i-keyed keying) and the δ̂-gate micro-gap are SUPERSEDED by the re-keyings (the SPEC needs no gate — it never routes through the deficit bracket) | (W1)/(S)/floors positional — ghost-admitting by design (flagged); (M)/(M-P) consume carry positivity + bank integrality | | if the front rejects both re-keyings and keeps the d_i-keyed geometry: KEY-EX + the δ̂-gate lemma are its exact open pieces, quantifier space reduced by (S) | FILED: routes/backward_toll_window §resolution (floors, normal form, wall-mechanism sentence) |
+| 130.5: naive_boundary_filed | the 130.4 naive_boundary_confirmed filing debt DISCHARGED under drain item (2): filed at L527/leads/naive_approximant_boundary with a self-verifying evidence leg (closed form ≡ direct series to ≥ 900 bits at 4000-bit precision; denominators exactly 3^{D_{i−1}} in lowest terms and v₂(ν − P_i) = D_i + i − 1 at 40 approximants × 3 rays; crossover sign shape) — statement-level TIF*: ν defined self-contained on the page, L601 cited at statement level only, NO L600–L603 card standing consumed (fence-legitimate regardless of the docket-#12 re-verify, which gates card consumption, not statement-level use) | bookkeeping (the 130.4 grade stands; this row records the filing) | as the 130.4 row (the +1 = the q-difference inhomogeneity + the −1/2 normalization) | | | FILED: L527/leads/naive_approximant_boundary + evidence/naive_boundary_check.py |
+| 130.5: 04_adversarial_min_schedule | NOT-DELIVERED — killed reportless by the campaign wind-down stop at ~66 min (kill #4; the angle's brief lives in the 130.5 plan). The angle's charge (design H1-legal schedules MINIMIZING window sums vs the coverage demand) was answered COLLATERALLY by the other four angles: four legal H1-TENDING schedule families starving the windows exist and are machine-checked (κ-staircase, stuffed stride, plateau, padding) — the "keying false at schedule level" branch of the angle's dichotomy fired, with the extra realized-orbit input named (the re-keyings' realizability currencies) | NOT-SURVEYED debt row (nothing to grade); the unique residual (optimizing against the coverage constants) is MOOTED by the re-keying resolution | n/a | re-survey only if the front rejects both re-keyings and keeps the d_i-keyed window geometry | | plan record; debt row per canon |
+| 130.5 experiment: inline probe record | all decisive numbers re-run or independently re-derived this seat, exact integers: padding word 16/16 checks exit 0 (margins −486/−483/−456/−326/−310 falling at c = .21/.25/.50/.75/.90; realized 451-bit seed leg); telescope probe 11,945 checks 0 failures (plateau bank-1 thresholds m₀* ≤ 0 at every tested c; adaptive contrast window fires at bank 1; drained-spike least-realizer 640 bits tracking K − ⌈αD⌉); angle-01 legs (10,286 ledger stretches, stride at 10,055 pd anchors, stuffed-stride margins ≤ −808 at stride 4, slow-depth margins diverging −5.2e3 → −3.4e5); REVIEW's independent mass-window re-implementation (onsets 1/5/10/1/1/32 = the report's exactly; ε == m_i on all exact-face windows; 3^16 > 2^25, 3^9 < 2^16) | survived-probe (probes prove nothing); disclosed pin deviation: probes ran INLINE at the collapsed fable-5 grading seat under the drain order (130.4 precedent) — no detached codex seat | n/a | | | certificates inlined here; scripts archived at survey_archive/130_5/ + filed as route evidence legs |
+| 130.5 bookkeeping: cut rows | dead-at-plan per the 130.5 plan record: standalone records/EVT re-pose (folded into angle 03 — and the graveyard row above now closes it with mechanisms); demand-vs-N3 pose (walled — N3 is a ceiling; reopening unmet); sparse_recurrence re-pose (MOOT mark stands); union-domain theorem hunt (DEFERRED, not dead — live with the two-shell reopening bar named); queue literature candidates (Evertse–Schlickewei crack verify, ILL-scan pair SV2007/BV-IJNT, AMV D2/D3 debts — ride the queue) | dead-at-plan / deferred per stated conditions | n/a | per stated conditions | | plan record |
+
+### Reconciliation marks (158.1 grading; additive)
+
+- **growing_lookback_priced (130.4, worth a node):** its named orbit-side
+  debt (the window depth-sum keying lemma) is GRADED AND RESOLVED —
+  refuted as filed at schedule level (four witnesses), re-keyed
+  (mass-window SPEC / BW″); BW′'s designed-word/TIF*-lane classification
+  stands, now theorem-flavored at schedule level rather than
+  conjectured; the successor-wall boundary data extended
+  (clock-dilution + slow-growth resisters). The route section it filed
+  is sharpened in place, flag replaced by the resolution section.
+- **backward_toll_window rows (older):** the L614 re-check pending flag
+  rides unchanged (docket #12); nothing graded here consumes L614 —
+  every fact used was re-derived from L577(A)/definitions per the
+  standing fence.
+- **naive_boundary_confirmed (130.4):** filing watch CLOSED (see the
+  naive_boundary_filed row above).

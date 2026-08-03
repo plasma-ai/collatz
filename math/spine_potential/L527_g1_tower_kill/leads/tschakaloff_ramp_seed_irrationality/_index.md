@@ -15,7 +15,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-07-31T06:45:17Z
+updated: 2026-07-31T23:10:00Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality
@@ -436,8 +436,11 @@ canonical residue `[−C_N 3^{−O_N}]_{2^N}` — with three mutation controls
     `γ < Γ(2,0) = (5−√17)/4 ⟺ h/c > θ*`. Exact per-instance
     certificates: `log2/log3 > 41/65` (from the integer fact
     `2^65 > 3^41`), then `(5 − 4γ̄)² > 17` in exact rational arithmetic
-    with `γ̄ = 1 − (1 + h/c)(41/65) ≥ γ` (checker leg B; ten corridor
-    pairs certified, including the flagship `(c,h) = (2,1)` with
+    with `γ̄ = 1 − (1 + h/c)(41/65) ≥ γ` (checker leg B; ten `(c,h)`
+    pairs certified — SEVEN corridor points plus three beyond-corridor
+    points `(2,2), (1,1), (3,2)` exercising the `γ = 0` branch
+    (docket-#9 repair: the earlier "ten corridor pairs" miscounted) —
+    including the flagship `(c,h) = (2,1)` with
     `γ̄ = 7/130`, `(5−4γ̄)² = 96721/4225 > 17` by a wide margin).
   - If `2^{c+h} > 3^c` (beyond the corridor; DIV\* fails there but the
     kill still holds): `h(q) = s`, so `γ = 1 − 1 = 0 < Γ(2,0)` (certified
@@ -527,13 +530,18 @@ periodic gaps to all subladder regroupings, at every modulus.)
   fires — consistent with the wall proposition on
   [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/_index|surplus_demand_law]],
   which proves it CANNOT fire inside the cell. The constant-gap closure
-  and the comb cover `h = 0` (or periodic gaps) only. **The corridor is
-  new ground as an application — the first APPLIED two-value 2-adic
-  Tschakaloff instance; the theorem-level `ℓ = 2` mechanism is located
-  in print (the VW SATZ, with a second measure-strength print at the
-  identical `Γ(2,0)` D-point — the 1991 contact beside the external
-  dependency above), so the novelty is the application, not the
-  theorem.**
+  and the comb cover `h = 0` (or periodic gaps) only. **Novelty state (docket-#9 repair; the earlier
+  "first APPLIED two-value 2-adic Tschakaloff instance" label was
+  unsupported by the pinned literature audit, which records novelty
+  UNRESOLVED — and it has since fallen corpus-side: the 3.16 retrieval
+  found Rochev 2011 Thm 1.1 already p-adic, m-point, cyclotomic-Hankel,
+  covering the whole positive quadrant at period 1, subsuming this
+  corridor's closure — see
+  [[spine_potential/L527_g1_tower_kill/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]].
+  The theorem-level `ℓ = 2` mechanism is located in print (the VW SATZ,
+  with a second measure-strength print at the identical `Γ(2,0)`
+  D-point — the 1991 contact beside the external dependency above); no
+  application-novelty claim survives.**
 - **Super-linear gap or run growth** stays untouched (quadratic `g_j` or
   `d_j` breaks the theta shape — not a ladder at any fixed `q`). The
   `⌊c(3/2)^j⌋`-exponent barrier on the ceil-3d/2 ray
@@ -541,8 +549,138 @@ periodic gaps to all subladder regroupings, at every modulus.)
 - **L527 is not proved.** The corridor is an explicit two-parameter
   slice of the cell; the general word remains open.
 
+**The printed boundary at the strip and the corridor — the retrieval
+census of record.**
+
+- **No print covers any sub-region of the escape strip.** The
+  three-print wall — the VW Satz above (`ℓ = 2`), its 1991
+  measure-strength companion (the `D = 2` point), and the SV 2007 /
+  Rochev M-formula lineage — terminates exactly ON the strip's lower
+  boundary `Γ(2,0) = (5−√17)/4`: with the SV 2007 window constant
+  `M̃ = 17`, the threshold `M/(M−1) = (√17+1)/4` lies in
+  `(1.280776250, 1.280776500)` — the strip infimum exactly — certified
+  in exact rationals with no floating point in any decisive comparison;
+  beside it, the AMV Acta Arith. 127 `(1,2)`-window grid maximum
+  `1.024926012` at `δ = 359/1000` is rigorously `< 1.03` (a 999-point
+  grid scope, not a continuum bound), the `(1,1)` window maximum
+  `1.072518517 < 1.281`, the KRVZ band endpoint is enclosed in
+  `(0.034316665, 0.034316730) < 0.03434` with `(c,h) = (30,1)` inside
+  the band, and `log₂3` enters only through integer power inequalities.
+  The Amou–Katsurada line fails here on three hypotheses at once
+  (integer `q`, archimedean place, coefficient class; the
+  `o(n)`-versus-`O(n)` seam in the review transcription of AK II Thm 2
+  is the one substantive reason to fetch the full text). The strip is
+  an instance of the field's own named open problem — AMV Remark 3:
+  removing "`q` nearly an integer". Unobtained primary trails standing:
+  AK I/II, VW 1991 full text, KSV 2006, SV 2007, Rochev's Izvestiya
+  paper.
+- **The school's own frontier marks the corridor regime conjectural.**
+  The Finnish school's print says of the corridor's demand exactly what
+  the wall shows: "nearly an integer … should not be needed" (AMV
+  Remark 3 — the school's named open problem IS the corridor's demand).
+  `T_q` transcendence is OPEN even at the archimedean place off the
+  theta diagonal; multi-modulus prints exist only at integer base (VZ3)
+  or with M-place conclusions (AV3/André — a conclusion type provably
+  wrong for this consumer; the Pisot clause is the `γ = 0` shadow). The
+  import candidate of record for this boundary: VZ3 at rational
+  split-height `q`.
+- **The S-unit / one-big-place wall.** Any instrument whose
+  `q`-hypothesis implies `|q|_∞ ≤ 1` (Bézivin; André; AV3; Rochev
+  arXiv 1102.2014; every `q ∈ Z` print) is unusable on ANY theta ray
+  inside DIV\*: that hypothesis is the exact negation of DIV\* (the
+  display on [[g1_tower/L601_tape_infinitude_form/_index|L601]], read
+  live in the ledger). Companion burn-guard: Rochev arXiv 1102.2014
+  fires verbatim at `w = 2` on `h/c > log₂3 − 1` words — those words
+  fail DIV\*, so the application is vacuous for the kill; recorded
+  against re-derivation-as-progress.
+- **The general-word transfer absence, scoped.** No located print
+  states irrationality, non-integrality, or a measure for p-adic values
+  of series whose exponent words are constrained only by growth/density
+  conditions of DIV\*∧H1 type with coefficient heights linear in the
+  exponents. The six nearest misses each fail on exactly one hypothesis
+  class: Corvaja–Zannier 2002 (sub-lacunarity plus heights), AK I/II
+  (integer `q`, place, band), Rochev 2011 (S-unit), VW/SV (window
+  ladder-only), Wang/Molchanov (geometric exponents), KST 2026 (unit
+  weights, archimedean). A general-word transfer here is priced as
+  genuinely new mathematics, not retrieval.
+
 Spawn material, named: the escape strip `1 ≤ h, h/c ≤ θ*` joins
 `pade_threshold_below_log2_3` (the barrier flag's lane on
 surplus_demand_law) as the two named sub-`Γ(2,0)`-threshold questions;
 they are the same Hermite–Padé shape (more approximants at fixed
 modulus) and should be priced as ONE lane, not two.
+
+## The measure-strength companion print, primary-read
+
+**Report of facts (tier 0; transcriptions from a fetched primary, never
+recall): the companion contact named in the proof-route section —
+Väänänen–Wallisser, *A linear independence measure for certain p-adic
+numbers*, J. Number Theory 39 (1991), 225–236, DOI
+10.1016/0022-314X(91)90045-D, Zbl 0747.11030 — is primary-read in full
+(twelve pages, Internet-Archive-preserved Elsevier open-archive PDF),
+and it is a measure-strength second print covering this lead's
+single-value exclusion.** Theorem 1 at `D = 1`, transcribed: for
+`q = s/r ∈ Q`, `(s,r) = 1`, `r > 0`, `|s| > 1`, `p | s`,
+`f(z) = Σ_{n≥0} q^{n(n−1)/2} z^n`, and any `γ₁ ∈ Q^×`, if
+`γ = 1 + log|s|_p/log max{|s|, r} < Γ(1) = (3−√5)/2`, then for every
+`(H₀, H₁) ∈ Z² \ {0}` and every `ε > 0`,
+`|H₀ + H₁ f(γ₁)|_p > C(q, p, γ₁, ε)·H^{−θ−ε}` with
+`θ = 1 + (1+√5)/(2 − γ(3+√5))`. At `(s, r, p) = (2, 3, 2)`:
+`γ = 1 − log2/log3 < (3−√5)/2` — certified without floating point by
+`3^89 < 2^144` (giving `log₂3 < 144/89`) and `199² = 39601 < 39605 =
+5·89²` (giving `144/89 < φ`) — and `θ ≈ 48.93`. The window condition
+depends on `q` only: one condition covers every evaluation point, so
+the exclusion holds per depth for ALL depths. Delta over the 1989
+route above: QUANTITATIVE — under `ν ∈ Z_{≥0}` the measure prices the
+clearance `v₂(1 + 2ν + Θ) ≤ (θ+ε)·log₂(1+2ν) + O_{q,γ₁,ε}(1)`, a
+non-pointwise budget uniform over the whole integer family (the 1989
+route excludes; this one also meters). Sign-site: the `+1` is consumed
+in the integer coordinate `H₀` (the `n = 0` ladder rung, the unique
+`v₂ = 0` term, sitting in the constant coefficient of the Padé linear
+form); the carriers `3^i − 2^i` enter only inside q-binomials
+homogenized to integers by `r`-powers (Stihl, Math. Ann. 268 (1984),
+Hilfssatz 4, used verbatim) and contribute no `v₂`. Constants are
+per-`γ₁` (no printed depth-uniformity; the proof is effective and the
+`γ₁`-dependence enters polynomially through the `Ω`-denominator
+`3^{d₀·((D+1)l+λ−1)}` — a bookkeepable re-derivation if a consumer ever
+needs one constant across depths). Same two-value boundary as the 1989
+print: `Γ(2) = (5−√17)/4 = 0.2192 < γ` — no `D ≥ 2` form at this pair.
+
+Retrieval deltas on the surrounding shelf, same sweep, transcription
+level: (i) the Amou–Matala-aho–Väänänen primary (Acta Arith. 127
+(2007), 309–335, DOI 10.4064/aa127-4-2, CC-BY) is opened and its
+Theorem 5.1 window computed to top out at
+`sup_δ B(ρ₀)/A(ρ₀) = 1.0725 < log₂3` at the Tschakaloff parameters
+`(m, s) = (1, 1)` — negative coverage at this pair, settled twice
+independently; the general machine can never contain `(3,2)` at any
+`m`. (ii) Bundschuh–Väänänen, Compositio Math. 91 (1994), 175–199
+(Numdam), Theorem 2 special case `α = −1`, is a PUBLISHED in-window
+2-adic exponent at exactly `(3,2)`: window
+`λ < (1/2 + π⁻²)⁻¹ = 1.6630` (wider than `φ`; certified by
+`3^11 < 2^18` with `π > 3`), exponent `≈ 21.31` — but on the
+q-product/q-log ladder (`E_q(−1)`, `E_q′(−1)`; carriers `3^ν − 2^ν`
+with all 2-adic gain from `2^ν` denominators, no inhomogeneity
+anywhere): pre-killed for direct consumption against `ν`, decisive as
+the first published precedent that a two-form p-adic construction of
+this genre clears `log₂3` at `p = 2`. (iii) André, Ann. of Math. 151
+(2000), 741–756, Cor. 4.4.4 case (ii) contains `q = 2/3` verbatim but
+excludes only the symmetric pair-sum `Θ_q(qξ) + Θ_q(q/ξ) − 1` — a
+mirror-stratum identity on the realizer side would be a genuine new
+bridge (priced: new identity work, not citation), and the case-(ii)
+place-count reading (the printed "one place to consider" vs the
+proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
+carries a flagged reading debt. Unopened windows remaining on the
+shelf, named with their deciding quantities: Sankilampi–Väänänen,
+Results Math. 50 (2007), 141–153 (window `γ < M/(M−1)`; covers
+`log₂3` iff `M = 2` in the minimal case; `M` unpinned);
+Bundschuh–Väänänen, Int. J. Number Theory 7 (2011), 431–447 (p-adic
+Nesterenko dimension route at rational `q`, bound unread — dimension
+`≥ 2` at `(3,2)` would be a qualitative second citation);
+Matala-aho, Proc. Roy. Soc. Edinburgh A 132 (2002), 639–659 (window
+untranscribed; the AMV machinery cites its (3.22)–(3.28) as engine —
+expected same loss profile). No located print trades conclusion
+strength (integer-exclusion only) for a wider window; and beyond
+exact q-power-ladder rays this shelf has no instrument — the
+sub-critical, non-theta-laddered band has no printed tool in this
+genre, restating the digit-forcing door's standing obstruction with
+the literature's boundary drawn through it.

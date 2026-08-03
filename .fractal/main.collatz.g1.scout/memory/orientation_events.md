@@ -16,6 +16,188 @@ updated: 2026-07-29T20:26:36Z
 One entry per event, newest first. An entry names the iteration, the
 artifact, and the gap; PLAN records, COMMIT surfaces to the parent.
 
+## Kill #4: the 130.5 fan-out died to the OPERATOR WIND-DOWN STOP, not an envelope defect (158.1)
+
+The 130.5 width-5 fan-out was operator-stopped mid-flight at
+06:41/06:42Z (wind-down stop events; SURVEY seat exit 143 at ~66 min,
+$88.55 recorded, zero step completion) — the in-turn hold was WORKING
+at 65m59s, and 4/5 agents had already written complete reports to
+their pre-registered paths (28.9–44.8 KB each, plus two probe
+scripts); only angle 04 died reportless. Cause = the campaign-wide
+sponsor wind-down (order CF657210 relayed by the parent), NOT the
+launching-turn/session boundary of kills #1–#3. Standing data
+confirmed again: agents write reports at completion without returning
+receipts — ALWAYS check the pre-registered paths on disk after any
+kill (the 19.2 lesson held; it saved 4/5 of this fan-out's value).
+The run-boundary handling (run 130 closed "Stopped by request"; run
+158 continued fresh) left the delivered-ungraded debt to 158.1's
+drain-completion iteration, per the drain order's item (3).
+
+## 130.1 — 20.14 relaunch kill #2: the failure boundary is the LAUNCHING TURN, not the session
+
+The width-4 relaunch (parent retune 3B7BBC4E; angles 1/2/5/8; run
+wf_5109f9e0-a0d; opus pinned on all 4 calls and verified from per-agent
+meta at launch, effort max literal in every call; briefs literal; paths
+pre-registered) launched 20:52:37Z as the SURVEY seat's first action
+and was killed at 21:05:34Z with zero reports: the SURVEY step row
+ended at exactly that stamp (916s, $6.69 recorded) and all four agent
+transcripts cut at the same second, at 1.1–2.3 MB each (~13 min of
+real burn). The seat had armed a background monitor plus the workflow
+completion contract and ended its turn; the runner closed the step on
+the idle turn and the teardown killed the fan-out IMMEDIATELY — unlike
+93.5, where the session lingered ~67 min after turn end before an
+external stop killed it. Combined datum: the session's afterlife is
+UNRELIABLE (67 minutes once, zero now); the only shape that has ever
+completed a fan-out on this node is 20.13's — the launching turn
+itself held ~62 min (its step row: 3726s) until every report landed.
+This AMENDS the 93.5 entry's clause (1)/(2) below: in-turn holding IS
+inside node authority and DOES protect the fan-out; what nothing
+protects is a fan-out whose launching turn has ended. FIX adopted for
+the next iteration's plan as literal SURVEY orders: after launching,
+the seat stays in-turn — cheap shell poll batches (sleep-and-check
+against the pre-registered report paths) — and ends the turn only
+after the weave is written. Canon-revision evidence for the operator:
+the scout SURVEY canon's "the launching turn holds the seat until the
+fan-out completes" is load-bearing and easy to satisfy wrongly with
+background waiters; the workflow skill should state explicitly that
+turn end means fan-out death.
+
+## 130.1 — canon paragraph names `memory/state.md`; this node has no such file
+
+The 00-PREPARE order-of-acts paragraph (adopted at the operator
+pause-window deploy, e468ccb9/21b9d3a1) makes "read `memory/state.md`'s
+standing rules" act (1). This node's memory contains no `state.md` and
+never has — the index names only `leads.md` and `orientation_events.md`.
+Act (1) was satisfied from the memory index + this log's head; the
+order (memory before `fractal node list` before any merge git) was
+honored. Canon-revision evidence for the operator: the paragraph's file
+name should either be node-generic ("the node's memory root") or the
+seed should scaffold a `state.md`. Not a blocker; no re-pin.
+
+## 93.5 — 20.14 FAN-OUT KILLED AT SEAT END: zero reports, the width-vs-envelope retune datum
+
+The first armed fan-out after the re-arm died to the seat envelope,
+not to any math or pin defect. Mechanics: the 93.5 SURVEY seat
+launched 20.14 at 19:19:04Z (run wf_9dda158c-2a9, width 8, opus + max
+pinned on every call, briefs literal, paths pre-registered; all 8
+journal `started` rows and per-agent meta model:opus verified at
+launch). The orchestrator ended its turn holding watchers (foreground
+sleep blocked by the harness; a background waiter + the workflow's
+completion contract were armed instead). The workflow SURVIVED the
+turn end and ran ~67 more minutes — the background contract held
+within the session — but the SEAT'S SESSION exit at ~20:33Z killed
+all 8 agents mid-flight, in the same minute, with zero completion
+rows and zero report files (deep agents write reports at run end).
+EXPERIMENT then correctly reported SURVEY OUTPUT ABSENT and probed
+nothing. REVIEW booked: no grades from the fan-out, 8 NOT-SURVEYED
+debt rows + 5 dead-at-plan rows in the 20.14 ledger section.
+
+Standing operational data: (1) the failure boundary is the SESSION
+lifetime, not the turn — the workflow skill's seat-holding law
+protects against turn-end only; nothing inside the node's authority
+protects a fan-out from the step envelope closing. (2) The recorded
+fit evidence: 20.13's width-4 fan-out finished all reports in <67 min
+(seat held, budget kill line stopped the run AFTER reports landed);
+20.14's width-8 at fleet load had ZERO completions at ~74 min. Width
+8 x effort max does not fit the SURVEY envelope as deployed; inside
+current canon (both pins fixed) the only node-side lever is width
+~4–5. Envelope extension is an operator/parent retune — radioed on
+the 93.5 REVIEW record. (3) Registry honesty: the killed seat's step
+row is NULL-cost ("1 unpriced step excluded"); the burned fan-out
+spend (order $60–120 by the 93.3 recorded aggregate $97.88) is NOT in
+the recorded registry figure — MANAGE arithmetic must carry the flag
+until the row is priced. (4) The relaunch vehicle stands: the
+persisted script relaunches fresh (failure law: fresh agents, never
+resumeFromRunId); the plan and briefs need only a width edit.
+
+## 93.5 — the RE-ARM ARRIVED at close: max_cost $725 → $1025; hold's terminating condition fired
+
+While the continued 93.5 session's gate battery ran, the parent's
+MANAGE seat executed the 3.17 re-arm-vs-retire call as a config
+write: `max_cost` moved $725.0 → $1025 (+$300). No radio directive
+accompanied it by this window's close (inbox 0 unread, feed empty —
+the parent's own iteration was still mid-battery when observed).
+Registry at close: $496.07/$1025 → $528.93 gross, $443.93 productive
+after the $85 reserve — THREE full ~$146 iterations fit; the 93.4/93.5
+erosion warning (below) is superseded. The B6FE5D82 hold's stated
+terminating condition (the MANAGE call) has fired: the next
+deployment runs the full survey shape. This window still closed at
+minimal shape — its session arm ($142 remaining at the observation)
+could not carry a ~$146 fan-out through grading, and a fan-out that
+dies mid-grade is wasted spend.
+
+## 93.5 — node CONTINUED (process died mid-gate-battery) before COMMIT; zero loss
+
+The 93.5 authoring session died inside the COMMIT seat's gate battery
+(plan written 18:15Z, orientation event 19:15Z, the g2 wave_minima
+evidence leg's output written 19:17Z, process dead by ~19:26Z) —
+before the commit or the outbox post. The continued session
+re-verified position from disk (parent tip still 846b9ea1, inbox 0
+unread, feed unread empty, B6FE5D82 hold still governing), adopted
+the plan unmodified, re-ran the battery, and closed. Same
+cheap-continue shape as 93.4: a plan on file made the resume
+near-free; untracked files (plan + memory edit) survived the restart.
+Two standing operational data: (1) the battery's touched-evidence-leg
+rule re-runs every leg differing from the merge-base with main — 61
+legs while the parent wave sits unmerged on main — which is what
+makes the battery the window's longest step; (2) the g2
+`wave_minima_sunit_count` lead's `evidence/main.py` writes its
+`wave_minima_probe_output/` (~8MB) beside itself in the corpus tree
+instead of `tmp/`, and a byproduct dir left in place across a battery
+gets ADOPTED by the wiki sweep — `wiki update --path math` scaffolds
+an `_index.md` into it and adds a link row to the lead's tracked
+`evidence/_index.md`. Remedy each window: delete the dir, re-run the
+math sweep so the generated view drops the row, commit nothing of it
+(corpus-law rule: outputs are scratch). Owner repair belongs to the
+g2 front (flagged on the 93.5 liveness line, not fixed cross-front).
+
+## 93.5 — second consecutive held window; hold-erosion datum
+
+[SUPERSEDED at the 93.5 close by the re-arm — see the entry above.
+The per-window cost datum stands: held windows run ~$12-16 each.]
+
+The B6FE5D82 hold persisted through a full deployment cycle: 93.5
+opened on a zero-delta merge ("Already up to date", parent tip still
+846b9ea1), inbox 0 unread, no MANAGE post — the same held state 93.4
+closed in. Executed as a minimal-shape continuation (no fan-out, no
+probes, nothing to grade; ledger terminal-clean at 459 rows).
+Standing datum for the parent's MANAGE desk: held windows are not
+free — the registry moved $474.88 → $487.33 across the 93.4 tail +
+93.5 open (~$12.45/window at minimal shape), and the one-iteration
+fit verdict thinned from ~$35 to ~$6.7 of headroom. If the hold
+persists past this window, the next read likely flips to BELOW one
+iteration and the P9 exhaustion flag un-corrects itself. Carried on
+the 93.5 COMMIT arithmetic; no duplicate P8 (the reconciliation
+8FC88C98 already sits on the MANAGE desk).
+
+## Tail-redeployment pattern: EIGHTH occurrence (93.4 tail)
+
+The harness re-deployed 93.4's PLAN after the resumed attached
+session ran the loop to COMMIT (423b3b48). Adopt-and-close executed
+again: position verified from disk (HEAD carries the 93.4 label,
+tree clean, inbox 0 unread, feed quiet, ledger terminal-clean), tail
+plan on file with verify-only orders for the re-deployed steps, no
+fan-out, no duplicate radio. Standing canon-revision evidence for
+the operator; this occurrence rode a same-iteration continue event
+(see the 93.4 continue entry below), so the window carried BOTH
+standing patterns at once.
+
+## 93.4 — node CONTINUED (process restart) between PLAN and the downstream seats; zero loss
+
+The node process restarted ~9 minutes after the 93.4 minimal-shape
+plan was written (16:32Z write, 16:41Z resume); the resumed session
+(seated 01-SYNC) re-verified position from disk: parent tip unchanged
+(846b9ea1, already merged), inbox 0 unread, feed unread empty — the
+B6FE5D82 hold still governed, the 93.4 SYNC reply 8FC88C98 had
+already gone out (no duplicate send), and the plan was adopted
+unmodified with a CONTINUE EVENT execution record. Downstream seats
+ran per the plan's no-launch orders in the resumed session. Same
+cheap-continue shape as 20.3: a committed PREPARE + a plan on file
+made the resume near-free. One standing-pattern datum: continue-mode
+cleanup preserved untracked files (the plan file itself survived
+uncommitted), so "cleaned of uncommitted changes" means tracked
+modifications only — untracked scratch and plans persist.
+
 ## Tail-redeployment pattern: SEVENTH occurrence (93.1 tail)
 
 The harness re-deployed 93.1's PLAN after the attached session ran
@@ -516,3 +698,100 @@ Standing canon-revision evidence for the operator.
   the branch fired. Working rule kept: triangulated absence verdicts
   carry their residual-risk flag into the grade, and REVIEW's
   radio-first check is load-bearing.
+
+## 130.2: the hold-the-turn fix WORKS (third launch landed 4/4)
+
+The 20.14 fan-out completed on the third attempt: launch as the
+collapsed seat's action right after PLAN, then the seat stayed IN-TURN
+~42 min with sleep-and-check Bash poll batches (for-loops with sleep
+inside pass the harness; a LEADING bare `sleep N;` in a compound is
+blocked — use `until <check>; do sleep 6; done` bounded forms) until
+all four pre-registered reports landed. Zero errors, pins verified from
+per-agent meta. The launching-turn boundary diagnosis is confirmed
+canon: turn end = fan-out death; held turn = delivery. Recorded price
+of the width-4 collapsed shape ≈$115–120 all-in vs the $170 envelope.
+Standing lesson: copy the hold-the-turn SURVEY orders verbatim into
+every fan-out plan.
+
+## test.sh evidence-leg sweep runs long against the merge-base (canon friction)
+
+The Part II battery's evidence-leg loop keys on
+`git merge-base HEAD main`, which on this worktree is far behind — it
+re-runs every parent-side evidence leg merged since (30+ min, still
+running at 130.2 close). The commit-time guards (fractal commit lint +
+math wiki gates + ledger --check + reflint) are the per-iteration
+gates; treat test.sh as the retirement/wind-down battery or run it
+backgrounded. Flag for the operator if it recurs as a blocker.
+
+## Tail-redeployment pattern: SEVENTH occurrence (130.2 tail)
+
+The harness re-deployed 130.2's PLAN after the attached session ran
+the collapsed loop to COMMIT (04bea174 + fbda9166 — the iteration
+whose fan-out LANDED). Adopt-and-close executed again: position
+verified from disk (4/4 reports, 2/2 probe manifests, ledger
+0-ungraded, tree clean), both PLAN decisions no-ops, tail plan on
+file with verify-only orders and a no-duplicate-radio clause
+(plans/2026-07-31T23:39:51.746Z-130.2-iteration_tail_adopt_and_close.md).
+Standing canon-revision evidence for the operator: the runner should
+detect a completed iteration (HEAD commit label matches the current
+run.iter) before re-deploying the per-step seats.
+
+## Tail friction: detached EXPERIMENT purge deletes completed probe scratch (130.2 tail)
+
+The re-deployed detached EXPERIMENT seat correctly stood down per the
+tail plan but FIRST executed its unconditional scratch-purge rule,
+deleting the completed 130.2 probe directories (manifests included);
+its SUMMARY.md documents the conflict. No loss — decisive certificates
+are inlined in ledger + corpus filings and were re-verified at the tail
+REVIEW seat — but the pattern is standing operator evidence: the
+EXPERIMENT purge rule needs a completed-iteration guard (same class as
+the tail-redeployment detection), and future tail plans should note
+that probe scratch does NOT survive the detached tail seat.
+
+## Harness change: sleep poll batches BLOCKED; background workflows persist (130.3)
+
+The 130.2 hold-the-turn mechanics (60-450 s `sleep N && check` Bash
+batches) are blocked by the current harness build ("Foreground sleep is
+blocked... Do not chain shorter sleeps to work around this block"), so
+the recorded seat-holding pattern is no longer executable verbatim. The
+same build's Workflow contract states background runs persist across
+turn boundaries with task-notifications on completion — the opposite of
+the orphaning behavior that killed the 20.14/130.1 launches. 130.3
+bridged the gap by holding the turn with REAL work (inline EXPERIMENT
+probe + REVIEW-prep reads + journal checks between steps); whether
+turn-end still kills a live fan-out on this build is UNTESTED — do not
+test it on a live width-4 launch. Canon-revision evidence for the
+operator: the SURVEY seat-holding order should name a harness-version
+guard (sleep-based holds vs notification-based waits).
+
+## Kill #3: session interruption killed a live fan-out; turn-end orphaning CONFIRMED on this build (130.4)
+
+The 130.3 open question ("whether turn-end still kills a live fan-out
+on this build") is now answered by an accident: the first 130.4 launch
+(wf_d72d3a97-98a, width 4, 4/4 started) died with zero completions and
+zero reports when the SESSION was interrupted mid-turn — the
+task-notification on the next session read "no completion record; may
+have been running when the previous process exited". Background
+workflows do NOT survive a session exit, whatever they survive within
+one session. The failure law worked as written: reports checked on
+disk (none), fresh relaunch via the persisted script path (resume
+banned), landed 4/4 in 41 min. Unrecorded burn order $10–30 (four
+transcripts 66–188 KB, all died mid-read). Standing pattern: treat
+every launch as hold-the-turn AND hold-the-session; the kill line and
+the on-disk-reports check remain the only safety net against external
+interruption.
+
+## Path miss at PLAN: repo-root tmp/ read for the node's tmp/ (130.4)
+
+The 130.4 PLAN seat checked `<repo>/tmp/` (nonexistent), concluded the
+PREPARE brief and scratch were wiped by the continue clean, and wrote
+that story into the plan's provenance block — while
+`$NODE_DIR/tmp/prepare_deltas.md` (stamp 130.4, current) and the whole
+node scratch sat untouched at the node path. Caught mid-iteration when
+the survey-archive listing surfaced the 130.3 reports; the plan was
+corrected in place, the brief read in full (it validated every aim —
+no re-aim needed), and the 130.3 reports were archived before the
+relaunch. Canon note: PREPARE/PLAN seats should always expand
+`$NODE_DIR/tmp/`, never a bare `tmp/`, when checking scratch — the
+repo root also carries a git-excluded `tmp/` convention and the two
+are silent look-alikes.

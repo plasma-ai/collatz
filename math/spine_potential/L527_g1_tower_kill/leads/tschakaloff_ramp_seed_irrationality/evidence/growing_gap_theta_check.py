@@ -4,7 +4,8 @@
 Word family  v(d0,g0,c,h) = 1^{d0} 0^{g0} 1^{d0+c} 0^{g0+h} 1^{d0+2c} ...
 (runs d_j = d0 + c*j, gaps g_j = g0 + h*j, all parameters positive integers).
 
-Checks, all in exact integer/rational arithmetic (stdlib only):
+Checks, deciding in exact integer/rational arithmetic (stdlib only;
+floating point appears in report detail strings only — docket-#9 repair):
 
   A. IDENTITY  nu(v) = -1 - rho*[ f_q(rho) - 2^{-g0} f_q(rho/2^h) ]  in Z_2,
      with q = 3^c / 2^{c+h}, rho = 2^{d0+g0} / 3^{d0},
@@ -239,10 +240,15 @@ def check_certificates():
            2 ** 65 > 3 ** 41 and 2 ** 19 < 3 ** 12 and 17 < 25,
            f"{2**65} > {3**41}; {2**19} < {3**12}")
 
-    corridor = [(2, 1), (3, 1), (4, 1), (7, 2), (5, 2), (7, 3), (9, 4), (2, 2), (1, 1), (3, 2)]
+    # ten (c,h) pairs: seven corridor points (3^c > 2^{c+h}) plus three
+    # beyond-corridor points (2,2),(1,1),(3,2) exercising the gamma = 0
+    # branch (docket-#9 label repair: these three are NOT corridor samples)
+    sample = [(2, 1), (3, 1), (4, 1), (7, 2), (5, 2), (7, 3), (9, 4), (2, 2), (1, 1), (3, 2)]
     ok_all = True
     details = {}
-    for (c, h) in corridor:
+    n_corridor = sum(1 for (c, h) in sample if 3 ** c > 2 ** (c + h))
+    ok_all = ok_all and n_corridor == 7
+    for (c, h) in sample:
         caseI = 3 ** c > 2 ** (c + h)          # h(q) = 3^c
         if caseI:
             _, up = gamma_bounds(c, h)
@@ -256,12 +262,12 @@ def check_certificates():
         details[f"c={c},h={h}"] = {"case_hq_3c": caseI, "gamma_lt_Gamma20_certified": bool(ok),
                                    "pairwise_2h_not_qpower": pairwise}
         ok_all = ok_all and ok and pairwise
-    report("B1 VW (l,sigma,p)=(2,0,2) certificates on the corridor sample", ok_all,
-           json.dumps(details))
+    report("B1 VW (l,sigma,p)=(2,0,2) certificates on ten (c,h) pairs: 7 corridor + 3 beyond-corridor (gamma=0 branch)",
+           ok_all, json.dumps(details))
     RESULTS["vw_certificates"] = details
 
     # the reduced fraction and |r|>1, s>=1 shape, and 2-adic convergence |q|_2 > 1
-    shape = all((3 ** c) % 2 == 1 and (2 ** (c + h)) >= 1 for (c, h) in corridor)
+    shape = all((3 ** c) % 2 == 1 and (2 ** (c + h)) >= 1 for (c, h) in sample)
     report("B2 q = 3^c/2^{c+h} reduced with |r| = 3^c > 1, s = 2^{c+h} >= 1, |q|_2 = 2^{c+h} > 1", shape)
 
 
@@ -362,14 +368,23 @@ def check_boundary():
     fail_ok = lhs * lhs < 17 and 3 ** 5 > 2 ** 6   # case h(q)=3^c holds so gamma formula applies
     report("D1 escape strip witness (c,h)=(5,1): VW l=2 threshold certified to FAIL",
            fail_ok, f"gammaLow={lo} (5-4*gammaLow)^2={float(lhs*lhs):.4f} < 17")
-    # theta* numeric statement for the record (not a proof, orientation only)
-    import math
-    theta_star = (math.sqrt(17) - 1) / 4 * math.log2(3) - 1
-    corridor_hi = math.log2(3) - 1
-    report("D2 numeric corridor (orientation): theta* ~ 0.2375013 < h/c < 0.5849625",
-           abs(theta_star - 0.2375013) < 1e-6 and abs(corridor_hi - 0.5849625) < 1e-6,
-           f"theta*={theta_star:.7f}, upper={corridor_hi:.7f}")
-    RESULTS["theta_star"] = theta_star
+    # theta* and the corridor top, decided by EXACT rational brackets
+    # (docket-#9 repair: the earlier leg decided with math.sqrt/math.log2
+    # floats against hardcoded decimals); floats appear in the detail only.
+    # sqrt17 bracket: 4123^2 < 17*10^6 < 4124^2; log2(3) bracket: 19/12 lower
+    # (2^19 < 3^12), 65/41 upper (2^65 > 3^41) -- B0's integer facts.
+    sqrt17_ok = 4123 ** 2 < 17 * 10 ** 6 < 4124 ** 2
+    ts_lo = (Fraction(4123, 1000) - 1) / 4 * Fraction(19, 12) - 1
+    ts_hi = (Fraction(4124, 1000) - 1) / 4 * Fraction(65, 41) - 1
+    hi_lo, hi_hi = Fraction(19, 12) - 1, Fraction(65, 41) - 1
+    d2_ok = (sqrt17_ok
+             and ts_lo < Fraction(2375013, 10 ** 7) < ts_hi
+             and hi_lo < Fraction(5849625, 10 ** 7) < hi_hi
+             and ts_hi < hi_lo)  # theta* < corridor top: the corridor is nonempty
+    report("D2 corridor endpoints bracketed exactly: theta* ~ 0.2375013, upper ~ 0.5849625, theta* < upper",
+           d2_ok,
+           f"theta* in ({float(ts_lo):.7f}, {float(ts_hi):.7f}), upper in ({float(hi_lo):.7f}, {float(hi_hi):.7f})")
+    RESULTS["theta_star"] = [str(ts_lo), str(ts_hi)]
 
 
 # ------------------------------------------- E. prior instruments are silent
@@ -398,8 +413,20 @@ def check_silence():
         ok_all = ok_all and dec
     report("E1 C7-height quotient upper bound 2^e/3^A -> 0 on the corridor (silence of the LOCK family)",
            ok_all, json.dumps(det))
-    report("E2 structural silence: gaps unbounded (C7 sec.3 needs bounded), d_{j+1}/d_j -> 1 (sec.4 needs > log2 3), C6/ramp needs h = 0",
-           True, "by construction")
+    # docket-#9 repair: the earlier leg was report(..., True) with no failing
+    # input; each structural fact now decides on the tested instances
+    e2_ok = True
+    for (d0, g0, c, h) in inst:
+        J = 400
+        gaps_grow = h >= 1 and all(g0 + h * (j + 1) > g0 + h * j for j in range(J))
+        ratios = [Fraction(d0 + c * (j + 1), d0 + c * j) for j in range(J)]
+        ratio_to_one = (all(ratios[j + 1] < ratios[j] for j in range(J - 1))
+                        and ratios[-1] - 1 < Fraction(1, 100)
+                        and ratios[-1] < Fraction(3, 2))  # < log2 3: below sec.4's demand
+        h_nonzero = h >= 1  # C6/ramp covers h = 0 only; these instances have h >= 1
+        e2_ok = e2_ok and gaps_grow and ratio_to_one and h_nonzero
+    report("E2 structural silence on the tested instances: gaps strictly grow (C7 sec.3 needs bounded), d_{j+1}/d_j decreasing with final < 1.01 (sec.4 needs > log2 3), h >= 1 (C6/ramp needs h = 0)",
+           e2_ok, f"instances={inst}, J=400")
     RESULTS["silence"] = det
 
 

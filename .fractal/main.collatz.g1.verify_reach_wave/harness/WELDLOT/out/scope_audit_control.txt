@@ -1,0 +1,9 @@
+FINDING fpt_exact_integer_scope_false: true-division AST lines=[144, 145, 169, 170]
+FINDING dry_boundary_coverage_gap: page=232000000000 driver/audit=200000000000
+FINDING density_tables_have_no_committed_reproducer: constants absent from evidence sources
+FINDING rooted_certificate_inventory_mismatch: index=6 json=7
+FINDING pigeonhole_all-depth_surface_uses_hardcoded_width_cap=33220 while default enumeration stops at 120
+CHECK frontier_audit computed gates present and full_frontier uses pipefail (filed non-optimized Python command)
+clean-scope control fired: pinned row has scope findings
+
+EXIT=1

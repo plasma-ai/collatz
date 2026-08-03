@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-31T20:04:43Z
+updated: 2026-08-01T07:27:47Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
@@ -57,6 +57,15 @@ k-regular, opening the printed Mahler-method/k-regular shelf on the
 exact object. Capped by the chart's design law (automatic sits
 inside polynomial complexity): the value is the foreign-method
 beachhead, never the kill alone. Lead language throughout.
+
+[[spine_potential/L527_g1_tower_kill/routes/backward_toll_window/_index|backward_toll_window/]]: The backward toll: the hit recurrence composed backward and reduced
+mod powers of three gives a seed-free congruence H_i ≡ ε_i (mod 3^D)
+keyed to the PAST depths — escape (b) of the fixed-look-ahead
+ceiling wall. The growing-window keying debt is resolved: depth-keyed
+window laws are schedule-refuted (four witnesses), and the re-keyings
+(depth-mass, deficit-self-keyed) make the pinch a candidate theorem
+on divergent orbits, concentrating the open input on the digit
+lane. Lead language.
 
 [[spine_potential/L527_g1_tower_kill/routes/band_return_seed_floors/_index|band_return_seed_floors/]]: Route: exact per-block seed floors on the greedy block-band family --
 M >= F_i = ((2^{D_i}-1)2^{r_i} - T_{r_i})/3^{O_i} at every block head,
@@ -233,6 +242,15 @@ census route's currency — and the sparse-edit transport ring
 family beyond eventual agreement. Gated on the tschakaloff base
 audit. Lead language throughout.
 
+[[spine_potential/L527_g1_tower_kill/routes/pair_rigidity_saturation/_index|pair_rigidity_saturation/]]: A candidate elementary supply of the saturation demand on designed
+schedules: double-gap failure at one block forces a pure form
+a·3^d ≡ −1 (mod 2^(g+1+d')) with small a (a determinant identity in
+the toll constants 2^g − 1), and two pure forms at the designed
+spacing force an exact 3-power relation killed by size. Composes
+with the toll-corrected deficit criterion toward a designed-word
+kill strictly outside the parametric wedge. Lead language
+throughout.
+
 [[spine_potential/L527_g1_tower_kill/routes/pd_free_stratum_discharge/_index|pd_free_stratum_discharge/]]: Route: the word trichotomy (eventually-all-ones / score-unbounded /
 score-bounded) and the free discharge of TIF* off the first two
 strata -- the score-unbounded corollary of the pd ladder's realizer
@@ -376,6 +394,14 @@ Collaboration is provably transparent (relocates the root, never
 creates, destroys, splits, or amortizes capacity). Probed at scale,
 zero violations. Carries the typing-rule obstruction package (no
 resultant eliminant; no global 2-adic position-channel extension).
+
+[[spine_potential/L527_g1_tower_kill/routes/two_shell_phi_residual_grade/_index|two_shell_phi_residual_grade/]]: G1 custody grade of the band-deficit two-shell proposal: ADOPT-GATED.
+On convergent-ledger corner words, Phi_j -> infinity is exactly
+prefix-cylinder escape and hence nonintegrality of L601's nu(w), and
+the +1 carry survives identically. The G1 and G2' universal questions
+nevertheless have different binders (H1 versus a corner/H2_V stratum),
+so “same quantifier” and “one lane, two kills” remain gated on an
+explicit two-domain or union-domain theorem.
 
 [[spine_potential/L527_g1_tower_kill/routes/unified_pin_lemma/_index|unified_pin_lemma/]]: THEOREM P's L-bit alignment, the tracking dictionary's forecast bit
 law, and the event dictionary are one congruence family: one predicate
