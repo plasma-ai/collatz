@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-07-31T22:16:15Z
+updated: 2026-08-01T06:37:51Z
 ---
 
 # spine_potential
@@ -118,6 +118,57 @@ the three fronts of the L315 decomposition. Open; map: T.
 L529 (no divergent orbit, G-div): no positive T-orbit tends to infinity.
 Equivalent to the conjunction of the two horn kills (L527 + L528); the
 divergence notion the spine shells share lives here. Open; map: T.
+
+[[spine_potential/L606_halving_realizer_correctness/_index|L606_halving_realizer_correctness/]]: L606 (the halving realizer): the five-state division-by-two relation
+on the base-3/2 tape is correct on ALL of L_{3/2} — externally
+restricting both tapes to canonical words, its graph is exactly
+{(⟨2n⟩, ⟨n⟩) : n >= 0} — and the restricted halving function is
+strictly right-sequential: a total 9-state deterministic
+transduction with no final-output function and output delay exactly
+2, optimal. Realization counts are exact; both canonical-language
+restrictions are external to the finite machine. Map: T.
+
+[[spine_potential/L607_transducer_carry_sustainability/_index|L607_transducer_carry_sustainability/]]: L607 (carry sustainability on the halving machine): the exact
+restatement of L527's kill demand as terminal-carry accounting on
+the base-3/2 halving machine — tape length equals initial length
+plus printed odd writes minus terminal-carry offsets, explicit
+scale bounds identify divergence with the deficit tending to
+infinity, and L527 is equivalent to: no positive orbit has both an
+H1-TENDING printed schedule (L577(E) form) and deficit tending to
+infinity. With the machine-side structure as recorded on the
+working lead: the exact length-class/offset laws, the
+divergent-orbit mean pin (divergence hypothesis necessary), the
+height-fenced 11-ban with exact exception set {4}, and the
+derivation's exact
+realized-side laws through the thin-set (G3) structure. Map: T.
+
+[[spine_potential/L608_occupancy_residue_pincer/_index|L608_occupancy_residue_pincer/]]: L608 (the occupancy-residue pincer): the drift arm of the
+three-arm composition is empty, by an entropy/residue pincer with
+explicit absolute constants — a high-odd parity prefix is
+entropy-rare and residue-thin (N22, with L601 carrying the residue
+transfer), so class occupancy on every divergent orbit is
+sublinear in class width (`W_k < s_k/k^2`, and unconditionally for
+all class visits `V_k < s_k/k^2`, `k >= 4000`), forcing
+`sum_i d_i < 6001` and `|D_N| < 6003` absolutely and making N20.2
+effective (`sum_l ||M_l alpha|| < 6033` on every divergent
+boundary-hit orbit). All divergence-conditioned; H1 consumed
+nowhere; critical slowness NOT excluded; the arm-2 wall untouched.
+Map: T.
+
+[[spine_potential/L609_lifetime_occupancy_density/_index|L609_lifetime_occupancy_density/]]: L609 (lifetime occupancy density and the superlinear running
+maximum): feeding the pincer back through the dip capacity, every
+divergent positive shortcut orbit has geometrically sparse class
+occupancy (`V_k < s_k lambda^k`, `lambda = 199/200`, all
+`k >= 4078`), hence lifetime occupation of the region below `V`
+is `O(V^(1-eta))` with explicit `eta > 1/81` (sharp certificate
+`(200/199)^80 < 3/2 < (200/199)^81`), never quoted without its
+additive constant `n_4078`; and the running maximum is
+superlinear: `X_T >= (2/3)((197/796)(T+1-n_4078))^gamma` with
+`gamma = log(3/2)/log(597/400) > 81/80`, so
+`liminf log X_T/log T >= gamma` and the lifetime image below `V`
+has relative density `O(V^(-1/81))`. All divergence-conditioned
+(the terminal cycle refutes every unconditional form); H1
+consumed nowhere. Map: T.
 
 [[spine_potential/L62_t_gauge_capstone/_index|L62_t_gauge_capstone/]]: L62
 (t-gauge capstone): no schema-v2 certificate exists for n^alpha g(t(n)) under

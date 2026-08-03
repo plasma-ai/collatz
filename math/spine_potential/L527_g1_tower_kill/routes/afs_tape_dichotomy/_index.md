@@ -294,6 +294,38 @@ contradict the deficit demand**: if the computed convergence is the true limit
 ceiling, extending the mean-band brick from averages to all factor-level
 structure.
 
+**The short stratum is settled, and the factor channel is walled.** The
+realized offset word's short-factor structure is now theorem rather than
+census: every factor of length at most 12, on any segment whose even-pass
+outputs all sit at height at least 14, is Sturmian (lead N10–N13; `2222`
+and `2221222` are forbidden outright, at every height), and the fence is
+uniform in the word — at output height `H` every factor up to an explicit
+length `M(H) -> infinity` is Sturmian, e.g. all lengths `<= 12` at
+`H = 17` and `<= 31` at `H = 24` (lead N14). All of it is Z-free: the
+proofs consume `0 <= theta_k <= 1`, the exact orbit recurrence, and
+rational inequalities, so nothing rests on the per-height stabilization
+that caps the computed hierarchy. The consequence is a closure, not a
+kill (lead N14.1): on a divergent orbit the offset word's shift-limit set
+lies inside the Sturmian subshift, so — with the bounded-discrepancy
+identity — **no forbidden-factor statement at any window scale, exact or
+freed, can obstruct the H1-TENDING demand**; the conditional ceiling
+recorded above is now unconditional on the realized side. The deviation
+from the rotation is pinned exactly (lead N15): `0 < theta_k < 1` at
+every scale (two exact 2-adic index laws on the boundary sequence), and
+the realized threshold disagrees with the ideal one at exactly ONE even
+source per length class, `x = 2 n_(k-1)` — the first two being the
+terminal cycle's `2` and `4`. The coherence demand is thereby posed on an
+explicit thin set: can a positive orbit hit `{2 n_(k-1) : k >= 2}`
+infinitely often, or accumulate unbounded drift `sum d_i`?
+The Borel-Cantelli exclusion needs realized-phase equidistribution (the
+recorded Z-number wall); the deterministic exclusion needed an intercept
+Diophantine property — now relaxed: the excursion exit pins the intercept
+to an explicit point, so the deterministic half is an `|| M alpha ||`
+question about the single explicit irrational `alpha` (lead N20), still
+open. Neither exclusion is claimed; that pair — equidistribution, or an
+upper bound on hit pass-gaps against `alpha`'s approximation ladder — is
+the channel's exact surviving obligation.
+
 **The live half, and the next frontier.** What survives is cross-time
 coherence, now in closed coordinates: which sequences of `theta`-exceptional
 sources — equivalently which arriving-carry/refill sequences at the window,
@@ -307,7 +339,75 @@ tape process on finite canonical words is the integral orbit process exactly,
 while any window-level relation is positional and cannot decide whether an
 allowed infinite offset path comes from a single integral orbit. No
 factor-language-only conclusion is promoted to a kill, and the suffix-local
-wall and all of its recorded fences remain unchanged.
+wall and all of its recorded fences remain unchanged. The
+intercept/jitter target is now in its sharpest recorded form
+(lead N16–N21): on a divergent H1-TENDING orbit, EITHER the tail revisits
+the explicit boundary sequence `B = {n_j}` infinitely often — equivalent
+to infinitely many thin hits, with each return forced up the
+continued-fraction denominator ladder of `alpha` once drift converges, and
+iterated-exponentially sparse in pass count under any effective
+irrationality measure if the orbit grows exponentially — OR the drift
+diverges and the orbit is critically slow (`liminf (log x_t)/t = 0`),
+paying a non-summable class-occupancy bill; the quiet remainder is a
+rigid-rotation coding through a summable threshold perturbation.
+H1-TENDING itself is exactly divergence (the deficit is the height gain)
+and buys no rate. The two named instruments that would close the arms —
+an upper bound on consecutive-hit pass-gaps, or an exclusion of
+critically slow divergent orbits — are the frontier; neither is available
+on this route today.
+
+**(G3) narrowed: the drift arm is empty at candidate rung.** The lead's
+N22–N24.1 package (candidate proof, tier 0, machine-certified with armed
+mutations) closes N19's arm 3 outright: no divergent positive shortcut
+orbit has non-summable `+1` drift — the occupancy–residue pincer counts
+each length class both positionally (Terras–Everett coefficient count ×
+L601 cylinder residues) and integrally (one injective orbit's lifetime
+capacity below `n_k^(49/50)`), and the two counts pinch below N21's
+occupancy bill for every `k >= 4000`. Uniformly: `sum_i d_i < 6001` and
+`|D_N| < 6003` on every divergent orbit — the offset word of any
+divergent orbit is a bounded-remainder sequence with absolute constants —
+and on the boundary-hit arm `sum_l ||M_l alpha|| < 6033`,
+unconditionally. The (G3) obligation is now the boundary-hit arm ALONE:
+an upper bound on consecutive boundary-hit pass-gaps. The occupancy
+route to that bound is closed by a named obstruction (lifetime budgets
+place nothing in time; see the lead). Fences: all statements
+divergence-conditioned; H1 consumed nowhere in the package (TENDING-form
+ambient only); no equidistribution consumed; no `alpha` measure asserted;
+the factor wall (N14.1) untouched — this is not a factor instrument.
+
+**The 2-adic bridge twin is dead as a timing instrument; the size side
+excludes ascent at every bounded pass-gap.** The natural second jaw on the
+boundary-hit arm — time-anchored 2-adic congruences on the bridging segment,
+the L604-shaped transport this route's reopening suggested — is now killed by
+a theorem, not prose judgment (lead N25, candidate rung): the bridge does obey
+an exact joint law (cylinder identity + N20 phase congruence + telescope
+band), but the carry-only residue tree SATURATES every `(m, o)` timing shape
+(exactly `binom(m+o-1, m-1)` residue leaves mod `2^{m+o+1}`, each with
+infinitely many integer witnesses and vanishing segment drift), and the
+endpoint filters that would prune it are verbatim the boundary-return
+predicate itself — the same non-positional integrality channel this route
+already fences. The finite machine alone places nothing in time. What the
+bridge yields instead is exact and rational (lead N26): the whole bridge is
+`F = K(m,D) u_b/u_a` with `K = 2^{m+1} r^{-(D+1)}`, every pass-gap has an
+explicit finite ascent residual, and exhaustive replay of the maximized
+residual proves **no ascending thin hit at any height for any pass-gap
+`m <= 1000`** — orbit-free, subsuming the census's sampled descent on that
+range. Fences: this is a lower bound on an ascending re-entry's pass-gap,
+never the (G3) upper bound (N20.2 pushes divergent re-entry gaps up `alpha`'s
+denominator ladder, out of any fixed range); the residual bounds degrade as
+`(m+1) alpha` nears an integer and no effective irrationality measure is
+asserted or consumed; saturation is carry-only with unrelated seeds, never
+endpoint-specific; the exact boundary endpoint filter remains open. Arm 1
+survives, walled at the Z-wall question; this arm-2 package does not close
+(G3).
+
+The size-shadow schedule relaxation — printed schedule, band
+`m <= D <= 2m`, `o >= D+2`, `y_j >= 2^(h_j)-1`, and both jaws with `K > 1` —
+provably admits near-`2^m` ghost data at every `theta < 2` (lead N27.1, a
+candidate no-go theorem), so no polynomial or fixed-base sub-2 ascent
+residual can come from those ingredients alone; the omitted inputs are the
+per-pass accept congruences beyond their size shadow and N25.4's endpoint
+accepts, and the lead's N27.2 records what the congruences alone do.
 
 ## The Z-number calibration and the push-out (carried walls and the residue)
 

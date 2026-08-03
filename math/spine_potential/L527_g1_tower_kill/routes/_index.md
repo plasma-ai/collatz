@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-08-01T02:34:52Z
+updated: 2026-08-01T04:45:06Z
 ---
 
 # spine_potential/L527_g1_tower_kill/routes
