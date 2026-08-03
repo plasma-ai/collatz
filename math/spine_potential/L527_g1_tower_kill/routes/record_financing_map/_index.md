@@ -137,7 +137,15 @@ their cited rows' tiers, and every unproved entry is a gap.
    exclusion — so an upper law reading only the owned record/financing
    currencies cannot be the whole instrument: it must compose with
    input that separates the pair (subword entropy, or the door's
-   entropy-side integrality bar).
+   entropy-side integrality bar);
+   (iv) **the free-zone window** — on a fixed orbit the ceiling
+   `2^{d_r+O_r} ≤ 3^{O_r}(M+1)`
+   ([[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]];
+   walling brick L308(TL3) + L521's LOCK, both tier 1) empties every
+   upward-closed depth-demand region with a finite window once the
+   odd-step count clears `O(log M)` — an upper-law candidate whose
+   demand region has a finite free-zone window is subsumed before
+   pricing and must exhibit an infinite window to be priced at all.
    Candidate arithmetic teeth, in order of cheapness: the mod-8 gate
    composition (a finite computation); the freshness rows
    ([[g1_tower/L378_consecutive_germ_empty/_index|L378]],
@@ -151,8 +159,8 @@ their cited rows' tiers, and every unproved entry is a gap.
    sufficient-not-equivalent (the sandwich on
    [[spine_potential/L527_g1_tower_kill/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]);
    the tape lane is walled past bitlength
-   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]]
-   + [[g1_tower/L600_post_tape_universality/_index|L600]]); every
+   ([[spine_potential/L527_g1_tower_kill/leads/tape_bit_dictionary/_index|tape_bit_dictionary]] +
+   [[g1_tower/L600_post_tape_universality/_index|L600]]); every
    fixed-integer-shift germ — this map's currency included — is
    residency-blind per L331's THEOREM FS (fences on the rank-1 door's
    routing block; the row is open/untiered); and any candidate law in
@@ -171,6 +179,17 @@ Martin-boundary lane (classification-only re-grade, corridor-cone Busemann
 computation, exact-tower S-unit stratum) is the one measure-class lane not
 killed by the almost-all/all gravestones; it organizes but does not gate
 entries 3–7.
+
+## Full-pass reconciliation note (the toll landing)
+
+Checked entry by entry at the owning front's full pass: **no entry
+moves** — verified, not assumed. The gap remains the upper financing
+law on consecutive pd anchors of a REALIZED orbit; the toll-transfer
+seed-lift law ([[g1_tower/L604_toll_transfer_seed_lift/_index|L604]])
+prices seeds of designed words, not hops of realized orbits, so it
+supplies calibration ground (transparent-ledger enemy-class words via
+[[g1_tower/L605_toll_selected_subcritical_family/_index|L605]]) and no
+entry.
 
 ## Entry-3 adoption verdict (the owning front's grade; custody transferred)
 
@@ -247,7 +266,11 @@ counting over finitely many adaptive cosets).
 **What would sharpen this map.** The entry-6 package filing (mechanical;
 L599 reserved); an entry-7 candidate that names its non-schedule input,
 survives the executable witness test recorded on
-[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]],
+[[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency]]
+(that battery now includes the quasi-affine H1-failure census — 219
+DIV\*-with-bounded-clearance slope classes with the exact signature
+`σ*(s) ≤ 0` at an eventually-pd residue, decidable per candidate;
+[[spine_potential/L527_g1_tower_kill/leads/theta_reach_boundary/_index|theta_reach_boundary]]),
 and clears the saturated-flat-family wall
 ([[g1_tower/L597_saturated_flat_family/_index|L597]]) — AND, per the
 design-outcome obstruction record now on

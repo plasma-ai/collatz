@@ -257,7 +257,29 @@ context, not consumption.
   hypothesis: an exhaustive bidirectional map from a precisely stated
   class of residual orbit geometries onto signed, indexed, anchored
   windows, carrying lift and anchor across every rung, with the
-  2/3-prime identification.
+  2/3-prime identification. Two port-lane results bear on it, both
+  outside this subtree at tier 0 (they inform, never support). BRICK:
+  the naive identification -- reading H1 depth off the unanchored
+  numerator residue/coset -- is refuted with five-conductor witnesses
+  ((D,b) = (13,1), (5,1), (7,1), (11,3), (25,9); valuation pairs
+  (0,2), (0,2), (0,1), (0,3), (0,4)): the valuation is not a class
+  function of the coset, so any inventory map must carry the integer
+  lift at the correct window anchor (the
+  [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/_index|keyhole_shell_rendering]]
+  lead's sharpened L568 coordinate-gap section; what is proved is that
+  this particular map fails, not that no identification exists).
+  SERVICE: a reading-only cross-rung lift filter (E_{J+1} = top-rung
+  lifts filtered by reduction into E_J, exact seed fibers on any (LC)
+  spine, machine-certified exhaustively to 2^19 on the transport
+  prefix and on twenty fresh ladders -- the port lane's
+  bare_spine_composition lead on L315's ladder, recorded there at
+  tier 0 and not present in this tree) supplies exactly the
+  lift-carrying step the
+  [[g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index|rung_transfer_break]]
+  lead records the period-reduced transfer as losing. NOT supplied,
+  and unchanged as this hypothesis's obligations: window-anchor
+  selection, bidirectional exhaustivity of the residual-geometry
+  class, and the 2/3-prime identification.
 
 **Next:**
 
@@ -273,3 +295,57 @@ context, not consumption.
    corollary must now be written against the lead's exact loss law, or the
    fence redrawn; it is the first construction step toward the inventory
    theorem the conditional reduction assumes.
+3. The co-tending wave, ranked into the inventory obligation (adoption
+   recorded; CONSUMPTION fenced behind the pooled verify-before-consume
+   pass now staged):
+   [[g2_divergence/L568_coset_minimum_reduction/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
+   (the carriage layer's three-field bijection and budget-reach pincer --
+   read with
+   [[g2_divergence/L568_coset_minimum_reduction/leads/anchor_lift_budget/_index|anchor_lift_budget]]
+   it poses the Zone-II non-lift selection functional as the open hatch),
+   order_coupling_law, deep_stratum_self_lift +
+   full_class_inventory_no_go, and the SVP refinement on
+   [[g2_divergence/L568_coset_minimum_reduction/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp]]
+   (the absence heuristic falsified 13/14 with exact certificates; the
+   surviving obstruction is LOCATION/ANCHORING -- the refine is
+   zero-anchor coupling or the frequency-side h <= 2^{2S}/q). The
+   E-4/imprimitive_telescope spawn ruling (the non-coprime compatibility
+   fiber) rests at this front's pen, ranked into the next spawn wave.
+   SECOND CO-TENDING WAVE (port, adopted/ranked 135.1 into this same
+   obligation; same consumption fence):
+   [[g2_divergence/L568_coset_minimum_reduction/leads/import_triviality_frontier/_index|import_triviality_frontier]]
+   ADOPTED (the Burgess import bar strengthened -- the deepest published
+   selection-shaped control dies before the deep regime; generic-demand
+   refutation at 330 argmin exponents / 475 Zone-II heads;
+   decision-relevant to the G3/import frontier, ranked first of the
+   four),
+   [[g2_divergence/L568_coset_minimum_reduction/leads/r_shadow_law/_index|r_shadow_law]]
+   ADOPTED with grade (exact shadow-residue transport on
+   anchor_transport_inventory's three-field coordinate; the 61,380-cell
+   sweep is evidence-strength lead language, not a theorem),
+   [[g2_divergence/L568_coset_minimum_reduction/leads/selection_independent_floors/_index|selection_independent_floors]]
+   ADOPTED (per-slab supply cap + covering cardinality/height floors
+   close bounded and scale-matched selection; the surviving enemy shape
+   -- full-density described selection -- is the same enemy-space frame
+   as the census instrument's c = 2 flagship on the L528 board), and
+   [[g2_divergence/L568_coset_minimum_reduction/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover]]
+   RANKED behind the SVP refine on the hatch (its posed sub-problem, the
+   rung-uniform cover theorem, is spawn-material grade -- queued behind
+   E-4/imprimitive_telescope and the T8'(iv) quarter-cut in the next-wave
+   ranking). CONSUMPTION FENCE (restated 135.1): the pooled
+   verify-before-consume pass moved -- anchor_transport_inventory's lot
+   was displaced from pool8 by the (T6) swap and now rides pool9; both
+   waves' filings stay adoption-recorded, consumption-fenced behind that
+   lot. That lot has ruled (pool9, lot c): anchor_transport_inventory is
+   refuted-as-stated -- item 1's licensed-record iff fails at the exact
+   witness u = 3^5 = 243 between rungs (8,5) -> (19,12) (every unit and
+   budget filter passes while licensed membership holds only at the
+   target), and item 5's unqualified Zone-I consequence is contradicted
+   by the lead's own B = 2^128 - 1 full-reach row -- while the ambient
+   coordinate bijection with its inverse/lift/budget inequalities, the
+   collision decidability and six-rung census, the capped
+   canonical-offset counts, and the budget-reach lemma survived
+   refutation at the tier-0 pen (no promotion). The consumption fence
+   STANDS, sharpened: no consumer cites item 1's licensed-record iff or
+   item 5's Zone-I sentence; the surviving arithmetic stays
+   adoption-recorded at tier 0 until the lead's statement repair lands.

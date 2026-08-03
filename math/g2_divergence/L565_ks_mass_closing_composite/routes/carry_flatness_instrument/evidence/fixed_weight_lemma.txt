@@ -1,0 +1,60 @@
+# Candidate fixed-weight conditional-flatness lemma (tier-0 lead evidence)
+
+Put `alpha=log_2 3`, `E=ceil(alpha g)`, and let `A_{g,E}` be the positive compositions `v=(v_1,...,v_g)` of `E` satisfying
+
+    V_t:=v_1+...+v_t >= ceil(alpha t)   (1<=t<g).
+
+Fix `2<=d<=E`. The depth-`d` clipped code records the proper partial-sum marks in `2,...,d-1`; its weight `k` is the number of marks below `d`. Put `n=d-2`. For a fixed `k`, let
+
+- `F_{d,k}` be the number of clipped codes which occur in `A_{g,E}`;
+- `K_{d,k}` be the number of words having such a code;
+- `P_{d,k}` be the number of ordered pairs of such words with equal code (equivalently, equal address modulo `2^d`).
+
+The candidate lemma is
+
+    P_{d,k}=K_{d,k}^2/F_{d,k}
+
+and, whenever the cell is nonempty,
+
+    F_{d,k} >= binom(n,k)/(n-k+1),
+    P_{d,k} <= (n-k+1) K_{d,k}^2/binom(n,k).                 (FW)
+
+(The displayed identity implies its right side is an integer even though it is written as a quotient.)
+
+## Proof
+
+A clipped code of weight `k` fixes the first `k` valuations and has cumulative sum `V_k<d`. To complete it, the next cumulative sum `W=V_{k+1}` may range from
+
+    L=max(d,ceil(alpha(k+1)))
+
+to
+
+    U=E-(g-k-1).
+
+For each `W` in this interval, the number of subsequent admissible cumulative-sum chains depends on `(g,E,d,k,W)` but not on the particular prefix or on `V_k`: the actual next valuation is uniquely `W-V_k>0`. Consequently the total number `b=b(g,E,d,k)` of completions is the same for every barrier-admissible code of weight `k`. If `b=0` the cell is empty; otherwise all such codes occur and
+
+    K_{d,k}=F_{d,k}b,       P_{d,k}=F_{d,k}b^2.
+
+This proves the identity.
+
+It remains to lower-bound `F_{d,k}`. The case `k=0` has one empty prefix code and is immediate. Suppose `k>=1`. Nonemptiness forces `d-1>=ceil(alpha k)`, hence `(d-1)/k>=alpha`. Consider all positive compositions of `d-1` into `k` parts. Rotate each composition to start immediately after a minimum of
+
+    k V_t-t(d-1).
+
+Every partial sum of the rotated composition is at least `t(d-1)/k`, hence, by integrality, at least `ceil(alpha t)`. Its final mark is exactly `d-1`, so it is a barrier-admissible depth-`d` prefix code. The completion count `b` above is positive independently of the chosen prefix, so this code occurs. A fixed image has at most `k` cyclic preimages. Therefore
+
+    F_{d,k} >= (1/k) binom(d-2,k-1)
+              = binom(d-2,k)/(d-1-k)
+              = binom(n,k)/(n-k+1).
+
+Combining this with `P=K^2/F` proves (FW).
+
+## Audit and scope
+
+`audit_fixed_weight_lemma.py` checked the exact uniform-occupancy identity, the rotation lower bound, and (FW) in all 811,543 nonempty canonical cells through `g=200`, and independently matched every integer field of the earlier `g=13..22` table. This computation is corroboration, not a substitute for the proof.
+
+The lemma does **not** restore the original all-weight benchmark `K^2/2^n`: summing gives `P_d=sum_k K_{d,k}^2/F_{d,k}`, and the forced Hamming-tail distribution of the masses `K_{d,k}` still yields the Item A obstruction. What (FW) establishes is narrower and potentially useful: within any fixed weight, 2-adic depth collisions are flat up to the explicit polynomial factor `n-k+1`. A repaired route must replace Boolean-cube/uniform-residue completion by a weight-conditioned (Johnson-scheme or tilted-measure) completion and separately bridge its main term to `(DECAY)`; that bridge is not supplied here.
+
+## Scope extension in `E`
+
+The proof did not use `E=ceil(alpha g)`. For any `E` for which `A_{g,E}` is nonempty, the continuation interval `[max(d,ceil(alpha(k+1))), E-(g-k-1)]` is still independent of the prefix code. If a `(d,k)` cell is nonempty, its common continuation count is positive, so the rotated endpoint-`d-1` prefixes used above all complete. Hence the identity and (FW) hold unchanged at arbitrary such `E`. `audit_fixed_weight_general.py` found no failure across 503 fibres and 224,273 nonempty cells with `2<=g<=50` and `ceil(alpha g)<=E<=ceil(alpha g)+min(g,10)`.

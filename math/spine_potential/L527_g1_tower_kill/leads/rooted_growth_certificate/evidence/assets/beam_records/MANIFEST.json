@@ -1,0 +1,146 @@
+{
+  "files": [
+    {
+      "bytes": 39653,
+      "file": "beam_v27_equal_seed1_b40k.json",
+      "sha256": "fbd16a810be31b9c0c3fccc224b0881af6199820aac56ffbc54a05dd9f885228"
+    },
+    {
+      "bytes": 27275,
+      "file": "beam_v27_equal_seed2_b40k.json",
+      "sha256": "2b208acf0302dc16654e1843788dc7ad3a8de34c1980360d1c1f4902962d6d2b"
+    },
+    {
+      "bytes": 39649,
+      "file": "beam_v27_equal_seed3_b40k.json",
+      "sha256": "1e85c3e17d6d526819f390137044dd6b69f9839d23f3b46272113a2876b5bcd3"
+    },
+    {
+      "bytes": 39650,
+      "file": "beam_v27_equal_seed4_b40k.json",
+      "sha256": "ce44640f77217b2843bcd66d7d8c3a17fba81ea87b54f1d4dc50428afae6677e"
+    },
+    {
+      "bytes": 39648,
+      "file": "beam_v27_equal_seed5_b40k.json",
+      "sha256": "cddc351f0b3eca5955c963301f4033b7569edddcbe1c91707fd29cb9e174e9ca"
+    },
+    {
+      "bytes": 39649,
+      "file": "beam_v27_equal_seed6_b40k.json",
+      "sha256": "d2cd95ef3bd0aa9d12556a50ea0e5eb8e2b1fec4eedbaa0466cbcbcf21cb4e7a"
+    },
+    {
+      "bytes": 39645,
+      "file": "beam_v27_equal_seed7_b40k.json",
+      "sha256": "17e55654b92fb02c34fd5e44a9847ec5dd7a9ef70488e8a112f6895ed7ebe367"
+    },
+    {
+      "bytes": 39649,
+      "file": "beam_v27_equal_seed8_b40k.json",
+      "sha256": "1942d84cc721f613c4dcc7144820c0e1856c6b0fbf94acdeb9382e2e6e4ff750"
+    },
+    {
+      "bytes": 34170,
+      "file": "beam_v28_D12_seed1_b40k.json",
+      "sha256": "36b139db898df85a7637ef6b97c3ebbd944e02d89385b257c7805a06b46039b6"
+    },
+    {
+      "bytes": 34305,
+      "file": "beam_v28_D12_seed2_b40k.json",
+      "sha256": "44be35349ec19fe451012cfc3c28774147f55d1a586cef3acef83622007616e2"
+    },
+    {
+      "bytes": 12621,
+      "file": "beam_v28_D12_seed3_b160k.json",
+      "sha256": "215054f046a6ce46715eafc9ae1aeafee119e4aeb12d45faa8fcd4a22b413307"
+    },
+    {
+      "bytes": 34188,
+      "file": "beam_v28_D12_seed3_b40k.json",
+      "sha256": "2abeb3b6a3a018fdefe6ac066c4f78b5c0cb085d2a57d13166d6be4057f9e294"
+    },
+    {
+      "bytes": 34305,
+      "file": "beam_v28_D12_seed4_b40k.json",
+      "sha256": "e7b3d2b3227dcdcded9b2db19b9f4eab6e757dc36802cf052248d0b082a266d5"
+    },
+    {
+      "bytes": 14000,
+      "file": "beam_v28_equal_b240000.json",
+      "sha256": "8c55ebb2fbfb658290074992b22f5328de3a45d0f79609be6add3db32507f0ef"
+    },
+    {
+      "bytes": 39468,
+      "file": "beam_v28_equal_focus_b40k.json",
+      "sha256": "be68acf6748b6b2bd34ead5f29dd8e26cc4ac54d83261cb80fd85dba0e7ecef4"
+    },
+    {
+      "bytes": 39694,
+      "file": "beam_v28_equal_seed1_b40k.json",
+      "sha256": "5f4daf96bf264098b8eb4b2fdfe56c1f7a3435a20123667bdca84a678656141f"
+    },
+    {
+      "bytes": 39465,
+      "file": "beam_v28_equal_seed2_b40k.json",
+      "sha256": "a00019f47570f9789d78450f31873143433ca5bc5aed1cdcc2d66adb2933be82"
+    },
+    {
+      "bytes": 39687,
+      "file": "beam_v28_equal_seed3_b40k.json",
+      "sha256": "f313092f584c51aa5237c3de58bbc93e219de772d03bcb06d66325dd760b190c"
+    },
+    {
+      "bytes": 39687,
+      "file": "beam_v28_equal_seed4_b40k.json",
+      "sha256": "5e1a3f83bd03aec62e7158f5570be60168306a6ea62d023e6a448e194da811db"
+    },
+    {
+      "bytes": 39687,
+      "file": "beam_v28_equal_seed5_b40k.json",
+      "sha256": "c311712d8aed8c872ae8344619acffd99ae1e1e409800d6596141f699b128d5b"
+    },
+    {
+      "bytes": 39685,
+      "file": "beam_v28_equal_seed6_b40k.json",
+      "sha256": "45f8fe34bfa5d316728dc96ee0ac7063c0bff7869e08aef19b582f7a5ade425e"
+    },
+    {
+      "bytes": 39472,
+      "file": "beam_v28_equal_seed7_b40k.json",
+      "sha256": "4cf4589ad8040a33d9648027d2daf49158b20ece8a3e56a2c5a4a8867aa456e2"
+    },
+    {
+      "bytes": 39689,
+      "file": "beam_v28_equal_seed8_b40k.json",
+      "sha256": "bdabf0c40ffb04d6ebfa89304ffc18135d6eb1ef67a1104f5672c5ecc17466fc"
+    },
+    {
+      "bytes": 39069,
+      "file": "beam_v28_minimal_seed1_b40k.json",
+      "sha256": "1a9232d91e1c160cabcca2b75a8b61d8c65e64959ebeacff2833d08e4e55ab0b"
+    },
+    {
+      "bytes": 39069,
+      "file": "beam_v28_minimal_seed2_b40k.json",
+      "sha256": "a9b6f8a3c9fbb494472ddfc30f1547d9b3e5d6ed8f2735fe5fac429fff219c15"
+    },
+    {
+      "bytes": 21885,
+      "file": "beam_v30_equal_b240000.json",
+      "sha256": "779421f875e86a7bd202eec711678fbbdd9270d8081c7eb1392de997013df825"
+    },
+    {
+      "bytes": 18583,
+      "file": "beam_v30_equal_b600000.json",
+      "sha256": "d0856644cd6479588be388223f3ba7825d3b0d429936b913b36a3ef94c0e3252"
+    },
+    {
+      "bytes": 21713,
+      "file": "beam_v30_equal_b80000.json",
+      "sha256": "37fc7ae92ddb1e0ecaca0f2a4e476df6ea3b89123deba8048345182815895c58"
+    }
+  ],
+  "schema": "pinned-heuristic-beam-assets-v1",
+  "scope": "immutable heuristic search inputs; revalidated on every evidence run"
+}

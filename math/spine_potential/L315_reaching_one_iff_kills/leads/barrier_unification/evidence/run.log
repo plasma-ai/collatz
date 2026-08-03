@@ -1,4 +1,5 @@
 leg1: 25/25 cited rows read; 15 tier pins hold, quoted rows proved
+leg1b: typed rows={'M': ('L34', 'L16'), 'R': ('L5', 'L118'), 'C': ('L26/L27', 'L38/L62', 'L167', 'L175', 'L19')}; derived={'M': 2, 'R': 2, 'C': 5}; declared={'M': 2, 'R': 2, 'C': 5}; exact census required M=2 R=2 C=5
 leg2a: ghost d_0=4 min=4 steps=2000; strictly increasing, 1 never attained, d_m*4^m >= 4*5^m throughout
 leg2b: cycle lengths {1: 1, 5: 3, 17: 11}; census N=1000000 tree(1)=327679 tree(5)=323351 tree(17)=348970; partition exact, cousin counts >= N^(1093/2500)
 leg2c: universal consequence/companion forms agree on all four valuations; M=(COL=0,Q=0) and N=(COL=1,Q=0); concrete-countermodel=True

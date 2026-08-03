@@ -9,9 +9,11 @@ desc: |
   digits. The single non-positional input is integrality of ν(w) =
   Bernstein's Φ(w); TIF* slices the open half of the
   Bernstein–Lagarias Periodicity Conjecture. A card note collapses
-  the hypothesis pair on the integer slice: H1 alone forces
-  x_N -> infinity, so L527 is exactly "no positive integer T-orbit
-  satisfies H1". An equivalent formulation, never a reduction.
+  the hypothesis pair outright: H1 alone forces x_N -> infinity, so
+  L527 is exactly "no T-orbit satisfies H1" and TIF*'s hypothesis
+  pair DIV* AND H1 may be read as H1 alone — both the divergent and
+  the positive qualifiers are redundant. An equivalent formulation,
+  never a reduction.
   Map: T.
 tags: []
 sources: []
@@ -185,40 +187,92 @@ No class restriction: the hypothesis of L527's horn — divergence *and*
 H1 — is positional in full, and the single non-positional input in the
 problem is integrality of `ν(w)`.
 
-## The hypothesis pair collapses on the integer slice (H1 implies DIV*)
+**Convention on pd-free words.** `WordH1(w)` uses the literal
+implication-form quantifiers
+`∀ V, ∃ K, ∀ k ≥ K, WordIsPd w k → V < runDepth w k`; consequently it
+is vacuously true when pd positions are eventually absent. This differs
+from a recurrence-presupposing reading of "tends to infinity along pd
+times." TIF\* deliberately uses the vacuous reading on every Boolean
+stream. The choice cannot change TIF\*'s truth: a violation of its
+finite-support conclusion yields a natural realizer, and the
+realized-word transfer pins recover L527, where pd times recur. That
+assurance is itself a kernel theorem, not prose: the implication-form
+and recurrence-presupposing readings define the same TIF\*
+(`Collatz.L601.tifStar_iff_recurrent`, with `l527_iff_tifStarRecurrent`
+carrying L527 across), and the vacuity boundary is rigid — a word whose
+pd positions are eventually absent has none at all
+(`eventually_not_wordIsPd_iff`).
+
+The vacuous class is material inside TIF\*'s actual hypothesis domain, not
+only a truth-table edge. For each binary stream `b`, put
+`L_m = 16·4^m + b_m` and
+`w_b = 1^{L_0}0 1^{L_1}0 1^{L_2}0⋯`. Every position in block `m` is
+defeated by the next run:
+`3d(k+j) ≥ 192·4^m > 80·4^m+7 ≥ 3d(k)+2j`; hence there are no pd
+positions and `WordH1(w_b)` is vacuous with `K=0`. Zeros are at least 17
+positions apart, so at `N=17q+r`, `0≤r<17`,
+`P_N ≥ (3^16/2^17)^q(3/2)^r → ∞`; thus every `w_b` has DIV\*. Its run
+lengths recover `b`, making `b ↦ w_b` injective and the stratum
+continuum-sized. The full proof, exact gating evidence (one firing
+mutation, on the separation family — coverage labelled on the evidence
+page), and Lean pins are the
+[[g1_tower/L601_tape_infinitude_form/leads/pdfree_vacuity_stratum/_index|pdfree_vacuity_stratum]]
+source. The stratum is also HARMLESS: no eventually-pd-free word is
+realized, so TIF\*'s conclusion holds on all of it unconditionally
+(`wB_not_hasFiniteBinarySupport`) — the
+[[g1_tower/L601_tape_infinitude_form/leads/convention_inertness/_index|convention_inertness]]
+companion carries that half.
+
+## On natural realizers H1 implies DIV*; TIF* localizes finite support
 
 Card note — tier 0, author-recorded; rung `Proved` on the math-layer
-ladder; the proof walked by a non-author within-chain pass, not tier 1.
+ladder, not tier 1.
 
-**NOTE. H1 IMPLIES DIV\* ON POSITIVE INTEGERS — the hypothesis pair
-collapses.** Let `n ≥ 1` have a `T`-orbit satisfying H1. Then
-`x_N → ∞`, i.e. `DIV*(w)` holds.
+**NATURAL-REALIZER NOTE. H1 IMPLIES DIV\* — the hypothesis pair collapses
+after localization, and the divergence premise is redundant in the statement
+of record.** Let `n` have a `T`-orbit satisfying H1. Then `x_N → ∞`, i.e.
+`DIV*(w)` holds.
+No positivity hypothesis is needed: `n = 0` fails H1 outright (its
+orbit is constant, position 0 is pd, and its depth `v_2(1) = 0`, so H1
+dies at `V = 0`).
 
 *Proof.* (i) Fix `V`. H1 gives `K` past which every pd time `k ≥ K` has
 `v_2(x_k+1) > V`; pd times recur beyond every index
 ([[spine_potential/L527_g1_tower_kill/_index|L527]]'s kernel row
 `exists_isPd_iterate_ge`), so such a `k` exists, and `2^{V+1} | x_k + 1`
 with `x_k + 1 ≥ 1` forces `x_k ≥ 2^{V+1} − 1`. Hence the orbit is
-unbounded. (ii) If `liminf x_N = L < ∞`, infinitely many iterates lie in
-`{1, …, L}`, so a value repeats and the orbit is eventually periodic,
-hence bounded — contradicting (i). So `x_N → ∞`. ∎
+unbounded. (ii) A revisited orbit value `x_i = x_j`, `i < j`, confines
+the whole orbit to `{x_0, …, x_{j−1}}`, so the orbit would be bounded,
+contradicting (i); hence `k ↦ x_k` is injective, and an injective
+sequence `Z_{≥0} → Z_{≥0}` tends to infinity. ∎
 
-**Consequences.** `L527 ⟺ no positive integer T-orbit satisfies H1` —
-the "divergent" qualifier is redundant (divergence here is the kernel's
-own predicate: `Collatz.L529.DivergentOrbit` is `x_N → ∞`). TIF\*'s
-hypothesis pair `DIV* ∧ H1` reduces to `H1` on the integer slice (the
-2-adic slice is untouched: the argument uses positivity and integrality
-in both steps). For the two-completion lens: on this horn the
-**archimedean side of the pinch is implied by the 2-adic side**, so a
-candidate gains nothing from a separate divergence premise, and any
-bookkeeping carrying `DIV*` as an extra hypothesis may drop it without
-loss.
+This is **not** the arbitrary-word implication `WordH1(w) → DivStar(w)`.
+The pd-free word
+`1^1 0^6 1^6 0^{36} 1^{36} 0^{216}⋯` has vacuous `WordH1` but fails
+DIV\*; the durable stratum lead proves that separation. The theorem just
+proved is on natural realizers. The passage back to unrestricted TIF\* is a
+separate finite-support localization: a word falsifying TIF\*'s conclusion
+has natural seed and hence lies on that slice.
 
-**Scope, loud.** Positive integer seeds only — step (i) uses
-`x_k + 1 ≥ 1` and step (ii) uses finiteness of `{1, …, L}` in `Z`;
-NOTHING is claimed for abstract parity words, where both steps consume
-exactly the integrality and positivity a word does not supply. Nothing
-here bears on L527's truth; it is hypothesis economy on the statement.
+**Consequences.** `L527 ⟺ no T-orbit satisfies H1` — both the
+"divergent" and the "positive" qualifiers are redundant. And the
+reduction reaches TIF\* itself, not only the integer slice: TIF\*'s
+hypothesis pair `DIV* ∧ H1` may be replaced by `H1` outright — TIF\* is
+equivalent to the H1-alone form
+
+    ∀ w, H1(w) → ν(w) has infinitely many nonzero binary digits,
+
+kernel-pinned as `Collatz.L601.l527_iff_tifStarMinimal`. The H1-alone
+form implies TIF\* by dropping a hypothesis; the converse direction is
+exactly where the natural-realizer theorem above is spent — a word with
+`H1(w)` and terminating seed is realized by a natural number, whose
+orbit satisfies H1 by positionality, so DIV\*(w) follows and TIF\*
+applies. This statement-level equivalence must not be read as the false
+pointwise arbitrary-word implication `WordH1(w) → DIV*(w)`.
+For the two-completion lens: the archimedean leg is not merely implied
+by the 2-adic side — it can be deleted from the statement, and the
+archimedean input is spent once, inside the boundedness step of the
+proof above.
 
 ## Why this is the right minimal form
 
@@ -347,11 +401,19 @@ displays and asserted checks. The pass independently re-derived and
 confirmed the core ν/DIV\*/H1 proposition, its converse, the
 no-class-restriction TIF\* formulation, the boundary cases, the exact
 sandwich, the naive-form fence (with the exact linear-corner witness
-now on the card), and the integer-slice H1 note — those stand at full
-strength, unweakened. The repaired card is author-recorded — not tier
+now on the card), and the H1⇒DIV\* note in its original integer-slice form — those
+stand at full strength, unweakened. (The note has since been
+strengthened on the card to the hypothesis-pair collapse reaching
+TIF\* itself; the strengthened form is author-recorded and its
+re-verification is owed with the card's.) The repaired card is author-recorded — not tier
 1; its re-verification is owed. The pass's harness legs are preserved
 runnable under `evidence/verify/`. Reported as a genuine iff, never as
-a reduction.
+a reduction. A kernel rendering of this row's equivalence exists at
+`Collatz.L601.claim` (author-recorded; the whole-statement fidelity
+audit is owed), with the card note and the DIV\*-free form of TIF\*
+kernel-checked alongside it as
+`Collatz.L601.divergentOrbit_of_pdDepths` and
+`Collatz.L601.l527_iff_tifStarMinimal`.
 
 ## Known consumers
 
@@ -379,11 +441,14 @@ a reduction.
   displays, asserted checks); the pass's harness legs adopted under
   `evidence/verify/`. The core proposition and the H1 note survived
   at full strength.
-- [ ] Fresh-context re-verification of the repaired card.
+- [ ] Fresh-context re-verification of the repaired card, pooled with
+  the two convention leads (pdfree_vacuity_stratum,
+  convention_inertness — both author-recorded).
 - [ ] Convert the Φ-dictionary inline-code citation to a labeled
   wikilink when the dictionary page lands in-tree.
 
 **Next:**
 
-1. Re-verification of the repaired card (the next pooled docket).
+1. Re-verification of the repaired card and the two convention leads
+   (the next pooled docket).
 2. The dictionary-link conversion at its landing.

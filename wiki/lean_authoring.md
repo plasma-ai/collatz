@@ -278,3 +278,30 @@ inside them honest.
   fix the clustered mechanical errors (def-unfold, Fin literals, omega
   nonlinearity, pin renames); factor analytic cores into small `have`s with
   explicit positivity facts — those compile essentially first-try.
+- **The legacy `statement.sha256` is BLIND inside named parts**: it fingerprints
+  `ppExpr` of the `statement` body without delta-unfolding, so for the
+  named-parts shape (`statement := partA ∧ partB ∧ ...`) the digest renders only
+  the part names and is invariant under ANY edit inside a part — a part-body
+  edit ships a byte-identical legacy field (executed evidence: a one-conjunct
+  `partB` repair left it unchanged). The additive `statement.sha256Unfolded`
+  field closes this class: it delta-unfolds every constant in the claim's own
+  `Collatz.L<id>` namespace before digesting (blind-spot closure
+  regression-proved on two independent part-body mutations). Never cite the
+  legacy field as statement-fidelity evidence for a named-parts claim; the
+  Fidelity pins and hand-transcription probes remain the actual defence.
+- **OPEN ITEM — residual fingerprint blind spot (bare shared namespace), build
+  barred under the wind-down ruling.** Constants in the bare `Collatz` namespace
+  (`collatzT`, shared coordinates, connector decls) are tracked by NO digest:
+  `sha256Unfolded` unfolds the claim's own namespace only, so mutating a shared
+  definition leaves every manifest field byte-identical (executed evidence: a
+  `Collatz.CollatzConjectureC` body mutation shipped a byte-identical manifest).
+  Measured exposure: 24/29 claims consume at least one bare-namespace constant
+  in-statement (13 via `collatzT`). The recorded estate is safe as recorded —
+  each landing's fresh build + `audit --check` verifies present state; the
+  exposure is future-change sensitivity only. Recommended repair shape: an
+  additive per-claim `sharedDeps` digest (each bare-`Collatz` constant
+  referenced by the statement closure, digested by the same pinned `ppExpr`
+  pipeline — option 2 of the kernel lane's measured record), light-iteration
+  class, ~$25–40 end-to-end at kernel-lane calibration. The build is BARRED
+  under the sponsor wind-down ruling (shared-machinery build); commissioning is
+  the root's decision at the next leg.

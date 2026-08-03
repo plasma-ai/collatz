@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-07-31T01:41:15Z
+updated: 2026-08-01T01:31:17Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -35,6 +35,15 @@ integers vanishing on finite sets exist in every world
 stopping levels), so the forbidden object is always present and
 the channel carries no divergence information; the only mean-form
 equivalent is basin-anchored and oracle-circular.
+
+[[spine_potential/L529_no_divergent_orbit/leads/cs_r_renormalization/_index|cs_r_renormalization/]]: Lead (reformulation): CS-R -- L529-critical is equivalent, modulo
+two mintable bridges, to: for every drifted-Beatty placement
+a_i = floor(i log2 3) - delta_i (delta -> inf, summable 2^{-delta},
+delta = o(i)), Sigma 2^{a_i} 3^{-(i+1)} is never a negative rational
+integer. The D5 shift law at CF convergents is exact and verified;
+the scalar two-block transfer frame FAILED its pre-registered
+falsifier, re-based to an explicit Ostrowski substitution operator
+(phase, drift, precision lift). Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/denominator_fibration/_index|denominator_fibration/]]: Reformulation lead (equivalent-and-wider target): T on Z_2 ∩ Q
 preserves denominators, and the denominator-q fiber is exactly the
@@ -109,6 +118,16 @@ FLOOR and the analytic tail off the path. Held below the map bar:
 the gate is not yet a proposition, and the arithmetic opening is
 an indexing identity of held rows.
 
+[[spine_potential/L529_no_divergent_orbit/leads/realized_score_dichotomy/_index|realized_score_dichotomy/]]: Lead: every positive integer's word is score-forced -- theta ->
+-infinity linearly (home; side by L147(c)) or theta -> +infinity
+with summable deficit (divergent; by L683 through the exact deposit
+product) -- the middle band is empty of realizers. The deposit
+half of DIV* is seedless; the enemy narrows to the
+summable-escape class E; L529 iff per-seed real divergence of the
+deposit series (2-adic sum -n). Core duplicates
+floor_forced_word_law; delta: tape form, E-narrowing, escape clock.
+Tier 0.
+
 [[spine_potential/L529_no_divergent_orbit/leads/record_jump_termination/_index|record_jump_termination/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff the record-jump map terminates from every start (cycles
 invisible) iff finitely many well-founded relations cover all
@@ -116,6 +135,14 @@ composed record pairs -- the disjunctive transition-invariant
 form, one piece held free (depth descent), plus the tag-system
 sharpening: the divergence fragment is space-boundedness where
 the full conjecture is termination.
+
+[[spine_potential/L529_no_divergent_orbit/leads/strengthened_gt_ceiling/_index|strengthened_gt_ceiling/]]: Lead (reformulation): "every divergent trajectory of T has O(log X)
+odd points below X" -- the full occupancy ceiling stated as a
+foreign-readable strengthening of Garcia-Tal's reciprocal-sum
+theorem (L683, tier 2), from summability to point counting.
+Equivalent to "the sub-linear band is seedless" modulo the score
+dichotomy; no partial result exists in print. Bridge obligation:
+exactly the dichotomy's mint. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence/]]: Lead: one routing law proved independently on three shells --
 informative welds are tape-tail-fed (L527), no coordinate change

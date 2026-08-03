@@ -11,6 +11,11 @@
   "Collatz.Core.Maps",
   "Collatz.Core.Orbits",
   "Collatz.Core.ParityVec",
+  "Collatz.G2Divergence.L393ActualOrbits",
+  "Collatz.G2Divergence.L581OrbitInstance",
+  "Collatz.G2Divergence.OddPointExtraction",
+  "Collatz.G2Divergence.OddPointFullOrbit",
+  "Collatz.G2Divergence.OrbitDivergence",
   "Collatz.Wall.Common",
   "Collatz.G0Cycles.L1_CycleBijection.Fidelity",
   "Collatz.G0Cycles.L1_CycleBijection.Proof",
@@ -21,18 +26,56 @@
   "Collatz.G0Cycles.L375_C1Kernel.Fidelity",
   "Collatz.G0Cycles.L375_C1Kernel.Proof",
   "Collatz.G0Cycles.L375_C1Kernel.Statement",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.BudgetIdentity",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Cap",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Constants",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.CornerFloorCertificate",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Fidelity",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.MinimalityResidue",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.PrefixState",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Proof",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.RowStatement",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Statement",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.TailMinimum",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.TailSwap",
+  "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.ThresholdIrrational",
   "Collatz.G1Tower.L601_TapeInfinitudeForm.Fidelity",
   "Collatz.G1Tower.L601_TapeInfinitudeForm.Minimal",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.PdFreeStratum",
   "Collatz.G1Tower.L601_TapeInfinitudeForm.Proof",
   "Collatz.G1Tower.L601_TapeInfinitudeForm.Statement",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.VacuityFamily",
+  "Collatz.G1Tower.L601_TapeInfinitudeForm.VacuityHarmless",
   "Collatz.G2Divergence.L153_OffsetSumTelescope.Fidelity",
   "Collatz.G2Divergence.L153_OffsetSumTelescope.Proof",
   "Collatz.G2Divergence.L153_OffsetSumTelescope.Statement",
   "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Fidelity",
   "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Proof",
   "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Statement",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.AnalyticEquivalences",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Content",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Coordinates",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.DyadicOccupancy",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Fidelity",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.LogBounds",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.OrbitClauses",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Proof",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Statement",
+  "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.TameWindow",
+  "Collatz.G2Divergence.L393_ExactFactorization.Definitions",
+  "Collatz.G2Divergence.L393_ExactFactorization.Factorization",
+  "Collatz.G2Divergence.L393_ExactFactorization.FakeDiv",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.Clause326iii",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.Content",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCap",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCapDischarge",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCapSharp",
+  "Collatz.G2Divergence.L581_SupercriticalCountEscape.SharpHeadroom",
   "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Content",
   "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.D3Bridge",
+  "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Fidelity",
+  "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Proof",
+  "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Statement",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Fidelity",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Proof",
   "Collatz.ModelsComputation.L17_TagSystemEquivalence.Statement",
@@ -61,6 +104,15 @@
   "Collatz.SpinePotential.L527_G1TowerKill.Statement",
   "Collatz.SpinePotential.L528_G2PrimeTopDensityKill.Statement",
   "Collatz.SpinePotential.L529_NoDivergentOrbit.Statement",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.CensusAssembly",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.CensusCore",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Dyadic",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Fidelity",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.O3dFundamental",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Proof",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.QualitativeTarget",
+  "Collatz.SpinePotential.L683_GarciaTalFloor.Statement",
+  "Collatz.SpinePotential.L690_KeyholeLadderRigidity.KeyholeRigidityCore",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Fidelity",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Proof",
   "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Statement",
@@ -148,6 +200,8 @@
   "Collatz.L261.claim",
   "Collatz.L315.statement",
   "Collatz.L315.claim",
+  "Collatz.L325.statement",
+  "Collatz.L325.claim",
   "Collatz.L347.statement",
   "Collatz.L347.claim",
   "Collatz.L375.statement",
@@ -156,11 +210,18 @@
   "Collatz.L527.statement",
   "Collatz.L528.statement",
   "Collatz.L529.statement",
+  "Collatz.L582.statement",
+  "Collatz.L582.claim",
   "Collatz.L601.statement",
-  "Collatz.L601.claim"],
+  "Collatz.L601.claim",
+  "Collatz.L619.statement",
+  "Collatz.L619.claim",
+  "Collatz.L683.statement",
+  "Collatz.L683.claim"],
  "claims":
  [{"statement":
-   {"sha256": "1f1213eaf5c938803169bae131978522d62b5b044c747aa21d90566ba8c89512",
+   {"sha256Unfolded": "b120caf8a613612a6b2b436a4604a15165057f7c77a45fc4f775d6ff684fe4c3",
+    "sha256": "1f1213eaf5c938803169bae131978522d62b5b044c747aa21d90566ba8c89512",
     "pretty":
     "Collatz.L1.phiMapsCycles ∧\n  Collatz.L1.psiMapsCycles ∧\n    Collatz.L1.mutuallyInverse ∧\n      Collatz.L1.oddElementsPreserved ∧\n        Collatz.L1.lengthArithmetic ∧\n          Collatz.L1.trivialCorrespondence ∧\n            Collatz.L1.noNontrivialEquiv ∧ Collatz.L1.oddBoundTransfer"},
    "module": "Collatz.G0Cycles.L1_CycleBijection.Statement",
@@ -171,7 +232,8 @@
     {"role": "claim", "name": "Collatz.L1.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "5309d7e8f1b42e281915aa0d25f06f517ee58986f058b9ea8a226e7e731199bb",
+   {"sha256Unfolded": "a89844267d76607b28c8ad357011c0f0134929001d38a32d39358153aeb537a9",
+    "sha256": "5309d7e8f1b42e281915aa0d25f06f517ee58986f058b9ea8a226e7e731199bb",
     "pretty":
     "Collatz.L2.exactCycleEquation ∧\n  Collatz.L2.oddStepsPositive ∧\n    Collatz.L2.positiveCycleBracket ∧\n      Collatz.L2.negativeCycleBracket ∧ Collatz.L2.rhoBounds ∧ Collatz.L2.minNormalization"},
    "module": "Collatz.G0Cycles.L2_CycleEquationAdmissibility.Statement",
@@ -182,7 +244,8 @@
     {"role": "claim", "name": "Collatz.L2.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "6d64be47f888f0f296cda97a45d9670901158afb7c325e17c8ed19de1e3b409d",
+   {"sha256Unfolded": "5a648eda92be6b49405e784cd85c507c779eee7e129fe7d6814ae0057ed8c230",
+    "sha256": "6d64be47f888f0f296cda97a45d9670901158afb7c325e17c8ed19de1e3b409d",
     "pretty":
     "Collatz.L17.stepLaw ∧\n  Collatz.L17.evenSegment ∧\n    Collatz.L17.oddSegment ∧\n      Collatz.L17.composition ∧ Collatz.L17.charterBridge ∧ Collatz.L17.haltIffCharter"},
    "module": "Collatz.ModelsComputation.L17_TagSystemEquivalence.Statement",
@@ -193,7 +256,8 @@
     {"role": "claim", "name": "Collatz.L17.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "9777674ce53347fac18ae62acf233196b2893b3bdb4b15e0032fd9aacdb0be85",
+   {"sha256Unfolded": "5e0edaeac1acefded45d71d9e9ea72cdc2321d2e9fe244c9458976dee5d49f9a",
+    "sha256": "9777674ce53347fac18ae62acf233196b2893b3bdb4b15e0032fd9aacdb0be85",
     "pretty":
     "Collatz.L18.encodingsInR ∧\n  Collatz.L18.stepClosure ∧\n    Collatz.L18.reachableInR ∧\n      Collatz.L18.canonicalShapes ∧\n        Collatz.L18.parameterTable ∧\n          Collatz.L18.haltedExactly ∧\n            Collatz.L18.descentCounts ∧ Collatz.L18.pureAReach ∧ Collatz.L18.terminationEquiv"},
    "module": "Collatz.ModelsComputation.L18_RegularOverApproximation.Statement",
@@ -204,7 +268,8 @@
     {"role": "claim", "name": "Collatz.L18.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "50d2233cb1eb917fe0987fdcbaa65f70f84bc0623211de91aadfcfdd74902bd6",
+   {"sha256Unfolded": "97a147116b9660c92f13183cfada08fa73ef5d6037695ce10595cd4603bdbb2c",
+    "sha256": "50d2233cb1eb917fe0987fdcbaa65f70f84bc0623211de91aadfcfdd74902bd6",
     "pretty":
     "∀ (S W : Type) (F : S → S) (t : S) (r : W → W → Prop),\n  WellFounded r →\n    ∀ (Φ : S → W) (m : S → ℕ), Collatz.L24.Hypothesis F t r Φ m → Collatz.L24.Converges F t"},
    "module": "Collatz.SpinePotential.L24_WindowedDescentSchema.Statement",
@@ -215,7 +280,8 @@
     {"role": "claim", "name": "Collatz.L24.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "a3d9822c19764c637f9d0e8e4e763cde6533841538ab94372b9942bc99332130",
+   {"sha256Unfolded": "78e5e5137dd6d4bf0135e5761e7a90902358f22be01f2a6beefc1993d0459b1d",
+    "sha256": "a3d9822c19764c637f9d0e8e4e763cde6533841538ab94372b9942bc99332130",
     "pretty":
     "Collatz.L25.equivalenceCT ∧\n  Collatz.L25.equivalenceTSyr ∧ Collatz.L25.transferT ∧ Collatz.L25.transferSyr"},
    "module": "Collatz.SpinePotential.L25_ReachingOneEquivalence.Statement",
@@ -226,7 +292,8 @@
     {"role": "claim", "name": "Collatz.L25.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "76a851d7882fe9cade637b979c2abd7dc6377021819d7171c8bae39b7b4364cd",
+   {"sha256Unfolded": "868542a4a843bcfb26d2f57aadd054d42aa11cd4ce00716f44ab28ad4643d282",
+    "sha256": "76a851d7882fe9cade637b979c2abd7dc6377021819d7171c8bae39b7b4364cd",
     "pretty":
     "∀ (tau : ℕ) (gamma : ℕ → ℚ) (q : ℚ) (classes : List (ℕ × ℕ × ℕ)),\n  Collatz.L26.gaugeTable tau gamma →\n    Collatz.L26.margin q →\n      Collatz.L26.classList classes →\n        Collatz.L26.partitionC1 classes →\n          Collatz.L26.windowsC2 classes →\n            Collatz.L26.gaugeLegibleC3 tau classes →\n              Collatz.L26.decreaseC4 tau gamma q classes →\n                Collatz.L26.baseCasesC5 tau gamma q classes → Collatz.CollatzConjectureC"},
    "module": "Collatz.SpinePotential.L26_SchemaV1Reduction.Statement",
@@ -237,7 +304,8 @@
     {"role": "claim", "name": "Collatz.L26.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "9d31643d8f77a36bc8cc77aa76b57b4837204a6fe2ebffd9756f55f157bab0b2",
+   {"sha256Unfolded": "6bca54d222a9e302704ed5f293c444afeba340906fb54c28e8dabbbb050a4f90",
+    "sha256": "9d31643d8f77a36bc8cc77aa76b57b4837204a6fe2ebffd9756f55f157bab0b2",
     "pretty":
     "Collatz.L92.additiveIdentity ∧\n  Collatz.L92.productIdentity ∧\n    Collatz.L92.valuationPinned ∧\n      Collatz.L92.levelWWindow ∧\n        Collatz.L92.budgetCorollary ∧\n          Collatz.L92.integerBandRational ∧\n            Collatz.L92.halfIntegerBandSquares ∧\n              Collatz.L92.marginalDivergence ∧ Collatz.L92.noBandedCycle"},
    "module": "Collatz.SpinePotential.L92_RenormalizedValueIdentity.Statement",
@@ -248,7 +316,8 @@
     {"role": "claim", "name": "Collatz.L92.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "d06f5fe644396b7030e77dd90acde9aa351e393303ef706f6d4987143c5e1709",
+   {"sha256Unfolded": "a639bd483cb2c409812d04c656d5f645b15961c2d1f82a4a323c6a65b6cc62d0",
+    "sha256": "d06f5fe644396b7030e77dd90acde9aa351e393303ef706f6d4987143c5e1709",
     "pretty":
     "Collatz.L142.spanIdentity ∧\n  Collatz.L142.spanIdentityZ ∧\n    Collatz.L142.wedgeDeficit ∧\n      Collatz.L142.naturalRateDescends ∧\n        Collatz.L142.fiveGrowth ∧\n          Collatz.L142.fiveCeiling ∧\n            Collatz.L142.fiveOrbitWitness ∧ Collatz.L142.episodeBudgetComposition"},
    "module": "Collatz.SpinePotential.L142_SyracuseWedgePrice.Statement",
@@ -259,7 +328,8 @@
     {"role": "claim", "name": "Collatz.L142.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "b564fb0d86042d00ff59c83495e702554079ec4dc28998fe0eeefdfb6c537436",
+   {"sha256Unfolded": "2ca1e21f968687d164b443cf82df4f508ad816d6e0fdc2c1f37e39e872646694",
+    "sha256": "b564fb0d86042d00ff59c83495e702554079ec4dc28998fe0eeefdfb6c537436",
     "pretty":
     "Collatz.L153.telescoping ∧\n  Collatz.L153.latticeDichotomy ∧\n    Collatz.L153.sterileEndpoint ∧\n      Collatz.L153.explicitRelations ∧\n        Collatz.L153.syracuseEquivalence ∧ Collatz.L153.threePowerTailsBothSigns"},
    "module": "Collatz.G2Divergence.L153_OffsetSumTelescope.Statement",
@@ -270,7 +340,8 @@
     {"role": "claim", "name": "Collatz.L153.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "ec38b41835ac61cec752877e4c7e6009057d3d8e65d5d73f41ea31f89570f905",
+   {"sha256Unfolded": "7034eaf0b1460992f30f2567d99e2d0ac7b1d25891a8aff22ed3f7a09fb87a3c",
+    "sha256": "ec38b41835ac61cec752877e4c7e6009057d3d8e65d5d73f41ea31f89570f905",
     "pretty":
     "Collatz.L172.coreInstances ∧\n  Collatz.L172.lemmaA ∧\n    Collatz.L172.c1Biconditional ∧\n      Collatz.L172.c2Dichotomy ∧ Collatz.L172.c2DivergenceSignature ∧ Collatz.L172.c3BellLagarias"},
    "module": "Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Statement",
@@ -281,7 +352,8 @@
     {"role": "claim", "name": "Collatz.L172.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "439ca664042981fee66c267178636ad55f767a39f7154c4b1bb142dd22708dc0",
+   {"sha256Unfolded": "c029f1099f7e1c29d8d870f74fea850a06e9b6744fb97ada9d710022f1a741e7",
+    "sha256": "439ca664042981fee66c267178636ad55f767a39f7154c4b1bb142dd22708dc0",
     "pretty":
     "Collatz.L175.infeasibleAbovePin ∧\n  Collatz.L175.gammaBracket ∧ Collatz.L175.budgetBracket ∧ Collatz.L175.klSeparation"},
    "module": "Collatz.Wall.L175_WindowedFormatInfeasibility.Statement",
@@ -292,7 +364,8 @@
     {"role": "claim", "name": "Collatz.L175.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "421af62d3d8528f7d429b121be00a649916fcd2901c43a29877c390a990d835e",
+   {"sha256Unfolded": "121d6cab213fcd88a5cdd7217f0f65d90cedf4203b82ca1d7a5773ad8915e46a",
+    "sha256": "421af62d3d8528f7d429b121be00a649916fcd2901c43a29877c390a990d835e",
     "pretty":
     "Collatz.L176.channelRecursion ∧\n  Collatz.L176.rhoIdentification ∧\n    Collatz.L176.ladderMax ∧\n      Collatz.L176.towerIdentity ∧\n        Collatz.L176.pullbackCut ∧\n          Collatz.L176.exhibit ∧\n            Collatz.L176.noFaithfulFiltration ∧\n              Collatz.L176.witnessThirteen ∧\n                Collatz.L176.leastWitness ∧\n                  Collatz.L176.degeneracyGenOne ∧\n                    Collatz.L176.depthTwoNondegenerate ∧\n                      Collatz.L176.mirrorDepthOne ∧ Collatz.L176.mirrorUnitsDepthTwo"},
    "module": "Collatz.Wall.L176_TowerIdentity.Statement",
@@ -303,7 +376,8 @@
     {"role": "claim", "name": "Collatz.L176.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "ee5cb6f10d549596d70e20900aeeb4d8e3cac353808a57acccd72781541d76e3",
+   {"sha256Unfolded": "3ac210b8468670172e43af42182318f9565c237893114624a7fd939b794b85c7",
+    "sha256": "ee5cb6f10d549596d70e20900aeeb4d8e3cac353808a57acccd72781541d76e3",
     "pretty":
     "Collatz.L212.letterPos ∧\n  Collatz.L212.marginIdentity ∧\n    Collatz.L212.determination ∧\n      Collatz.L212.peelRecursion ∧\n        Collatz.L212.peelValuation ∧\n          Collatz.L212.letterRecovery ∧\n            Collatz.L212.valueFormula ∧\n              Collatz.L212.towerCharacterization ∧\n                Collatz.L212.towerValues ∧\n                  Collatz.L212.towerUnique ∧\n                    Collatz.L212.completionCongruence ∧\n                      Collatz.L212.v1Unconditional ∧\n                        Collatz.L212.v1SimplifiedIff ∧\n                          Collatz.L212.v2Triadic ∧\n                            Collatz.L212.vr1Collapse ∧\n                              Collatz.L212.vr2Collapse ∧\n                                Collatz.L212.vr3Collapse ∧\n                                  Collatz.L212.vr4Collapse ∧\n                                    Collatz.L212.muCharacterization ∧\n                                      Collatz.L212.anchor ∧ Collatz.L212.anchorBar"},
    "module": "Collatz.Wall.L212_ChainStructureTheorem.Statement",
@@ -314,7 +388,8 @@
     {"role": "claim", "name": "Collatz.L212.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "cf00f8b3c8e241579d4e29c7b71ce38782df85c46c0224e2628d8429ead23886",
+   {"sha256Unfolded": "b977228001bc7085a43bef870cd5584cb19c35c5e68649c681b2564103cf95c5",
+    "sha256": "cf00f8b3c8e241579d4e29c7b71ce38782df85c46c0224e2628d8429ead23886",
     "pretty":
     "Collatz.L213.lemmaLi ∧\n  Collatz.L213.lemmaLii ∧\n    Collatz.L213.lemmaLCanonicity ∧\n      Collatz.L213.shiftRealizes ∧\n        Collatz.L213.shiftInjective ∧\n          Collatz.L213.shiftImage ∧\n            Collatz.L213.blockedFloor ∧\n              Collatz.L213.rhoSetShift ∧\n                Collatz.L213.directionA ∧\n                  Collatz.L213.corBLe ∧\n                    Collatz.L213.corBStrictIff ∧\n                      Collatz.L213.corBHigh ∧\n                        Collatz.L213.c2bResidue ∧\n                          Collatz.L213.corBPinned ∧\n                            Collatz.L213.corBClosesLow ∧\n                              Collatz.L213.highCensus ∧ Collatz.L213.plusCap"},
    "module": "Collatz.Wall.L213_LastLetterShift.Statement",
@@ -325,7 +400,8 @@
     {"role": "claim", "name": "Collatz.L213.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "340fb8b672e99b16a9608fe5b8367739a29d20f5994adbb5ee0171cfe0b78975",
+   {"sha256Unfolded": "bc640dda5c9393c98b47f0ad31493e1fe6dc6ad16907eb01a61384e53289aed9",
+    "sha256": "340fb8b672e99b16a9608fe5b8367739a29d20f5994adbb5ee0171cfe0b78975",
     "pretty": "Collatz.L244.dichotomy ∧ Collatz.L244.owner"},
    "module": "Collatz.Wall.L244_FirstLetterDichotomy.Statement",
    "id": "L244",
@@ -335,7 +411,8 @@
     {"role": "claim", "name": "Collatz.L244.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "ed7857f87083a500ecbddab2b6407eb882a369d7385389faf0308029ffe8cc26",
+   {"sha256Unfolded": "87a23b551f98a8a0697605e5e35d25f4b1558bfdaf2a77221d366dd929004d60",
+    "sha256": "ed7857f87083a500ecbddab2b6407eb882a369d7385389faf0308029ffe8cc26",
     "pretty":
     "Collatz.L260.compositeIdentity ∧\n  Collatz.L260.fixedPointUnique ∧\n    Collatz.L260.residueInjective ∧\n      Collatz.L260.realizerExists ∧\n        Collatz.L260.companionCongruence ∧\n          Collatz.L260.rigidity ∧\n            Collatz.L260.supercriticalKill ∧\n              Collatz.L260.signKillBothSigns ∧\n                Collatz.L260.sigmaInvolution ∧\n                  Collatz.L260.defectFloor ∧\n                    Collatz.L260.tightFamily ∧\n                      Collatz.L260.phaseUniformFloor ∧\n                        Collatz.L260.oddStepExact ∧\n                          Collatz.L260.growthLedger ∧\n                            Collatz.L260.censusNegSound ∧\n                              Collatz.L260.censusNegAttained ∧\n                                Collatz.L260.censusPosSound ∧\n                                  Collatz.L260.censusPosAttained ∧\n                                    Collatz.L260.censusQ5Sound ∧\n                                      Collatz.L260.censusQ5Attained ∧\n                                        Collatz.L260.censusQ9Sound ∧\n                                          Collatz.L260.censusQ9Attained ∧\n                                            Collatz.L260.seventeenCycleCells"},
    "module": "Collatz.Wall.L260_ScheduleRigidity.Statement",
@@ -346,7 +423,8 @@
     {"role": "claim", "name": "Collatz.L260.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "49ebf6befdc84e616772ea707edee3c575218409939451b3acd65e0f19243dfe",
+   {"sha256Unfolded": "74002f195768e436b6c68d0b78b5ee1ee656c1521ce0cba8fc66ce40e4e859fa",
+    "sha256": "49ebf6befdc84e616772ea707edee3c575218409939451b3acd65e0f19243dfe",
     "pretty":
     "Collatz.L261.coreFormula ∧\n  Collatz.L261.supercriticalCoreNeg ∧\n    Collatz.L261.subcriticalCoreNonneg ∧\n      Collatz.L261.uniformFloor ∧\n        Collatz.L261.floorTightIff ∧\n          Collatz.L261.chainedDefectFloor ∧\n            Collatz.L261.qcValueCap ∧\n              Collatz.L261.qcAnchoredFloor ∧\n                Collatz.L261.cfRecurrence ∧\n                  Collatz.L261.cfAlternation ∧\n                    Collatz.L261.cfRungD ∧\n                      Collatz.L261.cfEnclosure ∧\n                        Collatz.L261.rung0Congruence ∧\n                          Collatz.L261.rung0FloorTight ∧\n                            Collatz.L261.rung1FloorTight ∧\n                              Collatz.L261.theoremZ ∧ Collatz.L261.signAsymmetry"},
    "module": "Collatz.Wall.L261_CfLadderFloors.Statement",
@@ -357,7 +435,8 @@
     {"role": "claim", "name": "Collatz.L261.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "bb92e9c78d1ec49d4175fbed3dc768f47a3e740bb4892dc7d70c5c56941554e3",
+   {"sha256Unfolded": "bb92e9c78d1ec49d4175fbed3dc768f47a3e740bb4892dc7d70c5c56941554e3",
+    "sha256": "bb92e9c78d1ec49d4175fbed3dc768f47a3e740bb4892dc7d70c5c56941554e3",
     "pretty":
     "Collatz.CollatzConjectureC ↔\n  Collatz.L526.statement ∧ Collatz.L527.statement ∧ Collatz.L528.statement"},
    "module": "Collatz.SpinePotential.L315_ReachingOneIffKills.Statement",
@@ -368,7 +447,19 @@
     {"role": "claim", "name": "Collatz.L315.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "7ef0321cee24a754b43e661b317af216ed8bc687c9a5a02de0146b9cb7fd2ae3",
+   {"sha256Unfolded": "e11ae3f23ddae3edb5a58d90ad20822186424ac93854aa2d188a8808463cd94c",
+    "sha256": "ce8d5d476bf084a6a67aab09b5871d27834c372f9989c72860dd9ba653f4349c",
+    "pretty": "Collatz.L325.partA ∧ Collatz.L325.partB ∧ Collatz.L325.partC ∧ Collatz.L325.partE"},
+   "module": "Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Statement",
+   "id": "L325",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L325.statement"},
+    {"role": "claim", "name": "Collatz.L325.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256Unfolded": "ea86a2cef65a6a06e2cebbe781e98f10766027063e833b3a19e2fbb0d910845f",
+    "sha256": "7ef0321cee24a754b43e661b317af216ed8bc687c9a5a02de0146b9cb7fd2ae3",
     "pretty":
     "Collatz.L347.walkPeriodicity ∧\n  Collatz.L347.blockSplitting ∧ Collatz.L347.windowTransfer ∧ Collatz.L347.thresholdMonotonicity"},
    "module": "Collatz.ModelsComputation.L347_AutomaticCertificateKills.Statement",
@@ -379,7 +470,8 @@
     {"role": "claim", "name": "Collatz.L347.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "097aa9cbf0d0317da0595de5f4c57175699dcbce279ecc062a0f5c555b91ee39",
+   {"sha256Unfolded": "d9a34349edd25001330bb8dd9e63ac3b99e5ce3b2f3e80aeb655593923dab9b9",
+    "sha256": "097aa9cbf0d0317da0595de5f4c57175699dcbce279ecc062a0f5c555b91ee39",
     "pretty":
     "Collatz.L375.necklaceCoprime ∧\n  Collatz.L375.unitCells ∧ Collatz.L375.cycleHosts ∧ Collatz.L375.hostsAttained"},
    "module": "Collatz.G0Cycles.L375_C1Kernel.Statement",
@@ -390,7 +482,8 @@
     {"role": "claim", "name": "Collatz.L375.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "1bdbdc9a299fd740fd47c9a1860d2d0f60d9a08d0d41de72130e0e47ce06c030",
+   {"sha256Unfolded": "1bdbdc9a299fd740fd47c9a1860d2d0f60d9a08d0d41de72130e0e47ce06c030",
+    "sha256": "1bdbdc9a299fd740fd47c9a1860d2d0f60d9a08d0d41de72130e0e47ce06c030",
     "pretty": "∀ (n : ℕ), 1 ≤ n → (∃ (p : ℕ), 1 ≤ p ∧ Collatz.collatzT^[p] n = n) → n = 1 ∨ n = 2"},
    "module": "Collatz.SpinePotential.L526_NoNontrivialTCycles.Statement",
    "id": "L526",
@@ -398,7 +491,8 @@
    "decls": [{"role": "statement", "name": "Collatz.L526.statement"}],
    "axioms": []},
   {"statement":
-   {"sha256": "048cec6fae087984c383138da2c24f3efb6b6bd314b8bc57e0b56aa02f7845ad",
+   {"sha256Unfolded": "898d366bc24e1ff845e5a34622e98f29c4b8231c6b3ea184ae4233d5f62c2b11",
+    "sha256": "048cec6fae087984c383138da2c24f3efb6b6bd314b8bc57e0b56aa02f7845ad",
     "pretty":
     "∀ (n : ℕ), 1 ≤ n → Collatz.L529.DivergentOrbit n → ¬Collatz.L527.PdDepthsTendToInfinity n"},
    "module": "Collatz.SpinePotential.L527_G1TowerKill.Statement",
@@ -407,7 +501,8 @@
    "decls": [{"role": "statement", "name": "Collatz.L527.statement"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "b2cf102f4e9b002ccacbed69589525865ca608c9674ae13d754df655eccbe3a4",
+   {"sha256Unfolded": "2e2f9db30eb278576d8c91ad945685999df99b0ba2fef352655dec2f4aadefdf",
+    "sha256": "b2cf102f4e9b002ccacbed69589525865ca608c9674ae13d754df655eccbe3a4",
     "pretty":
     "∀ (n : ℕ), 1 ≤ n → Collatz.L529.DivergentOrbit n → ¬Collatz.L528.BoundedDepthSubsequence n"},
    "module": "Collatz.SpinePotential.L528_G2PrimeTopDensityKill.Statement",
@@ -416,7 +511,8 @@
    "decls": [{"role": "statement", "name": "Collatz.L528.statement"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"statement":
-   {"sha256": "9ceea7ab0bbdaa05f7971a9579ae59f0fac6ca502790038b4590d0e72938a017",
+   {"sha256Unfolded": "72af0129c5aeb0a264ab40b6bdf2b9a194a621d9d1d5f819cedc923c0eddebe4",
+    "sha256": "9ceea7ab0bbdaa05f7971a9579ae59f0fac6ca502790038b4590d0e72938a017",
     "pretty": "∀ (n : ℕ), 1 ≤ n → ¬Collatz.L529.DivergentOrbit n"},
    "module": "Collatz.SpinePotential.L529_NoDivergentOrbit.Statement",
    "id": "L529",
@@ -424,7 +520,20 @@
    "decls": [{"role": "statement", "name": "Collatz.L529.statement"}],
    "axioms": ["propext", "Quot.sound"]},
   {"statement":
-   {"sha256": "b9f18c203b181dddbfb8dd0ed1e70b31f0502f0b73511739dba7c3982287f4cb",
+   {"sha256Unfolded": "803a99f7c7b2561233a6942da0e850f84d79d765df7f2b0bf14893f74288aa78",
+    "sha256": "94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b",
+    "pretty":
+    "Collatz.L582.partI ∧ Collatz.L582.partII ∧ Collatz.L582.partIII ∧ Collatz.L582.partIV"},
+   "module": "Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Statement",
+   "id": "L582",
+   "depends": ["L260"],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L582.statement"},
+    {"role": "claim", "name": "Collatz.L582.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256Unfolded": "3a7288ba8967026dba78386222491d0751a29e06e05a7fdef0b976b3b165b51b",
+    "sha256": "b9f18c203b181dddbfb8dd0ed1e70b31f0502f0b73511739dba7c3982287f4cb",
     "pretty": "Collatz.L527.statement ↔ Collatz.L601.TIFStar"},
    "module": "Collatz.G1Tower.L601_TapeInfinitudeForm.Statement",
    "id": "L601",
@@ -432,4 +541,27 @@
    "decls":
    [{"role": "statement", "name": "Collatz.L601.statement"},
     {"role": "claim", "name": "Collatz.L601.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256Unfolded": "a39908270ad1f0fab21f28ad71fefc410eaf3bfeee0c044fa7ca127a2e920710",
+    "sha256": "8a1a332b1efaebec18a28113667c745e85b935fecc3e380381fe611da4ee5512",
+    "pretty": "Collatz.L619.partA ∧ Collatz.L619.partB ∧ Collatz.L619.partC ∧ Collatz.L619.partD"},
+   "module": "Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Statement",
+   "id": "L619",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L619.statement"},
+    {"role": "claim", "name": "Collatz.L619.claim"}],
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"statement":
+   {"sha256Unfolded": "a47a73631f3650d12284467ceeeb9f0f4214793c65857916d7fac0bb4f7615ab",
+    "sha256": "1470b5316a59ed1f9b588d9e4259f1e8659c67182617d493984869421ba871af",
+    "pretty":
+    "∀ (n : ℕ),\n  1 ≤ n →\n    Collatz.TOrbitDiverges n →\n      Collatz.L683.oddPointReciprocalSummable n ∧ Collatz.L683.fullOrbitReciprocalSummable n"},
+   "module": "Collatz.SpinePotential.L683_GarciaTalFloor.Statement",
+   "id": "L683",
+   "depends": [],
+   "decls":
+   [{"role": "statement", "name": "Collatz.L683.statement"},
+    {"role": "claim", "name": "Collatz.L683.claim"}],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]}]}

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-07-29T18:01:13Z
+updated: 2026-08-01T01:30:22Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/routes
@@ -34,6 +34,24 @@ composite and the CARRY four-gap/coset-minimum board.  Every live
 tier and scope fence is carried; the DIV/CARRY-to-H2 interface is a
 narrowed gap -- the face freeze stands at tier 0 on L528's ladder,
 with semantic adoption and the lanes' scope debts remaining.
+
+[[spine_potential/L529_no_divergent_orbit/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder/]]: Route candidate: kill the sub-linear score band from the bottom up
+by an occupancy-ceiling ladder. Through the occupancy dictionary
+(L327/L343/L547, tier 1) rung A ("R_j <= j^A eventually on divergent
+orbits") kills every profile beta < 1/(A+2), and the full ceiling
+("O(log X) odd points below X") is equivalent modulo the score
+dichotomy to "the band is seedless" -- a strengthened Garcia-Tal
+with no published partial. Fixed-modulus sieves cannot close it
+(L327 fence): the closer must couple occupancy across scales. First
+probe: the sub-linear ghost calibration. Tier 0.
+
+[[spine_potential/L529_no_divergent_orbit/routes/residual_region_map/_index|residual_region_map/]]: The value-chart panel under cross_horn_live_board: the five-axis
+chart in tape coordinates, the horn partition's cells from L688,
+and region R — the realization-only remainder where both horns'
+terminal gaps live. Carries the quotient-dual unified
+realization-side principle (one integer, two valuations, one
+event law; "three frontends of one stream" is dead language) and
+the event-window overlap obstruction any rate cap must quotient.
 
 [[spine_potential/L529_no_divergent_orbit/routes/three_cell_partition/_index|three_cell_partition/]]: Open reformulation route, equivalent direction: the divergence
 problem partitioned unconditionally into three cells -- bounded

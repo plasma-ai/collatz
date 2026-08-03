@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:40:00Z
-updated: 2026-07-30T15:40:00Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/doors/stabilization_bridge
@@ -122,6 +122,20 @@ pinch is pre-killed at PLAN per the vetting lens.
   Brick: the closed form b_N = 3^{D_N} − 1 on that word, plus
   L268(a)/L440(c). Never re-walk without a mechanism controlling the
   parity of b_N.
+- **The bounded-horizon local forcing lemma at a fixed onset**
+  (posed and settled in-chain, 4.11): at the pinned onset
+  (N,D,H,d) = (1287,2288,3575,1) the full unbeamed all-odd +
+  exactly-supercritical tree admits 450 hops of the conjunction (odd
+  b, upper lift, low lift, exact 3^{D} > 2^{H}) — so no forcing
+  lemma of length ≤ 450 holds there — but **is extinct at depth
+  465**, so a forcing lemma of length 465 does hold there. Brick:
+  both halves are the carrier's exact criticality (mean offspring
+  exactly 1), which makes survival to any fixed horizon possible and
+  survival to all horizons unsustainable. Do not re-walk short local
+  forcing lemmas; the length is set by the Archimedean margin budget,
+  not by any local rule — at that onset the enemy spends 49 of 51
+  margin bits to buy 450 hops and dies with under +0.0074 of density
+  headroom above its own floor.
 
 ## Frontier
 
@@ -151,15 +165,61 @@ pass bars 1 or 4. The frontier after it:
 3. **The minimal-modulus form (aim the next pose here).** b_N even
    infinitely often is SUFFICIENT for non-realization, one parity bit
    per hop, certificate m_0 + S_N >= 2^{H_N} per even index; measured
-   even-density 0.48–0.52 on every live corner word. First
-   adversarial hunt run: an adaptive macroblock dodger could not push
-   the even density below 0.3886 over 404 hops on the filed class,
-   and the NT-guarded letter-level dodger managed only 0.4333 (the NT
-   guard consuming 215/300 of its choices) — computational evidence
-   that the modulus-2 target has no cheap adaptive counterexample; a
-   proof remains exactly as far as the kill on the class. Not
-   necessary, so a failed attempt at modulus 2 does not close the
-   door.
+   even-density 0.48–0.52 on every live corner word. Adversarial
+   hunts certify no floor here: freed of the search harness's choice
+   budget, the adaptive macroblock dodger reaches even density 0.052
+   on the filed class — the 0.3886 plateau over 404 hops is a
+   choice-budget artifact of the harness, and the NT-guarded
+   letter-level dodger's 0.4333 (the NT guard consuming 215/300 of
+   its choices) is a bounded-search datum, not a floor — so the
+   computational no-cheap-counterexample evidence at modulus 2 is
+   withdrawn at that strength; the parity event still fires
+   infinitely often in every measured run, and the sufficiency
+   theorem is untouched; a proof remains exactly as far as the kill
+   on the class. Not necessary, so a failed attempt at modulus 2 does
+   not close the door.
+
+   **The target now has a quantitative form with slack** (the
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
+   lead, tier 0). An all-odd tail and the Archimedean
+   supercriticality condition make incompatible demands on the
+   depth-2 letter density: supercriticality over n hops from a
+   window of exact integer margin m_0 forces density
+   > p* − (m_0+2)/((log_2 3 − 1)n) with
+   p* = (2 − log_2 3)/(log_2 3 − 1) = 0.70951… (elementary,
+   candidate-proof rung), while the mod-16 parity carrier is
+   **exactly critical** (mean offspring exactly 1) and **exactly
+   depth-symmetric** (16 of 32 cells admit each depth letter) (finite
+   exhaustion, candidate-proof rung; per the lead's record, the
+   census — admission sets only, no transition law — does not by
+   itself decide whether the carrier can supply the required
+   deep-letter bias). The exhaustive measured all-odd ceiling is
+   ~0.50 asymptotically (0.68 at horizon 50, decaying; 112 onsets,
+   no onset reaching p* at any horizon — computational evidence).
+   **The pose to aim here is no longer a renewal law but the density
+   inequality "an all-odd low-lift tail cannot sustain depth-2
+   density p*" — strictly weaker, with ~0.18 of measured slack, and
+   needing no recurrence statement.** Standing fence unchanged: the
+   route from depth-symmetry to the density bound via
+   equidistribution is walled by L545(d); a fence-legal proof must
+   account the adversary's steering cost pointwise (the lead records
+   the information-critical shape as a heuristic).
+
+   The one-parity-bit instrument is now exact: the
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/_index|parity_transfer_law]]
+   lead (tier 0, candidate-proof rung) makes b_{N+1} mod 2 the top
+   bit of the unique correction lifted from 2^e to 2^{e+1},
+   e = 1 + d_{N+1}, determined by the 160-row carrier
+   (d_N, d_{N+1}, b_N mod 16, D_{N+1} mod 4) — and records why that
+   carrier is not a closed dynamics (iterating costs 2-adic
+   precision). The first outright theorem on the target's boundary
+   is filed on
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill]]
+   (tier 0, candidate-proof rung): no all-odd tail is eventually
+   constant depth 2 — density-1 tails are dead, densities in
+   (p*, 1) remain open, and the periodic-pattern bridge to the
+   composite conductors 3^Δ − 2^E is staged there as the successor
+   pose.
 4. **The sign lives in the lift dichotomy** (a sharper bar-3 answer
    than the carry flip): m_* ∈ Z_{<0} ⟺ eventual high lift;
    m_* ∈ Z_{>0} ⟺ eventual low lift with branch exactness; the twin

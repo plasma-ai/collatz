@@ -1,0 +1,52 @@
+{
+  "limit": 20000000,
+  "anchors_v2_equals_4_admitted": 208329,
+  "P1_Y_prime_form": 208329,
+  "P2_admission_iff_v_ge_3": 208329,
+  "P3_interlock_cases_lt3_eq3_gt3": [
+    156245,
+    26040,
+    26044
+  ],
+  "P4_run_complete_die5_die6": [
+    29761,
+    14883,
+    7440
+  ],
+  "P5_r1_display_instances": 156250,
+  "max_r_seen": 9,
+  "P6_pair_density_on_2^19_odds": [
+    74898,
+    524288,
+    0.14285659790039062
+  ],
+  "P6_reset1_density_on_2^19_odds": [
+    131072,
+    524288,
+    0.25
+  ],
+  "mutations_refuted": {
+    "admission_threshold_two": {
+      "X": 363,
+      "v": 2,
+      "successor_mod_16": 3,
+      "mutated_claim_admits": true,
+      "refuted": true
+    },
+    "completion_modulus_two": {
+      "X": 107,
+      "v": 4,
+      "true_landing": 5,
+      "mutated_claim": "completes because v is even",
+      "refuted": true
+    },
+    "r1_display_shift_one": {
+      "X": 107,
+      "v": 4,
+      "v2_9w_plus_1": 6,
+      "mutated_claim_v_plus_1": 5,
+      "refuted": true
+    }
+  },
+  "pass": true
+}

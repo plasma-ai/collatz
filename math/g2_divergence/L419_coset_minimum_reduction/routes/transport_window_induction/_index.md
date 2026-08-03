@@ -5,8 +5,9 @@ desc: |
   transport lemma moves offset-windowed coset data between
   consecutive rungs with exact drift and asymmetric loss -- a
   strictly one-step mechanism (anti-telescope: the guarded
-  same-offset recursion has depth one) whose floor has ceiling
-  D_k/D_{k-1} (denominator rigidity); the scalar (beta-erased)
+  same-offset recursion has depth one) whose floor's ceiling
+  D_k/D_{k-1} is census-exact at the seven recorded pairs
+  (denominator rigidity, scoped); the scalar (beta-erased)
   forms are dead by exact bricks; sign, beta, and phase transport
   in closed form; the consumer attachment owes five separate
   clauses (ANCHOR-ID, SIDE, GUARD-COVER, DOMINANCE,
@@ -21,7 +22,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T07:37:13Z
-updated: 2026-07-30T18:04:45Z
+updated: 2026-07-31T02:24:18Z
 ---
 
 # g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction
@@ -36,7 +37,11 @@ carries the per-pair orientation crossings. The formerly
 untested spine steps are covered by the sibling
 ladder_step_closure evidence leg. loss_law.py carries the
 loss-law reconciliation, guarded census, anti-telescope,
-redundancy, rigidity, and exponent checks.
+redundancy, and scanned-box rigidity/ratio checks;
+denominator_census.py carries the exhaustive seven-pair
+signed guard-admissible census (1,580,062 candidates, zero
+improvements); floor_closed_form.py carries the exact
+two-sheet window-floor closed form and brackets.
 drifted_transport.py carries the drifted-family identification,
 sign-split floors, and the four workshop kills; three_twist.py
 carries the conductor congruence and the 3-twist form;
@@ -64,6 +69,30 @@ one-sided beta-reentry inventory (quoted cap-relative; only the beta = 0
 emptiness is cap-robust), while the sibling phase-order leg supplies
 complete conductor, primality, order-minimality, and phase certificates. This
 is author repair and asserts no verification tier.
+
+**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
+report commit `2d729e2a`).** The independent fresh-context pass returned
+**refuted-as-stated** on the advertised reproduction scope, the whole-family
+denominator ceiling, and the literal exact-exponent consequence — all three
+repaired on this page (the scoped exhaustive census and the two-sheet closed
+form below). The strengthened transport lemma, exact drift/asymmetric loss,
+reconciliation, redundancy, guarded anti-telescope, cap-32 beta census,
+structural degeneracies, and seven certificates survived that pass at their
+stated finite scopes. The scoped census and prose repairs are author repairs
+and assert no verification tier; re-verification is owed.
+
+**Postrepair verification status — drifted package (candidate; frozen pin
+`cfc37e3c`, verifier report commit `2d729e2a`).** The independent
+fresh-context pass returned **refuted-as-stated** on the separate displayed
+turn equality and its claimed checker coverage — both repaired on this page
+(the corrected turn display in the 3-power-twist paragraph, and
+`evidence/three_twist.py` extended to check the separate equality at every
+turn before the combined carry). The drifted-family identification,
+no-certificate drift, conditional actual-μ floors, corrected combined
+3-power low-window form, identification of L568's missing quantitative
+input, and four workshop kills survived that pass at their stated scopes.
+The corrected separate equality and coverage check are author repairs and
+assert no verification tier; re-verification is owed.
 
 **Dependency fence.** L419 is refuted context, not a premise. L337 and L568
 name the coordinate/settings rows; the displayed algebra is re-derived here.
@@ -291,9 +320,18 @@ missing input is L568's (MISSING) bound.** The conductor congruence
 2^{A_p} ≡ 3^{K_p} (mod D_p) — definitional — removes the discrete
 logarithm from the drift outright: on a straight step
 2^{−Δ} ≡ 3^{−(n+1)K_p}, so s_t = [σ'·3^{−(n+1)K_p}·D_pp^{−1}·2^t]_{D_p}
-with the 2-offset unshifted; at a turn 2^{−Δ} ≡ 3^{S−(m+1)K_p}·2^R, a
+with the 2-offset unshifted; at a turn 2^{−Δ} ≡ 3^{−(m+1)K_p}·2^R, a
 short positive shift by R = A_pp (5, 27, 46 on this ladder), never
-period-deep. Verified at all 718 guarded cells; at the telescope cell
+period-deep. Here u + r = m·v gives Δ = A_p + a = (m+1)A_p − R,
+and the conductor congruence gives the display — multiplied
+through it is 2^{(m+1)A_p} ≡ 3^{(m+1)K_p}, the congruence raised
+to the (m+1)-st power. The separate transport shift is
+β' = β + S, so the combined carry has 3-exponent
+β + S − (m+1)K_p: the S-factor occurs exactly once, in the shift,
+never in the drift. The separate turn equality is checked at all
+three turns and the combined carry at all 718 guarded cells at
+input β = 0 (the displayed algebra carries general β); at the
+telescope cell
 below the 3-twist and the 2^1686-phase presentation name the same
 element, 450 (`evidence/three_twist.py`, exit 0 = green, RESULT PASS;
 its scratch-copy mutation audit kills a planted twist erasure at the
@@ -442,30 +480,61 @@ at those anchors — one the guarded recursion cannot supply by iteration
 (the anti-telescope above).  No 18-cell prediction table is claimed until
 those anchors and the amplification loss are fixed.
 
-**Denominator rigidity — the mechanism's ceiling (author-recorded;
-exact census at the recorded spine).** By the minimal-hypothesis floor
-above, the bound is available for every denominator z representing the
-same coset, i.e. for every z_{i,j} = [±3^i 2^j D_p]_D, with witness
-3^{beta+i} 2^{t+j} — shrinking z costs guard room. Computed offset by
-offset, so the comparison is between legitimate lower bounds on the
-same windowed minimum, the best floor over the whole family equals the
-z = D_p floor in all fourteen recorded (pair, sign) cells, with the
-binding offset always a window endpoint (t = 0 at sigma = +1, t = T at
-sigma = -1). Two distinct obstructions produce this: at the four deep
-pairs no smaller representative exists in the searched box i <= 40,
-j <= 4000 (the minimum found is D_p itself), while at the three
-shallow pairs smaller representatives exist — 2, 2, 283 at
-(5,3)->(8,5), (8,5)->(19,12), (19,12)->(27,17) — but demand witnesses
-of bit length 5, 1337, 649 against conductor bit lengths 4, 13, 23 and
-are forbidden by the guard. Hence D_k/D_{k-1} is the ceiling of this
-mechanism, not merely its current output; "shrink the transport
-denominator" is a dead improvement direction with its obstruction
-recorded.
+**Denominator census — the seven recorded pairs, exhaustively
+(author-recorded; candidate theorem-by-computation).** By the
+minimal-hypothesis floor above, the bound is available for every
+denominator z representing the same coset, i.e. for every
+z_{i,j} = [±3^i 2^j D_p]_D with shifted witness 3^i 2^{t+j} — and
+the strict guard 3^i 2^{t+j} < D makes that exponent domain finite
+at every fixed (pair, sign, offset). Exhausting both multiplier
+signs and every admissible i, j >= 0 gives 1,580,062 candidate
+bounds; maximizing the legitimate bound at each offset and
+minimizing over the window produces zero aggregate improvements in
+all fourteen recorded (pair, sign) cells. No endpoint-only binder
+law follows: at (5,3)->(8,5) on the plus sheet, multiplier 3 is
+guard-admissible, gives z = [3*5]_13 = 2, raises the t = 0 bound
+from 3 to 8 (= y_0, tight), and leaves the aggregate at 3, attained
+only at the interior offset t = 1; across the three shallow pairs
+the optimized binder sits at the endpoint t = T uniquely on the
+minus sheet, while on the plus sheet the argmin is an interval —
+excluding t = 0 at (5,3)->(8,5), containing it non-uniquely at
+(8,5)->(19,12) (t in {0,...,3}) and (19,12)->(27,17)
+(t in {0,...,10}). At the three shallow pairs smaller representatives do
+exist — 2, 2, 283 at (5,3)->(8,5), (8,5)->(19,12),
+(19,12)->(27,17) — but they demand witnesses of bit length 5,
+1337, 649 against conductor bit lengths 4, 13, 23 and are
+forbidden by the guard. Thus, at these seven pairs and for this
+minimal-hypothesis floor, no representing denominator in the
+displayed family improves the aggregate natural-window floor over
+z = D_p; "shrink the transport denominator" is a dead improvement
+direction at the recorded spine, with its obstruction recorded. No
+statement about unrecorded rungs, all S-unit conductors, or a
+different denominator mechanism is made. The earlier finite scan
+(`evidence/loss_law.py`) does not settle this even at the recorded
+pairs: its multiplier loop runs i = 0..30 while the strict guard
+admits i up to 36, 47 and 89 at the three deepest pairs, so
+admissible cells were omitted rather than merely under-advertised
+— the exhaustive census replaces that scan for this statement, and
+the scan is retained for its other finite checks. Runnable exact
+census: `evidence/denominator_census.py` (exit 0 = green, sentinel
+DENOMINATOR_CENSUS_PASS).
 
 **Distance to the target, in exponents (author-recorded; exact
-census).** With theta_k = log D_{k-1}/log D_k the guarded floor sits
-at exponent 1 - theta_k, confirmed against the exactly computed true
-guarded-window minima. Reading bit-length ratios against log2 D_k:
+two-sheet closed form).** With T = floor(log2 D) the guarded
+window floor is exact on each sheet and attained at an endpoint:
+F_+ = ceil((D+1)/D_p) at t = 0, and F_- = ceil((D-2^T)/D_p) at
+t = T, the max(1, ·) guard inert because D is odd, so 2^T < D
+strictly. The integer brackets D <= D_p F_+ <= D + D_p and
+D - 2^T <= D_p F_- < D - 2^T + D_p give, with
+theta_k = log D_{k-1}/log D_k: log_D F_+ = 1 - theta_k +
+O(D_p/(D log D)), and log_D F_- = 1 - theta_k -
+log_D(D/(D - 2^T)) + O(D_p/((D - 2^T) log D)). So the exponent
+1 - theta_k is a plus-sheet asymptotic, never an identity —
+F_sigma·D_p = D is impossible on either sheet whenever D_p > 1,
+since it would force D_p | D against gcd(D_p, D) = 1 — and the
+minus sheet's deficit is exactly the 2^T-truncation term, not
+o(1), which is why the minus cells sit visibly below the plus
+cells. Reading bit-length ratios against log2 D_k:
 floor 0.615 / 0.435 / 0.463 / 0.305 / 0.224 / 0.171 / 0.455 against
 truth 0.769 / 0.826 / 0.878 / 0.915 / 0.934 / 0.934 / 0.951 at
 (8,5)->(19,12) sigma=-1, (19,12)->(27,17) sigma=+1,
@@ -475,9 +544,12 @@ The deficit widens with depth — 0.154, 0.391, 0.415, 0.610, 0.711,
 0.763 — before the (149,94) structural break returns it to 0.497. The
 residual on this route is half an exponent and growing, not a constant
 factor. Runnable check for the witness reconciliation, guarded census,
-vacuity, anti-telescope depths, redundancy scan, rigidity, and
-exponent censuses: `evidence/loss_law.py` (exit 0 = green, sentinel
-ROUTE_EVIDENCE_ALL_CHECKS_PASS).
+vacuity, anti-telescope depths, redundancy scan, and scanned-box
+rigidity comparison: `evidence/loss_law.py` (exit 0 = green, sentinel
+ROUTE_EVIDENCE_ALL_CHECKS_PASS); the exhaustive denominator census:
+`evidence/denominator_census.py` (DENOMINATOR_CENSUS_PASS); the
+two-sheet closed form: `evidence/floor_closed_form.py`
+(FLOOR_CLOSED_FORM_PASS).
 
 **Consolidated route price.** The route's residual obligations map onto
 already-filed objects, no longer one-for-one: (1) the generic-offset phase

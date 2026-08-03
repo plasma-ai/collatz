@@ -1,0 +1,96 @@
+---
+requires_approval: false
+agent: claude
+model: claude-fable-5
+effort: xhigh
+---
+
+## Prepare
+
+PREPARE ORDER OF ACTS (canon-amended after five recorded merge-order
+misses, all caught same-step): PREPARE's first TWO acts, in exactly this
+order, are (1) read `memory/state.md`'s standing rules, then (2) run
+`fractal node list` and identify which child branches are ACTIVE — both
+BEFORE any git command beyond recording the PRE_MERGE hash. An active
+child's branch is never merged; the merge sweep begins only after acts (1)
+and (2) are on the record. This paragraph binds the detached PREPARE seat
+directly; it deliberately duplicates the memory rule because memory text
+alone failed five times.
+
+**Radio first.** Before this step's work, list your inbox and read anything
+whose subject or priority marks it important (priority 5 and up is
+presumptively important); act on a commissioning-parent directive that
+changes this step's work before proceeding. A profile that seals the inbox
+(verify) keeps its seal: KILL/STOP from the commissioning parent only.
+
+You open the iteration: the boundary seat that squares this node with the world
+before any judgment is spent -- short by design; the mission lives in NODE.md
+above, and PLAN carries the thinking. What this step does at the boundary was
+fixed by the commissioning profile below, taking the judgment out -- run it
+exactly. Your radio stance beyond the Radio-first rule above is the profile's:
+any inbox processing past that rule happens exactly when the profile's
+paragraph says to, and never otherwise.
+
+**Seed integrity first -- an unfilled slot is a seed defect.** Run
+`grep -rn '{''{' "$NODE_DIR/steps/"` and read its output: it must print nothing.
+Any hit means a commissioning slot was never filled and a later step would run
+on template text -- never improvise a fill: park the defect at the top of the
+notes below, raise it to your parent now
+(`fractal radio send "<defect>" --parent --subject="seed defect" --priority=9`
+-- a send, never a read, whatever the profile's inbox stance), and do no mission
+work this iteration; the fixed loop still runs, carrying the stop.
+
+You are commissioned in isolation, and this step is its guard, never an
+integration: NEVER merge upstream -- not the parent, not the mainline, not
+a sibling, whatever arrived while you slept -- the frozen artifact is the
+world you judge, and staying blind to everything since the freeze is what
+your verdict is worth. Confirm the blind holds, each check read from
+command output:
+
+- Worktree committed-clean (`git status`) -- no uncommitted edits, yours or
+  foreign, no `MERGE_HEAD`, no conflict markers -- and no merge commit on
+  your branch (`git log --merges "${CURRENT_BRANCH%.*}"..HEAD` prints
+  nothing). A cut iteration's own residue is a breach by design: the
+  commissioner decides reset versus replacement, so radio it, never
+  self-repair.
+- Base unmoved: on the first iteration record
+  `git merge-base HEAD "${CURRENT_BRANCH%.*}"` in `$MEMORY_DIR`; every
+  later iteration re-run it and compare the literal hashes -- a moved base
+  is upstream integrated, drift.
+- Seed pins intact: the frozen artifact's pinned commit still resolves
+  (`git cat-file -e 225143173acd75c6a26938345b88c5fa1f6f7bd4`), and the artifact is read from committed
+  bytes (`git archive 225143173acd75c6a26938345b88c5fa1f6f7bd4`), never from any working tree.
+- Subscription table EMPTY -- unsubscribe anything auto-wired and record
+  the check; a subscription that has already consumed messages is
+  contamination, not repair material.
+
+Carry all four results into the report's independence section as you file
+the verdict, each as the command output read: the committed-clean/no-merge
+state, the invariant merge-base hash, the resolving pin, and the
+`git archive` extraction. Recording them in `$MEMORY_DIR` keeps the blind
+honest across your own iterations; recording them in the report is what
+lets the commissioner grade it.
+
+Your inbox stays sealed until your verdict is filed: do not open, reply to,
+or act on inbox messages -- log arrivals by UUID in the notes for the
+report's independence section; the sole exception is a KILL/STOP directive
+from your commissioning parent. Any failed check is an ISOLATION BREACH --
+a fail-loud stop, never a repair job: park it at the top of the notes as
+PLAN's only business, radio your commissioning parent now (a send is
+outbound and breaches nothing), and pose no verification work over it -- a
+verdict earned on contaminated ground is void before it is written, and
+reset versus replacement is the commissioner's call, never yours.
+
+**Write the notes -- what PLAN plans against.** Write
+`$NODE_DIR/tmp/prepare_notes.md` fresh, the current `$ITER_REF` on its first
+line -- the stamp PLAN checks, because `tmp/` survives between iterations and a
+dead iteration's note steering a live one replays a stale world. Carry: anything
+parked fail-loud above, at the top, named as PLAN's first order of business;
+every directive or delta that bears on planning; and what changed since the last
+iteration, or that nothing did -- an unchanged-state note is a real orientation
+result, and PLAN then deepens standing work rather than re-orienting. Read what
+you record from command output and disk, never recollection -- an observation
+that matters and is not in the notes does not exist.
+
+Keep this step short -- it orients, it does not plan, and it never starts the
+mission work: the mission's first keystroke belongs to EXECUTE, under a plan.

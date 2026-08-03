@@ -14,15 +14,81 @@ updated: 2026-07-30T22:28:53Z
 
 # operations
 
-## Fan-out pricing (measured; replaces the $9.2/agent PRIOR)
+## Fan-out pricing (measured; three calibration points)
 
-Width 6, opus-pinned (served fable-5, see below), effort max, ultracode
-briefs, ~30 min wall: fan-out + weave consumed ~$74 of iteration pool
-(~$11–12 per agent plus orchestrator polling overhead) against the PRIOR's
-$55.20 + $8. A width-6 iteration fully loaded lands ~$105–110 — at the
-iteration cap. PLAN guidance: width 5 at ~$12/agent (fan-out ~$60, whole
-iteration ~$95) or trim per-agent scope. The step-seat polling loop itself
-is cheap; the burn is the agents.
+Point 1 — width 6, literature-heavy briefs, ~30 min wall: fan-out + weave
+~$74 (~$11–12/agent + polling overhead); iteration fully loaded ~$105–110.
+Point 2 — width 5, COMPUTE-HEAVY briefs (exact-arithmetic batteries
+demanded in the brief), effort max, ~55–60 min wall: SURVEY step $97.31
+(~$17–18/agent + weave); agents run hour-long python batteries and write
+reports only at the very end. Iteration fully loaded ~$134 — OVER the $110
+iteration cap; REVIEW then runs under reserve. PLAN guidance: under a $110
+cap, width 4 at current brief depth (~$72–78 SURVEY, ~$105 iteration) or
+width 5 with per-agent compute explicitly bounded in the brief. Brief
+compute-intensity is the dominant per-agent cost lever, not width alone.
+
+Point 3 — width 5, theorem-shaped briefs WITH an explicit ~10-min compute
+bound and no-census fence written into every brief, effort max, ~53 min
+wall: SURVEY step ~$80 (~$14/agent + weave/poll overhead; burn accelerates
+as agents deepen — ~$4 in the first 10 min, ~$20/10min at peak with 5-6
+live). The compute bound did NOT buy the point-1 price: reasoning depth,
+not batteries, dominated. PLAN guidance updated: price width 5 at ~$80
+SURVEY regardless of brief genre; width 4 is the lever if the iteration
+must fit $110 with a heavy REVIEW tail.
+
+Point 4 — width 4, design+literature briefs, effort max, 36.3 min wall,
+LEAN poll cadence (4 bounded ~9.5-min foreground cycles, count-only
+output): SURVEY step ~$73 recorded (~$15/agent + ~$13 weave/poll). The
+lean cadence held the poll re-bill near the low end; the ~$72 width-4
+price stands confirmed as the planning number.
+
+Point 5 — width 4, synthesis/statement-design briefs, effort max, 49.0 min
+wall, lean 9.5-min poll cycles: SURVEY step ~$70–76 recorded at the seat
+(4 agents ~$60 + launch/weave/poll re-bill; re-bill grows with context —
+the mid-run poll cycle at peak burn billed ~$22). The Workflow tool now
+auto-backgrounds (a run_in_background arg is REJECTED as unexpected —
+launch plain, then hold the seat with the poll cycles as before; the
+completion arrives as a task notification). Width-4 planning number
+stands ~$73±4.
+
+Point 6 — width 6 (DEVIATION: plan priced 5), synchronous parallel Agent
+calls, literature+theory briefs with 10-min compute fence, ~25 min wall:
+fan-out ~$62 (~$10.3/agent, 182k–242k subagent tokens each), all six
+reports delivered on-angle and deep. Per-agent price ~$9–10.5 confirmed
+for the sync mechanic at this brief genre. THE DEVIATION LESSON: an angle
+consolidated away at PLAN re-emerged at compose (the plan listed five
+angles; compose dispatched six) — SURVEY must count its briefs against
+the plan's priced width immediately before launch; the extra agent cost
+~$10 and pushed the iteration toward its cap, squeezing the REVIEW tail
+the pricing law protects. Deviation booked in the weave's angle manifest
+and the COMMIT outbox; report 06 remains real ungraded input.
+
+## Workflow runtime auto-retry (observed once; expect it)
+
+A fan-out agent that dies mid-run (transcript stops growing) is relaunched
+by the workflow runtime itself as a FRESH agent on the same brief key —
+journal shows two `started` rows sharing one key; both meta rows carry the
+requested pin. No orchestrator action needed; the retry landed its report
+~20 min behind the pack. Count results by `"type":"result"` rows, never by
+transcript count.
+
+## SURVEY salvage-floor mechanic (worked; reuse)
+
+When the step budget drains mid-fan-out: reserve a floor (~$5) for the
+weave; reports land only at agent end, so killing early loses everything —
+hold to the floor, then build LEADS.md from report head/tail section
+extracts (BREAKTHROUGH CANDIDATES + STRONGEST LEAD) with full reports as
+the product of record. An undelivered agent books as a not-surveyed debt
+row (never a grade); its angle re-poses next PLAN. The straggler workflow
+dies at the step boundary on its own; TaskStop spend is unnecessary.
+
+## EXPERIMENT dispatch failure mode (observed once)
+
+First detached dispatch died unpriced at ~14 min on a shell-quoting
+rejection (exit 143, zsh -lc CreateProcess reject in the dispatch
+command); the loop's retry ran clean ($13.08 recorded, $6-cap brief +
+overshoot + dispatch overhead). Nothing to fix node-side; expect the
+retry to carry the step.
 
 ## Workflow model-pin resolution (standing record)
 
@@ -45,19 +111,196 @@ requested), transcript assistant rows (model served), then read reports.
 Reports land only at agent end — file silence mid-run is normal; transcript
 byte-growth is the health signal.
 
-## EXPERIMENT budget guidance (current iteration constraint)
+## Seat-holding on the sleep-blocked surface (BINDING mechanic; one fan-out lost learning it)
 
-Weave-time headroom left ~$20 for EXPERIMENT + REVIEW + COMMIT: EXPERIMENT
-capped ~$5 (probes P-1/P-2 of tmp/survey/LEADS.md preferred), REVIEW ~$8,
-COMMIT ~$4. The plan's $12+pad EXPERIMENT line superseded by the LEADS.md
-budget note.
+The harness surface can BLOCK foreground sleep/poll chains in Bash
+("use Monitor with an until-loop") — AND the Monitor path is FATAL for
+a fan-out: waiting on Monitor events means ending the assistant turn,
+ending the turn ends the STEP process, and background tasks (the
+Workflow run included) die at the step boundary. Measured cost: a
+width-4 launch (wf_b194bd35-59b) killed at ~4–6 min with 4 started /
+0 result rows, zero reports (deep agents write reports only at the
+end), ~$10 burned; EXPERIMENT then ran against an empty survey. The
+Workflow tool is therefore UNUSABLE for in-step fan-out completion on
+this surface (no foreground wait mechanism exists for it).
 
-## Standing state (wind-down record)
+THE WORKING MECHANIC (proven, full recovery same iteration): launch
+the fan-out as N SYNCHRONOUS PARALLEL Agent tool calls in ONE message
+— subagent_type general-purpose, model 'opus' pinned per call,
+run_in_background: false — the turn blocks until all N return, the
+seat held by construction. Measured: 4 agents, 20–26 min wall,
+128k–188k subagent tokens each, ~$35 total (CHEAPER than the
+workflow-based calibration points), all four reports delivered.
+Verification analog: the receipts + reports on disk; the model pin is
+carried in each call's parameters (standing serving-model caveat
+applies unchanged). Brief contract identical (ultracode opener,
+absolute report path, one angle, tier-0 law, receipt-only return).
+The workflow skill's seat-holding law is unexecutable verbatim on this
+surface — canon-revision evidence radioed to the parent (8B4A7B3E);
+until the canon retunes, SURVEY uses the synchronous-Agent form with
+every other protection (pins, briefs, artifact verification, salvage
+accounting) preserved.
 
-Graded ledger current in memory/leads.md (survey wf_e0ffe4ce-88b + probe
-record tmp/experiment/SUMMARY.md). FILING DEBT open: no corpus filings yet
-— worth-a-node P-2/P-5 and durable notes await filing into L568's ladder;
-grade-only-plus-filing is the next iteration's first order unless the
-parent redirects. tmp/survey/ and tmp/experiment/ hold this sweep's
-artifacts — the next SURVEY launch resets tmp/survey/, so filing must
-precede any new fan-out. EXPERIMENT needs a hard cost cap in its own brief.
+## CLI quirk
+
+`fractal plan list` prints an empty table on this surface even when plan
+files exist in `plans/` — reconcile PLAN pricing from `fractal node
+activity` rows plus this page's measured figures, and read plans directly
+from the `plans/` directory.
+
+## PREPARE-brief calibration (spot-check misses)
+
+One recorded miss class: "route named, outsized evidence payload unnamed" —
+a deltas brief covered a new upstream route (L528
+`parity_quota_extinction`, 208-line page) but not its 167,433-line
+committed `evidence/util/results.json`, the largest single file of that
+merge. Upstream terrain (g2p's pen; util-classified, not `out/`), so no
+scout action — but the spot-check should keep sizing evidence payloads
+separately from the pages that carry them. Radioed to the parent at
+priority 3 when found. A recurring pattern here is canon-revision evidence
+for the operator, never a license to re-pin mid-run.
+
+Second recorded miss class: "other-lane door delta wholly unnamed" — a
+deltas brief lumped a ~3,000-line L526 `doors/corner_window/carry_collapse`
+delta (new door page + evidence tree, g0 cycle lane) under "the wider
+fleet's fronts" without naming it, while naming the L527 bulk. Judged
+non-load-bearing for the keyhole lane on read (closed-word cycle door), with
+one salvage: the carry-collapse identity S(V) = 2^A(V) z − 3^K(V) y holds
+for ANY realized word, so it rides survey briefs as foreign-tool material.
+Spot-check rule going forward: name every multi-thousand-line delta even
+when other-lane, one line each. Calibration note rides the COMMIT outbox.
+
+Third recorded miss class: "own-branch interrupted-iteration state
+unnamed" — a deltas brief covered the merge wave in full but never
+mentioned that the branch's own last pre-merge commit was a backstop save
+(`(failed on REVIEW)`, agent error exit 1) sitting directly in the merged
+range, with a COMPLETE un-graded fan-out + EXPERIMENT record (4 reports +
+LEADS.md + probe record with VALIDATION PASS) alive in tmp scratch; the
+brief's queued-pose section re-listed the already-surveyed pose as
+STANDS-FIRST for a fresh fan-out. PLAN's interrupted-work check caught it
+(git log -1 label + tmp inspection); a plan drafted from the brief alone
+would have re-posed a surveyed question and orphaned ~$100 of delivered
+survey product. Spot-check rule going forward: PREPARE reads its own
+branch's last iteration commit label and inventories tmp/survey +
+tmp/experiment BEFORE writing the queued-pose section; PLAN's
+interrupted-work check stays the backstop. Surfaced to the parent on the
+COMMIT outbox. A recurring pattern here is canon-revision evidence for
+the operator, never a license to re-pin mid-run.
+
+## Evidence re-derivation from ledger figures (worked; reuse)
+
+When filing debt cites scratch artifacts a later sweep's reset destroyed,
+the ledger's inlined figures suffice to re-author evidence from scratch —
+the census convention lives in the committed engine (deep-regime domain =
+odd y <= (D-1)/2^ceil(log2 ord_D(2)); diagonal membership = local
+membership + pairwise reduced-dlog compatibility, the committed
+membership_engine pattern), and a reproduction that matches the recorded
+figures exactly confirms the convention. Both E-4 witness censuses
+reproduced EXACTLY this way (47,532 and 1,023,613 values). CAVEAT: one
+recorded figure (the 2,476/2,500 mutation count) used a convention that
+did NOT survive — when that happens, supersede with a reproducible
+mutation carrying the same verdict and record the supersession in the
+ledger, never file an unreproducible number. Fresh factorizations via
+scratch Pollard rho + embedded PM1 tables, product- and order-checked in
+the committed script.
+
+## EXPERIMENT cap behavior (calibration point)
+
+A HARD dollar cap written into the plan is honored by the codex line: the
+Q-2 A/B probe pair ran with independent verification and a deterministic
+full rerun, and the optional probe C was dropped with an explicit
+not-probed block rather than risk the guard — cap-honoring confirmed as
+the observed behavior, with the summary written probe-by-probe as the
+canon demands.
+
+## REVIEW-tail envelope (calibration point)
+
+Under the $110 iteration cap, a hot SURVEY squeezes REVIEW: with SURVEY
+at ~$72 actual (agent burn ~$50 + orchestrator poll re-bill ~$22 at long
+context — a line the pricing table must carry separately), REVIEW's
+session envelope landed ~$17 and corpus filings became declared debt.
+PLAN law going forward: price an explicit poll re-bill line (~$15-25)
+and protect a >= $25 REVIEW tail; at width 5 (~$80 SURVEY) that does NOT
+fit $110 — either the filing pass moves to a grade-only follow-on
+iteration (the proven pattern) or the fan-out poll cadence gets leaner.
+
+## Filing-first iteration pricing (calibration point, thrice measured)
+
+A no-fan-out filing iteration (SURVEY verify-only + EXPERIMENT under a
+$12 hard cap + REVIEW authoring four corpus filings) runs well under
+the $110 iteration cap — the REVIEW seat comfortably carries four
+pages plus evidence adaptation plus ledger work when no fresh grading
+backlog competes for it. Second measurement, full recorded shape:
+PREPARE 5.47 / SYNC 0.60 / PLAN 3.61 / SURVEY 3.70 verify-only /
+EXPERIMENT 6.43 (a $12 HARD cap honored with wide margin — staging
+four evidence drivers from surviving records is cheap) / REVIEW ~15–17
+(four filings + a gate evaluation + gates) / COMMIT ~6.5: iteration
+~$42–45, roughly 40% of a fan-out iteration. The proven cadence
+stands: heavy fan-out and heavy filing do not share an iteration.
+
+Third measurement, the filing-first + REAL-battery variant (a heavy
+pre-registered probe shortlist instead of cheap staging): PREPARE 4.48
+/ SYNC 0.74 / PLAN 3.05 / SURVEY 3.52 verify-only + staging manifest /
+EXPERIMENT 16.28 under a $14 HARD cap (honored breadth-before-depth;
+the detached line compiled clang++ exact-arithmetic batteries — a
+2^31-assignment split enumeration ran in 21 s — and dropped nothing) /
+REVIEW ~$25–30 (three evidence trees authored and run green, two new
+lead pages, one fold-in, battery grading, root radio) / COMMIT est
+~7: iteration ~$60–65. Pricing note: a probe-heavy EXPERIMENT line is
+cap + ~16% including dispatch overhead — the +17% overshoot prior
+holds.
+
+## Detached-line scratch purge and reconstruction (observed; expect it)
+
+The per-iteration scratch purge can hit tmp/experiment source dirs
+between iterations; the detached codex line, given the manifest,
+reconstructed the named source directories from the node's immutable
+session record and re-derived every number fresh — treat surviving
+directory NAMES as unreliable and figures as authoritative only when
+recomputed. The staging manifest (source sections + exact figures per
+filing) is what makes that reconstruction cheap; keep building one at
+SURVEY on every filing pass.
+
+## EXPERIMENT source-restore mechanic (observed; reuse)
+
+The detached line, told the archive order and given the filing
+manifest, RESTORED the destroyed horn-sweep sources into
+tmp/archive_horn_sweep/ from the node's preserved tool-call record and
+reran every original executable to its own VALIDATION PASS (55-file
+manifest) — so filings can stand on both fresh drivers and restored
+originals. When a filing pass cites a reset scratch, ask the detached
+line for restoration alongside the fresh drivers; do not assume the
+record is gone.
+
+## Standing state (terminal)
+
+RETIRED ON THE RECORD under the sponsor wind-down order 2E4E09B6
+(mandate entry verbatim in helm/ledger.md; helm/chart.md is the drain
+estate map). The retirement directive arrived by radio (parent relay
+13D9B7C5, acknowledged 828F3CEE) and was executed as the ordered drain:
+ledger terminal-clean, the two owed cheap repairs landed (E-5
+epsilon-lemma re-committal committed on structured_strata_closure with
+ALL PROBES AS RECORDED green; SY-21 census-ceiling block folded onto
+full_class_inventory_no_go with its checker green), serve-to-owner
+rulings booked on the four L647 filings, gates green, the closeout
+estate posted to the parent with whole-tranche arithmetic. The estate
+of record is the "Estate at retirement (terminal)" section of
+memory/leads.md — graded rows, ranked open questions for the next leg,
+artifact locations, and the start-here reading order. g2p consumption
+stands booked (F-6/F-16/F-17/F-18 ADOPTED per 8025B374; Q-2 booked
+twice per 24FF653D/CCCB6004 with the convergence to their scout's
+tm_code_seed_transcendence; the B3944118 digest's consumption is
+carried by those same bookings). The calibration sections above remain
+the operational reference for any re-launch of a scout on this
+surface; the serving-model caveat (requested opus, served fable-5,
+drift upward) applies to every recorded fan-out.
+
+Sweep-by-sweep history is git's; the graded rows and their provenance
+blocks in memory/leads.md carry every durable fact (grades, filing
+records, dedupe surfaces, consumption bookings, licensed pre-registered
+probes on their rows). Still-live pre-registered probes for any next
+leg live on the filed corpus pages and the ledger rows that license
+them (the height-weighted (149,94) joint probe on
+full_class_inventory_no_go's First probe; the R-5/R-12/R-21 probes on
+their R-rows). tmp/ scratch is fully expendable: the ledger inlines or
+cites everything decisive, so a reset loses nothing durable.

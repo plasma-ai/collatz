@@ -1,0 +1,6 @@
+COMMAND: python3 event_system.py --limit 1048576 --mutation intersection_d3 --output event_system.json
+EXIT: 1
+STDOUT:
+MUTATION FIRED intersection_d3: (7, 3, 1, 13)
+
+STDERR:

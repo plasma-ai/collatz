@@ -1,14 +1,14 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/leads/published_frontier_baseline
 desc: |
-  Baseline lead (anti-re-buy record): four published-frontier facts
-  for grading divergence-side leads. (a) Reciprocal sums along
-  divergent trajectories: unposed/unproved before the Garcia–Tal
-  window bound. (b) Krasikov–Lagarias systems: global x^0.84
-  starter-density only, no per-orbit content. (c) Backward-tree
-  ancestor exponents [1.302053, 1.358386] (1995), no per-block
-  refinement since. (d) No published even-step product law along
-  divergent windows.
+  Baseline lead (anti-re-buy record): six published-frontier facts
+  for grading divergence-side leads. (a) Reciprocal sums on
+  divergent trajectories: unposed before Garcia–Tal. (b)
+  Krasikov–Lagarias systems: global x^0.84 starter-density only.
+  (c) Backward-tree exponents [1.302053, 1.358386], no refinement
+  since. (d) No even-step product law. (e) No waiting-time/stall
+  theorem; trace: Rozier LBH §5(ii). (f) Ones-ratio: published
+  lim inf >= log_3(2) only; the Lopez-Stoll equality is unpublished.
 tags: []
 sources: []
 status: open
@@ -51,6 +51,27 @@ lead touching these objects is read against.
   [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]])
   is in-tree material at its own tier, not a citation of anything
   published.
+- **(e) Waiting-time / least-representative stall statements.** No
+  published theorem states a waiting-time bound (uniform or o(K)) on
+  restricted-valuation sub-automata, and no published theorem states
+  the least-representative stall law. The one published TRACE of the
+  stall phenomenon is Rozier's LBH paper §5, model-flaws remark (ii)
+  (min I0(j,q) = min I0(j+1,q) "often equal, and thus, correlated" —
+  observation only, no theorem, no rate); his Lemma 2.4
+  (min I0(j,q) = 2^{j−2q} for 2q ≤ j) and Lemma 6.1 (q = j−1 explicit
+  with floor 2^{j/(1+ρ)} − 2) are the published floor grammar on
+  unrestricted parity classes. Filings touching stall or waiting-time
+  structure cite these as the published neighbors.
+- **(f) Ones-ratio constraints on divergent orbits.** Published:
+  Lagarias 1985 relation (2.31) (divergent integer orbits have
+  lim inf h/ℓ ≥ log₃2) and Monks–Yazinski DM 275 (2004) Theorem
+  2.7(b) (the same bound on all of Q_odd). UNPUBLISHED and unaudited:
+  López–Stoll arXiv 2101.12747 Theorem 1 (equality: lim h/ℓ exists
+  and = log₃2 for divergent rational orbits) — carried at manuscript
+  standing on
+  [[spine_potential/L528_g2_prime_top_density_kill/routes/lopez_stoll_criticality_import/_index|lopez_stoll_criticality_import]],
+  whose audit obligation governs any use. No published row exceeds
+  the lim inf bound.
 
 **Scope.** A baseline is a negative-space record: each clause states
 what is absent from the published record at its recording, for grading

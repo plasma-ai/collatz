@@ -7,13 +7,15 @@ desc: |
   the block-level census (generator of record, four independent
   checks, the dip analysis), the cheap-window run-cap disproof
   witnesses, the menu-resolution and polynomial-classification
-  machine faces, and the radical-currency slack checks (the
-  slackness arithmetic, the tight-face pinch, the fresh-prime
-  calibration probe) — exact integers, mutation-controlled.
+  machine faces, the radical-currency slack checks (the slackness
+  arithmetic, the tight-face pinch, the fresh-prime calibration
+  probe), and the Psi-form bar calibrations (Psi_lock on real
+  orbits, the cell words' lift-bit baseline) — exact integers,
+  mutation-controlled.
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
-updated: 2026-07-30T16:13:53Z
+updated: 2026-07-31T23:43:02Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence
@@ -72,6 +74,8 @@ depth 1) and the escalator law — enumeration-verified, zero violations
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/dip_realized.py|dip_realized.py]]:
 realized (1, 5 mod 8) length-3 block mass vs the class-uniform coset
 prediction (log beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/escape_ii_pricing.py|escape_ii_pricing.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/exit_price_probe.py|exit_price_probe.py]]:
 the exit census driver (the door's exit-census block, the CGN candidate
@@ -136,6 +140,8 @@ case; germ grid × anchor grid in exact integers; three registered
 mutations). Run: `python3 menu_resolution_check.py`; expect
 `VERDICT: PASS menu_resolution_check`.
 
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/multiblock_toll_probe.py|multiblock_toll_probe.py]]: ...
+
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.log|newprime_rate_probe.log]]: ...
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/newprime_rate_probe.py|newprime_rate_probe.py]]: ...
@@ -149,6 +155,16 @@ prescribed-root construction, `μ = 0` boundedness). Run:
 `python3 polynomial_classification_check.py`; expect
 `VERDICT: PASS polynomial_classification_check`.
 
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/psi_lock_on_real_orbits.json|psi_lock_on_real_orbits.json]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/psi_lock_on_real_orbits.py|psi_lock_on_real_orbits.py]]:
+the Ψ_lock calibration on real orbits — condition (i), Observation Z's
+cap, the max Ψ_lock/M ratio with its mantissa dependence, and L601's
+cylinder identity re-verified exactly at all 28,133 pd anchors with
+`Q > 0` over seeds `1..4000` (exact `Fraction` arithmetic). Run:
+`python3 psi_lock_on_real_orbits.py`; expect `CHECKS=5 FAILURES=0`
+(JSON beside it).
+
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/radical_rate_slack.log|radical_rate_slack.log]]: ...
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/radical_rate_slack.py|radical_rate_slack.py]]: ...
@@ -158,6 +174,21 @@ the saturated flat family driver (`d = 1..300`: identities, bounded gap,
 unbounded strictly-growing reset entry; two mutations). Run:
 `python3 saturated_flat_family.py --d-max 300 --output <path>.json`;
 expect `RESULT GREEN`.
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/saturation_lemma_probe.py|saturation_lemma_probe.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/seed_digits_of_cell_words.json|seed_digits_of_cell_words.json]]: ...
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/seed_digits_of_cell_words.py|seed_digits_of_cell_words.py]]:
+the lift-bit baseline for the two explicit cell words (L614's
+saturation word in `C_res`, the STRATA-2 greedy strip witness in
+`C_fire`) over `N = 3000` — density, longest zero run, second-half
+ones — with integer-seed controls confirming `η`-ones = popcount and
+termination at `bit_length − 1`. Run:
+`python3 seed_digits_of_cell_words.py`; expect `CHECKS=7 FAILURES=0`
+(JSON beside it).
+
+[[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/size_wall_probe.py|size_wall_probe.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/doors/break_ledger_rate/evidence/staircase_counterexample.py|staircase_counterexample.py]]:
 the cheap-window run-cap disproof witnesses — exact runs beating every

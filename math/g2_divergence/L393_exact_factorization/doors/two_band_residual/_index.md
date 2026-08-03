@@ -49,7 +49,15 @@ not fund the two cells separately.
   compliant.
 - **O1 -- a far-band supply theorem** at any exponent c < 1 (the
   band's count must be beaten below capacity by a supply argument,
-  not per-block packing).
+  not per-block packing). The mod-2 parity program's periodic core
+  wants the same Maynard-template instrument in the opposite,
+  easier direction (an upper bound on a digit-restricted fibre
+  count, not supply), so three obligations share one analytic
+  input -- this door,
+  [[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|up_window_tail]],
+  and
+  [[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/_index|L568's
+  digit-fibre-count lead]], which carries the estimate.
 - **O2 -- far-chain 2-adic realizability** beyond class counting
   (the fence again: class counts alone are 2-adically stable).
 - **O3 -- an imbalance extension** from O(1) to O(log p): the

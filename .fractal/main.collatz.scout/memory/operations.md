@@ -432,6 +432,97 @@ carries no model field — 6.3 precedent, disclosed each time.
   poll (transcript-size freeze distinguishes a hung agent from a
   slow-writing one).
 
+## 24.12 SURVEY operational findings
+
+- **Angle-01 failed a THIRD consecutive time — decisive new data**: the
+  24.11-designed structural fix (skeleton-first forcing) was COMPLIED
+  WITH (skeleton on disk at T+6, all sections "(pending)") and the agent
+  still hit the per-response 64k output cap at T+17 mid-derivation
+  (frozen transcript signature: last row assistant message with
+  output_tokens: 64000, exactly the 24.10 mode). Angles 04/05 under the
+  SAME forcing complied fully with incremental fills. CONCLUSION: the
+  failure tracks the angle CONTENT (open-ended variational/LP
+  derivation with nothing to read or run early), not the write
+  discipline — a survey agent is the wrong vehicle for pure-derivation
+  deep attacks. Escalated to parent (1AA4E796) per the plan's
+  third-failure rule; NO fourth pose without a ruling. The 05/F4
+  win-win lead also shrinks the ground's mathematical stake
+  (self-closing dichotomy).
+- **Pricing datum (width-5 fable, one straggler killed)**: launch
+  02:29:15Z; 4 reports complete T+6..T+21 (skeleton-first made growth
+  visible from T+6 — the incremental-write pattern held for all
+  compliant agents); straggler killed T+38 via TaskStop on the workflow
+  task id (wb01yxkp1) after 25 min frozen. SURVEY step ≈ $56-60 through
+  the weave (fan-out ≈ $48 incl. the dead agent, verification reads +
+  weave ≈ $10) — inside the $58 nominal / $72 worst line. Flex law NOT
+  triggered ($65 threshold); EXPERIMENT keeps $15/cap-4.
+- **Pin record (ruling 6AEE2E31)**: plan §4 wrote `model: 'fable'`;
+  request meta.json fable ×5; served claude-fable-5 on every assistant
+  row, all 5 transcripts. Third consecutive iteration with plan, launch,
+  and service in full agreement.
+- **Two-signal poll pattern confirmed again**: journal result-row count
+  + report-file byte growth; the frozen-transcript check (last-row
+  output_tokens + mtime) distinguished the hung agent from a
+  slow-writing one in one read. TaskStop on the workflow's task id
+  cleanly killed the straggler without orphaning the landed results.
+
+## 24.12 custody freeze on 04_fibonacci_mahler_ray — LIFTED (record only)
+
+- Freeze 2481662D (24.12) held through the sealed audit: steward
+  verify_ratio_corridor returned refutation-failed (24.14 mark on the
+  ratio_corridor_tif_kill row), root lifted custody at 24.15 (radio
+  230ED899 "custody unfrozen"). The 24.14 purge incident was recovered
+  byte-exact (4BE1413E). The tree is no longer in scratch. As of 129.3
+  NO live custody carve-outs exist in tmp/experiment/ — future
+  EXPERIMENT purge allowlists start clean unless a new freeze lands
+  (the per-directory-allowlist + opening-lines rules stay in force).
+
+## 24.12 REVIEW operational findings
+
+- **The p8 loop worked end-to-end at one hop**: detached EXPERIMENT
+  escalated the corridor candidate directly to root (escalation term),
+  root answered same-iteration with a priced steward + freeze order +
+  framing facts (adjacent instruments filed on the fence page TODAY —
+  the fleet moved on the same coordinates within hours). The seed's
+  escalation term has now fired twice (24.4 ramp, 24.12 corridor) and
+  earned its place both times.
+- **Filing-wave shape this seat**: ledger (18 rows) + digest + 2 route
+  filings (one with a staged two-leg evidence tree + sha-pinned runner +
+  tighten-restore mutation check) + gates ran ≈ $12 — inside the $17
+  protected line. The runner pattern (subprocess the staged probes,
+  sha-pin stdout, re-assert decisive fields from parsed payloads) is
+  cheap and gives law-(iv) teeth; keep it.
+- **wiki update side effect to expect after graft merges**: `wiki
+  update --path math` ADOPTED a leftover `__pycache__` dir on g2p's
+  height_complexity_collision lead and minted a stub evidence index
+  (desc `...`) — the card's own prose expects the stub ("preserves the
+  link target"), lint tolerates it, `__pycache__` is git-ignored. Left
+  unedited (outside my pen), flagged on the COMMIT radio for g2p's
+  desc fill.
+- **EXPERIMENT purge stand-down worked as designed** (third seam test):
+  the seat found no 24.11-named dirs (SURVEY had archived them),
+  applied stand-down-on-ambiguity, deleted nothing, and rebuilt its
+  verdicts from preserved artifacts. The 24.9 opening-lines rule held.
+
+## 24.12 PLAN finding: prepare-brief split carrier (partial miss)
+
+- The 24.12 `tmp/prepare_deltas.md` accounted for every load-bearing math
+  delta EXCEPT the `L528 routes/moved_corner_residue_pincer` rework
+  (+378 index / +442 evidence — pooled identity audit filed upstream,
+  surviving levers = mantissa rate statement + many-log pose). PREPARE
+  DID record it, but in leads.md's 24.12 reconciliation instead of the
+  deltas brief — the PLAN-binding orientation was split across two
+  carriers. PLAN read the change itself (card head, live). Not a full
+  miss; watch for recurrence — a second split-carrier is canon-revision
+  evidence for the operator (the deltas brief is PREPARE's ONLY carrier
+  per the step canon), never a re-pin license. Surfaced to the parent on
+  the 24.12 COMMIT radio.
+- Same check confirmed the parked g2p conflict (BC3DD5A9) is RESOLVED in
+  this tree: HEAD df741b74 is the graft merge itself — the brief's
+  "mid-flight, do not survey as settled" caution is superseded by its
+  own merge line; band_to_digit_transfer / height_complexity_collision
+  read live as settled ground from 24.12 on.
+
 ## 24.10 SURVEY: pin resolution + overflow failure (recorded)
 
 - **'opus' pins are served by claude-fable-5 on the Workflow surface.**
@@ -451,3 +542,234 @@ carries no model field — 6.3 precedent, disclosed each time.
 - Pricing: fable-5 readers likely explain fan-out burn running ~$10-15
   above the width-5 prior; recalibrate PLAN's SURVEY line from 24.10's
   recorded step row.
+
+## 24.13 SURVEY operational findings
+
+- **Width-5 fable fan-out with ONE runtime auto-retry**: wf_673c1ab3-2b8,
+  launched 05:47:36Z, complete 06:30Z (39.0 min), 5/5 results, 0 errors,
+  809,983 subagent tokens, 154 tool uses. Angle 03's original agent died
+  in flight ~T+13 (platform-side interruption, 24.1 precedent); the
+  workflow runtime auto-retried COLD (fresh agent id) and the retry
+  delivered the complete report ~T+43 — no manual redo needed, no orphan.
+  The retry double-bills the angle: step billed ≈ $58 launch→completion
+  + ≈ $5 verification/weave ≈ $63 total — inside the plan's $62 worst
+  fan-out line + weave, flex law NOT triggered ($65 threshold).
+- **Pin record (ruling 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×6 (5 + retry); served claude-fable-5 on every
+  assistant row, all six transcripts. Fourth consecutive full-agreement
+  iteration. Note: meta.json carries no label field on this surface —
+  label-to-angle mapping reads the journal's started/result keys instead.
+- **Skeleton-first forcing: 5/5 compliance, zero output-cap deaths** —
+  first fully clean width-5 run since 24.9. Statement-design and
+  wild-card derivation angles (03, 04) both complied; the 24.11/24.12
+  failure mode did not recur with no pure-LP/variational angle posed
+  (angle01 retired per 250A6118).
+- **Two-signal poll pattern held**: journal result-count + report byte
+  growth; the retry was diagnosed mid-flight from a second "started" row
+  on the same key in journal.jsonl (new signal worth knowing: retries
+  appear as duplicate started keys, and idle_s on a COMPLETED agent's
+  transcript is not a hang).
+- **Brief-error caught by an agent reading the card live**: the 24.12
+  ruelle_df_equivalence row's phrase "b(mu)=0 enemies are exactly
+  integer-realized words" inverts pin_deficit_ledger (full-par tails are
+  the integer-realized ones). Agent 03 flagged it and let the card
+  govern. REVIEW marks the ruelle row at grading.
+
+## 24.14 SURVEY operational findings
+
+- **Width-6 fan-out (2 audit + 4 survey), zero errors, zero retries**: run
+  wf_9027d9ef-721, launch 08:27:07Z, complete T+25.5 min, 992,188 subagent
+  tokens, 226 tool uses, 6/6 reports 35–51KB. Cost: SURVEY step ≈ $80 through
+  the weave (fan-out ≈ $67 by completion notice, weave/verification reads the
+  rest) — ABOVE the plan's $60+5.5 worst line and the $65 flex threshold.
+  Audit angles did NOT run cheaper than survey angles (both ~166k tokens avg);
+  price width-6 fan-outs at ≈ $67 + $12 weave from now on. FLEX LAW FIRED:
+  EXPERIMENT stood down whole (P-A/P-B carried to 24.15), REVIEW ordered
+  thin-seat — recorded in tmp/survey/LEADS.md's flex-status block.
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; meta.json
+  fable ×6; served claude-fable-5 on every assistant row, all six transcripts
+  (62–80 rows each). Fifth consecutive full-agreement iteration.
+- **Workflow surface change noted**: the Workflow tool now runs harness-tracked
+  in background and survives across turns (completion arrives as a
+  task-notification). The seat still held the turn with journal polls per the
+  skill; both signals (result-row count + report byte growth) worked as at
+  24.13. Poll-loop portability bug found and fixed: `$(grep -c ... || echo 0)`
+  emits TWO lines when grep exits 1 (count 0 + echo), breaking `[ -lt ]` —
+  capture grep -c output directly (it prints 0 itself). Also: long foreground
+  polls MUST pass the Bash tool's `timeout` parameter (default 120s moves the
+  command to background otherwise).
+- **Session-budget shape**: SURVEY seat opened ~$105; fan-out burn billed live
+  mid-flight (~$60 during the 25-min window). Six 35–51KB reports read whole
+  at deep context cost ~$3–4 each and were worth it (the weave's 13 entries +
+  convergence detection needed full reads). REVIEW seat opens with the
+  iteration at ≈ $95 spent of the $120 cap — grade-first is forced arithmetic,
+  not judgment.
+
+## 24.15 filing-seat process facts
+
+- **First zero-debt close**: filing debt, probe debt, and ungraded debt all
+  zero at REVIEW close — the no-fan-out consolidation shape (PREPARE's
+  brief + parent 230ED899 file-first approval) did exactly what it priced.
+- **Corpus filing mechanics learned**: tape-family claim dirs are
+  `L686_tape_form_g2p_horn`, `L687_tape_form_g1_horn_minimal`,
+  `L688_tape_form_horn_partition`, `L689_tape_form_conjecture`; L402 is at
+  `wall/wallb/connector/`; L614 is `L614_supply_side_positional_saturation`
+  — guessing slugs from claim nicknames produced 6 stale links, all caught
+  by `wiki lint --path math` (run it BEFORE booking the seat done). Descs
+  must be < 500 chars (lint note); frontmatter descs overwrite index link
+  rows on `wiki update`.
+- **EXPERIMENT seat contract worked**: BRIEF.md composed at SURVEY
+  (complete-at-dispatch, carve-out first line, absolute paths, per-probe
+  specs in row language) → 8/8 probed, zero custody incidents, mandatory
+  SUMMARY.md with one headline number per probe, REPRODUCE.sh + SHA256SUMS
+  + byte-identical rerun. Keep this brief shape.
+- **Probes ran ~$21-24 for 8 probes with deepening legs** (detached seat,
+  vs $18 nominal booked +17% pad — within pad). SURVEY verify-only ~$4.
+
+## 24.16 SURVEY operational findings
+
+- **Width-5 fable fan-out, 5/5 clean, zero errors/retries — but billed HOT**:
+  wf_279a4a39-e13, launch 12:47:03Z, complete T+30.0 min, 922,810 subagent
+  tokens, 242 tool uses. Session spend ≈ $73 by weave open (fan-out ≈ $65
+  launch→completion, ~$2.2/min at width 5 — audit angles with heavy
+  exact-arithmetic scratch computation bill like literature angles; the 24.4 hot
+  rule generalizes: price width-5 at $65 nominal / $75 worst when ≥ 2 angles
+  carry mandatory machine-check legs). FLEX LAW FIRED at the $70 trigger:
+  EXPERIMENT cut to 2 probes/$10 (BRIEF.md composed at SURVEY with allowlist
+  in opening lines), REVIEW ordered grade-first thin-seat — both recorded in
+  the weave's flex-status block.
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×5; served claude-fable-5 on every assistant row, all five
+  transcripts. Sixth consecutive full-agreement iteration.
+- **Skeleton-first forcing: 5/5 compliance again** (skeletons on disk T+2,
+  incremental growth visible all run) — second consecutive fully-clean run
+  under the 24.11-designed forcing with no pure-derivation angle posed.
+- **Both 24.15 audit candidates SURVIVED their independent fresh-context
+  passes** (tracking dictionary: walked whole, one repair a3 —
+  identification with tape_bit_dictionary, same bit stream; chain-discharge:
+  no fifth repair, /3 exponent pointwise and order-exact). Four of five
+  agents independently converged on the same end-to-end gap (Strassmann/
+  hit-recurrence on the carry-seed alignment, census as finite shadow) —
+  convergence recorded on the weave, signal not verdict.
+
+## 24.17 SURVEY operational findings
+
+- **Width-5 fable fan-out, 5/5 clean, zero errors/retries, billed HOT at the
+  top of the priced band**: wf_8330c483-7d8, launch 14:59:13Z, complete
+  15:41Z (40.3 min), 973,424 subagent tokens, 203 tool uses. Fan-out ≈ $72
+  launch→completion (~$1.8/min at width 5; all five angles carried mandatory
+  machine legs — the 24.16 hot rule held at its worst edge). SURVEY close
+  through the weave ≈ $82-84. FLEX LADDER TOP RUNG FIRED (> $80): EXPERIMENT
+  stood down WHOLE (docket P-A..P-G carried in the weave), REVIEW ordered
+  grade-first thin-seat with fd1-fd3 only, new filings deferred
+  ledger-inlined. Stand-down order written as tmp/survey/BRIEF.md with the
+  empty-allowlist purge rule in the opening lines (the 24.9 seam rule).
+- **Pin record (rule 6AEE2E31)**: plan §4 wrote model:'fable'; request
+  meta.json fable ×5; served claude-fable-5 on every assistant row, all five
+  transcripts (78/58/91/60/97 rows). Seventh consecutive full-agreement
+  iteration.
+- **Skeleton-first forcing: 5/5 compliance** (skeletons on disk T+2 min,
+  incremental growth visible all run; reports complete T+27..T+42). Third
+  consecutive fully-clean run under the forcing.
+- **Pricing note for the next PLAN**: five machine-heavy angles at width 5
+  bill ≈ $72 fan-out + ≈ $10 weave/verification — when ALL angles carry
+  mandatory machine legs, price width-5 SURVEY at $80 nominal / $90 worst,
+  or drop one machine leg to hold the $65/$75 band. The flex ladder's $80
+  stand-down rung fired for the first time; the two-rung design (cut at $70
+  / stand down at $80) worked as intended — no mid-grade death risk.
+- **24.16 survey scratch archived** to tmp/archive/survey_24_16/ before
+  launch, copy diff-verified (COPY-VERIFIED) pre-delete.
+
+## Filing rung is graded, not quoted (24.18)
+
+The 24.18 PREPARE brief and plan both carried "leads/ entries" as the fd4
+destination shorthand; the step canon's rung rule (worth-a-note → leads/,
+worth-a-node → routes/) is what actually governs, and all five fd4 rows
+were worth-a-node → filed at routes/. Rule for future briefs: name the
+TARGET LADDER only (claim + fd item), never the rung — REVIEW reads the
+rung off the grade at filing time. Also: wiki CLI must run from the
+worktree root (a cwd inside math/ errors with "Path is inside the wiki");
+and new-entry cross-links need the /_index suffix on folder targets or
+lint flags them (8 flagged and fixed this seat, one repair cycle ~$0.3).
+
+## 129.3 operational record (filing-first consolidation)
+
+- **Archive custody**: tmp/survey/ (129.2 weave, byte-verified against
+  the REVIEW receipts) copied to tmp/archive/survey_129_2/ and
+  tmp/experiment/SUMMARY.md to tmp/archive/experiment_129_2/, both
+  `diff -r` clean; originals left in place. Next fan-out's scratch
+  reset may now proceed without filing risk.
+- **No-launch SURVEY worked as designed**: verification + archive only,
+  ~$3 seat; the LEADS.md angle manifest needed no amendment.
+- **EXPERIMENT (detached) ran the full docket** (P-HIT, P-STU, N1(ii))
+  within its $20 cap: pre-registered formulations, preserved failure
+  receipts (two auxiliary-bound failures + one falsified preliminary
+  constant on P-STU — corrected and rerun from scratch), byte-identical
+  final reruns (verification.log). The seat's operational quality was
+  high; the docket-first shape (plan overrides survey-wide probe
+  ordering) is worth repeating.
+- **B3 evidence durability**: the two load-bearing P-STU scripts were
+  copied into sturmian_corridor_annex/evidence/ and RERUN from the
+  corpus home (both exit 0) — grading rule honored: numbers only booked
+  from artifacts read/re-run this seat.
+- **REVIEW seat protection worked**: seat opened with ample allowance;
+  the whole wave (6 filings + 2 sharpenings + probe grading + gates)
+  landed in one seat at roughly the planned $25 line.
+- **Pin-evidence surface gap (COMMIT finding)**: `fractal node activity`
+  rows carry no model column for the detached EXPERIMENT seat, so the
+  gpt-5.6-sol pin cannot be read off the row directly. 129.3's pin
+  check rested on (a) the row profile matching the pinned line's
+  historical shape (1869.7s/$8.76 vs 24.19's 1902s/$8.10) and (b) the
+  decisive artifacts being deterministic exact arithmetic re-run
+  independently at REVIEW (B3 scripts, exit 0 from the corpus home) —
+  model-independent evidence. Surface gap worth surfacing to the
+  operator at the next retune; not a regrade trigger absent contrary
+  evidence.
+
+## 129.4 SURVEY seat record
+
+- **Fan-out**: wf_38936bdc-1ce, width 5, all landed (0 errors, ~50 min,
+  1.13M subagent tokens). Pins: request meta `fable` x5, 5 result rows
+  (ruling 6AEE2E31 pattern). Seat held with 10-min timeout-bounded
+  sleep-30 poll loops (ops 149 pattern) — 6 cycles.
+- **Calibration datum (next PLAN prices from this)**: width-5 all-fable
+  effort-max with 2 literature-heavy + 2 machine-heavy angles ran the
+  SURVEY session to ~$97 (agents' burn bills to the seat; polls
+  negligible). The $58-65/$72-75 band is stale for this mix — use
+  ~$85-95 nominal / $105 worst, or trim width/effort mix.
+- **Flex event**: cumulative iteration spend ~$102 at SURVEY close →
+  plan §5 flex rung fired: EXPERIMENT stands down to docket; recorded in
+  the LEADS.md header. REVIEW protected (fresh seat). Same shape as
+  129.2's $103; two data points say: at width 5 all-max, EXPERIMENT
+  effectively never fits — next PLAN should either price it out
+  explicitly or cap two angles at effort high.
+- **Weave shape under thin tail**: pointer-faithful weave (closers +
+  receipts + section labels, quoted verbatim; no full-report re-read at
+  the seat) — canonical sheet at tmp/survey/LEADS.md, pointer stub at
+  tmp/survey/129_4/LEADS.md (plan-registered path). REVIEW must read the
+  five reports whole from its own fresh seat.
+
+## 129.5 consolidation seat record (pricing recalibration, per the 129.4 note)
+
+- **Corrected priors (recorded rows, both shapes now twice-measured):**
+  full fan-out iteration at width-5 all-fable effort-max = ~$115-120
+  (129.2 $103+, 129.4 $116.12 — the seed's $78 prior is STALE for this
+  mix); SURVEY alone ~$85-98 nominal / $105 worst. Consolidation
+  iteration (no fan-out, filing-heavy REVIEW) = ~$45-55 (129.3 $47.79;
+  129.5 tracking ~$45-50 at REVIEW close). At width 5 all-max,
+  EXPERIMENT never fits the $120 cap alongside the fan-out — a future
+  PLAN prices it out explicitly or caps two angles at effort high.
+- **This iteration's shape held its plan**: PREPARE 5.42 + SYNC 0.42 +
+  PLAN ~2.2 + SURVEY(verify-only) ~1.8 + EXPERIMENT(detached 03-P5)
+  ~$6 + REVIEW (3 filings + B3 + folds + gates) ~$16-20 — inside the
+  $28 REVIEW line with floor protected. The detached probe (gpt-5.6-sol,
+  cap $10 booked $12) came in under cap with a six-leg artifact set and
+  its own audit chain — the cover-pricing kill-test-before-construction
+  brief shape earned its keep; reuse it for any covering/census probe.
+- **Filing-wave datum**: 1 flagship map (route, ~330 lines) + 2 leads
+  (~160 lines each, evidence trees with re-run legs) + 1 open-item
+  block + ledger + gates ran ~$14 of the REVIEW seat — the 24.12
+  runner pattern (copy probe as evidence/main.py, re-run at the seat,
+  quote decisive numbers in prose) held; wiki desc <500 chars and
+  non-empty evidence-index bodies are the two recurring lint notes to
+  pre-empt when filing.

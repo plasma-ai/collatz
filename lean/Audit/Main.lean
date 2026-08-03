@@ -152,6 +152,7 @@ structure ClaimEntry where
   depends : Array Nat
   statementPretty : String
   statementSha : String
+  statementShaUnfolded : String
 
 structure AuditResult where
   failures : Array String
@@ -231,18 +232,27 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
         axiomSet := axiomSet.insert ax
     -- kernel dependencies: the claim namespaces the triple's closure reaches
     let depends := collectClaimDeps env oursSet id (decls.map (·.1))
-    -- statement pretty-print under the pinned options
+    -- Statement pretty-print under the pinned options.  The historical
+    -- fingerprint is intentionally retained byte-for-byte.  The additive
+    -- fingerprint delta-expands every definition in this claim's own
+    -- `Collatz.L<id>` namespace, recursively, before applying the same
+    -- pretty-printer and SHA-256.  Thus edits hidden behind named statement
+    -- parts move the new digest without churning the compatibility field.
     let some stmtValue := stmtInfo.value?
       | failures := failures.push s!"{stmtName}: has no definition body"
         continue
     let format ← Meta.MetaM.run' (Meta.ppExpr stmtValue)
     let pretty := format.pretty ppWidth
+    let unfolded ← Meta.deltaExpand stmtValue (fun n => claimIdOf? n == some id)
+    let unfoldedFormat ← Meta.MetaM.run' (Meta.ppExpr unfolded)
+    let unfoldedPretty := unfoldedFormat.pretty ppWidth
     let module := (members.find? (fun (n, _) => n == stmtName)).map (·.2) |>.getD .anonymous
     claims := claims.push {
       id, module, decls, depends
       axioms := axiomSet.toArray.qsort Name.lt
       statementPretty := pretty
       statementSha := Sha256.hex pretty
+      statementShaUnfolded := Sha256.hex unfoldedPretty
     }
   return { failures, constantCount := ours.size, claims }
 
@@ -263,7 +273,8 @@ def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=
     ("depends", Json.arr (c.depends.map fun m => Json.str s!"L{m}")),
     ("statement", Json.mkObj [
       ("pretty", Json.str c.statementPretty),
-      ("sha256", Json.str c.statementSha)])]
+      ("sha256", Json.str c.statementSha),
+      ("sha256Unfolded", Json.str c.statementShaUnfolded)])]
   Json.mkObj [
     ("declarations", Json.arr declarations),
     ("claims", Json.arr claims),

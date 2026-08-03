@@ -1,0 +1,102 @@
+Candidate declaration inventory (COMPLETE: private declarations included;
+regenerated at the RESOLVE seat, 139.1 — the A1 fix from CONVERGENCE.md §7)
+
+[AnalyticEquivalences.lean]
+14:def divcloseOddReciprocalSummable (n : ℕ) : Prop :=
+19:def divcloseProductFinite (n : ℕ) : Prop :=
+24:def divcloseYFinite (n : ℕ) : Prop :=
+28:def divcloseRReciprocalSummable (n : ℕ) : Prop :=
+31:private theorem exists_upper_bound_of_tendsto {f : ℕ → ℝ} {L : ℝ}
+43:theorem divcloseProductFinite_iff_exists_tendsto {n : ℕ} (hn : 1 ≤ n) :
+57:theorem divcloseYFinite_iff_exists_tendsto {n : ℕ} (hn : 1 ≤ n) :
+69:private theorem odd_recip_nonneg {n : ℕ} (hn : 1 ≤ n) (j : ℕ) :
+73:private theorem R_recip_nonneg (n j : ℕ) :
+79:theorem divclose_odd_reciprocal_iff_product_finite {n : ℕ} (hn : 1 ≤ n) :
+104:theorem divclose_product_finite_iff_Y_finite {n : ℕ} (hn : 1 ≤ n) :
+121:theorem divclose_Y_finite_iff_R_reciprocal {n : ℕ} (hn : 1 ≤ n) :
+141:theorem divclose_first_four_equivalent {n : ℕ} (hn : 1 ≤ n) :
+
+[Content.lean]
+
+[Coordinates.lean]
+18:def divcloseExponent (n p : ℕ) : ℕ :=
+22:noncomputable def divcloseR (n p : ℕ) : ℝ :=
+27:noncomputable def divcloseP (n p : ℕ) : ℝ :=
+31:noncomputable def divcloseY (n p : ℕ) : ℝ :=
+49:theorem divcloseR_pos (n p : ℕ) : 0 < divcloseR n p := by
+53:theorem divcloseP_pos {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+61:theorem divcloseY_pos {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+67:theorem divcloseR_succ (n p : ℕ) :
+74:theorem divcloseP_succ (n p : ℕ) :
+82:theorem divcloseP_strictMono {n : ℕ} (hn : 1 ≤ n) :
+94:theorem divcloseY_succ {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+104:theorem divcloseY_eq_initial_mul_P {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+114:theorem divcloseY_step_sub {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+125:theorem divcloseY_strictMono {n : ℕ} (hn : 1 ≤ n) :
+137:theorem divclose_sum_inv_R {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+
+[DyadicOccupancy.lean]
+16:def divcloseBlockSet (n j : ℕ) : Set ℕ :=
+21:noncomputable def divcloseOccupancy (n j : ℕ) : ℕ :=
+25:noncomputable def divcloseBlockReciprocal (n j : ℕ) : ℝ :=
+29:noncomputable def divcloseOccupancyWeight (n j : ℕ) : ℝ :=
+33:def divcloseOccupancySummable (n : ℕ) : Prop :=
+37:theorem divclose_mem_block_iff {n : ℕ} (hn : 1 ≤ n) (p j : ℕ) :
+55:theorem divcloseBlockSet_finite {n : ℕ} (hn : 1 ≤ n)
+67:theorem divcloseBlockSet_partition (n : ℕ) :
+74:private theorem divclose_block_tsum_const {n : ℕ} (hn : 1 ≤ n)
+83:private theorem divclose_block_recip_lower {n : ℕ} (hn : 1 ≤ n)
+93:private theorem divclose_block_recip_upper {n : ℕ} (hn : 1 ≤ n)
+104:theorem divclose_block_lower_bound {n : ℕ} (hn : 1 ≤ n)
+120:theorem divclose_block_upper_bound {n : ℕ} (hn : 1 ≤ n)
+136:theorem divclose_initial_block_lower_strict {n : ℕ} (hn : 1 ≤ n)
+157:theorem divclose_odd_reciprocal_iff_block_reciprocal {n : ℕ} (hn : 1 ≤ n)
+173:theorem divclose_tsum_odd_eq_tsum_blocks {n : ℕ}
+195:private theorem divclose_occupancy_weight_nonneg (n j : ℕ) :
+200:private theorem divclose_block_reciprocal_nonneg (n j : ℕ) :
+205:private theorem divclose_weight_le_two_blocks {n : ℕ} (hn : 1 ≤ n)
+219:theorem divclose_block_reciprocal_iff_occupancy {n : ℕ} (hn : 1 ≤ n)
+235:theorem divclose_odd_reciprocal_iff_occupancy {n : ℕ} (hn : 1 ≤ n)
+242:theorem divclose_dyadic_tsum_bracket {n : ℕ} (hn : 1 ≤ n)
+268:theorem divclose_five_way_equivalent {n : ℕ} (hn : 1 ≤ n)
+283:theorem divclose_five_way_equivalent_of_diverges {n : ℕ} (hn : 1 ≤ n)
+
+[LogBounds.lean]
+11:theorem divclose_sub_sq_half_ge_five_sixths {t : ℝ}
+19:theorem divclose_sub_sq_half_le_log_one_add {t : ℝ} (ht0 : 0 ≤ t) :
+29:theorem divclose_log_factor_bounds {x : ℝ} (hx : 1 ≤ x) :
+61:theorem divclose_log_P {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+73:theorem divclose_finite_log_bounds {n : ℕ} (hn : 1 ≤ n) (p : ℕ) :
+
+[OrbitClauses.lean]
+16:def divcloseTOrbitEventuallyPeriodic (n : ℕ) : Prop :=
+22:theorem divclose_unbounded_iff_tendsto (n : ℕ) (_hn : 1 ≤ n) :
+28:theorem divclose_injective_of_not_eventually_periodic (n : ℕ) (_hn : 1 ≤ n)
+54:theorem oddPoint_mod_three_exact (n j : ℕ) :
+80:theorem oddPoint_mod_three_exact_of_pos (n j : ℕ) (hj : 1 ≤ j) :
+87:theorem oddPoint_succ_not_dvd_three (n j : ℕ) :
+98:theorem oddPoint_dvd_three_only_at_zero (n j : ℕ)
+105:theorem oddPoint_positive_window_not_dvd_three (n a b j : ℕ)
+
+[TameWindow.lean]
+35:noncomputable def tclockR (m N : ℕ) : ℝ :=
+40:noncomputable def tclockP (m N : ℕ) : ℝ :=
+50:theorem oddSteps_succ (m N : ℕ) :
+62:theorem oddPointTime_nextOddIndex_of_odd {m : ℕ} (hm : 1 ≤ m) {N : ℕ}
+76:theorem nextOddIndex_eq_oddSteps {m : ℕ} (hm : 1 ≤ m) (N : ℕ) :
+125:theorem oddPointNat_oddSteps {m : ℕ} (hm : 1 ≤ m) {N : ℕ}
+133:theorem tclockP_eq_divcloseP {m : ℕ} (hm : 1 ≤ m) (N : ℕ) :
+155:theorem tclock_orbit_eq {m : ℕ} (hm : 1 ≤ m) (N : ℕ) :
+203:def TClockTame (m W N : ℕ) : Prop :=
+206:theorem tclockR_le_of_tame {m W N : ℕ} (htame : TClockTame m W N) :
+215:theorem tame_value_le {m : ℕ} (hm : 1 ≤ m) {C : ℝ}
+231:noncomputable def divclosePInf (m : ℕ) : ℝ := ⨆ p : ℕ, divcloseP m p
+233:theorem divcloseP_le_PInf {m : ℕ} (hfin : divcloseProductFinite m) (p : ℕ) :
+240:theorem tame_value_le_PInf {m : ℕ} (hm : 1 ≤ m)
+250:theorem finite_tame_times_of_productFinite {m : ℕ} (hm : 1 ≤ m)
+270:def DivCloseReciprocalFloor : Prop :=
+274:theorem TOrbitDiverges_iterate {n : ℕ} (hdiv : TOrbitDiverges n) (s : ℕ) :
+286:theorem divclose_finite_tame_times (hfloor : DivCloseReciprocalFloor)
+303:theorem divclose_infinite_tame_forces_divergence {m : ℕ} (hm : 1 ≤ m)
+
+total declarations (public + private): 84

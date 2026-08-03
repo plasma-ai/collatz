@@ -1,0 +1,16 @@
+ARITHMETIC-SCOPE DEFECT: strata_and_rays.py:13:from math import log; strata_and_rays.py:91:call log; strata_and_rays.py:91:call log; surplus_demand.py:33:from math import log2; surplus_demand.py:36:call log2; surplus_demand.py:94:call log2; surplus_demand.py:94:call float; surplus_demand.py:95:float literal 1e-09
+NEGATIVE CONTROL: exact-only Fraction AST makes the scope-defect predicate false
+AFFINE/TELESCOPE: 648 exhaustive four-run shapes; wrong-sign failing input=((1, 1, 1, 1), (1, 1, 1), 1)
+BOUNDARY N=32 seed=2^N-1: 11 exact mantissa/demand/LOCK pairs
+BOUNDARY N=32 seed=2^N-3: 11 exact mantissa/demand/LOCK pairs
+BOUNDARY N=32 seed=2^N-5: 11 exact mantissa/demand/LOCK pairs
+BOUNDARY N=64 seed=2^N-1: 11 exact mantissa/demand/LOCK pairs
+BOUNDARY N=64 seed=2^N-3: 11 exact mantissa/demand/LOCK pairs
+BOUNDARY N=64 seed=2^N-5: 11 exact mantissa/demand/LOCK pairs
+REALIZED: 1152 pairs from 128 mantissa-generated anchors; negative control x in place of x+1 fails at seed=2^32-1
+WALL WITNESSES: exact Phi floors linear(last3)=[-515, -540, -565], ceil3d2(last3)=[-88, -147, -236]; certificates 2^6<3^4 and 8^19<9^18
+NEGATIVE CONTROL: reversed linear-silence inequality fails at d=4
+QUANTIFIER COUNTERMODEL: preserve the complete level-22 prefix, then append d_j=g_j=1 forever; E_(j+1)/E_j=4/3 and Phi_j<2 on the tail, so the global supremum is finite. This is the named failing input for the finite-prefix => unbounded evidence predicate.
+MUTATION DEFECT: forced the final virtual-LOCK ray assertion false; child printed 'FAIL virtual LOCK fires wherever C7 fires (8/5 and STRATA-2), and neither fires on the two survivors -- 8/5=(True, True), ceil3d2=(False, False), L614lin=(False, False), STRATA2=(True, True)' and FAILURES=1, yet pinned main returned 0 and printed 'all legs green'.
+NEGATIVE CONTROL: reject-on-any-'FAIL ' repaired gate rejects the mutation
+SURPLUS INDEPENDENT AUDIT: DEFECTS REPRODUCED; EXACT FORMULAS SURVIVED

@@ -1,0 +1,35 @@
+{
+  "same_rank_groups": 47,
+  "same_rank_pairs": 179,
+  "T1_anchor_free_total": {
+    "comparisons": 657,
+    "raw_equal": 0,
+    "anchor_free_equal": 0
+  },
+  "T1_strata": {
+    "forward+forward": {
+      "comparisons": 384,
+      "raw_equal": 0,
+      "anchor_free_equal": 0
+    },
+    "forward+twin": {
+      "comparisons": 225,
+      "raw_equal": 0,
+      "anchor_free_equal": 0
+    },
+    "twin+twin": {
+      "comparisons": 48,
+      "raw_equal": 0,
+      "anchor_free_equal": 0
+    }
+  },
+  "T2": {
+    "full_window_eligible_cells": 46,
+    "raw_varying_cells": 46,
+    "anchor_free_varying_cells": 46,
+    "boundary_inclusive_eligible_cells": 78,
+    "boundary_inclusive_raw_varying_cells": 78
+  },
+  "T3_read": "mixed: raw target-centered vectors are not rank-only, while their quotient by uniform translation is exactly cell-and-rank local"
+}
+AUDIT_OK

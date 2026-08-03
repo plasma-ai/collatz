@@ -1,0 +1,7 @@
+CONVERGE 3.15: structural steps of the NO-CANCELLATION THEOREM
+schedules swept: 2958876  (K<=3, slopes 0..3, intercepts 1..3)
+STEP 1 violations (orbit spanning >2 levels): 0
+STEP 2 violations (repeated v_3 inside a level): 0
+vanishing aggregated orbits: 0
+
+CHECKS=all stated checks passed

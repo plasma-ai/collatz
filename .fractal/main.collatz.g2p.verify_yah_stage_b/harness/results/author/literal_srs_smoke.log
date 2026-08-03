@@ -1,0 +1,34 @@
+{
+  "all_values_and_parities_match": true,
+  "elapsed_seconds": 10.639278207992902,
+  "failed_carry_branches_terminate": 11752,
+  "max_lhs_tokens": 2,
+  "max_rhs_tokens": 4,
+  "max_steps_one_branch": 296,
+  "quota_boundary_and_pattern_smoke": true,
+  "quota_partial_scaled_credit": [
+    581,
+    1162,
+    1743,
+    324
+  ],
+  "rows_checked": 2360,
+  "rule_count": 2113,
+  "rule_family_counts": {
+    "accept": 4,
+    "affine_append": 4,
+    "append_sweep": 12,
+    "division_digit": 72,
+    "initial_carry": 12,
+    "quota_dec": 1419,
+    "quota_dec_finish": 1,
+    "quota_inc": 581,
+    "quota_inc_finish": 1,
+    "quota_inc_seek_end": 1,
+    "return_sweep": 6
+  },
+  "scope": "well-formed one-round configurations; arbitrary-string termination and SAT interpretation not tested",
+  "total_rewrite_steps_all_carry_branches": 1952488,
+  "unique_accepting_branch_every_row": true,
+  "verdict": "LITERAL-LOCAL-SMOKE-PASS"
+}

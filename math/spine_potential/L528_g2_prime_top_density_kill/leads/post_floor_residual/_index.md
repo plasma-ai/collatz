@@ -4,19 +4,22 @@ desc: |
   Lead: PF-H2-minus, the post-FLOOR residual — no n, V with
   Div and H2_V and NT and (F) — equivalent to L528 on L683 + L325(e)
   alone (tier 1 both). The forced package (PACKAGE) stays OUT of the
-  statement (tier-0 warrant); the instrument-shape theorem proves the
-  FLOOR-series out is the dyadic-occupancy obligation restated; the
-  mantissa-clock collapse narrows out (ii)'s datum space to the
-  Archimedean stabilization survivor, so the rank sits on forcing
-  non-divergence first, forcing NT to fail second. NT does not
-  separate the L34 ghost; the twin duty is non-transport. The
-  transfer consumption restates the residual as one firing
-  statement with a single named gap (G-W1).
+  statement (tier-0 warrant); the out-(i) domination fence is
+  one-way (a dominated per-cell currency's divergence contradicts
+  (F); the former instrument-shape equivalences are refuted); the
+  exact two-sided mantissa/clock bound ties fixed-anchor
+  bounded-depth mantissa ratios to the tame clock, with Archimedean
+  stabilization a distinguished — not proved sole — surviving datum.
+  NT does not separate the L34 ghost (positive-width last-tame-time
+  law; the width-0 tame set is empty); the twin duty is
+  non-transport. The transfer consumption restates the residual as
+  one firing statement with a single named gap (G-W1). Repaired at
+  4.11 (see the verification record).
 tags: []
 sources: []
 status: open
 created: 2026-07-30T11:25:00Z
-updated: 2026-07-30T19:29:52Z
+updated: 2026-07-31T02:01:22Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/post_floor_residual
@@ -28,8 +31,10 @@ harness. On 15 convergent-fixture cells (five seeds, three tail
 bases, widths 0-6) it checks the door tame clock equals L325(e)'s
 W-tame set elementwise, A = R at odd points with the Syracuse
 cross-representation, and the tame-value bound; on the L34 ghost it
-verifies the exact last-tame-time law floor(W/(log2(3)-1)) at
-widths 0-8; plus the mantissa-clock leg (the two-sided bound
+checks the last-tame-time boundary floor(W/(log2(3)-1)) at widths
+0-8, where the width-0 row is a sentinel 0, not a member (T_0 is
+empty; the law holds for W >= 1 — see the lead's verification
+record); plus the mantissa-clock leg (the two-sided bound
 2^-(V+1) A <= m'/m <= 2^(V+1) P A at bounded-depth pairs on real
 orbits, exact, with a dropped-factor negative control). Alignment
 and separation only; proves nothing about divergent orbits.
@@ -105,45 +110,51 @@ witnesses satisfy (PACKAGE) as well.
 6. fail on the L34 ghost for an EXACT ARITHMETIC reason — see the
    standing fence below.
 
-## The instrument-shape theorem (out (i) is circular)
+## The three outs; the out-(i) domination fence is one-way
 
 The transfer from cofinally many bounded-depth pd cells of one fixed
 exact orbit has exactly three outs: force (i) divergence of one of
 FLOOR's series, (ii) failure of NT, or (iii) non-divergence. For out
-(i): any instrument C = sum over cells of c(cell) whose divergence is
-to contradict sum_p 1/x_p < infinity needs c(cell) <= K/x_cell — its
-terms dominated by the FLOOR series' own terms — so C = infinity is
-EQUIVALENT to the reciprocal mass of the cells being non-summable,
-i.e. to the dyadic-occupancy lower bound
-#{H2 cells at value scale 2^j} >~ 2^j infinitely often. Out (i) is
-therefore the occupancy obligation restated, not a mechanism — every
-per-cell currency for it is a notation for the occupancy bound (a
-log-weighted currency inherits the same trap with a log factor). The
-rank accordingly sits on:
+(i) one direction is elementary: a per-cell instrument
+C = sum over cells of c(cell) whose terms are dominated by the FLOOR
+series' own (0 <= c(cell) <= K/x_cell) satisfies
+sum_p 1/x_p < infinity ⟹ C < infinity, so divergence of a DOMINATED
+currency does contradict (F). Nothing stronger holds:
 
-- **(iii) force non-divergence**: the direct route, unchanged — now
-  RANKED FIRST: out (ii)'s instrument space is a single named datum
-  (the collapse below), so (iii)'s center-gate value-side lane is the
-  wider opening;
-- **(ii) force NT to fail**: with NT now a theorem on divergent orbits,
+- domination is not an equivalence (a_j = 1/j dominates c_j = 1/j^2
+  with sum a_j = infinity yet sum c_j < infinity);
+- domination is not NECESSARY for an out-(i) instrument — moving each
+  dyadic block's mass to its right endpoint preserves every block
+  sum, hence the total, while the pointwise ratio c/a is unbounded;
+- non-summable cell reciprocal mass does not force the occupancy
+  count #{H2 cells at value scale 2^j} >~ 2^j infinitely often: the
+  inventory n_j = ceil(2^j/j) has divergent reciprocal mass with
+  n_j/2^j → 0, and for j >= 3 it fits inside the shell's odd
+  integers, so distinctness does not repair the inference.
+
+So out (i) is NOT proved to be the dyadic-occupancy obligation
+restated — it is open instrument space carrying only the one-way
+domination fence above (see the verification record). The rank below
+is recorded author judgment, no longer carried by an instrument-space
+collapse:
+
+- **(iii) force non-divergence**: the direct route, the center-gate
+  value-side lane — RANKED FIRST;
+- **(ii) force NT to fail**: with NT a theorem on divergent orbits,
   showing H2 forces cofinal tameness on a divergent orbit closes the
   residual by contradicting a theorem the tree holds — the old
   pd-clock-to-tame-clock interface returns AIMED THE OTHER WAY (the
-  same hard 2-adic/Archimedean coupling); RANKED SECOND after the
-  datum collapse below: the surviving instruments must consume the
-  Archimedean stabilization datum through an orbit-level law, a single
-  named mechanism rather than a space to search.
+  same hard 2-adic/Archimedean coupling); RANKED SECOND.
 
-## The datum question, narrowed to one survivor
+## The datum question: the mantissa/clock bound, exactly scoped
 
 The exact residue datum at a bounded-depth pd cell is word data — at
 every index, d_j = v_2(x_j+1) = d iff the parity block is 1^d 0 iff
 x_j ≡ 2^d − 1 (mod 2^{d+1})
 ([[wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1, tier 0, plus
 the definition of v_2) — so residue-coupling proposals die on the
-counting fence with no further argument. Beyond the residues, exactly
-three candidate data existed for a bridge; two are circular by a
-proved two-sided bound. With d_k = v_2(x_k+1), m_k = (x_k+1)/2^{d_k}
+counting fence with no further argument. Beyond the residues, one
+two-sided bound is proved. With d_k = v_2(x_k+1), m_k = (x_k+1)/2^{d_k}
 odd, and two times k_0 < k_1 at depths ≤ V, the clock ratio
 A = 3^O/2^{k_1−k_0} and correction P = prod(1 + 1/(3x_j)) over the
 segment satisfy exactly
@@ -156,23 +167,26 @@ gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
 P ≤ P_∞ < ∞
 ([[spine_potential/L683_garcia_tal_floor/_index|L683]] tier 1 through
 [[g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
-tier 1), so bounded-depth mantissa ratios and the clock agree up to
-the fixed factor 2^{V+1}P_∞: "infinitely many bounded-depth times with
-bounded mantissa ratio" and "infinitely many fixed-width tame times"
-are the same statement up to a width shift of V + 1 + log2 P_∞ — and
-NT (a theorem here) says the second is false. The datum table:
-
-| candidate datum beyond the residues | status |
-|---|---|
-| quantitative bounds on bounded-depth mantissas m_k | dead — the mantissa is the clock up to 2^{V+1}P_∞ |
-| the absolute orbit value | dead — x_{k_1}/x_{k_0} = AP literally |
-| Archimedean stabilization of the least representatives r_N | **the sole survivor** |
-
-The survivor is the height coordinate the counting fence's
-no-free-lunch step already identifies: w is the parity word of a fixed
-nonnegative integer n iff r_N = n for all large N. The one word-level
-mechanism on this ladder for forcing it — consecutive-repetition
-arithmetic
+tier 1), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
+bounded mantissa ratios against k_0 and the clock agree up to the
+fixed factor 2^{V+1}P_∞: "infinitely many bounded-depth times with
+bounded mantissa ratio against a fixed anchor" and "infinitely many
+fixed-width tame times" are the same statement up to a width shift of
+V + 1 + log2 P_∞ — and NT (a theorem here) says the second is false.
+The fixed anchor is load-bearing: with both pair endpoints moving,
+NT's fixed-tail-base quantifier does not follow. What the bound buys,
+exactly: quantitative bounds on fixed-anchor bounded-depth mantissa
+RATIOS are clock data, closed by NT. It does not erase the absolute
+orbit value — x_{k_1}/x_{k_0} = AP is a ratio identity, and distinct
+realizers of one cylinder share the word and A while their absolute
+endpoints differ — and no exhaustiveness lemma over a defined
+candidate-datum class is proved (see the verification record). The
+Archimedean stabilization of the least representatives r_N is the
+height coordinate the counting fence's no-free-lunch step identifies —
+w is the parity word of a fixed nonnegative integer n iff r_N = n for
+all large N — a distinguished surviving datum, not a proved sole one.
+The one word-level mechanism on this ladder for forcing it —
+consecutive-repetition arithmetic
 ([[spine_potential/L528_g2_prime_top_density_kill/leads/repetition_length_rigidity/_index|repetition_length_rigidity]])
 — is itself fence-crossed at word level (the law-affordable member c
 on that page), so a bridge must consume the stabilization datum
@@ -190,8 +204,12 @@ Fractions on real orbits, with a dropped-factor mutation tooth.
 
 The L34 constant-stride ghost has the all-one word, so
 A(N) = (3/2)^N → infinity and for every fixed W its tame set is finite
-— last tame time exactly floor(W/(log2(3)-1)) (exact boundary algebra;
-re-witnessed in the evidence leg at widths 0-8). The ghost SATISFIES
+— for W >= 1 the last tame time is exactly floor(W/(log2(3)-1)), and
+at W = 0 the tame set is EMPTY (3^N > 2^N for every N >= 1), so it
+has no last element; the uniform form is max(T_W ∪ {0}) =
+floor(W/(log2(3)-1)) (exact boundary algebra; re-witnessed in the
+evidence leg at widths 1-8 — the leg's width-0 row records a sentinel
+0, not a member). The ghost SATISFIES
 NT. No amount of further FLOOR-side machinery can discharge the ghost
 duty: the whole burden of ghost-separation rests on exact plus
 integrality — integer parity and the cleared 3x+1 step, which the ghost
@@ -208,6 +226,32 @@ the sign-transformed divergence-only analogue is unknown, and the
 twin's cycles refute only the unrestricted mirror FLOOR analogue, which
 is not the statement. Any mechanism proposed against PF-H2-minus still
 owes the twin test at its own site.
+
+## Verification record (4.11)
+
+Adjudicated **refuted-as-stated** at the 4.11 REVIEW on the report of
+verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7); this page
+is repaired to the surviving core. Defects found:
+
+- the instrument-shape theorem's equivalences were false — currency
+  domination is not necessary (block-regrouping countermodel),
+  currency divergence is not equivalent to non-summable cell mass
+  (dominated-series countermodel), and non-summable mass does not
+  force order-2^j occupancy infinitely often (n_j = ceil(2^j/j));
+- the exhaustive datum-collapse table ("exactly three candidates, one
+  sole survivor") asserted an exhaustiveness no cited row proves, and
+  its mantissa/clock consequence omitted the load-bearing fixed-anchor
+  quantifier;
+- the width-zero ghost law was false as stated: T_0 is empty and has
+  no last element, and the committed ghost leg records a sentinel 0
+  there rather than a member.
+
+Survives: the PF-H2-minus ⟺ L528 equivalence on L683 + L325(e); the
+exact two-sided mantissa/clock bound and its fixed-anchor NT
+consequence; the (PACKAGE) filing rule; the ghost's finiteness and
+positive-width boundary law. All three frozen evidence legs reran
+byte-identically for the steward — the defects were in asserted
+inference and wording, not stale output.
 
 ## The transfer consumption: the residual as one firing statement
 
@@ -230,8 +274,10 @@ intermediary and losslessly:
 > firing condition at every K, so exclusion at one K refutes
 > realization; realization is equivalent to the least cylinder
 > representatives (r_N) stabilizing at the realizer, so the exclusion
-> conclusion lands exactly on the datum table's sole survivor above —
-> Archimedean stabilization of (r_N) — as its negation. Backward: a
+> conclusion lands exactly on the distinguished surviving datum above —
+> Archimedean stabilization of (r_N) — as its negation (the closure
+> consumes only realization ⟺ stabilization of (r_N), never soleness
+> of the datum). Backward: a
 > counterexample to PF-H2-minus is an actual orbit whose envelope
 > satisfies the firing condition at every K.
 

@@ -1,0 +1,10 @@
+[PASS] frozen L582 metadata says proved/tier 0 and depends only on L260
+[PASS] frozen L260(T1) metadata says proved/tier 2
+[PASS] L582 proof exposes branch-sufficiency and D3-tail steps
+[PASS] primitive-root proper-divisor tests for O=1..6
+[PASS] residue-first parity-cylinder bijection for N=1..6
+[FAIL] affine-composition carry agrees with printed sum on 120 words: N=1, word=1, sum=1, composed=2
+[PASS] BSGS congruence gives a positive exact integer completion for every word
+[PASS] true T prefix matches word, L260 residue, and power-of-two endpoint
+[PASS] closed-form infinite tail leaves every finite D3/pd certificate unchanged
+L582 ATTACK HARNESS FAILED: 1/9 grouped checks

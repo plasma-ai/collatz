@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:07:54Z
-updated: 2026-07-31T00:00:54Z
+updated: 2026-08-01T11:42:29Z
 ---
 
 # memory
@@ -20,9 +20,13 @@ reason, and the audited-state fingerprint appended after all writes.
 the out-of-sample trap on structurally correlated rungs, and the
 local gate conventions that bit once.
 
-[[state|state]]: Current position of the keyhole mission: Phase 2 opened with the tape
-bridge kernelized, Phase 1's Zone-II question settled negatively with
-the surviving head-count question routed out, and the open duties and
-watch items for the next iteration.
+[[state|state]]: Keyhole position: WIND-DOWN 2E4E09B6 BINDING; root DRAINED at
+138.4; the drain closeout is DELIVERED. 156.2 graded the scout
+intake (audit SURVIVED): bridge/confinement convergence
+CORROBORATED; EP card repaired (constants + min-junction formula,
+V=0 witness upheld, cofinal H2_V ruling); WTM survived, source
+package repaired; truncation + both 159.1 blocks at standing; A1
+ruled discharged unconditionally. Remaining at COMMIT: gates,
+DRAINED radio, routing notes, finish.
 
 ***

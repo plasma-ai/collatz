@@ -10,99 +10,118 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:50:05Z
-updated: 2026-07-31T01:40:00Z
+updated: 2026-07-31T22:07:25Z
 ---
 
 # compass
 
+**SUPERSEDED BY THE WIND-DOWN ORDER (2E4E09B6).** The cadence and the
+concentration question are suspended under the drain; the position
+reading of record is the estate map at `helm/chart.md` (project wiki),
+which carries the three-kill state, the ranked open questions, and the
+corrected #1 row (the NSP witness bar's 2-adic re-pose — carry page
+§7.3 the source of record). This page resumes only on the sponsor's
+re-launch; the reading below predates the drain.
+
 ## Reading of record
 
-Inputs: the deck's transfer-ladder repair wave (five lots repaired at
-surviving strength; the categorical post-FLOOR residual fence REFUTED
-— family→member conflation, counterexample = the counting fence's own
-period-11 witness; corrected CAP eventual-only; audit SURVIVED),
-`mechanism_reach_ceiling` (rate ceiling K₀ ≥ 3 at every admissible
-rate; firing window M < (2^{K₀}+1)/h₁ — candidate, deck chain), g1's
-3.12 entropy chain (coding law: constructive dimension d > 0 ⟹ no
-integer realization; THEOREM C-DER: an explicit COMPUTABLE
-zero-effective-dimension positive-entropy TIF* branch, conditional on
-THEOREM N's package — all candidate, its chain), the kill spot-audit
-(5/5 kill-sound, false-kill rate 0/5 — the refutation machinery is
-calibrated), g2p's 4.12 (orbit-cardinality kill generalized to 171
-patterns; PP-COS-ESC reduced to one order lower bound at 3^Δ − 2^S —
-its chain), the scout's 24.11 grade (the measure-zero-ceiling lens
-gate; the entropy_frontier_curve coordinate; digit_prod_unification),
-port's L601 tape-bridge kernelization (charter conjecture now
-kernel-stated on parity words, author-recorded).
+Inputs: the deck's band-deficit partition + pd-shadow dichotomy (filed on
+L528's ladder, all candidate/tier 0 own chain — the bridge's N1/R2 deficit
+read exactly in L647's coordinates; THEOREMs B/C: bounded runs or bounded
+pd gaps force archimedean immunity; THEOREM S: the sparse stratum holds
+immune words too; the RULING: on corner words the channel's kill set is
+exactly the super-critical ones, so every route through the partition
+carries a non-archimedean obligation on a non-empty class), the door
+program's first surviving instrument family (doubled-pair Mahler package,
+own-chain CONVERGE survived; THEOREM NT: for every integer Mahler grammar
+the 2-adic one-point pinch closes unconditionally — ratio ceiling 2 >
+log2 3, no theta*-style escape strip; obstruction moved to the grammar/
+COLLAPSE step), L683 BOOKED tier 2 (kernel triple + fidelity-confirmed),
+kernel's L325 stage-1 core surviving its clean-clone gate (own chain),
+g1's afs realized-factor candidate (pre-CONVERGE) and g0.scout3's
+universal carry-ladder candidate (ungraded, g0's call).
+Event-driven annotation (not a rewrite; cadence lands next window): the
+deck's confinement_digit_ledger filing sharpens the shared-crux reading
+in both directions at tier 0 — THEOREM G prices the named Mahler genre
+on L528's bounded-gap family at exactly the L260-dead periodic ground
+(the aperiodic bulk escapes the named syntax — a door re-aim input),
+and THEOREM E fixes the L260 defect-floor mechanism's exact endpoint
+(linear-length repetitions and no further; bounded-repetition enemies
+need a genuinely new global input — a pointwise non-stabilisation
+principle for the carry criterion, now the named object on both
+divergence shells); THEOREM D hands g2p the Φ ↔ digit-support
+dictionary unconditional on unit-gap depth-≥2 words. The bridge
+package's first independent cycle was VOIDED by the verify_df_bridge
+isolation breach — the two verify cycles the previous reading waited on
+are now: the replacement bridge steward, and the staged Mahler verify.
 
-**G0 (L526, no nontrivial cycles) — HELD.** No instrument-layer event
-this window; the demand-set/ladder-growth reframing stands as the
-sharp residue, pool verdicts landing on schedule (pool6/pool7 at sea,
-L619 the clean survivor of pool4). The shortest path still runs
-through the corner-integrality ingredient; the 1-heavy-run theorem
-remains the live watch.
+**G0 (L526, no nontrivial cycles) — HELD in length; the kernel path under
+it keeps shortening.** The corner thread stays the sole live route by
+theorem; L619's stage-1 core is landed and the Phase-2 ruling sequences
+the G0 spine behind the G2P lift, whose L325 stage-1 just survived its
+clean-clone gate. Watch: g0.scout3's universal carry-ladder candidate
+would collapse the corner shape layer to displacement-vs-universal-ruler
+if it survives independent audit — a genuine shortening, currently tier 0
+ungraded and g0's to grade.
 
-**G1 (L527, no deep divergence) — SHORTENED again at the instrument
-layer, candidate rung, and the residual is now CONSTRUCTIBLE.** The
-deck's categorical fence is dead — that brick is withdrawn and cannot
-be rebuilt at any admissible rate (mechanism_reach_ceiling, the
-theorem-grade wall). What replaces it is sharper: g1's coding law
-kills every positive-constructive-dimension word individually, and
-C-DER CONSTRUCTS an explicit computable zero-dimension positive-entropy
-branch inside the exact residual — so the enemy class is no longer a
-measure-theoretic haze but a countable, explicitly constructible
-family. The scout's measure-zero-ceiling gate names the design law
-this forces: null-exceptional-set rigidity can never exclude a
-countable enemy family — the missing instrument must price
-DEFINABILITY/CHOICE STRUCTURE (the branch's construction data), not
-measure, not height, not complexity alone. The deck-side bar is
-numerical (kill realizers only up to scale M < (2^{K₀}+1)/h₁, or
-change mechanism); SPI (scratch conjecture, signed lift-state
-storage) is the one mechanism candidate aimed at the residue, with
-g1's computable filler trees as its first-probe words. All candidate
-rung, converts through verification cycles — g1's chain holds ZERO
-independent cycles yet.
+**G1 (L527, no deep divergence) — SHORTENED one conceptual link, at
+tier 0 pending verification.** The prior reading had the gap confined to
+one non-archimedean nonvanishing question with two live shapes. The door
+program's Mahler package is the first sub-critical instrument to survive
+its own chain on exactly that ground, and THEOREM NT closes the genre's
+escape strip unconditionally — so the question sharpens from "find a
+non-archimedean instrument" to "does the cascade grammar of w* (and the
+enemy sub-class) collapse to an integer Mahler grammar?" — a
+schedule-decidable question, bar-legal form. Nothing here is
+independently verified yet: the bridge package's first fresh-context
+cycle (verify_df_bridge) spawns this window; the Mahler package's verify
+is staged behind its filing merge. The path is shorter only if those
+survive.
 
-**G2′ (L528, no bounded-depth divergence) — HELD, aim sharpening on
-its own chain.** The 171-pattern generalization and the one-order
-reduction at 3^Δ − 2^S are g2p's strongest window yet (its chain,
-unaudited); the mod-2 program proceeds on the armed surge with the
-+$4,000 earmark RULED and GATED on the mod-2 door filing (fixed bar +
-priced leaf crews on the two named gaps) — the gate is unmet on disk.
-The scout's digit_prod_unification (RATE ⟺ face; one digit-production
-mint; six gates over the non-anchored buy-list) routes to g2p as
-pincer consolidation, with the f5 verdict binding: the pincer card
-owes its metric before any Padé spend.
+**G2′ (L528, no bounded-depth divergence) — HELD in length; the residual
+is now UNIFIED with G1's, and the archimedean lane is closed.** This
+iteration's product prices the whole deficit channel on the corner class:
+kill set exactly the super-critical words, both gap-strata contain immune
+families, the hybrid route is dead — and on the explicit families the
+surviving obligation is literally L647's Phi_j -> infinity, the same
+non-archimedean question G1 faces (automaton form in z = x+1: v2(z)
+confined to {2,3} forever is impossible for positive integers). The
+honest distance (the aperiodic bulk) did not shrink, but its frontier no
+longer forks: one question now gates both divergence kills on their
+charted families. Kernel half advances: L683 tier 2 booked, L325 stage-1
+survived own-chain.
 
-**Cross-front (the aiming fact).** The seed-integrality address stays
-unanimous, and the entropy thread has made the G1 residual and the
-lens law converge: every front's surviving enemy is now
-structured-but-thin (countable, computable, definable) — instruments
-that price measure or cardinality are spent; instruments that price
-construction data are the frontier. Port's kernel-stated charter
-conjecture on parity words gives the assembly a named kernel surface
-beyond L315.
+**Cross-front (the aiming fact, now a filed theorem-shape).** The design
+law's second half is no longer only a G1 fact: the archimedean species is
+closed on BOTH divergence shells (N1′ on L527; the RULING + THEOREM S on
+L528's corner class), and the non-archimedean nonvanishing question is
+the single named residual on both. The door program's grammar question is
+therefore the fleet's sharpest live crux — its answer moves two kills.
 
-**The assembly (L529 → theorem).** Unchanged at kernel strength
-(L315 plus the horn partition); the L529 master now honestly
-disclaims any held all-shell common instrument ("no held theorem
-currently" — the repair wave's downgrade).
+**The assembly (L529 → theorem).** Strengthened: L315 + the horn
+partition unchanged at kernel strength; L683 now tier 2 (second tier-2 on
+the concentration set); L601's tier-2 gate still blocked on the
+disclosure seam (kernel-lane repair + fresh re-audit owed) — the one open
+seam is still audit-shaped, not mathematical.
 
-**Shorten-question, answered plainly: G1 SHORTENED (the residual
-collapsed from a measure-class to an explicitly constructible
-countable family — candidate rung, g1's chain, converts only through
-independent cycles); G0 HELD; G2′ HELD with the aim sharpening on
-g2p's own chain.** The re-aim this reading fires: the fronts' verify
-wakes should prioritize the entropy chain (M+/coding-law/C-DER) —
-its FIRST independent cycle is the fleet's highest-value verification
-spend; radioed to g1 with the routing batch.
+**Shorten-question, answered plainly: G0 HELD (kernel path under it
+shortened — L325 stage-1); G1 SHORTENED at tier 0 (the Mahler genre
+pinch plus the grammar crux), pending the two verify cycles now armed; G2′
+HELD in length with its residual UNIFIED with G1's — the fleet's open
+ground contracted from two independent questions to one question plus a
+grammar decision.** No filed map is shorter than this reading; the
+band_deficit_partition lead is the new pricing input g2p's map docket
+consumes (radioed at MANAGE).
 
-**Concentration question: none beyond the ruled earmark — argued.**
-L393(a)+(b) at two cycles is RULED (pre-approved +$4,000, gated on
-the door; surge-only until filed — the gate is the concentration
-action in force and it is g2p's to meet). The entropy-residual
-cluster (M+, coding law, C-DER, the de Bruijn branch) is the watch
-candidate: it holds zero independent cycles, so no 3× case can be
-argued yet; its first survived independent cycle re-opens this
-question with real evidence. TIF*/L601 ramp still one cycle. No
-other route deserves 3× its tranche on the current record.
+**Concentration question: NONE NEW this window — argued.** The standing
+sponsor-approved concentration (the L527 realization layer: g1's
+earmark plus the digit-forcing door at 3,000) is exactly where this window's
+evidence points, and the residual unification RAISES its expected value
+(the same spend now serves both divergence kills) without any new
+two-cycle event: the Mahler package holds own-chain survival only, the
+afs candidate is pre-CONVERGE, the carry-ladder candidate is ungraded. No
+route outside the approved concentration deserves 3x on this evidence.
+Next trigger candidates on the board: verify_df_bridge survival (first
+independent cycle on the bridge package), the staged Mahler verify, and
+g1's afs CONVERGE outcome — any survival there starts a two-cycle clock
+under the amended doctrine.

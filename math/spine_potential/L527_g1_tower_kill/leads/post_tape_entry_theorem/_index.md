@@ -141,6 +141,74 @@ V = 1 is thereby realized by CONSTRUCTION, not only by search. Rung of
 the instance: proved (computationally certified, exact integers); rung of
 the mechanism for general V: conditional result (on the no-hijack event).
 
+## The hijack window is finite and linear — elementary derivation + computational evidence
+
+By the run-sequence calculus (on
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]),
+a designed anchor of depth \(D\) whose even exit is at clock \(e\) is pd
+exactly when its clearance is at most \(5D\); so a hijack is a later run
+\((\rho,\Delta)\) with
+\[
+3\Delta-2(\rho-e)>5D .
+\]
+The unconditional ceiling of (W1) bounds any such contribution:
+\(3\Delta\le3\log_2(x_\rho+1)\), so with
+\[
+\Gamma_k=3\log_2(x_k+1)-2k
+\]
+the contribution is at most \(\Gamma_\rho+2e\).  An odd step moves
+\(\Gamma\) by \(3\log_23-5<0\) and an even step by \(1-3\log_23<0\), so
+\(\Gamma\) is strictly decreasing.
+
+> **Window bound (elementary).** Let \(W\) be the least offset with
+> \(3\log_2(x_{e+W}+1)-2W<5D\).  Then no run at offset \(\ge W\) can
+> hijack the designed anchor, so the no-hijack event is decided by the
+> finitely many clocks \(e+1,\ldots,e+W-1\).
+
+**Proof.** For \(\rho\ge e+W\) the ceiling contribution is
+\(\Gamma_\rho+2e\le\Gamma_{e+W}+2e<5D\) by monotonicity, and the true
+contribution never exceeds the ceiling. \(\square\)
+
+Consequently COROLLARY C is **effective**, not merely conditional: for a
+given member the no-hijack hypothesis is a terminating computation.  It
+does not become cheap — \(q\) is pinned modulo \(2^{3D+3}\), so
+\(\beta=2q\) and the check is exponential in \(V\) — but the obstruction's
+character changes from *unproved* to *decidable in explicit finite time*.
+
+**Measured window.** \(W\approx1.83\,\beta\) at both members where the
+window was measured: \(W=4358\) for \(\beta=2366\) and \(W=64866\) for
+\(\beta=35598\).  The worst actual contribution inside the window is
+\(7\) against the bar \(15\), and \(10\) against \(20\), respectively —
+both attained at offset \(1\), by the designed successor itself.
+
+`evidence/util/mersenne_witnesses.py` recomputes the full orbit, the
+exact \(D_3\) field, every anchor, pd flag and clearance, the compliant
+prefix, the post-tape count, and the window, for \(n=2^{2366}-1\) and
+\(n=2^{35598}-1\): \(k=2\) at \(V=1\) and \(V=5\) respectively; COROLLARY
+C's recorded relative clocks \(+3,+7,+11\) with \(Q=7,7,0\) reproduced
+exactly; (W2)'s zero-anchor prelude and \(v_2(9^q-1)=3\) confirmed;
+(W3)'s depth \(=D=\lceil(V+7)/3\rceil\) confirmed.
+
+```sh
+timeout 2400 python3 evidence/util/mersenne_witnesses.py
+```
+
+The \(V=7\) member \(2^{360686}-1\) is verified by the streaming two-pass
+\(D_3\) implementation this member needs (`rs_verify.py --cases m7`,
+documented with its command on
+[[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]):
+orbit to first arrival at \(1\) = 3\,117\,945 points, 689\,233 anchors,
+and at \(V=7\) the compliant pd prefix
+\((0,360686,9),(360689,5,13),(360695,5,13)\) with post-tape pair
+\((360689,5,13),(360695,5,13)\) — \(k=2\), and (W3)'s depth
+\(D=\lceil(V+7)/3\rceil=5\) at clock \(2q+3\) confirmed at the third
+member.  No window was computed at \(V=7\).
+
+Fences: the window bound is a statement about where a hijack could occur,
+never that none does; effectiveness is not feasibility (the check is
+exponential in \(V\)); no divergence statement, no H1 progress, L527
+untouched.
+
 ## The localization (where the pivot exactly lives) — proved statement about the proof landscape
 
 By L578(b)'s geometry, a designed anchor's score exceeds the
@@ -151,8 +219,10 @@ orbit is determined, and the only remaining control is log-cost residue
 steering of Lemma S type. Hence, for the whole-history demand:
 
 - the FIRST link is provable at log cost (Theorem W);
-- every SUBSEQUENT link requires (a) the no-hijack event (orbit-specific,
-  unproved), or (b) ceiling dominance at linear word-cost —
+- every SUBSEQUENT link requires (a) the no-hijack event (orbit-specific
+  and unproved, but decidable: by the window bound above it is a finite
+  check over \(O(\beta)\) clocks, at cost exponential in \(V\)), or (b)
+  ceiling dominance at linear word-cost —
   information-impossible past the horizon on any family, or (c)
   genuinely new control of consecutive-pd data past the seed horizon.
 
@@ -163,6 +233,27 @@ horizon.** Equivalently, the claim-sized repair (stated on
 anchors") reduces to producing that one link. This is the sharpened
 weld-(f) input specification at the finest grain the record reaches, and
 the next instrument should be designed against it.
+
+## The address book (Lemma S at every post-tape clock)
+
+Lemma S is the clock-0 slice of an exact identity: with `c_k := 8C_k +
+2^{k+3} − 3^{O_k}` (always odd — the carry's oddness makes it a 2-adic
+unit) and `u_k := log₉(−c_k·3^{−O_k}) ∈ Z₂`, the checkpoint depth at
+post-tape clock `k` is `depth_k = v₂(q − u_k) − k` exactly (`k = 0`
+gives `c₀ = 7`, `u₀ = u*`). The addresses nest (`u_k ≡ q mod 2^k` on
+the realized word, `u_k → q` 2-adically) and are rigid: constant along
+an odd run, stepping by exactly bit `j` at an even letter `j` — the
+depth staircase is the excess of the seed's convergence to its own
+address stream over the forced rate, and `depth` measures 2-adic
+proximity of the orbit to the `−1`-ray through its own word. Seed-free
+form: for any positive seed with word data `(O_N, C_N)`, the shifted
+residues `ν_N = −(C_N + 2^N)·3^{−O_N}` satisfy `depth_N = v₂(n − ν_N) −
+N` with the same rigidity. Consequence for gauge questions on this
+family: `q mod 2^H ⟷ post-tape words of length H` is a bijection (the
+`9^q` subgroup structure composed with the Terras level bijection), so
+depth is priced at one seed-length doubling per bit — the
+[[spine_potential/L527_g1_tower_kill/leads/compactified_sag_gauge/_index|sag gauge]]
+carries the closure this buys.
 
 ## Relation to standing objects
 
@@ -181,6 +272,21 @@ the next instrument should be designed against it.
   collapse recorded there: CG(V) ⟺ threshold clause), and the
   quantifier's finite slices are realizable link-by-link except at
   exactly one place.
+- The source-to-entry composition, including the THEOREM-W-compatible
+  mod-27 transport and the exact open whole-history selection interface,
+  is recorded on
+  [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system]]'s
+  **COMPOSE C1** section.  That conditional composition consumes L600
+  THEOREM 1/2, LEMMA C, and the CLEARANCE FENCE at tier 0; their
+  verification debt is load-bearing there.
+- The k = 2 frontier of record lives on
+  [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate]]
+  (the complete finite certificate, the demand laws, the exhaustive
+  least-witness frontier) and
+  [[spine_potential/L527_g1_tower_kill/leads/rooted_growth_certificate/_index|rooted_growth_certificate]]
+  (exact rooted witnesses through threshold 25, the rooted-path
+  implications, and the count-to-size crossing naming the exact count
+  needed to cross the tape horizon).
 - Novelty honesty: v_2(9^t − 1) = 3 + v_2(t) and the cyclic structure of
   units mod 2^m are classical; Theorem W's assembly (steered exit depth ⟹
   per-V compliant whole-history entry on a zero-prelude family) is

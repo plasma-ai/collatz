@@ -286,3 +286,181 @@ mid-iteration commit that includes today's weld output/ snapshot refresh
 (stale pre-correction bytes repaired at REVIEW) or the steward grades
 incoherent bytes. all_low_endpoint_transport package waits for the NEXT
 wave (docket discipline).
+
+## 5.15 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $4 | $8.10 | over: ten-child parent merge + fleet-wide reflint red found/repaired + residue sweep — heavy-merge PREPAREs price $8 |
+| SYNC | $0.5 | $0.59 | on target |
+| PLAN | $5 | $5.75 | on target (grading five lots from a 1,153-line report + plan) |
+| ATTACK | $16 ± 6 | $8.46 | under band bottom AGAIN with full product (six reproductions, corrected-equality proof, census, witness). Verification/repair attacks on agent-claude/model-null: price $9 ± 4; keep $12 ± 6 only for fresh theorem-staging |
+| CONVERGE | $25 ± 10 | $13.45 | under band bottom while ADDING two proved lemmas + the route-pricing sketch — verification of an honest repair chain is cheap; price repair-wave CONVERGE $15 ± 6 |
+| RESOLVE | $22 ± 8 | $24.91 | in band, top half: third implementation (90/90) + 13-file byte-ready staging + own consumer sweep + run-green proof on merged trees |
+| REVIEW | $25 ± 8 | ~$15 (in flight) | audit + filing from staging (cheap when staging is byte-ready) + battery + folds |
+| MANAGE | $10 | pending | wave-3 spawn battery + weld census/retire + scout ruling |
+| COMMIT | $6 | pending | outbox + 3 drafted radios |
+| **Envelope** | **~$113 ± 30** | **~$85–90 projected** | under: the repair-surface CONVERGE/RESOLVE band ($45±15) did NOT apply — that band is for verification-opens-obstruction-theorem-space surfaces (5.13), not for consuming an already-verified defect list; the distinction is the docket's provenance |
+
+Spawn ledger: verify_weld_wave_2 DELIVERED mid-iteration ($63.43 of $150
+per cost breakdown; verdicts BEDB1A80, grading 5.16 PLAN from report
+bytes at commit c4b104a9); census+retire at this MANAGE. wave-3 steward
+$150 spawns at THIS MANAGE pinned to REVIEW's mid-iteration filing
+commit — docket A′/D′/E′ (today's repairs) + F (all_low_endpoint_transport,
+held since 5.14). Mints stay HELD until wave-3 re-verifies.
+
+## 5.16 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | $3.5 | ~$3.5 | two-merge lap; on target |
+| SYNC | $0.9 | $0.90 | two reads + ack; on target |
+| PLAN | ~$6 | ~$6.4 | 872-line report read whole + staged-artifact recon; on target |
+| ATTACK | $14 ± 7 | ~$21 (by budget delta) | top of band+ on REAL work: the counterexample construction (the pose's own closure refuted honestly), (VII″) staging, two repair packages, 60-file canonical staging with rebuild proof — the "either exit" branch of the pose is the expensive branch; price $18 ± 8 when a pose's item is prove-or-refute on fresh construction space |
+| CONVERGE | $20 ± 8 | ~$26 | over midpoint CARRYING the problem: N0–N5 authored (the κ-law lead finding, carry price, compression lemma, all-ones bound, two-witness cross-check, Δ≤3 triangle kill) + full independent re-derivations; the recurring shape — when verification opens obstruction-theorem space the overrun IS the product |
+| RESOLVE | $25 ± 10 | ~$25 | in band: full-depth walks ×8, four precision fixes + the (IX)(d) vacuity catch, 63-file staging with manifest + diffs, all legs green from staged paths |
+| REVIEW | $18 ± 8 | ~$15–20 (in flight) | audit (own algebra + fresh re-run) + filing was byte-copy per manifest + battery |
+| MANAGE | $10 | pending | wave-3 census + scout ruling |
+| COMMIT | $6 | pending | outbox + 2 drafted radios |
+| **Envelope** | **~$103 (78–135)** | **~$105–115 projected** | inside band; the counterexample branch cost roughly what the theorem branch would have — the pose's two-exit design priced correctly |
+
+Spawn ledger: none fired (as planned). verify_wave3 active (~$3–4/$150 at
+PREPARE). Wave-5 verify steward held ~$150 for 5.17 (pin post-filing);
+docket grew: (VII‴)+(IX) package joins the weld/mingap repairs + PERTIF
+second cycle (root's routing call).
+
+## 5.17 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$8 | $4.12 | under: the 198k-insertion parent merge was mechanical (no conflicts); heavy-merge PREPAREs price $8 only when reconciliation is real |
+| SYNC | $0.5 | $0.57 | on target |
+| PLAN | ~$7 | $7.73 | on target (702-line report whole + two routing radios + reconciliation) |
+| ATTACK | $18 ± 8 | $10.16 | in band, low half — the kill branch was the CHEAP branch this time: the structural collapse is three lines of algebra; the spend went to the probe driver + 18-target staging. Keep $18 ± 8 for prove-or-refute on fresh construction space; the two-exit design cannot predict which exit is expensive |
+| CONVERGE | $20 ± 8 | $10.85 | under band bottom while ADDING the §6 dichotomy (the recurring shape: verification-opens-obstruction-theorem-space runs cheap on this config); price verification-of-honest-kill CONVERGE $14 ± 6 |
+| RESOLVE | $22 ± 8 | $22.38 | dead center: full-depth walks ×8 + 21-target merged staging + 330-check audit + corpus-shaped rewrites |
+| REVIEW | $18 ± 8 | ~$14–18 (in flight) | audit (own algebra + hand instance + fresh staged re-run) + 21-target byte-copy filing + battery + folds |
+| MANAGE | $12 | pending | wave-5 spawn battery + all-terminal census + scout ruling |
+| COMMIT | $6 | pending | outbox + two drafted radios |
+| **Envelope** | **~$112 (85–145)** | **~$95–100 projected** | inside band, low half — the kill exit spared the statement-work spend the confirm exit would have bought |
+
+Spawn ledger: none fired at this seat; wave-5 verify steward ($150,
+four-lot docket + RESOLVE's hecke-package recommendation) spawns at THIS
+MANAGE, pin = REVIEW's mid-iteration filing commit. Outstanding child
+caps: none (all 11 terminal).
+
+## 5.18 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$5 | $3.72 | under: heavy parent merge but zero conflicts — mechanical again |
+| SYNC | $0.5 | $0.52 | on target |
+| PLAN | ~$7 | $7.34 | on target — includes the venue-check web work (the check itself ~$1.5 of it) |
+| ATTACK | $18 ± 8 | $18.30 | dead center (plus one UNPRICED failed invocation, agent error exit 143, 8 min — no artifact loss, retry clean) |
+| CONVERGE | $14 ± 6 | $20.94 | ~$1 over band top, carrying the problem further: the seat AUTHORED the closure package (lead finding) beyond verification — the 5.17 "verification-opens-theorem-space" shape again, this time expensive-side; keep $14 ± 6 for pure verification, expect the top when the record invites new work |
+| RESOLVE | $22 ± 8 | $22.14 | dead center: 21 full-depth walks + D1–D4 + Lemma H/excursion flight + staging |
+| REVIEW | $18 ± 8 | ~$14–16 (in flight) | audit (hand chain walk + fresh leg re-run) + 2-package filing + 36-leg battery + folds |
+| MANAGE | $10 | pending | census + scout ruling + 13F5D9E0 consumption |
+| COMMIT | $6 | pending | outbox + root venue-verdict radio + g2p adoption radio |
+| **Envelope** | **~$100 (75–135)** | **~$105–110 projected** | inside band; the two-exit design priced correctly a third time |
+
+Spawn ledger: none fired (as planned, §5). verify_wave5 active
+($2.48/$150 at PREPARE census; verdicts not landed by REVIEW close).
+Next-wave note: 13F5D9E0's pooled second-cycle steward + the (xiii)/(xiv)
+candidates share the same gate — price ONE pooled docket at 5.19/5.20
+MANAGE when the wave5 verdicts land (4–6 claim economics).
+
+5.18 actuals recorded at COMMIT: REVIEW $14.23 (under band — the audit
+was a clean-win read; the battery moved to MANAGE), MANAGE $25.19 (vs $10
+priced — the overrun IS the REVIEW-boundary recovery: the 36-leg battery
+held in-turn plus sweep plus fingerprint; not census growth), COMMIT ~$8.
+Own-thread envelope ≈ $120 vs ~$100 priced — the divergence is the
+boundary incident, recorded in the census note; price MANAGE $10 still,
+and price the battery into whichever seat HOLDS it in-turn.
+
+## 5.19 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $3.32 | on target (heavy parent merge, one link-row reconcile) |
+| SYNC | $0.5 | $0.51 | on target |
+| PLAN | ~$9 | $7.62 | on target — includes the web survey + two-paper acquisition |
+| ATTACK | $18 ± 8 | $11.72 | low half of band: the kill exit ran cheap AGAIN (two-exit design pays a fourth time) — a witness-construction kill + 12-part staging at ~2/3 of center |
+| CONVERGE | $14 ± 6 | $11.50 | inside band while AUTHORING the w* construction (the verification-opens-theorem-space shape landed cheap-side this time) |
+| RESOLVE | $22 ± 8 | $18.22 | inside band: full-depth w* walk + repair verification + 27-file byte-final package |
+| REVIEW | $18 ± 8 | ~$15–20 (in flight) | audit (hand re-derivation of all four w* claims + fresh staged-bytes re-run) + package filing + 47-leg battery held in-turn (display-gate foreign-pair waiver + L583 timeout chase inside it) |
+| MANAGE | $14 | pending | census + second-cycle steward spawn battery + scout ruling + 3-lead intake |
+| COMMIT | $6 | pending | outbox + root grading note + fingerprint verify |
+| **Envelope** | **~$105 (80–145)** | **~$92–100 projected** | inside band, low half — third consecutive kill-exit iteration pricing under center |
+
+Spawn ledger: none fired at this seat; the pooled second-cycle steward
+($150, four one-cycle survivors) spawns at THIS MANAGE, pin = REVIEW's
+mid-iteration filing commit. Outstanding child caps: none (all 12 terminal).
+Battery note for future pricing: the touched-legs window vs merge-base with
+`main` now sweeps 47 legs (~30–60 min wall) after the ten-branch parent
+merge — price the battery's wall-clock into REVIEW and start it FIRST.
+
+5.19 actuals recorded at COMMIT: REVIEW $69.61 (vs $18±8 priced — the
+divergence IS the 47-leg battery held in-turn plus the L583
+contention-chase plus the polling to keep the turn alive; depth, not
+decoration — the battery-window note above is the fix: start it FIRST and
+price REVIEW's line to include it), MANAGE $40.44 (vs $14 — the steward
+spawn battery ran THREE times: the four-lot seed, the FE80F4E8-driven
+re-seed to two lots, and the seam-fix verification; the re-seed was the
+correct call caught at $1.15 of child spend, but the full-text-radio
+lesson would have made it one battery). COMMIT ~$11. Own-thread envelope
+≈ $174 vs ~$105 priced — both divergences named, neither padding; next
+plan prices REVIEW ~$35±15 when a full battery rides it and keeps MANAGE
+$14 with the full-text-radio rule now binding.
+
+## 5.20 (recorded at REVIEW, 2026-07-31)
+
+| Line | Priced | Recorded | Note |
+| --- | --- | --- | --- |
+| PREPARE | ~$4 | $3.72 | on target (heavy parent merge, zero conflicts) |
+| SYNC | $0.5 | $0.57 | on target |
+| PLAN | ~$8 | $4.53 | under: face reads + ledger greps ran lean |
+| ATTACK | $20 ± 8 | $10.16 (retry) + one UNPRICED failed invocation (exit 143 at 4,174s — over the step envelope; no cost row recorded for the failed run) | retry landed the full contract at half of center — fifth consecutive kill-exit iteration pricing under center; the failed first attempt is the 5.19 "agent error" species again, now at full step length |
+| CONVERGE | $14 ± 6 | $11.32 | inside band, authoring beyond verification AGAIN (the (I) identification + F3 sweep — the verification-opens-theorem-space shape, cheap side) |
+| RESOLVE | $20 ± 8 | $16.29 | inside band: full-depth walks + one inherited-claim refutation with witness + evidence-shape gap closed + byte-final package |
+| REVIEW | $35 ± 15 | ~$12–18 (in flight) | audit (own hand C2/(IDENT) walks + witness re-derivation + fresh two-driver re-run) + filing + battery ×2 (first aborted on ONE lint dangle in the filed face — fix cost one line; lint staged faces BEFORE filing) + folds |
+| MANAGE | $14 | pending | census + scout re-ruling + verify_cycle2 watch |
+| COMMIT | $6 | pending | outbox + root radio + fingerprint verify |
+| **Envelope** | **~$120 (90–165)** | **~$75–90 projected** | low half — the kill-exit discount compounds when CONVERGE/RESOLVE also land cheap-side |
+
+Spawn ledger: none fired (plan §5 held — 75% rule, reorganization before
+extension). Outstanding child caps: verify_cycle2 $150 ($3.75 at census).
+Battery note confirmed again: 59 touched legs this window (vs merge-base
+with main, inflated by the parent wave) — the battery IS REVIEW's big
+line; it aborted once on a lint issue in the newly filed face, so the
+cheap prevention is `wiki lint --path math` on the staged face BEFORE the
+battery, not after.
+
+## 136.2 (sunit bridge maturation)
+
+Priced (plan §7): iteration total $65–120 own-thread; ATTACK $15–30,
+CONVERGE $10–20, RESOLVE $10–20, REVIEW $15–25, MANAGE $5–10, COMMIT
+$3–6. Recorded: ATTACK $14.43 (activity row; 40.7 min, exit 0);
+session-pool movement PLAN-close → REVIEW-mid ≈ $94 across
+ATTACK+CONVERGE+RESOLVE+REVIEW-so-far — inside the envelope, no
+divergence. CONVERGE and RESOLVE both overran their prose-walk shares
+carrying the problem further (THEOREM ND + the repair merge) — the
+attack-charge species, correctly not padding; next similar maturation
+pose should price CONVERGE at $15–25 when the product carries candidate
+proofs (the audit that "candidate proof awaiting adversarial audit"
+awaits IS the CONVERGE walk, and it is the expensive kind). Spawns: none
+(as priced). verify_wave7 closed COMPLETED at $40.56 of $150 cap.
+
+## 136.3 (grade wave-7 + eighth repair wave; wind-down)
+
+Priced (plan §6): own-thread ~$115 (90–165); ATTACK $18±8, CONVERGE
+$15±6, RESOLVE $15±6, REVIEW $35±15, MANAGE $20±8 (spawn battery),
+COMMIT $6. Recorded: ATTACK $12.04 (retry; first seat died exit 143
+unpriced-row species), CONVERGE ~$11 + $10.82 dead first seat, RESOLVE
+in-band, REVIEW ~$16 projected (battery ran cheap — the compute-kill
+delta was ONE leg + five in-tree re-runs, not a 78-leg sweep). MANAGE
+line: the $20 spawn battery evaporates (wave-8 CANCELLED by p9 order) —
+divergence is the order, not padding. Spawns: NONE (cancelled).
+Envelope lands well under center; the retry deaths (2× exit 143) are
+the recurring "agent error" species, now two iterations running —
+carried in the DRAINED note for the operator.

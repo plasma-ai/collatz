@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-07-30T19:35:45Z
+updated: 2026-08-03T15:14:44Z
 ---
 
 # g1_tower
@@ -278,10 +278,59 @@ and H1 has a 2-adic seed ν(w) with infinitely many nonzero binary
 digits. The single non-positional input is integrality of ν(w) =
 Bernstein's Φ(w); TIF* slices the open half of the
 Bernstein–Lagarias Periodicity Conjecture. A card note collapses
-the hypothesis pair on the integer slice: H1 alone forces
-x_N -> infinity, so L527 is exactly "no positive integer T-orbit
-satisfies H1". An equivalent formulation, never a reduction.
+the hypothesis pair outright: H1 alone forces x_N -> infinity, so
+L527 is exactly "no T-orbit satisfies H1" and TIF*'s hypothesis
+pair DIV* AND H1 may be read as H1 alone — both the divergent and
+the positive qualifiers are redundant. An equivalent formulation,
+never a reduction.
 Map: T.
+
+[[g1_tower/L602_quasi_affine_reach_package/_index|L602_quasi_affine_reach_package/]]: L602 (the quasi-affine reach package): the named theta moves —
+block telescope, Mersenne split, residue regrouping, q-difference
+merge — collapse a positive block schedule onto a finite rational
+combination of Tschakaloff values at one modulus q = 3^A/2^(A+C)
+iff the schedule is eventually affine on each residue class of
+some finite period (Theorem C; the negative face syntactic, never
+a transcendence claim); on that class both cell conditions are
+closed integer criteria in the slopes alone — DIV* iff
+3^A > 2^(A+C), H1 iff sigma*(s) > 0 at every eventually-pd residue
+via L577(E) — and the VW hypothesis is exactly a
+divergence-rate ceiling: the 1-density window
+log_3 2 < rho < 1/(log_2(3)(1-Gamma(ell,0))) of width O(1/ell).
+No irrationality claim on this card: the VW-conditional families
+stay on the source lead. Candidate proof throughout (Lemma A and
+the collapse identity proved, exact algebra). Map: T.
+
+[[g1_tower/L603_collapse_no_cancellation/_index|L603_collapse_no_cancellation/]]: L603 (the collapse no-cancellation theorem): for every positive
+eventually quasi-affine block schedule, the aggregated coefficient
+of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
+the orbit count, unconditionally. Three elementary steps: an orbit
+spans at most two consecutive q-levels; inside a level the 3-adic
+valuations -W_s are pairwise distinct, the c_s = 0 pair combining
+to X_s(1 - 2^(e_s)) != 0; the two-level valuation equation forces
+max_H W - max_L W = -B, impossible. Both point-count levers shut
+(with R2's regrouping direction). The 3-adic half of the
+cancellation equation IS satisfiable on its own — the obstruction
+is positivity of the depth intercepts, not a 3-adic coincidence.
+No irrationality content. Candidate proof. Map: T.
+
+[[g1_tower/L604_toll_transfer_seed_lift/_index|L604_toll_transfer_seed_lift/]]: L604 (the toll-transfer seed-lift law): a parity prefix containing
+1^d 0^g 1^d' at time t pins H = (T^t(M)+1)/2^d to the least toll
+residue r = [3^-d(1-2^g)] mod 2^(g+d'), with exact transfer
+3^(O_t)M = 2^(t+d)(r + k 2^A) - C_t - 2^t, k >= 0, hence the seed
+floor M >= (2^(t+d)r - C_t - 2^t)/3^(O_t). Exact dichotomy: H < 2^g
+iff r < 2^g and k = 0. Inactive gaps contain no adjacent pair
+(d' >= 3). General boundary words replace 2^g-1 by the odd zero
+carry K0(v). Candidate proof. Map: T.
+
+[[g1_tower/L605_toll_selected_subcritical_family/_index|L605_toll_selected_subcritical_family/]]: L605 (toll-selected sub-critical families): for (R,beta)=(4/3,1/4),
+each c in {0,2} and every d_0 >= 24, with gaps g_i in {G_i,G_i+1}
+toll-selected by L604's adjacent-gap lemma, the word
+prod 1^(d_i)0^(g_i) has all anchors pd with Q_i -> infinity (L577's
+TENDING H1), DIV*, sub-critical margin -> +infinity, toll-active
+density one, and least cylinder representatives R_N -> infinity: no
+nonnegative integer realizes it. A family-level kill of two
+engineered words. Candidate proof. Map: T.
 
 [[g1_tower/L610_two_run_hop_ceiling/_index|L610_two_run_hop_ceiling/]]: L610 (the two-run bounded-bank hop ceiling, displayed): every anchor
 hop with both endpoint mantissas <= M has bank length
@@ -325,6 +374,33 @@ L577/L578/L598/L600/L610/L612/L613 statements can force a low bank
 landing. Closes route (i) of L600's trichotomy for bank-level
 conclusions, leaving the seed-bitlength route as the only survivor.
 A no-go; bounds nothing, kills a proof class. Map: T.
+
+[[g1_tower/L696_doubling_ladder_mahler_class/_index|L696_doubling_ladder_mahler_class/]]: L696 (the doubled-pair Mahler class): every constant-gap word
+W_{D,g}=product_m(1^(D2^m)0^g)^2 is aperiodic, H1-TENDING,
+DIV*, strictly sub-critical, and has irrational 2-adic seed by an
+exact one-variable Mahler collapse and L697's degree-one pinch.
+Thus its binary digit support is unbounded.  The g=1 [4/4] proof is
+retained as the first route. Author-recorded tier 0; no novelty claim.
+
+[[g1_tower/L697_degree_one_mahler_pinch/_index|L697_degree_one_mahler_pinch/]]: L697 (the degree-one Mahler pinch): for
+H_g=x^2+2^g x^3+4^g H_g(x^2), the pair
+B=1-2^g x, A=x^2 has exact remainder order 5 and gives an
+elementary two-completion irrationality proof at q=(2/3)^D.  Its
+vanishing-to-denominator ratio is the ceiling 2, certified by 4>3.
+Author-recorded tier 0; no novelty or priority claim.
+
+[[g1_tower/L698_pair_multiplicity_threshold/_index|L698_pair_multiplicity_threshold/]]: L698 (the multiplicity threshold): repeating each geometric run k
+times reaches the bridge's sub-critical region exactly for k>=2,
+equivalently 3^k>2^(k+1); the single-run ladder is super-critical.
+This identifies doubled pairing as the minimal geometric device that
+reaches the digit-forcing door's bar. Author-recorded tier 0.
+
+[[g1_tower/L699_mahler_genre_no_escape_strip/_index|L699_mahler_genre_no_escape_strip/]]: L699 (Mahler genre no-escape-strip): every nonrational integer
+solution H=P+cH(x^s), s>=2, has irrational 2-adic value at
+q=(2/3)^D.  The guaranteed lower bound for the one-point pinch
+ratio tends to 2>log2(3), so margin never obstructs this genre;
+the schedule-side entry condition is finite Mahler-grammar collapse.
+Author-recorded tier 0, with audit and scope fences explicit.
 
 ***
 

@@ -188,33 +188,83 @@ kernel lift, and hostile stress — without deliberation. Sponsor budget grant
 standing: the captain monitors budgets and adds on as needed (additive top-ups
 at judgment; whole-work-unit re-arms).
 
+**The wind-down order — in force, superseding the arming rows below.** Received
+from the operator seat (relay of the sponsor's direction) at
+2026-08-01T03:32:05Z, radio `2E4E09B6`, priority 9, subject "WIND-DOWN ORDER:
+controlled drain to port — finish, file, grade, close out (sponsor-directed)".
+The binding sequence, verbatim:
+
+> WIND-DOWN ORDER (sponsor-directed, campaign-wide, effective now): the fleet is
+> putting into port for repairs and a mid-voyage refit. This is a CONTROLLED
+> DRAIN, not a halt — the object is that everything valuable lands documented
+> before anything stops. BINDING SEQUENCE AT YOUR NODE: (1) NO NEW SPAWNS and NO
+> re-arms from this moment; children currently at sea finish their current
+> docket/iteration and drain the same way. (2) FINISH AND FILE: your in-flight
+> iteration runs to its COMMIT per canon — REVIEW files everything the iteration
+> produced; nothing valuable stays in tmp/ scratch. (3) GRADE THE BACKLOG: every
+> delivered steward report at your front gets its grading/adjudication at your
+> next attached seat — no verdict left ungraded; adoption of keeper legs into
+> evidence/verify/ BEFORE steward seeds strip. (4) CHEAP OWED REPAIRS land now
+> (each has a filed exact shape) … Anything not cheap: document as an OPEN ITEM
+> on the owning page with its exact repair shape and price. (5) CLOSEOUT ENTRY,
+> the most important deliverable: write … a complete estate map — every claim at
+> your front with its tier and one-line status, the ranked open questions with
+> their named walls, where every key artifact lives (pages, harnesses, pins),
+> and a 'start here' paragraph for the next leg of the voyage. The corpus law
+> holds: timeless present-state pages; the past is git's. (6) When your closeout
+> iteration COMMITS, radio the operator (node 'main') with subject 'DRAINED:
+> <your node>' and STOP SPAWNING SEATS — the operator stops your loop at that
+> boundary.
+
+Scope: campaign-wide; no new spawns, no re-arms, no tranche extensions; every
+armed row below reads as historical capacity under this order until the
+sponsor's re-launch; OPEN ITEMS carry shapes and estimates only. The estate map
+of record is `helm/chart.md` (rewritten in place under this order); the DRAINED
+signal rides the root's closeout commit.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
 The armed decomposition (the operator checklist's P6 table is the itemized
 record; caps re-set via `node config set`, confirmed old → new):
 
-| lane                                               | cap (USD)  |
-| -------------------------------------------------- | ---------- |
-| g0 front                                           | 9,200      |
-| g1 front (incl. 6,000 realization earmark)         | 15,000     |
-| g2p front (incl. tranche + released mod-2 earmark) | 13,500     |
-| research (chartroom)                               | 4,500      |
-| scout (crow's nest)                                | 2,496      |
-| steward opening docket #1                          | 150        |
-| root own-deck allowance                            | 3,500      |
-| root verify pool (standing)                        | 2,900      |
-| port-program lane (the keyhole)                    | 5,000      |
-| port scout (sponsor-authorized)                    | 700        |
-| kernel lane (KERNEL-NEXT lifts)                    | 1,500      |
-| digit-forcing door program                         | 3,000      |
-| **armed total (root `--max-cost`)**                | **61,446** |
+| lane                                                         | cap (USD)  |
+| ------------------------------------------------------------ | ---------- |
+| g0 front (sponsor blanket +1,500)                            | 9,200      |
+| g1 front (concentration re-arm; +6,000 realization earmark)  | 15,000     |
+| g2p front (incl. converted tranche + released mod-2 earmark) | 13,500     |
+| research (chartroom)                                         | 4,500      |
+| scout (crow's nest)                                          | 2,496      |
+| steward opening docket #1                                    | 150        |
+| root own-deck allowance                                      | 3,500      |
+| root verify pool (standing)                                  | 3,750      |
+| port-program lane (the keyhole)                              | 5,000      |
+| port scout (sponsor-authorized)                              | 700        |
+| kernel lane (KERNEL-NEXT lifts; Phase-2 (b) extension)       | 2,000      |
+| digit-forcing door program (sponsor-armed, concentration)    | 3,000      |
+| **armed total (root `--max-cost`)**                          | **61,446** |
 
-Tabled, never armed: the re-arm margin (6,900) and the captain's reserve (50,354
-— the remainder, up to the ceiling). Re-arms price the remainder above the last
-exit spend, never at or below it; scout re-arms in whole priced iterations;
-manager closeouts priced backward from the closeout. The port-program lane's
-pre-charter (~2,500) is payable from the margin only on its arming triggers.
+The front rows and the root total above are reconciled to the live registry
+read-backs (`fractal node list` caps; root `config.json` max_cost) — the
+sponsor's concentration approval (33CB3FC3 approved in full, send 6431FFE8: g1
+9,000 → 15,000 with +6,000 earmarked to the realization lane; the root door
+program 3,000 armed; g0 7,700 → 9,200 under the blanket; root 50,246 → 61,446)
+executed captain-side, with the kernel Phase-2 extension (1,500 → 2,000) and the
+three fidelity/regrade stewards (450, drawn from the verify pool, raising its
+standing row 3,300 → 3,750) executed first-mate-side via `node config set`.
+RESIDUAL FOR THE CAPTAIN'S TRUE-UP: the row-sum reads 62,796 — 1,350 above the
+armed root cap — the prior 400 verify-pool margin draw plus the 450 steward wave
+plus the 500 kernel extension, all drawn from the tabled re-arm margin; whether
+those draws ride inside lane rows or the margin note is the captain's pen to
+fix. First-mate clerking only beyond the named `node config set` executions.
+
+Tabled, never armed: the re-arm margin (6,500 — 400 drawn to the verify pool
+under the KERNEL-NEXT policy, the two-cycle survivor fidelity audits) and the
+captain's reserve (the remainder, up to the ceiling). Re-arms price the
+remainder above the last exit spend, never at or below it; scout re-arms in
+whole priced iterations; manager closeouts priced backward from the closeout.
+The port-program lane's pre-charter (~2,500) is payable from the margin only on
+its arming triggers.
 
 ## Position
 

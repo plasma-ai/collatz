@@ -37,6 +37,18 @@ floor/pinch transfer whose corrected cap law is carried by
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision]].
 Nothing here closes L527, L528, or L529, and no tier motion is proposed.
 
+**Adoption (owning front).** Adopted onto this ladder after an
+owning-front read: both theorems walked (the K = 1, 2 propagation
+failures anchored at 9 < 16; the Morse–Hedlund lower edge and the
+window crossing at M·h_1 = 2^{K_0} + 1), and the evidence leg re-run
+green from home (19 legs, exit 0). Consumed as the reach fence on the
+[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+demand-law flank: any post-FLOOR residual discharge on this mechanism
+owes an absolute realizer-scale bound M < (2^{K_0(gamma,h)} + 1)/h_1 —
+the numerical bar the corrected (eventual-only) cap law leaves
+standing. Tier unchanged; the adoption is a ranking act, never a
+warrant.
+
 ## Setting
 
 The carrier's corrected cap law reads: if `Phi(n) >= 2^{gamma n}` and
@@ -87,7 +99,9 @@ indices at realistic rates, not an unpriced remainder.
 
 > Let `w` be aperiodic with `p_w(K) >= 2^{hK}`, let `Phi(N) = M * H*_w(N) + 1`
 > satisfy `Phi(n) >= 2^{gamma n}`, and put `h_1 = H*_w(2) > 0`. Then every firing
-> index `K` satisfies
+> index `K` satisfies `2^K + 1 > M * h_1` — displayed, on the real domain
+> `M * h_1 > 1` (the fence the log needs; when `M * h_1 <= 1` the lower edge
+> is vacuous and constrains nothing),
 > ```
 > log2(M * h_1 - 1)  <  K  <  K_0(gamma, h),
 > ```

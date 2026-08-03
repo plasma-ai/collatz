@@ -103,13 +103,19 @@ power savings inside a digit-constrained set of density x^{log 9/log 10} — by
 the Hardy-Littlewood circle method driven by the Fourier structure of
 digit-restricted sets. The strongest supply-not-packing template for far-band
 counting of digit-constrained survivors at density x^c: the theorem shape wanted
-by both
+by three obligations of the g2 front --
 [[g2_divergence/L393_exact_factorization/doors/two_band_residual/_index|L393's
 two-band-residual door, whose obstruction O1 is a far-band supply theorem at any
-exponent c < 1 -- beaten below capacity by supply, not per-block packing]] and
+exponent c < 1 -- beaten below capacity by supply, not per-block packing]],
 [[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|L565's
-up-window-tail door, which states the two doors want the same theorem]].
-Prospective -- neither door names Maynard.
+up-window-tail door, which states the two doors want the same theorem]], and
+[[g2_divergence/L568_coset_minimum_reduction/leads/digit_fibre_count_estimate/_index|L568's
+digit-fibre-count lead, where the periodic core needs an upper bound on a
+digit-restricted fibre count]]. The direction splits: the two doors want the
+hard lower-bound half (supply -- many digit-constrained survivors, the direction
+the full circle method exists for), the lead the easy upper-bound / major-arc
+half of the same decomposition. Prospective -- the three pages name the shared
+template, and nothing yet consumes an estimate from the paper.
 
 ### kowalski_2024_exponential_sums_small_subgroups.pdf
 

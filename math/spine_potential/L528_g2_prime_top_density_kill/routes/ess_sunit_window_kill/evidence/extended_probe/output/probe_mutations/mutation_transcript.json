@@ -1,0 +1,72 @@
+[
+  {
+    "mutation": "baseline_k_cap_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "bounded_b_max_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "joint_signed_point_budget_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "window_extra_bits_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "small_threshold_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "large_conductor_alert_bits_plus_one",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "per_sign_removed",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "chain_head_rule_reversed",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "known_identity_corrupted",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  },
+  {
+    "mutation": "fake_large_recurrence",
+    "rejected": true,
+    "returncode": 1,
+    "stderr": "PROBE FAILED: probe fixture differs from the pre-registered canonical sweep\n",
+    "stdout": ""
+  }
+]

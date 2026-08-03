@@ -7,9 +7,12 @@ desc: |
   corner-vs-box wall and L84's P_L(c) ask are the F_p read;
   windowed minima and L561's kernel leg the g2 read. L85's ray
   primes are the prime factors of D = |2^A - 3^K|; pricing and
-  dead ground transport; itinerary, (d,T)-parity, d | K are
-  unconsumed conditioning. One mechanism pays both. Tier-0
-  lead material.
+  dead ground transport; itinerary, (d,T)-parity, d | K are the
+  conditioning, tested vacuous at the smooth-index rung (84,53)
+  where d = 1 at every ray prime, live only where d > 1. The
+  per-prime position product law itself is verified exactly
+  there (index 4). One mechanism pays both. Tier-0 lead
+  material.
 tags: []
 sources: []
 status: open
@@ -145,3 +148,26 @@ both tests come back structureless -- no F_p dual, and itinerary
 conditioning moves nothing on the windowed minima -- the
 convergence is taxonomy, not transport, and the lead dies as a
 navigation note.
+
+**Executed itinerary test (one rung, exact).**  At (84,53),
+D = 3^53 - 2^84 with ray primes {11, 467, 11979433, 657030219467},
+computed exactly with certified local orders, full Pohlig-Hellman
+local dlogs, and generalized-CRT reconstruction of every global
+dlog on 1 <= y <= 4096: the per-prime position transport itself
+holds -- the product of local order groups has index exactly 4
+over the diagonal global position image (686 locally admissible
+values, 238 with compatible global positions, 448 rejected by
+position compatibility) -- but the strict L85 conditioning is
+identically vacuous at this rung: 3 lies in <2> at all four ray
+primes, so d = [<2,3>:<2>] = 1 everywhere, every deterministic
+itinerary class is 0, and the fixed prime tags do not vary with
+y; all 238 observed positions occupy a single (d,T) feature
+cell.  Global-dlog parity happens to split the 89 odd diagonal
+values 44/45, but that is not the named (d,T) conditioning.  So
+the itinerary leg of the kill test is settled structureless at
+smooth-index rungs BY VACUITY -- d = 1 leaves it nothing to
+condition on -- and retains content only at rungs with d > 1;
+the F_p carry-dual test remains unrun, and the conjunctive kill
+has not fired.  The transport identity's survival is the
+positive half: what the convergence still owes is a rung with
+nontrivial d, or the dual test.

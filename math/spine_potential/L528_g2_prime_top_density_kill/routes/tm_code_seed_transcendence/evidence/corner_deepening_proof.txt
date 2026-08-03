@@ -1,0 +1,188 @@
+# Candidate all-k corner lemma and notation audit
+
+Tier-0 lead evidence only. The argument below appears complete, but it has not
+received an independent fresh-context audit. It proves a single Mahler value's
+irrationality and is non-promotable subclass ground even if correct.
+
+## Definition audit: the filed route prose names the wrong series
+
+Let `t_n` be the 0/1 Thue–Morse sequence, `t_0=0`, and put
+
+`F(z)=Σ_(n≥0) t_n z^n`.
+
+This is the function used by both filed evidence drivers. Its functional
+equation is
+
+`F(z)=(1−z)F(z^2)+z/(1−z^2)`.
+
+The route page instead displays
+
+`G(z)=Σ_(j≥0) z^(2^j) Π_(i<j)(1−z^(2^i))`
+
+and writes `G(z)=z+(1−z)G(z^2)`. That displayed `G` is not `F`: the
+coefficient of `z^3` is `−1` in `G` and `0` in `F`. Indeed, telescoping gives
+
+`G(z)=1−Π_(i≥0)(1−z^(2^i))=2F(z)−z/(1−z)`.
+
+Thus the route's evidence and denominator mechanism use the standard 0/1
+series `F`; the product-sum definition in the prose must be corrected rather
+than imported into the proof below.
+
+## Candidate theorem
+
+Let `μ=256/243`. For the standard 0/1 Thue–Morse series `F`, define the
+Mahler iterates
+
+`F(z)=A_k(z)F(z^(2^k))+B_k(z)`,
+
+where
+
+`A_k(z)=Π_(i<k)(1−z^(2^i))` and
+`B_k(z)=Σ_(i<k) A_i(z)z^(2^i)/(1−z^(2^(i+1)))`.
+
+For every `k≥1`, with `m=2^(k−1)`,
+
+`den(B_k(μ))=13(243^m+256^m)`
+
+in lowest terms and
+
+`v_2(F(μ)−B_k(μ))=16m`.
+
+Consequently `F(256/243)∉Q` in `Q_2`.
+
+## 1. Algebraic one-level collapse for every k
+
+For a power of two `q`, write
+
+`T_q(z)=Σ_(0≤n<q)t_n z^n`,  `S_q(z)=Σ_(0≤n<q)z^n`.
+
+The sign polynomial is
+
+`A_k(z)=Σ_(n<2^k)(−1)^(t_n)z^n=S_(2^k)(z)−2T_(2^k)(z)`.
+
+Writing `B_k=C_k/(1−z^(2^k))`, the recurrence obtained from the displayed
+sum for `B_k` is
+
+`C_1=z`,
+`C_(k+1)=C_k(1+z^(2^k))+A_k z^(2^k)`.
+
+The Thue–Morse complement rule on the second half gives
+
+`T_(2q)=T_q+z^q(S_q−T_q)`.
+
+Substitution shows inductively that `C_k=T_(2^k)` exactly. Now take
+`q=2m=2^k`. A second use of the complement rule yields
+
+`T_(2m)=(1−z^m)T_m+z^m S_m`.
+
+Since `(1−z)S_m=1−z^m`,
+
+`(1−z)T_(2m)=(1−z^m)((1−z)T_m+z^m)`.
+
+Therefore, with the integer polynomial
+
+`D_k(z)=(1−z)T_m(z)+z^m`,
+
+one has the all-`k` identity
+
+`B_k(z)=D_k(z)/((1−z)(1+z^m))`.                 (1)
+
+This is the residue-pairing collapse without a finite extrapolation.
+
+## 2. The evaluated denominator is already reduced
+
+Put `a=256`, `b=243`, and `δ=a−b=13`. Since `deg D_k≤m`, define the
+homogenized integer
+
+`P_k=b^m D_k(a/b)`.
+
+Equation (1) gives
+
+`B_k(a/b)=−bP_k/[δ(a^m+b^m)]`.                 (2)
+
+First, `b` is coprime to the denominator in (2). Also `D_k(1)=1`, so modulo
+`δ` one has `P_k≡b^m`, whence `gcd(P_k,δ)=1`.
+
+It remains to exclude a common prime divisor `ell` of `P_k` and
+`a^m+b^m`. The latter number is odd, and `ell` does not divide `b`. In
+`F_ell`, let `ζ=a/b`. Then `ζ^m=−1`. Because `2m` is a power of two and
+`ζ^m≠1`, the multiplicative order of `ζ` is exactly `2m`; in particular
+`ζ≠1` and every factor of
+
+`A_(k−1)(ζ)=Π_(i<k−1)(1−ζ^(2^i))`
+
+is nonzero. Since `S_m=(1−z^m)/(1−z)` and
+`T_m=(S_m−A_(k−1))/2`, evaluation at `ζ` gives
+
+`D_k(ζ)=−1+(1−ζ)T_m(ζ)=−(1−ζ)A_(k−1)(ζ)/2 ≠ 0`.
+
+Here division by 2 is legal because `ell` is odd. But
+`P_k≡b^mD_k(ζ) (mod ell)`, contradicting `ell|P_k`. Thus
+`gcd(P_k,a^m+b^m)=1`, so (2) is reduced and its positive denominator is
+exactly `13(243^m+256^m)`.
+
+## 3. Exact 2-adic error
+
+The iterated functional equation gives
+
+`F(μ)−B_k(μ)=A_k(μ)F(μ^(2^k))`.
+
+Every factor `1−μ^(2^i)` is a 2-adic unit, so `v_2(A_k(μ))=0`. For every
+`w` with `v_2(w)>0`, the series starts `F(w)=w+O(w^2)`, hence
+`v_2(F(w))=v_2(w)`. Therefore
+
+`v_2(F(μ)−B_k(μ))=8·2^k=16m`.                 (3)
+
+In particular the approximants never equal `F(μ)`.
+
+## 4. Archimedean height bound
+
+For a real `z>1`, the `i`-th summand of `B_k(z)` has sign
+`(−1)^(i+1)`. Let its absolute value be
+
+`u_i=|A_i(z)|z^(2^i)/(z^(2^(i+1))−1)`.
+
+Writing `x=z^(2^i)>1` gives the exact ratio
+
+`u_(i+1)/u_i=x(x−1)/(x^2+1)<1`.
+
+Thus the finite alternating sums satisfy `−u_0≤B_k(z)<0`. At `z=μ`,
+
+`u_0=μ/(μ^2−1)=62208/6487<10`.
+
+If `B_k=r_k/s_k` is reduced, Section 2 gives
+`s_k=13(243^m+256^m)` and the alternating bound gives
+`|r_k|<10s_k`. Hence
+
+`H(B_k)<10·13(243^m+256^m)<260·2^(8m)<2^(8m+9)`.       (4)
+
+For `m≥2`, (4) is smaller than `2^(16m)`. At `m=1`, directly
+`B_1=−62208/6487`, so `H(B_1)=62208<2^16`.
+
+## 5. Rationality contradiction
+
+Suppose `F(μ)=p/q∈Q` in lowest terms. Since `F(μ)∈Z_2`, take `q` odd.
+By (2)–(3), the nonzero integer
+
+`L_k=p s_k−q r_k`
+
+has `v_2(L_k)=16m`; hence `2^(16m)≤|L_k|`. On the other hand,
+
+`|L_k|≤(|p|+10|q|)s_k < (|p|+10|q|)·2^(8m+5)`.
+
+This is impossible as the powers of two `m=2^(k−1)` tend to infinity.
+Therefore `F(256/243)` is irrational in `Q_2`.
+
+## Adversarial status
+
+The proof explicitly handles the two reduction hazards: primes dividing 13
+and primes dividing `243^m+256^m`; characteristic 2 is absent because that
+sum is odd. The primitive-order argument uses essentially that `m` is a power
+of two. The real-bound argument is finite-alternating, so it does not assume
+archimedean convergence of `F` at `μ>1`.
+
+Remaining verification risk: this is an author-produced candidate proof. A
+fresh-context audit should independently check the identity `C_k=T_(2^k)`,
+the homogenization in (2), and the cross-numerator valuation in Section 5.
+`deepening_audit.py` checks their finite shadows through `k=12`; that finite
+audit is not substituted for the general argument.

@@ -61,9 +61,9 @@ results of this tree. Nothing here beats Kaščák's modulus-396 record.
 ## Independent grading fold
 
 This repair folds the independent verifier ruling at frozen pin
-`89da162e0e860cd1f33198fa0d9eb0bb927b322a`
-(`.fractal/main.collatz.research.verify_weld_wave/memory/verification_report.md`,
-report commit `1703e424`). The verifier independently reconstructed the
+`89da162e0e860cd1f33198fa0d9eb0bb927b322a` (report commit `1703e424`);
+the adopted verifier leg and its candidate record are preserved at
+`evidence/verify/`. The verifier independently reconstructed the
 arithmetic criterion, six-phase elimination, DEC invariant, five-class floor,
 and \(U_2\) quotient; its subscription table was empty, its inbox remained
 sealed at 0/0, and it read committed-byte archives. Fences 1 and 1′ survived; Fence 3 survived only under

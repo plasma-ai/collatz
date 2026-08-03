@@ -2,19 +2,44 @@
 """Runnable check for the staged drafts (CONVERGE 5.6).
 
 Self-contained, stdlib only, exact integer arithmetic.  Prints every claim it
-checks and exits nonzero on any failure.  Covers: the rung-transfer lemma's four
-clauses on the recorded spine; the scalar-substitution brick; the fan closed form
-and its criterion; the projection lemma (PROJ); the turn-quotient
-refutation; beta-level closure; and the closed-form transport shift.
+checks and exits nonzero on any failure.  Its core covers: a finite formula
+cross-check for the external sibling transport theorem (context only, never a
+STEPCL premise); the scalar-substitution brick; the fan closed form and its
+criterion; the projection lemma (PROJ); the turn-quotient refutation; bounded
+beta-level closure; and the closed-form transport shift.  It then aggregates
+the full phase-order, PRUNE census, and transport-shift legs and fails if
+any of them fails.
 """
 
 from __future__ import annotations
 
+import argparse
+import json
+import subprocess
 import sys
 from fractions import Fraction
 from math import gcd
+from pathlib import Path
 
-SPINE = ((3, 2), (5, 3), (8, 5), (19, 12), (27, 17), (46, 29), (65, 41), (84, 53), (149, 94))
+RECORDED_SPINE = (
+    (3, 2), (5, 3), (8, 5), (19, 12), (27, 17), (46, 29), (65, 41),
+    (84, 53), (149, 94),
+)
+SHIFT_SPINE = RECORDED_SPINE + (
+    (233, 147), (317, 200), (401, 253), (485, 306), (569, 359),
+    (1054, 665), (1539, 971), (2593, 1636), (3647, 2301), (4701, 2966),
+)
+SHIFT_EXPECTED_COUNTS = {"turn": 10, "straight": 6}
+SHIFT_EXPECTED_DEEPEST_BITS = 3637
+SHIFT_EXPECTED_CELLS = 96
+
+parser = argparse.ArgumentParser()
+parser.add_argument(
+    "--output-dir",
+    type=Path,
+    default=Path(__file__).resolve().with_name("output"),
+)
+args = parser.parse_args()
 failures: list[str] = []
 
 
@@ -58,8 +83,8 @@ def qorder(m):
 # ---------------------------------------------------------------- lemma clauses
 cells = {1: 0, -1: 0}
 clause_ok = True
-for k in range(1, len(SPINE)):
-    prev, cur = SPINE[k - 1], SPINE[k]
+for k in range(1, len(RECORDED_SPINE)):
+    prev, cur = RECORDED_SPINE[k - 1], RECORDED_SPINE[k]
     Ap, Kp = prev
     ep, e = E(prev), E(cur)
     Dp, D = abs(ep), abs(e)
@@ -101,7 +126,7 @@ for k in range(1, len(SPINE)):
                 clause_ok = False
             cells[sigma] += 1
         beta += 1
-check("rung-transfer lemma: range + transport + exact drift + effective bounds",
+check("external transport context (finite): range + transport + exact drift + bounds",
       clause_ok)
 check("cell census is 228 + 228", cells == {1: 228, -1: 228}, str(cells))
 
@@ -113,9 +138,9 @@ check("brick: substituting B=549 asserts 389708 > 33363",
 # --------------------------------------------------------------- fan closed form
 modes = []
 fan_ok = True
-for k in range(2, len(SPINE)):
-    r, v = SPINE[k - 2], SPINE[k - 1]
-    u = (SPINE[k][0] - v[0], SPINE[k][1] - v[1])
+for k in range(2, len(RECORDED_SPINE)):
+    r, v = RECORDED_SPINE[k - 2], RECORDED_SPINE[k - 1]
+    u = (RECORDED_SPINE[k][0] - v[0], RECORDED_SPINE[k][1] - v[1])
     D = abs(E(v))
     if D <= 1 or gcd(E(r), D) != 1:
         continue
@@ -197,12 +222,18 @@ for AA in range(2, 13):
                             xx = E(uu) * pow(E(rr), -1, Dv) % Dv
                             if not (in_23(xx, Dv) or in_23((-xx) % Dv, Dv)):
                                 beta_ok = False
-check("(BETA-CL): x lies in +/-<2,3> at every fan step (straight and turn)", beta_ok)
+check(
+    "(BETA-CL) bounded corroboration: 2<=A<=12, 1<=K<=8, "
+    "1<=R<=12, 1<=S<=8, -3<=n<=4 (positive admissible cells, D<=2000)",
+    beta_ok,
+)
 
 shift_ok = True
 nchecked = 0
-for k in range(2, len(SPINE)):
-    rpp, rp, cur = SPINE[k - 2], SPINE[k - 1], SPINE[k]
+mode_counts = {"turn": 0, "straight": 0}
+deepest_modulus_bits = 0
+for k in range(2, len(SHIFT_SPINE)):
+    rpp, rp, cur = SHIFT_SPINE[k - 2], SHIFT_SPINE[k - 1], SHIFT_SPINE[k]
     Dpp, Dp = abs(E(rpp)), abs(E(rp))
     if Dp <= 1 or Dpp <= 1 or gcd(E(rpp), Dp) != 1:
         continue
@@ -211,6 +242,8 @@ for k in range(2, len(SPINE)):
     if abs(det(rp, rpp)) != 1 or abs(det(rp, uu)) != 1:
         continue
     turn = det(rp, rpp) != det(rp, uu)
+    mode_counts["turn" if turn else "straight"] += 1
+    deepest_modulus_bits = max(deepest_modulus_bits, Dp.bit_length())
     epr = 2 ** (cur[0] - Ap) - 3 ** (cur[1] - Kp)
     if gcd(abs(epr), Dp) != 1:
         continue
@@ -229,8 +262,15 @@ for k in range(2, len(SPINE)):
             if g != pred:
                 shift_ok = False
             nchecked += 1
-check("closed-form transport shift exact, both modes, no discrete log",
-      shift_ok and nchecked > 0, f"{nchecked} cells")
+check(
+    "closed-form transport shift exact on 10 turns and 6 straight steps; "
+    "sigma=+/-1, beta=0..2 (96 cells), deepest modulus 3637 bits",
+    shift_ok
+    and nchecked == SHIFT_EXPECTED_CELLS
+    and mode_counts == SHIFT_EXPECTED_COUNTS
+    and deepest_modulus_bits == SHIFT_EXPECTED_DEEPEST_BITS,
+    f"modes={mode_counts}, cells={nchecked}, deepest_bits={deepest_modulus_bits}",
+)
 
 # ------------------------------------- (PRUNE): the incidence sieve (RESOLVE)
 def qdata(m):
@@ -313,6 +353,95 @@ check("(PRUNE) ground truth: both recorded swap re-entries sit in permitted lane
 
 print()
 if failures:
-    print(f"FAILED: {len(failures)} check(s): {failures}")
+    print(f"FAILED: {len(failures)} core check(s): {failures}")
     sys.exit(1)
-print("all checks passed")
+
+# -------------------------------------- aggregate the two full evidence legs
+args.output_dir.mkdir(parents=True, exist_ok=True)
+evidence_dir = Path(__file__).resolve().parent
+aggregate_commands = (
+    (
+        "phase_orders",
+        [
+            sys.executable,
+            str(evidence_dir / "phase_orders.py"),
+            "--output-dir",
+            str(args.output_dir / "phase_orders"),
+        ],
+    ),
+    (
+        "prune_census",
+        [
+            sys.executable,
+            str(evidence_dir / "prune_census.py"),
+            "--out",
+            str(args.output_dir / "prune_census"),
+            "--depth",
+            "46",
+            "--bound",
+            "100000",
+            "--bound-recorded",
+            "1000000",
+        ],
+    ),
+    (
+        "transport_shift",
+        [
+            sys.executable,
+            str(evidence_dir / "transport_shift.py"),
+            "--output-dir",
+            str(args.output_dir / "transport_shift"),
+        ],
+    ),
+)
+for label, command in aggregate_commands:
+    completed = subprocess.run(
+        command,
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        timeout=180,
+        check=False,
+    )
+    print(f"--- aggregate {label} ---")
+    print(completed.stdout, end="")
+    if completed.returncode != 0:
+        failures.append(f"aggregate {label} exited {completed.returncode}")
+
+phase_artifact = args.output_dir / "phase_orders/phase_orders.json"
+prune_artifact = args.output_dir / "prune_census/prune_census.json"
+try:
+    phase_result = json.loads(phase_artifact.read_text(encoding="utf-8"))
+    prune_rows = json.loads(prune_artifact.read_text(encoding="utf-8"))
+except (OSError, json.JSONDecodeError) as exc:
+    failures.append(f"aggregate artifact read-back failed: {exc}")
+else:
+    if phase_result.get("verdict") != "PASS" or phase_result.get("certificate_count") != 7:
+        failures.append("phase-order aggregate artifact lacks seven PASS certificates")
+    nontrivial = sum(
+        any(divisor["q"] > 1 for divisor in row["divisors"])
+        for row in prune_rows
+    )
+    if len(prune_rows) != 38 or nontrivial != 14:
+        failures.append(
+            f"PRUNE aggregate artifact has rows={len(prune_rows)}, nontrivial={nontrivial}"
+        )
+
+shift_artifact = args.output_dir / "transport_shift/transport_shift.json"
+try:
+    shift_result = json.loads(shift_artifact.read_text(encoding="utf-8"))
+except (OSError, json.JSONDecodeError) as exc:
+    failures.append(f"transport-shift artifact read-back failed: {exc}")
+else:
+    if (shift_result.get("result") != "PASS"
+            or shift_result.get("cells") != 702
+            or shift_result.get("controls_fired") != 3):
+        failures.append(
+            "transport-shift aggregate artifact lacks 702 exact cells with three "
+            "firing controls"
+        )
+
+if failures:
+    print(f"FAILED: {len(failures)} aggregate check(s): {failures}")
+    sys.exit(1)
+print("all checks passed; phase_orders and prune_census aggregated")

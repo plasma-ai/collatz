@@ -1,0 +1,17 @@
+{
+  "2^79<3^50": true,
+  "3^41<2^65": true,
+  "PROOF_SURFACE_FINDINGS_REPRODUCED": true,
+  "S_definitions": 0,
+  "checker_names_absent_COMPATIBILITY_TRANSPORT_md": true,
+  "coefficient_gap": "1/574",
+  "displayed_lower_bound_holds_at_seed49_exception": false,
+  "rational_L328_comparison": true,
+  "seed49_anchor_is_exceptional": true,
+  "standalone_S_contexts": [
+    "n-step series P^even and the odd-step series S satisfy, exactly, `P^even_N \u2212 S_N = 2^N 3^{\u2212O_N} \u2212 1`,",
+    "   `41(h\u2212p) < 14 d_j` and `14 d_j < (1680/41)S \u2264 41(h\u2212p)` close it,    with strict coefficient gap `1"
+  ],
+  "standalone_S_occurrences": 2
+}
+EXIT=0

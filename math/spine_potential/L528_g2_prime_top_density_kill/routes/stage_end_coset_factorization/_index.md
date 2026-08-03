@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:20:00Z
-updated: 2026-07-30T01:40:48Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/stage_end_coset_factorization
@@ -174,7 +174,25 @@ form only: the three-distance/Ostrowski structure of the
 at exponentially growing modulus (the F-B-compatible reading); the
 band-narrow stratum is priced by
 [[wall/wallb/d1/L261_cf_ladder/_index|L261]]'s certified terrain —
-cite, never recompute rungs (sibling-owned probe cell). The open
+cite, never recompute rungs (sibling-owned probe cell). Sharpened aim
+for this increment: the Ostrowski/three-distance structure is the
+CLOCK, never the repulsion — unconditional all-block avoidance is
+word-false (anchor steering is
+[[g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]] in anchor
+coordinates), so the estimate's honest form is ONE effective
+inequality: a Baker/Yu lower bound on rep_{3^{O(N)}}(c_N·2^{−N}) at
+tame times consuming the carry's S-unit digit structure
+(c_N = Σ 3^{O−O(i)}2^{A(i−1)}) in place of its height. Its first
+honest case is two-block words (f = 2), where the form has three
+bounded-height multiplicands and Yu's Forum Math. 19 (2007) bound is
+unconditional; the computable crossover where the adaptive union wall
+(L260/L261) overtakes the Yu bound is either the counterexample shape
+or the induction seam. The kernel-side supporting package (the
+[[g2_divergence/L557_any_defect_pointwise_identity/_index|L557]](b) f = 1
+identification, the dlog linearization ind(s) = log_3(s²)/log_3(4)
+mod 3^{n−1} with valuation-drift law v_3(ind(1+3^j u)) = j−1, and the
+proven-zone structure) is ledger-carried survey ground awaiting its
+mint — a one-page lemma off L557(b) with a hardened evidence leg. The open
 content, sharpened by the equivalence: the clause-(ii)-side forcing of
 NON-REALIZABILITY — what makes divergence-with-cofinal-tameness deny
 every fixed positive integer the whole word — is the route's standing
@@ -188,3 +206,12 @@ SC_HIRC(V, W+1) through L581; the factorization itself is definitional
 estimate — what makes divergence-with-cofinal-tameness push xi_N above
 the carry — is the route's standing open obligation, stated here, never
 assumed.
+
+## Adoption note (owning front)
+
+ADOPTED into the ladder's reading order, graded on merits: a
+sharpening at its stated rungs — the factorization/realizer
+equivalence layer with its runnable exact legs — consumed rows read
+at live tiers, no closure claimed. The audit obligations — the
+identity layer's mint and the estimate's clause-(ii)-side forcing —
+are pooled-verification material (the front's verify-docket intake).

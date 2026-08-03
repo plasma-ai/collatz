@@ -67,9 +67,19 @@ child-authored provisional, GRADED ACCEPTED at this seat:
 
 Steward RETIRED: completed status, $31.13/$150, zero unmerged commits
 after the 33874eeb merge. The five priority-9 findings are all
-consumed above. Freeze on L600/L601/L599/L428 statement surfaces
-LIFTS when the 3.12 repairs land (evidence-surface repairs only;
-no statement edits owed anywhere in this docket's outcome).
+consumed above. **Repairs LANDED at REVIEW 3.12 (freeze LIFTED):**
+L600 — `extended_post_tape.py` docstring scoped to completed in-window
+data at enumerated t-values (the fixed-pd/clearance class claim
+excised per the report's checklist), `extended_post_tape3.py`
+print-only residue/access legs converted to hard assertions (the
+aggregate's exit-nonzero promise is now true); L601 —
+`divergence_is_positional.py` sampled-growth print now asserts strict
+increase across the four marks and states its finite K = 40 scope (no
+unbounded claim), `evidence/_index.md` note scoped likewise. Both
+aggregates re-run green post-repair (printed ALL CHECKS PASS, exit 0).
+No statement edits owed anywhere in this docket's outcome. Post-repair
+re-verify of these surfaces rides docket #8's spares if a successor
+pass wants them; the cards' rows stay proved|0.
 
 **Original commissioning spec below, kept for the record.**
 

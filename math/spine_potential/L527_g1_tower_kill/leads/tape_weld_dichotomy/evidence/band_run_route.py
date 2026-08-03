@@ -66,6 +66,7 @@ check(ok_all,
 # ---- N3(ii): the threshold a bound would have to beat ----------------------
 
 rows = []
+thresholds_exact = True
 for i in range(1, len(RUNGS)):
     A_prev, _ = RUNGS[i - 1]
     A, K = RUNGS[i]
@@ -73,9 +74,15 @@ for i in range(1, len(RUNGS)):
     band = A - A_prev
     # need m(C) > D / 2^band for z_max < band
     thresh = D >> band
+    quotient, remainder = divmod(D, 1 << band)
+    thresholds_exact &= (
+        thresh == quotient
+        and 0 <= remainder < (1 << band)
+        and thresh * (1 << band) <= D < (thresh + 1) * (1 << band)
+    )
     rows.append(f"[{A_prev},{A}): need m(C) > {thresh if thresh < 10**12 else f'2^{thresh.bit_length()-1}~'} "
                 f"(D has {D.bit_length()} bits)")
-check(True,
+check(thresholds_exact,
       "N3(ii) the coset-minimum threshold a band-forcing bound must beat",
       "; ".join(rows))
 
@@ -157,7 +164,8 @@ orb_minus = orbit((-base) % D4, D4)
 assert orb_plus is not None and orb_minus is not None
 band4 = 19 - 8
 thresh4 = D4 >> band4
-check(min(orb_plus) >= 1 and min(orb_minus) >= 1,
+check(min(orb_plus) == 1 and min(orb_minus) == 11
+      and min(orb4) == 1 and thresh4 == 3,
       "N3(iv) rung j=4 true full-period minima of L568's two sheets",
       f"m(+sheet) = {min(orb_plus)}, m(-sheet) = {min(orb_minus)}, "
       f"m(principal) = {min(orb4)}; threshold D/2^{band4} = {thresh4}; "

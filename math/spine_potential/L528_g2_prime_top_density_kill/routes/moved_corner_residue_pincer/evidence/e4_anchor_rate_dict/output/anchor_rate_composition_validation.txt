@@ -1,0 +1,1 @@
+PASS second implementation (author-side, no tier): checks=1403, omit_plus_rejections=1403, wrong_sign_rejections=1196

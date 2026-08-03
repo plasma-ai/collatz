@@ -1,0 +1,6 @@
+93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f  rewriting-collatz.pdf
+# Provenance record, not a verifiable leg: the custody-frozen source PDF is
+# not on this worktree's reachable surface, so the digest cannot be recomputed
+# from frozen bytes here. Recorded at import time from the survey capture.
+# (135.1 artifact repair: the original line carried an untracked prior-node
+# scratch path, unresolvable at any pin — replaced by this annotation.)

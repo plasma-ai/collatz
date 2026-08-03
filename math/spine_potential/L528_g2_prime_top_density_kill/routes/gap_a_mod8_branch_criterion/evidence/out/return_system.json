@@ -1,0 +1,1078 @@
+{
+  "C1_C2_return_census": {
+    "F1prime_mod27_spent_side": {
+      "counts": {
+        "previous_reset_positive": 724,
+        "previous_reset_zero": 2173
+      },
+      "law": "2^(2*r_next+3)*u_next is 19 mod 27 if r_previous=0, and 1 mod 27 if r_previous>=1",
+      "named_transitions": {
+        "(0,47)->(0,53)": {
+          "next_r": 0,
+          "next_u": 53,
+          "next_u_mod_27": 26,
+          "next_u_mod_9": 8,
+          "previous_r": 0,
+          "previous_u": 47,
+          "rhs_mod_27": 19
+        },
+        "(1,5)->(0,17)": {
+          "next_r": 0,
+          "next_u": 17,
+          "next_u_mod_27": 17,
+          "next_u_mod_9": 8,
+          "previous_r": 1,
+          "previous_u": 5,
+          "rhs_mod_27": 1
+        }
+      },
+      "scope": "past-reading restriction on return images; not an additional forward admission demand"
+    },
+    "TRI_ret_exact_3adic_readout": {
+      "edges": 2897,
+      "law": "v_3(z_next - 1) = r_previous + 2 exactly, with cofactor u_previous",
+      "scope": "return-coordinate form of (TRI); spent-side at every order, so no mod-3^k refinement levies a forward admission demand",
+      "valuation_offsets_seen": [
+        2
+      ]
+    },
+    "admitted_return_endpoints": 4364,
+    "affine_edges": 2897,
+    "census_bits": 18,
+    "chain_cap": 64,
+    "depth_two_anchors_seen_with_multiplicity": 26209,
+    "even_q_anchors": 17459,
+    "first_return": {
+      "candidate": 31,
+      "r": 0,
+      "u": 5,
+      "x": 27
+    },
+    "first_sustaining": {
+      "left_valuation": 3,
+      "r": 1,
+      "r_next": 0,
+      "x": 107,
+      "y": 91
+    },
+    "max_chain_hops": 12,
+    "max_window_edges": 4,
+    "multiplicative_windows": 2897,
+    "nontrivial_chains_hitting_cap": 0,
+    "odd_seeds_scanned": 131071,
+    "sustaining_C2_edges": 2897
+  },
+  "C3_exit_table": {
+    "q_classes_checked": 30,
+    "q_range": [
+      2,
+      31
+    ],
+    "rows": [
+      {
+        "d": 3,
+        "g": 1,
+        "next": 13,
+        "q": 2,
+        "verdict": "depth >= 3 exit",
+        "y": 7
+      },
+      {
+        "d": 2,
+        "g": 3,
+        "next": 1,
+        "q": 3,
+        "verdict": "gap >= 2 exit",
+        "y": 3
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 31,
+        "q": 4,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 27
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 13,
+        "q": 5,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 11
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 121,
+        "q": 6,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 107
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 49,
+        "q": 7,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 43
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 481,
+        "q": 8,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 427
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 193,
+        "q": 9,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 171
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 1921,
+        "q": 10,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 1707
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 769,
+        "q": 11,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 683
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 7681,
+        "q": 12,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 6827
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 3073,
+        "q": 13,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 2731
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 30721,
+        "q": 14,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 27307
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 12289,
+        "q": 15,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 10923
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 122881,
+        "q": 16,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 109227
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 49153,
+        "q": 17,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 43691
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 491521,
+        "q": 18,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 436907
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 196609,
+        "q": 19,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 174763
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 1966081,
+        "q": 20,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 1747627
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 786433,
+        "q": 21,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 699051
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 7864321,
+        "q": 22,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 6990507
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 3145729,
+        "q": 23,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 2796203
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 31457281,
+        "q": 24,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 27962027
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 12582913,
+        "q": 25,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 11184811
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 125829121,
+        "q": 26,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 111848107
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 50331649,
+        "q": 27,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 44739243
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 503316481,
+        "q": 28,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 447392427
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 201326593,
+        "q": 29,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 178956971
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 2013265921,
+        "q": 30,
+        "verdict": "current anchor admitted; next V odd",
+        "y": 1789569707
+      },
+      {
+        "d": 2,
+        "g": 1,
+        "next": 805306369,
+        "q": 31,
+        "verdict": "next V even; ODD exit at exact time",
+        "y": 715827883
+      }
+    ],
+    "scope_counterexample": {
+      "candidate_admissible": false,
+      "lesson": "even q admits the current V=1 anchor and preserves odd V; it does not alone admit the endpoint",
+      "next_V1_candidate": 31,
+      "q_even": 4,
+      "r": 0,
+      "u": 5,
+      "x": 27
+    }
+  },
+  "D_drift_sharpness": {
+    "abstract_period_values": [
+      "16",
+      "1393387/65536",
+      "913782786107/34359738368",
+      "576470160266016907/18014398509481984",
+      "4534482521637461822227932676265524108683519272038230966780967797623387/53919893334301279589334030174039261347274288845081144962207220498432"
+    ],
+    "exact_mutated_comparison": "3^241 < 2^382, hence c < 41/100 and c-1/100 < 2/5",
+    "exact_supercritical_certificate": "3^12 > 2^19",
+    "finite_integer_cylinder_witnesses": [
+      {
+        "cylinder_modulus_exponent": 24,
+        "mean": "2/5",
+        "period_repeats": 1,
+        "reset_count": 5,
+        "seed": 7743355
+      },
+      {
+        "cylinder_modulus_exponent": 43,
+        "mean": "2/5",
+        "period_repeats": 2,
+        "reset_count": 10,
+        "seed": 5228098627451
+      },
+      {
+        "cylinder_modulus_exponent": 62,
+        "mean": "2/5",
+        "period_repeats": 3,
+        "reset_count": 15,
+        "seed": 2495390847801370491
+      }
+    ],
+    "mean_reset": "2/5",
+    "period": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "period_multiplier": "531441/524288",
+    "scope": "sharpness for the affine drift and actual finite prefixes; not an infinite admissible integer trajectory"
+  },
+  "E_DICT_spot_checks": {
+    "constant_depth_2_killed_skeleton": {
+      "Phi_strictly_increasing": true,
+      "first_n_min": 3,
+      "last_n_min": 144115188075855867,
+      "prefixes": 19
+    },
+    "fixed_realizer": {
+      "last_Phi": "17179869184/129140163",
+      "last_Z": "17179869184/129140163",
+      "n_min_constant": true,
+      "prefixes": 17,
+      "seed": 1
+    },
+    "nontrivial_realizer_prefix": {
+      "blocks": 15,
+      "last_Phi": "123154965987328/43046721",
+      "last_Z": "61578019864576/43046721",
+      "prefixes_after_n_min_stabilizes": 5,
+      "seed": 2860929
+    },
+    "scope": "finite DICT identity spot-checks only; Theorem E consumes the filed tier-0 DICT/L647 statements"
+  },
+  "F4_in_domain_noncongruence_witnesses": {
+    "m_range": [
+      3,
+      14
+    ],
+    "pairs": [
+      {
+        "first": {
+          "L": 424,
+          "X": 251,
+          "Y": 283,
+          "progression_parameter": 1,
+          "r": 0,
+          "u": 47,
+          "valuation": 3
+        },
+        "modulus_exponent": 3,
+        "r": 0,
+        "second": {
+          "L": 208,
+          "X": 123,
+          "Y": 139,
+          "progression_parameter": 0,
+          "r": 0,
+          "u": 23,
+          "valuation": 4
+        }
+      },
+      {
+        "first": {
+          "L": 208,
+          "X": 123,
+          "Y": 139,
+          "progression_parameter": 0,
+          "r": 0,
+          "u": 23,
+          "valuation": 4
+        },
+        "modulus_exponent": 4,
+        "r": 0,
+        "second": {
+          "L": 1504,
+          "X": 891,
+          "Y": 1003,
+          "progression_parameter": 6,
+          "r": 0,
+          "u": 167,
+          "valuation": 5
+        }
+      },
+      {
+        "first": {
+          "L": 1504,
+          "X": 891,
+          "Y": 1003,
+          "progression_parameter": 6,
+          "r": 0,
+          "u": 167,
+          "valuation": 5
+        },
+        "modulus_exponent": 5,
+        "r": 0,
+        "second": {
+          "L": 2368,
+          "X": 1403,
+          "Y": 1579,
+          "progression_parameter": 10,
+          "r": 0,
+          "u": 263,
+          "valuation": 6
+        }
+      },
+      {
+        "first": {
+          "L": 2368,
+          "X": 1403,
+          "Y": 1579,
+          "progression_parameter": 10,
+          "r": 0,
+          "u": 263,
+          "valuation": 6
+        },
+        "modulus_exponent": 6,
+        "r": 0,
+        "second": {
+          "L": 640,
+          "X": 379,
+          "Y": 427,
+          "progression_parameter": 2,
+          "r": 0,
+          "u": 71,
+          "valuation": 7
+        }
+      },
+      {
+        "first": {
+          "L": 640,
+          "X": 379,
+          "Y": 427,
+          "progression_parameter": 2,
+          "r": 0,
+          "u": 71,
+          "valuation": 7
+        },
+        "modulus_exponent": 7,
+        "r": 0,
+        "second": {
+          "L": 11008,
+          "X": 6523,
+          "Y": 7339,
+          "progression_parameter": 50,
+          "r": 0,
+          "u": 1223,
+          "valuation": 8
+        }
+      },
+      {
+        "first": {
+          "L": 11008,
+          "X": 6523,
+          "Y": 7339,
+          "progression_parameter": 50,
+          "r": 0,
+          "u": 1223,
+          "valuation": 8
+        },
+        "modulus_exponent": 8,
+        "r": 0,
+        "second": {
+          "L": 17920,
+          "X": 10619,
+          "Y": 11947,
+          "progression_parameter": 82,
+          "r": 0,
+          "u": 1991,
+          "valuation": 9
+        }
+      },
+      {
+        "first": {
+          "L": 17920,
+          "X": 10619,
+          "Y": 11947,
+          "progression_parameter": 82,
+          "r": 0,
+          "u": 1991,
+          "valuation": 9
+        },
+        "modulus_exponent": 9,
+        "r": 0,
+        "second": {
+          "L": 31744,
+          "X": 18811,
+          "Y": 21163,
+          "progression_parameter": 146,
+          "r": 0,
+          "u": 3527,
+          "valuation": 10
+        }
+      },
+      {
+        "first": {
+          "L": 31744,
+          "X": 18811,
+          "Y": 21163,
+          "progression_parameter": 146,
+          "r": 0,
+          "u": 3527,
+          "valuation": 10
+        },
+        "modulus_exponent": 10,
+        "r": 0,
+        "second": {
+          "L": 59392,
+          "X": 35195,
+          "Y": 39595,
+          "progression_parameter": 274,
+          "r": 0,
+          "u": 6599,
+          "valuation": 11
+        }
+      },
+      {
+        "first": {
+          "L": 59392,
+          "X": 35195,
+          "Y": 39595,
+          "progression_parameter": 274,
+          "r": 0,
+          "u": 6599,
+          "valuation": 11
+        },
+        "modulus_exponent": 11,
+        "r": 0,
+        "second": {
+          "L": 4096,
+          "X": 2427,
+          "Y": 2731,
+          "progression_parameter": 18,
+          "r": 0,
+          "u": 455,
+          "valuation": 12
+        }
+      },
+      {
+        "first": {
+          "L": 4096,
+          "X": 2427,
+          "Y": 2731,
+          "progression_parameter": 18,
+          "r": 0,
+          "u": 455,
+          "valuation": 12
+        },
+        "modulus_exponent": 12,
+        "r": 0,
+        "second": {
+          "L": 335872,
+          "X": 199035,
+          "Y": 223915,
+          "progression_parameter": 1554,
+          "r": 0,
+          "u": 37319,
+          "valuation": 13
+        }
+      },
+      {
+        "first": {
+          "L": 335872,
+          "X": 199035,
+          "Y": 223915,
+          "progression_parameter": 1554,
+          "r": 0,
+          "u": 37319,
+          "valuation": 13
+        },
+        "modulus_exponent": 13,
+        "r": 0,
+        "second": {
+          "L": 114688,
+          "X": 67963,
+          "Y": 76459,
+          "progression_parameter": 530,
+          "r": 0,
+          "u": 12743,
+          "valuation": 14
+        }
+      },
+      {
+        "first": {
+          "L": 114688,
+          "X": 67963,
+          "Y": 76459,
+          "progression_parameter": 530,
+          "r": 0,
+          "u": 12743,
+          "valuation": 14
+        },
+        "modulus_exponent": 14,
+        "r": 0,
+        "second": {
+          "L": 557056,
+          "X": 330107,
+          "Y": 371371,
+          "progression_parameter": 2578,
+          "r": 0,
+          "u": 61895,
+          "valuation": 15
+        }
+      },
+      {
+        "first": {
+          "L": 136,
+          "X": 107,
+          "Y": 91,
+          "progression_parameter": 0,
+          "r": 1,
+          "u": 5,
+          "valuation": 3
+        },
+        "modulus_exponent": 3,
+        "r": 1,
+        "second": {
+          "L": 784,
+          "X": 619,
+          "Y": 523,
+          "progression_parameter": 1,
+          "r": 1,
+          "u": 29,
+          "valuation": 4
+        }
+      },
+      {
+        "first": {
+          "L": 784,
+          "X": 619,
+          "Y": 523,
+          "progression_parameter": 1,
+          "r": 1,
+          "u": 29,
+          "valuation": 4
+        },
+        "modulus_exponent": 4,
+        "r": 1,
+        "second": {
+          "L": 2080,
+          "X": 1643,
+          "Y": 1387,
+          "progression_parameter": 3,
+          "r": 1,
+          "u": 77,
+          "valuation": 5
+        }
+      },
+      {
+        "first": {
+          "L": 2080,
+          "X": 1643,
+          "Y": 1387,
+          "progression_parameter": 3,
+          "r": 1,
+          "u": 77,
+          "valuation": 5
+        },
+        "modulus_exponent": 5,
+        "r": 1,
+        "second": {
+          "L": 4672,
+          "X": 3691,
+          "Y": 3115,
+          "progression_parameter": 7,
+          "r": 1,
+          "u": 173,
+          "valuation": 6
+        }
+      },
+      {
+        "first": {
+          "L": 4672,
+          "X": 3691,
+          "Y": 3115,
+          "progression_parameter": 7,
+          "r": 1,
+          "u": 173,
+          "valuation": 6
+        },
+        "modulus_exponent": 6,
+        "r": 1,
+        "second": {
+          "L": 9856,
+          "X": 7787,
+          "Y": 6571,
+          "progression_parameter": 15,
+          "r": 1,
+          "u": 365,
+          "valuation": 7
+        }
+      },
+      {
+        "first": {
+          "L": 9856,
+          "X": 7787,
+          "Y": 6571,
+          "progression_parameter": 15,
+          "r": 1,
+          "u": 365,
+          "valuation": 7
+        },
+        "modulus_exponent": 7,
+        "r": 1,
+        "second": {
+          "L": 20224,
+          "X": 15979,
+          "Y": 13483,
+          "progression_parameter": 31,
+          "r": 1,
+          "u": 749,
+          "valuation": 8
+        }
+      },
+      {
+        "first": {
+          "L": 20224,
+          "X": 15979,
+          "Y": 13483,
+          "progression_parameter": 31,
+          "r": 1,
+          "u": 749,
+          "valuation": 8
+        },
+        "modulus_exponent": 8,
+        "r": 1,
+        "second": {
+          "L": 82432,
+          "X": 65131,
+          "Y": 54955,
+          "progression_parameter": 127,
+          "r": 1,
+          "u": 3053,
+          "valuation": 9
+        }
+      },
+      {
+        "first": {
+          "L": 82432,
+          "X": 65131,
+          "Y": 54955,
+          "progression_parameter": 127,
+          "r": 1,
+          "u": 3053,
+          "valuation": 9
+        },
+        "modulus_exponent": 9,
+        "r": 1,
+        "second": {
+          "L": 123904,
+          "X": 97899,
+          "Y": 82603,
+          "progression_parameter": 191,
+          "r": 1,
+          "u": 4589,
+          "valuation": 10
+        }
+      },
+      {
+        "first": {
+          "L": 123904,
+          "X": 97899,
+          "Y": 82603,
+          "progression_parameter": 191,
+          "r": 1,
+          "u": 4589,
+          "valuation": 10
+        },
+        "modulus_exponent": 10,
+        "r": 1,
+        "second": {
+          "L": 206848,
+          "X": 163435,
+          "Y": 137899,
+          "progression_parameter": 319,
+          "r": 1,
+          "u": 7661,
+          "valuation": 11
+        }
+      },
+      {
+        "first": {
+          "L": 206848,
+          "X": 163435,
+          "Y": 137899,
+          "progression_parameter": 319,
+          "r": 1,
+          "u": 7661,
+          "valuation": 11
+        },
+        "modulus_exponent": 11,
+        "r": 1,
+        "second": {
+          "L": 372736,
+          "X": 294507,
+          "Y": 248491,
+          "progression_parameter": 575,
+          "r": 1,
+          "u": 13805,
+          "valuation": 12
+        }
+      },
+      {
+        "first": {
+          "L": 372736,
+          "X": 294507,
+          "Y": 248491,
+          "progression_parameter": 575,
+          "r": 1,
+          "u": 13805,
+          "valuation": 12
+        },
+        "modulus_exponent": 12,
+        "r": 1,
+        "second": {
+          "L": 40960,
+          "X": 32363,
+          "Y": 27307,
+          "progression_parameter": 63,
+          "r": 1,
+          "u": 1517,
+          "valuation": 13
+        }
+      },
+      {
+        "first": {
+          "L": 40960,
+          "X": 32363,
+          "Y": 27307,
+          "progression_parameter": 63,
+          "r": 1,
+          "u": 1517,
+          "valuation": 13
+        },
+        "modulus_exponent": 13,
+        "r": 1,
+        "second": {
+          "L": 704512,
+          "X": 556651,
+          "Y": 469675,
+          "progression_parameter": 1087,
+          "r": 1,
+          "u": 26093,
+          "valuation": 14
+        }
+      },
+      {
+        "first": {
+          "L": 704512,
+          "X": 556651,
+          "Y": 469675,
+          "progression_parameter": 1087,
+          "r": 1,
+          "u": 26093,
+          "valuation": 14
+        },
+        "modulus_exponent": 14,
+        "r": 1,
+        "second": {
+          "L": 4685824,
+          "X": 3702379,
+          "Y": 3123883,
+          "progression_parameter": 7231,
+          "r": 1,
+          "u": 173549,
+          "valuation": 15
+        }
+      }
+    ],
+    "reset_parities_checked": [
+      0,
+      1
+    ],
+    "scope": "finite watcher for the all-r, all-m arithmetic-progression proof; not a finite-to-infinite inference",
+    "witness_pairs": 24
+  },
+  "bounded_reset_obstruction": {
+    "B_range": [
+      0,
+      3
+    ],
+    "all_inhabited": true,
+    "counts_by_B": {
+      "0": 4,
+      "1": 30,
+      "2": 120,
+      "3": 340
+    },
+    "examples": [
+      {
+        "B": 0,
+        "modulus_exponent": 8,
+        "resets": [
+          0
+        ],
+        "seed": 123
+      },
+      {
+        "B": 0,
+        "modulus_exponent": 11,
+        "resets": [
+          0,
+          0
+        ],
+        "seed": 1019
+      },
+      {
+        "B": 0,
+        "modulus_exponent": 14,
+        "resets": [
+          0,
+          0,
+          0
+        ],
+        "seed": 8187
+      },
+      {
+        "B": 0,
+        "modulus_exponent": 17,
+        "resets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "seed": 65531
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 8,
+        "resets": [
+          0
+        ],
+        "seed": 123
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 10,
+        "resets": [
+          1
+        ],
+        "seed": 619
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 11,
+        "resets": [
+          0,
+          0
+        ],
+        "seed": 1019
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 13,
+        "resets": [
+          0,
+          1
+        ],
+        "seed": 6011
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 13,
+        "resets": [
+          1,
+          0
+        ],
+        "seed": 3179
+      },
+      {
+        "B": 1,
+        "modulus_exponent": 15,
+        "resets": [
+          1,
+          1
+        ],
+        "seed": 26219
+      }
+    ],
+    "largest_least_representative": 2027352295083,
+    "length_range": [
+      1,
+      4
+    ],
+    "reset_words_checked": 494,
+    "scope": "finite-prefix cylinder fullness; no infinite positive realizer is inferred"
+  },
+  "mutations": {
+    "demand_parity": {
+      "log": "mutations/demand_parity.log",
+      "output": "mutations/demand_parity.json",
+      "returncode": 1
+    },
+    "deposit_sign": {
+      "log": "mutations/deposit_sign.log",
+      "output": "mutations/deposit_sign.json",
+      "returncode": 1
+    },
+    "drift_constant": {
+      "log": "mutations/drift_constant.log",
+      "output": "mutations/drift_constant.json",
+      "returncode": 1
+    },
+    "f4_stride_doubled": {
+      "log": "mutations/f4_stride_doubled.log",
+      "output": "mutations/f4_stride_doubled.json",
+      "returncode": 1
+    },
+    "spent_mod27_blind": {
+      "log": "mutations/spent_mod27_blind.log",
+      "output": "mutations/spent_mod27_blind.json",
+      "returncode": 1
+    },
+    "tri_ret_offset_shifted": {
+      "log": "mutations/tri_ret_offset_shifted.log",
+      "output": "mutations/tri_ret_offset_shifted.json",
+      "returncode": 1
+    }
+  },
+  "standing": "finite author-side exact evidence; no verification tier",
+  "status": "PASS"
+}

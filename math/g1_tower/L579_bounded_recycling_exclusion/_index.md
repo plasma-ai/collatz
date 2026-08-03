@@ -246,9 +246,12 @@ literature check alongside the standing flags on
 - [x] The docket pass's evidence/consequence repairs: N3 control polarity
   (fires, exit-determining, witness named), keeper snapshot byte-match
   restored, (v)'s exact B >= 2·⌈B/2⌉ − 1 unit carried.
-- [ ] Independent fresh-context verification of the repaired package (the
-  pre-repair package's pooled pass returned refuted-as-stated on the
-  surfaces above; clauses (i)–(vi) survived its disjoint route).
+- [x] Independent fresh-context verification of the repaired package:
+  refutation-failed under the repair-wave docket's isolated blind pass at
+  pin `751891a6` (the pre-repair package's pooled pass had returned
+  refuted-as-stated on the surfaces above; clauses (i)–(vi) survived its
+  disjoint route); tier 1 booked by the commissioning front, root
+  countersign filed.
 - [ ] The sparse-recurrence extension toward L427(b): between
   non-consecutive recurrences depth can reset, so the window's
   monotone-depth control is lost; LTE sparsity gives type-recurrence
@@ -261,9 +264,7 @@ literature check alongside the standing flags on
 
 **Next:**
 
-1. The re-verification pass on the repaired package (pooled with the
-   docket's repaired rows: L577, L578, L580, and L428).
-2. Extend the exclusion from consecutive stretches toward sparse
+1. Extend the exclusion from consecutive stretches toward sparse
    recurrences (the named growth-control obstruction), against
    [[g1_tower/L427_recycling_funnel/_index|L427]](b)'s open territory —
    from L580(b)'s qualitative rung toward the moving-threshold form.

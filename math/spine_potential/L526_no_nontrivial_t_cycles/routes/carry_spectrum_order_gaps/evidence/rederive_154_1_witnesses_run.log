@@ -1,0 +1,96 @@
+==========================================================================
+A. TWIN (K,A)=(7,11), c=-1 -- dynamics-first census (no word enumeration)
+==========================================================================
+  positive 3n-1 cycles with elements <= 400 : 3
+    cycle least=   1  A=  1  K=  1  [1]
+    cycle least=   5  A=  3  K=  2  [5, 7, 10]
+    cycle least=  17  A= 11  K=  7  [17, 25, 34, 37, 41, 55, 61, 68, 82, 91, 136]
+  [OK  ] exactly one (K,A)=(7,11) twin cycle found by dynamics
+  the (7,11) cycle, as a set : [17, 25, 34, 37, 41, 55, 61, 68, 82, 91, 136]
+  its word from x0=17      : (0, 1, 2, 3, 5, 6, 7)
+  [OK  ] its 11 orbit values are exactly the filed twin closure list :: [17, 25, 34, 37, 41, 55, 61, 68, 82, 91, 136]
+  [OK  ] every rotation closes and satisfies x*(2^A-3^K) = c*S(w) with c=-1 :: signed_Delta=-139
+  sample rotation rows (x, word, S(w)) : [(17, (0, 1, 2, 3, 5, 6, 7), 2363), (25, (0, 1, 2, 4, 5, 6, 10), 3475), (34, (1, 2, 3, 4, 6, 7, 8), 4726)] ...
+  [OK  ] S(w)/139 == x for each rotation
+  [OK  ] all eleven upper gaps are zero :: gaps={0}
+
+==========================================================================
+B. POSITIVE SATURATION (K,A)=(5,8), c = Delta = 13 -- dynamics-first
+==========================================================================
+  Delta = 2^8 - 3^5 = 13  (positive: True)
+  positive 3n+13 cycles with elements <= 6000 : 10
+  of those with A=8 total steps and K=5 odd   : 7
+  distinct words realised by those cycles      : 56
+  C(8,5) = 56 words in the cell
+  [OK  ] every one of the 56 words is realised by an actual positive 3n+13 cycle :: missing=[]
+  [OK  ] Delta > 0 at the saturation cell
+  [OK  ] for every word, x = S(w) is the cycle value at that word position
+  gcd(c, Delta) at the saturation cell = 13  (NOT primitive: the honest caveat the adjudication states)
+
+==========================================================================
+C. COORDINATE COLLAPSE (1)-(3): normalised spectrum == U below the cap
+==========================================================================
+  [OK  ] (A,K)=(8,5) normalised-cell prefix == U cap[0,B), B=60 :: |prefix|=20 B_H=60 B_L=665/8
+  [OK  ] (A,K)=(11,7) normalised-cell prefix == U cap[0,B), B=124 :: |prefix|=58 B_H=124 B_L=6305/32
+  [OK  ] (A,K)=(9,4) normalised-cell prefix == U cap[0,B), B=211/4 :: |prefix|=16 B_H=252 B_L=211/4
+  [OK  ] (A,K)=(12,8) normalised-cell prefix == U cap[0,B), B=124 :: |prefix|=58 B_H=124 B_L=19171/64
+  [OK  ] (A,K)=(10,3) normalised-cell prefix == U cap[0,B), B=65/2 :: |prefix|=9 B_H=1020 B_L=65/2
+  [OK  ] (A,K)=(13,9) normalised-cell prefix == U cap[0,B), B=124 :: |prefix|=58 B_H=124 B_L=58025/128
+  -- and the three displayed equivalences, exhaustively, at (A,K)=(8,5):
+  [OK  ] (1) membership equivalence verified at 240 integer targets below cap
+  [OK  ] (2) gap identity verified at 229 targets below cap
+  [OK  ] (3) integrality dichotomy verified at 240 targets
+
+==========================================================================
+D. AFFINE COVARIANCE of the one-sided gaps -- widened beyond the attack
+==========================================================================
+  [OK  ] covariance law holds in 1113 independent comparisons :: positive scale multiplies both gaps; negative scale exchanges them
+
+==========================================================================
+E. MCLD TAIL-SCOPE WITNESSES, rebuilt from mcld_program.md's stated rule
+==========================================================================
+  start x=347, c=+1, 2 complete crossing blocks
+    block start=  347 s=2 d=1 u=   87 v_3free=   29 end=  391
+    block start=  391 s=3 d=1 u=   49 v_3free=   49 end=  661
+  n_r=7 f_r=5 x_(n_r)=661 L'_r=1421
+  residual cell (k_r,a_r)=(3,6)   t_x(r)=98
+  collapse criterion  L'_r*2^(sum d)*3^(sum s) = 1381212  >=  2^(2A-K) = 262144  -> True
+  [OK  ] collapse criterion holds at the toy row
+  max C(6,3) = 152;  L'_r > max C : True
+  [OK  ] L'_r exceeds the residual spectrum maximum
+  words in C(6,3) with carry == t_x(r) : [(1, 4, 5)]
+  [OK  ] the tail target is a unique actual carry
+  tail deviation t_x - m_k = 79;  D_H = 60  D_L = 65/2  first cap = 65/2
+  [OK  ] tail deviation exceeds BOTH cap thresholds (height and support) :: dev=79 > D_H=60 and > D_L=65/2
+
+  affine crossing-boundary witness, rebuilt by dynamics:
+  cell (K,A)=(6,11) Delta=c=1319; x=1361
+  orbit = [1361, 2701, 4711, 7726, 3863, 6454, 3227, 5500, 2750, 1375, 2722]
+  word  = (0, 1, 2, 4, 6, 9); closes: True; least element: True
+  [OK  ] (6,11) c=Delta=1319 word closes on its least element
+  [OK  ] word has minimal period A=11 (no proper rotation symmetry)
+  full deviation = 696; first cap = 2059/2 -> below: True
+  [OK  ] full carry sits below its universal-prefix cap
+  split at n=4 (a crossing boundary: True)
+  tail word=(0, 2, 5) tail cell (K,A)=(3,7) S(V)=53 deviation=34
+  tail D_H = 124   tail D_L = 65/2   first cap = 65/2
+  [OK  ] tail carry sits ABOVE its own universal-prefix cap (TC fails here)
+  NOTE: this witness violates the SUPPORT cap D_L=65/2 only (height cap D_H=124 is not violated); the literal +1 witness above violates both.
+
+==========================================================================
+F. CORNER COROLLARY inequalities (6)-(11), re-derived symbolically
+==========================================================================
+  corner cell K=205632218873398596256
+             A=325919355854421968365   h=A-K=120287136981023372109
+  [OK  ] X*/t0 < 767/500 by exact cross multiplication :: 8616779572776974378680500 < 8617246297068347304349867
+  (8) coefficient 35/64 - 267/500 = 103/8000 (= 103/8000: True)
+  [OK  ] (8) 103/8000 * 2^A > 9/4 * 2^K holds for h >= 8 :: needs 2^h > 18000/103
+  (9) (D_7-D_0)/2^K = sum_(j=2..8) 3^j/2^(j+1) = 18531/512 = 36.1934 < 37
+  [OK  ] (9) D_7 - D_0 < 37 * 2^K
+  (10) (D_H-D_0)/2^K = 29/64*2^h + 3/4; at h=7 that is 235/4 > 37
+  [OK  ] (10) D_H - D_0 > 37 * 2^K already at h = 7
+  [OK  ] corner h is astronomically above both thresholds
+  [OK  ] D_H < D_L at the corner (height is the first cap) :: (3/2)^K > 1000/499 already at K=20; corner K is ~2e20
+
+==========================================================================
+CONVERGE_REDERIVE_OK -- all independent re-derivations agree

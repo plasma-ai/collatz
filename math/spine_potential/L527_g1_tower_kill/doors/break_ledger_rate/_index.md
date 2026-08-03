@@ -17,13 +17,22 @@ desc: |
   spacing-not-payment verdict; the menu-resolution law walls the
   rational-shift menu class and classifies every fixed polynomial
   2-adic observable as mu*depth + O(1); the J/over-depth column is
-  closed by the auto-funding wall extension. A fragment ledger, price
-  displays, and obstruction records carry the rest.
+  closed by the auto-funding wall extension. The operative bar is the
+  Psi-form missing object — a functional Psi(w, K) with (i) an
+  arithmetic obstruction at finite scale (every realizer
+  M >= Psi(w, K)) and (ii) sup_K Psi = infinity on the residual cell —
+  with its four-supplier ledger (collision, description, LOCK,
+  per-fiber measure) all failing (ii), the height-arrival diagnosis
+  (bind at scale K before the height reaches 2^K), the lift-bit tail
+  as the one irreducible target (laws of record on the
+  lift_bit_law_of_record lead), and lane pricing against spawning
+  one-family linear-forms kills. A fragment ledger, price displays, and obstruction records
+  carry the rest.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-07-30T16:13:53Z
+updated: 2026-07-31T02:49:32Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/break_ledger_rate
@@ -36,9 +45,11 @@ saturated flat family driver with its orbit-replaying control,
 the block-level census (generator of record, four independent
 checks, the dip analysis), the cheap-window run-cap disproof
 witnesses, the menu-resolution and polynomial-classification
-machine faces, and the radical-currency slack checks (the
-slackness arithmetic, the tight-face pinch, the fresh-prime
-calibration probe) — exact integers, mutation-controlled.
+machine faces, the radical-currency slack checks (the slackness
+arithmetic, the tight-face pinch, the fresh-prime calibration
+probe), and the Psi-form bar calibrations (Psi_lock on real
+orbits, the cell words' lift-bit baseline) — exact integers,
+mutation-controlled.
 
 ***
 
@@ -198,6 +209,236 @@ is a statement about one pair `(d, m)` and dies to one realizing pair.
 This is the exact form of the
 [[spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/_index|reset-toll
 ceiling]] for the per-hop class.
+
+## The bar, Ψ-form (operative)
+
+Every statement in this section is tier 0 (candidate proof, own chain)
+except where a live tier is cited; consumed at live tiers:
+[[g1_tower/L577_anchor_clearance_reduction/_index|L577]],
+[[g1_tower/L578_clearance_financing_cap/_index|L578]](a),
+[[g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
+[[g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
+chain), [[wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
+(tier 2). Vocabulary is the
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/_index|positional_height_complexity_fence]]
+lead's ("the fence"), with `F_w(K) = H*_w(p_w(K))/2^K`,
+`C_fire = {w : liminf_K F_w(K) = 0}` (where the fence's THEOREM 1
+fires) and `C_res = {w : liminf_K F_w(K) > 0}` (the residual cell).
+
+> **The missing object.** Find a functional `Ψ(w, ·)` such that
+>
+> - **(i)** every realizer `M ≥ 1` of a word `w ∈ C_res ∩ (DIV*∧H1)`
+>   satisfies `M ≥ Ψ(w, K)` at every scale `K` — an arithmetic
+>   obstruction at finite scale; and
+> - **(ii)** `sup_K Ψ(w, K) = ∞` for every `w ∈ C_res ∩ (DIV*∧H1)` —
+>   provable from the cell's structural laws.
+>
+> Then L527 holds on `C_res`, and the fence's THEOREM 1 covers `C_fire`.
+
+Why this and not a word-space property: by the descriptive-axis wall
+([[spine_potential/L527_g1_tower_kill/leads/descriptive_axis_wall/_index|descriptive_axis_wall]],
+(W1)) the weakest word-space demand that implies non-realizability —
+`R_N → ∞` — IS the target. So a demand law is never a reduction; its
+content is exactly the separate provability of (i) from arithmetic and
+(ii) from the cell. The Ψ-form makes that split explicit.
+
+**The Ψ-ledger of record (four suppliers, four (ii)-failures).**
+
+| Ψ | (i) | (ii) on `C_res` | Verdict and warrant |
+|---|---|---|---|
+| `Θ_w(K) = (2^K+1)/H*_w(p_w(K))` — the collision mechanism | proved (the firing inequality `2^K + 2 ≤ M·H*_w(p_w(K)) + 1`, `positional_height_complexity_fence`) | **FALSE** | THEOREM N: `sup_K Θ_w ≤ 2^{64}+1` on an explicit positive-entropy member (`collision_firing_boundary`), memberwise, K-range closed at every `K ≥ 65` by T1/T2 and finitely below; the root's reach bounds price it numerically (rate ceiling `γ·2^h ≤ log₂(9/4) < 2` so `K_0 ≥ 3` always; firing window `(log₂(M·h_1 − 1), K_0(γ,h))`, so reach is `M < 2^{K_0}+1`) |
+| `Ψ_desc(w,N) = 2^{K(w↾N) − a·log₂N − a} − 1` — description length | proved (the coding inequality `K(σ) ≤ log₂(R_N(σ)+1) + a·log₂N + a`; the additive constant is load-bearing — the constant-free display fails at `(N, R_N) = (1, 0)`, where its right side is zero while prefix-free universality forces `K(0) ≥ 1`; for `N ≥ 2` the constant absorbs into `a·log₂N`) | **FALSE** | the descriptive-axis wall (W3): L614's saturation word is a computable member of `C_res`, and computable words have `K(w↾N) = O(log N)` |
+| `Ψ_lock(w,r) = (2^{⌈Q_r/5⌉} − 1)/H_w(r)` — the LOCK in the clearance currency | proved (below) | **not new** | Observation Z (below): unbounded only where the mantissa bank stays bounded — an inventory of which L579 excludes only the consecutive bounded-gap face on divergent orbits |
+| the per-fiber 2-adic irrationality measure ([[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame]], reach widened by [[spine_potential/L527_g1_tower_kill/routes/qlane_fold_program/_index|qlane_fold_program]]) | proved-candidate on covered fibers, height-arrival PASSED (a tail-consuming instrument; certificates of height `2^{0.9796K} < 2^K`) | **fails by GRAMMAR-ARRIVAL** | the instrument requires exact-ladder words, and generic residual-cell members never arrive; a landed measure yields the per-fiber zero-run modulus `≤ (μ − 1)N + log₂(1/C)` — the lift-bit tail killed on the covered fibers; the integer-slice weakening `μ_Z` (denominators `A₁ = 1`) is all TIF* needs |
+
+**Ψ_lock, stated and proved (candidate proof, tier 0, own chain).**
+
+> Let `w ∈ DIV*∧H1` and let `M ≥ 1` realize `w`. At every pd anchor `r`
+> with clearance `Q_r > 0`,
+> `M ≥ Ψ_lock(w,r) := (2^{⌈Q_r/5⌉} − 1)/H_w(r)`.
+
+*Proof.* L601's cylinder identity in positional coordinates gives
+`x_r = P_r(M + S_r)` and `H_w(r) = P_r(1 + S_r)`; for `M ≥ 1`,
+`M + S_r ≤ M(1 + S_r)`, hence `x_r ≤ M·H_w(r)`. At a pd anchor, L578(a)
+(equivalently L577(E)'s pd criterion `5a ≥ Q_r` read at the anchor's own
+run point) gives `5a_r ≥ Q_r`, so `a_r ≥ ⌈Q_r/5⌉`; and
+`x_r + 1 = 2^{a_r}m_r` by the definition of the depth, so
+`x_r ≥ 2^{a_r} − 1`. Divide. ∎
+
+**Dependency standing (disclosure).** The proof's first step consumes
+L601's cylinder identity — the bridge from `M + S_r` to the actual value
+`x_r`, load-bearing, not notation. L601's live ledger row is proved,
+tier 0 (author-recorded, own chain — no independent-verification rung);
+the lock rides that standing until L601 crosses it.
+
+> **Observation Z (prose judgment on the axis, not a theorem).** Since
+> `2^{⌈Q_r/5⌉} ≤ 2^{a_r} = (x_r+1)/m_r`, every realizer gives
+> `Ψ_lock(w,r) ≤ (x_r+1)/(m_r·H_w(r)) ≤ M/m_r + o(1)`. So
+> `sup_r Ψ_lock = ∞` requires anchors whose mantissa bank stays bounded.
+> Of that bounded-bank inventory, L579 excludes only the consecutive
+> bounded-gap face: an infinite CONSECUTIVE anchor tail satisfying both
+> `g_n ≤ G` and `m_n ≤ M₀` is impossible past an explicit depth
+> `d*(G,M₀)`. Bounded banks with unbounded gaps, and sparse
+> non-consecutive bounded-bank recurrences, are expressly outside that
+> conclusion and are not excluded here.
+
+**Consequence of record.** L578's financing cap and L579's bank
+exclusion are two faces of one functional on the consecutive
+bounded-gap bounded-bank face — the one face L579 has closed; the cap
+is lethal there. This sharpens L578(f)'s "financing caps and not a
+contradiction". On the remaining bounded-bank faces (unbounded gaps;
+sparse non-consecutive recurrences) L579 concludes nothing, so the LOCK
+axis is narrowed, not closed, as a source of a NEW Ψ: a new supplier
+would have to bind on those surviving faces.
+
+**Calibration (runnable evidence).** Because Ψ_lock consumes neither
+divergence nor H1, it is testable on ordinary convergent orbits. Over
+the orbits of seeds `1..4000` — 28,133 pd anchors with `Q_r > 0`, pd
+decided from the definition (suffix maximum of `B_k = 3a_k − 2k`) and
+the clearance from L577(B)'s closed form — the checker
+(`evidence/psi_lock_on_real_orbits.py`, exact `Fraction` arithmetic;
+run `python3 psi_lock_on_real_orbits.py`, expect `CHECKS=5 FAILURES=0`,
+JSON beside it) reports: no violation of (i); no violation of
+Observation Z's cap; `max_r Ψ_lock/M = 0.142857` over the entire sample
+(attained at `M = 7`, `r = 0`, `d = 3`, `Q = 1`, `m_r = 1`); and the
+ratio's mantissa dependence is visible — `max Ψ_lock/M = 0.142857`
+among anchors with `m_r = 1` (557 of them) against `0.058824` among
+anchors with `m_r ≥ 8` (10,077 of them). On real orbits the bank is
+almost never small, which is the empirical face of why this axis cannot
+reach. The same run re-verifies L601's cylinder identity exactly at all
+28,133 anchors.
+
+**The bar's diagnosis (prose judgment — the pattern, not a theorem).**
+Each of the first three Ψs above is `2^{(exponent the word supplies)} /
+(height the orbit has reached)`, and in every case the word-supplied
+exponent is capped at a fixed fraction of the log-height: `K` by the
+complexity address arriving after `n*(K)` (THEOREM N's T1/T2, on
+[[spine_potential/L527_g1_tower_kill/leads/collision_firing_boundary/_index|collision_firing_boundary]]
+— the height reaches `2^K` first), `K(w↾N)` by computability, `Q_r/5`
+by the mantissa bank. Hence the bar in one sentence:
+
+> **The instrument must bind at scale `K` BEFORE the orbit's height
+> reaches `2^K`.**
+
+Every filed failure on this terrain is an arrival race lost: the first
+three rows lose to the height getting there first; the fourth passes
+height-arrival and loses on the other axis — GRAMMAR-ARRIVAL, its input
+class (exact-ladder words) never arriving at generic residual-cell
+members. A candidate instrument that cannot say where it binds relative
+to `n*(K) = min{n : P_n ≥ 2^K}`, and on which words of the cell its
+hypotheses hold, has not been priced against this bar.
+
+**Bar clarification (free-zone subsumption).** A demand region with a
+finite free-zone window (see
+[[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone]])
+is subsumed at every late anchor of every realized orbit and does not
+open this door; a posed demand law must exhibit an infinite free-zone
+window before it is priced.
+
+**The one target both walls leave standing (measured).** By L601,
+`ν(w) ∈ Z≥0` iff its binary expansion terminates, i.e. iff the lift
+bits `η_N` (`R_{N+1} = R_N + η_N2^N`) are eventually 0; elementary
+bookkeeping gives them locally as `η_N = bit_N(A_N) ⊕ σ_N` with
+`A_N = (−C_N3^{−O_N}) mod 2^{N+1}`. So the door's demand, stripped to
+its irreducible form, is: **the cell's grammar must forbid an
+eventually-zero lift-bit sequence.**
+
+This target escapes both walls: "eventually zero" is a TAIL property,
+so [[g1_tower/L600_post_tape_universality/_index|L600]]'s finite-window
+universality does not defeat it, and it never compares a
+scale-`K` count against the orbit's height, so the height-arrival
+diagnosis does not apply.
+
+Measured baseline (computational evidence,
+`evidence/seed_digits_of_cell_words.py`; run
+`python3 seed_digits_of_cell_words.py`, expect `CHECKS=7 FAILURES=0`,
+JSON beside it; exact arithmetic over `N = 3000`, with integer-seed
+controls confirming `η`-ones = popcount and termination at
+`bit_length − 1`):
+
+| explicit cell word | lift-bit density | longest zero run | ones in second half |
+|---|---|---|---|
+| L614 saturation word (in `C_res`) | 0.5037 | 9 | 773 / 1500 |
+| STRATA-2 greedy strip witness (in `C_fire`) | 0.5033 | 14 | 751 / 1500 |
+
+Two consequences for the bar. (a) The descriptive-axis wall carries no
+realizability threat: the computable residual-cell witness is visibly
+non-realizable, needing an infinite zero run where 3000 bits show at
+most 9. (b) The measured density is indistinguishable from 1/2 —
+precisely the constant the carry-correlation / one-bit-past-horizon
+instrument predicts — so that instrument has a named target and a
+baseline, and must deliver DETERMINISTIC avoidance along the clearance
+grammar rather than an ambient marginal.
+
+**Currency record.** The lift-bit tail demand's laws of record are
+carried on
+[[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]
+— the door's irreducible target is the lift-bit tail; that lead carries
+the laws, this bar carries the pricing.
+
+**What this bar does to the two remaining named shapes.**
+
+- **Measure extraction on ramp fibers**
+  ([[spine_potential/L527_g1_tower_kill/routes/measure_extraction_endgame/_index|measure_extraction_endgame]],
+  audit-gated on the Tschakaloff base): read as a Ψ — the ledger's
+  fourth row. A finite 2-adic irrationality measure is (i)-shaped and
+  passes height-arrival; its (ii) fails by grammar-arrival, and the
+  surviving question is the fold/multiplier uniformization
+  ([[spine_potential/L527_g1_tower_kill/routes/qlane_fold_program/_index|qlane_fold_program]]'s
+  moving-comb fold lemma), not the height race.
+- **Carry correlation / one-bit past horizon** (Mauduit–Rivat shape):
+  an ambient equidistribution bound supplies (i) at best in measure,
+  and the descriptive-axis wall applies verbatim to any almost-all
+  conclusion — the target is a single computable branch. To clear this
+  bar it must be conditioned on the H1/clearance grammar and yield
+  deterministic avoidance.
+
+**Lane pricing: do NOT spawn "kill one explicit family" as a
+linear-forms attack.** Obstruction record (candidate proof of
+obstruction, tier 0, own chain; measured). For
+[[g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
+family (`g_i = 1`, `d_{i+1} = d_i + 1`) realizability forces
+`m_{i+1}2^{d_i+2} = 3^{d_i}m_i + 1` at every hop — verified on a
+genuine integer orbit (the least seed following the word for `N = 425`
+steps; 24 hops, exact). Its telescope is
+[[g1_tower/L592_moving_threshold_bridge_height/_index|L592]]'s bridge
+identity `2^{ν_H}m_H = 3^{O_H}m_0 + c_H` with
+`O_H = Hd_0 + H(H−1)/2`, `ν_H = O_H + 2H`. Two facts:
+
+1. **In a window anchored at the SEED there is no Diophantine smallness
+   at all.** `c_H` is dominated by its FIRST term, so
+   `Λ_H = ln(1 + c_H/(3^{O_H}m_0)) → ln(1 + κ/m_0)` with
+   `κ = Σ_i 2^{ν_i}3^{−O_{i+1}}` independent of `H` and dominated by
+   `3^{−d_0}`. Measured at `d_0 = 4`: `κ = 0.01624` (first term
+   `3^{−4} = 0.012346`), and `−log₂Λ = log₂m_0 − log₂κ` to three
+   decimals. This is the inside view of L592's `ε < 1.4427H/X` being
+   vacuous when `X` is the seed.
+2. **In a LATE window the smallness exists but the import misses by its
+   own factor.** There `ε ≈ 3^{−d_i}/m_i = (2/3)^{d_i}/(x_{r_i}+1)`,
+   while [[g1_tower/L591_linear_forms_import_row/_index|L591]]'s C1
+   interface gives `|Λ| > (e·B_w)^{−C_M}` with
+   `C_M ∝ max(log M_bank, 0.16)`, `B_w = Θ(d_i)`. A contradiction needs
+   `d_i ≳ C·log x·log d_i` against the hard cap `d_i ≤ log₂(x_i + 1)` —
+   a miss by `C·log d_i` — and this family's bank is unbounded
+   (L614(d)), which is exactly the antecedent the bounded-bank
+   exclusions (L579,
+   [[g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]],
+   L591/L592's `u ≠ 1` face) require.
+
+So killing one explicit residual-cell family is not cheaper than the
+general problem on this machinery. The lane worth pricing from the same
+terrain is the lift-bit target above.
+
+**Fences.**
+
+1. H1 enters ONLY in the TENDING form (L577's fence 2; the shell's
+   do-not-weaken warning is load-bearing).
+2. Nothing here bounds any orbit or closes any cell: the bar is a
+   demand on future instruments, and the ledger's four rows are
+   negative results.
+3. Root-deck rows (the exclusion law, the fence's THEOREM 1 and
+   Corollaries, the corrected CAP law and the reach bounds) INFORM;
+   every composed statement above carries its conditionality inline.
 
 ## The exit census (the sharpened question, measured; tier 0, computational evidence)
 
@@ -1715,9 +1956,374 @@ stands unchanged:
    profile as the killed rigid words; entropy is the ONLY axis
    separating them from proved-TIF\* words.
 
-Point 3's final clause is the sharpest current statement of why this
-door is rank 1: the wall witnesses and the killed family are
-indistinguishable in every currency this area currently owns
-(clearance, depth floor, gap, bank growth, record drop) and differ only
-in subword entropy — so any rate law that ignores entropy is already
-refuted by the pair.
+This entropy bar is superseded as operative — a positive-entropy
+residual-cell word can be computable, so the surviving axis is not
+description/entropy but the height-arrival diagnosis — and the
+operative bar is the section "The bar, Ψ-form (operative)" above.
+
+## The rate-currency gap opened by the corridor closure (tier 0, author-recorded)
+
+The 2-adic Hankel closure of the R1 family
+([[spine_potential/L527_g1_tower_kill/routes/cyclotomic_hankel_2adic_window/_index|the route]],
+candidate, conditional) trades measure strength for coverage, and the
+trade prices a demand in exactly this door's currency. Rochev 2011
+Theorem 1.1's quantitative part gives
+`|L|_2 >= |eta|_2 exp(-(C_0 + eps)(log H)^{3/2})` — weaker than EVERY
+polynomial bound — while the Väänänen–Wallisser SATZ that already held
+the `h/c > theta*` half gives the polynomial `|L|_2 > Lambda H^{-1-theta-eps}`
+(both conclusion shapes now primary-verified at statement level; both
+proofs unaudited imports). Consequence: on the low sub-corridor
+`0 < h/c <= theta*` the corpus now holds irrationality of the R1 seeds
+with NO usable linear-independence measure. Any chain that needs a RATE
+on that band — this door's missing object is precisely the
+divergent-side rate law — has a named, quantified gap: supply a
+polynomial (or any sub-`(log H)^{3/2}`-exponent) measure there, or route
+the rate demand around the theta flank entirely. **Fence:** this block
+bounds nothing and asserts no tier; it names a currency gap the closure
+created, so no future pose books the corridor closure as rate-side
+coverage.
+
+## Obstruction record — the carry-seed alignment recurrence, and the cylinder-coordinate pre-kill (3.17; tier 0, author-recorded)
+
+The recurrence itself, exact and total, lives on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]
+(with its evidence). This block records what it prices for THIS door:
+the anti-rebuy consequence, the horn in the surviving currency, why
+that restatement does not open the door's face, and a new mechanical
+pre-kill. Rungs inline; the door's bar is unchanged.
+
+**1. The zero-refinement anti-rebuy (Candidate proof).** The door's
+operative bar asks for an arithmetic functional that (i) lower-bounds
+every integer realizer at each finite scale and (ii) diverges on every
+residual `DIV* ∧ H1` word. The alignment recurrence supplies NEITHER,
+exactly: after an integer seed's bit length every forced least
+representative is that same integer `m` — the refinement lift is zero
+at every later window (measured: 102,857 post-exhaustion pd-anchor
+windows over seeds 1..8,191, 94,666 zero-refinement transfers, no
+exceptions) — while the adaptive hit quotient keeps moving (seed 6375:
+consecutive pd anchors `(t,L,H) = (27,11,1)`, `(42,6,519)`, gap data
+`(h,b,K,K₀) = (4,1,2,15)`, exact balance `2^{10}·519 = 3^{12} + 15`).
+The per-window "index" `2^L` is the size of a nested cylinder
+containing one object, not a consumed budget. This is the exact
+algebraic form of the door's standing anti-rebuy record ("finite input
+bits are not a decreasing future budget"). **Do not re-buy a per-window
+index count in any currency.**
+
+**2. The horn in the surviving currency (Candidate proof).** At
+consecutive pd times separated by a run boundary, at exact depths
+(`H, H'` odd): `L' = v2(3^{L+b}H + K₀(v)) − h`; along the pd-anchor
+stream H1's TENDING horn is exactly
+`v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞`. Top-of-range form:
+`K₀(v) ≤ 6^{|v|}`, so whenever `L' > 1.585h` the demand reads
+`H_i ≡ −3^{−(L_i+b_i)}K₀(v_i) (mod 2^{h_i+L_{i+1}})` — the hit quotient
+must land in a residue class described by `O(h_i)` bits, to precision
+`2^{h_i+L_{i+1}}` with `L_{i+1} → ∞` (census: the `O(h)`-bit target fits
+strictly below the modulus at 54,423 of 54,423 boundary pairs — the
+regime is the whole stream). This is the pointwise shape of the
+`4^{−D}` measure-level price recorded on
+[[spine_potential/L527_g1_tower_kill/routes/fixed_point_return_composition/_index|fixed_point_return_composition]]
+link 5. It is an **equivalent formulation, not a reduction** — an
+identity, excluding nothing by itself.
+
+**3. Why the restatement does not open the door's face (prose
+judgment).** The demand is now "a 2-adic linear form is small"
+(`v2(3^aH + K₀) ≥ h + V`). The published genre is p-adic linear forms
+in logarithms (Yu Kunrui's p-adic Baker bounds) — **UNVERIFIED-IMPORT,
+shape only**: no theorem is quoted or consumed; the pricing rests only
+on the height dependence every bound in the genre carries. Such bounds
+are at best linear in the heights of `H` and `K₀`; but `log₂H_i` grows
+linearly in `t_i` along a divergent orbit, and the demand to be
+contradicted, `h_i + L_{i+1} ≤ log₂(y_{t_{i+1}}+1)`, is also linear in
+`t` — the bound sits at or above the demand at every scale: **vacuous**.
+This is the 3.12 pre-kill's structural miss ("seed-window smallness
+vacuous, late-window misses by `C·log d`") reappearing one step past
+the currency change. The clearance-currency restatement does not pay
+the linear-forms wall; it relocates the horn. Free-zone verdict: the
+route was licensed past the anchor free-zone pre-kill because it
+consumes `ν`-integrality; integrality then freezes the seed-class
+currency, and the hit-quotient currency exhibits no infinite free-zone
+window either — at every boundary pair the demanded class is already
+the one the orbit occupies.
+
+**4. The walling brick, sharpened (prose judgment, not a theorem).**
+The residue class in the top-of-range form is computed from
+`(L_i, b_i, h_i, v_i)` — data read off the SAME orbit segment whose hit
+quotient must lie in it. Every law derivable from the cylinder identity
+carries this self-reference, and self-referential membership is
+automatic. A successor must constrain `H_i` by data NOT determined by
+the segment that defines its class: an external currency — a
+height/rent inequality with a genuinely arithmetic input, an
+equidistribution statement about the middle binary digits of `3^am`, or
+a counting law over a family rather than along one orbit.
+
+**5. NEW PRE-KILL for this bar — the cylinder-coordinate test (parts
+1–4 Candidate proof with machine leg; the quantifier is prose
+judgment).** Determinism of the stream: the parity word and `ν(w)` are
+in bijection; the orbit and the hit/gap stream are in bijection
+(`y_{t_i} = 2^{L_i}H_i − 1`); and the gap word is NOT free — its
+leading-zero count is forced, `Z_i = v2(3^{L_i}H_i − 1) = v2(y_{t_i+L_i})`
+(verified at all 54,423 consecutive pd-anchor pairs over seeds 1..4095),
+and recursively every run length and zero block inside the gap is a
+`v2` of the current value (future-determined; NOT bounded-look-ahead
+computable in general — see the horizon clause below). Hence
+`(L_0, H_0)` determines the whole stream: after any change of
+coordinates there is exactly ONE degree of freedom, the seed. Every
+forced-window condition is a condition on that one parameter, and
+consecutive conditions are nested refinements, in all three coordinate
+systems (centres, least residues, hit quotients). Even the pd-gap free
+zone (the score telescope: every gap anchor `s` has
+`2(t_{i+1} − s) < 3(L_{i+1} − 1)`; verified, binding at 39,299 of
+54,423 pairs) excludes nothing — `Z_i` is itself forced, so the
+free-zone inequality is one more condition on the seed, never a
+resource bound.
+
+> **PRE-KILL (mechanical).** A pose is pre-killed if its deciding
+> quantity is a function of the cylinder coordinates alone (the word,
+> `C_N`, `ν`, `H_i`, `K`, `K₀`, `δ`, `Z_i`, the anchor scores, the
+> free-zone lengths). Such a quantity is an identity in the seed and
+> cannot exclude an orbit. Passing requires an input that is not a
+> function of those coordinates: (i) an Archimedean-vs-2-adic
+> inequality (the two-completion pinch — the rent floor
+> `y_{t_i} ≥ 2^{L_i} − 1` against the growth law), (ii) a Diophantine
+> input (an effective irrationality measure — L328's role in the depth
+> law), or (iii) a counting statement over a family rather than along
+> one orbit. Applied retrospectively, this test pre-kills the 3.17
+> leg-4 hope before construction. It stands beside the anchor
+> free-zone gate, not in place of it.
+
+> **The pre-kill's recorded exception (the horizon clause).** The test
+> bars deciding quantities that are functions of the cylinder
+> coordinates alone. One genuine escape of type (i) is already tracked
+> and now exact: on integer orbits, pd-ness itself is decided by an
+> `O(log₂H_i)` look-ahead (the pd decision horizon — kernel clock +
+> `3³ < 2⁵`; see
+> [[spine_potential/L527_g1_tower_kill/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]'s
+> horizon section). What it buys: pd/depth events over any bounded seed
+> family become explicit cylinder events with uniform window length — a
+> counting instrument over families (escape (iii)) with Archimedean
+> warrant (escape (i)). What it does not buy: the census fence stands —
+> a count cannot exclude scheduled existence, so the horizon feeds
+> family-level poses, never a one-orbit exclusion by itself; and on
+> `Z₂` the surrogate is FALSE (cylinder refinement), so no cylinder-only
+> argument can reproduce it. A pose claiming this escape must consume
+> the horizon's Archimedean budget explicitly, or it is re-buying the
+> cylinder identity.
+
+## Obstruction record — the fixed-look-ahead ceiling wall (tier 0; Candidate proof for the ceiling inequality and the growth computation, Computational evidence for the margins)
+
+**What is walled.** Escaping the archimedean deficit by widening the
+toll-transfer instrument's look-ahead
+([[g1_tower/L604_toll_transfer_seed_lift/_index|L604]]'s law composed
+across blocks; the one-block reach is on
+[[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]'s
+seed-lift section). On `w*` — the standing enemy, deep in the
+sub-critical region — the multi-block toll sits under the deficit at
+every fixed look-ahead, and the unbounded-look-ahead reading re-buys
+the cylinder identity.
+
+- **The ceiling (Candidate proof).** Composing the hit recurrence
+  across `m+1` blocks — `2^{A_j}H_{j+1} = 3^{d_j}H_j + e_j` with
+  `e_j = 2^{g_j} − 1`, `A_j = g_j + d_{j+1}` — gives
+  `2^K H_{i+m+1} = P·H_i + E` with `P = 3^{Σd_j}` and
+  `K_i^{(m)} = Σ_{j=i}^{i+m}(g_j + d_{j+1})`, so
+  `H_i ≡ −P^{−1}E (mod 2^{K_i^{(m)}})`, and the seed-lift transfer
+  reads `log₂(M+1) ≥ ρ_i^{(m)} − δ_i − 2` on every positive realizer.
+  Definitionally `ρ_i^{(m)} ≤ K_i^{(m)} − 1`: **the instrument is
+  vacuous at every row with `K_i^{(m)} − 1 ≤ δ_i`.**
+- **`w*` sits under the ceiling at every fixed `m` (Candidate proof
+  for the growth computation).** `w*` pays `g_i = 1` after every
+  anchor run and re-enters through its ascending staircase, so its
+  forward window sums grow by `5/3` per staircase step:
+  `K_i^{(m)} ≈ (5/3)^m·d_{i+1}` with `d_{i+1} ≈ 5(i+2)` at an anchor,
+  against a deficit `δ_i ≈ (4/3)L_i = (4/3)·2^{i+4}` — clearing the
+  ceiling forces `m ≳ 1.36·log₂L_i → ∞`. So at every FIXED `m`,
+  `K_i^{(m)} − 1 ≤ δ_i` for all large `i`.
+- **Measured margins `K_i^{(m)} − 1 − δ_i` at `w*`'s anchors
+  (Computational evidence; exact integers).**
+
+  | `L` | `δ` | `m=0` | `m=1` | `m=2` | `m=3` | `m=4` | `m=5` | `m=6` | `m=7` | `m=8` |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | 512 | 491 | -444 | -364 | -231 | -10 | 359 | 973 | 1998 | 2055 | 2151 |
+  | 1024 | 1125 | -1069 | -973 | -814 | -548 | -106 | 631 | 1860 | 3909 | 3978 |
+  | 2048 | 2435 | -2367 | -2252 | -2061 | -1743 | -1212 | -327 | 1147 | 3605 | 7702 |
+  | 4096 | 5105 | -5024 | -4886 | -4657 | -4275 | -3638 | -2576 | -806 | 2143 | 7058 |
+  | 8192 | 10505 | -10446 | -10347 | -10182 | -9907 | -9448 | -8684 | -7410 | -5286 | -1747 |
+
+  Every fixed-look-ahead column is NEGATIVE at the deepest tabulated
+  anchor, and each column falls to a widening shortfall down the
+  anchor rows once the look-ahead is past the staircase transient.
+  Calibration honesty: the measured tails of the `w_R` and ATS0 scans
+  clear the ceiling already at `m = 0` — the wall is `w*`'s geometry
+  (`g = 1`, staircase re-entry), not a defect of the instrument.
+
+- **The escape that is not one — DEAD BY TAUTOLOGY (Candidate
+  proof).** Letting the look-ahead grow until `K` clears the deficit
+  does return huge scores on `w*` (at the `d = 4096` anchor,
+  `δ = 5105`: the ceiling clears at `m = 7`, and by `m = 9` the
+  residue returns `K = 20,357`, `ρ = 20,356 = K − 1`, score
+  `+15,251`) — and proves nothing about existence. If `w` IS realized
+  by `M` then `H_i` is a finite integer and `r_i^{(m)}` stabilises at
+  `H_i` once `K > log₂H_i`; hence `sup_m ρ_i^{(m)} = ∞` at fixed `i`
+  is EQUIVALENT to `H_i ∉ Z_{≥0}` — the conclusion itself. Saturation
+  at large `K` is the *signature* of non-realizability, never a
+  finite proof of it. This is exactly the cylinder identity the
+  PRE-KILL box above forbids re-buying, with its horizon clause as
+  the only exception; the finite scores read correctly as valid
+  finite lower bounds (`M > 2^{15249}` on that `w*` prefix).
+
+**Surviving escapes, and only these two.** (a) A look-ahead growing
+like `log` of the depth — which lands inside the horizon clause's
+fence and must consume the horizon's archimedean budget explicitly.
+(b) A sign-site other than the `+1` carry — a congruence on `H_i`
+whose modulus grows with `d_i` rather than with `d_{i+1}`: `w*`
+defeats the `+1` toll BECAUSE it pays `g_i = 1`, and an instrument
+keyed to `d_i` would not care.
+
+**Provenance.** The `w*` measured here is bit-identical to the corpus
+word: the probe's builder is THEOREM T's own window rule (the bridge
+evidence's rebuild), and the tabulated anchor deficits are the
+published nine-anchor `δ` series' last five entries, gated exactly.
+
+**Evidence.** `evidence/multiblock_toll_probe.py` (the margin grid
+with its anchor-`δ` and last-anchor-negativity gates, the per-start
+ceiling/score scans on `w*`, `w_R`, and ATS0, and the pinned
+dead-by-tautology row). Run: `python3 multiblock_toll_probe.py`;
+expect `RESULT GREEN multiblock_toll_probe` (JSON under `output/`).
+
+## Obstruction record — the saturation demand and its instrument class (tier 0; rungs split inline)
+
+**The demand being priced.** The toll-corrected deficit criterion
+([[spine_potential/L527_g1_tower_kill/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]'s
+seed-lift section) leaves one open input on sub-critical ground: the
+**saturation demand** — prove `ρ_i ≥ g_i + c·d_{i+1}` for some fixed
+`c > 0` at infinitely many `i` on a designed schedule, where
+`r_i = [3^{−d_i}(1 − 2^{g_i})]_{2^{g_i+d_{i+1}}}` and
+`ρ_i = ⌊log₂r_i⌋` (the adjacent-gap lemma is the `c = 0` case). This
+record fixes what can and cannot supply it.
+
+- **The size lemma (Candidate proof; sharp where it bites).** If
+  `2^{d'} ≥ 3^d·2^j + 1` then `r_g ≥ 2^{g+j}` for EVERY `g ≥ 1` — no
+  selector, no adjacency: `ρ_g ≥ g + ⌊d' − d·log₂3⌋`. *Proof:*
+  `r_g < 2^{g+j}` means some `ρ ∈ [0, 2^{g+j})` has
+  `3^dρ ≡ 1 − 2^g (mod 2^{g+d'})`; then `3^dρ + 2^g − 1 > 0` is a
+  nonzero multiple of `2^{g+d'}`, so `2^{d'} < 3^d·2^j + 1`. ∎
+  Machine face: 11,700 windows at 300 exact thresholds, zero
+  failures; ONE BIT below the threshold the guarantee fails in 22 of
+  the 300 cases — the bound is sharp where it bites. The
+  adjacency-selector variant obeys the same size law (threshold
+  `2^{d'} > (2^{j+1}+1)·3^d + 1` for "at least one of the adjacent
+  windows `g, g+1` clears `2^j`"; `j = 0` recovers the adjacent-gap
+  lemma).
+- **The size-argument wall (Candidate proof).** On a schedule with
+  `d_{i+1}/d_i → R`, `g_i/d_i → β` (`α = log₂3`):
+  `δ̂_i/d_i → (α−1−β)/(R−1) − 1`; the `j = 0` guarantee fires iff
+  `R(1+β) > α` — EXACTLY the parametric wedge, so the wedge is the
+  honest boundary of the `j = 0` toll, not an artifact of the
+  family's construction; the size lemma pays `j/d_i → R − α`,
+  NEGATIVE on all sub-critical ground; and the size-augmented score
+  `β + R − α + 1 − (α−1−β)/(R−1)` is `≤ 0` on ALL of `R + β ≤ α`,
+  with equality exactly on the boundary. **No size-based bound on
+  `ρ_i` can extend the kill anywhere sub-critical — it is provably
+  weaker there than the `j = 0` lemma already in use; the wedge is
+  exactly the `j = 0`-pays region.** The adjacency variant dies the
+  same way: its `j > 0` gain needs `d' > d·log₂3 + O(1)` while
+  sub-criticality forces `d' ≤ d·log₂3` (`R + β ≤ α` with `β ≥ 0`
+  forces `R ≤ α`) — the two demands are mutually exclusive.
+- **The demand, priced per word (Computational evidence; needs
+  `j/d > δ̂/d − β`).**
+
+  | word | `R` | `β` | needs `j/d` | size pays | observed `j/d` |
+  |---|---|---|---|---|---|
+  | ATS0/ATS2 | 4/3 | 1/4 | 0 (fires at `j = 0`) | -0.252 | ≈ 1.33 |
+  | `w_R` | 6/5 | 3/10 | **0.125** | -0.385 | ≈ 1.20 |
+  | `(3/2, 1/20)` | 3/2 | 1/20 | **0.020** | -0.085 | ≈ 1.50 |
+  | `(5/4, 1/5)` | 5/4 | 1/5 | 0.340 | -0.335 | ≈ 1.25 |
+  | `(9/8, 1/10)` | 9/8 | 1/10 | 2.780 | -0.460 | ≈ 1.13 |
+
+  The demand is NOT "prove saturation" but "prove any fixed positive
+  fraction of it", and on the named words the needed fraction is
+  roughly 10× smaller than what the residues visibly supply — `w_R`
+  needs `j/d = 0.125` against observed `≈ 1.2`; `(3/2, 1/20)` needs
+  `0.020`.
+
+- **THE ESCAPE-(ii) PRICING WALL (what Diophantine class the demand
+  actually is).** Fix a schedule shape `(R, β)` with `β > 0` and a
+  demanded fraction `c ≥ 0` (`c = 0` covers the adjacent-gap lemma
+  itself). At a block `(d, g, d')`, failure of the demanded bound
+  `r ≥ 2^{g+j}` (`j = ⌈cd⌉`) is exactly the integer event
+
+      (*)  m·2^{g+d'} − ρ·3^d = 2^g − 1 ,  some odd 1 ≤ ρ < 2^{g+j},  m ≥ 1 ,
+
+  and when (*) holds the archimedean form
+  `Λ = ln(m/ρ) + (g+d')ln2 − d·ln3` satisfies
+  `0 < Λ < 2^{−(αd − g + log₂ρ − 2)}` — smallness `Θ(d)` bits. Every
+  regime of the `ρ`-range carries the non-{2,3} coefficient `m/ρ` at
+  height `Θ(d)` bits (bulk: `≥ g + j = (β+c)d`; the `ρ = 1` corner:
+  `(α − R − β)d − O(1)`). Therefore:
+
+  1. **Three-log route** (`|Λ| > exp(−C·h(m/ρ)·lnB)`, `B = g + d'`):
+     for every fixed `C ≥ 1`, budget/required `→ ∞` — explicit
+     crossover depths beyond which exclusion is impossible, certified
+     at the maximally charitable `C = 1` (`w_R` bulk from `d = 533`;
+     ATS bulk from `d = 1400`; `ρ = 1` corners witnessed symbolically
+     at `d = 10^7 / 10^{365} / 10^{21}`). Published constants
+     (`C ≥ 10^{10}` for three logs) make the failure immediate at
+     every depth.
+  2. **Two-log route** (`m/ρ` against `2^{g+d'}/3^d`): the budget is
+     the product of two `Θ(d)` heights = `Θ(d²)` — worse by a factor
+     of `d`; gated.
+  3. **L328/Rhin does not apply**:
+     [[g1_tower/L328_rhin87_effective_measure/_index|L328]]'s form
+     takes integer coefficients on `(1, ln2, ln3)`, and (*) never
+     supplies one — `ln(m/ρ)` is not an integer term.
+  4. **Counterpoint (the dichotomy is real):** a Lang-quality bound
+     `|Λ| > exp(−2h)` with no `lnB` factor WOULD exclude both corners
+     at every depth on all three named schedules; gated.
+
+  **Consequences.** (i) The saturation demand is NOT L328-shaped:
+  within escape (ii) of the PRE-KILL box, only
+  Lang-conjecture-quality bounds reach it; the proven path is 2-adic
+  digit-correlation input for `3^{−d}`. (ii) Even `j = 0` is out of
+  linear-forms reach (`h = βd` already), so the adjacent-gap lemma's
+  mod-8 digit route was FORCED, not convenient. (iii) The PRE-KILL
+  box's escape-(ii) wording ("an effective irrationality measure —
+  L328's role in the depth law") is exact for the depth law and WRONG
+  for this demand — the two consume different Diophantine classes,
+  and any future pricing of the saturation demand names the demand's
+  true class: 2-adic digit-correlation input for `3^{−d}`, or
+  Lang-conjecture-quality linear-forms bounds, never L328's shape.
+
+**Rungs, split exactly.** The size lemma and the size-argument wall:
+Candidate proof. The per-word demand ledger: Computational evidence.
+The (*) reduction, the `Λ`-window, and the shape-conditional
+comparisons: Candidate proof. The crossover certificates:
+Computational evidence — exact integer / cross-multiplied-rational
+arithmetic only (`α` bracketed `1054/665 < α < 485/306`, integer-pow
+certified, the lower bracket tight enough to resolve the ATS margin
+`α − R − β ≈ 0.0016`; `ln` floors via an exact Taylor bracket
+`e < 272/100`). "Published bounds all carry the shape
+`exp(−C·Πh·logB)` with absolute `C ≫ 1`; Rhin's is
+integer-coefficient": **prose judgment on the published inventory** —
+no fresh literature search was run, and the novelty of the pricing
+itself is likewise unknown.
+
+**Provenance.** The `w_R` shape priced here is the corpus rent
+schedule's literal rule, and the schedule builders in the evidence
+legs are bit-identical to the corpus rules — the same discharge as
+the ceiling record above.
+
+**Evidence.** `evidence/size_wall_probe.py` (the direct size lemma at
+and one bit below 300 exact thresholds; the frontier ledger; the
+sub-critical algebra check). Run: `python3 size_wall_probe.py`;
+expect `RESULT GREEN size_wall_probe`.
+`evidence/saturation_lemma_probe.py` (the adjacency-selector
+variant's lemma on 29,700 adjacent pairs above its threshold, its
+genuine failures below it, and the
+sub-critical/saturation-positive exclusion). Run:
+`python3 saturation_lemma_probe.py`; expect
+`RESULT GREEN saturation_lemma_probe`.
+`evidence/escape_ii_pricing.py` (the four gates above; the three
+mutation flags `drop_alpha_term`, `rhin_applies_c200`,
+`integer_coefficient_height` must each exit nonzero). Run:
+`python3 escape_ii_pricing.py`; expect `ALL GATES PASSED` (JSON under
+`output/` for each).

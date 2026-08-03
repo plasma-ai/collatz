@@ -38,10 +38,11 @@ obstruction with its kill tests, not a promotion.
 ## Independent grading fold
 
 **Candidate verdict: refuted-as-stated on the frozen surface at pin
-`89da162e`.** The fresh-context report is
-`.fractal/main.collatz.research.verify_weld_wave/memory/verification_report.md`
-(report commit `1703e424`). Its subscription table was empty, its inbox
-remained sealed at 0/0, and it read committed-byte archives.
+`89da162e`.** The fresh-context ruling is folded at report commit
+`1703e424`; the adopted verifier leg and its candidate record are
+preserved at `evidence/verify/`. The verifier's subscription table was
+empty, its inbox remained sealed at 0/0, and it read committed-byte
+archives.
 
 The report retained Lemma 0 on the classical-import reading, Lemma 1,
 clauses (a)--(d), the exact 249,944/524,288 census, the coherence identity
@@ -66,6 +67,15 @@ twin clause — so the band-run section below carries the corrected
 attribution, with the zero-run sign lemma and the exhaustive `(19,12)`
 census as its warrant. This fold and the repairs below are author-side
 adjudication and assert no verification tier.
+
+**Second independent grading fold (candidate; frozen pin `22514317`).**
+The disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses
+(a)--(g), the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom,
+the `H≥D` boundary, band vacuity, the integer-slice restatement, and the
+null-set fence. It refuted only the post-`(19,12)` principal-sheet forcing
+consequence, by the exact `(65,41)` certificate recorded below. The repair is
+author-side and awaits re-verification; the candidate package verdict on the
+frozen bytes was `refuted-as-stated`.
 
 ## Setting
 
@@ -154,8 +164,10 @@ read the tail. The growth/analytic tail-fed branch (L683's FLOOR) is dead
 with its obstruction recorded at
 [[spine_potential/L527_g1_tower_kill/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]:
 the FLOOR-narrowed class still realizes every prefix (washout), the
-residual statement is equivalent to L527 itself, and the comparison is
-Diophantine-free at both places. The anchor-side branch (L580/L379's
+residual statement is equivalent to L527 itself, and the
+natural-partial-sum and levelwise-cylinder comparisons are sterile at
+their scopes; the general approximation-quality route remains open
+(witnessed by the sparse Liouville witness on that lead). The anchor-side branch (L580/L379's
 THEOREM U data) remains a named external input; the present page neither
 proves it sufficient nor claims it is the unique possible input.
 
@@ -272,11 +284,19 @@ is all-zero (exactly those with `ν mod 2^{19} < 2^8`, by Lemma 0),
 `−⟨2⟩ = −13^{−1}⟨2⟩` and 74 in non-unit classes. The plus sheet
 `13^{−1}⟨2⟩` **is** `⟨2⟩` (minimum 1) and the minus sheet minimum is 11,
 so for `X̂ ∈ ⟨2⟩` words the governing orbit is `−⟨2⟩` and
-`z_max = ⌊log₂(7153/11)⌋ = 9 < 11`: **the escape hatch sits on the minus
-sheet, and the plus/principal-sheet words are the forced ones** — at
-rung 4 by the census above, from rung 5 on by the law directly (sampled
-pre-periods 10, 12, 14, 22 against band starts 19, 65, 84, 485). A
-witness pair, digits read off the parity words by the carry recurrence:
+`z_max = ⌊log₂(7153/11)⌋ = 9 < 11`: **at this exhaustive rung**
+the escape hatch sits on the minus sheet and the plus/principal-sheet
+words are forced. The former extrapolation “from rung 5 on” is false:
+at `(65,41)`, `D=420491770248316829` and the inverse residue `ν=5704`
+give
+`X̂=408327914157482536 ≡ 2^{2401340274730607} (mod D)`, so `X̂` lies
+in the principal sheet while the entire band `[19,65)` is zero.
+The periodic state at digit 19 is `−65·2^46`, with
+`65·2^46<D`; this is the exact minimum obstruction. The 40 sampled
+pre-periods at the later rungs (observed maxima `10,12,14,22` against
+band starts `19,65,84,485`) remain finite observations only and support
+no universal conclusion. A rung-4 witness pair, digits read off the parity
+words by the carry recurrence:
 the word with `ν mod 2^{19} = 349525` has `X̂ ∈ ⟨2⟩` and band digits
 `10101010101`; the word with `ν mod 2^{19} = 217` has `X̂ ∈ −⟨2⟩` and an
 all-zero band — each observed band agreeing with the orbit(`−X̂`) reading

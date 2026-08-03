@@ -1,0 +1,78 @@
+{
+  "arithmetic": "exact integers and Fractions; no floating point",
+  "attainability": {
+    "attained_at_(M,time,O,d)": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "late_conductor_floor_hits": 0,
+    "late_strip_hits": 65,
+    "max_2^(d+O)_over_3^O(M+1)": "1"
+  },
+  "closed_form": {
+    "clearance_cap": "Q_r <= 5 d_r <= 5(log2 3 - 1) O_r + 5 log2(M+1)",
+    "conductor_floor_window_rule": "O < log2(M+1)",
+    "strip_window_closed_form": {
+      "log2(M+1)=10": 16,
+      "log2(M+1)=20": 33,
+      "log2(M+1)=40": 67,
+      "log2(M+1)=80": 134
+    },
+    "strip_window_slope_bracket": [
+      "275000/164057",
+      "2750000/1640521"
+    ]
+  },
+  "instrument": "anchor free zone / subsumption test",
+  "ladder_windows": {
+    "rows": [
+      {
+        "M": 1023,
+        "log2_M_plus_1_floor": 10,
+        "window_14_41_strip": 16,
+        "window_conductor_floor": 9,
+        "window_l328_face_eps_1_over_10": 10,
+        "window_l328_face_eps_1_over_2": 19,
+        "window_l328_face_eps_9_over_10": 96
+      },
+      {
+        "M": 1048575,
+        "log2_M_plus_1_floor": 20,
+        "window_14_41_strip": 33,
+        "window_conductor_floor": 19,
+        "window_l328_face_eps_1_over_10": 21,
+        "window_l328_face_eps_1_over_2": 38,
+        "window_l328_face_eps_9_over_10": 197
+      },
+      {
+        "M": 1099511627775,
+        "log2_M_plus_1_floor": 40,
+        "window_14_41_strip": 66,
+        "window_conductor_floor": 39,
+        "window_l328_face_eps_1_over_10": 43,
+        "window_l328_face_eps_1_over_2": 79,
+        "window_l328_face_eps_9_over_10": 397
+      },
+      {
+        "M": 1267650600228229401496703205375,
+        "log2_M_plus_1_floor": 100,
+        "window_14_41_strip": 166,
+        "window_conductor_floor": 99,
+        "window_l328_face_eps_1_over_10": 110,
+        "window_l328_face_eps_1_over_2": 199,
+        "window_l328_face_eps_9_over_10": 997
+      }
+    ]
+  },
+  "python": "3.13.12",
+  "rows_regression": {
+    "ceiling_checks": 600000,
+    "lock_checks": 149941
+  },
+  "source_sha256": "968cc128ae2a0151fd42456ec6b9aed7bd02237567a77a3757bf49e48fc2559f",
+  "stamp": "3.14",
+  "status": "PASS"
+}
+WROTE /Users/aturner/plasma/collatz/.worktrees/main.collatz.g1.verify_reach_wave/.fractal/main.collatz.g1.verify_reach_wave/tmp/execute/author_freezone_output_fresh/free_zone_test.json

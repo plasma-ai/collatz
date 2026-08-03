@@ -124,9 +124,8 @@ tier: 0
 depends_on:
   - L645
   - L646
-  - L247
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-07-31T02:20:00Z
 ---
 
 # wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -166,6 +165,51 @@ adversarial verification. This claim is the P+ arm's instrument and
 the corridor fence for L247's F-a door; the door page carries the
 consequences (the P+ arm section and the location form).
 
+POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7 independently rederived (I),
+P1/C1, the event-side carry identities, and the stated local
+clauses on 55 genuine first events. The repaired L645 row changes
+only the transition out of a margin event. L644(I) and every
+consequence on this card are explicitly restricted to the agreed
+itinerary ending at that event, so they consume the surviving
+equal-drop specialization of L645 and no post-event recurrence.
+The refuted sqrt-composition remains dead. This repair is
+author-recorded and does not replace the owed fresh whole-row
+verification.
+
+POOL-9 CONSUMPTION-EXPOSURE NOTE (lot b of the sealed five-lot
+docket). The pooled fresh-context audit of L645 rules that its
+T8'(iv) word-only quarter-cut and its stated negative-arm identity
+consume L644(I) LOAD-BEARING at this row's tier-0, author-recorded
+standing -- neither proved locally there nor a same-batch result --
+so that consumption fails the evidence contract's dependency gate
+outright, and T8'(iv) is refuted-as-stated in part on exactly this
+citation (its stated proof also covers only the agreed prefix while
+the clause quantifies every run-opening row). Nothing in that pass
+audits or refutes (I) itself; this row stays tier 0 with its fresh
+whole-row verification owed, now with a named downstream consumer
+gated on it.
+
+SCOPE EXTENSION OF (I) (author-recorded). (I) is filed for every
+j >= 1 along an agreed itinerary. The exceptional set is in fact
+exactly one epoch per mismatch pair. Writing sigma_j for L645(T0)'s
+drop mismatch: (I) holds at every epoch j >= 1 except those
+immediately following a pair-opening mismatch row — the epochs at
+which eta_j alone carries the head (L645 T7/T9), while zeta_j and
+zeta'_j are word data. It is restored at the next epoch by the
+carrier cancellation, so a chain that skips the spike epoch may use
+(I) past a margin event. Over all 5459 unit heads through 13 bits,
+both bump levels, horizon 3*bitlen + 12 (524232 epochs with
+j >= 1): (I) is asserted at all 518524 agreed-prefix epochs, holds
+at 5236 of the 5708 post-mismatch epochs, and fails at exactly
+472 — precisely the 472 pair-opening rows' successor epochs.
+Failure witness, exact: head 4, l = 1, j = 5, the epoch after that
+trace's first event at j = 4: eta_5 = -723/256 while
+zeta_5 - zeta'_5 2^(-e_5) = 86455/62208. Consequence used
+downstream: nothing here changes P1, C1, K, L, V, B or the refuted
+sqrt-composition fence; the negative-margin arm of (L) keeps
+|m_j| < eta_j < zeta_j at the FIRST event on the strength of T3
+and (I) as already filed.
+
 **Grading note (statement-strength audit of record).** Two
 thresholds in the source draft of (K) were found stronger than the
 argument forces and are weakened in the statement: the second
@@ -191,7 +235,7 @@ the executed twin family (9^(k+2)-1)/8 shows the offset floor is
 NOT sign-generic — said plainly, not hidden. The constant-stride
 ghost (L34, bare id) has no steered-backstep state, hence no a_i,
 c_j, e_j, d_j; nothing here is a divergence-only claim.
-[[g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]
+[[g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 dock respected: no canonical-word / band-narrow / near-Sturmian
 form is derived; (K) is a ledger inequality on (j, D_j, b).
 [[g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1):
@@ -222,7 +266,12 @@ C source (see the scan_ext_c page; ~minutes at -O3).
 - [x] Refuted sqrt-composition fenced loudly in the statement.
 - [ ] VERIFY DEBT: fresh-context adversarial verification owed —
   this claim enters the node's verify docket; tier 0 until that
-  pass lands.
+  pass lands. L645's T8'(iv) repair is gated on this row's (I)
+  (the pool-9 consumption-exposure note above).
+- [ ] OPEN (from the extension): prove that (I)'s failure set is
+  exactly the spike set rather than merely containing it; the
+  one-epoch-per-pair characterisation is machine-asserted on 524232
+  epochs and follows from L645(T7) wherever the carriers apply.
 
 **Next:**
 

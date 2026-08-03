@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-07-29T21:24:28Z
+updated: 2026-08-01T09:37:19Z
 ---
 
 # g2_divergence/div
@@ -213,6 +213,29 @@ primitive-root congruence -- so every finite pd/reset/tame
 transcript occurs on convergent orbits. Upgrades the door's
 19/19 realizability probe to an all-words theorem; the brick
 under the transport-depletion verdict. Map: T, shortcut clock.
+
+[[g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647_anchor_coordinate_boundedness_equivalence/]]: L647 (anchor-coordinate boundedness equivalence): the moved-corner
+kill {Div and NT and H2 and convergent ledger} = empty is
+EQUIVALENT to the computable word law "no corner word keeps the
+anchor coordinate Phi_j bounded along a subsequence" -- Phi_j <= B
+infinitely often stabilizes the cylinder-minimum ladder n_min(j)
+to one positive realizer of the whole word, which NT drives
+divergent; conversely B1 pins Phi_j <= (n+1) P_inf on every
+realized divergent orbit. Free of the coherence lemma; Phi_j
+strictly increasing, so the criterion carries no i.o./all slack.
+Independently survived; tier 1. Map: T, anchor-block coordinates;
+plus lane only.
+
+[[g2_divergence/div/L651_ks_ledger_power_saving/_index|L651_ks_ledger_power_saving/]]: L651 (KS-ledger power saving): on every divergent positive T-orbit
+the level-resolved run ledger is absolutely bounded --
+sum_{j>=2} j R_j 2^{-j} < 343000000 -- with every fixed polynomial
+moment finite. Run injection by maximality (L329), distinct values
+(L325(a)), and the per-window census N_j <= 8(j+1)2^{(139/140)j}
+over L683's dossier -- the conservative source-scope exponent, the
+pool9 ruling of record; the constant is recomputed at that
+exponent. Only the ledger: no L528 consequence, no divergent orbit
+asserted. Fresh whole-row verification owed before any promotion.
+Map: T / Syracuse odd points.
 
 ***
 

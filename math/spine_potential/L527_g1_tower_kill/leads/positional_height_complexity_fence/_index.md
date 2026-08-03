@@ -5,7 +5,15 @@ desc: |
   reference to a realizer. A universal ceiling H_w(N) + 1 <= 2(3/2)^N on
   the positional height H_w(N) = P_N(1+S_N) makes the firing class the
   purely positional condition (F) liminf_K H*_w(p_w(K))/2^K = 0, and (F)
-  is EXACTLY the mechanism's M-uniform firing class. Two branches: any
+  is EXACTLY the mechanism's M-uniform firing class. Now two-sided: the
+  factor-height inequality (every factor's supercritical excess is under
+  log2(H*+1)) and the positional-height dictionary
+  (1/2) 2^E <= H* <= (1+O_N) 2^E identify the positional height with the
+  maximal window excess up to the ones-count's log, so H*-divergence is
+  a window-density condition up to log N (DIV* implies the window form;
+  the converse is refuted by an exhibited word), and any height envelope
+  caps all runs -- hence all pd depths -- at O(log of the envelope). Two
+  branches: any
   DIV* word of polynomial positional height and SUBEXPONENTIAL subword
   complexity has no nonnegative-integer realizer (the G = 0 branch the
   filed growth-grading skips -- there the complexity floor is 2^{N/D},
@@ -13,21 +21,40 @@ desc: |
   has none either (the published slope, recovered positionally). Kills
   the whole polynomial-height zero-entropy stratum of L527's supply
   class, which contains W-star and the entire schedule family as
-  slivers. States the residual exactly and records the open question
+  slivers; the subexponential hypothesis cannot be widened to the
+  full-exponential stratum (strata map, full_entropy_corridor witness).
+  States the residual exactly and records the open question
   whether H1 forces superlinear complexity -- if it does, the sub-kappa
   branch is vacuous on L527. Candidate proof, tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T20:28:07Z
-updated: 2026-07-30T21:30:09Z
+updated: 2026-07-31T04:31:42Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence
 
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
-[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/_index|evidence/]]: Exact evidence for the positional height-complexity fence. main.py (no
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/_index|evidence/]]: Exact evidence for the positional height-complexity fence.
+fhi_main.py (no arguments, exit 0 = green, CHECKS=10): LEMMA 2' against
+every window of every length on seven structurally different words;
+LEMMA 1' on the same; COROLLARY R' at t in {4,8,16,32,64}; the exact
+suffix-multiplier identity at 18 sample N per word; the least-good-q
+table rows by exhaustive upward scan from q = 1 -- true minima, pinned
+to q = 3, 3, 4, 15, 27, 63 at K = 2..7 (the no-argument gate covers
+2 <= K <= 7; the K = 8 row, least q = 140, reproduces via
+fhi_main.py <out.json> 8, ~1 min, deliberately not the gate).
+fhi_dictionary.py (no arguments, exit 0 = green, CHECKS=11):
+THEOREM D' both bounds at every N over every factor on ten words, no
+floating-point log2(3) -- every comparison an exact Fraction
+comparison -- with five controls pinning the statement's shape (the
+half-coefficient mutation, the (1+O_N) mutation, the per-time
+all-window regression on 0^m 1 words, the H*-form control, and the
+E-unbounded-but-not-DIV* word prod 1^i 0^{2i+2}, whose block-end
+heights collapse under (1/2)(3/8)^i while the window excess grows).
+main.py (no
 arguments, exit 0 = green): three independent computations of the
 positional height H_w agree (cylinder carry, P(1+S), seed-1 trajectory);
 LEMMA 1's exact integer ceiling on five structured and pseudorandom
@@ -40,18 +67,25 @@ least K on Sturmian complexity; L614's word failing (F) with its
 exponential-height signature measured; DIV* status measured for every
 test word (the Fibonacci word is NOT DIV*, the slope-1/sqrt(2) word
 IS); and the H1-superlinearity probe with its prefix-truncation
-artifact diagnosed. vacuity_probe.py: the H1 ceiling c < 5/3 on
-single-zero-gap geometric words (exact, with a c=2 control whose anchor
-scores rise), H1 and DIV* verified at every swept rate, the measured
-LINEAR complexity of those DIV*+H1 words, the slope sweep to the H1
-ceiling showing the floor plateau at 1.9141 > kappa = 1.7095, and the
-refutation of this pass's own conjectured p(K) >= L(K) lower bound.
+artifact diagnosed. vacuity_probe.py: the H1 ceiling on
+single-zero-gap geometric words (anchor nonincrease, 3d_{i+1} <=
+5d_i + 2, is the pd condition: strict rates below 5/3 pass, the c=2
+control's anchor scores rise, and the rounded 5/3 boundary recurrence
+with equality steps at (35,59), (59,99), (275,459) keeps every anchor
+pd -- the strictness control), H1 and DIV* verified at every swept
+rate, the measured LINEAR complexity of those DIV*+H1 words, the slope
+sweep to the H1 ceiling showing the floor plateau at 1.9141 > kappa =
+1.7095, and the refutation of this pass's own conjectured
+p(K) >= L(K) lower bound.
 slope_floor_probe.py: the 19/10 floor — extremal pd/H1 exactness,
 closed form == direct enumeration, worst-phase ascent to 19/10, the
 mass-floor DP, and the open-boundary probes; 22 checks, 5 mutations
-fired, exit 0. Thirteen firing mutations across the three drivers.
-Stdlib only; every verdict an integer or Fraction comparison.
-123 checks, 0 failures.
+fired, exit 0. Thirteen firing mutations across the three main
+drivers. Stdlib only; every verdict an integer or Fraction comparison
+(floats appear only in display formatting). Checks printed: main.py 76
+(+6 mutations), vacuity_probe.py 27 (+2 mutations),
+slope_floor_probe.py 22 (5 of them mutation controls), fhi_main.py 10,
+fhi_dictionary.py 11 -- 0 failures everywhere.
 
 ***
 
@@ -98,6 +132,123 @@ This is
 [[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
 `U`-ledger read positionally: the same `3/2`-per-odd-step accounting applied to
 the seed-`1` trajectory rather than to a hypothetical realizer.
+
+## The factor–height inequality and the positional-height dictionary
+
+Rungs per clause: LEMMA 1′, LEMMA 2′, THEOREM D′, COROLLARY R′, and
+COROLLARY F′ are **Proved** (own chain, tier 0); the F1-face reading at the
+end is **prose judgment**, labelled. Evidence: `evidence/fhi_main.py` and
+`evidence/fhi_dictionary.py` (run commands on the evidence card).
+
+> **LEMMA 1′ (ceiling, ones-count form).** For every word and every `N`,
+> ```
+> H*_w(N) + 1 <= 2 (3/2)^{O_N},
+> ```
+> hence `1 + log₂(H*_w(N)+2) ≤ 3 + O_N·log₂(3/2)`.
+
+*Proof.* Exactly LEMMA 1's proof, keeping the ones-count: with `U_j = H_w(j)+1`,
+`U` is multiplied by `3/2` on each one and satisfies `U_{j+1} = (U_j+1)/2 ≤ U_j`
+on each zero (as `U_j ≥ 1`), so `U_j ≤ (3/2)^{O_j}U_0 ≤ 2(3/2)^{O_N}` for every
+`j ≤ N`. ∎
+
+This is LEMMA 1 with `N` replaced by `O_N`; it bites only on zero-heavy words and
+is recorded because Corollary F′ below reads the ones-count.
+
+> **LEMMA 2′ (FACTOR–HEIGHT INEQUALITY, the lower-bound companion).** For every
+> word `w`, every `N`, and every factor `v` of `w[0..N)`,
+> ```
+> H*_w(N) + 1 > 3^{O(v)} / 2^{|v|},
+> ```
+> where `O(v)` is `v`'s ones-count. Equivalently, writing
+> `E_w(N) := max{ O(v)·log₂3 − |v| : v a factor of w[0..N), the empty factor
+> included }` for the maximal supercritical window excess (so `E_w(N) ≥ 0`),
+> `log₂(H*_w(N)+1) > E_w(N)`.
+
+*Proof.* Let `v` occur at `[i, i+|v|) ⊆ [0,N)`. With `U_j = H_w(j)+1`: `U` is
+multiplied by exactly `3/2` on each of `v`'s `O(v)` ones and by more than `1/2`
+on each of its `|v| − O(v)` zeros (`U_{j+1} = (U_j+1)/2 > U_j/2`, as `U_j > 1`
+because `H_w > 0` throughout from `H_w(0) = 1`). So
+`U_{i+|v|} ≥ (3/2)^{O(v)}2^{−(|v|−O(v))}U_i = (3^{O(v)}/2^{|v|})U_i > 3^{O(v)}/2^{|v|}`
+(the first comparison is an equality when `v` has no zeros; the final strictness
+is `U_i > 1` either way), and `H*_w(N)+1 ≥ U_{i+|v|}`. For the empty factor the
+claim is `H*_w(N)+1 > 1`, i.e. `H*_w(N) > 0`, immediate from `H_w(0) = 1`. ∎
+
+> **COROLLARY R′ (runs).** If `1^t` is a factor of `w[0..N)` then
+> `H*_w(N) > (3/2)^t − 1`.
+
+> **COROLLARY F′ (full language forces height).** Let `R_w(K)` be the appearance
+> horizon (`1 +` the largest first-occurrence start of a length-`K` factor —
+> under this convention `p_w(K) ≤ R_w(K)` for every word, since distinct factors
+> have distinct first-occurrence starts, all `< R_w(K)`) and `h_K := R_w(K)+K`.
+> If `p_w(K) = 2^K` then `1^K` occurs inside `w[0..h_K)`, so
+> ```
+> H*_w(h_K) > (3/2)^K − 1     and     1 + log₂(H*_w(h_K)+2) > 1 + K·log₂(3/2).
+> ```
+> More generally, for any `K` and any factor `v` of `w[0..h_K)`,
+> `log₂(H*_w(h_K)+1) > O(v)log₂3 − |v|`.
+
+> **THEOREM D′ (POSITIONAL-HEIGHT DICTIONARY — LEMMA 2′ made two-sided).** Write
+> `ε(i,j) := (O_j − O_i)log₂3 − (j − i)` for the supercritical excess of the
+> window `[i,j)`, so `E_w(N) = max{ε(i,j) : 0 ≤ i ≤ j ≤ N}` (the empty factor
+> included, `E_w(N) ≥ 0`). Then for every word and every `N`,
+> ```
+> (1/2)·2^{E_w(N)}  <=  H*_w(N)  <=  (1 + O_N)·2^{E_w(N)},
+> ```
+> i.e. `log₂H*_w(N) = E_w(N) + θ` with `−1 ≤ θ ≤ log₂(1+O_N)`.
+
+*Proof.* L601's `C_N = Σ_{k<N, ω_k=1}3^{O_N−O_{k+1}}2^k` divided by `2^N` and
+added to `P_N` gives the exact expansion
+
+> `H_w(j) = 2^{ε(0,j)} + ½·Σ_{k<j, ω_k=1} 2^{ε(k+1,j)}` — **the `½` is
+> load-bearing** — whose window-starts are `0` and the one-successors.
+
+*Upper:* at each `j ≤ N` the expansion has `1 + O_j` terms, each at most
+`2^{ε(i,j)} ≤ 2^{E_w(N)}` and all but the first carrying the coefficient `½`, so
+`H_w(j) ≤ (1 + O_j/2)·2^{E_w(N)} ≤ (1+O_N)·2^{E_w(N)}`; take the max over `j`.
+*Lower:* by LEMMA 2′ at a maximising factor, `H*_w(N) + 1 > 2^{E_w(N)}`. If
+`2^{E_w(N)} ≥ 2` this gives `H*_w(N) > 2^{E_w(N)} − 1 ≥ ½·2^{E_w(N)}`; if
+`2^{E_w(N)} < 2` then already `H*_w(N) ≥ H_w(0) = 1 > ½·2^{E_w(N)}`. ∎
+
+The lower half is deliberately **not** argued from the expansion: a maximising
+window absorbs ones leftward (extending across a one raises the excess by
+`log₂3 − 1 > 0`), so its start is `0` or a zero-successor — and zero-successor
+windows are exactly the ones the expansion does not carry. Per-time the
+expansion cannot give the bound at all: on `0^m1` (`m ≥ 3`),
+`H_w(m+1) = 3/2^{m+1} + ½ < ¾ = ½·2^{E_w(m+1)}`. The two-sided statement is
+about `H*`, and its lower half is LEMMA 2′; `evidence/fhi_dictionary.py` pins
+this with a regression control.
+
+**Consequences.**
+
+- **The dictionary reads on `H*`, not on `H`:**
+  `E_w(N) → ∞ ⟹ H*_w(N) → ∞` (the lower half) and
+  `DIV*(w) ⟹ E_w(N) + log₂(1+O_N) → ∞` (the upper half). The
+  converse-shaped strengthening `E_w(N) → ∞ ⟹ DIV*(w)` is **false**: `E` is
+  a prefix maximum and survives any later collapse of `H`. Counterexample,
+  recorded as a firing control in `evidence/fhi_dictionary.py`: on
+  `w = ∏_{i≥1} 1^i 0^{2i+2}` the prefix through block `i` contains `1^i`, so
+  `2^{E_w(N)} ≥ (3/2)^i → ∞`, while the exact block-end heights obey
+  `H ≤ (1/2)(3/8)^i → 0` — a subsequence of `H_w` tends to `0` and `DIV*(w)`
+  fails. So `DIV*` is not itself a window-density condition; it is sandwiched
+  one-sidedly as displayed, and only `H*`-divergence is pinned to window
+  density up to `log N`.
+- **A height envelope caps every window:** `H*_w(N) ≤ Φ(N)` gives
+  `O(v)log₂3 ≤ |v| + 1 + log₂Φ(N)` for every factor `v` of `w[0..N)`, and every
+  `1`-run in the prefix has length `< κ·(1 + log₂Φ(N))`, `κ = 1.70951`.
+  **Polynomial positional height caps all runs — hence all pd depths — at
+  `O(log N)`.** So an L527 counterexample of polynomial positional height has H1
+  depths growing no faster than logarithmically. This reaches the
+  positive-entropy polynomial-height case that this page's COROLLARY 3 does not
+  (COROLLARY 3 needs `p_w(K) = 2^{o(K)}`).
+
+**Contrapositive reading, which is the usable direction.** A height ceiling
+forbids supercritical windows: if `H*_w(N) ≤ B` then **every** factor `v` of
+`w[0..N)` obeys `O(v)·log₂3 ≤ |v| + log₂(B+1)` — a uniform per-window density
+ceiling with additive slack `log₂(B+1)/log₂3`, positional, with no realizer and
+no per-orbit constant. In L261's face vocabulary: a bounded-height prefix has no
+`F2` (supercritical) window at all beyond that slack, so it lives entirely on the
+`F1` side. **Prose judgment** on the face identification; the inequality itself is
+*Proved*.
 
 ## The fence
 
@@ -188,11 +339,15 @@ Neither branch consumes `H1`; it enters only to place the statement inside
 L527's supply class.
 
 > **RESIDUAL (exact).** TIF\* remains open exactly on
-> `{w : DIV*(w) ∧ H1(w), liminf_K H*_w(p_w(K))/2^K > 0}`, and on the sub-part
-> of that set with exponential height and positive complexity entropy **no
-> refinement of this mechanism can ever fire** — the CAP LAW of
-> `height_complexity_collision` fences it (`Φ(n) ≥ 2^{γn}` with
-> `p_w(K) ≥ 2^{hK}` gives `Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K+2` at every `K`).
+> `{w : DIV*(w) ∧ H1(w), liminf_K H*_w(p_w(K))/2^K > 0}`. On the sub-part of
+> that set with memberwise exponential height and memberwise exponential
+> complexity, the corrected CAP law carried by
+> `height_complexity_collision` (its content now lives in
+> `band_to_digit_transfer`'s demand-law flank) localizes this mechanism's
+> possible firing to the finite range `1 ≤ K < K_0(γ,h)` — eventual finite
+> localization, **not** a fence: the finite range is undischarged, a fixed
+> hypothetical realizer can still be killed at one small `K`, and no broad
+> entropy/height class is thereby placed beyond every refinement.
 
 Nothing here closes L527, closes a map gap, or licenses a "reduction" label:
 the fourth-lane identification of L527's demand with the dual-completion normal
@@ -218,6 +373,39 @@ than `P_n(M+S_n)` by a factor `≤ M` in the `S`-term, shifting the firing depth
 by `≤ log₂M` — harmless, since the firing depth already depends on `M`.
 Measured on `a = 1, b = 20`: least firing `K` is `52, 74, 158` positionally
 against `52, 54, 137` realizer-aware, at `M = 1, 2^{20}, 2^{100}`.
+
+## The full-exponential, polynomial-height stratum (candidate inhabitation)
+
+The exclusion branch above kills every `DIV*` word of polynomial positional
+height and **subexponential** subword complexity. That hypothesis **cannot be
+widened to the full-exponential stratum**: the balanced corridor
+[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/_index|w_FE]]
+inhabits `DIV* ∧ H1` with `p_w(K) ≥ 2^{⌊K/3⌋}` and
+`H*_w(N) ≤ 2^{16}(N+2)^{23/5}` — polynomial height, exponential complexity —
+so the branch does not fire on it, and in fact the strongest
+arbitrary-polynomial appearance-height cap `(H_∞)` holds on the witness.
+
+This completes the strata map on this page's own axis:
+
+| complexity stratum | cap `(H_∞)` | instrument status |
+|---|---|---|
+| `p_w(K) = poly(K)` | impossible (C1) | no instrument — the cap cannot even be stated |
+| `p_w(K) = 2^{Θ(√K)}` | holds on `W_dB` | inhabited, cap satisfied |
+| `p_w(K) = 2^{Θ(K)}` | holds on `w_FE` | inhabited, cap satisfied |
+
+Consequence, stated at the rung the witnesses hold (candidate proof): no
+instrument reading only positional entropy, appearance, and height can thin
+the full-exponential stratum — and the stratum question is CLOSED at the top:
+the class contains a word whose factor language is the full shift
+(`p_w(K) = 2^K` for every `K`, entropy exactly `1`, cap satisfied;
+[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/_index|full_entropy_corridor]],
+ceiling section, tier 0 candidate proof), so there is no wider single-word
+stratum left to inhabit. The metric-size coordinates are the ones that remain
+quantitative: `DIV*` pins cumulative ones-density to `≥ log₃2` (sharp) and
+class dimension to `≤ H(log₃2) = 0.94996 < 1`
+([[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/_index|corridor_family_dimension]]),
+while integrality of `ν(w)` remains the sole thin layer named by
+[[g1_tower/L601_tape_infinitude_form/_index|L601]].
 
 ## L614 is not touched
 
@@ -255,14 +443,21 @@ Take L614's shape with its growth rate as a parameter: single-zero gaps,
 `w = 1^{d_0}01^{d_1}01^{d_2}0⋯` with `d_i ≈ d_0c^i`. Two exact constraints
 collide.
 
-> **The H1 ceiling `c < 5/3`.** With `r_{i+1} = r_i + d_i + 1` and the L577
-> anchor score `B_i = 3d_i − 2r_i`, `B_{i+1} − B_i = 3d_{i+1} − 5d_i − 2`, so
-> the anchor scores decrease — every anchor pd, clearance `Q_i = 3d_{i+1} − 2 →
-> ∞`, least pd depth `⌈Q_i/5⌉ → ∞`, hence `H1` — **exactly** when
-> `3d_{i+1} < 5d_i + 2`, i.e. asymptotically `c < 5/3`. The same bound is what
-> makes `A_k = 3v_k − 2k → −∞`, so it is also the condition for the pd
-> predicate to be defined at all. Executed at every rate swept, with the
-> control `c = 2` producing *rising* anchor scores.
+> **The H1 ceiling (nonincreasing anchor scores; `c ≤ 5/3` at the boundary).**
+> With `r_{i+1} = r_i + d_i + 1` and the L577 anchor score `B_i = 3d_i − 2r_i`,
+> `B_{i+1} − B_i = 3d_{i+1} − 5d_i − 2`, so the anchor scores are
+> **nonincreasing** — every anchor pd — exactly when `3d_{i+1} ≤ 5d_i + 2` at
+> every step. Strict decrease (`<`) is sufficient, not necessary: the rounded
+> boundary recurrence `d_{i+1} = ⌊(5d_i+2)/3⌋` (the extremal `W₅/₃` below)
+> meets equality at `(d_i, d_{i+1}) = (35,59), (59,99), (275,459), …` yet
+> keeps every anchor pd with depths `→ ∞` — recorded as a firing control in
+> `evidence/vacuity_probe.py`. `H1` needs in addition that the pd predicate is
+> defined (`A_k = 3v_k − 2k → −∞`, i.e. `B_i → −∞`: strict drops recur) and
+> that the clearance `Q_i = 3d_{i+1} − 2 → ∞` (least pd depth `⌈Q_i/5⌉ → ∞`);
+> both hold at every strictly geometric rate `c < 5/3` and on the boundary
+> recurrence. On strictly geometric rates the dichotomy is by `c` against
+> `5/3`: executed at every rate swept, with the control `c = 2` producing
+> *rising* anchor scores (no pd time).
 
 **These words are `DIV* ∧ H1` and have LINEAR subword complexity.** Measured
 `p(K)/K` at `K = 32…512`: `2.09 → 2.23` at `c = 3/2`, `1.91 → 2.04` at
@@ -287,9 +482,11 @@ do **no work** on this part of L527's supply class.
 > **What is NOT established.** (i) This is one shape (single-zero gaps,
 > geometric growth); no claim is made for `DIV* ∧ H1` in general. (ii) The
 > plateau at `1.9141` is measured on `K ≤ 512` over 400,000-letter prefixes;
-> the next section proves the floor is exactly `19/10` on the whole
-> single-zero eventually-strictly-increasing shape class, with the finite-`K`
-> ratios approaching it from below. (iii) **A lower-bound argument for the floor was conjectured and
+> the next section states the floor as exactly `19/10` on the whole
+> single-zero eventually-strictly-increasing shape class (candidate proof);
+> the finite-`K` ratios along `K_i = d_i+2` sit strictly above `19/10` from
+> `i = 58` onward (the earlier from-below clause is refuted — see the
+> EXTREMAL block's repair). (iii) **A lower-bound argument for the floor was conjectured and
 > refuted by its own measurement**, and is recorded so nobody
 > retries it: the tempting claim is that every length-`K` window inside the
 > initial segment covering all blocks with `d_i ≤ K` is a distinct factor, giving
@@ -301,17 +498,18 @@ do **no work** on this part of L527's supply class.
 
 > **The sharpened open question.** Is there a constant `κ_{H1} > κ` such
 > that every `DIV* ∧ H1` word has `liminf_K p_w(K)/K ≥ κ_{H1}`? On the
-> single-zero eventually-strictly-increasing shape class the answer is now
-> proved: the floor is exactly `19/10` (next section). Whether `19/10`
+> single-zero eventually-strictly-increasing shape class the answer is
+> filed at candidate-proof rung: the floor is exactly `19/10` (next
+> section). Whether `19/10`
 > binds all of `DIV* ∧ H1` — repetitions and bounded gaps measure and
 > argue above it; unbounded gaps are the open boundary — is the live form.
 > A proof retires the whole sub-`κ` lane as vacuous on L527's supply
 > class; a counterexample of slope below `κ` would come pre-killed by
 > Corollary 4.
 
-## The floor is exactly `19/10` on the single-zero shape class — proved
+## The floor is exactly `19/10` on the single-zero shape class (candidate proof)
 
-The measured plateau above is a theorem. Let `𝒮` be the class of words
+The measured plateau above is a theorem at candidate-proof rung. Let `𝒮` be the class of words
 `1^{d_0}01^{d_1}01^{d_2}0⋯` — every gap a single zero — whose run values
 `(d_i)` are eventually strictly increasing. `𝒮` contains every sweep word
 above and [[g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
@@ -378,19 +576,30 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 `3/2` is the position floor, the `3/5` its inverse growth cap, and
 `9/10 = (3/2)·(3/5)`; the leading `1` is the single-zero boundary family.
 
-> **EXTREMAL (candidate proof + computational evidence).** `d_0 = 21`,
+> **EXTREMAL (candidate proof + computational evidence; approach clause
+> repaired at the regrade steward's exact finding).** `d_0 = 21`,
 > `d_{i+1} = ⌊(5d_i+2)/3⌋`: the word `W₅/₃ ∈ 𝒮` is `DIV* ∧ H1` (anchor drops
 > in `{0,1,2}`, all anchors pd, depths `d_i → ∞`; ones-density `→ 1`), its
 > factor count is **exactly** `1 + K + Σ_{i≥1, d_i≤K−2}(min(d_{i−1},
 > K−2−d_i)+1)`, and `liminf_K p(K)/K = 19/10` — the limit along
-> `K_i = d_i+2`, approached from below (finite-ladder deficit
-> `≈ (9/10)(3/5)^m`), with interior-phase maximum `1 + 15/16`. So `19/10` is
-> attained: the floor is exact on `𝒮`. The same phase analysis at general
+> `K_i = d_i+2`, with interior-phase maximum `1 + 15/16`. So `19/10` is
+> attained as that limit: the floor is exact on `𝒮`. The exact ratios at
+> `K_i = d_i+2` do **not** approach the limit from below: they are strictly
+> above `19/10` from `i = 58` onward — the independent repair-regrade
+> steward (`main.collatz.verify_fence_regrade`) exhibited the exact
+> counterexample at `i = 58`, refuting this page's earlier "approached
+> from below" clause and its `≈ (9/10)(3/5)^m` deficit gloss (the author
+> evidence leg had checked indices `i < 30` only, and the observed
+> below-and-ascending behavior does not persist; the limit value and the
+> floor are unaffected — the steward's keeper leg carrying the exact
+> computation is runnable under its node's `harness/`). The same phase
+> analysis at general
 > ratio `c < 5/3` gives `liminf p/K = 1 + min_φ[min(φ/c, 1−φ) + φ/(c(c−1))]`
 > — `2.222 (c=3/2)`, `2.026 (c=8/5)` — matching the measured sweep above and
 > explaining its plateau.
 
-> **CONSEQUENCE (stratum vacuity on `𝒮`, proved).** On `𝒮` the sub-`κ`
+> **CONSEQUENCE (stratum vacuity on `𝒮`; candidate proof, conditional on the
+> floor theorem above).** On `𝒮` the sub-`κ`
 > stratum of `DIV* ∧ H1` is empty: `19/10 > κ = 1.70951…` by margin
 > `≈ 0.19`. Corollary 4, the published `κ` floor, and every sub-`κ`
 > instrument are **vacuous on `𝒮`**, and `19/10` is the exact constant a

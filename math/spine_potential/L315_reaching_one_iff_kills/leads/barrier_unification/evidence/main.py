@@ -14,6 +14,11 @@ present and proved with the tier unpinned, so a refutation fails the leg while
 a later promotion does not.  This is a text-fidelity leg, not a proof
 verifier.
 
+Leg 1b (typed census, exact).  The M/R/C table is parsed from the lead page;
+the row groups are re-derived and must equal exactly 2 M, 2 R, and 5 C entries,
+and the machine-read census sentence must agree.  This makes the classification
+an exit-determining claim rather than decorative prose.
+
 Leg 2 (direction-law premises, exact).  The two rows the direction law upgrades
 are checked at their premises:
 
@@ -145,6 +150,40 @@ def read_ledger_rows(ledger: Path) -> dict[str, tuple[str, str]]:
     return rows
 
 
+EXPECTED_TYPE_ROWS = {
+    "M": ("L34", "L16"),
+    "R": ("L5", "L118"),
+    "C": ("L26/L27", "L38/L62", "L167", "L175", "L19"),
+}
+
+
+def read_type_census(page: Path) -> tuple[dict[str, tuple[str, ...]], dict[str, int]]:
+    '''Parse the three typed rows and their machine-read declared counts.'''
+
+    typed: dict[str, tuple[str, ...]] = {}
+    text = page.read_text(encoding="utf-8")
+    for line in text.splitlines():
+        if not line.startswith("| **"):
+            continue
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        match = re.fullmatch(r"\*\*([MRC])\*\*.*", cells[0])
+        if match:
+            kind = match.group(1)
+            if kind in typed:
+                raise ValueError(f"duplicate type row {kind}")
+            typed[kind] = tuple(
+                item.strip() for item in cells[1].replace("**", "").split(",")
+            )
+    declaration = re.search(
+        r"Census \(machine-read\):\*\* `M=(\d+); R=(\d+); C=(\d+)`",
+        text,
+    )
+    if declaration is None:
+        raise ValueError("machine-read M/R/C census declaration absent")
+    declared = dict(zip(("M", "R", "C"), map(int, declaration.groups())))
+    return typed, declared
+
+
 def ghost_sizes(steps: int) -> list[int]:
     sizes = [4]
     for _ in range(steps):
@@ -168,6 +207,11 @@ def closed_cycle(seed: int) -> list[int]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument(
+        "--page",
+        type=Path,
+        default=Path(__file__).resolve().parent.parent / "_index.md",
+    )
     parser.add_argument("--ghost-steps", type=int, default=2000)
     parser.add_argument("--census-n", type=int, default=1_000_000)
     args = parser.parse_args()
@@ -195,6 +239,25 @@ def main() -> int:
     print(
         f"leg1: {len(rows)}/{len(EXPECTED_ROWS) + len(QUOTED_ROWS)} cited rows"
         f" read; {len(EXPECTED_ROWS)} tier pins hold, quoted rows proved"
+    )
+
+    # ---- leg 1b: exact M/R/C classification census -----------------------
+    try:
+        typed, declared = read_type_census(args.page)
+    except ValueError as exc:
+        failures.append(f"leg1b: {exc}")
+        typed, declared = {}, {}
+    derived = {kind: len(rows_) for kind, rows_ in typed.items()}
+    expected_counts = {kind: len(rows_) for kind, rows_ in EXPECTED_TYPE_ROWS.items()}
+    if typed != EXPECTED_TYPE_ROWS:
+        failures.append(f"leg1b: typed rows {typed!r}, expected {EXPECTED_TYPE_ROWS!r}")
+    if derived != expected_counts:
+        failures.append(f"leg1b: derived census {derived!r}, expected {expected_counts!r}")
+    if declared != expected_counts:
+        failures.append(f"leg1b: declared census {declared!r}, expected {expected_counts!r}")
+    print(
+        f"leg1b: typed rows={typed}; derived={derived}; declared={declared}; "
+        "exact census required M=2 R=2 C=5"
     )
 
     # ---- leg 2(a): the ghost ray ------------------------------------------

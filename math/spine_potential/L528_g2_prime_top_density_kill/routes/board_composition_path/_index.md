@@ -131,6 +131,21 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    artillery.** Dwell caps on distinct-values orbits, the run-mass identity,
    the single-residual reduction (FLOOR from Σ_j j·R_j·2^{-j} < ∞); L341's
    census core proved, analytic clauses at source standing — scope carried.
+   L683 SUPERSESSION (entries 4–6, reconciled): FLOOR itself is minted and
+   kernel-certified ([[spine_potential/L683_garcia_tal_floor/_index|L683]],
+   tier 1, `Collatz.L683.claim`) — the financing chain's payoff re-prices
+   to the level-resolved KS ledger (the clause-(iii) count itself), never
+   the floor; entries 4–6 are consumed at that re-priced target, and any
+   reading of the L565 financing as "buying FLOOR" is superseded.
+   KS-LEDGER DISCHARGE (135.1, re-reconciled): the re-priced payoff is now
+   PAID — the per-window census discharges L565's conclusion
+   `Σ_j j·R_j·2^{-j} < ∞` unconditionally and orbit-uniformly (runs inject
+   into block values by maximality; tier 0, candidate proof:
+   [[spine_potential/L528_g2_prime_top_density_kill/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]),
+   retiring the five-clause financing schema as a route to its own target.
+   The seam's surviving open content is the clause apparatus's non-ledger
+   uses (the weighted HIGH/DECAY interface with a payoff still to name),
+   the CARRY face, and the H2 channel.
 6. **HELD — L536/L537/L538/L539 (each tier 0), the KS financing legs.**
    Entrance-band package with Lemma ST; the wedge kill (≤ 2^j/j^4, j ≥ 2311,
    exact-integer closure); the far-band cap (≤ 2^j/j^3 exact on
@@ -143,9 +158,34 @@ which the root's `cross_horn_live_board` map carries as its entry 1.
    `up_window_tail` door).** The only financing segment with no
    exact-integer certificate; any exponent c < 1 with polynomial headroom
    suffices. The sharpest single DIV purchase.
-9. **GAP g3 — Lemma ST's beyond-Theta scope (owner: L565's `lemma_st_scope`
-   door)**, with the ST-free fallback already financed — comfort margin,
-   not a single point of failure.
+9. **GAP g3 — the Lemma ST candidate mint (owner: L565's `lemma_st_scope`
+   door, re-priced).** The import act is DEAD as posed: no reachable ST
+   statement exists in repo, git history, or the published record, and the
+   L358/L383 fork settles as "no source statement on either row"
+   ([[g2_divergence/L565_ks_mass_closing_composite/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]).
+   The displayed constants decode exactly into Terras's admissible-word
+   census (h_inf = the L341(iii) per-gap-step entropy), so g*(j) is
+   definable IN-TREE as the census capacity crossing and the gap converts
+   to a MINT: state and prove the ST candidate on the census class,
+   quantifier explicit — until the mint lands the composite consumes ST as
+   a named hypothesis on its pinned priority class. The ST-free complement is now split exactly on the
+   registered chain count: LOW (`100c<=66j+100`) carries an O(j^2) charge
+   on a filed row (L343(a) plus the class definition), but its j^-4 count
+   and HIGH's weighted count `sum c=O(2^j/j^3)` are BOTH uncarried
+   hypotheses — the graved-leg section on that route proves the L341(iii)
+   census can supply neither count shape on this class. The exhaustive
+   census (j through 30) exposes HIGH at every level 16-30 and shows both
+   normalized count coefficients rising throughout the enumerable range
+   (no onset of the hypothesized decay), proving no asymptotic either
+   way; the live replacement object is (DECAY)/the exit-side confinement
+   estimate. Two ungraded scout candidates now ride this seam
+   (verify-before-consume; they inform, never support): the
+   Terras-partition transfer posing the LOW j^-4 count closed AS WRITTEN
+   for constant g (weighted leg stays open), and the (DECAY) reduction to
+   k-fold energy flatness of the carry ensemble at scale 2^j — both filed
+   on L565's ladder. The source-level ST scope check and exact
+   Theta convention remain open on L565's `st_free_charge_financing` route —
+   live dependencies, not comfort margins.
 10. **GAP g4 — the threshold/convention pin (owner: L565's
     `threshold_pinning` door).** Bookkeeping, closed with g1. After g1–g4:
     FLOOR held, every hypothetical H2 realization pushed onto the CARRY

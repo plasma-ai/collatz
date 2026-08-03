@@ -28,9 +28,29 @@ Rendering and boundary conventions (statement-fidelity critical):
   finitely many binary digits are nonzero. The in-file vocabulary theorem
   `finiteBinarySupport_iff_exists_nat` proves equivalence with being a
   nonnegative rational integer.
-* The only junk convention is intentional: an infinite ones-tail has
-  run depth `⊤`. The final `TIFStar` quantifies over every word, including
-  this and the all-even word. No hidden word-class restriction occurs.
+* Two boundary conventions are intentional. An infinite ones-tail has run
+  depth `⊤`. And `WordH1` uses the literal implication-form quantifiers
+  (`∀ V, ∃ K, ∀ k ≥ K, WordIsPd w k → V < runDepth w k`), so it is
+  vacuously true on any word whose pd positions are eventually absent —
+  the vacuous reading is deliberate on every Boolean stream and differs
+  from a recurrence-presupposing reading of "tends to infinity along pd
+  times." This is a material, not merely formal, boundary: the self-contained
+  source at `math/g1_tower/L601_tape_infinitude_form/leads/`
+  `pdfree_vacuity_stratum/` constructs a continuum-sized pd-free family inside
+  the `DivStar ∧ WordH1` class, kernel-pinned in
+  `PdFreeStratum.lean`; the sibling `VacuityFamily.lean` pins the same
+  boundary concretely via an injection `vacuityWord : Word → Word` whose
+  every output has no pd position at all and nevertheless satisfies both
+  `WordH1` and `DivStar`. The choice nevertheless cannot change `TIFStar`'s
+  truth: a violation of its finite-support conclusion yields a natural
+  realizer, and the realized-word transfer pins recover L527, where pd times
+  recur — an assurance that is itself a theorem, not prose:
+  `VacuityHarmless.lean` proves the implication-form and
+  recurrence-presupposing readings define the same `TIFStar`
+  (`tifStar_iff_recurrent`) and the vacuity boundary rigid
+  (`eventually_not_wordIsPd_iff`). The final `TIFStar` quantifies over every
+  word, including the all-ones and all-even words. No hidden word-class
+  restriction occurs.
 -/
 import Collatz.SpinePotential.L527_G1TowerKill.Statement
 import Mathlib.NumberTheory.Padics.RingHoms

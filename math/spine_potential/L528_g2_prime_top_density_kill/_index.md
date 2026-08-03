@@ -17,7 +17,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-07-29T21:25:07Z
+updated: 2026-07-31T22:32:12Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill
@@ -45,6 +45,14 @@ ADOPTED (entry 3's canonical coordinates). 5:
 omega_core_reformulation and 6: pd_word_class_dictionary, live,
 unadopted. 7: occupancy_capacity_squeeze, survey-filed, held.
 8: forced_window_reduction, dead with certificates.
+window_floor_strip_kill: GRADED+ADOPTED (135.1) as a census
+instrument — below the H2 pinch, board_composition_path, F3,
+DIV-CLOSE; above D2; closes the c in (1, 139/138) slice of the
+band map's cells B and D grammar-universally (see
+ledger_census_power_saving on the leads shelf).
+event_stream_reload_floor: open, UNADOPTED, below the census
+instrument until an inter-event cluster charge law is posed
+theoremically; above D2.
 
 ***
 
@@ -83,6 +91,15 @@ corpus it names]].
   axiom audit; the horn shape is deliberately qualitative (the density
   pinch is ammunition for a killer, not part of the target); no tier
   rides a statement shell.
+- [x] Tape-form face adopted:
+  [[spine_potential/L686_tape_form_g2p_horn/_index|L686]] (tier 0, read
+  live) states this horn's kernel-held tape-form equivalent
+  (`Collatz.L601.l528_iff_l528TapeForm`) — an alternate statement face
+  a killer may land through, maintained event-driven by this front as
+  the owning terrain; the statement module and its fidelity audit are
+  the root's. A future kill through the tape face must spend the +1 at
+  L601's carry recurrence; the equivalence alone licenses nothing
+  (L686's own roadmap note).
 - [x] Walled:
   [[spine_potential/L528_g2_prime_top_density_kill/doors/twisted_continuant_invariant/_index|twisted_continuant_invariant]];
   dead with certificates:

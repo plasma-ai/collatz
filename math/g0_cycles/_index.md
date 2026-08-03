@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-07-30T17:46:02Z
+updated: 2026-08-01T05:59:05Z
 ---
 
 # g0_cycles
@@ -479,6 +479,22 @@ only L371(i), the L370(3)/L230 constants, and integer arithmetic.
 The load-bearing step is the adjacent-swap exact tail minimum
 R_min = (2^A - 2^{k+K-f})/3^K, which converts the archimedean corner
 threshold into a per-parity-word predicate. Proved; map: shortcut T.
+
+[[g0_cycles/L620_corner_crossing_survival_density/_index|L620_corner_crossing_survival_density/]]: L620 (corner-cell crossing-survival density): at the m = 92 corner cell,
+a depth-nu crossing certificate excludes a band's first-order
+candidates with Haar firing mass exactly 1 - tau_nu, where tau_nu =
+Pr[alpha_nu <= 1 or the threshold event H_nu fails] and the alpha-test
+survival probability sigma_nu = Pr[alpha_nu <= 1] gives the upper
+bound 1 - sigma_nu for that mass; sigma_1 = 4/7 + 2.180895...e-6 and
+sigma_2 = 0.157216648326405... are certified brackets of widths
+2^-91 - 2^-93 and 2^-91 + 2^-140 - 2^-95 (finite partial sums plus
+geometric tails, not exact rationals),
+sigma_3 = 0.06622041718068... is bracketed one-sidedly with exact
+tail allowance 5/2^51 (displayed width 3e-15) by the direct six-fold
+sum, and the first-order band population is
+F/(2*3^(r+1)) + O(1) so the census grows as H^(log_(3/2) 3) with exact
+per-4x-rung constant 3^(log_(3/2) 4). The exponential decay rate of
+sigma_nu is measured, not claimed here. Tier 0, author-recorded.
 
 [[g0_cycles/L6_cycle_algebra_package/_index|L6_cycle_algebra_package/]]: L6
 (cycle algebra package): the parity-vector algebra of the generalized-sign

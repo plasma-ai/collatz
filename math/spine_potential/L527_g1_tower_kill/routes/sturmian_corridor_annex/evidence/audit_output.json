@@ -1,0 +1,50 @@
+{
+  "bounds": {
+    "rational_cells": 36,
+    "irrational_cells": 3,
+    "anchors": 1000,
+    "checked_indices": [
+      50,
+      499
+    ]
+  },
+  "all_adjacent_clearance_checks": true,
+  "coefficient_mutation_fires": true,
+  "featured_sqrt3_c1": {
+    "kind": "('sqrt3', None)",
+    "c": 1,
+    "b": 3,
+    "e": 1,
+    "passes_adjacent_clearance": true,
+    "first_failure": [],
+    "Q_samples": [
+      {
+        "i": 51,
+        "Q": 175,
+        "min_pd_depth": 35
+      },
+      {
+        "i": 100,
+        "Q": 329,
+        "min_pd_depth": 66
+      },
+      {
+        "i": 200,
+        "Q": 651,
+        "min_pd_depth": 131
+      },
+      {
+        "i": 400,
+        "Q": 1289,
+        "min_pd_depth": 258
+      },
+      {
+        "i": 500,
+        "Q": 1608,
+        "min_pd_depth": 322
+      }
+    ]
+  },
+  "failed_cells": [],
+  "verdict": "INDEPENDENT_L577_CLEARANCE_AUDIT_PASS"
+}

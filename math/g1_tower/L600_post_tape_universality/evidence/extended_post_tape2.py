@@ -60,6 +60,7 @@ for H in (8, 16, 24, 32, 48, 64):
             bad += 1
             print(f"   MISMATCH H={H} q={q}")
 print(f"   H in 8..64, 6 residues each: mismatches = {bad}")
+assert bad == 0, f"class invariance failed at {bad} of 36 cases"
 
 print()
 print("LEG 2: bank comparison vs the word-determined sign prediction, census corpus")
@@ -82,6 +83,9 @@ for seed in range(1, 100000):
         assert true_le == ((2 ** (dn + g) - 3 ** d) * m >= 2 ** g - 1)
         agree[(pred_le, true_le)] += 1
         if pred_le != true_le:
+            # the claimed consequence GATES: every disagreement sits in the
+            # small-mantissa case m < 2^g - 1 (prediction exact once m >= 2^g - 1)
+            assert m < 2 ** g - 1, (seed, d, m, g, dn, mn)
             if len(disagree_examples) < 6:
                 disagree_examples.append((seed, d, m, g, dn, mn))
         x, d, m = xn, dn, mn
@@ -144,3 +148,5 @@ for t in (0, 1):
     print(f"        post-tape: n = 2^(2q)-1 has bitlength {2*q}, window starts at "
           f"{2*q+3} > {2*q}  =>  access payment 0")
 print(f"   identical across the two representatives: {rows_by_t[0] == rows_by_t[1]}")
+assert rows_by_t[0] == rows_by_t[1], "identical-window leg failed: class representatives disagree"
+assert rows_by_t[0], "identical-window leg vacuous: no window hops parsed"

@@ -24,7 +24,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T06:50:39Z
-updated: 2026-07-30T16:15:24Z
+updated: 2026-07-31T21:29:30Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification
@@ -57,15 +57,59 @@ countermodel to the old converse, and consistently records five Type-C entries,
 with L5/L118 retyped as inhabited Type-R domains. This is author repair and
 asserts no verification tier.
 
+**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
+report commit `2d729e2a`).** The independent fresh-context pass returned
+**refutation-failed** for the whole filed package: the typed portfolio and
+universal direction law; five Type-C rows and the L5/L118 Type-R correction;
+the balanced-branching Type-M ceiling, (Nd)-drop control, finite-modulus
+surviving ray, fixed-`C_1` discontinuous collapse; and the read-exemption
+boundary at its stated classification grade. This records one independent
+adversarial cycle. The lead remains tier 0; no promotion is asserted here.
+
+**Second-cycle verification status (candidate; frozen pin `481aa091`, merged
+report `.fractal/main.collatz.research.verify_cycle2/memory/report.md`).** Two
+surfaces are distinguished. The frozen all-parts package was
+**refuted-as-stated**: its docketed arithmetical-hierarchy preamble was absent
+and its exact census was not exit-determining. The mathematical core at that
+same pin was **refutation-failed** under a structurally disjoint scaling
+reproduction. The present preamble and census gate are author repairs; later
+bytes inherit neither verdict and no promotion is asserted.
+
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do
 not consume L580. Any reading that makes L580's boundary instrument
-load-bearing remains unwarranted at its live tier.
+load-bearing remains unwarranted at its live tier. In particular, L568 is only
+the identification target of the `conditional_routes_market` row: it informs
+that row's recorded condition, never supports a BARRIER theorem, and no theorem
+on this page consumes L568 as a premise.
 
 **Implication direction: weaker-but-informative** relative to L315. This is a
 necessary-read statement about nine method interfaces. It is not a reduction of
 L315, not a reduction of any of L526–L529, and not a hardness theorem in any
 formal complexity sense.
+
+### Arithmetical-hierarchy position (known context, not hardness)
+
+For the charter map `C`, write the Collatz sentence as
+
+    COL := forall n in Z_{>0}, exists t in Z_{>=0}: C^t(n) = 1.
+
+The matrix `C^t(n) = 1` is decidable (indeed primitive recursive), so this is a
+standard `Pi^0_2` presentation of `COL`: one universal number quantifier followed
+by one existential number quantifier over a decidable matrix. This is only the
+usual syntactic placement in the arithmetical hierarchy; it asserts no
+`Pi^0_2`-hardness or completeness, no independence, and no undecidability. The
+same fixed-instance quantifier placement is recorded as known context in the
+[[g2_divergence/L566_carry_four_gap_reduction/leads/complexity_transfer_ledger/shape_barrier|complexity-transfer quantifier note]].
+
+The nine targets below remain typed against that position rather than identified
+with it. Type M targets are consequences of `COL` in their stated model
+languages; Type R targets are component statements in smaller languages; Type C
+targets ask for fixed certificate shapes (with L19's global termination target
+strictly stronger than the `R`-relative Collatz statement). The `Pi^0_2`
+presentation transfers no complexity classification across those distinct
+languages and supplies no bridge between their target objects; it only locates
+the conjecture whose implication directions the next section audits.
 
 ## The mechanism
 
@@ -186,6 +230,9 @@ needed for any of the nine — but **what the row quantifies over**.
 | **M** — resource fragment, target a consequence of `COL` | **L34, L16** | *every* argument restricted to the fragment | **full**: no proof inside the interface proves the conjecture, including proofs not yet conceived |
 | **R** — resource fragment, target not a `COL`-consequence in that language | **L5, L118** | every argument for the *sub-target*, restricted to the fragment | **component-relative**: bars a fragment-internal argument for that component, not the whole proof |
 | **C** — class emptiness / false conclusion | **L26/L27, L38/L62, L167, L175, L19** | one *fixed method shape* | **shape-only, exactly the row**: bars exhibiting the object; nothing further follows |
+
+**Census (machine-read):** `M=2; R=2; C=5`. The evidence entry point derives
+these counts from the three typed rows above and rejects disagreement.
 
 **Two consequences.** (i) Within this nine-row portfolio the arsenal is two
 barriers against proofs of the conjecture, two component-relative fragment

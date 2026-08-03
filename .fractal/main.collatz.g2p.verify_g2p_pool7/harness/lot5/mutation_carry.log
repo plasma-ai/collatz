@@ -1,0 +1,2 @@
+[FINDING] current L582 record is incomplete: no adopted verdict-bearing report in evidence/verify (_index.md, audit_record.py, completion_table.jsonl, verify_l582.py), and no named second grader
+[FAIL] true-orbit parity mismatch for N=1, positions=(0,)

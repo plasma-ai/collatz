@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-07-30T23:11:49Z
+updated: 2026-08-01T08:59:47Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes
@@ -34,6 +34,20 @@ the three-units partition reduces exactly on that door
 (U_3 <== Cond_3 OR UC_mS OR B_3); with the staircase-span law and
 the semiconvergent extension as the stratum's sharpenings. Lead
 language throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps/]]: Open route: one-sided order-statistic gaps of the carry spectrum at
+the actual multiples x·Delta — the oriented full-modulus comparison
+the p-adic depth wall leaves as sole survivor. Kill condition
+answered negatively at toys: near-target windows are nowhere
+A-independent, x-blind, or rank-determined — an (A, |Delta|)-
+addressed anchor-free shape plus the target's displacement in its
+rank gap. The universal-prefix lemma (tier 1 -- survived
+independent fresh-context verification whole; lead evidence, no
+ledger row) resolves the shape layer at the demand: below cap
+pressure the normalized ladder is universal, so the route's live
+content is the displacement layer against a universal ruler.
+Posed: a one-sided near-target gap bound that never evaluates
+membership.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index|conductor_discrepancy_orbit/]]: Open route: at conductor (p_r, q_r) each defect term factors through
 z_s = q_r*E_s - p_r*s, so a fixed-defect x0-pin depends only on the
@@ -71,6 +85,15 @@ producer must consume integrality/Archimedean input. Foreign tools
 exposed: representation theory of x^2 + 2y^2 (h(-8) = 1), ring class
 fields of Z[sqrt(-2)], theta series. Lead language throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier/]]: Open route: compose two-variable p-adic two-log valuation caps on
+v_p(2^A - 3^K) (Bugeaud-Laurent 1996; Chim 2025 line) with L328's
+uniform size floor into the first stated effective GPF bound
+uniform in BOTH exponents, P(2^A - 3^K) >= P*(A) ~
+sqrt(A)/polylog. Posed: the constants audit deciding whether the
+corner value clears 3.33e8 (bracket 2.8e8-2.0e9). Wall carried:
+GPF-class theorems yield existence, already banked at the corner;
+the residue consumer needs a NAMED prime.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|one_defect_uck_rung/]]: Open route: the cell-general one-defect exclusion -- every one-defect
 perturbation of a periodic comb collapses against its circuit conductor
 to a six-monomial 2-3-Mersenne relation that is m-free at fixed cell;
@@ -78,6 +101,15 @@ the posed theorem (no such configuration is integral at any Delta > 0
 cell) would be the first uniform-in-m exclusion on a primitive word
 family, the bottom-band rung of the g3 instrument. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/opposite_symbol_reciprocity_ladder/_index|opposite_symbol_reciprocity_ladder/]]: Open route: two-term-reducible closure demands force opposite
+Jacobi symbols J(u^k1 - 1 | Delta) = -J(u^k2 - 1 | Delta) at the
+positive parity class, evaluated factorization-free by the
+reciprocity ladder to conductors 3^k - 2^k; verified k = 1..305 at
+(306,485), rejecting 58.03% of the unit two-term lattice. The
+as-written corner evaluation is dead (one side needs ~1.03e20
+bits); the posed sub-problem is the compression bridge. Live
+target: two-term-reducible strata within m >= 92 words.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/order_carrier_omission_path/_index|order_carrier_omission_path/]]: Open route and candidate second end-to-end map: the whole-word
 integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is exactly
@@ -122,6 +154,29 @@ composed with a certified finite remainder. Genuinely distinct
 from corner_integrality_path: no m = 92 pinning, no corner
 window, no per-m ladder. Lead language throughout.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/_index|small_order_strata_sieve/]]: Open route: factorization-free small-order elimination at the full
+modulus via the proved identity gcd(Delta, cleared(g^d-1)) =
+gcd(Delta, 2^d-1, 3^d-1), O(d)-bit per order. Corner scan: G_d = 1
+for all d <= 100000, so every prime of the corner modulus has
+ord_p(g) > 100000; radical-mass ledger certified at
+2,084,081 <= sum log2 H_d < 2,084,082 bits, below 6.5e-15 of A-74.
+The two-branch transfer dichotomy is false: the third branch
+(Phi_d | R_d != 0) is inhabited, half-turn symmetric, routing to the
+two-term-reducible strata; the Mann/Conway-Jones/Dvornicich-Zannier
+vanishing-sums classification is the recorded published repair
+skeleton. Posed: rebuild the word-level R_d harness, repair the
+branch on the CJ/DZ skeleton; extend the scan.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/theta_quotient_phase_certificate/_index|theta_quotient_phase_certificate/]]: Dead route: the discrete-Gaussian theta quotient (Banaszczyk /
+Aharonov-Regev) evaluated AT the literal avoiding phase t = 0.
+Toy-scale rational Q < 1 certificate computed exactly at a 46-dim
+(7,5) exemplar with planted-hit and twin controls; the posed
+per-translate overlap lemma is proved census-free at (7,5). Killed
+by the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
+identically, so a Q < 1 certificate can never beat a direct
+emptiness proof -- the mechanism survives only as the census-free
+emptiness proof, never as an independent decider.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is
 equivalent to the claim above the corner frontier given held legs, with
@@ -129,6 +184,15 @@ the bridge obligation two elementary mints (the width bound and the
 live-cell reduction); m vanishes from the quantifier and one-sided
 small-margin literature opens on the quantifier set. Lead language
 throughout.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/_index|wrap_undershoot_stratification/]]: Open route: per-rotation all-positive grouped forms of the m-block
+closure demand make 0 < Sigma_r < Delta an outright kill
+(undershoot), no group theory. Toy censuses kill every profile at
+(13,21) and (41,65); universal corner undershoot is FALSE at m = 92
+(a positive 92-block profile has, in every rotation, a grouped term
+exceeding Delta; 92 exact deficit certificates). Survives as a
+stratifier plus the posed bulk instrument on the m >= 92 strata the
+classifier cannot kill.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/x0_pin_sieve/_index|x0_pin_sieve/]]: Open route: the x0-pin sieve -- the quotient-class law pins the
 moving quotient of the depth-r transfer integer to the single class
@@ -152,5 +216,41 @@ portfolio duty holds: genuinely distinct maps and route studies are
 welcome beside them -- a map through the new-arithmetic door
 directly, or through a reformulation -- and the gap docket of the
 map of record is the front's posed sub-problem set until a rival
-shortens the path. The shelf grows by authored rivals, never by
-imitation of the incumbent's shape.
+shortens the path. Beside the four, the conductor-discrepancy orbit
+reformulation stands as the strongest un-mapped route study on the
+shelf: the moving-modulus congruence form whose posed bridge (the
+geometric-sumset avoidance) would seed a fifth map if it lands.
+
+The universal-ladder displacement route does **not yet seed a fifth
+end-to-end map**. Its tier-1 universal-prefix lemma removes the anchor-free
+shape at every live full corner target, but the remaining one-sided gap is
+positive exactly when \(x\Delta\notin C(A,K)\): without a new transfer it is
+g1's membership demand in ordered coordinates. Nor does the lemma presently
+compose with the moving-conductor tail: collapse gives a tail carry at
+\(t_x(r)\), while a separate, unproved tail-cap localization is required
+before the universal prefix applies. The sign, twin, and affine-covariance
+tests show that the raw \(x+1\) conductor and signed tail phase scale too;
+any repair must combine primitive \(c=1\) arithmetic with \(\Delta>0\). The
+natural home for that repair is the existing `mcld_program`
+interval-avoidance lane. Accordingly `carry_spectrum_order_gaps` remains an actionable route
+study under the corner map's g1, not a rival map. Reconsider map status only
+after a proved \(c=1\)-specific tail-localization-and-avoidance transfer that
+fails on both the \(c=\Delta\) saturation mutation and the inhabited
+\((7,11)\) twin, thereby closing or strictly reducing g1 rather than merely
+renaming it. The four open maps therefore remain the
+corner-window path, S-unit ascent, return-time census, and order-carrier
+omission.
+
+The
+shelf grows by authored rivals, never by
+imitation of the incumbent's shape. The tape-form reformulation
+([[spine_potential/L684_tape_form_cycle_shell/_index|L684]]) was
+anchor-tested at 2.15 and ruled a re-encoding of the
+cycle-equation stratum, not a rival: for periodic words the
+2-adic seed identity is L2's closure identity solved in Z_2
+(nu(w) = rho_p/(2^p - 3^k), odd denominator), so the tape demand
+"nu(w) a positive integer" is the same congruence-times-window
+demand cell by cell at the same cylinder-carry sign-site; its
+genuine value is orbit-quantifier elimination — the kernel
+transport surface for landing a kill won by other means — and it
+seeds no fifth map.
