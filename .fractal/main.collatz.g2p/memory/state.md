@@ -9,16 +9,22 @@ updated: 2026-08-01T09:20:00Z
 
 # state
 
-## RELAUNCHED (167.1)
+## THE DRAIN CONTINUES (operator ruling at 167.1)
 
-This page is the DRAIN estate map, kept intact as the terminal-handoff
-record. The node relaunched at 167.1 on the armed $13,500 row (the
-plan's §2 records the judgment); the LIVE picture is
-`memory/frontier.md`. Post-relaunch deltas to the ranked questions
-below: question 1's echo-coordinate register is now CLOSED (the fourth
-dead shape RNEP/CSD, filed on `fifth_wall_kick_forcing`), the pose
-carries the mandatory toll clause (1′), and the named live ground is
-the switch renewal law R23/R32 on `steady_drift_return_residual` §4.
+This page is the DRAIN estate map and terminal-handoff record — and
+the drain is still the regime: the operator ruled the 167.1
+continuation "a drain finish, not a relaunch" (killing the wave-1
+spawns; verbatim reason on their run rows) — the wind-down order
+2E4E09B6 binds until an explicit sponsor re-launch. The live picture
+is `memory/frontier.md`. Deltas to the ranked questions below from
+167.1's filed attack product (committed and audited before the ruling
+arrived): question 1's echo-coordinate register is now CLOSED (the
+fourth dead shape RNEP/CSD, filed on `fifth_wall_kick_forcing`), the
+pose carries the mandatory toll clause (1′), and the named live ground
+is the switch renewal law R23/R32 on `steady_drift_return_residual`
+§4. The closeout state: full battery green on 6f9bd7dd, DRAINED fired
+at the 167.1 COMMIT, `node finish` owed at the next lap's
+confirm-and-close.
 
 ## START HERE
 

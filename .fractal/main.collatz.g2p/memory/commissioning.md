@@ -14,7 +14,25 @@ updated: 2026-08-03T18:20:00Z
 
 # commissioning
 
-## verify_g2p_pool10 (the three-package NSP spine) — IN FLIGHT
+## WAVE 1 VOIDED — operator kill at first iteration
+
+All three children below were KILLED BY THE OPERATOR ~10 minutes into
+their first iterations, reason verbatim on their run rows: "wind-down
+order in force: the resume was a drain finish, not a relaunch; wave-1
+spawn violates term (1)". The commissioning judgment (the 167.1 plan
+§2 relaunch reading) is REVERSED; 2E4E09B6 binds. Nothing merged from
+any child branch (scout2 died in PREPARE; both pools died in their
+first EXECUTE — no work products). Spend booked: scout2 $7.90, pool10
+$3.68, pool11 $4.05 ≈ $15.6 total. The dockets below CONVERT BACK to
+their OPEN ITEM forms on the owning pages (they were never silently
+dropped and are not now): the carry-page three-package spine, the
+steady-drift §10 two-steward docket, and the scout N2/N6 item stand as
+named relaunch intake, joined by the 167.1 promotion candidates (EC,
+deposit arm, RNEP, CSD, R23/R32 + gates — all with runnable legs on
+the filed pages). The records below are retained as the audit trail of
+the voided wave; prune at next drain confirmation.
+
+## verify_g2p_pool10 (the three-package NSP spine) — KILLED (voided)
 
 - **Docket**: pooled pass over `band_deficit_partition` →
   `confinement_digit_ledger` → `carry_nonstabilisation_principle`
@@ -41,7 +59,7 @@ updated: 2026-08-03T18:20:00Z
 - **Subscription backstop (parent-side)**: `radio subs` table EMPTY at
   post-start check — the `--blind` held; zero rows.
 
-## verify_g2p_pool11 (steady-drift §10 steward one) — IN FLIGHT
+## verify_g2p_pool11 (steady-drift §10 steward one) — KILLED (voided)
 
 - **Docket**: five lots on `steady_drift_return_residual` — the P5
   return system whole (with Φ-equivalence at §8 carrier standing), the
@@ -60,7 +78,7 @@ updated: 2026-08-03T18:20:00Z
 - **Subscription backstop**: `radio subs` table EMPTY at post-start
   check.
 
-## scout2 (the front's persistent scout, re-armed) — IN FLIGHT
+## scout2 (the front's persistent scout, re-armed) — KILLED (voided)
 
 - **Tranche**: $400 = 3 fully priced scout iterations (~$130 band);
   `--max-iter-cost` $150; sleep 45m; scope math; step timeout 45m;

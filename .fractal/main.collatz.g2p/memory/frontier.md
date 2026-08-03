@@ -13,17 +13,27 @@ updated: 2026-08-01T09:55:00Z
 
 # frontier
 
-## THE REGIME (167.1 — supersedes the wind-down section below)
+## THE REGIME (operator ruling at 167.1 COMMIT — WIND-DOWN IN FORCE)
 
-**RELAUNCHED.** The node restarted in continue mode with a fresh
-$13,500 budget = helm/ledger.md's armed g2p row exactly; 2E4E09B6's
-armed rows read as capacity "until the sponsor's re-launch", so the
-spawn/re-arm bars are LIFTED (the 167.1 plan §2 records the judgment
-chain; no explicit radio order — the restart-with-armed-tranche is the
-order in the ledger's own terms). The 155.4 closeout was GREEN
-(battery 84/84, fingerprint reproduced) but died on MANAGE before
-COMMIT — the DRAINED signal never fired and is MOOT under relaunch;
-COMMIT 167.1 announces the re-entry.
+**The relaunch judgment was WRONG and stands REVERSED by the
+operator.** The 167.1 plan §2 read the fresh $13,500 continue-mode
+restart as the sponsor's re-launch and fired wave 1 at MANAGE; the
+operator killed all three children mid-first-iteration with the
+explicit reason: "wind-down order in force: the resume was a drain
+finish, not a relaunch; wave-1 spawn violates term (1)". Binding
+consequences: 2E4E09B6 stands whole (no spawns, no re-arms); this
+continuation exists to EXECUTE THE DEFERRED 155.4 CLOSEOUT — which is
+now materially done: full battery GREEN on the committed tree 6f9bd7dd
+("gate battery: all green", exit 0, this lap's own foreground-held
+run), audit entry SURVIVED with fingerprint, estate filed, DRAINED
+fired at the 167.1 COMMIT. The one remaining act is next lap's
+confirm-and-close: REVIEW covers the settled text with a fresh
+fingerprint, COMMIT re-runs it pre-commit, matches, `node finish`.
+NO attack next lap; the lens is inapplicable (closeout instrument).
+The 167.1 attack product (filed before the ruling arrived) stands
+committed, audited, and disclosed — see the live-target section
+below; its wave-2 verify staging converts back to OPEN ITEMS under
+the order.
 
 ## The live target and its state (after iteration 167.1)
 
@@ -273,16 +283,15 @@ at it; reconcile my larger pool10 list with that shape at PLAN).
 
 ## Pending and gated
 
-- **Verify wave 1 (167.1 MANAGE, unbarred by the relaunch):**
-  `verify_g2p_pool10` = the root's three-package spine on
-  `carry_nonstabilisation_principle` §11 ($300 cap);
-  `verify_g2p_pool11` = steady-drift §10 steward one ($300 cap);
-  `scout2` re-armed ($400, 3 iterations). Wave 2 queued behind wave-1
-  grading: steady-drift steward two, collision-face two-steward
-  docket, L651 docket, López–Stoll brick lot, the 155.3 promotion
-  candidates — now JOINED by 167.1's staged promotion candidates (EC,
-  the deposit arm, RNEP, CSD, R23/R32 + gates; all on the two filed
-  pages with runnable legs).
+- **Verify wave 1: VOIDED by operator kill** (term (1) of 2E4E09B6;
+  see `memory/commissioning.md` for the audit trail, ~$15.6 booked,
+  nothing merged). ALL verify/scout dockets stand as OPEN ITEM
+  relaunch intake on their owning pages: the carry-page three-package
+  spine, the steady-drift §10 two-steward docket, collision-face
+  two-steward docket, L651 docket, López–Stoll brick lot, scout N2/N6,
+  the 155.3 promotion candidates — now JOINED by 167.1's staged
+  promotion candidates (EC, the deposit arm, RNEP, CSD, R23/R32 +
+  gates; all on the two filed pages with runnable legs).
 - **Verify pool10: CONVERTED to OPEN ITEM blocks at 155.1**
   (commissioning barred under 2E4E09B6; named relaunch intake):
   two-steward docket on `steady_drift_return_residual` §10,
