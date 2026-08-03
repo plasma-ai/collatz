@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-01T00:19:28Z
+updated: 2026-08-03T15:14:44Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -65,6 +65,27 @@ kill, the O(q^4) factor bound, the theta-bracket middle row dead
 below theta* = (sqrt(13)-3)/2, and the corrected cap law --
 eventual finite localization only, not a post-FLOOR residual
 fence. Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle/]]: The pointwise carry non-stabilisation principle (NSP) stated claim-shaped on
+the unit-gap family, with both built-in controls; a first proved class by a
+new instrument; and the corrected target certified nonempty. THEOREM U: the
+universal pair-balance collapse nu(W_mu(xi)) = -269/115 - (2/27) T_xi(128/243)
+for EVERY binary word xi, with T_xi the +-1 generating value; injective in xi;
+the Thue-Morse collapse is its fixed-point instance, and the (D,m) family its
+letter-scaled instance. THEOREM 2: the self-contained Pade/doubling pinch for
+P(128/243) not in Q_2-rationals. THEOREM 3: infinite binary support on the
+shifted-Thue-Morse-tail class -- honestly placed as ground the filed
+repetition mechanism already reaches. THEOREM U2: any enemy seed in the
+pair-balanced class is 3 mod 4, at most one enemy word per integer, no
+eventually periodic member realizes any integer, and a deterministic peel
+machine-excludes every seed up to 10^6. LEMMA M: bounded square period in xi
+transports to bounded repetition demand in mu(xi), so THEOREMs A/E/V are
+provably silent there. THEOREM W: the regular paperfolding word has all
+square periods <= 7 (self-contained), so mu(pf) is a 2-automatic aperiodic
+admissible code beyond the whole repetition mechanism with exact seed
+-269/115 - (2/27) T_pf(128/243), T_pf(z) = 1/(1+z^2) + z T_pf(z^2): the
+corrected NSP target is nonempty and named, and the truncation route to it
+provably fails, leaving an exact Pade order/height bar. All candidate/tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/class_minimum_inversion/_index|class_minimum_inversion/]]: Lead: the class-minimum inversion design law for SC_HIRC — every
 published per-class Diophantine cap self-excludes on escaping germs
@@ -207,6 +228,16 @@ six-part asymmetric-receiver condition. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer; this stub preserves the link
 target.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation/]]: Reformulation lead (equivalent): the canonical-cell kill is
+equivalent to the attractor V of the 2-adic IFS {(8z-4)/9,
+(16z-8)/27} meeting Z_{>=1} finitely; the finiteness upgrade
+survived two-leg hostile verification (tier-0 grading;
+evidence/fd3_finiteness_probe/), so INEFFECTIVE finiteness
+suffices and the entry is route-shaped. Opens the Erdos-ternary
+genre; covering certificates audited through 2^60 (324,156
+leaves); the missing input is a uniform cross-rung finiteness
+statement. Tier 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
 distinct odd points in one dyadic block fund strictly less than
@@ -391,6 +422,15 @@ every 1 < c <= 27095/7861 = 3.4467..., conditional on the route's
 other candidate links. Files beside band_escape_entropy_pinch.
 Posed: a fresh-context audit of the covering/code-transfer
 argument's three quantifiers. Tier 0.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/uss_j0_unified_join/_index|uss_j0_unified_join/]]: Open lead: one hypothesis-free seed-support statement (USS-J0)
+over the unit-gap depth>=2 grammar U — even values all 6 mod 8 —
+is exactly [L527 and L528 restricted to U-tail orbits], with the
+confinement dictionary free at unbounded depths. Carries the exact
+shell-signature separation, the valuation-ladder form (VL), the
+collar threshold reproduced on the unit-gap slice, THEOREM E-U
+(candidate transfer) with a certified H1-shaped family, and the
+complement census with owners. Tier 0.
 
 ***
 

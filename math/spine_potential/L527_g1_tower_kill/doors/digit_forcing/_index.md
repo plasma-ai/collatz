@@ -28,12 +28,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:20:00Z
-updated: 2026-07-31T17:21:44Z
+updated: 2026-08-03T15:14:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors/digit_forcing
 
 [[spine_potential/L527_g1_tower_kill/doors/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/doors/digit_forcing/leads/_index|leads/]]: The digit-forcing door's own lead ladder: products of the door
+program filed lead-first per the door law, beside the door page
+whose frontier prose they serve.
 
 ***
 

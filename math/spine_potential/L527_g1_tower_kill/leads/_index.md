@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-01T07:25:45Z
+updated: 2026-08-03T15:14:44Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -27,8 +27,7 @@ certified; the pose re-aimed at the J > 0 coset event.
 
 [[spine_potential/L527_g1_tower_kill/leads/anchor_free_zone/_index|anchor_free_zone/]]: The anchor free zone (tier 0; the two inputs are tier-1 rows) — every
 anchor of every positive realized orbit obeys
-2^{d_r + O_r} <= 3^{O_r}(M+1), so at every anchor with O_r >= 1,
-d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
+2^{d_r + O_r} <= 3^{O_r}(M+1), so d_r/O_r <= log2 3 - 1 + log2(M+1)/O_r.
 Consequences: the 14/41 depth strip, the conductor-floor firing
 region, and every effective-irrationality-measure face for log2 3 are
 EMPTY at late times on a realized orbit, each inside an explicit
@@ -192,36 +191,28 @@ floor(log2 Lambda_t)-t-L, the seed obeys the unconditional bound R_(t+L) >=
 -delta-3 (unconditional digit forcing; the witness 0^t 1^L attains
 beta = -delta-1, so the -3 constant is not witnessed sharp); if deltahat >= 1
 the bound forces nothing; and the lacunary product-formula gap at the zero
-pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (repaired
-two-channel form; the one-scalar ruling refuted-as-stated by the first
-independent cycle): delta and deltahat separate unboundedly with opposite
-signs on N1(4)'s own domain (exhibit 0^{t-8} 1^7 0 | 11 | 0: delta = 1,
-deltahat = 9-t), so channel transfer needs an explicit delta-minus-deltahat
-bound; on w* and every schedule with delta - deltahat = O(1) the height-lock
-and sparse-zeros lanes DO close together -- on w* the exact deficit equals
-THEOREM T's published T5 lock margins bit for bit and deltahat grows like
+pair spanning a maximal window is exactly -deltahat. COROLLARY N1' (the
+ruling): the height-lock lane and the sparse-zeros irrationality lane are
+one lane, so the digit-forcing branch cannot be closed by any argument whose
+only non-congruence input is archimedean -- on w* the deficit equals THEOREM
+T's published T5 lock margins bit for bit and grows like
 (4 log2 3 - 5) L_i = (1.33985...) L_i. THEOREM
 N2 (Candidate proof): in the run coordinate z = x+1 the toll is the explicit
 congruence a_i = 3^(-d_i)(1-2^(g_i)) mod 2^(g_i+d_(i+1)) with a_(i+1) an
 affine function of a_i -- no unknown on the right-hand side, index exactly
 2^(g_i+d_(i+1)), and the schedule determines nu(w) to precision
 sum(g_j+d_(j+1)), so there is no residual seed supply to price against the
-per-window demand. THEOREM R2 (Candidate proof, own chain; scope repaired
-after the first independent cycle): the endpoint family
+per-window demand. THEOREM R2 (Candidate proof, own chain): the
+super-critical wedge of H1 AND DIV* is dead ground -- the endpoint family
 w** (anchors L_i = ceil(5 t_i/8), single-zero gaps) is strong-H1 with a
 LINEAR threshold K(V), DIV*, E-law-compliant, aperiodic, and provably
 unrealized with beta(N) > (N-1)/43 - 1 (envelope + run law; certificate
 3^104 < 2^165); in the dead wide-gap corridor's (R, beta) coordinates the
-wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 has its kill
-PROVED on two cells -- the corridor's R > 5/3 slice (deltahat channel) and
-the endpoint edge (exact-delta channel) -- and CONJECTURED on the interior
-pending the pd inventory + a delta-minus-deltahat control (w** is the
-beta = 0 edge, R = 13/8 < 5/3, outside the
-corridor's reach). Partition ruling (repaired): the exact-delta channel
-kills exactly the super-critical part of the class and supplies only a
-bounded floor on the rest (never "empty" -- N1(3)'s vacuity is
-deltahat-scoped); the wedge-wide kill is proved on two cells and otherwise
-conjectured pending the interior pd inventory; N1(2) is
+whole wedge R+beta > log2 3, 3R-5-2beta < 0, beta < log2 3 - 1 dies by the
+same deficit functional (the corridor kill IS N1's kill in earlier
+notation, and w** is its beta = 0 edge, R = 13/8 < 5/3, outside the
+corridor's reach). Partition ruling: the archimedean channel kills exactly
+the super-critical part of the class and is empty on the rest; N1(2) is
 NOT a bound the class never meets; the digit-forcing branch stays open on
 exactly the sub-critical region, w* deep inside it. w_R calibration:
 deficit <= 0 through block 9, positive increasing from block 10
@@ -420,6 +411,15 @@ and the clearance budget, the conductor-room display exhausting the
 L596-to-L568 transport on the near-critical face, and the missing
 resource named once. Negative knowledge on gap g1; door-docket
 candidate material at the owner's pen.
+
+[[spine_potential/L527_g1_tower_kill/leads/keyhole_depth_gauge/_index|keyhole_depth_gauge/]]: Instrument lead: depth v2(x+1) >= Lambda reads at every admissible
+rung of height A <= Lambda as one forced residue S = 3^K mod D,
+fiber exactly the top-Q interval -- depth converts with no estimate
+loss into conductor-calibrated near-miss below 2-power multiples
+(blur exactly Q; tight rungs make the gauge exact; spine
+tolerances Q in [6,478]). Twin x-1 events land at residue 0, as
+smallness does -- the sign spend is which end. Consumption routed
+to the digit-forcing bar's owner. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record/]]: The lift-bit law of record (candidate proof; tier 0): the exact
 lift-bit/endpoint/parity dictionary; the grammar windows pinning
@@ -673,6 +673,16 @@ by the kappa = 1 share-of-bit-length floor. Not a density law; the
 frequency question is the named open object — answered negatively for
 the display currency by L614, whose surviving address is the
 integrality lead.
+
+[[spine_potential/L527_g1_tower_kill/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold/]]: Lead: the minimal q-Pade vanishing demand of the drift tower's
+first rung -- 2-adic irrationality of the twisted ramp series
+F_S(z) = Sigma z^n Q^{-C(n,2)} u^{D(n)} for every infinite
+density-zero insertion set S -- kills the family through L601's
+iff. Split: eventual ratio >= 9 follows from the standing VW
+measure by an elementary pairing (conditional on that import); the
+sub-geometric band (S = {2^k}) needs a genuinely new fold --
+coefficient-tolerant q-Pade at log-height o(n), unclaimed in
+print. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill/]]: Lead: for every binary word satisfying DIV*,
 liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed

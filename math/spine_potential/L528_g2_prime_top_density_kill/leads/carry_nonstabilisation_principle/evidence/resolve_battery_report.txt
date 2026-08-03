@@ -1,0 +1,93 @@
+CARRY-NSP PAIR-BALANCE BATTERY
+
+[A] word constructions and cross-definitions
+  paperfolding: recurrence def == fold def on [0, 131072)
+  mu(t) == t verified on 65536 letters
+
+[B] THEOREM U: three-route seed identity (dynamics/ledger/closed)
+  thue-morse     three routes agree mod 2^k, k in (96, 288, 576)
+  1-thue-morse   three routes agree mod 2^k, k in (96, 288, 576)
+  paperfolding   three routes agree mod 2^k, k in (96, 288, 576)
+  zero-xi        three routes agree mod 2^k, k in (96, 288, 576)
+  one-xi         three routes agree mod 2^k, k in (96, 288, 576)
+  (01)-xi        three routes agree mod 2^k, k in (96, 288, 576)
+  random-0       three routes agree mod 2^k, k in (96, 288, 576)
+  random-1       three routes agree mod 2^k, k in (96, 288, 576)
+  random-2       three routes agree mod 2^k, k in (96, 288, 576)
+  random-3       three routes agree mod 2^k, k in (96, 288, 576)
+  random-4       three routes agree mod 2^k, k in (96, 288, 576)
+  random-5       three routes agree mod 2^k, k in (96, 288, 576)
+  random-6       three routes agree mod 2^k, k in (96, 288, 576)
+  random-7       three routes agree mod 2^k, k in (96, 288, 576)
+  periodic controls: nu(mu(0^inf)) = -287/115, nu(mu(1^inf)) = -251/115
+  absolute control: eps==0 code (not pair-balanced) gives nu = -5
+  T_t(128/243) == prod(1 - (128/243)^(2^r)) mod 2^400
+  (D,m)=(3,1): three routes agree mod 2^240 (pf + random)
+  (D,m)=(2,2): three routes agree mod 2^240 (pf + random)
+  (D,m)=(4,3): three routes agree mod 2^240 (pf + random)
+  mutations rejected: 2/2 (pair-balance broken; wrong alpha);
+  explicit -269/115-(2/27)T form confirmed;
+  twin control: on 3x-1 the zero code's seed is +5 exactly (the cycle)
+
+[C] THEOREM U injectivity: v2(nu(xi)-nu(xi')) = 2 + 7 n0
+  first disagreement n0=0    v2(diff) = 2 = 2 + 7 n0
+  first disagreement n0=3    v2(diff) = 23 = 2 + 7 n0
+  first disagreement n0=17   v2(diff) = 121 = 2 + 7 n0
+  dense-disagreement pair (n0=3): v2(diff) = 23 = 2 + 7 n0
+
+[D] THEOREM U2: enemy exclusion peel on the pair-balanced class
+  v2(115n+269) == 1  <=>  n == 3 (mod 4): verified n < 2000
+  peel run for all n == 3 mod 4, n <= 1000000:
+    all DEAD; max depth 3; histogram [(0, 242188), (1, 7690), (2, 120), (3, 2)]
+    => no pair-balanced code has nu = n for any 0 <= n <= 1000000
+  |u| > 243 => |u'| > |u| (checked at sample points; proof in text)
+
+[E] THEOREM W: paperfolding squares have period <= 7
+  square periods occurring in pf[0,131072): [1, 3, 5] (scan b <= 64)
+  agreement-run invariants hold: A_K <= 1 (K=2 mod 4), <= 7 (K odd),
+  <= 2^a - 1 (2^a || K): confirmed for all K <= 64
+  longest alternating factor: 3 (<= 3)
+  no eventual period <= 64 on a deep window
+
+[F] LEMMA M: repetition transport, and mu(pf) demand silence
+  square periods in mu(pf)[0,131072): [1, 2, 3, 6, 10] (scan b <= 64; bound 4P+3=31)
+  max equal-letter run in mu(pf): 2 (mu images make r <= 2 universal)
+  exhaustive xi in {0,1}^12: max square period of mu(xi) <= 4P+3 always
+  86015 maximal block repetitions (b <= 40): max demand qL = 70
+  max THEOREM-V excess upper bound = 83/3 ~ 27.67 (bounded, measured;
+  the V hypothesis needs +inf along a sequence -- unsatisfiable)
+  parity-word square periods (scan L <= 100 on 200000 steps): max = 35
+  (measurement only: the parity-level law reads these; code-level
+   silence above is the theorem-backed face)
+  EJS-type control (period<=2 word, 800 letters, 755 backtracks):
+    mu-image square periods [1, 2, 3, 4, 5] <= 11 = 4P+3
+
+[G] T_pf functional equation, doubling expansion, truncation heights
+  functional equation T(a) = 1/(1+a^2) + a T(a^2) verified mod 2^420
+  doubling expansion agrees mod 2^420 (6 terms)
+  truncation table: error valuation 7(2^(k+1)-1) vs cleared height
+    k=0: v2(err) =     7   log2(height) in [   16,   17]   deficit -9
+    k=1: v2(err) =    21   log2(height) in [   48,   49]   deficit -27
+    k=2: v2(err) =    49   log2(height) in [  111,  112]   deficit -62
+    k=3: v2(err) =   105   log2(height) in [  238,  239]   deficit -133
+    k=4: v2(err) =   217   log2(height) in [  491,  492]   deficit -274
+    k=5: v2(err) =   441   log2(height) in [  998,  999]   deficit -557
+    k=6: v2(err) =   889   log2(height) in [ 2013, 2014]   deficit -1124
+    k=7: v2(err) =  1785   log2(height) in [ 4042, 4043]   deficit -2257
+    k=8: v2(err) =  3577   log2(height) in [ 8099, 8100]   deficit -4522
+  => the truncation/degree-one route FAILS: deficit -> -inf like
+     (4 log2 243 - 14) 2^k; the open pinch needs order/degree > log2(243)/7 = 1.1321...
+  spot-check (inherited HELD verdict): v2(E(alpha^k)) = 1+21k at k in {1,2,4,8,16}
+
+[H] Spot-check of the inherited FAILED placement (TM kill, own code)
+  t_{b+i} = t_{2b+i} = 1 - t_i for b = 2^m, m <= 10: exact
+  V-excess of the TM square at block b: >= 5b/2 (exact brackets)
+  seed-floor certificate n+1 >= 2^(2L)/(3 G (3/2)^Db), G = 3^D - 2^L:
+    b=2: 2^3  b=4: 2^6  b=8: 2^12  b=16: 2^24  b=32: 2^49  b=64: 2^100  b=128: 2^201
+
+horizons: K_BITS=(96, 288, 576) PEEL_NMAX=1000000 PF_SCAN=131072 EPS_SCAN=131072 PAR_SCAN=200000 EXH_LEN=12 EJS_LEN=800
+scope: finite identity, finite scans, and proof bookkeeping only; no
+L528 conclusion; universal statements carry only their written proofs.
+
+CARRY-NSP BATTERY PASS
+exit-determining checks: 397513
