@@ -1,0 +1,13 @@
+{
+  "counterexample_transition": [
+    0,
+    47,
+    0,
+    53
+  ],
+  "mutated_prediction_mod_27": 1,
+  "mutation": "replace the two-branch mod-27 spent-side law by residue 1 for every previous reset",
+  "rhs_mod_27": 19,
+  "rhs_mod_9": 1,
+  "verdict": "mutation fired"
+}

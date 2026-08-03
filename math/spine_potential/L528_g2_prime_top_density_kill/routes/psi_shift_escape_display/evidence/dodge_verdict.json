@@ -1,0 +1,54 @@
+{
+  "inequality_holds_at_witness": true,
+  "measured_constant": 91.00238325026564,
+  "least_uniform_integer_constant": 92,
+  "V": 2,
+  "sites": [
+    {
+      "j": 1,
+      "D": 4,
+      "N": 6,
+      "g_j": 2,
+      "d_next": 15,
+      "t_j": 2427,
+      "Phi_numerator": 1280,
+      "Phi_denominator": 81,
+      "log2_Phi": 3.9820780920027374,
+      "implied_C_real": 1.986558569002053,
+      "least_integer_C": 2
+    },
+    {
+      "j": 2,
+      "D": 19,
+      "N": 22,
+      "g_j": 1,
+      "d_next": 15,
+      "t_j": 7619,
+      "Phi_numerator": 2617989992022016,
+      "Phi_denominator": 1162261467,
+      "log2_Phi": 21.10309349180843,
+      "implied_C_real": 15.327320118856322,
+      "least_integer_C": 16
+    },
+    {
+      "j": 27,
+      "D": 93,
+      "N": 123,
+      "g_j": 1,
+      "d_next": 16,
+      "t_j": 3679,
+      "Phi_numerator": 1255719773479370225493913217225828073558611480306352525131336525597612952365563904,
+      "Phi_denominator": 235655016338368235499067731945871638181119123,
+      "log2_Phi": 122.00317766702085,
+      "implied_C_real": 91.00238325026564,
+      "least_integer_C": 92
+    }
+  ],
+  "replay_counts": {
+    "h2_nonzero": 0,
+    "nonh2_nonzero": 3
+  },
+  "failures": [],
+  "memo": "A common finite constant prices all three bounded non-H2 dodge sites. This is tautologically finite-horizon and outside the H2/t=0 hypothesis of the route gap bill; it neither verifies nor refutes the infinite dodge-budget target.",
+  "elapsed_seconds": 0.00030704200617037714
+}

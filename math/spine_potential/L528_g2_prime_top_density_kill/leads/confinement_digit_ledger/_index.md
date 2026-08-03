@@ -341,7 +341,12 @@ given seed range or it excludes that range outright.
 The bound is attained. At `n = 507`, window `(0,3)`, one has `ρ_0 = 0` and
 `P_0 = 1`, so it reduces to L260's floor exactly: `2^9 = 512 ≤ 507+5 = 512`.
 No constant-factor improvement is available; the only slack in THEOREM E is the
-bank factor `P_j ∈ [1, e^2]`.
+bank factor `P_j ∈ [1, e^2]`. The germ-side face of the same mechanism is
+welded exactly to the cylinder-lift coordinates on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
+(its two-shell weld section): THEOREM C's and THEOREM E's seed-side faces and
+that lead's germ-side lift/zero-run faces are one obstruction read from
+opposite ends.
 
 ## 7. The exact remaining obstruction
 

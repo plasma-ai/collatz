@@ -1,0 +1,180 @@
+{
+  "driver_assertions": "PASS",
+  "enumerator_validation": [
+    {
+      "g": 13,
+      "E": 21,
+      "K": 11433,
+      "depths_matched": 21
+    },
+    {
+      "g": 14,
+      "E": 23,
+      "K": 58040,
+      "depths_matched": 23
+    },
+    {
+      "g": 15,
+      "E": 25,
+      "K": 254415,
+      "depths_matched": 25
+    },
+    {
+      "g": 18,
+      "E": 29,
+      "K": 1741350,
+      "depths_matched": 29
+    },
+    {
+      "g": 19,
+      "E": 31,
+      "K": 8199904,
+      "depths_matched": 31
+    },
+    {
+      "g": 20,
+      "E": 32,
+      "K": 8199904,
+      "depths_matched": 32
+    },
+    {
+      "g": 21,
+      "E": 34,
+      "K": 44368265,
+      "depths_matched": 34
+    },
+    {
+      "g": 22,
+      "E": 35,
+      "K": 44368265,
+      "depths_matched": 35
+    },
+    {
+      "g": 23,
+      "E": 37,
+      "K": 250945398,
+      "depths_matched": 37
+    }
+  ],
+  "scales": [
+    {
+      "g": 25,
+      "E": 40,
+      "K_log2": 30.16543091717509,
+      "peak_d": 31,
+      "peak_ratio_log2": 3.0251442430998523,
+      "peak_ratio": 8.140651412285333,
+      "chosen_d": 39,
+      "kmin": 23,
+      "support_M_log2": 33.17080221705436,
+      "chosen_ratio_log2": -0.012585444601896256,
+      "cauchy_lower_ratio_log2": -3.017956744481168,
+      "cycle_lower_bound_log2": 29.90545764995952
+    },
+    {
+      "g": 30,
+      "E": 48,
+      "K_log2": 37.701120917958775,
+      "peak_d": 38,
+      "peak_ratio_log2": 3.6739379617345236,
+      "peak_ratio": 12.76337497897534,
+      "chosen_d": 47,
+      "kmin": 28,
+      "support_M_log2": 40.67024061980358,
+      "chosen_ratio_log2": -0.009133087295410292,
+      "cauchy_lower_ratio_log2": -2.978252789140214,
+      "cycle_lower_bound_log2": 37.14801387442723
+    },
+    {
+      "g": 40,
+      "E": 64,
+      "K_log2": 52.44089469382699,
+      "peak_d": 53,
+      "peak_ratio_log2": 4.718758226200009,
+      "peak_ratio": 26.332237795595358,
+      "chosen_d": 62,
+      "kmin": 37,
+      "support_M_log2": 55.33747932613676,
+      "chosen_ratio_log2": 0.4140499973496361,
+      "cauchy_lower_ratio_log2": -2.904214345437211,
+      "cycle_lower_bound_log2": 51.798446698445076
+    },
+    {
+      "g": 50,
+      "E": 80,
+      "K_log2": 67.34825820124202,
+      "peak_d": 67,
+      "peak_ratio_log2": 5.7020384121549625,
+      "peak_ratio": 52.0576547114763,
+      "chosen_d": 77,
+      "kmin": 46,
+      "support_M_log2": 69.91003689323006,
+      "chosen_ratio_log2": 1.0221429128245063,
+      "cauchy_lower_ratio_log2": -2.568935067999689,
+      "cycle_lower_bound_log2": 66.58772573110828
+    },
+    {
+      "g": 75,
+      "E": 119,
+      "K_log2": 102.56837212716925,
+      "peak_d": 102,
+      "peak_ratio_log2": 7.880231471057925,
+      "peak_ratio": 235.60583695536943,
+      "chosen_d": 114,
+      "kmin": 69,
+      "support_M_log2": 105.15064812604243,
+      "chosen_ratio_log2": 1.5053454294136372,
+      "cauchy_lower_ratio_log2": -2.5843636473886136,
+      "cycle_lower_bound_log2": 102.48631369879884
+    },
+    {
+      "g": 100,
+      "E": 159,
+      "K_log2": 140.65865887765176,
+      "peak_d": 140,
+      "peak_ratio_log2": 10.121150258918135,
+      "peak_ratio": 1113.7041001983525,
+      "chosen_d": 152,
+      "kmin": 92,
+      "support_M_log2": 141.7991485917078,
+      "chosen_ratio_log2": 3.450951465904893,
+      "cauchy_lower_ratio_log2": -1.142712082790979,
+      "cycle_lower_bound_log2": 140.03890803971518
+    },
+    {
+      "g": 150,
+      "E": 238,
+      "K_log2": 214.3281768847811,
+      "peak_d": 214,
+      "peak_ratio_log2": 14.118114906634958,
+      "peak_ratio": 17781.81424440614,
+      "chosen_d": 227,
+      "kmin": 138,
+      "support_M_log2": 213.74631858710165,
+      "chosen_ratio_log2": 5.992529597069733,
+      "cauchy_lower_ratio_log2": 0.5809741952267586,
+      "cycle_lower_bound_log2": 214.0948970182319
+    },
+    {
+      "g": 200,
+      "E": 317,
+      "K_log2": 288.4012849502484,
+      "peak_d": 288,
+      "peak_ratio_log2": 18.01816271455243,
+      "peak_ratio": 265465.1062471109,
+      "chosen_d": 302,
+      "kmin": 184,
+      "support_M_log2": 285.75414633344735,
+      "chosen_ratio_log2": 8.858137211759754,
+      "cauchy_lower_ratio_log2": 2.6466735199577442,
+      "cycle_lower_bound_log2": 288.4012849502484
+    }
+  ],
+  "asymptotic_constants": {
+    "alpha": 1.584962500721156,
+    "family_entropy_rate": 1.5056438879463003,
+    "support_tail_p": 0.6100249995192293,
+    "collision_excess_rate": 0.05282487968648253
+  },
+  "elapsed_seconds": 0.30186666600639
+}

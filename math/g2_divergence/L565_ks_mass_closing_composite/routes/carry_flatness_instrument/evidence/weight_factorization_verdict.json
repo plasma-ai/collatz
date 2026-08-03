@@ -1,0 +1,104 @@
+{
+  "factorisation_ok": true,
+  "rows": [
+    {
+      "g": 25,
+      "E": 40,
+      "d": 39,
+      "n": 37,
+      "weight_cells": 1,
+      "log2_collision_multiplier": 6.83456908282491,
+      "D2_weight": 4.492162795668069,
+      "log2_ballot_correction": 2.342406287156841,
+      "ballot_correction": 5.071478100472165,
+      "bound_n_plus_1": 38
+    },
+    {
+      "g": 30,
+      "E": 48,
+      "d": 47,
+      "n": 45,
+      "weight_cells": 2,
+      "log2_collision_multiplier": 7.298879082041225,
+      "D2_weight": 4.55693859110707,
+      "log2_ballot_correction": 2.741940490934155,
+      "ballot_correction": 6.689695253451022,
+      "bound_n_plus_1": 46
+    },
+    {
+      "g": 40,
+      "E": 64,
+      "d": 62,
+      "n": 60,
+      "weight_cells": 2,
+      "log2_collision_multiplier": 7.980785016650088,
+      "D2_weight": 4.949377279963727,
+      "log2_ballot_correction": 3.0314077366863614,
+      "ballot_correction": 8.176071068965802,
+      "bound_n_plus_1": 61
+    },
+    {
+      "g": 50,
+      "E": 80,
+      "d": 77,
+      "n": 75,
+      "weight_cells": 2,
+      "log2_collision_multiplier": 8.681041087594167,
+      "D2_weight": 5.6312625542112755,
+      "log2_ballot_correction": 3.0497785333828773,
+      "ballot_correction": 8.280848108765504,
+      "bound_n_plus_1": 76
+    },
+    {
+      "g": 75,
+      "E": 119,
+      "d": 114,
+      "n": 112,
+      "weight_cells": 3,
+      "log2_collision_multiplier": 10.939060950759853,
+      "D2_weight": 7.447206172573374,
+      "log2_ballot_correction": 3.4918547781865072,
+      "ballot_correction": 11.250013114968763,
+      "bound_n_plus_1": 113
+    },
+    {
+      "g": 100,
+      "E": 159,
+      "d": 152,
+      "n": 150,
+      "weight_cells": 4,
+      "log2_collision_multiplier": 12.79451495698811,
+      "D2_weight": 9.051482749006084,
+      "log2_ballot_correction": 3.7430322079820257,
+      "ballot_correction": 13.389518798889974,
+      "bound_n_plus_1": 151
+    },
+    {
+      "g": 150,
+      "E": 238,
+      "d": 227,
+      "n": 225,
+      "weight_cells": 5,
+      "log2_collision_multiplier": 16.66523681474132,
+      "D2_weight": 12.525259256363483,
+      "log2_ballot_correction": 4.139977558377836,
+      "ballot_correction": 17.630207607893688,
+      "bound_n_plus_1": 226
+    },
+    {
+      "g": 200,
+      "E": 317,
+      "d": 302,
+      "n": 300,
+      "weight_cells": 6,
+      "log2_collision_multiplier": 20.457317358354544,
+      "D2_weight": 16.06154262693053,
+      "log2_ballot_correction": 4.395774731424126,
+      "ballot_correction": 21.050385246624113,
+      "bound_n_plus_1": 301
+    }
+  ],
+  "failures": [],
+  "memo": "At chosen depth, the all-code collision exponent equals the Renyi-2 divergence of the actual weight law from Binomial(n,1/2), up to the explicitly polynomial ballot correction.",
+  "elapsed_seconds": 0.010476625000592321
+}

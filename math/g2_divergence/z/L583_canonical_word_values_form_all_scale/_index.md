@@ -96,7 +96,10 @@ statement: |
   window-values form, which needs no conversion and no side
   condition. The intercept quantifier is absorbed by the classical
   occurrence input already imported in-corpus at L346's lemma
-  package: all mechanical words of a fixed irrational angle share
+  package (tier 0, cited -- the occurrence/recurrence step is
+  load-bearing, so THEOREM U and the (R-b) dissolution inherit
+  L346's author-recorded standing): all mechanical words of a fixed
+  irrational angle share
   one factor set and are linearly recurrent, every factor of length
   n with h_m <= n < h_{m+1} occurring in every window of length
   n + h_{m+1} + h_m - 1 (Morse-Hedlund recurrence function). No new
@@ -211,12 +214,18 @@ the aggregate runner nonzero.
 
 ***
 
-Author-recorded (tier 0); every clause is a candidate proof. The latest
-repair/regrade report refuted the frozen presentation surface while finding
-no counterexample to the repaired mathematical core: runner identity,
-sampling coverage, exact-point gating, and the L346 dependency are the
-adjudicated defects staged here. No post-repair independent whole-page cycle
-has run, and no external verification tier is asserted. The statement block
+Author-recorded (tier 0); every clause is a candidate proof. An independent
+post-repair whole-page adversarial cycle has run and returned
+refuted-as-stated on two independently sufficient defects: the exact
+entering-point evidence is non-exit-determining (leg 3 prints 67/490/24737
+but its pass predicate never compares them, and a mutation shifting all
+three still passes), and Theorem U's occurrence step consumes load-bearing
+tier-0 L346 (with a second tier-0 dependency at the L320(c) band-narrow
+consequence). No counterexample to the mathematical core was found: Lemma P
+(fixed phase and the seven-rung all-phase clause), Lemma D+, Theorem C with
+the (R-a) dissolution, the carry bound, Corollary U's pigeonhole, and the
+independently recomputed entering-value constants 67/490/24737 all survived
+the independent exact attacks. No external verification tier is asserted. The statement block
 is self-contained except for its explicit dependencies: Lemma P's
 fixed-phase plateau is
 proved from the floor identity outright (no import consumed as a
@@ -276,7 +285,10 @@ python3 math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/
   x_t <= 3 x_0 + t + 1, and the U-prime pigeonhole survived the
   independent attacks (no counterexample to that core is claimed by
   the verdict). The REPAIRED statement's independent re-verification
-  has not run; the row stays tier 0.
+  has since run and returned refuted-as-stated on the two defects
+  recorded in the standing paragraph above (the non-exit-determining
+  exact-point leg; the load-bearing tier-0 L346 step), again with the
+  mathematical core surviving; the row stays tier 0.
 - [ ] Prove or refute the all-phase endpoint exactness at every rung
   (a universal phase/defect translation from the initial-powers
   numerator), which would restore Lemma P's endpoint clause to

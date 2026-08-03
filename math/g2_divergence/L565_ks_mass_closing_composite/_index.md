@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-31T15:47:06Z
+updated: 2026-08-01T01:59:00Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite
@@ -223,6 +223,23 @@ made that the financing legs' certificates transfer to this corpus
 without re-verification, and none of hypotheses (1)--(5) is asserted
 to hold on any orbit.
 
+## Independent target discharge
+
+L565 remains a valid conditional theorem schema: none of its five hypotheses
+or implications is retracted.  Its stated conclusion
+`sum_j j R_j 2^{-j}<infinity` is the target of L651 (tier read live), which
+supplies it on every divergent positive orbit using the per-window census and
+run injection with none of L565's clauses.  **Grading of record (pool9 pooled
+verification, lot a):** the retirement of the five-clause financing program
+rode L651's pinned sharp-route proof chain and is refuted-as-stated at that
+chain; L651's proof is restated in place at the conservative census exponent
+(139/140), and the retirement re-arms only when that restatement survives a
+fresh adversarial audit.  Until then the retirement is not of record; the
+fenced reading (no carry-flatness/DECAY route charges those clauses merely to
+re-buy the ledger L651 targets) stands as working advice at L651's tier-0
+standing, and the window classification remains usable only for a separately
+named non-ledger payoff.
+
 ## Roadmap
 
 - [x] Refuted as stated by the pool2 pooled verification (lot 1) and
@@ -246,32 +263,64 @@ to hold on any orbit.
   The re-scoped statement consumes none of them: hypotheses (1)--(5) name
   what a financed instantiation must prove, and the defect record prices
   why the current filings do not prove it.
+- [x] Conclusion financing named via
+  [[g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] (tier read
+  live): the target sum_j j R_j 2^{-j} < infinity is supplied on every
+  divergent positive orbit with none of hypotheses (1)--(5) -- the
+  independent-target-discharge section above, which carries the pool9
+  grading of record: the retirement re-arms only when L651's conservative
+  restatement survives a fresh audit. L565 itself is neither refuted nor
+  stale.
 - [ ]
   [[g2_divergence/L565_ks_mass_closing_composite/doors/composed_write_up/_index|composed_write_up]]
-  (G1 -- discharges hypothesis (1)),
+  (G1 -- discharges hypothesis (1)) -- retained for its named non-ledger
+  consumer: the exhaustive window-to-run allocation is also the
+  orbit-run-decomposition object the source program's kernel spine needs.
+  The remaining doors --
   [[g2_divergence/L565_ks_mass_closing_composite/doors/up_window_tail/_index|up_window_tail]]
   (G2 -- discharges hypothesis (3)),
   [[g2_divergence/L565_ks_mass_closing_composite/doors/lemma_st_scope/_index|lemma_st_scope]]
   (G3 -- discharges hypothesis (2)(i)'s scope),
   [[g2_divergence/L565_ks_mass_closing_composite/doors/threshold_pinning/_index|threshold_pinning]]
-  (G4 -- discharges hypothesis (4)) -- the recorded defects as doors.
+  (G4 -- discharges hypothesis (4)) -- financed only the ledger
+  conclusion, which L651 supplies; they are owed again only when a
+  non-ledger consumer names them.
+
+**Offered-import note (from an out-of-area survey digest; tier-0
+digest-grade intake).** An l2 fair-share supply chain -- a Fejer
+majorant/minorant dictionary plus a Plancherel floor -- is offered as a
+digest-grade import serving the up-window tail (the G2 door): supply at
+band length T needs Phi_u(M/T) < |A|, which is easier for longer bands,
+and an l2 fair share of the twisted prefix implies that all but
+4\*C2\*2^(kL)/T of band translates carry at least half the expected
+supply. The proof sketch is off-branch; the pointer stays plain text
+until a merge lands the pages.
+
+**Averaged-regime scope note (tier-0 digest-grade).** In the
+dyadically-AVERAGED regime this row's mass sum consumes, the averaged
+literature genre (the twist-uniform orbit-l2 line) is disqualified only
+for L568's per-row constant, NOT for this row's tail -- the recorded
+easy/hard polarity inverts in the averaged regime.
+
+**Board-adoption docket** (first named item; owned here, not yet
+executed):
+
+- [ ] Pressure-certificate condition check: whether the up-window count
+  2^{0.9502 j} is a transfer-operator/matrix-product quantity; if it
+  is, the per-j certificate treadmill collapses to one strict
+  spectral-radius inequality (interval arithmetic, one finite
+  computation).
+
+**Context (published frontier map; tier-0 digest-grade, off-branch).**
+Density and twist have never been published in one theorem; the l2 fair
+share is the minimal import filling that gap.
 
 **Next:**
 
-1. up_window_tail (G2) -- the sharpest single purchase left on the
-   DIV face: extend the exact far-band certificate past
-   j = 100000, or prove the analytic ~2^{0.9502 j} law as a
-   theorem; the pool2 countermodel shows nothing weaker closes
-   hypothesis (3).
-2. composed_write_up (G1) -- write the window-to-run-to-mass
-   bookkeeping as ONE verified argument delivering hypothesis (1)'s
-   exhaustive disjoint allocation; it is also the
-   orbit-run-decomposition object the source program's kernel spine
-   needs.
-3. lemma_st_scope (G3) -- prove ST on the beyond-threshold
-   non-dipping class, or route around it via the ST-free charge on
-   the j^4-shaped caps at the same exhaustive scope.
-4. threshold_pinning (G4) -- pin one wedge-kill variant and one
-   window convention through every leg, comparing the exact
-   functions rather than the rounded slopes (the exact countermodel
-   in the defect record marks the trap).
+1. composed_write_up (G1) -- the one clause with a named non-ledger
+   consumer: write the window-to-run-to-mass bookkeeping as ONE verified
+   argument delivering hypothesis (1)'s exhaustive disjoint allocation;
+   it is the orbit-run-decomposition object the source program's kernel
+   spine needs. No other door is owed for the KS ledger itself --
+   [[g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] supplies
+   that conclusion without any of hypotheses (1)--(5).

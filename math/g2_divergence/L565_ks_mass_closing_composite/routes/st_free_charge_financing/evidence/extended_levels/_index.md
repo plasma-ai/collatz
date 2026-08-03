@@ -114,7 +114,10 @@ levels. Exact integers throughout; two instruments; no tier moves.
   claim page's three-way split (slope_A proxy);
   `class_aggregates_to24.json` and `class_aggregates_26_30.json` are
   its completed outputs. Re-run:
-  `python3 rs_class_aggregates.py 10 12 14 16 18 20 22 24`.
+  `mkdir -p census && python3 rs_class_aggregates.py 10 12 14 16 18 20 22 24`
+  (the script writes `census/class_aggregates.json` beneath the
+  working directory and does not create that directory itself, so the
+  `mkdir` is required for a clean-tree run to exit 0).
 
 The j = 30 census walked all 2^29 odd exits of B_30 (72.8M returned
 windows) exhaustively. Nothing in this package is an asymptotic claim;

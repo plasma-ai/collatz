@@ -4,8 +4,7 @@ from __future__ import annotations
 import argparse, subprocess, sys, time
 from pathlib import Path
 p=argparse.ArgumentParser(); p.add_argument('--timeout-seconds',type=int,required=True); a=p.parse_args()
-here=Path(__file__).resolve().parent; repo=here.parents[4]
-src=repo/'math/g2_divergence/L568_coset_minimum_reduction/routes/yah_termination_certificates/evidence'
+here=Path(__file__).resolve().parent; src=here.parent
 rows=here/'fresh_stage_a_rows.jsonl'; result=here/'fresh_stage_a_result.json'; audit=here/'fresh_stage_a_audit.json'; log=here/'fresh_stage_a.log'
 cmds=[
  [sys.executable,str(src/'encoding_driver.py'),'--output',str(result),'--rows',str(rows)],

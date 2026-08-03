@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-07-31T15:47:06Z
+updated: 2026-08-01T06:06:58Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence
@@ -22,13 +22,16 @@ updated: 2026-07-31T15:47:06Z
 non-dipping predicate, the exact post-exit chained-run convention,
 and the finite shape classifier, fixed before enumeration.
 
-[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/census_horizon/_index|census_horizon/]]: Runnable evidence for the graved-leg section: main.py certifies
+[[g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/census_horizon/_index|census_horizon/]]: Runnable evidence for the graved-leg section: main.py checks
 the census-horizon findings (the financing horizon below the
-class threshold at seven levels for both count shapes, growth of
-the honest census bound above threshold, the exact (DECAY)
-tail margin at L341(v)'s exponent, and exit-cap saturation on
-the whole class) with 46 exact-integer checks, 0 failures, three
-red controls rejected, exit 0; exit_side_survival.py measures
+class threshold at seven levels for both count shapes, census
+growth at the first two steps above the threshold plus one
+2*Theta endpoint, the (DECAY) tail margin at L341(v)'s exponent
+via a truncated tail estimate, and exit-cap saturation at four
+levels) with 46 checks, 0 failures, three red controls rejected,
+exit 0 — the fourteen per-level (A) self-validation checks
+compare with floating point, the rest are exact
+integers/Fraction; exit_side_survival.py measures
 the confined-excursion survival rate (sampled, deterministic
 seeds, prints its own scope note).
 

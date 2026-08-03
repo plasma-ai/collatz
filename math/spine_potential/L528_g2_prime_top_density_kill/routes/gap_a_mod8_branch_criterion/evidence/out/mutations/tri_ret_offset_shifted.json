@@ -1,0 +1,14 @@
+{
+  "cofactor": 5,
+  "counterexample_transition": [
+    1,
+    5,
+    0,
+    17
+  ],
+  "mutated_prediction": 4,
+  "mutation": "claim v_3(z_next - 1) = r_previous + 3",
+  "v_3_of_z_next_minus_1": 3,
+  "verdict": "mutation fired",
+  "z_next": 136
+}

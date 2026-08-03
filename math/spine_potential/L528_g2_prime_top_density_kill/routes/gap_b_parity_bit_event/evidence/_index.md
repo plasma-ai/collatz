@@ -1,19 +1,18 @@
 ---
 name: spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence
 desc: >
-  main.py is the route's green gate (stdlib exact integers, ~35 s): the
-  reload ledger, the demand constant, the capital decision boundary with
-  capital-2 witnesses, the zero-gain family, the twin-rail mirror, four
-  in-process mutations; exit 0 = green. util/ carries the on-demand
-  standalone probes: the (T3b) phase-compression checker, the (T6)
-  transfer driver and its orbit-native auditor seed_window_audit (four
-  mutations; also the (T9) census), the (T6b) red-fixture domain driver,
-  the (T7) transport probe, extra_probes for the (T3)/(R2)/(C-cage)
-  clauses and (T4) reachability, and the (T8) criticality-weld check.
+  main.py is the route's green gate. util/ carries the primary exact
+  probes for (T3b)–(T16), including T16's deposit-ledger and pool8 repair
+  drivers with five mutation teeth, beside the corner-reduction bank's
+  14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is
+  the shared-nothing exact cylinder/carry/forecast and reduced-value audit
+  with five further discriminating witnesses. Every driver takes an
+  explicit scratch output destination; committed outputs carry no
+  evidentiary weight.
 tags: []
 sources: []
 created: 2026-07-31T15:21:56Z
-updated: 2026-07-31T15:21:56Z
+updated: 2026-08-01T08:33:38Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence
@@ -21,5 +20,9 @@ updated: 2026-07-31T15:21:56Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index|..]]
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify/_index|verify/]]: Independent verification paths for the GAP-B route.  The T16 salvage
+package rebuilds the cylinder, tape carry, Phi, raw carry, forecast, and
+reduced value ledger without importing the primary probe.
 
 ***

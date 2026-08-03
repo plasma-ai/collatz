@@ -1,5 +1,41 @@
 {
   "C1_C2_return_census": {
+    "F1prime_mod27_spent_side": {
+      "counts": {
+        "previous_reset_positive": 724,
+        "previous_reset_zero": 2173
+      },
+      "law": "2^(2*r_next+3)*u_next is 19 mod 27 if r_previous=0, and 1 mod 27 if r_previous>=1",
+      "named_transitions": {
+        "(0,47)->(0,53)": {
+          "next_r": 0,
+          "next_u": 53,
+          "next_u_mod_27": 26,
+          "next_u_mod_9": 8,
+          "previous_r": 0,
+          "previous_u": 47,
+          "rhs_mod_27": 19
+        },
+        "(1,5)->(0,17)": {
+          "next_r": 0,
+          "next_u": 17,
+          "next_u_mod_27": 17,
+          "next_u_mod_9": 8,
+          "previous_r": 1,
+          "previous_u": 5,
+          "rhs_mod_27": 1
+        }
+      },
+      "scope": "past-reading restriction on return images; not an additional forward admission demand"
+    },
+    "TRI_ret_exact_3adic_readout": {
+      "edges": 2897,
+      "law": "v_3(z_next - 1) = r_previous + 2 exactly, with cofactor u_previous",
+      "scope": "return-coordinate form of (TRI); spent-side at every order, so no mod-3^k refinement levies a forward admission demand",
+      "valuation_offsets_seen": [
+        2
+      ]
+    },
     "admitted_return_endpoints": 4364,
     "affine_edges": 2897,
     "census_bits": 18,
@@ -351,6 +387,548 @@
     },
     "scope": "finite DICT identity spot-checks only; Theorem E consumes the filed tier-0 DICT/L647 statements"
   },
+  "F4_in_domain_noncongruence_witnesses": {
+    "m_range": [
+      3,
+      14
+    ],
+    "pairs": [
+      {
+        "first": {
+          "L": 424,
+          "X": 251,
+          "Y": 283,
+          "progression_parameter": 1,
+          "r": 0,
+          "u": 47,
+          "valuation": 3
+        },
+        "modulus_exponent": 3,
+        "r": 0,
+        "second": {
+          "L": 208,
+          "X": 123,
+          "Y": 139,
+          "progression_parameter": 0,
+          "r": 0,
+          "u": 23,
+          "valuation": 4
+        }
+      },
+      {
+        "first": {
+          "L": 208,
+          "X": 123,
+          "Y": 139,
+          "progression_parameter": 0,
+          "r": 0,
+          "u": 23,
+          "valuation": 4
+        },
+        "modulus_exponent": 4,
+        "r": 0,
+        "second": {
+          "L": 1504,
+          "X": 891,
+          "Y": 1003,
+          "progression_parameter": 6,
+          "r": 0,
+          "u": 167,
+          "valuation": 5
+        }
+      },
+      {
+        "first": {
+          "L": 1504,
+          "X": 891,
+          "Y": 1003,
+          "progression_parameter": 6,
+          "r": 0,
+          "u": 167,
+          "valuation": 5
+        },
+        "modulus_exponent": 5,
+        "r": 0,
+        "second": {
+          "L": 2368,
+          "X": 1403,
+          "Y": 1579,
+          "progression_parameter": 10,
+          "r": 0,
+          "u": 263,
+          "valuation": 6
+        }
+      },
+      {
+        "first": {
+          "L": 2368,
+          "X": 1403,
+          "Y": 1579,
+          "progression_parameter": 10,
+          "r": 0,
+          "u": 263,
+          "valuation": 6
+        },
+        "modulus_exponent": 6,
+        "r": 0,
+        "second": {
+          "L": 640,
+          "X": 379,
+          "Y": 427,
+          "progression_parameter": 2,
+          "r": 0,
+          "u": 71,
+          "valuation": 7
+        }
+      },
+      {
+        "first": {
+          "L": 640,
+          "X": 379,
+          "Y": 427,
+          "progression_parameter": 2,
+          "r": 0,
+          "u": 71,
+          "valuation": 7
+        },
+        "modulus_exponent": 7,
+        "r": 0,
+        "second": {
+          "L": 11008,
+          "X": 6523,
+          "Y": 7339,
+          "progression_parameter": 50,
+          "r": 0,
+          "u": 1223,
+          "valuation": 8
+        }
+      },
+      {
+        "first": {
+          "L": 11008,
+          "X": 6523,
+          "Y": 7339,
+          "progression_parameter": 50,
+          "r": 0,
+          "u": 1223,
+          "valuation": 8
+        },
+        "modulus_exponent": 8,
+        "r": 0,
+        "second": {
+          "L": 17920,
+          "X": 10619,
+          "Y": 11947,
+          "progression_parameter": 82,
+          "r": 0,
+          "u": 1991,
+          "valuation": 9
+        }
+      },
+      {
+        "first": {
+          "L": 17920,
+          "X": 10619,
+          "Y": 11947,
+          "progression_parameter": 82,
+          "r": 0,
+          "u": 1991,
+          "valuation": 9
+        },
+        "modulus_exponent": 9,
+        "r": 0,
+        "second": {
+          "L": 31744,
+          "X": 18811,
+          "Y": 21163,
+          "progression_parameter": 146,
+          "r": 0,
+          "u": 3527,
+          "valuation": 10
+        }
+      },
+      {
+        "first": {
+          "L": 31744,
+          "X": 18811,
+          "Y": 21163,
+          "progression_parameter": 146,
+          "r": 0,
+          "u": 3527,
+          "valuation": 10
+        },
+        "modulus_exponent": 10,
+        "r": 0,
+        "second": {
+          "L": 59392,
+          "X": 35195,
+          "Y": 39595,
+          "progression_parameter": 274,
+          "r": 0,
+          "u": 6599,
+          "valuation": 11
+        }
+      },
+      {
+        "first": {
+          "L": 59392,
+          "X": 35195,
+          "Y": 39595,
+          "progression_parameter": 274,
+          "r": 0,
+          "u": 6599,
+          "valuation": 11
+        },
+        "modulus_exponent": 11,
+        "r": 0,
+        "second": {
+          "L": 4096,
+          "X": 2427,
+          "Y": 2731,
+          "progression_parameter": 18,
+          "r": 0,
+          "u": 455,
+          "valuation": 12
+        }
+      },
+      {
+        "first": {
+          "L": 4096,
+          "X": 2427,
+          "Y": 2731,
+          "progression_parameter": 18,
+          "r": 0,
+          "u": 455,
+          "valuation": 12
+        },
+        "modulus_exponent": 12,
+        "r": 0,
+        "second": {
+          "L": 335872,
+          "X": 199035,
+          "Y": 223915,
+          "progression_parameter": 1554,
+          "r": 0,
+          "u": 37319,
+          "valuation": 13
+        }
+      },
+      {
+        "first": {
+          "L": 335872,
+          "X": 199035,
+          "Y": 223915,
+          "progression_parameter": 1554,
+          "r": 0,
+          "u": 37319,
+          "valuation": 13
+        },
+        "modulus_exponent": 13,
+        "r": 0,
+        "second": {
+          "L": 114688,
+          "X": 67963,
+          "Y": 76459,
+          "progression_parameter": 530,
+          "r": 0,
+          "u": 12743,
+          "valuation": 14
+        }
+      },
+      {
+        "first": {
+          "L": 114688,
+          "X": 67963,
+          "Y": 76459,
+          "progression_parameter": 530,
+          "r": 0,
+          "u": 12743,
+          "valuation": 14
+        },
+        "modulus_exponent": 14,
+        "r": 0,
+        "second": {
+          "L": 557056,
+          "X": 330107,
+          "Y": 371371,
+          "progression_parameter": 2578,
+          "r": 0,
+          "u": 61895,
+          "valuation": 15
+        }
+      },
+      {
+        "first": {
+          "L": 136,
+          "X": 107,
+          "Y": 91,
+          "progression_parameter": 0,
+          "r": 1,
+          "u": 5,
+          "valuation": 3
+        },
+        "modulus_exponent": 3,
+        "r": 1,
+        "second": {
+          "L": 784,
+          "X": 619,
+          "Y": 523,
+          "progression_parameter": 1,
+          "r": 1,
+          "u": 29,
+          "valuation": 4
+        }
+      },
+      {
+        "first": {
+          "L": 784,
+          "X": 619,
+          "Y": 523,
+          "progression_parameter": 1,
+          "r": 1,
+          "u": 29,
+          "valuation": 4
+        },
+        "modulus_exponent": 4,
+        "r": 1,
+        "second": {
+          "L": 2080,
+          "X": 1643,
+          "Y": 1387,
+          "progression_parameter": 3,
+          "r": 1,
+          "u": 77,
+          "valuation": 5
+        }
+      },
+      {
+        "first": {
+          "L": 2080,
+          "X": 1643,
+          "Y": 1387,
+          "progression_parameter": 3,
+          "r": 1,
+          "u": 77,
+          "valuation": 5
+        },
+        "modulus_exponent": 5,
+        "r": 1,
+        "second": {
+          "L": 4672,
+          "X": 3691,
+          "Y": 3115,
+          "progression_parameter": 7,
+          "r": 1,
+          "u": 173,
+          "valuation": 6
+        }
+      },
+      {
+        "first": {
+          "L": 4672,
+          "X": 3691,
+          "Y": 3115,
+          "progression_parameter": 7,
+          "r": 1,
+          "u": 173,
+          "valuation": 6
+        },
+        "modulus_exponent": 6,
+        "r": 1,
+        "second": {
+          "L": 9856,
+          "X": 7787,
+          "Y": 6571,
+          "progression_parameter": 15,
+          "r": 1,
+          "u": 365,
+          "valuation": 7
+        }
+      },
+      {
+        "first": {
+          "L": 9856,
+          "X": 7787,
+          "Y": 6571,
+          "progression_parameter": 15,
+          "r": 1,
+          "u": 365,
+          "valuation": 7
+        },
+        "modulus_exponent": 7,
+        "r": 1,
+        "second": {
+          "L": 20224,
+          "X": 15979,
+          "Y": 13483,
+          "progression_parameter": 31,
+          "r": 1,
+          "u": 749,
+          "valuation": 8
+        }
+      },
+      {
+        "first": {
+          "L": 20224,
+          "X": 15979,
+          "Y": 13483,
+          "progression_parameter": 31,
+          "r": 1,
+          "u": 749,
+          "valuation": 8
+        },
+        "modulus_exponent": 8,
+        "r": 1,
+        "second": {
+          "L": 82432,
+          "X": 65131,
+          "Y": 54955,
+          "progression_parameter": 127,
+          "r": 1,
+          "u": 3053,
+          "valuation": 9
+        }
+      },
+      {
+        "first": {
+          "L": 82432,
+          "X": 65131,
+          "Y": 54955,
+          "progression_parameter": 127,
+          "r": 1,
+          "u": 3053,
+          "valuation": 9
+        },
+        "modulus_exponent": 9,
+        "r": 1,
+        "second": {
+          "L": 123904,
+          "X": 97899,
+          "Y": 82603,
+          "progression_parameter": 191,
+          "r": 1,
+          "u": 4589,
+          "valuation": 10
+        }
+      },
+      {
+        "first": {
+          "L": 123904,
+          "X": 97899,
+          "Y": 82603,
+          "progression_parameter": 191,
+          "r": 1,
+          "u": 4589,
+          "valuation": 10
+        },
+        "modulus_exponent": 10,
+        "r": 1,
+        "second": {
+          "L": 206848,
+          "X": 163435,
+          "Y": 137899,
+          "progression_parameter": 319,
+          "r": 1,
+          "u": 7661,
+          "valuation": 11
+        }
+      },
+      {
+        "first": {
+          "L": 206848,
+          "X": 163435,
+          "Y": 137899,
+          "progression_parameter": 319,
+          "r": 1,
+          "u": 7661,
+          "valuation": 11
+        },
+        "modulus_exponent": 11,
+        "r": 1,
+        "second": {
+          "L": 372736,
+          "X": 294507,
+          "Y": 248491,
+          "progression_parameter": 575,
+          "r": 1,
+          "u": 13805,
+          "valuation": 12
+        }
+      },
+      {
+        "first": {
+          "L": 372736,
+          "X": 294507,
+          "Y": 248491,
+          "progression_parameter": 575,
+          "r": 1,
+          "u": 13805,
+          "valuation": 12
+        },
+        "modulus_exponent": 12,
+        "r": 1,
+        "second": {
+          "L": 40960,
+          "X": 32363,
+          "Y": 27307,
+          "progression_parameter": 63,
+          "r": 1,
+          "u": 1517,
+          "valuation": 13
+        }
+      },
+      {
+        "first": {
+          "L": 40960,
+          "X": 32363,
+          "Y": 27307,
+          "progression_parameter": 63,
+          "r": 1,
+          "u": 1517,
+          "valuation": 13
+        },
+        "modulus_exponent": 13,
+        "r": 1,
+        "second": {
+          "L": 704512,
+          "X": 556651,
+          "Y": 469675,
+          "progression_parameter": 1087,
+          "r": 1,
+          "u": 26093,
+          "valuation": 14
+        }
+      },
+      {
+        "first": {
+          "L": 704512,
+          "X": 556651,
+          "Y": 469675,
+          "progression_parameter": 1087,
+          "r": 1,
+          "u": 26093,
+          "valuation": 14
+        },
+        "modulus_exponent": 14,
+        "r": 1,
+        "second": {
+          "L": 4685824,
+          "X": 3702379,
+          "Y": 3123883,
+          "progression_parameter": 7231,
+          "r": 1,
+          "u": 173549,
+          "valuation": 15
+        }
+      }
+    ],
+    "reset_parities_checked": [
+      0,
+      1
+    ],
+    "scope": "finite watcher for the all-r, all-m arithmetic-progression proof; not a finite-to-infinite inference",
+    "witness_pairs": 24
+  },
   "bounded_reset_obstruction": {
     "B_range": [
       0,
@@ -465,18 +1043,33 @@
   },
   "mutations": {
     "demand_parity": {
-      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/demand_parity.log",
-      "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/demand_parity.json",
+      "log": "mutations/demand_parity.log",
+      "output": "mutations/demand_parity.json",
       "returncode": 1
     },
     "deposit_sign": {
-      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/deposit_sign.log",
-      "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/deposit_sign.json",
+      "log": "mutations/deposit_sign.log",
+      "output": "mutations/deposit_sign.json",
       "returncode": 1
     },
     "drift_constant": {
-      "log": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/drift_constant.log",
-      "output": "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g2p.gap_a/math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/mutations/drift_constant.json",
+      "log": "mutations/drift_constant.log",
+      "output": "mutations/drift_constant.json",
+      "returncode": 1
+    },
+    "f4_stride_doubled": {
+      "log": "mutations/f4_stride_doubled.log",
+      "output": "mutations/f4_stride_doubled.json",
+      "returncode": 1
+    },
+    "spent_mod27_blind": {
+      "log": "mutations/spent_mod27_blind.log",
+      "output": "mutations/spent_mod27_blind.json",
+      "returncode": 1
+    },
+    "tri_ret_offset_shifted": {
+      "log": "mutations/tri_ret_offset_shifted.log",
+      "output": "mutations/tri_ret_offset_shifted.json",
       "returncode": 1
     }
   },

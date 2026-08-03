@@ -9,6 +9,14 @@ desc: |
   omega_core_reformulation and 6: pd_word_class_dictionary, live,
   unadopted. 7: occupancy_capacity_squeeze, survey-filed, held.
   8: forced_window_reduction, dead with certificates.
+  window_floor_strip_kill: GRADED+ADOPTED (135.1) as a census
+  instrument — below the H2 pinch, board_composition_path, F3,
+  DIV-CLOSE; above D2; closes the c in (1, 139/138) slice of the
+  band map's cells B and D grammar-universally (see
+  ledger_census_power_saving on the leads shelf).
+  event_stream_reload_floor: open, UNADOPTED, below the census
+  instrument until an inter-event cluster charge law is posed
+  theoremically; above D2.
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z

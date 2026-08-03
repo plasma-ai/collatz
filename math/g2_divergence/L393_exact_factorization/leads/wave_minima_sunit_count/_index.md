@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:11:54Z
-updated: 2026-07-31T12:21:32Z
+updated: 2026-08-01T06:06:58Z
 ---
 
 # g2_divergence/L393_exact_factorization/leads/wave_minima_sunit_count
@@ -25,7 +25,8 @@ lead: true D3 on full eventually-periodic orbits, dyadic counts,
 affine carry identities and monomials, maximal-run compression,
 explicit L582 completions, the classical-anchor four-term
 equation and its nondegeneracy subsums, and signed twin controls. Standard
-library only; quick and full modes; output directory is explicit.
+library only; quick and full modes; outputs go to the argv-given
+directory, defaulting to a fresh temp directory outside the tree.
 
 ***
 

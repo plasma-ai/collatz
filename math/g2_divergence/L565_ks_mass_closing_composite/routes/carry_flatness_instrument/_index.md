@@ -1,18 +1,31 @@
 ---
 name: g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument
 desc: >-
-  Route: prove (DECAY) via flatness of the Lemma-T carry ensemble — k-fold
-  energy/depth-collision non-concentration at scale 2^j through L568(1)'s
-  zero-run dictionary; one finite counting theorem (k = 21 suffices), with
-  exact small-scale probes and a decisive failure mode.
+  Route: prove (DECAY) via carry-ensemble collision flatness through
+  L568(1)'s zero-run dictionary. The uniform (F-2adic) depth-flatness
+  input is falsified-as-probed with a machine-audited candidate
+  obstruction (collision excess 2^{(0.0528+o(1))g}); the live remainder
+  is exact — a fixed-weight lemma restores conditional flatness with
+  polynomial support loss, and the open bridge is a weight-tilted
+  completion inequality whose main term still implies (DECAY); the
+  archimedean/moment leg is untouched.
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-07-31T18:42:51Z
+updated: 2026-07-31T21:31:03Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument
 
 [[g2_divergence/L565_ks_mass_closing_composite/routes/_index|..]]
+
+[[g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/evidence/_index|evidence/]]: The route's probe record and audits. Exact enumerations refute the
+uniform (F-2adic) depth-flatness input (DP-exact through g=200);
+the prefix-code/Hamming-tail obstruction memo survives an
+independent four-leg adversarial audit. The LTE-only
+reconstruction and the literal (-1)^v twist are refuted exactly.
+The fixed-weight lemma and weight-divergence factorisation isolate
+the exact repair fork. main.py reproduces all five recorded
+verdicts in a temp copy.
 
 ***
 
@@ -52,7 +65,8 @@ throughout; no claim of record is made here.
 **Evidence (exact, small scale; decisive numbers inline).** Full-modulus
 probes at `g = 13/14/15`: the zero-run dictionary validated with zero
 exceptions against the true forward census; counts fair to `g/j = 1.56`;
-depth-collision flatness within a factor `<= 3.46` of random at every depth;
+depth-collision flatness within a factor `<= 3.46` of random at every depth
+(a small-fibre record the larger fibres break — the probe verdicts below);
 `k = 2` collision statistic `chi ~ 1.000`. Energy alone finances the strip
 `(Theta_eps j, ~0.675j)`; the full flatness pair finances to `~1.33j`.
 Fourier side: band-conditioned word-tree cancellation anchors at Tao,
@@ -75,14 +89,68 @@ recursion `r(vw) = (2^v r(w) - 1)/3`; the twin analogue is not fatal
 the ghost answer is that the instrument consumes the actual 2-adic digit law
 of the carry rationals, which L34's ghost class (tier 1) lacks.
 
-**First probes.** (i) Depth-collision flatness at `g = 18..22` (kill-first:
-growth like `2^{cg}` in the collision ratio kills the route); (ii) exact
-`k = 2` near-collision count via LTE (`v_2(3^u - 1) = 2 + v_2(u)`) plus
-defect-position combinatorics on the carry recursion, checked against the
-recorded `chi ~ 1.000` tables; (iii) the `±1`-twisted band-automaton spectral
-gap. The periodic S-unit grid is the mandatory red fixture for any flatness
-induction. Failure mode is decisive either way: a proved excess of k-fold
-near-collisions at scale locates the kill that direct construction could not.
+**Probe verdicts (exact arithmetic; the record lives in `evidence/`).**
+
+(i) *Depth-collision flatness at the near-critical fibres:
+falsified-as-probed, with a machine-audited candidate obstruction.* The
+small-fibre band `<= 3.46` does not persist: exact full-address enumeration
+gives peak ratios `4.779, 5.518, 5.518, 6.305, 6.305` at `g = 18..22` and
+`7.249` at `(g,E) = (23,37)` (250,945,398 words), and an exact prefix-code
+DP that reproduces every enumerated `P_d` extends the ratio to `265,465.11`
+at `g = 200`. The structural mechanism is the prefix-collision obstruction
+(`evidence/prefix_collision_obstruction.txt`): congruence mod `2^d` is
+equality of the composition code clipped at cumulative depth `d`; at
+`d = floor(3g/2)+2` the support compresses into a Hamming upper tail of
+limiting density `0.610025 > 1/2` while the cycle-minimum rotation forces
+`K >= binom(E-1,g-1)/g`, so Cauchy–Schwarz forces collision excess
+`>= 2^{(0.0528248796...+o(1))g}` — the route's uniform `rho(g) = 2^{o(g)}`
+demand on the `(F-2adic)` leg is false as stated. The memo is a candidate
+proof, lead language only: an independent adversarial four-leg audit
+(clipped-code converse and rotation multiplicity exhaustive through
+`g = 14`, 80-digit entropy recomputation `c_* = 0.052824879686482...`, DP
+cross-check with zero mismatches through `g = 200`, mutation battery all
+distinguished) found no gap — `evidence/q1_verdict.json`. Scope: this
+obstructs ONLY the uniform 2-adic depth-flatness input; it refutes neither
+(DECAY) nor the archimedean/moment leg.
+
+(ii) *LTE-only two-defect reconstruction: falsified-as-probed.* On the
+exact `(13,21)`/`(14,23)` fibres, two-defect pairs are `15/16851` and
+`139/420114` of the `b = 12` bucket-collision pairs (a `>99.9%` miss), and
+the identity `v_2(3^u - 1) = 2 + v_2(u)` quoted above is false at every odd
+`u` (the correct split: `1` for odd `u`, `2 + v_2(u)` for even `u`). Only
+the LTE-only instantiation dies; the missing multi-defect combinatorics is
+located precisely.
+
+(iii) *The `±1`-twisted band automaton: falsified-as-probed.* The twist is
+an exact gauge coboundary, `T_j = (-1)^j D A_j D` at every registered
+width, so every twisted product is a signed `D`-conjugate of the untwisted
+product and the contraction ratio is exactly `1`. Only the literal
+`(-1)^v` twist dies; a viable mirror-Tao automaton must enlarge its state
+to carry the accumulated residue phase rather than project it to valuation
+parity.
+
+**The repair fork (exact; the route's live remainder).** Fixing the weight
+`k` (the number of proper partial-sum marks) restores conditional flatness
+by an elementary candidate lemma (`evidence/fixed_weight_lemma.txt`,
+DP-audited over 811,543 nonempty canonical cells through `g = 200`,
+brute-checked through `g = 12`, and extending to arbitrary nonempty
+`E`-fibres across 224,273 cells): at fixed `(d,k)` every feasible code has
+the same completion multiplicity, so
+`P_{d,k} = K_{d,k}^2/F_{d,k} <= (d-1-k) K_{d,k}^2/binom(d-2,k)` —
+within-weight support compression is at most the polynomial factor
+`d-1-k`. Weight-alone conditioning is NOT sufficient: ambient fixed-weight
+peaks still grow (`2.946` to `6.878` over `g = 13..22`, slope `0.1251`
+bits/`g` — `evidence/global_verdict.json`), and the exact factorisation
+(`evidence/weight_divergence_factorisation.txt`) makes the remainder
+precise: with `mu_k = K_{d,k}/K` and `nu_k = binom(d-2,k)/2^{d-2}`, the
+all-code collision multiplier equals
+`sum_k (mu_k^2/nu_k)(binom(d-2,k)/F_{d,k})`, so its logarithm is the
+Rényi-2 divergence `D_2(mu||nu)` of the actual weight law from
+`Binomial(n,1/2)` up to `O(log d)`. The live bridge, this route's open
+obligation: a short-interval completion inequality relative to a
+weight-tilted (Johnson-scheme-like) completion whose main term still
+implies (DECAY). The periodic S-unit grid remains the mandatory red
+fixture for any such induction.
 
 **Standing obstruction (named).** Multi-term 2-adic near-vanishing at
 exponential precision: bounding solutions of `sum_{i<=k} ±3^{a_i} 2^{b_i} ≡
@@ -90,4 +158,31 @@ small (mod 2^{Theta(g)})` — unconditional tools are two-term and logarithmic
 (LTE; Stewart's two-base digit theorem is doubly-logarithmic against a linear
 demand); the moment reduction shrinks the demand to order 21 at one
 archimedean scale — a finite target, but off-the-shelf arithmetic does not
-cover it.
+cover it. The probe verdicts sharpen where the demand now points: the
+uniform all-weight 2-adic form of the flatness input is refuted, so the
+finite target is the weight-tilted completion inequality above, with the
+archimedean/moment leg untouched.
+
+**Owning-front grading.** ADOPT AS REWRITTEN — a placement verdict, not a
+tier promotion; tier-0 throughout. Rungs as graded: the uniform all-weight
+(F-2adic) flatness input is dead at its stated strength — the recorded
+prefix-code/Hamming obstruction forces collision excess
+`2^{(0.052824...+o(1))g}`, and that obstruction refutes neither (DECAY) nor
+the archimedean/moment leg (computational evidence plus the machine-audited
+candidate obstruction memo); the fixed-weight lemma is a candidate proof; the
+weight-tilted completion inequality is the live load-bearing remainder — a
+genuine new obligation, not something the old obstruction refutes. The route
+stays live as L565's repaired completion route, with no claim that (DECAY)
+has landed. What was and wasn't checked, exactly: the grading audited the
+rewrite against its own stated proof chain, lens (the completion pair —
+2-adic depth collision versus archimedean near-collision — and the `+1` in
+the self-affine carry recursion, which the ghost's digit law lacks) and
+fresh evidence, and re-ran the gate at all three grading seats
+(`evidence/main.py` exit 0, marker `OK: all five recorded verdicts
+reproduce`); the fixed-weight lemma's proof content — the cyclic-minimum
+bound `F >= binom(d-2,k)/(d-1-k)` and the Rényi-2 mixture step — was re-run,
+never proof-walked, at any seat. This placement verdict stands on an
+unwalked proof and is filed saying so. Provenance: scout-delivered rewrite
+(155.1 drain grading); verdict produced at ATTACK, held at CONVERGE,
+confirmed at RESOLVE — the scout's own grades were attributed inputs, never
+conclusions.

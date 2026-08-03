@@ -11,7 +11,12 @@ desc: |
   the corner against NT. A density-2/9 candidate c survives the
   100,275-letter census with S0=906, but the proposed infinite
   inventory proof has a false gap-sum lemma. It is finite evidence,
-  not an infinite law-affordable member.
+  not an infinite law-affordable member. THEOREM V (candidate): the
+  varying-pattern fixed-point form of the law -- any occurrence
+  sequence with qL_sigma - D_sigma log2 3 - rho_j -> infinity forces
+  infinite binary support; overlap-free codes (Thue-Morse, excess
+  >= 5b/2 at b = 2^m) are INSIDE the reach, and the honest dividing
+  line is bounded repetition demand, not bounded exponent.
 tags: []
 sources: []
 status: open
@@ -96,6 +101,14 @@ block is one fixed affine map with denominator a power of two, which is L35's
 "template" language — but the citation is therefore to L11's **mechanism**, not
 to its literal statement. The `T`-form proof is given in full above precisely so
 that nothing rides on a cross-convention transfer.
+
+**One face (pointer).** This law,
+[[spine_potential/L528_g2_prime_top_density_kill/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
+Theorem A with its envelope pigeonhole and Corollary B2, and the two-sided
+repeat-excess theorem are **one face**: each is Proposition F of the tier-0
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]
+lead plus a choice of what to feed it; that lead records the face's exact
+reach and its ceiling (Theorems CF/CG, Corollary CG′).
 
 ## What it kills
 
@@ -346,6 +359,106 @@ a completion each), the early-square demo, the occurrence scans of the four
 dead constructions, and the search with its density-free control — and
 `pinning.py` — the density-wall windows. No second implementation is claimed
 without a filed driver.
+
+## THEOREM V — the varying-pattern defect floor (the law's fixed-point form)
+
+**Standing: tier 0, candidate proof awaiting adversarial audit.** The consumed
+rows keep their own standing: L260 (tier 2) through THEOREM A's bound; I.1,
+I.5, THEOREM A, and Lemma E0 of
+[[spine_potential/L528_g2_prime_top_density_kill/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
+(tier 0; Lemma E0 optional).
+
+**Statement.** Let `ε` be an admissible unit-gap code with all `d_j ≥ 2`.
+Suppose there are block positions `j_i`, periods `b_i ≥ 1` and exponents
+`q_i ≥ 2` such that the blocks `[j_i, j_i + q_i b_i)` carry `σ_i^{q_i}`, where
+`σ_i` is the block word on `[j_i, j_i + b_i)`. Write `D_i = Σ` depths of `σ_i`
+and `L_i = D_i + b_i` (its parity length). If
+
+  `q_i L_i − D_i·log_2 3 − ρ_{j_i} → +∞`
+
+then `ν(W_ε)` has infinitely many nonzero binary digits; equivalently THEOREM
+C's normalisation does not annihilation-stabilise; equivalently `Φ_j → ∞`
+(I.6).
+
+**Proof.** Suppose `ν = n` has finite support. By (0.1) and I.5, `n ≥ 1` is
+*the* positive realizer of `W_ε`, so every `x_{N_j}` is a positive integer.
+
+Fix `i` and drop the subscript. Let `x*` be the unique 2-adic integer whose
+`T`-itinerary is `σ^∞`. It is the fixed point of the `σ`-block affine map
+`x ↦ (3^{D}x + α)/2^{L}`, so `x* = −α/G` with `G = 3^{D} − 2^{L}` and `α ≥ 0`
+integers, `G` odd. `G > 0` because `3^d > 2^{d+1}` for every `d ≥ 2` (9 > 8,
+27 > 16), so the block profile is supercritical. Applying I.1 to the periodic
+word `σ^∞` gives `x* = −1 − Σ_k q_k` with `Σ_k q_k ≤ 4`, hence
+`|x*| = α/G ≤ 5`.
+
+The realizer's orbit and `x*` share their first `qL` parities, and two 2-adic
+integers with the same length-`ℓ` parity word are congruent mod `2^ℓ`. Hence
+`2^{qL}` divides `x_{N_j} − x*` in `Z_2`; multiplying by the odd `G`,
+`2^{qL}` divides the **integer** `G·x_{N_j} + α`. That integer is nonzero:
+`σ` contains at least one odd step, so `α > 0` and `x* < 0 < x_{N_j}`.
+Therefore
+
+  `G·x_{N_j} + α ≥ 2^{qL}`,  i.e.
+  `x_{N_j} + 5 ≥ x_{N_j} + α/G ≥ 2^{qL}/G > 2^{qL}/3^{D}`.
+
+Against Lemma E0's `x_{N_j} + 5 ≤ 2e²(n+1)2^{ρ_j}` this gives
+`qL − D·log_2 3 − ρ_j ≤ log_2(2e²(n+1))` for every `i`, contradicting the
+hypothesis. ∎
+
+**Lemma E0 is a convenience, not a dependency.** With THEOREM A's own cruder
+bound `x_{N_j} + 5 ≤ 3(n+1)(3/2)^{D_j}` the same proof gives the unsharpened
+criterion `qL − D·log_2 3 − D_jλ → +∞`.
+
+**Why it is strictly stronger than the filed forms.** THEOREM A takes `σ` =
+one zero block; THEOREM E sharpens its budget; the pattern-occurrence
+strengthening allows any **fixed** `σ` with `q → ∞`, absorbing
+`log_2(δ_σ + α_σ)` into a constant. THEOREM V lets `σ` **vary** and pays that
+constant explicitly as `D_σ·log_2 3`. Hence `Z ⊊ Z′ ⊊ V`. The `q = 1` case is
+vacuous, as it must be: `L_σ − D_σ·log_2 3 < 0` always, since `D_σ ≥ 2b_σ`
+forces `L_σ = D_σ + b_σ ≤ (3/2)D_σ < D_σ·log_2 3`. And THEOREM V's excess
+equals this page's law's demand excess term by term under the sharp supply
+`ρ` — the two are one instrument; the contribution is the
+varying-`σ` statement with its cost paid explicitly, not a new bound.
+
+**The corollary that matters: overlap-free codes are not out of reach.** For
+the Thue–Morse code `d_j = 2 + t_j` and `b = 2^m`,
+`s_2(b+i) = s_2(2b+i) = 1 + s_2(i)` for `0 ≤ i < b`, so
+`t_{b+i} = t_{2b+i} = 1 − t_i` and the blocks `[b, 3b)` carry a square of
+period `b` blocks. Using `S_{2n} = n`:
+
+  `D_σ = 5b/2`,  `L_σ = 7b/2`,  `D_b = 5b/2`,  `ρ_b = (5b/2)λ − b`,
+
+so the excess is `2L_σ − D_σ(1+λ) − ρ_b = b(11/2 − 5λ) ≥ 5b/2` using the
+corpus's own enclosure `λ < 3/5` (certified by `3^5 < 2^8`). It diverges, so
+the Thue–Morse code, its complement, all their shifts and all their finite
+perturbations lie in `V`. Exact contradiction certificate, from the code data
+with no floats (`n + 1 ≥ 2^{2L_σ}/(3G_σ(3/2)^{D_b})`): `b = 8 → n+1 ≥ 2^{~12}`;
+`b = 32 → 2^{~49}`; `b = 128 → 2^{~201}`. Bounded repetition *exponent*
+(overlap-freeness) therefore does not fence this mechanism off; the honest
+dividing line is bounded repetition **demand** (`qL_σ − D_σ·log_2 3 − ρ_j =
+O(1)` over all occurrences), whose ground is certified nonempty — with a
+2-automatic witness — on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]].
+
+**Weld (the collision face).** THEOREM V is a subinstrument of the
+equal-factor collision face. Its excess at an occurrence is literally the
+collision score at `(s,t,M) = (j, j+b, (q−1)b)` (RC1 on
+[[spine_potential/L528_g2_prime_top_density_kill/leads/collision_face_ceiling/_index|collision_face_ceiling]]),
+so `V` fires only where `E(d) = ∞`. The `λ` on this page means `log₂(3/2)`;
+the printed `ρ_b = (5b/2)λ − b` and excess `b(11/2 − 5λ)` convert to
+`(5b/2)log₂3 − 7b/2` and `b(21/2 − 5log₂3)` under `log₂3 = 1 + λ`, and the
+inequality `≥ 5b/2` is `2^8 > 3^5`. There is no arithmetic conflict between
+this page and `collision_face_ceiling`'s Corollary CG′: CG′ says the face is
+silent on the nonempty `E < ∞` stratum, not that it is silent on Thue–Morse.
+
+**Evidence.** `evidence/bounded_demand_sharp.py` (this page: the sharp-supply
+demand profiles — Thue–Morse excess doubling at every `b = 2^m` — and the
+bounded-demand search whose finds are mid-density low-repetition codes at
+1-density ≈ 0.31; output `evidence/bounded_demand_sharp_report.txt`), and the
+sibling lead's `evidence/converge_independent_check.py` §E (the square
+identity for `m = 1…11`; the block data; the divisibility `2^{2L} | Gx + α`
+on honest least realizers of `σσ` at `b = 2, 4, 8`; the excess enclosure; the
+contradiction certificate).
 
 ## Scope, stated loud
 

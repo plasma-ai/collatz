@@ -1,0 +1,6 @@
+COMMAND: python3 event_system.py --limit 1048576 --mutation event_power --output event_system.json
+EXIT: 1
+STDOUT:
+MUTATION FIRED event_power: ('event_power', 619, 1, 523, 4747)
+
+STDERR:

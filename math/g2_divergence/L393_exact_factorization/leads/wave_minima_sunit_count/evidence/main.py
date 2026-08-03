@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Exact probe for bounded-depth present-dominated (pd) checkpoints.
 
-The driver accepts an output directory, defaulting beside this file.  Every
+The driver accepts an output directory, defaulting to a fresh directory under
+the system temp dir -- never inside evidence/ (committed outputs carry zero
+evidentiary weight; verify by re-running).  Every
 orbit used here is followed to an actual repeated state, so D3 and the pd
 predicate are evaluated on the full eventually-periodic orbit, not merely on
 the displayed prefix.  Integer arithmetic is exact throughout.
@@ -12,6 +14,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import tempfile
 from collections import Counter
 from dataclasses import dataclass
 from fractions import Fraction
@@ -487,11 +490,13 @@ def main() -> None:
         "output_dir",
         nargs="?",
         type=Path,
-        default=Path(__file__).with_name("wave_minima_probe_output"),
+        default=None,
     )
     parser.add_argument("--record-limit", type=int, default=10_000)
     parser.add_argument("--quick", action="store_true")
     args = parser.parse_args()
+    if args.output_dir is None:
+        args.output_dir = Path(tempfile.mkdtemp(prefix="wave_minima_probe_"))
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
     record_limit = min(args.record_limit, 2_000) if args.quick else args.record_limit
