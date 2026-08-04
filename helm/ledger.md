@@ -245,6 +245,44 @@ the next run's armed table is chartered exclusively to named certified-chain
 items; drift of that line into a general steward pool is a violation of this
 law.
 
+**The next-run arming pre-commitment, the sponsor's words verbatim:**
+
+> Can we arm the full $50K ($45K + $5K reserve) out of the gate, but keep the
+> initial allocations to sub-nodes as already specified. All this means is a
+> standing allowance for you as captain to increase further as needed.
+
+Scope: the next run arms 45,000 at the root with a 5,000 reserve; opening
+sub-node caps follow the ratified panel table (port 7,000 / g1 6,000 / g2p 5,000
+/ g0 4,500 / kernel 2,500 / root own-deck 2,500 / research 1,000 /
+verify-tripwire 1,500 ≈ 30,000 allocated); the ~15,000 unallocated armed balance
+is the captain's STANDING RE-ARM ALLOWANCE (increases at the captain's judgment,
+recorded here as they land; the pre-priced V-surge 2,000 and K-surge 1,500
+tranches draw from it on their named triggers); the 5,000 reserve moves only on
+a fresh sponsor word.
+
+**The per-run spend law, the sponsor's words verbatim:**
+
+> all spend is always per-run, never lifetime (we should not be adding *any*
+> lifetime tracking)
+
+Scope: harness accounting is per-run by design, permanently; cumulative
+accounting lives in THIS ledger alone — at every node restart the new run's
+`max_cost` is priced from the ledger remainder (cap minus the ledger's recorded
+prior-run spends), the run-1 re-arm law made permanent.
+
+**The editable-tooling amendment (supersedes the tool-source freeze for the next
+run), the sponsor's words verbatim:**
+
+> Since we are making changes to wiki/fractal that I want to stress test and
+> create PRs for before releasing, venvs must use editable installs of
+> wiki/fractal for this next run.
+
+Scope: the run-2 `collatz` venv (sponsor-created, captain-owned) carries
+EDITABLE installs of plasma-wiki and plasma-fractal from local checkouts; the
+launch battery records both checkouts' git SHAs and dirty state at every launch
+(in place of PyPI pin checks) and the wind-down re-verifies; upstream changes
+ship as PRs after the run's stress test.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
