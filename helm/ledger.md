@@ -222,6 +222,29 @@ sponsor's re-launch; OPEN ITEMS carry shapes and estimates only. The estate map
 of record is `helm/chart.md` (rewritten in place under this order); the DRAINED
 signal rides the root's closeout commit.
 
+**The verification law (pre-committed for the next run; ratified in session).**
+The sponsor's ruling, verbatim:
+
+> I'd like to spend as little money as possible on verification *unless* we are
+> verifying a straight shot to one of the breakthrough candidates (keyhole, G0,
+> G1, G2', or a clear breakthrough theorem) -- before having a true candidate
+> path to one of the five breakthroughs, let's not spend money on verification
+> (unless it's critical in a certain situation).
+
+The operating form, proposed by the captain and ratified by the sponsor ("I like
+your proposal for Q13 a lot -- ratified"): (1) THE CERTIFICATION MECHANISM — no
+verification spend until the owning lane writes the exact chain from a specific
+candidate result to a named breakthrough into this ledger and the captain
+certifies it; verification then flows freely along the certified chain. (2)
+OFF-LEDGER RECONNAISSANCE — load-bearing candidate results get fresh-context
+adversarial reads as captain-side (sponsor-covered) workflow work before launch;
+no fleet spend, no tier consequences. (3) THE BREAK-GLASS — a certification may
+fold in a narrow verification of a single unverified link in an
+otherwise-complete chain, recorded as exactly that. The verify-tripwire line of
+the next run's armed table is chartered exclusively to named certified-chain
+items; drift of that line into a general steward pool is a violation of this
+law.
+
 ## Armed
 
 The solve campaign — the fleet at the conjecture itself, under the crew canon.
