@@ -208,16 +208,22 @@ is graded: raw brainstorm output never reaches the corpus — an entry lands
 because a grading pass judged it worth the record — and filing begins by
 searching the existing entries: a re-surfaced dead idea means the obstruction
 prose was too vague, and the fix is sharpening the existing entry, never a
-duplicate. Python never sits loose beside `_index.md`: a probe files under the
-entry's `evidence/` with the standard legal homes and the same contract —
-deterministic, states what it checks, exit 0 = green (an obstruction-confirming
-probe checks that the obstruction holds) — run by whoever grades it, never a
-global gate. Ranking lives in the claim's roadmap; the folders are the complete
-unranked record — speculation accumulates there, never on the claim's
-`_index.md`, whose roadmap only ranks and points. When the claim closes — proved
-or refuted — the ladder closes with it: entries the closing fact moots are
-marked dead citing it or pruned, and material of independent value graduates to
-its own claim. The scout loop's grading pass is the canonical filing machinery
+duplicate. And filing flags under-specified sources on sight: prose whose
+proposition quantifies over objects it does not exhibit — a bound holding
+"except two explicit stems" with the stems unnamed, an exceptional set asserted
+but never carried — is flagged at filing as reconstruction-owing: it cannot be
+carried as warrant, only reconstructed, and the flag makes the reconstruction
+obligation visible before any lane budgets on carriage. Python never sits loose
+beside `_index.md`: a probe files under the entry's `evidence/` with the
+standard legal homes and the same contract — deterministic, states what it
+checks, exit 0 = green (an obstruction-confirming probe checks that the
+obstruction holds) — run by whoever grades it, never a global gate. Ranking
+lives in the claim's roadmap; the folders are the complete unranked record —
+speculation accumulates there, never on the claim's `_index.md`, whose roadmap
+only ranks and points. When the claim closes — proved or refuted — the ladder
+closes with it: entries the closing fact moots are marked dead citing it or
+pruned, and material of independent value graduates to its own claim. The scout
+loop's grading pass is the canonical filing machinery
 ([[nodes/scout/scout__05_review|scout__05_review]]).
 
 ## Doors
@@ -278,6 +284,18 @@ subdirectories under `evidence/`, each a runnable leg under the same contract
 top-level `main.py` an aggregating entry point whose only job is to run every
 probe and fail if any fails. The probes stay decoupled, and no probe ever parks
 outside the canonical home.
+
+A gate that reads cached artifacts instead of re-running its generators is
+DEFECTIVE: a final check that parses previously written summaries — return-code
+green over stale bytes — certifies nothing, and a false computed leaf sits green
+under it until an adversarial re-run pays to notice. Every gate re-executes the
+computation it vouches for, and verifiers check for the cache-wrapping gate
+explicitly ([[nodes/verify]]'s audit checklist). The same discipline covers a
+repair's blast radius across drivers: no two drivers under one claim or door may
+print contradictory values for the same named constant, so a prose repair to a
+statement whose constants are printed by more than one committed driver re-runs
+every affected driver and READS its output — a driver can print a value its own
+sibling engine refutes and still exit 0.
 
 ## Tiers
 

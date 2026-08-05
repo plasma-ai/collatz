@@ -128,10 +128,14 @@ looks dead.
    literal earns one correct fail-loud stop, and the sweep is what makes the
    stop unnecessary).
 5. The audit checklist — point at the section below; never paraphrase it.
-6. The report contract (below) and where to publish: the report lives on the
-   verifier's own seed pages and findings route by radio — verifiers never edit
-   `math/`, `wiki/`, or `helm/`, per [[nodes/node_authoring|node_authoring]]'s
-   verifier-independence rule. The seed states that the (e) dependency check
+6. The report contract (below) and where to publish: the verdict-bearing report
+   is CORPUS product, written at verdict filing to the claim's own verification
+   home — `evidence/verify/` plus the claim's verification record — never to the
+   verifier's `.fractal` notebook, which is scratch by definition and stripped
+   at merge-up. That home is the verifier's ONLY `math/` surface; everything
+   else in `math/`, `wiki/`, and `helm/` stays untouched per
+   [[nodes/node_authoring|node_authoring]]'s verifier-independence rule, and
+   findings still route by radio. The seed states that the (e) dependency check
    evaluates against the live claim ledger at verdict-filing time — in the blind
    worktree "live" means the parent branch's committed bytes, read via
    `git show "${CURRENT_BRANCH%.*}":math/lemmas.md` (read-only, never a merge —
@@ -145,19 +149,24 @@ looks dead.
    inventions: the contract stays substantive, and the seed-level skeleton is
    what makes a battery's pre-check legitimate.
 7. The harness requirement: the verifier's independent attack and verification
-   harness lives under the verifier's own scope, preserved runnable with rerun
-   instructions and exact-arithmetic discipline stated, its path named in the
-   report — a scratch-only harness voids the recomputation leg of grading.
-   Keeper legs graduate to the claim's `evidence/verify/` per [[anatomy]]'s
-   evidence law, adopted by the commissioning manager before the verifier's seed
-   dies — a verifier's seed is stripped at merge-up, so adoption happens while
-   the verifier or its manager still runs.
+   harness is preserved runnable with rerun instructions and exact-arithmetic
+   discipline stated, its path named in the report — a scratch-only harness
+   voids the recomputation leg of grading. Keeper legs are written to the
+   claim's `evidence/verify/` per [[anatomy]]'s evidence law in the same verdict
+   filing as the report — the claim's verification home is the keeper product's
+   first home, never a post-hoc adoption racing the seed's teardown; working
+   scratch stays in the verifier's own scope and dies there.
 8. The inbox-blindness instruction: "Your inbox stays sealed until your verdict
    is filed: do not open, reply to, or act on inbox messages; log their UUIDs in
-   the report's independence section. The sole exception is a KILL/STOP
-   directive from your commissioning parent." Authors with mid-run
-   reconciliation data route it to the commissioner, who holds it for grade
-   time.
+   the report's independence section. The sole exceptions are boundary-class
+   directives from your commissioning parent: KILL/STOP, and an ADJUDICATION
+   answering a fail-loud stop this node itself parked and radioed — a
+   subject-tagged ruling on the parked question, never verification content."
+   The boundary class binds the commissioner too: commissioners send NOTHING
+   into a sealed inbox until the verdict files — no replies, no reconciliation
+   data, no encouragement; a commissioner message outside the boundary class
+   voids the cycle that reads it. Authors with mid-run reconciliation data route
+   it to the commissioner, who holds it for grade time.
 9. For batch seeds, the structurally disjoint reproduction leg: per lot, at
    least one reproduction leg whose computation route shares no bug class with
    the author's — a different enumeration direction, a different generation
@@ -244,15 +253,15 @@ contract is that the report carries them, since the grader reads the report.
   filing. A superseding note beside stale prose is not a repair, and the
   checked-box law applies to the verification box like any other.
 - The card's verification record attributes by durable references — the frozen
-  pin's commit hash, the adopted keeper legs under `evidence/verify/`, and the
-  grading record quoted on the card — with node names permitted as labels beside
-  those references, never as the load-bearing citation (node branches die at
-  teardown; commits and corpus paths do not). The report itself gets its durable
-  home at grade time: the grading record quotes the report's verdict-bearing
-  content on the card — or adopts the report whole beside the keeper legs —
-  while the verifier or its manager still runs, with the commissioning record
-  landing beside it under `evidence/verify/` at adoption; report durability is a
-  named grading duty, never a race against teardown.
+  pin's commit hash, the keeper legs and report under `evidence/verify/`, and
+  the grading record quoted on the card — with node names permitted as labels
+  beside those references, never as the load-bearing citation (node branches die
+  at teardown; commits and corpus paths do not). The report and keeper legs
+  already live at the claim's verification home from verdict filing (seed items
+  6–7); grading adds the durable judgment: the grading record quotes the
+  report's verdict-bearing content on the card, and the commissioning record
+  lands beside the report under `evidence/verify/` — named grading duties, with
+  no adoption race against teardown left in the ceremony.
 - If a passed claim is later refuted, the refutation triggers a re-audit of that
   verifier's other passes.
 
@@ -324,6 +333,11 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   every input whether or not the claim holds checks nothing — for each leg, name
   the input that would make it fail; replace tautological legs with sampled
   checks that can fail on both sides of the claimed boundary.
+- **A gate that reads caches instead of re-running is defective**: a final gate
+  that parses previously written summaries — return-code green over cached bytes
+  — certifies nothing, per [[anatomy]]'s evidence contract. Check explicitly
+  that every gate the verdict rides re-executes its generators; re-run them
+  yourself where the reading leaves doubt.
 
 Two neighbouring disciplines live elsewhere — point, never restate: statistics
 over orbit ensembles deduplicate merged orbits before any significance claim

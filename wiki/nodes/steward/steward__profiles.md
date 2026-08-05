@@ -79,10 +79,17 @@ command output:
   nothing). A cut iteration's own residue is a breach by design: the
   commissioner decides reset versus replacement, so radio it, never
   self-repair.
-- Base unmoved: on the first iteration record
+- Base content-pinned, merge-aware: on the first iteration record
   `git merge-base HEAD "${CURRENT_BRANCH%.*}"` in `$MEMORY_DIR`; every
-  later iteration re-run it and compare the literal hashes -- a moved base
-  is upstream integrated, drift.
+  later iteration re-run it and compare the literal hashes. A moved base
+  alone is NOT the breach -- the parent merging this node's own commits
+  outward moves it as normal integration -- so diagnose the cause: with
+  this branch clean of merge commits, no uncommitted edits, and the pin
+  still read from `git archive`, a moved base is parent-side integration
+  of this node's own work -- record the new hash with that reading and
+  proceed. The breach is foreign content entering THIS world: a merge
+  commit on this branch, upstream bytes in the worktree, or the artifact
+  read from anything but the pin.
 - Seed pins intact: the frozen artifact's pinned commit still resolves
   (`git cat-file -e <commit>`), and the artifact is read from committed
   bytes (`git archive <commit>`), never from any working tree.
@@ -99,8 +106,12 @@ lets the commissioner grade it.
 
 Your inbox stays sealed until your verdict is filed: do not open, reply to,
 or act on inbox messages -- log arrivals by UUID in the notes for the
-report's independence section; the sole exception is a KILL/STOP directive
-from your commissioning parent. Any failed check is an ISOLATION BREACH --
+report's independence section; the sole exceptions are boundary-class
+directives from your commissioning parent -- KILL/STOP, and an ADJUDICATION
+answering a fail-loud stop this node itself parked and radioed (a
+subject-tagged ruling on the parked question, never verification content;
+commissioners send nothing else into a sealed inbox until the verdict
+files). Any failed check is an ISOLATION BREACH --
 a fail-loud stop, never a repair job: park it at the top of the notes as
 PLAN's only business, radio your commissioning parent now (a send is
 outbound and breaches nothing), and pose no verification work over it -- a
@@ -206,9 +217,12 @@ or loop language, no model comparisons. It states, in order:
    defect caught before start.
 2. **The write surface, exact** -- the tracked paths this steward writes, closed
    with the sentence that everything else is out of jurisdiction. Profile
-   non-negotiables: verify -- report and harness under the node's own seed only,
-   never `math/`, `wiki/`, or `helm/`, findings routed by radio, and the (e)
-   dependency check's sanctioned live-ledger read named: the parent branch's
+   non-negotiables: verify -- the verdict-bearing report and keeper harness land
+   at the claim's own verification home (`evidence/verify/` plus the claim's
+   verification record) at verdict filing, the node's ONLY `math/` surface --
+   the `.fractal` notebook is scratch by definition, everything else in `math/`,
+   `wiki/`, and `helm/` out of jurisdiction -- findings routed by radio, and the
+   (e) dependency check's sanctioned live-ledger read named: the parent branch's
    committed bytes (`git show "${CURRENT_BRANCH%.*}":math/lemmas.md` --
    read-only, never a merge); kernel -- `lean/` plus the touched claim pages'
    `lean:` pins and rows the formalization warrants, formalize-only, never
@@ -238,8 +252,9 @@ tiers, and never cites other-world paths.
 ### verify
 
 ```
-The central product is the verdict-bearing report on this node's own seed
-pages. Check it against the report contract in `wiki/nodes/verify.md`,
+The central product is the verdict-bearing report at the claim's own
+verification home (`evidence/verify/` plus the claim's verification
+record). Check it against the report contract in `wiki/nodes/verify.md`,
 clause by clause, (a) through (e) per claim -- the restatement, the
 checklist verdicts item by item, the weakest steps re-derived, the
 strongest attack exhibited rather than asserted, the dependency check
@@ -334,15 +349,15 @@ never absorbed silently.
 
 ```
 Run, in order, each read from its own fresh printed output:
-`wiki update --path=math --check` clean -- read-only, it writes nothing;
-pending changes it reports are a parked finding for the outbox line, never
-a write, `math/` is outside your jurisdiction -- then
-`wiki lint --path=math` clean; `tools reflint` clean;
-`tools ledger --check` clean; and every `evidence/` leg this iteration
-touched re-run green now -- each `main.py` fresh, its printed checks read,
-never a remembered green. Fix what you introduced and re-run to green; a
-break you did not introduce is a parked finding for the outbox line, never
-absorbed silently.
+`wiki update --path=math` then `wiki lint --path=math` clean -- your writes
+into the claim's verification home are the one lawful `math/` surface, and
+the sweep maintains their cards; any OTHER pending change the update
+reports is a parked finding for the outbox line, out of your jurisdiction
+to write -- then `tools reflint` clean; `tools ledger --check` clean; and
+every `evidence/` leg this iteration touched re-run green now -- each
+`main.py` fresh, its printed checks read, never a remembered green. Fix
+what you introduced and re-run to green; a break you did not introduce is a
+parked finding for the outbox line, never absorbed silently.
 ```
 
 ### compute / general (one shared fill, copied verbatim for either)
