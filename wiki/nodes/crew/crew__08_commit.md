@@ -85,6 +85,14 @@ slip out after completion is signalled.
      finish; the next iteration's REVIEW covers the settled text. A commit-time
      hook rewrite of reviewed pages is the same hazard, caught after the commit
      by the finish item below. Never `fractal node finish` over a stale review.
+     One exemption, per 06-REVIEW's fingerprint law: when the review battery or
+     its session was killed EXTERNALLY mid-pass (a teardown, a timeout -- never
+     a content defect), the settled text does not buy a whole extra iteration
+     -- re-run the battery and the fingerprint against the settled text NOW, in
+     place, and accept the gate on a ledger entry recording BOTH fingerprints
+     (the killed pass's token where one landed, and the fresh matching one)
+     with the kill named. The exemption covers external kills only; text that
+     moved is stale, whatever killed the battery.
 
    - **The REVIEW must have run on its pinned model.** Check the model fractal
      recorded for THIS iteration's 06-REVIEW step -- the model that actually
@@ -151,9 +159,14 @@ slip out after completion is signalled.
    covers the settled text. Otherwise:
    `fractal node finish --reason="<reason>"`.
 
-   After finishing, if your parent is the user (root) node, post a brief
-   sign-off to them -- what you accomplished, the final state, and any decision
-   the user owns:
+   After finishing, post a brief sign-off to your parent -- what you
+   accomplished, the final state, and any decision the parent owns --
+   whatever your position in the tree:
    `fractal radio send "<summary>" --parent --subject="<subject>" --priority=<0-10>`.
-   Fire-and-forget; do not wait for a reply.
+   Fire-and-forget; do not wait for a reply. And an ORDERED signal -- a
+   DRAINED radio, a closeout notice, anything an operator or commissioning
+   directive requires at finish -- is an unconditional obligation: it fires
+   whatever the parent is, tree position never conditions it, and the
+   operator's artifact verification is the operator's fallback, never the
+   sender's excuse.
 ````

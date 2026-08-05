@@ -71,7 +71,10 @@ the SURVEY fan-out — 5–10 opus-5 agents at ultracode per survey, composed an
 woven by the fable-5 orchestrator session, every agent model-pinned on its call.
 The scout runs the whole time its parent runs, paced by `--sleep` so each survey
 opens against fresh parent and sibling state — never `--interval`'s fixed
-schedule — and never bounded by `--max-iters`.
+schedule — and never bounded by `--max-iters`. The pacing terms are ruled:
+45-minute sleep at every rank, step-timeouts at the ~2h manager-rank ceiling —
+pacing is coverage-over-time, each survey landing on evolved fleet state, and
+tranche economics read per the paced cadence.
 
 The scout's cap is a tranche, not a lifetime: a whole number of fully priced
 iterations, each priced end to end — fan-out + weave + EXPERIMENT + REVIEW +

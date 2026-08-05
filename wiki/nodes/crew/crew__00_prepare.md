@@ -132,7 +132,10 @@ from the merged filesystem). Consolidation is where **stale cross-links get
 reconciled:** children link only to pages that existed when they wrote, so once
 siblings are merged together run `wiki lint --path=$WIKI_DIR` and repair or
 prune the now-resolvable (or still-dangling) sibling links. Fixing stale links
-and missing descriptions is the parent's job at merge.
+and missing descriptions is the parent's job at merge. And run
+`tools display-gate` over the merged tree -- a merge can land committed
+ROUND-UP decimal displays that red the battery only when REVIEW runs it; a red
+here is merge intake to repair or park for PLAN, never to carry silently.
 
 **Announce integration.** When a merge brought in *materially new* work -- not a
 no-op/"Already up to date" merge, nor inherited scaffolding or `_index.md`

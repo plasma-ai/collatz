@@ -108,7 +108,7 @@ grades, each with its bar, and no hedged middle states -- "maybe" and
   the path, the killing evidence in the entry, and -- when the death is not
   airtight -- the opt-in condition that would reopen it.
 
-**Two rules bind every grade:**
+**Three rules bind every grade:**
 
 1. **A verdict on a crude version of an idea is not a verdict on the idea**
    (doctrine: the Entropy section of `helm/doctrine.md`). EXPERIMENT probes
@@ -125,6 +125,15 @@ grades, each with its bar, and no hedged middle states -- "maybe" and
    found: falsified-by-twin-cycles, or ghost-admitting with no sign-site answer.
    The tag carries a named, checkable meaning; a blanket "sign-blind somewhere"
    is not a tag.
+3. **A duplicate disposition is a checkable implication.** Dispositioning a
+   result as covered -- "a stronger live fence already covers this" -- asserts
+   that the covering statement implies the discarded one. The disposition names
+   the implication's direction and its witness (which hypothesis of the
+   covering statement subsumes the discarded one's), or records
+   incomparability; a disposition that cannot say which is a claim surface and
+   grades as one. The two statements can be incomparable exactly where the
+   disposition looks cheapest -- a true theorem dies on that sentence left
+   unchecked.
 
 A surviving lead that runs to the kill files at full shape: when the graded
 evidence sketches an end-to-end path, the filing into the target claim's

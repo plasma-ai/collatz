@@ -101,6 +101,14 @@ stamp, and stop -- a loud no-op beats silent stock output. The step's specifics:
   exactly like the failed preflight above: write the summary naming the
   defective plan, labeled `No verified progress`, and stop -- a loud refusal of
   a broken brief beats invented scope.
+- **Sweep the corpus before deriving.** The plan's corpus sweep covers the
+  posed object; any NEW object you are about to derive mid-attack -- a bound,
+  an identity, a dichotomy the pose did not name -- gets the same sweep first,
+  under the plan-time clauses: whole-ladder scope (routes, leads, doors,
+  evidence indexes, never the ledger alone), the object not the claim id, its
+  formula-shape substitutions, both clocks, and object synonyms across area
+  dialects. On a hit, cite instead of derive -- a rigorous re-derivation of
+  something the corpus already carries ships nothing.
 - **Name the sign-site.** Honor the lens the plan prices: any claim bearing on
   the transfer must say where the +1 enters its pinch. An argument that never
   engages the sign-site is a sign-blind heuristic -- label it as one, never as a

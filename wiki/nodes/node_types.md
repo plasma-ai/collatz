@@ -180,17 +180,20 @@ scout.
 its priced iteration, per its PLAN's pricing table (fan-out + weave + EXPERIMENT
 \+ REVIEW + COMMIT). It is paced with `--sleep` (re-survey against fresh
 parent/sibling state), never `--interval`, and is NOT bounded by `--max-iters`;
-starting cadence is about 30min at branch level, scaled deeper. Its `--max-cost`
-is a whole-number tranche of fully priced iterations, so the scout never dies
-mid-grade; exhaustion and re-arming (in whole iterations, only against
-graded-and-consumed leads) are the parent's MANAGE events, per the crew MANAGE
-page. Size the scout's finish inside the wind-down window (the finish-window
-economics row of [[nodes/node_authoring|node_authoring]]): the parent fires
-`node finish` while the final iteration is still active, before the reserve
-exit. Scout spend is the tree's watch variable — governed by `--sleep` cadence
-times survey width. Its commit scope (config `scope`, `--scope` at init) covers
-`math` — the filing pen writes the target claims' `leads/` and `routes/` folders
-per [[anatomy]]'s ladder.
+the standing cadence is 45-minute paced sleep at every rank, step-timeouts at
+the ~2h manager-rank ceiling (sponsor-ruled: pacing is coverage-over-time — each
+survey lands on evolved fleet state — and tranche economics read per the paced
+cadence). Its `--max-cost` is a whole-number tranche of fully priced iterations,
+so the scout never dies mid-grade; exhaustion and re-arming (in whole
+iterations, only against graded-and-consumed leads) are the parent's MANAGE
+events, per the crew MANAGE page. Size the scout's finish inside the wind-down
+window (the finish-window economics row of
+[[nodes/node_authoring|node_authoring]]): the parent fires `node finish` while
+the final iteration is still active, before the reserve exit. Scout spend is the
+tree's watch variable — governed by `--sleep` cadence times survey width. Its
+commit scope (config `scope`, `--scope` at init) covers `math` — the filing pen
+writes the target claims' `leads/` and `routes/` folders per [[anatomy]]'s
+ladder.
 
 **NODE.md charge.** On top of the [[nodes/node_authoring|node_authoring]]
 skeleton, a scout's NODE.md names its target claims and charges two standing

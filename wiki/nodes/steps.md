@@ -180,6 +180,16 @@ a done problem) and reserve mode, whose law is the node seed's `RESERVE.md` —
 fractal's reserve mechanism; the `fractal` skill documents it — never a step
 file's.
 
+**Ordered signals are unconditional.** A signal an operator or commissioning
+directive orders — a DRAINED radio at drain, a closeout notice at finish, an
+escalation a seed's terms require — is an obligation of the ordered node
+regardless of its position in the tree: no template conditional, parent shape,
+or finish path variant excuses it, and a regenerated or hand-authored step file
+that reintroduces a conditional around an ordered signal is a defect graded as
+one. The operator's artifact verification — reading closeout commits for what
+the radio should have said — is the operator's fallback, never the sender's
+excuse.
+
 A reserve exit files under one protocol. The reserve window is a buffer, not a
 guarantee: children spend against the same ceiling while the wind-down runs, and
 the per-step leash can skip the steps behind the cut — so a seat winding down
@@ -263,6 +273,28 @@ big pose abandoned at the first plateau is the costliest cut of all — a platea
 is not a done-condition: a pose has stopped paying only when pushing past the
 flat proves it, never when the flat appears, and a run of bounded chores posed
 where a kill stands open is the same cut in slow motion.
+
+## Long jobs at step boundaries
+
+Background work does not survive its launcher: a session teardown kills the gate
+battery it was foregrounding, and an in-step workflow fan-out dies the moment
+the turn that launched it ends. Two laws carry every long job across those
+boundaries:
+
+- **The battery-runner recipe.** A long gate battery (a many-leg `test.sh` run,
+  a full evidence sweep) never rides the launching seat's foreground: run it
+  detached in its own tmux session, writing a status file beside its log as it
+  goes — per-leg verdict lines appended as each leg lands, a final ALL-GREEN or
+  the first failure as the last line — and the NEXT seat reads the status file
+  as the battery's record, re-running only what the file leaves undecided. A
+  battery killed mid-run then costs the remainder, never the whole pass, and no
+  seat holds a session open just to keep a battery alive.
+- **The hold-the-turn law.** An in-step fan-out (a workflow launched from inside
+  a seat) dies with the launching turn, so the seat that launches one HOLDS ITS
+  TURN until the fan-out returns — never ends the turn on a promise to collect
+  later. Work too long to hold a turn for goes to the battery-runner shape above
+  or to a spawned child, never to a backgrounded process the step boundary will
+  orphan.
 
 ## The literature license
 

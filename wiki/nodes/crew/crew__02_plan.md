@@ -174,6 +174,28 @@ published frontier, never a self-derived baseline. A rigorous re-derivation of
 a known result is a novelty miss; it ships nothing. Bespoke sub-lemmas of our
 own decomposition skip the survey.
 
+**Corpus sweep before any derivation.** When the pose aims at deriving an
+object -- a bound, an identity, a dichotomy, a census -- sweep the corpus for
+that object FIRST, record the sweep in the plan, and on a hit cite instead of
+derive: re-deriving what the corpus already carries ships nothing, and every
+recorded miss of this kind was findable before the spend. Five clauses fix the
+sweep's scope: (1) whole-ladder scope -- the object can live in a route's
+evidence index, so the sweep covers the target claim's whole ladder (routes,
+leads, doors, evidence indexes), never the ledger alone; (2) object, not claim
+id -- grep for the OBJECT (the quantity, its standing symbols, its standard
+names), never only the rows the plan cites; (3) formula shape, not only symbol
+name -- for any inequality or identity, enumerate the variable substitutions
+the corpus is known to use on that object and grep each (on the anchor stream
+the standing ones: `A = 3^d m <-> x_e+1`;
+`B = A + 2^g - 1 <-> 2^(d'+g) m' <-> 2^g(x_{r'}+1)`; mantissa `m` <-> value
+`x_r + 1 = 2^d m`) -- a sweep that has not tried the value-coordinate form of
+its object has not swept; (4) both clocks -- sweep the object's other-clock
+presentations (the corpus's standing clock pairs) before claiming corpus
+novelty; (5) object synonyms, not technique terms -- phrase the sweep in what
+the thing IS under each area's naming habits, never in the technique names the
+pose happens to use. The control is on the record: the same sweep, run before
+deriving at a finishing seat, turned a would-be derivation into a citation.
+
 **Decompose before doing -- decision spoken aloud.** If `$MAX_DEPTH`,
 `$MAX_CHILDREN`, and `$MAX_DESCENDANTS` are not `0`, evaluate whether the work
 ahead has separable parts that child nodes should own -- and write the decision

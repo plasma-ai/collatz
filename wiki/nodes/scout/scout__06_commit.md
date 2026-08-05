@@ -91,11 +91,16 @@ Then finish and commit:
    citing the directive. Absent such a directive, an empty requirements section
    never self-completes.
 
-   After finishing, if your parent is the user (root) node, post a brief
-   sign-off to them -- what you accomplished, the final state, and any decision
-   the user owns:
+   After finishing, post a brief sign-off to your parent -- what you
+   accomplished, the final state, and any decision the parent owns --
+   whatever your position in the tree:
    `fractal radio send "<summary>" --parent --subject="<subject>" --priority=<0-10>`.
-   Fire-and-forget; do not wait for a reply.
+   Fire-and-forget; do not wait for a reply. And an ORDERED signal -- a
+   DRAINED radio, a closeout notice, anything an operator or commissioning
+   directive requires at finish -- is an unconditional obligation: it fires
+   whatever the parent is, tree position never conditions it, and the
+   operator's artifact verification is the operator's fallback, never the
+   sender's excuse.
 
 2. Commit: `fractal commit "<short lowercase summary>"` -- this checks scope,
    lints, stages, commits, and pushes (unless `--local` was passed to

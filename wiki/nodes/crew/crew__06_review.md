@@ -153,7 +153,12 @@ Grade the pose too: a sub-problem satisfiable by anything is a token pose, a
 graded miss with a failed attack's standing; a result the published literature
 already holds, re-derived without noticing, grades the same way (the records
 carry the novelty facts); a suspiciously instant or empty "success" is a
-failure to investigate, never a result to book. Every line of work gets a
+failure to investigate, never a result to book. And a duplicate disposition is
+a checkable implication: discarding a result as "covered by a stronger live
+fence" asserts that the fence implies it -- name the implication's direction
+and its witness (which hypothesis of the covering statement subsumes the
+discarded one's) or record incomparability; a disposition that cannot say
+which is a claim surface and grades as one. Every line of work gets a
 verdict -- won, its pose's done-condition met and the product filed at its
 earned rung; continue, with the distance left to its kill and what blocks it;
 or dead per the door law above -- the steer MANAGE (when the node has one) and
@@ -229,7 +234,15 @@ run yields a different token. Compute it LAST: a token computed before a late
 write certifies a dead state and stales the review like a later edit. COMMIT
 re-runs the command AS RECORDED on your ledger entry -- byte-for-byte, from the
 worktree root, before the commit empties the surface it hashes -- and a
-mismatch, like a missing token, blocks the finish, never the commit.
+mismatch, like a missing token, blocks the finish, never the commit. One
+exemption keeps settled text from buying a whole extra lap: when this step's
+battery or session is killed EXTERNALLY mid-pass -- a teardown, a timeout,
+never a content defect -- the settled text does not need a new iteration to
+re-review it. The next seat holding the pen re-runs the battery and the
+fingerprint against the settled text in place and records BOTH fingerprints on
+the ledger entry -- the killed pass's token where one landed, and the fresh one
+-- with the kill named; the intent holds (no unreviewed bytes ship), only the
+ceremony lap is dropped.
 
 Spend in proportion to what the iteration produced: a clean win is audited,
 filed, and closed in paragraphs, not pages; a heavy or shaky product gets the
