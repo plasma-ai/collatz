@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T23:20:25Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads
@@ -66,6 +66,15 @@ is equivalent to Collatz.  Under the canonical normal form the
 certificate engine is the classical stopping-time reduction.  A
 coordinate vehicle, not a truth reduction.
 
+[[spine_potential/L315_reaching_one_iff_kills/leads/delta_partition_truth_cell/_index|delta_partition_truth_cell/]]: Tier-0 composition lead. Through the recorded weld nu_j = R_{N_j}
+(bridge_nu_integrality B1; L647's A1), the digit-forcing bridge's
+exact-delta partition carves K_A's truth cell: N1(2)'s
+super-critical kill proves K_A on every delta-super-critical
+eligible block word, so K_A is open on exactly the sub-critical
+residual. beta(N) -> infinity on w* is the single-word instance of
+K_A^{H1} up to a finite zero-strip; the (j,1) gap word and w*
+inhabit one open cell.
+
 [[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency/]]: Tier-0 conditional-sufficiency lead. K^s combines a two-fifths
 cyclic spread floor for affine carries modulo 2^p-3^k with
 geometric persistence of the tape seed's binary digits on DIV*. It
@@ -74,6 +83,15 @@ cylinder argument and L260/L315 at tier 2 give the candidate
 certificate K^s => K => Collatz. Repetition invariance attains a
 15/37 upper bound on any universal spread-floor constant; the
 universal floor and both strengthened prongs remain open.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/kc_corner_window_weld/_index|kc_corner_window_weld/]]: Cross-front weld, tier 0: K_C, the sufficiency ladder's shared cycle
+clause (= K_0), restricted to a cell (p,k) IS the corner_window
+door's no-integral-closure demand there — x_w = c_w/Delta is the
+composed shortcut fixed point, verified exactly through p <= 12. So
+G0's mechanism walls filter every universal K_C pose (the survivor
+spec transfers verbatim), and partial K_C theorems land at the
+one-defect novelty threshold: uniform in m, K unbounded. Pricing,
+not warrant.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/keyhole_coordinate_intrinsics/_index|keyhole_coordinate_intrinsics/]]: Tier-0 lead: what the tight keyhole coordinate is, intrinsically.
 Valid tight coordinate sequences are cut out of the raw product of
@@ -108,6 +126,15 @@ anchor (4,3) plus one high rung (A,1) pins the seed mod 2^A up to
 fixed finite reading family decides DIV* or H1. The coordinate is
 the rigidity leads' residue family, NOT L568's coset minimum.
 Equivalence, never reduction; tier 0.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/measure_discharges_lc_s/_index|measure_discharges_lc_s/]]: Open lead (cross-front composition, tier 0): L328's effective
+irrationality measure EIM(14.3, 360, 1) and its CF-denominator
+control pay both effective-irrationality-shaped holes on the
+keyhole surface -- (S) between consecutive convergents and
+all-scale (LC) for the pinned transport spine -- via the polynomial
+lift-count law Q < 1039 K^13.3, explicit thresholds plus exact
+finite prefixes; and supply the rigidity verify report's C3(d)
+citation. Consumption gated on a CV1 scoping ruling.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/tape_coordinate_spine/_index|tape_coordinate_spine/]]: Open lead (direction EQUIVALENT): the charter conjecture with no
 orbit quantifier anywhere. Every shell of L315's decomposition has

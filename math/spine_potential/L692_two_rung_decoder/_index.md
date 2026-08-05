@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L691]
 created: 2026-07-31T16:55:23Z
-updated: 2026-07-31T16:55:23Z
+updated: 2026-08-05T23:20:25Z
 ---
 
 # spine_potential/L692_two_rung_decoder
@@ -37,6 +37,12 @@ updated: 2026-07-31T16:55:23Z
 exhaustive two-rung partition at its stated heights across the full pinned
 spine list, the collision-mechanism rows, and both mutation audits failing
 closed.
+
+[[spine_potential/L692_two_rung_decoder/leads/_index|leads/]]: Leads of L692: the shared decoder kernel target — the single
+extension of KeyholeRigidityCore.lean that both the decoder
+roadmap box and the K_cmd chain's case analysis consume, with the
+tight-rung case split and the kernel-held residue clauses it
+wraps.
 
 ***
 

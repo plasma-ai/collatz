@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-08-05T21:00:58Z
+updated: 2026-08-05T23:20:25Z
 ---
 
 # spine_potential/L529_no_divergent_orbit/leads
@@ -89,6 +89,15 @@ sharper form, its type-III_1 reading belongs to the separate
 inverse-branch relation, and its rate probe is closed blind.
 Reopens only for an instrument that does not factor through the
 measure algebra.
+
+[[spine_potential/L529_no_divergent_orbit/leads/drifted_slice_score_floor/_index|drifted_slice_score_floor/]]: Lead: L609's running-maximum floor composed with the tape score
+dictionary forces max_{j<=i} delta_j >= gamma log2 i - C(n),
+gamma > 81/80, on every positive realizer of a drifted Sturmian
+word -- emptying the annex's just-summable bottom slice
+{limsup (max_{j<=i} delta_j)/log2 i < 81/80}. The greedy-tracker
+witness (ratio -> 2) survives: a strict narrowing, not a kill.
+First class-unrestricted tape-coordinate floor on this ground;
+improves SLOW-KILL's 200/199. Tier 0.
 
 [[spine_potential/L529_no_divergent_orbit/leads/dual_completion_demand_law/_index|dual_completion_demand_law/]]: Lead: four lanes' integrality demands are one normal form
 (small-representative avoidance on a 3^D-vs-2^H lattice) bridged by

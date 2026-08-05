@@ -9,12 +9,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-05T21:42:20Z
+updated: 2026-08-05T23:20:25Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
 
 [[spine_potential/L527_g1_tower_kill/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/alpha_log23_unimodular_equivalence/_index|alpha_log23_unimodular_equivalence/]]: Tier-0 lead: the transducer rotation alpha = 2 - log_(3/2)(2) is the
+image of lam = log2(3) under the integer Moebius map [[2,-3],[1,-1]]
+(det +1), so (Serret) their CF tails splice —
+alpha[3+k] = lam[5+k], certified for 100 terms. One
+Diophantine object serves three fronts: arm 1's alpha ladder, the
+cycles front's log2(3) continuant estate with its covering fence
+(transported verbatim), and the keyhole's dormant (S) site;
+p* + alpha = 1 prices a fourth constant. No measure is asserted.
 
 [[spine_potential/L527_g1_tower_kill/leads/anchor_chain_drop_forcing/_index|anchor_chain_drop_forcing/]]: The anchor-chain non-dropping run bound (candidate proof): DL-6's
 mechanism run on the Φ-anchor chain through the dictionary's empty
@@ -148,6 +157,14 @@ ceiling with the same cap, making the fence's SUBEXPONENTIAL
 hypothesis un-wideable. A re-parameterised W_dB mechanism; novelty
 owed. Positional only: closes nothing.
 
+[[spine_potential/L527_g1_tower_kill/leads/g1_function_field_fence/_index|g1_function_field_fence/]]: The G0 function-field fence transported to the S-unit alignment
+bridge's open G1 obligation: G1's ring-generic core transcribes
+(2 -> T, 3 -> 1+T, v_2 -> ord_T, height -> degree), and the char-2
+Frobenius preserves ND and term count while doubling ord and degree
+together — so a projectively-scaled Frobenius family threading one
+word's alignment set would falsify it and name G1's compulsory
+char-0 consumption. A proposed filter run, genuinely open both ways.
+
 [[spine_potential/L527_g1_tower_kill/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Dead lead, kept for its obstruction: no gap-financed H1 word sits
 below the kappa complexity slope -- unbounded zero-gaps beside H1's
 unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
@@ -156,6 +173,15 @@ constructions is empty and the unbounded-gap face of the multi-zero
 floor question resolves at floor 2, above the 19/10 single-zero
 floor. Reopens only for bounded-gap multi-zero shapes, which are a
 different idea. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/growing_depth_offset_window/_index|growing_depth_offset_window/]]: The G2-prime steady-drift conserved-offset machinery (that lead's
+Lemmas S/T/T-prime, Theorem W) is schedule-general on unit-gap
+words with all depths >= 2. On the ceil-3d/2 ray the tail factor
+2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into
+confinement to a shrinking 2-power window: near-integrality in the
+survivor's own Mahler-3/2 register. One effective external
+statement would pay g2p's effective-avoidance question and this
+ray together. Tier 0; 20-block exact driver green.
 
 [[spine_potential/L527_g1_tower_kill/leads/guarded_three_lift_system/_index|guarded_three_lift_system/]]: A finite pass-density lower operator for guarded reverse Collatz
 trees rooted at a residue class mod 3^k: three lifts keep the
@@ -262,6 +288,15 @@ sparse-confinement decoupling (H1 confines only pd times, published
 needs every step), yielding an explicit O(x^gamma) count of
 H1-prefix realizers — finitisation currency, an instrument ceiling,
 never the kill; bridge priced.
+
+[[spine_potential/L527_g1_tower_kill/leads/merged_immune_geography/_index|merged_immune_geography/]]: The wall's silence and the bridge's sub-critical immunity are one
+geography: delta-hat(r_J,d_J) + log2 Phi_J + log2 H_J lies in (-1,0]
+exactly, so wall silence with convergent H is delta-hat-immunity with
+explicit margins. The merged chart names the immune inhabitants --
+w*, w_R, both survivor rays, the theta-killed families, the escape
+strip, the super-linear silent region -- and two theorem-shaped
+fences realize the integral-currency demand. Tier 0 composition
+throughout.
 
 [[spine_potential/L527_g1_tower_kill/leads/naive_approximant_boundary/_index|naive_approximant_boundary/]]: The naive-approximant boundary on the exactly-linear ray, exact: the
 ray value is ν = −(1 + Θ_q(2q^{d₀}))/2 (q = 2/3); its partial sums
@@ -383,6 +418,15 @@ and one-sided saturation obstructions pin the missing guarded
 three-lift theorem, and the width identity plus freeze theorem
 re-pose it as a positive pass-density demand: the guarded tree
 freezes at the probed root. Tier 0.
+
+[[spine_potential/L527_g1_tower_kill/leads/shallow_run_supercritical_annex/_index|shallow_run_supercritical_annex/]]: Open lead: THEOREM E-U (uss_j0_unified_join, candidate) aimed at
+the digit-forcing bridge's open sub-critical region. It prices
+depth-2-run length against banked surplus, E'(j,r) = 3r − ρ_j — a
+scalar the region's four provably-empty archimedean instruments
+cannot see — and its certified family sits inside the region yet
+dies to E'. On the U-slice the open boundary sharpens to
+sub-critical AND limsup E' finite; the named survivors are
+untouched. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (factor complexity vs.
 K^A x log positional height at the appearance horizon x plus-lift
@@ -562,6 +606,15 @@ its exact zero (saturated) branch; and the pd-block chain dictionary
 S(r) − S(r') = 5J + s with exact bank identity and telescope, fenced
 to positive-demand terrain.
 
+[[spine_potential/L527_g1_tower_kill/leads/uss_j0_subcritical_boundary/_index|uss_j0_subcritical_boundary/]]: Cross-front join lead: the g2p sub-critical families — the
+(2+eps_j,1)/P5 family and THEOREM S's 362-block sparse witness —
+bound but never inhabit the sub-critical region (the digit-forcing
+branch's open sub-critical region): orbit-level disjointness
+kernel-held, word-level split by USS-J0's delta_min shells. On the
+unit-gap grammar U the two fronts' open obligations are one
+functional: Phi_j -> infinity iff beta(N) -> infinity. Tier-0
+composition; consumable only after TAIL TRANSPORT.
+
 [[spine_potential/L527_g1_tower_kill/leads/valuation_axis_ceiling/_index|valuation_axis_ceiling/]]: The abc ceiling of the valuation axis: full abc applied to THEOREM U's
 triple yields only a per-hop source-bank-level floor at constant one —
 the conjectural endpoint of the Baker/Yu/S-unit/subspace/gcd axis,
@@ -571,6 +624,14 @@ calibrations, never the kill; the missing foreign object is a
 single-orbit recurrence statement no published field prices. Carries
 the graded foreign-sweep record.
 
+[[spine_potential/L527_g1_tower_kill/leads/virtual_lock_delta_dedup/_index|virtual_lock_delta_dedup/]]: The demand law's virtual LOCK criterion and THEOREM R2's exact-delta
+kill are one theorem: x-hat_J = P_{r_J}(1+S_{r_J}) = Lambda_{r_J}/2^{r_J},
+so -delta(r_J,d_J) = d_J - floor(log2 x-hat_J) and the firing predicates
+coincide, both concluding nu(v) not in Z_{>=0} (TIF*'s need). Dedup of
+record with a free rate upgrade on H1^DIV* (N1(2)'s beta floor) and a
+channel relabeling: the LOCK is natively exact-delta; delta-hat is only
+its slope. Tier-0 composition; nothing closes L527.
+
 [[spine_potential/L527_g1_tower_kill/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
 g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
 THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
@@ -578,6 +639,15 @@ archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
 killing the reading that positive H1 structural laws composed
 against size-rent bookkeeping contradict. Rent constant exactly 8.
 Valuation-exact/bit-level compositions are explicitly NOT killed.
+
+[[spine_potential/L527_g1_tower_kill/leads/wedge_interior_height_kill/_index|wedge_interior_height_kill/]]: The block-height CRITERION's H-convergence form, read through
+Stolz-Cesaro on geometric-type interior schedules, closes THEOREM
+R2's conjectured wedge-wide kill on the kill side of the whole open
+wedge interior (nu not in Q, strictly stronger than R2's predicate)
+and discharges obligation (ii) by the display
+delta - deltahat = log2(1+S_t) + O(1) plus the corridor's
+deposit-sum domination. Obligation (i), the interior pd inventory,
+alone remains. Tier-0 composition; attained limits only.
 
 [[spine_potential/L527_g1_tower_kill/leads/weld_deficit_certificate/_index|weld_deficit_certificate/]]: The complete finite suffix-record certificate for the two-post-tape
 weld demand (candidate proof), correcting the non-complete
