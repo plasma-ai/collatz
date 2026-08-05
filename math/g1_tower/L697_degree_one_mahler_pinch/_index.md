@@ -88,6 +88,11 @@ the quantified irrationality conclusion rests on the proof.
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
 the digit-forcing door's own chain. No novelty or priority claim is made.
+Prior-art relations for the whole W/P1/K/NT package are recorded in
+[[g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
+section; this lemma's Pade-plus-two-completion scheme is standard at
+instrument level (nearest: Bugeaud-Yao 2017 and the p-adic q-series
+literature), with no exact statement match located.
 
 ## Roadmap
 

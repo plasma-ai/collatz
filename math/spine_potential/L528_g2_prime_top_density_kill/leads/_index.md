@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-08-05T21:00:58Z
+updated: 2026-08-05T23:20:25Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads
@@ -274,6 +274,15 @@ ledger series, and a pd-anchor set of density zero. So the cofinal
 bounded-clearance inventory forces no density law even on the
 kill(FD) face -- the one face L528 must cross. Escape needs the
 mantissa: all gaps are one, so L579(iv) forces an unbounded bank.
+
+[[spine_potential/L528_g2_prime_top_density_kill/leads/occupancy_vacuity_currency/_index|occupancy_vacuity_currency/]]: Informative failure: the AFS occupancy calculus (L607-L609) is
+provably slack on the g2p sub-critical families — a hypothetical U
+realizer diverges at a word-forced geometric rate, so every
+absolute occupancy budget holds with unbounded slack. Positive
+fragment: the currency identity Delta(N_j) = rho_j·log_{3/2}2 +
+O_n(1) — the immunity scalar IS the terminal-carry deficit. The
+miss lands on the mantissa channel, fenced at both named walls.
+Tier 0; driver posed.
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/parity_transfer_law/_index|parity_transfer_law/]]: Lead (Tier 0, author-recorded): the exact canonical-representative
 parity transfer law on the gap-one depth-{1,2} corner -- the next

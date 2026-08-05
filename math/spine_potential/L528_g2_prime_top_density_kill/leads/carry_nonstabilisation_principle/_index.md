@@ -506,6 +506,27 @@ stated corner is not binding:** `log_2` of the bound is
 the height budget is `log_2 S < (14 − log_2 243)·d = 6.0752…·d`, so heights
 may grow like `2^{cd}` for any `c < 6.0752` and the instance still closes.
 
+**Prior art (the criterion's shape, recorded).** The criterion is a
+published shape, not a new one: Theorem 3.1's proof in the held
+Bugeaud–Yao manuscript (`library/diophantine/rational_approximation`) runs
+the same mechanism end to end — a Padé remainder whose p-adic value is
+computed exactly by leading-term domination under a nonvanishing
+certificate (their (3.3)–(3.4)), archimedean control by plain integer
+sizes on the cleared values ((3.6), (3.8)), and the order-versus-height
+sandwich feeding their exclusion Lemma 2.1 — and the Remark after it
+carries the same trade at rational arguments `r p^w/s`: its size condition
+`max{r p^w, s} < p^{2w}` reads `243 < 2^{14}` at `(p, w, s) = (2, 7, 243)`
+— the height budget `(14 − log_2 243)·d` above in per-degree form — and
+its exponent figure is the `2.3044…` quoted below. Corpus-specific is only the packaging: raw Padé
+degree `d → ∞` at the fixed point with no Mahler iteration, which forces
+the explicit degree-by-degree certificate `v_2(r_R) ≤ 6` — checked
+computationally where the published route consumes Hankel-nonvanishing
+theorems, the recognized bottleneck for such use (Bugeaud, *On the
+rational approximation to p-adic Thue–Morse numbers*, arXiv:2110.01855) —
+and the weaker Liouville-form conclusion by the standard nonzero-integer
+pinch; the "no imported theorem" phrasing below records logical
+self-containment, not method novelty.
+
 **Measured, exact (evidence: `evidence/pade_2adic_bound/main.py`, stdlib
 only, no float in any inequality).** The primitive integer `[d/d]` Padé
 denominators of `T_{pf}` for `d = 1…110`: order conditions re-checked
@@ -522,6 +543,21 @@ sixth used). Hence, unconditionally and with no imported theorem
 > remainder additionally supplies `α^R` and the figure improves to
 > `q > 2^{805}`; the page's instance needs only the 2-adic reading, so
 > `2^{617}` is the operative certified bound.
+
+**Prior art (the partial, recorded).** The `2^{617}` statement itself has
+no literature hit; its genre is established art. Certified finite sweeps
+of approximation data yielding unconditional "if rational, then the
+height exceeds B" bounds are classical via continued-fraction convergents
+— Brent, *Computation of the regular continued fraction for Euler's
+constant*, Math. Comp. 31 (1977): if `γ` or `e^γ` equals `P/Q` then
+`|Q| > 10^{10000}`; Brent–McMillan, *Some new algorithms for
+high-precision computation of Euler's constant*, Math. Comp. 34 (1980)
+305–312, raising the figure to `10^{15000}` — with no located instance
+instrumented by Padé forms carrying p-adic valuation certificates. And
+the conclusion is strictly subsumed by the close recorded next:
+transcendence of `T_{pf}(128/243)` in `Q_2` retires the height bound, so
+the partial's standing value is methodological (the instrument
+combination and its exact certificates), not the number.
 
 **Prior art (the shorter route, recorded).** The value is a `Q`-affine image
 of a published object: with `u` the regular-paperfolding 0/1 code of
@@ -552,11 +588,15 @@ composed through the proved affine transfer, **the open instance above is
 closed by published prior art**: `T_{pf}(128/243)` is transcendental in
 `Q_2`, so `#supp_2 ν(W_{ε*}) = ∞` and `Φ_j(W_{ε*}) → ∞`. Honest rungs
 carried with the close: the citation read is author-recorded; the Remark's
-transcendence clause rides Wang–Xu [WX06, p. 464] — the same Wang 2006
-primary source the corpus already carries as a binding prior-art debt —
-and its μ clause is stated with verification omitted ("slightly technical,
-but direct and routine"), the same conditional standing
-`moved_corner_residue_pincer` records for its own instance.
+transcendence clause rides Wang–Xu [WX06, p. 464] — Adv. Math. (China) 35
+(2006) 463–475, not held; the library card carries its acquisition
+standing, and a DISTINCT Wang solo paper (Acta Math. Sin. Engl. Ser. 22
+(2006) 187–194, obtainable, its Theorem 1 stated in full in a signed
+zbMATH review) is a candidate alternative discharge for the same
+transcendence leg, unread — and its μ clause is stated with verification
+omitted ("slightly technical, but direct and routine"), the same
+conditional standing `moved_corner_residue_pincer` records for its own
+instance.
 
 **The door-shaped pose, discharged:** step (i) — read the Remark and
 check its hypotheses admit `(2, 7, 1, 243)` for `G_{0,2}` — has run and

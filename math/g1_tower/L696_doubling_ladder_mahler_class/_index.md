@@ -122,6 +122,12 @@ theorem rests on the proof.
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
 the digit-forcing door's own chain. The two drivers are preserved
 byte-for-byte from the filed lead. No novelty or priority claim is made.
+Prior-art relations for the whole W/P1/K/NT package are recorded in
+[[g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
+section; for this row's word-to-seed half the nearest located art computes
+suggestive examples without proof (Lopez-Stoll, Integers 9 (2009)), and no
+published proven instance of an explicit aperiodic parity word with
+irrational 2-adic seed is located.
 
 ## Known consumers
 

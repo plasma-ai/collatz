@@ -78,8 +78,29 @@ irrationality-exponent bound, not to transcendence; the consuming cards'
 hypothesis sets list it anyway (a harmless superset — it holds at
 243 < 2^14). Dependency caution: both the Remark's transcendence clause
 and Theorem 3.1's own proof lean on Wang-Xu [WX06, p. 464] for the final
-Mahler-method transcendence step — the corpus's recorded Wang 2006
-prior-art debt covers exactly that leg.
+Mahler-method transcendence step — the read of that source is a binding
+prior-art debt (name caution: WX06 is Wang Tian-qin AND Xu Guang-shan,
+Adv. Math. (China); a DISTINCT Wang solo paper, Acta Math. Sin. Engl.
+Ser. 22 (2006) 187-194, Zbl 1110.11022, DOI 10.1007/s10114-005-0534-4,
+is obtainable, its Theorem 1 stated in full in Bundschuh's signed zbMATH
+review, and stands as a candidate ALTERNATIVE discharge for the same
+transcendence leg — two papers, two debts, never conflated).
+Acquisition standing for the WX06 debt: the primary text — Wang Tian-qin and Xu Guang-shan, *p-adic
+transcendence measures for the values of functions satisfying algebraic
+functional equation of Mahler type*, Adv. Math. (China) 35 (2006), no. 4,
+463-475; Zbl 1482.11142, MR2289669 — is not held and is unobtained
+through open channels: zbMATH Open (the record is a one-line summary, no
+statement) and its author-works mapping, MathSciNet's public tools (a
+signed review by Damien Roy exists, subscription-gated), the journal's
+own archive (the article record exists; 2006 full texts are not
+digitized) and its web captures (none for 2006), and CN-database mirrors
+(paywalled or geo-blocked). The citation chain is bibliographically
+verified: WX06 is a zbMATH-indexed entry of the published Bugeaud-Yao
+reference list, Bugeaud-Yao is its sole indexed citing work, and both
+in-text leans at [WX06, p. 464] are exactly the consumed step — what
+stays open is the statement read, not the chain. Acquisition path: a
+library pull of Adv. Math. (China) 35 (2006) 463-475 (ISSN 1000-0917;
+the article spans issue-internal pages 81-93 of vol. 35, no. 4).
 
 ### zudilin_2007_three_halves_power_bound.pdf
 

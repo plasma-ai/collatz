@@ -90,6 +90,11 @@ stated grid; it does not replace the quantified proof.
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
 the digit-forcing door's own chain. No novelty or priority claim is made.
+Prior-art relations for the whole W/P1/K/NT package are recorded in
+[[g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
+section; growth-threshold comparisons of the `3^k`-versus-`2^(k+1)` flavor
+are ubiquitous in the cycle literature, with no located match for the
+exact-deficit statement -- a shape-level relation only.
 
 ## Roadmap
 

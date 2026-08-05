@@ -254,6 +254,31 @@ disprove Theorem 1, and the manuscript's open problem (p.3) is untouched:
 `evidence/lemma24_statement_refutation.py` exits 0 with
 `ALL LEMMA-24 REFUTATION CHECKS PASS`.
 
+**Prior art for the head-graft witness (recorded).**  The technique is
+novel-so-far; every ingredient is classical.  The cycle head's algebra is
+the classical word-to-periodic-point correspondence — every finite 0-1
+word has a unique `T`-periodic point in `Q_odd` with that parity sequence,
+of exactly the `phi(u)/(2^n - 3^h)` denominator shape: Böhm–Sontacchi
+(1978); Lagarias, *The set of rational cycles for the 3x+1 problem*, Acta
+Arith. 56 (1990), p. 36 — which the manuscript's own Lemma 12 restates.
+Word-parameterized rational cycles as deliberately constructed extremal
+witnesses are Halbeisen–Hungerbühler, *Optimal bounds for the length of
+rational Collatz cycles*, Acta Arith. 78 (1997) 227–239.  The composition
+is unlocated: no instance in the swept record of an aperiodic word whose
+convergent real `Phi`-series takes a rational — indeed purely cyclic —
+value, nor of such a graft refuting a lemma under both of its printed
+conventions.  Search scope: web and arXiv sweeps including the exact
+value `2660/473`, the manuscript's citation record (zero indexed citing
+works, so no published commentary or refutation of it exists to be
+found), the rational-cycle catalogs (Böhm–Sontacchi; Lagarias 1990;
+Halbeisen–Hungerbühler; Simons–de Weger), and the conjugacy-side
+neighbours (Yazinski, arXiv:1102.5547; Rozier, arXiv:1805.00133);
+MathSciNet is authentication-walled.  The absence of a prior refutation
+is warranted by obscurity, not depth — the target manuscript is
+unpublished and uncited — so the technique's external worth rides on the
+standalone interest of the real-series non-injectivity across the
+periodic/aperiodic divide, not on priority over the manuscript.
+
 **Reopen only on** (1) a proof that `Φ_ℝ(v) ∈ Q_odd` forces `v` to be the
 parity vector of `Φ_ℝ(v)` under hypotheses that exclude the T15 witness
 family (the threshold words and their cycle-grafted extensions) — the

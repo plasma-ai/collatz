@@ -125,6 +125,103 @@ the digit-forcing door's own chain. No novelty or priority claim is made. In
 particular, the general-`L` construction and place bookkeeping remain explicit
 refutation targets rather than externally verified facts.
 
+## Prior art
+
+The recorded relations for the whole W/P1/K/NT package live here; the
+statement fences above already decline novelty, and these notes are the
+record those fences anticipate. Nothing below changes any standing.
+
+- **Nearest published neighbour (adjacent technique, same shape at a
+  different point set).** Bugeaud and Yao, *Hankel determinants, Pade
+  approximations, and irrationality exponents for p-adic numbers*, Ann.
+  Mat. Pura Appl. 196 (2017) 929-946 (held at
+  [[library/diophantine/rational_approximation/_index|the library's
+  rational-approximation shelf]]) treats this theorem's grammar
+  generalized -- integer-coefficient `f(z)=A(z)/B(z)+(C(z)/D(z))f(z^d)`,
+  of which `H=P+cH(x^s)` is the constant-coefficient case -- evaluated
+  p-adically through Pade pinches, with stronger conclusions
+  (transcendence, irrationality exponent 2), but only at points `b=p^w`.
+  At such points no odd-denominator/height trade-off arises, so nothing
+  like this row's `2>log_2(3)` two-completion certificate at the rational
+  non-integer `q=2^D/3^D` appears there; their Theorem 4.6 handles an
+  inhomogeneous Stern equation of the same shape as L697's `H_g`. The
+  archimedean twin of the genre -- the same grammar at real points `1/b`
+  with the same diagonal order-versus-degree ratio near 2 -- is Bugeaud,
+  Han, Wen and Yao, *Hankel determinants, Pade approximations, and
+  irrationality exponents*, Int. Math. Res. Not. 2016, no. 5, 1467-1496.
+
+- **The archimedean analogue of NT is classical (covers a different
+  completion).** For an M-function `f` over a number field `k` and
+  algebraic `alpha` with `0<|alpha|<1`, not a pole, `f(alpha)` is
+  transcendental or lies in `k(alpha)`, with a decision algorithm:
+  Nishioka, *Mahler Functions and Transcendence*, Springer LNM 1631
+  (1996); Philippon, J. Lond. Math. Soc. (2015); Adamczewski-Faverjon,
+  as Theorem 6.3 of Adamczewski's survey *Mahler's method* (Doc. Math.,
+  Mahler Selecta). The complex-value analogue of THEOREM NT is fully
+  subsumed by these. The statement here is fenced against that reading --
+  the value is 2-adic and is never identified with a real sum -- so the
+  classical theorems do not cover it; they bound its novelty envelope to
+  the 2-adic completion at `q=2^D/3^D`, where the exact odd-denominator
+  clearing, the `2>log_2(3)` two-completion certificate, and the uniform
+  pinch-ratio bound over the genre are not found in print.
+
+- **UNRESOLVED coverage risk for NT's value conclusion.** Wang Tian-qin
+  and Xu Guang-shan, *p-adic transcendence measures for the values of
+  functions satisfying algebraic functional equation of Mahler type*,
+  Adv. Math. (China) 35 (2006) 463-475, is the source Bugeaud-Yao cite
+  ([WX06, p. 464]) for the final p-adic Mahler-value transcendence step.
+  If its point scope is general algebraic `alpha` in `C_p` with
+  `0<|alpha|_p<1` (the standard form), then `q=(2/3)^D` is in scope and
+  NT's value conclusion is a weak special case of a published
+  transcendence theorem. The primary text is not held and its statement
+  is not publicly inspectable; the coverage question is UNRESOLVED
+  pending that text, and no novelty language may attach to NT before the
+  read. The acquisition standing lives on the library's Bugeaud-Yao card.
+
+- **Misattribution guard.** Mahler, *Uber transzendente P-adische
+  Zahlen*, Compositio Math. 2 (1935) 259-275 -- the obvious citation
+  guess for a p-adic Mahler method -- is not one: it is the p-adic
+  Gelfond method for `log alpha/log beta` at algebraic p-adic points near
+  1, not a p-adic analogue of Mahler's `f(z^n)` method, and covers
+  nothing in this genre. Its Satz 1, a p-adic Liouville-type polynomial
+  lower bound, is the classical ancestor of the two-completion pinch
+  L697 instantiates.
+
+- **Per component.** L697: instrument-level standard -- the p-adic
+  q-series literature proves irrationality and exponents by the identical
+  scheme (Pade-type approximations, exact denominator clearing, p-adic
+  valuation against rational height; e.g. Matala-aho, J. Number Theory 45
+  (1993) 215-227), though never for the operator `x -> x^s` at
+  `q=2^D/3^D`; no exact statement match is located. L696: the package's
+  strongest novel-so-far face -- in the Bernstein-Lagarias conjugacy
+  frame (Canad. J. Math. 48 (1996)) the proved direction is
+  eventually-periodic parity word implies rational seed, the converse is
+  the open periodicity conjecture, and the nearest art, Lopez and Stoll,
+  *The 3x+1 conjugacy map over a Sturmian word*, Integers 9 (2009) A13,
+  141-162, computes suggestive examples without proof (Lagarias, *The
+  3x+1 problem: an annotated bibliography II*, arXiv:math/0608208, entry
+  67, records the question as open); no published proven instance of an
+  explicit aperiodic parity word with irrational 2-adic seed is located.
+  L698: `3^k`-versus-`2^(k+1)` growth-threshold comparisons on parity-run
+  structure are ubiquitous in the cycle and stopping-time literature
+  (Terras 1976; Steiner 1977; Simons-de Weger), and no statement matching
+  PROPOSITION K's exact-deficit threshold is located -- the relation is
+  shape-level only, and the row is bookkeeping, not a novelty asset.
+
+- **Search scope.** These relations rest on general web search; arXiv
+  full texts (the Int. Math. Res. Not. paper, the Bugeaud-Yao manuscript,
+  Adamczewski's survey, Lagarias's annotated bibliography); the original
+  Mahler 1935 text (NUMDAM); and sweeps of the p-adic Mahler-method,
+  p-adic q-series, conjugacy/parity-vector, and Collatz
+  functional-equation literatures -- the nearest art applying Mahler
+  operators to Collatz is Berg-Meinardus, *Functional equations connected
+  with the Collatz problem*, Results Math. 25 (1994), where the unknown
+  is a generating function and no p-adic value statement appears; no
+  Collatz/Mahler-value crossover is located anywhere swept. Not
+  inspectable through those channels: zbMATH review pages, MathSciNet,
+  the Wang-Xu primary text, and Nishioka LNM 1631 beyond its table of
+  contents.
+
 ## Threshold sharpness (the sub-threshold witness)
 
 The valuation sentence's threshold `Ds^n > v_2(r)` is necessary, not a
