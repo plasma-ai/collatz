@@ -101,6 +101,7 @@ def lint_references(root: PathLike) -> LintReport:
     issues.extend(_lint_wikilinks(root))
     issues.extend(_lint_generated(root))
     issues.extend(_lint_ladder(root))
+    issues.extend(_lint_depends_on(root))
     manifest_issues, manifest_notes = _lint_lean_manifest(root)
     issues.extend(manifest_issues)
     notes.extend(manifest_notes)
@@ -306,6 +307,37 @@ def _entry_status(index: pathlib.Path) -> Optional[str]:
     if not frontmatter:
         return None
     return format.read_frontmatter_field(frontmatter, 'status')
+
+
+def _lint_depends_on(root: pathlib.Path) -> list[str]:
+    """Check that every ``depends_on`` id names an existing claim.
+
+    The frontmatter graph is an index into the corpus: an edge naming
+    a claim that does not exist books exposure against nothing and is
+    unreachable by any blast-radius sweep. Scan failures are the
+    ledger check's to report, never doubled here.
+    """
+    # a repository without a math tree has no dependency graph
+    math_root = root / MATH_DIR
+    if not math_root.is_dir():
+        return []
+    # scan the claims (scan failures already surface via the ledger check)
+    try:
+        claims = tools.core.ledger.scan_claims(math_root)
+    except (ValueError, FileNotFoundError):
+        return []
+    # every declared edge resolves to an existing claim id
+    ids = {f'L{claim.id}' for claim in claims}
+    issues = []
+    for claim in claims:
+        for dep in claim.depends_on:
+            if dep not in ids:
+                issues.append(
+                    f'{MATH_DIR}/{claim.path}/{CLAIM_INDEX}:1: depends_on'
+                    f' names no existing claim ({dep})'
+                )
+    # return the findings
+    return issues
 
 
 def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:

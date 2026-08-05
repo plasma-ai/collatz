@@ -16,6 +16,7 @@ __all__ = [
     'test_clean_repository_lints_clean_with_skip_notes',
     'test_machine_local_references_are_findings_in_tracked_files',
     'test_machine_local_sweep_exempts_estates_and_helm',
+    'test_depends_on_ids_must_name_existing_claims',
     'test_broken_and_absolute_references_are_findings',
     'test_code_blocks_and_external_targets_never_count',
     'test_dangling_wikilinks_are_findings',
@@ -386,8 +387,9 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
         (['L1'], ['L1'], None),
         # an undisclosed kernel dependency is a finding naming both ends
         ([], ['L1'], 'kernel dependency L1'),
-        # the page may disclose more than the kernel graph records
-        (['L1', 'L9'], ['L1'], None),
+        # the page may disclose more (existing) claims than the kernel
+        # graph records
+        (['L1', 'L3'], ['L1'], None),
         # a row without recorded dependencies gates nothing
         ([], [], None),
     ],
@@ -399,7 +401,9 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
     issue: str | None,
 ) -> None:
     """Test that manifest-recorded kernel dependencies appear in depends_on."""
-    # two proved claims; L2's kernel proof consumes L1 per the manifest
+    # two proved claims (plus a third for over-disclosure); L2's kernel
+    # proof consumes L1 per the manifest
+    write_claim(tmp_path / 'math', 'wall', 3, 'third')
     write_claim(
         tmp_path / 'math', 'wall', 1, 'first',
         status='proved', lean='Collatz.L1.claim',
@@ -607,3 +611,17 @@ def test_machine_local_sweep_exempts_estates_and_helm(
     assert not any('chart.md' in i for i in report.issues)
     assert not any('NODE.md' in i for i in report.issues)
     assert any('machine-local sweep exempts' in n for n in report.notes)
+
+
+def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
+    """Test that a depends_on edge naming no existing claim is a finding."""
+    write_claim(
+        repo / 'math', 'wall', 2, 'second', depends_on=['L1', 'L999']
+    )
+    write_ledger(repo / 'math')
+    report = lint_references(repo)
+    assert any(
+        'depends_on names no existing claim (L999)' in issue
+        for issue in report.issues
+    ), report.issues
+    assert not any('(L1)' in issue for issue in report.issues)

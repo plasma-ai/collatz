@@ -51,8 +51,8 @@ identity; the folder is a view). One disclosed exception: vocabulary
 landings — proved cards whose kernel scope is narrower than their
 statements land their disclosed fragments as plain
 `namespace Collatz` decls with no triple and no manifest claim
-surface (in the Wall area, L224; see
-`wiki/lean_wall_layout.md`). The triple:
+surface (L224 in the Wall area, the L393 and L581 fragment landings
+in G2Divergence; see `wiki/lean_wall_layout.md`). The triple:
 
 - `def Collatz.L<id>.statement : Prop` — always present; the one
   semantic anchor. Multi-part statements are conjunctions of *named*
@@ -70,7 +70,10 @@ pretty-print — never a proof file.
 Layout: one area directory per `math/` area (CamelCase of the stem),
 one claim folder per lean-bearing wiki claim
 (`Collatz/<Area>/L<id>_<CamelSlug>/` with `Statement.lean`,
-`Proof.lean` when proved, `Fidelity.lean`, extra leaves free). Shared
+`Proof.lean` when proved, `Fidelity.lean` once the claim's
+statement-fidelity pins have landed — the fidelity audit's product,
+honestly absent until that audit runs (statement-only shells and
+fragment landings may never carry one) — extra leaves free). Shared
 vocabulary lives in plain `namespace Collatz` with mathlib naming
 conventions: `Collatz/Core/` corpus-wide (frozen; extending it is a
 corpus-level decision), area `Common.lean` when a third claim in the

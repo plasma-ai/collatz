@@ -63,7 +63,12 @@ else
 fi
 
 if [[ "$failed" -eq 0 ]]; then
-  echo "SELFTEST PASS"
+  # stamp the pass: the gate checks this digest against the audited
+  # surface (Audit/ source, toolchain + mathlib pins, harness,
+  # fixtures), so a bump that skips the self-test fails the gate
+  # instead of silently disarming a refusal
+  "$SCRIPT_DIR/selftest_digest.sh" > "$SCRIPT_DIR/selftest.stamp"
+  echo "SELFTEST PASS (stamp written)"
 else
   echo "SELFTEST FAIL"
 fi

@@ -12,8 +12,13 @@ silence), imports them into a fresh environment, and checks:
    artifacts (`Lean.ofReduceBool`, `Lean.trustCompiler`), and custom
    axioms fail anywhere. No roster, no opt-out, no silence.
 2. No foreign primitives: no `axiom` declarations, no `unsafe`
-   constants, no `@[implemented_by]` / `@[extern]` attributes in our
-   modules.
+   constants, no `opaque` constants, no `partial def`s, no
+   `@[implemented_by]` / `@[extern]` attributes in our modules -- an
+   opaque or partial constant is a hole the kernel never fills, so a
+   statement riding one is unfalsifiable while green. And no
+   metaprogramming: no constant in `Collatz/` may reference the
+   `Lean.*` compiler API in its signature or body (the math library
+   contains zero metaprogramming; the README's law, enforced here).
 3. Claim-surface shape: every `Collatz.L<id>.*` namespace has a
    `statement : Prop`; a `claim` must have type syntactically
    `Collatz.L<id>.statement`; a `refutation` must have type
@@ -47,6 +52,14 @@ open Lean
 /-- The axioms of classical mathlib -- the only axioms any constant in
 the corpus may reach. -/
 def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+
+/-- Proof-term support under `Lean.*` that is proved lemmas and data,
+not compiler API: `omega`, `grind`, and `ac_rfl` emit auxiliary proof
+terms referencing these namespaces, and every structure's generated
+`injEq` lemma rides `Lean.injEq_helper`. Everything else under
+`Lean.*` is metaprogramming and refused in `Collatz/`. -/
+def metaExemptPrefixes : List Name :=
+  [`Lean.Omega, `Lean.Grind, `Lean.RArray, `Lean.Data.AC, `Lean.injEq_helper]
 
 /-- Pinned pretty-printer options for the manifest's statement
 rendering (recorded in the manifest itself; churn at toolchain bumps
@@ -190,10 +203,43 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
       failures := failures.push s!"{constName} ({modName}): is an axiom"
     if cinfo.isUnsafe then
       failures := failures.push s!"{constName} ({modName}): unsafe constant"
+    -- a `partial def f` presents as an opaque `f` plus a
+    -- partial-safety `f._unsafe_rec`; a plain `opaque` has no helper
+    if cinfo matches .opaqueInfo _ then
+      if env.contains (Name.mkStr constName "_unsafe_rec") then
+        failures := failures.push s!"{constName} ({modName}): partial def"
+      else
+        failures := failures.push s!"{constName} ({modName}): opaque constant"
+    if let .defnInfo defn := cinfo then
+      if defn.safety matches .partial then
+        -- a TOTAL def's compiler-generated `._unsafe_rec` execution
+        -- helper is partial-safety by construction and never
+        -- kernel-relevant; every other partial-safety def is refused
+        let compilerHelper :=
+          if let .str parent "_unsafe_rec" := constName then
+            if let some (.defnInfo parentDefn) := env.find? parent then
+              parentDefn.safety matches .safe
+            else
+              false
+          else
+            false
+        unless compilerHelper do
+          failures := failures.push s!"{constName} ({modName}): partial def"
     if (Compiler.getImplementedBy? env constName).isSome then
       failures := failures.push s!"{constName} ({modName}): has @[implemented_by]"
     if (getExternAttrData? env constName).isSome then
       failures := failures.push s!"{constName} ({modName}): has @[extern]"
+    -- no metaprogramming in the math library: a constant whose
+    -- signature or body reaches the `Lean.*` compiler API is a
+    -- syntax/elaboration extension, never mathematics. Tactic-support
+    -- namespaces under `Lean.*` whose contents are proved lemmas and
+    -- data (referenced by `omega`/`grind` proof terms) are exempt.
+    let metaRefs := cinfo.getUsedConstantsAsSet.toArray.filter fun n =>
+      n.getRoot == `Lean && !metaExemptPrefixes.any (·.isPrefixOf n)
+    unless metaRefs.isEmpty do
+      failures := failures.push
+        s!"{constName} ({modName}): metaprogramming (references \
+          {metaRefs.toList} in the Lean.* compiler API)"
   -- check 3: the claim surface
   let mut claimDecls : Std.HashMap Nat (Array (Name × Name)) := {}
   for (constName, modName) in ours do
@@ -284,6 +330,44 @@ def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=
 
 def manifestPath : System.FilePath := "Manifest.json"
 
+/-- Per-claim rows of a manifest JSON, as `(id, compressed row)` pairs
+-- the locality surface for staleness diffs. -/
+def claimRowsOf (manifest : Json) : Array (String × String) :=
+  match manifest.getObjVal? "claims" with
+  | .ok (.arr rows) =>
+    rows.map fun row =>
+      let id := ((row.getObjVal? "id").toOption.bind (·.getStr?.toOption)).getD "?"
+      (id, row.compress)
+  | _ => #[]
+
+/-- Print per-claim locality for a stale manifest: which claim rows
+differ, which exist on only one side, and whether the drift is
+confined to the non-claim fields. -/
+def printManifestDiff (committed : String) (fresh : Json) : IO Unit := do
+  match Json.parse committed with
+  | .error _ =>
+    IO.println "  committed manifest unparseable -- whole-file drift"
+  | .ok old =>
+    let oldRows := claimRowsOf old
+    let newRows := claimRowsOf fresh
+    let mut localized := false
+    for (id, row) in newRows do
+      match oldRows.find? (·.1 == id) with
+      | none =>
+        IO.println s!"  claim {id}: missing from the committed manifest"
+        localized := true
+      | some (_, oldRow) =>
+        if oldRow != row then
+          IO.println s!"  claim {id}: row differs from the committed manifest"
+          localized := true
+    for (id, _) in oldRows do
+      if (newRows.find? (·.1 == id)).isNone then
+        IO.println s!"  claim {id}: committed row has no regenerated counterpart"
+        localized := true
+    unless localized do
+      IO.println "  claim rows identical -- a non-claim field moved \
+        (declarations, modules, or pp pins)"
+
 end Audit
 
 open Audit Lean in
@@ -328,6 +412,7 @@ unsafe def main (args : List String) : IO UInt32 := do
       let committed ← try IO.FS.readFile manifestPath catch _ => pure ""
       if committed != rendered then
         IO.println s!"FAIL {manifestPath} is stale (run `lake exe audit --emit`)"
+        printManifestDiff committed (manifestJson ourModules result)
         manifestFailure := true
   -- verdict
   let failed := !result.failures.isEmpty || manifestFailure
