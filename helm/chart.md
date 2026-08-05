@@ -517,18 +517,7 @@ tranche now.
     `math/g2_divergence/L568_coset_minimum_reduction/leads/zero_read_depth_persistence/_index.md`,
     and
     `math/g2_divergence/L568_coset_minimum_reduction/leads/near_critical_read_supply/_index.md`.
-14. **Machine-local path hygiene under `math/` — about $5 per page plus the
-    touched battery.** Pages under `math/` still carry other-world `.fractal/`
-    paths; regenerate the list with `grep -rl '\.fractal/' math/` (currently 54
-    files). Exact repair shape per page: a durable commit pin plus an adopted
-    `evidence/verify/` keeper path, with the node-memory path dropped — the
-    filed exemplar is `eventually_periodic_tif`'s `evidence/verify/` keeper. The
-    STEPCL and Lopez–Stoll-barrier pages (`ladder_step_closure`,
-    `gap_b_parity_bit_event`) already carry adopted in-tree keepers, so no strip
-    risk; the remaining pages sit at other fronts' pens. This chart's own
-    artifact-location rows also cite `.fractal/` paths; those are the captain's
-    pen, not a front's.
-15. **Four kernel fidelity audits — one non-author whole-statement audit per
+14. **Four kernel fidelity audits — one non-author whole-statement audit per
     landed kernel product; shape recorded, no price on file.** Each converts a
     landed kernel product into (or toward) tier 2. (1) L325: kernel triple plus
     pin landed, ledger row `proved | 1 | Collatz.L325.claim` — one audit from

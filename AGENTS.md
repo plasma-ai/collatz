@@ -65,8 +65,9 @@ ledger) and the area chapters. The node canon for campaigns is `wiki/nodes/`.
    `lean/Manifest.json`, index link rows — fix the source, regenerate.
 6. **Gates before commits.** Wiki roots: `wiki update` + `wiki lint` clean.
    Lean: `lake build` + `lake exe audit --check` green. Tools: pytest green.
-   Everything: `tools ledger --check` and `tools reflint` clean. Pre-commit
-   clean outside `math/` and `lean/`.
+   Everything: `tools ledger --check`, `tools reflint`, and `tools display-gate`
+   clean. Pre-commit clean outside `math/` and `lean/`. One command runs the
+   whole battery: `tools gate`.
 7. **Claim ids** are `L<n>`, immutable, never reused; new ids mint from
    captain-allocated blocks issued by radio (ledger lint enforces uniqueness).
 8. **No references to other worlds**: no machine-local paths, no session

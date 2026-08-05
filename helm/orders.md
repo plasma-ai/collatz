@@ -77,8 +77,9 @@ at the conjecture itself on the sponsor's go, under the crew canon of
     terms, a steward's commission-bounded EXECUTE included above the floor.
 09. **Gates.** `wiki update` + `wiki lint` clean on every wiki root; generated
     artifacts regenerate to an empty diff; `lake build` + axiom audit green in
-    `lean/`; `tools/` tests green; the reference linter clean; pre-commit clean
-    outside `math/` and `lean/`.
+    `lean/`; `tools/` tests green; the reference linter clean; the display gate
+    (`tools display-gate`) clean; pre-commit clean outside `math/` and `lean/`.
+    `tools gate` runs the whole battery as one command.
 10. **Claim ids.** Every genuine claim carries an L-id (bare slugs are
     ledger-invisible and forbidden). New ids mint from captain-allocated blocks,
     issued by radio; the captain allocates a block by reading the live ledger

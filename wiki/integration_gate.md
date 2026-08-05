@@ -23,6 +23,25 @@ here rather than left to be discovered at the merge.
 The discipline is the same at every altitude. A lane manager merging its own
 sub-children screens them exactly as the integration branch screens the lane.
 
+## Integration cadence
+
+Merge debt is a standing hazard, not a style choice: branches that ride unmerged
+for days land under pressure, and the recorded merge casualties — stripped
+estates, silently dropped deletions, losses only the audit caught — cluster
+exactly at the big catch-up merges. The cadence is therefore ruled:
+
+- **Managers integrate their children at every iteration boundary.** A child
+  branch with new committed work is screened and merged at the parent's next
+  PREPARE, never batched for a later catch-up; an active child mid-iteration is
+  skipped by the merge law, not deferred by preference.
+- **Root merge-ups run every two days, or at every tier-2 or breakthrough event,
+  whichever comes first.** The event-triggered merge-up carries the breakthrough
+  into the shared tree while its verification context is warm; the
+  clock-triggered one keeps the debt small and the screens tractable.
+
+Every merge at every altitude passes the screen below; the cadence changes how
+often the screen runs, never what it checks.
+
 ## Screen-before-merge law
 
 Screening precedes the merge and any publication of the resulting integration
@@ -170,17 +189,17 @@ requires judgment before a new screen.
 
 ## Running it
 
-The screen's contract is this page; its runnable carrier is commissioned per
-campaign — an operator-authored script staged with the run's launch collateral
-until a `tools` subcommand ships (the standing ask is on the friction sheet),
-authored and validated before the first lane merge. The screen takes the
-candidate's owner, a target base and a head. In its merge-decision mode it
-prints the rehearsed tree identifier, one verdict line per check and a final
-verdict; a non-zero exit means at least one block or a failed baseline. It
-builds and destroys its own scratch worktrees — baseline and candidate, the
-conflict path included — so it is safe to invoke per merge. Reproduction is by
-re-run: the verdict lines are the product, and a committed log carries no
-weight.
+The screen's contract is this page; its runnable carrier is `tools screen` (the
+[[tools]] page carries the invocation contract, the recorded-waiver mechanism
+included: an `--admit CHECK:path --warrant '<text>'` pair prints a WAIVED
+verdict line, so the screen's output is the complete decision record). The
+screen takes the candidate's owner, a target base and a head. In its
+merge-decision mode it prints the rehearsed tree identifier, one verdict line
+per check and a final verdict; a non-zero exit means at least one block or a
+failed baseline. It builds and destroys its own scratch worktrees — baseline and
+candidate, the conflict path included — so it is safe to invoke per merge.
+Reproduction is by re-run: the verdict lines are the product, and a committed
+log carries no weight.
 
 The revision the checks are run against is a second anchor beside the recorded
 hashes, and it is a first-class parameter — defaulting to `HEAD` for the merge
