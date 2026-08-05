@@ -12,12 +12,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L683_garcia_tal_floor/evidence/verify
 
 [[spine_potential/L683_garcia_tal_floor/evidence/_index|..]]
+
+[[spine_potential/L683_garcia_tal_floor/evidence/verify/CVG892ScopeNote.lean|CVG892ScopeNote.lean]]: ...
+
+[[spine_potential/L683_garcia_tal_floor/evidence/verify/census_scope_note|census_scope_note]]: Kernel-checked scope fact locating the census bound's content: every
+synchronized-collision-free set of integers that reach 1 has at most
+two elements, so under the Collatz conjecture GT6Census holds
+trivially with C = 2, r = 1/2, J = 0 — hence finite computation can
+neither corroborate nor refute the census bound, whose entire
+content sits on sets disjoint from the reachers-of-1. Tier-0 author
+record; refutes nothing; L683's tier cell is untouched.
 
 [[spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: The non-author steward's whole-statement fidelity audit closing
 L683's tier-2 gate: the pinned ledger row restated with its scope

@@ -29,7 +29,7 @@ status: proved
 tier: 2
 lean: Collatz.L683.claim
 created: 2026-07-30T08:29:27Z
-updated: 2026-07-30T08:34:02Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L683_garcia_tal_floor
@@ -41,6 +41,10 @@ verify legs held with the garcia_tal_floor_import record (exact
 dyadic summation, Chernoff constants, disjoint reverse-lift
 reproduction, 3n-1 twin control) and requires the aggregate
 verdict line. Exit 0 = every leg green.
+
+[[spine_potential/L683_garcia_tal_floor/leads/_index|leads/]]: Leads of L683: the priced super-linear growth corollary of the
+landed kernel terms -- a counting-function statement, with the
+pointwise-form mispricing warning carried on its face.
 
 ***
 
