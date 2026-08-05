@@ -149,8 +149,7 @@ explicit integral witness.
 Command (the search ranges are part of the command line):
 
 ```sh
-python3 .fractal/main.collatz.scout/tmp/experiment/129_6/fd3_exact_probe.py \
-  --max-z 1000000 --blocks 64 --code-depth 12
+python3 main.py --max-z 1000000 --blocks 64 --code-depth 12
 ```
 
 Artifacts:

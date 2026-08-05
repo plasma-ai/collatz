@@ -1180,7 +1180,7 @@
       "m": 7,
       "registered_failure_set": [],
       "registered_persistence": false,
-      "source": ".fractal/main.collatz.g2p.scout/tmp/experiment/p_a_even_11_17_tower/m7.json"
+      "source": "scout survey experiment p_a_even_11_17_tower m7.json (session-local scratch, not retained)"
     },
     {
       "conductor": "932872536625748089511655762057526947177407127944152539550684993514668977272127500225",
@@ -1413,7 +1413,7 @@
       "m": 8,
       "registered_failure_set": [],
       "registered_persistence": false,
-      "source": ".fractal/main.collatz.g2p.scout/tmp/experiment/p_a_even_11_17_tower/m8.json"
+      "source": "scout survey experiment p_a_even_11_17_tower m8.json (session-local scratch, not retained)"
     }
   ]
 }

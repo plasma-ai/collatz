@@ -2,8 +2,8 @@
 import itertools,json,signal,time
 from pathlib import Path
 import probe
-inp=Path('.fractal/main.collatz.g0.scout/tmp/experiment/P2_area3_nonadjacent/horizon_j12/j12.json')
-out=Path('.fractal/main.collatz.g0.scout/tmp/experiment/P2_area3_nonadjacent/horizon_j12/extended_shifts.json')
+inp=Path(__file__).resolve().parent/'output'/'horizon_j12'/'j12.json'
+out=Path(__file__).resolve().parent/'output'/'horizon_j12'/'extended_shifts.json'
 r=json.load(inp.open());j=12;p,q=probe.CONV[j];pp,qp=probe.CONV[j-1];D=(1<<p)-3**q;U=(1<<pp)-3**qp;A=p+pp-2;eps=(-1)**j
 signal.signal(signal.SIGALRM,lambda *_:(_ for _ in()).throw(TimeoutError('120s')));signal.alarm(120)
 rows=[]

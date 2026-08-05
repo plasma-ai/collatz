@@ -14,10 +14,9 @@ updated: 2026-07-31T21:14:18Z
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/_index|..]]
 
-The merged verifier report is
-`.fractal/main.collatz.research.verify_cycle2/memory/report.md`; the parent
-grading **CONCURS in full** with both verdicts below. This is a frozen candidate
-record at tier 0 and makes no promotion.
+The merged verifier report is adopted at `evidence/verify/report.md`; the
+parent grading **CONCURS in full** with both verdicts below. This is a frozen
+candidate record at tier 0 and makes no promotion.
 
 ## Surface 1: frozen all-parts package
 
@@ -40,10 +39,9 @@ The preserved exact legs are `cycle2_lot_a_scaling.py`,
 `cycle2_lot_a_docket_presence.py`, and
 `cycle2_lot_a_coverage_mutation.py`. The latter two target a `git archive` of
 the frozen pin; their artifact-root and scratch-root arguments preserve that
-boundary. They are byte-identical adoptions of the child-memory originals at
-`.fractal/main.collatz.research.verify_cycle2/memory/harness/lot_a_scaling`,
-`.fractal/main.collatz.research.verify_cycle2/memory/harness/lot_a_docket_presence`,
-and `.fractal/main.collatz.research.verify_cycle2/memory/harness/lot_a_coverage_mutation`.
+boundary. They are byte-identical adoptions of the verify steward's
+child-memory harness originals `lot_a_scaling`, `lot_a_docket_presence`, and
+`lot_a_coverage_mutation`.
 Representative reruns from the repository root:
 
 ```sh

@@ -26,9 +26,11 @@
   whole).
 - **Statement fidelity**: the card's `statement:` block at the pin is
   byte-identical to the seed's copy (machine-compared, 55/55 lines).
-- **Harness**: `.fractal/presail.collatz.wallb.verify_l247/attacks/` on this
-  node's branch; `bash attacks/run_all.sh` runs every leg and exits 0 iff all
-  pass (`scripts/test.sh` invokes it). Exact-arithmetic discipline: Python
+- **Harness**: the verify steward's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory;
+  `bash math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/run_all.sh`
+  runs every leg and exits 0 iff all pass (in the verify node,
+  `scripts/test.sh` invoked it). Exact-arithmetic discipline: Python
   big integers and `fractions.Fraction` only on every verdict path; no float
   anywhere; `k(x) = floor(log2 x)` computed as `bit_length() - 1`.
 

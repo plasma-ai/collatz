@@ -484,8 +484,8 @@ counterexample to the silently weakened clause, not a plausibility argument.
 The pinned kernel includes the fence in both `partIII` and `partIV`, and the
 source-mutation leg goes red when either occurrence is removed.
 
-The structurally disjoint reproduction is
-`.fractal/main.collatz.verify_l582_fidelity/harness/audit_l582.py`. The card
+The structurally disjoint reproduction is `audit_l582.py`, kept beside this
+report at the claim's `evidence/verify/`. The card
 describes author-side forward materialization and a prior verifier's
 residue-first baby-step/giant-step route with closed-form tail evaluation. This
 leg instead:
@@ -504,7 +504,7 @@ author/verifier enumeration or discrete-log primitive.
 Exact rerun command:
 
 ```sh
-python3 .fractal/main.collatz.verify_l582_fidelity/harness/audit_l582.py \
+python3 math/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_l582.py \
   --root . --pin 5b452fa9fb5e61463189df82519fdd0ab2ec0603
 ```
 
@@ -567,18 +567,19 @@ standing but does not adjudicate or change it.
 
 ## Independence
 
-The inbox stayed sealed. No sibling or author `.fractal` directory was read,
+The inbox stayed sealed. No sibling or author node estate was read,
 and no feed was opened.
 
 ### 1. Clean frozen corpus surface and no merge
 
-The fresh recheck printed:
+The fresh recheck printed (`<steward>/` in the quoted transcript stands for
+this verifier's own session node home):
 
 ```text
 BRANCH=main.collatz.verify_l582_fidelity
 HEAD=5b452fa9fb5e61463189df82519fdd0ab2ec0603
 ## main.collatz.verify_l582_fidelity
-?? .fractal/main.collatz.verify_l582_fidelity/
+?? <steward>/
 STATUS_OUTSIDE_NODE_WRITE_SURFACE=0
 TRACKED_WORKTREE_DIFF_COUNT=0
 STAGED_DIFF_COUNT=0

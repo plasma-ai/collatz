@@ -18,8 +18,8 @@ updated: 2026-07-29T23:28:42Z
 (tier 0).  This is a grade of the report, not a mathematical re-verification
 and not a tier move.
 
-Source report:
-`.fractal/main.collatz.research.verify_d1d3_thmr/memory/report.md`.
+Source report, adopted beside this record:
+`evidence/verify/component_report.md`.
 
 ## Contract verdict
 
@@ -63,13 +63,14 @@ refuted the exact claim it was charged to test.  This grading does not repair
 
 ```sh
 python grading_contract_check.py \
-  --report .fractal/main.collatz.research.verify_d1d3_thmr/memory/report.md \
+  --report component_report.md \
   --output-dir <caller-chosen>
 ```
 
 (`grading_contract_check.py` is adopted beside this record; run from this
-directory, or pass its path — the `--report` path is the committed source
-report, and its HERE-rooted default is not valid from this location.)  The
+directory — the `--report` path is the committed source report adopted
+beside it, and the script's HERE-rooted default is not valid from this
+location.)  The
 script checks structure and verdict vocabulary only; mathematical
 correctness remains represented by the report's candidate verdicts and the
 separate proof/evidence artifacts.

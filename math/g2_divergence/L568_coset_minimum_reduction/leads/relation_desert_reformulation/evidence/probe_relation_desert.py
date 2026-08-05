@@ -18,12 +18,8 @@ import time
 from sympy import discrete_log, factorint, isprime, primitive_root
 
 
-ROOT = Path(__file__).resolve().parents[5]
-SOURCE = (
-    ROOT
-    / ".fractal/main.collatz.g2p.scout/tmp/survey/order_import/scratch03"
-    / "s1_L18.json"
-)
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE / "assets" / "s1_L18.json"
 REGISTERED_LENGTHS = (15, 16)
 
 
@@ -365,7 +361,7 @@ def main() -> None:
     mismatch = [row for row in completed if not row["class_exact_isolation"]]
     result = {
         "probe": "period_15_16_relation_desert_and_lambda_carveout",
-        "source": str(SOURCE.relative_to(ROOT)),
+        "source": str(SOURCE.relative_to(HERE)),
         "source_sha256": hashlib.sha256(source_bytes).hexdigest(),
         "registered_lengths": list(REGISTERED_LENGTHS),
         "reduced_conductor_classes": len(completed),

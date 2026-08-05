@@ -54,9 +54,9 @@ The PREPARE and EXECUTE checks were read from command output, not inferred.
 
 1. **Committed-clean/no merge at each freeze check.** The first PREPARE printed
    `## main.collatz.g0.verify_area2_shell` followed only by the node's own
-   untracked `.fractal/main.collatz.g0.verify_area2_shell/`; the tracked project
-   surface was clean. The L576 PREPARE began from the committed L587 result
-   `05ce69ce` and printed `nothing to commit, working tree clean`. In both
+   untracked estate row (a session-local home, not retained); the tracked
+   project surface was clean. The L576 PREPARE began from the committed L587
+   result `05ce69ce` and printed `nothing to commit, working tree clean`. In both
    iterations `git log --merges main.collatz.g0..HEAD --oneline` printed nothing
    and the MERGE_HEAD check printed `no_MERGE_HEAD`. Subsequent changes are
    confined to this report, verifier harnesses, and this node's own records.

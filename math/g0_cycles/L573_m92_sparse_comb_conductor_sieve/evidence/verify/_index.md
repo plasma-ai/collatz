@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-07-30T13:12:38Z
+updated: 2026-08-05T01:38:48Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify
@@ -19,6 +19,10 @@ updated: 2026-07-30T13:12:38Z
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|..]]
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/README|README]]: ...
+
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/_index|corner_rescope/]]: ...
+
+[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope_report|corner_rescope_report]]: Pool-4 pooled corner re-verification report; lot 2 carries the L573 verdict (refuted-as-stated on part (e) alone).
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py|main.py]]: ...
 

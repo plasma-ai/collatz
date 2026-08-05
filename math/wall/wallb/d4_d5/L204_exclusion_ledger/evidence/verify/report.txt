@@ -24,12 +24,13 @@
     `_index.md`, `_proof.md` (the EVEN3X1 definition and the K = 1
     compound closure), `evidence/util/marf.py` (`even3x1_start`).
   - `tools/` at the pin (extracted for the verbatim evidence rerun).
-- **Harness**: `.fractal/presail.collatz.wallb.verify_l204/attacks/`
-  (this node's scope), rerun: `bash attacks/run_all.sh` — exit 0 iff all
-  legs pass; currently all legs pass, including the checks that encode
-  the refutation. Exact-arithmetic discipline: ints and
+- **Harness**: the verify steward's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory, rerun:
+  `bash math/wall/wallb/d4_d5/L204_exclusion_ledger/evidence/verify/run_all.sh`
+  — exit 0 iff all legs pass; currently all legs pass, including the
+  checks that encode the refutation. Exact-arithmetic discipline: ints and
   `fractions.Fraction` only, no floats in any verdict path; densities
-  checked as exact window-count identities (see `attacks/README.md`).
+  checked as exact window-count identities (see `README.txt` beside it).
 
 ## VERDICT: refuted-as-stated
 

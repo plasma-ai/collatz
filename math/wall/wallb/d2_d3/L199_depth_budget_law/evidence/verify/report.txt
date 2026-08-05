@@ -22,10 +22,12 @@
   branch's committed shared package — map-convention confirmation and the
   Checker output protocol); `math/g0_cycles/_index.md` at the pin (the
   bare-"L7" disambiguation passage, see finding F2).
-- **Harness**: `.fractal/presail.collatz.wallb.verify_l199/attacks/` on this
-  node's branch — seven legs, each with rerun instructions in its header;
-  `bash attacks/run_all.sh` runs every leg and exits 0 iff all pass
-  (invoked by the node's `scripts/test.sh`). Exact-arithmetic discipline:
+- **Harness**: the verify steward's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory — seven legs, each with rerun
+  instructions in its header;
+  `bash math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/run_all.sh`
+  runs every leg and exits 0 iff all pass (in the verify node,
+  `scripts/test.sh` invoked it). Exact-arithmetic discipline:
   every claim-bearing computation in every leg is Python arbitrary-precision
   integer arithmetic; no floats appear anywhere in the legs.
 
@@ -366,5 +368,6 @@ structurally disjoint recomputation. For L199 as displayed at
 
 **VERDICT: refutation-failed.**
 
-(Harness: `.fractal/presail.collatz.wallb.verify_l199/attacks/`,
-`bash attacks/run_all.sh` — exit 0, 47 checks, 0 failures at filing.)
+(Harness: adopted whole at `evidence/verify/` in this claim directory;
+`bash math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/run_all.sh`
+— exit 0, 47 checks, 0 failures at filing.)

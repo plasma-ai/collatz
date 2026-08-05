@@ -23,11 +23,15 @@
   `math/wall/wallb/d4_d5/L249_affine_collapse/_index.md` (the s4/s4b shape
   registration), `math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md`
   (the quoted refuted row).
-- **Harness:** `attacks/` on this node's branch —
-  `attacks/run_all.sh` runs legs 1–5 and exits 0 iff all pass (verified: all
-  five pass from a clean state; `scripts/test.sh` invokes it). Exact
+- **Harness:** the verify steward's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory —
+  `run_all.sh` runs legs 1–5 and exits 0 iff all pass (verified: all
+  five pass from a clean state; in the verify node, `scripts/test.sh`
+  invoked it). Exact
   arithmetic discipline: every leg is integer / `fractions.Fraction` only —
-  no floats, no sampling. Rerun: `bash attacks/run_all.sh` (legs 1–4 are
+  no floats, no sampling. Rerun:
+  `bash math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/run_all.sh`
+  (legs 1–4 are
   Python-stdlib-only; leg 5 needs the repo's `tools` package importable for
   the author-evidence rerun).
 
@@ -51,8 +55,8 @@ family-uniform." The proof page (Lemma 8(a), final sentence) fixes the
 reading: "the bijection is **literally the same map** for all six (q, c)."
 That is false:
 
-- **Direct counterexample** (machine-backed, `attacks/leg3_sign_family.py`,
-  Part C): at s = 2, the class x = 1 mod 4 has parity word (1, 0) under
+- **Direct counterexample** (machine-backed, `leg3_sign_family.py` beside
+  this report, Part C): at s = 2, the class x = 1 mod 4 has parity word (1, 0) under
   (q, c) = (3, +1) (orbit 1 -> 2) and (1, 1) under (5, +1) (orbit 1 -> 3).
   The leg exhibits a differing witness for **every one of the 15 pairs** of
   distinct (q, c) at s <= 4. Each map is a bijection (Lemma 8(a)'s
@@ -321,8 +325,8 @@ No batch-internal dependencies (single-claim report).
   No arrival UUIDs to log; no KILL/STOP received; nothing was opened, so
   the seal was never tested.
 - **Four isolation facts, each read from command output:**
-  1. Worktree committed-clean throughout (only this node's own scaffold
-     under `.fractal/presail.collatz.wallb.verify_l560/`); no `MERGE_HEAD`,
+  1. Worktree committed-clean throughout (only this node's own scaffold,
+     its session estate seed); no `MERGE_HEAD`,
      no conflict markers; `git log --merges presail.collatz.wallb..HEAD`
      prints nothing — no merge commit on this branch.
   2. Merge-base against the parent recorded at first iteration as
@@ -362,9 +366,10 @@ No batch-internal dependencies (single-claim report).
 
 ## Filing
 
-- Report path: `.fractal/presail.collatz.wallb.verify_l560/report/REPORT.md`
-  (this node's branch).
-- Harness path: `.fractal/presail.collatz.wallb.verify_l560/attacks/`
-  (`run_all.sh` exit 0 verified; invoked by `scripts/test.sh`).
-- Verdict radioed to `presail.collatz.wallb` at priority 7 with this path
-  and the pin.
+- Report: filed from the verify node's own branch; adopted whole at
+  `evidence/verify/report.txt` in this claim directory (this file).
+- Harness: the node's attack harness, adopted whole at `evidence/verify/`
+  in this claim directory (`run_all.sh` exit 0 verified; in the node,
+  `scripts/test.sh` invoked it).
+- Verdict radioed to `presail.collatz.wallb` at priority 7 with the filed
+  report path and the pin.

@@ -28,7 +28,19 @@ PIN = "97dee8c3ceefca73a2079e4a4250a6d240d02449"
 CLAIM = Path(
     "math/g2_divergence/div/L582_finite_word_convergent_completion"
 )
-POOL = Path(".fractal/main.collatz.g2p.verify_g2p_pool2")
+# Provenance: the lot-5 pooled products originally lived in the pool2 verify
+# steward's node estate, tracked at the pinned commit; that estate is not
+# part of the durable corpus.  The keeper harness and completion table below
+# are byte-identical durable copies kept at this claim's verification home
+# (the table digest is TABLE_SHA256); the pooled report's durable copy sits
+# at L565's verification home and the harness README's beside this script.
+# Replaying this record literally against PIN needs the estate paths as
+# recorded in git history at that commit.
+POOL = CLAIM / "evidence/verify"
+POOL_REPORT = Path(
+    "math/g2_divergence/L565_ks_mass_closing_composite"
+    "/evidence/verify/report.md"
+)
 TABLE_SHA256 = (
     "aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77"
 )
@@ -256,10 +268,10 @@ def main() -> int:
     proof_path = CLAIM / "_proof.md"
     evidence_index_path = CLAIM / "evidence/_index.md"
     author_main_path = CLAIM / "evidence/main.py"
-    pool_report_path = POOL / "REPORT.md"
-    pool_readme_path = POOL / "harness/l582/README.md"
-    pool_harness_path = POOL / "harness/l582/verify_l582.py"
-    table_path = POOL / "harness/l582/completion_table.jsonl"
+    pool_report_path = POOL_REPORT
+    pool_readme_path = POOL / "README.md"
+    pool_harness_path = POOL / "verify_l582.py"
+    table_path = POOL / "completion_table.jsonl"
 
     try:
         card = (root / card_path).read_text(encoding="utf-8")

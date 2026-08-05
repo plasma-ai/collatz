@@ -13,18 +13,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:15:00Z
-updated: 2026-08-01T08:59:47Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/_index|..]]
 
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall/_index|relative_phase_wall/]]: ...
+
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper.py|relative_phase_wall_epsilon_keeper.py]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper_control_run.log|relative_phase_wall_epsilon_keeper_control_run.log]]: ...
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper_run.log|relative_phase_wall_epsilon_keeper_run.log]]: ...
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/verify/report|report]]: The pool9 verify steward's five-lot report of record over the corner-window docket at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Lot 2, the relative-phase wall), adopted whole.
 
 ***
 

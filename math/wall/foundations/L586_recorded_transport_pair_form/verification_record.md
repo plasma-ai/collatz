@@ -57,7 +57,8 @@ below.
 The charged fresh-context vehicle `verify_capacity_l586` audited the frozen
 L586 bytes at commit `a5b4ddfd544f175e325795dcfcf16897d5141646`.
 Its report is
-`.fractal/main.collatz.research.verify_capacity_l586/memory/report.md`.
+adopted at `evidence/verify/report.md`, with its independent harness at
+`evidence/verify/harness/`.
 The isolation record names all four required facts: no merge and no project
 modification in the verifier worktree; invariant merge-base
 `c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42`; resolving frozen pin; and

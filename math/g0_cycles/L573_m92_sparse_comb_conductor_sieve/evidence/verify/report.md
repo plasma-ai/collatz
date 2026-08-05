@@ -102,13 +102,10 @@ mathematical identities. No tier motion is asserted here.
 The following are command outputs read, not inferred.
 
 1. **Committed-clean/no-merge state before mission writes.**
-   `git status --short --branch` printed
-
-   ```text
-   ## main.collatz.g0.verify_corner_pool3
-   ?? .fractal/main.collatz.g0.verify_corner_pool3/
-   ```
-
+   `git status --short --branch` printed the
+   `## main.collatz.g0.verify_corner_pool3` branch line and exactly one
+   untracked row, naming the steward node's own estate (a session-local home,
+   not retained).
    Thus there was no tracked residue; the sole untracked path was this vehicle's
    own seed scaffold. There was no `MERGE_HEAD`.
    `git log --merges main.collatz.g0..HEAD` printed no rows. After mission

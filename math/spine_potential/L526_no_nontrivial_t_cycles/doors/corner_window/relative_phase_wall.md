@@ -53,10 +53,9 @@ refutation-failed-whole verdict above); (2) the countersigning parent
 is the act the tier-1 assertion rests on — the assertion is never the
 author's. Durable attribution: the verified page state is frozen pin
 `fcd08fb40b8834aa267eda51b37269f495dc6fba`; the verification vehicle is
-`main.collatz.g0.verify_pool9` (report
-`.fractal/main.collatz.g0.verify_pool9/report/report.md`, Lot 2;
-decisive harness
-`.fractal/main.collatz.g0.verify_pool9/harness/lot2_relative_phase_wall/audit.py`).
+`main.collatz.g0.verify_pool9` (report adopted at
+`evidence/verify/report.md`, Lot 2; decisive harness adopted at
+`evidence/verify/relative_phase_wall/audit.py`).
 Evidence-coverage note, per the countersign: the steward harness's only
 negative control acts on the hit side and never exercises the
 avoid-side epsilon leg the booking leans on; the countersign's disjoint

@@ -205,7 +205,7 @@ the open act; no independent tier is asserted.
   reading clears with L575's repair in the same wave. Keeper harness:
   evidence/verify/ (pool #3 steward, frozen-pin instrument).
 - [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 2,
-  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  `evidence/verify/corner_rescope_report.md`) —
   "The repaired proof-method sentence matches the frozen code, and
   the sparse-comb fixed-cell nonintegrality theorem, 337,650
   exception classes, 25 base floors, exact tail threshold, and

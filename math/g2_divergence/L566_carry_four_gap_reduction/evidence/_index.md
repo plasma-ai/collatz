@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T16:00:43Z
-updated: 2026-07-24T16:00:43Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # g2_divergence/L566_carry_four_gap_reduction/evidence
@@ -22,6 +22,8 @@ log2 3 - 3/2: its sign (9 > 8) and its displayed 7-place truncation
 0.0849625 two-sidedly (3^80000 >= 2^126797, 3^5000000 < 2^7924813).
 The quoted constants are consumed from live L540--L545 at tier 0 and
 remain named hypotheses here, not re-derived.
+
+[[g2_divergence/L566_carry_four_gap_reduction/evidence/verify/_index|verify/]]: ...
 
 ***
 

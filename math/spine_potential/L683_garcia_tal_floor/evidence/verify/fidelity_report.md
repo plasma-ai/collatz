@@ -22,7 +22,15 @@ updated: 2026-07-31T22:16:15Z
   `lean/Collatz/G2Divergence/OddPointExtraction.lean` with its internal
   `L393_ExactFactorization` import chain.
 - **Author record audited, not trusted:** only the four commissioned files
-  under `.fractal/main.collatz.kernel/staged/l683_triple/`.
+  of the kernel node's staged `l683_triple` record, kept at this claim's
+  `evidence/verify/staged_record/` (record bodies unchanged there except one
+  path-law repair; the markdown copies carry a prepended wiki frontmatter
+  block, so record line numbers cited below count from the original
+  frontmatter-free bodies).
+- **Path placeholders in quoted recipes and transcripts:** `<steward>/` is
+  this verify steward's session node home (scratch outside the durable
+  corpus); `<frozen>/` is its frozen-tree extraction `<steward>/tmp/frozen`
+  of the frozen commit.
 
 The proof's mathematical correctness is outside this commission. The sole
 question is whether the type of `Collatz.L683.claim` renders the complete L683
@@ -157,9 +165,9 @@ is `Collatz.L683`; the textual `Collatz.L393` occurrence is a comment expressly
 denying a claim surface.
 
 Each connector was extracted by a path-explicit `git archive` at the same
-freeze; `tmp/execute/d3_internal_extract.txt` records the commands, each
+freeze; `<steward>/tmp/execute/d3_internal_extract.txt` records the commands, each
 printed connector path, and the import walk through its first Mathlib-only
-boundary. `tmp/execute/d6_static_scan.txt` records every import and both the
+boundary. `<steward>/tmp/execute/d6_static_scan.txt` records every import and both the
 raw and comment-insensitive token scans.
 
 A fresh build of the tracked Lean tree—first delimited by an empty
@@ -287,9 +295,9 @@ subject filename, onto the frozen extraction and checked from the repository
 root:
 
 ```sh
-BASE=.fractal/main.collatz.verify_l683_fidelity/tmp/frozen
-REC=.fractal/main.collatz.verify_l683_fidelity/../main.collatz.kernel/staged/l683_triple/LANDED_DIGESTS.sha256
-ADJ=.fractal/main.collatz.verify_l683_fidelity/tmp/execute/LANDED_DIGESTS.final.adjusted.sha256
+BASE=<frozen>
+REC=math/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/LANDED_DIGESTS.sha256
+ADJ=<steward>/tmp/execute/LANDED_DIGESTS.final.adjusted.sha256
 awk -v base="$BASE" '{ if ($2 == "lean/Manifest.json") \
   { path = base "/" $2 } else \
   { path = base "/lean/Collatz/SpinePotential/L683_GarciaTalFloor/" $2 }; \
@@ -300,18 +308,18 @@ shasum -a 256 -c "$ADJ"
 The complete printed check was:
 
 ```text
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/CensusCore.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Fidelity.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Statement.lean: OK
-.fractal/main.collatz.verify_l683_fidelity/tmp/frozen/lean/Manifest.json: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/CensusCore.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Fidelity.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean: OK
+<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Statement.lean: OK
+<frozen>/lean/Manifest.json: OK
 ```
 
-The preserved transcript `tmp/execute/gate_digest_fresh.out` additionally
+The preserved transcript `<steward>/tmp/execute/gate_digest_fresh.out` additionally
 prints status `0`. Any one-byte change to a frozen subject is the concrete
 failing input.
 
@@ -320,10 +328,10 @@ failing input.
 From the repository root:
 
 ```sh
-.fractal/main.collatz.verify_l683_fidelity/tmp/venv/bin/python \
-  .fractal/main.collatz.verify_l683_fidelity/tmp/execute/docket_check.py \
-  --frozen .fractal/main.collatz.verify_l683_fidelity/tmp/frozen \
-  --record .fractal/main.collatz.verify_l683_fidelity/../main.collatz.kernel/staged/l683_triple \
+<steward>/tmp/venv/bin/python \
+  <steward>/tmp/execute/docket_check.py \
+  --frozen <frozen> \
+  --record math/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record \
   --self-test
 ```
 
@@ -341,7 +349,7 @@ PASS mutation self-test: deleting the full-orbit conjunct is caught
 VERDICT: semantic statement checks pass; author-record locator/rerun defects exhibited
 ```
 
-The complete output is `tmp/execute/docket_check.out`. The self-test actually
+The complete output is `<steward>/tmp/execute/docket_check.out`. The self-test actually
 removes the full-orbit atom from an in-memory copy and requires the checker to
 reject it. Other concrete failing inputs are a changed required statement
 atom, a changed author-listed byte, or any banned proof token in the explicit
@@ -356,7 +364,7 @@ empty diff. Then:
 cd lean
 lake build
 lake env lean \
-  ../.fractal/main.collatz.verify_l683_fidelity/tmp/execute/L683FidelityProbe.lean
+  ../<steward>/tmp/execute/L683FidelityProbe.lean
 lake exe audit --check
 ```
 
@@ -377,8 +385,8 @@ Collatz.L683.claim : L683.statement
 
 The audit printed
 `audited 4207 constants in 128 modules, 28 claims: AUDIT PASS`.
-Complete transcripts are `tmp/execute/full_lean_build_confirm.out`,
-`tmp/execute/lean_probe.out`, and `tmp/execute/lean_audit_check.out`. The probe
+Complete transcripts are `<steward>/tmp/execute/full_lean_build_confirm.out`,
+`<steward>/tmp/execute/lean_probe.out`, and `<steward>/tmp/execute/lean_audit_check.out`. The probe
 independently spells the primitive statement rather than aliasing
 `L683.statement`, constructs the general odd-time equivalence and positivity
 facts, and separates disclosed conditional vacuity from definitional collapse.
@@ -392,8 +400,8 @@ The claim wrapper and its referenced canonical evidence were extracted from
 the freeze and run using only Python 3.13.12 standard-library exact arithmetic:
 
 ```sh
-.fractal/main.collatz.verify_l683_fidelity/tmp/venv/bin/python \
-  .fractal/main.collatz.verify_l683_fidelity/tmp/frozen/math/spine_potential/L683_garcia_tal_floor/evidence/main.py
+<steward>/tmp/venv/bin/python \
+  <frozen>/math/spine_potential/L683_garcia_tal_floor/evidence/main.py
 ```
 
 It ran the canonical four-leg aggregator, including the structurally disjoint
@@ -412,7 +420,7 @@ The twin check is explicitly finite (`max-n 300`, depth `12`, census powers
 through `18`), so this is evidence-scope control, not proof of a twin conjunct.
 The printed failing inputs also include `--branch-shift-multiplier 2`,
 `--delta2-num 200`, and `--start-j 28`. Full exact-integer output is
-`tmp/execute/pinned_l683_evidence.out`.
+`<steward>/tmp/execute/pinned_l683_evidence.out`.
 
 ## (e) Dependency check
 
@@ -460,7 +468,7 @@ git archive 7840f2ce30cbd07cdf88029c005e29590e612c18 \
   math/lemmas.md \
   math/spine_potential/L683_garcia_tal_floor \
   lean/Manifest.json \
-| tar -x -C .fractal/main.collatz.verify_l683_fidelity/tmp/frozen
+| tar -x -C <frozen>
 ```
 
 Its bounded listing printed exactly the eight modules
@@ -469,7 +477,7 @@ Its bounded listing printed exactly the eight modules
 `Statement.lean`; the claim page `_index.md`, `evidence/_index.md`, and
 `evidence/main.py`;
 and the two singleton files `math/lemmas.md` and `lean/Manifest.json`.
-`tmp/execute/d0_extraction.txt` preserves the full printed paths.
+`<steward>/tmp/execute/d0_extraction.txt` preserves the full printed paths.
 
 The plan itself contains a custody contradiction: its Mission section pins
 `7840f2ce...`, while stale PREPARE boilerplate names `009a3af4...`. The docket
@@ -479,7 +487,7 @@ defect to the commissioner (radio message `75C2E196`) and, per the plan's own
 disposition, this audit proceeded only at the Mission pin.
 
 No inbox/feed, `audits.md`, or grading record was read before the independent
-attack list was fixed. No other `.fractal` node directory was read except the
+attack list was fixed. No other node estate was read except the
 four explicitly permitted author-record files. Every search named an explicit
 file or directory; there was no repository-wide search, unscoped listing grep,
 or process listing. No subject, `math/`, `wiki/`, or `helm/` file was written.

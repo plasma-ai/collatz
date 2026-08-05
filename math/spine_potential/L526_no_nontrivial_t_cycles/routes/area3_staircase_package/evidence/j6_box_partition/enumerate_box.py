@@ -2,10 +2,9 @@
 """Exact j=6 box provenance check; baseline enumeration reuse is licensed by brief."""
 import argparse, importlib, json, math, sys
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[5]
-SURVEY=ROOT/'.fractal/main.collatz.g0.scout/tmp/survey'
-sys.path.insert(0,str(SURVEY))
-L=importlib.import_module('02_area3_lib')
+LIB=Path(__file__).resolve().parent.parent/'j5_box_partition'  # durable copy of the survey's area-3 staircase library
+sys.path.insert(0,str(LIB))
+L=importlib.import_module('area3_lib')
 
 def fires(col,cfg,factor):
     return any(row[0] for row in col.shift_certificate(cfg,factor)[1])

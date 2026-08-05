@@ -13,7 +13,7 @@ updated: 2026-07-30T13:34:09Z
 Run from the repository root:
 
 ```sh
-python3 .fractal/main.collatz.verify_carry_shelf/harness/lot1/verify_lot1.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/reset_toll_ceiling/evidence/verify/verify_lot1.py
 ```
 
 The program uses only exact Python integers and `fractions.Fraction`.

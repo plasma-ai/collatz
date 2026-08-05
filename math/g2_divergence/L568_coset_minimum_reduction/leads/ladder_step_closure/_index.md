@@ -61,7 +61,7 @@ records one independent adversarial cycle. The lead remains tier 0; no
 promotion is asserted here.
 
 **Second-cycle verification status (candidate; frozen pin `481aa091`, merged
-report `.fractal/main.collatz.research.verify_cycle2/memory/report.md`).** Two
+report adopted at `evidence/verify/report.md`).** Two
 surfaces are distinguished. The frozen all-parts package was
 **refuted-as-stated** because the external transport theorem was counted as an
 internal component, the stated 10-turn/6-straight run had only a 3+3 carrier,

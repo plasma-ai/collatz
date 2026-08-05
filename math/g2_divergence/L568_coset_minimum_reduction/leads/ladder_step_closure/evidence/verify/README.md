@@ -14,10 +14,9 @@ updated: 2026-07-31T21:14:18Z
 
 [[g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/verify/_index|..]]
 
-The merged verifier report is
-`.fractal/main.collatz.research.verify_cycle2/memory/report.md`; the parent
-grading **CONCURS in full** with both verdicts below. This is a frozen candidate
-record at tier 0 and makes no promotion.
+The merged verifier report is adopted at `evidence/verify/report.md`; the
+parent grading **CONCURS in full** with both verdicts below. This is a frozen
+candidate record at tier 0 and makes no promotion.
 
 ## Surface 1: frozen all-parts package
 
@@ -39,10 +38,9 @@ upgrade the all-parts package and does not attach to later repaired bytes.
 The preserved exact legs are `cycle2_lot_b_cyclic_q.py`,
 `cycle2_lot_b_docket_presence.py`, and
 `cycle2_lot_b_prune_mutation.py`. The latter two target a `git archive` of the
-frozen pin. They are byte-identical adoptions of the child-memory originals at
-`.fractal/main.collatz.research.verify_cycle2/memory/harness/lot_b_cyclic_q`,
-`.fractal/main.collatz.research.verify_cycle2/memory/harness/lot_b_docket_presence`,
-and `.fractal/main.collatz.research.verify_cycle2/memory/harness/lot_b_prune_mutation`.
+frozen pin. They are byte-identical adoptions of the verify steward's
+child-memory harness originals `lot_b_cyclic_q`, `lot_b_docket_presence`, and
+`lot_b_prune_mutation`.
 Representative reruns from the repository root:
 
 ```sh

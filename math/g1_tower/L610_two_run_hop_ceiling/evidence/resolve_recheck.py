@@ -24,8 +24,7 @@ fixpoint side conditions; the elementary envelope steps), the probe's exact
 3^n-face law re-derived from scratch, and the C->T transfer lemma's
 brute-force sanity leg.
 
-Run:  .fractal/main.collatz.g1.supply/tmp/venv_38_1/bin/python \
-        .fractal/main.collatz.g1.supply/tmp/resolve/own/resolve_recheck.py
+Run:  python3 resolve_recheck.py [RESULTS_JSON]
 """
 
 from fractions import Fraction

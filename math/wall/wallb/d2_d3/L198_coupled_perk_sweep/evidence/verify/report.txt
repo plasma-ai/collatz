@@ -25,13 +25,13 @@
     its `assets/` inputs"; **no `assets/` directory exists at the pin**
     — the evidence is self-contained (`main.py` reads no files). Filed
     as a seed/artifact discrepancy, not a defect of the row.
-- **Harness:** `.fractal/presail.collatz.wallb.verify_l198/attacks/`
-  (this branch), run by
-  `bash .fractal/presail.collatz.wallb.verify_l198/attacks/run_all.sh`
+- **Harness:** the verify steward's attack harness, adopted whole at
+  `evidence/verify/` in this claim directory, run by
+  `bash math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh`
   — exits 0 iff every leg passes; exact integer arithmetic only (no
   floats on any claim-bearing path; log comparisons as integer power
-  comparisons; valuations by repeated division). See `attacks/README.md`
-  for per-leg rerun instructions and the named failing inputs.
+  comparisons; valuations by repeated division). See `README.txt`
+  beside it for per-leg rerun instructions and the named failing inputs.
 - **Structurally disjoint reproduction leg:** `leg1_closedform_by_K.py`
   enumerates BY K and derives every window quantity from the algebraic
   closed form x_j = 3^j 2^(t-j) - 1 with per-step integer identities

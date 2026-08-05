@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+from pathlib import Path
 CF=[1,1,1,2,2,3,1,5,2,23,2,2,1,1,55]
 pm2,pm1=0,1;qm2,qm1=1,0;conv=[]
 for a in CF:
@@ -15,5 +16,5 @@ twin=(1,1,1,2,1,1,4);S=rho(twin)
 semiconv=(conv[3][0]+conv[2][0],conv[3][1]+conv[2][1])
 assert semiconv==(11,7) and (11,7) not in conv and D==-139 and S==2363 and S%D==0
 out={'twin_cell':{'p':p,'q':q,'Delta':D,'rho_word':S,'word':twin,'is_convergent':False,'is_semiconvergent_p3_plus_p2':True,'direct_hit':True},'scope_result':'Delta < 0 semiconvergent mirror; outside the probed positive convergent j=5..7 cells'}
-open('.fractal/main.collatz.g0.scout/tmp/experiment/P2_area3_nonadjacent/kill_tests.json','w').write(json.dumps(out,indent=2)+'\n')
+open(Path(__file__).resolve().parent/'output'/'kill_tests.json','w').write(json.dumps(out,indent=2)+'\n')
 print(json.dumps(out,indent=2))

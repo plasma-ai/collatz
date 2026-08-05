@@ -20,7 +20,7 @@ updated: 2026-07-31T02:57:14Z
 `wiki/nodes/verify.md`, not a tier move; the tier flow past one survived
 independent cycle is the fleet's, not this record's.
 
-Source report: `.fractal/main.collatz.port.verify_zone_ii/memory/report.md`
+Source report: `evidence/verify/report.md`, adopted from the verify vehicle
 (child branch `main.collatz.port.verify_zone_ii`, report commit `d4b2054`).
 Frozen subject: branch `main.collatz.port` at pin
 `8c826aa4b8410e5b7d226684be1f33d2228056a4` — this lead's statement card, its
@@ -28,7 +28,8 @@ five-probe evidence tree, and the sibling `window_zone_localization`
 paragraph headed "Dlog-boundary resolution". Verifier harness rerun:
 
 ```sh
-python3 .fractal/main.collatz.port.verify_zone_ii/harness/bounded_run.py --seconds 1800
+python3 math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/bounded_run.py \
+  --seconds 1800
 ```
 
 final printed inventory `ZONE-II VERIFIER HARNESS: PASS (15 corroborations,

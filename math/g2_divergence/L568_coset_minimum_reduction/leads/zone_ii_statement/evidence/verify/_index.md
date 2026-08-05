@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:57:14Z
-updated: 2026-07-31T02:58:33Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify
@@ -21,11 +21,14 @@ per-component contract verdicts, the reproduced C4/C5
 evidence-gating exhibit with the repair applied on this tree, and
 both graders named.
 
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/_index|harness/]]: ...
+
+[[g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/report|report]]: Verdict-bearing independent adversarial audit of the frozen Zone-II statement card, its five-probe evidence tree, and the sibling dlog-boundary resolution paragraph.
+
 ***
 
 `grading_record.md` is the commissioning chain's grading record for the
 independent fresh-context verification of this lead. The verifier's full
-report and runnable harness live in the verify vehicle's own tree
-(`.fractal/main.collatz.port.verify_zone_ii/`, report at `memory/report.md`,
+report and runnable harness are adopted beside it (report at `report.md`,
 harness rerun via `harness/bounded_run.py`); the verdict-bearing content is
-quoted in the grading record so it survives that tree's retirement.
+also quoted in the grading record.

@@ -19,11 +19,7 @@ import time
 from sympy import Symbol, cyclotomic_poly, factorint, isprime
 
 
-ROOT = Path(__file__).resolve().parents[5]
-BANK = (
-    ROOT
-    / ".fractal/main.collatz.g2p.scout/tmp/survey/order_import/scratch03"
-)
+BANK = Path(__file__).resolve().parent / "assets"
 ALLOWED_M = {7, 8}
 
 

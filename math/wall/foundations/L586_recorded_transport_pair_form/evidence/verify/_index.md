@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:30:00Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # wall/foundations/L586_recorded_transport_pair_form/evidence/verify
 
 [[wall/foundations/L586_recorded_transport_pair_form/evidence/_index|..]]
+
+[[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete verify-steward report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 
 [[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/grading_contract_check.py|grading_contract_check.py]]: ...
 
@@ -20,9 +22,13 @@ fresh-context pass covering the five cyclic component claims:
 per-claim contract verdicts, the mechanical checker's rerun command
 against the committed report, and the verdict inventory.
 
+[[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/harness/_index|harness/]]: ...
+
 [[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py|lot1_integer_orbits.py]]: ...
 
 [[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/main.py|main.py]]: ...
+
+[[wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|report]]: Fresh-context two-lot refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
 
 ***
 

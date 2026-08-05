@@ -193,7 +193,7 @@ restated whole is the open act; no independent tier is asserted.
   mathematical core survived all attacks. Keeper harness:
   evidence/verify/ (pool #3 steward, frozen-pin instrument).
 - [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 1,
-  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  `evidence/verify/corner_rescope_report.md`) —
   "The repaired canonical frontmatter proposition survived every
   independent attack in this pass" but the page falsely said the
   plus-map orbit laws "hold verbatim" on the 3x-1 twin (witness: the

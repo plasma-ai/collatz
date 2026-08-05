@@ -67,7 +67,7 @@ boundary at its stated classification grade. This records one independent
 adversarial cycle. The lead remains tier 0; no promotion is asserted here.
 
 **Second-cycle verification status (candidate; frozen pin `481aa091`, merged
-report `.fractal/main.collatz.research.verify_cycle2/memory/report.md`).** Two
+report adopted at `evidence/verify/report.md`).** Two
 surfaces are distinguished. The frozen all-parts package was
 **refuted-as-stated**: its docketed arithmetical-hierarchy preamble was absent
 and its exact census was not exit-determining. The mathematical core at that

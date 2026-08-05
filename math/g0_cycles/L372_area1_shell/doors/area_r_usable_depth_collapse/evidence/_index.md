@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:50:00Z
-updated: 2026-07-30T21:15:53Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence
@@ -78,6 +78,8 @@ exit 0 iff all checks pass.
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/r3_direct_j7.py|r3_direct_j7.py]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/r4_wall_test.py|r4_wall_test.py]]: ...
+
+[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/verify/_index|verify/]]: ...
 
 ***
 

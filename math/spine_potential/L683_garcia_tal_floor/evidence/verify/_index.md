@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-07-31T22:16:15Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # spine_potential/L683_garcia_tal_floor/evidence/verify
@@ -24,6 +24,8 @@ updated: 2026-07-31T22:16:15Z
 [[spine_potential/L683_garcia_tal_floor/evidence/_index|..]]
 
 [[spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: ...
+
+[[spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/_index|staged_record/]]: ...
 
 ***
 

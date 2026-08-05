@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-07-29T23:29:32Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # g2_divergence/L585_regular_variation_capacity_package/evidence/verify
@@ -26,6 +26,8 @@ committed report, and the verdict inventory.
 [[g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py|lot2_independent.py]]: ...
 
 [[g2_divergence/L585_regular_variation_capacity_package/evidence/verify/main.py|main.py]]: ...
+
+[[g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete verify-steward report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 
 ***
 

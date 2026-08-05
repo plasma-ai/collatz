@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:06:21Z
-updated: 2026-07-31T21:09:19Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify
@@ -20,6 +20,8 @@ all-parts package and its mathematical core.
 [[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/cycle2_lot_a_docket_presence.py|cycle2_lot_a_docket_presence.py]]: Preserved authenticated frozen-tree carrier census.
 
 [[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/cycle2_lot_a_scaling.py|cycle2_lot_a_scaling.py]]: Preserved disjoint exact scaling-conjugacy leg.
+
+[[spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/report|report]]: Second-independent-cycle adversarial verify-steward report for the frozen BARRIER and STEPCL docket, with contract-complete candidate verdicts on both lots.
 
 ***
 

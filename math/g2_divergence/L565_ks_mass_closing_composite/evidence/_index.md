@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-07-24T11:54:19Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # g2_divergence/L565_ks_mass_closing_composite/evidence
@@ -26,6 +26,8 @@ summing the primary (ST) and low-chain ST-free routes below 1/2000 and 1/100, th
 down-window cube-bracket tail below 10^-9, the up-window geometric tail below
 10^-800 via the integer certificate 2 * 97^21 >= 100^21, and the finite
 below-threshold constant. No floats; ~0.3 s.
+
+[[g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|verify/]]: ...
 
 ***
 

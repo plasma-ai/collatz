@@ -381,7 +381,7 @@ conventions are stated separately:
 
 The evidence lives in `evidence/mixed_rung/`, four independent exact
 programs (stdlib only, deterministic). Exit contract, repaired per
-pool4 lot 6 (`.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`,
+pool4 lot 6 (`evidence/verify/corner_rescope_report.md`,
 which exhibited the archived per-site checker exiting 0 under a
 mutation creating 104 analytic size failures): `census.py`,
 `independent_audit.py`, and `kill_tests.py` exit 0 iff all their

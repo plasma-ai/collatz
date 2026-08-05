@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """121.2 ATTACK evidence: crown classification and telescope obstruction.
 
-Re-run from the worktree root:
+Re-run:
 
-  python3 .fractal/main.collatz.g0.r3_pushforward/tmp/attack/main.py [OUTDIR]
+  python3 crown_normal_form.py [OUTDIR]
 
 The driver is Python-stdlib only.  It exhausts all admissible words at the 62
 cells (K < A < 2K, gcd(A,K)=1, A<=20, |2^A-3^K|>1), computes rather than

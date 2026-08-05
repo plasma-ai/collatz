@@ -37,7 +37,7 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-07-29T12:32:01Z
+updated: 2026-08-05T01:37:13Z
 ---
 
 # g2_divergence/L567_deep_funnel_identification
@@ -50,6 +50,8 @@ identity in [[g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
 stops at conductor 3^{2k_1}; the funnel weld to L568 remains
 citable only as residual NAMING until a conductor-transport or
 index-3 descent claim is filed.
+
+[[g2_divergence/L567_deep_funnel_identification/evidence/_index|evidence/]]: ...
 
 [[g2_divergence/L567_deep_funnel_identification/leads/_index|leads/]]:
 The claim's lead folder: durable graded observations on the
@@ -90,10 +92,10 @@ witnessed as one object from three directions]].
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
 pooled fresh-context verification charged to refute it -- the pool2 steward,
-whose report is committed at
-`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (lot 3), with its
+whose report is committed at this claim's
+`evidence/verify/report.md` (lot 3), with its
 runnable harness beside it at
-`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l567/`. The statement now
+`evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: the depth-mantissa identity,
 the conductor/subgroup obstruction, and the conditional transfer. The original
 statement is superseded -- retained in git and quoted whole in the report's

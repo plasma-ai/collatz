@@ -18,9 +18,8 @@ Every verdict is exact integer/Fraction arithmetic; floats appear in
 printed details only.  All enumerations are bounded by the constants in
 this file; there is no unbounded search.
 
-Re-run:
-    .fractal/main.collatz.g0/tmp/venv-2.15/bin/python \
-      .fractal/main.collatz.g0/tmp/resolve/scratch/resolve_independent.py \
+Re-run (from the repository root):
+    python3 math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall/resolve_independent.py \
       [output_dir] [--control=truncated_log|weak_power|saturate_model|bad_window]
 
 Expected terminal lines (no control):  checks_failed=0 / status=pass

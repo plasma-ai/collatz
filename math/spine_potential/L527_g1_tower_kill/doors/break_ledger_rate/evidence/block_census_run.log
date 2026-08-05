@@ -1,6 +1,6 @@
 stamp=3.5
 RESULT PASS
-output=.fractal/main.collatz.g1/tmp/attack/block_census_results.json
+output=block_census_results.json (of record beside this log)
 anchor_hops=1888645
 nonempty_blocks_raw=364232
 nonempty_blocks_unique=18140

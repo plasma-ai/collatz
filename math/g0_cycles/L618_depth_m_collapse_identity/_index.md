@@ -103,7 +103,7 @@ sections 1 and 4; N1 was already local), depends_on = [L372, L375],
 L337 demoted to prior-occurrence lineage throughout. Keeper harness:
 evidence/verify/ (pool #3 steward, frozen-pin instrument — it grades
 the frozen pin and correctly keeps firing there). Pool #4 re-verification returned: REFUTED-AS-STATED (lot 4,
-`.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+`evidence/verify/corner_rescope_report.md`) —
 "The self-containment repair is exact ... All four mathematical
 clauses and both advertised bit counts survived a fifth exact
 route"; the sole verdict-bearing finding was the proof dossier's

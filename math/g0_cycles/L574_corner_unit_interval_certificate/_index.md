@@ -204,7 +204,7 @@ no independent tier is asserted.
   frozen-pin instrument; NOTE its main.py requires --repo-root and
   --out-dir explicitly).
 - [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 3,
-  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md`) —
+  `evidence/verify/corner_rescope_report.md`) —
   "The repaired rational floor, exact Theorem-G threshold 139,
   depth-one core, 10,395-pair depth-two census, and Corollary G2
   conditional on its exact tail inequality survived fresh independent

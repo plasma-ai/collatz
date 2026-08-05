@@ -14,7 +14,7 @@ Run from the repository root:
 
 ```sh
 ulimit -t 600
-python3 .fractal/main.collatz.verify_carry_shelf/harness/lot3/verify_lot3.py
+python3 math/spine_potential/L528_g2_prime_top_density_kill/leads/cofinal_clearance_inventory_fence/evidence/verify/verify_lot3.py
 ```
 
 This is an exact-integer, structurally disjoint reproduction.  The frozen

@@ -116,7 +116,7 @@ exponent pair.
 
 - Independent adversarial audit: FIRST CYCLE SURVIVED
   (refutation-failed; pool4 lot 5,
-  `.fractal/main.collatz.g0.verify_corner_pool4/report/report.md` --
+  `evidence/verify/corner_rescope_report.md` --
   no counterexample, missing hypothesis, scope leak, or dependency
   failure; frozen author evidence reproduced, 16 PASS rows).
   Own-chain composable at tier 0 per the concentration ruling; the

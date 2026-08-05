@@ -23,9 +23,10 @@ exceedance-pattern census. Exact arithmetic; brackets conservative.
 import json
 import sys
 from fractions import Fraction as F
+from pathlib import Path
 
-WT = "/Users/aturner/plasma/collatz/.worktrees/main.collatz.g0.scout2"
-EV = WT + "/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/carry_collapse/"
+EV = str(Path(__file__).resolve().parents[4]
+         / "doors" / "corner_window" / "evidence" / "carry_collapse") + "/"
 
 K_CORNER = 205632218873398596256
 A_CORNER = 325919355854421968365

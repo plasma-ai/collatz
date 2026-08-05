@@ -17,13 +17,13 @@ frozen author's Python.  Every search bound appears on the command line.
 
 ## Frozen input and interpreter
 
-Run from the worktree root:
+Run from the worktree root, with `SCRATCH` any writable session scratch
+directory outside the repository:
 
 ```sh
-NODE=.fractal/main.collatz.g2p.verify_g2p_pool1
+SCRATCH="$(mktemp -d)"
 PIN=f372071c8d662b6387106d16d5453362d52dcf81
-mkdir -p "$NODE/tmp"
-ART="$(mktemp -d "$NODE/tmp/lot5_artifact.XXXXXX")"
+ART="$(mktemp -d "$SCRATCH/lot5_artifact.XXXXXX")"
 git archive "$PIN" \
   math/g2_divergence/L568_coset_minimum_reduction \
   math/g2_divergence/L419_coset_minimum_reduction \
@@ -31,18 +31,18 @@ git archive "$PIN" \
   math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md \
   math/g2_divergence/_index.md \
   | tar -x -C "$ART"
-VENV="$(mktemp -d "$NODE/tmp/venv_lot5.XXXXXX")"
+VENV="$(mktemp -d "$SCRATCH/venv_lot5.XXXXXX")"
 python3 -m venv "$VENV"
 PY="$VENV/bin/python"
 ```
 
-Both temporary directories are created below this node's scratch tree.
+Both temporary directories are created below the session scratch tree.
 
 ## Exact rerun
 
 ```sh
-H="$NODE/harness/lot5_windowed_table"
-OUT="$(mktemp -d "$NODE/tmp/lot5_rerun.XXXXXX")"
+H=math/g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_independent
+OUT="$(mktemp -d "$SCRATCH/lot5_rerun.XXXXXX")"
 nice -n 5 "$PY" "$H/main.py" \
   --artifact "$ART" \
   --window-offset 0 --window-length 200000 \

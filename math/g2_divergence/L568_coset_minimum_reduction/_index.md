@@ -146,10 +146,10 @@ reads; the edge asserts navigation, no standing moves.
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
 pooled fresh-context verification charged to refute it -- the pool2 steward,
-whose report is committed at
-`.fractal/main.collatz.g2p.verify_g2p_pool2/REPORT.md` (lot 4), with its
+whose report is committed at this claim's
+`evidence/verify/report.md` (lot 4), with its
 runnable harness beside it at
-`.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l568/`. The statement now
+`evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: the unconditional elementary
 dictionary plus the conditional reduction. The original statement is
 superseded -- retained in git and quoted whole in the report's lot-4
