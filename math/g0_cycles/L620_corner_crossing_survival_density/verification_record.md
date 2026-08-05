@@ -21,7 +21,13 @@ displacement identity and conditional certificate of (B), the fresh-unit
 phase law (C), the decimals at shown precision, the outer `sigma_3` interval
 with the depth-3 kill lower bound, and the band-population and census-growth
 laws. The exact refutation grounds and the surviving fragments are carried in
-the card's Standing section.
+the card's Standing section. That pass's report is adopted whole at
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/report|the ladder/corner docket's verification lane]],
+beside its lot-4 keeper leg
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/lot4_l620_survival_density/verify_lot4.py|verify_lot4.py]]
+— the disjoint symbolic/exact-rational leg that exhibits the refuting
+depth-one cylinder, the omitted survivor mass, and the unsafe width
+annotation.
 
 The statement was repaired whole at the owner's pen: the threshold event
 retained in part (D), `sigma_1`/`sigma_2` re-presented as certified brackets

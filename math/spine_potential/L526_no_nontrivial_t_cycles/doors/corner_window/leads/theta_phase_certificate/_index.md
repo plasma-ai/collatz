@@ -43,7 +43,12 @@ RHS with `e(−kt/P)` is `Q(−t)`, witnessed at `t = 2147977` (one triple in
 `t+{1..W}`, none in `−t+{1..W}`, so `Q(t) ≥ 1` while the filed RHS is
 `≤ 0.9558… < 1` by the page's own majorant). Also: `h_3` counts triples with
 multiplicity (32,509) vs 31,998 distinct residues — the set-vs-multiset
-convention must be stated. **Surviving under the stipulated attacks:** the
+convention must be stated. The pooled report is adopted at
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/report|the ladder/corner docket's verification lane]],
+and the witness is re-derivable there from the lot's keeper leg
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/lot3_theta_phase_certificate/verify_lot3.py|verify_lot3.py]]
+— the only executable check of the sign refutation, since this page's own
+evidence never tests the dual sign. **Surviving under the stipulated attacks:** the
 57-state spacing certificate, the uniform `N(t) ≤ 1,653` bound, census-free
 `N(0) = 0`, every filed threshold endpoint, the safe upper decimals, and the
 zero-mode wall `Q(t) ≥ N(t)` — the genre-closing grading (the door's eighth

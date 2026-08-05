@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-08-01T08:59:47Z
+updated: 2026-08-05T05:53:27Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence
@@ -77,6 +77,14 @@ universal ladder U ∩ [0, B) independent of (A, K), with the corner
 corollary: eight explicit universal rungs sit between every live
 corner target and the cap, so the one-sided window shape at every
 live target is completion-blind.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/_index|verify/]]: The pooled fresh-context four-lot verification of the ladder/corner
+docket, adopted whole: the steward's report of record at pin
+d4dcc55e, the docket record, and the four independent keeper legs
+with their planted controls — Lot 1's refutation-failed leg for the
+universal-prefix ladder, and the legs reproducing the three narrow
+refuted-as-stated verdicts (2-adic depth wall Theorem 5(iii), theta
+dual-expansion sign, L620 bounded-depth survival clause).
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/window_and_rigidity.py|window_and_rigidity.py]]: ...
 

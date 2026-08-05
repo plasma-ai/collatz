@@ -1,0 +1,104 @@
+---
+name: spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/README
+title: Pooled four-lot verification — docket record and adopted keeper legs
+desc: |
+  Docket record for the pooled fresh-context four-lot cycle over the
+  ladder/corner docket (frozen pin d4dcc55e): the four verdicts, the
+  claim page each is booked on, the adopted keeper legs and their
+  planted controls, and the provenance of the adoption.
+tags: []
+sources: []
+created: 2026-08-05T05:52:10Z
+updated: 2026-08-05T05:52:10Z
+---
+
+# Pooled four-lot verification — docket record and adopted keeper legs
+
+Source: a pooled fresh-context verify steward's four-lot report over the
+ladder/corner docket, frozen pin `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
+(the durable reference; an ancestor of the corpus history). The report is
+adopted whole beside this page as
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/report|report]],
+and each lot's keeper leg is adopted in its own subdirectory with the
+steward's `RERUN.md` page of exact commands and planted-control
+specifications.
+
+The verification order is binding and **the verdicts move no tier**: the
+verify vehicle asserts none, and this adoption asserts none. Each verdict is
+carried, unchanged, on the claim page named below; that page — not this one —
+is where any grading is booked.
+
+| Lot | Subject | Verdict | Keeper leg | Verdict of record on |
+|---|---|---|---|---|
+| 1 | universal-prefix carry ladder (the docket's anchor) | **refutation-failed** | `lot1_universal_ladder/verify_lot1.py` | [[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma\|universal_ladder_lemma]] |
+| 2 | the 2-adic depth wall, Theorems 1–7 | **refuted-as-stated** (Theorem 5(iii) only) | `lot2_padic_depth_wall/verify_lot2.py` | [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall\|padic_depth_wall]] |
+| 3 | the theta phase certificate | **refuted-as-stated** (dual-expansion sign) | `lot3_theta_phase_certificate/verify_lot3.py` | [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index\|theta_phase_certificate]] |
+| 4 | the L620 survival-density law | **refuted-as-stated** (universal bounded-depth survival clause) | `lot4_l620_survival_density/verify_lot4.py` | [[g0_cycles/L620_corner_crossing_survival_density/verification_record\|verification_record]] |
+
+## What each leg establishes
+
+- **Lot 1** — the disjoint leg enumerates the cell by bit masks with Horner
+  carry evaluation and builds the universal side by recursive integer
+  partitions, covering 105 cells (`1 <= K <= A <= 14`, including the `K=1,2`
+  and `A=K` edge families the author engine omits), 32,752 cell words, 2,272
+  in-prefix values, and the eight corner rungs with exact margins. It prints
+  `EXHAUSTIVE_PREFIX_OK`, `CORNER_ARITHMETIC_OK`, `LOT1_REFUTATION_FAILED`
+  and exits 0; the three planted controls (`closed-cap`, `wrong-anchor`,
+  `wrong-rung`) each print `LOT1_CONTROL_DETECTED` and exit 1. This is the
+  independent leg behind the anchor's survived-whole result.
+- **Lot 2** — the disjoint leg re-derives Theorems 1–7 by literal increasing
+  tuples, closed-form residue synthesis followed by actual shortcut-orbit
+  simulation, and exact integer/`Fraction` cross-products, and proves the
+  refutation witness `3^46 < t_0 < X* < 2·3^46` — the top 46 co-depths
+  already pin the window, so the least pinning depth is 46, not the pinned
+  page's 47. It prints the odd depth-45 witness pair
+  `(11235001691093021257303, 17143627104194688654589)` and ends
+  `LOT2_REFUTATION_VERIFIED theorem=5(iii) corrected_window_pinning_depth=46`;
+  the four planted controls (`unsafe-deficit`, `bad-lift-unit`, `over-cover`,
+  `wrong-pinning-depth`) each print `CONTROL_DETECTED` and exit 1, under
+  `python3` and `python3 -O` alike.
+- **Lot 3** — the disjoint leg generates the 57 residues from the geometric
+  presentation and enumerates all 32,509 unordered triples directly, and is
+  the executable check of the dual-expansion sign refutation: at
+  `t = 2147977` the defined left side has `Q(t) >= 1` while the filed dual
+  RHS is `Q(-t) < 1`. It ends `LOT3_REFUTED_AS_STATED`; the three planted
+  controls (`widen-window`, `repair-dual-sign`, `unsafe-decimal`) each print
+  `CONTROL_FLIPPED` and exit 1.
+- **Lot 4** — the disjoint leg constructs a symbolic depth-one corner
+  cylinder and compares every bracket endpoint as an exact `Fraction`. It
+  exhibits a positive-mass depth-one Haar cylinder with `alpha_1 > 1` but
+  `P_1 - Nq^r < 0`, the surviving cylinders the printed exact `sigma_1` and
+  `sigma_2` rationals omit, and the exact width mismatch `5/2^51` against the
+  filed `2.2e-15`. It ends `LOT4_REFUTED_AS_STATED`; the three planted
+  controls (`repair-threshold`, `include-tail`, `safe-width`) each print
+  `CONTROL_FLIPPED` and exit 1.
+
+## Rerun
+
+Each `RERUN.md` beside a leg carries the steward's exact commands and control
+specifications. From the repository root, the four normal legs are:
+
+```sh
+cd math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify
+python3 lot1_universal_ladder/verify_lot1.py
+python3 lot2_padic_depth_wall/verify_lot2.py
+python3 lot3_theta_phase_certificate/verify_lot3.py
+python3 lot4_l620_survival_density/verify_lot4.py
+```
+
+All four are standard-library only, deterministic, free of floating-point
+verdict arithmetic, and write no files; each exits 0 on the recorded output
+and nonzero under any of its planted controls. A normal run of Lot 1 is a
+refutation attempt whose failure is the result; Lots 2–4 exit 0 on
+reproducing their refutations.
+
+## Provenance
+
+The four keeper legs are adopted byte-identical to the steward's filing. The
+`RERUN.md` pages are adopted with one declared repair: the invocation paths
+name these committed copies instead of the steward's node estate. The report
+is adopted whole, with the node estate written `<verify-node>`, the
+commissioning branch written `<commissioning-branch>`, and its citations of
+the four legs repointed to the adopted copies — the transformation the
+corpus's earlier pooled-report adoptions used. Committed run output carries
+zero evidentiary weight; re-run before trusting any line above.

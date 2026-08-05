@@ -32,7 +32,11 @@ the canonical form is the endpoint pinning
 `3^46 < t_0 < X* < 2·3^46` (window length
 `X* − t_0 = 5998557454460927500060 < 3^46 = 8862938119652501095929`),
 and the old clause compared `3^m` against `X*` absolutely; the odd
-depth-45 witness pair is on the steward's report. Everything else on
+depth-45 witness pair is on the steward's report, adopted at
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/report|the pooled report of record]]
+beside the lot's keeper leg
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/verify/lot2_padic_depth_wall/verify_lot2.py|verify_lot2.py]],
+which prints the pair and re-derives the corrected least depth. Everything else on
 the page survived the stipulated attacks, with the SAFE Theorem-4
 constants pinned as `9.8155e19` / `28.70` (the previously displayed
 `9.8156e19` / `28.71` are not safe lower bounds). The (iii) repair is
