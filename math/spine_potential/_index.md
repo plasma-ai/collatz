@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-08-01T11:26:51Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # spine_potential
@@ -118,6 +118,42 @@ the three fronts of the L315 decomposition. Open; map: T.
 L529 (no divergent orbit, G-div): no positive T-orbit tends to infinity.
 Equivalent to the conjunction of the two horn kills (L527 + L528); the
 divergence notion the spine shells share lives here. Open; map: T.
+
+[[spine_potential/L606_halving_realizer_correctness/_index|L606_halving_realizer_correctness/]]: L606 (the halving realizer): the five-state division-by-two relation
+on the base-3/2 tape is correct on ALL of L_{3/2} — externally
+restricting both tapes to canonical words, its graph is exactly
+{(⟨2n⟩, ⟨n⟩) : n >= 0} — and the restricted halving function is
+strictly right-sequential: a total 9-state deterministic
+transduction with no final-output function and output delay exactly
+2, optimal. Five and nine states are realization counts, not
+minimality claims. Map: T.
+
+[[spine_potential/L607_transducer_carry_sustainability/_index|L607_transducer_carry_sustainability/]]: L607 (carry sustainability on the halving machine): the exact
+restatement of L527's kill demand as terminal-carry accounting on
+the base-3/2 halving machine — divergence is exactly the deficit
+tending to infinity, and L527 is equivalent to: no positive orbit
+has both an H1-TENDING printed schedule (L577(E) form) and deficit
+tending to infinity. With the mean pin, the height-fenced 11-ban,
+and the realized-side laws through the thin-set (G3) structure, as
+recorded on the working lead. Map: T.
+
+[[spine_potential/L608_occupancy_residue_pincer/_index|L608_occupancy_residue_pincer/]]: L608 (the occupancy-residue pincer): the drift arm of the three-arm
+composition is empty, by an entropy/residue pincer with explicit
+absolute constants — a high-odd parity prefix is entropy-rare and
+residue-thin (N22), so divergent-orbit class occupancy is sublinear
+(`V_k < s_k/k^2`, `k >= 4000`), forcing `sum_i d_i < 6001` and
+`|D_N| < 6003` and making N20.2 effective. All
+divergence-conditioned; H1 consumed nowhere; critical slowness NOT
+excluded; the arm-2 wall untouched. Map: T.
+
+[[spine_potential/L609_lifetime_occupancy_density/_index|L609_lifetime_occupancy_density/]]: L609 (lifetime occupancy density): every divergent positive
+shortcut orbit has geometrically sparse class occupancy
+(`V_k < s_k lambda^k`, `lambda = 199/200`, `k >= 4078`), lifetime
+occupation below `V` in `O(V^(1-eta))` with explicit `eta > 1/81`
+(never quoted without the additive `n_4078`), superlinear running
+maximum (`liminf log X_T/log T >= gamma > 81/80`), and lifetime
+image below `V` of relative density `O(V^(-1/81))`. All
+divergence-conditioned; H1 consumed nowhere. Map: T.
 
 [[spine_potential/L62_t_gauge_capstone/_index|L62_t_gauge_capstone/]]: L62
 (t-gauge capstone): no schema-v2 certificate exists for n^alpha g(t(n)) under

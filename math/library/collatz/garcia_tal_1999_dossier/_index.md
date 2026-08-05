@@ -80,7 +80,7 @@ The frozen dossier's SHA-256 manifest: 13 payload rows, all 13 verified
 at the GT-FLOOR adjudication (the "13/13 manifest payloads verified"
 fact asserted on
 [[spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]).
-The three files above check against their rows verbatim
+The two held payloads (official.pdf, source.pdf) check against their rows verbatim
 (`shasum -a 256 -c`, ignoring rows for unheld payloads). The other ten
 payloads are not held, per the library law that only the PDF is
 canonical: they were text and page-image conversions of the PDF
