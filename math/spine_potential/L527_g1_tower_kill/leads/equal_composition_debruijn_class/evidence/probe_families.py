@@ -55,7 +55,7 @@ def row_for_global_language(
 
 def main() -> int:
     root = Path(__file__).resolve().parent
-    outdir = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "probe_output"
+    outdir = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "output" / "probe_families"
     outdir.mkdir(parents=True, exist_ok=True)
     rows: list[dict[str, object]] = []
     checks = 0

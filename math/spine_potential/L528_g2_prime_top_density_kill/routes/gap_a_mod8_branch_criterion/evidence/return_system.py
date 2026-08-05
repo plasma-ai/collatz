@@ -966,7 +966,7 @@ def run_mutations(output: Path, census_bits: int) -> dict[str, Any]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=HERE / "out" / "return_system.json")
+    parser.add_argument("--output", type=Path, default=HERE / "output" / "return_system.json")
     parser.add_argument("--census-bits", type=int, default=18)
     parser.add_argument("--mutation", choices=sorted(MUTATIONS))
     args = parser.parse_args(argv)

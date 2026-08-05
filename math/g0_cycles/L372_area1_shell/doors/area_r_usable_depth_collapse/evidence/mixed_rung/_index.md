@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-07-31T00:38:52Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung
@@ -28,12 +28,6 @@ updated: 2026-07-31T00:38:52Z
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/independent_audit.py|independent_audit.py]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/kill_tests.py|kill_tests.py]]: ...
-
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output/_index|output/]]: ...
-
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_independent/_index|output_independent/]]: ...
-
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_kill/_index|output_kill/]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/per_site_certificate.py|per_site_certificate.py]]: ...
 

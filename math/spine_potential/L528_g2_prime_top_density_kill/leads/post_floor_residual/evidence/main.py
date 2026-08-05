@@ -17,7 +17,7 @@ import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-OUT = HERE / "out"
+OUT = HERE / "output"
 OUT.mkdir(exist_ok=True)
 
 proc = subprocess.run(

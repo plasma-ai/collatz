@@ -3386,45 +3386,45 @@ gap_a_mod8_branch_criterion/evidence/corner_law.py --census-bits 24
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/return_system.py --census-bits 18 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/return_system.json
+gap_a_mod8_branch_criterion/evidence/output/return_system.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/mod8_return_criterion.py \
   --census-bits 18 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/mod8_return_criterion.json
+gap_a_mod8_branch_criterion/evidence/output/mod8_return_criterion.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/dead_route_probes.py \
   --census-bits 20 --word-length 4 --max-reset 2
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/two_completion_seed.py \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/two_completion_seed.json
+gap_a_mod8_branch_criterion/evidence/output/two_completion_seed.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/digit_cover.py --reset-depth 10 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/digit_cover.json
+gap_a_mod8_branch_criterion/evidence/output/digit_cover.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/window_rate_floor.py \
   --certificate-h 64 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/window_rate_floor.json
+gap_a_mod8_branch_criterion/evidence/output/window_rate_floor.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/occ_reach.py \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/occ_reach.json
+gap_a_mod8_branch_criterion/evidence/output/occ_reach.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/y_coordinate.py --limit 20000000 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/y_coordinate.json
+gap_a_mod8_branch_criterion/evidence/output/y_coordinate.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/probe_paired_demand.py \
   --limit 20000000 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/probe_paired_demand.json
+gap_a_mod8_branch_criterion/evidence/output/probe_paired_demand.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_system.py --limit 1048576 \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/event_system.json
+gap_a_mod8_branch_criterion/evidence/output/event_system.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_floor_effective.py
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
@@ -3432,13 +3432,13 @@ gap_a_mod8_branch_criterion/evidence/reset_readout.py
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/resolve_event_system.py \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/resolve_event_system.json
+gap_a_mod8_branch_criterion/evidence/output/resolve_event_system.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/independent_checks.py
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_cylinder_minimum.py \
   --output-dir math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/event_cylinder_minimum
+gap_a_mod8_branch_criterion/evidence/output/event_cylinder_minimum
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_clock_readout.py
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
@@ -3455,11 +3455,11 @@ gap_a_mod8_branch_criterion/evidence/b1_census_uniform_window.py 88 40   # sweep
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_weld_check.py \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/event_weld_check.json
+gap_a_mod8_branch_criterion/evidence/output/event_weld_check.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_zero_run_transport.py \
   --output math/spine_potential/L528_g2_prime_top_density_kill/routes/\
-gap_a_mod8_branch_criterion/evidence/out/event_zero_run_transport.json
+gap_a_mod8_branch_criterion/evidence/output/event_zero_run_transport.json
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\
 gap_a_mod8_branch_criterion/evidence/event_raw_grounding.py
 python3 math/spine_potential/L528_g2_prime_top_density_kill/routes/\

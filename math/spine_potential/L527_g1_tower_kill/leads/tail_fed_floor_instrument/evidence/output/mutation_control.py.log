@@ -1,8 +1,0 @@
-PASS mutation_0 (independent_check.py: shift the (RB) bracket's upper constant 2 -> 1): rc=1, caught at FAIL C1_RB_bracket
-PASS mutation_1 (independent_check.py: corrupt the (FT) series by dropping the 3-power shift): rc=1, caught at FAIL A_FT_identity
-PASS mutation_2 (independent_check.py: inflate the c=1 harmonic comparison constant to 4): rc=1, caught at FAIL D_c1_lower_bound_is_harmonic
-PASS mutation_3 (new_work.py: break the cylinder identity by dropping the seed term): rc=1, caught at FAIL N2_cylinder_identity
-PASS mutation_4 (new_work.py: inflate the Abel-Dini constant 3 -> 4): rc=1, caught at FAIL N2e_abel_dini
-PASS mutation_5 (new_work.py: claim the critical words' ratio grows linearly in D_i): rc=1, caught at FAIL N4_critical_polynomial
-
-VERDICT ALL MUTATIONS CAUGHT

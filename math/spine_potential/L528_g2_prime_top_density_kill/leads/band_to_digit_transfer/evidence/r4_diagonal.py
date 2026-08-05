@@ -27,7 +27,7 @@ converge driver code read or reused.
      depth sum 16, gap sum 9, length 25; 2^25 < 3^16; odd-slot macroblocks
      recover u (aperiodicity transport); u -> w(u) injective on the stages.
 
-Usage: python r4_diagonal.py  (writes out/r4_diagonal.json)
+Usage: python r4_diagonal.py  (writes output/r4_diagonal.json)
 """
 
 import json
@@ -45,7 +45,7 @@ from resolve_common import (
     word_states,
 )
 
-OUT = Path(__file__).resolve().parent / "out" / "r4_diagonal.json"
+OUT = Path(__file__).resolve().parent / "output" / "r4_diagonal.json"
 report = {}
 fails = []
 

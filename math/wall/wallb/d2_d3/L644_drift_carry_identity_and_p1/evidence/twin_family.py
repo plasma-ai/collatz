@@ -64,7 +64,7 @@ def main() -> int:
     p.add_argument("--kmax", type=int, default=25)
     p.add_argument("--bits", type=int, default=16)
     p.add_argument("--cutoff", type=int, default=9)
-    p.add_argument("--output", default="out/twin_family.json")
+    p.add_argument("--output", default="output/twin_family.json")
     args = p.parse_args()
 
     fam = twin_family(args.kmax)

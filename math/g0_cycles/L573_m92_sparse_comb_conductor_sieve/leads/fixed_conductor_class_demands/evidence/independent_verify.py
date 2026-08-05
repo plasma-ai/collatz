@@ -57,7 +57,7 @@ def main() -> int:
     parser.add_argument(
         "--output-dir",
         type=pathlib.Path,
-        default=here / "independent_output",
+        default=here / "output" / "independent",
     )
     ns = parser.parse_args()
     ns.output_dir.mkdir(parents=True, exist_ok=True)

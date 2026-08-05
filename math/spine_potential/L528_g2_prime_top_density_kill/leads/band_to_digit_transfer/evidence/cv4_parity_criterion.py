@@ -30,7 +30,7 @@ from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "out" / "cv4_parity_criterion.json"
+OUT = Path(__file__).resolve().parent / "output" / "cv4_parity_criterion.json"
 
 
 def v2(n: int) -> int:

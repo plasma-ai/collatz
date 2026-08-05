@@ -83,7 +83,7 @@ def main() -> int:
     parser.add_argument(
         "--out",
         type=Path,
-        default=Path(__file__).with_name("mutation_output"),
+        default=Path(__file__).with_name("output") / "mutations",
     )
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)

@@ -22,12 +22,12 @@ HERE = Path(__file__).resolve().parent
 LEGS = [
     [sys.executable, str(HERE / "governance_check.py"), "--bits", "14",
      "--m-max", "5001", "--k-steps", "300",
-     "--output", "out/governance.json"],
+     "--output", "output/governance.json"],
 ]
 
 
 def main():
-    (HERE / "out").mkdir(exist_ok=True)
+    (HERE / "output").mkdir(exist_ok=True)
     for cmd in LEGS:
         name = Path(cmd[1]).name
         print(f"== {name}")

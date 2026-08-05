@@ -4,7 +4,7 @@
 Usage:
     python3 kill_tests.py [OUTPUT_DIR] [--proof PATH] [--census-dir PATH]
 
-Inputs default to mixed_rung_proof.md and mixed_rung_output/ beside this
+Inputs default to mixed_rung_proof.md and output/ beside this
 script; pass --proof/--census-dir when the proof document or the census
 output directory live elsewhere (the tracked evidence layout).
 """
@@ -26,9 +26,9 @@ def main() -> int:
     parser.add_argument("--proof", default=None)
     parser.add_argument("--census-dir", default=None)
     args = parser.parse_args()
-    output = Path(args.output_dir).resolve() if args.output_dir else here / "kill_test_output"
+    output = Path(args.output_dir).resolve() if args.output_dir else here / "output" / "kill"
     proof_path = Path(args.proof).resolve() if args.proof else here / "mixed_rung_proof.md"
-    census_dir = Path(args.census_dir).resolve() if args.census_dir else here / "mixed_rung_output"
+    census_dir = Path(args.census_dir).resolve() if args.census_dir else here / "output"
     output.mkdir(parents=True, exist_ok=True)
 
     proof = proof_path.read_text(encoding="utf-8")

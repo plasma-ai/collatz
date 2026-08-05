@@ -1,5 +1,0 @@
-{
-  "expected_failure": "the odd-valuation law is load-bearing",
-  "mutation": "assert even v_2(x-1) survives the corner",
-  "refutation": "('mutation refuted', 17, 4, 1, 1)"
-}

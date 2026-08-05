@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:16:57Z
-updated: 2026-08-01T09:34:15Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/evidence/verify
@@ -29,7 +29,5 @@ words, exactly 2 divisible carries, both trivial rotations with
 realizers 1 and 2).  Run:
 `python3 fresh_params.py output/ka_fresh` (seconds; writes
 `report.json`; exit 0 = pass).
-
-[[spine_potential/L315_reaching_one_iff_kills/leads/anchor_coordinate_sufficiency/evidence/verify/output/_index|output/]]: Courtesy snapshot home for fresh_params.py runs (ka_fresh/report.json); zero evidentiary weight until re-run.
 
 ***

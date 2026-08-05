@@ -1,6 +1,0 @@
-COMMAND: python3 event_system.py --limit 1048576 --mutation pair_closes_target --output event_system.json
-EXIT: 1
-STDOUT:
-MUTATION FIRED pair_closes_target: (619, 39, 1, 29, 3, 1, 33, 1)
-
-STDERR:

@@ -77,7 +77,7 @@ def invpow(base, exponent, M):
 
 def main() -> int:
     here = Path(__file__).resolve().parent
-    output = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else here / "independent_output"
+    output = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else here / "output" / "independent"
     if len(sys.argv) > 2:
         raise SystemExit("usage: independent_audit.py [OUTPUT_DIR]")
     output.mkdir(parents=True, exist_ok=True)

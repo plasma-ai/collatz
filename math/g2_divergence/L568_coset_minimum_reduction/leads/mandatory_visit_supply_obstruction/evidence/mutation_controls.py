@@ -44,7 +44,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--output-dir", type=Path,
-        default=Path(__file__).with_name("mutation_output"),
+        default=Path(__file__).with_name("output") / "mutations",
         help="destination for mutation transcripts",
     )
     args = parser.parse_args()

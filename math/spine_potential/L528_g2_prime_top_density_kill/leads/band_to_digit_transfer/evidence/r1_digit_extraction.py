@@ -17,7 +17,7 @@ converge driver code read or reused.  Checks, with exact integers only:
      stage N (both compute m_* digits).
      Two-route S_2 consistency: term summation vs C_K 3^{-D_K} at depth K.
 
-Usage: python r1_digit_extraction.py  (writes out/r1_digit_extraction.json)
+Usage: python r1_digit_extraction.py  (writes output/r1_digit_extraction.json)
 """
 
 import itertools
@@ -37,7 +37,7 @@ from resolve_common import (
     word_states,
 )
 
-OUT = Path(__file__).resolve().parent / "out" / "r1_digit_extraction.json"
+OUT = Path(__file__).resolve().parent / "output" / "r1_digit_extraction.json"
 report = {}
 fails = []
 

@@ -1,9 +1,0 @@
-BAND_ESCAPE_ENTROPY_PROBE PASS
-anchors=60000 T_letters=162625 band_failures=0 balance_failures=0
-T_complexities={"128": 1136, "16": 26, "32": 91, "64": 309, "8": 9}
-anchor_complexities={"128": 1832, "16": 61, "32": 215, "64": 688, "8": 20}
-survey_fixture_stream_mislabeled=True
-Theorem_A_nonvacuous=1008 violations=0
-mutations: all-depth2 balance=False; tau+1={'seed': 55, 'N': 8, 'tau': 18, 'earlier_position': 4, 'factor': '01111010'}
-x0=27: repeat_index=69, first_non_gap_one=6
-verdict=SURVIVED_PROBE

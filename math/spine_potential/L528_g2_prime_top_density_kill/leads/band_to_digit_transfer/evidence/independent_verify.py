@@ -26,7 +26,7 @@ import json
 from itertools import product
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "out" / "independent_verify.json"
+OUT = Path(__file__).resolve().parent / "output" / "independent_verify.json"
 report: dict[str, object] = {}
 
 

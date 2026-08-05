@@ -433,8 +433,8 @@ Re-run, from this directory:
 ```sh
 python3 evidence/mixed_rung/census.py evidence/mixed_rung/output
 python3 evidence/mixed_rung/per_site_certificate.py
-python3 evidence/mixed_rung/independent_audit.py evidence/mixed_rung/output_audit
-python3 evidence/mixed_rung/kill_tests.py evidence/mixed_rung/output_kill \
+python3 evidence/mixed_rung/independent_audit.py evidence/mixed_rung/output/independent
+python3 evidence/mixed_rung/kill_tests.py evidence/mixed_rung/output/kill \
   --proof mixed_rung.md --census-dir evidence/mixed_rung/output
 ```
 

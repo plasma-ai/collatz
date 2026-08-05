@@ -129,7 +129,7 @@ def digest_rows(rows: list[dict[str, object]]) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("output_dir", nargs="?", type=Path,
-                    default=Path(__file__).with_name("haar_proxy_probe_output"))
+                    default=Path(__file__).resolve().parent.parent / "output" / "haar_proxy_probe")
     ap.add_argument("--drift", type=int, default=2)
     args = ap.parse_args()
     assert args.drift in (1, 2)

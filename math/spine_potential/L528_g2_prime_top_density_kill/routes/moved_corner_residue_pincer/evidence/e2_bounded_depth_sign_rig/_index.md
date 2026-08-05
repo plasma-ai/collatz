@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-07-31T03:37:04Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig
@@ -23,8 +23,6 @@ updated: 2026-07-31T03:37:04Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/FORMULATION|FORMULATION]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/gate_separator.py|gate_separator.py]]: ...
-
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig/output/_index|output/]]: ...
 
 ***
 

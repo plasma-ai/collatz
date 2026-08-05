@@ -160,7 +160,7 @@ def main() -> int:
     parser.add_argument(
         "--out",
         type=Path,
-        default=Path(__file__).with_name("independent_output"),
+        default=Path(__file__).with_name("output") / "independent",
     )
     args = parser.parse_args()
     checks = Checks()

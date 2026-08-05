@@ -46,7 +46,7 @@ from fractions import Fraction
 from itertools import product
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "out" / "converge_attack.json"
+OUT = Path(__file__).resolve().parent / "output" / "converge_attack.json"
 report: dict[str, object] = {}
 
 

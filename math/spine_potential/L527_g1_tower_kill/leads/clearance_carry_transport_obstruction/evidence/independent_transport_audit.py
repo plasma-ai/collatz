@@ -248,7 +248,7 @@ def main() -> int:
         "output_dir",
         nargs="?",
         type=Path,
-        default=Path(__file__).resolve().parent / "independent_output",
+        default=Path(__file__).resolve().parent / "output" / "independent",
     )
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)

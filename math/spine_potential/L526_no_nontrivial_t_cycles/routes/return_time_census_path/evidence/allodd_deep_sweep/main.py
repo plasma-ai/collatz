@@ -42,7 +42,7 @@ V_MAX = 74
 V_MIN = int(sys.argv[1]) if len(sys.argv) > 1 else 50
 STEP_CAP = 4000  # T-steps allowed after the all-odd run before flagging
 
-OUT = pathlib.Path(__file__).with_name("out") / "allodd_deep_census.json"
+OUT = pathlib.Path(__file__).with_name("output") / "allodd_deep_census.json"
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
 

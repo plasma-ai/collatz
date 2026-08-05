@@ -102,7 +102,7 @@ def main() -> int:
     p.add_argument("--bits", type=int, default=14)
     p.add_argument("--jmax", type=int, default=60)
     p.add_argument("--R", type=int, default=600)
-    p.add_argument("--output", default="out/offset_is_logratio.json")
+    p.add_argument("--output", default="output/offset_is_logratio.json")
     args = p.parse_args()
 
     ident = check_identity(args.bits)

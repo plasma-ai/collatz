@@ -1,8 +1,0 @@
-PASS N1(i) purely periodic: nu(w) = -C_p/D exactly, D = 3^k - 2^p :: p=11 k=8 div=True D=4513 C_p=50440; p=11 k=8 div=True D=4513 C_p=8065; p=5 k=5 div=True D=211 C_p=211; p=7 k=6 div=True D=601 C_p=1330; p=3 k=3 div=True D=19 C_p=19; p=13 k=9 div=True D=11491 C_p=306736
-PASS N1(ii) DIV* holds iff 3^k > 2^p on purely periodic words :: p=11,k=8: 3^k>2^p=True P(1+S)@30p=1.798e+16; p=11,k=8: 3^k>2^p=True P(1+S)@30p=4.115e+15; p=5,k=5: 3^k>2^p=True P(1+S)@30p=5.185e+26; p=7,k=6: 3^k>2^p=True P(1+S)@30p=1.487e+23; p=3,k=3: 3^k>2^p=True P(1+S)@30p=1.410e+16; p=13,k=9: 3^k>2^p=True P(1+S)@30p=7.302e+12
-PASS N1(iii) divergent-regime periodic words have nu < 0 and a nonzero bit in every high band checked :: p=11,k=8: nu=-11.176601 <0, ones in bits[250,300)=26; p=11,k=8: nu=-1.787060 <0, ones in bits[250,300)=24; p=5,k=5: nu=-1.000000 <0, ones in bits[250,300)=50; p=7,k=6: nu=-2.212978 <0, ones in bits[250,300)=18; p=3,k=3: nu=-1.000000 <0, ones in bits[250,300)=50; p=13,k=9: nu=-26.693586 <0, ones in bits[250,300)=24
-PASS N1(iv) eventually periodic: nu = -(2^L C_p + D C_L)/(D 3^{O_L}) < 0, matching the raw residue at every depth checked :: 24 cases, all nu < 0
-PASS N1(v) the gcd-23 witness word fails DIV* (2 ones per 11 letters) :: 3^2 = 9 < 2^11 = 2048; P(1+S) at N=110,220,330 = ['0.0098', '0.0098', '0.0098']
-
-CHECKS=5 FAILURES=0
-RESULT PASS

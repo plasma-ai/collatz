@@ -28,7 +28,7 @@ import json
 from fractions import Fraction
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "out" / "cv3_branch_escape.json"
+OUT = Path(__file__).resolve().parent / "output" / "cv3_branch_escape.json"
 
 
 def v2(n: int) -> int:

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T05:30:00Z
-updated: 2026-07-31T06:22:17Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/conductor_monotonicity
@@ -30,8 +30,6 @@ Exits 0.
 (720→72, 120→12, 133→13, 10→1 — each refused by the run-time
 derivation checks against the L328 citation pin). Exits 0 iff every
 corruption is refused.
-
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/conductor_monotonicity/output/_index|output/]]: ...
 
 ***
 

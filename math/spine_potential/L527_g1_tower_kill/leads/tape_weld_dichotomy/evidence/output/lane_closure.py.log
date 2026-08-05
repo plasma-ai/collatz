@@ -1,7 +1,0 @@
-PASS N4(i) the convergent conductor signs alternate along the ladder :: eps = [1, -1, 1, -1, 1, -1]
-PASS N4(ii) coherence: X_j === -3^{K_j-K_{j+1}} X_{j+1} (mod 2^{A_j}) :: 4980 consecutive-rung cells over 996 words
-PASS N4(iii) unwinding the twist returns exactly prefix compatibility of R :: 1000 cells; X_j D_j^{-1} = R_{A_j} = R_{A_{j+1}} mod 2^{A_j}
-PASS N4(iv) exhaustive at A=19: prefix -> (X_3, X_4) injective and X_4 alone determines X_3 :: 524288 distinct pairs over 524288 prefixes; twist relation holds at every one
-
-CHECKS=4 FAILURES=0
-RESULT PASS

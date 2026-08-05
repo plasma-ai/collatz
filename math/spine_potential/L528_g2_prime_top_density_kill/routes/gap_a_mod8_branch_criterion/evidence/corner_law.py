@@ -673,7 +673,7 @@ def normal_run(output: Path, census_bits: int) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path,
-                        default=Path(__file__).resolve().parent / "out" / "corner_law.json")
+                        default=Path(__file__).resolve().parent / "output" / "corner_law.json")
     parser.add_argument("--census-bits", type=int, default=20)
     parser.add_argument("--mutation", choices=sorted(MUTATIONS))
     args = parser.parse_args()

@@ -255,4 +255,5 @@ math/g1_tower/L610_two_run_hop_ceiling/evidence/output/
 # link rows or commits. Already-tracked outputs stay tracked; an
 # intentional new committed output uses `git add -f`.
 **/evidence/output/
+**/evidence/*/output/
 **/evidence/aggregate_output/

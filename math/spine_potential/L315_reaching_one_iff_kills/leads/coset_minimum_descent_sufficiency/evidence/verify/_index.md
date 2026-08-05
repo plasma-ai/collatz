@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:16:57Z
-updated: 2026-08-01T09:34:15Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/evidence/verify
@@ -31,7 +31,5 @@ nonprincipal), and the congruence ghost (5,6,1) with its exact
 power-of-two lift failing.  Run:
 `python3 fresh_params.py output/kcmd_fresh` (seconds; writes
 `report.json`; exit 0 = pass).
-
-[[spine_potential/L315_reaching_one_iff_kills/leads/coset_minimum_descent_sufficiency/evidence/verify/output/_index|output/]]: Courtesy snapshot home for fresh_params.py runs (kcmd_fresh/report.json); zero evidentiary weight until re-run.
 
 ***

@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 
 
 def main() -> int:
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "mutation_output"
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "output" / "mutations"
     out.mkdir(parents=True, exist_ok=True)
     rows: dict[str, object] = {}
     ok_all = True

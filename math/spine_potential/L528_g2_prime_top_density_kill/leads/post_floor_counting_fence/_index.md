@@ -293,7 +293,7 @@ is repaired to the surviving core. Defects found:
 - the committed fence evidence passes regardless of its own driver
   verdict — reconciled below.
 
-**Evidence reconciliation.** Every committed `out/*.json` records
+**Evidence reconciliation.** Every committed `output/*.json` records
 `countermodel_exists: false` and every direct `word_fence.py` run
 prints `NO_COUNTERMODEL_IN_THIS_FAMILY`, while `main.py` prints
 `POST_FLOOR_COUNTING_FENCE_PASS`. The driver's countermodel Boolean is

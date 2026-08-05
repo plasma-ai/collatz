@@ -16,23 +16,23 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "out"
+OUT = HERE / "output"
 OUT.mkdir(exist_ok=True)
 
 LEGS = [
-    (["digit_extraction.py", "--output", "out/digit_extraction.json"],
+    (["digit_extraction.py", "--output", "output/digit_extraction.json"],
      ["PASS digit extraction", "PASS exact tail valuation"]),
     (["zero_run_coset.py", "--max-modulus", "255",
-      "--output", "out/zero_run_coset.json"],
+      "--output", "output/zero_run_coset.json"],
      ["PASS"]),
     (["quantitative_criterion.py", "--max-modulus", "95", "--max-h", "11",
-      "--output", "out/quantitative_criterion.json"],
+      "--output", "output/quantitative_criterion.json"],
      ["PASS"]),
     (["spec_controls.py", "--spec", "TRANSFER_SPEC.md",
-      "--output", "out/spec_controls.json"],
+      "--output", "output/spec_controls.json"],
      ["PASS"]),
     (["diagonal_escape.py", "--stages", "120",
-      "--output", "out/diagonal_escape.json"],
+      "--output", "output/diagonal_escape.json"],
      ["PASS"]),
     (["cv4_parity_criterion.py"],
      ["CV4 PASS closed form", "CV4 PASS necessity", "CV4 PASS mutation"]),

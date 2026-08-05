@@ -1,6 +1,0 @@
-COMMAND: python3 event_system.py --limit 1048576 --mutation delete_charge --output event_system.json
-EXIT: 1
-STDOUT:
-MUTATION FIRED delete_charge: ('delete_charge', 619)
-
-STDERR:

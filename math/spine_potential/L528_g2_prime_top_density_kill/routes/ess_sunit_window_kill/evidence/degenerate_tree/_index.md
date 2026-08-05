@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T05:30:00Z
-updated: 2026-07-31T06:22:17Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/degenerate_tree
@@ -25,8 +25,6 @@ a pre-registration tamper detector, kept distinct. Exits 0.
 every actual transition, ESS multiplier vs the computed
 instantiation, rank, unit-gap cap, s=0 conductor). Exits 0 iff every
 corruption is refused.
-
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/degenerate_tree/output/_index|output/]]: ...
 
 ***
 

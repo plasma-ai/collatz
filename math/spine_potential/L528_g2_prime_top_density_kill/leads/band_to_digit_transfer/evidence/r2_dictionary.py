@@ -26,7 +26,7 @@ converge driver code read or reused.
      - low lift a_N < P_N <=> a_N = [C_N Q_N^{-1}]_{P_N};
      - C_N is a unit mod 3 at gap one (C_N == 2^{H_{N-1}} mod 3).
 
-Usage: python r2_dictionary.py  (writes out/r2_dictionary.json)
+Usage: python r2_dictionary.py  (writes output/r2_dictionary.json)
 """
 
 import json
@@ -38,7 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolve_common import inv_mod, least_pos, named_corner_words, word_states
 
-OUT = Path(__file__).resolve().parent / "out" / "r2_dictionary.json"
+OUT = Path(__file__).resolve().parent / "output" / "r2_dictionary.json"
 report = {}
 fails = []
 

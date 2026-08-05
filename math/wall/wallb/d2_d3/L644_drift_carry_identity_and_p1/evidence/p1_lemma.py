@@ -83,7 +83,7 @@ def trace(head: int, ell: int) -> dict | None:
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--bits", type=int, default=15)
-    p.add_argument("--output", default="out/p1_lemma.json")
+    p.add_argument("--output", default="output/p1_lemma.json")
     args = p.parse_args()
 
     rows = []

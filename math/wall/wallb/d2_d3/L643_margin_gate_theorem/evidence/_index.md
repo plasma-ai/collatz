@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # wall/wallb/d2_d3/L643_margin_gate_theorem/evidence
@@ -24,10 +24,6 @@ scale flags --bits / --m-max / --k-steps.
 [[wall/wallb/d2_d3/L643_margin_gate_theorem/evidence/main.py|main.py]]:
 Aggregating entry point: runs the governance leg at audit scale;
 ~30 s.
-
-[[wall/wallb/d2_d3/L643_margin_gate_theorem/evidence/out/_index|out/]]: Machine-written run output (governance.json), regenerated on
-every run of evidence/main.py. Committed for inspection only;
-carries zero evidentiary weight -- verify by re-running.
 
 ***
 

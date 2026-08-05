@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:50:00Z
-updated: 2026-07-30T22:00:59Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence
@@ -59,8 +59,6 @@ integer or Fraction comparison.
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/main.py|main.py]]: the green gate — runs the core legs of all four implementations
 with pinned arguments and requires each printed verdict line; exit 0 =
 green (~3 min). The heavier standalone legs are listed in its docstring.
-
-[[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/out/_index|out/]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/quantitative_criterion.py|quantitative_criterion.py]]: ...
 

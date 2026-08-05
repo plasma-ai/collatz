@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:28:37Z
-updated: 2026-07-31T12:33:20Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e4_anchor_rate_dict
@@ -32,11 +32,6 @@ updated: 2026-07-31T12:33:20Z
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e4_anchor_rate_dict/cv_periodic_cert.py|cv_periodic_cert.py]]: ...
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e4_anchor_rate_dict/main.py|main.py]]: ...
-
-[[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e4_anchor_rate_dict/output/_index|output/]]: Generated finite-scope verdicts of the e4 gate's attack pair:
-the DICT/intersection census JSON and its second-implementation
-validation transcript. Regenerate-on-demand via the leg's
-main.py; zero evidentiary weight.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/moved_corner_residue_pincer/evidence/e4_anchor_rate_dict/rv_dict.py|rv_dict.py]]: ...
 

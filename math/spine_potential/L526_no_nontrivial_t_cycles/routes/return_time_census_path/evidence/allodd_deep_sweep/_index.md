@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:10:00Z
-updated: 2026-07-30T09:48:33Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/allodd_deep_sweep
@@ -31,10 +31,7 @@ asserted against the floor formula), the all-odd jump identity
 T^v(u*2^v - 1) = 3^v*u - 1 (checked on fixtures), and per-integer
 descent to below the start. Argument = the sweep floor V (default 50,
 ~41 s; 44 reproduces the full 340,978,513-integer run); writes
-untracked out/allodd_deep_census.json after every stratum.
-
-[[spine_potential/L526_no_nontrivial_t_cycles/routes/return_time_census_path/evidence/allodd_deep_sweep/out/_index|out/]]: Convenience record of the sweep leg's most recent run (zero
-evidentiary weight; re-run main.py to regenerate at any floor).
+untracked output/allodd_deep_census.json after every stratum.
 
 ***
 

@@ -57,7 +57,7 @@ for q, v in vals.items():
     combined *= q**v
 print(f"combined x-free modulus available = {combined} = 2^{math.log2(combined):.3f}")
 
-out = pathlib.Path(__file__).with_name("out") / "conductor_factors.json"
+out = pathlib.Path(__file__).with_name("output") / "conductor_factors.json"
 out.parent.mkdir(exist_ok=True)
 out.write_text(
     json.dumps(

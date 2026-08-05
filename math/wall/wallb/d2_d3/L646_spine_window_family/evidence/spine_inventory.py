@@ -276,7 +276,7 @@ def main() -> int:
     ap.add_argument("--depth-extra", type=int, default=120)
     ap.add_argument("--structure-t-max", type=int, default=400)
     ap.add_argument("--family-t-max", type=int, default=400)
-    ap.add_argument("--output", default="out/spine_inventory.json")
+    ap.add_argument("--output", default="output/spine_inventory.json")
     args = ap.parse_args()
 
     # --- S0: zeta implementations agree (closed form vs backward recurrence)

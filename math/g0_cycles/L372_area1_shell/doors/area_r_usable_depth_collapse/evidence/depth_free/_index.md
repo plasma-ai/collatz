@@ -41,7 +41,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:25:00Z
-updated: 2026-07-30T21:15:53Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free
@@ -93,12 +93,6 @@ updated: 2026-07-30T21:15:53Z
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_output.json|norm_bound_output.json]]: ...
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_run.log|norm_bound_run.log]]: ...
-
-[[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/output/_index|output/]]: Regenerable transcripts of the depth-free frame run and the
-frame-rule checkers (machine reports and per-leg logs). Committed
-outputs carry zero evidentiary weight — re-run depth_free/main.py
-and the standalone checkers to regenerate; these exist for
-diff-inspection only.
 
 [[g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/depth_free/renewal_reach.py|renewal_reach.py]]: ...
 

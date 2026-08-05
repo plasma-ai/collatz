@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-07-30T05:25:41Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/evidence/verify
@@ -16,7 +16,5 @@ updated: 2026-07-30T05:25:41Z
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/evidence/_index|..]]
 
 [[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/evidence/verify/main.py|main.py]]: ...
-
-[[g1_tower/L580_bounded_bank_sunit_exclusion/leads/two_completion_bank_pinch/evidence/verify/output/_index|output/]]: ...
 
 ***

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:16:57Z
-updated: 2026-08-01T09:34:15Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/verify
@@ -33,7 +33,5 @@ one-anchored words at (p,k)=(25,6); exact repetition scaling with
 (10)^17; and four fail-closed mutation controls.  Run:
 `python3 fresh_params.py output/ks_fresh` (minutes — the census
 dominates; writes `report.json`; exit 0 = pass).
-
-[[spine_potential/L315_reaching_one_iff_kills/leads/integrality_floor_sufficiency/evidence/verify/output/_index|output/]]: Courtesy snapshot home for fresh_params.py runs (ks_fresh/report.json); zero evidentiary weight until re-run.
 
 ***

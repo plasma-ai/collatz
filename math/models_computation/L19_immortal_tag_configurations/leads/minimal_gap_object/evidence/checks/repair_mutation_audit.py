@@ -33,7 +33,7 @@ MUTATIONS = {
 
 
 def main() -> int:
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "mutation_output"
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "output" / "mutations"
     out.mkdir(parents=True, exist_ok=True)
     source = (HERE / "repair_check.py").read_text()
     rows: dict[str, object] = {}

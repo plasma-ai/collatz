@@ -171,7 +171,7 @@ def scan(bits: int, sign: int) -> dict:
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--bits", type=int, default=18)
-    p.add_argument("--output", default="out/independent_l1.json")
+    p.add_argument("--output", default="output/independent_l1.json")
     args = p.parse_args()
 
     plus = scan(args.bits, 1)

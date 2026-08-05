@@ -14,7 +14,7 @@ from pathlib import Path
 
 def main() -> int:
     here = Path(__file__).resolve().parent
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else here / "mutation_output"
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else here / "output" / "mutations"
     out.mkdir(parents=True, exist_ok=True)
     proc = subprocess.run(
         [sys.executable, str(here / "two_adic_island_probe.py"),

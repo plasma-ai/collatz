@@ -41,7 +41,7 @@ Controls: member_c, all_P, PQ/QP alternating, constant d=2 (b_N = P_N - 1),
 planted realizable orbits (searched), twin-realized words NOT included (the
 plus-lane test; the twin control is the constant word, per the spec).
 
-Usage: python r3_criterion_stress.py  (writes out/r3_criterion_stress.json)
+Usage: python r3_criterion_stress.py  (writes output/r3_criterion_stress.json)
 """
 
 import json
@@ -61,7 +61,7 @@ from resolve_common import (
     Q_BLOCK,
 )
 
-OUT = Path(__file__).resolve().parent / "out" / "r3_criterion_stress.json"
+OUT = Path(__file__).resolve().parent / "output" / "r3_criterion_stress.json"
 report = {}
 fails = []
 

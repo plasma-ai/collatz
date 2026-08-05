@@ -45,7 +45,7 @@ N_k := 3^k m + C_k built from the ORBIT valuations, and N_k < 0 throughout
 for m < 0 -- the t-free content of (C).
 
 Usage: governance_check.py [--bits 14] [--m-max 5001] [--k-steps 300]
-                           [--output out/governance.json]
+                           [--output output/governance.json]
 """
 
 from __future__ import annotations
@@ -226,7 +226,7 @@ def main() -> int:
     p.add_argument("--bits", type=int, default=14)
     p.add_argument("--m-max", type=int, default=5001)
     p.add_argument("--k-steps", type=int, default=300)
-    p.add_argument("--output", default="out/governance.json")
+    p.add_argument("--output", default="output/governance.json")
     args = p.parse_args()
 
     stats: Counter = Counter({"max_layer": 0, "max_layer_minus_d": -99})

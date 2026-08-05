@@ -4,7 +4,7 @@
 Usage:
     python3 census.py [OUTPUT_DIR]
 
-The default OUTPUT_DIR is ``mixed_rung_output`` beside this file.  All
+The default OUTPUT_DIR is ``output`` beside this file.  All
 arithmetic that decides a mathematical predicate is integer arithmetic.
 """
 
@@ -443,7 +443,7 @@ def write_hashes(output: Path) -> None:
 
 def main() -> int:
     here = Path(__file__).resolve().parent
-    output = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else here / "mixed_rung_output"
+    output = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else here / "output"
     if len(sys.argv) > 2:
         raise SystemExit("usage: census.py [OUTPUT_DIR]")
     output.mkdir(parents=True, exist_ok=True)

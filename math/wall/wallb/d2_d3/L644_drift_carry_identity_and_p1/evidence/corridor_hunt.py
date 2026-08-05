@@ -32,7 +32,7 @@ def main() -> int:
     p.add_argument("--t-max", type=int, default=60)
     p.add_argument("--s-max", type=int, default=12)
     p.add_argument("--r-window", type=int, default=6)
-    p.add_argument("--output", default="out/corridor_hunt.json")
+    p.add_argument("--output", default="output/corridor_hunt.json")
     args = p.parse_args()
 
     best_off = (10**9, None)

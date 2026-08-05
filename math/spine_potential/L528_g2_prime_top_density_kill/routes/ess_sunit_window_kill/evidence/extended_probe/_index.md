@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T05:30:00Z
-updated: 2026-07-31T06:22:17Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/extended_probe
@@ -23,8 +23,6 @@ and the known five-term identity as a read-back gate. Exits 0.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/extended_probe/mutation_audit.py|mutation_audit.py]]: Fixture tamper detector: ten pre-registered seams corrupted
 separately must each force nonzero exit.
-
-[[spine_potential/L528_g2_prime_top_density_kill/routes/ess_sunit_window_kill/evidence/extended_probe/output/_index|output/]]: ...
 
 ***
 

@@ -28,7 +28,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "output_dir",
         nargs="?",
-        default=str(Path(__file__).with_name("independent_output")),
+        default=str(Path(__file__).with_name("output") / "independent"),
     )
     return parser.parse_args()
 

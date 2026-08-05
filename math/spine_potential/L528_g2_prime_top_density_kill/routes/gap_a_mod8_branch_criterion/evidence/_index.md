@@ -49,7 +49,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-08-01T08:31:18Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence
@@ -214,16 +214,6 @@ feedback words, the universal floor (FLOOR) with its exact `1/alpha`
 bracket certificates, the square-index frontier, and the reach ladder as
 exact integer inequalities; five discriminating mutation teeth; exits
 nonzero on any disagreement.
-
-[[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/out/_index|out/]]: Output artifacts — the green-run JSON reports of corner_law.py
-(census bits 24), return_system.py and mod8_return_criterion.py
-(census bits 18), two_completion_seed.py, digit_cover.py,
-window_rate_floor.py, occ_reach.py, y_coordinate.py,
-probe_paired_demand.py, event_system.py and resolve_event_system.py,
-the three corner_law red-mutation reports, the return-system
-mutation reports under mutations/, and the event-system red-tooth
-logs under event_system.mutations/; all deterministic, regenerated
-byte-identically by the cards' commands.
 
 [[spine_potential/L528_g2_prime_top_density_kill/routes/gap_a_mod8_branch_criterion/evidence/periodic_seed_closed_form.py|periodic_seed_closed_form.py]]:
 stdlib only, exact Fraction arithmetic; (PER) — the closed form of the

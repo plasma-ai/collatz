@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:05:00Z
-updated: 2026-07-30T09:48:33Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/evidence
@@ -29,9 +29,6 @@ valuations {17218217: 1}.
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/evidence/independent_verify.py|independent_verify.py]]: Independent-formula verifier (normalized q = 2/3 derivation, no
 imports from the driver): 14/14 checks against the driver's output.
-
-[[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/evidence/out/_index|out/]]: Convenience record of the conductor sieve's most recent run (zero
-evidentiary weight; re-run conductor_factors.py to regenerate).
 
 [[g0_cycles/L573_m92_sparse_comb_conductor_sieve/leads/fixed_conductor_class_demands/evidence/xfree_identity_check.py|xfree_identity_check.py]]: The identity b_A - S = 2^A - 3^K on all words through A = 14 and the
 exhaustive closing-orbit scan (both signs): every closing word

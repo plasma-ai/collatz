@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:48:33Z
+updated: 2026-08-05T00:54:49Z
 ---
 
 # wall/wallb/d2_d3/L646_spine_window_family/evidence
@@ -23,10 +23,6 @@ base word) asserted per family member, t <= 400; all-assert.
 
 [[wall/wallb/d2_d3/L646_spine_window_family/evidence/main.py|main.py]]:
 Aggregating entry point: runs both legs, fails if either fails.
-
-[[wall/wallb/d2_d3/L646_spine_window_family/evidence/out/_index|out/]]: Machine-written sweep output (spine_inventory.json), regenerated
-on every run of evidence/main.py. Committed for inspection only;
-carries zero evidentiary weight -- verify by re-running.
 
 [[wall/wallb/d2_d3/L646_spine_window_family/evidence/spine_inventory.py|spine_inventory.py]]:
 Spine structure, the complete event-state box with window law and

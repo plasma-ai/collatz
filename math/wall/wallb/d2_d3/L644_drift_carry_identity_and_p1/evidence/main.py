@@ -34,21 +34,21 @@ HERE = Path(__file__).resolve().parent
 
 LEGS = [
     [sys.executable, str(HERE / "p1_lemma.py"), "--bits", "14",
-     "--output", "out/p1_lemma.json"],
+     "--output", "output/p1_lemma.json"],
     [sys.executable, str(HERE / "independent_l1.py"), "--bits", "18",
-     "--output", "out/independent_l1.json"],
+     "--output", "output/independent_l1.json"],
     [sys.executable, str(HERE / "offset_is_logratio.py"), "--bits", "13",
-     "--jmax", "60", "--R", "600", "--output", "out/offset_is_logratio.json"],
+     "--jmax", "60", "--R", "600", "--output", "output/offset_is_logratio.json"],
     [sys.executable, str(HERE / "val1_rigidity.py"), "40000", "18"],
     [sys.executable, str(HERE / "twin_family.py"), "--kmax", "25",
-     "--bits", "16", "--output", "out/twin_family.json"],
+     "--bits", "16", "--output", "output/twin_family.json"],
     [sys.executable, str(HERE / "corridor_hunt.py"),
-     "--output", "out/corridor_hunt.json"],
+     "--output", "output/corridor_hunt.json"],
 ]
 
 
 def main():
-    (HERE / "out").mkdir(exist_ok=True)
+    (HERE / "output").mkdir(exist_ok=True)
     for cmd in LEGS:
         name = Path(cmd[1]).name
         print(f"== {name}")

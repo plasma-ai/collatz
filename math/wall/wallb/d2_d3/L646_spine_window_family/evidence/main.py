@@ -23,13 +23,13 @@ LEGS = [
     [sys.executable, str(HERE / "spine_inventory.py"),
      "--t-max", "120", "--m-neg-max", "11", "--t-pos-max", "60",
      "--m-pos-max", "7", "--depth-extra", "60", "--structure-t-max", "120",
-     "--family-t-max", "120", "--output", "out/spine_inventory.json"],
+     "--family-t-max", "120", "--output", "output/spine_inventory.json"],
     [sys.executable, str(HERE / "family_firing.py"), "--t-max", "400"],
 ]
 
 
 def main():
-    (HERE / "out").mkdir(exist_ok=True)
+    (HERE / "output").mkdir(exist_ok=True)
     for cmd in LEGS:
         name = Path(cmd[1]).name
         print(f"== {name}")
