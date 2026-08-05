@@ -30,6 +30,11 @@ present state only.
 node and campaign on this corpus operates under. Single writer; pruned, never
 appended.
 
+[[runbook|runbook]]: The captain's standing procedure at the fleet boundary: the
+durability law, reading and ordering a fleet, the pause and the resume, custody
+at the merge, working through delegates, and waking cold. Captain-only; single
+writer, pruned in place.
+
 ***
 
 The present tense of the ship, and nothing else: position, routes, standing

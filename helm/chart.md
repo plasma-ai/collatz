@@ -580,11 +580,10 @@ cells in `math/lemmas.md` before relying on any rung stated here — the ledger 
 ground truth and this page is a map of it. The OPEN ITEMS above become
 actionable only on a sponsor relaunch.
 
-Two operator-ledger cautions survive the mathematics. First, generic node
-initialization seeded an unpinned five-step profile rather than the steward
-canon; every future steward must be re-seeded from the canon until the tool has
-a steward profile. Second, background workflow agents die at step boundaries and
-the activity record exposes no usable model-attribution column; synchronous
-pinned calls from a held seat are the tested workflow repair, while served-model
-attribution remains an audit gap. These are tooling/canon items, not
-mathematical findings.
+Operating cautions are not mathematical findings and do not live on this page:
+the captain's standing procedure at the fleet boundary is `helm/runbook.md`, and
+the discipline binding every hand that drives an instrument is
+`wiki/nodes/node_authoring.md` § Operator discipline. One gap those pages cannot
+close is worth naming beside the mathematics it would distort: the activity
+record carries no dependable served-model attribution, so a claim about which
+model produced a result is an inference until the harness records it.
