@@ -2,8 +2,9 @@
 name: helm
 desc: |
   The helm: the present tense of the ship. The chart (position and
-  routes), the standing orders, the ledger, and the captain's doctrine.
-  Captain-only surfaces, pruned never appended; the past is git's.
+  routes), the standing orders, the ledger, the captain's doctrine, and
+  the runbook (procedure at the fleet boundary). Captain-only surfaces,
+  pruned never appended; the past is git's.
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
@@ -31,13 +32,14 @@ node and campaign on this corpus operates under. Single writer; pruned, never
 appended.
 
 [[runbook|runbook]]: The captain's standing procedure at the fleet boundary: the
-durability law, reading and ordering a fleet, the pause and the resume, custody
-at the merge, working through delegates, and waking cold. Captain-only; single
-writer, pruned in place.
+durability law that routes a ruling to the layer owning it, reading a fleet as a
+population, the pause and the resume, and how a judgment call reaches the
+sponsor. Captain-only; single writer, pruned in place.
 
 ***
 
 The present tense of the ship, and nothing else: position, routes, standing
-orders, budget, and the captain's doctrine. Single writer — the captain; every
-page here is pruned in place, never appended. What happened belongs to git; what
-is true and timeless belongs to `wiki/` and `math/`.
+orders, budget, the captain's doctrine, and the procedure by which the captain
+drives a fleet. Single writer — the captain; every page here is pruned in place,
+never appended. What happened belongs to git; what is true and timeless belongs
+to `wiki/` and `math/`.

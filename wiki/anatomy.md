@@ -16,9 +16,9 @@ The repository has five layers. `math/` holds the mathematics — a wiki whose
 fundamental object is the **claim**. `lean/` holds the kernel corpus (one lake
 project). `tools/` holds the shared Python package, generators, and the
 reference linter. `wiki/` (this wiki) holds the ship's method. `helm/` (a wiki)
-holds the present: chart, orders, ledger, doctrine — single-writer, captain
-only, kept by rewriting and pruning: the past is deleted, never appended or
-struck through. `tmp/` (git-excluded) holds the transient: scratch work and
+holds the present: chart, orders, ledger, doctrine, runbook — single-writer,
+captain only, kept by rewriting and pruning: the past is deleted, never appended
+or struck through. `tmp/` (git-excluded) holds the transient: scratch work and
 workflow outputs that never enter version control and are never cited by corpus
 content. The past lives in git; the working tree is timeless: no logs, no memos,
 no append-only files anywhere outside `helm/`.
