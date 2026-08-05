@@ -56,14 +56,25 @@ is silent, take the most defensible reading, record it in the affected lead's
 block, and proceed -- a detached step cannot ask. Your system instructions govern
 claim discipline; below are only this step's specifics.
 
-**Start clean -- the first filesystem action on every path, including both early
-stops below.** `$NODE_DIR/tmp/experiment/` is per-iteration scratch. Before
-anything else writes into it, delete any leftover contents and recreate the
-empty directory -- a stale artifact must never impersonate a probe you did not
-run this iteration. One exception: when this iteration's plan adopts interrupted
-work from a prior run (after a backstop save the previous iteration's probes may
-never have been graded), keep exactly what the plan names -- those probes are
-ungraded inputs to this iteration's REVIEW -- and delete the rest.
+**Start clean -- by allowlist, never blanket -- the first filesystem action on
+every path, including both early stops below.** `$NODE_DIR/tmp/experiment/` is
+per-iteration scratch, and a stale artifact must never impersonate a probe you
+did not run this iteration -- but scratch can hold custody-frozen evidence a
+blanket purge destroys, so the reset is an explicit per-directory allowlist,
+never a blanket delete: this dispatch's opening lines name the directories to
+delete (PLAN writes the allowlist into the brief directly -- an allowlist
+living only in the plan file arrives after a start-clean reflex has already
+fired). Record a pre-reset listing of `tmp/experiment/` into `SUMMARY.md`,
+delete ONLY the named directories, and stand down from deletion on ANY
+ambiguity -- a directory the allowlist does not name, a custody freeze you
+cannot rule out, no allowlist in the brief at all -- working beside the
+leftovers instead. When this iteration's plan adopts interrupted work from a
+prior run (after a backstop save the previous iteration's probes may never have
+been graded), keep exactly what the plan names -- those probes are ungraded
+inputs to this iteration's REVIEW. And when probe evidence is staged out of
+scratch ahead of a reset, the stage copies the scratch ROOT's
+register/checksum/rerun files alongside the probe dirs and verifies `shasum -c`
+from the staged copy before anything is deleted.
 
 **Preflight.** Your system instructions must be the campaign math instructions --
 the claim ladder and the seven outcome labels. If the instructions you are

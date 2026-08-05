@@ -431,6 +431,13 @@ The machinery reports success generously; these habits are what catch it.
   filed on your page", "Y is committed") is a claim to verify against git before
   acting, whoever sent it; a discrepancy is acknowledged by name — never
   silently believed, never duplicate-filed.
+- **A definitional dispute between seats is settled by the convention-source
+  row, read at the adjudicating pen.** When two seats disagree on what a
+  definition means, the grading pen reads the governing row text itself — the
+  card's own cited convention source — and rules explicitly on the record: never
+  average the readings, never inherit the louder verdict. (A dispute once turned
+  entirely on one word of a cited row, and the losing reading would have written
+  a false sentence into the corpus.)
 - **Every child init carries a `--step-timeout` sized to its role** — a wedged
   invocation otherwise stalls its loop while the subtree spends unmanaged. The
   timeout is hang defense, never a pace-setter: attack-seat floors and the
@@ -488,7 +495,13 @@ The machinery reports success generously; these habits are what catch it.
   carries a budget no longer than the node's remaining wall clock; the drain
   kills compute children before `node finish`.
 - **Sessions settling is NOT processes settling.** After any tree settles, sweep
-  and kill everything still running out of its worktrees.
+  and kill everything still running out of its worktrees. Ownership is decided
+  by CWD, never by command line: before any kill, read the process's working
+  directory (`lsof -p <pid> | grep cwd`) and match `cwd == "$WORKTREE"` or a
+  `"$WORKTREE/"` prefix — never a bare prefix glob, because fractal's naming
+  convention gives sibling and child worktrees the parent's name as a prefix, so
+  a bare prefix always overmatches (pattern-matched sweeps have SIGTERMed
+  sibling and child evidence legs mid-run).
 - **Fleet machines keep `.git/info/exclude` empty.** The file is shared by every
   linked worktree, so one hand-added line rewrites every node's commit surface
   fleet-wide (a single `/.fractal/` exclude once broke every node's

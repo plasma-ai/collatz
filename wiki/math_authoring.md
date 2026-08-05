@@ -80,6 +80,17 @@ page is how the `wiki` CLI behaves while you write one.
   the offending phrase sits inside one. After any batch edit, run `tools ledger`
   and diff `math/lemmas.md`: the ledger is generated from statements, so an
   unexpected row change is a statement-field edit to revert.
+- **A set-identity sentence names its quantification.** An equality of sets can
+  be true under catalog semantics (an upper bound on every member's read set)
+  and FALSE under the natural per-member realizability reading -- and a hostile
+  reader takes the strongest reading, so the filing pen sharpens the quantifier
+  ("readable catalog -- an upper bound on every individual word's read set,
+  never a per-word realization statement") before the sentence ships.
+- **A value quoted for a restricted window is recomputed over exactly that
+  window.** Quoting the full-window value in a sentence that states a
+  restriction files a wrong number even when the conclusion survives -- when a
+  sentence states a restriction, recompute the quoted value under exactly that
+  restriction at the pen.
 - **Evidence homes in practice.** Two facts to know when checking the anatomy's
   evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
   generates a legal `_index.md` inside each `evidence/` directory (it is a wiki
@@ -105,6 +116,21 @@ page is how the `wiki` CLI behaves while you write one.
   `-O`-immune) -- it is also the area convention for `main.py`. And when quoting
   an assertion count as evidence weight, count substantive checks: a per-step
   termination guard inside a loop can be >90 pct of a naive counter.
+- **Check messages evaluate before the guard.** Python evaluates every argument
+  at the call site, so an eagerly-evaluated f-string in a check's detail crashes
+  the very path its condition guards --
+  `check("q", d is not None and x/d < 1, f"{x/d}")` divides by `None` before
+  `check` runs. When a message's expression is only defined under the guard,
+  build the message conditionally and pass the prebuilt string.
+- **Unary minus binds tighter than `%` in Python.** `-(D*rho) % L` computes
+  `[-D·rho]_L`, not `[-x]_D` for `x = [D·rho]_L` -- compose modular reductions
+  in two explicit steps. And when an audit check fails, decide check-bug vs
+  product-bug BEFORE touching the product: the product can be right while the
+  check is wrong.
+- **Shell digest loops are a vacuous-success trap.** A zsh loop comparing
+  unquoted `$var` digests word-splits to empty-vs-empty and passes on nothing.
+  Byte-identity checks are done in Python -- hashlib over explicit paths, a
+  printed table -- never in an unquoted shell loop.
 - **A card's How-to-verify must run VERBATIM in place on bare `python3` at the
   filing pen.** A staged harness that resolves `--python` as a cwd-relative Path
   passes only for seats that feed absolute venv paths and silently fails bare
@@ -131,6 +157,11 @@ page is how the `wiki` CLI behaves while you write one.
   not, and a hurried commit sweeps them whole into the lead directory. Evidence
   drivers write only under git-excluded `output/` (or `--outdir`), never in
   place.
+- **`git check-ignore` consults the index -- rule-coverage questions pass
+  `--no-index`.** A path holding tracked files reports "not ignored" even when a
+  rule matches it, so the naive sweep answers "does this hold committed
+  content", never "do the rules cover this" (the two readings disagreed on 112
+  of 130 output dirs in one fleet-wide sweep).
 - **Full evidence batteries dirty other claims' outputs — restore before
   commit.** A full battery re-runs other claims' `evidence/main.py`, which can
   rewrite their committed outputs with run noise and drop new untracked output
@@ -140,6 +171,13 @@ page is how the `wiki` CLI behaves while you write one.
   outputs. `wiki update --path math` will also auto-link a stray evidence output
   into that claim's generated evidence index — restore the index to HEAD bytes
   too.
+- **A battery record predating a merge is stale for a finish gate whenever the
+  merge changed the BYTES of any in-set leg** -- even with perfect leg-set
+  equality, because coverage predicates are provenance-blind. The catch is a
+  certificate-provenance check: the log must exhibit output only the live bytes
+  print. (Witnessed on a leg whose census exponent changed form across a parent
+  merge -- both forms' inequalities were true, so the tooth catches provenance,
+  not a false statement.)
 - **Profile before believing a full mode is compute-heavy.** A 45-minute full
   mode can be nothing but a per-sample rebuild bug (a DFA construction sitting
   inside a sample-generator loop; hoisted, the identical coverage ran in 15 s).
@@ -174,6 +212,21 @@ page is how the `wiki` CLI behaves while you write one.
   guesses while the mathematics passed). Compute the exact count the declared
   grid forces, pin it per mode (`888` full / `152` quick), and let a mismatch
   mean what it says.
+- **Out-of-sample means varying the controlling invariant.** Two checked cells
+  that share the very invariant deciding the statement are one sample, not two
+  -- "two-cell-checked" is not out-of-sample. Identify the invariant that
+  controls the outcome and vary IT.
+- **A battery green only inside the coincidence locus proves nothing about the
+  constants.** A statement's explicit constants can be false while every checked
+  profile sits exactly where the wrong and right forms coincide (a parameter at
+  0, a dropped factor at 1). Identify the coincidence locus of wrong-vs-right
+  and test OFF it: the battery includes a cell where every parameter the
+  constants depend on is simultaneously nontrivial.
+- **Witness pins catch what aggregate counts cannot.** A recount with a
+  uniformly shifted base can pass its aggregate checks by coincidence; a named,
+  fully-resolved witness row catches the shift immediately. Never ship a probe
+  on aggregates alone -- every probe pins at least one fully-resolved witness
+  row.
 - **Runtime prose states measured, robust figures.** An evidence index that says
   "under 1 s" about a run measured at 0.988 s is true by 12 ms and reads false
   on any slower machine. Round runtime prose to figures that survive machine

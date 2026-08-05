@@ -147,6 +147,20 @@ dispatch buys, so each brief's scope assumes the full effort behind it. A tidy
 list of unexplored "directions one might consider" is a failed agent; the
 closing strongest-lead requirement is the hedge-killer.
 
+**Pure-derivation ground is never a survey angle.** An open-ended derivation
+angle -- variational, LP, anything giving the agent nothing to read or run
+early -- reliably induces it to derive everything in one giant response
+regardless of the write discipline its brief carries, dying on the
+per-response output cap with nothing on disk; three consecutive diagnosed
+failures established that the failure tracks the angle content, not the
+discipline. Route such ground to a detached probe or a priced leaf instead.
+A deep-attack brief that does run splits its angle into two or more bounded
+cells -- each a separate agent with a narrow deliverable -- and carries a
+STRUCTURAL forcing, never just an instruction to write incrementally: "write
+the report skeleton with empty sections as your FIRST action, before any
+derivation." Skeleton-first also makes growth visible from the first minutes,
+so a hung agent is distinguishable from a slow-writing one.
+
 **Launch pinned; verify it ran.** Run the fan-out per the workflow skill the
 scout seed carries at `$NODE_DIR/skills/workflow/` (its `SKILL.md` owns the
 fan-out mechanics), noting `date -u` at launch. If that skill directory is

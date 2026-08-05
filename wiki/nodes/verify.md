@@ -115,11 +115,19 @@ looks dead.
    mid-run; the omission books as a commissioning-record defect.
 4. The frozen artifact: branch, commit, and the paths of the claim pages and any
    code. The verifier reads committed bytes (`git archive <commit>` into a
-   scratch directory), never the author's working tree. Two fences ride the
+   scratch directory), never the author's working tree. Three fences ride the
    freeze. Search hygiene: every search the verifier runs names an allowed file
    or path — path-scoped reads of the extracted archive only, never repo-wide
    `grep`/`rg` over the working tree, which can surface contaminating surfaces
-   (predecessor records, sibling verdicts) and voids the blind. Pin-literal
+   (predecessor records, sibling verdicts) and voids the blind. Process-listing
+   fence: process-listing commands whose output carries other processes' COMMAND
+   LINES — `ps` with a command column, `pgrep -fl`, `top`-family with command
+   display, reading other processes' `/proc`-style state — are forbidden:
+   sibling node sessions' command lines carry seeded prompt surfaces, and
+   printing one into the verifier's context voids the blind exactly like a
+   repo-wide grep. Diagnostic process checks use pid-files or the verifier's own
+   shell's job table, or do not happen; a breached fence is an isolation stop —
+   record it, radio the commissioner, and stop rather than file. Pin-literal
    sweep: a verifier seeded from a predecessor verifier's surfaces inherits the
    SOURCE's mechanized pin literal in its step files — before start, grep the
    deployed step files for every 40-hex literal and reconcile each against this
@@ -300,6 +308,14 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   on finitely many family members quietly claimed uniform in the family
   parameter. Every uniformity claim states whether its constants depend on the
   family parameter.
+- **Extremal claims are audited in the claim's own units**: a sharpness,
+  inf/sup, or attained/not-attained sentence is checked by computing the
+  extremum in exactly the claim's own coordinates (exact-rational ratios for a
+  ratio claim), never by re-verifying neighboring absolute quantities — slack
+  margins, counts, exit codes — however many independent implementations agree
+  on those: redundant re-verification of the same coordinates adds no eyes, and
+  three structurally independent implementations have unanimously missed an
+  inverted inf/sup ratio claim exactly this way.
 - **Consequence sentences are claim surfaces**: every "hence X" / "so no Y" on a
   claim page is auditable and refutable on its own, independent of the display
   it follows — attack them separately. A stronger reading of your own corollary

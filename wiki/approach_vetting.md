@@ -94,7 +94,10 @@ Three executable forms:
   object at both signs on a small window; byte-equality means kill. Asymptotic
   variant: for divergent orbits the c-term in window drift is O(1) against terms
   growing with x — constant-blindness kills any mechanism reading only the
-  growing terms.
+  growing terms. The c = 0 calibration is the same discriminator from below: an
+  instrument that cannot distinguish carry-replenished (c = +1) from
+  valuation-starved (c = 0) division sees only the linear skeleton and is not
+  the pinch.
 
 Calibration: the single most lethal instrument on the record — a quarter of
 audited clusters die to it.
@@ -151,6 +154,21 @@ shell, at
 (candidate rung). Calibration: validated four-for-four on that door's recorded
 dead ends — each prior dead-end instrument would have been killed at plan time
 by this test, before its profiles were built.
+
+## The measure-zero ceiling gate (generic-input rigidity)
+
+Standing pre-kill for the whole "with rates, generic input" rigidity shelf:
+every such body concludes that its exceptions form a null or dimension-0 set —
+and the enemy family is COUNTABLE (one point per word), itself dimension 0, so a
+null-exceptional-set conclusion can NEVER exclude it, whatever the rates. Check:
+read the candidate theorem's conclusion clause; "outside a set of measure zero /
+dimension zero" kills on sight unless the body also carries one of the two named
+escapes — a full classification of the exceptional set (Furstenberg strength) or
+a positive-entropy hypothesis the enemy family fails. The companion input gate
+runs on the hypothesis side: a body that consumes algebraicity of its input (the
+Adamczewski–Bugeaud genre) is inadmissible when the enemy object is not known
+algebraic — in the enemy case the input IS an integer, which is exactly the
+excluded conclusion fed back as a hypothesis.
 
 ## The rename-of-live-lane novelty test
 
