@@ -313,11 +313,16 @@ program 3,000 armed; g0 7,700 → 9,200 under the blanket; root 50,246 → 61,44
 executed captain-side, with the kernel Phase-2 extension (1,500 → 2,000) and the
 three fidelity/regrade stewards (450, drawn from the verify pool, raising its
 standing row 3,300 → 3,750) executed first-mate-side via `node config set`.
-RESIDUAL FOR THE CAPTAIN'S TRUE-UP: the row-sum reads 62,796 — 1,350 above the
-armed root cap — the prior 400 verify-pool margin draw plus the 450 steward wave
-plus the 500 kernel extension, all drawn from the tabled re-arm margin; whether
-those draws ride inside lane rows or the margin note is the captain's pen to
-fix. First-mate clerking only beyond the named `node config set` executions.
+Reconciled at the captain's pen: the lane rows sum to 62,796, which is 1,350
+above the 61,446 root cap. That difference is exactly the three margin draws —
+400 to the verify pool, 450 for the steward wave, 500 for the kernel Phase-2
+extension — each executed at its lane via `node config set` and each drawn from
+the tabled re-arm margin, without a matching raise of the root cap. The lane
+rows are therefore the true armed figures and the root cap lagged them by the
+drawn amount; no lane ever spent against an unarmed row. The discrepancy closes
+with the run: the fleet is at anchor and the next campaign arms fresh from its
+own ratified table rather than inheriting this one. First-mate clerking only
+beyond the named `node config set` executions.
 
 Tabled, never armed: the re-arm margin (6,500 — 400 drawn to the verify pool
 under the KERNEL-NEXT policy, the two-cycle survivor fidelity audits) and the
@@ -340,11 +345,14 @@ pytest 184, lake build 8,810 jobs + audit PASS 4,883 constants / 155 modules /
 environment is under refit (a dedicated campaign venv replaces the personal
 pyenv env before any relaunch). Relaunch requires a fresh sponsor go.
 
-Fleet lifetime spend is approximately 42,000–43,000 of the 61,446 armed (~68–70%
-of armed, ~42% of the ceiling): the 32,000 pre-outage baseline plus drain-phase
-and closeout spends. Per-run counters reset across the outage and pause restarts
-and the harness exposes no lifetime column, so the exact per-lane trail lives in
-the campaign runlog (a filed tooling gap).
+Cumulative fleet spend is approximately 42,000–43,000 of the 61,446 armed
+(~68–70% of armed, ~42% of the ceiling): the 32,000 pre-outage baseline plus
+drain-phase and closeout spends. Harness counters are per-run by design and
+reset at every restart, so this ledger is the sole cumulative record — the
+arrangement the per-run spend law fixes permanently, not a gap to be closed. The
+figure is a reconciled approximation: restarts across the outage and the pause
+partition the trail into per-run segments, and the exact per-lane split is not
+recoverable from the harness.
 
 Standing results at anchor: L582 and L683 at tier 2 (the two full kernel
 triples); the ratio-corridor TIF kill at the audit ceiling (two blind

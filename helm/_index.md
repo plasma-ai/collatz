@@ -7,15 +7,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T20:35:56Z
-updated: 2026-08-01T06:24:36Z
+updated: 2026-08-05T05:51:24Z
 ---
 
 # helm
 
-[[chart|chart]]: Position and ranked routes — the campaign estate map at drain:
-the four kill shells' live state, the tier-2 estate, ranked open questions with
-named walls, artifact locations and pins, the drain-barred OPEN ITEMS, and the
-cold-relaunch reading order. Single writer; rewritten in place.
+[[chart|chart]]: Position and ranked routes — the estate map: the four kill
+shells' live state, the tier-2 estate, ranked open questions with named walls,
+artifact locations and pins, the OPEN ITEMS held for a sponsor relaunch, and the
+cold-start reading order. Single writer; rewritten in place.
 
 [[doctrine|doctrine]]: The captain's doctrine: what kind of problem this is, how
 the ship fights it, the sponsor's texts of record (the masthead letter and the
