@@ -287,6 +287,29 @@ verification before tier motion or use outside the authoring subtree; the
 heuristic and conditional yield estimates retain their explicitly weaker
 standing.
 
+## Literature standing (chartered primary-source pass, partial)
+
+A chartered primary-source literature pass over N1–N8 returned partial
+verdicts; it does **not** discharge the full literature/novelty audit these
+pages owe, and every N keeps its rung. Verbatim findings:
+
+- **N1, adjacent case: ADJACENT.** Simons–de Weger 2005 §2.1 carries the
+  block chain equation verbatim; the gcd corollary (the collision law
+  itself) is unstated there. **General N1: NOT-FOUND.**
+- **N2: NOT-FOUND**; its extremal ingredients (the min/max of `S(U)` over
+  words with `f` ones) are adjacent to Halbeisen–Hungerbühler 1997.
+- **N4, N6, N7, N8: NOT-FOUND in the Collatz literature.**
+- **N7(iii)'s Mertens law: PUBLISHED-SAME-SHAPE in the random-integer
+  world** (CRSZ 2014, Fernández–Fernández, Hilberdink–Luca–Tóth — the
+  typical-lcm literature): the `log_2 c̄ − log_2 r + O(1)` yield shape is
+  known there, so (iii) can be cited rather than claimed; what remains
+  unfound is its instance on actual crossing conductors.
+
+Citation consequence: any novelty prose on the adjacent-sourced results
+names the sources above; the remaining novelty surfaces are unaffected by
+this pass (its NOT-FOUND grades aim, and do not discharge, the audit). The
+full current primary-source audit remains the open act.
+
 ## Evidence
 
 `evidence/universal_crossing_collision/main.py` — exact integers, standard

@@ -13,12 +13,25 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T00:38:52Z
-updated: 2026-07-31T00:38:52Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/_index|evidence/]]: Evidence attached to the full-modulus exponential-congruence lead.
+The lead's author engines live at the corner_window door's
+evidence/full_modulus_m2/; this tree holds the lead's verification
+legs under verify/.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record|verification_record]]: Non-author adversarial disposition for this lead's m = 2 kill
+(pool 8, lot 4, frozen pin 5204a79c) — refuted-as-stated on one
+prose surface (largest start vs largest valuation), with the exact
+m = 2 complement identity, oddpart reading, valuation cap, exponent
+envelope, small-cell census, and twin fence all surviving
+independent reconstruction; repair shape recorded, NOT executed
+here. No tier is asserted.
 
 ***
 

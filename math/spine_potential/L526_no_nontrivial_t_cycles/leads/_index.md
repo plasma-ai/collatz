@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/leads
@@ -88,6 +88,15 @@ ell <= W forbids. Witnesses: (7, 5) and (9, 5) share conductor, P,
 G, order and index, yet at their realized windows one misses and
 one hits; at (9, 6) NO phase certifies at all. Fixed-divisor
 orbit/order data cannot force the miss.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_uniformity_meter/_index|certificate_uniformity_meter/]]: Open lead: the observable shadow of Goedelian risk on this Pi01
+shell -- independence is undetectable from below except through
+certificate-schema fragmentation, so instrument the cycle-side
+certificate corpus (the L369 census, L371's determinant primes,
+the published m <= 91 frontier) for schema uniformity across
+cells. Uniformity progress IS proof progress, and provable
+fragmentation is the only honest independence evidence this
+problem can exhibit. Probe: a bookkeeping pass on the corpus.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling/]]: Dead: character/symbol arguments cannot close primitive m >= 3
 vanishing demands at the full modulus. Characters are
@@ -357,6 +366,16 @@ the r = 2 family at j = 7; the 7357-row residual (2514 straddles)
 is closed per-configuration by the repaired L576 bridge's mixed
 X2 shift, audit pending. The shell's difficulty index is the seam
 count r (r + 1 collapse monomials), not the metric area.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose/]]: Survivor conditioning IS quasi-stationarity: the tilt centers the
+log-multiplier at exactly zero, the conditioned mod-p walk is
+diffusive (Theta((log p)^2)), and the uniform-spectral-gap demand
+is false-shaped and unnecessary. Open lemma re-posed as
+statement (R): cone-tilted equidistribution
+P_cone(p | N(U)) <= C/p on middle-lag blocks, uniform outside an
+unconditionally Mertens-thin set, plus the centered-multiplier
+block-Doeblin lemma — a named bridge obligation, never a citation.
+Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) — the localization the tier-1
 universal-prefix lemma needs on an MCLD residual cell — reduces via

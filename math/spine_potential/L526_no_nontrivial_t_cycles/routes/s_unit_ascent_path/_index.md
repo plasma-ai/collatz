@@ -12,12 +12,19 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T16:45:00Z
-updated: 2026-07-29T19:48:53Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/s_unit_ascent_path/evidence/_index|evidence/]]: Exact GF(2)[t] verification of the link-8 function-field falsifier:
+at the cells (K, A) = (2^k - 1, 2(2^k - 1)) primitive words exist
+whose gcd with Delta_t = t^A + (1+t)^K has degree >= A/2 (k = 3, 4;
+exhaustive at k = 3, pinned witness at k = 4), against exhaustive
+off-family controls where the ratio stays small. The char-2
+Frobenius is the mechanism.
 
 ***
 
@@ -237,3 +244,40 @@ windowed form is conditional and covers only the planted stratum.
 Direction of the overlay: weaker-but-informative; its bridge obligation
 is links 7 and 9 exactly — a conditional-hypothesis attack on this route
 that does not first pose those two links is pre-priced dead here.
+
+## The function-field fence at link 8
+
+Link 8's target shape — `log gcd(rho(w), 2^A - 3^K) <= eps A` off the
+trivial-necklace powers — is FALSE over F_2[t], with committed witnesses.
+Transcribe `2 -> t`, `3 -> 1 + t`, so a word `w = (l_1, ..., l_K)` has
+carry `rho_t(w) = SUM_i (1+t)^{K-i} t^{e_{i-1}}` (`e_j` the partial
+letter sums) and conductor `Delta_t = t^A + (1+t)^K` — the exact
+analogue of the integer pair. At the cells
+`(K, A) = (2^k - 1, 2(2^k - 1))` primitive words exist whose gcd with
+`Delta_t` has degree a bounded fraction of the cell size: exhaustively,
+`deg gcd = 8 >= A/2` at `k = 3` (witness `(6, 2, 1, 1, 1, 1, 2)`, 14
+attainers), and the pinned primitive witness
+`(1, 1, 1, 1, 1, 1, 1, 2, 2, 6, 5, 2, 2, 3, 1)` reaches
+`deg gcd = 18 >= A/2` at `k = 4`; at the base cell `k = 2` the maximum
+is degree 2, attained i.a. by `(1, 1, 4)` whose ENTIRE carry divides the
+conductor. Off the family the same exhaustive computation stays small —
+maxima 4, 0, 4, 2 at the control cells `(7, 13)`, `(7, 15)`, `(6, 12)`,
+`(5, 10)`, every one strictly below `A/2` — so the linear-in-`A` gcd
+degree is a property of the cell family, not of function-field words at
+large. The mechanism is the char-2 Frobenius
+`(1+t)^{2^k} = t^{2^k} + 1`, which has no integer analogue; `evidence/`
+re-verifies all of it in exact GF(2) arithmetic.
+
+What the fence buys (a standing negative-space instrument on the gcd
+channel): every RING-GENERIC link-8 mechanism — any argument that would
+be valid verbatim over F_2[t] — is pre-killed by these witnesses, so an
+attack on link 8 must explicitly consume the archimedean place, char-0
+p-adic analyticity, or BCZ-torsion smallness, and a proposed mechanism
+that cannot name which of the three it consumes is pre-priced dead here.
+The fence is twin-safe (a statement about mechanism shape, never about
+the sign of Delta), and it is itself a lens instrument: it names the
+required +1/archimedean consumption. Upgrade path: transcribe the
+[[g0_cycles/L372_area1_shell/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound]]
+door's Padé-staircase rung through the fixture — a staircase argument
+that survives the transcription is ring-generic and dead on arrival; one
+that breaks exactly at the Frobenius names its char-0 consumption.

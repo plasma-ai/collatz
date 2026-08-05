@@ -591,6 +591,18 @@ verification before tier motion or use outside the authoring subtree. The
 collapse-to-interval-membership result, the tail-target transport identity,
 and the pointwise clause-2 universality statement owe the same verification.
 
+The program also owes the full primary-source literature audit. A chartered
+partial pass is on the record at
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/universal_crossing_collision|the
+crossing-collision page]] (Literature standing): the adjacent case of the
+collision law is verbatim in Simons–de Weger 2005 §2.1 with the gcd
+corollary unstated, the general law and the N4/N6/N7/N8 instruments are
+NOT-FOUND in the Collatz literature, and the Mertens-type lcm yield shape is
+published in the random-integer world (CRSZ 2014, Fernández–Fernández,
+Hilberdink–Luca–Tóth) — cite it there; the conductor instance remains the
+novelty surface. That pass aims the remaining audit; it does not discharge
+it.
+
 ## Roadmap
 
 - [x] State the bar before commissioning.

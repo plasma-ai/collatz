@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors
@@ -47,11 +47,34 @@ with its kill mechanism, its reusable falsification fixture, and its opt-in.
 Negative knowledge; all kills recorded-only (Tier-0 capped) except where a
 cited row carries its own tier.
 
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_corner_displacement/_index|unexplored_leads_corner_displacement/]]: Dormant door: the graded backlog on the corner window's
+displacement/carry-language and conductor/MCLD-pricing fronts --
+the forbidden-carry-pattern (FLP) cluster with its probe designs,
+counting and rate instruments, completion-side instruments with
+their bar-adjudicated re-aims, conductor and prime-assembly
+pricing, reformulation quarries, and recorded negatives.
+Survey-graded rows, never probed.
+
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles/]]:
 Dormant door: the graded backlog of unexplored cycle-side approaches --
 ideation-sweep one-liners judged meritorious, never pushed past their first
 tests. Negative space with value: each entry names a mechanism, its wall
 answer, and a priced first test.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_full_modulus/_index|unexplored_leads_full_modulus/]]: Dormant door: the graded backlog of full-modulus and
+global-arithmetic instruments on the cycle kill -- symbol and
+order instruments mod Delta, quadratic/norm-form readings, digit
+and fractional-part couplings, reformulations, and the literature
+demand-gap inventories. Survey-graded rows with exact verified
+kernels, never pushed past their first tests.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/unexplored_leads_keyhole_coordinate/_index|unexplored_leads_keyhole_coordinate/]]: Dormant door: the graded backlog of the keyhole-coordinate
+survey -- instrument, reformulation, and negative-structure
+rows on the keyhole coordinate shared by the three kill
+fronts, judged worth the record and never funded past their
+first tests. Each entry names its observation, its sign-site,
+what already reached the corpus, and the upgrade that would
+move it.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/wild_primes/_index|wild_primes/]]:
 Open door (rank 3, no handle): at primes p >= 5 the word map is a p-adic

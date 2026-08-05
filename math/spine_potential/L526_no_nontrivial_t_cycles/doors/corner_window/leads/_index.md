@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads
@@ -57,6 +57,15 @@ arbitrary weights on the 2-3 monomials, so it cannot imply
 emptiness (the 5n+1 rigs are inhabited). An escape must consume
 character additivity at the literal Delta; the survivor spends the
 margin binom(A,K) < 2^(A-74) < Delta. Tier 0.
+
+[[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion/]]: Closed lead (survey negative of record): the published spacing
+shelf is EMPTY at the displacement demand. Every surveyed genre —
+the three-distance family, its lacunary replacements, powers-mod-N,
+the Ostrowski staircase — came back wall-shaped, paying in a
+currency an existing fence has already annihilated (the
+four_currency precedent again). Reopen: a published
+specified-element gap theorem for any exponential-image multiset,
+or a failure of the spectrum's doubling law at depth. Tier 0.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate/]]: Closed lead (graded out): the discrete-Gaussian theta phase
 certificate at the (7,5) exemplar — the genre has no reductive

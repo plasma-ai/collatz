@@ -6,17 +6,24 @@ desc: |
   six-monomial collapse, the (7,11) twin), the infinite-tail and
   cyclic-invariance lemmas that make a bounded enumeration
   exhaustive, the five-step exclusion battery at small cells, the
-  size step's soundness checks, and the exact scan reproducing the
-  one-defect census with the K-bounded-domain infiniteness witness.
+  size step's soundness checks, the exact scan reproducing the
+  one-defect census with the K-bounded-domain infiniteness witness,
+  and the exact negative-conductor m-bound check behind S3.
 tags: []
 sources: []
 created: 2026-07-29T23:09:21Z
-updated: 2026-07-30T04:30:18Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/evidence
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/_index|..]]
+
+[[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/evidence/m_bound_negative_conductor/_index|m_bound_negative_conductor/]]: Exact check of S3, the negative-conductor m-bound: over the census
+tuple rule at K = 2..40 (5,705,210 tuples), every D(C) < 0 tuple has
+D(C') > 0 and m - 1 <= M(k,h,k',h'), with zero violations, the bound
+attained on 39,048 tuples, and max m = 20 in the stratum. RESULT
+SOUND.
 
 [[spine_potential/L526_no_nontrivial_t_cycles/routes/one_defect_uck_rung/evidence/main.py|main.py]]:
 Nine exact-integer checks -- the four identities the route consumes, the two
@@ -72,3 +79,10 @@ census ground: it reproduces the 52,921-configuration census and exhibits
 the infinite fixed-K family that makes a K-bounded cover table ill-posed.
 
 Integers only, standard library only, deterministic, under a second.
+
+`m_bound_negative_conductor/` is the runnable exact check behind the
+route page's statement S3 (the negative-conductor m-bound): over the
+census tuple rule at `K = 2..40` it asserts, on every `D(C) < 0` tuple,
+both `D(C') > 0` and `m - 1 <= M(k, h, k', h')`, and counts where the
+bound is attained. Same contract, its own receipt files, a few minutes
+at the receipt bounds.
