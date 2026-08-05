@@ -41,6 +41,12 @@ first for what this repository is.
 - **Pre-commit** (everything outside `math/` and `lean/`, which are gated by
   their own layers' checks): `pipx install pre-commit && pre-commit install`.
 
+- **Campaign operators**: the install lines above are for casual use — when a
+  campaign is armed, tooling installs are governed by the tooling amendment in
+  `helm/ledger.md`, and identity of a running tool is its path and its package's
+  location, never a version string; assert provenance before trusting any
+  instrument (`helm/runbook.md`).
+
 ## Orientation
 
 Start at `helm/chart.md` (the current position and ranked routes), then
