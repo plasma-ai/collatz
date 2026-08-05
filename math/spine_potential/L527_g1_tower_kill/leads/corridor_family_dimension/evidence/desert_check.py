@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 1.18 driver R3: the desert word w_D — H1's density dichotomy.
+"""Driver R3: the desert word w_D — H1's density dichotomy.
 
 Construction (runs-encoded; exact big-integer arithmetic throughout):
 
@@ -7,8 +7,8 @@ Construction (runs-encoded; exact big-integer arithmetic throughout):
   d_1 = 3, d_{i+1} = d_i^2 (fast growth);
   delta_i in {1, 2} fixed by parity, g_i = (3 d_{i+1} - 5 d_i + delta_i)/2.
 
-Purpose: settle CONVERGE's open remainder #6 (does H1 alone force a density
-floor?).  Claims verified here:
+Purpose: settle whether H1 alone forces a density floor (the page's H1
+density dichotomy).  Claims verified here:
 
   desc        : a(n_{i+1}) = a(n_i) - delta_i, delta_i in {1,2} > 0
                 (anchor scores strictly descend)
@@ -28,7 +28,7 @@ floor?).  Claims verified here:
   literal     : blocks 1..3 built literally; the raw suffix-max pd audit on
                 the literal word equals the closed form (horizon = anchor 4)
 
-Usage: python3 resolve_r3_desert.py <output-dir> [IMAX]
+Usage: python3 desert_check.py <output-dir> [IMAX]
 Default IMAX = 12 (d_12 = 3^{2^11}, ~3247 bits — exact throughout).
 Exit 0 iff FAILURES == 0.
 """

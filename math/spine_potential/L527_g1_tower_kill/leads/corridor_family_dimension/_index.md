@@ -11,7 +11,7 @@ desc: |
   nothing here closes L527.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension
@@ -27,6 +27,15 @@ h1_density.py (THEOREM E on both filed witnesses); deep_checks.py
 (hostile w_FE checks, real mutation battery); full_entropy_tools.py
 (shared exact toolkit).
 
+[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/verification_record|verification_record]]: Non-author adversarial disposition (corridor-packages docket, lots
+3-5) — all three lots refuted-as-stated on artifact surfaces:
+nonexistent usage executables and proof-location pointers. LEMMA A,
+THEOREM B, COROLLARY C, the density law, THEOREM D's formulas and
+table, THEOREM E and both optimality constants all survived by
+name. The adjudicated repairs are live in evidence/; the steward's
+disjoint legs are adopted under evidence/verify/. No tier is
+asserted; the lead remains tier 0.
+
 ***
 
 **Lead, tier 0 (author-recorded).** Rungs per clause: LEMMA A, THEOREM B with
@@ -41,7 +50,12 @@ D and the desert-word dichotomy are *candidate proofs* (THEOREM D's
 inequality and formulas are derived and machine-checked and one member is
 certified end to end, but no independent audit has run on the
 general-`ℓ` transfer); the swept `(ℓ,c)` table and every finite audit are *computational
-evidence* at exactly their stated ranges.
+evidence* at exactly their stated ranges. A first-cycle non-author pass
+returned refuted-as-stated on this lead's artifact surfaces with the
+mathematical constructions and named analytic conclusions surviving by
+name; the adjudicated artifact repairs are live in `evidence/`, and the
+disposition with its adopted verifier legs is recorded at
+[verification_record.md](verification_record.md).
 
 Conventions are `positional_height_complexity_fence`'s and
 [[g1_tower/L601_tape_infinitude_form/_index|L601]]'s. `w_FE`, `w_FS`, and

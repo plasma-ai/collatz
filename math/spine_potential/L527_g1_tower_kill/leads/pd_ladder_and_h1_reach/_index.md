@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T18:45:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach
@@ -29,14 +29,25 @@ arithmetic to 2^1000, cross-pinned on the 30k factor table; the
 certificate walks five exact schedule-family members with mutation
 controls. Exit 0 = green on every driver.
 
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/verification_record|verification_record]]: Non-author adversarial disposition for the schedule-family section
+(repair-regrade steward, lot 1) — refutation-failed: the family
+theorem over the whole inventory Π (DIV* and H1 for every W(D), the
+memberwise polynomial multiplier bound, the uniform quadratic factor
+ceiling, the realizer exclusion, and the continuum injective
+(a,b)-subfamily) survived a fresh-context independent adversarial
+cycle — the repaired surfaces' first. No tier is asserted; the lead
+remains tier 0.
+
 ***
 
 **Lead, tier 0 (author-recorded).** Rungs per clause: the pd ladder, the
 density floor, and the **complexity lemma** are *Proved* (own chain,
 elementary); W★'s class membership and height are a *candidate proof*; the
-**exclusion of W★ is a candidate proof** (the chain composed and executed, no
-independent pass yet); every table is *computational evidence* at exactly its
-stated range.
+**exclusion of W★ is a candidate proof** (the chain composed and executed;
+the repaired schedule-family section survived one fresh-context independent
+adversarial cycle — refutation-failed, recorded with its adopted keeper leg
+at [verification_record.md](verification_record.md)); every table is
+*computational evidence* at exactly its stated range.
 
 Conventions: `T(x) = (3x+1)/2` at odd `x`, `x/2` at even. For a parity word `w`,
 `v_k` is the number of consecutive `1`s starting at `k` — for an integer orbit

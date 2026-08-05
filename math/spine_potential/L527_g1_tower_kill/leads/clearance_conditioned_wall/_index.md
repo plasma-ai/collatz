@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-07-30T22:37:58Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall
@@ -28,6 +28,15 @@ bank_clause.py, the BANK-clause sample -- one exact terminating
 completion of 1^4 0 1^5 0 with plus-lane replay, pd/clearance/bank
 checks and a minus-carry mutation (13 checks, 0 failures). Exit 0 =
 green.
+
+[[spine_potential/L527_g1_tower_kill/leads/clearance_conditioned_wall/verification_record|verification_record]]: Non-author adversarial disposition for this lead (pooled
+demand-law-cluster docket, spare lot S4-CLEARWALL) —
+refuted-as-stated on the mandatory dependency leg alone: the page
+expressly consumes the live author-only L600 and L601 rows. The
+restricted theorem, its two lemmas, the block-support limitation, and
+the BANK note survived independent mathematical attacks and fresh
+evidence reruns. Graded accepted; no tier is asserted; the lead
+remains tier 0.
 
 ***
 

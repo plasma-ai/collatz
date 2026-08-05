@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # g1_tower/L428_shared_break_ledger/leads
@@ -119,6 +119,14 @@ reading. The exact repair: the anchor-stream condition equivalent
 to H1 is the clearance tending to infinity along pd anchors, not
 the depths.
 
+[[g1_tower/L428_shared_break_ledger/leads/refill_occupancy_drift_law/_index|refill_occupancy_drift_law/]]: Open lead (designed, missing mathematics): a Foster-Lyapunov
+drift law in the coordinates (v2(m+1), funding) -- the named
+missing object of the refill lane, whose refill half is the
+demand_rate_law door's object on the g = 1 face. The source
+grading demanded five properties fencing all recorded kills; the
+property list is not carried here and is flagged
+reconstruction-owing. Expensive; front-owned ground.
+
 [[g1_tower/L428_shared_break_ledger/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Dead lane, recorded so it is never re-bought: the demand rate law
 is unreachable from schedule-level data. A witness schedule
 satisfies every schedule-expressible constraint of the held price
@@ -127,6 +135,22 @@ every finite growing-spike staircase is genuinely realized and
 completes to a CONVERGENT orbit. The remaining content is the
 (d, m) coupling, input site isolated; carries the executable kill
 test.
+
+[[g1_tower/L428_shared_break_ledger/leads/seam_refill_depth_production/_index|seam_refill_depth_production/]]: Open lead: refill events and depth-production events are one
+coincidence species read at two loci (2-power moduli),
+complementary to one_purchase_both_horns's 3-power locus -- so
+one mint on the coincidence species pays both shells at once.
+Upgrade gated on the event-level census probe (designed, never
+run).
+
+[[g1_tower/L428_shared_break_ledger/leads/tao_decay_instrument/_index|tao_decay_instrument/]]: Dead lead: the Fourier-decay import idea dies at the pin's
+conductors -- with the valuation word FIXED, the offset law is a
+Dirac mass, worst-case squared Fourier coefficient exactly 1 at
+every 3^n tested (witness: the all-ones word), while bounded
+ensembles have collision probability < 1 -- so the
+average-to-worst-case gap is total. Opt-in: a nontrivial family
+remaining random AFTER conditioning (a different instrument, not
+a repair).
 
 [[g1_tower/L428_shared_break_ledger/leads/two_completion_pin/_index|two_completion_pin/]]:
 Open lead: the two-completion pin L428's prose promises exists

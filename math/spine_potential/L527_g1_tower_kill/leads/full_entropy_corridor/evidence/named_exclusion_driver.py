@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Exact growth certificates for the w_FE/w_FS realization exclusions.
 
-The universal implication is proved in NAMED_EXCLUSIONS.md.  This driver
-checks the displayed rational lower bounds and a slower-depth mutation.  The
+The universal implication is proved on the lead page (`_index.md`, section
+"Neither named witness lies in the nonnegative-integer slice").  This driver
+checks the displayed rational lower bounds and a slower-depth mutation; it is
+a finite exact audit, conditional on that section's analytic premises.  The
 optional positional argument is the JSON destination; the default is beside
 this file.
 """
@@ -82,7 +84,8 @@ def main() -> None:
     report = {
         "scope": (
             "finite exact audit of the analytic lower bounds; construction premises and "
-            "unboundedness are proved in NAMED_EXCLUSIONS.md"
+            "unboundedness are proved on the lead page (_index.md, 'Neither named "
+            "witness lies in the nonnegative-integer slice')"
         ),
         "arithmetic": "Python integers and fractions.Fraction only",
         "construction_inputs": {
@@ -96,7 +99,12 @@ def main() -> None:
             "last_two_floor_log2_values": mutation[-2:],
         },
         "integer_sign_certificate": {"3_pow_5_lt_2_pow_8": pow(3, 5) < pow(2, 8)},
-        "verdict": "both named construction words fail the nonnegative-integer realization demand",
+        "verdict": (
+            "finite audit passed: the displayed rational lower bounds hold and diverge "
+            "on the audited rows; conditional on the lead page's analytic premises "
+            "(construction and unboundedness), neither named construction word admits "
+            "a nonnegative-integer realization"
+        ),
         "checks": 4,
         "failures": 0,
     }

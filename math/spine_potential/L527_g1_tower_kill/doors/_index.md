@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/doors
@@ -45,6 +45,20 @@ Open door (rank 2): the no-bounded-recycling funnel composes the sqrt-height
 cost law (itself an open composition) and the proved collar leg into the
 statement that a tower orbit cannot finance itself by recycling; open at the
 composition, with the fiber-threading residual as its primary object.
+
+[[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_collapse_class/_index|unexplored_leads_collapse_class/]]: Dormant door: the graded backlog of collapse-class complement
+cartography -- the four walls of the eventually-quasi-affine
+class, the rational-base numeration frame and its open-problem
+floor, the three-rung drift-tower grading of the word-indexed
+Mahler hole, and the two-part certificate format any
+non-membership claim owes, with the divergence-face flag on
+the slope-log_3(2) Sturmian parity word.
+
+[[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_realization/_index|unexplored_leads_realization/]]: Dormant door: the realization-layer graded shelf -- worth-a-note
+leads never pushed past their first tests, census and no-go
+records on the realization instrument stock, and anti-re-buy
+graves with exact obstruction sites and stated opt-ins, from
+systematic sweeps of the layer where words meet integers.
 
 [[spine_potential/L527_g1_tower_kill/doors/unexplored_leads_tower/_index|unexplored_leads_tower/]]:
 Dormant door: the graded backlog of unexplored tower-side approaches --

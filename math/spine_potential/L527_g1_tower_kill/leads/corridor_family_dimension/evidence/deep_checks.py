@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""CONVERGE 1.18 -- deep hostile checks on w_FE.
+"""Deep hostile checks on w_FE.
 
-Independent of the attack's modules.  Three jobs:
-  (A) push the appearance-stabilization test to plateau 13 (K = 2..6 rows with
-      a full plateau-2K cutoff, plus a seam-specific census the attack's own
-      driver does not run);
-  (B) push the entropy floor to the plateau where the injection is genuinely
-      exponential (p_w(3q) >= 2^q at q = 13, i.e. 8192 length-39 factors);
-  (C) a REAL mutation battery: each mutation rebuilds the construction with one
-      design parameter broken and must make a NAMED check fail.  The attack's
-      own two "mutation controls" do neither (see the record).
+Independent of main.py's modules.  The word is built through plateau max_q
+plus one witness block.  Three jobs:
+  (A) the appearance-stabilization test through max_q plus one witness block
+      (K = 2..max_q/2 rows with a full plateau-2K cutoff, plus a
+      seam-specific census main.py does not run);
+  (B) the entropy floor p_w(3q) >= 2^q for q = 1..max_q (at max_q = 12:
+      4096 length-36 factors);
+  (C) a REAL mutation battery: each mutation rebuilds the construction with
+      one design parameter broken and must make a NAMED check fail.
 
 Usage: python3 deep_checks.py <max_q> [output.json]
 Exact integers only.
@@ -111,7 +111,7 @@ def first_occurrences(w, K, limit=None):
 def main():
     max_q = int(sys.argv[1])
     out = sys.argv[2] if len(sys.argv) > 2 else None
-    rep = {"stamp": "1.18", "seat": "CONVERGE deep hostile checks", "max_q": max_q,
+    rep = {"driver": "deep_checks", "max_q": max_q,
            "checks": [], "failures": []}
 
     def check(name, ok, detail=""):

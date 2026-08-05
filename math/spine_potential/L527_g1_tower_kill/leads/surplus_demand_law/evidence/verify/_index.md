@@ -11,12 +11,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
-updated: 2026-08-04T23:27:19Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verify
 
 [[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/_index|..]]
+
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verify/ratio_corridor_audit.py|ratio_corridor_audit.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verify/ratio_corridor_independent.py|ratio_corridor_independent.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/surplus_demand_law/evidence/verify/ratio_corridor_record|ratio_corridor_record]]: Verification record of the bounded-gap ratio-corridor candidate
+(Theorem A, the open-corridor (log2 3, 5/3) word corollary, the
+Fibonacci family d_i = m F_{i+c}): two independent fresh-context
+adversarial cycles, both refutation-failed, with custody digests,
+survived-clause inventories, fired rational-necessity controls,
+endpoint-fence constructions, and the L601 dual-reading fence. Both
+keeper legs adopted runnable beside this record. No tier is
+asserted.
 
 ***
 

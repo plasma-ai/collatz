@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 1.18 NEW WORK -- the corridor FAMILY and its dimension floor.
+"""The corridor FAMILY and its dimension floor.
 
 Three jobs, all exact:
 
@@ -17,7 +17,7 @@ Three jobs, all exact:
       alphabet (ell,c) = (8,3), |A| = C(7,3) = 35, whose per-symbol entropy
       floor log2(35)/8 = 0.641 nearly doubles the ell=3 construction's 1/3.
 
-Usage: python3 family_dimension.py [output.json]
+Usage: python3 main.py [output.json]
 """
 
 from __future__ import annotations
@@ -125,7 +125,7 @@ def p_ge_1_everywhere(w):
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else None
-    rep = {"stamp": "1.18", "seat": "CONVERGE new work"}
+    rep = {"driver": "main"}
 
     # ---------------------------------------------------- (A) LEMMA A ------
     A3 = [bytes((1, 0, 0)), bytes((0, 1, 0))]

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
-updated: 2026-08-04T23:34:06Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify
@@ -25,6 +25,17 @@ threshold bracket, cell membership, and R2 scaling — each with a
 deliberately red negative control.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/check_core.py|check_core.py]]: The second independent cycle's exact core leg: the two-point regrouping identity by disjoint Fraction run-block summation, the theta* bracket by million-scale integer-power inequalities, cell membership, and R2's k^2 scaling; four named negative controls each exit nonzero.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record|first_cycle_record]]: First-cycle survival record: an independent, non-author,
+fresh-context steward charged to refute the AP-ramp candidate at
+pinned commit 9aa42d28 returned refutation-failed — the collapse to
+a single Tschakaloff value, the specialized 2-adic Tschakaloff
+lemma, tail transport, and the family's DIV*-and-H1 membership all
+survived a pre-frozen attack list and a structurally disjoint keeper
+leg, adopted runnable beside this record. All the lead's fences
+retained; no tier moved.
+
+[[spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/verify_tschakaloff.py|verify_tschakaloff.py]]: ...
 
 ***
 

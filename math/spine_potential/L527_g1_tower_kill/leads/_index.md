@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads
@@ -174,6 +174,15 @@ liminf > 2.5/lambda, witness W_{5/3} (F''/C1/C3 Proved, own chain;
 C2 conditional; denominator-1..4 probes computational). Verdict:
 dead universally, alive exactly at forced superpolynomial
 complexity. Positional only; nothing here closes L527.
+
+[[spine_potential/L527_g1_tower_kill/leads/h1_oscillator_cell/_index|h1_oscillator_cell/]]: The cell H_K AND NOT DIV* is inhabited: the H1 oscillator — runs
+a_i = 4*2^i, return-tuned gaps z_i ~ 0.585 a_i, word length 25,971
+over 12 blocks, exact rational orbit from x_0 = 1 returning to
+[1,2) after every block — witnesses that every word-level lemma
+"H1 implies archimedean growth beyond limsup" is FALSE. The bounded
+sub-cell is empty (candidate: H_K forces limsup P_N(1+S_N) =
+infinity). Counterexample mine; the row-graded depth/H1-reading
+clauses are reconstruction-owing.
 
 [[spine_potential/L527_g1_tower_kill/leads/halving_realizer_correctness/_index|halving_realizer_correctness/]]: Candidate all-of-L_{3/2} correctness for the five-state
 division-by-two relation and a delay-optimal strict
@@ -510,13 +519,13 @@ R_512 > 2^511 for K <= 192), so DIV*+H1 supplies no class-uniform
 firing data. Tier 0.
 
 [[spine_potential/L527_g1_tower_kill/leads/transducer_carry_sustainability/_index|transducer_carry_sustainability/]]: Candidate exact carry-sustainability restatement of L527 on the
-base-3/2 halving machine: divergence iff the write-minus-carry deficit
-tends to infinity. The offset law has an exact height-indexed window
-form; a sound freed-carry top-window NFA forbids 11 from k=4 (exception
-set {4}); the divergent mean offset pins to log_(3/2)(2), killing
-mean-band poses; the offset word is the Sturmian coding of one explicit
-rotation. Ghost-admitting; the coherent-bottom/integrality channel
-stays open.
+base-3/2 halving machine: divergence iff the write-minus-carry
+deficit tends to infinity; the divergent mean offset pins to
+log_(3/2)(2) and the offset word is Sturmian. The short-factor
+stratum is theorem at all heights, so no factor-forcing statement
+can kill L527; the pincer empties the drift arm, timing is walled,
+ascent is excluded at every pass-gap m <= 1000. Obligation: a
+consecutive boundary-hit pass-gap upper bound.
 
 [[spine_potential/L527_g1_tower_kill/leads/transfer_gap_complement_atlas/_index|transfer_gap_complement_atlas/]]: The transfer-gap complement classified: the margin trichotomy crossed
 with increment periodicity and factor entropy covers every DIV*-and-H1
@@ -532,9 +541,8 @@ collapses to a single Tschakaloff value, and a self-contained candidate
 proof gives irrationality for the even-AP family and eventual-tail
 shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
 conclusion; parity-free algebra extends coverage to every integer
-increment, including the canonical L614 witness word, behind the same
-audit. Candidate only, pending the posed non-author audit; novelty
-unresolved.
+increment, including the canonical L614 witness word. Tier 0; two
+survived refutation cycles (evidence/verify/); novelty unresolved.
 
 [[spine_potential/L527_g1_tower_kill/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension/]]: The specialized 2-adic Tschakaloff lemma of
 tschakaloff_ramp_seed_irrationality applies verbatim to a strictly

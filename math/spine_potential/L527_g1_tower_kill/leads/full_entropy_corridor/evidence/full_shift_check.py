@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RESOLVE 1.18 driver R2: the full-shift-language corridor word w_FS.
+"""Driver R2: the full-shift-language corridor word w_FS.
 
 Construction (exact, stdlib only, integer arithmetic decides every verdict):
 
@@ -31,7 +31,7 @@ broken; a NAMED predicate must then fail; baseline must be clean):
   M4 no separator after the anchor      -> anchor_run_exact fails
   M5 gadget forced to 1^q               -> factor_full fails at K = 4
 
-Usage: python3 resolve_r2_full_shift.py <output-dir> [Q_FACTOR] [Q_HEAVY]
+Usage: python3 full_shift_check.py <output-dir> [Q_FACTOR] [Q_HEAVY]
 Defaults: Q_FACTOR = 12 (word for factor/pd audits), Q_HEAVY = 9 (exact
 height/P ledgers). Exit 0 iff FAILURES == 0.
 """
@@ -411,19 +411,36 @@ def main():
                     f"log2H*(h) in [{r['log2Hstar_lo']},{r['log2Hstar_hi']}] "
                     f"K^3-ratio<={r['ratio_hi_A3']:.3f}" for r in cap_rows))
 
-    # cumulative density at plateau ends (band-pinned -> log3 2)
+    # cumulative density at plateau ends (band-pinned -> log3 2).
+    # Exact six-place decision: the final plateau-end density's six-place
+    # display is 0.630930 iff Ocum/N lies in [6309295, 6309305) / 10^7,
+    # decided by integer cross-multiplication; log3 2 lies in the same
+    # display band, certified by the exact integer power comparisons
+    # 3^15601 < 2^24727 (so log3 2 > 15601/24727 > 6309295/10^7) and
+    # 2^1054 < 3^665 (so log3 2 < 665/1054 < 6309305/10^7). No float
+    # decides this check; the float column is display only.
     dens = []
+    dens_exact = []
     Ocum = 0
     pe_idx = 0
     for i, w in enumerate(word):
         Ocum += w
         if pe_idx < len(plateau_ends) and i + 1 == plateau_ends[pe_idx]:
             dens.append((plateau_ends[pe_idx], Ocum / plateau_ends[pe_idx]))
+            dens_exact.append((plateau_ends[pe_idx], Ocum))
             pe_idx += 1
     REPORT["density_at_plateau_ends"] = dens
-    check("density_to_log3_2", abs(dens[-1][1] - 0.6309297535714574) < 0.01,
-          f"density at N={dens[-1][0]}: {dens[-1][1]:.6f} "
-          f"(log3 2 = 0.630930)")
+    REPORT["density_at_plateau_ends_exact"] = dens_exact
+    N_last, O_last = dens_exact[-1][0], dens_exact[-1][1]
+    in_band = 6309295 * N_last <= O_last * 10**7 < 6309305 * N_last
+    log32_in_band = (
+        3**15601 < 2**24727 and 15601 * 10**7 > 6309295 * 24727
+        and 2**1054 < 3**665 and 665 * 10**7 < 6309305 * 1054
+    )
+    check("density_to_log3_2", in_band and log32_in_band,
+          f"density at N={N_last}: {O_last}/{N_last} displays as "
+          f"{O_last / N_last:.6f} at six places; log3 2 certified in "
+          f"[0.6309295, 0.6309305) (= 0.630930 to six places)")
 
     # ---------------- mutation battery ----------------
     # M1 shallow anchors -> gap_dom fails

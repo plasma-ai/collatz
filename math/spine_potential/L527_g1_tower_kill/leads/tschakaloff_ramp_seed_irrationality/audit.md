@@ -190,7 +190,10 @@ rerun commands are recorded in the run-level summary.
 
 ## Remaining risks
 
-1. No non-author fresh-context proof audit has occurred.
+1. Two independent fresh-context refutation cycles have survived (the
+   records at evidence/verify/); the risk retired to its residue — no
+   kernel lift or fidelity audit has occurred, so the standing rests on
+   those two cycles alone.
 2. Novelty is unresolved: a stronger p-adic theorem may already be in the
    unfetched q-difference literature.
 3. The theorem covers eventual AP run schedules only. There is no transfer

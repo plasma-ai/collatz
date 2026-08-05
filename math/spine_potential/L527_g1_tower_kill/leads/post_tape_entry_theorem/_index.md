@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem
@@ -28,6 +28,14 @@ m-block conditional chain at V=1; util/mersenne_witnesses.py
 independently verifies the constructed Mersenne k=2 witnesses and
 the hijack window bound. Exact integers throughout, no third-party
 imports.
+
+[[spine_potential/L527_g1_tower_kill/leads/post_tape_entry_theorem/verification_record|verification_record]]: Non-author adversarial disposition for this lead (pooled
+demand-law-cluster docket, spare lot S3-POSTTAPE) — refuted-as-stated
+on the mandatory dependency leg alone: the filed package consumes the
+live author-only L600 row. Lemma S, W1–W6, the conditional no-hijack
+chain, and the constructed q = 1183 witness all survived fresh
+disjoint attacks. Graded accepted; no tier is asserted; the lead
+remains tier 0.
 
 ***
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 1.18 NEW WORK -- THEOREM E: the H1 re-anchoring law and the 2/5
+"""THEOREM E: the H1 re-anchoring law and the 2/5
 upper-density floor, tested on BOTH filed H1 witnesses.
 
 THEOREM E (Proved, own chain).  Let w satisfy H1 in L527's strong reading.

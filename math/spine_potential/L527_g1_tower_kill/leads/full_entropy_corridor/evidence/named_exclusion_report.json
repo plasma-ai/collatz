@@ -75,6 +75,6 @@
       "w_FS_floor_log2_realizer_lower_bound": 652
     }
   ],
-  "scope": "finite exact audit of the analytic lower bounds; construction premises and unboundedness are proved in NAMED_EXCLUSIONS.md",
-  "verdict": "both named construction words fail the nonnegative-integer realization demand"
+  "scope": "finite exact audit of the analytic lower bounds; construction premises and unboundedness are proved on the lead page (_index.md, 'Neither named witness lies in the nonnegative-integer slice')",
+  "verdict": "finite audit passed: the displayed rational lower bounds hold and diverge on the audited rows; conditional on the lead page's analytic premises (construction and unboundedness), neither named construction word admits a nonnegative-integer realization"
 }

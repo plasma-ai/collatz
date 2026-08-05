@@ -6,14 +6,13 @@ desc: |
   proof gives irrationality for the even-AP family and eventual-tail
   shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
   conclusion; parity-free algebra extends coverage to every integer
-  increment, including the canonical L614 witness word, behind the same
-  audit. Candidate only, pending the posed non-author audit; novelty
-  unresolved.
+  increment, including the canonical L614 witness word. Tier 0; two
+  survived refutation cycles (evidence/verify/); novelty unresolved.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T10:25:06Z
-updated: 2026-07-31T23:10:00Z
+updated: 2026-08-05T21:42:20Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/tschakaloff_ramp_seed_irrationality

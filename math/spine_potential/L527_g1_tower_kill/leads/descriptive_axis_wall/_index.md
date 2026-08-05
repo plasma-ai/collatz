@@ -205,3 +205,15 @@ constants.
 4. It does not assert that `C_res` contains a REALIZABLE word (that would be
    `¬L527`); it asserts `C_res` contains a COMPUTABLE word, which is what caps
    descriptive demands.
+
+## Prior art (print triangulation)
+
+The wall reading is UNLOCATED as a statement in print, and
+located-in-spirit across three disjoint literatures that do not cite
+each other on this point: Tao 2022 (the almost-everywhere barrier,
+measure side); Conway 1972 with Kurtz–Simon 2007 (the problem-side
+Pi02 family hardness); and Brattka et al. 2001/2018 (effective
+comeager classes contain computable points — W3's general mechanism,
+never applied to a Collatz-shaped cell), with Chaitin 1974 the
+adjacent certification wall. A mint of the wall would be new in print,
+and this triangulation is its complete prior-art set.

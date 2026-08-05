@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:00:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape
@@ -21,6 +21,14 @@ updated: 2026-08-05T02:50:54Z
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/evidence/_index|evidence/]]: Three exact-integer legs behind the escape -- the bounded whole-history compliant-prefix sweep over all odd seeds below 20000 reproducing the recorded census, direct full-orbit verification of the three named witnesses, and Proposition Delta's exact deficit law (a bijection onto odd residues, checked at N = 12 and 14) with the value-enumeration deviation reconciled as last-letter conditioning; main.py exits 0 iff every check is green.
+
+[[spine_potential/L527_g1_tower_kill/leads/whole_history_weld_escape/verification_record|verification_record]]: Non-author adversarial disposition for this lead (pooled
+demand-law-cluster docket, spare lot S5-WELDESCAPE, PROPOSITION Δ
+only) — refuted-as-stated on the mandatory dependency leg alone: the
+filed proof consumes the live author-only L600 dictionary row.
+PROPOSITION Δ itself survived every direct attack, including all
+boundary and sample-space checks. Graded accepted; no tier is
+asserted; the lead remains tier 0.
 
 ***
 

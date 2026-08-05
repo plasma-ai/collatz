@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:45:00Z
-updated: 2026-07-30T21:30:09Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence
@@ -22,6 +22,14 @@ updated: 2026-07-30T21:30:09Z
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/family_certificate.py|family_certificate.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/pd_ladder_and_h1_reach/evidence/verify/_index|verify/]]: Independent verification leg adopted from the repair-regrade steward
+(verify_fence_regrade, lot 1): a disjoint finite-state attack on the
+schedule-family theorem — exhausts every nondecreasing five-block
+prefix with depths in {21..25}, constructs each greedy word by exact
+integer power tests, recovers the schedule backwards from maximal
+runs, and compares complete finite factor sets with the claimed
+uniform quadratic ceiling. Named red input --mutate-head.
 
 ***
 

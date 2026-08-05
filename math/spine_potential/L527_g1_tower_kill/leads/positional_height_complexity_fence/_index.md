@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T20:28:07Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence
@@ -28,6 +28,14 @@ positional height three ways, exclusion corollaries at exact least
 K, the L614 boundary; vacuity_probe.py: the H1 ceiling and
 slope-floor plateau above kappa; slope_floor_probe.py: the 19/10
 floor. Mutation controls fire; exit 0 = green per driver.
+
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/verification_record|verification_record]]: Non-author adversarial disposition for the carrier-weld/strata
+surfaces reading this fence (demand-law-cluster docket, FIDELITY
+lot) — refutation-failed: the carrier note and strata section
+preserve the narrow subsumption scope, withdraw the obsolete CAP
+consequence, transcribe the corrected firing window, and reserve
+"partition" for B1. Surface-only scope: the carrier's own soundness
+was not adjudicated. Graded accepted; no tier is asserted.
 
 ***
 
@@ -534,7 +542,9 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 > evidence leg had checked indices `i < 30` only, and the observed
 > below-and-ascending behavior does not persist; the limit value and the
 > floor are unaffected — the steward's keeper leg carrying the exact
-> computation is runnable under its node's `harness/`). The same phase
+> computation is adopted runnable at
+> [evidence/verify/disjoint_lp_and_automaton.py](evidence/verify/disjoint_lp_and_automaton.py)).
+> The same phase
 > analysis at general
 > ratio `c < 5/3` gives `liminf p/K = 1 + min_φ[min(φ/c, 1−φ) + φ/(c(c−1))]`
 > — `2.222 (c=3/2)`, `2.026 (c=8/5)` — matching the measured sweep above and

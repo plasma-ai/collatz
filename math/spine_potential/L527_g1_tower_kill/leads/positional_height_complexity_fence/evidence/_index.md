@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T20:28:07Z
-updated: 2026-07-31T04:31:42Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence
@@ -30,6 +30,15 @@ updated: 2026-07-31T04:31:42Z
 [[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/slope_floor_probe.py|slope_floor_probe.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/vacuity_probe.py|vacuity_probe.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/positional_height_complexity_fence/evidence/verify/_index|verify/]]: Independent verification leg adopted from the repair-regrade steward
+(verify_fence_regrade, lot 2): the exact keeper computation behind
+the page's repaired EXTREMAL approach clause — exact LP vertices, a
+17,583-state suffix automaton agreeing with the closed factor
+formula at K = 64..1024, the exact i = 58 counterexample to
+"approached from below," and the proved nonnegative increment
+putting every i >= 58 ratio above 19/10. Named red input
+--drop-hereditary.
 
 ***
 

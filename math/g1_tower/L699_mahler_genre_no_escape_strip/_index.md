@@ -125,6 +125,26 @@ the digit-forcing door's own chain. No novelty or priority claim is made. In
 particular, the general-`L` construction and place bookkeeping remain explicit
 refutation targets rather than externally verified facts.
 
+## Threshold sharpness (the sub-threshold witness)
+
+The valuation sentence's threshold `Ds^n > v_2(r)` is necessary, not a
+drafting convenience, witnessed exactly at the cell `s=2`, `P(x)=x`,
+`c=-12`, `L=3`, `D=1`, `n=1`. There `B = -1 + 12x + 144x^3`,
+`A = -x + 24x^2 - 144x^3` is a valid Pade datum (`ord(BH-A) = 7 = L+M+1`)
+whose remainder has leading coefficient `r = 20736`, `v_2(r) = 8`, and
+2-adic primitivity fails at `j = 8` (`v_2(R_8) = 6 < 8`), so neither the
+threshold (`Ds = 2 <= 8`) nor the primitivity clause covers `n = 1` — and
+the unscoped valuation formula is indeed false there: the exact value is
+`v_2(R(q_1)) = 24` against the formula's `v_2(r) + omega Ds = 22` (the
+leading term is not uniquely minimal — `v_2(r_8 q_1^8) = 22` ties it — and
+the tied terms reinforce). At `n = 4` (`Ds^4 = 16 > 8`) the formula is
+exact, `120 = 120`. The cell was found and confirmed on the door's own
+chain by four independent implementations; `evidence/threshold_witness.py`
+re-derives it from scratch (exact integer/Fraction arithmetic, exit 0 =
+green, `RESULT: PASS (5/5 checks)`). Any future fidelity audit of the
+statement's scoping should read this witness first: it is what forced the
+quantification to its filed form.
+
 ## Roadmap
 
 - [x] Statement, self-contained proof, and the filed deterministic evidence

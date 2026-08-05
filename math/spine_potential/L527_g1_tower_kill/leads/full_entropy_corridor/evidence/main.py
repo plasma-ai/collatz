@@ -2,7 +2,7 @@
 """Exact construction and pd-verification battery.
 
 Usage:
-    python3 construction_check.py [OUTPUT_DIRECTORY]
+    python3 main.py [OUTPUT_DIRECTORY]
 
 The destination defaults to ``output/construction`` beside this file.
 """
@@ -67,7 +67,7 @@ def main() -> int:
     mutation_checks += 1
 
     report = {
-        "stamp": "1.18",
+        "driver": "main",
         "outcome": "Computational evidence",
         "arithmetic": "exact Python integers only; no floating point",
         "generated_complete_plateaus": 9,

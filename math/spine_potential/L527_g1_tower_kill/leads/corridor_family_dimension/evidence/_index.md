@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T10:45:00Z
-updated: 2026-07-31T10:45:00Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence
@@ -32,6 +32,14 @@ updated: 2026-07-31T10:45:00Z
 [[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence/h1_density.py|h1_density.py]]: ...
 
 [[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence/main.py|main.py]]: ...
+
+[[spine_potential/L527_g1_tower_kill/leads/corridor_family_dimension/evidence/verify/_index|verify/]]: Independent verification legs adopted from the corridor-packages
+steward (lots 3-5, pin 009a3af4): disjoint exact rebuilds of LEMMA
+A's control family with THEOREM B's free-bit arithmetic and the
+COROLLARY C isometry, the density law's sharpness and covering bound
+with THEOREM D's admissibility sweep, and the desert word w_D from
+the prose rule alone. Named red inputs --phi1=110,
+--criterion-shift=1, --gap-plus=7.
 
 ***
 

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""RESOLVE 1.18 driver R1: the DIV* density law and the dimension ceiling.
+"""Driver R1: the DIV* density law and the dimension ceiling.
 
-Machine layer for two analytic claims (proofs in RESOLUTION.md and the
-staged draft; this driver validates every ingredient the proofs consume):
+Machine layer for two analytic claims (proofs on the lead page,
+`_index.md`'s density-law and dimension-ceiling sections; this driver
+validates every ingredient the proofs consume):
 
 R1 (density law): DIV*(w) forces liminf_N O_N/N >= 1/log2(3) = log3(2).
   Ingredients validated exactly here:
@@ -13,7 +14,7 @@ R1 (density law): DIV*(w) forces liminf_N O_N/N >= 1/log2(3) = log3(2).
                    (on seeded pseudorandom words and a w_FE prefix)
     witness_FE   : w_FE's cumulative density -> log3(2) from the band
                    (the law is attained with equality: R1 is SHARP)
-    witness_FS   : w_FS likewise (this seat's full-shift word)
+    witness_FS   : w_FS likewise (full_entropy_corridor's full-shift word)
 
 R1b (dimension ceiling): dim_H(DIV*) <= H(log3 2) = 0.94996...;
   a fortiori dim_H(DIV* cap H1) <= 0.94996... < 1.
@@ -28,7 +29,7 @@ R1b (dimension ceiling): dim_H(DIV*) <= H(log3 2) = 0.94996...;
                    THEOREM B / R4 dimension), and H(rho*)/dim ceiling rows
                    for the summary table
 
-Usage: python3 resolve_r1_density_dim.py <output-dir>
+Usage: python3 density_dim.py <output-dir>
 Exit 0 iff FAILURES == 0.
 """
 

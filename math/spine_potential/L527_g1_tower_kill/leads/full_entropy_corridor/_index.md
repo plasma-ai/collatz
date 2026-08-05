@@ -11,7 +11,7 @@ desc: |
   owed. Positional only: closes nothing.
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-08-05T02:50:54Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor
@@ -19,6 +19,15 @@ updated: 2026-08-05T02:50:54Z
 [[spine_potential/L527_g1_tower_kill/leads/_index|..]]
 
 [[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/evidence/_index|evidence/]]: Exact drivers for the full-entropy corridor — main.py (construction and pd-verification battery), full_shift_check.py (the w_FS companion's band, pd and depth-floor checks), deep_checks.py (independent hostile battery with rebuild-and-break mutations, pushed to deep plateaus), named_exclusion_driver.py (exact growth certificates for the integer-slice exclusion corollary) and full_entropy_tools.py (the shared exact-word library). No floating-point value decides a verdict.
+
+[[spine_potential/L527_g1_tower_kill/leads/full_entropy_corridor/verification_record|verification_record]]: Non-author adversarial disposition (corridor-packages docket, lots
+1-2) — both refuted-as-stated on artifact surfaces: false
+rerun/proof-location pointers, a float-tolerance density gate that
+silently accepted counterexamples, and an overbroad
+factor-statistics consequence; the mathematical cores survived by
+name. The adjudicated repairs are live in evidence/; the steward's
+disjoint legs are adopted under evidence/verify/. No tier is
+asserted; the lead remains tier 0.
 
 ***
 
@@ -28,7 +37,12 @@ ceiling, the appearance-stabilization lemma, the cap consequence, and the
 full-shift ceiling (`w_FS`) are *candidate proofs awaiting independent
 adversarial audit*. The finite tables are *computational evidence* at exactly
 their stated ranges. The literature pass is a *partial result*: novelty is
-owed, not asserted.
+owed, not asserted. A first-cycle non-author pass returned
+refuted-as-stated on this lead's artifact surfaces with the mathematical
+constructions and named analytic conclusions surviving by name; the
+adjudicated artifact repairs are live in `evidence/`, and the disposition
+with its adopted verifier legs is recorded at
+[verification_record.md](verification_record.md).
 
 Conventions are `positional_height_complexity_fence`'s and
 [[g1_tower/L601_tape_infinitude_form/_index|L601]]'s: `λ = log₂(3/2)`,
@@ -315,10 +329,15 @@ contributes `> 1/6` to `S_N` (band `P < 2` there), so `S_N → ∞` and
 
 **What it means for the fence.** This is the strongest possible form of the
 storage/entropy obstruction: the enemy class contains a word whose factor
-language carries zero information — any instrument reading only the factor
-language (complexity, entropy, appearance structure relative to the language,
-subshift/sofic membership, factor statistics of any kind) sees `w_FS` as
-indistinguishable from the free binary shift. The widening of the class that
+language carries zero information — any instrument reading only invariants
+determined by the unweighted factor set (complexity, entropy, appearance
+structure relative to the language, subshift/sofic membership) sees `w_FS`
+as indistinguishable from the free binary shift. Weighted statistics are
+expressly excluded: factor frequencies and first-appearance data are NOT
+determined by the factor set (witness: the plateau-10 prefix one-density
+`168925/267739` is a statistic of `w_FS` the full-shift factor language
+does not fix), so instruments reading frequencies or appearance order are
+outside this ceiling's reach. The widening of the class that
 `w_FE` began is closed at the top: there are no further single-word fatness
 theorems to prove on the `(p, R, H*)` coordinates. Positional only: no
 realizer, no integrality, no L527/Collatz consequence; the sole thin layer
