@@ -402,14 +402,22 @@ rows); L695 is reserved, unminted, for NatKR — the keyhole rendering whose
 statement is fidelity-sensitive across the L684–L689 bridge class — and its mint
 waits for that class's countersign (queued behind L601's re-audit) or a steward
 co-verification of the rendering; a partial mint risks statement drift on
-exactly the pending seam. The research lane's spent identifiers are L585 and
-L586 (both live ledger rows); its live grant is L668–L682 (root grant
-`0D4B3088`), wholly unspent — fifteen identifiers, no ledger row exists for any,
-and no mint obligation is outstanding. The G2′ front holds L643–L667: L643–L647
-and L651 are spent (live ledger rows); L648–L650 are earmarked but unspent —
-banked for the CARRY-face bridge pose, about $800, whose mathematical ground
-(the carry-flatness counting theorem with its live weight-tilted completion
-remainder) is already recorded at
+exactly the pending seam. The g1 front's earlier identifiers are L602–L617:
+L602–L605 and L610–L614 are spent (live ledger rows); L606–L609 — from the root
+grant `B24A5E72`, the L608/L609 pair passed on under `DEA17162` — are spent on
+the front's transducer arm as L606 `halving_realizer_correctness`, L607
+`transducer_carry_sustainability`, L608 `occupancy_residue_pincer`, and L609
+`lifetime_occupancy_density`, and remain spent whether or not a live ledger row
+is present: identifiers are never reused, so none of the four may be issued
+again. L615–L617 (same root grant) are wholly unspent — three identifiers, no
+ledger row exists for any, and none may be used without an authorized mint act.
+The research lane's spent identifiers are L585 and L586 (both live ledger rows);
+its live grant is L668–L682 (root grant `0D4B3088`), wholly unspent — fifteen
+identifiers, no ledger row exists for any, and no mint obligation is
+outstanding. The G2′ front holds L643–L667: L643–L647 and L651 are spent (live
+ledger rows); L648–L650 are earmarked but unspent — banked for the CARRY-face
+bridge pose, about $800, whose mathematical ground (the carry-flatness counting
+theorem with its live weight-tilted completion remainder) is already recorded at
 `math/g2_divergence/L565_ks_mass_closing_composite/routes/carry_flatness_instrument/_index.md`;
 the remaining identifiers are unspent and the front's next mint is L652, then in
 order. The corner block's live allocation is L618–L642 (allocation id
@@ -548,6 +556,22 @@ Prices are calibrated estimates, not authorizations.
     fidelity audit per product against the landed kernel modules; L325's
     correspondence record for its auditor is filed at
     `math/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/`.
+14. **BARRIER repaired-bundle pass — $150 cap, steward pattern.** One
+    fresh-context adversarial pass over the repaired `barrier_unification`
+    bundle — tier 0 with green machine checks from tracked homes, and the page
+    records that its present preamble and census gate are author repairs whose
+    later bytes inherit neither prior verdict. Exact shape: the pass targets the
+    new statement literals as filed; pin at a commit containing them, never
+    pre-repair bytes. The fill-sheet law is `wiki/nodes/steward/`. Filing
+    target:
+    `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index.md`.
+15. **STEPCL repaired-bundle pass — $150 cap, steward pattern.** The same shape
+    over the repaired `ladder_step_closure` bundle — the transport-shift and
+    mode-word paragraphs; the page records that its present scope and evidence
+    changes are author repairs whose later bytes inherit neither prior verdict.
+    Pin at a commit containing the current filed literals, never pre-repair
+    bytes. The fill-sheet law is `wiki/nodes/steward/`. Filing target:
+    `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
 
 ## Relaunch: start here
 

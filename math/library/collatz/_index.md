@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-07-29T03:55:08Z
+updated: 2026-08-05T21:00:58Z
 ---
 
 # library/collatz
@@ -38,6 +38,12 @@ high-cycles exclusion, the Halbeisen-Hungerbuhler optimal bounds for the length
 of rational Collatz cycles, and Barina's computational convergence verification.
 The map-convention caution of library/collatz applies with force -- every cycle
 bound travels with its map (C, T, or Syr).
+
+[[library/collatz/garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The custody-frozen primary source behind the FLOOR import: Garcia-Tal
+(1999), the published collision-free-transversal density theorem for
+generalized 3n+1 maps, held byte-frozen beside its 13-payload
+adjudication manifest. The official PDF held here carries the digest
+the consuming pages' custody assertions rest on.
 
 [[library/collatz/real_dynamics/_index|real_dynamics/]]: Extensions of the 3x+1
 system to the positive real line: Chamberland's entire extension f_C (the
